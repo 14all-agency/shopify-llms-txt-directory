@@ -10,7 +10,7 @@
 - Contact Email: info@pokejeux.ca
 - Contact Phone: 14503561007
 - Address: 100-513 rue samuel de champlain
-- Updated At: 2026-04-01T20:03:04.035Z
+- Updated At: 2026-04-08T20:03:15.113Z
 
 ## Products
 
@@ -34,13 +34,6 @@
   Product Type: Smile of the Arsnotoria
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/pop-up-parade-abramelin-cat-kingdom-ver-poke-jeux-1.jpg?v=1708578904
-  Price: $35.00 CAD
-- [POP UP PARADE Picatrix: Cat Kingdom Ver.](https://www.pokejeux.ca/products/pop-up-parade-picatrix-cat-kingdom-ver): La magie (la mignonnerie) ne perd pas. POP UP PARADE est une série de figurines faciles à collectionner, avec des prix abordables et des sorties rapides ! Chaque figurine mesure généralement entre 17 et 18 cm de haut et la série propose une vaste sélection de personnages issus d'animes et de jeux populaires, et bien d'autres seront bientôt ajoutés ! Du jeu RPG Nitroplus qui traite de la recherche de la vraie magie "Smile of the Arsnotoria", voici la figurine POP UP PARADE de Picatrix dans sa tenue du Royaume des chats ! A afficher avec POP UP PARADE Mell : Royaume des chats, POP UP PARADE Arsnotoria : Cat Kingdom Ver., POP UP PARADE Petit Albert : Cat Kingdom Ver. et POP UP PARADE Picatrix : Royaume des Chats Ver. 4580416945882 SKU: 94588
-  Updated: 2026-02-15T16:52:02Z
-  Vendor: GoodSmile Company
-  Product Type: Smile of the Arsnotoria
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/pop-up-parade-picatrix-cat-kingdom-ver-poke-jeux-1.jpg?v=1708578917
   Price: $35.00 CAD
 - [POP UP PARADE Yui Kotegawa](https://www.pokejeux.ca/products/pop-up-parade-yui-kotegawa): Yui Kotegawa, chef du comité de discipline du lycée Sainan, rejoint la série POP UP PARADE !POP UP PARADE est une série de figurines faciles à collectionner avec des prix abordables et des sorties rapides ! Chaque figurine mesure généralement entre 17 et 18 cm de haut et la série propose une vaste sélection de personnages issus d'anime et de jeux populaires, et de nombreux autres seront bientôt ajoutés !De la série animé "To Love-Ru Darkness", voici la figurine POP UP PARADE de Yui Kotegawa en maillot de bain ! N'oubliez pas de l'exposer avec les autres figurines POP UP PARADE de "To Love-Ru Darkness" ! 4580416944885 SKU: 94488
   Updated: 2026-02-15T16:51:46Z
@@ -84,13 +77,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/pop-up-parade-zenitsu-agatsuma-poke-jeux-1.jpg?v=1708579182
   Price: $35.00 CAD
-- [GoodSmile Company Demon Slayer - MUKI MUKI MOUSE](https://www.pokejeux.ca/products/goodsmile-company-demon-slayer-muki-muki-mouse): GoodSmile Company Demon Slayer: Kimetsu no Yaiba Chokotto Hikkake Figure Petit -MUKI MUKI MOUSE- set (4peace's set) 4580736402515 SKU: GSC-FR40251
-  Updated: 2026-02-08T22:44:26Z
-  Vendor: Furyu
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/goodsmile-company-demon-slayer-muki-muki-mouse-poke-jeux-1.jpg?v=1708579182
-  Price: $28.00 CAD
 - [Demon Slayer: Kimetsu no Yaiba　Big Plush Toy -Kamado Tanjiro](https://www.pokejeux.ca/products/demon-slayer-kimetsu-no-yaiba-big-plush-toy-kamado-tanjiro): Demon Slayer: Kimetsu no Yaiba Big Plush Toy -Kamado Tanjiro 4580736403017 SKU: GSC-FR40301
   Updated: 2025-10-22T05:51:34Z
   Vendor: AbyStyle
@@ -106,7 +92,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/pop-up-parade-megumi-fushiguro-poke-jeux-1.jpg?v=1708579199
   Price: $35.00 CAD
 - [A.T.K Girl - Serqet - 1/12](https://www.pokejeux.ca/products/1-12-scale-a-t-k-girl-serket-aka-scorpion): -Appréciez la modélisation envoûtante et terrifiante de Serket ! -Dans la série originale ATK GIRL à l'échelle 1/12 du fabricant chinois de modèles en plastique Mimido EASTERN MODEL, une fille mécanique [Serket] a fait son apparition !-Ce robot au motif de scorpion peut être utilisé comme robot de soutien au combat en le décorant seul, ou il peut être attaché au corps principal en tant qu'armure en le désassemblant ! UPC: 4975406501276 SKU: EM2020005
-  Updated: 2026-02-15T17:09:13Z
+  Updated: 2026-04-03T16:14:16Z
   Vendor: Morstorm
   Product Type: Model Kit
   Availability: Available
@@ -161,13 +147,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/jujutsu-kaisen-kyurumaru-big-plush-toy-maki-zen-in-poke-jeux-1.jpg?v=1708579662
   Price: $37.99 CAD
-- [POP UP PARADE Chika Fujiwara](https://www.pokejeux.ca/products/pop-up-parade-chika-fujiwara): "J'ai senti un discours d'amour venant d'ici !"POP UP PARADE est une série de figurines faciles à collectionner, avec des prix abordables et des sorties rapides ! Chaque figurine mesure généralement entre 17 et 18 cm de haut et la série comprend une vaste sélection de personnages issus de séries animées et de jeux populaires, et bien d'autres seront bientôt ajoutés !De la série animée "Kaguya-sama : L'amour c'est la guerre", voici une figurine POP UP PARADE représentant la secrétaire du conseil des étudiants de l'Académie Shuchiin, Chika Fujiwara ! Kaguya a été capturée sous forme de figurine dans une pose animée. 4580416944687 SKU: 94468
-  Updated: 2026-02-28T14:01:25Z
-  Vendor: GoodSmile Company
-  Product Type: Kaguya-sama: Love is War
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/pop-up-parade-chika-fujiwara-poke-jeux-1.webp?v=1708579674
-  Price: $30.00 CAD
 - [POP UP PARADE Panda](https://www.pokejeux.ca/products/pop-up-parade-panda): "Moi panda. Moi pas comprends langage humain".POP UP PARADE est une série de figurines faciles à collectionner, avec des prix abordables et des sorties rapides ! Chaque figurine mesure généralement entre 17 et 18 cm de haut et la série présente une vaste sélection de personnages issus d'anime et de jeux populaires, et de nombreux autres seront bientôt ajoutés !De la série "Jujutsu Kaisen", voici la figurine POP UP PARADE de Panda. Ne manquez pas de l'exposer avec les autres figurines POP UP PARADE de "Jujutsu Kaisen" ! 4580416944854 SKU: 94485
   Updated: 2026-02-15T16:49:40Z
   Vendor: GoodSmile Company
@@ -175,13 +154,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/pop-up-parade-panda-poke-jeux-1.jpg?v=1708579674
   Price: $35.00 CAD
-- [A.T.K Girl - Arachne - 1/12](https://www.pokejeux.ca/products/1-12-a-t-k-girl-arachne-2-1): De la série originale à l'échelle 1/12 ATK GIRL de Mimido (EASTERN MODEL), nous vous présentons [Arachne], la machine sœur de [Serket] !Le design avec un motif d'araignée est très terrifiant et envoûtant.Dans [Ver.2.0], le design du visage a été amélioré par rapport à la version originale, et toutes les parties vertes et violettes ont été changées en couleurs transparentes. À ne pas manquer !UPC:6971835800094SKU: EM2019001V2
-  Updated: 2026-02-15T17:08:30Z
-  Vendor: Morstorm
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/a-t-k-girl-arachne-112-poke-jeux-1.jpg?v=1708579702
-  Price: $90.00 CAD
 - [MG 1/100 Sinanju (Anime Color Version)](https://www.pokejeux.ca/products/mg-1-100-sinanju-anime-color-ver): Le Sinanju est de retour ! La version Ver.Ka montrait le Sinanju tel qu'il apparaissait dans le manga, donc bien sûr il n'avait pas les couleurs exactes de l'anime et le bazooka massif, qui ont tous deux été fidèlement reproduits pour cette version !De plus, de nouveaux marquages sont inclus et le cadre intérieur a été refondu en plastique PS au lieu de l'ABS, ce qui permet de le peindre !Le bouclier, le fusil à rayons et la hache à rayons sont également inclus avec les pièces d'effet ! Kit snap-together incroyablement détaillé et très articulé !Décalcomanies métalliques dorées incluses. Support d'exposition non inclus. 4573102616098 SKU: 5061609
   Updated: 2025-10-21T23:20:52Z
   Vendor: Bandai
@@ -238,13 +210,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/nanoblock-pokemon-palkia-dx-poke-jeux-1.jpg?v=1708579817
   Price: $52.99 CAD
-- [Ultra Pro 3x4 Toploader 25 Pack | Card Protection Sleeves](https://www.pokejeux.ca/products/ultra-pro-3-x-4-regular-toploader): Buy Ultra Pro 3"x4" Regular Toploaders (25 pack). Protect standard size  cards up to 35pt. Crystal clear, rigid protection. In stock!
-  Updated: 2026-04-01T15:51:09Z
-  Vendor: Ultra PRO
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/ultra-pro-3-x-4-regular-toploader-poke-jeux.jpg?v=1708579924
-  Price: $5.99 CAD
 - [Sky Blue - Classic Sleeves - Japanese Size](https://www.pokejeux.ca/products/dragon-shield-sleeves-japanese-sky-blue): Clear front & Sky Blue back. No nonsense card protection. Japanese Size Classic is our newest line of Classic sleeves in Japanese size. The box contains 60 sleeves, and will replace the former Japanese Classic bags with 50 sleeves. 60 sleeves per box. For cards measuring up to 59×86 mm’s (25/16″x33/8″). PVC-free polypropylene sleeves, no acid. Archival safe. 120 μ quality thickness. Sturdy cardboard box fits 40+ cards including sleeves. Every box has a label for your personal use. Designed for use with Yu-Gi-Oh!™, Naruto™ and other card games. UPC: 5706569106195
   Updated: 2026-03-16T22:25:41Z
   Vendor: Dragon Shield
@@ -286,13 +251,6 @@
   Product Type: Card Sleeves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/copper-matte-sleeves-japanese-size-poke-jeux-1.jpg?v=1708579962
-  Price: $4.00 CAD
-- [Ivory - Matte Sleeves - Japanese Size](https://www.pokejeux.ca/products/dragon-shield-sleeves-japanese-matte-ivory): Transparent front panel and matt ivory back. No-nonsense card protection.Japanese Size Classic is our new line of classic Japanese size pouches. The box contains 60 pouches and will replace the old Japanese Classic bags with 50 pouches. UPC: 5706569111175
-  Updated: 2026-03-17T02:49:33Z
-  Vendor: Dragon Shield
-  Product Type: Card Sleeves
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/ivory-matte-sleeves-japanese-size-poke-jeux-1.jpg?v=1708579962
   Price: $4.00 CAD
 - [Apple Green - Matte Sleeves - Japanese Size](https://www.pokejeux.ca/products/dragon-shield-sleeves-japanese-matte-apple-green): Transparent front panel and matt apple green back. No-nonsense card protection.Japanese Size Classic is our new line of classic Japanese size pouches. The box contains 60 pouches and will replace the old Japanese Classic bags with 50 pouches. UPC: 5706569111182
   Updated: 2026-03-17T01:23:59Z
@@ -400,7 +358,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/demon-slayer-framed-print-group-30x40-x2-poke-jeux.jpg?v=1708580310
   Price: $32.99 CAD
 - [Pokémon 151 Zapdos ex Card | Scarlet & Violet TCG](https://www.pokejeux.ca/products/pokemon-sv3-5-151-zapdos-ex): Authentic Pokémon 151 Zapdos ex single card. Legendary Electric-type from original Kanto set. Fast Canada shipping. Shop now!
-  Updated: 2026-03-14T22:41:11Z
+  Updated: 2026-04-07T22:02:55Z
   Vendor: Pokemon
   Product Type: Boxed Sets
   Availability: Available
@@ -412,13 +370,6 @@
   Product Type: Figurine
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/1_1024x1024_2x_553dc1dd-66eb-4ed1-a051-38eb8d5cb4aa.jpg?v=1708637523
-  Price: $159.99 CAD
-- [Silver Tempest Elite Trainer Box |  ETB](https://www.pokejeux.ca/products/pokemon-swsh12-silver-tempest-elite-trainer-box): Buy Pokémon Silver Tempest Elite Trainer Box. Features Lugia VSTAR, Alolan Vulpix VSTAR. Premium accessories included. Fast shipping in Canada!
-  Updated: 2026-02-27T06:20:12Z
-  Vendor: Pokemon
-  Product Type: Elite trainer Box
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/pokemon-swsh12-silver-tempest-elite-trainer-box-poke-jeux-1.jpg?v=1708580418
   Price: $159.99 CAD
 - [Ultra Pro Playmat: Pokemon Koraidon/Miraidon](https://www.pokejeux.ca/products/ultra-pro-playmat-pokemon-koraidon-miraidon): Playmat size : 24" x 13.5" Editor : POKÉMONManufacturer : ULTRA PRO UPC: 0074427161828
   Updated: 2026-03-16T16:40:58Z
@@ -496,13 +447,6 @@
   Product Type: THE QUINTESSENTIAL QUINTUPLETS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/the-quintessential-quintuplets-itsuki-nakano-poke-jeux-1.jpg?v=1708580762
-  Price: $15.00 CAD
-- [The Quintessential Quintuplets - Yotsuba Nakano](https://www.pokejeux.ca/products/copy-of-the-quintessential-quintuplets-yotsuba-nakano): The Quintessential Quintuplets 2 - Yotsuba Nakano Figure (Swimsuit Ver) by Sega! Size approx: 7.8 inches tall Material: PVC, ABS Manufacturer: Sega UPC: 4570001968808SKU: GSC-SE96880
-  Updated: 2026-02-09T10:29:02Z
-  Vendor: SEGA GOODS
-  Product Type: THE QUINTESSENTIAL QUINTUPLETS
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/the-quintessential-quintuplets-yotsuba-nakano-poke-jeux-1.jpg?v=1708580762
   Price: $15.00 CAD
 - [EVANGELION: 3.0+1.0 Thrice Upon a Time Kaworu Nagisa Commander Suit Version](https://www.pokejeux.ca/products/evangelion-3-0-1-0-thrice-upon-a-time-kaworu-nagisa-commander-suit-version): Item size: W7 x H19 cm Material: PVC UPC: 4580779516736SKU: GSC-SE51673
   Updated: 2026-02-08T22:28:36Z
@@ -638,7 +582,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/tokyo-revengers-takemichi-hanagaki-holy-night-decisive-battle-edition-poke-jeux-1.jpg?v=1708580855
   Price: $45.00 CAD
 - [Tengen Uzui (The city where demons dwell) - Demon Slayer](https://www.pokejeux.ca/products/tengen-uzui-the-city-where-demons-dwell-demon-slayer): Bandai Spirits Ichibansho is proud to announce their newest release Tengen Uzui (The city where demons dwell)! This statue is expertly crafted and meticulously sculpted to look like Tengen Uzui from their respective anime. Standing at approximately 5.9" tall, Tengen Uzui is seen in their popular pose. Be sure to collect this and enhance your display with other incredible Ichibansho figures! UPC: 4573102636317SKU: BAS63631
-  Updated: 2026-02-09T10:20:05Z
+  Updated: 2026-04-02T06:26:17Z
   Vendor: Bandai
   Product Type: Demon Slayer
   Availability: Available
@@ -652,7 +596,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/tengen-uzui-demon-slayer-s-resolution-the-third-demon-slayer-poke-jeux.jpg?v=1708580870
   Price: $55.00 CAD
 - [My Hero Academia - Tenya Iida](https://www.pokejeux.ca/products/my-hero-academia-tenya-iida): Bandai Spirits Ichibansho is proud to announce their newest release Tenya Iida (MATE)! Standing at approximately 7.1" tall, Iida is seen in their popular pose. Be sure to collect this and enhance your display with other incredible Ichibansho figures! UPC: 4573102652201SKU: BAS65220
-  Updated: 2026-02-09T10:20:00Z
+  Updated: 2026-04-03T18:22:08Z
   Vendor: Bandai
   Product Type: My Hero Academia
   Availability: Available
@@ -736,21 +680,21 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/warhammer-40k-large-glass-ultramarine-14-oz-poke-jeux-1.jpg?v=1708580950
   Price: $24.99 CAD
 - [Dragon Shield - Rick and Morty Standard sleeves: Morty (100)](https://www.pokejeux.ca/products/dragon-shield-rick-and-morty-standard-sleeves-morty-100): Aw, jeez, Rick! They went and turned me into card sleeves, can you believe it? I mean, come on, Morty on a bunch of plastic sleeves? This is insane! I'm just a regular kid, Rick. I didn't ask for this. Experience the silky-smooth shuffle feel of Brushed art sleeves. Brushed sleeves feature a lightly textured back making cards glide effortlessly when shuffling. High detail printing that won't peel or split! Theme your TCG decks and express yourself with awesome artworks! 100 standard size Brushed texture art sleeves Writing field on box for organization SKU: 5706569160739
-  Updated: 2026-03-27T05:45:45Z
+  Updated: 2026-04-03T12:38:30Z
   Vendor: Dragon Shield
   Product Type: Card Sleeves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/dragon-shield-rick-and-morty-standard-sleeves-morty-100-poke-jeux-2.png?v=1741748207
   Price: $14.99 CAD
 - [Dragon Shield - Rick and Morty Standard sleeves: Cool Rick (100)](https://www.pokejeux.ca/products/dragon-shield-rick-and-morty-standard-sleeves-cool-rick-100): Morty, Morty, Morty, guess what? They made me into card sleeves! I'm on every single one of 'em. Look at that, Morty, they turned me into a bunch of tiny plastic sleeves to protect your Pojiman cards or whatever you call 'em. I’m card sleeve Rick! Wubba lubba dub dub! Experience the silky-smooth shuffle feel of Brushed art sleeves. Brushed sleeves feature a lightly textured back making cards glide effortlessly when shuffling. High detail printing that won't peel or split! Theme your TCG decks and express yourself with awesome artworks! 100 standard size Brushed texture art sleeves Writing field on box for organization SKU: 5706569160746
-  Updated: 2026-03-14T18:42:41Z
+  Updated: 2026-04-03T12:38:30Z
   Vendor: Dragon Shield
   Product Type: Card Sleeves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/dragon-shield-rick-and-morty-standard-sleeves-cool-rick-100-poke-jeux-2.png?v=1741748192
   Price: $14.97 CAD
 - [Dragon Shield - Rick and Morty Standard sleeves: Mr Poopy Butthole (100)](https://www.pokejeux.ca/products/dragon-shield-rick-and-morty-standard-sleeves-mr-poopy-butthole-100): Oowee, look at me! I'm Mr. Poopy Butthole, forever immortalized on these card sleeves baby! I'm all over these sleeves, ready to keep your  cards safe and sound. That’s my job now oowee! Experience the silky-smooth shuffle feel of Brushed art sleeves. Brushed sleeves feature a lightly textured back making cards glide effortlessly when shuffling. High detail printing that won't peel or split! Theme your TCG decks and express yourself with awesome artworks! 100 standard size Brushed texture art sleeves Writing field on box for organization SKU: 5706569160753
-  Updated: 2026-03-14T18:42:52Z
+  Updated: 2026-04-03T12:38:32Z
   Vendor: Dragon Shield
   Product Type: Card Sleeves
   Availability: Available
@@ -845,7 +789,7 @@
     Availability: Available
     Price: $100.00 CAD
 - [Pokémon - Combined Powers Premium Collection](https://www.pokejeux.ca/products/pre-order-pokemon-combined-powers-premium-collection): Elemental Forces at Your Command! Three Legendary Pokémon ex of the Johto region combine their powers in this exciting collection! Soar above the rainbow with Ho-Oh ex, dive deep below the waves with Lugia ex, and dash across the water with Suicune ex. You’ll also find a foil card featuring Mr. Mime, an oversize card featuring Lugia ex, a trio of foil Pokémon Tool cards, and a big handful of booster packs to expand your collection! The Pokémon TCG: Combined Powers Premium Collection includes: 3 foil cards featuring Lugia ex, Ho-Oh ex, and Suicune ex 1 foil card featuring Mr. Mime 3 foil Pokémon Tool cards 1 foil oversize card featuring Lugia ex 11 Pokémon TCG booster packs Sku: 820650855955
-  Updated: 2026-03-08T15:32:48Z
+  Updated: 2026-04-06T23:51:54Z
   Vendor: Pokemon
   Product Type: Boxed Sets
   Availability: Available
@@ -1046,40 +990,40 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/large-team-bags-pack-of-100-poke-jeux-1.jpg?v=1708581253
   Price: $9.99 CAD
 - [Scarlet & Violet: Obsidian Flames - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-obsidian-flames-booster-pack): Set: Scarlet & Violet: Obsidian Flames Sealed Release Date: 2023-08-10 Raging Flames Forged in Darkness!Red-hot embers illuminate the pitch-black night and sparks flare into an inferno as Charizard ex surges forth with newfound powers of darkness! The glittering Terastal phenomenon imbues some Pokémon ex like Tyranitar, Eiscue, and Vespiquen with different types than usual, while Dragonite ex and Greedent ex show mastery of their own inner strengths. Not to be outdone, Revavroom ex, Melmetal ex, and more Pokémon promise to change the course of battle in the Scarlet & Violet—Obsidian Flames expansion!• Each Scarlet & Violet: Obsidian Flames - Booster Pack contains 10 randomly inserted game cards.Cards vary by pack. Pack may vary by product.
-  Updated: 2026-03-11T16:50:56Z
+  Updated: 2026-04-07T22:02:59Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/d9f7af3b-c85a-598f-b36c-b5a3967acc39.png?v=1739721206
   Price: $14.99 CAD
 - [Scarlet & Violet: Paldea Evolved - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-paldea-evolved-booster-pack): Set: Scarlet & Violet: Paldea Evolved Sealed Release Date: 2023-06-09 Command a Rousing Performance!Energy surges as new powers awaken and perilous legends are revealed! First partners Meowscarada ex, Skeledirge ex, and Quaquaval ex have evolved to take the stage with mesmerizing magic, song, and dance. Meanwhile, Forretress, Slowking, and Dedenne shine as Tera Pokémon ex, and Chien-Pao ex, Ting-Lu ex, and others bring daunting strengths requiring courage to command. Even Pikachu joins the Pokémon ex party in the Pokémon TCG: Scarlet & Violet—Paldea Evolved expansion!• Each Scarlet & Violet: Paldea Evolved - Booster Pack contains 10 randomly inserted game cards.Cards vary by pack. Pack may vary by product.
-  Updated: 2026-03-27T19:21:02Z
+  Updated: 2026-04-07T22:02:55Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b3264f7d-68e9-56e9-8ffb-a5e703d87306.png?v=1738161554
   Price: $14.99 CAD
 - [Scarlet & Violet: Base Set - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-base-set-booster-pack): Begin a New Adventure with Pokémon ex!Set out for a journey in the Paldea region! Meet first partners Sprigatito, Fuecoco, and Quaxly, and explore the power of the Legendary Pokémon Koraidon and Miraidon as Pokémon ex. Other Pokémon ex evolve their way into battle—including Arcanine and Gyarados with a dazzling new look. Even more Pokémon appear as illustration rare cards with amazing artwork—discover them all in the Pokémon TCG: Scarlet & Violet expansion!Each Scarlet & Violet: Base Set - Booster Pack contains 10 randomly inserted game cards.Cards vary by pack. Pack may vary by product.
-  Updated: 2026-03-20T21:20:18Z
+  Updated: 2026-04-07T15:12:08Z
   Vendor: Pokemon
   Product Type: Pokemon Sealed
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/cbbbf6f8-cc97-5176-bc7d-bfce4cd4b454.png?v=1706638410
   Price: $14.99 CAD
-- [Premium Collection (VMAX Dragons)](https://www.pokejeux.ca/products/premium-collection-vmax-dragons): Set: Miscellaneous Sealed Release Date: 2022-11-04 A pair of thundering roars pierce the air as Rayquaza VMAX and Duraludon VMAX show off the might and power of Dragon-type Pokémon! With this power-packed set, you can add both of these ferocious Pokémon VMAX to your collection, along with Rayquaza V and Duraludon V for a total of four ready-to-play foil cards. Discard Energy from Rayquaza VMAX to increase the strength of its Max Burst attack, or overwhelm your opponent with Duraludon VMAX's G-Max Pulverization attack, which does an incredible 220 damage and isn't affected by any effects on your opponent's Active Pokémon. You also get oversize versions of Rayquaza VMAX and Duraludon VMAX for display, plus a huge stack of Pokémon TCG booster packs with even more treasures inside. Tear down your opponents with these VMAX Dragons!The Pokémon TCG: VMAX Dragons Premium Collection includes:• 2 etched foil cards featuring Rayquaza VMAX and Duraludon VMAX• 2 foil cards featuring Rayquaza V and Duraludon V• 2 foil oversize cards featuring Rayquaza VMAX and Duraludon VMAX• 11 Pokémon TCG booster packs• A code card usable in either the Pokémon TCG Online or Pokémon TCG Live(Each booster pack contains 10 randomly inserted game cards.)Cards vary by pack. Packs and coin may vary by products.
-  Updated: 2026-03-04T15:29:19Z
-  Vendor: Pokémon
-  Product Type: Pokemon Sealed
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/89c1caa3-967d-5c4f-a7fb-fe6497d73d78.jpg?v=1737607981
-  Price: $314.99 CAD
-- [Silver Tempest Booster Box | Pokémon TCG](https://www.pokejeux.ca/products/sword-shield-silver-tempest-booster-box): Buy Pokémon Silver Tempest Booster Box. Features Lugia VSTAR, 36 packs, 190+ cards. Sealed product. Fast shipping in Canada!
-  Updated: 2026-02-27T06:22:15Z
+- [Scarlet & Violet: Base set - Elite Trainer Box (Koraidon)](https://www.pokejeux.ca/products/scarlet-violet-elite-trainer-box-koraidon): Begin a New Adventure with Pokémon ex!Set out for a journey in the Paldea region! Meet first partners Sprigatito, Fuecoco, and Quaxly, and explore the power of the Legendary Pokémon Koraidon and Miraidon as Pokémon ex. Other Pokémon ex evolve their way into battle including Arcanine and Gyarados with a dazzling new look. Even more Pokémon appear as illustration rare cards with amazing artwork—discover them all in the Pokémon TCG: Scarlet & Violet expansion!The Pokémon TCG: Scarlet & Violet Elite Trainer Box includes:• 9 Pokémon TCG: Scarlet & Violet booster packs• 1 full-art foil promo card featuring Koraidon or Miraidon• 65 card sleeves featuring Koraidon or Miraidon• 45 Pokémon TCG Energy cards• A player's guide to the Scarlet & Violet expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 2 plastic condition markers• A collector's box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game Live
+  Updated: 2026-04-08T17:49:18Z
   Vendor: Pokemon
-  Product Type: Booster Box
+  Product Type: Elite trainer Box
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/255a6dee-456b-56d3-9f44-e7cc01f901ca.png?v=1715898454
-  Price: $699.99 CAD
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/3c3ed825-74ad-5cc5-82eb-63d06c4a1f90.png?v=1706638410
+  Price: $179.99 CAD
+- [Scarlet & Violet: Base set - Elite Trainer Box (Miraidon)](https://www.pokejeux.ca/products/scarlet-violet-elite-trainer-box-miraidon): Begin a New Adventure with Pokémon ex!Set out for a journey in the Paldea region! Meet first partners Sprigatito, Fuecoco, and Quaxly, and explore the power of the Legendary Pokémon Koraidon and Miraidon as Pokémon ex. Other Pokémon ex evolve their way into battle including Arcanine and Gyarados with a dazzling new look. Even more Pokémon appear as illustration rare cards with amazing artwork—discover them all in the Pokémon TCG: Scarlet & Violet expansion!The Pokémon TCG: Scarlet & Violet Elite Trainer Box includes:• 9 Pokémon TCG: Scarlet & Violet booster packs• 1 full-art foil promo card featuring Koraidon or Miraidon• 65 card sleeves featuring Koraidon or Miraidon• 45 Pokémon TCG Energy cards• A player's guide to the Scarlet & Violet expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 2 plastic condition markers• A collector's box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game Live
+  Updated: 2026-04-08T17:49:51Z
+  Vendor: Pokemon
+  Product Type: Elite trainer Box
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/c371187b-2cf5-545d-89c4-d5023c60bf0e.png?v=1706638411
+  Price: $179.99 CAD
 - [Pokémon Silver Tempest Booster Pack | Lugia VSTAR TCG](https://www.pokejeux.ca/products/sword-shield-silver-tempest-booster-pack): Buy Pokémon Sword & Shield Silver Tempest Booster Pack. Features Lugia VSTAR, Alolan Vulpix VSTAR. 10 cards per pack. In stock now!
   Updated: 2026-03-15T17:10:47Z
   Vendor: Pokemon
@@ -1087,13 +1031,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b7524856-ed40-58f4-8364-f2fea29d6ad6.jpg?v=1715898456
   Price: $19.99 CAD
-- [Pokémon GO Dragonite VSTAR Deck Holder Collection](https://www.pokejeux.ca/products/pokemon-go-premier-deck-holder-collection-dragonite-vstar): Buy Pokémon GO Dragonite VSTAR Premier Deck Holder Collection. Exclusive promo cards, deck box, accessories. Fast shipping in Canada!
-  Updated: 2026-03-29T16:16:18Z
-  Vendor: Pokemon
-  Product Type: Ultra Premium Collection
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/0f1d1de0-1472-5526-b2cf-98b296a76012.jpg?v=1706638439
-  Price: $89.99 CAD
 - [Sword & Shield: Lost Origin - Single Pack Blister (Scorbunny)](https://www.pokejeux.ca/products/sword-shield-lost-origin-single-pack-blister-scorbunny): Surpass the Point of No Return!As the boundary between dimensions tears apart, Giratina VSTAR plunges the world into the abyssal shadow of the Lost Zone! While Aerodactyl VSTAR harnesses this distorted power, Magnezone, Drapion, Hisuian Goodra, and Hisuian Zoroark also appear as Pokémon VSTAR to show off their own astonishing skills, joined by Kyurem VMAX. Above the shadows, Enamorus V and Radiant Gardevoir conjure up dazzling magic in the Sword & Shield—Lost Origin expansion!Each Sword & Shield: Lost Origin - Single Pack Blister (Scorbunny) includes:• 1 Sword & Shield: Lost Origin - Booster Pack • 1 Promo Card featuring Scorbunny• 1 Collector's Coin(Each booster pack contains 10 randomly inserted game cards.)Cards vary by pack. Pack and coin may vary by product.
   Updated: 2026-03-31T22:52:22Z
   Vendor: Pokemon
@@ -1109,21 +1046,21 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/68c35d94-7cb0-51c2-9202-3d607a493db4.jpg?v=1706638439
   Price: $24.99 CAD
 - [Pokemon GO - Elite Trainer Box](https://www.pokejeux.ca/products/pokemon-go-elite-trainer-box): Get Up & Go Battle!Gear up for battle like never before as Pokémon GO meets the Pokémon  Card Game! Dragonite VSTAR and Mewtwo VSTARshow off immense powers, while Melmetal VMAX in its Gigantamax form smashes the competition. Appearing as sought-after ShinyPokémon, Radiant Venusaur, Radiant Charizard, and Radiant Blastoise bring dazzling new strategies to the battlefield. Meanwhile, theleaders of Team Instinct, Team Mystic, and Team Valor are ready to show their support in the Pokémon TCG: Pokémon GO expansion!The Pokémon TCG: Pokémon GO Elite Trainer Box includes:• 10 Pokémon TCG: Pokémon GO booster packs• 1 foil promo card featuring Mewtwo V• 65 card sleeves featuring Mewtwo• 45 Pokémon TCG Energy cards• A player's guide to the Pokémon GO expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 2 acrylic condition markers• 1 acrylic VSTAR marker• A collector's box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game LiveCards vary by pack. Booster pack packaging varies by product.
-  Updated: 2026-03-28T16:27:38Z
+  Updated: 2026-04-03T01:56:01Z
   Vendor: Pokemon
   Product Type: Elite trainer Box
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/5df0d3b1-7196-5b2c-bf61-88ab39a55a59.jpg?v=1706638457
   Price: $229.99 CAD
 - [Pokemon GO - Tin (Pikachu)](https://www.pokejeux.ca/products/pokemon-go-tin-pikachu): Set: Pokémon GO Sealed Release Date: 2022-07-15 Let Pikachu help you to battle hard and build your Pokémon TCG collection!The Mouse Pokémon is here as a foil promo card that can help you find an Item card in your deck, and it's joined by another Pokémon friend as a playable foil card. Expand your collection with Pokémon GO booster packs, and decorate your binder or deck boxes with a set of colorful stickers featuring Pikachu, Snorlax, and Blissey!In this tin, you'll find:• 1 foil promo card featuring Pikachu• 1 additional foil card featuring Pikachu• 4 Pokémon TCG: Pokémon GO booster packs (Each booster pack contains 10 cards and either 1 basic Energy or 1 VSTAR marker) • 1 sticker sheet• A code card for Pokémon TCG LiveCards vary by pack. Booster pack packaging varies by product.
-  Updated: 2026-03-29T07:28:21Z
+  Updated: 2026-04-08T15:52:02Z
   Vendor: Pokémon
   Product Type: Tins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/1678b472-1e88-53fa-9212-e81ead73b378.jpg?v=1706638457
   Price: $59.99 CAD
 - [Pokemon GO - Tin (Snorlax)](https://www.pokejeux.ca/products/pokemon-go-tin-snorlax): Set: Pokémon GO Sealed Release Date: 2022-07-15 Let Pikachu help you to battle hard and build your Pokémon TCG collection!The Mouse Pokémon is here as a foil promo card that can help you find an Item card in your deck, and it's joined by another Pokémon friend as a playable foil card. Expand your collection with Pokémon GO booster packs, and decorate your binder or deck boxes with a set of colorful stickers featuring Pikachu, Snorlax, and Blissey!In this tin, you'll find:• 1 foil promo card featuring Pikachu• 1 additional foil card featuring Snorlax• 4 Pokémon TCG: Pokémon GO booster packs (Each booster pack contains 10 cards and either 1 basic Energy or 1 VSTAR marker) • 1 sticker sheet• A code card for Pokémon TCG LiveCards vary by pack. Booster pack packaging varies by product.
-  Updated: 2026-03-29T07:28:31Z
+  Updated: 2026-04-02T16:20:06Z
   Vendor: Pokémon
   Product Type: Tins
   Availability: Available
@@ -1137,14 +1074,14 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/ff32ab62-a211-52ac-8e19-9a21ae4db4ec.jpg?v=1706638457
   Price: $59.99 CAD
 - [Sword & Shield: Astral Radiance - Elite Trainer Box (Pokemon Center Exclusive)](https://www.pokejeux.ca/products/sword-shield-astral-radiance-elite-trainer-box-pokemon-center-exclusive): Set: Sword & Shield: Astral Radiance Sealed Release Date: 2022-05-27 Legends of Time & Space Take Charge!Travel back to a land of myths, legends, and wilderness as Origin Forme Dialga VSTAR and Origin Forme Palkia VSTAR shape the fabric of time and space! Decidueye, Typhlosion, and Samurott arrive as Hisuian Pokémon VSTAR, joining more Pokémon and Trainers from the ancient region of Hisui. Meanwhile, Shiny Pokémon reappear as Radiant Pokémon, with Radiant Greninja leading the charge in the Pokémon TCG: Sword & Shield—Astral Radiance expansion!This Pokémon TCG: Sword & Shield—Astral Radiance Pokémon Center Elite Trainer Box comes with exclusive accessories—metal dice and a metallic coin—plus 10 booster packs (two more than in a standard Elite Trainer Box).• 10 Pokémon TCG: Sword & Shield—Astral Radiance booster packs (Each booster pack contains 10 cards and either 1 basic Energy or 1 VSTAR marker)• 65 card sleeves featuring Darkrai• 45 Pokémon TCG Energy cards• A player's guide to the Sword & Shield—Astral Radiance expansion• A Pokémon TCG rulebook• 6 metal damage-counter dice• 1 metallic coin featuring Darkrai• 2 acrylic condition markers• 1 acrylic VSTAR marker• A collector's box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game LiveCards vary by pack. Pack may vary by product.
-  Updated: 2026-02-18T03:47:32Z
+  Updated: 2026-04-08T19:31:48Z
   Vendor: Pokémon
   Product Type: Pokemon Sealed
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/1857a695-1b66-5227-9113-3d0963938e21.jpg?v=1706638459
   Price: $329.99 CAD
 - [Sword & Shield: Astral Radiance - Booster Pack](https://www.pokejeux.ca/products/sword-shield-astral-radiance-booster-pack): Legends of Time & Space Take Charge!Travel back to a land of myths, legends, and wilderness as Origin Forme Dialga VSTAR and Origin Forme Palkia VSTAR shape the fabric of time and space! Decidueye, Typhlosion, and Samurott arrive as Hisuian Pokémon VSTAR, joining more Pokémon and Trainers from the ancient region of Hisui. Meanwhile, Shiny Pokémon reappear as Radiant Pokémon, with Radiant Greninja leading the charge in the Pokémon TCG: Sword & Shield—Astral Radiance expansion!• Each Sword & Shield: Astral Radiance - Booster Pack contains 10 randomly inserted game cards.Cards vary by pack. Pack may vary by product.
-  Updated: 2026-03-20T23:40:07Z
+  Updated: 2026-04-05T21:16:30Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
@@ -1172,7 +1109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/86eb5494-7ef6-5b95-8b5f-f35d17551f84.jpg?v=1719601744
   Price: $44.99 CAD
 - [Premium Collection (Lucario VSTAR)](https://www.pokejeux.ca/products/premium-collection-lucario-vstar): Set: Miscellaneous Sealed Release Date: 2022-04-08 Become an Aura Star — with Lucario VSTAR! Channeling all of its determination and might, Lucario VSTAR unleashes an Aura Star for the ages! In this collection, you get playable foil cards featuring Lucario V and Lucario VSTAR, plus an oversize version of Lucario VSTAR for display. You'll also find a Lucario pin featuring a unique design, a glimmering Lucario coin, and Pokémon TCG booster packs with even more cool and powerful Pokémon.Each Pokémon TCG: Lucario VSTAR Premium Collection includes:• 1 etched promo card featuring Lucario V• 1 etched promo card featuring Lucario VSTAR• 1 etched oversize card featuring Lucario VSTAR• 1 colorful collector's pin featuring Lucario• 1 metallic coin featuring Lucario• 1 acrylic VSTAR marker• 6 Pokémon TCG booster packs• A code card for Pokémon  Card Game Live(Each booster pack contains 10 randomly inserted game cards.)Cards vary by pack. Packs and coin may vary by products.
-  Updated: 2026-03-04T15:29:26Z
+  Updated: 2026-04-02T15:27:27Z
   Vendor: Pokémon
   Product Type: Pokemon Sealed
   Availability: Available
@@ -1186,7 +1123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/7d0c99e9-ca9a-5d7a-b364-f2f4846014eb.jpg?v=1719601744
   Price: $44.99 CAD
 - [Sword & Shield: Brilliant Stars - Elite Trainer Box (Pokemon Center Exclusive)](https://www.pokejeux.ca/products/sword-shield-brilliant-stars-elite-trainer-box-pokemon-center-exclusive): Set: Sword & Shield: Brilliant Stars Sealed Release Date: 2022-02-25 Constellations Align in a Show of Force! Overflowing with light, Arceus VSTAR descends from on high to share its celestial powers with other Pokémon V. Shaymin VSTAR, Charizard VSTAR, and Whimsicott VSTAR find themselves wielding awesome new VSTAR Powers, while Mimikyu VMAX, Aggron VMAX, and Kingler VMAX in its Gigantamax form boast tremendous strengths of their own. Discover glimmering constellations and start your journey toward stellar greatness in the Pokémon TCG: Sword & Shield—Brilliant Stars expansion!The Pokémon TCG: Sword & Shield—Brilliant Stars Elite Trainer Box (Pokemon Center Exclusive) includes: • 10 Pokémon TCG: Sword & Shield—Brilliant Stars booster packs• 65 Card sleeves featuring Arceus• 45 Pokémon TCG Energy cards• A player's guide to the Sword & Shield—Brilliant Stars expansion• A Pokémon TCG rulebook• 6 Damage-counter dice• 1 Competition-legal coin-flip die• 2 Acrylic condition markers• 1 Metalic coin• 1 Acrylic VSTAR marker• A collector's box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game LiveEach booster pack contains 10 randomly inserted game cards.)Cards vary by pack. Pack may vary by product.
-  Updated: 2026-02-18T03:51:30Z
+  Updated: 2026-04-08T19:31:46Z
   Vendor: Pokemon
   Product Type: Elite trainer Box
   Availability: Available
@@ -1220,15 +1157,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/5464a33ef32bc588f88fab2b0f85af2a.png?v=1706638657
   Price: $109.99 CAD
-- [Sword & Shield: Evolving Skies - Elite Trainer Box (Glaceon/Vaporeon/Sylveon/Espeon)](https://www.pokejeux.ca/products/sword-shield-evolving-skies-elite-trainer-box-glaceon-vaporeon-sylveon-espeon): Dynamic Power on the Horizon!Feel the power of the shifting winds, and brace for an epic storm as mighty Dragon-type Pokémon make their triumphant return! Rayquaza VMAX leads the surge from on high, and Duraludon VMAX towers above the land in its Gigantamax form, joined by Dragonite V, Noivern V, and more. As the clouds part, Eevee's Evolutions appear in a full rainbow of Pokémon V and Pokémon VMAX to signal a bright new day in Pokémon TCG: Sword & Shield—Evolving Skies!This Pokémon TCG: Sword & Shield—Evolving Skies Elite Trainer Box contains:• 8 Pokémon TCG: Sword & Shield—Evolving Skies booster packs• 65 Card sleeves featuring Eevee's Evolutions• 45 Pokémon TCG Energy cards• A player's guide to the Sword & Shield—Evolving Skies expansion• A Pokémon TCG rulebook• 6 Damage-counter dice• 1 Competition-legal coin-flip die• 2 Acrylic condition markers• A collector's box to hold everything, with 4 dividers to keep it organized• A code card for the Pokémon  Card Game Online(Each booster pack contains 10 cards and 1 basic Energy.)Cards vary by pack. Packs may vary by product.
-  Updated: 2026-02-18T04:40:09Z
+- [Celebrations: 25th Anniversary - Elite Trainer Box](https://www.pokejeux.ca/products/celebrations-25th-anniversary-elite-trainer-box): Celebrate the Pokémon TCG!Celebrate the greatest moments of Pokémon over 25 years of adventures alongside favorites from Mew and Ho-Oh to Lunala and Zamazenta! An awesome parade of Legendary Pokémon appears, and famous Pokémon from the very beginning return to join your collection—you can even find Flying Pikachu and Surfing Pikachu as both Pokémon V and Pokémon VMAX! Join the party with the Pokémon TCG: Celebrations expansion!The Pokémon TCG: Celebrations Elite Trainer Box includes:• 10 Pokémon TCG: Celebrations 4-card booster packs• 5 Additional Pokémon TCG booster packs• 1 Special foil card featuring Greninja • 65 Card sleeves featuring the Pokémon 25 logo and lightning tail design• 45 Pokémon TCG Energy cards• A player's guide to the Celebrations expansion• A Pokémon TCG rulebook• 6 Damage-counter dice• 1 Competition-legal coin-flip die• 2 Acrylic condition markers• A collector's box to hold everything, with 4 dividers to keep it organized• A code card for the Pokémon  Card Game OnlineCards vary by pack. Packs may vary by products.
+  Updated: 2026-04-07T00:42:47Z
   Vendor: Pokemon
   Product Type: Elite trainer Box
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/fc3721d7-018f-5a68-8ae7-92eb85647327.png?v=1706638752
-  Price: $649.99 CAD
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/e3c9548c-b460-5960-8c42-890a3b12ada1.jpg?v=1706638747
+  Price: $549.99 CAD
 - [Sword & Shield: Chilling Reign - Booster Pack](https://www.pokejeux.ca/products/sword-shield-chilling-reign-booster-pack): Set: Sword & Shield: Chilling Reign Sealed Release Date: 2021-06-18 Rule the Frozen Tundra!Seize the advantage with Pokémon of the frozen lands, with the powerful Ice Rider Calyrex VMAX and Shadow Rider Calyrex VMAX—plus the Galarian forms of Articuno, Zapdos, and Moltres! Phantom hauntings, howling blizzards, and wild battles—expand the realms of your Pokémon strategy with new powers and new possibilities. Press on despite ghostly opposition, and claim total victory in the land of spectral snow with the Pokémon TCG: Sword & Shield—Chilling Reign expansion!• Includes one Pokémon TCG: Sword & Shield—Chilling Reign booster pack containing 10 cards and 1 basic EnergyCards vary by pack. Booster pack packaging varies by product.
-  Updated: 2026-03-21T00:08:56Z
+  Updated: 2026-04-05T21:16:29Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
@@ -1249,7 +1186,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/8b188653-dd09-50fa-8e68-40fa8b6e32a9.jpg?v=1737612714
   Price: $119.99 CAD
 - [Sword & Shield: Vivid Voltage - Booster Pack](https://www.pokejeux.ca/products/sword-shield-vivid-voltage-booster-pack): Set: Sword & Shield: Vivid Voltage Sealed Release Date: 2020-11-13 Massive Energy & Wild Color!Discover new brilliance and maximum power in the Pokémon TCG: Sword & Shield—Vivid Voltage expansion as more Pokémon V appear, including the newly discovered Mythical Pokémon Zarude! Unique new Amazing Pokémon burst onto the scene with a rainbow splash, alongside more Pokémon VMAX… including the splendor, the majesty, the delightful round wonder that is Gigantamax Pikachu! Put a little color and a lot of spark into your deck or collection with the Sword & Shield—Vivid Voltage expansion!Each booster pack contains:• 10 Pokémon cards• 1 Basic energyCards vary by pack. Booster pack packaging varies by product.
-  Updated: 2026-03-29T16:16:02Z
+  Updated: 2026-04-05T21:16:24Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
@@ -1298,14 +1235,14 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/fe3ec8d4dca35e07b8604ae47123a844aed46169.jpg?v=1706638792
   Price: $129.99 CAD
 - [Sun & Moon: Crimson Invasion - Booster Pack](https://www.pokejeux.ca/products/sun-moon-crimson-invasion-booster-pack): Set: Sun & Moon: Crimson Invasion Sealed Release Date: 2017-11-03 The mysterious Ultra Beasts have arrived, invading the Alola region as crimson-tinged Pokémon-GX: Nihilego-GX, Buzzwole-GX, Kartana-GX, and the ravenous Guzzlord-GX! Can Silvally-GX and the other allies of Alola defend the islands – or will the Ultra Beasts take control? Find out when you battle for the prize with the Pokémon TCG: Sun & Moon – Crimson Invasion expansion!• Each Sun & Moon: Crimson Invasion - booster pack contains 10 randomly inserted game cards.Cards vary by pack. Packs may vary by product
-  Updated: 2026-03-31T16:22:38Z
+  Updated: 2026-04-05T21:16:31Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/e189d5db-4f15-52a6-9099-1dd7db8f26c4.png?v=1706638801
   Price: $29.99 CAD
 - [Sun & Moon: Celestial Storm - Theme Deck (Leaf Charge)](https://www.pokejeux.ca/products/sun-moon-celestial-storm-theme-deck-leaf-charge): Leafy Power Humming with Energy!Call on the strength and agility of Sceptile! Gather a growing storm of Grass and Lightning power, and then unleash a furious attack. Stay charged up with the Leaf Charge theme deck!In this box you'll find:• 60 Pokémon card deck• 1 Card checklist• 1 Metallic coin• 2-Player playmat and rulesheet• 1 Code card to play this deck online• 1 Deck box• Damage countersCoin may vary by product.Decklist:• 2 Sceptile• 2 Grovyle• 3 Treecko• 2 Abomasnow• 2 Snover• 2 Manectric• 3 Electrike• 2 Lanturn• 2 Chinchou• 1 Dunsparce• 1 Furfrou• 1 Oranguru• 2 Copycat• 1 Exp. Share• 1 Guzma• 2 Hau• 1 Lady• 1 Lillie• 2 Nest Ball• 2 Professor Kukui• 1 Rescue Stretcher• 1 Switch• 1 Tate & Liza• 1 Timer Ball• 1 Ultra Ball• 11 Grass Energy• 9 Lightning Energy
-  Updated: 2026-02-28T19:52:58Z
+  Updated: 2026-04-06T23:52:07Z
   Vendor: Pokemon
   Product Type: Battle Deck
   Availability: Available
@@ -1325,13 +1262,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/ed1e1ebd-9f03-515b-801f-664612437897.jpg?v=1734065962
   Price: $54.99 CAD
-- [The Lord of the Rings: Tales of Middle-earth - Commander Deck (The Hosts of Mordor)](https://www.pokejeux.ca/products/the-lord-of-the-rings-tales-of-middle-earth-commander-deck-the-hosts-of-mordor): Set: The Lord of the Rings: Tales of Middle-earth Sealed Release Date: 2023-06-23 The beloved story and characters of The Lord of the Rings meet the thrilling gameplay of Magic: The Gathering in this The Lord of the Rings-themed Commander Deck. Try out Magic's most popular format with a deck that's ready to play right out of the box and fight for the fate of Middle-earth.This The Lord of the Rings: Tales of Middle-earth Commander Deck set includes 1 ready-to-play deck of 100 Magic cards (2 Traditional Foil Legendary Creature cards, 98 nonfoil cards), a 2-card Collector Booster Sample Pack (contains 1 Traditional Foil or nonfoil special  card of rarity Rare or higher and 1 Traditional Foil special  Common or Uncommon card), 1 foil-etched Display Commander (a thick cardstock copy of the commander card with foil etched into the card's border and art), 10 double-sided tokens, 1 Helper card, 1 deck box (can hold 100 sleeved cards), 1 Life Wheel, 1 strategy insert, and 1 reference card.This product does not contain Serialized Ring cards including the Serialized Elven, Dwarven, or Human Sol Ring cards, and The 1 of 1 Ring (Serialized 001 of 001). Serialized Elven, Dwarven, and Human Sol Ring cards can only be found in some The Lord of the Rings: Tales of Middle-earth Collector Boosters. Only one card has been printed of The One Ring (Serialized 001 of 001), and this card can only be found in one English-Language Collector Booster. Non-serialized Ring cards are mechanically identical to their Serialized versions.Contents:• Magic Meets The Lord Of The Rings—Experience the beloved story of The Lord of the Rings with the strategic gameplay of Magic: The Gathering, facing off against opponents in thrilling magical battles• Join The Fellowship—Immerse yourself in Middle-earth with unique game mechanics and stunning art that draw you into this epic tale• Epic Multiplayer Battles—Commander is a multiplayer way to play Magic, an epic, free-for-all battle full of strategic plays and social intrigue• Introduces 20 Commander Cards—this deck introduces 20 never-before-seen Commander cards to Magic: The Gathering• Collect Special  Cards—each deck comes with a 2-card Collector Booster Sample Pack containing 2 special  cards from The Lord of the Rings: Tales of Middle-earth set, including 1 Rare or Mythic Rare and at least 1 Traditional Foil• Contents—1 ready-to-play The Lord of the Rings: Tales of Middle-earth Commander Deck (includes 2 Foil Legendary cards), a 2-card Collector Booster Sample Pack, 1 Foil-Etched Display Commander, 10 double-sided tokens, 1 Helper card, 1 life tracker, and 1 deck box
-  Updated: 2026-03-11T22:23:17Z
-  Vendor: Magic: The Gathering
-  Product Type: MTG Sealed
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/1a74eff2-40a6-5cd3-85fb-43ab44b9e319_b2ee9904-19d5-4776-8822-f091306926fd.jpg?v=1707205368
-  Price: $129.99 CAD
 - [Starter Commander Deck ( Triumph)](https://www.pokejeux.ca/products/starter-commander-deck--triumph): Set: Starter Commander Decks Sealed Release Date: 2022-12-02 Each Starter Commander Deck set includes 1 ready-to-play deck of 100 Magic cards—with 1 foil-etched legendary commander card and 99 nonfoil cards, including lands—10 double-sided tokens, 1 deck box, punchout counters, 1 insert with strategy advice for the deck, a summary of the rules for playing Commander, and 1 reference card for guidance on what to do on your turn.Contents:• 100-card Commander deck• 1 Foil-Etched Legendary card + 99 nonfoil cards• 10 double-sided tokens, punchout counters, strategy insert, and reference card• Deck box• The perfect introduction to Magic's most popular format—join your friends in epic multiplayer battles with a ready-to-play MTG deck
   Updated: 2026-03-01T15:43:31Z
   Vendor: Magic: The Gathering
@@ -2057,6 +1987,48 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/tinkaton-105-193-scarlet-violet-paldea-evolved?variant=43786227941529)
     Availability: Not Available
     Price: $0.44 CAD
+- [Squawkabilly ex (264/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/squawkabilly-ex-264-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Colorless Rarity: Special Illustration Rare Retreat cost: Colorless
+  Updated: 2026-04-02T15:58:57Z
+  Vendor: Pokemon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497684.jpg?v=1766160549
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/squawkabilly-ex-264-193-scarlet-violet-paldea-evolved?variant=43786228203673)
+    Availability: Available
+    Price: $15.10 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/squawkabilly-ex-264-193-scarlet-violet-paldea-evolved?variant=43786228269209)
+    Availability: Not Available
+    Price: $13.59 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/squawkabilly-ex-264-193-scarlet-violet-paldea-evolved?variant=43786228301977)
+    Availability: Not Available
+    Price: $10.57 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/squawkabilly-ex-264-193-scarlet-violet-paldea-evolved?variant=43786228334745)
+    Availability: Not Available
+    Price: $8.33 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/squawkabilly-ex-264-193-scarlet-violet-paldea-evolved?variant=43786228367513)
+    Availability: Not Available
+    Price: $5.83 CAD
+- [Super Rod (276/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/super-rod-276-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Item Rarity: Hyper Rare
+  Updated: 2026-04-02T15:58:57Z
+  Vendor: Pokemon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497697_950fe3f5-bd5d-4e8c-bc82-11d8859e35ea.jpg?v=1766161974
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/super-rod-276-193-scarlet-violet-paldea-evolved?variant=43786228072601)
+    Availability: Available
+    Price: $9.20 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/super-rod-276-193-scarlet-violet-paldea-evolved?variant=43786228105369)
+    Availability: Not Available
+    Price: $8.28 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/super-rod-276-193-scarlet-violet-paldea-evolved?variant=43786228138137)
+    Availability: Not Available
+    Price: $6.44 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/super-rod-276-193-scarlet-violet-paldea-evolved?variant=43786228170905)
+    Availability: Not Available
+    Price: $4.60 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/super-rod-276-193-scarlet-violet-paldea-evolved?variant=43786228236441)
+    Availability: Not Available
+    Price: $3.22 CAD
 - [Ting-Lu ex (127/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/ting-lu-ex-127-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Fighting Rarity: Double Rare Retreat cost: Colorless,Colorless,Colorless,Colorless
   Updated: 2026-03-04T15:30:42Z
   Vendor: Pokémon
@@ -2379,7 +2351,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Tandemaus (167/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/tandemaus-167-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Colorless Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T22:28:49Z
+  Updated: 2026-04-05T07:28:28Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -3027,7 +2999,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Skeledirge ex (258/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/skeledirge-ex-258-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Fire Rarity: Special Illustration Rare Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-04-01T18:22:06Z
+  Updated: 2026-04-02T03:24:57Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -3043,10 +3015,10 @@
     Price: $31.92 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/skeledirge-ex-258-193-scarlet-violet-paldea-evolved?variant=43786239901849)
     Availability: Not Available
-    Price: $26.50 CAD
+    Price: $22.80 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/skeledirge-ex-258-193-scarlet-violet-paldea-evolved?variant=43786239934617)
     Availability: Not Available
-    Price: $18.55 CAD
+    Price: $15.96 CAD
 - [Skeledirge ex (37/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/skeledirge-ex-037-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Fire Rarity: Double Rare Retreat cost: Colorless,Colorless,Colorless
   Updated: 2026-03-04T15:30:50Z
   Vendor: Pokémon
@@ -3557,27 +3529,6 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/rellor-025-193-scarlet-violet-paldea-evolved?variant=43786246127769)
     Availability: Not Available
     Price: $0.44 CAD
-- [Raichu (211/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/raichu-211-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Lightning Rarity: Illustration Rare Retreat cost: Colorless
-  Updated: 2026-04-01T11:11:02Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497614_81757ebb-fb1f-40c7-a1c7-e6644503dd00.jpg?v=1766150374
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/raichu-211-193-scarlet-violet-paldea-evolved?variant=43786246160537)
-    Availability: Available
-    Price: $131.75 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/raichu-211-193-scarlet-violet-paldea-evolved?variant=43786246193305)
-    Availability: Not Available
-    Price: $118.58 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/raichu-211-193-scarlet-violet-paldea-evolved?variant=43786246226073)
-    Availability: Not Available
-    Price: $92.23 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/raichu-211-193-scarlet-violet-paldea-evolved?variant=43786246258841)
-    Availability: Not Available
-    Price: $65.88 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/raichu-211-193-scarlet-violet-paldea-evolved?variant=43786246291609)
-    Availability: Not Available
-    Price: $46.11 CAD
 - [Raichu (64/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/raichu-064-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Lightning Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T23:04:41Z
   Vendor: Pokémon
@@ -4007,6 +3958,27 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/noivern-ex-153-193-scarlet-violet-paldea-evolved?variant=43786254385305)
     Availability: Not Available
     Price: $1.75 CAD
+- [Paldean Tauros (218/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/paldean-tauros-218-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Fightning Rarity: Illustration Rare Retreat cost: Colorless,Colorless
+  Updated: 2026-04-08T18:40:21Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497621.jpg?v=1766143593
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/paldean-tauros-218-193-scarlet-violet-paldea-evolved?variant=43786254549145)
+    Availability: Available
+    Price: $21.05 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/paldean-tauros-218-193-scarlet-violet-paldea-evolved?variant=43786254614681)
+    Availability: Not Available
+    Price: $18.95 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/paldean-tauros-218-193-scarlet-violet-paldea-evolved?variant=43786254680217)
+    Availability: Not Available
+    Price: $14.74 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/paldean-tauros-218-193-scarlet-violet-paldea-evolved?variant=43786254876825)
+    Availability: Not Available
+    Price: $9.63 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/paldean-tauros-218-193-scarlet-violet-paldea-evolved?variant=43786255040665)
+    Availability: Not Available
+    Price: $7.58 CAD
 - [Paldean Clodsire ex (130/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/paldean-clodsire-ex-130-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Darkness Rarity: Double Rare Retreat cost: Colorless,Colorless,Colorless
   Updated: 2026-03-04T15:30:58Z
   Vendor: Pokémon
@@ -4173,7 +4145,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Pikachu (62/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/pikachu-062-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Lightning Rarity: Common Retreat cost: Colorless
-  Updated: 2026-04-01T00:06:30Z
+  Updated: 2026-04-03T22:34:37Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -4964,6 +4936,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/murkrow-131-193-scarlet-violet-paldea-evolved?variant=43786264674457)
     Availability: Not Available
     Price: $0.44 CAD
+- [Mismagius (212/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/mismagius-212-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Psychic Rarity: Illustration Rare Retreat cost: Colorless
+  Updated: 2026-04-08T16:03:58Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497615.jpg?v=1766139146
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/mismagius-212-193-scarlet-violet-paldea-evolved?variant=43786264707225)
+    Availability: Available
+    Price: $53.65 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/mismagius-212-193-scarlet-violet-paldea-evolved?variant=43786264739993)
+    Availability: Not Available
+    Price: $48.29 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/mismagius-212-193-scarlet-violet-paldea-evolved?variant=43786264772761)
+    Availability: Not Available
+    Price: $37.56 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/mismagius-212-193-scarlet-violet-paldea-evolved?variant=43786264805529)
+    Availability: Not Available
+    Price: $26.83 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/mismagius-212-193-scarlet-violet-paldea-evolved?variant=43786264838297)
+    Availability: Not Available
+    Price: $18.78 CAD
 - [Mismagius (88/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/mismagius-088-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Psychic Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T21:25:46Z
   Vendor: Pokémon
@@ -5115,26 +5108,26 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Maushold (226/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/maushold-226-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Colorless Rarity: Illustration Rare Retreat cost: Colorless
-  Updated: 2026-04-01T10:04:25Z
+  Updated: 2026-04-02T09:00:30Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497629.jpg?v=1766135774
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/maushold-226-193-scarlet-violet-paldea-evolved?variant=43786266607769)
     Availability: Not Available
-    Price: $94.85 CAD
+    Price: $106.55 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/maushold-226-193-scarlet-violet-paldea-evolved?variant=43786266640537)
     Availability: Available
-    Price: $85.37 CAD
+    Price: $95.90 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/maushold-226-193-scarlet-violet-paldea-evolved?variant=43786266673305)
     Availability: Not Available
-    Price: $66.40 CAD
+    Price: $74.59 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/maushold-226-193-scarlet-violet-paldea-evolved?variant=43786266706073)
     Availability: Not Available
-    Price: $47.43 CAD
+    Price: $53.28 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/maushold-226-193-scarlet-violet-paldea-evolved?variant=43786266738841)
     Availability: Not Available
-    Price: $33.20 CAD
+    Price: $37.29 CAD
 - [Maushold (168/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/maushold-168-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Colorless Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T22:09:47Z
   Vendor: Pokémon
@@ -6546,26 +6539,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Fuecoco (201/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/fuecoco-201-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Fire Rarity: Illustration Rare Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-04-01T10:46:18Z
+  Updated: 2026-04-02T08:42:22Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497604.jpg?v=1766113122
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/fuecoco-201-193-scarlet-violet-paldea-evolved?variant=43786283057305)
     Availability: Available
-    Price: $71.65 CAD
+    Price: $83.25 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/fuecoco-201-193-scarlet-violet-paldea-evolved?variant=43786283090073)
     Availability: Not Available
-    Price: $64.49 CAD
+    Price: $74.93 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/fuecoco-201-193-scarlet-violet-paldea-evolved?variant=43786283122841)
     Availability: Not Available
-    Price: $50.16 CAD
+    Price: $58.28 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/fuecoco-201-193-scarlet-violet-paldea-evolved?variant=43786283155609)
     Availability: Not Available
-    Price: $35.83 CAD
+    Price: $41.63 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/fuecoco-201-193-scarlet-violet-paldea-evolved?variant=43786283188377)
     Availability: Not Available
-    Price: $25.08 CAD
+    Price: $29.14 CAD
 - [Fuecoco (35/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/fuecoco-035-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Fire Rarity: Common Retreat cost: Colorless,Colorless,Colorless
   Updated: 2026-04-01T00:19:09Z
   Vendor: Pokémon
@@ -6861,7 +6854,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Flamigo (170/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/flamigo-170-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Colorless Rarity: Uncommon Retreat cost: Colorless
-  Updated: 2026-03-31T23:42:03Z
+  Updated: 2026-04-03T10:38:17Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -7263,7 +7256,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Delibird (46/193) - SV02 Paldea Evolved](https://www.pokejeux.ca/products/delibird-046-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Water Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T22:53:06Z
+  Updated: 2026-04-03T04:42:58Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -7908,7 +7901,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Ceruledge (98/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/ceruledge-098-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Psychic Rarity: Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T21:40:40Z
+  Updated: 2026-04-02T02:41:26Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -8280,23 +8273,23 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Annihilape ex (242/193) - SV02 Paldea Evolved Holofoil](https://www.pokejeux.ca/products/annihilape-ex-242-193-scarlet-violet-paldea-evolved): Set: Scarlet & Violet: Paldea Evolved Type: Fighting Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T01:05:44Z
+  Updated: 2026-04-02T02:14:45Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/497652.jpg?v=1768532984
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/annihilape-ex-242-193-scarlet-violet-paldea-evolved?variant=43786305437849)
     Availability: Available
-    Price: $8.00 CAD
+    Price: $5.85 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/annihilape-ex-242-193-scarlet-violet-paldea-evolved?variant=43786305503385)
     Availability: Not Available
-    Price: $7.20 CAD
+    Price: $5.27 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/annihilape-ex-242-193-scarlet-violet-paldea-evolved?variant=43786305601689)
     Availability: Not Available
-    Price: $5.60 CAD
+    Price: $4.10 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/annihilape-ex-242-193-scarlet-violet-paldea-evolved?variant=43786305667225)
     Availability: Not Available
-    Price: $4.00 CAD
+    Price: $2.93 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/annihilape-ex-242-193-scarlet-violet-paldea-evolved?variant=43786305732761)
     Availability: Not Available
     Price: $2.80 CAD
@@ -8469,7 +8462,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Chien-Pao ex (30) - SV Scarlet & Violet Promo Cards Holofoil](https://www.pokejeux.ca/products/chien-pao-ex-030-scarlet-violet-black-star-promos): Set: Scarlet & Violet: Black Star Promos Type: Water Rarity: Promo Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T10:53:12Z
+  Updated: 2026-04-05T22:46:47Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -8717,27 +8710,6 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/spidops-009-scarlet-violet-black-star-promos?variant=43786315038873)
     Availability: Not Available
     Price: $1.75 CAD
-- [Miraidon (13) - SV Scarlet & Violet Promo Cards Holofoil](https://www.pokejeux.ca/products/miraidon-013-scarlet-violet-black-star-promos): Set: Scarlet & Violet: Black Star Promos Type: Lightning Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-31T14:32:40Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/490719_0af46d83-5b74-4f8c-b954-9e9bc62e6692.jpg?v=1766138947
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/miraidon-013-scarlet-violet-black-star-promos?variant=43786315235481)
-    Availability: Available
-    Price: $9.95 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/miraidon-013-scarlet-violet-black-star-promos?variant=43786315268249)
-    Availability: Not Available
-    Price: $9.00 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/miraidon-013-scarlet-violet-black-star-promos?variant=43786315301017)
-    Availability: Not Available
-    Price: $7.00 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/miraidon-013-scarlet-violet-black-star-promos?variant=43786315333785)
-    Availability: Not Available
-    Price: $5.00 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/miraidon-013-scarlet-violet-black-star-promos?variant=43786315366553)
-    Availability: Not Available
-    Price: $3.50 CAD
 - [Espathra (10) - SV Scarlet & Violet Promo Cards Holofoil](https://www.pokejeux.ca/products/espathra-010-scarlet-violet-black-star-promos): Set: Scarlet & Violet: Black Star Promos Type: Psychic Rarity: Promo Retreat cost: 0
   Updated: 2026-03-04T15:31:41Z
   Vendor: Pokémon
@@ -8910,14 +8882,14 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Gyarados ex (225/198) - SV01 Scarlet & Violet Base Set Holofoil](https://www.pokejeux.ca/products/gyarados-ex-225-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Water Rarity: Secret Rare Retreat cost: Colorless,Colorless,Colorless,Colorless
-  Updated: 2026-04-01T17:02:34Z
+  Updated: 2026-04-02T08:46:36Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/490083.jpg?v=1766119539
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/gyarados-ex-225-198-scarlet-violet-base-set?variant=43786321068185)
     Availability: Available
-    Price: $13.25 CAD
+    Price: $14.35 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/gyarados-ex-225-198-scarlet-violet-base-set?variant=43786321100953)
     Availability: Not Available
     Price: $11.93 CAD
@@ -8972,18 +8944,39 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/magnezone-ex-226-198-scarlet-violet-base-set?variant=43786324312217)
     Availability: Not Available
     Price: $1.75 CAD
+- [Kirlia (212/198) - SV01 Scarlet & Violet Base Set Holofoil](https://www.pokejeux.ca/products/kirlia-212-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Psychic Rarity: Secret Rare Retreat cost: Colorless
+  Updated: 2026-04-08T18:33:46Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/490072_589b9d95-4d18-47b7-83e1-f32cadb17d00.jpg?v=1766126221
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/kirlia-212-198-scarlet-violet-base-set?variant=43786325262489)
+    Availability: Available
+    Price: $75.05 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/kirlia-212-198-scarlet-violet-base-set?variant=43786325295257)
+    Availability: Not Available
+    Price: $67.55 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/kirlia-212-198-scarlet-violet-base-set?variant=43786325328025)
+    Availability: Not Available
+    Price: $52.54 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/kirlia-212-198-scarlet-violet-base-set?variant=43786325360793)
+    Availability: Not Available
+    Price: $37.53 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/kirlia-212-198-scarlet-violet-base-set?variant=43786325393561)
+    Availability: Not Available
+    Price: $26.27 CAD
 - [Jacq (250/198) - SV01 Scarlet & Violet Base Set Holofoil](https://www.pokejeux.ca/products/jacq-250-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Supporter Rarity: Secret Rare
-  Updated: 2026-04-01T02:20:55Z
+  Updated: 2026-04-02T08:50:53Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/490289_7722ef3e-ca9b-4fff-8d1f-a481f2b7744d.jpg?v=1766124312
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/jacq-250-198-scarlet-violet-base-set?variant=43786325885081)
     Availability: Available
-    Price: $7.40 CAD
+    Price: $6.10 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/jacq-250-198-scarlet-violet-base-set?variant=43786325917849)
     Availability: Not Available
-    Price: $6.66 CAD
+    Price: $5.49 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/jacq-250-198-scarlet-violet-base-set?variant=43786325950617)
     Availability: Not Available
     Price: $5.18 CAD
@@ -9035,6 +9028,27 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/fighting-energy-258-198-scarlet-violet-base-set?variant=43786326835353)
     Availability: Not Available
     Price: $4.79 CAD
+- [Drowzee (210/198) - SV01 Scarlet & Violet Base Set Holofoil](https://www.pokejeux.ca/products/drowzee-210-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Psychic Rarity: Secret Rare Retreat cost: Colorless
+  Updated: 2026-04-07T18:55:47Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/490070_05ca578b-7681-451f-b2bf-78fe9addca54.jpg?v=1768577498
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/drowzee-210-198-scarlet-violet-base-set?variant=43786326868121)
+    Availability: Available
+    Price: $82.65 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/drowzee-210-198-scarlet-violet-base-set?variant=43786326900889)
+    Availability: Not Available
+    Price: $74.39 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/drowzee-210-198-scarlet-violet-base-set?variant=43786326933657)
+    Availability: Not Available
+    Price: $57.86 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/drowzee-210-198-scarlet-violet-base-set?variant=43786326966425)
+    Availability: Not Available
+    Price: $41.33 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/drowzee-210-198-scarlet-violet-base-set?variant=43786326999193)
+    Availability: Not Available
+    Price: $28.93 CAD
 - [Breloom (4/198) - SV01 Scarlet & Violet Base Set](https://www.pokejeux.ca/products/breloom-004-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Grass Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T23:41:57Z
   Vendor: Pokémon
@@ -9092,6 +9106,27 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/banette-ex-229-198-scarlet-violet-base-set?variant=43786327654553)
     Availability: Not Available
     Price: $1.75 CAD
+- [Armarouge (203/198) - SV01 Scarlet & Violet Base Set Holofoil](https://www.pokejeux.ca/products/armarouge-203-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Fire Rarity: Secret Rare Retreat cost: Colorless,Colorless
+  Updated: 2026-04-02T17:15:27Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/490063.jpg?v=1768534699
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/armarouge-203-198-scarlet-violet-base-set?variant=43786328015001)
+    Availability: Available
+    Price: $22.05 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/armarouge-203-198-scarlet-violet-base-set?variant=43786328047769)
+    Availability: Not Available
+    Price: $19.85 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/armarouge-203-198-scarlet-violet-base-set?variant=43786328080537)
+    Availability: Not Available
+    Price: $15.43 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/armarouge-203-198-scarlet-violet-base-set?variant=43786328113305)
+    Availability: Not Available
+    Price: $11.03 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/armarouge-203-198-scarlet-violet-base-set?variant=43786328146073)
+    Availability: Not Available
+    Price: $7.72 CAD
 - [Wormadam () (10) - Prize Pack Series Cards](https://www.pokejeux.ca/products/wormadam-010-172-prize-pack-series-two): Set: Prize Pack Series Two Type: Grass Rarity: Rare Retreat cost: Colorless,Colorless
   Updated: 2026-03-31T21:43:30Z
   Vendor: Pokémon
@@ -10866,7 +10901,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Smoliv (21/198) - SV01 Scarlet & Violet Base Set](https://www.pokejeux.ca/products/smoliv-021-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Grass Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T21:18:26Z
+  Updated: 2026-04-07T05:48:29Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -10974,7 +11009,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Slowbro (43/198) - SV01 Scarlet & Violet Base Set Holofoil](https://www.pokejeux.ca/products/slowbro-043-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Water Rarity: Rare Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-03-31T21:31:52Z
+  Updated: 2026-04-08T07:50:48Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -13407,7 +13442,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Hawlucha (118/198) - SV01 Scarlet & Violet Base Set Holofoil](https://www.pokejeux.ca/products/hawlucha-118-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Fighting Rarity: Rare Retreat cost: Colorless
-  Updated: 2026-03-31T23:29:37Z
+  Updated: 2026-04-03T04:42:58Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -14010,7 +14045,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Flamigo (165/198) - SV01 Scarlet & Violet Base Set](https://www.pokejeux.ca/products/flamigo-165-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Colorless Rarity: Uncommon Retreat cost: Colorless
-  Updated: 2026-03-31T23:50:22Z
+  Updated: 2026-04-03T10:38:17Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -15564,7 +15599,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Alomomola (48/198) - SV01 Scarlet & Violet Base Set](https://www.pokejeux.ca/products/alomomola-048-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Water Rarity: Common Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T22:58:25Z
+  Updated: 2026-04-03T04:43:00Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -15600,7 +15635,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Mimikyu ex (4) - SV Scarlet & Violet Promo Cards Holofoil](https://www.pokejeux.ca/products/mimikyu-ex-004-scarlet-violet-black-star-promos): Set: Scarlet & Violet: Black Star Promos Type: Psychic Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-27T15:21:17Z
+  Updated: 2026-04-05T22:46:47Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -15609,7 +15644,7 @@
     Availability: Available
     Price: $5.00 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/mimikyu-ex-004-scarlet-violet-black-star-promos?variant=43786406723737)
-    Availability: Available
+    Availability: Not Available
     Price: $4.50 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/mimikyu-ex-004-scarlet-violet-black-star-promos?variant=43786406756505)
     Availability: Not Available
@@ -15654,42 +15689,6 @@
     Availability: Not Available
     Price: $0.63 CAD
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/zangoose-146-198-scarlet-violet-base-set?variant=43786408362137)
-    Availability: Not Available
-    Price: $0.44 CAD
-- [Tandemaus (159/198) - SV01 Scarlet & Violet Base Set](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Colorless Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T23:21:04Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/488054_9c2f5239-b18a-4b71-9f9f-6d1af89c591a.jpg?v=1766163217
-  - [Near Mint](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408591513)
-    Availability: Available
-    Price: $0.95 CAD
-  - [Lightly Played](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408624281)
-    Availability: Not Available
-    Price: $0.86 CAD
-  - [Moderately Played](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408657049)
-    Availability: Not Available
-    Price: $0.66 CAD
-  - [Heavily Played](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408689817)
-    Availability: Not Available
-    Price: $0.48 CAD
-  - [Damaged](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408722585)
-    Availability: Not Available
-    Price: $0.33 CAD
-  - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408755353)
-    Availability: Not Available
-    Price: $1.25 CAD
-  - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408788121)
-    Availability: Not Available
-    Price: $1.13 CAD
-  - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408820889)
-    Availability: Not Available
-    Price: $0.88 CAD
-  - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408853657)
-    Availability: Not Available
-    Price: $0.63 CAD
-  - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/tandemaus-159-198-scarlet-violet-base-set?variant=43786408886425)
     Availability: Not Available
     Price: $0.44 CAD
 - [Skiddo (11/198) - SV01 Scarlet & Violet Base Set](https://www.pokejeux.ca/products/skiddo-011-198-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Grass Rarity: Common Retreat cost: Colorless
@@ -16318,7 +16317,7 @@
     Availability: Not Available
     Price: $0.33 CAD
 - [Pikachu V (SWSH285/298) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/pikachu-v-swsh285-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Lightning Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-31T16:20:00Z
+  Updated: 2026-04-08T15:52:06Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -16869,6 +16868,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/ultra-ball-146-159-sword-shield-crown-zenith?variant=43786449584281)
     Availability: Not Available
     Price: $0.44 CAD
+- [Turtwig (GG31/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/turtwig-gg31-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Grass Rarity: Holo Rare Retreat cost: 2
+  Updated: 2026-04-07T18:55:47Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478059_5e822a98-0283-4d0a-b671-c34debbe1751.jpg?v=1766168047
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/turtwig-gg31-gg70-sword-shield-crown-zenith?variant=43786449715353)
+    Availability: Available
+    Price: $15.90 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/turtwig-gg31-gg70-sword-shield-crown-zenith?variant=43786449748121)
+    Availability: Not Available
+    Price: $14.31 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/turtwig-gg31-gg70-sword-shield-crown-zenith?variant=43786449780889)
+    Availability: Not Available
+    Price: $11.13 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/turtwig-gg31-gg70-sword-shield-crown-zenith?variant=43786449813657)
+    Availability: Not Available
+    Price: $7.95 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/turtwig-gg31-gg70-sword-shield-crown-zenith?variant=43786449846425)
+    Availability: Not Available
+    Price: $5.56 CAD
 - [Trekking Shoes (145/159) - Crown Zenith](https://www.pokejeux.ca/products/trekking-shoes-145-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Item Rarity: Uncommon
   Updated: 2026-03-31T22:44:51Z
   Vendor: Pokémon
@@ -17803,23 +17823,23 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Regigigas VSTAR (GG55/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/regigigas-vstar-gg55-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Colorless Rarity: Ultra Rare Retreat cost: 4
-  Updated: 2026-04-01T16:04:45Z
+  Updated: 2026-04-02T09:14:07Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478083_0a1bed27-8994-402e-b2fa-20384cf970c6.jpg?v=1766152030
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/regigigas-vstar-gg55-gg70-sword-shield-crown-zenith?variant=43786460823705)
     Availability: Available
-    Price: $26.70 CAD
+    Price: $28.80 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/regigigas-vstar-gg55-gg70-sword-shield-crown-zenith?variant=43786460856473)
     Availability: Not Available
-    Price: $24.03 CAD
+    Price: $25.92 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/regigigas-vstar-gg55-gg70-sword-shield-crown-zenith?variant=43786460889241)
     Availability: Not Available
-    Price: $18.69 CAD
+    Price: $20.16 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/regigigas-vstar-gg55-gg70-sword-shield-crown-zenith?variant=43786460922009)
     Availability: Not Available
-    Price: $13.35 CAD
+    Price: $14.40 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/regigigas-vstar-gg55-gg70-sword-shield-crown-zenith?variant=43786460954777)
     Availability: Not Available
     Price: $9.34 CAD
@@ -17922,6 +17942,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/rare-candy-141-159-sword-shield-crown-zenith?variant=43786462265497)
     Availability: Not Available
     Price: $0.44 CAD
+- [Raihan (GG65/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/raihan-gg65-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Supporter Rarity: Ultra Rare
+  Updated: 2026-04-07T18:55:48Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478095_1eae2f99-0103-4d09-b8c8-32732ecae1c5.jpg?v=1766150623
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/raihan-gg65-gg70-sword-shield-crown-zenith?variant=43786462560409)
+    Availability: Available
+    Price: $6.70 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/raihan-gg65-gg70-sword-shield-crown-zenith?variant=43786462593177)
+    Availability: Not Available
+    Price: $6.03 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/raihan-gg65-gg70-sword-shield-crown-zenith?variant=43786462625945)
+    Availability: Not Available
+    Price: $4.69 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/raihan-gg65-gg70-sword-shield-crown-zenith?variant=43786462658713)
+    Availability: Not Available
+    Price: $3.35 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/raihan-gg65-gg70-sword-shield-crown-zenith?variant=43786462691481)
+    Availability: Not Available
+    Price: $2.35 CAD
 - [Raihan (140/159) - Crown Zenith Holofoil](https://www.pokejeux.ca/products/raihan-140-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Supporter Rarity: Holo Rare
   Updated: 2026-03-31T23:51:24Z
   Vendor: Pokémon
@@ -17979,6 +18020,27 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/radiant-eternatus-105-159-sword-shield-crown-zenith?variant=43786463248537)
     Availability: Not Available
     Price: $1.75 CAD
+- [Radiant Charizard (20/159) - Crown Zenith Holofoil](https://www.pokejeux.ca/products/radiant-charizard-020-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Fire Rarity: Radiant Rare Retreat cost: Colorless,Colorless,Colorless
+  Updated: 2026-04-03T02:42:42Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478098_4cccaf77-f40d-466a-93f3-9d77a12d8f76.jpg?v=1766150228
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/radiant-charizard-020-159-sword-shield-crown-zenith?variant=43786463314073)
+    Availability: Available
+    Price: $22.35 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/radiant-charizard-020-159-sword-shield-crown-zenith?variant=43786463346841)
+    Availability: Not Available
+    Price: $20.12 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/radiant-charizard-020-159-sword-shield-crown-zenith?variant=43786463379609)
+    Availability: Not Available
+    Price: $16.56 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/radiant-charizard-020-159-sword-shield-crown-zenith?variant=43786463412377)
+    Availability: Not Available
+    Price: $11.83 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/radiant-charizard-020-159-sword-shield-crown-zenith?variant=43786463445145)
+    Availability: Not Available
+    Price: $8.28 CAD
 - [Purrloin (77/159) - Crown Zenith](https://www.pokejeux.ca/products/purrloin-077-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Darkness Rarity: Common Retreat cost: Colorless
   Updated: 2026-03-31T23:11:38Z
   Vendor: Pokémon
@@ -18202,47 +18264,47 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Pikachu (GG30/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/pikachu-gg30-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Lightning Rarity: Holo Rare Retreat cost: 1
-  Updated: 2026-04-01T11:08:54Z
+  Updated: 2026-04-02T09:09:57Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478058_2ed49e8c-d71f-4ef7-bcb1-3fd2bc44aab9.jpg?v=1766145556
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/pikachu-gg30-gg70-sword-shield-crown-zenith?variant=43786465837209)
     Availability: Available
-    Price: $57.20 CAD
+    Price: $71.65 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/pikachu-gg30-gg70-sword-shield-crown-zenith?variant=43786465869977)
     Availability: Not Available
-    Price: $51.48 CAD
+    Price: $64.49 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/pikachu-gg30-gg70-sword-shield-crown-zenith?variant=43786465902745)
     Availability: Not Available
-    Price: $40.04 CAD
+    Price: $50.16 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/pikachu-gg30-gg70-sword-shield-crown-zenith?variant=43786465935513)
     Availability: Not Available
-    Price: $28.60 CAD
+    Price: $35.83 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/pikachu-gg30-gg70-sword-shield-crown-zenith?variant=43786465968281)
     Availability: Not Available
-    Price: $20.02 CAD
+    Price: $25.08 CAD
 - [Pikachu (Secret) (160/159) - Crown Zenith Holofoil](https://www.pokejeux.ca/products/pikachu-160-159-secret-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Lightning Rarity: Secret Rare Retreat cost: 1
-  Updated: 2026-04-01T11:08:56Z
+  Updated: 2026-04-02T09:09:52Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478103_534ead9a-80a1-4305-bf10-2daec3cdae82.jpg?v=1766145697
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/pikachu-160-159-secret-sword-shield-crown-zenith?variant=43786466001049)
     Availability: Available
-    Price: $67.90 CAD
+    Price: $92.80 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/pikachu-160-159-secret-sword-shield-crown-zenith?variant=43786466033817)
     Availability: Not Available
-    Price: $61.11 CAD
+    Price: $83.52 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/pikachu-160-159-secret-sword-shield-crown-zenith?variant=43786466066585)
     Availability: Not Available
-    Price: $47.53 CAD
+    Price: $64.96 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/pikachu-160-159-secret-sword-shield-crown-zenith?variant=43786466099353)
     Availability: Not Available
-    Price: $33.95 CAD
+    Price: $46.40 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/pikachu-160-159-secret-sword-shield-crown-zenith?variant=43786466132121)
     Availability: Not Available
-    Price: $23.77 CAD
+    Price: $32.48 CAD
 - [Pawniard (92/159) - Crown Zenith](https://www.pokejeux.ca/products/pawniard-092-159-92-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Metal Rarity: Common Retreat cost: Colorless
   Updated: 2026-03-31T21:50:56Z
   Vendor: Pokémon
@@ -18460,20 +18522,20 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Mewtwo (59/159) - Crown Zenith Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Psychic Rarity: Holo Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T16:43:10Z
+  Updated: 2026-04-02T09:02:33Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478173.jpg?v=1766138054
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470031513)
     Availability: Available
-    Price: $0.95 CAD
+    Price: $2.05 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470064281)
     Availability: Not Available
-    Price: $0.90 CAD
+    Price: $2.43 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470097049)
     Availability: Not Available
-    Price: $0.70 CAD
+    Price: $1.89 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470129817)
     Availability: Not Available
     Price: $0.50 CAD
@@ -18482,13 +18544,13 @@
     Price: $0.35 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470195353)
     Availability: Not Available
-    Price: $1.25 CAD
+    Price: $2.60 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470228121)
     Availability: Not Available
-    Price: $1.15 CAD
+    Price: $2.34 CAD
   - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470260889)
     Availability: Not Available
-    Price: $0.90 CAD
+    Price: $2.17 CAD
   - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/mewtwo-059-159-sword-shield-crown-zenith?variant=43786470293657)
     Availability: Not Available
     Price: $0.65 CAD
@@ -18532,23 +18594,23 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Melony (GG64/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/melony-gg64-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Supporter Rarity: Ultra Rare
-  Updated: 2026-04-01T00:01:51Z
+  Updated: 2026-04-02T03:03:48Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478093_ef13c04d-0921-4dd4-aa7c-b25f362462f8.jpg?v=1766136661
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/melony-gg64-gg70-sword-shield-crown-zenith?variant=43786471309465)
     Availability: Available
-    Price: $12.00 CAD
+    Price: $9.85 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/melony-gg64-gg70-sword-shield-crown-zenith?variant=43786471342233)
     Availability: Not Available
-    Price: $10.80 CAD
+    Price: $8.87 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/melony-gg64-gg70-sword-shield-crown-zenith?variant=43786471375001)
     Availability: Not Available
-    Price: $8.40 CAD
+    Price: $6.90 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/melony-gg64-gg70-sword-shield-crown-zenith?variant=43786471407769)
     Availability: Not Available
-    Price: $6.00 CAD
+    Price: $4.93 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/melony-gg64-gg70-sword-shield-crown-zenith?variant=43786471440537)
     Availability: Not Available
     Price: $4.20 CAD
@@ -18768,6 +18830,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/luvdisc-035-159-sword-shield-crown-zenith?variant=43786474291353)
     Availability: Not Available
     Price: $0.44 CAD
+- [Lunatone (GG11/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/lunatone-gg11-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Psychic Rarity: Holo Rare Retreat cost: 1
+  Updated: 2026-04-07T18:55:48Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478028.jpg?v=1766131660
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/lunatone-gg11-gg70-sword-shield-crown-zenith?variant=43786474389657)
+    Availability: Available
+    Price: $10.15 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/lunatone-gg11-gg70-sword-shield-crown-zenith?variant=43786474422425)
+    Availability: Not Available
+    Price: $9.14 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/lunatone-gg11-gg70-sword-shield-crown-zenith?variant=43786474455193)
+    Availability: Not Available
+    Price: $7.10 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/lunatone-gg11-gg70-sword-shield-crown-zenith?variant=43786474487961)
+    Availability: Not Available
+    Price: $4.33 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/lunatone-gg11-gg70-sword-shield-crown-zenith?variant=43786474520729)
+    Availability: Not Available
+    Price: $3.03 CAD
 - [Lunatone (62/159) - Crown Zenith](https://www.pokejeux.ca/products/lunatone-062-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Psychic Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T22:06:42Z
   Vendor: Pokémon
@@ -19149,27 +19232,6 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/koffing-075-159-sword-shield-crown-zenith?variant=43786479599769)
     Availability: Not Available
     Price: $0.44 CAD
-- [Keldeo (GG07/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/keldeo-gg07-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Water Rarity: Holo Rare Retreat cost: 1
-  Updated: 2026-03-31T14:59:20Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478024.jpg?v=1766125931
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/keldeo-gg07-gg70-sword-shield-crown-zenith?variant=43786479632537)
-    Availability: Available
-    Price: $22.55 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/keldeo-gg07-gg70-sword-shield-crown-zenith?variant=43786479665305)
-    Availability: Not Available
-    Price: $20.30 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/keldeo-gg07-gg70-sword-shield-crown-zenith?variant=43786479698073)
-    Availability: Not Available
-    Price: $15.80 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/keldeo-gg07-gg70-sword-shield-crown-zenith?variant=43786479730841)
-    Availability: Not Available
-    Price: $11.30 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/keldeo-gg07-gg70-sword-shield-crown-zenith?variant=43786479763609)
-    Availability: Not Available
-    Price: $7.90 CAD
 - [Hop (133/159) - Crown Zenith Holofoil](https://www.pokejeux.ca/products/hop-133-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Supporter Rarity: Holo Rare
   Updated: 2026-03-31T21:45:37Z
   Vendor: Pokémon
@@ -19336,26 +19398,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Hatterene VMAX (GG47/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/hatterene-vmax-gg47-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Psychic Rarity: Ultra Rare Retreat cost: 2
-  Updated: 2026-04-01T00:37:58Z
+  Updated: 2026-04-02T02:46:53Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/478074.jpg?v=1766119859
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/hatterene-vmax-gg47-gg70-sword-shield-crown-zenith?variant=43786482122905)
     Availability: Available
-    Price: $5.60 CAD
+    Price: $9.05 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/hatterene-vmax-gg47-gg70-sword-shield-crown-zenith?variant=43786482155673)
     Availability: Not Available
-    Price: $5.04 CAD
+    Price: $8.15 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/hatterene-vmax-gg47-gg70-sword-shield-crown-zenith?variant=43786482188441)
     Availability: Not Available
-    Price: $3.92 CAD
+    Price: $6.34 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/hatterene-vmax-gg47-gg70-sword-shield-crown-zenith?variant=43786482221209)
     Availability: Not Available
-    Price: $2.80 CAD
+    Price: $4.53 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/hatterene-vmax-gg47-gg70-sword-shield-crown-zenith?variant=43786482253977)
     Availability: Not Available
-    Price: $1.96 CAD
+    Price: $3.17 CAD
 - [Hatterene V (65/159) - Crown Zenith Holofoil](https://www.pokejeux.ca/products/hatterene-v-065-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Psychic Rarity: Ultra Rare Retreat cost: Colorless,Colorless
   Updated: 2026-03-04T15:33:38Z
   Vendor: Pokémon
@@ -20224,7 +20286,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Dunsparce (GG23/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/dunsparce-gg23-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Colorless Rarity: Holo Rare Retreat cost: 1
-  Updated: 2026-03-29T05:02:59Z
+  Updated: 2026-04-08T17:20:19Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -20352,20 +20414,6 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/digging-duo-126-159-sword-shield-crown-zenith?variant=43786495459481)
     Availability: Not Available
     Price: $0.44 CAD
-- [Shining Fates - Mad Party Pin Collection (Polteageist)](https://www.pokejeux.ca/products/shining-fates-mad-party-pin-collection-polteageist): Set: Sword & Shield: Shining Fates Sealed Release Date: 2021-02-19 It's a Mad Party—with Polteageist!Nothing restores the spirits like a proper Mad Party! Share a spot of tea with Polteageist and throw a party like no other with this collection featuring Pokémon TCG: Shining Fates booster packs and an unusual tea break that will speed your Pokémon along on a mad march to victory!The Pokémon TCG: Shining Fates Mad Party Pin Collection (Polteageist) includes:• 1 Foil promo card featuring Polteageist• 1 Bright enamel pin featuring Polteageist• 3 Pokémon TCG: Shining Fates booster packs, each containing 10 cards and 1 basic Energy• A code card for the Pokémon  Card Game OnlineCards vary by pack. Booster pack packaging varies by product.
-  Updated: 2026-03-20T00:16:09Z
-  Vendor: Pokémon
-  Product Type: Pokemon Sealed
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/599ec2f3766c32fe7fad12f46341e3a5605ba55e.jpg?v=1706641996
-  Price: $59.99 CAD
-- [Sword & Shield: Battle Styles - Rapid Strike Urshifu V Box](https://www.pokejeux.ca/products/sword-shield-battle-styles-rapid-strike-urshifu-v-box): Set: Sword & Shield: Battle Styles Sealed Release Date: 2021-03-21 Be Calm and Flow Like Water with Rapid Strike Urshifu V!Sweet little Kubfu has grown wise and dangerous, trained in the Tower of Waters—and now commands ultimate speed and accuracy as Rapid Strike Urshifu V! This Pokémon V watches for the perfect moment, striking again and again! Enhance your collection with this martial arts Pokémon and the Rapid Strike style, and find helpful allies, skilled Trainers, and other treasures in Pokémon TCG booster packs. Strike with precision, and watch all opposition crumble away!The Pokémon TCG: Rapid Strike Urshifu V Box includes:• 1 Foil promo card featuring Rapid Strike Urshifu V• 1 Promo Energy card featuring Rapid Strike Energy• 1 Foil oversize card featuring Rapid Strike Urshifu V• 4 Pokémon TCG Booster Packs • A code card for the Pokémon  Card Game Online(Each Sword & Shield Series and Sun & Moon Series booster pack contains 10 cards and 1 basic Energy. Each XY Series booster pack contains 10 cards.)Cards vary by pack. Booster packs may vary by product.
-  Updated: 2026-03-04T15:33:49Z
-  Vendor: Pokémon
-  Product Type: Pokemon Sealed
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/4acf18360d4d080c5bee1e0ae9af3657ca3eeb54.jpg?v=1706642003
-  Price: $69.99 CAD
 - [Crushing Hammer (125/159) - Crown Zenith](https://www.pokejeux.ca/products/crushing-hammer-125-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Item Rarity: Uncommon
   Updated: 2026-03-31T22:56:11Z
   Vendor: Pokémon
@@ -20610,13 +20658,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/8eda204c6a5655b7f14fa4e8690e2e8d7da78406.jpg?v=1706642053
   Price: $109.99 CAD
-- [Scarlet & Violet: Temporal Forces - Elite Trainer Box (Iron Leaves) (Pokemon Center Exclusive)](https://www.pokejeux.ca/products/scarlet-violet-temporal-forces-elite-trainer-box-iron-leaves-pokemon-center-exclusive): The Pokémon TCG: Scarlet & Violet—Temporal Forces Pokemon Center Elite Trainer Box includes:• 11 Pokémon TCG: Scarlet & Violet—Temporal Forces booster packs• Each booster pack contains 10 cards and 1 Basic Energy. Cards vary by pack.• 1 full-art foil promo card featuring Iron Thorns with a Pokémon Center logo• 1 full-art foil promo card featuring Iron Thorns• 65 card sleeves featuring Iron Leaves• 45 Pokémon TCG Energy cards• A player's guide to the Scarlet & Violet—Temporal Forces expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 2 plastic condition markers• A box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game Live
-  Updated: 2025-10-22T00:09:37Z
-  Vendor: Pokemon
-  Product Type: Elite trainer Box
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/532853.jpg?v=1729730135
-  Price: $299.99 CAD
 - [Champion's Path - Special Pin Collection (Circhester)](https://www.pokejeux.ca/products/champions-path-special-pin-collection-circhester): Your Next Challenge: Defeat the Circhester Gym!When you visit the Gym in Circhester, you'll find either a place of rock-steady resolve, led by Gordie and his Coalossal, or the coldest Gym in the Galar region, led by Melony and her Lapras. Either one is sure to test your skill! Discover the dangers of tackling either Gym—earn your Gym badge, add both Coalossal and Lapras to your own team, and find more surprises in Pokémon TCG: Champion's Path booster packs! Soak up history and defeat your rivals!The Pokémon TCG: Champion's Path Special Pin Collection (Circhester) includes:• 1 Foil card featuring Coalossal• 1 Foil card featuring Lapras• 2 Collector's pins featuring both Circhester Gym logos• 5 Pokémon TCG: Champion's Path booster packs, each containing 10 cards and 1 basic Energy• 1 Code card for the Pokémon  Card Game OnlineCards vary by pack. Booster pack packaging varies by product.
   Updated: 2025-10-22T05:21:17Z
   Vendor: Pokemon
@@ -20661,19 +20702,12 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Scarlet & Violet: Temporal Forces - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-temporal-forces-booster-pack): The ranks of Ancient and Future Pokémon continue to grow! Walking Wake ex breaks free of the past alongside Raging Bolt ex, while Iron Leaves ex delivers high-tech justice with Iron Crown ex. Outside Area Zero, Wugtrio and Farigiraf shift types as Tera Pokémon ex, and Pokémon Trainers everywhere prepare for the return of ACE SPEC cards with uniquely powerful effects. A rupture in time brings wild beasts and cyber visions to battle in the Pokémon TCG: Scarlet & Violet—Temporal Forces expansion!Contains: •1 Pokémon TCG: Scarlet & Violet—Temporal Forces booster pack•Booster pack contains 10 cards and 1 Basic Energy. Cards vary by pack.
-  Updated: 2026-03-14T15:51:57Z
+  Updated: 2026-04-04T20:48:02Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/4bdf2f61-1440-573c-b84f-34ad03222b26.jpg?v=1729730217
-  Price: $12.99 CAD
-- [Scarlet & Violet: Temporal Forces - Elite Trainer Box (Walking Wake) (Pokemon Center Exclusive)](https://www.pokejeux.ca/products/scarlet-violet-temporal-forces-elite-trainer-box-iron-leaves): The ranks of Ancient and Future Pokémon continue to grow! Walking Wake ex breaks free of the past alongside Raging Bolt ex, while Iron Leaves ex delivers high-tech justice with Iron Crown ex. Outside Area Zero, Wugtrio and Farigiraf shift types as Tera Pokémon ex, and Pokémon Trainers everywhere prepare for the return of ACE SPEC cards with uniquely powerful effects. A rupture in time brings wild beasts and cyber visions to battle in the Pokémon TCG: Scarlet & Violet—Temporal Forces expansion!The Pokémon TCG: Scarlet & Violet—Temporal Forces Pokemon Center Elite Trainer Box includes:• 11 Pokémon TCG: Scarlet & Violet—Temporal Forces booster packs• Each booster pack contains 10 cards and 1 Basic Energy. Cards vary by pack.• 1 full-art foil promo card featuring Iron Thorns with a Pokémon Center logo• 1 full-art foil promo card featuring Iron Thorns• 65 card sleeves featuring Iron Leaves• 45 Pokémon TCG Energy cards• A player's guide to the Scarlet & Violet—Temporal Forces expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 2 plastic condition markers• A box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game Live
-  Updated: 2025-10-21T21:26:24Z
-  Vendor: Pokémon
-  Product Type: Pokemon Sealed
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/538775.jpg?v=1729730217
-  Price: $329.99 CAD
+  Price: $14.99 CAD
 - [Bellossom (3/159) - Crown Zenith](https://www.pokejeux.ca/products/bellossom-003-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Grass Rarity: Rare Retreat cost: Colorless
   Updated: 2026-03-31T23:33:37Z
   Vendor: Pokémon
@@ -20782,13 +20816,6 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/baltoy-070-159-sword-shield-crown-zenith?variant=43786513973401)
     Availability: Not Available
     Price: $0.44 CAD
-- [Scarlet & Violet: Paldean Fates - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-paldean-fates-booster-pack): Set: Scarlet & Violet: Paldean Fates Sealed Release Date: 2024-01-26 The spotlight glistens on Shiny Pokémon making their fated return to the Pokémon TCG! Shiny Pikachu blazes the path forward as Tinkaton, Ceruledge, Dondozo, and more than 100 other Shiny Pokémon follow. Meanwhile, Great Tusk and Iron Treads appear as Ancient and Future Pokémon ex, and Charizard, Forretress, and Espathra show off their own unique skills as Shiny Tera Pokémon ex. Shed some light and discover sparkling wonders in the Scarlet & Violet—Paldean Fates expansion!Booster Pack contains 10 cards. (Cards vary by pack)
-  Updated: 2026-03-22T17:14:16Z
-  Vendor: Pokemon
-  Product Type: Booster Pack
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/528038.jpg?v=1706642071
-  Price: $24.99 CAD
 - [Aron (87/159) - Crown Zenith](https://www.pokejeux.ca/products/aron-087-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Metal Rarity: Common Retreat cost: Colorless,Colorless
   Updated: 2026-03-31T21:48:53Z
   Vendor: Pokémon
@@ -20825,13 +20852,6 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/aron-087-159-sword-shield-crown-zenith?variant=43786515120281)
     Availability: Not Available
     Price: $0.44 CAD
-- [Sword & Shield: Vivid Voltage - Alakazam V Box](https://www.pokejeux.ca/products/sword-shield-vivid-voltage-alakazam-v-box): Set: Sword & Shield: Vivid Voltage Sealed Release Date: 2021-01-08 Rule the Mind with Alakazam V!With potent psychic powers and a pair of shining spoons, Alakazam V can outsmart its opponents on the field of battle! The Psi Pokémon's intelligence and memory skills are off the charts, and it's ready to take its place at your side. You'll find the brainy Alakazam V in both playable and display sizes, together with treasures from Pokémon TCG booster packs.The Pokémon TCG: Alakazam V Box includes:• 1 Foil promo card featuring Alakazam V• 1 Foil oversize card featuring Alakazam V• 4 Pokémon TCG booster packs (Each Sword & Shield Series and Sun & Moon Series pack contains 10 cards and 1 basic Energy. Each XY Series pack contains 10 cards.)• A code card for the Pokémon  Card Game OnlineCards vary by pack. Booster packs may vary by product.
-  Updated: 2026-03-04T15:34:01Z
-  Vendor: Pokémon
-  Product Type: Pokemon Sealed
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/31f02eac84d08cfafdeb6833a44d0ab1995b0669.jpg?v=1706642072
-  Price: $69.99 CAD
 - [Absol 76/159 - Crown Zenith Holofoil](https://www.pokejeux.ca/products/absol-076-159-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Darkness Rarity: Holo Rare Retreat cost: Colorless
   Updated: 2026-03-31T22:24:50Z
   Vendor: Pokémon
@@ -20868,8 +20888,15 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/absol-076-159-sword-shield-crown-zenith?variant=43786520592537)
     Availability: Not Available
     Price: $0.44 CAD
+- [Scarlet & Violet: Paradox Rift - Elite Trainer Box (Roaring Moon)](https://www.pokejeux.ca/products/scarlet-violet-paradox-rift-elite-trainer-box-roaring-moon): Set: Scarlet & Violet: Paradox Rift Sealed Release Date: 2023-11-03 Uncover the Anomalies of Area Zero!Dive into the clouds and explore a land that appears to be unbound by time! With ferocious attacks, Ancient Pokémon like Roaring Moon ex and Sandy Shocks ex appear alongside artificial Future Pokémon like Iron Valiant ex and Iron Hands ex. Meanwhile, Garchomp ex, Mewtwo ex, and others Terastallize to gain new types, as Armarouge ex, Gholdengo ex, and more Pokémon ex join the fray. Adventure awaits as timelines collide in the Pokémon TCG: Scarlet & Violet—Paradox Rift expansion!The Pokémon TCG: Scarlet & Violet—Paradox Rift Elite Trainer Box includes:• 9 Pokémon TCG: Scarlet & Violet—Paradox Rift booster packs• 1 full-art foil promo card featuring Scream Tail or Iron Bundle• 65 card sleeves featuring Roaring Moon or Iron Valiant• 45 Pokémon TCG Energy cards• A player's guide to the Scarlet & Violet—Paradox Rift expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 2 plastic condition markers• A box to hold everything, with 4 dividers to keep it organized• A code card for Pokémon  Card Game Live(Each booster pack contains 10 randomly inserted game cards.)Cards vary by pack. Pack and coin may vary by product.
+  Updated: 2026-04-08T17:47:56Z
+  Vendor: Pokémon
+  Product Type: Pokemon Sealed
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/6c573a20-dba2-5d1a-87bc-f36936379d89.png?v=1729730259
+  Price: $179.99 CAD
 - [Scarlet & Violet: 151 - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-151-booster-pack): Gotta Catch 'Em All!Team up with the original first partner Pokémon—Bulbasaur, Charmander, and Squirtle—as a new day dawns in Kanto. This new day ushers in opportunities to reunite with old friends, make new partners, and capture every last one of the original 151. Discover the extraordinary Venusaur ex, Charizard ex, and Blastoise ex in special cards with captivating illustrations, and explore the cities and countryside of a reinvigorated land—you might even find the elusive Mew ex in your travels. New adventures will unfold and new horizons will be revealed in the Scarlet & Violet—151 expansion!• Each Scarlet & Violet: 151 - Booster Pack contains 10 randomly inserted game cards.Cards vary by pack. Pack may vary by product.
-  Updated: 2026-03-31T20:29:58Z
+  Updated: 2026-04-05T21:16:23Z
   Vendor: Pokemon
   Product Type: Booster Pack
   Availability: Available
@@ -20911,7 +20938,7 @@
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/products/f958c8c9-95c2-581a-be8e-e24dcc808cc7.jpg?v=1706642091
   Price: $129.99 CAD
 - [Pokémon 151 Booster Bundle](https://www.pokejeux.ca/products/scarlet-violet-151-booster-bundle): Buy Pokémon Scarlet & Violet 151 Booster Bundle. Features original starters Bulbasaur, Charmander, Squirtle. 6 booster packs. In stock!
-  Updated: 2026-03-28T17:04:01Z
+  Updated: 2026-04-02T04:39:59Z
   Vendor: Pokemon
   Product Type: Booster Bundle
   Availability: Available
@@ -21454,27 +21481,6 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/electrode-088-264-cosmos-holo-sword-shield-fusion-strike?variant=43786781261977)
     Availability: Not Available
     Price: $0.33 CAD
-- [Keldeo (Cosmos Holo) (45/189) - Miscellaneous Cards & Products Holofoil](https://www.pokejeux.ca/products/keldeo-045-189-cosmos-holo-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Water Rarity: Holo Rare Retreat cost: Colorless
-  Updated: 2026-03-31T13:41:52Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/455274.jpg?v=1766125917
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/keldeo-045-189-cosmos-holo-sword-shield-astral-radiance?variant=43786781982873)
-    Availability: Available
-    Price: $1.25 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/keldeo-045-189-cosmos-holo-sword-shield-astral-radiance?variant=43786782015641)
-    Availability: Not Available
-    Price: $1.15 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/keldeo-045-189-cosmos-holo-sword-shield-astral-radiance?variant=43786782048409)
-    Availability: Not Available
-    Price: $0.90 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/keldeo-045-189-cosmos-holo-sword-shield-astral-radiance?variant=43786782081177)
-    Availability: Not Available
-    Price: $0.65 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/keldeo-045-189-cosmos-holo-sword-shield-astral-radiance?variant=43786782113945)
-    Availability: Not Available
-    Price: $0.45 CAD
 - [Arceus VSTAR (Metal Card) (123/172) - Miscellaneous Cards & Products Holofoil](https://www.pokejeux.ca/products/arceus-vstar-123-172-metal-card-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Colorless Rarity: Promo Retreat cost: Colorless,Colorless
   Updated: 2026-03-31T13:35:25Z
   Vendor: Pokémon
@@ -22126,6 +22132,48 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/sunkern-76-115-stamped-ex-unseen-forces?variant=43786790076569)
     Availability: Not Available
     Price: $3.92 CAD
+- [Natu (66/107) - Deoxys Reverse Holofoil](https://www.pokejeux.ca/products/natu-66-107-stamped-ex-deoxys): Set: EX: Deoxys Type: Psychic Rarity: Common Retreat cost: Coloress
+  Updated: 2026-04-02T04:05:06Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/87684_8782eaad-530b-4b6d-a405-a91e2cbd71b4.jpg?v=1766141080
+  - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/natu-66-107-stamped-ex-deoxys?variant=43786791452825)
+    Availability: Not Available
+    Price: $37.70 CAD
+  - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/natu-66-107-stamped-ex-deoxys?variant=43786791485593)
+    Availability: Not Available
+    Price: $33.95 CAD
+  - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/natu-66-107-stamped-ex-deoxys?variant=43786791518361)
+    Availability: Not Available
+    Price: $26.40 CAD
+  - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/natu-66-107-stamped-ex-deoxys?variant=43786791551129)
+    Availability: Available
+    Price: $18.85 CAD
+  - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/natu-66-107-stamped-ex-deoxys?variant=43786791583897)
+    Availability: Not Available
+    Price: $13.20 CAD
+- [Manectric (38/107) - Deoxys Reverse Holofoil](https://www.pokejeux.ca/products/manectric-38-107-stamped-ex-deoxys): Set: EX: Deoxys Type: Lightning Rarity: Uncommon Retreat cost: Colorless
+  Updated: 2026-04-02T04:05:06Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/87155.jpg?v=1766134662
+  - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/manectric-38-107-stamped-ex-deoxys?variant=43786792075417)
+    Availability: Not Available
+    Price: $126.05 CAD
+  - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/manectric-38-107-stamped-ex-deoxys?variant=43786792108185)
+    Availability: Not Available
+    Price: $113.45 CAD
+  - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/manectric-38-107-stamped-ex-deoxys?variant=43786792140953)
+    Availability: Not Available
+    Price: $88.25 CAD
+  - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/manectric-38-107-stamped-ex-deoxys?variant=43786792173721)
+    Availability: Not Available
+    Price: $63.03 CAD
+  - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/manectric-38-107-stamped-ex-deoxys?variant=43786792206489)
+    Availability: Available
+    Price: $44.12 CAD
 - [Larvitar (61/115) - Unseen Forces Reverse Holofoil](https://www.pokejeux.ca/products/larvitar-61-115-stamped-ex-unseen-forces): Set: EX: Unseen Forces Type: Fighting Rarity: Common Retreat cost: Colorless
   Updated: 2026-04-01T00:44:58Z
   Vendor: Pokémon
@@ -22463,7 +22511,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Worker (Full Art) (195/195) - SWSH12 Silver Tempest Holofoil](https://www.pokejeux.ca/products/worker-195-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Supporter Rarity: Ultra Rare
-  Updated: 2026-04-01T11:27:17Z
+  Updated: 2026-04-02T03:40:50Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -22479,10 +22527,10 @@
     Price: $3.50 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/worker-195-195-sword-shield-silver-tempest?variant=43786799612057)
     Availability: Not Available
-    Price: $7.40 CAD
+    Price: $2.50 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/worker-195-195-sword-shield-silver-tempest?variant=43786799644825)
     Availability: Not Available
-    Price: $5.18 CAD
+    Price: $1.75 CAD
 - [Wallace (Secret) (208/195) - SWSH12 Silver Tempest Holofoil](https://www.pokejeux.ca/products/wallace-208-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Supporter Rarity: Secret Rare
   Updated: 2026-03-31T11:48:43Z
   Vendor: Pokémon
@@ -22876,23 +22924,23 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Zeraora VMAX (GG42/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/zeraora-vmax-gg42-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Lightning Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T11:28:27Z
+  Updated: 2026-04-02T09:34:14Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/477062_0beec856-e977-4cbf-b5d4-6e81b0bfbf57.jpg?v=1766175339
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/zeraora-vmax-gg42-gg70-sword-shield-crown-zenith?variant=43786803871897)
     Availability: Not Available
-    Price: $30.60 CAD
+    Price: $33.25 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/zeraora-vmax-gg42-gg70-sword-shield-crown-zenith?variant=43786803904665)
     Availability: Not Available
-    Price: $27.54 CAD
+    Price: $29.93 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/zeraora-vmax-gg42-gg70-sword-shield-crown-zenith?variant=43786803937433)
     Availability: Available
-    Price: $21.42 CAD
+    Price: $23.28 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/zeraora-vmax-gg42-gg70-sword-shield-crown-zenith?variant=43786803970201)
     Availability: Not Available
-    Price: $15.30 CAD
+    Price: $16.63 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/zeraora-vmax-gg42-gg70-sword-shield-crown-zenith?variant=43786804002969)
     Availability: Not Available
     Price: $10.71 CAD
@@ -23974,20 +24022,20 @@
     Availability: Not Available
     Price: $0.35 CAD
 - [Galarian Zapdos V (80) - Prize Pack Series Cards Holofoil](https://www.pokejeux.ca/products/galarian-zapdos-v-080-198-prize-pack-series-one): Set: Prize Pack Series One Type: Fighting Rarity: Ultra Rare Retreat cost: Colorless
-  Updated: 2026-04-01T00:46:58Z
+  Updated: 2026-04-02T02:40:26Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/476036_f2e98cbf-2d36-4b0f-8d7a-b55a2c9ba0e5.jpg?v=1766114062
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/galarian-zapdos-v-080-198-prize-pack-series-one?variant=43786823565465)
     Availability: Available
-    Price: $44.95 CAD
+    Price: $46.45 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/galarian-zapdos-v-080-198-prize-pack-series-one?variant=43786823598233)
     Availability: Not Available
-    Price: $40.46 CAD
+    Price: $41.81 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/galarian-zapdos-v-080-198-prize-pack-series-one?variant=43786823631001)
     Availability: Not Available
-    Price: $31.47 CAD
+    Price: $32.52 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/galarian-zapdos-v-080-198-prize-pack-series-one?variant=43786823663769)
     Availability: Not Available
     Price: $22.48 CAD
@@ -24358,20 +24406,20 @@
     Availability: Not Available
     Price: $2.35 CAD
 - [Sprigatito (1) - SV Scarlet & Violet Promo Cards Holofoil](https://www.pokejeux.ca/products/sprigatito-001-scarlet-violet-black-star-promos): Set: Scarlet & Violet: Black Star Promos Type: Grass Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-31T14:21:18Z
+  Updated: 2026-04-02T03:27:07Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/477184_135fb2ab-e912-45c8-bf58-60ff5ca24f91.jpg?v=1766160472
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/sprigatito-001-scarlet-violet-black-star-promos?variant=43786830807193)
     Availability: Available
-    Price: $15.85 CAD
+    Price: $17.75 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/sprigatito-001-scarlet-violet-black-star-promos?variant=43786830839961)
     Availability: Not Available
-    Price: $14.30 CAD
+    Price: $15.98 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/sprigatito-001-scarlet-violet-black-star-promos?variant=43786830872729)
     Availability: Not Available
-    Price: $11.10 CAD
+    Price: $12.42 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/sprigatito-001-scarlet-violet-black-star-promos?variant=43786830905497)
     Availability: Not Available
     Price: $7.95 CAD
@@ -25069,7 +25117,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Sunflora (Prerelease) (SWSH269/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/sunflora-swsh269-prerelease-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Grass Rarity: Promo Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T11:18:39Z
+  Updated: 2026-04-02T03:29:13Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -25088,7 +25136,7 @@
     Price: $2.50 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/sunflora-swsh269-prerelease-sword-shield-black-star-promos?variant=43786845847705)
     Availability: Not Available
-    Price: $6.30 CAD
+    Price: $1.75 CAD
 - [Swirlix (83/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/swirlix-083-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Psychic Rarity: Common Retreat cost: Colorless
   Updated: 2026-03-31T21:55:11Z
   Vendor: Pokémon
@@ -25560,6 +25608,27 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/cinderace-swsh278-sword-shield-black-star-promos?variant=43786859643033)
     Availability: Not Available
     Price: $1.75 CAD
+- [Altaria (GG19/GG70) - Crown Zenith Galarian Gallery Holofoil](https://www.pokejeux.ca/products/altaria-gg19-gg70-sword-shield-crown-zenith): Set: Sword & Shield: Crown Zenith Type: Dragon Rarity: Secret Rare Retreat cost: 0
+  Updated: 2026-04-08T17:20:19Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/475444.jpg?v=1768532179
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/altaria-gg19-gg70-sword-shield-crown-zenith?variant=43786859970713)
+    Availability: Available
+    Price: $15.00 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/altaria-gg19-gg70-sword-shield-crown-zenith?variant=43786860003481)
+    Availability: Not Available
+    Price: $13.50 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/altaria-gg19-gg70-sword-shield-crown-zenith?variant=43786860036249)
+    Availability: Not Available
+    Price: $10.50 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/altaria-gg19-gg70-sword-shield-crown-zenith?variant=43786860069017)
+    Availability: Not Available
+    Price: $7.50 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/altaria-gg19-gg70-sword-shield-crown-zenith?variant=43786860101785)
+    Availability: Not Available
+    Price: $4.52 CAD
 - [Basic Water Energy (3) - SV01 Scarlet & Violet Base Set](https://www.pokejeux.ca/products/water-energy-003-scarlet-violet-base-set): Set: Scarlet & Violet: Base Set Type: Water Rarity: Common
   Updated: 2026-03-31T21:17:22Z
   Vendor: Pokémon
@@ -25809,7 +25878,7 @@
     Availability: Not Available
     Price: $0.33 CAD
 - [Dedenne (78) - Prize Pack Series Cards](https://www.pokejeux.ca/products/dedenne-078-189-prize-pack-series-one): Set: Prize Pack Series One Type: Psychic Rarity: Uncommon Retreat cost: Colorless
-  Updated: 2026-03-31T21:22:40Z
+  Updated: 2026-04-03T01:09:10Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -25831,10 +25900,10 @@
     Price: $0.49 CAD
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/dedenne-078-189-prize-pack-series-one?variant=43786863968409)
     Availability: Available
-    Price: $3.85 CAD
+    Price: $5.05 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/dedenne-078-189-prize-pack-series-one?variant=43786864001177)
     Availability: Not Available
-    Price: $3.47 CAD
+    Price: $4.55 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/dedenne-078-189-prize-pack-series-one?variant=43786864033945)
     Availability: Not Available
     Price: $2.70 CAD
@@ -25929,7 +25998,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Stunfisk (55/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/stunfisk-055-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Lightning Rarity: Common Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T23:52:30Z
+  Updated: 2026-04-03T04:42:57Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -25950,7 +26019,7 @@
     Availability: Not Available
     Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/stunfisk-055-195-sword-shield-silver-tempest?variant=43786866819225)
-    Availability: Available
+    Availability: Not Available
     Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/stunfisk-055-195-sword-shield-silver-tempest?variant=43786866851993)
     Availability: Not Available
@@ -26694,26 +26763,47 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Rayquaza VMAX (Secret) (TG29/TG30) - SWSH12 Silver Tempest Trainer Gallery Holofoil](https://www.pokejeux.ca/products/rayquaza-vmax-tg29-tg30-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Dragon Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T11:12:11Z
+  Updated: 2026-04-02T09:14:08Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/452048.jpg?v=1766151767
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/rayquaza-vmax-tg29-tg30-sword-shield-silver-tempest?variant=43786877665433)
     Availability: Available
-    Price: $30.90 CAD
+    Price: $35.95 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/rayquaza-vmax-tg29-tg30-sword-shield-silver-tempest?variant=43786877698201)
     Availability: Not Available
-    Price: $27.81 CAD
+    Price: $32.36 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/rayquaza-vmax-tg29-tg30-sword-shield-silver-tempest?variant=43786877730969)
     Availability: Not Available
-    Price: $21.63 CAD
+    Price: $25.17 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/rayquaza-vmax-tg29-tg30-sword-shield-silver-tempest?variant=43786877763737)
     Availability: Not Available
-    Price: $15.45 CAD
+    Price: $17.98 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/rayquaza-vmax-tg29-tg30-sword-shield-silver-tempest?variant=43786877796505)
     Availability: Not Available
-    Price: $10.82 CAD
+    Price: $12.58 CAD
+- [Rapidash (Prerelease) (SWSH270/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/rapidash-swsh270-prerelease-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Fire Rarity: Promo Retreat cost: Colorless
+  Updated: 2026-04-02T15:58:57Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/451845_e025530c-b8ce-4bdf-970a-87c9e54b8285.jpg?v=1766151210
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/rapidash-swsh270-prerelease-sword-shield-black-star-promos?variant=43786878255257)
+    Availability: Available
+    Price: $5.00 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/rapidash-swsh270-prerelease-sword-shield-black-star-promos?variant=43786878288025)
+    Availability: Not Available
+    Price: $4.50 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/rapidash-swsh270-prerelease-sword-shield-black-star-promos?variant=43786878320793)
+    Availability: Not Available
+    Price: $3.50 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/rapidash-swsh270-prerelease-sword-shield-black-star-promos?variant=43786878353561)
+    Availability: Not Available
+    Price: $2.50 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/rapidash-swsh270-prerelease-sword-shield-black-star-promos?variant=43786878386329)
+    Availability: Not Available
+    Price: $1.75 CAD
 - [Rapidash (22/195) - SWSH12 Silver Tempest Holofoil](https://www.pokejeux.ca/products/rapidash-022-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Fire Rarity: Holo Rare Retreat cost: Colorless
   Updated: 2026-03-31T22:50:05Z
   Vendor: Pokémon
@@ -26880,7 +26970,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Pikachu (49/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/pikachu-049-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Lightning Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T21:37:16Z
+  Updated: 2026-04-03T22:34:39Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -27732,26 +27822,26 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Lugia V (Alternate Full Art) (186/195) - SWSH12 Silver Tempest Holofoil](https://www.pokejeux.ca/products/lugia-v-186-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Colorless Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:57:58Z
+  Updated: 2026-04-02T08:57:24Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/451834_722e655c-2307-48cd-9aad-146528d82e6c.jpg?v=1766131479
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/lugia-v-186-195-sword-shield-silver-tempest?variant=43786890051737)
     Availability: Not Available
-    Price: $563.00 CAD
+    Price: $582.80 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/lugia-v-186-195-sword-shield-silver-tempest?variant=43786890084505)
     Availability: Available
-    Price: $506.70 CAD
+    Price: $524.52 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/lugia-v-186-195-sword-shield-silver-tempest?variant=43786890117273)
     Availability: Not Available
-    Price: $394.10 CAD
+    Price: $407.96 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/lugia-v-186-195-sword-shield-silver-tempest?variant=43786890150041)
     Availability: Not Available
-    Price: $281.50 CAD
+    Price: $291.40 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/lugia-v-186-195-sword-shield-silver-tempest?variant=43786890182809)
     Availability: Not Available
-    Price: $197.05 CAD
+    Price: $203.98 CAD
 - [Lopunny (145/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/lopunny-145-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Colorless Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T21:55:09Z
   Vendor: Pokémon
@@ -28470,7 +28560,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Hawlucha (98/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/hawlucha-098-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Fighting Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T22:56:10Z
+  Updated: 2026-04-03T04:42:58Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -28491,7 +28581,7 @@
     Availability: Not Available
     Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/hawlucha-098-195-sword-shield-silver-tempest?variant=43786898997401)
-    Availability: Available
+    Availability: Not Available
     Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/hawlucha-098-195-sword-shield-silver-tempest?variant=43786899030169)
     Availability: Not Available
@@ -28692,20 +28782,20 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Gapejaw Bog (213/195) - SWSH12 Silver Tempest Holofoil](https://www.pokejeux.ca/products/gapejaw-bog-213-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Stadium Rarity: Secret Rare
-  Updated: 2026-03-31T22:42:20Z
+  Updated: 2026-04-02T02:40:27Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/452011.jpg?v=1766114221
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/gapejaw-bog-213-195-sword-shield-silver-tempest?variant=43786901029017)
     Availability: Available
-    Price: $6.65 CAD
+    Price: $5.00 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/gapejaw-bog-213-195-sword-shield-silver-tempest?variant=43786901061785)
     Availability: Not Available
-    Price: $5.99 CAD
+    Price: $4.50 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/gapejaw-bog-213-195-sword-shield-silver-tempest?variant=43786901094553)
     Availability: Not Available
-    Price: $4.66 CAD
+    Price: $3.50 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/gapejaw-bog-213-195-sword-shield-silver-tempest?variant=43786901127321)
     Availability: Not Available
     Price: $3.33 CAD
@@ -29433,13 +29523,13 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Dragonite (131/195) - SWSH12 Silver Tempest Holofoil](https://www.pokejeux.ca/products/dragonite-131-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Dragon Rarity: Holo Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T00:57:29Z
+  Updated: 2026-04-08T07:50:43Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/451784_171e5542-54c7-4a5b-bc21-de838281ae71.jpg?v=1768575894
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/dragonite-131-195-sword-shield-silver-tempest?variant=43786909974681)
-    Availability: Available
+    Availability: Not Available
     Price: $0.95 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/dragonite-131-195-sword-shield-silver-tempest?variant=43786910007449)
     Availability: Not Available
@@ -29469,7 +29559,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Dragonair (130/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/dragonair-130-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Dragon Rarity: Uncommon Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T21:22:41Z
+  Updated: 2026-04-01T23:12:59Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -30246,26 +30336,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Archeops (Prerelease) (SWSH272/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/archeops-swsh272-prerelease-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Colorless Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-31T22:42:42Z
+  Updated: 2026-04-02T15:58:57Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/451847.jpg?v=1768534316
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/archeops-swsh272-prerelease-sword-shield-black-star-promos?variant=43786920886425)
     Availability: Available
-    Price: $53.10 CAD
+    Price: $5.00 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/archeops-swsh272-prerelease-sword-shield-black-star-promos?variant=43786920919193)
     Availability: Not Available
-    Price: $47.79 CAD
+    Price: $4.50 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/archeops-swsh272-prerelease-sword-shield-black-star-promos?variant=43786920951961)
     Availability: Not Available
-    Price: $37.17 CAD
+    Price: $3.50 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/archeops-swsh272-prerelease-sword-shield-black-star-promos?variant=43786920984729)
     Availability: Not Available
-    Price: $26.55 CAD
+    Price: $2.50 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/archeops-swsh272-prerelease-sword-shield-black-star-promos?variant=43786921017497)
     Availability: Not Available
-    Price: $18.59 CAD
+    Price: $1.75 CAD
 - [Archen (146/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/archen-146-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Colorless Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T22:23:37Z
   Vendor: Pokémon
@@ -30546,26 +30636,26 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Lugia VSTAR (139/195) - SWSH12 Silver Tempest Holofoil](https://www.pokejeux.ca/products/lugia-vstar-139-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Colorless Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T15:39:01Z
+  Updated: 2026-04-02T02:58:32Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/451396_1c6e93fa-fe35-4a81-bb9f-a5638c79fe23.jpg?v=1766131495
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/lugia-vstar-139-195-sword-shield-silver-tempest?variant=43786924785817)
     Availability: Available
-    Price: $11.10 CAD
+    Price: $7.70 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/lugia-vstar-139-195-sword-shield-silver-tempest?variant=43786924818585)
     Availability: Not Available
-    Price: $10.00 CAD
+    Price: $6.93 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/lugia-vstar-139-195-sword-shield-silver-tempest?variant=43786924851353)
     Availability: Not Available
-    Price: $7.80 CAD
+    Price: $5.39 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/lugia-vstar-139-195-sword-shield-silver-tempest?variant=43786924884121)
     Availability: Not Available
-    Price: $5.55 CAD
+    Price: $3.85 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/lugia-vstar-139-195-sword-shield-silver-tempest?variant=43786924916889)
     Availability: Not Available
-    Price: $3.90 CAD
+    Price: $2.70 CAD
 - [Candice (152/195) - SWSH12 Silver Tempest](https://www.pokejeux.ca/products/candice-152-195-sword-shield-silver-tempest): Set: Sword & Shield: Silver Tempest Type: Supporter Rarity: Uncommon
   Updated: 2026-03-31T21:18:19Z
   Vendor: Pokémon
@@ -30954,26 +31044,68 @@
     Availability: Not Available
     Price: $2.00 CAD
 - [Charizard VSTAR (SWSH262/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/charizard-vstar-swsh262-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Fire Rarity: Promo Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T09:39:47Z
+  Updated: 2026-04-03T02:42:42Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/285396.jpg?v=1768550010
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/charizard-vstar-swsh262-sword-shield-black-star-promos?variant=43786941268121)
     Availability: Available
-    Price: $16.10 CAD
+    Price: $114.00 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/charizard-vstar-swsh262-sword-shield-black-star-promos?variant=43786941300889)
     Availability: Not Available
-    Price: $14.49 CAD
+    Price: $102.60 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/charizard-vstar-swsh262-sword-shield-black-star-promos?variant=43786941333657)
     Availability: Not Available
-    Price: $11.27 CAD
+    Price: $79.80 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/charizard-vstar-swsh262-sword-shield-black-star-promos?variant=43786941366425)
     Availability: Not Available
-    Price: $8.05 CAD
+    Price: $57.00 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/charizard-vstar-swsh262-sword-shield-black-star-promos?variant=43786941399193)
     Availability: Not Available
-    Price: $5.64 CAD
+    Price: $39.90 CAD
+- [Charizard VMAX (SWSH261/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/charizard-vmax-swsh261-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Fire Rarity: Promo Retreat cost: Colorless,Colorless,Colorless
+  Updated: 2026-04-07T18:55:47Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/285378.jpg?v=1768549988
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/charizard-vmax-swsh261-sword-shield-black-star-promos?variant=43786941464729)
+    Availability: Available
+    Price: $65.05 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/charizard-vmax-swsh261-sword-shield-black-star-promos?variant=43786941497497)
+    Availability: Not Available
+    Price: $58.55 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/charizard-vmax-swsh261-sword-shield-black-star-promos?variant=43786941530265)
+    Availability: Not Available
+    Price: $44.66 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/charizard-vmax-swsh261-sword-shield-black-star-promos?variant=43786941563033)
+    Availability: Not Available
+    Price: $31.90 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/charizard-vmax-swsh261-sword-shield-black-star-promos?variant=43786941595801)
+    Availability: Not Available
+    Price: $22.33 CAD
+- [Charizard V (SWSH260/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/charizard-v-swsh260-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Fire Rarity: Promo Retreat cost: Colorless,Colorless
+  Updated: 2026-04-03T02:42:42Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/285384.jpg?v=1768549965
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/charizard-v-swsh260-sword-shield-black-star-promos?variant=43786941759641)
+    Availability: Available
+    Price: $79.05 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/charizard-v-swsh260-sword-shield-black-star-promos?variant=43786941792409)
+    Availability: Not Available
+    Price: $71.15 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/charizard-v-swsh260-sword-shield-black-star-promos?variant=43786941825177)
+    Availability: Not Available
+    Price: $55.33 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/charizard-v-swsh260-sword-shield-black-star-promos?variant=43786941857945)
+    Availability: Not Available
+    Price: $39.53 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/charizard-v-swsh260-sword-shield-black-star-promos?variant=43786941890713)
+    Availability: Not Available
+    Price: $27.67 CAD
 - [Infernape V (SWSH252/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/infernape-v-swsh252-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Fire Rarity: Promo
   Updated: 2026-03-04T15:39:38Z
   Vendor: Pokémon
@@ -32595,41 +32727,41 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Sableye (70/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Psychic Rarity: Holo Rare Retreat cost: Colorless
-  Updated: 2026-03-31T22:15:04Z
+  Updated: 2026-04-02T03:21:42Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/283946.jpg?v=1766154205
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962108569)
     Availability: Available
-    Price: $4.40 CAD
+    Price: $0.95 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962141337)
     Availability: Not Available
-    Price: $3.96 CAD
+    Price: $0.86 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962174105)
     Availability: Not Available
-    Price: $3.08 CAD
+    Price: $0.66 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962206873)
     Availability: Not Available
-    Price: $2.20 CAD
+    Price: $0.48 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962239641)
     Availability: Not Available
-    Price: $1.54 CAD
+    Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962272409)
     Availability: Available
-    Price: $5.30 CAD
+    Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962305177)
     Availability: Not Available
-    Price: $4.77 CAD
+    Price: $1.13 CAD
   - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962337945)
     Availability: Not Available
-    Price: $3.71 CAD
+    Price: $0.88 CAD
   - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962370713)
     Availability: Not Available
-    Price: $2.65 CAD
+    Price: $0.63 CAD
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/sableye-070-196-sword-shield-lost-origin?variant=43786962403481)
     Availability: Not Available
-    Price: $1.85 CAD
+    Price: $0.44 CAD
 - [Rotom V (58/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/rotom-v-058-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Lightning Rarity: Ultra Rare Retreat cost: Colorless
   Updated: 2026-03-04T15:39:54Z
   Vendor: Pokémon
@@ -33348,26 +33480,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Pikachu (TG05/TG30) - SWSH11 Lost Origin Trainer Gallery Holofoil](https://www.pokejeux.ca/products/pikachu-tg05-tg30-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Lightning Rarity: Secret Rare Retreat cost: Colorless
-  Updated: 2026-04-01T11:08:54Z
+  Updated: 2026-04-02T09:09:52Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284258_8b036131-6782-4731-bc11-44adffc5eb25.jpg?v=1766145708
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/pikachu-tg05-tg30-sword-shield-lost-origin?variant=43786970857625)
     Availability: Not Available
-    Price: $54.35 CAD
+    Price: $65.35 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/pikachu-tg05-tg30-sword-shield-lost-origin?variant=43786970890393)
     Availability: Not Available
-    Price: $48.92 CAD
+    Price: $58.82 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/pikachu-tg05-tg30-sword-shield-lost-origin?variant=43786970923161)
     Availability: Available
-    Price: $38.05 CAD
+    Price: $45.74 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/pikachu-tg05-tg30-sword-shield-lost-origin?variant=43786970955929)
     Availability: Not Available
-    Price: $27.18 CAD
+    Price: $32.68 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/pikachu-tg05-tg30-sword-shield-lost-origin?variant=43786970988697)
     Availability: Not Available
-    Price: $19.02 CAD
+    Price: $22.87 CAD
 - [Pidgeot V (137/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/pidgeot-v-137-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Colorless Rarity: Ultra Rare Retreat cost: Colorless
   Updated: 2026-03-04T15:39:59Z
   Vendor: Pokémon
@@ -33755,6 +33887,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/mr-mime-067-196-sword-shield-lost-origin?variant=43786976723097)
     Availability: Not Available
     Price: $0.44 CAD
+- [Miss Fortune Sisters (Full Art) (194/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/miss-fortune-sisters-194-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Supporter Rarity: Ultra Rare
+  Updated: 2026-04-08T19:41:14Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284147_a9bad55e-4393-4f84-a633-09e616238929.jpg?v=1766139200
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/miss-fortune-sisters-194-196-sword-shield-lost-origin?variant=43786976919705)
+    Availability: Available
+    Price: $5.00 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/miss-fortune-sisters-194-196-sword-shield-lost-origin?variant=43786976952473)
+    Availability: Not Available
+    Price: $4.50 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/miss-fortune-sisters-194-196-sword-shield-lost-origin?variant=43786976985241)
+    Availability: Not Available
+    Price: $3.50 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/miss-fortune-sisters-194-196-sword-shield-lost-origin?variant=43786977018009)
+    Availability: Not Available
+    Price: $3.35 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/miss-fortune-sisters-194-196-sword-shield-lost-origin?variant=43786977050777)
+    Availability: Not Available
+    Price: $2.34 CAD
 - [Miss Fortune Sisters (164/196) - SWSH11 Lost Origin](https://www.pokejeux.ca/products/miss-fortune-sisters-164-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Supporter Rarity: Uncommon
   Updated: 2026-03-31T21:52:03Z
   Vendor: Pokémon
@@ -33864,26 +34017,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Mew VMAX (Secret) (TG30/TG30) - SWSH11 Lost Origin Trainer Gallery Holofoil](https://www.pokejeux.ca/products/mew-vmax-tg30-tg30-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Psychic Rarity: Secret Rare Retreat cost: 0
-  Updated: 2026-04-01T11:02:33Z
+  Updated: 2026-04-02T09:02:30Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284303.jpg?v=1766137967
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/mew-vmax-tg30-tg30-sword-shield-lost-origin?variant=43786978459801)
     Availability: Available
-    Price: $36.70 CAD
+    Price: $46.05 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/mew-vmax-tg30-tg30-sword-shield-lost-origin?variant=43786978492569)
     Availability: Not Available
-    Price: $33.03 CAD
+    Price: $41.45 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/mew-vmax-tg30-tg30-sword-shield-lost-origin?variant=43786978525337)
     Availability: Not Available
-    Price: $25.69 CAD
+    Price: $32.24 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/mew-vmax-tg30-tg30-sword-shield-lost-origin?variant=43786978558105)
     Availability: Not Available
-    Price: $18.35 CAD
+    Price: $23.03 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/mew-vmax-tg30-tg30-sword-shield-lost-origin?variant=43786978590873)
     Availability: Not Available
-    Price: $12.85 CAD
+    Price: $16.12 CAD
 - [Meditite (99/196) - SWSH11 Lost Origin](https://www.pokejeux.ca/products/meditite-099-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Fighting Rarity: Common Retreat cost: Colorless
   Updated: 2026-04-01T00:23:55Z
   Vendor: Pokémon
@@ -34494,7 +34647,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Lost City (161/196) - SWSH11 Lost Origin](https://www.pokejeux.ca/products/lost-city-161-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Stadium Rarity: Uncommon
-  Updated: 2026-03-31T23:17:02Z
+  Updated: 2026-04-02T02:57:28Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -34516,19 +34669,19 @@
     Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/lost-city-161-196-sword-shield-lost-origin?variant=43786985275545)
     Availability: Available
-    Price: $6.00 CAD
+    Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/lost-city-161-196-sword-shield-lost-origin?variant=43786985308313)
     Availability: Not Available
-    Price: $5.40 CAD
+    Price: $1.13 CAD
   - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/lost-city-161-196-sword-shield-lost-origin?variant=43786985341081)
     Availability: Not Available
-    Price: $4.20 CAD
+    Price: $0.88 CAD
   - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/lost-city-161-196-sword-shield-lost-origin?variant=43786985373849)
     Availability: Not Available
-    Price: $3.00 CAD
+    Price: $0.63 CAD
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/lost-city-161-196-sword-shield-lost-origin?variant=43786985406617)
     Availability: Not Available
-    Price: $2.10 CAD
+    Price: $0.44 CAD
 - [Litwick (24/196) - SWSH11 Lost Origin](https://www.pokejeux.ca/products/litwick-024-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Fire Rarity: Common Retreat cost: Colorless
   Updated: 2026-03-31T21:45:47Z
   Vendor: Pokémon
@@ -35247,23 +35400,23 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Hisuian Zoroark VSTAR  (Secret) (213/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/hisuian-zoroark-vstar-213-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Colorless Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T00:24:55Z
+  Updated: 2026-04-02T02:47:57Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284168_88d6497f-4f3d-44eb-8ce2-44d363fc65a5.jpg?v=1766121228
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/hisuian-zoroark-vstar-213-196-sword-shield-lost-origin?variant=43786993074329)
     Availability: Available
-    Price: $6.95 CAD
+    Price: $9.20 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/hisuian-zoroark-vstar-213-196-sword-shield-lost-origin?variant=43786993107097)
     Availability: Not Available
-    Price: $6.26 CAD
+    Price: $8.28 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/hisuian-zoroark-vstar-213-196-sword-shield-lost-origin?variant=43786993139865)
     Availability: Not Available
-    Price: $4.87 CAD
+    Price: $6.44 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/hisuian-zoroark-vstar-213-196-sword-shield-lost-origin?variant=43786993172633)
     Availability: Not Available
-    Price: $3.48 CAD
+    Price: $4.60 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/hisuian-zoroark-vstar-213-196-sword-shield-lost-origin?variant=43786993205401)
     Availability: Not Available
     Price: $2.43 CAD
@@ -35397,7 +35550,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Hisuian Goodra VSTAR (136/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/hisuian-goodra-vstar-136-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Dragon Rarity: Ultra Rare Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-03-04T15:40:14Z
+  Updated: 2026-04-08T18:48:00Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -36563,27 +36716,6 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/dewgong-034-196-sword-shield-lost-origin?variant=43787009163417)
     Availability: Not Available
     Price: $0.44 CAD
-- [Delphox V (Full Art) (173/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/delphox-v-173-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Fire Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-03-05T22:45:39Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284115_4595702c-593a-4c46-bb03-6ce0e83f8bea.jpg?v=1768572133
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/delphox-v-173-196-sword-shield-lost-origin?variant=43787009196185)
-    Availability: Available
-    Price: $5.00 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/delphox-v-173-196-sword-shield-lost-origin?variant=43787009228953)
-    Availability: Not Available
-    Price: $4.50 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/delphox-v-173-196-sword-shield-lost-origin?variant=43787009261721)
-    Availability: Not Available
-    Price: $3.50 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/delphox-v-173-196-sword-shield-lost-origin?variant=43787009294489)
-    Availability: Not Available
-    Price: $2.50 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/delphox-v-173-196-sword-shield-lost-origin?variant=43787009327257)
-    Availability: Not Available
-    Price: $1.75 CAD
 - [Delphox V (27/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/delphox-v-027-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Fire Rarity: Ultra Rare Retreat cost: Colorless,Colorless
   Updated: 2026-03-04T15:40:24Z
   Vendor: Pokémon
@@ -36699,38 +36831,38 @@
     Availability: Not Available
     Price: $5.39 CAD
 - [Cresselia (74/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Psychic Rarity: Holo Rare Retreat cost: Colorless
-  Updated: 2026-03-31T22:08:45Z
+  Updated: 2026-04-02T02:25:29Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/283953_153e7214-b562-416c-a3b1-28ec0ace3855.jpg?v=1768565856
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010637977)
     Availability: Available
-    Price: $4.05 CAD
+    Price: $0.95 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010670745)
     Availability: Not Available
-    Price: $3.65 CAD
+    Price: $0.86 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010703513)
     Availability: Not Available
-    Price: $2.83 CAD
+    Price: $0.66 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010736281)
     Availability: Not Available
-    Price: $2.03 CAD
+    Price: $0.48 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010769049)
     Availability: Not Available
-    Price: $1.42 CAD
+    Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010801817)
     Availability: Available
-    Price: $3.85 CAD
+    Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010834585)
     Availability: Available
-    Price: $3.47 CAD
+    Price: $1.13 CAD
   - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010867353)
     Availability: Not Available
-    Price: $2.70 CAD
+    Price: $0.88 CAD
   - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010900121)
     Availability: Not Available
-    Price: $1.93 CAD
+    Price: $0.63 CAD
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/cresselia-074-196-sword-shield-lost-origin?variant=43787010932889)
     Availability: Not Available
     Price: $1.35 CAD
@@ -36807,26 +36939,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Colress's Experiment (Full Art) (190/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/colresss-experiment-190-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Supporter Rarity: Ultra Rare
-  Updated: 2026-03-31T23:33:41Z
+  Updated: 2026-04-02T02:24:25Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284142.jpg?v=1768563477
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/colresss-experiment-190-196-sword-shield-lost-origin?variant=43787011981465)
     Availability: Available
-    Price: $15.20 CAD
+    Price: $5.00 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/colresss-experiment-190-196-sword-shield-lost-origin?variant=43787012014233)
     Availability: Not Available
-    Price: $13.68 CAD
+    Price: $4.50 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/colresss-experiment-190-196-sword-shield-lost-origin?variant=43787012047001)
     Availability: Not Available
-    Price: $10.64 CAD
+    Price: $3.50 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/colresss-experiment-190-196-sword-shield-lost-origin?variant=43787012079769)
     Availability: Not Available
-    Price: $7.60 CAD
+    Price: $2.50 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/colresss-experiment-190-196-sword-shield-lost-origin?variant=43787012112537)
     Availability: Not Available
-    Price: $5.32 CAD
+    Price: $1.75 CAD
 - [Colress's Experiment (155/196) - SWSH11 Lost Origin](https://www.pokejeux.ca/products/colresss-experiment-155-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Supporter Rarity: Uncommon
   Updated: 2026-03-31T22:30:00Z
   Vendor: Pokémon
@@ -37401,7 +37533,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Barbaracle (107/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/barbaracle-107-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Fighting Rarity: Holo Rare Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-03-31T22:56:08Z
+  Updated: 2026-04-05T21:18:31Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -37515,26 +37647,26 @@
     Availability: Not Available
     Price: $2.50 CAD
 - [Arezu (Full Art) (189/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/arezu-189-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Supporter Rarity: Ultra Rare
-  Updated: 2026-04-01T00:30:18Z
+  Updated: 2026-04-02T02:14:42Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284141.jpg?v=1768534486
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/arezu-189-196-sword-shield-lost-origin?variant=43787019485337)
     Availability: Available
-    Price: $11.15 CAD
+    Price: $6.65 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/arezu-189-196-sword-shield-lost-origin?variant=43787019518105)
     Availability: Not Available
-    Price: $10.04 CAD
+    Price: $5.99 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/arezu-189-196-sword-shield-lost-origin?variant=43787019550873)
     Availability: Not Available
-    Price: $7.81 CAD
+    Price: $4.66 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/arezu-189-196-sword-shield-lost-origin?variant=43787019583641)
     Availability: Not Available
-    Price: $5.58 CAD
+    Price: $3.33 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/arezu-189-196-sword-shield-lost-origin?variant=43787019616409)
     Availability: Not Available
-    Price: $3.90 CAD
+    Price: $2.33 CAD
 - [Arezu (153/196) - SWSH11 Lost Origin](https://www.pokejeux.ca/products/arezu-153-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Supporter Rarity: Uncommon
   Updated: 2026-03-31T21:26:53Z
   Vendor: Pokémon
@@ -37680,17 +37812,17 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Aerodactyl VSTAR (Secret) (199/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/aerodactyl-vstar-199-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Fighting Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T14:30:40Z
+  Updated: 2026-04-02T08:23:29Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/284154.jpg?v=1768529887
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/aerodactyl-vstar-199-196-sword-shield-lost-origin?variant=43787027120281)
     Availability: Available
-    Price: $23.50 CAD
+    Price: $22.75 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/aerodactyl-vstar-199-196-sword-shield-lost-origin?variant=43787027153049)
     Availability: Not Available
-    Price: $21.15 CAD
+    Price: $20.48 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/aerodactyl-vstar-199-196-sword-shield-lost-origin?variant=43787027185817)
     Availability: Not Available
     Price: $16.45 CAD
@@ -37848,27 +37980,6 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/eiscue-v-055-192-holiday-calendar-sword-shield-rebel-clash?variant=43787129356441)
     Availability: Not Available
     Price: $1.75 CAD
-- [Delibird (Holiday Calendar) (32/198) - Miscellaneous Cards & Products Holofoil](https://www.pokejeux.ca/products/delibird-032-198-holiday-calendar-sword-shield-chilling-reign): Set: Sword & Shield: Chilling Reign Type: Water Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-04T15:40:37Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/283287.jpg?v=1768571920
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/delibird-032-198-holiday-calendar-sword-shield-chilling-reign?variant=43787133747353)
-    Availability: Not Available
-    Price: $5.00 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/delibird-032-198-holiday-calendar-sword-shield-chilling-reign?variant=43787133780121)
-    Availability: Available
-    Price: $4.50 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/delibird-032-198-holiday-calendar-sword-shield-chilling-reign?variant=43787133812889)
-    Availability: Not Available
-    Price: $3.50 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/delibird-032-198-holiday-calendar-sword-shield-chilling-reign?variant=43787133845657)
-    Availability: Not Available
-    Price: $2.50 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/delibird-032-198-holiday-calendar-sword-shield-chilling-reign?variant=43787133878425)
-    Availability: Not Available
-    Price: $1.75 CAD
 - [Ajin: Demi-Human Vol.1](https://www.pokejeux.ca/products/ajin-demi-human-vol-1): One of the top- manga in Japan today, having sold more than 600,000 since March 2013, will see its English debut on comic book shelves in 2014. Demi-Human combines super-natural themes with sci-fi action for a very modern tale that should compete with most popular current manga and comic titles. High school student Kei Nagai is killed in a traffic accident, but immediately revives to learn that he may not be human at all. Instead, he may be a Demi-Human, a mysterious almost immortal being blessed with amazing super-human abilities. Scared, he runs away, and is aided in his escape from society by his friend Kai. Unfortunately for Kei, the manhunt is on and he will soon be caught within a conflict between mankind and other Demi-Humans as they prepare to fight for global supremacy. UPC: 9781939130846
   Updated: 2025-10-22T15:00:21Z
   Vendor: Universal Distribution
@@ -38010,7 +38121,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Lapras (6/15) - McDonalds Promos 2022](https://www.pokejeux.ca/products/lapras-6-15-mcdonalds-promos-match-battle): Set: McDonald's Promos: Match Battle Type: Water Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-04T15:40:43Z
+  Updated: 2026-04-08T15:52:03Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -38136,7 +38247,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Mirage Gate (163/196) - SWSH11 Lost Origin](https://www.pokejeux.ca/products/mirage-gate-163-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Item Rarity: Uncommon
-  Updated: 2026-03-31T21:50:56Z
+  Updated: 2026-04-02T03:05:55Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -38158,19 +38269,19 @@
     Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/mirage-gate-163-196-sword-shield-lost-origin?variant=43787293065369)
     Availability: Not Available
-    Price: $5.40 CAD
+    Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/mirage-gate-163-196-sword-shield-lost-origin?variant=43787293098137)
     Availability: Not Available
-    Price: $4.86 CAD
+    Price: $1.13 CAD
   - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/mirage-gate-163-196-sword-shield-lost-origin?variant=43787293130905)
     Availability: Not Available
-    Price: $3.78 CAD
+    Price: $0.88 CAD
   - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/mirage-gate-163-196-sword-shield-lost-origin?variant=43787293163673)
     Availability: Not Available
-    Price: $2.70 CAD
+    Price: $0.63 CAD
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/mirage-gate-163-196-sword-shield-lost-origin?variant=43787293196441)
     Availability: Not Available
-    Price: $1.89 CAD
+    Price: $0.44 CAD
 - [Kingdra (37/196) - SWSH11 Lost Origin Holofoil](https://www.pokejeux.ca/products/kingdra-037-196-sword-shield-lost-origin): Set: Sword & Shield: Lost Origin Type: Water Rarity: Holo Rare Retreat cost: Colorless
   Updated: 2026-03-31T21:40:33Z
   Vendor: Pokémon
@@ -38312,28 +38423,28 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Bidoof (Peelable Ditto) (59/078) - Pokemon GO Reverse Holofoil](https://www.pokejeux.ca/products/bidoof-059-078-peelable-ditto-pokemon-go): Set: Pokémon GO Type: Colorless Rarity: Common Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:33:24Z
+  Updated: 2026-04-02T08:14:59Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/277788_0c3a15a4-8571-4157-aaf7-c761839c52b2.jpg?v=1768540002
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/bidoof-059-078-peelable-ditto-pokemon-go?variant=43787356864665)
     Availability: Available
-    Price: $23.20 CAD
+    Price: $30.80 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/bidoof-059-078-peelable-ditto-pokemon-go?variant=43787356897433)
     Availability: Not Available
-    Price: $20.88 CAD
+    Price: $27.72 CAD
   - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/bidoof-059-078-peelable-ditto-pokemon-go?variant=43787356930201)
     Availability: Not Available
-    Price: $16.24 CAD
+    Price: $21.56 CAD
   - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/bidoof-059-078-peelable-ditto-pokemon-go?variant=43787356962969)
     Availability: Not Available
-    Price: $16.25 CAD
+    Price: $15.40 CAD
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/bidoof-059-078-peelable-ditto-pokemon-go?variant=43787356995737)
     Availability: Not Available
-    Price: $11.40 CAD
+    Price: $10.78 CAD
 - [Mewtwo V (SWSH229/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/mewtwo-v-swsh229-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Psychic Rarity: Promo Retreat cost: Fighting [-30]
-  Updated: 2026-04-01T11:02:32Z
+  Updated: 2026-04-02T03:04:49Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -38343,16 +38454,16 @@
     Price: $10.10 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/mewtwo-v-swsh229-sword-shield-black-star-promos?variant=43787357946009)
     Availability: Not Available
-    Price: $4.50 CAD
+    Price: $9.09 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/mewtwo-v-swsh229-sword-shield-black-star-promos?variant=43787357978777)
     Availability: Not Available
-    Price: $3.50 CAD
+    Price: $7.07 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/mewtwo-v-swsh229-sword-shield-black-star-promos?variant=43787358011545)
     Availability: Not Available
-    Price: $2.50 CAD
+    Price: $5.05 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/mewtwo-v-swsh229-sword-shield-black-star-promos?variant=43787358044313)
     Availability: Not Available
-    Price: $1.75 CAD
+    Price: $3.53 CAD
 - [Zapdos (29/078) - Pokemon GO Holofoil](https://www.pokejeux.ca/products/zapdos-029-078-pokemon-go): Set: Pokémon GO Type: Lightning Rarity: Holo Rare Retreat cost: Colorless,Colorless
   Updated: 2026-03-31T21:33:59Z
   Vendor: Pokémon
@@ -39356,17 +39467,17 @@
     Availability: Not Available
     Price: $0.50 CAD
 - [Commander's Sphere [The Lord of the Rings: Tales of Middle-Earth Commander]](https://www.pokejeux.ca/products/commanders-sphere-the-lord-of-the-rings-tales-of-middle-earth-commander): Set: The Lord of the Rings: Tales of Middle-Earth Commander Type: Artifact Rarity: Common Cost: {3} T: Add one mana of any color in your commander's color identity.Sacrifice Commander's Sphere: Draw a card. "The Ñoldor, perhaps Fëanor himself, wrought the palantíri in days so long ago that the time cannot be measured in years." —Gandalf
-  Updated: 2026-03-21T09:42:27Z
+  Updated: 2026-04-08T17:42:23Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/6620b4a3-fa33-4bd7-9180-314919d8ea2a.png?v=1757586729
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/6620b4a3-fa33-4bd7-9180-314919d8ea2a.png?v=1775192392
   - [Near Mint](https://www.pokejeux.ca/products/commanders-sphere-the-lord-of-the-rings-tales-of-middle-earth-commander?variant=43787530993817)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/commanders-sphere-the-lord-of-the-rings-tales-of-middle-earth-commander?variant=43787531026585)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/commanders-sphere-the-lord-of-the-rings-tales-of-middle-earth-commander?variant=43787531059353)
     Availability: Not Available
     Price: $0.38 CAD
@@ -39440,17 +39551,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Fell the Mighty [The Lord of the Rings: Tales of Middle-Earth Commander]](https://www.pokejeux.ca/products/fell-the-mighty-the-lord-of-the-rings-tales-of-middle-earth-commander): Set: The Lord of the Rings: Tales of Middle-Earth Commander Type: Sorcery Rarity: Rare Cost: {4}{W} Destroy all creatures with power greater than target creature's power. "There we sat high up above the floods and watched the drowning of Isengard." —Pippin
-  Updated: 2026-03-21T02:40:40Z
+  Updated: 2026-04-08T19:22:44Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/4c0b7345-7f42-4264-a7cb-733280326aca_90276da5-bc4e-4032-9bbc-5e61f29662a4.png?v=1749588875
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/4c0b7345-7f42-4264-a7cb-733280326aca.png?v=1775465105
   - [Near Mint](https://www.pokejeux.ca/products/fell-the-mighty-the-lord-of-the-rings-tales-of-middle-earth-commander?variant=43787538956441)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/fell-the-mighty-the-lord-of-the-rings-tales-of-middle-earth-commander?variant=43787538989209)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/fell-the-mighty-the-lord-of-the-rings-tales-of-middle-earth-commander?variant=43787539021977)
     Availability: Not Available
     Price: $0.38 CAD
@@ -39461,11 +39572,11 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Dawn of Hope [The Lord of the Rings: Tales of Middle-Earth Commander]](https://www.pokejeux.ca/products/dawn-of-hope-the-lord-of-the-rings-tales-of-middle-earth-commander): Set: The Lord of the Rings: Tales of Middle-Earth Commander Type: Enchantment Rarity: Rare Cost: {1}{W} Whenever you gain life, you may pay 2. If you do, draw a card.3W: Create a 1/1 white Soldier creature  with lifelink. "Hope he rekindled, and in hope ended; over death, over dread, over doom lifted out of loss, out of life, unto long glory." —*Eulogy to Théoden*
-  Updated: 2026-04-01T09:19:46Z
+  Updated: 2026-04-03T16:46:59Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/08033756-5fee-49c1-a968-9ed3e70cd571.png?v=1757814354
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/08033756-5fee-49c1-a968-9ed3e70cd571_2e3b73be-70c3-4c91-afb5-41090a607c22.png?v=1775234819
   - [Near Mint](https://www.pokejeux.ca/products/dawn-of-hope-the-lord-of-the-rings-tales-of-middle-earth-commander?variant=43787539480729)
     Availability: Available
     Price: $0.95 CAD
@@ -39770,17 +39881,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Dreadful as the Storm [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/dreadful-as-the-storm-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Instant Rarity: Common Cost: {2}{U} Target creature has base power and toughness 5/5 until end of turn. The Ring tempts you. "I shall not be dark, but beautiful and terrible as the Morning and the Night! All shall love me and despair!"
-  Updated: 2026-03-21T00:25:30Z
+  Updated: 2026-04-08T18:23:21Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b6e0b4ff-85b5-485f-a78f-1a58bb343238.png?v=1756107665
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b6e0b4ff-85b5-485f-a78f-1a58bb343238_dfe71cea-25ea-4de8-84ba-b2b0671ed883.png?v=1775392715
   - [Near Mint](https://www.pokejeux.ca/products/dreadful-as-the-storm-the-lord-of-the-rings-tales-of-middle-earth?variant=43787547476121)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/dreadful-as-the-storm-the-lord-of-the-rings-tales-of-middle-earth?variant=43787547508889)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/dreadful-as-the-storm-the-lord-of-the-rings-tales-of-middle-earth?variant=43787547541657)
     Availability: Not Available
     Price: $0.38 CAD
@@ -39795,7 +39906,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/dreadful-as-the-storm-the-lord-of-the-rings-tales-of-middle-earth?variant=43787547672729)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/dreadful-as-the-storm-the-lord-of-the-rings-tales-of-middle-earth?variant=43787547705497)
     Availability: Not Available
     Price: $0.38 CAD
@@ -39806,17 +39917,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Deceive the Messenger [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/deceive-the-messenger-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Instant Rarity: Common Cost: {U} Target creature gets -3/-0 until end of turn.Amass Orcs 1. (Put a +1/+1 counter on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature  first.) "Tell Gandalf that he must seek my aid at once." —Saruman
-  Updated: 2026-03-21T01:12:44Z
+  Updated: 2026-04-08T18:02:33Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b2984bc6-7c12-46e4-8dd3-b23e29a7a7ec.png?v=1757645565
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b2984bc6-7c12-46e4-8dd3-b23e29a7a7ec.png?v=1775238206
   - [Near Mint](https://www.pokejeux.ca/products/deceive-the-messenger-the-lord-of-the-rings-tales-of-middle-earth?variant=43787548000409)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/deceive-the-messenger-the-lord-of-the-rings-tales-of-middle-earth?variant=43787548033177)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/deceive-the-messenger-the-lord-of-the-rings-tales-of-middle-earth?variant=43787548065945)
     Availability: Not Available
     Price: $0.38 CAD
@@ -39831,7 +39942,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/deceive-the-messenger-the-lord-of-the-rings-tales-of-middle-earth?variant=43787548197017)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/deceive-the-messenger-the-lord-of-the-rings-tales-of-middle-earth?variant=43787548229785)
     Availability: Not Available
     Price: $0.38 CAD
@@ -39842,11 +39953,11 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Captain of Umbar [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/captain-of-umbar-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Human Pirate Rarity: Common Cost: {2}{U} 1, T: Draw a card, then discard a card. "There is a great fleet drawing near to the mouths of Anduin, manned by the Corsairs of Umbar in the South. They have long ceased to fear the might of Gondor." —Beregond
-  Updated: 2026-03-21T10:59:35Z
+  Updated: 2026-04-02T08:57:22Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/c222577d-a3c7-41d9-b11b-62065bdb98ef_04d28653-3c65-4140-9afe-6b65e73aceb9.png?v=1749497817
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/c222577d-a3c7-41d9-b11b-62065bdb98ef_ab1ee1b2-af86-4303-a997-75756396d372.png?v=1775120242
   - [Near Mint](https://www.pokejeux.ca/products/captain-of-umbar-the-lord-of-the-rings-tales-of-middle-earth?variant=43787548426393)
     Availability: Available
     Price: $0.95 CAD
@@ -39986,17 +40097,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Cirith Ungol Patrol [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/cirith-ungol-patrol-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Orc Soldier Rarity: Common Cost: {4}{B} 1, T, Sacrifice another creature: Draw a card, then create a Food . (It's an artifact with "2, T, Sacrifice this artifact: You gain 3 life.") "Spies feared on Stairs. Double vigilance. Patrol to head of Stairs." —Shagrat's orders
-  Updated: 2026-03-21T07:25:44Z
+  Updated: 2026-04-08T17:33:46Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/7cd03837-37cc-4f6c-8e22-e3b0ff635462_6c8dc218-1135-47da-94c0-de4ab5a3d52b.png?v=1755281073
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/7cd03837-37cc-4f6c-8e22-e3b0ff635462.png?v=1775132695
   - [Near Mint](https://www.pokejeux.ca/products/cirith-ungol-patrol-the-lord-of-the-rings-tales-of-middle-earth?variant=43787552194713)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/cirith-ungol-patrol-the-lord-of-the-rings-tales-of-middle-earth?variant=43787552227481)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/cirith-ungol-patrol-the-lord-of-the-rings-tales-of-middle-earth?variant=43787552260249)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40011,7 +40122,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/cirith-ungol-patrol-the-lord-of-the-rings-tales-of-middle-earth?variant=43787552391321)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/cirith-ungol-patrol-the-lord-of-the-rings-tales-of-middle-earth?variant=43787552424089)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40454,7 +40565,7 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Fog on the Barrow-Downs [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/fog-on-the-barrow-downs-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Enchantment — Aura Rarity: Common Cost: {2}{W} Enchant creatureEnchanted creature is a Spirit and can't attack or block. (It loses all other creature types.) "Cold be hand and heart and bone, and cold be sleep under stone: never more to wake on stony bed, never, till the Sun fails and the Moon is dead."
-  Updated: 2026-03-21T08:38:22Z
+  Updated: 2026-04-08T19:42:19Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
@@ -40464,7 +40575,7 @@
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/fog-on-the-barrow-downs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787559108761)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/fog-on-the-barrow-downs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787559141529)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40479,7 +40590,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/fog-on-the-barrow-downs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787559272601)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/fog-on-the-barrow-downs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787559305369)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40526,17 +40637,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Esquire of the King [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/esquire-of-the-king-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Human Soldier Rarity: Common Cost: {W} 4W, T: Creatures you control get +1/+1 until end of turn. This ability costs 2 less to activate if you control a legendary creature. "Where now the horse and the rider? Where is the horn that was blowing? Where is the helm and the hauberk, and the bright hair flowing?" —Lament for the Rohirrim
-  Updated: 2026-03-21T04:10:50Z
+  Updated: 2026-04-08T18:57:06Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/caa6dded-ab08-43d0-b2fb-008854582cba.png?v=1757718581
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/caa6dded-ab08-43d0-b2fb-008854582cba_ec000d1c-dc69-4b83-b453-df5fbb0acdd1.png?v=1775433592
   - [Near Mint](https://www.pokejeux.ca/products/esquire-of-the-king-the-lord-of-the-rings-tales-of-middle-earth?variant=43787560386713)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/esquire-of-the-king-the-lord-of-the-rings-tales-of-middle-earth?variant=43787560419481)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/esquire-of-the-king-the-lord-of-the-rings-tales-of-middle-earth?variant=43787560452249)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40551,7 +40662,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/esquire-of-the-king-the-lord-of-the-rings-tales-of-middle-earth?variant=43787560583321)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/esquire-of-the-king-the-lord-of-the-rings-tales-of-middle-earth?variant=43787560616089)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40634,17 +40745,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Erebor Flamesmith [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/erebor-flamesmith-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Dwarf Artificer Rarity: Common Cost: {1}{R} Whenever you cast an instant or sorcery spell, Erebor Flamesmith deals 1 damage to each opponent. "We make good armor and keen swords, but we cannot again make mail or blade to match those that our fathers made before the dragon came." — Gloin
-  Updated: 2026-03-20T22:24:38Z
+  Updated: 2026-04-08T18:55:00Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/552730c5-e3a6-468f-91b2-82c272dda400.png?v=1756105655
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/552730c5-e3a6-468f-91b2-82c272dda400_2a0ed0a9-0f0c-44f6-830b-790ad152defc.png?v=1775429641
   - [Near Mint](https://www.pokejeux.ca/products/erebor-flamesmith-the-lord-of-the-rings-tales-of-middle-earth?variant=43787561697433)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/erebor-flamesmith-the-lord-of-the-rings-tales-of-middle-earth?variant=43787561730201)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/erebor-flamesmith-the-lord-of-the-rings-tales-of-middle-earth?variant=43787561762969)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40659,7 +40770,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/erebor-flamesmith-the-lord-of-the-rings-tales-of-middle-earth?variant=43787561894041)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/erebor-flamesmith-the-lord-of-the-rings-tales-of-middle-earth?variant=43787561926809)
     Availability: Not Available
     Price: $0.60 CAD
@@ -40706,17 +40817,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Escape from Orthanc [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/escape-from-orthanc-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Instant Rarity: Common Cost: {W} Target creature gets +1/+3 and gains flying until end of turn. Untap it. "How far can you bear me?" asked Gandalf. "Many leagues," said Gwaihir, "but not to the ends of the earth. I was sent to bear tidings, not burdens."
-  Updated: 2026-03-21T01:47:11Z
+  Updated: 2026-04-08T18:56:00Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f4ff3330-dcca-4435-87e7-871be91a68b0_6e0474b7-8c1b-4c46-9674-35248b95ed2f.png?v=1754932027
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f4ff3330-dcca-4435-87e7-871be91a68b0.png?v=1775432451
   - [Near Mint](https://www.pokejeux.ca/products/escape-from-orthanc-the-lord-of-the-rings-tales-of-middle-earth?variant=43787562614937)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/escape-from-orthanc-the-lord-of-the-rings-tales-of-middle-earth?variant=43787562647705)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/escape-from-orthanc-the-lord-of-the-rings-tales-of-middle-earth?variant=43787562680473)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40731,7 +40842,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/escape-from-orthanc-the-lord-of-the-rings-tales-of-middle-earth?variant=43787562811545)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/escape-from-orthanc-the-lord-of-the-rings-tales-of-middle-earth?variant=43787562844313)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40778,11 +40889,11 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Chance-Met Elves [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/chance-met-elves-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Elf Warrior Rarity: Common Cost: {2}{G} Whenever you scry, put a +1/+1 counter on Chance-Met Elves. This ability triggers only once each turn. "It is said, 'Go not to the Elves for counsel, for they will say both no and yes." —Frodo.
-  Updated: 2026-03-21T10:37:42Z
+  Updated: 2026-04-02T10:48:53Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/0aa57431-39e2-4152-8a30-1c1e8faef153_85a34cc3-923c-4b83-b963-16b8b5d566d9.png?v=1757566351
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/0aa57431-39e2-4152-8a30-1c1e8faef153.png?v=1775126933
   - [Near Mint](https://www.pokejeux.ca/products/chance-met-elves-the-lord-of-the-rings-tales-of-middle-earth?variant=43787563532441)
     Availability: Available
     Price: $0.95 CAD
@@ -40814,17 +40925,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Errand-Rider of Gondor [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/errand-rider-of-gondor-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Human Soldier Rarity: Common Cost: {2}{W} When Errand-Rider of Gondor enters the battlefield, draw a card. Then if you don't control a legendary creature, put a card from your hand on the bottom of your library. "Gondor is in great need. Lord Denethor asks for all your strength and all your speed, lest Gondor fall at last."
-  Updated: 2026-03-21T00:44:16Z
+  Updated: 2026-04-08T18:55:08Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/d3f990e7-54a3-4893-8510-645b2065447b.png?v=1757718595
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/d3f990e7-54a3-4893-8510-645b2065447b_ee4acb16-cd1b-4f4a-9d28-92d4db0ed8d6.png?v=1775430816
   - [Near Mint](https://www.pokejeux.ca/products/errand-rider-of-gondor-the-lord-of-the-rings-tales-of-middle-earth?variant=43787563958425)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/errand-rider-of-gondor-the-lord-of-the-rings-tales-of-middle-earth?variant=43787563991193)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/errand-rider-of-gondor-the-lord-of-the-rings-tales-of-middle-earth?variant=43787564023961)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40839,7 +40950,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/errand-rider-of-gondor-the-lord-of-the-rings-tales-of-middle-earth?variant=43787564155033)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/errand-rider-of-gondor-the-lord-of-the-rings-tales-of-middle-earth?variant=43787564187801)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40850,17 +40961,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Enraged Huorn [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/enraged-huorn-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Treefolk Rarity: Common Cost: {4}{G} TrampleWhen Enraged Huorn enters the battlefield, the Ring tempts you. "They stand watching endlessly over the trees. It is difficult to see them moving, but they can move very quickly if they are angry." —Merry
-  Updated: 2026-03-21T09:26:47Z
+  Updated: 2026-04-08T18:51:54Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/a9b48836-6d37-46eb-8c41-a3eeecc72ae1_3aed07a6-7a51-435a-80e2-ec87fab88472.png?v=1757857650
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/a9b48836-6d37-46eb-8c41-a3eeecc72ae1_e576884b-9e96-4907-b738-e2baa0e83c77.png?v=1775424249
   - [Near Mint](https://www.pokejeux.ca/products/enraged-huorn-the-lord-of-the-rings-tales-of-middle-earth?variant=43787564908697)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/enraged-huorn-the-lord-of-the-rings-tales-of-middle-earth?variant=43787564941465)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/enraged-huorn-the-lord-of-the-rings-tales-of-middle-earth?variant=43787564974233)
     Availability: Not Available
     Price: $0.38 CAD
@@ -40875,7 +40986,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/enraged-huorn-the-lord-of-the-rings-tales-of-middle-earth?variant=43787565105305)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/enraged-huorn-the-lord-of-the-rings-tales-of-middle-earth?variant=43787565138073)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41174,17 +41285,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Faramir, Field Commander (Showcase Ring Frame) [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/faramir-field-commander-showcase-ring-frame-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Legendary Creature — Human Soldier Rarity: Uncommon Cost: {3}{W} At the beginning of your end step, if a creature died under your control this turn, draw a card.Whenever the Ring tempts you, if you chose a creature other than Faramir, Field Commander as your Ring-bearer, create a 1/1 white Human Soldier creature .
-  Updated: 2026-03-21T01:45:48Z
+  Updated: 2026-04-08T19:14:50Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/008b953a-da2b-4c30-9424-6d6e3e938251.png?v=1757724093
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/008b953a-da2b-4c30-9424-6d6e3e938251.png?v=1775455756
   - [Near Mint](https://www.pokejeux.ca/products/faramir-field-commander-showcase-ring-frame-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576279193)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/faramir-field-commander-showcase-ring-frame-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576311961)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/faramir-field-commander-showcase-ring-frame-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576344729)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41199,7 +41310,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/faramir-field-commander-showcase-ring-frame-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576475801)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/faramir-field-commander-showcase-ring-frame-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576508569)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41210,17 +41321,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Faramir, Field Commander [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/faramir-field-commander-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Legendary Creature — Human Soldier Rarity: Uncommon Cost: {3}{W} At the beginning of your end step, if a creature died under your control this turn, draw a card.Whenever the Ring tempts you, if you chose a creature other than Faramir, Field Commander as your Ring-bearer, create a 1/1 white Human Soldier creature . "A chance for Faramir, Captain of Gondor, to show his quality."
-  Updated: 2026-03-21T09:36:12Z
+  Updated: 2026-04-08T19:14:51Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/17c2250a-9af1-40de-9f09-7e8c7daec520.png?v=1755281806
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/17c2250a-9af1-40de-9f09-7e8c7daec520.png?v=1775455799
   - [Near Mint](https://www.pokejeux.ca/products/faramir-field-commander-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576705177)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/faramir-field-commander-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576737945)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/faramir-field-commander-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576770713)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41235,7 +41346,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/faramir-field-commander-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576934553)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/faramir-field-commander-the-lord-of-the-rings-tales-of-middle-earth?variant=43787576967321)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41318,17 +41429,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Fall of Cair Andros [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/fall-of-cair-andros-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Enchantment Rarity: Rare Cost: {2}{R} Whenever a creature an opponent controls is dealt excess noncombat damage, amass Orcs X, where X is that excess damage. (Put X +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature  first.)7R: Fall of Cair Andros deals 7 damage to target creature.
-  Updated: 2026-03-20T23:07:53Z
+  Updated: 2026-04-08T19:12:45Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/354b4623-50a0-41f1-ad1e-7dd6ac3852df_539eef9f-569a-4e0e-a1f8-e3ba8358b1b1.png?v=1757889442
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/354b4623-50a0-41f1-ad1e-7dd6ac3852df_a7b37817-a2ac-489c-bf62-4c602b420917.png?v=1775453299
   - [Near Mint](https://www.pokejeux.ca/products/fall-of-cair-andros-the-lord-of-the-rings-tales-of-middle-earth?variant=43787578343577)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/fall-of-cair-andros-the-lord-of-the-rings-tales-of-middle-earth?variant=43787578376345)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/fall-of-cair-andros-the-lord-of-the-rings-tales-of-middle-earth?variant=43787578409113)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41343,7 +41454,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/fall-of-cair-andros-the-lord-of-the-rings-tales-of-middle-earth?variant=43787578540185)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/fall-of-cair-andros-the-lord-of-the-rings-tales-of-middle-earth?variant=43787578572953)
     Availability: Not Available
     Price: $0.60 CAD
@@ -41498,17 +41609,17 @@
     Availability: Not Available
     Price: $0.50 CAD
 - [Elrond, Master of Healing [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/elrond-master-of-healing-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Legendary Creature — Elf Noble Rarity: Rare Cost: {2}{G}{U} Whenever you scry, put a +1/+1 counter on each of up to X target creatures, where X is the number of cards looked at while scrying this way.Whenever a creature you control with a +1/+1 counter on it becomes the target of a spell or ability an opponent controls, you may draw a card.
-  Updated: 2026-03-20T22:19:20Z
+  Updated: 2026-04-08T18:42:15Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/d26ffb2c-f7a5-4a4f-9b99-c8de9dfd49da_340c758a-a09c-4c03-bc40-54b2e4693730.png?v=1749909034
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/d26ffb2c-f7a5-4a4f-9b99-c8de9dfd49da_97c9c753-50e8-4831-9ce2-facabc5c3fc9.png?v=1775405762
   - [Near Mint](https://www.pokejeux.ca/products/elrond-master-of-healing-the-lord-of-the-rings-tales-of-middle-earth?variant=43787581325465)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/elrond-master-of-healing-the-lord-of-the-rings-tales-of-middle-earth?variant=43787581358233)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/elrond-master-of-healing-the-lord-of-the-rings-tales-of-middle-earth?variant=43787581391001)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41523,7 +41634,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/elrond-master-of-healing-the-lord-of-the-rings-tales-of-middle-earth?variant=43787581522073)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/elrond-master-of-healing-the-lord-of-the-rings-tales-of-middle-earth?variant=43787581554841)
     Availability: Not Available
     Price: $0.60 CAD
@@ -41606,17 +41717,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Denethor, Ruling Steward [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/denethor-ruling-steward-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Legendary Creature — Human Noble Rarity: Uncommon Cost: {1}{W}{B} At the beginning of your end step, if a creature died under your control this turn, create a 1/1 white Human Soldier creature .2, Sacrifice another creature: Each opponent loses 1 life and you gain 1 life. "Much must be risked in war."
-  Updated: 2026-03-21T00:04:05Z
+  Updated: 2026-04-08T18:05:20Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/fa8654cf-431c-427b-b78f-0e48f6007e9e.png?v=1757575835
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/fa8654cf-431c-427b-b78f-0e48f6007e9e_8e84617b-4c97-44a5-8c97-ca0cfa7847e9.png?v=1775349151
   - [Near Mint](https://www.pokejeux.ca/products/denethor-ruling-steward-the-lord-of-the-rings-tales-of-middle-earth?variant=43787582865561)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/denethor-ruling-steward-the-lord-of-the-rings-tales-of-middle-earth?variant=43787582898329)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/denethor-ruling-steward-the-lord-of-the-rings-tales-of-middle-earth?variant=43787582931097)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41631,7 +41742,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/denethor-ruling-steward-the-lord-of-the-rings-tales-of-middle-earth?variant=43787583062169)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/denethor-ruling-steward-the-lord-of-the-rings-tales-of-middle-earth?variant=43787583094937)
     Availability: Not Available
     Price: $0.38 CAD
@@ -41714,17 +41825,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Eomer, Marshal of Rohan [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/eomer-marshal-of-rohan-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Legendary Creature — Human Knight Rarity: Rare Cost: {2}{R}{R} HasteWhenever one or more other attacking legendary creatures you control die, untap all creatures you control. After this phase, there is an additional combat phase. This ability triggers only once each turn. "Need brooks no delay, yet late is better than never."
-  Updated: 2026-03-31T01:14:21Z
+  Updated: 2026-04-08T18:53:55Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/0bd31ce9-9551-4efe-8bd2-b97d8efbf75e_7a083537-872a-487d-a049-798a84dcb6ba.png?v=1746008564
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/0bd31ce9-9551-4efe-8bd2-b97d8efbf75e_1bc0ea59-5d24-4e65-b5c3-259aa4c4f7e3.png?v=1775427537
   - [Near Mint](https://www.pokejeux.ca/products/eomer-marshal-of-rohan-the-lord-of-the-rings-tales-of-middle-earth?variant=43787585716377)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/eomer-marshal-of-rohan-the-lord-of-the-rings-tales-of-middle-earth?variant=43787585749145)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/eomer-marshal-of-rohan-the-lord-of-the-rings-tales-of-middle-earth?variant=43787585781913)
     Availability: Not Available
     Price: $0.50 CAD
@@ -43838,7 +43949,7 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Forest (271) [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/forest-271-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Basic Land — Forest Rarity: Common ({T}: Add {G}.)
-  Updated: 2026-03-21T02:20:32Z
+  Updated: 2026-04-08T19:49:58Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
@@ -43848,7 +43959,7 @@
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/forest-271-the-lord-of-the-rings-tales-of-middle-earth?variant=43787633852569)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/forest-271-the-lord-of-the-rings-tales-of-middle-earth?variant=43787633885337)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43863,7 +43974,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/forest-271-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634016409)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/forest-271-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634049177)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43874,7 +43985,7 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Forest (270) [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/forest-270-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Basic Land — Forest Rarity: Common ({T}: Add {G}.)
-  Updated: 2026-03-21T06:05:33Z
+  Updated: 2026-04-08T19:50:06Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
@@ -43884,7 +43995,7 @@
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/forest-270-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634245785)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/forest-270-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634278553)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43899,7 +44010,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/forest-270-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634409625)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/forest-270-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634442393)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43910,7 +44021,7 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Foray of Orcs (Borderless Alternate Art) [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/foray-of-orcs-borderless-alternate-art-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Sorcery Rarity: Uncommon Cost: {3}{R} Amass Orcs 2. When you do, Foray of Orcs deals X damage to target creature an opponent controls, where X is the amassed Army's power. (To amass Orcs 2, put two +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature  first.)
-  Updated: 2026-03-21T08:53:45Z
+  Updated: 2026-04-08T19:45:36Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
@@ -43920,7 +44031,7 @@
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/foray-of-orcs-borderless-alternate-art-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634671769)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/foray-of-orcs-borderless-alternate-art-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634704537)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43935,7 +44046,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/foray-of-orcs-borderless-alternate-art-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634835609)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/foray-of-orcs-borderless-alternate-art-the-lord-of-the-rings-tales-of-middle-earth?variant=43787634868377)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43946,7 +44057,7 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Foray of Orcs [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/foray-of-orcs-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Sorcery Rarity: Uncommon Cost: {3}{R} Amass Orcs 2. When you do, Foray of Orcs deals X damage to target creature an opponent controls, where X is the amassed Army's power. (To amass Orcs 2, put two +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature  first.)
-  Updated: 2026-03-21T10:11:14Z
+  Updated: 2026-04-08T19:45:37Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
@@ -43956,7 +44067,7 @@
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/foray-of-orcs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787635130521)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/foray-of-orcs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787635163289)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43971,7 +44082,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/foray-of-orcs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787635294361)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/foray-of-orcs-the-lord-of-the-rings-tales-of-middle-earth?variant=43787635327129)
     Availability: Not Available
     Price: $0.38 CAD
@@ -43982,17 +44093,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Fangorn, Tree Shepherd [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/fangorn-tree-shepherd-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Legendary Creature — Treefolk Rarity: Rare Cost: {4}{G}{G}{G} Treefolk you control have vigilance.Whenever one or more Treefolk you control attack, add twice that much You don't lose unspent green mana as steps and phases end. “I am an Ent. Fangorn is my name according to some, Treebeard others make it.”
-  Updated: 2026-03-20T22:57:45Z
+  Updated: 2026-04-08T19:14:50Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/0fb0f946-2127-4aa3-88ac-9bd2e94d8983_4a106571-4517-43c2-b2c0-0f4c5a288050.png?v=1757627305
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/0fb0f946-2127-4aa3-88ac-9bd2e94d8983_c6b6fb0e-7646-480f-9d4f-d3bf6a5349aa.png?v=1775455400
   - [Near Mint](https://www.pokejeux.ca/products/fangorn-tree-shepherd-the-lord-of-the-rings-tales-of-middle-earth?variant=43787637751961)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/fangorn-tree-shepherd-the-lord-of-the-rings-tales-of-middle-earth?variant=43787637784729)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/fangorn-tree-shepherd-the-lord-of-the-rings-tales-of-middle-earth?variant=43787637817497)
     Availability: Not Available
     Price: $0.38 CAD
@@ -44007,7 +44118,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/fangorn-tree-shepherd-the-lord-of-the-rings-tales-of-middle-earth?variant=43787637948569)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/fangorn-tree-shepherd-the-lord-of-the-rings-tales-of-middle-earth?variant=43787637981337)
     Availability: Not Available
     Price: $0.50 CAD
@@ -44018,17 +44129,17 @@
     Availability: Not Available
     Price: $0.40 CAD
 - [Eastfarthing Farmer [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/eastfarthing-farmer-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Halfling Peasant Rarity: Common Cost: {2}{W} When Eastfarthing Farmer enters the battlefield, create a Food . When you do, target creature you control gets +1/+1 until end of turn for each Food you control. (A Food  is an artifact with “{2}, {T}, Sacrifice this artifact: You gain 3 life.”)
-  Updated: 2026-03-21T02:04:40Z
+  Updated: 2026-04-08T18:32:39Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/26bb65ba-d605-4b79-a700-4a08ec5a90b4_bce938e0-ec26-4a2c-9051-001ba99dc8a7.png?v=1749909264
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/26bb65ba-d605-4b79-a700-4a08ec5a90b4_26e7481f-323b-4ec3-b5a2-7a6f11e59684.png?v=1775399748
   - [Near Mint](https://www.pokejeux.ca/products/eastfarthing-farmer-the-lord-of-the-rings-tales-of-middle-earth?variant=43787638702233)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/eastfarthing-farmer-the-lord-of-the-rings-tales-of-middle-earth?variant=43787638735001)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/eastfarthing-farmer-the-lord-of-the-rings-tales-of-middle-earth?variant=43787638767769)
     Availability: Not Available
     Price: $0.38 CAD
@@ -44043,7 +44154,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/eastfarthing-farmer-the-lord-of-the-rings-tales-of-middle-earth?variant=43787638898841)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/eastfarthing-farmer-the-lord-of-the-rings-tales-of-middle-earth?variant=43787638931609)
     Availability: Not Available
     Price: $0.38 CAD
@@ -44054,17 +44165,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [East-Mark Cavalier [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/east-mark-cavalier-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Human Knight Rarity: Common Cost: {1}{W} VigilanceWhenever East-Mark Cavalier deals damage to a Goblin or Orc, destroy that creature. “The Rohirrim have long been the friends of the people of Gondor, though they are not akin to them.” -Aragorn
-  Updated: 2026-03-21T11:32:51Z
+  Updated: 2026-04-08T18:32:46Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/9be412c0-45d4-4856-a8cf-63a5a822dc5c_1732311d-fc0c-4050-a38a-5af332b3fe44.png?v=1757718558
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/9be412c0-45d4-4856-a8cf-63a5a822dc5c_447747c1-34ae-410c-8522-573d0901c3ae.png?v=1775399716
   - [Near Mint](https://www.pokejeux.ca/products/east-mark-cavalier-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639128217)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/east-mark-cavalier-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639160985)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/east-mark-cavalier-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639193753)
     Availability: Not Available
     Price: $0.38 CAD
@@ -44079,7 +44190,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/east-mark-cavalier-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639324825)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/east-mark-cavalier-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639357593)
     Availability: Not Available
     Price: $0.38 CAD
@@ -44090,17 +44201,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Dunedain Blade [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/dunedain-blade-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Artifact — Equipment Rarity: Common Cost: {1}{W} Equipped creature gets +2/+1.Equip Human {1}Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.) The sword glinted in the westering sun.
-  Updated: 2026-03-21T03:43:53Z
+  Updated: 2026-04-08T18:28:32Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/3d5f92bf-e4e7-487a-834c-964fdd6ad674.png?v=1754932693
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/3d5f92bf-e4e7-487a-834c-964fdd6ad674_e2c8e513-da6b-459c-82a2-eb21ed348958.png?v=1775396806
   - [Near Mint](https://www.pokejeux.ca/products/dunedain-blade-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639586969)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/dunedain-blade-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639619737)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/dunedain-blade-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639652505)
     Availability: Not Available
     Price: $0.38 CAD
@@ -44115,7 +44226,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/dunedain-blade-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639816345)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/dunedain-blade-the-lord-of-the-rings-tales-of-middle-earth?variant=43787639849113)
     Availability: Not Available
     Price: $0.38 CAD
@@ -44126,11 +44237,11 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Dunland Crebain (Borderless Alternate Art) [The Lord of the Rings: Tales of Middle-Earth]](https://www.pokejeux.ca/products/dunland-crebain-borderless-alternate-art-the-lord-of-the-rings-tales-of-middle-earth): Set: The Lord of the Rings: Tales of Middle-Earth Type: Creature — Bird Horror Rarity: Common Cost: {2}{B} FlyingWhen Dunland Crebain enters the battlefield, amass Orcs 2. (Put two +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature  first.)
-  Updated: 2026-04-01T09:31:19Z
+  Updated: 2026-04-05T13:49:45Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f1b90963-2a4c-4e0a-9d00-5d3df258c880.png?v=1757591213
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f1b90963-2a4c-4e0a-9d00-5d3df258c880_ba1b7e1a-e854-409e-babc-af279aaec156.png?v=1775396985
   - [Near Mint](https://www.pokejeux.ca/products/dunland-crebain-borderless-alternate-art-the-lord-of-the-rings-tales-of-middle-earth?variant=43787640045721)
     Availability: Available
     Price: $0.95 CAD
@@ -44790,26 +44901,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Ice Rider Calyrex VMAX (TG15/TG30) - SWSH10 Astral Radiance Trainer Gallery Holofoil](https://www.pokejeux.ca/products/ice-rider-calyrex-vmax-tg15-tg30-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Water Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T01:32:44Z
+  Updated: 2026-04-02T02:50:03Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/272486.jpg?v=1766123087
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/ice-rider-calyrex-vmax-tg15-tg30-sword-shield-astral-radiance?variant=43788060131481)
     Availability: Available
-    Price: $5.95 CAD
+    Price: $9.45 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/ice-rider-calyrex-vmax-tg15-tg30-sword-shield-astral-radiance?variant=43788060164249)
     Availability: Not Available
-    Price: $5.36 CAD
+    Price: $8.50 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/ice-rider-calyrex-vmax-tg15-tg30-sword-shield-astral-radiance?variant=43788060197017)
     Availability: Not Available
-    Price: $4.17 CAD
+    Price: $6.61 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/ice-rider-calyrex-vmax-tg15-tg30-sword-shield-astral-radiance?variant=43788060229785)
     Availability: Not Available
-    Price: $2.98 CAD
+    Price: $4.73 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/ice-rider-calyrex-vmax-tg15-tg30-sword-shield-astral-radiance?variant=43788060262553)
     Availability: Not Available
-    Price: $2.08 CAD
+    Price: $3.31 CAD
 - [Hisuian Overqwil (90/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/hisuian-overqwil-090-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Darkness Rarity: Uncommon Retreat cost: Colorless,Colorless
   Updated: 2026-03-31T21:48:58Z
   Vendor: Pokémon
@@ -44940,7 +45051,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Hisuian Basculegion (44/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/hisuian-basculegion-044-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Water Rarity: Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T23:04:35Z
+  Updated: 2026-04-05T21:18:23Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -45117,7 +45228,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Eevee (SWSH212/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/eevee-swsh212-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Colorless Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-04-01T15:52:22Z
+  Updated: 2026-04-08T15:52:03Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -45369,47 +45480,47 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Arceus V (SWSH204/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/arceus-v-swsh204-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Colorless Rarity: Promo Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:32:23Z
+  Updated: 2026-04-02T08:12:53Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/271837.jpg?v=1768534055
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/arceus-v-swsh204-sword-shield-black-star-promos?variant=43788111806617)
     Availability: Not Available
-    Price: $30.80 CAD
+    Price: $35.55 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/arceus-v-swsh204-sword-shield-black-star-promos?variant=43788111839385)
     Availability: Available
-    Price: $27.72 CAD
+    Price: $31.99 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/arceus-v-swsh204-sword-shield-black-star-promos?variant=43788111872153)
     Availability: Not Available
-    Price: $21.56 CAD
+    Price: $24.88 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/arceus-v-swsh204-sword-shield-black-star-promos?variant=43788111904921)
     Availability: Not Available
-    Price: $15.40 CAD
+    Price: $17.78 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/arceus-v-swsh204-sword-shield-black-star-promos?variant=43788111937689)
     Availability: Not Available
-    Price: $10.78 CAD
+    Price: $12.44 CAD
 - [Radiant Eevee (SWSH230/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/radiant-eevee-swsh230-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Colorless Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-04-01T01:06:47Z
+  Updated: 2026-04-02T09:13:02Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/270724.jpg?v=1766150238
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/radiant-eevee-swsh230-sword-shield-black-star-promos?variant=43788113674393)
     Availability: Available
-    Price: $9.65 CAD
+    Price: $33.90 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/radiant-eevee-swsh230-sword-shield-black-star-promos?variant=43788113707161)
     Availability: Not Available
-    Price: $8.69 CAD
+    Price: $30.51 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/radiant-eevee-swsh230-sword-shield-black-star-promos?variant=43788113739929)
     Availability: Not Available
-    Price: $6.76 CAD
+    Price: $23.73 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/radiant-eevee-swsh230-sword-shield-black-star-promos?variant=43788113772697)
     Availability: Not Available
-    Price: $4.83 CAD
+    Price: $16.95 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/radiant-eevee-swsh230-sword-shield-black-star-promos?variant=43788113805465)
     Availability: Not Available
-    Price: $3.38 CAD
+    Price: $11.86 CAD
 - [Shauna (# Pikachu Stamped) (240/264) - Battle Academy 2022](https://www.pokejeux.ca/products/shauna-240-264-pikachu-stamp-50-battle-academy-2022): Set: Battle Academy 2022 Type: Supporter Rarity: Uncommon
   Updated: 2026-03-04T15:47:18Z
   Vendor: Pokémon
@@ -47144,6 +47255,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/articuno-024-078-pokemon-go?variant=43788182978713)
     Availability: Not Available
     Price: $0.44 CAD
+- [Eevee V (Eevee Stamped) (SWSH065) - Battle Academy 2022 Holofoil](https://www.pokejeux.ca/products/eevee-v-swsh065-eevee-deck-battle-academy-2022): Set: Battle Academy 2022 Type: Colorless Rarity: Promo Retreat cost: Colorless
+  Updated: 2026-04-08T15:15:46Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/268238_966a344c-799d-4937-8964-d834ce635609.jpg?v=1768580851
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/eevee-v-swsh065-eevee-deck-battle-academy-2022?variant=43788183011481)
+    Availability: Available
+    Price: $6.65 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/eevee-v-swsh065-eevee-deck-battle-academy-2022?variant=43788183044249)
+    Availability: Not Available
+    Price: $5.99 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/eevee-v-swsh065-eevee-deck-battle-academy-2022?variant=43788183077017)
+    Availability: Not Available
+    Price: $4.66 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/eevee-v-swsh065-eevee-deck-battle-academy-2022?variant=43788183109785)
+    Availability: Not Available
+    Price: $3.33 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/eevee-v-swsh065-eevee-deck-battle-academy-2022?variant=43788183142553)
+    Availability: Not Available
+    Price: $2.33 CAD
 - [Ariados (7/078) - Pokemon GO](https://www.pokejeux.ca/products/ariados-007-078-pokemon-go): Set: Pokémon GO Type: Grass Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-04-01T00:01:58Z
   Vendor: Pokémon
@@ -47336,47 +47468,47 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Dragonite VSTAR (SWSH236/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/dragonite-vstar-swsh236-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Dragon Rarity: Promo Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T00:44:56Z
+  Updated: 2026-04-02T08:36:54Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/275843_ef1a5ceb-956a-45b4-b8f3-0eb864f8d5dd.jpg?v=1768576267
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/dragonite-vstar-swsh236-sword-shield-black-star-promos?variant=43788185829529)
     Availability: Available
-    Price: $5.00 CAD
+    Price: $7.75 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/dragonite-vstar-swsh236-sword-shield-black-star-promos?variant=43788185862297)
     Availability: Not Available
-    Price: $4.50 CAD
+    Price: $6.98 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/dragonite-vstar-swsh236-sword-shield-black-star-promos?variant=43788185895065)
     Availability: Not Available
-    Price: $3.50 CAD
+    Price: $5.43 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/dragonite-vstar-swsh236-sword-shield-black-star-promos?variant=43788185927833)
     Availability: Not Available
-    Price: $2.50 CAD
+    Price: $3.88 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/dragonite-vstar-swsh236-sword-shield-black-star-promos?variant=43788185960601)
     Availability: Not Available
-    Price: $1.75 CAD
+    Price: $2.80 CAD
 - [Dragonite V (SWSH235/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/dragonite-v-swsh235-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Dragon Rarity: Promo Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T16:37:52Z
+  Updated: 2026-04-02T08:36:54Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/275844.jpg?v=1768576194
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/dragonite-v-swsh235-sword-shield-black-star-promos?variant=43788185993369)
     Availability: Available
-    Price: $5.00 CAD
+    Price: $10.10 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/dragonite-v-swsh235-sword-shield-black-star-promos?variant=43788186026137)
     Availability: Not Available
-    Price: $4.50 CAD
+    Price: $9.09 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/dragonite-v-swsh235-sword-shield-black-star-promos?variant=43788186058905)
     Availability: Not Available
-    Price: $3.50 CAD
+    Price: $7.07 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/dragonite-v-swsh235-sword-shield-black-star-promos?variant=43788186091673)
     Availability: Not Available
-    Price: $2.50 CAD
+    Price: $4.30 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/dragonite-v-swsh235-sword-shield-black-star-promos?variant=43788186124441)
     Availability: Not Available
-    Price: $1.75 CAD
+    Price: $3.01 CAD
 - [DarknessEnergy (Eevee Stamped) ) - Battle Academy 2022](https://www.pokejeux.ca/products/darkness-energy-eevee-deck-battle-academy-2022): Set: Battle Academy 2022 Type: Darkness Rarity: Common
   Updated: 2026-03-04T15:48:28Z
   Vendor: Pokémon
@@ -47585,7 +47717,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Radiant Blastoise (18/078) - Pokemon GO Holofoil](https://www.pokejeux.ca/products/radiant-blastoise-018-078-pokemon-go): Set: Pokémon GO Type: Water Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T11:11:03Z
+  Updated: 2026-04-02T03:17:24Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -47601,33 +47733,33 @@
     Price: $10.92 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/radiant-blastoise-018-078-pokemon-go?variant=43788189237401)
     Availability: Not Available
-    Price: $3.00 CAD
+    Price: $7.80 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/radiant-blastoise-018-078-pokemon-go?variant=43788189270169)
     Availability: Not Available
-    Price: $2.10 CAD
+    Price: $5.46 CAD
 - [Mewtwo V (Alternate Full Art) (72/078) - Pokemon GO Holofoil](https://www.pokejeux.ca/products/mewtwo-v-072-078-pokemon-go): Set: Pokémon GO Type: Psychic Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T13:17:02Z
+  Updated: 2026-04-02T09:02:31Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/274470_192f4655-3678-4228-b057-3103f28613a7.jpg?v=1766138206
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/mewtwo-v-072-078-pokemon-go?variant=43788189663385)
     Availability: Available
-    Price: $89.90 CAD
+    Price: $89.55 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/mewtwo-v-072-078-pokemon-go?variant=43788189696153)
     Availability: Not Available
-    Price: $80.95 CAD
+    Price: $80.60 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/mewtwo-v-072-078-pokemon-go?variant=43788189728921)
     Availability: Not Available
-    Price: $62.95 CAD
+    Price: $62.68 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/mewtwo-v-072-078-pokemon-go?variant=43788189761689)
     Availability: Not Available
-    Price: $44.95 CAD
+    Price: $44.78 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/mewtwo-v-072-078-pokemon-go?variant=43788189794457)
     Availability: Not Available
     Price: $31.50 CAD
 - [Ivysaur (2/078) - Pokemon GO](https://www.pokejeux.ca/products/ivysaur-002-078-pokemon-go): Set: Pokémon GO Type: Grass Rarity: Uncommon Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-03-31T21:58:31Z
+  Updated: 2026-04-04T13:43:59Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -47906,17 +48038,17 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Blastoise (17/078) - Pokemon GO Holofoil](https://www.pokejeux.ca/products/blastoise-017-078-pokemon-go): Set: Pokémon GO Type: Water Rarity: Holo Rare Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-03-31T13:58:22Z
+  Updated: 2026-04-02T08:15:00Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/274453_b00cd343-6931-4a79-a37d-61a7195b29b8.jpg?v=1768541271
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/blastoise-017-078-pokemon-go?variant=43788192612505)
     Availability: Available
-    Price: $0.95 CAD
+    Price: $2.35 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/blastoise-017-078-pokemon-go?variant=43788192645273)
     Availability: Not Available
-    Price: $0.90 CAD
+    Price: $2.12 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/blastoise-017-078-pokemon-go?variant=43788192678041)
     Availability: Not Available
     Price: $0.70 CAD
@@ -47928,10 +48060,10 @@
     Price: $0.35 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/blastoise-017-078-pokemon-go?variant=43788192776345)
     Availability: Available
-    Price: $1.25 CAD
+    Price: $2.60 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/blastoise-017-078-pokemon-go?variant=43788192809113)
     Availability: Not Available
-    Price: $1.15 CAD
+    Price: $2.34 CAD
   - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/blastoise-017-078-pokemon-go?variant=43788192841881)
     Availability: Not Available
     Price: $0.90 CAD
@@ -48067,6 +48199,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/turbo-patch-172-189-pokemon-league-sword-shield-darkness-ablaze?variant=43788195758233)
     Availability: Not Available
     Price: $0.75 CAD
+- [Wyrdeer (SWSH206/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/wyrdeer-swsh206-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Psychic Rarity: Promo Retreat cost: Colorless,Colorless
+  Updated: 2026-04-02T15:58:58Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/273155.jpg?v=1766173967
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/wyrdeer-swsh206-sword-shield-black-star-promos?variant=43788197462169)
+    Availability: Available
+    Price: $5.00 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/wyrdeer-swsh206-sword-shield-black-star-promos?variant=43788197494937)
+    Availability: Not Available
+    Price: $4.50 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/wyrdeer-swsh206-sword-shield-black-star-promos?variant=43788197527705)
+    Availability: Not Available
+    Price: $3.50 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/wyrdeer-swsh206-sword-shield-black-star-promos?variant=43788197560473)
+    Availability: Not Available
+    Price: $2.50 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/wyrdeer-swsh206-sword-shield-black-star-promos?variant=43788197593241)
+    Availability: Not Available
+    Price: $1.75 CAD
 - [Baltoy 2009 (Stephen Silvestro) (60) - World Championship Decks](https://www.pokejeux.ca/products/baltoy-lv-11-60-106-luxdrill-stephen-silvestro-world-championships-2009): Set: World Championships 2009 Type: Fighting Rarity: Common Retreat cost: Colorless
   Updated: 2026-03-31T22:22:31Z
   Vendor: Pokémon
@@ -48563,7 +48716,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Whiscash (36/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/whiscash-036-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Water Rarity: Uncommon Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-03-31T22:48:58Z
+  Updated: 2026-04-03T04:42:57Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -48584,7 +48737,7 @@
     Availability: Not Available
     Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/whiscash-036-189-sword-shield-astral-radiance?variant=43788219515033)
-    Availability: Available
+    Availability: Not Available
     Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/whiscash-036-189-sword-shield-astral-radiance?variant=43788219547801)
     Availability: Not Available
@@ -49807,42 +49960,6 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/regigigas-130-189-sword-shield-astral-radiance?variant=43788232949913)
     Availability: Not Available
     Price: $0.44 CAD
-- [Snorlax (55/078) - Pokemon GO Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go): Set: Pokémon GO Type: Colorless Rarity: Rare Retreat cost: Colorless,Colorless,Colorless,Colorless
-  Updated: 2026-03-31T23:12:49Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/276974.jpg?v=1766159324
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788232982681)
-    Availability: Available
-    Price: $0.95 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233015449)
-    Availability: Not Available
-    Price: $0.86 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233048217)
-    Availability: Not Available
-    Price: $0.66 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233080985)
-    Availability: Not Available
-    Price: $0.48 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233113753)
-    Availability: Not Available
-    Price: $0.33 CAD
-  - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233146521)
-    Availability: Not Available
-    Price: $1.25 CAD
-  - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233179289)
-    Availability: Not Available
-    Price: $1.13 CAD
-  - [Moderately Played Reverse Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233212057)
-    Availability: Not Available
-    Price: $0.88 CAD
-  - [Heavily Played Reverse Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233244825)
-    Availability: Not Available
-    Price: $0.63 CAD
-  - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/snorlax-055-078-pokemon-go?variant=43788233277593)
-    Availability: Not Available
-    Price: $0.44 CAD
 - [Regieleki (51/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/regieleki-051-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Lightning Rarity: Rare Retreat cost: Colorless,Colorless,Colorless
   Updated: 2026-03-31T21:53:08Z
   Vendor: Pokémon
@@ -50009,7 +50126,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Radiant Hawlucha (81/189) - SWSH10 Astral Radiance Holofoil](https://www.pokejeux.ca/products/radiant-hawlucha-081-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Fighting Rarity: Ultra Rare Retreat cost: Colorless
-  Updated: 2026-03-04T15:49:14Z
+  Updated: 2026-04-03T04:42:58Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -50483,26 +50600,26 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Origin Forme Dialga V (Alternate Full Art) (177/189) - SWSH10 Astral Radiance Holofoil](https://www.pokejeux.ca/products/origin-forme-dialga-v-177-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Metal Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:09:46Z
+  Updated: 2026-04-02T09:07:47Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/272427_8a01332d-30b4-4596-a638-27967b3fa184.jpg?v=1766143261
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/origin-forme-dialga-v-177-189-sword-shield-astral-radiance?variant=43788242911385)
     Availability: Available
-    Price: $45.05 CAD
+    Price: $91.60 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/origin-forme-dialga-v-177-189-sword-shield-astral-radiance?variant=43788242944153)
     Availability: Not Available
-    Price: $40.55 CAD
+    Price: $82.44 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/origin-forme-dialga-v-177-189-sword-shield-astral-radiance?variant=43788242976921)
     Availability: Not Available
-    Price: $31.53 CAD
+    Price: $64.12 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/origin-forme-dialga-v-177-189-sword-shield-astral-radiance?variant=43788243009689)
     Availability: Not Available
-    Price: $22.53 CAD
+    Price: $44.83 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/origin-forme-dialga-v-177-189-sword-shield-astral-radiance?variant=43788243042457)
     Availability: Not Available
-    Price: $15.77 CAD
+    Price: $31.38 CAD
 - [Oranguru V (Full Art) (179/189) - SWSH10 Astral Radiance Holofoil](https://www.pokejeux.ca/products/oranguru-v-179-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Colorless Rarity: Ultra Rare Retreat cost: Colorless,Colorless
   Updated: 2026-03-04T15:49:20Z
   Vendor: Pokémon
@@ -51469,6 +51586,27 @@
   - [Damaged Reverse Holofoil](https://www.pokejeux.ca/products/pokestop-068-078-pokemon-go?variant=43788254871705)
     Availability: Not Available
     Price: $0.44 CAD
+- [Hoothoot (TG12/TG30) - SWSH10 Astral Radiance Trainer Gallery Holofoil](https://www.pokejeux.ca/products/hoothoot-tg12-tg30-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Colorless Rarity: Secret Rare Retreat cost: Colorless
+  Updated: 2026-04-07T18:55:48Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/272483.jpg?v=1766122148
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/hoothoot-tg12-tg30-sword-shield-astral-radiance?variant=43788255395993)
+    Availability: Available
+    Price: $6.25 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/hoothoot-tg12-tg30-sword-shield-astral-radiance?variant=43788255428761)
+    Availability: Not Available
+    Price: $5.63 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/hoothoot-tg12-tg30-sword-shield-astral-radiance?variant=43788255461529)
+    Availability: Not Available
+    Price: $4.73 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/hoothoot-tg12-tg30-sword-shield-astral-radiance?variant=43788255494297)
+    Availability: Not Available
+    Price: $2.50 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/hoothoot-tg12-tg30-sword-shield-astral-radiance?variant=43788255527065)
+    Availability: Not Available
+    Price: $1.75 CAD
 - [Hoothoot (120/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/hoothoot-120-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Colorless Rarity: Common Retreat cost: Colorless
   Updated: 2026-03-31T23:45:03Z
   Vendor: Pokémon
@@ -52658,17 +52796,17 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Garchomp V (TG23/TG30) - SWSH10 Astral Radiance Trainer Gallery Holofoil](https://www.pokejeux.ca/products/garchomp-v-tg23-tg30-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Dragon Rarity: Secret Rare
-  Updated: 2026-04-01T02:08:53Z
+  Updated: 2026-04-02T02:41:31Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/272495.jpg?v=1766114552
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/garchomp-v-tg23-tg30-sword-shield-astral-radiance?variant=43788276760729)
     Availability: Available
-    Price: $96.85 CAD
+    Price: $98.20 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/garchomp-v-tg23-tg30-sword-shield-astral-radiance?variant=43788276793497)
     Availability: Not Available
-    Price: $87.16 CAD
+    Price: $88.38 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/garchomp-v-tg23-tg30-sword-shield-astral-radiance?variant=43788276826265)
     Availability: Not Available
     Price: $67.80 CAD
@@ -52793,26 +52931,26 @@
     Availability: Not Available
     Price: $9.22 CAD
 - [Galarian Articuno V (TG16/TG30) - SWSH10 Astral Radiance Trainer Gallery Holofoil](https://www.pokejeux.ca/products/galarian-articuno-v-tg16-tg30-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Psychic Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:46:17Z
+  Updated: 2026-04-02T08:42:23Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/272487_e7387f9f-a01f-44da-9d8a-356c676d0026.jpg?v=1766113555
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/galarian-articuno-v-tg16-tg30-sword-shield-astral-radiance?variant=43788278268057)
     Availability: Available
-    Price: $19.10 CAD
+    Price: $20.75 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/galarian-articuno-v-tg16-tg30-sword-shield-astral-radiance?variant=43788278300825)
     Availability: Not Available
-    Price: $17.19 CAD
+    Price: $18.68 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/galarian-articuno-v-tg16-tg30-sword-shield-astral-radiance?variant=43788278333593)
     Availability: Not Available
-    Price: $13.37 CAD
+    Price: $14.52 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/galarian-articuno-v-tg16-tg30-sword-shield-astral-radiance?variant=43788278366361)
     Availability: Not Available
     Price: $9.55 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/galarian-articuno-v-tg16-tg30-sword-shield-astral-radiance?variant=43788278399129)
     Availability: Not Available
-    Price: $2.64 CAD
+    Price: $6.69 CAD
 - [Spark (70/078) - Pokemon GO](https://www.pokejeux.ca/products/spark-070-078-pokemon-go): Set: Pokémon GO Type: Supporter Rarity: Uncommon
   Updated: 2026-03-31T21:51:05Z
   Vendor: Pokémon
@@ -52922,7 +53060,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Eevee (119/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/eevee-119-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Colorless Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T22:33:03Z
+  Updated: 2026-04-08T07:50:43Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -53252,7 +53390,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Cranidos (76/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/cranidos-076-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Fighting Rarity: Uncommon Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T23:03:38Z
+  Updated: 2026-04-05T21:18:24Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -53510,7 +53648,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Bronzong (112/189) - SWSH10 Astral Radiance](https://www.pokejeux.ca/products/bronzong-112-189-sword-shield-astral-radiance): Set: Sword & Shield: Astral Radiance Type: Metal Rarity: Uncommon Retreat cost: Colorless,Colorless,Colorless
-  Updated: 2026-03-31T23:03:39Z
+  Updated: 2026-04-03T04:42:57Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -53531,7 +53669,7 @@
     Availability: Not Available
     Price: $0.33 CAD
   - [Near Mint Reverse Holofoil](https://www.pokejeux.ca/products/bronzong-112-189-sword-shield-astral-radiance?variant=43788289212569)
-    Availability: Available
+    Availability: Not Available
     Price: $1.25 CAD
   - [Lightly Played Reverse Holofoil](https://www.pokejeux.ca/products/bronzong-112-189-sword-shield-astral-radiance?variant=43788289245337)
     Availability: Not Available
@@ -54123,17 +54261,17 @@
     Availability: Not Available
     Price: $6.72 CAD
 - [Filter Out (Showcase) [March of the Machine: The Aftermath]](https://www.pokejeux.ca/products/filter-out-showcase-march-of-the-machine-the-aftermath): Set: March of the Machine: The Aftermath Type: Instant Rarity: Uncommon Cost: {1}{U}{U} Return all noncreature, nonland permanents to their owners' hands.
-  Updated: 2026-03-21T00:59:41Z
+  Updated: 2026-04-08T19:28:34Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/1631c564-67de-4011-be2d-c7ee96a43cb7_70e79648-1083-48fa-9a27-49689b649a1e.png?v=1757574855
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/1631c564-67de-4011-be2d-c7ee96a43cb7.png?v=1775475218
   - [Near Mint](https://www.pokejeux.ca/products/filter-out-showcase-march-of-the-machine-the-aftermath?variant=43788313264281)
     Availability: Not Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/filter-out-showcase-march-of-the-machine-the-aftermath?variant=43788313297049)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/filter-out-showcase-march-of-the-machine-the-aftermath?variant=43788313329817)
     Availability: Not Available
     Price: $0.38 CAD
@@ -54148,7 +54286,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/filter-out-showcase-march-of-the-machine-the-aftermath?variant=43788313460889)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/filter-out-showcase-march-of-the-machine-the-aftermath?variant=43788313493657)
     Availability: Not Available
     Price: $0.38 CAD
@@ -54519,17 +54657,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Filter Out [March of the Machine: The Aftermath]](https://www.pokejeux.ca/products/filter-out-march-of-the-machine-the-aftermath): Set: March of the Machine: The Aftermath Type: Instant Rarity: Uncommon Cost: {1}{U}{U} Return all noncreature, nonland permanents to their owners' hands. The glistening oil had been rendered inert, but planes wouldn't begin to truly heal until every last drop was purged.
-  Updated: 2026-03-21T02:42:18Z
+  Updated: 2026-04-08T19:28:34Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/a81a9eb1-240b-40fd-9282-0f5abec63449.png?v=1757542495
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/a81a9eb1-240b-40fd-9282-0f5abec63449_bb3a30f5-2f58-40a0-b48c-080b5efb831f.png?v=1775475220
   - [Near Mint](https://www.pokejeux.ca/products/filter-out-march-of-the-machine-the-aftermath?variant=43788362055833)
     Availability: Not Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/filter-out-march-of-the-machine-the-aftermath?variant=43788362088601)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/filter-out-march-of-the-machine-the-aftermath?variant=43788362121369)
     Availability: Not Available
     Price: $0.38 CAD
@@ -54544,7 +54682,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/filter-out-march-of-the-machine-the-aftermath?variant=43788362252441)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/filter-out-march-of-the-machine-the-aftermath?variant=43788362285209)
     Availability: Not Available
     Price: $0.38 CAD
@@ -54555,17 +54693,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Death-Rattle Oni [March of the Machine: The Aftermath]](https://www.pokejeux.ca/products/death-rattle-oni-march-of-the-machine-the-aftermath): Set: March of the Machine: The Aftermath Type: Creature — Demon Spirit Rarity: Uncommon Cost: {6}{B} FlashThis spell costs 2 less to cast for each creature that died this turn.When Death-Rattle Oni enters the battlefield, destroy all other creatures that were dealt damage this turn.
-  Updated: 2026-03-21T09:23:18Z
+  Updated: 2026-04-08T18:00:20Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/d5e0b5cf-39e8-454f-a942-f7865416ef81_afea4368-dd61-4273-a476-d8de759d5397.png?v=1757708956
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/d5e0b5cf-39e8-454f-a942-f7865416ef81_183b2fa8-bf7c-4593-b238-72bcfc4be2b9.png?v=1775237174
   - [Near Mint](https://www.pokejeux.ca/products/death-rattle-oni-march-of-the-machine-the-aftermath?variant=43788363366553)
     Availability: Not Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/death-rattle-oni-march-of-the-machine-the-aftermath?variant=43788363399321)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/death-rattle-oni-march-of-the-machine-the-aftermath?variant=43788363432089)
     Availability: Not Available
     Price: $0.38 CAD
@@ -54580,7 +54718,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/death-rattle-oni-march-of-the-machine-the-aftermath?variant=43788363563161)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/death-rattle-oni-march-of-the-machine-the-aftermath?variant=43788363595929)
     Availability: Not Available
     Price: $0.38 CAD
@@ -55038,17 +55176,17 @@
     Availability: Not Available
     Price: $0.40 CAD
 - [Faerie Mastermind (Promo Pack) [March of the Machine Promos]](https://www.pokejeux.ca/products/faerie-mastermind-promo-pack-march-of-the-machine-promos): Set: March of the Machine Promos Type: Creature — Faerie Rogue Rarity: Rare Cost: {1}{U} FlashFlyingWhenever an opponent draws their second card each turn, you draw a card.{3}{U}: Each player draws a card. Yuta Takahashi, World Champion XXVII
-  Updated: 2026-03-31T05:33:44Z
+  Updated: 2026-04-08T19:10:44Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f32bb990-3bf2-4b9e-baa7-40dd4e921112.png?v=1757718539
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f32bb990-3bf2-4b9e-baa7-40dd4e921112_b91909b3-0655-4d58-90fd-467b091a54fd.png?v=1775450972
   - [Near Mint](https://www.pokejeux.ca/products/faerie-mastermind-promo-pack-march-of-the-machine-promos?variant=43788404457625)
     Availability: Available
-    Price: $42.45 CAD
+    Price: $42.35 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/faerie-mastermind-promo-pack-march-of-the-machine-promos?variant=43788404490393)
     Availability: Not Available
-    Price: $21.25 CAD
+    Price: $21.18 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/faerie-mastermind-promo-pack-march-of-the-machine-promos?variant=43788404523161)
     Availability: Not Available
     Price: $23.80 CAD
@@ -55060,10 +55198,10 @@
     Price: $19.60 CAD
   - [Near Mint Foil](https://www.pokejeux.ca/products/faerie-mastermind-promo-pack-march-of-the-machine-promos?variant=43788404621465)
     Availability: Not Available
-    Price: $30.95 CAD
+    Price: $30.50 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/faerie-mastermind-promo-pack-march-of-the-machine-promos?variant=43788404654233)
     Availability: Not Available
-    Price: $15.50 CAD
+    Price: $15.25 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/faerie-mastermind-promo-pack-march-of-the-machine-promos?variant=43788404687001)
     Availability: Not Available
     Price: $25.50 CAD
@@ -55074,7 +55212,7 @@
     Availability: Not Available
     Price: $21.00 CAD
 - [Dusk Legion Duelist (Promo Pack) [March of the Machine Promos]](https://www.pokejeux.ca/products/dusk-legion-duelist-promo-pack-march-of-the-machine-promos): Set: March of the Machine Promos Type: Creature — Vampire Soldier Rarity: Rare Cost: {1}{W} VigilanceWhenever one or more +1/+1 counters are put on Dusk Legion Duelist, draw a card. This ability triggers only once each turn. “We sailed to Ixalan guided by a promise—the Age of Everflowing Blood. No machine will take that from us.”
-  Updated: 2026-03-30T02:23:24Z
+  Updated: 2026-04-08T18:29:33Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
@@ -55099,7 +55237,7 @@
     Price: $1.75 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/dusk-legion-duelist-promo-pack-march-of-the-machine-promos?variant=43788405309593)
     Availability: Not Available
-    Price: $0.90 CAD
+    Price: $0.88 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/dusk-legion-duelist-promo-pack-march-of-the-machine-promos?variant=43788405342361)
     Availability: Not Available
     Price: $1.00 CAD
@@ -55110,17 +55248,17 @@
     Availability: Not Available
     Price: $0.90 CAD
 - [Djeru and Hazoret (Promo Pack) [March of the Machine Promos]](https://www.pokejeux.ca/products/djeru-and-hazoret-promo-pack-march-of-the-machine-promos): Set: March of the Machine Promos Type: Legendary Creature — Human God Rarity: Rare Cost: {2}{R}{R}{W} As long as you have one or fewer cards in hand, Dieru and Hazoret has vigilance and haste.Whenever Djeru and Hazoret attacks, look at the top six cards of your library. You may exile a legendary creature card from among them. Put the rest on the bottom of your library in a random order. Until end of turn, you may cast the exiled card without paying its mana cost.
-  Updated: 2026-03-21T00:14:12Z
+  Updated: 2026-04-08T18:12:49Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f09033f3-8e28-49fd-bc49-7d09b00c9e20.png?v=1747681011
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f09033f3-8e28-49fd-bc49-7d09b00c9e20_5f1b2ac8-99ec-4b53-beab-8e72485b9c03.png?v=1775371726
   - [Near Mint](https://www.pokejeux.ca/products/djeru-and-hazoret-promo-pack-march-of-the-machine-promos?variant=43788406096025)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/djeru-and-hazoret-promo-pack-march-of-the-machine-promos?variant=43788406128793)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/djeru-and-hazoret-promo-pack-march-of-the-machine-promos?variant=43788406161561)
     Availability: Not Available
     Price: $0.60 CAD
@@ -55266,17 +55404,17 @@
     Availability: Not Available
     Price: $0.50 CAD
 - [Dragon Throne of Tarkir [The List]](https://www.pokejeux.ca/products/dragon-throne-of-tarkir-the-list): Set: The List Type: Legendary Artifact — Equipment Rarity: Rare Cost: {4} Equipped creature has defender and “{2}, {T}: Other creatures you control gain trample and get +X/+X until end of turn, where X is this creature's power.”Equip {3} What once soared high above Tarkir is now reduced to a seat.
-  Updated: 2026-03-31T02:01:44Z
+  Updated: 2026-04-08T18:18:01Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/64c082e3-42f3-4e35-b3ad-01855de740cf.png?v=1757145121
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/64c082e3-42f3-4e35-b3ad-01855de740cf.png?v=1775383070
   - [Near Mint](https://www.pokejeux.ca/products/dragon-throne-of-tarkir-the-list?variant=43788422840473)
     Availability: Available
-    Price: $4.50 CAD
+    Price: $4.60 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/dragon-throne-of-tarkir-the-list?variant=43788422873241)
     Availability: Not Available
-    Price: $2.25 CAD
+    Price: $2.30 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/dragon-throne-of-tarkir-the-list?variant=43788422906009)
     Availability: Not Available
     Price: $1.80 CAD
@@ -57053,27 +57191,6 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/professors-research-swsh152-sword-shield-black-star-promos?variant=43788831129753)
     Availability: Not Available
     Price: $1.75 CAD
-- [Pikachu V (SWSH198/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/pikachu-v-swsh198-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Lightning Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-14T17:26:56Z
-  Vendor: Pokémon
-  Product Type: Pokemon Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/260711.jpg?v=1766145783
-  - [Near Mint Holofoil](https://www.pokejeux.ca/products/pikachu-v-swsh198-sword-shield-black-star-promos?variant=43788831326361)
-    Availability: Available
-    Price: $5.00 CAD
-  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/pikachu-v-swsh198-sword-shield-black-star-promos?variant=43788831359129)
-    Availability: Not Available
-    Price: $4.50 CAD
-  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/pikachu-v-swsh198-sword-shield-black-star-promos?variant=43788831391897)
-    Availability: Not Available
-    Price: $3.50 CAD
-  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/pikachu-v-swsh198-sword-shield-black-star-promos?variant=43788831424665)
-    Availability: Not Available
-    Price: $2.50 CAD
-  - [Damaged Holofoil](https://www.pokejeux.ca/products/pikachu-v-swsh198-sword-shield-black-star-promos?variant=43788831457433)
-    Availability: Not Available
-    Price: $1.75 CAD
 - [Oshawott (SWSH222/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/oshawott-swsh222-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Water Rarity: Promo Retreat cost: Colorless
   Updated: 2026-03-04T15:57:43Z
   Vendor: Pokémon
@@ -57180,7 +57297,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Cyndaquil (SWSH221/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/cyndaquil-swsh221-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Fire Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-26T23:53:27Z
+  Updated: 2026-04-08T15:52:06Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -57221,8 +57338,29 @@
   - [Damaged Holofoil](https://www.pokejeux.ca/products/boltund-v-swsh219-sword-shield-black-star-promos?variant=43788833980569)
     Availability: Not Available
     Price: $1.75 CAD
+- [Lucario (SWSH186/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/lucario-swsh186-prerelease-promo-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Fighting Rarity: Promo Retreat cost: Colorles,Colorless
+  Updated: 2026-04-02T15:58:55Z
+  Vendor: Pokémon
+  Product Type: Pokemon Single
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/264278_0f94c2eb-c13a-4eb4-976a-6e7cddef46be.jpg?v=1766131143
+  - [Near Mint Holofoil](https://www.pokejeux.ca/products/lucario-swsh186-prerelease-promo-sword-shield-black-star-promos?variant=43788834177177)
+    Availability: Available
+    Price: $7.70 CAD
+  - [Lightly Played Holofoil](https://www.pokejeux.ca/products/lucario-swsh186-prerelease-promo-sword-shield-black-star-promos?variant=43788834209945)
+    Availability: Not Available
+    Price: $6.95 CAD
+  - [Moderately Played Holofoil](https://www.pokejeux.ca/products/lucario-swsh186-prerelease-promo-sword-shield-black-star-promos?variant=43788834242713)
+    Availability: Not Available
+    Price: $5.40 CAD
+  - [Heavily Played Holofoil](https://www.pokejeux.ca/products/lucario-swsh186-prerelease-promo-sword-shield-black-star-promos?variant=43788834275481)
+    Availability: Not Available
+    Price: $3.85 CAD
+  - [Damaged Holofoil](https://www.pokejeux.ca/products/lucario-swsh186-prerelease-promo-sword-shield-black-star-promos?variant=43788834308249)
+    Availability: Not Available
+    Price: $2.70 CAD
 - [Liepard (SWSH187/307) - SWSH Sword & Shield Promo Cards Holofoil](https://www.pokejeux.ca/products/liepard-swsh187-prerelease-promo-sword-shield-black-star-promos): Set: Sword & Shield: Black Star Promos Type: Darkness Rarity: Promo Retreat cost: Colorless
-  Updated: 2026-03-04T15:57:46Z
+  Updated: 2026-04-02T15:58:51Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -57477,23 +57615,23 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Whimsicott VSTAR (Secret) (175/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/whimsicott-vstar-175-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Psychic Rarity: Secret Rare Retreat cost: Colorless
-  Updated: 2026-04-01T01:48:14Z
+  Updated: 2026-04-02T09:32:00Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263895.jpg?v=1766173023
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/whimsicott-vstar-175-172-sword-shield-brilliant-stars?variant=43788838895769)
     Availability: Available
-    Price: $7.20 CAD
+    Price: $9.35 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/whimsicott-vstar-175-172-sword-shield-brilliant-stars?variant=43788838928537)
     Availability: Not Available
-    Price: $6.48 CAD
+    Price: $8.42 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/whimsicott-vstar-175-172-sword-shield-brilliant-stars?variant=43788838961305)
     Availability: Not Available
-    Price: $5.04 CAD
+    Price: $6.54 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/whimsicott-vstar-175-172-sword-shield-brilliant-stars?variant=43788838994073)
     Availability: Not Available
-    Price: $3.60 CAD
+    Price: $4.68 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/whimsicott-vstar-175-172-sword-shield-brilliant-stars?variant=43788839026841)
     Availability: Not Available
     Price: $2.52 CAD
@@ -58452,7 +58590,7 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Sawk (81/172) - SWSH09 Brilliant Stars](https://www.pokejeux.ca/products/sawk-081-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Fighting Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T23:04:35Z
+  Updated: 2026-04-03T04:42:52Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -58602,23 +58740,23 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Rapid Strike Urshifu VMAX (Secret) (TG30/TG30) - SWSH09 Brilliant Stars Trainer Gallery Holofoil](https://www.pokejeux.ca/products/rapid-strike-urshifu-vmax-tg30-tg30-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Fighting Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T00:25:30Z
+  Updated: 2026-04-02T09:14:06Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/264234.jpg?v=1766151112
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/rapid-strike-urshifu-vmax-tg30-tg30-sword-shield-brilliant-stars?variant=43788853936281)
     Availability: Available
-    Price: $5.00 CAD
+    Price: $6.50 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/rapid-strike-urshifu-vmax-tg30-tg30-sword-shield-brilliant-stars?variant=43788853969049)
     Availability: Not Available
-    Price: $4.50 CAD
+    Price: $5.85 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/rapid-strike-urshifu-vmax-tg30-tg30-sword-shield-brilliant-stars?variant=43788854001817)
     Availability: Not Available
-    Price: $3.50 CAD
+    Price: $4.55 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/rapid-strike-urshifu-vmax-tg30-tg30-sword-shield-brilliant-stars?variant=43788854034585)
     Availability: Not Available
-    Price: $2.50 CAD
+    Price: $3.58 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/rapid-strike-urshifu-vmax-tg30-tg30-sword-shield-brilliant-stars?variant=43788854067353)
     Availability: Not Available
     Price: $1.75 CAD
@@ -58665,26 +58803,26 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Raikou V (48/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/raikou-v-048-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Lightning Rarity: Ultra Rare Retreat cost: Colorless
-  Updated: 2026-03-31T15:01:21Z
+  Updated: 2026-04-02T03:18:29Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263754.jpg?v=1766150722
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/raikou-v-048-172-sword-shield-brilliant-stars?variant=43788855115929)
     Availability: Available
-    Price: $9.45 CAD
+    Price: $5.00 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/raikou-v-048-172-sword-shield-brilliant-stars?variant=43788855148697)
     Availability: Not Available
-    Price: $8.50 CAD
+    Price: $4.50 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/raikou-v-048-172-sword-shield-brilliant-stars?variant=43788855181465)
     Availability: Not Available
-    Price: $6.65 CAD
+    Price: $3.50 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/raikou-v-048-172-sword-shield-brilliant-stars?variant=43788855214233)
     Availability: Not Available
-    Price: $4.75 CAD
+    Price: $2.50 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/raikou-v-048-172-sword-shield-brilliant-stars?variant=43788855247001)
     Availability: Not Available
-    Price: $3.35 CAD
+    Price: $1.75 CAD
 - [Raichu V (45/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/raichu-v-045-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Lightning Rarity: Ultra Rare Retreat cost: Colorless
   Updated: 2026-03-04T15:57:58Z
   Vendor: Pokémon
@@ -58923,26 +59061,26 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Pikachu V (Full Art) (157/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/pikachu-v-157-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Lightning Rarity: Ultra Rare Retreat cost: Colorless
-  Updated: 2026-04-01T10:10:51Z
+  Updated: 2026-04-02T09:09:54Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263876_cd2bd576-fc3b-4832-9d17-a9b999a1ed92.jpg?v=1766145760
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/pikachu-v-157-172-sword-shield-brilliant-stars?variant=43788859703449)
     Availability: Available
-    Price: $9.90 CAD
+    Price: $30.75 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/pikachu-v-157-172-sword-shield-brilliant-stars?variant=43788859736217)
     Availability: Not Available
-    Price: $8.91 CAD
+    Price: $27.68 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/pikachu-v-157-172-sword-shield-brilliant-stars?variant=43788859768985)
     Availability: Not Available
-    Price: $6.93 CAD
+    Price: $21.53 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/pikachu-v-157-172-sword-shield-brilliant-stars?variant=43788859801753)
     Availability: Not Available
-    Price: $4.95 CAD
+    Price: $15.38 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/pikachu-v-157-172-sword-shield-brilliant-stars?variant=43788859834521)
     Availability: Not Available
-    Price: $3.47 CAD
+    Price: $9.83 CAD
 - [Pachirisu (52/172) - SWSH09 Brilliant Stars](https://www.pokejeux.ca/products/pachirisu-052-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Lightning Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-04-01T00:23:15Z
   Vendor: Pokémon
@@ -59475,7 +59613,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Magmar (19/172) - SWSH09 Brilliant Stars](https://www.pokejeux.ca/products/magmar-019-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Fire Rarity: Common Retreat cost: Colorless,Colorless
-  Updated: 2026-03-31T22:56:05Z
+  Updated: 2026-04-03T04:42:47Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -59511,7 +59649,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Magma Basin (Secret) (185/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/magma-basin-185-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Stadium Rarity: Secret Rare
-  Updated: 2026-04-01T10:59:02Z
+  Updated: 2026-04-02T03:00:40Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -59524,13 +59662,13 @@
     Price: $4.50 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/magma-basin-185-172-sword-shield-brilliant-stars?variant=43788868878489)
     Availability: Not Available
-    Price: $7.56 CAD
+    Price: $3.50 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/magma-basin-185-172-sword-shield-brilliant-stars?variant=43788868911257)
     Availability: Not Available
-    Price: $5.40 CAD
+    Price: $2.50 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/magma-basin-185-172-sword-shield-brilliant-stars?variant=43788868944025)
     Availability: Not Available
-    Price: $3.78 CAD
+    Price: $1.75 CAD
 - [Luxio (50/172) - SWSH09 Brilliant Stars](https://www.pokejeux.ca/products/luxio-050-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Lightning Rarity: Uncommon Retreat cost: Colorless
   Updated: 2026-03-31T23:25:08Z
   Vendor: Pokémon
@@ -60282,7 +60420,7 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Hawlucha (127/172) - SWSH09 Brilliant Stars](https://www.pokejeux.ca/products/hawlucha-127-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Colorless Rarity: Common Retreat cost: Colorless
-  Updated: 2026-03-31T22:42:53Z
+  Updated: 2026-04-03T04:42:58Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
@@ -61566,20 +61704,20 @@
     Availability: Not Available
     Price: $0.44 CAD
 - [Cynthia's Ambition (Secret) (178/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/cynthias-ambition-178-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Supporter Rarity: Secret Rare
-  Updated: 2026-04-01T01:31:42Z
+  Updated: 2026-04-02T08:23:28Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263898.jpg?v=1768568015
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/cynthias-ambition-178-172-sword-shield-brilliant-stars?variant=43788900008089)
     Availability: Available
-    Price: $7.10 CAD
+    Price: $8.60 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/cynthias-ambition-178-172-sword-shield-brilliant-stars?variant=43788900040857)
     Availability: Not Available
-    Price: $6.39 CAD
+    Price: $7.74 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/cynthias-ambition-178-172-sword-shield-brilliant-stars?variant=43788900073625)
     Availability: Not Available
-    Price: $4.97 CAD
+    Price: $6.02 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/cynthias-ambition-178-172-sword-shield-brilliant-stars?variant=43788900106393)
     Availability: Not Available
     Price: $3.55 CAD
@@ -62097,47 +62235,47 @@
     Availability: Not Available
     Price: $1.75 CAD
 - [Charizard VSTAR (Secret) (174/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/charizard-vstar-174-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Fire Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:35:35Z
+  Updated: 2026-04-02T08:19:15Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263893_7f451991-41eb-4427-a77f-97e507345a6c.jpg?v=1768550019
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/charizard-vstar-174-172-sword-shield-brilliant-stars?variant=43788908265625)
     Availability: Available
-    Price: $103.50 CAD
+    Price: $107.10 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/charizard-vstar-174-172-sword-shield-brilliant-stars?variant=43788908298393)
     Availability: Not Available
-    Price: $93.15 CAD
+    Price: $96.39 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/charizard-vstar-174-172-sword-shield-brilliant-stars?variant=43788908331161)
     Availability: Not Available
-    Price: $72.45 CAD
+    Price: $74.97 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/charizard-vstar-174-172-sword-shield-brilliant-stars?variant=43788908363929)
     Availability: Not Available
-    Price: $51.75 CAD
+    Price: $53.55 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/charizard-vstar-174-172-sword-shield-brilliant-stars?variant=43788908396697)
     Availability: Not Available
-    Price: $31.97 CAD
+    Price: $37.48 CAD
 - [Charizard V (Full Art) (153/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/charizard-v-153-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Fire Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:35:35Z
+  Updated: 2026-04-02T08:19:15Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263872_bdfe8ee7-6be3-4831-9219-e17234816729.jpg?v=1768549927
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/charizard-v-153-172-sword-shield-brilliant-stars?variant=43788908593305)
     Availability: Available
-    Price: $43.75 CAD
+    Price: $47.55 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/charizard-v-153-172-sword-shield-brilliant-stars?variant=43788908626073)
     Availability: Not Available
-    Price: $39.38 CAD
+    Price: $42.80 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/charizard-v-153-172-sword-shield-brilliant-stars?variant=43788908658841)
     Availability: Not Available
-    Price: $30.62 CAD
+    Price: $33.29 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/charizard-v-153-172-sword-shield-brilliant-stars?variant=43788908691609)
     Availability: Not Available
-    Price: $17.85 CAD
+    Price: $23.78 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/charizard-v-153-172-sword-shield-brilliant-stars?variant=43788908724377)
     Availability: Not Available
-    Price: $12.50 CAD
+    Price: $16.64 CAD
 - [Castform (116/172) - SWSH09 Brilliant Stars](https://www.pokejeux.ca/products/castform-116-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Colorless Rarity: Common Retreat cost: Colorless
   Updated: 2026-03-31T22:06:47Z
   Vendor: Pokémon
@@ -62649,20 +62787,20 @@
     Availability: Not Available
     Price: $9.01 CAD
 - [Arceus VSTAR (Secret) (176/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/arceus-vstar-176-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Colorless Rarity: Secret Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T01:54:32Z
+  Updated: 2026-04-02T08:12:53Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263896_31a0e59d-bb96-4465-89d5-70761b29be37.jpg?v=1768534067
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/arceus-vstar-176-172-sword-shield-brilliant-stars?variant=43788916523161)
     Availability: Available
-    Price: $21.45 CAD
+    Price: $23.00 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/arceus-vstar-176-172-sword-shield-brilliant-stars?variant=43788916555929)
     Availability: Not Available
-    Price: $19.31 CAD
+    Price: $20.70 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/arceus-vstar-176-172-sword-shield-brilliant-stars?variant=43788916588697)
     Availability: Not Available
-    Price: $15.01 CAD
+    Price: $16.10 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/arceus-vstar-176-172-sword-shield-brilliant-stars?variant=43788916621465)
     Availability: Not Available
     Price: $10.73 CAD
@@ -62670,26 +62808,26 @@
     Availability: Not Available
     Price: $7.51 CAD
 - [Arceus V (Alternate Full Art) (166/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/arceus-v-166-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Colorless Rarity: Ultra Rare Retreat cost: Colorless,Colorless
-  Updated: 2026-04-01T10:32:22Z
+  Updated: 2026-04-02T08:12:52Z
   Vendor: Pokémon
   Product Type: Pokemon Single
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/263885_5eaeaf18-247e-4f47-a5e4-a4e5bd6922a3.jpg?v=1768534002
   - [Near Mint Holofoil](https://www.pokejeux.ca/products/arceus-v-166-172-sword-shield-brilliant-stars?variant=43788916916377)
     Availability: Available
-    Price: $81.50 CAD
+    Price: $86.15 CAD
   - [Lightly Played Holofoil](https://www.pokejeux.ca/products/arceus-v-166-172-sword-shield-brilliant-stars?variant=43788916949145)
     Availability: Not Available
-    Price: $44.55 CAD
+    Price: $77.54 CAD
   - [Moderately Played Holofoil](https://www.pokejeux.ca/products/arceus-v-166-172-sword-shield-brilliant-stars?variant=43788916981913)
     Availability: Not Available
-    Price: $34.65 CAD
+    Price: $60.31 CAD
   - [Heavily Played Holofoil](https://www.pokejeux.ca/products/arceus-v-166-172-sword-shield-brilliant-stars?variant=43788917014681)
     Availability: Not Available
-    Price: $24.75 CAD
+    Price: $43.08 CAD
   - [Damaged Holofoil](https://www.pokejeux.ca/products/arceus-v-166-172-sword-shield-brilliant-stars?variant=43788917047449)
     Availability: Not Available
-    Price: $17.33 CAD
+    Price: $30.15 CAD
 - [Arceus V (Full Art) (165/172) - SWSH09 Brilliant Stars Holofoil](https://www.pokejeux.ca/products/arceus-v-165-172-sword-shield-brilliant-stars): Set: Sword & Shield: Brilliant Stars Type: Colorless Rarity: Ultra Rare Retreat cost: Colorless,Colorless
   Updated: 2026-03-31T13:38:37Z
   Vendor: Pokémon
@@ -63572,17 +63710,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Flitting Guerrilla [March of the Machine]](https://www.pokejeux.ca/products/flitting-guerrilla-march-of-the-machine): Set: March of the Machine Type: Creature — Faerie Rogue Rarity: Common Cost: {2}{B} FlyingWhen Flitting Guerrilla dies, each player mills two cards. Then you may exile Flitting Guerrilla. When you do, put target creature or battle card from your graveyard on top of your library. (To mill two cards, a player puts the top two cards of their library into their graveyard.)
-  Updated: 2026-03-20T23:07:55Z
+  Updated: 2026-04-08T19:36:54Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/9184bc57-0a16-4abf-a13a-6a03a175c28a_98934700-826f-41e8-99ff-a499743048f1.png?v=1757551684
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/9184bc57-0a16-4abf-a13a-6a03a175c28a.png?v=1775494998
   - [Near Mint](https://www.pokejeux.ca/products/flitting-guerrilla-march-of-the-machine?variant=43789221757081)
     Availability: Not Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/flitting-guerrilla-march-of-the-machine?variant=43789221789849)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/flitting-guerrilla-march-of-the-machine?variant=43789221822617)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63597,7 +63735,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/flitting-guerrilla-march-of-the-machine?variant=43789221953689)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/flitting-guerrilla-march-of-the-machine?variant=43789221986457)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63608,17 +63746,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Firja, Judge of Valor (Halo Foil) [Multiverse Legends]](https://www.pokejeux.ca/products/firja-judge-of-valor-halo-foil-multiverse-legends): Set: Multiverse Legends Type: Legendary Creature — Angel Cleric Rarity: Uncommon Cost: {2}{W}{B}{B} Flying, lifelinkWhenever you cast your second spell each turn, look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard. Invader after invader fell before her, and to each she spoke a single word: "Unworthy."
-  Updated: 2026-03-21T00:53:24Z
+  Updated: 2026-04-08T19:31:44Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f6f619fe-6d12-4c90-a253-7471d881adcf_a34b28fa-3d88-4d8d-8dcb-ce26ab8137f1.png?v=1757682714
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/f6f619fe-6d12-4c90-a253-7471d881adcf_0310184a-90ce-4bc3-91b7-09a51e8fb18e.png?v=1775484980
   - [Near Mint Foil](https://www.pokejeux.ca/products/firja-judge-of-valor-halo-foil-multiverse-legends?variant=43789222281369)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/firja-judge-of-valor-halo-foil-multiverse-legends?variant=43789222314137)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/firja-judge-of-valor-halo-foil-multiverse-legends?variant=43789222346905)
     Availability: Not Available
     Price: $0.60 CAD
@@ -63629,17 +63767,17 @@
     Availability: Not Available
     Price: $0.50 CAD
 - [Fertilid's Favor [March of the Machine]](https://www.pokejeux.ca/products/fertilids-favor-march-of-the-machine): Set: March of the Machine Type: Instant Rarity: Common Cost: {3}{G} Target player searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles. Put two +1/+1 counters on up to one target artifact or creature. The denizens of Lorwyn were accustomed to resisting darkness.
-  Updated: 2026-03-21T05:10:39Z
+  Updated: 2026-04-08T19:23:15Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/e0bbfb58-8b22-4e8d-991c-855c29964d94_6c2d6e67-4124-4bd6-8bb3-cdb85ec24469.png?v=1757777347
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/e0bbfb58-8b22-4e8d-991c-855c29964d94.png?v=1775468862
   - [Near Mint](https://www.pokejeux.ca/products/fertilids-favor-march-of-the-machine?variant=43789224050841)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/fertilids-favor-march-of-the-machine?variant=43789224083609)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/fertilids-favor-march-of-the-machine?variant=43789224116377)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63654,7 +63792,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/fertilids-favor-march-of-the-machine?variant=43789224247449)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/fertilids-favor-march-of-the-machine?variant=43789224280217)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63665,17 +63803,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Failed Conversion [March of the Machine]](https://www.pokejeux.ca/products/failed-conversion-march-of-the-machine): Set: March of the Machine Type: Enchantment — Aura Rarity: Common Cost: {4}{B} Enchant creatureEnchanted creature gets -4/-4.When enchanted creature dies, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
-  Updated: 2026-03-21T02:29:01Z
+  Updated: 2026-04-08T19:10:41Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/358c18b7-5321-4793-b54a-e48e39548b9c_3b498ea7-0594-4336-aad4-6e9a39772915.png?v=1757789923
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/358c18b7-5321-4793-b54a-e48e39548b9c.png?v=1775451458
   - [Near Mint](https://www.pokejeux.ca/products/failed-conversion-march-of-the-machine?variant=43789224378521)
     Availability: Not Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/failed-conversion-march-of-the-machine?variant=43789224411289)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/failed-conversion-march-of-the-machine?variant=43789224444057)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63690,7 +63828,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/failed-conversion-march-of-the-machine?variant=43789224575129)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/failed-conversion-march-of-the-machine?variant=43789224607897)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63701,17 +63839,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Daxos, Blessed by the Sun [Multiverse Legends]](https://www.pokejeux.ca/products/daxos-blessed-by-the-sun-multiverse-legends): Set: Multiverse Legends Type: Legendary Enchantment Creature — Demigod Rarity: Uncommon Cost: {W}{W} Daxos's toughness is equal to your devotion to white. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)Whenever another creature you control enters the battlefield or dies, you gain 1 life.
-  Updated: 2026-03-21T10:00:35Z
+  Updated: 2026-04-08T17:59:04Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/42496543-db8c-4053-aaf5-8e96948bafb9_03d7a446-1094-4e69-abc0-6bf1055cdcfb.png?v=1756918797
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/42496543-db8c-4053-aaf5-8e96948bafb9_9954a3d5-4faf-4e4f-928c-918a6d8cb62b.png?v=1775235311
   - [Near Mint](https://www.pokejeux.ca/products/daxos-blessed-by-the-sun-multiverse-legends?variant=43789232504985)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/daxos-blessed-by-the-sun-multiverse-legends?variant=43789232537753)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/daxos-blessed-by-the-sun-multiverse-legends?variant=43789232570521)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63726,7 +63864,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/daxos-blessed-by-the-sun-multiverse-legends?variant=43789232701593)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/daxos-blessed-by-the-sun-multiverse-legends?variant=43789232734361)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63737,17 +63875,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Cosmic Hunger [March of the Machine]](https://www.pokejeux.ca/products/cosmic-hunger-march-of-the-machine): Set: March of the Machine Type: Instant Rarity: Common Cost: {1}{G} Target creature you control deals damage equal to its power to another target creature, planeswalker, or battle. The Copper Host sought only the strongest converts. In Koma, it found perfection.
-  Updated: 2026-03-21T10:00:00Z
+  Updated: 2026-04-08T17:46:42Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b8eef541-6851-4312-ad2b-74f45c7ede6c_147d56e0-b4eb-411d-b602-e3841c41178a.png?v=1749924381
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b8eef541-6851-4312-ad2b-74f45c7ede6c.png?v=1775204565
   - [Near Mint](https://www.pokejeux.ca/products/cosmic-hunger-march-of-the-machine?variant=43789233881241)
     Availability: Not Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/cosmic-hunger-march-of-the-machine?variant=43789233914009)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/cosmic-hunger-march-of-the-machine?variant=43789233946777)
     Availability: Not Available
     Price: $0.38 CAD
@@ -63762,7 +63900,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/cosmic-hunger-march-of-the-machine?variant=43789234077849)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/cosmic-hunger-march-of-the-machine?variant=43789234110617)
     Availability: Not Available
     Price: $0.50 CAD
@@ -64145,11 +64283,11 @@
     Availability: Not Available
     Price: $1.00 CAD
 - [Evolving Wilds [March of the Machine Commander]](https://www.pokejeux.ca/products/evolving-wilds-march-of-the-machine-commander): Set: March of the Machine Commander Type: Land Rarity: Common {T}, Sacrifice Evolving Wilds: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle your library. “Our world is vast, but Thraben is its heart. The cathedral must stand even if the hinterlands are lost.” —Thalia, Knight-Cathar
-  Updated: 2026-04-01T09:03:30Z
+  Updated: 2026-04-06T02:10:56Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/c78d5616-32dc-45ca-a1b2-d6b4f7951393.png?v=1746016888
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/c78d5616-32dc-45ca-a1b2-d6b4f7951393.png?v=1775441455
   - [Near Mint](https://www.pokejeux.ca/products/evolving-wilds-march-of-the-machine-commander?variant=43789319831705)
     Availability: Available
     Price: $0.95 CAD
@@ -64619,17 +64757,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Firja, Judge of Valor [Multiverse Legends]](https://www.pokejeux.ca/products/firja-judge-of-valor-multiverse-legends): Set: Multiverse Legends Type: Legendary Creature — Angel Cleric Rarity: Uncommon Cost: {2}{W}{B}{B} Flying, lifelinkWhenever you cast your second spell each turn, look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard. Invader after invader fell before her, and to each she spoke a single word: “Unworthy.”
-  Updated: 2026-03-21T03:52:41Z
+  Updated: 2026-04-08T19:31:36Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/46f485c6-a2b2-4da3-8804-b2b816eba344.png?v=1749578707
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/46f485c6-a2b2-4da3-8804-b2b816eba344_f30a9a23-fe91-432a-9c0b-2b39e1a7e00b.png?v=1775485070
   - [Near Mint](https://www.pokejeux.ca/products/firja-judge-of-valor-multiverse-legends?variant=43789367050393)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/firja-judge-of-valor-multiverse-legends?variant=43789367083161)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/firja-judge-of-valor-multiverse-legends?variant=43789367115929)
     Availability: Not Available
     Price: $0.38 CAD
@@ -64644,7 +64782,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/firja-judge-of-valor-multiverse-legends?variant=43789367378073)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/firja-judge-of-valor-multiverse-legends?variant=43789367410841)
     Availability: Not Available
     Price: $0.38 CAD
@@ -64655,17 +64793,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Dina, Soul Steeper [Multiverse Legends]](https://www.pokejeux.ca/products/dina-soul-steeper-multiverse-legends): Set: Multiverse Legends Type: Legendary Creature — Dryad Druid Rarity: Uncommon Cost: {B}{G} Whenever you gain life, each opponent loses 1 life.{1}, Sacrifice another creature: Dina, Soul Steeper gets +X/+0 until end of turn, where X is the sacrificed creature's power. Her concoctions corroded metal and fortified organic tissue. They would be studied for generations.
-  Updated: 2026-03-21T14:28:02Z
+  Updated: 2026-04-08T18:09:35Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/8d07b9f4-7a92-41ee-bdd8-2c8dbe247ac5_85389ef1-a9ae-4d49-ba02-f702efb92fc2.png?v=1756140948
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/8d07b9f4-7a92-41ee-bdd8-2c8dbe247ac5_9a2b4228-2c8f-4831-af80-4bf3639fbc82.png?v=1775360726
   - [Near Mint](https://www.pokejeux.ca/products/dina-soul-steeper-multiverse-legends?variant=43789368590489)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/dina-soul-steeper-multiverse-legends?variant=43789368623257)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/dina-soul-steeper-multiverse-legends?variant=43789368656025)
     Availability: Not Available
     Price: $0.38 CAD
@@ -64680,7 +64818,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/dina-soul-steeper-multiverse-legends?variant=43789368787097)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/dina-soul-steeper-multiverse-legends?variant=43789368819865)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65663,17 +65801,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Fearless Skald [March of the Machine]](https://www.pokejeux.ca/products/fearless-skald-march-of-the-machine): Set: March of the Machine Type: Creature — Dwarf Berserker Rarity: Uncommon Cost: {4}{R} Backup 1 (When this creature enters the battlefield, put a + 1/+ 1 counter on target creature. If that's another creature, it gains the following ability until end of turn.)Double strike “Hold nothing back, my friends. Tonight we feast in Starnheim!”
-  Updated: 2026-03-21T00:40:50Z
+  Updated: 2026-04-08T19:19:04Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/4e317d1d-3f20-4f0d-8b1e-31df351e8f83_97354044-542c-4743-929c-8b9a4254a094.png?v=1749502736
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/4e317d1d-3f20-4f0d-8b1e-31df351e8f83.png?v=1775461429
   - [Near Mint](https://www.pokejeux.ca/products/fearless-skald-march-of-the-machine?variant=43789404274841)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/fearless-skald-march-of-the-machine?variant=43789404307609)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/fearless-skald-march-of-the-machine?variant=43789404340377)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65688,7 +65826,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/fearless-skald-march-of-the-machine?variant=43789404471449)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/fearless-skald-march-of-the-machine?variant=43789404504217)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65699,17 +65837,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Elvish Vatkeeper [March of the Machine]](https://www.pokejeux.ca/products/elvish-vatkeeper-march-of-the-machine): Set: March of the Machine Type: Creature — Phyrexian Elf Rarity: Uncommon Cost: {1}{B}{G} When Elvish Vatkeeper enters the battlefield, incubate 2. (Create an Incubator  with two +1/+1 counters on it and “{2}: Transform this artifact.” It transforms into a 0/0 Phyrexian artifact creature.){5}: Transform target Incubator  you control. Double the number of +1/+1 counters on it.
-  Updated: 2026-03-21T03:33:31Z
+  Updated: 2026-04-08T18:45:36Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b3227c07-9ef2-46a6-9b4f-bbd6ef12f4a5.png?v=1746030574
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/b3227c07-9ef2-46a6-9b4f-bbd6ef12f4a5_1f9e4790-8141-4d74-9180-03be6db77cb7.png?v=1775411852
   - [Near Mint](https://www.pokejeux.ca/products/elvish-vatkeeper-march-of-the-machine?variant=43789405257881)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/elvish-vatkeeper-march-of-the-machine?variant=43789405290649)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/elvish-vatkeeper-march-of-the-machine?variant=43789405323417)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65724,7 +65862,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/elvish-vatkeeper-march-of-the-machine?variant=43789405454489)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/elvish-vatkeeper-march-of-the-machine?variant=43789405487257)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65735,17 +65873,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Doomskar Warrior [March of the Machine]](https://www.pokejeux.ca/products/doomskar-warrior-march-of-the-machine): Set: March of the Machine Type: Creature — Human Warrior Rarity: Rare Cost: {2}{G}{G} Backup 1TrampleWhenever this creature deals combat damage to a player or battle, look at that many cards from the top of your library. You may reveal a creature or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
-  Updated: 2026-03-21T08:24:57Z
+  Updated: 2026-04-08T18:14:54Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/aa1db4e3-e98c-49af-8682-3b7aa20bc31e_255b9549-6b19-463b-93f3-e5257dd21053.png?v=1757715642
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/aa1db4e3-e98c-49af-8682-3b7aa20bc31e_7ba512c3-5fcb-4aa4-b367-63190083e944.png?v=1775377113
   - [Near Mint](https://www.pokejeux.ca/products/doomskar-warrior-march-of-the-machine?variant=43789406601369)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/doomskar-warrior-march-of-the-machine?variant=43789406634137)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/doomskar-warrior-march-of-the-machine?variant=43789406666905)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65760,7 +65898,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/doomskar-warrior-march-of-the-machine?variant=43789406797977)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/doomskar-warrior-march-of-the-machine?variant=43789406830745)
     Availability: Not Available
     Price: $0.50 CAD
@@ -65771,17 +65909,17 @@
     Availability: Not Available
     Price: $0.40 CAD
 - [Djeru and Hazoret [March of the Machine]](https://www.pokejeux.ca/products/djeru-and-hazoret-march-of-the-machine): Set: March of the Machine Type: Legendary Creature — Human God Rarity: Rare Cost: {2}{R}{R}{W} As long as you have one or fewer cards in hand, Dieru and Hazoret has vigilance and haste.Whenever Djeru and Hazoret attacks, look at the top six cards of your library. You may exile a legendary creature card from among them. Put the rest on the bottom of your library in a random order. Until end of turn, you may cast the exiled card without paying its mana cost.
-  Updated: 2026-03-21T10:08:56Z
+  Updated: 2026-04-08T18:12:50Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/1db1ae7b-ed48-409f-8d50-07c7e8c6c128_737160eb-33fe-4bdc-a928-406272f1d9c0.png?v=1757882391
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/1db1ae7b-ed48-409f-8d50-07c7e8c6c128_a520a37f-a9bf-485c-b4e1-1544878aa936.png?v=1775371770
   - [Near Mint](https://www.pokejeux.ca/products/djeru-and-hazoret-march-of-the-machine?variant=43789407649945)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/djeru-and-hazoret-march-of-the-machine?variant=43789407682713)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/djeru-and-hazoret-march-of-the-machine?variant=43789407715481)
     Availability: Not Available
     Price: $0.40 CAD
@@ -65796,7 +65934,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/djeru-and-hazoret-march-of-the-machine?variant=43789407846553)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/djeru-and-hazoret-march-of-the-machine?variant=43789407879321)
     Availability: Not Available
     Price: $0.60 CAD
@@ -65807,17 +65945,17 @@
     Availability: Not Available
     Price: $0.50 CAD
 - [Corrupted Conviction [March of the Machine]](https://www.pokejeux.ca/products/corrupted-conviction-march-of-the-machine): Set: March of the Machine Type: Instant Rarity: Common Cost: {B} As an additional cost to cast this spell, sacrifice a creature.Draw two cards. “For the good of all, those who stand against the harmony of Phyrexia must be cut down.” —Ajani Goldmane
-  Updated: 2026-03-30T18:00:37Z
+  Updated: 2026-04-08T17:46:45Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/ce133ad5-8748-4a3d-ae8c-7b2a5938927d.png?v=1757784354
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/ce133ad5-8748-4a3d-ae8c-7b2a5938927d.png?v=1775203785
   - [Near Mint](https://www.pokejeux.ca/products/corrupted-conviction-march-of-the-machine?variant=43789408862361)
     Availability: Available
-    Price: $1.40 CAD
+    Price: $1.50 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/corrupted-conviction-march-of-the-machine?variant=43789408895129)
     Availability: Not Available
-    Price: $0.70 CAD
+    Price: $0.75 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/corrupted-conviction-march-of-the-machine?variant=43789408927897)
     Availability: Not Available
     Price: $0.80 CAD
@@ -65829,10 +65967,10 @@
     Price: $0.70 CAD
   - [Near Mint Foil](https://www.pokejeux.ca/products/corrupted-conviction-march-of-the-machine?variant=43789409026201)
     Availability: Not Available
-    Price: $2.10 CAD
+    Price: $1.55 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/corrupted-conviction-march-of-the-machine?variant=43789409058969)
     Availability: Not Available
-    Price: $1.05 CAD
+    Price: $0.78 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/corrupted-conviction-march-of-the-machine?variant=43789409091737)
     Availability: Not Available
     Price: $1.20 CAD
@@ -65843,17 +65981,17 @@
     Availability: Not Available
     Price: $1.00 CAD
 - [Complete the Circuit [March of the Machine]](https://www.pokejeux.ca/products/complete-the-circuit-march-of-the-machine): Set: March of the Machine Type: Instant Rarity: Rare Cost: {5}{U} Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)You may cast sorcery spells this turn as though they had flash.When you next cast an instant or sorcery spell this turn, copy that spell twice. You may choose new targets for the copies.
-  Updated: 2026-03-21T01:07:21Z
+  Updated: 2026-04-08T17:42:22Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/cdf5de96-9418-48f1-a18e-01a0108c4f97_e4b64baa-8ba7-4f79-a860-68f5dacd2bab.png?v=1757662963
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/cdf5de96-9418-48f1-a18e-01a0108c4f97_2ee5c49b-d746-46ed-ae07-4b7cd93c7be1.png?v=1775192796
   - [Near Mint](https://www.pokejeux.ca/products/complete-the-circuit-march-of-the-machine?variant=43789410467993)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/complete-the-circuit-march-of-the-machine?variant=43789410500761)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/complete-the-circuit-march-of-the-machine?variant=43789410533529)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65868,7 +66006,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/complete-the-circuit-march-of-the-machine?variant=43789410664601)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/complete-the-circuit-march-of-the-machine?variant=43789410697369)
     Availability: Not Available
     Price: $0.50 CAD
@@ -65879,17 +66017,17 @@
     Availability: Not Available
     Price: $0.40 CAD
 - [Compleated Huntmaster [March of the Machine]](https://www.pokejeux.ca/products/compleated-huntmaster-march-of-the-machine): Set: March of the Machine Type: Creature — Phyrexian Elf Warrior Rarity: Uncommon Cost: {2}{B} {1}, {T}, Sacrifice another creature or artifact: Incubate 3. (Create an Incubator  with three +1/+1 counters on it and “{2}: Transform this artifact.” It transforms into a 0/0 Phyrexian artifact creature.) The elves of Loryn sought perfection. The Etched Host supplied it.
-  Updated: 2026-03-21T00:24:34Z
+  Updated: 2026-04-08T17:42:21Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/4fc23af5-18dd-45f9-8d82-76b48aaf6d4d_aa89345a-948e-457d-8256-8d5206f68d52.png?v=1757923928
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/4fc23af5-18dd-45f9-8d82-76b48aaf6d4d_eca12900-49cb-4104-9881-ef26bb7044bb.png?v=1775192775
   - [Near Mint](https://www.pokejeux.ca/products/compleated-huntmaster-march-of-the-machine?variant=43789410795673)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/compleated-huntmaster-march-of-the-machine?variant=43789410828441)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/compleated-huntmaster-march-of-the-machine?variant=43789410861209)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65904,7 +66042,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/compleated-huntmaster-march-of-the-machine?variant=43789410992281)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/compleated-huntmaster-march-of-the-machine?variant=43789411025049)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65915,17 +66053,17 @@
     Availability: Not Available
     Price: $0.32 CAD
 - [Collective Nightmare [March of the Machine]](https://www.pokejeux.ca/products/collective-nightmare-march-of-the-machine): Set: March of the Machine Type: Instant Rarity: Uncommon Cost: {2}{B} Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)Target creature gets -3/-3 until end of turn. Night fell all at once. Specifically, on the Phyrexian.
-  Updated: 2026-03-20T22:53:47Z
+  Updated: 2026-04-08T17:38:07Z
   Vendor: Magic: The Gathering
   Product Type: MTG Single
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/05864d3a-d8bb-4ddf-b721-883632050cb1.png?v=1757579864
+  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/05864d3a-d8bb-4ddf-b721-883632050cb1.png?v=1775189182
   - [Near Mint](https://www.pokejeux.ca/products/collective-nightmare-march-of-the-machine?variant=43789411483801)
     Availability: Available
     Price: $0.95 CAD
   - [Lightly Played](https://www.pokejeux.ca/products/collective-nightmare-march-of-the-machine?variant=43789411516569)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played](https://www.pokejeux.ca/products/collective-nightmare-march-of-the-machine?variant=43789411549337)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65940,7 +66078,7 @@
     Price: $0.95 CAD
   - [Lightly Played Foil](https://www.pokejeux.ca/products/collective-nightmare-march-of-the-machine?variant=43789411680409)
     Availability: Not Available
-    Price: $0.50 CAD
+    Price: $0.48 CAD
   - [Moderately Played Foil](https://www.pokejeux.ca/products/collective-nightmare-march-of-the-machine?variant=43789411713177)
     Availability: Not Available
     Price: $0.38 CAD
@@ -65950,49 +66088,13 @@
   - [Damaged Foil](https://www.pokejeux.ca/products/collective-nightmare-march-of-the-machine?variant=43789411778713)
     Availability: Not Available
     Price: $0.32 CAD
-- [Artistic Refusal [March of the Machine]](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine): Set: March of the Machine Type: Instant Rarity: Uncommon Cost: {4}{U}{U} Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)Choose one or both —• Counter target spell.• Draw two cards, then discard a card. Errant wouldn't allow anything to stop her from decorating the streets of New Capenna.
-  Updated: 2026-03-21T03:33:33Z
-  Vendor: Magic: The Gathering
-  Product Type: MTG Single
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0621/1669/2121/files/2bd05f97-ef8b-4cbe-a44b-6501aa5895b0_87721736-5f65-46c3-9182-68b35d3a995c.png?v=1764725371
-  - [Near Mint](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789413810329)
-    Availability: Available
-    Price: $0.95 CAD
-  - [Lightly Played](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789413843097)
-    Availability: Not Available
-    Price: $0.50 CAD
-  - [Moderately Played](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789413875865)
-    Availability: Not Available
-    Price: $0.38 CAD
-  - [Heavily Played](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789413908633)
-    Availability: Not Available
-    Price: $0.34 CAD
-  - [Damaged](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789413941401)
-    Availability: Not Available
-    Price: $0.32 CAD
-  - [Near Mint Foil](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789413974169)
-    Availability: Available
-    Price: $0.95 CAD
-  - [Lightly Played Foil](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789414006937)
-    Availability: Not Available
-    Price: $0.50 CAD
-  - [Moderately Played Foil](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789414039705)
-    Availability: Not Available
-    Price: $0.38 CAD
-  - [Heavily Played Foil](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789414072473)
-    Availability: Not Available
-    Price: $0.34 CAD
-  - [Damaged Foil](https://www.pokejeux.ca/products/artistic-refusal-march-of-the-machine?variant=43789414105241)
-    Availability: Not Available
-    Price: $0.32 CAD
-[List Continued](https://www.pokejeux.ca/llms.txt?type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3ODQxNDE4MDUxNzM3LCJsYXN0X3ZhbHVlIjoiNzg0MTQxODA1MTczNyJ9)
+[List Continued](https://www.pokejeux.ca/llms.txt?type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3ODQxNDE3OTg2MjAxLCJsYXN0X3ZhbHVlIjoiNzg0MTQxNzk4NjIwMSJ9)
 
 ## Collections
 
 - [Pokémon Sealed Products | Booster Boxes Packs ETB - Poké Jeux](https://www.pokejeux.ca/collections/pokemon): Shop Pokémon TCG sealed products. Booster boxes, elite trainer boxes, booster packs & collections. Latest sets & classics. Fast shipping in Canada!
-  Updated: 2026-04-01T17:18:12Z
-  Total Products: 199
+  Updated: 2026-04-08T17:51:23Z
+  Total Products: 182
 - [Anime Inspired Cards](https://www.pokejeux.ca/collections/anime-cards)
   Updated: 2026-03-04T15:29:10Z
   Total Products: 65
@@ -66000,26 +66102,26 @@
   Updated: 2026-03-04T15:29:10Z
   Total Products: 38
 - [All figurines](https://www.pokejeux.ca/collections/tout-nos-figurines)
-  Updated: 2026-04-01T11:23:59Z
-  Total Products: 99
+  Updated: 2026-04-07T11:23:53Z
+  Total Products: 86
 - [Nostalgix](https://www.pokejeux.ca/collections/nostalgix)
   Updated: 2026-03-04T15:29:10Z
   Total Products: 7
 - [Protection and accessories (TCG)](https://www.pokejeux.ca/collections/protection-de-carte)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 201
 - [Hockey](https://www.pokejeux.ca/collections/hockey)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 60
 - [Baseball](https://www.pokejeux.ca/collections/baseball)
   Updated: 2026-03-04T15:29:10Z
   Total Products: 20
 - [New Products | Latest Pokémon Disney Lorcana Releases - Poké Jeux](https://www.pokejeux.ca/collections/new-collection): Discover the newest  card game products! Latest Pokémon TCG, Disney Lorcana, and more. Pre-orders and new releases. Shop now in Canada!
-  Updated: 2026-04-01T19:50:23Z
-  Total Products: 4901
+  Updated: 2026-04-08T19:36:49Z
+  Total Products: 4843
 - [Best  products](https://www.pokejeux.ca/collections/best--collection)
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 282457
+  Updated: 2026-04-08T20:03:11Z
+  Total Products: 282910
 - [Wall decorations](https://www.pokejeux.ca/collections/decoration-murale)
   Updated: 2026-03-04T15:29:11Z
   Total Products: 10
@@ -66027,19 +66129,19 @@
   Updated: 2026-03-04T15:29:11Z
   Total Products: 5
 - [ Card Games | Pokémon Disney Lorcana TCG - Poké Jeux](https://www.pokejeux.ca/collections/carte-de-collection): Shop  card games including Pokémon TCG, Disney Lorcana, and more. Booster packs, boxes, and sealed products. Fast shipping in Canada!
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 32790
+  Updated: 2026-04-08T19:17:52Z
+  Total Products: 32812
 - [Sport cards](https://www.pokejeux.ca/collections/cartes-sportives)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 105
 - [Tous les gundams](https://www.pokejeux.ca/collections/tous-les-gundams)
   Updated: 2026-03-15T11:22:35Z
   Total Products: 89
 - [All model kits](https://www.pokejeux.ca/collections/tous-les-kit-de-maquettes)
-  Updated: 2026-03-28T11:21:19Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 43
 - [All other items](https://www.pokejeux.ca/collections/tous-les-articles-divers)
-  Updated: 2026-03-31T11:20:49Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 261
 - [Flesh and blood Sealed](https://www.pokejeux.ca/collections/flesh-and-blood)
   Updated: 2026-03-04T15:29:11Z
@@ -66048,8 +66150,8 @@
   Updated: 2026-03-25T23:43:09Z
   Total Products: 57
 - [Plush](https://www.pokejeux.ca/collections/plush)
-  Updated: 2026-03-31T11:20:49Z
-  Total Products: 69
+  Updated: 2026-04-07T11:23:53Z
+  Total Products: 68
 - [Kadokawa](https://www.pokejeux.ca/collections/kadokawa)
   Updated: 2026-03-04T15:29:11Z
   Total Products: 2
@@ -66072,8 +66174,8 @@
   Updated: 2026-03-04T15:29:12Z
   Total Products: 1
 - [](https://www.pokejeux.ca/collections/)
-  Updated: 2026-04-01T11:23:59Z
-  Total Products: 216
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 197
 - [Metazoo](https://www.pokejeux.ca/collections/metazoo)
   Updated: 2026-03-04T15:29:12Z
   Total Products: 117
@@ -66084,8 +66186,8 @@
   Updated: 2026-03-04T15:29:12Z
   Total Products: 20
 - [AVADA - Best Sellers](https://www.pokejeux.ca/collections/avada-best-sellers)
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 282457
+  Updated: 2026-04-08T20:03:11Z
+  Total Products: 282910
 - [Garbage Pail Sealed](https://www.pokejeux.ca/collections/garbage-pail)
   Updated: 2026-03-04T15:29:12Z
   Total Products: 4
@@ -66099,7 +66201,7 @@
   Updated: 2026-03-04T15:29:13Z
   Total Products: 6
 - [Our Disney Lorcana](https://www.pokejeux.ca/collections/lorcana): Explore our selection of Disney Lorcana products from old to new.
-  Updated: 2026-03-30T11:20:45Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 48
 - [Gift Cards](https://www.pokejeux.ca/collections/cartes-cadeaux): Poké Jeux Electronic Gift Card Policy 1. Purchase of Electronic Gift Cards: a. Electronic gift cards for Poké Jeux are available for purchase online on our website or in-store. b. The minimum amount for a Poké Jeux electronic gift card is $25. c. The maximum amount for a Poké Jeux electronic gift card is $100. 2. Use of Poké Jeux Electronic Gift Cards: a. Poké Jeux electronic gift cards can be used for the purchase of products in-store or online. b. Poké Jeux electronic gift cards cannot be exchanged for cash. c. The card balance for Poké Jeux can be checked in-store or online. 3. Validity of Poké Jeux Electronic Gift Cards: a. Poké Jeux electronic gift cards have no expiration date, as per Quebec law. b. The remaining balance on the Poké Jeux gift card will not expire. 4. Loss or Theft of Poké Jeux Gift Card: a. The cardholder is responsible for the security of the Poké Jeux gift card. b. In case of loss or theft of a Poké Jeux gift card, please contact us immediately. We will do our best to assist you, and the remaining balance will be protected. 5. Refunds for Poké Jeux Electronic Gift Cards: a. Poké Jeux electronic gift cards are non-refundable. 6. General Terms for Poké Jeux Gift Cards: a. We, at Poké Jeux, reserve the right to modify this policy at any time without prior notice.
   Updated: 2026-03-04T15:29:13Z
@@ -66120,155 +66222,155 @@
   Updated: 2026-04-01T11:23:59Z
   Total Products: 460
 - [Pokemon: Singles](https://www.pokejeux.ca/collections/pokemon-single)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 15393
+  Updated: 2026-04-08T19:42:37Z
+  Total Products: 15531
 - [Magic: The Gathering Singles](https://www.pokejeux.ca/collections/magic-the-gathering-singles)
-  Updated: 2026-04-01T09:31:33Z
-  Total Products: 8776
+  Updated: 2026-04-08T20:01:58Z
+  Total Products: 8775
 - [YGO Singles](https://www.pokejeux.ca/collections/ygo-single)
   Updated: 2026-03-04T15:29:13Z
   Total Products: 104
 - [Sword & Shield: Lost Origin](https://www.pokejeux.ca/collections/sword-shield-lost-origin)
-  Updated: 2026-04-01T18:49:58Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 217
 - [Sword & Shield: Crown Zenith](https://www.pokejeux.ca/collections/sword-shield-crown-zenith)
-  Updated: 2026-04-01T18:46:37Z
+  Updated: 2026-04-02T09:09:53Z
   Total Products: 161
 - [Sword & Shield: Silver Tempest](https://www.pokejeux.ca/collections/sword-shield-silver-tempest)
-  Updated: 2026-04-01T18:48:43Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 215
 - [Pokémon GO](https://www.pokejeux.ca/collections/pokemon-go)
-  Updated: 2026-04-01T17:28:04Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 91
 - [Sword & Shield: Astral Radiance](https://www.pokejeux.ca/collections/sword-shield-astral-radiance)
-  Updated: 2026-04-01T19:20:51Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 216
 - [Sword & Shield: Brilliant Stars](https://www.pokejeux.ca/collections/sword-shield-brilliant-stars)
-  Updated: 2026-04-01T18:48:45Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 194
 - [Sword & Shield: Fusion Strike](https://www.pokejeux.ca/collections/sword-shield-fusion-strike)
-  Updated: 2026-04-01T17:39:09Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 284
 - [Celebrations: 25th Anniversary](https://www.pokejeux.ca/collections/celebrations-25th-anniversary)
-  Updated: 2026-04-01T19:00:18Z
+  Updated: 2026-04-04T11:22:08Z
   Total Products: 26
 - [Sword & Shield: Evolving Skies](https://www.pokejeux.ca/collections/sword-shield-evolving-skies)
-  Updated: 2026-04-01T19:20:52Z
+  Updated: 2026-04-03T01:24:46Z
   Total Products: 237
 - [Sword & Shield: Chilling Reign](https://www.pokejeux.ca/collections/sword-shield-chilling-reign)
-  Updated: 2026-04-01T19:03:43Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 233
 - [Sword & Shield: Battle Styles](https://www.pokejeux.ca/collections/sword-shield-battle-styles)
-  Updated: 2026-04-01T18:29:08Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 183
 - [Sword & Shield: Shining Fates](https://www.pokejeux.ca/collections/sword-shield-shining-fates)
-  Updated: 2026-04-01T19:02:14Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 73
 - [Sword & Shield: Vivid Voltage](https://www.pokejeux.ca/collections/sword-shield-vivid-voltage)
-  Updated: 2026-04-01T18:52:01Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 203
 - [Sword & Shield: Champion's Path](https://www.pokejeux.ca/collections/sword-shield-champions-path)
-  Updated: 2026-04-01T15:52:51Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 80
 - [Sword & Shield: Darkness Ablaze](https://www.pokejeux.ca/collections/sword-shield-darkness-ablaze)
-  Updated: 2026-04-01T19:00:17Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 201
 - [Sword & Shield: Rebel Clash](https://www.pokejeux.ca/collections/sword-shield-rebel-clash)
-  Updated: 2026-04-01T18:50:50Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 209
 - [Sword & Shield Base Set](https://www.pokejeux.ca/collections/sword-shield-base-set)
-  Updated: 2026-04-01T17:05:32Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 225
 - [Scarlet & Violet: Base Set](https://www.pokejeux.ca/collections/scarlet-violet-base-set)
-  Updated: 2026-04-01T18:52:03Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 258
 - [Scarlet & Violet: Paldea Evolved](https://www.pokejeux.ca/collections/scarlet-violet-paldea-evolved)
-  Updated: 2026-04-01T18:23:51Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 279
 - [Scarlet & Violet: Obsidian Flames](https://www.pokejeux.ca/collections/scarlet-violet-obsidian-flames)
-  Updated: 2026-04-01T18:32:34Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 230
 - [Scarlet & Violet: 151](https://www.pokejeux.ca/collections/scarlet-violet-151)
-  Updated: 2026-04-01T19:17:53Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 208
 - [Scarlet & Violet: Paradox Rift](https://www.pokejeux.ca/collections/scarlet-violet-paradox-rift)
-  Updated: 2026-04-01T19:17:31Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 266
 - [Paldean Fates](https://www.pokejeux.ca/collections/paldean-fates)
-  Updated: 2026-04-01T19:11:11Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 244
 - [Scarlet & Violet: Temporal Forces](https://www.pokejeux.ca/collections/scarlet-violet-temporal-forces)
-  Updated: 2026-04-01T19:11:12Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 218
 - [Fresh and Blood (TCG)](https://www.pokejeux.ca/collections/fresh-and-blood-tcg)
   Updated: 2026-03-04T15:29:15Z
   Total Products: 0
 - [Sun and Moon Base set](https://www.pokejeux.ca/collections/sun-and-moon-base-set)
-  Updated: 2026-04-01T19:20:53Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 172
 - [Sun & Moon: Guardians Rising](https://www.pokejeux.ca/collections/sun-moon-guardians-rising)
-  Updated: 2026-04-01T18:55:08Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 169
 - [Sun & Moon: Burning Shadows](https://www.pokejeux.ca/collections/sun-moon-burning-shadows)
-  Updated: 2026-04-01T19:14:48Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 169
 - [Sun & Moon: Shining Legends](https://www.pokejeux.ca/collections/sun-moon-shining-legends)
-  Updated: 2026-04-01T18:16:17Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 78
 - [Sun & Moon: Crimson Invasion](https://www.pokejeux.ca/collections/sun-moon-crimson-invasion)
-  Updated: 2026-04-01T17:14:39Z
+  Updated: 2026-04-04T11:22:08Z
   Total Products: 124
 - [Sun & Moon: Ultra Prism](https://www.pokejeux.ca/collections/sun-moon-ultra-prism)
-  Updated: 2026-04-01T19:20:44Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 173
 - [Sun & Moon: Forbidden Light](https://www.pokejeux.ca/collections/sun-moon-forbidden-light)
-  Updated: 2026-04-01T19:03:44Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 146
 - [Sun & Moon: Celestial Storm](https://www.pokejeux.ca/collections/sun-moon-celestial-storm)
-  Updated: 2026-04-01T19:03:43Z
+  Updated: 2026-04-02T11:23:56Z
   Total Products: 183
 - [Sun & Moon: Dragon Majesty](https://www.pokejeux.ca/collections/sun-moon-dragon-majesty)
-  Updated: 2026-04-01T19:17:52Z
+  Updated: 2026-04-03T01:41:19Z
   Total Products: 78
 - [Sun & Moon: Lost Thunder](https://www.pokejeux.ca/collections/sun-moon-lost-thunder)
-  Updated: 2026-04-01T18:43:16Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 236
 - [Sun & Moon: Team Up](https://www.pokejeux.ca/collections/sun-moon-team-up)
-  Updated: 2026-04-01T18:41:46Z
+  Updated: 2026-04-05T11:20:07Z
   Total Products: 205
 - [Sun & Moon: Unbroken Bonds](https://www.pokejeux.ca/collections/sun-moon-unbroken-bonds)
-  Updated: 2026-04-01T19:05:08Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 234
 - [Sun & Moon: Unified Minds](https://www.pokejeux.ca/collections/sun-moon-unified-minds)
-  Updated: 2026-04-01T18:59:08Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 258
 - [Sun & Moon: Hidden Fates](https://www.pokejeux.ca/collections/sun-moon-hidden-fates)
-  Updated: 2026-04-01T17:32:18Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 69
 - [Sun & Moon: Cosmic Eclipse](https://www.pokejeux.ca/collections/sun-moon-cosmic-eclipse)
-  Updated: 2026-04-01T19:14:45Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 271
 - [Scarlet & Violet: Black Star Promos](https://www.pokejeux.ca/collections/scarlet-violet-black-star-promos)
-  Updated: 2026-04-01T19:18:33Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 285
 - [Sword & Shield: Black Star Promos](https://www.pokejeux.ca/collections/sword-shield-black-star-promos)
-  Updated: 2026-04-01T19:14:47Z
+  Updated: 2026-04-04T11:22:08Z
   Total Products: 341
 - [Sun & Moon: Black Star Promos](https://www.pokejeux.ca/collections/sun-moon-black-star-promos)
-  Updated: 2026-04-01T19:20:44Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 328
 - [Lorcana Singles](https://www.pokejeux.ca/collections/lorcana-the-first-chapter)
-  Updated: 2026-03-30T16:00:26Z
-  Total Products: 1850
+  Updated: 2026-04-07T21:23:20Z
+  Total Products: 1847
 - [DC Comics](https://www.pokejeux.ca/collections/dc-comics)
   Updated: 2026-03-04T15:29:16Z
   Total Products: 19
 - [Pokémon (TCG Preorder)](https://www.pokejeux.ca/collections/pokemon-tcg-preorder)
-  Updated: 2026-03-30T11:20:45Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 21
 - [Magic (TCG Pre-order)](https://www.pokejeux.ca/collections/magic-tcg-pre-order)
-  Updated: 2026-03-26T11:22:32Z
-  Total Products: 9
+  Updated: 2026-04-06T22:43:46Z
+  Total Products: 8
 - [Squishmallows](https://www.pokejeux.ca/collections/squishmallows)
   Updated: 2026-03-04T15:29:17Z
   Total Products: 13
@@ -66288,8 +66390,8 @@
   Updated: 2026-03-30T16:11:00Z
   Total Products: 222
 - [One Piece Singles](https://www.pokejeux.ca/collections/one-piece-single)
-  Updated: 2026-03-30T00:56:18Z
-  Total Products: 264
+  Updated: 2026-04-04T20:46:25Z
+  Total Products: 266
 - [Force of Will Singles](https://www.pokejeux.ca/collections/force-of-will-single)
   Updated: 2026-03-04T15:29:17Z
   Total Products: 366
@@ -66306,394 +66408,394 @@
   Updated: 2026-03-25T11:19:27Z
   Total Products: 52
 - [All product except Single](https://www.pokejeux.ca/collections/all-product-except-single)
-  Updated: 2026-04-01T19:50:24Z
-  Total Products: 1549
+  Updated: 2026-04-08T19:36:49Z
+  Total Products: 1500
 - [All Singles](https://www.pokejeux.ca/collections/all-singles)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 30000
+  Updated: 2026-04-08T20:01:58Z
+  Total Products: 30127
 - [All Single Under 1$](https://www.pokejeux.ca/collections/all-single-under-1)
-  Updated: 2026-04-01T19:00:47Z
-  Total Products: 19086
+  Updated: 2026-04-08T20:01:58Z
+  Total Products: 19036
 - [All Single above 1$](https://www.pokejeux.ca/collections/all-single-above-1)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 15997
+  Updated: 2026-04-08T19:56:19Z
+  Total Products: 16124
 - [All Single under 50$ but above 1$](https://www.pokejeux.ca/collections/all-single-under-50-but-above-1)
-  Updated: 2026-04-01T19:20:46Z
-  Total Products: 15448
+  Updated: 2026-04-08T19:56:19Z
+  Total Products: 15541
 - [All Single above 50$](https://www.pokejeux.ca/collections/all-single-above-50)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 603
+  Updated: 2026-04-08T19:42:38Z
+  Total Products: 661
 - [All product except liquidation and pre order and mystery and combo and Single](https://www.pokejeux.ca/collections/all-product-except-sealed-products)
-  Updated: 2026-04-01T19:50:24Z
-  Total Products: 1320
+  Updated: 2026-04-08T19:36:49Z
+  Total Products: 1290
 - [All sealed products](https://www.pokejeux.ca/collections/all-sealed-products)
-  Updated: 2026-03-30T11:20:45Z
-  Total Products: 52
+  Updated: 2026-04-08T17:48:07Z
+  Total Products: 46
 - [Lorcana (TCG Preorder)](https://www.pokejeux.ca/collections/lorcana-tcg-preorder)
   Updated: 2026-03-04T15:29:18Z
   Total Products: 0
 - [All Single Under 1$ - Pokémon](https://www.pokejeux.ca/collections/all-single-under-1-pokemon)
-  Updated: 2026-04-01T19:00:47Z
-  Total Products: 8830
+  Updated: 2026-04-08T18:48:24Z
+  Total Products: 8777
 - [All Single Under 1$ - Lorcana](https://www.pokejeux.ca/collections/all-single-under-1-lorcana)
   Updated: 2026-03-30T15:30:55Z
   Total Products: 1708
 - [All Single Under 1$ - MTG](https://www.pokejeux.ca/collections/all-single-under-1-mtg)
-  Updated: 2026-04-01T09:31:33Z
-  Total Products: 7684
+  Updated: 2026-04-08T20:01:58Z
+  Total Products: 7687
 - [All Single Under 1$ - Force of will](https://www.pokejeux.ca/collections/all-single-under-1-force-of-will)
   Updated: 2026-03-04T15:29:18Z
   Total Products: 115
 - [XY: Evolutions](https://www.pokejeux.ca/collections/xy-evolutions)
-  Updated: 2026-04-01T18:57:25Z
+  Updated: 2026-04-02T11:23:56Z
   Total Products: 112
 - [XY: Steam Siege](https://www.pokejeux.ca/collections/xy-steam-siege)
-  Updated: 2026-04-01T18:39:01Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 116
 - [XY: Fates Collide](https://www.pokejeux.ca/collections/xy-fates-collide)
-  Updated: 2026-04-01T18:37:05Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 125
 - [XY: Generations](https://www.pokejeux.ca/collections/xy-generations)
-  Updated: 2026-04-01T19:00:18Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 83
 - [XY: BREAKPoint](https://www.pokejeux.ca/collections/xy-breakpoint)
-  Updated: 2026-04-01T18:50:16Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 123
 - [XY: BREAKthrough](https://www.pokejeux.ca/collections/xy-breakthrough)
-  Updated: 2026-04-01T18:50:49Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 164
 - [XY: Ancient Origins](https://www.pokejeux.ca/collections/xy-ancient-origins)
-  Updated: 2026-04-01T19:20:44Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 98
 - [XY: Roaring Skies](https://www.pokejeux.ca/collections/xy-roaring-skies)
-  Updated: 2026-04-01T19:18:35Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 110
 - [XY: Double Crisis](https://www.pokejeux.ca/collections/xy-double-crisis)
   Updated: 2026-04-01T18:50:17Z
   Total Products: 34
 - [XY: Primal Clash](https://www.pokejeux.ca/collections/xy-primal-clash)
-  Updated: 2026-04-01T18:55:06Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 164
 - [XY: Phantom Forces](https://www.pokejeux.ca/collections/xy-phantom-forces)
-  Updated: 2026-04-01T16:04:44Z
+  Updated: 2026-04-03T01:16:39Z
   Total Products: 122
 - [XY: Furious Fists](https://www.pokejeux.ca/collections/xy-furious-fists)
-  Updated: 2026-04-01T19:14:45Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 113
 - [XY: Flashfire](https://www.pokejeux.ca/collections/xy-flashfire)
-  Updated: 2026-04-01T18:48:43Z
+  Updated: 2026-04-03T01:27:08Z
   Total Products: 109
 - [XY: Kalos Starter Set](https://www.pokejeux.ca/collections/xy-kalos-starter-set)
-  Updated: 2026-04-01T16:05:46Z
+  Updated: 2026-04-02T02:37:14Z
   Total Products: 45
 - [XY: Base Set](https://www.pokejeux.ca/collections/xy-base-set)
-  Updated: 2026-04-01T18:50:49Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 147
 - [XY: Black Star Promos](https://www.pokejeux.ca/collections/xy-black-star-promos)
-  Updated: 2026-04-01T18:59:07Z
+  Updated: 2026-04-04T11:22:08Z
   Total Products: 257
 - [Black & White: Legendary Treasures](https://www.pokejeux.ca/collections/black-white-legendary-treasures)
   Updated: 2026-04-01T19:12:33Z
   Total Products: 115
 - [Black & White: Plasma Blast](https://www.pokejeux.ca/collections/black-white-plasma-blast)
-  Updated: 2026-04-01T18:59:09Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 105
 - [Black & White: Plasma Freeze](https://www.pokejeux.ca/collections/black-white-plasma-freeze)
-  Updated: 2026-04-01T18:49:48Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 122
 - [Black & White: Plasma Storm](https://www.pokejeux.ca/collections/black-white-plasma-storm)
-  Updated: 2026-04-01T19:20:46Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 138
 - [Black & White: Boundaries Crossed](https://www.pokejeux.ca/collections/black-white-boundaries-crossed)
-  Updated: 2026-04-01T18:39:01Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 153
 - [Black & White: Dragon Vault](https://www.pokejeux.ca/collections/black-white-dragon-vault)
   Updated: 2026-04-01T16:37:39Z
   Total Products: 21
 - [Black & White: Dragons Exalted](https://www.pokejeux.ca/collections/black-white-dragons-exalted)
-  Updated: 2026-04-01T19:20:42Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 128
 - [Black & White: Dark Explorers](https://www.pokejeux.ca/collections/black-white-dark-explorers)
-  Updated: 2026-04-01T19:14:46Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 111
 - [Black & White: Next Destinies](https://www.pokejeux.ca/collections/black-white-next-destinies)
-  Updated: 2026-04-01T16:45:38Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 103
 - [Black & White: Noble Victories](https://www.pokejeux.ca/collections/black-white-noble-victories)
-  Updated: 2026-04-01T17:32:17Z
+  Updated: 2026-04-03T01:33:52Z
   Total Products: 102
 - [Black & White: Emerging Powers](https://www.pokejeux.ca/collections/black-white-emerging-powers)
   Updated: 2026-04-01T02:15:32Z
   Total Products: 98
 - [Black & White: Base Set](https://www.pokejeux.ca/collections/black-white-base-set)
-  Updated: 2026-04-01T18:53:52Z
+  Updated: 2026-04-02T09:09:56Z
   Total Products: 115
 - [HeartGold SoulSilver: Call of Legends](https://www.pokejeux.ca/collections/heartgold-soulsilver-call-of-legends)
-  Updated: 2026-04-01T17:45:25Z
+  Updated: 2026-04-03T01:19:49Z
   Total Products: 106
 - [HeartGold SoulSilver: HS Triumphant](https://www.pokejeux.ca/collections/heartgold-soulsilver-hs-triumphant)
-  Updated: 2026-04-01T18:52:40Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 104
 - [HeartGold SoulSilver: Undaunted](https://www.pokejeux.ca/collections/heartgold-soulsilver-undaunted)
-  Updated: 2026-04-01T18:44:21Z
+  Updated: 2026-04-02T11:23:51Z
   Total Products: 91
 - [HeartGold SoulSilver: Unleashed](https://www.pokejeux.ca/collections/heartgold-soulsilver-unleashed)
-  Updated: 2026-04-01T19:18:35Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 96
 - [HeartGold SoulSilver: Black Star Promos](https://www.pokejeux.ca/collections/heartgold-soulsilver-black-star-promos)
-  Updated: 2026-04-01T16:08:49Z
+  Updated: 2026-04-03T01:45:35Z
   Total Products: 38
 - [HeartGold SoulSilver: Base Set](https://www.pokejeux.ca/collections/heartgold-soulsilver-base-set)
-  Updated: 2026-04-01T18:55:08Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 126
 - [Platinum: Base Set](https://www.pokejeux.ca/collections/platinum-baset-set)
-  Updated: 2026-04-01T19:03:43Z
+  Updated: 2026-04-03T01:16:47Z
   Total Products: 133
 - [Platinum: Rising Rivals](https://www.pokejeux.ca/collections/platinum-rising-rivals)
-  Updated: 2026-04-01T19:18:33Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 120
 - [Platinum: Supreme Victors](https://www.pokejeux.ca/collections/platinum-supreme-victors)
-  Updated: 2026-04-01T19:20:51Z
+  Updated: 2026-04-05T11:20:07Z
   Total Products: 153
 - [Platinum: Arceus](https://www.pokejeux.ca/collections/platinum-arceus)
-  Updated: 2026-04-01T16:03:43Z
+  Updated: 2026-04-03T01:16:39Z
   Total Products: 111
 - [Platinum: Pokemon Rumble](https://www.pokejeux.ca/collections/platinum-pokemon-rumble)
-  Updated: 2026-04-01T16:44:51Z
+  Updated: 2026-04-03T01:06:57Z
   Total Products: 16
 - [All Single under 1$: Platinum](https://www.pokejeux.ca/collections/all-single-under-1-platinum)
   Updated: 2026-03-04T15:29:21Z
   Total Products: 0
 - [Diamond & Pearl: Base Set](https://www.pokejeux.ca/collections/diamond-pearl-base-set)
-  Updated: 2026-04-01T19:14:49Z
+  Updated: 2026-04-02T11:23:56Z
   Total Products: 130
 - [Diamond & Pearl: Black Star Promos](https://www.pokejeux.ca/collections/diamond-pearl-black-star-promos)
-  Updated: 2026-04-01T18:54:23Z
+  Updated: 2026-04-03T01:41:20Z
   Total Products: 65
 - [Diamond & Pearl: Mysterious Treasures](https://www.pokejeux.ca/collections/diamond-pearl-mysterious-treasures)
-  Updated: 2026-04-01T18:41:45Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 124
 - [Diamond & Pearl: Secret Wonders](https://www.pokejeux.ca/collections/diamond-pearl-secret-wonders)
-  Updated: 2026-04-01T19:09:16Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 132
 - [Diamond & Pearl: Great Encounters](https://www.pokejeux.ca/collections/diamond-pearl-great-encounters)
-  Updated: 2026-04-01T16:45:38Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 106
 - [Diamond & Pearl: Majestic Dawn](https://www.pokejeux.ca/collections/diamond-pearl-majestic-dawn)
-  Updated: 2026-04-01T18:53:07Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 100
 - [Diamond & Pearl: Legends Awakened](https://www.pokejeux.ca/collections/diamond-pearl-legends-awakened)
-  Updated: 2026-04-01T18:49:57Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 146
 - [Diamond & Pearl: Stormfront](https://www.pokejeux.ca/collections/diamond-pearl-stormfront)
-  Updated: 2026-04-01T18:29:07Z
+  Updated: 2026-04-02T08:15:02Z
   Total Products: 106
 - [EX Ruby & Sapphire: Base Set](https://www.pokejeux.ca/collections/ex-ruby-sapphire-base-set)
-  Updated: 2026-04-01T19:00:49Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 109
 - [EX Ruby & Sapphire: Sandstorm](https://www.pokejeux.ca/collections/ex-ruby-sapphire-sandstorm)
-  Updated: 2026-04-01T19:17:24Z
+  Updated: 2026-04-02T08:23:30Z
   Total Products: 99
 - [EX Ruby & Sapphire: Dragon](https://www.pokejeux.ca/collections/ex-ruby-sapphire-dragon)
-  Updated: 2026-04-01T17:07:41Z
+  Updated: 2026-04-03T01:11:18Z
   Total Products: 100
 - [EX Ruby & Sapphire: Team Magma vs Team Aqua](https://www.pokejeux.ca/collections/ex-ruby-sapphire-team-magma-vs-team-aqua)
-  Updated: 2026-04-01T18:55:50Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 97
 - [EX Ruby & Sapphire: Hidden Legends](https://www.pokejeux.ca/collections/ex-ruby-sapphire-hidden-legends)
-  Updated: 2026-04-01T17:45:28Z
+  Updated: 2026-04-02T03:03:49Z
   Total Products: 100
 - [EX Ruby & Sapphire: FireRed & LeafGreen](https://www.pokejeux.ca/collections/ex-ruby-sapphire-firered-leafgreen)
-  Updated: 2026-04-01T18:54:21Z
+  Updated: 2026-04-03T01:45:37Z
   Total Products: 116
 - [EX Ruby & Sapphire: Team Rocket Returns](https://www.pokejeux.ca/collections/ex-ruby-sapphire-team-rocket-returns)
-  Updated: 2026-04-01T19:18:33Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 206
 - [EX Ruby & Sapphire: Deoxys](https://www.pokejeux.ca/collections/ex-ruby-sapphire-deoxys)
-  Updated: 2026-04-01T19:20:46Z
+  Updated: 2026-04-03T01:42:25Z
   Total Products: 202
 - [EX Ruby & Sapphire: Emerald](https://www.pokejeux.ca/collections/ex-ruby-sapphire-emerald)
-  Updated: 2026-04-01T17:31:03Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 196
 - [EX Ruby & Sapphire: Unseen Forces](https://www.pokejeux.ca/collections/ex-ruby-sapphire-unseen-forces)
-  Updated: 2026-04-01T19:20:52Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 242
 - [EX Ruby & Sapphire: Delta Species](https://www.pokejeux.ca/collections/ex-ruby-sapphire-delta-species)
-  Updated: 2026-04-01T19:20:43Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 221
 - [EX Ruby & Sapphire: Legend Maker](https://www.pokejeux.ca/collections/ex-ruby-sapphire-legend-maker)
-  Updated: 2026-04-01T18:39:01Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 175
 - [EX Ruby & Sapphire: Holon Phantoms](https://www.pokejeux.ca/collections/ex-ruby-sapphire-holon-phantoms)
-  Updated: 2026-04-01T18:56:56Z
+  Updated: 2026-04-03T01:41:19Z
   Total Products: 209
 - [EX Ruby & Sapphire: Crystal Guardians](https://www.pokejeux.ca/collections/ex-ruby-sapphire-crystal-guardians)
-  Updated: 2026-04-01T19:14:46Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 189
 - [EX Ruby & Sapphire: Dragon Frontiers](https://www.pokejeux.ca/collections/ex-ruby-sapphire-dragon-frontiers)
-  Updated: 2026-04-01T19:14:48Z
+  Updated: 2026-04-03T01:33:55Z
   Total Products: 190
 - [EX Ruby & Sapphire: Power Keepers](https://www.pokejeux.ca/collections/ex-ruby-sapphire-power-keepers)
-  Updated: 2026-04-01T18:43:15Z
+  Updated: 2026-04-03T01:45:36Z
   Total Products: 197
 - [E-Card: Expedition Base Set](https://www.pokejeux.ca/collections/expedition-base-set)
-  Updated: 2026-04-01T19:20:52Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 165
 - [E-Card: Aquapolis](https://www.pokejeux.ca/collections/e-card-aquapolis)
-  Updated: 2026-04-01T18:53:05Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 186
 - [E-Card: Skyridge](https://www.pokejeux.ca/collections/e-card-skyridge)
-  Updated: 2026-04-01T19:05:09Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 182
 - [Legendary Collection](https://www.pokejeux.ca/collections/legendary-collection)
-  Updated: 2026-04-01T18:49:51Z
+  Updated: 2026-04-02T08:23:31Z
   Total Products: 110
 - [Neo Genesis 1st Edition](https://www.pokejeux.ca/collections/neo-neo-genesis)
-  Updated: 2026-04-01T19:02:13Z
+  Updated: 2026-04-03T01:49:42Z
   Total Products: 111
 - [Neo: Neo Discovery](https://www.pokejeux.ca/collections/neo-neo-discovery)
-  Updated: 2026-04-01T19:02:14Z
+  Updated: 2026-04-02T08:39:14Z
   Total Products: 74
 - [Neo Revelation 1st Edition](https://www.pokejeux.ca/collections/neo-neo-revelation)
-  Updated: 2026-04-01T19:18:35Z
+  Updated: 2026-04-02T09:19:21Z
   Total Products: 66
 - [Neo Destiny 1st Edition](https://www.pokejeux.ca/collections/neo-neo-destiny)
-  Updated: 2026-04-01T19:20:51Z
+  Updated: 2026-04-03T01:25:08Z
   Total Products: 110
 - [Base Set 1st Edition](https://www.pokejeux.ca/collections/original-base-set)
-  Updated: 2026-04-01T18:52:02Z
+  Updated: 2026-04-03T01:12:22Z
   Total Products: 102
 - [Jungle 1st Edition](https://www.pokejeux.ca/collections/original-jungle)
-  Updated: 2026-04-01T19:00:18Z
+  Updated: 2026-04-02T09:33:11Z
   Total Products: 64
 - [Fossil 1st Edition](https://www.pokejeux.ca/collections/original-fossil)
-  Updated: 2026-04-01T18:52:01Z
+  Updated: 2026-04-02T09:34:16Z
   Total Products: 62
 - [Base Set 2](https://www.pokejeux.ca/collections/original-base-set-2)
-  Updated: 2026-04-01T19:09:14Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 130
 - [Team Rocket 1st Edition](https://www.pokejeux.ca/collections/original-team-rocket)
-  Updated: 2026-04-01T19:00:50Z
+  Updated: 2026-04-02T09:14:07Z
   Total Products: 83
 - [Gym Heroes 1st Edition](https://www.pokejeux.ca/collections/original-gym-heroes)
-  Updated: 2026-04-01T18:58:40Z
+  Updated: 2026-04-02T09:16:10Z
   Total Products: 132
 - [Gym Challenge 1st Edition](https://www.pokejeux.ca/collections/original-gym-challenge)
-  Updated: 2026-04-01T18:48:44Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 132
 - [Liquidation](https://www.pokejeux.ca/collections/liquidation)
-  Updated: 2026-03-29T11:23:07Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 194
 - [all 0 quantity + price products](https://www.pokejeux.ca/collections/all-0-quantity-products)
-  Updated: 2026-04-01T08:52:21Z
-  Total Products: 45583
+  Updated: 2026-04-08T20:01:29Z
+  Total Products: 46259
 - [Outlaws of Thunder Junction](https://www.pokejeux.ca/collections/outlaws-of-thunder-junction-singles)
-  Updated: 2026-04-01T09:30:27Z
+  Updated: 2026-04-08T20:02:01Z
   Total Products: 367
 - [Murders at Karlov Manor](https://www.pokejeux.ca/collections/murders-at-karlov-manor)
-  Updated: 2026-04-01T09:28:22Z
+  Updated: 2026-04-08T19:46:34Z
   Total Products: 440
 - [The Lost Caverns of Ixalan](https://www.pokejeux.ca/collections/the-lost-caverns-of-ixalan)
-  Updated: 2026-04-01T09:31:29Z
+  Updated: 2026-04-08T19:46:54Z
   Total Products: 409
 - [Wilds of Eldraine](https://www.pokejeux.ca/collections/wilds-of-eldraine)
-  Updated: 2026-04-01T09:31:21Z
+  Updated: 2026-04-08T19:49:57Z
   Total Products: 375
 - [March of the Machine: The Aftermath](https://www.pokejeux.ca/collections/march-of-the-machine-the-aftermath)
-  Updated: 2026-04-01T09:21:57Z
+  Updated: 2026-04-08T19:28:35Z
   Total Products: 230
 - [March of the Machine](https://www.pokejeux.ca/collections/march-of-the-machine)
-  Updated: 2026-04-01T09:22:00Z
+  Updated: 2026-04-08T19:10:46Z
   Total Products: 385
 - [Phyrexia: All Will Be One](https://www.pokejeux.ca/collections/phyrexia-all-will-be-one)
-  Updated: 2026-04-01T09:22:48Z
+  Updated: 2026-04-08T19:53:22Z
   Total Products: 482
 - [The Brothers' War](https://www.pokejeux.ca/collections/the-brothers-war)
-  Updated: 2026-04-01T09:06:43Z
+  Updated: 2026-04-08T19:58:54Z
   Total Products: 379
 - [Dominaria United](https://www.pokejeux.ca/collections/dominaria-united)
-  Updated: 2026-04-01T09:30:31Z
+  Updated: 2026-04-08T19:55:54Z
   Total Products: 429
 - [Streets of New Capenna](https://www.pokejeux.ca/collections/streets-of-new-capenna)
-  Updated: 2026-04-01T09:31:28Z
+  Updated: 2026-04-08T19:50:12Z
   Total Products: 458
 - [Innistrad: Crimson Vow](https://www.pokejeux.ca/collections/innistrad-crimson-vow)
-  Updated: 2026-04-01T09:15:25Z
+  Updated: 2026-04-08T19:12:52Z
   Total Products: 406
 - [Innistrad: Midnight Hunt](https://www.pokejeux.ca/collections/innistrad-midnight-hunt)
-  Updated: 2026-04-01T09:18:39Z
+  Updated: 2026-04-08T19:17:00Z
   Total Products: 386
 - [Dungeons & Dragons: Adventures in the Forgotten Realms](https://www.pokejeux.ca/collections/dungeons-dragons-adventures-in-the-forgotten-realms)
-  Updated: 2026-04-01T09:26:16Z
+  Updated: 2026-04-08T20:03:03Z
   Total Products: 402
 - [Kamigawa: Neon Dynasty](https://www.pokejeux.ca/collections/kamigawa-neon-dynasty)
-  Updated: 2026-04-01T08:45:20Z
+  Updated: 2026-04-08T19:51:14Z
   Total Products: 507
 - [Ravnica Remastered](https://www.pokejeux.ca/collections/ravnica-remastered)
-  Updated: 2026-04-01T09:23:55Z
+  Updated: 2026-04-08T19:16:56Z
   Total Products: 531
 - [Fallout](https://www.pokejeux.ca/collections/fallout)
-  Updated: 2026-04-01T09:25:05Z
+  Updated: 2026-04-08T19:46:58Z
   Total Products: 1067
 - [The Lord of the Rings: Tales of Middle-earth](https://www.pokejeux.ca/collections/the-lord-of-the-rings-tales-of-middle-earth)
-  Updated: 2026-04-01T09:22:51Z
+  Updated: 2026-04-08T20:03:04Z
   Total Products: 587
 - [Dominaria Remastered](https://www.pokejeux.ca/collections/dominaria-remastered)
-  Updated: 2026-04-01T08:45:25Z
+  Updated: 2026-04-08T19:57:25Z
   Total Products: 457
 - [Commander Masters](https://www.pokejeux.ca/collections/commander-masters)
-  Updated: 2026-04-01T09:28:13Z
+  Updated: 2026-04-08T19:58:56Z
   Total Products: 1069
 - [Doctor Who](https://www.pokejeux.ca/collections/doctor-who)
-  Updated: 2026-04-01T09:30:35Z
+  Updated: 2026-04-08T20:03:09Z
   Total Products: 1143
 - [Jurassic World](https://www.pokejeux.ca/collections/jurassic-world)
-  Updated: 2026-03-31T06:36:49Z
+  Updated: 2026-04-08T18:13:40Z
   Total Products: 26
 - [Multiverse Legends](https://www.pokejeux.ca/collections/multiverse-legends)
-  Updated: 2026-03-25T09:18:36Z
+  Updated: 2026-04-08T19:31:45Z
   Total Products: 35
 - [The Big Score](https://www.pokejeux.ca/collections/the-big-score)
   Updated: 2026-04-01T04:27:38Z
   Total Products: 6
 - [Innistrad: Double Feature](https://www.pokejeux.ca/collections/innistrad-double-feature)
-  Updated: 2026-04-01T09:31:22Z
+  Updated: 2026-04-08T19:39:07Z
   Total Products: 534
 - [Commander Legends: Battle for Baldur's Gate](https://www.pokejeux.ca/collections/commander-legends-battle-for-baldurs-gate)
-  Updated: 2026-04-01T09:29:23Z
+  Updated: 2026-04-08T20:03:04Z
   Total Products: 936
 - [Double Masters 2022](https://www.pokejeux.ca/collections/double-masters-2022)
-  Updated: 2026-04-01T09:25:01Z
+  Updated: 2026-04-08T19:45:43Z
   Total Products: 579
 - [Warhammer 40,000](https://www.pokejeux.ca/collections/warhammer-40-000)
-  Updated: 2026-04-01T09:24:57Z
+  Updated: 2026-04-08T20:03:08Z
   Total Products: 651
 - [Unfinity](https://www.pokejeux.ca/collections/unfinity)
-  Updated: 2026-04-01T09:26:11Z
+  Updated: 2026-04-08T19:53:23Z
   Total Products: 638
 - [Kaldheim](https://www.pokejeux.ca/collections/kaldheim)
-  Updated: 2026-04-01T09:16:34Z
+  Updated: 2026-04-08T19:31:44Z
   Total Products: 403
 - [Time Spiral Remastered](https://www.pokejeux.ca/collections/time-spiral-remastered)
-  Updated: 2026-04-01T09:26:03Z
+  Updated: 2026-04-08T19:36:40Z
   Total Products: 411
 - [Strixhaven School of Mages](https://www.pokejeux.ca/collections/strixhaven-school-of-mages)
-  Updated: 2026-04-01T09:29:25Z
+  Updated: 2026-04-08T20:01:01Z
   Total Products: 375
 - [Modern Horizons II](https://www.pokejeux.ca/collections/modern-horizons-ii)
-  Updated: 2026-04-01T09:19:38Z
+  Updated: 2026-04-08T18:48:45Z
   Total Products: 617
 - [Commander 2021](https://www.pokejeux.ca/collections/innistrad-double-feature-1)
-  Updated: 2026-04-01T09:27:24Z
+  Updated: 2026-04-08T20:00:56Z
   Total Products: 414
 - [Toys](https://www.pokejeux.ca/collections/toys)
-  Updated: 2026-03-31T11:20:49Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 127
 - [](https://www.pokejeux.ca/collections/)
-  Updated: 2026-04-01T11:23:59Z
-  Total Products: 202
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 183
 - [Lorcana ](https://www.pokejeux.ca/collections/lorcana-)
-  Updated: 2026-03-29T11:23:07Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 2
 - [Ebay 35% Sales](https://www.pokejeux.ca/collections/ebay-35-sales)
   Updated: 2026-03-04T15:29:27Z
@@ -66720,7 +66822,7 @@
   Updated: 2026-03-30T16:09:55Z
   Total Products: 223
 - [Twilight Masquerade](https://www.pokejeux.ca/collections/twilight-masquerade)
-  Updated: 2026-04-01T19:18:35Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 226
 - [Board Game](https://www.pokejeux.ca/collections/jeux-de-societe)
   Updated: 2026-03-14T11:22:40Z
@@ -66729,7 +66831,7 @@
   Updated: 2026-03-04T15:29:28Z
   Total Products: 0
 - [Modern Horizons 3](https://www.pokejeux.ca/collections/modern-horizons-3)
-  Updated: 2026-04-01T09:20:46Z
+  Updated: 2026-04-08T19:39:06Z
   Total Products: 524
 - [Victoria's Electric Coffin](https://www.pokejeux.ca/collections/victorias-electric-coffin)
   Updated: 2026-03-04T15:29:28Z
@@ -66738,62 +66840,62 @@
   Updated: 2026-03-04T15:29:28Z
   Total Products: 1
 - [All](https://www.pokejeux.ca/collections/all)
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 311783
+  Updated: 2026-04-08T20:03:11Z
+  Total Products: 312912
 - [TCG Products Under $10 | Affordable Packs & Singles - Poké Jeux](https://www.pokejeux.ca/collections/under-10): Shop affordable  card products under $10. Booster packs, single cards, sleeves & accessories. Pokémon, Lorcana & more. Fast shipping in Canada!
-  Updated: 2026-04-01T19:21:13Z
-  Total Products: 279460
+  Updated: 2026-04-08T20:03:12Z
+  Total Products: 280394
 - [TCG Products $10-$50 | Booster Packs & Accessories - Poké Jeux](https://www.pokejeux.ca/collections/10-50): Shop affordable  card products $10-$50. Booster packs, sleeves, blisters & accessories. Pokémon, Lorcana & more. Fast shipping in Canada!
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 43845
+  Updated: 2026-04-08T20:03:11Z
+  Total Products: 44195
 - [TCG Products $50-$100 | Elite Trainer Boxes & Bundles - Poké Jeux](https://www.pokejeux.ca/collections/50-100): Shop  card products $50-$100. Elite trainer boxes, booster bundles, and premium packs. Pokémon, Lorcana & more. Fast shipping in Canada!
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 12402
+  Updated: 2026-04-08T20:01:05Z
+  Total Products: 12508
 - [TCG Products $100-$200 | Premium Boxes & Bundles - Poké Jeux](https://www.pokejeux.ca/collections/100-200): Shop  card game products $100-$200. Premium booster boxes, elite trainer boxes, and collection bundles. Pokémon, Lorcana & more in Canada!
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 6816
+  Updated: 2026-04-08T19:58:56Z
+  Total Products: 6872
 - [TCG Products $200-$500 | Premium Collections & Cases - Poké Jeux](https://www.pokejeux.ca/collections/200-500): Shop premium  card products $200-$500. Booster box cases, ultra-premium collections, and exclusive sets. Pokémon & Lorcana in Canada!
-  Updated: 2026-04-01T19:14:46Z
-  Total Products: 4443
+  Updated: 2026-04-08T19:58:56Z
+  Total Products: 4470
 - [$500 to $1,000](https://www.pokejeux.ca/collections/500-1000)
-  Updated: 2026-04-01T19:09:14Z
-  Total Products: 1788
+  Updated: 2026-04-08T19:58:56Z
+  Total Products: 1794
 - [$1,000 +](https://www.pokejeux.ca/collections/1000-10000)
-  Updated: 2026-04-01T18:44:22Z
-  Total Products: 1150
+  Updated: 2026-04-08T19:58:56Z
+  Total Products: 1154
 - [Over $10,000](https://www.pokejeux.ca/collections/over-10000)
-  Updated: 2026-04-01T09:33:54Z
-  Total Products: 178
+  Updated: 2026-04-08T19:36:47Z
+  Total Products: 179
 - [French TCG Lorcana](https://www.pokejeux.ca/collections/french-tcg-lorcana)
-  Updated: 2026-03-28T11:21:14Z
+  Updated: 2026-04-02T11:23:51Z
   Total Products: 13
 - [All Gundams and Model Kits](https://www.pokejeux.ca/collections/all-gundams-and-model-kits)
-  Updated: 2026-03-28T11:21:19Z
+  Updated: 2026-04-06T11:19:30Z
   Total Products: 140
 - [Best  Products](https://www.pokejeux.ca/collections/best--products)
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 311784
+  Updated: 2026-04-08T20:03:12Z
+  Total Products: 312913
 - [Newest Products](https://www.pokejeux.ca/collections/newest-products)
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 311784
+  Updated: 2026-04-08T20:03:12Z
+  Total Products: 312913
 - [Pokemon: TCG French](https://www.pokejeux.ca/collections/french-tcg-pokemon)
-  Updated: 2026-03-31T13:00:20Z
-  Total Products: 14
+  Updated: 2026-04-07T22:14:20Z
+  Total Products: 10
 - [Pokemon: TCG Japanese](https://www.pokejeux.ca/collections/japenese-tcg-pokemon)
-  Updated: 2026-04-01T19:50:24Z
-  Total Products: 36
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 35
 - [Pokemon: Graded Cards](https://www.pokejeux.ca/collections/pokemon-graded-cards)
-  Updated: 2026-04-01T19:49:40Z
-  Total Products: 205
+  Updated: 2026-04-07T15:44:24Z
+  Total Products: 192
 - [Pokemon: Booster Box](https://www.pokejeux.ca/collections/booster-box)
-  Updated: 2026-03-31T20:53:08Z
+  Updated: 2026-04-08T19:32:19Z
   Total Products: 15
 - [Booster Bundle Pokémon](https://www.pokejeux.ca/collections/booster-bundle)
-  Updated: 2026-03-30T11:20:45Z
+  Updated: 2026-04-08T17:50:54Z
   Total Products: 37
 - [Booster Pack Pokémon](https://www.pokejeux.ca/collections/booster)
-  Updated: 2026-04-01T17:17:43Z
-  Total Products: 32
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 30
 - [Blister Pokémon](https://www.pokejeux.ca/collections/blister)
   Updated: 2026-04-01T11:24:00Z
   Total Products: 28
@@ -66801,7 +66903,7 @@
   Updated: 2026-03-04T15:29:29Z
   Total Products: 10
 - [Deck](https://www.pokejeux.ca/collections/deck)
-  Updated: 2026-03-04T15:29:29Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 5
 - [Sleeve Pokémon](https://www.pokejeux.ca/collections/sleeve)
   Updated: 2026-04-01T11:23:59Z
@@ -66813,19 +66915,19 @@
   Updated: 2026-03-04T15:29:29Z
   Total Products: 7
 - [Starter Deck Lorcana](https://www.pokejeux.ca/collections/starter-deck-lorcana)
-  Updated: 2026-03-29T11:23:07Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 6
 - [Portfolio Lorcana](https://www.pokejeux.ca/collections/portfolio-lorcana)
   Updated: 2026-03-08T11:20:32Z
   Total Products: 10
 - [Disney Lorcana Booster Boxes | TCG Sealed Products - Poké Jeux](https://www.pokejeux.ca/collections/booster-box-lorcana): Shop Disney Lorcana booster boxes. All sets available including Into the Inklands, Shimmering Skies & more. Sealed products. Fast shipping in Canada!
-  Updated: 2026-03-04T15:29:30Z
+  Updated: 2026-04-02T11:23:51Z
   Total Products: 14
 - [Booster Pack Lorcana](https://www.pokejeux.ca/collections/booster-pack-lorcana)
   Updated: 2026-03-06T12:19:58Z
   Total Products: 1
 - [Pokémon Accessories](https://www.pokejeux.ca/collections/accessory-pokemon)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 47
 - [Playmat Pokémon](https://www.pokejeux.ca/collections/playmat-pokemon)
   Updated: 2026-03-04T15:29:30Z
@@ -66840,10 +66942,10 @@
   Updated: 2026-03-09T11:23:22Z
   Total Products: 6
 - [Magic The Gathering: Commander Decks](https://www.pokejeux.ca/collections/commander-deck-magic-the-gathering)
-  Updated: 2026-03-12T11:19:27Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 8
 - [Booster Box Lorcana](https://www.pokejeux.ca/collections/booster-box-lorcana-1)
-  Updated: 2026-03-04T15:29:30Z
+  Updated: 2026-04-02T11:23:51Z
   Total Products: 14
 - [Magic The Gathering: Collector Boosters](https://www.pokejeux.ca/collections/collecter-booster-magic-the-gathering-sealed)
   Updated: 2026-03-04T15:29:30Z
@@ -66855,100 +66957,100 @@
   Updated: 2026-03-04T15:29:30Z
   Total Products: 2
 - [Pokemon: Battle Decks](https://www.pokejeux.ca/collections/battle-deck-pokemon)
-  Updated: 2026-03-04T15:29:31Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 5
 - [Amazon Exclusive TCG Products | Special Editions - Poké Jeux](https://www.pokejeux.ca/collections/amazon): Shop Amazon exclusive  card game products. Special edition sets, exclusive releases, and limited items. Pokémon & Lorcana. Shop in Canada!
-  Updated: 2026-04-01T19:50:24Z
-  Total Products: 1111
+  Updated: 2026-04-08T19:36:50Z
+  Total Products: 1091
 - [Dragon Ball Super Fusion World Singles](https://www.pokejeux.ca/collections/dragon-ball-super-fusion-world-singles)
   Updated: 2026-03-31T11:20:46Z
   Total Products: 1681
 - [Our One Piece TCG](https://www.pokejeux.ca/collections/one-piece-tcg)
-  Updated: 2026-04-01T13:09:37Z
-  Total Products: 13
+  Updated: 2026-04-04T20:07:32Z
+  Total Products: 14
 - [Assassin's Creed](https://www.pokejeux.ca/collections/assassins-creed)
-  Updated: 2026-04-01T09:02:32Z
+  Updated: 2026-04-08T19:15:26Z
   Total Products: 306
 - [Goddess Story](https://www.pokejeux.ca/collections/goddess-story)
   Updated: 2026-03-04T15:29:31Z
   Total Products: 9
 - [Bloomburrow](https://www.pokejeux.ca/collections/bloomburrow)
-  Updated: 2026-04-01T09:28:21Z
+  Updated: 2026-04-08T20:00:06Z
   Total Products: 391
 - [Shrouded Fable](https://www.pokejeux.ca/collections/shrouded-fable)
-  Updated: 2026-04-01T18:35:16Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 107
 - [Shimmering Skies](https://www.pokejeux.ca/collections/shimmering-skies)
-  Updated: 2026-03-30T16:02:33Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 222
 - [Accessories](https://www.pokejeux.ca/collections/evoretro)
-  Updated: 2026-03-31T11:20:46Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 157
 - [Stellar Crown](https://www.pokejeux.ca/collections/stellar-crown)
-  Updated: 2026-04-01T18:23:52Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 175
 - [Duskmourn: House of Horror](https://www.pokejeux.ca/collections/duskmourn-house-of-horror)
-  Updated: 2026-04-01T09:30:34Z
+  Updated: 2026-04-08T19:39:01Z
   Total Products: 431
 - [Dragon Shield](https://www.pokejeux.ca/collections/dragon-shield)
   Updated: 2026-03-19T11:21:53Z
   Total Products: 711
 - [Surging Sparks](https://www.pokejeux.ca/collections/surging-sparks)
-  Updated: 2026-04-01T19:09:38Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 253
 - [SV3.5 - Pokémon 151](https://www.pokejeux.ca/collections/151-bundle)
-  Updated: 2026-03-30T11:20:38Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 11
 - [Azurite Sea](https://www.pokejeux.ca/collections/azurite-sea)
   Updated: 2026-03-30T16:06:45Z
   Total Products: 223
 - [Foundations](https://www.pokejeux.ca/collections/foundations)
-  Updated: 2026-04-01T09:31:26Z
+  Updated: 2026-04-08T19:21:15Z
   Total Products: 752
 - [SV8.5 PRISMATIC EVOLUTIONS](https://www.pokejeux.ca/collections/sv8-5-prismatic-evolutions)
-  Updated: 2026-03-30T11:20:45Z
+  Updated: 2026-04-06T22:18:44Z
   Total Products: 21
 - [Exclusion de la TPS](https://www.pokejeux.ca/collections/exclusion-de-la-tps)
   Updated: 2026-03-04T15:29:32Z
   Total Products: 0
 - [Prismatic Evolutions](https://www.pokejeux.ca/collections/prismatic-evolution)
-  Updated: 2026-04-01T19:18:34Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 454
 - [SV9 - POKEMON JOURNEY TOGETHER](https://www.pokejeux.ca/collections/pokemon-journey-together): POKEMON SV9 JOURNEY TOGETHER
   Updated: 2026-03-04T15:29:32Z
   Total Products: 13
 - [Pokemon: TCG Korean](https://www.pokejeux.ca/collections/pokemon-korean-tcg)
-  Updated: 2026-03-31T11:20:46Z
-  Total Products: 22
+  Updated: 2026-04-06T11:19:37Z
+  Total Products: 21
 - [Pokemon: Elite Trainer Box](https://www.pokejeux.ca/collections/elite-trainer-box): Collection for all our Pokemon ETB's.
-  Updated: 2026-04-01T17:18:13Z
-  Total Products: 20
-- [Pokemon: Booster Packs](https://www.pokejeux.ca/collections/booster-packs)
-  Updated: 2026-04-01T17:17:43Z
-  Total Products: 32
-- [Pokemon: Boxed Sets](https://www.pokejeux.ca/collections/boxed-sets)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T17:50:08Z
   Total Products: 18
+- [Pokemon: Booster Packs](https://www.pokejeux.ca/collections/booster-packs)
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 30
+- [Pokemon: Boxed Sets](https://www.pokejeux.ca/collections/boxed-sets)
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 17
 - [Pokemon: Tins](https://www.pokejeux.ca/collections/tins): Pokemon tins
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 60
 - [Our Poke Jeux Bundles](https://www.pokejeux.ca/collections/our-poke-jeux-bundles)
   Updated: 2026-03-04T15:29:33Z
   Total Products: 6
 - [Our Magic The Gathering](https://www.pokejeux.ca/collections/magic-the-gathering): Explore our selection of Magic the Gathering products from old to new.
-  Updated: 2026-03-29T11:23:02Z
-  Total Products: 36
+  Updated: 2026-04-08T19:36:50Z
+  Total Products: 40
 - [Magic The Gathering: Accesories](https://www.pokejeux.ca/collections/magic-the-gathering-accesories)
-  Updated: 2026-03-31T11:20:46Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 110
 - [Magic the Gathering singles in stock](https://www.pokejeux.ca/collections/mtg-singles-in-stock): MTG singles in stock
   Updated: 2026-03-04T15:29:33Z
   Total Products: 0
 - [All products exept singles](https://www.pokejeux.ca/collections/all-products-exept-singles)
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 311784
+  Updated: 2026-04-08T20:03:12Z
+  Total Products: 312913
 - [Pokemon: Journey Together SV9](https://www.pokejeux.ca/collections/pokemon-journey-together-sv9)
-  Updated: 2026-03-29T11:23:07Z
+  Updated: 2026-04-06T11:19:38Z
   Total Products: 9
 - [Weib Schwarz](https://www.pokejeux.ca/collections/weib-schwarz)
   Updated: 2026-03-04T15:29:33Z
@@ -66957,7 +67059,7 @@
   Updated: 2026-03-07T12:22:06Z
   Total Products: 10
 - [Journey Together](https://www.pokejeux.ca/collections/journey-together)
-  Updated: 2026-04-01T11:33:39Z
+  Updated: 2026-04-06T11:19:38Z
   Total Products: 344
 - [Archazia's Island](https://www.pokejeux.ca/collections/archazias-island)
   Updated: 2026-03-24T11:21:17Z
@@ -66966,7 +67068,7 @@
   Updated: 2026-03-04T15:29:33Z
   Total Products: 837
 - [Destined Rivals](https://www.pokejeux.ca/collections/destined-rivals)
-  Updated: 2026-03-30T11:20:38Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 13
 - [Disney: Reign of Jafar](https://www.pokejeux.ca/collections/disney-reign-of-jafar)
   Updated: 2026-03-04T15:29:33Z
@@ -66978,31 +67080,31 @@
   Updated: 2026-03-04T15:29:34Z
   Total Products: 4
 - [Japanese Goodies](https://www.pokejeux.ca/collections/japanese-goodies)
-  Updated: 2026-03-29T11:23:07Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 80
 - [COLLECTOR'S CORNER ! 🏷️](https://www.pokejeux.ca/collections/collectors-corner--🏷️)
-  Updated: 2026-03-31T11:20:46Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 61
 - [Scarlet & violet: Black Bolt & White flare](https://www.pokejeux.ca/collections/scarlet-violet-black-bolt-white-flare)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 16
 - [Japanese Singles](https://www.pokejeux.ca/collections/japanese-singles)
-  Updated: 2026-04-01T07:42:12Z
-  Total Products: 2637
+  Updated: 2026-04-08T18:40:52Z
+  Total Products: 2629
 - [Scarlet & violet - Singles](https://www.pokejeux.ca/collections/scarlet-violet-singles)
-  Updated: 2026-04-01T19:11:11Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 1659
 - [SV10: Destined Rivals](https://www.pokejeux.ca/collections/sv10-destined-rivals)
-  Updated: 2026-04-01T18:29:08Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 418
 - [Reign of Jafar](https://www.pokejeux.ca/collections/reign-of-jafar)
-  Updated: 2026-03-16T11:21:51Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 446
 - [SV9: Battle Partners (JAPANESE)](https://www.pokejeux.ca/collections/sv9-battle-partners)
   Updated: 2026-04-01T07:35:42Z
   Total Products: 141
 - [SV8: Super Electric Breaker (JAPANESE)](https://www.pokejeux.ca/collections/sv8-super-electric-breaker-japanese)
-  Updated: 2026-04-01T07:37:53Z
+  Updated: 2026-04-02T11:23:56Z
   Total Products: 138
 - [SV7: Stellar Miracle (JAPANESE)](https://www.pokejeux.ca/collections/sv7-stellar-miracle-japanese)
   Updated: 2026-04-01T07:32:30Z
@@ -67011,19 +67113,19 @@
   Updated: 2026-04-01T07:31:34Z
   Total Products: 94
 - [SV6A: Night Wanderer(JAPANESE)](https://www.pokejeux.ca/collections/sv6a-night-wandererjapanese)
-  Updated: 2026-04-01T07:30:25Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 95
 - [SV5A: Crimson Haze (JAPANESE)](https://www.pokejeux.ca/collections/sv5a-crimson-haze-japanese)
-  Updated: 2026-04-01T06:33:23Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 96
 - [SV3A: Raging Surf (JAPANESE)](https://www.pokejeux.ca/collections/sv3a-raging-surf-japanese)
-  Updated: 2026-04-01T07:37:54Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 92
 - [SV2A: Pokemon Card 151 (JAPANESE)](https://www.pokejeux.ca/collections/sv2a-pokemon-card-151-japanese)
-  Updated: 2026-04-01T07:39:59Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 516
 - [SV1A: Triplet Beat (JAPANESE)](https://www.pokejeux.ca/collections/sv1a-triplet-beat-japanese)
-  Updated: 2026-04-01T07:34:35Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 103
 - [SV6: Transformation Mask (JAPANESE)](https://www.pokejeux.ca/collections/sv6-transformation-mask-japanese)
   Updated: 2026-04-01T06:47:07Z
@@ -67032,7 +67134,7 @@
   Updated: 2026-04-01T07:42:12Z
   Total Products: 100
 - [SV5K: Wild Force (JAPANESE)](https://www.pokejeux.ca/collections/sv5k-wild-force-japanese)
-  Updated: 2026-04-01T07:33:35Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 100
 - [SV4M: Future Flash (JAPANESE)](https://www.pokejeux.ca/collections/sv4m-future-flash-japanese)
   Updated: 2026-04-01T07:41:08Z
@@ -67041,7 +67143,7 @@
   Updated: 2026-04-01T07:41:07Z
   Total Products: 95
 - [SV3: Ruler of the Black Flame (JAPANESE)](https://www.pokejeux.ca/collections/sv3-ruler-of-the-black-flame-japanese)
-  Updated: 2026-04-01T07:23:59Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 141
 - [SV2D: Clay Burst (JAPANESE)](https://www.pokejeux.ca/collections/sv2d-clay-burst-japanese)
   Updated: 2026-04-01T07:25:07Z
@@ -67053,31 +67155,31 @@
   Updated: 2026-04-01T07:28:17Z
   Total Products: 108
 - [SV1S: Scarlet ex (JAPANESE)](https://www.pokejeux.ca/collections/sv1s-scarlet-ex-japanese)
-  Updated: 2026-04-01T07:43:07Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 108
 - [SV8A: Terastal Fest ex (JAPANESE)](https://www.pokejeux.ca/collections/sv9a-terastal-fest-ex-japanese)
-  Updated: 2026-04-01T07:42:11Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 566
 - [SV4A: Shiny Treasure ex (JAPANESE)](https://www.pokejeux.ca/collections/sv4a-shiny-treasure-ex-japanese)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 484
 - [Scarlet & Violet Promos (JAPANESE)](https://www.pokejeux.ca/collections/scarlet-violet-promos-japanese)
   Updated: 2026-04-01T07:37:51Z
   Total Products: 201
 - [S12A: VSTAR Universe (JAPANESE)](https://www.pokejeux.ca/collections/s12a-vstar-universe-japanese)
-  Updated: 2026-04-01T07:42:14Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 351
 - [S12: Paradigm Trigger (JAPANESE)](https://www.pokejeux.ca/collections/s12-paradigm-trigger)
   Updated: 2026-04-01T07:41:04Z
   Total Products: 125
 - [S11A: Incandescent Arcana (JAPANESE)](https://www.pokejeux.ca/collections/s11a-incandescent-arcana-japanese)
-  Updated: 2026-04-01T07:30:29Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 140
 - [S11: Lost Abyss (JAPANESE)](https://www.pokejeux.ca/collections/sp11-lost-abyss-japanese)
   Updated: 2026-04-01T07:40:02Z
   Total Products: 128
 - [S10B: Pokemon GO (JAPANESE)](https://www.pokejeux.ca/collections/s10b-pokemon-go-japanese)
-  Updated: 2026-04-01T07:29:22Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 96
 - [S10A: Dark Phantasma (JAPANESE)](https://www.pokejeux.ca/collections/s10a-dark-phantasma-japanese)
   Updated: 2026-04-01T07:21:52Z
@@ -67095,7 +67197,7 @@
   Updated: 2026-04-01T07:37:54Z
   Total Products: 127
 - [S8B: VMAX Climax (JAPANESE)](https://www.pokejeux.ca/collections/s8b-vmax-climax-japanese)
-  Updated: 2026-04-01T07:40:01Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 403
 - [S8A: 25th Anniversary Collection (JAPANESE)](https://www.pokejeux.ca/collections/s8a-25th-anniversary-collection)
   Updated: 2026-04-01T07:38:59Z
@@ -67125,7 +67227,7 @@
   Updated: 2026-04-01T07:41:05Z
   Total Products: 91
 - [S4a: Shiny Star V (JAPANESE)](https://www.pokejeux.ca/collections/s4a-shiny-star-v)
-  Updated: 2026-04-01T07:43:11Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 457
 - [S4: Astonishing Volt Tackle (JAPANESE)](https://www.pokejeux.ca/collections/s4-amazing-volt-tackle-japanese)
   Updated: 2026-04-01T07:25:05Z
@@ -67164,7 +67266,7 @@
   Updated: 2026-03-04T15:29:38Z
   Total Products: 35
 - [SINGLES: XY](https://www.pokejeux.ca/collections/singles-xy)
-  Updated: 2026-03-04T15:29:38Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 39
 - [SINGLES: Black & White](https://www.pokejeux.ca/collections/singles-black-white)
   Updated: 2026-03-04T15:29:38Z
@@ -67191,97 +67293,97 @@
   Updated: 2026-03-04T15:29:39Z
   Total Products: 11
 - [Pokemon JAPANESE - Singles](https://www.pokejeux.ca/collections/pokemon-japanese-singles)
-  Updated: 2026-04-01T07:42:12Z
-  Total Products: 1531
+  Updated: 2026-04-08T11:25:29Z
+  Total Products: 1523
 - [Pokemon Japanse - Scarlet & Violet](https://www.pokejeux.ca/collections/pokemon-japanse-scarlet-violet)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 5484
 - [Pokemon Japanese - Sword & Shield](https://www.pokejeux.ca/collections/pokemon-japanese-sword-shield)
-  Updated: 2026-04-01T07:43:13Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 4238
 - [Magic 2024](https://www.pokejeux.ca/collections/magic-2024)
-  Updated: 2026-04-01T09:31:26Z
+  Updated: 2026-04-08T20:02:01Z
   Total Products: 4954
 - [Magic 2023](https://www.pokejeux.ca/collections/magic-2023)
-  Updated: 2026-04-01T09:31:29Z
+  Updated: 2026-04-08T20:03:09Z
   Total Products: 5326
 - [Magic 2022](https://www.pokejeux.ca/collections/magic-2022)
-  Updated: 2026-04-01T09:31:28Z
+  Updated: 2026-04-08T20:03:08Z
   Total Products: 5173
 - [Magic 2021](https://www.pokejeux.ca/collections/magic-2021)
-  Updated: 2026-04-01T09:29:25Z
+  Updated: 2026-04-08T20:03:03Z
   Total Products: 3503
 - [Mini Figures](https://www.pokejeux.ca/collections/mini-figures)
-  Updated: 2026-03-21T11:21:07Z
+  Updated: 2026-04-04T11:22:08Z
   Total Products: 14
 - [Plushies](https://www.pokejeux.ca/collections/plushies)
-  Updated: 2026-03-31T11:20:49Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 12
 - [Keychain & Accessories](https://www.pokejeux.ca/collections/keychain-accessories)
-  Updated: 2026-03-25T23:40:58Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 28
 - [CookieRun](https://www.pokejeux.ca/collections/cookierun)
   Updated: 2026-03-08T11:20:27Z
   Total Products: 4
 - [Black Bolt](https://www.pokejeux.ca/collections/black-white)
-  Updated: 2026-04-01T19:08:58Z
+  Updated: 2026-04-03T01:55:17Z
   Total Products: 417
 - [ME01 MEGA EVOLUTION](https://www.pokejeux.ca/collections/me01-mega-evolution)
   Updated: 2026-03-30T11:20:38Z
   Total Products: 13
 - [White Flare](https://www.pokejeux.ca/collections/white-flare)
-  Updated: 2026-04-01T19:11:11Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 409
 - [Disney Lorcana: Fabled](https://www.pokejeux.ca/collections/disney-lorcana-fabled)
   Updated: 2026-03-13T11:20:55Z
   Total Products: 6
 - [Base Set Unlimited](https://www.pokejeux.ca/collections/base-set-unlimited)
-  Updated: 2026-04-01T18:58:42Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 102
 - [Jungle Unlimited](https://www.pokejeux.ca/collections/jungle-unlimited)
-  Updated: 2026-04-01T18:53:53Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 64
 - [Fossil Unlimited](https://www.pokejeux.ca/collections/fossil-unlimited)
-  Updated: 2026-04-01T19:00:51Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 62
 - [Team Rocket Unlimited](https://www.pokejeux.ca/collections/team-rocket-unlimited)
-  Updated: 2026-04-01T19:02:13Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 83
 - [Gym Heroes Unlimited](https://www.pokejeux.ca/collections/gym-heroes-unlimited)
-  Updated: 2026-04-01T18:56:32Z
+  Updated: 2026-04-06T11:19:38Z
   Total Products: 132
 - [Gym Challenge Unlimited](https://www.pokejeux.ca/collections/gym-challenge-unlimited)
-  Updated: 2026-04-01T18:50:15Z
+  Updated: 2026-04-06T11:19:38Z
   Total Products: 132
 - [Neo Genesis](https://www.pokejeux.ca/collections/neo-genesis-unlimited)
-  Updated: 2026-04-01T19:02:14Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 111
 - [Neo Discovery Unlimited](https://www.pokejeux.ca/collections/neo-discovery-unlimited)
-  Updated: 2026-04-01T18:58:40Z
+  Updated: 2026-04-02T11:23:56Z
   Total Products: 76
 - [Neo Revelation Unlimited](https://www.pokejeux.ca/collections/neo-revelation-unlimited)
-  Updated: 2026-04-01T15:59:18Z
+  Updated: 2026-04-02T03:20:38Z
   Total Products: 66
 - [Neo Destiny Unlimited](https://www.pokejeux.ca/collections/neo-destiny-unlimited)
-  Updated: 2026-04-01T19:02:14Z
+  Updated: 2026-04-03T01:09:11Z
   Total Products: 116
 - [VIP Membership](https://www.pokejeux.ca/collections/lifetime-vip)
   Updated: 2026-03-24T11:21:09Z
   Total Products: 1
 - [BW Black Star Promos](https://www.pokejeux.ca/collections/bw-black-star-promos)
-  Updated: 2026-04-01T18:59:10Z
+  Updated: 2026-04-03T01:33:54Z
   Total Products: 148
 - [Pokemon Bulk](https://www.pokejeux.ca/collections/pokemon-bulk)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 6
 - [Pokemon Mystery Box](https://www.pokejeux.ca/collections/pokemon-mystery-box)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-05T11:20:14Z
   Total Products: 6
 - [Innistrad Remastered](https://www.pokejeux.ca/collections/innistrad-remastered)
-  Updated: 2026-04-01T08:56:14Z
+  Updated: 2026-04-08T18:47:36Z
   Total Products: 630
 - [Aetherdrift](https://www.pokejeux.ca/collections/aetherdrift)
-  Updated: 2026-04-01T09:31:27Z
+  Updated: 2026-04-08T19:46:57Z
   Total Products: 1368
 - [Final Fantasy](https://www.pokejeux.ca/collections/final-fantasy-1)
   Updated: 2026-03-31T23:50:21Z
@@ -67293,29 +67395,29 @@
   Updated: 2026-03-26T11:22:32Z
   Total Products: 619
 - [Avatar: The Last Airbender](https://www.pokejeux.ca/collections/avatar-the-last-airbender)
-  Updated: 2026-03-24T00:13:29Z
+  Updated: 2026-04-08T17:37:01Z
   Total Products: 1452
 - [All Magic Singles 2025](https://www.pokejeux.ca/collections/all-magic-singles-2025)
-  Updated: 2026-04-01T09:31:27Z
+  Updated: 2026-04-08T19:46:57Z
   Total Products: 9071
 - [M1S: Mega Symphonia](https://www.pokejeux.ca/collections/m1l-mega-brave)
-  Updated: 2026-04-01T07:39:01Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 92
 - [M1L: Mega Brave](https://www.pokejeux.ca/collections/m1l-mega-brave-1)
-  Updated: 2026-04-01T07:30:25Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 93
 - [500$ and above](https://www.pokejeux.ca/collections/500-and-above)
-  Updated: 2026-04-01T18:50:17Z
-  Total Products: 11
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 13
 - [Between 100$ and 250$](https://www.pokejeux.ca/collections/500-and-under)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 175
+  Updated: 2026-04-08T15:19:02Z
+  Total Products: 200
 - [Between 50$ and 100$](https://www.pokejeux.ca/collections/50-and-above)
-  Updated: 2026-04-01T19:20:44Z
-  Total Products: 357
+  Updated: 2026-04-08T19:42:38Z
+  Total Products: 401
 - [Between 5$ and 50$](https://www.pokejeux.ca/collections/50-and-under)
-  Updated: 2026-04-01T19:20:46Z
-  Total Products: 3631
+  Updated: 2026-04-08T19:41:50Z
+  Total Products: 3793
 - [500$ and above - Japanese](https://www.pokejeux.ca/collections/500-and-above-japanese)
   Updated: 2026-03-04T15:29:42Z
   Total Products: 0
@@ -67323,55 +67425,55 @@
   Updated: 2026-04-01T07:17:43Z
   Total Products: 4
 - [Between 1$ and 5$](https://www.pokejeux.ca/collections/5-and-under)
-  Updated: 2026-04-01T19:14:45Z
-  Total Products: 7809
+  Updated: 2026-04-08T17:20:50Z
+  Total Products: 7761
 - [Between 100$ and 250$ - Japanese](https://www.pokejeux.ca/collections/between-100-and-250)
-  Updated: 2026-04-01T06:34:35Z
-  Total Products: 12
+  Updated: 2026-04-03T16:54:58Z
+  Total Products: 11
 - [Between 50$ and 100$ - Japanese](https://www.pokejeux.ca/collections/between-50-and-100-japanese)
-  Updated: 2026-04-01T07:23:22Z
+  Updated: 2026-04-07T18:56:19Z
   Total Products: 37
 - [Between 5$ and 50$ - Japanese](https://www.pokejeux.ca/collections/between-5-and-50)
-  Updated: 2026-04-01T07:42:12Z
-  Total Products: 1470
+  Updated: 2026-04-08T18:36:44Z
+  Total Products: 1468
 - [Between 1$ and 5$ - Japanese](https://www.pokejeux.ca/collections/5-and-under-japanese)
-  Updated: 2026-04-01T07:39:57Z
-  Total Products: 1121
+  Updated: 2026-04-08T18:40:53Z
+  Total Products: 1117
 - [Between $250 and $500](https://www.pokejeux.ca/collections/between-250-and-500)
-  Updated: 2026-04-01T18:50:17Z
-  Total Products: 38
+  Updated: 2026-04-03T02:32:08Z
+  Total Products: 40
 - [50$ and Under - Slabs](https://www.pokejeux.ca/collections/50-and-under-slabs)
-  Updated: 2026-03-25T16:22:29Z
-  Total Products: 7
+  Updated: 2026-04-06T23:17:59Z
+  Total Products: 4
 - [Between 50$ and 100$ - Slabs](https://www.pokejeux.ca/collections/between-50-and-100-slabs)
-  Updated: 2026-04-01T19:49:41Z
-  Total Products: 46
+  Updated: 2026-04-06T23:18:04Z
+  Total Products: 42
 - [Between 100$ and 250$ - Slabs](https://www.pokejeux.ca/collections/between-100-and-250-slabs)
-  Updated: 2026-04-01T18:07:28Z
-  Total Products: 72
+  Updated: 2026-04-06T23:18:04Z
+  Total Products: 68
 - [Between 250$ and 500$ - Slabs](https://www.pokejeux.ca/collections/between-250-and-500-slabs)
-  Updated: 2026-04-01T18:07:28Z
-  Total Products: 58
+  Updated: 2026-04-06T22:25:43Z
+  Total Products: 55
 - [500$ and above - Slabs](https://www.pokejeux.ca/collections/500-and-above-slabs)
-  Updated: 2026-04-01T12:53:45Z
-  Total Products: 23
+  Updated: 2026-04-07T15:44:24Z
+  Total Products: 24
 - [1$ and Under](https://www.pokejeux.ca/collections/1-and-under)
-  Updated: 2026-04-01T19:00:48Z
-  Total Products: 8852
+  Updated: 2026-04-08T18:48:24Z
+  Total Products: 8798
 - [1$ and Under - Japanese](https://www.pokejeux.ca/collections/1-and-under-japanese)
   Updated: 2026-03-24T05:59:30Z
   Total Products: 0
 - [Fabled](https://www.pokejeux.ca/collections/fabled)
-  Updated: 2026-03-30T16:06:44Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 449
 - [Star Wars Unlimited](https://www.pokejeux.ca/collections/star-wars-unlimited)
   Updated: 2026-03-04T15:29:43Z
   Total Products: 11
 - [High-End Collectibles](https://www.pokejeux.ca/collections/ballers)
-  Updated: 2026-04-01T18:50:17Z
-  Total Products: 50
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 53
 - [Kimmon](https://www.pokejeux.ca/collections/kimmon)
-  Updated: 2026-03-30T11:20:38Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 7
 - [Pokemon Bundle](https://www.pokejeux.ca/collections/pokemon-bundle)
   Updated: 2026-03-04T15:29:43Z
@@ -67380,19 +67482,19 @@
   Updated: 2026-03-04T15:29:43Z
   Total Products: 5
 - [Blind Box](https://www.pokejeux.ca/collections/blind-box)
-  Updated: 2026-03-30T11:20:38Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 19
 - [Jumbo Cards](https://www.pokejeux.ca/collections/jumbo-cards)
-  Updated: 2026-04-01T17:31:03Z
-  Total Products: 31
+  Updated: 2026-04-07T00:37:29Z
+  Total Products: 32
 - [Master Set](https://www.pokejeux.ca/collections/master-set)
   Updated: 2026-03-04T15:29:44Z
   Total Products: 0
 - [ME02 PHANTASMAL FLAMES](https://www.pokejeux.ca/collections/me02-phantasmal-flames)
-  Updated: 2026-04-01T11:24:00Z
+  Updated: 2026-04-06T22:51:01Z
   Total Products: 11
 - [Prismatic Evolution Crazy Discounts](https://www.pokejeux.ca/collections/prismatic-evolution-crazy-discounts)
-  Updated: 2026-03-21T11:21:03Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 7
 - [1$ and Under - Lorcana](https://www.pokejeux.ca/collections/1-and-under-lorcana)
   Updated: 2026-03-30T15:10:47Z
@@ -67401,49 +67503,49 @@
   Updated: 2026-03-30T15:56:33Z
   Total Products: 129
 - [Between 5$ and 50$ - Lorcana](https://www.pokejeux.ca/collections/between-5-and-50-lorcana)
-  Updated: 2026-03-30T15:38:50Z
-  Total Products: 27
+  Updated: 2026-04-04T15:12:37Z
+  Total Products: 26
 - [Between 50$ and 100$ - Lorcana](https://www.pokejeux.ca/collections/between-50-and-100-lorcana)
   Updated: 2026-03-30T15:09:13Z
   Total Products: 3
 - [Between 100$ and 250$ - Lorcana](https://www.pokejeux.ca/collections/between-100-and-250-lorcana)
-  Updated: 2026-03-30T14:52:33Z
-  Total Products: 6
+  Updated: 2026-04-04T15:12:38Z
+  Total Products: 5
 - [$250 and more - Lorcana](https://www.pokejeux.ca/collections/250-and-more-lorcana)
-  Updated: 2026-03-30T16:00:26Z
-  Total Products: 1
+  Updated: 2026-04-07T21:23:20Z
+  Total Products: 0
 - [1$ and Under - MTG](https://www.pokejeux.ca/collections/1-and-under-mtg)
-  Updated: 2026-04-01T09:31:33Z
-  Total Products: 7740
+  Updated: 2026-04-08T20:01:58Z
+  Total Products: 7738
 - [Between 1$ and 5$ - MTG](https://www.pokejeux.ca/collections/between-1-and-5-mtg)
-  Updated: 2026-04-01T09:28:18Z
-  Total Products: 950
+  Updated: 2026-04-08T19:56:20Z
+  Total Products: 948
 - [Between 5$ and 50$ - MTG](https://www.pokejeux.ca/collections/between-5-and-50-mtg)
-  Updated: 2026-04-01T09:03:34Z
-  Total Products: 147
+  Updated: 2026-04-08T19:51:16Z
+  Total Products: 150
 - [Between 50$ and 100$ - MTG](https://www.pokejeux.ca/collections/between-50-and-100-mtg)
-  Updated: 2026-04-01T04:27:38Z
-  Total Products: 3
+  Updated: 2026-04-08T17:33:10Z
+  Total Products: 2
 - [Between 100$ and 250$ - MTG](https://www.pokejeux.ca/collections/between-100-and-250-mtg)
-  Updated: 2026-03-30T23:03:21Z
+  Updated: 2026-04-08T17:28:22Z
   Total Products: 1
 - [$250 and more - MTG](https://www.pokejeux.ca/collections/250-and-more-mtg)
   Updated: 2026-03-04T15:29:44Z
   Total Products: 0
 - [LABUBU](https://www.pokejeux.ca/collections/labubu)
-  Updated: 2026-03-11T11:32:44Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 5
 - [Mega Evolution - Base Set](https://www.pokejeux.ca/collections/mega-evolution-base-set)
-  Updated: 2026-04-01T16:29:45Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 311
 - [Spider-Man](https://www.pokejeux.ca/collections/spider-man)
   Updated: 2026-03-26T11:22:32Z
   Total Products: 813
 - [M2: Inferno X](https://www.pokejeux.ca/collections/m2-inferno)
-  Updated: 2026-04-01T07:30:27Z
+  Updated: 2026-04-06T11:19:30Z
   Total Products: 116
 - [RIFTBOUND LEAGUE OF LEGENDS](https://www.pokejeux.ca/collections/riftbound-league-of-legends)
-  Updated: 2026-03-21T11:21:03Z
+  Updated: 2026-04-03T16:27:40Z
   Total Products: 24
 - [Hockey Singles](https://www.pokejeux.ca/collections/hockey-singles)
   Updated: 2026-03-11T03:34:33Z
@@ -67452,160 +67554,160 @@
   Updated: 2026-03-11T03:34:33Z
   Total Products: 13
 - [Phantasmal Flames](https://www.pokejeux.ca/collections/phantasmal-flames)
-  Updated: 2026-04-01T17:35:49Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 235
 - [Cutest Pokémon Ever – Adorable Fan Favorites Collection](https://www.pokejeux.ca/collections/cutest-pokemon-ever-adorable-fan-favorites-collection)
-  Updated: 2026-03-21T11:21:03Z
+  Updated: 2026-04-06T11:19:37Z
   Total Products: 11
 - [TAG SLABS](https://www.pokejeux.ca/collections/tag-slabs)
-  Updated: 2026-04-01T19:49:11Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 336
 - [ME2.5 ASCENDED HEROES](https://www.pokejeux.ca/collections/me2-5-ascended-heroes)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-06T22:51:54Z
   Total Products: 13
 - [M2A: Mega Dream Ex](https://www.pokejeux.ca/collections/mega-dream-ex)
-  Updated: 2026-04-01T07:40:02Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 602
 - [Booster Bundle](https://www.pokejeux.ca/collections/booster-bundle-1)
-  Updated: 2026-03-30T11:20:45Z
+  Updated: 2026-04-08T17:51:23Z
   Total Products: 8
 - [Moderately Played - 20% OFF](https://www.pokejeux.ca/collections/moderately-played-20-off)
-  Updated: 2026-04-01T19:20:46Z
-  Total Products: 2902
+  Updated: 2026-04-08T19:42:38Z
+  Total Products: 2934
 - [Heavily Played - 20 OFF%](https://www.pokejeux.ca/collections/heavily-played-20-off)
-  Updated: 2026-04-01T19:14:47Z
-  Total Products: 306
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 372
 - [Damaged - 20% OFF](https://www.pokejeux.ca/collections/damaged-20-off)
-  Updated: 2026-04-01T18:56:31Z
-  Total Products: 241
+  Updated: 2026-04-08T11:25:29Z
+  Total Products: 325
 - [Lightly Played](https://www.pokejeux.ca/collections/lightly-played)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 3663
+  Updated: 2026-04-08T19:42:06Z
+  Total Products: 3656
 - [Near Mint](https://www.pokejeux.ca/collections/near-mint)
-  Updated: 2026-04-01T19:18:33Z
-  Total Products: 12328
+  Updated: 2026-04-08T19:41:45Z
+  Total Products: 12371
 - [Magic The Gathering Secret Lair](https://www.pokejeux.ca/collections/secret-lair)
   Updated: 2026-03-06T12:19:58Z
   Total Products: 8
 - [Magic The Gathering - Booster packs](https://www.pokejeux.ca/collections/magic-the-gathering-booster-packs)
-  Updated: 2026-03-29T11:23:02Z
+  Updated: 2026-04-05T11:20:13Z
   Total Products: 12
 - [Magic: The Gathering - Lorwyn Eclipsed](https://www.pokejeux.ca/collections/magic-the-gathering-lorwyn-eclipsed)
   Updated: 2026-03-26T11:22:32Z
   Total Products: 8
 - [Item](https://www.pokejeux.ca/collections/item)
-  Updated: 2026-04-01T19:17:25Z
-  Total Products: 777
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 781
 - [Supporter](https://www.pokejeux.ca/collections/supporter)
-  Updated: 2026-04-01T19:17:52Z
-  Total Products: 885
+  Updated: 2026-04-08T19:41:47Z
+  Total Products: 887
 - [Energy](https://www.pokejeux.ca/collections/energy)
-  Updated: 2026-04-01T19:14:48Z
-  Total Products: 382
+  Updated: 2026-04-07T15:59:38Z
+  Total Products: 380
 - [Stadium](https://www.pokejeux.ca/collections/stadium)
-  Updated: 2026-04-01T18:53:53Z
-  Total Products: 204
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 199
 - [Trainer](https://www.pokejeux.ca/collections/trainer)
-  Updated: 2026-04-01T19:14:45Z
-  Total Products: 179
+  Updated: 2026-04-07T15:59:35Z
+  Total Products: 181
 - [Tool](https://www.pokejeux.ca/collections/tool)
-  Updated: 2026-04-01T02:14:34Z
-  Total Products: 213
+  Updated: 2026-04-07T15:59:30Z
+  Total Products: 214
 - [Popular Pokemon](https://www.pokejeux.ca/collections/popular-pokemon)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 12698
+  Updated: 2026-04-08T19:42:38Z
+  Total Products: 12835
 - [Mega Hyper Rare](https://www.pokejeux.ca/collections/radiant-rare-copie)
   Updated: 2026-03-04T15:29:47Z
   Total Products: 0
 - [Double Rare](https://www.pokejeux.ca/collections/double-rare-copie)
-  Updated: 2026-04-01T19:20:53Z
-  Total Products: 293
+  Updated: 2026-04-08T14:16:13Z
+  Total Products: 291
 - [Amazing rare](https://www.pokejeux.ca/collections/black-white-rare-copie)
   Updated: 2026-03-27T11:21:37Z
   Total Products: 3
 - [Shiny Holo Rare](https://www.pokejeux.ca/collections/amazing-rare-copie)
-  Updated: 2026-04-01T19:00:17Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 130
 - [Hyper Rare](https://www.pokejeux.ca/collections/shiny-holo-rare-copie)
-  Updated: 2026-04-01T19:17:25Z
-  Total Products: 10
+  Updated: 2026-04-02T15:59:29Z
+  Total Products: 13
 - [Shiny Ultra rare](https://www.pokejeux.ca/collections/hyper-rare-copie)
-  Updated: 2026-04-01T17:04:17Z
-  Total Products: 9
+  Updated: 2026-04-03T22:35:07Z
+  Total Products: 8
 - [Shiny Rare](https://www.pokejeux.ca/collections/shiny-ultra-rare-copie)
-  Updated: 2026-04-01T19:11:11Z
-  Total Products: 12
+  Updated: 2026-04-08T18:40:53Z
+  Total Products: 16
 - [Classic Collection](https://www.pokejeux.ca/collections/shiny-rare-copie)
-  Updated: 2026-04-01T18:42:48Z
+  Updated: 2026-04-08T19:42:38Z
   Total Products: 92
 - [Special Illustration Rare](https://www.pokejeux.ca/collections/classic-collection-copie)
-  Updated: 2026-04-01T18:32:34Z
-  Total Products: 19
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 21
 - [Unconfirmed](https://www.pokejeux.ca/collections/special-illustration-rare-copie)
   Updated: 2026-04-01T00:59:33Z
   Total Products: 12
 - [Rare Break](https://www.pokejeux.ca/collections/unconfirmed-copie)
-  Updated: 2026-04-01T18:48:45Z
+  Updated: 2026-04-02T01:01:41Z
   Total Products: 21
 - [Radiant Rare](https://www.pokejeux.ca/collections/rare-break-copie)
-  Updated: 2026-03-31T22:52:13Z
-  Total Products: 13
+  Updated: 2026-04-03T11:23:05Z
+  Total Products: 14
 - [Prism Rare](https://www.pokejeux.ca/collections/radiant-rare-copie-1)
-  Updated: 2026-04-01T11:33:40Z
+  Updated: 2026-04-02T02:55:23Z
   Total Products: 23
 - [Ace Spec Rare](https://www.pokejeux.ca/collections/prism-rare-copie)
-  Updated: 2026-03-31T14:37:13Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 27
 - [Promo](https://www.pokejeux.ca/collections/ace-spec-rare-copie)
-  Updated: 2026-04-01T19:00:19Z
-  Total Products: 920
+  Updated: 2026-04-08T15:52:52Z
+  Total Products: 909
 - [Rare](https://www.pokejeux.ca/collections/promo-copie)
-  Updated: 2026-04-01T19:20:42Z
-  Total Products: 1932
+  Updated: 2026-04-08T11:25:29Z
+  Total Products: 1955
 - [Uncommon](https://www.pokejeux.ca/collections/rare-copie)
-  Updated: 2026-04-01T19:18:33Z
-  Total Products: 4422
+  Updated: 2026-04-08T11:25:29Z
+  Total Products: 4423
 - [Ultra Rare](https://www.pokejeux.ca/collections/uncommon-copie)
-  Updated: 2026-04-01T19:20:44Z
-  Total Products: 1123
+  Updated: 2026-04-08T19:41:45Z
+  Total Products: 1132
 - [Secret Rare](https://www.pokejeux.ca/collections/ultra-rare-copie)
-  Updated: 2026-04-01T19:03:43Z
-  Total Products: 173
+  Updated: 2026-04-08T19:41:47Z
+  Total Products: 175
 - [Common](https://www.pokejeux.ca/collections/secret-rare-copie)
-  Updated: 2026-04-01T19:02:14Z
-  Total Products: 5009
+  Updated: 2026-04-08T18:48:24Z
+  Total Products: 5070
 - [Rare Ace](https://www.pokejeux.ca/collections/common-copie)
   Updated: 2026-04-01T19:20:46Z
   Total Products: 9
 - [Holo Rare](https://www.pokejeux.ca/collections/rare-ace-copie)
-  Updated: 2026-04-01T19:14:50Z
-  Total Products: 1043
+  Updated: 2026-04-08T11:25:29Z
+  Total Products: 1076
 - [Illustration Rare](https://www.pokejeux.ca/collections/illustration-rare)
-  Updated: 2026-04-01T19:17:35Z
-  Total Products: 72
+  Updated: 2026-04-08T18:40:52Z
+  Total Products: 84
 - [Celebrations: Classic Collection](https://www.pokejeux.ca/collections/celebrations-25th-anniversary-copie)
-  Updated: 2026-04-01T17:46:41Z
+  Updated: 2026-04-02T09:34:16Z
   Total Products: 25
 - [Trick or Trade 2023](https://www.pokejeux.ca/collections/trick-or-trade-2023)
   Updated: 2026-03-31T23:52:31Z
   Total Products: 30
 - [McDonald's Promos 2023](https://www.pokejeux.ca/collections/mcdonalds-promos-2023)
-  Updated: 2026-04-01T01:42:59Z
+  Updated: 2026-04-02T09:09:54Z
   Total Products: 15
 - [Trick or Trade 2024](https://www.pokejeux.ca/collections/trick-or-trade-2024)
   Updated: 2026-04-01T02:14:34Z
   Total Products: 30
 - [Mega Evolution Black Star Promo](https://www.pokejeux.ca/collections/mega-evolution-black-stars-promo)
-  Updated: 2026-04-01T19:14:08Z
-  Total Products: 59
+  Updated: 2026-04-08T11:25:22Z
+  Total Products: 60
 - [Mcdonald's 25th Anniversary](https://www.pokejeux.ca/collections/mcdonalds-25th-anniversary)
-  Updated: 2026-03-04T15:29:49Z
+  Updated: 2026-04-04T11:22:08Z
   Total Products: 25
 - [Sword & Shield: Brilliant Stars Trainer Gallery](https://www.pokejeux.ca/collections/sword-shield-brilliant-stars-copie)
-  Updated: 2026-04-01T17:31:04Z
+  Updated: 2026-04-02T09:29:57Z
   Total Products: 30
 - [Sword & Shield: Astral Radiance Trainer Gallery](https://www.pokejeux.ca/collections/sword-shield-astral-radiance-copie)
-  Updated: 2026-04-01T19:05:37Z
+  Updated: 2026-04-02T03:41:56Z
   Total Products: 30
 - [McDonald's Promos 2022](https://www.pokejeux.ca/collections/mcdonalds-promos-2022)
   Updated: 2026-04-01T00:54:06Z
@@ -67614,16 +67716,16 @@
   Updated: 2026-03-27T11:21:37Z
   Total Products: 30
 - [Sword & Shield: Lost Origin Trainer Gallery](https://www.pokejeux.ca/collections/sword-shield-lost-origin-copie)
-  Updated: 2026-04-01T18:09:41Z
+  Updated: 2026-04-02T09:10:59Z
   Total Products: 30
 - [Sword & Shield: Silver Tempest Trainer Gallery](https://www.pokejeux.ca/collections/sword-shield-silver-tempest-copie)
-  Updated: 2026-04-01T19:07:51Z
+  Updated: 2026-04-02T09:14:09Z
   Total Products: 30
 - [Sword & Shield: Crown Zenith Galarian Gallery](https://www.pokejeux.ca/collections/sword-shield-crown-zenith-copie)
-  Updated: 2026-04-01T18:46:35Z
+  Updated: 2026-04-03T01:31:46Z
   Total Products: 70
 - [ Card Game Classic](https://www.pokejeux.ca/collections/-card-game-classic)
-  Updated: 2026-04-01T18:42:48Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 102
 - [McDonald's Promos 2017](https://www.pokejeux.ca/collections/mcdonalds-promos-2017)
   Updated: 2026-04-01T02:00:44Z
@@ -67632,25 +67734,25 @@
   Updated: 2026-04-01T17:32:17Z
   Total Products: 12
 - [Detective Pikachu](https://www.pokejeux.ca/collections/detective-pikachu)
-  Updated: 2026-04-01T09:45:09Z
+  Updated: 2026-04-02T11:23:51Z
   Total Products: 18
 - [McDonald's Promos 2019](https://www.pokejeux.ca/collections/mcdonalds-promos-2019)
   Updated: 2026-04-01T16:56:00Z
   Total Products: 12
 - [McDonald's Promos 2014](https://www.pokejeux.ca/collections/mcdonalds-promos-2014)
-  Updated: 2026-04-01T16:38:48Z
+  Updated: 2026-04-02T08:49:49Z
   Total Products: 12
 - [Alternate Art Promos](https://www.pokejeux.ca/collections/alternate-art-promos)
-  Updated: 2026-04-01T18:19:12Z
+  Updated: 2026-04-03T11:23:05Z
   Total Products: 56
 - [McDonald's Promos 2015](https://www.pokejeux.ca/collections/mcdonalds-promos-2015)
   Updated: 2026-04-01T11:31:39Z
   Total Products: 12
 - [Generations Radiant Collection](https://www.pokejeux.ca/collections/generations-radiant-collection)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-03T11:23:00Z
   Total Products: 33
 - [McDonald's Promos 2016](https://www.pokejeux.ca/collections/mcdonalds-promos-2016)
-  Updated: 2026-04-01T17:49:45Z
+  Updated: 2026-04-03T01:15:32Z
   Total Products: 12
 - [McDonald's Promos 2011](https://www.pokejeux.ca/collections/mcdonalds-promos-2011)
   Updated: 2026-04-01T19:18:35Z
@@ -67659,11 +67761,11 @@
   Updated: 2026-04-01T16:10:53Z
   Total Products: 12
 - [Legendary Treasures: Radiant Collection](https://www.pokejeux.ca/collections/legendary-treasures-radiant-collection)
-  Updated: 2026-04-01T18:56:56Z
+  Updated: 2026-04-02T11:23:56Z
   Total Products: 25
 - [Miscellaneous Promos](https://www.pokejeux.ca/collections/miscellaneous-promos)
-  Updated: 2026-04-01T19:18:35Z
-  Total Products: 559
+  Updated: 2026-04-06T18:40:46Z
+  Total Products: 560
 - [Trainer Kit: Gyarados & Raichu](https://www.pokejeux.ca/collections/trainer-kit-gyarados-raichu)
   Updated: 2026-04-01T02:17:45Z
   Total Products: 60
@@ -67671,40 +67773,40 @@
   Updated: 2026-04-01T02:06:00Z
   Total Products: 17
 - [Pop Series 6](https://www.pokejeux.ca/collections/pop-series-6)
-  Updated: 2026-04-01T02:00:44Z
+  Updated: 2026-04-03T01:46:03Z
   Total Products: 18
 - [Pop Series 7](https://www.pokejeux.ca/collections/pop-series-7)
-  Updated: 2026-04-01T19:05:09Z
+  Updated: 2026-04-03T01:15:45Z
   Total Products: 17
 - [Pop Series 8](https://www.pokejeux.ca/collections/pop-series-8)
-  Updated: 2026-04-01T18:41:00Z
+  Updated: 2026-04-02T02:57:30Z
   Total Products: 17
 - [Nintendo Black Star Promo](https://www.pokejeux.ca/collections/nintendo-black-star-promo)
-  Updated: 2026-04-01T18:38:40Z
+  Updated: 2026-04-02T09:34:16Z
   Total Products: 95
 - [Pop Series 1](https://www.pokejeux.ca/collections/pop-series-1)
-  Updated: 2026-04-01T18:38:38Z
+  Updated: 2026-04-02T03:19:33Z
   Total Products: 19
 - [Pop Series 2](https://www.pokejeux.ca/collections/pop-series-2)
-  Updated: 2026-04-01T18:45:13Z
+  Updated: 2026-04-02T08:39:14Z
   Total Products: 18
 - [Pop Series 3](https://www.pokejeux.ca/collections/pop-series-3)
-  Updated: 2026-04-01T18:53:07Z
+  Updated: 2026-04-02T03:14:15Z
   Total Products: 18
 - [Pop Series 4](https://www.pokejeux.ca/collections/pop-series-4)
-  Updated: 2026-04-01T18:39:54Z
+  Updated: 2026-04-03T01:06:58Z
   Total Products: 17
 - [Pop Series 5](https://www.pokejeux.ca/collections/pop-series-5)
-  Updated: 2026-04-01T18:52:37Z
+  Updated: 2026-04-03T01:05:53Z
   Total Products: 17
 - [Southern Islands](https://www.pokejeux.ca/collections/southern-islands)
-  Updated: 2026-04-01T16:00:12Z
+  Updated: 2026-04-03T01:52:40Z
   Total Products: 18
 - [WOTC Promo](https://www.pokejeux.ca/collections/wotc-promo)
-  Updated: 2026-04-01T19:18:34Z
+  Updated: 2026-04-03T01:13:28Z
   Total Products: 69
 - [Base Set (Shadowless)](https://www.pokejeux.ca/collections/base-set-shadowless)
-  Updated: 2026-04-01T19:20:43Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 102
 - [Origins](https://www.pokejeux.ca/collections/origins)
   Updated: 2026-04-01T08:14:59Z
@@ -67713,19 +67815,19 @@
   Updated: 2026-04-01T08:12:54Z
   Total Products: 57
 - [ME03 Perfect Order](https://www.pokejeux.ca/collections/me03-perfect-order)
-  Updated: 2026-04-01T11:24:00Z
+  Updated: 2026-04-07T17:37:44Z
   Total Products: 10
 - [Pokémon Acrylic Protection — Best Price, Premium Fit](https://www.pokejeux.ca/collections/acrylic)
-  Updated: 2026-03-30T11:20:46Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 3
 - [SPIRITFORGED](https://www.pokejeux.ca/collections/spiritforged)
-  Updated: 2026-04-01T08:13:56Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 426
 - [Ascended Heroes](https://www.pokejeux.ca/collections/ascended-heroes)
-  Updated: 2026-04-01T19:02:12Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 753
 - [M3: Nihil Zero](https://www.pokejeux.ca/collections/m3-nihil-zero)
-  Updated: 2026-04-01T07:39:57Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 117
 - [OP01 Romance Dawn](https://www.pokejeux.ca/collections/romance-dawn)
   Updated: 2026-03-30T15:55:00Z
@@ -67875,16 +67977,16 @@
   Updated: 2026-03-04T15:29:56Z
   Total Products: 799
 - [TEENAGE MUTANT NINJA TURTLES](https://www.pokejeux.ca/collections/turtle)
-  Updated: 2026-03-29T11:23:02Z
+  Updated: 2026-04-06T22:43:26Z
   Total Products: 9
 - [SV11B: Black Bolt (JAPANESE)](https://www.pokejeux.ca/collections/sv11b-black-bolt)
-  Updated: 2026-04-01T07:33:32Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 326
 - [SV11W: White Flare (JAPANESE)](https://www.pokejeux.ca/collections/sv11w-white-flare)
   Updated: 2026-04-01T07:42:12Z
   Total Products: 326
 - [SV10: The Glory of Team Rocket (JAPANESE)](https://www.pokejeux.ca/collections/sv10-the-glory-of-team-rocket)
-  Updated: 2026-04-01T07:42:08Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 132
 - [SV9a: Heat Wave Arena (JAPANESE)](https://www.pokejeux.ca/collections/sv9a-heat-wave-arena)
   Updated: 2026-04-01T07:37:55Z
@@ -68076,40 +68178,40 @@
   Updated: 2026-04-01T06:59:36Z
   Total Products: 13
 - [Ultimate Search - Do not delete](https://www.pokejeux.ca/collections/ultimate-search-do-not-delete): Ultimate Search app uses this temporary collection to fetch best  items.Please do not delete this collection.If you have removed the app, it is safe to remove this collection.
-  Updated: 2026-04-01T19:49:11Z
-  Total Products: 154314
+  Updated: 2026-04-08T20:03:12Z
+  Total Products: 154987
 - [Art Rare - Japanese](https://www.pokejeux.ca/collections/art-rare)
-  Updated: 2026-04-01T07:42:12Z
-  Total Products: 382
+  Updated: 2026-04-08T11:25:29Z
+  Total Products: 378
 - [Special Art Rare - Japanese](https://www.pokejeux.ca/collections/special-art-rare-japanese)
-  Updated: 2026-04-01T07:37:54Z
-  Total Products: 74
+  Updated: 2026-04-07T18:56:19Z
+  Total Products: 76
 - [Character Rare - Japanese](https://www.pokejeux.ca/collections/character-rare-japanese)
-  Updated: 2026-04-01T07:33:33Z
+  Updated: 2026-04-04T11:22:11Z
   Total Products: 39
 - [Character Super Rare - Japanese](https://www.pokejeux.ca/collections/character-super-rare-japanese)
   Updated: 2026-04-01T07:16:36Z
   Total Products: 11
 - [Super Rare - Japanese](https://www.pokejeux.ca/collections/super-rare-japanese)
-  Updated: 2026-04-01T07:41:06Z
-  Total Products: 231
+  Updated: 2026-04-08T18:36:44Z
+  Total Products: 233
 - [Japanese Size Sleeves ](https://www.pokejeux.ca/collections/japanese-size-sleeves-)
-  Updated: 2026-03-19T11:21:53Z
-  Total Products: 14
+  Updated: 2026-04-07T16:12:13Z
+  Total Products: 13
 - [Playmats](https://www.pokejeux.ca/collections/playmats)
   Updated: 2026-03-15T17:27:28Z
   Total Products: 26
 - [Card Sleeves](https://www.pokejeux.ca/collections/card-sleeves)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:22Z
   Total Products: 77
 - [Deck Boxes](https://www.pokejeux.ca/collections/deck-boxes)
-  Updated: 2026-03-28T18:02:19Z
+  Updated: 2026-04-07T11:23:53Z
   Total Products: 91
 - [M4: Ninja Spinner](https://www.pokejeux.ca/collections/m4-ninja-spinner)
-  Updated: 2026-04-01T07:34:35Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 121
 - [All Japanese single](https://www.pokejeux.ca/collections/all-japanese-single)
-  Updated: 2026-04-01T11:23:59Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 34598
 - [Unnumbered Promos](https://www.pokejeux.ca/collections/unnumbered-promos)
   Updated: 2026-04-01T06:44:53Z
@@ -68160,7 +68262,7 @@
   Updated: 2026-04-01T07:43:09Z
   Total Products: 183
 - [Wind from the Sea](https://www.pokejeux.ca/collections/wind-from-the-sea)
-  Updated: 2026-04-01T07:42:12Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 179
 - [Split Earth](https://www.pokejeux.ca/collections/split-earth)
   Updated: 2026-04-01T07:33:34Z
@@ -68169,8 +68271,11 @@
   Updated: 2026-04-01T07:39:02Z
   Total Products: 178
 - [ME03: Perfect Order](https://www.pokejeux.ca/collections/me03-perfect-order-1)
-  Updated: 2026-04-01T18:28:00Z
+  Updated: 2026-04-08T11:25:29Z
   Total Products: 203
+- [Final fantasy TCG](https://www.pokejeux.ca/collections/final-fantasy-tcg)
+  Updated: 2026-04-04T20:07:41Z
+  Total Products: 1
 
 ## Blogs
 
