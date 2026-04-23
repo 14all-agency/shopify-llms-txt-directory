@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-05-07T16:14:32Z
 - Contact Email: hello@varsity54.com
-- Updated At: 2026-04-16T04:01:16.328Z
+- Updated At: 2026-04-23T08:01:12.375Z
 
 Varsity54 is a premium multi-brand fashion retailer and independent designer label. The store offers a curated selection of luxury and contemporary designer apparel, accessories, and footwear — including exclusive pieces from the Varsity54 house brand alongside a vetted roster of external designer partners. The shopping experience is editorial-driven, with a focus on authenticity, curation, and premium aesthetics.
 
@@ -4180,7 +4180,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DarkKhakiHatMeerkat_c07304ca-98fe-4c71-89ab-817a38af1c47.png?v=1709166315
   Price: $34.00 USD
 - [Leopard of the Savannah Cap](https://varsity54.com/products/leopard-of-the-savannah-cap): Inspired by the stealth and grace of the leopard, our embroidered cap embodies the spirit of this iconic predator. Crafted with meticulous detail, each stitch captures the leopard's effortless elegance and powerful presence. As you don this cap, let it be a reminder of Africa's rich biodiversity and the majestic wildlife that roams its landscapes. Wear it with pride, knowing you carry a piece of Africa's wilderness wherever you go. 100% Cotton Unstructured Soft Crown Lining 6 Panel Cap 6 eyelets Pre Curved Visor 6 Rows Stitching on Visor Garment Washed Adjustable Hook and Loop Closure Size: OSFM -  (6 1/2 - 7 5/8) Crown Height -  Low Profile: 8.25 cm - 8.4 cm / 3.2" - 3.3"
-  Updated: 2026-04-11T23:29:47Z
+  Updated: 2026-04-20T14:48:37Z
   Vendor: Varsity 54
   Product Type: Hats & Caps
   Availability: Available
@@ -5642,7 +5642,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $42.00 USD
 - [Democratic Republic of the Congo Tee](https://varsity54.com/products/democratic-republic-of-congo-tee-copy): Embrace the resilience of the Democratic Republic of the Congo with our Congo Tee—a solemn tribute to a nation in need of solidarity and support. As the DRC navigates through challenging times, may this tee serve as a reminder of the enduring spirit of the Congolese people. This shirt features the outline of the DRC rendered in the color of the national flag, softened by a sophisticated faded, burnt finish that gives it an artful, lived-in aesthetic. The collegiate block text lends a timeless, academic edge, effortlessly elevating casual wear. More than just a nod to geography, it’s an emblem of identity—inviting you to wear the DRC with pride and purpose. 6.1 oz., 100% ring spun USA cotton Preshrunk, soft-washed, garment-dyed fabric Made with sustainably and fairly grown USA cotton and sewn with USA cotton thread Twill taped shoulder-to-shoulder Set-in sleeves Double-needle stitched sleeves and bottom hem 1 ribbed collar with double-needle topstitched neckline 50% less water than traditional pigment dye processes on pigment dye and color blast garments Care Instructions: Wash with like-colored garments Machine wash coldDo not bleach / Do not use stain removerHang dry or tumble dry low. Sizing: S M L XL 2XL 3XL BODY WIDTH 18.5 20.5 22.5 24.5 26.5 28 FULL BODY LENGTH 27 28.5 30 31.5 32.75 33 SLEEVE LENGTH 8 8.25 9 9.5 9.75 9.75
-  Updated: 2026-04-10T11:56:00Z
+  Updated: 2026-04-18T20:13:27Z
   Vendor: Varsity 54
   Product Type: Clothing
   Availability: Available
@@ -5744,7 +5744,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $42.00 USD
 - [Fela Kuti 1986 Concert Poster L/S T-Shirt](https://varsity54.com/products/fela-kuti-1986-concert-poster-long-sleeve-t-shirt): Celebrate the legacy of Africa’s musical legend, Fela Kuti, with this vintage-inspired t-shirt featuring the iconic 1986 concert poster from his performance with the Egypt 80 Orchestra. This tee showcases a powerful moment in music history, highlighting Fela’s revolutionary Afrobeat sound and fearless activism. The bold graphic captures the energy of his live performance at Madison Square Garden, making it a perfect addition for fans of Fela and lovers of classic African music culture. Fit - Oversized Fabric - Heavy weight, 7.1 oz, 16-singles, 100% carded cotton Construction - Dropped shoulders, side neck ribbing with twin stitching, cuffed sleeves, side seamed, shoulder to shoulder tape, double needle hems, garment dyed, preshrunk to minimise shrinkage Care Instructions: Wash with like-colored garments Machine wash coldDo not bleach / Do not use stain removerHang dry or tumble dry low. Sizing: MENS HEAVY FADED L/S TEE MEASUREMENT SML MED LRG XLG 2XL 3XL Body Width (inches) 20-1/2 22 23-1/2 25-1/4 26-3/4 28-1/4 Body Length (inches) 28-1/2 29-3/4 31 32 33-1/4 33-1/2 Note: Please note measurements can vary within 1 inch, this is within our tolerance.
-  Updated: 2026-04-10T11:56:01Z
+  Updated: 2026-04-17T03:27:17Z
   Vendor: Varsity 54
   Product Type: Clothing
   Availability: Available
@@ -8268,7 +8268,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MoroccoLongSleeveTee.png?v=1757785770
   Price: $44.00 USD
 - [Kushner Shirt](https://varsity54.com/products/kushner-shirt): Refine your wardrobe with the timeless Kushner Shirt - Off-White, Ideal for casual days or more polished occasions, this shirt is designed to elevate your style effortlessly. Highlights • Kushner Shirt • Off-White Color• Front Pocket • Long Sleeve• Curved Hem Design• Embroidered Saint Perry Logo to Back• 100% Cotton • Made in Portugal • Product Style Code: SPKS0725-426The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-10T11:56:20Z
+  Updated: 2026-04-21T21:43:32Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -8336,7 +8336,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxxiv-yacht-club-tees-off-white-8893085.png?v=1760194013
     Price: $145.00 USD
 - [Kushner Shirt](https://varsity54.com/products/kushner-shirt-1): Make a bold style statement with the Kushner Shirt - Black, a wardrobe essential that blends classic elegance with modern design. Perfect for versatile styling, this shirt is suitable for casual days. Highlights • Kushner Shirt • Black Color• Front Pocket • Long Sleeve• Curved Hem Design• Embroidered Saint Perry Logo to Back• 100% Cotton • Made in Portugal • Product Style Code: SPKS0725-427The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-15T16:50:17Z
+  Updated: 2026-04-22T20:22:29Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -8404,7 +8404,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/swim-shorts-893728.jpg?v=1760194017
     Price: $40.00 USD
 - [Distressed effect short denim](https://varsity54.com/products/distressed-effect-short-denim): Embodying the brand's rugged streetwear vibe, these Saint Perry denim short. Highlights Blue distressed short jeans distressed effect ripped detailing Logo Embroidery to the pocket belt loops classic five pockets Composition: Cotton 100% The model is 6'2cm and 71kg wearing size 32Product Style Code: SPS478412 What are the Saint Perry Blue Distressed Wide-Leg Jeans? The Saint Perry Blue Distressed Jeans are rugged streetwear jeans crafted from sturdy denim. They feature a baggy wide-leg design with strategically placed rips, distressing, and whiskering for a worn-in look with a touch of rugged charm. Additionally, they have a visible logo embroidered on the rear pocket. What material are the jeans made of? The jeans are made of 100% Cotton, ensuring durability and comfort. Is this tee suitable for both men and women? Yes, the Blue Distressed Wide-Leg Jeans are unisex. However, they are graded in standard men's sizing, so women may need to choose a size smaller than their usual. How does the sizing work for these unisex jeans? Since the jeans are graded in standard men's sizing, women should consider selecting a size down. Refer to the size chart for precise measurements to ensure the best fit. What size is the model wearing? The model is 6'2" (188 cm) tall, weighs 71 kg (157 lbs), and is wearing a size 32. Are the distressed and ripped details durable? Yes, the distressed and ripped details are crafted to be durable while maintaining the rugged aesthetic. However, care should be taken to avoid snagging or excessive stress on these areas. Can I machine wash the jeans? Yes, the jeans can be machine washed. It is recommended to wash them inside out in cold water and tumble dry on low heat to preserve the fabric and detailing. How should I style the Blue Distressed Wide-Leg Jeans? These jeans can be styled in various ways. Pair them with a casual t-shirt or hoodie for a laid-back look, or dress them up with a fitted jacket and boots for a more polished streetwear vibe. What occasions are these jeans suitable for? The Blue Distressed Wide-Leg Jeans are versatile and suitable for casual outings, social events, and everyday wear. Their rugged design makes them perfect for a streetwear-inspired wardrobe.
-  Updated: 2026-04-11T11:05:42Z
+  Updated: 2026-04-21T09:30:09Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -8502,7 +8502,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/odell-flannel-shirt-2059100.jpg?v=1760194017
     Price: $240.00 USD
 - [The Red Love Boxy jacket](https://varsity54.com/products/the-red-love-boxy-jacket): The Red Love Boxy jacket in double splittable wool cashmere. This red fleece jacket combines timeless style with modern details. Elevate your wardrobe with its sophisticated design and luxurious touches.• Boxy fit• Unisex product• SAINT PERRY logo leather embroidery• Double-faced construction• Hand-sewn• Patched pockets with flap and hidden snap• 100% Wool • MADE IN PORTUGAL • Product Style Code: SPRLBJ0723-101The model is 6 ft 1 in wearing size M Model is 6'1 ft and is wearing size M. What material is the jacket made of? The Red Love Boxy jacket is made of double-splittable wool cashmere, offering both warmth and luxury. What are the special design details of this jacket? The jacket features SAINT PERRY logo leather embroidery, adding a touch of sophistication and brand identity. It also has a double-faced construction and is hand-sewn for quality craftsmanship. How is the fit of the jacket? The jacket features a classic fit, providing a comfortable and timeless silhouette. Is this jacket suitable for both men and women? Yes, the Red Love Boxy jacket is a unisex product, designed to be versatile and stylish for all wearers. How should I care for this jacket? We recommend dry cleaning the jacket to maintain its quality and appearance over time. Is the jacket available in other colors? Currently, the Red Love Boxy jacket is available in red only, offering a bold and stylish option for your wardrobe.
-  Updated: 2026-04-10T11:56:21Z
+  Updated: 2026-04-22T13:29:07Z
   Vendor: SAINT PERRY
   Product Type: Jackets
   Availability: Available
@@ -8540,7 +8540,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/the-red-love-boxy-jacket-924599.jpg?v=1760194018
     Price: $500.00 USD
 - [Worn Bull Denim Short](https://varsity54.com/products/worn-bull-denim-short): The Worn Bull Denim Short is a rugged, casual staple featuring a vintage-inspired, distressed look. • Worn Bull Denim garment-dyed • Mid-rise waist• Front button closure• Contrasting topstitching• Total length: 55 cm; Size: 32• Round Patched logo• 100% Cotton • Made in Portugal • Product Style Code: SPWBDSS0725-38The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-10T23:46:17Z
+  Updated: 2026-04-22T13:27:43Z
   Vendor: SAINT PERRY
   Product Type: Shorts
   Availability: Available
@@ -8578,7 +8578,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/worn-bull-denim-short-958274.jpg?v=1760194017
     Price: $220.00 USD
 - [Jazzy Ripped Denim Short](https://varsity54.com/products/jazzy-ripped-denim-short): Introducing the Jazzy Denim Short—a quintessential blend of rugged and stylish. Crafted from durable denim, these shorts feature a flattering cut with strategically placed rips and frayed edges for an effortlessly cool, lived-in look. Perfect for sunny days and casual outings, they offer both comfort and edge, making them a must-have staple for your summer wardrobe. Embrace laid-back style with the Ripped Denim Short. Highlights • Blue Cargo Denim• Fit: Relaxed• Waist: Mid• Belt Loops• Wash: Whiskering & Tacking Details• Fabric: Non-Stretch• Composition : 100% Cotton • Made in Portugal • Product Style Code: SPJPDS0725-12The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-14T17:16:25Z
+  Updated: 2026-04-22T13:23:44Z
   Vendor: SAINT PERRY
   Product Type: Shorts
   Availability: Available
@@ -8646,7 +8646,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/long-sleeve-crewneck-black-t-shirt-464075.jpg?v=1760194017
     Price: $45.00 USD
 - [OX Cargo Denim Short](https://varsity54.com/products/ox-cargo-denim-short): The OX Cargo Short combines a trendy, distressed look with practical utility. Crafted from durable fabric, it features multiple pockets for added functionality and a relaxed fit for comfort. The ripped detailing adds a rugged edge, making it a stylish choice for casual, everyday wear. Highlights • Wax Black Cargo Denim Short• Fit: Relaxed• Waist: Mid• Belt Loops• Fabric: Non-Stretch• Composition : 100% Cotton • Made in Portugal • Product Style Code: SPOXCDS0725-1The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-10T11:56:22Z
+  Updated: 2026-04-22T13:22:51Z
   Vendor: SAINT PERRY
   Product Type: Shorts
   Availability: Available
@@ -8718,7 +8718,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/003.jpg?v=1760194018
     Price: $295.00 USD
 - [Mid-Rise Socks](https://varsity54.com/products/mid-rise-socks): Complete your everyday look with the Mid-Rise Socks by Saint Perry. Made from a luxurious wool cotton-blend, these ankle socks feature a stretch-fit design and ribbed knit for a snug and comfortable fit. With their unique composition of 70% wool, 25% nylon, and 5% spandex, these socks offer both warmth and flexibility. Make a statement with every step with the Saint Perry Mid-Rise Socks today.Product details: WHITE WOOL COTTON-BLEND STRETCH-FIT RIBBED KNIT 70% WOOL 25% NYLON 5% SPANDEX
-  Updated: 2026-04-13T22:19:17Z
+  Updated: 2026-04-20T14:56:09Z
   Vendor: SAINT PERRY
   Product Type: Socks
   Availability: Available
@@ -8796,37 +8796,37 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/swim-shorts-548987.jpg?v=1760194018
     Price: $40.00 USD
 - [HORIZON RIDER LEATHER CARD CASE VTG BLACK](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black): THE SADDLE IS YOUR ALTAR. THE HORIZON, YOUR INCENSE. In the crucible where dust devils waltz with sirocco winds, a new breed of relic is forged. Not born in palaces, but scorched into existence under a merciless sun—where leather cracks like drought-stricken earth, and brass tarnishes with the patina of a thousand campfires. Highlights • Black double jersey• Oversized• Crewneck• Short sleeves• HORIZON RIDER LEATHER CARD CASE Tees printed boldly scaled across the front.• 100% Cotton• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPHRLCT0725-452
-  Updated: 2026-04-10T11:56:23Z
+  Updated: 2026-04-21T22:26:30Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DESIGN1BLACK.png?v=1760194018
-  - [Black / XS](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=52329714450750)
+  - [Vintage Black / XS](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=52329714450750)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DESIGN1BLACK.png?v=1760194018
     Price: $145.00 USD
-  - [Black / S](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=52329714483518)
+  - [Vintage Black / S](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=53338445840702)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DESIGN1BLACK.png?v=1760194018
     Price: $145.00 USD
-  - [Black / M](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=52329714516286)
+  - [Vintage Black / M](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=53338445873470)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DESIGN1BLACK.png?v=1760194018
     Price: $145.00 USD
-  - [Black / L](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=52329714549054)
+  - [Vintage Black / L](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=53338445906238)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DESIGN1BLACK.png?v=1760194018
     Price: $145.00 USD
-  - [Black / XL](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=52329714581822)
+  - [Vintage Black / XL](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=53338445939006)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DESIGN1BLACK.png?v=1760194018
     Price: $145.00 USD
-  - [Black / 2XL](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=52329714614590)
+  - [Vintage Black / 2XL](https://varsity54.com/products/horizon-rider-leather-card-case-vtg-black?variant=53338445971774)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DESIGN1BLACK.png?v=1760194018
     Price: $145.00 USD
 - [Horse Power Ferrari Tee](https://varsity54.com/products/horse-power-ferrari-tee): Channel the spirit of Maranello. Custom-fit vintage wash cotton short sleeve tee-shirt Horse Power Ferrari graphics printed at front left chest, script dominates the center back – a bold declaration of passion. Highlights • Black double jersey• True to size• Crewneck• Short sleeves• Horse Power Ferrari Tee-shirt printed at front & back• 100% Cotton• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPHPFT0725-002
-  Updated: 2026-04-10T18:16:37Z
+  Updated: 2026-04-21T09:33:55Z
   Vendor: SAINT PERRY
   Product Type: T-shirts
   Availability: Available
@@ -8894,7 +8894,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/swim-shorts-715944.jpg?v=1760194018
     Price: $40.00 USD
 - [THE WEIGHT OF WHISPERED LEGENDS](https://varsity54.com/products/the-weight-of-whispered-legends): In the silent ateliers where light bends like molten gold, a new totem is born. Not merely cloth, but a second skin forged from twilight’s own loom. The Saint Perry emerges—a paradox spun in jet or alabaster, where the absence of ornament becomes its most devastating luxury. Highlights • VTG Black double jersey• Oversized• Crewneck• Short sleeves• The Weight of whispered legends Tees printed boldly scaled across the front.• 100% Cotton• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPWWLT0725-201
-  Updated: 2026-04-10T16:55:10Z
+  Updated: 2026-04-21T22:14:22Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -8924,7 +8924,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/the-weight-of-whispered-legends-3293723.png?v=1760194018
     Price: $145.00 USD
 - [THE WEIGHT OF WHISPERED LEGENDS](https://varsity54.com/products/the-weight-of-whispered-legends-1): In the silent ateliers where light bends like molten gold, a new totem is born. Not merely cloth, but a second skin forged from twilight’s own loom. The Saint Perry emerges—a paradox spun in jet or alabaster, where the absence of ornament becomes its most devastating luxury. Highlights • Off-white double jersey• Oversized• Crewneck• Short sleeves• The Weight of whispered legends Tees printed boldly scaled across the front.• 100% Cotton• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPWWLT0725-202
-  Updated: 2026-04-14T02:13:50Z
+  Updated: 2026-04-21T21:40:14Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -9026,14 +9026,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/swim-shorts-203135.jpg?v=1760194017
     Price: $40.00 USD
 - [Re-Nylon and Calf leather shoulder bag](https://varsity54.com/products/re-nylon-and-calf-leather-shoulder-bag): Minimal form. Maximum function. The Saint Perry Sling Bag is where sleek design meets everyday utility. Built for movement and made with intention, this compact crossbody bag keeps your essentials close without slowing you down. Whether you're navigating the city, traveling light, or adding a sharp accessory to your outfit, the Saint Perry Sling delivers convenience with elevated style. Crafted from durable, weather-resistant materials and finished with premium hardware, it's engineered for both performance and polish. The adjustable strap allows for a personalized fit—worn across the chest or back—while multiple compartments keep your gear organized and secure. Key Features: Streamlined silhouette with minimalist branding Durable, water-resistant outer shell Adjustable strap for comfortable, versatile wear Secure zippered compartments for daily essentials Sleek enough for streetwear; functional enough for travel Move smart. Stay sharp. The Saint Perry Sling Bag is designed for those who carry only what matters—stylishly.
-  Updated: 2026-04-10T11:56:24Z
+  Updated: 2026-04-22T20:42:39Z
   Vendor: SAINT PERRY
   Product Type: Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/saint-perry-sling-bag-791709.jpg?v=1760194017
   Price: $290.00 USD
 - [Boone Shirt](https://varsity54.com/products/boone-shirt): Redefine understated elegance with the Boone Shirt, designed for the modern man who values simplicity and style. Perfect for casual outings or elevated occasions, this shirt brings versatility and sophistication to your wardrobe. Highlights • Regular fit• Glued collar• Front Button Fastening• 3D Pleating construction• Straight Hem• Leather & metal patch Saint Perry Logo front left chest• Engraved Saint Perry Silver Buttons• Composition : Recycled Nylon • Made in Portugal • Model is 6'2ft wearing size Medium • Product Style Code: SPBS0725-45
-  Updated: 2026-04-10T11:56:24Z
+  Updated: 2026-04-22T13:26:58Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -9067,7 +9067,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/boone-shirt-off-white-9326556.jpg?v=1760194017
     Price: $195.00 USD
 - [HORIZON RIDER LEATHER CARD CASE](https://varsity54.com/products/horizon-rider-leather-card-case): THE SADDLE IS YOUR ALTAR. THE HORIZON, YOUR INCENSE. In the crucible where dust devils waltz with sirocco winds, a new breed of relic is forged. Not born in palaces, but scorched into existence under a merciless sun—where leather cracks like drought-stricken earth, and brass tarnishes with the patina of a thousand campfires. Highlights • Off-white double jersey• Oversized• Crewneck• Short sleeves• HORIZON RIDER LEATHER CARD CASE Tees printed boldly scaled across the front.• 100% Cotton• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPHRLCT0725-453
-  Updated: 2026-04-10T11:56:24Z
+  Updated: 2026-04-17T03:22:36Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -9131,7 +9131,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/002.jpg?v=1760194018
     Price: $295.00 USD
 - [The Blue Love Boxy jacket](https://varsity54.com/products/the-blue-love-boxy-jacket): The Blue Love Boxy jacket in double splittable wool cashmere. This red fleece jacket combines timeless style with modern details. Elevate your wardrobe with its sophisticated design and luxurious touches.• Boxy fit• Unisex product• SAINT PERRY logo leather embroidery• Double-faced construction• Hand-sewn• Patched pockets with flap and hidden snap• 100% Wool • MADE IN PORTUGAL • Product Style Code: SPBLBJ0723-103The model is 6 ft 3 in wearing size XL The model is 6 ft 3 in wearing size XL. Model What material is the jacket made of? The Blue Love Boxy jacket is made of double-splittable wool cashmere, offering both warmth and luxury. What are the special design details of this jacket? The jacket features SAINT PERRY logo leather embroidery, adding a touch of sophistication and brand identity. It also has a double-faced construction and is hand-sewn for quality craftsmanship. How is the fit of the jacket? The jacket features a classic fit, providing a comfortable and timeless silhouette. Is this jacket suitable for both men and women? Yes, the Blue Love Boxy jacket is a unisex product, designed to be versatile and stylish for all wearers. How should I care for this jacket? We recommend dry cleaning the jacket to maintain its quality and appearance over time. Is the jacket available in other colors? Currently, the Blue Love Boxy jacket is available in red only, offering a bold and stylish option for your wardrobe.
-  Updated: 2026-04-10T11:56:24Z
+  Updated: 2026-04-22T13:29:32Z
   Vendor: SAINT PERRY
   Product Type: Jackets
   Availability: Available
@@ -9169,7 +9169,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/the-blue-love-boxy-jacket-685043.jpg?v=1760194017
     Price: $500.00 USD
 - [MMXXIV Yacht Club Tees](https://varsity54.com/products/mmxxiv-yacht-club-tees-1): The spirit of the new era yachting elite. The MMXXIV Yacht Club Tee isn’t just apparel—it’s an insignia of refined maritime legacy Highlights • Black double jersey• True to size• Crewneck• Short sleeves• MMXXIV Yacht Club Tees printed boldly scaled across the front.• 100% Cotton• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPMMYCT0725-720
-  Updated: 2026-04-10T11:56:25Z
+  Updated: 2026-04-17T19:39:44Z
   Vendor: SAINT PERRY
   Product Type: T-shirts
   Availability: Available
@@ -9203,7 +9203,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxxiv-yacht-club-tees-black-7969093.png?v=1760194018
     Price: $145.00 USD
 - [Worn Bull Denim Shirt](https://varsity54.com/products/worn-bull-denim-shirt): Timeless retro design with modern twist-inspired shirt, crafted from premium worn-look bull denim. The contrasting stitching defines the boxy silhouette, short sleeves, and embroidery pocket, complete with our iconic logo. Highlights • Worn Bull Denim garment-dyed • Boxy fit• Short sleeves• Round Patched leather logo in front pocket• Iconic logo for authenticity• Spread collar• Contrasting topstitching• Straight hem• 100% Cotton • Made in Portugal • Product Style Code: SPWBDS0725-36The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-10T23:46:17Z
+  Updated: 2026-04-21T08:41:41Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -9305,7 +9305,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/horse-power-ferrari-vintage-wash-tee-9542641.jpg?v=1760194018
     Price: $145.00 USD
 - [Boone Shirt](https://varsity54.com/products/boone-shirt-1): Redefine understated elegance with the Boone Shirt, designed for the modern man who values simplicity and style. Perfect for casual outings or elevated occasions, this shirt brings versatility and sophistication to your wardrobe. Highlights • Regular fit• Glued collar• Front Button Fastening• 3D Pleating construction• Straight Hem• Engraved Saint Perry Silver Buttons• Composition : Recycled Nylon • Made in Portugal • Product Style Code: SPBS0725-44The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-13T09:34:56Z
+  Updated: 2026-04-22T13:26:22Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -9339,7 +9339,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/boone-shirt-8715069.jpg?v=1760194018
     Price: $195.00 USD
 - [Houndstooth Boxy Fit Jacket](https://varsity54.com/products/houndstooth-boxy-fit-jacket): Elevate your wardrobe with our Houndstooth Boxy Fit Jacket, a perfect blend of classic design and contemporary flair. Crafted for both fashion and functionality, this jacket features a bold checkered pattern that adds a touch of sophistication to any outfit. Whether you’re dressing up for a special occasion or simply want to upgrade your everyday look, the Houndstooth Boxy Fit Jacket ensures you stand out in style. • Boxy fit• Unisex product• SAINT PERRY logo on left chest• Double-faced construction• Hand-sewn• Patched pockets with flap and hidden snap• 100% Wool • MADE IN PORTUGAL • Product Style Code: SPHBFJ0723-332 Key Features: Premium Fabric: Made from high-quality materials that are soft, breathable, and durable for lasting comfort. Versatile Design: The versatile checkered pattern pairs seamlessly with jeans, chinos, or dress pants, making it ideal for a variety of occasions. Modern Fit: Tailored to provide a sleek and flattering silhouette, enhancing your natural shape. Functional Details: Equipped with practical pockets and adjustable cuffs for added convenience. Easy to Layer: Perfect for year-round wear, whether as a standalone piece in warm weather or layered over a shirt or sweater when temperatures drop.
-  Updated: 2026-04-15T06:16:26Z
+  Updated: 2026-04-22T21:13:10Z
   Vendor: SAINT PERRY
   Product Type: Jackets
   Availability: Available
@@ -9349,7 +9349,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/houndstooth-boxy-fit-jacket-791202.jpg?v=1760194018
     Price: $400.00 USD
   - [S](https://varsity54.com/products/houndstooth-boxy-fit-jacket?variant=52329719103806)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/houndstooth-boxy-fit-jacket-791202.jpg?v=1760194018
     Price: $400.00 USD
   - [M](https://varsity54.com/products/houndstooth-boxy-fit-jacket?variant=52329719136574)
@@ -9361,7 +9361,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/houndstooth-boxy-fit-jacket-791202.jpg?v=1760194018
     Price: $400.00 USD
   - [XL](https://varsity54.com/products/houndstooth-boxy-fit-jacket?variant=52329719202110)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/houndstooth-boxy-fit-jacket-791202.jpg?v=1760194018
     Price: $400.00 USD
   - [2XL](https://varsity54.com/products/houndstooth-boxy-fit-jacket?variant=52329719234878)
@@ -9377,7 +9377,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/houndstooth-boxy-fit-jacket-791202.jpg?v=1760194018
     Price: $400.00 USD
 - [Maze Denim shirt](https://varsity54.com/products/maze-denim-shirt-1): Simple, refined, and timelessly stylish with this essential denim shirt, featuring a modern silhouette that exudes simplicity and sophistication. The fit design is accentuated by contrasting top-stitching. Completed with a signature embroidery iconic logo across the chest, this shirt is a masterclass in understated elegance. Highlights • Maze Denim shirt • Denim Blue• Front Chest Embroidered Saint Perry Logo • Long Sleeve• Straight Hem Design• Embroidered Saint Perry Logo to Back• 100% Cotton • Made in Portugal • Product Style Code: SPMDS0725-154The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-10T11:56:25Z
+  Updated: 2026-04-22T20:26:55Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -9411,7 +9411,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/maze-denim-shirt-606870.jpg?v=1760194018
     Price: $240.00 USD
 - [Boone Shorts](https://varsity54.com/products/boone-shorts): BOONE SHORTS• Straight cut, mid length• Elasticated waistband with cords• Detail of the logo embroidered• cargo pockets integrated into the front seam and pocket on the back• 100% Nylon• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPBSB0725-303 Featuring a tailored 8-inch inseam and a classic 5-pocket design, this short offers timeless style with a modern fit. Subtle detailing, durable stitching, and breathable fabric ensure all-day comfort without compromising appearance. Key Features: Soft, stretch chino fabric for enhanced comfort and flexibility Classic 5-pocket layout with clean tailoring 8" inseam for a polished, modern fit Durable construction designed for everyday wear Available in versatile, easy-to-pair colors From casual rounds to relaxed evenings out, the Boone Short is built for wherever the day takes you.
-  Updated: 2026-04-10T11:56:26Z
+  Updated: 2026-04-21T08:49:36Z
   Vendor: SAINT PERRY
   Product Type: Shorts
   Availability: Available
@@ -9449,7 +9449,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/boone-shorts-black-6962399.jpg?v=1760194018
     Price: $195.00 USD
 - [Hotel De Saints Tees](https://varsity54.com/products/hotel-de-saints-tees-1): Channel effortless Parisian ease. The Hotel De Saints Tee-shirt embodies the understated luxury and cool comfort of your favorite boutique stay. Crafted soft cotton, it features a subtle yet distinctive Hotel De Saints insignia – your passport to elevated everyday style. Highlights • Black double jersey• True to size• Crewneck• Short sleeves• Hotel De Saints Tee-shirt printed at front & back• 100% Cotton• MADE IN PORTUGAL • Model is 6'2ft wearing size Medium • Product Style Code: SPHDST0725-372
-  Updated: 2026-04-10T11:56:26Z
+  Updated: 2026-04-21T21:51:18Z
   Vendor: SAINT PERRY
   Product Type: T-shirts
   Availability: Available
@@ -9517,7 +9517,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/monte-carlo-chess-crest-tees-off-white-8713080.jpg?v=1760194018
     Price: $145.00 USD
 - [LAVREY TUX FLARE](https://varsity54.com/products/lavrey-tux-flare): Elevate your wardrobe with the LAVREY TUX FLARE, a refined staple designed for timeless sophistication and all-day comfort. Whether for work, formal occasions, or upscale casual looks, these trousers deliver impeccable style. • Straight cut, slightly flared suit pants• Front slit in the middle, revealing the shoe• Two side pockets• Two back pockets• Composition: 100% Virgin Wool• Made in Portugal • Product Style Code: SPLTFB0825-01The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-10T11:56:26Z
+  Updated: 2026-04-21T21:50:35Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -9555,7 +9555,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/lavrey-tux-flare-2048282.jpg?v=1760194018
     Price: $290.00 USD
 - [Spirits Of Summer Flannel Shirt](https://varsity54.com/products/spirits-of-summer-flannel-shirt): This standout piece combines sleek, modern design with playful star accents, crafted from soft, high-quality fabric for all-day comfort. Highlights • Textured Flannel Shirt• Mid Faded Blue• Front Pockets Logo Embroidered• Curved Hem Design• Embroidered Saint Perry Logo to Back• 100% Cotton • Made in Portugal • Product Style Code: SPSSFS0725-132The model is 6 ft 1 in wearing size M
-  Updated: 2026-04-10T11:56:27Z
+  Updated: 2026-04-21T22:22:29Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -9725,7 +9725,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $110.00 USD
 - [‘GLORY’ TEE](https://varsity54.com/products/glory-tee): 7.6OZ 100% COTTON - LIGHT VINTAGE STYLE SCREEN PRINTED LOGO ON FRONT & BACK -DISTRESSING AROUND EDGES OF TEE -STANDARD FIT, FITS TRUE TO SIZE -MALE MODEL 1 IS 5’10 WEARING A SIZE M - MALE MODELS 2 IS 6'1 180 WEARING SIZE L -CAN SIZE UP FOR A MORE LOOSER FIT
-  Updated: 2026-04-11T19:56:41Z
+  Updated: 2026-04-23T06:32:23Z
   Vendor: SAINT LORENZO
   Product Type: 
   Availability: Available
@@ -9762,26 +9762,12 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Duke_Black_Frame.jpg?v=1761742344
   Price: $165.00 USD
-- [Vintage University of Pittsburgh Hormel Pennant](https://varsity54.com/products/vintage-university-of-pittsburgh-hormel-pennant): Calling all Panthers! A rare piece of vintage Pittsburgh history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
-  Updated: 2026-04-10T11:56:47Z
-  Vendor: Americana Memories
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Pittsburg_Black_Frame.jpg?v=1761742342
-  Price: $165.00 USD
 - [Vintage Navy Hormel Pennant](https://varsity54.com/products/vintage-navy-hormel-pennant): Ahoy Navy fans! A rare piece of vintage Navy history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
   Updated: 2026-04-10T11:56:47Z
   Vendor: Americana Memories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/D57876BF-135D-4EA3-BEB8-F65D9570C6E5.jpg?v=1761742343
-  Price: $165.00 USD
-- [Vintage Iowa State Hormel Pennant](https://varsity54.com/products/vintage-iowa-state-hormel-pennant): Calling all Hawks! A rare piece of vintage Iowa State history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
-  Updated: 2026-04-10T11:56:47Z
-  Vendor: Americana Memories
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Iowa_State_Black_Frame.jpg?v=1761742344
   Price: $165.00 USD
 - [Vintage Temple University Hormel Pennant](https://varsity54.com/products/vintage-temple-university-hormel-pennant): A rare piece of vintage Temple history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
   Updated: 2026-04-10T11:56:47Z
@@ -9796,13 +9782,6 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Baylor_Black_Frame.jpg?v=1761742343
-  Price: $165.00 USD
-- [Vintage Bradley University Hormel Pennant](https://varsity54.com/products/vintage-bradley-university-hormel-pennant): Calling all Kaboom! the Gargoyle fans! A rare piece of vintage Bradley University history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
-  Updated: 2026-04-10T11:56:48Z
-  Vendor: Americana Memories
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Bradley_U_Black_Frame.jpg?v=1761742343
   Price: $165.00 USD
 - [Vintage University of California Los Angeles (UCLA) Hormel Pennant](https://varsity54.com/products/vintage-university-of-california-los-angeles-ucla-hormel-pennant): A rare piece of vintage UCLA history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
   Updated: 2026-04-10T11:56:48Z
@@ -9875,7 +9854,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/1ED67B2A-135D-4A45-942C-C13A36232322.jpg?v=1761742348
   Price: $165.00 USD
 - [Vintage Purdue University Hormel Pennant](https://varsity54.com/products/vintage-purdue-university-hormel-pennant): A rare piece of vintage Purdue history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS -Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
-  Updated: 2026-04-10T11:56:51Z
+  Updated: 2026-04-21T13:00:16Z
   Vendor: Americana Memories
   Product Type: 
   Availability: Available
@@ -9903,7 +9882,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/CF61A1DF-08FA-48A7-89D2-105862153DBC.jpg?v=1761742348
   Price: $165.00 USD
 - [Vintage University of Georgia Hormel Pennant](https://varsity54.com/products/vintage-university-of-georgia-hormel-pennant): A rare piece of vintage Georgia history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9"- Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
-  Updated: 2026-04-10T11:56:52Z
+  Updated: 2026-04-21T11:49:36Z
   Vendor: Americana Memories
   Product Type: 
   Availability: Available
@@ -9915,13 +9894,6 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/nocardark_341cdf56-51b7-4ed5-b0c1-1dfc25f86108.jpg?v=1761742348
-  Price: $165.00 USD
-- [Vintage University of New Mexico Hormel Pennant](https://varsity54.com/products/vintage-university-of-new-mexico-hormel-pennant): Calling all Lobos! A rare piece of vintage New Mexico history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9"- Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
-  Updated: 2026-04-10T11:56:52Z
-  Vendor: Americana Memories
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/2B2A48CA-17D9-4956-8931-22B8631D64ED.jpg?v=1761742349
   Price: $165.00 USD
 - [Vintage University of Kansas Hormel Pennant](https://varsity54.com/products/vintage-university-of-kansas-hormel-pennant): A rare piece of vintage Kansas history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
   Updated: 2026-04-10T11:56:52Z
@@ -9936,13 +9908,6 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/rice.webp?v=1761742347
-  Price: $165.00 USD
-- [Vintage Texas A&M Hormel Pennant](https://varsity54.com/products/vintage-texas-a-m-hormel-pennant): A rare piece of vintage Texas A&M history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
-  Updated: 2026-04-10T11:56:53Z
-  Vendor: Americana Memories
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/7D54D4B0-8C66-4EAF-B5BA-96EF5716F880.jpg?v=1761742349
   Price: $165.00 USD
 - [Vintage University of Illinois Hormel Pennant](https://varsity54.com/products/vintage-university-of-illinois-hormel-pennant): A rare piece of vintage University of Illinois history from the 1950s available in your choice of a Light Wood or Mahogany frame. Framed in U/V glass and cut mat with the history of Hormel Pennants on the back. DETAILS- Frame size 9" x 14"- Pennant size 4" x 9" - Vintage Wool Felt Pennant WHAT IS A HORMEL PENNANT?In the 1950s, collectibles were everywhere: baseball cards, comic books, stamps, and more. In 1953, the Hormel Company wanted to capitalize on this trend and attached over 5 million wool felt 4 x 9 inch pennants representing 95 different universities to their soup cans using rubber bands (seriously!). Once advertised in comic books and at grocery stores, very few of these special collectibles remain today. At Americana Memories, we have attractively framed these pieces for your enjoyment; to rekindle old memories, celebrate graduations and acceptances, and of course, brag about your school.
   Updated: 2026-04-10T11:56:54Z
@@ -9959,14 +9924,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/42E2D2B0-FE2B-4BF3-A976-AC86F1A8CC5F.jpg?v=1761742348
   Price: $165.00 USD
 - [Believe Camp Flag](https://varsity54.com/products/believe-camp-flag)
-  Updated: 2026-04-15T13:35:08Z
+  Updated: 2026-04-23T04:03:15Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0024_Believe_TedLasso_CampFlag_1.png?v=1763039490
   Price: $65.00 USD
 - [Great Minds Overthink Alike Camp Flag • Holy Smokes x Oxford Pennant](https://varsity54.com/products/great-minds-overthink-alike-camp-flag-holy-smokes-x-oxford-pennant)
-  Updated: 2026-04-15T16:26:29Z
+  Updated: 2026-04-22T12:37:07Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -9980,28 +9945,28 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OP_0022_He_Him_MiniPennant_1.png?v=1763039491
   Price: $8.40 USD
 - [USA Camp Flag](https://varsity54.com/products/usa-camp-flag): I believe that we will win! Show your support of the land of the free and the home of the brave with this white blue and red camp flag. The flag was designed in collaboration with The Fifty, a new project by Orlando's Freehand Goods. Size: 18" x 24" Material: Cut-and-sewn wool felt and screen-printed design Color: Cream body, navy and red details Please note: felt colors may vary by dye lot.
-  Updated: 2026-04-15T14:56:07Z
+  Updated: 2026-04-22T17:41:06Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/usa-campflag-full.png?v=1763039490
   Price: $65.00 USD
 - [Washington Pennant](https://varsity54.com/products/washington-pennant): Alki. This turquoise and crimson pennant—featuring an illustration of a Steelhead trout in front of a mountain lake—makes the perfect gift for the west coast Washingtonian in your life. Size: 9" x 27" Material: Cut-and-sewn wool felt, screen-printed design Color: Turquoise Body, Crimson Band, Cream Ties
-  Updated: 2026-04-07T13:42:47Z
+  Updated: 2026-04-20T16:32:49Z
   Vendor: Oxford Pennant
   Product Type: Pennant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Washington_50States_Pennant_1.png?v=1763039491
   Price: $29.00 USD
 - [Lucky To Have The Work Camp Flag • Jason Isbell x Oxford Pennant](https://varsity54.com/products/lucky-to-have-the-work-camp-flag-jason-isbell-x-oxford-pennant): We’re celebrating 10 years of Jason Isbell’s genre-bending album Southeastern, with a collection of pennants and camp flags inspired by our favorite moments from his storied history. Hang this camp flag in your home to show that you’re a true fan - maybe we’ll get forty years together.Size: 18" x 24"Color: Navy body, with white screen printed detail
-  Updated: 2026-04-16T00:33:16Z
+  Updated: 2026-04-22T20:10:39Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/23-JasonIsbell-Fullcopy.png?v=1763039490
   Price: $65.00 USD
 - ['Tis the Season To Be Jolly Camp Flag • Invisible Creature x Oxford Pennant](https://varsity54.com/products/tis-the-season-to-be-jolly-camp-flag-invisible-creature-x-oxford-pennant): Add an extra touch of holiday cheer to your home this season by hanging this 'Tis The Season To Be Jolly camp flag by the chimney with care. Designed by our long time friends Invisible Creature. Size: 18" x 24" Color: Forest green body with red cream and green details
-  Updated: 2026-04-04T15:54:06Z
+  Updated: 2026-04-18T02:51:27Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10015,39 +9980,32 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0007_Iowa_VintageStates_Patch_1.png?v=1763039490
   Price: $6.00 USD
 - [Vintage North Dakota Embroidered Patch](https://varsity54.com/products/vintage-north-dakota-embroidered-patch): Show off your North Dakotan pride with this red embroidered patch—featuring illustrations that pay tribute to the state's rich agricultural history. If states are your thing, check out our Every American State & More Pennant collection. Size: 3.5" Color: Multi
-  Updated: 2026-04-04T15:54:06Z
+  Updated: 2026-04-21T02:54:21Z
   Vendor: Oxford Pennant
   Product Type: Vintage Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/north-dakota.png?v=1763039492
   Price: $6.00 USD
 - [Vintage New Hampshire Embroidered Patch](https://varsity54.com/products/vintage-new-hampshire-embroidered-patch): Show off your New Hampshirite pride with this purple embroidered patch—featuring the state bird, the purple finch. If states are your thing, check out our Every American State & More Pennant collection. Size: 3.5" Color: Multi
-  Updated: 2026-04-15T02:24:47Z
+  Updated: 2026-04-19T18:24:17Z
   Vendor: Oxford Pennant
   Product Type: Vintage Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0042_NewHampshire_VintageStates_Patch_1.png?v=1763039492
   Price: $6.00 USD
 - [Elmo Alphabet Camp Flag • Sesame Street x Oxford Pennant](https://varsity54.com/products/elmo-alphabet-camp-flag-sesame-street-x-oxford-pennant): Bring beloved Sesame Street characters home on a camp flag from your friendly neighbors at Oxford Pennant. This flag features everyone's favorite little red monster, Elmo, helping your kiddo to learn their A-B-Cs and climbing on each letter. Size: 18" x 24" Color: Cream body, multi-color details Please note: felt colors may vary by dye lot.
-  Updated: 2026-04-14T16:15:39Z
+  Updated: 2026-04-21T18:00:46Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0008_DSC02090.png?v=1763039491
   Price: $65.00 USD
 - [After The Party It's Me and You Camp Flag • The Menzingers x Oxford Pennant](https://varsity54.com/products/after-the-party-its-me-and-you-camp-flag-the-menzingers-x-oxford-pennant): Everybody wants to get famous, but you just want to dance in a basement...so long as this camp flag's hanging on the wall, that is! This cream and black flag is the perfect gift for any Menzingers lover in your life. Size: 18" x 24" Color: Cream body with black details
-  Updated: 2026-04-15T23:14:23Z
+  Updated: 2026-04-21T10:57:51Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/25-Afterthepartyitsmeandyou.png?v=1763039490
-  Price: $65.00 USD
-- [Joni MItchell All I Want Camp Flag](https://varsity54.com/products/joni-mitchell-all-i-want-camp-flag): From All I Want, comes this simple yet profound lyric: “All I really really want to do is to bring out the best in me and in you too.” This handmade camp flag captures the spirit of Joni Mitchell’s words in cream lettering on a cobalt blue flag. Display it in your home as a gentle, beautiful truth to live by.Size: 18" x 24"Color: Cobalt blue body, with sandcastle and light blue details
-  Updated: 2026-04-15T23:14:15Z
-  Vendor: Oxford Pennant
-  Product Type: Camp Flag
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/25-JoniMitchell-AllIReallyWanttodoistoBringOut-CampFlag-Product_1.png?v=1763039491
   Price: $65.00 USD
 - [Darling, Damn The Luck Camp Flag • John Moreland x Oxford Pennant](https://varsity54.com/products/darling-damn-the-luck-camp-flag-john-moreland-x-oxford-pennant): You can try to cover up your fiction by hanging this Cleveland Country Blues inspired Camp Flag on your wall. Designed by Oxford Pennant under John’s direction, Oxford Pennant for John Moreland is handmade, built to last, and there for you through every high and low. Size: 18" x 24"Color: Olive body, black and cream details
   Updated: 2026-04-13T15:41:16Z
@@ -10071,7 +10029,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0031_Utah_VintageStates_Patch_1.png?v=1763039491
   Price: $6.00 USD
 - [Blow Up Your TV Camp Flag • John Prine x Oxford Pennant](https://varsity54.com/products/blow-up-your-tv-camp-flag-john-prine-x-oxford-pennant): Hang this Spanish Pipedream inspired Camp Flag in your kitchen or living room to remind yourself of what's most important. In collaboration with Prine’s record label, Oh Boy Records, we are honored and humbled to release a collection that celebrates the best of Prine’s legendary songwriting. Size: 18" x 24" Color: Black body, cream and gold details
-  Updated: 2026-04-14T19:40:31Z
+  Updated: 2026-04-22T23:30:57Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10092,7 +10050,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/23-50states-patch-pennstlvania.png?v=1763039491
   Price: $10.00 USD
 - [Holding Hands On Our Way To Hell Camp Flag  • John Moreland x Oxford Pennant](https://varsity54.com/products/holding-hands-on-our-way-to-hell-camp-flag-john-moreland-x-oxford-pennant): Former Broken Arrow misfits, prom kings and queens can all hang this Your Spell inspired camp flag on their wall as a reminder that you made it through those high school nights alive. Designed by Oxford Pennant under John’s direction, Oxford Pennant for John Moreland is handmade, built to last, and there for you through every high and low. Size: 18" x 24"Color: Black body, cream and olive details
-  Updated: 2026-04-14T16:15:38Z
+  Updated: 2026-04-23T02:49:34Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10106,7 +10064,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OP-EMB-NOSZ-ORA-TWO.png?v=1763039491
   Price: $4.80 USD
 - [Don't Wash The Cast Iron Skillet Camp Flag • Jason Isbell x Oxford Pennant](https://varsity54.com/products/dont-wash-the-cast-iron-skillet-camp-flag-jason-isbell-x-oxford-pennant)
-  Updated: 2026-04-14T16:15:48Z
+  Updated: 2026-04-22T19:48:28Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10135,14 +10093,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Not Available
     Price: $6.00 USD
 - [Vintage South Dakota Embroidered Patch](https://varsity54.com/products/vintage-south-dakota-embroidered-patch): Show off your South Dakotan pride with this primary-colored embroidered patch—featuring an illustration of the state's most famous landmark, Mount Rushmore. If states are your thing, check out our Every American State & More Pennant collection. Size: 3.5" Color: Multi
-  Updated: 2026-04-04T15:54:07Z
+  Updated: 2026-04-22T02:50:43Z
   Vendor: Oxford Pennant
   Product Type: Vintage Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0048_SouthDakota_VintageStates_Patch_1.png?v=1763039492
   Price: $6.00 USD
 - [Don't Let Your Baby Down Camp Flag • John Prine x Oxford Pennant](https://varsity54.com/products/dont-let-your-baby-down-camp-flag-john-prine-x-oxford-pennant): Hang this next to your favorite storm window and remember what's most important while looking at the world. In collaboration with Prine’s record label, Oh Boy Records, we are honored and humbled to release a collection that celebrates the best of Prine’s legendary songwriting. Size: 18" x 24" Color: Red body, cream and gold details
-  Updated: 2026-04-06T02:24:59Z
+  Updated: 2026-04-20T23:56:57Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10163,35 +10121,28 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/23-50states-patch-washington.png?v=1763039491
   Price: $10.00 USD
 - [No Boot No Scoot No Boogie Camp Flag • Holy Smokes x Oxford Pennant](https://varsity54.com/products/no-boot-no-scoot-no-boogie-camp-flag-holy-smokes-x-oxford-pennant): Two-step, or scram. This camp flag is part of our collaboration with Holy Smokes, a super talented designer, illustrator and Buffalo's native son, Cody Weiler. Size: 18" x 24" Material: Cut-and-sewn wool felt and printed design Color: Cream body, red, black and gold details Please note: felt colors may vary by dye lot.
-  Updated: 2026-04-15T12:04:58Z
+  Updated: 2026-04-21T21:22:46Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/holysmokes_0000_23-holysmokes-campflag-sorrynobootnoscootnoboogie-full.png?v=1763039491
   Price: $65.00 USD
 - [Bad Girls Stay In Buffalo Bumper Sticker](https://varsity54.com/products/bad-girls-stay-in-buffalo-bumper-sticker): Real ones know Size: 11.5 " x 3"
-  Updated: 2026-04-13T09:21:26Z
+  Updated: 2026-04-20T00:34:57Z
   Vendor: Oxford Pennant
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/23-houseproduct-bumpersticker-goodgirlsgotoheavenbadgirlssstayinbuffalo-full.png?v=1763039491
   Price: $2.40 USD
-- [It's A Big Old Goofy World Camp Flag • John Prine x Oxford Pennant](https://varsity54.com/products/its-a-big-old-goofy-world-camp-flag-john-prine-x-oxford-pennant): John Prine said it best. Hang this Camp Flag in your kitchen or living room lest you forget it. In collaboration with Prine’s record label, Oh Boy Records, we are honored and humbled to release a collection that celebrates the best of Prine’s legendary songwriting. Size: 18" x 24" Color: Green, yellow and pink
-  Updated: 2026-04-13T19:41:26Z
-  Vendor: Oxford Pennant
-  Product Type: Camp Flag
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/24-JohnPrine-CampFlag-Itsabig-Full.png?v=1763039493
-  Price: $65.00 USD
 - [Get The Fuck Out Camp Flag • Jenna Lyons x Oxford Pennant](https://varsity54.com/products/get-the-fuck-out-camp-flag-jenna-lyons-x-oxford-pennant): Inspired by a custom flag made originally with our friend Jenna Lyons of New York's Real Housewives. We've decided to launch this flag to help everyone say what they really mean. This camp flag is also available as a stitched banner. Size: 18" x 24" Material: Cut-and-sewn wool felt, printed design Color: Black body, Cream details
-  Updated: 2026-04-10T11:56:56Z
+  Updated: 2026-04-21T15:30:16Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/new_0000_Get-The-Fuck-Out-Camp-Flag---Product.png?v=1763039491
   Price: $65.00 USD
 - [#7 Embroidered Patch](https://varsity54.com/products/7-embroidered-patch): Shift into high gear with our lucky number 7 iron-on embroidered patch. Inspired by the vintage racecar numbers and our collection of vintage patches that we have sourced over the years. Perfect for those who like to drive their style forward with a touch of luck and speed. Size: 1.52" x 2"
-  Updated: 2026-04-11T23:09:39Z
+  Updated: 2026-04-16T15:44:13Z
   Vendor: Oxford Pennant
   Product Type: Embroidered Patch
   Availability: Available
@@ -10219,7 +10170,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OP-EMB-NOSZ-GOLD-BIGSP.png?v=1763039491
   Price: $6.00 USD
 - [John Prine Was Right Camp Flag • John Prine x Oxford Pennant](https://varsity54.com/products/john-prine-was-right-camp-flag-john-prine-x-oxford-pennant): Nobody said it better than John Prine. Hang this black and white flag in your bedroom, living room, or kitchen for the perfect reminder. In collaboration with Prine’s record label, Oh Boy Records, we are honored and humbled to release a collection that celebrates the best of Prine’s legendary songwriting. Size: 18" x 24" Color: Black and white
-  Updated: 2026-04-14T20:46:17Z
+  Updated: 2026-04-22T19:17:28Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10257,7 +10208,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/24-JasonIsbellRyman-Lucktohavethe400unit-CampFlag-Full.png?v=1763039491
   Price: $36.00 USD
 - [Ask Tough Questions Camp Flag](https://varsity54.com/products/ask-tough-questions-camp-flag): Challenge the status quo with the "Ask Tough Questions" camp flag by Oxford Pennant. Bold red and inspiring, it’s a reminder to stay curious and fearless. Size: 10.5" x 24"Color: Red body, cream, gold, and light blue details
-  Updated: 2026-04-15T03:25:36Z
+  Updated: 2026-04-21T22:13:46Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10277,50 +10228,57 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/25-JoniMitchell-Blue-CampFlag-Product.png?v=1763039491
   Price: $65.00 USD
+- [Leave Me Alone Camp Flag](https://varsity54.com/products/leave-me-alone-camp-flag)
+  Updated: 2026-04-22T13:27:17Z
+  Vendor: Oxford Pennant
+  Product Type: Camp Flag
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/24-Halloween-LeaveMeAlone-CampFlag-Full.png?v=1763039492
+  Price: $65.00 USD
 - [Highway Prayers Camp Flag • Billy Strings x Oxford Pennant](https://varsity54.com/products/highway-prayers-camp-flag-billy-strings-x-oxford-pennant): Gas up, turn up the tunes, and hit the open road. This sandcastle and green camp flag, featuring a hand-drawn vintage muscle car, is inspired by Billy Strings’ Highway Prayers. Hang it in your home, garage, or anywhere that calls for long drives and late-night jams. Size: 16" x 24"Color: Sandcastle body, forest green details
-  Updated: 2026-04-14T11:37:06Z
+  Updated: 2026-04-23T04:03:33Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/25-BillyStrings-HighwayPrayer-CampFlag-Full.png?v=1763039492
   Price: $65.00 USD
 - [Joni Mitchell Both Sides Now Camp Flag](https://varsity54.com/products/joni-mitchell-both-sides-now-camp-flag): From Both Sides Now, comes the enduring lyric "Something's lost but something's gained in living every day." Hang it in your home as a tribute to one of music's greatest storytellers.Size: 18" x 24"Color: Dark brown body, with sandcastle and light brown details
-  Updated: 2026-04-15T05:32:07Z
+  Updated: 2026-04-22T14:54:27Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/25-JoniMitchell-SomethingsLostBut-CampFlag-Product.png?v=1763039492
   Price: $65.00 USD
 - [Dog Person Camp Flag • Maxine x Oxford Pennant](https://varsity54.com/products/dog-person-camp-flag-maxine-x-oxford-pennant): They’re called man’s best friend for a reason! This camp flag is part of our collaboration with Maxine the Fluffy Corgi, celebrating the chonk and cuteness of our favorite four-legged influencer. Size: 18" x 24" Color: Pink body, Orange & Yellow details
-  Updated: 2026-04-11T17:39:46Z
+  Updated: 2026-04-20T19:16:06Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0004_DogPerson_CampFlag_1.png?v=1763039496
   Price: $65.00 USD
 - [Buffalo, NY Camp Flag](https://varsity54.com/products/buffalo-ny-camp-flag): Whether you were born & raised here or are a newer transplant to Nickel City, your Buffalove runs deep. Created for our Spring 2017 Victory Gardens pop-up store in our hometown, this navy and white camp flag makes it easy to show folks how much you appreciate your city. Size: 16" x 24" Material: Cut-and-sewn wool felt and screen-printed design Color: Navy body, White details
-  Updated: 2026-04-10T11:56:59Z
+  Updated: 2026-04-21T15:31:45Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/BuffaloNYCampFlag.png?v=1763039497
   Price: $65.00 USD
 - [Give A Damn Camp Flag](https://varsity54.com/products/give-a-damn-camp-flag): Don’t live life with an apathetic mindset. Find your passion, be kind to people, and care about the things going on in the world around you. Remind others to do the same with this cream and black camp flag. This camp flag is also available as a stitched banner, embroidered patch, & enamel pin. Size: 16" x 24" Color: Cream body, Black details
-  Updated: 2026-04-15T14:58:37Z
+  Updated: 2026-04-23T01:36:47Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0017_GiveADamn_CampFlag_1.png?v=1763039495
   Price: $65.00 USD
 - [God Bless Texas Camp Flag • Manready Mercantile x Oxford Pennant Original](https://varsity54.com/products/god-bless-texas-camp-flag-manready-mercantile-x-oxford-pennant-original): Don't mess with it, either! Originally designed for the Houston, TX-based Manready Mercantile, this black and white camp flag is perfect for any proud Texan in your life. Size: 18" x 24" Material: Cut-and-sewn wool felt, screen-printed design Color: Black body, White details
-  Updated: 2026-04-13T20:01:06Z
+  Updated: 2026-04-22T13:49:37Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OP_0004_GodBlessTexas-Full.png?v=1763039497
   Price: $65.00 USD
 - [Color Outside The Lines Camp Flag](https://varsity54.com/products/color-outside-the-lines-camp-flag): Living life to the fullest often involves thinking outside the box and doing more unconventional things. Celebrate what makes you unique with this black camp flag featuring multicolor-bordered lettering. Size: 16" x 24" Color: Black body, multi details
-  Updated: 2026-04-13T15:40:03Z
+  Updated: 2026-04-16T14:12:40Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10341,26 +10299,19 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OP_0029_Gift_Pennant_Full_1.png?v=1763039496
   Price: $29.00 USD
 - [Raise Hell, Kid Camp Flag](https://varsity54.com/products/raise-hell-kid-camp-flag): Move fast and break things. This black and gold camp flag encourages young ones to unleash their inner rebellion and to maybe get into a little trouble in pursuit of a rich life. Size: 16" x 24" Color: Black body, Gold details
-  Updated: 2026-04-13T15:41:17Z
+  Updated: 2026-04-22T13:49:37Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0023_RHK_CampFlag_1.png?v=1763039496
   Price: $65.00 USD
 - [Going to the Mountains is Going Home Pennant](https://varsity54.com/products/going-to-the-mountains-is-going-home-pennant)
-  Updated: 2026-04-10T21:13:18Z
+  Updated: 2026-04-22T18:55:07Z
   Vendor: Oxford Pennant
   Product Type: Pennant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OP_0027_GoingToTheMountains_Pennant_1.png?v=1763039496
   Price: $29.00 USD
-- [I'll Be Loving You Forever Camp Flag](https://varsity54.com/products/ill-be-loving-you-forever-camp-flag): And ever, and ever, and ever. Celebrate your eternal romance with this red and cream camp flag. Size: 18" x 24" Color: Red body, Cream details
-  Updated: 2026-04-16T02:03:57Z
-  Vendor: Oxford Pennant
-  Product Type: Camp Flag
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/i_llbelovingyouforever_-campflag-full.png?v=1763039496
-  Price: $65.00 USD
 - [Vintage Kansas Embroidered Patch](https://varsity54.com/products/vintage-kansas-embroidered-patch): Show off your Kansan pride with this red and blue embroidered patch—featuring illustrations that pay tribute to the state's wheat milling industry. If states are your thing, check out our Every American State & More Pennant collection. Size: 3.5" Color: Multi
   Updated: 2026-04-10T11:57:01Z
   Vendor: Oxford Pennant
@@ -10369,21 +10320,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0006_Kansas_VintageStates_Patch_1.png?v=1763039496
   Price: $6.00 USD
 - [Explore Camp Flag](https://varsity54.com/products/explore-camp-flag)
-  Updated: 2026-04-13T20:03:56Z
+  Updated: 2026-04-22T13:50:47Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0023_Explore_CampFlag_1.png?v=1763039495
   Price: $65.00 USD
 - [Do Right And Fear No Man Camp Flag](https://varsity54.com/products/do-right-and-fear-no-man-camp-flag): In other words, be kind to others, but don’t let them mess with you. Remind yourself of your innate goodness and courage with this black and gold-bordered camp flag. This design is also available as a pennant, stitched banner, and patch. Size: 18" x 24" Color: Black body, Cream and Gold details
-  Updated: 2026-04-15T15:03:36Z
+  Updated: 2026-04-22T13:49:38Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0002_DoRight_CampFlag_1.png?v=1763039498
   Price: $65.00 USD
 - [Together We Will See It Through Camp Flag](https://varsity54.com/products/together-we-will-see-it-through-camp-flag): This camp flag, designed in March 2020, was inspired by a sign posted around Buffalo roughly 100 years ago—a period of time when the nation was recovering from both a World War and a pandemic. It reminds us of the value of sticking through the good times and the hard times with the people we love. If you'd like to print out the design of this flag to color in, or hang in your window, download it here. Size: 18" x 24" Material: Cut-and-sewn wool felt and screen-printed design Color: Cream body, Blue and Red details
-  Updated: 2026-04-14T03:05:28Z
+  Updated: 2026-04-21T05:49:31Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
@@ -10397,63 +10348,63 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0033_Delaware_VintageStates_Patch_1.png?v=1763039497
   Price: $6.00 USD
 - [Tipping Sucks Fishtail Pennant](https://varsity54.com/products/tipping-sucks-fishtail-pennant): Don't cry about it. Nobody likes a cheapskate. This fishtail pennant is part of our Shopkeepers Collection, inspired by our friends in the tattoo and service industry. Perfect for bars, restaurants, hair salons and tattoo parlors. Size: 7" x 8.25" Material: Cut-and-sewn wool felt, screen-printed design Color: Black body, Cream, Blue and Red details
-  Updated: 2026-04-10T11:57:02Z
+  Updated: 2026-04-16T14:37:17Z
   Vendor: Oxford Pennant
   Product Type: Fishtail Pennant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/tipping-fishtail.png?v=1763039496
   Price: $16.80 USD
 - [American Made Camp Flag](https://varsity54.com/products/american-made-camp-flag): If your heart beats true for the red, white, and blue, make that declaration with this patriotic camp flag. This design is also available as a hand-stitched banner. Size: 16" x 24" Color: Navy body, White and Red details
-  Updated: 2026-04-13T19:19:27Z
+  Updated: 2026-04-22T13:02:41Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/0027_AmericanMade_CampFlag_1.png?v=1763039496
   Price: $65.00 USD
 - [No Kings But Us Camp Flag • United By Blue x True Hand Society x Oxford Pennant Original](https://varsity54.com/products/no-kings-but-us-camp-flag-united-by-blue-x-true-hand-society-x-oxford-pennant-original): Remember that you are royalty. This red and cream camp flag, featuring the image of a sword with a droplet falling from its blade, is part of a collaboration with United By Blue, featuring Philadelphia-inspired designs by True Hand Society. This camp flag is also available as a stitched banner. Size: 16" x 24" Material: Cut-and-sewn wool felt and screen-printed design Color: Red body, Cream details
-  Updated: 2026-04-14T16:15:58Z
+  Updated: 2026-04-17T19:01:37Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/no-kings.png?v=1763039496
   Price: $65.00 USD
 - [Oregon Pennant](https://varsity54.com/products/oregon-pennant): The only state with an official nut (not pictured on this pennant). What IS pictured on this tan and navy pennant is an Oregonian sea lion lounging in front of a forest. Size: 9" x 27" Material: Cut-and-sewn wool felt, screen-printed design Color: Tan Body, Navy Band, Navy Ties
-  Updated: 2026-04-10T11:57:02Z
+  Updated: 2026-04-21T15:30:17Z
   Vendor: Oxford Pennant
   Product Type: Pennant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Oregon_50States_Pennant_1.png?v=1763039496
   Price: $29.00 USD
 - [Oregon Embroidered Patch](https://varsity54.com/products/oregon-embroidered-patch): Show off your Oregonian pride with multicolored embroidered patch. Inspired by the vintage patches we have sourced over the years this patch features an illustration of a sea lion on the coast. Size: 3" x 2.25"
-  Updated: 2026-04-13T03:19:55Z
+  Updated: 2026-04-21T15:30:16Z
   Vendor: Oxford Pennant
   Product Type: Embroidered Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/23-50states-patch-oregon.png?v=1763039496
   Price: $10.00 USD
 - [All Y'all Are Welcome Camp Flag • Tate Farms x Oxford Pennant](https://varsity54.com/products/all-yall-are-welcome-camp-flag-tate-farms-x-oxford-pennant): Originally coined by New Orleans artist Dr. Bob, "All Y'all Are Welcome, But You Gotta Act Right" is a favorite phrase of Evan and Melissa Tate of Tate Farms in Rockwall, TX. Tate Farms hosts community events, fundraisers and weddings at their farm. They also bring their delicious, best-in-the-world BBQ to events like Luck Reunion (Luck, TX), Under the Big Sky (Whitefish, MT) and Caveman Music Festival (Weston, CO). Not only do they make some of the best BBQ around, they're also the kindest folks you'll ever meet. Ask around. Everyone is welcome at their table but, well, you gotta act right. Size: 18" x 18" Color: Navy body, Cream details
-  Updated: 2026-04-15T22:55:57Z
+  Updated: 2026-04-23T03:04:56Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/AllY_allWelcomeCampFlag.png?v=1763039496
   Price: $65.00 USD
 - [Ho Ho Ho Camp Flag • Invisible Creature x Oxford Pennant](https://varsity54.com/products/ho-ho-ho-camp-flag-invisible-creature-x-oxford-pennant): Invisible Creature is known for their incredible packaging, illustration and mural design. And when it comes to the holidays, they don't miss. So deck your halls this year with a beautiful camp flag featuring Santa and his famous slogan—designed by Invisible Creature, handmade by us. Size: 18" x 24" Material: Cut-and-sewn wool felt, screen-printed design Color: Pink body, multi-color details
-  Updated: 2026-04-10T11:57:03Z
+  Updated: 2026-04-21T20:58:37Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HoHoHo01.png?v=1763039496
   Price: $65.00 USD
 - [Every Damn Day Camp Flag](https://varsity54.com/products/every-damn-day-camp-flag): When it comes to the things you care most about, you’re dedicated. Driven. Putting in the time and effort day in and day out. Let others know the level of hustle it takes with this black and white camp flag. This design is also available as a hand-stitched banner. Size: 18" x 24" Material: Cut-and-sewn wool felt, and printed design Color: Black body, white details
-  Updated: 2026-04-10T11:57:03Z
+  Updated: 2026-04-22T13:02:40Z
   Vendor: Oxford Pennant
   Product Type: Camp Flag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/EveryDamnDay-CampFlag-Detail-2.jpg?v=1763039495
   Price: $65.00 USD
 - [UTampa Established Camo Hat](https://varsity54.com/products/utampa-established-camo-hat): Elevate Your Style with Our Limited-Edition UTampa Spartans Camo Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-12T21:14:56Z
+  Updated: 2026-04-22T18:54:57Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10486,14 +10437,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-black-back-68bb193fe3c16.jpg?v=1763417343
     Price: $60.00 USD
 - [Mississippi State Bulldogs Hat](https://varsity54.com/products/mississippi-state-bulldogs-hat): Elevate Your Style with Our Limited-Edition Mississippi State Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:57:07Z
+  Updated: 2026-04-22T14:18:30Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MISSISSIPPISTATEWhiteMaroonHatProductMockFront_a5ba8af3-a75a-44e5-a2e7-b0e94ab6e7f4.png?v=1763417345
   Price: $45.00 USD
 - [UTampa Dad Hat](https://varsity54.com/products/utampa-dad-hat): Elevate Your Style with Our Limited-Edition UTampa Spartans Dad Hat Premium Fabric Officially Licensed Custom Embroidery Original Upside Down Design
-  Updated: 2026-04-10T11:57:07Z
+  Updated: 2026-04-22T14:17:56Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10556,7 +10507,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-black-back-68d6e105c3f33.jpg?v=1763417343
     Price: $60.00 USD
 - [UTampa Mesh Shorts | Exclusive](https://varsity54.com/products/utampa-mesh-shorts-exclusive): Elevate Your Style with Exclusive UTampa Spartans Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-11T14:14:35Z
+  Updated: 2026-04-19T23:31:37Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10574,7 +10525,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/UTAMPAWhiteMeshShortsV4ProductFront_37e36fd8-d5a2-4adf-80aa-680e864a5613.png?v=1763417343
     Price: $65.00 USD
   - [M / Black](https://varsity54.com/products/utampa-mesh-shorts-exclusive?variant=52732290859326)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/UTAMPABlackMeshShortsV4ProductFront_d659b39c-7243-441d-baaa-c41e7815b36a.png?v=1765549523
     Price: $65.00 USD
   - [L / White](https://varsity54.com/products/utampa-mesh-shorts-exclusive?variant=52583899267390)
@@ -10594,7 +10545,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/UTAMPABlackMeshShortsV4ProductFront_d659b39c-7243-441d-baaa-c41e7815b36a.png?v=1765549523
     Price: $65.00 USD
 - [UTampa Essentials Hoodie](https://varsity54.com/products/utampa-essentials-hoodie): Elevate Your Style with Our Limited-Edition UTampa Spartans Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-12T22:49:06Z
+  Updated: 2026-04-22T14:06:04Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10642,7 +10593,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MISSISSIPPIStateBlackMeshShortsProductMockFront_6e49debd-3814-442e-a945-e14aeddf511e.png?v=1763417343
     Price: $70.00 USD
 - [UTampa Established Hat](https://varsity54.com/products/utampa-established-hat): Elevate Your Style with Our Limited-Edition UTampa Spartans Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-16T00:35:00Z
+  Updated: 2026-04-22T15:59:48Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10671,7 +10622,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MISSSTATEMaroonWomenMeshShortsProductMockBack.png?v=1763417343
     Price: $50.00 USD
 - [UTampa Mesh Shorts | Women](https://varsity54.com/products/utampa-mesh-shorts-women): Elevate Your Style with Exclusive UTampa Spartans Women Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
-  Updated: 2026-04-13T23:06:36Z
+  Updated: 2026-04-17T02:03:33Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10741,7 +10692,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-black-back-68d17053708bc.jpg?v=1763417344
     Price: $60.00 USD
 - [Mississippi State Established Hoodie](https://varsity54.com/products/mississippi-state-established-hoodie-1): Elevate Your Style with Our Limited-Edition Mississippi State Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-10T11:57:09Z
+  Updated: 2026-04-21T15:58:26Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10767,7 +10718,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-white-front-68ffe6e610ed1.jpg?v=1763417343
     Price: $70.00 USD
 - [UTampa Essentials Oversized Tee](https://varsity54.com/products/utampa-essentials-oversized-tee): Elevate Your Style with Our Limited-Edition UTampa Spartans Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-15T21:44:27Z
+  Updated: 2026-04-21T22:36:06Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10845,7 +10796,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-white-front-68fff187258cc.jpg?v=1763417343
     Price: $70.00 USD
 - [UTampa Essentials Hoodie](https://varsity54.com/products/utampa-essentials-hoodie-1): Elevate Your Style with Our Limited-Edition UTampa Spartans Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-13T10:57:17Z
+  Updated: 2026-04-22T22:47:56Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10909,7 +10860,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/UTAMPABlackMeshShortsProduct_4ec83236-17ac-400e-a2b8-41527638d4ef.png?v=1769460232
     Price: $60.00 USD
 - [Mississippi State Essentials Oversized Tee](https://varsity54.com/products/mississippi-state-essentials-oversized-tee): Elevate Your Style with Our Limited-Edition Mississippi State Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-10T11:57:10Z
+  Updated: 2026-04-21T13:32:23Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -10935,7 +10886,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-black-back-68ffebb0eb3a7.jpg?v=1763417344
     Price: $65.00 USD
 - [UTampa Essentials Oversized Tee](https://varsity54.com/products/utampa-essentials-oversized-tee-1): Elevate Your Style with Our Limited-Edition UTampa Spartans Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-13T18:29:01Z
+  Updated: 2026-04-22T21:46:17Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -11099,7 +11050,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-197740.jpg?v=1763472946
     Price: $50.00 USD
 - [Flare Pants - Black](https://varsity54.com/products/flare-pants-black): The Flare Wool Pants embody Saint Perry’s signature balance of structure and fluidity — tailored precision with effortless movement. Cut from premium wool, they feature a refined silhouette that fits cleanly through the waist and hips before widening into a graceful flare. Soft to the touch yet inherently durable, these trousers deliver all-day comfort with timeless sophistication. Designed for the modern gentleman, they transition seamlessly between formal refinement and relaxed elegance. Flare Pants Flare Pants Flare Pants Flare Pants Flare Pants Flare Pants Style Code: SPDPB320324-36 COMPOSITION Fabric: 100% Wool Lining: 100% Viscose Pocket Lining: 100% Cotton Black tone with natural texture Made in Portugal FIT & FEEL Regular fit with tailored waistband Flared leg from the knee Breathable and naturally insulating wool Smooth interior lining for comfort SIGNATURE ELEMENTS Belt loops and tab with zip fly closure Two side pockets and two back pockets Clean hem finish with structured drape Subtle Saint Perry craftsmanship throughout
-  Updated: 2026-04-15T23:40:49Z
+  Updated: 2026-04-23T07:04:03Z
   Vendor: SAINT PERRY
   Product Type: 
   Availability: Available
@@ -11203,7 +11154,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/horse-power-racing-club-shorts-off-white-253533.png?v=1763472947
     Price: $120.00 USD
 - [LITANIES OF LIGHT](https://varsity54.com/products/litanies-of-light): Forged in the spirit of endurance and quiet strength, the Litanies of Light shirt speaks to resilience dressed in elegance. Cut from premium cotton, it carries a tactile simplicity that transcends seasons — sharp lines, precise tailoring, and a subtle edge. Embroidered and printed graphics evoke a sense of movement and mythology, turning a wardrobe essential into a statement of modern discipline. Style Code: SPLPLS0725111 COMPOSITION 100% breathable cotton Black base with “Elegance in Motion Overdrive” embroidered patch at chest Large back graphic print Reinforced placket and tonal stitching FIT & FEEL True to size Relaxed structure through the body with a clean drape Lightweight fabric for all-day comfort SIGNATURE ELEMENTS Full button-down front with reinforced placket Sharp collar and cuffed short sleeves Subtle embroidery and print detailing Designed for layering or standalone wear
-  Updated: 2026-04-06T15:18:17Z
+  Updated: 2026-04-21T22:20:52Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -11237,7 +11188,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/litanies-of-light-9436113.jpg?v=1763472946
     Price: $195.00 USD
 - [Wool Shirt - Black](https://varsity54.com/products/wool-shirt-black): The Wool Shirt embodies the balance between refinement and resilience — warmth in every thread, style in every season. Tailored from breathable, premium wool, it delivers natural insulation without the weight, making it ideal for layering or wearing solo. Clean lines and reinforced seams speak to classic craftsmanship, while its versatile silhouette bridges the gap between workwear and modern minimalism. Style Code: SPWS0725-86 COMPOSITION 100% premium wool Naturally temperature-regulating and odor-resistant Available in Charcoal and Natural tones FIT & FEEL Tailored fit with structured drape Lightweight warmth ideal for transitional weather Smooth interior for comfort against the skin SIGNATURE ELEMENTS Button-down front with classic collar Cuffed sleeves with tonal buttons Reinforced seams for lasting wear Discreet Saint Perry label detailing
-  Updated: 2026-04-06T04:12:57Z
+  Updated: 2026-04-22T20:56:22Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -11270,84 +11221,6 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/wool-shirt-black-4754679.jpg?v=1763472946
     Price: $195.00 USD
-- [Oracle Long Sleeve Crewneck - Off-white](https://varsity54.com/products/oracle-long-sleeve-crewneck-off-white): Step into bold self-expression with the Saint Perry Oracle Long Sleeve Crewneck, a refined statement piece that embodies confidence and creativity. The Oracle design represents vision and individuality, blending symbolic artistry with modern streetwear sensibility. Crafted from premium, garment-washed cotton, the Oracle Long Sleeve Crewneck offers exceptional softness and structure for lasting comfort. Its off-white tone provides a versatile backdrop for the striking golden Oracle mask graphic, framed by laurel and moon motifs and crowned with the signature “SAINT PERRY” arch. Every detail of the Oracle piece reflects precision and purpose, from the tailored silhouette to its elevated finish, making it ideal for those who view fashion as a form of expression. Whether styled for city nights or creative pursuits, the Oracle Long Sleeve Crewneck stands as a symbol of power, artistry, and timeless appeal.
-  Updated: 2026-04-04T15:54:13Z
-  Vendor: SAINT PERRY
-  Product Type: SHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-Off-white.png?v=1763472948
-  - [Off-White / S](https://varsity54.com/products/oracle-long-sleeve-crewneck-off-white?variant=52588820463934)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-Off-white.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / M](https://varsity54.com/products/oracle-long-sleeve-crewneck-off-white?variant=52588820496702)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-Off-white.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / L](https://varsity54.com/products/oracle-long-sleeve-crewneck-off-white?variant=52588820529470)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-Off-white.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / XL](https://varsity54.com/products/oracle-long-sleeve-crewneck-off-white?variant=52588820562238)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-Off-white.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / 2XL](https://varsity54.com/products/oracle-long-sleeve-crewneck-off-white?variant=52588820595006)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-Off-white.png?v=1763472948
-    Price: $160.00 USD
-- [HORIZON RIDER LEATHER CARD CASE LONG-SLEEVE VTG BLACK](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-black): The Horizon Rider long-sleeve evokes the spirit of open roads and endless pursuit — where dust, sun, and silence forge character. Cut from premium VTG black cotton, its bold front print recalls the weathered insignia of a traveler’s relic: the Horizon Rider Leather Card Case. The silhouette balances rugged attitude with quiet refinement, capturing the essence of Saint Perry’s desert-borne rebellion. COMPOSITION 100% cotton Vintage Black base with large “Horizon Rider Leather Card Case” front print Ribbed cuffs and hem Made in Portugal FIT & FEEL Relaxed fit with dropped shoulders Mid-weight cotton jersey Soft touch with a lived-in finish SIGNATURE ELEMENTS Oversized Horizon Rider typographic graphic Double-stitched seams for durability Subtle Saint Perry logo detail
-  Updated: 2026-04-04T15:54:13Z
-  Vendor: SAINT PERRY
-  Product Type: SHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGBLACK.png?v=1763472947
-  - [Black / S](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-black?variant=52588820627774)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGBLACK.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / M](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-black?variant=52588820660542)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGBLACK.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / L](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-black?variant=52588820693310)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGBLACK.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / XL](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-black?variant=52588820726078)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGBLACK.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / 2XL](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-black?variant=52588820758846)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGBLACK.png?v=1763472947
-    Price: $160.00 USD
-- [Oracle Long Sleeve Crewneck - black](https://varsity54.com/products/oracle-long-sleeve-crewneck-black): Step into bold self‑expression with the Saint Perry Oracle Long‑Sleeve Crew. Crafted in premium garment‑washed cotton, this charcoal long‑sleeve tee features an assertive golden mask graphic framed by laurel and moon motifs, topped with the signature “SAINT PERRY” arch. Designed for those who wear fashion as their armor, it fuses street‑wise edge with elevated elegance — ready to make a statement from city nights to creative days.
-  Updated: 2026-04-04T15:54:13Z
-  Vendor: SAINT PERRY
-  Product Type: SHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-black.png?v=1763472947
-  - [Black / S](https://varsity54.com/products/oracle-long-sleeve-crewneck-black?variant=52588820791614)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-black.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / M](https://varsity54.com/products/oracle-long-sleeve-crewneck-black?variant=52588820824382)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-black.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / L](https://varsity54.com/products/oracle-long-sleeve-crewneck-black?variant=52588820857150)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-black.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / XL](https://varsity54.com/products/oracle-long-sleeve-crewneck-black?variant=52588820889918)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-black.png?v=1763472947
-    Price: $160.00 USD
-  - [Black / 2XL](https://varsity54.com/products/oracle-long-sleeve-crewneck-black?variant=52588820922686)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OracleLongSleeveCrewneck-black.png?v=1763472947
-    Price: $160.00 USD
 - [LAVREY TUX FLARE GREEN](https://varsity54.com/products/lavrey-tux-flare-green): The Lavrey Tux Flare reimagines tailored chinos through a Saint Perry lens — confident, sculptural, and effortlessly refined. Designed with a flattering mid-to-high rise and a subtle flared hem, the silhouette recalls retro glamour reworked for the modern wardrobe. Fluid yet structured, it balances precision tailoring with relaxed ease, making it equally at home in the studio, on the street, or after hours. Style Code: SPLTFB08250116 COMPOSITION Cotton-blend chino with slight stretch Soft yet structured hand feel Green tone with tonal stitching FIT & FEEL Mid-to-high rise with tailored waistband Slim through the thigh, flared from the knee Full-length silhouette for a leg-lengthening effect Comfortable stretch for ease of movement SIGNATURE ELEMENTS Functional side and back pockets Subtle contrast seam detailing Minimalist closure with clean front finish Discreet Saint Perry logo detail
   Updated: 2026-04-04T15:54:13Z
   Vendor: SAINT PERRY
@@ -11386,34 +11259,8 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/lavrey-tux-flare-green-9532461.png?v=1763472947
     Price: $290.00 USD
-- [HORIZON RIDER LEATHER CARD CASE LONG-SLEEVE VTG OFF-WHITE](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-off-white): The Horizon Rider long-sleeve evokes the spirit of open roads and endless pursuit — where dust, sun, and silence forge character. Cut from premium VTG black cotton, its bold front print recalls the weathered insignia of a traveler’s relic: the Horizon Rider Leather Card Case. The silhouette balances rugged attitude with quiet refinement, capturing the essence of Saint Perry’s desert-borne rebellion. COMPOSITION 100% cotton Vintage Black base with large “Horizon Rider Leather Card Case” front print Ribbed cuffs and hem Made in Portugal FIT & FEEL Relaxed fit with dropped shoulders Mid-weight cotton jersey Soft touch with a lived-in finish SIGNATURE ELEMENTS Oversized Horizon Rider typographic graphic Double-stitched seams for durability Subtle Saint Perry logo detail
-  Updated: 2026-04-04T15:54:13Z
-  Vendor: SAINT PERRY
-  Product Type: SHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGOFF-WHITE_2.png?v=1763472947
-  - [Off-White / S](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-off-white?variant=52588820955454)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGOFF-WHITE_2.png?v=1763472947
-    Price: $160.00 USD
-  - [Off-White / M](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-off-white?variant=52588820988222)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGOFF-WHITE_2.png?v=1763472947
-    Price: $160.00 USD
-  - [Off-White / L](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-off-white?variant=52588821020990)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGOFF-WHITE_2.png?v=1763472947
-    Price: $160.00 USD
-  - [Off-White / XL](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-off-white?variant=52588821053758)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGOFF-WHITE_2.png?v=1763472947
-    Price: $160.00 USD
-  - [Off-White / 2XL](https://varsity54.com/products/horizon-rider-leather-card-case-long-sleeve-vtg-off-white?variant=52588821086526)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/HORIZONRIDERLEATHERCARDCASELONG-SLEEVEVTGOFF-WHITE_2.png?v=1763472947
-    Price: $160.00 USD
 - [Laid Back Short - Denim](https://varsity54.com/products/laid-back-short-denim): The Laid Back Short Denim captures Saint Perry’s effortless approach to modern casual wear — relaxed, refined, and timeless. Crafted from 100% premium cotton denim, these shorts feature a loose, easy silhouette that delivers both comfort and attitude. Designed with classic five-pocket styling, tonal stitching, and subtle logo embroidery at the pocket, they embody understated versatility. Perfect for unisex wear, the Laid Back Short Denim redefines everyday ease with Saint Perry’s signature craftsmanship. Style Code: SPS478414 COMPOSITION 100% cotton denim Blue wash finish Made in Portugal FIT & FEEL Loose, relaxed fit Mid-rise waist with belt loops Button and zip fly closure Unisex item graded in standard men’s sizing SIGNATURE ELEMENTS Embroidered Saint Perry logo at pocket Classic five-pocket construction Tonal stitching with reinforced seams Clean hemline for effortless styling
-  Updated: 2026-04-15T02:37:05Z
+  Updated: 2026-04-22T20:54:17Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -11443,7 +11290,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/laid-back-short-denim-1153539.jpg?v=1763474216
     Price: $175.00 USD
 - [Slim Fit  Linen Shirt](https://varsity54.com/products/slim-fit-linen-shirt-2): The Slim Fit Linen Shirt captures Saint Perry’s refined balance of elegance and ease. Crafted from premium linen, it offers lightweight breathability and timeless sophistication. Designed with a tailored slim fit, this shirt transitions effortlessly between formal and casual settings — perfect for both warm-weather refinement and everyday versatility. Its clean silhouette, curved hem, and subtle SP logo embroidery make it a wardrobe essential that embodies modern confidence and enduring style. Style Code: [to be added] COMPOSITION 100% linen (flax) Yellow finish with tonal stitching Made in Portugal FIT & FEEL Slim fit for a polished yet relaxed profile Lightweight and breathable linen texture Naturally cooling and comfortable for all-day wear Designed for ease of movement and layering SIGNATURE ELEMENTS Classic collar and front button fastening Long sleeves with buttoned cuffs Short side slits and curved hem SP embroidered logo at left chest Tailored construction for timeless refinement
-  Updated: 2026-04-14T19:43:47Z
+  Updated: 2026-04-17T18:44:57Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -11473,7 +11320,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-953158.jpg?v=1763473601
     Price: $50.00 USD
 - [Baggy Cargo Pants Dark Gray](https://varsity54.com/products/baggy-cargo-pants-dark-gray): The Baggy Cargo Pants redefine utilitarian style through Saint Perry’s maximalist lens. Crafted from a tactile dark gray suede-cotton blend, these unisex trousers balance rugged construction with a contemporary, oversized silhouette. Exaggerated flap pockets amplify their statement aesthetic, while functional detailing and premium fabrication ensure both comfort and edge. Designed for those who move with intent, the Baggy Cargo Pants bring elevated texture and bold proportion to modern dressing. Baggy Cargo Pants Baggy Cargo Pants Baggy Cargo Pants Baggy Cargo Pants Style Code: SPBGPDG1123-16 COMPOSITION Suede cotton-blend fabric Dark gray finish Made in Portugal FIT & FEEL Baggy, relaxed silhouette Unisex fit with adjustable waist straps Soft, tactile surface with structured drape Concealed fly and button fastening for a clean look SIGNATURE ELEMENTS Exaggerated flap cargo pockets for a bold, functional design Belt loops and strap accents for added dimension Multi-pocket construction for versatile utility Tonal stitching and minimal branding for refined edge
-  Updated: 2026-04-04T15:54:13Z
+  Updated: 2026-04-22T19:33:27Z
   Vendor: SAINT PERRY
   Product Type: Cargo Pants
   Availability: Available
@@ -11533,7 +11380,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/logo-embroidery-corduroy-pants-113576.jpg?v=1763472947
     Price: $155.00 USD
 - [Monte Carlo Chess Crest Tees](https://varsity54.com/products/monte-carlo-chess-crest-tees-1): The Monte Carlo Chess Crest Tee channels the intellect and allure of the Riviera’s grandmasters — a study in quiet sophistication and strategy. Cut from premium black double jersey cotton, it balances refinement and ease with a tailored drape and soft hand feel. The front features Saint Perry’s exclusive Monte Carlo Chess Crest print, a modern emblem of elegance, intellect, and understated power. Style Code: SPMCCCT0725-311 COMPOSITION 100% double jersey cotton Black base with exclusive “Monte Carlo Chess Crest” front print Ribbed crewneck collar Made in Portugal FIT & FEEL True to size Crewneck with short sleeves Structured yet breathable mid-weight cotton Smooth finish for all-day comfort SIGNATURE ELEMENTS Custom Monte Carlo Chess Crest graphic print Tonal stitching with clean hemline Minimal Saint Perry branding Timeless silhouette with refined edge
-  Updated: 2026-04-10T17:32:47Z
+  Updated: 2026-04-22T20:36:54Z
   Vendor: SAINT PERRY
   Product Type: T-shirts
   Availability: Available
@@ -11567,7 +11414,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/monte-carlo-chess-crest-tees-black-9502842.png?v=1763474171
     Price: $145.00 USD
 - [HORIZON RIDER LEATHER CARD CASE HOODIE](https://varsity54.com/products/horizon-rider-leather-card-case-hoodie): The Horizon Rider hoodie evokes the spirit of open roads and endless pursuit — where dust, sun, and silence forge character. Cut from premium off-white cotton, its bold front print recalls the weathered insignia of a traveler’s relic: the Horizon Rider Leather Card Case. The silhouette balances rugged attitude with quiet refinement, capturing the essence of Saint Perry’s desert-borne rebellion. COMPOSITION 100% cotton Off-white base with large “Horizon Rider Leather Card Case” front print Ribbed cuffs and hem Made in Portugal FIT & FEEL Relaxed fit with dropped shoulders Mid-weight cotton jersey Soft touch with a lived-in finish SIGNATURE ELEMENTS Oversized Horizon Rider typographic graphic Tonal drawstring hood Double-stitched seams for durability Subtle Saint Perry logo detail
-  Updated: 2026-04-04T15:54:13Z
+  Updated: 2026-04-21T18:27:26Z
   Vendor: SAINT PERRY
   Product Type: 
   Availability: Available
@@ -11593,17 +11440,17 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/horizon-rider-leather-card-case-hoodie-3387815.png?v=1763487167
     Price: $220.00 USD
 - [Baggy Cargo Pants Khaki](https://varsity54.com/products/baggy-cargo-pants-khaki): Baggy Cargo Pants Khaki A maximalist take on utilitarian dressing, these SAINT PERRY Baggy Cargo Pants cargo trousers are cut from Khaki Olive Green suede-cotton for a tactile finish. The exaggerated flap pockets reinforce their statement appeal.Let’s break down the key features:KHAKI OLIVE GREENSuede cotton-blend UnisexBelt loops and straps enhance the overall aestheticMultiple cargo pockets provide ample storage space for essentialsThe exaggerated flap pockets add a bold statement to the trousersA concealed fly and button fastening ensure a sleek look Wide legTwo side slash pocketsTwo side cargo pocketsTwo rear jetted pocketsDrawstring Leg Model is 6/2 ft and is wearing size 32 Product Style Code: SPBGPK1123-13 Use code TAKE20 for an additional 20% off at checkout. What fit is Cargo Pants / Khaki? Introducing the Baggy Cargo Pants / Khaki, our most relaxed and comfortable Cotton Suede silhouette. With a generous Baggy fit and a 28cm leg opening, these pants are designed to effortlessly drape over your footwear. The soft Cotton Suede fabric provides a fluid, flowing appearance throughout the entire leg. What is Baggy Cargo Pants Pants / Khaki made from? Crafted from a luxurious blend of 98% cotton and 2% elastane, Baggy Cargo Pants boast a soft hand feel. How should Saint Perry Baggy Cargo Pants be washed? To keep them looking their best, we recommend washing them at 30 degrees Celsius and allowing them to air dry.
-  Updated: 2026-04-09T22:37:16Z
+  Updated: 2026-04-22T13:20:27Z
   Vendor: SAINT PERRY
   Product Type: Cargo Pants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/cargo-pants-khaki-100608.jpg?v=1763473660
   - [Khaki / 28](https://varsity54.com/products/baggy-cargo-pants-khaki?variant=52588821971262)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/cargo-pants-khaki-100608.jpg?v=1763473660
     Price: $250.00 USD
   - [Khaki / 30](https://varsity54.com/products/baggy-cargo-pants-khaki?variant=52588822004030)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/cargo-pants-khaki-100608.jpg?v=1763473660
     Price: $250.00 USD
   - [Khaki / 32](https://varsity54.com/products/baggy-cargo-pants-khaki?variant=52588822036798)
@@ -11627,7 +11474,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/cargo-pants-khaki-100608.jpg?v=1763473660
     Price: $250.00 USD
 - [Flare Chinos Pants](https://varsity54.com/products/flare-chinos-pants): The Flare Chinos Pants reinterpret a wardrobe classic with modern attitude. Cut with a mid-to-high rise and a subtle flare, they blend tailored structure with a laid-back ease. The result is a silhouette that lengthens, sharpens, and moves with quiet confidence — timeless enough for everyday wear, refined enough for statement styling. COMPOSITION Soft cotton-blend chino fabric with slight stretch Breathable and durable construction Available in Stone and Olive tones FIT & FEEL Mid-to-high rise with a tailored waistband Slim through the thigh, flared from the knee Full-length silhouette for an elongated shape Comfortable stretch for unrestricted movement SIGNATURE ELEMENTS Functional side and back pockets Minimal front closure with clean finish Tonal stitching and subtle logo detail Structured yet flexible drape Style Code: SPFCPB0825-53
-  Updated: 2026-04-04T15:54:13Z
+  Updated: 2026-04-22T20:28:30Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -11694,34 +11541,8 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/crewneck-m1-t-shirt-2pcs-bundle-712202.jpg?v=1763472946
     Price: $70.00 USD
-- [THE WEIGHT OF WHISPERED LEGENDS LONG-SLEEVE - BLACK](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve-black): Born from Saint Perry’s exploration of paradox — restraint and rebellion, silence and presence — The Weight Long-sleeve channels craft into poetry. Each piece is cut from pure cotton and shaped into a clean, architectural silhouette. Across the chest, bold typography declares The Weight — a symbol of quiet strength and modern myth. Minimal by design, it embodies the luxury of understatement. Style Code: COMPOSITION 100% cotton Available in Off-White or Jet Black Ribbed cuffs and hem Made in Portugal FIT & FEEL Relaxed, slightly oversized fit Mid-weight fabric with structured drape Soft hand feel that deepens with wear SIGNATURE ELEMENTS “THE WEIGHT” front graphic in bold typography Subtle tonal detailing and precision stitching Crafted in Portugal with artisanal finish
-  Updated: 2026-04-10T11:57:12Z
-  Vendor: SAINT PERRY
-  Product Type: SHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-BLACK.png?v=1763472948
-  - [Black / S](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve-black?variant=52588824723774)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-BLACK.png?v=1763472948
-    Price: $160.00 USD
-  - [Black / M](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve-black?variant=52588824756542)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-BLACK.png?v=1763472948
-    Price: $160.00 USD
-  - [Black / L](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve-black?variant=52588824789310)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-BLACK.png?v=1763472948
-    Price: $160.00 USD
-  - [Black / XL](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve-black?variant=52588824822078)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-BLACK.png?v=1763472948
-    Price: $160.00 USD
-  - [Black / 2XL](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve-black?variant=52588824854846)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-BLACK.png?v=1763472948
-    Price: $160.00 USD
 - [Monaco Yacht Club Tee](https://varsity54.com/products/monaco-yacht-club-tee): The Monaco Yacht Club Tee captures the refined elegance and effortless allure of the Riviera lifestyle. Crafted from luxurious off-white double jersey cotton, it combines softness, structure, and sophistication. Featuring exclusive Monaco Yacht Club artwork printed on the front and back, this oversized tee embodies Saint Perry’s signature balance of modern minimalism and timeless poise — an invitation to live with quiet confidence and coastal grace. Style Code: SPMYCT0424-12 COMPOSITION 100% double jersey cotton Off-white base with front and back Monaco Yacht Club prints Ribbed crew neckline Made in Portugal FIT & FEEL Oversized silhouette Crewneck with short sleeves Mid-weight cotton with smooth, premium hand feel This garment fits large; we recommend sizing down SIGNATURE ELEMENTS Monaco Yacht Club printed artwork on front and back Tonal stitching and clean hemline Minimal Saint Perry branding Designed for timeless refinement and effortless sophistication
-  Updated: 2026-04-10T11:57:12Z
+  Updated: 2026-04-17T19:38:56Z
   Vendor: SAINT PERRY
   Product Type: Oversized T-shirt
   Availability: Available
@@ -11785,7 +11606,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/essential-leisurely-set-483250.jpg?v=1763472946
     Price: $75.00 USD
 - [Slim Fit Linen Shirt](https://varsity54.com/products/slim-fit-linen-shirt-3): The Slim Fit Linen Shirt captures Saint Perry’s refined balance of elegance and ease. Crafted from premium linen, it offers lightweight breathability and timeless sophistication. Designed with a tailored slim fit, this shirt transitions effortlessly between formal and casual settings — perfect for both warm-weather refinement and everyday versatility. Its clean silhouette, curved hem, and subtle SP logo embroidery make it a wardrobe essential that embodies modern confidence and enduring style. Style Code: [to be added] COMPOSITION 100% linen (flax) Light blue finish with tonal stitching Made in Portugal FIT & FEEL Slim fit for a polished yet relaxed profile Lightweight and breathable linen texture Naturally cooling and comfortable for all-day wear Designed for ease of movement and layering SIGNATURE ELEMENTS Classic collar and front button fastening Long sleeves with buttoned cuffs Short side slits and curved hem SP embroidered logo at left chest Tailored construction for timeless refinement
-  Updated: 2026-04-10T11:57:13Z
+  Updated: 2026-04-21T21:53:21Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -11793,29 +11614,29 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   - [Light Blue / XS](https://varsity54.com/products/slim-fit-linen-shirt-3?variant=52588823675198)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-840556.jpg?v=1763472946
-    Price: $50.00 USD
+    Price: $90.00 USD
   - [Light Blue / S](https://varsity54.com/products/slim-fit-linen-shirt-3?variant=52588823707966)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-840556.jpg?v=1763472946
-    Price: $50.00 USD
+    Price: $90.00 USD
   - [Light Blue / M](https://varsity54.com/products/slim-fit-linen-shirt-3?variant=52588823740734)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-840556.jpg?v=1763472946
-    Price: $50.00 USD
+    Price: $90.00 USD
   - [Light Blue / L](https://varsity54.com/products/slim-fit-linen-shirt-3?variant=52588823773502)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-840556.jpg?v=1763472946
-    Price: $50.00 USD
+    Price: $90.00 USD
   - [Light Blue / XL](https://varsity54.com/products/slim-fit-linen-shirt-3?variant=52588823806270)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-840556.jpg?v=1763472946
-    Price: $50.00 USD
+    Price: $90.00 USD
   - [Light Blue / XXL](https://varsity54.com/products/slim-fit-linen-shirt-3?variant=52588823839038)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-840556.jpg?v=1763472946
-    Price: $50.00 USD
+    Price: $90.00 USD
 - [Horse Power Racing club Tee](https://varsity54.com/products/horse-power-racing-club-tee): The Horse Power Racing Club Tee embodies the thrill of motion and Saint Perry’s dedication to precision craftsmanship. Made in Portugal from premium black double jersey cotton, it delivers a smooth, breathable feel with a structured drape. The exclusive Horse Power Racing Club artwork printed on the front channels high-octane energy with refined minimalism. Designed in an oversized fit, it offers both statement appeal and effortless comfort — luxury streetwear made for those who live life in the fast lane. Style Code: SPHPRCT0725-1 COMPOSITION 100% double jersey cotton Black base with front Horse Power Racing Club artwork Ribbed crew neckline Made in Portugal FIT & FEEL Oversized silhouette Crewneck with short sleeves Mid-weight cotton for breathable comfort This garment fits large; we recommend sizing down SIGNATURE ELEMENTS Horse Power Racing Club printed graphic Tonal stitching and straight hemline Minimal Saint Perry branding Designed for speed, precision, and effortless confidence
-  Updated: 2026-04-10T16:55:17Z
+  Updated: 2026-04-17T15:11:25Z
   Vendor: SAINT PERRY
   Product Type: Oversized T-shirt
   Availability: Available
@@ -11845,7 +11666,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/horse-power-racing-club-tee-448892.jpg?v=1763472947
     Price: $145.00 USD
 - [Men's Crewneck M1 White T-Shirt](https://varsity54.com/products/mens-crewneck-m1-white-t-shirt): The Men’s Crewneck M1 White T-Shirt embodies Saint Perry’s approach to refined simplicity and superior comfort. Crafted from a premium cotton-modal blend, this wardrobe essential delivers exceptional softness, breathability, and long-lasting durability. Designed with a relaxed yet structured silhouette, it offers a premium fitted crew neck and short sleeves for an effortlessly polished look. Perfect for layering or wearing solo, the Crewneck M1 defines timeless style through luxurious everyday wear. Style Code: [to be added] COMPOSITION 95% cotton, 5% polyester jersey with modal infusion Lightweight, soft-touch finish Sustainably crafted for comfort and longevity Made in Portugal FIT & FEEL Relaxed silhouette with classic crewneck Short sleeves with clean construction Breathable, smooth drape with natural stretch Minimal shrinkage (approx. 5%) on low-heat drying SIGNATURE ELEMENTS Side seam design for refined structure Tonal stitching for minimalist appeal Subtle Saint Perry craftsmanship Designed for everyday luxury and enduring quality
-  Updated: 2026-04-13T12:54:47Z
+  Updated: 2026-04-23T00:49:34Z
   Vendor: SAINT PERRY
   Product Type: T-shirts
   Availability: Available
@@ -11943,7 +11764,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/essential-leisurely-set-820337.jpg?v=1763472946
     Price: $75.00 USD
 - [MMXIX TEE](https://varsity54.com/products/mmxix-tee): The MMXIX Tee embodies Saint Perry’s ethos of refined minimalism and quiet power. Crafted from luxurious off white double jersey cotton, it merges sleek design with timeless sophistication. Featuring bold MMXIX artwork printed at the front and back, the tee pays homage to heritage and modernity in equal measure. With its oversized silhouette and premium craftsmanship, it stands as a statement of confidence, comfort, and enduring style. Style Code: SPMMT00424-114 COMPOSITION 100% double jersey cotton Off White finish with front and back MMXIX artwork Ribbed crew neckline Made in Portugal FIT & FEEL Oversized silhouette Crewneck with short sleeves Mid-weight cotton with smooth, structured drape This garment fits large; we recommend sizing down SIGNATURE ELEMENTS MMXIX printed graphic front and back Tonal stitching and straight hemline Minimal Saint Perry branding Designed for understated luxury and modern refinement
-  Updated: 2026-04-10T11:57:13Z
+  Updated: 2026-04-21T08:58:53Z
   Vendor: SAINT PERRY
   Product Type: Oversized T-shirt
   Availability: Available
@@ -11951,29 +11772,29 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   - [VTG White / XS](https://varsity54.com/products/mmxix-tee?variant=52588824527166)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxix-tee-9026626.jpg?v=1763472947
-    Price: $119.00 USD
+    Price: $145.00 USD
   - [VTG White / S](https://varsity54.com/products/mmxix-tee?variant=52588824559934)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxix-tee-9026626.jpg?v=1763472947
-    Price: $119.00 USD
+    Price: $145.00 USD
   - [VTG White / M](https://varsity54.com/products/mmxix-tee?variant=52588824592702)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxix-tee-9026626.jpg?v=1763472947
-    Price: $119.00 USD
+    Price: $145.00 USD
   - [VTG White / L](https://varsity54.com/products/mmxix-tee?variant=52588824625470)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxix-tee-9026626.jpg?v=1763472947
-    Price: $119.00 USD
+    Price: $145.00 USD
   - [VTG White / XL](https://varsity54.com/products/mmxix-tee?variant=52588824658238)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxix-tee-9026626.jpg?v=1763472947
-    Price: $119.00 USD
+    Price: $145.00 USD
   - [VTG White / XXL](https://varsity54.com/products/mmxix-tee?variant=52588824691006)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mmxix-tee-9026626.jpg?v=1763472947
-    Price: $119.00 USD
+    Price: $145.00 USD
 - [FAST CAR SHORT](https://varsity54.com/products/fast-car-short): The Fast Car Short captures Saint Perry’s relaxed sophistication with a nod to effortless summer styling. Crafted in Portugal from 100% responsibly sourced cotton, these off-white shorts deliver breathable comfort and refined simplicity. Designed with a regular fit and three functional side pockets, the Fast Car Short balances practicality with understated elegance — perfect for warm days, casual outings, or elevated leisure. FAST CAR SHORT FAST CAR SHORT FAST CAR SHORT FAST CAR SHORT Style Code: [to be added] COMPOSITION 100% responsibly sourced cotton Off-white finish with tonal stitching Made in Portugal FIT & FEEL Regular fit with relaxed structure Lightweight and breathable cotton Mid-length design ideal for summer wear Soft texture for all-day comfort SIGNATURE ELEMENTS Three functional side pockets Clean waistband with button and zip closure Straight hemline for a polished look Subtle Saint Perry craftsmanship throughout
-  Updated: 2026-04-10T11:57:13Z
+  Updated: 2026-04-21T19:47:47Z
   Vendor: SAINT PERRY
   Product Type: Shorts
   Availability: Available
@@ -11981,23 +11802,23 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   - [Off-White / S](https://varsity54.com/products/fast-car-short?variant=52588825084222)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/fast-car-short-378210.jpg?v=1763472947
-    Price: $100.00 USD
+    Price: $120.00 USD
   - [Off-White / M](https://varsity54.com/products/fast-car-short?variant=52588825116990)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/fast-car-short-378210.jpg?v=1763472947
-    Price: $100.00 USD
+    Price: $120.00 USD
   - [Off-White / L](https://varsity54.com/products/fast-car-short?variant=52588825149758)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/fast-car-short-378210.jpg?v=1763472947
-    Price: $100.00 USD
+    Price: $120.00 USD
   - [Off-White / XL](https://varsity54.com/products/fast-car-short?variant=52588825182526)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/fast-car-short-378210.jpg?v=1763472947
-    Price: $100.00 USD
+    Price: $120.00 USD
   - [Off-White / XXL](https://varsity54.com/products/fast-car-short?variant=52588825215294)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/fast-car-short-378210.jpg?v=1763472947
-    Price: $100.00 USD
+    Price: $120.00 USD
 - [Slim Fit Linen Shirt](https://varsity54.com/products/slim-fit-linen-shirt-4): The Slim Fit Linen Shirt captures Saint Perry’s refined balance of elegance and ease. Crafted from premium linen, it offers lightweight breathability and timeless sophistication. Designed with a tailored slim fit, this shirt transitions effortlessly between formal and casual settings — perfect for both warm-weather refinement and everyday versatility. Its clean silhouette, curved hem, and subtle SP logo embroidery make it a wardrobe essential that embodies modern confidence and enduring style. Style Code: [to be added] COMPOSITION 100% linen (flax) White finish with tonal stitching Made in Portugal FIT & FEEL Slim fit for a polished yet relaxed profile Lightweight and breathable linen texture Naturally cooling and comfortable for all-day wear Designed for ease of movement and layering SIGNATURE ELEMENTS Classic collar and front button fastening Long sleeves with buttoned cuffs Short side slits and curved hem SP embroidered logo at left chest Tailored construction for timeless refinement
   Updated: 2026-04-10T11:57:14Z
   Vendor: SAINT PERRY
@@ -12029,7 +11850,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/slim-fit-linen-shirt-764290.jpg?v=1763472946
     Price: $50.00 USD
 - [Shaboozey Flare Denim](https://varsity54.com/products/shaboozey-flare-denim): The Shaboozey BUM Denim channels Saint Perry’s effortless cool — where casual charm meets modern edge. Designed for everyday versatility, these jeans deliver a relaxed yet refined silhouette that transitions seamlessly from day to night. Crafted with precision and attitude, they redefine contemporary denim with understated confidence and signature Saint Perry detailing. Style Code: SPS47841905 COMPOSITION Premium cotton denim Classic blue wash with subtle fading Durable construction with soft interior feel FIT & FEEL Regular fit through the leg Mid-rise waist for comfort and balance Slightly relaxed silhouette with structured drape Built for all-day wear and mobility SIGNATURE ELEMENTS Traditional five-pocket design Zip fly with button closure Minimal distressing for natural character Subtle Saint Perry branding at back patch and rivets
-  Updated: 2026-04-12T04:07:26Z
+  Updated: 2026-04-23T07:04:07Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -12098,32 +11919,6 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Shaboozey_Flare_Denim_3.png?v=1763479093
     Price: $220.00 USD
-- [THE WEIGHT OF WHISPERED LEGENDS LONG-SLEEVE](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve): Born from Saint Perry’s exploration of paradox — restraint and rebellion, silence and presence — The Weight Long-sleeve channels craft into poetry. Each piece is cut from pure cotton and shaped into a clean, architectural silhouette. Across the chest, bold typography declares The Weight — a symbol of quiet strength and modern myth. Minimal by design, it embodies the luxury of understatement. Style Code: COMPOSITION 100% cotton Available in Off-White or Jet Black Ribbed cuffs and hem Made in Portugal FIT & FEEL Relaxed, slightly oversized fit Mid-weight fabric with structured drape Soft hand feel that deepens with wear SIGNATURE ELEMENTS “THE WEIGHT” front graphic in bold typography Subtle tonal detailing and precision stitching Crafted in Portugal with artisanal finish
-  Updated: 2026-04-10T11:57:14Z
-  Vendor: SAINT PERRY
-  Product Type: SHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-OFFWHITE.png?v=1763472948
-  - [Off-White / S](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve?variant=52588825739582)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-OFFWHITE.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / M](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve?variant=52588825772350)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-OFFWHITE.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / L](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve?variant=52588825805118)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-OFFWHITE.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / XL](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve?variant=52588825837886)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-OFFWHITE.png?v=1763472948
-    Price: $160.00 USD
-  - [Off-White / 2XL](https://varsity54.com/products/the-weight-of-whispered-legends-long-sleeve?variant=52588825870654)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/THEWEIGHTOFWHISPEREDLEGENDSLONG-SLEEVE-OFFWHITE.png?v=1763472948
-    Price: $160.00 USD
 - [Saint Perry Tan Baseball Hat](https://varsity54.com/products/saint-perry-tan-baseball-hat): The Saint Perry Tan Baseball Hat captures the essence of effortless sophistication through clean design and refined construction. Crafted from premium materials for lasting comfort and durability, it embodies the brand’s signature balance of minimalism and modernity. Designed to complement any look, this versatile accessory elevates casual wear with subtle polish and timeless appeal. Style Code: [to be added] COMPOSITION Premium cotton-blend twill Structured six-panel design Adjustable strap with metal clasp Tan finish with tonal stitching FIT & FEEL One size with adjustable closure Lightweight and breathable Soft interior band for comfort Designed for all-day wear across seasons SIGNATURE ELEMENTS Embroidered Saint Perry logo at front Curved brim for classic silhouette Minimal hardware with refined detailing Timeless design suited for any wardrobe
   Updated: 2026-04-10T11:57:14Z
   Vendor: SAINT PERRY
@@ -12289,7 +12084,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/baggy-fit-coating-denim-pants-blksil-606132.jpg?v=1763472947
     Price: $210.00 USD
 - [DEVANI WESTSIDE FLARE Denim](https://varsity54.com/products/devani-westside-flare-denim): The DEVANI WESTSIDE FLARE Denim embodies Saint Perry’s signature balance of heritage craftsmanship and contemporary rebellion. Cut from premium cotton denim with a modern distressed finish, these jeans deliver a timeless edge and lived-in character. Designed for versatility, they bring effortless attitude to any look — refined enough for daily wear, bold enough to make a statement.DEVANI WESTSIDE FLARE Denim DEVANI WESTSIDE FLARE Denim Code: SPS47841905 COMPOSITION 100% premium cotton denim Distressed blue wash for a worn-in aesthetic Durable weave with soft, comfortable hand feel FIT & FEEL DEVANI WESTSIDE FLARE Denim Regular fit through the leg Mid-rise waist for balance and ease Structured yet flexible drape for natural movement Designed for everyday comfort SIGNATURE ELEMENTS. DEVANI WESTSIDE FLARE Denim Light distress detailing with tonal stitching Classic five-pocket construction Zip fly with button closure Subtle Saint Perry branding at patch and rivetsDEVANI WESTSIDE FLARE Denim
-  Updated: 2026-04-15T19:37:26Z
+  Updated: 2026-04-19T11:21:07Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -12359,7 +12154,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DEVANI_WESTSIDE_FLARE_Denim_4.png?v=1763472947
     Price: $220.00 USD
 - [FAST CAR TEE](https://varsity54.com/products/fast-car-tee-1): The Fast Car Tee channels Saint Perry’s fearless energy — a bold expression of power, resilience, and individuality. Crafted from premium double jersey cotton, it combines an oversized silhouette with an unapologetic statement graphic. Designed for both comfort and impact, the tee serves as a modern emblem of self-belief and inner strength. Available in multiple colors, it embodies movement, confidence, and the drive to go further. Style Code: SPFCT0424-22 COMPOSITION 100% double jersey cotton Available in multiple colorways Bold printed graphic design Made in Portugal FIT & FEEL Oversized silhouette Crewneck with short sleeves Soft, mid-weight cotton with structured drape This garment fits large; we recommend sizing down SIGNATURE ELEMENTS Empowering “Fast Car” statement graphic Tonal stitching and straight hemline Minimal Saint Perry branding Designed for comfort, confidence, and effortless edge
-  Updated: 2026-04-10T16:55:10Z
+  Updated: 2026-04-17T19:39:42Z
   Vendor: SAINT PERRY
   Product Type: Oversized T-shirt
   Availability: Available
@@ -12389,7 +12184,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/fast-car-tee-9216599.png?v=1763472947
     Price: $145.00 USD
 - [Wool Shirt - Beige](https://varsity54.com/products/wool-shirt-beige): The Wool Shirt embodies the balance between refinement and resilience — warmth in every thread, style in every season. Tailored from breathable, premium wool, it delivers natural insulation without the weight, making it ideal for layering or wearing solo. Clean lines and reinforced seams speak to classic craftsmanship, while its versatile silhouette bridges the gap between workwear and modern minimalism. COMPOSITION 100% premium wool Naturally temperature-regulating and odor-resistant Available in Charcoal and Natural tones FIT & FEEL Tailored fit with structured drape Lightweight warmth ideal for transitional weather Smooth interior for comfort against the skin SIGNATURE ELEMENTS Button-down front with classic collar Cuffed sleeves with tonal buttons Reinforced seams for lasting wear Discreet Saint Perry label detailing Style Code: SPWS0725-87
-  Updated: 2026-04-10T11:57:16Z
+  Updated: 2026-04-17T00:15:37Z
   Vendor: SAINT PERRY
   Product Type: SHIRT
   Availability: Available
@@ -12423,7 +12218,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/wool-shirt-beige-8383874.jpg?v=1763472946
     Price: $195.00 USD
 - [Horse Power Racing Club Shorts - Black](https://varsity54.com/products/horse-power-racing-club-shorts-black): Effortless elegance meets refined ease in the Black Relaxed Shorts by Saint Perry. Crafted from responsibly sourced cotton, these shorts embody understated sophistication through a minimalist lens. The clean black hue offers versatility and polish, pairing seamlessly with both tailored shirts and casual tees. Designed with a regular fit and functional pocketing, they strike the perfect balance between comfort and craftsmanship — a warm-weather essential defined by simplicity and quality. Style Code: [to be added] COMPOSITION 100% responsibly sourced cotton Black tone Breathable, lightweight weave Made in Portugal FIT & FEEL Regular fit with relaxed silhouette Mid-length cut for versatility Soft texture and natural breathability Designed for everyday comfort SIGNATURE ELEMENTS Three functional side pockets Clean waistband with minimal detailing Tonal stitching and precise finishing Subtle Saint Perry craftsmanship throughout
-  Updated: 2026-04-10T11:57:16Z
+  Updated: 2026-04-17T14:58:47Z
   Vendor: SAINT PERRY
   Product Type: Shorts
   Availability: Available
@@ -12487,7 +12282,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/monte-carlo-short-vtg-white-552475.jpg?v=1763472947
     Price: $120.00 USD
 - [Boone Shorts](https://varsity54.com/products/boone-shorts-1): The Boone Shorts are built for those who move with ease and intention — where comfort meets refinement. Cut with a straight, mid-length silhouette, they offer a clean balance of structure and flexibility. Crafted from 100% nylon and finished with an elasticated waistband and adjustable cords, these shorts deliver effortless wearability without compromising style. Subtle embroidered branding and functional pocketing complete the design, grounding practicality in Saint Perry’s signature minimalism. Style Code: SPBSB0725-304 COMPOSITION 100% nylon Elastic waistband with adjustable cords Integrated cargo-style front pockets and one back pocket Embroidered logo detail Made in Portugal FIT & FEEL Mid-length, straight cut Tailored 8-inch inseam Lightweight, breathable texture Designed for all-day movement and comfort SIGNATURE ELEMENTS Classic five-pocket construction Elastic waistband with tonal cords Clean finish with reinforced seams Subtle Saint Perry embroidery at front seam
-  Updated: 2026-04-10T11:57:17Z
+  Updated: 2026-04-22T13:25:12Z
   Vendor: SAINT PERRY
   Product Type: Shorts
   Availability: Available
@@ -12618,7 +12413,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/horizon-rider-leather-card-case-hoodie-vtg-black-4394823.png?v=1763486974
     Price: $220.00 USD
 - [Flare Pants - Brown](https://varsity54.com/products/flare-pants-brown): The Flare Wool Pants embody Saint Perry’s signature balance of structure and fluidity — tailored precision with effortless movement. Cut from premium wool, they feature a refined silhouette that fits cleanly through the waist and hips before widening into a graceful flare. Soft to the touch yet inherently durable, these trousers deliver all-day comfort with timeless sophistication. Designed for the modern gentleman, they transition seamlessly between formal refinement and relaxed elegance. Style Code: SPDPBR320324-65 COMPOSITION Fabric: 100% Wool Lining: 100% Viscose Pocket Lining: 100% Cotton Brown tone with natural texture Made in Portugal FIT & FEEL Regular fit with tailored waistband Flared leg from the knee Breathable and naturally insulating wool Smooth interior lining for comfort SIGNATURE ELEMENTS Belt loops and tab with zip fly closure Two side pockets and two back pockets Clean hem finish with structured drape Subtle Saint Perry craftsmanship throughout
-  Updated: 2026-04-11T18:31:12Z
+  Updated: 2026-04-22T13:37:10Z
   Vendor: SAINT PERRY
   Product Type: Trouser
   Availability: Available
@@ -12714,7 +12509,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/the-weight-of-whispered-legends-hoodie-1484387.png?v=1763474610
     Price: $220.00 USD
 - [ANGEL FLARE DENIM IDG](https://varsity54.com/products/angel-flare-denim-idg): Cut from Indigo wash blue denim, these mid-rise flared jeans blend structure and movement. A fitted shape through the hips opens into a confident flare, finished with subtle silver hardware and contrast stitching for a touch of edge. COMPOSITION 100% cotton denim Indigo-wash blue Silver-tone hardware FIT & FEEL Mid-rise, full-length silhouette Slim through hip, flared from knee True to size with a structured feel that softens with wear SIGNATURE ELEMENTS Embroidered Saint Perry logo at the pocket Logo patch at back waist Classic five-pocket construction Belt loops and contrast topstitching Style Code: SPAFDB321025217
-  Updated: 2026-04-10T11:57:18Z
+  Updated: 2026-04-22T13:35:30Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -12844,7 +12639,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/cotton-long-johns-748951.jpg?v=1763472947
     Price: $30.00 USD
 - [Crewneck M1 Black T-Shirt](https://varsity54.com/products/crewneck-m1-black-t-shirt): The Crewneck M1 Black T-Shirt embodies Saint Perry’s refined simplicity — a modern essential elevated through luxurious comfort and precise craftsmanship. Made from a premium cotton-modal blend, this best- tee offers exceptional softness, breathability, and lasting durability. With its relaxed silhouette and perfectly balanced crewneck fit, it delivers effortless sophistication for everyday wear. Designed to move with you, the Crewneck M1 Black T-Shirt redefines what it means to master minimalism. Crewneck M1 Black T-Shirt Crewneck M1 Black T-Shirt Crewneck M1 Black T-Shirt Crewneck M1 Black T-Shirt Style Code: [to be added] COMPOSITION 95% cotton, 5% polyester jersey with modal infusion Lightweight, soft-touch fabric Made in Portugal FIT & FEEL Relaxed fit with premium short sleeves Classic crewneck with side seam construction Breathable and durable with minimal shrinkage (approx. 5% on low heat) Smooth, silky finish for all-day comfort SIGNATURE ELEMENTS Tailored silhouette for clean drape Tonal stitching and minimalist design Subtle Saint Perry craftsmanship Designed for everyday refinement and versatility
-  Updated: 2026-04-10T11:57:19Z
+  Updated: 2026-04-23T00:49:33Z
   Vendor: SAINT PERRY
   Product Type: T-shirts
   Availability: Available
@@ -12982,7 +12777,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/011.jpg?v=1763472947
     Price: $50.00 USD
 - [Flare Pants - Beige](https://varsity54.com/products/flare-pants-beige): The Flare Wool Pants embody Saint Perry’s signature balance of structure and fluidity — tailored precision with effortless movement. Cut from premium wool, they feature a refined silhouette that fits cleanly through the waist and hips before widening into a graceful flare. Soft to the touch yet inherently durable, these trousers deliver all-day comfort with timeless sophistication. Designed for the modern gentleman, they transition seamlessly between formal refinement and relaxed elegance. Style Code: SPFPTAN320324-50 COMPOSITION Fabric: 100% Wool Lining: 100% Viscose Pocket Lining: 100% Cotton Beige tone with natural texture Made in Portugal FIT & FEEL Regular fit with tailored waistband Flared leg from the knee Breathable and naturally insulating wool Smooth interior lining for comfort SIGNATURE ELEMENTS Belt loops and tab with zip fly closure Two side pockets and two back pockets Clean hem finish with structured drape Subtle Saint Perry craftsmanship throughout
-  Updated: 2026-04-13T02:51:38Z
+  Updated: 2026-04-22T21:04:45Z
   Vendor: SAINT PERRY
   Product Type: Trouser
   Availability: Available
@@ -13078,7 +12873,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/monte-carlo-short-blk-462461.jpg?v=1763472947
     Price: $120.00 USD
 - [ANGEL FLARE DENIM - Black](https://varsity54.com/products/angel-flare-denim-black): Cut from jet-black denim, these mid-rise flared jeans blend structure and movement. A fitted shape through the hips opens into a confident flare, finished with subtle silver hardware and contrast stitching for a touch of edge. COMPOSITION 100% cotton denim Jet-black wash Silver-tone hardware FIT & FEEL Mid-rise, full-length silhouette Slim through hip, flared from knee True to size with a structured feel that softens with wear SIGNATURE ELEMENTS Embroidered Saint Perry logo at the pocket Logo patch at back waist Classic five-pocket construction Belt loops and contrast topstitching Style Code: SPAFDB321025217
-  Updated: 2026-04-10T11:57:20Z
+  Updated: 2026-04-22T19:33:27Z
   Vendor: SAINT PERRY
   Product Type: Pants
   Availability: Available
@@ -13148,7 +12943,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/ANGEL_FLARE_DENIM_-_Black_1_2.png?v=1763472947
     Price: $220.00 USD
 - [Horse Power Racing Club Tee](https://varsity54.com/products/horse-power-racing-club-tee-1): The Horse Power Racing Club Tee embodies the thrill of motion and Saint Perry’s dedication to precision craftsmanship. Made in Portugal from premium off white double jersey cotton, it delivers a smooth, breathable feel with a structured drape. The exclusive Horse Power Racing Club artwork printed on the front channels high-octane energy with refined minimalism. Designed in an oversized fit, it offers both statement appeal and effortless comfort — luxury streetwear made for those who live life in the fast lane. Style Code: SPHPRCT0725-2 COMPOSITION 100% double jersey cotton Off White base with front Horse Power Racing Club artwork Ribbed crew neckline Made in Portugal FIT & FEEL Oversized silhouette Crewneck with short sleeves Mid-weight cotton for breathable comfort This garment fits large; we recommend sizing down SIGNATURE ELEMENTS Horse Power Racing Club printed graphic Tonal stitching and straight hemline Minimal Saint Perry branding Designed for speed, precision, and effortless confidence
-  Updated: 2026-04-10T11:57:20Z
+  Updated: 2026-04-17T03:47:17Z
   Vendor: SAINT PERRY
   Product Type: Oversized T-shirt
   Availability: Available
@@ -13558,7 +13353,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Diallo_background1_Artboard_11.jpg?v=1763475098
     Price: $295.00 USD
 - [DIALLO CARGO TROUSER PANT](https://varsity54.com/products/diallo-cargo-trouser-pant): Utility, redefined. The Diallo Cargo Trouser is designed with precision. It's structured yet fluid, functional yet forward. A military-inspired staple with modern edge. Style Number : DL2025PT100 Fabric: Durable Cotton TwillFit : Relaxed Fit with Tapered Leg, Full Length Details : Mid-rise Waist, Zip Fly With Button closure, Waist Adjusters , Cargo Patch Pockets
-  Updated: 2026-04-10T11:57:22Z
+  Updated: 2026-04-17T17:14:47Z
   Vendor: DIALLO
   Product Type: Trousers
   Availability: Available
@@ -13774,7 +13569,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/Diallo_background1_Artboard_43.jpg?v=1763475098
     Price: $265.00 USD
 - [DIALLO MUSTANG GRAPHIC TEE](https://varsity54.com/products/diallo-mustang-graphic-tee): Untamed energy. This graphic tee pays tribute to the spirit of the Black Cowboys. With a relaxed silhouette and a bold front graphic, it's a statement of movement, independence, and quiet strength. Style Number: DL2025TE103 Fabric: Midweight Cotton Jersey Fit: Relaxed Cropped fit with straight hem, Short Sleeve Details:Diallo - Branded Mustang Artwork at center front
-  Updated: 2026-04-10T11:57:23Z
+  Updated: 2026-04-19T21:14:17Z
   Vendor: DIALLO
   Product Type: TEE
   Availability: Available
@@ -13892,7 +13687,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-forest-green-front-691a3577a84db.jpg?v=1763475832
     Price: $70.00 USD
 - [FGCU Eagles Hat](https://varsity54.com/products/fgcu-eagles-hat): Elevate Your Style with Our Limited-Edition Florida Gulf Coast Eagles Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-13T01:34:37Z
+  Updated: 2026-04-22T14:17:54Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -13951,7 +13746,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-navy-front-6917d000728ea.jpg?v=1763475833
     Price: $70.00 USD
 - [Florida Atlantic Owls Hat](https://varsity54.com/products/florida-atlantic-owls-hat): Elevate Your Style with Our Limited-Edition Florida Atlantic Owls Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-15T23:50:27Z
+  Updated: 2026-04-22T14:17:55Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -13976,7 +13771,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/FLORIDAATLANTICBlueEmbroideredCrewneckProductMockFront_af02c29d-ea0b-4793-b53d-27d08971817f.png?v=1763475837
     Price: $120.00 USD
 - [Kansas State Mesh Shorts | Women](https://varsity54.com/products/kansas-state-mesh-shorts-women): Elevate Your Style with Exclusive Kansas State Women Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
-  Updated: 2026-04-15T01:12:09Z
+  Updated: 2026-04-22T20:21:17Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14019,12 +13814,12 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $135.00 USD
 - [George Mason Patriots Hat](https://varsity54.com/products/george-mason-patriots-hat): Elevate Your Style with Our Limited-Edition George Mason Patriots Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-15T18:59:57Z
+  Updated: 2026-04-22T14:17:55Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MASONWhiteGreenHatProductMockFront_b16137ec-190b-4b3b-abbf-8c3325a96561.png?v=1763475837
-  Price: $38.00 USD
+  Price: $45.00 USD
 - [George Mason Mesh Shorts | Women](https://varsity54.com/products/george-mason-mesh-shorts-women): Elevate Your Style with Exclusive George Mason Women Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
   Updated: 2026-04-10T11:57:26Z
   Vendor: UPSIDE
@@ -14066,7 +13861,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $65.00 USD
 - [Florida Atlantic Essentials Oversized Tee](https://varsity54.com/products/florida-atlantic-essentials-oversized-tee): Elevate Your Style with Our Limited-Edition Florida Atlantic Owls Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-15T01:13:17Z
+  Updated: 2026-04-22T12:56:36Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14074,23 +13869,23 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   - [S](https://varsity54.com/products/florida-atlantic-essentials-oversized-tee?variant=52588898156862)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-back-6914f696b5c97.jpg?v=1763475838
-    Price: $58.00 USD
+    Price: $65.00 USD
   - [M](https://varsity54.com/products/florida-atlantic-essentials-oversized-tee?variant=52588898189630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-back-6914f696b5c97.jpg?v=1763475838
-    Price: $58.00 USD
+    Price: $65.00 USD
   - [L](https://varsity54.com/products/florida-atlantic-essentials-oversized-tee?variant=52588898222398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-back-6914f696b5c97.jpg?v=1763475838
-    Price: $58.00 USD
+    Price: $65.00 USD
   - [XL](https://varsity54.com/products/florida-atlantic-essentials-oversized-tee?variant=52588898255166)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-back-6914f696b5c97.jpg?v=1763475838
-    Price: $58.00 USD
+    Price: $65.00 USD
   - [XXL](https://varsity54.com/products/florida-atlantic-essentials-oversized-tee?variant=52588898287934)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-back-6914f696b5c97.jpg?v=1763475838
-    Price: $58.00 USD
+    Price: $65.00 USD
 - [Kansas State x Upside Mesh Shorts](https://varsity54.com/products/kansas-state-x-upside-mesh-shorts): Elevate Your Style with Exclusive Kansas State Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
   Updated: 2026-04-10T11:57:26Z
   Vendor: UPSIDE
@@ -14114,7 +13909,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/KANSASSTATEPurpleMeshShortsV4ProductFront_ed32f022-4c50-48c7-b6d3-1f32bc1d0d29.png?v=1763475839
     Price: $80.00 USD
 - [Florida Atlantic Mesh Shorts](https://varsity54.com/products/florida-atlantic-mesh-shorts): Elevate Your Style with Exclusive Florida Atlantic Owls Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-10T11:57:26Z
+  Updated: 2026-04-19T22:12:58Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14132,7 +13927,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $60.00 USD
 - [George Mason Embroidered Hoodie](https://varsity54.com/products/george-mason-embroidered-hoodie): Elevate Your Style with Our Limited-Edition George Mason Patriots Hoodie Premium Fabric Custom Embroidery Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-11T19:57:36Z
+  Updated: 2026-04-22T18:31:40Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14180,14 +13975,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/KANSASSTATEWhiteMeshShortsV4ProductFront_d3e28591-ba55-4574-bcd9-a94a827c942c.png?v=1763475837
     Price: $50.00 USD
 - [George Mason Established Suede Hat](https://varsity54.com/products/george-mason-established-suede-hat): Elevate Your Style with Our Limited-Edition George Mason Patriots Suede Hat Premium Suede Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:57:27Z
+  Updated: 2026-04-23T02:20:34Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/GEORGEMASONGreenSuedeHatProductMockFront_c5575aa8-a076-450d-ac0c-4990f938e067.png?v=1763475838
-  Price: $40.00 USD
+  Price: $35.00 USD
 - [George Mason Mesh Shorts | Exclusive](https://varsity54.com/products/george-mason-mesh-shorts-exclusive): Elevate Your Style with Exclusive George Mason Patriots Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-15T02:13:51Z
+  Updated: 2026-04-21T20:22:16Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14209,7 +14004,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/GEORGEMASONWhiteMeshShortsV4ProductFront_c097abb1-bc46-4583-a99c-68fab334e8eb.png?v=1763475837
     Price: $65.00 USD
 - [Florida Atlantic Varsity Mesh Shorts](https://varsity54.com/products/florida-atlantic-varsity-mesh-shorts): Elevate Your Style with Exclusive Florida Atlantic Embroidered Mesh Shorts Premium Mesh Fabric Custom Embroidery Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length XS/S 26-30 5 16 M/L 30-34 5.25 17 XL/XXL 34-38 5.5 18 * inches
-  Updated: 2026-04-16T00:58:21Z
+  Updated: 2026-04-18T18:15:49Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14316,7 +14111,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/classic-unisex-crew-neck-sweatshirt-white-front-6914da068db01.jpg?v=1763475838
     Price: $80.00 USD
 - [Florida Atlantic Mesh Shorts | Women](https://varsity54.com/products/florida-atlantic-mesh-shorts-women): Elevate Your Style with Limited Edition Florida Atlantic Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
-  Updated: 2026-04-10T11:57:28Z
+  Updated: 2026-04-22T14:46:40Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14350,7 +14145,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $40.00 USD
 - [Florida Atlantic Established Hoodie](https://varsity54.com/products/florida-atlantic-established-hoodie): Elevate Your Style with Our Limited-Edition Florida Atlantic Owls Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-10T11:57:29Z
+  Updated: 2026-04-17T09:03:27Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14391,7 +14186,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $120.00 USD
 - [UTampa x Upside Sweatpants](https://varsity54.com/products/utampa-x-upside-sweatpants): Elevate Your Style with Our Exclusive UTampa Spartans Sweatpants Premium Fabric Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Leg Opening XS/S 28-30 28.5 7.5 M/L 30-34 29.5 8 XL/XXL 34-38 30.5 8.5 * inches
-  Updated: 2026-04-12T01:36:06Z
+  Updated: 2026-04-20T00:50:48Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14409,7 +14204,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/TAMPAxUpsideBlackSweatpantsV4ProductMockFront.png?v=1763475838
     Price: $135.00 USD
 - [FGCU Mesh Shorts | Women](https://varsity54.com/products/fgcu-mesh-shorts-women): Elevate Your Style with Exclusive FGCU Women Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
-  Updated: 2026-04-13T13:53:22Z
+  Updated: 2026-04-18T11:18:19Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14457,7 +14252,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-red-front-6917a31af0d73.jpg?v=1763475837
     Price: $70.00 USD
 - [Kansas State Wildcats Hat](https://varsity54.com/products/kansas-state-wildcats-hat): Elevate Your Style with Our Limited-Edition Kansas State Wildcats Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:57:29Z
+  Updated: 2026-04-22T14:17:56Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14618,14 +14413,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-navy-front-6917ba5514bbd.jpg?v=1763475838
     Price: $70.00 USD
 - [Kansas State Wildcats Hat](https://varsity54.com/products/kansas-state-wildcats-hat-1): Elevate Your Style with Our Limited-Edition Kansas State Wildcats Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:57:31Z
+  Updated: 2026-04-22T14:17:55Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/WILDCATSKansasStatePurpleHatProductMock.png?v=1763475841
   Price: $35.00 USD
 - [Florida Atlantic Embroidered Oversized Tee](https://varsity54.com/products/florida-atlantic-embroidered-oversized-tee): Elevate Your Style with Our Limited-Edition Florida Atlantic Owls Oversized Tee Premium Fabric Custom Embroidery Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-10T18:19:38Z
+  Updated: 2026-04-23T02:03:10Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14747,7 +14542,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $70.00 USD
 - [FGCU x Upside Hoodie](https://varsity54.com/products/fgcu-x-upside-hoodie-1): Elevate Your Style with Our Limited-Edition FGCU Eagles Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-10T11:57:32Z
+  Updated: 2026-04-16T21:35:37Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -14773,7 +14568,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-white-front-6917d053ad8eb.jpg?v=1763475838
     Price: $70.00 USD
 - [MALIBU HOODIE](https://varsity54.com/products/malibu-hoodie): Wrap yourself in cloud-like softness with our Malibu Hoodie—where comfort meets effortless style. Crafted from ultra-plush fabric, these hoodies are designed to feel like a warm hug, perfect for all-day coziness. It will be your go to hoodie for errands, gym and outdoor fun. Each hoodie has been garment dyed for that lived in feel and 100% cotton threads. The image provided is a resemblance to each piece but not exact. Good Vibes Malibu Hoodie. Best fabric. Best fit. Soft, relaxed fit. Wash with like colors in cold water or dry clean.
-  Updated: 2026-04-16T02:49:53Z
+  Updated: 2026-04-19T19:40:57Z
   Vendor: Good Quality Human
   Product Type: HOODIE
   Availability: Available
@@ -14799,7 +14594,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-hoodie-3296166.jpg?v=1764788183
     Price: $135.00 USD
 - [VINTAGE MALIBU TEE](https://varsity54.com/products/vintage-malibu-tee): The Vintage Malibu Tee brings laid-back California vibes to life with bold style and coastal attitude. Featuring a sun-faded red graphic and distressed “Malibu” lettering on a vintage-washed natural cotton tee, it captures that effortlessly cool West Coast energy. Garment dyed for a perfectly broken-in feel, this relaxed-fit tee offers next-level softness and a timeless worn-in look. Whether you’re strolling the Pacific or just channeling that surf-town spirit, this tee is a nod to nostalgia with modern edge. Details: Unisex relaxed fit Garment-dyed for softness and minimal shrinkage Faded red & black “Malibu” graphic on back 100% premium cotton Designed in Los Angeles Ethically made Perfect for: Beach days, music festivals, and anyone who lives (or loves) the Malibu lifestyle.
-  Updated: 2026-04-11T23:38:57Z
+  Updated: 2026-04-21T21:50:23Z
   Vendor: Good Quality Human
   Product Type: T-Shirt
   Availability: Available
@@ -14825,21 +14620,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/vintage-malibu-tee-5134665.jpg?v=1764788183
     Price: $59.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Corduroy hat. One size fits all.
-  Updated: 2026-04-12T22:38:38Z
+  Updated: 2026-04-16T19:02:28Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-corduroy-9257860.jpg?v=1764788183
   Price: $59.00 USD
 - [MI CASA SU CASA HUNTER](https://varsity54.com/products/mi-casa-su-casa-hunter): **BEST SELLER** The Mi Casa Su Casa hat is all about warmth, welcome, and repping that open-door energy. Made with a classic bold pink fun embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics Adjustable snapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% Polyester/35% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:53Z
+  Updated: 2026-04-22T03:46:17Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-hunter-7105572.jpg?v=1764788183
   Price: $49.00 USD
 - [LA DRIP](https://varsity54.com/products/la-drip): The LA Drip trucker blends SoCal edge with conscious energy—bold enough to stand out, grounded enough to mean something. Featuring our signature drippy LA logo embroidered, this cap reps the city, the creativity, and the community behind it. Details: Structured, firm 5-panel design for a clean, mid‑profile trucker shape Embroidered “LA Drip” front logo Breathable mesh back panels Adjustable snapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% polyester / 35% cotton blend Spot clean with distilled soapy water
-  Updated: 2026-04-11T17:47:32Z
+  Updated: 2026-04-19T23:36:50Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -14853,7 +14648,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-eagle-7844136.jpg?v=1764788183
   Price: $59.00 USD
 - [MALIBU EAGLE](https://varsity54.com/products/malibu-eagle-1): Malibu is a lifestyle 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-16T02:49:57Z
+  Updated: 2026-04-18T19:19:57Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -14867,35 +14662,35 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-corduroy-5930637.jpg?v=1764788183
   Price: $59.00 USD
 - [MALIBU EAGLE](https://varsity54.com/products/malibu-eagle): Malibu is a lifestyle 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-16T02:49:56Z
+  Updated: 2026-04-17T19:20:32Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-eagle-1728499.jpg?v=1764788183
   Price: $59.00 USD
 - [MI CASA SU CASA TRUCKER](https://varsity54.com/products/mi-casa-su-casa-trucker): The Mi Casa Es Su Casa Trucker is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics One size fits most Designed in Los Angeles by Good Quality Human 100% Polyester Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:52Z
+  Updated: 2026-04-22T03:15:32Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-trucker-4317263.jpg?v=1764788183
   Price: $49.00 USD
 - [MALIBU EAGLE](https://varsity54.com/products/malibu-eagle-3): Malibu is a lifestyle 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-11T18:46:14Z
+  Updated: 2026-04-16T20:51:21Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-eagle-4109108.jpg?v=1764788183
   Price: $59.00 USD
 - [LOS ANGELES REBEL DAD HAT](https://varsity54.com/products/los-angeles-rebel-dad-hat): For the dreamers, the doers, and everyone finding their way in LA. This dad hat is an ode to the city that raised us, changed us, and gave us something to believe in. Easy, broken-in, and effortlessly cool—just like a good day in Los Angeles. Details: Classic unstructured, low-profile design Embroidered “Los Angeles” front arch logo Soft, worn-in feel from day one Adjustable back strap One size fits most Designed in Los Angeles by Good Quality Human 100% cotton Spot clean with distilled soapy water
-  Updated: 2026-04-13T21:55:16Z
+  Updated: 2026-04-22T19:50:02Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-dad-hat-9348971.jpg?v=1764788183
   Price: $49.00 USD
 - [VINTAGE MALIBU TEE](https://varsity54.com/products/vintage-malibu-tee-1): The Vintage Malibu Tee brings laid-back California vibes to life with bold style and coastal attitude. Featuring a sun-faded red graphic and distressed “Malibu” lettering on a vintage-washed natural cotton tee, it captures that effortlessly cool West Coast energy. Garment dyed for a perfectly broken-in feel, this relaxed-fit tee offers next-level softness and a timeless worn-in look. Whether you’re strolling the Pacific or just channeling that surf-town spirit, this tee is a nod to nostalgia with modern edge. Details: Unisex relaxed fit Garment-dyed for softness and minimal shrinkage Faded red & black “Malibu” graphic on back 100% premium cotton Designed in Los Angeles Ethically made Perfect for: Beach days, music festivals, and anyone who lives (or loves) the Malibu lifestyle.
-  Updated: 2026-04-15T01:59:47Z
+  Updated: 2026-04-20T20:39:08Z
   Vendor: Good Quality Human
   Product Type: T-Shirt
   Availability: Available
@@ -14909,7 +14704,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/vintage-malibu-tee-7099351.jpg?v=1764788183
     Price: $59.00 USD
   - [VINTAGE BLACK / LARGE](https://varsity54.com/products/vintage-malibu-tee-1?variant=52676785471806)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/vintage-malibu-tee-7099351.jpg?v=1764788183
     Price: $59.00 USD
   - [VINTAGE BLACK / XLARGE](https://varsity54.com/products/vintage-malibu-tee-1?variant=52676785504574)
@@ -14921,28 +14716,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/vintage-malibu-tee-7099351.jpg?v=1764788183
     Price: $59.00 USD
 - [MI CASA SU CASA UNSTRUCTURED](https://varsity54.com/products/mi-casa-su-casa-unstructured-1): In LA we believe in hospitality. This is our universal way of saying "WELCOME". A high-quality 5-panel snapback featuring Oeko-Tex Standard 100  cotton fabric and a visor peak crafted from Scope  recycled materials. Universally sized for a comfortable fit. adjustable snapback one size fits all single panel pinch front 100% cotton twill recycled bill
-  Updated: 2026-04-10T11:57:36Z
+  Updated: 2026-04-18T21:44:17Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-4397456.jpg?v=1764788185
   Price: $49.00 USD
 - [GOOD QUALITY HUMAN TOTE - MALIBU EDITION](https://varsity54.com/products/good-quality-human-tote-malibu-edition): Always Say Please and Thank you Tote A great, durable, lightweight carry-it-all tote to take to the market, shops or everyday errands as a plastic free alternative. 100% Canvas Washable fabric
-  Updated: 2026-04-16T02:50:02Z
+  Updated: 2026-04-23T02:34:52Z
   Vendor: Good Quality Human
   Product Type: TOTE
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-tote-malibu-5026658.jpg?v=1764788184
   Price: $30.00 USD
-- [LOS ANGELES REBEL BASEBALL CORDUROY](https://varsity54.com/products/los-angeles-rebel-baseball-corduroy-1): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Corduroy Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:52Z
-  Vendor: Good Quality Human
-  Product Type: HATS
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-baseball-corduroy-8057322.jpg?v=1764788184
-  Price: $59.00 USD
 - [Good Quality Human Socks](https://varsity54.com/products/good-quality-human-socks): Wrap your feet in comfort — and a positive message. These premium socks offer a perfect blend of style, feel, and purpose, designed for everyday wear with a thoughtful touch. Details: Soft + breathable cotton blend Cushioned sole for all-day comfort Ribbed cuff keeps socks in place Woven “Good Quality Human” message Unisex design, everyday essential Designed in Los Angeles Fit & Sizing: Small: US Men’s 6–9 / Women’s 7–10 Large: US Men’s 9–13 Mid-crew length (just above the ankle) Fabric & Care: 80% cotton / 15% polyester / 5% spandex Cold wash, tumble dry low Do not bleach or iron the design Why You’ll Love Them: Makes a perfect gift Matches with all GQH gear A small statement with big energy
-  Updated: 2026-04-16T02:50:01Z
+  Updated: 2026-04-20T02:56:30Z
   Vendor: Good Quality Human
   Product Type: SOCKS
   Availability: Available
@@ -14970,7 +14758,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-rebel-dad-hat-4060696.jpg?v=1764788188
   Price: $49.00 USD
 - [MALIBU RACING UNSTRUCTURED CORDUROY](https://varsity54.com/products/malibu-racing-unstructured-corduroy): Fuel your style with California speed in the Malibu Racing Hat by Good Quality Human. Inspired by the golden coast’s laid-back spirit and adrenaline-fueled roads, this cap merges vintage motorsport vibes with beachside cool. Featuring bold red embroidery, a retro checkered flag design, and a vibrant red bill, the Malibu Racing hat brings instant energy to any outfit. The palm tree logo detail adds a signature Good Quality Human touch — where community, adventure, and bold expression meet. Details: Unstructured crown with 100% cotton red corduroy and white detailing “Malibu Racing” embroidered front with checkered flag Embroidered palm tree logo on side Trucker design with adjustable strap One size fits most Designed in Los Angeles Whether you’re cruising the PCH or kicking back at a rooftop hang, this hat is built for the road ahead.
-  Updated: 2026-04-11T17:54:24Z
+  Updated: 2026-04-16T19:02:26Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -14990,7 +14778,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-antlers-3833819.jpg?v=1764788187
   Price: $49.00 USD
 - [LA DRIP TRUCKER](https://varsity54.com/products/la-drip-trucker): Bold. Clean. Unapologetically LA. Featuring our signature embroidered drippy LA logo, this hat reps the city’s hustle, creativity, and cool—all in one lightweight, breathable fit. Whether you're creating, building, or just out here being a good human, this one’s got you covered. Details: Structured, mid-profile 5-panel trucker shape Embroidered “LA Drip” front logo Front panel: 100% polyester (with inner lining) Mesh back: 100% nylon for maximum breathability One size fits most Designed in Los Angeles by Good Quality Human Spot clean with distilled soapy water
-  Updated: 2026-04-12T20:12:17Z
+  Updated: 2026-04-19T03:34:56Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15004,7 +14792,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/ladies-first-trucker-2632922.jpg?v=1764788188
   Price: $49.00 USD
 - [LOS ANGELES CITY OF DREAMS TRUCKER](https://varsity54.com/products/los-angeles-city-of-dreams-trucker): In LA we believe in owning your rebel, even if its upside down and doesn't make sense to others. Front: 100% polyester back: 100% nylon - front panel w/lining.Spot clean with distilled soapy water.Trucker style hat. One size fits all.
-  Updated: 2026-04-10T23:00:56Z
+  Updated: 2026-04-19T21:27:51Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15018,21 +14806,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-antlers-6285899.jpg?v=1764788187
   Price: $49.00 USD
 - [MALIBU RACING](https://varsity54.com/products/malibu-racing): Fuel your style with California speed in the Malibu Racing Hat by Good Quality Human. Inspired by the golden coast’s laid-back spirit and adrenaline-fueled roads, this cap merges vintage motorsport vibes with beachside cool. Featuring bold red embroidery, a retro checkered flag design, and a vibrant red bill, the Malibu Racing hat brings instant energy to any outfit. The palm tree logo detail adds a signature Good Quality Human touch — where community, adventure, and bold expression meet. Details: Natural crown with red brim and detailing “Malibu Racing” embroidered front with checkered flag Embroidered palm tree logo on side 6-panel structured design with adjustable strap One size fits most Designed in Los Angeles Whether you’re cruising the PCH or kicking back at a rooftop hang, this hat is built for the road ahead.
-  Updated: 2026-04-14T23:44:31Z
+  Updated: 2026-04-22T03:48:03Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-racing-5585981.jpg?v=1764788187
   Price: $49.00 USD
-- [MALIBU REBEL](https://varsity54.com/products/malibu-rebel): Malibu is a lifestyle 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-10T11:57:39Z
-  Vendor: Good Quality Human
-  Product Type: HATS
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-rebel-4206909.jpg?v=1764788188
-  Price: $49.00 USD
 - [LA DRIP](https://varsity54.com/products/la-drip-1): The LA Drip trucker blends SoCal edge with conscious energy—bold enough to stand out, grounded enough to mean something. Featuring our signature drippy LA logo embroidered, this cap reps the city, the creativity, and the community behind it. Details: Structured, firm 5-panel design for a clean, mid‑profile trucker shape Embroidered “LA Drip” front logo Breathable mesh back panels Adjustable snapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% polyester / 35% cotton blend Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:58Z
+  Updated: 2026-04-22T19:20:57Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15046,7 +14827,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-rodeo-trucker-3125839.jpg?v=1764788188
   Price: $49.00 USD
 - [VENICE REBEL](https://varsity54.com/products/venice-rebel): Venice, California thrives in its diversity, vibrancy and coastal vibes. 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-13T22:28:31Z
+  Updated: 2026-04-20T00:05:40Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15067,7 +14848,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-city-of-dreams-trucker-7704353.jpg?v=1764788187
   Price: $49.00 USD
 - [MALIBU RODEO TRUCKER](https://varsity54.com/products/malibu-rodeo-trucker-1): Malibu is a lifestyle Front: 100% polyester back: 100% nylon - front panel w/lining.Spot clean with distilled soapy water.One size fits all.
-  Updated: 2026-04-10T11:57:40Z
+  Updated: 2026-04-17T19:20:32Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15088,7 +14869,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-antlers-5028705.jpg?v=1764788188
   Price: $49.00 USD
 - [LA DRIP DAD HAT](https://varsity54.com/products/la-drip-dad-hat): The LA Drip dad hat brings confidence with a clean finish and our signature drippy LA logo up front. It’s a nod to the city, the culture, and the creativity that runs through it. Unstructured, easy to wear, and made to go wherever your day takes you. Just like the city—it only gets better with time. Details: Classic dad hat style with unstructured soft crown Embroidered “LA Drip” front logo One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:57:40Z
+  Updated: 2026-04-19T19:47:31Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15123,7 +14904,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-surfer-unstructured-corduroy-5148597.jpg?v=1764788188
   Price: $59.00 USD
 - [GOOD QUALITY HUMAN](https://varsity54.com/products/good-quality-human-2): This is the one that started it all. The Good Quality Human classic cap is your everyday reminder to lead with kindness, stay grounded, and grow through what you go through. Clean and minimal with just enough edge, it’s designed to move with you—wherever life takes you. It’s more than a hat—it’s a mindset. Details: Classic unstructured design Embroidered “Good Quality Human” front logo Adjustable snapback closure One size fits most Designed in Los Angeles by Good Quality Human 100% cotton Spot clean with distilled soapy water
-  Updated: 2026-04-13T21:29:51Z
+  Updated: 2026-04-22T03:32:16Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15144,7 +14925,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-3952842.jpg?v=1764788188
   Price: $49.00 USD
 - [MI CASA SU CASA TRUCKER](https://varsity54.com/products/mi-casa-su-casa-trucker-1): The Mi Casa Su Casa Trucker is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics One size fits most Designed in Los Angeles by Good Quality Human 100% Polyester Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:52Z
+  Updated: 2026-04-20T19:24:53Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15165,14 +14946,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rebel-baseball-corduroy-4239070.jpg?v=1764788189
   Price: $59.00 USD
 - [LOS ANGELES REBEL BASEBALL CORDUROY](https://varsity54.com/products/los-angeles-rebel-baseball-corduroy-3): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Corduroy Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:53Z
+  Updated: 2026-04-16T18:20:11Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-baseball-corduroy-1462944.jpg?v=1764788190
   Price: $59.00 USD
 - [GOOD QUALITY HUMAN TEE MALIBU](https://varsity54.com/products/good-quality-human-tee-malibu): Good Vibes Tee. Best fabric. Best fit. Buttery-soft, relaxed fit. Garment dyed for that lived in feel and almost no shrinkage at home. Soft ring-spun cotton fabric with 100% cotton threads
-  Updated: 2026-04-10T11:57:43Z
+  Updated: 2026-04-19T23:18:14Z
   Vendor: Good Quality Human
   Product Type: T-Shirt
   Availability: Available
@@ -15198,7 +14979,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-tee-malibu-6485480.jpg?v=1764788190
     Price: $59.00 USD
 - [VENICE REBEL UNSTRUCTURED CORDUROY](https://varsity54.com/products/venice-rebel-unstructured-corduroy): Venice, California thrives in its diversity, vibrancy and coastal vibes. 100% Cotton CorduroySpot clean with distilled soapy water.Unstructured corduroy hat. One size fits all.
-  Updated: 2026-04-10T11:57:44Z
+  Updated: 2026-04-17T19:20:32Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15211,7 +14992,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Availability: Available
   Price: $49.00 USD
 - [MALIBU REBEL](https://varsity54.com/products/malibu-rebel-1): Malibu is a lifestyle 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-11T22:44:26Z
+  Updated: 2026-04-20T00:17:41Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15225,7 +15006,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rebel-beanie-9080432.jpg?v=1764788192
   Price: $39.00 USD
 - [GOOD QUALITY HUMAN ZIP UP - MALIBU EDITION](https://varsity54.com/products/good-quality-human-zip-up-malibu-edition): Wrap yourself in cloud-like softness with our Good Quality Human Zip Up Hoodie—where comfort meets effortless style. Crafted from ultra-plush fabric, these hoodies are designed to feel like a warm hug, perfect for all-day coziness. It will be your go-to hoodie for errands, gym and outdoor fun. Each hoodie has unique markings and has been put through multiple washes and sun dyed. Garment dyed for that lived in feel and 100% cotton threads. The image provided is a resemblance to each piece but not exact. Best fabric. Best fit. Soft, relaxed fit. Wash separately in cold water for the first wash or dry clean.
-  Updated: 2026-04-12T23:07:42Z
+  Updated: 2026-04-20T01:44:02Z
   Vendor: Good Quality Human
   Product Type: HOODIE
   Availability: Available
@@ -15251,7 +15032,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-zip-up-8085253.jpg?v=1764788191
     Price: $195.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-4): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Corduroy hat. One size fits all.
-  Updated: 2026-04-12T20:03:02Z
+  Updated: 2026-04-22T03:28:36Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15265,7 +15046,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rebel-4915209.jpg?v=1764788193
   Price: $49.00 USD
 - [VENICE REBEL DAD HAT](https://varsity54.com/products/venice-rebel-dad-hat): Venice, California thrives in its diversity, vibrancy and coastal vibes. 100% Cotton - Unstructured Soft Crown Low-FittingSpot clean with distilled soapy water.Dad Hat style. One size fits all.
-  Updated: 2026-04-10T11:57:45Z
+  Updated: 2026-04-17T19:20:33Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15278,13 +15059,13 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-beanie-8424041.jpg?v=1764788192
   Price: $39.00 USD
 - [LOS ANGELES REBEL UNSTRUCTURED CORDUROY DAD HAT](https://varsity54.com/products/los-angeles-rebel-unstructured-corduroy-dad-hat): For the dreamers, the doers, and everyone finding their way in LA. This dad hat is an ode to the city that raised us, changed us, and gave us something to believe in. Easy, broken-in, and effortlessly cool—just like a good day in Los Angeles. Details: Classic unstructured, low-profile design Embroidered “Los Angeles” front arch logo Soft, worn-in feel from day one Adjustable back strap One size fits most Designed in Los Angeles by Good Quality Human 100% cotton corduroy Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:57:45Z
+  Updated: 2026-04-20T01:41:07Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Price: $59.00 USD
 - [MALIBU EAGLE](https://varsity54.com/products/malibu-eagle-4): Malibu is a lifestyle. This hat is the fit. 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-13T22:49:12Z
+  Updated: 2026-04-19T21:30:12Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15312,7 +15093,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-beanie-6528666.jpg?v=1764788193
   Price: $39.00 USD
 - [GOOD QUALITY HUMAN TEE LOS ANGELES](https://varsity54.com/products/good-quality-human-tee-los-angeles): Represent the movement. The Good Quality Human Los Angeles Tee is a bold, everyday essential designed to spread good vibes and West Coast energy. Featuring the iconic “GOOD QUALITY HUMAN” logo in cream with a nod to its roots in Los Angeles, this tee is for those who live with intention and lead with kindness. Crafted from ultra-soft, ring-spun cotton and garment-dyed for a perfectly broken-in feel, this tee offers a relaxed fit with minimal shrinkage—made to last and made to move with you. Details: Unisex relaxed fit Cream “GOOD QUALITY HUMAN – LOS ANGELES, CA” graphic Garment-dyed for a soft, vintage feel Pre-shrunk with minimal shrinkage 100% ring-spun cotton Ethically made and designed in LA Perfect for: Everyday wear, gifting, and repping Good Quality Human with pride.
-  Updated: 2026-04-14T22:33:47Z
+  Updated: 2026-04-20T01:22:53Z
   Vendor: Good Quality Human
   Product Type: T-Shirt
   Availability: Available
@@ -15345,7 +15126,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-rebel-5491858.jpg?v=1764788193
   Price: $49.00 USD
 - [VENICE REBEL DAD HAT](https://varsity54.com/products/venice-rebel-dad-hat-2): Venice, California thrives in its diversity, vibrancy and coastal vibes. 100% Cotton - Unstructured Soft Crown Low-FittingSpot clean with distilled soapy water.Dad Hat style. One size fits all.
-  Updated: 2026-04-10T11:57:47Z
+  Updated: 2026-04-17T19:20:31Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15373,7 +15154,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-handstitched-2235876.jpg?v=1764788194
   Price: $150.00 USD
 - [GOOD QUALITY HUMAN HOODIE - LOS ANGELES EDITION](https://varsity54.com/products/good-quality-human-hoodie-los-angeles-edition): FD Wrap yourself in cloud-like softness with our Good Vibes Quality Human Hoodie—where comfort meets effortless style. Crafted from ultra-plush fabric, these hoodies are designed to feel like a warm hug, perfect for all-day coziness. It will be your go to hoodie for errands, gym and outdoor fun. Each hoodie has unique markings and has been put through multiple washes and sun-dyed Garment dyed for that lived in feel and 100% cotton threads. The image provided is a resemblance to each piece but not exact. Good Vibes Malibu Hoodie. Hand made in USA. Best fabric. Best fit. Soft, relaxed fit. Wash separately in cold water for the first wash or dry clean.
-  Updated: 2026-04-14T22:54:50Z
+  Updated: 2026-04-23T02:34:51Z
   Vendor: Good Quality Human
   Product Type: HOODIE
   Availability: Available
@@ -15406,7 +15187,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/010725_gqh_037.jpg?v=1764788194
   Price: $49.00 USD
 - [GOOD QUALITY HUMAN TEE LOS ANGELES](https://varsity54.com/products/good-quality-human-tee-los-angeles-1): Represent the movement. The Good Quality Human Los Angeles Tee is a bold, everyday essential designed to spread good vibes and West Coast energy. Featuring the iconic “GOOD QUALITY HUMAN” logo in vibrant green with a nod to its roots in Los Angeles, this tee is for those who live with intention and lead with kindness. Crafted from ultra-soft, ring-spun cotton and garment-dyed for a perfectly broken-in feel, this tee offers a relaxed fit with minimal shrinkage—made to last and made to move with you. Details: Unisex relaxed fit Bold green “GOOD QUALITY HUMAN – LOS ANGELES, CA” graphic Garment-dyed for a soft, vintage feel Pre-shrunk with minimal shrinkage 100% ring-spun cotton Ethically made and designed in LA Perfect for: Everyday wear, gifting, and repping Good Quality Human with pride.
-  Updated: 2026-04-13T00:26:02Z
+  Updated: 2026-04-19T02:45:26Z
   Vendor: Good Quality Human
   Product Type: T-Shirt
   Availability: Available
@@ -15446,7 +15227,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-baseball-corduroy-4641856.jpg?v=1764788194
   Price: $59.00 USD
 - [GOOD QUALITY HUMAN TEE MALIBU](https://varsity54.com/products/good-quality-human-tee-malibu-1): Represent the movement. The Good Quality Human Malibu Tee is a bold, everyday essential designed to spread good vibes and West Coast energy. Featuring the iconic “GOOD QUALITY HUMAN” logo in Green with a nod to its roots in Malibu, this tee is for those who live with intention and lead with kindness. Crafted from ultra-soft, ring-spun cotton and garment-dyed for a perfectly broken-in feel, this tee offers a relaxed fit with minimal shrinkage—made to last and made to move with you. Details: Unisex relaxed fit Bold green “GOOD QUALITY HUMAN – MALIBU, CA” graphic Garment-dyed for a soft, vintage feel Pre-shrunk with minimal shrinkage 100% ring-spun cotton Ethically made and designed in LA Perfect for: Everyday wear, gifting, and repping Good Quality Human with pride.
-  Updated: 2026-04-10T11:57:49Z
+  Updated: 2026-04-19T23:51:06Z
   Vendor: Good Quality Human
   Product Type: T-Shirt
   Availability: Available
@@ -15493,7 +15274,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-4490072.jpg?v=1764788195
   Price: $49.00 USD
 - [LOS ANGELES REBEL DAD HAT](https://varsity54.com/products/los-angeles-rebel-dad-hat-2): For the dreamers, the doers, and everyone finding their way in LA. This dad hat is an ode to the city that raised us, changed us, and gave us something to believe in. Easy, broken-in, and effortlessly cool—just like a good day in Los Angeles. Details: Classic unstructured, low-profile design Embroidered “Los Angeles” front arch logo Soft, worn-in feel from day one Adjustable back strap One size fits most Designed in Los Angeles by Good Quality Human 100% cotton Spot clean with distilled soapy water
-  Updated: 2026-04-13T19:03:16Z
+  Updated: 2026-04-22T19:49:31Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15507,14 +15288,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-8783289.jpg?v=1764788195
   Price: $49.00 USD
 - [MALIBU REBEL](https://varsity54.com/products/malibu-rebel-3): Malibu is a lifestyle 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-10T11:57:50Z
+  Updated: 2026-04-18T16:57:07Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-rebel-9265420.jpg?v=1764788195
   Price: $49.00 USD
 - [MI CASA SU CASA UNSTRUCTURED](https://varsity54.com/products/mi-casa-su-casa-unstructured-13): The Mi Casa Su Casa hat is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Unstructured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Twill Spot clean with distilled soapy water
-  Updated: 2026-04-11T19:44:44Z
+  Updated: 2026-04-21T00:56:42Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15535,7 +15316,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-beanie-3048577.jpg?v=1764788195
   Price: $39.00 USD
 - [GOOD QUALITY HUMAN TEE LOS ANGELES](https://varsity54.com/products/good-quality-human-tee-los-angeles-2): Represent the movement. The Good Quality Human Los Angeles Tee is a bold, everyday essential designed to spread good vibes and West Coast energy. Featuring the iconic “GOOD QUALITY HUMAN” logo in cream with a nod to its roots in Los Angeles, this tee is for those who live with intention and lead with kindness. Crafted from ultra-soft, ring-spun cotton and garment-dyed for a perfectly broken-in feel, this tee offers a relaxed fit with minimal shrinkage—made to last and made to move with you. Details: Unisex relaxed fit Cream “GOOD QUALITY HUMAN – LOS ANGELES, CA” graphic Garment-dyed for a soft, vintage feel Pre-shrunk with minimal shrinkage 100% ring-spun cotton Ethically made and designed in LA Perfect for: Everyday wear, gifting, and repping Good Quality Human with pride.
-  Updated: 2026-04-14T02:24:32Z
+  Updated: 2026-04-20T00:22:21Z
   Vendor: Good Quality Human
   Product Type: T-Shirt
   Availability: Available
@@ -15579,21 +15360,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/FullSizeRender_df434b83-7418-4280-86f5-cde2c13dc7d7.jpg?v=1764788197
     Price: $39.00 USD
 - [LOS ANGELES REBEL DAD HAT](https://varsity54.com/products/los-angeles-rebel-dad-hat-4): For the dreamers, the doers, and everyone finding their way in LA. This dad hat is an ode to the city that raised us, changed us, and gave us something to believe in. Easy, broken-in, and effortlessly cool—just like a good day in Los Angeles. Details: Classic unstructured, low-profile design Embroidered “Los Angeles” front arch logo Soft, worn-in feel from day one Adjustable back strap One size fits most Designed in Los Angeles by Good Quality Human 100% cotton Spot clean with distilled soapy water
-  Updated: 2026-04-11T05:36:47Z
+  Updated: 2026-04-19T22:29:41Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-dad-hat-3191947.jpg?v=1764788195
   Price: $59.00 USD
 - [GOOD QUALITY HUMAN](https://varsity54.com/products/good-quality-human-5): This is the one that started it all. The Good Quality Human classic cap is your everyday reminder to lead with kindness, stay grounded, and grow through what you go through. Clean and minimal with just enough edge, it’s designed to move with you—wherever life takes you. It’s more than a hat—it’s a mindset. Details: Classic unstructured design Embroidered “Good Quality Human” front logo Adjustable snapback closure One size fits most Designed in Los Angeles by Good Quality Human 100% cotton Spot clean with distilled soapy water
-  Updated: 2026-04-15T21:23:40Z
+  Updated: 2026-04-17T17:43:07Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-7155430.jpg?v=1764788195
   Price: $49.00 USD
 - [MI CASA SU CASA HUNTER](https://varsity54.com/products/mi-casa-su-casa-hunter-1): **BEST SELLER** The Mi Casa Su Casa hat is all about warmth, welcome, and repping that open-door energy. Made with a classic bold orange fun embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics Adjustable snapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% Polyester/35% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:58Z
+  Updated: 2026-04-20T20:48:11Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15614,14 +15395,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-8732892.jpg?v=1764788196
   Price: $49.00 USD
 - [LOS ANGELES ANTLERS TRUCKER](https://varsity54.com/products/los-angeles-antlers-trucker): Keep your vibe sharp and your style effortless with the Los Angeles Antlers 5-Panel Baseball Hat. Made for those who move through the city with quiet confidence, this sleek black cap is all about clean lines and laid-back energy. The structured five-panel design gives it just the right amount of shape, while the adjustable strap means it fits you perfectly every time. Details: 5‑panel, mid‑profile baseball cap silhouette Embroidered “Los Angeles Antlers” front design One size fits most Designed in Los Angeles by Good Quality Human Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:57:52Z
+  Updated: 2026-04-17T21:39:03Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-antlers-8911320.jpg?v=1764788197
   Price: $49.00 USD
 - [VENICE REBEL](https://varsity54.com/products/venice-rebel-2): Venice, California thrives in its diversity, vibrancy and coastal vibes. 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-10T11:57:53Z
+  Updated: 2026-04-19T23:42:46Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15635,14 +15416,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-rodeo-trucker-4882767.jpg?v=1764788198
   Price: $49.00 USD
 - [LOS ANGELES REBEL](https://varsity54.com/products/los-angeles-rebel-4): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 65% polyester / 35% cotton blend Spot clean with distilled soapy water
-  Updated: 2026-04-16T01:49:48Z
+  Updated: 2026-04-18T23:58:53Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-3028632.jpg?v=1764788197
   Price: $49.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-10): The Mi Casa Su Casa unstructured hat is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Unstructured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Corduroy Spot clean with distilled soapy water
-  Updated: 2026-04-12T04:11:22Z
+  Updated: 2026-04-19T23:51:06Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15663,7 +15444,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-beanie-8759039.jpg?v=1764788198
   Price: $39.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-11): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Unstructured hat. One size fits all.
-  Updated: 2026-04-11T18:13:42Z
+  Updated: 2026-04-19T00:18:17Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15703,14 +15484,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-trucker-6530670.jpg?v=1764788198
   Price: $49.00 USD
 - [LOS ANGELES REBEL BASEBALL CORDUROY](https://varsity54.com/products/los-angeles-rebel-baseball-corduroy-6): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Corduroy Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:53Z
+  Updated: 2026-04-22T03:28:32Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-baseball-corduroy-9429913.jpg?v=1764788198
   Price: $59.00 USD
 - [MI CASA SU CASA](https://varsity54.com/products/mi-casa-su-casa-2): The Mi Casa Su Casa hat is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics Adjustable strapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% Polyester / 35% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:37:31Z
+  Updated: 2026-04-21T22:18:02Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15724,35 +15505,35 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-corduroy-7739930.jpg?v=1764788198
   Price: $59.00 USD
 - [LOS ANGELES REBEL](https://varsity54.com/products/los-angeles-rebel-5): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 65% polyester / 35% cotton blend Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:56Z
+  Updated: 2026-04-17T20:56:31Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-6606186.jpg?v=1764788198
   Price: $49.00 USD
 - [LOS ANGELES ANTLERS](https://varsity54.com/products/los-angeles-antlers-3): Keep your vibe sharp and your style effortless with the Los Angeles Antlers 5-Panel Baseball Hat. Made for those who move through the city with quiet confidence, this sleek black cap is all about clean lines and laid-back energy. The structured five-panel design gives it just the right amount of shape, while the adjustable strap means it fits you perfectly every time. Details: 5‑panel, mid‑profile baseball cap silhouette Embroidered “Los Angeles Antlers” front design One size fits most Designed in Los Angeles by Good Quality Human Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:57:56Z
+  Updated: 2026-04-17T17:39:32Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-antlers-8183586.jpg?v=1764788198
   Price: $49.00 USD
 - [LOS ANGELES REBEL](https://varsity54.com/products/los-angeles-rebel-6): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 65% polyester / 35% cotton blend Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:57:56Z
+  Updated: 2026-04-19T03:35:51Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-3768065.jpg?v=1764788198
   Price: $49.00 USD
 - [MI CASA SU CASA STRUCTURED](https://varsity54.com/products/mi-casa-su-casa-structured-3): The Mi Casa Su Casa hat is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics Adjustable strapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% Polyester / 35% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:57:56Z
+  Updated: 2026-04-20T19:24:49Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-structured-9330689.jpg?v=1764788199
   Price: $49.00 USD
 - [GOOD QUALITY HUMAN HOODIE - MALIBU EDITION](https://varsity54.com/products/good-quality-human-hoodie-malibu-edition-1): Wrap yourself in cloud-like softness with our Good Vibes Malibu Hoodie—where comfort meets effortless style. Crafted from ultra-plush fabric, these hoodies are designed to feel like a warm hug, perfect for all-day coziness. It will be your go-to hoodie for errands, gym and outdoor fun. Each hoodie has unique markings and has been put through multiple washes and sun dyed. Garment dyed for that lived in feel and 100% cotton threads. The image provided is a resemblance to each piece but not exact. Good Vibes Malibu Hoodie. Hand made in USA. Best fabric. Best fit. Soft, relaxed fit. Wash separately in cold water for the first wash or dry clean.
-  Updated: 2026-04-10T11:57:57Z
+  Updated: 2026-04-19T19:40:58Z
   Vendor: Good Quality Human
   Product Type: HOODIE
   Availability: Available
@@ -15792,21 +15573,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-unstructured-corduroy-3022246.jpg?v=1764788199
   Price: $59.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-13): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Front Panel Unstructured hat. One size fits all.
-  Updated: 2026-04-10T11:57:57Z
+  Updated: 2026-04-22T23:05:40Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-corduroy-4678788.jpg?v=1764788200
   Price: $59.00 USD
 - [LOS ANGELES REBEL BASEBALL CORDUROY](https://varsity54.com/products/los-angeles-rebel-baseball-corduroy-8): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Corduroy Spot clean with distilled soapy water
-  Updated: 2026-04-14T22:54:51Z
+  Updated: 2026-04-22T19:54:41Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-baseball-corduroy-4033180.jpg?v=1764788201
   Price: $59.00 USD
 - [LOS ANGELES REBEL](https://varsity54.com/products/los-angeles-rebel-7): For the ones who move different. This mid-profile 5-panel is structured but not too stiff, made for everyday wear that still feels like a statement. The natural canvas base keeps it grounded, while the 3D puff embroidery gives “Los Angeles” a front-and-center moment. Wear it loud. Wear it lowkey. Just wear it like you mean it. Details: Structured, mid-profile 5-panel baseball cap silhouette Embroidered “Los Angeles” front design Features the tagline: “The city where anything is possible!” One size fits most Designed in Los Angeles by Good Quality Human 65% polyester / 35% cotton blend Spot clean with distilled soapy water
-  Updated: 2026-04-10T21:45:13Z
+  Updated: 2026-04-22T19:56:11Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15834,28 +15615,28 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-1655165.jpg?v=1764788200
   Price: $49.00 USD
 - [LA DRIP DAD HAT](https://varsity54.com/products/la-drip-dad-hat-1): The LA Drip dad hat brings confidence with a clean finish and our signature drippy LA logo up front. It’s a nod to the city, the culture, and the creativity that runs through it. Unstructured, easy to wear, and made to go wherever your day takes you. Just like the city—it only gets better with time. Details: Classic dad hat style with unstructured soft crown Embroidered “LA Drip” front logo One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:56Z
+  Updated: 2026-04-17T00:43:11Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/la-drip-dad-hat-9391115.jpg?v=1764788201
   Price: $49.00 USD
-- [MALIBU BASEBALL](https://varsity54.com/products/malibu-baseball): Malibu is a lifestyle 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-10T11:57:59Z
+- [GOOD QUALITY HUMAN TOTE - LOS ANGELES EDITION](https://varsity54.com/products/good-quality-human-tote-los-angeles-edition): Friends Don't Let Friends Be  Tote A great, durable, lightweight carry-it-all tote to take to the market, shops or everyday errands as a plastic free alternative. 100% Canvas Washable fabric
+  Updated: 2026-04-19T00:19:08Z
   Vendor: Good Quality Human
-  Product Type: HATS
+  Product Type: TOTE
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/malibu-baseball-4010082.jpg?v=1764788201
-  Price: $49.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-tote-los-angeles-4836111.jpg?v=1764788201
+  Price: $30.00 USD
 - [MI CASA SU CASA UNSTRUCTURED](https://varsity54.com/products/mi-casa-su-casa-unstructured-18): In LA we believe in hospitality. This is our universal way of saying "WELCOME". A high-quality 5-panel snapback featuring Oeko-Tex Standard 100  cotton fabric and a visor peak crafted from Scope  recycled materials. Universally sized for a comfortable fit. Details: Unstructured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics One size fits most Designed in Los Angeles by Good Quality Human 100% Cotton Twill Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:57:59Z
+  Updated: 2026-04-17T22:05:09Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-3771322.jpg?v=1764788202
   Price: $49.00 USD
 - [MI CASA SU CASA TRUCKER](https://varsity54.com/products/mi-casa-su-casa-trucker-6): The Mi Casa Es Su Casa Trucker is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics One size fits most Designed in Los Angeles by Good Quality Human 100% Polyester Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:52Z
+  Updated: 2026-04-22T16:58:22Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15916,7 +15697,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rebel-beanie-4753729.jpg?v=1764788209
   Price: $39.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-14): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Unstructured hat. One size fits all.
-  Updated: 2026-04-10T11:58:01Z
+  Updated: 2026-04-16T19:02:28Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15944,14 +15725,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-unstructured-corduroy-8505839.jpg?v=1764788211
   Price: $59.00 USD
 - [VENICE RODEO TRUCKER](https://varsity54.com/products/venice-rodeo-trucker): Venice, California thrives in its diversity, vibrancy and coastal vibes. Front: 100% polyester back: 100% nylon - front panel w/lining.Spot clean with distilled soapy water.Trucker style hat. One size fits all.
-  Updated: 2026-04-10T22:35:16Z
+  Updated: 2026-04-17T19:20:31Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rodeo-trucker-2814535.jpg?v=1764788212
   Price: $49.00 USD
 - [MALIBU REBEL BASEBALL CORDUROY](https://varsity54.com/products/malibu-rebel-baseball-corduroy-1): Malibu is a lifestyle 100% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.Baseball Cap. One size fits all.
-  Updated: 2026-04-10T11:58:02Z
+  Updated: 2026-04-17T19:20:28Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -15979,7 +15760,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-handstitched-9838434.jpg?v=1764788215
   Price: $150.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-16): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Front Panel Unstructured hat. One size fits all.
-  Updated: 2026-04-16T02:49:56Z
+  Updated: 2026-04-18T01:05:02Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -16000,21 +15781,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-canvas-8841650.jpg?v=1764788217
   Price: $59.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-17): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Unstructured hat. One size fits all.
-  Updated: 2026-04-12T20:40:52Z
+  Updated: 2026-04-19T21:30:56Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-corduroy-4693583.jpg?v=1764788216
   Price: $59.00 USD
 - [VENICE REBEL](https://varsity54.com/products/venice-rebel-3): Venice, California thrives in its diversity, vibrancy and coastal vibes. 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-11T20:30:38Z
+  Updated: 2026-04-16T19:02:28Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rebel-4864316.jpg?v=1764788216
   Price: $49.00 USD
 - [VENICE REBEL](https://varsity54.com/products/venice-rebel-4): Venice, California thrives in its diversity, vibrancy and coastal vibes. 65% Polyester/35% Cotton - Structured Firm Front PanelSpot clean with distilled soapy water.5 Panel Mid Profile Baseball Cap. One size fits all.
-  Updated: 2026-04-11T22:56:53Z
+  Updated: 2026-04-19T21:30:11Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -16035,14 +15816,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rodeo-trucker-3457807.jpg?v=1764788218
   Price: $49.00 USD
 - [GOOD QUALITY HUMAN](https://varsity54.com/products/good-quality-human-8): This is the one that started it all. The Good Quality Human classic cap is your everyday reminder to lead with kindness, stay grounded, and grow through what you go through. Clean and minimal with just enough edge, it’s designed to move with you—wherever life takes you. It’s more than a hat—it’s a mindset. Details: Classic unstructured design Embroidered “Good Quality Human” front logo Adjustable snapback closure One size fits most Designed in Los Angeles by Good Quality Human 100% cotton Spot clean with distilled soapy water
-  Updated: 2026-04-10T11:58:04Z
+  Updated: 2026-04-17T23:31:46Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-2276775.jpg?v=1764788218
   Price: $49.00 USD
 - [GOOD QUALITY HUMAN HOODIE - LOS ANGELES EDITION](https://varsity54.com/products/good-quality-human-hoodie-los-angeles-edition-1): Wrap yourself in cloud-like softness with our Good Quality Human Hoodie—where comfort meets effortless style. Crafted from ultra-plush fabric, these hoodies are designed to feel like a warm hug, perfect for all-day coziness. It will be your go to hoodie for errands, gym and outdoor fun. Each hoodie has unique markings and has been put through multiple washes and sun-dyed. Garment dyed for that lived in feel and 100% cotton threads. The image provided is a resemblance to each piece but not exact. Good Vibes Malibu Hoodie. Best fabric. Best fit. Soft, relaxed fit. Wash separately in cold water for the first wash or dry clean.
-  Updated: 2026-04-16T02:03:53Z
+  Updated: 2026-04-19T21:37:20Z
   Vendor: Good Quality Human
   Product Type: HOODIE
   Availability: Available
@@ -16068,7 +15849,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/good-quality-human-hoodie-los-angeles-4819354.jpg?v=1764788219
     Price: $135.00 USD
 - [MI CASA SU CASA](https://varsity54.com/products/mi-casa-su-casa-5): The Mi Casa Su Casa hat is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics Adjustable strapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% Polyester / 35% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-14T23:57:06Z
+  Updated: 2026-04-20T18:21:02Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -16082,21 +15863,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/los-angeles-rebel-dad-hat-3994128.jpg?v=1764788220
   Price: $49.00 USD
 - [MI CASA SU CASA TRUCKER](https://varsity54.com/products/mi-casa-su-casa-trucker-7): The Mi Casa Es Su Casa Trucker is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics One size fits most Designed in Los Angeles by Good Quality Human 100% Polyester Spot clean with distilled soapy water
-  Updated: 2026-04-13T18:36:01Z
+  Updated: 2026-04-18T01:05:02Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-trucker-2673703.jpg?v=1764788220
   Price: $49.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-18): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Unstructured hat. One size fits all.
-  Updated: 2026-04-15T21:23:40Z
+  Updated: 2026-04-20T21:41:07Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-unstructured-corduroy-1436142.jpg?v=1764788223
   Price: $59.00 USD
 - [MI CASA SU CASA](https://varsity54.com/products/mi-casa-su-casa-6): The Mi Casa Su Casa hat is all about warmth, welcome, and repping that open-door energy. Made with a classic foam front, mesh back, and bold green puff embroidery, it's the kind of hat that says what it means—no translation needed. In LA we believe in hospitality. This is our universal way of saying "WELCOME". Come as you are. Stay as long as you like. Details: Structured six-panel design Embroidered “Mi Casa Su Casa” front design Adjustable back strap for a perfect fit Embroidered side graphics Adjustable strapback closure One size fits most Designed in Los Angeles by Good Quality Human 65% Polyester / 35% Cotton Spot clean with distilled soapy water
-  Updated: 2026-04-16T02:49:57Z
+  Updated: 2026-04-21T01:23:41Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -16110,14 +15891,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/venice-rodeo-trucker-8437406.jpg?v=1764788223
   Price: $49.00 USD
 - [MI CASA SU CASA HANDSTITCHED](https://varsity54.com/products/mi-casa-su-casa-handstitched-4): Every stitch tells a story. The Mi Casa Su Casa Handstitched Hat is more than an accessory—it’s a symbol of home, heritage, and human connection. Handcrafted by local artisans in Los Angeles, each hat takes over two hours to complete. Every detail—from the intricate cross-stitching along the seams to the raised LA embroidery—celebrates the spirit of community and craftsmanship that defines Good Quality Human. Made with premium cotton twill and finished with custom hand-threaded stitching, no two hats are ever exactly alike—making yours a true one-of-one piece. Features: Individually handstitched in Los Angeles Crafted by local artisans (2+ hours per hat) Premium cotton twill construction Raised LA embroidery with “Mi Casa Su Casa” detailing Structured fit with adjustable closure Designed for comfort, built for legacy
-  Updated: 2026-04-10T11:58:06Z
+  Updated: 2026-04-20T19:24:53Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mi-casa-su-casa-handstitched-4312862.jpg?v=1764788224
   Price: $150.00 USD
 - [MI CASA SU CASA UNSTRUCTURED CORDUROY](https://varsity54.com/products/mi-casa-su-casa-unstructured-corduroy-19): In LA we believe in hospitality. This is our universal way of saying "WELCOME". 100% Cotton CorduroySpot clean with distilled soapy water.Front Panel Unstructured hat. One size fits all.
-  Updated: 2026-04-10T11:58:06Z
+  Updated: 2026-04-17T21:14:11Z
   Vendor: Good Quality Human
   Product Type: HATS
   Availability: Available
@@ -19809,28 +19590,28 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/CLOTHING_5_copy5.png?v=1765812360
     Price: $80.00 USD
 - [State Alternative Hat](https://varsity54.com/products/state-alternative-hat): Elevate Your Style with Our Limited-Edition State Hat Premium Fabric Original Upside Down Design Custom Embroidery Exclusive | 1 of 50
-  Updated: 2026-04-10T11:58:12Z
+  Updated: 2026-04-21T13:18:07Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/FLORIDASTATEBlackAlternativeHatPRoductFront.png?v=1765812361
-  Price: $40.00 USD
+  Price: $35.00 USD
 - [State Hat](https://varsity54.com/products/state-hat): Elevate Your Style with Our Limited-Edition State Hat Premium Fabric Original Upside Down Design Custom Embroidery Exclusive | 1 of 50
-  Updated: 2026-04-13T11:38:08Z
+  Updated: 2026-04-21T13:18:07Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/STATEWhiteGarnetHatProductFront.png?v=1765812359
   Price: $30.00 USD
 - [Florida Hat | Limited Edition](https://varsity54.com/products/florida-hat-limited-edition): Elevate Your Style with Our Limited-Edition Florida Hat Premium Fabric Original Upside Down Design Custom Embroidery Exclusive | 1 of 50
-  Updated: 2026-04-10T11:58:12Z
+  Updated: 2026-04-19T14:48:36Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/FLORIDAPanthehrsTanSuedeHatProductFront.png?v=1765812362
-  Price: $40.00 USD
+  Price: $30.00 USD
 - [New York x Upside Hoodie | Limited Edition](https://varsity54.com/products/new-york-x-upside-hoodie-limited-edition): Elevate Your Comfort with Our Limited-Edition New York Hoodie Premium Fabric Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-10T11:58:12Z
+  Updated: 2026-04-22T21:35:44Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -19856,7 +19637,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-navy-front-68823b8d472a0.jpg?v=1765812359
     Price: $70.00 USD
 - [Buffalo Women Mesh Shorts | Limited Edition](https://varsity54.com/products/buffalo-women-mesh-shorts-limited-edition): Elevate Your Style with Exclusive Buffalo Women Mesh Shorts Premium Mesh Fabric Original Upside Down Design Limited Edition | 1 of 50 Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
-  Updated: 2026-04-10T11:58:12Z
+  Updated: 2026-04-19T16:04:18Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -19900,7 +19681,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/LOSANGELESBlueWomenShortsProductBack.png?v=1765812359
     Price: $30.00 USD
 - [Miami Hat](https://varsity54.com/products/miami-hat): Elevate Your Style with Our Limited-Edition Miami Hat Premium Fabric Original Upside Down Design Custom Embroidery Exclusive | 1 of 50
-  Updated: 2026-04-15T15:24:26Z
+  Updated: 2026-04-21T13:18:09Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20003,14 +19784,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-white-front-692739b54f74f.jpg?v=1765812359
     Price: $65.00 USD
 - [JMU Established Suede Hat](https://varsity54.com/products/jmu-established-suede-hat): Elevate Your Style with Our Limited-Edition JMU Established Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:58:14Z
+  Updated: 2026-04-22T14:17:53Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/JAMESMADISONESTPurpleSuedeHatProductMockFront.png?v=1765812378
-  Price: $50.00 USD
+  Price: $40.00 USD
 - [Tulane Varsity Crewneck](https://varsity54.com/products/tulane-varsity-crewneck): Elevate Your Style with Exclusive Tulane Varsity Crewneck Premium Heavyweight Fabric Officially Licensed Custom Applique Embroidery Original Upside Down Design Limited Edition | 1 of 50 Disclaimer: Our crewnecks are unisex and have a slightly slimmer fit. For men, we recommend ordering one size up for the best fit. Size Length Bust Sleeve XS/S 27 47 21.5 L/XL 29 52 22.5 XL/XXL 30.5 57 23.5 * inches
-  Updated: 2026-04-10T11:58:15Z
+  Updated: 2026-04-22T01:17:57Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20047,7 +19828,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/LSUBlackSweatpantsV4ProductFront_b1bce94e-d415-427b-b90c-736b744c8b40.png?v=1765812361
     Price: $135.00 USD
 - [LSU x Upside Hoodie](https://varsity54.com/products/lsu-x-upside-hoodie): Elevate Your Style with Our Limited-Edition LSU Tigers Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-13T13:45:29Z
+  Updated: 2026-04-23T01:09:51Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20073,7 +19854,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-black-front-69275b89a54f0.jpg?v=1765812359
     Price: $75.00 USD
 - [Tulane Hat](https://varsity54.com/products/tulane-hat): Elevate Your Style with Our Limited-Edition Tulane Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-15T18:58:37Z
+  Updated: 2026-04-22T14:17:52Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20101,7 +19882,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $80.00 USD
 - [USF Bulls Embroidered Hoodie](https://varsity54.com/products/usf-bulls-embroidered-hoodie): Elevate Your Style with Our Limited-Edition USF Bulls Hoodie Premium Fabric Custom Embroidery Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-14T13:06:54Z
+  Updated: 2026-04-20T14:41:21Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20301,6 +20082,24 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-white-back-6935f0f33df25.jpg?v=1765812360
     Price: $80.00 USD
+- [Miami Embroidered Sweatpants](https://varsity54.com/products/miami-embroidered-sweatpants): Elevate Your Style with Exclusive Miami Embroidered Sweatpants Premium French Terry Fabric Original Upside Down Design Custom Embroidery Limited Edition | 1 of 50 Size Waist Inseam Leg Opening XS 28-30 28.5 7.5 S 28-30 29 7.5 M 30-32 29.5 8 L 32-34 30 8 XL 34-36 30.5 8.5 * inches
+  Updated: 2026-04-22T15:50:57Z
+  Vendor: UPSIDE
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIGreenEmbroideredV2SweatpantsProduct.png?v=1765812364
+  - [XS/S](https://varsity54.com/products/miami-embroidered-sweatpants?variant=52744242987326)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIGreenEmbroideredV2SweatpantsProduct.png?v=1765812364
+    Price: $45.00 USD
+  - [M/L](https://varsity54.com/products/miami-embroidered-sweatpants?variant=52744243020094)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIGreenEmbroideredV2SweatpantsProduct.png?v=1765812364
+    Price: $45.00 USD
+  - [XL/XXL](https://varsity54.com/products/miami-embroidered-sweatpants?variant=52744243052862)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIGreenEmbroideredV2SweatpantsProduct.png?v=1765812364
+    Price: $45.00 USD
 - [Upside Embroidered Hoodie](https://varsity54.com/products/upside-embroidered-hoodie): Elevate Your Comfort with Our Limited-Edition Upside Embroidered Hoodie Premium Fabric Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26
   Updated: 2026-04-10T11:58:17Z
   Vendor: UPSIDE
@@ -20340,7 +20139,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-black-front-6769b375d8570.jpg?v=1765812364
     Price: $80.00 USD
 - [Miami Varsity Mesh Shorts](https://varsity54.com/products/miami-varsity-mesh-shorts): Elevate Your Style with Exclusive Miami Embroidered Mesh Shorts Premium Mesh Fabric Original Upside Down Design Custom Embroidery Limited Edition | 1 of 50 Disclaimer: Our embroidered shorts run slightly big. Size Waist Inseam Length XS/S 26-30 5 16 M/L 30-34 5.25 17 XL/XXL 34-38 5.5 18 * inches
-  Updated: 2026-04-15T22:40:06Z
+  Updated: 2026-04-19T17:55:47Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20370,20 +20169,20 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIWhiteEmbroideredMeshShortsProductNew.png?v=1765812364
     Price: $40.00 USD
 - [Florida Alternative Hat](https://varsity54.com/products/florida-alternative-hat): Elevate Your Style with Our Limited-Edition Florida Hat Premium Fabric Original Upside Down Design Custom Embroidery Exclusive | 1 of 50
-  Updated: 2026-04-10T11:58:18Z
+  Updated: 2026-04-21T13:18:08Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/FLORIDAAlternativeBlueHatProductFront.png?v=1765812366
   Price: $30.00 USD
 - [Miami Mesh Shorts | Exclusive](https://varsity54.com/products/miami-mesh-shorts-exclusive): Elevate Your Style with Exclusive Miami Mesh Shorts Premium Mesh Fabric Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-15T22:40:07Z
+  Updated: 2026-04-23T02:05:21Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIWhiteMeshShortsv4ProductFrontMock.png?v=1765812367
   - [S / White](https://varsity54.com/products/miami-mesh-shorts-exclusive?variant=52744244822334)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIWhiteMeshShortsv4ProductFrontMock.png?v=1765812367
     Price: $40.00 USD
   - [S / Black](https://varsity54.com/products/miami-mesh-shorts-exclusive?variant=52744244855102)
@@ -20525,7 +20324,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MISSISSIPPIMaroonVarsityMeshShortsProductFront.png?v=1765812365
     Price: $70.00 USD
 - [Miami Varsity Mockneck](https://varsity54.com/products/miami-varsity-mockneck): Elevate Your Style with Exclusive Miami Embroidered Mockneck Premium Heavyweight Fabric Custom Applique Embroidery Original Upside Down Design Limited Edition | 1 of 50 Disclaimer: Our crewnecks are unisex and have a slightly slimmer fit. For men, we recommend ordering one size up for the best fit. Size Length Bust Sleeve XS/S 27 47 21.5 L/XL 29 52 22.5 XL/XXL 30.5 57 23.5 * inches
-  Updated: 2026-04-12T19:55:16Z
+  Updated: 2026-04-16T18:04:07Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20535,7 +20334,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIGreenEmbroideredMockneckProductMock_45616cb1-79a3-47ce-ac10-5eb0a5786b0c.png?v=1765812365
     Price: $60.00 USD
   - [M/L](https://varsity54.com/products/miami-varsity-mockneck?variant=52744247312702)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIGreenEmbroideredMockneckProductMock_45616cb1-79a3-47ce-ac10-5eb0a5786b0c.png?v=1765812365
     Price: $60.00 USD
   - [XL/XXL](https://varsity54.com/products/miami-varsity-mockneck?variant=52744247345470)
@@ -20569,7 +20368,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-purple-front-691b4ef5b6f08.jpg?v=1765812364
     Price: $60.00 USD
 - [Tampa Embroidered Hoodie](https://varsity54.com/products/tampa-embroidered-hoodie): Elevate Your Style with Our Limited-Edition Tampa Spartans Hoodie Premium Fabric Custom Embroidery Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-15T21:44:27Z
+  Updated: 2026-04-17T01:33:08Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20595,7 +20394,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/UTampaBlackEmbroideredHoodieProductMockFront.png?v=1765812364
     Price: $70.00 USD
 - [Miami Mesh Shorts | Limited Edition](https://varsity54.com/products/miami-mesh-shorts-limited-edition): Elevate Your Style with Exclusive Miami Mesh Shorts Premium Mesh Fabric Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-10T11:58:22Z
+  Updated: 2026-04-16T14:42:41Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20617,7 +20416,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MIAMIBlackoutMeshShortsProductFront.png?v=1765812364
     Price: $60.00 USD
 - [USF Varsity Crewneck](https://varsity54.com/products/usf-varsity-crewneck): Elevate Your Style with Exclusive USF Bulls Varsity Crewneck Premium Heavyweight Fabric Officially Licensed Custom Applique Embroidery Original Upside Down Design Limited Edition | 1 of 50 Disclaimer: Our crewnecks are unisex and have a slightly slimmer fit. For men, we recommend ordering one size up for the best fit. Size Length Bust Sleeve XS/S 27 47 21.5 L/XL 29 52 22.5 XL/XXL 30.5 57 23.5 * inches
-  Updated: 2026-04-10T11:58:22Z
+  Updated: 2026-04-22T03:03:55Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20625,15 +20424,15 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   - [XS/S](https://varsity54.com/products/usf-varsity-crewneck?variant=52744249311550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/USFGreenEmbroideredCrewneckProductFront_58db77e6-61e0-4815-a583-f31e75290bc9.png?v=1765812368
-    Price: $88.00 USD
+    Price: $70.00 USD
   - [M/L](https://varsity54.com/products/usf-varsity-crewneck?variant=52744249344318)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/USFGreenEmbroideredCrewneckProductFront_58db77e6-61e0-4815-a583-f31e75290bc9.png?v=1765812368
-    Price: $88.00 USD
+    Price: $70.00 USD
   - [XL/XXL](https://varsity54.com/products/usf-varsity-crewneck?variant=52744249377086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/USFGreenEmbroideredCrewneckProductFront_58db77e6-61e0-4815-a583-f31e75290bc9.png?v=1765812368
-    Price: $88.00 USD
+    Price: $70.00 USD
 - [Iowa State Established Hoodie](https://varsity54.com/products/iowa-state-established-hoodie): Elevate Your Style with Our Limited-Edition Iowa State Cyclones Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
   Updated: 2026-04-10T11:58:22Z
   Vendor: UPSIDE
@@ -20661,7 +20460,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/IOWASTATEGoldEstablishedHoodieProduct.png?v=1765812368
     Price: $70.00 USD
 - [FGCU Varsity Hoodie](https://varsity54.com/products/fgcu-varsity-hoodie): Elevate Your Style with Our Exclusive FGCU Eagles Varsity Hoodie Premium Fabric Custom Embroidery Officially Licensed Original Upside Down Design LENGTH WIDTH SLEEVE XS/S 26 24 23.5 M/L 28.5 26 25 XL/XXL 30 28 26.5 * inches
-  Updated: 2026-04-14T10:47:07Z
+  Updated: 2026-04-23T02:58:10Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20705,7 +20504,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-red-front-6934372d1f0d6.jpg?v=1765812368
     Price: $80.00 USD
 - [Florida Atlantic Varsity Hoodie](https://varsity54.com/products/florida-atlantic-varsity-hoodie): Elevate Your Style with Our Exclusive Florida Atlantic Varsity Hoodie Premium Fabric Custom Embroidery Officially Licensed Original Upside Down Design LENGTH WIDTH SLEEVE XS/S 26 24 23.5 M/L 28.5 26 25 XL/XXL 30 28 26.5 * inches
-  Updated: 2026-04-15T00:04:37Z
+  Updated: 2026-04-17T12:33:59Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20741,7 +20540,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/IOWASTATERedVarsityHoodieProduct_9634a242-2043-4b5d-aa7d-db2e26547719.png?v=1765812368
     Price: $98.00 USD
 - [USF Mesh Shorts | Exclusive](https://varsity54.com/products/usf-mesh-shorts-exclusive): Elevate Your Style with Exclusive USF Bulls Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-10T12:22:56Z
+  Updated: 2026-04-20T15:34:09Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20823,7 +20622,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/KSTATEPurpleVarsityHoodieProduct.png?v=1765812368
     Price: $70.00 USD
 - [Tulane Varsity Hoodie](https://varsity54.com/products/tulane-varsity-hoodie): Elevate Your Style with Our Exclusive Tulane Varsity Hoodie Premium Fabric Custom Embroidery Officially Licensed Original Upside Down Design LENGTH WIDTH SLEEVE XS/S 26 24 23.5 M/L 28.5 26 25 XL/XXL 30 28 26.5 * inches
-  Updated: 2026-04-15T20:40:36Z
+  Updated: 2026-04-22T14:15:58Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20862,7 +20661,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $80.00 USD
 - [FIU Mesh Shorts | Exclusive](https://varsity54.com/products/fiu-mesh-shorts-exclusive): Elevate Your Style with Exclusive FIU Panthers Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-10T11:58:24Z
+  Updated: 2026-04-17T15:05:22Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20940,7 +20739,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/IOWASTATEGoldMeshShortsProductFront.png?v=1765812370
     Price: $80.00 USD
 - [Florida Atlantic Suede Hat](https://varsity54.com/products/florida-atlantic-suede-hat): Elevate Your Style with Our Limited-Edition Florida Atlantic Owls Hat Premium Suede Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:58:24Z
+  Updated: 2026-04-22T14:17:51Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -20991,7 +20790,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-black-back-692efb149aeda.jpg?v=1765812370
     Price: $58.00 USD
 - [FGCU Eagles Suede Hat](https://varsity54.com/products/fgcu-eagles-suede-hat): Elevate Your Style with Our Limited-Edition FGCU Eagles Hat Premium Suede Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-14T10:47:07Z
+  Updated: 2026-04-22T14:17:51Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21042,7 +20841,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/SOUTHFLORIDAGreenMeshShortsProductFront_c8c9cf1b-4b40-45b7-a917-42e92381fb11.png?v=1765812371
     Price: $60.00 USD
 - [Tampa Varsity Hoodie](https://varsity54.com/products/tampa-varsity-hoodie): Elevate Your Style with Our Exclusive Tampa Spartan Varsity Hoodie Premium Fabric Custom Embroidery Officially Licensed Original Upside Down Design LENGTH WIDTH SLEEVE XS/S 26 24 23.5 M/L 28.5 26 25 XL/XXL 30 28 26.5 * inches
-  Updated: 2026-04-14T14:15:51Z
+  Updated: 2026-04-21T22:47:01Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21108,7 +20907,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MADISONBlackMeshShortsProductFront_2526f126-870e-48bd-b89d-af5342172dda.png?v=1765812372
     Price: $70.00 USD
 - [JMU Essentials Oversized Tee](https://varsity54.com/products/jmu-essentials-oversized-tee): Elevate Your Style with Our Limited-Edition JMU Dukes Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-13T18:38:37Z
+  Updated: 2026-04-22T20:23:33Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21134,7 +20933,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-front-6935a7a759393.jpg?v=1765812371
     Price: $52.00 USD
 - [USF Essentials Oversized Tee](https://varsity54.com/products/usf-essentials-oversized-tee-1): Elevate Your Style with Our Limited-Edition USF Bulls Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-13T18:28:57Z
+  Updated: 2026-04-20T14:41:20Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21160,7 +20959,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-back-6930915c83f7b.jpg?v=1765812371
     Price: $65.00 USD
 - [USF Varsity Mesh Shorts](https://varsity54.com/products/usf-varsity-mesh-shorts): Elevate Your Style with Exclusive USF Bulls Embroidered Mesh Shorts Premium Mesh Fabric Custom Embroidery Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length XS/S 26-30 5 16 M/L 30-34 5.25 17 XL/XXL 34-38 5.5 18 * inches
-  Updated: 2026-04-10T11:58:27Z
+  Updated: 2026-04-19T14:44:03Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21289,7 +21088,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MADISONPurpleVarsityMeshShortsProductFront_d9390901-f372-4e66-bfb8-fda2fa3facb4.png?v=1765812372
     Price: $80.00 USD
 - [JMU Varsity Hoodie](https://varsity54.com/products/jmu-varsity-hoodie): Elevate Your Style with Our Exclusive JMU Dukes Varsity Hoodie Premium Fabric Custom Embroidery Officially Licensed Original Upside Down Design LENGTH WIDTH SLEEVE XS/S 26 24 23.5 M/L 28.5 26 25 XL/XXL 30 28 26.5 * inches
-  Updated: 2026-04-10T11:58:28Z
+  Updated: 2026-04-20T04:29:59Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21297,17 +21096,17 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   - [XS/S](https://varsity54.com/products/jmu-varsity-hoodie?variant=52744253964606)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/JAMESMADISONPurpleVarsityHoodieProductFront_1b18fb0f-9d49-4b31-9606-bf34028af583.png?v=1765812374
-    Price: $88.00 USD
+    Price: $98.00 USD
   - [M/L](https://varsity54.com/products/jmu-varsity-hoodie?variant=52744253997374)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/JAMESMADISONPurpleVarsityHoodieProductFront_1b18fb0f-9d49-4b31-9606-bf34028af583.png?v=1765812374
-    Price: $88.00 USD
+    Price: $98.00 USD
   - [XL/XXL](https://varsity54.com/products/jmu-varsity-hoodie?variant=52744254030142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/JAMESMADISONPurpleVarsityHoodieProductFront_1b18fb0f-9d49-4b31-9606-bf34028af583.png?v=1765812374
-    Price: $88.00 USD
+    Price: $98.00 USD
 - [Tulane Varsity Mesh Shorts](https://varsity54.com/products/tulane-varsity-mesh-shorts): Elevate Your Style with Exclusive Tulane Embroidered Mesh Shorts Premium Mesh Fabric Custom Embroidery Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length XS/S 26-30 5 16 M/L 30-34 5.25 17 XL/XXL 34-38 5.5 18 * inches
-  Updated: 2026-04-15T15:55:17Z
+  Updated: 2026-04-23T01:49:23Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21351,7 +21150,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-white-front-6939ec2fd3b73.jpg?v=1765812372
     Price: $70.00 USD
 - [George Mason Varsity Hoodie](https://varsity54.com/products/george-mason-varsity-hoodie): Elevate Your Style with Our Exclusive George Mason Varsity Hoodie Premium Fabric Custom Embroidery Officially Licensed Original Upside Down Design LENGTH WIDTH SLEEVE XS/S 26 24 23.5 M/L 28.5 26 25 XL/XXL 30 28 26.5 * inches
-  Updated: 2026-04-10T11:58:29Z
+  Updated: 2026-04-21T03:40:55Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21369,7 +21168,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/GEORGEMASONGreenVarsityHoodieProductFront.png?v=1765812374
     Price: $88.00 USD
 - [Tulane Essentials Hoodie](https://varsity54.com/products/tulane-essentials-hoodie): Elevate Your Style with Our Limited-Edition Tulane University Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-15T15:55:18Z
+  Updated: 2026-04-17T23:27:17Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21395,7 +21194,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-carolina-blue-back-693f83e7e5750.jpg?v=1765812372
     Price: $75.00 USD
 - [Tulane Mesh Shorts | Exclusive](https://varsity54.com/products/tulane-mesh-shorts-exclusive): Elevate Your Style with Exclusive Tulane Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-12T15:29:43Z
+  Updated: 2026-04-21T21:29:55Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21448,7 +21247,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $120.00 USD
 - [USF Bulls Essentials Hoodie](https://varsity54.com/products/usf-bulls-essentials-hoodie): Elevate Your Style with Our Limited-Edition USF Bulls Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-10T11:58:30Z
+  Updated: 2026-04-22T14:06:44Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21474,7 +21273,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-black-back-692f31c302f5b.jpg?v=1765812373
     Price: $70.00 USD
 - [Tulane Mesh Shorts | Women](https://varsity54.com/products/tulane-mesh-shorts-women): Elevate Your Style with Limited Edition Tulane Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
-  Updated: 2026-04-16T02:36:57Z
+  Updated: 2026-04-22T12:49:56Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21496,7 +21295,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/TULANEGreenWomenShortsProductBack.png?v=1765812373
     Price: $50.00 USD
 - [Tulane x Upside Hoodie](https://varsity54.com/products/tulane-x-upside-hoodie): Elevate Your Style with Our Limited-Edition Tulane University Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-04-10T11:58:30Z
+  Updated: 2026-04-22T03:53:53Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21522,7 +21321,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-forest-green-front-692483e05a39e.jpg?v=1765812373
     Price: $70.00 USD
 - [LSU Tigers Camo Hat](https://varsity54.com/products/lsu-tigers-camo-hat): Elevate Your Style with Our Limited-Edition LSU Tigers Camo Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-15T22:33:22Z
+  Updated: 2026-04-22T14:17:52Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21544,7 +21343,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $70.00 USD
 - [LSU Tigers Mesh Shorts](https://varsity54.com/products/lsu-tigers-mesh-shorts): Elevate Your Style with Exclusive LSU Tigers Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-15T05:39:37Z
+  Updated: 2026-04-19T21:41:02Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21614,7 +21413,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MADISONJMUPurpleWomenShortsV4ProductMockBack.png?v=1765812374
     Price: $50.00 USD
 - [FIU Mesh Shorts | Women](https://varsity54.com/products/fiu-mesh-shorts-women): Elevate Your Style with Limited Edition FIU Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our women shorts run small. For a perfect fit, we recommend sizing up. Size Waist Inseam Length XS 26-28 3 12 S 26-28 3.5 12.5 M 28-30 3.5 13 L 30-32 3.5 13.5 * inches
-  Updated: 2026-04-14T14:27:39Z
+  Updated: 2026-04-20T02:49:41Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21662,7 +21461,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-black-back-69359f1e75cbe.jpg?v=1765812375
     Price: $65.00 USD
 - [LSU Essentials Oversized Tee](https://varsity54.com/products/lsu-essentials-oversized-tee): Elevate Your Style with Our Limited-Edition LSU Tigers Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-15T15:56:27Z
+  Updated: 2026-04-19T19:42:27Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21722,14 +21521,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $65.00 USD
 - [LSU Tigers Suede Hat](https://varsity54.com/products/lsu-tigers-suede-hat): Elevate Your Style with Our Limited-Edition LSU Tigers Hat Premium Suede Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:58:32Z
+  Updated: 2026-04-22T14:17:53Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/TIGERSLSUPurpleSuedeHatProductRight_e941a30b-7b82-4149-ae5b-ef526985eb4c.png?v=1765812375
   Price: $50.00 USD
 - [LSU Mesh Shorts | Exclusive](https://varsity54.com/products/lsu-mesh-shorts-exclusive): Elevate Your Style with Exclusive LSU Tigers Mesh Shorts Premium Mesh Fabric Officially Licensed Original Upside Down Design Limited Edition | 1 of 50 Size Waist Inseam Length S 28-30 5 16 M 30-32 5.25 17 L 32-34 5.5 18 XL 34-36 6 19 * inches
-  Updated: 2026-04-13T23:56:29Z
+  Updated: 2026-04-21T01:14:08Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21793,12 +21592,12 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-white-back-6925e6fe33172.jpg?v=1765812376
     Price: $52.00 USD
 - [JMU Dukes Hat](https://varsity54.com/products/jmu-dukes-hat): Elevate Your Style with Our Limited-Edition JMU Dukes Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:58:33Z
+  Updated: 2026-04-22T14:17:53Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MADISONJMUWhitePurpleHatProductMockFront_327e7d4d-0e73-47d9-9487-cd1f51d5d9a3.png?v=1765812391
-  Price: $38.00 USD
+  Price: $45.00 USD
 - [LSU x Upside Hoodie](https://varsity54.com/products/lsu-x-upside-hoodie-2): Elevate Your Style with Our Limited-Edition LSU Tigers Hoodie Premium Fabric Officially Licensed Exclusive Design Disclaimer: Our hoodies run small. For a perfect fit, we recommend sizing up. LENGTH (inches) WIDTH (inches) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
   Updated: 2026-04-10T11:58:33Z
   Vendor: UPSIDE
@@ -21852,7 +21651,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/unisex-heavy-blend-hoodie-black-front-6927628ecb5c0.jpg?v=1765812377
     Price: $70.00 USD
 - [LSU Tigers Hat](https://varsity54.com/products/lsu-tigers-hat): Elevate Your Style with Our Limited-Edition LSU Tigers Hat Premium Fabric Officially Licensed Original Upside Down Design Custom Embroidery
-  Updated: 2026-04-10T11:58:34Z
+  Updated: 2026-04-22T14:17:53Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21946,7 +21745,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/TIGERSLSUPurpleWomenShortsProductBackNew_6c0257c6-4f5c-4c6c-b6b5-41dd531c88dd.png?v=1765812379
     Price: $50.00 USD
 - [LSU Essentials Oversized Tee](https://varsity54.com/products/lsu-essentials-oversized-tee-1): Elevate Your Style with Our Limited-Edition LSU Tigers Oversized Tee Premium Fabric Officially Licensed Original Upside Down Design Exclusive | 1 of 50 Disclaimer: Our oversized tees run about one size larger than standard. Size down one for a more regular fit. LENGTH (inches) CHEST (inches) S 28 ¼ 34-37 M 29 ¼ 38-41 L 30 ¼ 42-45 XL 31 ¼ 46-49 2XL 32 ½ 50-53
-  Updated: 2026-04-15T05:39:49Z
+  Updated: 2026-04-18T00:29:39Z
   Vendor: UPSIDE
   Product Type: 
   Availability: Available
@@ -21972,2905 +21771,2870 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/mens-box-tee-black-back-6925db918d7f8.jpg?v=1765812378
     Price: $70.00 USD
 - [NCAA University of Florida Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-university-of-florida-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Florida Gators cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the University of Florida Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-14T18:28:27Z
+  Updated: 2026-04-22T18:28:31Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UFL-CT_37bb48b3-aa82-4d62-b7dc-89e2d34dbe2d.jpg?v=1765820760
   Price: $115.00 USD
 - [NCAA Penn State University Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/ncaa-penn-state-university-cufflinks-and-tie-clip-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Penn State Nittany Lions cufflinks and a matching tie clip in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the face-paint but wants to show where his loyalty lies, upgrade your style with the Penn State University Cufflinks and Tie Clip Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-14T14:11:47Z
+  Updated: 2026-04-21T23:50:06Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PSU-CT_eeb07a10-38be-48ea-8c13-415a769c8fcb.jpg?v=1765820760
   Price: $115.00 USD
 - [NCAA University of Oklahoma Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-university-of-oklahoma-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Oklahoma Sooners cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the University of Oklahoma Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:35Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OU-CT.jpg?v=1765820760
   Price: $115.00 USD
 - [MLB New York Mets Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/mlb-new-york-mets-cufflinks-and-tie-clip-gift-set): The perfect gift for the stylish baseball fan, the officially licensed New York Mets Cufflinks and Tie Clip Gift Set includes a pair cufflinks and a matching tie bar with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your New York Mets. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:58:35Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-METS-CT.jpg?v=1765820761
   Price: $125.00 USD
 - [NFL Dallas Cowboys Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/nfl-dallas-cowboys-cufflinks-and-tie-clip-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Dallas Cowboys cufflinks and a matching tie clip. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Dallas Cowboys Cufflinks and Tie Clip Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-11T02:11:56Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DAL-CT_5a7d81a2-4fbe-44b3-a66e-ec06a95f0bef.jpg?v=1765820760
   Price: $115.00 USD
 - [NFL New York Giants Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-new-york-giants-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed New York Giants cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the New York Giants Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:36Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYG-CT_c31d445f-5507-4314-890a-344935e2d4b5.jpg?v=1765820760
   Price: $115.00 USD
 - [NFL Cleveland Browns Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-cleveland-browns-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Cleveland Browns cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Cleveland Browns Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:36Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLE-CT.jpg?v=1765820767
   Price: $115.00 USD
 - [NHL Nashville Predators Cufflinks](https://varsity54.com/products/nhl-nashville-predators-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Nashville Predators Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Nashville Predators accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:58:36Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PRED-SL.jpg?v=1765820767
   Price: $49.00 USD
 - [NCAA Texas A&M Aggies Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-texas-a-m-aggies-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Texas A&M Aggies cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the Texas A&M Aggies Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:36Z
+  Updated: 2026-04-19T22:26:08Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TAMU-CT.jpg?v=1765820766
   Price: $115.00 USD
 - [NCAA LSU Tigers Throwback Cufflinks](https://varsity54.com/products/ncaa-lsu-tigers-throwback-cufflinks): Represent your alma mater with the Vintage LSU Tigers Cufflinks, featuring the vintage logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university's vintage logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, support your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:36Z
+  Updated: 2026-04-17T14:11:50Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VLSU-SL.jpg?v=1765820766
   Price: $49.00 USD
 - [NCAA LSU Tiger's Eye Cufflinks](https://varsity54.com/products/ncaa-lsu-tigers-eye-cufflinks): Represent your alma mater with the LSU Tiger's Eye Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-12T17:16:49Z
+  Updated: 2026-04-21T01:19:32Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LSU-TE.jpg?v=1765820767
   Price: $49.00 USD
 - [NCAA University of Miami Hurricanes Throwback Cufflinks](https://varsity54.com/products/ncaa-university-of-miami-hurricanes-throwback-cufflinks): Represent your alma mater with the Vintage University of Miami Hurricanes Cufflinks, featuring the vintage logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university's vintage logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, support your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:37Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VMIA-SL.jpg?v=1765820770
   Price: $49.00 USD
 - [NCAA Auburn University Tigers Throwback Cufflinks](https://varsity54.com/products/ncaa-auburn-university-tigers-throwback-cufflinks): Represent your alma mater with the Vintage Auburn University Tigers Cufflinks, featuring the vintage logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university's vintage logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, support your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:37Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VAUB-SL.jpg?v=1765820771
   Price: $49.00 USD
 - [NCAA Washington State Cougars Cufflinks](https://varsity54.com/products/ncaa-washington-state-cougars-cufflinks): Represent your alma mater with the Washington State Cougars Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:37Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WSC-SL.jpg?v=1765820771
   Price: $49.00 USD
 - [MLB Kansas City Royals Cufflinks](https://varsity54.com/products/mlb-kansas-city-royals-cufflinks): Rep the Kansas City Royals during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-10T11:58:37Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KCR2-SL_d4e8fb55-5dde-4f5a-b60d-fe1de2223d7c.jpg?v=1765820770
   Price: $49.00 USD
 - [NHL Buffalo Sabres Cufflinks](https://varsity54.com/products/nhl-buffalo-sabres-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Buffalo Sabres Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Buffalo Sabres accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-15T19:19:37Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SAB2-SL_624c5d72-b0b7-47ea-a6f6-c10f0d61c252.jpg?v=1765820771
   Price: $49.00 USD
 - [MLB Toronto Blue Jays Cufflinks](https://varsity54.com/products/mlb-toronto-blue-jays-cufflinks): Rep the Toronto Blue Jays during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-10T11:58:38Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BJS2-SL.jpg?v=1765820770
   Price: $49.00 USD
 - [NCAA University of Alabama Lapel Pin](https://varsity54.com/products/ncaa-university-of-alabama-lapel-pin): If you are a fashionable fan of the Alabama Crimson Tide, upgrade your ensemble with the officially licensed University of Alabama Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-15T13:16:17Z
+  Updated: 2026-04-21T07:18:25Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ALA-LP.jpg?v=1765820771
   Price: $25.00 USD
 - [NBA Golden State Warriors Cufflinks](https://varsity54.com/products/nba-golden-state-warriors-cufflinks): Whether you are courtside or watching the game at your favorite sports bar, the Golden State Warriors Cufflinks are sure to be a slam dunk for any occasion. Add some action to your french cuffs and support your favorite NBA team with officially licensed basketball cufflinks. Featuring the official logo of the Golden State Warriors in enamel on a silver tone metal setting, these cufflinks make a great gift for any fashionable fan. Presented in official NBA gift packaging with an interior designed to mimic the texture of a real basketball.
-  Updated: 2026-04-10T11:58:38Z
+  Updated: 2026-04-17T14:16:05Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GSW-SL_d4449dc7-1874-4b87-b324-caa8eb0d86be.jpg?v=1765820770
   Price: $24.50 USD
 - [NBA Houston Rockets Cufflinks](https://varsity54.com/products/nba-houston-rockets-cufflinks): Whether you are courtside or watching the game at your favorite sports bar, the Houston Rockets Cufflinks are sure to be a slam dunk for any occasion. Add some action to your french cuffs and support your favorite NBA team with officially licensed basketball cufflinks. Featuring the official logo of the Houston Rockets in enamel on a silver tone metal setting, these cufflinks make a great gift for any fashionable fan. Presented in official NBA gift packaging with an interior designed to mimic the texture of a real basketball.
-  Updated: 2026-04-10T11:58:38Z
+  Updated: 2026-04-17T14:16:06Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-HROC-SL_1ac1b74a-b85c-412c-b23f-1049298922c0.jpg?v=1765820771
   Price: $24.50 USD
-- [NFL Seattle Seahawks Cufflinks](https://varsity54.com/products/nfl-seattle-seahawks-cufflinks): From first downs to touchdowns, sport the Seattle Seahawks Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Seattle Seahawks infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:58:39Z
-  Vendor: Cufflinks.com
-  Product Type: Cufflinks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSH-SL.jpg?v=1765820771
-  Price: $49.00 USD
 - [NCAA University of Arkansas Razorbacks Lapel Pin](https://varsity54.com/products/ncaa-university-of-arkansas-razorbacks-lapel-pin): If you are a fashionable fan of the Arkansas Razorbacks, upgrade your ensemble with the officially licensed University of Arkansas Razorbacks Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:39Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ARK-LP.jpg?v=1765820771
   Price: $25.00 USD
 - [MLB Toronto Blue Jays Tie Bar](https://varsity54.com/products/mlb-toronto-blue-jays-tie-bar): Slide into home plate with exceptional style and support your favorite MLB team with the Toronto Blue Jays Tie Bar. Featuring the official logo of the Toronto Blue Jays on the center of a polished silver tie bar, show your friends and colleagues where your allegiance lies without breaking the dress code. Officially licensed MLB tie bar.
-  Updated: 2026-04-10T11:58:39Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BJS2-TB.jpg?v=1765820771
   Price: $39.00 USD
 - [NCAA University of Georgia Bulldogs Lapel Pin](https://varsity54.com/products/ncaa-university-of-georgia-bulldogs-lapel-pin): If you are a fashionable fan of the Georgia Bulldogs, upgrade your ensemble with the officially licensed University of Georgia Bulldogs Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-13T14:19:24Z
+  Updated: 2026-04-18T12:14:57Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GEO-LP.jpg?v=1765820771
   Price: $25.00 USD
 - [NCAA University of Florida Gators Lapel Pin](https://varsity54.com/products/ncaa-university-of-florida-gators-lapel-pin): If you are a fashionable fan of the Florida Gators, upgrade your ensemble with the officially licensed University of Florida Gators Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:40Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UFL-LP.jpg?v=1765820771
   Price: $25.00 USD
 - [NCAA University of Alabama Houndstooth Cufflinks](https://varsity54.com/products/ncaa-university-of-alabama-houndstooth-cufflinks): Represent your alma mater with the University of Alabama Houndstooth Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the Alabama A filled with a black and white enamel houndstooth pattern. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-14T21:26:07Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AHND-SL.jpg?v=1765820771
   Price: $49.00 USD
 - [MLB Toronto Blue Jays Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/mlb-toronto-blue-jays-cufflinks-and-tie-bar-gift-set): The perfect gift for the stylish baseball fan, the officially licensed Toronto Blue Jays Cufflinks and Tie Bar Gift Set includes a pair cufflinks and a matching tie bar with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your Toronto Blue Jays. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:58:40Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BJS2-CT_4237c31b-dd32-4ed9-9408-16154f830993.jpg?v=1765820771
   Price: $115.00 USD
 - [NCAA University of Florida Throwback Cufflinks](https://varsity54.com/products/ncaa-university-of-florida-throwback-cufflinks): Represent your alma mater with the Vintage University of Florida Cufflinks, featuring the vintage logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university's vintage logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, support your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:40Z
+  Updated: 2026-04-18T00:18:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VUFL-SL_8c597c1e-51eb-4c8e-b114-2aa6716d34f8.jpg?v=1765820771
   Price: $49.00 USD
 - [NCAA TCU Horned Frog Throwback Cufflinks](https://varsity54.com/products/ncaa-tcu-horned-frog-throwback-cufflinks): Represent your alma mater with the Vintage TCU Horned Frog Cufflinks, featuring the vintage logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the Horned Frog in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:41Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VTCU-SL.jpg?v=1765820771
   Price: $49.00 USD
 - [MLB New York Mets Baseball Cufflinks](https://varsity54.com/products/mlb-new-york-mets-baseball-cufflinks): Rep the New York Mets during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-14T12:14:07Z
+  Updated: 2026-04-21T02:16:57Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYMB-SL.jpg?v=1765820771
   Price: $49.00 USD
 - [NFL Miami Dolphins Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/nfl-miami-dolphins-cufflinks-and-tie-clip-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Miami Dolphins cufflinks and a matching tie clip. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Miami Dolphins Cufflinks and Tie Clip Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:41Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MDOL-CT_0e011081-179d-4021-9a90-554f0fff695e.jpg?v=1765820772
   Price: $115.00 USD
 - [NHL Dallas Stars Cufflinks](https://varsity54.com/products/nhl-dallas-stars-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with our Dallas Stars Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed NHL cufflinks will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:58:41Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DALS-SL_39134e1d-d87e-47dd-9b9f-8d3c7e9b4145.jpg?v=1765820771
   Price: $49.00 USD
 - [NCAA Clemson University Tigers Tie Bar](https://varsity54.com/products/ncaa-clemson-university-tigers-tie-bar): Be the champion of style and accessorize your tie with the Clemson University Tigers Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-15T21:16:17Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLM-TB.jpg?v=1765820771
   Price: $39.00 USD
 - [MLB Houston Astros Cufflinks](https://varsity54.com/products/mlb-houston-astros-cufflinks): Rep the Houston Astros during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-14T20:14:56Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-HOUA-SL.jpg?v=1765820771
   Price: $49.00 USD
 - [NFL Miami Dolphins Cufflinks](https://varsity54.com/products/nfl-miami-dolphins-cufflinks): From first downs to touchdowns, sport the Miami Dolphins Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Miami Dolphins infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:42Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MDOL-SL_2fc3f23a-1330-49af-b6a1-19ee73f27da7.jpg?v=1765820772
   Price: $49.00 USD
 - [NFL Minnesota Vikings Cufflinks](https://varsity54.com/products/nfl-minnesota-vikings-cufflinks): From first downs to touchdowns, sport our officially licensed Minnesota Vikings Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Minnesota Vikings infiltrate your wardrobe in the most dapper way. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability.
-  Updated: 2026-04-16T02:06:27Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MINV-SL.jpg?v=1765820771
   Price: $49.00 USD
 - [NCAA Harvard University Cufflinks](https://varsity54.com/products/ncaa-harvard-university-cufflinks): Represent your alma mater with our Harvard University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:42Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-HARV-SL_2de9e0ca-1b62-4147-ba0d-2e20672a357e.jpg?v=1765820774
   Price: $49.00 USD
 - [NFL Jacksonville Jaguars Black Cufflinks](https://varsity54.com/products/nfl-jacksonville-jaguars-black-cufflinks): From first downs to touchdowns, sport the Jacksonville Jaguars Black Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a gunmetal plated setting, offering you a unique way to show your team spirit. Let your devotion to the Jacksonville Jaguars infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-16T00:58:37Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-JAG-SL_26e72526-35f1-45ec-b1a5-3e0059a4563e.jpg?v=1765820774
   Price: $49.00 USD
 - [NCAA University of Michigan Tie Bar](https://varsity54.com/products/ncaa-university-of-michigan-tie-bar): Be the champion of style and accessorize your tie with the University of Michigan Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:58:42Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UMW-TB_4ad2bb23-d1b8-41e3-a104-50d4e00f61ce.jpg?v=1765820774
   Price: $39.00 USD
 - [NFL Minnesota Vikings Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/nfl-minnesota-vikings-cufflinks-and-tie-clip-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Minnesota Vikings cufflinks and a matching tie clip. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Minnesota Vikings Cufflinks and Tie Clip Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:43Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MINV-CT_8a8c7d44-812d-4f29-acda-889be929a787.jpg?v=1765820774
   Price: $115.00 USD
 - [NCAA University of Michigan Wolverines Lapel Pin](https://varsity54.com/products/ncaa-university-of-michigan-wolverines-lapel-pin): If you are a fashionable fan of the Michigan Wolverines, upgrade your ensemble with the officially licensed University of Michigan Wolverines Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-15T16:19:28Z
+  Updated: 2026-04-21T20:17:38Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UMW-LP.jpg?v=1765820774
   Price: $25.00 USD
 - [NCAA University of Michigan Wolverines Cufflinks](https://varsity54.com/products/ncaa-university-of-michigan-wolverines-cufflinks): Represent your alma mater with the University of Michigan Wolverines Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:43Z
+  Updated: 2026-04-21T14:16:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UMW-SL.jpg?v=1765820774
   Price: $49.00 USD
 - [NFL Denver Broncos Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-denver-broncos-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Denver Broncos cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Denver Broncos Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:43Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DEN-CT.jpg?v=1765820774
   Price: $125.00 USD
 - [MLB Houston Astros Tie Bar](https://varsity54.com/products/mlb-houston-astros-tie-bar): Slide into home plate with exceptional style and support your favorite MLB team with the Houston Astros Tie Bar. Featuring the official logo of the Houston Astros on the center of a polished silver tie bar, show your friends and colleagues where your allegiance lies without breaking the dress code. Officially licensed MLB tie bar.
-  Updated: 2026-04-10T11:58:43Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-HOUA-TB.jpg?v=1765820773
   Price: $39.00 USD
 - [NCAA North Carolina State Wolfpack Cufflinks](https://varsity54.com/products/ncaa-north-carolina-state-wolfpack-cufflinks): Represent your alma mater with our officially licensed North Carolina State Wolfpack Cufflinks. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability.
-  Updated: 2026-04-10T11:58:44Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NCSW-SL.jpg?v=1765820774
   Price: $49.00 USD
 - [NCAA University of Michigan Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-university-of-michigan-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Michigan Wolverines cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the University of Michigan Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:44Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UMW-CT_c02a7d05-ddf9-4e53-9e9c-200fb184ec9d.jpg?v=1765820774
   Price: $115.00 USD
 - [NFL New Orleans Saints Lapel Pin](https://varsity54.com/products/nfl-new-orleans-saints-lapel-pin): Show your team pride with the officially licensed New Orleans Saints Lapel Pin on your lapel. Featuring the New Orleans Saints team logo in enamel on silver tone plated metal, sport this NFL pin to support your football team any day of the week without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:44Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NOS-LP_469f8ee8-0ce6-4a4e-b2a4-e1cb963b363d.jpg?v=1765820775
   Price: $25.00 USD
 - [NCAA Michigan State Spartans Lapel Pin](https://varsity54.com/products/ncaa-michigan-state-spartans-lapel-pin): If you are a fashionable fan of the Michigan State Spartans, upgrade your ensemble with the officially licensed Michigan State Spartans Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-14T21:18:47Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MSU-LP.jpg?v=1765820775
   Price: $25.00 USD
 - [NCAA Penn State University Nittany Lions Lapel Pin](https://varsity54.com/products/ncaa-penn-state-university-nittany-lions-lapel-pin): If you are a fashionable fan of the Penn State Nittany Lions, upgrade your ensemble with the officially licensed Penn State University Nittany Lions Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:44Z
+  Updated: 2026-04-22T05:14:37Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PEN-LP.jpg?v=1765820775
   Price: $25.00 USD
 - [NHL Boston Bruins Lapel Pin](https://varsity54.com/products/nhl-boston-bruins-lapel-pin): If you are a loyal fan of the Boston Bruins with a sense of style, sport the officially licensed Boston Bruins Lapel Pin on your lapel. Featuring the official team logo in enamel on silver tone plated metal, you can don this NHL pin any day of the week to support your favorite hockey team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NHL
-  Updated: 2026-04-10T11:58:45Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BRU-LP.jpg?v=1765820775
   Price: $25.00 USD
 - [MLB Houston Astros Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/mlb-houston-astros-cufflinks-and-tie-bar-gift-set): The perfect gift for the stylish baseball fan, the officially licensed Houston Astros Cufflinks and Tie Bar Gift Set includes a pair cufflinks and a matching tie bar with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your Houston Astros. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:58:45Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-HOUA-CT.jpg?v=1765820774
   Price: $115.00 USD
 - [NHL Chicago Blackhawks Lapel Pin](https://varsity54.com/products/nhl-chicago-blackhawks-lapel-pin): If you are a loyal fan of the Chicago Blackhawks with a sense of style, sport the officially licensed Chicago Blackhawks Lapel Pin on your lapel. Featuring the official team logo in enamel on silver tone plated metal, you can don this NHL pin any day of the week to support your favorite hockey team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NHL
-  Updated: 2026-04-10T11:58:45Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BHK-LP_f1ede4b8-782f-430f-9ce6-8d79044bbdd8.jpg?v=1765820775
   Price: $25.00 USD
 - [NCAA West Virginia Mountaineers Lapel Pin](https://varsity54.com/products/ncaa-west-virginia-mountaineers-lapel-pin): If you are a fashionable fan of the West Virginia Mountaineers, upgrade your ensemble with the officially licensed West Virginia Mountaineers Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:45Z
+  Updated: 2026-04-21T14:17:09Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WVU-LP.jpg?v=1765820774
   Price: $25.00 USD
 - [NHL Toronto Maple Leafs Throwback Cufflinks](https://varsity54.com/products/nhl-toronto-maple-leafs-throwback-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Vintage Toronto Maple Leafs Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Toronto Maple Leafs accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:58:45Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TORV-SL.jpg?v=1765820774
   Price: $49.00 USD
 - [NCAA Cornell University Cufflinks](https://varsity54.com/products/ncaa-cornell-university-cufflinks): Cornell University's majestic school crest is proudly displayed in a silver tone plated setting and brilliant red enamel. Each pair is shipped in an officially licensed NCAA box that will make it the perfect gift no matter the occasion. Celebrate the rich history of one of the country's best universities. Go Big Red!
-  Updated: 2026-04-14T06:15:58Z
+  Updated: 2026-04-20T18:17:12Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CORN-SL.jpg?v=1765820775
   Price: $49.00 USD
 - [NCAA Clemson University Tigers Lapel Pin](https://varsity54.com/products/ncaa-clemson-university-tigers-lapel-pin): If you are a fashionable fan of the Clemson Tigers, upgrade your ensemble with the officially licensed Clemson University Tigers Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:46Z
+  Updated: 2026-04-20T15:21:56Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLM-LP.jpg?v=1765820775
   Price: $25.00 USD
 - [NFL Philadelphia Eagles Lapel Pin](https://varsity54.com/products/nfl-philadelphia-eagles-lapel-pin): Show your team pride with the officially licensed Philadelphia Eagles Lapel Pin on your lapel. Featuring the Philadelphia Eagles team logo in enamel on silver tone plated metal, sport this NFL pin to support your football team any day of the week without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NFL.
-  Updated: 2026-04-13T00:15:57Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PHI-LP.jpg?v=1765820774
   Price: $25.00 USD
 - [NHL Detroit Red Wings Lapel Pin](https://varsity54.com/products/nhl-detroit-red-wings-lapel-pin): If you are a loyal fan of the Detroit Red Wings with a sense of style, sport the officially licensed Detroit Red Wings Lapel Pin on your lapel. Featuring the official team logo in enamel on silver tone plated metal, you can don this NHL pin any day of the week to support your favorite hockey team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NHL
-  Updated: 2026-04-10T11:58:46Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DRW-LP_635575bb-c4fc-4e9a-81f3-78cffcd216e2.jpg?v=1765820775
   Price: $25.00 USD
 - [NHL Toronto Maple Leafs Lapel Pin](https://varsity54.com/products/nhl-toronto-maple-leafs-lapel-pin): If you are a loyal fan of the Toronto Maple Leafs with a sense of style, sport the officially licensed Toronto Maple Leafs Lapel Pin on your lapel. Featuring the official team logo in enamel on silver tone plated metal, you can don this NHL pin any day of the week to support your favorite hockey team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NHL
-  Updated: 2026-04-10T11:58:46Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TOR-LP.jpg?v=1765820774
   Price: $25.00 USD
 - [NCAA LSU Tiger's Eye Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-lsu-tigers-eye-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Louisiana State Tigers cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the LSU Tiger's Eye Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:46Z
+  Updated: 2026-04-21T00:34:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LSU2-CT_e1b56bbb-7b3c-4f36-a451-1fc8ce481963.jpg?v=1765820774
   Price: $115.00 USD
 - [NCAA Florida State Seminole Head Cufflinks](https://varsity54.com/products/ncaa-florida-state-seminole-head-cufflinks): Represent your alma mater with the Florida State Seminole Head Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:46Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-FLSS-SL.jpg?v=1765820775
   Price: $49.00 USD
 - [NCAA LSU Tiger's Eye Tie Bar](https://varsity54.com/products/ncaa-lsu-tigers-eye-tie-bar): Be the champion of style and accessorize your tie with the LSU Tiger's Eye Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:58:47Z
+  Updated: 2026-04-21T01:20:30Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LSU2-TB.jpg?v=1765820775
   Price: $39.00 USD
 - [NCAA University of Michigan Wolverines Cushion Money Clip](https://varsity54.com/products/ncaa-university-of-michigan-wolverines-cushion-money-clip): Keep a firm hold on your cash while repping your favorite college team with the University of Michigan Wolverines Cushion Money Clip. A modern update to your classic money clip, this officially licensed NCAA accessory displays the Michigan Wolverines logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed NCAA money clip.
-  Updated: 2026-04-10T11:58:47Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UMW-MC2.jpg?v=1765820775
   Price: $49.00 USD
 - [NHL Pittsburgh Penguins Cufflinks](https://varsity54.com/products/nhl-pittsburgh-penguins-cufflinks): When Mario Lemieux saved the team, rethought the skating penguin and tutored Sid the Kid, he brought the Penguins back from extinction. Now the Pittsburgh Penguins are one of the most electrifying teams on skates. Be the most electrifying person in the office with the Pittsburgh Penguins Cufflinks, featuring the team logo in detailed enamel on a silver tone plated metal cufflink. Officially licensed NHL cufflinks.
-  Updated: 2026-04-10T11:58:47Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PPNG2-SL.jpg?v=1765820775
   Price: $49.00 USD
 - [NCAA Gonzaga University Bulldogs Cufflinks](https://varsity54.com/products/ncaa-gonzaga-university-bulldogs-cufflinks): Celebrate the university and their incredible basketball team with the Gonzaga Bulldogs Cufflinks, made of silver-tone plated base metal with enamel details. In the 2017 March Madness tournament, the Gonzaga University Bulldogs made it to the Final Four for the first time in the basketball team's history. The men's Zags team triumphed against the South Carolina Gamecocks in their first-ever Final Four match-up, but were defeated in the Finals by the UNC Tarheels. Support your underdogs in style with officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:48Z
+  Updated: 2026-04-17T14:11:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GNZGA-SL.jpg?v=1765820775
   Price: $49.00 USD
 - [MLB New York Yankees Cushion Money Clip](https://varsity54.com/products/mlb-new-york-yankees-cushion-money-clip): If your team loyalty knows no bounds, take your favorite MLB team with you wherever you go with the New York Yankees Cushion Money Clip. A modern update to your classic money clip, this officially licensed MLB accessory displays the New York Yankees logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed MLB money clip.
-  Updated: 2026-04-10T18:18:47Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYY-MC2_569a13cd-837b-43b7-a6a9-f773356e7076.jpg?v=1765820775
   Price: $49.00 USD
 - [MLB LA Dodgers Cushion Money Clip](https://varsity54.com/products/mlb-la-dodgers-cushion-money-clip): If your team loyalty knows no bounds, take your favorite MLB team with you wherever you go with the LA Dodgers Cushion Money Clip. A modern update to your classic money clip, this officially licensed MLB accessory displays the Los Angeles Dodgers logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed MLB money clip.
-  Updated: 2026-04-14T12:16:47Z
+  Updated: 2026-04-19T23:19:04Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LAD-MC2.jpg?v=1765820775
   Price: $49.00 USD
 - [NCAA Notre Dame University Fighting Leprechaun Cufflinks](https://varsity54.com/products/ncaa-notre-dame-university-fighting-leprechaun-cufflinks): Represent your alma mater with the Notre Dame University Fighting Leprechaun Cufflinks, featuring the official mascot of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university mascot in silver tone plated base metal with enamel details. The fighting leprechaun has been the official mascot of Notre Dame University since 1965. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-15T02:43:26Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NDFL3-SL.jpg?v=1765820776
   Price: $125.00 USD
 - [NCAA Xavier University Musketeers Cufflinks](https://varsity54.com/products/ncaa-xavier-university-musketeers-cufflinks): Represent your alma mater with the Xavier University Musketeers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:49Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-XVR-SL.jpg?v=1765820776
   Price: $49.00 USD
 - [NCAA University of Kentucky Wildcats Tie Bar](https://varsity54.com/products/ncaa-university-of-kentucky-wildcats-tie-bar): Be the champion of style and accessorize your tie with the Kentucky Wildcats Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:58:49Z
+  Updated: 2026-04-20T10:19:07Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UKT2-TB.jpg?v=1765820776
   Price: $39.00 USD
 - [NCAA Nebraska Huskers Cufflinks](https://varsity54.com/products/ncaa-nebraska-huskers-cufflinks): Represent your alma mater with the University of Nebraska Cornhuskers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:49Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NCH2-SL.jpg?v=1765820776
   Price: $49.00 USD
 - [NCAA University of South Dakota Cufflinks](https://varsity54.com/products/ncaa-university-of-south-dakota-cufflinks): Represent your alma mater with the University of South Dakota, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-13T14:26:30Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-USD-SL.jpg?v=1765820777
   Price: $49.00 USD
 - [NFL Arizona Cardinals Cufflinks](https://varsity54.com/products/nfl-arizona-cardinals-cufflinks): From first downs to touchdowns, sport the Arizona Cardinals Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Arizona Cardinals infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:58:50Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PHO-SL.jpg?v=1765820779
   Price: $49.00 USD
 - [NBA Toronto Raptors Tie Bar](https://varsity54.com/products/nba-toronto-raptors-tie-bar): Whether you are courtside or watching the game at your favorite sports bar, the Toronto Raptors Tie Bar is sure to be a slam dunk for any occasion. Featuring the official logo of the Toronto Raptors in enamel on a silver tone metal, this tie bar makes a great gift for any fashionable fan. Officially licensed NBA tie bar presented in official NBA gift packaging.
-  Updated: 2026-04-10T11:58:50Z
+  Updated: 2026-04-17T14:16:06Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RAP2-TB.jpg?v=1765820780
   Price: $19.50 USD
 - [NBA Toronto Raptors Cufflinks](https://varsity54.com/products/nba-toronto-raptors-cufflinks): Whether you are courtside or watching the game at your favorite sports bar, the Toronto Raptors Cufflinks are sure to be a slam dunk for any occasion. Add some action to your french cuffs and support your favorite NBA team with officially licensed basketball cufflinks. Featuring the official logo of the Toronto Raptors in enamel on a silver tone metal setting, these cufflinks make a great gift for any fashionable fan. Presented in official NBA gift packaging with an interior designed to mimic the texture of a real basketball.
-  Updated: 2026-04-10T11:58:50Z
+  Updated: 2026-04-17T14:16:06Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RAP2-SL.jpg?v=1765820782
   Price: $24.50 USD
 - [NBA Milwaukee Bucks Cufflinks](https://varsity54.com/products/nba-milwaukee-bucks-cufflinks): Whether you are courtside or watching the game at your favorite sports bar, the Milwaukee Bucks Cufflinks are sure to be a slam dunk for any occasion. Add some action to your french cuffs and support your favorite NBA team with officially licensed basketball cufflinks. Featuring the official logo of the Milwaukee Bucks in enamel on a silver tone metal setting, these cufflinks make a great gift for any fashionable fan. Presented in official NBA gift packaging with an interior designed to mimic the texture of a real basketball.
-  Updated: 2026-04-10T11:58:50Z
+  Updated: 2026-04-19T21:24:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MWB-SL_8bafffe5-3da7-447a-be6e-a7613946efaf.jpg?v=1765820782
   Price: $24.50 USD
 - [NCAA Brown University Cufflinks](https://varsity54.com/products/ncaa-brown-university-cufflinks): Represent your alma mater with the Brown University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:51Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BRWN-SL.jpg?v=1765820784
   Price: $49.00 USD
 - [MLB Boston Red Sox Sugar Skull Cufflinks](https://varsity54.com/products/mlb-boston-red-sox-sugar-skull-cufflinks): Combine your love for the Boston Red Sox with your love for Día de Muertos, with these officially-licensed Boston Red Sox Sugar Skull Cufflinks. Featuring the official logo of the Boston Red Sox on each sugar skull's cap, it's a fresh way to showcase your team spirit. Features bullet backings for ease of dressing. Includes branded packaging. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:58:51Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSBRS-SL.jpg?v=1765820784
   Price: $49.00 USD
 - [NCAA Baylor University Bears Cufflinks](https://varsity54.com/products/ncaa-baylor-university-bears-cufflinks): Proudly display your alma mater on your sleeve with these Baylor University Cufflinks. This pair of cufflinks features the official logo of the Baylor Bears in full color enamel on silver plated metal. Great for the boardroom and even better on game days, make Baylor proud and support them wherever you are! Officially licensed by the NCAA.
-  Updated: 2026-04-14T21:26:07Z
+  Updated: 2026-04-22T01:25:15Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BU2-SL.jpg?v=1765820785
   Price: $49.00 USD
 - [NFL Philadelphia Eagles Retro Helmet Cufflinks](https://varsity54.com/products/nfl-philadelphia-eagles-retro-helmet-cufflinks): From first downs to touchdowns, sport our officially NFL licensed Retro Philadelphia Eagles Helmet Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The team's retro helmet logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Philadelphia Eagles infiltrate your wardrobe in the most dapper way. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability.
-  Updated: 2026-04-10T11:58:51Z
+  Updated: 2026-04-22T13:33:27Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RPEAG-SL.jpg?v=1765820787
   Price: $49.00 USD
 - [MLS Vancouver Whitecaps FC Lapel Pin](https://varsity54.com/products/mls-vancouver-whitecaps-fc-lapel-pin): Wear your love for The Vancouver Whitecaps FC with pride with our officially licensed Vancouver Whitecaps FC Lapel Pin. This unique lapel pin features the official logo in silver plated metal with enamel details. The expert craftsmanship of our lapel pin ensures long-lasting durability. Pairs perfectly with our Vancouver Whitecaps FC Cufflinks.
-  Updated: 2026-04-10T11:58:52Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VWC-LP.jpg?v=1765820789
   Price: $25.00 USD
 - [NFL New Orleans Saints State Shaped Cufflinks](https://varsity54.com/products/nfl-new-orleans-saints-state-shaped-cufflinks): Rep the New Orleans Saints no matter the season, with these officially licensed NFL cufflinks, showcasing your favorite team's logo inside their home state map. This unique set features the official team logo in a silver tone metal with enamel details to bring your favorite team with you from stadium to boardroom. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:52Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SNOS-SL.jpg?v=1765820790
   Price: $49.00 USD
 - [NFL Los Angeles Chargers Tie Bar](https://varsity54.com/products/nfl-los-angeles-chargers-tie-bar): Dress like a champion with the Los Angeles Chargers Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the San Diego Chargers team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:58:52Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SDG-TB.jpg?v=1765820790
   Price: $39.00 USD
 - [MLB New York Mets Sugar Skull Cufflinks](https://varsity54.com/products/mlb-new-york-mets-sugar-skull-cufflinks): Combine your love for the New York Mets with your love for Día de Muertos by wearing our New York Mets Sugar Skull Cufflinks! Featuring the official logo of the New York Mets on each sugar skull's cap, its a festive new way to show your team spirit. Features bullet backing for easy application and comes in branded packaging. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:58:52Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSNYM-SL.jpg?v=1765820791
   Price: $49.00 USD
 - [MLB Chicago Cubs Cufflinks](https://varsity54.com/products/mlb-chicago-cubs-cufflinks): Rep the Chicago Cubs during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-16T02:31:57Z
+  Updated: 2026-04-22T13:43:50Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CUB-SL.jpg?v=1765820793
   Price: $49.00 USD
 - [NCAA Auburn University Tigers Tie Bar](https://varsity54.com/products/ncaa-auburn-university-tigers-tie-bar): Be the champion of style and accessorize your tie with the Auburn University Tigers Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:58:52Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AUB-TB.jpg?v=1765820793
   Price: $39.00 USD
 - [NCAA Ohio State University Buckeyes Cufflinks](https://varsity54.com/products/ncaa-ohio-state-university-buckeyes-cufflinks): Represent your alma mater with the Ohio State University Buckeyes Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-15T13:14:57Z
+  Updated: 2026-04-22T07:16:12Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OSU-SL.jpg?v=1765820794
   Price: $49.00 USD
 - [NFL Green Bay Packers Tie Bar](https://varsity54.com/products/nfl-green-bay-packers-tie-bar): Dress like a champion with the Green Bay Packers Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the Green Bay Packers team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:58:53Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GBP-TB_00f8799b-3ca7-4f0e-9ed8-c6a4c94aa295.jpg?v=1765820794
   Price: $39.00 USD
 - [NCAA University of Oklahoma Sooners Cufflinks](https://varsity54.com/products/ncaa-university-of-oklahoma-sooners-cufflinks): Represent your alma mater with the University of Oklahoma Sooners Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:53Z
+  Updated: 2026-04-19T21:32:09Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OU-SL.jpg?v=1765820794
   Price: $49.00 USD
 - [NHL New York Rangers Cufflinks](https://varsity54.com/products/nhl-new-york-rangers-cufflinks): The monsters of the NHL pack Madison Square Garden with crazed fans. If you don't have time to throw on your Rangers sweater after hopping a train to MSG, these will do to show your support. Plus, they strike fear into opponents helmets when you pound them on the glass. The classic NY Rangers logo is emblazoned in enamel on plated base metal on our New York Rangers Cufflinks. Officially licensed by the NHL.
-  Updated: 2026-04-10T11:58:53Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYR-SL.jpg?v=1765820795
   Price: $49.00 USD
 - [NCAA Georgia Tech Yellow Jackets Cufflinks](https://varsity54.com/products/ncaa-georgia-tech-yellow-jackets-cufflinks): Represent your alma mater with the Georgia Tech Yellow Jackets Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in gunmetal plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:54Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GTC-SL.jpg?v=1765820795
   Price: $49.00 USD
 - [NFL Buffalo Bills Cufflinks](https://varsity54.com/products/nfl-buffalo-bills-cufflinks): From first downs to touchdowns, sport the Buffalo Bills Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Buffalo Bills infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-11T16:24:06Z
+  Updated: 2026-04-20T00:15:28Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BBL-SL_e2247f61-f821-493b-ba7f-9d49f3db19f2.jpg?v=1765820795
   Price: $49.00 USD
 - [NFL New York Jets Retro Helmet Cufflinks](https://varsity54.com/products/nfl-new-york-jets-retro-helmet-cufflinks): From first downs to touchdowns, sport the Retro New York Jets Helmet Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The football team's retro helmet logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the New York Jets infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-13T20:19:34Z
+  Updated: 2026-04-19T23:16:23Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RJET-SL_62517707-6ef8-4292-bf8a-200f3124a896.jpg?v=1765820795
   Price: $49.00 USD
 - [NFL Pittsburgh Steelers Retro Helmet Cufflinks](https://varsity54.com/products/nfl-pittsburgh-steelers-retro-helmet-cufflinks): The vintage helmet inspired Retro Pittsburgh Steelers Helmet Cufflinks are perfect for the lifelong fan of the Steel Curtain, featuring the 70's style, double bar facemask helmet with the Giants logo. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:58:54Z
+  Updated: 2026-04-17T14:17:15Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-STE-SL.jpg?v=1765820795
   Price: $49.00 USD
 - [MLB New York Yankees Tie Bar](https://varsity54.com/products/mlb-new-york-yankees-tie-bar): Slide into home plate with exceptional style and support your favorite MLB team with the New York Yankees Tie Bar. Featuring the official logo of the New York Yankees in white neamel on a round navy background in the center of a polished silver tie bar, show your friends and colleagues where your allegiance lies without breaking the dress code. Officially licensed MLB tie bar.
-  Updated: 2026-04-13T23:40:57Z
+  Updated: 2026-04-20T21:22:47Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYY-TB.jpg?v=1765820795
   Price: $39.00 USD
 - [NCAA Texas A&M Aggies Tie Bar](https://varsity54.com/products/ncaa-texas-a-m-aggies-tie-bar): Be the champion of style and accessorize your tie with the Texas A&M Aggies Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:58:55Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TAMU-TB.jpg?v=1765820796
   Price: $39.00 USD
 - [NHL Edmonton Oilers Cufflinks](https://varsity54.com/products/nhl-edmonton-oilers-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Edmonton Oilers Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Edmonton Oilers accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:58:55Z
+  Updated: 2026-04-17T14:16:23Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-EDM-SL_073ab327-f02a-462d-a921-25d04304c40e.jpg?v=1765820795
   Price: $49.00 USD
 - [NFL Green Bay Packers Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-green-bay-packers-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Green Bay Packers cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Green Bay Packers Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:55Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GBP-CT.jpg?v=1765820795
   Price: $115.00 USD
 - [MLB St. Louis Cardinals Cufflinks](https://varsity54.com/products/mlb-st-louis-cardinals-cufflinks): Rep the St. Louis Cardinals during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-10T11:58:55Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SLC-SL.jpg?v=1765820796
   Price: $49.00 USD
 - [NCAA University of California Bears Cufflinks](https://varsity54.com/products/ncaa-university-of-california-bears-cufflinks): Represent your alma mater with the University of California Bears Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:55Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UCB-SL.jpg?v=1765820796
   Price: $49.00 USD
 - [MLB Chicago Cubs Silver Edition Cufflinks](https://varsity54.com/products/mlb-chicago-cubs-silver-edition-cufflinks): Rep the Chicago Cubs during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in an elegant silver tone metal with contrasting finishes to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-10T11:58:56Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CUB3-SL.jpg?v=1765820796
   Price: $49.00 USD
 - [NCAA Auburn University Tigers Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-auburn-university-tigers-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Auburn Tigers cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the Auburn University Tigers Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-14T22:12:40Z
+  Updated: 2026-04-19T03:12:27Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AUB-CT_6c700531-19ba-4de9-8aef-09765532914d.jpg?v=1765820796
   Price: $115.00 USD
 - [NCAA Texas Longhorns Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-texas-longhorns-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Texas Longhorns cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the Texas Longhorns Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:56Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UT-CT_21bf54f4-4b53-40ac-a272-3154e7b2f445.jpg?v=1765820796
   Price: $115.00 USD
 - [NCAA Iowa State Cyclones Tie Bar](https://varsity54.com/products/ncaa-iowa-state-cyclones-tie-bar): Be the champion of style and accessorize your tie with the Iowa State Cyclones Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:58:56Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ISC-TB.jpg?v=1765820796
   Price: $39.00 USD
 - [MLB Boston Red Sox Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/mlb-boston-red-sox-cufflinks-and-tie-bar-gift-set): The perfect gift for the stylish baseball fan, the officially licensed Boston Red Sox Cufflinks and Tie Bar Gift Set includes a pair cufflinks and a matching tie bar with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your Boston Red Sox. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:58:56Z
+  Updated: 2026-04-20T17:12:34Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SOX-CT_8e9e817b-5b73-4075-b6be-15db517ca211.jpg?v=1765820796
   Price: $125.00 USD
 - [NFL Kansas City Chiefs Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/nfl-kansas-city-chiefs-cufflinks-and-tie-clip-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Kansas City Chiefs cufflinks and a matching tie clip. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Kansas City Chiefs Cufflinks and Tie Clip Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:56Z
+  Updated: 2026-04-19T21:12:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KCC-CT.jpg?v=1765820796
   Price: $115.00 USD
 - [NCAA Georgetown University Hoyas Cufflinks](https://varsity54.com/products/ncaa-georgetown-university-hoyas-cufflinks): Represent your alma mater with the Georgetown University Hoyas Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:57Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GRG-SL.jpg?v=1765820798
   Price: $49.00 USD
 - [NCAA University of Arizona Wildcats Cufflinks](https://varsity54.com/products/ncaa-university-of-arizona-wildcats-cufflinks): Represent your alma mater with the University of Arizona Wildcats Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:58:57Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AZ-SL_7a61a8bd-cca4-47ab-a06a-7a9226ad9a25.jpg?v=1765820798
   Price: $49.00 USD
 - [NFL New York Giants Cufflinks](https://varsity54.com/products/nfl-new-york-giants-cufflinks): From first downs to touchdowns, sport the New York Giants Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the New York Giants infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:57Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYG-GL.jpg?v=1765820798
   Price: $49.00 USD
 - [NFL Atlanta Falcons Tie Bar](https://varsity54.com/products/nfl-atlanta-falcons-tie-bar): Dress like a champion with the Atlanta Falcons Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the Atlanta Falcons team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:58:57Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ATF-TB.jpg?v=1765820797
   Price: $39.00 USD
 - [NHL Washington Capitals Cufflinks](https://varsity54.com/products/nhl-washington-capitals-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Washington Capitals Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Washington Capitals accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:58:57Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CPT-SL.jpg?v=1765820798
   Price: $49.00 USD
 - [NFL Indianapolis Colts Cufflinks](https://varsity54.com/products/nfl-indianapolis-colts-cufflinks): From first downs to touchdowns, sport the Indianapolis Colts Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Indianapolis Colts infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:58:58Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-INDY-SL_edcab5b3-8cce-49ab-bb10-acec75f5a738.jpg?v=1765820799
   Price: $49.00 USD
 - [NFL Tampa Bay Buccaneers Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-tampa-bay-buccaneers-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Tampa Bay Buccaneers cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Tampa Bay Buccaneers Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:58:58Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BUC-CT.jpg?v=1765820798
   Price: $115.00 USD
 - [NFL Philadelphia Eagles Cufflinks](https://varsity54.com/products/nfl-philadelphia-eagles-cufflinks): From first downs to touchdowns, sport the Philadelphia Eagles Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Philadelphia Eagles infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-16T02:06:27Z
+  Updated: 2026-04-22T02:24:57Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PHI-SL.jpg?v=1765820799
   Price: $49.00 USD
-- [NCAA Villanova Wildcats Cufflinks](https://varsity54.com/products/ncaa-villanova-wildcats-cufflinks): Represent your alma mater with the Villanova Wildcats Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-13T02:15:50Z
-  Vendor: Cufflinks.com
-  Product Type: Cufflinks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VIL-SL.jpg?v=1765820800
-  Price: $49.00 USD
 - [NCAA University of Texas Bevo Cufflinks](https://varsity54.com/products/ncaa-university-of-texas-bevo-cufflinks): Represent your alma mater with the University of Texas Bevo Cufflinks featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:58Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UTBV-SL.jpg?v=1765820800
   Price: $49.00 USD
 - [NFL San Francisco 49er's Cufflinks](https://varsity54.com/products/nfl-san-francisco-49ers-cufflinks): From first downs to touchdowns, sport the San Francisco 49er's Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a plated setting, offering you a unique way to show your team spirit. Let your devotion to the San Francisco 49ers infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-13T19:14:07Z
+  Updated: 2026-04-20T01:15:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SF4-BL_92935b99-15b6-474b-8fd1-ac0ffea6ef9a.jpg?v=1765820800
   Price: $49.00 USD
 - [NCAA Texas Tech University Red Raiders Cufflinks](https://varsity54.com/products/ncaa-texas-tech-university-red-raiders-cufflinks): Represent your alma mater with the Texas Tech University Red Raiders Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-14T20:12:52Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TTU-SL.jpg?v=1765820800
   Price: $49.00 USD
 - [NBA San Antonio Spurs Retro Cufflinks](https://varsity54.com/products/nba-san-antonio-spurs-retro-cufflinks): Celebrate the Admiral, the Ice Man and the early years of NBA royalty in style with the Vintage Spurs Cufflinks, featuring the bright "Fiesta Colors" used by the Spurs from 1989 - 2002. Officially licensed by the NBA.
-  Updated: 2026-04-10T11:58:59Z
+  Updated: 2026-04-17T14:16:06Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SASR-SL.jpg?v=1765820800
   Price: $24.50 USD
 - [NCAA University of Florida Gators Money Clip](https://varsity54.com/products/ncaa-university-of-florida-gators-money-clip): Whether you are still a student or a loyal alumni, carry your school pride wherever you go with the University of Florida Gators Money Clip. This money clip features the team logo of the Florida Gators in enamel on a silver tone plated money clip. Weighing in at about 27 grams with a sliding grip security closure to ensure a firm hold, our team money clips are certain to make a loyal companion for years to come. Each team money clip is presented in a branded NCAA gift box. Officially licensed NCAA money clip.
-  Updated: 2026-04-10T11:58:59Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UFLG-MC.jpg?v=1765820802
   Price: $49.00 USD
 - [MLS Columbus Crew Lapel Pin](https://varsity54.com/products/mls-columbus-crew-lapel-pin): Wear your love for The Columbus Crew with pride with our officially licensed Columbus Crew Lapel Pin. This unique lapel pin features the official logo in silver plated metal with enamel details. The expert craftsmanship of our lapel pin ensures long-lasting durability. Pairs perfectly with our Columbus Crew Cufflinks.
-  Updated: 2026-04-11T10:25:17Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CC-LP_c32b29f1-6692-41ef-99f0-4a2537ca56c8.jpg?v=1765820802
   Price: $25.00 USD
 - [NCAA Towson University Cufflinks](https://varsity54.com/products/ncaa-towson-university-cufflinks): Represent your alma mater with the Towson University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:58:59Z
+  Updated: 2026-04-17T14:11:51Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TOWS-SL_36350cb4-5513-4380-859b-1dc399640b2f.jpg?v=1765820804
   Price: $49.00 USD
 - [NFL Cleveland Browns Tie Bar](https://varsity54.com/products/nfl-cleveland-browns-tie-bar): Dress like a champion with the Cleveland Browns Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the Cleveland Browns team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:59:00Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLE-TB_e88a8b7c-f5f2-4d88-a480-8aa2060ea9e2.jpg?v=1765820803
   Price: $39.00 USD
 - [NFL Green Bay Packers Cushion Money Clip](https://varsity54.com/products/nfl-green-bay-packers-cushion-money-clip): Show your allegiance to your favorite football team all day, everyday, while carrying the Green Bay Packers Cushion Money Clip. A modern update to your classic money clip, this officially licensed NFL accessory displays the Green Bay Packers logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed NFL money clip.
-  Updated: 2026-04-10T11:59:00Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GBP-MC2.jpg?v=1765820803
   Price: $49.00 USD
 - [NFL Indianapolis Colts Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-indianapolis-colts-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Indianapolis Colts cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Indianapolis Colts Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:00Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-INDY-CT_4673a756-304b-4494-baae-159209ab9630.jpg?v=1765820805
   Price: $115.00 USD
 - [NCAA University of Kentucky Cufflinks and  Tie Bar Gift Set](https://varsity54.com/products/ncaa-university-of-kentucky-cufflinks-and-tie-bar-gift-set): The ultimate gift combination for the executive sports fan. By combining the officially licensed University of Kentucky Cufflinks and Tie Bar Gift Set with a matching tie bar, we have eliminated the worry about if the gift you give will be used. Represent your team loyalty with subtle elegance. Packaged so nicely, all you need is a bow. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:00Z
+  Updated: 2026-04-20T10:12:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UKT2-CT.jpg?v=1765820807
   Price: $115.00 USD
 - [NHL Philadelphia Flyers Lapel Pin](https://varsity54.com/products/nhl-philadelphia-flyers-lapel-pin): If you are a loyal fan of the Philadelphia Flyers with a sense of style, sport the officially licensed Philadelphia Flyers Lapel Pin on your lapel. Featuring the official team logo in enamel on silver tone plated metal, you can don this NHL pin any day of the week to support your favorite hockey team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NHL
-  Updated: 2026-04-10T11:59:00Z
+  Updated: 2026-04-19T22:14:29Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PHF-LP.jpg?v=1765820809
   Price: $12.50 USD
 - [NFL Atlanta Falcons Cufflinks](https://varsity54.com/products/nfl-atlanta-falcons-cufflinks): From first downs to touchdowns, sport the Atlanta Falcons Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Atlanta Falcons infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:00Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ATF-SL.jpg?v=1765820809
   Price: $49.00 USD
 - [Sailboat Cufflinks](https://varsity54.com/products/sailboat-cufflinks): If you know someone who’s really into boating and are looking for a gift, you’ve realized…boats are REALLY expensive. Who knew, right? We put a picture of a boat on cufflinks to save you money.
-  Updated: 2026-04-10T11:59:01Z
+  Updated: 2026-04-17T14:18:44Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/CC-SAIL-SL_b4e2ca75-45c6-4520-83d5-9f78762734ba.jpg?v=1765820809
   Price: $49.50 USD
 - [NCAA Purdue University Boilermakers Cufflinks](https://varsity54.com/products/ncaa-purdue-university-boilermakers-cufflinks): Represent your alma mater with the Purdue University Boilermakers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-13T08:17:46Z
+  Updated: 2026-04-22T16:24:26Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PU-SL.jpg?v=1765820814
   Price: $49.00 USD
 - [NFL Philadelphia Eagles Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/nfl-philadelphia-eagles-cufflinks-and-lapel-pin-gift-set): From first downs to touchdowns, sport our Philadelphia Eagles Cufflinks and Lapel Pin Gift Set on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Philadelphia Eagles infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-16T02:30:09Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PHI-CL.jpg?v=1765820815
   Price: $115.00 USD
 - [MLB Washington Nationals Cufflinks](https://varsity54.com/products/mlb-washington-nationals-cufflinks): Carry the Washington Nationals from ballpark to boardroom with our officially licensed MLB cufflinks. These unique cufflinks feature the team logo in silver plated metal with printed details. The expert craftsmanship of our plated silver cufflinks ensures long-lasting durability. Pairs perfectly with our matching Washington Nationals Lapel Pin and Tie Bar.
-  Updated: 2026-04-10T11:59:01Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WSHN-SL.jpg?v=1765820814
   Price: $49.00 USD
 - [NCAA University of Texas Longhorns Cushion Money Clip](https://varsity54.com/products/ncaa-university-of-texas-longhorns-cushion-money-clip): Keep a firm hold on your cash while repping your favorite college team with the University of Texas Longhorns Cushion Money Clip. A modern update to your classic money clip, this officially licensed NCAA accessory displays the Texas Longhorns logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed NCAA money clip.
-  Updated: 2026-04-10T11:59:01Z
+  Updated: 2026-04-17T14:11:46Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UT-MC2.jpg?v=1765820815
   Price: $49.00 USD
 - [NCAA University of Houston Cufflinks](https://varsity54.com/products/ncaa-university-of-houston-cufflinks): Represent your alma mater with the University of Houston Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:01Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UHT-SL.jpg?v=1765820815
   Price: $49.00 USD
 - [NCAA University of Virginia Cavaliers Tie Clip](https://varsity54.com/products/ncaa-university-of-virginia-cavaliers-tie-clip): Display your Cavalier pride with this University of Virginia tie clip! Featuring the UVA logo in its signature navy and Cavalier orange in the center of the clip, support your team while keeping your tie in place. Made with enamel on silver tone plated metal, support the Cavaliers not only on game day but every day! Officially licensed by the NCAA.
-  Updated: 2026-04-13T13:31:28Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UVA3-TC.jpg?v=1765820815
   Price: $45.00 USD
 - [NCAA Minnesota Gophers Mascot Lapel Pin](https://varsity54.com/products/ncaa-minnesota-gophers-mascot-lapel-pin): Represent your alma mater with the Minnesota Gophers Mascot Lapel Pin, featuring the official face of the school mascot. Great for the boardroom or game days, this lapel pin showcases the university mascot in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:02Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MGM-LP_abf02d77-6092-40fe-88ce-005139cc41db.jpg?v=1765820815
   Price: $25.00 USD
 - [NCAA University of Maryland Cufflinks](https://varsity54.com/products/ncaa-university-of-maryland-cufflinks): Represent your alma mater with the University of Maryland Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in gunmetal plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:02Z
+  Updated: 2026-04-21T14:18:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UMD2-SL_20fc81aa-0366-4454-9fc1-04b4221ea76d.jpg?v=1765820917
   Price: $49.00 USD
 - [MLB LA Dodgers Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/mlb-la-dodgers-cufflinks-and-tie-bar-gift-set): The perfect gift for the stylish baseball fan, the officially licensed LA Dodgers Cufflinks and Tie Bar Gift Set includes a pair cufflinks and a matching tie bar with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your Los Angeles Dodgers. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:02Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LAD-CT_a6ba5c96-65a6-490c-b6b1-bd5a783c1224.jpg?v=1765820822
   Price: $115.00 USD
 - [NHL Montreal Canadiens Cufflinks](https://varsity54.com/products/nhl-montreal-canadiens-cufflinks): Whether you call them Les Canadiens, Le Bleu-Blanc-et-Rouge, La Sainte-Flanelle, Le Tricolore, Les Glorieux, Les Habitants or Le Grand Club, Quebec's favorite sons, the squad commonly known in the US as the Canadiens recently celebrated 100 years in the NHL. Celebrate the iconic hockey team with their official logo on your cuff. The Montreal Canadiens Cufflinks feature the CHC logo in red, white, and navy enamel on a silver tone plated metal cufflink. Officially licensed NHL cufflinks.
-  Updated: 2026-04-13T13:20:56Z
+  Updated: 2026-04-17T14:16:23Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CDN-SL.jpg?v=1765820822
   Price: $49.00 USD
 - [NCAA Dartmouth College Cufflinks](https://varsity54.com/products/ncaa-dartmouth-college-cufflinks): Represent your alma mater with the Dartmouth College Cufflinks, featuring the official logo of this Ivy League school. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:03Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DMT2-SL_12d3a8d8-7dcf-49a6-8f42-218b6fe927fc.jpg?v=1765820823
   Price: $49.00 USD
 - [NCAA Miami Hurricanes Cufflinks](https://varsity54.com/products/ncaa-miami-hurricanes-cufflinks): Represent your alma mater with the Miami Hurricanes Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed in the NCAA.
-  Updated: 2026-04-10T11:59:03Z
+  Updated: 2026-04-21T19:17:56Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UM-SL.jpg?v=1765820824
   Price: $49.00 USD
 - [NFL Denver Broncos Throwback Helmet Cufflinks](https://varsity54.com/products/nfl-denver-broncos-throwback-helmet-cufflinks): The vintage helmet inspired Retro Denver Broncos Helmet Cufflinks are perfect for the lifelong Broncos fan, featuring the 70's style, double bar facemask helmet with the Broncos logo. Great for the game or the the board room. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:03Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DEN3-SL.jpg?v=1765820824
   Price: $49.00 USD
 - [NCAA Ohio State University Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-ohio-state-university-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Ohio State Buckeyes cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the Ohio State University Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:03Z
+  Updated: 2026-04-22T07:11:59Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OSU-CT_c58f73af-90d3-4733-9953-256f6835b815.jpg?v=1765820824
   Price: $115.00 USD
 - [NFL Tennessee Titans Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-tennessee-titans-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Tennessee Titans cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Tennessee Titans Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:03Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TEN-CT.jpg?v=1765820824
   Price: $115.00 USD
 - [NFL Houston Oilers Vintage Cufflinks](https://varsity54.com/products/nfl-houston-oilers-vintage-cufflinks): Before today's Tennessee Titans came the Houston Oilers, the first champions of the American Football League. In 1997, the Oilers moved to Tennessee, and in 1999 the team decided on a new name - the Titans - and thus history was born. Add this retro pair to your cufflink collection for a throwback to NFL history. The expert craftsmanship of our plated base metal cufflinks ensures long-lasting durability. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:04Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TEN2-SL.jpg?v=1765820824
   Price: $49.00 USD
 - [NFL New Orleans Saints Cufflinks](https://varsity54.com/products/nfl-new-orleans-saints-cufflinks): From first downs to touchdowns, sport the New Orleans Saints Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the New Orleans Saints infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:04Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NOS2-SL.jpg?v=1765820825
   Price: $49.00 USD
 - [NHL Toronto Maple Leafs Throwback Lapel Pin](https://varsity54.com/products/nhl-toronto-maple-leafs-throwback-lapel-pin): If you are a loyal fan of the Toronto Maple Leafs with a sense of style, sport the officially licensed Vintage Toronto Maple Leafs Lapel Pin on your lapel. Featuring the official team logo in enamel on silver tone plated metal, you can don this NHL pin any day of the week to support your favorite hockey team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NHL.
-  Updated: 2026-04-10T11:59:04Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TMLV-LP_f6cb0dce-a850-46ac-a132-242f162e64e0.jpg?v=1765820824
   Price: $25.00 USD
 - [NCAA Oklahoma State University Cowboys Cufflinks](https://varsity54.com/products/ncaa-oklahoma-state-university-cowboys-cufflinks): Represent your alma mater with the Oklahoma State University Cowboys Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-15T02:58:26Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OKST-SL.jpg?v=1765820824
   Price: $49.00 USD
 - [NCAA University of Kansas Jayhawks Cufflinks](https://varsity54.com/products/ncaa-university-of-kansas-jayhawks-cufflinks): Represent your alma mater with the University of Kansas Jayhawks Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:05Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KU-SL.jpg?v=1765820825
   Price: $49.00 USD
 - [MLB LA Dodgers Cufflinks](https://varsity54.com/products/mlb-la-dodgers-cufflinks): Truly the team of the 80's, the Dodgers captured two World Championships (1981 and 1988), four National League Western Division titles (1981, 1983, 1985 and 1988) and won 825 games. These Los Angeles Dodgers cufflinks feature their classic logo LA logo in white enamel on a round, navy enamel background, set on a silver tone plated metal cufflink. Officially licensed MLB cufflinks.
-  Updated: 2026-04-10T11:59:05Z
+  Updated: 2026-04-17T14:19:44Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LAD-SL.jpg?v=1765820826
   Price: $49.00 USD
 - [NHL Detroit Red Wings Cufflinks](https://varsity54.com/products/nhl-detroit-red-wings-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Detroit Red Wings Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Detroit Red Wings accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:59:06Z
+  Updated: 2026-04-17T14:16:23Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DRW-SL_0f63c56e-6d3f-4589-a3bf-4e03bde5ce33.jpg?v=1765820826
   Price: $49.00 USD
 - [NCAA University of Illinois Fighting Illini Tie Bar](https://varsity54.com/products/ncaa-university-of-illinois-fighting-illini-tie-bar): Be the champion of style and accessorize your tie with the University of Illinois Fighting Illini Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:06Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ILL-TB.jpg?v=1765820825
   Price: $39.00 USD
 - [NFL Washington Commanders Tie Clip](https://varsity54.com/products/nfl-washington-commanders-tie-clip): From first downs to touchdowns, sport this Washington Commanders tie clip to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Features a hinge back closure. Pair with our Washington Commanders Cufflinks and Lapel Pin to complete your look.
-  Updated: 2026-04-10T11:59:06Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WCM-TC.jpg?v=1765820826
   Price: $45.00 USD
 - [NFL New York Giants Silver Edition Cufflinks](https://varsity54.com/products/nfl-new-york-giants-silver-edition-cufflinks): From first downs to touchdowns, sport the NY Giants Silver Edition Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in an elegant silver tone plated metal with contrasting finishes, offering you a unique way to show your team spirit. Let your devotion to the New York Giants infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:06Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYGS-SL.jpg?v=1765821055
   Price: $49.00 USD
 - [NFL Carolina Panthers Cufflinks](https://varsity54.com/products/nfl-carolina-panthers-cufflinks): From first downs to touchdowns, sport the Carolina Panthers Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Carolina Panthers infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:06Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CAR2-SL_aa481a19-2ba0-447e-a5c2-3b4607f7cb1c.jpg?v=1765820914
   Price: $49.00 USD
 - [MLB LA Dodgers Tie Bar](https://varsity54.com/products/mlb-la-dodgers-tie-bar): Slide into home plate with exceptional style and support your favorite MLB team with the LA Dodgers Tie Bar. Featuring the official logo of the Los Angeles Dodgers on the center of a polished silver tie bar, show your friends and colleagues where your allegiance lies without breaking the dress code. Officially licensed MLB tie bar.
-  Updated: 2026-04-15T13:15:17Z
+  Updated: 2026-04-18T08:13:08Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LAD-TB.jpg?v=1765820846
   Price: $39.00 USD
 - [NCAA Miami University of Ohio Cufflinks](https://varsity54.com/products/ncaa-miami-university-of-ohio-cufflinks): Represent your alma mater with the Miami University of Ohio Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in gunmetal plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:07Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MUO-GM.jpg?v=1765820838
   Price: $49.00 USD
 - [NFL Washington Commanders Lapel Pin](https://varsity54.com/products/nfl-washington-commanders-lapel-pin): From first downs to touchdowns, sport this Washington Commanders lapel pin in collector pin size to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Features a butterfly clasp to secure the pin. Pair with our Washington Commanders Cufflinks and Tie Clip to complete your look.
-  Updated: 2026-04-10T11:59:07Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WCM-LP.jpg?v=1765820839
   Price: $25.00 USD
 - [NFL Tampa Bay Buccaneers Cufflinks](https://varsity54.com/products/nfl-tampa-bay-buccaneers-cufflinks): From first downs to touchdowns, sport the Tampa Bay Buccaneers Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Tampa Bay Buccaneers infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:07Z
+  Updated: 2026-04-23T01:13:08Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BUC-SL.jpg?v=1765820839
   Price: $49.00 USD
 - [NCAA Arizona State University Sun Devils Pitchfork Cufflinks](https://varsity54.com/products/ncaa-arizona-state-university-sun-devils-pitchfork-cufflinks): Represent your alma mater with the Arizona State University Sun Devils Pitchfork Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these officially licensed cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability.
-  Updated: 2026-04-13T16:21:25Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ASD-SL.jpg?v=1765820839
   Price: $49.00 USD
 - [MLB Chicago Cubs Throwback Cufflinks](https://varsity54.com/products/mlb-chicago-cubs-throwback-cufflinks): Rep the Chicago Cubs during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the vintage Cubs logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-10T11:59:07Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CUB2-SL.jpg?v=1765820839
   Price: $49.00 USD
 - [MLS Portland Timbers Cufflinks](https://varsity54.com/products/mls-portland-timbers-cufflinks): Wear your love for The Portland Timbers with pride with our officially licensed Portland Timbers Cufflinks. These unique cufflinks feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our Portland Timbers Lapel Pin.
-  Updated: 2026-04-10T11:59:07Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PT-SL.jpg?v=1765820840
   Price: $49.00 USD
 - [NCAA University of Oklahoma Sooners Tie Bar](https://varsity54.com/products/ncaa-university-of-oklahoma-sooners-tie-bar): Be the champion of style and accessorize your tie with the University of Oklahoma Sooners Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:07Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OU-TB.jpg?v=1765820839
   Price: $39.00 USD
 - [NCAA Georgia Tech Yellow Jackets Tie Clip](https://varsity54.com/products/ncaa-georgia-tech-yellow-jackets-tie-clip): Show your Georgia Tech pride with this sleek Yellow Jackets Tie Clip. Featuring the iconic Buzz mascot in full color, this silver-tone accessory is crafted from durable plated base metal and designed to keep your tie in place with style. Perfect for students, alumni, or dedicated fans, it’s an easy way to bring school spirit to the office or game day. Officially licensed and made to impress, it’s a smart addition to any Georgia Tech wardrobe.
-  Updated: 2026-04-10T11:59:08Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GT-TC.jpg?v=1765820839
   Price: $45.00 USD
 - [NCAA Wofford College Terrier Mascot Lapel Pin](https://varsity54.com/products/ncaa-wofford-college-terrier-mascot-lapel-pin): Showcase your school spirit at any sporting event with our Wofford College Terrier Mascot Lapel Pin. Sporting the university's adorable black and white terrier on a polished silver tone setting, this Wofford Terrier Mascot lapel pin is a great way to rep your favorite university in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:08Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WCTM-LP.jpg?v=1765820839
   Price: $25.00 USD
 - [NFL Baltimore Ravens Cufflinks](https://varsity54.com/products/nfl-baltimore-ravens-cufflinks): Known as a defensive powerhouse, the hard-nosed Ravens are just as tough as their fans. Show your rugged side in style with the Baltimore Ravens Cufflinks, featuring the Ravens logo in enamel detail on a gunmetal plated setting. Officially licensed NFL Cufflinks.
-  Updated: 2026-04-16T02:06:27Z
+  Updated: 2026-04-22T02:24:58Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BAL2-GM.jpg?v=1765820839
   Price: $49.00 USD
 - [Tennis Enthusiast Cufflinks](https://varsity54.com/products/tennis-enthusiast-cufflinks): The Tennis Enthusiast Cufflinks are the perfect accessory for the gentleman who frequents the refined courts of country clubs, blending a deep appreciation for tennis with an elegant style. Crafted from superior base metal with a polished finish, these cufflinks capture the essence of the game through the detailed depiction of a tennis ball and racquet strings. Ideal for the modern man who values sophistication with a playful edge, they add a distinguished touch to any outfit, ensuring you stand out in both clubhouse gatherings and on the court.
-  Updated: 2026-04-10T17:29:17Z
+  Updated: 2026-04-17T14:19:40Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/AE-TNSE-SL.jpg?v=1765820839
   Price: $49.50 USD
 - [NCAA University of Wisconsin Badgers Throwback Cufflinks](https://varsity54.com/products/ncaa-university-of-wisconsin-badgers-throwback-cufflinks): Represent your alma mater with the Vintage University of Wisconsin Badgers Cufflinks, featuring the vintage logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university's vintage logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, support your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:08Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VUW-SL.jpg?v=1765820840
   Price: $49.00 USD
 - [NFL New York Giants Retro Helmet Cufflinks](https://varsity54.com/products/nfl-new-york-giants-retro-helmet-cufflinks): The vintage helmet inspired Retro New York Giants Helmet Cufflinks are perfect for the lifelong Giants fan, featuring the 70's style, double bar facemask helmet with the Giants logo. Officially licensed NFL cufflinks.
-  Updated: 2026-04-14T12:12:57Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYGH-SL.jpg?v=1765820840
   Price: $49.00 USD
 - [NFL New England Patriots Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/nfl-new-england-patriots-cufflinks-and-tie-clip-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed New England Patriots cufflinks and a matching tie clip. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the New England Patriots Cufflinks and Tie Clip Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:09Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NEP-CT_06d606e1-8578-4355-b1d5-13def8152397.jpg?v=1765820839
   Price: $115.00 USD
 - [NCAA Sewanee Tiger Mascot Lapel Pin](https://varsity54.com/products/ncaa-sewanee-tiger-mascot-lapel-pin): Showcase your school spirit at any sporting event with our Sewanee Tiger Mascot Lapel Pin. Sporting the university's regal tiger mascot on a polished silver tone setting, this Sewanee Tiger Mascot lapel pin is a great way to rep your favorite university in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:09Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SWTM-LP.jpg?v=1765820839
   Price: $25.00 USD
 - [NCAA University of Wisconsin Badgers Cufflinks](https://varsity54.com/products/ncaa-university-of-wisconsin-badgers-cufflinks): Represent your alma mater with the University of Wisconsin Badgers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:09Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WISC-SL_eb659e83-903d-4a55-92f9-ff742c9ffd52.jpg?v=1765820840
   Price: $49.00 USD
 - [NCAA North Dakota State University Lapel Pin](https://varsity54.com/products/ncaa-north-dakota-state-university-lapel-pin): If you are a fashionable fan of the North Dakota State Bison, upgrade your ensemble with the officially licensed North Dakota State University Bison Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:09Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NDSU-LP_11cd1717-574d-41e3-af02-c039bfea0a0c.jpg?v=1765820840
   Price: $25.00 USD
 - [NFL New Orleans Saints Cushion Money Clip](https://varsity54.com/products/nfl-new-orleans-saints-cushion-money-clip): Show your allegiance to your favorite football team all day, everyday, while carrying the New Orleans Saints Cushion Money Clip. A modern update to your classic money clip, this officially licensed NFL accessory displays the New Orleans Saints logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed NFL money clip.
-  Updated: 2026-04-10T11:59:09Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NOS-MC2.jpg?v=1765820840
   Price: $49.00 USD
-- [NCAA University of Georgia Bulldog Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/ncaa-university-of-georgia-bulldog-cufflinks-and-lapel-pin-gift-set): Represent your alma mater with our University of Georgia Bulldog Cufflinks and Lapel Pin Gift Set, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, this gift set showcases the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-14T22:15:19Z
-  Vendor: Cufflinks.com
-  Product Type: Gift Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GEO-CL_6e9447a9-426f-4231-aa7a-e5a3b2211fb1.jpg?v=1765820840
-  Price: $115.00 USD
 - [NCAA Rutgers University Cufflinks](https://varsity54.com/products/ncaa-rutgers-university-cufflinks): Represent your alma mater with the Rutgers University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:10Z
+  Updated: 2026-04-21T14:18:38Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RTG2-SL.jpg?v=1765820840
   Price: $49.00 USD
 - [MLB New York Yankees Silver Logo Cufflinks](https://varsity54.com/products/mlb-new-york-yankees-silver-logo-cufflinks): Rep the New York Yankees during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in an elegant silver tone metal with contrasting finishes to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-11T16:24:06Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYYS-SL_1e938133-489f-48ff-a9fd-3b67d922fca7.jpg?v=1765820846
   Price: $49.00 USD
 - [NCAA University of Michigan Wolverine Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/ncaa-university-of-michigan-wolverine-cufflinks-and-lapel-pin-gift-set): Represent your alma mater with our University of Michigan Wolverine Cufflinks and Lapel Pin Gift Set, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, this gift set showcases the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:10Z
+  Updated: 2026-04-21T14:35:46Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UMW-CL.jpg?v=1765820846
   Price: $115.00 USD
 - [MLB Chicago White Sox Cufflinks](https://varsity54.com/products/mlb-chicago-white-sox-cufflinks): Rep the Chicago White Sox during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-10T11:59:10Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CSOX-SL.jpg?v=1765820848
   Price: $49.00 USD
 - [Star Trek Officially Licensed Cufflinks](https://varsity54.com/products/star-trek-officially-licensed-cufflinks): Our Officially Licensed Star Trek Cufflinks feature the classic Starfleet communicator badge worn by Captain Kirk and Mr. Spock, as well as the rest of the crew aboard the Starship enterprise. Experience the final frontier with our expertly crafted plated base metal cufflinks. They are built to last through warp-speed travels, infused with Starfleet engineering, and ready to accompany you on interstellar missions aboard the U.S.S. Enterprise. Pairs perfectly with our Star Trek Delta Shield Tie Bar. Officially licensed by CBS Studios Inc.
-  Updated: 2026-04-15T22:17:38Z
+  Updated: 2026-04-22T18:13:55Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/ST-SHD-SL.jpg?v=1765820848
   Price: $65.00 USD
 - [NCAA Wofford College Terrier Mascot Tie Clip](https://varsity54.com/products/ncaa-wofford-college-terrier-mascot-tie-clip): Showcase your school spirit at any sporting event with our Wofford College Terrier Mascot Tie Clip. Sporting the university's adorable black and white terrier on a polished silver tone setting, this Wofford Terrier Mascot tie clip is a great way to rep your favorite university in style. Officially licensed by the NCAA.
-  Updated: 2026-04-11T02:33:57Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WCTM-TC.jpg?v=1765820848
   Price: $45.00 USD
 - [NCAA Oregon Ducks Mascot Lapel Pin](https://varsity54.com/products/ncaa-oregon-ducks-mascot-lapel-pin): Represent your alma mater with the Oregon Ducks Mascot Lapel Pin, featuring the official face of the school mascot. Great for the boardroom or game days, this lapel pin showcases the university mascot in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:11Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ODM-LP_f086034a-bd7e-4c64-8aa5-d343bd08feaa.jpg?v=1765820848
   Price: $25.00 USD
 - [Avengers Gunmetal Cufflinks](https://varsity54.com/products/avengers-gunmetal-cufflinks): Unleash your inner hero with our Avengers Gunmetal Cufflinks, the ultimate accessory for Marvel fans. Featuring the iconic Avengers "A" logo in sleek black enamel set against a bold gunmetal finish, these cufflinks radiate strength and style. Perfect for fans of Earth’s Mightiest Heroes, they add a touch of superhero sophistication to any outfit, from formalwear to business attire. Whether you're assembling for a special occasion or powering through your day, these cufflinks are a subtle yet striking way to showcase your allegiance to the legendary team. Avengers, assemble—in style!
-  Updated: 2026-04-13T23:04:56Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MV-AVNGR-GM.jpg?v=1765820848
   Price: $65.00 USD
 - [NFL Los Angeles Chargers Cufflinks](https://varsity54.com/products/nfl-los-angeles-chargers-cufflinks): From first downs to touchdowns, sport the Los Angeles Chargers Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the San Diego Chargers infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:11Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SDG3-SL.jpg?v=1765820848
   Price: $49.00 USD
 - [NCAA St. Cloud State Husky Mascot Lapel Pin](https://varsity54.com/products/ncaa-st-cloud-state-husky-mascot-lapel-pin): Represent the Huskies with our St. Cloud State Husky Mascot Lapel Pin. This lapel pin features the vibrant red and white St. Cloud State logo. The expert craftsmanship of our lapel pin ensures long-lasting durability. Pair with our St. Cloud State Husky Mascot Cufflinks.
-  Updated: 2026-04-10T11:59:11Z
+  Updated: 2026-04-17T14:11:52Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CSHM-LP.jpg?v=1765820848
   Price: $25.00 USD
 - [NFL Tennessee Titans Tie Bar](https://varsity54.com/products/nfl-tennessee-titans-tie-bar): Dress like a champion with the Tennessee Titans Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the Tennessee Titans team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:59:11Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TEN-TB.jpg?v=1765820848
   Price: $39.00 USD
 - [NCAA University of Tennessee Volunteers Cufflinks](https://varsity54.com/products/ncaa-university-of-tennessee-volunteers-cufflinks): Represent your alma mater with the University of Tennessee Volunteers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:12Z
+  Updated: 2026-04-20T15:45:13Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VOLS-SL.jpg?v=1765820848
   Price: $49.00 USD
 - [NCAA Temple University Owls Cufflinks](https://varsity54.com/products/ncaa-temple-university-owls-cufflinks): Represent your alma mater with the Temple University Owls Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:12Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OWLS-SL.jpg?v=1765820849
   Price: $49.00 USD
 - [NFL Detroit Lions Cufflinks](https://varsity54.com/products/nfl-detroit-lions-cufflinks): From first downs to touchdowns, sport the Detroit Lions Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Detroit Lions infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:12Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LIO2-SL.jpg?v=1765820849
   Price: $49.00 USD
 - [NFL Houston Texans Cufflinks](https://varsity54.com/products/nfl-houston-texans-cufflinks): From first downs to touchdowns, sport the Houston Texans Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Houston Texans infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:12Z
+  Updated: 2026-04-17T14:17:15Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TEX-SL.jpg?v=1765820849
   Price: $49.00 USD
 - [NCAA Florida Gators Throwback Cufflinks](https://varsity54.com/products/ncaa-florida-gators-throwback-cufflinks): Sport some throwback Florida Gator gear to the office with the Vintage University of Florida Cufflinks. Featuring the retro Gator logo in a brightly enameled design on silver tone plated metal, the Vintage Florida Cufflinks are a chic way to show off your Florida Gator pride. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:12Z
+  Updated: 2026-04-21T07:18:06Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VFL-SL.jpg?v=1765820849
   Price: $49.00 USD
 - [MLB Red Sox Cufflinks](https://varsity54.com/products/mlb-red-sox-cufflinks): These Boston Red Sox Cufflinks feature the iconic pair of red socks logo of the team that has won over the hearts of fans everywhere. Officially licensed Red Sox Cufflinks are enamel on a silver tone plated setting featuring a bullet backing. A great way to show your BoSox spirit when you've outgrown face and body paint! Officially licensed MLB cufflinks.
-  Updated: 2026-04-15T13:13:17Z
+  Updated: 2026-04-20T17:18:10Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SOX-SL.jpg?v=1765820849
   Price: $49.00 USD
 - [NFL Las Vegas Raiders Tie Bar](https://varsity54.com/products/nfl-las-vegas-raiders-tie-bar): Dress like a champion with the Las Vegas Raiders Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the Las Vegas Raiders team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:59:13Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OR-TB_eb62dc74-ec50-4ed8-a74d-f4e398bb31d1.jpg?v=1765820849
   Price: $39.00 USD
 - [NCAA University of Virginia Cavaliers Cufflinks](https://varsity54.com/products/ncaa-university-of-virginia-cavaliers-cufflinks): Display your Cavalier pride with this set of University of Virginia cufflinks! Featuring the UVA logo in its signature navy and Cavalier orange, support your team on your cuffs. Made with enamel on silver tone plated metal, support the Cavaliers not only on game day but every day! Officially licensed by the NCAA.
-  Updated: 2026-04-14T22:27:58Z
+  Updated: 2026-04-23T00:54:35Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UVA3-SL.jpg?v=1765820853
   Price: $49.00 USD
 - [NCAA South Dakota State University Lapel Pin](https://varsity54.com/products/ncaa-south-dakota-state-university-lapel-pin): If you are a fashionable fan of the Jackrabbits, upgrade your ensemble with the officially licensed South Dakota State University Jackrabbits Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-13T14:26:15Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SDSU-LP.jpg?v=1765820853
   Price: $25.00 USD
-- [NCAA University of Georgia Bulldogs Cufflinks](https://varsity54.com/products/ncaa-university-of-georgia-bulldogs-cufflinks): Represent your alma mater with the University of Georgia Bulldogs Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-14T21:26:06Z
-  Vendor: Cufflinks.com
-  Product Type: Cufflinks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GEO-SL.jpg?v=1765820853
-  Price: $49.00 USD
 - [NHL Seattle Kraken Cufflinks](https://varsity54.com/products/nhl-seattle-kraken-cufflinks): Represent the Seattle Kraken Hockey Team with our Seattle Kraken Cufflinks bearing the Kraken's logo! Made from plated base metal, a navy blue tentacle slithers up the sea and ice blue S to a pop of red. Celebrate this hockey team with their logo on your cuff! Officially licensed by the NHL.
-  Updated: 2026-04-10T11:59:14Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KRAK-SL.jpg?v=1765820853
   Price: $49.00 USD
 - [NHL Boston Bruins Cufflinks](https://varsity54.com/products/nhl-boston-bruins-cufflinks): The American Revolution wouldn't have occurred if it weren't for New England's fighting spirit; if it weren't for the Bruins, the NHL may not have made it to the states... but you know those stories. Boston is one heck of a sports town. Featuring the Bruins logo in yellow, black, and white enamel on a silver tone plated setting, sport your loyalty to your favorite hockey team on your cuff. Officially licensed by the NHL.
-  Updated: 2026-04-10T11:59:14Z
+  Updated: 2026-04-17T14:16:23Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BRU-SL_9f9117dc-636f-4e81-863b-9b99ba0ad63d.jpg?v=1765820853
   Price: $49.00 USD
 - [NFL Dallas Cowboys Tie Clip](https://varsity54.com/products/nfl-dallas-cowboys-tie-clip): Carry the Dallas Cowboys Tie Clip from stadium to boardroom with this Officially Licensed NFL tie clip. This tie clip features the Dallas Cowboys logo in silver plated metal with enamel details. The expert craftsmanship of our plated silver plated tie clip ensures long-lasting durability. Pairs perfectly with our matching Dallas Cowboys items.
-  Updated: 2026-04-10T11:59:15Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DAL-TC.jpg?v=1765820853
   Price: $45.00 USD
 - [NCAA University of Florida Gators Cufflinks](https://varsity54.com/products/ncaa-university-of-florida-gators-cufflinks): Represent your alma mater with the University of Florida Gators Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-14T18:14:17Z
+  Updated: 2026-04-22T18:14:52Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UFL-SL.jpg?v=1765820854
   Price: $49.00 USD
 - [NCAA Florida State University Seminoles Cufflinks](https://varsity54.com/products/ncaa-florida-state-university-seminoles-cufflinks): Represent your alma mater with the Florida State University Seminoles Cufflinks, featuring the official logo of your favorite collegiate team with the overlaid letters of F and S. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-13T04:14:23Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-FLST-SL_2210c139-387e-4667-9de0-18a60272ca48.jpg?v=1765820854
   Price: $49.00 USD
 - [NHL New York Islanders Cufflinks](https://varsity54.com/products/nhl-new-york-islanders-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the New York Islanders Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed New York Islanders accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-15T03:26:26Z
+  Updated: 2026-04-17T14:16:23Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYI-SL.jpg?v=1765820949
   Price: $49.00 USD
 - [NCAA University of Sioux Falls Lapel Pin](https://varsity54.com/products/ncaa-university-of-sioux-falls-lapel-pin): If you are a fashionable fan of the USF Cougars, upgrade your ensemble with the officially licensed University of Sioux Falls Cougars Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-15T21:00:37Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-USFC-LP_c90e1911-1095-4687-ac85-94de38c5e123.jpg?v=1765820936
   Price: $25.00 USD
 - [NHL Boston Bruins Tie Clip](https://varsity54.com/products/nhl-boston-bruins-tie-clip): Dress like a champion with our Boston Bruins Tie Clip; an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie clip featuring the Boston Bruins team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. The expert craftsmanship of our base metal tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:15Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BRU-TC_8d5f8a0d-0a0e-4bec-abdf-ce53697f2a9f.jpg?v=1765821089
   Price: $45.00 USD
 - [NFL Los Angeles Chargers Tie Clip](https://varsity54.com/products/nfl-los-angeles-chargers-tie-clip): Carry the Los Angeles Chargers from stadium to boardroom with this Officially Licensed NFL tie clip. This tie clip features the Los Angeles Chargers logo in silver plated metal with enamel details. The expert craftsmanship of our plated silver plated tie clip ensures long-lasting durability. Pairs perfectly with our matching Los Angeles Chargers Cufflinks.
-  Updated: 2026-04-10T11:59:15Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SDG3-TC.jpg?v=1765820861
   Price: $45.00 USD
 - [NCAA University of Kentucky Wildcats Lapel Pin](https://varsity54.com/products/ncaa-university-of-kentucky-wildcats-lapel-pin): If you are a fashionable fan of the Kentucky Wildcats, upgrade your ensemble with the officially licensed University of Kentucky Wildcats Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:16Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UK2-LP.jpg?v=1765820864
   Price: $25.00 USD
 - [MLS FC Cincinnati Cufflinks](https://varsity54.com/products/mls-fc-cincinnati-cufflinks): Wear your love for FC Cincinnati with pride with our officially licensed FC Cincinnati Cufflinks. These unique cufflinks feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our FC Cincinnati Lapel Pin.
-  Updated: 2026-04-10T11:59:16Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-FCC-SL_d6c906fb-e425-42a7-9541-b04f5e339b80.jpg?v=1765820866
   Price: $49.00 USD
 - [MLB Atlanta Braves Cufflinks](https://varsity54.com/products/mlb-atlanta-braves-cufflinks): Rep the Atlanta Braves during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-11T16:24:06Z
+  Updated: 2026-04-17T14:19:44Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AB-SL_3a76cd14-b37b-4e63-8b2b-e603e61f236d.jpg?v=1765820866
   Price: $49.00 USD
 - [NCAA University of Virginia Cavaliers Lapel Pin](https://varsity54.com/products/ncaa-university-of-virginia-cavaliers-lapel-pin): Display your Cavalier pride with this University of Virginia lapel pin! Featuring the UVA logo in its signature navy and Cavalier orange, support your team on your lapel. Made with enamel on silver tone plated metal, support the Cavaliers not only on game day but every day! Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:16Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UVA3-LP.jpg?v=1765820868
   Price: $25.00 USD
 - [Philadelphia Phillies Tie Clip](https://varsity54.com/products/philadelphia-phillies-tie-clip): Rep the Philadelphia Phillies during baseball season or year-round with officially licensed MLB tie clip, and go out to the old ball game in style. This baseball tie clip features the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:16Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PP-TC.jpg?v=1765820869
   Price: $45.00 USD
 - [MLB Houston Astros Tequila Sunrise Cufflinks](https://varsity54.com/products/mlb-houston-astros-tequila-sunrise-cufflinks): As a throwback to the tequila sunrise era for the Houston Astros, these officially licensed cufflinks feature the Tequila Sunrise design inside their home state, Texas. This unique set of cufflinks feature the vintage team logo in silver tone metal with enamel details to carry your favorite team with you from ballpark to boardroom.
-  Updated: 2026-04-10T11:59:16Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ASTEQ-SL.jpg?v=1765820870
   Price: $49.00 USD
 - [NBA Los Angeles Lakers Cufflinks](https://varsity54.com/products/nba-los-angeles-lakers-cufflinks): Wilt, Magic, Kareem and Kobe all have worn the Lakers logo with class, and so can you with the Los Angeles Lakers Cufflinks. In no other arena will you see so many esteemed fans in suits and cuffs; here is your chance to own a staple for the Staples Center. The iconic team colors of yellow and purple are enameled into a die-cut silver tone cufflink in the shape of the Lakers logo. Officially licensed NBA Lakers accessories.
-  Updated: 2026-04-10T11:59:16Z
+  Updated: 2026-04-17T14:16:06Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LAL-SL_469a9875-b22a-46bb-95b7-4e0655104c43.jpg?v=1765820898
   Price: $24.50 USD
 - [NCAA Memphis Tigers Cufflinks](https://varsity54.com/products/ncaa-memphis-tigers-cufflinks): Represent your alma mater with the Memphis Tigers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:17Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MPT-SL.jpg?v=1765820900
   Price: $49.00 USD
 - [NCAA Iowa State Cyclones Cufflinks](https://varsity54.com/products/ncaa-iowa-state-cyclones-cufflinks): Represent your alma mater with the Iowa State Cyclones Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:17Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ISC-SL_cff904c5-6812-4728-aa6d-6dd37105b6e9.jpg?v=1765820903
   Price: $49.00 USD
 - [MLS Minnesota United FC Cufflinks](https://varsity54.com/products/mls-minnesota-united-fc-cufflinks): Wear your love for The Minnesota United FC with pride with our officially licensed Minnesota United FC Cufflinks. These unique cufflinks feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our Minnesota United FC Lapel Pin.
-  Updated: 2026-04-10T11:59:17Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MUFC-SL.jpg?v=1765820903
   Price: $49.00 USD
 - [NCAA Syracuse University Cufflinks](https://varsity54.com/products/ncaa-syracuse-university-cufflinks): Represent your alma mater with the Syracuse University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-13T13:28:29Z
+  Updated: 2026-04-21T14:23:06Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SU-SL.jpg?v=1765820904
   Price: $49.00 USD
 - [NCAA University of Utah Utes Cufflinks](https://varsity54.com/products/ncaa-university-of-utah-utes-cufflinks): Represent your alma mater with the University of Utah Utes Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:17Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UTE-SL.jpg?v=1765820904
   Price: $49.00 USD
 - [NHL Las Vegas Golden Knights Cufflinks](https://varsity54.com/products/nhl-las-vegas-golden-knights-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Las Vegas Golden Knights Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Las Vegas Golden Knights accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-13T23:33:00Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LVGK-SL.jpg?v=1765820906
   Price: $49.00 USD
 - [NCAA University of North Carolina Tar Heels Tie Bar](https://varsity54.com/products/ncaa-university-of-north-carolina-tar-heels-tie-bar): Be the champion of style and accessorize your tie with the University of North Carolina Tar Heels Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-11T08:18:16Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NC-TB.jpg?v=1765820906
   Price: $39.00 USD
 - [Kennesaw State Cufflinks](https://varsity54.com/products/kennesaw-state-cufflinks): From first downs to 3 pointers, sport our Kennesaw State Cufflinks on your cuff to score big fashion points and support your favorite NCAA team. The official team logo is detailed in enamel on a silver plated setting, offering you a unique way to show your team spirit. Let your devotion to Kennesaw State infiltrate your wardrobe in the most dapper way.
-  Updated: 2026-04-10T11:59:18Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KENS-SL.jpg?v=1765820906
   Price: $49.00 USD
 - [NCAA Baylor University Bears Tie Clip](https://varsity54.com/products/ncaa-baylor-university-bears-tie-clip): Hold your tie in place while also representing the Baylor Bears with this sleek tie clip. This clip features the official logo of Baylor University in full color enamel on silver plated metal. A small but mighty way to support the Baylor Bears wherever you are, whether that's at the office or at home with friends. Officially licensed by NCAA.
-  Updated: 2026-04-10T11:59:18Z
+  Updated: 2026-04-22T01:26:38Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BU2-TC_6c36c5b1-4f1f-4333-87c7-c84bd88e508e.jpg?v=1765820907
   Price: $45.00 USD
 - [NFL Dallas Cowboys State Shaped Cufflinks](https://varsity54.com/products/nfl-dallas-cowboys-state-shaped-cufflinks): Rep the Dallas Cowboys no matter the season, with these officially licensed NFL cufflinks, showcasing your favorite team's logo inside their home state map. This unique set features the official team logo in a silver tone metal with enamel details to bring your favorite team with you from stadium to boardroom. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:18Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSDC-SL_7262dcd4-d14d-408f-9f67-d94cc8bf3949.jpg?v=1765820907
   Price: $49.00 USD
 - [NFL Tennessee Titans Cufflinks](https://varsity54.com/products/nfl-tennessee-titans-cufflinks): From first downs to touchdowns, sport the Tennessee Titans Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Tennessee Titans infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:18Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TEN-SL.jpg?v=1765820909
   Price: $49.00 USD
 - [NCAA University of Illinois Fighting Illini Cufflinks](https://varsity54.com/products/ncaa-university-of-illinois-fighting-illini-cufflinks): Represent your alma mater with the University of Illinois Fighting Illini Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-15T18:11:43Z
+  Updated: 2026-04-21T18:06:10Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ILL-SL_e1ad9025-85a6-4bb0-9acf-3f06dbe23ba4.jpg?v=1765820909
   Price: $49.00 USD
 - [NCAA Penn State University Nittany Lions Tie Clip](https://varsity54.com/products/ncaa-penn-state-university-nittany-lions-tie-clip): Dress like a champion with our Penn State University Nittany Lions Tie Clip; an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie clip featuring the Penn State Nittany Lions team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. The expert craftsmanship of our base metal tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:19Z
+  Updated: 2026-04-22T00:31:14Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PSU-TC.jpg?v=1765820909
   Price: $45.00 USD
 - [NHL St. Louis Blues Cufflinks](https://varsity54.com/products/nhl-st-louis-blues-cufflinks): St. Louis is known for three things: great barbecue, blues and the Blues (also the Arch is quite nice). Use these cufflinks as a way of telling your co-workers that you can't do lunch this afternoon, the Blues scored five and you have to make it to Scottrade for your taco. Featuring the official logo of the Saint Louis Blues in enamel on silver tone plated metal, show your STL pride with the officially licensed NHL cufflinks.
-  Updated: 2026-04-10T11:59:19Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BLU-SL.jpg?v=1765820909
   Price: $49.00 USD
 - [NFL New Orleans Saints Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-new-orleans-saints-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed New Orleans Saints cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the New Orleans Saints Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:19Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NOS-CT.jpg?v=1765820909
   Price: $115.00 USD
 - [MLS Portland Timbers Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/mls-portland-timbers-cufflinks-and-lapel-pin-gift-set): Wear your love for The Portland Timbers with pride with our officially licensed Portland Timbers Cufflinks and Lapel Pin Gift Set. These unique cufflinks and lapel pin feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks and lapel pin ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:19Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PT-CL_cb434548-f9f7-4eac-8fc7-03c2109b7db8.jpg?v=1765820909
   Price: $115.00 USD
 - [NFL Pittsburgh Steelers Cufflinks](https://varsity54.com/products/nfl-pittsburgh-steelers-cufflinks): The famous Steelers logo cufflinks make a wonderful gift for the die hard fan of the Pittsburgh Steelers. Wear the Steelmark of the Black and Gold with pride. The Rooney family put the Steelers logo on only one side of their helmets, unfortunately you'll probably not get away with only cuffing one of your sleeves. Constructed with enamel details on a silver tone plated metal setting, these officially licensed NFL cufflinks will show your loyalty to your favorite football team without compromising your style.
-  Updated: 2026-04-15T16:13:48Z
+  Updated: 2026-04-21T14:14:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PIT-SL.jpg?v=1765820910
   Price: $49.00 USD
 - [NCAA Clemson University Tigers Cufflinks](https://varsity54.com/products/ncaa-clemson-university-tigers-cufflinks): Represent your alma mater with the Clemson University Tigers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-15T21:13:38Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLM-SL.jpg?v=1765820910
   Price: $49.00 USD
 - [NCAA University of Arkansas Razorback Cufflinks](https://varsity54.com/products/ncaa-university-of-arkansas-razorback-cufflinks): Represent your alma mater with the University of Arkansas Razorback Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-14T20:13:13Z
+  Updated: 2026-04-22T03:17:21Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ARK-SL.jpg?v=1765820909
   Price: $49.00 USD
 - [NCAA University of South Dakota Lapel Pin](https://varsity54.com/products/ncaa-university-of-south-dakota-lapel-pin): If you are a fashionable fan of the USD Coyotes, upgrade your ensemble with the officially licensed University of South Dakota Coyotes Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-15T21:00:35Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-USD-LP.jpg?v=1765820909
   Price: $25.00 USD
 - [NHL Boston Bruins Cufflinks & Tie Clip Gift Set](https://varsity54.com/products/nhl-boston-bruins-cufflinks-tie-clip-gift-set): A perfect gift for fans of the Boston Bruins Hockey team! This set includes a pair of our cufflinks with our matching tie clip featuring the Bruins logo in yellow, black, and white enamel. Sport your loyalty to your favorite hockey team on your cuff and chest with our officially licensed NHL gift set!
-  Updated: 2026-04-10T11:59:20Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BRU-CT.jpg?v=1765820912
   Price: $115.00 USD
 - [NCAA Rice University Owls Cufflinks](https://varsity54.com/products/ncaa-rice-university-owls-cufflinks): Represent your alma mater with the Rice University Owls Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:20Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RU2-SL.jpg?v=1765820912
   Price: $49.00 USD
 - [NCAA Purdue University Lapel Pin](https://varsity54.com/products/ncaa-purdue-university-lapel-pin): If you are a fashionable fan of the Boilermakers, upgrade your ensemble with the officially licensed Purdue University Lapel Pin on your lapel. Featuring the official university logo in enamel on silver tone plated metal, sport this collegiate pin any day of the week to support your favorite team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:20Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PU2-LP.jpg?v=1765820912
   Price: $25.00 USD
 - [NCAA Marquette Golden Eagle Cufflinks](https://varsity54.com/products/ncaa-marquette-golden-eagle-cufflinks): Represent your alma mater with the Marquette Golden Eagle Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T12:56:17Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MAR-SL_fd93773d-9af1-451b-afdc-271a946b32e1.jpg?v=1765820912
   Price: $49.00 USD
 - [NFL Cleveland Browns Cufflinks](https://varsity54.com/products/nfl-cleveland-browns-cufflinks): Welcome to the Dawg Pound! The Cleveland Browns Cufflinks feature the official helmet logo of the Browns in their team colors of orange and brown on a silver tone plated setting. Celebrate the Kardiak Kids, Jim Brown, Bernie Kosar and more with the officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:21Z
+  Updated: 2026-04-17T14:17:15Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLE-SL.jpg?v=1765820914
   Price: $49.00 USD
 - [NHL Chicago Blackhawks Cufflinks](https://varsity54.com/products/nhl-chicago-blackhawks-cufflinks): Not much stays the same these days but the Blackhawks still play smash mouth hockey and their logo remains extremely similar to the one designed by Frederic McLaughlin's wife when only six teams played in the NHL. Put Tommy Hawk on your cuff and support your team in style with our Chicago Blackhawks Cufflinks. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability. Officially licensed by the NHL.
-  Updated: 2026-04-13T13:20:56Z
+  Updated: 2026-04-22T13:43:57Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BHK-SL_f072dfc0-2926-474a-9bf2-6fe25a9017ce.jpg?v=1765820913
   Price: $49.00 USD
 - [Inter Miami CF Pink Tie Clip](https://varsity54.com/products/inter-miami-cf-pink-tie-clip): Wear your love for Inter Miami CF with pride with our officially licensed Inter Miami CF Pink Tie Bar. This unique tie bar features the official logo in silver plated metal with enamel details. The expert craftsmanship of our tie bar ensures long-lasting durability. Pairs perfectly with our Inter Miami CF Cufflinks.
-  Updated: 2026-04-10T11:59:21Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-IMCF-PK-TC.jpg?v=1765820914
   Price: $45.00 USD
 - [NCAA Nebraska Herbie Husker Mascot Tie Clip](https://varsity54.com/products/ncaa-nebraska-herbie-husker-mascot-tie-clip): Represent the University of Nebraska Lincoln with our UNL Herbie Husker Mascot Tie Clip. This Tie Clip features Herbie Husker, UNL's mascot, with the school colors vibrantly printed. The expert craftsmanship of our tie clip ensures long-lasting durability. Pair with our UNL Herbie Husker Mascot Cufflinks or Lapel Pin.
-  Updated: 2026-04-10T11:59:21Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UNLHM-TC.jpg?v=1765820913
   Price: $45.00 USD
 - [MLB Boston Red Sox Classic Cufflinks](https://varsity54.com/products/mlb-boston-red-sox-classic-cufflinks): Celebrate one of the most iconic sports franchises in the world with the Classic Boston Red Sox Cufflinks, featuring the distinct "B" logo in red enamel on a round navy background. Officially licensed MLB Cufflinks.
-  Updated: 2026-04-10T11:59:21Z
+  Updated: 2026-04-20T11:50:10Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SOX2-SL_fa2008b0-2adb-4c8c-b92a-2723a525bdcb.jpg?v=1765820914
   Price: $49.00 USD
 - [NFL New York Giants State Shaped Lapel Pin](https://varsity54.com/products/nfl-new-york-giants-state-shaped-lapel-pin): Represent the New York Giants every day with this lapel pin bearing the Giants logo inside their home state of New York! This pin features the official team logo in plated base metal with enamel details, showcasing your love for the game even at the office. Pairs with matching cufflink set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:22Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SNYG-LP.jpg?v=1765820914
   Price: $25.00 USD
 - [NCAA Nebraska Herbie Husker Mascot Cufflinks](https://varsity54.com/products/ncaa-nebraska-herbie-husker-mascot-cufflinks): Represent the University of Nebraska Lincoln with our UNL Herbie Husker Mascot Cufflinks. These cufflinks feature Herbie Husker, UNL's mascot, with the school colors vibrantly printed. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pair with our UNL Herbie Husker Mascot Lapel Pin or Tie Clip.
-  Updated: 2026-04-10T11:59:22Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UNLHM-SL.jpg?v=1765820914
   Price: $49.00 USD
 - [MLB New York Yankees State Shaped Cufflinks](https://varsity54.com/products/mlb-new-york-yankees-state-shaped-cufflinks): Rep the New York Yankees no matter the season, with these officially licensed MLB cufflinks, showcasing your favorite team's logo inside their home state map. This unique set features the official team logo in a silver tone metal with enamel details to bring your favorite team with you from ballpark to boardroom. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:22Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SNY-SL.jpg?v=1765820914
   Price: $49.00 USD
 - [NFL Dallas Cowboys Throwback Helmet Cufflinks](https://varsity54.com/products/nfl-dallas-cowboys-throwback-helmet-cufflinks): The vintage helmet inspired Retro Dallas Cowboys Helmet Cufflinks are perfect for the lifelong fan America's Team, featuring the 70's style, double bar facemask helmet with the Cowboys logo on plated base metal with enamel details. Officially licensed by the NFL.
-  Updated: 2026-04-15T16:00:31Z
+  Updated: 2026-04-20T15:18:17Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DAL3-SL.jpg?v=1765820915
   Price: $49.00 USD
 - [NBA Chicago Bulls Tie Bar](https://varsity54.com/products/nba-chicago-bulls-tie-bar): Whether you are courtside or watching the game at your favorite sports bar, the Chicago Bulls Tie Bar is sure to be a slam dunk for any occasion. Support your favorite NBA team in style with an officially licensed sliding tie bar featuring the Chicago Bulls logo in enamel. Presented in official NBA gift packaging with an interior designed to mimic the texture of a real basketball.
-  Updated: 2026-04-10T11:59:22Z
+  Updated: 2026-04-17T14:16:06Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BUL-TB_1e660c20-4078-4a29-9226-caa8d67c558b.jpg?v=1765820914
   Price: $19.50 USD
 - [NCAA Augustana University Cufflinks](https://varsity54.com/products/ncaa-augustana-university-cufflinks): Represent your alma mater with the Augustana University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:22Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AUG-SL.jpg?v=1765820914
   Price: $49.00 USD
 - [NFL Denver Broncos Vintage Cufflinks](https://varsity54.com/products/nfl-denver-broncos-vintage-cufflinks): Our Vintage Denver Broncos Cufflinks are the perfect throwback item of choice for the NFL fanatic, featuring the retro Broncos logo of the Bronco within the Denver D. What better way to celebrate the greats of the Broncos, like Elway, than a pair of cufflinks with charm and history? Wear your team with pride with the silver tone plated metal Broncos cufflinks with enamel details. Officially licensed by the NFL.
-  Updated: 2026-04-11T18:44:16Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DEN2-SL_791af1bc-92fb-47c4-9b73-fe776cfa0e69.jpg?v=1765820914
   Price: $49.00 USD
 - [NCAA University of Kansas Jayhawks Tie Bar](https://varsity54.com/products/ncaa-university-of-kansas-jayhawks-tie-bar): Be the champion of style and accessorize your tie with the University of Kansas Jayhawks Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:23Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KU-TB_58f438b9-f8d5-4d0c-a5f5-17f6b54611ba.jpg?v=1765820915
   Price: $39.00 USD
 - [NFL Green Bay Packers 3-Piece Cushion Gift Set](https://varsity54.com/products/nfl-green-bay-packers-3-piece-cushion-gift-set): The ultimate gift for the football lover in your life, the Green Bay Packers 3-Piece Cushion Gift Set includes a pair of officially licensed cufflinks, a money clip and team tie bar. Ideal for the fashionable fan whose loyalty knows no bounds, this gift set is a triple threat  to help you support your team in the most sophisticated of ways. Presented in official NFL gift packaging with turf interior. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:23Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: 3 Piece Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GBP-3P2.jpg?v=1765820914
   Price: $160.00 USD
 - [NCAA Virginia Tech Hokies Cufflinks](https://varsity54.com/products/ncaa-virginia-tech-hokies-cufflinks): Represent your alma mater with the Virginia Tech Hokies Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:23Z
+  Updated: 2026-04-19T04:19:48Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VTC2-SL.jpg?v=1765820915
   Price: $49.00 USD
 - [NCAA Texas Longhorns Cufflinks](https://varsity54.com/products/ncaa-texas-longhorns-cufflinks): The absolute best way to say Hook 'Em! Show off your longhorn pride in style with the officially licensed University of Texas Longhorns Cufflinks. Celebrate the greats like Ricky Williams, Earl Campbell, Vince Young, Kevin Durant and more! Showing the Burnt Orange on your cuffs will bring you back to the time on the 40 Acres. Buy them for yourself or give the perfect gift to your favorite Texas Ex. These UT Longhorn cufflinks are constructed with silver tone plated base metal with burnt orange enamel detailing, with bullet back closure for ease of use. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-14T20:14:06Z
+  Updated: 2026-04-19T21:32:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UT-SL.jpg?v=1765820914
   Price: $49.00 USD
 - [NCAA University of Texas Longhorns Tie Bar](https://varsity54.com/products/ncaa-university-of-texas-longhorns-tie-bar): Be the champion of style and accessorize your tie with the University of Texas Longhorns Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:23Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UT-TB.jpg?v=1765820914
   Price: $39.00 USD
 - [NFL Los Angeles Rams Cufflinks](https://varsity54.com/products/nfl-los-angeles-rams-cufflinks): From first downs to touchdowns, sport the Los Angeles Rams Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Los Angeles Rams infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:23Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RAM-SL.jpg?v=1765820915
   Price: $49.00 USD
 - [MLB Houston Astros State Shaped Cufflinks](https://varsity54.com/products/mlb-houston-astros-state-shaped-cufflinks): Rep the Houston Astros no matter the season, with these officially licensed MLB cufflinks, showcasing your favorite team's logo inside their home state map. This unique set features the official team logo in a silver tone metal with enamel details to bring your favorite team with you from ballpark to boardroom. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:24Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SHA-SL.jpg?v=1765820915
   Price: $49.00 USD
 - [NCAA North Dakota State University Cufflinks](https://varsity54.com/products/ncaa-north-dakota-state-university-cufflinks): Represent your alma mater with the North Dakota State University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:24Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NDSU-SL_a4ceb396-467d-4380-b5a3-f1d258b08031.jpg?v=1765820915
   Price: $49.00 USD
 - [Kennesaw State Lapel Pin](https://varsity54.com/products/kennesaw-state-lapel-pin): From first downs to 3 pointers, sport our Kennesaw State Lapel Pin on your lapel to score big fashion points and support your favorite NCAA team. The official team logo is detailed in enamel on a silver plated setting, offering you a unique way to show your team spirit. Let your devotion to Kennesaw State infiltrate your wardrobe in the most dapper way.
-  Updated: 2026-04-10T11:59:24Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KENS-LP.jpg?v=1765820917
   Price: $25.00 USD
 - [NCAA Oregon Ducks Mascot Cufflinks](https://varsity54.com/products/ncaa-oregon-ducks-mascot-cufflinks): Represent your alma mater with the Oregon Ducks Mascot Cufflinks, featuring the official face of the school mascot. Great for the boardroom or game days, these cufflinks showcase the university mascot in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:24Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ODM-SL.jpg?v=1765820917
   Price: $49.00 USD
 - [MLS FC Cincinnati Lapel Pin](https://varsity54.com/products/mls-fc-cincinnati-lapel-pin): Wear your love for FC Cincinnati with pride with our officially licensed FC Cincinnati Lapel Pin. This unique lapel pin features the official logo in silver plated metal with enamel details. The expert craftsmanship of our lapel pin ensures long-lasting durability. Pairs perfectly with our FC Cincinnati Cufflinks.
-  Updated: 2026-04-10T11:59:24Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-FCC-LP_5aca0a03-952a-4390-b38b-3dd58a25726c.jpg?v=1765821041
   Price: $25.00 USD
 - [MLB San Francisco Giants Cufflinks](https://varsity54.com/products/mlb-san-francisco-giants-cufflinks): Root for your favorite team in style with the San Francisco Giants Cufflinks, featuring the Giants' logo detailed in enamel on a shiny, silver-tone plated metal. Honor the some of the greatest hitters in major league history: Willie McCovey, Willie Mays, Orlando Cepeda, Bobby and Barry Bonds were all proud to be a part of the best in the west. Officially licensed MLB cufflinks.
-  Updated: 2026-04-10T11:59:24Z
+  Updated: 2026-04-17T14:19:44Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SFG-GL.jpg?v=1765820917
   Price: $49.00 USD
 - [MLB New York Yankees Cufflinks](https://varsity54.com/products/mlb-new-york-yankees-cufflinks): Rep the New York Yankees during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-15T13:14:57Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYY-SL.jpg?v=1765820924
   Price: $49.00 USD
 - [MLB Boston Red Sox Cufflinks](https://varsity54.com/products/mlb-boston-red-sox-cufflinks): Legends such as Babe Ruth and Ted Williams have proudly worn the uniform of the Boston Red Sox. Modern-day players such as Fred Lynn, Jim Rice, Carl Yastrzemski, Wade Boggs, and Roger Clemens have carried on the Red Sox tradition. Sport our Boston Red Sox Cufflinks, featuring their iconic red "Socks" logo and the team's name on a round plated base metal cufflink with white enamel. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:25Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BRS-SL_64b73706-dbbe-48ee-8f90-55c3bbe06eb7.jpg?v=1765820924
   Price: $49.00 USD
 - [MLB Chicago Cubs State Shaped Cufflinks](https://varsity54.com/products/mlb-chicago-cubs-state-shaped-cufflinks): Rep the Chicago Cubs no matter the season, with these officially licensed MLB cufflinks, showcasing your favorite team's logo inside their home state map. This unique set features the official team logo in a silver tone metal with enamel details to bring your favorite team with you from ballpark to boardroom. Includes branded packaging. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:25Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SCC-SL.jpg?v=1765820924
   Price: $49.00 USD
 - [NFL New Orleans Saints Tie Bar](https://varsity54.com/products/nfl-new-orleans-saints-tie-bar): Dress like a champion with the New Orleans Saints Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the New Orleans Saints team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:59:25Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NOS-TB.jpg?v=1765820924
   Price: $39.00 USD
 - [MLS FC Cincinnati Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/mls-fc-cincinnati-cufflinks-and-lapel-pin-gift-set): Wear your love for FC Cincinnati with pride with our officially licensed FC Cincinnati Cufflinks and Lapel Pin Gift Set. These unique cufflinks and lapel pin feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks and lapel pin ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:25Z
+  Updated: 2026-04-17T14:11:48Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-FCC-CL_88f95379-088e-4036-8018-0471e1bae93c.jpg?v=1765820924
   Price: $115.00 USD
 - [NCAA South Dakota State University Cufflinks](https://varsity54.com/products/ncaa-south-dakota-state-university-cufflinks): Represent your alma mater with the South Dakota State University, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-13T14:25:57Z
+  Updated: 2026-04-17T14:11:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SDSU-SL.jpg?v=1765820924
   Price: $49.00 USD
 - [NCAA Minnesota Gophers Lapel Pin](https://varsity54.com/products/ncaa-minnesota-gophers-lapel-pin): Represent your alma mater with the Minnesota Gophers Lapel Pin, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, this lapel pin showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:26Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MG-LP_0ea78fad-8ea6-4436-bafa-9f0d794b1847.jpg?v=1765820925
   Price: $25.00 USD
 - [NCAA North Carolina Tar Heels Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-north-carolina-tar-heels-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines North Carolina Tar Heels cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the face paint but wants to show where his loyalty lies, upgrade your style with the North Carolina Tar Heels Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-11T08:11:57Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NC-CT.jpg?v=1765820925
   Price: $115.00 USD
 - [New York Mets Lapel Pin](https://varsity54.com/products/new-york-mets-lapel-pin): Be the power hitter in the boardroom with the officially licensed New York Mets Lapel Pin on your lapel. Featuring the New York Mets team logo in enamel on silver tone plated metal, sport this MLB pin to take your style out of the ballpark and support your favorite team any day of the week without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:26Z
+  Updated: 2026-04-19T17:27:17Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYM-LP.jpg?v=1765820925
   Price: $25.00 USD
 - [MLB New York Mets Sugar Skull Lapel Pin](https://varsity54.com/products/mlb-new-york-mets-sugar-skull-lapel-pin): Combine your love for the New York Mets with your love for Día de Muertos by wearing this New York Mets sugar skull lapel pin! Featuring the official logo of the New York Mets on each sugar skull's cap, its a festive new way to show your team spirit. Features bullet backing for easy application and comes in branded packaging. Officially licensed by MLB.
-  Updated: 2026-04-10T11:59:26Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSNYM-LP.jpg?v=1765820926
   Price: $25.00 USD
 - [MLS Inter Miami CF Lapel Pin](https://varsity54.com/products/mls-inter-miami-cf-lapel-pin): Wear your love for Inter Miami CF with pride with our officially licensed Inter Miami CF Lapel Pin. This unique lapel pin features the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our Inter Miami CF Cufflinks.
-  Updated: 2026-04-12T00:44:56Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-IMCF-LP_f69ff5e7-9f4c-44c8-8442-afde7ddd1d86.jpg?v=1765820926
   Price: $25.00 USD
 - [NCAA Minnesota Gophers Cufflinks](https://varsity54.com/products/ncaa-minnesota-gophers-cufflinks): Represent your alma mater with the Minnesota Gophers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:26Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MG-SL_4bea65a7-54f4-4555-a912-f60021056de4.jpg?v=1765820927
   Price: $49.00 USD
 - [NCAA West Virginia Mountaineers Cufflinks](https://varsity54.com/products/ncaa-west-virginia-mountaineers-cufflinks): Represent your alma mater with the West Virginia Mountaineers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:26Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WVU-SL.jpg?v=1765820928
   Price: $49.00 USD
 - [NFL Green Bay Packers Throwback Helmet Cufflinks](https://varsity54.com/products/nfl-green-bay-packers-throwback-helmet-cufflinks): The vintage helmet inspired Retro Green Bay Packers Helmet Cufflinks are perfect for the lifelong Cheesehead, featuring the 70's style, double bar facemask helmet with the Packers logo. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:27Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PAC-SL.jpg?v=1765820928
   Price: $49.00 USD
 - [NCAA Creighton University Cufflinks](https://varsity54.com/products/ncaa-creighton-university-cufflinks): Represent your alma mater with the Creighton University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:27Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CR-SL.jpg?v=1765820928
   Price: $49.00 USD
 - [NCAA University of Florida Gators Tie Bar](https://varsity54.com/products/ncaa-university-of-florida-gators-tie-bar): Be the champion of style and accessorize your tie with the University of Florida Gators Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:27Z
+  Updated: 2026-04-21T03:13:41Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UFL-TB.jpg?v=1765820930
   Price: $39.00 USD
 - [MLB Boston Red Sox Lapel Pin](https://varsity54.com/products/mlb-boston-red-sox-lapel-pin): Be the power hitter in the boardroom with the officially licensed Boston Red Sox Lapel Pin on your lapel. Featuring the Boston Red Sox team logo in enamel on silver tone plated metal, sport this MLB pin to take your style out of the ballpark and support your favorite team any day of the week without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:27Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SOX-LP.jpg?v=1765820931
   Price: $25.00 USD
 - [MLB Boston Red Sox Sugar Skull Cufflinks & Lapel Pin Gift Set](https://varsity54.com/products/mlb-boston-red-sox-sugar-skull-cufflinks-lapel-pin-gift-set): Combine your love for the Boston Red Sox with your love for Día de Muertos with this gift set! Our gift set, including a set of cufflinks as well as a matching lapel pin, features the official logo of the Boston Red Sox on each sugar skull's cap. A festive new way to show your team spirit. Officially licensed by MLB.
-  Updated: 2026-04-10T11:59:27Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSBRS-CL_d85ba4e8-fa15-4162-bc82-ea91c65ad030.jpg?v=1765820930
   Price: $105.00 USD
 - [Pickleball Racket Silver Lapel Pin](https://varsity54.com/products/pickleball-racket-silver-lapel-pin): A tiny tribute to the fastest-growing sport in America.This silver-tone lapel pin features a textured pickleball paddle and bright yellow ball, capturing the energy of the game that’s sweeping the nation. Whether you're rallying on the court or just obsessed with the sport (like the rest of the country), this playful piece is a subtle shoutout to your favorite pastime.Add it to your blazer, bag, or hat - and let everyone know you're in on the pickleball craze. Paddle up.
-  Updated: 2026-04-10T11:59:27Z
+  Updated: 2026-04-17T14:19:42Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/AE-PCKB-LP_a1758aae-581a-466a-afb6-ab99fe3b9e0d.jpg?v=1765820930
   Price: $25.00 USD
 - [NCAA University of Missouri Tigers Cufflinks](https://varsity54.com/products/ncaa-university-of-missouri-tigers-cufflinks): Represent your alma mater with the University of Missouri Tigers Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:27Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MZO-SL.jpg?v=1765820932
   Price: $49.00 USD
 - [Sewanee Tiger Mascot Cufflinks](https://varsity54.com/products/sewanee-tiger-mascot-cufflinks): Showcase your school spirit at any sporting event with our Sewanee Tiger Mascot Cufflinks. Sporting the university's regal tiger mascot on a polished silver tone setting, these Sewanee Tiger Mascot cufflinks are a great way to rep your favorite university in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:28Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SWTM-SL_8d7070a4-33b4-49b8-be11-1bc5420bd868.jpg?v=1765820932
   Price: $49.00 USD
 - [NCAA Minnesota Gophers Mascot Cufflinks](https://varsity54.com/products/ncaa-minnesota-gophers-mascot-cufflinks): Represent your alma mater with the Minnesota Gophers Mascot Cufflinks, featuring the official face of the school mascot. Great for the boardroom or game days, these cufflinks showcase the university mascot in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:28Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MGM-SL.jpg?v=1765820933
   Price: $49.00 USD
 - [NCAA Clemson University Tigers Cufflinks & Tie Bar Gift Set](https://varsity54.com/products/ncaa-clemson-university-tigers-cufflinks-tie-bar-gift-set): Represent your alma mater with this Clemson University Tigers gift set featuring the official logo of your favorite collegiate team. Including a pair of Clemson Tigers cufflinks with the matching tie bar, this gift set has what you need to wear your support with pride. Officially licensed by the NCAA.
-  Updated: 2026-04-15T21:30:27Z
+  Updated: 2026-04-17T14:11:53Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLM-CT.jpg?v=1765820932
   Price: $115.00 USD
 - [NCAA University of Alabama Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/ncaa-university-of-alabama-cufflinks-and-lapel-pin-gift-set): ROLL TIDE!!! The classic 'Bama "A" symbol is expertly crafted in crimson with our University of Alabama Cufflinks and Lapel Pin Gift Set. Sing 'Yea Alabama' in style and celebrate arguably the most storied college football program in history. Don the Tide Cufflinks and Lapel Pin with your houndstooth coat in style! The expert craftsmanship of our base metal cufflinks and Lapel Pin ensures long-lasting durability. Officially licensed by the NCAA.
-  Updated: 2026-04-14T20:30:28Z
+  Updated: 2026-04-19T22:28:39Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ALA-CL.jpg?v=1765820934
   Price: $115.00 USD
 - [NCAA University of Iowa Hawkeyes Cufflinks](https://varsity54.com/products/ncaa-university-of-iowa-hawkeyes-cufflinks): Represent your alma mater with the Iowa Hawkeyes Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:28Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-IOW2-SL_0b9ec5d4-a86e-42d6-9408-dd0684cda6b2.jpg?v=1765820933
   Price: $49.00 USD
 - [NCAA Gold LSU Tigers Cufflinks](https://varsity54.com/products/ncaa-gold-lsu-tigers-cufflinks): The official logo of the NCAA's Louisiana State Tigers. Enamel cufflinks on a gold plated setting. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:28Z
+  Updated: 2026-04-17T14:11:48Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LSU-GL.jpg?v=1765820934
   Price: $49.00 USD
 - [NFL Dallas Cowboys Lapel Pin](https://varsity54.com/products/nfl-dallas-cowboys-lapel-pin): Show your team pride with the officially licensed Dallas Cowboys Lapel Pin on your lapel. Featuring the Dallas Cowboys team logo in enamel on silver tone plated metal, sport this NFL pin to support your football team any day of the week without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:29Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-COW-LP_11a7fe6a-a0ac-4a6f-8baa-84401642deb7.jpg?v=1765820935
   Price: $25.00 USD
 - [NFL Denver Broncos Tie Clip](https://varsity54.com/products/nfl-denver-broncos-tie-clip): Carry the Denver Broncos Tie Clip from stadium to boardroom with this Officially Licensed NFL tie clip. This tie clip features the Denver Broncos logo in silver plated metal with enamel details. The expert craftsmanship of our plated silver plated tie clip ensures long-lasting durability. Pairs perfectly with our matching Denver Broncos items.
-  Updated: 2026-04-10T11:59:29Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DEN-TC.jpg?v=1765820935
   Price: $45.00 USD
 - [NFL New Orleans Saints Retro Helmet Cufflinks](https://varsity54.com/products/nfl-new-orleans-saints-retro-helmet-cufflinks): From first downs to touchdowns, sport the Retro New Orleans Saints Helmet Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The football team's helmet logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the New Orleans Saints infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:29Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NOSH-SL.jpg?v=1765820936
   Price: $49.00 USD
 - [NFL Philadelphia Eagles Tie Clip](https://varsity54.com/products/nfl-philadelphia-eagles-tie-clip): Dress like a champion with our Philadelphia Eagles Tie Clip; an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie clip featuring the Philadelphia Eagles team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. The expert craftsmanship of our base metal tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:29Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PHI-TC_540b3107-20a4-4b62-b92f-04ab53227a37.jpg?v=1765820936
   Price: $45.00 USD
 - [MLB New York Mets Silver Edition Cufflinks](https://varsity54.com/products/mlb-new-york-mets-silver-edition-cufflinks): Rep the New York Mets during baseball season or year-round with officially licensed MLB cufflinks, and go out to the old ball game in style. These baseball cufflinks feature the official team logo in an elegant silver tone metal with contrasting finishes to bring your favorite team to your ensemble with sophisticated style.
-  Updated: 2026-04-10T11:59:29Z
+  Updated: 2026-04-22T21:14:39Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYM-SS.jpg?v=1765820937
   Price: $49.00 USD
 - [MLB New York Yankees Sugar Skull Cufflinks & Lapel Pin Gift Set](https://varsity54.com/products/mlb-new-york-yankees-sugar-skull-cufflinks-lapel-pin-gift-set): Combine your love for the New York Yankees with your love for Día de Muertos with this gift set! Our gift set, including a set of cufflinks as well as a matching lapel pin, features the official logo of the New York Yankees on each sugar skull's cap. A festive new way to show your team spirit. Officially licensed by MLB.
-  Updated: 2026-04-10T11:59:29Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSNYY-CL_4c3bfdc6-c496-4a5a-a31f-6c1b05b4ad52.jpg?v=1765820947
   Price: $105.00 USD
 - [NCAA Mankato State Stomper Mascot Cufflinks](https://varsity54.com/products/ncaa-mankato-state-stomper-mascot-cufflinks): Represent Mankato State University with our Mankato State Stomper Mascot Cufflinks. These cufflinks feature Stomper, Mankato State's mascot, with the school colors vibrantly printed. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pair with our Mankato State Stomper Mascot Lapel Pin or Tie Clip.
-  Updated: 2026-04-10T11:59:29Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MSSM-SL_daef4110-894c-4702-8fa4-1d62f87a1729.jpg?v=1765821117
   Price: $49.00 USD
 - [Marvel Doctor Strange Symbol Cufflinks](https://varsity54.com/products/marvel-doctor-strange-symbol-cufflinks): Forget everything you think you know about cufflinks. These gold toned cufflinks feature the symbol of Doctor Strange, enhanced by the striking green background of the time stone in the Sanctum Sanctorum. Become a master of time and space like Doctor Strange with these in your hands. mbued with the power of superhero craftsmanship, our base metal cufflinks are built to withstand the mightiest battles and cosmic challenges. Officially licensed by Marvel.
-  Updated: 2026-04-11T07:19:07Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MV-DRS-GL.jpg?v=1765820944
   Price: $65.00 USD
 - [NFL New York Jets Cufflinks](https://varsity54.com/products/nfl-new-york-jets-cufflinks): From first downs to touchdowns, sport the New York Jets Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Jets infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-13T13:27:38Z
+  Updated: 2026-04-19T15:06:37Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-JETS-SL_257ae2f3-8f45-4ef4-9cbc-8ca1605e18f0.jpg?v=1765820944
   Price: $49.00 USD
 - [NFL New York Jets Tie Bar](https://varsity54.com/products/nfl-new-york-jets-tie-bar): Dress like a champion with the New York Jets Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the New York Jets team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:59:30Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-JETS-TB.jpg?v=1765820945
   Price: $39.00 USD
 - [MLS Inter Miami CF Cufflinks](https://varsity54.com/products/mls-inter-miami-cf-cufflinks): Wear your love for Inter Miami CF with pride with our officially licensed Inter Miami CF Cufflinks. These unique cufflinks feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our Inter Miami CF Lapel Pin.
-  Updated: 2026-04-10T11:59:31Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-IMCF-SL_9950aca0-6e74-4dbe-a5c0-1ecf34424b8e.jpg?v=1765820945
   Price: $49.00 USD
 - [NCAA Minnesota Gophers Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/ncaa-minnesota-gophers-cufflinks-and-lapel-pin-gift-set): Represent your alma mater with the Minnesota Gophers Cufflinks and Lapel Pin Gift Set, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, this gift set showcases the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:31Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MG-CL.jpg?v=1765820946
   Price: $115.00 USD
 - [NCAA University of Florida Gators Cushion Money Clip](https://varsity54.com/products/ncaa-university-of-florida-gators-cushion-money-clip): Keep a firm hold on your cash while repping your favorite college team with the University of Florida Gators Cushion Money Clip. A modern update to your classic money clip, this officially licensed NCAA accessory displays the University of Florida Gators logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and featuress a beveled edge on a cushion shaped design for a sleek look. Officially licensed NCAA money clip.
-  Updated: 2026-04-10T11:59:31Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UFLG-MC2.jpg?v=1765820945
   Price: $49.00 USD
 - [MLB LA Dodgers State Shaped Cufflinks](https://varsity54.com/products/mlb-la-dodgers-state-shaped-cufflinks): Rep the LA Dodgers no matter the season, with these officially licensed MLB cufflinks, showcasing your favorite team's logo inside their home state map. This unique set features the official team logo in a silver tone metal with enamel details to bring your favorite team with you from ballpark to boardroom. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:31Z
+  Updated: 2026-04-20T21:49:37Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SLAD-SL.jpg?v=1765820946
   Price: $49.00 USD
 - [NHL Seattle Kraken Cufflinks & Tie Clip Gift Set](https://varsity54.com/products/nhl-seattle-kraken-cufflinks-tie-clip-gift-set): Represent the Seattle Kraken Hockey Team with this gift set featuring a pair of cufflinks and tie bar bearing the Kraken's logo! Made from stainless steel, the logo features a navy blue tentacle slithering up the sea and ice blue S to a pop of red. Celebrate this hockey team with their logo on your cuff and holding your tie in place! Officially licensed by the NHL.
-  Updated: 2026-04-10T11:59:31Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KRAK-CT_d5a5186c-a5fa-4f3b-84e0-a0176c6a6f1d.jpg?v=1765820947
   Price: $125.00 USD
 - [NCAA Iowa State Cyclones Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-iowa-state-cyclones-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Iowa State Cyclones cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the Iowa State Cyclones Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:31Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ISC-CT_5b9d3090-7f6c-4922-a0a2-80698961c17c.jpg?v=1765820948
   Price: $115.00 USD
 - [NCAA Virginia Cavaliers Cufflinks & Tie Clip Gift Set](https://varsity54.com/products/ncaa-virginia-cavaliers-cufflinks-tie-clip-gift-set): Display your Cavalier pride with this gift set including University of Virginia cufflinks and tie bar! Featuring the UVA logo in its signature navy and Cavalier orange, support your team on your cuffs and tie. Made with enamel on silver tone plated metal, support the Cavaliers not only on game day but every day! Officially licensed by the NCAA.
-  Updated: 2026-04-14T22:14:09Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UVA-CT_b4d021e0-e73a-4e9c-a9e3-3443c5392bec.jpg?v=1765820947
   Price: $125.00 USD
 - [NCAA University of Arizona Wildcats Tie Bar](https://varsity54.com/products/ncaa-university-of-arizona-wildcats-tie-bar): Be the champion of style and accessorize your tie with the University of Arizona Wildcats Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:32Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AZ-TB.jpg?v=1765820948
   Price: $39.00 USD
 - [NFL Atlanta Falcons Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-atlanta-falcons-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Atlanta Falcons cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Atlanta Falcons Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:32Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ATF-CT.jpg?v=1765820948
   Price: $125.00 USD
 - [NCAA Penn State Nittany Lion Mascot Lapel Pin](https://varsity54.com/products/ncaa-penn-state-nittany-lion-mascot-lapel-pin): Represent your alma mater with the Penn State University Mascot Lapel Pin, featuring the official face of the school mascot. Great for the boardroom or game days, this lapel pin showcases the university mascot in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:32Z
+  Updated: 2026-04-17T14:11:48Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PSUM-LP.jpg?v=1765820948
   Price: $25.00 USD
 - [NFL Cincinnati Bengals Cufflinks](https://varsity54.com/products/nfl-cincinnati-bengals-cufflinks): From first downs to touchdowns, sport these Cincinnati Bengals cufflinks to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Features a bullet closure for ease of dress. Pair with our Cincinnati Bengals Lapel Pin and Tie Clip to complete your look.
-  Updated: 2026-04-10T11:59:32Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BNG3-SL.jpg?v=1765820950
   Price: $49.00 USD
 - [MLB New York Mets Silver Cufflinks](https://varsity54.com/products/mlb-new-york-mets-silver-cufflinks): New York has such a strong tradition of baseball history and it's not just that team in the Bronx. Being a Mets fan is a badge of honor and sign that you are a New York fan, thick and thin. Celebrate the past with Doc, Franco, Strawberry and the future in style with the New York Mets Cufflinks, featuring the orange logo enameled on a die-cut, silver plated base metal setting. Officially licensed MLB cufflinks.
-  Updated: 2026-04-10T11:59:33Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYM-SL.jpg?v=1765820950
   Price: $49.00 USD
 - [NFL New England Patriots Cushion Money Clip](https://varsity54.com/products/nfl-new-england-patriots-cushion-money-clip): Show your allegiance to your favorite football team all day, everyday, while carrying the New England Patriots Cushion Money Clip. A modern update to your classic money clip, this officially licensed NFL accessory displays the New England Patriots logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed NFL money clip.
-  Updated: 2026-04-10T11:59:33Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NEP-MC2.jpg?v=1765820950
   Price: $49.00 USD
 - [MLB Baltimore Orioles Cufflinks](https://varsity54.com/products/mlb-baltimore-orioles-cufflinks): ALL SALES ARE FINAL. NO RETURNS OR EXCHANGES ON  ITEMS.
-  Updated: 2026-04-10T11:59:33Z
+  Updated: 2026-04-22T02:24:56Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ORI-SL_edfc36a8-c944-4198-8c8c-ccb386b824de.jpg?v=1765820950
   Price: $49.00 USD
 - [NFL Detroit Lions Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/nfl-detroit-lions-cufflinks-and-tie-clip-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Detroit Lions cufflinks and a matching tie clip. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Detroit Lions Cufflinks and Tie Gift Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:33Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LIO2-CT.jpg?v=1765820952
   Price: $125.00 USD
 - [NCAA Texas A&M Aggies Cufflinks](https://varsity54.com/products/ncaa-texas-a-m-aggies-cufflinks): Represent your alma mater with our Texas A&M Aggies Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these Aggie cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-14T20:12:59Z
+  Updated: 2026-04-20T05:12:57Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TAMU-SL.jpg?v=1765820951
   Price: $49.00 USD
 - [MLB LA Dodgers Sugar Skull Lapel Pin](https://varsity54.com/products/mlb-la-dodgers-sugar-skull-lapel-pin): Combine your love for the LA Dodgers with your love for Día de Muertos, with this officially-licensed LA Dodgers Sugar Skull Lapel Pin in a collector pin size. Featuring the official logo of the Dodgers on the sugar skull's cap, it's a fresh way to showcase your team spirit. Features a clutch-back closure to easily fasten on to your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-15T03:24:16Z
+  Updated: 2026-04-22T07:22:44Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSLAD-LP.jpg?v=1765820952
   Price: $25.00 USD
 - [MLB Houston Astros Tequila Sunrise Tie Bar](https://varsity54.com/products/mlb-houston-astros-tequila-sunrise-tie-bar): As a throwback to the tequila sunrise era for the Houston Astros, this officially licensed MLB tie bar features the Tequila Sunrise design inside their home state, Texas. This unique tie bar features the vintage team logo on silver base metal with enamel details to carry your favorite team with you from ballpark to boardroom.
-  Updated: 2026-04-10T11:59:33Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ASTEQ-TB_2fa06ad6-246d-47e5-b1cd-36c3fe446733.jpg?v=1765820951
   Price: $39.00 USD
 - [NCAA Nebraska Herbie Husker Mascot Lapel Pin](https://varsity54.com/products/ncaa-nebraska-herbie-husker-mascot-lapel-pin): Represent the University of Nebraska Lincoln with our UNL Herbie Husker Mascot Lapel Pin. This Lapel Pin features Herbie Husker, UNL's mascot, with the school colors vibrantly printed. The expert craftsmanship of our lapel pin ensures long-lasting durability. Pair with our UNL Herbie Husker Mascot Cufflinks or Tie Clip.
-  Updated: 2026-04-10T11:59:34Z
+  Updated: 2026-04-17T16:32:41Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UNLHM-LP.jpg?v=1765820952
   Price: $25.00 USD
 - [NFL Jacksonville Jaguars Lapel Pin](https://varsity54.com/products/nfl-jacksonville-jaguars-lapel-pin): Show your team pride with the officially licensed Jacksonville Jaguars Lapel Pin on your lapel. Featuring the Jacksonville Jaguar team logo in enamel on silver tone plated metal, sport this NFL pin to support your football team any day of the week without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:34Z
+  Updated: 2026-04-22T16:18:07Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-JAX-LP.jpg?v=1765820954
   Price: $25.00 USD
 - [NFL Kansas City Chiefs Cufflinks](https://varsity54.com/products/nfl-kansas-city-chiefs-cufflinks): From first downs to touchdowns, sport the Kansas City Chiefs Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Kansas City Chiefs infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-10T11:59:34Z
+  Updated: 2026-04-19T20:26:48Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KCC-SL.jpg?v=1765820954
   Price: $49.00 USD
 - [NHL Seattle Kraken Tie Clip](https://varsity54.com/products/nhl-seattle-kraken-tie-clip): Celebrate the Seattle Kraken Hockey Team with this tie clip bearing the Kraken's logo! This tie clip features the Kraken's logo at the end of the stainless steel clip. A rich navy blue tentacle slithers up the sea and ice blue of the S to a pop of red. Represent this hockey team with their logo holding your tie in place. Officially licensed by the NHL.
-  Updated: 2026-04-10T11:59:34Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KRAK-TC.jpg?v=1765820954
   Price: $45.00 USD
 - [New England Patriots Tie Clip](https://varsity54.com/products/new-england-patriots-tie-clip): Dress like a champion with our New England Patriots Tie Clip; an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie clip featuring the New England Patriots team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. The expert craftsmanship of our base metal tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:34Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NEP-TC.jpg?v=1765820955
   Price: $45.00 USD
 - [MLB Detroit Tigers Lapel Pin](https://varsity54.com/products/mlb-detroit-tigers-lapel-pin): Be the power hitter in the boardroom with the officially licensed Detroit Tigers Lapel Pin on your lapel. Featuring the Detroit Tigers team logo in enamel on silver tone plated metal, sport this MLB pin to take your style out of the ballpark and support your favorite team any day of the week without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:34Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TGR-LP_60ccaa7b-17ba-4a72-87a0-294518bb3b45.jpg?v=1765820956
   Price: $25.00 USD
 - [NFL Atlanta Falcons Tie Clip](https://varsity54.com/products/nfl-atlanta-falcons-tie-clip): Carry the Atlanta Falcons Tie Clip from stadium to boardroom with this Officially Licensed NFL tie clip. This tie clip features the Atlanta Falcons logo in silver plated metal with enamel details. The expert craftsmanship of our plated silver plated tie clip ensures long-lasting durability. Pairs perfectly with our matching Atlanta Falcons items.
-  Updated: 2026-04-10T11:59:35Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ATF-TC_af4ddce6-d576-4310-bdc3-248c6c98bb5e.jpg?v=1765820958
   Price: $45.00 USD
 - [NHL Seattle Kraken Lapel Pin](https://varsity54.com/products/nhl-seattle-kraken-lapel-pin): Represent the Seattle Kraken Hockey Team with this lapel pin bearing the Kraken's logo! Made from stainless steel, a navy blue tentacle slithers up the sea and ice blue "S" to a pop of red. Celebrate this hockey team and display their logo proudly on your lapel! Officially licensed by the NHL.
-  Updated: 2026-04-10T11:59:35Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KRAK-LP.jpg?v=1765820958
   Price: $25.00 USD
 - [NCAA Michigan State Spartans Cufflinks](https://varsity54.com/products/ncaa-michigan-state-spartans-cufflinks): Represent your alma mater with the Michigan State Spartans Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these officially licensed cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability.
-  Updated: 2026-04-11T12:21:47Z
+  Updated: 2026-04-21T04:16:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MSU-SL.jpg?v=1765820958
   Price: $49.00 USD
 - [NHL Minnesota Wild Lapel Pin](https://varsity54.com/products/nhl-minnesota-wild-lapel-pin): Carry the Minnesota Wild from rink to boardroom with our Officially Licensed NHL lapel pin. The unique lapel pin features the new team logo in silver plated metal with enamel details. The expert craftsmanship of our lapel pin ensures long-lasting durability. Pairs perfectly with our matching Minnesota Wild Cufflinks.
-  Updated: 2026-04-10T11:59:35Z
+  Updated: 2026-04-20T15:33:37Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MWILD-LP.jpg?v=1765820959
   Price: $25.00 USD
 - [Marvel Avengers Lapel Pin](https://varsity54.com/products/marvel-avengers-lapel-pin): Take the last stand and reassemble your final team with this Avengers enamel pin. Featuring the classic A logo and packaged on a movie-themed pin board, your allies and enemies alike will know exactly where your loyalty lies. Officially licensed by Marvel.
-  Updated: 2026-04-10T11:59:35Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MV-AVNGR-LP.jpg?v=1765820958
   Price: $7.50 USD
 - [NHL Montreal Canadiens Lapel Pin](https://varsity54.com/products/nhl-montreal-canadiens-lapel-pin): If you are a loyal fan of the Montreal Canadiens with a sense of style, sport the officially licensed Montreal Canadiens Lapel Pin on your lapel. Featuring the official team logo in enamel on silver tone plated metal, you can don this NHL pin any day of the week to support your favorite hockey team without compromising your style. Features a clutch-back closure to easily fasten onto your lapel. Officially licensed by the NHL
-  Updated: 2026-04-15T20:03:47Z
+  Updated: 2026-04-19T04:17:38Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CDN-LP.jpg?v=1765820958
   Price: $25.00 USD
 - [Boston Terrier Cufflinks](https://varsity54.com/products/boston-terrier-cufflinks): For the dog lover. This cute little terrier face will turn heads. If you've got a Boston Terrier, French Bulldog, or any little furry friend at home then these were made for you. The black, white and pink enamel details bring the dog to life. Silver plated base metal with bullet back closure.
-  Updated: 2026-04-10T11:59:36Z
+  Updated: 2026-04-22T23:17:08Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/CC-BTER-SL.jpg?v=1765820959
   Price: $49.50 USD
 - [NCAA Ohio State Buckeyes Cushion Money Clip](https://varsity54.com/products/ncaa-ohio-state-buckeyes-cushion-money-clip): Keep a firm hold on your cash while repping your favorite college team with the Ohio State Buckeyes Cushion Money Clip. A modern update to your classic money clip, this officially licensed NCAA accessory displays the Ohio State Buckeyes logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed NCAA money clip.
-  Updated: 2026-04-13T13:24:56Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OSU-MC2.jpg?v=1765820959
   Price: $49.00 USD
 - [NFL Minnesota Vikings Tie Clip](https://varsity54.com/products/nfl-minnesota-vikings-tie-clip): Dress like a champion with our Minnesota Vikings Tie Clip; an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie clip featuring the Minnesota Vikings team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. The expert craftsmanship of our base metal tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:36Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MINV-TC.jpg?v=1765820961
   Price: $45.00 USD
 - [NCAA SMU Mustangs Cufflinks](https://varsity54.com/products/ncaa-smu-mustangs-cufflinks): Represent your alma mater with the SMU Mustangs Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-13T07:12:46Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SMU-SL.jpg?v=1765820961
   Price: $49.00 USD
 - [NBA Chicago Bulls Cufflinks](https://varsity54.com/products/nba-chicago-bulls-cufflinks): Just like the team once built around Jordan you can build a wardrobe around these Chicago Bulls Cufflinks that will complement sharp black suits and red power ties. Rep your favorite basketball team in style with the Bulls logo cufflinks, featuring Chicago's basketball team's logo in red and black enamel on a silver tone plated metal. Officially licensed NBA cufflinks.
-  Updated: 2026-04-10T11:59:36Z
+  Updated: 2026-04-17T14:16:05Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BUL-SL.jpg?v=1765820963
   Price: $24.50 USD
 - [NCAA St. Cloud State Husky Mascot Tie Clip](https://varsity54.com/products/ncaa-st-cloud-state-husky-mascot-tie-clip): Carry the St. Cloud State Husky Mascot Tie Clip from stadium to boardroom with this Officially Licensed NCAA tie clip. This tie clip features the St. Cloud Huskies logo in silver plated metal with enamel details. The expert craftsmanship of our plated silver plated tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:37Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CSHM-TC.jpg?v=1765820963
   Price: $45.00 USD
 - [NCAA Ohio State University Buckeyes Tie Bar](https://varsity54.com/products/ncaa-ohio-state-university-buckeyes-tie-bar): Be the champion of style and accessorize your tie with the Ohio State University Buckeyes Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:37Z
+  Updated: 2026-04-22T07:16:13Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OSU-TB.jpg?v=1765820962
   Price: $39.00 USD
 - [NCAA Mankato State Stomper Mascot Tie Clip](https://varsity54.com/products/ncaa-mankato-state-stomper-mascot-tie-clip): Represent Mankato State University with our Mankato State Stomper Mascot Tie Clip. This tie clip features Stomper, Mankato State's mascot, with the school colors vibrantly printed. The expert craftsmanship of our tie clip ensures long-lasting durability. Pair with our Mankato State Stomper Mascot Cufflinks or Lapel Pin.
-  Updated: 2026-04-10T11:59:37Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MSSM-TC.jpg?v=1765820963
   Price: $45.00 USD
 - [MLB New York Yankees Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/mlb-new-york-yankees-cufflinks-and-tie-bar-gift-set): The perfect gift for the stylish baseball fan, the officially licensed New York Yankees Cufflinks and Tie Bar Gift Set includes a pair cufflinks and a matching tie bar with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your New York Yankees. Officially licensed by the MLB.
-  Updated: 2026-04-15T13:29:57Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYY-CT_0ffbc5c3-a1d4-4aca-8838-413312fe3f2e.jpg?v=1765820963
   Price: $115.00 USD
 - [NCAA University of Central Florida Knights Cufflinks](https://varsity54.com/products/ncaa-university-of-central-florida-knights-cufflinks): Represent the University of Central Florida Knights with our Officially Licensed NCAA cufflinks. Great for the boardroom or on game days, these cufflinks showcase the updated university logo in silver plated base metal with black and gold enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. The expert craftsmanship of ourbase metal cufflinks ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:37Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CFK2-SL.jpg?v=1765820965
   Price: $49.00 USD
 - [MLB Chicago Cubs Sugar Skull Cufflinks](https://varsity54.com/products/mlb-chicago-cubs-sugar-skull-cufflinks): Combine your love for the Chicago Cubs with your love for Día de Muertos, with these officially-licensed Chicago Cubs Sugar Skull Cufflinks. Featuring the official logo of the Chicago Cubs on each sugar skull's cap, it's a fresh way to showcase your team spirit. Features bullet backings for ease of dressing. Includes branded packaging. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:37Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSCUB-SL.jpg?v=1765820965
   Price: $49.00 USD
 - [MLB Boston Red Sox Sugar Skull Lapel Pin](https://varsity54.com/products/mlb-boston-red-sox-sugar-skull-lapel-pin): Combine your love for the Boston Red Sox with your love for Día de Muertos, with this officially-licensed Boston Red Sox Sugar Skull Lapel Pin. Featuring the official logo of the Red Sox on the sugar skull's cap, it's a fresh way to showcase your team spirit. Features a clutch-back closure to easily fasten on to your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-13T13:29:29Z
+  Updated: 2026-04-17T17:25:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSBRS-LP_9006c72b-321d-4add-87e0-a87a28bf5bcd.jpg?v=1765820968
   Price: $25.00 USD
 - [MLB Houston Astros Sugar Skull Lapel Pin](https://varsity54.com/products/mlb-houston-astros-sugar-skull-lapel-pin): Combine your love for the Houston Astros with your love for Día de Muertos, with this officially-licensed Houston Astros Sugar Skull Lapel Pin. Featuring the official logo of the Astros on the sugar skull's cap, it's a fresh way to showcase your team spirit. Features a clutch-back closure to easily fasten on to your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:38Z
+  Updated: 2026-04-20T15:28:17Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSHA-LP.jpg?v=1765820968
   Price: $25.00 USD
 - [NCAA Oregon Ducks Cufflinks](https://varsity54.com/products/ncaa-oregon-ducks-cufflinks): Represent your alma mater with the Oregon Ducks Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:38Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ORE-SL.jpg?v=1765820968
   Price: $49.00 USD
 - [NCAA University of Kentucky Wildcats Cufflinks](https://varsity54.com/products/ncaa-university-of-kentucky-wildcats-cufflinks): Represent your alma mater with the University of Kentucky Wildcats Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:38Z
+  Updated: 2026-04-21T19:21:56Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-UKT2-SL.jpg?v=1765820968
   Price: $49.00 USD
 - [MLS Minnesota United Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/mls-minnesota-united-cufflinks-and-lapel-pin-gift-set): Wear your love for The Minnesota United FC with pride with our officially licensed Minnesota United Cufflinks and Lapel Pin Gift Set. These unique cufflinks and lapel pin feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks and lapel pin ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:38Z
+  Updated: 2026-04-17T14:11:48Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MUFC-CL.jpg?v=1765820968
   Price: $115.00 USD
 - [NFL Cincinnati Bengals Tie Clip](https://varsity54.com/products/nfl-cincinnati-bengals-tie-clip): From first downs to touchdowns, sport this Cincinnati Bengals tie clip to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Features a hinge back closure. Pair with our Cincinnati Bengals Cufflinks or Lapel Pin to complete your look.
-  Updated: 2026-04-10T11:59:38Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BNG3-TC.jpg?v=1765820971
   Price: $45.00 USD
 - [NFL Indianapolis Colts Tie Bar](https://varsity54.com/products/nfl-indianapolis-colts-tie-bar): Dress like a champion with the Indianapolis Colts Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the Indianapolis Colts team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:59:38Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-INDY-TB_6a7cac88-17eb-4ad1-9579-a7fd8cb129cc.jpg?v=1765820976
   Price: $39.00 USD
 - [NCAA Rice University Owls Lapel Pin](https://varsity54.com/products/ncaa-rice-university-owls-lapel-pin): Showcase your school spirit at any sporting event with our Rice University Owls Lapel Pin. Sporting the university's Navy logo on a polished silver tone setting, this Rice University Owl lapel pin is a great way to rep your favorite university in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:39Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-RU-LP_d86dfa62-3876-46ef-b375-33c5c56c3426.jpg?v=1765821034
   Price: $25.00 USD
 - [NFL Green Bay Packers Beaded Bracelet](https://varsity54.com/products/nfl-green-bay-packers-beaded-bracelet): A contemporary accessory for the modern NFL fan, this stylish bracelet featuring the Green Bay Packers logo is the new way to show your fan loyalty. A series of smooth and shiny lava rock beads are accented by a stainless steel and enamel logo bead, which has been framed by two miniature footballs. Perfectly weighted and built to last. Stretched elastic interior to fit most wrists. Officially licensed NFL beaded bracelet.
-  Updated: 2026-04-10T11:59:39Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BGBP-BR_a56f84c0-d302-42d6-9787-2089398e0617.jpg?v=1765821035
   Price: $89.00 USD
 - [NCAA Alabama University Elephant Mascot Tie Clip](https://varsity54.com/products/ncaa-alabama-university-elephant-mascot-tie-clip): Represent the Crimson Tide with our Alabama University Elephant Mascot Tie Clip. This unique tie clip pays homage to Big Al, the beloved mascot who has led the charge since the 1980s. The expert craftsmanship of our tie clip ensures long-lasting durability. Pair with our Alabama University Elephant Lapel Pin or Lapel Pin.
-  Updated: 2026-04-10T11:59:39Z
+  Updated: 2026-04-17T14:11:54Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AUEM-TC.jpg?v=1765821035
   Price: $45.00 USD
-- [NFL Cincinnati Bengals Lapel Pin](https://varsity54.com/products/nfl-cincinnati-bengals-lapel-pin): From first downs to touchdowns, sport this Cincinnati Bengals lapel pin to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Features a butterfly clasp to secure the pin. Pair with our Cincinnati Bengals Cufflinks and Tie Clip to complete your look.
-  Updated: 2026-04-10T11:59:39Z
-  Vendor: Cufflinks.com
-  Product Type: Lapel Pin
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BNG3-LP.jpg?v=1765821036
-  Price: $25.00 USD
 - [NFL New England Patriots Vintage Cufflinks](https://varsity54.com/products/nfl-new-england-patriots-vintage-cufflinks): From first downs to touchdowns, sport the Vintage Patriots Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The team's iconic vintage logo of a red, white, and blue Patriot is detailed in enamel on a round, silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the New England Patriots infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-14T20:13:10Z
+  Updated: 2026-04-19T22:12:08Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VPAT-SL_77117db7-c7dd-4164-b294-c7e6a0187ab9.jpg?v=1765821038
   Price: $49.00 USD
 - [MLB LA Dodgers Sugar Skull Cufflinks & Lapel Pin Gift Set](https://varsity54.com/products/mlb-la-dodgers-sugar-skull-cufflinks-lapel-pin-gift-set): Combine your love for the Los Angeles Dodgers with your love for Día de Muertos with this gift set! Our gift set, including a set of cufflinks as well as a matching lapel pin, features the official logo of the Los Angeles Dodgers on each sugar skull's cap. A festive new way to show your team spirit. Officially licensed by MLB.
-  Updated: 2026-04-10T11:59:39Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSLAD-CL.jpg?v=1765821043
   Price: $105.00 USD
 - [MLB Chicago Cubs Sugar Skull Lapel Pin](https://varsity54.com/products/mlb-chicago-cubs-sugar-skull-lapel-pin): Combine your love for the Chicago Cubs with your love for Día de Muertos, with this officially-licensed Chicago Cubs Sugar Skull Lapel Pin. Featuring the official logo of the Cubs on the sugar skull's cap, it's a fresh way to showcase your team spirit. Features a clutch-back closure to easily fasten on to your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:40Z
+  Updated: 2026-04-22T23:30:10Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSCUB-LP_7173104a-1237-4206-be70-15f37f398904.jpg?v=1765821052
   Price: $25.00 USD
 - [MLB New York Yankees Pinstripe Tie Bar](https://varsity54.com/products/mlb-new-york-yankees-pinstripe-tie-bar): Slide into home plate with exceptional style and support your favorite MLB team with the New York Yankees Pinstripe Tie Bar. Featuring the official logo of the New York Yankees on a pinstripe circle in the center of a polished silver tie bar, show your friends and colleagues where your allegiance lies without breaking the dress code. Officially licensed MLB tie bar.
-  Updated: 2026-04-10T11:59:40Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NY4-TB_4925c5ca-f364-4024-939f-4bd492fde89b.jpg?v=1765821053
   Price: $39.00 USD
 - [NFL Dallas Cowboys Cufflinks](https://varsity54.com/products/nfl-dallas-cowboys-cufflinks): From first downs to touchdowns, sport the Dallas Cowboys Cufflinks on your cuffs to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Dallas Cowboys infiltrate your wardrobe in the most dapper way. Officially licensed NFL cufflinks.
-  Updated: 2026-04-11T02:15:20Z
+  Updated: 2026-04-17T14:17:15Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-DAL-SL.jpg?v=1765821054
   Price: $49.00 USD
 - [MLB New York Yankees Sugar Skull Lapel Pin](https://varsity54.com/products/mlb-new-york-yankees-sugar-skull-lapel-pin): Combine your love for the New York Yankees with your love for Día de Muertos, with this officially-licensed New York Yankees Sugar Skull Lapel Pin. Featuring the official logo of the Yankees on the sugar skull's cap, it's a fresh way to showcase your team spirit. Features a clutch-back closure to easily fasten on to your lapel. Officially licensed by the MLB.
-  Updated: 2026-04-13T13:30:17Z
+  Updated: 2026-04-22T02:56:43Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSNYY-LP.jpg?v=1765821056
   Price: $25.00 USD
 - [NHL Minnesota Wild Cufflinks](https://varsity54.com/products/nhl-minnesota-wild-cufflinks): Carry the Minnesota Wild from rink to boardroom with our Officially Licensed NHL Cufflinks. These unique cufflinks feature the new team logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our matching Minnesota Wild Lapel Pin.
-  Updated: 2026-04-14T18:21:18Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MWILD-SL.jpg?v=1765821056
   Price: $49.00 USD
 - [NHL New Jersey Devils Cufflinks](https://varsity54.com/products/nhl-new-jersey-devils-cufflinks): If Seinfeld taught us anything, it was that face paint is a dodgy endeavor for grown men. Remember Puddy at the Devils game? A better way to honor the team that has  your soul is wearing the New Jersey Devils Cufflinks, featuring the official logo in red, white, and black enamel details on a silver tone plated setting. Officially licensed NHL cufflinks.
-  Updated: 2026-04-10T11:59:40Z
+  Updated: 2026-04-17T14:16:23Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NJD-SL.jpg?v=1765821059
   Price: $49.00 USD
 - [Disney Mickey Mouse 1928 Cufflinks](https://varsity54.com/products/disney-mickey-mouse-1928-cufflinks): Designed like a family crest, our 1928 Mickey Cufflinks feature Mickey's ears in the center of an alternating red and blue shield with the year 1928 at the top. Become an official part of the family with these cufflinks. Experience enchantment with our expertly crafted plated base metal cufflinks. They are built to last, infused with Disney magic, and ready to accompany you on whimsical adventures. Officially licensed by Disney.
-  Updated: 2026-04-15T22:00:15Z
+  Updated: 2026-04-17T14:11:48Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/DN-MM-1928-SL.jpg?v=1765821058
   Price: $32.50 USD
 - [NCAA Boston College University Eagles Cufflinks](https://varsity54.com/products/ncaa-boston-college-university-eagles-cufflinks): Represent your alma mater with the Boston College University Eagles Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:41Z
+  Updated: 2026-04-21T14:18:55Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BCE2-SL.jpg?v=1765821058
   Price: $49.00 USD
 - [NFL Detroit Lions Tie Clip](https://varsity54.com/products/nfl-detroit-lions-tie-clip): Dress like a champion with the Detroit Lions Tie Clip, an accessory to show your team spirit with sophisticated style. The shiny, silver plated tie clip featuring the Detroit Lions team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie clip.
-  Updated: 2026-04-10T11:59:41Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-LIO2-TC.jpg?v=1765821059
   Price: $45.00 USD
 - [NCAA Penn State University Nittany Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/ncaa-penn-state-university-nittany-cufflinks-and-lapel-pin-gift-set): Represent your alma mater with our Penn State University Nittany Cufflinks and Lapel Pin Gift Set, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, this gift set showcases the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:41Z
+  Updated: 2026-04-22T05:31:06Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PEN-CL.jpg?v=1765821059
   Price: $115.00 USD
 - [NHL Toronto Maple Leafs Cufflinks](https://varsity54.com/products/nhl-toronto-maple-leafs-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with our Toronto Maple Leafs Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Toronto Maple Leafs accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:59:41Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TMLF-SL.jpg?v=1765821060
   Price: $49.00 USD
 - [NCAA Oregon Ducks Mascot Cufflinks and Lapel Pin Gift Set](https://varsity54.com/products/ncaa-oregon-ducks-mascot-cufflinks-and-lapel-pin-gift-set): Represent your alma mater with our Oregon Ducks Mascot Cufflinks and Lapel Pin Gift Set, featuring the official face of the school mascot. Great for the boardroom or game days, this gift set showcases the university mascot in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:41Z
+  Updated: 2026-04-17T14:11:48Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-ODM-CL.jpg?v=1765821063
   Price: $115.00 USD
 - [MLB Chicago Cubs Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/mlb-chicago-cubs-cufflinks-and-tie-clip-gift-set): The perfect gift for the stylish baseball fan, the officially licensed Chicago Cubs Cufflinks and Tie Clip Gift Set includes a pair cufflinks and a matching tie clip with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your Chicago Cubs. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:41Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CUB-CT.jpg?v=1765821066
   Price: $115.00 USD
 - [NCAA Ole Miss University Rebels Cufflinks](https://varsity54.com/products/ncaa-ole-miss-university-rebels-cufflinks): Represent your alma mater with the Ole Miss University Rebels Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:42Z
+  Updated: 2026-04-17T14:11:48Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OLE2-SL_8df20a1d-fa8a-468f-905c-40200af910e8.jpg?v=1765821070
   Price: $49.00 USD
 - [Marvel Captain America Silver Tie Bar](https://varsity54.com/products/marvel-captain-america-silver-tie-bar): Featuring Captain America's shield in sleek silver tone finish, wear this superhero tie bar to be dapper and heroic all at once. Your Avenger will look ready to save the day and keep his tie in check with the Captain America Silver Tie Bar. Officially licensed by Marvel.
-  Updated: 2026-04-15T21:00:34Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/MV-CAS3-TB_6b872411-1e8a-4082-9e0b-37136be12603.jpg?v=1765821070
   Price: $44.00 USD
 - [NCAA Michigan State Spartans Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-michigan-state-spartans-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Michigan State Spartans cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the Michigan State Spartans Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:42Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MSU-CT_7c4179b5-e382-4ef4-8630-1dcc184a7777.jpg?v=1765821070
   Price: $115.00 USD
 - [MLB Chicago Cubs Tie Clip](https://varsity54.com/products/mlb-chicago-cubs-tie-clip): Show off your team pride in style with this officially licensed Chicago Cubs Tie Clip. Featuring the classic Cubs logo in bold red, white, and blue enamel, this polished silver-tone accessory is crafted from durable plated base metal for a sharp and professional finish. Perfect for game days, meetings, or any occasion where you want to rep your team with class. A must-have for die-hard Cubs fans and a great gift for any baseball enthusiast.
-  Updated: 2026-04-10T11:59:42Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CUB-TC.jpg?v=1765821089
   Price: $45.00 USD
 - [MLS Vancouver Whitecaps FC Cufflinks](https://varsity54.com/products/mls-vancouver-whitecaps-fc-cufflinks): Wear your love for The Vancouver Whitecaps FC with pride with our officially licensed Vancouver Whitecaps FC Cufflinks. These unique cufflinks feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our Vancouver Whitecaps FC Lapel Pin.
-  Updated: 2026-04-10T11:59:42Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VWC-SL.jpg?v=1765821084
   Price: $49.00 USD
 - [NFL Washington Commanders Cufflinks](https://varsity54.com/products/nfl-washington-commanders-cufflinks): From first downs to touchdowns, sport these Washington Commanders cufflinks to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Features a bullet closure for ease of dress. Pair with our Washington Commanders Lapel Pin and Tie Clip to complete your look.
-  Updated: 2026-04-16T02:06:26Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WCM-SL.jpg?v=1765821083
   Price: $49.00 USD
 - [MLB New York Mets Sugar Skull Cufflinks & Lapel Pin Gift Set](https://varsity54.com/products/mlb-new-york-mets-sugar-skull-cufflinks-lapel-pin-gift-set): Combine your love for the New York Mets with your love for Día de Muertos with this gift set! Our gift set, including a set of cufflinks as well as a matching lapel pin, features the official logo of the New York Mets on each sugar skull's cap. A festive new way to show your team spirit. Officially licensed by MLB.
-  Updated: 2026-04-10T11:59:42Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSNYM-CL_a351b96a-2310-4baa-965a-9181321daf2d.jpg?v=1765821084
   Price: $105.00 USD
 - [MLS Columbus Crew Cufflinks](https://varsity54.com/products/mls-columbus-crew-cufflinks): Wear your love for The Columbus Crew with pride with our officially licensed Columbus Crew Cufflinks. These unique cufflinks feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pairs perfectly with our Columbus Crew Lapel Pin.
-  Updated: 2026-04-10T11:59:42Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CC-SL.jpg?v=1765821083
   Price: $49.00 USD
 - [MLB LA Dodgers Sugar Skull Cufflinks](https://varsity54.com/products/mlb-la-dodgers-sugar-skull-cufflinks): Combine your love for the LA Dodgers with your love for Día de Muertos, with these officially-licensed LA Dodgers Sugar Skull Cufflinks. Featuring the official logo of the LA Dodgers on each sugar skull's cap, it's a fresh way to showcase your team spirit. Features bullet backings for ease of dressing. Includes branded packaging. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:43Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSLAD-SL.jpg?v=1765821085
   Price: $49.00 USD
 - [MLB Boston Red Sox Bracelet](https://varsity54.com/products/mlb-boston-red-sox-bracelet): A contemporary accessory for the modern MLB fan, this stylish bracelet featuring the Boston Red Sox logo is the new way to show your fan loyalty. A series of smooth and shiny lava rock beads are accented by a stainless steel and enamel logo bead, which has been framed by two miniature stainless steel baseballs. This Boston Red Sox bracelet is perfectly weighted and built to last. Stretched elastic interior to fit most wrists. Officially licensed MLB beaded bracelet.
-  Updated: 2026-04-10T11:59:43Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BRSX-BB.jpg?v=1765821085
   Price: $89.00 USD
 - [NCAA University of Sioux Falls Cufflinks](https://varsity54.com/products/ncaa-university-of-sioux-falls-cufflinks): Represent your alma mater with the University of Sioux Falls, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:43Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-USFC-SL.jpg?v=1765821086
   Price: $49.00 USD
 - [NFL Green Bay Packers State Shaped Cufflinks](https://varsity54.com/products/nfl-green-bay-packers-state-shaped-cufflinks): Rep the Green Bay Packers no matter the season, with these officially licensed NFL cufflinks, showcasing your favorite team's logo inside their home state map. This unique set features the official team logo in a silver tone metal with enamel details to bring your favorite team with you from stadium to boardroom. Includes branded packaging. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:43Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SGBP-SL.jpg?v=1765821087
   Price: $49.00 USD
 - [MLB Washington Nationals Lapel Pin](https://varsity54.com/products/mlb-washington-nationals-lapel-pin): Carry the Washington Nationals from ballpark to boardroom with our officially licensed MLB lapel pin. This unique lapel pin features the team logo in silver plated metal with printed details. The expert craftsmanship of our plated silver lapel pin ensures long-lasting durability. Pairs perfectly with our matching Washington Nationals Cufflinks and Tie Bar.
-  Updated: 2026-04-10T11:59:43Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-WSHN-LP.jpg?v=1765821089
   Price: $25.00 USD
 - [NCAA Baylor Bears Cufflinks & Tie Clip Gift Set](https://varsity54.com/products/ncaa-baylor-bears-cufflinks-tie-clip-gift-set): Proudly display your alma mater on your sleeve and chest with this Baylor University gift set. This gift set includes a pair of cufflinks and matching tie bar featuring the official logo of the Baylor Bears in full color enamel on silver plated metal. Great for the boardroom and even better on game days, make Baylor proud and support them wherever you are! Officially licensed by the NCAA.
-  Updated: 2026-04-14T22:13:58Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BU2-CT.jpg?v=1765821091
   Price: $125.00 USD
 - [NFL Las Vegas Raiders Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/nfl-las-vegas-raiders-cufflinks-and-tie-bar-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Las Vegas Raiders cufflinks and a matching tie bar. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Las Vegas Raiders Cufflinks and Tie Bar Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:44Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OR-CT.jpg?v=1765821091
   Price: $115.00 USD
 - [NCAA University of South Florida Cufflinks](https://varsity54.com/products/ncaa-university-of-south-florida-cufflinks): Represent your alma mater with the University of South Florida Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:44Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-USFB-SL.jpg?v=1765821093
   Price: $49.00 USD
 - [NHL Vancouver Canucks Cufflinks](https://varsity54.com/products/nhl-vancouver-canucks-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Vancouver Canucks Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Vancouver Canucks accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:59:44Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VAN-SL_b11f8230-5e45-419a-9542-2495e4483ee0.jpg?v=1765821097
   Price: $49.00 USD
 - [NCAA Mississippi State Bulldogs Cufflinks](https://varsity54.com/products/ncaa-mississippi-state-bulldogs-cufflinks): Represent your alma mater with the Mississippi State Bulldogs Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:44Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MSS-SL.jpg?v=1765821099
   Price: $49.00 USD
 - [NHL Philadelphia Flyers Silver Cufflinks](https://varsity54.com/products/nhl-philadelphia-flyers-silver-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Silver Philadelphia Flyers Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Philadelphia Flyers accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-15T16:17:17Z
+  Updated: 2026-04-20T15:19:28Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-PHF-SL.jpg?v=1765821104
   Price: $49.00 USD
 - [NCAA University of Connecticut Huskies Cufflinks](https://varsity54.com/products/ncaa-university-of-connecticut-huskies-cufflinks): Represent your alma mater with the University of Connecticut Huskies Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:44Z
+  Updated: 2026-04-22T13:24:07Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CONH-SL.jpg?v=1765821113
   Price: $49.00 USD
 - [NCAA University of South Carolina Gamecocks Cufflinks](https://varsity54.com/products/ncaa-university-of-south-carolina-gamecocks-cufflinks): Represent your alma mater with the University of South Carolina Gamecocks Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these officially licensed NCAA cufflinks showcase the university logo in silver tone plated base metal with enamel details. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability.
-  Updated: 2026-04-13T02:15:51Z
+  Updated: 2026-04-21T00:57:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SCA-SL.jpg?v=1765821112
   Price: $49.00 USD
 - [NHL Tampa Bay Lightning Cufflinks](https://varsity54.com/products/nhl-tampa-bay-lightning-cufflinks): Wear your love for The Tampa Bay Lightning Cufflinks with pride with our officially licensed Tampa Bay Lightning Cufflinks. These unique cufflinks feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:45Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TBL-SL.jpg?v=1765821115
   Price: $49.00 USD
 - [NCAA Alabama University Elephant Mascot Cufflinks](https://varsity54.com/products/ncaa-alabama-university-elephant-mascot-cufflinks): Represent the Crimson Tide with our Alabama University Elephant Mascot Cufflinks. These unique cufflinks pays homage to Big Al, the beloved mascot who has led the charge since the 1980s. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pair with our Alabama University Elephant Lapel Pin or Tie Clip.
-  Updated: 2026-04-10T11:59:45Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-AUEM-SL_29e6c122-c8c5-445c-a097-6832820f918d.jpg?v=1765821119
   Price: $49.00 USD
 - [NCAA Michigan State Spartans Tie Bar](https://varsity54.com/products/ncaa-michigan-state-spartans-tie-bar): Be the champion of style and accessorize your tie with the Michigan State Spartans Tie Bar. This officially licensed collegiate tie bar features the university logo on a sliding, silver plated polished tie bar, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie bar presented in official gift packaging.
-  Updated: 2026-04-10T11:59:45Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-MSU-TB.jpg?v=1765821119
   Price: $39.00 USD
 - [NBA Boston Celtics Cufflinks](https://varsity54.com/products/nba-boston-celtics-cufflinks): Whether you are courtside or watching the game at your favorite sports bar, the Boston Celtics Cufflinks are sure to be a slam dunk for any occasion. Add some action to your french cuffs and support your favorite NBA team with officially licensed basketball cufflinks. Featuring the official logo of the Boston Celtics in enamel on a silver tone metal setting, these cufflinks make a great gift for any fashionable fan. Presented in official NBA gift packaging with an interior designed to mimic the texture of a real basketball.
-  Updated: 2026-04-10T11:59:45Z
+  Updated: 2026-04-17T14:16:06Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CLT-SL.jpg?v=1765821121
   Price: $24.50 USD
 - [NFL Green Bay Packers Cufflinks](https://varsity54.com/products/nfl-green-bay-packers-cufflinks): From first downs to touchdowns, sport these Green Bay Packers cufflinks to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Features a bullet closure for ease of dress. The expert craftsmanship of our base metal cufflinks ensures long-lasting durability. Pair with our Green Bay Packers Lapel Pin and Tie Bar to complete your look.
-  Updated: 2026-04-10T11:59:45Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GB-GL.jpg?v=1765821123
   Price: $49.00 USD
 - [NFL New York Jets Lapel Pin](https://varsity54.com/products/nfl-new-york-jets-lapel-pin): Dress like a champion with the New York Jets Lapel Pin, an accessory to show your team spirit with sophisticated style. The shiny, plated base metal tie bar featuring the New York Jets team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:45Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-JETS-LP.jpg?v=1765821124
   Price: $25.00 USD
 - [NFL Houston Texans Tie Clip](https://varsity54.com/products/nfl-houston-texans-tie-clip): Dress like a champion with the Houston Texans Tie Clip, an accessory to show your team spirit with sophisticated style. The shiny, silver plated tie clip featuring the Houston Texans team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies.
-  Updated: 2026-04-10T11:59:46Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TEX-TC.jpg?v=1765821124
   Price: $45.00 USD
 - [Longhorn Steer Cufflinks](https://varsity54.com/products/longhorn-steer-cufflinks): Longhorn steer are the staple of cattleman and ranchers everywhere. The head of a longhorn steer creates the realistic shape of these cufflinks, keeping it a simple and shiny design that speaks for itself. The expert craftsmanship of our Plated Base Metal cufflinks ensures long-lasting durability. Pairs perfectly with our Longhorn Tie Bar to create a matching set.
-  Updated: 2026-04-10T13:12:58Z
+  Updated: 2026-04-22T02:16:56Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-STEER-SL.jpg?v=1765821126
   Price: $49.50 USD
 - [NCAA University of Kansas Jayhawks Cufflinks and Tie Bar Gift Set](https://varsity54.com/products/ncaa-university-of-kansas-jayhawks-cufflinks-and-tie-bar-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Kansas Jayhawks cufflinks and a matching tie bar in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the facepaint but wants to show where his loyalty lies, upgrade your style with the University of Kansas Jayhawks Cufflinks and Tie Bar Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-10T11:59:46Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KU-CT_3f7651fb-0545-4bb7-9a41-5a186643a24e.jpg?v=1765821127
   Price: $115.00 USD
 - [NCAA University of Southern California Trojans Cufflinks](https://varsity54.com/products/ncaa-university-of-southern-california-trojans-cufflinks): Showcase your school spirit with the University of Southern California Trojans Cufflinks. Sporting the university's colors of gold and cardinal red on a polished silver tone setting, the Southern California logo cufflinks are a great way to rep your team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-15T13:18:37Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-USCALT-SL.jpg?v=1765821128
   Price: $49.00 USD
 - [NFL Baltimore Ravens Shield Lapel Pin](https://varsity54.com/products/nfl-baltimore-ravens-shield-lapel-pin): From first downs to touchdowns, sport our Baltimore Ravens Shield Lapel Pin on your lapel to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a gunmetal plated setting, offering you a unique way to show your team spirit. Let your devotion to the Baltimore Ravens infiltrate your wardrobe in the most dapper way.
-  Updated: 2026-04-10T11:59:47Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BALRS-LP.jpg?v=1765821134
   Price: $25.00 USD
 - [MLB Minnesota Twins Minnie & Paul Lapel Pin](https://varsity54.com/products/mlb-minnesota-twins-minnie-paul-lapel-pin): Represent the Minnesota Twins with our Officially Licensed MLB lapel pin that pays homage to Minnie and Paul, a staple of Target Field. This unique lapel pin features enamel art of Minnie and Paul shaking hands under the Twins logo inside the plated metal shape of their home state, Minnesota. The expert craftsmanship of our lapel pin ensures long-lasting durability. Pairs perfectly with our other Minnesota Twins products.
-  Updated: 2026-04-10T11:59:47Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Lapel Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TWIN2-LP.jpg?v=1765821134
   Price: $25.00 USD
 - [NFL Chicago Bears Cufflinks](https://varsity54.com/products/nfl-chicago-bears-cufflinks): From first downs to touchdowns, sport our Chicago Bears Cufflinks and accessories to score big fashion points and support your favorite NFL team. The official team logo is detailed in enamel on a silver tone metal setting, offering you a unique way to show your team spirit. Let your devotion to the Chicago Bears infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-16T03:12:15Z
+  Updated: 2026-04-17T14:17:15Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CHI-SL.jpg?v=1765821135
   Price: $49.00 USD
 - [MLB Chicago Cubs Cushion Money Clip](https://varsity54.com/products/mlb-chicago-cubs-cushion-money-clip): If your team loyalty knows no bounds, take your favorite MLB team with you wherever you go with the Chicago Cubs Cushion Money Clip. A modern update to your classic money clip, this officially licensed MLB accessory displays the Chicago Cubs logo in enamel on a silver tone plated money clip with a satin finish. This team money clip weighs around 42g and features a beveled edge on a cushion shaped design for a sleek look. Officially licensed MLB money clip.
-  Updated: 2026-04-10T11:59:47Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Money Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CUB-MC2.jpg?v=1765821135
   Price: $49.00 USD
 - [MLB Detroit Tigers Cufflinks](https://varsity54.com/products/mlb-detroit-tigers-cufflinks): Rep the Detroit Tigers during baseball season or year-round in the boardroom with our Detroit Tigers Cufflinks and go out to the old ball game in style. These baseball cufflinks feature the official team logo in a silver tone metal with enamel details to bring your favorite team to your ensemble with sophisticated style. Officially licensed by the MLB.
-  Updated: 2026-04-14T19:54:47Z
+  Updated: 2026-04-17T14:19:46Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TGR2-SL.jpg?v=1765821135
   Price: $49.00 USD
 - [MLB New York Yankees Pinstripe Cufflink and Tie Bar Gift Set](https://varsity54.com/products/mlb-new-york-yankees-pinstripe-cufflink-and-tie-bar-gift-set): The perfect gift for the stylish baseball fan, the officially licensed Yankees Pinstripe Cufflink and Tie Bar Gift Set includes a pair cufflinks and a matching tie bar with the team's logo. If your everyday attire consists of a suit and tie, these MLB accessories are the finishing touch to elevate your style while supporting your New York Yankees. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:47Z
+  Updated: 2026-04-17T14:19:45Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NY4-CT.jpg?v=1765821140
   Price: $115.00 USD
 - [NFL Kansas City Chiefs Tie Clip](https://varsity54.com/products/nfl-kansas-city-chiefs-tie-clip): Dress like a champion with our Kansas City Chiefs Tie Clip; an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie clip featuring the Kansas City Chiefs team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. The expert craftsmanship of our base metal tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:47Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-KCC-TC.jpg?v=1765821140
   Price: $45.00 USD
 - [NCAA St. Cloud State Husky Mascot Cufflinks](https://varsity54.com/products/ncaa-st-cloud-state-husky-mascot-cufflinks): Represent the Huskies with our St. Cloud State Husky Mascot Cufflinks. These cufflinks feature the vibrant red and white St. Cloud State logo. The expert craftsmanship of our cufflinks ensures long-lasting durability. Pair with our St. Cloud State Husky Mascot Lapel Pin.
-  Updated: 2026-04-10T11:59:48Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CSHM-SL.jpg?v=1765821140
   Price: $49.00 USD
 - [NFL Las Vegas Raiders Cufflinks](https://varsity54.com/products/nfl-las-vegas-raiders-cufflinks): "Pride and Poise" and "A Commitment to Excellence" are two ideas that Al Davis coined to exemplify his Raiders. Be a part of the pageantry or simply show your peers that you are a bad boy with our Las Vegas Raiders Cufflinks, featuring the Raiders logo in a black and white enamel design with a polished silver tone finish. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:48Z
+  Updated: 2026-04-17T17:17:18Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-OAK-SL.jpg?v=1765821144
   Price: $49.00 USD
 - [MLS Vancouver Whitecaps Cufflinks and Lapel Pin](https://varsity54.com/products/mls-vancouver-whitecaps-cufflinks-and-lapel-pin): Wear your love for The Vancouver Whitecaps FC with pride with our officially licensed Vancouver Whitecaps Cufflinks and Lapel Pin. These unique cufflinks and lapel pin feature the official logo in silver plated metal with enamel details. The expert craftsmanship of our cufflinks and lapel pin ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:48Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-VWC-CL_7054f1ed-5f47-457d-a993-ded1d5b160d3.jpg?v=1765821144
   Price: $115.00 USD
 - [NFL Houston Texans Cufflinks and Tie Clip Gift Set](https://varsity54.com/products/nfl-houston-texans-cufflinks-and-tie-clip-gift-set): The perfect gift for the dapper football fan, this gift set combines officially licensed Houston Texans cufflinks and a matching tie clip. Great for the businessman whose everyday attire consists of a suit and tie, help him represent his team with elegant accessories that won't damper his look. Elevate your style with the Houston Texans Cufflinks and Tie Clip Gift Set. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:48Z
+  Updated: 2026-04-17T14:17:17Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-TEX-CT_58c81596-1a6b-4071-8fed-ba4e4127c19e.jpg?v=1765821145
   Price: $115.00 USD
 - [NCAA Northwestern University Cufflinks](https://varsity54.com/products/ncaa-northwestern-university-cufflinks): Represent your alma mater with the Northwestern University Cufflinks, featuring the official logo of your favorite collegiate team. Great for the boardroom or game days, these cufflinks showcase the university logo in silver tone plated base metal with enamel details.. Whether you're in the stands rooting for a victory or watching the game on the big screen, root for your favorite team in style. Officially licensed NCAA cufflinks.
-  Updated: 2026-04-10T11:59:48Z
+  Updated: 2026-04-17T14:11:49Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NWW2-SL.jpg?v=1765821151
   Price: $49.00 USD
 - [NFL Carolina Panthers Tie Clip](https://varsity54.com/products/nfl-carolina-panthers-tie-clip): Carry the Carolina Panthers Tie Clip from stadium to boardroom with this Officially Licensed NFL tie clip. This tie clip features the Carolina Panthers logo in silver plated metal with enamel details. The expert craftsmanship of our plated silver plated tie clip ensures long-lasting durability. Pairs perfectly with our matching Carolina Panthers items.
-  Updated: 2026-04-10T11:59:48Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-CAR-TC_6eb5a274-f39e-4c83-beac-846bf0be5b3f.jpg?v=1765821154
   Price: $45.00 USD
 - [MLB New York Yankees Sugar Skull Cufflinks](https://varsity54.com/products/mlb-new-york-yankees-sugar-skull-cufflinks): Combine your love for the New York Yankees with your love for Día de Muertos, with these officially-licensed New York Yankees Sugar Skull Cufflinks. Featuring the official logo of the New York Yankees on each sugar skull's cap, it's a fresh way to showcase your team spirit. Features bullet backings for ease of dressing. Includes branded packaging. Officially licensed by the MLB.
-  Updated: 2026-04-10T11:59:49Z
+  Updated: 2026-04-17T14:19:47Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-SSNYY-SL.jpg?v=1765821154
   Price: $49.00 USD
 - [NHL Florida Panthers Shield Cufflinks](https://varsity54.com/products/nhl-florida-panthers-shield-cufflinks): When t-shirts and hoodies won't cut it, dress like a champion with the Florida Panthers Shield Cufflinks and rep your favorite NHL team at the office without breaking the dress code. Sporting the official team logo in enamel details on a silver tone metal setting, these officially licensed Florida Panthers accessories will keep the fashionable fan's style in check.
-  Updated: 2026-04-10T11:59:49Z
+  Updated: 2026-04-17T14:16:24Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-FLPN-SL_b1defed9-d93a-430c-9b66-4fe0dc56378e.jpg?v=1765821157
   Price: $49.00 USD
 - [NFL New York Jets Cufflinks & Tie Bar Gift Set](https://varsity54.com/products/nfl-new-york-jets-cufflinks-tie-bar-gift-set): Fan of the Jets? We have a gift for you! This gift set features a pair of cufflinks and a matching tie bar bearing the Jets logo in enamel on a silver-tone metal base. Let your devotion to the Jets infiltrate your wardrobe in the most dapper way. Officially licensed by the NFL.
-  Updated: 2026-04-10T11:59:49Z
+  Updated: 2026-04-17T14:17:18Z
   Vendor: Cufflinks.com
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-JETS-CT_92424f50-5165-4e4d-9d20-69371317eefd.jpg?v=1765821161
   Price: $125.00 USD
 - [Gold Stainless Steel White Pave Crystal Cufflinks](https://varsity54.com/products/gold-stainless-steel-white-pave-crystal-cufflinks): Gold is symbolic of luxury, and our Gold Stainless Steel White Pave Crystal Cufflinks combined with pave Preciosa white crystals create a luxe and distinguished look. A fine piece of jewelry with an exquisite appearance and an affordable price is hard to find, so we've made it that much easier. Add a little sparkle to your cuff to make a lasting impression at your next formal event. Our cufflinks will stand up to wear and maintain their sleek look thanks to the expert craftsmanship from durable stainless steel.
-  Updated: 2026-04-10T11:59:49Z
+  Updated: 2026-04-21T09:16:15Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/OB-CRYST-GL.jpg?v=1765821163
   Price: $175.00 USD
 - [NFL New York Giants Tie Bar](https://varsity54.com/products/nfl-new-york-giants-tie-bar): Dress like a champion with the New York Giants Tie Bar, an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie bar featuring the New York Giants team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie bar.
-  Updated: 2026-04-10T11:59:50Z
+  Updated: 2026-04-17T14:17:16Z
   Vendor: Cufflinks.com
   Product Type: Tie Bar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-NYG-TB.jpg?v=1765821166
   Price: $39.00 USD
 - [NFL Buffalo Bills Tie Clip](https://varsity54.com/products/nfl-buffalo-bills-tie-clip): Dress like a champion with our Buffalo Bills Tie Clip; an accessory to show your team spirit with sophisticated style. The shiny, silver plated sliding tie clip featuring the Buffalo Bills team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. The expert craftsmanship of our base metal tie clip ensures long-lasting durability.
-  Updated: 2026-04-10T11:59:50Z
+  Updated: 2026-04-20T01:30:59Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-BBL-TC.jpg?v=1765821167
   Price: $45.00 USD
 - [Texas State Gray Sock](https://varsity54.com/products/texas-state-gray-sock): No-one loves their state more than Texans love Texas. Show your appreciation for everything Lone Star, with this pair of breathable novelty socks. Featuring a pattern of red, white, and blue state flag outlines against a pale gray backdrop, they're the perfect way to represent Texas from head to toe.
-  Updated: 2026-04-10T11:59:50Z
+  Updated: 2026-04-17T14:18:45Z
   Vendor: Cufflinks.com
   Product Type: Socks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/CC-TXST-GRY-SC_990b8185-0661-4ea4-82f5-d36292635969.jpg?v=1765821173
   Price: $14.50 USD
 - [Sterling Silver Classic Formal Lapis Cufflinks](https://varsity54.com/products/sterling-silver-classic-formal-lapis-cufflinks): Stunning blue and gold lapis has been cut into a cushioned disc and surrounded in shiny Sterling Silver to create this set of elegant cufflinks. These heirloom-quality cufflinks add a brilliant shimmer of elegance to any outfit while remaining masculine and dignified. The expert craftsmanship of our Sterling Silver cufflinks ensures long-lasting durability and a classic look that is sure to never go out of style.
-  Updated: 2026-04-10T11:59:50Z
+  Updated: 2026-04-21T19:10:19Z
   Vendor: Cufflinks.com
   Product Type: Cufflinks
   Availability: Available
@@ -24943,7 +24707,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Not Available
     Price: $110.00 USD
 - [SL BIKER BEANIE [V2]](https://varsity54.com/products/sl-biker-beanie-v2): WAFFLE THERMAL KNIT EMBROIDERED BRANDING
-  Updated: 2026-04-13T13:54:37Z
+  Updated: 2026-04-16T20:45:53Z
   Vendor: SAINT LORENZO
   Product Type: 
   Availability: Available
@@ -24971,28 +24735,21 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Not Available
     Price: $100.00 USD
 - [SL BIKER BEANIE [CAMO V2]](https://varsity54.com/products/sl-biker-beanie-camo-v2): WAFFLE THERMAL KNIT EMBROIDERED BRANDING
-  Updated: 2026-04-15T19:47:57Z
+  Updated: 2026-04-22T21:21:37Z
   Vendor: SAINT LORENZO
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/B6F20DFF-C0BD-4945-8240-E8C8C67D7661.png?v=1770302327
   Price: $50.00 USD
 - [NCAA University of Georgia Bulldogs Tie Clip](https://varsity54.com/products/ncaa-university-of-georgia-bulldogs-tie-clip): Be the champion of style and accessorize your tie with the University of Georgia Bulldogs Tie Clip. This officially licensed collegiate tie clip features the university logo on a silver plated polished tie clip, and offers versatility to complement any suit and tie in your wardrobe. Makes a great graduation gift for the high school or college graduate that has developed a sense of style. Officially licensed NCAA tie clip presented in official gift packaging.
-  Updated: 2026-04-10T11:59:53Z
+  Updated: 2026-04-17T14:13:43Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GEO-TC_67b4c387-6f1f-464c-8a79-21e4fd5da076.jpg?v=1770303975
   Price: $45.00 USD
-- [NCAA University of Georgia Bulldogs Cufflink and Tie Clip Gift Set](https://varsity54.com/products/ncaa-university-of-georgia-bulldogs-cufflink-and-tie-clip-gift-set): The perfect gift for fashionable alumni or college fans, this gift set combines Georgia Bulldogs cufflinks and a matching tie clip in official NCAA gift packaging. The collegiate accessories feature the official university logo with enamel details on a silver tone plated metal. For the man who has outgrown the face-paint but wants to show where his loyalty lies, upgrade your style with the University of Georgia Bulldogs Cufflink and Tie Clip Gift Set. Officially licensed by the NCAA.
-  Updated: 2026-04-14T22:12:19Z
-  Vendor: Cufflinks.com
-  Product Type: Tie Clip Gift Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/3375/4430/files/PD-GEO-CT.jpg?v=1770303981
-  Price: $115.00 USD
 - [The Seattle Seahawks Tie Clip](https://varsity54.com/products/the-seattle-seahawks-tie-clip): Dress like a champion with the Seattle Seahawks Tie Clip, an accessory to show your team spirit with sophisticated style. The shiny, silver plated tie clip featuring the Seattle Seahawks team logo makes it easy to declare your team allegiance front and center. Dress up for game day, or rep your favorite team any day of the week to make sure your friends and colleagues don't forget where your loyalty lies. Officially licensed NFL tie clip.
-  Updated: 2026-04-10T11:59:54Z
+  Updated: 2026-04-17T14:17:19Z
   Vendor: Cufflinks.com
   Product Type: Tie Clip
   Availability: Available
@@ -45075,14 +44832,14 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:15Z
   Total Products: 0
 - [TEES + POLOS](https://varsity54.com/collections/mens-tees-polos)
-  Updated: 2026-04-14T04:38:41Z
+  Updated: 2026-04-23T07:10:33Z
   Total Products: 721
 - [SWEATSHIRTS](https://varsity54.com/collections/mens-sweatshirt)
   Updated: 2026-04-10T11:55:15Z
   Total Products: 21
 - [SHORTS](https://varsity54.com/collections/mens-shorts)
-  Updated: 2026-04-15T14:03:17Z
-  Total Products: 675
+  Updated: 2026-04-23T07:11:58Z
+  Total Products: 676
 - [SWEATPANTS](https://varsity54.com/collections/mens-sweatpant)
   Updated: 2026-04-10T11:55:15Z
   Total Products: 7
@@ -45093,10 +44850,10 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-12T11:14:44Z
   Total Products: 54
 - [The Faces That Changed a Continent.](https://varsity54.com/collections/africanleaders): Some figures transcend borders. From revolutionary leaders to cultural pioneers, Africa’s icons have shaped not just a continent but the world. This collection pays tribute through wearable art—graphic tees and long sleeves featuring portraits, quotes, and design motifs inspired by the people who dared to rewrite history. Sankara. Lumumba. Fela. Traoré. Their legacies live on, and now you can carry them with you.
-  Updated: 2026-04-12T11:14:44Z
+  Updated: 2026-04-17T11:14:33Z
   Total Products: 44
 - [ACCESSORIES](https://varsity54.com/collections/mens-accessories)
-  Updated: 2026-04-16T01:16:42Z
+  Updated: 2026-04-23T07:11:18Z
   Total Products: 2000
 - [WOMENS TEES + POLOS](https://varsity54.com/collections/womens-tees-polos)
   Updated: 2026-04-10T11:55:16Z
@@ -45105,7 +44862,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:16Z
   Total Products: 4
 - [WOMEN](https://varsity54.com/collections/women)
-  Updated: 2026-04-15T10:45:03Z
+  Updated: 2026-04-23T07:38:05Z
   Total Products: 9659
 - [WOMENS SWEATSHIRT](https://varsity54.com/collections/womens-sweatshirt)
   Updated: 2026-04-10T11:55:16Z
@@ -45138,10 +44895,10 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:17Z
   Total Products: 9
 - [54 Nations. One Continent. Infinite Pride.](https://varsity54.com/collections/country-pride): Celebrate African heritage with Varsity54's Country Pride Collection—vibrant apparel that highlights iconic African cities and destinations. Wear your pride, embrace culture, and connect with Africa’s spirit.
-  Updated: 2026-04-10T11:55:17Z
+  Updated: 2026-04-19T11:15:07Z
   Total Products: 101
 - [HEADWEAR](https://varsity54.com/collections/headwear)
-  Updated: 2026-04-16T01:16:42Z
+  Updated: 2026-04-23T07:11:18Z
   Total Products: 1952
 - [WOMEN'S SHORTS](https://varsity54.com/collections/womens-shorts)
   Updated: 2026-04-15T01:12:10Z
@@ -45162,8 +44919,8 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:18Z
   Total Products: 1
 - [OrderlyEmails - Recommended Products](https://varsity54.com/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-04-16T03:45:47Z
-  Total Products: 53055
+  Updated: 2026-04-23T07:38:06Z
+  Total Products: 51095
 - [Beach Towels](https://varsity54.com/collections/beach-towels)
   Updated: 2026-04-10T11:55:18Z
   Total Products: 1
@@ -45171,20 +44928,20 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:18Z
   Total Products: 0
 - [L/S Tees](https://varsity54.com/collections/long-sleeve-tees)
-  Updated: 2026-04-10T11:55:18Z
+  Updated: 2026-04-17T11:14:33Z
   Total Products: 5
 - [New Arrivals | Apparel, Hats & Accessories – Varsity54](https://varsity54.com/collections/new-in): Shop our latest drops — tees, sweatshirts, jackets, caps & more. Bold designs rooted in culture and heritage. Free shipping available.
-  Updated: 2026-04-13T11:13:50Z
+  Updated: 2026-04-17T11:14:33Z
   Total Products: 82
 - [Collegiate Sweatshirts](https://varsity54.com/collections/collegiate-sweatshirts)
-  Updated: 2026-04-15T02:03:53Z
+  Updated: 2026-04-22T01:44:04Z
   Total Products: 195
 - [RACING](https://varsity54.com/collections/racing)
   Updated: 2026-04-13T11:13:50Z
   Total Products: 12
 - [New! Shopify performance sharing is now turned on](https://varsity54.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-04-16T01:16:42Z
-  Total Products: 72928
+  Updated: 2026-04-23T07:38:06Z
+  Total Products: 72929
 - [BRANDS](https://varsity54.com/collections/world-merch)
   Updated: 2026-04-10T11:55:19Z
   Total Products: 89
@@ -45198,10 +44955,10 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:19Z
   Total Products: 0
 - [SAINT PERRY](https://varsity54.com/collections/saint-perry)
-  Updated: 2026-04-10T11:55:19Z
+  Updated: 2026-04-21T19:47:22Z
   Total Products: 77
 - [UPSIDE](https://varsity54.com/collections/upside)
-  Updated: 2026-04-15T02:03:53Z
+  Updated: 2026-04-22T12:56:37Z
   Total Products: 253
 - [ABLISS](https://varsity54.com/collections/abliss)
   Updated: 2026-04-10T11:55:19Z
@@ -45225,7 +44982,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:20Z
   Total Products: 444
 - [Shop Curated Brands | Streetwear, Collegiate & More – Varsity54](https://varsity54.com/collections/collective-brands): Explore our curated collection of brands — hoodies, tees, jackets, fitted hats, shorts & accessories. From collegiate to streetwear, all in one place.
-  Updated: 2026-04-16T01:16:42Z
+  Updated: 2026-04-22T12:56:37Z
   Total Products: 2365
 - [Japanese Denim Jeans](https://varsity54.com/collections/japanese-denim-jeans)
   Updated: 2026-04-10T11:55:20Z
@@ -45276,28 +45033,28 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:22Z
   Total Products: 11
 - [Grassroots California | Hats, Apparel & Accessories – Varsity54](https://varsity54.com/collections/grassroots-california-1): Shop Grassroots California — bold fitted hats, hemp headwear & streetwear apparel. Eco-friendly designs rooted in creativity and self-expression.
-  Updated: 2026-04-14T16:40:48Z
+  Updated: 2026-04-18T17:03:15Z
   Total Products: 349
 - [Footxo | Football-Inspired Streetwear & Jerseys – Varsity54](https://varsity54.com/collections/footxo): Shop Footxo — Football fashion blending sport and street culture. Jerseys, tees & statement pieces designed for on and off the pitch.
-  Updated: 2026-04-15T11:13:59Z
+  Updated: 2026-04-22T11:13:53Z
   Total Products: 459
 - [Luosophy Designer Fashion for Men & Women | Varsity54](https://varsity54.com/collections/luosophy): Shop Luosophy designer clothing, bags, and shoes from top luxury brands like Gucci, Fendi, Saint Laurent, Bottega and Prada. Authentic pieces at accessible prices.
-  Updated: 2026-04-15T10:45:03Z
+  Updated: 2026-04-23T07:38:06Z
   Total Products: 13844
 - [Shoes](https://varsity54.com/collections/shoes)
-  Updated: 2026-04-15T10:45:03Z
+  Updated: 2026-04-23T07:38:01Z
   Total Products: 1900
 - [findmenowthel - Women's Clothing for Every Life Stage](https://varsity54.com/collections/findmenowthelabel): Thoughtfully designed women's apparel for the woman who's always evolving. Fabrics built for character, silhouettes that adapt between life stages. From NYC, with love.
-  Updated: 2026-04-10T11:55:22Z
+  Updated: 2026-04-21T13:59:13Z
   Total Products: 23
 - [Hyer Goods | Italian Leather Bags & Wallets](https://varsity54.com/collections/hyer-goods): Luxury Italian leather bags, wallets, and accessories made from deadstock materials. Small-batch, sustainably crafted. As seen in Vogue, Harper's Bazaar & WSJ. Free U.S. shipping over $100.
   Updated: 2026-04-14T14:40:57Z
   Total Products: 21
 - [Bags & Totes](https://varsity54.com/collections/bags-totes)
-  Updated: 2026-04-15T06:48:11Z
+  Updated: 2026-04-23T07:37:59Z
   Total Products: 1825
 - [Del Toro Shoes](https://varsity54.com/collections/del-toro-shoes)
-  Updated: 2026-04-14T02:21:17Z
+  Updated: 2026-04-22T19:37:45Z
   Total Products: 128
 - [kids](https://varsity54.com/collections/kids)
   Updated: 2026-04-10T11:55:22Z
@@ -45309,8 +45066,8 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:23Z
   Total Products: 890
 - [Project Capri](https://varsity54.com/collections/project-capri)
-  Updated: 2026-04-10T11:55:23Z
-  Total Products: 15
+  Updated: 2026-04-22T08:55:32Z
+  Total Products: 16
 - [Buki](https://varsity54.com/collections/buki)
   Updated: 2026-04-10T11:55:23Z
   Total Products: 19
@@ -45324,13 +45081,13 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:23Z
   Total Products: 230
 - [Malo Kai | Eco-Friendly Swimwear & Beach Accessories](https://varsity54.com/collections/malo-kai): Shop Malo Kai for sustainably made swimwear and beach accessories. Ethically manufactured and built for the ocean — because style and conscience belong together.
-  Updated: 2026-04-10T11:55:23Z
+  Updated: 2026-04-21T19:38:14Z
   Total Products: 103
 - [Sun Bleached | Sustainable Bikinis & Beach Apparel Hawaiid](https://varsity54.com/collections/sun-bleached): Sun Bleached is Hawaii's sustainable and ethical swimwear brand for the free-spirited. Shop bikinis and beach apparel made for wild hair, salty skin, and sun-kissed souls.
   Updated: 2026-04-10T11:55:23Z
   Total Products: 124
 - [Sustainable Swimwear | Ethical Bikinis & Beach Apparel](https://varsity54.com/collections/swimwear): Shop sustainable and ethical swimwear from independent brands like Malo Kai and Sun Bleached. Bikinis, one-pieces, and beach apparel made to wear and feel good about.
-  Updated: 2026-04-10T11:55:23Z
+  Updated: 2026-04-21T19:38:14Z
   Total Products: 227
 - [Kids Swimwear](https://varsity54.com/collections/kids-swimwear)
   Updated: 2026-04-10T11:55:24Z
