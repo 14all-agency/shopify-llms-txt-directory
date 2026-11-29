@@ -6,33 +6,33 @@
 - Timezone: Europe/Istanbul
 - Created At: 2026-02-19T13:05:44Z
 - Contact Email: info@bhavestore.com
-- Updated At: 2026-11-21T00:25:54.612Z
+- Updated At: 2026-11-29T00:22:59.220Z
 
 ## Products
 
 - [Mobil Oyun Tetik: Ace Q 4 Butonlu Mekanik Tetik](https://bhavestore.com/products/ace-q): Ace Q mobil oyun tetik, 4 butonlu yaylı sistemiyle çalışır. Bluetooth veya yazılım gerektirmeyen %100 mekanik yapısı çoğu telefon kılıfıyla uyumludur.
-  Updated: 2026-11-20T22:46:13Z
+  Updated: 2026-11-26T18:01:42Z
   Vendor: Bhave
   Product Type: Tetik
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/6_0ac35d07-e92c-4d0e-a08b-369014ac4893.png?v=1793833899
   Price: ₺519,99 TRY
 - [Telefon Soğutucu Ice Q | Peltier Soğutma](https://bhavestore.com/products/ice-q): Ice Q telefon soğutucu, Peltier soğutma ve sessiz fanı bir araya getirir. MagSafe, metal plaka veya klipsle takılır; kablo ve en az 15W adaptörle çalışır.
-  Updated: 2026-11-20T20:06:37Z
+  Updated: 2026-11-28T17:54:56Z
   Vendor: Bhave
   Product Type: Soğutucu
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/0_754dcc68-fbe6-4552-8606-487db63875b3.png?v=1779810987
   Price: ₺1.099,99 TRY
 - [Oyun Parmaklığı Carbon | İletken Karbon İplik](https://bhavestore.com/products/carbon-parmaklik): Carbon oyun parmaklığı, iletken karbon iplik içerir. Ter emen dokusu ekranın ıslanmasını önler, akıcı kaydırma sağlar. Pakette 1 çift (2 adet) bulunur.
-  Updated: 2026-11-20T16:46:06Z
+  Updated: 2026-11-28T16:20:35Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/CARBON1_784be191-54ec-47ad-a22e-2e1bd97865e4.png?v=1793831219
   Price: ₺149,99 TRY
 - [Oyun Parmaklığı Hybrid | 0,3 mm Gümüş Kumaş](https://bhavestore.com/products/hybrid): Hybrid oyun parmaklığı, 0,3 mm gümüş kumaşıyla ince bir yapı sunar. İki yönlü kullanılabilir; asimetrik kesimi dikiş hissini önler, elde yıkanabilir.
-  Updated: 2026-11-20T15:27:21Z
+  Updated: 2026-11-28T22:29:35Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
@@ -58,21 +58,21 @@
     Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/S2_0bacbbd3-ebf2-4ca5-a3c5-0a86ce56b1d6.png?v=1793831839
     Price: ₺199,99 TRY
 - [Mobil Oyun Parmaklığı Silver | VFiber 2.0](https://bhavestore.com/products/silver-parmaklik): Silver mobil oyun parmaklığı, VFiber 2.0 lif ve gümüş elyaf içerir. İnce dokuması hassasiyet ve kayganlık sunarken nefes alan kumaşı hafif tere dirençlidir.
-  Updated: 2026-11-20T23:38:56Z
+  Updated: 2026-11-28T20:01:45Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/SILVER3_ef6637e7-8bc5-4597-bd41-f9097acf8e48.png?v=1793831876
   Price: ₺199,99 TRY
 - [PUBG Parmaklık Silver Pro | %100 Gümüş Uç](https://bhavestore.com/products/silver-pro-parmaklik): Silver Pro PUBG parmaklık, %100 gümüş uç ve 240 temas noktası sunar. Parmağın altını kavrayan kaymaz yapısı, nefes alan kumaşı ve yüksek ter direnci vardır.
-  Updated: 2026-11-20T17:08:15Z
+  Updated: 2026-11-28T22:39:06Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/SILVERPRO4_8fb82844-cc1c-4fad-869c-baaff20a6708.png?v=1793831814
   Price: ₺219,99 TRY
 - [Taşınabilir Fan Aero Q | 4000 mAh Batarya](https://bhavestore.com/products/aeroqtasinlabilir-fan): Aero Q taşınabilir fan, 4000 mAh bataryasıyla düşük kademede 15 saati aşan kullanım sunar. Dikey açısı 90 derece ayarlanır, Type-C ile şarj olurken çalışır.
-  Updated: 2026-11-19T12:13:36Z
+  Updated: 2026-11-28T08:50:36Z
   Vendor: Bhave
   Product Type: Soğutucu
   Availability: Available
@@ -93,7 +93,7 @@
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/1_0eac77d4-e63d-4a2e-8300-9175a22c3d09.png?v=1784586380
   Price: ₺349,99 TRY
 - [Teleskopik Tablet Standı | 360 Derece Dönüş](https://bhavestore.com/products/telefon-tablet-standi-v2): Teleskopik tablet standı, 12 inçe kadar cihazlar için yukarı-aşağı ve ileri-geri ayarlanır. Ağır metal tabanı kaymaz; katlanabilir ve 360 derece döner.
-  Updated: 2026-11-14T19:10:24Z
+  Updated: 2026-11-22T15:47:36Z
   Vendor: Bhave
   Product Type: Stant
   Availability: Available
@@ -107,21 +107,21 @@
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/png_17a1c9c6-1360-4d24-a03c-17253b67b946.png?v=1784586399
   Price: ₺2.599,99 TRY
 - [Özel Seri Parmaklık | Vale Limited Edition](https://bhavestore.com/products/vale-limited-edition-parmaklik): Vale özel seri parmaklık, yayıncı Vale'ye özel tasarlanmıştır. VFiber 2.0 lif, ultra ince yapı ve nefes alan kumaş bu Limited Edition serisinde bir arada.
-  Updated: 2026-11-14T19:54:30Z
+  Updated: 2026-11-28T12:19:25Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/V4.png?v=1784586407
   Price: ₺299,99 TRY
 - [Atakçı Parmaklık | İmzalı Limited Edition](https://bhavestore.com/products/atakci-limited-edition-parmaklik): Atakçı parmaklık, yayıncı Atakçı'nın imzalı özel seri koleksiyonuna aittir. VFiber 2.0 lif ve nefes alan kumaş, bu koleksiyon parmaklığında bir araya gelir.
-  Updated: 2026-11-18T09:02:56Z
+  Updated: 2026-11-28T09:49:56Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/A7_51299114-ebac-4d29-8c5e-9837a5aa76f0.png?v=1784586420
   Price: ₺299,99 TRY
 - [240W Type-C Kablo | Standlı, PD 3.1 ve E-Marker](https://bhavestore.com/products/240w-standli-type-c-kablo): Standlı 240W Type-C kablo, PD 3.1 ve E-Marker desteği sunar. Oyunda ele batmayan 90 derece L uç, örgü kablo ve hediye deri taşıma çantasıyla gelir.
-  Updated: 2026-11-20T16:02:15Z
+  Updated: 2026-11-27T08:04:26Z
   Vendor: Bhave
   Product Type: Güç
   Availability: Available
@@ -138,7 +138,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/GPNG.png?v=1784586471
     Price: ₺549,99 TRY
 - [Memo CX20 Telefon Soğutucu | 20W, 3 Kademe](https://bhavestore.com/products/cx-20): Memo CX20 telefon soğutucu, 20W termoelektrik çip ve 7 kanatlı sessiz fan sunar. Üç kademeli; yaylı klips ve manyetik plakayla MagSafe olmadan kullanılır.
-  Updated: 2026-11-14T19:10:28Z
+  Updated: 2026-11-28T16:13:36Z
   Vendor: Memo
   Product Type: Soğutucu
   Availability: Available
@@ -152,7 +152,7 @@
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/1png_c77cc02c-5fe8-4362-a08c-60e67eddbc80.png?v=1786683056
   Price: ₺1.099,00 TRY
 - [Manyetik Soğutucu Plakası Memo VC01 | 1,5 mm](https://bhavestore.com/products/memo-vc01-manyetik-plaka): Memo VC01 manyetik soğutucu plakası, buhar odalı alüminyum yapısıyla ısıyı yayar. 1,5 mm kalınlığıyla kılıf altına sığar; tek başına soğutucu değildir.
-  Updated: 2026-11-14T19:10:29Z
+  Updated: 2026-11-24T10:25:23Z
   Vendor: Memo
   Product Type: 
   Availability: Available
@@ -166,7 +166,7 @@
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/1_7a86f114-bd73-4256-afe8-452acd58ff4e.png?v=1786915486
   Price: ₺249,99 TRY
 - [Oyun İçin Tablet Tutacağı Memo PB02 | Çift Tutamak](https://bhavestore.com/products/memo-pb02-silikon-tablet-tutacagi): Memo PB02 oyun için tablet tutacağı, oval düğmeli ve çift tutamaklı tasarıma sahiptir. Kendinden yapışkanlı silikon yapısı tablete takılarak kullanılır.
-  Updated: 2026-11-14T19:10:30Z
+  Updated: 2026-11-21T08:43:35Z
   Vendor: Memo
   Product Type: Tetik
   Availability: Available
@@ -194,14 +194,14 @@
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/1_50dcb847-d1f0-4605-a5b4-25a388d2e4b5.png?v=1786978713
   Price: ₺599,99 TRY
 - [Belkin RockStar | 3.5mm Ses ve USB-C Şarj Adaptörü](https://bhavestore.com/products/belkin-rockstar-beyaz-3-5mm-ses-usb-c-sarj-adaptoru): Beyaz Belkin RockStar, tek Type-C bağlantısından 3,5 mm kulaklık ve USB-C şarj sunar. Dahili DAC ve 60W'a kadar PD desteğiyle gelir; ambalajı plastiksizdir.
-  Updated: 2026-11-20T15:29:41Z
+  Updated: 2026-11-27T20:53:09Z
   Vendor: Belkin
   Product Type: Güç
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/1png_9aba297c-7dfe-4c3f-98b7-948153824534.png?v=1789410132
   Price: ₺1.999,99 TRY
 - [Mowen Parmaklık | Limited Edition Karbon İplik](https://bhavestore.com/products/mowen-limited-edition-parmaklik): Mowen parmaklık, yayıncı Mowen'e özel seridir. İletken karbon iplik ve ter emen dokusuyla akıcı ekran kaydırma sağlar. Her pakette 1 çift bulunur.
-  Updated: 2026-11-15T07:40:45Z
+  Updated: 2026-11-25T06:09:47Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
@@ -256,14 +256,14 @@
     Availability: Available
     Price: ₺1.399,99 TRY
 - [Nyko Parmaklık | Limited Edition Özel Seri](https://bhavestore.com/products/nyko-limited-edition-parmaklik): Nyko parmaklık, yayıncı Nyko'ya özel hazırlanan seridir. İletken karbon iplik, ter emen doku ve esnek yapı bu Limited Edition parmaklıkta bir araya gelir.
-  Updated: 2026-11-18T09:02:57Z
+  Updated: 2026-11-28T12:19:25Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/0325/3191/files/NYKO1PBG.png?v=1794475268
   Price: ₺299,99 TRY
 - [Selibon Parmaklık | Limited Edition VFiber 2.0](https://bhavestore.com/products/selibon-limited-edition-mobil-oyun-parmakligi): Selibon parmaklık, Selibon Esports takımına özel seridir. VFiber 2.0 lif içeren ultra ince yapısı ve nefes alan kumaşı bu özel seride bir araya gelir.
-  Updated: 2026-11-15T17:56:26Z
+  Updated: 2026-11-23T07:37:57Z
   Vendor: Bhave
   Product Type: Parmaklık
   Availability: Available
@@ -273,31 +273,31 @@
 ## Collections
 
 - [Parmak Eldiven](https://bhavestore.com/collections/parmaklik): Oyun parmaklığı arayanlara Carbon, Silver, Hybrid ve Silver Pro seçenekleri. PUBG parmaklık modellerinde 3 çift ve üzeri siparişlerde kargo ücretsiz.
-  Updated: 2026-11-20T12:16:50Z
+  Updated: 2026-11-28T12:19:16Z
   Total Products: 8
 - [Mobil Oyun Tetik](https://bhavestore.com/collections/tetik): Mobil oyun tetik seçenekleri arasında Ace Q'yu incele. Bluetooth gerektirmeyen mekanik yapıdaki PUBG tetik ile telefonunda oyun kontrolünü düzenle.
-  Updated: 2026-11-18T19:19:31Z
+  Updated: 2026-11-26T12:19:24Z
   Total Products: 3
 - [Soğutucu & Fan](https://bhavestore.com/collections/sogutucu): Telefon soğutucu seçenekleri: Ice Q peltier, Memo CX20, CX21 ve CX26 manyetik modeller. Aero Q taşınabilir fan ve soğutucu plakası da burada.
-  Updated: 2026-11-18T20:38:14Z
+  Updated: 2026-11-27T12:18:29Z
   Total Products: 6
 - [Kablo/Adaptör](https://bhavestore.com/collections/kablo-adaptor): Type-C kablo ve adaptör seçenekleri: 240W standlı kablo, Joyroom ve Belkin kulaklık ve şarj dönüştürücüleri ile Bhave Cut şarj kesici bir arada.
-  Updated: 2026-11-15T12:19:29Z
+  Updated: 2026-11-28T12:19:16Z
   Total Products: 7
 - [Stant](https://bhavestore.com/collections/stant): Telefon ve tablet standı seçeneklerinde katlanabilir, teleskopik, metal ve 360° döner modelleri karşılaştır. Tablet tutacaklarını da burada bul.
-  Updated: 2026-11-14T19:10:39Z
+  Updated: 2026-11-23T12:17:54Z
   Total Products: 3
 - [Özel Tasarım Pubg Parmaklık](https://bhavestore.com/collections/limited-edition): Özel seri PUBG parmaklık koleksiyonunda Atakçı, Vale, Mowen, Nyko ve Selibon tasarımları var. 3 çift ve üzeri parmaklık siparişinde kargo ücretsiz.
-  Updated: 2026-11-18T12:17:10Z
+  Updated: 2026-11-25T12:19:35Z
   Total Products: 5
 - [Çok Satanlar](https://bhavestore.com/collections/cok-satanlar): Çok satan mobil oyun aksesuarları bir arada: oyun parmaklıkları, tetikler, telefon soğutucular ve kablolar. Oyun düzenine uygun seçeneklere göz at.
-  Updated: 2026-11-20T12:16:50Z
-  Total Products: 16
+  Updated: 2026-11-28T16:13:31Z
+  Total Products: 21
 - [Selibon Esports](https://bhavestore.com/collections/selibon-esports): Selibon Esports forma koleksiyonunda ELEGANTE ve FLAME Pro Kit modellerine göz at. Takımın özel seri oyun parmaklığı da aynı koleksiyonda yer alıyor.
-  Updated: 2026-11-14T19:40:43Z
+  Updated: 2026-11-23T12:17:54Z
   Total Products: 3
 - [İndirime Açık Ürünler](https://bhavestore.com/collections/indirime-acik-urunler): İndirimli mobil oyun aksesuarları koleksiyonundaki ürünleri ve güncel fiyatlarını incele. İhtiyacına uygun seçenekleri karşılaştır, alışverişini tamamla.
-  Updated: 2026-11-20T12:16:50Z
+  Updated: 2026-11-28T12:19:16Z
   Total Products: 26
 
 ## Blogs
