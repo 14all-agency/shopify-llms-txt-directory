@@ -8,7 +8,7 @@
 - Contact Email: cre8itmedia@gmail.com
 - Contact Phone: +919741140150
 - Address: residency road
-- Updated At: 2026-11-22T01:16:31.348Z
+- Updated At: 2026-11-29T01:39:06.817Z
 
 ## Products
 
@@ -2165,7 +2165,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6943_flo010.jpg?v=1774263091
   Price: ₹649.00 INR
 - [Purple Hues Mini Bouquet | Elegant Purple Flower Bouquet](https://www.bakenbloom.com/products/purple-hues): Experience the beauty of our Purple Hues Mini Bouquet, featuring delicate pink lilies, vibrant chrysanthemums, elegant white orchids, and cheerful daisies with premium leaves and fillers. Beautifully wrapped in luxurious purple and off-white paper, it’s a stylish and thoughtful gift for birthdays, anniversaries, and special moments. Shop online today!
-  Updated: 2026-10-08T01:45:56Z
+  Updated: 2026-11-26T04:07:28Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -3419,6 +3419,8 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
   Updated: 2026-08-23T15:54:40Z
 - [Eggless Cakes](https://www.bakenbloom.com/pages/eggless-cakes)
   Updated: 2026-08-12T09:20:13Z
+- [Christmas Delights](https://www.bakenbloom.com/pages/christmas-delights)
+  Updated: 2026-11-23T10:14:03Z
 
 ## Policies
 
