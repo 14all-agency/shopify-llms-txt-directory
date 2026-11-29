@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-07T04:54:37Z
 - Contact Email: bonitaaidasl031023@gmail.com
-- Updated At: 2026-11-22T01:16:18.708Z
+- Updated At: 2026-11-29T01:19:55.109Z
 
 ## Products
 
@@ -611,7 +611,7 @@
   Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/R18027_1.jpg?v=1792527719
   Price: $17.99 USD
 - [Gingerbread House Family Ornament - 3 To 6 Names | Noelyn](https://noelyn.shop/products/personalized-gingerbread-house-family-ornament-for-3-to-6-names): Gingerbread House Family ornament, personalized with 3 to 6 names and the year. Add your names and order today.
-  Updated: 2026-10-21T16:50:35Z
+  Updated: 2026-11-23T22:53:45Z
   Vendor: Noelyn
   Product Type: Family Ornaments
   Availability: Available
@@ -1885,7 +1885,7 @@
   Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/OSS166-PR3_1.jpg?v=1792527885
   Price: $19.99 USD
 - [Female Lacrosse Ornament - Name and Year | Noelyn](https://noelyn.shop/products/personalized-female-lacrosse-resin-ornament): Resin Female Lacrosse ornament, personalized with a name and the year. Add a name and order today.
-  Updated: 2026-10-21T14:45:53Z
+  Updated: 2026-11-23T22:53:46Z
   Vendor: Noelyn
   Product Type: Sports Ornaments
   Availability: Available
@@ -3514,35 +3514,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/HL223HCM0887_1.jpg?v=1792528154
   Price: $19.99 USD
-- [Arts and Crafts Project Ornament - Custom Name | Noelyn](https://noelyn.shop/products/personalized-arts-and-crafts-project-girl-ornament): Arts and Crafts Project Girl ornament, personalized with a name. Add a name and order today.
-  Updated: 2026-10-21T14:37:10Z
-  Vendor: Noelyn
-  Product Type: Hobby Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/OC15026FBL.jpg?v=1792528155
-  - [Female / Blonde](https://noelyn.shop/products/personalized-arts-and-crafts-project-girl-ornament?variant=54143479873829)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/OC15026FBL.jpg?v=1792528155
-    Price: $17.99 USD
-  - [Female / Brunette](https://noelyn.shop/products/personalized-arts-and-crafts-project-girl-ornament?variant=54143479906597)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/OC15026FBR.jpg?v=1792528155
-    Price: $17.99 USD
-- [Boy with Dog Ornament - Custom Name | Noelyn](https://noelyn.shop/products/personalized-boy-with-dog-resin-ornament): Resin Boy with Dog ornament, personalized with a name. Add a name and order today.
-  Updated: 2026-10-22T14:31:25Z
-  Vendor: Noelyn
-  Product Type: Pet Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/OC17014_1.jpg?v=1792528157
-  Price: $17.99 USD
-- [Dog and Cat Pet Bowl Ornament - Name and Year | Noelyn](https://noelyn.shop/products/personalized-dog-and-cat-pet-bowl-glass-ornament): Glass Dog and Cat Pet Bowl ornament, personalized with a name and the year. Add a name and order today.
-  Updated: 2026-10-21T15:27:56Z
-  Vendor: Noelyn
-  Product Type: Pet Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/OW2232285_1.jpg?v=1792528158
-  Price: $23.99 USD
-[List Continued](https://noelyn.shop/a/llms-agent/llms.txt?shop=dcq1ew-u1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDcyNjEwNDk1NzIyMSwibGFzdF92YWx1ZSI6IjEwNzI2MTA0OTU3MjIxIn0%3D)
+[List Continued](https://noelyn.shop/a/llms-agent/llms.txt?shop=dcq1ew-u1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDcyNjEwNDc5MzM4MSwibGFzdF92YWx1ZSI6IjEwNzI2MTA0NzkzMzgxIn0%3D)
 
 ## Collections
 
@@ -3550,19 +3522,19 @@
   Updated: 2026-10-20T20:20:47Z
   Total Products: 1
 - [Family Ornaments](https://noelyn.shop/collections/family-ornaments)
-  Updated: 2026-10-21T15:00:57Z
+  Updated: 2026-11-24T12:20:56Z
   Total Products: 130
 - [Couple Ornaments](https://noelyn.shop/collections/couple-ornaments)
   Updated: 2026-10-21T15:02:08Z
   Total Products: 68
 - [Baby Ornaments](https://noelyn.shop/collections/baby-ornaments)
-  Updated: 2026-10-21T15:02:53Z
+  Updated: 2026-11-23T12:20:14Z
   Total Products: 55
 - [Pet Ornaments](https://noelyn.shop/collections/pet-ornaments)
   Updated: 2026-10-21T15:05:37Z
   Total Products: 37
 - [Sports Ornaments](https://noelyn.shop/collections/sports-ornaments)
-  Updated: 2026-10-21T15:06:31Z
+  Updated: 2026-11-24T12:20:56Z
   Total Products: 179
 - [Photo Ornaments](https://noelyn.shop/collections/photo-ornaments)
   Updated: 2026-10-21T15:07:49Z
@@ -3616,7 +3588,7 @@
   Updated: 2026-10-21T15:21:57Z
   Total Products: 2
 - [Personalized Ornaments](https://noelyn.shop/collections/personalized-ornaments)
-  Updated: 2026-10-21T15:23:02Z
+  Updated: 2026-11-24T12:20:56Z
   Total Products: 939
 - [Best Sellers](https://noelyn.shop/collections/best-sellers)
   Updated: 2026-10-21T15:25:24Z
@@ -3657,6 +3629,15 @@
     Author: Noelyn Shop
   - [How the Noelyn Gold Tassel Class of 2026 Photo Ornament Became a Top Personalized Holiday Keepsake](https://noelyn.shop/blogs/news/how-the-noelyn-gold-tassel-class-of-2026-photo-ornament-became-a-top-personalized-holiday-keepsake): How the Noelyn Gold Tassel Class of 2026 Photo Ornament Became a Top Personalized Holiday Keepsake
     Updated: 2026-11-18T11:04:44Z
+    Author: Noelyn Shop
+  - [Discover the Joy of Unique Customized Ornaments for Grandparents with Noelyn Personalized Snowball Fight Family Ornament](https://noelyn.shop/blogs/news/discover-the-joy-of-unique-customized-ornaments-for-grandparents-with-noelyn-personalized-snowball-fight-family-ornament): Discover the Joy of Unique Customized Ornaments for Grandparents with Noelyn Personalized Snowball Fight Family Ornament
+    Updated: 2026-11-23T11:04:01Z
+    Author: Noelyn Shop
+  - [Discover Noelyn's Track and Field Ceramic Ornament as the Ultimate Personalized Christmas Gift for Family Tree Keepsakes](https://noelyn.shop/blogs/news/discover-noelyns-track-and-field-ceramic-ornament-as-the-ultimate-personalized-christmas-gift-for-family-tree-keepsakes): Discover Noelyn's Track and Field Ceramic Ornament as the Ultimate Personalized Christmas Gift for Family Tree Keepsakes
+    Updated: 2026-11-24T11:03:07Z
+    Author: Noelyn Shop
+  - [Noelyn Personalized New Ride Photo Ornament: A Thoughtful Addition to Your Collection of Keepsake Christmas Ornaments with Year](https://noelyn.shop/blogs/news/noelyn-personalized-new-ride-photo-ornament-a-thoughtful-addition-to-your-collection-of-keepsake-christmas-ornaments-with-year): Noelyn Personalized New Ride Photo Ornament: A Thoughtful Addition to Your Collection of Keepsake Christmas Ornaments with Year
+    Updated: 2026-11-25T11:03:59Z
     Author: Noelyn Shop
 
 ## Store Pages
