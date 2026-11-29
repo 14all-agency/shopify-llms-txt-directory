@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2024-09-27T14:55:39Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T01:08:05.953Z
+- Updated At: 2026-11-29T01:14:58.073Z
 
 ## Products
 
 - [Casualty Hoodie](https://shop.kenzieofficial.com/products/casualty-hoodie): 80/20 cotton/polyester hoodie in black Size Chart Size Body Length (in) Chest Width (Laid Flat) Sleeve Length (in) S 27 20 33 1/2 M 28 22 34 1/2 L 29 24 35 1/2 XL 30 26 36 1/2 2XL 31 28 37 1/2 3XL 32 30 38 1/2
-  Updated: 2026-11-20T13:27:37Z
+  Updated: 2026-11-27T23:41:37Z
   Vendor: Kenzie
   Product Type: Hoodie
   Availability: Available
@@ -190,7 +190,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $21.00 USD
 - [Logo Boxer Shorts](https://shop.kenzieofficial.com/products/logo-boxer-shorts): 100% woven cotton shorts in blue stripe with woven label. Single button fly opening. Size Chart Size Half Waist (in) Full Length (in) S 12 1/2 13 3/4 M 13 3/4 14 L 14 3/4 14 1/2 XL 15 3/4 15 2XL 16 3/4 15 1/4
-  Updated: 2026-11-19T14:22:09Z
+  Updated: 2026-11-27T21:50:16Z
   Vendor: Kenzie
   Product Type: Shorts
   Availability: Available
@@ -218,7 +218,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0720/2963/4815/files/KENZIE_Embroidered_Dad_Hat.png?v=1748626673
   Price: $18.00 USD
 - [Mutual Destruction Baby Tee](https://shop.kenzieofficial.com/products/mutual-destruction-baby-tee): if we got to loving, it would end up in our mutual destruction ❤️🔥 100% combed cotton baby rib t-shirt in crème; stretches up to 2 times its original size Size Chart Size Body Length (in) Chest Width (in) S 20 7/8 12 1/8 M 21 3/8 13 1/8 L 21 7/8 14 XL 22 3/8 15 2XL 22 7/8 16
-  Updated: 2026-11-19T18:03:56Z
+  Updated: 2026-11-28T01:32:59Z
   Vendor: Kenzie
   Product Type: T-Shirt
   Availability: Available
@@ -242,13 +242,13 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://shop.kenzieofficial.com/collections/frontpage)
-  Updated: 2026-11-21T12:21:19Z
+  Updated: 2026-11-28T12:26:34Z
   Total Products: 9
 - [Apparel](https://shop.kenzieofficial.com/collections/apparel)
-  Updated: 2026-11-21T12:21:19Z
+  Updated: 2026-11-28T12:26:34Z
   Total Products: 6
 - [All](https://shop.kenzieofficial.com/collections/all)
-  Updated: 2026-11-21T12:21:19Z
+  Updated: 2026-11-28T12:26:34Z
   Total Products: 7
 - [Accessories](https://shop.kenzieofficial.com/collections/accessories)
   Updated: 2026-11-21T12:21:19Z
@@ -260,10 +260,10 @@ your agent can transact everywhere.
   Updated: 2026-07-08T20:52:14Z
   Total Products: 0
 - [Birthday Collection](https://shop.kenzieofficial.com/collections/birthday-collection)
-  Updated: 2026-11-21T12:21:19Z
+  Updated: 2026-11-28T12:26:34Z
   Total Products: 3
 - [Notes from the In Between](https://shop.kenzieofficial.com/collections/notes-from-the-in-between)
-  Updated: 2026-11-20T12:21:34Z
+  Updated: 2026-11-26T12:24:43Z
   Total Products: 3
 
 ## Store Pages
