@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-10-11T13:50:08Z
 - Contact Email: sales@tlztechnologies.com
-- Updated At: 2026-11-22T00:31:36.778Z
+- Updated At: 2026-11-29T00:33:40.717Z
 
 ## Products
 
@@ -389,7 +389,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46506182.jpg?v=1750891513
   Price: $42.34 USD
 - [Sony SNC-EB640 Indoor 1080p IP Network Security Camera](https://tlztechnologies.com/products/sony-snc-eb640-box-type-full-hd-1080p-ip-network-camera-new-in-box): Shop the Sony SNC-EB640 indoor IP security camera. This box-style Full HD 1080p model is listed as new in its original package. Check the model before ordering.
-  Updated: 2026-11-18T21:02:06Z
+  Updated: 2026-11-28T20:52:37Z
   Vendor: Sony
   Product Type: IP Network Camera
   Availability: Available
@@ -585,7 +585,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46503681.jpg?v=1752668146
   Price: $34.45 USD
 - [Zebra MC9000 Series Battery Handheld Mobile Computer Scanner](https://tlztechnologies.com/products/zebra-mc9000-series-handheld-mobile-computer-scanner-7-2v-2-4ah-genuine-battery): Zebra MC9000 Series Battery Handheld Mobile Computer Scanner 7.2V 2.4Ah Genuine. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:05:12Z
+  Updated: 2026-11-25T21:00:56Z
   Vendor: Zebra
   Product Type: Mobile Computer Battery
   Availability: Available
@@ -1075,7 +1075,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/products/52602365.jpg?v=1697908385
   Price: $44.43 USD
 - [GTS Replacement Battery 7Ah 24V APCRBC123-GTS for APC BN1250](https://tlztechnologies.com/products/gts-replacement-battery-7ah-24v-apcrbc123-gts-for-apc-bn1250-back-ups-2-pack): Shop GTS Replacement Battery 7Ah 24V APCRBC123-GTS for APC BN1250 Back-UPS - 2 Pack. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-11-18T10:51:05Z
+  Updated: 2026-11-22T02:04:46Z
   Vendor: TLZ Technologies
   Product Type: Replacement Battery
   Availability: Available
@@ -1179,13 +1179,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/59476996.jpg?v=1785422891
   Price: $158.66 USD
-- [Zebra MC9500 Battery Mobile Computers 3.7V 7020mAh](https://tlztechnologies.com/products/zebra-mc9500-mobile-computers-battery-3-7v-7020mah-82-111636-04-genuine-oem): Shop Zebra MC9500 Battery Mobile Computers 3.7V 7020mAh 82-111636-04 Genuine OEM. Check item condition and compatibility before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:06:34Z
-  Vendor: Zebra
-  Product Type: Battery
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/51569245.jpg?v=1732632303
-  Price: $53.24 USD
 - [Aruba APINH303 Wireless Access Point Remote Bundle Wi-Fi](https://tlztechnologies.com/products/aruba-apinh303-wireless-access-point-remote-bundle-wi-fi-ap-303hr-us-with-stand): Aruba APINH303 Wireless Access Point Remote Bundle Wi-Fi  AP-303HR-US with Stand. Check item condition and compatibility before ordering from TLZ Technologies.
   Updated: 2026-11-14T14:06:34Z
   Vendor: Aruba
@@ -1194,7 +1187,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/54233660.jpg?v=1752658070
   Price: $35.67 USD
 - [Symbol MC3100 Battery Mobile Computer 3.7V 4800mAh](https://tlztechnologies.com/products/symbol-mc3100-mobile-computer-batteries-82-127909-02-3-7v-4800mah-oem-2-pcs): Symbol MC3100 Battery Mobile Computer 3.7V 4800mAh 82-127909-02 OEM - Pack of 2. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:06:38Z
+  Updated: 2026-11-23T21:50:25Z
   Vendor: Symbol
   Product Type: Batteries
   Availability: Available
@@ -1355,7 +1348,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/55449473.jpg?v=1787228359
   Price: $70.65 USD
 - [Spectralink IP-DECT Server 400 1G9 Scalable SIP PoE Flexible](https://tlztechnologies.com/products/spectralink-ip-dect-server-400-1g9-scalable-sip-poe-flexible-voip-2344501): Shop Spectralink IP-DECT Server 400 1G9 Scalable SIP PoE Flexible VOIP 02344501. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:06:52Z
+  Updated: 2026-11-27T05:55:35Z
   Vendor: Spectralink
   Product Type: IP-DECT Server
   Availability: Available
@@ -1488,7 +1481,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/56597171.jpg?v=1740408329
   Price: $98.65 USD
 - [Honeywell PX4i Barcode Printer Industrial Thermal Transfer](https://tlztechnologies.com/products/honeywell-px4i-barcode-printer-industrial-thermal-transfer-px4eu11000005120): Shop Honeywell PX4i Barcode Printer Industrial Thermal Transfer PX4EU11000005120. Check item condition and compatibility before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:07:09Z
+  Updated: 2026-11-27T07:21:41Z
   Vendor: Honeywell
   Product Type: Barcode Printer
   Availability: Available
@@ -1760,7 +1753,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/57185491.jpg?v=1746181097
   Price: $165.37 USD
-[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjY3NzIxNzk3NjgwLCJsYXN0X3ZhbHVlIjoiNzY2NzcyMTc5NzY4MCJ9)
+- [Fargo HID DTC4000 Input Hopper Assembly Housing FGO-D930022](https://tlztechnologies.com/products/fargo-hid-dtc4000-input-hopper-assembly-housing-fgo-d930022-genuine-oem): Shop Fargo HID DTC4000 Input Hopper Assembly Housing FGO-D930022 Genuine OEM. See photos, condition, and model details before ordering from TLZ Technologies.
+  Updated: 2026-11-14T14:07:35Z
+  Vendor: Fargo HID DTC4000
+  Product Type: Input Hopper
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/57189423.jpg?v=1746252108
+  Price: $85.34 USD
+[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjY4MTE2NjUyMDgwLCJsYXN0X3ZhbHVlIjoiNzY2ODExNjY1MjA4MCJ9)
 
 ## Collections
 
@@ -1768,32 +1768,32 @@
   Updated: 2026-11-18T12:11:57Z
   Total Products: 61
 - [POS Systems & Scanners](https://tlztechnologies.com/collections/pos-systems-scanners): Shop point-of- equipment, handheld barcode scanners, and related hardware at TLZ Technologies. Compare model numbers and find parts for your existing setup.
-  Updated: 2026-11-14T13:58:32Z
-  Total Products: 43
+  Updated: 2026-11-24T21:16:55Z
+  Total Products: 44
 - [Electronics & More](https://tlztechnologies.com/collections/electronics-more): Browse business electronics at TLZ Technologies, from point-of- equipment to computer accessories. Find equipment and parts by brand or model number.
   Updated: 2026-11-14T13:58:32Z
   Total Products: 34
 - [Networking Equipment, Servers & Storage](https://tlztechnologies.com/collections/networking-equipment-servers-storage): Browse networking equipment, servers, storage, and replacement hardware at TLZ Technologies. Check model and part numbers to match your network or server setup.
-  Updated: 2026-11-18T15:12:53Z
-  Total Products: 149
+  Updated: 2026-11-28T05:24:49Z
+  Total Products: 151
 - [Business Phones & Video Conferencing](https://tlztechnologies.com/collections/business-phones-video-conferencing): Shop business phones, video conferencing hardware, and related accessories at TLZ Technologies. Compare model numbers to find equipment that fits your office.
   Updated: 2026-11-14T13:58:32Z
   Total Products: 13
 - [Industrial Printers & Print Supplies](https://tlztechnologies.com/collections/industrial-printers-print-supplies): Shop industrial label printers, printheads, thermal labels, and related supplies at TLZ Technologies. Check model and part numbers before ordering replacements.
-  Updated: 2026-11-14T13:58:33Z
+  Updated: 2026-11-25T12:13:22Z
   Total Products: 18
 - [Super Saver Deals](https://tlztechnologies.com/collections/): Browse  business electronics and surplus equipment at TLZ Technologies. Check current prices, product condition, and model details before ordering.
-  Updated: 2026-11-20T17:28:21Z
+  Updated: 2026-11-27T12:13:59Z
   Total Products: 1143
 - [Security Systems](https://tlztechnologies.com/collections/security-systems): Browse security cameras, surveillance equipment, and related parts at TLZ Technologies. Compare model numbers and specifications for your installation.
   Updated: 2026-11-14T13:58:33Z
   Total Products: 9
 - [Best Sellers](https://tlztechnologies.com/collections/best-sellers): Explore best- business electronics at TLZ Technologies, including scanners, printers, and accessories. Compare model numbers and check current stock.
-  Updated: 2026-11-21T21:53:32Z
-  Total Products: 858
+  Updated: 2026-11-28T13:30:38Z
+  Total Products: 860
 - [Zebra Products](https://tlztechnologies.com/collections/zebra-technologies): Shop Zebra label printers, barcode scanners, mobile computers, and replacement parts at TLZ Technologies. Match each model and part number to your equipment.
-  Updated: 2026-11-20T14:43:03Z
-  Total Products: 1032
+  Updated: 2026-11-28T13:30:11Z
+  Total Products: 1047
 - [Security Systems (Copy)](https://tlztechnologies.com/collections/security-systems-copy): Browse security cameras, surveillance devices, and related equipment from TLZ Technologies. Check model numbers, condition, and included parts before buying.
   Updated: 2026-11-14T14:06:16Z
   Total Products: 9
@@ -2151,6 +2151,15 @@
     Author: Joe Muita
   - [Cost-Efficient Technology: Achieve Excellence with Honeywell](https://tlztechnologies.com/blogs/news/cost-efficient-technology-achieve-excellence-with-honeywell): Cost-Efficient Technology: Achieve Excellence with Honeywell
     Updated: 2026-11-20T00:45:11Z
+    Author: Joe Muita
+  - [Decoding Zebra's Secrets for Enterprise Hardware Solutions](https://tlztechnologies.com/blogs/news/decoding-zebras-secrets-for-enterprise-hardware-solutions): Decoding Zebra's Secrets for Enterprise Hardware Solutions
+    Updated: 2026-11-23T00:45:43Z
+    Author: Joe Muita
+  - [Future-Ready Enterprise Hardware with Honeywell Insights](https://tlztechnologies.com/blogs/news/future-ready-enterprise-hardware-with-honeywell-insights): Future-Ready Enterprise Hardware with Honeywell Insights
+    Updated: 2026-11-25T00:45:49Z
+    Author: Joe Muita
+  - [Zebra Unlocks Doors to Superior Enterprise Technology](https://tlztechnologies.com/blogs/news/zebra-unlocks-doors-to-superior-enterprise-technology): Zebra Unlocks Doors to Superior Enterprise Technology
+    Updated: 2026-11-27T00:41:31Z
     Author: Joe Muita
 
 ## Store Pages
