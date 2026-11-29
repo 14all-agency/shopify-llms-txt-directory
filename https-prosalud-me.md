@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2026-07-11T13:41:51Z
 - Contact Email: contacto@prosalud.me
-- Updated At: 2026-11-22T00:21:32.718Z
+- Updated At: 2026-11-29T00:26:26.670Z
 
 ## Products
 
@@ -1335,7 +1335,7 @@
   Updated: 2026-11-17T19:52:23Z
   Total Products: 633
 - [Novedades](https://prosalud.me/collections/novedades): Descubre los nuevos ingresos y lanzamientos de equipo médico e insumos en PROSALUD. Registro COFEPRIS, garantía y factura CFDI. Envío a todo México.
-  Updated: 2026-11-20T12:10:00Z
+  Updated: 2026-11-26T01:52:57Z
   Total Products: 16219
 - [Welch Allyn](https://prosalud.me/collections/welch-allyn): Compra equipo Welch Allyn en México: diagnóstico clínico. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-11-17T19:51:48Z
