@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2026-07-20T07:48:41Z
 - Contact Email: floreshopejeffrey16071994@gmail.com
-- Updated At: 2026-11-21T01:21:19.100Z
+- Updated At: 2026-11-29T01:13:41.595Z
 
 ## Products
 
 - [Havenwood™ 36 in. Floating Shelves, 2-Pack Wood Wall Shelf Set, 8](https://havenwood.design/products/ballucci-36-floating-shelves-2-pack-wood-wall-shelf-set-with-invisible-brackets-8-deep-oak-finish): Discover the Havenwood™ 36 in. Floating Shelves, 2-Pack Wood Wall Shelf Set, 8 in. by Havenwood™. Premium craftsmanship, space-saving wall organization, and ...
-  Updated: 2026-10-03T14:12:47Z
+  Updated: 2026-11-26T12:16:19Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -129,7 +129,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Ballucci-60-Floating-Shelves-2-Pack-Wood-Wall-Shelf-Set-with-Invisible-Brackets-8-Deep-White_04359be8-b4b1-438b-9815-444baa9a6d8a.5dca6021d302b9005931a5e6a735f5d6.jpg?v=1788942467
     Price: $59.99 USD
 - [71in Industrial Wall Mounted Wine Rack, 5-Tier Rustic Metal Floating Shelves, Large Capacity Wall Bar Shelves for Liquor Bottles for Home Bar & Dining Room, Walnut(Without Lights,)](https://havenwood.design/products/71in-industrial-wall-mounted-wine-rack-5-tier-rustic-metal-floating-shelves-large-capacity-wall-bar-shelves-for-liquor-bottles-for-home-bar-dining-room-walnutwithout-lights): Designed with a rustic charm, this 5-tier industrial iron pipe shelf showcases a sophisticated walnut finish that complements any décor. Its versatile design makes it suitable for a variety of settings including your living room, kitchen, home bar, or office, offering a stylish solution to display and store your liquor bottles and wine. The large capacity of our wall-mounted bar shelves ensures you have ample space to organize your collection, making it perfect for both casual and connoisseur wine lovers. With dimensions available in 31", 39", 47", 59", 71", and 79," you can choose the perfect size to fit your space seamlessly. Elevate your home décor and enhance your entertaining experience with our Floating Wine Rack – the ideal solution for those who appreciate both aesthetics and practicality. Whether you’re hosting friends or enjoying a quiet evening, our liquor rack will keep your favorite beverages within easy reach, adding a touch of elegance to your environment. Make your walls work for you with this stylish and durable addition to your home! Charming Industrial Design - Designed in a minimalist industrial style, our floating wine rack is reminiscent of open warehouses and dated factories. PIKYsailed floating wall shelf complements rustic/modern farmhouse, traditional/industrial, vintage, or minimalist home decor. It enhances the ambiance of living rooms, ooms, bars, cafes, offices, and kitchens with a touch of warmth and charm. Versatile Large Storage Rack - Our wall wine racks for wine bottles features a tiered shelf design for organizing items neatly and offering ample storage space. This space-saving industrial iron pipe shelving wall is ideal for enhancing kitchen dish racks, study room bookshelves, washroom toiletries racks, living room plant racks, storage shelves, shop product racks, and more Sturdy & Durable - This bar shelves wall mounted is crafted from durable iron pipe, capable of supporting up to 200lbs(100kg). The thick iron tubing securely connects to the boards, ensuring a stable base for this space-saving design. Easily place your items on the shelf, and it will effortlessly support your desired weight. Ideal Home Org Solution - This metal wine rack wall mounted is crafted from premium wooden boards, ensuring sturdiness and durability. With its 5-tier design, it offers ample shelf space for showcasing collectibles, succulents, and small items. The raised fence adds a safety feature by preventing items from falling off. Simple Installation - The liquor rack wall mounted accessories are easy to install. Mount securely on concrete or wood for long-term stability. For this large wall bar shelves, we recommend installation with helping hands for a faster and safer setup. (Drilling required, drill not included) SpecificationsHolding capacity: 220lbWine rack type: Wine Rack ShelfMount type: Wall HangingHeight: 78.74 inColor: BrownDecor style: IndustrialNumber of tiers: 5Brand: PIKYSailedWeight: 64 lbItems included: Industrial Wall Mounted Wine RackHas written warranty: No
-  Updated: 2026-10-03T14:12:47Z
+  Updated: 2026-11-26T12:16:21Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -147,7 +147,7 @@
     Availability: Available
     Price: $269.99 USD
 - [Havenwood™ 2 Packs Acrylic Floating Bookshelves for Kids, 36 Inch](https://havenwood.design/products/niubee-2-packs-acrylic-floating-bookshelves-for-kids-36-inch-clear-wall-floating-shelves-invisible-wall-bookshelves-ledge-book-shelf-thicker-with-free-screwdriver): Discover the Havenwood™ 2 Packs Acrylic Floating Bookshelves for Kids, 36 Inch Clear Wall by Havenwood™. Premium craftsmanship, space-saving wall organizatio...
-  Updated: 2026-10-28T15:02:05Z
+  Updated: 2026-11-26T12:16:20Z
   Vendor: Havenwood™
   Product Type: Wall Bookshelves
   Availability: Available
@@ -176,7 +176,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Set-2-Wire-Shelf-Kit-3-ft-Wall-Mounted-Wire-Shelves-Heavy-Duty-Carbon-Steel-Hanging-Shelf-Floating-Wall-Storage-Shelves-Dip-Coating-Closet-Bedroom-Li_dd93f165-c905-4ebb-babc-858d251ef.jpg?v=1788942473
   Price: $43.99 USD
 - [Havenwood™ 5 Tier Wall Shelf Unit, Black Wall Shelf, Multifunctio](https://havenwood.design/products/5-tier-wall-shelf-unit-black-wall-shelf-multifunctional-display-floating-shelf-bedroom-and-home-decor-organizer): Discover the Havenwood™ 5 Tier Wall Shelf Unit, Black Wall Shelf, Multifunctional Display Floating by Havenwood™. Premium craftsmanship, space-saving wall or...
-  Updated: 2026-10-03T14:12:48Z
+  Updated: 2026-11-26T12:16:21Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -209,7 +209,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Corner-Shelves-Wall-Mount-Set-of-4-Floating-Corner-Shelves-Wood-Corner-Hanging-Shelves-for-Bathroom-Bedroom-Kitchen-Brown_c766f06b-8c9c-45fe-ad5c-bbc690840b6b.6babef21c62fd2414c9ed815.png?v=1788942478
   Price: $32.99 USD
 - [Havenwood™ Black Coffin Shelf - for the Home-Floating Wooden Shel](https://havenwood.design/products/mannys-mysterious-oddities-black-coffin-shelf-spooky-gothic-decor-for-the-home-floating-wooden-shelf-for-wall-or-table-top): Discover the Havenwood™ Black Coffin Shelf - for the Home-Floating Wooden Shelf or Table by Havenwood™. Premium craftsmanship, space-saving wall organization...
-  Updated: 2026-10-03T14:12:48Z
+  Updated: 2026-11-26T12:16:22Z
   Vendor: Havenwood™
   Product Type: Decorative Accent Shelves
   Availability: Available
@@ -223,7 +223,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Manny-s-Mysterious-Oddities-Pink-Coffin-Floating-Shelves-Spooky-Gothic-Home-Decor-Set-of-1_b3c3c5a9-97e4-423f-ad10-43e1f5ed4720.0b1db6b39eaf1f2d9b907846d03edb70.jpg?v=1788942479
     Price: $29.97 USD
 - [Fairy 15.8in Floating Shelves, Set of 6 Wood Shelves, Farmhouse Shelf Wall Decor, Brown](https://havenwood.design/products/fairy-15-8in-floating-shelves-set-of-6-wood-shelves-farmhouse-shelf-wall-decor-brown): CREATE A CLUTTER-FREE HOME IN MINUTES Stop fighting floor and counter mess—go vertical. Our smooth, invisible-metal brackets + natural wood-grain MDF turn empty walls into stylish storage in under 10 minutes. MORE WALL SPACE, LESS CLUTTER – 4-tier set adds instant storage without sacrificing floor space. HEAVY-DUTY YET LIGHTWEIGHT – each shelf holds 23 lb when mounted into wall studs or supplied anchors. STANDARD SIZE – 15.8" L × 5.5" W × 1.2" T per board; space-saving 1.2" profile. ROOM-READY – spice jars, mugs, toiletries, plants, photos, collectibles, even cat perches. TOOL-FREE LEVELING – bubble level + illustrated 1-2-3 manual + all 83 hardware pieces included. SpecificationsFinish: Wood GrainDecor style: FarmhouseSize: 15.8"D x 5.5"W x 1.2"HShelf material: WoodWeight: 9 lbShelf depth: 5.5 inColor: BrownShape: RectangleCount per pack: 6Number of tiers: 4Brand: FairyHas written warranty: No
-  Updated: 2026-10-03T14:12:48Z
+  Updated: 2026-11-26T12:16:24Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -298,7 +298,7 @@
     Availability: Available
     Price: $38.95 USD
 - [36 in. x 7.5 in. x 6.75 in. Autumn Brown Restore Wood Wall Shelving with Industrial Steel Pipe L- Brackets](https://havenwood.design/products/36-in-x-7-5-in-x-6-75-in-autumn-brown-restore-wood-wall-shelving-with-industrial-steel-pipe-l-brackets): Accent your space with a genuine industrial pipe and real American wood shelf set. Our latest Pipe Decor shelves are comprised of genuine industrial pipes, flanges and sustainably-sourced Ponderosa pine lumber. These heavy-duty shelves make an excellent complement to any bar, den, garage or space of your choosing and fit across a spectrum of vintage to modern design styles. We have taken extra care in assembling this set and want you to know that you are getting a quality product made with real pipe and genuine USA pine. The included wooden boards measure 1 in. x 7.5 in. x 36 in., the kit includes 2-boards and 6-brackets. Assembly is required. All necessary screws and anchors are included. Shelves are weight-tested and we are confident in asserting you should have no issues putting 50 lbs. of evenly distributed weight on a single shelf that is only screwed into your drywall 2-shelves per kit included; Each shelf measures 7.5 in. deep x 36 in. wide x 1 in. high Wood is sourced in northern New Mexico in conjunction with the collaborative forest restoration program Product dimensions: 36 in. L x 7.5 in. W x 6.75 in. H Shelves come in autumn brown restore wood and have a slightly washed dark appearance with a mild degree or tan and orange accents; Set comes with all necessary hardware, pipe and angled style brackets Kit includes: (2) shelves, (8) flanges, (12) 45 degree street elbows, (6) 4-in. pipes, screws, anchors Use wall anchors only for hollow wall application, wall anchors are not necessary if flanges are attached directly into studs SpecificationsDimensions: 24.00 x 7.50 x 1.00 inShelf material: WoodColor: BrownShelf depth: 7.5 inBrand: PIPE DECORNumber of tiers: 2Decor style: IndustrialShape: RectangleWeight: 11.5 lbFinish: Autumn brownFeatures: Hardware IncludedPiece count: 2Model: 370 PD36LB5
-  Updated: 2026-10-03T14:12:48Z
+  Updated: 2026-11-26T12:16:23Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -319,7 +319,7 @@
     Availability: Available
     Price: $85.43 USD
 - [Havenwood™ 6 Tier Behind The Door Bookshelf, 70 in. Behind The Do](https://havenwood.design/products/vgbyuj-6-tier-behind-the-door-bookshelf-70-behind-the-door-storage-organizer-wall-mount-bookcases-for-narrow-space-solid-wood): Discover the Havenwood™ 6 Tier Behind The Door Bookshelf, 70 in. Behind The Door by Havenwood™. Premium craftsmanship, space-saving wall organization, and ef...
-  Updated: 2026-10-03T14:12:49Z
+  Updated: 2026-11-26T12:16:25Z
   Vendor: Havenwood™
   Product Type: Wall Bookshelves
   Availability: Available
@@ -331,7 +331,7 @@
     Availability: Available
     Price: $62.99 USD
 - [Havenwood™ 4-Pack 3-Tier 20 in Wall Shelf, Walnut](https://havenwood.design/products/4-pack-better-homes-gardens-3-tier-20-in-wall-shelf-with-brackets-walnut): Discover the Havenwood™ 4-Pack 3-Tier 20 in Wall Shelf, Walnut by Havenwood™. Premium craftsmanship, space-saving wall organization, and effortless modern ho...
-  Updated: 2026-10-03T14:12:49Z
+  Updated: 2026-11-26T12:16:25Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -343,7 +343,7 @@
     Availability: Available
     Price: $79.52 USD
 - [Sorbus Extra Long Floating Rectangle Shelves – 35' L x 9' D x 1.5' H Faux Wood Wall Shelves](https://havenwood.design/products/sorbus-extra-long-floating-rectangle-shelves-35-l-x-9-d-x-1-5-h-faux-wood-wall-shelves): Transform your home with the perfect blend of style and functionality using Sorbus Extra Long Floating Rectangle Shelves. Measuring 35" L x 9" D x 1.5" H, these shelves add visual interest and dimension, providing a stunning display for your cherished items while also offering practical storage solutions. Crafted from faux wood with a smooth matte finish, they seamlessly integrate into both modern and traditional interiors. Easy to install and versatile, these shelves can be placed virtually anywhere in your home, from the living room to the bathroom, creating a dynamic and stylish focal point. Whether you want to display artwork, organize toiletries, or showcase your favorite decor pieces, these extra long floating shelves are designed to meet your needs. With their sturdy construction and invisible support, they turn any empty wall space into a beautiful and functional display. Perfect as a decorative housewarming gift or a stylish addition to your own home, Sorbus Extra Long Floating Rectangle Shelves are an elegant solution for any space. Extra Long Dimensions: Spacious design measuring 35" L x 9" D x 1.5" H provides ample room for displaying larger items and maximizing wall space. Versatile Installation: Perfect for any room, including living rooms, bathrooms, kitchens, and hallways. Stylish and Functional: Faux wood shelves with a matte finish offer both aesthetic appeal and practical storage. Easy to Install: Includes all necessary hardware for quick and simple assembly, ensuring a secure and seamless look. SpecificationsSize: 35" L x 9" D x 1.5" HShelf material: Faux WoodCount per pack: 2Decor style: Modern, TraditionalFeatures: Hardware IncludedFinish: MatteColor category: BlackWeight: 5 lbShelf depth: 9 inNumber of tiers: 1Brand: SorbusShape: Rectangle
-  Updated: 2026-10-03T14:12:49Z
+  Updated: 2026-11-26T12:16:29Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -367,7 +367,7 @@
     Availability: Available
     Price: $59.99 USD
 - [Havenwood™ Floating Shelves, Set of 3 Wall Shelves](https://havenwood.design/products/floating-shelves-set-of-3-wall-shelves-multiple-sizes-colors-by-icona-bay): Discover the Havenwood™ Floating Shelves, Set of 3 Wall Shelves by Havenwood™. Premium craftsmanship, space-saving wall organization, and effortless modern h...
-  Updated: 2026-10-03T14:12:49Z
+  Updated: 2026-11-26T12:16:27Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -413,7 +413,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Floating-Shelves-Set-of-3-Wall-Shelves-Multiple-Sizes-Colors-by-Icona-Bay_4d0c3eae-12da-49cc-aeae-d73bb48c7522.a03cf9d49bcbea4cae6b392d764ed3f0.jpg?v=1788942491
     Price: $37.99 USD
 - [Havenwood™ 31X7 2PCS Floating Shelves, Wood Floating Shelves, Sto](https://havenwood.design/products/jouetondream-31x7-2pcs-floating-shelves-wood-floating-shelves-for-wall-storage-shelves-for-living-room-bedroom-kitchen-bathroom-white): Discover the Havenwood™ 31X7 2PCS Floating Shelves, Wood Floating Shelves, Storage Shelves Bedroom Kitchen by Havenwood™. Premium craftsmanship, space-saving...
-  Updated: 2026-10-03T14:12:49Z
+  Updated: 2026-11-26T12:16:23Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -434,7 +434,7 @@
     Availability: Not Available
     Price: $79.99 USD
 - [Havenwood™ Floating Shelves with Hooks, Coat Rack Shelf Wall Moun](https://havenwood.design/products/floating-shelves-with-hooks-coat-rack-shelf-wall-mounted-wood-coat-rack-for-bedroom-living-room-bathroom-kitchen-picture-ledge-with-8-hooks): Discover the Havenwood™ Floating Shelves with Hooks, Coat Rack Shelf Wall Mounted, Wood Coat by Havenwood™. Premium craftsmanship, space-saving wall organiza...
-  Updated: 2026-10-03T14:12:49Z
+  Updated: 2026-11-26T12:16:31Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -476,7 +476,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Floating-Shelves-with-Hooks-Coat-Rack-Shelf-Wall-Mounted-Wood-Coat-Rack-for-Bedroom-Living-Room-Bathroom-Kitchen-Picture-Ledge-with-8-Hooks_e7f1abf3-8756-4f7b-b0bf-93a86fe0ec77.69cce6.jpg?v=1788942494
     Price: $38.99 USD
 - [Sorbus 3-Pack 35'x9' Floating Wall Shelves for Bedroom, Kitchen, Bathroom, Home Décor, Black](https://havenwood.design/products/sorbus-3-pack-35x9-floating-wall-shelves-for-bedroom-kitchen-bathroom-home-d-cor-black): Does your home crave style and function? Add visual interest and dimension with floating shelves! Display charming showpieces, decorative items, and other prized possessions while offering functional storage with Sorbus Floating Rectangle Shelves. Add character and warmth to any modern or traditional interior with beautiful rectangle-shaped faux wood featuring a smooth matte finish. This versatile set can be installed virtually anywhere! Fill in empty wall space above a desk, fireplace, entryway, vanity, between windows, and so much more! Take to the walls and turn your prized possessions into true conversation pieces. Floating shelves are as much a piece of art as practical storage. Create a conversation in the living room by adding shelves vertically, staggering near the fireplace, or hanging between two windows to showcase artwork, trophies, etc. Revamp bathroom walls while displaying toiletry essentials, candles, or fresh flowers to create a spa-like retreat. Exhibit family photos gallery style in a long Floating Shelves for Wall: Display charming showpieces, trophies, photo frames, decorative items, and other prized possessions while offering functional storage. Enhance home decor, bathroom decor, and living room decor. Use shelves to fill in empty wall space above a desk, fireplace, entryway, vanity, or between windows. Each floating shelf measures approximately 35” x 9” x 1.5” Free Up Space in Your Home & Kitchen: Reduce clutter and highlight decor. The Sorbus Floating Shelves for Wall Storage give the illusion of a larger space. Display succulent plants, collectibles, photos, frames, and books Easy to Install: Detailed instructions and mounting hardware included. Hanging shelves are made of beautiful engineered wood (not solid wood) with a smooth matte finish. Enhanced steel brackets attach firmly to the wall. Color of shelves may be slightly different from the product photos due to lighting and screen settings. Holds up to 22 lbs. SpecificationsHeight: 1.5 inShelf material: MDFColor: BlackShelf depth: 9 inBrand: SorbusNumber of tiers: 3Decor style: Mid-CenturyShape: RectangleWeight: 14.5 lbFinish: NaturalFeatures: Hardware IncludedSize: 35” W x 9” L x 1.5” HPiece count: 3Product line: Floating ShelvesManufacturer: SorbusPattern: Solid PrintColor category: BlackCount: 3Count per pack: 3Net content statement: 3 Pack
-  Updated: 2026-10-03T14:12:50Z
+  Updated: 2026-11-26T12:16:31Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -497,14 +497,14 @@
     Availability: Available
     Price: $74.99 USD
 - [(4 pack) Mainstays Natural 16.5' Wood Floating Shelves, Set of 2](https://havenwood.design/products/4-pack-mainstays-natural-16-5-wood-floating-shelves-set-of-2): The possibilities are endless to refresh any space with the Mainstays 2pk 16.5" x 5.5" x 1.5" Set of Natural Shelves. Turn your walls into your own masterpiece by displaying books, plants, collectables and pictures. Made of beautiful MDF wood with a light natural grain finish, each board measures 16.5" x 5.5" x 1.5". These would make a thoughtful gift for new homeowners, allowing them to customize their own look. With it's sleek deisgn, these shelves will fit perfectly in that extra space you've been wanting to update in your entryway, bedroom, living room, hallway, dining room or office. It hangs securely on your walls for a trendy look in your home or office. Mounting hardware is included. Mix and match with other Mainstays home decor (sold separately). Product Dimensions: 16.5" x 5.5" x 1.5 Type: Floating Shelf Material Type: Engineered Wood, MDF Shape: Rectangle Color: Natural Hanging Mounting Hardware: Included Item Weight: 1.8 pounds Brand: Mainstays SpecificationsHeight: 1.5 inShelf material: MDFColor: Off-WhiteShelf depth: 1.5 inBrand: MainstaysNumber of tiers: 1Decor style: ModernShape: RectangleWeight: 1.8 lbFinish: NaturalFeatures: Hardware IncludedSize: 16.5" x 5.5" x 1.5"Piece count: 2Has written warranty: NoProduct line: NaturalTheme: ClassicManufacturer: SHANDONG INTCO RECYCLING RESOURCES CO.,LTDModel: MSF536135663008Color category: BrownTotal count: 8Net content statement: 2
-  Updated: 2026-10-03T14:12:50Z
+  Updated: 2026-11-26T12:16:30Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/4-pack-Mainstays-Natural-16-5-Wood-Floating-Shelves-Set-of-2_9ace124f-a1a4-4f30-9cc0-922976b1ff9e.975b3c75bbc4df5d35e497c64685e882.jpg?v=1788942497
   Price: $46.56 USD
 - [Havenwood™ Novelty Wall Shelf Wooden Fish Skeleton Display Rack B](https://havenwood.design/products/novelty-wall-shelf-wooden-fish-skeleton-display-rack-for-living-room-bedroom-bathroom-beach-coastal-home-decor-by-palifeur): Discover the Havenwood™ Novelty Wall Shelf Wooden Fish Skeleton Display Rack Bedroom Bathroom Beach by Havenwood™. Premium craftsmanship, space-saving wall o...
-  Updated: 2026-10-22T22:10:08Z
+  Updated: 2026-11-26T12:16:28Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -573,7 +573,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/3Pcs-Hexagon-Floating-Shelves-LED-Light-Strip-Modern-Wall-Mounted-Metal-Storage-Shelves-Wooden-Base-Wall-Decor-Home-Living-Room-Bedroom-Bathroom_b7d24715-70ff-4c59-9366-5d709a51f7fa.e.jpg?v=1788942500
   Price: $30.98 USD
 - [Havenwood™ 14 in. x 48 in. NSF Stainless Steel Kitchen Wall Mount](https://havenwood.design/products/gridmann-14-x-48-nsf-stainless-steel-kitchen-wall-mount-shelf-w-backsplash): Discover the Havenwood™ 14 in. x 48 in. NSF Stainless Steel Kitchen Wall Mount by Havenwood™. Premium craftsmanship, space-saving wall organization, and effo...
-  Updated: 2026-10-03T14:12:50Z
+  Updated: 2026-11-26T12:16:29Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -594,7 +594,7 @@
     Availability: Available
     Price: $107.49 USD
 - [Sorbus 16.25' Gray Rustic Floating Shelves (Set of 3) – Wall Storage for Décor, Frames, Trophies](https://havenwood.design/products/sorbus-16-25-gray-rustic-floating-shelves-set-of-3-wall-storage-for-d-cor-frames-trophies): Style meets function while taking up zero SQUARE feet! Whether for framed photos, succulents, or home décor, the Sorbus Floating Shelf Set is the perfect platform for storage and display. It features a rectangular silhouette with a rustic blue finish for vintage appeal. The timeless look fits most décor and can be installed virtually anywhere! Fill empty wall space above a desk, fireplace, entryway, between windows, and more. Hang alone or pair with other styles from the Sorbus Floating Shelf Collection. Great for any living room, bathroom, hallway, and more. Take to the walls and turn your prized possessions into true conversation pieces! Hang this floating shelf anywhere in home office or dorm Measures approximately 16.25" L x 5.50" W x 1.5" H. It features a rectangular silhouette with a rustic blue finish for vintage appeal. The timeless look fits most décor and can be installed virtually anywhere! Fill empty wall space above a desk, fireplace, entryway, between windows, and more. Hang alone or pair with other styles from the Sorbus Floating Shelf Collection. Great for any living room, bathroom, hallway, and more. Take to the walls and turn your prized possessions into true conversation pieces! Hang this floating shelf anywhere in a home office or dorm SpecificationsColor: GrayDecor style: FarmhouseShelf material: MDFCount per pack: 3Shelf depth: 5.5 inWeight: 17.8 lb, 1.75 lbSize: 16.25 x 5.5 x 1.5Total count: 3Features: Hardware Included, Humidity Resistant, Fade Proof, UV ResistantNumber of tiers: 3Pattern: Wood-GrainShape: RectangleBrand: Sorbus
-  Updated: 2026-10-03T14:12:50Z
+  Updated: 2026-11-26T12:16:33Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -690,7 +690,7 @@
     Availability: Available
     Price: $31.99 USD
 - [Havenwood™ 36 in. Rustic Solid Wood Floating Shelves Set of 2, Br](https://havenwood.design/products/mehoom-36-rustic-solid-wood-floating-shelves-for-wall-set-of-2-brown-book-shelves-wall-shelves-for-bathroom-bedroom-living-room-kitchen-study-room-kids-room-farmhouse-decor): Discover the Havenwood™ 36 in. Rustic Solid Wood Floating Shelves Set of 2, Brown by Havenwood™. Premium craftsmanship, space-saving wall organization, and e...
-  Updated: 2026-10-03T14:12:51Z
+  Updated: 2026-11-26T12:16:27Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -708,7 +708,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/MEHOOM-36in-Solid-Wood-Floating-Shelf-Rustic-Brown-Wall-Shelf-for-Living-Room-Bedroom-Kitchen-Heavy-Duty-Holds-40lbs_a4f0f1ba-8d34-4efe-8196-4ee26fb758e7.946fdb5caf999eef6d385b179c80f.png?v=1788942507
     Price: $59.99 USD
 - [Havenwood™ 2 Pack Wood Floating Shelves Wall Hanging Length 24-in](https://havenwood.design/products/sorbus-2-pack-wood-floating-shelves-wall-hanging-length-24-inch-maple-wood): Discover the Havenwood™ 2 Pack Wood Floating Shelves Wall Hanging Length 24-inch, Maple Wood by Havenwood™. Premium craftsmanship, space-saving wall organiza...
-  Updated: 2026-10-03T14:12:51Z
+  Updated: 2026-11-26T12:16:41Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -729,7 +729,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Havenwood™ 7-Tier Wall Mounted Shelf Unit, White Floating Shelves](https://havenwood.design/products/fairy-7-tier-wall-mounted-shelf-unit-white-floating-shelves-with-led-lights-home-decor-organizer-and-display-rack): Discover the Havenwood™ 7-Tier Wall Mounted Shelf Unit, White Floating Shelves with LED Lights by Havenwood™. Premium craftsmanship, space-saving wall organi...
-  Updated: 2026-10-03T14:12:51Z
+  Updated: 2026-11-26T12:16:41Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -747,7 +747,7 @@
     Availability: Available
     Price: $49.98 USD
 - [Havenwood™ 24 Inch 2 Pack Floating Shelves, Farmhouse Live Edge S](https://havenwood.design/products/lipa-24-inch-2-pack-floating-shelves-for-wall-farmhouse-live-edge-shelf-living-room-bedroom-kitchen-walnut): Discover the Havenwood™ 24 Inch 2 Pack Floating Shelves, Farmhouse Live Edge Shelf, Living by Havenwood™. Premium craftsmanship, space-saving wall organizati...
-  Updated: 2026-10-03T14:12:51Z
+  Updated: 2026-11-26T12:16:32Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -801,7 +801,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Lipa-24-Inch-2-Pack-Floating-Shelves-for-Wall-Farmhouse-Live-Edge-Shelf-Living-Room-Bedroom-Kitchen-Walnut_e9710b1c-cc6e-4224-94f6-861739f9b8ff.e884e1c706ea9aa2e11ef7a9991520f5.png?v=1788942512
     Price: $65.99 USD
 - [Sorbus Wall Mounted Floating Shelves for Wall Décor - Large 24 Inch, 3 Pack, Rustic Wood](https://havenwood.design/products/sorbus-wall-mounted-floating-shelves-for-wall-d-cor-large-24-inch-3-pack-rustic-wood): Does your home crave style and function? Add visual interest and dimension with the Sorbus Floating Shelves! Display charming showpieces, decorative items, and other prized possessions while offering functional storage with Sorbus Floating Rectangle Shelves. Add character and warmth to any modern or traditional interior with beautiful rectangular faux wood shelves with a smooth matte finish. Large 24 Inch Floating Shelves for Wall (Set of 3): Display charming showpieces, trophies, photo frames, decorative items, and other prized possessions while offering functional storage with the wooden floating shelves by Sorbus - Enhance home decor, bathroom decor, living room decor - Fill in empty wall space above a desk, fireplace, entryway, vanity, between windows - Each floating shelf measures approximately 23.75" L X 9.25" W Free Up Space in Your Home & Kitchen: Reduce clutter and highlight bedroom decor - These shelves for wall storage give the illusion of a larger space in a studio apartment, dorm room, or small living quarters - Easily modify your floating wood shelf to fit your needs - Display succulent plants, collectibles, trophies, photos, frames, and books Bathroom Wall Decor & Display: Minor assembly required - Add character and warmth to any modern or traditional interior with these thick floating shelves - Contrast shelves at staggering heights on the wall or mount side-by-side for a clean, streamlined look - Compliments cottagecore decor, boho decor, farmhouse decor, and more - Use as an over the toilet storage shelf, wall decor, living room shelving and more Versatile & Functional Floating Wall Shelves: Install these black floating shelves in the bedroom or bathroom to hold beauty/hair products - Place your wall shelf under a mirror in the entryway or exhibit family photos gallery style in a long hallway - Use as book shelf for wall, wall decor for bedroom, over the toilet shelf, kitchen floating shelves, floating nightstand, kitchen decor, living room wall decor, display shelf, and more Easy to Install: Detailed instructions included - Sorbus Wall Floating Shelves are made of beautiful faux wood engineered wood (not solid wood) - Feature a smooth matte finish - Enhanced steel brackets attach firmly to the wall without visible support - Sturdy enough to hold up to 22 lbs - Mounting Hardware INCLUDED - Black color may be slightly different from the pictures depending on lighting and/or screen settings SpecificationsCount per pack: 3Decor style: Rustic/LodgeSize: 23.75" L X 9.25" WShelf material: WoodFeatures: Hardware IncludedWeight: 2.5 lbShelf depth: 9.25 inColor: BrownShape: RectangleBrand: SorbusFinish: Matte
-  Updated: 2026-10-03T14:12:51Z
+  Updated: 2026-11-26T12:16:35Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -832,7 +832,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/HIGH-MIGHTY-Modern-36-Floating-Shelf-Holds-up-to-25lbs-Easy-Tool-Free-Dry-Wall-Installation-Flat-eCommerce-Packaging-Espresso_6b1b1818-30c6-43ea-8616-636866e0234b.3f0a247a1a33744a372b.jpg?v=1788942515
   Price: $42.99 USD
 - [CAPHAUS Garage Wall Shelving 1.5ft x 6ft, 18-Inch-Depth by 72-Inch-Width, Wall Mounted Garage Shelves with 4 Bike Hooks, Heavy Duty Wall Organizer Shelf for Garage Wall Storage System, Black or White](https://havenwood.design/products/caphaus-garage-wall-shelving-1-5ft-x-6ft-18-inch-depth-by-72-inch-width-wall-mounted-garage-shelves-with-4-bike-hooks-heavy-duty-wall-organizer-shelf-for-garage-wall-storage-system-black-or-white): CAPHAUS Garage Wall Shelving 1.5ft x 6ft, 18-Inch-Depth by 72-Inch-Width, Wall Mounted Garage Shelves with 4 Bike Hooks, Heavy Duty Wall Organizer Shelf for Garage Wall Storage System, Black or White 🔨 Cohesive and Effortless Installation - Our wall shelving set is designed for easy, one-person installation, and it comes complete with all the necessary hardware. You'll receive an installation template to assist with hole positioning and drilling, while our built-in bubble level ensures perfectly horizontal alignment. Please keep in mind that this shelving set is not intended for metal walls but is compatible with wood studs/joists, concrete walls, and brick walls. 🔨 Unlock the Full Potential of Your Space - With our wire shelves and brackets, you can access a versatile and sturdy storage solution ideal for multiple areas within your home. These storage solutions are tailor-made to enhance organization while capitalizing on underutilized spaces in your garage. By installing our garage wall shelves, you'll effortlessly declutter both your room and floor, transforming your living environment into a more organized and spacious haven. 🔨 Robust Steel Construction - Our garage wall shelving set includes wire shelving and wall brackets with a durable powder-coated finish, marrying a sleek look with sturdiness. The intelligent design of our steel storage rack allows overhead storage and accessory hook usage, maximizing garage space and organization. We provide high-quality screws that have undergone rigorous testing to ensure durability. Each hook included in the package has a weight capacity of 33 lbs. 🔨 Various Size Choices - This option includes TWO wall shelves, FOUR Versatile hooks, and all necessary hardware. Each shelf measures 36 inches in width and 18 inches in depth, providing a total of 72 inches in width. Opt for the silver hex bolt for concrete and wooden walls and choose the golden expansion bolt for secure installation on brick walls. Heavy gauge steel construction provides safety loading up to 250lbs total per shelf, this set providing a total weight capacity of 500 lbs. 🔨 Exceptional Customer Support - We take great pride in delivering top-notch products and service to our valued customers. Should you encounter any issues with your purchase, please don't hesitate to reach out to our dedicated customer service team via your Buyer Center. Rest assured, we are fully committed to providing prompt and courteous assistance to swiftly address and resolve any concerns you may have. Your satisfaction is our priority! SpecificationsHeight: 7 inShelf material: MetalColor: BlackShelf depth: 18 inBrand: CAPHAUSNumber of tiers: 2Decor style: ModernShape: RectangularWeight: 15.4 lbFinish: Powder-coatedFeatures: Easy InstallationPiece count: 1Has written warranty: NoModel: SHWW-CH18362-BK CH
-  Updated: 2026-10-03T14:12:52Z
+  Updated: 2026-11-26T12:16:37Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -866,7 +866,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/CAPHAUS-Garage-Wall-Shelving-2-Pack-1-5ft-x-8ft-18-Inch-Depth-96-Inch-Width-Mounted-Shelves-8-Bike-Hooks-Heavy-Duty-Shelf-Storage-System-Black-White_05ca927a-cbdc-4d49-83e9-99dd4d9c7d.jpg?v=1788942516
     Price: $119.50 USD
 - [Delta Cycle Slim Floating Wall Shelves, Set of 2, 24’ x 8’ x 1’, White](https://havenwood.design/products/delta-cycle-slim-floating-wall-shelves-set-of-2-24-x-8-x-1-white): Delta Cycle Slim Floating Wall Shelves, Set of 2, 24’ x 8’ x 1’, White Delta Cycle’s Slim Floating Wall Shelf adds a beautiful touch to any room in the house! With wall mount shelf options as slim as half an inch, we're offering an extremely thin, modern, minimalist float shelf aesthetic but with a maximum load of 33 pounds, it is well above the standard for other floating shelves. Our patented InvisiBolt technology provides strength for the shelf, an easy set-up process, and a completely hidden installation. Delta's wood shelf comes in a variety of sizes and colors to best suit your needs and help accomplish the look you want to achieve. Our floating shelves are designed and serviced in the US, and made in Brazil from sustainably sourced wood. Inspired uses of our natural wood floating shelves include cat shelves, photo shelves, a trophy shelf, a shoe wall shelf, decorative shelves, a plant wall shelf, shelf for a movie projector, children's play room shelves, or toy shelving. Our shelves for wall storage are perfect as a bathroom shelf, shelf for bedroom, kitchen floating shelves, and add a chic / rustic appeal. We offer a limited lifetime warranty on each shelf we , and have confidence in the wooden hanging shelves we supply. Please do not hesitate to contact us with any questions. Delta Cycle Slim Floating Wall Shelves, Set of 2, 24’ x 8’ x 1’, White Delta's durable floating wall shelves are thin yet strong and can hold up to 33 pounds of weight. After finding a stud on your wall, installation is a breeze and will be finished within minutes. Float wall shelf made entirely from sustainably forested MDP wood so that it’s smooth to the touch, and have a solid feel with superior durability. Our patent-pending InvisiBolt bracket makes for a simple installation and hides any hint of installation. Simply slide the wood float shelf onto the installed InvisiBolts and you're set! Enjoy modern wall decor after installing bedroom shelves, bathroom shelves, kitchen shelves, or living room wall shelves. Simply locate a stud in the wall and install our hanging shelves. Delta guarantees each wooden shelf we  with a limited lifetime warranty. We will take the time to answer any questions or assist in any way possible; we are based in the USA. SpecificationsHeight: 1 inShelf material: MDP woodColor: WhiteShelf depth: 1 inBrand: Delta CycleNumber of tiers: 1Decor style: ModernShape: RectangleWeight: 6 lbFinish: OakFeatures: Hardware IncludedPiece count: 2Product line: Delta Floating ShelvesManufacturer: Delta Cycle CorpModel: FS2060EBW-2Pattern: Solid PrintColor category: WhiteCount: 2
-  Updated: 2026-10-03T14:12:52Z
+  Updated: 2026-11-26T12:16:35Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -902,7 +902,7 @@
     Availability: Available
     Price: $29.98 USD
 - [Havenwood™ 2-Pack 2-Tier Floating Shelves, 15 in. Wall-Mounted Pl](https://havenwood.design/products/mehoom-2-pack-2-tier-floating-shelves-for-wall-15-wall-mounted-plant-shelves-with-heavy-duty-metal-frame-rustic-brown-storage-shelves-for-living-room-bedroom-bathroom-and-kitchen): Discover the Havenwood™ 2-Pack 2-Tier Floating Shelves, 15 in. Wall-Mounted Plant Shelves with Heavy-Duty by Havenwood™. Premium craftsmanship, space-saving ...
-  Updated: 2026-10-03T14:12:52Z
+  Updated: 2026-11-26T12:16:34Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -921,7 +921,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Sorbus-Floating-Shelves-Wall-Mounted-Storage-for-Kitchen-Bathroom-Bedroom-Black-3-Pack_71ccd138-6221-49b3-abef-3f5568b31343.539fb3364c48fbb8c6a305b7ca7b6a84.jpg?v=1788942521
   Price: $31.99 USD
 - [Havenwood™ 25 in. Gaming Floating Shelves LED Wall Mounted Shelf](https://havenwood.design/products/bestier-25-gaming-floating-shelves-led-wall-mounted-shelf-with-adjustable-glass-shelf-gaming-room-decor-wine-coffee-bar-black): Discover the Havenwood™ 25 in. Gaming Floating Shelves LED Wall Mounted Shelf with Adjustable by Havenwood™. Premium craftsmanship, space-saving wall organiz...
-  Updated: 2026-10-03T14:12:52Z
+  Updated: 2026-11-26T12:16:37Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -936,7 +936,7 @@
     Availability: Available
     Price: $69.98 USD
 - [Fairy 10pcs Floating Shelves, Width 4.7 inches Wall Shelves, Home Wood Shelf Wall Mounted, Black](https://havenwood.design/products/fairy-10pcs-floating-shelves-width-4-7-inches-wall-shelves-home-wood-shelf-wall-mounted-black): These classic and elegant floating shelves can be placed on every wall in any family room. Owning this set of wall shelves is not only because of its decorative effect but also because of its high practicality. 【Product Specification】 - Each shelf: 15.7 X 4.7 X 0.6in. 2 package and each package includes 5 paulownia boards, 10 metal brackets, 25 plastic anchors, 25 long screws, 25 short screws and 1 installation manual. In addition, our wall shelves can hold up 40 lbs of weight when you install them firmly on the wall. 【Discover More Space】 - Don't worry about cluttered desktops and floors! Why not try using the walls? The wonderful combination of smooth-surfaced metal brackets and solid wood texture decorates your home with a natural and neatly beauty! 【Functional Storage Shelves】 - Add extra shelf space to store and organize small items or clutter in your bedroom, bathroom, kitchen, etc., like DVDs, trophies, small greenery, spice bottles, alarm clock, etc. Perfect for cleaning up counters. Our shelf can even be used as a floating nightstand while highlighting your farmhouse bedroom decor. Let's decorate every corner of your home! SpecificationsFinish: BlackPiece count: 10Shelf material: WoodShelf depth: 4.7 inHeight: 4.7 inWeight: 9 lbsColor category: BlackBrand: Fairy
-  Updated: 2026-10-03T14:12:53Z
+  Updated: 2026-11-26T12:16:42Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -960,7 +960,7 @@
     Availability: Available
     Price: $38.99 USD
 - [Havenwood™ 31 in. Kitchen Wall Shelves 3-Tier Floating Shelves, R](https://havenwood.design/products/bestier-31-kitchen-wall-shelves-3-tier-floating-shelves-for-bathroom-bedroom-rustic-brown): Discover the Havenwood™ 31 in. Kitchen Wall Shelves 3-Tier Floating Shelves, Rustic Brown by Havenwood™. Premium craftsmanship, space-saving wall organizatio...
-  Updated: 2026-10-03T14:12:53Z
+  Updated: 2026-11-26T12:16:43Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -972,7 +972,7 @@
     Availability: Available
     Price: $56.65 USD
 - [Mifurn Walnut 23.6'' Floating Shelves for Wall, Set of 2 Wall Mounted Wood Shelves for Bedroom, Bathroom, Kitchen](https://havenwood.design/products/mifurn-walnut-23-6-floating-shelves-for-wall-set-of-2-wall-mounted-wood-shelves-for-bedroom-bathroom-kitchen): The Mifurn Floating Wall Shelves in walnut offer a modern and clean aesthetic for any room, featuring a heavy-duty design with concealed metal brackets that create a true floating appearance without visible hardware. Constructed from a high-density MDF core with a realistic wood-grain surface, these 24 x 7 inch shelves are built for stability and easy maintenance. When properly installed, each shelf reliably supports up to 33 lbs, making them ideal for displaying books, framed photos, decor, and various household items. The reinforced bracket system helps prevent sagging, and all necessary hardware for straightforward installation is included. Concealed Support System: Designed with concealed metal brackets for a clean floating appearance. When properly installed using the included hardware on suitable wall surfaces, the shelf supports up to 33 lbs of evenly distributed weight. Wood Grain Finish: High-density MDF core with a realistic wood-grain surface for a clean, modern look. Sturdy construction resists warping and wear, while the easy-to-clean surface is suitable for daily indoor use. Uniform Size: Available in 12"and 24" lengths with consistent depth and thickness, mix-and-match for clean, cohesive wall layouts.The hollow core structure allows the metal bracket to be fully concealed inside the shelf. Easy Installation: Complete kit for floating shelves for wall, basic tools needed, no professional experience.Installation is straightforward with the included hidden metal brackets, screws, and wall anchors. Versatile Use: Ideal for displaying photos, candles, small plants, and decor accents. These small floating shelves complement contemporary, minimalist, and farmhouse-style decor in bedrooms, bathrooms, kitchens, and living rooms. SpecificationsDimensions: 7.09 x 23.62 x 1.50 inShelf material: MDFColor: BrownShelf depth: 7.09 inBrand: MifurnNumber of tiers: 0Decor style: ContemporaryShape: RecatngleWeight: 5.87 lbFinish: Textured FinishFeatures: Hardware IncludedPiece count: 2Has written warranty: NoModel: 17591Pattern: plain
-  Updated: 2026-11-09T00:07:26Z
+  Updated: 2026-11-26T12:16:39Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -1002,7 +1002,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Mifurn-Floating-Wall-Shelves-with-Brackets-Heavy-Duty-24-x-7-in-White_e0919b51-d481-4a86-ae7b-0637333d42e8.037fdecff96ff93f9c7f9afbfe7d4756.jpg?v=1788942528
     Price: $39.99 USD
 - [Havenwood™ 2-Pack No Stud Floating Shelf - 24 in.- Black - Alumin](https://havenwood.design/products/2-pack-hangman-no-stud-floating-shelf-24-black-aluminum-level-and-hardware-included-no-drills-or-anchors-needed): Discover the Havenwood™ 2-Pack No Stud Floating Shelf - 24 in.- Black - Aluminum by Havenwood™. Premium craftsmanship, space-saving wall organization, and ef...
-  Updated: 2026-10-03T14:12:53Z
+  Updated: 2026-11-26T12:16:44Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1032,7 +1032,7 @@
     Availability: Available
     Price: $59.96 USD
 - [Havenwood™ 10 Inch Deep Floating Shelf, 36 x10 Inch Large Wall Mo](https://havenwood.design/products/landmok-10-inch-deep-floating-shelf-36-x10-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-3-pack): Discover the Havenwood™ 10 Inch Deep Floating Shelf, 36 x10 Inch Large Wall Mounted by Havenwood™. Premium craftsmanship, space-saving wall organization, and...
-  Updated: 2026-10-03T14:12:53Z
+  Updated: 2026-11-26T12:16:39Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1214,7 +1214,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-10-Inch-Deep-Floating-Shelf-36-x10-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-3-Pack_bd63049d-8c03-4451-b6c0-75dd4e0060e2.e70ff8b5273633744b3a64e181c.jpg?v=1788942532
     Price: $93.99 USD
 - [Havenwood™ 36 in. Wall Shelves, Set of 2 Floating Shelves, Rustic](https://havenwood.design/products/lomantown-36-wall-shelves-for-bedroom-decor-set-of-2-floating-shelves-for-wall-storage-rustic-wood-display-mounted-corner-shelves-for-books-plants-kitchen-bathroom-living-room): Discover the Havenwood™ 36 in. Wall Shelves, Set of 2 Floating Shelves, Rustic Wood by Havenwood™. Premium craftsmanship, space-saving wall organization, and...
-  Updated: 2026-10-03T14:12:54Z
+  Updated: 2026-11-26T12:16:36Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1235,7 +1235,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Havenwood™ Floating Picture Ledge Shelves Set of 4, 56 Inch Solid](https://havenwood.design/products/floating-picture-ledge-shelves-for-wall-set-of-4-56-inch-solid-wood-wall-shelves-with-lip-long-large-nursery-book-shelf-for-toys-storage-kids-bookshelf-wall-mounted-living-room-bedroom-decor-frames): Discover the Havenwood™ Floating Picture Ledge Shelves Set of 4, 56 Inch Solid Wood by Havenwood™. Premium craftsmanship, space-saving wall organization, and...
-  Updated: 2026-10-03T14:12:54Z
+  Updated: 2026-11-26T12:16:40Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1253,7 +1253,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Floating-Picture-Ledge-Shelves-Wall-Set-4-56-Inch-Solid-Wood-Wall-Shelves-Lip-Long-Large-Nursery-Book-Shelf-Toys-Storage-Kids-Bookshelf-Wall-Mounted_050d7c13-d974-432e-bf90-c7f1b56c64.jpg?v=1788942536
     Price: $100.11 USD
 - [Havenwood™ 36 inch Floating Shelves Set of 3, Wall Mounted Pictur](https://havenwood.design/products/giftgarden-36-inch-floating-shelves-set-of-3-wall-mounted-picture-ledge-shelf-for-home-office-bedroom-living-room-kitchen-decor-black): Discover the Havenwood™ 36 inch Floating Shelves Set of 3, Wall Mounted Picture Ledge by Havenwood™. Premium craftsmanship, space-saving wall organization, a...
-  Updated: 2026-10-03T14:12:54Z
+  Updated: 2026-11-26T12:16:43Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1267,7 +1267,7 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/36-Inch-Floating-Wall-Shelves-Picture-Display-Ledge-Set-of-3-Black-Floating-Shelf-for-Wall-Decoration_6265bbe2-e141-462d-b68f-abdb09a54ee9.b739fd2ab23d5eb26fe46a09276532b1.jpg?v=1788942537
     Price: $33.49 USD
 - [Havenwood™ Interlocking Floating Shelves, Horizontal or Vertical](https://havenwood.design/products/ballucci-interlocking-floating-shelves-horizontal-or-vertical-display-cube-wall-mount-shelf-black): Discover the Havenwood™ Interlocking Floating Shelves, Horizontal or Vertical Display Cube Wall Mount Shelf by Havenwood™. Premium craftsmanship, space-savin...
-  Updated: 2026-10-03T14:12:54Z
+  Updated: 2026-11-26T12:16:44Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1286,7 +1286,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Sorbus-55in-Extra-Long-Floating-Shelves-Wall-Mounted-Storage-with-Hidden-Brackets-Brown-2-Pack_275bd638-47a4-4add-ada8-98e42b281688.d669749ec5e18d0534c7e0c04b535830.jpg?v=1788942541
   Price: $88.99 USD
 - [Farmhouse 48″W x 8″D Brown Floating Shelves Set of 3,Wood Book Shelves for Decor](https://havenwood.design/products/farmhouse-48-w-x-8-d-brown-floating-shelves-set-of-3-wood-book-shelves-for-decor): The wall shelf is crafted from durable medium density fiberboard (MDF) with all edges meticulously sanded. The elegant black metal brackets are sturdy and long-lasting. Installing the included L-shaped bracket beneath the center of the floating shelf enhances load-bearing capacity, ensuring the shelf remains flat and securely holds heavy books and your cherished collectibles. Feel confident displaying decorative items, dolls, photo frames, and potted plants. 【Heavy-Duty 65 LBS Weight Capacity】 Installing the included L-shaped bracket beneath the center of the floating shelf enhances load-bearing capacity. Each tier securely holds up to 65 lbs, perfect for safely displaying heavy books, cast iron cookware, or your favorite collectibles without sagging. 【Extra-large Storage Space】The floating wall shelves measure 8"D x 48"W x 0.6"H, providing generous storage capacity in both length and depth. This helps you maximize unused wall space above desks, fireplaces, entryways, vanities, and between windows, providing extra storage while keeping countertops and floor areas tidy and organized. 【A Variety of Home Decor】These wall shelves, featuring a wood-finished surface, bring authentic farmhouse charm to any space. With their rustic design, they effortlessly complement a variety of furniture styles and home decor, adding subtle elegance to any room. Versatile and practical, these floating shelves can be installed on any empty wall and used as corner shelves, wall plant shelves, book shelves, storage shelves, or display shelves. 【Multiple Display Options】The classic triangular black metal bracket design offers two hanging options: mount the shelf panel above or below the bracket to freely switch visual effects. Additionally, multiple floating wall shelves can be combined into an “extra-long shelf” or arranged at staggered heights to create layered depth, effortlessly crafting your own artistic wall display. 【Easy to Assemble】There are pre-precisely drilled holes on the hanging shelves, for simpler installation. Shelves for room wall come with detailed, easy-to-follow assembly instructions and all the necessary hardware parts. SpecificationsDimensions: 8.00 x 48.00 x 0.60 inShelf material: MDFColor: BrownShelf depth: 8 inBrand: WOPITUESNumber of tiers: 3Decor style: FarmhouseShape: RectangleWeight: 20.38 lbFinish: BrownFeatures: Hardware IncludedPiece count: 3Has written warranty: NoTheme: FarmhouseModel: FS-16-48in-1
-  Updated: 2026-10-03T14:12:55Z
+  Updated: 2026-11-26T12:16:46Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -1336,7 +1336,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Sorbus-Floating-Shelves-Wall-Shelves-for-Bedroom-Kitchen-Living-Room-Bathroom-Shelves-Over-The-Toilet-4-Pack_3d03c069-217b-4633-9843-1a88d0a5c151.c39e0969e013dd039389284f0965ca1d.jpg?v=1788942545
   Price: $44.99 USD
 - [vivilife Solid Wood Floating Shelves for Nursery & Kids Room, 15.7', Walnut Brown (Set of 3)](https://havenwood.design/products/vivilife-solid-wood-floating-shelves-for-nursery-kids-room-15-7-walnut-brown-set-of-3): Elevate Your Home Organization with Premium Solid Wood Floating Shelves Transform your cluttered walls into elegant display areas with our upgraded Solid Wood Floating Shelves. Distinguishing itself from common composite materials, our shelves are crafted from 100% natural solid wood, offering the warmth and durability that your home deserves. We have listened to customer feedback and upgraded the side panels to 0.8 inches thick, ensuring a robust structure that successfully passes a 30-pound load test. Designed for Safety and Versatility Whether you are creating a reading nook in a child's nursery, organizing spices in the kitchen, or displaying photos in the living room, these shelves are the perfect solution. The smart geometric design includes a protective crossbar to keep books, toys, and bottles secure, preventing them from slipping off. The hollow side panels allow for easy visibility and access from any angle. Flexible Installation & Two Size Options Customize your space with two installation modes: mount them with the sides facing up to create a secure "basket" style, or facing down for a sleek, open-shelf look. Now available in the new, longer 24-inch size alongside the classic 15.75-inch version, you can mix and match to fit your specific storage needs. Installation is a breeze with the included hardware and easy-to-follow guide. 100% Solid Wood Durability: Crafted from premium real wood with upgraded 0.8-inch thick side panels for superior stability. Now available in spacious 24-inch and classic 15.75-inch sizes. Secure & Stylish Design: Features a protective front crossbar to prevent items from falling—perfect for nursery books and toys—combined with modern geometric aesthetics. High Load Capacity: rigorously tested to hold up to 30 lbs without sagging. Ideal for heavy books, kitchen spices, bathroom essentials, or display collectibles. Versatile Mounting Styles: Flexible dual-form design allows installation with sides facing up or down. Customize your storage for the living room, kitchen, or kids' bedroom. Quick & Easy Assembly: Comes with clear instructions and all necessary hardware. Designed for hassle-free installation, even for DIY beginners. SpecificationsHeight: 3.94 inShelf material: Solid WoodColor: Off-WhiteShelf depth: 23.6 inBrand: vivilifeDecor style: ModernWeight: 3.57 lbFinish: natureFeatures: FlexiblePiece count: 3
-  Updated: 2026-10-03T14:12:55Z
+  Updated: 2026-11-26T12:16:45Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -1354,7 +1354,7 @@
     Availability: Available
     Price: $49.99 USD
 - [Havenwood™ 5 Tier Asymmetric Floating Wall Shelf, White Modern St](https://havenwood.design/products/5-tier-asymmetric-floating-wall-shelf-white-modern-storage-organizer-for-bedroom-living-room): Discover the Havenwood™ 5 Tier Asymmetric Floating Wall Shelf, White Modern Storage by Havenwood™. Premium craftsmanship, space-saving wall organization, and...
-  Updated: 2026-10-03T14:12:56Z
+  Updated: 2026-11-26T12:16:47Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1382,7 +1382,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Sorbus-Two-Wood-Floating-Shelves-Rustic-Farmhouse-Floating-Shelf-Set-for-Home-D-cor-2-Pack-Grey_c5ad3c4e-eb25-44ab-a511-24cc59f9a36b.dc9b491eb99fb0890896e8c1322a9618.jpg?v=1788942550
   Price: $41.99 USD
 - [Havenwood™ 3-Tier Floating Bathroom Shelves - Wood for Towels, Ov](https://havenwood.design/products/sorbus-3-tier-floating-bathroom-shelves-for-wall-wood-wall-storage-for-towels-over-the-toilet-storage-cabinet-gaming-floating-shelves-bathroom-accessories-and-home-decor-white): Discover the Havenwood™ 3-Tier Floating Bathroom Shelves - Wood for Towels, Over the Toilet by Havenwood™. Premium craftsmanship, space-saving wall organizat...
-  Updated: 2026-10-03T14:12:56Z
+  Updated: 2026-11-26T12:16:47Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1411,7 +1411,7 @@
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Northbeam-Distressed-Floating-Shelf-Set-Hidden-Storage-Shelves-Rustic-11-00-x-48-00-in-3-Count_8e736877-a692-4232-a2b6-96a0de12203c.f6d294713fdc02ab235517f2a0ad5d96.jpg?v=1788942555
   Price: $210.99 USD
 - [Havenwood™ 41 in. Industrial Pipe Shelves Wall Mount, 3-Tier Floa](https://havenwood.design/products/bestier-41-industrial-pipe-shelves-wall-mount-3-tier-floating-shelves-for-kitchen-bedroom-bathroom-in-grey): Discover the Havenwood™ 41 in. Industrial Pipe Shelves Wall Mount, 3-Tier Floating Shelves Bedroom by Havenwood™. Premium craftsmanship, space-saving wall or...
-  Updated: 2026-10-03T14:12:57Z
+  Updated: 2026-11-26T12:16:58Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1423,7 +1423,7 @@
     Availability: Not Available
     Price: $54.99 USD
 - [Sorbus Wall Mounted Floating Shelves for Wall Décor - Large 24 Inch, 4 Pack, Black](https://havenwood.design/products/sorbus-wall-mounted-floating-shelves-for-wall-d-cor-large-24-inch-4-pack-black): Enhance your home's style and functionality effortlessly with Sorbus Floating Shelves. These versatile faux wood shelves add character to any space: above a desk, fireplace, or in the bathroom. Install shelves vertically for a streamlined look or stagger them for visual interest. They're perfect for displaying prized possessions, toiletries, or kitchen essentials. Easy to install and clean, these shelves are a practical yet artistic addition to any home. Perfect for a housewarming present! Floating Shelves for Wall (Set of 4): Display charming showpieces, trophies, photo frames, decorative items, and other prized possessions while offering functional storage with the wooden floating shelves by Sorbus. Enhance home decor, bathroom decor, and living room decor, or fill in empty wall space above a desk, fireplace, entryway, vanity, or between windows. Each floating shelf measures approximately 24" L X 9" W x 1.5" H Free Up Space in Your Home & Kitchen: Reduce clutter and highlight decor. The Sorbus Floating Shelves for Wall Storage give the illusion of a larger space in your studio apartment, dorm room, home & kitchen, or small living quarter. Easily modify your floating wood shelf to fit your needs. Display succulent plants, collectibles, trophies, photos, frames, and books Decorate & Display: Minor assembly required. Add character and warmth to any modern or traditional interior with these thick floating shelves. Contrast shelves at staggering heights on the wall or mount side-by-side for a clean streamlined look. Compliments many decor styles including cottagecore, boho, and farmhouse. Versatile & Functional Floating Wall Shelves: Floating shelves for bedroom or bathroom can be used to hold beauty/hair products. Place the wall shelf under a mirror in the entryway or exhibit family photos gallery style in a long hallway. Use as bookshelf for wall, wall decor for bedroom, over the toilet shelf, kitchen floating shelves, floating nightstand, kitchen decor, living room wall decor, display shelf, and more Easy to Install: Detailed instructions included. Wall floating shelves are made of beautiful, engineered wood (not solid wood) with a smooth matte finish - Enhanced steel brackets attach firmly to the wall. Sturdy enough to hold up to 22 lbs. Mounting hardware INCLUDED. Color may be slightly different from the product photos due to lighting and screen settings SpecificationsHeight: 1.5 inShelf material: Engineered WoodColor: BlackShelf depth: 9 inBrand: SorbusDecor style: ModernShape: RectangleWeight: 3.5 lbFinish: MatteFeatures: Hardware IncludedSize: LPiece count: 3Manufacturer: SorbusModel: WD-FLT4-BLKColor category: BlackCount: 3Count per pack: 4
-  Updated: 2026-10-03T14:12:57Z
+  Updated: 2026-11-26T12:16:48Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -1447,7 +1447,7 @@
     Availability: Available
     Price: $67.99 USD
 - [Havenwood™ 36 inch Long 10 inch Deep Floating Shelves Set of 2](https://havenwood.design/products/kaboon-36-inch-long-10-inch-deep-floating-shelves-for-wall-set-of-2-large-open-shelves-wall-mounted-space-saving-home-and-commercial-use-dark-walnut): Discover the Havenwood™ 36 inch Long 10 inch Deep Floating Shelves Set of 2 by Havenwood™. Premium craftsmanship, space-saving wall organization, and effortl...
-  Updated: 2026-10-03T14:12:57Z
+  Updated: 2026-11-26T12:16:50Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
@@ -1597,14 +1597,14 @@
     Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Kaboon-45inch-Floating-Shelves-for-Wall-10-D-x-45-W-Set-of-2-White-Rock_734f89ae-6a8a-4345-b5e3-63bf64b74da4.0f3799ce9f6867efe9ee697fdd2a26d2.jpg?v=1788942563
     Price: $65.99 USD
 - [Havenwood™ Rustic Farmhouse Floating Wall Shelf, 24 inch Live Edg](https://havenwood.design/products/seasonwood-rustic-farmhouse-floating-wall-shelf-24-inch-live-edge-pine-wood-wall-mounted-shelf-for-bathroom-living-room-bedroom-kitchen-natural-2pcs): Discover the Havenwood™ Rustic Farmhouse Floating Wall Shelf, 24 inch Live Edge Pine Wood by Havenwood™. Premium craftsmanship, space-saving wall organizatio...
-  Updated: 2026-11-09T02:21:36Z
+  Updated: 2026-11-26T12:17:00Z
   Vendor: Havenwood™
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Seasonwood-Floating-Shelves-Wall-Rustic-Farmhouse-24-Inch-Floating-Shelf-Bathroom-Wooden-Shelves-Wall-Mounted-Live-Edge-Pine-Wall-Shelf-Living-Room-B_f30342f1-6e71-4fbc-86e1-a34223a65.jpg?v=1788942565
   Price: $40.99 USD
 - [LANDMOK 12.7 Inch Deep Floating Shelf, 24 x12 Inch Large Wall Mounted Shelf for Kitchen, Bathroom, Living Room, White (2 Pack)](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack): Elevate Your Walls: Beyond Storage, It's Art Tired of cluttered countertops and cramped spaces? Our 12.7-inch deep floating shelves are your perfect solution. Imagine: In the kitchen, they securely hold your coffee maker and spice jars. In the living room, they elegantly display your book collection and greenery. In the bathroom, they neatly organize towels and toiletries—everything in its place, while the shelves themselves float effortlessly on your wall like a piece of modern art. How do we achieve this? The secret lies in the sturdy, hidden metal brackets inside, providing reliable support for up to 22 lbs per shelf. You get generous space and complete peace of mind. Crafted from wood-grain finished MDF, these shelves offer warm, rustic charm and lasting durability for any home. Upgrade your wall today. Transform clutter into your own beautiful scenery. 【Premium & Healthy Materials】- Crafted with P2-grade MDF that is CARB , our shelves ensure exceptional durability and meet strict emissions standards for indoor air quality. They are completely safe and free from irritating odors, guaranteeing peace of mind for your home environment. 【So Simple, It's Foolproof】- We've made installation a breeze. Every component you need is in the box, including rust-resistant galvanized steel brackets and pre-assembled hardware. Coupled with our crystal-clear instructions, you can achieve a perfect, professional-looking finish on your first try—no experience needed. 【Latge Sitorage Space】- Size 24"W x 12.7"D x 2"H. Each floating shelf is12..7 inches deep providing you with more storage space. It makes the most ofempty walls and makes rooms look bigger and neater 【Heavy-Duty & Surprisingly Strong:】-Confidently support up to 25 lbs of weight. This shelf is engineered not just for everyday decor, but also for heavier collections like stacks of books, dinnerware, or large vases. Decorate freely, without a second thought. 【Wide Range of Scenarios】 - The floating wall shelf can be applied to a variety of scenarios, use it in the kitchen to hold kitchenware and cutlery, for your entryway to hold keys and bags, and in the bedroom or living room to hold vases and books to help and facilitate your life SpecificationsDimensions: 12.75 x 24.00 x 2.00 inShelf material: MDFColor: WhiteShelf depth: 12.7 inBrand: LandmokNumber of tiers: 2Decor style: FarmhouseShape: RectangleWeight: 13.67 lbFinish: Wood-grainFeatures: Rust ResistantPiece count: 2Has written warranty: NoModel: FS1302-24-WH2-LM
-  Updated: 2026-10-03T14:12:57Z
+  Updated: 2026-11-26T12:16:57Z
   Vendor: Havenwood™
   Product Type: 
   Availability: Available
@@ -1793,7 +1793,7 @@
   Updated: 2026-10-03T14:12:46Z
   Total Products: 1
 - [Classic Floating Shelves](https://havenwood.design/collections/classic-floating-shelves)
-  Updated: 2026-11-16T12:21:34Z
+  Updated: 2026-11-22T12:19:39Z
   Total Products: 200
 - [Corner Shelves](https://havenwood.design/collections/corner-shelves)
   Updated: 2026-10-03T14:12:47Z
@@ -1894,6 +1894,15 @@
     Author: Havenwood
   - [The Ultimate Guide to Using Havenwood™ Floating Wall Corner Shelves for Space Saving Home Decor and Creative Display](https://havenwood.design/blogs/news/the-ultimate-guide-to-using-havenwood™-floating-wall-corner-shelves-for-space-saving-home-decor-and-creative-display): The Ultimate Guide to Using Havenwood™ Floating Wall Corner Shelves for Space Saving Home Decor and Creative Display
     Updated: 2026-11-18T01:07:21Z
+    Author: Havenwood
+  - [Revamp Your Home with TIDITA Walnut Corner Wall Shelves: Space-Saving Rustic Designs for Kitchen Spice Racks to Elegant Living Room Displays](https://havenwood.design/blogs/news/revamp-your-home-with-tidita-walnut-corner-wall-shelves-space-saving-rustic-designs-for-kitchen-spice-racks-to-elegant-living-room-displays): Revamp Your Home with TIDITA Walnut Corner Wall Shelves: Space-Saving Rustic Designs for Kitchen Spice Racks to Elegant Living Room Displays
+    Updated: 2026-11-23T00:11:26Z
+    Author: Havenwood
+  - [Maximize Home Wall Decor and Functionality with Sedesbon Black Floating Shelves as Kitchen Spice Racks and Over the Toilet Storage](https://havenwood.design/blogs/news/maximize-home-wall-decor-and-functionality-with-sedesbon-black-floating-shelves-as-kitchen-spice-racks-and-over-the-toilet-storage): Maximize Home Wall Decor and Functionality with Sedesbon Black Floating Shelves as Kitchen Spice Racks and Over the Toilet Storage
+    Updated: 2026-11-24T00:22:25Z
+    Author: Havenwood
+  - [Havenwood™ 31in Industrial Wall Wine Rack: Transforming Space with Rustic Floating Shelves and Modern Wall Decor Solutions](https://havenwood.design/blogs/news/havenwood™-31in-industrial-wall-wine-rack-transforming-space-with-rustic-floating-shelves-and-modern-wall-decor-solutions): Havenwood™ 31in Industrial Wall Wine Rack: Transforming Space with Rustic Floating Shelves and Modern Wall Decor Solutions
+    Updated: 2026-11-25T01:00:36Z
     Author: Havenwood
 
 ## Store Pages
