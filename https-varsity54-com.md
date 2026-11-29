@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-05-07T16:14:32Z
 - Contact Email: hello@varsity54.com
-- Updated At: 2026-11-22T01:36:10.213Z
+- Updated At: 2026-11-29T04:52:38.761Z
 
 Varsity54 is a premium multi-brand fashion retailer and independent designer label. The store offers a curated selection of luxury and contemporary designer apparel, accessories, and footwear — including exclusive pieces from the Varsity54 house brand alongside a vetted roster of external designer partners. The shopping experience is editorial-driven, with a focus on authenticity, curation, and premium aesthetics.
 
@@ -2856,16 +2856,16 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:15Z
   Total Products: 8
 - [MEN + UNISEX](https://varsity54.com/collections/mens): Shop men's and unisex tees, sweatshirts, jackets, denim, shorts & hats. Bold styles from heritage to streetwear — all in one place.
-  Updated: 2026-11-20T16:30:02Z
-  Total Products: 3577
+  Updated: 2026-11-28T12:12:24Z
+  Total Products: 3583
 - [TEES + POLOS](https://varsity54.com/collections/mens-tees-polos)
-  Updated: 2026-11-20T16:28:57Z
+  Updated: 2026-11-27T16:19:33Z
   Total Products: 1970
 - [SWEATSHIRTS](https://varsity54.com/collections/mens-sweatshirt)
   Updated: 2026-09-10T11:11:20Z
   Total Products: 21
 - [SHORTS](https://varsity54.com/collections/mens-shorts)
-  Updated: 2026-11-21T07:03:23Z
+  Updated: 2026-11-29T02:26:59Z
   Total Products: 767
 - [SWEATPANTS](https://varsity54.com/collections/mens-sweatpant)
   Updated: 2026-06-08T07:12:37Z
@@ -2880,7 +2880,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-09T17:10:08Z
   Total Products: 43
 - [ACCESSORIES](https://varsity54.com/collections/mens-accessories)
-  Updated: 2026-11-21T12:30:24Z
+  Updated: 2026-11-29T01:08:04Z
   Total Products: 2153
 - [WOMENS TEES + POLOS](https://varsity54.com/collections/womens-tees-polos)
   Updated: 2026-09-10T11:11:20Z
@@ -2889,7 +2889,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-06-08T07:22:34Z
   Total Products: 4
 - [WOMEN](https://varsity54.com/collections/women)
-  Updated: 2026-11-20T10:52:32Z
+  Updated: 2026-11-29T02:27:16Z
   Total Products: 6182
 - [WOMENS SWEATSHIRT](https://varsity54.com/collections/womens-sweatshirt)
   Updated: 2026-06-08T07:22:37Z
@@ -2925,7 +2925,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-08-13T11:14:53Z
   Total Products: 101
 - [HEADWEAR](https://varsity54.com/collections/headwear)
-  Updated: 2026-11-21T12:30:24Z
+  Updated: 2026-11-29T01:08:04Z
   Total Products: 2106
 - [WOMEN'S SHORTS](https://varsity54.com/collections/womens-shorts)
   Updated: 2026-11-20T05:01:01Z
@@ -2946,8 +2946,8 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:18Z
   Total Products: 1
 - [OrderlyEmails - Recommended Products](https://varsity54.com/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-11-22T01:35:54Z
-  Total Products: 49115
+  Updated: 2026-11-29T04:35:59Z
+  Total Products: 48934
 - [Beach Towels](https://varsity54.com/collections/beach-towels)
   Updated: 2026-04-10T11:55:18Z
   Total Products: 1
@@ -2958,25 +2958,25 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-09T15:26:23Z
   Total Products: 5
 - [New In](https://varsity54.com/collections/new-in): Shop our latest drops — tees, sweatshirts, jackets, caps & more. Bold designs rooted in culture and heritage. Free shipping available.
-  Updated: 2026-11-20T16:30:02Z
-  Total Products: 1845
+  Updated: 2026-11-28T12:12:24Z
+  Total Products: 1851
 - [Collegiate Sweatshirts](https://varsity54.com/collections/collegiate-sweatshirts)
-  Updated: 2026-11-09T15:08:19Z
+  Updated: 2026-11-27T16:19:11Z
   Total Products: 180
 - [RACING](https://varsity54.com/collections/racing)
   Updated: 2026-04-13T11:13:50Z
   Total Products: 12
 - [New! Shopify performance sharing is now turned on](https://varsity54.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-21T23:28:18Z
-  Total Products: 77623
+  Updated: 2026-11-29T02:27:16Z
+  Total Products: 77629
 - [BRANDS](https://varsity54.com/collections/world-merch)
-  Updated: 2026-11-09T15:18:18Z
+  Updated: 2026-11-28T12:12:24Z
   Total Products: 82
 - [Pennants](https://varsity54.com/collections/pennants)
-  Updated: 2026-11-09T15:17:07Z
+  Updated: 2026-11-22T12:13:09Z
   Total Products: 150
 - [Americana Memories](https://varsity54.com/collections/americana-memories): Vintage college pennants, rare memorabilia & custom pieces from the 1890s to today. Perfect for dorm rooms, offices & collectors. Shop at Varsity54.
-  Updated: 2026-11-09T15:18:21Z
+  Updated: 2026-11-28T15:51:41Z
   Total Products: 488
 - [Boathouse](https://varsity54.com/collections/boathouse)
   Updated: 2026-04-10T11:55:19Z
@@ -2991,25 +2991,25 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-07-22T10:11:51Z
   Total Products: 9
 - [Oxford Pennant](https://varsity54.com/collections/oxford-pennant)
-  Updated: 2026-10-27T19:47:01Z
+  Updated: 2026-11-22T12:13:09Z
   Total Products: 97
 - [Denim](https://varsity54.com/collections/denim)
-  Updated: 2026-11-09T15:09:16Z
+  Updated: 2026-11-27T16:33:18Z
   Total Products: 516
 - [Shirts](https://varsity54.com/collections/shirts)
   Updated: 2026-11-09T15:09:20Z
   Total Products: 12
 - [SAINT LORENZO](https://varsity54.com/collections/reason-clothing)
-  Updated: 2026-10-28T07:26:54Z
+  Updated: 2026-11-28T12:12:24Z
   Total Products: 25
 - [The Hideout Clothing](https://varsity54.com/collections/the-hideout-clothing)
   Updated: 2026-05-14T16:13:57Z
   Total Products: 80
 - [Cufflinks](https://varsity54.com/collections/cufflinks)
-  Updated: 2026-10-27T19:46:45Z
+  Updated: 2026-11-22T12:14:01Z
   Total Products: 344
 - [COLLECTIVE BRANDS](https://varsity54.com/collections/collective-brands): Explore our curated collection of brands — hoodies, tees, jackets, fitted hats, shorts & accessories. From collegiate to streetwear, all in one place.
-  Updated: 2026-11-20T12:08:45Z
+  Updated: 2026-11-28T15:51:41Z
   Total Products: 1460
 - [Japanese Denim Jeans](https://varsity54.com/collections/japanese-denim-jeans)
   Updated: 2026-06-08T16:55:32Z
@@ -3018,7 +3018,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-05-14T16:12:39Z
   Total Products: 49
 - [Good Quality Human](https://varsity54.com/collections/good-quality-human)
-  Updated: 2026-11-20T12:08:45Z
+  Updated: 2026-11-22T12:19:50Z
   Total Products: 221
 - [Rock Band Apparel](https://varsity54.com/collections/rock-band-apparel)
   Updated: 2026-06-08T16:55:57Z
@@ -3042,13 +3042,13 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-16T16:50:50Z
   Total Products: 22
 - [Love to Kleep](https://varsity54.com/collections/love-to-kleep)
-  Updated: 2026-11-20T16:30:02Z
-  Total Products: 649
+  Updated: 2026-11-25T21:44:21Z
+  Total Products: 655
 - [THE GEOPROJECT](https://varsity54.com/collections/the-geoproject): THE GEOPROJECT — TRAVEL DESIGN STUDIO We honor the spirit of adventure through hand-crafted designs that share your stories, and inspire your next exploration.
   Updated: 2026-07-22T10:14:06Z
   Total Products: 6
 - [Luetti 1980](https://varsity54.com/collections/luetti-1980)
-  Updated: 2026-11-21T12:30:25Z
+  Updated: 2026-11-25T03:08:31Z
   Total Products: 143
 - [DIALLO](https://varsity54.com/collections/diallo): Shop Diallo on Varsity54 — a lifestyle brand founded by Tyrod Taylor and Dex Robinson, blending classic American sportswear with modern athletic design. Based in the US and available to ship nationwide.
   Updated: 2026-07-15T11:10:38Z
@@ -3063,43 +3063,43 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-09T23:13:16Z
   Total Products: 190
 - [Footxo](https://varsity54.com/collections/footxo): Shop Footxo — Football fashion blending sport and street culture. Jerseys, tees & statement pieces designed for on and off the pitch.
-  Updated: 2026-09-11T12:35:44Z
+  Updated: 2026-11-25T17:03:25Z
   Total Products: 414
 - [Luosophy](https://varsity54.com/collections/luosophy): Shop Luosophy designer clothing, bags, and shoes from top luxury brands like Gucci, Fendi, Saint Laurent, Bottega and Prada. Authentic pieces at accessible prices.
-  Updated: 2026-11-20T01:17:26Z
+  Updated: 2026-11-29T02:27:16Z
   Total Products: 5474
 - [Shoes](https://varsity54.com/collections/shoes)
-  Updated: 2026-11-20T01:17:22Z
+  Updated: 2026-11-29T02:27:15Z
   Total Products: 1888
 - [findmenowthelabel](https://varsity54.com/collections/findmenowthelabel): Thoughtfully designed women's apparel for the woman who's always evolving. Fabrics built for character, silhouettes that adapt between life stages. From NYC, with love.
-  Updated: 2026-11-20T08:51:54Z
+  Updated: 2026-11-27T09:12:04Z
   Total Products: 39
 - [HYER GOODS](https://varsity54.com/collections/hyer-goods): Luxury Italian leather bags, wallets, and accessories made from deadstock materials. Small-batch, sustainably crafted. As seen in Vogue, Harper's Bazaar & WSJ. Free U.S. shipping over $100.
   Updated: 2026-11-13T17:36:58Z
   Total Products: 21
 - [Bags & Totes](https://varsity54.com/collections/bags-totes)
-  Updated: 2026-11-20T10:52:42Z
+  Updated: 2026-11-29T02:27:16Z
   Total Products: 1175
 - [Del Toro Shoes](https://varsity54.com/collections/del-toro-shoes)
   Updated: 2026-11-19T04:51:35Z
   Total Products: 84
 - [kids](https://varsity54.com/collections/kids)
-  Updated: 2026-11-20T16:30:02Z
+  Updated: 2026-11-28T09:27:12Z
   Total Products: 2180
 - [Quirks!](https://varsity54.com/collections/quirks)
   Updated: 2026-08-02T10:24:13Z
   Total Products: 0
 - [HOME DECOR](https://varsity54.com/collections/home)
-  Updated: 2026-11-20T02:33:34Z
+  Updated: 2026-11-28T15:51:41Z
   Total Products: 861
 - [Project Capri](https://varsity54.com/collections/project-capri)
-  Updated: 2026-11-19T23:53:02Z
+  Updated: 2026-11-22T22:21:51Z
   Total Products: 31
 - [Buki](https://varsity54.com/collections/buki)
-  Updated: 2026-10-27T19:47:59Z
+  Updated: 2026-11-23T14:33:22Z
   Total Products: 2
 - [Adirondack Field](https://varsity54.com/collections/adirondack-field): Shop Adirondack Field — American-made, sustainably crafted apparel from Lake Placid, NY. From New York-knit wool and alpaca to cut-and-sewn outerwear, every piece is built to last and made to Leisure Adventurously™
-  Updated: 2026-05-14T16:13:26Z
+  Updated: 2026-11-22T12:10:39Z
   Total Products: 25
 - [All Brands](https://varsity54.com/collections/all-brands)
   Updated: 2026-04-10T11:55:23Z
@@ -3108,16 +3108,16 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-08-09T20:41:40Z
   Total Products: 230
 - [Malo Kai](https://varsity54.com/collections/malo-kai): Shop Malo Kai for sustainably made swimwear and beach accessories. Ethically manufactured and built for the ocean — because style and conscience belong together.
-  Updated: 2026-11-14T04:03:14Z
+  Updated: 2026-11-22T12:14:20Z
   Total Products: 103
 - [Sun Bleached](https://varsity54.com/collections/sun-bleached): Sun Bleached is Hawaii's sustainable and ethical swimwear brand for the free-spirited. Shop bikinis and beach apparel made for wild hair, salty skin, and sun-kissed souls.
   Updated: 2026-06-08T17:15:35Z
   Total Products: 124
 - [Swimwear](https://varsity54.com/collections/swimwear): Shop sustainable and ethical swimwear from independent brands like Malo Kai and Sun Bleached. Bikinis, one-pieces, and beach apparel made to wear and feel good about.
-  Updated: 2026-11-14T04:03:14Z
+  Updated: 2026-11-22T12:14:20Z
   Total Products: 227
 - [Kids Swimwear](https://varsity54.com/collections/kids-swimwear)
-  Updated: 2026-11-14T04:03:14Z
+  Updated: 2026-11-22T12:14:20Z
   Total Products: 37
 - [Sunglasses](https://varsity54.com/collections/sunglasses): Shop curated sunglasses from designer and independent brands. Bold frames, classic silhouettes, and styles built for the city and the beach. Free US shipping.
   Updated: 2026-10-01T12:02:42Z
@@ -3126,7 +3126,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-06-08T17:15:40Z
   Total Products: 336
 - [BEAUTY](https://varsity54.com/collections/beauty): Our beauty edit is built around Korean formulation and peptide-led actives, the ingredients doing the most interesting work in the category right now. Lightweight textures, considered formulas, and routines designed to strengthen skin over time rather than strip it. Serums, essences, and treatments from labels moving the science forward.
-  Updated: 2026-11-16T12:09:11Z
+  Updated: 2026-11-25T23:43:05Z
   Total Products: 635
 - [AsiaBeautyMall](https://varsity54.com/collections/asiabeautymall)
   Updated: 2026-11-16T12:09:11Z
@@ -3135,25 +3135,25 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-03T16:57:23Z
   Total Products: 7
 - [Shwally - For Home & Play](https://varsity54.com/collections/shwally-for-home-play)
-  Updated: 2026-11-03T19:23:47Z
+  Updated: 2026-11-24T17:38:15Z
   Total Products: 28
 - [Boutique Rugs](https://varsity54.com/collections/boutique-rugs)
   Updated: 2026-10-08T16:09:10Z
   Total Products: 1030
 - [Behrhaus](https://varsity54.com/collections/behrhaus)
-  Updated: 2026-09-08T16:36:09Z
+  Updated: 2026-11-25T23:43:05Z
   Total Products: 11
 - [TAKEASY](https://varsity54.com/collections/takeasy)
-  Updated: 2026-09-24T06:40:13Z
+  Updated: 2026-11-25T06:43:02Z
   Total Products: 68
 - [Phenom Elite Brand](https://varsity54.com/collections/phenom-elite-brand)
-  Updated: 2026-11-18T20:00:48Z
+  Updated: 2026-11-22T12:09:21Z
   Total Products: 90
 - [Banlieue91](https://varsity54.com/collections/banlieue91)
   Updated: 2026-10-27T16:22:28Z
   Total Products: 8424
 - [Kids Jerseys](https://varsity54.com/collections/kids-jerseys)
-  Updated: 2026-09-11T12:35:43Z
+  Updated: 2026-11-25T16:54:49Z
   Total Products: 39
 
 ## Blogs
