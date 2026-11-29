@@ -6,14 +6,14 @@
 - Timezone: Europe/Istanbul
 - Created At: 2023-10-09T12:08:55Z
 - Contact Email: flavours@juicyolive.com
-- Updated At: 2026-11-21T00:33:38.654Z
+- Updated At: 2026-11-29T00:30:11.384Z
 
 Boost your health with our high polyphenol, cold pressed extra virgin olive oil. Lab-tested for purity and flavor. Shop our premium collection today!
 
 ## Products
 
 - [Organic Cold-Pressed Extra Virgin Olive Oil, Relish & Smooth | Juicy Olive](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth):  organic early-harvest extra virgin olive oil from Troy. Lab- 440 mg/kg polyphenols, cold-pressed with gentle, silky, rounded notes.
-  Updated: 2026-11-10T08:38:34Z
+  Updated: 2026-11-26T07:55:57Z
   Vendor: Juicy Olive Squeezed
   Product Type: Standard Items
   Availability: Available
@@ -91,7 +91,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-TIN_2_-TRIOS-PERSPECTIVE-OL_-_01_-_02.webp?v=1786015741
     Price: $298.35 USD
 - [Organic Cold-Pressed Extra Virgin Olive Oil, Mild & Flavorous | Juicy Olive](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-mild-flavorous):  organic early-harvest extra virgin olive oil from Troy. Lab- 620 mg/kg polyphenols, cold-pressed with fresh, balanced herbaceous notes.
-  Updated: 2026-11-16T12:37:45Z
+  Updated: 2026-11-26T07:55:15Z
   Vendor: Juicy Olive Squeezed
   Product Type: Standard Items
   Availability: Available
@@ -168,8 +168,8 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/MF-TIN_2_-TRIOS-PERSPECTIVE-OL_-_01_-_02.webp?v=1786015741
     Price: $331.50 USD
-- [Organic Cold-Pressed Extra Virgin Olive Oil, Fruity & Full-Bodied | Juicy Olive](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-fruity-full-bodied):  organic early August EVOO. 840 mg/kg polyphenols, ≤0.20% FFA. Bold, peppery oleocanthal finish. Cold pressed <22°C within 2 hours. Fast US shipping.
-  Updated: 2026-11-10T08:40:51Z
+- [Organic Cold-Pressed Extra Virgin Olive Oil, Fruity & Full-Bodied | Juicy Olive](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-fruity-full-bodied):  organic early August EVOO. 840 mg/kg polyphenols, free acidity ≤0.2%. Bold, peppery finish. Cold pressed within 2 hours, below 22°C.
+  Updated: 2026-11-26T07:52:26Z
   Vendor: Juicy Olive Squeezed
   Product Type: Standard Items
   Availability: Available
@@ -256,7 +256,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
   Updated: 2026-11-04T07:13:21Z
   Total Products: 74
 - [Main Products](https://juicyolive.com/collections/main-products): Shop single-estate organic extra virgin olive oils from Turkey. Lab-tested up to 840 mg/kg polyphenols across 3 profiles: Fruity, Mild, and Smooth. Free shipping.
-  Updated: 2026-11-17T12:08:30Z
+  Updated: 2026-11-22T12:06:57Z
   Total Products: 18
 
 ## Blogs
@@ -406,7 +406,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
 - [Our Team](https://juicyolive.com/pages/about-our-team): .jo-team-page { max-width: 1080px; margin: 0 auto; padding: 0 20px 60px 20px; color: #242b26; line-height: 1.8; box-sizing: border-box; } .jo-heade...
   Updated: 2026-10-07T09:43:28Z
 - [High-Polyphenol Olive Oil USA: Buy Online](https://juicyolive.com/pages/buy-high-polyphenol-olive-oil-usa): .jo-us-page { max-width: 1080px; margin: 0 auto; padding: 0 20px 60px 20px; color: #242b26; line-height: 1.8; box-sizing: border-box; } .jo-header-...
-  Updated: 2026-10-15T05:38:05Z
+  Updated: 2026-11-25T06:11:35Z
 - [Olive Oil Wholesale & Bulk Supply from Türkiye | ASK FARMS](https://juicyolive.com/pages/olive-oil-wholesale): 
   Updated: 2026-11-19T15:38:30Z
 - [Bulk Olive Oil Supplier | IBC & Flexitank | ASK FARMS](https://juicyolive.com/pages/bulk-olive-oil): 
