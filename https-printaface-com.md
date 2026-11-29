@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-11-30T18:18:37Z
 - Contact Email: info@getpowerflow.com
-- Updated At: 2026-11-21T01:07:55.270Z
+- Updated At: 2026-11-29T01:08:06.968Z
 
 ## Products
 
@@ -1538,7 +1538,7 @@
     Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/17983326139419482867_2048.jpg?v=1767061401
     Price: $67.99 USD
 - [Personalized Couple Photo Christmas Sherpa Blanket | Printaface](https://printaface.com/products/personalized-photo-sherpa-blanket-custom-couples-name-heart-design): Buffalo-plaid Christmas sherpa blanket with your couple photo. Warm keepsake throw. Personalize at Printaface.com.
-  Updated: 2026-11-19T17:07:06Z
+  Updated: 2026-11-28T13:07:39Z
   Vendor: Printaface
   Product Type: Home Decor
   Availability: Available
@@ -1804,7 +1804,7 @@
     Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/10686510367265088875_2048.jpg?v=1793137636
     Price: $22.99 USD
 - [Personalized Family Christmas Sweatshirt – Monogram | Printaface](https://printaface.com/products/monogram-holiday-ornament-crewneck-sweatshirt-personalized-your-family-holiday-home): A cozy crewneck with a holiday ornament monogram and your family name. A festive custom gift for Christmas photos, family gatherings and Mom.
-  Updated: 2026-11-19T17:07:09Z
+  Updated: 2026-11-28T13:07:41Z
   Vendor: Printaface
   Product Type: Sweatshirt
   Availability: Available
@@ -2817,186 +2817,7 @@
   - [Royal / 3XL](https://printaface.com/products/esters-family-t-shirt-matching-family-tee?variant=48927349735664)
     Availability: Available
     Price: $25.97 USD
-- [Personalized Golden Retriever Photo Long Sleeve Tee | Printaface](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt): Add your dog's photo and your own text to a comfy long sleeve tee. A cozy custom gift for dog lovers on birthdays, Christmas and Father's Day.
-  Updated: 2026-11-19T17:07:11Z
-  Vendor: Printaface
-  Product Type: Long Sleeve T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-  - [S / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682663152)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $26.99 USD
-  - [S / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682695920)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $26.99 USD
-  - [S / Sport Grey](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682728688)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/16641803888316965203_2048.jpg?v=1773185022
-    Price: $26.99 USD
-  - [S / Ash](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682761456)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/1428633106725391355_2048.jpg?v=1773185016
-    Price: $26.99 USD
-  - [S / Light Blue](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682794224)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/4194843335863307736_2048.jpg?v=1773185027
-    Price: $26.99 USD
-  - [M / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682826992)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $26.99 USD
-  - [M / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682859760)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $26.99 USD
-  - [M / Sport Grey](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682892528)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/16641803888316965203_2048.jpg?v=1773185022
-    Price: $26.99 USD
-  - [M / Ash](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682925296)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/1428633106725391355_2048.jpg?v=1773185016
-    Price: $26.99 USD
-  - [M / Light Blue](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682958064)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/4194843335863307736_2048.jpg?v=1773185027
-    Price: $26.99 USD
-  - [L / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970682990832)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $26.99 USD
-  - [L / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683023600)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $26.99 USD
-  - [L / Sport Grey](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683056368)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/16641803888316965203_2048.jpg?v=1773185022
-    Price: $26.99 USD
-  - [L / Ash](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683089136)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/1428633106725391355_2048.jpg?v=1773185016
-    Price: $26.99 USD
-  - [L / Light Blue](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683121904)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/4194843335863307736_2048.jpg?v=1773185027
-    Price: $26.99 USD
-  - [XL / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683154672)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $26.99 USD
-  - [XL / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683187440)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $26.99 USD
-  - [XL / Sport Grey](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683220208)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/16641803888316965203_2048.jpg?v=1773185022
-    Price: $26.99 USD
-  - [XL / Ash](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683252976)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/1428633106725391355_2048.jpg?v=1773185016
-    Price: $26.99 USD
-  - [XL / Light Blue](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683285744)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/4194843335863307736_2048.jpg?v=1773185027
-    Price: $26.99 USD
-  - [2XL / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683318512)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $28.99 USD
-  - [2XL / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683351280)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $28.99 USD
-  - [2XL / Sport Grey](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683384048)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/16641803888316965203_2048.jpg?v=1773185022
-    Price: $28.99 USD
-  - [2XL / Ash](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683416816)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/1428633106725391355_2048.jpg?v=1773185016
-    Price: $28.99 USD
-  - [2XL / Light Blue](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683449584)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/4194843335863307736_2048.jpg?v=1773185027
-    Price: $28.99 USD
-  - [3XL / Ash](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683482352)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/1428633106725391355_2048.jpg?v=1773185016
-    Price: $29.99 USD
-  - [3XL / Light Blue](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683515120)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/4194843335863307736_2048.jpg?v=1773185027
-    Price: $29.99 USD
-  - [3XL / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683547888)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $29.99 USD
-  - [3XL / Sport Grey](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683580656)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/16641803888316965203_2048.jpg?v=1773185022
-    Price: $29.99 USD
-  - [3XL / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683613424)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $29.99 USD
-  - [4XL / Ash](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683646192)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/1428633106725391355_2048.jpg?v=1773185016
-    Price: $29.99 USD
-  - [4XL / Light Blue](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683678960)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/4194843335863307736_2048.jpg?v=1773185027
-    Price: $29.99 USD
-  - [4XL / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683711728)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $29.99 USD
-  - [4XL / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683744496)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $29.99 USD
-  - [5XL / Royal](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683777264)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/5514092824826289484_2048.jpg?v=1773185032
-    Price: $33.78 USD
-  - [5XL / White](https://printaface.com/products/your-text-long-sleeve-tee-golden-retriever-photo-shirt?variant=48970683810032)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/11625962919547049656_2048.jpg?v=1773185010
-    Price: $32.99 USD
-- [Custom Number Leggings – Personalized High-Rise Leggings | Printaface](https://printaface.com/products/women-s-luxe-leggings): Add a jersey number, initials or lucky number to soft, high-rise cross-waist leggings. A fun personalized gift for athletes, dancers, team moms and gym lovers.
-  Updated: 2026-11-19T17:07:11Z
-  Vendor: Printaface
-  Product Type: Leggings
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/9579358062834432495_2048.jpg?v=1774585862
-  - [XS / Charcoal](https://printaface.com/products/women-s-luxe-leggings?variant=67744675627252)
-    Availability: Available
-    Price: $60.99 USD
-  - [S / Charcoal](https://printaface.com/products/women-s-luxe-leggings?variant=48994500411632)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/9579358062834432495_2048.jpg?v=1774585862
-    Price: $60.99 USD
-  - [M / Charcoal](https://printaface.com/products/women-s-luxe-leggings?variant=48994500444400)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/9579358062834432495_2048.jpg?v=1774585862
-    Price: $60.99 USD
-  - [L / Charcoal](https://printaface.com/products/women-s-luxe-leggings?variant=48994500477168)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/9579358062834432495_2048.jpg?v=1774585862
-    Price: $60.99 USD
-  - [XL / Charcoal](https://printaface.com/products/women-s-luxe-leggings?variant=48994500509936)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/9579358062834432495_2048.jpg?v=1774585862
-    Price: $60.99 USD
-  - [2XL / Charcoal](https://printaface.com/products/women-s-luxe-leggings?variant=48994500542704)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0805/9260/1328/files/9579358062834432495_2048.jpg?v=1774585862
-    Price: $60.99 USD
-[List Continued](https://printaface.com/a/llms-agent/llms.txt?shop=vehr04-k7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5ODg5NzY2NDA4NDMyLCJsYXN0X3ZhbHVlIjoiOTg4OTc2NjQwODQzMiJ9)
+[List Continued](https://printaface.com/a/llms-agent/llms.txt?shop=vehr04-k7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5ODcyOTc4MTgyMzg0LCJsYXN0X3ZhbHVlIjoiOTg3Mjk3ODE4MjM4NCJ9)
 
 ## Collections
 
@@ -3004,32 +2825,32 @@
   Updated: 2026-11-19T17:07:53Z
   Total Products: 0
 - [Woman](https://printaface.com/collections/women)
-  Updated: 2026-11-20T06:24:23Z
-  Total Products: 76
-- [Home & Living](https://printaface.com/collections/home)
-  Updated: 2026-11-20T05:08:16Z
+  Updated: 2026-11-28T13:07:24Z
   Total Products: 84
+- [Home & Living](https://printaface.com/collections/home)
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 110
 - [Accessories](https://printaface.com/collections/accessories)
-  Updated: 2026-11-20T06:24:25Z
-  Total Products: 30
+  Updated: 2026-11-28T13:07:24Z
+  Total Products: 32
 - [Personalized Photo Gifts](https://printaface.com/collections/personalization): Our original photo gift picks: custom face socks, photo blankets and milestone birthday shirts. Upload a picture and we print it your way.
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 195
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 290
 - [Pets](https://printaface.com/collections/pets)
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 61
+  Updated: 2026-11-28T13:07:27Z
+  Total Products: 69
 - [Men](https://printaface.com/collections/men)
-  Updated: 2026-11-20T06:24:25Z
-  Total Products: 45
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 52
 - [Gifts](https://printaface.com/collections/gifts)
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 262
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 357
 - [Holidays](https://printaface.com/collections/holidays)
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 242
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 259
 - [Kids](https://printaface.com/collections/kids)
-  Updated: 2026-11-20T05:08:19Z
-  Total Products: 20
+  Updated: 2026-11-28T13:07:12Z
+  Total Products: 28
 - [Youth](https://printaface.com/collections/youth)
   Updated: 2026-11-20T01:12:14Z
   Total Products: 4
@@ -3040,8 +2861,8 @@
   Updated: 2026-11-19T23:46:05Z
   Total Products: 3
 - [Mug](https://printaface.com/collections/mug)
-  Updated: 2026-11-20T03:52:55Z
-  Total Products: 88
+  Updated: 2026-11-28T13:07:09Z
+  Total Products: 94
 - [Candles](https://printaface.com/collections/candles)
   Updated: 2026-11-19T17:07:54Z
   Total Products: 2
@@ -3058,11 +2879,11 @@
   Updated: 2026-11-19T17:07:54Z
   Total Products: 0
 - [Sports & Games](https://printaface.com/collections/sports-games)
-  Updated: 2026-11-20T05:08:15Z
-  Total Products: 7
+  Updated: 2026-11-22T16:22:44Z
+  Total Products: 16
 - [Mouse Pad](https://printaface.com/collections/mouse-pad)
-  Updated: 2026-11-20T00:55:08Z
-  Total Products: 3
+  Updated: 2026-11-22T02:20:07Z
+  Total Products: 5
 - [Underwear](https://printaface.com/collections/underwear)
   Updated: 2026-11-19T17:07:54Z
   Total Products: 0
@@ -3070,23 +2891,23 @@
   Updated: 2026-11-20T06:24:25Z
   Total Products: 6
 - [Valentine's Day](https://printaface.com/collections/valentines-day)
-  Updated: 2026-11-20T01:12:06Z
-  Total Products: 24
+  Updated: 2026-11-28T13:07:10Z
+  Total Products: 27
 - [Decorations](https://printaface.com/collections/decorations)
-  Updated: 2026-11-20T05:08:18Z
-  Total Products: 28
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 32
 - [Bathroom](https://printaface.com/collections/bathroom)
   Updated: 2026-11-19T17:07:54Z
   Total Products: 0
 - [Bedding](https://printaface.com/collections/bedding-1)
-  Updated: 2026-11-20T01:12:01Z
-  Total Products: 13
+  Updated: 2026-11-28T13:07:10Z
+  Total Products: 35
 - [Food -  Health - Beauty](https://printaface.com/collections/food-health-beauty)
   Updated: 2026-11-19T17:07:55Z
   Total Products: 0
 - [Rugs & Mats](https://printaface.com/collections/rugs-mats)
-  Updated: 2026-11-19T17:07:55Z
-  Total Products: 0
+  Updated: 2026-11-22T16:22:42Z
+  Total Products: 2
 - [Glassware](https://printaface.com/collections/glassware)
   Updated: 2026-11-19T17:07:55Z
   Total Products: 0
@@ -3097,17 +2918,17 @@
   Updated: 2026-11-20T01:41:08Z
   Total Products: 3
 - [Ornaments](https://printaface.com/collections/ornaments)
-  Updated: 2026-11-20T05:08:18Z
-  Total Products: 26
+  Updated: 2026-11-28T13:07:13Z
+  Total Products: 35
 - [Phone Case](https://printaface.com/collections/phone-case)
-  Updated: 2026-11-20T01:12:04Z
-  Total Products: 5
+  Updated: 2026-11-22T16:22:33Z
+  Total Products: 6
 - [Bags](https://printaface.com/collections/bags)
-  Updated: 2026-11-20T01:41:07Z
-  Total Products: 10
+  Updated: 2026-11-22T16:22:45Z
+  Total Products: 12
 - [Socks](https://printaface.com/collections/socks)
-  Updated: 2026-11-20T06:25:50Z
-  Total Products: 9
+  Updated: 2026-11-28T13:07:24Z
+  Total Products: 11
 - [Hats](https://printaface.com/collections/hats)
   Updated: 2026-11-19T17:07:55Z
   Total Products: 4
@@ -3115,14 +2936,14 @@
   Updated: 2026-11-19T17:07:55Z
   Total Products: 0
 - [Baby Accessories](https://printaface.com/collections/baby-accessories)
-  Updated: 2026-11-19T17:07:55Z
-  Total Products: 2
+  Updated: 2026-11-22T01:49:20Z
+  Total Products: 4
 - [Kitchen](https://printaface.com/collections/kitchen)
-  Updated: 2026-11-20T01:40:59Z
-  Total Products: 8
+  Updated: 2026-11-28T13:07:08Z
+  Total Products: 10
 - [Tech Accessories](https://printaface.com/collections/tech-accessories)
-  Updated: 2026-11-20T03:50:04Z
-  Total Products: 6
+  Updated: 2026-11-22T16:22:34Z
+  Total Products: 10
 - [Travel Accessories](https://printaface.com/collections/travel-accessories)
   Updated: 2026-11-20T04:28:27Z
   Total Products: 5
@@ -3139,7 +2960,7 @@
   Updated: 2026-11-20T03:52:49Z
   Total Products: 3
 - [Women's Seatshirts](https://printaface.com/collections/womens-seatshirts)
-  Updated: 2026-11-19T20:58:57Z
+  Updated: 2026-11-28T13:07:27Z
   Total Products: 25
 - [Women's T-Shirts](https://printaface.com/collections/womens-t-shirts)
   Updated: 2026-11-19T17:07:56Z
@@ -3163,7 +2984,7 @@
   Updated: 2026-11-19T17:07:56Z
   Total Products: 0
 - [Men's Sweatshirts](https://printaface.com/collections/mens-sweatshirts)
-  Updated: 2026-11-19T20:59:03Z
+  Updated: 2026-11-28T13:07:29Z
   Total Products: 19
 - [Men's Hoodies](https://printaface.com/collections/mens-hoodies)
   Updated: 2026-11-20T01:12:13Z
@@ -3178,8 +2999,8 @@
   Updated: 2026-11-19T17:07:56Z
   Total Products: 1
 - [Men's Bottoms](https://printaface.com/collections/mens-bottoms)
-  Updated: 2026-11-19T17:07:56Z
-  Total Products: 1
+  Updated: 2026-11-22T16:22:46Z
+  Total Products: 2
 - [Men's Swimwear and Others](https://printaface.com/collections/mens-swimwear-and-others)
   Updated: 2026-11-19T17:07:56Z
   Total Products: 0
@@ -3187,47 +3008,47 @@
   Updated: 2026-11-19T20:43:55Z
   Total Products: 4
 - [New Arrivals](https://printaface.com/collections/new-arrivals)
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 258
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 353
 - [Thanksgiving Gifts](https://printaface.com/collections/holiday-picks): Funny turkey tees, family matching shirts, and cozy fall gifts for Thanksgiving.
-  Updated: 2026-11-19T20:59:04Z
+  Updated: 2026-11-28T13:07:09Z
   Total Products: 60
 - [Eco-Friendly](https://printaface.com/collections/eco-friendly)
   Updated: 2026-11-19T17:07:57Z
   Total Products: 0
 - [Blankets](https://printaface.com/collections/blankets)
-  Updated: 2026-11-20T05:09:51Z
-  Total Products: 28
+  Updated: 2026-11-28T13:07:10Z
+  Total Products: 50
 - [Back to School](https://printaface.com/collections/back-to-school)
-  Updated: 2026-11-20T01:41:07Z
-  Total Products: 8
+  Updated: 2026-11-22T16:22:42Z
+  Total Products: 9
 - [Abstract](https://printaface.com/collections/abstract)
   Updated: 2026-11-19T17:07:57Z
   Total Products: 2
 - [Trending](https://printaface.com/collections/trending)
-  Updated: 2026-11-20T06:24:25Z
-  Total Products: 204
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 299
 - [Faith](https://printaface.com/collections/faith)
-  Updated: 2026-11-20T05:08:07Z
-  Total Products: 22
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 28
 - [Graduation](https://printaface.com/collections/graduation)
-  Updated: 2026-11-19T21:32:39Z
-  Total Products: 3
+  Updated: 2026-11-22T02:32:05Z
+  Total Products: 6
 - [Mother's Day](https://printaface.com/collections/fathers-day)
-  Updated: 2026-11-20T03:52:53Z
-  Total Products: 12
+  Updated: 2026-11-22T02:04:38Z
+  Total Products: 14
 - [Birthday](https://printaface.com/collections/birthday)
-  Updated: 2026-11-19T17:07:57Z
-  Total Products: 3
+  Updated: 2026-11-22T02:17:44Z
+  Total Products: 7
 - [Pajamas](https://printaface.com/collections/pajamas)
-  Updated: 2026-11-19T17:07:57Z
-  Total Products: 0
+  Updated: 2026-11-28T13:07:24Z
+  Total Products: 8
 - [Father's Day](https://printaface.com/collections/fathers-day-1)
-  Updated: 2026-11-20T03:52:55Z
-  Total Products: 17
+  Updated: 2026-11-28T13:07:07Z
+  Total Products: 20
 - [Travel](https://printaface.com/collections/travel)
-  Updated: 2026-11-20T04:28:27Z
-  Total Products: 3
+  Updated: 2026-11-28T13:07:08Z
+  Total Products: 4
 - [Others](https://printaface.com/collections/others)
   Updated: 2026-11-20T01:12:06Z
   Total Products: 1
@@ -3238,68 +3059,89 @@
   Updated: 2026-11-19T17:07:57Z
   Total Products: 12
 - [Faith Collection](https://printaface.com/collections/faith-collection): Christian tees, mugs, journals and stickers with grace-filled (and coffee-fueled) messages for church, Bible study and everyday faith.
-  Updated: 2026-11-19T20:59:04Z
-  Total Products: 35
+  Updated: 2026-11-28T13:07:12Z
+  Total Products: 41
 - [Funny & Trending](https://printaface.com/collections/funny-trending): Relatable, self-aware and seriously funny. Trending tees, hoodies and mugs for burnout humor, adulting, puns and main-character energy.
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 155
+  Updated: 2026-11-28T13:07:27Z
+  Total Products: 164
 - [Christmas Gifts](https://printaface.com/collections/christmas-gifts): Funny Christmas shirts, cozy holiday sweatshirts and hoodies, Christmas mugs, ornaments, totes and blankets — easy gifts and stocking stuffers for everyone on your list.
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 252
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 266
 - [Pet Parent Gifts](https://printaface.com/collections/pet-parent-gifts): Gifts for dog moms, cat dads and every proud pet parent: breed-specific tees, funny pet mugs, phone cases, totes, blankets and pet accessories.
-  Updated: 2026-11-20T06:24:26Z
+  Updated: 2026-11-28T13:07:27Z
   Total Products: 74
 - [Personalized Gifts](https://printaface.com/collections/personalized): Shop personalized gifts at Printaface — custom photo blankets, mugs, apparel, pet gifts, ornaments and more. Add your own photo, name or text to a finished
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 285
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 380
 - [Personalized Photo Blankets](https://printaface.com/collections/personalized-photo-blankets): Custom photo blankets made from your favorite pictures and names — cozy sherpa, plush velveteen and embroidered baby blankets that make heartfelt personali
-  Updated: 2026-11-20T05:08:15Z
-  Total Products: 30
-- [Personalized Mugs & Drinkware](https://printaface.com/collections/personalized-mugs-drinkware): Personalized photo mugs and custom coffee cups — add a face, pet, family photo or name to a ceramic mug for a funny or sentimental gift.
-  Updated: 2026-11-20T03:52:55Z
-  Total Products: 72
-- [Personalized Apparel](https://printaface.com/collections/personalized-apparel): Custom photo tees, sweatshirts, hats, socks, pajamas and boxers — print your own picture, face or text on apparel for every occasion.
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 55
-- [Personalized Baby & Kids Gifts](https://printaface.com/collections/personalized-baby-kids): Personalized baby bodysuits, toddler tees, birthday shirts and embroidered baby blankets — add a photo or name for a one-of-a-kind keepsake.
-  Updated: 2026-11-20T05:08:19Z
-  Total Products: 27
-- [Personalized Home Decor](https://printaface.com/collections/personalized-home-decor): Custom photo wall clocks, canvas portraits, candles and engraved cutting boards — personalized home decor made with your photos and words.
-  Updated: 2026-11-20T05:08:05Z
+  Updated: 2026-11-28T13:07:10Z
   Total Products: 52
+- [Personalized Mugs & Drinkware](https://printaface.com/collections/personalized-mugs-drinkware): Personalized photo mugs and custom coffee cups — add a face, pet, family photo or name to a ceramic mug for a funny or sentimental gift.
+  Updated: 2026-11-28T13:07:09Z
+  Total Products: 78
+- [Personalized Apparel](https://printaface.com/collections/personalized-apparel): Custom photo tees, sweatshirts, hats, socks, pajamas and boxers — print your own picture, face or text on apparel for every occasion.
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 78
+- [Personalized Baby & Kids Gifts](https://printaface.com/collections/personalized-baby-kids): Personalized baby bodysuits, toddler tees, birthday shirts and embroidered baby blankets — add a photo or name for a one-of-a-kind keepsake.
+  Updated: 2026-11-28T13:07:12Z
+  Total Products: 35
+- [Personalized Home Decor](https://printaface.com/collections/personalized-home-decor): Custom photo wall clocks, canvas portraits, candles and engraved cutting boards — personalized home decor made with your photos and words.
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 70
 - [Personalized Pet Gifts](https://printaface.com/collections/personalized-pet-gifts): Personalized pet gifts — custom dog bandanas, collars, pet bowls, pet photo blankets, mugs and phone cases featuring your pet's photo and name.
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 54
+  Updated: 2026-11-28T13:07:27Z
+  Total Products: 62
 - [Personalized Family & Couples Gifts](https://printaface.com/collections/personalized-family-couples): Personalized gifts for couples and families — custom photo blankets, pajamas, tees, mugs and keepsakes with your names, dates and pictures.
-  Updated: 2026-11-20T06:24:25Z
-  Total Products: 80
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 91
 - [Personalized Christmas Gifts](https://printaface.com/collections/personalized-christmas-gifts): Personalized Christmas gifts and ornaments — custom photo ornaments, name keepsakes and family holiday sweatshirts to make the season personal.
-  Updated: 2026-11-20T06:24:26Z
-  Total Products: 199
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 213
 - [Personalized Jewelry](https://printaface.com/collections/personalized-jewelry): Engraved personalized jewelry — name bar necklaces, heart pendants and bracelets custom engraved with names, initials or dates.
   Updated: 2026-11-19T17:07:58Z
   Total Products: 5
 - [Personalized Phone Cases & Tech](https://printaface.com/collections/personalized-phone-cases-tech): Custom photo phone cases, AirPods cases and mouse pads — protect your devices with your own picture, pet or name.
-  Updated: 2026-11-20T03:50:04Z
-  Total Products: 12
+  Updated: 2026-11-22T16:22:33Z
+  Total Products: 14
 - [Personalized Journals & Notebooks](https://printaface.com/collections/personalized-journals): Custom photo journals and personalized notebooks — add your picture or name to a hardcover journal or spiral notebook.
   Updated: 2026-11-20T01:41:06Z
   Total Products: 5
 - [Personalized Gifts for Mom](https://printaface.com/collections/personalized-for-mom): Make Mom smile with a gift made from your own photos and words. Photo tees, engraved jewelry, family mugs and cozy blankets, printed on demand just for her.
-  Updated: 2026-11-20T03:52:53Z
-  Total Products: 38
+  Updated: 2026-11-22T03:59:59Z
+  Total Products: 43
 - [Personalized Gifts for Dad](https://printaface.com/collections/personalized-for-dad): Gifts Dad will actually use: custom photo mugs, milestone caps, engraved cutting boards and funny face tees, all made with your pictures.
-  Updated: 2026-11-20T03:52:54Z
-  Total Products: 38
+  Updated: 2026-11-28T13:07:07Z
+  Total Products: 41
 - [Personalized Couples Gifts](https://printaface.com/collections/personalized-couples): Celebrate your love with gifts made from your photos together: matching photo pajamas, couple tees, heart blankets, keepsake ornaments and cheeky photo underwear.
-  Updated: 2026-11-20T06:24:25Z
-  Total Products: 46
+  Updated: 2026-11-28T13:07:10Z
+  Total Products: 55
 - [Personalized Christmas Ornaments](https://printaface.com/collections/personalized-christmas-ornaments): Hang a memory on the tree. Ceramic keepsake ornaments printed with your photo, names and the year, a gift they'll unpack every Christmas.
-  Updated: 2026-11-20T05:08:17Z
-  Total Products: 22
+  Updated: 2026-11-28T13:07:13Z
+  Total Products: 29
 - [Personalized Teacher Gifts](https://printaface.com/collections/personalized-teacher-gifts): Personalized teacher gifts - custom photo mugs and name journals for teacher appreciation, end-of-year and back-to-school thank yous.
-  Updated: 2026-11-20T01:41:07Z
+  Updated: 2026-11-22T16:22:29Z
+  Total Products: 7
+- [Personalized Stockings](https://printaface.com/collections/personalized-stockings): Custom photo Christmas stockings, personalized with a picture you upload.
+  Updated: 2026-11-28T13:07:12Z
+  Total Products: 7
+- [Personalized Pillows](https://printaface.com/collections/personalized-pillows): Custom photo throw pillows, personalized with a picture you upload.
+  Updated: 2026-11-28T13:07:29Z
+  Total Products: 18
+- [Memorial & Remembrance Gifts](https://printaface.com/collections/memorial-remembrance-gifts): Memorial and remembrance gifts to honor someone you love, including personalized photo keepsakes.
+  Updated: 2026-11-22T04:00:00Z
+  Total Products: 10
+- [Car Accessories](https://printaface.com/collections/car-accessories): Personalized photo car accessories, from coasters and magnets to air fresheners.
+  Updated: 2026-11-22T03:48:29Z
   Total Products: 4
+- [Gifts for Grandpa](https://printaface.com/collections/gifts-for-grandpa): Personalized photo gifts for grandpa, from blankets and mugs to keepsakes featuring his grandkids.
+  Updated: 2026-11-28T13:07:07Z
+  Total Products: 5
+- [Gifts for Friends & Besties](https://printaface.com/collections/gifts-for-friends-besties): Personalized photo gifts for best friends and besties.
+  Updated: 2026-11-22T04:00:17Z
+  Total Products: 11
+- [Military & First Responder Gifts](https://printaface.com/collections/military-first-responder-gifts): Personalized photo gifts for military families, firefighters, police officers, and first responders.
+  Updated: 2026-11-22T16:22:31Z
+  Total Products: 7
 
 ## Blogs
 
@@ -3456,7 +3298,7 @@
     Updated: 2026-11-13T00:08:49Z
     Author: Sachi
   - [Ten Creative Custom Print Ideas for Unforgettable Birthdays](https://printaface.com/blogs/news/ten-creative-custom-print-ideas-for-unforgettable-birthdays): Ten Creative Custom Print Ideas for Unforgettable Birthdays
-    Updated: 2026-11-14T00:27:10Z
+    Updated: 2026-11-22T02:18:32Z
     Author: Sachi
   - [Custom Face Prints in the 21st Century Gifting Landscape](https://printaface.com/blogs/news/custom-face-prints-in-the-21st-century-gifting-landscape): Custom Face Prints in the 21st Century Gifting Landscape
     Updated: 2026-11-18T00:05:22Z
@@ -3465,7 +3307,16 @@
     Updated: 2026-11-20T00:06:47Z
     Author: Sachi
   - [Six Persuasive Reasons to Opt for Custom Face Printed Gifts](https://printaface.com/blogs/news/six-persuasive-reasons-to-opt-for-custom-face-printed-gifts): Six Persuasive Reasons to Opt for Custom Face Printed Gifts
-    Updated: 2026-11-21T00:26:46Z
+    Updated: 2026-11-22T02:17:59Z
+    Author: Sachi
+  - [Answering Your Burning Questions About Custom Print Gifts](https://printaface.com/blogs/news/answering-your-burning-questions-about-custom-print-gifts): Answering Your Burning Questions About Custom Print Gifts
+    Updated: 2026-11-25T00:05:41Z
+    Author: Sachi
+  - [How Custom Printing Enhances the Art of Gifting for Birthdays](https://printaface.com/blogs/news/how-custom-printing-enhances-the-art-of-gifting-for-birthdays): How Custom Printing Enhances the Art of Gifting for Birthdays
+    Updated: 2026-11-27T00:06:27Z
+    Author: Sachi
+  - [Solve Unique Gifting Dilemmas with Custom Print on Demand Solutions](https://printaface.com/blogs/news/solve-unique-gifting-dilemmas-with-custom-print-on-demand-solutions): Solve Unique Gifting Dilemmas with Custom Print on Demand Solutions
+    Updated: 2026-11-28T00:25:27Z
     Author: Sachi
 
 ## Store Pages
