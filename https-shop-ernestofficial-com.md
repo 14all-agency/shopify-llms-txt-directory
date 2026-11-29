@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-21T15:47:11Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-21T00:18:16.850Z
+- Updated At: 2026-11-29T00:20:42.820Z
 
 ## Products
 
@@ -233,7 +233,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Cadillac Flowers Tee](https://shop.ernestofficial.com/products/cadillac-flowers-tee): Black unisex tee Cadillac with roses graphic on the front 100% Cotton
-  Updated: 2026-10-25T00:27:54Z
+  Updated: 2026-11-23T18:39:20Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -542,14 +542,14 @@
     Availability: Not Available
     Price: $45.00 USD
 - [Enamel Pin Set](https://shop.ernestofficial.com/products/enamel-pin-set): Set of two enamel pins
-  Updated: 2026-10-05T14:01:18Z
+  Updated: 2026-11-24T00:25:15Z
   Vendor: ERNEST Official Store
   Product Type: Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERN-PIN-SET-OF-2-AO_07f9c025-9f10-4b0b-a6fe-4e42d3bf056f.png?v=1762283373
   Price: $10.00 USD
 - [2026 Tour Photo Tee](https://shop.ernestofficial.com/products/2026-tour-photo-tee): Live From The South graphic on the front 2026 tour cities on the back Unisex tee in Black 100% Cotton
-  Updated: 2026-10-16T10:43:56Z
+  Updated: 2026-11-25T05:41:07Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -570,7 +570,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Silhouette Tee](https://shop.ernestofficial.com/products/silhouette-tee): Silhouette graphic of Ernest on the front Unisex tee in Navy 100% cotton
-  Updated: 2026-10-15T15:03:24Z
+  Updated: 2026-11-28T23:36:36Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -591,7 +591,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Wolf Moon Tee](https://shop.ernestofficial.com/products/wolf-moon-tee): Live From The South graphic on the front Wolf howlin' at the moon graphic on the back Unisex tee in Charcoal
-  Updated: 2026-10-20T18:19:27Z
+  Updated: 2026-11-23T17:30:15Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -619,7 +619,7 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/SOUTHERNHAT.png?v=1768249249
   Price: $40.00 USD
 - [Flags Patch Hat](https://shop.ernestofficial.com/products/flags-patch-hat): USA and Tennessee flags with Live From The South on the front Mid Profile Baseball Cap with patch sewn on the front in Navy/White
-  Updated: 2026-10-05T14:01:22Z
+  Updated: 2026-11-28T03:08:16Z
   Vendor: ERNEST Official Store
   Product Type: Hat
   Availability: Available
@@ -633,7 +633,7 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERNKOOZIE.png?v=1768249651
   Price: $5.00 USD
 - [Flower Shops Vinyl](https://shop.ernestofficial.com/products/flower-shops-vinyl): 11-track debut record FLOWER SHOPS, from Ernest Option of Coke bottle vinyl or clear vinyl
-  Updated: 2026-10-31T08:50:16Z
+  Updated: 2026-11-24T14:25:51Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
@@ -645,7 +645,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Ernest & The Fellas Unplugged](https://shop.ernestofficial.com/products/ernest-the-fellas-unplugged): Live performance audio from the Salvage Sessions and Circle Sessions in a limited double-sided vinyl, Ernest & The Fellas Unplugged
-  Updated: 2026-10-05T14:01:24Z
+  Updated: 2026-11-23T18:25:46Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
@@ -814,7 +814,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Oval Sticker](https://shop.ernestofficial.com/products/oval-sticker): Black oval sticker with red 'ERNEST' logo featuring an eagle and American flag
-  Updated: 2026-10-05T14:01:29Z
+  Updated: 2026-11-23T16:45:59Z
   Vendor: ERNEST Official Store
   Product Type: Sticker
   Availability: Available
@@ -835,28 +835,28 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Legalize-Country-Music-Hat.png?v=1773768254
   Price: $40.00 USD
 - [Deep Blue CD](https://shop.ernestofficial.com/products/deep-blue-cd): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-10-05T14:01:32Z
+  Updated: 2026-11-27T16:13:19Z
   Vendor: ERNEST Official Store
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-CD.png?v=1773857892
   Price: $13.98 USD
 - [Deep Blue Vinyl](https://shop.ernestofficial.com/products/deep-blue-vinyl): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Gatefold jacket with inner sleeve Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-11-15T01:02:58Z
+  Updated: 2026-11-23T16:42:17Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-Vinyl_1b275325-9b0f-40bb-957e-9b5a2bbf4df0.png?v=1774626970
   Price: $39.98 USD
 - [Deep Blue Vinyl (Signed)](https://shop.ernestofficial.com/products/deep-blue-vinyl-signed): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Inner sleeve SIGNED by Ernest Gatefold jacket Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-11-17T18:35:28Z
+  Updated: 2026-11-24T14:25:51Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-Signed.png?v=1774626985
   Price: $45.98 USD
 - [It Ain't That Deep Tee](https://shop.ernestofficial.com/products/it-aint-that-deep-tee): Life isn't fair out in the Deep Blue Unisex tee in Indigo Blue 100% USA cotton
-  Updated: 2026-10-11T17:29:24Z
+  Updated: 2026-11-24T00:25:06Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -883,31 +883,31 @@
 ## Collections
 
 - [Home page](https://shop.ernestofficial.com/collections/frontpage)
-  Updated: 2026-10-28T11:21:10Z
+  Updated: 2026-11-24T12:23:31Z
   Total Products: 12
 - [Apparel](https://shop.ernestofficial.com/collections/apparel)
-  Updated: 2026-11-17T12:22:41Z
+  Updated: 2026-11-25T12:23:44Z
   Total Products: 38
 - [Accessories](https://shop.ernestofficial.com/collections/accessories)
-  Updated: 2026-10-28T20:17:29Z
+  Updated: 2026-11-24T12:23:31Z
   Total Products: 12
 - [Hats](https://shop.ernestofficial.com/collections/hats)
-  Updated: 2026-10-28T20:17:29Z
+  Updated: 2026-11-24T12:23:31Z
   Total Products: 11
 - [Music](https://shop.ernestofficial.com/collections/music)
-  Updated: 2026-11-18T12:24:04Z
+  Updated: 2026-11-28T12:26:03Z
   Total Products: 7
 - [All](https://shop.ernestofficial.com/collections/all)
-  Updated: 2026-11-18T12:24:04Z
+  Updated: 2026-11-28T12:26:03Z
   Total Products: 63
 - [Live From The South Tour](https://shop.ernestofficial.com/collections/live-from-the-south-tour)
-  Updated: 2026-10-12T11:25:14Z
+  Updated: 2026-11-25T12:23:44Z
   Total Products: 7
 - [Deep Blue](https://shop.ernestofficial.com/collections/deep-blue)
-  Updated: 2026-11-18T12:24:04Z
+  Updated: 2026-11-28T12:26:03Z
   Total Products: 8
 - [Summer ](https://shop.ernestofficial.com/collections/summer-)
-  Updated: 2026-11-17T12:22:41Z
+  Updated: 2026-11-25T12:23:44Z
   Total Products: 38
 
 ## Store Pages
