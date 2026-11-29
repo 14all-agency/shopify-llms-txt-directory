@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-04-16T17:42:50Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T00:28:03.716Z
+- Updated At: 2026-11-29T00:34:07.926Z
 
 ## Products
 
@@ -119,7 +119,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_Tote.png?v=1750258314
   Price: $25.00 USD
 - [flower, moon, star tour tee](https://www.yungkai.com/products/flower-moon-star-tour-tee): 100% US heavyweight cotton t-shirt in powder blue Size Chart Size Chest Width (in) Body Length (in) S 18 26 1/2 M 20 28 1/2 L 22 30 1/2 XL 24 31 1/2 2XL 26 32 1/2
-  Updated: 2026-11-21T11:55:57Z
+  Updated: 2026-11-24T06:13:42Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -140,7 +140,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [cosmic tee](https://www.yungkai.com/products/cosmic-tee): 100% ringspun cotton, garment-dyed t-shirt in pepper. Pre-shrunk. Size Chart Size Chest Width (in) Body Length (in) S 18 1/4 26 1/2 M 20 1/4 28 L 22 29 1/2 XL 24 30 3/4 2XL 26 31 1/2
-  Updated: 2026-11-21T11:55:57Z
+  Updated: 2026-11-28T07:35:26Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -161,7 +161,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [stay with the ocean tour crewneck](https://www.yungkai.com/products/stay-with-the-ocean-tour-crewneck): 80% cotton, 20% recycled polyester crewneck sweatshirt in navy Size Chart Size Chest Width (in) Body Length (in) XS 18 26 S 20 27 M 22 28 L 24 29 XL 26 30 2XL 28 31
-  Updated: 2026-11-21T11:55:57Z
+  Updated: 2026-11-27T18:20:05Z
   Vendor: yung kai
   Product Type: Crewneck
   Availability: Available
@@ -185,7 +185,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $60.00 USD
 - [stay with the ocean tour tee - navy](https://www.yungkai.com/products/stay-with-the-ocean-tour-tee-navy): 100% US heavyweight cotton, pigment-dyed t-shirt in navy blue Size Chart Size Chest Width (in) Body Length (in) XS 18 1/2 25 S 20 1/2 26 M 22 1/2 27 L 24 1/2 28 XL 26 1/2 29 2XL 28 1/2 30
-  Updated: 2026-11-21T11:55:59Z
+  Updated: 2026-11-26T16:43:55Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -209,7 +209,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $25.00 USD
 - [stay with the ocean tour tee - white](https://www.yungkai.com/products/stay-with-the-ocean-tour-tee-white): 100% US heavyweight cotton, pigment-dyed t-shirt in white Size Chart Size Chest Width (in) Body Length (in) XS 18 1/2 25 S 20 1/2 26 M 22 1/2 27 L 24 1/2 28 XL 26 1/2 29 2XL 28 1/2 30
-  Updated: 2026-11-20T15:25:51Z
+  Updated: 2026-11-24T04:24:26Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -281,21 +281,21 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
 - [sketch tote](https://www.yungkai.com/products/sketch-tote): 100% cotton tote bag in natural
-  Updated: 2026-11-21T11:55:58Z
+  Updated: 2026-11-27T21:12:42Z
   Vendor: yung kai
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_0001_166983_1_307131_d.png?v=1771442545
   Price: $30.00 USD
 - [embroidered flower hat](https://www.yungkai.com/products/embroidered-flower-hat): 100% cotton twill baseball cap in navy with embroidered design
-  Updated: 2026-11-20T17:48:36Z
+  Updated: 2026-11-28T17:35:07Z
   Vendor: yung kai
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_0004_166925_1_307040_d.png?v=1771449012
   Price: $35.00 USD
 - [logo tee](https://www.yungkai.com/products/logo-tee): 100% combed cotton t-shirt in cream with logo print Size Chart Size Chest Width (in) Body Length (in) M 22 27 1/4 L 23 1/2 28 1/4 XL 25 29 1/4 2XL 26 3/4 30 1/4
-  Updated: 2026-11-20T17:48:36Z
+  Updated: 2026-11-23T18:02:17Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -320,7 +320,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKITourPoster.png?v=1776793471
   Price: $20.00 USD
 - [build your own yung kai bundle](https://www.yungkai.com/products/build-your-own-bundle): build a bundle and save on your faves – buy 1, get 10% off buy 2, get 20% off buy 3, get 30% off buy 4, get 40% off
-  Updated: 2026-11-19T15:31:24Z
+  Updated: 2026-11-28T17:38:35Z
   Vendor: yung kai
   Product Type: 
   Availability: Available
@@ -341,16 +341,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://www.yungkai.com/collections/frontpage)
-  Updated: 2026-11-21T12:17:55Z
+  Updated: 2026-11-28T12:26:43Z
   Total Products: 19
 - [apparel](https://www.yungkai.com/collections/apparel)
-  Updated: 2026-11-21T12:17:55Z
+  Updated: 2026-11-28T12:26:43Z
   Total Products: 11
 - [accessories](https://www.yungkai.com/collections/accessories)
-  Updated: 2026-11-21T12:17:55Z
+  Updated: 2026-11-28T12:26:43Z
   Total Products: 6
 - [all](https://www.yungkai.com/collections/all)
-  Updated: 2026-11-21T12:17:55Z
+  Updated: 2026-11-28T12:26:43Z
   Total Products: 21
 - [music](https://www.yungkai.com/collections/music)
   Updated: 2026-11-21T12:17:55Z
@@ -359,10 +359,10 @@ your agent can transact everywhere.
   Updated: 2026-07-08T20:31:48Z
   Total Products: 0
 - [2026 Tour Merch](https://www.yungkai.com/collections/2026-tour-merch)
-  Updated: 2026-11-21T12:17:55Z
+  Updated: 2026-11-28T12:26:43Z
   Total Products: 10
 - [](https://www.yungkai.com/collections/)
-  Updated: 2026-11-21T12:17:55Z
+  Updated: 2026-11-28T12:26:43Z
   Total Products: 4
 - [Build Your Own Bundle](https://www.yungkai.com/collections/build-your-own-bundle)
   Updated: 2026-11-19T15:32:36Z
