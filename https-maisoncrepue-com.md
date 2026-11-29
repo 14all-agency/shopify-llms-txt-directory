@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-08-12T13:05:00Z
 - Contact Email: chicetbio@maisoncrepue.com
-- Updated At: 2026-11-21T01:03:55.687Z
+- Updated At: 2026-11-29T00:58:21.777Z
 
 ## Products
 
@@ -238,7 +238,7 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/Le_pouvoir_des_huiles_naturelles_Maison_Crepue_page_01.png?v=1793181288
   Price: 9,99 € EUR
 - [Sac Bandoulière Femme Téléphone Cuir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270): Livraison prévue entre 20 et 30 jours.
-  Updated: 2026-11-06T23:36:33Z
+  Updated: 2026-11-27T13:00:19Z
   Vendor: Maison Crepue
   Product Type: Sac
   Availability: Available
@@ -246,99 +246,99 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   - [Sac pour téléphone / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953540939)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01ImIizs2EtN9YXW6bX__2217469648802-0-cib.jpg?v=1793964991
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Ensemble de sacs à bandoulière / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953573707)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01XWdinC2EtN9XS7iRI__2217469648802-0-cib.jpg?v=1793964991
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Mini porte-monnaie rond / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953606475)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01TIp66B2EtN9OmLew1__2217469648802-0-cib.jpg?v=1793964991
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
   - [Sac pour téléphone / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953639243)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01DOsMwj2EtN9WLrYd1__2217469648802-0-cib.jpg?v=1793964992
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Mini porte-monnaie rond / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953672011)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01LzJcyD2EtN9XYkqmT__2217469648802-0-cib.jpg?v=1793964991
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
   - [Ensemble de sacs à bandoulière / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953704779)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN019cFshl1WajuG1kDFI__2200742872805-0-cib.jpg?v=1793964991
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Ensemble de sacs à bandoulière / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953737547)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01gtlQ5T2EtN9UMUqml__2217469648802-0-cib.jpg?v=1793964992
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Sac pour téléphone / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953770315)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01zL4Kak2EtN9X5XckT__2217469648802-0-cib.jpg?v=1793964991
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Mini porte-monnaie rond / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953803083)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN018LP8ka2EtN9YKgYmL__2217469648802-0-cib.jpg?v=1793964992
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
   - [Ensemble de sacs à bandoulière / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953835851)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01APidn32EtN9YXZBvG__2217469648802-0-cib.jpg?v=1793964992
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Mini porte-monnaie rond / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953868619)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01xMTtbi1wrqmq0IYu9__3841116362-0-cib.jpg?v=1793964991
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
   - [Sac pour téléphone / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953901387)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN014Qg1nU2EtN9WAloiD__2217469648802-0-cib.jpg?v=1793964991
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Sac pour téléphone / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953934155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN019CpUHU2EtN9TF2mBS__2217469648802-0-cib.jpg?v=1793964991
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Ensemble de sacs à bandoulière / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953966923)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01UGC7VU1Waju6lvOAe__2200742872805-0-cib.jpg?v=1793964991
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Ensemble de sacs à bandoulière / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953999691)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01i4pW552EtN9YKhphf__2217469648802-0-cib_a808289e-0b95-4ad1-b193-a7da8372d00d.jpg?v=1793964991
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Sac pour téléphone / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954032459)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01Lw1KVA2EtN9Z6mTKN__2217469648802-0-cib.jpg?v=1793964991
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Ensemble de sacs à bandoulière / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954065227)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01QwlDDE2EtN9Z6ljeW__2217469648802-0-cib.jpg?v=1793964991
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Sac pour téléphone / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954097995)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01mqskWX2EtN9U1rGSJ__2217469648802-0-cib.jpg?v=1793964991
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Mini porte-monnaie rond / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954130763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01mbDT2f2EtN9WAlLXW__2217469648802-0-cib.jpg?v=1793964991
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
   - [Mini porte-monnaie rond / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954163531)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01SvUlHd2EtN9X5V4hS__2217469648802-0-cib.jpg?v=1793964991
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
   - [Ensemble de sacs à bandoulière / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954196299)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01WbeYoV2EtN9WLslSk__2217469648802-0-cib.jpg?v=1793964992
-    Price: 28,40 € EUR
+    Price: 28,89 € EUR
   - [Sac pour téléphone / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954229067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01yNP0CJ2EtN9Z6l8D2__2217469648802-0-cib.jpg?v=1793964992
-    Price: 21,95 € EUR
+    Price: 22,33 € EUR
   - [Mini porte-monnaie rond / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954261835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01WNuRTA1wrqmoZUNTx__3841116362-0-cib.jpg?v=1793964991
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
   - [Mini porte-monnaie rond / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954294603)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN013bx0Ml2EtN9X5WLoM__2217469648802-0-cib.jpg?v=1793964991
-    Price: 7,75 € EUR
+    Price: 7,89 € EUR
 - [Pack Fête des célibataires  – baume pousse et volume ,spray hydratant et appareil de massage](https://maisoncrepue.com/products/pack-fete-des-celibataires-11-novembre): Le 11 novembre, prenez un moment pour vousDécouvrez le pack Fête des célibataires Maison Crépue : trois essentiels réunis à 20 €, pour vous faire plaisir ou offrir une attention.Votre pack comprend Un baume de 250 ml Un spray de 100 ml Un appareil de massage Édition limitée à 10 packs, dans la limite des stocks disponibles.Les trois articles sont inclus dans le prix du pack.
   Updated: 2026-11-11T15:31:36Z
   Vendor: Maison Crépue
@@ -367,12 +367,12 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/6.jpg?v=1794699419
   Price: 18,89 € EUR
-- [Shampoing solide à la fleur de tilleul et à l’extrait de bouleau nordique](https://maisoncrepue.com/products/solid-linden-flower-shampoo-with-nordic-birch-extract): Doux pour vos cheveux et pour l'environnement. Le concentré de shampoing solide durera plus longtemps, tandis que l'emballage est en aluminium recyclé. Le shampoing richement moussant protège et revitalise, adoucissant et hydratant le cuir chevelu ainsi que les cheveux. L'extrait de bouleau nordique biologique stimule la circulation sanguine du cuir chevelu et renforce les racines, accélérant ainsi la croissance naturelle des cheveux. Le shampoing est idéal pour les femmes, les hommes et les enfants pour un usage quotidien, et convient également aux cuirs chevelus sensibles et délicats. L'extrait de bouleau nordique, le beurre de cacao et les inflorescences d'herbes séchées créent un trio puissant qui non seulement nettoie, mais rend également les cheveux plus vifs et plus volumineux, sans oublier le parfum doux et miellé qui ajoute des notes sucrées à votre journée. Les fleurs de tilleul séchées ont un effet antioxydant et anti-inflammatoire sur la peau. Le beurre de cacao contient de nombreux acides gras essentiels qui contribuent à améliorer la fonction protectrice de la peau. La Pro-Vitamine B5 ajoute une élasticité saine et de la brillance aux cheveux et améliore la structure des cheveux traités. Ingrédients : Sodium Coco-Sulfate, Cetearyl Alcohol, Glyceryl Stearate, Parfum, Theobroma Cacao (Cocoa) Seed Butter, Betula Alba (Birch) Leaf Extract*, Polyquaternium-7, Aqua, Panthenol, Distearoylethyl Dimonium Chloride, Alcohol, Tilia Cordata (Linden) Flower, Glycerin, Hexyl Cinnamal, Geraniol. *Ingrédient Biologique Certifié COSMOS Ingrédients d'origine naturelle : 96,5%. La liste des ingrédients peut être modifiée. Veuillez consulter l'emballage pour la liste des ingrédients la plus récente et la plus précise. sans parabène / sans SLS / sans silicone / vegan / sans cruauté / fabriqué à la main / ingrédients minimalistes
-  Updated: 2026-11-15T11:37:04Z
+- [Shampoing solide à la fleur de tilleul et à l’extrait de bouleau nordique - Maison Crepue](https://maisoncrepue.com/products/solid-linden-flower-shampoo-with-nordic-birch-extract): Doux pour vos cheveux et pour l'environnement. Le concentré de shampoing solide durera plus longtemps, tandis que l'emballage est en aluminium recyclé. Le shampoing richement moussant protège et revitalise, adoucissant et hydratant le cuir chevelu ainsi que les cheveux. L'extrait de bouleau nordique biologique stimule la circulation sanguine du cuir chevelu et renforce les racines, accélérant ainsi la croissance naturelle des cheveux. Le shampoing est idéal pour les femmes, les hommes et les enfants pour un usage quotidien, et convient également aux cuirs chevelus sensibles et délicats. L'extrait de bouleau nordique, le beurre de cacao et les inflorescences d'herbes séchées créent un trio puissant qui non seulement nettoie, mais rend également les cheveux plus vifs et plus volumineux, sans oublier le parfum doux et miellé qui ajoute des notes sucrées à votre journée. Les fleurs de tilleul séchées ont un effet antioxydant et anti-inflammatoire sur la peau. Le beurre de cacao contient de nombreux acides gras essentiels qui contribuent à améliorer la fonction protectrice de la peau. La Pro-Vitamine B5 ajoute une élasticité saine et de la brillance aux cheveux et améliore la structure des cheveux traités. Ingrédients : Sodium Coco-Sulfate, Cetearyl Alcohol, Glyceryl Stearate, Parfum, Theobroma Cacao (Cocoa) Seed Butter, Betula Alba (Birch) Leaf Extract*, Polyquaternium-7, Aqua, Panthenol, Distearoylethyl Dimonium Chloride, Alcohol, Tilia Cordata (Linden) Flower, Glycerin, Hexyl Cinnamal, Geraniol. *Ingrédient Biologique Certifié COSMOS Ingrédients d'origine naturelle : 96,5%. La liste des ingrédients peut être modifiée. Veuillez consulter l'emballage pour la liste des ingrédients la plus récente et la plus précise. sans parabène / sans SLS / sans silicone / vegan / sans cruauté / fabriqué à la main / ingrédients minimalistes - Maison Crepue
+  Updated: 2026-11-21T23:38:21Z
   Vendor: Magrada Organic Cosmetics
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/7-1.jpg?v=1794699420
+  Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/7-1.jpg?v=1795304282
   Price: 18,89 € EUR
 - [Coffret de soins capillaires au romarin](https://maisoncrepue.com/products/hair-care-set-rosemary): L'ensemble de soins capillaires comprend un shampooing naturel au romarin qui favorise la croissance des cheveux et apaise le cuir chevelu, et un après-shampooing au romarin, qui contient beaucoup d'acides gras utiles. Le shampooing naturel au romarin contient des tensioactifs doux qui forment une mousse crémeuse et sont doux pour la peau. La pro-vitamine B5, qui fortifie les cheveux, aide à réduire les dommages capillaires et les pointes cassées. Les après-shampooings naturels Nurme sont riches en acides gras bénéfiques et possèdent des propriétés hydratantes et lissantes. L'après-shampooing forme une couche protectrice sur les follicules pileux. L'huile essentielle de romarin favorise la croissance des cheveux, aide à soulager les problèmes de cuir chevelu sec et de pellicules, et a un effet apaisant sur les démangeaisons du cuir chevelu. APPLICATION : Lavez vos cheveux avec le shampooing, répétez le lavage si nécessaire. Appliquez une petite quantité d'après-shampooing et laissez agir 1 à 2 minutes. Il peut également être massé sur le cuir chevelu pour l'hydrater. Rincez abondamment à l'eau. L'après-shampooing Nurme est assez épais et vous n'en avez pas besoin de beaucoup. Lorsque la bouteille est vide au dernier tiers, nous recommandons d'ajouter un peu d'eau pour faciliter l'utilisation. 0 % de SLS (Sodium Lauryl Sulfate) et de SLES (Sodium Lauryl Ether Sulfate) 0 % de parabènes Nurme est une marque de cosmétiques originaire d'Estonie. Nurme valorise le bien-être physique et spirituel ainsi que l'harmonie avec la nature. Nurme ne fait aucun compromis sur les ingrédients et la qualité. Chaque savon, crème, shampooing, huile – tous les produits de la gamme sont fabriqués à la main, en utilisant uniquement les meilleures matières premières. Les cosmétiques Nurme sont sans cruauté animale et composés à 100 % d'ingrédients naturels.
   Updated: 2026-11-15T11:37:05Z
@@ -395,7 +395,7 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   Updated: 2026-11-15T01:14:06Z
   Total Products: 9
 - [Gamme capillaire miracle pouss pouss](https://maisoncrepue.com/collections/womens-casual-wear-example-products): Découvrez la gamme capillaire Pouss Pouss : baume, huile et spray démêlant pour accompagner votre routine de soins des cheveux crépus et bouclés.
-  Updated: 2026-11-14T11:07:57Z
+  Updated: 2026-11-27T14:30:04Z
   Total Products: 9
 - [MODE](https://maisoncrepue.com/collections/mode): Explorez l’univers mode de Maison Crépue. Découvrez notre sélection et trouvez les pièces qui accompagnent votre style au quotidien.
   Updated: 2026-11-14T11:07:57Z
@@ -407,7 +407,7 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   Updated: 2026-11-14T11:07:57Z
   Total Products: 3
 - [Sacs à main](https://maisoncrepue.com/collections/accessoires): - Maison Crepue
-  Updated: 2026-11-14T11:07:57Z
+  Updated: 2026-11-27T14:30:04Z
   Total Products: 4
 - [ACCESSOIRES](https://maisoncrepue.com/collections/accessoires-1): - Maison Crepue
   Updated: 2026-11-14T11:07:57Z
@@ -768,6 +768,10 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
     Updated: 2026-11-11T19:32:31Z
     Author: Maison Crépue
     Tags: actifs cosmétiques, crème visage, hydratation, niacinamide, sérum
+  - [Acide hyaluronique ou huile : que choisir si la peau tiraille ?](https://maisoncrepue.com/blogs/actualites/acide-hyaluronique-huile-vegetale-peau-tiraille): Acide hyaluronique ou huile : que choisir si la peau tiraille ?
+    Updated: 2026-11-25T06:30:01Z
+    Author: Maison Crépue
+    Tags: acide hyaluronique, cosmétiques maison, huiles végétales, hydratation, peau sèche
   - [Nouveaux actifs : comment éviter d’irriter sa peau ?](https://maisoncrepue.com/blogs/actualites/introduire-actifs-routine-sans-irriter-peau): Nouveaux actifs : comment éviter d’irriter sa peau ?
     Updated: 2026-11-11T20:12:09Z
     Author: Maison Crépue
@@ -808,6 +812,18 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
     Author: User
   - [Comment Choisir la Bonne Routine Capillaire pour l'Hiver](https://maisoncrepue.com/blogs/actualites/comment-choisir-la-bonne-routine-capillaire-pour-lhiver): Comment Choisir la Bonne Routine Capillaire pour l'Hiver
     Updated: 2026-11-18T08:02:30Z
+    Author: User
+  - [Comprendre les Besoins des Cheveux Crépus en Été](https://maisoncrepue.com/blogs/actualites/comprendre-les-besoins-des-cheveux-crepus-en-ete): Comprendre les Besoins des Cheveux Crépus en Été
+    Updated: 2026-11-21T08:00:40Z
+    Author: User
+  - [Démystifier les Soins Naturels pour Cheveux Crépus](https://maisoncrepue.com/blogs/actualites/demystifier-les-soins-naturels-pour-cheveux-crepus): Démystifier les Soins Naturels pour Cheveux Crépus
+    Updated: 2026-11-23T08:02:10Z
+    Author: User
+  - [Ingrédients à Éviter Absolument pour des Cheveux en Santé](https://maisoncrepue.com/blogs/actualites/ingredients-a-eviter-absolument-pour-des-cheveux-en-sante): Ingrédients à Éviter Absolument pour des Cheveux en Santé
+    Updated: 2026-11-25T08:02:08Z
+    Author: User
+  - [Histoire et Influence des Coiffures Avant-gardistes](https://maisoncrepue.com/blogs/actualites/histoire-et-influence-des-coiffures-avant-gardistes): Histoire et Influence des Coiffures Avant-gardistes
+    Updated: 2026-11-28T08:00:57Z
     Author: User
 
 ## Store Pages
