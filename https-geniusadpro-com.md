@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2025-03-14T23:38:05Z
 - Contact Email: support@geniusadvertisingagency.com
-- Updated At: 2026-11-22T00:35:09.632Z
+- Updated At: 2026-11-29T00:37:55.404Z
 
 ## Products
 
 - [Google Ads Management for Leads & Sales | Genius Ad Pro](https://geniusadpro.com/products/google-ads-campaign-setup-management): Get senior Google Ads management for Search, Shopping, Performance Max, and YouTube. We set up tracking, optimize campaigns, and report on leads and sales.
-  Updated: 2026-11-14T19:26:18Z
+  Updated: 2026-11-25T07:14:20Z
   Vendor: Genius Ad Pro
   Product Type: 
   Availability: Available
@@ -623,6 +623,10 @@
     Updated: 2026-11-20T16:13:52Z
     Author: Genius Ad Pro
     Tags: Google Ads, Paid Search, Search Intent
+  - [SEO Page Titles: Help Customers Choose the Right Page](https://geniusadpro.com/blogs/news/seo-page-titles): SEO Page Titles: Help Customers Choose the Right Page
+    Updated: 2026-11-27T16:48:01Z
+    Author: Genius Ad Pro
+    Tags: On-Page SEO, Page Titles, SEO
 
 ## Store Pages
 
