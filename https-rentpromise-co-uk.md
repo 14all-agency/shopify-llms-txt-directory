@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-10-06T14:11:41Z
 - Contact Email: enquiries@rentpromise.co.uk
-- Updated At: 2026-11-22T00:55:58.549Z
+- Updated At: 2026-11-29T00:59:24.802Z
 
 ## Collections
 
@@ -307,6 +307,18 @@
     Updated: 2026-11-20T09:05:38Z
     Author: RentPromise Team
     Tags:  rent for landlords,  rent scheme,  rent social housing investmen,  rent solutions,  rent uk, hands-off property, housing, housing association lease , management, no void social housing , property leasing, rent, social housing  uk, social housing  with guarantee, social housing lease , social housing management, specialist supported housing , supported living, supported living , supported living   r
+  - [How Exempt Accommodation  Secures Long-Term Gains for UK Landlords](https://rentpromise.co.uk/blogs/news/how-exempt-accommodation--secures-long-term-gains-for-uk-landlords): How Exempt Accommodation  Secures Long-Term Gains for UK Landlords
+    Updated: 2026-11-23T09:08:00Z
+    Author: RentPromise Team
+    Tags: exempt accommodation,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off property solutions, housing, housing association lease , long-term  strategy, management, no void social housing , rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living, supported living , supported living   r
+  - [Exploring the Pros and Cons of Social Housing HMO  UK](https://rentpromise.co.uk/blogs/news/exploring-the-pros-and-cons-of-social-housing-hmo--uk): Exploring the Pros and Cons of Social Housing HMO  UK
+    Updated: 2026-11-25T09:05:53Z
+    Author: RentPromise Team
+    Tags: ,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off management, housing, housing association lease , housing association leases, , no void social housing , property management, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living , supported living   r, supported living properties
+  - [ Rent vs Buy to Let: Reliable Revenue Stream for UK Landlords](https://rentpromise.co.uk/blogs/news/-rent-vs-buy-to-let-reliable-revenue-stream-for-uk-landlords):  Rent vs Buy to Let: Reliable Revenue Stream for UK Landlords
+    Updated: 2026-11-27T09:04:39Z
+    Author: RentPromise Team
+    Tags:  rent for landlords,  rent scheme,  rent schemes,  rent social housing investmen,  rent uk, hands-off property management for landlo, housing, housing association lease , housing association leasing options, no void social housing , property, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living , supported living   r, supported living services
 
 ## Store Pages
 
