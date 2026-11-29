@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-20T20:23:54Z
 - Contact Email: bozovichgoldina@gmail.com
-- Updated At: 2026-11-21T01:21:26.782Z
+- Updated At: 2026-11-29T01:22:37.373Z
 
 ## Products
 
@@ -466,6 +466,15 @@
     Author: Lumi Space™
   - [Lumispace™ Liberty Rechargeable Cordless Table Lamp: Your Go-To for Luxury Ambient Lighting in Homes and Restaurants](https://lumispace.co.uk/blogs/news/lumispace™-liberty-rechargeable-cordless-table-lamp-your-go-to-for-luxury-ambient-lighting-in-homes-and-restaurants): Lumispace™ Liberty Rechargeable Cordless Table Lamp: Your Go-To for Luxury Ambient Lighting in Homes and Restaurants
     Updated: 2026-11-18T11:03:24Z
+    Author: Lumi Space™
+  - [Lumispace™ Power Plug Benefits Wireless Charging and Touch Dimming for Luxurious Portable Table Lamps](https://lumispace.co.uk/blogs/news/lumispace™-power-plug-benefits-wireless-charging-and-touch-dimming-for-luxurious-portable-table-lamps): Lumispace™ Power Plug Benefits Wireless Charging and Touch Dimming for Luxurious Portable Table Lamps
+    Updated: 2026-11-23T11:02:35Z
+    Author: Lumi Space™
+  - [Lumispace™ Charm Empire Brass Table Lamp A Stylish Revolution in Rechargeable and Cordless Luxury Ambient Lighting](https://lumispace.co.uk/blogs/news/lumispace™-charm-empire-brass-table-lamp-a-stylish-revolution-in-rechargeable-and-cordless-luxury-ambient-lighting): Lumispace™ Charm Empire Brass Table Lamp A Stylish Revolution in Rechargeable and Cordless Luxury Ambient Lighting
+    Updated: 2026-11-24T11:02:02Z
+    Author: Lumi Space™
+  - [Luminous Ambience Unveiled Discovering the Luxury and Functionality of the Lumispace™ Luxe Rechargeable Cordless Table Lamp Featuring Touch Dimming Qi Wireless Charging and Versatile Appeal in Indoor and Outdoor Lighting](https://lumispace.co.uk/blogs/news/luminous-ambience-unveiled-discovering-the-luxury-and-functionality-of-the-lumispace™-luxe-rechargeable-cordless-table-lamp-featuring-touch-dimming-qi-wireless-charging-and-versatile-appeal-in-indoor-and-outdoor-lighting): Luminous Ambience Unveiled Discovering the Luxury and Functionality of the Lumispace™ Luxe Rechargeable Cordless Table Lamp Featuring Touch Dimming Qi Wireless Charging and Versatile Appeal in Indoor and Outdoor Lighting
+    Updated: 2026-11-25T11:02:57Z
     Author: Lumi Space™
 
 ## Store Pages
