@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-02-27T22:45:08Z
 - Contact Email: support@novaplusstor.com
-- Updated At: 2026-11-22T00:17:33.751Z
+- Updated At: 2026-11-29T00:25:54.374Z
 
 Nova+ est une boutique française spécialisée dans les genouillères et supports de genou pour la récupération, le sport et le quotidien. Site : novaplusstor.com
 
@@ -387,6 +387,9 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
 - [Genouillère Protection Coque](https://novaplusstor.com/collections/genouillere-protection-coque): Genouillères à coque rigide pour protection maximale des genoux sur chantier et travaux intensifs. Résistantes et durables sur Nova+.
   Updated: 2026-08-12T16:50:52Z
   Total Products: 0
+- [Orthèse de Genou](https://novaplusstor.com/collections/orthese-genou): Retrouvez les orthèses de genou de notre catalogue. Comparez les différents niveaux de maintien, les réglages et les tailles pour identifier le modèle adapté à vos besoins. Vérifiez les caractéristiques et les conseils de port de chaque produit avant de choisir.
+  Updated: 2026-11-22T21:00:24Z
+  Total Products: 1
 
 ## Blogs
 
@@ -519,26 +522,74 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Author: boubou camara
     Tags: douleur genou, genou, genouillère, instabilité, récupération
 - [Les conseils du Kiné](https://novaplusstor.com/blogs/les-conseils-du-kine): Conseils pratiques sur le genou : douleurs, arthrose, rotule, ménisque, ligaments, sport, récupération et choix d’une genouillère adaptée.
-  - [Est-ce que la marche est bonne pour l’arthrose du genou ?](https://novaplusstor.com/blogs/les-conseils-du-kine/est-ce-que-la-marche-est-bonne-pour-larthrose-du-genou): Comment adapter la marche à l’arthrose du genou ? Repères concrets pour conserver une activité tolérable et choisir un soutien adapté.
-    Updated: 2026-11-21T23:29:52Z
+  - [Marche et arthrose du genou : conseils pratiques | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/est-ce-que-la-marche-est-bonne-pour-larthrose-du-genou): Marche et arthrose du genou : conseils pratiques | NOVA+
+    Updated: 2026-11-27T21:17:59Z
     Author: Équipe NOVA+
     Tags: arthrose, marche, NOVA-ATELIER-TEST
-  - [Comment soulager une Douleur au Genou en 2026](https://novaplusstor.com/blogs/les-conseils-du-kine/comment-soulager-douleur-genou): Douleur au genou : repères pour adapter l'activité, distinguer les symptômes, choisir les mesures de confort et savoir quand consulter.
-    Updated: 2026-11-21T23:29:50Z
+  - [Douleur au genou : causes et solutions pour soulager | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/comment-soulager-douleur-genou): Douleur au genou : causes et solutions pour soulager | NOVA+
+    Updated: 2026-11-27T21:23:02Z
     Author: Équipe NOVA+
     Tags: conseils-kine, douleur-genou, NOVA-ARTICLE-EN-VALIDATION
-  - [Quand porter une Genouillère Ligamentaire ?](https://novaplusstor.com/blogs/les-conseils-du-kine/quand-porter-une-genouillere-ligamentaire): Dans quelles situations une genouillère ligamentaire peut-elle accompagner la marche, la rééducation ou le sport ? Repères de choix et présentations des trois modèles du catalogue.
-    Updated: 2026-11-21T23:29:52Z
+  - [Genouillère ligamentaire : quand la porter ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/quand-porter-une-genouillere-ligamentaire): Genouillère ligamentaire : quand la porter ? | NOVA+
+    Updated: 2026-11-27T21:23:05Z
     Author: Équipe NOVA+
     Tags: conseils-kine, genouillere-ligamentaire, NOVA-ARTICLE-EN-VALIDATION
-  - [Quelle Genouillère pour Arthrose choisir en 2026 ?](https://novaplusstor.com/blogs/les-conseils-du-kine/quel-type-genouillere-pour-arthrose-genou): Découvrez les différents types de genouillères pour l'arthrose : soutien souple, renfort rotulien, décharge et solutions chaud/froid. Les critères utiles pour comparer les modèles.
-    Updated: 2026-11-21T23:29:52Z
+  - [Genouillère pour arthrose : quel modèle choisir ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/quel-type-genouillere-pour-arthrose-genou): Genouillère pour arthrose : quel modèle choisir ? | NOVA+
+    Updated: 2026-11-27T21:27:38Z
     Author: Équipe NOVA+
     Tags: arthrose, conseils-kine, gonarthrose, NOVA-ARTICLE-EN-VALIDATION
-  - [Comment Soulager une Douleur au Genou du coté Externe](https://novaplusstor.com/blogs/les-conseils-du-kine/comment-soulager-douleur-genou-externe): Douleur sur la face externe du genou : comprendre les causes possibles, adapter ses activités et comparer les genouillères selon leur fonction.
-    Updated: 2026-11-21T23:50:13Z
+  - [Douleur externe du genou : causes et conseils | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/comment-soulager-douleur-genou-externe): Douleur externe du genou : causes et conseils | NOVA+
+    Updated: 2026-11-27T21:27:41Z
     Author: Équipe NOVA+
     Tags: conseils-kine, douleur-genou-externe, genou
+  - [Douleur au genou la nuit : causes et conseils | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/comment-soulager-douleur-genou-nuit): Douleur au genou la nuit : causes et conseils | NOVA+
+    Updated: 2026-11-27T21:27:44Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, douleur-nocturne, genou
+  - [Genou qui craque sans douleur : quelles causes ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/genou-qui-craque-sans-douleur): Genou qui craque sans douleur : quelles causes ? | NOVA+
+    Updated: 2026-11-27T15:46:33Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, genou-qui-craque, sans-douleur
+  - [Genou qui craque en le dépliant : pourquoi ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/genou-qui-craque-en-depliant): Genou qui craque en le dépliant : pourquoi ? | NOVA+
+    Updated: 2026-11-27T21:32:33Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, craquement, extension, genou
+  - [Meilleure genouillère : comment bien choisir ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/quelle-est-la-meilleure-genouillere): Meilleure genouillère : comment bien choisir ? | NOVA+
+    Updated: 2026-11-27T21:18:02Z
+    Author: Équipe NOVA+
+    Tags: choix-genouillere, conseils-kine, NOVA-ARTICLE-EN-VALIDATION
+  - [Ligaments croisés rompus : peut-on marcher ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/marcher-avec-rupture-ligaments-croises): Ligaments croisés rompus : peut-on marcher ? | NOVA+
+    Updated: 2026-11-27T21:32:37Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, ligament-croise, marche, NOVA-ARTICLE-EN-VALIDATION
+  - [Genou qui craque : causes, symptômes et conseils | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/genou-qui-craque): Genou qui craque : causes, symptômes et conseils | NOVA+
+    Updated: 2026-11-27T19:53:01Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, craquement-genou, NOVA-ARTICLE-EN-VALIDATION
+  - [Genou qui craque et gonfle : que faire ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/genou-qui-craque-et-gonfle): Genou qui craque et gonfle : que faire ? | NOVA+
+    Updated: 2026-11-27T21:37:20Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, craquement-genou, gonflement-genou, NOVA-ARTICLE-EN-VALIDATION
+  - [Genou qui craque : est-ce le ménisque ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/si-mon-genou-craque-est-ce-mon-menisque): Genou qui craque : est-ce le ménisque ? | NOVA+
+    Updated: 2026-11-27T20:25:57Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, craquement-genou, menisque, NOVA-ARTICLE-EN-VALIDATION
+  - [Genou qui craque en pliant : causes et conseils | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/genou-qui-craque-en-pliant): Genou qui craque en pliant : causes et conseils | NOVA+
+    Updated: 2026-11-27T20:49:36Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, craquement-genou, flexion, NOVA-ARTICLE-EN-VALIDATION
+  - [Genou qui craque avec douleur : que faire ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/genou-qui-craque-avec-douleur): Genou qui craque avec douleur : que faire ? | NOVA+
+    Updated: 2026-11-27T20:55:42Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, craquement-genou, douleur-genou, NOVA-ARTICLE-EN-VALIDATION
+  - [Douleur interne du genou : causes et soulagement | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/comment-soulager-douleur-genou-interne): Douleur interne du genou : causes et soulagement | NOVA+
+    Updated: 2026-11-27T21:37:24Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, douleur-genou-interne, NOVA-ARTICLE-EN-VALIDATION
+  - [Quand porter une genouillère rotulienne ? | NOVA+](https://novaplusstor.com/blogs/les-conseils-du-kine/quand-porter-genouillere-rotulienne): Quand porter une genouillère rotulienne ? | NOVA+
+    Updated: 2026-11-27T21:18:05Z
+    Author: Équipe NOVA+
+    Tags: conseils-kine, genouillere-rotulienne, NOVA-ARTICLE-EN-VALIDATION
 
 ## Store Pages
 
