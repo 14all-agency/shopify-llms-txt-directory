@@ -6,42 +6,42 @@
 - Timezone: Europe/Warsaw
 - Created At: 2024-10-28T22:50:21Z
 - Contact Email: contact@spinex.digital
-- Updated At: 2026-11-21T00:22:03.971Z
+- Updated At: 2026-11-29T00:25:41.084Z
 
 SpineX is an educational platform specializing in personalized, fitness-based scoliosis training. The SpineX™ 3D Scoliosis Method combines unilateral strength training, 3D de-rotation principles, individualized assessment, and progressive exercise programming to help teenagers and adults manage scoliosis through evidence-informed, non-surgical exercise.
 
 ## Products
 
 - [Live Online Scoliosis Assessment: Teens, Adults & Parents](https://spinex.digital/products/surgery-avoidance-consultation): Live online movement and scoliosis assessment for teens, adults and parents. Fitness-based education and next-step direction. Not a  or a guarantee.
-  Updated: 2026-11-20T23:25:38Z
+  Updated: 2026-11-25T12:31:03Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/BEFOREAFTERTEMPLATE_2.png?v=1786395251
   Price: €149.00 EUR
 - [SpineX™ Kyphosis Personalized Program | 4 Weeks](https://spinex.digital/products/spinex-kyphosis-program): Four weeks of personalized online training for upper-back strength and posture awareness. Includes a home assessment, technique review and direct support.
-  Updated: 2026-11-10T00:12:25Z
+  Updated: 2026-11-25T12:31:05Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/BEFORE_AFTER_TEMPLATE_9.png?v=1781297914
   Price: €500.00 EUR
 - [Hunchback Blueprint: Posture & Upper-Back Training Guide | SpineX](https://spinex.digital/products/hunchback-blueprint-2026): Explore home and gym workout plans, clickable exercise videos and everyday posture guidance in the self-guided SpineX Hunchback Blueprint. Delivered by email.
-  Updated: 2026-11-18T17:56:26Z
+  Updated: 2026-11-25T12:31:03Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/ChatGPT_Image_Jul_20_2026_08_13_06_PM.png?v=1784571222
   Price: €38.00 EUR
 - [12-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method): Build strength and movement control with 12 weeks of personalized online scoliosis training, individual assessment, technique review and WhatsApp support.
-  Updated: 2026-11-10T00:10:28Z
+  Updated: 2026-11-26T05:28:03Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/X-ray_comparison_of_scoliosis_before_and_after.jpg?v=1784021441
   Price: €1,244.00 EUR
 - [4-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method-4-week): Start four weeks of personalized online scoliosis training with an individual home assessment, exercise programming, technique review and WhatsApp support.
-  Updated: 2026-11-20T11:29:37Z
+  Updated: 2026-11-26T05:28:03Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
@@ -401,6 +401,22 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
     Updated: 2026-11-16T17:41:17Z
     Author: SpineX
     Tags: Online scoliosis assessment, Parents, Personalized training, Teen scoliosis
+  - [Four or Twelve Weeks of Scoliosis Training?](https://spinex.digital/blogs/news/spinex-four-or-twelve-weeks-of-scoliosis-training-what-should-parents-expect): Four or Twelve Weeks of Scoliosis Training?
+    Updated: 2026-11-25T00:31:15Z
+    Author: Kamil, founder of SpineX
+    Tags: Online scoliosis assessment, Parent guide, Personalized scoliosis training, Program duration, Teen scoliosis
+  - [Why Does One Hip Look Higher in Photos?](https://spinex.digital/blogs/news/spinex-why-does-one-hip-look-higher-in-photos): Why Does One Hip Look Higher in Photos?
+    Updated: 2026-11-24T12:47:58Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Individualized assessment, Muscular imbalance, Posture
+  - [Which Side Is the Rib Hump on With Scoliosis?](https://spinex.digital/blogs/news/spinex-which-side-is-the-rib-hump-on-with-scoliosis): Which Side Is the Rib Hump on With Scoliosis?
+    Updated: 2026-11-26T17:48:41Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Individualized assessment, Rib prominence, Scoliosis
+  - [How Do I Fix Postural Kyphosis? | SpineX](https://spinex.digital/blogs/news/spinex-how-do-i-fix-postural-kyphosis): How Do I Fix Postural Kyphosis? | SpineX
+    Updated: 2026-11-27T19:07:03Z
+    Author: Kamil, founder of SpineX
+    Tags:  posture, Postural kyphosis, Strength training, Upper-back mobility
 
 ## Store Pages
 
@@ -662,6 +678,18 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
   Updated: 2026-11-02T15:56:57Z
 - [Free Scoliosis Solution Guide](https://spinex.digital/pages/free-scoliosis-solution-guide)
   Updated: 2026-11-13T23:50:56Z
+- [Box step-up for uneven hips](https://spinex.digital/pages/box-step-up-for-uneven-hips)
+  Updated: 2026-11-25T13:45:51Z
+- [Unilateral Serratus Anterior Wall Slides](https://spinex.digital/pages/unilateral-serratus-anterior-wall-slides)
+  Updated: 2026-11-25T17:01:17Z
+- [Floor Unilateral Serratus Punch](https://spinex.digital/pages/floor-unilateral-serratus-punch)
+  Updated: 2026-11-25T17:01:18Z
+- [Standing PVC Bar De-Rotation Drill](https://spinex.digital/pages/standing-pvc-bar-de-rotation-drill)
+  Updated: 2026-11-25T16:57:38Z
+- [Lunges](https://spinex.digital/pages/lunges)
+  Updated: 2026-11-26T11:50:16Z
+- [Chest-Supported Unilateral Cable Lat Pulldown](https://spinex.digital/pages/chest-supported-unilateral-cable-lat-pulldown)
+  Updated: 2026-11-26T12:11:30Z
 
 ## Policies
 
