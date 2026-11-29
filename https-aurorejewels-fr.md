@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-03-23T08:50:54Z
 - Contact Email: contact@aurorejewels.fr
-- Updated At: 2026-11-22T00:33:57.028Z
+- Updated At: 2026-11-29T00:39:00.928Z
 
 Aurorejewels is a premium French jewelry stainless steel elegant rings, 
 necklaces, bracelets and earrings for women. Specializing in fine, 
@@ -29,7 +29,7 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bague-acier-inoxydable-elegante-3786110.png?v=1790432893
   Price: 7,74 € EUR
 - [BAGUE ACIER INOXYDABLE](https://aurorejewels.fr/products/bague-acier-inoxydable-1): Une bague fine et lumineuse, sublimée par une pierre centrale en zircon entourée de détails délicats. Conçue en acier inoxydable, elle résiste à l’eau et garde tout son éclat au quotidien. Ajustable, elle s’adapte naturellement à votre doigt.
-  Updated: 2026-11-18T08:46:58Z
+  Updated: 2026-11-27T16:10:04Z
   Vendor: Aurorejewels 
   Product Type: Bague
   Availability: Available
@@ -90,7 +90,7 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bague-etoile-strass-6978925.png?v=1778353652
   Price: 4,74 € EUR
 - [BAGUE COEUR ACIER INOXYDABLE](https://aurorejewels.fr/products/bague-coeur-acier-inoxydable): Une bague aux multiples cœurs, en acier inoxydable dorée, entièrement ajustable, hypoallergénique et sans nickel, qui ne cherche pas à en faire trop. Son design épuré capte la lumière à chaque mouvement et s'intègre naturellement dans votre parure du quotidien. Portée seule, elle compose une parure à elle seule. Portée avec d'autres pièces Aurore Jewels, elle s'associe avec naturel sans jamais dominer. Caractéristiques Acier inoxydable Doré Ajustable Hypoallergénique Sans nickel
-  Updated: 2026-11-18T08:47:02Z
+  Updated: 2026-11-22T18:55:26Z
   Vendor: Aurorejewels 
   Product Type: Bague
   Availability: Available
@@ -152,13 +152,6 @@ occasions spéciales. Livraison dans toute l'Europe.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bague-pierre-rose-ajustable.png?v=1780047226
   Price: 5,34 € EUR
-- [BAGUE TREFLE OR](https://aurorejewels.fr/products/bague-trefle-or): Une bague tréfle en acier inoxydable dorée, inscrutée de zircon. Entièrement ajustable, hypoallergénique et sans nickel, qui ne cherche pas à en faire trop. Son design épuré capte la lumière à chaque mouvement et s'intègre naturellement dans votre parure du quotidien. Portée seule, elle compose une parure à elle seule. Portée avec d'autres pièces Aurore Jewels, elle s'associe avec naturel sans jamais dominer. Caractéristiques Acier inoxydable Doré Zircon Ajustable Hypoallergénique Sans nickel
-  Updated: 2026-11-18T08:47:07Z
-  Vendor: Aurorejewels 
-  Product Type: Bague
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bague-trefle-or-8296117.png?v=1790432834
-  Price: 6,54 € EUR
 - [BAGUE GOUTTE D'EAU ARGENTÉE](https://aurorejewels.fr/products/bague-goutte-d-eau-argentee): Une bague goutte d'eau en acier inoxydable argentée, entièrement ajustable, hypoallergénique et sans nickel, qui ne cherche pas à en faire trop. Son design épuré capte la lumière à chaque mouvement et s'intègre naturellement dans votre parure du quotidien. Portée seule, elle compose une parure à elle seule. Portée avec d'autres pièces Aurore Jewels, elle s'associe avec naturel sans jamais dominer. Caractéristiques Acier inoxydable Argenté strass zircon Ajustable Hypoallergénique Sans nickel
   Updated: 2026-11-18T08:47:08Z
   Vendor: Aurorejewels 
@@ -192,13 +185,6 @@ occasions spéciales. Livraison dans toute l'Europe.
   - [Argent](https://aurorejewels.fr/products/bracelet-maille-marine?variant=57212388868479)
     Availability: Available
     Price: 7,14 € EUR
-- [BRACELET FLEUR BLEUE](https://aurorejewels.fr/products/bracelet-fleur-bleue): Bracelet en acier inoxydable doré orné de petites fleurs aux détails colorés. Un bijou délicat qui apporte une touche de fraîcheur au quotidien. Grâce à sa chaînette d’extension, il s’ajuste facilement à votre poignet. • Acier inoxydable • Résiste à l’eau • Ajustable
-  Updated: 2026-11-18T08:47:11Z
-  Vendor: Aurorejewels 
-  Product Type: Bracelet
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bracelet-fleur-bleue-7476562.png?v=1790432894
-  Price: 4,74 € EUR
 - [BRACELET JONC STRASS](https://aurorejewels.fr/products/bracelet-jonc-strass): Bracelet jonc en acier inoxydable doré, orné d'une ligne de strass délicatement incrustés. Fin et lumineux, il capte la lumière avec subtilité et apporte une touche discrète au poignet. Sa forme rigide lui permet de garder une belle tenue, tout en restant agréable à porter au quotidien. disponible également en argenté • Acier inoxydable • doré / argenté • Dimensions : 48 x 58 mm
   Updated: 2026-11-18T08:47:12Z
   Vendor: Aurorejewels 
@@ -211,13 +197,6 @@ occasions spéciales. Livraison dans toute l'Europe.
   - [Argent](https://aurorejewels.fr/products/bracelet-jonc-strass?variant=57212370125183)
     Availability: Available
     Price: 8,94 € EUR
-- [COLLIER BRELOQUE FEMME](https://aurorejewels.fr/products/collier-breloque-femme): Il y a des femmes qui n'entrent dans aucune case. Ni tout à fait sages, ni tout à fait rebelles. Ni entièrement douces, ni entièrement dures. Ce collier est fait pour elles. Sur une chaîne belcher dorée en acier inoxydable plaqué or 18 carats, des breloques soigneusement choisies composent un univers qui n'appartient qu'à ce collier. Le soleil doré avec son visage gravé au centre, chaleureux, ancien, universel. L'étoile dorée pour celle qui avance même sans voir où elle va. Les cœurs dorés texturés pour ce qu'on protège, ce qu'on chérit, ce qu'on ne laisse pas à n'importe qui. Et les breloques en résine, florales rouges et perle marron, qui viennent apporter cette touche de couleur chaude et organique que le métal seul ne peut pas offrir. Le rouge est la couleur de la passion et de la vitalité. Cette énergie qu'on porte en soi et qu'on n'ose pas toujours montrer. Associé au doré, il crée un contraste affirmé, chaleureux, qui ne ressemble à rien d'autre. Porté seul, il est une déclaration. Porté avec d'autres pièces Aurore Jewels, il devient la pièce centrale autour de laquelle tout s'organise naturellement. De 40 à 45 cm grâce à sa chaîne d'extension, il s'adapte à toutes les morphologies sans effort.
-  Updated: 2026-11-18T08:47:12Z
-  Vendor: Aurorejewels 
-  Product Type: Collier
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/collier-breloque-femme-5184323.png?v=1790432895
-  Price: 10,74 € EUR
 - [BRACELET BRELOQUE FEMME](https://aurorejewels.fr/products/bracelet-breloque-femme): Un soleil qui rayonne, un cœur gravé, une fleur rouge en résine, et un médaillon lune et étoiles peintes à l'encre dorée, bracelet breloque porte quelque chose de rare. Une énergie chaude, libre, un peu mystérieuse. Celui d'une femme qui sait où elle va et qui n'a plus besoin de l'expliquer. Ce bracelet breloque femme se distingue par son mélange de matières : les breloques soleil, étoile et cœur sont en acier inoxydable plaqué or, solides et durables. Les deux breloques en résine, l'une en forme de fleur rouge, l'autre ronde avec une lune et des étoiles peintes en dorées apportent cette touche colorée qui rend chaque pièce unique. Tout est réuni sur une chaîne dorée à mailles ovales, à la fois robuste et élégante. La chaîne et les breloques métalliques sont en acier inoxydable 304 plaqué or 18 carats par procédé PVD, une technique qui lie l'or à l'acier en profondeur pour une couleur qui résiste au temps, à la transpiration, au quotidien. Il ne rouille pas, ne noircit pas, ne laisse aucune trace sur votre peau. Ajustable de 16 à 20 cm grâce à sa chaîne d'extension de 4 cm, hypoallergénique, sans nickel, il s'adapte à vous et à votre peau. Portez-le seul pour laisser chaque breloque raconter sa propre histoire, ou superposez-le avec un autre bracelet pour un poignet qui a du caractère et de la chaleur.
   Updated: 2026-11-18T08:47:13Z
   Vendor: Aurorejewels 
@@ -282,14 +261,14 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/collier-breloque-soleil-5594205.png?v=1790432891
   Price: 11,34 € EUR
 - [COLLIER PERLES COLORÉES](https://aurorejewels.fr/products/collier-perles-colorees): Il y a des choses qu'on choisit avec la tête. Et puis il y a celles qu'on choisit parce qu'elles nous ressemblent sans qu'on ne puisse vraiment l'expliquer. Ses perles aux tons terracotta, marron, noir et blanc crème s'enchaînent le long de la chaîne fine dorée avec une légèreté qui n'appartient qu'aux choses bien pensées. Pas criard, pas uniforme, juste ce mélange de couleurs chaudes et profondes qui crée quelque chose de vivant, de naturel, d'immédiatement personnel. Le terracotta pour l'ancrage et la chaleur. Le marron pour la stabilité, cette force tranquille qui tient sans avoir besoin de le montrer. Le noir pour la profondeur, cette part de vous qu'on ne voit pas toujours mais, qui est là. Le blanc crème pour la légèreté, cet espace qu'on se donne pour respirer. Ensemble, ces couleurs ne s'opposent pas. Elles coexistent, comme les différentes facettes d'une femme qui a arrêté de choisir entre ses contradictions. Porté seul, il habille le décolleté avec une douceur colorée et personnelle. Porté avec d'autres pièces Aurore Jewels, il apporte cette touche de chaleur naturelle qui lie une parure entière. De 40 à 45 cm grâce à sa chaîne d'extension, il s'adapte à toutes les morphologies sans effort.
-  Updated: 2026-11-18T08:47:19Z
+  Updated: 2026-11-27T15:46:18Z
   Vendor: Aurorejewels 
   Product Type: Collier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/collier_perles_color_es_acier_inoxydable.png?v=1780046492
   Price: 8,94 € EUR
 - [COLLIER OEIL DE TIGRE](https://aurorejewels.fr/products/collier-oeil-de-tigre-femme): Certains bijoux racontent une histoire dès qu'on les regarde. Celui-là en fait partie. Sa chaîne fine en acier inoxydable plaqué or 18 carats porte avec elle plusieurs perles en œil de tigre entrelacées de petites perles dorées qui glissent vers le centre avec une fluidité naturelle. Puis le regard s'arrête sur le pendentif, un médaillon doré aux contours floraux et texturés qui enchâsse en son cœur une pierre œil de tigre aux reflets chauds et profonds. Une pièce construite, pensée, où rien n'est laissé au hasard. L'œil de tigre est une pierre de protection et de confiance en soi. Elle est associée depuis des siècles à la force intérieure, à cette certitude tranquille qu'on sait ce qu'on veut, même quand tout autour cherche à en douter. Pierre d'ancrage, elle rappelle à celles qui portent beaucoup qu'elles ont des racines solides. Pierre de clarté, elle aide à voir les choses telles qu'elles sont, sans se laisser noyer par les opinions extérieures. Ses reflets dorés et bruns changent selon la lumière, selon l'angle, jamais tout à fait pareils. Porté seul, il est une pièce forte et affirmée. Porté avec d'autres pièces Aurore Jewels, il apporte cette chaleur naturelle qui ancre n'importe quelle parure. De 40 à 45 cm grâce à sa chaîne d'extension, il s'adapte à toutes les morphologies sans effort.
-  Updated: 2026-11-18T08:47:20Z
+  Updated: 2026-11-27T15:46:15Z
   Vendor: Aurorejewels 
   Product Type: Collier
   Availability: Available
@@ -303,7 +282,7 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/collier-perle-femme-8024286.png?v=1790432836
   Price: 7,74 € EUR
 - [COLLIER OEIL DE TIGRE](https://aurorejewels.fr/products/collier-oeil-de-tigre): Il y a des pierres qu'on choisit. Et il y a des pierres qui vous choisissent. L'œil de tigre est de celles-là. Ses petites perles aux reflets dorés et bruns se suspendent tout le long de la chaîne comme une frange vivante qui se balance à chaque mouvement. Chaudes, profondes, changeantes selon la lumière, elles ne se ressemblent jamais tout à fait d'un angle à l'autre. Comme vous. L'œil de tigre est une pierre de protection et de confiance en soi. Elle est associée depuis des siècles à la force intérieure, à cette certitude tranquille qu'on sait ce qu'on veut, même quand tout autour cherche à en douter. Pierre d'ancrage, elle rappelle à celles qui portent beaucoup qu'elles ont des racines solides. Pierre de clarté, elle aide à voir les choses telles qu'elles sont, sans se laisser noyer par les émotions ou les opinions extérieures. Sa chaîne fine en acier inoxydable plaqué or 18 carats disparaît sur la peau pour laisser toute la place aux pierres. L'effet frange crée un mouvement naturel et vivant qui accompagne chaque geste avec une élégance discrète. Porté seul, il est une pièce forte et affirmée. Porté avec d'autres pièces Aurore Jewels, il apporte cette chaleur naturelle qui ancre n'importe quelle parure. De 39 à 44 cm grâce à sa chaîne d'extension, il s'adapte à toutes les morphologies sans effort.
-  Updated: 2026-11-18T08:47:21Z
+  Updated: 2026-11-27T15:46:16Z
   Vendor: Aurorejewels 
   Product Type: Collier
   Availability: Available
@@ -380,7 +359,7 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bracelet-jonc-or-1913741.png?v=1790432893
   Price: 7,14 € EUR
 - [COLLIER SOLEIL OR](https://aurorejewels.fr/products/collier-soleil-or): C'est le collier de tous les jours. Celui qu'on met sans y penser et qu'on finit par ne plus vouloir enlever. Sa chaîne fine en acier inoxydable doré se pose sur la peau avec une légèreté qui n'appartient qu'aux choses simples et justes. Le pendentif soleil, petit et précis, suspend son éclat au centre du décolleté sans chercher à en imposer. Il est là, discret et lumineux à la fois, comme un rappel silencieux que vous portez en vous quelque chose de chaud et de constant, même les jours où vous ne le sentez pas. Le soleil est le symbole universel du rayonnement et de la vitalité. Pour celles qui donnent sans compter et s'oublient en chemin, il pose une question simple au creux du décolleté : et vous, qu'est-ce qui vous nourrit ? Porté seul, il est une évidence. Porté avec d'autres pièces Aurore Jewels, il s'intègre naturellement sans jamais dominer. L'acier inoxydable garantit une dorure qui tient dans le temps. Sa longueur de 40 cm s'ajuste jusqu'à 45 cm grâce à sa chaîne d'extension.
-  Updated: 2026-11-18T08:47:28Z
+  Updated: 2026-11-25T19:07:59Z
   Vendor: Aurorejewels 
   Product Type: Collier
   Availability: Available
@@ -393,13 +372,6 @@ occasions spéciales. Livraison dans toute l'Europe.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/collier-perles-ras-de-cou-6027489.png?v=1790432890
   Price: 5,94 € EUR
-- [BRACELET ÉTOILE](https://aurorejewels.fr/products/bracelet-etoile): Il y a des pièces qu'on met une fois et qu'on ne retire plus. Pas parce qu'on y pense, précisément parce qu'on n'y pense plus. Elles font partie de vous. L'étoile a traversé les siècles comme symbole de guidance et d'orientation. Non pas pour celles qui savent déjà où elles vont, mais pour celles qui avancent malgré tout, même quand le chemin n'est pas clair. Elle rappelle que se perdre n'est pas une fin. C'est parfois le début de quelque chose de plus juste. Ses pointes serties de strass en zircon captent la lumière à chaque mouvement, une constellation miniature posée sur votre poignet. La chaîne maille dorée en acier inoxydable l'encadre avec sobriété, laissant toute la place à l'étoile sans jamais l'écraser. Porté seul, il suffit. Porté avec d'autres pièces Aurore Jewels, il devient ce point lumineux autour duquel tout s'organise naturellement. L'acier inoxydable garantit une dorure qui tient dans le temps. Ajustable grâce à sa chaîne d'extension, il s'adapte à tous les poignets sans effort.
-  Updated: 2026-11-18T08:47:29Z
-  Vendor: Aurorejewels 
-  Product Type: Bracelet
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bracelet_etoile_strass_acier_inoxydable.png?v=1780045865
-  Price: 5,94 € EUR
 - [BRACELET CORDON FEMME](https://aurorejewels.fr/products/bracelet-cordon-femme): Vous savez ce moment où vous passez devant quelque chose de joli et où vous vous dites "c'est pas pour moi", sans vraiment savoir pourquoi ? Pas parce que c'est trop cher. Pas parce que vous n'aimez pas. Juste parce que vous avez pris l'habitude de passer votre tour. Ce bracelet, c'est une invitation à arrêter de passer votre tour. Un cordon blanc, léger comme une intention. Un soleil doré en acier inoxydable, discret mais présent, comme cette part de vous qui cherche la lumière même les jours où tout semble gris. Le blanc porte en lui le renouveau, la clarté, ce sentiment de page qui se tourne. Le soleil, lui, est ce symbole universel de vitalité et de chaleur, non pas celle qu'on cherche à l'extérieur, mais celle qu'on redécouvre en soi quand on prend enfin le temps de s'écouter. S'offrir ce bracelet, ce n'est pas un acte anodin. C'est décider, pour une fois, que vous comptez aussi. Que votre plaisir mérite d'exister. Que vous n'avez pas besoin d'une occasion particulière pour vous choisir. Son système coulissant s'ajuste de 15 à 22 cm, il s'adapte à vous, pas l'inverse. Porté seul, il est une respiration. Porté avec d'autres pièces Aurore Jewels, il apporte cette légèreté qui équilibre une parure sans jamais l'alourdir.
   Updated: 2026-11-18T08:47:30Z
   Vendor: Aurorejewels 
@@ -408,7 +380,7 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bracelet-cordon-femme-9389811.png?v=1790432890
   Price: 6,54 € EUR
 - [COLLIER SOLEIL ACIER INOXYDABLE](https://aurorejewels.fr/products/collier-soleil-acier-inoxydable): Il y a des pièces qui s'imposent dès qu'on les voit. Pas parce qu'elles sont bruyantes. Parce qu'elles ont quelque chose d'évident, comme si elles avaient toujours été là, comme si elles vous attendaient. La chaîne maille rectangle en acier inoxydable doré est structurée, affirmée, sans fioriture. Elle porte le charm soleil avec une assurance tranquille. Le soleil, lui, rayonne depuis son centre avec cette générosité qui lui est propre. Ses rayons dorés s'étirent dans toutes les directions, captant la lumière à chaque mouvement. Pas pour en faire trop. Juste pour rappeler que la lumière, ça ne se cache pas. Ce collier est aussi pensé pour évoluer avec vous. Sa fermeture à boucle permet de changer le charm selon vos envies, votre humeur, le moment. Une base solide sur laquelle vous construisez ce qui vous ressemble. Le symbole du soleil est universel et intemporel. Vitalité, chaleur, rayonnement. Pour celles qui donnent leur énergie sans compter et oublient parfois qu'elles en ont besoin pour elles-mêmes, ce collier est un rappel posé sur la peau. Vous êtes une source. Pas seulement un soutien. Longueur fixe de 41 cm
-  Updated: 2026-11-18T08:47:31Z
+  Updated: 2026-11-27T15:46:15Z
   Vendor: Aurorejewels 
   Product Type: Collier
   Availability: Available
@@ -506,7 +478,7 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/bague-etoile-acier-inoxydable-dore-6552526.png?v=1790432893
   Price: 5,94 € EUR
 - [BAGUE GOUTTE D'EAU DORÉ](https://aurorejewels.fr/products/bague-goutte-deau-acier-inoxydable-dore): La bague goutte d'eau, c'est la bague qu'on ne s'attend pas à autant aimer. Son design en double goutte enveloppante lui donne ce quelque chose d'unique : Elle attire le regard sans chercher à le retenir. Portée seule, elle compose une parue à elle seule. Portée avec d'autre bagues Aurore Jewels, elle s'intègre naturellement dans votre parure du quotidien sans jamais dominer. Sa dorure brillante capte la lumière à chaque mouvement. Pas le genre de dorure qui s'efface au bout de trois semaines : l'acier inoxydable garantit une tenue dans le temps que vous la portiez sous la douche, à la salle de sport ou en soirée. Entièrement ajustable, elle s'adapte à tous les doigts. Vous la glissez, vous la réglez, et elle reste là où vous l'avez placée. Simple, esthétique, et sans fioriture.
-  Updated: 2026-11-18T08:47:40Z
+  Updated: 2026-11-26T17:18:30Z
   Vendor: Aurorejewels 
   Product Type: Bague
   Availability: Available
@@ -562,30 +534,44 @@ occasions spéciales. Livraison dans toute l'Europe.
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/creoles-torsadees-8186857.png?v=1790432898
   Price: 8,94 € EUR
 - [Sautoir maille marine doré, acier inoxydable | Aurore Jewels](https://aurorejewels.fr/products/sautoir-maille-marine): Sautoir maille marine doré, acier inoxydable résistant à l’eau, 90 cm. Sans nickel et hypoallergénique. À s’offrir sans attendre une occasion.
-  Updated: 2026-11-18T08:47:45Z
+  Updated: 2026-11-27T20:38:32Z
   Vendor: Aurorejewels 
   Product Type: Collier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/sautoir-maille-marine-4670682.png?v=1790432835
   Price: 11,94 € EUR
 - [Coffret cadeau bijoux femme](https://aurorejewels.fr/products/coffrets-bijoux-femme): Imaginez le moment où elle ouvre l'écrin. Trois bijoux posés côte à côte : un collier, un bracelet et une bague, tous ornés de petites fleurs à quatre pétales serties de pierres. Sous les lumières du sapin, chaque fleur renvoie un éclat différent. Ce coffret bijoux de Noël, je l'ai pensé comme le cadeau qu'on n'a pas besoin d'expliquer. La parure est complète, elle se suffit à elle-même, et elle peut la porter le soir même au réveillon. Pas de taille à deviner : le collier, le bracelet et la bague sont ajustables. Et la parure arrive dans sa boîte de Noël, un joli écrin à emballer à votre façon pour garder la surprise jusqu'au bout. Et si ce coffret vous fait de l'œil pour vous-même, offrez-le-vous. C'est souvent le cadeau qu'on attend le plus. Trois coloris, trois ambiances Doré : pierres blanches sur monture dorée, pour une tenue de fête en noir, blanc ou rouge. Bleu : bleu roi, bleu ciel et blanc, comme un ciel d'hiver. Rose : rose pâle et fuchsia, pour celles qui aiment les couleurs qui se remarquent. Les trois bijoux sont en acier inoxydable hypoallergénique, une vraie tranquillité quand on offre à une peau sensible. Le coffret contient 1 collier ajustable 1 bracelet ajustable 1 bague ajustable 1 boîte cadeau de Noël
-  Updated: 2026-11-21T13:32:19Z
+  Updated: 2026-11-26T18:13:18Z
   Vendor: Aurorejewels 
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_1320.jpg?v=1793822712
+  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_2002.jpg?v=1795425221
   - [Doré](https://aurorejewels.fr/products/coffrets-bijoux-femme?variant=59090139808127)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_1320.jpg?v=1793822712
+    Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_2002.jpg?v=1795425221
     Price: 59,90 € EUR
   - [Rose](https://aurorejewels.fr/products/coffrets-bijoux-femme?variant=59090136727935)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_1337.jpg?v=1793822454
+    Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_2005.jpg?v=1795425221
     Price: 59,90 € EUR
   - [Bleu](https://aurorejewels.fr/products/coffrets-bijoux-femme?variant=59090131157375)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_1326.jpg?v=1793822712
+    Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_2006.jpg?v=1795425220
     Price: 59,90 € EUR
+- [Coffret Cadeau Bijoux Femme | Parure Fleur Dorée](https://aurorejewels.fr/products/coffret-cadeau-bijoux-femme-fleur): Coffret cadeau bijoux femme : bracelet et bague ajustable fleur en zircons, acier inoxydable doré, hypoallergénique. Prêt à offrir.
+  Updated: 2026-11-23T21:15:26Z
+  Vendor: Aurorejewels 
+  Product Type: parure
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_1998.jpg?v=1795425295
+  Price: 29,90 € EUR
+- [Cadeau Bijoux Femme | Parure Trèfle Dorée](https://aurorejewels.fr/products/cadeau-bijoux-femme-trefle): Cadeau bijoux femme porte-bonheur : bracelet trèfle et bague trèfle ajustable en acier inoxydable doré, zircons, hypoallergénique. Livré en coffret.
+  Updated: 2026-11-23T21:17:06Z
+  Vendor: Aurorejewels 
+  Product Type: parure
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0994/5612/3263/files/IMG_1999.jpg?v=1795425407
+  Price: 29,90 € EUR
 
 ## Collections
 
@@ -593,32 +579,35 @@ occasions spéciales. Livraison dans toute l'Europe.
   Updated: 2026-07-21T20:42:07Z
   Total Products: 0
 - [BAGUES](https://aurorejewels.fr/collections/bagues-acier-inoxydable): Bagues acier inoxydable femme, une collection pensée pour le quotidien. Ajustables, résistantes, et accessibles. Il est temps de vous faire plaisir.
-  Updated: 2026-11-18T12:51:32Z
+  Updated: 2026-11-28T13:17:57Z
   Total Products: 38
 - [COLLIERS](https://aurorejewels.fr/collections/colliers-acier-inoxydable): Collier en acier inoxydable pour femme Découvrez notre collection de colliers, élégant et accessible. Des pièces pensées pour celles qui méritent de se choisir.
-  Updated: 2026-11-18T08:47:46Z
+  Updated: 2026-11-28T13:17:57Z
   Total Products: 22
 - [BRACELETS](https://aurorejewels.fr/collections/bracelets-acier-inoxydable): Bracelets en acier inoxydable pour femme La collection qui prouve que la qualité n'a pas besoin d'un grand prix. Accessibles, résistants à l’eau, et accessibles
-  Updated: 2026-11-19T12:55:40Z
+  Updated: 2026-11-28T13:17:57Z
   Total Products: 27
 - [BOUCLES D'OREILLES](https://aurorejewels.fr/collections/boucles-d-oreilles-acier-inoxydable): Boucles d'oreilles acier inoxydable femme, hypoallergéniques, résistantes et accessibles. Pendantes, puces, créoles dorées. Pour celles qui se choisissent.
   Updated: 2026-11-18T08:47:46Z
   Total Products: 7
 - [Vos bijoux préférés](https://aurorejewels.fr/collections/bijoux-tendance-femme): Bijoux acier inoxydable tendance femme Découvrez nos meilleures ventes de bijoux en acier inoxydable. Colliers, bracelets, bagues et boucles d'oreilles.
-  Updated: 2026-11-18T12:51:32Z
+  Updated: 2026-11-28T13:17:57Z
   Total Products: 14
 - [Bijoux acier inoxydable](https://aurorejewels.fr/collections/bijoux-acier-inoxydable-femme): Bijoux acier inoxydable, résistants à l'eau, hypoallergéniques et sans nickel. Colliers, bracelets, bagues et boucles d'oreilles. Élégants et accessibles.
-  Updated: 2026-11-19T12:55:40Z
+  Updated: 2026-11-28T13:17:57Z
   Total Products: 94
 - [Chaines de main](https://aurorejewels.fr/collections/chaines-de-main-acier-inoxydable): Chaîne de main acier inoxydable, le bijou tendance du moment. Élégant, résistant et accessible. Pour celles qui osent enfin se choisir.
   Updated: 2026-11-19T12:55:40Z
   Total Products: 2
 - [Nouvelle collection](https://aurorejewels.fr/collections/nouvelle-collection-bijoux-acier-inoxydable): Nouvelle collection bijoux acier inoxydable femme, colliers, bracelets, bagues et boucles d'oreilles. Élégants, durables, accessibles. Faites-vous plaisir.
-  Updated: 2026-11-18T12:51:32Z
+  Updated: 2026-11-28T13:17:57Z
   Total Products: 42
 - [Des bijoux à portée de main](https://aurorejewels.fr/collections/destockage-bijoux): Bénéficiez de -20 % sur une sélection de bijoux. La remise s'applique automatiquement dans votre panier.
-  Updated: 2026-11-18T08:47:12Z
+  Updated: 2026-11-28T13:17:57Z
   Total Products: 14
+- [Coffrets cadeaux](https://aurorejewels.fr/collections/coffrets-cadeaux)
+  Updated: 2026-11-27T13:34:10Z
+  Total Products: 3
 
 ## Blogs
 
