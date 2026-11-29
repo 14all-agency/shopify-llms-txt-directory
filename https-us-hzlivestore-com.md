@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-03-17T20:12:10Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-21T01:15:27.528Z
+- Updated At: 2026-11-29T01:17:23.135Z
 
 ## Products
 
 - [Admat Tour Tee](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim): 100% combed cotton t-shirt in Black Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-18T23:20:16Z
+  Updated: 2026-11-25T20:14:35Z
   Vendor: Hans Zimmer Live
   Product Type: T-Shirt
   Availability: Available
@@ -142,7 +142,7 @@ your agent can transact everywhere.
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/162491_7_299772_d.png?v=1744062601
     Price: $24.50 USD
 - [Titles Tee](https://us.hzlivestore.com/products/titles-t-shirt-black-zim): 100% cotton tee in Black
-  Updated: 2026-11-20T05:05:38Z
+  Updated: 2026-11-25T20:14:36Z
   Vendor: Hans Zimmer Live
   Product Type: T-Shirt
   Availability: Available
@@ -166,7 +166,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $24.50 USD
 - [Tracklist Zip Hoodie](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim): 80% cotton / 20% polyester zip hoodie in Black Size Guide Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/2 M 29 22 35 1/2 L 30 24 36 1/2 XL 31 26 37 1/2 2XL 32 28 38 1/2 3XL 33 30 39 1/2
-  Updated: 2026-11-18T21:09:08Z
+  Updated: 2026-11-25T20:14:35Z
   Vendor: Hans Zimmer Live
   Product Type: Hoodie
   Availability: Available
@@ -211,7 +211,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/INTERSTELLAMUG.png?v=1742418914
   Price: $14.00 USD
 - [Logo Trucker Hat](https://us.hzlivestore.com/products/logo-trucker-hat-black-zim): Mid-profile, mesh-back trucker hat in Black
-  Updated: 2026-11-18T14:06:35Z
+  Updated: 2026-11-26T16:45:48Z
   Vendor: Hans Zimmer Live
   Product Type: Hat
   Availability: Available
@@ -239,14 +239,14 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/KOOZIE.png?v=1742418954
   Price: $3.50 USD
 - [Logo Tote Bag](https://us.hzlivestore.com/products/logo-tote-bag-black-zim): 100% cotton tote bag in Black
-  Updated: 2026-11-19T23:57:36Z
+  Updated: 2026-11-28T19:05:57Z
   Vendor: Hans Zimmer Live
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/LOGOTOTE.png?v=1742418959
   Price: $17.50 USD
 - [Logo Notebook](https://us.hzlivestore.com/products/logo-notebook): Black notebook with logo print
-  Updated: 2026-11-18T14:06:45Z
+  Updated: 2026-11-25T17:27:40Z
   Vendor: Hans Zimmer Live
   Product Type: Notebook
   Availability: Available
@@ -274,7 +274,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $28.00 USD
 - [Setlist Tee - Black](https://us.hzlivestore.com/products/2025-titles-tee-black): 100% combed cotton t-shirt in Black Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-11-18T14:06:46Z
+  Updated: 2026-11-28T19:05:46Z
   Vendor: The World of Hans Zimmer
   Product Type: T-Shirt
   Availability: Available
@@ -319,7 +319,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $28.00 USD
 - [Setlist Hoodie - Black](https://us.hzlivestore.com/products/titles-hoodie-black): 80% cotton / 20% polyester zip hoodie in black Size Guide Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/2 M 29 22 35 1/2 L 30 24 36 1/2 XL 31 26 37 1/2 2XL 32 28 38 1/2
-  Updated: 2026-11-18T14:06:47Z
+  Updated: 2026-11-25T20:14:35Z
   Vendor: The World of Hans Zimmer
   Product Type: Hoodie
   Availability: Available
@@ -350,7 +350,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/HZ_BOOK_2025_2.png?v=1756495852
   Price: $10.50 USD
 - [WOHZ Hat](https://us.hzlivestore.com/products/wohz-hat): 100% cotton twill embroidered baseball cap in black with adjustable strap
-  Updated: 2026-11-18T14:06:49Z
+  Updated: 2026-11-27T12:14:36Z
   Vendor: The World of Hans Zimmer
   Product Type: Hat
   Availability: Available
@@ -374,25 +374,25 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://us.hzlivestore.com/collections/frontpage)
-  Updated: 2026-11-20T12:23:29Z
+  Updated: 2026-11-28T12:23:59Z
   Total Products: 29
 - [HZL Apparel](https://us.hzlivestore.com/collections/apparel)
-  Updated: 2026-11-20T12:23:29Z
+  Updated: 2026-11-26T12:27:02Z
   Total Products: 5
 - [HZL Accessories](https://us.hzlivestore.com/collections/accessories)
-  Updated: 2026-11-20T12:23:29Z
+  Updated: 2026-11-27T12:27:59Z
   Total Products: 13
 - [All HZL Merch](https://us.hzlivestore.com/collections/all)
-  Updated: 2026-11-20T12:23:29Z
+  Updated: 2026-11-27T12:27:59Z
   Total Products: 18
 - [WOHZ Apparel](https://us.hzlivestore.com/collections/wohz-apparel)
-  Updated: 2026-11-18T14:06:48Z
+  Updated: 2026-11-27T12:27:59Z
   Total Products: 4
 - [WOHZ Accessories](https://us.hzlivestore.com/collections/wohz)
-  Updated: 2026-11-19T12:25:08Z
+  Updated: 2026-11-28T12:23:59Z
   Total Products: 7
 - [All WOHZ Merch](https://us.hzlivestore.com/collections/all-wohz-merch)
-  Updated: 2026-11-19T12:25:08Z
+  Updated: 2026-11-28T12:23:59Z
   Total Products: 11
 
 ## Store Pages
