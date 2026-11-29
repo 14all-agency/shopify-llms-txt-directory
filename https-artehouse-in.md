@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2023-12-23T03:47:23Z
 - Contact Email: admin@artehouse.in
-- Updated At: 2026-11-21T01:11:47.865Z
+- Updated At: 2026-11-29T01:03:29.156Z
 
 ## Products
 
@@ -29,7 +29,7 @@
     Availability: Available
     Price: ₹3,500.00 INR
 - [Sacred Splendor: Lord Krishna Idol - Explore | Arte House](https://artehouse.in/products/krishna-idol-for-home): Elevate Your Space With Sacred Splendor! Explore Lord Krishna Idol at Arte House. Handcrafted in Fiber, Adorned With Sequins and Ornaments. Bring Divine Charm
-  Updated: 2026-11-14T11:08:06Z
+  Updated: 2026-11-25T08:43:28Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -47,7 +47,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/krishna-idol-for-home-ivory-color.jpg?v=1731567169
     Price: ₹4,500.00 INR
 - [Buy Elegant Lord Krishna Idol for Pooja | Arte House](https://artehouse.in/products/krishna-idol-for-pooja): Elevate Your Experience With Our Elegant Lord Krishna Idol. Discover Divine Beauty and Craftsmanship at Arte House. Bring Home the Spiritual Essence. Shop Now!
-  Updated: 2026-11-14T11:08:05Z
+  Updated: 2026-11-25T11:32:43Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -61,7 +61,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/Lord-krishna-idol-for-pooja-ivory-color-indoor.jpg?v=1706254766
     Price: ₹5,999.00 INR
 - [Sacred Beauty: Buy Guruvayur Krishna Statue | Arte House](https://artehouse.in/products/guruvayur-krishna-statue-online): Elevate Your Space With the Sacred Beauty of Guruvayur Krishna Statue at Arte House. Bring Home the Divine Essence With Our Fiber Statue. Shop Now for Elegance!
-  Updated: 2026-11-18T07:50:37Z
+  Updated: 2026-11-25T16:03:10Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -75,7 +75,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/guruvayur-krishna-statue-online-55-cm-ivory-color_1.jpg?v=1706335776
     Price: ₹2,500.00 INR
 - [Buy Your Beautiful Blessing Krishna Idol | Arte House](https://artehouse.in/products/krishna-fiber-idol): Discover Divine Beauty With Arte House's Blessing Krishna Idol. Elevate Your Space With This Exquisite Masterpiece. Shop Now for a Touch of Spiritual Elegance
-  Updated: 2026-11-14T05:04:25Z
+  Updated: 2026-11-25T13:04:25Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -89,7 +89,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/krishna-fiber-idol-ivory_1.jpg?v=1706322149
     Price: ₹5,100.00 INR
 - [Buy Blessing Krishna Idol in fiber Online | Arte House](https://artehouse.in/products/fiber-krishna-statue-online): Shop now Fiber Blessing Krishna Statue Online - Beautifully crafted, high-quality Fiber Krishna Statues- Find the perfect piece for your home or temple today
-  Updated: 2026-11-14T05:04:29Z
+  Updated: 2026-11-25T16:03:00Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -103,7 +103,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/fiber-krishna-statue-online-ivory-color_1.jpg?v=1706322520
     Price: ₹3,500.00 INR
 - [Bring Home Blessing: Buy Guruvayur Krishna Idol | Arte House](https://artehouse.in/products/guruvayur-krishna-idol-for-home): Elevate the spiritual energy in your home with our exquisite Guruvayur Krishna Idol. Shop now at Arte House for a meaningful addition to your home decor.
-  Updated: 2026-11-14T07:04:46Z
+  Updated: 2026-11-28T11:46:09Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -125,7 +125,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/guruvayur-krishna-idol-for-home-grey_1.jpg?v=1706322308
     Price: ₹5,500.00 INR
 - [Buy Beautiful Vithoba Krishna in Fibre | Arte House](https://artehouse.in/products/vithoba-krishna-in-fibre): Welcome Divine Grace and Beauty! Exquisite Vithoba Krishna Statues by Arte House. Lightweight, Affordable Fibre Adds Elegance to your Space. Shop Now!
-  Updated: 2026-11-14T13:10:59Z
+  Updated: 2026-11-25T11:39:05Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -139,7 +139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/vithoba-krishna-in-fibre-ivory_1_1_1.jpg?v=1706322824
     Price: ₹3,500.00 INR
 - [Buy Beautiful Usha Pooja Guruvayurappan Idol | Arte House](https://artehouse.in/products/usha-pooja-guruvayurappan-idol): Buy beautiful and authentic Usha Pooja Guruvayurappan idols online. Handcrafted by skilled artisans using Quality Materials. Perfect for Puja Room & Home Decor
-  Updated: 2026-11-14T13:10:46Z
+  Updated: 2026-11-25T11:32:42Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -160,7 +160,7 @@
     Availability: Available
     Price: ₹4,000.00 INR
 - [Purchase Our Traditional Vishu Kani Kit | Arte House](https://artehouse.in/products/traditional-vishu-kani-decoration): Shop Our Traditional Vishu Kani Decoration Set, Including a Brass Vaalkannadi With a Glass Mirror. Celebrate the Festival Season in Style With Arte House!
-  Updated: 2026-11-14T13:10:57Z
+  Updated: 2026-11-27T23:43:25Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -172,7 +172,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Kerala's Finest: Authentic Vishu Kani Kits Online | Arte House](https://artehouse.in/products/vishu-kani-kit): Embrace the spirit of Vishu with Kerala's finest kits! We deliver genuine Vishu Kani Kits meticulously crafted for auspicious beginnings. Shop now & celebrate!
-  Updated: 2026-11-14T07:04:31Z
+  Updated: 2026-11-26T11:42:20Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -184,7 +184,7 @@
     Availability: Available
     Price: ₹2,050.00 INR
 - [Celebrate Vishu with Our Vishu Kani Kit | Arte House](https://artehouse.in/products/vishu-pooja-items): Embrace Tradition With Arte House's Vishu Kani Kit. Elevate Your Celebrations With Our Carefully Curated Vishu Kani Kit. Bring Prosperity and Joy to Your Home
-  Updated: 2026-11-14T11:21:54Z
+  Updated: 2026-11-26T10:40:57Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -230,7 +230,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/meditating-buddha-statue-yellow.jpg?v=1706356224
     Price: ₹4,200.00 INR
 - [Divine Guruvayurappan Statue Collection | Arte House](https://artehouse.in/products/guruvayurappan-statue-in-fibre-72-cm-height): Explore our exquisite Guruvayurappan Statue, handcrafted with devotion and adorned with sequins, jewels, and peacock feathers. Bring home the divine presence!
-  Updated: 2026-11-14T09:07:46Z
+  Updated: 2026-11-26T12:36:17Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -244,7 +244,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/guruvayurappan-statue-in-fibre-72-cm-height-ivory.jpg?v=1706330211
     Price: ₹5,500.00 INR
 - [Buy Elegent Rukmini Idol Made From Fibre | Arte House](https://artehouse.in/products/rukmini-statue): Enhance Your Space With Our Elegant Rukmini Idol Made From Durable Fiber. A Rare Blend of Beauty and Strength. Perfect for Your Home. Order Now From Arte House!
-  Updated: 2026-11-14T13:10:33Z
+  Updated: 2026-11-24T17:14:42Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -258,7 +258,7 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/rukmini-statue-yellow.jpg?v=1706351883
     Price: ₹2,500.00 INR
 - [Shop Vishu Kani Kit with Polymarble Krishna | Arte House](https://artehouse.in/products/vishu-kit-with-polymarble-krishna): Celebrate Vishu with ease! Discover our complete Vishu Kani kit with a beautiful polymarble Krishna idol. Shop online and create a stunning Vishukani Display
-  Updated: 2026-11-14T13:10:55Z
+  Updated: 2026-11-27T20:29:44Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -306,7 +306,7 @@
     Availability: Available
     Price: ₹2,300.00 INR
 - [Buy Vishu Kani Kit With Polymarble Krishna | Arte House](https://artehouse.in/products/vishu-kani-kit-with-polymarble-krishna-8-inches): Get your Vishu Kani Kit with Polymarble Krishna from Arte House. Embrace tradition and invite prosperity into your home this Vishu season. Shop Online now!
-  Updated: 2026-11-14T13:10:58Z
+  Updated: 2026-11-26T10:19:28Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -346,14 +346,14 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/KERALA-ELEPHANT-NETTIPATTAM-FOR-HOME-INDOOR.jpg?v=1706514014
   Price: ₹4,800.00 INR
 - [Discover Handcrafted Krishna with Cow Idols | Arte House](https://artehouse.in/products/krishna-statue-with-cow): Unleash Divine Mischief! Explore Arte House's Handcrafted Krishna With Cow Idols. Enhance the Beauty of Your Puja Room or Home With Joy and Blessings.
-  Updated: 2026-11-14T11:07:55Z
+  Updated: 2026-11-29T00:44:51Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/KRISHNA-STATUE-WITH-COW-IN-MARBLE-DUST-POLY-RESIN-INDOOR.jpg?v=1706593929
   Price: ₹2,300.00 INR
 - [Shop Beautiful Radha Krishna Statue Online | Arte House](https://artehouse.in/products/radha-krishna-statue-online): Transform Home With Divine Elegance! Shop the Beautiful Radha Krishna Statue Online at Arte House. Perfect for Pooja Mandirs and Living Spaces. Order Now!
-  Updated: 2026-11-14T11:22:25Z
+  Updated: 2026-11-27T23:43:15Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -374,7 +374,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/RadhaKrishnaStatuewithCow-indoor.jpg?v=1706348090
   Price: ₹1,000.00 INR
 - [Sacred Charm: Buy Lotus Krishna Idol Online | Arte House](https://artehouse.in/products/lotus-krishna-idol): Elevate your spiritual space with our Lotus Krishna Idol. Handcrafted in marble dust and poly resin, perfect for Pooja Mandirs or home decor. Order online
-  Updated: 2026-11-14T11:08:20Z
+  Updated: 2026-11-26T14:55:31Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -388,7 +388,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/Kali-standing-on-shiva-statue-polyresin-marble-dust-indoor.jpg?v=1706346763
   Price: ₹1,400.00 INR
 - [Bring Healing Home: Buy Dhanvantari Idol | Arte House](https://artehouse.in/products/dhanvantari-idol): Experience the traditional beauty of Indian culture with the Polymarble Dhanvantari Idol - a unique gift for any occasion. Buy Dhanvantari Murti online.
-  Updated: 2026-11-14T07:04:28Z
+  Updated: 2026-11-25T09:09:25Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -409,7 +409,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/krishna-cow-statue-40-cm_1.png?v=1703394517
   Price: ₹1,350.00 INR
 - [Buy Beautiful Krishna Idol with Cow in Fibre | Arte House](https://artehouse.in/products/krishna-idol-with-cow): Satisfy your desire for an Eye-Catching and Unique 62cm tall Krishna idol with Cow crafted from Fiber - creates an awe-inspiring aura of timelessness
-  Updated: 2026-11-20T06:47:41Z
+  Updated: 2026-11-25T19:19:06Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -430,7 +430,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/GANESHA-IDOL-IN-FIBRE-INDOOR.jpg?v=1706512622
   Price: ₹5,400.00 INR
 - [Awaken Devotion: Buy Exquisite Ayyappa Statues | Arte House](https://artehouse.in/products/ayyappa-statue-online): Awaken your spirit with Arte House's handcrafted Ayyappa statues. Exquisite designs and materials for puja or meditation. Find your perfect murti here.
-  Updated: 2026-11-14T05:04:13Z
+  Updated: 2026-11-27T18:01:20Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -449,14 +449,14 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Authentic Kathakali Mask: Explore Elegance | Arte House](https://artehouse.in/products/kathakali-mask-online): Discover Cultural Elegance With Our Authentic Kathakali Mask. Symbolizing Kerala's Artistry, It's a Vibrant Addition to Your Space. Buy Now at Arte House!
-  Updated: 2026-11-14T09:07:50Z
+  Updated: 2026-11-27T20:29:56Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/KATHAKALI-MASK-ONLINE-WALL-HANGING-KATHAKALI-MASK-IN-FIBRE-INDOOR.jpg?v=1706514393
   Price: ₹3,500.00 INR
 - [Explore Authentic Kathakali Dolls Online | Arte House](https://artehouse.in/products/kathakali-doll-one-foot): Dive into the beauty of Kerala's cultural artistry with our stunning Kathakali Dolls. Shop now and embrace the essence of Kerala's vibrant traditions!
-  Updated: 2026-11-14T09:07:51Z
+  Updated: 2026-11-26T17:51:42Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -470,7 +470,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/murugan-idol-with-peacock-and-snake_1.jpg?v=1703432022
   Price: ₹1,999.00 INR
 - [Bless Your Home : Unique Blessing Krishna Idol | Arte House](https://artehouse.in/products/fiber-krishna-statue): Embrace divinity with our Fiber-Blessing Krishna Idol. Discover Arte House's exquisite Krishna idol collection for a touch of spirituality and Divinity
-  Updated: 2026-11-14T05:04:24Z
+  Updated: 2026-11-26T17:43:16Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -515,7 +515,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/2-FEET-NETTIPATTAM-ELEPHANT-CAPARISON-WALL-HANGING-FOR-HOME-INDOOR.jpg?v=1706514169
   Price: ₹3,000.00 INR
 - [Sacred Serenity: Krishna Idol in Fibre | Arte House](https://artehouse.in/products/krishna-vigraham): Elevate Your Living Space With Sacred Serenity! Explore the Exquisite Krishna Idol in Fiber at Arte House. Bring Divine Beauty Into Your Home. Shop Now!
-  Updated: 2026-11-14T09:08:02Z
+  Updated: 2026-11-25T06:35:10Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -528,21 +528,21 @@
     Availability: Available
     Price: ₹3,200.00 INR
 - [Buy Auspicious Rukmini Idol Made in Fiber | Arte House](https://artehouse.in/products/rukmini-idol): Embrace Divine Energy in Your Space With Our Unique Auspicious Rukmini Idol in Durable Fiber, a Unique Piece of Art. Shop Now and Bring Divinity to Your Space.
-  Updated: 2026-11-14T11:22:26Z
+  Updated: 2026-11-24T18:43:56Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/RUKMINIIDOLINFIBRE-INDOOR.jpg?v=1706351721
   Price: ₹3,500.00 INR
 - [Divine Embrace: Shop Elegant Radhakrishna Idols | Arte House](https://artehouse.in/products/black-radhakrishna-statue-12): Indulge in Timeless Loyalty With Arte House's Captivating Radhakrishna Idols. Deepen Your Love Through Handcrafted Elegance. Shop Now for Divine Bliss!
-  Updated: 2026-11-14T05:04:33Z
+  Updated: 2026-11-26T09:54:22Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/radha-krishna-idol-online-shopping_1.jpg?v=1703343133
   Price: ₹500.00 INR
 - [Buy 16 Cm Beautiful Black Radhakrishna Marble Murti - Arte House](https://artehouse.in/products/black-radhakrishna-16): Bring home the divine love of Radhakrishna Marble Murti from artehouse- Made with the finest quality poly marble- available at affordable price ranges- Buy Now!
-  Updated: 2026-11-14T05:04:30Z
+  Updated: 2026-11-26T10:19:52Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -556,7 +556,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/HanumanStatueforhome15cm_7636c537-3e4a-40ce-b701-e0ee4521ac7c.jpg?v=1718380362
   Price: ₹899.00 INR
 - [Buy Vithoppa Krishnan Idol in Polymarble | Arte House](https://artehouse.in/products/vithoppa-krishnan-idol): Shop the Vithoppa Krishnan Idol Crafted in Polymarble by Arte House. Add Elegance to Your Home Decor With This Beautifully Designed Vithoppa Krishnan Idol.
-  Updated: 2026-11-14T15:10:56Z
+  Updated: 2026-11-25T13:15:04Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -577,49 +577,49 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/LORD-SHIVA-IDOL-IN-MARBLEDUST-INDOOR.jpg?v=1706511814
   Price: ₹2,500.00 INR
 - [Discover Sacred Beauty: Manjady Krishnan Idol | Arte House](https://artehouse.in/products/manjady-krishnan): Discover Divine Beauty With Our Sacred Manjady Krishnan Idol. Elevate Your Space With This Divine Idol and Its Sacred Charm. Don't Hesitate to Explore Now!
-  Updated: 2026-11-14T11:08:20Z
+  Updated: 2026-11-25T08:43:31Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/ManjadyKrishnanIdolinBrassUruli_1.jpg?v=1710750447
   Price: ₹1,250.00 INR
 - [Buy Small Aalila Krishna Idol for Blessings | Arte House](https://artehouse.in/products/small-alila-krishna-idol): Invite Blessings Into Your Home With Our Charming Small Aalila Krishna Idol! This is Perfect for Your Divine Space and a Gift Option for You  Order Today!
-  Updated: 2026-11-14T13:10:35Z
+  Updated: 2026-11-26T12:36:43Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/SMALL-AALILA-KRISHNA-IDOL-IN-POLYMARBLE-INDOOR.jpg?v=1706535509
   Price: ₹750.00 INR
 - [Buy Vasudev Carrying Baby Krishna Statue | Arte House](https://artehouse.in/products/vasudev-carrying-baby-krishna-statue): Welcome Divine Love & Protection! Exquisite Vasudev Carrying Baby Krishna Statue by Arte House. Enhance Your Home With Spiritual Beauty & Blessings. Shop Now!
-  Updated: 2026-11-14T13:10:50Z
+  Updated: 2026-11-26T12:38:20Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/VASUDEV-CARRYING-BABY-KRISHNA-STATUE-IN-POLYMARBLE-INDOOR.jpg?v=1706535713
   Price: ₹1,350.00 INR
 - [Radhakrishna on Swing Statue Under Kadamba Tree | Arte House](https://artehouse.in/products/radhakrishna-on-swing-under-kadamba-tree-statue): Experience Divine Love! Buy the Radhakrishna on Swing Statue at Arte House. Ideal for Pooja Rooms, Living Rooms, or Showcases. Order Now for Elegance!
-  Updated: 2026-11-14T11:22:31Z
+  Updated: 2026-11-25T13:04:47Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/RADHAKRISHNA-ON-SWING-UNDER-KADAMBA-TREE-STATUE-IN-POLYMARBLE-INDOOR.jpg?v=1706514825
   Price: ₹2,100.00 INR
 - [Adorn Your Space: Pearl Krishna Statue | Arte House](https://artehouse.in/products/pearl-krishna-statue): Elevate Your Ambiance With the Captivating Pearl Krishna Statue From Arte House. Perfect for Any Space. Discover Divine Aesthetics With Arte House. Shop Now!
-  Updated: 2026-11-14T11:21:53Z
+  Updated: 2026-11-26T12:08:43Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/PEARL-KRISHNA-STATUE-IN-POLYMARBLE-INDOOR.jpg?v=1706536093
   Price: ₹1,500.00 INR
 - [Bring Divine Vibes With Shankhu Krishna Statue | Arte House](https://artehouse.in/products/shankhu-krishna-statue): Invite Peace and Prosperity With Our Captivating Shankhu Krishna Statue, Handcrafted With Intricate Details. Shop now and Bring the Divine Presence to Home
-  Updated: 2026-11-14T13:10:36Z
+  Updated: 2026-11-25T08:11:55Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/Shankhu-krishna-statue-in-polymarble-indoor.jpg?v=1707894438
   Price: ₹999.00 INR
 - [Embrace Blessings: Ganesha and Krishna Idol | Arte House](https://artehouse.in/products/ganesha-and-krishna-statue): Celebrate the divine duo! Handcrafted by Arte House, our Ganesha and Krishna idol brings blessings to living space. Shop now and embrace their divine presence!
-  Updated: 2026-11-14T07:04:37Z
+  Updated: 2026-11-26T11:41:47Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -640,7 +640,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/SMALL-NETTIPATTAM-FOR-HOME-INDOOR.jpg?v=1706513576
   Price: ₹799.00 INR
 - [Buy Unique Kathakali Mask Wall Hanging | Arte House](https://artehouse.in/products/kathakali-mask-krishna): Embrace the divine energy of Lord Krishna with our Kathakali Mask Wall Hanging. Elevate your space with this vibrant expression of Lord Krishna's essence!
-  Updated: 2026-11-14T09:07:51Z
+  Updated: 2026-11-25T06:48:34Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -680,7 +680,7 @@
     Availability: Available
     Price: ₹2,000.00 INR
 - [Manjady Seeds for Pooja Room and Vishu kani from Guruvayur](https://artehouse.in/products/manjady-seeds-adenanthera-pavonina-or-red-lucky-seeds-for-pooja-room-and-vishu-kani): Manjady Seeds for Pooja Room and Vishu kani from Guruvayur brought to you by Arte House. Elevate Your Sacred Moments in Pooja Rooms and Spiritual Rituals with Adenanthera Pavonina seeds.
-  Updated: 2026-11-14T15:10:54Z
+  Updated: 2026-11-23T02:26:05Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -767,7 +767,7 @@
     Availability: Available
     Price: ₹649.00 INR
 - [Celebrate Vishu with Arte House: Order your Vishukani kit Now](https://artehouse.in/products/vishu-kani-kit-with-polymarble-krishna-idol-15-cm): Celebrate the vibrant spirit of Vishu with our meticulously crafted Vishukani kit. Find everything you need for a traditional celebration. Shop with us!
-  Updated: 2026-11-14T15:11:25Z
+  Updated: 2026-11-29T00:14:47Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -849,14 +849,14 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/Polymarble-hanuman-Statue-Brown-color.png?v=1734017813
   Price: ₹499.00 INR
 - [3D Polymarble Thrissur Pooram Thekkottirakkam Fridge Magnet](https://artehouse.in/products/3d-polymarble-thrissur-pooram-thekkottirakkam-fridge-magnet): Celebrate Kerala’s vibrant culture with 3D Polymarble Thrissur Pooram Thekkottirakkam theme fridge magnet. A perfect souvenir for festival lovers and collectors
-  Updated: 2026-08-31T07:01:01Z
+  Updated: 2026-11-22T16:04:36Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/3d-Fridge-Magnet-in-polymarble-thrissurpooram-thekkottirakkam-theme.jpg?v=1750263454
   Price: ₹199.00 INR
 - [3D Polymarble Kerala Pooram Elephant Set of 4 Fridge Magnets](https://artehouse.in/products/3d-polymarble-kerala-pooram-elephant-set-of-4-fridge-magnets): Celebrate Kerala Pooram with our 3D Polymarble fridge magnet set of 4, featuring majestic Pooram elephants. Perfect for festival lovers and Kerala fans.
-  Updated: 2026-11-14T15:11:24Z
+  Updated: 2026-11-22T16:04:34Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -870,48 +870,48 @@
     Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/ceramic_kerala_theme.jpg?v=1750263454
     Price: ₹749.00 INR
 - [3D Buddha Head Fridge Magnet – Golden & White Finish](https://artehouse.in/products/3d-buddha-head-fridge-magnet-white): Bring peace to your space with this 3D Buddha Head fridge magnet in a stunning golden & copper finish. Perfect for home decor, gifting & spiritual collections.
-  Updated: 2026-08-20T06:08:49Z
+  Updated: 2026-11-22T16:04:33Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/20250224_174628.jpg?v=1741082600
   Price: ₹199.00 INR
 - [3D Kathakali Fridge Magnet – Kerala Souvenir | Polymarble](https://artehouse.in/products/3d-kathakali-fridge-magnet-polymarble): Shop this 3D Kathakali fridge magnet made of premium polymarble. A perfect Kerala souvenir with vibrant colors, strong magnet, and intricate detailing.
-  Updated: 2026-01-13T05:25:00Z
+  Updated: 2026-11-22T16:04:33Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/kathakali_-dancing-pose-fridge-magnet_e0271929-3f1f-4053-bb24-86e7a0bcd713.jpg?v=1740548864
   Price: ₹349.00 INR
 - [Divine Fridge Magnets Collection](https://artehouse.in/products/fridge-magnet-bundle): Flat 100 Rs Shipping charge until 10 magnets. Buy more to get exciting discounts and free shipping !!!
-  Updated: 2026-09-27T11:25:52Z
+  Updated: 2026-11-22T16:04:33Z
   Vendor: Arte House
   Product Type: byobSuite
   Availability: Available
   Price: ₹0.00 INR
 - [3D Buddha Head Fridge Magnet – Antique Copper Finish](https://artehouse.in/products/3d-polymarble-fridge-magnet-buddha-head-theme-antique): Bring peace to your space with this 3D Buddha Head fridge magnet in a stunning golden & copper finish. Perfect for home decor, gifting & spiritual collections.
-  Updated: 2026-02-04T01:47:36Z
+  Updated: 2026-11-22T16:04:32Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/3d-Fridge-Magnet-in-polymarble-budha-head.jpg?v=1741082600
   Price: ₹199.00 INR
 - [Kerala Snake Boat Race Vellamkali 3D Polymarble Fridge Magnet](https://artehouse.in/products/kerala-snake-boat-race-vellamkali-3d-polymarble-fridge-magnet): Celebrate Kerala’s cultural heritage with the Vellamkali 3D Polymarble Fridge Magnet. A perfect souvenir showcasing the iconic Boat Race, ideal for home decor.
-  Updated: 2025-12-15T06:47:01Z
+  Updated: 2026-11-22T16:04:31Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/KeralaSnakeBoatRaceVellamkali.jpg?v=1741102923
   Price: ₹199.00 INR
 - [KSRTC Aanavandi Munnar Kerala 3D Polymarble Fridge Magnet](https://artehouse.in/products/kerala-ksrtc-aanavandi-3d-polymarble-fridge-magnet-munnar-souvenir): Bring home a piece of Kerala with this 3D KSRTC Aanavandi fridge magnet. Featuring the iconic bus in Munnar, this polymarble magnet makes a perfect souvenir.
-  Updated: 2026-06-05T17:44:32Z
+  Updated: 2026-11-22T16:04:31Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/KSRTCAanavandiinMunnar.jpg?v=1741102895
   Price: ₹199.00 INR
 - [3D Polymarble Kathakali Dance Theme Fridge Magnet. Buy Now.](https://artehouse.in/products/mohiniyattam-kerala-traditional-dance-3d-polymarble-fridge-magnet): Celebrate Kerala’s rich cultural heritage with our 3D Polymarble fridge magnet featuring the iconic Kathakali dance. Perfect for culture lovers and collectors.
-  Updated: 2025-12-15T06:40:29Z
+  Updated: 2026-11-22T16:04:31Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -932,7 +932,7 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/VISHU-KANI-ITEMS-KIT-WITH-MULTICOLOR-GURUVAYURAPPAN-IDOL-14CM.jpg?v=1742900999
   Price: ₹999.00 INR
 - [Vishu Kani Items Kit with multicolor Guruvayur Krishna Idol](https://artehouse.in/products/vishu-kani-items-kit-guruvayur-krishna-idol-35-cm): Celebrate Vishu with a traditional Vishu Kani Items Kit featuring a 35 cm multicolor Guruvayur Krishna idol and essentials. Buy online from ArteHouse today.
-  Updated: 2026-07-05T13:43:46Z
+  Updated: 2026-11-26T22:58:15Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -946,175 +946,175 @@
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/guruvayur-krishna-idol-pooja-home-decor.png?v=1774081242
   Price: ₹2,000.00 INR
 - [Glossy Lifelike Malliyoor Ganesha Round Fridge Magnet](https://artehouse.in/products/malliyoor-ganesha-fridge-magnet-lifelike-glossy): Buy Malliyoor Ganesha Round fridge magnet with a lifelike multicolour glossy finish. Perfect for pooja room décor, home styling, and meaningful gifting options.
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-22T16:04:31Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/malliyoor-ganesha-fridge-magnet.jpg?v=1789406785
   Price: ₹150.00 INR
 - [Ushapooja Guruvayurappan Fridge Magnet | Black & White](https://artehouse.in/products/ushapooja-guruvayurappan-fridge-magnet-black-white): Lifelike black and white Ushapooja Guruvayurappan fridge magnet with glossy finish, perfect for pooja rooms, home décor, and meaningful spiritual gifting.
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-22T16:04:30Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/ushapooja-guruvayurappan-fridge-magnet-gold-toned-black-white-glossy-metal-70mm-1_a82fc8a5-a302-4dca-81ab-2e1d5005997b.png?v=1779883089
   Price: ₹150.00 INR
 - [Multicolor Lifelike Ushapooja Guruvayurappan Fridge Magnet](https://artehouse.in/products/ushapooja-guruvayurappan-fridge-magnet): Bring home this multicoloured round-shaped lifelike Ushapooja Guruvayurappan fridge magnet and add a spiritual touch to your space. Designed in a glossy finish, this religious decorative magnet features Lord Guruvayurappan in Ushapooja form with fine detailing, traditional ornaments, and a classic temple-style look. The multicolour artwork gives this devotional fridge magnet a bright and graceful feel, making it a lovely addition to your refrigerator, pooja room, or any metal surface. Made with metal and plastic, this glossy religious decorative magnet is lightweight, durable, and easy to place. A simple and thoughtful choice for daily devotion, home décor, and gifting. Premium Design: Beautiful lifelike fridge magnet with multicolour Ushapooja Guruvayurappan artwork, fine detailing, and a glossy finish that gives it a bright and elegant look. Material: Made with metal for a strong build, smooth finish, and long-lasting use. Versatile Decor: Perfect for pooja rooms, home décor, car interiors, refrigerators, office lockers, or as a meaningful religious gift. Sticks well to any metal surface. Easy Maintenance: Easy to clean with a soft dry or slightly damp cloth. The glossy finish helps keep it looking neat and bright. Note: Product colour may vary slightly due to lighting during photography or screen settings. Size: The fridge magnet measures 5 cm in width, 5 cm in height, and 3 mm in depth.
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-27T16:37:18Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/Ushapooja_fridge_magnet.jpg?v=1793722383
   Price: ₹150.00 INR
 - [Lord Guruvayurappan round Fridge Magnet Multicolour Glossy](https://artehouse.in/products/lord-guruvayurappan-fridge-magnet): Buy multicolour lifelike Lord Guruvayurappan Round fridge magnet with glossy finish. Perfect for pooja room, home décor, and thoughtful gifting. Order now.
-  Updated: 2026-11-20T07:10:52Z
+  Updated: 2026-11-28T13:43:10Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/guruvayurappan-fridge-magnet.png?v=1789455294
   Price: ₹150.00 INR
 - [Parasainikkadavu Muthappan Fridge Magnet Multicolour](https://artehouse.in/products/parassinikkadavu-muthappan-fridge-magnet): Buy lifelike Parassinikkadavu Muthappan fridge magnet in multicolour glossy finish. Ideal for pooja room, décor & gifting. Order now.
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-22T16:04:29Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/muthappan_fridge_magnet_2.jpg?v=1789535960
   Price: ₹150.00 INR
 - [Chottanikkara Bhagavathi Fridge Magnet](https://artehouse.in/products/chottanikkara-bhagavathi-fridge-magnet): Buy Lifelike multicolour Chottanikkara Bhagavathi fridge magnet with glossy finish. Perfect for pooja room, home décor, daily devotion, and gifting.
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-27T16:44:41Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/chottanikkara-devi-fridge-magnet_7bde6d84-c517-46a0-b237-f717a18e9abe.png?v=1789453386
   Price: ₹150.00 INR
 - [Mookambika Devi Fridge Magnet](https://artehouse.in/products/mookambika-devi-fridge-magnet): Lifelike multicolour Mookambika Devi fridge magnet with glossy finish. Perfect for pooja room, study space, home décor, daily devotion, and gifting.
-  Updated: 2026-11-20T07:10:58Z
+  Updated: 2026-11-28T13:43:43Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/mookambika-devi-fridge-magnet.jpg?v=1789535831
   Price: ₹150.00 INR
 - [Ayyappa Swami Fridge Magnet | Lifelike Multicolour](https://artehouse.in/products/ayyappa-swami-fridge-magnet): Lifelike multicolour Ayyappa Swami fridge magnet with glossy finish. Perfect for pooja room, home décor, daily devotion, and spiritual gifting.
-  Updated: 2026-11-19T07:35:15Z
+  Updated: 2026-11-28T13:42:44Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/sabarimala-ayyappan-fridge-magnet-handcrafted-multicolour-glossy-metal-70mm-0_695ebfe8-c712-4c45-8b29-339d7d86b571.jpg?v=1789536101
   Price: ₹150.00 INR
 - [Ayyappa Swami on Tiger Fridge Magnet](https://artehouse.in/products/ayyappa-swami-on-tiger-fridge-magnet): Multicolour Ayyappa Swami on tiger fridge magnet with glossy finish. Perfect for pooja room, home décor, daily devotion, and spiritual gifting.
-  Updated: 2026-11-15T21:59:17Z
+  Updated: 2026-11-27T16:37:20Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/ayyappa_on_tiger_fridge_magnet_1.jpg?v=1794588994
   Price: ₹150.00 INR
 - [Drishti Ganesha Fridge Magnet Multicolour Glossy](https://artehouse.in/products/drishti-ganesha-multicolour-glossy-fridge-magnet): Buy lifelike Drishti Ganesha fridge magnet in multicolour glossy finish. Ideal for protection, pooja room, décor and gifting.
-  Updated: 2026-11-16T14:44:57Z
+  Updated: 2026-11-27T16:44:40Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/drishti-ganesha-fridge-magnet-handcrafted-multicolour-glossy-metal-70mm-0_f33086f2-7f77-4511-ae50-0cc26177f2aa.png?v=1779950905
   Price: ₹150.00 INR
 - [Lifelike Lord Ganesha Fridge Magnet Multicolour Glossy](https://artehouse.in/products/arte-house-lord-ganesha-fridge-magnet-lifelike-multicoloured-glossy-religious-refrigerator-magnet-5-x-5-cm): Buy lifelike Lord Ganesha fridge magnet in multicolour glossy finish. Perfect for pooja room, décor and gifting.
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-28T13:43:19Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/lord-ganesha-fridge-magnet.png?v=1789452923
   Price: ₹150.00 INR
 - [Panchamukhi Ganesha Round Fridge Magnet](https://artehouse.in/products/panchamukhi-ganesha-fridge-magnet): Multicolour Panchamukhi Ganesha round fridge magnet (70mm) with glossy finish. Perfect for pooja room, home décor, protection, and spiritual gifting.
-  Updated: 2026-11-17T03:56:07Z
+  Updated: 2026-11-22T16:04:27Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/panchamukhi-ganesha-fridge-magnet.jpg?v=1789407170
   Price: ₹150.00 INR
 - [Goddess Lakshmi Round Fridge Magnet](https://artehouse.in/products/goddess-lakshmi-round-fridge-magnet): Multicolour Goddess Lakshmi round fridge magnet (70mm) with glossy finish. Perfect for pooja room, home décor, prosperity, and festive gifting.
-  Updated: 2026-11-20T07:10:56Z
+  Updated: 2026-11-25T06:57:05Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/goddess-lakshmi-fridge-magnet.jpg?v=1789538871
   Price: ₹150.00 INR
 - [Lord Brahma Round Fridge Magnet](https://artehouse.in/products/lord-brahma-multicolour-fridge): Multicolour Lord Brahma round fridge magnet (70mm) on lotus with glossy finish. Ideal for pooja room, home décor, daily devotion, and spiritual gifting.
-  Updated: 2026-11-17T18:03:09Z
+  Updated: 2026-11-22T16:04:27Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/lord-brahma-fridge-magnet-handcrafted-multicolour-glossy-metal-70mm-0_6f26936a-700c-4b74-bf2f-26442c9181cc.png?v=1779960326
   Price: ₹150.00 INR
 - [Dancing Ganesha Round Fridge Magnet](https://artehouse.in/products/dancing-ganesha-round-fridge-magnet): Buy Metal Multicolour Dancing Ganesha round fridge magnet (70mm) with glossy finish. Perfect for pooja room, home décor, positive energy, and gifting.
-  Updated: 2026-11-15T07:11:06Z
+  Updated: 2026-11-22T16:04:26Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/dancing-ganesha-fridge-magnet-handcrafted-multicolour-glossy-metal-70mm-0_62662377-c7aa-474f-893d-34bff867412f.png?v=1779961854
   Price: ₹150.00 INR
 - [Saraswathi Devi Round Fridge Magnet](https://artehouse.in/products/saraswathi-devi-round-fridge-magnet): Multicolour Saraswathi Devi round fridge magnet (70mm) with glossy finish. Ideal for study room, pooja space, home décor, and thoughtful gifting.Buy Now
-  Updated: 2026-11-17T18:04:58Z
+  Updated: 2026-11-26T05:18:46Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/goddess-saraswathi-fridge-magnet.png?v=1789454843
   Price: ₹150.00 INR
 - [Goddess Lakshmi Round Fridge Magnet](https://artehouse.in/products/goddess-lakshmi-fridge-magnet): Multicolour Goddess Lakshmi round fridge magnet (70mm) in glossy metal. Perfect for pooja room, home décor, Festivals, prosperity, and gifting.Order now
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-26T05:18:42Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/Standing_Goddess_Lakshmi_Fridge_Magnet.png?v=1789453111
   Price: ₹150.00 INR
 - [Lord Dattatreya Round Fridge Magnet](https://artehouse.in/products/lord-dattatreya-fridge-magnet): Multicolour Lord Dattatreya round fridge magnet (70mm) in glossy metal, perfect for pooja room, home décor, daily devotion, and meaningful spiritual gifting.
-  Updated: 2026-11-17T03:56:08Z
+  Updated: 2026-11-26T05:18:46Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/lord-dattatreya-fridge-magnet.png?v=1789452875
   Price: ₹150.00 INR
 - [Panchamukhi Hanuman Round Fridge Magnet](https://artehouse.in/products/panchamukhi-hanuman-fridge-magnet): Multicolour Panchamukhi Hanuman round fridge magnet (70mm) in glossy metal, perfect for pooja room, protection, home décor, daily devotion, and gifting. Order now.
-  Updated: 2026-11-20T07:10:57Z
+  Updated: 2026-11-26T05:50:54Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/panchmukhi_hanuman_fridge_magnet.jpg?v=1789537212
   Price: ₹150.00 INR
 - [Lord Dhanwanthari Round Fridge Magnet](https://artehouse.in/products/lord-dhanwanthari-fridge-magnet): Multicolour Lord Dhanwanthari round fridge magnet (70mm) in glossy metal, perfect for pooja room, health spaces, home décor, daily devotion, and gifting. Order now.
-  Updated: 2026-11-20T07:10:56Z
+  Updated: 2026-11-26T05:18:46Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/lord-dhanvantari-fridge-magnet-handcrafted-multicolour-glossy-metal-70mm-0_581705ec-1303-400b-bce7-82cf0ff2ca9d.png?v=1779968956
   Price: ₹150.00 INR
 - [Blessing Murugan Round Fridge Magnet](https://artehouse.in/products/blessing-murugan-fridge-magnet): Multicolour Lord Murugan round fridge magnet (70mm) in glossy metal, perfect for pooja room, home décor, daily devotion, and meaningful gifting. Order now.
-  Updated: 2026-11-17T18:04:07Z
+  Updated: 2026-11-27T06:39:06Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/Blessing_Murugan_Fridge_Magnet_1dc72525-94d1-47d0-8a8e-354e6fc0e030.png?v=1789453297
   Price: ₹150.00 INR
 - [Lord Balaji Round Fridge Magnet](https://artehouse.in/products/lord-balaji-metal-fridge-magnet): Multicolour Lord Balaji round fridge magnet (70mm) in glossy metal, perfect for pooja room, home décor, daily devotion, and meaningful spiritual gifting. Order now.
-  Updated: 2026-11-20T07:10:52Z
+  Updated: 2026-11-27T06:39:07Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/tirupati-balaji-fridge-magnet.png?v=1789455751
   Price: ₹150.00 INR
 - [Meditating Hanuman Round Fridge Magnet | 70mm Glossy Metal](https://artehouse.in/products/meditating-hanuman-round-glossy-metal-fridge-magnet-70mm): Multicolour Meditating Hanuman round fridge magnet (70mm) in glossy metal. Perfect for pooja room, meditation space, home décor, and spiritual gifting.
-  Updated: 2026-11-20T07:10:56Z
+  Updated: 2026-11-26T05:18:46Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/meditating-hanuman-fridge-magnet.png?v=1789453037
   Price: ₹150.00 INR
 - [Arte House Meditating Shiva Fridge Magnet | Multicoloured 70 mm](https://artehouse.in/products/meditating-shiva-fridge-magnet-70-mm-diameter): Multicolour Meditating Lord Shiva round fridge magnet (70mm) in glossy metal. Ideal for pooja room, meditation décor, and spiritual gifting. Order now.
-  Updated: 2026-11-11T23:22:06Z
+  Updated: 2026-11-25T06:57:05Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/8050/0971/files/meditating-lord-shiva-round-fridge-magnet-70mm-glossy-metal-multicolour-1.png?v=1778830329
   Price: ₹150.00 INR
 - [Hanuman Maruthvamala Round Magnet | 70mm Glossy Metal](https://artehouse.in/products/hanuman-maruthvamala-round-glossy-metal-fridge-magnet-70mm): Multicolour Hanuman carrying Maruthvamala round fridge magnet (70mm) in glossy metal. Ideal for pooja room, home décor, strength, and gifting.
-  Updated: 2026-11-20T07:10:52Z
+  Updated: 2026-11-26T05:18:47Z
   Vendor: Arte House
   Product Type: 
   Availability: Available
@@ -1125,10 +1125,10 @@
 ## Collections
 
 - [Idols and Statues](https://artehouse.in/collections/idols-and-statues): Idols and Statues from Guruvayur, Kerala. Revamp your pooja room and living spaces with an extensive collection of Kerala Idols and Showpieces.
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-22T12:17:42Z
   Total Products: 148
 - [Krishna Idols](https://artehouse.in/collections/krishna-idols): Shop Krishna Idols Online - Unique and Handcrafted Lord Krishna Idols Online Shopping for your Home or Temple. Get the Best Deals and Discounts Buy now!
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-22T12:17:42Z
   Total Products: 103
 - [Murugan Idols](https://artehouse.in/collections/murugan-idols): Buy handmade statues of Lord Murugan online from Artehouse in different materials and colors. Get the Best Deals and Discounts Buy now!
   Updated: 2026-10-06T11:21:51Z
@@ -1173,13 +1173,13 @@
   Updated: 2026-11-05T12:18:07Z
   Total Products: 5
 - [Seasonal Decor](https://artehouse.in/collections/seasonal-decor)
-  Updated: 2026-11-17T12:15:22Z
+  Updated: 2026-11-23T12:17:29Z
   Total Products: 34
 - [Vishu Decor](https://artehouse.in/collections/vishu-decor)
-  Updated: 2026-11-17T12:15:22Z
+  Updated: 2026-11-23T12:17:29Z
   Total Products: 37
 - [Onam Decor](https://artehouse.in/collections/onam-decor)
-  Updated: 2026-11-17T12:15:22Z
+  Updated: 2026-11-23T12:17:29Z
   Total Products: 8
 - [Christmas Decor](https://artehouse.in/collections/christmas-decor)
   Updated: 2024-12-01T10:16:07Z
@@ -1200,13 +1200,13 @@
   Updated: 2026-10-19T11:18:55Z
   Total Products: 6
 - [Vishu Kani Kits](https://artehouse.in/collections/vishu-kani-kits): Each festival in India comes with its unique set of customs and rituals. Guess what sets apart Vishu from other festivals in Kerala? Yes. The Vishu Kani. Waking up to a dreamy, spectacular Vishu Kani with all those lights, decors, and a Charming Krishna is a pleasant memory indeed. This is especially true for people living outside Kerala for whom the memories of traditional Vishu Kani in their childhood are nothing short of a heartwarming nostalgia. Each year when Vishu approaches, they get ready to relive that nostalgia by frantically searching for a Beautiful Krishna and other decors for setting up the Vishu Kani. But, chances are that they never really find all the items together. Are you one of them? We have got some good news for you. Buy your Vishu Kani set online. This is where we, Arte House, come in and make your Vishu memorable. We have created an assortment of all necessary items required for making a Vishu Kani. A beautiful Krishna Idol is the primary requirement. We have the largest collection of Guruvayur Krishna Idols one of which would definitely appease your mind. Next comes the decorative fan-shaped cloth known as Thiruudayada. It is available in 4 different colors. A brass Vaalkannadi or brass metal piece is another necessary element. Place some kunnikuru or manjady in a brass uruli. Add some fruits, vegetables, and silk cloth—light your lamps or nilavilakku. Lo and behold, your Vishu Kani is ready! Choose from a variety of combos based on your budget and height preference. All accessories are also individually available for purchase. We provide all-India Delivery. All the rates displayed on the idols are inclusive of Delivery charges and GST. So, there are no hidden charges, unless you opt for COD. COD is available only on idols below 1000 Rs and would cost you an additional 50 Rs as Couriers charge this extra amount for Cash Collection. So, the best option is to go with prepaid orders. All payments are secured and collected through companies like Razorpay and Instamojo which have strict regulations and Security features to avoid any scams. So, by now you should have got an answer to that nagging question ”Where to buy Vishu Kani kit online?” Come, Explore our collections below.
-  Updated: 2026-11-17T12:15:22Z
+  Updated: 2026-11-23T12:17:29Z
   Total Products: 27
 - [Thiru Udayadas](https://artehouse.in/collections/thiru-udayadas)
   Updated: 2026-09-16T11:27:56Z
   Total Products: 7
 - [Best Sellers](https://artehouse.in/collections/best-sellers)
-  Updated: 2026-11-17T12:15:22Z
+  Updated: 2026-11-23T12:17:29Z
   Total Products: 42
 - [Ganesha Idols](https://artehouse.in/collections/ganesha-idols): Discover The Exclusive Collection of Ganesh Idols and Wall Decor At Arte House Whenever something new begins, it is celebrated with a Ganesha Idol. The magnificent range of Ganesha idols at Arte House is the most unique one that you won't find anywhere else. Whether you are looking for a Ganesh idol to add to your temple, for home decor, or for gifting someone, we have a wide range of Ganpati idols that you would love to buy. Ganesha idol is considered a symbol of a good start, so embrace the new beginnings with one-of-a-kind Ganesha idols at Arte House. Ganesha Statue In Marble Dust Our collection of Ganesha idols features Ganesha statues crafted using marble dust that capture every intricate detail, showcasing the devotion and artistry put into their creation. Ganesha Idol in Fibre If you want a more contemporary and lightweight option, our Ganesha Idol in Fibre is perfect. These idols are made with high-quality fibre material, ensuring durability and ease of handling. Ganesha Vetiver Wall Decor We also offer a Ganesha Vetiver Wall Decor that adds a unique and artistic touch to your walls. They create a serene ambiance in your home while adding a touch of cultural charm. Embrace New Beginnings with Exquisite Ganesha Idols and decor at Arte House Whether you are starting a new chapter or simply looking to enhance your spiritual practice and home decor, our exclusive collection of Ganesha Idols at ArteHouse will surely entice you. Visit Arte House today and discover the beauty of our unique collection.
   Updated: 2026-08-13T11:20:16Z
@@ -1245,13 +1245,13 @@
   Updated: 2025-02-20T16:11:31Z
   Total Products: 0
 - [Fridge Magnets](https://artehouse.in/collections/fridge-magnets)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 301
 - [Products](https://artehouse.in/collections/all)
-  Updated: 2026-11-20T12:16:58Z
-  Total Products: 721
+  Updated: 2026-11-28T12:21:56Z
+  Total Products: 755
 - [Gods Fridge Magnets](https://artehouse.in/collections/gods-fridge-magnets)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 118
 - [Inspirational Quotes](https://artehouse.in/collections/inspirational-quotes)
   Updated: 2026-11-09T12:16:08Z
@@ -1269,7 +1269,7 @@
   Updated: 2026-09-21T11:21:29Z
   Total Products: 18
 - [Spiritual Destinations](https://artehouse.in/collections/spiritual-destinations)
-  Updated: 2026-11-15T12:16:51Z
+  Updated: 2026-11-26T12:19:21Z
   Total Products: 29
 - [Cute Couples Magnets](https://artehouse.in/collections/cute-couples-magnets)
   Updated: 2026-08-30T11:19:02Z
@@ -1278,16 +1278,16 @@
   Updated: 2026-09-23T11:28:41Z
   Total Products: 12
 - [All Gods](https://artehouse.in/collections/all-gods)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 40
 - [Cute Gods](https://artehouse.in/collections/cute-gods)
-  Updated: 2026-11-15T12:16:51Z
+  Updated: 2026-11-26T12:19:21Z
   Total Products: 43
 - [Holy Symbols](https://artehouse.in/collections/holy-symbols)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-26T12:19:21Z
   Total Products: 22
 - [All Gods plus symbols](https://artehouse.in/collections/all-gods-copy)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 72
 - [Monuments](https://artehouse.in/collections/monuments)
   Updated: 2026-09-28T11:18:43Z
@@ -1296,10 +1296,10 @@
   Updated: 2026-09-19T10:52:51Z
   Total Products: 8
 - [Magnet Best sellers](https://artehouse.in/collections/magnet-best-sellers)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 82
 - [Kerala Watercolour Fridge Magnets](https://artehouse.in/collections/kerala-watercolour-fridge-magnets): Bring home the colours of God's Own Country. Painterly watercolour fridge magnets of 23 Kerala places, from the backwaters of Alappuzha and Kumarakom to the tea hills of Munnar, the cliffs of Varkala and the temple town of Guruvayur. Each is a 70 mm round metal badge magnet with a glossy laminated print, made as a Kerala travel souvenir and gift.
-  Updated: 2026-11-05T12:18:07Z
+  Updated: 2026-11-27T12:18:24Z
   Total Products: 23
 - [Magnet sets](https://artehouse.in/collections/magnet-sets)
   Updated: 2026-11-12T12:16:20Z
@@ -1308,8 +1308,8 @@
   Updated: 2026-11-20T12:16:58Z
   Total Products: 27
 - [Kerala Souvenir Fridge Magnets](https://artehouse.in/collections/kerala-souvenir-fridge-magnets): Kerala souvenir fridge magnets in watercolour art: 70 mm glossy metal badge magnets of famous places. A travel keepsake and gift.
-  Updated: 2026-11-05T12:18:07Z
-  Total Products: 24
+  Updated: 2026-11-27T12:18:24Z
+  Total Products: 58
 - [Tamil Nadu Souvenir Fridge Magnets](https://artehouse.in/collections/tamil-nadu-souvenir-fridge-magnets): Tamil Nadu souvenir fridge magnets in watercolour art: 70 mm glossy metal badge magnets of famous places. A travel keepsake and gift.
   Updated: 2026-11-06T12:16:17Z
   Total Products: 17
@@ -1323,7 +1323,7 @@
   Updated: 2026-11-01T09:56:15Z
   Total Products: 10
 - [Rajasthan Souvenir Fridge Magnets](https://artehouse.in/collections/rajasthan-souvenir-fridge-magnets): Rajasthan souvenir fridge magnets in watercolour art: 70 mm glossy metal badge magnets of famous places. A travel keepsake and gift.
-  Updated: 2026-11-05T12:18:07Z
+  Updated: 2026-11-22T12:17:42Z
   Total Products: 18
 - [Telangana Souvenir Fridge Magnets](https://artehouse.in/collections/telangana-souvenir-fridge-magnets): Telangana souvenir fridge magnets in watercolour art: 70 mm glossy metal badge magnets of famous places. A travel keepsake and gift.
   Updated: 2026-11-05T12:18:07Z
@@ -1332,16 +1332,16 @@
   Updated: 2026-11-20T12:16:58Z
   Total Products: 19
 - [European City Souvenir Fridge Magnets](https://artehouse.in/collections/european-city-souvenir-fridge-magnets): Painted-style European city souvenir fridge magnets: Paris, Rome, Santorini, Swiss Alps and more. 70 mm glossy metal badge magnets for collectors.
-  Updated: 2026-11-05T12:18:07Z
+  Updated: 2026-11-21T12:17:13Z
   Total Products: 53
 - [[Shipping] General profile](https://artehouse.in/collections/shipping-95155880171)
-  Updated: 2026-11-20T12:16:58Z
-  Total Products: 489
+  Updated: 2026-11-27T12:18:24Z
+  Total Products: 523
 - [[Shipping] Magnets](https://artehouse.in/collections/shipping-114117738731)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 222
 - [Bundle - South Indian Places](https://artehouse.in/collections/bundle-south-indian-places)
-  Updated: 2026-11-13T10:36:57Z
+  Updated: 2026-11-27T12:18:24Z
   Total Products: 44
 - [Bundle - Rest of India](https://artehouse.in/collections/bundle-rest-of-india)
   Updated: 2026-11-13T10:36:58Z
@@ -1350,20 +1350,26 @@
   Updated: 2026-11-13T10:36:58Z
   Total Products: 30
 - [Bundle - Gods](https://artehouse.in/collections/bundle-gods)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 49
 - [Bundle - Cute Gods](https://artehouse.in/collections/bundle-cute-gods)
-  Updated: 2026-11-15T12:16:51Z
+  Updated: 2026-11-26T12:19:21Z
   Total Products: 41
 - [Bundle - Symbols](https://artehouse.in/collections/bundle-symbols)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-26T12:19:21Z
   Total Products: 23
 - [Bundle - Holy Places](https://artehouse.in/collections/bundle-holy-places)
-  Updated: 2026-11-15T12:16:51Z
+  Updated: 2026-11-26T12:19:21Z
   Total Products: 32
 - [Magnet Bundle -  Eligible](https://artehouse.in/collections/magnet-bundle-eligible)
-  Updated: 2026-11-20T12:16:58Z
+  Updated: 2026-11-28T12:21:56Z
   Total Products: 258
+- [COD Eligible (internal)](https://artehouse.in/collections/cod-eligible-internal): Internal collection for Cash on Delivery rules: all magnets and Manjady seeds. Not for display.
+  Updated: 2026-11-28T12:21:56Z
+  Total Products: 534
+- [Incredible Kerala Fridge Magnets](https://artehouse.in/collections/incredible-kerala-fridge-magnets): Exclusive Arte House Incredible Kerala fridge magnets: beautiful Kerala places creatively illustrated on 70 mm glossy metal magnets. Perfect souvenirs and gifts.
+  Updated: 2026-11-24T17:10:18Z
+  Total Products: 34
 
 ## Blogs
 
@@ -1467,6 +1473,8 @@
   Updated: 2026-10-25T17:01:55Z
 - [God Fridge Magnets – Build Your Set](https://artehouse.in/pages/god-fridge-magnets)
   Updated: 2026-11-13T16:31:32Z
+- [Incredible Kerala Fridge Magnet Collection](https://artehouse.in/pages/incredible-kerala-fridge-magnet-collection)
+  Updated: 2026-11-25T10:49:24Z
 
 ## Policies
 
