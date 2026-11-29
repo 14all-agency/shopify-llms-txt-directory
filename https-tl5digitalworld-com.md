@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-07-13T14:47:21Z
 - Contact Email: wldunlimitedventures@gmail.com
-- Updated At: 2026-11-21T00:24:35.872Z
+- Updated At: 2026-11-29T00:25:10.745Z
 
 ## Products
 
@@ -690,12 +690,19 @@
   Image: https://cdn.shopify.com/s/files/1/0947/2947/0272/files/ScienceDetectives_ExploreandDiscover.png?v=1794355129
   Price: $9.99 USD
 - [Printable Math Workbook for Kids | Math Masters STEM](https://tl5digitalworld.com/products/math-masters-stem-workbook-for-kids-fun-math-activities-real-world-challenges): Make math meaningful with Math Masters, a 30-page printable PDF workbook for kids featuring real-world challenges and positive Black representation.
-  Updated: 2026-11-19T00:22:55Z
+  Updated: 2026-11-21T08:19:54Z
   Vendor: TL5 Digital World
   Product Type: Digital STEM Workbook
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0947/2947/0272/files/MathMastersVictoryCover.png?v=1795047115
   Price: $9.99 USD
+- [Printable STEM Invention Workbook for Kids Ages 8–12](https://tl5digitalworld.com/products/young-inventors-academy-stem-invention-engineering-workbook-for-kids-ages-8-12-30-page-printable-pdf): Explore invention and engineering with Young Inventors Academy, a 30-page printable STEM workbook for ages 8–12 featuring creative design challenges.
+  Updated: 2026-11-28T00:09:31Z
+  Vendor: TL5 Digital World
+  Product Type: Digital STEM Workbook
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0947/2947/0272/files/YoungInventorsinaColorfulSTEMWorkshop.png?v=1795566878
+  Price: $7.99 USD
 
 ## Collections
 
@@ -745,8 +752,8 @@
   Updated: 2026-10-04T21:24:15Z
   Total Products: 12
 - [Digital Workbooks](https://tl5digitalworld.com/collections/digital-workbooks)
-  Updated: 2026-10-05T00:46:30Z
-  Total Products: 31
+  Updated: 2026-11-25T00:52:10Z
+  Total Products: 32
 - [Personal Finance](https://tl5digitalworld.com/collections/personal-finance)
   Updated: 2026-10-05T00:46:30Z
   Total Products: 12
@@ -793,14 +800,14 @@
   Updated: 2026-10-17T01:31:36Z
   Total Products: 1
 - [STEM Learning](https://tl5digitalworld.com/collections/stem-learning)
-  Updated: 2026-11-19T00:18:53Z
-  Total Products: 7
+  Updated: 2026-11-25T00:52:10Z
+  Total Products: 8
 - [Math Masters](https://tl5digitalworld.com/collections/math-masters)
-  Updated: 2026-11-19T00:18:53Z
-  Total Products: 1
+  Updated: 2026-11-25T00:52:10Z
+  Total Products: 2
 - [Black boys in STEM](https://tl5digitalworld.com/collections/black-boys-in-stem)
-  Updated: 2026-11-19T00:18:53Z
-  Total Products: 1
+  Updated: 2026-11-25T00:52:10Z
+  Total Products: 2
 
 ## Blogs
 
@@ -1049,6 +1056,18 @@
     Author: Admin
   - [Career Change Guide for a Practical New Start](https://tl5digitalworld.com/blogs/news/career-change-guide-practical-new-start): Career Change Guide for a Practical New Start
     Updated: 2026-11-19T03:42:12Z
+    Author: Admin
+  - [Business Funding Course Review: What to Check](https://tl5digitalworld.com/blogs/news/business-funding-course-review): Business Funding Course Review: What to Check
+    Updated: 2026-11-21T03:23:44Z
+    Author: Admin
+  - [Job Interview Tips That Help You Stand Out](https://tl5digitalworld.com/blogs/news/job-interview-tips-help-you-stand-out): Job Interview Tips That Help You Stand Out
+    Updated: 2026-11-23T03:30:50Z
+    Author: Admin
+  - [How to Choose Business Bank Accounts Wisely](https://tl5digitalworld.com/blogs/news/how-to-choose-business-bank-accounts-wisely): How to Choose Business Bank Accounts Wisely
+    Updated: 2026-11-25T03:31:42Z
+    Author: Admin
+  - [Business Plan Template Review: What to Look For](https://tl5digitalworld.com/blogs/news/business-plan-template-review): Business Plan Template Review: What to Look For
+    Updated: 2026-11-27T03:40:32Z
     Author: Admin
 
 ## Store Pages
