@@ -6,12 +6,12 @@
 - Timezone: Asia/Kuala_Lumpur
 - Created At: 2024-08-01T06:38:55Z
 - Contact Email: hatim@evsifu.com.my
-- Updated At: 2026-11-21T01:18:21.544Z
+- Updated At: 2026-11-29T01:37:45.210Z
 
 ## Products
 
 - [7kw Home EV Charger Type 2 With Rfid & Sirim - E1 ( Single phase / 32Amps )](https://evsifu.com.my/products/7kw-home-ev-charger-type-2-with-wifi-bluetooth): Find out the 7kW Home EV Charger Type 2 with Wi-Fi & Bluetooth. Smart, efficient, & reliable EV charging for your home. Perfect for seamless electric driving!
-  Updated: 2026-11-06T16:15:18Z
+  Updated: 2026-11-26T01:40:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -374,6 +374,18 @@
     Updated: 2026-11-20T00:27:22Z
     Author: Evsifu
     Tags: best ev charger, best home ev charger, charger, electric vehicle charger, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev installation steps, home charger, home ev charger installation, home ev charger installer, home ev installer, install, installation guide, kl home charger installer, proton ev charger installation, residential ev charger installation, selangor home ev charger install
+  - [Understanding Home EV Installer Options: Selangor and KL Focus](https://evsifu.com.my/blogs/ev-charger/understanding-home-ev-installer-options-selangor-and-kl-focus): Understanding Home EV Installer Options: Selangor and KL Focus
+    Updated: 2026-11-23T00:43:10Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, charger, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev installer, home ev, home ev charger installation, home ev charger installer, home ev installer, installation, installation options, kl home charger installer, kl home installation, proton ev charger installation, selangor ev charger, selangor home ev charger install
+  - [Exploring the Best EV Charger Options for Malaysian Homes](https://evsifu.com.my/blogs/ev-charger/exploring-the-best-ev-charger-options-for-malaysian-homes): Exploring the Best EV Charger Options for Malaysian Homes
+    Updated: 2026-11-25T00:29:17Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, best options, electric vehicle charger installation, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev chargers, ev charging, home charging solutions, home ev charger installation, home ev charger installer, home ev installer, homes, installation, kl home charger installer, malaysian homes, proton ev charger installation, selangor home ev charger install
+  - [Avoiding Common Mistakes with Home EV Charger Installation](https://evsifu.com.my/blogs/ev-charger/avoiding-common-mistakes-with-home-ev-charger-installation): Avoiding Common Mistakes with Home EV Charger Installation
+    Updated: 2026-11-27T00:24:47Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, charger, common mistakes with ev chargers, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev station, home charging, home ev charger installation, home ev charger installer, home ev charger setup, home ev installer, install, installation guide, kl home charger installer, proton ev charger installation, selangor home ev charger install
 - [News](https://evsifu.com.my/blogs/news)
   - [Best Charger For Your BYD](https://evsifu.com.my/blogs/news/best-charger-for-your-byd)
     Updated: 2024-11-06T10:23:21Z
