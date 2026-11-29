@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2018-08-24T17:42:38Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T00:20:33.218Z
+- Updated At: 2026-11-29T00:25:31.879Z
 
 ## Products
 
@@ -35,7 +35,7 @@
     Availability: Not Available
     Price: $16.25 USD
 - [Terri Clark Jeep T-shirt](https://terriclarkmusic.merchmadeeasy.com/products/terri-clark-guitar-t-shirt)
-  Updated: 2026-11-20T06:00:50Z
+  Updated: 2026-11-28T16:28:56Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: $16.25 USD
   - [L](https://terriclarkmusic.merchmadeeasy.com/products/terri-clark-guitar-t-shirt?variant=13164617498736)
-    Availability: Available
+    Availability: Not Available
     Price: $16.25 USD
   - [XL](https://terriclarkmusic.merchmadeeasy.com/products/terri-clark-guitar-t-shirt?variant=13164617531504)
     Availability: Not Available
@@ -162,7 +162,7 @@
     Availability: Not Available
     Price: $16.25 USD
 - [Classic Indigo Tee](https://terriclarkmusic.merchmadeeasy.com/products/indigo-classic-photo-t-shirt): Terri Clark "Classic" photo indigo tee.
-  Updated: 2026-11-22T00:00:16Z
+  Updated: 2026-11-22T19:28:35Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -265,7 +265,7 @@
     Availability: Not Available
     Price: $13.00 USD
 - [Autographed Limited Edition Hatch Show Prints](https://terriclarkmusic.merchmadeeasy.com/products/autographed-limited-edition-hatch-show-prints): Limited Edition Hatch Show Print! Autographed by Terri Clark Dimensions: 13" x 22"
-  Updated: 2026-11-20T06:00:24Z
+  Updated: 2026-11-27T20:29:38Z
   Vendor: Terri Clark
   Product Type: Poster
   Availability: Available
@@ -321,7 +321,7 @@
     Availability: Not Available
     Price: $29.25 USD
 - [Limited Edition Signed ‘Raising the Bar’ Vinyl](https://terriclarkmusic.merchmadeeasy.com/products/signed-raising-the-bar-vinyl-featuring-one-drink-ago-with-dallas-smith): Order the signed, double vinyl release of 'Raising the Bar.' In addition to the full studio album, this limited edition release includes the hit duet “One Drink Ago” with Dallas Smith. Release date: 10/4/19 Side 11. Givin' Up Givin' A Damn 2. Cowboys In This Town 3. Weddings, Funerals, and Empty Hotel Bars 4. Young As We Are Tonight Side 25. Half A Bottle Down6. Bloody Mary Morning7. Watered Down Whiskey Side 38. As Long As There’s A Bar9. Right Where You Left Me10. You Can have this Town11. The One That Got Away Featuring Drake White Side 412. The Encore13. Better Than I Was14. One Drink Ago with Dallas Smith
-  Updated: 2026-11-20T20:48:20Z
+  Updated: 2026-11-27T20:29:36Z
   Vendor: Terri Clark
   Product Type: No 
   Availability: Available
@@ -374,7 +374,7 @@
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/products/its-christmas-cheers-vinyl_Terri-Clark.png?v=1657058222
   Price: $13.00 USD
 - [It’s Christmas…Cheers! SIGNED Vinyl](https://terriclarkmusic.merchmadeeasy.com/products/signed-it-s-christmas-cheers-vinyl): “It’s Christmas…Cheers!” vinyl signed by Terri Clark. Album includes 10 holiday tracks featuring special guests Vince Gill, Dierks Bentley, The Oak Ridge Boys, Ricky Skaggs, Pam Tillis, and Suzy Bogguss Green vinyl This item does not include a digital download version of the album. It’s Christmas… Cheers! Track Listing: 1)- Winter Wonderland 2)- Jingle Bells 3)- The Christmas Song (Chestnuts Roasting On An Open Fire) 4)- I’ll Be Home For Christmas 5)- Cowboy Christmas (featuring Ricky Skaggs) 6)- Let It Snow! Let It Snow! Let It Snow! (with Dierks Bentley) 7)- Silent Night (featuring Vince Gill) 8)- Up On The Housetop 9)- Silver Bells (featuring The Oak Ridge Boys) 10)- Away In A Manager (with Pam Tillis & Suzy Bogguss)
-  Updated: 2026-11-20T20:48:26Z
+  Updated: 2026-11-27T20:29:36Z
   Vendor: Terri Clark
   Product Type: Music
   Availability: Available
@@ -409,7 +409,7 @@
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/products/TC-logo-black-face-mask_Terri-Clark.jpg?v=1657121304
   Price: $5.20 USD
 - [TC Logo Lapel Pin](https://terriclarkmusic.merchmadeeasy.com/products/tc-lapel-pin): Purple lapel pin featuring "TC" logo
-  Updated: 2026-11-21T08:32:35Z
+  Updated: 2026-11-24T23:12:45Z
   Vendor: Terri Clark
   Product Type: Accessories
   Availability: Available
@@ -513,7 +513,7 @@
     Availability: Not Available
     Price: $16.25 USD
 - [Terri Clark Logo Hoodie](https://terriclarkmusic.merchmadeeasy.com/products/2022-logo-hoodie): Mineral washed black hoodie with Terri Clark's iconic logo on the front. Made of 100% cotton
-  Updated: 2026-11-21T08:32:35Z
+  Updated: 2026-11-27T20:35:56Z
   Vendor: Terri Clark Music
   Product Type: Apparel
   Availability: Available
@@ -544,7 +544,7 @@
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/files/dIRTYGirlHat.png?v=1706286836
   Price: $19.50 USD
 - [Promoting Bad Behavior Koozie](https://terriclarkmusic.merchmadeeasy.com/products/promoting-bad-behavior-koozie): Terri Clark graphic on a black koozie Promoting Bad Behavior graphic on the other side Fits 12oz cans
-  Updated: 2026-11-21T08:32:35Z
+  Updated: 2026-11-24T23:12:46Z
   Vendor: Terri Clark
   Product Type: Koozie
   Availability: Available
@@ -579,7 +579,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Terri Clark's Holiday Long Sleeve Tee](https://terriclarkmusic.merchmadeeasy.com/products/holiday-long-sleeve): Get in the holiday spirit with Terri Clark's holiday long sleeve tee! Unisex Black
-  Updated: 2026-11-21T11:22:26Z
+  Updated: 2026-11-24T01:37:15Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -603,7 +603,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Fearless Vintage Tee](https://terriclarkmusic.merchmadeeasy.com/products/fearless-tee): US grown 100% ringspun cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 33 26
-  Updated: 2026-11-20T06:00:47Z
+  Updated: 2026-11-24T23:12:45Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -641,21 +641,21 @@
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/files/TCcopy.png?v=1706286312
   Price: $6.50 USD
 - [Terri Clark Silhouette Hat](https://terriclarkmusic.merchmadeeasy.com/products/terri-clark-silhouette-hat): Adjustable Strap Camo with mesh backing Silhouette of Terri embroidered on front along with TC logo on bottom right
-  Updated: 2026-11-20T06:00:42Z
+  Updated: 2026-11-27T20:35:58Z
   Vendor: Terri Clark
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/files/Terri_3_3093d3a9-137d-4405-ba6e-d1a34dc2e875.png?v=1708019102
   Price: $22.75 USD
 - [Fearless Keychain](https://terriclarkmusic.merchmadeeasy.com/products/fearless-keychain): Fearless Keychain featuring Terri Clark
-  Updated: 2026-11-20T06:00:43Z
+  Updated: 2026-11-24T23:12:45Z
   Vendor: Terri Clark Music
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/files/FearlessKeychain.png?v=1706287189
   Price: $3.25 USD
 - [Terri Clark Guitar Pick 6 Pack](https://terriclarkmusic.merchmadeeasy.com/products/terri-clark-guitar-pick-6-pack): Grab a 6 pack of custom Terri Clark guitar picks! Featuring Terri Clark's logo on one side and her silhouette on the reverse, these picks come in a variety of colors.
-  Updated: 2026-11-21T08:32:35Z
+  Updated: 2026-11-24T23:12:46Z
   Vendor: Terri Clark
   Product Type: Accessories
   Availability: Available
@@ -686,7 +686,7 @@
     Availability: Not Available
     Price: $22.75 USD
 - [Official Hat Brats Fan Club Black Tee](https://terriclarkmusic.merchmadeeasy.com/products/official-hat-brats-fan-club-black-tee): Hat brats fan club graphic on the front in Black Unisex
-  Updated: 2026-11-20T21:55:36Z
+  Updated: 2026-11-22T19:28:35Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -734,7 +734,7 @@
     Availability: Available
     Price: $9.75 USD
 - [Better Things To Do Tee](https://terriclarkmusic.merchmadeeasy.com/products/better-things-to-do-tee): Garment dyed Comfort Colors tee Pre-shrunk 100% ring spun cotton.
-  Updated: 2026-11-20T06:00:48Z
+  Updated: 2026-11-28T02:09:26Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -758,7 +758,7 @@
     Availability: Available
     Price: $26.00 USD
 - [Live On Tour Tee](https://terriclarkmusic.merchmadeeasy.com/products/live-on-tour-tee-1): 100% Cotton
-  Updated: 2026-11-21T08:32:30Z
+  Updated: 2026-11-28T22:45:43Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -779,10 +779,10 @@
     Availability: Available
     Price: $26.00 USD
   - [3XL](https://terriclarkmusic.merchmadeeasy.com/products/live-on-tour-tee-1?variant=43525389353142)
-    Availability: Available
+    Availability: Not Available
     Price: $26.00 USD
 - [Navy Terri Clark Hoodie](https://terriclarkmusic.merchmadeeasy.com/products/navy-terri-clark-hoodie): 50/50 Cotton/Polyester Blend
-  Updated: 2026-11-20T22:05:03Z
+  Updated: 2026-11-28T10:32:56Z
   Vendor: Terri Clark Music
   Product Type: Apparel
   Availability: Available
@@ -813,7 +813,7 @@
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/files/LifeGoesOnCdSIGNED.png?v=1761918640
   Price: $20.00 USD
 - [Greatest Hits Guitar Tee](https://terriclarkmusic.merchmadeeasy.com/products/greatest-hits-guitar-tee): TC hits photo black tee.
-  Updated: 2026-11-20T21:55:32Z
+  Updated: 2026-11-25T18:13:07Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -844,7 +844,7 @@
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/files/TC-Wine-Bag.png?v=1759344634
   Price: $6.50 USD
 - [Lightning Vintage Photo Tee](https://terriclarkmusic.merchmadeeasy.com/products/lightning-vintage-photo-tee): Terri Clark photo in black and white with lightning graphic 100% cotton Unisex fit
-  Updated: 2026-11-20T06:00:58Z
+  Updated: 2026-11-28T23:00:37Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -868,7 +868,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Just The Same Tour Tee](https://terriclarkmusic.merchmadeeasy.com/products/just-the-same-tour-tee): TC hits photo black tee.
-  Updated: 2026-11-20T06:00:53Z
+  Updated: 2026-11-24T16:13:56Z
   Vendor: Terri Clark
   Product Type: Apparel
   Availability: Available
@@ -880,13 +880,13 @@
     Availability: Available
     Price: $22.75 USD
   - [L](https://terriclarkmusic.merchmadeeasy.com/products/just-the-same-tour-tee?variant=45244664610998)
-    Availability: Not Available
+    Availability: Available
     Price: $22.75 USD
   - [XL](https://terriclarkmusic.merchmadeeasy.com/products/just-the-same-tour-tee?variant=45244664643766)
-    Availability: Not Available
+    Availability: Available
     Price: $22.75 USD
   - [2XL](https://terriclarkmusic.merchmadeeasy.com/products/just-the-same-tour-tee?variant=45244664676534)
-    Availability: Not Available
+    Availability: Available
     Price: $22.75 USD
 - [Girls Lie Too Hat](https://terriclarkmusic.merchmadeeasy.com/products/girls-lie-too-hat): Embroidered Hat with Girls Lie Too graphic on the front 'Terri Clark' embroidered on the back Mossy Oak/Natural Hat
   Updated: 2026-11-20T06:00:53Z
@@ -987,14 +987,14 @@
     Availability: Available
     Price: $13.00 USD
 - [Party Like Koozie](https://terriclarkmusic.merchmadeeasy.com/products/party-like-koozie): Party Like A Northern Girl graphic on a red koozie Terri Clark logo on the other side Fits 12oz cans
-  Updated: 2026-11-21T08:32:27Z
+  Updated: 2026-11-24T23:12:51Z
   Vendor: Terri Clark
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0027/5516/6320/files/PNG_Terri_Koozie.png?v=1787764663
   Price: $3.25 USD
 - [Live From The Ryman Double CD](https://terriclarkmusic.merchmadeeasy.com/products/live-from-the-ryman-double-cd): ONLY 100 AVAILABLE. Live album recorded at The Ryman in Nashville, Tn. Insert signed by Terri Clark.
-  Updated: 2026-11-21T03:25:15Z
+  Updated: 2026-11-28T22:45:47Z
   Vendor: Terri Clark
   Product Type: Music
   Availability: Available
@@ -1011,43 +1011,43 @@
 ## Collections
 
 - [Official Merch](https://terriclarkmusic.merchmadeeasy.com/collections/official-merch)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 90
 - [Apparel](https://terriclarkmusic.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 48
 - [Accessories](https://terriclarkmusic.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 48
 - [Music](https://terriclarkmusic.merchmadeeasy.com/collections/music)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 25
 - [Hats](https://terriclarkmusic.merchmadeeasy.com/collections/hats)
-  Updated: 2026-11-20T06:00:56Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 15
 - [Featured](https://terriclarkmusic.merchmadeeasy.com/collections/featured)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 19
 - [All Products](https://terriclarkmusic.merchmadeeasy.com/collections/all-products)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 131
 - [T-Shirts](https://terriclarkmusic.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 40
 - [Hoodies](https://terriclarkmusic.merchmadeeasy.com/collections/hoodies)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 5
 - [Drinkware](https://terriclarkmusic.merchmadeeasy.com/collections/drinkware)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-25T12:06:05Z
   Total Products: 11
 - [Posters](https://terriclarkmusic.merchmadeeasy.com/collections/posters)
-  Updated: 2026-11-20T06:00:26Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 2
 - [Other Accessories](https://terriclarkmusic.merchmadeeasy.com/collections/other-accessories)
   Updated: 2026-07-08T20:17:29Z
   Total Products: 3
 - [CDs](https://terriclarkmusic.merchmadeeasy.com/collections/cds)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 16
 - [Digital Albums](https://terriclarkmusic.merchmadeeasy.com/collections/digital-albums)
   Updated: 2026-07-08T20:17:29Z
@@ -1056,73 +1056,73 @@
   Updated: 2026-07-08T20:17:30Z
   Total Products: 0
 - [All](https://terriclarkmusic.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 131
 - [](https://terriclarkmusic.merchmadeeasy.com/collections/)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 69
 - [ NOT Exempt](https://terriclarkmusic.merchmadeeasy.com/collections/-not-exempt)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 72
 - [2022 Tour Collection](https://terriclarkmusic.merchmadeeasy.com/collections/2022-tour-collection)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 16
 - [Merch](https://terriclarkmusic.merchmadeeasy.com/collections/merch)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 111
 - [Best Sellers](https://terriclarkmusic.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 23
 - [Cold Weather Collection](https://terriclarkmusic.merchmadeeasy.com/collections/cold-weather-collection)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 7
 - [2024 Tour Collection](https://terriclarkmusic.merchmadeeasy.com/collections/2024-tour-collection-1)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 8
 - [Buy One, Get One 50% Off](https://terriclarkmusic.merchmadeeasy.com/collections/buy-one-get-one-50-off)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-24T12:06:22Z
   Total Products: 14
 - [Hat Brat Fan Club](https://terriclarkmusic.merchmadeeasy.com/collections/hat-brat-fan-club)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-23T12:05:24Z
   Total Products: 10
 - [Holiday Collection](https://terriclarkmusic.merchmadeeasy.com/collections/christmas-in-july)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 20
 - [EasyGift All Products](https://terriclarkmusic.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 131
 - [Koozies](https://terriclarkmusic.merchmadeeasy.com/collections/koozies)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-25T12:06:05Z
   Total Products: 9
 - [Summer  $5](https://terriclarkmusic.merchmadeeasy.com/collections/summer--5)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-25T12:06:05Z
   Total Products: 41
 - [Summer  $10](https://terriclarkmusic.merchmadeeasy.com/collections/summer--10)
   Updated: 2026-11-20T06:00:27Z
   Total Products: 3
 - [Greatest Hits Anniversary](https://terriclarkmusic.merchmadeeasy.com/collections/greatest-hits-anniversary)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-26T12:06:52Z
   Total Products: 6
 - [Signed Media](https://terriclarkmusic.merchmadeeasy.com/collections/signed-cds)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 11
 - [Stocking Stuffers](https://terriclarkmusic.merchmadeeasy.com/collections/stocking-stuffers-1)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-25T12:06:05Z
   Total Products: 37
 - [NEW ARRIVALS](https://terriclarkmusic.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 14
 - [Spring BOGO ](https://terriclarkmusic.merchmadeeasy.com/collections/spring-)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 106
 - [Live From The Ryman](https://terriclarkmusic.merchmadeeasy.com/collections/live-from-the-ryman): Terri Clark Live From The Ryman on double vinyl & CD with special guests Ashley McBryde & Trisha Yearwood. Available 10.30.26
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 4
 - [Tour](https://terriclarkmusic.merchmadeeasy.com/collections/tour)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 13
 - [Black Friday ](https://terriclarkmusic.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-11-21T12:05:08Z
+  Updated: 2026-11-28T12:09:18Z
   Total Products: 69
 
 ## Store Pages
