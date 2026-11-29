@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-09-16T11:40:41Z
 - Contact Email: office.margal24@gmail.com
-- Updated At: 2026-11-21T01:00:47.986Z
+- Updated At: 2026-11-29T00:55:13.436Z
 
 ## Collections
 
@@ -100,6 +100,14 @@
     Updated: 2026-11-20T09:02:08Z
     Author: Galmar Jawellery
     Tags: best practices for jewelry care, care, how to clean rings, jewellery, jewelry, jewelry maintenance, ring, ring protection, rings, silver polishing
+  - [Smart Tips for Safeguarding Jewelry Essentials and Ring Collection](https://www.galmar-jewellery.com/blogs/news/smart-tips-for-safeguarding-jewelry-essentials-and-ring-collection): Smart Tips for Safeguarding Jewelry Essentials and Ring Collection
+    Updated: 2026-11-26T09:00:26Z
+    Author: Galmar Jawellery
+    Tags: care, cleaning tips, essential jewelry care tips, how to protect jewelry, jewellery, jewelry, jewelry maintenance, jewelry storage, ring, rings
+  - [Keep Your Rings Gleaming: A Guide to Jewelry Care Basics](https://www.galmar-jewellery.com/blogs/news/keep-your-rings-gleaming-a-guide-to-jewelry-care-basics): Keep Your Rings Gleaming: A Guide to Jewelry Care Basics
+    Updated: 2026-11-27T09:01:55Z
+    Author: Galmar Jawellery
+    Tags: care, cleaning, cleaning tips, how to clean jewelry, jewellery, jewelry care, maintenance guide, ring, ring care techniques, rings
 
 ## Store Pages
 
