@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2021-12-17T16:53:59Z
 - Contact Email: solarvision.shop@gmail.com
-- Updated At: 2026-11-22T00:25:46.129Z
+- Updated At: 2026-11-29T00:29:27.880Z
 
 ## Products
 
@@ -3066,740 +3066,740 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/fukuoka-solar-vision-2.jpg?v=1792277731
     Price: 89,00 € EUR
 - [Verre solaire GRIS Ophtalmic | Solar Vision](https://solarvision.fr/products/gris): Verre solaire plano GRIS Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:27:55Z
+  Updated: 2026-11-25T01:11:19Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-gris.jpg?v=1795133885
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire AMÉTHYSTE Ophtalmic | Solar Vision](https://solarvision.fr/products/amethyste): Verre solaire plano AMÉTHYSTE Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:27:55Z
+  Updated: 2026-11-25T01:11:19Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-amethyste_8d550ff9-f514-43f0-afe5-95ec432b26ac.jpg?v=1795133933
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire GRIS-VERT Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-vert): Verre solaire plano GRIS-VERT Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:03Z
+  Updated: 2026-11-25T01:11:19Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-gris-vert_80887563-6ad5-48ed-91db-7c47104d73c7.jpg?v=1795133938
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire AMBRE Ophtalmic | Solar Vision](https://solarvision.fr/products/ambre): Verre solaire plano AMBRE Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:03Z
+  Updated: 2026-11-25T01:11:18Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-ambre_71a04103-b1d6-4408-8650-81a55b92b1ae.jpg?v=1795133944
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire BRUN Ophtalmic | Solar Vision](https://solarvision.fr/products/brun): Verre solaire plano BRUN Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:04Z
+  Updated: 2026-11-25T01:11:19Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-brun_bc02536d-65a8-44c0-980e-c89ebe131db7.jpg?v=1795133947
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire ÉMERAUDE Ophtalmic | Solar Vision](https://solarvision.fr/products/emeraude): Verre solaire plano ÉMERAUDE Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:02Z
+  Updated: 2026-11-25T01:11:19Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-emeraude_8a8c90c2-c9a3-4fec-b299-ee4dcd7f5654.jpg?v=1795133953
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire SAPHIR Ophtalmic | Solar Vision](https://solarvision.fr/products/saphir): Verre solaire plano SAPHIR Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:03Z
+  Updated: 2026-11-25T01:11:20Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-saphir_e974a455-e2f4-49cb-92ca-49ba29d75f86.jpg?v=1795133958
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire RUBIS Ophtalmic | Solar Vision](https://solarvision.fr/products/rubis): Verre solaire plano RUBIS Ophtalmic, gamme TRANSITION GEN S. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:03Z
+  Updated: 2026-11-25T01:11:20Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-transition-rubis_3c58da71-a6a9-4acc-80ac-b1332dab670d.jpg?v=1795133963
-  Price: 140,00 € EUR
+  Price: 120,00 € EUR
 - [Verre solaire BLEU DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/bleu-degrade-1): Verre solaire plano BLEU DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:03Z
+  Updated: 2026-11-25T01:11:20Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-bleu-degrade-1.png?v=1795133974
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BRUN DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/brun-degrade-1): Verre solaire plano BRUN DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:12Z
+  Updated: 2026-11-25T01:11:22Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-brun-degrade-1.png?v=1795133979
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BURGUNDY DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/burgundy-degrade-1): Verre solaire plano BURGUNDY DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:13Z
+  Updated: 2026-11-25T01:11:23Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-burgundy-degrade-1.png?v=1795133985
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire COBALT DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/cobalt-degrade-1): Verre solaire plano COBALT DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:13Z
+  Updated: 2026-11-25T01:11:24Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cobalt-degrade-1.png?v=1795133990
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire COLORADO DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/colorado-degrade-1): Verre solaire plano COLORADO DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:12Z
+  Updated: 2026-11-25T01:11:24Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-colorado-degrade-1.png?v=1795133995
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRAPHITE DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/graphite-degrade-1): Verre solaire plano GRAPHITE DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:13Z
+  Updated: 2026-11-25T01:11:26Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-graphite-degrade-1.png?v=1795134000
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-degrade-1): Verre solaire plano GRIS DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:22Z
+  Updated: 2026-11-25T01:11:27Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris-degrade-1.png?v=1795134005
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS-VERT DÉGRADÉ 1 Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-vert-degrade-1): Verre solaire plano GRIS-VERT DÉGRADÉ 1 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:22Z
+  Updated: 2026-11-25T01:11:27Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris-vert-degrade-1.png?v=1795134010
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BLEU DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/bleu-degrade-2): Verre solaire plano BLEU DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:24Z
+  Updated: 2026-11-25T01:11:20Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-bleu-degrade-2.png?v=1795134411
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BRUN DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/brun-degrade-2): Verre solaire plano BRUN DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:28:34Z
+  Updated: 2026-11-25T01:11:22Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-brun-degrade-2.png?v=1795134416
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BURGUNDY DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/burgundy-degrade-2): Verre solaire plano BURGUNDY DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:03Z
+  Updated: 2026-11-25T01:11:23Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-burgundy-degrade-2.png?v=1795134421
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire COBALT DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/cobalt-degrade-2): Verre solaire plano COBALT DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:03Z
+  Updated: 2026-11-25T01:11:24Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cobalt-degrade-2.png?v=1795134426
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire COLORADO DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/colorado-degrade-2): Verre solaire plano COLORADO DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:03Z
+  Updated: 2026-11-25T01:11:26Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-colorado-degrade-2.png?v=1795134431
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRAPHITE DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/graphite-degrade-2): Verre solaire plano GRAPHITE DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:03Z
+  Updated: 2026-11-25T01:11:26Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-graphite-degrade-2.png?v=1795134436
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-degrade-2): Verre solaire plano GRIS DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:13Z
+  Updated: 2026-11-25T01:11:27Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris-degrade-2.png?v=1795134441
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS-VERT DÉGRADÉ 2 Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-vert-degrade-2): Verre solaire plano GRIS-VERT DÉGRADÉ 2 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:13Z
+  Updated: 2026-11-25T01:11:29Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris-vert-degrade-2.png?v=1795134447
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BLEU DÉGRADÉ 3 Ophtalmic | Solar Vision](https://solarvision.fr/products/bleu-degrade-3): Verre solaire plano BLEU DÉGRADÉ 3 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:12Z
+  Updated: 2026-11-25T01:11:20Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-bleu-degrade-3.png?v=1795134455
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BRUN DÉGRADÉ 3 Ophtalmic | Solar Vision](https://solarvision.fr/products/brun-degrade-3): Verre solaire plano BRUN DÉGRADÉ 3 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:13Z
+  Updated: 2026-11-25T01:11:23Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-brun-degrade-3.png?v=1795134460
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BURGUNDY DÉGRADÉ 3 Ophtalmic | Solar Vision](https://solarvision.fr/products/burgundy-degrade-3): Verre solaire plano BURGUNDY DÉGRADÉ 3 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:15Z
+  Updated: 2026-11-25T01:11:23Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-burgundy-degrade-3.png?v=1795134465
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire COLORADO DÉGRADÉ 3 Ophtalmic | Solar Vision](https://solarvision.fr/products/colorado-degrade-3): Verre solaire plano COLORADO DÉGRADÉ 3 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:13Z
+  Updated: 2026-11-25T01:11:26Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-colorado-degrade-3.png?v=1795134470
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRAPHITE DÉGRADÉ 3 Ophtalmic | Solar Vision](https://solarvision.fr/products/graphite-degrade-3): Verre solaire plano GRAPHITE DÉGRADÉ 3 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:23Z
+  Updated: 2026-11-25T01:11:26Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-graphite-degrade-3.png?v=1795134475
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS DÉGRADÉ 3 Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-degrade-3): Verre solaire plano GRIS DÉGRADÉ 3 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:24Z
+  Updated: 2026-11-25T01:11:27Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris-degrade-3.png?v=1795134480
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS-VERT DÉGRADÉ 3 Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-vert-degrade-3): Verre solaire plano GRIS-VERT DÉGRADÉ 3 Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:23Z
+  Updated: 2026-11-25T01:11:29Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris-vert-degrade-3.png?v=1795134485
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire COBALT Ophtalmic | Solar Vision](https://solarvision.fr/products/bleu-cobalt): Verre solaire plano COBALT Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:24Z
+  Updated: 2026-11-25T01:11:24Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-bleu-cobalt.png?v=1795180020
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BLEU Ophtalmic | Solar Vision](https://solarvision.fr/products/bleu): Verre solaire plano BLEU Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:24Z
+  Updated: 2026-11-25T01:11:20Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-bleu.png?v=1795180026
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BRUN Ophtalmic | Solar Vision](https://solarvision.fr/products/brun-1): Verre solaire plano BRUN Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:22Z
+  Updated: 2026-11-25T01:11:22Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-brun.png?v=1795180033
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BURGUNDY Ophtalmic | Solar Vision](https://solarvision.fr/products/burgundy): Verre solaire plano BURGUNDY Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:25Z
+  Updated: 2026-11-25T01:11:23Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-burgundy.png?v=1795180042
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRAPHITE Ophtalmic | Solar Vision](https://solarvision.fr/products/graphite): Verre solaire plano GRAPHITE Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:42Z
+  Updated: 2026-11-25T01:11:26Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-graphite.png?v=1795180048
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS VERT Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-vert-1): Verre solaire plano GRIS VERT Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:43Z
+  Updated: 2026-11-25T01:11:27Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris-vert.png?v=1795180056
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIS Ophtalmic | Solar Vision](https://solarvision.fr/products/gris-1): Verre solaire plano GRIS Ophtalmic, gamme DÉGRADÉS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:43Z
+  Updated: 2026-11-25T01:11:27Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-gris.png?v=1795180063
-  Price: 90,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire ANIS Ophtalmic | Solar Vision](https://solarvision.fr/products/anis): Verre solaire plano ANIS Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:42Z
+  Updated: 2026-11-25T01:11:29Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-anis_987994f6-c06f-4387-8e80-004d319956af.png?v=1795134158
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire AURORE Ophtalmic | Solar Vision](https://solarvision.fr/products/aurore): Verre solaire plano AURORE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:45Z
+  Updated: 2026-11-25T01:11:30Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-aurore_19aaa7b3-2a14-4766-8b7e-d12420305bb7.png?v=1795134163
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire AUTOMNE Ophtalmic | Solar Vision](https://solarvision.fr/products/automne): Verre solaire plano AUTOMNE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:43Z
+  Updated: 2026-11-25T01:11:30Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-automne_1d8def75-3c7e-4328-bcd8-fc126a58c86a.png?v=1795134170
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BLEUET Ophtalmic | Solar Vision](https://solarvision.fr/products/bleuet): Verre solaire plano BLEUET Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:53Z
+  Updated: 2026-11-25T01:11:30Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-bleuet_7bea7354-231d-4bdf-be50-aad9d0c55455.png?v=1795134175
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BLOSSOM Ophtalmic | Solar Vision](https://solarvision.fr/products/blossom): Verre solaire plano BLOSSOM Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:54Z
+  Updated: 2026-11-25T01:11:30Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-blossom_cb03cfa6-156c-48cf-a387-736872d3fb7e.png?v=1795134180
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BLUSH Ophtalmic | Solar Vision](https://solarvision.fr/products/blush): Verre solaire plano BLUSH Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:54Z
+  Updated: 2026-11-25T01:11:31Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-blush_42fa9f2d-ea71-4788-a325-3a5cfee83dfc.png?v=1795134185
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BONBON Ophtalmic | Solar Vision](https://solarvision.fr/products/bonbon): Verre solaire plano BONBON Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:56Z
+  Updated: 2026-11-25T01:11:31Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-bonbon_75517368-be4d-451d-ae1e-ca60371cba81.png?v=1795134190
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BOUTEILLE Ophtalmic | Solar Vision](https://solarvision.fr/products/bouteille): Verre solaire plano BOUTEILLE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:53Z
+  Updated: 2026-11-25T01:11:31Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-bouteille_6e07adb7-74e9-4c94-81ad-1c8b2111cf8a.png?v=1795134195
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BRUN ROUILLE Ophtalmic | Solar Vision](https://solarvision.fr/products/brun-rouille): Verre solaire plano BRUN ROUILLE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:29:52Z
+  Updated: 2026-11-25T01:11:33Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-brun-rouille_d88196e5-f169-48f9-bed3-5fb0a499689c.png?v=1795134200
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire CERISE Ophtalmic | Solar Vision](https://solarvision.fr/products/cerise): Verre solaire plano CERISE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:05Z
+  Updated: 2026-11-25T01:11:34Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-cerise_7d8aa180-59cc-4841-b8a7-7881957075d4.png?v=1795134205
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire CIEL ROSE Ophtalmic | Solar Vision](https://solarvision.fr/products/ciel-rose): Verre solaire plano CIEL ROSE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:04Z
+  Updated: 2026-11-25T01:11:34Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-ciel-rose_dea656e5-cb45-4d9f-93f1-3e935d76d05f.png?v=1795134214
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire EMERAUDE Ophtalmic | Solar Vision](https://solarvision.fr/products/emeraude-1): Verre solaire plano EMERAUDE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:04Z
+  Updated: 2026-11-25T01:11:37Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-emeraude_5c49f13b-115b-4ccb-8b25-9e4d64774de8.png?v=1795134220
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire FEU Ophtalmic | Solar Vision](https://solarvision.fr/products/feu): Verre solaire plano FEU Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:05Z
+  Updated: 2026-11-25T01:11:37Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-feu_2528479d-30df-4500-a222-483b02fe49a9.png?v=1795134225
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire FRAISE Ophtalmic | Solar Vision](https://solarvision.fr/products/fraise): Verre solaire plano FRAISE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:04Z
+  Updated: 2026-11-25T01:11:37Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-fraise_3973effb-6370-4a2b-99fa-ecbaeb9309b8.png?v=1795134230
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRANNY Ophtalmic | Solar Vision](https://solarvision.fr/products/granny): Verre solaire plano GRANNY Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:13Z
+  Updated: 2026-11-25T01:11:37Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-granny_28ae9b38-2f00-4d7e-a4da-82704818dc00.png?v=1795134235
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRIOTTE Ophtalmic | Solar Vision](https://solarvision.fr/products/griotte): Verre solaire plano GRIOTTE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:13Z
+  Updated: 2026-11-25T01:11:37Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-griotte_036c6666-2ce2-4b6d-9301-44533b7af47e.png?v=1795134240
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire HORTENSIA Ophtalmic | Solar Vision](https://solarvision.fr/products/hortensia): Verre solaire plano HORTENSIA Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:13Z
+  Updated: 2026-11-25T01:11:38Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-hortensia_9afe01f9-b0d1-48c3-a880-38b66e9d8162.png?v=1795134245
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire INDIGO Ophtalmic | Solar Vision](https://solarvision.fr/products/indigo): Verre solaire plano INDIGO Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:13Z
+  Updated: 2026-11-25T01:11:40Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-indigo_02311576-24ee-4b92-b38d-1c219f76c509.png?v=1795134250
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire JADE1 Ophtalmic | Solar Vision](https://solarvision.fr/products/jade1): Verre solaire plano JADE1 Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:22Z
+  Updated: 2026-11-25T01:11:40Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-jade1_e72ae46b-eae7-4c56-b627-d512a67eb581.png?v=1795134255
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire JADE2 Ophtalmic | Solar Vision](https://solarvision.fr/products/jade2): Verre solaire plano JADE2 Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:24Z
+  Updated: 2026-11-25T01:11:40Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-jade2_0584c97c-6c73-4860-ab2a-bc520d6c501a.png?v=1795134260
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire KAKI Ophtalmic | Solar Vision](https://solarvision.fr/products/kaki): Verre solaire plano KAKI Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:23Z
+  Updated: 2026-11-25T01:11:40Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-kaki.png?v=1795134269
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire LAGUNE Ophtalmic | Solar Vision](https://solarvision.fr/products/lagune): Verre solaire plano LAGUNE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:23Z
+  Updated: 2026-11-25T01:11:41Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-lagune.png?v=1795134274
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire LILAS Ophtalmic | Solar Vision](https://solarvision.fr/products/lilas): Verre solaire plano LILAS Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:24Z
+  Updated: 2026-11-25T01:11:41Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-lilas.png?v=1795134279
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire LIN Ophtalmic | Solar Vision](https://solarvision.fr/products/lin): Verre solaire plano LIN Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:24Z
+  Updated: 2026-11-25T01:11:41Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-lin.png?v=1795134284
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire MAGENTA Ophtalmic | Solar Vision](https://solarvision.fr/products/magenta): Verre solaire plano MAGENTA Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:31Z
+  Updated: 2026-11-25T01:11:44Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-magenta.png?v=1795134289
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire MALIBU Ophtalmic | Solar Vision](https://solarvision.fr/products/malibu): Verre solaire plano MALIBU Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:33Z
+  Updated: 2026-11-25T01:11:44Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-malibu.png?v=1795134295
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire OLIVE Ophtalmic | Solar Vision](https://solarvision.fr/products/olive): Verre solaire plano OLIVE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:33Z
+  Updated: 2026-11-25T01:11:44Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-olive.png?v=1795134300
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire OPALINE Ophtalmic | Solar Vision](https://solarvision.fr/products/opaline): Verre solaire plano OPALINE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:35Z
+  Updated: 2026-11-25T01:11:44Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-opaline.png?v=1795134305
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire PINK Ophtalmic | Solar Vision](https://solarvision.fr/products/pink): Verre solaire plano PINK Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:38Z
+  Updated: 2026-11-25T01:11:45Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-pink.png?v=1795134310
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire PIVOINE Ophtalmic | Solar Vision](https://solarvision.fr/products/pivoine): Verre solaire plano PIVOINE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:34Z
+  Updated: 2026-11-25T01:11:46Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-pivoine.png?v=1795134315
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire ROSE Ophtalmic | Solar Vision](https://solarvision.fr/products/rose): Verre solaire plano ROSE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:47Z
+  Updated: 2026-11-25T01:11:48Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-rose.png?v=1795134323
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire ROUGE Ophtalmic | Solar Vision](https://solarvision.fr/products/rouge): Verre solaire plano ROUGE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:43Z
+  Updated: 2026-11-25T01:11:48Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-rouge.png?v=1795134328
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire SAUMON Ophtalmic | Solar Vision](https://solarvision.fr/products/saumon): Verre solaire plano SAUMON Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:43Z
+  Updated: 2026-11-25T01:11:49Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-saumon.png?v=1795134333
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire SIENNE Ophtalmic | Solar Vision](https://solarvision.fr/products/sienne): Verre solaire plano SIENNE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:53Z
+  Updated: 2026-11-25T01:11:50Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-sienne.png?v=1795134338
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire TANGERINE Ophtalmic | Solar Vision](https://solarvision.fr/products/tangerine): Verre solaire plano TANGERINE Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:54Z
+  Updated: 2026-11-25T01:11:50Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-tangerine.png?v=1795134343
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire VIOLET Ophtalmic | Solar Vision](https://solarvision.fr/products/violet): Verre solaire plano VIOLET Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:55Z
+  Updated: 2026-11-25T01:11:51Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-violet.png?v=1795134348
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire ANIS DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/anis-degrade): Verre solaire plano ANIS DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:53Z
+  Updated: 2026-11-25T01:11:29Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-anis-degrade.png?v=1795134502
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BLOSSOM DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/blossom-degrade): Verre solaire plano BLOSSOM DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:54Z
+  Updated: 2026-11-25T01:11:30Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-blossom-degrade.png?v=1795134507
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BOUTEILLE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/bouteille-degrade): Verre solaire plano BOUTEILLE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:30:53Z
+  Updated: 2026-11-25T01:11:32Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-bouteille-degrade.png?v=1795134511
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire BRUN ROUILLE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/brun-rouille-degrade): Verre solaire plano BRUN ROUILLE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:03Z
+  Updated: 2026-11-25T01:11:33Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-brun-rouille-degrade.png?v=1795134516
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire CERISE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/cerise-degrade): Verre solaire plano CERISE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:03Z
+  Updated: 2026-11-25T01:11:34Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-cerise-degrade.png?v=1795134522
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire GRANNY DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/granny-degrade): Verre solaire plano GRANNY DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:04Z
+  Updated: 2026-11-25T01:11:37Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-granny-degrade.png?v=1795134526
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire HORTENSIA DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/hortensia-degrade): Verre solaire plano HORTENSIA DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:05Z
+  Updated: 2026-11-25T01:11:38Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-hortensia-degrade.png?v=1795134532
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire INDIGO DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/indigo-degrade): Verre solaire plano INDIGO DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:08Z
+  Updated: 2026-11-25T01:11:40Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-indigo-degrade.png?v=1795134537
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire LAGUNE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/lagune-degrade): Verre solaire plano LAGUNE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:02Z
+  Updated: 2026-11-25T01:11:41Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-lagune-degrade.png?v=1795134542
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire LILAS DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/lilas-degrade): Verre solaire plano LILAS DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:12Z
+  Updated: 2026-11-25T01:11:41Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-lilas-degrade.png?v=1795134547
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire LIN DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/lin-degrade): Verre solaire plano LIN DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:13Z
+  Updated: 2026-11-25T01:11:43Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-lin-degrade.png?v=1795134555
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire MAGENTA DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/magenta-degrade): Verre solaire plano MAGENTA DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:13Z
+  Updated: 2026-11-25T01:11:44Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-magenta-degrade.png?v=1795134560
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire OPALINE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/opaline-degrade): Verre solaire plano OPALINE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:13Z
+  Updated: 2026-11-25T01:11:44Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-opaline-degrade.png?v=1795134566
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire PINK DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/pink-degrade): Verre solaire plano PINK DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:23Z
+  Updated: 2026-11-25T01:11:45Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-pink-degrade.png?v=1795134571
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire ROSE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/rose-degrade): Verre solaire plano ROSE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:24Z
+  Updated: 2026-11-25T01:11:48Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-rose-degrade.png?v=1795134577
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire ROUGE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/rouge-degrade): Verre solaire plano ROUGE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:23Z
+  Updated: 2026-11-25T01:11:49Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-rouge-degrade.png?v=1795134582
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire SAUMON DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/saumon-degrade): Verre solaire plano SAUMON DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:22Z
+  Updated: 2026-11-25T01:11:50Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-saumon-degrade.png?v=1795134587
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire SIENNE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/sienne-degrade): Verre solaire plano SIENNE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:22Z
+  Updated: 2026-11-25T01:11:50Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-sienne-degrade.png?v=1795134592
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire TANGERINE DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/tangerine-degrade): Verre solaire plano TANGERINE DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:22Z
+  Updated: 2026-11-25T01:11:51Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-tangerine-degrade.png?v=1795134597
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire VIOLET DÉGRADÉ Ophtalmic | Solar Vision](https://solarvision.fr/products/violet-degrade): Verre solaire plano VIOLET DÉGRADÉ Ophtalmic, gamme STYLES. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:36Z
+  Updated: 2026-11-25T01:11:51Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-style-violet-degrade.png?v=1795134603
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire CARAMEL Ophtalmic | Solar Vision](https://solarvision.fr/products/caramel): Verre solaire plano CARAMEL Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:32Z
+  Updated: 2026-11-25T01:11:33Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-caramel.png?v=1795134015
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire CASSIS Ophtalmic | Solar Vision](https://solarvision.fr/products/cassis): Verre solaire plano CASSIS Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:34Z
+  Updated: 2026-11-25T01:11:33Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cassis.png?v=1795134020
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire CORAIL Ophtalmic | Solar Vision](https://solarvision.fr/products/corail): Verre solaire plano CORAIL Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:33Z
+  Updated: 2026-11-25T01:11:34Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-corail.png?v=1795134026
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire CURACAO Ophtalmic | Solar Vision](https://solarvision.fr/products/curacao): Verre solaire plano CURACAO Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:34Z
+  Updated: 2026-11-25T01:11:36Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-curacao.png?v=1795134031
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire KIR Ophtalmic | Solar Vision](https://solarvision.fr/products/kir): Verre solaire plano KIR Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:37Z
+  Updated: 2026-11-25T01:11:40Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-kir.png?v=1795134037
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire LITCHI Ophtalmic | Solar Vision](https://solarvision.fr/products/litchi): Verre solaire plano LITCHI Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:31:33Z
+  Updated: 2026-11-25T01:11:43Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-litchi.png?v=1795134377
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire PÊCHE Ophtalmic | Solar Vision](https://solarvision.fr/products/peche): Verre solaire plano PÊCHE Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:32:04Z
+  Updated: 2026-11-25T01:11:45Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-peche.png?v=1795134382
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire PRALINE Ophtalmic | Solar Vision](https://solarvision.fr/products/praline): Verre solaire plano PRALINE Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:32:03Z
+  Updated: 2026-11-25T01:11:46Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-praline.png?v=1795134387
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire PRUNE Ophtalmic | Solar Vision](https://solarvision.fr/products/prune): Verre solaire plano PRUNE Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:32:03Z
+  Updated: 2026-11-25T01:11:47Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-prune.png?v=1795134392
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire ROSÉE Ophtalmic | Solar Vision](https://solarvision.fr/products/rosee): Verre solaire plano ROSÉE Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:32:04Z
+  Updated: 2026-11-25T01:11:48Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-rosee.png?v=1795134398
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 - [Verre solaire VIOLINE Ophtalmic | Solar Vision](https://solarvision.fr/products/violine): Verre solaire plano VIOLINE Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-21T14:32:12Z
+  Updated: 2026-11-25T01:11:52Z
   Vendor: Ophtalmic
   Product Type: Verre solaire plano
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-violine.png?v=1795134402
-  Price: 120,00 € EUR
+  Price: 80,00 € EUR
 [List Continued](https://solarvision.fr/a/llms-agent/llms.txt?shop=solarvision-fr.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc4MTg3NjQyMDkzNiwibGFzdF92YWx1ZSI6IjEwNzgxODc2NDIwOTM2In0%3D)
 
 ## Collections
@@ -3832,7 +3832,7 @@
   Updated: 2026-11-18T20:21:09Z
   Total Products: 38
 - [GAMME SPORT](https://solarvision.fr/collections/gamme-sport): Découvrez la gamme Sport Solar Vision et ses modèles SYDNEY et MIAMI, identifiés pour leur usage sportif. Consultez leurs caractéristiques en ligne.
-  Updated: 2026-11-21T04:33:10Z
+  Updated: 2026-11-25T01:11:56Z
   Total Products: 3
 - [ACCESSOIRES](https://solarvision.fr/collections/accessoires): Retrouvez les accessoires Solar Vision pour ranger et entretenir vos lunettes : étuis, boîtes de transport, kit de nettoyage et porte-clés.
   Updated: 2026-11-12T14:22:24Z
@@ -3847,14 +3847,14 @@
   Updated: 2026-11-03T18:51:14Z
   Total Products: 1
 - [Best  Products](https://solarvision.fr/collections/best--products): Parcourez les lunettes de soleil et accessoires Solar Vision. Comparez les formes, les coloris et les caractéristiques indiquées sur chaque fiche produit.
-  Updated: 2026-11-21T08:06:05Z
-  Total Products: 278
+  Updated: 2026-11-25T01:11:57Z
+  Total Products: 280
 - [Newest Products](https://solarvision.fr/collections/newest-products): Parcourez les références Solar Vision : lunettes de soleil, modèles connectés et accessoires. Retrouvez les caractéristiques sur chaque fiche produit.
-  Updated: 2026-11-21T08:06:05Z
-  Total Products: 278
+  Updated: 2026-11-25T01:11:57Z
+  Total Products: 280
 - [All Products (ChatGPT-AI Product Description)](https://solarvision.fr/collections/all-products-chatgpt-ai-product-description): Parcourez le catalogue Solar Vision : lunettes de soleil classiques, lunettes connectées et accessoires. Découvrez les collections et trouvez le modèle adapté à votre style.
-  Updated: 2026-11-21T14:25:40Z
-  Total Products: 278
+  Updated: 2026-11-25T01:11:57Z
+  Total Products: 280
 - [VISION GENESIS](https://solarvision.fr/collections/vision-genesis): Découvrez VISION GENESIS, la collection de lunettes connectées Solar Vision. Explorez les modèles disponibles et leurs fonctionnalités selon chaque référence.
   Updated: 2026-11-21T14:25:37Z
   Total Products: 3
@@ -3874,16 +3874,16 @@
   Updated: 2026-11-11T01:46:00Z
   Total Products: 11
 - [VERRES TRANSITION GEN S](https://solarvision.fr/collections/transition-gen-s): Choisissez vos verres solaires plano Transition Gen S Ophtalmic parmi plusieurs teintes. Prix par verre, commandez-en 2 pour une paire.
-  Updated: 2026-11-20T22:22:52Z
+  Updated: 2026-11-25T01:11:21Z
   Total Products: 8
 - [VERRES DÉGRADÉS](https://solarvision.fr/collections/verres-degrades): Verres solaires dégradés plano Ophtalmic : plusieurs teintes pour personnaliser vos lunettes. Prix indiqué par verre, 2 verres pour une paire.
-  Updated: 2026-11-20T22:22:52Z
+  Updated: 2026-11-25T01:11:30Z
   Total Products: 30
 - [VERRES COCKTAILS](https://solarvision.fr/collections/cocktails): Découvrez les verres solaires plano Cocktails Ophtalmic et leurs coloris. Verres vendus à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-20T22:22:52Z
+  Updated: 2026-11-25T01:11:53Z
   Total Products: 80
 - [VERRES SUNSHINE](https://solarvision.fr/collections/verres-sunshine): Découvrez les 12 verres solaires photochromiques plano Ophtalmic Sunshine en gris ou rose. 180 € par verre, vendus à l’unité. Deux verres pour une paire.
-  Updated: 2026-11-21T08:06:05Z
+  Updated: 2026-11-25T01:11:57Z
   Total Products: 12
 
 ## Blogs
@@ -3946,6 +3946,8 @@
   Updated: 2026-11-20T01:13:34Z
 - [VERRES SOLAIRES](https://solarvision.fr/pages/verres-solaires): Verres solaires pour personnaliser vos lunettes Découvrez notre sélection de verres solaires plano Ophtalmic et choisissez la teinte qui correspond...
   Updated: 2026-11-21T14:25:37Z
+- [Atelier Solar Vision](https://solarvision.fr/pages/atelier): Configurez votre monture et vos verres Solar Vision.
+  Updated: 2026-11-24T19:55:13Z
 
 ## Policies
 
