@@ -6,7 +6,7 @@
 - Timezone: America/Merida
 - Created At: 2026-02-07T20:34:51Z
 - Contact Email: blacklionbotanicals@gmail.com
-- Updated At: 2026-11-22T00:38:27.958Z
+- Updated At: 2026-11-29T00:38:48.987Z
 
 ## Products
 
@@ -18,21 +18,21 @@
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/manifestation-journal.png?v=1787625760
   Price: $5.00 USD
 - [Distance Reiki Session — Remote Energy Healing](https://blacklionbotanicals.com/products/distance-reiki-session): Book a distance Reiki session with Black Lion Botanicals. Remote energy healing to restore balance, release blockages, and elevate your vibration from anywhere.
-  Updated: 2026-09-10T23:06:03Z
+  Updated: 2026-11-25T20:00:38Z
   Vendor: Black Lion Botanicals
   Product Type: Energy Healing
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/energetic-healing-luxury-boho.png?v=1787625761
   Price: $55.00 USD
 - [7-Day Energetic Reset — Distance Reiki & Energy Clearing Program | Black Lion Botanicals](https://blacklionbotanicals.com/products/7-day-energetic-reset): Recharge your energy in 7 days with our Energetic Reset program. Daily distance Reiki & energetic clearing to restore balance. Book at Black Lion Botanicals.
-  Updated: 2026-11-20T03:46:39Z
+  Updated: 2026-11-25T20:00:38Z
   Vendor: Black Lion Botanicals
   Product Type: Energy Healing
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/7-day-energetic-reset-updated.png?v=1787625762
   Price: $297.00 USD
 - [Clarity & Direction Session — Intuitive Energy Coaching | Black Lion Botanicals](https://blacklionbotanicals.com/products/clarity-direction-session): Gain clarity and direction with a personalized energy coaching session at Black Lion Botanicals. Align your path, purpose & next steps. Book for $100.
-  Updated: 2026-08-29T01:49:36Z
+  Updated: 2026-11-25T20:00:38Z
   Vendor: Black Lion Botanicals
   Product Type: Energy Healing
   Availability: Available
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/image_1.png?v=1787625758
   Price: $8.88 USD
 - [E-Gift Card | Black Lion Botanicals](https://blacklionbotanicals.com/products/e-gift-card): Give the gift of healing with a Black Lion Botanicals e-gift card. Perfect for Reiki sessions, herbs & more. From $25 to $297.
-  Updated: 2026-11-15T05:01:24Z
+  Updated: 2026-11-25T14:51:54Z
   Vendor: Black Lion Botanicals
   Product Type: Gift Card
   Availability: Available
@@ -74,14 +74,14 @@
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/generate-a-photo-realistic-image-to-accompany-the-description-of-my-manifestation-creation-kit-it-should-include-a-lovely-boho-box-with-the-lid-open-and-a-few-items-inside-and-around.png?v=1787625764
   Price: $75.00 USD
 - [Sovereign Self Immersion — Premium Holistic Healing Program | Black Lion Botanicals](https://blacklionbotanicals.com/products/the-sovereign-self-immersion): Step into your power with The Sovereign Self Immersion. A premium, personalized healing experience combining Reiki, manifestation & energetic alignment. $2,000.
-  Updated: 2026-10-30T20:09:15Z
+  Updated: 2026-11-25T20:00:38Z
   Vendor: Black Lion Botanicals
   Product Type: Energy Healing
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/super-luxurious-photo-realistic-boho-image-of-an-outdoor-wellnes-space-it-should-have-many-tropical-plants-and-a-water-feature-it-should-exude-boho-luxury-wellness.png?v=1787625765
   Price: $2,000.00 USD
 - [30-Day Manifestation Alignment — Personalized Coaching Program | Black Lion Botanicals](https://blacklionbotanicals.com/products/30-day-personalized-manifestation-alignment): Transform your life in 30 days with a personalized manifestation alignment program. Reiki, coaching & energetic support from Black Lion Botanicals. $3,333.
-  Updated: 2026-09-02T15:54:49Z
+  Updated: 2026-11-25T20:00:38Z
   Vendor: Black Lion Botanicals
   Product Type: Energy Healing
   Availability: Available
@@ -130,7 +130,7 @@
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/the-kumiko-yoga-mat-cotton-excercise-fitness-product-health-yeti-co-713.jpg?v=1787625547
   Price: $45.54 USD
 - [Black Cat Yoga Mat — Nine Lives, Zero Slips 3mm Non-Slip Mat | Black Lion Botanicals](https://blacklionbotanicals.com/products/nine-lives-zero-slips-black-cat-yoga-mat-3mm-yune-yoga): Practice with purr-fect grip on the Black Cat Yoga Mat. 3mm non-slip, lightweight & full of personality. Shop unique yoga mats at Black Lion Botanicals.
-  Updated: 2026-10-30T19:21:16Z
+  Updated: 2026-11-28T19:12:36Z
   Vendor: Yune Yoga
   Product Type: Home Decor
   Availability: Available
@@ -602,19 +602,12 @@
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/empathetic-listening-session.png?v=1787625771
   Price: $85.00 USD
 - [Energy Alignment Bundle | Black Lion Botanicals](https://blacklionbotanicals.com/products/energy-alignment-bundle): A private 1-on-1 bundle: Clarity Session, Distance Reiki, Manifestation Journal & $10 Gift Card. Only 1 slot open today. $150 (Value: $185).
-  Updated: 2026-10-30T19:40:17Z
+  Updated: 2026-11-25T20:00:38Z
   Vendor: Black Lion Botanicals
   Product Type: Service + Digital + Gift Card Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Here_is_the_photo-realistic_image_of_a_gift_card_elegantly_placed_on_a_lovely_wooden_boho_luxury_table_beautifully_decorated_with_candles_crystals_and_other_bohemian_luxury_accents._T.jpg?v=1787097418
   Price: $150.00 USD
-- [Full Moon Ritual of Activation | Black Lion Botanicals](https://blacklionbotanicals.com/products/harvest-moon-ritual-of-activation-distance-session): Join the Full Moon Ritual of Activation on November 23, 2026. A $26 group distance Reiki ritual centered on one intention of your choosing.
-  Updated: 2026-11-08T07:05:07Z
-  Vendor: Black Lion Botanicals
-  Product Type: Ritual Session
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/pexels-gabby-k-20419206.jpg?v=1789444308
-  Price: $26.00 USD
 - [Cozy Cat Morning Bundle | Matcha, Mug & Throw | Black Lion](https://blacklionbotanicals.com/products/anime-ramen-cat-cozy-morning-bundle-matcha-mug-throw): Ceremonial matcha, a black cat ramen mug, and a plush ramen cat throw come together in one cozy morning ritual. Shop Black Lion Botanicals.
   Updated: 2026-11-08T06:57:01Z
   Vendor: Black Lion Botanicals
@@ -787,7 +780,7 @@
   Updated: 2026-08-19T22:56:03Z
   Total Products: 1
 - [Services](https://blacklionbotanicals.com/collections/services): Book personalized energy healing and holistic wellness services. Expert sessions to restore balance, enhance vitality, and support your spiritual journey.
-  Updated: 2026-11-14T23:29:14Z
+  Updated: 2026-11-25T02:43:41Z
   Total Products: 9
 - [Retreats & Experiences](https://blacklionbotanicals.com/collections/retreats-experiences): Join our intimate wellness retreats combining Reiki, herbalism, and manifestation practices. Transform your life in paradise with expert-led healing experiences.
   Updated: 2026-09-02T00:00:21Z
@@ -804,8 +797,8 @@
 - [The Wandering Market](https://blacklionbotanicals.com/collections/the-wandering-market): Original designs by Black Lion Botanicals — playful, whimsical goods made to lift your mood and spark joy. Things we love that we know you will love too.
   Updated: 2026-11-14T19:42:35Z
   Total Products: 6
-- [Holiday Gifts](https://blacklionbotanicals.com/collections/holiday-gifts): A little comfort. Something that says, “I thought of you.” Explore holiday gifts for slow mornings, cozy evenings, and a little time to reset. From matcha and candlelight to herbal baths, distance Reiki, and e-gift cards, this collection brings together thoughtful ways to care for the people you love, yourself included.
-  Updated: 2026-11-14T19:28:32Z
+- [Holiday Gifts](https://blacklionbotanicals.com/collections/holiday-gifts): A little comfort. Something that says, “I thought of you.” Explore holiday gifts for slow mornings, cozy evenings, and a little time to reset. From matcha and candlelight to herbal baths, distance Reiki, and e-gift cards, this collection brings together thoughtful ways to care for the people you love, yourself included. Gift card bonus: Buy a $55, $100, $150, or $297 e-gift card between November 27 and 30, 2026 and receive a bonus gift card for yourself worth $10, $20, $30, or $60. From December 1 through 15, the bonus is $5, $10, $15, or $30. Bonus cards are valid for 90 days from the date they are issued, cannot be combined with other offers, and have no cash value. Limited to the first 25 orders.
+  Updated: 2026-11-25T02:51:55Z
   Total Products: 9
 
 ## Blogs
@@ -1302,6 +1295,18 @@
     Updated: 2026-11-21T13:00:48Z
     Author: Black Lion Botanicals
     Tags: ancestral healing, distance healing, distance reiki, distance reiki sessions, energy, energy healing for women, holistic healing for women, life transformation, manifestation, manifestation coaching, manifestation techniques with reiki, nervous system healing, reiki, reiki practitioner online, spiritual coaching
+  - [Distance Reiki and Its Impact on Energy Healing for Women's Empowerment](https://blacklionbotanicals.com/blogs/news/distance-reiki-and-its-impact-on-energy-healing-for-womens-empowerment): Distance Reiki and Its Impact on Energy Healing for Women's Empowerment
+    Updated: 2026-11-24T13:01:17Z
+    Author: Black Lion Botanicals
+    Tags: ancestral healing, distance reiki, empowerment, energy healing, energy healing for women, healing, holistic healing for women, manifestation coaching, nervous system healing, online reiki sessions, reiki, reiki benefits for women, reiki practitioner online, women's health
+  - [Unveiling the Historical Roots of Distance Reiki in Ancestral Healing Practices](https://blacklionbotanicals.com/blogs/news/unveiling-the-historical-roots-of-distance-reiki-in-ancestral-healing-practices): Unveiling the Historical Roots of Distance Reiki in Ancestral Healing Practices
+    Updated: 2026-11-26T13:00:51Z
+    Author: Black Lion Botanicals
+    Tags: ancestral healing, distance reiki, energy, energy healing for women, healing, historical practices, holistic ancestral techniques, holistic healing for women, manifestation coaching, nervous system healing, reiki, reiki practitioner online, spiritual energy healing
+  - [How Distance Reiki Assists in Women's Nervous System Healing](https://blacklionbotanicals.com/blogs/news/how-distance-reiki-assists-in-womens-nervous-system-healing): How Distance Reiki Assists in Women's Nervous System Healing
+    Updated: 2026-11-28T13:00:51Z
+    Author: Black Lion Botanicals
+    Tags: ancestral healing, distance healing, distance reiki, distance reiki benefits, energy healing for women, energy healing techniques., healing, holistic healing for women, manifestation coaching, nervous system healing, reiki, reiki practitioner online, wellness, women's health
 
 ## Store Pages
 
