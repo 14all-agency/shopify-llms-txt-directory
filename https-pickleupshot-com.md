@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2025-08-04T15:55:35Z
 - Contact Email: oliver@pickleupshot.com
-- Updated At: 2026-11-22T00:45:19.750Z
+- Updated At: 2026-11-29T00:50:55.634Z
 
 ## Products
 
-- [PickleUp Pro Cramp Shot - Pineapple](https://pickleupshot.com/products/pro-cramp-shot): The Ultimate Cramp-Crushing Performance Shot. Stop Cramping. Start Winning. Muscle cramps can be game ending. PickleUp is your secret  that not only delivers instant muscle cramp relief that gets you back to peak performance, but also helps you keep the cramp at bay preventatively. Backed by leading research, the shots have been formulated alongside Elite Athletes and Performance Nutritionists to give you the competitive edge when it matters most.
-  Updated: 2026-11-21T19:12:28Z
+- [PickleUp Pro Cramp Shot - Pineapple](https://pickleupshot.com/products/pro-cramp-shot): The UK's first pickle juice performance shot. Used across the Premier League, the EFL and the Six Nations, and packed by endurance athletes who've put the work in and don't want to leave the finish to luck. Six ingredients in one 50ml shot. The acetic acid from the vinegar triggers a reflex that starts in the mouth, while 21g of carbs gives you late-race fuel and magnesium contributes to normal muscle function. Why athletes pack it 1,411mg acetic acid per shot 21.4g carbs, so it doubles as fuel 363mg sodium 31.5mg magnesium, which contributes to normal muscle function Pineapple, so it goes down easy 50ml: fits a pocket, race belt or kit bag Informed Sport , made in the UK Who it's for Runners, triathletes, Hyrox and ultra athletes, footballers, rugby players, cricketers and anyone else who plays to the final stage. When to take it Take it as soon as you feel a twinge, at half-time or the late stage of a match or race, or 15 minutes before exercise.
+  Updated: 2026-11-27T16:16:41Z
   Vendor: PickleUp
   Product Type: 50ml Shot
   Availability: Available
@@ -48,7 +48,7 @@
     Image: https://cdn.shopify.com/s/files/1/0943/0843/4244/files/8f3160af598d46d0a56df52c99bfbe51.png?v=1776359783
     Price: £25.99 GBP
 - [The Trial Pack](https://pickleupshot.com/products/pro-cramp-shots-trail-pack): The Ultimate Cramp-Crushing Performance Shot. Stop Cramping. Start Winning. Muscle cramps can be game ending. PickleUp is your secret  that not only delivers instant muscle cramp relief that gets you back to peak performance, but also helps you keep the cramp at bay preventatively. Backed by leading research, the shots have been formulated alongside Elite Athletes and Performance Nutritionists to give you the competitive edge when it matters most.
-  Updated: 2026-11-20T15:31:10Z
+  Updated: 2026-11-27T16:16:44Z
   Vendor: PickleUp
   Product Type: 50ml Shot
   Availability: Available
@@ -58,16 +58,16 @@
 ## Collections
 
 - [Home page](https://pickleupshot.com/collections/frontpage)
-  Updated: 2026-11-20T12:32:15Z
+  Updated: 2026-11-28T12:32:14Z
   Total Products: 1
 - [Shop All](https://pickleupshot.com/collections/shop-all)
-  Updated: 2026-11-20T12:32:15Z
+  Updated: 2026-11-28T12:32:14Z
   Total Products: 1
 - [Merch](https://pickleupshot.com/collections/merch)
   Updated: 2026-10-23T11:22:21Z
   Total Products: 1
 - [Performance Cramp Shots](https://pickleupshot.com/collections/performance-cramp-shots)
-  Updated: 2026-11-20T12:32:15Z
+  Updated: 2026-11-28T12:32:14Z
   Total Products: 1
 - [Trial Packs](https://pickleupshot.com/collections/trial-packs)
   Updated: 2026-11-13T12:22:02Z
@@ -349,6 +349,14 @@
     Updated: 2026-11-19T10:13:39Z
     Author: PickleUp
     Tags: combat sports, dill pickle juice for muscle cramps, does pickle juice help with cramps, gherkin juice for cramps, is pickle juice good for cramps, pickle juice for cramps
+  - [Why Do I Cramp in the Cold? Cold-Weather Cramps Explained](https://pickleupshot.com/blogs/news/why-do-i-cramp-in-the-cold): Why Do I Cramp in the Cold? Cold-Weather Cramps Explained
+    Updated: 2026-11-23T10:14:18Z
+    Author: PickleUp
+    Tags: cold weather cramps, cramp science, muscle cramps, pickle juice and cramps, pickle juice for cramps, why do I cramp
+  - [Pickle Juice for Track & Field Cramps | PickleUp](https://pickleupshot.com/blogs/news/pickle-juice-for-track-and-field-cramps): Pickle Juice for Track & Field Cramps | PickleUp
+    Updated: 2026-11-26T10:13:01Z
+    Author: PickleUp
+    Tags: does pickle juice help with cramps, is pickle juice good for cramps, muscle cramps, pickle juice and cramps, pickle juice for cramps, track and field
 - [Ambassadors](https://pickleupshot.com/blogs/ambassadors)
   - [Nat Phillips](https://pickleupshot.com/blogs/ambassadors/test-blog)
     Updated: 2025-09-17T14:51:53Z
@@ -427,6 +435,8 @@
   Updated: 2026-05-21T13:56:46Z
 - [Pickle Juice Cramp Shots for Rugby Players](https://pickleupshot.com/pages/rugby): 
   Updated: 2026-05-26T11:36:46Z
+- [Cramp Dash](https://pickleupshot.com/pages/cramp-dash)
+  Updated: 2026-11-27T00:05:18Z
 
 ## Policies
 
