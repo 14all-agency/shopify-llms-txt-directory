@@ -8,7 +8,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-03-10T03:15:18Z
 - Contact Email: david@kingandqueengames.com
-- Updated At: 2026-11-22T00:47:10.875Z
+- Updated At: 2026-11-29T00:56:56.941Z
 
 King And Queen Games, llc
 
@@ -85,14 +85,14 @@ King And Queen Games, llc
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/reshiram-japanese-3924526.jpg?v=1771801808
   Price: $45.00 USD
 - [Gardevoir EX 245/198 Pokemon  Card](https://kingandqueengames.com/products/gardevoir-ex-245-198): Gardevoir EX 245/198 Pokémon card. Secret rare collectible from Japanese set. Premium EX card for collectors and competitive players.
-  Updated: 2026-08-19T18:44:26Z
+  Updated: 2026-11-28T22:36:19Z
   Vendor: Pokémon
   Product Type: Graded Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/gardevoir-ex-245198-pokemon--card-5720655.jpg?v=1771801746
   Price: $100.00 USD
 - [YU-GI-OH BlackWing Armor Master - King And Queen Games](https://kingandqueengames.com/products/yu-gi-oh-blackwing-armor-master): Yu-Gi-Oh! Blackwing Armor Master  card. Premium collectible synchro monster. Rare card for collectors and competitive duelists.
-  Updated: 2026-08-19T18:44:26Z
+  Updated: 2026-11-28T22:36:56Z
   Vendor: Konami
   Product Type: Graded Card
   Availability: Available
@@ -113,7 +113,7 @@ King And Queen Games, llc
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/disney-lorcana-tcg-shimmering-skies-portfolio-2947715.png?v=1771801869
   Price: $20.00 USD
 - [2024 YU-GI-OH! RAO2 DUGARES Card](https://kingandqueengames.com/products/2024-yu-gi-oh-rao2-dugares-card): Yu-Gi-Oh! RAO2 Dugares card from 2024. Premium collectible  card. Rare card for collectors and competitive duelists.
-  Updated: 2026-08-19T18:44:36Z
+  Updated: 2026-11-28T22:37:36Z
   Vendor: Konami
   Product Type: Graded Card
   Availability: Available
@@ -148,14 +148,14 @@ King And Queen Games, llc
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/disney-lorcana--cards-into-inkland-7899283.jpg?v=1771801747
   Price: $56.00 USD
 - [Disney Mirrorverse - King And Queen Games](https://kingandqueengames.com/products/disney-mirrorverse): Disney Mirrorverse  card game booster box. 24 packs, 12 cards each. Features reimagined Disney characters. For collectors and players.
-  Updated: 2026-08-19T18:44:37Z
+  Updated: 2026-11-28T22:38:06Z
   Vendor: Weiß Schwarz
   Product Type: Booster Box
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/disney-mirrorverse-5212533.jpg?v=1771801745
   Price: $50.00 USD
 - [Exodia The Forbidden One Card YU-GI-OH - King And Queen Games](https://kingandqueengames.com/products/exodia-the-forbidden-one-card-yu-gi-oh): Yu-Gi-Oh! Exodia the Forbidden One  card. Legendary collectible card. Rare and iconic for collectors and competitive duelists.
-  Updated: 2026-08-19T18:44:37Z
+  Updated: 2026-11-28T22:39:25Z
   Vendor: Konami
   Product Type: Graded Card
   Availability: Available
@@ -232,7 +232,7 @@ King And Queen Games, llc
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/entei-4123407.jpg?v=1771801866
   Price: $15.00 USD
 - [Accesscode Talker - King And Queen Games](https://kingandqueengames.com/products/accesscode-talker): Yu-Gi-Oh! Accesscode Talker Crystal Revenge 1st Edition PSA Mint 9. Premium graded card with near-perfect condition. Ideal for collectors.
-  Updated: 2026-08-19T18:44:55Z
+  Updated: 2026-11-28T22:40:03Z
   Vendor: Pokémon
   Product Type: Graded Card
   Availability: Available
@@ -470,7 +470,7 @@ King And Queen Games, llc
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/bombirdier-089078-sv1v-6705257.jpg?v=1771801866
   Price: $2.30 USD
 - [Phanpy 115/106 (SV8) - King And Queen Games](https://kingandqueengames.com/products/phanpy-115-106-sv8): Phanpy 115/106 AR – SV8: Super Electric Breaker Collect this rare Phanpy Art Rare (AR) card from SV8: Super Electric Breaker! Perfect for Pokémon collectors and competitive decks, it features vibrant artwork and standout collectible value. Don’t miss out! - King And Queen Games
-  Updated: 2026-11-01T21:46:53Z
+  Updated: 2026-11-25T07:58:15Z
   Vendor: Pokémon
   Product Type: Single Card
   Availability: Available
@@ -701,133 +701,133 @@ King And Queen Games, llc
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/the-horseman-strikes-6138983.jpg?v=1771801747
   Price: $9.00 USD
 - [Pokémon TCG Chinese Fiaro V CS2.5C 009 Brilliant Counterattack | Talonflame V](https://kingandqueengames.com/products/talonflame): Fiaro V (Talonflame V) Chinese Pokémon TCG card from Brilliant Counterattack set CS2.5C 009. Authentic Fire-type V card for collectors and competitive players.
-  Updated: 2026-11-01T21:46:52Z
+  Updated: 2026-11-25T08:00:46Z
   Vendor: Pokémon
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/talonflame-5617321.jpg?v=1771801807
   Price: $3.00 USD
 - [Galarian Cursola V Ultra Rare 021/059 CS2.5 Brilliant Counterattack | Pokémon TCG](https://kingandqueengames.com/products/galarian-cursola-v): Galarian Cursola V Ultra Rare 021/059 from CS2.5 Brilliant Counterattack. Ghost-type Pokémon V card with Gnawing Aura and Hollow Missile attacks. Premium collectible.
-  Updated: 2026-11-01T21:46:50Z
+  Updated: 2026-11-25T08:04:25Z
   Vendor: Pokémon
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/galarian-cursola-v-2649980.jpg?v=1771801689
   Price: $1.50 USD
 - [Son Gohan Beast Roar | Dragon Ball Super Card Game](https://kingandqueengames.com/products/son-gohan-beast-roar): Dragon Ball Super Son Gohan Beast Roar  card. Powerful character card for competitive play. Essential for collectors and players.
-  Updated: 2026-08-19T18:45:32Z
+  Updated: 2026-11-25T08:05:42Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/son-gohan-beast-roar-4699530.jpg?v=1771801926
   Price: $32.00 USD
 - [SS Goku & SS2 Gohan Father-Son Solidarity | Dragon Ball Super](https://kingandqueengames.com/products/ss-son-goku-ss2-son-gohan-father-son-solidarity): Dragon Ball Super SS Goku & SS2 Gohan Father-Son Solidarity card. Powerful duo card for competitive decks. Essential for collectors and players.
-  Updated: 2026-08-19T18:45:39Z
+  Updated: 2026-11-25T08:06:38Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/ss-son-goku-ss2-son-gohan-father-son-solidarity-5742892.jpg?v=1771801805
   Price: $20.00 USD
 - [SS Vegito Overwhelming Might | Dragon Ball Super Card Game](https://kingandqueengames.com/products/ss-vegito-overwhelming-might): Dragon Ball Super SS Vegito Overwhelming Might card. Powerful fusion character for competitive decks. Essential for collectors and players.
-  Updated: 2026-08-19T18:45:39Z
+  Updated: 2026-11-25T08:07:40Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/ss-vegito-overwhelming-might-7765269.jpg?v=1771801866
   Price: $9.00 USD
 - [Android 21, Transcendental Predator DBS-B20 Power Absorbed | Dragon Ball Super](https://kingandqueengames.com/products/android-21-transcendental-predator): Android 21, Transcendental Predator from Dragon Ball Super Card Game DBS-B20 Power Absorbed expansion. Premium collectible card for competitive play and collectors.
-  Updated: 2026-08-19T18:45:39Z
+  Updated: 2026-11-25T08:08:50Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/android-21-transcendental-predator-9936336.jpg?v=1771801807
   Price: $55.00 USD
 - [Son Gohan Childhood SCR - Dragon Ball Super Card Game | Secret Rare](https://kingandqueengames.com/products/son-gohan-childhood-scr-dragon-ball-super-card-game): Shop authentic Son Gohan Childhood SCR Secret Rare card from Dragon Ball Super Card Game. Premium quality, highly collectible, perfect for competitive play and collectors.
-  Updated: 2026-08-19T18:45:40Z
+  Updated: 2026-11-25T08:09:43Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/son-gohan-childhood-scr-dragon-ball-super-card-game-8364029.jpg?v=1771801868
   Price: $6.00 USD
 - [Ultra Instinct Goku's Kamehameha BT9-131 IAR - Dragon Ball Super Card](https://kingandqueengames.com/products/ultra-instinct-gokus-kamehameha-bt9-131-iar): Premium Illustration Rare from Dragon Ball Super Card Game BT9 Universal Onslaught. Ultra Instinct Goku's Kamehameha BT9-131 IAR with stunning alternate artwork. Authentic collectible card.
-  Updated: 2026-08-19T18:45:40Z
+  Updated: 2026-11-25T08:10:29Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/ultra-instinct-gokus-kamehameha-bt9-131-iar-1260655.jpg?v=1771801806
   Price: $5.00 USD
 - [Son Goku Childhood FB06-119 - Dragon Ball Fusion World Card](https://kingandqueengames.com/products/son-goku-childhood): Son Goku Childhood FB06-119 from Dragon Ball Super Card Game Fusion World. Authentic collectible card featuring young Goku from classic Dragon Ball era.
-  Updated: 2026-08-19T18:45:40Z
+  Updated: 2026-11-25T08:12:14Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/son-goku-childhood-1118168.jpg?v=1771801866
   Price: $20.00 USD
 - [Dormant Potential Unleashed BT10-088 SR - Dragon Ball Super Card](https://kingandqueengames.com/products/dormant-potential-unleashed-bt10-088-sr): Super Rare Dormant Potential Unleashed BT10-088 from Dragon Ball Super Card Game Clash of Fates. Premium foil SR card for competitive play and collecting.
-  Updated: 2026-08-19T18:45:40Z
+  Updated: 2026-11-25T08:12:57Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/dormant-potential-unleashed-bt10-088-sr-7518815.jpg?v=1771801746
   Price: $10.00 USD
 - [Great Ape Baby FB04-104 - Dragon Ball Fusion World Card](https://kingandqueengames.com/products/great-ape-baby-fb04-104): Great Ape Baby FB04-104 from Dragon Ball Super Card Game Fusion World. Authentic collectible featuring the GT villain's ultimate transformation.
-  Updated: 2026-08-19T18:45:40Z
+  Updated: 2026-11-25T19:39:49Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/great-ape-baby-fb04-104-2287791.jpg?v=1771801746
   Price: $6.00 USD
 - [SS Son Goku Pride of the Saiyans BT10-065 R - Dragon Ball Card](https://kingandqueengames.com/products/ss-son-goku-pride-of-the-saiyans-bt10-065-r): SS Son Goku Pride of the Saiyans BT10-065 Rare from Dragon Ball Super Card Game Clash of Fates. Foil Saiyan card for competitive play and collecting.
-  Updated: 2026-08-19T18:45:54Z
+  Updated: 2026-11-25T19:41:11Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/ss-son-goku-pride-of-the-saiyans-bt10-065-r-7673244.jpg?v=1771801866
   Price: $15.00 USD
 - [DB1-021 SR - Dragon Ball Super Rare Card](https://kingandqueengames.com/products/db1-021-sr): DB1-021 Super Rare from Dragon Ball Super Card Game DB1 set. Premium foil SR card for competitive play and collecting. Authentic .
-  Updated: 2026-08-19T18:45:54Z
+  Updated: 2026-11-25T19:43:24Z
   Vendor: Bandai
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/db1-021-sr-9533956.jpg?v=1771801688
   Price: $6.00 USD
 - [Slifer Sky Dragon RA03 Prismatic Secret Rare 1st Ed](https://kingandqueengames.com/products/slifer-the-sky-dragon-ra03-en244-prismatic-secret-rare-1st-edition): Buy Slifer the Sky Dragon RA03-EN244 Prismatic Secret Rare 1st Edition from Quarter Century Bonanza. Premium PSR Egyptian God Card. Ultimate collector's piece.
-  Updated: 2026-08-19T18:45:54Z
+  Updated: 2026-11-25T19:43:48Z
   Vendor: Konami
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/slifer-the-sky-dragon-ra03-en244-prismatic-secret-rare-1st-edition-7659097.jpg?v=1771801805
   Price: $4.00 USD
 - [Dark Magician Girl RA03 Platinum Secret Rare](https://kingandqueengames.com/products/dark-magician-girl-platinum-secret-rare-a-quarter-century-bonanza-ra03): Premium Platinum Secret Rare Dark Magician Girl from Yu-Gi-Oh! Quarter Century Bonanza (RA03). Authentic collectible card with stunning foil . Perfect for collectors.
-  Updated: 2026-08-19T18:45:54Z
+  Updated: 2026-11-25T19:45:18Z
   Vendor: Konami
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/dark-magician-girl-platinum-secret-rare-a-quarter-century-bonanza-ra03-5305368.jpg?v=1771801866
   Price: $8.00 USD
 - [Red-Eyes Black Dragon RA03 Platinum Secret Rare](https://kingandqueengames.com/products/red-eyes-black-dragon-platinum-secret-rare-quarter-century-bonanza-ra03): Premium Red-Eyes Black Dragon Platinum Secret Rare from Yu-Gi-Oh! Quarter Century Bonanza (RA03). Authentic collectible with stunning foil. Perfect for collectors and players.
-  Updated: 2026-08-19T18:46:04Z
+  Updated: 2026-11-25T19:44:46Z
   Vendor: Konami
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/red-eyes-black-dragon-platinum-secret-rare-quarter-century-bonanza-ra03-2479710.jpg?v=1771801807
   Price: $6.00 USD
 - [Lorcana Azurite Sea Booster Box - Disney  Card Game](https://kingandqueengames.com/products/lorcana-azurite-sea-booster-box): Disney Lorcana Azurite Sea booster box with 16 packs of 6 cards each. Pull enchanted rares, super rares, and legendary glimmer cards. Perfect for collectors and players.
-  Updated: 2026-08-19T18:46:05Z
+  Updated: 2026-11-25T19:45:09Z
   Vendor: Ravensburger
   Product Type: Booster Box
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/lorcana-azurite-sea-booster-box-7811298.jpg?v=1771801805
   Price: $55.00 USD
 - [Bruxish Art Rare 068/064 Pokemon Card - Water Type](https://kingandqueengames.com/products/bruxish): Bruxish Art Rare Pokemon card 068/064. Water-type Basic with 110 HP, Counterattack ability. Shop authentic Pokemon cards at King And Queen Games.
-  Updated: 2026-08-19T18:46:05Z
+  Updated: 2026-11-25T19:49:17Z
   Vendor: Pokémon
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/bruxish-5968901.jpg?v=1772973305
   Price: $2.35 USD
 - [Dragon Ball Super Card Game Fusion World Dual Evolution Booster Box (Japanese)](https://kingandqueengames.com/products/dragon-ball-fusion-world-dual-evolution-booster-box-japanese): Buy the Dragon Ball Super Card Game Fusion World Dual Evolution Japanese Booster Box — authentic Japanese TCG cards for collectors & players.
-  Updated: 2026-08-19T18:46:05Z
+  Updated: 2026-11-25T19:54:32Z
   Vendor: Bandai
   Product Type: Booster Box
   Availability: Available
@@ -841,14 +841,14 @@ King And Queen Games, llc
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/pokemon-palafin-sv8a-terastal-fest-ex-045187-master-ball-holo-5495111.jpg?v=1775260639
   Price: $7.00 USD
 - [Noibat SV8a 302/190 S Shiny | King And Queen Games](https://kingandqueengames.com/products/pokemon-noibat-sv8a-terastal-fest-ex-302-190-s): Buy Noibat 302/190 S Shiny from SV8a Terastal Fest Ex. Japanese Pokémon TCG single card. Near Mint condition. Fast shipping.
-  Updated: 2026-08-19T18:46:06Z
+  Updated: 2026-11-25T19:52:56Z
   Vendor: Pokémon
   Product Type: Single Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/pokemon-noibat-sv8a-terastal-fest-ex-302190-s-7379565.jpg?v=1775260639
   Price: $4.00 USD
 - [Machamp VMAX S10D 033/067 RRR | King And Queen Games](https://kingandqueengames.com/products/pokemon-machamp-vmax-s10d-033-067-rrr): Buy Machamp VMAX 033/067 RRR from Japanese S10D Time Gazer. Pokémon TCG single card. Near Mint condition. Fast shipping.
-  Updated: 2026-08-19T18:46:06Z
+  Updated: 2026-11-28T22:19:49Z
   Vendor: Pokémon
   Product Type: Single Card
   Availability: Available
@@ -1561,13 +1561,13 @@ King And Queen Games, llc
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/1_af93270c-823f-4126-8d9a-bfcdde161982.jpg?v=1785389195
   Price: $85.00 USD
-- [30th Celebration Elite Trainer Box](https://kingandqueengames.com/products/30th-celebration-elite-trainer-box): Product Details Commemorate 30 years of joy with fan-favorite Pokémon spanning three dazzling decades! Celebrate this magnificent milestone with the mighty presences of Mewtwo ex and Mew ex, followed by a wealth of allies like Umbreon ex, Salamence ex, and Greninja ex. Plus, there are 30 reasons to honor Pikachu, as each booster pack contains one—with 30 unique variations to collect as Pikachu rare cards! And, whether you're looking forward to a glittering future or taking a nostalgic look at a storied past, there are a host of treasures to find and secrets to reveal in the Pokémon TCG: 30th Celebration!Each Pokemon TCG: 30th Celebration Elite Trainer Box contains:• 9 Pokemon TCG: 30th Celebration booster packs (cards vary by pack)• 1 full-art foil promo featuring Nidorina• 16 foil Basic Energy cards• 65-ct standard-sized card sleeves• A player's guide to the 30th Celebration expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 1 plastic coin• A collector's box to hold everything, with 6 dividers to keep it organized• A code card for Pokémon  Card Game Live
-  Updated: 2026-11-02T18:07:57Z
+- [30th Celebration Elite Trainer Box](https://kingandqueengames.com/products/30th-celebration-elite-trainer-box): Language: EnglishCondition: New, factory sealed Product Details Commemorate 30 years of joy with fan-favorite Pokémon spanning three dazzling decades! Celebrate this magnificent milestone with the mighty presences of Mewtwo ex and Mew ex, followed by a wealth of allies like Umbreon ex, Salamence ex, and Greninja ex. Plus, there are 30 reasons to honor Pikachu, as each booster pack contains one—with 30 unique variations to collect as Pikachu rare cards! And, whether you're looking forward to a glittering future or taking a nostalgic look at a storied past, there are a host of treasures to find and secrets to reveal in the Pokémon TCG: 30th Celebration!Each Pokemon TCG: 30th Celebration Elite Trainer Box contains:• 9 Pokemon TCG: 30th Celebration booster packs (cards vary by pack)• 1 full-art foil promo featuring Nidorina• 16 foil Basic Energy cards• 65-ct standard-sized card sleeves• A player's guide to the 30th Celebration expansion• 6 damage-counter dice• 1 competition-legal coin-flip die• 1 plastic coin• A collector's box to hold everything, with 6 dividers to keep it organized• A code card for Pokémon  Card Game Live
+  Updated: 2026-11-25T07:52:56Z
   Vendor: Pokémon
   Product Type: Booster Box
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0663/2747/8332/files/30thCelabrationEBT-2.jpg?v=1789604596
-  Price: $145.00 USD
+  Price: $135.00 USD
 - [Story Booster 01 Sleeved Booster Pack](https://kingandqueengames.com/products/story-booster-01-sleeved-booster-pack): Product Details There are 12 cards in each booster pack.Illustrations feature anime-style backgrounds, a design that looks like it's straight out of the screen!All included cards come with foil finish! A COOL product that makes opening packs especially exciting!New Alt - Art designs coming along with the all foil lineup! The ultimate collectible booster!Set Configuration:• Leader x5• Common x36• Rare x20• Super Rare x10• Secret Rare x2• Energy Marker x12• 85 types total
   Updated: 2026-09-24T12:10:51Z
   Vendor: King And Queen Games
@@ -1671,8 +1671,8 @@ King And Queen Games, llc
 ## Collections
 
 - [Chinese Sealed Pokemon Boxes](https://kingandqueengames.com/collections/chinese-sealed-pokemon-boxes): Buy authentic Chinese sealed Pokémon boxes at King And Queen Games. Exclusive regional cards & artwork not found in English or Japanese releases.
-  Updated: 2026-10-16T11:16:13Z
-  Total Products: 6
+  Updated: 2026-11-27T20:10:58Z
+  Total Products: 7
 - [Dragon Ball Z Fusion World](https://kingandqueengames.com/collections/dragon-ball-z-fusion-world): Discover the Fascinating Dragon Ball Z Super Fusion World Dragon Ball Z Super Card Game Fusion World What is Dragon Ball Z Fusion? Dragon Ball Z Fusion is an exciting concept where characters combine their powers to create stronger warriors. This fusion process brings together two characters, merging their abilities, strengths, and even their personalities. As fans love to watch these epic transformations, various combinations lead to unique fighters with extraordinary capabilities. The idea not only enhances the battles but also adds an element of surprise, as viewers eagerly anticipate who will fuse next. - King And Queen Games
   Updated: 2026-10-27T17:07:20Z
   Total Products: 6
@@ -1698,10 +1698,10 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:17:33Z
   Total Products: 4
 - [Smart Products Filter Index - Do not delete](https://kingandqueengames.com/collections/globofilter-best--products-index): - King And Queen Games
-  Updated: 2026-11-21T10:08:28Z
+  Updated: 2026-11-28T10:35:39Z
   Total Products: 376
 - [Pokemon Singles](https://kingandqueengames.com/collections/single--cards): Buy Pokémon singles online at King And Queen Games. Shop rare holos, full arts, alt arts, and competitive staples from every set and expansion.
-  Updated: 2026-11-21T10:08:28Z
+  Updated: 2026-11-28T10:35:39Z
   Total Products: 167
 - [Lorcana Singles](https://kingandqueengames.com/collections/japanese-lorcana-singles): Shop individual Lorcana  cards at King And Queen Games. Find rare and common singles to complete your Disney Lorcana TCG collection.
   Updated: 2026-10-27T04:29:01Z
@@ -1713,7 +1713,7 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:27:07Z
   Total Products: 23
 - [Best Sellers](https://kingandqueengames.com/collections/best-sellers): Best Sellers Discover our most popular products, chosen by collectors and players alike. Our Best Sellers Collection features the items customers come back for again and again—trusted favorites known for their quality, demand, and value. From highly sought-after sealed products to standout singles and limited releases, this collection highlights what’s trending right now. Whether you’re expanding your collection, chasing key pulls, or picking up a proven favorite, these top- items represent the best of what we offer. Shop with confidence knowing these products are customer-, consistently in demand, and ready to ship. - King And Queen Games
-  Updated: 2026-11-02T18:07:58Z
+  Updated: 2026-11-23T07:52:30Z
   Total Products: 12
 - [￼ Other items ￼](https://kingandqueengames.com/collections/other-items): Explore  card game accessories and collectibles at King And Queen Games. Find sleeves, deck boxes, playmats, and more TCG essentials.
   Updated: 2026-08-01T05:19:10Z
@@ -1722,13 +1722,13 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:19:15Z
   Total Products: 1
 - [New Arrivals ￼](https://kingandqueengames.com/collections/new-arrivals): Discover the latest  card game releases at King And Queen Games. Shop new Pokémon, MTG, Yu-Gi-Oh!, One Piece, and Lorcana products as they arrive.
-  Updated: 2026-11-02T18:07:58Z
+  Updated: 2026-11-23T07:52:30Z
   Total Products: 25
 - [[XCloud Search app] All products](https://kingandqueengames.com/collections/cloud-search-all-products): This collection is used by the XCloud Search & Product Filter app (https://apps.shopify.com/cloudsearch) to query information about products in your store.Please do not edit or delete this collection (unless you've removed the app in which case you can safely delete it). - King And Queen Games
-  Updated: 2026-11-21T10:08:28Z
+  Updated: 2026-11-28T10:35:39Z
   Total Products: 376
 - [Pokémon  Card Game Products](https://kingandqueengames.com/collections/all-pokemon-cards): Shop authentic Pokémon TCG products including booster boxes, elite trainer boxes, single cards, and sealed packs. Premium Japanese and English cards for collectors and players.
-  Updated: 2026-11-21T10:08:28Z
+  Updated: 2026-11-28T10:35:39Z
   Total Products: 240
 - [Yu-Gi-OH Singles](https://kingandqueengames.com/collections/yu-gi-oh): Shop authentic Yu-Gi-Oh  cards and singles. Find rare cards, competitive staples, and collectible Yu-Gi-Oh TCG products at King And Queen Games.
   Updated: 2026-11-01T14:32:32Z
@@ -1737,11 +1737,14 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:20:01Z
   Total Products: 2
 - [All Products](https://kingandqueengames.com/collections/all-products): Your ultimate destination for  card games and collectibles. Explore the full King And Queen Games catalog — featuring Japanese and English Pokémon booster boxes, singles, Yu-Gi-Oh!, Dragon Ball Super, Disney Lorcana, One Piece, and accessories. Whether you're a collector or a player, everything you need is here.
-  Updated: 2026-11-02T18:07:58Z
+  Updated: 2026-11-28T10:35:39Z
   Total Products: 316
 - [One-Piece Single Cards](https://kingandqueengames.com/collections/one-piece-single-cards): Shop One Piece single cards at King and Queen Games. Browse rare, holo, and playable singles from all One Piece Card Game sets — perfect for collectors and competitive players. Fast shipping and premium selection.
   Updated: 2026-10-29T03:12:43Z
   Total Products: 38
+- [TCG BUNDLES](https://kingandqueengames.com/collections/tcg-bundles): Shop  card bundles at King And Queen Games. Explore Pokémon and Dragon Ball single cards, booster packs, and booster boxes for collectors and players.
+  Updated: 2026-11-22T12:22:47Z
+  Total Products: 0
 
 ## Blogs
 
@@ -2042,6 +2045,12 @@ King And Queen Games, llc
   - [Buying Japanese Pokemon Booster Boxes in the USA What Collectors Need to Know](https://kingandqueengames.com/blogs/news/buying-japanese-pokemon-booster-boxes-in-the-usa-what-collectors-need-to-know): Buying Japanese Pokemon Booster Boxes in the USA What Collectors Need to Know
     Updated: 2026-11-20T00:10:52Z
     Author: King And Queen Games
+  - [Collecting Masters: Why Choose Japanese Pokemon Booster Boxes Over Others in the USA](https://kingandqueengames.com/blogs/news/collecting-masters-why-choose-japanese-pokemon-booster-boxes-over-others-in-the-usa): Collecting Masters: Why Choose Japanese Pokemon Booster Boxes Over Others in the USA
+    Updated: 2026-11-23T00:26:57Z
+    Author: King And Queen Games
+  - [Navigating the Pokemon Card Market How Japanese and Chinese Booster Boxes Shape Collection Strategies](https://kingandqueengames.com/blogs/news/navigating-the-pokemon-card-market-how-japanese-and-chinese-booster-boxes-shape-collection-strategies): Navigating the Pokemon Card Market How Japanese and Chinese Booster Boxes Shape Collection Strategies
+    Updated: 2026-11-27T00:10:15Z
+    Author: King And Queen Games
 
 ## Store Pages
 
@@ -2050,7 +2059,7 @@ King And Queen Games, llc
 - [Your privacy choice: Understand Your Options](https://kingandqueengames.com/pages/your-privacy-choices): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-01-28T16:28:23Z
 - [KingAndQueenGames About-Us](https://kingandqueengames.com/pages/about-us): Welcome to King & Queen Games – About Us Hello, my name is David. I started my journey back in 1998. I would open packs from some of the top retail...
-  Updated: 2026-01-18T16:59:54Z
+  Updated: 2026-11-24T19:25:44Z
 - [Product Navigation-Graded Cards, Japan Pokemon, Chinese Pokemon](https://kingandqueengames.com/pages/product-navigation): The Importance of Product Navigation Product navigation Simplified Chinese Trainer Col... Battle Partner Booster box (Ja... Stellar Miracle Booster...
   Updated: 2026-01-06T00:39:59Z
 - [HTML Sitemap Collections-Optimizing Your Site Pages](https://kingandqueengames.com/pages/html-sitemap-collections): Understanding HTML Sitemap Collections html sitemap collections html sitemap collections Japanese Pokemon Booster Boxes Chinese Sealed Boxes Dragon...
@@ -2061,17 +2070,19 @@ King And Queen Games, llc
   Updated: 2025-06-15T16:25:22Z
 - [HTML Sitemap for SEO Optimization](https://kingandqueengames.com/pages/html-sitemap): Understanding HTML Sitemap Products Simplified Chinese Trainer Col... Battle Partner Booster box (Ja... Stellar Miracle Booster Box (J... Night Wan...
   Updated: 2026-01-05T22:21:58Z
-- [Frequently Asked Questions - King And Queen Games](https://kingandqueengames.com/pages/faq): Where do you ship from?Hollister Missouri, USA How long does it take to process my order? Orders will be processed next business day. How long will...
-  Updated: 2026-04-30T05:17:07Z
+- [Frequently Asked Questions - King And Queen Games](https://kingandqueengames.com/pages/faq): Do you offer free shipping? Yes! Free U.S. shipping on orders of $100 or more. Where do you ship from?Hollister Missouri, USA How long does it take...
+  Updated: 2026-11-24T19:14:37Z
+- [ Your Pokémon Cards | King And Queen Games](https://kingandqueengames.com/pages/-us-your-pokemon-cards): Turn your extra Pokémon cards into cash with King And Queen Games! We’re currently accepting bulk Pokémon card submissions in English and Japanese ...
+  Updated: 2026-11-26T11:24:57Z
 
 ## Policies
 
 - [Privacy Policy](https://kingandqueengames.com/policies/privacy-policy)
   Updated: 2026-10-30T05:42:02Z
 - [Shipping Policy](https://kingandqueengames.com/policies/shipping-policy)
-  Updated: 2025-06-27T18:49:19Z
+  Updated: 2026-11-24T19:16:25Z
 - [Refund Policy](https://kingandqueengames.com/policies/refund-policy)
-  Updated: 2026-01-24T04:34:13Z
+  Updated: 2026-11-24T19:18:42Z
 - [Terms of Service](https://kingandqueengames.com/policies/terms-of-service)
   Updated: 2025-03-20T05:38:29Z
 - [Contact Information](https://kingandqueengames.com/policies/contact-information)
