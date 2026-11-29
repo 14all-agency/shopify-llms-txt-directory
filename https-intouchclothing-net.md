@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2015-09-23T17:57:14Z
 - Contact Email: info@intouchclothing.net
-- Updated At: 2026-11-22T00:54:01.219Z
+- Updated At: 2026-11-29T01:05:37.644Z
 
 ## Products
 
@@ -431,7 +431,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/products/3195-CrystalWashFront.jpg?v=1588527306
     Price: $20.00 USD
 - [Neo-Leggings with Waist Band Support | Sculpting | Intouch Clothing](https://intouchclothing.net/products/neo-leggings): Sculpting leggings with integrated Neo-Waist Band, flexible, breathable, flattering silhouette, made in Los Angeles.
-  Updated: 2026-11-18T15:25:26Z
+  Updated: 2026-11-25T13:52:45Z
   Vendor: Intouch Clothing
   Product Type: Activewear
   Availability: Available
@@ -557,7 +557,7 @@
     Availability: Not Available
     Price: $60.00 USD
 - [Stylish Crop Tank Top - Organic Cotton Comfort](https://intouchclothing.net/products/crop-tank-top): Discover the perfect blend of style and comfort with our organic cotton crop tank top. Ideal for layering or a casual chic look.
-  Updated: 2026-11-18T15:24:34Z
+  Updated: 2026-11-25T13:52:50Z
   Vendor: Intouch Clothing
   Product Type: fitwear
   Availability: Available
@@ -713,7 +713,7 @@
     Availability: Not Available
     Price: $37.99 USD
 - [Relax Hoodie - Cozy Comfort for Everyday Calm](https://intouchclothing.net/products/relax-hoodie): Discover the Relax Hoodie, designed for a comforting embrace that alleviates anxiety and stress with its soft cotton fabric and spacious pockets.
-  Updated: 2026-11-18T15:24:48Z
+  Updated: 2026-11-25T13:53:01Z
   Vendor: Intouch Clothing
   Product Type: orgnic
   Availability: Available
@@ -799,7 +799,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07963.jpg?v=1757388386
     Price: $40.50 USD
 - [Sexy straps leggings](https://intouchclothing.net/products/sexy-straps-leggings): These sexy straps leggings blend design and comfort, crafted from soft, breathable cotton for all-day wear. The unique strap details add a bold, fashionable edge, enhancing your silhouette while offering flexibility and support. Perfect for both casual outings and active moments, they combine expert construction with stylish appeal.
-  Updated: 2026-11-18T15:24:55Z
+  Updated: 2026-11-25T13:53:00Z
   Vendor: Intouch Clothing
   Product Type: 
   Availability: Available
@@ -821,7 +821,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/dc7cf4e6-6b07-44f7-93fe-82e18c6245cf.jpg?v=1758926528
     Price: $60.00 USD
 - [Sirene Mesh Bra](https://intouchclothing.net/products/sirene-mesh-bra): Elevate your swimwear collection with our stunning black bikini top, expertly crafted from a high-quality stretchy fabric that ensures a comfortable and flattering fit for all body types. This swimwear bra features a chic mesh sirene design, adding a touch of elegance and sophistication to your beach or poolside look. The breathable material allows for optimal movement and flexibility, making it perfect for swimming, sunbathing, or beach volleyball. With its versatile black hue, this bikini top pairs effortlessly with any bottom, allowing you to mix and match for a personalized style. Embrace confidence and comfort this summer with a bikini top that combines functionality with fashion.
-  Updated: 2026-11-18T15:24:52Z
+  Updated: 2026-11-25T13:53:05Z
   Vendor: Atletike
   Product Type: Swimwear
   Availability: Available
@@ -859,7 +859,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bra-red.jpg?v=1769292644
     Price: $80.00 USD
 - [Marina one piece Swimwear](https://intouchclothing.net/products/marina-one-piece-swimwear): Elevate your swimwear collection with our stunning yellow one-piece swimsuit, designed for a clean finish that flatters every figure. This vibrant piece not only exudes confidence and style but also offers exceptional comfort and support, making it perfect for both lounging by the pool and active beach days. Crafted with high-quality materials, it ensures durability and a perfect fit, allowing you to make a splash in style. Embrace the sun and stand out effortlessly in this must-have swimsuit.
-  Updated: 2026-11-18T15:25:14Z
+  Updated: 2026-11-25T13:53:15Z
   Vendor: Ondine
   Product Type: ONE PIECE
   Availability: Available
@@ -929,7 +929,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_12.png?v=1774650190
     Price: $60.00 USD
 - [100% Organic Cotton Racer Tank Top | Intouch Clothing](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top): Shop our 100% GOTS- organic cotton racer tank top in White and Pale Yellow. Made in LA, designed for movement and everyday wear.
-  Updated: 2026-11-18T15:25:06Z
+  Updated: 2026-11-25T13:53:20Z
   Vendor: Intouch Clothing
   Product Type: Tank Top
   Availability: Available
@@ -967,7 +967,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/pale-yellow-racer-tank-top-front.png?v=1784501143
     Price: $38.00 USD
 - [Organic Cotton Spandex Leggings | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-spandex-leggings-1): Shop our 95% organic cotton, 5% spandex leggings in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-11-18T15:25:14Z
+  Updated: 2026-11-25T13:53:25Z
   Vendor: Intouch Clothing
   Product Type: Leggings
   Availability: Available
@@ -1005,7 +1005,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/mocha.jpg?v=1785125543
     Price: $59.00 USD
 - [Organic Cotton Bike Shorts | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-bike-shorts): Shop our 95% organic cotton, 5% spandex bike shorts in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-11-18T15:25:17Z
+  Updated: 2026-11-25T13:53:30Z
   Vendor: Intouch Clothing
   Product Type: Shorts
   Availability: Available
@@ -1043,7 +1043,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/image_fd0079c9-1728-4efb-bc62-ad18320174b8.png?v=1785126496
     Price: $42.00 USD
 - [Organic Cotton Capri Leggings | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-capri-leggings): Shop our 95% organic cotton, 5% spandex capri leggings in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-11-18T15:25:20Z
+  Updated: 2026-11-25T13:53:35Z
   Vendor: Intouch Clothing
   Product Type: Leggings
   Availability: Available
@@ -1081,7 +1081,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/capri_black.jpg?v=1785126699
     Price: $48.00 USD
 - [Organic Cotton Racerback Tank | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-racerback-tank): Shop our 100% organic cotton racerback tank in Oatmeal and White. Soft, breathable, and sustainably made in Los Angeles.
-  Updated: 2026-11-18T15:25:26Z
+  Updated: 2026-11-25T13:53:36Z
   Vendor: Intouch Clothing
   Product Type: Tops
   Availability: Available
@@ -1119,7 +1119,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/tank_top.jpg?v=1785127017
     Price: $28.00 USD
 - [Organic Cotton Sports Bra | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-sports-bra): Shop our 95% organic cotton, 5% spandex sports bra with organic pads in Black and Mocha. Sustainably made in Los Angeles.
-  Updated: 2026-11-18T15:25:30Z
+  Updated: 2026-11-25T13:53:45Z
   Vendor: Intouch Clothing
   Product Type: Sports Bra
   Availability: Available
@@ -1553,6 +1553,27 @@
     Author: intouch clothing
   - [Exploring Comfort and Style with INTOUCH Organic Cotton High-Waisted Bike Shorts](https://intouchclothing.net/blogs/news/exploring-comfort-and-style-with-intouch-organic-cotton-high-waisted-bike-shorts): Exploring Comfort and Style with INTOUCH Organic Cotton High-Waisted Bike Shorts
     Updated: 2026-11-21T12:02:05Z
+    Author: intouch clothing
+  - [Eco-Chic: Transform Your Wardrobe with Beyond Clean Karma Organic Shorts](https://intouchclothing.net/blogs/news/eco-chic-transform-your-wardrobe-with-beyond-clean-karma-organic-shorts): Eco-Chic: Transform Your Wardrobe with Beyond Clean Karma Organic Shorts
+    Updated: 2026-11-22T12:02:41Z
+    Author: intouch clothing
+  - [Effortlessly Transition from Gym to Street with Cotton Spandex Capri Leggings](https://intouchclothing.net/blogs/news/effortlessly-transition-from-gym-to-street-with-cotton-spandex-capri-leggings): Effortlessly Transition from Gym to Street with Cotton Spandex Capri Leggings
+    Updated: 2026-11-23T12:03:22Z
+    Author: intouch clothing
+  - [The Top Reasons Beyond Clean Karma Organic Shorts Redefine Sustainable Comfort](https://intouchclothing.net/blogs/news/the-top-reasons-beyond-clean-karma-organic-shorts-redefine-sustainable-comfort): The Top Reasons Beyond Clean Karma Organic Shorts Redefine Sustainable Comfort
+    Updated: 2026-11-24T12:03:07Z
+    Author: intouch clothing
+  - [Unleashing the Versatility of the DRI-FIT Racerback Sleeveless Hoodie for Every Workout](https://intouchclothing.net/blogs/news/unleashing-the-versatility-of-the-dri-fit-racerback-sleeveless-hoodie-for-every-workout): Unleashing the Versatility of the DRI-FIT Racerback Sleeveless Hoodie for Every Workout
+    Updated: 2026-11-25T12:02:28Z
+    Author: intouch clothing
+  - [Enhance Your Wardrobe with the Versatility of Cotton Spandex Capri Leggings](https://intouchclothing.net/blogs/news/enhance-your-wardrobe-with-the-versatility-of-cotton-spandex-capri-leggings): Enhance Your Wardrobe with the Versatility of Cotton Spandex Capri Leggings
+    Updated: 2026-11-26T12:03:14Z
+    Author: intouch clothing
+  - [How to Choose the Perfect Organic Cotton Racer Tank Top for Every Activity](https://intouchclothing.net/blogs/news/how-to-choose-the-perfect-organic-cotton-racer-tank-top-for-every-activity): How to Choose the Perfect Organic Cotton Racer Tank Top for Every Activity
+    Updated: 2026-11-27T12:02:31Z
+    Author: intouch clothing
+  - [Unlocking Comfort and Sustainability with INTOUCH High-Waisted Organic Cotton Bike Shorts](https://intouchclothing.net/blogs/news/unlocking-comfort-and-sustainability-with-intouch-high-waisted-organic-cotton-bike-shorts): Unlocking Comfort and Sustainability with INTOUCH High-Waisted Organic Cotton Bike Shorts
+    Updated: 2026-11-28T12:02:22Z
     Author: intouch clothing
 
 ## Store Pages
