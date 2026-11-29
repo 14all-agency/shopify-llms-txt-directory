@@ -7,7 +7,7 @@
 - Created At: 2014-08-25T14:32:04Z
 - Contact Phone: (859) 273-5766
 - Address: 161 Lexington Green Cir #160
-- Updated At: 2026-11-22T00:50:39.420Z
+- Updated At: 2026-11-29T01:04:56.106Z
 
 Logan's of Lexington is a family owned and operated men's clothing store in Lexington, Kentucky,  men's dress clothes, business attire, sportswear, footwear, and accessories both online and in its Lexington Green showroom.
 
@@ -16,7 +16,7 @@ Harlan and Betty Logan opened Logan's in 1964 in Midway, Kentucky, relocated to 
 ## Store Pages
 
 - [Learn More about Logan's of Lexington](https://logansoflexington.com/pages/about): Harlan and Betty Logan opened the doors of Logan's in 1964 in Midway, Kentucky. Logan's was built beside the railroad tracks in a small town with a...
-  Updated: 2025-12-24T16:09:59Z
+  Updated: 2026-11-24T21:51:08Z
 - [Contact Logan's of Lexington at (859) 273-5766](https://logansoflexington.com/pages/contact-us): You can use this form to ask your question, add your name to our email and/or mailing list or just give us feedback. Make sure to include your cont...
   Updated: 2025-12-24T16:11:03Z
 - [Directions](https://logansoflexington.com/pages/directions): From New Circle Road / Traveling East on New Circle Road- Take Exit 19 – Nicholasville Road- Turn right onto Nicholasville Road- Travel less than ½...
