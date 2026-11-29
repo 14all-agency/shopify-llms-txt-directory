@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2020-11-03T19:27:26Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T00:28:29.587Z
+- Updated At: 2026-11-29T00:30:27.511Z
 
 ## Products
 
 - [Repeat Logo Tee](https://journeymusic.com/products/repeat-logo): Official Journey Merchandise Gildan 100% preshrunk cotton Black Classic fit Unisex sizing
-  Updated: 2026-11-21T01:13:26Z
+  Updated: 2026-11-28T14:04:57Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Not Available
     Price: $13.00 USD
 - [Frontiers 3D Tee](https://journeymusic.com/products/frontiers-3d-tee): Official Journey Merchandise Gildan 100% preshrunk cotton Charcoal Classic fit Unisex sizing
-  Updated: 2026-11-21T02:23:06Z
+  Updated: 2026-11-28T07:16:02Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -59,7 +59,7 @@
     Availability: Not Available
     Price: $9.75 USD
 - [Scarab Crystal Zip Hoodie](https://journeymusic.com/products/scarab-cystal-zip-hoodie): Official Journey Merchandise Gildan Full-Zip Hooded Sweatshirt 50/50 preshrunk cotton/polyester Classic fit, unisex sizing
-  Updated: 2026-11-21T01:30:43Z
+  Updated: 2026-11-28T22:04:08Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Not Available
     Price: $29.25 USD
 - [Aragon Ballroom Trucker Hat](https://journeymusic.com/products/aragon-ballroom-trucker-hat): Official Journey Merchandise Flat Bill Trucker Hat 65/35 polyester/cotton Black High profile | Flat visor Structured 5-panel Snapback closure
-  Updated: 2026-11-20T06:00:28Z
+  Updated: 2026-11-28T04:25:26Z
   Vendor: Journey
   Product Type: Hat
   Availability: Available
@@ -180,7 +180,7 @@
     Availability: Not Available
     Price: $9.75 USD
 - [2022 Crystal Scarab Freedom Tour Tee](https://journeymusic.com/products/black-crystal-scarab-freedom-tour-tee): Official Journey Merchandise 100% preshrunk cotton Black Classic fit Unisex sizing
-  Updated: 2026-11-20T06:00:49Z
+  Updated: 2026-11-27T21:08:45Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -207,7 +207,7 @@
     Availability: Not Available
     Price: $9.75 USD
 - [Deco Wings Hoodie](https://journeymusic.com/products/deco-wings-hoodie): Official Journey Merchandise 80/20 Cotton / Polyester Classic fit Double-lined hood with color-matched drawcord Pouch pocket Unisex sizing
-  Updated: 2026-11-21T03:21:56Z
+  Updated: 2026-11-28T03:40:32Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -255,7 +255,7 @@
     Availability: Not Available
     Price: $9.75 USD
 - [2022 Mineral Wash Deco Scarab Freedom Tour Tee](https://journeymusic.com/products/mineral-wash-deco-scarab-freedom-tour-tee): Official Journey Merchandise 100% pre-shrunk cotton Double-needle stitched neckline and bottom hem Unisex sizing
-  Updated: 2026-11-21T14:30:55Z
+  Updated: 2026-11-28T22:04:06Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -270,10 +270,10 @@
     Availability: Not Available
     Price: $13.00 USD
   - [3XL](https://journeymusic.com/products/mineral-wash-deco-scarab-freedom-tour-tee?variant=41541396234435)
-    Availability: Available
+    Availability: Not Available
     Price: $13.00 USD
 - [Journey San Francisco Hoodie](https://journeymusic.com/products/journey-san-francisco-hoodie): Official Journey Merchandise 80/20 Cotton / Polyester Classic fit Double-lined hood with color-matched drawcord Pouch pocket Unisex sizing
-  Updated: 2026-11-20T06:01:43Z
+  Updated: 2026-11-28T04:25:26Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -315,7 +315,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Black/White Deco Wings Raglan](https://journeymusic.com/products/black-white-deco-wings-raglan): Official Journey Merchandise Jersey Raglan Tee 100% ringspun cotton Unisex sizing
-  Updated: 2026-11-20T06:00:35Z
+  Updated: 2026-11-23T02:05:26Z
   Vendor: Journey
   Product Type: Raglan
   Availability: Available
@@ -339,7 +339,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Nashville Event Tee](https://journeymusic.com/products/nashville-event-tee): Official Journey Merchandise Unisex tee in Navy 4.5 oz./yd², pre-shrunk 100% ringspun USA cotton Reactive-dyed for longer lasting color Ribbed crewneck collar
-  Updated: 2026-11-21T02:06:55Z
+  Updated: 2026-11-26T03:25:25Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -387,7 +387,7 @@
     Availability: Available
     Price: $13.00 USD
 - [Glow In the Dark LA Event Tee](https://journeymusic.com/products/glow-in-the-dark-la-event-tee): Official Journey Merchandise 4.5 oz./yd², pre-shrunk 100% ringspun USA cotton Reactive-dyed for longer lasting color Ribbed crewneck collar
-  Updated: 2026-11-21T02:23:04Z
+  Updated: 2026-11-28T04:25:26Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -411,7 +411,7 @@
     Availability: Available
     Price: $9.75 USD
 - [DC Event Tee](https://journeymusic.com/products/dc-event-tee): Official Journey Merchandise 4.5 oz./yd², pre-shrunk 100% ringspun USA cotton Reactive-dyed for longer lasting color Ribbed crewneck collar
-  Updated: 2026-11-20T19:39:42Z
+  Updated: 2026-11-28T04:25:26Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -456,7 +456,7 @@
     Availability: Not Available
     Price: $9.75 USD
 - [Black Crystal Scarab 2023 Freedom](https://journeymusic.com/products/black-crystal-scarab-2023-freedom): Official Journey Merchandise 100% pre-shrunk cotton Reactive-dyed for longer lasting color Ribbed crewneck collar Back neck tape Shoulder-to-shoulder taping Double-needle stitching on sleeves and bottom hem
-  Updated: 2026-11-20T20:23:25Z
+  Updated: 2026-11-25T03:28:35Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -480,7 +480,7 @@
     Availability: Not Available
     Price: $9.75 USD
 - [Blue Tie Dye 2023 World Infinity Wings](https://journeymusic.com/products/blue-tie-dye-2023-world-infinity-wings): Official Journey Merchandise 100% pre-shrunk cotton Double-needle stitched neckline and bottom hem Shoulder to shoulder taping
-  Updated: 2026-11-20T06:00:40Z
+  Updated: 2026-11-28T02:51:47Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -549,7 +549,7 @@
     Availability: Not Available
     Price: $32.50 USD
 - [Black Freedom 1973-2023 Tee](https://journeymusic.com/products/black-freedom-1973-2023-tee): Official Journey Merchandise 100% pre-shrunk cotton Reactive-dyed for longer lasting color Ribbed crewneck collar Back neck tape Shoulder-to-shoulder taping Double-needle stitching on sleeves and bottom hem
-  Updated: 2026-11-20T06:00:43Z
+  Updated: 2026-11-28T21:38:26Z
   Vendor: Journey
   Product Type: Apparel
   Availability: Available
@@ -573,7 +573,7 @@
     Availability: Available
     Price: $16.25 USD
 - [Black DSB Freedom Tee](https://journeymusic.com/products/black-dsb-freedom-tee): Official Journey Merchandise 100% pre-shrunk cotton Reactive-dyed for longer lasting color Ribbed crewneck collar Back neck tape Shoulder-to-shoulder taping Double-needle stitching on sleeves and bottom hem
-  Updated: 2026-11-20T06:00:43Z
+  Updated: 2026-11-27T23:52:12Z
   Vendor: Journey
   Product Type: Apparel
   Availability: Available
@@ -597,13 +597,13 @@
     Availability: Not Available
     Price: $19.50 USD
 - [Holiday Sweater](https://journeymusic.com/products/2022-holiday-sweater): Official Journey Merchandise 100% Acrylic Sweater Size Chart S M L XL 2X 3X Body Length 28.5 29.75 31 32 33.25 34.5 Body Width 20.5 22.5 24.5 26.5 28.5 30.5 Sleeve Length 25 25.5 26.5 27 28 29 Measurements are in inches.They are approximate. Please allow up to half an inch variance.
-  Updated: 2026-11-21T21:23:56Z
+  Updated: 2026-11-28T17:24:06Z
   Vendor: Journey
   Product Type: Crewneck
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/products/JourneyHoliday.png?v=1668449698
   - [Small](https://journeymusic.com/products/2022-holiday-sweater?variant=43761825153300)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [Medium](https://journeymusic.com/products/2022-holiday-sweater?variant=43761825186068)
     Availability: Available
@@ -618,7 +618,7 @@
     Availability: Not Available
     Price: $29.25 USD
 - [50th Anniversary Bronze Scarab Tour Raglan](https://journeymusic.com/products/new-50th-anniversary-bronze-scarab-tour-raglan-1): Official Journey Merchandise Reactive-dyed for longer lasting color Pre-washed to minimize shrinkage Ribbed collar Taped neck and shoulders Double needle stitching on sleeves and bottom hem Overlock stitching on bottom hem Contrast color three-quarter sleeves Tear away label USMCA 
-  Updated: 2026-11-20T06:00:46Z
+  Updated: 2026-11-25T07:53:26Z
   Vendor: Journey
   Product Type: Raglan
   Availability: Available
@@ -642,7 +642,7 @@
     Availability: Not Available
     Price: $19.50 USD
 - [50th Anniversary Pullover Hoodie](https://journeymusic.com/products/new-50th-anniversary-pullover-hoodie): Official Journey Merchandise Jersey-lined, two-piece hood Shoulder to shoulder back neck tape Side seamed 1x1 rib knit cuffs and hem Tear-away label
-  Updated: 2026-11-20T22:16:06Z
+  Updated: 2026-11-28T07:15:57Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -673,14 +673,14 @@
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/products/Myproject.png?v=1676575164
   Price: $19.50 USD
 - [2023 Tour Poster](https://journeymusic.com/products/2023-tour-poster): Official Journey Merchandise 12 x 18" poster
-  Updated: 2026-11-21T20:23:27Z
+  Updated: 2026-11-28T21:38:35Z
   Vendor: Journey
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/2023-Poster.png?v=1771350767
   Price: $6.50 USD
 - [50th Anniversary Bronze Scarab Tour Tee](https://journeymusic.com/products/2023-50th-anniversary-bronze-scarab-tour-tee): Official Journey Merchandise 4.5 oz. 100% ringspun USA cotton Ribbed crewneck collar Back neck tape Shoulder-to-shoulder taping Double-needle stitching on sleeves and bottom hem Tear away label
-  Updated: 2026-11-21T16:50:16Z
+  Updated: 2026-11-28T22:04:06Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -758,7 +758,7 @@
     Availability: Not Available
     Price: $22.75 USD
 - [50th Anniversary Embroidered Varsity Jacket](https://journeymusic.com/products/50th-anniversary-embroidered-varsity-jacket): Official Journey Merchandise 24 oz Melton wool body 4.5 oz Quilt Lining Set-in genuine leather sleeves and coordinating pockets Non-Pill, high memory, wool/poly blend knit collar, cuffs & waistband Inside wallet pocket
-  Updated: 2026-11-20T06:00:57Z
+  Updated: 2026-11-28T20:30:45Z
   Vendor: Journey
   Product Type: Jacket
   Availability: Available
@@ -782,19 +782,19 @@
     Availability: Not Available
     Price: $195.00 USD
 - [Striped Socks](https://journeymusic.com/products/striped-socks): Official Journey Merchandise All-over print, polyester socks
-  Updated: 2026-11-20T06:00:51Z
+  Updated: 2026-11-28T06:03:06Z
   Vendor: Journey
   Product Type: Socks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/JRNYRedStripeSocks_b9d7f78e-0d96-4789-8278-908c35dd18c9.png?v=1752854930
   - [Red](https://journeymusic.com/products/striped-socks?variant=47131814658324)
-    Availability: Available
+    Availability: Not Available
     Price: $16.25 USD
   - [Green](https://journeymusic.com/products/striped-socks?variant=47131814691092)
     Availability: Available
     Price: $16.25 USD
 - [2024 Black/Grey Elmo Raglan](https://journeymusic.com/products/black-grey-elmo-raglan): Official Journey Merchandise 50% ring-spun cotton/50% polyester Size Chart Size Body Length (in) Chest Width (in) S 29 18 M 30 20 L 31 22 XL 32 24 2XL 33 26 3XL 34 28
-  Updated: 2026-11-21T22:10:46Z
+  Updated: 2026-11-28T22:04:06Z
   Vendor: Journey
   Product Type: Raglan
   Availability: Available
@@ -803,10 +803,10 @@
     Availability: Available
     Price: $16.25 USD
   - [M](https://journeymusic.com/products/black-grey-elmo-raglan?variant=47619535208724)
-    Availability: Available
+    Availability: Not Available
     Price: $16.25 USD
   - [L](https://journeymusic.com/products/black-grey-elmo-raglan?variant=47619535241492)
-    Availability: Available
+    Availability: Not Available
     Price: $16.25 USD
   - [XL](https://journeymusic.com/products/black-grey-elmo-raglan?variant=47619535274260)
     Availability: Available
@@ -818,21 +818,21 @@
     Availability: Not Available
     Price: $16.25 USD
 - [2024 Tour Poster](https://journeymusic.com/products/2024-tour-poster): Official Journey Merchandise 12 x 18" poster
-  Updated: 2026-11-21T02:29:46Z
+  Updated: 2026-11-28T22:04:06Z
   Vendor: Journey
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey_0024_160121_1_291233_d.png?v=1706726027
   Price: $3.25 USD
 - [50th Anniversary Snapback Hat](https://journeymusic.com/products/50th-anniversary-snapback-hat): Official Journey Merchandise 100% cotton twill, structured, five-panel, high-profile hat with green under-panel
-  Updated: 2026-11-21T23:06:35Z
+  Updated: 2026-11-28T16:31:47Z
   Vendor: Journey Music
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey50thAnniPatchHatBlack.png?v=1707161268
   Price: $16.25 USD
 - [Gold Logo 50th Anniversary Zip Hoodie](https://journeymusic.com/products/gold-logo-50th-anniversary-zip-hoodie): Official Journey Merchandise 70% Cotton/30% Polyester with 100% Cotton Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 1/2 21 35 1/2 M 29 1/2 23 36 1/2 L 30 1/2 24 1/2 37 1/2 XL 31 1/2 26 1/2 38 1/2 2XL 32 1/2 27 1/2 39 1/2 3XL 33 1/2 28 1/5 40
-  Updated: 2026-11-21T06:21:06Z
+  Updated: 2026-11-28T21:38:26Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -856,7 +856,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Crystal Scarab Freedom Tee](https://journeymusic.com/products/crystal-scarab-freedom-tee): Official Journey Merchandise 100% pre-shrunk cotton
-  Updated: 2026-11-21T03:47:16Z
+  Updated: 2026-11-28T22:43:26Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -880,7 +880,7 @@
     Availability: Available
     Price: $22.75 USD
 - [2024 Mineral Wash Deco Scarab Tee](https://journeymusic.com/products/2024-mineral-wash-deco-scarab-tee): Official Journey Merchandise 100% pre-shrunk heavyweight cotton
-  Updated: 2026-11-21T01:36:33Z
+  Updated: 2026-11-28T03:33:07Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -904,7 +904,7 @@
     Availability: Available
     Price: $16.25 USD
 - [City Boy Onesie](https://journeymusic.com/products/city-boy-onesie): Official Journey Merchandise 100% ringspun cotton fine jersey, with innovative snap tape closure
-  Updated: 2026-11-21T14:43:26Z
+  Updated: 2026-11-25T03:23:11Z
   Vendor: Journey
   Product Type: Onesie
   Availability: Available
@@ -925,7 +925,7 @@
     Availability: Not Available
     Price: $16.25 USD
 - [Don't Stop Believin' Freedom Youth Tee](https://journeymusic.com/products/dont-stop-believin-freedom-youth-tee): Official Journey Merchandise Pre-shrunk 100% ring-spun USA cotton Size Chart Size Body Length (in) Chest Width (in) Youth XS 18 14 Youth S 20 15 Youth M 22 17 Youth L 24 18 Youth XL 26 20
-  Updated: 2026-11-20T06:00:56Z
+  Updated: 2026-11-28T15:15:43Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -946,7 +946,7 @@
     Availability: Not Available
     Price: $19.50 USD
 - [2024 Summer Stadium Tour Tee](https://journeymusic.com/products/2024-summer-stadium-tour-tee): Official Journey Merchandise Black globe scarab graphic on the front Summer stadium tour dates on the back 100% pre-shrunk cotton
-  Updated: 2026-11-21T22:18:27Z
+  Updated: 2026-11-28T18:24:16Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -955,7 +955,7 @@
     Availability: Not Available
     Price: $13.00 USD
   - [M](https://journeymusic.com/products/2024-summer-stadium-tour-tee?variant=49037445366036)
-    Availability: Available
+    Availability: Not Available
     Price: $13.00 USD
   - [L](https://journeymusic.com/products/2024-summer-stadium-tour-tee?variant=49037445398804)
     Availability: Available
@@ -970,7 +970,7 @@
     Availability: Available
     Price: $13.00 USD
 - [2024 Navy Mineral Wash Tee](https://journeymusic.com/products/2024-summer-stadium-tour-tie-dye-tee): Official Journey Merchandise 100% pre-shrunk heavyweight cotton Please note: Mineral wash tees may vary in shade
-  Updated: 2026-11-21T14:31:06Z
+  Updated: 2026-11-28T04:25:26Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -994,7 +994,7 @@
     Availability: Available
     Price: $16.25 USD
 - [2024 Mineral Wash Summer Stadium Tour Tee](https://journeymusic.com/products/2024-mineral-wash-summer-stadium-tour-tee): Official Journey Merchandise 100% pre-shrunk heavyweight cotton Please note: Mineral wash tees may vary in shade Size Chart Size Body Length (in) Chest Width (in) S 25 16 M 27 18 L 27 1/2 20 XL 28 1/2 22 2XL 29 24 3XL 30 27 1/2
-  Updated: 2026-11-21T02:13:56Z
+  Updated: 2026-11-28T03:36:16Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1018,22 +1018,22 @@
     Availability: Available
     Price: $16.25 USD
 - [Pastel Tie Dye Infinity Wings Tee](https://journeymusic.com/products/2024-pastel-tie-dye-infinity-wings-tee): Official Journey Merchandise 100% pre-shrunk heavyweight cotton
-  Updated: 2026-11-21T22:18:27Z
+  Updated: 2026-11-28T18:23:35Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/JRNYSummer_0002_162245_1_296017_d.png?v=1718652961
   - [S](https://journeymusic.com/products/2024-pastel-tie-dye-infinity-wings-tee?variant=49037475610900)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [M](https://journeymusic.com/products/2024-pastel-tie-dye-infinity-wings-tee?variant=49037475643668)
     Availability: Not Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/2024-pastel-tie-dye-infinity-wings-tee?variant=49037475676436)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [XL](https://journeymusic.com/products/2024-pastel-tie-dye-infinity-wings-tee?variant=49037475709204)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [2XL](https://journeymusic.com/products/2024-pastel-tie-dye-infinity-wings-tee?variant=49037475741972)
     Availability: Available
@@ -1042,7 +1042,7 @@
     Availability: Available
     Price: $29.25 USD
 - [2024 Summer Stadium Tour Raglan](https://journeymusic.com/products/2024-summer-stadium-tour-raglan): Official Journey Merchandise 100% pre-shrunk ring-spun USA cotton
-  Updated: 2026-11-21T14:43:26Z
+  Updated: 2026-11-28T19:32:11Z
   Vendor: Journey
   Product Type: Raglan
   Availability: Available
@@ -1066,14 +1066,14 @@
     Availability: Not Available
     Price: $22.75 USD
 - [2024 Summer Stadium Tour Koozie](https://journeymusic.com/products/2024-summer-stadium-tour-koozie): Official Journey Merchandise 2024 Summer Stadium Tour Koozie Fits 12oz cans + bottles, printed front and back
-  Updated: 2026-11-20T06:01:01Z
+  Updated: 2026-11-28T17:24:06Z
   Vendor: Journey
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/2024SummerStadiumTourKoozie.png?v=1752854824
   Price: $2.60 USD
 - [White Don't Stop Believin' Tee](https://journeymusic.com/products/2024-dont-stop-believin-tee): Official Journey Merchandise 60/40 combed ring-spun cotton/polyester Size Chart Size Body Length (in) Chest Width (Laid Flat) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-21T02:29:41Z
+  Updated: 2026-11-28T03:37:46Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1082,7 +1082,7 @@
     Availability: Available
     Price: $19.50 USD
   - [M](https://journeymusic.com/products/2024-dont-stop-believin-tee?variant=49264421634324)
-    Availability: Available
+    Availability: Not Available
     Price: $19.50 USD
   - [L](https://journeymusic.com/products/2024-dont-stop-believin-tee?variant=49264421667092)
     Availability: Not Available
@@ -1097,16 +1097,16 @@
     Availability: Available
     Price: $19.50 USD
 - [Cassette Tape Tee | Official Journey Merchandise Store](https://journeymusic.com/products/tape-deck-tee): The fan favorite Journey tee has a classic cassette tape design on the back. Celebrate the hits with this new tee!
-  Updated: 2026-11-21T21:43:26Z
+  Updated: 2026-11-28T22:26:36Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey_0001_Cassette-Tee-B.png?v=1789067914
   - [S](https://journeymusic.com/products/tape-deck-tee?variant=49355464278292)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [M](https://journeymusic.com/products/tape-deck-tee?variant=49355464311060)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/tape-deck-tee?variant=49355464343828)
     Availability: Available
@@ -1121,7 +1121,7 @@
     Availability: Available
     Price: $29.25 USD
 - [2024 Summer Stadium San Francisco Event Tee](https://journeymusic.com/products/2024-summer-stadium-sf-event-tee): Official Journey Merchandise 100% pre-shrunk cotton
-  Updated: 2026-11-20T06:01:03Z
+  Updated: 2026-11-26T16:16:47Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1169,7 +1169,7 @@
     Availability: Not Available
     Price: $32.50 USD
 - [2024 Summer Stadium Event Tee](https://journeymusic.com/products/2024-summer-stadium-event-tee): Official Journey Merchandise 100% pre-shrunk cotton
-  Updated: 2026-11-21T22:18:36Z
+  Updated: 2026-11-28T18:24:11Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1193,7 +1193,7 @@
     Availability: Available
     Price: $16.25 USD
 - [Don't Stop Believin' Zip Hoodie - White](https://journeymusic.com/products/dont-stop-believin-ziphoodie-white): Official Journey Merchandise 65% cotton, 25% recycled polyester, 10% polyester crewneck Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 19 1/2 31 1/2 M 28 21 1/2 32 L 29 23 1/2 32 1/2 XL 30 25 1/2 33 2XL 31 27 1/2 34 1/2 3XL 32 29 1/2 35
-  Updated: 2026-11-21T01:45:21Z
+  Updated: 2026-11-28T03:45:26Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -1217,7 +1217,7 @@
     Availability: Available
     Price: $32.50 USD
 - [Don't Stop Believin' Hoodie - White](https://journeymusic.com/products/dont-stop-believin-hoodie-white): Official Journey Merchandise 65% cotton, 25% recycled polyester, 10% polyester crewneck
-  Updated: 2026-11-20T16:10:57Z
+  Updated: 2026-11-28T05:05:05Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -1241,7 +1241,7 @@
     Availability: Available
     Price: $32.50 USD
 - [Don't Stop Believin' Crewneck - White](https://journeymusic.com/products/dont-stop-believin-crewneck-white): Official Journey Merchandise 65% cotton, 25% recycled polyester, 10% polyester crewneck Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 19 1/2 31 1/2 M 28 21 1/2 32 L 29 23 1/2 32 1/2 XL 30 25 1/2 33 2XL 31 27 1/2 34 1/2 3XL 32 29 1/2 35
-  Updated: 2026-11-21T14:50:11Z
+  Updated: 2026-11-28T03:15:20Z
   Vendor: Journey
   Product Type: Crewneck
   Availability: Available
@@ -1265,52 +1265,52 @@
     Availability: Available
     Price: $29.25 USD
 - [Don't Stop Believin' Socks](https://journeymusic.com/products/dont-stop-believin-socks): Official Journey Merchandise Custom knitted cotton socks
-  Updated: 2026-11-21T04:28:16Z
+  Updated: 2026-11-28T05:05:03Z
   Vendor: Journey
   Product Type: Socks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/0003_image-_87_-copy.png?v=1732135094
   Price: $13.00 USD
 - [Journey Sweatpants](https://journeymusic.com/products/journey-sweatpants): Official Journey Merchandise 80% cotton, 20% recycled polyester sweatpants with drawstring closure Size Chart Size Waist (in) Inseam (in) Outseam (in) S 30 29 39 M 32 30 40 L 34 31 41 XL 36 32 42 2XL 38 33 43 3XL 40 34 44
-  Updated: 2026-11-21T21:02:12Z
+  Updated: 2026-11-28T17:24:01Z
   Vendor: Journey
   Product Type: Sweatpants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/0006_image-_84.png?v=1732136653
   - [S](https://journeymusic.com/products/journey-sweatpants?variant=49761629503764)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [M](https://journeymusic.com/products/journey-sweatpants?variant=49761629536532)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/journey-sweatpants?variant=49761629569300)
     Availability: Available
     Price: $29.25 USD
   - [XL](https://journeymusic.com/products/journey-sweatpants?variant=49761629602068)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [2XL](https://journeymusic.com/products/journey-sweatpants?variant=49761629634836)
     Availability: Not Available
     Price: $29.25 USD
   - [3XL](https://journeymusic.com/products/journey-sweatpants?variant=49782892134676)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
 - [Don't Stop Believin' Tumbler](https://journeymusic.com/products/dont-stop-believin-candle): Official Journey Merchandise 15 oz vacuum insulated tumbler with clear lid, silicone straw
-  Updated: 2026-11-20T18:50:42Z
+  Updated: 2026-11-25T22:30:06Z
   Vendor: Journey
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/0002_image-_88.png?v=1732135413
   Price: $19.50 USD
 - [Don't Stop Believin' Vanilla Candle](https://journeymusic.com/products/dont-stop-believin-vanilla-candle): Official Journey Merchandise Vanilla-scented 6.3oz candle in a reusable container
-  Updated: 2026-11-20T18:55:46Z
+  Updated: 2026-11-23T20:49:46Z
   Vendor: Journey
   Product Type: Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/0001_image-_89.png?v=1732136653
   Price: $19.50 USD
 - [Small Town Girl Youth Hoodie](https://journeymusic.com/products/small-town-girl-youth-hoodie): Official Journey Merchandise 50% cotton / 50% polyester youth hoodie Size Chart Size Body Length (in) Chest Width (in) Youth S 20 1/2 16 Youth M 23 17 Youth L 25 18 Youth XL 26 1/2 20
-  Updated: 2026-11-21T01:30:33Z
+  Updated: 2026-11-28T19:59:02Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -1346,7 +1346,7 @@
     Availability: Available
     Price: $31.85 USD
 - [Las Vegas Tee](https://journeymusic.com/products/las-vegas-2021-tee): Official Journey Merchandise 100% cotton Size Chart Size Body Length (in) Chest Width (Laid Flat) S 28 18 M 29 20
-  Updated: 2026-11-21T03:07:32Z
+  Updated: 2026-11-28T09:04:46Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1358,7 +1358,7 @@
     Availability: Available
     Price: $16.25 USD
 - [Ladies Las Vegas 2021 Tee](https://journeymusic.com/products/ladies-las-vegas-2021-tee): Official Journey Merchandise 100% cotton
-  Updated: 2026-11-21T18:07:46Z
+  Updated: 2026-11-28T19:42:47Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1379,7 +1379,7 @@
     Availability: Not Available
     Price: $16.25 USD
 - [Lollapalooza Varsity Jacket](https://journeymusic.com/products/lollapalooza-varsity-jacket): Official Journey Merchandise
-  Updated: 2026-11-20T06:01:12Z
+  Updated: 2026-11-28T21:38:26Z
   Vendor: Journey
   Product Type: Jacket
   Availability: Available
@@ -1433,7 +1433,7 @@
     Availability: Available
     Price: $146.25 USD
 - [JAPAN 24 Zip Hoodie](https://journeymusic.com/products/japan-24-zip-hoodie): Official Journey Merchandise
-  Updated: 2026-11-20T06:01:13Z
+  Updated: 2026-11-27T16:41:55Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -1493,7 +1493,7 @@
     Availability: Available
     Price: $13.00 USD
 - [Utah Event Tee](https://journeymusic.com/products/utah-event-tee): Official Journey Merchandise 100% cotton
-  Updated: 2026-11-21T03:27:35Z
+  Updated: 2026-11-23T02:26:05Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1541,7 +1541,7 @@
     Availability: Not Available
     Price: $22.75 USD
 - [San Francisco 1973 Tee](https://journeymusic.com/products/san-francisco-1973-tee): Shop this classic 1973 San Francisco tee from the Official Journey Merchandise Shop while supplies last.
-  Updated: 2026-11-21T22:18:36Z
+  Updated: 2026-11-28T03:45:26Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1565,7 +1565,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Infinity Energy Tee](https://journeymusic.com/products/infinity-energy-tee): Shop this classic Infinity Energy Tee from the Official Journey Merchandise Shop while supplies last. The fine jersey cotton is breathable for hot summer days.
-  Updated: 2026-11-20T06:01:17Z
+  Updated: 2026-11-23T03:00:45Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1589,7 +1589,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Infinity Energy Zip Hoodie](https://journeymusic.com/products/infinity-energy-zip-hoodie): Shop the Infinity Energy Zip Hoodie from the Official Journey Merchandise Store. Order while supplies last!
-  Updated: 2026-11-21T23:27:06Z
+  Updated: 2026-11-28T21:38:25Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -1613,7 +1613,7 @@
     Availability: Available
     Price: $55.25 USD
 - [Nashville Poster](https://journeymusic.com/products/nashville-poster): Official Journey Merchandise 11 x 17" poster
-  Updated: 2026-11-20T06:01:18Z
+  Updated: 2026-11-28T21:38:36Z
   Vendor: Journey
   Product Type: Poster
   Availability: Available
@@ -1625,7 +1625,7 @@
     Availability: Available
     Price: $9.75 USD
 - [Rodeo Denim Jacket](https://journeymusic.com/products/rodeo-denim-jacket): The Levi's Trucker Jacket with custom embroidery from the Houston Rodeo 2025 show is available now!
-  Updated: 2026-11-21T03:43:44Z
+  Updated: 2026-11-28T03:11:11Z
   Vendor: Journey
   Product Type: Jacket
   Availability: Available
@@ -1646,7 +1646,7 @@
     Availability: Available
     Price: $130.00 USD
 - [Houston Event Tee](https://journeymusic.com/products/rodeo-event-tee): Shop this Houston Rodeo event tee from the Official Journey Merchandise Shop while supplies last. The fine jersey cotton is breathable for hot summer days.
-  Updated: 2026-11-21T16:50:16Z
+  Updated: 2026-11-27T22:46:55Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1670,28 +1670,28 @@
     Availability: Not Available
     Price: $13.00 USD
 - [Infinity Energy Pin Pack](https://journeymusic.com/products/infinity-energy-pin-pack): Official Journey Merchandise Set of five Journey pins on a backer card
-  Updated: 2026-11-21T22:18:36Z
+  Updated: 2026-11-29T00:08:51Z
   Vendor: Journey
   Product Type: Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/JOURNEYInfinityEnergyPinPack.png?v=1742316182
   Price: $11.70 USD
 - [Infinity Energy Patch](https://journeymusic.com/products/infinity-energy-patch): The perfect Journey patch to go on your denim jacket or tote bag!
-  Updated: 2026-11-21T06:21:16Z
+  Updated: 2026-11-28T15:23:32Z
   Vendor: Journey
   Product Type: Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/JOURNEYInfinityEnergyPatch.png?v=1742316345
   Price: $4.55 USD
 - [Campfire Mug](https://journeymusic.com/products/campfire-mug): Official Journey Merchandise Red speckled campfire mug Journey logo on the front 13 oz. Ceramic
-  Updated: 2026-11-21T21:02:21Z
+  Updated: 2026-11-28T17:24:06Z
   Vendor: Journey
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/JourneyMug.png?v=1762363064
   Price: $19.50 USD
 - [Sherpa Blanket](https://journeymusic.com/products/sherpa-blanket): Official Journey Merchandise Sherpa Blanket with Journey leather patch embroidered on the front 60x50"
-  Updated: 2026-11-21T20:23:27Z
+  Updated: 2026-11-28T03:15:16Z
   Vendor: Journey
   Product Type: Blanket
   Availability: Available
@@ -1705,14 +1705,14 @@
     Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Sherpa-Blanket-Toffee.png?v=1763156314
     Price: $65.00 USD
 - [Fuzzy Socks](https://journeymusic.com/products/fuzzy-socks): Official Journey Merchandise Fuzzy socks with Journey embroidered on the side
-  Updated: 2026-11-20T06:01:21Z
+  Updated: 2026-11-28T02:26:06Z
   Vendor: Journey
   Product Type: Socks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Fuzzy-Socks.png?v=1763156449
   Price: $19.50 USD
 - [2026 Tour Tee](https://journeymusic.com/products/2026-tour-tee): The Official Journey Merchandise from the 2026 Tour is available now! Shop early and avoid the lines.
-  Updated: 2026-11-21T21:50:23Z
+  Updated: 2026-11-29T00:21:16Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1730,41 +1730,41 @@
     Availability: Available
     Price: $35.00 USD
   - [2XL](https://journeymusic.com/products/2026-tour-tee?variant=51646491197716)
-    Availability: Available
+    Availability: Not Available
     Price: $35.00 USD
   - [3XL](https://journeymusic.com/products/2026-tour-tee?variant=51646491230484)
     Availability: Available
     Price: $35.00 USD
 - [Embroidered Scarab Dad Hat](https://journeymusic.com/products/embroidered-scarab-dad-hat): Official Journey Merchandise 100% cotton twill, low-profile, pigment-dyed hat
-  Updated: 2026-11-21T20:23:27Z
+  Updated: 2026-11-28T16:57:56Z
   Vendor: Journey
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/JourneyDadHat.png?v=1781106653
   Price: $26.00 USD
 - [Embroidered Scarab Trucker Hat](https://journeymusic.com/products/embroidered-scarab-trucker-hat): Official Journey Merchandise colorful scarab from the 2026 tour embroidered on the front structured, five-panel, mid-profile hat in black mesh backing, snapback closure, permacurv® Visor
-  Updated: 2026-11-21T03:47:16Z
+  Updated: 2026-11-28T07:36:56Z
   Vendor: Journey
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Mockup_0004_New-Scarab-Trucker-Hat.png?v=1783017412
   Price: $26.00 USD
 - [Embroidered Journey Snapback Hat](https://journeymusic.com/products/embroidered-journey-snapback-hat): Official Journey Merchandise JOURNEY and infinity scarab embroidered on the front structured, five-panel, mid-profile hat in black snapback closure, permacurv® Visor, cotton blend twill
-  Updated: 2026-11-21T01:25:54Z
+  Updated: 2026-11-28T03:25:46Z
   Vendor: Journey
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey-Snapback-Hat.png?v=1770842730
   Price: $26.00 USD
 - [2026 Tour Koozie](https://journeymusic.com/products/2026-tour-koozie): Official Journey Merchandise Final Frontier koozie Fits 12oz cans + bottles, printed front and back
-  Updated: 2026-11-21T16:54:06Z
+  Updated: 2026-11-28T16:57:57Z
   Vendor: Journey
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey_0001_2026-Koozie.png?v=1780500901
   Price: $3.25 USD
 - [Freedom Raglan](https://journeymusic.com/products/freedom-raglan): Official Journey Merchandise 100% pre-shrunk ring-spun USA cotton
-  Updated: 2026-11-20T15:59:51Z
+  Updated: 2026-11-28T03:41:55Z
   Vendor: Journey
   Product Type: Raglan
   Availability: Available
@@ -1788,7 +1788,7 @@
     Availability: Available
     Price: $32.50 USD
 - [Albums Spider Tie-Dye Tee](https://journeymusic.com/products/albums-tie-dye-tee): The Official Journey Merchandise from the 2025 Tour is now online! Shop while supplies last.
-  Updated: 2026-11-21T03:26:55Z
+  Updated: 2026-11-28T13:53:35Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1803,7 +1803,7 @@
     Availability: Available
     Price: $29.25 USD
   - [XL](https://journeymusic.com/products/albums-tie-dye-tee?variant=51953467425044)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [2XL](https://journeymusic.com/products/albums-tie-dye-tee?variant=51953467457812)
     Availability: Available
@@ -1836,7 +1836,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Captured Tee](https://journeymusic.com/products/captured-tee): Official Journey Merchandise 100% ring-spun USA premium cotton, pre-shrunk
-  Updated: 2026-11-20T06:01:26Z
+  Updated: 2026-11-23T02:10:50Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1860,7 +1860,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Evolution Tee](https://journeymusic.com/products/evolution-tee): The Official Journey Merchandise from the 2025 Tour is now online! Shop while supplies last.
-  Updated: 2026-11-21T15:51:58Z
+  Updated: 2026-11-28T15:23:36Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1872,19 +1872,19 @@
     Availability: Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/evolution-tee?variant=51953487282452)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [XL](https://journeymusic.com/products/evolution-tee?variant=51953487315220)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [2XL](https://journeymusic.com/products/evolution-tee?variant=51953487347988)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [3XL](https://journeymusic.com/products/evolution-tee?variant=51953487380756)
     Availability: Available
     Price: $29.25 USD
 - [Departure Mineral Wash Tee](https://journeymusic.com/products/departure-mineral-wash-tee): The Official Journey Merchandise from the 2026 Tour is now online! Shop while supplies last.
-  Updated: 2026-11-21T22:10:56Z
+  Updated: 2026-11-28T03:37:47Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1893,7 +1893,7 @@
     Availability: Available
     Price: $29.25 USD
   - [M](https://journeymusic.com/products/departure-mineral-wash-tee?variant=51953490952468)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/departure-mineral-wash-tee?variant=51953490985236)
     Availability: Available
@@ -1908,7 +1908,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Albums Zip Hoodie](https://journeymusic.com/products/albums-zip-hoodie): Shop the Infinity Energy Zip Hoodie from the Official Journey Merchandise Store. Order while supplies last!
-  Updated: 2026-11-21T05:57:46Z
+  Updated: 2026-11-28T17:24:06Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -1932,7 +1932,7 @@
     Availability: Available
     Price: $74.75 USD
 - [Frontiers Tee - Coal](https://journeymusic.com/products/frontiers-tee-coal): Official Journey Merchandise 100% ring-spun USA premium cotton, pre-shrunk
-  Updated: 2026-11-21T01:32:26Z
+  Updated: 2026-11-28T07:16:06Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1944,7 +1944,7 @@
     Availability: Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/frontiers-tee-coal?variant=51953514742036)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [XL](https://journeymusic.com/products/frontiers-tee-coal?variant=51953514774804)
     Availability: Available
@@ -1956,7 +1956,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Frontiers Tee - White](https://journeymusic.com/products/frontiers-tee-white): Official Journey Merchandise 100% ring-spun USA premium cotton, pre-shrunk
-  Updated: 2026-11-21T01:32:37Z
+  Updated: 2026-11-28T03:37:16Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -1980,14 +1980,14 @@
     Availability: Available
     Price: $26.00 USD
 - [Final Frontier Tour Tote](https://journeymusic.com/products/2026-tour-tote): Official Journey Merchandise Jumbo tote with 2026 tour logo on the front 12 oz./yd² (US), 20oz/L yd (CA),100% heavy cotton canvas Bottom gusset 23" canvas webbed handles 10" handle drop
-  Updated: 2026-11-21T06:37:16Z
+  Updated: 2026-11-28T19:59:06Z
   Vendor: Journey Music
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/2026-New-Tote.png?v=1784150756
   Price: $13.00 USD
 - [Final Frontier Mineral Wash Tee](https://journeymusic.com/products/final-frontier-mineral-wash-tee): The Official Journey Merchandise from the 2025 Tour is now online! Shop while supplies last.
-  Updated: 2026-11-21T22:10:52Z
+  Updated: 2026-11-29T00:21:16Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2011,16 +2011,16 @@
     Availability: Available
     Price: $29.25 USD
 - [Scarab Rising Lightweight Hoodie](https://journeymusic.com/products/scarab-rising-pullover-hoodie): Shop the Infinity Energy Zip Hoodie from the Official Journey Merchandise Store. Order while supplies last!
-  Updated: 2026-11-21T18:07:38Z
+  Updated: 2026-11-28T23:25:06Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Mockup_0000_New-Journey-Lightweight-Hoodie.png?v=1783017394
   - [S](https://journeymusic.com/products/scarab-rising-pullover-hoodie?variant=52286662541588)
-    Availability: Available
+    Availability: Not Available
     Price: $45.50 USD
   - [M](https://journeymusic.com/products/scarab-rising-pullover-hoodie?variant=52286662574356)
-    Availability: Available
+    Availability: Not Available
     Price: $45.50 USD
   - [L](https://journeymusic.com/products/scarab-rising-pullover-hoodie?variant=52286662607124)
     Availability: Available
@@ -2029,27 +2029,27 @@
     Availability: Available
     Price: $45.50 USD
   - [2X](https://journeymusic.com/products/scarab-rising-pullover-hoodie?variant=52286662672660)
-    Availability: Available
+    Availability: Not Available
     Price: $45.50 USD
   - [3X](https://journeymusic.com/products/scarab-rising-pullover-hoodie?variant=52286662705428)
     Availability: Available
     Price: $45.50 USD
 - [Austin Poster](https://journeymusic.com/products/austin-poster): Official Journey Merchandise 12 x 18" poster
-  Updated: 2026-11-20T06:01:32Z
+  Updated: 2026-11-28T04:25:21Z
   Vendor: Journey
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Austin-Poster.png?v=1777656640
   Price: $6.50 USD
 - [2022 Tour Poster](https://journeymusic.com/products/2022-tour-poster): Official Journey Merchandise 12 x 18" poster
-  Updated: 2026-11-21T03:07:32Z
+  Updated: 2026-11-28T21:38:25Z
   Vendor: Journey
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/2022-Tour-Poster.png?v=1777656872
   Price: $6.50 USD
 - [Eternal Flame Final Frontier Tour Tee](https://journeymusic.com/products/eternal-flame-final-frontier-tour-tee): The Official Journey Merchandise from the 2026 Tour is available now! Shop early and avoid the lines.
-  Updated: 2026-11-21T19:45:07Z
+  Updated: 2026-11-28T23:45:57Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2067,13 +2067,13 @@
     Availability: Available
     Price: $29.25 USD
   - [2XL](https://journeymusic.com/products/eternal-flame-final-frontier-tour-tee?variant=52550764953876)
-    Availability: Not Available
+    Availability: Available
     Price: $29.25 USD
   - [3XL](https://journeymusic.com/products/eternal-flame-final-frontier-tour-tee?variant=52550764986644)
     Availability: Available
     Price: $29.25 USD
 - [Radio Tee](https://journeymusic.com/products/radio-tee): The Official Journey Merchandise from the 2026 Tour is available now! Shop early and avoid the lines.
-  Updated: 2026-11-21T22:10:56Z
+  Updated: 2026-11-28T06:49:26Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2085,7 +2085,7 @@
     Availability: Not Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/radio-tee?variant=52564175159572)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [XL](https://journeymusic.com/products/radio-tee?variant=52564175192340)
     Availability: Not Available
@@ -2096,39 +2096,15 @@
   - [3XL](https://journeymusic.com/products/radio-tee?variant=52564175257876)
     Availability: Available
     Price: $29.25 USD
-- [50th Anniversary Zip Hoodie](https://journeymusic.com/products/50th-anniversary-zip-hoodie): Official Journey Merchandise 70% Cotton/30% Polyester with 100% Cotton
-  Updated: 2026-11-21T22:10:46Z
-  Vendor: Journey
-  Product Type: Hoodie
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/0003_EU-50th-Anniversary-Hoodie-Back.png?v=1784753426
-  - [S](https://journeymusic.com/products/50th-anniversary-zip-hoodie?variant=52827483078932)
-    Availability: Available
-    Price: $35.75 USD
-  - [M](https://journeymusic.com/products/50th-anniversary-zip-hoodie?variant=52827483111700)
-    Availability: Not Available
-    Price: $35.75 USD
-  - [L](https://journeymusic.com/products/50th-anniversary-zip-hoodie?variant=52827483144468)
-    Availability: Not Available
-    Price: $35.75 USD
-  - [XL](https://journeymusic.com/products/50th-anniversary-zip-hoodie?variant=52827483177236)
-    Availability: Not Available
-    Price: $35.75 USD
-  - [2XL](https://journeymusic.com/products/50th-anniversary-zip-hoodie?variant=52827483210004)
-    Availability: Not Available
-    Price: $35.75 USD
-  - [3XL](https://journeymusic.com/products/50th-anniversary-zip-hoodie?variant=52827483242772)
-    Availability: Available
-    Price: $35.75 USD
 - [50th Anniversary Scarab Tote](https://journeymusic.com/products/50th-anniversary-scarab-tote): Official Journey Merchandise ﻿100% cotton
-  Updated: 2026-11-21T23:06:36Z
+  Updated: 2026-11-28T23:31:28Z
   Vendor: Journey
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/0002_Scarab-Tote.png?v=1784753541
   Price: $13.00 USD
 - [2024 EU Tour Tee](https://journeymusic.com/products/2024-eu-tour-tee): Official Journey Merchandise 100% pre-shrunk heavyweight cotton
-  Updated: 2026-11-21T22:10:46Z
+  Updated: 2026-11-28T00:46:26Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2152,7 +2128,7 @@
     Availability: Available
     Price: $16.25 USD
 - [Black Deco Scarab Tee](https://journeymusic.com/products/freedom-tour-scarab-tee): Official Journey Merchandise 100% pre-shrunk heavyweight cotton
-  Updated: 2026-11-21T01:28:22Z
+  Updated: 2026-11-28T19:32:06Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2176,14 +2152,14 @@
     Availability: Available
     Price: $16.25 USD
 - [2026 Fall Tour Poster](https://journeymusic.com/products/2026-fall-tour-poster): Official Journey Merchandise 11 x 17" poster
-  Updated: 2026-11-21T03:07:32Z
+  Updated: 2026-11-28T21:38:36Z
   Vendor: Journey
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Mockup_0000_Journey-Fall-Poster.png?v=1787688313
   Price: $13.00 USD
 - [Colorful Radio Tee](https://journeymusic.com/products/colorful-radio-tee): The Official Journey Merchandise from the 2026 Tour is available now! Shop early and avoid the lines.
-  Updated: 2026-11-21T02:11:50Z
+  Updated: 2026-11-28T09:04:46Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2195,7 +2171,7 @@
     Availability: Available
     Price: $29.25 USD
   - [L](https://journeymusic.com/products/colorful-radio-tee?variant=53718544908564)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [XL](https://journeymusic.com/products/colorful-radio-tee?variant=53718544941332)
     Availability: Available
@@ -2207,7 +2183,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Black Hawaii Event Tee](https://journeymusic.com/products/black-hawaii-event-tee): The Official Journey Merchandise from the 2026 Tour is available now! Shop early and avoid the lines.
-  Updated: 2026-11-21T18:47:16Z
+  Updated: 2026-11-23T20:00:01Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2225,7 +2201,7 @@
     Availability: Not Available
     Price: $29.25 USD
   - [2XL](https://journeymusic.com/products/black-hawaii-event-tee?variant=53982035214612)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [3XL](https://journeymusic.com/products/black-hawaii-event-tee?variant=53982035247380)
     Availability: Available
@@ -2255,7 +2231,7 @@
     Availability: Available
     Price: $29.25 USD
 - [White Hawaii Event Hoodie](https://journeymusic.com/products/white-hawaii-event-hoodie): Shop the Infinity Energy Zip Hoodie from the Official Journey Merchandise Store. Order while supplies last!
-  Updated: 2026-11-21T08:17:56Z
+  Updated: 2026-11-27T17:04:21Z
   Vendor: Journey
   Product Type: Hoodie
   Availability: Available
@@ -2267,7 +2243,7 @@
     Availability: Available
     Price: $48.75 USD
   - [L](https://journeymusic.com/products/white-hawaii-event-hoodie?variant=53982077944084)
-    Availability: Available
+    Availability: Not Available
     Price: $48.75 USD
   - [XL](https://journeymusic.com/products/white-hawaii-event-hoodie?variant=53982077976852)
     Availability: Available
@@ -2303,13 +2279,13 @@
     Availability: Available
     Price: $48.75 USD
 - [Tie Dye Hawaii Tank](https://journeymusic.com/products/tie-dye-hawaii-tank): The Official Journey Merchandise from the 2026 Tour is available now! Shop early and avoid the lines.
-  Updated: 2026-11-20T06:01:41Z
+  Updated: 2026-11-28T03:44:53Z
   Vendor: Journey
   Product Type: Tank Top
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey_0002_Hawaii-Tie-Dye-Tank.png?v=1788965030
   - [S](https://journeymusic.com/products/tie-dye-hawaii-tank?variant=53982145806612)
-    Availability: Available
+    Availability: Not Available
     Price: $29.25 USD
   - [M](https://journeymusic.com/products/tie-dye-hawaii-tank?variant=53982145839380)
     Availability: Not Available
@@ -2326,22 +2302,15 @@
   - [3XL](https://journeymusic.com/products/tie-dye-hawaii-tank?variant=53982145970452)
     Availability: Available
     Price: $29.25 USD
-- [Hawaii Event Poster](https://journeymusic.com/products/hawaii-event-poster): Official Journey Merchandise 11 x 17" poster
-  Updated: 2026-11-20T06:01:42Z
-  Vendor: Journey
-  Product Type: Poster
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey_0005_Hawaii-Poster_d63854a8-bc5a-4746-a796-37b73b4ffa2c.png?v=1788965326
-  Price: $13.00 USD
 - [Cassette Puzzle](https://journeymusic.com/products/cassette-puzzle): 500 piece puzzle with cassette tape design of Journey's greatest hits 18 x 24"
-  Updated: 2026-11-21T21:50:29Z
+  Updated: 2026-11-28T22:04:06Z
   Vendor: Journey
   Product Type: Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Holiday_0001_Journey-Puzzle-B.png?v=1792526855
   Price: $45.00 USD
 - [2026 Tour Tee - Spring Dates](https://journeymusic.com/products/2026-tour-tee-spring-dates): The Official Journey Merchandise from the 2026 Tour is available now! Shop early and avoid the lines.
-  Updated: 2026-11-22T00:04:22Z
+  Updated: 2026-11-28T16:31:46Z
   Vendor: Journey
   Product Type: T-Shirt
   Availability: Available
@@ -2365,7 +2334,7 @@
     Availability: Available
     Price: $26.00 USD
 - [Build Your Holiday Bundle](https://journeymusic.com/products/build-your-holiday-bundle)
-  Updated: 2026-11-21T14:53:16Z
+  Updated: 2026-11-27T20:59:27Z
   Vendor: Journey Music
   Product Type: Bundle
   Availability: Available
@@ -2377,7 +2346,7 @@
     Availability: Available
     Price: $29.25 USD
 - [Final Frontier Sweatshirt](https://journeymusic.com/products/final-frontier-sweatshirt): Official Journey Merchandise Final Frontier graphic on the front 70/30 cotton/polyester
-  Updated: 2026-11-21T02:13:51Z
+  Updated: 2026-11-28T07:45:35Z
   Vendor: Journey Music
   Product Type: Crewneck
   Availability: Available
@@ -2398,7 +2367,7 @@
     Availability: Available
     Price: $65.00 USD
 - [Final Frontier Hoodie](https://journeymusic.com/products/final-frontier-hoodie): Official Journey Merchandise Final Frontier graphic on the front 70/30 cotton/polyester
-  Updated: 2026-11-21T22:31:52Z
+  Updated: 2026-11-28T06:47:56Z
   Vendor: Journey Music
   Product Type: Hoodie
   Availability: Available
@@ -2413,19 +2382,19 @@
     Availability: Available
     Price: $75.00 USD
   - [XL](https://journeymusic.com/products/final-frontier-hoodie?variant=68151668506900)
-    Availability: Available
+    Availability: Not Available
     Price: $75.00 USD
   - [2XL](https://journeymusic.com/products/final-frontier-hoodie?variant=68151668539668)
     Availability: Available
     Price: $75.00 USD
 - [Santa Sweatshirt](https://journeymusic.com/products/santa-sweatshirt): Official Journey Merchandise Midnight Train Goin' Anywhere lyrics with Santa graphic on the front 80/20 cotton/polyester
-  Updated: 2026-11-21T23:06:35Z
+  Updated: 2026-11-28T21:27:27Z
   Vendor: Journey Music
   Product Type: Crewneck
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/HOLIDAY_0000_CREWNECK_9022df09-f4b3-4503-8550-aec01c1d54c9.png?v=1794934932
   - [S](https://journeymusic.com/products/santa-sweatshirt?variant=68151703175444)
-    Availability: Available
+    Availability: Not Available
     Price: $55.00 USD
   - [M](https://journeymusic.com/products/santa-sweatshirt?variant=68151703208212)
     Availability: Available
@@ -2440,7 +2409,7 @@
     Availability: Available
     Price: $55.00 USD
 - [Santa Tee](https://journeymusic.com/products/santa-tee): Official Journey Merchandise Midnight Train Goin' Anywhere lyrics with Santa graphic on the front 100% cotton
-  Updated: 2026-11-21T02:43:01Z
+  Updated: 2026-11-28T19:49:48Z
   Vendor: Journey Music
   Product Type: T-Shirt
   Availability: Available
@@ -2460,117 +2429,165 @@
   - [2XL](https://journeymusic.com/products/santa-tee?variant=68151705534740)
     Availability: Available
     Price: $35.00 USD
-[List Continued](https://journeymusic.com/a/llms-agent/llms.txt?shop=journey-band.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUwMDI2NjAxMjk0OCwibGFzdF92YWx1ZSI6IjE1NTAwMjY2MDEyOTQ4In0%3D)
+- [Texas Tee](https://journeymusic.com/products/texas-tee): Official Journey Merchandise Texas design on the front 100% preshrunk cotton
+  Updated: 2026-11-25T23:20:50Z
+  Vendor: Journey Music
+  Product Type: T-Shirt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey_0000_Texas-Tee.png?v=1795450240
+  - [S](https://journeymusic.com/products/texas-tee?variant=68273662001428)
+    Availability: Available
+    Price: $29.25 USD
+  - [M](https://journeymusic.com/products/texas-tee?variant=68273662034196)
+    Availability: Available
+    Price: $29.25 USD
+  - [L](https://journeymusic.com/products/texas-tee?variant=68273662066964)
+    Availability: Available
+    Price: $29.25 USD
+  - [XL](https://journeymusic.com/products/texas-tee?variant=68273662099732)
+    Availability: Available
+    Price: $29.25 USD
+  - [2XL](https://journeymusic.com/products/texas-tee?variant=68273662132500)
+    Availability: Available
+    Price: $29.25 USD
+  - [3XL](https://journeymusic.com/products/texas-tee?variant=68273681465620)
+    Availability: Available
+    Price: $29.25 USD
+- [Texas Hoodie](https://journeymusic.com/products/texas-hoodie): Official Journey Merchandise Texas graphic on the front 70/30 cotton/polyester
+  Updated: 2026-11-28T16:23:16Z
+  Vendor: Journey Music
+  Product Type: Hoodie
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0508/6229/3187/files/Journey_0001_Texas-Hoodie.png?v=1795450320
+  - [S](https://journeymusic.com/products/texas-hoodie?variant=68273666720020)
+    Availability: Available
+    Price: $52.00 USD
+  - [M](https://journeymusic.com/products/texas-hoodie?variant=68273666752788)
+    Availability: Available
+    Price: $52.00 USD
+  - [L](https://journeymusic.com/products/texas-hoodie?variant=68273666785556)
+    Availability: Available
+    Price: $52.00 USD
+  - [XL](https://journeymusic.com/products/texas-hoodie?variant=68273666818324)
+    Availability: Available
+    Price: $52.00 USD
+  - [2XL](https://journeymusic.com/products/texas-hoodie?variant=68273666851092)
+    Availability: Available
+    Price: $52.00 USD
+  - [3XL](https://journeymusic.com/products/texas-hoodie?variant=68273683398932)
+    Availability: Available
+    Price: $52.00 USD
+[List Continued](https://journeymusic.com/a/llms-agent/llms.txt?shop=journey-band.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyNjQzNTU4NjMyNCwibGFzdF92YWx1ZSI6IjE1NTI2NDM1NTg2MzI0In0%3D)
 
 ## Collections
 
 - [New Merch](https://journeymusic.com/collections/all-products)
-  Updated: 2026-11-21T12:03:56Z
-  Total Products: 227
+  Updated: 2026-11-28T12:06:03Z
+  Total Products: 229
 - [Apparel](https://journeymusic.com/collections/apparel)
-  Updated: 2026-11-21T12:03:56Z
-  Total Products: 98
+  Updated: 2026-11-28T12:06:03Z
+  Total Products: 99
 - [Accessories](https://journeymusic.com/collections/accessories)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 69
 - [Sweatshirts](https://journeymusic.com/collections/sweatshirts)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 21
 - [Hats](https://journeymusic.com/collections/hats)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 24
 - [Featured](https://journeymusic.com/collections/featured)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 9
 - [Tees](https://journeymusic.com/collections/tees)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 87
 - [Raglan Shirts](https://journeymusic.com/collections/raglan-shirts)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 12
 - [Womens](https://journeymusic.com/collections/womens)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 11
 - [Unisex](https://journeymusic.com/collections/unisex)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 30
 - [Youth](https://journeymusic.com/collections/youth)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 8
 - [50th Anniversary Collection](https://journeymusic.com/collections/50th-anniversary-collection)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 54
 - [Last Chance](https://journeymusic.com/collections/last-chance)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 63
 - [Holiday Collection](https://journeymusic.com/collections/holiday-collection)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 18
 - [Featured](https://journeymusic.com/collections/featured-1)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 51
 - [2024 Tour Merch](https://journeymusic.com/collections/2024-tour-merch)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 49
 - [All](https://journeymusic.com/collections/all)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 129
 - [Evolution Anniversary](https://journeymusic.com/collections/evolution-anniversary)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 6
 - [2024 Summer Stadium Tour Merch](https://journeymusic.com/collections/2024-summer-stadium-tour-merch)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 16
 - [End of Summer ](https://journeymusic.com/collections/end-of-summer-)
-  Updated: 2026-11-21T12:03:56Z
-  Total Products: 132
+  Updated: 2026-11-28T12:06:03Z
+  Total Products: 134
 - [Classics](https://journeymusic.com/collections/classics)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 18
 - [All Tour Merch](https://journeymusic.com/collections/all-tour-merch)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 72
 - [$20.24](https://journeymusic.com/collections/20-24)
   Updated: 2026-06-22T21:07:20Z
   Total Products: 0
 - [Jackets](https://journeymusic.com/collections/jackets)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 5
 - [EasyGift All Products](https://journeymusic.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-11-21T12:03:56Z
-  Total Products: 227
+  Updated: 2026-11-28T12:06:03Z
+  Total Products: 229
 - [2025 Tour Merch](https://journeymusic.com/collections/2025-tour-merch)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 11
 - [Rodeo Event Merchandise](https://journeymusic.com/collections/rodeo-event-merchandise): 50% OFF + FREE SHIPPING ON RODEO MERCH FOR A LIMITED TIME ONLY! *Free shipping is valid only on Rodeo Event Tee and Jacket. All other merchandise in your order will incur a shipping charge. 50% off  shown in cart.
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 1
 - [Best Sellers](https://journeymusic.com/collections/best-sellers)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 21
 - [Outerwear](https://journeymusic.com/collections/outerwear)
-  Updated: 2026-11-21T12:03:56Z
-  Total Products: 29
+  Updated: 2026-11-28T12:06:03Z
+  Total Products: 30
 - [Event Merch](https://journeymusic.com/collections/event-merch)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 17
 - [Black Friday ](https://journeymusic.com/collections/black-friday-)
-  Updated: 2026-11-21T12:03:56Z
-  Total Products: 117
+  Updated: 2026-11-28T12:06:03Z
+  Total Products: 119
 - [Stocking Stuffers](https://journeymusic.com/collections/stocking-stuffers)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 14
 - [Final Frontier](https://journeymusic.com/collections/2026-tour)
-  Updated: 2026-11-21T12:03:56Z
-  Total Products: 32
+  Updated: 2026-11-28T12:06:03Z
+  Total Products: 34
 - [Vegas Collection](https://journeymusic.com/collections/vegas-collection): Shop the official Vegas collection for ladies and unisex styles.
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 3
 - [2 FOR $50 ](https://journeymusic.com/collections/independence-day-)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 36
 - [Hawaii Event Merch](https://journeymusic.com/collections/hawaii-event-merch)
-  Updated: 2026-11-21T12:03:56Z
+  Updated: 2026-11-28T12:06:03Z
   Total Products: 6
 
 ## Blogs
