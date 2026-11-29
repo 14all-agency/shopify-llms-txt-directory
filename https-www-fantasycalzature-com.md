@@ -6,12 +6,12 @@
 - Timezone: Europe/Rome
 - Created At: 2023-12-01T15:50:56Z
 - Contact Email: servizioclienti@fantasycalzature.com
-- Updated At: 2026-11-21T00:34:30.406Z
+- Updated At: 2026-11-29T00:29:19.352Z
 
 ## Products
 
 - [0129443 Sandalo BIRKENSTOCK](https://www.fantasycalzature.com/products/0129443-scarpe-birkenstock): Sandalo Arizona in EvaPlantare BIRKENSTOCK anatomico in EVATomaia/Sottopiede/Suola: EVA in un solo pezzoDettagli: impermeabile, lavabile, ultraleggero
-  Updated: 2026-10-10T15:30:20Z
+  Updated: 2026-11-23T04:17:17Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -189,7 +189,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/WZXZNlhTVKuIGlqXimg_2D_0001.jpg?v=1721128834
     Price: 110,00 € EUR
 - [Sandalo BIRKENSTOCK Milano BS: Comfort e Stile](https://www.fantasycalzature.com/products/034793-sandalo-birkenstock): Scopri il comfort unico del Sandalo Milano BS BIRKENSTOCK con plantare in sughero, tre cinturini regolabili e suola EVA. Perfetti per ogni occasione.
-  Updated: 2026-10-10T15:30:06Z
+  Updated: 2026-11-28T09:41:54Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -211,7 +211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/vloOFUqlcpTAtYzzimg_2D_0001.jpg?v=1717016831
     Price: 105,00 € EUR
   - [44 / Nero](https://www.fantasycalzature.com/products/034793-sandalo-birkenstock?variant=45506503147785)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/vloOFUqlcpTAtYzzimg_2D_0001.jpg?v=1717016831
     Price: 105,00 € EUR
   - [45 / Nero](https://www.fantasycalzature.com/products/034793-sandalo-birkenstock?variant=45506503180553)
@@ -219,7 +219,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/vloOFUqlcpTAtYzzimg_2D_0001.jpg?v=1717016831
     Price: 105,00 € EUR
 - [Sandalo BIRKENSTOCK Arizona EVA Impermeabile](https://www.fantasycalzature.com/products/1019152-24-sandalo-birkenstock): Scopri il sandalo BIRKENSTOCK Arizona in EVA, impermeabile, lavabile e ultraleggero con plantare anatomico.
-  Updated: 2026-10-10T15:30:15Z
+  Updated: 2026-11-23T04:17:18Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -249,7 +249,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/qklgLODGD4LsHmfIimg_2D_0001.jpg?v=1717016649
     Price: 54,00 € EUR
 - [1028200 Sandalo BIRKENSTOCK Arizona EVA](https://www.fantasycalzature.com/products/1028200-sandalo-birkenstock): Sandalo BIRKENSTOCK Arizona EVA, ultraleggero e impermeabile. Plantare anatomico, lavabile, realizzato in un pezzo unico di EVA.
-  Updated: 2026-10-10T15:30:46Z
+  Updated: 2026-11-23T04:17:20Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -279,7 +279,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/xS5GdrC5YNJg36n6img_2D_0001.jpg?v=1719851929
     Price: 54,00 € EUR
 - [CLW331000/25 Stivali CULT](https://www.fantasycalzature.com/products/clw331000-25-stivali-cult): Stivale Slash 3310 in pellechiusura con cerniera ed elastico lateralesottopiede imbottito in pellefondo gomma com tacco alto 4 cm Stivale Slash 3310 in pelle con chiusura a zip ed elastico laterale. Sottopiede imbottito in pelle per un comfort superiore. Fondo in gomma e tacco alto da 4 cm per uno stile elegante e confortevole.
-  Updated: 2026-10-10T15:30:15Z
+  Updated: 2026-11-22T04:48:02Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -359,7 +359,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/b577AJRE3NS0ZcRpimg_2D_0001.jpg?v=1726221349
     Price: 120,00 € EUR
 - [Boot TIMBERLAND Premium 6inch Waterproof](https://www.fantasycalzature.com/products/tb112907-boot-timberland): Scopri il comfort e lo stile dei boot TIMBERLAND con sottopiede imbottito e fondo gomma, perfetti per ogni avventura.
-  Updated: 2026-10-10T15:30:29Z
+  Updated: 2026-11-22T04:48:02Z
   Vendor: TIMBERLAND
   Product Type: Scarpe
   Availability: Available
@@ -385,7 +385,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/dpHvHgJlTTAlB0odimg_2D_0001.jpg?v=1728109224
     Price: 160,00 € EUR
 - [1014934/25 Pantofola BIRKENSTOCK](https://www.fantasycalzature.com/products/1014934-25-pantofola-birkenstock): Pantofola Zerman Eggmog in feltrosottopiede imbottito in pellefondo gomma
-  Updated: 2026-10-10T15:30:10Z
+  Updated: 2026-11-23T04:17:20Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -449,7 +449,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/YzSutInrUhkR2nfsimg_2D_0001.jpg?v=1747413895
     Price: 130,00 € EUR
 - [Sandalo BIRKENSTOCK Arizona BS - Comfort e Stile](https://www.fantasycalzature.com/products/1009921-sandalo-birkenstock): Scopri il sandalo BIRKENSTOCK Arizona BS, con plantare anatomico e materiali di alta qualità. Comfort e stile per ogni passo.
-  Updated: 2026-10-10T15:30:30Z
+  Updated: 2026-11-23T04:17:21Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -479,7 +479,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/8CBLieRgMOilT8Evimg_2D_0001.jpg?v=1747413900
     Price: 110,00 € EUR
 - [Sandalo Florida BIRKENSTOCK - Comfort e Stile](https://www.fantasycalzature.com/products/1029265-sandalo-birkenstock): Scopri il Sandalo Florida BIRKENSTOCK, con plantare anatomico e tre cinturini regolabili per il massimo comfort.
-  Updated: 2026-10-10T15:30:07Z
+  Updated: 2026-11-23T04:17:22Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -509,7 +509,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/3rnu653TczmkcOm5img_2D_0001_39a4a5a0-61fa-46fb-868b-531157ac08b9.jpg?v=1749630377
     Price: 105,00 € EUR
 - [Sandalo Arizona BIRKENSTOCK in Pelle - Comfort Unico](https://www.fantasycalzature.com/products/1029428-sandalo-birkenstock): Scopri il Sandalo Arizona BIRKENSTOCK: comfort anatomico, sughero e due cinturini regolabili!
-  Updated: 2026-10-10T15:30:09Z
+  Updated: 2026-11-23T04:17:22Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -539,7 +539,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/sTACzGkPtYsj7RDhimg_2D_0001_583627c1-ad70-4b41-bf2c-214f20a2b21d.jpg?v=1748425060
     Price: 130,00 € EUR
 - [Sandalo Arizona BIRKENSTOCK - Comfort e Stile](https://www.fantasycalzature.com/products/1029224-sandalo-birkenstock): Scopri il Sandalo Arizona BIRKENSTOCK in pelle con plantare anatomico per un comfort unico.
-  Updated: 2026-10-10T15:30:09Z
+  Updated: 2026-11-23T04:17:23Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -595,7 +595,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/VuCYzuBWw2qxlvyMimg_2D_0001_a921ac67-d0ee-4e9c-8b14-259dec8ced40.jpg?v=1758003948
     Price: 58,00 € EUR
 - [1030878 Sandalo BIRKENSTOCK](https://www.fantasycalzature.com/products/1030878-sandalo-birkenstock): Sandalo Arizona BS Morbido plantare originale BIRKENSTOCK anatomicoTomaia: Birko flourSottopiede: pelle scamosciataSuola: EVADettagli: due cinturini con fibbie ad ardiglione in metallo regolabili individualmente
-  Updated: 2026-10-10T15:30:14Z
+  Updated: 2026-11-23T04:17:24Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -671,7 +671,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/kLRe6PBcSR4kgzAHimg_2D_0001_7119b6d1-84a2-447e-822a-8619a8dead65.jpg?v=1758003953
     Price: 110,00 € EUR
 - [CLW355400 Boot CULT](https://www.fantasycalzature.com/products/clw355400-boot-cult): Boot New Rock 3554 Mid in ecopelle elasticizzatachiusura con cerniera frontalesottopiede imbottito in pellefondo gomma con tacco alto 5 cm Il Boot New Rock 3554 Mid in ecopelle elasticizzata unisce stile e comfort con una chiusura frontale a cerniera per una calzata pratica e sicura. Il sottopiede imbottito in pelle garantisce un comfort duraturo, mentre il fondo in gomma con tacco alto 5 cm dona un tocco di eleganza e slancio alla tua figura. Perfetto per chi cerca un look deciso senza rinunciare al benessere del piede.
-  Updated: 2026-10-10T15:30:43Z
+  Updated: 2026-11-22T04:48:04Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -705,7 +705,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/w1OyF6d1526qhfPQimg_2D_0001.jpg?v=1754040905
     Price: 139,00 € EUR
 - [CLW326700 Beatles CULT](https://www.fantasycalzature.com/products/clw326700-beatles-cult): Beatles Slash 3267 High in pellechiusura laterale con elastico e cernierasottopiede imbottito in pellefondo gomma con targhetta Culttacco alto 5 cmaltezza gambale 20 cm Le Beatles Slash 3267 in pelle unisce stile e comfort con una chiusura laterale elastica e cerniera per una calzata perfetta. Il sottopiede imbottito in pelle garantisce morbidezza ad ogni passo, mentre il fondo in gomma con targhetta Cult assicura durata e grip. Il tacco alto di 5 cm e l’altezza del gambale di 20 cm donano un tocco di eleganza e slancio alla tua figura. Perfetti per chi cerca un design raffinato senza rinunciare al comfort quotidiano.
-  Updated: 2026-10-10T15:30:26Z
+  Updated: 2026-11-22T04:48:06Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -735,7 +735,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
     Price: 152,00 € EUR
 - [CLE101710 Beatles CULT](https://www.fantasycalzature.com/products/cle101710-beatles-cult): Beatles Sabbath 484 Mid in pellechiusura con doppio elasticosottopiede imbottito in pellefondo gomma con targhetta Culttacco alto 3 cm Le Beatles Sabbath 484 Mid in pelle unisce stile e comfort con una chiusura a doppio elastico che garantisce una calzata perfetta. Il sottopiede imbottito in pelle assicura morbidezza e sostegno durante tutta la giornata, mentre il fondo in gomma con targhetta Cult offre resistenza e grip. Il tacco alto di 3 cm valorizza la silhouette senza rinunciare alla comodità. Un modello ideale per chi cerca eleganza e praticità in ogni passo.
-  Updated: 2026-10-10T15:30:11Z
+  Updated: 2026-11-22T04:48:06Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -765,7 +765,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ZGGG1p3MxE3sMj0Nimg_2D_0001.jpg?v=1754040909
     Price: 139,00 € EUR
 - [CLE101626 Boot CULT](https://www.fantasycalzature.com/products/cle101626-boot-cult): Boot Ozzy Mid 416 in pellechiusura con lacci ad 8 forisottopiede imbottito in pellefondo gomma Il Boot Ozzy Mid 416 in pelle unisce stile e comfort con la chiusura a lacci a 8 fori che garantisce una calzata sicura. Il sottopiede imbottito in pelle assicura morbidezza e supporto durante tutta la giornata, mentre il fondo in gomma offre resistenza e aderenza su ogni superficie. Perfetto per chi cerca un look deciso senza rinunciare al comfort.
-  Updated: 2026-10-10T15:29:57Z
+  Updated: 2026-11-25T03:12:39Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -795,7 +795,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/PY3fyoFVBeSNwlSyimg_2D_0001.jpg?v=1754327906
     Price: 152,00 € EUR
 - [CLW456700 Stivali CULT](https://www.fantasycalzature.com/products/clw456700-stivali-cult): Stivale Grace 4567 in pellechiusura con doppio elastico e cerniera lateralepiccola fibbia lateralesottopiede imbottito in pellefondo gomma con tacco alto 6 cm Lo stivale Grace 4567 in pelle presenta una chiusura con doppio elastico e cerniera laterale per una calzata sicura e pratica. La piccola fibbia laterale aggiunge un dettaglio estetico discreto, mentre il sottopiede imbottito in pelle assicura comfort prolungato. Il fondo in gomma con tacco alto 6 cm offre stabilità e un’eleganza raffinata, ideale per un look contemporaneo e professionale.
-  Updated: 2026-10-10T15:30:36Z
+  Updated: 2026-11-22T04:48:09Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -825,7 +825,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/e5lT6w5qwLpXGOTeimg_2D_0001.jpg?v=1754930657
     Price: 239,00 € EUR
 - [CLW459100 Boot CULT](https://www.fantasycalzature.com/products/clw459100-boot-cult): Boot Slash 4591 in pellechiusura con laccio e cerniera lateraleborchie in abbinamentosottopiede imbottito in pellefondo gomma con tacco alto 5 cm Il Boot Slash 4591 in pelle unisce stile e funzionalità con una chiusura combinata di lacci e cerniera laterale per una calzata sicura e pratica. Le borchie abbinate aggiungono un tocco distintivo, mentre il sottopiede imbottito in pelle garantisce comfort durante tutta la giornata. Il fondo in gomma con tacco alto 5 cm offre stabilità e un’eleganza moderna, ideale per chi cerca un design contemporaneo senza rinunciare al comfort.
-  Updated: 2026-10-10T15:30:25Z
+  Updated: 2026-11-22T04:48:08Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -855,7 +855,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/mG6OK6aHM4GnpIiWimg_2D_0001.jpg?v=1754930661
     Price: 175,00 € EUR
 - [CLW303702 Boot CULT](https://www.fantasycalzature.com/products/clw303702-boot-cult): Boot Slash Mid 3037 in pelle effetto stampa coccoocchielli in metallo color orotarghetta con logo sulla suola di gomma e tirante posteriore.chiusura con laccio e zip lateralesottopiede imbottito in pelle fondo gomma con tacco alto 5 cm Il Boot Slash Mid 3037 unisce stile e funzionalità con la sua pelle effetto stampa cocco e dettagli in metallo color oro. Dotato di chiusura combinata con laccio e zip laterale, garantisce una calzata comoda e sicura. Il sottopiede imbottito in pelle assicura comfort prolungato, mentre il fondo in gomma con tacco alto 5 cm offre stabilità e un tocco di eleganza. La targhetta con logo sulla suola e il tirante posteriore completano un design curato nei dettagli, ideale per chi cerca qualità e raffinatezza in ogni passo.
-  Updated: 2026-10-10T15:30:26Z
+  Updated: 2026-11-22T04:48:09Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -884,6 +884,36 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/l6NpTAGAHigfj5nnimg_2D_0001.jpg?v=1754930665
     Price: 169,00 € EUR
+- [CLW434901 Boot CULT](https://www.fantasycalzature.com/products/clw434901-boot-cult): Boot Slash 4349 in pellechiusura con laccio e cerniera lateraleborchie in abbinamentocharm posterioresottopiede imbottito in pellefondo gomma con tacco alto 5 cm Il Boot Slash 4349 in pelle unisce stile e funzionalità con una chiusura combinata di lacci e cerniera laterale per una calzata sicura e pratica. Le borchie abbinate e il charm posteriore aggiungono un tocco distintivo, mentre il sottopiede imbottito in pelle garantisce comfort prolungato. Il fondo in gomma con tacco alto 5 cm offre stabilità e un’eleganza discreta, ideale per chi cerca un design contemporaneo senza rinunciare al comfort.
+  Updated: 2026-11-27T09:18:35Z
+  Vendor: CULT
+  Product Type: Scarpe
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
+  - [Nero / 36](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434357513)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
+    Price: 175,00 € EUR
+  - [Nero / 37](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434324745)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
+    Price: 175,00 € EUR
+  - [Nero / 38](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434291977)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
+    Price: 175,00 € EUR
+  - [Nero / 39](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434259209)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
+    Price: 175,00 € EUR
+  - [Nero / 40](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434226441)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
+    Price: 175,00 € EUR
+  - [Nero / 41](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434193673)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
+    Price: 175,00 € EUR
 - [0059463 Sandalo BIRKENSTOCK](https://www.fantasycalzature.com/products/0059463-sandalo-birkenstock): Sabot Boston BS in pelle oiledchiusura con fibbiasottopiede in pelle
   Updated: 2026-10-10T15:30:30Z
   Vendor: BIRKENSTOCK
@@ -931,7 +961,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/mlDPLKTwokMpi5LXimg_2D_0001_35b88fe2-dd22-47f7-a2f9-96366dff4e0c.jpg?v=1756307561
     Price: 160,00 € EUR
 - [1019152 Sandalo BIRKENSTOCK](https://www.fantasycalzature.com/products/1019152-sandalo-birkenstock): Sandalo Arizona EVAPlantare BIRKENSTOCK dalla forma anatomica in EVATomaia/sottopiede/suola: EVA in un pezzo unicoDettagli: impermeabile, lavabile, ultraleggero
-  Updated: 2026-10-10T15:30:05Z
+  Updated: 2026-11-27T10:33:25Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -961,7 +991,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/8LMejmSgsV0kow4himg_2D_0001.jpg?v=1754985823
     Price: 54,00 € EUR
 - [CLW355500 Stivali CULT - Stivali New Rock 3555](https://www.fantasycalzature.com/products/clw355500-stivali-cult): CLW355500 Stivali CULT in ecopelle elasticizzata, comodi e stilosi. Scopri di più su questi stivali audaci e alla moda!
-  Updated: 2026-10-23T16:51:47Z
+  Updated: 2026-11-22T04:48:08Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -1047,7 +1077,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/Tj6LriTC5Zay3yo8img_2D_0001.jpg?v=1760374659
     Price: 168,00 € EUR
 - [CLE104212 Boot CULT - Stile e Comfort](https://www.fantasycalzature.com/products/cle104212-boot-cult): Scopri il CLE104212 Boot CULT: comodità e stile uniti con doppia cerniera e tacco alto. Perfetti per ogni occasione!
-  Updated: 2026-10-10T15:30:19Z
+  Updated: 2026-11-25T03:12:40Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -1077,7 +1107,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ZH8VL8va7ylkqStJimg_2D_0001.jpg?v=1760113177
     Price: 168,00 € EUR
 - [Stivale Premium Timberland Waterproof 6"](https://www.fantasycalzature.com/products/tb110061-boot-timberland): Scopri il nostro stivale premium Timberland da 6" waterproof, perfetto per comfort e grip in ogni condizione. Acquista ora!
-  Updated: 2026-11-09T06:38:16Z
+  Updated: 2026-11-26T04:12:07Z
   Vendor: TIMBERLAND
   Product Type: Scarpe
   Availability: Available
@@ -1103,7 +1133,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
     Price: 230,00 € EUR
 - [BYPS60A155 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps60a155-portafoglio-by-byblos): Portafoglio Pisa in ecopellechiusura con cernieradimensioni 20x10x2 cm Scopri il Portafoglio Pisa, il compagno perfetto per chi non vuole rinunciare a stile e praticità! Realizzato in ecopelle sostenibile, questo wallet compatto è dotato di una comoda chiusura con cerniera che mantiene al sicuro i tuoi essenziali. Con le sue dimensioni smart di 20x10x2 cm, si infilza senza sforzo in tasca, borsa o zaino. Che tu stia correndo per la città o preparandoti per un'avventura, questo portafoglio è il tuo alleato fedele per organizzare carte, monete e documenti con un tocco di eleganza consapevole.
-  Updated: 2026-10-16T15:39:57Z
+  Updated: 2026-11-23T04:17:24Z
   Vendor: BY Byblos
   Product Type: Accessori
   Availability: Available
@@ -1121,7 +1151,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/LVhzx2Nux7aEtFEO4425_2520cuoio_001.jpg?v=1774259665
     Price: 39,00 € EUR
 - [BYPS60A234 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps60a234-portafoglio-by-byblos): Portafoglio Pisa in ecopellechiusura con doppia cernieradimensioni 16x10x4 cm Il Portafoglio Pisa è il tuo nuovo alleato di stile! Realizzato in ecopelle sostenibile, offre una pratica doppia cerniera per tenere tutto organizzato e al sicuro. Perfetto per chi è sempre in movimento, le sue dimensioni ridotte (16x10x4 cm) lo rendono il compagno ideale da portare ovunque. Che tu stia correndo agli appuntamenti o semplicemente vivendo la tua giornata, questo portafoglio unisce funzionalità e design con un tocco di divertimento. Scegli l'accessorio che parla il tuo linguaggio!
-  Updated: 2026-11-19T11:22:55Z
+  Updated: 2026-11-23T04:17:25Z
   Vendor: BY Byblos
   Product Type: Accessori
   Availability: Available
@@ -1139,7 +1169,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/5ZJ1tI9MTi4ircfQ4426_2520cuoio_001.jpg?v=1774259668
     Price: 45,00 € EUR
 - [VPS9ON155 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps9on155-portafoglio-valentino-bags): Portafoglio Doris in ecopellechiusura con cernieradotato di slot porta cartedimensioni 19x10x3 cm Portafoglio Doris in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. La chiusura con cerniera garantisce sicurezza ai tuoi effetti personali, mentre gli slot porta carte integrati mantengono documenti e tessere sempre a portata di mano. Compatto e versatile, con dimensioni di 19x10x3 cm, si adatta facilmente a borse e tasche. Un accessorio elegante e funzionale che unisce stile contemporaneo e responsabilità ambientale.
-  Updated: 2026-10-10T15:30:24Z
+  Updated: 2026-11-24T05:01:29Z
   Vendor: VALENTINO BAGS
   Product Type: Accessori
   Availability: Available
@@ -1157,7 +1187,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/CZKA2Nc3mp1gK1cr4448_001.jpg?v=1769853899
     Price: 45,90 € EUR
 - [VPS9OG155 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps9og155-portafoglio-valentino-bags): Portafoglio Clio in ecopellechiusura con cernieradotato di slot porta cartedimensioni 19x10x3 cm Portafoglio Clio in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. Chiusura sicura con cerniera e spaziosi slot porta carte per organizzare documenti e tessere. Dimensioni compatte 19x10x3 cm, ideale da portare in borsa o tasca. Design elegante e funzionale che combina stile contemporaneo con materiali eco-friendly. La scelta intelligente per chi vuole un accessorio affidabile e consapevole.
-  Updated: 2026-10-10T15:30:08Z
+  Updated: 2026-11-24T05:01:32Z
   Vendor: VALENTINO BAGS
   Product Type: Accessori
   Availability: Available
@@ -1175,7 +1205,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/FZ86gxsM2G9iiWdC4449_001.jpg?v=1769853902
     Price: 45,90 € EUR
 - [VPS9OG47 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps9og47-portafoglio-valentino-bags): Portafoglio Clio in ecopellechiusura con doppia cernieradotato di slot porta cartedimensioni 19x10x3 cm Portafoglio Clio in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. La doppia cerniera garantisce sicurezza e facilità d'accesso ai tuoi effetti personali, mentre gli slot porta carte integrati mantengono tutto organizzato e a portata di mano. Compatto nelle dimensioni (19x10x3 cm), si adatta comodamente a borse e tasche. Un accessorio versatile che unisce funzionalità e stile, ideale per la vita quotidiana.
-  Updated: 2026-10-10T15:30:06Z
+  Updated: 2026-11-24T05:01:31Z
   Vendor: VALENTINO BAGS
   Product Type: Accessori
   Availability: Available
@@ -1193,7 +1223,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/mCGYMwjMNzBjEe8K4450_001.jpg?v=1769853905
     Price: 45,90 € EUR
 - [VPS9ON137 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps9on137-portafoglio-valentino-bags): Portafoglio Doris in ecopellechiusura cernieradotato di slot porta cartedimensioni 13x10x3 cm Portafoglio Doris in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. La chiusura con cerniera garantisce sicurezza ai tuoi effetti personali, mentre gli slot porta carte integrati ti permettono di organizzare documenti e tessere in modo ordinato. Compatto e versatile, con dimensioni di 13x10x3 cm, si adatta facilmente a borse e tasche. Un accessorio essenziale che unisce funzionalità e stile, ideale per la vita quotidiana.
-  Updated: 2026-10-10T15:30:25Z
+  Updated: 2026-11-24T05:01:34Z
   Vendor: VALENTINO BAGS
   Product Type: Accessori
   Availability: Available
@@ -1211,7 +1241,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/hZIwzanmWVsjaZ0e4451_001.jpg?v=1769853908
     Price: 39,90 € EUR
 - [VPS7B3155 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps7b3155-portafoglio-valentino-bags-2): Portafoglio Zero in ecopellechiusura con cernieradotato di slot porta cartedimensioni 19x10x3 cm Portafoglio Zero realizzato in ecopelle, una scelta consapevole che unisce sostenibilità e praticità. Dotato di chiusura con cerniera affidabile e organizzato con slot dedicati per le carte, garantisce accesso rapido ai vostri documenti essenziali. Le dimensioni compatte di 19x10x3 cm lo rendono ideale da portare in tasca o in borsa senza ingombri. Un accessorio funzionale e responsabile per chi non scende a compromessi tra stile e etica.
-  Updated: 2026-10-10T15:30:08Z
+  Updated: 2026-11-28T17:47:10Z
   Vendor: VALENTINO BAGS
   Product Type: Accessori
   Availability: Available
@@ -1229,11 +1259,11 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/elHU9D30qHfsxUqQ4479_2520celeste_001.jpg?v=1770883577
     Price: 45,90 € EUR
   - [Nero / Taglia Unica](https://www.fantasycalzature.com/products/vps7b3155-portafoglio-valentino-bags-2?variant=56815855567113)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/V7Er1agg3JpOsUOJ4479_2520netro_001.jpg?v=1770883578
     Price: 45,90 € EUR
 - [BYPS98B155 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps98b155-portafoglio-by-byblos): Portafoglio Adventure in ecopellechiusura con cernieradotato di porta documenti e porta spiccidimensioni 20x10x2 Portafoglio Adventure realizzato in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. Dotato di chiusura con cerniera sicura, organizza efficacemente documenti e monete grazie ai scomparti dedicati. Le dimensioni compatte di 20x10x2 cm lo rendono ideale da portare in tasca o in borsa. Un accessorio versatile che unisce funzionalità e consapevolezza ambientale, adatto a chi apprezza la qualità costruttiva e la responsabilità verso l'ambiente.
-  Updated: 2026-10-16T15:39:57Z
+  Updated: 2026-11-23T04:17:25Z
   Vendor: BY Byblos
   Product Type: Accessori
   Availability: Available
@@ -1251,7 +1281,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/SZLmcadvXrN7cIhS4501_2520nero_001.jpg?v=1771490711
     Price: 45,00 € EUR
 - [BYPS98B234 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps98b234-portafoglio-by-byblos): Portafoglio Adventure in ecopellechiusura con doppia cernieradotato di porta documenti e porta spiccidimensioni 16x10x4 cm Portafoglio Adventure realizzato in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. La doppia cerniera garantisce sicurezza e facilità d'accesso ai tuoi effetti personali. Dotato di scompartimento dedicato per documenti e pratico porta spicci, offre organizzazione ottimale. Dimensioni compatte 16x10x4 cm lo rendono ideale da portare in tasca o borsa. Un accessorio versatile che unisce funzionalità e consapevolezza ambientale.
-  Updated: 2026-10-16T15:39:57Z
+  Updated: 2026-11-23T04:17:25Z
   Vendor: BY Byblos
   Product Type: Accessori
   Availability: Available
@@ -1269,7 +1299,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/Uex2svlvV5PAwGTX4502_001.jpg?v=1771490716
     Price: 45,00 € EUR
 - [GP907 Decollete aperto dietro GOLD&GOLD](https://www.fantasycalzature.com/products/gp907-decollete-aperto-dietro-gold-gold): Decollete aperto dietro Ego in ecopellesottopiede imbottito in pellefondo gomma con tacco alto 11 cm Elegante décolleté aperto dietro realizzato in ecopelle Ego, perfetto per chi ricerca stile e comfort. Il sottopiede imbottito in pelle garantisce morbidezza durante tutta la giornata, mentre il tacco alto di 11 cm regala una silhouette affusolata e sofisticata. La suola in gomma assicura stabilità e durata nel tempo. Un must-have versatile per completare qualsiasi look con classe e sicurezza.
-  Updated: 2026-10-10T15:30:10Z
+  Updated: 2026-11-22T04:48:10Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -1327,7 +1357,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/PD5yCsrkhG6pM5xU4513_001_c2bfc2d2-3fc3-4f90-b0ed-f191a08b952e.jpg?v=1773676394
     Price: 29,00 € EUR
 - [GP846-1 Decollete GOLD&GOLD](https://www.fantasycalzature.com/products/gp846-1-decollete-gold-gold): Decollete Ego in ecopellesottopiede imbottito in pellefondo gomma con tacco alto 11 cm Scopri l'eleganza senza compromessi con la Decollete GP846-1 di GOLD&GOLD. Realizzata in pregiata ecopelle, questa scarpa coniuga stile sofisticato e consapevolezza ambientale. Il sottopiede imbottito in pelle garantisce comfort durante tutta la giornata, mentre il tacco alto da 11 cm allunga la silhouette con un tocco di glamour. La suola in gomma assicura stabilità e durata nel tempo. Perfetta per occasioni speciali o per elevare il tuo look quotidiano con un dettaglio di classe.
-  Updated: 2026-10-10T15:30:14Z
+  Updated: 2026-11-22T04:48:10Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -1357,7 +1387,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/aK4az5R8i2fvC4b54511_001.jpg?v=1771920540
     Price: 29,00 € EUR
 - [GK229 Decollete aperto dietro GOLD&GOLD](https://www.fantasycalzature.com/products/gk229-decollete-aperto-dietro-gold-gold): Decollete aperto dietro Tropea in tessutochiusura con cinturino al tallonesottopiede imbottito in pellefondo gomma con tacco alto 6 cm Scopri l'eleganza sofisticata della decollete Tropea di GOLD&GOLD. Questo modello affascinante combina un design aperto dietro con un pratico cinturino al tallone che garantisce una calzata sicura e confortevole. Il sottopiede imbottito in pelle avvolge il piede in morbidezza, mentre il tacco alto di 6 cm regala una silhouette slanciata e affascinante. La suola in gomma assicura stabilità e durata nel tempo. Perfetta per occasioni speciali e look sofisticati, questa decollete è l'accessorio ideale per chi non vuole compromessi tra stile e comfort.
-  Updated: 2026-10-10T15:30:29Z
+  Updated: 2026-11-22T04:48:10Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -1387,7 +1417,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/tvMAYZBOr3wKHLYt4506_001.jpg?v=1771920542
     Price: 29,00 € EUR
 - [GP846 Decollete GOLD&GOLD](https://www.fantasycalzature.com/products/gp846-decollete-gold-gold): Decollete Ego in ecopellesottopiede imbottito in pellefondo gomma con tacco alto 11 cm Decollete elegante in ecopelle con sottopiede imbottito in pelle che garantisce comfort durante l'intera giornata. Il tacco alto di 11 cm regala una silhouette affusolata e sofisticata, mentre il fondo in gomma assicura stabilità e aderenza su qualsiasi superficie. Un modello versatile perfetto per occasioni speciali e look da sera, combinando stile senza compromessi con praticità d'uso.
-  Updated: 2026-10-10T15:30:12Z
+  Updated: 2026-11-22T04:48:11Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -1417,7 +1447,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/d2xLkdgZ1r57JCDw4512_001.jpg?v=1771920546
     Price: 29,00 € EUR
 - [GH112 Espadrillas GOLD&GOLD](https://www.fantasycalzature.com/products/gh112-espadrillas-gold-gold): Espadrillas Fun in tessutochiusura con cinturino alla cavigliasottopiede imbottito in pellefondo gomma con zeppa alta 8 cm Espadrillas estive che uniscono stile e comfort. Realizzate in tessuto leggero, presentano una pratica chiusura con cinturino regolabile alla caviglia per una vestibilità sicura. Lo sottopiede imbottito in pelle garantisce morbidezza durante la camminata, mentre il fondo in gomma con zeppa da 8 cm assicura stabilità e un'elegante elevazione. Perfette per look casual e vacanzieri.
-  Updated: 2026-10-10T15:30:50Z
+  Updated: 2026-11-22T04:48:11Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -1471,7 +1501,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/Df9U2xGINVmfey7N4515_001.jpg?v=1771920548
     Price: 29,00 € EUR
 - [K201486 Sandalo CAMPER](https://www.fantasycalzature.com/products/k201486-sandalo-camper): Sandalo Dana in pellechiusura con cinturino al tallonesottopiede imbottito in pellefondo gomma extralight con tacco alto 3 cm Scopri il Sandalo Dana, un capolavoro di comfort e stile firmato Camper. Realizzato in pelle pregiata, presenta un pratico cinturino al tallone per una vestibilità sicura. Il sottopiede imbottito in pelle garantisce morbidezza ad ogni passo, mentre il fondo in gomma extralight riduce l'affaticamento. Con un elegante tacco di 3 cm, è la scelta perfetta per chi ricerca eleganza senza compromessi sul benessere dei piedi.
-  Updated: 2026-10-10T15:30:12Z
+  Updated: 2026-11-22T04:48:12Z
   Vendor: CAMPER
   Product Type: Scarpe
   Availability: Available
@@ -1521,7 +1551,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/4hINonEu9j8ONhPn4521_2520cuoio_001.jpg?v=1774423387
     Price: 108,00 € EUR
 - [BIPP9FF155 Portafoglio FRANCESCO BIASIA](https://www.fantasycalzature.com/products/bipp9ff155-portafoglio-francesco-biasia-1): Portafoglio Eda in pelle nappa primo fiorechiusura con cerniera logo frontaledimensioni 20x10x3 cm Portafoglio Eda realizzato in pregiata pelle nappa primo fiore, caratterizzato da una pratica chiusura con cerniera che garantisce la massima sicurezza dei tuoi effetti personali. Il logo frontale del brand aggiunge un tocco di eleganza e riconoscibilità. Perfetto per chi cerca un accessorio compatto e funzionale, con dimensioni di 20x10x3 cm ideali per essere portato in tasca o in borsa senza ingombri.
-  Updated: 2026-10-10T15:29:52Z
+  Updated: 2026-11-23T04:17:27Z
   Vendor: FRANCESCO BIASIA
   Product Type: Accessori
   Availability: Available
@@ -1539,7 +1569,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/1YmO68dgYNOmTxIC4527_2520avorio_001.jpg?v=1778923790
     Price: 90,00 € EUR
 - [BIPP9FF215 Portafoglio FRANCESCO BIASIA](https://www.fantasycalzature.com/products/bipp9ff215-portafoglio-francesco-biasia-1): Mini portafoglio Eda in pelle nappa primo fiorechiusura con cerniera e bottone automaticologo frontaledimensioni 11x10x2 cm Scopri il Mini Portafoglio Eda, un accessorio elegante realizzato in pregiata pelle nappa primo fiore. Questo compatto portafoglio combina praticità e stile con una doppia chiusura: cerniera e bottone automatico per una sicurezza ottimale. Il logo frontale del brand aggiunge un tocco di raffinatezza. Perfetto per chi cerca un portafoglio versatile e sofisticato, le sue dimensioni contenute (11x10x2 cm) lo rendono ideale da portare sempre con sé.
-  Updated: 2026-11-17T17:12:47Z
+  Updated: 2026-11-23T04:17:27Z
   Vendor: FRANCESCO BIASIA
   Product Type: Accessori
   Availability: Available
@@ -1565,7 +1595,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/FV27lSR3OU865N454528_2520senape_001.jpg?v=1778923796
     Price: 60,00 € EUR
 - [920 Sandalo TSAKIRIS MALLAS](https://www.fantasycalzature.com/products/920-sandalo-tsakiris-mallas): Sandalo Vamos in pelle con chiusura a lacci alla schiava. Impreziosito da pietre applicate sulle fasce frontali per un tocco di eleganza. Sottopiede imbottito in pelle garantisce comfort durante la giornata. Fondo in gomma con tacco alto 2 cm per una silhouette raffinata e una camminata stabile. Sandalo Vamos in pellechiusura con lacci alla schiavapietre in applicazione sulle fasce frontalisottopiede imbottito in pellefondo gomma con tacco alto 2 cm
-  Updated: 2026-10-10T15:29:59Z
+  Updated: 2026-11-22T04:48:12Z
   Vendor: TSAKIRIS MALLAS
   Product Type: Scarpe
   Availability: Available
@@ -1595,7 +1625,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/AHAydpu3cSQhsYhH4546_001.jpg?v=1773423721
     Price: 29,00 € EUR
 - [sneaker Peyote Low camoscio - Comfort e Stile](https://www.fantasycalzature.com/products/oxm005300-sneaker-oxs): Scopri la sneaker Peyote Low camoscio: comfort, vestibilità personalizzata e stile casual senza compromessi.
-  Updated: 2026-10-10T15:30:15Z
+  Updated: 2026-11-23T04:17:27Z
   Vendor: OXS
   Product Type: Scarpe
   Availability: Available
@@ -1625,7 +1655,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/9yt1nUtQ81KjjOy04579_001.jpg?v=1773822077
     Price: 29,00 € EUR
 - [sandali estivi bohemien CAPRI-400: Comfort e Stile](https://www.fantasycalzature.com/products/capri-400-sandalo-exe): Scopri i sandali estivi bohemien CAPRI-400, eleganti e comodi, con dettagli in macramè e tacco per un perfetto look estivo.
-  Updated: 2026-10-10T15:30:09Z
+  Updated: 2026-11-22T04:48:13Z
   Vendor: EXE
   Product Type: Scarpe
   Availability: Available
@@ -1675,7 +1705,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/hU3PzV5jMPHfAGIe4609_2520verde_001.jpg?v=1775234452
     Price: 29,00 € EUR
 - [sandali estivi regolabili con fibbia GH223 - Comfort e Stile](https://www.fantasycalzature.com/products/gh223-sandalo-gold-gold): Scopri i nostri sandali estivi regolabili con fibbia, comfort imbottito in pelle e fondo in gomma, per un'estate all'insegna di stile e leggerezza.
-  Updated: 2026-10-10T15:30:19Z
+  Updated: 2026-11-22T04:48:14Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -1705,7 +1735,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/BMKdl4jSxMnphJrY4623_001.jpg?v=1774076813
     Price: 29,00 € EUR
 - [sandalo multicolor elegante GP955 - Comfort e Stile](https://www.fantasycalzature.com/products/gp955-sandalo-gold-gold): Scegli il sandalo multicolor elegante, con fasce affascinanti e cinghietti regolabili per il massimo comfort e stabilità durante il giorno.
-  Updated: 2026-10-10T15:30:38Z
+  Updated: 2026-11-22T04:48:14Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -1759,7 +1789,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/smy1FYWksfl2kA3N4624_001.jpg?v=1774076818
     Price: 29,00 € EUR
 - [portafoglio ecopelle By Byblos - Eleganza e funzionalità](https://www.fantasycalzature.com/products/byps60a230-portafoglio-by-byblos): Scopri il portafoglio ecopelle By Byblos, compatto e pratico, con doppia chiusura per la massima sicurezza dei tuoi effetti personali.
-  Updated: 2026-10-10T15:30:13Z
+  Updated: 2026-11-23T04:17:27Z
   Vendor: BY Byblos
   Product Type: Accessori
   Availability: Available
@@ -1777,7 +1807,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/Fo5qrJfqnJE69ovo4630_001.jpg?v=1774259666
     Price: 45,00 € EUR
 - [sandalo velcro comfort - BN1602325 BUFFALO](https://www.fantasycalzature.com/products/bn1602325-sandalo-buffalo): Scopri il sandalo velcro comfort con fascia regolabile e sottopiede imbottito in pelle vegana per camminate stabili e confortevoli.
-  Updated: 2026-10-10T15:30:29Z
+  Updated: 2026-11-23T04:17:28Z
   Vendor: BUFFALO
   Product Type: Scarpe
   Availability: Available
@@ -1803,7 +1833,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/cEAWbnmm09ld1Nm34636_001.jpg?v=1774265924
     Price: 29,00 € EUR
 - [eleganti sabot oslo - Sabot EX2392-1AM EXE](https://www.fantasycalzature.com/products/ex2392-1am-sabot-exe): Scopri gli eleganti sabot oslo, in raffia ed ecopelle, con design sofisticato e comfort per affrontare la stagione calda con stile.
-  Updated: 2026-10-10T15:30:14Z
+  Updated: 2026-11-23T04:17:30Z
   Vendor: EXE
   Product Type: Scarpe
   Availability: Available
@@ -1833,7 +1863,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/lp4bKpb6oouvYPXW4643_001.jpg?v=1774601821
     Price: 29,00 € EUR
 - [sandali eleganti con accessorio floreale - CLM470601 sneaker](https://www.fantasycalzature.com/products/clm470601-sneaker-cult): Scopri i nostri sandali eleganti con accessorio floreale, perfetti per ogni occasione, con comfort imbottito e stile raffinato.
-  Updated: 2026-10-10T15:30:10Z
+  Updated: 2026-11-23T04:17:30Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -1863,7 +1893,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/Em1jEB94MXbJI2734646_001.jpg?v=1774601824
     Price: 29,00 € EUR
 - [sandalo camoscio tacco alto - EX928 Sandalo EXE](https://www.fantasycalzature.com/products/ex928-sandalo-exe): Scopri il sandalo camoscio tacco alto con accessorio floreale e sottopiede imbottito per il massimo comfort e stabilità in ogni passo.
-  Updated: 2026-10-10T15:30:20Z
+  Updated: 2026-11-23T04:17:28Z
   Vendor: EXE
   Product Type: Scarpe
   Availability: Available
@@ -1933,7 +1963,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/6Q49zwaRgUYPgITf4644_2520marrone_001.jpg?v=1774601826
     Price: 29,00 € EUR
 - [sandalo scalzato con fiore - Comfort e Stile](https://www.fantasycalzature.com/products/clm449802-sneaker-cult): Scopri il sandalo scalzato con fiore, realizzato in camoscio elegante con sottopiede imbottito e fondo in gomma per stabilità. Perfetto per ogni occasione!
-  Updated: 2026-10-10T15:30:10Z
+  Updated: 2026-11-23T04:17:28Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -1963,7 +1993,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/PlNyep8mdXiqYrSO4645_001.jpg?v=1774601831
     Price: 29,00 € EUR
 - [mocassini in camoscio eleganti - Comfort e Stile Callaghan](https://www.fantasycalzature.com/products/65701-mocassino-callaghan): Scopri i mocassini in camoscio eleganti, realizzati in morbido camoscio con fondo in gomma per un comfort unico e un grip eccellente. Perfetti per ogni occasione.
-  Updated: 2026-10-10T15:30:38Z
+  Updated: 2026-11-23T04:17:29Z
   Vendor: CALLAGHAN
   Product Type: Scarpe
   Availability: Available
@@ -2064,7 +2094,7 @@
   Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/u7DHbqlAlzEqGdKK4707_002.jpg?v=1775207125
   Price: 39,90 € EUR
 - [Sandalo Elegante PACIOTTI 4US - 4K2607](https://www.fantasycalzature.com/products/sandalo-elegante-paciotti-4us): Scopri il sandalo elegante PACIOTTI 4US, un modello in pelle con cinturino e tacco alto, ideale per ogni occasione. Comfort e stile impeccabili!
-  Updated: 2026-10-10T15:30:07Z
+  Updated: 2026-11-23T04:17:30Z
   Vendor: PACIOTTI 4US
   Product Type: Scarpe
   Availability: Available
@@ -2094,7 +2124,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/95ICBHympU3xzgiU4716_001.jpg?v=1775323700
     Price: 29,00 € EUR
 - [Sandalo Estivo PACIOTTI con Zeppa - Eleganza e Comfort](https://www.fantasycalzature.com/products/sandalo-estivo-paciotti-con-zeppa): Scopri il sandalo estivo PACIOTTI con zeppa, un modello elegante in pelle con chiusura regolabile e comfort. Perfetto per ogni occasione estiva.
-  Updated: 2026-10-10T15:30:14Z
+  Updated: 2026-11-23T04:17:31Z
   Vendor: PACIOTTI 4US
   Product Type: Scarpe
   Availability: Available
@@ -2148,7 +2178,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0UTsJ7g5Q6cwWDBQ4715_001.jpg?v=1775323704
     Price: 29,00 € EUR
 - [Sandalo Ecopelle con Cinturino - Eleganza e Comfort](https://www.fantasycalzature.com/products/sandalo-ecopelle-con-cinturino): Scopri il nostro sandalo ecopelle con cinturino, progettato per risaltare con dettagli brillanti. Comfort assicurato grazie al sottopiede in pelle.
-  Updated: 2026-10-10T15:30:45Z
+  Updated: 2026-11-23T04:17:31Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -2202,7 +2232,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/tt4m9K159qI3A6474723_001.jpg?v=1775582739
     Price: 29,00 € EUR
 - [Sandalo ecopelle elegante con strass - Comfort e Stile](https://www.fantasycalzature.com/products/sandalo-ecopelle-elegante-con-strass): Scopri il sandalo ecopelle elegante con strass. Comfort e stile unici con cinturino alla caviglia e dettagli sofisticati per look raffinati.
-  Updated: 2026-10-10T15:30:17Z
+  Updated: 2026-11-23T04:17:30Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -2280,7 +2310,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/JTtmgDkAOMd1e9sg4724_2520argento_001.jpg?v=1775582744
     Price: 29,00 € EUR
 - [scarpe Timberland allacciate - Allacciato Classic Boat](https://www.fantasycalzature.com/products/tb025071-allacciato-timberland): Scopri le scarpe Timberland allacciate, con chiusura in laccio, sottopiede imbottito in pelle e suola in gomma per comfort e grip affidabile.
-  Updated: 2026-10-10T15:30:21Z
+  Updated: 2026-11-26T04:12:12Z
   Vendor: TIMBERLAND
   Product Type: Scarpe
   Availability: Available
@@ -2364,7 +2394,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/LH49UtXQXg88AkcC4743_2520vinaccio_001.jpg?v=1779698449
     Price: 160,00 € EUR
 - [sandali ecopelle con tacco - FL273 Sandalo GOLD&GOLD](https://www.fantasycalzature.com/products/fl273-sandalo-gold-gold): Scopri i sandali ecopelle con tacco FL273, eleganti e confortevoli. Perfetti per ogni occasione, con sottopiede imbottito per il massimo comfort.
-  Updated: 2026-10-10T15:30:30Z
+  Updated: 2026-11-23T04:17:31Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -2394,7 +2424,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/i755OrbHbUiBSp304740_001.jpg?v=1776186540
     Price: 29,00 € EUR
 - [Scarpe Nautiche Timberland Allacciato: Comfort e Stile](https://www.fantasycalzature.com/products/tb0a232x-allacciato-timberland): Scopri le scarpe nautiche Timberland Allacciato, realizzate in pelle di qualità per comfort e versatilità senza compromessi.
-  Updated: 2026-10-10T15:30:23Z
+  Updated: 2026-11-26T04:13:04Z
   Vendor: TIMBERLAND
   Product Type: Scarpe
   Availability: Available
@@ -2424,7 +2454,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/XF9TZjrcM20Ap7aN4744_001.jpg?v=1776186542
     Price: 160,00 € EUR
 - [sandali estivi eleganti GU358 Sandalo GOLD&GOLD](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold): Scopri i sandali estivi eleganti GU358, con cinturino alla caviglia e zeppa alta. Comfort e stile per le tue giornate estive!
-  Updated: 2026-10-10T15:30:15Z
+  Updated: 2026-11-23T04:17:31Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -2453,78 +2483,24 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
     Price: 29,00 € EUR
-- [decollete aperto dietro eleganti - GP988 GOLD&GOLD](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold): Scopri il decollete aperto dietro eleganti GP988, perfetto per comfort e stile, con un tacco di 6 cm e fondo in gomma per durabilità.
-  Updated: 2026-10-10T15:30:51Z
-  Vendor: GOLD&GOLD
-  Product Type: Scarpe
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t5eNBlNJxWhspwam4741_2520beige_001.jpg?v=1776186545
-  - [Beige / 41](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664079113)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t5eNBlNJxWhspwam4741_2520beige_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Beige / 40](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664111881)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t5eNBlNJxWhspwam4741_2520beige_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Beige / 39](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664144649)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t5eNBlNJxWhspwam4741_2520beige_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Beige / 38](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664177417)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t5eNBlNJxWhspwam4741_2520beige_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Beige / 37](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664210185)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t5eNBlNJxWhspwam4741_2520beige_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Beige / 36](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664242953)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t5eNBlNJxWhspwam4741_2520beige_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Marrone / 40](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664275721)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/v16WbMlHgMw4x0qN4741_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Marrone / 39](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664308489)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/v16WbMlHgMw4x0qN4741_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Marrone / 38](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664341257)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/v16WbMlHgMw4x0qN4741_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Marrone / 37](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664374025)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/v16WbMlHgMw4x0qN4741_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Marrone / 36](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664406793)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/v16WbMlHgMw4x0qN4741_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-  - [Marrone / 35](https://www.fantasycalzature.com/products/gp988-decollete-aperto-dietro-gold-gold?variant=56991664439561)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/v16WbMlHgMw4x0qN4741_001.jpg?v=1776186545
-    Price: 29,00 € EUR
-[List Continued](https://www.fantasycalzature.com/a/llms-agent/llms.txt?shop=468faf-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU0OTY5MjQ3NzcwNSwibGFzdF92YWx1ZSI6IjE1NTQ5NjkyNDc3NzA1In0%3D)
+[List Continued](https://www.fantasycalzature.com/a/llms-agent/llms.txt?shop=468faf-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU0ODYwNTYyODY4MSwibGFzdF92YWx1ZSI6IjE1NTQ4NjA1NjI4NjgxIn0%3D)
 
 ## Collections
 
 - [UOMO](https://www.fantasycalzature.com/collections/uomo): Scopri la nostra collezione moda uomo eleganza, dove il design si unisce a stile e raffinatezza per un look impeccabile.
-  Updated: 2026-11-13T18:10:14Z
+  Updated: 2026-11-28T12:27:47Z
   Total Products: 114
 - [DONNA](https://www.fantasycalzature.com/collections/donna): Scopri la moda esclusiva collezione donna, per un look elegante e distintivo. Rinnova il tuo guardaroba con i nostri pezzi unici.
-  Updated: 2026-11-16T12:19:51Z
+  Updated: 2026-11-26T12:19:41Z
   Total Products: 423
 - [UNISEX](https://www.fantasycalzature.com/collections/unisex): Scopri la nostra collezione di moda unisex elegante. Abbigliamento sofisticato e alla moda per tutti. Rinnova il tuo guardaroba oggi!
-  Updated: 2026-11-17T06:30:49Z
+  Updated: 2026-11-21T19:07:45Z
   Total Products: 24
 - [Cura della scarpa](https://www.fantasycalzature.com/collections/cura-della-scarpa): Scopri i migliori prodotti per la cura delle scarpe, dai creme ai trattamenti specifici per ogni tipo di materiale. Mantieni le tue scarpe sempre al top!
   Updated: 2026-11-13T18:10:14Z
   Total Products: 0
 - [Smart Products Filter Index - Do not delete](https://www.fantasycalzature.com/collections/globofilter-best--products-index): Scopri prodotti intelligenti innovativi, progettati per migliorare la tua vita con tecnologia all'avanguardia e design funzionale.
-  Updated: 2026-11-17T06:30:49Z
+  Updated: 2026-11-28T12:27:47Z
   Total Products: 560
 - [OUTLET](https://www.fantasycalzature.com/collections/outlet): Scopri il nostro Outlet Scontato Moda Elettronica. Offerte esclusive ti aspettano, non perdere questa occasione!
   Updated: 2026-11-13T18:10:14Z
@@ -2533,37 +2509,37 @@
   Updated: 2026-11-13T18:10:14Z
   Total Products: 7
 - [Scarpe Donna](https://www.fantasycalzature.com/collections/scarpe-donna): Scopri la nostra selezione di scarpe donna eleganti 2024. Modelli esclusivi per ogni occasione, con comfort e stile garantiti!
-  Updated: 2026-11-16T12:19:51Z
+  Updated: 2026-11-26T12:19:41Z
   Total Products: 217
 - [Sneakers Donna](https://www.fantasycalzature.com/collections/sneakers-donna): Scopri le sneakers donna esclusive per il tuo stile unico. Comfort e tendenze in una collezione dedicata a te.
-  Updated: 2026-11-13T18:10:14Z
+  Updated: 2026-11-21T19:15:24Z
   Total Products: 46
 - [Boot Donna](https://www.fantasycalzature.com/collections/boot-donna): Esplora la nostra collezione di stivali eleganti da donna per un look raffinato e alla moda. Scegli il tuo paio ideale e brinda al tuo stile!
-  Updated: 2026-11-13T18:10:14Z
+  Updated: 2026-11-21T19:15:22Z
   Total Products: 29
 - [Decollette Donna](https://www.fantasycalzature.com/collections/decollette-donna): Scopri le decollette da donna eleganti, perfette per ogni occasione. Scegli il tuo paio ideale e aggiungi un tocco di classe al tuo guardaroba.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:07:53Z
   Total Products: 9
 - [Derby Donna](https://www.fantasycalzature.com/collections/derby-donna): Scopri la collezione di scarpe eleganti Derby donna per un look sofisticato e confortevole. Trova il paio perfetto per ogni occasione!
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:14:23Z
   Total Products: 3
 - [Tronchetto Donna](https://www.fantasycalzature.com/collections/tronchetto-donna): Esplora la nostra collezione di tronchetti donna eleganti, dove l'eleganza incontra il comfort. Trova il tuo stile perfetto per ogni occasione!
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:05Z
   Total Products: 21
 - [Slip on Donna](https://www.fantasycalzature.com/collections/slip-on-donna): Scopri le migliori slip on comode per donna, unite a moda e comfort per ogni occasione.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Beatles Donna](https://www.fantasycalzature.com/collections/beatles-donna): Scopri la nostra moda vintage Beatles donna, un mix di stile e icone per ogni fan. Acquista la tua parte della storia oggi stesso!
-  Updated: 2026-11-16T12:19:51Z
+  Updated: 2026-11-21T19:14:46Z
   Total Products: 15
 - [Accollato Donna](https://www.fantasycalzature.com/collections/accollato-donna): Scopri la nostra collezione di abiti eleganti accollato donna, progettati per offrirti stile e comfort in ogni occasione.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Stivale Donna](https://www.fantasycalzature.com/collections/stivale-donna): Scopri la nostra collezione di stivali donna eleganti, perfetti per ogni occasione. Stile unico e comfort senza compromessi. Acquista ora!
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-26T12:19:41Z
   Total Products: 27
 - [Mocassino Donna](https://www.fantasycalzature.com/collections/mocassino-donna): Scopri la nostra selezione di mocassini donna eleganti. Comfort e stile si uniscono per ogni occasione. Esplora ora la collezione!
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:04Z
   Total Products: 20
 - [Sandalo Donna](https://www.fantasycalzature.com/collections/sandalo-donna): Esplora i nostri sandali donna estivi per un look fresco e alla moda. Comfort e stile in ogni passo, perfetti per la tua estate.
   Updated: 2026-11-13T18:10:15Z
@@ -2572,43 +2548,43 @@
   Updated: 2026-11-13T18:10:15Z
   Total Products: 2
 - [Borsa Donna](https://www.fantasycalzature.com/collections/borsa-donna): Esplora la nostra selezione di borse donna eleganti, perfette per ogni occasione. Scegli il tuo stile e distinguiti con un tocco di classe.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-23T12:18:47Z
   Total Products: 168
 - [Borsa a Mano Donna](https://www.fantasycalzature.com/collections/borsa-a-mano-donna): Esplora le borse a mano da donna eleganti, uniche e raffinate per ogni occasione. Dai un tocco di classe al tuo outfit con i nostri modelli esclusivi.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:14Z
   Total Products: 27
 - [Shopper Donna](https://www.fantasycalzature.com/collections/shopper-donna): Esplora la nostra collezione di shopper donna eleganti. Eleganza e praticità per ogni occasione. Trova il tuo stile unico!
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Shopping Donna](https://www.fantasycalzature.com/collections/shopping-donna): Scopri la selezione di shopping moda donna: outfit trendy e accessori per esprimere il tuo stile personale.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:23Z
   Total Products: 23
 - [Borsa a Spalla Donna](https://www.fantasycalzature.com/collections/borsa-a-spalla-donna): Esplora la nostra selezione di borse a spalla donna eleganti, perfette per ogni occasione. Scegli il tuo modello ideale e completa il tuo look.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-23T12:18:47Z
   Total Products: 55
 - [Zaino Donna](https://www.fantasycalzature.com/collections/zaino-donna): Scopri la nostra selezione di zaini donna eleganti, perfetti per ogni occasione. Trova il design che esprime il tuo stile unico.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:28Z
   Total Products: 16
 - [Tracollina Donna](https://www.fantasycalzature.com/collections/tracollina-donna): Esplora le tracolle donna eleganti per ogni occorrenza. Aggiungi un tocco di classe al tuo outfit con le nostre ultime creazioni.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Borsa a Tracolla Donna](https://www.fantasycalzature.com/collections/borsa-a-tracolla-donna): Scopri la collezione di borse a tracolla donna eleganti per aggiungere un tocco di classe al tuo look quotidiano.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:14Z
   Total Products: 26
 - [Pochette Donna](https://www.fantasycalzature.com/collections/pochette-donna): Esplora la nostra esclusiva collezione di pochette da donna eleganti. Trova il tuo accessorio perfetto e aggiungi un tocco di classe al tuo outfit!
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:06Z
   Total Products: 14
 - [Secchiello Donna](https://www.fantasycalzature.com/collections/secchiello-donna): Scopri la nostra selezione esclusiva di secchielli donna eleganti. Qualità e design unici per ogni occasione.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Accessori Donna](https://www.fantasycalzature.com/collections/accessori-donna): Esplora la nostra selezione di accessori donna eleganti per ogni occasione. Trova il pezzo perfetto per arricchire il tuo stile.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-11-21T19:15:21Z
   Total Products: 38
 - [Cintura Donna](https://www.fantasycalzature.com/collections/cintura-donna): Scopri la nostra collezione di cinture moda donna eleganti. Scegli il design perfetto per elevare il tuo stile e completare il tuo outfit.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Portafoglio Donna](https://www.fantasycalzature.com/collections/portafoglio-donna): Esplora la nostra collezione di portafogli donna eleganti, perfetti per ogni occasione. Design raffinato per il tuo stile quotidiano.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:15:21Z
   Total Products: 37
 - [Cappelli Donna](https://www.fantasycalzature.com/collections/cappelli-donna): Scopri la nostra selezione di cappelli da donna eleganti, perfetti per ogni occasione. Aggiungi classe al tuo outfit con i nostri ultimi modelli.
   Updated: 2026-11-13T18:10:16Z
@@ -2623,16 +2599,16 @@
   Updated: 2026-10-19T08:01:46Z
   Total Products: 0
 - [Scarpe Uomo](https://www.fantasycalzature.com/collections/scarpe-uomo): Scopri le migliori scarpe eleganti e casual uomo per ogni occasione. Stile e comfort ti aspettano nella nostra esclusiva collezione.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-28T12:27:47Z
   Total Products: 68
 - [Sneakers Uomo](https://www.fantasycalzature.com/collections/sneakers-uomo): Scopri le Sneakers Uomo Comfort, perfette per ogni occasione. Combina stile e praticità in un'unica collezione!
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-28T12:27:47Z
   Total Products: 36
 - [Beatles Uomo](https://www.fantasycalzature.com/collections/beatles-uomo): Esplora la moda vintage uomo Beatles, una collezione unica che unisce stile e qualità per veri appassionati di fashion.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:07:07Z
   Total Products: 6
 - [Derby Uomo](https://www.fantasycalzature.com/collections/derby-uomo): Scopri le nostre Scarpe Derby Uomo Eleganti, perfette per ogni occasione. Stile impeccabile e comfort senza pari per il tuo guardaroba.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:06:19Z
   Total Products: 1
 - [Accollato Uomo](https://www.fantasycalzature.com/collections/accollato-uomo): Esplora la nostra elegant men's accollato collection per un look raffinato e moderno. Scopri i must-have per ogni uomo attento allo stile.
   Updated: 2026-11-13T18:10:16Z
@@ -2641,49 +2617,49 @@
   Updated: 2026-11-13T18:10:16Z
   Total Products: 1
 - [Polacchino Uomo](https://www.fantasycalzature.com/collections/polacchino-uomo): Scopri la collezione di polacchino uomo eleganti e casual. Scarpe versatili per ogni occasione, unite comfort e tendenze di moda.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-24T12:18:44Z
   Total Products: 10
 - [Stivaletto Uomo](https://www.fantasycalzature.com/collections/stivaletto-uomo): Esplora la nostra selezione di stivaletto uomo elegante, dove eleganza e comfort si incontrano. Scegli il tuo paio ideale e acquista subito!
   Updated: 2026-11-13T18:10:16Z
   Total Products: 0
 - [Boot Uomo](https://www.fantasycalzature.com/collections/boot-uomo): Acquista stivali uomo di qualità che uniscono stile e comfort. Scopri la nostra collezione di modelli unici e raffinati.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:06:58Z
   Total Products: 5
 - [Pedula Uomo](https://www.fantasycalzature.com/collections/pedula-uomo): Esplora le nostre scarpe pedula uomo avventura, perfette per ogni attività outdoor. Comfort e stile per la tua prossima avventura!
   Updated: 2026-10-19T08:01:46Z
   Total Products: 0
 - [Allacciato Uomo](https://www.fantasycalzature.com/collections/allacciato-uomo): Scopri la nostra selezione di scarpe eleganti allacciato uomo, perfette per ogni occasione speciale e per un look sofisticato. Acquista ora!
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:14:31Z
   Total Products: 6
 - [Pantofole Uomo](https://www.fantasycalzature.com/collections/pantofole-uomo): Scopri le pantofole uomo confortevoli nella nostra collezione. Perfette per chi cerca stile e benessere per i propri piedi.
   Updated: 2026-10-19T08:01:43Z
   Total Products: 0
 - [Borsa Uomo](https://www.fantasycalzature.com/collections/borsa-uomo): Esplora la nostra collezione di borse da uomo eleganti. Design unico e materiali pregiati per ogni occasione.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:15:27Z
   Total Products: 35
 - [Zaino Uomo](https://www.fantasycalzature.com/collections/zaino-uomo): Scopri la nostra selezione di zaini uomo eleganti e pratici, perfetti per ogni stile e necessità. Trova il tuo zaino ideale oggi stesso!
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:15:27Z
   Total Products: 5
 - [Cartella Uomo](https://www.fantasycalzature.com/collections/cartella-uomo): Esplora la nostra gamma di cartelle uomo eleganti, pensate per il professionista moderno che cerca stile e funzionalità.
   Updated: 2026-10-19T08:01:46Z
   Total Products: 0
 - [Borsa a Tracolla Uomo](https://www.fantasycalzature.com/collections/borsa-a-tracolla-uomo): Scopri le borse a tracolla uomo eleganti, perfette per ogni occasione. Trova il tuo accessorio ideale per combinare praticità e stile.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:13:50Z
   Total Products: 1
 - [Pochette Uomo](https://www.fantasycalzature.com/collections/pochette-uomo): Scopri la nostra collezione di pochette uomo eleganti, ideali per aggiungere un tocco di classe al tuo outfit. Esplora ora le nostre opzioni raffinate!
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:13:55Z
   Total Products: 29
 - [Accessori Uomo](https://www.fantasycalzature.com/collections/accessori-uomo): Scopri la nostra collezione di accessori eleganti per uomo, perfetta per ogni occasione e con un tocco di classe.
-  Updated: 2026-11-13T18:10:16Z
+  Updated: 2026-11-21T19:15:19Z
   Total Products: 11
 - [Porta Carte Uomo](https://www.fantasycalzature.com/collections/porta-carte-uomo): Esplora la nostra selezione di porta carte da uomo eleganti, dove fusione di stile e funzionalità si incontrano per soddisfare ogni tua esigenza.
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Portafoglio Uomo](https://www.fantasycalzature.com/collections/portafoglio-uomo): Scopri il nostro portafoglio uomo elegante. Design raffinato e praticità per un accessorio indispensabile. Scegli il tuo stile oggi!
-  Updated: 2026-11-13T18:10:17Z
+  Updated: 2026-11-21T19:15:19Z
   Total Products: 11
 - [Tracolla Uomo](https://www.fantasycalzature.com/collections/tracolla-uomo): Scopri la nostra collezione di tracolla uomo eleganza funzionalità, perfette per chi cerca stile e praticità in ogni momento della giornata.
-  Updated: 2026-11-13T18:10:17Z
+  Updated: 2026-11-21T19:13:50Z
   Total Products: 1
 - [Sciarpe Uomo](https://www.fantasycalzature.com/collections/sciarpe-uomo): Scopri le sciarpe uomo eleganti della nostra collezione. Tessuti pregiati e design esclusivi per un look impeccabile. Scegli il tuo stile oggi!
   Updated: 2026-11-13T18:10:17Z
@@ -2692,13 +2668,13 @@
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Pochette Uomo](https://www.fantasycalzature.com/collections/pochette-uomo-1): Scopri la nostra collezione di pochette uomo elegante, perfette per aggiungere un tocco di classe e stile al tuo look quotidiano.
-  Updated: 2026-11-13T18:10:17Z
+  Updated: 2026-11-21T19:13:55Z
   Total Products: 29
 - [Cinture Uomo](https://www.fantasycalzature.com/collections/cinture-uomo): Scopri la nostra collezione di cinture uomo moda, perfette per ogni outfit e occasione. Scegli il tuo stile unico oggi!
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Scarpe Unisex](https://www.fantasycalzature.com/collections/scarpe-unisex): Scopri la nostra collezione di scarpe unisex alla moda, perfette per ogni occasione e all'insegna del comfort e dello stile.
-  Updated: 2026-11-17T06:30:49Z
+  Updated: 2026-11-21T19:07:45Z
   Total Products: 24
 - [Borsa Unisex](https://www.fantasycalzature.com/collections/borsa-unisex): Scopri la nostra selezione di borse unisex moda, ideali per ogni occasione e per chi ama il comfort senza rinunciare allo stile.
   Updated: 2026-10-19T08:01:43Z
@@ -2707,13 +2683,13 @@
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Ultimate Search - Do not delete](https://www.fantasycalzature.com/collections/ultimate-search-do-not-delete): Scopri il nostro best  items app per trovare i prodotti più venduti con Ultimate Search.
-  Updated: 2026-11-17T06:30:49Z
+  Updated: 2026-11-28T12:27:47Z
   Total Products: 560
 - [Valigie e Trolley](https://www.fantasycalzature.com/collections/valigeria): Scopri la nostra collezione di valigie e trolley da viaggio, perfetti per ogni avventura. Scegli il tuo stile e parti con classe!
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [AI27](https://www.fantasycalzature.com/collections/ai27): Scopri la collezione autunno inverno 2027 di calzature e accessori. Eleganza e comfort per rinnovare il tuo look con stile.
-  Updated: 2026-11-17T06:30:49Z
+  Updated: 2026-11-28T12:27:47Z
   Total Products: 458
 - [BIRKENSTOCK](https://www.fantasycalzature.com/collections/birkenstock): Scopri la nostra collezione di sandali Birkenstock, dove comfort e stile si incontrano per il tuo benessere quotidiano.
   Updated: 2026-11-17T06:30:49Z
@@ -2962,6 +2938,14 @@
     Updated: 2026-11-21T00:04:32Z
     Author: Fantasy
     Tags: abbinare calzature stile, calzature, moda, outfit eleganti, scarpe, scarpe donna, scarpe per ogni occasione, scarpe uomo, stili, tendenze moda
+  - [Manutenzione Quotidiana delle Calzature: Cura Essenziale di Scarpe Uomo e Donna.](https://www.fantasycalzature.com/blogs/calzature/manutenzione-quotidiana-delle-calzature-cura-essenziale-di-scarpe-uomo-e-donna): Manutenzione Quotidiana delle Calzature: Cura Essenziale di Scarpe Uomo e Donna.
+    Updated: 2026-11-24T00:07:35Z
+    Author: Fantasy
+    Tags: accessori calzature, calzature, come mantenere scarpe, consigli per la cura delle scarpe, cura scarpe, manutenzione, pulizia calzature, scarpe, scarpe donna, scarpe uomo
+  - [Le Migliori Calzature Ecologiche per Scarpe Uomo e Donna](https://www.fantasycalzature.com/blogs/calzature/le-migliori-calzature-ecologiche-per-scarpe-uomo-e-donna): Le Migliori Calzature Ecologiche per Scarpe Uomo e Donna
+    Updated: 2026-11-28T00:04:41Z
+    Author: Fantasy
+    Tags: calzature, calzature donna, calzature sostenibili ecologiche, calzature uomo, ecologiche, migliori calzature, scarpe, scarpe donna, scarpe eco-friendly per tutti, scarpe uomo
 - [Accessori Moda](https://www.fantasycalzature.com/blogs/accessori-moda): Esplora le ultime tendenze in fatto di accessori moda: borse, cinture, gioielli e molto altro. Consigli di stile e guide all'acquisto dal team di Fantasy Calzature e Accessori.
   - [Borse Moda Occasioni Trendy: Stili Imperdibili per Te](https://www.fantasycalzature.com/blogs/accessori-moda/borse-moda-ogni-occasione-stili-trendy): Borse Moda Occasioni Trendy: Stili Imperdibili per Te
     Updated: 2026-11-06T11:13:32Z
@@ -3083,6 +3067,10 @@
     Updated: 2026-11-19T00:05:19Z
     Author: Fantasy
     Tags: accessori, borse, dilemma moda, moda, occhiali, soluzioni moda accessori, stili accessori, tendenze moda
+  - [Dive nel Passato: L'evoluzione degli Accessori Bosrae e Vele La lineamenti times](https://www.fantasycalzature.com/blogs/accessori-moda/dive-nel-passato-levoluzione-degli-accessori-bosrae-e-vele-la-lineamenti-times): Dive nel Passato: L'evoluzione degli Accessori Bosrae e Vele La lineamenti times
+    Updated: 2026-11-26T00:04:10Z
+    Author: Fantasy
+    Tags: accessori, accessori vintage, borse, collezioni di moda, evoluzione moda, moda, occhiali, stili, storia degli accessori, tendenze accessori
 
 ## Store Pages
 
@@ -3125,7 +3113,7 @@
 - [A-Z Brand Directory: Discover Top Brands Effortlessly](https://www.fantasycalzature.com/pages/brands-1): .page-width{ max-width: 90%; } .page-content{ max-width: 1000px; } .page-width--narrow{ padding-left: 0; padding-right: 0; } div#sbp::after { conte...
   Updated: 2026-11-06T11:23:50Z
 - [Brand Directory: Scopri le Migliori Marche](https://www.fantasycalzature.com/pages/brands-2): .page-width{ max-width: 90%; } .page-content{ max-width: 1000px; } .page-width--narrow{ padding-left: 0; padding-right: 0; } div#sbp::after { conte...
-  Updated: 2026-11-20T12:10:17Z
+  Updated: 2026-11-25T17:43:17Z
 - [Rivista Online: Scopri le Ultime Novità e Tendenze](https://www.fantasycalzature.com/pages/magazine): 
   Updated: 2026-11-06T11:23:50Z
 - [Diritto Di Recesso: Tutto Quello Che Devi Sapere](https://www.fantasycalzature.com/pages/diritto-di-recesso): 
