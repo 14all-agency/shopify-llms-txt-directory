@@ -10,7 +10,7 @@
 - Contact Email: support@momifiq.com
 - Contact Phone: +1 833-699-9916
 - Address: 16000 Heron Ave, La Mirada, CA 90638, United States
-- Updated At: 2026-11-21T01:04:38.209Z
+- Updated At: 2026-11-29T01:02:03.991Z
 
 ## Products
 
@@ -625,7 +625,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/AMATERASU_13.png?v=1778894949
     Price: $59.90 USD
 - [Maternity Belly Band & Postpartum Wrap - Pregnancy Bump Lift, Adjustable Back Support, Breathable Polyester](https://www.momifiq.com/products/bastet-airy-lift-dual-adjustable-antenatal-support-belt): Looking for a maternity belly band that stays where you put it? The Bastet pregnancy support belt wraps around your hips and sits under the bump, gently lifting and cradling it so the weight feels more evenly carried. A wide under-bump band with a shaped upper edge does the lifting, while the broad back and lumbar panel works in the other direction for posture correction and lower back relief. Putting it on is simple: the band wraps around, the overlapping front flap folds over the bump and fastens with a tab, and a long side extension strap crosses the front. Because the wrap lengths adjust fully, the support stays steady and even at every stage of pregnancy, and the customizable, non-slip fit stays smooth under everyday clothing. The fabric is a ventilated performance polyester weave - light, cloud-soft and breathable, so skin stays cool and dry. Made for expectant mothers, active ones included, and for women in the postpartum months, the Bastet serves as a prenatal support band first and then as a postpartum belly wrap once the baby arrives.
-  Updated: 2026-11-01T08:16:16Z
+  Updated: 2026-11-28T16:58:58Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Belly Bands
   Availability: Available
@@ -1131,8 +1131,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/DEMETER.png?v=1786370736
   Price: $179.90 USD
-- [Pregnancy Pillow with Hole for Belly, Inflatable O-Shaped Maternity Mat, Hip, Pelvis and Waist Support, Massage, Yoga, Air Pump Included](https://www.momifiq.com/products/nike-inflatable-o-shaped-maternity-pillow-pregnancy-support-air-mattress-with-pump-for-sleeping-yoga-relaxation): Gaia is an inflatable pregnancy pillow for expectant mothers: an O-shaped support mat with an opening in the middle that gives your growing belly its own room. Lie face down with your bump in the center, or rest on your side or your back - the raised contours cushion your hips, pelvis, and waist, and the specially elevated abdominal section keeps your body in a comfortable, supported position. The upper end adds a raised rest for your head and arms, with a recess that cradles your face and chest. Inflated it measures 170 x 65 x 22 cm, and the air pump comes in the box with it. Two separate air chambers, each with its own safety valve, let you inflate each section and adjust the air to the support you want. The soft flocked top surface is made of durable, non-adhesive phthalate-free PVC. Easy to deflate and light to carry, this maternity pillow is at home on a rug in the living room or in the nursery, and it comes along for pregnancy yoga and Pilates, massages, sunbathing, beach days, and poolside relaxation. Available in brown, pink, and blue.
-  Updated: 2026-11-01T08:16:20Z
+- [Pregnancy Pillow with Belly Opening, Inflatable O-Shaped Maternity Mat, Hip, Pelvis and Waist Support, Yoga, Air Pump Included](https://www.momifiq.com/products/nike-inflatable-o-shaped-maternity-pillow-pregnancy-support-air-mattress-with-pump-for-sleeping-yoga-relaxation): Gaia is an inflatable pregnancy pillow for expectant mothers: an O-shaped support mat with an opening in the middle that gives your growing belly its own room. Lie face down with your bump in the center, or rest on your side or your back - the raised contours cushion your hips, pelvis, and waist, and the specially elevated abdominal section keeps your body in a comfortable, supported position. The upper end adds a raised rest for your head and arms, with a recess that cradles your face and chest. Inflated it measures 170 x 65 x 22 cm, and the air pump comes in the box with it. Two separate air chambers, each with its own safety valve, let you inflate each section and adjust the air to the support you want. The soft flocked top surface is made of durable, non-adhesive phthalate-free PVC. Easy to deflate and light to carry, this maternity pillow is at home on a rug in the living room or in the nursery, and it comes along for pregnancy yoga and Pilates, massages, sunbathing, beach days, and poolside relaxation. Available in brown, pink, and blue.
+  Updated: 2026-11-25T17:55:31Z
   Vendor: Momifiq
   Product Type: Pillows > Pregnancy Pillows
   Availability: Available
