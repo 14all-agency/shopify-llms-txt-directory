@@ -10,7 +10,7 @@
 - Contact Email: info@lotties.de
 - Contact Phone: +49 9444 97800
 - Address: Gewerbestraße 12, 93354 Siegenburg, Deutschland
-- Updated At: 2026-11-21T00:47:49.823Z
+- Updated At: 2026-11-29T00:43:56.968Z
 
 ## Products
 
@@ -27,8 +27,6 @@
 - [Frottee Ringel Stoff aus Baumwolle](https://www.lotties.de/products/frottee-ringel-stoff-aus-baumwolle): Frottee Stoff im Ringel Design aus farbig gewachsener Baumwolle 1 Stück entspricht einem laufenden Meter Breite: 200cm Material: 100% Baumwolle aus kontrolliert biologischen Anbau Grammatur: 240 Gramm je laufender Meter Hergestellt in Deutschland Material 100 % Baumwolle aus kontrolliert biologischen Anbau Pflegehinweis Maschinenwäsche bei 30°C trocknergeeignet bei niedriger Temperatur (schonend)
   Price: 11,90 € EUR
 - [Beschichteter Caro Stoff aus Baumwolle](https://www.lotties.de/products/beschichteter-caro-stoff-aus-baumwolle): Gewebter Baumwollstoff PU-Beschichtet im Caro Design aus Baumwolle ÖkoTex100 1 Stück entspricht einem laufenden Meter Breite: 145cm Material: 100% Baumwolle mit Polyurethan Beschichtung Grammatur: 210 Gramm je laufender Meter Hergestellt in Deutschland Material 100% Baumwolle mit Polyurethan Beschichtung Pflegehinweis Maschinenwäsche bei 30°C trocknergeeignet bei niedriger Temperatur (schonend)
-  Price: 9,95 € EUR
-- [Feinstrick Interlock mit drei Streifen Baumwolle Stoff](https://www.lotties.de/products/feinstrick-interlock-mit-drei-streifen-baumwolle-stoff): Baumwollstoff feingestrickt Interlock mit drei Streifen aus farbig gewachsener Baumwolle. 1 Stück entspricht einem laufenden Meter Breite: 140cm Material: 100% Baumwolle aus kontrolliert biologischen Anbau Grammatur: 170 Gramm je laufender Meter Hergestellt in Deutschland Material 100 % Baumwolle aus kontrolliert biologischen Anbau Pflegehinweis Maschinenwäsche bei 60°C trocknergeeignet bei niedriger Temperatur (schonend)
   Price: 9,95 € EUR
 - [Gewebter Baumwolle Stoff mit Spielzeug Muster](https://www.lotties.de/products/gewebter-baumwolle-stoff-mit-spielzeug-muster): Glatter Baumwollstoff gewebt mit verspielten Muster 1 Stück entspricht einem laufenden Meter Breite: 140cm Material: 100% Baumwolle aus kontrolliert biologischen Anbau Grammatur: 140 Gramm je laufender Meter Hergestellt in Deutschland Material 100 % Baumwolle aus kontrolliert biologischen Anbau Pflegehinweis Maschinenwäsche bei 60°C trocknergeeignet bei niedriger Temperatur (schonend)
   Price: 9,95 € EUR
