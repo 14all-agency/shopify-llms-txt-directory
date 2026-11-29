@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-05-17T15:18:22Z
 - Contact Email: bliss108love@gmail.com
-- Updated At: 2026-11-21T01:01:28.904Z
+- Updated At: 2026-11-29T01:01:49.111Z
 
 ## Products
 
@@ -92,6 +92,9 @@
     Author: Kip A
   - [The Complete Guide to Light, Energy & Alertness | Kind Lights](https://kindlights.co/blogs/guides/the-complete-guide-to-light-energy-alertness): The Complete Guide to Light, Energy & Alertness | Kind Lights
     Updated: 2026-11-16T09:56:45Z
+    Author: Kip A
+  - [Smart vs. Switch-Controlled Circadian Bulbs](https://kindlights.co/blogs/guides/smart-vs-switch-controlled-circadian-bulbs-what-should-you-choose): Smart vs. Switch-Controlled Circadian Bulbs
+    Updated: 2026-11-26T05:31:40Z
     Author: Kip A
 - [Circadian home](https://kindlights.co/blogs/circadian-home)
   - [Circadian Lighting Benefits for Daily Rhythm](https://kindlights.co/blogs/circadian-home/why-circadian-lighting-matters-key-benefits-explained): Circadian Lighting Benefits for Daily Rhythm
@@ -205,6 +208,10 @@
 
 - [Privacy Policy](https://kindlights.co/policies/privacy-policy)
   Updated: 2026-10-31T19:09:17Z
+- [Shipping Policy](https://kindlights.co/policies/shipping-policy)
+  Updated: 2026-11-25T23:29:02Z
+- [Refund Policy](https://kindlights.co/policies/refund-policy)
+  Updated: 2026-11-25T23:22:18Z
 - [Terms of Service](https://kindlights.co/policies/terms-of-service)
   Updated: 2026-08-19T12:24:58Z
 
