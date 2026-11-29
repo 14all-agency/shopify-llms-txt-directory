@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-19T15:43:14Z
 - Contact Email: shopifyadmin@futureshirts.com
-- Updated At: 2026-11-22T01:03:04.866Z
+- Updated At: 2026-11-29T01:28:42.929Z
 
 ## Products
 
 - [It Ain't The Whiskey Photo Tee](https://store.jakeworthington.com/products/it-aint-the-whiskey-photo-tee): It Ain't The Whiskey Photo Tee in black with front print only.
-  Updated: 2026-11-20T15:00:06Z
+  Updated: 2026-11-24T17:20:02Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Not Available
     Price: $21.00 USD
 - [Straws & Ralls Tee](https://store.jakeworthington.com/products/straws-ralls-tee): Straws & Ralls Tee in heather columbia blue with front print only.
-  Updated: 2026-11-20T15:00:07Z
+  Updated: 2026-11-24T17:20:02Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -53,21 +53,21 @@
     Availability: Available
     Price: $21.00 USD
 - [Cowboy Trucker Hat](https://store.jakeworthington.com/products/cowboy-trucker-hat): Cowboy Trucker Hat in black with embroidery on front and mesh back.
-  Updated: 2026-11-20T15:00:08Z
+  Updated: 2026-11-24T17:20:02Z
   Vendor: Jake Worthington
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWHATHAT.png?v=1788981229
   Price: $24.50 USD
 - [Logo Hat](https://store.jakeworthington.com/products/logo-hat): Jake Worthington Logo Hat in burnt orange with embroidery on front.
-  Updated: 2026-10-29T15:10:42Z
+  Updated: 2026-11-25T01:51:17Z
   Vendor: Jake Worthington
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWORANGELOGOHAT.png?v=1788981307
   Price: $35.00 USD
 - [TONK Tee Jake Worthington Tour Merch](https://store.jakeworthington.com/products/tonk-tee): Jake Worthington TONK Tee in "sand" with front print only. 100% Cotton
-  Updated: 2026-10-22T21:15:49Z
+  Updated: 2026-11-25T15:00:35Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -91,7 +91,7 @@
     Availability: Available
     Price: $35.00 USD
 - [It Ain't The Whiskey Truck Tee Jake Worthington Tour Merch](https://store.jakeworthington.com/products/truck-tee): It Ain't The Whiskey Truck Tee in "gravel" with front print only. This item is a pre-order that will ship mid-October. 100% Cotton
-  Updated: 2026-10-22T21:44:05Z
+  Updated: 2026-11-24T17:20:01Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -115,7 +115,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Texas Photo Tee Jake Worthington Tour Merch](https://store.jakeworthington.com/products/texas-photo-tee): Jake Worthington Texas Photo Tee in "natural" with front print only. This item is a pre-order that will ship mid-October. 100% Cotton
-  Updated: 2026-10-22T21:44:06Z
+  Updated: 2026-11-24T21:38:06Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -139,7 +139,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Horseshoe Hoodie Jake Worthington Tour Merch](https://store.jakeworthington.com/products/horseshoe-hoodie): Jake Worthington Horseshoe Hoodie in black with front and back print.
-  Updated: 2026-10-22T21:15:46Z
+  Updated: 2026-11-24T21:38:08Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -163,14 +163,14 @@
     Availability: Available
     Price: $65.00 USD
 - [Hello Shitty Day Koozie Jake Worthington Tour Merch](https://store.jakeworthington.com/products/hello-shitty-day-koozie): Double sided koozie
-  Updated: 2026-11-20T21:59:16Z
+  Updated: 2026-11-24T17:20:01Z
   Vendor: Jake Worthington
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWKOOZIE-2.png?v=1790273672
   Price: $5.00 USD
 - [SATST Tee](https://store.jakeworthington.com/products/satst-tee): Single at the Same Time Tee in grey with front and back print.
-  Updated: 2026-11-20T15:00:13Z
+  Updated: 2026-11-24T17:20:01Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -194,7 +194,7 @@
     Availability: Not Available
     Price: $21.00 USD
 - [Shitty Day Tee](https://store.jakeworthington.com/products/shitty-day-tee): Shitty Day Tee in heather grey with front and back print.
-  Updated: 2026-11-20T15:00:08Z
+  Updated: 2026-11-25T14:42:05Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -215,35 +215,35 @@
     Availability: Not Available
     Price: $21.00 USD
 - [When I Write The Song - Vinyl (SIGNED)](https://store.jakeworthington.com/products/when-i-write-the-song-vinyl-signed): SIGNED copy of Jake Worthington's "When I Write The Song" on standard black double vinyl.
-  Updated: 2026-11-20T17:54:07Z
+  Updated: 2026-11-25T01:51:16Z
   Vendor: Jake Worthington
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWWIWTSSIGNEDVINYL.png?v=1790710384
   Price: $44.99 USD
 - [When I Write The Song - CD](https://store.jakeworthington.com/products/when-i-write-the-song-cd): Jake Worthington's "When I Write The Song" on standard CD
-  Updated: 2026-10-19T18:14:41Z
+  Updated: 2026-11-24T17:20:00Z
   Vendor: Jake Worthington
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWWIWTSCD.png?v=1790710494
   Price: $13.98 USD
 - [Shitty Day Koozie](https://store.jakeworthington.com/products/shitty-day-koozie): Black Shitty Day Koozie
-  Updated: 2026-11-20T16:54:27Z
+  Updated: 2026-11-25T01:51:17Z
   Vendor: Jake Worthington
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWSHITTYKOOZIE.png?v=1790710535
   Price: $3.50 USD
 - [TONK Koozie](https://store.jakeworthington.com/products/tonk-koozie): Black TONK Koozie
-  Updated: 2026-11-20T15:00:09Z
+  Updated: 2026-11-25T15:00:36Z
   Vendor: Jake Worthington
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWTONKKOOZIE.png?v=1790710602
   Price: $3.50 USD
 - [TONK Tee](https://store.jakeworthington.com/products/tonk-tee-black): OG TONK Tee in black with front print only.
-  Updated: 2026-11-20T17:54:09Z
+  Updated: 2026-11-25T15:00:32Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -264,7 +264,7 @@
     Availability: Available
     Price: $21.00 USD
 - [Stamp Tee Jake Worthington](https://store.jakeworthington.com/products/stamp-tee): Texas Stamp Tee in black with front print.
-  Updated: 2026-11-20T15:00:10Z
+  Updated: 2026-11-24T17:20:00Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -285,7 +285,7 @@
     Availability: Available
     Price: $21.00 USD
 - [Intent to Tonk Jake Worthington Tour Tee](https://store.jakeworthington.com/products/intent-to-tonk-tour-tee): Intent To Tonk Tour Tee in black with front and back print.
-  Updated: 2026-11-20T16:45:46Z
+  Updated: 2026-11-24T21:38:06Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -306,7 +306,7 @@
     Availability: Not Available
     Price: $21.00 USD
 - [Jake Worthington Album Tour Tee](https://store.jakeworthington.com/products/album-tee): Jake Worthington Album Tour Tee in black with front and back print.
-  Updated: 2026-11-20T16:44:06Z
+  Updated: 2026-11-24T17:19:59Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -327,7 +327,7 @@
     Availability: Available
     Price: $21.00 USD
 - [Jake Worthington Texas Tee](https://store.jakeworthington.com/products/texas-tee): Jake Worthington Texas Tee in black with front print.
-  Updated: 2026-11-20T15:00:12Z
+  Updated: 2026-11-24T17:19:59Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -351,34 +351,34 @@
 ## Collections
 
 - [Home page](https://store.jakeworthington.com/collections/frontpage)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 22
 - [Apparel](https://store.jakeworthington.com/collections/apparel)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 13
 - [Accessories](https://store.jakeworthington.com/collections/accessories)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 6
 - [Hats](https://store.jakeworthington.com/collections/hats)
-  Updated: 2026-11-20T15:00:09Z
+  Updated: 2026-11-25T12:16:18Z
   Total Products: 3
 - [Music](https://store.jakeworthington.com/collections/music)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-25T12:16:18Z
   Total Products: 3
 - [All](https://store.jakeworthington.com/collections/all)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 21
 - [Tour Collection](https://store.jakeworthington.com/collections/tour-collection)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 6
 - [Archive Collection](https://store.jakeworthington.com/collections/archive-collection)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 12
 - [The Archive](https://store.jakeworthington.com/collections/the-archive)
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 13
 - [EG All Products - DO NOT EDIT](https://store.jakeworthington.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-11-21T12:14:45Z
+  Updated: 2026-11-26T12:16:05Z
   Total Products: 22
 
 ## Store Pages
