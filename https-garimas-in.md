@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-10-06T05:57:22Z
 - Contact Email: hello@garimas.com
-- Updated At: 2026-11-22T00:45:55.388Z
+- Updated At: 2026-11-29T00:57:15.115Z
 
 ## Products
 
@@ -246,13 +246,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250515_125948.jpg?v=1791478865
   Price: ₹1,499.00 INR
-- [Silver Plated Aqua Purple American Diamond Necklace Set | GARIMAS](https://garimas.in/products/silver-plated-aqua-purple-stone-american-diamond-necklace-sets): Shop a silver plated necklace set with aqua purple stones and American diamond detailing at GARIMAS. A coordinated option for parties and festive wear.
-  Updated: 2026-11-10T04:26:02Z
-  Vendor: GARIMAS
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Screenshot_2026-11-09_at_9.52.15_PM.png?v=1794241506
-  Price: ₹1,499.00 INR
 - [Silver Plated Aqua Yellow American Diamond Necklace Set | GARIMAS](https://garimas.in/products/silver-plated-aqua-yellow-stone-american-diamond-necklace-sets): Discover a silver plated American diamond necklace set with aqua yellow stones at GARIMAS. Complete celebration outfits with coordinated jewellery.
   Updated: 2026-11-06T14:09:46Z
   Vendor: GARIMAS
@@ -296,7 +289,7 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/41367-1-1-scaled.png?v=1791478885
   Price: ₹249.00 INR
 - [Pink Geometric Crystal Drop Earrings for Women | GARIMAS](https://garimas.in/products/pink-crystal-geometric-drop-earrings-for-women): Shop pink crystal geometric drop earrings for women at GARIMAS. Sparkling stones and gold-tone accents add a polished touch to party wear and festive looks.
-  Updated: 2026-11-09T17:18:31Z
+  Updated: 2026-11-24T06:58:57Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
@@ -732,7 +725,7 @@
 ## Collections
 
 - [Best Seller](https://garimas.in/collections/best-seller): Shop best- jewellery and fashion accessories at GARIMAS. Discover popular earrings, necklace sets, bracelets and thoughtful gifts for every occasion.
-  Updated: 2026-11-07T05:08:14Z
+  Updated: 2026-11-23T05:05:35Z
   Total Products: 18
 - [Bracelets](https://garimas.in/collections/bracelets): Explore stylish bracelets at Garimas, from everyday beaded designs to charming accessories. Find versatile pieces to layer, gift and wear your way.
   Updated: 2026-11-13T05:03:53Z
@@ -744,10 +737,10 @@
   Updated: 2026-11-05T16:48:20Z
   Total Products: 5
 - [Necklace Sets](https://garimas.in/collections/necklace-sets-garimas): Shop necklace sets at GARIMAS, from American diamond designs to colourful pendant sets. Discover coordinated jewellery for parties, festive looks and gifting.
-  Updated: 2026-11-07T05:10:25Z
+  Updated: 2026-11-23T05:08:01Z
   Total Products: 23
 - [New Arrivals](https://garimas.in/collections/new-arrivals): Shop new arrivals at GARIMAS and discover fresh earrings, necklace sets and fashion accessories. Explore new styles for everyday outfits, festive occasions and gifting.
-  Updated: 2026-11-13T05:07:00Z
+  Updated: 2026-11-23T05:07:14Z
   Total Products: 18
 - [Pendants](https://garimas.in/collections/pendants): Shop pendant sets at GARIMAS, including colourful stone and crystal designs with matching chains. Explore jewellery for parties, gifting and special occasions.
   Updated: 2026-11-06T12:16:36Z
@@ -833,6 +826,15 @@
     Author: GARIMAS
   - [Enhance Your Girl's Wardrobe With GARIMAS Rose Gold Plated Necklace Sets Perfect for Girls Fashion and Jewellery Collections](https://garimas.in/blogs/news/enhance-your-girls-wardrobe-with-garimas-rose-gold-plated-necklace-sets-perfect-for-girls-fashion-and-jewellery-collections): Enhance Your Girl's Wardrobe With GARIMAS Rose Gold Plated Necklace Sets Perfect for Girls Fashion and Jewellery Collections
     Updated: 2026-11-21T17:00:34Z
+    Author: GARIMAS
+  - [Blush Pink Geometric Drop Earrings: Elevate Kids Fashion and Girls Jewellery with GARIMAS](https://garimas.in/blogs/news/blush-pink-geometric-drop-earrings-elevate-kids-fashion-and-girls-jewellery-with-garimas): Blush Pink Geometric Drop Earrings: Elevate Kids Fashion and Girls Jewellery with GARIMAS
+    Updated: 2026-11-24T17:00:57Z
+    Author: GARIMAS
+  - [Exploring GARIMAS Smoky Yellow Pendant Set and CZ Earrings An Afforable Choice in Girls Fashion and Kids Jewellery](https://garimas.in/blogs/news/exploring-garimas-smoky-yellow-pendant-set-and-cz-earrings-an-afforable-choice-in-girls-fashion-and-kids-jewellery): Exploring GARIMAS Smoky Yellow Pendant Set and CZ Earrings An Afforable Choice in Girls Fashion and Kids Jewellery
+    Updated: 2026-11-26T17:00:35Z
+    Author: GARIMAS
+  - [GARIMAS Girls Fashion Must-Have: Red Quilted Silicone Handbag with Fur Handle for Kids Fashion](https://garimas.in/blogs/news/garimas-girls-fashion-must-have-red-quilted-silicone-handbag-with-fur-handle-for-kids-fashion): GARIMAS Girls Fashion Must-Have: Red Quilted Silicone Handbag with Fur Handle for Kids Fashion
+    Updated: 2026-11-28T17:00:48Z
     Author: GARIMAS
 
 ## Store Pages
