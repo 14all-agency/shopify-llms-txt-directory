@@ -6,7 +6,7 @@
 - Timezone: Asia/Shanghai
 - Created At: 2025-07-29T03:01:42Z
 - Contact Email: service@kaayee.com
-- Updated At: 2026-11-22T01:01:44.802Z
+- Updated At: 2026-11-29T01:21:54.253Z
 
 ## Products
 
@@ -25,21 +25,21 @@
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/flower-house-book-nook-kit-kaayee-puzzle-9802323.png?v=1768949646
   Price: $46.00 USD
 - [Fried Egg Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-fried-egg): Shop Fried Egg Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-19T08:56:06Z
+  Updated: 2026-11-28T22:15:53Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/fried-egg-wooden-jigsaw-puzzle-kaayee-puzzle-4028671.jpg?v=1760512227
   Price: $15.99 USD
 - [Sandwich Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-sandwich): Shop Sandwich Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-22T00:32:15Z
+  Updated: 2026-11-25T03:18:52Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/sandwich-wooden-jigsaw-puzzle-kaayee-puzzle-9692182.jpg?v=1760512227
   Price: $15.99 USD
 - [Hamburger Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-hamburger): Shop Hamburger Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-15T19:37:22Z
+  Updated: 2026-11-28T23:45:06Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -57,14 +57,14 @@
     Availability: Available
     Price: $49.99 USD
 - [Popcorn Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-popcorn): Shop Popcorn Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:18Z
+  Updated: 2026-11-25T03:18:52Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/popcorn-wooden-jigsaw-puzzle-kaayee-puzzle-3362447.jpg?v=1760512227
   Price: $15.99 USD
 - [Fried Chicken Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-fried-chicken): Shop Fried Chicken Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:18Z
+  Updated: 2026-11-28T22:15:56Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -85,49 +85,49 @@
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/chocolate-donut-wooden-jigsaw-puzzle-kaayee-puzzle-9214553.jpg?v=1760512227
   Price: $15.99 USD
 - [Hotdog Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-hotdog): Shop Hotdog Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:17Z
+  Updated: 2026-11-27T19:09:35Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/hotdog-wooden-jigsaw-puzzle-kaayee-puzzle-9572180.jpg?v=1760512228
   Price: $15.99 USD
 - [Fruit Pie Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-fruit-pie): Shop Fruit Pie Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-22T00:32:16Z
+  Updated: 2026-11-27T07:33:41Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/fruit-pie-wooden-jigsaw-puzzle-kaayee-puzzle-9512394.jpg?v=1760512227
   Price: $15.99 USD
 - [Gummy Bear Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-gummy-bear): Shop Gummy Bear Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:16Z
+  Updated: 2026-11-25T03:18:54Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/gummy-bear-wooden-jigsaw-puzzle-kaayee-puzzle-5911212.jpg?v=1760512227
   Price: $15.99 USD
 - [Ice Cream Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-ice-cream): Shop Ice Cream Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:16Z
+  Updated: 2026-11-25T03:18:54Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/ice-cream-wooden-jigsaw-puzzle-kaayee-puzzle-4855204.jpg?v=1760512226
   Price: $15.99 USD
 - [Pizza Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-pizza): Shop Pizza Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-22T00:32:15Z
+  Updated: 2026-11-25T03:18:54Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/pizza-wooden-jigsaw-puzzle-kaayee-puzzle-4959718.jpg?v=1760512227
   Price: $15.99 USD
 - [Doughnut Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-doughnut): Shop Doughnut Wooden Jigsaw Puzzle for only $15.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:15Z
+  Updated: 2026-11-25T05:12:06Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/doughnut-wooden-jigsaw-puzzle-kaayee-puzzle-9355731.jpg?v=1760512226
   Price: $15.99 USD
 - [Lovely Cat Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-lovely-cat): Shop Lovely Cat Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-15T08:11:32Z
+  Updated: 2026-11-27T08:34:37Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -145,7 +145,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/lovely-cat-wooden-jigsaw-puzzle-kaayee-puzzle-4174856.jpg?v=1760512099
     Price: $32.99 USD
 - [Underwater World Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-underwater-world): Shop Underwater World Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-15T08:11:36Z
+  Updated: 2026-11-25T03:18:56Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -181,7 +181,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/datura-flower-wooden-jigsaw-puzzle-kaayee-puzzle-7368390.jpg?v=1760512098
     Price: $32.99 USD
 - [Wise Owl Wooden Jigsaw Puzzle](https://kaayee.com/products/wise-owl-wooden-jigsaw-puzzle): The wise owl is an iconic symbol of wisdom and knowledge. With its large, round eyes and serene demeanor, it captivates the imagination and invokes a sense of reverence. Renowned for their keen senses, these nocturnal creatures possess an extraordinary ability to observe and comprehend the world around them.
-  Updated: 2026-11-15T08:11:36Z
+  Updated: 2026-11-28T22:03:07Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -203,7 +203,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/wise-owl-2-wooden-jigsaw-puzzle-kaayee-puzzle-7277173.jpg?v=1760512098
     Price: $49.99 USD
 - [Parent child Whale Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-parent-child-whale): Shop Parent child Whale Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-20T01:57:16Z
+  Updated: 2026-11-28T05:55:08Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -221,7 +221,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/parent-child-whale-wooden-jigsaw-puzzle-kaayee-puzzle-9916900.jpg?v=1760512098
     Price: $32.99 USD
 - [Charming Peacock Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-charming-peacock): Shop Charming Peacock Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-01T06:11:59Z
+  Updated: 2026-11-27T08:34:36Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -239,7 +239,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/charming-peacock-wooden-jigsaw-puzzle-kaayee-puzzle-9159572.jpg?v=1760512097
     Price: $39.99 USD
 - [Lovely Panda Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-lovely-panda): Shop Lovely Panda Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-19T00:43:36Z
+  Updated: 2026-11-25T22:56:47Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -257,7 +257,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/lovely-panda-wooden-jigsaw-puzzle-kaayee-puzzle-5458095.jpg?v=1760512096
     Price: $32.99 USD
 - [Shiny Horse Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-shiny-horse): Shop Shiny Horse Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-02T22:33:21Z
+  Updated: 2026-11-25T03:18:58Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -275,7 +275,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/shiny-horse-wooden-jigsaw-puzzle-kaayee-puzzle-6737971.jpg?v=1760512096
     Price: $32.99 USD
 - [Tough Tiger Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-tough-tiger): Shop Tough Tiger Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-17T19:18:20Z
+  Updated: 2026-11-26T09:22:17Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -293,7 +293,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/tough-tiger-wooden-jigsaw-puzzle-kaayee-puzzle-3275262.jpg?v=1760512096
     Price: $32.99 USD
 - [Rock T Rex Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-rock-t-rex): Shop Rock T Rex Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-29T01:15:17Z
+  Updated: 2026-11-25T03:18:58Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -329,7 +329,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/eternal-embrace-wooden-jigsaw-puzzle-kaayee-puzzle-8954565.jpg?v=1760512095
     Price: $32.99 USD
 - [Majestic Cock Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-majestic-cock): Shop Majestic Cock Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-30T12:05:26Z
+  Updated: 2026-11-25T05:24:52Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -347,7 +347,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/majestic-cock-wooden-jigsaw-puzzle-kaayee-puzzle-8845539.jpg?v=1760512095
     Price: $32.99 USD
 - [Leisure Turtle Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-leisure-turtle): Shop Leisure Turtle Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-18T08:38:05Z
+  Updated: 2026-11-25T03:18:59Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -365,7 +365,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/leisure-turtle-wooden-jigsaw-puzzle-kaayee-puzzle-3462873.jpg?v=1760512094
     Price: $39.99 USD
 - [Sea Octopus Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-sea-octopus): Shop Sea Octopus Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-19T19:00:06Z
+  Updated: 2026-11-25T03:19:00Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -383,7 +383,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/sea-octopus-wooden-jigsaw-puzzle-kaayee-puzzle-3303410.jpg?v=1760512094
     Price: $32.99 USD
 - [Majestic Wolf Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-majestic-wolf): Shop Majestic Wolf Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-18T01:45:47Z
+  Updated: 2026-11-25T03:19:00Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -401,7 +401,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/majestic-wolf-wooden-jigsaw-puzzle-kaayee-puzzle-7522091.jpg?v=1760512094
     Price: $32.99 USD
 - [Wonderful Animals Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-wonderful-animals): Shop Wonderful Animals Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-21T04:39:26Z
+  Updated: 2026-11-28T17:07:18Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -419,7 +419,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/wonderful-animals-wooden-jigsaw-puzzle-kaayee-puzzle-6786775.jpg?v=1760512095
     Price: $39.99 USD
 - [Lovely Parrot Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-lovely-parrot): Shop Lovely Parrot Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-20T11:38:07Z
+  Updated: 2026-11-28T22:15:52Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -437,7 +437,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/lovely-parrot-wooden-jigsaw-puzzle-kaayee-puzzle-2823208.jpg?v=1760512093
     Price: $32.99 USD
 - [Mandala 4 Wooden Jigsaw Puzzle](https://kaayee.com/products/mandala-4-wooden-jigsaw-puzzle): Mandala pattern is a geometric design that is rich in symbolism and spirituality. Derived from the ancient Sanskrit word meaning "circle," the intricate patterns of a Mandala represent the universe and unity. It typically starts from a central point and extends outward, forming intricate layers of geometric shapes, lines, and colors. Often, mandalas are symmetrical, creating a sense of balance and harmony. These patterns have a deep spiritual significance in various cultures, aiding in focus and relaxation.
-  Updated: 2026-11-10T20:12:16Z
+  Updated: 2026-11-25T03:19:01Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -455,7 +455,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/mandala-4-wooden-jigsaw-puzzle-kaayee-puzzle-5306343.jpg?v=1760512092
     Price: $32.99 USD
 - [Colorful Chameleon Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-colorful-chameleon): Shop Colorful Chameleon Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:10Z
+  Updated: 2026-11-25T03:19:02Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -463,17 +463,17 @@
   - [🧩 Small - Pocket Escape](https://kaayee.com/products/wooden-jigsaw-puzzle-colorful-chameleon?variant=47025956454638)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/colorful-chameleon-wooden-jigsaw-puzzle-kaayee-puzzle-8427078.jpg?v=1760511955
-    Price: $19.99 USD
+    Price: $16.99 USD
   - [⭐ Medium - Fan Favorite](https://kaayee.com/products/wooden-jigsaw-puzzle-colorful-chameleon?variant=47025956487406)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/colorful-chameleon-wooden-jigsaw-puzzle-kaayee-puzzle-8427078.jpg?v=1760511955
-    Price: $29.99 USD
+    Price: $24.99 USD
   - [🎨 Large - Gallery Choice](https://kaayee.com/products/wooden-jigsaw-puzzle-colorful-chameleon?variant=47025956520174)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/colorful-chameleon-wooden-jigsaw-puzzle-kaayee-puzzle-8427078.jpg?v=1760511955
-    Price: $39.99 USD
+    Price: $32.99 USD
 - [Smart Hedgehog Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-smart-hedgehog): Shop Smart Hedgehog Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-09T21:10:56Z
+  Updated: 2026-11-25T03:19:02Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -491,7 +491,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/smart-hedgehog-wooden-jigsaw-puzzle-kaayee-puzzle-6789193.jpg?v=1760511955
     Price: $32.99 USD
 - [Cute Puppy Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-cute-puppy): Shop Cute Puppy Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-01T06:11:59Z
+  Updated: 2026-11-25T03:19:02Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -499,17 +499,17 @@
   - [🧩 Small - Pocket Escape](https://kaayee.com/products/wooden-jigsaw-puzzle-cute-puppy?variant=47025957011694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/cute-puppy-wooden-jigsaw-puzzle-kaayee-puzzle-6493669.jpg?v=1760511954
-    Price: $19.99 USD
+    Price: $16.99 USD
   - [⭐ Medium - Fan Favorite](https://kaayee.com/products/wooden-jigsaw-puzzle-cute-puppy?variant=47025957044462)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/cute-puppy-wooden-jigsaw-puzzle-kaayee-puzzle-6493669.jpg?v=1760511954
-    Price: $29.99 USD
+    Price: $24.99 USD
   - [🎨 Large - Gallery Choice](https://kaayee.com/products/wooden-jigsaw-puzzle-cute-puppy?variant=47025957077230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/cute-puppy-wooden-jigsaw-puzzle-kaayee-puzzle-6493669.jpg?v=1760511954
-    Price: $39.99 USD
+    Price: $32.99 USD
 - [The Giraffe Family Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-the-giraffe-family): Shop The Giraffe Family Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-18T04:31:11Z
+  Updated: 2026-11-25T03:19:03Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -545,7 +545,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/the-deer-family-wooden-jigsaw-puzzle-kaayee-puzzle-3442060.jpg?v=1760511953
     Price: $32.99 USD
 - [Rock Cat Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-rock-cat): Shop Rock Cat Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:08Z
+  Updated: 2026-11-25T03:19:03Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -581,7 +581,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/happy-cute-pet-wooden-jigsaw-puzzle-kaayee-puzzle-9143148.jpg?v=1760511947
     Price: $32.99 USD
 - [Cute Rabbit Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-cute-rabbit): Shop Cute Rabbit Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-12T07:31:36Z
+  Updated: 2026-11-25T03:19:03Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -599,7 +599,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/cute-rabbit-wooden-jigsaw-puzzle-kaayee-puzzle-4082157.jpg?v=1760511946
     Price: $39.99 USD
 - [Fantasy World Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-fantasy-world): Shop Fantasy World Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:07Z
+  Updated: 2026-11-25T03:19:04Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -617,7 +617,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/fantasy-world-wooden-jigsaw-puzzle-kaayee-puzzle-6036211.jpg?v=1760511946
     Price: $32.99 USD
 - [Twilight Divine Tree Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/twilight-divine-tree): Shop Twilight Divine Tree Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-20T06:35:58Z
+  Updated: 2026-11-25T03:19:04Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -635,7 +635,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/twilight-divine-tree-wooden-jigsaw-puzzle-kaayee-puzzle-2220722.jpg?v=1760511936
     Price: $39.99 USD
 - [Sunlit Ocean Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-sunlit-ocean): Shop Sunlit Ocean Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-21T04:39:26Z
+  Updated: 2026-11-27T11:47:08Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -671,7 +671,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/flapping-butterfly-wooden-jigsaw-puzzle-kaayee-puzzle-7243439.jpg?v=1760511935
     Price: $32.99 USD
 - [Cute Corgi Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-cute-corgi): Shop Cute Corgi Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-01T01:59:57Z
+  Updated: 2026-11-25T03:19:05Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -689,7 +689,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/cute-corgi-wooden-jigsaw-puzzle-kaayee-puzzle-3105329.jpg?v=1760511935
     Price: $39.99 USD
 - [Raptor Riders Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-raptor-riders): Shop Raptor Riders Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:05Z
+  Updated: 2026-11-25T03:19:05Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -707,7 +707,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/raptor-riders-wooden-jigsaw-puzzle-kaayee-puzzle-7264118.jpg?v=1760511802
     Price: $32.99 USD
 - [Deep sea Octopus Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-deep-sea-octopus): Shop Deep sea Octopus Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:05Z
+  Updated: 2026-11-25T03:19:06Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -725,7 +725,7 @@
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/deep-sea-octopus-wooden-jigsaw-puzzle-kaayee-puzzle-9913762.jpg?v=1760511802
     Price: $39.99 USD
 - [Resolute Lion Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wooden-jigsaw-puzzle-resolute-lion): Shop Resolute Lion Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:05Z
+  Updated: 2026-11-26T15:35:53Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1202,7 +1202,7 @@
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/colorful-christmas-book-nook-kit-kaayee-puzzle-4842692.png?v=1768949047
   Price: $46.00 USD
 - [Scratching Cat Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/scratching-cat-wooden-jigsaw-puzzle): Shop Scratching Cat Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-14T12:42:46Z
+  Updated: 2026-11-25T03:19:06Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1217,7 +1217,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Starlight Plants Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/starlight-plants-wooden-jigsaw-puzzle): Shop Starlight Plants Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:01Z
+  Updated: 2026-11-27T21:01:17Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1239,7 +1239,7 @@
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/night-light-battery-case-kaayee-puzzle-4432016.webp?v=1761394439
   Price: $10.00 USD
 - [Mountain View Eagle Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/mountain-view-eagle-wooden-jigsaw-puzzle): Shop Mountain View Eagle Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-28T01:35:01Z
+  Updated: 2026-11-25T06:50:27Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1254,7 +1254,7 @@
     Availability: Available
     Price: $39.99 USD
 - [The Tiger Family Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/the-tiger-family-wooden-jigsaw-puzzle): Shop The Tiger Family Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-01T06:11:56Z
+  Updated: 2026-11-27T20:15:13Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1269,7 +1269,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Money loves me Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/money-loves-me-wooden-jigsaw-puzzle): Shop Money loves me Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-20T12:26:05Z
+  Updated: 2026-11-25T06:50:28Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1284,7 +1284,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Best Mom Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/best-mom-wooden-jigsaw-puzzle): Shop Best Mom Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-03T21:37:26Z
+  Updated: 2026-11-25T06:50:28Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1299,37 +1299,37 @@
     Availability: Available
     Price: $39.99 USD
 - [Coin Art Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/coin-art-wooden-jigsaw-puzzle): Shop Coin Art Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-30T18:26:18Z
+  Updated: 2026-11-25T06:53:43Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/coin-art-wooden-jigsaw-puzzle-kaayee-puzzle-8953477.jpg?v=1761742203
   - [🧩 Small - Pocket Escape](https://kaayee.com/products/coin-art-wooden-jigsaw-puzzle?variant=47129617826030)
     Availability: Available
-    Price: $19.99 USD
+    Price: $16.99 USD
   - [⭐ Medium - Fan Favorite](https://kaayee.com/products/coin-art-wooden-jigsaw-puzzle?variant=47129617858798)
     Availability: Available
-    Price: $29.99 USD
+    Price: $24.99 USD
   - [🎨 Large - Gallery Choice](https://kaayee.com/products/coin-art-wooden-jigsaw-puzzle?variant=47129617891566)
     Availability: Available
-    Price: $39.99 USD
+    Price: $32.99 USD
 - [Wave Voyager Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/wave-voyager-wooden-jigsaw-puzzle): Shop Wave Voyager Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-30T18:28:05Z
+  Updated: 2026-11-25T06:53:44Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/wave-voyager-wooden-jigsaw-puzzle-kaayee-puzzle-9940387.jpg?v=1761742201
   - [🧩 Small - Pocket Escape](https://kaayee.com/products/wave-voyager-wooden-jigsaw-puzzle?variant=47129959203054)
     Availability: Available
-    Price: $19.99 USD
+    Price: $16.99 USD
   - [⭐ Medium - Fan Favorite](https://kaayee.com/products/wave-voyager-wooden-jigsaw-puzzle?variant=47129959235822)
     Availability: Available
-    Price: $29.99 USD
+    Price: $24.99 USD
   - [🎨 Large - Gallery Choice](https://kaayee.com/products/wave-voyager-wooden-jigsaw-puzzle?variant=47129959268590)
     Availability: Available
-    Price: $39.99 USD
+    Price: $32.99 USD
 - [Santa Kitty Wooden Jigsaw Puzzle - KAAYEE Puzzle](https://kaayee.com/products/santa-kitty-wooden-jigsaw-puzzle): Shop Santa Kitty Wooden Jigsaw Puzzle for only $19.99 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-11-21T16:26:52Z
+  Updated: 2026-11-25T06:50:29Z
   Vendor: KAAYEE
   Product Type: wooden jigsaw puzzle
   Availability: Available
@@ -1824,125 +1824,64 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/colorful-maine-coon-night-light-kaayee-puzzle-5857736.webp?v=1762424436
     Price: $36.00 USD
-- [Pink Jungle Wooden Night Light Kit - KAAYEE Puzzle](https://kaayee.com/products/pink-jungle-night-light): Shop Pink Jungle Wooden Night Light Kit for only $32.00 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-21T09:11:30Z
-  Vendor: KAAYEE
-  Product Type: 3D puzzle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/pink-jungle-night-light-kaayee-puzzle-4291712.webp?v=1762424435
-  - [Night Light only](https://kaayee.com/products/pink-jungle-night-light?variant=47265120289006)
-    Availability: Available
-    Price: $32.00 USD
-  - [Night Light + Battery Case](https://kaayee.com/products/pink-jungle-night-light?variant=47265120321774)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/pink-jungle-night-light-kaayee-puzzle-7272203.webp?v=1762424436
-    Price: $36.00 USD
-- [Company Wooden Night Light Kit - KAAYEE Puzzle](https://kaayee.com/products/company-night-light): Shop Company Wooden Night Light Kit for only $32.00 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-30T17:30:54Z
-  Vendor: KAAYEE
-  Product Type: 3D puzzle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/company-night-light-kaayee-puzzle-9030043.jpg?v=1762424435
-  - [Night Light only](https://kaayee.com/products/company-night-light?variant=47265079460078)
-    Availability: Available
-    Price: $32.00 USD
-  - [Night Light + Battery Case](https://kaayee.com/products/company-night-light?variant=47265079492846)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/company-night-light-kaayee-puzzle-7943578.jpg?v=1762424436
-    Price: $36.00 USD
-- [Snow Mountain Cabin Wooden Night Light Kit - KAAYEE Puzzle](https://kaayee.com/products/snow-mountain-cabin-night-light): Shop Snow Mountain Cabin Wooden Night Light Kit for only $32.00 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-30T18:30:02Z
-  Vendor: KAAYEE
-  Product Type: 3D puzzle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/snow-mountain-cabin-night-light-kaayee-puzzle-4563152.jpg?v=1762424435
-  - [Night Light only](https://kaayee.com/products/snow-mountain-cabin-night-light?variant=47264984334574)
-    Availability: Available
-    Price: $32.00 USD
-  - [Night Light + Battery Case](https://kaayee.com/products/snow-mountain-cabin-night-light?variant=47264984367342)
-    Availability: Available
-    Price: $36.00 USD
-- [The Statue of Liberty Wooden Night Light Kit - KAAYEE Puzzle](https://kaayee.com/products/the-statue-of-liberty-night-light): Shop The Statue of Liberty Wooden Night Light Kit for only $32.00 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-30T18:23:37Z
-  Vendor: KAAYEE
-  Product Type: 3D puzzle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/the-statue-of-liberty-night-light-kaayee-puzzle-6012966.png?v=1762424435
-  - [Night Light only](https://kaayee.com/products/the-statue-of-liberty-night-light?variant=47264938459374)
-    Availability: Available
-    Price: $32.00 USD
-  - [Night Light + Battery Case](https://kaayee.com/products/the-statue-of-liberty-night-light?variant=47264938492142)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/the-statue-of-liberty-night-light-kaayee-puzzle-5307145.png?v=1762424435
-    Price: $36.00 USD
-- [Forest Fantasy Wolf Wooden Night Light Kit - KAAYEE Puzzle](https://kaayee.com/products/forest-fantasy-wolf-night-light): Shop Forest Fantasy Wolf Wooden Night Light Kit for only $32.00 at KAAYEE Puzzle! Free Shipping worldwide.
-  Updated: 2026-10-30T17:37:37Z
-  Vendor: KAAYEE
-  Product Type: 3D puzzle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/forest-fantasy-wolf-night-light-kaayee-puzzle-2122681.jpg?v=1762424434
-  - [Night Light only](https://kaayee.com/products/forest-fantasy-wolf-night-light?variant=47264506740974)
-    Availability: Available
-    Price: $32.00 USD
-  - [Night Light + Battery Case](https://kaayee.com/products/forest-fantasy-wolf-night-light?variant=47264506773742)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0765/3205/6302/files/forest-fantasy-wolf-night-light-kaayee-puzzle-6152953.webp?v=1762424435
-    Price: $36.00 USD
-[List Continued](https://kaayee.com/a/llms-agent/llms.txt?shop=kaayeewood.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MDIwNjMyMDA2ODk0LCJsYXN0X3ZhbHVlIjoiOTAyMDYzMjAwNjg5NCJ9)
+[List Continued](https://kaayee.com/a/llms-agent/llms.txt?shop=kaayeewood.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MDIwNjMxODEwMjg2LCJsYXN0X3ZhbHVlIjoiOTAyMDYzMTgxMDI4NiJ9)
 
 ## Collections
 
 - [Book Nook Kit](https://kaayee.com/collections/diy-book-nook-kit): DIY Book Nook Kits – Creative 3D Puzzles for Your Bookshelf. Original design. Fast delivery. Free worldwide shipping.
-  Updated: 2026-11-19T12:21:09Z
+  Updated: 2026-11-28T04:51:13Z
   Total Products: 35
 - [Clock Kit](https://kaayee.com/collections/clock): DIY Wooden Clock Kits – Build Time with Precision & Style. Original design. Fast delivery. Free worldwide shipping.
-  Updated: 2026-11-17T12:21:57Z
+  Updated: 2026-11-28T05:07:17Z
   Total Products: 26
 - [DIY 3D Puzzle Kits](https://kaayee.com/collections/3d-puzzle): DIY 3D Puzzle Kits – Build, Create, and Display. Original design. Fast delivery. Free worldwide shipping.
-  Updated: 2026-11-19T12:21:09Z
+  Updated: 2026-11-28T05:07:08Z
   Total Products: 185
 - [Accessories](https://kaayee.com/collections/accessories): Puzzles, wooden puzzles, miniature puzzles accessories
   Updated: 2026-07-09T21:29:38Z
   Total Products: 3
 - [Night Light](https://kaayee.com/collections/night-light): DIY Night Light Kits – Creative 3D Puzzles with Warm Illumination. Original design. Fast delivery. Free worldwide shipping.
-  Updated: 2026-11-12T12:21:44Z
+  Updated: 2026-11-28T04:50:20Z
   Total Products: 80
 - [On ](https://kaayee.com/collections/on-)
-  Updated: 2026-11-21T12:21:18Z
-  Total Products: 204
+  Updated: 2026-11-28T20:33:13Z
+  Total Products: 208
 - [New Arrivals](https://kaayee.com/collections/new-arrivals): Explore the newest arrivals from KAAYEE. From premium laser-cut wooden puzzles and vibrant 1,000-piece art sets to creative DIY acrylic clocks, find your next fresh challenge here. Perfect for mindful relaxation or a unique gift! 🎁 Add to cart for automatic multi-buy discounts & secure, free shipping service.
-  Updated: 2026-11-22T01:00:46Z
-  Total Products: 106
-- [Best Sellers](https://kaayee.com/collections/best-sellers): 🎨 Immerse yourself in hours of relaxation with our classic paper cardboard jigsaw puzzles. Crafted with high-density 1.9mm grayboard for a precise fit and durable feel, each 500 and 1000-piece design transforms detailed artwork into a rewarding puzzle experience. Perfect for cozy evenings and family game nights.
-  Updated: 2026-11-22T00:32:41Z
-  Total Products: 766
+  Updated: 2026-11-29T01:00:46Z
+  Total Products: 108
+- [Best Sellers](https://kaayee.com/collections/best-sellers): 🔥 Shop our top-rated customer favorites—featuring seasonal wooden puzzles, acrylic puzzle night lights, and interactive acrylic suncatchers—with Free Standard Shipping and automatic savings
+  Updated: 2026-11-29T00:37:12Z
+  Total Products: 755
 - [Miniature House](https://kaayee.com/collections/miniature-house): Kaayee DIY miniature house kit. Free worldwide shipping. Fast delivery. Premuim material. 30-days return. Free part replacement.
-  Updated: 2026-10-28T06:49:13Z
+  Updated: 2026-11-28T05:07:11Z
   Total Products: 14
 - [Cardboard puzzle](https://kaayee.com/collections/cardboard-puzzle): Explore our premium collection of 500 or 1000-piece cardboard puzzles. Made from high-density, eco-friendly materials, each piece offers a perfect fit and zero puzzle dust—ideal for a relaxing weekend challenge or the perfect gift! 🎁 Add to cart for automatic multi-buy discounts & secure, free shipping service.
-  Updated: 2026-11-21T12:21:18Z
+  Updated: 2026-11-28T12:25:27Z
   Total Products: 190
 - [Suncatcher Puzzle](https://kaayee.com/collections/suncatcher-puzzle): Discover our unique acrylic suncatcher puzzles—easy to assemble, beautiful to hang, and designed to project magical colorful shadows in the sun. 🎁 Add to cart for automatic multi-buy discounts & secure, free shipping service.
-  Updated: 2026-11-21T12:21:18Z
+  Updated: 2026-11-28T12:25:27Z
   Total Products: 177
 - [Wooden Puzzle](https://kaayee.com/collections/wooden-puzzle): Discover our premium wooden puzzles featuring unique, irregularly shaped pieces and hidden whimsy shapes. Crafted from high-quality, eco-friendly wood, these stunning designs offer a captivating and sensory puzzling experience. 🎁 Add to cart for automatic multi-buy discounts & secure, free shipping service.
-  Updated: 2026-11-21T12:21:18Z
-  Total Products: 312
+  Updated: 2026-11-28T12:25:27Z
+  Total Products: 336
 - [Diamond Art Suncatcher](https://kaayee.com/collections/diamond-art-suncatcher)
-  Updated: 2026-11-14T12:19:15Z
+  Updated: 2026-11-28T05:07:14Z
   Total Products: 17
 - [Acrylic Puzzle Night Light](https://kaayee.com/collections/acrylic-puzzle-night-light): Transform your room into a warm, gentle sanctuary. 🌙 This collection features vibrant artwork printed on high-transparency acrylic, paired with natural rubberwood bases. With smooth touch-dimming and dual-color options, these aren't just lamps. 🎁 Add to cart for automatic multi-buy discounts & secure, free shipping service.
-  Updated: 2026-11-20T12:21:41Z
+  Updated: 2026-11-28T12:25:26Z
   Total Products: 79
 - [Christmas Puzzle](https://kaayee.com/collections/christmas-puzzle): Celebrate the Magic of Christmas with KAAYEE Bring holiday warmth home with KAAYEE’s Christmas Puzzle Collection. Crafted from premium wood and acrylic, these festive puzzles—featuring cozy winter scenes, suncatchers, and night lights—offer joyful family moments and turn into beautiful holiday decor or heartwarming gifts.
-  Updated: 2026-11-21T12:21:18Z
+  Updated: 2026-11-28T12:25:27Z
   Total Products: 66
 - [Pearl Art Suncatcher](https://kaayee.com/collections/pearl-art-suncatcher)
-  Updated: 2026-11-02T12:22:48Z
+  Updated: 2026-11-28T04:50:26Z
   Total Products: 14
 - [Cylindrical Night Light](https://kaayee.com/collections/cylindrical-night-light)
-  Updated: 2026-11-18T09:15:25Z
+  Updated: 2026-11-28T05:23:56Z
   Total Products: 31
+- [Trending Now](https://kaayee.com/collections/trending-now): 🔥 Discover what everyone is reaching for right now. From crowd-favorite jigsaw puzzles to eye-catching craft pieces, Trending Now brings together our most popular picks in one place. Enjoy Free Standard Shipping sitewide, plus automatic bundle savings
+  Updated: 2026-11-28T14:26:16Z
+  Total Products: 40
 
 ## Blogs
 
@@ -3012,6 +2951,48 @@
   - [Crafting Tranquility and Precision with the Leaf Owl Wooden Jigsaw Puzzle](https://kaayee.com/blogs/puzzle-life/crafting-tranquility-and-precision-with-the-leaf-owl-wooden-jigsaw-puzzle): Crafting Tranquility and Precision with the Leaf Owl Wooden Jigsaw Puzzle
     Updated: 2026-11-22T00:29:10Z
     Author: KAAYEE Puzzle
+  - [How to Avoid Puzzle Burnout: A Guide to Mindful Puzzling](https://kaayee.com/blogs/puzzle-life/how-to-avoid-puzzle-burnout-a-guide-to-mindful-puzzling): How to Avoid Puzzle Burnout: A Guide to Mindful Puzzling
+    Updated: 2026-11-23T00:46:08Z
+    Author: KAAYEE Puzzle
+  - [Exploring Relaxation and Creativity with the Capybara Wooden Jigsaw Puzzle](https://kaayee.com/blogs/puzzle-life/exploring-relaxation-and-creativity-with-the-capybara-wooden-jigsaw-puzzle): Exploring Relaxation and Creativity with the Capybara Wooden Jigsaw Puzzle
+    Updated: 2026-11-23T00:47:47Z
+    Author: KAAYEE Puzzle
+  - [Curating the Perfect Space for Your Next Puzzle Adventure](https://kaayee.com/blogs/puzzle-life/curating-the-perfect-space-for-your-next-puzzle-adventure): Curating the Perfect Space for Your Next Puzzle Adventure
+    Updated: 2026-11-24T00:43:54Z
+    Author: KAAYEE Puzzle
+  - [Explore Tranquility and Color with the Birdsong in Bloom 1000-Piece Puzzle](https://kaayee.com/blogs/puzzle-life/explore-tranquility-and-color-with-the-birdsong-in-bloom-1000-piece-puzzle): Explore Tranquility and Color with the Birdsong in Bloom 1000-Piece Puzzle
+    Updated: 2026-11-24T00:45:28Z
+    Author: KAAYEE Puzzle
+  - [Exploring Different Materials Used in Jigsaw Puzzles](https://kaayee.com/blogs/puzzle-life/exploring-different-materials-used-in-jigsaw-puzzles): Exploring Different Materials Used in Jigsaw Puzzles
+    Updated: 2026-11-25T00:46:44Z
+    Author: KAAYEE Puzzle
+  - [Solving a Masterpiece: Understanding the Complexity of A Symphony of Doors Jigsaw Puzzle](https://kaayee.com/blogs/puzzle-life/solving-a-masterpiece-understanding-the-complexity-of-a-symphony-of-doors-jigsaw-puzzle): Solving a Masterpiece: Understanding the Complexity of A Symphony of Doors Jigsaw Puzzle
+    Updated: 2026-11-25T00:48:20Z
+    Author: KAAYEE Puzzle
+  - [Unraveling the Popularity of Themed Jigsaw Puzzles](https://kaayee.com/blogs/puzzle-life/unraveling-the-popularity-of-themed-jigsaw-puzzles): Unraveling the Popularity of Themed Jigsaw Puzzles
+    Updated: 2026-11-26T00:45:43Z
+    Author: KAAYEE Puzzle
+  - [Enhance Your Puzzle Collection with the Charming Gorgeous Fox Wooden Jigsaw Puzzle](https://kaayee.com/blogs/puzzle-life/enhance-your-puzzle-collection-with-the-charming-gorgeous-fox-wooden-jigsaw-puzzle): Enhance Your Puzzle Collection with the Charming Gorgeous Fox Wooden Jigsaw Puzzle
+    Updated: 2026-11-26T00:47:15Z
+    Author: KAAYEE Puzzle
+  - [Interactive Challenges: Plotting Your Puzzle's Endgame](https://kaayee.com/blogs/puzzle-life/interactive-challenges-plotting-your-puzzles-endgame): Interactive Challenges: Plotting Your Puzzle's Endgame
+    Updated: 2026-11-27T00:44:29Z
+    Author: KAAYEE Puzzle
+  - [Gingerbread Christmas Wonderland Light Suncatcher: Adding Whimsy to Your Home This Holiday Season](https://kaayee.com/blogs/puzzle-life/gingerbread-christmas-wonderland-light-suncatcher-adding-whimsy-to-your-home-this-holiday-season): Gingerbread Christmas Wonderland Light Suncatcher: Adding Whimsy to Your Home This Holiday Season
+    Updated: 2026-11-27T00:45:55Z
+    Author: KAAYEE Puzzle
+  - [The Rise of Jigsaw Puzzles in Digital Formats](https://kaayee.com/blogs/puzzle-life/the-rise-of-jigsaw-puzzles-in-digital-formats): The Rise of Jigsaw Puzzles in Digital Formats
+    Updated: 2026-11-28T00:41:07Z
+    Author: KAAYEE Puzzle
+  - [Create a Vibrant Oasis with Emerald Flame Hummingbird Light Suncatcher Acrylic Window Art](https://kaayee.com/blogs/puzzle-life/create-a-vibrant-oasis-with-emerald-flame-hummingbird-light-suncatcher-acrylic-window-art): Create a Vibrant Oasis with Emerald Flame Hummingbird Light Suncatcher Acrylic Window Art
+    Updated: 2026-11-28T00:42:38Z
+    Author: KAAYEE Puzzle
+  - [Crafting the Ideal Step-by-Step Approach for Jigsaw Newbies](https://kaayee.com/blogs/puzzle-life/crafting-the-ideal-step-by-step-approach-for-jigsaw-newbies): Crafting the Ideal Step-by-Step Approach for Jigsaw Newbies
+    Updated: 2026-11-29T00:28:34Z
+    Author: KAAYEE Puzzle
+  - [Exploring the Vibrant Challenge of Creating the Prismatic Glow Jigsaw Puzzle](https://kaayee.com/blogs/puzzle-life/exploring-the-vibrant-challenge-of-creating-the-prismatic-glow-jigsaw-puzzle): Exploring the Vibrant Challenge of Creating the Prismatic Glow Jigsaw Puzzle
+    Updated: 2026-11-29T00:30:05Z
+    Author: KAAYEE Puzzle
 
 ## Store Pages
 
@@ -3031,16 +3012,14 @@
   Updated: 2025-10-25T02:47:08Z
 - [Kaayee  Program](https://kaayee.com/pages/-program): Kaayee  Program. Earn commissions for every . Founded in 2001, we specialize in creating wooden puzzles and educational toys for both ...
   Updated: 2025-11-11T01:58:17Z
-- [Sun-catcher](https://kaayee.com/pages/sun-catcher): 
-  Updated: 2026-04-21T03:27:26Z
 - [Puzzle Support Center](https://kaayee.com/pages/puzzle-support-center)
   Updated: 2026-06-23T11:53:44Z
 - [Data Deletion policy](https://kaayee.com/pages/data-deletion-policy): If you would like to request the deletion of your data user activities for [Your Brand Name], you can follow these steps: Go to your Facebook Accou...
   Updated: 2026-06-23T11:50:17Z
 - [Replacement Request](https://kaayee.com/pages/replacement-request)
   Updated: 2026-06-26T08:11:42Z
-- [Daily Shipping Updates (DSU)](https://kaayee.com/pages/daily-shipping-updates): Notice on Update Schedule: Our Daily Shipping Updates (DSU) are typically published from Tuesday to Saturday. Please note that updates are temporar...
-  Updated: 2026-11-20T02:03:54Z
+- [Daily Shipping Updates (DSU)](https://kaayee.com/pages/daily-shipping-updates): Notice on Update Schedule: Our Daily Shipping Updates (DSU) are typically published from Monday to Friday. Please note that updates are temporarily...
+  Updated: 2026-11-27T05:57:02Z
 - [Wishlist](https://kaayee.com/pages/wishlist)
   Updated: 2026-11-14T16:18:51Z
 - [Share Wish List](https://kaayee.com/pages/share-wish-list)
