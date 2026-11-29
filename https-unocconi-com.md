@@ -9,7 +9,7 @@
 - Created At: 2023-02-25T10:04:29Z
 - Contact Email: valentin.nittbaur@unocconi.com
 - Address: Römersteinweg 21, 70794 Filderstadt
-- Updated At: 2026-11-22T00:58:10.911Z
+- Updated At: 2026-11-29T00:59:00.162Z
 
 ## Products
 
@@ -75,7 +75,7 @@
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschrohr_170cm.png?v=1772030001
   Price: 882,00 € EUR
 - [Duschrohr mit Wärmetauscher CF 210 cm (69 %)](https://unocconi.com/products/duschrohr-counter-flow-210cm): Duschrohr mit Wärmetauscher Counter Flow 210 cm: 69 % Wärmerückgewinnung beim Duschen. Kupfer, 10 Jahre Garantie, inkl. Montage-Set, Lieferung in 2–3 Werktagen.
-  Updated: 2026-11-15T08:55:01Z
+  Updated: 2026-11-25T19:14:47Z
   Vendor: Unocconi
   Product Type: Duschrohr mit Wärmetauscher
   Availability: Available
@@ -284,10 +284,10 @@
   Updated: 2026-11-18T12:16:20Z
   Total Products: 6
 - [Duschrohre mit Wärmetauscher](https://unocconi.com/collections/shop-fallrohr-mit-warmetauscher): Duschrohre mit Wärmetauscher im Unocconi Shop: Counter Flow 170 cm, 210 cm und 210 cm HF mit 53–69 % Wärmerückgewinnung beim Duschen. 10 Jahre Garantie.
-  Updated: 2026-11-14T21:33:08Z
+  Updated: 2026-11-26T12:17:14Z
   Total Products: 3
 - [Alle Produkte](https://unocconi.com/collections/shop): Alle Produkte zur Wärmerückgewinnung beim Duschen: Duschrinnen, Duschrohre und Duschplatten mit Wärmetauscher. Bis zu 69 % Wirkungsgrad, bis 10 J. Garantie.
-  Updated: 2026-11-18T12:16:20Z
+  Updated: 2026-11-26T12:17:14Z
   Total Products: 11
 - [Duschrinne 5-Rohr mit Wärmetauscher](https://unocconi.com/collections/duschrinne-joulia-5-rohr): Duschrinne 5-Rohr mit integriertem Wärmetauscher: 49 % Wärmerückgewinnung beim Duschen bei 120 mm Einbautiefe. DVGW-zertifiziert, 5 Jahre Garantie, 20 % Bonus.
   Updated: 2026-11-14T21:33:08Z
@@ -372,75 +372,75 @@
     Updated: 2026-11-14T20:14:38Z
     Author: Valentin Nittbaur
   - [Dusche nachrüsten: Wärmerückgewinnung beim Duschen](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/dusche-nachrusten-und-energie-sparen-so-funktioniert-warmeruckgewinnung-beim-duschen): Dusche nachrüsten: Wärmerückgewinnung beim Duschen
-    Updated: 2026-11-15T16:52:05Z
+    Updated: 2026-11-28T12:45:44Z
     Author: Valentin Nittbaur
   - [Wärmerückgewinnung beim Duschen einfach nachrüsten](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/waermerueckgewinnung-beim-duschen-einfach-nachruesten-und-ab-der-ersten-dusche-sparen): Wärmerückgewinnung beim Duschen einfach nachrüsten
-    Updated: 2026-11-15T16:52:34Z
+    Updated: 2026-11-28T12:45:44Z
     Author: Valentin Nittbaur
   - [Referenz Hotel Terrace Engelberg – Wärmerückgewinnung](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/referenzprojekt-waermerueckgewinnung-beim-duschen-hotel-terrace-engelberg): Referenz Hotel Terrace Engelberg – Wärmerückgewinnung
-    Updated: 2026-11-14T20:14:38Z
+    Updated: 2026-11-28T12:45:44Z
     Author: Valentin Nittbaur
   - [Nachhaltigkeit im Handwerk: Chancen für SHK-Betriebe](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/nachhaltigkeit-im-handwerk): Nachhaltigkeit im Handwerk: Chancen für SHK-Betriebe
-    Updated: 2026-11-14T20:14:38Z
+    Updated: 2026-11-28T12:45:44Z
     Author: Steffen Nittbaur
     Tags: Beratung, Handwerk, SHK
   - [Duschwasser-Wärmerückgewinnung: Leitfaden mit Fakten](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/duschwasser-waermerueckgewinnung-leitfaden): Duschwasser-Wärmerückgewinnung: Leitfaden mit Fakten
-    Updated: 2026-10-27T21:16:30Z
+    Updated: 2026-11-28T12:45:44Z
     Author: Steffen Nittbaur
     Tags: Duschwasser-Wärmerückgewinnung, Grundlagen, Leitfaden
 
 ## Store Pages
 
-- [Impressum – Unocconi GmbH](https://unocconi.com/pages/impressum-unocconi-gmbh): 
-  Updated: 2026-10-27T21:12:51Z
-- [Datenschutzerklärung – Unocconi GmbH](https://unocconi.com/pages/datenschutz): 1. Allgemeine Hinweise und Grundsätze der DatenverarbeitungWir freuen uns, dass Sie unsere Webseite besuchen. Der Schutz Ihrer Privatsphäre und der...
-  Updated: 2026-11-14T23:42:06Z
-- [Versandbedingungen – Unocconi GmbH](https://unocconi.com/pages/versandbedingungen-unocconi-gmbh): Wir bieten Ihnen einen zuverlässigen und versicherten Versandservice mit DHL für Ihre Bestellungen an. Unsere Produkte werden sorgfältig verpackt u...
-  Updated: 2026-10-27T21:12:51Z
-- [Kontakt – Unocconi GmbH](https://unocconi.com/pages/kontakt-unocconi-gmbh): 
-  Updated: 2026-10-27T21:12:51Z
-- [Zertifikate & Downloads – Duschrinne Wärmetauscher](https://unocconi.com/pages/zertifikate-und-downloads-duschrinnen-mit-integriertem-waermetauscher): 
-  Updated: 2026-10-27T21:12:51Z
-- [Montage & Reinigung – Duschrinne mit Wärmetauscher](https://unocconi.com/pages/reinigung-und-montage-duschrinnen-mit-waermetauscher): 
-  Updated: 2026-10-27T21:12:51Z
-- [FAQ – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/fragen-und-antworten): 
-  Updated: 2026-11-14T23:37:17Z
-- [Presse-Kit – Unocconi GmbH](https://unocconi.com/pages/presse-kit-unocconi-gmbh): 
-  Updated: 2026-10-27T21:12:51Z
-- [Presseartikel – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/presseartikel-unocconi-gmbh): 
-  Updated: 2026-10-27T21:12:51Z
-- [Duschrinne Inline 3-Rohr mit Wärmetauscher | 89 mm](https://unocconi.com/pages/joulia-inline-3-rohr-duschrinne-mit-integriertem-waermetauscher): 
-  Updated: 2026-10-27T21:12:51Z
-- [Duschrinne Inline 5-Rohr mit Wärmetauscher | 49 %](https://unocconi.com/pages/joulia-inline-5-rohr-duschrinne-mit-integriertem-waermetauscher): 
-  Updated: 2026-10-27T21:12:51Z
-- [Duschrinne Twinline 6-Rohr mit Wärmetauscher | 53 %](https://unocconi.com/pages/joulia-twinline-6-rohr-duschrinne-mit-waermetauscher): 
-  Updated: 2026-10-27T21:12:51Z
-- [Duschrinne Twinline 10-Rohr mit Wärmetauscher | 60 %](https://unocconi.com/pages/joulia-twinline-10-rohr-duschrinne-mit-integriertem-waermetauscher): 
-  Updated: 2026-10-27T21:13:23Z
-- [Legionellen-Risiko bei Wärmerückgewinnung? Nein](https://unocconi.com/pages/kein-erhohtes-legionellen-risiko): Legionellen vermehren sich bis zu potenziell gefährlichen Konzentrationen bei Temperaturen zwischen 25 und 50 °C, falls ein Biofilm vorhanden ist u...
-  Updated: 2026-11-14T22:12:29Z
-- [Förderung – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/foerderung-waermerueckgewinnung-beim-duschen): 
-  Updated: 2026-10-27T21:13:23Z
-- [Über uns – Unocconi GmbH](https://unocconi.com/pages/ueber-uns-unocconi-gmbh): 
-  Updated: 2026-10-27T21:13:23Z
-- [AGB & Widerrufsrecht – Unocconi GmbH](https://unocconi.com/pages/agb): 
-  Updated: 2026-10-27T21:13:23Z
-- [Duschrohre mit Wärmetauscher im Überblick | 53–69 %](https://unocconi.com/pages/duschrohr-ubersicht): 
-  Updated: 2026-10-27T21:13:23Z
-- [Duschrohr mit Wärmetauscher 170 cm | 63 %](https://unocconi.com/pages/duschrohr-waermetauscher-170cm): 
-  Updated: 2026-10-27T21:13:23Z
-- [Duschrohr mit Wärmetauscher 210 cm | 69 %](https://unocconi.com/pages/duschrohr-waermetauscher-210cm): 
-  Updated: 2026-10-27T21:13:23Z
-- [Duschrohr mit Wärmetauscher 210 cm HF | High Flow](https://unocconi.com/pages/duschrohr-waermetauscher-hf): 
-  Updated: 2026-10-27T21:13:23Z
-- [Montage – Duschrohr mit Wärmetauscher](https://unocconi.com/pages/montage-duschrohr-warmetauscher): 
-  Updated: 2026-10-27T21:13:23Z
-- [Zertifikate & Downloads – Duschrohr mit Wärmetauscher](https://unocconi.com/pages/fallrohr-waermetauscher-zertifikate-downloads): 
-  Updated: 2026-10-27T21:13:23Z
-- [Duschrinnen mit Wärmetauscher im Überblick | 37–60 %](https://unocconi.com/pages/duschrinne-ubersicht): 
-  Updated: 2026-10-27T21:13:23Z
-- [Blog – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/unocconi-blog): 
-  Updated: 2026-10-27T21:13:54Z
+- [Impressum – Unocconi GmbH | Filderstadt](https://unocconi.com/pages/impressum-unocconi-gmbh): 1. Angaben gemäß § 5 DDGUnocconi GmbHRömersteinweg 2170794 FilderstadtDeutschlandVertretungsberechtigter Geschäftsführer:Steffen Nittbaur2. Kontakt...
+  Updated: 2026-11-28T18:00:14Z
+- [Datenschutzerklärung (DSGVO) | Unocconi GmbH](https://unocconi.com/pages/datenschutz): 1. Allgemeine Hinweise und Grundsätze der DatenverarbeitungWir freuen uns, dass Sie unsere Website besuchen. Der Schutz Ihrer Privatsphäre und der ...
+  Updated: 2026-11-28T18:00:14Z
+- [Versandbedingungen – Versandkosten & Lieferzeiten | Unocconi](https://unocconi.com/pages/versandbedingungen-unocconi-gmbh): Wir bieten Ihnen einen zuverlässigen und versicherten Versandservice mit DHL für Ihre Bestellungen an. Unsere Produkte werden sorgfältig verpackt u...
+  Updated: 2026-11-28T18:00:14Z
+- [Kontakt & Beratung – Wärmerückgewinnung beim Duschen | Unocconi](https://unocconi.com/pages/kontakt-unocconi-gmbh): 
+  Updated: 2026-11-28T18:09:54Z
+- [Duschrinne Wärmetauscher: Zertifikate & Downloads | Unocconi](https://unocconi.com/pages/zertifikate-und-downloads-duschrinnen-mit-integriertem-waermetauscher): 
+  Updated: 2026-11-28T18:00:14Z
+- [Duschrinne mit Wärmetauscher: Montage & Reinigung | Unocconi](https://unocconi.com/pages/reinigung-und-montage-duschrinnen-mit-waermetauscher): 
+  Updated: 2026-11-28T18:00:14Z
+- [FAQ Wärmerückgewinnung beim Duschen: 35 Antworten | Unocconi](https://unocconi.com/pages/fragen-und-antworten): 
+  Updated: 2026-11-28T18:00:14Z
+- [Presse-Kit: Pressemitteilungen, Bilder & Logos | Unocconi](https://unocconi.com/pages/presse-kit-unocconi-gmbh): 
+  Updated: 2026-11-28T18:00:14Z
+- [Presseartikel über Unocconi: 26 Medienberichte | Unocconi](https://unocconi.com/pages/presseartikel-unocconi-gmbh): 
+  Updated: 2026-11-28T18:00:14Z
+- [Joulia Inline 3-Rohr Duschrinne mit Wärmetauscher | Unocconi](https://unocconi.com/pages/joulia-inline-3-rohr-duschrinne-mit-integriertem-waermetauscher): 
+  Updated: 2026-11-28T18:00:14Z
+- [Joulia Inline 5-Rohr Duschrinne mit Wärmetauscher | Unocconi](https://unocconi.com/pages/joulia-inline-5-rohr-duschrinne-mit-integriertem-waermetauscher): 
+  Updated: 2026-11-28T18:00:14Z
+- [Joulia Twinline 6-Rohr Duschrinne mit Wärmetauscher | Unocconi](https://unocconi.com/pages/joulia-twinline-6-rohr-duschrinne-mit-waermetauscher): 
+  Updated: 2026-11-28T18:00:14Z
+- [Joulia Twinline 10-Rohr Duschrinne mit Wärmetauscher | Unocconi](https://unocconi.com/pages/joulia-twinline-10-rohr-duschrinne-mit-integriertem-waermetauscher): 
+  Updated: 2026-11-28T18:00:14Z
+- [Kein erhöhtes Legionellen-Risiko durch Wärmerückgewinnung | Unocconi](https://unocconi.com/pages/kein-erhohtes-legionellen-risiko): Legionellen vermehren sich bis zu potenziell gefährlichen Konzentrationen bei Temperaturen zwischen 25 und 50 °C, falls ein Biofilm vorhanden ist u...
+  Updated: 2026-11-28T18:00:14Z
+- [Förderung für Wärmerückgewinnung beim Duschen (BEG, KfW) | Unocconi](https://unocconi.com/pages/foerderung-waermerueckgewinnung-beim-duschen): 
+  Updated: 2026-11-28T18:00:14Z
+- [Über uns: Unocconi GmbH aus Filderstadt | Unocconi](https://unocconi.com/pages/ueber-uns-unocconi-gmbh): 
+  Updated: 2026-11-28T18:00:14Z
+- [AGB & Widerrufsrecht | Unocconi GmbH](https://unocconi.com/pages/agb): §1 Allgemeines, Geltungsbereich1.1. Diese Allgemeinen Geschäftsbedingungen (AGB) der Firma Unocconi GmbH, Römersteinweg 21, 70794 Filderstadt (Verk...
+  Updated: 2026-11-28T18:00:14Z
+- [Duschrohre mit Wärmetauscher: bis 69 % Wärme zurück | Unocconi](https://unocconi.com/pages/duschrohr-ubersicht): 
+  Updated: 2026-11-28T18:00:14Z
+- [Duschrohr mit Wärmetauscher 170 cm | 63 % | Unocconi](https://unocconi.com/pages/duschrohr-waermetauscher-170cm): 
+  Updated: 2026-11-28T18:00:14Z
+- [Duschrohr mit Wärmetauscher 210 cm | 69 % | Unocconi](https://unocconi.com/pages/duschrohr-waermetauscher-210cm): 
+  Updated: 2026-11-28T18:00:14Z
+- [Duschrohr 210 cm HF für Regenduschen | Unocconi](https://unocconi.com/pages/duschrohr-waermetauscher-hf): 
+  Updated: 2026-11-28T18:00:14Z
+- [Duschrohr mit Wärmetauscher montieren: Anleitung | Unocconi](https://unocconi.com/pages/montage-duschrohr-warmetauscher): 
+  Updated: 2026-11-28T18:00:14Z
+- [Zertifikate & Downloads Duschrohre | Unocconi](https://unocconi.com/pages/fallrohr-waermetauscher-zertifikate-downloads): 
+  Updated: 2026-11-28T18:00:14Z
+- [Duschrinnen mit Wärmetauscher: Schweizer Technik | Unocconi](https://unocconi.com/pages/duschrinne-ubersicht): 
+  Updated: 2026-11-28T18:00:14Z
+- [Unocconi Magazin: Ratgeber Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/unocconi-blog): 
+  Updated: 2026-11-27T22:14:41Z
 - [Unocconi Partner in Ihrer Nähe finden](https://unocconi.com/pages/unocconi-partner): Loading store locator from Stockist store locator...
   Updated: 2026-10-27T21:13:54Z
 - [Wir finden Ihren Unocconi Partner](https://unocconi.com/pages/unocconi-partner-finden): 
@@ -479,8 +479,8 @@
   Updated: 2026-10-27T21:14:27Z
 - [Partner werden – B2B-Konditionen für Fachbetriebe](https://unocconi.com/pages/partner-werden): 
   Updated: 2026-10-27T21:14:27Z
-- [BEG-Förderung – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/beg-foerderung): 
-  Updated: 2026-10-27T21:14:27Z
+- [BEG-Förderung für Duschwasser-Wärmerückgewinnung (DWRG) | Unocconi](https://unocconi.com/pages/beg-foerderung): 
+  Updated: 2026-11-28T18:00:14Z
 - [IGETEC – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-igetec): 
   Updated: 2026-10-27T21:14:27Z
 - [Walz Badmanufaktur – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-walz-badmanufaktur): 
@@ -495,16 +495,16 @@
   Updated: 2026-10-27T21:14:58Z
 - [Messe-Kalender – Unocconi live erleben](https://unocconi.com/pages/messe-kalender): 
   Updated: 2026-10-27T21:14:58Z
-- [B2B-Shop Registrierung für Fachbetriebe](https://unocconi.com/pages/b2b-shop-registrierung): 
-  Updated: 2026-10-27T21:14:58Z
-- [Energieberatung Göhl – Wärmerückgewinnung Dusche](https://unocconi.com/pages/partner-energieberatung-goehl): 
-  Updated: 2026-10-27T21:14:58Z
-- [Ausschreibungstexte – Wärmetauscher für die Dusche](https://unocconi.com/pages/ausschreibungs-texte): 
-  Updated: 2026-10-27T21:14:58Z
-- [Traschütz GmbH – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-traschuetz): 
-  Updated: 2026-10-27T21:14:58Z
-- [Referenzen – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/referenzen): 
-  Updated: 2026-10-27T21:14:58Z
+- [B2B-Shop für SHK-Fachbetriebe und Planer | Unocconi](https://unocconi.com/pages/b2b-shop-registrierung): 
+  Updated: 2026-11-28T18:00:14Z
+- [Energieberatung Göhl: Partner für Wärmerückgewinnung](https://unocconi.com/pages/partner-energieberatung-goehl): 
+  Updated: 2026-11-28T18:00:14Z
+- [Ausschreibungstexte Duschrinne & Duschrohr | Unocconi](https://unocconi.com/pages/ausschreibungs-texte): 
+  Updated: 2026-11-28T18:00:14Z
+- [Traschütz Klingenmünster: Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-traschuetz): 
+  Updated: 2026-11-28T18:00:14Z
+- [Referenzen: Wärmerückgewinnung beim Duschen in der Praxis](https://unocconi.com/pages/referenzen): 
+  Updated: 2026-11-27T20:18:10Z
 - [Beckenbach – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-beckenbach): 
   Updated: 2026-10-27T21:14:58Z
 - [Energieberatung Keseberg – Wärmerückgewinnung](https://unocconi.com/pages/partner-energieberatung-keseberg): 
