@@ -6,7 +6,7 @@
 - Timezone: Asia/Shanghai
 - Created At: 2025-11-10T10:11:19Z
 - Contact Email: support@jellyaora.com
-- Updated At: 2026-11-22T00:30:06.194Z
+- Updated At: 2026-11-29T00:37:20.702Z
 
 ## Products
 
@@ -54,7 +54,7 @@
     Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/jellycat_birkin_straw_Kelly_Bag_8_2.webp?v=1788177279
     Price: $115.99 USD
 - [Classic Brown Fleece Jelly Bag 7/9.8-inch](https://www.jellyaora.com/products/classic-brown-fluff-bk-bag-medium): Classic brown plush jellycat birkin-style bag, 7" & 9.8". Holds all daily essentials. From $85.99. Free shipping $80+, Worldwide shipping, 30-day free returns.
-  Updated: 2026-11-21T01:26:11Z
+  Updated: 2026-11-29T00:04:16Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
@@ -68,7 +68,7 @@
     Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/Brown_Fleece_Jelly_Birkin_Bag_3.webp?v=1787824423
     Price: $85.99 USD
 - [Classic Denim Fleece BK Bag 7/9.8-inch](https://www.jellyaora.com/products/classic-denim-fluff-bk-bag-medium): Denim-style fleece BK bag in 7" & 9.8". Spacious and chic for everyday use. From $115.99. Free ship $80+, Worldwide shipping, 30-day returns.
-  Updated: 2026-11-18T16:02:06Z
+  Updated: 2026-11-23T18:47:27Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
@@ -112,7 +112,7 @@
     Availability: Available
     Price: $85.99 USD
 - [Classic Tote Pink BK Jelly Bag 7/9.8-inch](https://www.jellyaora.com/products/classic-tote-pink-fleece-bk-bag-medium): Soft pink plush BK tote bag in 7" & 9.8". Compact, charming, go-everywhere style. From $85.99. Free ship $80+, Worldwide shipping, 30-day returns.
-  Updated: 2026-11-21T07:26:36Z
+  Updated: 2026-11-28T10:24:37Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
@@ -157,7 +157,7 @@
     Availability: Available
     Price: $95.99 USD
 - [Lemon Jellycat Birkin Bag 7" & 9.8" – Fun Plush | Jellyaora](https://www.jellyaora.com/products/classic-lemon-jelly-bag): Lemon yellow plush Birkin-style handbag in 7" and 9.8". Bright, cheerful, and soft. Free shipping $80+, worldwide delivery, 30-day returns.
-  Updated: 2026-11-19T01:40:56Z
+  Updated: 2026-11-23T00:34:04Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
@@ -202,7 +202,7 @@
     Availability: Not Available
     Price: $115.99 USD
 - [Aqua Mist Jellycat Birkin Bag 7" & 9.8" – Plush | Jellyaora](https://www.jellyaora.com/products/classic-aqua-mist-bk-jelly-bag-7-9-8-inch): Aqua mist blue plush Birkin-style bag in 7" and 9.8". Fresh pastel, soft texture. Free shipping $80+, worldwide delivery, 30-day returns.
-  Updated: 2026-11-18T02:35:46Z
+  Updated: 2026-11-27T23:56:07Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
@@ -269,7 +269,7 @@
   Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/classic-grid-kelly-bag-86-inch-1120607.jpg?v=1778914275
   Price: $135.99 USD
 - [Khaki Denim Kelly Bag 8.6" – Casual Plush Style | Jellyaora](https://www.jellyaora.com/products/classic-khaki-denim-kelly-bag): Khaki denim plush Kelly-style handbag, 8.6 inch. Casual denim texture, soft faux fur. Free shipping $80+, worldwide delivery, 30-day returns.
-  Updated: 2026-11-20T14:15:27Z
+  Updated: 2026-11-22T19:46:06Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
@@ -314,7 +314,7 @@
     Availability: Available
     Price: $208.99 USD
 - [Disco Ball Jelly Birkin Bag 9.8" – Sparkle Plush | Jellyaora](https://www.jellyaora.com/products/classic-disco-ball-bk-jelly-bag-9-8-inch): Disco ball sequin jelly Birkin-style bag, 9.8 inch. Sparkling party statement. Free shipping $80+, worldwide delivery, 30-day returns.
-  Updated: 2026-11-21T06:27:36Z
+  Updated: 2026-11-28T01:06:47Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
@@ -575,7 +575,7 @@
   Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/Black_Fleece_Kelly_Bag_8.6-inch_-_jellyaora_2.jpg?v=1788173607
   Price: $115.99 USD
 - [Praline Fleece Kelly Bag 8.6" – Warm Plush Style | Jellyaora](https://www.jellyaora.com/products/classic-praline-fleece-kelly-bag-8-6-inch): Praline brown fleece Kelly-style plush handbag, 8.6 inch, with eco-leather trim. Free shipping $80+, worldwide delivery, 30-day returns.
-  Updated: 2026-11-19T21:58:57Z
+  Updated: 2026-11-28T22:36:56Z
   Vendor: Jellyaora
   Product Type: Kelly Bag
   Availability: Available
@@ -603,7 +603,7 @@
   Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/Jellycat_birkin_Straw_Kelly_Bag_8_1.jpg?v=1788492421
   Price: $115.99 USD
 - [Teddy Bear Kelly Bag 8.6" – Cuddly Plush Style | Jellyaora](https://www.jellyaora.com/products/teddy-bear-kelly-bag-8-6-inch): Teddy bear-inspired Kelly-style plush handbag, 8.6 inch, with eco-leather trim. Free shipping $80+, worldwide delivery, 30-day returns.
-  Updated: 2026-11-02T08:14:22Z
+  Updated: 2026-11-26T13:19:32Z
   Vendor: Jellyaora
   Product Type: Kelly Bag
   Availability: Available
@@ -638,7 +638,7 @@
     Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/JellycatbirkinAquaGardenTotesBag_6.webp?v=1788248802
     Price: $155.99 USD
 - [Garden Tote Bag in Khaki Denim Fluff, Small & Large](https://www.jellyaora.com/products/khaki-denim-garden-totes-bag): Khaki denim Kelly-style handbag, 9 inch. Casual denim texture, Comfortable to carry all day without feeling heavy. Free shipping $80+, worldwide delivery, 30-day returns.
-  Updated: 2026-11-16T01:51:06Z
+  Updated: 2026-11-27T15:55:27Z
   Vendor: Jellyaora
   Product Type: Garden Totes
   Availability: Available
@@ -729,21 +729,21 @@
   Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/jellycatbirkinClassicBlackPolkaDotBKBag_2.jpg?v=1788940344
   Price: $135.99 USD
 - [Gift Box Add-On – A Little Extra Love 🎁](https://www.jellyaora.com/products/gift-box-add-on-a-little-extra-love-🎁): A little extra love, beautifully wrapped. 🎀 Giving a Jellyaora bag as a gift? Make it even more special with our gift box. Thoughtfully packaged with delicate wrapping, soft paper filling, and a sweet finishing touch. Because sometimes, the packaging is part of the surprise. Perfect for birthdays, holidays, anniversaries, or simply making someone's day. What's Included: Gift box with decorative paper filling Ribbon wrapping A little gift card for a personal touch Please Note: This is a gift packaging add-on only. Bags are sold separately.
-  Updated: 2026-11-19T15:25:51Z
+  Updated: 2026-11-28T04:21:56Z
   Vendor: Jellyaora
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/GiftBoxAdd-On_ALittleExtraLove.jpg?v=1791863024
   Price: $7.99 USD
 - [Grey Croc-Effect Smiley Kelly Bag | Jellyaora](https://www.jellyaora.com/products/classic-croc-kelly-bag): Meet Jellyaora's grey croc-effect Kelly bag with a smiley face, plush feet and a classic top handle. A playful touch for everyday outfits and thoughtful gifts.
-  Updated: 2026-11-21T06:03:45Z
+  Updated: 2026-11-25T09:43:55Z
   Vendor: Jellyaora
   Product Type: Kelly Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0782/2157/4367/files/ClassicCrocKellyBag8_2.jpg?v=1792481054
   Price: $125.99 USD
 - [Grey Croc-Effect Smiley Handbag | Jellyaora](https://www.jellyaora.com/products/classic-croc-birkin-bag): Meet Jellyaora's grey croc-effect handbag with a smiley face, plush feet and twin handles. Choose 7-inch or 9.8-inch to add a playful touch to everyday outfits.
-  Updated: 2026-11-15T23:15:47Z
+  Updated: 2026-11-28T01:57:07Z
   Vendor: Jellyaora
   Product Type: Birkin
   Availability: Available
@@ -795,19 +795,19 @@
 ## Collections
 
 - [BAGS](https://www.jellyaora.com/collections/bags): Shop Jellyaora jellycat bags and plush handbags in soft fleece, denim and playful statement styles. Discover BK, Kelly, Lindy, tote and mini Jellykin bags made to be carried, collected and loved.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-28T12:21:59Z
   Total Products: 67
 - [AVADA - Best Sellers](https://www.jellyaora.com/collections/avada-best-sellers)
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-28T12:21:59Z
   Total Products: 86
 - [Best Sellers](https://www.jellyaora.com/collections/best-sellers): Jellyaora's best- jellycat birkin bags — rated 4.8/5 by 2,478+ collectors. BK, Kelly & Lindy styles from $85.99. Free shipping $80+, 30-day returns.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-27T12:19:53Z
   Total Products: 21
 - [BK Jelly Bags](https://www.jellyaora.com/collections/bk-plush-bags): Shop Jellycat Birkin Bags — Birkin-inspired ultra-soft plush Jellykin in 7-inch and 9.8-inch. 15+ colors from $85.99. Free US shipping on eligible orders.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-27T12:19:53Z
   Total Products: 32
 - [Kelly Bags](https://www.jellyaora.com/collections/kelly-plush-bags): Shop Jellyaora Kelly Bags — 8.6-inch plush bags in fleece, denim, and seasonal prints. Soft, structured, and iconic. Ships in 3–7 business days.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-27T12:19:53Z
   Total Products: 14
 - [Lindy Bags](https://www.jellyaora.com/collections/lindy-plush-bags): Shop Jellyaora Lindy Bags — 7.5-inch mini plush bags with double-handle silhouette. Collectible fluff bags, ultra-soft fleece. Ships in 3–7 business days.
   Updated: 2026-11-20T12:18:29Z
@@ -819,28 +819,28 @@
   Updated: 2026-11-21T12:21:17Z
   Total Products: 27
 - [Garden Tote Bags](https://www.jellyaora.com/collections/garden-tote-bags): Shop Jellyaora Garden Tote Bags — woven floral totes in Small and Large. Botanical prints, relaxed silhouette, perfect for summer. From $225.99 USD.
-  Updated: 2026-10-23T11:24:15Z
+  Updated: 2026-11-28T12:21:59Z
   Total Products: 15
 - [Summer Best Sellers](https://www.jellyaora.com/collections/summer-best-seller): Shop lightweight jelly birkin bags built for summer — beach days, festivals, and vacation looks in candy pastels. Free shipping over $80.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-24T12:19:22Z
   Total Products: 10
 - [Hobo Bags](https://www.jellyaora.com/collections/hobo-bags): Shop Jellyaora Hobo Bags — soft slouchy plush bags with relaxed silhouette. Spacious, effortless style for everyday carry. Ships in 3–7 business days.
   Updated: 2026-10-26T11:24:34Z
   Total Products: 6
 - [Soft & Snuggly](https://www.jellyaora.com/collections/plush-fluffy-handbags): Meet your new cozy favorite. Shop plush handbags, fluffy purses and soft statement bags made to bring a little joy to your everyday outfits.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-27T12:19:53Z
   Total Products: 11
 - [Cute & Chic](https://www.jellyaora.com/collections/cute-mini-handbags-purses): Discover cute handbags with a polished twist. Explore mini purses, structured styles and playful bags for everyday outfits and special plans.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-27T12:19:53Z
   Total Products: 17
 - [Laid-Back & Easy](https://www.jellyaora.com/collections/casual-tote-shoulder-bags): Find your easy everyday bag. Explore denim totes, relaxed shoulder bags and versatile handbags for coffee runs, travel days and casual outfits.
-  Updated: 2026-10-26T11:24:34Z
+  Updated: 2026-11-28T12:21:59Z
   Total Products: 17
 - [Bold & Playful](https://www.jellyaora.com/collections/unique-statement-bags): Stand out your way with playful handbags, bold colors and unexpected shapes. Shop unique statement bags, novelty purses and eye-catching styles.
   Updated: 2026-11-21T12:21:17Z
   Total Products: 6
 - [Gifts to Make Her Smile](https://www.jellyaora.com/collections/handbag-gifts-for-her): Looking for a gift she'll love? Explore cute handbags, plush purses and unique bags for birthdays, holidays and thoughtful just-because surprises.
-  Updated: 2026-11-21T12:21:17Z
+  Updated: 2026-11-27T12:19:53Z
   Total Products: 12
 
 ## Blogs
