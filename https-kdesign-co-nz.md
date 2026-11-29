@@ -6,7 +6,7 @@
 - Timezone: Pacific/Auckland
 - Created At: 2024-10-07T20:11:51Z
 - Contact Email: k@kdesign.co.nz
-- Updated At: 2026-11-22T01:02:39.529Z
+- Updated At: 2026-11-29T01:06:49.090Z
 
 ## Products
 
@@ -143,7 +143,7 @@
   Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/GameImage.png?v=1786584963
   Price: $24.35 NZD
 - [Coin Purses](https://kdesign.co.nz/products/coin-purse): The K Design coin purse — small in size, big on style. The perfect companion for travel, everyday carry, or gifting. At 13cm x 8.5cm, it holds coins, cards, and the little things that always go missing. Crafted from waterproof-treated, tight-weave 100% cotton with a robust zip top, and finished in our signature New Zealand designs. 13cm x 6.5cm | Waterproof treated 100% cotton | Recycled yarn
-  Updated: 2026-10-31T08:31:27Z
+  Updated: 2026-11-25T02:39:27Z
   Vendor: K DESIGN
   Product Type: Coin Purse
   Availability: Available
@@ -341,7 +341,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/CushionCabbage.png?v=1786667201
     Price: $10.87 NZD
 - [Coasters](https://kdesign.co.nz/products/coasters): Designed in New Zealand, these sets of 6 coasters are as practical as they are fun. Pick your style — wine-related sayings or NZ designs — in White or Black. Made from recyclable Grade 5 polypropylene, each set comes with a handy strap for storage. 105mm x 105mm.
-  Updated: 2026-09-09T04:15:06Z
+  Updated: 2026-11-27T04:07:36Z
   Vendor: K DESIGN
   Product Type: Coasters
   Availability: Available
@@ -509,7 +509,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/Tote_Cabbage.png?v=1786657949
     Price: $11.74 NZD
 - [Placemats](https://kdesign.co.nz/products/placemats): Set the table with a side of humour. These bestselling placemats feature funny wine-related quotes, available in black with white writing or white with black writing. Great for both indoor and alfresco dining. Made from recyclable Grade 5 polypropylene, designed in New Zealand. Set of 6 with storage strap. 235mm x 320mm.
-  Updated: 2026-09-09T04:15:11Z
+  Updated: 2026-11-27T04:07:36Z
   Vendor: K DESIGN
   Product Type: Placemats
   Availability: Available
@@ -541,7 +541,7 @@
   Updated: 2026-11-14T12:20:16Z
   Total Products: 1
 - [Cotton Wallets & Coin Purses](https://kdesign.co.nz/collections/travel-wallets-coin-purses): Keep your documents handy in these stylish, 100% recycled cotton wallets and coin purses featuring a range of New Zealand designs.
-  Updated: 2026-10-31T11:19:25Z
+  Updated: 2026-11-25T12:22:35Z
   Total Products: 2
 - [Mens & Womens Aprons](https://kdesign.co.nz/collections/mens-womens-aprons): Both function and funny, our gorgeous aprons will give you something to smile about. A great gift for anyone who enjoys spending time in the kitchen or by the BBQ.
   Updated: 2026-09-23T13:12:03Z
@@ -553,10 +553,10 @@
   Updated: 2026-11-14T12:20:16Z
   Total Products: 3
 - [Kitchen, Tableware & Things](https://kdesign.co.nz/collections/kitchen-tableware): From the kitchen to the table, our Kitchen & Tableware collection brings bold New Zealand design into your everyday. Featuring aprons, coasters, placemats, pot mats, shoe bags and oven mitts — practical pieces that make great gifts too.
-  Updated: 2026-11-14T12:20:16Z
+  Updated: 2026-11-27T12:23:14Z
   Total Products: 15
 - [New Zealand](https://kdesign.co.nz/collections/new-zealand): Take home a little piece of New Zealand with these gorgeous New Zealand momentos.
-  Updated: 2026-11-14T12:20:16Z
+  Updated: 2026-11-27T12:23:14Z
   Total Products: 13
 
 ## Store Pages
