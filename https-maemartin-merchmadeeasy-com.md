@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-02-20T20:48:59Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T00:55:27.242Z
+- Updated At: 2026-11-29T01:06:10.966Z
 
 ## Products
 
@@ -153,16 +153,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://maemartin.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-21T12:25:46Z
+  Updated: 2026-11-22T12:24:36Z
   Total Products: 4
 - [Apparel](https://maemartin.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-21T12:25:46Z
+  Updated: 2026-11-22T12:24:36Z
   Total Products: 2
 - [Accessories](https://maemartin.merchmadeeasy.com/collections/accessories)
   Updated: 2026-11-21T12:25:46Z
   Total Products: 2
 - [All](https://maemartin.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-21T12:25:46Z
+  Updated: 2026-11-22T12:24:36Z
   Total Products: 4
 
 ## Store Pages
