@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2023-01-12T13:16:06Z
 - Contact Email: hello@betalafragrance.com
-- Updated At: 2026-11-22T00:19:22.822Z
+- Updated At: 2026-11-29T00:21:00.508Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/Chandan_9d49543c-c1d5-4266-84c9-c4a340a0335d.jpg?v=1777642615
   Price: ₹249.00 INR
 - [Betala Fragrance | Gulab/Rose Flavour Dhoop Stick | Buy Online](https://www.betalafragrance.com/products/betala-fragrance-gulab-rose-flavour-dhoop-stick): Betala Fragrance is know for the quality of fragrance it provides and in this pack it provides Rose Flavour dhoop batti Dhoop has always been at first position while offering prayers in pooja Experience the pure tradition at your home with BETALA FRAGARNCE Premium Quality incense Dhoop Sticks.
-  Updated: 2026-11-11T16:23:46Z
+  Updated: 2026-11-26T17:45:00Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/CHANDANPOWDER.jpg?v=1710598219
   Price: ₹199.00 INR
 - [Betala Fragrance | Loban Flavour Sambrani Dhoop Powder, 200 Gm Pack](https://www.betalafragrance.com/products/betala-fragrance-loban-flavour-sambrani-dhoop-powder-200-gm-pack-1): About Brand : BETALA FRAGARNCE is known for modernizing the skills of artisans and introducing the traditional and authentic creations to the world About Product : These most amazing Dhoop Powders are made from pure wood powder & natural herbs, they and widely used for spiritual purpose, also for meditation, yoga, ceremony, aesthetic, medicinal and healing purpose Loban has always been at first position while offering prayers in puja experience the pure tradition at your home with Betala Fragrance Chandan Sambrani dhoop powder Common benefits of our Non Charcoal Dhoop Powder : ✓ Non Charcoal Dhoop is safe for your health ✓ Freshen up mind and body ✓ Lighten up the mood ✓ Relieves stress and anxiety ✓ Improves sleep quality Safer alternative of chemical air fresheners : Made with high quality ingredients Natural flavor dhup powder with pleasant aroma The most amazing popular flavour of all time Loban fragrance Pack 200 gram jar of dhoop powder with long lasting fragrance (10 gm of powder last for approx. 45 minutes) Steel Burner Plate included in the box Unlike stick , incense sticks, dhoop cones, cups and other forms of fragrance diffusers it emits lesser smoke and more fragrance | Buy this authentic Charcoal Free Dhoop Powder for pooja room or gift it to your dear ones to enjoy variety of exotic fragrances |
-  Updated: 2026-10-05T15:16:07Z
+  Updated: 2026-11-22T12:33:46Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Powder
   Availability: Available
@@ -116,7 +116,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/AttarPhool.jpg?v=1777642181
   Price: ₹249.00 INR
 - [Betala Fragrance Jasmine Flavour Dhoop Stick | Buy Dhoop Agarbatti Sambrani Online](https://www.betalafragrance.com/products/betala-fragrance-non-charcoal-jasmine-flavour-dhoop-stick): Betala Fragrance brand is know for the best quality of fragrance it provides shop Jasmine Flavour dhoop sticks , company manufactures luxury dhoop batti, natural masala agarbattis, organic sambrani dhup cup, premium dhoop cone, backflow incense cones, aroma oils, pooja items for home online delivery across India
-  Updated: 2026-10-28T08:30:18Z
+  Updated: 2026-11-28T17:06:42Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -158,7 +158,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/Saffron_ba164ef9-a640-4efb-8596-8b158af976db.jpg?v=1777647232
   Price: ₹249.00 INR
 - [Betala Fragrance Non-Charcoal Gulab/Rose Flavour Incense Stick | Buy Dhoop Agarbatti Sambrani Online](https://www.betalafragrance.com/products/betala-fragrance-non-charcoal-gulab-rose-flavour-incense-stick-perfumed-agarbatti): Betala Fragrance brand is know for the best quality of fragrance it provides shop gulab rose Flavour dhoop sticks , company manufactures luxury dhoop batti, natural masala agarbattis, organic sambrani dhup cup, premium dhoop cone, backflow incense cones, aroma oils, pooja items for home online delivery across India
-  Updated: 2026-10-18T01:40:10Z
+  Updated: 2026-11-27T14:43:06Z
   Vendor: www.betalafragrance.com
   Product Type: Incense Stick
   Availability: Available
@@ -186,7 +186,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/MUSKAG.jpg?v=1779024593
   Price: ₹249.00 INR
 - [Betala Fragrance Non-Charcoal Saffron Flavour Incense Stick | Buy Dhoop Agarbatti Sambrani Online](https://www.betalafragrance.com/products/betala-fragrance-non-charcoal-saffron-kesar-flavour-incense-stick-perfumed-agarbatti): Betala Fragrance brand is know for the best quality of fragrance it provides shop kesar Flavour dhoop sticks , company manufactures luxury dhoop batti, natural masala agarbattis, organic sambrani dhup cup, premium dhoop cone, backflow incense cones, aroma oils, pooja items for home online delivery across India
-  Updated: 2026-10-18T01:40:10Z
+  Updated: 2026-11-27T14:43:03Z
   Vendor: www.betalafragrance.com
   Product Type: Incense Stick
   Availability: Available
@@ -277,7 +277,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/Saffroncone.jpg?v=1710576089
   Price: ₹249.00 INR
 - [Betala Fragrance Chandan Flavour Dhoop Cones | Buy Dhoop Agarbatti Sambrani Online](https://www.betalafragrance.com/products/chandan-sandalwood-flavour-perfumed-dhoop-cones): Betala Fragrance brand is know for the best quality of fragrance it provides shop sandalwood Flavour dhoop cones, company manufactures luxury dhoop batti, natural masala agarbattis, organic sambrani dhup cup, premium dhoop stick, backflow incense cones, aroma oils, pooja items for home online delivery across India
-  Updated: 2026-10-21T06:19:15Z
+  Updated: 2026-11-24T15:56:07Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Cones
   Availability: Available
@@ -354,7 +354,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/ROSEBACKFLOW.jpg?v=1733842919
   Price: ₹249.00 INR
 - [Betala Fragrance Chandan, Gulab, Lavender & Oud Dhoop Stick  Bundle (100 g X 4 Pack)](https://www.betalafragrance.com/products/betala-fragrance-dhoop-stick-combo-chandan-gulab-lavender): ✅ Premium 4-in-1 Dhoop Stick BundleExperience four rich and soothing fragrances in one pack – Chandan, Gulab, Lavender & Oud. Perfect for daily pooja, meditation, relaxation, and creating a pleasant fragrance in your home. ✅ Pack DetailsThis bundle includes 4 packs of 100 g each. Each 100 g pack contains approximately 30–35 dhoop sticks, giving you a total of around 120–140 sticks. ✅ 4-Inch Dhoop SticksEach dhoop stick is 4 inches long and offers a burning time of approximately 35–40 minutes, making it suitable for daily use. ✅ Charcoal-Free & Bamboo-FreeMade using high-quality charcoal-free wood powder blend and dipped in aromatic perfumes for a rich, long-lasting fragrance experience. ✅ Ideal For Everyday UseBest suited for pooja rooms, home fragrance, meditation, yoga, festive occasions, and spiritual ambience.
-  Updated: 2026-11-16T04:59:25Z
+  Updated: 2026-11-22T12:33:45Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -683,14 +683,14 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/WHITEMUSKAG.jpg?v=1777566126
   Price: ₹249.00 INR
 - [Betala Fragrance | Chandan Lavender Gulab Oudh Combo Agarbatti Stick](https://www.betalafragrance.com/products/betala-fragrance-agarbatti--bundle-chandan-gulab-lavender-oudh): Shop our Perfumed Incense Non-Charcoal Agarbatti, containing 4 delightful flavors of 100 Gm each - Chandan, Gulab, Lavender, Oudh. Each pack holds around 60 sticks, 9-inch long, with a burning time of 40 minutes per stick. Discover a fragrant journey with our premium agarbatti sticks. Buy Betala Fragrance Online
-  Updated: 2026-11-19T04:49:06Z
+  Updated: 2026-11-23T06:32:16Z
   Vendor: www.betalafragrance.com
   Product Type: Incense Stick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/CGLOAGCOMBO.jpg?v=1778597524
   Price: ₹450.00 INR
 - [Betala Fragrance Non-Charcoal Kesar Chandan Flavour Incense Stick | Buy Dhoop Agarbatti Sambrani Online](https://www.betalafragrance.com/products/kesar-chandan-flavour-incense-stick-perfumed-agarbatti): Betala Fragrance brand is know for the best quality of fragrance it provides shop Kesar Chandan Flavour Incense sticks , company manufactures luxury dhoop batti, natural masala agarbattis, organic sambrani dhup cup, premium dhoop cone, backflow incense cones, aroma oils, pooja items for home online delivery across India
-  Updated: 2026-11-21T07:17:55Z
+  Updated: 2026-11-27T14:43:03Z
   Vendor: www.betalafragrance.com
   Product Type: Incense Stick
   Availability: Available
@@ -718,7 +718,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/SAFFRONPOWDER.jpg?v=1710599274
   Price: ₹199.00 INR
 - [Betala Fragrance | Musk Patchouli Saffron Oudh Combo Agarbatti Stick](https://www.betalafragrance.com/products/copy-of-betala-fragrance-agarbatti--bundle-musk-oud-patchouli-saffron-100-g-x-4-pack): Shop our Perfumed Incense Non-Charcoal Agarbatti, containing 4 delightful flavors of 100 Gm each - Musk, Patchouli, Saffron & Oudh. Each pack holds around 60 sticks, 9-inch long, with a burning time of 40 minutes per stick. Discover a fragrant journey with our premium agarbatti sticks. Buy Betala Fragrance Online
-  Updated: 2026-11-21T04:49:46Z
+  Updated: 2026-11-24T09:45:28Z
   Vendor: www.betalafragrance.com
   Product Type: Incense Stick
   Availability: Available
@@ -788,7 +788,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/FAAODSCOMBO.jpg?v=1778597074
   Price: ₹450.00 INR
 - [Betala Fragrance Chandan, Gulab, Lavender & Oud Dhoop Cone  Bundle (30 pc X 4 Pack)](https://www.betalafragrance.com/products/betala-fragrance-dhoop-cone--bundle-chandan-gulab-lavender-oud-30-pc-x-4-pack-copy): ✅ Dhoop Cone Flavour : Premium Bundle of Chandan, Gulab, Lavender & Oud ✅ No of Cones : In this packing there will be 30 Cone in each pack, Total 4 Packs of 30 pc Cone each pack. ✅ Size of Dhoop Cone : Size of Cone will be 2 Inch Long with burning time of appox. 40 Minutes ✅ Ingredients : Made from 100% charcoal free wooden powder and dipped in aromatic perfumes
-  Updated: 2026-11-18T12:01:25Z
+  Updated: 2026-11-27T14:31:17Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -851,7 +851,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/MWAODCCOMBO_a61d6994-5bff-4f54-a32f-62dfbd4e980e.jpg?v=1778592157
   Price: ₹450.00 INR
 - [Betala Fragrance | Attar Gulab Dhoop Stick | Buy Online](https://www.betalafragrance.com/products/attar-gulab-dhoop-stick): Betala Fragrance is know for the quality of fragrance it provides and in this pack it provides Rose Flavour dhoop batti Dhoop has always been at first position while offering prayers in pooja Experience the pure tradition at your home with BETALA FRAGARNCE Premium Quality incense Dhoop Sticks.
-  Updated: 2026-11-16T06:04:26Z
+  Updated: 2026-11-24T06:09:26Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -879,7 +879,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/APSODCCOMBO.jpg?v=1778600806
   Price: ₹450.00 INR
 - [Betala Fragrance Attar oud, Oudh, Musk & White Musk Dhoop Stick  Bundle (100 g X 4 Pack)](https://www.betalafragrance.com/products/betala-fragrance-attar-oud-oudh-musk-white-musk-dhoop-stick--bundle-100-g-x-4-pack-copy): ✅ Dhoop Stick Fragrance : Premium Bundle of Attar oud, Oudh, Musk & White Musk ✅ No of Sticks : In 100 gram packing there will be approx. 30-35 Sticks, Total 4 Packs of 100 gm Sticks ✅ Size of Incense Stick : Size of Agarbathi will be 4 Inch Long with burning time of approx. 40 Minutes ✅ Ingredients : Made from 100% charcoal free wooden powder and dipped in aromatic perfumes
-  Updated: 2026-10-11T16:12:55Z
+  Updated: 2026-11-28T17:06:46Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -914,7 +914,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/SANDELLIUM8INCH.jpg?v=1781420832
   Price: ₹499.00 INR
 - [Betala Fragrance Shahi Pushp 8" inch Long Perfumed Dhoop Stick, 60 count](https://www.betalafragrance.com/products/betala-fragrance-shahipushp-8-inch-long-perfumed-dhoop-stick-60-count): Bring home a refreshing Rose / Gulab fragrance experience with premium 8-inch Shahi Pushp Perfumed Dhoop Sticks by Betala Fragrance. Crafted for peaceful mornings, relaxing evenings, and a luxurious home atmosphere, each dhup stick fills your space with a soft long-lasting floral aroma that instantly refreshes the mood. ✨ Premium fragrance of Gulab & Kesar🔥 Charcoal-free & bamboo-free📏 Long 8-inch dhoop sticks⏳ Slow burning with long-lasting fragrance🏡 Perfect for pooja, relaxation & everyday freshness📦 60 premium dhoop sticks per pack Turn every corner of your home into a calm, fresh, and positive space with Shahi pushp.
-  Updated: 2026-11-18T03:05:46Z
+  Updated: 2026-11-23T14:53:35Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -963,7 +963,7 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/aquaagarbatti_27a1cd10-6765-48c4-b4dc-883b94416682.jpg?v=1783953419
   Price: ₹0.00 INR
 - [🎁 Free Gift - Aqua Flavour Perfumed Dhoop Stick - 50 G](https://www.betalafragrance.com/products/🎁-free-gift-aqua-flavour-perfumed-dhoop-stick-50-g)
-  Updated: 2026-11-18T11:49:55Z
+  Updated: 2026-11-22T12:33:45Z
   Vendor: Betala Fragrance
   Product Type: 
   Availability: Available
@@ -998,21 +998,21 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/SANDALGOLD2.jpg?v=1783953379
   Price: ₹0.00 INR
 - [🎁 Free Gift -  Metalic Sandal Gold Fragrance Incense Stick | Perfumed Agarbatti - 50 G](https://www.betalafragrance.com/products/🎁-free-gift-metalic-sandal-gold-fragrance-incense-stick-perfumed-agarbatti-50-g)
-  Updated: 2026-11-18T03:05:48Z
+  Updated: 2026-11-27T14:43:07Z
   Vendor: Betala Fragrance
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/SANDALGOLD2_b6f05078-f1bf-4375-b994-d2e8b4401717.jpg?v=1783953655
   Price: ₹0.00 INR
 - [🎁 Free Gift - Sandal Gold Perfumed Dhoop Stick - 50 G](https://www.betalafragrance.com/products/🎁-free-gift-sandal-gold-perfumed-dhoop-stick-50-g)
-  Updated: 2026-11-21T07:17:46Z
+  Updated: 2026-11-28T17:06:42Z
   Vendor: Betala Fragrance
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/sandalgold_9ead0ae5-0eac-419b-9451-3e65bd1f873b.png?v=1783953658
   Price: ₹0.00 INR
 - [Betala Fragrance SandalGold Dhoop Stick | Buy Dhoop Agarbatti Sambrani Online](https://www.betalafragrance.com/products/betala-fragrance-sandalgold-perfumed-dhoop-stick-200-gm): Betala Fragrance brand is know for the best quality of fragrance it provides shop sandalgold Flavour dhoop sticks , company manufactures luxury dhoop batti, natural masala agarbattis, organic sambrani dhup cup, premium dhoop cone, backflow incense cones, aroma oils, pooja items for home online delivery across India
-  Updated: 2026-11-12T17:25:27Z
+  Updated: 2026-11-27T17:54:31Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -1026,14 +1026,14 @@
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/MAINIMAGE.png?v=1787728359
   Price: ₹399.00 INR
 - [Handcrafted Wooden Dhoop & Agarbatti Holder | Incense Stick Stand | 20 × 5 × 2.5 cm](https://www.betalafragrance.com/products/handcrafted-wooden-dhoop-agarbatti-holder-incense-stick-stand-20-5-2-5-cm): Add elegance to your daily pooja and incense ritual with the Betala Fragrance Handmade Wooden Dhoop Stick & Agarbatti Holder. Beautifully crafted for dhoop cone, dhup cups & regular agarbatti, it is perfect for your pooja room, meditation space, or home décor. Dimensions: 20 × 5 × 2.5 cmMaterial: Handmade WoodSuitable for: Dhoop Cone, Dhoop Cup & Agarbatti
-  Updated: 2026-10-05T15:16:02Z
+  Updated: 2026-11-27T14:31:17Z
   Vendor: Betala Fragrance
   Product Type: Incense Holder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0703/9460/9985/files/WITHDHOOPCONE.png?v=1787731263
   Price: ₹299.00 INR
 - [Betala Fragrance 8 in 1 Jasmine, Marigold, Champa, Lavender, White Musk, Gulab, Kewda & Mogra Dhoop Stick  Bundle (100 g X 8 Pack)](https://www.betalafragrance.com/products/betala-fragrance-8-in-1-jasmine-marigold-champa-lavender-white-musk-gulab-kewda-mogra-dhoop-stick): Premium 8-in-1 fragrance bundle featuring Jasmine, Marigold, Champa, Kewda, Gulab, Lavender, White Musk &amp; Mogra – perfect for daily pooja, meditation, relaxation, and home fragrance.
-  Updated: 2026-11-21T14:35:45Z
+  Updated: 2026-11-27T06:58:37Z
   Vendor: www.betalafragrance.com
   Product Type: Dhoop Stick
   Availability: Available
@@ -1051,43 +1051,43 @@
 ## Collections
 
 - [Perfumed Agarbatti | Buy Incense Sticks Online](https://www.betalafragrance.com/collections/perfumed-agarbatti): Welcome to our online store, your premier destination for agarbatti (incense sticks), incense cones, and battis. With a wide range of fragrances, premium quality, and affordable prices, we are dedicated to providing you with the best online shopping experience for all your incense needs in India. Choose from a Variety of Incense Sticks: Explore our extensive collection of incense sticks and find the perfect fragrance to suit your preferences. Whether you seek traditional scents for puja and meditation, or unique and exotic aromas to create a luxurious ambiance, our range of agarbattis has something for everyone. Affordable Prices and Best Deals: We understand the importance of finding the best incense sticks at competitive prices. That's why we offer affordable rates and attractive deals on our premium products. Shop with us to get the most value for your money without compromising on quality. Premium Quality and Long-lasting Fragrance: We take pride in offering high-quality incense sticks that burn evenly, emit a delightful aroma, and create a serene atmosphere. Our incense sticks are made using pure ingredients, ensuring a long-lasting fragrance that lingers in your space. Convenient Online Shopping: With our user-friendly website, you can easily browse through our extensive selection of incense sticks and make your purchase with just a few clicks. Enjoy the convenience of shopping for your favorite incense sticks online, saving time and effort. Perfect for Pooja and Spiritual Practices: Our incense sticks are ideal for all your spiritual practices, including pooja, meditation, and creating a sacred environment. Experience the divine scents that help you connect with your inner self and enhance your spiritual journey. Wide Range of Fragrances and Scents: From floral and fruity scents to woody and earthy tones, our incense sticks offer a diverse range of fragrances to cater to your unique preferences. Experience the soothing aroma of rose, jasmine, sandalwood, and many more captivating scents. Luxury and Premium Brands: Discover our exquisite collection of luxury and premium brands that provide the ultimate incense experience. These high-end incense sticks are crafted using traditional methods and precious ingredients, creating a luxurious ambiance and elevating your surroundings. Incense Accessories and Holders: Enhance your incense burning experience with our range of incense holders, ceramic stands, and accessories. These beautifully designed items not only hold your incense sticks securely but also add an aesthetic touch to your space. Fast and Secure Delivery: We understand the excitement of receiving your incense sticks promptly. That's why we ensure fast and secure delivery to your doorstep, so you can enjoy the heavenly scents without any delay. Customer Satisfaction: Your satisfaction is our top priority. We strive to provide exceptional customer service and ensure that your incense shopping experience with us is seamless and delightful. Should you have any queries or require assistance, our friendly customer support team is always ready to help. Shop with us now to experience the best smelling incense sticks and a hassle-free online purchasing experience. Create a blissful ambiance, elevate your spiritual practices, or find the perfect gift for your loved ones. Discover the joy of aromatic bliss with our premium incense sticks.
-  Updated: 2026-11-21T12:06:39Z
+  Updated: 2026-11-28T12:10:14Z
   Total Products: 32
 - [Perfumed Dhoop Sticks](https://www.betalafragrance.com/collections/dhoop-sticks): Betala Fragrance Premium Dhoop Sticks These most amazing Dhoop Sticks are widely used for spiritual purpose, also for meditation, yoga, ceremony, aesthetic, medicinal and healing purpose Common benefits of our Dhoop Stick : ✓ Freshen up mind and body ✓ Lighten up the mood ✓ Relieves stress and anxiety ✓ Improves sleep quality
-  Updated: 2026-11-21T12:06:39Z
+  Updated: 2026-11-24T12:07:07Z
   Total Products: 34
 - [Backflow Cone](https://www.betalafragrance.com/collections/backflow-burner): creating a smoke fountain giving the surrounding a spiritual feel.
   Updated: 2026-07-18T11:06:46Z
   Total Products: 7
 - [Sambrani Dhoop Powder](https://www.betalafragrance.com/collections/sambrani-dhoop-powder): These are made from pure wood powder & natural herbs, which are widely used for spiritual purpose, also for meditation, yoga, ceremony, aesthetic, medicinal and healing purpose. It is ideal for pooja. It also contains a dhoop plate. It has a very pleasant aroma which has a spiritual feel helping the mind and body to relax. It is made of non charcoal dhoop which is safe for health. It is a safe alternative of chemical air freshener. It emits lesser smoke and more fragrance.
-  Updated: 2026-08-08T11:06:35Z
+  Updated: 2026-11-23T12:06:11Z
   Total Products: 7
 - [Perfumed Dhoop Cones](https://www.betalafragrance.com/collections/dhoop-cones): Dhoop cones can be used for a variety of purposes, like an air purifier and during meditation These incense sticks are suitable for room fragrance, spa, yoga, and so on. They are made from natural materials, and their heavenly aroma will give relief to your mind and soul. You can keep these spiritual products at your home or workplace as per your preference. They are made of ingredients such as aromatic oil, sandalwood, natural plant produce, and more. Burning of dhoop is considered to bring good luck, happiness, and prosperity. It is an age-old practice performed while worshipping gods and goddesses to remove negative energy. These cones can create a peaceful environment, and reduce anxiety and stress with their healing odour. Incense sticks with and without fragrances are available online. You can compare all the alternatives and place your order online from the comfort of your home
-  Updated: 2026-10-31T11:05:27Z
+  Updated: 2026-11-25T12:06:46Z
   Total Products: 29
 - [Best ](https://www.betalafragrance.com/collections/best-)
-  Updated: 2026-11-21T12:06:39Z
+  Updated: 2026-11-28T12:10:14Z
   Total Products: 19
 - [New Lauch](https://www.betalafragrance.com/collections/new-lauch)
-  Updated: 2026-11-18T12:06:39Z
+  Updated: 2026-11-24T12:07:07Z
   Total Products: 33
 - [Best  Combo](https://www.betalafragrance.com/collections/best--combo): Now get our best  products bundle at just Rs 450 /-
-  Updated: 2026-11-21T12:06:39Z
+  Updated: 2026-11-28T12:10:14Z
   Total Products: 19
 - [Cow Dung Dhoop/Agarbatti](https://www.betalafragrance.com/collections/cow-dung-dhoop): Cow Dung Dhoop/Agarbatti are made from cow dung, ghee, dhoop mixture and guggal essence powder (100% natural dhoop)
   Updated: 2026-11-16T12:07:40Z
   Total Products: 1
 - [Navratri Special Offer](https://www.betalafragrance.com/collections/navratri-special-offer): Celebrate Navratri & Nav Varsh with divine fragrance.Get 30% OFF on purchase of any 3 products using  code NAVRATRI.Offer valid till 27 March.
-  Updated: 2026-11-21T12:06:39Z
+  Updated: 2026-11-28T12:10:14Z
   Total Products: 110
 - [Dhoop Sticks Best Seller Combo](https://www.betalafragrance.com/collections/dhoop-sticks-best-seller-combo): Experience the divine aroma with Betala Fragrance Dhoop Sticks Best Seller Combo, a collection of our most popular fragrances designed for pooja, meditation, and daily rituals. These charcoal-free and bamboo-free dhoop sticks are carefully crafted to produce low smoke and a long-lasting fragrance that keeps your home fresh and spiritually uplifting. Each stick offers 25–30 minutes of slow burning, making it perfect for morning and evening pooja. 🌿 Product Highlights• Charcoal-Free Dhoop Sticks• Bamboo-Free Formula• Rich & Long-Lasting Fragrance• Ideal for Home, Temple & Meditation• Premium Quality from Betala Fragrance Make every pooja special with the Best Seller Combo from Betala Fragrance.
-  Updated: 2026-11-18T12:06:39Z
+  Updated: 2026-11-27T12:06:38Z
   Total Products: 7
 - [8" INCH LONG DHOOP STICK](https://www.betalafragrance.com/collections/8-inch-dhoop-stick)
-  Updated: 2026-11-18T12:06:39Z
+  Updated: 2026-11-24T12:07:07Z
   Total Products: 8
 - [Incense Holder](https://www.betalafragrance.com/collections/incense-holder): Discover elegant Incense Holders by Betala Fragrance, designed to beautifully hold your dhoop sticks and agarbatti while keeping ash collected. Crafted with attractive designs and quality materials, these holders are perfect for your pooja room, meditation space, home décor, and daily incense rituals.
-  Updated: 2026-10-31T06:31:57Z
+  Updated: 2026-11-28T12:10:14Z
   Total Products: 2
 
 ## Blogs
@@ -1311,6 +1311,15 @@
     Author: Lokpal
   - [Primary Keyword: Betala Fragrance Champa Perfumed Dhoop Cones](https://www.betalafragrance.com/blogs/news/primary-keyword-betala-fragrance-champa-perfumed-dhoop-cones): Primary Keyword: Betala Fragrance Champa Perfumed Dhoop Cones
     Updated: 2026-11-18T18:00:51Z
+    Author: Lokpal
+  - [Betala Fragrance Mount Black Dhoop Cones: Enhance Your Meditation Rituals](https://www.betalafragrance.com/blogs/news/betala-fragrance-mount-black-dhoop-cones-enhance-your-meditation-rituals): Betala Fragrance Mount Black Dhoop Cones: Enhance Your Meditation Rituals
+    Updated: 2026-11-22T18:00:27Z
+    Author: Lokpal
+  - [Primary Keyword: Handcrafted Wooden Dhoop Holder](https://www.betalafragrance.com/blogs/news/primary-keyword-handcrafted-wooden-dhoop-holder): Primary Keyword: Handcrafted Wooden Dhoop Holder
+    Updated: 2026-11-23T18:01:11Z
+    Author: Lokpal
+  - [Benefits of Betala Fragrance Attar Oudh Incense Stick](https://www.betalafragrance.com/blogs/news/benefits-of-betala-fragrance-attar-oudh-incense-stick): Benefits of Betala Fragrance Attar Oudh Incense Stick
+    Updated: 2026-11-25T18:00:49Z
     Author: Lokpal
 
 ## Store Pages
