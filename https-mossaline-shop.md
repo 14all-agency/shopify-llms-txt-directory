@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-28T13:02:33Z
 - Contact Email: yasarrolande561@gmail.com
-- Updated At: 2026-11-21T01:22:58.960Z
+- Updated At: 2026-11-29T01:44:29.364Z
 
 ## Products
 
@@ -1564,6 +1564,15 @@
     Author: Mossaline
   - [Enhance Your Space with Mossaline™ Live Simply Give Thanks Signs for Cozy Cottagecore Home Decor](https://mossaline.shop/blogs/news/enhance-your-space-with-mossaline™-live-simply-give-thanks-signs-for-cozy-cottagecore-home-decor): Enhance Your Space with Mossaline™ Live Simply Give Thanks Signs for Cozy Cottagecore Home Decor
     Updated: 2026-11-18T11:05:35Z
+    Author: Mossaline
+  - [Mossaline™ Skeleton Yard Stakes: Cottagecore Home Decor and Cozy Autumn Styling for Ultimate Seasonal Accents](https://mossaline.shop/blogs/news/mossaline™-skeleton-yard-stakes-cottagecore-home-decor-and-cozy-autumn-styling-for-ultimate-seasonal-accents): Mossaline™ Skeleton Yard Stakes: Cottagecore Home Decor and Cozy Autumn Styling for Ultimate Seasonal Accents
+    Updated: 2026-11-23T11:04:33Z
+    Author: Mossaline
+  - [Transform Your Cozy Autumn Space with Mossaline™ Framed Acrylic Shore Birds Painting and Delightful Cottagecore Home Decor](https://mossaline.shop/blogs/news/transform-your-cozy-autumn-space-with-mossaline™-framed-acrylic-shore-birds-painting-and-delightful-cottagecore-home-decor): Transform Your Cozy Autumn Space with Mossaline™ Framed Acrylic Shore Birds Painting and Delightful Cottagecore Home Decor
+    Updated: 2026-11-24T11:03:41Z
+    Author: Mossaline
+  - [Transform Cozy Cottage Decor with Mossaline™ Silicone Feeding Set and Charming Rustic Accents](https://mossaline.shop/blogs/news/transform-cozy-cottage-decor-with-mossaline™-silicone-feeding-set-and-charming-rustic-accents): Transform Cozy Cottage Decor with Mossaline™ Silicone Feeding Set and Charming Rustic Accents
+    Updated: 2026-11-25T11:04:34Z
     Author: Mossaline
 
 ## Store Pages
