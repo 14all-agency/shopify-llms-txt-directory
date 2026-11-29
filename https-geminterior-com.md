@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-07-27T04:31:22Z
 - Contact Email: ramirezjoshuavpnwu7318@gmail.com
-- Updated At: 2026-11-21T01:21:24.997Z
+- Updated At: 2026-11-29T01:32:36.656Z
 
 ## Products
 
@@ -3003,59 +3003,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14064BU..jpg?v=1790758517
     Price: $238.80 USD
-- [Latimer Outdoor Sconce | Wall Sconces | Geminterior](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture): Elegant in its simplicity—Latimer reimagines the lantern sconce with a streamlined design. Shop Latimer Outdoor Sconce at Geminterior.
-  Updated: 2026-10-03T15:44:25Z
-  Vendor: geminterior
-  Product Type: Wall Sconces
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2598bk-ll.jpg?v=1790758519
-  - [Black / Medium](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475850431)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2594bk_3.jpg?v=1790758519
-    Price: $228.00 USD
-  - [Bronze / Medium](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475883199)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2594bu_3.jpg?v=1790758519
-    Price: $228.00 USD
-  - [Black / Small](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475915967)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2590bk_1.jpg?v=1790758519
-    Price: $178.80 USD
-  - [Bronze / Small](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475948735)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2590bu_1.jpg?v=1790758519
-    Price: $178.80 USD
-  - [Black / Large](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475981503)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2595bk_2.jpg?v=1790758520
-    Price: $308.40 USD
-  - [Bronze / Large](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529476014271)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2595bu_1.jpg?v=1790758519
-    Price: $308.40 USD
-  - [Bronze / Extra Large](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529476047039)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2598bu-ll.jpg?v=1790758519
-    Price: $442.80 USD
-  - [Black / Extra Large](https://geminterior.com/products/latimer-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529476079807)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/2598bk-ll.jpg?v=1790758519
-    Price: $442.80 USD
-- [Pearce Floor Lamp | Floor Lamps | Geminterior](https://geminterior.com/products/pearce-floor-lamp-living-room-floor-lamp-for-living-rooms-light): Colin King has emerged as a definitive voice in modern American design with a signature aesthetic that stems from a focus on visual storytelling. Shop.
-  Updated: 2026-10-03T15:44:26Z
-  Vendor: geminterior
-  Product Type: Floor Lamps
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/PFL7764-PBR.jpg?v=1790758521
-  Price: $415.20 USD
-- [Payal Table Lamp, Lava | Table Lamps | Geminterior](https://geminterior.com/products/payal-table-lamp-lava-designer-table-lamp-for-nightstands): The Payal lamp features an organic feel with a base that gently curves into a thinner neck. Shop Payal Table Lamp, Lava at Geminterior.
-  Updated: 2026-10-03T15:44:26Z
-  Vendor: geminterior
-  Product Type: Table Lamps
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/payal-table-lamp-lava_1.jpg?v=1790758523
-  Price: $280.80 USD
-[List Continued](https://geminterior.com/a/llms-agent/llms.txt?shop=1aibqq-vx.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM3NTY3MjM0NDc2NywibGFzdF92YWx1ZSI6IjE1Mzc1NjcyMzQ0NzY3In0%3D)
+[List Continued](https://geminterior.com/a/llms-agent/llms.txt?shop=1aibqq-vx.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM3NTY3MjIxMzY5NSwibGFzdF92YWx1ZSI6IjE1Mzc1NjcyMjEzNjk1In0%3D)
 
 ## Collections
 
@@ -3173,6 +3121,15 @@
     Author: Geminterior
   - [Cavendish Sconce: Transforming Bedrooms with Ambient Wall Sconces and Designer Pendant Lights for Layered Lighting Solutions](https://geminterior.com/blogs/news/cavendish-sconce-transforming-bedrooms-with-ambient-wall-sconces-and-designer-pendant-lights-for-layered-lighting-solutions): Cavendish Sconce: Transforming Bedrooms with Ambient Wall Sconces and Designer Pendant Lights for Layered Lighting Solutions
     Updated: 2026-11-18T01:08:09Z
+    Author: Geminterior
+  - [Elevate Your Dining Space with Nido Chandelier: Integrating Modern Ceiling Lighting and Designer Pendant Lights for a Luxurious Experience](https://geminterior.com/blogs/news/elevate-your-dining-space-with-nido-chandelier-integrating-modern-ceiling-lighting-and-designer-pendant-lights-for-a-luxurious-experience): Elevate Your Dining Space with Nido Chandelier: Integrating Modern Ceiling Lighting and Designer Pendant Lights for a Luxurious Experience
+    Updated: 2026-11-23T00:12:09Z
+    Author: Geminterior
+  - [Enhance Dining Elegance: Experience the Ondelle Pendant Light As a Masterpiece in Modern Ceiling Lighting Dining Room Chandeliers](https://geminterior.com/blogs/news/enhance-dining-elegance-experience-the-ondelle-pendant-light-as-a-masterpiece-in-modern-ceiling-lighting-dining-room-chandeliers): Enhance Dining Elegance: Experience the Ondelle Pendant Light As a Masterpiece in Modern Ceiling Lighting Dining Room Chandeliers
+    Updated: 2026-11-24T00:23:11Z
+    Author: Geminterior
+  - [Incorporating Melange Mini Flush Mount Light in Layered Ambient Lighting: A Comprehensive Guide to Modern Ceiling Lighting Tips for Dining Room Chandeliers and Coziness in Your Reading Nook](https://geminterior.com/blogs/news/incorporating-melange-mini-flush-mount-light-in-layered-ambient-lighting-a-comprehensive-guide-to-modern-ceiling-lighting-tips-for-dining-room-chandeliers-and-coziness-in-your-reading-nook): Incorporating Melange Mini Flush Mount Light in Layered Ambient Lighting: A Comprehensive Guide to Modern Ceiling Lighting Tips for Dining Room Chandeliers and Coziness in Your Reading Nook
+    Updated: 2026-11-25T01:01:25Z
     Author: Geminterior
 
 ## Store Pages
