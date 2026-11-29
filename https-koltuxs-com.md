@@ -6,7 +6,7 @@
 - Timezone: Europe/Istanbul
 - Created At: 2026-06-10T10:24:28Z
 - Contact Email: info@koltuxs.com
-- Updated At: 2026-11-22T01:11:48.629Z
+- Updated At: 2026-11-29T01:27:36.565Z
 
 ## Products
 
@@ -1165,7 +1165,119 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/m1005.png?v=1787959530
   Price: ₺0,00 TRY
-[List Continued](https://koltuxs.com/a/llms-agent/llms.txt?shop=htqbz3-g9.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MjA3OTE5Mzc4NjYwLCJsYXN0X3ZhbHVlIjoiOTIwNzkxOTM3ODY2MCJ9)
+- [Elit Köşe Takımı](https://koltuxs.com/products/elit-kose-takimi): KÖŞE (PUFLU): G-W: 267 D-D: 100 Y-H: 80 KÖŞE (PUFSUZ): G-W: 310 D-D: 100 Y-H: 80 SIRTI AÇIK HALİ: Y-H: 105 BERJER: G-W: 80 D-D: 70 Y-H: 73
+  Updated: 2026-11-28T22:43:31Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/1.png?v=1795628001
+  Price: ₺0,00 TRY
+- [Luna Sofa Koltuk Takımı](https://koltuxs.com/products/luna-sofa-koltuk-takimi): KANAPE: G-W: 230 D-D: 88 Y-H: 73 OTURUM: G-W: 180 D-D: 65 Y-H: 44 BERJER: G-W: 75 D-D: 115 Y-H: 80
+  Updated: 2026-11-28T13:40:36Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2520.54.25.png?v=1795629350
+  Price: ₺0,00 TRY
+- [Nero Berjer](https://koltuxs.com/products/nero-berjer): BERJER: Genişlik: 68 cm – Derinlik: 105 cm – Yükseklik: 90 cm
+  Updated: 2026-11-28T20:17:22Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2520.57.14.png?v=1795629500
+  Price: ₺0,00 TRY
+- [Sallanan Nova Berjer](https://koltuxs.com/products/sallanan-nova-berjer): BERJER: Genişlik: 70 cm – Derinlik: 120 cm – Yükseklik: 95 cm
+  Updated: 2026-11-28T23:06:20Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2520.59.32.png?v=1795629639
+  Price: ₺0,00 TRY
+- [Sallanan Relax Berjer](https://koltuxs.com/products/sallanan-relax-berjer): BERJER: Genişlik: 75 cm – Derinlik: 115 cm – Yükseklik: 80 cm PUF: Genişlik: 45 cm – Derinlik: 45 cm – Yükseklik: 45 cm
+  Updated: 2026-11-28T18:57:13Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2521.01.14.png?v=1795629873
+  Price: ₺0,00 TRY
+- [Sallanan Rosso Berjer](https://koltuxs.com/products/sallanan-rosso-berjer): BERJER: Genişlik: 85 cm – Derinlik: 90 cm – Yükseklik: 85 cm
+  Updated: 2026-11-28T23:11:20Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2521.06.13.png?v=1795630055
+  Price: ₺0,00 TRY
+- [Sehpalı Moka Berjer](https://koltuxs.com/products/sehpali-moka-berjer)
+  Updated: 2026-11-28T19:00:23Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2521.08.14.png?v=1795630165
+  Price: ₺0,00 TRY
+- [Dönen Lisa Berjer](https://koltuxs.com/products/donen-lisa-berjer): BERJER: Genişlik: 85 cm – Derinlik: 90 cm – Yükseklik: 85 cm
+  Updated: 2026-11-28T23:14:32Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2521.09.49.png?v=1795630291
+  Price: ₺0,00 TRY
+- [Beyaz Toffe Berjer](https://koltuxs.com/products/beyaz-toffe-berjer)
+  Updated: 2026-11-28T16:51:43Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2521.11.57.png?v=1795630371
+  Price: ₺0,00 TRY
+- [Sallanan Puffy Berjer](https://koltuxs.com/products/sallanan-puffy-berjer): BERJER: Genişlik: 80 cm – Derinlik: 75 cm – Yükseklik: 80 cm
+  Updated: 2026-11-28T21:36:37Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2521.14.42.png?v=1795630566
+  Price: ₺0,00 TRY
+- [Venoza Sehpa](https://koltuxs.com/products/venoza-sehpa): ORTA SEHPA 3D: 110 × 110 × 35 cm – 0,423 m³ – 35 kg UZUN MODÜL: 110 × 55 × 40 cm – 0,242 m³ – 5 kg ZİGON MODÜL: 55 × 55 × 45 cm – 0,136 m³ – 3 kg
+  Updated: 2026-11-28T18:27:21Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2522.17.02.png?v=1795634347
+  Price: ₺0,00 TRY
+- [Well Tedy Orta Sehpa](https://koltuxs.com/products/well-tedy-orta-sehpa): WELL TEDDY ORTA SEHPA 3D: 85 × 68 × 42 cm – 0,363 m³ – 15 kg BÜYÜK PUF: 45 × 45 × 45 cm – 0,236 m³ – 5 kg KÜÇÜK PUF: 38 × 38 × 39 cm – 0,136 m³ – 3 kg
+  Updated: 2026-11-28T20:17:37Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2522.19.00.png?v=1795634478
+  Price: ₺0,00 TRY
+- [Lanos Mutfak Masası](https://koltuxs.com/products/lanos-mutfak-masasi)
+  Updated: 2026-11-28T15:02:40Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2522.21.22.png?v=1795634556
+  Price: ₺0,00 TRY
+- [Milano Koltuk Takımı](https://koltuxs.com/products/milano-koltuk-takimi): ÜÇLÜ KOLTUK: 230 × 90 × 70 cm – 1,449 m³ – 55 kg BERJER: 80 × 80 × 75 cm – 0,480 m³ – 30 kg SEHPA SETİ: 100 × 100 × 36 cm – 0,360 m³ – 40 kg 60 × 60 × 42 cm – 0,152 m³ – 25 kg Açıklama: Yumuşak dokusuyla, modern çizgisiyle mekanlarınıza şıklık katacak tasarım.
+  Updated: 2026-11-28T18:13:51Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2522.25.07.png?v=1795634777
+  Price: ₺0,00 TRY
+- [Venedik Koltuk Takımı](https://koltuxs.com/products/venedik-koltuk-takimi): KÖŞE KOLTUK: 330 × 220 × 70 cm – 3,620 m³ – 120 kg BERJER: 95 × 80 × 60 cm – 0,456 m³ – 35 kg
+  Updated: 2026-11-28T18:25:02Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2522.26.46.png?v=1795634906
+  Price: ₺0,00 TRY
+- [Teddy Bear XL Koltuk](https://koltuxs.com/products/teddy-bear-xl-koltuk): TEDDY BEARS XL FİYAT: 32.000 TL ÖLÇÜLER: 270 × 125 × 80 cm HACİM: 2,700 m³ AĞIRLIK: 90 kg
+  Updated: 2026-11-28T21:17:29Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2522.29.03.png?v=1795635017
+  Price: ₺0,00 TRY
+[List Continued](https://koltuxs.com/a/llms-agent/llms.txt?shop=htqbz3-g9.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUxNDQ5OTI1MjQ1MiwibGFzdF92YWx1ZSI6IjE1NTE0NDk5MjUyNDUyIn0%3D)
 
 ## Collections
 
@@ -1173,23 +1285,23 @@
   Updated: 2026-11-03T12:16:32Z
   Total Products: 73
 - [Oturma Odası](https://koltuxs.com/collections/oturma-odasi)
-  Updated: 2026-11-03T12:16:32Z
-  Total Products: 14
+  Updated: 2026-11-25T19:29:09Z
+  Total Products: 28
 - [Koltuk Takımı](https://koltuxs.com/collections/koltuk-takimi)
-  Updated: 2026-10-23T11:28:52Z
-  Total Products: 12
+  Updated: 2026-11-25T19:31:25Z
+  Total Products: 15
 - [Köşe Koltuk Takımı](https://koltuxs.com/collections/kose-koltuk-takimi)
-  Updated: 2026-11-03T12:16:32Z
-  Total Products: 6
+  Updated: 2026-11-25T19:29:09Z
+  Total Products: 8
 - [Berjer](https://koltuxs.com/collections/berjer)
-  Updated: 2026-08-15T10:49:00Z
-  Total Products: 0
+  Updated: 2026-11-25T18:17:20Z
+  Total Products: 8
 - [TV Ünitesi](https://koltuxs.com/collections/tv-unitesi)
-  Updated: 2026-11-06T12:22:16Z
-  Total Products: 7
+  Updated: 2026-11-25T19:24:54Z
+  Total Products: 8
 - [Orta Sehpa](https://koltuxs.com/collections/orta-sehpasi)
-  Updated: 2026-11-14T12:20:55Z
-  Total Products: 4
+  Updated: 2026-11-25T19:21:52Z
+  Total Products: 6
 - [Zigon Sehpa](https://koltuxs.com/collections/zigon-sehpa)
   Updated: 2026-10-17T11:34:23Z
   Total Products: 10
@@ -1227,8 +1339,8 @@
   Updated: 2026-08-15T10:49:01Z
   Total Products: 0
 - [Yemek Odası](https://koltuxs.com/collections/yemek-odasi)
-  Updated: 2026-10-11T11:26:11Z
-  Total Products: 26
+  Updated: 2026-11-25T19:22:54Z
+  Total Products: 27
 - [Yemek Odası Takımı](https://koltuxs.com/collections/yemek-odasi-takimi)
   Updated: 2026-10-11T11:26:11Z
   Total Products: 17
@@ -1236,8 +1348,8 @@
   Updated: 2026-09-20T11:24:14Z
   Total Products: 11
 - [Mutfak Masası](https://koltuxs.com/collections/mutfak-masasi)
-  Updated: 2026-08-15T10:49:01Z
-  Total Products: 0
+  Updated: 2026-11-25T19:22:54Z
+  Total Products: 1
 - [Sandalye](https://koltuxs.com/collections/sandalye)
   Updated: 2026-10-20T11:22:46Z
   Total Products: 13
@@ -1352,7 +1464,7 @@
 ## Policies
 
 - [Privacy Policy](https://koltuxs.com/policies/privacy-policy)
-  Updated: 2026-11-01T01:58:00Z
+  Updated: 2026-11-26T00:10:22Z
 - [Shipping Policy](https://koltuxs.com/policies/shipping-policy)
   Updated: 2026-08-14T09:08:36Z
 - [Refund Policy](https://koltuxs.com/policies/refund-policy)
