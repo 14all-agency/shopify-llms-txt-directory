@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2026-08-03T13:53:40Z
 - Contact Email: accounts@fleeta.co.uk
-- Updated At: 2026-11-22T01:10:01.102Z
+- Updated At: 2026-11-29T01:20:44.636Z
 
 ## Products
 
 - [FLEECE POLO NECK OVERSIZED PONCHO / JUMPER](https://peppervale.co.uk/products/fleece-polo-neck-oversized-poncho-jumper): This fantastic fleece poncho from Rockthosecurves is an oversized beauty! With a poncho style and animal print design, this one-size fits all polo neck will keep you warm and looking fierce. Don't miss out on adding this must-have item to your wardrobe!
-  Updated: 2026-11-16T11:06:10Z
+  Updated: 2026-11-28T10:07:07Z
   Vendor: rockthosecurves
   Product Type: Jumper
   Availability: Available
@@ -389,7 +389,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1275.png?v=1786029433
     Price: £41.08 GBP
 - [Flared Hem Studded Butterflies Long Top](https://peppervale.co.uk/products/flared-hem-studded-butterflies-long-top): 🦋 Add a touch of sparkle to your everyday wardrobe with our Flared Hem Studded Butterflies Long Top. Beautifully designed with shimmering studded butterfly embellishments and a flattering flared hem, this stylish longline top offers the perfect blend of comfort and elegance. The relaxed fit drapes effortlessly, creating a flattering silhouette that's ideal for everyday wear. Perfect for pairing with leggings, jeans or jeggings, this versatile top is long enough to provide extra coverage while keeping your look effortlessly chic. Whether you're shopping, meeting friends or heading out for lunch, this is a piece you'll wear again and again. ✨ Why You'll Love It: 🦋 Sparkling studded butterfly design 👚 Flattering longline length 🌸 Stylish flared hem for a feminine silhouette 🌿 Soft, lightweight and comfortable fabric 💕 Relaxed fit for effortless everyday wear 👖 Perfect with leggings, jeans or jeggings ☀️ Ideal for casual days, holidays and weekends 💖 Designed to complement curves Style with skinny jeans and trainers for a relaxed daytime outfit, or pair with leggings, ankle boots and a statement bag for an effortlessly stylish look. Sparkly • Flattering • Effortlessly Stylish ✨ 💖 A must-have long top from Rockthosecurves™. ✨
-  Updated: 2026-11-04T08:23:06Z
+  Updated: 2026-11-23T15:39:05Z
   Vendor: rockthosecurves
   Product Type: swing top
   Availability: Available
@@ -841,7 +841,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-1500.png?v=1786029433
     Price: £32.58 GBP
 - [Sparkly Shimmer Off Shoulder Bardot Top](https://peppervale.co.uk/products/sparkly-shimmer-off-shoulder-bardot-top): Indulge in pure glamour with the Sparkly Shimmer Off Shoulder Bardot Top from RockThoseCurves.This stunning party top features a versatile Bardot neckline that can be worn either off the shoulder or slightly on for more coverage.The batwing sleeves add beautiful drama and movement, while the shimmering fabric catches the light to create a truly show-stopping look.Finished with a stretchy wide band hem, it offers comfort, shape and a flattering fit for every curve.The perfect plus-size party top when you want confidence, sparkle and standout style. ✨ Key Features ✨ Shimmer sparkle fabric — glamorous, eye-catching and perfect for party nights 💃 Off shoulder Bardot style — wear on or off the shoulders for multiple looks 🪽 Batwing sleeves — dramatic, flowy and beautifully flattering on curves 🩱 Stretchy wide band hem — comfortable, secure and smoothing 👚 Versatile party top ideal for evening, going-out or event dressing 💕 Designed for plus-size women with drape and movement in all the right places 📏 Available up to size 28
-  Updated: 2026-11-07T12:48:06Z
+  Updated: 2026-11-27T08:10:12Z
   Vendor: rockthosecurves
   Product Type: Blouse / Shirt
   Availability: Available
@@ -1695,7 +1695,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-9981_19d6204f-8cb2-40e1-92e5-b01eae0caf9c.png?v=1786029434
     Price: £26.92 GBP
 - [Tracksuit with Straight Leopard Panels](https://peppervale.co.uk/products/tracksuit-with-straight-leopard-panels): Take athleisure to the next level with our Tracksuit with Leopard Panels, combining comfort and bold style in one must-have outfit. Crafted with a fierce leopard panel design, this set adds a wild twist to classic loungewear, making it perfect for workouts, errands, or casual days out. The elasticated waist trousers offer a comfortable, flexible fit, while the matching top with leopard accents brings effortless coordination. Designed for plus-size curves, this tracksuit ensures you look and feel fabulous wherever your day takes you. Product Features: 🐆 Leopard panel detailing – Bold, on-trend styling 👖 Elasticated waist trousers – Comfortable and flattering 👕 Coordinated top with panels – Effortless matching look ✨ Versatile design – Perfect for workouts, lounging, or casual outings ➕ Plus-size fit – Designed for sizes 14–28 Stylish, comfortable, and unapologetically bold – this RockThoseCurves tracksuit is your go-to for everyday confidence and standout athleisure style.
-  Updated: 2026-11-21T16:40:16Z
+  Updated: 2026-11-28T13:17:36Z
   Vendor: rockthosecurves
   Product Type: Tracksuit
   Availability: Available
@@ -1879,7 +1879,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/ChatGPT_Image_May_25_2026_07_27_25_AM.png?v=1786029434
     Price: £25.50 GBP
 - [ROCKTHOSECURVES CRINKLE PLEATED ELASTIC WAIST TROUSERS](https://peppervale.co.uk/products/rockthosecurves-crinkle-pleated-elastic-waist-trousers): ROCKTHOSECURVES CRINKLE PLEATED ELASTIC WAIST TROUSERS features fine pleats, a high waist, and a straight leg design with an elasticated waist for maximum comfort and style. Elevate your wardrobe with these must-have pants from Rockthosecurves!
-  Updated: 2026-11-16T11:06:11Z
+  Updated: 2026-11-27T20:30:08Z
   Vendor: rockthosecurves
   Product Type: trousers
   Availability: Available
@@ -2244,37 +2244,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-8701.png?v=1786029437
     Price: £36.83 GBP
-- [Floral Sleeveless Elasticated Waist Jumpsuit](https://peppervale.co.uk/products/floral-sleeveless-elasticated-waist-jumpsuit): Say hello to effortless summer style with the Floral Sleeveless Elasticated Waist Jumpsuit 🌸Designed in a soft, stretchy fabric with a lined bodice and a flattering elasticated waist, it offers both comfort and confidence.The floral print adds a fresh, feminine touch while the relaxed fit ensures you’ll feel fabulous all day long.Ideal for holidays or casual wear, this is your go-to piece for looking stylish with zero effort. ✨ Key Features 🌺 All-over floral print — fresh, flattering & perfect for summer 💪 Stretchy fabric with a good weight and thickness for quality & comfort 👚 Fully lined top section for a smooth, flattering fit 💃 Elasticated waist defines your shape while keeping it comfy ☀️ Sleeveless design ideal for warm days and holidays 🧺 Easy-care & crease-resistant — perfect for packing 📏 True-to-size fit, available up to size 28
-  Updated: 2026-11-16T11:06:11Z
-  Vendor: rockthosecurves
-  Product Type: Jumpsuit
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1138.png?v=1786029437
-  - [BLUE / UK 14](https://peppervale.co.uk/products/floral-sleeveless-elasticated-waist-jumpsuit?variant=58787428499781)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1138.png?v=1786029437
-    Price: £46.75 GBP
-  - [BLUE / UK 16](https://peppervale.co.uk/products/floral-sleeveless-elasticated-waist-jumpsuit?variant=58787428532549)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1138.png?v=1786029437
-    Price: £46.75 GBP
-  - [BLUE / UK 18](https://peppervale.co.uk/products/floral-sleeveless-elasticated-waist-jumpsuit?variant=58787428565317)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1138.png?v=1786029437
-    Price: £46.75 GBP
-  - [BLUE / UK 20](https://peppervale.co.uk/products/floral-sleeveless-elasticated-waist-jumpsuit?variant=58787428598085)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1138.png?v=1786029437
-    Price: £46.75 GBP
-  - [BLUE / UK 22-24](https://peppervale.co.uk/products/floral-sleeveless-elasticated-waist-jumpsuit?variant=58787428630853)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1138.png?v=1786029437
-    Price: £46.75 GBP
-  - [BLUE / UK 26-28](https://peppervale.co.uk/products/floral-sleeveless-elasticated-waist-jumpsuit?variant=58787428663621)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1138.png?v=1786029437
-    Price: £46.75 GBP
-[List Continued](https://peppervale.co.uk/a/llms-agent/llms.txt?shop=c1jiyr-z1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjA3MTU0MjE3ODExNywibGFzdF92YWx1ZSI6IjE2MDcxNTQyMTc4MTE3In0%3D)
+[List Continued](https://peppervale.co.uk/a/llms-agent/llms.txt?shop=c1jiyr-z1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjA3MTU0MjA3OTgxMywibGFzdF92YWx1ZSI6IjE2MDcxNTQyMDc5ODEzIn0%3D)
 
 ## Collections
 
@@ -2282,40 +2252,40 @@
   Updated: 2026-10-08T10:56:35Z
   Total Products: 1060
 - [Women’s Clothing](https://peppervale.co.uk/collections/womens-clothing): Shop women's clothing at PepperVale, including dresses, tops, knitwear, jackets and easy everyday layers from independent brands, with UK delivery.
-  Updated: 2026-11-21T15:10:11Z
+  Updated: 2026-11-28T12:48:12Z
   Total Products: 13675
 - [Dresses & One-Pieces](https://peppervale.co.uk/collections/dresses-one-pieces): Explore PepperVale’s dresses and one-piece styles, from easy day dresses to standout occasion pieces. Shop women’s fashion with UK delivery and secure checkout.
-  Updated: 2026-11-15T08:36:26Z
+  Updated: 2026-11-26T21:36:52Z
   Total Products: 1180
 - [Tops & Blouses](https://peppervale.co.uk/collections/tops-blouses): Find everyday tops, blouses and easy layers at PepperVale, selected for colourful UK wardrobes. Shop relaxed essentials and statement pieces with secure checkout.
-  Updated: 2026-11-21T15:10:11Z
+  Updated: 2026-11-26T21:36:49Z
   Total Products: 3206
 - [Knitwear & Sweatshirts](https://peppervale.co.uk/collections/knitwear-sweatshirts): Discover soft knitwear, cosy sweaters and easy sweatshirts at PepperVale, with colourful layers for relaxed UK dressing. Shop securely with UK delivery.
-  Updated: 2026-10-08T18:39:57Z
+  Updated: 2026-11-26T21:36:50Z
   Total Products: 639
 - [Jackets & Coats](https://peppervale.co.uk/collections/jackets-coats): Layer up with PepperVale’s women’s jackets and coats, from lightweight cover-ups to cosy outerwear for changeable UK days. Shop secure checkout and UK delivery.
-  Updated: 2026-11-02T10:36:31Z
+  Updated: 2026-11-26T21:36:43Z
   Total Products: 1026
 - [Trousers & Shorts](https://peppervale.co.uk/collections/trousers-shorts): Shop PepperVale’s trousers, jeans, joggers and shorts for easy everyday outfits. Discover comfortable women’s separates with UK delivery and secure checkout.
-  Updated: 2026-10-02T06:06:11Z
+  Updated: 2026-11-26T21:36:55Z
   Total Products: 1496
 - [Swimwear](https://peppervale.co.uk/collections/swimwear): Make a splash with PepperVale’s swimwear edit, from bikinis and one-pieces to beach-ready layers. Shop colourful holiday styles with UK delivery and secure checkout.
-  Updated: 2026-09-19T14:52:10Z
+  Updated: 2026-11-26T21:36:53Z
   Total Products: 186
 - [Hats & Accessories](https://peppervale.co.uk/collections/hats-accessories): Finish every look with PepperVale’s hats and everyday accessories, selected to bring colour and personality to your wardrobe. Shop securely with UK delivery.
-  Updated: 2026-09-18T22:44:36Z
+  Updated: 2026-11-26T21:36:40Z
   Total Products: 195
 - [Shorts](https://peppervale.co.uk/collections/shorts): Discover PepperVale’s women’s shorts for sunny days, holidays and effortless everyday outfits. Shop UK delivery with secure checkout.
-  Updated: 2026-09-18T22:54:46Z
+  Updated: 2026-11-26T21:36:54Z
   Total Products: 554
 - [Footwear](https://peppervale.co.uk/collections/footwear): Shop shoes, boots, trainers, sandals and safety footwear at PepperVale, with trusted brands, clear UK delivery information and secure checkout.
-  Updated: 2026-10-12T11:43:07Z
+  Updated: 2026-11-26T21:36:40Z
   Total Products: 847
 - [Skirts](https://peppervale.co.uk/collections/skirts): Shop women’s skirts at PepperVale, from easy mini and midi styles to flowing maxi skirts, selected from independent brands with secure UK checkout.
-  Updated: 2026-10-19T14:16:32Z
+  Updated: 2026-11-25T11:39:44Z
   Total Products: 235
 - [Jumpsuits & Playsuits](https://peppervale.co.uk/collections/jumpsuits-playsuits): Discover women’s jumpsuits, playsuits and easy one-piece outfits at PepperVale, selected from independent brands for work, weekends and holidays.
-  Updated: 2026-09-18T22:26:29Z
+  Updated: 2026-11-28T12:48:12Z
   Total Products: 253
 - [Loungewear & Sleepwear](https://peppervale.co.uk/collections/loungewear-sleepwear): Shop women’s loungewear, pyjamas and sleepwear at PepperVale, with comfortable everyday styles from independent brands and secure UK checkout.
   Updated: 2026-11-16T12:37:27Z
@@ -2324,13 +2294,13 @@
   Updated: 2026-11-17T20:37:00Z
   Total Products: 190
 - [Bags & Purses](https://peppervale.co.uk/collections/bags-purses): Shop handbags, totes, crossbody bags, purses and everyday carry essentials at PepperVale, selected from independent brands with secure UK checkout.
-  Updated: 2026-09-18T22:52:36Z
+  Updated: 2026-11-26T21:36:40Z
   Total Products: 478
 - [Home & Living](https://peppervale.co.uk/collections/home-bedding): Shop bedding and home essentials at PepperVale, including bamboo duvet covers and pillowcases, with clear UK delivery information, secure checkout and returns.
-  Updated: 2026-11-21T14:04:16Z
-  Total Products: 150
+  Updated: 2026-11-24T00:21:49Z
+  Total Products: 149
 - [Accessories](https://peppervale.co.uk/collections/accessories): Shop bags, hats, scarves and useful everyday accessories from independent and trusted brands, with clear UK delivery information and returns.
-  Updated: 2026-11-19T17:06:29Z
+  Updated: 2026-11-26T21:36:40Z
   Total Products: 5194
 - [Kids & Baby](https://peppervale.co.uk/collections/kids-baby): Shop baby, toddler and children’s clothing at PepperVale, including everyday organic basics and comfortable styles from independent brands.
   Updated: 2026-10-05T12:23:13Z
@@ -2339,28 +2309,28 @@
   Updated: 2026-11-02T10:36:31Z
   Total Products: 5586
 - [Safety Boots & Work Trainers](https://peppervale.co.uk/collections/safety-boots-work-trainers): Shop safety boots, protective work trainers and durable occupational footwear from trusted trade brands, selected for UK workplaces and everyday comfort.
-  Updated: 2026-10-28T11:42:15Z
-  Total Products: 503
+  Updated: 2026-11-28T12:50:07Z
+  Total Products: 497
 - [Hi-Vis Workwear & Reflective Clothing](https://peppervale.co.uk/collections/hi-vis-workwear-reflective-clothing): Shop hi-vis jackets, trousers, work shirts, hoodies and reflective clothing for safer, more visible working days across UK sites and trades.
-  Updated: 2026-11-14T21:08:31Z
-  Total Products: 480
+  Updated: 2026-11-25T16:34:47Z
+  Total Products: 477
 - [Baby & Toddler Clothing](https://peppervale.co.uk/collections/baby-toddler-clothing): Shop soft baby and toddler clothing, organic cotton layers, bodysuits, leggings, hoodies, hats and everyday essentials for little ones.
-  Updated: 2026-11-21T21:34:13Z
-  Total Products: 791
+  Updated: 2026-11-28T09:55:07Z
+  Total Products: 778
 - [Kids' Clothing & Outerwear](https://peppervale.co.uk/collections/kids-clothing-outerwear): Shop kids' coats, fleeces, practical layers and outdoor clothing selected for everyday adventures, playtime and changing UK weather.
-  Updated: 2026-11-21T13:17:11Z
-  Total Products: 251
+  Updated: 2026-11-28T21:19:26Z
+  Total Products: 249
 - [Bedding & Bed Linen](https://peppervale.co.uk/collections/bedding-bed-linen): Shop breathable pillowcases, fitted sheets, duvet covers and comfortable bed linen in soft natural fabrics for a calmer, more inviting bedroom.
-  Updated: 2026-11-19T20:38:19Z
-  Total Products: 726
+  Updated: 2026-11-26T23:38:53Z
+  Total Products: 725
 - [Men's Clothing](https://peppervale.co.uk/collections/mens-workwear-clothing): Shop men's clothing at Peppervale — T-shirts, shirts, jumpers, hoodies, jackets, trousers, jeans, shorts and everyday essentials, plus durable workwear and safety layers. UK sellers, clear delivery and easy returns.
-  Updated: 2026-11-20T22:28:14Z
-  Total Products: 7139
+  Updated: 2026-11-26T23:02:10Z
+  Total Products: 7136
 - [Kitchen & Dining](https://peppervale.co.uk/collections/kitchen-dining): Shop kitchen and dining essentials at PepperVale, including drinkware, tableware, cookware and useful accessories from independent brands.
   Updated: 2026-11-21T12:18:43Z
   Total Products: 2530
 - [Products A–E](https://peppervale.co.uk/collections/products-a-e): Browse PepperVale products from A to E across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
-  Updated: 2026-11-21T12:18:43Z
+  Updated: 2026-11-26T15:15:15Z
   Total Products: 15067
 - [Products F–K](https://peppervale.co.uk/collections/products-f-k): Browse PepperVale products from F to K across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
   Updated: 2026-11-14T16:36:22Z
@@ -2369,10 +2339,10 @@
   Updated: 2026-11-20T14:12:04Z
   Total Products: 15609
 - [Products Q–U](https://peppervale.co.uk/collections/products-q-u): Browse PepperVale products from Q to U across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
-  Updated: 2026-11-21T15:10:11Z
+  Updated: 2026-11-26T21:36:55Z
   Total Products: 12076
 - [Products V–Z](https://peppervale.co.uk/collections/products-v-z): Browse PepperVale products from V to Z across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
-  Updated: 2026-11-14T16:46:19Z
+  Updated: 2026-11-28T12:48:12Z
   Total Products: 5059
 - [Homeware & Décor](https://peppervale.co.uk/collections/homeware-decor)
   Updated: 2026-09-18T21:55:14Z
@@ -2384,16 +2354,16 @@
   Updated: 2026-09-18T22:52:49Z
   Total Products: 137
 - [eBay ramp - £20 profit](https://peppervale.co.uk/collections/ebay-ramp-20-profit)
-  Updated: 2026-11-21T15:10:11Z
+  Updated: 2026-11-28T12:48:12Z
   Total Products: 8350
 - [eBay ramp - £20 profit - part 01](https://peppervale.co.uk/collections/ebay-ramp-20-profit-part-01)
-  Updated: 2026-11-21T15:10:11Z
+  Updated: 2026-11-28T12:48:12Z
   Total Products: 1000
 - [eBay ramp - £20 profit - part 02](https://peppervale.co.uk/collections/ebay-ramp-20-profit-part-02)
-  Updated: 2026-09-18T21:40:00Z
+  Updated: 2026-11-26T21:36:55Z
   Total Products: 1000
 - [eBay ramp - £20 profit - part 03](https://peppervale.co.uk/collections/ebay-ramp-20-profit-part-03)
-  Updated: 2026-09-18T23:12:55Z
+  Updated: 2026-11-25T12:00:26Z
   Total Products: 1000
 - [eBay ramp - £20 profit - part 04](https://peppervale.co.uk/collections/ebay-ramp-20-profit-part-04)
   Updated: 2026-09-18T21:46:00Z
@@ -2417,13 +2387,13 @@
   Updated: 2026-11-21T12:18:43Z
   Total Products: 11924
 - [eBay ramp - 100pc cost + 15 net](https://peppervale.co.uk/collections/ebay-ramp-100pc-cost-15-net): Auto-built. Qualifies for 100% markup on cost AND >= 15 GBP net profit at +85% MC markup. Not published to any sales channel.
-  Updated: 2026-11-21T12:17:56Z
+  Updated: 2026-11-26T21:36:40Z
   Total Products: 22496
 - [eBay eligible – stock 3+ and cost ](https://peppervale.co.uk/collections/ebay-eligible-stock-3-cost-): Internal Marketplace Connect source. Products qualify only after all variants pass the Peppervale cost check and at least one variant has Shopify inventory greater than 2.
-  Updated: 2026-11-22T00:04:13Z
-  Total Products: 36652
+  Updated: 2026-11-29T00:39:17Z
+  Total Products: 36893
 - [eBay rollout – audited stock 3+ – 13 Sep 2026](https://peppervale.co.uk/collections/ebay-rollout-audited-stock-3-2026-09-13): Internal Marketplace Connect rollout set generated from the 13 September 2026 Peppervale cost and inventory audit. The live quantity formula remains the final stock safeguard.
-  Updated: 2026-11-21T15:10:11Z
+  Updated: 2026-11-28T12:48:12Z
   Total Products: 35463
 
 ## Blogs
@@ -2863,7 +2833,7 @@
     Updated: 2026-10-23T00:12:22Z
     Author: PepperVale Editorial Team
   - [How to spot a genuine clothing  online](https://peppervale.co.uk/blogs/news/how-to-spot-a-genuine-clothing--online): A practical UK guide to buying women’s clothing in a , from checking fit and fabric to comparing prices, delivery and returns.
-    Updated: 2026-10-23T06:30:06Z
+    Updated: 2026-11-25T04:29:50Z
     Author: peppervale.co.uk
   - [How to choose workwear that still looks smart](https://peppervale.co.uk/blogs/news/how-to-choose-workwear-that-still-looks-smart): A practical guide to women's professional clothing in the UK, from office basics to safety footwear, fit, fabrics and dress codes.
     Updated: 2026-10-26T03:35:08Z
@@ -2987,6 +2957,36 @@
     Author: peppervale.co.uk
   - [How to choose pet supplies that suit your household](https://peppervale.co.uk/blogs/news/how-to-choose-pet-supplies-that-suit-your-household): A practical guide to buying pet supplies in the UK, from food and bedding to leads, toys and grooming, with tips on fit, materials and routine use.
     Updated: 2026-11-21T06:30:09Z
+    Author: peppervale.co.uk
+  - [How to dress smart casual for work without getting it wrong](https://peppervale.co.uk/blogs/news/how-to-dress-smart-casual-for-work-without-getting-it-wrong): A practical guide to smart casual mens workwear, including what counts, what to avoid, and how to choose pieces for office and site visits.
+    Updated: 2026-11-22T06:30:11Z
+    Author: peppervale.co.uk
+  - [Ethical Considerations: Signs Your Products Are Truly Sustainable](https://peppervale.co.uk/blogs/news/ethical-considerations-signs-your-products-are-truly-sustainable): Ethical Considerations: Signs Your Products Are Truly Sustainable
+    Updated: 2026-11-23T00:26:46Z
+    Author: PepperVale Editorial Team
+  - [What British workwear means and what to buy](https://peppervale.co.uk/blogs/news/what-british-workwear-means-and-what-to-buy): A practical guide to british workwear in the UK, from safety boots and hi-vis to fabrics, fit and buying for home and work in one order.
+    Updated: 2026-11-25T03:35:34Z
+    Author: peppervale.co.uk
+  - [How to buy tall men’s clothes that fit properly in the UK](https://peppervale.co.uk/blogs/news/how-to-buy-tall-mens-clothes-that-fit-properly-in-the-uk): A practical guide to buying tall men’s clothes online in the UK, with measuring tips, fit checks and the key differences from standard men’s sizing.
+    Updated: 2026-11-24T06:30:11Z
+    Author: peppervale.co.uk
+  - [How Green Are Technological Advancements: Weighing Progress with Preservation](https://peppervale.co.uk/blogs/news/how-green-are-technological-advancements-weighing-progress-with-preservation): How Green Are Technological Advancements: Weighing Progress with Preservation
+    Updated: 2026-11-25T00:12:10Z
+    Author: PepperVale Editorial Team
+  - [How hi-vis moved from site wear into everyday dress](https://peppervale.co.uk/blogs/news/how-hi-vis-moved-from-site-wear-into-everyday-dress): A practical guide to hi-vis fashion in the UK: what it is, what is style-led and what is safety wear, and how to buy the right item for each use.
+    Updated: 2026-11-26T03:33:49Z
+    Author: peppervale.co.uk
+  - [How to buy women’s clothing for England’s weather and sizing](https://peppervale.co.uk/blogs/news/buy-womens-clothing-england-weather-sizing): A practical guide to buying women’s clothing for England online, with help on layers, fabrics, UK sizing, school-run wear and one-basket shopping.
+    Updated: 2026-11-26T06:30:11Z
+    Author: peppervale.co.uk
+  - [Interactive Guide to Upcycling and Repurposing Non-Recyclable Materials](https://peppervale.co.uk/blogs/news/interactive-guide-to-upcycling-and-repurposing-non-recyclable-materials): Interactive Guide to Upcycling and Repurposing Non-Recyclable Materials
+    Updated: 2026-11-27T00:08:53Z
+    Author: PepperVale Editorial Team
+  - [Finding school uniform online when local shops fall short](https://peppervale.co.uk/blogs/news/finding-school-uniform-online-when-local-shops-fall-short): A practical guide to buying school uniform online when nearby options are limited, with fit checks, delivery planning and ways to avoid buying twice.
+    Updated: 2026-11-27T06:30:13Z
+    Author: peppervale.co.uk
+  - [How to judge a school uniform  before you buy](https://peppervale.co.uk/blogs/news/how-to-judge-a-school-uniform--before-you-buy): A practical guide to checking whether a school uniform offer really saves money, what to compare, and when a  is worth using.
+    Updated: 2026-11-28T06:30:15Z
     Author: peppervale.co.uk
 
 ## Store Pages
