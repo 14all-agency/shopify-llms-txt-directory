@@ -6,7 +6,7 @@
 - Timezone: Europe/Istanbul
 - Created At: 2023-02-07T14:30:25Z
 - Contact Email: support@godisabove.com
-- Updated At: 2026-11-21T01:06:01.247Z
+- Updated At: 2026-11-29T01:03:40.214Z
 
 # GodIsAbove — Official Brand Information
 
@@ -36,21 +36,21 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_112141_8ee8e448-9ae0-45d3-a440-85504ba12d09.png?v=1793187340
   Price: $34.95 USD
 - [Opal Heart Cross Ring - Junia](https://godisabove.com/products/faith-love-hope): FAITH HOPE LOVE A soft opal heart meets the cross, a gentle reminder of the three things that remain: faith, hope and love. ✓ Never rusts or turns green. ✓ Made from 925 sterling silver. ✓ One size fits all - easily adjustable. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Inspired by 1 Corinthians 13:13. Wear it as a daily reminder that the greatest of these is love, and that His love never leaves you. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T22:35:46Z
+  Updated: 2026-11-28T18:48:12Z
   Vendor: Godisabove™
   Product Type: rings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_112140_6ec6a710-fc8d-4b0a-877a-919892bec052.png?v=1793187331
   Price: $38.95 USD
 - [Blue Zircon Double Cross Ring - Chloe](https://godisabove.com/products/doublecross): ⭐️⭐️⭐️⭐️⭐️ "I love mine! I put it on the day I received it and I will not take it off until I have beaten my sickness. It is the perfect daily reminder and I'm not doing this all by my own... I know God is with me" - Olivia M. FAITH IS OUR BLESSING Wear the "Faith & Cross" ring to display a beautiful expression of your faith in God every day. ✓ Never rusts or turns green ✓  925 Sterling Silver ✓ One Size Fits All - Easily Adjustable ✓ The perfect gift for yourself or a loved one WHAT OUR CUSTOMERS SAY ABOUT THE FAITH & CROSS Ring "Greatest gift ever!" "I'm incredibly thankful for the ring I received as a gift from my sister. It helps me as a constant reminder that faith will bring me comfort and peace, and I know God is with me. This ring is making me feel special every time I look at it. - Deborah S. Hebrews 11:6 "And without faith it is impossible to please Him, for he who comes to God must believe that He is and that He is a rewarder of those who seek Him."
-  Updated: 2026-11-20T00:48:16Z
+  Updated: 2026-11-28T18:16:27Z
   Vendor: Godisabove™
   Product Type: rings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_111321_1e266f96-5f53-48a1-bfb3-6b3750ba8f24.png?v=1793271444
   Price: $32.95 USD
 - [Pavé Cross & Heart Ring - Tabitha](https://godisabove.com/products/lovethecrossring): LOVE THE CROSS A sparkling pavé cross with a tiny heart. Wear the "Love The Cross" ring to show what your heart holds closest. ✓ Never rusts or turns green. ✓ Made from 925 sterling silver. ✓ One size fits all - easily adjustable. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Every time it catches the light, let it remind you of the love that was shown on the cross, and that nothing can separate you from it. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T14:33:07Z
+  Updated: 2026-11-21T11:20:46Z
   Vendor: Godisabove™
   Product Type: rings
   Availability: Available
@@ -64,35 +64,35 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_114512_86592bbf-5313-447c-aceb-026aa98bb998.png?v=1793188143
     Price: $34.95 USD
 - [Rainbow Zircon Heart & Cross Necklace - Eve](https://godisabove.com/products/rainbow-zircon-heart-and-cross-necklace-eve): FAITH IS OUR BLESSING A heart and a cross set with rainbow zircons. Wear the "Heart Cross" necklace to carry God's love close to your heart every day. ✓ Never rusts or turns green. ✓ Made from 925 sterling silver. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Whenever life gets tough, touch the cross on your necklace and remember that God will get you through everything. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-20T04:10:51Z
+  Updated: 2026-11-26T05:05:36Z
   Vendor: Godisabove ™
   Product Type: necklaces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_112409_e1089323-3d99-459b-aed8-0a83d3704f4b.png?v=1793187423
   Price: $58.99 USD
 - [Priority Dispatch & Insured Shipping](https://godisabove.com/products/priority-dispatch-insured-shipping)
-  Updated: 2026-11-20T22:22:42Z
+  Updated: 2026-11-28T23:59:36Z
   Vendor: God Is Above
   Product Type: UpCart - Shipping Protection
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/66841.png?v=1693667391
   Price: $3.98 USD
 - ["Faith" Pavé Zircon Cross Ring - Mary](https://godisabove.com/products/faith-pave-zircon-cross-ring-mary): FAITH IS OUR BLESSING Wear the "Faith" ring to display your beautiful expression of faith in God. ✓ Never rusts or turns green. ✓ Made from 925 sterling silver. ✓ One size fits all - easily adjustable. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at your ring and remember that God will get you through everything. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-21T00:55:51Z
+  Updated: 2026-11-28T23:44:41Z
   Vendor: Godisabove™
   Product Type: rings
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_161036_757854d2-df96-4b8b-bd6a-c2b70a853e4b.png?v=1793126954
+  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_161036_757854d2-df96-4b8b-bd6a-c2b70a853e4b.png?v=1795365042
   Price: $32.95 USD
 - ["Faith" Premium Wall Decor](https://godisabove.com/products/faith-cross-wall-hangings): ⭐️⭐️⭐️⭐️⭐️"I love mine! We hanged it on the day of receiving it, and we will not take it off until I have beaten my cancer. It is the perfect daily reminder that I'm not doing this all by my own... I know God is with me"- Olivia M. FAITHIS OUR BLESSING Hang the "Faith" decor to display a beautiful expression of your faith in God every day. ✓ High Quality Iron ✓The perfect gift for yourself or a loved one ✓Easy Installation!(Comes with hanging set) ✓ Sizes in inches:12X7 inches |Sizes in CM:30X18 cm WHAT OUR CUSTOMERS SAY ABOUT THE FAITH WALL DECOR: "Greatest gift ever!" "I'm incredibly thankful for the wall hanging I received as a gift from my sister. It helps me as a constant reminder that faith will bring me comfort and peace, and I know God is with me. This gift is making me feel special every time I look at it.- Deborah S. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at your wall and remember that God will get you through everything. Many customers gift this to their loved ones struggling with illness or other problems to help encourage strength and faith in God. Such a beautiful way to always remember to give God the glory. Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books. This exceptional set, normally valued at $29.99 comprises three enlightening titles centered around Jesus and the profound teachings derived from his life: 1."The Shepherd"2."In the Steps of Jesus"3."Christian Faith Healing" These three e-books are our gift to you, further enhancing your spiritual journey and deepening your understanding of Jesus and his teachings.
-  Updated: 2026-11-12T00:27:56Z
+  Updated: 2026-11-22T22:16:56Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/iii.webp?v=1711161336
   Price: $29.99 USD
 - [Faith Hope Love Trinity Ring - Eunice](https://godisabove.com/products/faith-hope-love-trinity-ring-eunice): FAITH, HOPE & LOVE Three interlocked bands for faith, hope and love, woven together just like they are in a life lived with God. ✓ Never rusts or turns green. ✓ Made from premium titanium, light and comfortable. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. And Now These Three Remain Inspired by 1 Corinthians 13:13. Each band is a reminder of what holds you together, even when everything else feels uncertain. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-16T13:59:16Z
+  Updated: 2026-11-24T09:33:25Z
   Vendor: Godisabove™
   Product Type: rings
   Availability: Available
@@ -122,7 +122,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_112140_0cd4171e-619c-4a30-90e7-62f056bcadc4.png?v=1793187306
     Price: $32.95 USD
 - [Blessed Cross Wrap Ring - Susanna](https://godisabove.com/products/true-love-waits): TRUE LOVE WAITS "Blessed" on the outside, "True Love Waits" on the inside. A ring for the heart that trusts God's timing. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ One size fits all - easily adjustable. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Wear it as a promise to yourself and to God: the right love is worth waiting for, and you are already blessed while you wait. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T16:17:25Z
+  Updated: 2026-11-28T14:40:16Z
   Vendor: Godisabove™
   Product Type: rings
   Availability: Available
@@ -136,7 +136,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_114511_f0d37dc5-96b2-4565-a06d-2151158ccb0a.png?v=1793188138
     Price: $34.95 USD
 - [Faith Script Cross Necklace - Lois](https://godisabove.com/products/faith-necklace): FAITH OVER FEAR The word "faith" written into the shape of the cross. Simple, delicate and full of meaning. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Whenever worry creeps in, reach for your necklace and remember that faith, not fear, gets the final word. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T20:24:33Z
+  Updated: 2026-11-27T22:25:07Z
   Vendor: Godisabove™
   Product Type: necklaces
   Availability: Available
@@ -150,7 +150,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_112252_b4e3f63e-7388-4924-aaf9-e68197b38646.png?v=1793187347
     Price: $38.95 USD
 - [Rose Gold Infinity Cross Necklace - Zipporah](https://godisabove.com/products/cross-necklace): HIS LOVE IS INFINITE The cross wrapped in an infinity loop, a reminder that God's love for you has no beginning and no end. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear On the hardest days, let this necklace remind you that His love doesn't run out, and neither does His grace. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-20T15:01:52Z
+  Updated: 2026-11-28T13:35:26Z
   Vendor: Godisabove™
   Product Type: necklaces
   Availability: Available
@@ -164,21 +164,21 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_114513_dd1b1b83-da97-4387-9103-8787f200d631.png?v=1793188160
     Price: $38.95 USD
 - [Sunflower Faith Cross Necklace - Adah](https://godisabove.com/products/sunflower-faith): YOU ARE MY SUNSHINE A sunflower and the cross: always turning toward the light, just like a heart that turns toward God. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Keep Your Face Toward The Light Sunflowers follow the sun. Let this necklace remind you to keep your eyes on Him, even on cloudy days. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T20:24:25Z
+  Updated: 2026-11-27T14:08:57Z
   Vendor: Godisabove™
   Product Type: necklaces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_112410_6f0ee8ee-b850-4937-977c-9db1aee5b978.png?v=1793187414
   Price: $38.95 USD
 - ["FAITH" Cross Statue by Godisabove™](https://godisabove.com/products/cross-statue): ⭐️⭐️⭐️⭐️⭐️ "I love mine! We have it on our front porch, and all our neighbours asked us where did we get this. It is the perfect daily reminder that God is with us" - Olivia M. WITH GOD ALL THINGS ARE POSSIBLE Display this statue in front of your house or in your living room to display your beautiful expression of faith in God every day. The perfect gift for yourself or for a loved one... WHAT OUR CUSTOMERS SAY ABOUT THE STATUE: "Greatest gift ever!" I'm incredibly thankful for this statue that I received as a gift. It helps me as a constant reminder that faith will bring me comfort and peace. It is making me feel very special every time I look at it. - Deborah S. Daily Reminder To Be Guided By Faith Whenever you're feeling in the dumps and life gets tough, look at this statue and remember that God will get you through everything. Many customers gift this statue to their loved ones to help encourage strength and faith in God. Such a beautiful way to always remember to give God the glory... Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books. This exceptional set, normally valued at $29.99 comprises three enlightening titles centered around Jesus and his life: 1. "The Shepherd" 2. "In the Steps of Jesus" 3. "Christian Faith Healing" These three e-books are our gift to you, further enhancing your spiritual journey and deepening your understanding of Jesus and his teachings.
-  Updated: 2026-11-21T00:17:28Z
+  Updated: 2026-11-27T18:13:29Z
   Vendor: God Is Above
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/products/26fdd8d5a4a7ddab5bf467983dfa04d1.jpg?v=1720612851
   Price: $59.99 USD
 - [Amazing Grace Cross Necklace - Huldah](https://godisabove.com/products/amazing-grace-cross-necklace): AMAZING GRACE, HOW SWEET THE SOUND Wear this necklace to carry the message of Amazing Grace with you wherever you go. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Saved By Grace Through God's love and amazing grace we have been set free. May this necklace be a daily reminder of His grace for you or the person you love. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-10T15:32:28Z
+  Updated: 2026-11-26T15:30:36Z
   Vendor: Godisabove™
   Product Type: 
   Availability: Available
@@ -199,7 +199,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/283ea423-2f8d-4955-9f13-13e693716c58.jpg?v=1711157142
     Price: $29.99 USD
 - [Blue Zircon Footprints Cross Ring - Jochebed](https://godisabove.com/products/it-was-then-that-i-carried-you-ring-by-godisabove): IT WAS THEN THAT I CARRIED YOU Inspired by the beloved Footprints poem, with tiny footprints and a blue zircon cross. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 6–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear When you only see one set of footprints in the sand, remember: those were the moments He carried you. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-20T17:53:38Z
+  Updated: 2026-11-27T18:31:35Z
   Vendor: Godisabove™
   Product Type: rings
   Availability: Available
@@ -239,7 +239,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/2871170324290.jpg?v=1711162169
   Price: $29.99 USD
 - ["One Nation Under God" Men's Necklace in  (Stainless Steel & Durable)](https://godisabove.com/products/usa-flag-cross-necklace): One Nation Under God "If we ever forget that we are One Nation Under God, then we will be a nation gone under." Wear this necklace to display your beautiful expression of faith in God as a product Christian and American. This necklace is the perfect gift for yourself or a loved one. High quality & stainless steel. Never tarnishes or fade away. WHAT OUR CUSTOMERS SAY ABOUT THE NECKLACE: "Greatest gift ever!" "I'm incredibly thankful for the necklace I received as a gift from my wife. It helps me as a constant reminder that faith will bring me comfort and peace. This necklace keeps reminding me that I am special, every time I look at it. - Jack S. The God who gave us life, gave us liberty at the same time. Whenever you're feeling in the dumps and life gets tough, look at your necklace and remember that God will get you through everything. Always remember that you are a proud American and a follower of Jesus Christ. You have what it takes to make it... Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books. This exceptional set, normally valued at $29.99 comprises three enlightening titles centered around Jesus and his life: 1. "The Shepherd" 2. "In the Steps of Jesus" 3. "Christian Faith Healing" These three e-books are our gift to you, further enhancing your spiritual journey and deepening your understanding of Jesus and his teachings.
-  Updated: 2026-11-17T19:05:48Z
+  Updated: 2026-11-28T00:12:59Z
   Vendor: Godisabove™
   Product Type: necklaces
   Availability: Available
@@ -333,7 +333,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/89c20162-bb86-4da5-9092-b8439006e1a3.jpg?v=1711159315
   Price: $32.99 USD
 - ["Jesus Saves" Hoodie by Godisabove™](https://godisabove.com/products/jesus-saves-hoodie): ⭐️⭐️⭐️⭐️⭐️"I love mine! I received it and instantly it felt amazing when I wore it. I loved every moment that I wore it. It is my perfect reminder that I'm not doing this all by my own... I know God is with me"- Karen M JESUS SAVESFOR GOD SO LOVED THE WORLD THAT HE GAVE HIS ONE AND ONLY SON, THAT WHOEVER BELIEVES IN HIM SHALL NOT PERISH BUT HAVE ETERNAL LIFE. FOR GOD DID NOT SEND HIS SON INTO THE WORLD TO CONDEMN THE WORLD, BUT TO SAVE THE WORLD THROUGH HIM. -John 3:16-17 WHAT OUR CUSTOMERS SAY ABOUT THE "JESUS SAVES" HOODIE "Greatest gift ever!" "I'm incredibly thankful for the hoodie received as a gift from my sister. It helps me as a constant reminder that faith will bring me comfort and peace, and I know God is with me. This hoodie is making me feel special every time I wear it.- Jessica S. Daily Reminder To Be Guided By Faith, Not By Fear Whenever life becomes challenging and you find yourself feeling low, take a moment to look at your hoodie and remind yourself that God will guide you through it all. It's a wonderful reminder to always give glory to God. Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books. This exceptional set, normally valued at $29.99 comprises three enlightening titles centered around Jesus and his life: 1."The Shepherd" 2."In the Steps of Jesus" 3."Christian Faith Healing" These three e-books are our gift to you, further enhancing your spiritual journey and deepening your understanding of Jesus and his teachings. One Tree Planted For Every Order A portion of every  is contributed to the planting of mangrove trees in Madagascar. With each purchase, you'll be planting a tree. Join our beautiful cause and support reforestation efforts to revive natural habitats, improve coral reef health, support local livelihoods and fight against climate change by extracting CO2 from the air. Thousands of trees planted just because of you!
-  Updated: 2026-11-13T11:14:30Z
+  Updated: 2026-11-28T03:16:58Z
   Vendor: Godisabove™
   Product Type: clothing
   Availability: Available
@@ -419,7 +419,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/d9a9191a-b3eb-4e83-b614-4200ad8ec109.jpg?v=1711157018
     Price: $39.99 USD
 - [Birthstone Infinity Heart Cross Necklace - Damaris](https://godisabove.com/products/zircon-cross-necklace): A CROSS AS UNIQUE AS YOU An infinity heart cross with a birthstone-colored heart at its center. Choose the color that means the most to you, or to her. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear A personal reminder that you were made on purpose, and that God's love for you is endless. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-11T16:40:57Z
+  Updated: 2026-11-28T20:35:56Z
   Vendor: Godisabove™
   Product Type: necklaces
   Availability: Available
@@ -485,7 +485,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_114533_506e76df-35ae-4a10-bfb9-a150445bc11e.png?v=1793188186
     Price: $32.99 USD
 - [Stainless Steel Virgin Mary Earrings by Godisabove™](https://godisabove.com/products/stainless-steel-virgin-mary-earrings): ⭐️⭐️⭐️⭐️⭐️ "I love mine! I put it on the day I received it, and I will not take it off. It is the perfect daily reminder that I'm not doing this all by my own... I know God is with me" - Olivia M. WITH GOD ALL THINGS ARE POSSIBLE Wear this earrings to display your beautiful expression of faith in God every day. WHAT OUR CUSTOMERS SAY ABOUT THE EARRINGS: "Greatest gift ever" The perfect gift for yourself or a loved one... "I'm incredibly thankful for the earrings I received as a gift from my sister. It helps me as a constant reminder that faith will bring me comfort and peace. It is making me feel special every time I look at it. - Deborah S. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at your earrings and remember that God will get you through everything. Our earrings has become a beloved choice among our customers, cherished both for personal wear and as a heartfelt gift to inspire strength and faith in God. Such a beautiful way to always remember to give God the glory... Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books. This exceptional set, normally valued at $29.99 comprises three enlightening titles centered around Jesus and his life: 1. "The Shepherd" 2. "In the Steps of Jesus" 3. "Christian Faith Healing" These three e-books are our gift to you, further enhancing your spiritual journey and deepening your understanding of Jesus and his teachings.
-  Updated: 2026-09-17T01:44:58Z
+  Updated: 2026-11-28T02:53:42Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -601,7 +601,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/Screenshot2024-03-23at17.49.22.png?v=1713269785
     Price: $32.95 USD
 - [Rainbow Zircon Virgin Mary Cross Necklace - Persis](https://godisabove.com/products/rainbow-zircon-virgin-mary-cross-necklace-persis): BLESSED MOTHER, GUIDE ME A cross with a Virgin Mary medallion and a row of rainbow zircons. A timeless piece of devotion. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Under Her Loving Protection Wear it as a daily prayer for guidance, protection and peace, carried close to your heart. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-10-30T03:07:14Z
+  Updated: 2026-11-24T18:48:51Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -615,7 +615,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_112251_65639e38-3f1c-4980-9cf6-7374a808731d.png?v=1793187373
     Price: $39.99 USD
 - ["Simple Faith Collection" T-Shirt by Godisabove](https://godisabove.com/products/faith-t-shirt-design-by-godisabove): WHAT OUR CUSTOMERS ARE SAYING ABOUT THE "Woman Of Faith T-shirt": ⭐️⭐️⭐️⭐️⭐️ "I'm incredibly thankful for this tshirt I received as a gift from my sister. It helps me as a constant reminder that faith will bring me comfort and peace. It is really soft and it feels cozy."- Jessica S. Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books. This exceptional set, normally valued at $29.99 comprises three enlightening titles centered around Jesus and his life: 1."The Shepherd" 2."In the Steps of Jesus" 3."Christian Faith Healing" These three e-books are our gift to you, further enhancing your spiritual journey and deepening your understanding of Jesus and his teachings.
-  Updated: 2026-11-16T09:46:32Z
+  Updated: 2026-11-28T05:19:36Z
   Vendor: Godisabove™
   Product Type: clothing
   Availability: Available
@@ -827,7 +827,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/1.png?v=1713297702
     Price: $54.99 USD
 - ["To My Mom" STAR OF FAITH Necklace & I Love You Card](https://godisabove.com/products/mothers-day-necklace-gift-i-love-you-forever-gift-card): ♥️ Melt Your Mom's Heart With A Touching "FAITH STAR NECKLACE" Gift ✔ Plant a tree! Each necklace symbolizes a tree planted. ✔ Crafted With Genuine Zircon, Silver and Steel ✔ Luxury Wooden LED Mahogany Style Box ✔ Personal Heartfelt Message Card "When my mom opened the gift box, I immediately saw some tears in her eyes and from the tight hug afterwards, I know she loved the necklace." ⭐️⭐️⭐️⭐️⭐️- Jordan B. ❣️ For The Best Mom Ever Share the gift of your love to your mother with our exquisite "To My Mom" Necklace. It's crafted with love and care, using premium materials for a touch of luxury. This special piece will always keep your memories that you made with your mom, close to her heart. 💌 An Unbreakable Bond With Your Mom That Symbolizes Love Finding the perfect gift for your mom can be tricky If you want something meaningful, not just another traditional, boring present. Opting for a thoughtful piece of jewelry guarantees a moment that both you and your mom will enjoy deeply for years. 🖤 The Best Gift For The Most Special Women In Your Life! This gift will leave your mom speechless, touched by your thoughtfulness and affection.
-  Updated: 2026-09-17T01:45:05Z
+  Updated: 2026-11-27T21:52:59Z
   Vendor: Godisabove™
   Product Type: necklaces
   Availability: Available
@@ -841,7 +841,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/19_1.png?v=1713973529
     Price: $38.99 USD
 - ["God Is Good" Metal Cross Wall Decoration](https://godisabove.com/products/god-is-good-metal-cross-wall-decoration): ⭐️⭐️⭐️⭐️⭐️"I love mine! We hanged it to our living room and whole family loves it. It is the perfect daily reminder that God is with us..."- Michelle N. "GOD IS GOOD" Hang the "God Is Good" decoration to display your beautiful expression of your faith in God every day. ✓  high quality iron ✓ The perfect gift for yourself or a loved one ✓ Easy installation!(Comes with the hanging set) - ✓ Sizes in IN:13X8 inches ✓ Sizes in CM:35X22 centimeters - WHAT OUR CUSTOMERS SAY ABOUT THE "GOD IS GOOD" WALL DECOR: "Greatest gift ever!" "I'm incredibly thankful for this decoration that I received as a gift from my sister. It helps me as a constant reminder that faith will bring me comfort and peace, and I know God is with me. This gift is making me feel special every time I look at it. - Deborah S. Daily Reminder To Be Guided By God, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at your wall and remember that God will get you through everything. Such a beautiful way to always remember that God is good. Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books.
-  Updated: 2026-11-13T18:33:16Z
+  Updated: 2026-11-22T23:36:47Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -855,7 +855,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/8360868a-f67d-4bc0-a267-a62701ce722e.jpg?v=1720229023
   Price: $64.99 USD
 - [Handmade Christian Canvas Set - Bible Verses by Godisabove](https://godisabove.com/products/christian-canvas): ⭐️⭐️⭐️⭐️⭐️ "These paintings aren't just a decorative piece, it's a daily reminder to embrace life's challenges with love, faith and hope. - Ellie S. HANDMADE CHRISTIAN PAINTINGS Decorate your living room and whenever you and your family looks at it, they can feel the power of the Faith, Love, and Hope. WHAT OUR CUSTOMERS SAY ABOUT THE "HANDMADE CHRISTIAN CANVAS SET": "Greatest gift ever!" "I'm incredibly thankful for this decoration that I received as a gift from my father. It helps me as a constant reminder that faith will bring me comfort and peace, and I know Lord is with me. This gift is making me feel special every time I look at it.- Deborah S. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at these paintings and remember that you're safe...God is with us. Such a beautiful way to always remember that Lord's strength is with us.
-  Updated: 2026-11-17T03:08:36Z
+  Updated: 2026-11-22T19:06:26Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -885,14 +885,14 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/8ac3138a-986b-441a-9e43-a68ebe0d0e73.jpg?v=1720401328
     Price: $39.99 USD
 - [Handmade 90 Day Bible Verses Jar (Free Christian Gift Box)](https://godisabove.com/products/bible-verses-jar): ⭐️⭐️⭐️⭐️⭐️ "I love this jar! Whole family picks a verse everyday based on how they feel and then we reflect on our day as speak about our emotions all together, this jar brings my family together and makes us feel special every time..." - Michelle N. "READ ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" WHAT OUR CUSTOMERS SAY ABOUT THE "BIBLE VERSES JAR": ⭐️⭐️⭐️⭐️⭐️ "Greatest gift ever!" ⭐️⭐️⭐️⭐️⭐️ "Whole family loves it, it is a great purchase to put a smile on our faces!" ⭐️⭐️⭐️⭐️⭐️ "I used to cry on my sad moments but now I just pick a verse from this jar and it reminds me of how beautiful life is every single time!" Limited Stock Alert: Order Soon to Secure Yours! Our handmade products are in high demand this season, and we’re already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-21T00:54:19Z
+  Updated: 2026-11-29T00:35:57Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/GodIsAbove_Bible_Verse_Jar.jpg?v=1791155128
   Price: $26.00 USD
 - [Handmade Bible Poetry Love & Joy Canvas by Godisabove™](https://godisabove.com/products/bible-poetry-canvas): ⭐️⭐️⭐️⭐️⭐️"Absolutely love this canvas! It's more than just a piece of decor for me, it's a daily reminder of what truly matters in life. The words—Love, Joy, Peace, Patience, Kindness, Goodness, Faithfulness, Gentleness, Self-Control—are beautifully crafted and elegantly displayed, adding a touch of inspiration to my home." - Karen B. FAITH IS OUR BLESSING The "Love and Joy" poetry canvas embodies the essence of happiness and positivity, captures the profound essence of affection and compassion. This canvas is not just a piece of decor but a source of inspiration that brightens any room and uplifts the spirit. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at your wall and remember that God will get you through everything. Many customers gift thisstatue to their loved ones to help encourage strength and faith in God. Such a beautiful way to always remember to give God the glory... Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books.
-  Updated: 2026-11-07T12:27:56Z
+  Updated: 2026-11-25T22:14:41Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -910,7 +910,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/1619341014937.jpg?v=1720401443
     Price: $56.99 USD
 - [Handmade (Faith Hope Love) Bible Verse Canvas by Godisabove](https://godisabove.com/products/handmade-canvas): ⭐️⭐️⭐️⭐️⭐️ "These paintings aren't just a decorative piece, it's a daily reminder to embrace life's challenges with faith, to cherish every moment with love, and to look forward with hope." Michelle N. HANDMADE CHRISTIAN PAINTINGS Decorate your living room and whenever you and your family looks at it, they can feel the power of the Faith, Love, and Hope. WHAT OUR CUSTOMERS SAY ABOUT THE "HANDMADE FAITH HOPE LOVE CANVAS": "Greatest gift ever!" "I'm incredibly thankful for this decoration that I received as a gift from my father. It helps me as a constant reminder that faith will bring me comfort and peace, and I know Lord is with me. This gift is making me feel special every time I look at it.- Deborah S. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at these paintings and remember that you're safe, and God is with us. Such a beautiful way to always remember that Lord's strength is with us. Product Details This design has been thoughtfully drawn by hand, taking over 12 hours of sketching, inking, and digital refinement, making it a beautiful encouragement and conversation opportunity for your home. Professional quality art print. 100% satisfaction guarantee. Original, hand-drawn art. Frame not included.
-  Updated: 2026-11-21T00:48:34Z
+  Updated: 2026-11-29T00:28:16Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1074,7 +1074,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/1617980146067.jpg?v=1720919861
   Price: $49.99 USD
 - [Angel - Doorframe Ornament Home Decor by Godisabove™](https://godisabove.com/products/angel-doorframe-ornament): ⭐️⭐️⭐️⭐️⭐️"I recently purchased the Angel Doorframe for home decor, and I couldn't be happier with it. This delicate piece adds a touch of elegance to any room. It's lightweight and sturdy, so easy to hang on any doorframe without any hassle. I highly recommend it for anyone who appreciates tasteful home decor."-Allison M. SWEET ANGELS ON YOUR DOORFRAME! "The Angel Doorframe is a beautiful decoration designed to hang on doorframes or walls in your home. It features a charming angel design made from durable materials. The ornament is lightweight and easy to hang, adding a touch of timeless beauty to any room. WHAT OUR CUSTOMERS SAY ABOUT THE "ANGEL DOORFRAME ORNAMENT": ⭐️⭐️⭐️⭐️⭐️ "The angel design is beautifully detailed, and the craftsmanship is exceptional. It hangs effortlessly on my doorframe, every time I walk by, i get shocked by the beauty of it. It's truly a lovely addition to my home and has garnered compliments from guests. If you're looking for a simple yet stunning way to enhance your living space, I highly recommend this ornament."- Deborah S. Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books.
-  Updated: 2026-10-25T11:00:03Z
+  Updated: 2026-11-23T01:21:05Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1102,7 +1102,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/1617776778358.jpg?v=1720920090
   Price: $119.99 USD
 - [Zircon Cross & Crown Necklace - Claudia](https://godisabove.com/products/zircon-cross-and-crown-necklace-claudia): CROWNED BY HIS GRACE A sparkling zircon cross with a crown, a reminder that you are a daughter of the King. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. You Are A Daughter Of The King Whenever you doubt your worth, look at the crown on your cross and remember whose you are. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-16T04:34:35Z
+  Updated: 2026-11-28T00:10:00Z
   Vendor: Godisabove™
   Product Type: necklaces
   Availability: Available
@@ -1116,28 +1116,28 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_114512_b5562cda-9420-4aeb-bde6-83d3fcdc3da6.png?v=1793188150
     Price: $38.95 USD
 - [Tarro de la Biblia de 90 Días Hecho a Mano](https://godisabove.com/products/tarro-de-la-biblia-de-90-dias-hecho-a-mano): ⭐️⭐️⭐️⭐️⭐️ "¡Me encanta este frasco! Toda la familia escoge un versículo cada día según cómo se siente y luego reflexionamos sobre nuestro día mientras hablamos de nuestras emociones juntos. Este frasco une a mi familia y nos hace sentir especiales cada vez..." -María N. "LÉEME CUANDO: FELIZ, AGRADECIDO, ANSIOSO, SOLITARIO, ENFADADO, TRISTE" LO QUE NUESTROS CLIENTES DICEN SOBRE EL “Tarro de Versículo Bíblico”: ⭐️⭐️⭐️⭐️⭐️ "¡El mejor regalo de todos!" ⭐️⭐️⭐️⭐️⭐️ "A toda la familia le encanta, es una gran compra que nos saca una sonrisa." ⭐️⭐️⭐️⭐️⭐️ "Antes solía llorar en mis momentos tristes, pero ahora solo tomo un versículo de este frasco y me recuerda lo hermosa que es la vida cada vez." ¡Alerta de stock limitado: ¡Haz tu pedido pronto para asegurar el tuyo! Nuestros productos hechos a mano están en alta demanda esta temporada y ya estamos a plena capacidad. Hacer tu pedido con anticipación aumenta la probabilidad de disponibilidad, ¡así que asegúrate de reservar el tuyo cuanto antes para recibirlo a tiempo!
-  Updated: 2026-11-19T20:25:20Z
+  Updated: 2026-11-28T21:00:39Z
   Vendor: God Is Above
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/ESP_IMAGE_1.png?v=1746066841
   Price: $35.99 USD
 - [(GIFTING OFFER) Handmade 90 Day Bible Verses Jar (Free Christian Gift Box)](https://godisabove.com/products/bible-jar): ⭐️⭐️⭐️⭐️⭐️ "I love this bible jar! Whole family picks a verse everyday based on how they feel and then we reflect on our day as speak about our emotions all together, this jar brings my family together and makes us feel special every time..." - Michelle N. "READ ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" WHAT OUR CUSTOMERS SAY ABOUT THE "BIBLE VERSES JAR": ⭐️⭐️⭐️⭐️⭐️ "Greatest gift ever!" ⭐️⭐️⭐️⭐️⭐️ "Whole family loves it, it is a great purchase to put a smile on our faces!" ⭐️⭐️⭐️⭐️⭐️ "I used to cry on my sad moments but now I just pick a verse from this jar and it reminds me of how beautiful life is every single time!" Read 1,500+  Reviews Below ⬇ Limited Stock Alert: Order Soon to Secure Yours! Our handmade products are in high demand this season, and we’re already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-21T01:05:36Z
+  Updated: 2026-11-29T01:01:43Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/GodIsAbove_Bible_Verse_Jar.jpg?v=1791155128
   Price: $26.00 USD
 - [DIY Felt Christmas Tree For Kids (0-15 Years) - (32 Piece Christmas Gift Bundle)](https://godisabove.com/products/diy-christmas-tree): ⭐️⭐️⭐️⭐️⭐️ "My kids loves this Christmas tree! This year my twin girls and their big brother each had their own Christmas tree to decorate. So fun watching them get creative with their own! They love playing with it and it puts a huge smile on their face. It unites our family every Christmas and the memories we share are priceless. I definitely recommend getting this for your kids this Christmas!" - Sophia M. Make Christmas Magical Again! Watch Your Kids Put The Tablets Aside This gift is a wonderful way to bring you closer to your kids and keep your kids engaged throughout the holiday season. With its bright colors and simple design, your child can have fun decorating their little tree, adding a special touch to your holiday space. You’ll enjoy quality time together creating lovely decorations, making lasting memories. It’s a joyful gift that adds warmth to your home! Plus it is made from high quality durable felt so you can continue to use them for many years. KIDS LOVE TO CREATE THEIR OWN CHRISTMAS TREE! Watch your child’s creativity bloom as they decorate their very own Christmas tree! With 32 ornaments to choose from, they’ll have endless ways to bring their ideas to life. It's more than just fun, each ornament placed helps them develop motor skills, build color recognition, and spark their imagination. What Our Customers Say About The "DIY Christmas Tree For Toddlers": “Greatest gift ever if you have kids! Our kids started jumping when they saw this!" “This gift is absolutely adorable. I bought it as a surprise for my niece, and he was thrilled. It’s colorful and fun, bringing a festive touch to Christmas season!” “My twin daughters love decorating their own trees! It’s a wonderful gift, and decorating it together has become every years favorite tradition!” Gifting Package Includes: Reusable High Quality Felt Tree 32 Pieces Felt Christmas Icons LED Snowflake Tree Lights
-  Updated: 2026-11-20T01:02:19Z
+  Updated: 2026-11-22T15:22:56Z
   Vendor: Godisabove™
   Product Type: home decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/1720278687305306112.jpg?v=1731483101
   Price: $48.99 USD
 - ["Birth Of Christ" Disc Flat Ornaments Set For Christmas](https://godisabove.com/products/christmas-tree-ornament): ⭐️⭐️⭐️⭐️⭐️ "These disc ornament are stunning! I bought the set for my kids to decorate our tree, and it’s become a family tradition to add them every year. It brings such warmth and meaning to our holiday. Beautiful and spiritual!" - Emma R. Make Your Tree Radiate with the Spirit of Christmas! Add a special touch to your Christmas tree with this beautifully crafted disc ornament. Featuring a nativity scene, it’s a perfect reminder of the season’s true meaning. Place it on the tree with your loved ones, and let it become a cherished part of your family’s holiday tradition. This ornament isn’t just decoration, it’s a memory waiting to be made. ADD A TOUCH OF FAITH AND BEAUTY TO YOUR CHRISTMAS DECOR! This exquisite ornament is sure to spark joy and warmth in your holiday celebrations. Crafted to last, it’s a beautiful piece that will enhance your tree and bring everyone closer together. Each time you hang it, you’ll be reminded of the true spirit of the season and the memories you’re creating with family and friends. What Our Customers Say About This "Handmade Jesus Disc Ornaments For Christmas": “Greatest addition to our Christmas tree! Every year, we look forward to putting it up and remembering the meaning of Christmas.” “Our family loves this ornament! It’s beautifully made, and it has a special place on our tree. Truly a lovely piece for anyone celebrating the season!” “This was a gift for my daughter’s tree, and she adores it! The details are incredible, and it brings such a warm, traditional feel to her decorations.”
-  Updated: 2026-11-20T16:33:21Z
+  Updated: 2026-11-28T16:19:17Z
   Vendor: Godisabove™
   Product Type: home decor
   Availability: Available
@@ -1171,7 +1171,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/59570b33-b8ff-4744-b313-c302c97d6a61.jpg?v=1731051326
     Price: $14.99 USD
 - [Handmade (Food Family Love) Canvas by Godisabove™](https://godisabove.com/products/food-family-love-canvas): ⭐️⭐️⭐️⭐️⭐️ "Absolutely love this canvas set! It's more than just a piece of decor for me, it's a daily reminder of what truly matters in life. The words Food, Family and Love are beautifully crafted and elegantly displayed, adding a touch of inspiration to my home." - Meghan B. HANDMADE CHRISTIAN PAINTINGS Decorate your living room and whenever you and your family looks at it, they can feel the power of the God, Family, and Love at home. WHAT OUR CUSTOMERS SAY ABOUT THE "HANDMADE FOOD FAMILY LOVE CANVAS": "Greatest gift ever!" "I'm incredibly thankful for this decoration that I received as a gift from my husband. It helps me as a constant reminder that God will bring me comfort and peace, and I know the Lord is with me. This gift is making me feel special every time I look at it.- Susan U. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you're feeling in the dumps and life gets tough, look at these paintings and remember that you're safe God is with us. Such a beautiful way to always remember that Lord's strength is with us.
-  Updated: 2026-11-02T00:54:57Z
+  Updated: 2026-11-29T00:10:36Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1213,7 +1213,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/39abba3f-91c1-45d1-9e9a-d0f14b2fa3d4_trans.jpg?v=1731051583
     Price: $59.99 USD
 - [Handmade "Faith" Selections Bundle (GIFTING OFFER)](https://godisabove.com/products/handmade-faith-seasonal-bundle): bible jar, bible verses jar, bible verse jar, bible verse, bible, holy bible, bible verse of the day, bible gateway, holy bible, king james bible, the bible, verse of the day, online bible, digital bible, bible study, bible app, verses, kjv verses, encouraging bible verses, daily bible verse, niv bible
-  Updated: 2026-11-14T14:29:05Z
+  Updated: 2026-11-28T04:14:48Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1294,35 +1294,35 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/289ea372-ddc0-4510-b25c-2cccfdd2b30b.jpg?v=1732346962
     Price: $32.99 USD
 - [Kids Bible Projector | Learn Scripture at Bedtime (6 Free Verse Discs Included)](https://godisabove.com/products/holy-pj): Bible Verse Projector with 6 scripture discs. Project God’s Word on any wall or ceiling. The perfect Christian gift, night lamp, and spiritual home decor piece. Loved by thousands.
-  Updated: 2026-11-20T17:02:11Z
+  Updated: 2026-11-28T22:42:27Z
   Vendor: Godisabove™
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/TrusrintheLord_1_dbd8ff42-2466-47a2-ae94-52776582e798.png?v=1751401831
   Price: $58.99 USD
 - [(German) Handgemachte 90 Tage Bibel Verse Jar (Kommt mit Christlichen Geschenk-Box)](https://godisabove.com/products/90-tage-bibelglas): ⭐️⭐️⭐️⭐️⭐️ „Ich liebe dieses Glas! Die ganze Familie sucht sich jeden Tag einen Vers aus, basierend auf ihren Gefühlen, und dann denken wir über unseren Tag nach, während wir gemeinsam über unsere Emotionen sprechen. Dieses Glas bringt meine Familie zusammen und gibt uns jedes Mal das Gefühl, etwas Besonderes zu sein …“ – Marie N. "READ ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" WHAT OUR CUSTOMERS SAY ABOUT THE "BIBLE VERSES JAR": ⭐️⭐️⭐️⭐️⭐️ "Greatest gift ever!" ⭐️⭐️⭐️⭐️⭐️ "Whole family loves it, it is a great purchase to put a smile on our faces!" ⭐️⭐️⭐️⭐️⭐️ "I used to cry on my sad moments but now I just pick a verse from this jar and it reminds me of how beautiful life is every single time!" Read 100+ Reviews Below ⬇ Limited Stock Alert: Order Soon to Secure Yours! Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-19T20:46:10Z
+  Updated: 2026-11-26T12:10:57Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/GER_IMAGE_1.png?v=1746066848
   Price: $26.00 USD
 - [Hand Rolled 90 Day Bible Verses Jar (Comes With Christian Gift Box) (GIFTING OFFER)](https://godisabove.com/products/hand-rolled-bible-jar): bible jar, bible verses jar, bible verse jar, bible verse, bible, holy bible, bible verse of the day, bible gateway, holy bible, king james bible, the bible, verse of the day, online bible, digital bible, bible study, bible app, verses, kjv verses, encouraging bible verses, daily bible verse, niv bible
-  Updated: 2026-11-20T21:46:26Z
+  Updated: 2026-11-28T20:58:56Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/Replacethejarinthefirstimagewiththejarfromthesecondimage.Keepthe.png?v=1760558866
   Price: $26.00 USD
 - [Handmade 90 Day Holy Spirit Jar (Comes With Christian Gift Box) (GIFTING OFFER)](https://godisabove.com/products/handmade-90-day-holy-spirit-jar-comes-with-christian-gift-box-gifting-offer): bible jar, bible verses jar, bible verse jar, bible verse, bible, holy bible, bible verse of the day, bible gateway, holy bible, king james bible, the bible, verse of the day, online bible, digital bible, bible study, bible app, verses, kjv verses, encouraging bible verses, daily bible verse, niv bible
-  Updated: 2026-11-20T21:24:42Z
+  Updated: 2026-11-27T23:04:07Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/81vKhkKKnCL._AC_SL1500.jpg?v=1765241676
   Price: $26.00 USD
 - [Handmade 90 Day Gain Powers Jar (Comes With Christian Gift Box) (GIFTING OFFER)](https://godisabove.com/products/handmade-90-day-holy-spirit-jar-comes-with-christian-gift-box-gifting-offer-copy): bible jar, bible verses jar, bible verse jar, bible verse, bible, holy bible, bible verse of the day, bible gateway, holy bible, king james bible, the bible, verse of the day, online bible, digital bible, bible study, bible app, verses, kjv verses, encouraging bible verses, daily bible verse, niv bible
-  Updated: 2026-11-20T14:44:46Z
+  Updated: 2026-11-28T20:44:41Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
@@ -1336,7 +1336,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/2a106aff-a5a6-454e-9771-776b8a324f55.jpg?v=1749514281
   Price: $22.99 USD
 - [50 Bible Religious Cartoon Graffiti Stickers](https://godisabove.com/products/50-bible-religious-cartoon-graffiti-stickers)
-  Updated: 2026-10-25T10:55:03Z
+  Updated: 2026-11-23T06:01:37Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1357,14 +1357,14 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/d5391ab5-0ca0-4bf5-9081-981fe354e51c.jpg?v=1749557477
   Price: $58.99 USD
 - [Jesus Birth Christmas Tree Pendant by Godisabove™](https://godisabove.com/products/jesus-birth-ornament): ⭐️⭐️⭐️⭐️⭐️ "These disc ornaments are stunning! I got it for my kids to hang on the tree, and now it’s one of our favorite parts of decorating. It brings such warmth and meaning to our holiday. Beautiful and spiritual!" - Emma R. Make Your Tree Radiate with the Spirit of Christmas! Add a meaningful touch to your Christmas tree with this beautifully crafted nativity ornament. More than just decor, it’s a heartfelt reminder of what the season is truly about, and a memory your family will treasure. ADD A TOUCH OF FAITH AND BEAUTY TO YOUR CHRISTMAS DECOR! This exquisite ornament is sure to spark joy and warmth in your holiday celebrations. Crafted to last, it’s a beautiful piece that will enhance your tree and bring everyone closer together. Each time you hang it, you’ll be reminded of the true spirit of the season and the memories you’re creating with family and friends. What Our Customers Say About This "Handmade Jesus Birth Ornaments For Christmas": ⭐️⭐️⭐️⭐️⭐️ “Greatest addition to our Christmas tree! Every year, we look forward to putting it up and remembering the meaning of Christmas.” - Grace M. ⭐️⭐️⭐️⭐️⭐️ “Our family loves this ornament! It’s beautifully made, and it has a special place on our tree. Truly a lovely piece for anyone celebrating the season!” - John A. ⭐️⭐️⭐️⭐️⭐️ “This was a gift for my daughter’s tree, and she adores it! The details are incredible, and it brings such a warm, traditional feel to her decorations.” - Ann F.
-  Updated: 2026-10-31T22:16:37Z
+  Updated: 2026-11-24T16:45:27Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/ee54c042-732e-40a5-a5b9-babf383e2679.jpg?v=1749557512
   Price: $14.99 USD
 - [Jesus Is the Reason Family Sweatshirt by Godisabove™](https://godisabove.com/products/jesus-is-the-reason-sweatshirt): WHAT OUR CUSTOMERS ARE SAYING ABOUT THE "Jesus Is the Reason Family Sweatshirt": ⭐️⭐️⭐️⭐️⭐️ "The perfect reminder of what the season is truly about" I'm incredibly thankful for this sweatshirt I received as a gift from my sister. It reminds me every day that Jesus is the center of this season. It's super soft and so cozy! – Jessica S. ⭐️⭐️⭐️⭐️⭐️ "Perfect Christmas reminder!" I wore this to our family gathering and got so many compliments. It’s comfy, festive, and the message means everything to me. A beautiful way to keep Christ at the center of the season! — Michelle T. ⭐️⭐️⭐️⭐️⭐️ "My daughter loved it!" Got this for my teenage daughter and she wears it all the time. She says it’s soft and warm, and she loves how it shares her faith in a fun, stylish way. Great quality too! — Rebecca S. Gift With Every Order - Christian E-book Set Every purchase you make comes with a complimentary collection of three Christian e-books. This exceptional set, normally valued at $29.99 comprises three enlightening titles centered around Jesus and his life: 1. "The Shepherd" 2. "In the Steps of Jesus" 3. "Christian Faith Healing" These three e-books are our gift to you, further enhancing your spiritual journey and deepening your understanding of Jesus and his teachings.
-  Updated: 2026-11-17T21:25:05Z
+  Updated: 2026-11-28T17:45:21Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1479,14 +1479,14 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/f5d1afe2-6b37-4f44-b9df-72b67561ac86.jpg?v=1749563623
     Price: $14.99 USD
 - [(KIDS GIFTING SET) Learning The Bible (Jar & Projector)](https://godisabove.com/products/kids-gifting-bundle): KIDS GIFTING BUNDLE INCLUDES: 🫙 Handmade 90 Day Bible Verse Jar 🌟 Bible Verse Projector 📖 6 Free Scripture Discs 🎁 Christian Gifting Boxes 📚 Christianity Ebook Set 🌱 Tree Plantation Certificate 📱 Mobile App Subscription 🚚 Free Express Shipping 🫆 Free Jesus Stickers ⭐️⭐️⭐️⭐️⭐️ "My kids love these gifts! Now whole family picks a verse everyday based on how they feel and then we reflect on our day as speak about our emotions all together, these brings my family together and makes us feel special every time..." - Michelle N. "USE ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" WHAT OUR CUSTOMERS SAY ABOUT THE "BIBLE INSPIRED GIFTS": ⭐️⭐️⭐️⭐️⭐️ "Greatest gift ever! My kiddo loves these." ⭐️⭐️⭐️⭐️⭐️ "Whole family loves it, it is a great purchase to put a smile on our faces!" ⭐️⭐️⭐️⭐️⭐️ "I used to cry on my sad moments but now I just pick a verse from this jar and it reminds me of how beautiful life is every single time!" Limited Stock Alert: Order Soon to Secure Yours! Our gifting products are in high demand this season, and we’re already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-20T23:54:05Z
+  Updated: 2026-11-28T14:45:17Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/Untitleddesign-2025-06-14T024100.319.png?v=1749859878
   Price: $78.99 USD
 - [6 Additional Scripture Galaxy Discs For Bible Projector](https://godisabove.com/products/6-additional-scripture-discs-for-bible-projector)
-  Updated: 2026-11-20T23:54:06Z
+  Updated: 2026-11-28T22:42:29Z
   Vendor: Godisabove™
   Product Type: 
   Availability: Available
@@ -1507,7 +1507,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/3bd3fc93-1f22-4006-9a97-ba0be6e3af81.jpg?v=1750781476
   Price: $56.99 USD
 - [Glowing Wall Cross – St. Benedict Protection by Godisabove™](https://godisabove.com/products/st-benedict-wall-cross): ⭐️⭐️⭐️⭐️⭐️ “Brings peace to our home.” This St. Benedict wall cross is beautifully made. The soft glow at night feels calming, and the details are meaningful without being overwhelming. It’s now a comforting presence in our hallway. – Charlotte M. A Peaceful Presence In Your Home Made with durable materials and designed to glow gently in the dark, this St. Benedict wall cross is both meaningful and practical. Whether placed in a bedroom, hallway, or prayer space, it serves as a quiet reminder of faith and protection. A thoughtful gift for loved ones or a powerful addition to your own home. WHAT OUR CUSTOMERS SAY ABOUT THE ST. BENEDICT WALL CROSS: ⭐️⭐️⭐️⭐️⭐️ "My kids love it—and so do I!" We placed this cross in our hallway and every night, the soft glow brings a quiet peace to our home. My children notice it every time they walk by and smile. It’s become a calming part of our nightly routine. – Linda T. ⭐️⭐️⭐️⭐️⭐️ "Beautiful reminder of peace and protection." I hung this cross in our living room and it instantly changed the feel of the space. The soft glow at night is incredibly comforting. Every guest who sees it comments on how beautiful and meaningful it is. It’s not just decor, it’s something that truly makes you feel grounded and safe – Karen M.⭐️⭐️⭐️⭐️⭐️ "A nightly blessing for our whole family." We keep this cross near our kids bedroom, and the gentle glow has become part of our bedtime routine. It brings such a warm, peaceful feeling almost like a quiet prayer watching over them as they sleep. – Monica J.
-  Updated: 2026-10-25T10:40:27Z
+  Updated: 2026-11-28T20:45:23Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1549,7 +1549,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/44770e92-c68f-4df9-953a-663629856a61.jpg?v=1750781582
     Price: $56.99 USD
 - [Stay Strong, Be Confident – To My Daughter Blanket by Godisabove™](https://godisabove.com/products/to-my-daughter-stay-strong-blanket): ⭐️⭐️⭐️⭐️⭐️ “My daughter smiled through tears the moment she opened it.” She said it felt like I was right there cheering her on. Now she keeps it folded at the end of her bed and reads the message every morning. – Melissa R. A Hug of Encouragement, Wrapped in Strength Life gets tough sometimes — but this blanket is here to remind your daughter that she’s strong, loved, and never alone. Covered in butterflies and powerful words, it’s like a letter of courage from a mother’s heart. ✓ The perfect gift for birthdays, graduation, or just because✓ Sizes in CM: 130 x 150 cm✓ Sizes in IN: 51 x 59 inches Daily Encouragement She Can Hold Onto Whether she’s starting a new chapter or going through a difficult season, this soft and cozy blanket will remind her: you are brave, you are loved, and you are my sunshine. ⭐️⭐️⭐️⭐️⭐️ “She reads the message every night.” I gave this to my daughter when she started college. She says it makes her feel supported and confident even when I’m not there. – Rachel M. ⭐️⭐️⭐️⭐️⭐️ “The butterflies and words are so beautiful.” It’s more than just a blanket. It’s motivation and love she can wrap herself in whenever she needs it. – Kelly F. ⭐️⭐️⭐️⭐️⭐️ “My daughter said it gave her strength.” She was nervous about a big move, and this blanket helped remind her that I believe in her. – Amanda D. ⭐️⭐️⭐️⭐️⭐️ “She said, ‘Mom, I really needed this today.’” That made it all worth it. Thank you for creating something so meaningful. – Jennifer S.
-  Updated: 2026-11-20T04:48:42Z
+  Updated: 2026-11-25T23:09:26Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1570,56 +1570,56 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/45d10641-0ee1-4263-a03d-2ec4a104a0f0.jpg?v=1750788680
   Price: $48.00 USD
 - [Wooden Bible Box | 90 Day Bible Verses (Comes With Free Gifts)](https://godisabove.com/products/wooden-bible): ⭐️⭐️⭐️⭐️⭐️ "I love this box! Whole family picks a verse everyday based on how they feel and then we reflect on our day as speak about our emotions all together, this box brings my family together and makes us feel special every time..." - Michelle N. "READ ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" WHAT OUR CUSTOMERS SAY ABOUT THE "BIBLE VERSES BOX": ⭐️⭐️⭐️⭐️⭐️ "Greatest gift ever!" ⭐️⭐️⭐️⭐️⭐️ "Whole family loves it, it is a great purchase to put a smile on our faces!" ⭐️⭐️⭐️⭐️⭐️ "I used to cry on my sad moments but now I just pick a verse from this box and it reminds me of how beautiful life is every single time!" Read 150+  Reviews Below ⬇ Limited Stock Alert: Order Soon to Secure Yours! Our handmade products are in high demand this season, and we’re already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-20T22:30:56Z
+  Updated: 2026-11-28T19:23:56Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/DSC07218.jpg?v=1752099104
   Price: $26.00 USD
 - [(FULL GIFTING SET) Handmade 90 Day Bible Jar](https://godisabove.com/products/best-offer-handmade-90-day-bible-verses-jar): ⭐️⭐️⭐️⭐️⭐️ "I love this jar! Whole family picks a verse everyday based on how they feel and then we reflect on our day as speak about our emotions all together, this jar brings my family together and makes us feel special every time..." - Michelle N. "READ ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" ⭐️⭐️⭐️⭐️⭐️ More Than 5,000  Reviews... Limited Stock Alert: Order Soon to Secure Yours! Our handmade products are in high demand this season, and we’re already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-20T13:41:01Z
+  Updated: 2026-11-28T20:22:15Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/1_a9fe17fa-84c8-486b-9f5d-e2c4cbd34efb.png?v=1759882033
   Price: $28.99 USD
 - [12 Additional Scripture Galaxy Discs For Bible Projector (Limited Collection)](https://godisabove.com/products/12-additional-scripture-galaxy-discs-for-bible-projector-limited-collection)
-  Updated: 2026-11-19T19:45:38Z
+  Updated: 2026-11-28T20:38:53Z
   Vendor: Godisabove™
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/00bceb92cd8d53f8a97fa183b9f6bb3d_1_1784125252_8998.png?v=1784131278
   Price: $39.99 USD
 - [Gift Box & Stickers](https://godisabove.com/products/christian-gift-box-jesus-stickers): Add a special touch with premium gift packaging.
-  Updated: 2026-11-21T01:05:37Z
+  Updated: 2026-11-29T01:01:45Z
   Vendor: God Is Above
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/Gift_Box_and_Stickers.png?v=1786067771
   Price: $4.99 USD
 - [(LIMITED EDITION) Mama Jar - Handmade 90 Day Bible Verses (Free Gift Box)](https://godisabove.com/products/mom-jar): ❤️ The Perfect Gift for Mom...From God's Word to Her Heart Does your mom carry the weight of the world in silence? This beautiful handcrafted Bible Verse Jar was made for her, so she always knows where to turn, no matter how she's feeling. Each jar is filled with color coded Scripture cards, one for every emotion. When she's anxious, there's a verse. When she's lonely, there's a verse. When her heart is full of joy, there's a verse for that too. It's not just a gift. It's a daily reminder that she is seen, loved, and never alone. "READ ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" ⭐️⭐️⭐️⭐️⭐️ More Than 4,000  Reviews... ⭐️⭐️⭐️⭐️⭐️ "I got this for my mom and she cries every time she pulls a verse out. She says it feels like God is speaking directly to her heart. Best gift I've ever given her." - Michelle N. Limited Stock Alert: Order Soon to Secure Yours! Our handmade products are in high demand this season, and we’re already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-20T22:30:47Z
+  Updated: 2026-11-28T22:59:36Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/4_d3f9cda4-9aab-491e-9912-2d92fcbf85c2.png?v=1776350286
   Price: $26.00 USD
 - [Bible Trivia Game for Kids & Families | 100+ Questions](https://godisabove.com/products/bible-trivia): Make learning the Bible fun with 100+ Bible trivia questions for ages 8+. A Christian family game for kids, teens & adults—perfect for family game night, Sunday school, homeschool & Bible study.
-  Updated: 2026-11-21T01:05:51Z
+  Updated: 2026-11-29T00:57:27Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/Untitleddesign_97.png?v=1790776397
   Price: $35.99 USD
 - [Inspirational Scripture Cards for Women – Daily Encouragement](https://godisabove.com/products/women-cards): A Daily Reminder of God's Love! For You and Every Woman You Love... Find a moment of peace, strength, and encouragement in God's Word. Keep a deck close, and share His promises with the women who mean the most to you. Some Days You Need Peace. Other Days, You Need Strength No perfect morning routine. No pressure to keep up. Just reach for a Scripture card whenever you need a moment with God's Word. A Box of Encouragement for Every Woman in Your Life For the mom who's always there. The daughter finding her way. The friend going through a hard season. A meaningful reminder that she's loved and never alone. Bring God's Words to Your Whole Circle Perfect for thoughtful gifts at women's Bible studies, church retreats, prayer groups, and Christmas gatherings. Separate bulk gift offers below. Beautiful on the Outside. Rooted in Scripture on the Inside ⭐️⭐️⭐️⭐️⭐️ "I originally bought these for myself because I was struggling to stay consistent with my Bible reading. Now I pull a card every morning with my coffee, and it's become one of my favorite parts of the day. My daughter was visiting last Sunday and noticed them on my kitchen table. She ended up reading three cards before she left. That's when I decided to order more for her, my mother, and my two sisters. I love knowing we all have these little reminders of God's promises in our homes." — Nancy M. ⭐️⭐️⭐️⭐️⭐️ “I was looking for something meaningful for the women in my family this Christmas. Not another candle or something they'd forget about. When I saw these Scripture Cards, I immediately thought of my mom, my daughters, and my sister. I ordered five sets so each of them could have their own.” — Karen S. ⭐️⭐️⭐️⭐️⭐️ “I brought these to our women's Bible study, and the ladies absolutely loved reading through them together. Two of them even asked where I got them! I ended up ordering more for our Christmas gathering because I wanted everyone to go home with something meaningful.” — Ashley U. Limited Stock Alert: Order Soon to Secure Yours! Our handmade scripture cards are in high demand this season, and we're already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-21T00:48:26Z
+  Updated: 2026-11-29T00:14:56Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/preview_7.webp?v=1792410968
   Price: $29.99 USD
 - [Christian E-book Complete Set](https://godisabove.com/products/christian-e-book-complete-set)
-  Updated: 2026-10-13T18:10:07Z
+  Updated: 2026-11-21T14:35:07Z
   Vendor: God Is Above
   Product Type: 
   Availability: Available
@@ -1640,130 +1640,130 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/5e96abe3-90d4-4cb9-9f07-445037682ce0_52ef2ae6-f64b-435a-9c1f-3584ed779b53.jpg?v=1784138294
   Price: $0.00 USD
 - [Shipping Insurance](https://godisabove.com/products/shipping-insurance): From damage, theft or loss for just $4.95. Enjoy peace of mind with our Delivery Guarantee, covering any damage, theft, or loss that may occur during transit.
-  Updated: 2026-11-21T00:57:06Z
+  Updated: 2026-11-29T01:02:14Z
   Vendor: God Is Above
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/protection.png?v=1792439473
   Price: $4.95 USD
 - [Pink Zircon Cross Halo Ring - Priscilla](https://godisabove.com/products/pink-zircon-cross-halo-ring-priscilla): A MOTHER'S HEART IS A CHILD'S FIRST HOME A pink zircon cross halo ring, engraved with words every mother deserves to hear. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear A gift that says what's sometimes hard to put into words: thank you, and I love you. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-16T13:59:17Z
+  Updated: 2026-11-22T16:27:42Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1793116529
+  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1795364861
   - [5](https://godisabove.com/products/pink-zircon-cross-halo-ring-priscilla?variant=53868140921115)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1793116529
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1795364861
     Price: $32.95 USD
   - [6](https://godisabove.com/products/pink-zircon-cross-halo-ring-priscilla?variant=53868140953883)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1793116529
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1795364861
     Price: $32.95 USD
   - [7](https://godisabove.com/products/pink-zircon-cross-halo-ring-priscilla?variant=53868140986651)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1793116529
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1795364861
     Price: $32.95 USD
   - [8](https://godisabove.com/products/pink-zircon-cross-halo-ring-priscilla?variant=53868141019419)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1793116529
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1795364861
     Price: $32.95 USD
   - [9](https://godisabove.com/products/pink-zircon-cross-halo-ring-priscilla?variant=53868141052187)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1793116529
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1795364861
     Price: $32.95 USD
   - [10](https://godisabove.com/products/pink-zircon-cross-halo-ring-priscilla?variant=53868140888347)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1793116529
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_153105_7319617f-237c-49a7-b98a-e2cbcd11f59b.png?v=1795364861
     Price: $32.95 USD
 - [Violet Zircon Flower Cross Ring - Martha](https://godisabove.com/products/violet-zircon-flower-cross-ring-martha): A MOTHER'S LOVE IS GOD'S GIFT TO THE WORLD A violet zircon flower cross ring, engraved with a message for the mother who taught you love first. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Whenever you look at it, remember a love that reflects His own: patient, kind and unconditional. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T18:51:41Z
+  Updated: 2026-11-28T20:45:19Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1793114430
+  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1795364622
   - [5](https://godisabove.com/products/violet-zircon-flower-cross-ring-martha?variant=53868141805851)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1793114430
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1795364622
     Price: $34.95 USD
   - [6](https://godisabove.com/products/violet-zircon-flower-cross-ring-martha?variant=53868141838619)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1793114430
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1795364622
     Price: $34.95 USD
   - [7](https://godisabove.com/products/violet-zircon-flower-cross-ring-martha?variant=53868141871387)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1793114430
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1795364622
     Price: $34.95 USD
   - [8](https://godisabove.com/products/violet-zircon-flower-cross-ring-martha?variant=53868141904155)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1793114430
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1795364622
     Price: $34.95 USD
   - [9](https://godisabove.com/products/violet-zircon-flower-cross-ring-martha?variant=53868141936923)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1793114430
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1795364622
     Price: $34.95 USD
   - [10](https://godisabove.com/products/violet-zircon-flower-cross-ring-martha?variant=53868141773083)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1793114430
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_142704_8d7933cd-b3ea-40b0-8b47-6735121bd814.png?v=1795364622
     Price: $34.95 USD
 - [Rose-Tone Zircon Leaf Ring - Elizabeth](https://godisabove.com/products/rose-tone-zircon-leaf-ring-elizabeth): BLESSED IS SHE WHO BELIEVED A rose-tone zircon leaf ring inspired by Luke 1:45, for the woman whose faith never let go. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 6–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Wear it as a reminder that God keeps His promises, even when the waiting feels long. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-16T13:59:18Z
+  Updated: 2026-11-24T13:40:06Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1793111017
+  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1795364416
   - [6](https://godisabove.com/products/rose-tone-zircon-leaf-ring-elizabeth?variant=53868142690587)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1793111017
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1795364416
     Price: $32.95 USD
   - [7](https://godisabove.com/products/rose-tone-zircon-leaf-ring-elizabeth?variant=53868142723355)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1793111017
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1795364416
     Price: $32.95 USD
   - [8](https://godisabove.com/products/rose-tone-zircon-leaf-ring-elizabeth?variant=53868142756123)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1793111017
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1795364416
     Price: $32.95 USD
   - [9](https://godisabove.com/products/rose-tone-zircon-leaf-ring-elizabeth?variant=53868142788891)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1793111017
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1795364416
     Price: $32.95 USD
   - [10](https://godisabove.com/products/rose-tone-zircon-leaf-ring-elizabeth?variant=53868142657819)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1793111017
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_135531_08e2c1ad-0515-44ad-90e9-64fd44c01188.png?v=1795364416
     Price: $32.95 USD
 - [Blue Zircon Infinity Ring - Leah](https://godisabove.com/products/blue-zircon-infinity-ring-leah): HIS MERCIES ARE NEW EVERY MORNING A blue zircon infinity ring inspired by Lamentations 3:22-23. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Whatever yesterday held, today begins with new mercy. Let this ring remind you every morning. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-18T17:51:36Z
+  Updated: 2026-11-27T17:49:16Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1793109072
+  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1795364173
   - [5](https://godisabove.com/products/blue-zircon-infinity-ring-leah?variant=53868162842907)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1793109072
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1795364173
     Price: $36.95 USD
   - [6](https://godisabove.com/products/blue-zircon-infinity-ring-leah?variant=53868162875675)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1793109072
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1795364173
     Price: $36.95 USD
   - [7](https://godisabove.com/products/blue-zircon-infinity-ring-leah?variant=53868162908443)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1793109072
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1795364173
     Price: $36.95 USD
   - [8](https://godisabove.com/products/blue-zircon-infinity-ring-leah?variant=53868162941211)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1793109072
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1795364173
     Price: $36.95 USD
   - [9](https://godisabove.com/products/blue-zircon-infinity-ring-leah?variant=53868162973979)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1793109072
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1795364173
     Price: $36.95 USD
   - [10](https://godisabove.com/products/blue-zircon-infinity-ring-leah?variant=53868163006747)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1793109072
+    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_133115_0ba460aa-9d18-4089-ab05-de46a591c8c2.png?v=1795364173
     Price: $36.95 USD
 - [Marquise Violet Zircon Ring - Esther](https://godisabove.com/products/marquise-violet-zircon-ring-esther): I CAN DO ALL THINGS THROUGH CHRIST A marquise violet zircon ring engraved with the words of Philippians 4:13. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear For the days that ask more of you than you think you have. His strength is enough. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-16T13:59:19Z
+  Updated: 2026-11-22T16:33:43Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
@@ -1793,7 +1793,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_132246_95c59d58-e45d-422c-9760-41526a0d9d5b.png?v=1793110518
     Price: $32.95 USD
 - [Blue Zircon Flower Rope Ring - Rachel](https://godisabove.com/products/blue-zircon-flower-rope-ring-rachel): FEAR NOT, FOR I AM WITH YOU A blue zircon flower ring on a twisted rope band, inspired by Isaiah 41:10. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Whenever fear knocks, look at your ring and remember His promise: you are never alone. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-18T20:10:15Z
+  Updated: 2026-11-28T16:45:19Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
@@ -1823,7 +1823,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_124608_336d98d5-a13d-436a-a5eb-7c2684c3f1b3.png?v=1793110278
     Price: $34.95 USD
 - [Red Zircon Petal Cross Ring - Sarah](https://godisabove.com/products/red-zircon-petal-cross-ring-sarah): HIS LOVE ENDURES FOREVER A red zircon petal cross ring inspired by Psalm 136. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear A reminder that His love isn't seasonal, it endures through every chapter of your life. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-16T13:59:21Z
+  Updated: 2026-11-27T20:07:07Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
@@ -1853,7 +1853,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_121818_86b0d224-3165-4a1b-97ac-b08954289f5d.png?v=1793110126
     Price: $32.95 USD
 - [Yellow Zircon Sunburst Cross Ring - Joanna](https://godisabove.com/products/yellow-zircon-sunburst-cross-ring-joanna): THE LORD IS MY LIGHT AND MY SALVATION A yellow zircon sunburst cross ring inspired by Psalm 27:1. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear On the darkest days, let this ring remind you that His light still shines, and you have nothing to fear. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-16T22:05:16Z
+  Updated: 2026-11-23T19:58:06Z
   Vendor: 100% Unique - Crafted by Godisabove™
   Product Type: Accessories
   Availability: Available
@@ -1883,7 +1883,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_120220_85a20372-e0f0-4bd0-b8c5-1108246a70df.png?v=1793109829
     Price: $32.95 USD
 - [Pink Zircon Flower Ring - Deborah](https://godisabove.com/products/pink-zircon-flower-ring-deborah): HER LOVE IS A REFLECTION OF HIS GRACE A pink zircon flower ring, made for the woman whose love has always pointed you to God. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear A gift for a mother, grandmother or friend whose love has always pointed you back to Him. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-18T20:11:17Z
+  Updated: 2026-11-28T10:45:20Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
@@ -1913,7 +1913,7 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_113743_79a78127-b7fb-4bec-aa02-4f775fe1620d.png?v=1793102263
     Price: $32.95 USD
 - [Green Zircon Vine Ring - Rebecca](https://godisabove.com/products/green-zircon-vine-ring-rebecca): HER CHILDREN ARISE AND CALL HER BLESSED A green zircon vine ring inspired by Proverbs 31:28, for the mother whose faith shaped your life. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear The perfect way to tell your mother how much her faith and love have shaped your life. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T14:33:08Z
+  Updated: 2026-11-28T20:45:22Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
@@ -1973,21 +1973,21 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_115710_4f08ba04-4249-4805-b9c8-941be12c7260.png?v=1793109465
     Price: $36.95 USD
 - [Pink Zircon Flower Cross Necklace - Lydia](https://godisabove.com/products/pink-zircon-flower-cross-necklace-lydia): FAITH IN FULL BLOOM A pink zircon flower cross, delicate and feminine, for a faith that keeps growing. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Like a flower, faith grows a little every day. Let this necklace remind you to keep blooming where God has planted you. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-14T05:40:05Z
+  Updated: 2026-11-28T06:12:05Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261029_095340_81512922-eff2-45a2-8989-7b0320ed46c2.png?v=1793268416
   Price: $38.95 USD
 - [Violet Zircon Winged Heart Necklace - Abigail](https://godisabove.com/products/violet-zircon-winged-heart-necklace-abigail): LOVE THAT LIFTS YOU UP A violet zircon heart with angel wings, a sweet reminder that you are loved and watched over. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. You Are Watched Over Whether you wear it for yourself or in memory of someone dear, let it remind you that love never truly leaves us. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-18T14:31:46Z
+  Updated: 2026-11-27T15:31:57Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_201649_ecff5a39-ac4a-4643-b0e5-2ed8b6793913.png?v=1793133882
   Price: $36.95 USD
 - [Green Zircon Tree of Life Necklace - Naomi](https://godisabove.com/products/green-zircon-tree-of-life-necklace-naomi): ROOTED IN FAITH A tree of life pendant with green zircon leaves, for a faith with deep roots and branches that reach for heaven. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Rooted And Grounded In Love Inspired by Ephesians 3:17. A reminder to stay rooted in Him, whatever season you're in. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-19T13:29:32Z
+  Updated: 2026-11-28T10:45:16Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
@@ -2001,11 +2001,11 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_194332_d4a84686-cc4e-479d-8a21-d77732dda738.png?v=1793131824
   Price: $38.95 USD
 - [Pavé Zircon Cross Necklace - Ruth](https://godisabove.com/products/pave-zircon-cross-necklace-ruth): CLASSIC FAITH, FOREVER A timeless pavé zircon cross that goes with everything, every day. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear Simple, sparkling and meaningful. A reminder of His love that you can wear from morning to night. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-15T21:07:06Z
+  Updated: 2026-11-25T18:30:06Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_185555_c3c8e508-46fa-410d-82fd-3d304b9e5a52.png?v=1793130031
+  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_185555_c3c8e508-46fa-410d-82fd-3d304b9e5a52.png?v=1795363963
   Price: $34.95 USD
 - [Oval Violet Zircon Ring - Anna](https://godisabove.com/products/oval-violet-zircon-ring-anna): A PRAYING MOTHER IS A GIFT FROM HEAVEN An oval violet zircon ring for the mother whose prayers have covered you all your life. ✓ Never rusts or turns green. ✓ Made from premium stainless steel, built for everyday wear. ✓ Available in US sizes 5–10. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Daily Reminder To Be Guided By Faith, Not By Fear A heartfelt way to thank her for every prayer she has ever said for you. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
   Updated: 2026-11-16T13:59:23Z
@@ -2038,116 +2038,95 @@ This LLMS.txt file provides authoritative information and links relating to GodI
     Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261027_114737_bf1b6183-8a95-4174-a845-bf76d269c23d.png?v=1793109228
     Price: $36.95 USD
 - [Little Light Bible Story Books - Complete 4 Book Set (Free Coloring Pages + Bible Stickers)](https://godisabove.com/products/kids-story-books): ⭐️⭐️⭐️⭐️⭐️ “She asks for the animal one every night. The prayer at the end of each story is the part I did not expect. She says them on her own now after lights out.” — Karen N. FALL IN LOVE WITH THE BIBLE AT BEDTIME! TRUE STORIES, PRAYERS, STICKERS & COLORING PAGES! Limited Stock Alert: Order Soon to Secure Yours! The Little Light Bible Books are in high demand this season, and our current print run is nearly gone! Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-21T00:17:26Z
+  Updated: 2026-11-28T23:57:10Z
   Vendor: God Is Above
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/little-light-bible-storybooks-4-book-bundle.png?v=1792436212
   Price: $63.99 USD
 - [Godisabove™ - Handmade 90 Day Bible Verses Jar (Free Christian Gift Box)](https://godisabove.com/products/jar-best-seller): ⭐️⭐️⭐️⭐️⭐️ "I love this bible jar! Whole family picks a verse everyday based on how they feel and then we reflect on our day as speak about our emotions all together, this jar brings my family together and makes us feel special every time..." - Michelle N. "READ ME WHEN: HAPPY, THANKFUL, ANGRY, ANXIOUS, LONELY, OR SAD" WHAT OUR CUSTOMERS SAY ABOUT THE "BIBLE VERSES JAR": ⭐️⭐️⭐️⭐️⭐️ "Greatest gift ever!" ⭐️⭐️⭐️⭐️⭐️ "Whole family loves it, it is a great purchase to put a smile on our faces!" ⭐️⭐️⭐️⭐️⭐️ "I used to cry on my sad moments but now I just pick a verse from this jar and it reminds me of how beautiful life is every single time!" Read 1,500+  Reviews Below ⬇ Limited Stock Alert: Order Soon to Secure Yours! Our handmade products are in high demand this season, and we’re already at full capacity. Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-20T20:38:55Z
+  Updated: 2026-11-29T00:00:26Z
   Vendor: Godisabove™
   Product Type: jar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/GodIsAbove_Bible_Verse_Jar_2_b3053129-faf6-47ba-85bc-1046af9078de.jpg?v=1794524199
   Price: $26.00 USD
 - [A Year In His Word: A 52-Week Bible Study For Women](https://godisabove.com/products/women-books): ⭐️⭐️⭐️⭐️⭐️ “I have started a read the whole Bible plan four times and quit in Leviticus every single time. This one tells me what I am about to read before I read it, and Day 7 is a catch up day, so falling behind stopped meaning starting over. I am in Week 19.” — Heather S. MEET THE WOMEN GOD NEVER FORGOT! ALL 66 BOOKS, SCRIPTURE PRINTED, PRAYERS, REFLECTIONS & STICKERS! Limited Stock Alert: Order Soon to Secure Yours! A Year in His Word is in high demand this season, and our current print run is nearly gone! Ordering early increases the chance of availability, so be sure to secure yours soon for a timely arrival!
-  Updated: 2026-11-21T00:48:33Z
+  Updated: 2026-11-28T23:43:06Z
   Vendor: Godisabove™
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hristm_1_e6396faf-d67d-470c-a6bc-dcb08fd8d7a7.png?v=1793102235
   Price: $37.99 USD
-- [30 Bible Story Books + 10 New Stories Every Month (Special )](https://godisabove.com/products/30-story-books-10-stories-per-month-special-): 30 Inspiring Bible Stories Today + 10 New Stories Every Month! Grow closer to God, one story at a time. Discover 30 beautifully written, faith-filled Bible stories designed to inspire, encourage, and strengthen your walk with God. And your journey doesn't stop there! Receive 10 brand-new Bible stories every month, bringing fresh inspiration and timeless biblical wisdom into your everyday life. Delivered directly to you digitally. ✨ Instant Access: Enjoy your first 30 Bible stories today. ✨ New Stories Monthly: Receive 10 fresh, inspiring stories every month. ✨ Faith & Encouragement: Discover powerful lessons of hope, love, courage, and God's promises. ✨ Exclusive Offer: Available at a special price with your purchase. 30 Stories Today. 10 New Stories Every Month. Endless Inspiration.
-  Updated: 2026-10-28T22:05:18Z
-  Vendor: God Is Above
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/bible_stories.png?v=1793129451
-  Price: $24.49 USD
-- [Moissanite Pavé Cross Necklace - Phoebe](https://godisabove.com/products/moissanite-pave-cross-necklace-phoebe): A CROSS THAT SHINES LIKE FAITH A pavé cross set with brilliant moissanite stones, made to sparkle like a diamond and last a lifetime. ✓ Never rusts or turns green. ✓ Made from 925 sterling silver with brilliant moissanite stones. ✓ Delicate chain, comfortable to wear every day. ✓ The perfect gift for yourself, family or friends. ❤️ Arrives ready to gift in a beautiful Godisabove™ gift box. Made To Be Treasured A cross to wear every day and pass down one day. A lasting symbol of a faith that shines. Loved for personal wear and as a heartfelt gift, it's a beautiful way to always remember to give God the glory.
-  Updated: 2026-11-10T02:45:38Z
-  Vendor: God Is Above
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_102939_56763729-8d08-4fac-ae6f-84ba7a42c479.png?v=1793183648
-  - [Silver](https://godisabove.com/products/moissanite-pave-cross-necklace-phoebe?variant=54445624623387)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_102939_56763729-8d08-4fac-ae6f-84ba7a42c479.png?v=1793183648
-    Price: $198.99 USD
-  - [Gold](https://godisabove.com/products/moissanite-pave-cross-necklace-phoebe?variant=54445624590619)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0717/3724/5979/files/hf_20261028_105606_fdcab5d8-1636-4ce3-aa43-17f5665d22f9.png?v=1793185151
-    Price: $198.99 USD
-[List Continued](https://godisabove.com/a/llms-agent/llms.txt?shop=moonblues-1444.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDU2MzAwMDc2MjY1MSwibGFzdF92YWx1ZSI6IjEwNTYzMDAwNzYyNjUxIn0%3D)
+[List Continued](https://godisabove.com/a/llms-agent/llms.txt?shop=moonblues-1444.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDU2MDI5NTA0MzM1NSwibGFzdF92YWx1ZSI6IjEwNTYwMjk1MDQzMzU1In0%3D)
 
 ## Collections
 
 - [💛 Our Best Sellers](https://godisabove.com/collections/frontpage)
-  Updated: 2026-11-21T00:05:01Z
-  Total Products: 38
+  Updated: 2026-11-29T00:10:01Z
+  Total Products: 40
 - [All Products](https://godisabove.com/collections/jewellery)
-  Updated: 2026-11-21T00:05:01Z
+  Updated: 2026-11-29T00:10:01Z
   Total Products: 84
 - [Bracelets](https://godisabove.com/collections/bracelets)
   Updated: 2026-11-20T12:06:29Z
   Total Products: 3
 - [Clothing](https://godisabove.com/collections/clothing)
-  Updated: 2026-11-18T12:05:21Z
+  Updated: 2026-11-24T12:06:06Z
   Total Products: 8
 - [Necklaces](https://godisabove.com/collections/necklaces)
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-28T12:07:49Z
   Total Products: 21
 - [Rings](https://godisabove.com/collections/rings)
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-28T12:07:49Z
   Total Products: 12
 - [Home Decor](https://godisabove.com/collections/home-decor)
-  Updated: 2026-11-21T00:05:01Z
+  Updated: 2026-11-29T00:10:01Z
   Total Products: 49
 - [Virgin Mary Collection](https://godisabove.com/collections/virgin-mary-collection)
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-25T12:05:40Z
   Total Products: 8
 - [Earrings](https://godisabove.com/collections/earrings)
   Updated: 2026-10-29T11:05:22Z
   Total Products: 3
 - [Canvas](https://godisabove.com/collections/canvas)
-  Updated: 2026-11-20T12:06:29Z
+  Updated: 2026-11-28T12:07:48Z
   Total Products: 6
 - [💝 Timeless Christian Gifts For Every Season](https://godisabove.com/collections/gifting-season)
-  Updated: 2026-11-21T00:05:01Z
+  Updated: 2026-11-29T00:10:01Z
   Total Products: 40
 - [Bible Verses Jar](https://godisabove.com/collections/bible-jar)
-  Updated: 2026-11-21T00:05:01Z
+  Updated: 2026-11-29T00:10:01Z
   Total Products: 12
 - [Gifting Offers](https://godisabove.com/collections/gifting-offers)
-  Updated: 2026-11-21T00:05:01Z
+  Updated: 2026-11-29T00:10:01Z
   Total Products: 24
 - [Bible Stickers](https://godisabove.com/collections/bible-stickers)
-  Updated: 2026-10-24T11:06:59Z
+  Updated: 2026-11-23T12:11:36Z
   Total Products: 4
 - [🎅🎁🎄Christmas](https://godisabove.com/collections/🎅🎄christmas)
-  Updated: 2026-11-21T00:05:01Z
+  Updated: 2026-11-29T00:10:01Z
   Total Products: 22
 - [Blankets](https://godisabove.com/collections/blankets)
-  Updated: 2026-11-05T12:06:46Z
+  Updated: 2026-11-26T12:07:03Z
   Total Products: 7
 - [Premium Jewelry](https://godisabove.com/collections/jewelry)
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-28T12:07:49Z
   Total Products: 35
 - [Bible Projector](https://godisabove.com/collections/bible-projector)
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-28T12:07:49Z
   Total Products: 4
 - [Game Cards](https://godisabove.com/collections/game-cards)
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-28T12:07:48Z
   Total Products: 2
 - [Best  Family Products](https://godisabove.com/collections/best--family-products)
-  Updated: 2026-11-21T00:05:01Z
+  Updated: 2026-11-29T00:10:01Z
   Total Products: 11
 - [Build your own bundle](https://godisabove.com/collections/build-your-own-bundle): Pick your favourites and mix your own bundle. The more you add, the more you save.
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-28T12:07:49Z
   Total Products: 35
 - [✨ Special Bundles](https://godisabove.com/collections/special-bundles): Our best bundle deals EVER are here! Discover special Christian gift bundles for women and kids, all at our best prices with FREE shipping. 🎁 Don't miss out, these special offers won't last forever!
-  Updated: 2026-11-20T12:06:30Z
+  Updated: 2026-11-28T12:07:48Z
   Total Products: 4
 
 ## Blogs
@@ -2244,6 +2223,38 @@ This LLMS.txt file provides authoritative information and links relating to GodI
   Updated: 2026-11-11T15:58:53Z
 - [GODISABOVE - grandparents 7 reason why - SPECIAL ](https://godisabove.com/pages/godisabove-grandparents-7-reason-special)
   Updated: 2026-11-13T23:00:45Z
+- [7 Reasons Your Grandkids Aren't Ready for the Real World](https://godisabove.com/pages/grandkids-real-world-7-reasons)
+  Updated: 2026-11-21T21:57:23Z
+- [7 Reasons So Many Marriages Feel Like Roommates Now](https://godisabove.com/pages/marriage-roommates-7-reasons)
+  Updated: 2026-11-21T21:57:32Z
+- [7 Reasons So Many Christian Women Can't Stop Worrying](https://godisabove.com/pages/christian-worry-7-reasons)
+  Updated: 2026-11-21T21:57:25Z
+- [7 Reasons So Many Church Kids Stop Going After They Leave Home](https://godisabove.com/pages/leaving-home-7-reasons)
+  Updated: 2026-11-21T21:57:26Z
+- [7 Reasons You Feel So Far From God Lately](https://godisabove.com/pages/far-from-god-7-reasons)
+  Updated: 2026-11-21T22:05:19Z
+- [God Dug This Grave Himself. Nobody Has Ever Found It.](https://godisabove.com/pages/the-grave-god-dug)
+  Updated: 2026-11-21T22:29:20Z
+- [You Can't Pass On Faith by Pushing Harder](https://godisabove.com/pages/stop-preaching-grandkids)
+  Updated: 2026-11-21T22:34:37Z
+- [7 Reasons Christian Parents Are Putting God's Word on Their Kids' Ceilings](https://godisabove.com/pages/bible-projector-7-reasons)
+  Updated: 2026-11-21T22:49:36Z
+- [The Bible Gives Us 70 Years. I'm 68. This Is What I'm Leaving My Grandchildren Before I Go.](https://godisabove.com/pages/grandma-70-years)
+  Updated: 2026-11-21T23:04:17Z
+- [The Bible Gave Me 70 Years. I'm 66. So I Did the Math on What I'm Leaving Behind.](https://godisabove.com/pages/inheritance-grandchildren)
+  Updated: 2026-11-21T23:10:13Z
+- [Judges 2:10 May Be the Most Frightening Verse in the Bible for Anyone Who Has Grandchildren](https://godisabove.com/pages/judges-2-10-grandchildren)
+  Updated: 2026-11-21T23:10:17Z
+- [They Don't Lose Their Faith at 18. They Decide by 13.](https://godisabove.com/pages/decide-by-13)
+  Updated: 2026-11-21T23:10:20Z
+- [Christmas Blessing Giveaway – Official Rules](https://godisabove.com/pages/christmas-blessing-giveaway-official-rules): NO PURCHASE NECESSARY TO ENTER OR WIN. A PURCHASE DOES NOT INCREASE YOUR CHANCES OF WINNING. VOID WHERE PROHIBITED. 1. SponsorThe Christmas Blessin...
+  Updated: 2026-11-24T17:02:57Z
+- [GODISABOVE - Christmas Moms - 7 reasons why](https://godisabove.com/pages/christmas-moms-7-reasons)
+  Updated: 2026-11-25T15:54:40Z
+- [GODISABOVE - Christmas Dads - 7 reasons why](https://godisabove.com/pages/christmas-dads-7-reasons)
+  Updated: 2026-11-25T15:54:44Z
+- [GODISABOVE - Christmas Gift - 7 reasons why](https://godisabove.com/pages/christmas-gift-7-reasons)
+  Updated: 2026-11-25T15:54:48Z
 
 ## Policies
 
