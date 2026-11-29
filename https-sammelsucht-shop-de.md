@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-05-02T20:36:05Z
 - Contact Email: deniz@sammelsucht-shop.de
-- Updated At: 2026-11-22T00:30:43.129Z
+- Updated At: 2026-11-29T00:33:18.619Z
 
 ## Products
 
@@ -23,13 +23,6 @@
   Product Type: Sammelkarte
   Availability: Available
   Price: 8,49 € EUR
-- [Azugladis ex 036/191 Double Rare Stürmische Funken kaufen | Sammelsucht](https://sammelsucht-shop.de/products/azugladis-ex-036-191-double-rare-sturmische-funken-de-nm-pokemon): Azugladis ex 036/191 Double Rare Stürmische Funken (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-11-17T17:51:51Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0a166500-2692-4d66-9f1f-cabb39dff082.jpg?v=1779371676
-  Price: 3,99 € EUR
 - [Anziehungsnetz 207/192 Secret Rare Clash der Rebellen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/anziehungsnetz-207-192-secret-rare-clash-der-rebellen-de-nm-pokemon): Anziehungsnetz 207/192 Secret Rare Clash der Rebellen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-09-24T06:29:07Z
   Vendor: Sammelsucht
@@ -561,13 +554,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0b042996-f586-42b2-8352-bd15e0c417eb.jpg?v=1779992531
   Price: 4,99 € EUR
-- [Halupenjo SVI 202 Karmesin und Purpur kaufen | Sammelsucht](https://sammelsucht-shop.de/products/halupenjo-svi-202-karmesin-und-purpur-pokemon-karte-deutsch-near-mint): Halupenjo SVI 202 Karmesin und Purpur (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-10-12T23:01:14Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_011_bd89f6a1-82f0-49e2-83ad-38ad389a4a45.jpg?v=1785633546
-  Price: 4,99 € EUR
 - [Team Rockets Maritellit 198/182 Illustration Rare Ewige Rivalen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/team-rockets-maritellit-198-182-illustration-rare-ewige-rivalen-de-nm-pokemon): Team Rockets Maritellit 198/182 Illustration Rare Ewige Rivalen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-10-12T23:01:14Z
   Vendor: Sammelsucht
@@ -618,7 +604,7 @@
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_46a8419a-395b-4ec8-a50d-7fe0fab5e907.jpg?v=1779992583
   Price: 13,49 € EUR
 - [Surfendes Pikachu VMAX 009/025 Ultra Rare Celebrations kaufen | Sammelsucht](https://sammelsucht-shop.de/products/surfendes-pikachu-vmax-009-025-ultra-rare-celebrations-de-nm-pokemon): Surfendes Pikachu VMAX 009/025 Ultra Rare Celebrations (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-10-12T23:01:15Z
+  Updated: 2026-11-26T01:11:45Z
   Vendor: Sammelsucht
   Product Type: Sammelkarte
   Availability: Available
@@ -849,7 +835,7 @@
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_3582d9d9-6062-481b-b2d0-3d823f12cd9c.jpg?v=1779992781
   Price: 3,99 € EUR
 - [Togedemaru 104/094 Illustration Rare Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/togedemaru-104-094-illustration-rare-fatale-flammen-de-nm-pokemon): Togedemaru 104/094 Illustration Rare Fatale Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-09-24T06:35:27Z
+  Updated: 2026-11-22T22:56:50Z
   Vendor: Sammelsucht
   Product Type: Sammelkarte
   Availability: Available
