@@ -6,7 +6,7 @@
 - Timezone: America/Phoenix
 - Created At: 2021-03-12T22:00:33Z
 - Contact Email: info@azpiano.com
-- Updated At: 2026-11-22T00:46:16.763Z
+- Updated At: 2026-11-29T01:06:05.446Z
 
 ## Products
 
@@ -1546,10 +1546,10 @@
   Updated: 2026-09-26T09:05:44Z
 - [Kayserburg Piano Dealer at AZ Piano](https://azpiano.com/pages/kayserburg-pianos-built-for-artists-by-artists-az-piano): .kyp{ --kyp-ebony:#1C1A19; --kyp-ink:#34302D; --kyp-stone:#6A645E; --kyp-panel:#F4F4F2; --kyp-line:#DEDBD6; --kyp-red:#B8292F; --kyp-red-dark:#9320...
   Updated: 2026-09-26T08:57:55Z
-- [Seiler Piano Dealer at AZ Piano](https://azpiano.com/pages/seiler-pianos-made-in-germany-az-piano): .slp{ --slp-ebony:#1C1A19; --slp-ink:#34302D; --slp-stone:#6A645E; --slp-panel:#F4F4F2; --slp-line:#DEDBD6; --slp-red:#B8292F; --slp-red-dark:#9320...
-  Updated: 2026-09-26T08:42:18Z
 - [AZ Piano Reviews | The Best and Most Trusted Piano Reviews](https://azpiano.com/pages/az-piano-reviews-the-best-and-most-trusted-piano-reviews): .azp{ --azp-ebony:#1C1A19; --azp-ink:#34302D; --azp-stone:#6A645E; --azp-panel:#F4F4F2; --azp-line:#DEDBD6; --azp-red:#B8292F; --azp-red-dark:#9320...
   Updated: 2026-09-25T09:29:09Z
+- [Black Friday Piano  | AZ Piano](https://azpiano.com/pages/black-friday-piano-): .azp-bf { --red:#e10d15; --red-dk:#b80a11; --yellow:#f5c211; --ink:#111111; --ivory:#f8f4ec; --paper:#ffffff; --muted:#5e5850; --line:#e3dccd; font...
+  Updated: 2026-11-24T01:31:33Z
 - [Steinway & Sons Used Piano Store at AZ Piano](https://azpiano.com/pages/steinway-sons-pianos-handmade-in-the-usa-az-piano): .swp{ --swp-ebony:#1C1A19; --swp-ink:#34302D; --swp-stone:#6A645E; --swp-panel:#F4F4F2; --swp-line:#DEDBD6; --swp-red:#B8292F; --swp-red-dark:#9320...
   Updated: 2026-10-22T22:42:12Z
 
