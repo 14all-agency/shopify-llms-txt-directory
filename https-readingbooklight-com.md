@@ -6,7 +6,7 @@
 - Timezone: Asia/Phnom_Penh
 - Created At: 2026-08-17T05:55:22Z
 - Contact Email: support@readingbooklight.com
-- Updated At: 2026-11-22T01:05:28.473Z
+- Updated At: 2026-11-30T01:07:06.645Z
 
 ## Products
 
@@ -29,25 +29,25 @@
     Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/main-image-10.jpg?v=1786955114
     Price: $29.99 USD
 - [Mini Book Light – Clip-On Reading Light | USB Rechargeable](https://readingbooklight.com/products/mini-book-light-portable-clip-on-reading-light): Mini book light with USB charging, 3 dimmable levels & 360° flip design. Perfect clip-on reading light for bed, travel & camping. Eye-friendly LED.
-  Updated: 2026-11-19T12:34:09Z
+  Updated: 2026-11-23T14:16:38Z
   Vendor: ReadingBookLight
   Product Type: Reading Light
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S3412f809ce5a4dd4a123f7071818b889G.jpg?v=1787803670
-  - [Black](https://readingbooklight.com/products/mini-book-light-portable-clip-on-reading-light?variant=49077029568651)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/black-mini-book-light-product-only.png?v=1787804302
-    Price: $17.99 USD
   - [White](https://readingbooklight.com/products/mini-book-light-portable-clip-on-reading-light?variant=49077029535883)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/white-mini-book-light-product-only.png?v=1787804298
     Price: $17.99 USD
+  - [Black](https://readingbooklight.com/products/mini-book-light-portable-clip-on-reading-light?variant=49077029568651)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/black-mini-book-light-product-only.png?v=1787804302
+    Price: $17.99 USD
 - [Rechargeable Clip-On Book Light | 3 Colors, Dimmable LED](https://readingbooklight.com/products/rechargeable-clip-on-book-light-3-colors-dimmable-led): Rechargeable clip on book light with 3 color temperatures, stepless dimming, and foldable hose. Eye-friendly for reading, study, and travel.
-  Updated: 2026-11-19T12:34:09Z
+  Updated: 2026-11-24T02:16:03Z
   Vendor: ReadingBookLight
   Product Type: Reading Light
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S54874a28ca2448e9ab106ec47cf4c390r.jpg?v=1787976449
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S9e3d67a42fbb4049bdb28def361de0c2q.jpg?v=1787976452
   - [Black](https://readingbooklight.com/products/rechargeable-clip-on-book-light-3-colors-dimmable-led?variant=49097721118859)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/O1CN01EDg0oD2NFNFatle2o__2218937329933-0-cib_1.jpg?v=1788166967
@@ -60,6 +60,73 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/O1CN01xRf67K2NFNFavCAeD__2218937329933-0-cib_1.jpg?v=1788166957
     Price: $19.99 USD
+- [Coffee Cup Night Light | Rechargeable Silicone Bedside Lamp](https://readingbooklight.com/products/rechargeable-coffee-cup-night-light): Add a cozy glow with this rechargeable coffee cup night light. Enjoy tap control, 3 brightness levels, rainbow mode, a 30-minute timer and phone stand.
+  Updated: 2026-11-29T18:54:32Z
+  Vendor: ReadingBookLight
+  Product Type: Silicone Night Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S817aff9dd35d4193ad8326ef2a8897a7K.jpg_800x800q75.jpg__1.avif?v=1795935227
+  Price: $28.99 USD
+- [Axolotl Night Light for Kids | Soft Silicone Bedside Lamp](https://readingbooklight.com/products/axolotl-silicone-night-light): Brighten bedtime with a cute axolotl night light. Soft silicone, tap control, two brightness levels and a 20-minute timer for a cozy bedside glow.
+  Updated: 2026-11-29T10:34:00Z
+  Vendor: ReadingBookLight
+  Product Type: Silicone Night Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/Sdfd34521b5c44a939f4a761ffb7309a6v.jpg?v=1795845647
+  - [Pink](https://readingbooklight.com/products/axolotl-silicone-night-light?variant=51366804848779)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/Sf2db49c0c30e4362b9882dc65589582aT.jpg?v=1795845648
+    Price: $29.99 USD
+  - [Blue](https://readingbooklight.com/products/axolotl-silicone-night-light?variant=51366804881547)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/Sb55de272d05d436eaa3e60f2529cbb774.jpg?v=1795845648
+    Price: $29.99 USD
+  - [Purple](https://readingbooklight.com/products/axolotl-silicone-night-light?variant=51366804914315)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S9b774460935946b49873bea219b7e9b6K.jpg?v=1795845647
+    Price: $29.99 USD
+- [Peach Night Light | Dimmable Silicone Lamp & Phone Stand](https://readingbooklight.com/products/peach-silicone-night-light): Add a sweet glow with this peach night light. A silicone LED lamp with tap dimming and a built-in phone stand for your bedside table or desk.
+  Updated: 2026-11-29T10:34:01Z
+  Vendor: ReadingBookLight
+  Product Type: Silicone Night Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/Sc65b9cf2db7e4903ae58c8153a063c9ci.jpg?v=1795848373
+  Price: $29.99 USD
+- [Unicorn Night Light for Kids | Rechargeable Silicone Lamp](https://readingbooklight.com/products/rechargeable-unicorn-night-light): Add a magical glow with a rechargeable unicorn night light. Silicone design, two warm white brightness levels and colorful lighting for a cozy bedside.
+  Updated: 2026-11-29T10:32:51Z
+  Vendor: ReadingBookLight
+  Product Type: Silicone Night Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S51a8491b8d144e47aa02fa24837adf86n_c44d4864-995a-4f5d-b3f9-17c6b6d0893e.jpg?v=1795849781
+  - [Warm Light](https://readingbooklight.com/products/rechargeable-unicorn-night-light?variant=51368060387467)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S51a8491b8d144e47aa02fa24837adf86n.jpg?v=1795849781
+    Price: $28.99 USD
+  - [7 Colors](https://readingbooklight.com/products/rechargeable-unicorn-night-light?variant=51368060420235)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S67aa1d3389b04856ad2c1a6092fd6165K_257ee4eb-f2e5-47ba-abd2-53d4e1c2c877.jpg?v=1795849780
+    Price: $29.99 USD
+- [Star Night Light | Silicone Battery-Powered Bedside Lamp](https://readingbooklight.com/products/star-silicone-night-light): Add a cozy glow with this smiling star night light. A compact silicone LED bedside lamp with a yellow hat, on/off switch and button-battery power.
+  Updated: 2026-11-28T19:22:04Z
+  Vendor: ReadingBookLight
+  Product Type: Silicone Night Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S5efdc445c366406e9ebae89639862dc3t.jpg?v=1795850519
+  Price: $19.99 USD
+- [Dragon Night Light | Rechargeable, 7 Colors & Timer](https://readingbooklight.com/products/rechargeable-dragon-night-light): Meet your bedside dragon: a rechargeable silicone night light with 7 colors, 3 brightness levels, a 30-minute timer and magnetic base. USB cable included.
+  Updated: 2026-11-29T18:41:23Z
+  Vendor: ReadingBookLight
+  Product Type: Silicone Night Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/S6846564d0e5e4c9497df12bfd1492a0dL.jpg?v=1795935142
+  Price: $34.99 USD
+- [Fox Night Light | Rechargeable Silicone Lamp with Timer](https://readingbooklight.com/products/rechargeable-fox-night-light): Bring a cozy glow to bedtime with a rechargeable fox night light. Enjoy soft silicone, tap dimming, two brightness levels and a 20-minute auto-off timer.
+  Updated: 2026-11-29T19:09:37Z
+  Vendor: ReadingBookLight
+  Product Type: Silicone Night Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/2262/0043/files/Sfabdaef4efee4c339fb1db51bc5ccb1e2.jpg?v=1795936175
+  Price: $33.99 USD
 
 ## Collections
 
@@ -69,9 +136,9 @@
 - [Book Reading Lights](https://readingbooklight.com/collections/book-reading-lights): Shop book reading lights for comfortable, focused bedtime reading. Find compact options for books, e-readers, travel, and everyday reading at ReadingBookLight.
   Updated: 2026-11-18T12:19:12Z
   Total Products: 4
-- [Bedside Lamps](https://readingbooklight.com/collections/bedside-lamps): Shop bedside lamps for comfortable reading, relaxing, and nighttime routines. Find compact bedroom lighting at ReadingBookLight.
-  Updated: 2026-09-08T11:07:11Z
-  Total Products: 0
+- [Bedside & Desk Lamps](https://readingbooklight.com/collections/bedside-lamps): Discover rechargeable RGB bedside and desk lamps with a phone holder. Add colorful lighting to your space or find a thoughtful holiday gift.
+  Updated: 2026-11-29T10:33:57Z
+  Total Products: 7
 
 ## Blogs
 
@@ -176,6 +243,10 @@
     Updated: 2026-11-20T00:00:03Z
     Author: ReadingBookLight Admin
     Tags: book light Christmas gift, Christmas gift for readers, gifts for book lovers, holiday gift ideas, reading light gift
+  - [Best Last-Minute Christmas Gifts for Book Lovers](https://readingbooklight.com/blogs/reading-light-guide/best-last-minute-christmas-gifts-for-book-lovers): Best Last-Minute Christmas Gifts for Book Lovers
+    Updated: 2026-11-27T00:00:02Z
+    Author: ReadingBookLight Admin
+    Tags: book light gift, Christmas gifts for book lovers, gifts for readers, holiday gift ideas, last minute Christmas gifts
 
 ## Store Pages
 
@@ -191,7 +262,7 @@
 - [Privacy Policy](https://readingbooklight.com/policies/privacy-policy)
   Updated: 2026-08-19T08:24:29Z
 - [Shipping Policy](https://readingbooklight.com/policies/shipping-policy)
-  Updated: 2026-10-10T09:44:25Z
+  Updated: 2026-11-28T05:20:41Z
 - [Refund Policy](https://readingbooklight.com/policies/refund-policy)
   Updated: 2026-08-29T05:45:48Z
 - [Terms of Service](https://readingbooklight.com/policies/terms-of-service)
