@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-03-17T21:21:04Z
 - Contact Email: koreanotc@gmail.com
-- Updated At: 2026-11-22T00:27:34.076Z
+- Updated At: 2026-11-30T00:24:00.240Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/aestura-atobarrier365-cream-7958431.png?v=1783450781
   Price: $28.99 USD
 - [Vitamin C Powder Sticks | LEMONA 500mg 20 PCS](https://www.koreanotc.com/products/lemona-vitamin-c-powder): LEMONA vitamin c powder sticks deliver 500mg vitamin C per stick in a convenient 20-piece pack for daily wellness support.
-  Updated: 2026-09-05T01:48:37Z
+  Updated: 2026-11-24T23:07:17Z
   Vendor: Korean OTC
   Product Type: 
   Availability: Available
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/o-my-enzyme-30-sticks-4683803.webp?v=1783463079
   Price: $39.99 USD
 - [AESTURA Hydro Soothing Cream for Daily Comfort](https://www.koreanotc.com/products/atobarrier-365-hydro-soothing-cream): AESTURA hydro soothing cream delivers lightweight hydration and soothing care to help support dry, sensitive skin with a smooth, calming finish.
-  Updated: 2026-10-19T19:46:01Z
+  Updated: 2026-11-24T20:16:47Z
   Vendor: AESTURA
   Product Type: 
   Availability: Available
@@ -114,22 +114,22 @@ This is the strongest direction because the current formula specifically emphasi
 ## Collections
 
 - [Moisturizer](https://www.koreanotc.com/collections/skincare): Discover the benefits of Korean moisturizer for deep hydration, smooth texture, and a healthy glow. Find the best formula for your skin type.
-  Updated: 2026-11-20T12:18:42Z
+  Updated: 2026-11-25T12:18:31Z
   Total Products: 8
 - [Supplements](https://www.koreanotc.com/collections/health): Discover Korean supplements designed to support daily wellness, energy, immunity, and balance with trusted ingredients and easy routines.
-  Updated: 2026-09-28T11:22:36Z
+  Updated: 2026-11-25T12:18:31Z
   Total Products: 2
 - [Shop All](https://www.koreanotc.com/collections/all-skincare): Shop Korean skincare products designed to hydrate, brighten, and support healthy skin with gentle formulas and daily essentials for every routine.
-  Updated: 2026-11-20T12:18:42Z
+  Updated: 2026-11-25T12:18:31Z
   Total Products: 15
 - [Cleansers](https://www.koreanotc.com/collections/cleansers): Discover Korean cleansers that remove dirt, oil, and makeup while keeping skin soft, calm, and refreshed for daily cleansing.
   Updated: 2026-10-02T11:22:03Z
   Total Products: 1
 - [AESTURA](https://www.koreanotc.com/collections/aestura): Discover AESTURA products designed to support sensitive skin with gentle care, hydration, and daily comfort for a healthier-looking complexion.
-  Updated: 2026-11-20T12:18:42Z
+  Updated: 2026-11-25T12:18:31Z
   Total Products: 10
 - [Vitamins](https://www.koreanotc.com/collections/vitamins): Discover Korean vitamins for daily wellness, energy, and immune support. Explore key benefits, types, and how to choose the right supplement.
-  Updated: 2026-09-05T11:22:51Z
+  Updated: 2026-11-25T12:18:31Z
   Total Products: 1
 - [Serums](https://www.koreanotc.com/collections/serums): Discover Korean serums designed to hydrate, brighten, and target skin concerns for a smoother, healthier, and more radiant complexion.
   Updated: 2026-08-07T18:55:52Z
@@ -144,7 +144,7 @@ This is the strongest direction because the current formula specifically emphasi
   Updated: 2026-08-27T06:24:02Z
   Total Products: 1
 - [Korean Skincare](https://www.koreanotc.com/collections/korean-skincare): Shop the best Korean skincare products for sensitive, dry, oily and combination skin. Discover Korean moisturizers, toners, serums, cleansers and more at Korean OTC.
-  Updated: 2026-11-20T12:18:42Z
+  Updated: 2026-11-25T12:18:31Z
   Total Products: 11
 
 ## Blogs
