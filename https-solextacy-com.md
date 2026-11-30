@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2021-09-09T14:00:46Z
 - Contact Email: Info@solextacy.com
-- Updated At: 2026-11-23T00:25:06.469Z
+- Updated At: 2026-11-30T00:25:38.669Z
 
 ## Products
 
 - [Pearl Embellished Heels | High Heels Shoes | SoleXtacy](https://solextacy.com/products/white-pearl-encrusted-heel): You can wear these Pearl embellished Heels at any formal event like weddings, ceremonies, anniversaries, baby showers, and so much more. Shop now at our store SoleXtacy!
-  Updated: 2026-08-06T06:27:48Z
+  Updated: 2026-11-24T13:43:55Z
   Vendor: SoleXtacy
   Product Type: White Elegant
   Availability: Available
@@ -79,7 +79,7 @@
     Image: https://cdn.shopify.com/s/files/1/0594/7985/1165/products/image_d3b461d5-2789-4505-a790-3635c3ed0e64.jpg?v=1631520862
     Price: $79.99 USD
 - [Satin Platform Shoes | Pearl Shoes | SoleXtacy](https://solextacy.com/products/fayanna): Fayana pearl studded white satin platform shoes shimmer with every step. Cushioned & glamorous — the ultimate formal platform heel. Shop SoleXtacy!
-  Updated: 2026-08-06T06:27:49Z
+  Updated: 2026-11-24T13:43:56Z
   Vendor: SoleXtacy
   Product Type: Shoes
   Availability: Available
@@ -279,7 +279,7 @@
     Availability: Available
     Price: $79.99 USD
 - [Helena Pearl Satin Low Heel Shoes | Comfortable Formal Heels | SoleXtacy](https://solextacy.com/products/helena): Helena pearl-studded satin low heel shoes offer cushioned comfort and shimmer. 1-inch block heel with elegant pearl embellishments — perfect for weddings, galas & formal events.
-  Updated: 2026-11-12T04:14:51Z
+  Updated: 2026-11-27T17:36:00Z
   Vendor: SoleXtacy
   Product Type: Shoes
   Availability: Available
@@ -918,13 +918,13 @@
 ## Collections
 
 - [Heels](https://solextacy.com/collections/heels): Shop SoleXtacy's luxury formal heels — pearl pumps, platform heels, and elegant stilettos for weddings, galas, sorority events, church, and every special occasion.
-  Updated: 2026-11-12T12:02:45Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 14
 - [Elegant Handbags](https://solextacy.com/collections/elegant-handbags): Shop SoleXtacy's luxury evening bags and clutches — pearl clutches, sphere bags, and formal minaudieres for weddings, galas, sorority events, and church occasions.
   Updated: 2026-08-10T11:06:23Z
   Total Products: 7
 - [Best Sellers](https://solextacy.com/collections/best-sellers): Shop SoleXtacy's best- formal heels, evening bags, and gloves — the most-loved styles for weddings, galas, church events, sorority conferences, and more.
-  Updated: 2026-11-12T12:02:45Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 12
 - [Gloves](https://solextacy.com/collections/gloves): Shop SoleXtacy's luxury formal gloves — pearl, satin, rhinestone, and sheer styles for weddings, galas, church events, sorority conferences, and Masonic occasions.
   Updated: 2026-08-03T11:06:25Z
@@ -933,34 +933,34 @@
   Updated: 2026-06-27T19:25:56Z
   Total Products: 3
 - [Bela Collection](https://solextacy.com/collections/bela-collection): Shop the SoleXtacy Bela Collection — bold, glamorous formal heels and accessories for galas, award ceremonies, sorority boules, and retirement celebrations.
-  Updated: 2026-11-12T12:02:45Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 24
 - [Spiked Tote (Cabata Inspired)](https://solextacy.com/collections/spiked-tote-cabata-inspired): Signature metallic spikes encircling the handles, a bold sneaker sole and Loubi red lining. It is crafted in grained white leather and features a detachable pouch that can be carried as a clutch. - Dimensions : H 29 x L 39 x W 16 cm
   Updated: 2026-06-14T08:10:30Z
   Total Products: 0
 - [Bride Bundle](https://solextacy.com/collections/bride-bundle): Shop the SoleXtacy Bride Bundle — coordinated pearl heels, hand-beaded clutch, and silk gloves. The complete luxury bridal look in one curated collection.
-  Updated: 2026-06-27T19:31:35Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 6
 - [Church Elegance Collection](https://solextacy.com/collections/church-elegance-collection): Shop the SoleXtacy Church Elegance Collection — refined heels, pearl clutch, and gloves for Women's Day, First Lady events, Sunday service, and church milestones.
   Updated: 2026-11-12T12:02:45Z
   Total Products: 6
 - [First Lady Collection](https://solextacy.com/collections/first-lady-collection): Shop the SoleXtacy First Lady Collection — statement heels, pearl sphere bag, and rhinestone gloves for First Lady Anniversary events and formal occasions.
-  Updated: 2026-06-27T19:33:12Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 5
 - [Sorority Conference Collection](https://solextacy.com/collections/sorority-conference-collection): Shop the SoleXtacy Sorority Conference Collection — coordinated heels, bags, and gloves for boules, regional conferences, grand sessions, and sorority events.
   Updated: 2026-09-02T11:06:16Z
   Total Products: 6
 - [Grand Session & Boule Collection](https://solextacy.com/collections/grand-session-boule-collection): Shop the SoleXtacy Grand Session & Boule Collection — luxury heels, bags, and gloves for national boules, grand sessions, and formal organizational convocations.
-  Updated: 2026-06-27T19:37:51Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 5
 - [Masonic Elegance Collection](https://solextacy.com/collections/masonic-elegance-collection): Shop the SoleXtacy Masonic Elegance Collection — dignified heels, pearl clutch, and silk gloves for female Masonic events, installations, and formal occasions.
-  Updated: 2026-06-27T19:38:49Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 6
 - [Holiday Gala Collection](https://solextacy.com/collections/holiday-gala-collection): Shop the SoleXtacy Holiday Gala Collection — spike heels, velour clutch, and rhinestone gloves for charity galas, award ceremonies, and holiday celebrations.
   Updated: 2026-06-27T19:39:36Z
   Total Products: 5
 - [White Party Collection](https://solextacy.com/collections/white-party-collection): Shop the SoleXtacy White Party Collection — coordinated white pearl heels, hand-beaded clutch, and silk gloves for the ultimate all-white formal look.
-  Updated: 2026-06-27T19:40:25Z
+  Updated: 2026-11-25T12:02:15Z
   Total Products: 6
 
 ## Blogs
@@ -984,6 +984,8 @@
   Updated: 2023-10-06T02:03:10Z
 - [QR code section for SoleXtacy's products.](https://solextacy.com/pages/site-dynamic-qr-codes): .text-center {text-align: center;} Processing QR Code.... How QR Code Generator Hub is Used in SoleXtacy SoleXtacy is a leading shoe brand offering...
   Updated: 2023-08-08T20:23:49Z
+- [Frequently Asked Questions | Solextacy](https://solextacy.com/pages/frequently-asked-questions): Frequently Asked QuestionsWhat does SoleXtacy ?SoleXtacy sells women's shoes with comfort and class, including wedding shoes and elegant heels,...
+  Updated: 2026-11-27T05:37:55Z
 
 ## Policies
 
