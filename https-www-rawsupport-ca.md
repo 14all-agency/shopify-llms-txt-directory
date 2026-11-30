@@ -6,33 +6,33 @@
 - Timezone: America/New_York
 - Created At: 2024-12-04T18:17:58Z
 - Contact Email: info@rawsupport.ca
-- Updated At: 2026-11-22T01:05:13.130Z
+- Updated At: 2026-11-30T00:48:39.973Z
 
 ## Products
 
 - [Raw Support Complete Skin & Coat | Promotes Skin & Coat Health](https://www.rawsupport.ca/products/skincoathealth-skin-and-coat): Support your pet’s skin and coat with essential nutrients that promote hydration and overall skin wellness for a healthy, comfortable coat.
-  Updated: 2026-11-19T23:06:40Z
+  Updated: 2026-11-27T20:06:35Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_c3c57da9-9096-4e62-abdd-1c999edd66d7.jpg?v=1764009789
   Price: $37.95 CAD
 - [Dog Allergy Supplement | Itchy Skin & Seasonal Allergy Support](https://www.rawsupport.ca/products/petallergysupport-allergies): Natural dog allergy supplement for itchy dogs. Supports seasonal allergies, environmental allergies, immune health, skin health, and overall wellness.
-  Updated: 2026-11-19T23:06:16Z
+  Updated: 2026-11-23T17:58:35Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplements
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_ebc2310d-5497-45a6-a7c5-050aaeb0152d.jpg?v=1764010300
   Price: $37.95 CAD
 - [Healthy Cranberry & L-Lysine for Dogs & Cats | Urinary & Immune Support | 128g](https://www.rawsupport.ca/products/pethealthboost-immune): Healthy Cranberry & L-Lysine for dogs and cats supports urinary tract health, bladder wellness and immune system function with cranberry and L-Lysine.
-  Updated: 2026-11-20T02:33:14Z
+  Updated: 2026-11-27T22:36:07Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_f61b9dfd-78b7-4b66-9c16-7ac601638d67.jpg?v=1764009746
   Price: $37.95 CAD
 - [Dog Probiotics Canada | Gut Health & Digestive Enzymes for Dogs](https://www.rawsupport.ca/products/petdigestivecare-digestion): Dog probiotics in Canada with probiotics, prebiotics & digestive enzymes. Supports gut health, digestion, stool quality and sensitive stomachs
-  Updated: 2026-11-20T00:24:52Z
+  Updated: 2026-11-27T14:32:14Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
@@ -53,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_8347dca6-9758-44eb-ba9a-d8008a2872aa.jpg?v=1764009552
   Price: $37.95 CAD
 - [Cleanse | Supports Intestinal Health | 30 capsules](https://www.rawsupport.ca/products/intestinalhealthpets-cleanse): Raw Support Cleanse supports pet digestive health with high-quality ingredients designed to help maintain gut balance and overall well-being.
-  Updated: 2026-11-20T20:31:15Z
+  Updated: 2026-11-29T01:51:05Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
@@ -67,7 +67,7 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_59169008-5bb3-4ff3-977d-96c59451c9b3.jpg?v=1764009467
   Price: $35.95 CAD
 - [Balance | Supports Skin and Coat Wellness | 250ml](https://www.rawsupport.ca/products/petskincare-balance): Raw Support Balance provides essential nutrients to help manage hairballs, reduce shedding, promote healthy hair growth, and enhance coat pigmentation.
-  Updated: 2026-11-19T23:01:38Z
+  Updated: 2026-11-25T14:31:33Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
@@ -95,14 +95,14 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Beef.jpg?v=1749135376
   Price: $14.95 CAD
 - [Chew Nami | Atlantic Salmon Skin | 90g](https://www.rawsupport.ca/products/chew-nami-atlantic-salmon-skin): Chew Nami is a crunchy, flavour-packed salmon skin jerky for dogs, rich in omega-3s and protein to support healthy skin, coats, and vitality.
-  Updated: 2026-11-20T09:06:47Z
+  Updated: 2026-11-23T19:17:31Z
   Vendor: Raw Support Inc
   Product Type: Pet Treat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Chew.jpg?v=1749135257
   Price: $14.95 CAD
 - [Holy Cow | Beef Liver Treats | 175g](https://www.rawsupport.ca/products/holy-cow-beef-liver-treats): Holy Cow is a single-ingredient beef liver dog treat that's clean, rich in protein, and irresistibly soft—perfect for training or everyday rewards.
-  Updated: 2026-11-20T04:33:19Z
+  Updated: 2026-11-24T01:18:46Z
   Vendor: Raw Support Inc
   Product Type: Pet Treat
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Lucky.jpg?v=1749134936
   Price: $14.95 CAD
 - [Quack Snack | Duck Wings | 150g](https://www.rawsupport.ca/products/quack-snack-duck-wings): Bold, crunchy duck wing treats for dogs who own the block. High in protein for muscle, joints, and shine. Quack Snack fuels greatness.
-  Updated: 2026-11-20T05:00:52Z
+  Updated: 2026-11-23T16:26:55Z
   Vendor: Raw Support Inc
   Product Type: Pet Treat
   Availability: Available
@@ -196,28 +196,28 @@
 ## Collections
 
 - [Home page](https://www.rawsupport.ca/collections/frontpage)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 1
 - [Wormers](https://www.rawsupport.ca/collections/wormers)
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 2
 - [Digestion](https://www.rawsupport.ca/collections/digestion)
-  Updated: 2026-11-20T12:19:57Z
+  Updated: 2026-11-23T12:17:28Z
   Total Products: 1
 - [Skin & Coat](https://www.rawsupport.ca/collections/skin-coat)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 4
 - [Joint](https://www.rawsupport.ca/collections/joint)
   Updated: 2026-11-19T12:18:58Z
   Total Products: 2
 - [Allergy](https://www.rawsupport.ca/collections/allergy)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 2
 - [Immune Boost](https://www.rawsupport.ca/collections/immune-boost)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 2
 - [UTI](https://www.rawsupport.ca/collections/uti)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 1
 - [Calming](https://www.rawsupport.ca/collections/calming)
   Updated: 2026-11-16T12:20:25Z
@@ -226,16 +226,16 @@
   Updated: 2026-10-30T11:20:02Z
   Total Products: 1
 - [Best Sellers](https://www.rawsupport.ca/collections/best-sellers)
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 7
 - [Liquid 1](https://www.rawsupport.ca/collections/liquid-1)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-26T12:32:00Z
   Total Products: 5
 - [Capsule](https://www.rawsupport.ca/collections/capsule): Boost your pet’s health naturally! Raw Support Capsule strengthens immunity and aids detox—give them the care they deserve. Order now for daily wellness!
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 3
 - [Powder](https://www.rawsupport.ca/collections/powder)
-  Updated: 2026-11-20T12:19:57Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 6
 - [Product FAQs](https://www.rawsupport.ca/collections/product-faqs)
   Updated: 2026-01-03T20:44:24Z
@@ -244,16 +244,16 @@
   Updated: 2026-01-03T20:44:24Z
   Total Products: 0
 - [Dewormer Cat](https://www.rawsupport.ca/collections/dewormer-cat): Eliminate parasites & boost your cat’s health with Raw Support Dewormer! Safe, natural, and easy to use. Shop now for free shipping & the best deals! 🐾🚀
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 1
 - [Digestion Cat](https://www.rawsupport.ca/collections/digestion-cat)
-  Updated: 2026-11-20T12:19:57Z
+  Updated: 2026-11-23T12:17:28Z
   Total Products: 1
 - [Skin, Coat & Hairballs](https://www.rawsupport.ca/collections/skin-coat-hairballs)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 4
 - [UTI & URI](https://www.rawsupport.ca/collections/uti-uri)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 1
 - [Low Energy](https://www.rawsupport.ca/collections/low-energy)
   Updated: 2026-10-30T11:20:02Z
@@ -262,49 +262,49 @@
   Updated: 2026-11-19T12:18:58Z
   Total Products: 2
 - [Allergy Cat](https://www.rawsupport.ca/collections/allergy-cat)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 2
 - [Calming Cat](https://www.rawsupport.ca/collections/calming-cat)
   Updated: 2026-11-16T12:20:25Z
   Total Products: 1
 - [Liquid Cat](https://www.rawsupport.ca/collections/liquid-cat)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-26T12:32:00Z
   Total Products: 5
 - [Capsule Cat](https://www.rawsupport.ca/collections/capsule-cat): Boost your pet’s health with Raw Support Immunity & Cleanse Capsule! Order now for ✓ Free Shipping ✓ Best Offers. Shop online at Raw Support Inc. today!
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 2
 - [Powder Cat](https://www.rawsupport.ca/collections/powder-cat)
-  Updated: 2026-11-20T12:19:57Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 6
 - [Capsule Nutrition](https://www.rawsupport.ca/collections/shop-capsules): Boost immunity & support detox with Raw Support Immunity & Cleanse Capsules. Natural, vet- formula for dogs & cats. Order now for free shipping!
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 3
 - [Liquid Nutrition](https://www.rawsupport.ca/collections/shop-liquid)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-26T12:32:00Z
   Total Products: 5
 - [Powdered Nutrition](https://www.rawsupport.ca/collections/shop-powder)
-  Updated: 2026-11-20T12:19:57Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 6
 - [BOGO50](https://www.rawsupport.ca/collections/bogo50): BOGO50
   Updated: 2026-01-03T20:44:25Z
   Total Products: 0
 - [Dog Treats](https://www.rawsupport.ca/collections/dog-treats)
-  Updated: 2026-11-19T12:18:58Z
+  Updated: 2026-11-24T12:18:46Z
   Total Products: 8
 - [Supplements](https://www.rawsupport.ca/collections/supplements)
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 14
 - [Cat Supplements](https://www.rawsupport.ca/collections/cat-supplements)
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 11
 - [Best Seller (internal use)](https://www.rawsupport.ca/collections/best-seller-internal-use)
-  Updated: 2026-11-21T12:20:04Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 27
 - [Bundle & Save](https://www.rawsupport.ca/collections/bundle-save)
   Updated: 2026-01-03T20:44:26Z
   Total Products: 0
 - [HomeSense](https://www.rawsupport.ca/collections/homesense)
-  Updated: 2026-11-20T12:19:57Z
+  Updated: 2026-11-28T12:23:50Z
   Total Products: 4
 - [USA Supplements](https://www.rawsupport.ca/collections/usa-supplements)
   Updated: 2026-05-09T17:01:50Z
@@ -617,6 +617,38 @@
     Updated: 2026-11-21T03:00:57Z
     Author: Roger Hendricks
     Tags: bee, bee products, honey, immune health, natural remedies for immunity, pollen, seasonal support, using bees for wellness
+  - [Optimal Dog Digestion Explained: The Role of Probiotics and Enzymes](https://www.rawsupport.ca/blogs/news/optimal-dog-digestion-explained-the-role-of-probiotics-and-enzymes): Optimal Dog Digestion Explained: The Role of Probiotics and Enzymes
+    Updated: 2026-11-22T03:01:07Z
+    Author: Roger Hendricks
+    Tags: digestive health, dog, enzymes, gut balance, improve dog digestion naturally, pet nutrition, probiotics, probiotics for dog gut health
+  - [Cats and Coats: Balance for Healthy Skin Maintenance](https://www.rawsupport.ca/blogs/news/cats-and-coats-balance-for-healthy-skin-maintenance): Cats and Coats: Balance for Healthy Skin Maintenance
+    Updated: 2026-11-23T03:00:49Z
+    Author: Roger Hendricks
+    Tags: best grooming practices for cats, cat care tips, cats, coats, fur maintenance, healthy pets, maintaining healthy skin for cats, skin
+  - [Energy PLUS Enhances Vitality and Daily Energy](https://www.rawsupport.ca/blogs/news/energy-plus-enhances-vitality-and-daily-energy): Energy PLUS Enhances Vitality and Daily Energy
+    Updated: 2026-11-24T03:00:36Z
+    Author: Roger Hendricks
+    Tags: daily energy, energy, energy boost, enhance, improve overall vitality, increase productivity daily, natural energy, vitality
+  - [Enhance Pet Coats with Omega 3-6-9 Benefits](https://www.rawsupport.ca/blogs/news/enhance-pet-coats-with-omega-3-6-9-benefits): Enhance Pet Coats with Omega 3-6-9 Benefits
+    Updated: 2026-11-25T03:00:42Z
+    Author: Roger Hendricks
+    Tags: benefits of omega oil for pets, coat, enhancing dog coat appearance, healthy fur, omega, pet, pet nutrition, skin health
+  - [L-Lysine's Role in Strengthening Cat Immune Systems](https://www.rawsupport.ca/blogs/news/l-lysines-role-in-strengthening-cat-immune-systems): L-Lysine's Role in Strengthening Cat Immune Systems
+    Updated: 2026-11-26T03:01:15Z
+    Author: Roger Hendricks
+    Tags: benefits of l-lysine for felines, cat supplements, feline, immune, immune boost, l-lysine for cats, lysine, strengthening cats
+  - [Boost Seasonal Immunity with All Bee Nutritional Support](https://www.rawsupport.ca/blogs/news/boost-seasonal-immunity-with-all-bee-nutritional-support): Boost Seasonal Immunity with All Bee Nutritional Support
+    Updated: 2026-11-27T03:01:01Z
+    Author: Roger Hendricks
+    Tags: bee, boost immunity naturally, honey benefits, immunity, improve seasonal health, natural remedies, nutrition, seasonal support
+  - [Unlock Cat Mobility Benefits with Glucosamine Support](https://www.rawsupport.ca/blogs/news/unlock-cat-mobility-benefits-with-glucosamine-support): Unlock Cat Mobility Benefits with Glucosamine Support
+    Updated: 2026-11-28T03:01:10Z
+    Author: Roger Hendricks
+    Tags: cat, cat health, feline arthritis, glucosamine, glucosamine for cats, improve cat mobility, joint support, mobility
+  - [Support Your Pet's Brain Health with Salmon Oil Plus](https://www.rawsupport.ca/blogs/news/support-your-pets-brain-health-with-salmon-oil-plus): Support Your Pet's Brain Health with Salmon Oil Plus
+    Updated: 2026-11-29T03:01:11Z
+    Author: Roger Hendricks
+    Tags: brain health, health, omega-3 for pets, pet, pet nutrition, salmon, salmon oil, support pet brain
 
 ## Store Pages
 
