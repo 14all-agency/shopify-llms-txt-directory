@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-05-06T04:35:08Z
 - Contact Email: info@craftedcocktailtoppers.com
-- Updated At: 2026-11-23T00:33:46.445Z
+- Updated At: 2026-11-30T00:37:51.700Z
 
 Crafted Cocktail Toppers is a premium provider of custom edible drink toppers designed for weddings, corporate events, and luxury celebrations. Our toppers can be personalized with logos, photos, monograms, and themed designs to elevate cocktails and create memorable drink experiences.
 
@@ -15,7 +15,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 ## Products
 
 - [Personalized Edible Monogram Drink Toppers - Custom Cocktail Garnishe](https://craftedcocktailtoppers.com/products/50-1000-personalized-edible-drink-toppers-monogram-cocktail-garnishes): Custom edible wafer paper drink toppers for cocktails, mocktails, champagne, and wine. Vegan, gluten free, kosher, and no dairy ingredients.
-  Updated: 2026-11-22T22:20:27Z
+  Updated: 2026-11-29T13:54:31Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -84,8 +84,8 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6000475256_3sm7.webp?v=1746560972
     Price: $18.21 USD
-- [Personalized customizable foil stamping Napkins for Wedding, Custom Monogram Cocktail and Dinner Napkins, Engagement and Anniversary](https://craftedcocktailtoppers.com/products/personalized-customizable-foil-stamping-napkins-for-wedding-custom-monogram-cocktail-and-dinner-napkins-engagement-and-anniversary-3406690): Elevate your special day with our personalized customizable foil stamping napkins. Perfect for weddings, engagements, and anniversaries, these custom monogram cocktail and dinner napkins add a luxurious touch to any event. Delight your guests with beautifully foiled stamped beverage napkins, crafted to match your style and theme. Make your moments memorable with our high-quality, elegant napkins.Product Features:Material: Made from three-ply tissue for a soft yet durable feel.Size: Compact size at 4.75" x 4.75", perfect for beverages.Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities.Printing technique: 1 sided full-color digital print
-  Updated: 2026-07-08T20:24:31Z
+- [Personalized customizable foil stamping Napkins for Wedding, Custom Monogram Cocktail and Dinner Napkins, Engagement and Anniversary](https://craftedcocktailtoppers.com/products/personalized-customizable-foil-stamping-napkins-for-wedding-custom-monogram-cocktail-and-dinner-napkins-engagement-and-anniversary-3406690): Elevate your special day with our personalized customizable foil stamping napkins. Perfect for weddings, engagements, and anniversaries, these custom monogram beverage napkins add a luxurious touch to any event. Delight your guests with beautifully foiled stamped beverage napkins, crafted to match your style and theme. Make your moments memorable with our high-quality, elegant napkins.Product Features:Material: Made from three-ply tissue for a soft yet durable feel.Size: 4.75″ × 4.75″ beverage napkins.Quantity: 50 napkins per pack. For more, increase the quantity at checkout.Personalization: Foil-stamped on one side in your selected foil color.
+  Updated: 2026-11-26T09:28:02Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -2045,7 +2045,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 ## Collections
 
 - [Home page](https://craftedcocktailtoppers.com/collections/frontpage)
-  Updated: 2026-11-22T12:14:44Z
+  Updated: 2026-11-29T12:19:08Z
   Total Products: 3
 - [Imported Products](https://craftedcocktailtoppers.com/collections/imported-products)
   Updated: 2026-11-19T17:53:21Z
@@ -2054,7 +2054,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   Updated: 2026-09-04T20:48:32Z
   Total Products: 5
 - [Edible Drink Toppers](https://craftedcocktailtoppers.com/collections/edible-drink-toppers): Shop premium edible cocktail toppers that wow guests at weddings, bachelorettes, birthdays, and corporate events. Customizable designs that sit beautifully on any drink.
-  Updated: 2026-11-22T12:14:44Z
+  Updated: 2026-11-29T12:19:08Z
   Total Products: 10
 - [Cocktail Decorations](https://craftedcocktailtoppers.com/collections/cocktail-decorations): Premium cocktail decorations by Crafted Cocktail Toppers. Personalized edible drink toppers for weddings, parties, birthdays & luxe celebrations.
   Updated: 2026-11-10T12:15:24Z
