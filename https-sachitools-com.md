@@ -6,20 +6,20 @@
 - Timezone: Asia/Bangkok
 - Created At: 2024-01-25T07:19:15Z
 - Contact Email: sales@sachitools.com
-- Updated At: 2026-11-22T00:22:12.239Z
+- Updated At: 2026-11-30T00:24:00.729Z
 
 Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of professional gemological instruments and lapidary equipment, serving jewelers, gemologists, diamond graders, and lapidary professionals worldwide. Our catalog covers diamond and gem testers, synthetic/lab-grown diamond screeners, gemological microscopes, jeweler's loupes and magnifiers, precision tweezers and hand tools, measuring gauges, weighing scales, inspection lamps, gem lapidary machines and polishing supplies, and jewelry packaging and display. All prices are listed in Thai Baht (THB) and we ship worldwide, including the USA, Europe, and across Thailand. For expert guidance, see our buying guides linked below.
 
 ## Products
 
 - [Scoop / Stone Shovels](https://sachitools.com/products/scoop-stone-shovels): Durable diamond and gemstone scoops made from high quality materials for smooth, clean handling at the sorting desk. Ships worldwide from Bangkok.
-  Updated: 2026-11-02T00:37:18Z
+  Updated: 2026-11-29T02:27:52Z
   Price: ฿10.00 THB — ฿60.00 THB
 - [Gem Display Stand](https://sachitools.com/products/gem-display-stand): Prong-type gem display stand that holds loose diamonds or gemstones so they appear to float, in small and large sizes. Trade quality from Sachi Tools, Bangkok.
   Updated: 2026-10-12T09:22:09Z
   Price: ฿120.00 THB — ฿145.00 THB
 - [Diamond Grading Papers](https://sachitools.com/products/diamond-colour-shade-card): Pack of ten perfect white paper cards giving a neutral background for diamond colour grading and comparison. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:22:11Z
+  Updated: 2026-11-28T23:22:15Z
   Price: ฿100.00 THB
 - [Diamond Diafix](https://sachitools.com/products/diamond-diafix): Hard plastic Diafix stone holder with separate holes that keep diamonds and gemstones apart and scratch-free. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:22:11Z
@@ -43,31 +43,31 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:22:11Z
   Price: ฿30.00 THB — ฿250.00 THB
 - [Gem Display Box Wallets - Light Weight](https://sachitools.com/products/gem-display-box-wallets-light-weight): Lightweight zip wallet with transparent top holding bundles of 3x3cm or 4x4cm plastic gem boxes for travel. Ships worldwide from Sachi Tools.
-  Updated: 2026-10-12T09:22:09Z
+  Updated: 2026-11-27T11:47:19Z
   Price: ฿650.00 THB — ฿700.00 THB
 - [Gem Display Box Wallets](https://sachitools.com/products/gem-display-box-wallets): Zipped gem box wallet with transparent PVC top, bundled with 3x3cm or 4x4cm plastic display boxes for the road. Ships worldwide from Bangkok.
-  Updated: 2026-11-04T08:54:27Z
+  Updated: 2026-11-27T11:47:19Z
   Price: ฿600.00 THB — ฿685.00 THB
 - [Metal Box Trays With Magnetic Cover](https://sachitools.com/products/metal-box-trays): Metal box trays with magnetic cover and white memory-foam insert, in four sizes - secure, elegant storage for gems and diamonds. Ships worldwide.
-  Updated: 2026-10-14T04:03:22Z
+  Updated: 2026-11-29T03:54:46Z
   Price: ฿2,795.00 THB — ฿3,250.00 THB
 - [Gem ABS Box Trays With Magnetic Cover](https://sachitools.com/products/gem-abs-box-trays): Black ABS box trays with magnetic cover and memory foam inserts, in 9 or 12 piece layouts for organised storage. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-11-04T08:54:25Z
+  Updated: 2026-11-27T11:47:24Z
   Price: ฿2,550.00 THB — ฿2,795.00 THB
 - [Matching Groove Tray](https://sachitools.com/products/matching-groove-tray): Handmade white matching groove trays for lining up stones, from small to extra long, easy to carry to shows. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-11-02T00:37:16Z
+  Updated: 2026-11-29T03:50:54Z
   Price: ฿55.00 THB — ฿130.00 THB
 - [Gem Display Tray](https://sachitools.com/products/gem-display-tray): Gem display tray in black, white or cream and various sizes, easy to carry and made for countertop presentation. Ships worldwide from Sachi Tools.
-  Updated: 2026-10-12T09:22:09Z
+  Updated: 2026-11-27T11:47:23Z
   Price: ฿85.00 THB — ฿110.00 THB
 - [Gem Tray Flapped](https://sachitools.com/products/gem-tray-flapped): Flapped gem tray with detachable sides that fold flat for storage, in small and medium sizes and several colours. Ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:22:09Z
+  Updated: 2026-11-27T11:47:23Z
   Price: ฿70.00 THB — ฿80.00 THB
 - [Transparent Gem Boxes](https://sachitools.com/products/transparent-gem-boxes): Transparent gem boxes with soft white cushions that protect stones in shipping while keeping them on display. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-11-20T12:08:00Z
+  Updated: 2026-11-29T03:51:04Z
   Price: ฿15.00 THB — ฿40.00 THB
 - [Gemax ABS Boxes - Slide Lock](https://sachitools.com/products/gemax-abs-boxes-slide-lock): Gemax ABS gem boxes with glass top, slide lock and reversible white or black cushion, in medium and large sizes. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-11-04T08:54:26Z
+  Updated: 2026-11-29T04:09:18Z
   Price: ฿195.00 THB — ฿230.00 THB
 - [Gem Membrane Display Box-Rectangular](https://sachitools.com/products/gem-membrane-display-box-medium-55x55x25mm): Rectangular membrane display box that suspends a stone between clear films so its brilliance shows from every side. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:22:08Z
@@ -76,22 +76,22 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:22:12Z
   Price: ฿50.00 THB — ฿110.00 THB
 - [Flim Boxes / Shipping Boxes](https://sachitools.com/products/flim-boxes-shipping-boxes): Film shipping boxes with clear membranes and black or white frames that fix stones in place for safe transit. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:22:12Z
+  Updated: 2026-11-29T05:02:21Z
   Price: ฿15.00 THB — ฿80.00 THB
 - [Economical (PU Leatherette) Gems & Diamonds Display Boxes](https://sachitools.com/products/economical-pu-leatherette-gems-diamonds-display-boxes): Economical PU leatherette display boxes for gems and diamonds with elegant lock and reversible cushion. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:22:08Z
+  Updated: 2026-11-27T18:42:45Z
   Price: ฿50.00 THB — ฿130.00 THB
 - [Gem Display Boxes (A20) - Slide Lock](https://sachitools.com/products/gem-display-boxes-a20-slide-lock): A20 slide-lock gem display boxes with reversible white or black cushion, small to large sizes - a trade standard for presenting stones. Ships worldwide.
-  Updated: 2026-11-04T08:54:20Z
+  Updated: 2026-11-27T17:18:10Z
   Price: ฿130.00 THB — ฿425.00 THB
 - [Gemax Metal Box LOGO Bar](https://sachitools.com/products/gemax-metal-box-logo-bar): Gemax slide-lock metal gem box with glass top, reversible cushion and a logo bar for printing your branding. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:22:12Z
   Price: ฿220.00 THB
 - [Gemax Metal Boxes](https://sachitools.com/products/gemax-metal-boxes): Gemax metal gem boxes with glass top, slide lock and reversible white or black cushion, from small to long sizes. Ships worldwide from Bangkok.
-  Updated: 2026-10-13T01:05:08Z
+  Updated: 2026-11-28T23:04:05Z
   Price: ฿195.00 THB — ฿375.00 THB
 - [Sachi Diamond Polishing Powder (For Gemstones)](https://sachitools.com/products/sachi-diamond-powder): Sachi synthetic diamond polishing powder graded to strict particle standards for jewellery polishing, 10 cts a bottle. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-11-18T08:21:46Z
+  Updated: 2026-11-29T00:49:48Z
   Price: ฿100.00 THB
 - [Sachi Diamond Powder Pre Polish](https://sachitools.com/products/sachi-pre-polish-diamond-powder): Sachi pre-polish synthetic diamond powder for surface preparation on granite, marble and lapidary gems, 10 cts a bottle. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:22:48Z
@@ -148,10 +148,10 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:22:47Z
   Price: ฿11,950.00 THB
 - [Sachi Diamond Wheel](https://sachitools.com/products/sachi-diamond-wheel): Sachi electroplated diamond wheels, balanced to cut vibration at speed and made for all types of lapidary machines. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-30T11:30:26Z
+  Updated: 2026-11-29T03:51:08Z
   Price: ฿650.00 THB
 - [Aluminium Oxide Polishing Powder](https://sachitools.com/products/aluminium-oxide-polishing-powder): Aluminium oxide loose powder for lapping and sharpening stones, supplied in 500 gram bottles or pouches. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:22:47Z
+  Updated: 2026-11-24T16:47:11Z
   Price: ฿350.00 THB
 - [Cerium Oxide Polishing Powder](https://sachitools.com/products/cerium-oxide-polishing-powder): Cerium oxide polishing powder in a 1 kg pack, the final polish lapidaries use on gemstone and glass surfaces. Genuine stock, ships worldwide from Bangkok.
   Updated: 2026-10-12T10:03:27Z
@@ -159,14 +159,11 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
 - [Presidium Diamond Mate-A Tester](https://sachitools.com/products/presidium-diamond-mate-a-tester): Presidium Diamond Mate-A, a pocket tester that verifies diamonds by thermal properties with a retractable probe tip. Ships worldwide from Bangkok.
   Updated: 2026-11-06T12:06:46Z
   Price: ฿3,950.00 THB
-- [Presidium Multi Tester III (PMuT III) | Diamond & Moissanite Tester](https://sachitools.com/products/presidium-multi-tester-iii): The Presidium Multi Tester III (PMuT III) verifies diamonds vs moissanite & simulants using thermal and electrical conductivity. Ships from Thailand.
-  Updated: 2026-10-18T03:21:42Z
-  Price: ฿7,450.00 THB
 - [GemTrue Multi Experior Diamond Tester](https://sachitools.com/products/gemtrue-multi-experior-diamond-tester): GemTrue Multi Experior diamond tester pen that reliably separates diamonds from moissanite and common simulants. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:22:46Z
+  Updated: 2026-11-28T21:24:49Z
   Price: ฿6,500.00 THB
 - [Presidium Gem Tester II | Colored Gemstone Tester](https://sachitools.com/products/presidium-gem-tester-ii): Identify diamonds, moissanite & 16 colored gemstone types with the Presidium Gem Tester II. Fast, professional-grade. Ships from Thailand.
-  Updated: 2026-11-06T12:09:31Z
+  Updated: 2026-11-29T04:11:15Z
   Price: ฿9,700.00 THB
 - [Presidium GemTester Pen Probe- I](https://sachitools.com/products/presidium-gemtester-pen-probe-i): Replacement Presidium pen probe for the Gem Tester and Duo Tester, sold without needing to rebuy the full set. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:22:46Z
@@ -193,13 +190,13 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:23:22Z
   Price: ฿550.00 THB
 - [Johari Dial Gauge 20mm (Eco.) : Precision at Your Fingertips](https://sachitools.com/products/johari-dial-gauge-20mm-eco): Johari Dial Gauge 20mm Eco, a pocket-sized dial gauge for accurate gemstone and diamond measurement up to 20mm. Ships worldwide from Bangkok.
-  Updated: 2026-11-09T03:40:06Z
+  Updated: 2026-11-29T00:49:39Z
   Price: ฿650.00 THB
 - [I.David Dial Gauge 10/0.01mm](https://sachitools.com/products/i-david-dial-gauge-10-0-01mm): I.David dial gauge measuring to 0.01mm for rounds and baguettes, a precision standard in the gemological trade. Genuine stock, ships worldwide from Bangkok.
   Updated: 2026-10-12T09:23:22Z
   Price: ฿12,100.00 THB
 - [Presidium Dial Gem Gauge](https://sachitools.com/products/presidium-dial-gem-gauge): Presidium Dial Gem Gauge, an analog gauge combining millimetre readings with direct carat conversion for rounds. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-16T10:45:22Z
+  Updated: 2026-11-29T04:11:07Z
   Price: ฿6,650.00 THB
 - [Presidium Computer Gem Gauge](https://sachitools.com/products/presidium-computer-gem-gauge): Presidium Computer Gem Gauge measures stones, estimates weight for nine cuts and helps identify gems by SG value. Ships worldwide from Bangkok.
   Updated: 2026-11-07T10:30:36Z
@@ -214,38 +211,41 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:23:22Z
   Price: ฿2,275.00 THB
 - [Gemax Electronic Gauge 25mm Right Hand](https://sachitools.com/products/gemax-electronic-gauge-25mm-right-hand): Gemax electronic gauge 25mm built for right-hand users, measuring stones 0 to 25mm, with case and spare battery. Ships worldwide from Sachi Tools.
-  Updated: 2026-10-12T09:23:21Z
+  Updated: 2026-11-29T03:51:25Z
   Price: ฿2,275.00 THB
 - [Gemax ECO QuickChk Elec. Gauge 25mm](https://sachitools.com/products/gemax-eco-quickchk-elec-gauge-25mm): Gemax ECO QuickChk electronic gauge measuring gems, diamonds and pearls 0 to 25mm at 0.01mm, zero set anywhere. Ships worldwide from Bangkok.
   Updated: 2026-11-09T12:10:16Z
   Price: ฿2,275.00 THB
 - [Brass Calipers 60mm (IND)](https://sachitools.com/products/brass-calipers-60mm-ind): Handy pocket brass caliper measuring up to 60mm with engraved metric and imperial graduations, 0.1 to 0.2mm accuracy. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:23:21Z
+  Updated: 2026-11-28T23:04:25Z
   Price: ฿70.00 THB
 - [Gemax Eco Digital Caliper 150mm](https://sachitools.com/products/gemax-eco-digital-caliper-150mm): Gemax Eco digital caliper 150mm in sturdy metal with jaw lock, inner depth jaws and step measurement capability. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:23:22Z
+  Updated: 2026-11-28T23:05:57Z
   Price: ฿950.00 THB
 - [Diamond Size Gauge-7 Fans (IND)](https://sachitools.com/products/diamond-size-gauge-7-fans-ind): Stainless steel fan gauge measuring 36 diamond sizes across round, emerald, square, marquise, pear and oval shapes. Ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:24:01Z
+  Updated: 2026-11-29T00:50:53Z
   Price: ฿250.00 THB
 - [Jewelry (Inside) Dia. Size Gauge](https://sachitools.com/products/jewelry-inside-dia-size-gauge): Insert-type gauge that estimates the millimetre size and carat of the stone needed for an empty ring hole or setting. Trade quality from Sachi Tools, Bangkok.
   Updated: 2026-10-12T09:24:02Z
   Price: ฿750.00 THB
 - [Gemax Chelsea Filter](https://sachitools.com/products/gemax-chelsea-filter): Gemax Chelsea colour filter with correct chromium response for separating emerald, ruby and garnet from paste. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-11-09T03:40:07Z
+  Updated: 2026-11-29T05:02:37Z
   Price: ฿650.00 THB
 - [Gemax Ruby Filter](https://sachitools.com/products/gemax-ruby-filter): Gemax ruby filter for quickly separating ruby, spinel, tourmaline and garnet from lookalike red stones by eye. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:24:01Z
   Price: ฿650.00 THB
 - [Gemax Dichro-Loupe](https://sachitools.com/products/gemax-dichro-loupe): Gemax Dichro-Loupe, a handheld alternative to the dichroscope that reveals pleochroic colours along each axis. Ships worldwide from Bangkok.
-  Updated: 2026-11-09T03:40:05Z
+  Updated: 2026-11-29T00:07:27Z
   Price: ฿950.00 THB
 - [Gemax Calcite DichroScope](https://sachitools.com/products/gemax-dichroscope): Gemax calcite dichroscope, well calibrated for checking pleochroism, a pocket aid to gemstone identification. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:24:02Z
+  Updated: 2026-11-29T04:11:17Z
   Price: ฿1,450.00 THB
 - [Gemax Spectroscope - Small](https://sachitools.com/products/gemax-spectroscope-prism-small): Gemax prism spectroscope, small size with fixed slit and quality optics for a clear, bright view of gem spectra. Genuine stock, ships worldwide from Bangkok.
   Updated: 2026-10-12T09:29:58Z
   Price: ฿1,450.00 THB
+- [Gemax Spectroscope (Prism)-Medium](https://sachitools.com/products/gemax-spectroscope-prism-medium): Gemax prism spectroscope, medium scale with adjustable slit and quality optics for bright, clear gem spectra. Trade quality from Sachi Tools, Bangkok.
+  Updated: 2026-11-26T02:59:31Z
+  Price: ฿2,895.00 THB
 - [Gemax Spectroscope with W/Scale-L](https://sachitools.com/products/gemax-spectroscope-with-w-scale-l): Gemax prism spectroscope with wavelength scale and adjustable slit for comparative spectral examination of gems. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:24:00Z
   Price: ฿8,700.00 THB
@@ -259,10 +259,10 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:24:02Z
   Price: ฿3,650.00 THB
 - [Gemax Folding Polari - Loupe](https://sachitools.com/products/gemax-folding-polari-loupe): Gemax folding Polari-Loupe, a pocket cross polariscope for checking strain and optic character on the go. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:24:02Z
+  Updated: 2026-11-28T23:56:59Z
   Price: ฿950.00 THB
 - [Gemax Polariscope Handy (In-Built)](https://sachitools.com/products/gemax-polariscope-handy-in-built): Ideal for travelling comes with built-in yellow LED. Ships worldwide from Sachi Tools, Bangkok.
-  Updated: 2026-10-16T10:45:26Z
+  Updated: 2026-11-29T02:15:42Z
   Price: ฿1,450.00 THB
 - [Polariscope White LED - Large](https://sachitools.com/products/polariscope-white-led-large): Large white LED polariscope for lab or classroom checks of optic character, strain and double refraction in gems. Ships worldwide from Bangkok.
   Updated: 2026-10-12T09:24:02Z
@@ -271,7 +271,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:24:01Z
   Price: ฿2,895.00 THB
 - [Gemax Polariscope Dual Light-Y+W](https://sachitools.com/products/gemax-polariscope-dual-light-y-w): Gemax dual-light polariscope with white and yellow LEDs for quick optic-character checks in the lab or classroom. Ships worldwide from Bangkok.
-  Updated: 2026-11-09T03:40:01Z
+  Updated: 2026-11-28T21:25:31Z
   Price: ฿3,875.00 THB
 - [Sphere For Polariscope](https://sachitools.com/products/sphere-for-polariscope): Sphere accessory for the polariscope, used to resolve interference figures when checking optic character in gems. Trade quality from Sachi Tools, Bangkok.
   Updated: 2026-10-12T10:03:26Z
@@ -280,16 +280,16 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-16T10:45:17Z
   Price: ฿1,450.00 THB
 - [Gemax Gem Refractometer - Dual](https://sachitools.com/products/gemax-gem-refractometer-dual): Precise gemstone ID starts here! The Gemax Gem Refractometer - Dual offers professional RI measurements for diamonds & colored stones. Worldwide Fast Shipping. Shop Sachi Tools!
-  Updated: 2026-11-09T01:54:36Z
+  Updated: 2026-11-29T03:07:49Z
   Price: ฿9,480.00 THB
 - [Gem Refractometer Economical (CN)](https://sachitools.com/products/gem-refractometer-economical-cn): Economical gem refractometer using total internal reflection, with hard glass test table and clear shadow edge. Trade quality from Sachi Tools, Bangkok.
   Updated: 2026-10-12T09:24:02Z
   Price: ฿3,650.00 THB
 - [Presidium Refractive Index Meter II](https://sachitools.com/products/presidium-reflectivity-meter-ii): Presidium Refractive Index Meter II, a desktop digital tester reading RI from 1.000 to about 3.000 for gem ID. Ships worldwide from Sachi Tools.
-  Updated: 2026-11-18T02:23:05Z
+  Updated: 2026-11-27T15:39:55Z
   Price: ฿11,950.00 THB
 - [Gem Master R. I. Liquid 1.81](https://sachitools.com/products/gem-master-r-i-liquid-1-81): Gem-Master 1.81 refractive index liquid, 10 grams in a protective stopper bottle that prevents spills in the lab. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-24T10:40:57Z
+  Updated: 2026-11-28T23:06:25Z
   Price: ฿2,950.00 THB
 - [Immersion & Specific Gravity Liquid (RI 1.765 / SG 3.32) - Large](https://sachitools.com/products/immersion-sg-liq-1-765-l): Immersion and specific gravity liquid, RI 1.765 and SG 3.32, large bottle of methylene iodide for gem testing. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T10:03:28Z
@@ -298,22 +298,22 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T10:03:26Z
   Price: ฿3,695.00 THB
 - [Specific Gravity Kit -1210N](https://sachitools.com/products/specific-gravity-kit-1210n): Specific gravity kit for the Tanita 1210N scale with gem holder, pan, beaker and support for fast gem identification. Ships worldwide from Sachi Tools.
-  Updated: 2026-10-12T09:24:02Z
+  Updated: 2026-11-28T03:40:46Z
   Price: ฿3,520.00 THB
 - [Specific Gravity Kit - 1230](https://sachitools.com/products/specific-gravity-kit-1230): Specific gravity kit for the Tanita 1230 scale with gem holder, pan, beaker and support for quick gem identification. Ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:24:36Z
+  Updated: 2026-11-27T16:30:47Z
   Price: ฿3,520.00 THB
 - [Specific Gravity Kit (Large)](https://sachitools.com/products/specific-gravity-kit-large): Universal specific gravity kit, large size, pairing with table scales to identify unknown gems without awkward setups. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:24:36Z
+  Updated: 2026-11-27T16:43:56Z
   Price: ฿3,520.00 THB
 - [Gemstone UV Light Cabinet (LW-365nm/SW-254nm)](https://sachitools.com/products/uv-light-box-lw-sw-sg): Portable UV cabinet with correct 365nm long wave and 254nm short wave plus a grading chamber for fluorescence checks. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-19T11:54:08Z
+  Updated: 2026-11-25T14:41:19Z
   Price: ฿6,050.00 THB
 - [UV Box - LW 365nm (Economical) German Type](https://sachitools.com/products/uv-box-mehta-lw-german-type): Economical German-type UV box with 365nm long wave light and grading chamber for checking fluorescence in stones. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:24:37Z
   Price: ฿3,695.00 THB
 - [Gemax Gemological Kit Pro I | Portable Professional Gemology Lab](https://sachitools.com/products/gemax-gemological-kit-pro-i-portable-gemological-lab): Master gemstone ID with the Gemax Gem Kit Pro I. All-in-one portable lab with refractometer, polariscope & more. Professional precision for USA & Thailand. Shop Sachi Tools!
-  Updated: 2026-11-02T19:31:28Z
+  Updated: 2026-11-26T13:47:39Z
   Price: ฿26,150.00 THB
 - [Gemax Gemological Travel Kit | Portable Gem Lab](https://sachitools.com/products/gemax-gemological-travel-mini-kit): Take your gem lab anywhere with the Gemax Gemological Travel Kit. Compact, professional tools for gemologists on the go. Shipping from Thailand.
   Updated: 2026-11-16T10:34:57Z
@@ -364,16 +364,16 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:24:37Z
   Price: ฿130.00 THB
 - [Gemax UV Key Chain Light](https://sachitools.com/products/gemax-uv-key-chain-light): Gemax UV key chain light with correct 365nm long wave, clipping to a loupe or keyring for quick checks on the go. Ships worldwide from Sachi Tools.
-  Updated: 2026-10-12T09:24:36Z
+  Updated: 2026-11-27T23:52:50Z
   Price: ฿170.00 THB
 - [Gemax PureUV 365 Penlight](https://sachitools.com/products/gemax-iled-uv-penlight): Gemax iLED UV penlight with correct 365nm long wave and controlled intensity to reveal the faintest fluorescence. Ships worldwide from Bangkok.
-  Updated: 2026-11-09T03:40:05Z
+  Updated: 2026-11-25T05:52:57Z
   Price: ฿650.00 THB
 - [Gemax Gem Torch 3in1 | White, Yellow & UV Gem Light](https://sachitools.com/products/gemax-gem-torch-3in1-wht-ylw-uv): 3-in-1 gem torch with White, Yellow & UV 365nm LEDs for gemologists & jewelers. Rechargeable & portable. Fast shipping from Thailand.
   Updated: 2026-11-10T09:58:56Z
   Price: ฿1,175.00 THB
 - [Adapter for 18650 3.7V Battery](https://sachitools.com/products/adapters-for-18650-3-7v-battery): Compact charger adapter made for 18650 3.7V lithium-ion batteries, safe and efficient at home or while travelling. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:25:12Z
+  Updated: 2026-11-24T15:43:20Z
   Price: ฿250.00 THB
 - [LED Light Pad - A4 (Small)](https://sachitools.com/products/led-light-pad-a4-small): Slim A4 LED light pad with a 31x21cm working area and diffuse, even light for tracing jewellery designs and art. Genuine stock, ships worldwide from Bangkok.
   Updated: 2026-10-12T10:03:26Z
@@ -382,19 +382,19 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:25:11Z
   Price: ฿2,550.00 THB
 - [JGL Pro -1 Daylight (Dual mode) Lamp](https://sachitools.com/products/jgl-pro-1-daylight-dual-mode-lamp): Compact foldable JGL Pro-1 daylight lamp with yellow and white light and 180 degree swivel arm for workshops. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:25:11Z
+  Updated: 2026-11-28T23:56:47Z
   Price: ฿3,000.00 THB
 - [LED Lamp 3 Light Mode T7](https://sachitools.com/products/led-lamp-3-light-mode-t7): Sleek LED desk lamp T7 with three colour temperature modes and flicker-free light for QC and workshop benches. Trade quality from Sachi Tools, Bangkok.
   Updated: 2026-10-12T09:25:12Z
   Price: ฿2,350.00 THB
 - [Gemax iLED Day Light Lamp Pro-I - Superior Daylight Lighting](https://sachitools.com/products/gemax-iled-day-light-lamp-pro-i): Gemax iLED Daylight Lamp Pro-I gives colour-correct daylight for diamond grading and gem colour evaluation at the desk. Ships worldwide from Bangkok.
-  Updated: 2026-11-06T09:13:46Z
+  Updated: 2026-11-29T05:30:59Z
   Price: ฿2,350.00 THB — ฿3,220.00 THB
 - [Base For Gemax I Led Day Lamp](https://sachitools.com/products/base-for-gemax-i-led-day-lamp): Strong, heavy optional base that keeps the Gemax iLED Day Light Lamp Pro-I stable, durable and well polished. Ships worldwide from Sachi Tools.
-  Updated: 2026-11-07T03:18:15Z
+  Updated: 2026-11-29T00:49:43Z
   Price: ฿850.00 THB
 - [Gemax iLED Magnifying B+ Lamp](https://sachitools.com/products/gemax-iled-magnifying-b-lamp): Gemax iLED magnifying B+ lamp with utility base, flexible arm, 5 inch lens and 3X to 5X magnification for QC. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-11-19T09:31:52Z
+  Updated: 2026-11-28T23:06:28Z
   Price: ฿1,575.00 THB
 - [Gemax iLED Magnifying W-I Lamp](https://sachitools.com/products/gemax-iled-magnifying-w-i-lamp): Gemax iLED magnifying W-I lamp with long flexible arm, 5 inch lens, 3X to 5X power and table clamp or heavy base. Trade quality from Sachi Tools, Bangkok.
   Updated: 2026-10-12T09:25:11Z
@@ -403,10 +403,10 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:25:11Z
   Price: ฿165.00 THB
 - [UV Tubelight Long Wave 365nm](https://sachitools.com/products/uv-tubelight-long-wave-365nm): 365nm long wave UV tubelight with special filtered glass giving high, consistent UV for inspection and grading. Ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:25:11Z
+  Updated: 2026-11-29T02:31:55Z
   Price: ฿350.00 THB
 - [UV Tubelight Short Wave 254nm](https://sachitools.com/products/uv-tubelight-short-wave-254nm): 254nm short wave UV tubelight with filtered glass giving consistent UV output for stone inspection and grading. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:25:11Z
+  Updated: 2026-11-29T01:09:51Z
   Price: ฿750.00 THB
 - [Halogen Bulb 15W For Polariscope](https://sachitools.com/products/halogen-bulb-15w-for-polariscope): Replacement 15W halogen bulb for the polariscope, a spare worth keeping so your light source never stops work. Trade quality from Sachi Tools, Bangkok.
   Updated: 2026-10-12T10:03:27Z
@@ -487,7 +487,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-14T04:03:21Z
   Price: ฿15,550.00 THB
 - [Zeiss D-40 Loupe 10X](https://sachitools.com/products/zeiss-d-40-loupe-10x): Zeiss D-40 foldable pocket loupe with 10x magnification, multi-layer anti-reflection coating and wide clear field. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-11-10T04:41:26Z
+  Updated: 2026-11-28T23:04:59Z
   Price: ฿2,895.00 THB
 - [Zeiss D-36 Loupe 9X (6X+3X)](https://sachitools.com/products/zeiss-d-36-loupe-9x-6x-3x): Zeiss D-36 foldable loupe combining 6x and 3x lenses up to 9x, with anti-reflection coating for large and small work. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:29:57Z
@@ -520,11 +520,20 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-11-10T07:08:46Z
   Price: ฿75.00 THB
 - [Sawing Machine - Mini (Red)](https://sachitools.com/products/sawing-machine-mini-red): Mini single-blade sawing machine for slicing and cutting rough gemstones, compact enough for small workshops. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:31:19Z
+  Updated: 2026-11-27T23:52:51Z
   Price: ฿5,775.00 THB
+- [Hand Operated Wheel Grinder (TH)](https://sachitools.com/products/hand-operated-wheel-grinder-th): Compact hand-operated grinder for wheel-shaped laps, portable for polishing stones, metal and wood, in multiple grits. Ships worldwide from Bangkok.
+  Updated: 2026-11-27T22:38:56Z
+  Price: ฿1,850.00 THB
 - [Currency Counter HL-100 (Large)](https://sachitools.com/products/currency-counter-hl-100-large): Henry HL-100 automatic money counter with two UV sensors and a magnetic sensor, with batching, for most currencies. Ships worldwide from Sachi Tools.
   Updated: 2026-10-12T09:31:19Z
   Price: ฿3,875.00 THB
+- [Motic Gem Microscope GM171-Binocular](https://sachitools.com/products/motic-gem-microscope-gm171-binocular): Motic GM171 binocular gem microscope with darkfield lighting for inclusion study, grading and jewellery inspection. Trusted lab optics, ships worldwide.
+  Updated: 2026-11-27T16:53:08Z
+  Price: ฿79,900.00 THB
+- [Motic Gem Microscope GM171-Trinocular](https://sachitools.com/products/motic-gem-microscope-gm171-trinocular): Motic GM171 trinocular gem microscope with 6.7:1 zoom, 7x to 50x range and 110mm working distance for inspection. Ships worldwide from Bangkok.
+  Updated: 2026-11-28T03:40:57Z
+  Price: ฿89,800.00 THB
 - [Motic Gem Microscope SMZ-140](https://sachitools.com/products/motic-gem-microscope-smz-140): Motic SMZ-140 gem microscope, upgradeable with extra eyepieces, darkfield or POL contrast and digital versions. Genuine stock, ships worldwide from Bangkok.
   Updated: 2026-10-12T09:31:21Z
   Price: ฿33,500.00 THB
@@ -535,7 +544,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-16T18:20:54Z
   Price: ฿14,450.00 THB
 - [Gemax Pro II Digital Microscope | HD Gem & Jewelry Inspection](https://sachitools.com/products/gemax-pro-ii-hd-digital-microscope-jewelry-inspection): Upgrade your lab with the Gemax Pro II Digital Microscope. 5MP HD imaging for gemstone inspection & jewelry QC. High-precision magnification with fast shipping to USA & Thailand!
-  Updated: 2026-09-19T01:04:40Z
+  Updated: 2026-11-27T23:04:10Z
   Price: ฿11,500.00 THB
 - [GM-171 Microscope Head (Binocular)](https://sachitools.com/products/gm-171-microscope-head-binocular): GM-171 binocular stereo microscope head with 6.7:1 parfocal zoom, a 7x to 50x range and 110mm working distance. Ships worldwide from Bangkok.
   Updated: 2026-10-12T09:31:21Z
@@ -553,7 +562,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:33:02Z
   Price: ฿16,550.00 THB
 - [Acrobatic Stand For Jewelry Microscope](https://sachitools.com/products/acrobatic-stand-for-jewelry-microscope): Acrobatic microscope stand with friction flexible arm that moves freely, locks in place and folds away after use. Genuine stock, ships worldwide from Bangkok.
-  Updated: 2026-10-12T09:33:02Z
+  Updated: 2026-11-25T11:04:59Z
   Price: ฿8,975.00 THB
 - [Motic GM171 Objecective Lens- 1.5X](https://sachitools.com/products/motic-gm171-objecective-lens-1-5x): Motic GM171 1.5X objective lens, available separately as a spare or add-on for the GM171 gem microscope. Genuine stock, ships worldwide from Bangkok.
   Updated: 2026-10-12T10:03:27Z
@@ -571,7 +580,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T09:33:02Z
   Price: ฿5,200.00 THB
 - [Motic GM171 Blue Filter](https://sachitools.com/products/motic-gm171-blue-filter): Motic GM171 blue filter, available separately as a spare or add-on accessory for the GM171 gem microscope. Trade quality from Sachi Tools, Bangkok.
-  Updated: 2026-10-12T09:33:02Z
+  Updated: 2026-11-26T20:11:15Z
   Price: ฿495.00 THB
 [List Continued](https://sachitools.com/a/llms-agent/llms.txt?shop=sachitools.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3ODYwMTUwNDAzMjI1LCJsYXN0X3ZhbHVlIjoiNzg2MDE1MDQwMzIyNSJ9)
 
@@ -662,7 +671,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-09-27T11:16:03Z
   Total Products: 6
 - [Gemological Instruments & Kits](https://sachitools.com/collections/gemological-instruments-kits): Shop complete gemological kits, refractometers, spectroscopes, and testing instruments. Trusted by gem labs & jewelers in USA, Europe & Thailand.
-  Updated: 2026-11-19T12:15:15Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 102
 - [Diamond Master CZ Sets](https://sachitools.com/collections/diamond-master-cz-sets): Diamond master sets and CZ comparison stones for accurate colour grading and size estimation. Trusted by graders and labs worldwide.
   Updated: 2026-10-27T09:34:32Z
@@ -671,7 +680,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-11-19T12:15:15Z
   Total Products: 41
 - [Gemological Kits](https://sachitools.com/collections/gemological-kits): Complete gemological kits combining the core instruments students and labs need to identify gems. Ships worldwide from Bangkok.
-  Updated: 2026-11-16T12:15:05Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 8
 - [Gemological Books](https://sachitools.com/collections/gemological-books): Gemology books and references for students, graders and collectors. In stock at Sachi Gems & Tools, Bangkok.
   Updated: 2026-08-31T06:22:15Z
@@ -737,28 +746,28 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-12T11:18:57Z
   Total Products: 8
 - [Measuring Tools - Gauges](https://sachitools.com/collections/measuring-tools-gauges-jewelry-gemstone): Browse precision gauges, calipers, ring sizers & measuring tools for gemologists and jewelers. Ships to USA, Europe & Thailand from Sachi Tools.
-  Updated: 2026-11-09T12:13:25Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 38
 - [Manual Gauges & Calipers](https://sachitools.com/collections/manual-gauges-calipers): Manual gauges and calipers, including Leveridge-style gauges, for measuring stones and mountings. Ships worldwide from Bangkok.
   Updated: 2026-11-09T12:13:25Z
   Total Products: 17
 - [Electronic Gauge & Calipers](https://sachitools.com/collections/electronic-gauge-calipers): Digital gauges and electronic calipers for fast, precise stone and jewellery measurement. In stock at Sachi Gems & Tools, Bangkok.
-  Updated: 2026-11-09T12:13:25Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 13
 - [Packaging & Displays](https://sachitools.com/collections/jewelry-packaging-display-boxes-pouches-trays): Explore premium jewelry packaging, display stands, boxes, pouches & trays for professional presentation. Ships to USA, Europe & Thailand. Shop online now.
-  Updated: 2026-11-18T12:15:46Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 213
 - [Display Boxes - Gems & Diamonds](https://sachitools.com/collections/display-boxes-gems-diamonds): Browse gem and diamond display boxes for professional presentation and storage. Perfect for jewelers, gemologists & retailers. Ships to USA, Europe & Thailand.
-  Updated: 2026-11-18T12:15:46Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 140
 - [Diamond Boxes](https://sachitools.com/collections/diamond-boxes): Diamond display and storage boxes that protect stones and present them at their best. Ships worldwide from Bangkok.
   Updated: 2026-11-02T12:14:05Z
   Total Products: 19
 - [Gem Boxes](https://sachitools.com/collections/gem-boxes): Gem boxes in plastic, metal and membrane styles for storing and presenting stones. Full size runs in stock, shipped worldwide from Bangkok.
-  Updated: 2026-11-18T12:15:46Z
+  Updated: 2026-11-25T12:16:38Z
   Total Products: 112
 - [Storage Boxes](https://sachitools.com/collections/storage-boxes): Secure storage boxes for organising gemstones, diamonds and parcels in the office or safe. Ships worldwide from Bangkok.
-  Updated: 2026-10-02T11:21:16Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 18
 - [Display Trays & Wallets](https://sachitools.com/collections/display-trays-wallets): Display trays and travel wallets for showing and carrying gems safely. In stock at Sachi Gems & Tools, Bangkok.
   Updated: 2026-11-02T12:14:05Z
@@ -767,11 +776,11 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-11-02T12:14:05Z
   Total Products: 25
 - [Gem Box Trays](https://sachitools.com/collections/gem-box-trays): Tray organisers that hold gem boxes neatly for storage and viewing. Ships worldwide from Bangkok.
-  Updated: 2026-11-02T12:14:05Z
-  Total Products: 9
-- [Gem Box Wallets](https://sachitools.com/collections/gem-box-wallets): Compact wallets holding gem boxes for safe, organised travel to clients and shows. Ships worldwide from Bangkok.
-  Updated: 2026-11-02T12:14:05Z
+  Updated: 2026-11-27T11:48:08Z
   Total Products: 8
+- [Gem Box Wallets](https://sachitools.com/collections/gem-box-wallets): Compact wallets holding gem boxes for safe, organised travel to clients and shows. Ships worldwide from Bangkok.
+  Updated: 2026-11-27T11:48:08Z
+  Total Products: 9
 - [TurnTable Displays](https://sachitools.com/collections/turntable-displays): Rotating turntable displays that showcase jewellery and gems in windows and showcases. Ships worldwide from Bangkok.
   Updated: 2026-08-31T06:23:21Z
   Total Products: 18
@@ -842,7 +851,7 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-08-31T06:23:21Z
   Total Products: 5
 - [Ring Stick/Mandrels](https://sachitools.com/collections/ring-stick-mandrels): Ring sticks and mandrels for sizing, shaping and checking rings. Genuine trade quality from Sachi, Bangkok.
-  Updated: 2026-08-31T06:22:50Z
+  Updated: 2026-11-23T12:13:09Z
   Total Products: 1
 - [Diamond Saw Blades](https://sachitools.com/collections/diamond-saw-blades): Diamond saw blades for clean, low-loss gemstone cutting. In stock at Sachi Gems & Tools, Bangkok.
   Updated: 2026-10-17T11:23:35Z
@@ -851,13 +860,13 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
   Updated: 2026-10-17T11:23:35Z
   Total Products: 1
 - [packaging](https://sachitools.com/collections/packaging): Jewellery packaging essentials: boxes, trays, pouches and display supplies for shops and traders. Ships worldwide from Bangkok.
-  Updated: 2026-11-18T12:15:46Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 146
 - [Feature Products](https://sachitools.com/collections/feature-products): Featured gemological tools and jewellery equipment picked by the Sachi team. Ships worldwide from Bangkok.
   Updated: 2026-10-11T11:17:06Z
   Total Products: 7
 - [Ring Sizer](https://sachitools.com/collections/ring-sizer): Ring sizers, sticks and gauges for accurate finger and ring measurement in international sizes. Ships worldwide from Bangkok.
-  Updated: 2026-09-23T11:16:21Z
+  Updated: 2026-11-27T12:15:56Z
   Total Products: 4
 - [Diamond / Gem Packets](https://sachitools.com/collections/diamond-gem-packets): Folded diamond papers and gem packets for safe parcel storage and presentation. Ships worldwide from Bangkok.
   Updated: 2026-10-17T11:23:35Z
@@ -927,6 +936,14 @@ Sachi Gems & Tools Co. Ltd. is a Bangkok-based specialist supplier of profession
     Updated: 2026-11-16T09:02:14Z
     Author: Kunal Jain
     Tags: buying guide, fluorescence, gem torch, how-to, uv light
+  - [Gem Boxes & Gemstone Display Boxes: Buyer's Guide | Sachi](https://sachitools.com/blogs/news/gem-boxes-gemstone-display-boxes-buyers-guide): Gem Boxes & Gemstone Display Boxes: Buyer's Guide | Sachi
+    Updated: 2026-11-27T11:38:46Z
+    Author: Kunal Jain
+    Tags: buying guide, display, gem boxes, how-to, packaging
+  - [Magnetic vs Rotary vs Vibratory Jewelry Tumblers | Sachi](https://sachitools.com/blogs/news/jewelry-tumbler-guide-magnetic-rotary-vibratory): Magnetic vs Rotary vs Vibratory Jewelry Tumblers | Sachi
+    Updated: 2026-11-27T11:52:59Z
+    Author: Kunal Jain
+    Tags: buying guide, comparison, how-to, jewellery polishing, tumbler
 
 ## Store Pages
 
