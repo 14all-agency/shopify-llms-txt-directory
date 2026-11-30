@@ -6,7 +6,7 @@
 - Timezone: Africa/Monrovia
 - Created At: 2024-10-22T09:47:11Z
 - Contact Email: barnabilar@barnabilar.is
-- Updated At: 2026-11-23T00:43:12.154Z
+- Updated At: 2026-11-30T00:43:23.259Z
 
 Barnabilar.is is an Iceland-based e-commerce store specializing in electric ride-on cars, buggies, and vehicles for children. The store offers high-powered battery-operated cars designed for outdoor and indoor use, combining safety, durability, and fun.
 
@@ -80,7 +80,7 @@ Barnabilar.is serves families across Iceland with delivery options, local pickup
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/il_fullxfull.2952514006_hia9.webp?v=1742134416
   Price: kr 20,000.00 ISK
 - [Ofur Buggy Neon Green](https://barnabilar.is/products/nyr-ofur-buggy-neon-green): Ítarlegir lúxuseiginleikar: ✅ Mótorar 4 x 795W fyrir öfluga frammistöðu✅ Hámarkshraði: Nær allt að 12 km/h - 3 hraða stillingar í boði.✅ Hámarksburðargeta: 75 kg✅ Langur notkunartími: 24V7Ah rafhlaða, yfir 1 klst leiktími.✅ Dekk: Gúmmídekk fyrir gott grip á grasi, möl og mold.✅ Stillanleg sæti með öryggisbelti.✅ Fjöðrunarbúnaður: Fram og aftur með fjaðrun fyrir mjúka torfæruför.✅ Fjarstýring: 2.4GHz Bluetooth RC fyrir foreldrastýringu. 🎵 Afþreying & Tækni: MP3 tónlistarkerfi með skjá USB tengi LED fram- og afturljós Auðveld ræsing með hnappi ✅ Aðrir eiginleikar: Tvö rúmgóð sæti Mjúk ræsing fyrir jafna hröðun Undirvagnsvörn sem eykur endingu Afturhleri fyrir raunhæft UTV útlit Aldursbil: Hentar börnum frá 3 til 8 ára
-  Updated: 2026-09-10T13:54:45Z
+  Updated: 2026-11-28T09:58:27Z
   Vendor: Barnabílar
   Product Type: 
   Availability: Available
@@ -104,7 +104,7 @@ Barnabilar.is serves families across Iceland with delivery options, local pickup
 ## Collections
 
 - [Home page](https://barnabilar.is/collections/frontpage)
-  Updated: 2026-09-30T15:09:53Z
+  Updated: 2026-11-28T12:23:10Z
   Total Products: 6
 - [Challenger XL](https://barnabilar.is/collections/challenger-xl)
   Updated: 2026-07-08T09:31:07Z
@@ -116,10 +116,10 @@ Barnabilar.is serves families across Iceland with delivery options, local pickup
   Updated: 2026-06-20T11:18:34Z
   Total Products: 4
 - [Buggy-bílarnir](https://barnabilar.is/collections/forsala-hafin-nyju-buggy-bilarnir-lenda-3-januar): Nýju Buggy-bílarnir
-  Updated: 2026-09-30T15:09:53Z
+  Updated: 2026-11-28T12:23:10Z
   Total Products: 4
 - [Products](https://barnabilar.is/collections/products)
-  Updated: 2026-10-06T11:25:57Z
+  Updated: 2026-11-28T12:23:10Z
   Total Products: 21
 
 ## Store Pages
