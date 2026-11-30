@@ -6,7 +6,7 @@
 - Timezone: Europe/Oslo
 - Created At: 2025-05-29T11:01:59Z
 - Contact Email: gloriousnorway@gmail.com
-- Updated At: 2026-11-22T01:10:38.199Z
+- Updated At: 2026-11-30T01:00:51.787Z
 
 ## Products
 
@@ -561,8 +561,8 @@ mermaid wedding dress
   - [46](https://bridedresses4you.com/products/bridedress-tilda?variant=50440661795106)
     Availability: Available
     Price: 1 000,00 € EUR
-- [Elegant Wedding Dress Letizia | Bridedresses4you](https://bridedresses4you.com/products/bridress-letizia): Elegant wedding dress Letizia for a beautiful and timeless bridal look. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T14:36:01Z
+- [Wedding Dress Letizia – Elegant Bridal Look, Sizes 34–46](https://bridedresses4you.com/products/bridress-letizia): Elegant wedding dress Letizia for a beautiful and timeless bridal look. Available in sizes 34–46 from Bridedresses4you.
+  Updated: 2026-11-22T13:55:18Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -644,8 +644,8 @@ mermaid wedding dress
   - [Ivory / 10](https://bridedresses4you.com/products/heavenly-bridedress?variant=51383986520354)
     Availability: Available
     Price: 1 100,00 € EUR
-- [Ivory Wedding Dress Fella – Nude Details, Sizes 38–46](https://bridedresses4you.com/products/weddingdress-fella): Ivory wedding dress Fella with nude backlight details on the corset and skirt. Available in sizes 38–46 from Bridedresses4you.
-  Updated: 2026-11-08T15:58:01Z
+- [Ivory Wedding Dress Fella – Nude Details, Sizes 38–46](https://bridedresses4you.com/products/weddingdress-fella): Discover Fella, an ivory wedding dress with nude details on the corset and skirt. Available in sizes 38–46 at Bridedresses4you.
+  Updated: 2026-11-22T13:08:06Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
