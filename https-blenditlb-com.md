@@ -14,7 +14,7 @@ Resources include matcha education, preparation guides, recipes, wellness articl
 - Timezone: Asia/Beirut
 - Created At: 2024-05-09T12:29:19Z
 - Contact Email: Support@blenditlb.com
-- Updated At: 2026-11-22T00:31:27.860Z
+- Updated At: 2026-11-30T00:33:07.991Z
 
 # Blendit
 
@@ -25,7 +25,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
 ## Products
 
 - [Original Blendit® 500ml Portable Blender | USB-C](https://blenditlb.com/products/fresh-juice-bottle-blender): Shop the Original Blendit® 500ml portable blender for smoothies and frozen fruit. 65W motor, six-point blades, USB-C, sleeve and 1-year warranty.
-  Updated: 2026-11-21T16:17:41Z
+  Updated: 2026-11-29T10:30:47Z
   Vendor: Blendit
   Product Type: Portable blender
   Availability: Available
@@ -43,18 +43,18 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/blender_500ml.png?v=1784445396
     Price: $46.74 USD
 - [Portable Blender 350ml with Wireless Charging](https://blenditlb.com/products/350-ml-fresh-juice-bottle-blender): Shop the Original Blendit® 350ml portable blender from the official Blendit store, with wireless charging, a 1-year warranty and customer assistance.
-  Updated: 2026-11-21T16:17:40Z
+  Updated: 2026-11-28T11:15:06Z
   Vendor: Blendit
   Product Type: Portable blender
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/hero_350ml.png?v=1784468809
   - [Black / Classic](https://blenditlb.com/products/350-ml-fresh-juice-bottle-blender?variant=41994875011183)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_3eee5d5a-c7af-4632-aba9-560a81aaec42.jpg?v=1774390531
+    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/Matte_Black_Portable_Blender_Set_28c98881-f89e-4d5c-ac8d-cfad8607fcf7.png?v=1795536764
     Price: $33.15 USD
   - [Black / Kids Edition + 2 sticker sheets](https://blenditlb.com/products/350-ml-fresh-juice-bottle-blender?variant=53042766086255)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_3eee5d5a-c7af-4632-aba9-560a81aaec42.jpg?v=1774390531
+    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/Black_Fresh_Juice_Mini_Blender_Set-1.png?v=1795537232
     Price: $33.15 USD
   - [Pink / Classic](https://blenditlb.com/products/350-ml-fresh-juice-bottle-blender?variant=41994875043951)
     Availability: Available
@@ -66,14 +66,14 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Price: $33.15 USD
   - [White / Classic](https://blenditlb.com/products/350-ml-fresh-juice-bottle-blender?variant=41994875076719)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_c1ec7137-d343-45db-a6a2-853c9523e4d0.jpg?v=1774390531
+    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/White_Fresh_Juice_Blender_Set_067d70af-d583-4cbb-8edc-e5c5ff08bc51.png?v=1795536719
     Price: $33.15 USD
   - [White / Kids Edition + 2 sticker sheets](https://blenditlb.com/products/350-ml-fresh-juice-bottle-blender?variant=53042766151791)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_03f08af8-e4c4-45c1-96fb-d42ac7fd72b0.jpg?v=1774003413
+    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/White_Fresh_Juice_Mini_Blender_Set-2.png?v=1795537278
     Price: $33.15 USD
 - [Hammered Stainless Steel Moscow Mule Mug, Copper Finish](https://blenditlb.com/products/stainless-steel-cups): 🍹 *Sip in Style!* Our *Hammered Stainless Steel Mug* brings a touch of elegance and fun to your favorite drinks! Crafted from *premium stainless  - Blendit
-  Updated: 2026-11-21T16:17:41Z
+  Updated: 2026-11-22T15:16:46Z
   Vendor: Blendit
   Product Type: Eco friendly
   Availability: Available
@@ -90,7 +90,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/71-eUBuHz_L._AC_UF1000_1000_QL80.jpg?v=1751788644
     Price: $12.74 USD
 - [Reusable Stainless Steel Straws Set, 3 Straws & 2 Brushes](https://blenditlb.com/products/stainless-steel-straws): Shop a reusable stainless steel straw set with 3 colourful straws and 2 cleaning brushes. Durable, easy to clean and made for everyday drinks.
-  Updated: 2026-11-21T16:17:40Z
+  Updated: 2026-11-22T15:16:50Z
   Vendor: Blendit
   Product Type: Eco friendly
   Availability: Available
@@ -112,7 +112,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/1f9fc812-26cc-4c62-a3e0-046cf7b2cfb4.png?v=1781584170
     Price: $11.00 USD
 - [Digital Gift Card for Matcha, Blenders & Drinkware](https://blenditlb.com/products/blendit-gift-card): Not sure what to gift? 🎁 Let them choose their favorite matcha, tools, or blender with a Blendit Gift eCard. Instant, personal, and always  - Blendit
-  Updated: 2026-11-21T13:38:45Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Egift
   Availability: Available
@@ -133,22 +133,36 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_0772d2fe-ff0a-46f0-98c1-83be51d7d1ec.png?v=1774778006
     Price: $100.00 USD
+- [Neoprene Protective Sleeve for Blendit Portable Blenders (350ml &](https://blenditlb.com/products/bottle-sleeve): 🛡️ Protect Your Blendit Blender Everywhere You Go! 🌟 Our Neoprene Protective Sleeve is designed to fit 350ml and 500ml Blendit Portable Blenders.   - Blendit
+  Updated: 2026-11-25T15:08:20Z
+  Vendor: Blendit
+  Product Type: Blender accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/WhatsAppImage2024-07-29at05.48.29_33f3486b.jpg?v=1751792411
+  - [Black](https://blenditlb.com/products/bottle-sleeve?variant=42464623591535)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/WhatsAppImage2024-07-29at05.48.29_7613aa61.jpg?v=1763806715
+    Price: $8.99 USD
+  - [Dark Green](https://blenditlb.com/products/bottle-sleeve?variant=42464623755375)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/WhatsAppImage2024-07-29at05.48.29_33f3486b.jpg?v=1751792411
+    Price: $8.99 USD
 - [Reusable Glass Straws Set, 4-Pack with Cleaning Brush](https://blenditlb.com/products/glass-straws): Shop a reusable 4-piece glass straw set with straight and curved straws plus a cleaning brush. Easy to clean and ideal for everyday cold drinks.
-  Updated: 2026-11-21T13:38:46Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Eco friendly
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_3f8602d1-05e7-4bcf-aff4-8037313675ee.jpg?v=1778384212
   Price: $7.99 USD
 - [Bottle Cleaning Brush with Bamboo Handle & Soft Cotton Tip](https://blenditlb.com/products/blendit-eco-friendly-brush): 🌿 Blendit Eco-Friendly Bottle Brush Made with natural, biodegradable fibers and a sturdy bamboo handle, this soft-tip brush is designed to keep your  - Blendit
-  Updated: 2026-11-21T13:38:46Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Eco friendly
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_65a9174b-5f23-46db-896c-20e9067a59d2.jpg?v=1751792364
   Price: $12.99 USD
 - [GoMatcha Organic Uji Matcha Powder in Lebanon | Blendit](https://blenditlb.com/products/organic-matcha-ceremonial-grade-green-tea-30gr-tin): Discover GoMatcha, first spring harvest organic matcha from Uji, Kyoto. Smooth taste, gentle umami and very low bitterness. Shop 30g–100g in Lebanon.
-  Updated: 2026-11-21T16:17:41Z
+  Updated: 2026-11-29T00:44:50Z
   Vendor: Blendit
   Product Type: Matcha
   Availability: Available
@@ -166,7 +180,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_19d077da-cd97-4a1f-8af0-1fce5eb36e6b.jpg?v=1752355749
     Price: $72.24 USD
 - [Traditional Matcha Ritual Set, 5-Piece Tool Kit](https://blenditlb.com/products/go-matcha-traditional-set): 🌱 Start Your Matcha Journey with Ease! 🌱 Our Matcha Starter Set is perfect for beginners and everyday matcha lovers.This 4-piece premium kit includes  - Blendit
-  Updated: 2026-11-21T16:17:41Z
+  Updated: 2026-11-26T17:38:24Z
   Vendor: Blendit
   Product Type: Matcha set
   Availability: Available
@@ -174,25 +188,25 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
   - [White / Without Spout](https://blenditlb.com/products/go-matcha-traditional-set?variant=43971142418543)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_7ab4b18a-a5c3-4019-a99e-5f1ddc881244.png?v=1774466064
-    Price: $47.59 USD
+    Price: $39.99 USD
   - [Black / Without Spout](https://blenditlb.com/products/go-matcha-traditional-set?variant=43971142451311)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_350359c9-d62a-4780-af02-3b15cd1df560.png?v=1774466064
-    Price: $47.59 USD
+    Price: $39.99 USD
   - [Green / Without Spout](https://blenditlb.com/products/go-matcha-traditional-set?variant=43971142484079)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_a17e629f-46e3-4c46-9a02-8c222f756441.png?v=1774466064
-    Price: $47.59 USD
+    Price: $39.99 USD
   - [Pink / Without Spout](https://blenditlb.com/products/go-matcha-traditional-set?variant=43971142516847)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_6c5e8cdd-638a-4d47-8cb8-5026df1feb2f.png?v=1774466064
-    Price: $47.59 USD
+    Price: $39.99 USD
   - [Blue matt / With spout](https://blenditlb.com/products/go-matcha-traditional-set?variant=52848389816431)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_3849452a-f025-4345-8443-0d7f0670ad56.jpg?v=1774466064
-    Price: $47.59 USD
+    Price: $39.99 USD
 - [Matcha Ceremonial Set, 5 Tools & 30g Organic GoMatcha](https://blenditlb.com/products/go-matcha-ceremonial-set): 🌿 Master the Art of Matcha at Home! 🌿 Experience the ultimate Japanese tea ritual with our Matcha Ceremonial Set!This set includes a 5-piece premium  - Blendit
-  Updated: 2026-11-21T16:17:45Z
+  Updated: 2026-11-26T18:35:46Z
   Vendor: Blendit
   Product Type: Matcha set
   Availability: Available
@@ -200,25 +214,25 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
   - [White](https://blenditlb.com/products/go-matcha-ceremonial-set?variant=42711377903727)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_7ab4b18a-a5c3-4019-a99e-5f1ddc881244.png?v=1774466064
-    Price: $72.25 USD
+    Price: $72.00 USD
   - [Black](https://blenditlb.com/products/go-matcha-ceremonial-set?variant=42711377870959)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_350359c9-d62a-4780-af02-3b15cd1df560.png?v=1774466064
-    Price: $72.25 USD
+    Price: $72.00 USD
   - [Pink](https://blenditlb.com/products/go-matcha-ceremonial-set?variant=42711377936495)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_6c5e8cdd-638a-4d47-8cb8-5026df1feb2f.png?v=1774466064
-    Price: $72.25 USD
+    Price: $72.00 USD
   - [Green](https://blenditlb.com/products/go-matcha-ceremonial-set?variant=42711377969263)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_a17e629f-46e3-4c46-9a02-8c222f756441.png?v=1774466064
-    Price: $72.25 USD
+    Price: $72.00 USD
   - [Matt Blue](https://blenditlb.com/products/go-matcha-ceremonial-set?variant=43971107651695)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_3849452a-f025-4345-8443-0d7f0670ad56.jpg?v=1774466064
-    Price: $72.25 USD
+    Price: $72.00 USD
 - [Matcha Starter Kit, Bamboo Whisk, Scoop & Whisk Holder](https://blenditlb.com/products/go-matcha-mini-set): Start your matcha journey the authentic way with our Matcha Mini Set! 🍵 This elegant 3-piece kit includes everything you need to brew, whisk, and  - Blendit
-  Updated: 2026-11-21T13:38:46Z
+  Updated: 2026-11-26T07:20:50Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
@@ -244,7 +258,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_407d1c20-d51c-4a01-ba1c-c8b7824729f6.png?v=1778252048
     Price: $24.65 USD
 - [Bamboo Matcha Scoop (Chashaku), Purple Bamboo](https://blenditlb.com/products/bamboo-spoon): Bamboo Matcha Scoop (Chashaku) – Traditional Purple Bamboo Tea Scoop for Matcha Powder Why You’ll Love It: - 🌿 Made from premium bamboo - 💜 Now  - Blendit
-  Updated: 2026-11-21T13:38:46Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
@@ -258,7 +272,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_1f2a163d-7abd-4eed-b0f4-1941623a5deb.jpg?v=1751792553
     Price: $5.00 USD
 - [Bamboo Matcha Whisk (Chasen), Handcrafted with 80 Tines](https://blenditlb.com/products/bamboo-whisk): Perfect your matcha technique with our authentic Bamboo Whisk (Chasen), handcrafted from a single piece of premium bamboo 🎋. This must-have tool is  - Blendit
-  Updated: 2026-11-21T13:38:41Z
+  Updated: 2026-11-23T08:31:11Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
@@ -272,14 +286,14 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_be324d97-5d50-413c-8202-6b62b90053b5.jpg?v=1751792578
     Price: $14.99 USD
 - [Double-Wall Glass Matcha Tumbler, Bamboo Lid & Glass Straw](https://blenditlb.com/products/matcha-shaker-cup): Sip sustainably with our  Matcha Shaker, featuring a natural bamboo lid and glass straw. Perfect for enjoying smooth, frothy matcha on the go. 🥤  - Blendit
-  Updated: 2026-11-21T13:38:45Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Eco friendly
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_f686e4a6-f0e2-4c85-a28f-248c1ecc304a.png?v=1787150229
   Price: $13.59 USD
 - [Umami Organic Kagoshima Matcha Powder | Blendit Lebanon](https://blenditlb.com/products/umami-organic-matcha-sourced-directly-from-japan-30gr): Shop Umami, Blendit's exclusive organic Japanese matcha from Kagoshima. First spring harvest, rich umami, beautiful aroma and low bitterness. Lebanon delivery.
-  Updated: 2026-11-21T16:17:41Z
+  Updated: 2026-11-27T16:00:40Z
   Vendor: Blendit
   Product Type: Matcha
   Availability: Available
@@ -293,21 +307,21 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/Blendit_umami_kraft_pouch.png?v=1794760281
     Price: $55.25 USD
 - [Ceramic Matcha Storage Jar, 20–25g with Screw Top](https://blenditlb.com/products/ceramic-matcha-storage-jar): Keep your premium matcha fresh and flavorful with this elegant ceramic storage jar. Featuring a delicate leaf-textured design and a golden airtight  - Blendit
-  Updated: 2026-11-21T13:38:40Z
+  Updated: 2026-11-29T18:30:05Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/8e2ef94e-1dfb-4745-b5e6-2cc94724b586_09ddc8e1-2e57-48ab-aea9-c6843d26b35b.png?v=1787120501
-  Price: $16.99 USD
+  Price: $17.99 USD
 - [Electric Milk & Matcha Foamer, Handheld Battery Whisk](https://blenditlb.com/products/electric-milk-matcha-foamer-handheld-battery-powered-whisk-create-smooth-frothy-perfection-in-seconds): This handheld electric milk and matcha foamer is a must-have for anyone who loves creamy beverages like matcha lattes, cappuccinos, and protein  - Blendit
-  Updated: 2026-11-21T13:38:41Z
+  Updated: 2026-11-24T08:47:35Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_d3bae8c2-4be3-43aa-8547-5f3459e7f892.jpg?v=1751792701
-  Price: $14.99 USD
+  Price: $15.99 USD
 - [Matcha Bowl for Whisking, Traditional or Modern Style](https://blenditlb.com/products/limited-edition-japanese-porcelain-matcha-bowl-matte-black-500ml-traditional-chawan-for-tea-ceremony): Enhance your matcha ritual with this matte black ceramic bowl, combining tradition with modern style. Product Highlights: Matte black finish for a  - Blendit
-  Updated: 2026-11-21T13:38:40Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
@@ -321,7 +335,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_81554979-a283-4a85-b824-8d43af763f29.jpg?v=1771124345
     Price: $15.99 USD
 - [Matcha Set, 500ml Spout Bowl & Purple Bamboo Tools, 5-Piece](https://blenditlb.com/products/limited-edition-5-piece-japanese-matcha-set-porcelain-spout-bowl-purple-bamboo-whisk-scoop-sifter-holder-600ml): Experience the complete matcha ritual with this Limited Edition 5-Piece Matcha Set, designed for quality, style, and great value. ✨ 5 Premium Tools  - Blendit
-  Updated: 2026-11-21T16:17:39Z
+  Updated: 2026-11-26T13:22:55Z
   Vendor: Blendit
   Product Type: Matcha set
   Availability: Available
@@ -339,14 +353,14 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_d22d929a-a5a6-4986-b094-cfe8a6f1adca.png?v=1787144830
     Price: $58.65 USD
 - [Hand-Painted Floral Ceramic Mug — 500ml](https://blenditlb.com/products/hand-painted-floral-ceramic-mug-500ml): A charming everyday mug or a thoughtful gift. Why You'll Love It Perfect for coffee, tea, lattes, cappuccinos & hot chocolate Large 500ml capacity for bigger drinks Comfortable, easy-grip handle Heat-resistant and durable ceramic build Ideal for home, office, and gifting Easy to clean and maintain Perfect For Daily morning coffee or tea Work-from-home desk mug Gifts for birthdays, housewarming, holidays Aesthetic kitchen or café décor Design & Material Premium ceramic mug with hand-painted floral pattern Smooth glaze finish for a clean, glossy look Size & Dimensions Height: 10 cm / 3.94 in Capacity: 500 ml (large size)
-  Updated: 2026-11-21T13:38:45Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Eco friendly
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/ChatGPT-Image_Nov_7_2025_04_47_25_AM.png?v=1763846900
   Price: $14.99 USD
 - [Matcha Sifter, Gold Stainless Steel Fine Mesh, 6.5cm](https://blenditlb.com/products/premium-matcha-sifter): Sift matcha with this gold stainless steel fine-mesh matcha sifter, featuring a 6.5cm mesh diameter and a 17.3cm handle.Elegant gold stainless-steel fine mesh strainer, perfect for tea, baking, and everyday kitchen use. Durable, rust-proof, and easy to clean. Size S (6.5 cm). Key Features Premium stainless-steel fine mesh for smooth straining and sifting Luxurious gold finish adds elegance to any kitchen Compact Size S – ideal for tea, coffee, spices, and baking tasks 17.3 cm long handle for safe, comfortable grip 6.5 cm mesh diameter fits perfectly over mugs and small bowls Rust-resistant, heat-resistant, and built for daily use Lightweight design with hanging hole for easy storage Dishwasher-safe and easy to rinse clean Perfect For Loose-leaf tea & herbal infusions Dusting powdered sugar or cocoa Sifting flour and baking prep Filtering sauces, juices & broths Baristas, home cooks & bakers Materials & Size Material: Stainless steel Finish: Polished gold Size: S Total Length: 17.3 cm / 6.81 in Mesh Diameter: 6.5 cm / 2.56 in
-  Updated: 2026-11-21T21:37:03Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
@@ -360,14 +374,14 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_b24267fb-c675-493e-8417-c24a19b35413.webp?v=1751792707
     Price: $9.99 USD
 - [Portable Ceramic Gongfu Tea Set with Travel Case](https://blenditlb.com/products/luxury-portable-gongfu-tea-set): An elegant Gongfu-style tea set designed for travel, gifting, and refined tea moments What's included 1 × Ceramic Teapot with ceramic lid 1 × Tea canister / storage jar 3 × Matching ceramic tea cups 1 × Premium leather-style travel case Enjoy an authentic tea experience anywhere with this beautifully crafted portable ceramic tea set. Featuring traditional Chinese gongfu-style design, rich blue ceramics with gold detailing, and a premium leather travel case — this set brings luxury and ritual to every brew. Premium Ceramic Craftsmanship High-quality heat-resistant ceramic Elegant deep-blue glaze with gold patterned detailing Smooth, durable finish that enhances aroma and flavor Portable & Travel-Ready Compact, protective carrying case with zipper Perfect for picnics, work, road trips, office, and travel Anti-shock foam interior keeps pieces safe Authentic Gongfu Tea Experience Designed for loose-leaf tea, herbal blends, oolong, green tea, black tea Small cup style enhances tasting notes and aroma Ideal for mindful, slow, traditional brewing Perfect Gift Choice Luxury presentation Ideal for tea lovers, collectors, housewarming, birthdays, and holidays Suitable for men, women, and anyone who appreciates beautiful craftsmanship Material Material: Ceramic + wood accents Case Material: Leather-style PU with zipper Heat-resistant ceramic Hand-painted style pattern
-  Updated: 2026-11-21T13:38:45Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Limited edition
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/ChatGPT-Image_Nov_7_2025_06_10_17_AM.png?v=1763888322
   Price: $50.15 USD
 - [Matcha Set, 380ml Ceramic Bowl & Bamboo Tools, 5-Piece](https://blenditlb.com/products/handcrafted-premium-matcha-set): Everything you need to prepare authentic Japanese matcha at home. What’s Included 380 ml Ceramic Matcha Bowl (Chawan) – Perfectly shaped for whisking; choose your color Traditional Bamboo Whisk (Chasen) Whisk Holder (Color-Matched) Bamboo Scoop (Chashaku) Fine Mesh Matcha Sifter (Gold Color) Why You’ll Love It Authentic tools for traditional matcha preparation Super beginner-friendly and easy to use High-quality materials: bamboo + durable ceramic Stunning design, perfect for gifting Available Colors Red Bowl – Bright classic finish with a vibrant patterned interior Dark green Bowl – Deep modern tone with the same colorful patterned interior Bring beauty, calm, and ritual into every cup—choose your bowl color and start whisking your perfect matcha.
-  Updated: 2026-11-21T16:17:41Z
+  Updated: 2026-11-26T17:39:40Z
   Vendor: Blendit
   Product Type: Matcha set
   Availability: Available
@@ -375,13 +389,13 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
   - [Red](https://blenditlb.com/products/handcrafted-premium-matcha-set?variant=43911996964975)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_b0e72ee1-95fd-460a-ab9e-84f3a872514b.png?v=1787149161
-    Price: $42.50 USD
+    Price: $37.99 USD
   - [Green](https://blenditlb.com/products/handcrafted-premium-matcha-set?variant=43911996997743)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_9e07ce0f-4d02-437b-8f79-95eb9fe55426.png?v=1787149161
-    Price: $42.50 USD
+    Price: $37.99 USD
 - [500ml Portable Blender Bundle with Accessories | Blendit](https://blenditlb.com/products/500ml-portable-juice-blender-rechargeable-smoothie-bottle-by-blendit): Shop the Blendit 500ml rechargeable portable blender bundle with sleeve, glass straws, bamboo cleaning brush and recipe booklet. Includes a 1-year warranty.
-  Updated: 2026-11-21T19:24:22Z
+  Updated: 2026-11-22T15:16:46Z
   Vendor: Blendit
   Product Type: Portable blender
   Availability: Available
@@ -399,7 +413,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/bundle.png?v=1784445396
     Price: $59.49 USD
 - [Matcha Set, Hand-Painted 500ml Bowl & Natural Bamboo Tools](https://blenditlb.com/products/⭐-exclusive-5-piece-japanese-matcha-set-limited-edition-550ml-copy): Experience the complete matcha ritual with this Limited Edition 5-Piece Matcha Set, designed for quality, style, and great value. ✨ 5 Premium Tools  - Blendit
-  Updated: 2026-11-21T16:17:41Z
+  Updated: 2026-11-27T01:23:25Z
   Vendor: Blendit
   Product Type: Matcha set
   Availability: Available
@@ -413,7 +427,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_9f4f0150-f86c-4176-9ddd-e3ada018e3eb.jpg?v=1787122964
     Price: $50.15 USD
 - [Gift Wrapping with Handwritten Note](https://blenditlb.com/products/gift-wrapping): Add a personal finishing touch to your gift with gift wrapping and a handwritten note.
-  Updated: 2026-11-21T21:37:00Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: 
   Availability: Available
@@ -427,7 +441,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_61950ab3-e943-4cbc-95a1-b82fbede221b.png?v=1787315577
     Price: $7.00 USD
 - [Matcha Whisk Holder — Keep Your Chasen in Shape](https://blenditlb.com/products/matcha-whisk-holder-keep-your-chasen-in-shape): WHISK CARE ESSENTIAL ✨ Keep your bamboo whisk in perfect shape. A whisk holder helps your bamboo whisk dry properly while maintaining its natural curved shape after every use. ✔ Maintains whisk shape ✔ Supports proper drying ✔ Extends whisk lifespan ✔ Clean, aesthetic setup
-  Updated: 2026-11-21T13:38:40Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
@@ -453,7 +467,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_01b783db-fdf2-4e10-8313-3f3ebc60c6ea.png?v=1778235356
     Price: $12.00 USD
 - [Try Me Matcha Bundle — Tumbler + 5g Sample](https://blenditlb.com/products/try-me-matcha-set-tumbler-5g-sample): Curious about matcha but not ready to commit to a full tin yet? The Matcha Discovery Tumbler Set is made for your first sip. This beginner-friendly bundle includes our double-wall glass tumbler and a 5g Japanese matcha sample, so you can try Blendit matcha in a beautiful, practical way without feeling overwhelmed. Perfect for iced matcha, matcha lattes, smoothies, and everyday wellness drinks — this is the easiest way to start your matcha ritual.
-  Updated: 2026-11-21T13:38:39Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: Matcha Starter Set
   Availability: Available
@@ -471,7 +485,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/both.png?v=1781360278
     Price: $21.25 USD
 - [Ceramic Matcha Bowl, 500ml Modern Ribbed Design](https://blenditlb.com/products/matcha-bowl-modern-ritual-edition): 500ml ceramic matcha bowl designed for smooth whisking, better foam, and a more elevated daily ritual. Its modern ribbed texture and minimal finish make it perfect for both traditional matcha and iced matcha creations. Product Details Capacity: 500ml Material: Ceramic Style: Modern ribbed design Suitable for: Matcha, lattes, tea rituals & daily use Why You’ll Love It Whether you prefer a clean minimal ritual or a cozy everyday matcha moment, this bowl gives you enough space to whisk properly and enjoy a smoother preparation experience.
-  Updated: 2026-11-21T13:38:45Z
+  Updated: 2026-11-23T08:31:11Z
   Vendor: Blendit
   Product Type: Matcha accessory
   Availability: Available
@@ -493,7 +507,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
     Image: https://cdn.shopify.com/s/files/1/0581/0238/2703/files/rn-image_picker_lib_temp_4acccd14-ccb7-4ce4-9208-f44ec788eaa3.jpg?v=1778765707
     Price: $17.99 USD
 - [Gold Matcha Scoop – 1g Stainless Steel | Blendit](https://blenditlb.com/products/products-gold-matcha-scoop-1g): Measure matcha easily with the Blendit Gold Matcha Scoop. A reusable 1g stainless steel scoop with a gold-plated finish and signature Blendit engraving.
-  Updated: 2026-11-21T21:36:58Z
+  Updated: 2026-11-23T08:31:10Z
   Vendor: Blendit
   Product Type: 
   Availability: Available
@@ -503,50 +517,50 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
 ## Collections
 
 - [Portable Blenders | Rechargeable 350ml & 500ml](https://blenditlb.com/collections/portable-blenders): Compare Blendit 350ml and 500ml portable blenders for smoothies, protein shakes and frozen fruit. Includes a 1-year warranty and customer support.
-  Updated: 2026-11-21T12:04:26Z
+  Updated: 2026-11-29T12:05:59Z
   Total Products: 3
 - [Premium Organic Ceremonial Matcha | GoMatcha & Umami](https://blenditlb.com/collections/matcha): Shop  organic Japanese matcha in Lebanon. Choose smooth GoMatcha from Uji or rich Umami from Kagoshima. Freshness-protected packaging and Lebanon delivery.
-  Updated: 2026-11-21T12:04:26Z
+  Updated: 2026-11-27T12:05:12Z
   Total Products: 3
 - [Matcha Sets and Tools](https://blenditlb.com/collections/go-matcha-accessories-and-sets): Shop Japanese matcha sets, bamboo whisks, bowls, scoops and preparation tools from Blendit. Thoughtful kits for beginners, gifts and daily matcha rituals.
-  Updated: 2026-11-15T21:51:39Z
+  Updated: 2026-11-29T18:30:06Z
   Total Products: 17
 - [Offers & Bundles](https://blenditlb.com/collections/holiday-): Get more for less. Take advantage of exclusive discounts, value bundles, and seasonal deals on your favorite Blendit essentials. These are perfect for  - Blendit
-  Updated: 2026-11-15T21:56:06Z
+  Updated: 2026-11-29T12:05:59Z
   Total Products: 5
-- [Eco Essentials](https://blenditlb.com/collections/🌱eco-friendly-picks): Sustainable living starts here. Shop consciously with our curated range of eco-friendly products, including reusable straws, natural cleaning brushes,  - Blendit
-  Updated: 2026-11-15T21:54:50Z
+- [Eco Essentials](https://blenditlb.com/collections/🌱eco-friendly-picks): Shop reusable straws, glass tumblers, stainless steel mugs, blender sleeves and cleaning brushes in Lebanon. Complete your daily ritual with Blendit.
+  Updated: 2026-11-25T14:20:19Z
   Total Products: 6
 - [Gift Sets](https://blenditlb.com/collections/🎁gift-ideas): Wellness gifts made simple. Explore a handpicked selection of gift-worthy items for every occasion from matcha kits to stylish blenders and bundles.  - Blendit
-  Updated: 2026-11-21T12:04:26Z
+  Updated: 2026-11-29T12:05:59Z
   Total Products: 19
 - [Best Sellers](https://blenditlb.com/collections/customer-favorities): Shop Blendit customer favourites, including organic Japanese matcha, portable blenders, matcha sets, drinkware and thoughtful wellness gifts.
-  Updated: 2026-11-21T12:04:26Z
+  Updated: 2026-11-29T12:05:59Z
   Total Products: 12
 - [Matcha Tools & Accessories](https://blenditlb.com/collections/matcha-tools-accessories): MATCHA TOOLS ✨ Build your perfect matcha ritual. From smoother texture to better foam, these tools help you prepare matcha the right way — whether you love the traditional ritual or a modern iced matcha routine. ✔ Smooth texture ✔ Better foam ✔ Beginner-friendly ✔ Traditional & modern options RITUAL ESSENTIALS 🌿 Start with the tools that make the biggest difference. These are the core tools for smoother texture, better foam, and a more balanced matcha taste. ✔ Sifter for smooth texture ✔ Whisk for natural foam ✔ Scoop for consistency ✔ Bowl for better whisking
-  Updated: 2026-11-15T21:50:33Z
+  Updated: 2026-11-29T18:30:06Z
   Total Products: 11
 - [All Matcha](https://blenditlb.com/collections/all-matcha): Explore Japanese matcha powder, gift-ready matcha sets, bowls, bamboo whisks and tools. Build your daily ritual with Blendit. Delivery across Lebanon.
-  Updated: 2026-11-21T12:04:26Z
+  Updated: 2026-11-29T18:30:06Z
   Total Products: 19
 - [Blender Tools & Accessories](https://blenditlb.com/collections/blender-accessories): Shop Blendit portable blender accessories, care tools and essentials for selected 350ml and 500ml models..
-  Updated: 2026-11-15T21:54:16Z
+  Updated: 2026-11-25T03:08:15Z
   Total Products: 4
 - [Drinkware](https://blenditlb.com/collections/drinkware)
   Updated: 2026-11-15T21:54:50Z
   Total Products: 6
 - [All Products](https://blenditlb.com/collections/all-products): Explore Blendit’s full collection of organic Japanese matcha, portable blenders, matcha sets, drinkware, gifts and wellness essentials. Shop online.
-  Updated: 2026-11-21T12:04:26Z
+  Updated: 2026-11-29T18:30:06Z
   Total Products: 29
 - [Matcha sets and Tools](https://blenditlb.com/collections/matcha-sets-and-tools): Shop Japanese matcha sets, bamboo whisks, bowls, scoops and preparation tools from Blendit. Thoughtful kits for beginners, gifts and daily matcha rituals.
-  Updated: 2026-11-15T21:51:39Z
+  Updated: 2026-11-29T18:30:06Z
   Total Products: 16
 - [[Shipping] Free delivery](https://blenditlb.com/collections/shipping-82485280879)
-  Updated: 2026-10-23T16:25:18Z
+  Updated: 2026-11-22T08:30:53Z
   Total Products: 1
 - [[Shipping] General profile](https://blenditlb.com/collections/shipping-81091395695)
-  Updated: 2026-11-21T12:04:26Z
-  Total Products: 31
+  Updated: 2026-11-29T18:30:06Z
+  Total Products: 32
 
 ## Blogs
 
@@ -840,7 +854,7 @@ Blendit specializes in premium Japanese matcha, matcha tools, and portable blend
 ## Policies
 
 - [Privacy Policy](https://blenditlb.com/policies/privacy-policy)
-  Updated: 2026-05-05T17:14:20Z
+  Updated: 2026-11-28T17:35:10Z
 - [Shipping Policy](https://blenditlb.com/policies/shipping-policy)
   Updated: 2026-11-15T10:28:39Z
 - [Refund Policy](https://blenditlb.com/policies/refund-policy)
