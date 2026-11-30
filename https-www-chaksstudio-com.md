@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-05-02T16:18:26Z
 - Contact Email: info@chaksstudio.com
-- Updated At: 2026-11-22T00:20:44.076Z
+- Updated At: 2026-11-30T00:20:21.626Z
 
 ## Products
 
@@ -176,7 +176,7 @@
     Availability: Available
     Price: ₹2,999.00 INR
 - [Noor White Kantha Shirt Women – Handmade | CHAKS](https://www.chaksstudio.com/products/noor-white-shirt-women): White cotton-linen shirt with subtle Kantha hand stitches. Handmade in Bengal — understated elegance for everyday wear.
-  Updated: 2026-10-31T06:37:23Z
+  Updated: 2026-11-27T15:54:05Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -275,7 +275,7 @@
     Availability: Available
     Price: ₹1,799.00 INR
 - [MANIK - MEN'S KANTHA EMBROIDERED SHIRT](https://www.chaksstudio.com/products/manik-mens-kantha-embroidered-shirt): Introducing Manik - Men's, a handcrafted black cotton shirt featuring intricate Kantha embroidery inspired by the pomegranate. Delicate vines, blossoming buds and split-open fruits come together in vibrant shades of ruby red, olive green, orange and white, creating a striking contrast against the deep black fabric. Made by artisans in Bengal.
-  Updated: 2026-11-06T05:54:46Z
+  Updated: 2026-11-28T11:53:28Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -308,7 +308,7 @@
     Availability: Available
     Price: ₹4,500.00 INR
 - [MANIK - WOMEN'S KANTHA EMBROIDERED SHIRT](https://www.chaksstudio.com/products/manik-womens-kantha-embroidered-shirt): Introducing Manik - Women's, a handcrafted black cotton shirt featuring intricate Kantha embroidery inspired by the pomegranate. Delicate vines, blossoming buds and split-open fruits come together in vibrant shades of ruby red, olive green, orange and white, creating a striking contrast against the deep black fabric. Made by artisans in Bengal.
-  Updated: 2026-11-06T07:17:48Z
+  Updated: 2026-11-28T11:55:58Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -341,7 +341,7 @@
     Availability: Available
     Price: ₹4,500.00 INR
 - [GULNAR SHIRT - WOMEN](https://www.chaksstudio.com/products/gulnar-shirt-women): Gulnar is a relaxed camp-collar shirt in deep red, finished with hand-stitched Kantha embroidery in white thread. Pomegranate vines wind across the shoulders and down the front, with blossoms and fruits drawn in fine running stitches by artisans in West Bengal. The fabric has a subtle woven texture that gives the red depth, and tonal buttons run down the placket to keep the look clean. It has short sleeves and an easy, straight fit that falls loose through the body.
-  Updated: 2026-11-21T19:28:32Z
+  Updated: 2026-11-28T11:48:09Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -419,6 +419,10 @@
     Updated: 2026-11-18T04:32:10Z
     Author: Tapita
     Tags: Artisan Fashion, Handcrafted Cotton Shirts, Handmade Apparel, Sustainable Fashion, Unique Clothing
+  - [A Thoughtful Christmas Gift for Her: The Embroidered Shirt She’ll Wear Beyond New Year](https://www.chaksstudio.com/blogs/news/a-thoughtful-christmas-gift-for-her-choosing-an-embroidered-shirt-she-ll-wear-beyond-new-year): A Thoughtful Christmas Gift for Her: The Embroidered Shirt She’ll Wear Beyond New Year
+    Updated: 2026-11-28T03:30:01Z
+    Author: CHAKS STUDIO
+    Tags: Christmas gifts, embroidered shirts, thoughtful gifting, timeless style, women’s fashion
 
 ## Store Pages
 
