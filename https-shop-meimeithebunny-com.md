@@ -6,64 +6,82 @@
 - Timezone: America/Chicago
 - Created At: 2025-02-24T16:47:37Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-23T00:33:23.230Z
+- Updated At: 2026-11-30T00:36:59.733Z
 
 ## Products
 
 - [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-the-bunny): Little bunny, big heart. Limit 2 per customer. Materials Mei Mei measures 10" tall. She is crafted using polyester fiber, her sweater is knitted with acrylic and she is cocooned in a linen cotton bag, designed to keep her safe from the elements. Impact $1 from every Mei Mei the Bunny plushie sold will benefit The Laufey Foundation's mission to expand access to youth music and orchestral programs with grants, instrument donations, and educational resources to foster the next generation of musicians Safety Mei Mei is non-toxic and CPSIA-compliant. Mei Mei was rigorously tested to ensure she is safe to be in your home. Mei Mei is intended as a collectible novelty item and is not intended as a toy. Please follow Mei Mei care instructions. Care Mei Mei will be a bit tired after a long journey to you! Make sure you give her a little fluff and some hugs to make her feel at home. Give her a tour of her new space – Mei Mei loves to explore new places! Please don't put Mei Mei in the washing machine. Hand-washing in cool water and air-drying is the way to go if you happen to spill on her or drop her in a puddle!
-  Updated: 2026-11-22T19:21:36Z
+  Updated: 2026-11-29T23:53:46Z
   Price: $45.00 USD
 - [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-the-bunny-bag-charm): Littler bunny, same big heart. Materials The Mei Mei bag charm measures 5" tall. She is crafted using polyester fiber and her sweater is knitted with acrylic. A silver charm featuring Mei Mei's pet Beethoven is attached to the keychain hardware. Impact $1 from every Mei Mei the Bunny bag charm sold will benefit The Laufey Foundation's mission to expand access to youth music and orchestral programs with grants, instrument donations, and educational resources to foster the next generation of musicians
-  Updated: 2026-11-22T19:39:16Z
+  Updated: 2026-11-29T21:23:06Z
   Price: $35.00 USD
 - [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-cardigan-grey): I've loved you from the start 💙 Match your Mei Mei! Please note, this cardigan is bunny-sized! Mei Mei the Bunny sold separately! Materials This Mei Mei cardigan is made of acrylic and comes in grey.
-  Updated: 2026-11-16T17:51:47Z
+  Updated: 2026-11-27T20:31:39Z
   Price: $20.00 USD
 - [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-the-bunny-bag-charm-grey-cardigan): Littler bunny, same big heart. Limit 2 per customer. Materials The Mei Mei bag charm measures 5" tall. She is crafted using polyester fiber and her sweater is knitted with acrylic. A silver charm featuring Mei Mei's pet Beethoven is attached to the keychain hardware. Impact $1 from every Mei Mei the Bunny bag charm sold will benefit The Laufey Foundation's mission to expand access to youth music and orchestral programs with grants, instrument donations, and educational resources to foster the next generation of musicians
-  Updated: 2026-11-20T16:22:07Z
+  Updated: 2026-11-27T17:13:58Z
   Price: $35.00 USD
 - [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/the-conducktor-bag-charm): In perfect harmony 🎼 Meet the Conducktor, one of the featured players in Mei Mei the Bunny! Limit 2 per customer. Materials The Conducktor bag charm measures 5" tall. She is crafted using polyester fiber and her bowtie is made with felt. A silver charm featuring Mei Mei is attached to the keychain hardware. Impact $1 from every Conducktor bag charm sold will benefit The Laufey Foundation's mission to expand access to youth music and orchestral programs with grants, instrument donations, and educational resources to foster the next generation of musicians
-  Updated: 2026-11-22T15:44:27Z
+  Updated: 2026-11-29T22:34:12Z
   Price: $35.00 USD
-- [Mei Mei The Bunny - Hardcover Book + Violin Bookmark](https://shop.meimeithebunny.com/products/mei-mei-the-bunny-hardcover-book-violin-bookmark): Mei Mei is a little bunny with a big dream. She wants to make the world happy with her music! Her first recital at the H’Opera House is approaching, and she’s been practicing harder than any bunny ever has. But the butterflies in her stomach flit and flutter.When Mei Mei plays the wrong note in front of everyone, will she be able to find the melody to make it right? This version of the book comes with an exclusive Mei Mei violin paper bookmark. Please note: this book is not autographed by Laufey. Release Date: April 21, 2026 Impact $1 from every Conducktor bag charm sold will benefit The Laufey Foundation's mission to expand access to youth music and orchestral programs with grants, instrument donations, and educational resources to foster the next generation of musicians
-  Updated: 2026-11-20T20:32:46Z
+- [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-strawberry-tee): It's Lauver Girl season all year round! Match Your Mei Mei 🍓 Please note, this t-shirt is bunny-sized! Mei Mei the Bunny sold separately! Materials This Mei Mei tee is made from a polyester blend and comes in white.
+  Updated: 2026-11-29T18:29:23Z
+  Price: $12.00 USD
+- [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-the-bunny-hardcover-book-autographed): Mei Mei is a little bunny with a big dream. She wants to make the world happy with her music! Her first recital at the H’Opera House is approaching, and she’s been practicing harder than any bunny ever has. But the butterflies in her stomach flit and flutter.When Mei Mei plays the wrong note in front of everyone, will she be able to find the melody to make it right? This edition contains a signed Laufey bookplate as well as an exclusive Mei Mei paw print stamp. Release Date: April 21, 2026
+  Updated: 2026-11-29T18:29:26Z
   Price: $25.00 USD
+- [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-favorite-rapper-tee): Mei Mei is MY favorite rapper 🎶 Match Your Mei Mei Please note, this t-shirt is bunny-sized! Mei Mei the Bunny sold separately! Materials This Mei Mei tee is made from a polyester blend and comes in yellow.
+  Updated: 2026-11-29T00:00:26Z
+  Price: $12.00 USD
+- [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-real-bunnies-tee-green): Only the realest bunnies! 🎶 Match Your Mei Mei Please note, this t-shirt is bunny-sized! Mei Mei the Bunny sold separately! Materials This Mei Mei tee is made from a polyester blend and comes in green.
+  Updated: 2026-11-29T00:00:21Z
+  Price: $12.00 USD
+- [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-clothing-rack): A girl needs somewhere to keep her clothes! Please note: 6 hangers included, clothing must be purchased separately. Light assembly is required, screwdriver is provided. Materials This Mei Mei Clothing Rack is made from wood and comes with 6 screws.
+  Updated: 2026-11-27T15:21:37Z
+  Price: $40.00 USD
+- [Mei Mei the Bunny | Official Online Store](https://shop.meimeithebunny.com/products/mei-mei-ear-bows): Bunnies need bows too 🎀 Please note, these ear bows are bunny-sized! Mei Mei the Bunny sold separately! Materials These Mei Mei Ear Bows feature an elastic band and the Mei Mei logo.
+  Updated: 2026-11-29T22:25:17Z
+  Price: $12.00 USD
 
 ## Collections
 
 - [Home page](https://shop.meimeithebunny.com/collections/frontpage)
-  Updated: 2026-11-22T12:24:26Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 24
 - [Recommended products (Seguno)](https://shop.meimeithebunny.com/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-11-22T12:24:26Z
-  Total Products: 29
+  Updated: 2026-11-29T12:31:18Z
+  Total Products: 24
 - [Mei Mei Bundles](https://shop.meimeithebunny.com/collections/mei-mei-bundles)
-  Updated: 2026-09-03T15:11:36Z
+  Updated: 2026-11-24T16:58:29Z
   Total Products: 7
 - [Lauver Girl Season](https://shop.meimeithebunny.com/collections/lauver-girl-season)
-  Updated: 2026-11-22T12:24:26Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 7
 - [Bag Charms](https://shop.meimeithebunny.com/collections/bag-charms): Mei Mei bag charms available in navy and gray sweaters. Perfect accessory for any bag to tote around and bring your Mei Mei anywhere.
-  Updated: 2026-11-22T12:24:26Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 7
 - [Apparel](https://shop.meimeithebunny.com/collections/apparel): Dress your Mei Mei to match you and the season with the perfect sized tees and sweaters!
-  Updated: 2026-11-18T20:34:52Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 12
 - [EG All Products - DO NOT EDIT](https://shop.meimeithebunny.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu’elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-11-22T12:24:26Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 30
 - [Mei Mei The Bunny Book](https://shop.meimeithebunny.com/collections/mei-mei-the-bunny-book)
-  Updated: 2026-11-21T12:25:18Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 4
 - [The Conducktor](https://shop.meimeithebunny.com/collections/the-conducktor)
-  Updated: 2026-11-22T12:24:26Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 2
 - [The Piccolo Collection](https://shop.meimeithebunny.com/collections/the-piccolo-collection)
   Updated: 2026-11-18T20:34:52Z
   Total Products: 2
 - [Mei Mei Tees](https://shop.meimeithebunny.com/collections/mei-mei-tees)
-  Updated: 2026-11-19T22:49:13Z
+  Updated: 2026-11-29T12:31:18Z
   Total Products: 7
+- [New Arrivals](https://shop.meimeithebunny.com/collections/new-arrivals)
+  Updated: 2026-11-29T12:31:18Z
+  Total Products: 3
 
 ## Store Pages
 
