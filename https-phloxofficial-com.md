@@ -6,7 +6,7 @@
 - Timezone: Asia/Karachi
 - Created At: 2023-06-15T19:43:28Z
 - Contact Email: info@phloxpharma.com
-- Updated At: 2026-11-22T00:25:20.290Z
+- Updated At: 2026-11-30T00:26:49.675Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/a-leaf-syrup-3104482.png?v=1790336168
   Price: Rs 184.00 PKR
 - [Biozee: Biotin 5000 mcg & Zinc Tablets in Pakistan | Phlox](https://phloxofficial.com/products/biozee): Shop Biozee Biotin 5000 mcg & Zinc 15 mg tablets in Pakistan for hair fall control, stronger nails & skin health. 100% authentic DRAP-compliant formula with COD
-  Updated: 2026-11-10T23:27:49Z
+  Updated: 2026-11-23T05:51:06Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -33,7 +33,7 @@
   Price: Rs 2,040.00 PKR
 - [Cartilox Sachet – Daily Joint & Cartilage Support Supplement](https://phloxofficial.com/products/cartilox-sachet): Cartilox Sachet is a joint support supplement with Glucosamine, Collagen II, MSM,
  and Vitamin D3 to support joint flexibility, cartilage health,h and bone.
-  Updated: 2026-11-21T12:12:57Z
+  Updated: 2026-11-26T10:51:36Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -51,7 +51,7 @@
     Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/cartilox-sachet-3807916.png?v=1790336230
     Price: Rs 5,250.00 PKR
 - [Cartilox Joint Supplement Tablets in Pakistan | Phlox](https://phloxofficial.com/products/cartilox-tablets): Support knee comfort, cartilage repair & joint flexibility with Cartilox Tablets. Enriched with Glucosamine 500mg, Chondroitin, Collagen & Vitamin D3 in Pakistan.
-  Updated: 2026-11-21T13:20:58Z
+  Updated: 2026-11-29T20:31:16Z
   Vendor: Phlox
   Product Type: 
   Availability: Available
@@ -69,14 +69,14 @@
     Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/cartilox-tablets-advanced-support-for-strong-bones-flexible-joints-7327232.png?v=1793386748
     Price: Rs 5,250.00 PKR
 - [CVD Plus Syrup -  Best for Strong and Healthy Bones](https://phloxofficial.com/products/cvd-plus): Discover the power of Phlox Pharma's CVD Plus Syrup, a nutritional supplement packed with Calcium, Vitamin D3, Magnesium, Zinc, and Vitamin K2 for strong and healthy bones.
-  Updated: 2026-11-14T11:34:34Z
+  Updated: 2026-11-23T05:51:06Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/cvd-plus-syrup-2294865.png?v=1790336168
   Price: Rs 200.00 PKR
 - [CVD Plus: Calcium & Vitamin D3 Tablets in Pakistan | Phlox](https://phloxofficial.com/products/cvd-plus-tablets): Support strong bones & teeth with CVD Plus Tablets. Formulated with Calcium 800mg, Vitamin D3 200 IU, Magnesium 300mg & Zinc 10mg in Pakistan. Order with COD.
-  Updated: 2026-11-15T16:32:16Z
+  Updated: 2026-11-29T21:25:16Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -112,7 +112,7 @@
     Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/d-phlox-200000-iu-7919136.png?v=1790336233
     Price: Rs 1,836.00 PKR
 - [D-Phlox: Best Vitamin D3 5000 IU Tablets in Pakistan](https://phloxofficial.com/products/d-phlox-15-tablets): Overcome fatigue & low immunity with D-Phlox 5000 IU Vitamin D3 tablets. -grade cholecalciferol for bone strength. Order online with cash on delivery!
-  Updated: 2026-11-15T19:58:19Z
+  Updated: 2026-11-28T09:29:37Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -147,8 +147,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/deep-relief-cream-5837988.png?v=1790336231
     Price: Rs 1,890.00 PKR
-- [Deep Relief Spray: Fast-Acting Muscle & Joint Pain Relief](https://phloxofficial.com/products/deep-relief-spray): Buy Deep Relief Spray for instant muscle pain relief. Our fast-acting, non-greasy herbal formula soothes joint aches & stiffness. Perfect for gym & daily use.
-  Updated: 2026-11-09T14:18:55Z
+- [Deep Relief Spray: Fast Muscle & Joint Pain Relief in Pakistan | Phlox](https://phloxofficial.com/products/deep-relief-spray): Relieve sudden back pain, muscle stiffness & sports sprains with Deep Relief Spray in Pakistan. Fast-absorbing, deep-penetrating cooling formula. Order with COD.
+  Updated: 2026-11-26T19:03:55Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -172,15 +172,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/ferteon-m-best-male-vitality-tablets-in-pakistan-7252998.png?v=1790336168
   Price: Rs 1,850.00 PKR
-- [Gasgo Syrup | Sugar-Free Relief from Acidity & Indigestion](https://phloxofficial.com/products/gas-go): Phlox Pharma’s Gasgo Syrup offers quick, sugar-free relief from heartburn, indigestion, and bloating. Trusted, DRAP- digestive comfort.
-  Updated: 2026-11-15T19:58:17Z
+- [Gas-Go Syrup: Fast Gastric, Acidity & Bloating Relief in Pakistan](https://phloxofficial.com/products/gas-go): Get instant natural relief from gas, bloating, heartburn & hyperacidity with Gas-Go Syrup in Pakistan. Gentle herbal digestive formula. Buy online with COD.
+  Updated: 2026-11-26T19:49:59Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/gasgo-syrup-7605930.png?v=1790336232
   Price: Rs 144.00 PKR
 - [Grow Sure High Protein Nutritional Milk Powder for Kids & Adults | Phlox](https://phloxofficial.com/products/grow-sure): Boost daily energy, bone strength & growth with Grow Sure high-protein vanilla milk powder in Pakistan. Ideal for kids, teens & adults. Order online with COD.
-  Updated: 2026-11-16T05:12:08Z
+  Updated: 2026-11-24T23:11:15Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -200,8 +200,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/iropoly-f-syrup-6055537.png?v=1790336168
   Price: Rs 152.00 PKR
-- [IroPoly‑F Tablets | Anemia & Blood Support for All Ages](https://phloxofficial.com/products/iropoly-f-tablets): IroPoly‑F Tablets boost blood health, fight fatigue, and support energy. Contains iron, folic acid, B12 & C. Safe & DRAP- in Pakistan.
-  Updated: 2026-11-06T23:22:45Z
+- [Iropoly-F Tablets: Iron Polymaltose & Folic Acid in Pakistan | Phlox](https://phloxofficial.com/products/iropoly-f-tablets): Fight anemia, boost hemoglobin & energy with Iropoly-F Tablets in Pakistan. Gentle, non-constipating Iron Polymaltose Complex with Folic Acid. Order with COD.
+  Updated: 2026-11-26T19:53:49Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -239,8 +239,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/vitared-plus-syrup-7928787.png?v=1790336167
   Price: Rs 150.00 PKR
-- [Vitared Plus Tablets | Best Multivitamin and Mineral Supplement](https://phloxofficial.com/products/vitared-plus-tablets): Discover Phlox Pharma's Vitared Plus Tablets, a multivitamin supplement packed with essential nutrients to boost immunity, energy, and overall well-being.
-  Updated: 2026-11-15T09:20:06Z
+- [Vitared-Plus Tablets: Daily Multivitamin & Energy in Pakistan | Phlox](https://phloxofficial.com/products/vitared-plus-tablets): Overcome daily fatigue & boost immunity with Vitared-Plus Multivitamin Tablets in Pakistan. Complete formula with vital minerals & antioxidants. Order with COD.
+  Updated: 2026-11-26T21:19:12Z
   Vendor: Phlox Pharma
   Product Type: 
   Availability: Available
@@ -257,15 +257,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/vitared-plus-tablets-4664815.png?v=1790757547
     Price: Rs 1,835.00 PKR
-- [Buy 1 Get 1 Free: Biozee Daily Multivitamin & Immunity Booster | Phlox](https://phloxofficial.com/products/buy-1-get-1-free): Double the vitality, zero extra cost. Grab the Biozee Buy 1 Get 1 Free bundle for complete daily nutrition, natural energy, and immune defense. Limited stock
-  Updated: 2026-11-10T12:51:56Z
+- [Special Offer: Biozee Twin Value Pack Bundle | Phlox Official](https://phloxofficial.com/products/buy-1-get-1-free): Double the vitality, zero extra cost. Grab the Biozee Buy 1 Get 1 Free bundle for complete daily nutrition, natural energy, and immune defense. Limited stock
+  Updated: 2026-11-25T09:38:03Z
   Vendor: Phlox
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8131/9490/files/biozee-buy-1-get-1-free-8835096.jpg?v=1793965926
   Price: Rs 1,200.00 PKR
-- [Ferteon-M Buy 1 Get 1 Free | Men's Wellness | Phlox](https://phloxofficial.com/products/ferteon-m-buy-1-get-1-free): Get 2 Ferteon-M packs for the price of 1. Support men's vitality, stamina and reproductive wellness. Shop the Buy 1 Get 1 Free bundle at Phlox Pakistan.
-  Updated: 2026-11-07T05:09:56Z
+- [Special Offer: Ferteon-M Double Pack Bundle | Phlox Official](https://phloxofficial.com/products/ferteon-m-buy-1-get-1-free): Get 2 Ferteon-M packs for the price of 1. Support men's vitality, stamina and reproductive wellness. Shop the Buy 1 Get 1 Free bundle at Phlox Pakistan.
+  Updated: 2026-11-25T09:38:29Z
   Vendor: Phlox
   Product Type: 
   Availability: Available
@@ -275,37 +275,37 @@
 ## Collections
 
 - [Women's Health](https://phloxofficial.com/collections/womens-health): Shop DRAP- women’s health supplements online. Explore Phlox Pharma's range of prenatal vitamins, iron for anemia, biotin, and pH-balanced intimate washes.
-  Updated: 2026-11-15T12:11:14Z
+  Updated: 2026-11-26T09:19:06Z
   Total Products: 7
 - [Men’s Health](https://phloxofficial.com/collections/mens-health): Explore supplements for men’s vitality, immune support, and digestive ease formulated with quality ingredients and DRAP approval.
-  Updated: 2026-11-15T12:11:14Z
+  Updated: 2026-11-26T09:19:06Z
   Total Products: 3
 - [Digestive Health](https://phloxofficial.com/collections/digestive-health): Shop the best digestive health supplements and acidity relief syrups in Pakistan. Get natural relief from bloating, gas, and gastric issues. Fast delivery at Phlox!
-  Updated: 2026-11-16T12:09:05Z
+  Updated: 2026-11-26T07:49:53Z
   Total Products: 6
 - [Bone & Joint Health Supplements](https://phloxofficial.com/collections/bone-joint-health): Shop the best bone and joint health supplements in Pakistan. Our premium range includes Cartilox and CVD Plus for joint pain relief and bone strength.
-  Updated: 2026-11-20T12:09:45Z
+  Updated: 2026-11-29T12:12:13Z
   Total Products: 6
 - [Best Immune Support Supplements & Syrups in Pakistan](https://phloxofficial.com/collections/immune-support): Shop the best immune support supplements & immunity booster syrups in Pakistan. Natural, organic, and effective formulas for kids & adults. Order online at Phlox!
-  Updated: 2026-11-15T12:11:14Z
+  Updated: 2026-11-26T09:19:06Z
   Total Products: 8
 - [Pain Management Products](https://phloxofficial.com/collections/pain-management): Discover Phlox Pharma’s herbal pain relief line, including Deep Relief cream & spray for soothing comfort after activity. Safe, gentle, and DRAP-.
-  Updated: 2026-11-11T12:09:55Z
+  Updated: 2026-11-26T07:03:44Z
   Total Products: 2
 - [Featured Products](https://phloxofficial.com/collections/featured-products): Discover our most trusted supplements for immunity, bones, digestion, and daily wellness. DRAP- quality for a healthier lifestyle every day.
-  Updated: 2026-11-19T12:09:52Z
+  Updated: 2026-11-26T12:10:15Z
   Total Products: 6
 - [Best  Health & Wellness Supplements in Pakistan](https://phloxofficial.com/collections/latest-products): Discover the most trusted health and wellness supplements in Pakistan. From joint care to men’s vitality, shop our top-rated, best- products at Phlox
-  Updated: 2026-11-20T12:09:45Z
+  Updated: 2026-11-29T12:12:13Z
   Total Products: 7
 - [Shop All Nutraceutical Products](https://phloxofficial.com/collections/all-products): Discover top-quality nutraceutical supplements Pakistan with Phlox.  products supporting energy, joints, heart, and immune health for your wellness.
-  Updated: 2026-11-20T12:09:45Z
+  Updated: 2026-11-29T12:12:13Z
   Total Products: 29
 - [  Offers](https://phloxofficial.com/collections/-offers): Shop authentic health supplements, joint care formulas, and vitamins on .  genuine products from Phlox with  quality assurance.
-  Updated: 2026-11-16T12:09:05Z
+  Updated: 2026-11-29T12:12:13Z
   Total Products: 5
 - [[Shipping] General profile](https://phloxofficial.com/collections/shipping-105341157698)
-  Updated: 2026-11-20T12:09:45Z
+  Updated: 2026-11-29T12:12:13Z
   Total Products: 23
 - [[Shipping] Shipping](https://phloxofficial.com/collections/shipping-106866671938)
   Updated: 2026-10-23T16:06:29Z
@@ -647,7 +647,7 @@
     Author: Phlox Pharma
     Tags: best stomach syrup in pakistan, best syrup for stomach, gas syrup in pakistan, Stomach Syrup, syrup for gas and acidity
   - [Best Joint Supplements in Pakistan for Joint Pain & Stiffness](https://phloxofficial.com/blogs/news/best-joint-supplements-in-pakistan): Best Joint Supplements in Pakistan for Joint Pain & Stiffness
-    Updated: 2026-11-02T15:46:23Z
+    Updated: 2026-11-24T11:17:21Z
     Author: Phlox Pharma
     Tags: Best Tablets for Bones, Best Tablets for Bones and Joints, best vitamin D for bone and joint health, Cartilox tablets, Glucosamine Pakistan, Joint supplements in Pakistan, Knee pain supplements Pakistan, Tablet for strong bones and joints
 
