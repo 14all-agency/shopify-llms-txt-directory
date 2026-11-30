@@ -6,7 +6,7 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2025-10-26T14:52:41Z
 - Contact Email: illus.online@outlook.com
-- Updated At: 2026-11-23T00:28:57.931Z
+- Updated At: 2026-11-30T00:34:27.274Z
 
 ## Collections
 
@@ -30,8 +30,8 @@
   Updated: 2026-11-22T14:31:03Z
 - [Collections](https://illus.online/pages/our-collections)
   Updated: 2026-11-22T03:46:21Z
-- [Wholesale & Licensing](https://illus.online/pages/trade-licensing): Wholesale & Licensing Selected collections are available for: Wholesale Suitable for: ol {margin-bottom:0in;margin-top:0in;}ul {margin-bottom:0in;m...
-  Updated: 2026-11-22T14:16:15Z
+- [Wholesale & Licensing](https://illus.online/pages/trade-licensing)
+  Updated: 2026-11-25T07:31:39Z
 
 ## Policies
 
