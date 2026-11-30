@@ -6,7 +6,7 @@
 - Timezone: Australia/Melbourne
 - Created At: 2020-04-21T06:32:26Z
 - Contact Email: info@heaustralia.com.au
-- Updated At: 2026-11-22T00:31:18.705Z
+- Updated At: 2026-11-30T00:30:29.176Z
 
 ## Products
 
@@ -95,14 +95,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/BlessedByNatureHydratingMistToner120ml.png?v=1639112573
   Price: $14.89 AUD
 - [Hart & Soul All Natural Chicken & Corn Soup 400g](https://healthyessentialsaustralia.com.au/products/hart-soul-all-natural-chicken-corn-soup-in-pouch-400g): Order Hart & Soul All Natural Chicken & Corn Soup 400g. Gluten free, non-GMO & Australian-owned soup. Order online from Healthy Essentials Australia.
-  Updated: 2026-10-21T05:21:31Z
+  Updated: 2026-11-25T01:04:25Z
   Vendor: Hart & Soul
   Product Type: Food & Pantry - Soups
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Hart_Soul_All_Natural_Chicken_Corn_Soup_400g.png?v=1752648532
   Price: $5.75 AUD
 - [VEGO Hazelnut Chocolate Spread Crunchy 200g | Gluten Free](https://healthyessentialsaustralia.com.au/products/hazelnut-chocolate-spread-crunchy-6x200g-ve21): Buy VEGO Hazelnut Chocolate Spread Crunchy 200g. Vegan, gluten free & non-GMO nut butters. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:14:56Z
+  Updated: 2026-11-29T20:56:36Z
   Vendor: VEGO
   Product Type: Food & Pantry - Flavoured & Specialty Chocolate
   Availability: Available
@@ -403,7 +403,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Dr_Superfoods_Cherry_Bombs_Dark_Chocolate_125g.png?v=1752646441
   Price: $12.38 AUD
 - [Dr Superfoods Organic Dark Chocolate Raspberries 125g](https://healthyessentialsaustralia.com.au/products/dr-superfoods-organic-dark-chocolate-raspberries-125g): Discover Dr Superfoods Organic Dark Chocolate Raspberries 125g. Vegan & gluten free candy & chocolate. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:14:56Z
+  Updated: 2026-11-29T20:56:36Z
   Vendor: Dr Superfoods
   Product Type: Food & Pantry - Chocolate-Coated Fruit & Nuts
   Availability: Available
@@ -501,35 +501,35 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Byron_Bay_Cookies_GF_White_Choc_Macadamia_Cookie_Pouch_100g.png?v=1752640440
   Price: $6.00 AUD
 - [Byron Bay Cookies Gluten Free Triple Choc Fudge Cookie 60g](https://healthyessentialsaustralia.com.au/products/byron-bay-cookies-gf-triple-choc-fudge-cookie-60g): Discover Byron Bay Cookies Gluten Free Triple Choc Fudge Cookie 60g. Vegan & non-GMO cookies & sweet biscuits. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:14:56Z
+  Updated: 2026-11-25T01:17:25Z
   Vendor: Byron Bay Cookies
   Product Type: Food & Pantry - Cookies & Sweet Biscuits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/BBCGFTCFSWCookie.jpg?v=1659936869
   Price: $4.00 AUD
 - [Byron Bay Cookies Gluten Free White Choc Macadamia Cookie 60g](https://healthyessentialsaustralia.com.au/products/byron-bay-cookies-gf-white-choc-macadamia-cookie-60g): Shop Byron Bay Cookies Gluten Free White Choc Macadamia Cookie 60g. Vegan & non-GMO cookies & sweet biscuits. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:14:56Z
+  Updated: 2026-11-24T02:51:07Z
   Vendor: Byron Bay Cookies
   Product Type: Food & Pantry - Cookies & Sweet Biscuits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/BBCGFWCMSWCookie.jpg?v=1659936881
   Price: $4.00 AUD
 - [Byron Bay Cookies Gluten Free Sticky Date & Ginger Cookie 60g](https://healthyessentialsaustralia.com.au/products/byron-bay-cookies-gf-sticky-date-ginger-cookie-60g): Shop Byron Bay Cookies Gluten Free Sticky Date & Ginger Cookie 60g. Vegan & non-GMO cookies & sweet biscuits. Available at Healthy Essentials Australia.
-  Updated: 2026-11-19T22:57:56Z
+  Updated: 2026-11-24T02:51:07Z
   Vendor: Byron Bay Cookies
   Product Type: Food & Pantry - Cookies & Sweet Biscuits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/BBCSDGCookieSW_ec962a7f-0cb4-4688-a7f2-9f8fd39d8542.jpg?v=1659936865
   Price: $4.00 AUD
 - [Byron Bay Cookies Gluten Free Vegan Maple Pecan Cookie 60g](https://healthyessentialsaustralia.com.au/products/byron-bay-cookies-gf-vegan-maple-pecan-cookie-60g): Discover Byron Bay Cookies Gluten Free Vegan Maple Pecan Cookie 60g. Non-GMO cookies & sweet biscuits. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-21T04:05:36Z
+  Updated: 2026-11-24T02:51:08Z
   Vendor: Byron Bay Cookies
   Product Type: Food & Pantry - Cookies & Sweet Biscuits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/BBCGFMPVFSWCookie.jpg?v=1659936877
   Price: $4.50 AUD
 - [VEGO Whole Hazelnut Chocolate Bar Mini 65g | Gluten Free](https://healthyessentialsaustralia.com.au/products/vego-whole-hazelnut-chocolate-bar-mini-65g): Buy VEGO Whole Hazelnut Chocolate Bar Mini 65g. Organic, vegan & gluten free specialty chocolate. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:14:56Z
+  Updated: 2026-11-25T17:41:16Z
   Vendor: VEGO
   Product Type: Food & Pantry - Flavoured & Specialty Chocolate
   Availability: Available
@@ -676,7 +676,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Alter_Eco_Organic_Chocolate_Superdark_Crisp_Mint_75g.png?v=1752709437
   Price: $8.60 AUD
 - [Koala Eco Room Spray Pink Grapefruit & Peppermint 250ml](https://healthyessentialsaustralia.com.au/products/koala-eco-room-spray-pink-grapefruit-peppermint-500ml): Discover Koala Eco Room Spray Pink Grapefruit & Peppermint 250ml. Vegan & gluten free air fresheners. Shop online at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:14:56Z
+  Updated: 2026-11-25T01:17:37Z
   Vendor: Koala Eco
   Product Type: Drinks - Herbal & Wellness Tea
   Availability: Available
@@ -746,7 +746,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Harvest_Box_BBQ_Crunch_50g.png?v=1752641109
   Price: $2.75 AUD
 - [Harvest Box We Love Nuts 45g | Gluten Free & Vegan](https://healthyessentialsaustralia.com.au/products/harvest-box-we-love-nuts-45g): Buy Harvest Box We Love Nuts 45g. Vegan, gluten free & non-GMO nuts & seeds. Order from Healthy Essentials Australia, your online health food store.
-  Updated: 2026-11-20T15:14:56Z
+  Updated: 2026-11-25T02:21:27Z
   Vendor: Harvest Box
   Product Type: Food & Pantry - Nuts, Seeds & Trail Mix
   Availability: Available
@@ -816,7 +816,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/HEA-_Pukka_G_F___Herbal_Collection.jpg?v=1756090693
   Price: $12.00 AUD
 - [Brookfarm Mt Bogong Walkabout Mix 35g | Gluten Free & Vegan](https://healthyessentialsaustralia.com.au/products/brookfarm-mt-bogong-walkabout-mix-35g): Order Brookfarm Mt Bogong Walkabout Mix 35g. Vegan, gluten free & non-GMO nuts & seeds. Available at Healthy Essentials Australia.
-  Updated: 2026-10-21T05:45:54Z
+  Updated: 2026-11-29T23:32:36Z
   Vendor: Brookfarm
   Product Type: Food & Pantry - Nuts, Seeds & Trail Mix
   Availability: Available
@@ -837,7 +837,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Ceres_Organics_Himalayan_Chickpea_Crisps_100g.png?v=1752643766
   Price: $4.50 AUD
 - [Ceres Organics Turmeric & Black Pepper Chickpea Crisps 100g](https://healthyessentialsaustralia.com.au/products/ceres-organics-turmeric-black-pepper-chickpea-crisps-100g): Buy Ceres Organics Turmeric & Black Pepper Chickpea Crisps 100g. Vegan & gluten free crunchy snack. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-24T16:38:05Z
   Vendor: Ceres Organics
   Product Type: Food & Pantry - Chips & Popcorn
   Availability: Available
@@ -858,7 +858,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Ceres_Organics_Salt_Vinegar_Smash_Crispy_Rice_Clouds_50g.png?v=1752642753
   Price: $3.70 AUD
 - [Ceres Organics Espresso Coconut Wafer Rolls 80g | Cookies](https://healthyessentialsaustralia.com.au/products/ceres-organics-espresso-coconut-wafer-rolls-80g): Discover Ceres Organics Espresso Coconut Wafer Rolls 80g. Vegan, gluten free & dairy free cookies. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:30Z
+  Updated: 2026-11-29T23:32:46Z
   Vendor: Ceres Organics
   Product Type: Food & Pantry - Crackers & Savoury Biscuits
   Availability: Available
@@ -879,14 +879,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Kellys_Candy_Co_Dusted_Turkish_Delight_275g.png?v=1752709398
   Price: $7.95 AUD
 - [Kellys Candy Co Peanut Brittle 75g | Gluten Free & Vegan](https://healthyessentialsaustralia.com.au/products/kellys-candy-co-peanut-brittle-85g): Buy Kellys Candy Co Peanut Brittle 75g. Vegan, gluten free & dairy free confectionery. Shop online at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-25T02:21:22Z
   Vendor: Kellys Candy Co
   Product Type: Food & Pantry - Confectionery & Sweets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Kellys_Candy_Co_Peanut_Brittle_75g.png?v=1752641016
   Price: $3.95 AUD
 - [Kellys Candy Co Caramel Fudge 75g | Gluten Free & Dairy Free](https://healthyessentialsaustralia.com.au/products/kellys-candy-co-caramel-fudge-100g): Buy Kellys Candy Co Caramel Fudge 75g. Gluten free, dairy free & non-GMO nougat & sweet treat. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-25T02:21:26Z
   Vendor: Kellys Candy Co
   Product Type: Food & Pantry - Nougat, Fudge & Turkish Delight
   Availability: Available
@@ -907,7 +907,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Piranha_Snaps_Smokehouse_BBQ_25g.png?v=1752639492
   Price: $2.00 AUD
 - [Wallaby Thins Dark Chocolate with Almonds, Coconut 130g](https://healthyessentialsaustralia.com.au/products/wallaby-thins-dark-chocolate-with-almonds-coconut-cranberries-130g): Order Wallaby Thins Dark Chocolate with Almonds, Coconut & Cranberries 130g. Gluten free candy & chocolate. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-22T21:35:01Z
   Vendor: Wallaby
   Product Type: Food & Pantry - Chocolate-Coated Fruit & Nuts
   Availability: Available
@@ -949,21 +949,21 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/handsomefacialwash125mlfop.png?v=1639118153
   Price: $20.89 AUD
 - [Handsome Antioxidant Daily Nourishing Cream 75ml | Vegan](https://healthyessentialsaustralia.com.au/products/handsome-antioxidant-daily-nourishing-cream-75ml): Shop Handsome Antioxidant Daily Nourishing Cream 75ml. Vegan, cruelty free & paraben free lotion & moisturizer. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-25T02:57:46Z
   Vendor: Handsome
   Product Type: Health & Beauty - Men's Grooming
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Handsome_Antioxidant_Daily_Nourishing_Cream_75ml.png?v=1752709744
   Price: $20.89 AUD
 - [Handsome Charcoal Face Buff | Vegan & Cruelty Free](https://healthyessentialsaustralia.com.au/products/handsome-charcoal-face-buff): Buy Handsome Charcoal Face Buff. Vegan, cruelty free & paraben free skin care masks & peels. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-29T23:26:42Z
   Vendor: Handsome
   Product Type: Health & Beauty - Men's Grooming
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/handsomecharcoalfacebuff125ml.png?v=1639118044
   Price: $20.89 AUD
 - [Handsome Natural Deodorant 75g | Vegan & Cruelty Free](https://healthyessentialsaustralia.com.au/products/handsome-natural-deodorant-75g): Shop Handsome Natural Deodorant 75g. Vegan, cruelty free & paraben free deodorant for everyday freshness. Available at Healthy Essentials Australia.
-  Updated: 2026-11-08T09:11:32Z
+  Updated: 2026-11-25T01:17:38Z
   Vendor: Handsome
   Product Type: Personal Care - Deodorants
   Availability: Available
@@ -1012,7 +1012,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Kellys_Candy_Co_Toasted_Mallows_140g.png?v=1752709675
   Price: $7.95 AUD
 - [Blessed By Nature Glowing Skincare Set | Vegan](https://healthyessentialsaustralia.com.au/products/blessed-by-nature-glowing-skincare-set): Order Blessed By Nature Glowing Skincare Set. Vegan, cruelty free & paraben free facial skincare product. Order online from Healthy Essentials Australia.
-  Updated: 2026-10-21T05:17:24Z
+  Updated: 2026-11-28T07:04:46Z
   Vendor: Blessed By Nature
   Product Type: Health & Beauty - Facial Moisturisers & Treatments
   Availability: Available
@@ -1033,7 +1033,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/HandsomeOnTheGoTravel2.png?v=1639118229
   Price: $22.95 AUD
 - [Handsome Protect and Perfect Pack | Vegan & Cruelty Free](https://healthyessentialsaustralia.com.au/products/handsome-protect-and-perfect-pack): Order Handsome Protect and Perfect Pack. Vegan, cruelty free & paraben free cosmetic sets. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-15T14:45:46Z
+  Updated: 2026-11-29T09:52:55Z
   Vendor: Handsome
   Product Type: Health & Beauty - Men's Grooming
   Availability: Available
@@ -1152,42 +1152,42 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/OTALSBCookies150g.jpg?v=1659937375
   Price: $11.30 AUD
 - [Walters Angels Nougat Chocolate Biscuits 150g | Gluten Free](https://healthyessentialsaustralia.com.au/products/walters-angels-nougat-chocolate-biscuits-150g): Discover Walters Angels Nougat Chocolate Biscuits 150g. Gluten free cookies & sweet biscuits. Available at Healthy Essentials Australia.
-  Updated: 2026-11-19T05:17:37Z
+  Updated: 2026-11-29T09:44:45Z
   Vendor: Walters
   Product Type: Food & Pantry - Cookies & Sweet Biscuits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Walters_Angels_Nougat_Chocolate_Biscuits_150g.png?v=1792062167
   Price: $6.29 AUD
 - [Bains Wholefoods Chickpea Chips Original 100g | Gluten Free](https://healthyessentialsaustralia.com.au/products/bains-wholefoods-chickpea-chips-original-100g): Order Bains Wholefoods Chickpea Chips Original 100g. Vegan, gluten free & non-GMO crunchy snack. Shop online at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-26T02:17:05Z
   Vendor: Bains Wholefoods
   Product Type: Food & Pantry - Chips & Popcorn
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/Slide1.jpg?v=1659937010
   Price: $5.00 AUD
 - [Bains Wholefoods Chickpea Chips Chilli & Lime 100g](https://healthyessentialsaustralia.com.au/products/bains-wholefoods-chickpea-chips-chilli-lime-100g): Order Bains Wholefoods Chickpea Chips Chilli & Lime 100g. Vegan, gluten free & non-GMO crunchy snack. Shop online at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-26T02:17:51Z
   Vendor: Bains Wholefoods
   Product Type: Food & Pantry - Chips & Popcorn
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/bainswholefoodschillilimechickpea100gfop.jpg?v=1659937005
   Price: $5.00 AUD
 - [Bains Wholefoods Chickpea Chips Smokey BBQ & Tomato 100g](https://healthyessentialsaustralia.com.au/products/bains-wholefoods-chickpea-chips-smokey-bbq-tomato-100g): Discover Bains Wholefoods Chickpea Chips Smokey BBQ & Tomato 100g. Vegan & gluten free crunchy snack. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-26T02:17:02Z
   Vendor: Bains Wholefoods
   Product Type: Food & Pantry - Chips & Popcorn
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/Slide9.jpg?v=1659937019
   Price: $5.00 AUD
 - [Bains Wholefoods Chickpea Chips Rosemary, Salt & Vinegar 100g](https://healthyessentialsaustralia.com.au/products/bains-wholefoods-chickpea-chips-rosemary-salt-vinegar-100g): Discover Bains Wholefoods Chickpea Chips Rosemary, Salt & Vinegar 100g. Vegan, gluten free & non-GMO chips. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-26T02:17:04Z
   Vendor: Bains Wholefoods
   Product Type: Food & Pantry - Condiments, Relishes & Olives
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/Slide3.jpg?v=1659937014
   Price: $5.00 AUD
 - [Bains Wholefoods Chickpea Crisps Original 100g | Gluten Free](https://healthyessentialsaustralia.com.au/products/bains-wholefoods-chickpea-crisps-original-100g): Discover Bains Wholefoods Chickpea Crisps Original 100g. Vegan, gluten free & non-GMO crunchy snack. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-26T02:18:01Z
   Vendor: Bains Wholefoods
   Product Type: Food & Pantry - Chips & Popcorn
   Availability: Available
@@ -1229,7 +1229,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/BennettoToastedHazelnutChocolate100g.jpg?v=1659937061
   Price: $7.50 AUD
 - [Bennetto Raspberries in Dark Chocolate 100g | Gluten Free](https://healthyessentialsaustralia.com.au/products/bennetto-raspberries-in-dark-chocolate-100g): Shop Bennetto Raspberries in Dark Chocolate 100g. Organic, vegan & gluten free candy & chocolate. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-24T02:51:10Z
   Vendor: Bennetto
   Product Type: Food & Pantry - Chocolate-Coated Fruit & Nuts
   Availability: Available
@@ -1257,7 +1257,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/products/BennettoCoffeeinMadagascarChocolate100g.jpg?v=1659937040
   Price: $7.50 AUD
 - [2 Carob and Hare Original Hare Protein Ball 26g](https://healthyessentialsaustralia.com.au/products/2-carob-and-hare-original-hare-protein-ball-26g): Discover 2 Carob and Hare Original Hare Protein Ball 26g. Vegan, gluten free & keto granola bars. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-26T02:17:15Z
   Vendor: Carob and Hare
   Product Type: Health & Supplements - Protein Bars & Snacks
   Availability: Available
@@ -1299,7 +1299,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/GroundedPleasuresOriginalDrinkingChocolate200g.png?v=1750208332
   Price: $14.99 AUD
 - [Grounded Pleasures Drinking Chocolate Varieties 50g](https://healthyessentialsaustralia.com.au/products/grounded-pleasures-drinking-chocolate-varieties-50g): Order Grounded Pleasures Drinking Chocolate Varieties 50g. Vegan & gluten free drink for any time of day. Shop online at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-23T05:59:26Z
   Vendor: Grounded Pleasures
   Product Type: Drinks - Juices & Functional Drinks
   Availability: Available
@@ -1313,14 +1313,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/GroundedPleasuresMarshmallows50g.png?v=1750209091
   Price: $7.50 AUD
 - [Halo Sugar Keto Chocolate 85g | Gluten Free & Vegan](https://healthyessentialsaustralia.com.au/products/halo-sugar-keto-chocolate-85g): Order Halo Sugar Keto Chocolate 85g. Vegan, gluten free & high protein chocolate for chocolate lovers. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-26T02:17:35Z
   Vendor: Halo Sugar
   Product Type: Food & Pantry - Keto & Sugar Free Chocolate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/HaloSugarKetoChocolate85g.png?v=1750209520
   Price: $15.00 AUD
 - [Keto Naturals Almond Flour Crackers with Sea Salt](https://healthyessentialsaustralia.com.au/products/keto-naturals-almond-flour-crackers-with-sea-salt): Buy Keto Naturals Almond Flour Crackers with Sea Salt. Vegan, gluten free & high protein savoury crackers. Shop online at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-26T02:17:07Z
   Vendor: Keto Naturals
   Product Type: Food & Pantry - Crackers & Savoury Biscuits
   Availability: Available
@@ -1362,14 +1362,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/NutworksRosemary_SeaSaltMacadamias75g.png?v=1750212135
   Price: $8.24 AUD
 - [Ogilvie & Co Antipasto Medley 120g | Gluten Free & Vegan](https://healthyessentialsaustralia.com.au/products/ogilvie-co-antipasto-medley-120g): Shop Ogilvie & Co Antipasto Medley 120g. Vegan & gluten free olives & capers. Shop online at Healthy Essentials Australia, your online health food store.
-  Updated: 2026-10-21T05:15:28Z
+  Updated: 2026-11-27T09:12:41Z
   Vendor: Ogilvie & Co
   Product Type: Food & Pantry - Herbs, Spices & Seasoning
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/Ogilvie_CoAntipastoMedley120g.png?v=1750212350
   Price: $7.00 AUD
 - [Ogilvie & Co Antipasto Olives 115g | Gluten Free & Vegan](https://healthyessentialsaustralia.com.au/products/ogilvie-co-antipasto-olives-115g): Shop Ogilvie & Co Antipasto Olives 115g. Vegan & gluten free condiment. Shop online at Healthy Essentials Australia, your online health food store.
-  Updated: 2026-11-19T03:31:55Z
+  Updated: 2026-11-27T09:12:41Z
   Vendor: Ogilvie & Co
   Product Type: Food & Pantry - Condiments, Relishes & Olives
   Availability: Available
@@ -1411,7 +1411,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/PaleoPureBBQKetoCrackers140g.png?v=1750216025
   Price: $12.80 AUD
 - [Power Super Foods Organic Dark Drinking Chocolate 250g](https://healthyessentialsaustralia.com.au/products/power-superfoods-organic-dark-drinking-chocolate-250g): Discover Power Super Foods Organic Dark Drinking Chocolate 250g. Vegan, gluten free & keto drink. Order online from Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:26Z
+  Updated: 2026-11-25T01:17:27Z
   Vendor: Power Super Foods
   Product Type: Drinks - Juices & Functional Drinks
   Availability: Available
@@ -1453,7 +1453,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/SilenceoftheLambsHeathcoteShiraz750ml.png?v=1750218493
   Price: $25.00 AUD
 - [Simply Wize Crispy Crackers Herbs De Provence 150g](https://healthyessentialsaustralia.com.au/products/simply-wize-crispy-crackers-herbs-de-provence-150g): Discover Simply Wize Crispy Crackers Herbs De Provence 150g. Vegan, gluten free & dairy free savoury crackers. Available at Healthy Essentials Australia.
-  Updated: 2026-11-18T21:42:32Z
+  Updated: 2026-11-29T23:32:46Z
   Vendor: Simply Wize
   Product Type: Food & Pantry - Crackers & Savoury Biscuits
   Availability: Available
@@ -1481,14 +1481,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/ValleyProduceCoGlutenFreeShortbread175g.png?v=1750219843
   Price: $9.50 AUD
 - [Vitawerx Protein Milk Chocolate 35g | Gluten Free & Keto](https://healthyessentialsaustralia.com.au/products/vita-werx-protein-milk-chocolate-35g): Order Vitawerx Protein Milk Chocolate 35g. Gluten free & keto cereal & granola bars. Available at Healthy Essentials Australia - online health food store.
-  Updated: 2026-10-30T05:23:25Z
+  Updated: 2026-11-26T02:17:47Z
   Vendor: Vitawerx
   Product Type: Food & Pantry - Keto & Sugar Free Chocolate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/VitaWerxProteinMilkChocolate35g.png?v=1750220195
   Price: $4.50 AUD
 - [Walters Angels Nougat Salted Caramel Biscuits 150g | Cookies](https://healthyessentialsaustralia.com.au/products/walters-angels-nougat-salted-caramel-biscuits-150g): Shop Walters Angels Nougat Salted Caramel Biscuits 150g. Gluten free cookies & sweet biscuits. Available at Healthy Essentials Australia.
-  Updated: 2026-11-19T05:17:36Z
+  Updated: 2026-11-29T09:44:46Z
   Vendor: Walters
   Product Type: Food & Pantry - Cookies & Sweet Biscuits
   Availability: Available
@@ -1523,7 +1523,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/WickedNutsInfusedPeanutVarieties.png?v=1750221039
   Price: $5.50 AUD
 - [Yava Popcorn Caramel Cashew 60g | Gluten Free & Vegan](https://healthyessentialsaustralia.com.au/products/yava-popcorn-caramel-cashew-60g): Buy Yava Popcorn Caramel Cashew 60g. Vegan, gluten free & dairy free nuts & seeds. Available at Healthy Essentials Australia - online health food store.
-  Updated: 2026-10-21T05:15:05Z
+  Updated: 2026-11-25T01:17:27Z
   Vendor: Yava
   Product Type: Food & Pantry - Nuts, Seeds & Trail Mix
   Availability: Available
@@ -1600,14 +1600,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/O_BrienPaleAle375ml.png?v=1750222386
   Price: $4.50 AUD
 - [Food to Nourish Protein Cookie Lemon Shortbread 60g](https://healthyessentialsaustralia.com.au/products/food-to-nourish-protein-cookie-lemon-shortbread-60g): Discover Food to Nourish Protein Cookie Lemon Shortbread 60g. Vegan, gluten free & keto cookies. Shop online at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-23T02:05:11Z
   Vendor: Food to Nourish
   Product Type: Health & Supplements - Collagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/FoodtoNourishProteinCookieLemonShortbread60g.png?v=1750222807
   Price: $6.00 AUD
 - [Food to Nourish Protein Cookie Double Choc 60g | Gluten Free](https://healthyessentialsaustralia.com.au/products/food-to-nourish-protein-cookie-double-choc-60g): Discover Food to Nourish Protein Cookie Double Choc 60g. Vegan, gluten free & keto cookies. Available at Healthy Essentials Australia.
-  Updated: 2026-11-20T15:18:25Z
+  Updated: 2026-11-23T02:05:12Z
   Vendor: Food to Nourish
   Product Type: Health & Supplements - Collagen
   Availability: Available
@@ -1642,14 +1642,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/EmpireAustraliaVeganGeranium_ClarySagePureHandBalm125g.png?v=1750223477
   Price: $10.00 AUD
 - [Vitawerx Protein White Chocolate Bar 35g | Gluten Free](https://healthyessentialsaustralia.com.au/products/vitawerx-protein-white-chocolate-bar-35g): Shop Vitawerx Protein White Chocolate Bar 35g. Vegan, gluten free & keto chocolate for chocolate lovers. Order online from Healthy Essentials Australia.
-  Updated: 2026-10-30T05:23:25Z
+  Updated: 2026-11-24T02:51:10Z
   Vendor: Vitawerx
   Product Type: Food & Pantry - Keto & Sugar Free Chocolate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/8240/3407/files/VitawerxProteinWhiteChocolateBar35g.png?v=1750224245
   Price: $4.75 AUD
 - [Vitawerx Protein White Choc Coated Almonds 60g | Gluten Free](https://healthyessentialsaustralia.com.au/products/vitawerx-protein-white-choc-coated-almonds-60g): Shop Vitawerx Protein White Choc Coated Almonds 60g. Vegan, gluten free & keto nuts & seeds. Order online from Healthy Essentials Australia.
-  Updated: 2026-10-30T05:23:21Z
+  Updated: 2026-11-24T02:51:11Z
   Vendor: Vitawerx
   Product Type: Food & Pantry - Keto & Sugar Free Chocolate
   Availability: Available
@@ -1693,16 +1693,16 @@
   Updated: 2022-09-28T07:28:37Z
   Total Products: 0
 - [Drinks](https://healthyessentialsaustralia.com.au/collections/drinks): Explore healthy drinks including natural beverages, wellness drinks, low-sugar options, and refreshing alternatives for everyday hydration and balance.
-  Updated: 2026-11-16T12:05:42Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 98
 - [Gifting](https://healthyessentialsaustralia.com.au/collections/gifting): Find the perfect gift at Healthy Essentials Australia! Shop healthy, organic, and curated hampers and treats for every occasion and recipient.
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 89
 - [Health & Beauty](https://healthyessentialsaustralia.com.au/collections/health-beauty): Explore health and beauty products including natural skincare, supplements, and wellness essentials. Discover products to support a healthier, radiant lifestyle
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 106
 - [Tea, Coffee, Hot Chocolate](https://healthyessentialsaustralia.com.au/collections/tea-coffee-hot-chocolate): Sip healthier with teas, coffees & hot chocolate from Healthy Essentials Australia! Enjoy organic, natural, and delicious drinks anytime.
-  Updated: 2026-11-16T12:05:42Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 28
 - [Dental Care](https://healthyessentialsaustralia.com.au/collections/dental-care): Brush your teeth twice a day with our organic & natural toothpaste from dental care product collection. To view this range click here now.
   Updated: 2026-09-17T13:43:51Z
@@ -1720,13 +1720,13 @@
   Updated: 2026-11-21T12:06:33Z
   Total Products: 15
 - [Personal Care](https://healthyessentialsaustralia.com.au/collections/personal-care-hygiene): Shop personal care and hygiene products including natural soaps, body washes, oral care, and grooming essentials for a healthier daily routine.
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 18
 - [Shower & Bath](https://healthyessentialsaustralia.com.au/collections/shower-bath): Explore shower and bath products including natural soaps, body washes, and bath essentials designed to nourish, cleanse, and refresh your skin daily.
   Updated: 2026-11-21T12:06:33Z
   Total Products: 16
 - [Organic Skin Care](https://healthyessentialsaustralia.com.au/collections/skin-care): Discover skin care products including cleansers, moisturizers, serums, and natural solutions to nourish, protect, and rejuvenate your skin daily.
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 44
 - [HOUSEHOLD](https://healthyessentialsaustralia.com.au/collections/household): Shop household essentials including natural cleaning products, eco-friendly home care solutions, and everyday items to keep your home clean and safe.
   Updated: 2026-11-07T12:06:00Z
@@ -1741,10 +1741,10 @@
   Updated: 2026-09-17T13:43:05Z
   Total Products: 1
 - [PANTRY](https://healthyessentialsaustralia.com.au/collections/pantry): Shop organic pantry essentials at Healthy Essentials Australia – from spreads to snacks. Stock your kitchen with healthy, natural, and tasty everyday foods!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 415
 - [SNACKS & CONFECTIONERY](https://healthyessentialsaustralia.com.au/collections/snacks-confectionery): Shop healthy snacks & confectionery at Healthy Essentials Australia! Enjoy guilt-free, organic, and gluten-free treats for every craving.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 151
 - [Muesli & Wholefood Bars](https://healthyessentialsaustralia.com.au/collections/muesli-protein-bars): Fuel your day with muesli & protein bars from Healthy Essentials Australia! Healthy, tasty, and convenient snacks for energy anytime, anywhere.
   Updated: 2026-11-19T12:06:57Z
@@ -1765,10 +1765,10 @@
   Updated: 2026-11-10T12:05:11Z
   Total Products: 7
 - [Chips & Popcorn](https://healthyessentialsaustralia.com.au/collections/chips-popcorn): Shop chips and popcorn at Healthy Essentials. Discover healthier snack options including baked, low-salt, organic, and gluten-free varieties.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 49
 - [Canned Foods & Meal Kits](https://healthyessentialsaustralia.com.au/collections/canned-foods-meal-kits): Looking for the healthy Meal kits for your Vegan friends or family? Find the best healthy meal kits online from Healthy Essentials today! Place your Order now!
-  Updated: 2026-09-30T11:07:04Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 17
 - [Beans & Legumes](https://healthyessentialsaustralia.com.au/collections/beans-legumes): Looking for the healthy organic beans for your Vegan friends or family? Find the best healthy beans & legumes from Healthy Essentials today! Order now!
   Updated: 2025-09-05T10:52:35Z
@@ -1784,40 +1784,40 @@
   Total Products: 0
 - [soup](https://healthyessentialsaustralia.com.au/collections/soup): Find our most Popular healthy & natural soup products from Healthy Essentials Australia. 
 You will love at our great low prices. Place your order now!
-  Updated: 2026-09-17T13:44:39Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 13
 - [Biscuits & Cookies](https://healthyessentialsaustralia.com.au/collections/biscuits-cookies): Shop biscuits and cookies in at Healthy Essentials. Discover delicious, better-for-you snacks including organic, gluten-free, and low-sugar options.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 37
 - [BAKING](https://healthyessentialsaustralia.com.au/collections/baking): Find premium baking products at Healthy Essentials Australia—quality ingredients for all your baking needs. Shop now for healthy, delicious baked goods!
-  Updated: 2026-11-14T12:06:39Z
+  Updated: 2026-11-23T12:06:08Z
   Total Products: 6
 - [Flours](https://healthyessentialsaustralia.com.au/collections/flours): Discover premium healthy flours at Healthy Essentials Australia! Shop gluten-free, organic, and natural flours perfect for all your baking needs.
-  Updated: 2026-11-04T12:06:55Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 2
 - [Yeast & Additives](https://healthyessentialsaustralia.com.au/collections/yeast-additives): Find quality yeast and baking additives at Healthy Essentials Australia—perfect ingredients for perfect baking results. Shop now for all your baking needs!
-  Updated: 2026-11-14T12:06:39Z
+  Updated: 2026-11-23T12:06:08Z
   Total Products: 4
 - [Herbs & Spices](https://healthyessentialsaustralia.com.au/collections/herbs-spices): Our list of Herbs & Spices names will help you find what you're looking for. Buy a quality selection of Herbs & Spices from healthy essentials today.
-  Updated: 2026-11-04T12:06:55Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 6
 - [Salt](https://healthyessentialsaustralia.com.au/collections/salt): Buy Healthy Mineral Salt from our healthy essentials today! Australia Wide Delivery. To view this range click here now.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 4
 - [Sugar & Sweeteners](https://healthyessentialsaustralia.com.au/collections/sugar-sweeteners): Shop natural sugars & sweeteners at Healthy Essentials Australia! Choose from organic, low-GI, and keto-friendly options for healthier sweetness.
-  Updated: 2026-11-15T12:07:26Z
+  Updated: 2026-11-23T12:06:08Z
   Total Products: 5
 - [Chocolate](https://healthyessentialsaustralia.com.au/collections/chocolate): Indulge in healthy chocolate at Healthy Essentials Australia! Shop organic, sugar-free, and guilt-free chocolates for a deliciously better treat.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 132
 - [Stock & Gravy](https://healthyessentialsaustralia.com.au/collections/stock-gravy): Browse through our stock, gravy products category & find organic and vegan stock & gravy from healthy essentials Australia.
   Updated: 2025-09-01T04:57:53Z
   Total Products: 0
 - [Best Sellers](https://healthyessentialsaustralia.com.au/collections/best-sellers): What Would You Like To Buy? Loving Earth Organic Turkishly Delightful Chocolate Bar 45g | X50 Sea Salt Broccoli Chips 60g | Orgran Apple & Cinnamon Pancake Mix 375g |  So Vegan Organic Lamington Coconut Bite 25g | Well & Good Choc Mud Cake Mix & Choc Frosting 475g | Bragg Organic Apple Cider Vinegar 473ml | Hemp Pet Raw Australian Hemp Oil Feed Supplement for Dogs 100ml
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 1211
 - [Cake & Pancake Mixes](https://healthyessentialsaustralia.com.au/collections/cake-pancake-mixes): Shop healthy cake & pancake mixes at Healthy Essentials Australia! Enjoy delicious, easy-to-make, gluten-free, and nutritious baking options today.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-24T12:05:41Z
   Total Products: 22
 - [spreads](https://healthyessentialsaustralia.com.au/collections/spreads): Shop healthy spreads including nut butters, seed spreads, jams, and natural options made with quality ingredients for everyday meals and snacks.
   Updated: 2026-11-19T12:06:57Z
@@ -1835,31 +1835,31 @@ You will love at our great low prices. Place your order now!
   Updated: 2025-09-10T06:23:57Z
   Total Products: 0
 - [ORGANIC FOOD STORE](https://healthyessentialsaustralia.com.au/collections/organic): Our Organic Food Store Organic is not just “chemical free”. It is the whole system or holistic means of growing and handling food and include products that are grown and processed without the use of synthetic chemicals, fertilisers, or GMO’s. Organic is an innovative method of farming and production – and is increasingly recognised as being on the leading edge of food and fibre technology. Use of the term 'Organic' is loosely controlled around the world, making Certification a trusted source of assurance. Organic is thought to be better for the body and the environment, promoting a healthier and more sustainable way of life. Healthy Essential Australia provides organic & quality items for your daily health food needs.
-  Updated: 2026-11-20T12:06:09Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 341
 - [Vegan](https://healthyessentialsaustralia.com.au/collections/vegan): Shop the best vegan grocery store online at Healthy Essentials Australia—find plant-based foods, snacks & essentials for a healthy, cruelty-free lifestyle!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 339
 - [Gluten Free](https://healthyessentialsaustralia.com.au/collections/gluten-free): Shop the best gluten free shop at Healthy Essentials Australia—wide range of tasty, safe gluten-free foods and snacks. Perfect for your healthy lifestyle!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 335
 - [AUSTRALIAN](https://healthyessentialsaustralia.com.au/collections/australian-made): Australian Owned, Australian Made Supporting local, Australian Owned indicates that the brand is an Australian owned company, while Australian Made specifies that the product is made in Australia. That being said, however, it does not indicate that the product is made with Australian ingredients. This information can be found on the pack. By purchasing Australian Owned and Australian Make products, you’re supporting both local communities and the national economy. It benefits local producers, manufacturers, retailers, and workers, while supporting small business. Australian made goods can be  Australian Made by the official kangaroo logo to ensure consumers know a product has met specific criteria in manufacturing.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 325
 - [DAIRY FREE](https://healthyessentialsaustralia.com.au/collections/dairy-free): Dairy Free A dairy-free diet is, you guessed it, one free of all sources of dairy, including milk, cheese, yoghurt and ice cream. Choosing dairy-free could be due to health, ethical reasons, allergy or intolerance. Dairy is known to contain calcium, phosphorus, magnesium and the vitamins B2 and B12, which are all important in the growth of bones and teeth, but you can get your calcium intake from sources other than milk, like fish, leafy vegetables, seeds & nuts, legumes and whole grains. There are also many alternatives to dairy milk like soy, almond, coconut, oat, rice and hemp milk, all of which you can sub in your essential cup of coffee.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 262
 - [Fair Trade](https://healthyessentialsaustralia.com.au/collections/fair-trade): Fair Trade Fairtrade is about stable prices, decent working conditions and the empowerment of farmers and workers around the world. It advocates for better working conditions and improved terms of trade for farmers and workers in developing countries, while supporting marginalised farmers and workers, enabling them to build a better and more secure life for themselves, their co-workers and their families. It’s also helping bridge the gap between gender equality, with women in developing countries facing many challenges associated with the “traditional” gender roles. Fairtrade Australia & New Zealand works directly with businesses, consumers and campaigners to make trade fair by securing a better  for farmers and workers. The Fairtrade Mark is the globally recognised label that adorns Fairtrade  products.
-  Updated: 2026-11-20T12:06:09Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 59
 - [Protein Packed](https://healthyessentialsaustralia.com.au/collections/protein-packed): Source of Protein Protein makes up the building blocks of organs, muscles, skin, and hormones. Your body needs protein to maintain and repair tissues and kids need it to help them grow. It can aid in weight loss, increase muscle mass and strength, lower blood pressure, strengthen your immune system and repair body cells. While protein is known to come from animal sources, you can get plant-based proteins from gains, beans, vegetables and nuts. The Recommended Daily Intake (RDI) for protein is 46g for women and 56g for men.
-  Updated: 2026-11-15T12:07:26Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 118
 - [Paraben Free](https://healthyessentialsaustralia.com.au/collections/paraben-free): Paraben Free Parabens refer to a group of chemicals, mostly synthetic, that are commonly found in health, beauty and personal care products. They act as a form of preservative, preventing the growth of potentially harmful microbes such as bacteria or fungus, thereby increasing shelf-life.Some studies have shown that parabens may be harmful to the human body if used in large amounts. These concerns include breast cancer and a decrease in reproductive hormones in men, as parabens are believed to disrupt hormone function by mimicking oestrogen. Too much oestrogen can trigger an increase in breast cell division and growth of tumours, which is why paraben use has been linked to breast cancer and reproductive issues.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 140
 - [Vegan Gift Hampers](https://healthyessentialsaustralia.com.au/collections/vegan-gift-hampers): Find the perfect gift hampers for vegans at Healthy Essentials Australia—thoughtful, plant-based hampers filled with treats and essentials. Shop vegan gifts now!
-  Updated: 2026-11-17T12:05:53Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 19
 - [Gluten Free Hampers](https://healthyessentialsaustralia.com.au/collections/gluten-free-hampers): Shop gluten-free hampers at Healthy Essentials Australia! Enjoy curated healthy treats, perfect for gifting or indulging without compromising on taste.
   Updated: 2026-10-13T11:05:56Z
@@ -1871,7 +1871,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-17T12:05:53Z
   Total Products: 118
 - [All](https://healthyessentialsaustralia.com.au/collections/all)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 1211
 - [Day 3 Little Bellies & Wholekids](https://healthyessentialsaustralia.com.au/collections/day-3-little-bellies-wholekids)
   Updated: 2022-09-28T07:28:41Z
@@ -1880,19 +1880,19 @@ You will love at our great low prices. Place your order now!
   Updated: 2023-11-10T07:13:57Z
   Total Products: 0
 - [](https://healthyessentialsaustralia.com.au/collections/)
-  Updated: 2026-11-20T12:06:09Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 30
 - [Home Australian Made](https://healthyessentialsaustralia.com.au/collections/home-australian-made)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 209
 - [Home GLUTEN FREE RANGE](https://healthyessentialsaustralia.com.au/collections/home-gluten-free-range)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 472
 - [All Pukka teas](https://healthyessentialsaustralia.com.au/collections/all-pukka-teas): Shop Pukka Organic at Healthy Essentials Australia! Enjoy organic teas and wellness blends crafted for natural, delicious, and healthy living.
   Updated: 2026-10-16T11:06:02Z
   Total Products: 10
 - [All Ceres Beans](https://healthyessentialsaustralia.com.au/collections/all-ceres-beans)
-  Updated: 2026-11-18T12:05:30Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 87
 - [All Orgran Crispibread](https://healthyessentialsaustralia.com.au/collections/all-orgran-crispibread)
   Updated: 2025-09-05T10:51:11Z
@@ -1901,28 +1901,28 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-17T13:44:30Z
   Total Products: 4
 - [Hart & Soul Soup](https://healthyessentialsaustralia.com.au/collections/hart-soul-soup): Shop Hart & Soul Soup at Healthy Essentials Australia nourishing all-natural soups & broths, gluten-free and hearty for quick meals or comfort food. Order now
-  Updated: 2026-09-29T11:06:28Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 17
 - [Well & Good Cake Mixes](https://healthyessentialsaustralia.com.au/collections/well-good-cake-mixes)
   Updated: 2026-09-17T13:44:24Z
   Total Products: 10
 - [Blessed by Nature](https://healthyessentialsaustralia.com.au/collections/blessed-by-nature)
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 18
 - [All products](https://healthyessentialsaustralia.com.au/collections/all-products)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 1428
 - [Mother's day 10% OFF](https://healthyessentialsaustralia.com.au/collections/mothers-day-10-off)
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 127
 - [KETO](https://healthyessentialsaustralia.com.au/collections/keto): Explore our curated collection of keto-friendly snacks, sugar-free chocolates, and low-carb pantry essentials. Diet- treats delivered across Australia.
-  Updated: 2026-11-17T12:05:53Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 67
 - [FODMAP](https://healthyessentialsaustralia.com.au/collections/fodmap)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 27
 - [BEAUTY](https://healthyessentialsaustralia.com.au/collections/beauty)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 183
 - [SUPERFOODS](https://healthyessentialsaustralia.com.au/collections/superfoods)
   Updated: 2026-09-17T13:44:56Z
@@ -1937,16 +1937,16 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-17T13:41:53Z
   Total Products: 6
 - [Gluten Free Snacks](https://healthyessentialsaustralia.com.au/collections/gluten-free-snacks): Discover delicious gluten free snacks at Healthy Essentials Australia—tasty, safe, and perfect for on-the-go. Shop now for healthy, gluten-free treats!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 220
 - [Gluten Free Pantry](https://healthyessentialsaustralia.com.au/collections/pantry-1): Stock your kitchen with gluten free pantry essentials from Healthy Essentials Australia—safe, tasty staples for every meal. Shop gluten free now!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 174
 - [Vegan Snacks](https://healthyessentialsaustralia.com.au/collections/vegan-snacks): Discover delicious vegan snacks at Healthy Essentials Australia—tasty, plant-based treats perfect for anytime. Shop now for healthy, cruelty-free options!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 241
 - [Vegan Pantry](https://healthyessentialsaustralia.com.au/collections/vegan-pantry): Stock your kitchen with vegan pantry items from Healthy Essentials Australia—plant-based staples and essentials for wholesome,cruelty-free cooking. Shop now!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 276
 - [Aloe vera of Australia](https://healthyessentialsaustralia.com.au/collections/aloe-vera-of-australia)
   Updated: 2025-09-01T03:54:20Z
@@ -1955,22 +1955,22 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-26T11:08:49Z
   Total Products: 8
 - [Healthy Hampers](https://healthyessentialsaustralia.com.au/collections/healthy-hampers): Shop healthy hampers at Healthy Essentials Australia! Curated with organic, natural, and nutritious treats—perfect for gifting or self-indulgence.
-  Updated: 2026-11-17T12:05:53Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 21
 - [Under $10](https://healthyessentialsaustralia.com.au/collections/under-10)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 775
 - [Over $10](https://healthyessentialsaustralia.com.au/collections/over-10)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 679
 - [Under $500](https://healthyessentialsaustralia.com.au/collections/under-500)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 1449
 - [Over $500](https://healthyessentialsaustralia.com.au/collections/over-500)
   Updated: 2023-11-10T07:14:01Z
   Total Products: 0
 - [ ](https://healthyessentialsaustralia.com.au/collections/-): All products are drastically reduced to clear. No further discounts apply to  items. Note that products listed may be close to, or just past, their best before date. There are no refunds, exchanges or returns available on any  item listed.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 656
 - [Pico](https://healthyessentialsaustralia.com.au/collections/pico)
   Updated: 2025-09-01T03:39:23Z
@@ -1979,13 +1979,13 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-20T12:06:09Z
   Total Products: 8
 - [Bains Wholefoods](https://healthyessentialsaustralia.com.au/collections/bains-wholefoods): Shop Bains Wholefoods at Healthy Essentials Australia! Discover organic, natural, and nutritious pantry essentials for healthy everyday cooking and baking.
-  Updated: 2026-11-09T12:04:39Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 6
 - [PD Custom Collection](https://healthyessentialsaustralia.com.au/collections/pd-custom-collection)
   Updated: 2023-11-10T09:33:35Z
   Total Products: 0
 - [Collection all for Inkybay](https://healthyessentialsaustralia.com.au/collections/inkybay-all)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 1449
 - [Wine](https://healthyessentialsaustralia.com.au/collections/wine): Discover healthy wines including organic, low-sugar, and natural options. Enjoy premium wines made with quality ingredients for a balanced lifestyle.
   Updated: 2026-09-17T13:39:25Z
@@ -1994,7 +1994,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-21T12:06:33Z
   Total Products: 37
 - [AJITAS VEGE](https://healthyessentialsaustralia.com.au/collections/ajitas-vege): Buy Ajitas Vege Chips and Crisps online in Australia. Gluten-free and vegan-friendly options available. Real veggie ingredients, bold flavours, fast delivery.
-  Updated: 2026-10-20T11:05:25Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 10
 - [ALTER ECO](https://healthyessentialsaustralia.com.au/collections/alter-eco): Shop Alter Eco at Healthy Essentials Australia! Enjoy organic, fair-trade, and delicious chocolate, snacks, and treats for guilt-free indulgence.
   Updated: 2026-11-08T12:06:06Z
@@ -2018,7 +2018,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-21T12:06:33Z
   Total Products: 12
 - [CERES ORGANICS](https://healthyessentialsaustralia.com.au/collections/ceres-organics): Discover Ceres Organics at Healthy Essentials Australia –  organic snacks, pantry staples & wholesome foods made with pure, natural ingredients.
-  Updated: 2026-11-18T12:05:30Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 68
 - [CHANG'S](https://healthyessentialsaustralia.com.au/collections/changs): Explore Chang’s authentic Asian sauces, noodles & staples at Healthy Essentials Australia – flavourful, quality pantry favourites. Shop now
   Updated: 2026-11-18T12:05:30Z
@@ -2027,7 +2027,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-17T13:44:58Z
   Total Products: 18
 - [CHARLIE'S](https://healthyessentialsaustralia.com.au/collections/charlies): Shop Charlie’s range at Healthy Essentials Australia – delicious, natural juices & beverages with no added nasties. Refresh your day & order now for drinks!
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 11
 - [COCONUT MAGIC](https://healthyessentialsaustralia.com.au/collections/coconut-magic)
   Updated: 2025-09-10T06:12:02Z
@@ -2042,7 +2042,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2025-09-01T05:41:16Z
   Total Products: 0
 - [DJ & A](https://healthyessentialsaustralia.com.au/collections/dj-a): Explore DJ & A snacks at Healthy Essentials Australia – plant‑based, crunchy veggie crisps & healthy snacks with natural ingredients. Shop now for snacking!
-  Updated: 2026-11-15T12:07:26Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 5
 - [Doctor V](https://healthyessentialsaustralia.com.au/collections/doctor-v)
   Updated: 2025-09-01T03:13:44Z
@@ -2114,22 +2114,22 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-12T12:05:53Z
   Total Products: 13
 - [Grounded Pleasures](https://healthyessentialsaustralia.com.au/collections/grounded-pleasures): Shop Grounded Pleasures at Healthy Essentials Australia – premium vegan hot chocolates, chai & cacao delights with rich, gluten‑free flavour. Order now!
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-23T12:06:08Z
   Total Products: 5
 - [Halo Sugar](https://healthyessentialsaustralia.com.au/collections/halo-sugar): Browse the Halo Sugar collection – delicious low-sugar, keto-friendly sweets & treats. Shop online at Healthy Essentials Australia for healthier snack
   Updated: 2026-10-28T11:04:57Z
   Total Products: 1
 - [Handsome](https://healthyessentialsaustralia.com.au/collections/handsome): Explore the Handsome collection – premium men’s grooming essentials with natural, organic ingredients. Shop skincare, body care & gift packs online
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 22
 - [Happy Snack Company](https://healthyessentialsaustralia.com.au/collections/happy-snack-company)
   Updated: 2025-09-01T05:11:58Z
   Total Products: 0
 - [Harvest Box](https://healthyessentialsaustralia.com.au/collections/harvest-box): Explore the Harvest Box collection – nutrient-rich, wholesome snacks & bites made with real ingredients. Shop online at Healthy Essentials Australia today.
-  Updated: 2026-11-16T12:05:42Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 9
 - [Healthy Essentials Australia](https://healthyessentialsaustralia.com.au/collections/healthy-essentials-australia): Discover top-quality natural health & wellness products at Healthy Essentials Australia. Shop now for supplements, snacks & essentials that boost your wellbeing!
-  Updated: 2026-11-17T12:05:53Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 68
 - [Healthy Hampers](https://healthyessentialsaustralia.com.au/collections/healthy-hampers-1)
   Updated: 2026-09-17T13:40:40Z
@@ -2162,10 +2162,10 @@ You will love at our great low prices. Place your order now!
   Updated: 2025-09-01T05:42:30Z
   Total Products: 0
 - [Kelly's Candy Co](https://healthyessentialsaustralia.com.au/collections/kellys-candy-co): Shop Handsome skincare Welcome to Handsome, a modern Australian brand focused on uncomplicated, results-driven men's grooming. Built for everyday routines, Handsome men's skincare delivers clean formulations that work hard without overcomplicating things, so looking after your skin is easy, quick and effective. From daily cleansers to moisturisers and grooming essentials, Handsome skincare is designed to fit seamlessly into busy lives while keeping skin healthy, comfortable and refreshed. Good Skin. No Nonsense. Read more
-  Updated: 2026-11-16T12:05:42Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 10
 - [Keto Naturals](https://healthyessentialsaustralia.com.au/collections/keto-naturals): Keto Naturals – Smart Snacking for a Low-Carb Lifestyle Clean. Low-Carb. Keto-Friendly Welcome to Keto Naturals, a brand created for people who want delicious snacks without the heavy carbs. Popular across Keto Naturals Australia, this collection features thoughtfully crafted products designed to support low-carb and ketogenic lifestyles. From crunchy snacks to smarter pantry staples, Keto Naturals products offer flavour, convenience and nutrition for those who want to stay on track while enjoying satisfying food. Better Ingredients. Better Balance. Better Snacking. Read more
-  Updated: 2026-11-11T12:05:02Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 9
 - [Koala Eco](https://healthyessentialsaustralia.com.au/collections/koala-eco): Shop Koala Eco sustainable products at Healthy Essentials Australia. Discover eco-friendly home, kitchen & personal items. Order online and go green today!
   Updated: 2026-11-07T12:06:00Z
@@ -2189,25 +2189,25 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-17T13:38:41Z
   Total Products: 1
 - [Monster](https://healthyessentialsaustralia.com.au/collections/monster): Fuel your day with Monster energy drinks and products at Healthy Essentials Australia. Shop now for your favorite energy boosts and order online today!
-  Updated: 2026-11-10T12:05:11Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 11
 - [Mount Zero](https://healthyessentialsaustralia.com.au/collections/mount-zero): Explore Mount Zero premium olive oils and gourmet foods made from high-quality, natural ingredients. Perfect for cooking, dressings, and healthy meals.
   Updated: 2026-11-12T12:05:53Z
   Total Products: 21
 - [Nutworks](https://healthyessentialsaustralia.com.au/collections/nutworks): Discover Nutworks healthy nuts and snacks made with natural ingredients. Perfect for nutritious, guilt-free snacking anytime at home or on the go.
-  Updated: 2026-11-09T12:04:39Z
+  Updated: 2026-11-23T12:06:08Z
   Total Products: 6
 - [O'Brien](https://healthyessentialsaustralia.com.au/collections/obrien): Discover O’Brien healthy snacks and natural foods made with wholesome ingredients. Perfect for nutritious, convenient, and guilt-free snacking anytime.
   Updated: 2026-09-17T13:38:51Z
   Total Products: 2
 - [Ogilvie & co](https://healthyessentialsaustralia.com.au/collections/ogilvie-co): Explore Ogilvie & Co natural foods and pantry staples made with wholesome ingredients. Perfect for cooking, baking, and creating healthy meals at home.
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 6
 - [Random Harvest](https://healthyessentialsaustralia.com.au/collections/random-harvest): Discover Random Harvest natural foods and pantry staples made with wholesome ingredients. Perfect for healthy cooking, baking, and nutritious meals.
-  Updated: 2026-11-17T12:05:53Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 10
 - [Pukka Organic](https://healthyessentialsaustralia.com.au/collections/pukka-organic): Shop Pukka Organic Products
-  Updated: 2026-11-16T12:05:42Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 15
 - [Pure Harvest](https://healthyessentialsaustralia.com.au/collections/pure-harvest): Shop Pure Harvest
   Updated: 2026-11-08T12:06:06Z
@@ -2225,7 +2225,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-17T13:39:09Z
   Total Products: 1
 - [Simply Wize](https://healthyessentialsaustralia.com.au/collections/simply-wize): Shop Simply Wize at Healthy Essentials Australia – wholesome, better‑for‑you snacks, crackers & food products made with natural ingredients. Order now!
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 37
 - [So Moorish](https://healthyessentialsaustralia.com.au/collections/so-moorish): So Moorish – Bold Flavour. Gourmet Snacking. Delicious Snacks Made to Be Shared Welcome to So Moorish, a brand known for flavour-packed snacks made with quality ingredients. Popular across So Moorish Australia, this collection offers gourmet snack options that combine great taste with satisfying crunch. So Moorish focuses on creating snacks that are both enjoyable and convenient. Their range of So Moorish products includes roasted nuts and flavourful snack mixes designed for everyday snacking, entertaining, or sharing with friends and family. Whether you are looking for a quick snack or something special to serve at gatherings, So Moorish gourmet snacks deliver rich flavour and premium quality. Snacking Made More Enjoyable.
   Updated: 2026-10-13T11:05:56Z
@@ -2234,13 +2234,13 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-17T13:40:33Z
   Total Products: 7
 - [The Urban Larder](https://healthyessentialsaustralia.com.au/collections/the-urban-larder): Shop The Urban Larder Welcome to The Urban Larder, a collection built around quality ingredients and everyday versatility. Loved by home cooks across The Urban Larder Australia, this range focuses on real food, simple, nourishing and designed to elevate your pantry. From convenient staples to flavour-packed additions, The Urban Larder products are made for people who appreciate clean ingredients and practical kitchen solutions. Stock Your Pantry. Cook with Confidence. Read more
-  Updated: 2026-11-16T12:05:42Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 15
 - [Trentham Tucker](https://healthyessentialsaustralia.com.au/collections/trentham-tucker): Explore Trentham Tucker products featuring healthy snacks, natural treats, and gourmet delights made with quality ingredients for everyday enjoyment.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 38
 - [Valley Produce](https://healthyessentialsaustralia.com.au/collections/valley-produce): Shop Valley Produce at Healthy Essentials Australia – fresh, quality nuts, seeds & pantry staples for wholesome meals & snacks. Order now for healthy goodness!
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 7
 - [Vege Rice Crackers](https://healthyessentialsaustralia.com.au/collections/vege-rice-crackers): Shop Vege Rice Crackers at Healthy Essentials Australia – crunchy, wholesome snacks made with veggie goodness. Perfect for dips & lunches. Order now!
   Updated: 2026-11-12T12:05:53Z
@@ -2252,7 +2252,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-10-30T11:06:07Z
   Total Products: 3
 - [Walters](https://healthyessentialsaustralia.com.au/collections/walters): Indulge in Walters Angels Nougat Chocolate Biscuits 150g at Healthy Essentials Australia. Treat yourself or gift—order delicious biscuits online today!
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 25
 - [Wallaby](https://healthyessentialsaustralia.com.au/collections/wallaby): Wallaby – Smooth, Creamy Goodness Inspired by Australia Wholesome. Creamy. Naturally Delicious Welcome to Wallaby, a brand celebrated for its smooth and creamy dairy products made with quality ingredients. Known across Wallaby Australia, this collection brings together delicious options designed to offer comfort, flavour and everyday nourishment. From rich yogurts to naturally satisfying snacks, Wallaby products are crafted for people who enjoy simple foods made with care. Pure Ingredients. Creamy Enjoyment. Read more
   Updated: 2026-11-11T12:05:02Z
@@ -2267,7 +2267,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-19T12:06:57Z
   Total Products: 2
 - [Whittakers](https://healthyessentialsaustralia.com.au/collections/whittakers): Whittaker’s – Pure Chocolate. Honest Ingredients. Rich Chocolate. Crafted with Care Welcome to Whittaker’s, a chocolate brand known for quality, flavour, and tradition. Loved across Whittaker’s Australia, this collection brings together premium chocolate made with carefully selected ingredients and real cocoa. Whittaker’s focuses on making chocolate the traditional way. Their bean-to-bar process means they control the journey from cocoa bean to finished chocolate bar. This helps create the rich taste and smooth texture that chocolate lovers enjoy. Whether you enjoy classic chocolate flavours or want to explore new combinations, Whittaker’s products offer something for every chocolate fan. Chocolate Made to Be Enjoyed. Read more
-  Updated: 2026-11-18T22:56:57Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 27
 - [Wicked Nuts](https://healthyessentialsaustralia.com.au/collections/wicked-nuts): Shop Wicked Nuts
   Updated: 2026-10-21T11:07:16Z
@@ -2282,7 +2282,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-09-23T11:06:21Z
   Total Products: 6
 - [Ceres Organics March Specials](https://healthyessentialsaustralia.com.au/collections/ceres-organics-march-specials)
-  Updated: 2026-11-18T12:05:30Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 12
 - [Nando's](https://healthyessentialsaustralia.com.au/collections/nandos): Shop Nando’s Peri-Peri sauces, marinades & seasonings online at Healthy Essentials Australia. Add bold flavour to meals—order now for fast delivery!
   Updated: 2026-09-22T23:49:35Z
@@ -2294,7 +2294,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-04T12:06:55Z
   Total Products: 16
 - [Special Offers](https://healthyessentialsaustralia.com.au/collections/special-offers)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-24T12:05:41Z
   Total Products: 54
 - [Muscle Nation](https://healthyessentialsaustralia.com.au/collections/muscle-nation)
   Updated: 2026-10-25T11:08:09Z
@@ -2303,13 +2303,13 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-02T12:04:53Z
   Total Products: 4
 - [Honey & Jams](https://healthyessentialsaustralia.com.au/collections/honey-jams)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 20
 - [Cooking Oil](https://healthyessentialsaustralia.com.au/collections/cooking-oil): Shop premium Australian extra virgin olive oil from Mount Zero. Cold-pressed, vegan-friendly, and full of flavour — the perfect pantry essential. Delivered Australia-wide.
   Updated: 2026-11-07T12:06:00Z
   Total Products: 6
 - [Alcohol](https://healthyessentialsaustralia.com.au/collections/alcohol)
-  Updated: 2026-09-17T13:35:22Z
+  Updated: 2026-11-27T12:06:21Z
   Total Products: 16
 - [Collagen](https://healthyessentialsaustralia.com.au/collections/collagen)
   Updated: 2026-11-04T12:06:55Z
@@ -2321,7 +2321,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-21T12:06:33Z
   Total Products: 23
 - [Organic](https://healthyessentialsaustralia.com.au/collections/organic-1)
-  Updated: 2026-11-19T12:06:57Z
+  Updated: 2026-11-28T12:09:55Z
   Total Products: 303
 - [Hydration](https://healthyessentialsaustralia.com.au/collections/hydration)
   Updated: 2026-11-05T12:06:38Z
@@ -2330,10 +2330,10 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-21T12:06:33Z
   Total Products: 64
 - [August Special Offers](https://healthyessentialsaustralia.com.au/collections/august-special-offers)
-  Updated: 2026-11-15T12:07:26Z
+  Updated: 2026-11-25T12:05:23Z
   Total Products: 14
 - [Monthly ](https://healthyessentialsaustralia.com.au/collections/monthly-)
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-29T12:07:30Z
   Total Products: 332
 - [Add Something Extra](https://healthyessentialsaustralia.com.au/collections/add-something-extra)
   Updated: 2026-10-09T11:07:20Z
@@ -2342,7 +2342,7 @@ You will love at our great low prices. Place your order now!
   Updated: 2026-11-16T12:05:42Z
   Total Products: 24
 - [Christmas Essentials](https://healthyessentialsaustralia.com.au/collections/christmas-essentials): Shop Christmas puddings, panforte, fruit cake, nougat & festive treats, with gluten-free & vegan options. 4.99★ from 3,500+ reviews. Delivered Australia-wide.
-  Updated: 2026-11-21T12:06:33Z
+  Updated: 2026-11-24T12:05:41Z
   Total Products: 31
 
 ## Blogs
@@ -2628,6 +2628,9 @@ You will love at our great low prices. Place your order now!
   - [Christmas Entertaining Made Easy](https://healthyessentialsaustralia.com.au/blogs/hea-blog/christmas-entertaining-made-easy)
     Updated: 2026-11-09T11:41:41Z
     Author: Rumesh Lakpriya
+  - [Gluten-Free vs Wheat-Free vs Coeliac-Safe: What the Labels Mean](https://healthyessentialsaustralia.com.au/blogs/hea-blog/gluten-free-vs-wheat-free-vs-coeliac-safe-what-the-labels-mean)
+    Updated: 2026-11-26T11:07:43Z
+    Author: Rumesh Lakpriya
 
 ## Store Pages
 
@@ -2658,7 +2661,7 @@ You will love at our great low prices. Place your order now!
 - [Health Food Store in Melbourne](https://healthyessentialsaustralia.com.au/pages/health-food-store-to-melbourne): Health Food Store in Melbourne Healthy Essentials Australia is Best Health Food Store in the Melbourne. Our health food store is very famous around...
   Updated: 2021-03-17T08:06:04Z
 - [Shipping Info](https://healthyessentialsaustralia.com.au/pages/shipping-info): Healthy Essentials Australia ships nationwide using couriers and other freight carriers. Orders will be charged a flat shipping fee of $17.95 . You...
-  Updated: 2026-05-26T02:40:33Z
+  Updated: 2026-11-26T04:51:18Z
 - [Reviews](https://healthyessentialsaustralia.com.au/pages/reviews): .revcol1 { width:55%; position: relative; float:left; } .revcol2 { width:45%; position: relative; float:left; } @media only screen and (max-width: ...
   Updated: 2025-08-19T05:53:58Z
 - [Product Page Reviews](https://healthyessentialsaustralia.com.au/pages/product-page-reviews)
