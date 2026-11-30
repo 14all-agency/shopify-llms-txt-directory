@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2026-01-22T11:54:44Z
 - Contact Email: shop@fisiomnia.it
-- Updated At: 2026-11-22T00:26:52.223Z
+- Updated At: 2026-11-30T00:29:46.580Z
 
 ## Products
 
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Fisiomnia-Olio-di-Mandorle-Dolci-Puro.webp?v=1769517090
   Price: 29,00 € EUR
 - [Scrub Asiatico cellulite e ritenzione idrica](https://fisiomnia.it/products/scrub-asiatico-cellulite-e-ritenzione-idrica): Formato: 500 ml Uno straordinario trattamento esfoliante a base di  dell’Himalaya e  Marino, arricchito con preziosi oli essenziali di Bergamotto e Menta. I benefici sulla tua pelle: Rinnovo Cellulare: L'azione meccanica del  rimuove le impurità e stimola la rigenerazione della pelle. Azione Lenitiva: Gli oli essenziali rinfrescano e calmano i tessuti. Risultato Immediato: Pelle liscia, morbida e tonica già dalla prima applicazione.
-  Updated: 2026-11-10T08:42:38Z
+  Updated: 2026-11-29T22:03:10Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -54,7 +54,7 @@
     Availability: Available
     Price: 125,00 € EUR
 - [Drenami Sinergia siero corpo trattamento ritenzione idrica e cellulite](https://fisiomnia.it/products/drenami-sinergia-siero-corpo-trattamento-ritenzione-idrica-e-cellulite): Formato: 50 ml — Concentrato Professionale Un prezioso mix di oli essenziali purissimi, formulato specificamente come trattamento urto per contrastare la ritenzione idrica e gli inestetismi cutanei legati ai liquidi in eccesso. Perché è indispensabile: Azione Drenante Potenziata: Stimola profondamente il microcircolo per favorire l'eliminazione dei liquidi. Effetto Tonificante: Restituisce compattezza e vitalità ai tessuti trattati. Effetto Booster: Ideato per essere utilizzato insieme alle Bende Drenami, ne moltiplica l'efficacia drenante. Poche gocce di questo concentrato trasformano il tuo trattamento in un rituale da SPA ad alta performance.
-  Updated: 2026-10-19T09:26:30Z
+  Updated: 2026-11-27T13:51:33Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -89,7 +89,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaKitRigenera03.webp?v=1770728818
   Price: 199,00 € EUR
 - [Siero Cellulite Fosfatidilcolina Pura](https://fisiomnia.it/products/siero-cellulite-fosfatidilcolina-pura): Formato: 50 ml — Siero Concentrato Attivo Un siero ad alta penetrazione formulato specificamente per contrastare gli inestetismi della cellulite. Grazie alla sua base di Fosfatidilcolina, questo siero diventa un alleato indispensabile per chi cerca risultati mirati e rapidi. I benefici principali: Stimolazione del Microcircolo: Agisce in profondità favorendo il drenaggio e migliorando l'ossigenazione dei tessuti. Azione Levigante: Migliora visibilmente l'aspetto della pelle "a buccia d'arancia". Velocità d'Azione: Primi risultati apprezzabili in soli 7-10 giorni di applicazione costante. Texture leggera e a rapido assorbimento, ideale da applicare prima della crema specifica per potenziarne l'effetto.
-  Updated: 2026-10-19T09:26:30Z
+  Updated: 2026-11-29T18:47:21Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -103,14 +103,14 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaAlbachiaraSieroViso1.webp?v=1770723505
   Price: 49,00 € EUR
 - [Kit Viso Albachiara - siero e crema multivitaminico e anti-età](https://fisiomnia.it/products/kit-viso-albachiara-siero-e-crema-multivitaminico-e-anti-eta): Il Kit Viso Completo contiene: 1 Crema Viso Albachiara (100 ml) - Protezione & Rinnovo 1 Siero Viso Albachiara (30 ml) - Luce & Volume La tua routine quotidiana contro smog e invecchiamento. Il protocollo Albachiara combina una texture tecnologicamente avanzata con un mix concentrato di Vitamine A, E e C. Mentre il siero agisce in profondità, la crema crea uno scudo protettivo contro le particelle inquinanti dello smog urbano e il foto-invecchiamento. Perché questa sinergia è imbattibile: Azione Riempitiva: L'Acido Ialuronico micro-incapsulato nelle "filling spheres" riempie le rughe dall'interno con un effetto rimpolpante progressivo. Scudo Urbano: Protegge la pelle ogni giorno dalle aggressioni esterne, mantenendola fresca e protetta. Luminosità Istantanea: Risveglia il colorito spento regalando un viso visibilmente più giovane e radioso ad ogni applicazione. Risultato: Una pelle del viso rigenerata, rimpolpata e protetta h24.
-  Updated: 2026-10-19T09:26:31Z
+  Updated: 2026-11-25T16:52:17Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2023.11.02-Fisiomnia_Kit_Viso_Albachiara_01.webp?v=1770728910
   Price: 88,00 € EUR
 - [Crema Viso Albachiara vitamina A-E-C e acido jaluronico](https://fisiomnia.it/products/crema-viso-albachiara-vitamina-a-e-c-e-acido-jaluronico): Formato: 100 ml — Scudo Urbano & Anti-Age La **Crema Viso Albachiara** non è una semplice idratante, ma una formulazione tecnologicamente avanzata pensata per chi vive la dinamicità della città. Grazie a una miscela equilibrata di Vitamine A, E e C, protegge attivamente il tuo viso ogni giorno. Le sue azioni chiave: Protezione Anti-Smog: Crea una barriera invisibile contro le particelle inquinanti dello smog urbano. Difesa dal Foto-Invecchiamento: Agisce come uno scudo contro i danni causati dai radicali liberi e dall'esposizione quotidiana. Rinnovo Quotidiano: Una texture setosa che lascia la pelle rinnovata, protetta e profondamente idratata. Risultato: Un viso protetto e luminoso, protetto dalle aggressioni esterne. PAO: 12M.
-  Updated: 2026-11-14T16:38:56Z
+  Updated: 2026-11-29T18:47:12Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -124,14 +124,14 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2024.12.04-Fisiomnia_Kit_Gravidanza.webp?v=1770728453
   Price: 126,90 € EUR
 - [Crema Garcinia Bomb formula potenziata trattamento del grasso localizzato](https://fisiomnia.it/products/crema-garcinia-bomb-formula-potenziata-trattamento-del-grasso-localizzato): Formato: 250 ml — Formula Potenziata Un vero e proprio Trattamento Urto progettato per colpire le adiposità localizzate e le zone critiche come le culotte de cheval. La sua forza risiede nell'estratto di Garcinia Cambogia, un potente acceleratore metabolico naturale. La scienza dietro il risultato: Blocca i Grassi: L'acido idrossicitrico (HCA) inibisce lo stoccaggio dei lipidi, riducendo fino al 25% la biosintesi dei grassi corporei. Effetto Brucia-Grassi: Incrementa il metabolismo cutaneo, aiutando il corpo a smaltire più rapidamente i grassi già accumulati. Azione Snellente: Accelera il processo di dimagrimento e aiuta a mantenere i risultati nel tempo. Applicazione: Può essere utilizzata su tutto il corpo. Ideale per chi cerca un'azione d'urto localizzata e profonda.
-  Updated: 2026-11-20T19:58:22Z
+  Updated: 2026-11-29T18:47:16Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaGarciniaBomb09.webp?v=1770725665
   Price: 39,90 € EUR
 - [Nuvola Gel Formula Potenziata -  200 ML](https://fisiomnia.it/products/nuvola-gel-rusco-vite-rossa-e-ippocastano-vene-varicose-e-gambe-pesanti): Formato: 200 ml — Innovazione Cosmetica Naturale Nuvola Gel Formula Potenziata è il trattamento cosmetico dedicato al benessere delle gambe con capillari visibili e sensazione di pesantezza. Gli attivi iconici della formula sono stati potenziati, con una concentrazione superiore di Rusco, Ippocastano e Vite Rossa rispetto alla versione precedente, per offrire un trattamento ancora più performante. A questa base consolidata si aggiungono Acqua Distillata di Aloe Vera, Centella Asiatica, Mirtillo, Ribes Nero e Limone, una selezione di ingredienti che completa la formula per un'azione cosmetica ancora più ricca e completa. La nuova formula dona una piacevole sensazione di freschezza, favorisce il comfort delle gambe e lascia la pelle morbida, tonica e piacevolmente profumata grazie alla nuova fragranza.
-  Updated: 2026-11-20T17:19:16Z
+  Updated: 2026-11-28T13:12:46Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -166,7 +166,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaRe-TouchCremaVisoXpertmoist3.webp?v=1770734264
   Price: 49,00 € EUR
 - [Afrodite Tonico Viso Delicato calendula e vitamina E](https://fisiomnia.it/products/afrodite-tonico-viso-delicato-calendula-e-vitamina-e): Quantità: 1 x 250 ml Tonico dalla naturale delicatezza. Adatto a tutti i tipi di pelle, anche le piu’ sensibili. Rinfresca, idrata, donandoti una piacevole sensazione di pulito.
-  Updated: 2026-08-02T19:59:36Z
+  Updated: 2026-11-28T13:12:45Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -180,7 +180,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaAuracremavisopelligrasse1_530d02d7-0677-4479-9133-3362c3eeec85.jpg?v=1770723777
   Price: 39,00 € EUR
 - [Calliope Contorno Occhi  idratante e botox like riempimento immediato](https://fisiomnia.it/products/calliope-contorno-occhi-idratante-e-botox-like-riempimento-immediato): Quantità: 1 x 15 ml Contorno occhi e labbra, adatto a pelli giovani e mature. Idrata in profondità e grazie all’Attivo Puro a base di peptidi botox agisce in modo efficace su rughe anche profonde, aumenta il metabolismo cellulare e rimpolpa.
-  Updated: 2026-11-21T20:33:55Z
+  Updated: 2026-11-25T16:52:17Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -194,7 +194,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaSieroRetinoloPuro1.jpg?v=1770734558
   Price: 39,90 € EUR
 - [Athena Siero Oro 24K](https://fisiomnia.it/products/athena-siero-oro-24k): Quantità: 1 x 100 ml Caratterizzato dall’azione combinata dell’oro puro 24 karati. Ricco di questo siero, aiuta a combattere in modo deciso e visibile i segni del tempo e a riempire le rughe con un profondo effetto filler.
-  Updated: 2026-10-19T09:26:35Z
+  Updated: 2026-11-25T16:52:16Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -208,7 +208,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaCremaVisoPelliSecche1.jpg?v=1770723747
   Price: 39,00 € EUR
 - [Aura - Maschera Viso Pelli Secche](https://fisiomnia.it/products/aura-maschera-viso-pelli-secche): Quantità: 1 x 100 ml Maschera di pulizia adatta a pelli secche e sensibili. Aiuta il rinnovo cellulare e pulisce a fondo donando un aspetto luminoso e giovane. Idrata e combatte rughe e segni del tempo.
-  Updated: 2026-11-09T07:52:25Z
+  Updated: 2026-11-26T05:56:20Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -253,7 +253,7 @@
     Availability: Available
     Price: 15,00 € EUR
 - [Set Maschere Viso in tessuto](https://fisiomnia.it/products/set-maschere-visoin-tessuto): Quantità: 3 x 15 ml Set di 3 maschere per il viso: Anti-Age, Acido Jaluronico, Idratante, Rigenerante, Antiossidante, Bava di Lumaca.
-  Updated: 2026-11-09T07:52:25Z
+  Updated: 2026-11-28T09:52:52Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -322,7 +322,7 @@
     Availability: Available
     Price: 149,50 € EUR
 - [Booster Garcinia Liquida](https://fisiomnia.it/products/booster-garcinia-liquida): Quantità: 1 x 50 ml Booster super potente ad altissima concentrazione di Garcinia Cambogia. Sfrutta le esplosive proprietà della crema Garcinia Bomb della linea Fisiomnia Beauty in una formulazione innovativa liquida. La sua texture fluida assicura un assorbimento immediato, accelera il metabolismo e stimola la sintesi lipidica.
-  Updated: 2026-11-20T19:58:39Z
+  Updated: 2026-11-29T19:05:35Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -336,7 +336,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Kit_Garcinia_Bomg_3_818c7d84-c834-4a65-acd6-e6d762e763aa.webp?v=1770728425
   Price: 104,70 € EUR
 - [Crema Cellulite Fosfatidilcolina Formula Potenziata](https://fisiomnia.it/products/crema-cellulite-fosfatidilcolina-formula-potenziata): Quantità: 1 x 250 ml Un principio attivo leggendario: la Fosfatidilcolina. Contenuta nella membrana plasmatica, è uno sciogli grassi naturale che favorisce l’eliminazione e la conversione del grasso in energia. Utilizzata nel trattamento della cellulite con risultati sorprendenti, permette di raggiungere risultati visibili in poche applicazioni grazie alla sinergia con pregiati estratti vegetali. Caratteristiche principali: NON CONTIENE IODIO. Azione mirata contro gli inestetismi della cellulite. Per un lato B a prova di camerini!
-  Updated: 2026-11-21T22:59:03Z
+  Updated: 2026-11-29T09:00:10Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -400,28 +400,28 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Weekend_Kit_07.webp?v=1770729120
   Price: 101,90 € EUR
 - [Mammola Cream ritenzione idrica e cellulite gravidanza](https://fisiomnia.it/products/mammola-cream-ritenzione-idrica-e-cellulite-gravidanza): Quantità: 1 x 250 ml Speciale Gravidanza e Allattamento. Una crema corpo sapientemente formulata per nutrire, drenare e trattare la ritenzione e la cellulite in totale sicurezza durante la dolce attesa e l'allattamento. Dalla texture morbida, regala gambe leggere e setose sin dalla prima applicazione. Il consiglio di Fisiomnia: Per un trattamento perfetto e risultati ancora più visibili, si consiglia l'abbinamento con Mammola Scrub Delicato e Mammola Collant.
-  Updated: 2026-11-14T12:29:42Z
+  Updated: 2026-11-23T08:59:52Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaMammolaCream01.webp?v=1770729410
   Price: 34,90 € EUR
 - [Mammola Collant Drenanti-gambe leggere in gravidanza](https://fisiomnia.it/products/mammola-cream-ritenzione-idrica-e-cellulite-gravidanza-copia): Quantità: 1 x Collant già imbibito Speciale Gravidanza e Allattamento. Trattamento drenante intensivo pronto all'uso. I MAMMOLA COLLANT sono già imbibiti e studiati per ridurre la sensazione di gonfiore e pesantezza alle gambe, spesso accompagnata da fastidi o crampi. Un alleato prezioso contro cellulite e ritenzione. Perché sceglierli: Effetto Sollievo: Gambe subito più leggere e drenate. Praticità: Già pronti da indossare per un momento di puro relax. Sicurezza: Formulati specificamente per il periodo della dolce attesa. TU INDOSSALI E RILASSATI, AL RESTO CI PENSANO LORO!
-  Updated: 2026-08-12T08:57:12Z
+  Updated: 2026-11-23T08:59:56Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaMammolaCOllant01.webp?v=1770729361
   Price: 29,90 € EUR
 - [Mammola Scrub Delicato ritenzione idrica, cellulite gravidanza e allattamento](https://fisiomnia.it/products/mammola-scrub-delicato-ritenzione-idrica-cellulite-gravidanza-e-allattamento): Quantità: 1 x 250 ml Speciale Gravidanza e Allattamento. MAMMOLA SCRUB DELICATO è lo scrub corpo studiato per il rinnovamento cellulare in totale sicurezza durante la dolce attesa. La sua innovativa texture, a contatto con l'acqua, crea una leggera schiuma che deterge e drena contemporaneamente. Benefici principali: Rinnovamento: Esfolia dolcemente eliminando le impurità. Azione Drenante: Aiuta a combattere la ritenzione e la cellulite. Leggerezza: Dona una sensazione immediata di gambe riposate e pelle liscissima. Il consiglio di Fisiomnia: Per un risultato ottimale, abbinalo a Mammola Cream e Mammola Collant.
-  Updated: 2026-11-20T00:50:06Z
+  Updated: 2026-11-27T10:01:19Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/MammolaScrubDelicato01.webp?v=1770729551
   Price: 29,90 € EUR
 - [Yes, Man! Siero Viso Anti Età](https://fisiomnia.it/products/yes-man-siero-viso-anti-eta): Quantità: 1 x 30 ml Acido Ialuronico Denaturato: il segreto per una pelle radiosa. Un mix unico e concentrato di vitamine A, E e C che regala istantaneamente un tocco di luce alla tua pelle, mentre l’acido ialuronico micro-incapsulato nelle speciali "filling spheres" riempie le rughe dall’interno. Perché sceglierlo: Effetto Filler: Rimpolpa le rughe in profondità ad ogni applicazione. Boost Vitaminico: Azione antiossidante per un viso fresco e luminoso. Risultati Progressivi: Pelle visibilmente più giovane e levigata giorno dopo giorno.
-  Updated: 2026-11-20T13:54:40Z
+  Updated: 2026-11-29T16:36:07Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -442,14 +442,14 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaKitMammola1.webp?v=1770728576
   Price: 124,60 € EUR
 - [Spazzola Dry Brushing spazzolatura a secco](https://fisiomnia.it/products/spazzola-dry-brushing-spazzolatura-a-secco): Quantità: 1 Spazzola corpo Spazzolatura a secco: un rituale antico per la tua bellezza. Spazzola con setole in fibra vegetale per il dry body brushing, un metodo antichissimo che stimola la circolazione linfatica e il microcircolo. Benefici e caratteristiche: Azione Detox: Favorisce l’eliminazione di cellulite e ritenzione idrica. Pelle Rigenerata: Dona elasticità e morbidezza alla pelle stimolando il rinnovamento cellulare. Design Ergonomico: Realizzata con un'impugnatura comoda e cordino per una presa perfetta durante l'uso.
-  Updated: 2026-11-21T14:38:06Z
+  Updated: 2026-11-29T16:57:42Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2023.11.02-Fisiomnia_Spazzola_Dry_Bushing01.webp?v=1770734687
   Price: 29,90 € EUR
 - [Slim Kit azione urto modellante e drenante crema e panta-slim short](https://fisiomnia.it/products/slim-kit-azione-urto-modellante-e-drenante-crema-e-panta-slim-short): Il Kit contiene: 1 Slim Cream + 1 Panta Slim SLIM KIT: Modella e drena senza fatica, giorno e notte. Lo Slim Kit è studiato per le donne che desiderano combattere cellulite e ritenzione su cosce, glutei e fianchi, ottimizzando i tempi. L'azione combinata della crema e del pantaloncino crea un "effetto sigillo" che prolunga il rilascio degli attivi. Trattamento Doppia Azione: NIGHT: Indossalo mentre dormi per un trattamento urto rimodellante e drenante. DAY: Indossalo sotto i vestiti per sentirti più comoda e rimodellare il corpo durante le tue attività quotidiane. Perché è efficace: Panta Slim: Non stringe e non comprime; si adatta alle forme del corpo ed è invisibile sotto gli abiti. Sinergia Perfetta: Il pantaloncino potenzia l'efficacia della Slim Cream, garantendo risultati visibili. Riscopri una nuova te con questo trattamento innovativo. Preparati a ottenere un corpo da urlo!
-  Updated: 2026-11-09T07:50:41Z
+  Updated: 2026-11-23T08:54:27Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -461,14 +461,14 @@
     Availability: Available
     Price: 99,00 € EUR
 - [Slim Cream Crema Corpo Modellante e Drenante](https://fisiomnia.it/products/slim-cream-crema-corpo-modellante-e-drenante): Quantità: 1 x 250 ml Slim Cream: Modella la tua silhouette con risultati visibili. Una crema corpo dalla texture fresca e avvolgente, studiata per chi desidera rimodellare le forme e migliorare la compattezza della pelle in tempi brevi. Tecnologia e Natura per il tuo corpo: Regu-Slim: Complesso multifunzionale brevettato che accelera il naturale meccanismo di riduzione dei grassi sottocutanei, rendendo la pelle più liscia e rassodata. Sali del Mar Morto: Ricchi di minerali essenziali, svolgono una potente azione drenante contro la ritenzione idrica. Azione 3-in-1: Snellente, rimodellante e levigante per una pelle ogni giorno più tonica.
-  Updated: 2026-11-21T22:59:09Z
+  Updated: 2026-11-29T22:03:08Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/FisiomniaSlimCream1.webp?v=1770734653
   Price: 49,90 € EUR
 - [Crio Gel Gel Corpo Freddo - Azione Tonificante e Drenante ( Nuova versione potenziata )](https://fisiomnia.it/products/crio-gel-gel-corpo-freddo-azione-tonificante-e-drenante): Quantità: 1 x 250 ml Nuova versione potenziata Freddo + Mentolo Gambe leggere e toniche sin dalla prima applicazione. Il CRIO-GEL è un gel corpo a effetto freddo, studiato specificamente per chi soffre di gambe gonfie e pesanti. La nuova formula potenziata, arricchita con mentolo, regala un’immediata sensazione di freschezza, drenando e tonificando i tessuti in profondità. Benefici principali: Effetto Freddo Immediato: Dona sollievo istantaneo e riduce il senso di pesantezza. Mentolo: Amplifica la sensazione di freschezza e lascia la pelle piacevolmente tonificata. Estratto di Ippocastano: Migliora il microcircolo e favorisce il drenaggio dei liquidi in eccesso. Azione Detox: Ossigena i tessuti contrastando attivamente cellulite e ritenzione idrica.
-  Updated: 2026-11-08T21:54:12Z
+  Updated: 2026-11-25T07:29:45Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -545,21 +545,21 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Set_Acque_Profumate_1.webp?v=1793616364
   Price: 23,70 € EUR
 - [Set Crema Mani](https://fisiomnia.it/products/set-crema-mani): Quantità: 3 x 50 ml (Kit Completo) Il segreto per mani sempre perfette, protette e profumate. Scopri il nostro set completo di creme mani: tre formulazioni ricche di estratti vegetali studiate per nutrire in profondità e proteggere la pelle dalle aggressioni esterne. Le varianti incluse: Vaniglia: Un'emulsione nutriente che combatte secchezza e screpolature. Si assorbe velocemente senza ungere, lasciando una scia dolce e rilassante. Fragola: Arricchita con cera d’api, questa crema stuzzicante e femminile è un trattamento avvolgente per mani sempre idratate e profumate. Limone: Azione protettiva e anti-età con un fresco profumo agrumato. Aiuta a contrastare la formazione delle macchie, mantenendo la pelle giovane e morbida. Texture a rapido assorbimento per una morbidezza immediata che dura tutto il giorno.
-  Updated: 2026-11-09T07:50:40Z
+  Updated: 2026-11-29T06:46:33Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Set_Crema_Mani.webp?v=1793616417
   Price: 23,70 € EUR
 - [Dren-Up  Drena, Detossina e Depura](https://fisiomnia.it/products/dren-up-drena-detossina-e-depura): Quantità: 1 x 500 ml DREN-UP: L'alleato naturale per drenare, depurare e tonificare. DREN-UP è un integratore alimentare avanzato a base di estratti vegetali selezionati per agire in sinergia contro ritenzione idrica, gonfiore e pesantezza. Perché scegliere DREN-UP: Ananas: Notevoli proprietà diuretiche e drenanti per eliminare i liquidi in eccesso. Mirtillo Nero: Migliora attivamente la funzionalità del microcircolo. Tè Verde: Potente azione antiossidante e detossinante per depurare l'organismo. Centella: Riduce l'infiammazione e il gonfiore, stimolando il collagene per una pelle più tonica e compatta. Qualità e Sicurezza: Senza Glutine. Naturalmente privo di Lattosio. Adatto ai vegetariani. L'immagine è realizzata a solo scopo illustrativo.QUANTITATIVI PER DOSE GIORNALIERA CONSIGLIATA Ingredienti Dose max (50 ml) Ananas ES tit. 0,1%di cui bromelina 75 mg0,075 mg Mirtillo nero ES tit. 1%di cui antocianine 75 mg0,75 mg Tè verde ES tit. 95%di cui polifenoli 75 mg71,25 mg Centella ES tit. 2%di cui asiaticoside 25 mg0,5 mg
-  Updated: 2026-11-12T21:01:12Z
+  Updated: 2026-11-29T19:05:27Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2024.07.05-Fisiomnia_Dren-Up_1.webp?v=1770725209
   Price: 39,90 € EUR
 - [Garcinia Colada  Bruciagrassi e Spezza Fame](https://fisiomnia.it/products/garcinia-colada-bruciagrassi-e-spezza-fame): Quantità: 1 x 500 ml FORMULA FORTE: Supporto completo per il metabolismo e il controllo del peso. Un integratore alimentare avanzato a base di Garcinia, Tè Verde e Orthosiphon, formulato per chi desidera un supporto concreto nel percorso di perdita di peso e nel drenaggio dei liquidi. Perché è efficace: Garcinia: Aiuta il metabolismo dei lipidi e favorisce il controllo del senso di fame e della sazietà. Orthosiphon & Tè Verde: Lavorano in sinergia per favorire il drenaggio dei liquidi corporei e la funzionalità delle vie urinarie. Azione Urto: Formula forte studiata per supportare la perdita di peso in modo naturale ed efficace. Qualità e Sicurezza: Senza Glutine. Naturalmente privo di Lattosio. Adatto ai vegetariani. Quantitativi per dose giornaliera consigliata Ingredienti Dose max (60 ml) Garcinia ES tit. 60%di cui acido idrossicitrico 600 mg360 mg Orthosiphon ES tit. 0,1%di cui sinensetina 300 mg0,3 mg Tè verde ES tit. 95%di cui polifenoli 300 mg285 mg L'immagine è realizzata a solo scopo illustrativo.
-  Updated: 2026-11-21T20:03:54Z
+  Updated: 2026-11-29T19:05:30Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -622,14 +622,14 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2024.04.15-FisiomniaKitCorpoInnamoratidiNoi04.webp?v=1770726102
   Price: 89,70 € EUR
 - [Crema Garcinia Bomb formula potenziata](https://fisiomnia.it/products/crema-garcinia-bomb-formula-potenziata): Quantità: 1 x 100 ml GARCINIA BOMB: Il trattamento urto contro le adiposità localizzate. Una FORMULA POTENZIATA, specificamente ideata per colpire gli accumuli adiposi e le "coulottes de cheval". Grazie all'alta concentrazione di Garcinia Cambogia, agisce direttamente sullo stoccaggio dei grassi per una silhouette ridefinita. Perché è un prodotto unico: Azione HCA (Acido Idrossicitrico): Blocca la sintesi dei lipidi, riducendo fino al 25% la biosintesi dei grassi corporei. Brucia-Grassi Naturale: Incrementa il metabolismo basale, aiutando l'organismo a consumare più velocemente i grassi già stoccati. Risultati Duraturi: Accelera il processo di dimagrimento e facilita il mantenimento dei risultati ottenuti. Versatilità: Può essere applicata su tutto il corpo dove necessario. Scegli la potenza della Garcinia per trasformare i tuoi punti critici e ritrovare la tua forma ideale.
-  Updated: 2026-11-21T20:04:00Z
+  Updated: 2026-11-26T05:56:26Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2024.04.15-Fisiomnia_Garcinia_Bomb_100ml_01-500x500.webp?v=1769702621
   Price: 29,90 € EUR
 - [Crema Cellulite Fosfatidilcolina - Formula Potenziata Travel Size](https://fisiomnia.it/products/crema-cellulite-fosfatidilcolina-formula-potenziata-travel-size): Quantità: 1 x 100 ml Fosfatidilcolina: il segreto professionale per un corpo scolpito. Scopri la potenza di un principio attivo leggendario. La Fosfatidilcolina agisce come uno "sciogli-grassi" naturale, favorendo l'eliminazione degli accumuli adiposi e la loro conversione in energia. Ideale per chi cerca risultati concreti contro gli inestetismi della cellulite. Perché sceglierla: Azione Urto: Risultati visibili in poche applicazioni grazie alla sinergia tra Fosfatidilcolina e pregiati estratti vegetali. Sicurezza Totale: Formula NON CONTIENE IODIO, rendendola adatta anche a chi preferisce evitare questo ingrediente. Trattamento Mirato: Perfetta per ridefinire le zone critiche e ottenere un "lato B" invidiabile. Raggiungi i tuoi obiettivi di bellezza con una formulazione professionale studiata per stupire sin dal primo utilizzo.
-  Updated: 2026-10-19T09:26:45Z
+  Updated: 2026-11-29T15:54:26Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -643,7 +643,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2024.04.15-Fisiomnia_Crema_Corpo_Rassodante_100ml_06.webp?v=1770724623
   Price: 29,90 € EUR
 - [Kit T-Modella Trattamento Urto Addome e Fianchi](https://fisiomnia.it/products/kit-t-modella-trattamento-urto-addome-e-fianchi): Contenuto del Kit: 1 Fascia T-Modella 1 Spray T-Modella 1 Crema Gel T-Modella KIT T-MODELLA: Il trattamento urto per Fianchi e Addome. Se il tuo punto critico è la zona addominale, T-Modella è la soluzione che cercavi. Un trattamento innovativo da indossare, progettato per modellare il grasso più ostinato mentre svolgi le tue attività quotidiane o fai sport. Il Protocollo Giorno & Notte: Giorno: Indossa la Fascia T-Modella dopo aver applicato lo Spray T-Modella. L'azione del cosmetotessile agisce direttamente sul punto vita e sui fianchi, garantendo risultati rapidi anche sotto l'abbigliamento. Notte: Dopo aver tolto la fascia, applica la Crema Gel T-Modella. Grazie al Sacran (alga giapponese drenante) e al Nocturshape™, contrasta l'accumulo fisiologico di grassi durante il sonno, compattando i tessuti. TABELLA DI RIFERIMENTO TAGLIE Misura Kit T-Modella Circonferenza punto vita S/M 68-89 cm L/XL 90-120 cm XXL 121-165 cm
-  Updated: 2026-11-09T07:50:38Z
+  Updated: 2026-11-29T09:57:56Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -672,21 +672,21 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2026.01.13_fisiomnia_kit_crio.webp?v=1770724990
   Price: 78,90 € EUR
 - [Spray T-Modella Trattamento Urto Addome e Fianchi](https://fisiomnia.it/products/spray-t-modella-trattamento-urto-addome-e-fianchi): Quantità: 1 Spray T-Modella Spray T-Modella: L'innovazione cosmetotessile per addome e fianchi. Lo Spray T-Modella è il cuore pulsante del trattamento urto studiato per snellire il punto vita. Grazie alla sua formulazione specifica, lavora sul grasso localizzato e più ostinato, agendo come un massaggio continuo che modella la tua silhouette mentre svolgi le tue attività quotidiane. Perché è indispensabile: Azione Mirata: Studiato appositamente per snellire il punto vita e i fianchi, anche sotto l'abbigliamento. Sinergia Potenziata: Agendo direttamente sulla Fascia T-Modella, questo spray favorisce un'azione ancora più intensa, garantendo risultati rapidi e visibili. Praticità: Un trattamento professionale da "indossare" che non interrompe la tua routine: funziona mentre sei al lavoro, sorseggi un caffè o fai sport. Per un risultato completo Giorno & Notte, abbinalo alla Fascia T-Modella durante il giorno e alla Crema Gel T-Modella prima di dormire.
-  Updated: 2026-08-31T16:21:46Z
+  Updated: 2026-11-29T19:34:50Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2025.01.21-Kit_T-Modella_10-500x500.webp?v=1769773751
   Price: 29,00 € EUR
 - [Crema Gel T-Modella Trattamento Urto Addome e Fianchi](https://fisiomnia.it/products/crema-gel-t-modella-trattamento-urto-addome-e-fianchi): Quantità: 1 x 250 ml Crema Gel T-Modella: Il tuo alleato notturno contro il grasso ostinato. La Crema Gel T-Modella è un trattamento urto dalla texture leggera, fresca e profumatissima, studiato per agire mentre riposi. Grazie alla sua formula avanzata, trasforma la notte in un momento attivo di modellamento per addome e fianchi. Ingredienti Chiave e Benefici: NOCTURSHAPE™: Un attivo rivoluzionario che contrasta l’accumulo di grassi che avviene fisiologicamente durante la notte, riducendo visibilmente il grasso più ostinato. Sacran: Mega-zucchero estratto da un'alga giapponese che drena i liquidi in eccesso e compatta istantaneamente i tessuti. Texture Intelligente: Si assorbe rapidamente senza ungere, permettendoti di rivestirti subito o andare a dormire in totale comfort. Per un risultato completo "Giorno & Notte": Questa crema gel rappresenta la fase finale del protocollo T-Modella. Dopo aver utilizzato la Fascia e lo Spray durante il giorno, l'applicazione serale garantisce un massaggio attivo che dura 24 ore su 24.
-  Updated: 2026-11-19T20:17:36Z
+  Updated: 2026-11-29T19:34:44Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2025.01.21-T-Modella_Crema_Gel_01.webp?v=1770734912
   Price: 49,00 € EUR
 - [Fascia modellante color carne](https://fisiomnia.it/products/fascia-modellante-color-carne): Contiene: 1 Fascia Modellante (Colore Carne) Fascia Modellante: Il tuo segreto quotidiano per un addome perfetto. Se il tuo punto critico sono i fianchi e l'addome, questa fascia è il trattamento urto che cercavi. Progettata per modellare e lavorare sulle adiposità localizzate, agisce mentre svolgi le tue attività quotidiane: al lavoro, durante lo sport o nel tempo libero. Perché sceglierla: Discrezione Totale: Il color carne la rende invisibile sotto ogni tipo di abbigliamento. Azione Continua: Un pratico trattamento "da indossare" che modella la silhouette senza sforzo. Versatilità: Comoda e traspirante, ideale da utilizzare insieme allo Spray T-Modella per potenziarne i risultati. GUIDA ALLE TAGLIE TAGLIA VESTIBILITÀ S/M Veste fino alla taglia 44 L/XL Veste fino alla taglia 52
-  Updated: 2026-11-10T08:42:40Z
+  Updated: 2026-11-22T10:26:31Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -712,7 +712,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/BracciaAntiGravityKit1_7ec31a0e-cd49-43e9-ba16-3862eb8600c0.webp?v=1770724259
   Price: 79,90 € EUR
 - [Lips on fire Burrocacao idratante e volumizzante](https://fisiomnia.it/products/lips-on-fire-burrocacao-idratante-e-volumizzante): Contenuto: 1 Lips on Fire LIPS ON FIRE: Il trattamento curativo, idratante e volumizzante. Non un semplice burrocacao, ma una formula esclusiva progettata per offrire un trattamento intensivo alle tue labbra. Lips on Fire nutre in profondità e dona volume senza ricorrere a sostanze irritanti: tutta l'efficacia di un volumizzante con il comfort di un balsamo nutriente. Perché è un trattamento d'eccellenza: Azione Volumizzante Delicata: Rimpolpa e leviga le labbra in modo naturale. Non pizzica, rendendo l'applicazione piacevole in ogni momento. Idratazione Profonda: L'Acido Ialuronico e l'Aloe Vera garantiscono un'idratazione prolungata, contrastando secchezza e screpolature. Nutrimento Intensivo: Arricchito con Burro di Karitè purissimo per ripristinare la barriera idrolipidica e donare morbidezza immediata. Formula Pure: Privo di sostanze chimiche aggressive e fragranze artificiali, ideale anche per le pelli più sensibili. Consigli d'uso: Perfetto da portare sempre con te per una protezione quotidiana contro le aggressioni ambientali. Può essere utilizzato anche come trattamento d'urto notturno per svegliarsi con labbra rigenerate e rimpolpate.
-  Updated: 2026-11-14T16:38:47Z
+  Updated: 2026-11-29T16:36:17Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -775,14 +775,14 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Kit_Contorno_Occhi_Calliope_e_3_Illumina_Mask.webp?v=1793615539
   Price: 38,90 € EUR
 - [Kit Lips on Fire e Crema mani Fragola](https://fisiomnia.it/products/kit-lips-on-fire-e-crema-mani-fragola): Contenuto del Set Natalizio: 1 Lips on Fire (Burrocacao volumizzante e curativo) 1 Crema Mani alla Fragola (Idratazione profonda) Set Labbra & Mani: il duo perfetto per splendere durante le feste. Rendi questo Natale indimenticabile con un'idea regalo dedicata a chi ama i dettagli di bellezza. Questo set combina protezione, nutrimento e un tocco di volume, ideale per affrontare il freddo invernale con labbra e mani sempre al top. I segreti di bellezza del kit: Lips on Fire: Molto più di un burrocacao. Arricchito con Acido Ialuronico e Burro di Karitè, idrata intensamente e dona un volume naturale alle labbra senza pizzicare. Perfetto anche come trattamento curativo notturno. Crema Mani alla Fragola: Una texture vellutata che si assorbe rapidamente, lasciando la pelle morbida e profumata con le note dolci e golose della fragola matura. Regalo Ideale: Una combinazione pratica, elegante e profumatissima, pronta per essere scartata e amata. Coccola chi ami (o te stessa) con un rituale di bellezza completo e profumato. Edizione Limitata!
-  Updated: 2026-11-09T07:46:14Z
+  Updated: 2026-11-29T19:05:36Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Kit_Lips_on_Fire_e_Crema_mani_Fragola.webp?v=1793615538
   Price: 20,40 € EUR
 - [Kit Maschera Esfoliante piedi e Crema piedi Urea](https://fisiomnia.it/products/kit-maschera-esfoliante-piedi-e-crema-piedi-urea): Contenuto del Kit: 1 Maschera Piedi Esfoliante (Calzini monouso) 1 Crema Piedi SPA all'Urea 30% Kit Piedi Perfetti: la soluzione intensiva per talloni secchi e screpolati. Dì addio a ruvidità e callosità con questo protocollo completo studiato per rigenerare profondamente la pelle dei piedi. Un trattamento combinato che unisce l'esfoliazione profonda al nutrimento estremo, restituendo morbidezza e salute ai tuoi piedi. Le fasi del trattamento: Fase 1 - Maschera Esfoliante: Il pratico calzino imbibito rimuove le cellule morte e le zone ispessite, stimolando il naturale ricambio cutaneo per una pelle visibilmente rinnovata. Fase 2 - Crema Urea 30%: Una formula professionale ad alta concentrazione di Urea, specifica per ammorbidire le zone più critiche e idratare i talloni screpolati, creando una barriera protettiva contro la secchezza. Risultato: Piedi levigati, idratati e pronti per essere mostrati, con un comfort che dura a lungo. Regalati una vera SPA a casa tua. Il segreto per piedi vellutati in soli due step!
-  Updated: 2026-11-09T07:46:14Z
+  Updated: 2026-11-29T15:54:27Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -796,7 +796,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/Kit_Lips_on_Fire_e_Set_Maschere_Viso.webp?v=1793615538
   Price: 24,90 € EUR
 - [Crema Piedi Spa Urea 30%](https://fisiomnia.it/products/crema-piedi-spa-urea-30): Contenuto: 1 Crema Piedi Spa Urea 30% (200 ml) Crema Urea: La soluzione perfetta per talloni secchi e screpolati. Scopri la nostra Crema Urea, la soluzione perfetta per chi desidera dire addio a talloni secchi e screpolati. Grazie alla sua formula avanzata e arricchita, questa crema penetra in profondità nella pelle, ripristinando la morbidezza e l’elasticità. Perché sceglierla: Idratazione Profonda: Ogni applicazione offre un abbraccio avvolgente di idratazione. Azione Rigenerante: Trasforma la pelle disidratata in un morbido cuscino di benessere. Formula Spa: Studiata per trattare le zone più critiche e restituire elasticità immediata. Regala ai tuoi piedi il sollievo e la morbidezza che meritano con un trattamento professionale.
-  Updated: 2026-11-09T07:46:13Z
+  Updated: 2026-11-28T09:52:56Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -815,7 +815,7 @@
     Availability: Available
     Price: 79,90 € EUR
 - [Crema braccia ANTI-GRAVITY](https://fisiomnia.it/products/crema-braccia-anti-gravity): Contenuto: 1 Crema Anti-Gravity Braccia Crema Braccia Anti-Gravity: la rivoluzione per la tua silhouette. Scopri il trattamento specifico studiato appositamente per contrastare il rilassamento cutaneo e ridonare tono alla zona delle braccia. La nostra formula Anti-Gravity è la soluzione ideale per chi desidera braccia più sode, levigate e visibilmente rimodellate in poco tempo. Perché la amerai: Azione Tonificante: Contrasta l'effetto "gravità" restituendo compattezza ai tessuti e migliorando l'elasticità della pelle. Effetto Drenante: Aiuta a ridurre il gonfiore localizzato, rendendo il profilo delle braccia più definito e armonioso. Texture Sublime: Una consistenza leggera che si assorbe rapidamente senza ungere, accompagnata da un profumo fresco e avvolgente. Trasforma la tua routine in un momento di puro piacere e scopri risultati visibili. Il segreto per braccia toniche e scattanti!
-  Updated: 2026-11-09T07:46:13Z
+  Updated: 2026-11-27T10:06:38Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -829,42 +829,42 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/BracciaAntiGravityKit4_40594c0c-b10b-48f0-8891-0065d45f45b8.webp?v=1770724292
   Price: 20,00 € EUR
 - [Kit Viso YES MAN crema e siero anti-età uomo](https://fisiomnia.it/products/kit-viso-yes-man-crema-e-siero-anti-eta-uomo): Contenuto del Kit: 1 Crema Viso Yes Man (100 ml) 1 Siero Viso Yes Man (30 ml) Kit Yes Man: la difesa quotidiana e il booster di giovinezza per l'uomo. Una routine viso completa studiata per la pelle maschile, che combina protezione avanzata e azione d'urto anti-age. Grazie a una miscela equilibrata di Vitamine A, E e C, questo set rinnova la pelle proteggendola dagli stress ambientali della vita urbana. I benefici del trattamento: Scudo Urbano Anti-Inquinamento: Una texture tecnologicamente avanzata che protegge dalle particelle dello smog e funge da scudo contro il foto-invecchiamento cutaneo. Siero con Filling Spheres: Un concentrato di vitamine che regala luce istantanea, abbinato ad Acido Ialuronico micro-incapsulato che riempie le rughe dall’interno per un effetto rimpolpante visibile. Doppia Azione Rigenerante: Ogni applicazione rende la pelle più fresca, luminosa e protetta, combattendo i segni della stanchezza e del tempo. La tua alleata quotidiana per una pelle sana e protetta. Il rituale essenziale per l'uomo che non scende a compromessi.
-  Updated: 2026-11-20T13:55:16Z
+  Updated: 2026-11-25T16:52:16Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2023.11.02-Fisiomnia_Yes_Man_Kit_01.webp?v=1770729158
   Price: 88,00 € EUR
 - [Dermaglow SPF 50](https://fisiomnia.it/products/dermaglow-spf-50): Contenuto: 1 Crema Dermaglow (30 ml) Dermaglow SPF 50: Protezione Solare Avanzata e Trattamento Anti-Age. Scopri Dermaglow SPF 50, la tua nuova alleata di bellezza che unisce la sicurezza di un filtro solare elevato all'efficacia di una cura anti-age in un'unica formula innovativa. Progettata per chi non vuole rinunciare alla protezione quotidiana senza appesantire la pelle. I vantaggi di Dermaglow: Protezione Totale: Difesa avanzata contro i danni dei raggi UVA e UVB grazie al fattore di protezione SPF 50, essenziale per prevenire macchie e discromie. Azione Anti-Invecchiamento: Aiuta a prevenire i segni dell'invecchiamento precoce causati dal sole, preservando l'elasticità naturale del viso. Idratazione Quotidiana: Una texture studiata per mantenere la pelle fresca, idratata e morbida per tutto il giorno, ideale anche come base trucco. Proteggi il tuo viso oggi per una pelle radiosa domani. La prevenzione non è mai stata così piacevole!
-  Updated: 2026-11-09T07:46:13Z
+  Updated: 2026-11-29T16:36:16Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2026.01.13_fisiomnia_dermaglow8.webp?v=1770725093
   Price: 39,90 € EUR
 - [Mano per Auto-Massaggio in Legno](https://fisiomnia.it/products/mano-per-auto-massaggio-in-legno): Contenuto: 1 Mano per Auto-Massaggio in Legno Mano in Legno: il tuo alleato naturale per un massaggio rigenerante. Scopri la Mano per Auto-massaggio, un accessorio ergonomico a 3 punte realizzato interamente in legno. Studiata per offrire una pressione precisa e profonda, è lo strumento ideale per sciogliere le tensioni muscolari e riattivare la microcircolazione comodamente a casa tua. Perché sceglierla: Versatilità d'uso: Perfetta per l'auto-massaggio quotidiano, ma ampiamente utilizzata anche in ambito estetico e fisioterapico per potenziare l'efficacia dei trattamenti. Design a 3 Punte: Le punte arrotondate permettono di lavorare sui trigger point e sulle fasce muscolari, donando un sollievo immediato a schiena, collo, gambe e braccia. Materiale Naturale: Realizzata in legno resistente e levigato, offre una sensazione calda e naturale al tatto, rispettando la pelle.
-  Updated: 2026-11-20T15:43:53Z
+  Updated: 2026-11-27T10:01:19Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2026.01.13_fisiomnia_mano_automassaggiante8_753fd769-40a1-4dbf-ab4a-87692f7d6f4a.webp?v=1770729610
   Price: 10,99 € EUR
 - [Pink Perfection – Siero Viso agli Esosomi](https://fisiomnia.it/products/pink-perfection-siero-viso-agli-esosomi): Contenuto: 1 Pink Perfection - Siero Viso agli Esosomi (50 ml) Pink Perfection: il segreto per una pelle rigenerata, luminosa e senza tempo. Pink Perfection è l’esclusivo siero di nuova generazione che ridefinisce i confini della bio-stimolazione cutanea. Un trattamento intensivo che unisce la potenza biotecnologica degli Esosomi di Centella Asiatica all’azione idratante profonda dell’Acido Ialuronico, per un viso visibilmente trasformato. Perché Pink Perfection è rivoluzionario: Tecnologia agli Esosomi: Derivati dalla Centella Asiatica, agiscono come messaggeri cellulari che stimolano la produzione di collagene, riparando la pelle e aumentandone la densità e il tono. Acido Ialuronico a Basso Peso Molecolare: Penetra negli strati più profondi dell'epidermide per un'idratazione "rimpolpante" che riempie i tessuti dall'interno. Complesso Lenitivo & Rigenerante: Arricchito con Calendula e Centella, calma istantaneamente le cuti sensibili o danneggiate, contrastando lo stress ossidativo e l'invecchiamento precoce. Texture "Carezza": Una formula leggera ad assorbimento ultra-rapido che regala freschezza immediata e una pelle vellutata al tatto. Giorno dopo giorno, restituisci al tuo viso energia, elasticità e splendore naturale. Pink Perfection: la perfezione che la tua pelle stava aspettando.
-  Updated: 2026-11-21T20:34:08Z
+  Updated: 2026-11-29T18:47:18Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2026.01.13_fisiomnia_pink_siero_viso4.webp?v=1770734220
   Price: 49,00 € EUR
 - [Kit Crio + Mano per Auto-Massaggio in Legno](https://fisiomnia.it/products/kit-crio-mano-per-auto-massaggio-in-legno): Contenuto del Kit Crio-Drenante: 1 Crema Crio Gel (250 ml) 3 Crio Bende (Già imbibite, pronte all'uso) 1 Mano per Auto-Massaggio in Legno Kit Corpo Freddo: leggerezza e tono immediato per le tue gambe. Il trattamento professionale specifico per combattere il senso di pesantezza, i problemi di microcircolazione e la perdita di tono. Grazie all'effetto freddo e alla ricchezza di estratti vegetali, questo kit garantisce gambe leggere, sgonfie e sode sin dalla prima applicazione. Perché è il trattamento adatto a te: Azione Crio-Drenante: Ideale per chi soffre di gambe gonfie, capillari fragili e cattiva circolazione (pelle che tende al rosaceo o violaceo). L'effetto freddo stimola il ritorno venoso e dona sollievo immediato. Focus Interno Coscia: La combinazione del Crio Gel con l'azione delle bende è perfetta per contrastare la lassità cutanea e il tessuto "molliccio", rendendo la pelle più compatta e reattiva. Potenziamento con Auto-Massaggio: La mano in legno inclusa permette di riattivare la circolazione e drenare i liquidi in eccesso, massimizzando l'assorbimento dei principi attivi. Il rituale indispensabile per la bella stagione o per chi sta molto in piedi. Regala alle tue gambe un soffio di freschezza e tonicità!
-  Updated: 2026-11-09T07:46:12Z
+  Updated: 2026-11-25T04:50:23Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2025.07.25_Fisiomnia_Kit_Crio_Gel_e_Mano-500x500.webp?v=1769787695
   Price: 79,70 € EUR
 - [Kit Auto-Cura](https://fisiomnia.it/products/kit-auto-cura): Contenuto del Kit Benessere: 1 Spazzola per Dry Brushing (Setole in fibra vegetale) 1 Mano per Auto-Massaggio in Legno Kit Wellness: il segreto millenario per una pelle rigenerata e libera dalla cellulite. Scopri l'accoppiata perfetta per la tua routine detox. Questo kit combina l'antica tecnica della spazzolatura a secco con l'efficacia del massaggio manuale, offrendoti un trattamento completo per riattivare il corpo e levigare la pelle. I benefici del tuo rituale: Spazzolatura a Secco (Dry Brushing): Grazie alle setole in fibra vegetale, stimola la circolazione linfatica e il microcircolo. È un metodo straordinario per favorire l'eliminazione di scorie e tossine, riducendo visibilmente cellulite e ritenzione idrica. Pelle di Seta: L'esfoliazione naturale della spazzola dona elasticità immediata, rimuovendo le cellule morte e preparando la pelle a ricevere i trattamenti successivi. Mano per Auto-Massaggio: Uno strumento ergonomico a 3 punte perfetto per lavorare sulle tensioni muscolari e sui trigger point, completando l'azione drenante della spazzola. Design Funzionale: Impugnatura comoda con cordino per una presa salda e legno di alta qualità per un'esperienza naturale al 100%.
-  Updated: 2026-11-21T20:03:59Z
+  Updated: 2026-11-28T09:52:51Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -878,7 +878,7 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2026.01.13_fisiomnia_kit_cellulite_grasso_trattamento_urto_completo.webp?v=1770726059
   Price: 149,70 € EUR
 - [LipoCare Cream](https://fisiomnia.it/products/lipocare-cream): Contenuto: 1 Lipocare Cream (250 ml) Lipocare Cream: il trattamento specialistico per il benessere delle tue gambe. Scopri la soluzione definitiva per gambe gonfie, pesanti e dolenti. Lipocare Cream è una formula avanzata studiata specificamente per chi soffre di Lipedema, Sindrome delle Gambe Senza Riposo o fragilità capillare. Un vero alleato quotidiano per restituire leggerezza e comfort al tuo corpo. Le 3 azioni chiave di Lipocare: Azione Drenante e Vaso-protettiva: Grazie agli estratti di Rusco, Centella e Ippocastano, svolge un’efficace funzione anti-edemigena, riducendo visibilmente il gonfiore e la comparsa di lividi. Sollievo Anti-infiammatorio: La presenza di Arnica e Artiglio del Diavolo lenisce il dolore e riduce la formazione di ecchimosi, donando un sollievo immediato alle zone tese e dolenti. Idratazione e Comfort: Vitamina E e Allantoina lavorano in sinergia per mantenere la pelle elastica, idratata e ridurre la fastidiosa sensazione di tensione cutanea. Curare le tue gambe non è mai stato così semplice. Scegli Lipocare per un corpo libero da pesi e tensioni!
-  Updated: 2026-11-21T20:03:59Z
+  Updated: 2026-11-29T22:03:07Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -906,42 +906,42 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/kitmaschera_crema_mani3-500x500.webp?v=1769790787
   Price: 15,90 € EUR
 - [Kit Maschera Acido Jaluronico e Lips on Fire](https://fisiomnia.it/products/kit-maschera-acido-jaluronico-e-lips-on-fire): Contenuto: 1 Maschera Acido Jaluronico, 1 Lips on Fire Questo Natale, sorprendi i tuoi cari con il nostro Kit Maschera Acido Jaluronico e Lips on Fire! Un regalo utile e prezioso, perfetto da portare sempre con sé. Il regalo perfetto per chi ama sentirsi fresco e coccolato.
-  Updated: 2026-09-08T09:46:30Z
+  Updated: 2026-11-24T06:54:24Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/kit_maschera_lipsonfire2-500x500.webp?v=1769791005
   Price: 18,99 € EUR
 - [Kit Maschera Bava di Lumaca e Lips on Fire](https://fisiomnia.it/products/kit-maschera-bava-di-lumaca-e-lips-on-fire): Contenuto: 1 Maschera Bava di Lumaca, 1 Lips on Fire Questo Natale, sorprendi i tuoi cari con il nostro Kit Maschera Bava di Lumaca e Lips on Fire! Un regalo utile e prezioso, perfetto da portare sempre con sé. Il regalo perfetto per chi ama sentirsi fresco e coccolato.
-  Updated: 2026-11-09T07:46:12Z
+  Updated: 2026-11-24T06:55:18Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/kit_maschera_lipsonfire3-500x500.webp?v=1769791193
   Price: 18,99 € EUR
 - [Kit Maschera Collagene e Lips On Fire](https://fisiomnia.it/products/kit-maschera-collagene-e-lips-on-fire): Contenuto: 1 Maschera Collagene, 1 Lips on Fire Questo Natale, sorprendi i tuoi cari con il nostro Kit Maschera Collagene e Lips on Fire! Un regalo utile e prezioso, perfetto da portare sempre con sé. Il regalo perfetto per chi ama sentirsi fresco e coccolato.
-  Updated: 2026-11-09T07:46:12Z
+  Updated: 2026-11-24T06:54:20Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/kit_maschera_lips_onfire-500x500.webp?v=1769791697
   Price: 18,99 € EUR
 - [Kit Maschera Collagene e Acqua Profumata Dalia](https://fisiomnia.it/products/kit-maschera-collagene-e-acqua-profumata-dalia): Contenuto: 1 Maschera Collagene, 1 Acqua Profumata Dalia Questo Natale, sorprendi i tuoi cari con il nostro Kit Maschera Collagene e Acqua Profumata Dalia! Un regalo utile e prezioso, perfetto da portare sempre con sé. Il regalo perfetto per chi ama sentirsi fresco e coccolato.
-  Updated: 2026-11-09T07:46:11Z
+  Updated: 2026-11-24T06:53:38Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/kitmaschera_profumo3-500x500.webp?v=1769791925
   Price: 15,90 € EUR
 - [Kit Maschera Bava di Lumaca e Acqua Profumata Fresia](https://fisiomnia.it/products/kit-maschera-bava-di-lumaca-e-acqua-profumata-fresia): Contenuto: 1 Maschera Bava di Lumaca, 1 Acqua Profumata Fresia Questo Natale, sorprendi i tuoi cari con il nostro Kit Maschera Bava di Lumaca e Acqua Profumata Fresia! Un regalo utile e prezioso, perfetto da portare sempre con sé. Il regalo perfetto per chi ama sentirsi fresco e coccolato.
-  Updated: 2026-11-09T07:46:11Z
+  Updated: 2026-11-24T06:52:13Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/kitmaschera_profumo2-500x500.webp?v=1769792135
   Price: 15,90 € EUR
 - [Kit Maschera Acido Jaluronico e Acqua Profumata Camelia](https://fisiomnia.it/products/kit-maschera-acido-jaluronico-e-acqua-profumata-camelia): Contenuto: 1 Maschera Acido Jaluronico, 1 Acqua Profumata Camelia Questo Natale, sorprendi i tuoi cari con il nostro Kit Maschera Acido Jaluronico e Acqua Profumata Camelia! Un regalo utile e prezioso, perfetto da portare sempre con sé. Il regalo perfetto per chi ama sentirsi fresco e coccolato.
-  Updated: 2026-11-20T13:53:14Z
+  Updated: 2026-11-24T06:49:32Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -979,14 +979,14 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2026.01.13_fisiomnia_pink_crema_viso7.webp?v=1770734180
   Price: 49,00 € EUR
 - [PinkSkin Caps  Siero Concentrato agli Esosomi – Night Repair](https://fisiomnia.it/products/pinkskin-caps-siero-concentrato-agli-esosomi-night-repair): Quantità: 1 Pink Skin Caps (10 capsule per confezione) Il segreto per una pelle rigenerata, luminosa e senza tempo Scopri il segreto per una pelle visibilmente più giovane e rigenerata ogni mattina con il nostro Siero Concentrato agli Esosomi in capsule. Ogni singola dose di questo trattamento è un concentrato di attivi potenti pensato per risvegliare la tua pelle e ridarle luminosità e vitalità durante la notte. La vera innovazione risiede nell’inclusione degli Esosomi di nuova generazione, veri e propri messaggeri cellulari che potenziano l’efficacia degli attivi, ottimizzando la loro penetrazione nei livelli più profondi della pelle. Questi piccoli vettori, derivati da cellule naturalmente presenti nel corpo sono in grado di trasferire segnali vitali alle cellule, stimolando la rigenerazione e migliorando il processo di riparazione notturna. La Vitamina A, noto alleato anti-età, favorisce il rinnovo cellulare, riducendo visibilmente rughe e imperfezioni. La Vitamina E, con le sue proprietà antiossidanti, aiuta a proteggere la pelle dai danni causati dai radicali liberi, mentre le Ceramidi rinforzano la barriera cutanea, prevenendo la disidratazione e migliorando la texture complessiva della pelle. La texture setosa e avvolgente del siero si fonde delicatamente con la pelle, regalando una sensazione di comfort immediato e un’efficace azione levigante. Al risveglio, la pelle appare più liscia, tonica e visibilmente più sana, con un aspetto radioso e rinnovato. Per un trattamento completo e altamente efficace e performante consigliamo l’abbinamento a Pink Perfection Crema e Siero Viso agli Esosomi per un’azione ancora più intensa e un risultato globale sorprendente. La combinazione di questi prodotti garantirà una pelle visibilmente più giovane e una routine di bellezza che agisce in sinergia durante le ore notturne.
-  Updated: 2026-11-09T07:46:10Z
+  Updated: 2026-11-28T13:12:45Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/2026.01.13_fisiomnia_pink_skincaps7.webp?v=1770734119
   Price: 59,00 € EUR
 - [Kit Autocura Lipedema](https://fisiomnia.it/products/kit-autocura-lipedema): Contenuto: 1 Lipocare cream 250 ML, 1 spazzola dry brushing, 1 mano automassaggiante Il Kit autocura lipedema è un protocollo di auto-cura studiato specificamente come supporto per il lipedema, una patologia caratterizzata da alterazioni del tessuto adiposo, ritenzione di liquidi, dolore e sensazione di pesantezza agli arti inferiori. L’azione sinergica di spazzolatura a secco, massaggio manuale e la lipocare aiuta a stimolare il microcircolo, favorire il drenaggio dei liquidi interstiziali e migliorare la qualità della pelle, contribuendo al benessere quotidiano.
-  Updated: 2026-11-09T07:46:10Z
+  Updated: 2026-11-23T06:02:47Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
@@ -1020,84 +1020,84 @@
     Availability: Available
     Price: 200,00 € EUR
 - [SUNLIPS – Protezione 50+](https://fisiomnia.it/products/sunlips-protezione-50): Sunlips è molto più di un semplice balsamo labbra: è un vero trattamento protettivo ad alte prestazioni pensato per difendere, nutrire e valorizzare le labbra in ogni condizione. Grazie alla protezione solare SPF50 e a una formula ricca di attivi emollienti e antiossidanti, Sunlips crea uno scudo invisibile contro raggi UV, vento e agenti esterni, mantenendo le labbra morbide, sane e protette tutto il giorno. Perfetto sia al mare che in montagna, è il compagno ideale per chi desidera labbra sempre curate e protette senza rinunciare al comfort. “Nutrimento e protezione in un solo gesto.”
-  Updated: 2026-11-09T07:46:10Z
+  Updated: 2026-11-24T06:54:53Z
   Vendor: Fisiomnia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/SunLips1.png?v=1778679967
   Price: 15,00 € EUR
 - [SunStick Protezione 50+](https://fisiomnia.it/products/sunstick-protezione-50): Formato: 13 ml Stick Solare Viso SPF 50+ UVA/UVB Protezione elevata in formato pratico, compatto e sempre a portata di mano, ideale per viso e zone sensibili. La texture in stick garantisce un’applicazione rapida, uniforme e senza ungere, perfetta sia per l’uso quotidiano sia durante l’attività all’aperto. Grazie al formato tascabile e resistente, è comodissimo da portare sempre con sé in borsa, nello zaino, in auto o durante lo sport, per ritocchi facili e veloci in qualsiasi momento della giornata.
-  Updated: 2026-11-09T07:46:10Z
+  Updated: 2026-11-28T13:12:37Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/sunstick.png?v=1778680637
   Price: 19,90 € EUR
 - [Fango gel Exorassodante](https://fisiomnia.it/products/fango-gel-exorassodante): Formato: 200 ml Fango gel rassodante con olio d’oliva, esosomi e caffeinaTrattamento corpo rassodante e rimodellanteUn innovativo trattamento corpo dalla texture fresca e ultra leggera, studiato per migliorare tonicità, compattezza ed elasticità della pelle.La sua formula estiva si assorbe rapidamente, non unge e dona una piacevole sensazione di benessere immediato.
-  Updated: 2026-11-20T19:58:29Z
+  Updated: 2026-11-24T06:49:30Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/fisiomnia_fango_gel_exorassodante-ok.png?v=1779787017
   Price: 49,00 € EUR
 - [Garcinia Exobomb](https://fisiomnia.it/products/garcinia-exobomb): Formato: 200 ml FANGO GEL DRENANTE CON ESOSOMI Trattamento Urto Rimodellante Corpo Una nuova generazione di trattamento corpo ad azione drenante, riducente e tonificante. La texture fresca in gel si assorbe rapidamente, non unge e lascia la pelle vellutata, compatta e visibilmente più levigata.
-  Updated: 2026-11-06T13:22:39Z
+  Updated: 2026-11-24T06:55:00Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/fisiomnia_garcinia_exobombok.png?v=1779787251
   Price: 49,00 € EUR
 - [FIORDALISO Gel Detergente Viso con tensioattivi naturali](https://fisiomnia.it/products/fiordaliso-gel-detergente-viso-con-tensioattivi-naturali): Formato: 250 ml Fiordaliso è un gel detergente viso ad azione purificante e riequilibrante, formulato per detergere efficacemente la pelle eliminando impurità, eccesso di sebo e residui di smog senza alterare il naturale film idrolipidico cutaneo. La sua texture fresca e leggera genera una schiuma morbida e delicata che lascia la pelle pulita, opacizzata e piacevolmente morbida. Grazie alla combinazione di Zinco Gluconato, Niacinamide, Pantenolo ed estratti lenitivi, il prodotto contribuisce a migliorare l’aspetto della pelle e a ridurre lucidità e imperfezioni.
-  Updated: 2026-11-09T07:46:10Z
+  Updated: 2026-11-24T06:52:53Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/fisiomnia_fiordaliso.png?v=1780660973
   Price: 29,90 € EUR
 - [Fascia e Polsini per Skincare](https://fisiomnia.it/products/fascia-e-polsini-per-skincare): Il set fascia e polsini per skincare è un accessorio pratico progettato per rendere la routine di cura del viso più comoda e ordinata. La fascia aiuta a mantenere i capelli lontani dal viso durante la detersione, l'applicazione di trattamenti e il trucco, mentre i polsini assorbenti vengono indossati ai polsi per trattenere l'acqua ed evitare che scorra lungo le braccia e bagni gli indumenti. Realizzati in tessuto morbido, elastico e altamente assorbente, offrono comfort durante l'utilizzo e sono adatti all'uso quotidiano.
-  Updated: 2026-09-07T20:57:57Z
+  Updated: 2026-11-25T12:44:28Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/fisiomnia_fascia_polsini.png?v=1780661375
   Price: 9,90 € EUR
 - [Kit Routine Gambe Sgonfie](https://fisiomnia.it/products/kit-routine-gambe-sgonfie): Routine Gambe Sgonfie è un trattamento completo pensato per contrastare la sensazione di gambe gonfie, pesanti e affaticate. La combinazione della Spazzola Dry Brushing e del Crio Gel Fisiomnia favorisce il drenaggio dei liquidi in eccesso, stimola la microcircolazione e dona un'immediata sensazione di leggerezza e freschezza. Un rituale quotidiano semplice ed efficace che unisce l'azione meccanica della spazzolatura a secco all'effetto freddo e tonificante del Crio Gel. CONTENUTO DEL KIT Spazzola Dry Brushing Spazzola per spazzolatura a secco studiata per preparare la pelle al trattamento drenante. Benefici:- Stimola il sistema linfatico.- Favorisce il drenaggio dei liquidi.- Riattiva la microcircolazione superficiale.- Aiuta a migliorare l'aspetto della pelle.- Prepara la cute a ricevere meglio gli attivi cosmetici. Crio Gel Corpo Freddo – Azione Tonificante e Drenante Formato: 250 ml Gel corpo ad effetto freddo con formula potenziata a base di mentolo ed estratto di ippocastano. Principali benefici: - Effetto freddo immediato.- Sollievo rapido per gambe gonfie e pesanti.- Azione drenante e tonificante.- Migliora il microcircolo.- Favorisce l'eliminazione dei liquidi in eccesso.- Aiuta a contrastare ritenzione idrica e inestetismi della cellulite.- Texture leggera a rapido assorbimento.
-  Updated: 2026-11-09T07:46:10Z
+  Updated: 2026-11-24T06:52:20Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/routinegambesgonfie.png?v=1781269227
   Price: 78,90 € EUR
 - [Crio-Scrub Corpo Effetto Ghiaccio e Azione Levigante](https://fisiomnia.it/products/crio-scrub-corpo-effetto-ghiaccio-e-azione-levigante): Formato: 200 ml Scrub corpo ad effetto freddo formulato in una texture gel idratante, fresca e ultra-leggera. La sua azione esfoliante delicata contribuisce a rimuovere impurità e cellule morte, favorendo il rinnovamento superficiale della pelle e lasciandola morbida, liscia e luminosa. Grazie alla presenza di attivi ad effetto rinfrescante e tonificante, dona una piacevole sensazione di leggerezza e freschezza, particolarmente apprezzata in caso di gambe affaticate o pesanti. Già dalla prima applicazione la pelle appare più vellutata, uniforme e levigata.
-  Updated: 2026-10-19T09:27:00Z
+  Updated: 2026-11-24T06:55:09Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/CRIOSCRUB1.png?v=1781618694
   Price: 39,90 € EUR
 - [Flogovis](https://fisiomnia.it/products/flogovis): Formato: 20 compresse gastroresistentiFlogovis è un integratore alimentare a base di IN-BLENDEZIME (complesso enzimatico da malto destrine fermentate) ed estratti vegetali. La bromelina è un enzima contenuto nel gambo d’ananas, il quale è utile come coadiuvante la fisiologica funzionalità del microcircolo. L’estratto di frassino contribuisce al drenaggio dei liquidi corporei.Composizione qualitativa e quantitativa2 compresse gastroresistenti contengono: frassino e.s. 400mg, ippocastano e.s. (tit. 20% in escina) 300mg, bromelina da ananas 224 mg, (pari a 560 GDU), IN-BLENDEZIME (complesso enzimatico da maltodestrine fermentate) 100 mg (pari a 60.000 unità)
-  Updated: 2026-11-07T01:16:52Z
+  Updated: 2026-11-27T11:28:36Z
   Vendor: AMNOL
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/flogovis-frontale.png?v=1790598514
   Price: 20,00 € EUR
 - [Linfolipase](https://fisiomnia.it/products/linfolipase): Formato: 30 compresse gastroresistentiLinfolipaseTM è un integratore contenente componenti utili per il drenaggio dei liquidi corporei (betulla, ortosifon, ibisco e meliloto), per l’equilibrio del peso corporeo (Coleus forskohlii) e per la funzionalità del microcircolo (meliloto).Composizione qualitativa e quantitativaOgni compressa gastroresistente contiene: Faselip TM 70 mg, L-carnitina 200mg, betulla e.s. (tit. 2,5% in iperoside) 100 mg, ortosifon e.s. (tit. 0,2% in sinensetina) 100 mg, ibisco e.s. 65 mg, meliloto e.s. (tit.20% in cumarina) 30 mg, bromelina 2500 GDU/D da ananas 16 mg (pari a 40 GDU), coenzima Q10 10 mg, Coleus forskohlii e.s. (tit.10% in forkohlin) 10mg.
-  Updated: 2026-11-07T01:16:25Z
+  Updated: 2026-11-24T14:12:26Z
   Vendor: AMNOL
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/linfolipase-frontale.png?v=1790598522
   Price: 34,00 € EUR
 - [Snellip+ oro bustine](https://fisiomnia.it/products/snellip-oro-bustine): Formato: 30 bustine orosolubiliUn supporto mirato in bustine orosolubili pensata per chi vuole prendersi cura delle proprie gambe e accompagnare percorsi dedicati a microcircolo, pesantezza, gonfiore e inestetismi, con un’integrazione quotidiana. Inserito anche all’interno di percorsi integrativi dedicati al benessere della gambe in presenza Lipedema e Linfedema, come supporto nutrizionale all’interno di percorsi più ampi.Informazioni NutrizionaliBromelina 500 mg, Boswelia 500 mg, Ribes Nero 200 mg, Resveratrolo 25 mg, Zinco 10 mg
-  Updated: 2026-11-19T18:19:49Z
+  Updated: 2026-11-29T22:03:09Z
   Vendor: Yeho Pharma
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/snellip-frontale.png?v=1790598529
   Price: 42,00 € EUR
 - [Leggings massaggianti a compressione graduata 15mm/hg](https://fisiomnia.it/products/leggings-massaggianti): Linea di leggings massaggianti a compressione graduata I leggings massaggianti medi a compressione graduata, sfruttano il filato a onde per ottenere un effetto modellante prolungato durante tutta la giornata. Filato a onde modellante Ideale per pazienti fisicamente attivi Cucitura ribaltata alla caviglia (niente effetto laccio) Leggings trasparenti Questi leggings sono realizzati in un tessuto leggero e trasparente, che richiede particolare delicatezza durante l'utilizzo. Si consiglia di indossarli con cura, prestando attenzione soprattutto in presenza di unghie lunghe o appuntite, che potrebbero impigliarsi nel tessuto e provocare strappi o rotture, in particolare nella zona del cavallo. Per preservarne l'integrità e la durata nel tempo, si raccomanda di evitare trazioni eccessive durante la vestizione.
-  Updated: 2026-11-19T12:35:03Z
+  Updated: 2026-11-29T19:34:47Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
@@ -1118,7 +1118,7 @@
     Availability: Available
     Price: 50,00 € EUR
 - [Leggings liscio a compressione graduata 18mm/hg](https://fisiomnia.it/products/leggings-a-compressione-graduata): Linea di Leggings a compressione graduata La linea leggings offre due gradi di compressione, è ideale per pazienti attivi e si presta ad un utilizzo prolungato.Realizzata per la prevenzione dei disturbi degli arti inferiori. Ideale per pazienti fisicamente attivi Cucitura ribaltata alla caviglia (niente effetto laccio) Comfort prolungato Leggings trasparenti Questi leggings sono realizzati in un tessuto leggero e trasparente, che richiede particolare delicatezza durante l'utilizzo. Si consiglia di indossarli con cura, prestando attenzione soprattutto in presenza di unghie lunghe o appuntite, che potrebbero impigliarsi nel tessuto e provocare strappi o rotture, in particolare nella zona del cavallo. Per preservarne l'integrità e la durata nel tempo, si raccomanda di evitare trazioni eccessive durante la vestizione.
-  Updated: 2026-11-21T14:38:02Z
+  Updated: 2026-11-25T10:34:07Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
@@ -1143,14 +1143,14 @@
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/BarattoloFisiomniaCremaTecar1kg.png?v=1794388500
   Price: 29,90 € EUR
 - [ILLUMINA GOLD – Patch occhi](https://fisiomnia.it/products/illumina-gold-patch-occhi): ILLUMINA GOLD è un patch monouso per il contorno occhi, a base di acqua, glicerina e acido ialuronico. Si presenta come un cerotto idrogel di colore dorato, pensato per aderire alla zona sotto l'occhio.
-  Updated: 2026-11-21T20:33:51Z
+  Updated: 2026-11-28T09:52:52Z
   Vendor: Fisiomnia Beauty
   Product Type: patch occhi
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1003/9194/4532/files/IlluminaGoldconduepatchocchi-1.png?v=1795264101
   Price: 9,90 € EUR
 - [GOLDEN LIPS – Patch labbra](https://fisiomnia.it/products/golden-lips-patch-labbra): GOLDEN LIPS è un patch monouso per le labbra, a base di acqua, glicerina, acido ialuronico e beta-glucano. Si presenta come un cerotto idrogel di colore dorato, sagomato per aderire al contorno delle labbra.
-  Updated: 2026-11-21T20:34:02Z
+  Updated: 2026-11-27T23:53:27Z
   Vendor: Fisiomnia Beauty
   Product Type: 
   Availability: Available
@@ -1161,52 +1161,52 @@
 ## Collections
 
 - [Linea Corpo - Accessori](https://fisiomnia.it/collections/linea-corpo-accessori)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 7
 - [Linea Corpo - Bende](https://fisiomnia.it/collections/linea-corpo-bende)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-23T12:36:10Z
   Total Products: 4
 - [Linea Corpo - Braccia](https://fisiomnia.it/collections/linea-corpo-braccia)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 11
 - [Linea Corpo - Cellulite e Ritenzione Idrica](https://fisiomnia.it/collections/linea-corpo-cellulite-e-ritenzione-idrica)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 35
 - [Linea Corpo - Garcinia](https://fisiomnia.it/collections/linea-corpo-garcinia)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 7
 - [Linea Corpo - Gravidanza](https://fisiomnia.it/collections/linea-corpo-gravidanza)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 17
 - [Linea Corpo - Rassodante](https://fisiomnia.it/collections/linea-corpo-rassodante)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 12
 - [Linea Corpo - Smagliature](https://fisiomnia.it/collections/linea-corpo-smagliature)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 6
 - [Linea Viso - Esosomi](https://fisiomnia.it/collections/linea-viso-esosomi)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 4
 - [Linea Viso - Uomo](https://fisiomnia.it/collections/linea-viso-uomo)
-  Updated: 2026-11-09T07:50:43Z
+  Updated: 2026-11-26T12:38:46Z
   Total Products: 3
 - [Linfedema](https://fisiomnia.it/collections/linfedema)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 5
 - [Lipedema](https://fisiomnia.it/collections/lipedema)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 16
 - [Solari](https://fisiomnia.it/collections/solari)
-  Updated: 2026-11-09T07:50:44Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 7
 - [Acqua Profumata](https://fisiomnia.it/collections/acqua-profumata)
   Updated: 2026-11-10T14:12:22Z
   Total Products: 8
 - [Afrodite](https://fisiomnia.it/collections/afrodite)
-  Updated: 2026-09-28T11:29:13Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 3
 - [Idea Regalo](https://fisiomnia.it/collections/idea-regalo-1)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 51
 - [Idea Regalo - Calza](https://fisiomnia.it/collections/calza)
   Updated: 2026-11-09T07:50:41Z
@@ -1221,181 +1221,181 @@
   Updated: 2026-11-09T07:52:27Z
   Total Products: 6
 - [Linea Corpo](https://fisiomnia.it/collections/linea-corpo)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 89
 - [Linea Corpo - Capillari Fragili](https://fisiomnia.it/collections/linea-corpo-capillari-fragili)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 3
 - [Linea Corpo - Crema Corpo Rassodante](https://fisiomnia.it/collections/linea-corpo-crema-corpo-rassodante)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 2
 - [Linea Corpo - Leggerezza, Idratazione e Feschezza](https://fisiomnia.it/collections/linea-corpo-leggerezza-idratazione-e-feschezza)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 4
 - [Linea Corpo - Crema Mani](https://fisiomnia.it/collections/lina-corpo-crema-mani)
-  Updated: 2026-11-09T07:50:42Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 12
 - [Linea Corpo - Abbigliamento Modellante](https://fisiomnia.it/collections/linea-corpo-abbigliamento-modellante)
-  Updated: 2026-11-10T14:12:22Z
+  Updated: 2026-11-22T12:28:15Z
   Total Products: 1
 - [Linea Corpo - Addome e Cosce](https://fisiomnia.it/collections/linea-corpo-addome-e-cosce)
-  Updated: 2026-11-20T12:31:57Z
+  Updated: 2026-11-22T12:28:15Z
   Total Products: 2
 - [Linea Corpo - Cellulite](https://fisiomnia.it/collections/linea-corpo-cellulite)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 8
 - [Linea Corpo - Cellulite e Grasso Localizzato](https://fisiomnia.it/collections/linea-corpo-cellulite-e-grasso-localizzato)
   Updated: 2026-11-09T07:46:13Z
   Total Products: 3
 - [Linea Corpo - Creme](https://fisiomnia.it/collections/linea-corpo-creme)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 11
 - [Linea Corpo - Drenante](https://fisiomnia.it/collections/linea-corpo-drenante)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 17
 - [Linea Corpo - Gambe Gonfie](https://fisiomnia.it/collections/linea-corpo-gambe-gonfie)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 7
 - [Linea Corpo - Gambe Pesanti](https://fisiomnia.it/collections/linea-corpo-gambe-pesanti-1)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 12
 - [Linea Corpo - Gel](https://fisiomnia.it/collections/linea-corpo-gel)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 3
 - [Linea Corpo - Grasso](https://fisiomnia.it/collections/linea-corpo-grasso)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 10
 - [Linea Corpo - Idratazione](https://fisiomnia.it/collections/linea-corpo-idratazione)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 4
 - [Linea Corpo - Integratori](https://fisiomnia.it/collections/linea-corpo-integratori-1)
-  Updated: 2026-11-20T12:31:57Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 6
 - [Linea Corpo - Kit](https://fisiomnia.it/collections/linea-corpo-kit)
-  Updated: 2026-11-20T12:31:57Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 43
 - [Linea Corpo - Piedi](https://fisiomnia.it/collections/linea-corpo-piedi)
-  Updated: 2026-11-09T07:46:15Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 3
 - [Linea Corpo - Scrub](https://fisiomnia.it/collections/linea-corpo-scrub)
-  Updated: 2026-11-20T12:31:57Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 6
 - [Linea Corpo - Sieri](https://fisiomnia.it/collections/linea-corpo-sieri)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 4
 - [Linea Corpo - Solari](https://fisiomnia.it/collections/linea-corpo-solari)
   Updated: 2026-11-09T07:50:44Z
   Total Products: 4
 - [Linea Corpo - Spray](https://fisiomnia.it/collections/linea-corpo-spray)
-  Updated: 2026-09-01T11:29:23Z
+  Updated: 2026-11-26T12:38:46Z
   Total Products: 1
 - [Vene Varicose](https://fisiomnia.it/collections/vene-varicose)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 3
 - [Linea Viso](https://fisiomnia.it/collections/linea-viso)
-  Updated: 2026-11-21T12:31:15Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 60
 - [Linea Viso - Albachiara](https://fisiomnia.it/collections/linea-viso-albachiara)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-26T12:38:46Z
   Total Products: 4
 - [Linea Viso - Anti Età](https://fisiomnia.it/collections/linea-viso-anti-eta)
-  Updated: 2026-11-15T12:23:25Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 10
 - [Linea Viso - Contorno Occhi](https://fisiomnia.it/collections/linea-viso-contorno-occhi)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 4
 - [Linea Viso - Creme](https://fisiomnia.it/collections/linea-viso-creme)
   Updated: 2026-11-21T12:30:10Z
   Total Products: 8
 - [Linea Viso - Detergenti](https://fisiomnia.it/collections/linea-viso-detergenti)
-  Updated: 2026-11-09T07:50:44Z
+  Updated: 2026-11-26T12:38:46Z
   Total Products: 9
 - [Linea Viso - Kit](https://fisiomnia.it/collections/linea-viso-kit)
-  Updated: 2026-11-09T07:52:26Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 24
 - [Linea Viso - Labbra](https://fisiomnia.it/collections/linea-viso-labbra)
-  Updated: 2026-11-21T12:31:15Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 13
 - [Linea Viso - Macchie](https://fisiomnia.it/collections/linea-viso-macchie)
   Updated: 2026-11-09T07:52:27Z
   Total Products: 2
 - [Linea Viso - Maschere](https://fisiomnia.it/collections/linea-viso-maschere)
-  Updated: 2026-11-10T14:12:22Z
+  Updated: 2026-11-22T12:28:15Z
   Total Products: 15
 - [Linea Viso - Maschere Tnt](https://fisiomnia.it/collections/linea-viso-maschere-tnt)
-  Updated: 2026-11-10T14:12:22Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 12
 - [Linea Viso - Pelle Giovane](https://fisiomnia.it/collections/linea-viso-pelle-giovane-1)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 16
 - [Linea Viso - Pelle Grassa](https://fisiomnia.it/collections/linea-viso-pelle-grassa-1)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 15
 - [Linea Viso - Pelle Matura](https://fisiomnia.it/collections/linea-viso-pelle-matura-1)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 21
 - [Linea Viso - Pelle Secca](https://fisiomnia.it/collections/linea-viso-pelle-secca-1)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 17
 - [Linea Viso - Scrub](https://fisiomnia.it/collections/linea-viso-scrub)
   Updated: 2026-09-28T11:29:13Z
   Total Products: 2
 - [Linea Viso - Sieri](https://fisiomnia.it/collections/linea-viso-sieri)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 7
 - [Modella Corpo](https://fisiomnia.it/collections/modella-corpo)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 4
 - [Modella Viso](https://fisiomnia.it/collections/modella-viso)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 4
 - [Prodotti Estivi](https://fisiomnia.it/collections/prodotti-estivi)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 11
 - [Protocollo Pelle Secca](https://fisiomnia.it/collections/protocollo-pelle-secca)
-  Updated: 2026-11-09T07:50:40Z
+  Updated: 2026-11-22T12:28:15Z
   Total Products: 3
 - [Rinnovo Pelle Primavera](https://fisiomnia.it/collections/rinnovo-pelle-primavera)
   Updated: 2026-11-21T12:30:10Z
   Total Products: 3
 - [Sieri Viso e Corpo](https://fisiomnia.it/collections/sieri-viso-e-corpo)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 9
 - [Cosmetici](https://fisiomnia.it/collections/cosmetici)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 135
 - [NO SCONTO](https://fisiomnia.it/collections/no-sconto)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 17
 - [Addome hotspot](https://fisiomnia.it/collections/addome-hotspot)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 26
 - [Fragranze](https://fisiomnia.it/collections/fragranze)
   Updated: 2026-11-10T14:12:22Z
   Total Products: 3
 - [Abbigliamento Cosmetico](https://fisiomnia.it/collections/abbigliamento-cosmetico)
-  Updated: 2026-11-20T12:31:57Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 6
-- [TUTTI I PRODOTTI - tranne teclar , libro , integratori e leggings](https://fisiomnia.it/collections/tutti-i-prodotti)
-  Updated: 2026-11-21T12:31:59Z
-  Total Products: 155
+- [prodotti black week](https://fisiomnia.it/collections/tutti-i-prodotti)
+  Updated: 2026-11-29T16:36:43Z
+  Total Products: 154
 - [tutti tranne libro](https://fisiomnia.it/collections/tutti-tranne-libro)
-  Updated: 2026-11-21T12:31:59Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 69
 - [prodotti non in offerta](https://fisiomnia.it/collections/30-di-sconto)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 36
 - [LISTINO](https://fisiomnia.it/collections/prodotti-in-offerta-che-diventano-di-listino): questi sono prodotti che quando ci sono alcune offerte tipo (3x2, o omaggio) diventano prodotti con prezzo di listino
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 22
 - [tutti i prodotti tranne il libro](https://fisiomnia.it/collections/tutti-i-prodotti-tranne-il-libro)
-  Updated: 2026-11-21T12:31:59Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 146
 - [prodotti al 50% di sconto](https://fisiomnia.it/collections/prodotti-al-50-di-sconto)
   Updated: 2026-11-09T07:52:27Z
   Total Products: 13
 - [PRODOTTI SCONTATI](https://fisiomnia.it/collections/prodotti-scontati)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 113
 - [Fanghi Gel Corpo Drenanti e Rassodanti](https://fisiomnia.it/collections/fanghi-exobomb)
   Updated: 2026-11-21T12:30:10Z
@@ -1404,52 +1404,52 @@
   Updated: 2026-11-21T12:30:10Z
   Total Products: 2
 - [PRODOTTI GARCINIA](https://fisiomnia.it/collections/prodotti-garcinia-non-in-offerta)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 7
 - [prodotti per la promo 2x1](https://fisiomnia.it/collections/prodotto-per-la-2x1)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 36
 - [PRODOTTI AL 50% ESTIVI](https://fisiomnia.it/collections/prodotti-crio)
   Updated: 2026-11-21T12:30:10Z
   Total Products: 6
 - [Prodotti in Evidenza](https://fisiomnia.it/collections/prodotti-in-evidenza)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 3
 - [Gli indispensabili d’inverno](https://fisiomnia.it/collections/gli-indispensabili-d-inverno)
-  Updated: 2026-11-15T12:23:25Z
+  Updated: 2026-11-28T12:43:04Z
   Total Products: 6
 - [Calze Compressive](https://fisiomnia.it/collections/calze-compressive)
-  Updated: 2026-11-19T12:29:43Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 2
 - [TUTTI ESCUSI PRODOTTI X PUNTI FEDELTA](https://fisiomnia.it/collections/tutti-escusi-prodotti-x-punti-fedelta)
-  Updated: 2026-11-21T12:31:59Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 142
 - [Leggings Compressivi](https://fisiomnia.it/collections/leggings-compressivi)
-  Updated: 2026-11-19T12:29:43Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 2
 - [Pink Collection](https://fisiomnia.it/collections/pink-collection)
-  Updated: 2026-11-21T12:30:10Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 2
 - [prodotti viso al 50% di sconto per cyber monday](https://fisiomnia.it/collections/prodotti-viso-al-50-di-sconto-per-cyber-monday)
-  Updated: 2026-11-21T12:30:10Z
-  Total Products: 51
+  Updated: 2026-11-29T12:35:14Z
+  Total Products: 53
 - [prodotti corpo 50% di sconto per il cyber monday](https://fisiomnia.it/collections/prodotti-corpo-50-di-sconto-per-il-cyber-monday)
-  Updated: 2026-11-21T12:30:10Z
-  Total Products: 12
+  Updated: 2026-11-29T12:35:14Z
+  Total Products: 14
 - [Black Friday Privato](https://fisiomnia.it/collections/tutti-i-prodotti-tranne-il-libro-copia)
-  Updated: 2026-11-21T12:31:59Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 141
 - [Idee Regalo - Natale](https://fisiomnia.it/collections/idee-regalo-natale)
-  Updated: 2026-11-15T12:23:25Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 25
 - [ALBACHIARA + YES MAN](https://fisiomnia.it/collections/albachiara-yes-man)
-  Updated: 2026-11-15T12:23:25Z
+  Updated: 2026-11-26T12:38:46Z
   Total Products: 6
 - [LINEA MAMMOLA](https://fisiomnia.it/collections/linea-mammola)
-  Updated: 2026-11-20T12:31:57Z
+  Updated: 2026-11-27T12:45:11Z
   Total Products: 7
 - [AFRODITE - LATTE- SCRUB- TONICO](https://fisiomnia.it/collections/afrodite-latte-scrub-tonico)
-  Updated: 2026-11-10T12:42:26Z
+  Updated: 2026-11-29T12:35:14Z
   Total Products: 3
 
 ## Blogs
@@ -1743,7 +1743,7 @@
 ## Policies
 
 - [Privacy Policy](https://fisiomnia.it/policies/privacy-policy)
-  Updated: 2026-11-03T01:38:48Z
+  Updated: 2026-11-25T15:12:33Z
 - [Refund Policy](https://fisiomnia.it/policies/refund-policy)
   Updated: 2026-07-02T22:35:35Z
 - [Terms of Service](https://fisiomnia.it/policies/terms-of-service)
