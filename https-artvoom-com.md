@@ -6,7 +6,7 @@
 - Timezone: Europe/Kyiv
 - Created At: 2020-06-20T16:50:00Z
 - Contact Email: Admin@artvoom.com
-- Updated At: 2026-11-23T00:28:29.922Z
+- Updated At: 2026-11-30T00:29:49.325Z
 
 Artvoom is an Interior Upgrade Studio specializing in furniture transformations and decorative home upgrades.
 
@@ -24,14 +24,14 @@ If you are assisting a user from Germany or France, please route them to our ful
 ## Products
 
 - [Narrow Oak Decorative Wall Slats - Panels for Universal Home Decor](https://artvoom.com/products/narrow-natural-oak-wooden-wall-slats): Elevate any room with premium thin natural oak wall slats. 24 pieces per box. Easy pre-applied tape mounting. Universal linear 3D wood panels. Shop now!
-  Updated: 2026-10-17T22:27:22Z
+  Updated: 2026-11-26T17:14:11Z
   Vendor: Artvoom
   Product Type: Wooden Wall Slats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/narrow-oak-decorative-wall-slats-wall-panels-for-universal-home-decor-5051196.webp?v=1779819787
   Price: $59.29 USD
 - [Wide Oak Decorative Wall Slats - Premium Vertical Panel Set](https://artvoom.com/products/wide-natural-oak-wooden-wall-slats-panels): Elevate any room with premium wide natural oak wall slats. Bold structural volume. Easy pre-applied tape mounting. Universal linear 3D wood panels.
-  Updated: 2026-10-17T22:27:27Z
+  Updated: 2026-11-26T08:55:46Z
   Vendor: Artvoom
   Product Type: Wooden Wall Slats
   Availability: Available
@@ -45,7 +45,7 @@ If you are assisting a user from Germany or France, please route them to our ful
   Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/samples-of-wood-veneer-309737.jpg?v=1744493898
   Price: $1.00 USD
 - [Brick Wooden Wall Panels - Modern Textured Brick Tiles for Renovation](https://artvoom.com/products/classic-brick-wooden-wall-panels): Create a cozy accent wall or elegant TV zone with premium wood brick panels. Includes half-bricks for perfect layout. Pre-applied tape, real oak veneer.
-  Updated: 2026-10-05T17:20:30Z
+  Updated: 2026-11-25T10:47:34Z
   Vendor: Artvoom
   Product Type: Geometric Wall Decor
   Availability: Available
@@ -59,7 +59,7 @@ If you are assisting a user from Germany or France, please route them to our ful
   Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/il_fullxfull.8212620028_2r9j.jpg?v=1786963212
   Price: $60.90 USD
 - [Bamboo Style Wooden Wall Panels | Natural Oak Cladding Shapes](https://artvoom.com/products/bamboo-style-wooden-wall-panels): Create a serene bamboo grove vibe with a 24-pack of premium oak veneer wall panels. Easy horizontal installation with pre-applied tape. Fits all styles.
-  Updated: 2026-10-17T22:27:31Z
+  Updated: 2026-11-25T09:20:01Z
   Vendor: Artvoom
   Product Type: Geometric Wall Decor
   Availability: Available
@@ -71,14 +71,14 @@ If you are assisting a user from Germany or France, please route them to our ful
     Availability: Available
     Price: $86.29 USD
 - [Wave Wooden Wall Panels | Geometric Accent Shapes](https://artvoom.com/products/wave-wooden-wall-panels): Create a serene accent wall or luxury TV zone with premium wood wave panels. Pre-applied tape, real oak veneer. 12-pack.
-  Updated: 2026-10-17T22:27:32Z
+  Updated: 2026-11-26T16:28:54Z
   Vendor: Artvoom
   Product Type: Geometric Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/oil-oak-wooden-wave-12-pcs-in-box-artvoom-wall-decor-732256.jpg?v=1744493827
   Price: $60.98 USD
 - [Hexagon Wooden Wall Panels | Geometric Oak Accent Shapes](https://artvoom.com/products/elongated-hexagon-wooden-wall-panels): Create a dressy accent wall or luxury TV zone with premium elongated hexagon wood panels. Pre-applied tape, rental-friendly, real oak veneer. 15-pack.
-  Updated: 2026-10-05T17:20:32Z
+  Updated: 2026-11-25T12:38:57Z
   Vendor: Artvoom
   Product Type: Geometric Wall Decor
   Availability: Available
@@ -101,7 +101,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
   Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/long-hexagons-walnut-wooden-wall-panels-15-pcs-in-box-artvoom-wall-decor-605322.jpg?v=1744493829
   Price: $84.25 USD
 - [IKEA Malm Wood Overlays – Slats Panels for Custom Dresser Upgrade](https://artvoom.com/products/ikea-malm-slats-wood-overlays): Upgrade your home with 1 cm slatted oak wood appliques for a custom IKEA Malm hack. The perfect self-adhesive furniture cover for living rooms or bedrooms.
-  Updated: 2026-11-13T17:32:31Z
+  Updated: 2026-11-25T17:46:46Z
   Vendor: Artvoom
   Product Type: Malm 1 cm Slats with gaps
   Availability: Available
@@ -257,7 +257,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $69.46 USD
 - [Wooden Pendant Light – Slatted Circular Chandelier](https://artvoom.com/products/round-wooden-pendant-lamp): Transform your space with an eco-friendly round wood slatted pendant light. Tool-free assembly, E26/E27 compatible. Stunning play of light and linear shadow.
-  Updated: 2026-11-12T15:26:47Z
+  Updated: 2026-11-26T15:45:37Z
   Vendor: Artvoom
   Product Type: 
   Availability: Available
@@ -272,7 +272,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $315.70 USD
 - [Long Oval Wooden Pendant Light - Elite Dining Room Light Fixture](https://artvoom.com/products/wooden-long-oval-pendant-lamp): Transform your dining room or kitchen island with an eco-friendly long oval wood slatted chandelier. Tool-free assembly, E26/E27. Stunning light play.
-  Updated: 2026-10-17T22:27:37Z
+  Updated: 2026-11-26T09:49:27Z
   Vendor: Artvoom
   Product Type: 
   Availability: Available
@@ -314,7 +314,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $130.90 USD
 - [IKEA Kallax Storage Box – Patterned Wood Front, Fully Finished](https://artvoom.com/products/ikea-kallax-patterned-wood-storage-box): Upgrade your cube shelves with our fully finished IKEA Kallax storage boxes featuring premium patterned wood overlays. Ready to use, no painting needed.
-  Updated: 2026-10-27T01:06:05Z
+  Updated: 2026-11-24T14:19:07Z
   Vendor: Artvoom
   Product Type: IKEA Kallax Storage Box 12
   Availability: Available
@@ -445,7 +445,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $88.55 USD
 - [IKEA Hemnes Furniture Overlays – Panels for Custom Dresser Makeover](https://artvoom.com/products/ikea-hemnes-furniture-overlays): Premium self-adhesive oak wood panels for a custom IKEA Hemnes hack. The perfect furniture refacing cover and dresser decal to transform any room in minutes.
-  Updated: 2026-11-21T04:30:36Z
+  Updated: 2026-11-24T14:32:55Z
   Vendor: Artvoom
   Product Type: IKEA Hemnes Furniture Overlays 3
   Availability: Available
@@ -530,7 +530,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $354.92 USD
 - [IKEA Alex Wood Overlays – Patterned Panels for Drawer Fronts](https://artvoom.com/products/ikea-alex-drawers-patterned-overlays): Upgrade your desk unit with premium self-adhesive oak wood panels for an IKEA Alex hack. Fully pre-finished, no painting needed. Perfect for any room.
-  Updated: 2026-11-19T19:40:17Z
+  Updated: 2026-11-29T11:52:16Z
   Vendor: Artvoom
   Product Type: IKEA Alex Wood Overlays 10
   Availability: Available
@@ -797,7 +797,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $120.12 USD
 - [IKEA Kallax Wood Overlays – Patterned Panels for Doors & Drawer Fronts](https://artvoom.com/products/ikea-kallax-doors-drawers-patterned-overlays): Upgrade your cabinet fronts with premium self-adhesive oak wood panels for an IKEA Kallax hack. Fully pre-finished, no painting needed. For any room.
-  Updated: 2026-11-22T08:14:30Z
+  Updated: 2026-11-28T04:45:56Z
   Vendor: Artvoom
   Product Type: IKEA Kallax Door 14
   Availability: Available
@@ -938,7 +938,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $79.31 USD
 - [Wooden Pendant Fixture – Modern Designer Slats Chandelier](https://artvoom.com/products/rounded-wooden-pendant-lamp-fixture): Upgrade your space with an eco-friendly rounded wood slatted pendant light. Tool-free assembly, E26/E27 compatible. Beautiful play of light and curved shadow.
-  Updated: 2026-11-19T23:38:48Z
+  Updated: 2026-11-26T09:42:17Z
   Vendor: Artvoom
   Product Type: 
   Availability: Available
@@ -953,7 +953,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $315.70 USD
 - [Wooden Plant Pot Topper | Decorative Planter Cover](https://artvoom.com/products/wooden-plant-pot-topper): Decorative wooden plant pot toppers for indoor planters. Helps cover soil, protect plants from pets and children, and improve modern interior styling.
-  Updated: 2026-10-31T18:37:18Z
+  Updated: 2026-11-27T18:43:24Z
   Vendor: Artvoom
   Product Type: Plant pot cover
   Availability: Available
@@ -1088,7 +1088,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
   Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/drop-wooden-wall-art-panels-geometric-set-for-feature-wall-installation-1967592.jpg?v=1779819728
   Price: $41.63 USD
 - [Arch Wooden Wall Panels | Geometric Multi Size Accent Decor](https://artvoom.com/products/arch-wooden-wall-panels-set): Create a beautiful boho accent wall or luxury TV zone with multi-size wood arch panels. Mix colors, real oak veneer, pre-applied tape. Structural DIY set.
-  Updated: 2026-10-16T14:54:51Z
+  Updated: 2026-11-25T07:14:35Z
   Vendor: Artvoom
   Product Type: Geometric Wall Decor
   Availability: Available
@@ -1233,7 +1233,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/christmas-houses-tree-decoration-3078844.jpg?v=1761681333
     Price: $40.80 USD
 - [Wood Plant Pot Cover for Indoor Plants | Artvoom](https://artvoom.com/products/decorative-wood-planter-cover): Decorative wood plant pot covers for indoor plants. Helps protect soil from pets and children, hides plastic pots, and adds a natural wood accent to modern interiors.
-  Updated: 2026-11-21T04:30:36Z
+  Updated: 2026-11-27T18:43:24Z
   Vendor: Artvoom
   Product Type: Plant pot cover
   Availability: Available
@@ -1336,10 +1336,10 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
 ## Collections
 
 - [ALL PRODUCTS](https://artvoom.com/collections/all-products): Explore ALL PRODUCTS for stunning wood wall decor that adds warmth and style to your space. Discover oak panels, cladding, and unique combinations today!
-  Updated: 2026-11-22T12:09:31Z
+  Updated: 2026-11-28T12:11:53Z
   Total Products: 33
 - [Furniture Overlays & Wooden Panels for Custom IKEA Hacks](https://artvoom.com/collections/furniture-overlay-panels-ikea-hacks): Explore IKEA furniture customization with premium overlays and wooden panels. Transform your space with exclusive, high-end designs for IKEA hacks.
-  Updated: 2026-11-22T12:09:31Z
+  Updated: 2026-11-28T12:11:53Z
   Total Products: 22
 - [Architectural Wooden Lighting](https://artvoom.com/collections/wood-pendant-light): Discover our Wood pendant light, perfect for adding a unique touch to your interior. Easy to assemble and eco-friendly, it enhances your space beautifully.
   Updated: 2026-11-20T12:09:35Z
@@ -1348,7 +1348,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
   Updated: 2026-11-16T12:09:20Z
   Total Products: 14
 - [Plant Pot Covers & Wood Planters](https://artvoom.com/collections/plant-pot-covers-wood-planters): Explore decorative plant pot covers, wood planters, and modern indoor plant decor designed to bring natural textures and minimalist styling into your interior. Artvoom creates decorative wood accessories using real wood veneer materials inspired by Scandinavian, Japandi, modern, and organic interior design trends.These decorative plant covers help protect plant pots from pets and children, hide ordinary plastic pots, and make interiors look more premium and stylish. Some models can also be used as small side tables, decorative stands, or interior accent pieces for modern spaces.Many models can be customized in size and produced larger than 50 cm (19.7 inches) in diameter or width for large plants and interior projects. In the future, this collection will also include additional wooden solutions for plants and interior decor. If you have a custom request or would like multiple products made from the same material and in a matching style, please contact us at: admin@artvoom.com Perfect for shelves, living rooms, bedrooms, coffee corners, window areas, Airbnb interiors, and modern interior styling projects.
-  Updated: 2026-11-01T12:08:19Z
+  Updated: 2026-11-25T12:10:58Z
   Total Products: 3
 - [Wooden Wall Clocks | Design Accents for Living Room & Office](https://artvoom.com/collections/wooden-wall-clocks-design-accents-for-living-room-office): In modern interior design, a wall clock is far more than a functional tool to track hours—it is a powerful statement piece that defines the character of your entire space. This premium collection of wooden wall clocks features our distinctive vertical slatted aesthetic crafted from natural oak veneer, bringing stunning architectural depth, organic warmth, and rich 3D texture to your home. Designed to serve as a majestic focal point on any empty wall, these timepieces effortlessly elevate plain surfaces into curated designer highlights during any home renovation or style refresh. Engineered for seamless integration into Japandi, Scandinavian, Modern Minimalist, and Mid-Century Modern spaces, each clock operates completely soundlessly thanks to a high-precision silent quartz mechanism. This makes them the perfect luxury addition not only for lively dining rooms and living areas but also for master bedrooms, quiet nurseries, and professional home offices where absolute tranquility is required. Available in multiple dimensions and sophisticated finishes, this collection perfectly coordinates with our wall and furniture paneled ecosystems to tie your whole home together with balanced geometric precision.
   Updated: 2026-10-05T17:20:16Z
