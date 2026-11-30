@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2018-12-15T16:04:33Z
 - Contact Email: amy@amyscoffeemugs.com
-- Updated At: 2026-11-22T00:53:58.117Z
+- Updated At: 2026-11-30T00:48:25.842Z
 
 Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our collection includes artist-designed mugs, insulated tumbler cups, and travel mugs made to bring joy, warmth, and a personal touch to every sip.
 
@@ -127,7 +127,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-happy-narwhal-pattern-tumbler-cup-at-amys-coffee-mugs-103584.jpg?v=1759439077
   Price: $31.95 USD
 - [Owl Always Love You Mug | Cute Owl Valentine Coffee Cup](https://amyscoffeemugs.com/products/owl-always-love-you-cute-owl-mug): Cute owl coffee mug with “owl always love you” message and pink-brown owl artwork. A ceramic gift for owl lovers, couples, and anniversaries.
-  Updated: 2026-11-20T12:42:25Z
+  Updated: 2026-11-22T11:02:14Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -274,7 +274,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-pink-gingham-mug-at-amys-coffee-mugs-726271.jpg?v=1646615503
     Price: $21.95 USD
 - [Personalized Purple Gingham Mug | Custom Drinkware Gift for Her](https://amyscoffeemugs.com/products/personalized-purple-gingham-mug): Personalized Purple Gingham Mug with a purple and white gingham pattern and custom name in purple script. Dishwasher & microwave-safe. Great gift for her.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-11-24T20:55:26Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -728,8 +728,8 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/green-gingham-travel-mug-at-amys-coffee-mugs-858186.jpg?v=1762525656
   Price: $29.95 USD
-- [Pink Gingham Travel Mug | Insulated Stainless Steel](https://amyscoffeemugs.com/products/pink-gingham-travel-mug): Pink and white gingham pattern on an insulated stainless steel travel mug. Dishwasher safe and designed for everyday hot or cold drinks.
-  Updated: 2026-11-20T12:42:58Z
+- [Pink Gingham Travel Mug | 15 oz Insulated Stainless Steel](https://amyscoffeemugs.com/products/pink-gingham-travel-mug): Pink and white gingham travel mug with diagonal checks. This 15 oz insulated stainless steel mug makes a cute gift for fans of gingham and cottage style.
+  Updated: 2026-11-29T15:41:22Z
   Vendor: Amy's Coffee Mugs
   Product Type: Travel Mug
   Availability: Available
@@ -827,7 +827,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-orange-polka-dot-mug-at-amys-coffee-mugs-198196.jpg?v=1646723055
     Price: $21.95 USD
 - [Personalized Pink Polka Dot Mug | Custom Coffee Mug Gift](https://amyscoffeemugs.com/products/personalized-pink-polka-dot-mug): Personalized pink polka dot mug with a custom name on both sides. A cute coffee mug gift for pink lovers, birthdays, teachers, coworkers, and friends.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-11-23T20:38:52Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1022,8 +1022,8 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-green-frog-pattern-mug-at-amys-coffee-mugs-720646.jpg?v=1646409562
     Price: $19.95 USD
-- [Red Green Watermelon Mug | Summer Fruit Coffee Cup](https://amyscoffeemugs.com/products/red-green-watermelon-mug): Enjoy our Red & Green Watermelon Mug with fun fruity design! Perfect for summer vibes & watermelon lovers. Microwave & dishwasher safe. Great gift!
-  Updated: 2026-11-20T12:43:21Z
+- [Red & Green Watermelon Mug | Summer Fruit Coffee Cup](https://amyscoffeemugs.com/products/red-green-watermelon-mug): Red and green watermelon coffee mug with black seeds and a striped green rind design. A fun ceramic gift for watermelon lovers and summer kitchens.
+  Updated: 2026-11-28T10:04:00Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1148,8 +1148,8 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/red-polka-dot-mug-at-amys-coffee-mugs-685002.jpg?v=1646409465
     Price: $19.95 USD
-- [Yellow Polka Dot Mug | Cute Coffee Mug | Dishwasher-Safe Gift](https://amyscoffeemugs.com/products/yellow-polka-dot-mug): Brighten your day with our Yellow Polka Dot Mug! Perfect for coffee lovers, it's microwave and dishwasher-safe, and makes a great gift for any occasion.
-  Updated: 2026-11-20T12:43:36Z
+- [Yellow Polka Dot Mug | Yellow & White Ceramic Coffee Cup](https://amyscoffeemugs.com/products/yellow-polka-dot-mug): Yellow and white polka dot coffee mug with a retro-inspired pattern. A cheerful ceramic gift for polka dot lovers and fans of yellow kitchen decor.
+  Updated: 2026-11-28T07:10:40Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1576,7 +1576,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-pink-gingham-travel-mug-at-amys-coffee-mugs-228335.jpg?v=1759439086
   Price: $31.95 USD
 - [Personalized Purple Gingham Travel Mug | Custom Name Design](https://amyscoffeemugs.com/products/personalized-purple-gingham-travel-mug): Purple gingham travel mug personalized with your name in purple script. A 15 oz insulated stainless steel gift for purple lovers and gingham check fans.
-  Updated: 2026-11-20T12:44:16Z
+  Updated: 2026-11-22T12:36:18Z
   Vendor: Amy's Coffee Mugs
   Product Type: Travel Mug
   Availability: Available
@@ -1813,8 +1813,8 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/alternative-black-and-purple-plaid-tumbler-cup-at-amys-coffee-mugs-125560.jpg?v=1759439092
   Price: $31.95 USD
-- [Crabby without my Coffee - Cute Crab Mug | Funny Gift for Crab Lovers](https://amyscoffeemugs.com/products/crabby-without-my-coffee-cute-crab-mug): Crabby without my Coffee - Cute Crab Mug featuring red crab and playful phrase. Dishwasher & microwave-safe. Great gift for crab lovers & coffee fans.
-  Updated: 2026-11-20T12:44:41Z
+- [Crabby without my Coffee - Cute Crab Mug | Funny Coffee Cup](https://amyscoffeemugs.com/products/crabby-without-my-coffee-cute-crab-mug): Funny crab coffee mug with a smiling red crab and the saying “Crabby without my coffee.” A ceramic gift for coffee lovers, beach lovers, and coworkers.
+  Updated: 2026-11-29T19:15:57Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2234,7 +2234,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-purple-elephant-mug-at-amys-coffee-mugs-407999.jpg?v=1646922286
     Price: $19.95 USD
 - [2 Peas in a Pod Mug | Best Friend & Couple Coffee Cup](https://amyscoffeemugs.com/products/2-peas-in-a-pod-mug): Two peas in a pod coffee mug with smiling green peas on a purple background. A ceramic gift for couples, best friends, siblings, and anniversaries.
-  Updated: 2026-11-20T12:45:15Z
+  Updated: 2026-11-29T06:16:56Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2674,8 +2674,8 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-turquoise-frog-pattern-tumbler-cup-at-amys-coffee-mugs-124166.jpg?v=1762525877
   Price: $31.95 USD
-- [Cute Green Frog Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-green-frog-pattern-tumbler-cup): Green frog tumbler cup with smiling frogs, white circle pattern, dishwasher-safe care, and insulated stainless steel construction for hot or cold drinks.
-  Updated: 2026-11-20T12:45:51Z
+- [Cute Green Frog Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-green-frog-pattern-tumbler-cup): Cute green frog tumbler with smiling characters in white circles. A 20 oz insulated stainless steel cup and fun gift for frog lovers and collectors.
+  Updated: 2026-11-28T07:29:04Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
@@ -2752,7 +2752,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-happy-pink-heart-purple-unicorn-mug-at-amys-coffee-mugs-332063.jpg?v=1646615410
     Price: $21.95 USD
 - [Purple Blue Snowflake Mug | Winter Coffee Mug](https://amyscoffeemugs.com/products/purple-blue-snowflake-pattern-winter-mug): Purple winter coffee mug with aqua blue, white, and purple snowflakes in mixed sizes. Dishwasher and microwave safe for coffee, tea, cocoa, and gifting.
-  Updated: 2026-11-20T12:46:02Z
+  Updated: 2026-11-29T00:55:21Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2798,43 +2798,43 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
 ## Collections
 
 - [All Mugs and Cups](https://amyscoffeemugs.com/collections/all-mugs-and-cups): Shop ceramic mugs plus insulated stainless travel mugs and tumblers in patterns, seasonal designs, animals, and personalization. Great gift ideas.
-  Updated: 2026-11-20T12:03:29Z
+  Updated: 2026-11-29T12:05:18Z
   Total Products: 1034
 - [Ceramic Coffee Mugs](https://amyscoffeemugs.com/collections/ceramic-coffee-mugs): Shop 11oz and 15oz ceramic coffee mugs with cute animals, patterns, seasonal designs, personalized options and more. Dishwasher and microwave safe.
-  Updated: 2026-11-20T12:03:29Z
+  Updated: 2026-11-29T12:05:18Z
   Total Products: 610
 - [Travel Mugs](https://amyscoffeemugs.com/collections/travel-mugs): Shop insulated stainless steel travel mugs with colorful, seasonal, and personalized designs. Spill-resistant lids and tapered shape for daily use.
-  Updated: 2026-11-17T20:52:59Z
+  Updated: 2026-11-23T12:03:43Z
   Total Products: 155
 - [Insulated Tumbler Cups](https://amyscoffeemugs.com/collections/insulated-tumbler-cups): Shop insulated stainless steel tumbler cups with colorful patterns, seasonal themes, animals, personalized options, and more. Dishwasher safe.
   Updated: 2026-11-17T20:19:41Z
   Total Products: 269
 - [Animal](https://amyscoffeemugs.com/collections/animal): Animal mugs, travel mugs, and tumblers with sea turtles, sharks, crabs, snails, dragonflies, otters, and more. Great gift ideas for coffee and tea lovers.
-  Updated: 2026-11-17T17:21:44Z
+  Updated: 2026-11-23T12:03:43Z
   Total Products: 270
 - [Purple](https://amyscoffeemugs.com/collections/purple): Shop purple mugs, travel mugs, and tumblers with hearts, gnomes, sports, patterns, personalization, and more. Great gifts for coffee lovers.
-  Updated: 2026-11-17T20:52:46Z
+  Updated: 2026-11-25T12:03:52Z
   Total Products: 182
 - [Teal and Turquoise](https://amyscoffeemugs.com/collections/teal-turquoise): Shop teal and turquoise mugs, travel mugs, and tumblers with patterns, hobby themes, seasonal designs, personalization, and more. Great gift ideas.
   Updated: 2026-10-12T14:17:01Z
   Total Products: 119
 - [Pattern](https://amyscoffeemugs.com/collections/pattern): Shop patterned mugs, travel mugs, and tumblers with gingham, buffalo check, polka dots, flowers, seasonal designs, and more. Gift-ready drinkware.
-  Updated: 2026-11-17T20:52:46Z
+  Updated: 2026-11-29T12:05:18Z
   Total Products: 861
 - [Pink](https://amyscoffeemugs.com/collections/pink): Shop pink mugs, travel mugs, and tumbler cups with hearts, flowers, cute animals, patterns, personalization, and more. Great gifts for everyday use.
-  Updated: 2026-11-13T12:04:18Z
+  Updated: 2026-11-23T12:03:43Z
   Total Products: 248
 - [Blue](https://amyscoffeemugs.com/collections/blue): Shop blue mugs, travel mugs, and tumbler cups with animals, patterns, seasonal designs, personalization, and more. Great gifts for coffee and tea.
   Updated: 2026-11-20T12:03:29Z
   Total Products: 336
 - [Brown](https://amyscoffeemugs.com/collections/brown): Shop brown mugs, travel mugs, and tumblers with owls, flowers, plaid, seasonal designs, personalization, and more. Gift-ready drinkware.
-  Updated: 2026-11-15T12:05:33Z
+  Updated: 2026-11-23T12:03:43Z
   Total Products: 140
 - [Rainbow](https://amyscoffeemugs.com/collections/rainbow): Shop rainbow mugs, travel mugs, and tumblers with bright patterns, flowers, fun designs, and more. Great gifts for coffee and tea lovers.
   Updated: 2026-09-05T14:06:23Z
   Total Products: 26
 - [Personalized](https://amyscoffeemugs.com/collections/personalized): Shop personalized mugs, travel mugs, and tumblers with your custom name. Great gift ideas for holidays, birthdays, and everyday use.
-  Updated: 2026-11-10T22:03:27Z
+  Updated: 2026-11-25T12:03:52Z
   Total Products: 193
 - [Red](https://amyscoffeemugs.com/collections/red): Shop red mugs, travel mugs, and tumblers with seasonal designs, patterns, holidays, personalization, and more. Great drinkware gift for coffee and tea.
   Updated: 2026-11-17T20:52:59Z
@@ -2843,7 +2843,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Updated: 2026-09-03T21:25:09Z
   Total Products: 43
 - [Green](https://amyscoffeemugs.com/collections/green): Shop green mugs, travel mugs, and tumblers with clovers, polka dots, gingham, personalization, and more. Great for gifts and everyday coffee.
-  Updated: 2026-11-15T12:05:33Z
+  Updated: 2026-11-29T12:05:18Z
   Total Products: 264
 - [Yellow](https://amyscoffeemugs.com/collections/yellow): Shop yellow mugs, travel mugs, and tumblers with sunny patterns, flowers, seasonal designs, personalization, and more. Great gifts for coffee.
   Updated: 2026-11-15T12:05:33Z
@@ -2852,16 +2852,16 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Updated: 2026-09-23T11:41:31Z
   Total Products: 97
 - [Orange](https://amyscoffeemugs.com/collections/orange): Shop orange mugs, travel mugs, and tumblers with gingham, buffalo plaid, polka dots, fall themes, personalization, and more. Gift-ready drinkware.
-  Updated: 2026-11-15T12:05:33Z
+  Updated: 2026-11-25T12:03:52Z
   Total Products: 117
 - [Gray](https://amyscoffeemugs.com/collections/gray): Shop gray mugs, travel mugs, and tumblers with elephants, bees, sharks, buffalo plaid, personalization, and more. Great gifts for coffee.
-  Updated: 2026-11-10T22:01:10Z
-  Total Products: 161
+  Updated: 2026-11-29T21:40:00Z
+  Total Products: 162
 - [Buffalo Plaid](https://amyscoffeemugs.com/collections/buffalo-plaid): Shop buffalo plaid mugs, travel mugs, and tumblers in classic buffalo check patterns. Great for rustic kitchens, cabins, and gift giving.
   Updated: 2026-09-03T21:25:09Z
   Total Products: 72
 - [Gingham](https://amyscoffeemugs.com/collections/gingham): Shop gingham mugs, travel mugs, and tumblers in classic check patterns and colors. Great for gifts, coffee bars, and everyday use.
-  Updated: 2026-09-05T14:35:27Z
+  Updated: 2026-11-25T12:03:52Z
   Total Products: 123
 - [Elephant](https://amyscoffeemugs.com/collections/elephant): Shop elephant mugs, travel mugs, and tumblers with cute designs and colorful patterns. Great drinkware gifts for coffee and tea.
   Updated: 2026-09-05T13:33:03Z
@@ -2882,16 +2882,16 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Updated: 2026-11-01T12:04:23Z
   Total Products: 120
 - [St. Patrick's Day](https://amyscoffeemugs.com/collections/st-patricks-day): Shop St. Patrick’s Day mugs, travel mugs, and tumbler cups with shamrocks, clovers, and gnomes. Festive drinkware for gifts or everyday use.
-  Updated: 2026-09-05T14:31:51Z
+  Updated: 2026-11-29T12:05:18Z
   Total Products: 37
 - [Bee](https://amyscoffeemugs.com/collections/bee): Shop bee mugs, travel mugs, and tumblers with bees, daisies, honeycombs, and more. Great drinkware gifts for coffee and tea lovers.
   Updated: 2026-11-10T22:01:10Z
   Total Products: 30
 - [Cat and Dog](https://amyscoffeemugs.com/collections/cat-and-dog): Shop cat and dog mugs, travel mugs, and tumblers with paw prints and cute illustrated pet designs. Great gifts for pet parents.
-  Updated: 2026-11-10T21:57:07Z
+  Updated: 2026-11-23T12:03:43Z
   Total Products: 46
 - [Fall](https://amyscoffeemugs.com/collections/fall): Fall mugs and cups with pumpkins, colorful leaves, gnomes, and rustic seasonal patterns. Shop ceramic mugs, travel mugs, and insulated tumbler cups.
-  Updated: 2026-11-15T12:05:33Z
+  Updated: 2026-11-25T12:03:52Z
   Total Products: 39
 - [Winter](https://amyscoffeemugs.com/collections/winter): Shop winter mugs, travel mugs, and tumbler cups with snowflakes, snowmen, winter trees, gnomes, and snowy scenes. Seasonal drinkware and winter gifts.
   Updated: 2026-11-20T12:03:29Z
@@ -2903,8 +2903,8 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Updated: 2026-09-25T11:07:40Z
   Total Products: 106
 - [Beach](https://amyscoffeemugs.com/collections/beach): Shop beach mugs, travel mugs, and tumblers with tropical designs, seashells, marine life, beach patterns, and more. Great gift ideas.
-  Updated: 2026-09-05T13:39:21Z
-  Total Products: 65
+  Updated: 2026-11-29T19:16:38Z
+  Total Products: 66
 - [Halloween](https://amyscoffeemugs.com/collections/halloween): Shop Halloween mugs, travel mugs, and tumblers with ghosts, bats, pumpkins, skulls, gnomes, and more. Great gifts for the spooky season.
   Updated: 2026-10-03T11:05:24Z
   Total Products: 37
@@ -2918,7 +2918,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Updated: 2026-11-13T12:04:18Z
   Total Products: 215
 - [Seasonal](https://amyscoffeemugs.com/collections/seasonal): Shop seasonal mugs, travel mugs, and tumblers for every season with holiday themes, patterns, and more. Great gifts for coffee and tea.
-  Updated: 2026-11-20T12:03:29Z
+  Updated: 2026-11-25T12:03:52Z
   Total Products: 320
 - [4th of July](https://amyscoffeemugs.com/collections/4th-of-july): 4th of July mugs and cups with patriotic red, white, and blue designs for Independence Day and beyond. Shop mug, travel mug, and tumbler gifts.
   Updated: 2026-09-29T11:04:34Z
