@@ -10,7 +10,7 @@
 - Contact Email: shop@iqjersey.com
 - Contact Phone: +44 1534 769320
 - Address: iQ Music and Computer Solutions Ltd, 54-60 King Street, Saint Helier, JE4 8NB, Jersey
-- Updated At: 2026-11-22T00:57:17.166Z
+- Updated At: 2026-11-30T00:53:22.586Z
 
 ## What We 
 
@@ -63,7 +63,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/E892122A-EBC6-49EA-A04E-A561836C.png?v=1742552219
   Price: £20.00 GBP
 - [Belkin Boost Charge Braided USB-C to USB-C Cable - 1m - White](https://iqjersey.com/products/belkin-boost-charge-braided-usb-c-to-usb-c-cable-1m-white)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-11-26T03:59:50Z
   Vendor: Belkin
   Product Type: Charging Cable
   Availability: Available
@@ -77,7 +77,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/99CC9C0B-6758-47F0-B6F7-A28D2D56.png?v=1742552216
   Price: £29.50 GBP
 - [Apple Watch Magnetic Charging Cable (2 m)](https://iqjersey.com/products/apple-watch-magnetic-charging-cable-2-m-mw6a3zm-a): We wanted to make charging your Apple Watch utterly effortless. So we arrived at a solution that combines our MagSafe technology with inductive charging. It’s a completely sealed system free of exposed contacts. And it’s very forgiving, requiring no precise alignment. You simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically.
-  Updated: 2026-11-16T19:04:26Z
+  Updated: 2026-11-27T19:03:17Z
   Vendor: Apple
   Product Type: Charging Cable
   Availability: Available
@@ -119,7 +119,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526618.png?v=1742551970
   Price: £43.00 GBP
 - [iPhone 16 Clear Case with MagSafe](https://iqjersey.com/products/iphone-16-clear-case-with-magsafe-ma6a4zm-a): Thin, light and easy to grip — this Apple-designed case shows off the brilliant coloured finish of iPhone 16 while providing extra protection. Crafted with a blend of optically clear polycarbonate and flexible materials, the case fits over the buttons for easy use. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. On the surface, a scratch-resistant coating has been applied to both the interior and exterior. And all materials and coatings are optimised to prevent yellowing over time. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-11-13T12:12:26Z
+  Updated: 2026-11-25T14:54:11Z
   Vendor: Apple
   Product Type: Silicone Case with MagSafe
   Availability: Available
@@ -154,7 +154,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526573.png?v=1742551911
   Price: £43.00 GBP
 - [iPhone 16 128GB Black](https://iqjersey.com/products/iphone-16-mye73qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-11-13T16:21:08Z
+  Updated: 2026-11-29T19:11:15Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -182,7 +182,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526561.png?v=1742551768
   Price: £43.00 GBP
 - [iPhone 16 128GB Ultramarine](https://iqjersey.com/products/iphone-16-myec3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-11-02T12:58:57Z
+  Updated: 2026-11-24T14:13:12Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -223,13 +223,6 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526870.png?v=1742551648
   Price: £43.00 GBP
-- [Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)](https://iqjersey.com/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m-mt0h3zm-a): Durable, woven cable with fast-charging capabilities for selected Apple Watch models. Simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically.
-  Updated: 2026-11-13T19:03:56Z
-  Vendor: Apple
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10527007.png?v=1742551634
-  Price: £26.00 GBP
 - [45mm Cargo Khaki Nike Sport Band - M/L](https://iqjersey.com/products/2023-apple-watch-nike-sport-band-muvd3zm-a): Made with compression-moulded perforations for breathability, the Nike Sport Band is durable and strong, yet surprisingly soft. It features colourful flakes that create a randomised pattern, making each strap completely unique. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. A new aluminium pin-and-tuck closure gives the pin a fresh matt finish. This strap contains at least 32% recycled fluoroelastomer, with each flake containing at least 66% recycled fluoroelastomer.
   Updated: 2026-02-17T19:39:07Z
   Vendor: Apple
@@ -250,13 +243,6 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Product Type: Silicone Case with MagSafe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-14666263.png?v=1742551442
-  Price: £43.50 GBP
-- [iPhone 16 Plus Clear Case with MagSafe](https://iqjersey.com/products/iphone-16-plus-clear-case-with-magsafe-ma7d4zm-a): Thin, light and easy to grip — this Apple-designed case shows off the brilliant coloured finish of iPhone 16 Plus while providing extra protection. Crafted with a blend of optically clear polycarbonate and flexible materials, the case fits over the buttons for easy use. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. On the surface, a scratch-resistant coating has been applied to both the interior and exterior. And all materials and coatings are optimised to prevent yellowing over time. With built-in magnets that align perfectly with iPhone 16 Plus, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-09-17T09:59:33Z
-  Vendor: Apple
-  Product Type: Silicone Case with MagSafe
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-14666094.png?v=1742551413
   Price: £43.50 GBP
 - [iPhone 16 128GB Pink](https://iqjersey.com/products/iphone-16-myea3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
   Updated: 2026-11-14T15:16:46Z
@@ -280,7 +266,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526873.png?v=1742551379
   Price: £43.00 GBP
 - [iPhone 16 128GB Teal](https://iqjersey.com/products/iphone-16-myed3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-11-09T15:14:26Z
+  Updated: 2026-11-29T19:37:17Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -357,7 +343,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526670.png?v=1742551091
   Price: £43.00 GBP
 - [EarPods (USB-C)](https://iqjersey.com/products/earpods-usb-c-myqy3zm-a): Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.
-  Updated: 2026-11-21T19:02:16Z
+  Updated: 2026-11-28T19:02:06Z
   Vendor: Apple
   Product Type: Audio
   Availability: Available
@@ -406,7 +392,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16740428.jpg?v=1742551036
   Price: £2,187.00 GBP
 - [iPad Wi-Fi 256GB - Pink (A16)](https://iqjersey.com/products/2025-ipad-a16-md4p4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-20T14:04:37Z
+  Updated: 2026-11-26T13:21:41Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -448,14 +434,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16714693_m_jpg_1.jpg?v=1742551001
   Price: £43.00 GBP
 - [iPad Wi-Fi 128GB - Silver (A16)](https://iqjersey.com/products/2025-ipad-a16-md3y4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-21T13:51:06Z
+  Updated: 2026-11-29T19:37:19Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744992.jpg?v=1742550991
   Price: £376.00 GBP
 - [iPad Wi-Fi 256GB - Silver (A16)](https://iqjersey.com/products/2025-ipad-a16-md4g4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-20T12:59:26Z
+  Updated: 2026-11-26T12:15:47Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -497,21 +483,21 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744909_e6c203ee-4288-490c-807a-e71143747b89.jpg?v=1742550953
   Price: £507.00 GBP
 - [iPad Wi-Fi 512GB - Silver (A16)](https://iqjersey.com/products/2025-ipad-a16-md4q4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-03T11:06:47Z
+  Updated: 2026-11-27T09:36:52Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744992_08598030-e9a4-4717-a21d-7f1f11233cc7.jpg?v=1742550950
   Price: £638.00 GBP
 - [iPad Wi-Fi 128GB - Pink (A16)](https://iqjersey.com/products/2025-ipad-a16-md4e4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-20T19:02:48Z
+  Updated: 2026-11-28T15:43:06Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744984_db0dcb3e-bf30-4ba9-8d18-bf397b1d9b29.jpg?v=1742550950
   Price: £376.00 GBP
 - [iPad Wi-Fi 512GB - Blue (A16)](https://iqjersey.com/products/2025-ipad-a16-md4y4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-17T14:33:28Z
+  Updated: 2026-11-23T11:58:26Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -525,7 +511,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744917.jpg?v=1742550947
   Price: £770.00 GBP
 - [iPad Wi-Fi 256GB - Blue (A16)](https://iqjersey.com/products/2025-ipad-a16-md4h4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-21T13:52:30Z
+  Updated: 2026-11-26T15:01:00Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -546,7 +532,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744917_bb3c173b-bb2b-4351-a61f-bf2794e0571c.jpg?v=1742550931
   Price: £595.00 GBP
 - [iPad Wi-Fi 128GB - Yellow (A16)](https://iqjersey.com/products/2025-ipad-a16-md4d4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-18T19:02:57Z
+  Updated: 2026-11-24T19:04:25Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -567,7 +553,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744909_7d4ab23a-4716-4405-a8f4-6723460bfa57.jpg?v=1742550925
   Price: £770.00 GBP
 - [iPad Wi-Fi 512GB - Yellow (A16)](https://iqjersey.com/products/2025-ipad-a16-md5a4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-14T18:43:51Z
+  Updated: 2026-11-27T09:37:21Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -581,7 +567,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744917_22212ad5-6dc1-45b9-953a-dffaa49c1a4a.jpg?v=1742550920
   Price: £507.00 GBP
 - [iPad Wi-Fi 128GB - Blue (A16)](https://iqjersey.com/products/2025-ipad-a16-md4a4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-21T19:03:02Z
+  Updated: 2026-11-27T19:03:42Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -602,7 +588,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744926_c631b3b7-bf0b-4d2e-877b-0104e3d73848.jpg?v=1742550912
   Price: £595.00 GBP
 - [iPad Wi-Fi 256GB - Yellow (A16)](https://iqjersey.com/products/2025-ipad-a16-md4j4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-20T19:03:02Z
+  Updated: 2026-11-23T11:58:20Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -623,14 +609,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744934_cf6775c5-8701-4be3-921f-78c64710652e.jpg?v=1742550882
   Price: £770.00 GBP
 - [Magic Keyboard for iPad Air](https://iqjersey.com/products/magic-keyboard-for-ipad-air)
-  Updated: 2026-11-16T12:49:46Z
+  Updated: 2026-11-23T19:04:25Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/637326FF-4683-4BC9-A1F0-DD3EF99454BA.jpg?v=1743592785
   Price: £236.00 GBP
 - [Smart Folio for iPad (A16)](https://iqjersey.com/products/smart-folio-for-ipad-a16)
-  Updated: 2026-10-12T11:47:42Z
+  Updated: 2026-11-23T12:02:46Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
@@ -644,14 +630,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/B63903A2-4FDD-4A17-8342-4E52F8EF9D4D.jpg?v=1743592796
   Price: £4,025.00 GBP
 - [Apple Pencil (2nd Generation)](https://iqjersey.com/products/apple-pencil-2nd-generation)
-  Updated: 2026-11-07T12:35:41Z
+  Updated: 2026-11-26T12:12:56Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/3FF065DE-98D5-448D-9288-6B966AFAC343.png?v=1743582114
   Price: £114.00 GBP
 - [Apple Pencil (1st Generation)](https://iqjersey.com/products/apple-pencil-1st-generation)
-  Updated: 2026-11-19T10:45:26Z
+  Updated: 2026-11-27T19:03:17Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -679,14 +665,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK53.jpg?v=1745843949
   Price: £70.00 GBP
 - [Magic Keyboard for iPad Pro](https://iqjersey.com/products/magic-keyboard-for-ipad-pro)
-  Updated: 2026-11-20T19:02:05Z
+  Updated: 2026-11-26T12:27:46Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/A6EE7C71-936B-4B8E-AF4E-9BD98E7D4C32.jpg?v=1743592831
   Price: £263.00 GBP
 - [Apple Pencil Pro](https://iqjersey.com/products/apple-pencil-pro)
-  Updated: 2026-11-21T19:01:59Z
+  Updated: 2026-11-28T19:01:57Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -700,7 +686,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T124507.628.png?v=1745833523
   Price: £71.00 GBP
 - [Belkin Secure Holder with Strap for AirTag](https://iqjersey.com/products/belkin-secure-holder-with-strap-for-airtag): The Belkin Secure Holder with Strap is the perfect sidekick to your new AirTag. The strap is ultrastrong and easy to attach to your belongings, everything from a water bottle to your favorite backpack. Twist & Lock design ensures your AirTag is secured inside a protective shell. And thoughtful design maintains full visibility while the edges are slightly raised for advanced scratch protection. The Secure Holder firmly grips the edges of your AirTag while keeping the elegant design and your personalized engravings visible. Choose from four colors and personalize your look.
-  Updated: 2026-11-13T19:00:41Z
+  Updated: 2026-11-27T19:00:18Z
   Vendor: Belkin
   Product Type: Holder
   Availability: Available
@@ -714,7 +700,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/91F4098B-78FB-4289-839A-9C6633E51E59.jpg?v=1743592959
   Price: £20.00 GBP
 - [Belkin USB-C to USB A Adapter (USB 3.0)](https://iqjersey.com/products/belkin-usb-c-to-usb-a-adapter-usb-3-0-1)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-11-24T19:00:12Z
   Vendor: Belkin
   Product Type: Adapter
   Availability: Available
@@ -756,7 +742,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/satechi_aluminum_usbc_to_ethernet_adapter_-168202438.jpg?v=1748005604
   Price: £25.50 GBP
 - [Belkin Boost Charge Braided USB-C to USB-C Cable - 1m - Black](https://iqjersey.com/products/belkin-boost-charge-braided-usb-c-to-usb-c-cable-1m-black)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-11-24T04:48:14Z
   Vendor: Belkin
   Product Type: Charging Cable
   Availability: Available
@@ -784,14 +770,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T121518.196.png?v=1745831731
   Price: £20.00 GBP
 - [Belkin BOOST CHARGE™ Lightning to USB-A Cable (Braided) - 3m - White](https://iqjersey.com/products/belkin-boost-charge-lightning-to-usb-a-cable-braided-3m-white)
-  Updated: 2026-11-20T17:53:36Z
+  Updated: 2026-11-24T14:13:06Z
   Vendor: Belkin
   Product Type: Charging Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/81uIhxP1v2L._AC_SL1500.jpg?v=1751275215
   Price: £17.50 GBP
 - [BOOST CHARGE™ USB-C to Lightning Cable, Braided, 1M, White](https://iqjersey.com/products/boost-charge-usb-c-to-lightning-cable-braided-1m-white)
-  Updated: 2026-11-20T17:53:37Z
+  Updated: 2026-11-25T03:00:45Z
   Vendor: Belkin
   Product Type: Charging Cable
   Availability: Available
@@ -826,7 +812,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download-2025-04-28T115408.773.png?v=1745830465
   Price: £22.00 GBP
 - [Belkin USB-C to HDMI + Charge Adapter (60W PD)](https://iqjersey.com/products/belkin-usb-c-to-hdmi-charge-adapter-60w-pd)
-  Updated: 2026-11-20T17:53:36Z
+  Updated: 2026-11-26T03:59:53Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
@@ -840,7 +826,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download-2025-04-28T115408.773.png?v=1745830465
   Price: £26.50 GBP
 - [USB4 to 2.5GB Ethernet Adapter](https://iqjersey.com/products/usb4-to-2-5gb-ethernet-adapter)
-  Updated: 2026-11-20T17:53:36Z
+  Updated: 2026-11-26T03:59:53Z
   Vendor: Belkin
   Product Type: Adapter
   Availability: Available
@@ -896,14 +882,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/19de7eb782b1fac7_WCH010_Belkin_1_MPW253_4-PortUsbCGaNWallCharger108W_Front_Web.jpg?v=1745842508
   Price: £75.00 GBP
 - [Belkin 10K Power Bank with USB-C 15W & Dual USB-A (inc 15cm USB-A to C Cable) - Black](https://iqjersey.com/products/belkin-10k-power-bank-with-usb-c-15w-dual-usb-a-inc-15cm-usb-a-to-c-cable-black)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-11-24T19:00:46Z
   Vendor: Belkin
   Product Type: Power Bank
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/10k-power-bank-w-usb-c-15w-svart-bpb011btbk_5-188116334.jpg?v=1745842481
   Price: £17.50 GBP
 - [Belkin Boost Charge Power Bank 20K - Black](https://iqjersey.com/products/belkin-boost-charge-power-bank-20k-black)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-11-25T19:00:20Z
   Vendor: Belkin
   Product Type: Power Bank
   Availability: Available
@@ -931,7 +917,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/d7faf757-b230-4796-90e0-aebf8fd43943-4200274044.jpg?v=1745841596
   Price: £17.99 GBP
 - [BOOST CHARGE™ Magnetic Wireless Powerbank with kick stand 5,000 mAh Black](https://iqjersey.com/products/boost-charge-magnetic-wireless-powerbank-with-kick-stand-5000-mah-black)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-11-24T19:01:26Z
   Vendor: Belkin
   Product Type: Power Bank
   Availability: Available
@@ -952,7 +938,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/satechi_st_salkpm_slim_wireless_bluetooth_keypad_1698092-3920899702.jpg?v=1745841369
   Price: £33.50 GBP
 - [iPad 10th Gen (2022) Origami No1 Original - Black](https://iqjersey.com/products/ipad-10th-gen-2022-origami-no1-original-black)
-  Updated: 2026-11-19T11:57:27Z
+  Updated: 2026-11-25T19:00:27Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -973,7 +959,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/PPTP060BLK032000x2000_1445x-2445814084.jpg?v=1745841312
   Price: £44.00 GBP
 - [iPad 10th Gen (2022) Origami No3 Pencil Case - Dark Blue](https://iqjersey.com/products/ipad-10th-gen-2022-origami-no3-pencil-case-dark-blue)
-  Updated: 2026-11-19T11:57:47Z
+  Updated: 2026-11-26T19:00:31Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -1036,14 +1022,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/813854_5CLargeImage_5C8-2865322279.jpg?v=1745840547
   Price: £39.50 GBP
 - [iPad Air 11 (2024) iPad Air 10.9 (2022/2020) Origami No1 Original Case - Metallic Purple](https://iqjersey.com/products/ipad-air-11-2024-ipad-air-10-9-2022-2020-origami-no1-original-case-metallic-purple)
-  Updated: 2026-10-12T14:18:19Z
+  Updated: 2026-11-24T19:03:26Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ipad-air-6-11-2024-origami-no1-case-metallic-purple-front-cover-2768258542.jpg?v=1745840773
   Price: £39.50 GBP
 - [iPad Air 11 (2024) iPad Air 10.9 (2022/2020) Origami No3 Pencil Case - Black](https://iqjersey.com/products/ipad-air-11-2024-ipad-air-10-9-2022-2020-origami-no3-pencil-case-black)
-  Updated: 2026-10-12T14:18:39Z
+  Updated: 2026-11-25T19:02:26Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -1085,7 +1071,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/7e5eacf035e844e9e8e6f322979cd1586d44db11_633614-431196723.jpg?v=1745840688
   Price: £39.50 GBP
 - [iPad Air 13 (2024) Origami No1 Original Case - Black](https://iqjersey.com/products/ipad-air-13-2024-origami-no1-original-case-black)
-  Updated: 2026-10-29T19:03:17Z
+  Updated: 2026-11-27T14:04:35Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -1183,14 +1169,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/type-a-to-type-c-adapter-usb-c-satechi-silver-894977_1024x-2480568046.jpg?v=1745836794
   Price: £12.00 GBP
 - [Smart Folio for iPad Pro 11-inch (M4)  - Black](https://iqjersey.com/products/smart-folio-for-ipad-pro-11-inch-m4-black)
-  Updated: 2026-07-02T14:09:29Z
+  Updated: 2026-11-24T04:48:16Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK33.jpg?v=1745836704
   Price: £70.00 GBP
 - [Apple Magic Keyboard Folio for iPad (10th generation) - White](https://iqjersey.com/products/apple-magic-keyboard-folio-for-ipad-10th-generation-white)
-  Updated: 2026-11-16T12:30:37Z
+  Updated: 2026-11-27T09:36:46Z
   Vendor: Apple
   Product Type: Magic Keyboard Folio
   Availability: Available
@@ -1211,28 +1197,28 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK23.jpg?v=1745836710
   Price: £88.00 GBP
 - [Smart Folio for iPad Pro 13-inch (M4) - Black](https://iqjersey.com/products/smart-folio-for-ipad-pro-13-inch-m4-black)
-  Updated: 2026-05-26T10:54:28Z
+  Updated: 2026-11-24T04:48:16Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK33.jpg?v=1745836704
   Price: £88.00 GBP
 - [Smart Folio for iPad Pro 13-inch (M4) - Denim](https://iqjersey.com/products/smart-folio-for-ipad-pro-13-inch-m4-denim)
-  Updated: 2026-11-18T15:22:46Z
+  Updated: 2026-11-23T12:04:31Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/51Rb1-X5X9L._AC_SL1500.jpg?v=1745836591
   Price: £88.00 GBP
 - [Smart Folio for iPad Air 11-inch (M2) - Light Violet](https://iqjersey.com/products/smart-folio-for-ipad-air-11-inch-m2-light-violet)
-  Updated: 2026-11-16T12:30:46Z
+  Updated: 2026-11-24T11:04:36Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/51gOMnkq29L._AC_SL1500.jpg?v=1745836573
   Price: £70.00 GBP
 - [Magic Keyboard for iPad Pro 11‑inch (M4) - British English - Black](https://iqjersey.com/products/magic-keyboard-for-ipad-pro-11-inch-m4-british-english-black)
-  Updated: 2026-11-18T13:16:36Z
+  Updated: 2026-11-26T12:27:10Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -1260,21 +1246,21 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/71CXovYO92L._AC_SL1500.jpg?v=1745836395
   Price: £262.00 GBP
 - [Smart Folio for iPad (A16) - Lemonade](https://iqjersey.com/products/smart-folio-for-ipad-a16-lemonade-lemonade)
-  Updated: 2026-10-17T18:03:17Z
+  Updated: 2026-11-23T12:02:58Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MDEN4.jpg?v=1745836321
   Price: £70.00 GBP
 - [Smart Folio for iPad (A16) - Watermelon](https://iqjersey.com/products/smart-folio-for-ipad-a16-watermelon-watermelon)
-  Updated: 2026-11-07T19:03:32Z
+  Updated: 2026-11-23T12:02:51Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MDEP4.jpg?v=1745836310
   Price: £70.00 GBP
 - [Smart Folio for iPad (A16) - Sky](https://iqjersey.com/products/smart-folio-for-ipad-a16-sky-sky)
-  Updated: 2026-11-13T12:12:48Z
+  Updated: 2026-11-23T12:02:52Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
@@ -1295,14 +1281,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MK2C3-2076514934_3395ed29-9043-4c06-848e-a7d727e0eb47.jpg?v=1745834109
   Price: £131.00 GBP
 - [Magic Keyboard - British English (USB-C)](https://iqjersey.com/products/magic-keyboard-british-english-usb-c)
-  Updated: 2026-11-21T13:37:12Z
+  Updated: 2026-11-28T14:12:50Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MXCL3B.jpg?v=1745834081
   Price: £87.00 GBP
 - [Magic Keyboard with Touch ID and Numeric Keypad - Apple silicon - British English - White Keys (USB-C)](https://iqjersey.com/products/magic-keyboard-with-touch-id-and-numeric-keypad-apple-silicon-british-english-white-keys-usb-c)
-  Updated: 2026-11-19T14:14:11Z
+  Updated: 2026-11-24T13:33:06Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -1330,14 +1316,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/203E1553-DD23-4A9F-BF8A-1C35D2AD9D1F_c76e9dd6-9b83-4f76-af2c-e91b4c6e1101.jpg?v=1745833710
   Price: £131.00 GBP
 - [Magic Mouse - White - (USB-C)](https://iqjersey.com/products/magic-mouse-white-usb-c)
-  Updated: 2026-11-21T13:37:02Z
+  Updated: 2026-11-28T14:12:27Z
   Vendor: Apple
   Product Type: Magic Mouse
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MXK53.jpg?v=1745833981
   Price: £69.00 GBP
 - [Magic Mouse - Black - (USB-C)](https://iqjersey.com/products/magic-mouse-black-usb-c)
-  Updated: 2026-11-16T12:29:17Z
+  Updated: 2026-11-24T11:04:07Z
   Vendor: Apple
   Product Type: Magic Mouse
   Availability: Available
@@ -1351,7 +1337,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/m-222487769.webp?v=1745833938
   Price: £88.00 GBP
 - [Apple 140W USB-C Power adapter](https://iqjersey.com/products/apple-140w-usb-c-power-adapter)
-  Updated: 2026-11-17T19:01:47Z
+  Updated: 2026-11-23T12:01:35Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
@@ -1386,49 +1372,42 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MUQX3-4055668325.jpg?v=1745833533
   Price: £26.50 GBP
 - [Apple Pencil USB-C](https://iqjersey.com/products/apple-pencil-usb-c)
-  Updated: 2026-11-21T10:23:36Z
+  Updated: 2026-11-27T09:37:13Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/3FF065DE-98D5-448D-9288-6B966AFAC343_2c576be8-fd37-48bb-a9a2-256d75aa17e5.png?v=1745833417
   Price: £70.00 GBP
 - [Apple USB-C to Lightning Cable (1m)](https://iqjersey.com/products/apple-usb-c-to-lightning-cable-1m)
-  Updated: 2026-11-20T19:01:07Z
+  Updated: 2026-11-27T19:01:22Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/8A3DC3CC-27F6-45BF-A7A5-C42D79590929.png?v=1745833331
   Price: £17.00 GBP
 - [Apple Lightning to USB Cable (1m)](https://iqjersey.com/products/apple-lightning-to-usb-cable-1m)
-  Updated: 2026-11-20T13:04:07Z
+  Updated: 2026-11-23T19:01:39Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/EEDEF2FD-AAEF-4172-A3F4-6B4E5163A097.png?v=1745833293
   Price: £17.00 GBP
 - [Apple 20W USB-C Power Adapter](https://iqjersey.com/products/apple-20w-usb-c-power-adapter)
-  Updated: 2026-11-21T19:01:21Z
+  Updated: 2026-11-28T19:01:07Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/2FFB2B3F-FC5A-49EC-81D2-790190D9BDAD.png?v=1745833248
   Price: £17.00 GBP
-- [70W USB-C POWER ADAPTER-GBR](https://iqjersey.com/products/70w-usb-c-power-adapter-gbr)
-  Updated: 2026-10-19T13:37:47Z
-  Vendor: Apple
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/77D22EA0-FAC2-41DF-B4C2-A40DC3D85319.png?v=1745833228
-  Price: £61.00 GBP
 - [Apple 240W USB-C Charge Cable (2m)](https://iqjersey.com/products/apple-240w-usb-c-charge-cable-2m)
-  Updated: 2026-11-21T19:02:06Z
+  Updated: 2026-11-23T12:02:30Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/86ED2BC2-42E0-4889-96DB-FE10F4557A51.jpg?v=1745833176
   Price: £26.00 GBP
 - [USB-C to Headphone Jack Adapter](https://iqjersey.com/products/usb-c-to-headphone-jack-adapter)
-  Updated: 2026-11-13T19:03:47Z
+  Updated: 2026-11-23T19:03:37Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -1498,14 +1477,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111435.339.png?v=1745828076
   Price: £219.00 GBP
 - [Beats Powerbeats Pro 2  - Quick Sand](https://iqjersey.com/products/beats-powerbeats-pro-2-quick-sand): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-11-05T12:06:37Z
+  Updated: 2026-11-24T13:34:36Z
   Vendor: Beats
   Product Type: Beats Powerbeats Pro 2
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111319.827.png?v=1745828024
   Price: £219.00 GBP
 - [Beats Powerbeats Pro 2  - Electric Orange](https://iqjersey.com/products/beats-powerbeats-pro-2-electric-orange): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-10-13T15:53:47Z
+  Updated: 2026-11-26T10:32:16Z
   Vendor: Beats
   Product Type: Beats Powerbeats Pro 2
   Availability: Available
@@ -1603,14 +1582,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_6.jpg?v=1748600353
   Price: £65.00 GBP
 - [Apple Mini DisplayPort to Dual-Link DVI Adapter](https://iqjersey.com/products/apple-mini-displayport-to-dual-link-dvi-adapter): The Apple Mini DisplayPort to Dual-Link DVI Adapter connects a Mac that has a Mini DisplayPortNo alt supplied for Image, Thunderbolt portNo alt supplied for Image, or Thunderbolt 2 portNo alt supplied for Image to a display that uses a dual-link DVI cable. This adapter supports display resolutions up to 2560 x 1600. To use it with a dual-link DVI display such as the 30-inch Apple Cinema HD Display, connect the USB cable from the display to the USB-A portNo alt supplied for Image on the adapter, then connect the USB-A cable on the adapter to the USB-A port on your Mac.
-  Updated: 2026-03-07T16:18:03Z
+  Updated: 2026-11-27T09:51:58Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/opt_8ac8-u00_00_wcom-3489947536.webp?v=1748845697
   Price: £85.00 GBP
 - [iPad Air 13 (M3/M2)  Origami No1 Original Case - Metallic Purple](https://iqjersey.com/products/ipad-air-13-m3-m2-origami-no1-original-case-metallic-purple-metallic-purple): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, our Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has our versatile 5-in-1 folding Origami cover that you won’t want to live without. It allows you to easily fold the front cover and position the iPad into: a portrait position (perfect for reading and video calls) a landscape viewing position (same as Apple's Smart cover) a landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) a landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) an ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep-wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-12T19:03:37Z
+  Updated: 2026-11-27T14:04:58Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1638,14 +1617,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-06-03T122853.821.png?v=1748942941
   Price: £40.00 GBP
 - [iPad (A16) / iPad (2022)  Origami No1 Original Case - Metallic Purple](https://iqjersey.com/products/ipad-a16-ipad-2022-origami-no1-original-case-metallic-purple-metallic-purple): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, the Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has the versatile 5-in-1 folding Origami cover that you won’t want to live without, that allows you to easily fold the front cover and position the iPad into: A portrait position (perfect for reading and video calls) A landscape viewing position (same as Apple's Smart cover) A landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) A landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) An ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-13T10:52:37Z
+  Updated: 2026-11-25T19:03:15Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_30.jpg?v=1748608426
   Price: £40.00 GBP
 - [iPad (A16) / iPad (2022)  Origami No1 Original Case - Teal](https://iqjersey.com/products/ipad-a16-ipad-2022-origami-no1-original-case-teal-teal): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, the Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has the versatile 5-in-1 folding Origami cover that you won’t want to live without, that allows you to easily fold the front cover and position the iPad into: A portrait position (perfect for reading and video calls) A landscape viewing position (same as Apple's Smart cover) A landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) A landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) An ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-19T19:03:56Z
+  Updated: 2026-11-28T16:20:02Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1763,7 +1742,28 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ST-QTG31K-1.png?v=1754049913
   Price: £90.00 GBP
-[List Continued](https://iqjersey.com/a/llms-agent/llms.txt?shop=iq-jersey.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NTU1NDg2NjQyMzU0LCJsYXN0X3ZhbHVlIjoiODU1NTQ4NjY0MjM1NCJ9)
+- [On the Go 3in1 Wireless Charger - Sand](https://iqjersey.com/products/on-the-go-3in1-wireless-charger-sand): Stay charged and organized with the Satechi OntheGo™ 3-in-1 Charger. Powered by the latest Qi2 technology, it delivers 15W fast charging for your iPhone and 5W for your Apple Watch and AirPods, all in one sleek device. Its foldable design features soft, scratch-resistant premium material accents for a charger as stylish as it is practical. Equally suited for travel, home, or the office, its compact, durable build ensures long-lasting convenience and mobility.
+  Updated: 2025-09-05T08:15:39Z
+  Vendor: Satechi
+  Product Type: iOS Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ST-QTG31W-1.png?v=1754050402
+  Price: £90.00 GBP
+- [Mobile XR Hub with Micro SD](https://iqjersey.com/products/mobile-xr-hub-with-micro-sd): Elevate your XR experience with pro-level charging and seamless compatibility with Viture, Xreal, and Rokid. Enjoy 4K visuals, lightning-fast data transfer, and easy storage with the built-in microSD reader. Perfect for gaming or productivity on the go, this sleek, durable hub delivers next-gen performance in a pocket-sized design.***microSD card not included.
+  Updated: 2025-09-05T08:15:40Z
+  Vendor: Satechi
+  Product Type: CPU Peripheral
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ST-HXRSDM-1.png?v=1754052583
+  Price: £40.00 GBP
+- [Mobile XR Hub with Audio](https://iqjersey.com/products/mobile-xr-hub-with-audio): Power your XR glasses without draining your device with blazing-fast charging, immersive 4K visuals, and high-fidelity audio. The Mobile XR Hub with Audio supports seamless compatibility with top XR glasses, lightning-fast data transfers, and premium sound with built-in mic functionality. Perfect for gaming or productivity on the go, this sleek, pocket-sized hub delivers pro-level performance wherever you are.
+  Updated: 2025-09-05T08:15:41Z
+  Vendor: Satechi
+  Product Type: CPU Peripheral
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ST-HXRAJM-1.png?v=1754053011
+  Price: £40.00 GBP
+[List Continued](https://iqjersey.com/a/llms-agent/llms.txt?shop=iq-jersey.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NTU1NDg3MDY4MzM4LCJsYXN0X3ZhbHVlIjoiODU1NTQ4NzA2ODMzOCJ9)
 
 ## Collections
 
@@ -1810,7 +1810,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2025-05-27T06:11:17Z
   Total Products: 0
 - [apl_ps_Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)](https://iqjersey.com/collections/apl-ps-apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m)
-  Updated: 2026-10-02T11:17:27Z
+  Updated: 2026-11-24T10:30:01Z
   Total Products: 2
 - [apl_ps_2024 Apple Watch Trail Loop](https://iqjersey.com/collections/apl-ps-2024-apple-watch-trail-loop)
   Updated: 2025-05-27T06:12:18Z
@@ -1861,7 +1861,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-11-09T10:04:01Z
   Total Products: 24
 - [apl_ps_iPhone 14](https://iqjersey.com/collections/apl-ps-iphone-14)
-  Updated: 2026-11-09T09:47:18Z
+  Updated: 2026-11-24T10:30:02Z
   Total Products: 20
 - [apl_ps_iPhone 15 Pro Silicone Case with MagSafe](https://iqjersey.com/collections/apl-ps-iphone-15-pro-silicone-case-with-magsafe)
   Updated: 2025-05-27T06:11:03Z
@@ -1888,19 +1888,19 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-06-04T00:30:03Z
   Total Products: 1
 - [apl_ps_AirTag FineWoven Key Ring](https://iqjersey.com/collections/apl-ps-airtag-finewoven-key-ring)
-  Updated: 2026-09-17T17:39:09Z
+  Updated: 2026-11-22T10:30:02Z
   Total Products: 15
 - [apl_ps_2024 Apple Watch Link Bracelet Kit](https://iqjersey.com/collections/apl-ps-2024-apple-watch-link-bracelet-kit)
   Updated: 2025-05-27T06:11:53Z
   Total Products: 0
 - [apl_ps_iPhone 16](https://iqjersey.com/collections/apl_ps_iphone-16)
-  Updated: 2026-11-12T10:30:09Z
+  Updated: 2026-11-24T12:15:47Z
   Total Products: 30
 - [apl_ps_iPhone 15 Pro Max Silicone Case with MagSafe](https://iqjersey.com/collections/apl-ps-iphone-15-pro-max-silicone-case-with-magsafe)
   Updated: 2025-05-20T11:46:19Z
   Total Products: 0
 - [apl_ps_iPhone 16 Plus Clear Case with MagSafe](https://iqjersey.com/collections/apl-ps-iphone-16-plus-clear-case-with-magsafe)
-  Updated: 2026-07-11T11:12:27Z
+  Updated: 2026-11-28T10:30:02Z
   Total Products: 1
 - [apl_ps_2024 Apple Watch Link Bracelet](https://iqjersey.com/collections/apl-ps-2024-apple-watch-link-bracelet)
   Updated: 2025-05-27T06:12:17Z
@@ -2011,7 +2011,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2025-05-27T06:12:21Z
   Total Products: 0
 - [apl_ps_EarPods (USB-C)](https://iqjersey.com/collections/apl-ps-earpods-usb-c)
-  Updated: 2026-11-19T12:14:56Z
+  Updated: 2026-11-24T12:15:47Z
   Total Products: 1
 - [apl_ps_AirPods Max](https://iqjersey.com/collections/apl-ps-airpods-max)
   Updated: 2026-11-09T10:03:53Z
@@ -2050,7 +2050,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-11-09T10:03:30Z
   Total Products: 6
 - [trade in variety](https://iqjersey.com/collections/trade-in-variety)
-  Updated: 2026-11-09T10:02:42Z
+  Updated: 2026-11-24T10:30:03Z
   Total Products: 7
 - [apl_ps_Magic Keyboard for iPad Air 11‑inch (M3)](https://iqjersey.com/collections/apl-ps-magic-keyboard-for-ipad-air-11-inch-m3)
   Updated: 2026-06-04T00:39:32Z
@@ -2059,7 +2059,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-11-09T10:03:28Z
   Total Products: 32
 - [apl_ps_2025 iPad A16](https://iqjersey.com/collections/apl-ps-2025-ipad-a16)
-  Updated: 2026-11-17T12:17:11Z
+  Updated: 2026-11-29T12:18:37Z
   Total Products: 24
 - [apl_ps_Magic Keyboard for iPad Air 13‑inch (M3)](https://iqjersey.com/collections/apl-ps-magic-keyboard-for-ipad-air-13-inch-m3)
   Updated: 2026-11-08T12:13:49Z
@@ -2086,10 +2086,10 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-11-12T10:30:02Z
   Total Products: 2
 - [Offers](https://iqjersey.com/collections/offers)
-  Updated: 2026-11-18T06:44:07Z
+  Updated: 2026-11-24T10:30:44Z
   Total Products: 0
 - [Quick Checkout](https://iqjersey.com/collections/quick-checkout)
-  Updated: 2026-11-11T09:56:18Z
+  Updated: 2026-11-23T11:24:11Z
   Total Products: 9
 - [apl_ps_13-inch MacBook Air M2](https://iqjersey.com/collections/apl_ps_13-inch-macbook-air-m2)
   Updated: 2026-06-04T00:49:49Z
@@ -2263,7 +2263,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2025-04-25T11:10:00Z
   Total Products: 0
 - [apl_ps_70W USB-C Power Adapter](https://iqjersey.com/collections/apl_ps_70w-usb-c-power-adapter)
-  Updated: 2026-11-02T18:41:37Z
+  Updated: 2026-11-23T11:24:11Z
   Total Products: 2
 - [apl_ps_96W USB-C Power Adapter](https://iqjersey.com/collections/apl_ps_96w-usb-c-power-adapter)
   Updated: 2025-04-25T11:10:01Z
@@ -2537,7 +2537,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
 - [View all TV & Home](https://iqjersey.com/pages/view-all-tv-home)
   Updated: 2026-11-10T08:00:14Z
 - [View all Accessories](https://iqjersey.com/pages/view-all-accessories)
-  Updated: 2026-09-10T09:20:15Z
+  Updated: 2026-11-23T12:26:34Z
 - [Financing](https://iqjersey.com/pages/financing)
   Updated: 2025-02-12T10:29:25Z
 - [Repairs](https://iqjersey.com/pages/repairs)
