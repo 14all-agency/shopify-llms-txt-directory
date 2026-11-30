@@ -6,7 +6,7 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2022-06-03T13:54:40Z
 - Contact Email: hello@vaerupcycled.com
-- Updated At: 2026-11-22T00:24:50.254Z
+- Updated At: 2026-11-30T00:24:10.766Z
 
 ## Products
 
@@ -351,7 +351,7 @@
     Availability: Not Available
     Price: kr 500.00 DKK
 - [STARK Orange Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/stark-orange-phoenix): Orange VAER x STARK sneakers from repurposed workwear! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-10-31T16:45:46Z
+  Updated: 2026-11-27T14:07:25Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -483,7 +483,7 @@
     Availability: Available
     Price: kr 500.00 DKK
 - [STARK Black Orange Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/stark-black-orange-phoenix): Made from upcycled STARK workwear! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-11-09T18:17:18Z
+  Updated: 2026-11-27T00:00:26Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -573,10 +573,10 @@
 ## Collections
 
 - [Upcycled sneakers](https://vaerupcycled.com/collections/shop): Shop VAER’s upcycled and recycled sneakers, made from discarded jeans and workwear. Each pair is unique and made for everyday comfort.
-  Updated: 2026-11-14T12:08:33Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 16
 - [Phoenix](https://vaerupcycled.com/collections/phoenix): Explore VAER’s Phoenix sneakers in distinctive colourways, with bold designs so that you stand out as a sustainability hero. Each sneaker is unique.
-  Updated: 2026-11-14T12:08:33Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 13
 - [Gro](https://vaerupcycled.com/collections/gro): Gro sneakers made from upcycled textile waste and recycled materials.
   Updated: 2026-09-20T11:07:41Z
@@ -591,13 +591,13 @@
   Updated: 2026-09-14T06:19:30Z
   Total Products: 1
 - [Newest in](https://vaerupcycled.com/collections/newest-in): Discover VAER’s newest arrivals with unique designs and made from upcycled textiles for everyday wear.
-  Updated: 2026-11-14T12:08:33Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 8
 - [STARK x VAER Phoenix](https://vaerupcycled.com/collections/stark-gensko): Explore STARK x VAER Phoenix sneakers in bold orange, blue, black and yellow colorways, designed for distinctive everyday style.
-  Updated: 2026-11-14T12:08:33Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 5
 - [All sneakers](https://vaerupcycled.com/collections/all-sneakers): Explore VAER’s upcycled and recycled sneakers, made from discarded jeans and workwear. Each pair is unique, comfortable and made for everyday wear.
-  Updated: 2026-11-14T12:08:33Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 13
 
 ## Blogs
