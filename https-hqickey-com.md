@@ -8,7 +8,7 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2024-11-13T07:18:54Z
 - Contact Email: sales@hqickey.com
-- Updated At: 2026-11-22T00:46:33.576Z
+- Updated At: 2026-11-30T00:48:15.433Z
 
 Shop original electronic components, integrated circuits & semiconductors at HQICKEY. 100% authentic parts, support small batch orders, quick global delivery from US/Singapore warehouses. Buy ICs, FPGAs, AI chips online - fast shipping & low MOQ!
 
@@ -36,7 +36,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-11-16T06:46:30Z
   Total Products: 1917
 - [Microcontrollers, Microprocessors & FPGA Modules](https://hqickey.com/collections/microcontrollers-microprocessor-fpga-modules-1): High-reliability microcontroller, microprocessor & FPGA modules for embedded systems. Pre-integrated SoM solutions with MCU/FPGA/DSP cores for aerospace, automotive & industrial IoT applications.
-  Updated: 2026-11-18T01:28:12Z
+  Updated: 2026-11-22T12:48:18Z
   Total Products: 1652
 - [PLDs (Programmable Logic Device)](https://hqickey.com/collections/plds-programmable-logic-device): Premium PLDs for industrial automation, automotive & aerospace. Non-volatile configuration, flexible logic, ISP support. CPLDs, SPLDs & GAL devices. Expert technical support.
   Updated: 2026-07-21T04:49:27Z
@@ -81,7 +81,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-23T13:31:57Z
   Total Products: 301
 - [Terminal Block Interface Modules – High-Density Signal Distribution](https://hqickey.com/collections/modules): Shop terminal block interface modules for seamless high-density to low-density signal conversion. Ideal for aerospace, automotive, industrial &  applications.
-  Updated: 2026-11-18T01:28:12Z
+  Updated: 2026-11-22T12:48:18Z
   Total Products: 141
 - [Sensor & Detector Interface ICs](https://hqickey.com/collections/sensor-and-detector-interfaces): Precision sensor interface ICs for aerospace, automotive,  & industrial applications. Multi-functional signal conditioning, ADC/DAC conversion & transducer integration.
   Updated: 2026-11-08T07:41:08Z
@@ -186,7 +186,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-11-08T13:51:49Z
   Total Products: 5446
 - [Gates and Inverters](https://hqickey.com/collections/gates-and-inverters): Premium logic gates and inverters for aerospace, automotive, and industrial applications. Fast Boolean operations, multiple logic families, RoHS compliant. Expert support available.
-  Updated: 2026-11-21T02:47:19Z
+  Updated: 2026-11-22T05:18:28Z
   Total Products: 13212
 - [Configurable Multi-Function Logic Gates & Inverters](https://hqickey.com/collections/gates-and-inverters-multi-function-configurable): Shop configurable multi-function logic gates with programmable AND, NAND, OR, NOR, XOR operations. Flexible input selection, unused input management. For adaptive digital design.
   Updated: 2026-07-13T12:31:06Z
@@ -222,7 +222,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-07-13T12:32:50Z
   Total Products: 244
 - [Memory Semiconductor Devices - EEPROM, Flash, DRAM & SRAM Solutions](https://hqickey.com/collections/memory): High-reliability memory semiconductors including EEPROM, Flash, DRAM & SRAM. 64b-6Tb capacity with I2C, SPI, Parallel interfaces for aerospace, automotive & industrial applications.
-  Updated: 2026-11-20T07:01:05Z
+  Updated: 2026-11-22T05:02:06Z
   Total Products: 54444
 - [Specialized ICs - Application-Specific Integrated Circuits for Industrial Systems](https://hqickey.com/collections/specialized-ics): Shop application-specific ICs (ASICs) for addressable switches, authentication, audio/video control, clock generation. Industrial-grade, long lifecycle, AEC-Q100 .
   Updated: 2026-11-12T06:03:46Z
@@ -240,7 +240,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-20T08:26:10Z
   Total Products: 1700
 - [Current Regulation & Management ICs](https://hqickey.com/collections/current-regulation-management): Shop current regulation & management ICs with 100µA-50A range. Current limiting, monitoring, eFuse protection. High accuracy for USB PD, hot-swap, LED drivers & battery charging.
-  Updated: 2026-10-08T10:52:18Z
+  Updated: 2026-11-24T12:17:07Z
   Total Products: 1384
 - [High-Efficiency DC-DC Switching Controller ICs](https://hqickey.com/collections/dc-dc-switching-controllers): Shop high-efficiency DC-DC switching controllers with buck, boost, flyback, SEPIC topologies. 90%+ efficiency, multi-phase control. For industrial, automotive & telecom power supplies.
   Updated: 2026-10-04T08:16:52Z
@@ -264,7 +264,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-22T03:22:49Z
   Total Products: 413
 - [LED Drivers](https://hqickey.com/collections/led-drivers): Premium LED Driver PMICs for aerospace, automotive, and industrial applications. Precision current regulation, advanced dimming, thermal protection. High-reliability components.
-  Updated: 2026-11-20T12:16:16Z
+  Updated: 2026-11-22T05:14:15Z
   Total Products: 6827
 - [Non-LED Lighting Control ICs - Fluorescent, HID & Electroluminescent Ballast Controllers](https://hqickey.com/collections/lighting-ballast-controllers): Premium non-LED lighting control ICs for fluorescent, HID, and electroluminescent applications. High-reliability ballast controllers with precision regulation, dimming control, and protection features for industrial and commercial lighting systems.
   Updated: 2026-09-26T08:58:16Z
@@ -330,7 +330,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-11-19T01:27:41Z
   Total Products: 21808
 - [Microchip Technology ICs - Atmel, Microsemi, Micrel & SST Components](https://hqickey.com/collections/microchip-technology): Authorized Microchip Technology distributor. Atmel MCUs, Microsemi FPGAs, Micrel power ICs, SMSC controllers, SST memory. RoHS compliant, full traceability, global shipping.
-  Updated: 2026-11-20T07:05:05Z
+  Updated: 2026-11-24T04:13:18Z
   Total Products: 63490
 - [Renesas Semiconductors - IDT, Celeno & Renesas Electronics ICs](https://hqickey.com/collections/renesas): Premium Renesas semiconductors including IDT, Celeno & Renesas Electronics components. CPLDs, FPGAs, microcontrollers, memory & timing ICs with full traceability.
   Updated: 2026-11-16T09:44:22Z
@@ -360,10 +360,10 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-24T08:05:11Z
   Total Products: 1383
 - [STMicroelectronics Components - Authorized Distributor | HQICKEY](https://hqickey.com/collections/stmicroelectronics): Authorized distributor of STMicroelectronics components. Full traceability, RoHS/REACH compliant. Power management ICs, EEPROMs, automotive-grade semiconductors in stock.
-  Updated: 2026-11-21T03:11:55Z
+  Updated: 2026-11-22T05:17:43Z
   Total Products: 16511
 - [ONSEMI, Qorvo, Fairchild & Catalyst Semiconductors - Authorized Stock](https://hqickey.com/collections/onsemi): Authorized distributor of ONSEMI, Qorvo, Fairchild, Catalyst & AMI semiconductors. Full traceability, RoHS/REACH compliant. Power ICs, RF components, memory solutions in stock.
-  Updated: 2026-11-21T02:47:19Z
+  Updated: 2026-11-24T12:17:07Z
   Total Products: 31908
 - [VISHAY Components - Semiconductor, Opto, Passive & Power Solutions](https://hqickey.com/collections/vishay): Authorized VISHAY distributor offering Semiconductor Opto Division, Vitramon, Sprague, Siliconix & Sfernice components. Full traceability, RoHS compliance & lifecycle support.
   Updated: 2026-11-08T11:00:27Z
