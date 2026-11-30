@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-02-08T16:54:39Z
 - Contact Email: Team@bloomtine.com
-- Updated At: 2026-11-23T00:38:30.655Z
+- Updated At: 2026-11-30T00:40:43.042Z
 
 ## Products
 
@@ -67,11 +67,11 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-glitter-bomb-pink-glass-jar-blackcurrant-vanilla-sparkle-gift-candle.jpg?v=1778973775
   Price: £35.00 GBP
 - [Mini Heart Gold Vermeil Silk Cord Bracelet](https://www.bloomtine.co.uk/products/mini-heart-gold-vermeil-silk-cord-bracelet): Mini Heart bracelet in 14K gold vermeil: one heart charm set with 9 lab-grown moissanites on a red silk cord. Adjustable 5.5–7.5" gift.
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-29T05:00:09Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/gold-heart-red-silk-bracelet.jpg?v=1788283936
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Mini_Heart_Gold_Vermeil_Silk_Cord_Bracelet.jpg?v=1768700351
   Price: £65.00 GBP
 - [Illuminess™ Mini Gold Vermeil Shooting Star Huggies | 6mm Gold Vermeil Hoop Earrings | Discover Celestial Sparkle](https://www.bloomtine.co.uk/products/illuminess™-mini-gold-vermeil-shooting-star-huggies): Illuminess mini 18K gold vermeil shooting star huggies: 6mm internal diameter, 4 moissanite stars, ideal for a first or second piercing. BLOOMTINE UK.
   Updated: 2026-11-21T20:45:05Z
@@ -107,7 +107,7 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-glitter-bomb-pink-jar-rose-oud-soy-wax-sparkle-gift-candle.jpg?v=1778948968
   Price: £35.00 GBP
 - ["Where There Is Love, There Is Magic" Heart Bracelet In Sterling Silver](https://www.bloomtine.co.uk/products/where-there-is-love-there-is-magic-heart-bracelet-in-sterling-silver): Choose Love silver heart bracelet: nine hearts in varying rotations, each set with nine lab-grown moissanites (81 in total), in rhodium-plated silver.
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-28T02:14:22Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
@@ -164,7 +164,7 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Single-stone-sterling-silver-necklace-moissanite-bloomtine.jpg?v=1788464442
   Price: £115.00 GBP
 - [Illuminess™ Gold Vermeil 'Light Inside Her' Single Stone Necklace | Gift Extraordinary](https://www.bloomtine.co.uk/products/illuminess™-gold-vermeil-light-inside-her-single-stone-necklace): Illuminess 14K gold vermeil solitaire necklace: 4.5mm lab-grown moissanite, diamond-cut chain, 14.5 to 16.5 inches. Light Inside Her gift. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:06Z
+  Updated: 2026-11-24T16:43:48Z
   Vendor: BLOOMTINE
   Product Type: Necklace
   Availability: Available
@@ -231,28 +231,28 @@
     Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Illuminess_Gold_Vermeil_Trio_Textured_Stacking_Ring.jpg?v=1768700070
     Price: £75.00 GBP
 - [Enchanting Flutterfly™ (Butterfly) Sterling Silver Silk Cord Bracelet | Gift Extraordinary](https://www.bloomtine.co.uk/products/enchanting-flutterfly™-butterfly-sterling-silver-silk-cord-bracelet): Enchanting Flutterfly sterling silver butterfly bracelet: 2 butterflies set with 8 lab-grown moissanites on a black silk cord. Gift for her. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-28T16:58:32Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-enchanting-flutterfly-sterling-silver-black-silk-cord-butterfly-bracelet.jpg?v=1778878593
   Price: £75.00 GBP
 - [Enchanting Flutterfly™ Rose Gold Vermeil Silk Cord Butterfly Bracelet | Gift Extraordinary](https://www.bloomtine.co.uk/products/enchanting-flutterfly-rose-gold-vermeil-silk-cord-butterfly-bracelet): Enchanting Flutterfly 14K rose gold vermeil butterfly bracelet: 2 butterflies, 8 lab-grown moissanites, pink silk cord. A gift for her. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-28T16:55:56Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-enchanting-flutterfly-14k-rose-gold-vermeil-pink-silk-cord-butterfly-bracelet.jpg?v=1778878268
   Price: £95.00 GBP
 - [Enchanting Flutterfly™ Gold Vermeil Pink Silk Cord Butterfly Bracelet | Gift Extraordinary](https://www.bloomtine.co.uk/products/enchanting-flutterfly-gold-vermeil-pink-silk-cord-butterfly-bracelet): Enchanting Flutterfly 14K gold vermeil butterfly bracelet: 2 butterflies set with 8 lab-grown moissanites on a pink silk cord. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-28T16:54:32Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Bloomtine_Enchanting_Flutterfly_Gold_Vermeil_Pink_Silk_Cord_Butterfly_Bracelet_perfect_gift.jpg?v=1766772965
   Price: £95.00 GBP
 - [Enchanting Flutterfly™ Gold Vermeil Black Silk Cord Butterfly Bracelet | Gift Extraordinary](https://www.bloomtine.co.uk/products/enchanting-flutterfly™-gold-vermeil-black-silk-cord-butterfly-bracelet): Enchanting Flutterfly 14K gold vermeil butterfly bracelet: 8 lab-grown moissanites on a black silk cord, adjustable 5.75 to 7 inches. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-28T16:52:43Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
@@ -287,14 +287,14 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-illuminess-silver-floating-moissanite-huggie-hoop-earrings.jpg?v=1778804851
   Price: £110.00 GBP
 - ["Where there is love, there is magic" Heart Bracelet In Gold Vermeil | Gift Extraordinary Jewellery](https://www.bloomtine.co.uk/products/where-there-is-love-there-is-magic-heart-bracelet-in-gold-vermeil): Choose Love gold vermeil heart bracelet: nine hearts in varying rotations, each set with nine lab-grown moissanites (81 in total). Adjustable 5.75–7.5".
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-28T02:10:43Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-choose-love-gold-vermeil-multi-heart-moissanite-bracelet.jpg?v=1778802599
   Price: £185.00 GBP
 - [Mini Heart Sterling Silver Silk Cord Bracelet | Moissanite Heart Charm | Gift Extraordinary](https://www.bloomtine.co.uk/products/mini-heart-sterling-silver-silk-cord-bracelet): Mini Heart sterling silver silk cord bracelet: heart set with 9 lab-grown moissanites, one universal adjustable size. A 'choose love' gift. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:06Z
+  Updated: 2026-11-28T16:58:52Z
   Vendor: BLOOMTINE
   Product Type: Bracelet
   Availability: Available
@@ -364,11 +364,11 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Loves_Frequency_18K_Gold_Pink_Opal_Diamond_Heartbeat_Necklace.jpg?v=1739921978
   Price: £1,250.00 GBP
 - ["Call on Your Angels" Gold Vermeil Pendant | Moissanite Angel Charm | Gift Extraordinary](https://www.bloomtine.co.uk/products/angel-wing-gold-vermeil-talisman-pendant-only): Angel Wing Protection Talisman in 14K gold vermeil: pendant only, no chain. 'Call on Your Angels' wing design with moissanite. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:06Z
+  Updated: 2026-11-28T13:52:36Z
   Vendor: BLOOMTINE
   Product Type: Talisman
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/BLOOMTINE_Angel_Wing_Gold_Vermeil_Talisman_Pendant_Only.jpg?v=1739920463
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/BLOOMTINE_Angel_Wing_Gold_Vermeil_Talisman_Pendant_Only.png?v=1795830636
   Price: £135.00 GBP
 - [Eternal Bloom™ 14K White Gold Diamond Flower Necklace | VVS1 Lotus | Gift Extraordinary](https://www.bloomtine.co.uk/products/eternal-bloom™-14k-white-gold-diamond-flower-choker-necklace): Eternal Bloom 14K solid white gold flower necklace: 14mm pendant set with 11 natural VVS1 diamonds, adjustable 15 to 16 inch chain. BLOOMTINE UK.
   Updated: 2026-11-21T20:45:06Z
@@ -460,7 +460,7 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/32.jpg?v=1777517022
   Price: £795.00 GBP
 - [Archangel Choker™ Gold Vermeil Angel Wing Necklace | Moissanite Halo | Gift Extraordinary](https://www.bloomtine.co.uk/products/archangel-choker™-in-gold-vermeil): Archangel Choker in 14K gold vermeil: 15 inch halo and angel wing choker with lab-grown moissanites, sparkling front and back. Gift for her. BLOOMTINE UK.
-  Updated: 2026-11-21T20:45:05Z
+  Updated: 2026-11-28T16:42:30Z
   Vendor: BLOOMTINE
   Product Type: Choker
   Availability: Available
@@ -517,11 +517,11 @@
     Availability: Available
     Price: £695.00 GBP
 - [Enchanting Flutterfly™ Sterling Silver Butterfly Studs | Moissanite Earrings | Gift Extraordinary](https://www.bloomtine.co.uk/products/enchanting-flutterfly™-sterling-silver-butterfly-studs): Enchanting Flutterfly sterling silver butterfly studs: 5mm butterflies, each set with 4 lab-grown moissanites (8 in total). A gift for her. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-29T13:03:13Z
   Vendor: BLOOMTINE
   Product Type: Earrings
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-enchanting-flutterfly-silver-moissanite-stud-earrings-5mm.jpg?v=1768773669
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Enchanting_Flutterfly_Sterling_Silver_Butterfly_Studs_d8aa0a82-e712-4404-9dc1-c3eec7604e2f.png?v=1795829762
   Price: £75.00 GBP
 - [14K Solid Rose Gold Diamond Bar Bracelet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-14k-rose-gold-diamond-bar-bracelet): Illuminess 14K solid rose gold bar bracelet set with 21 lab-grown VVS diamonds. Adjustable from 6 to 6.75 inches, made to be given.
   Updated: 2026-11-21T20:46:05Z
@@ -615,20 +615,20 @@
     Availability: Available
     Price: £95.00 GBP
 - [Angel Wing 'Celebrate Your Angels' Bangle | 98 Stone Moissanite Silver Bangle | Shop Celestial Sparkle](https://www.bloomtine.co.uk/products/angel-wing-sterling-silver-bangle): Angel Wing sterling silver bangle: 98 lab-grown moissanites, rhodium plated, in small, medium and large. A 'Celebrate Your Angels' gift. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-29T16:31:36Z
   Vendor: BLOOMTINE
   Product Type: Bangle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-angel-wing-bangle-silver-moissanite-98-stone-cuff-bracelet.jpg?v=1768765564
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/BLOOMTINE_Angel_Wing_Sterling_Silver_Bangle.jpg?v=1795804656
   - [Small / US 5 / 57 x 45mm internally](https://www.bloomtine.co.uk/products/angel-wing-sterling-silver-bangle?variant=50426221363539)
     Availability: Available
-    Price: £275.00 GBP
+    Price: £225.00 GBP
   - [Medium / US 6 / 58.5 x 49mm internally](https://www.bloomtine.co.uk/products/angel-wing-sterling-silver-bangle?variant=50415141192019)
     Availability: Available
-    Price: £275.00 GBP
+    Price: £225.00 GBP
   - [Large / US 7 / 62.5 x 51mm internally](https://www.bloomtine.co.uk/products/angel-wing-sterling-silver-bangle?variant=50415141224787)
     Availability: Available
-    Price: £275.00 GBP
+    Price: £225.00 GBP
 - [Mini Halo Wings™ Angel Necklace | Gold Vermeil Diamond Angel Choker | VVS Lab Diamond | Gift Extraordinary](https://www.bloomtine.co.uk/products/mini-halo-wings™-14k-gold-vermeil-diamond-angel-choker-1): Mini Halo Wings 14K gold vermeil angel choker necklace: 2 lab-grown diamonds, 360-degree halo and angel wing design. Celebrate your angels. BLOOMTINE UK.
   Updated: 2026-11-22T02:13:35Z
   Vendor: BLOOMTINE
@@ -723,29 +723,26 @@
     Availability: Available
     Price: £325.00 GBP
 - [Angel Wing 'Celebrate Your Angels' Bangle | Gold Vermeil & Moissanite Cuff | BLOOMTINE](https://www.bloomtine.co.uk/products/angel-wing-premium-gold-vermeil-bangle): Angel Wing gold vermeil bangle: flexible cuff set with 98 lab-grown moissanites, available in multiple sizes. A 'Celebrate Your Angels' gift. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-28T06:27:16Z
   Vendor: BLOOMTINE
   Product Type: Bangle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-angel-wing-bangle-gold-vermeil-moissanite-bracelet..jpg?v=1768695413
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/angel-wing-premium-gold-vermeil-bangle_4accc4ab-3039-4c7c-86e6-81ba6c950aca.jpg?v=1795804881
   - [Small / US 5 / 57 x 45mm internally](https://www.bloomtine.co.uk/products/angel-wing-premium-gold-vermeil-bangle?variant=51011090776403)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-angel-wing-bangle-gold-vermeil-moissanite-bracelet.jpg?v=1768695413
     Price: £325.00 GBP
   - [Medium / US 6 / 58.5 x 49mm internally](https://www.bloomtine.co.uk/products/angel-wing-premium-gold-vermeil-bangle?variant=51011090809171)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-angel-wing-bangle-gold-vermeil-moissanite-bracelet.jpg?v=1768695413
     Price: £325.00 GBP
   - [Large / US 7 / 62.5 x 51mm internally](https://www.bloomtine.co.uk/products/angel-wing-premium-gold-vermeil-bangle?variant=51011090841939)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-angel-wing-bangle-gold-vermeil-moissanite-bracelet.jpg?v=1768695413
     Price: £325.00 GBP
 - [Angel Necklace | Angel Wing 'Protection' Talisman | Sterling Silver & Moissanite Pendant | BLOOMTINE](https://www.bloomtine.co.uk/products/angel-wing-protection-talisman-in-sterling-silver-pendant-only): Angel Wing Protection Talisman in sterling silver: pendant only, no chain. Angel wing tablet set with lab-grown moissanite, rhodium plated. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-28T13:46:49Z
   Vendor: BLOOMTINE
   Product Type: Talisman
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Angel-Necklace-bloomtine-sterling-silver-angel-wing-pendant-protection-talisman-white-bg.webp?v=1779312814
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Angel-Necklace-bloomtine-sterling-silver-angel-wing-pendant-protection-talisman-white-bg.png?v=1795830206
   Price: £115.00 GBP
 - [Illuminess™ Gold Necklace | Gold Vermeil 'Light Inside Her' Necklace | 6mm Moissanite Sparkle | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-gold-vermeil-6mm-single-stone-sparkle-necklace): Illuminess 14K gold vermeil necklace: 6mm lab-grown moissanite, diamond-cut chain, 14.5 to 16.5 inches. A 'Light Inside Her' gift for her. BLOOMTINE UK.
   Updated: 2026-11-21T20:46:05Z
@@ -762,21 +759,21 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-illuminess-6mm-single-stone-sparkle-necklace-sterling-silver.jpg?v=1768683688
   Price: £135.00 GBP
 - [Illuminess™ Premium Sterling Silver Sparkle Anklet | 15 Stone Moissanite Anklet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-premium-sterling-silver-sparkle-anklet): Illuminess sterling silver anklet: 15 lab-grown moissanites, rhodium plated, adjustable 8 to 10.5 inches. A dainty sparkle gift for her. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-29T05:06:53Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/illuminess-premium-925-sterling-silver-sparkle-anklet-hero-shot.jpg?v=1768680717
   Price: £115.00 GBP
 - [Illuminess™ Gold Anklet | Premium Vermeil 'Apah Water Goddess' Droplet Anklet | Gold Anklet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-gold-vermeil-apah-water-goddess-droplet-anklet): Illuminess gold vermeil Apah water goddess anklet: 9 lab-grown moissanite droplets, adjustable 8.5 to 10.5 inches. Vedic-inspired gift. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-29T05:07:34Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-illuminess-apah-water-goddess-droplet-anklet-gold-vermeil.jpg?v=1768624019
   Price: £165.00 GBP
 - [Illuminess™ Silver Anklet | Premium Sterling Silver 'Apah Water Goddess' Droplet Anklet | Silver Anklet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-silver-anklet-premium-sterling-silver-apah-water-goddess-droplet-anklet): Illuminess sterling silver Apah droplet anklet: 9 lab-grown moissanite droplets, rhodium plated, adjustable 8.5 to 10.5 inches. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-29T05:08:33Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
@@ -790,7 +787,7 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/loves-frequency-sterling-silver-heartbeat-locket-multi-gemstone-jewelry..jpg?v=1768621797
   Price: £185.00 GBP
 - [Illuminess™ Gold Vermeil Moissanite Sparkle Anklet | 14K Gold Anklet for Her](https://www.bloomtine.co.uk/products/illuminess™-gold-vermeil-sparkle-anklet): Illuminess 14K gold vermeil anklet: 15 lab-grown moissanites in a dainty design, adjustable 8 to 10.5 inches. A layering gift for her. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-29T05:05:42Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
@@ -818,12 +815,12 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Flower_studs_stering_silver.jpg?v=1794064315
   Price: £45.00 GBP
 - [Eternal Bloom™ Flower Earrings | Gold Vermeil Moissanite Studs](https://www.bloomtine.co.uk/products/eternal-bloom™-moissanite-gold-vermeil-flower-studs-climbers): Eternal Bloom gold vermeil flower earrings: 11mm flower ear climbers set with lab-grown moissanite. A gift symbolising resilience and beauty. BLOOMTINE UK.
-  Updated: 2026-11-21T20:46:05Z
+  Updated: 2026-11-28T16:25:42Z
   Vendor: BLOOMTINE
   Product Type: Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Flower_gold_studs_bloomtine.jpg?v=1794064205
-  Price: £50.00 GBP
+  Price: £85.00 GBP
 - [Mini Eternal Bloom™ Gold Vermeil Flower Necklace | Ethereal Moissanite Pendant](https://www.bloomtine.co.uk/products/mini-eternal-bloom™-moissanite-gold-vermeil-flower-necklace): Mini Eternal Bloom 18K gold vermeil flower necklace: 10mm pendant with lab-grown moissanite, 14.5 to 16.5 inch chain. A gift of resilience. BLOOMTINE UK.
   Updated: 2026-11-21T20:46:06Z
   Vendor: BLOOMTINE
@@ -860,12 +857,12 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Pink_Opal_Heart_Necklace_Bloomtine.jpg?v=1794506700
   Price: £80.00 GBP
 - [Loves Frequency Gold Heart Necklace| 316L Steel & Fire Opal | BLOOMTINE](https://www.bloomtine.co.uk/products/loves-frequency-gold-heart-necklace-fire-opal-choker): Loves Frequency gold heart choker: 10mm synthetic multi-colour fire opal on gold PVD plated 316L stainless steel, adjustable 15 to 17 inches. BLOOMTINE UK.
-  Updated: 2026-11-21T20:47:45Z
+  Updated: 2026-11-28T19:22:25Z
   Vendor: BLOOMTINE
   Product Type: Choker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Multi-colour-opal-heart-necklace-bloomtine-choker-trending.jpg?v=1788461706
-  Price: £75.00 GBP
+  Price: £60.00 GBP
 - [Loves Frequency Heart Necklace Choker | 316L Steel & Fire Opal | BLOOMTINE](https://www.bloomtine.co.uk/products/loves-frequency-silver-plated-blue-fire-opal-heart-necklace): Loves Frequency silver heart choker: 10mm synthetic blue fire opal on silver PVD plated 316L stainless steel, adjustable 15 to 17 inches. BLOOMTINE UK.
   Updated: 2026-11-21T20:46:05Z
   Vendor: BLOOMTINE
@@ -874,7 +871,7 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Blue_Opal_Heart_Necklace_Stainless_Steel_Bloomtine.jpg?v=1794591177
   Price: £70.00 GBP
 - [Loves Frequency Gold Heart Necklace | 316L Steel & Fire Opal | BLOOMTINE](https://www.bloomtine.co.uk/products/loves-frequency-mini-gold-plated-blue-coloured-fire-opal-heart-choker): Loves Frequency gold heart choker: 10mm synthetic blue fire opal, gold PVD plated 316L stainless steel, adjustable 15 to 17 inches. BLOOMTINE UK.
-  Updated: 2026-11-21T20:47:45Z
+  Updated: 2026-11-28T19:45:15Z
   Vendor: BLOOMTINE
   Product Type: Choker
   Availability: Available
@@ -888,7 +885,7 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Heart_Necklace_Red_Ruby.png?v=1783958696
   Price: £80.00 GBP
 - [Loves Frequency™ Gold Heart Necklace with Black Onyx | 316L Steel | BLOOMTINE](https://www.bloomtine.co.uk/products/loves-frequency-gold-heart-necklace-with-black-onyx): Loves Frequency gold heart choker: 10mm synthetic black onyx on gold PVD plated 316L stainless steel, adjustable 15 to 17 inches. BLOOMTINE UK.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T02:04:04Z
   Vendor: BLOOMTINE
   Product Type: Choker
   Availability: Available
@@ -930,53 +927,53 @@
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/18k_Solid_Gold_Pink_Diamond_Heart_Choker_Necklace.jpg?v=1786883545
   Price: £4,995.00 GBP
 - [18K Solid Gold Black Lab Diamond Heart Choker | BLOOMTINE](https://www.bloomtine.co.uk/products/loves-frequency™-18k-gold-black-diamond-heart-choker-necklace): Loves Frequency 18K solid gold heart choker set with lab-grown black diamonds. A 10mm heart on an adjustable 14 to 16 inch chain, made to order.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T01:10:37Z
   Vendor: BLOOMTINE
   Product Type: Choker
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/BLOOMTINE_black_Diamond_18K_Solid_Gold.jpg?v=1786890135
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/BLOOMTINE_black_Diamond_18K_Solid_Gold.jpg?v=1795828236
   Price: £4,995.00 GBP
 - [Sterling Silver Lab Diamond Heart Choker | BLOOMTINE](https://www.bloomtine.co.uk/products/loves-frequency™-sterling-silver-diamond-heart-choker-necklace): Loves Frequency solid sterling silver heart choker set with lab-grown diamonds. A 10mm heart on an adjustable 14 to 16 inch chain, made to order.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T01:09:20Z
   Vendor: BLOOMTINE
   Product Type: Choker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Bloomtine_sterling_silver_diamonds_heart_necklace.jpg?v=1786921827
   Price: £1,250.00 GBP
 - [Illuminess™ 18K Solid Gold Diamond Anklet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-gold-diamond-anklet): Handmade 18K solid gold anklet set with lab-grown diamonds in a water-droplet design. Adjustable 8.5–10.5 inch fit. A luxury gift for her.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T00:39:21Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine_solid_gold_18k_diamond_anklet.jpg?v=1786923653
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine_solid_gold_18k_diamond_anklet.jpg?v=1795826360
   Price: £695.00 GBP
 - [Illuminess™ 18K Solid Gold Black Diamond Anklet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-18k-solid-gold-black-diamond-anklet-droplet-anklet): Handmade 18K solid gold anklet set with black lab-grown diamonds in a water-droplet design. Adjustable 8.5–10.5 inch fit. A bold luxury gift for her.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T00:38:25Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/BLOOMTINE_BLACK_DIAMOND_18K_GOLD_ANKLET.jpg?v=1786923904
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/BLOOMTINE_BLACK_DIAMOND_18K_GOLD_ANKLET.jpg?v=1795826304
   Price: £695.00 GBP
 - [Illuminess™ 18K Solid Gold Pink Diamond Anklet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-18k-solid-gold-pink-diamond-anklet-droplet-anklet): Handmade 18K solid gold anklet set with pink lab-grown diamonds in a water-droplet design. Adjustable 8.5–10.5 inch fit. A romantic luxury gift for her.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T00:37:22Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/18k_gold_pink_diamond_anklet_bloomtine.jpg?v=1786924219
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/18k_gold_pink_diamond_anklet_bloomtine.jpg?v=1795826241
   Price: £695.00 GBP
 - [Illuminess™ Solid Sterling Silver Diamond Anklet | BLOOMTINE](https://www.bloomtine.co.uk/products/illuminess™-sterling-silver-diamond-anklet-droplet-anklet): Handmade solid sterling silver anklet set with lab-grown diamonds in a water-droplet design. Adjustable 8.5–10.5 inch fit. A sparkling gift for her.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T12:36:22Z
   Vendor: BLOOMTINE
   Product Type: Anklet
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine_sterling_silver_diamond_anklet.jpg?v=1786924684
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine_sterling_silver_diamond_anklet.png?v=1795826151
   Price: £295.00 GBP
 - [Angel Wing Chunky Gold Vermeil Bangle | 98 Moissanites | BLOOMTINE](https://www.bloomtine.co.uk/products/angel-wing-premium-gold-vermeil-chunky-bangle): Angel Wing chunky gold vermeil bangle: 98 lab-grown moissanites, 14K gold vermeil on sterling silver, 3 sizes. Celebrate your angels. BLOOMTINE UK.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T12:22:17Z
   Vendor: BLOOMTINE
   Product Type: Bangle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Angel_wing_bangle_bloomtine.jpg?v=1786929432
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Angel_wing_bangle_bloomtine_024a41c0-912c-415a-b1c9-61844dc1041a.png?v=1795832608
   - [Small / US 5 / 57 x 45mm internally](https://www.bloomtine.co.uk/products/angel-wing-premium-gold-vermeil-chunky-bangle?variant=54605730316627)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Angel_wing_bangle_bloomtine.jpg?v=1786929432
@@ -990,11 +987,11 @@
     Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Angel_wing_bangle_bloomtine.jpg?v=1786929432
     Price: £695.00 GBP
 - [Angel Wing 'Celebrate Your Angels' Chunky Bangle | 98 Stone Moissanite Silver Bangle | Shop Celestial Sparkle](https://www.bloomtine.co.uk/products/angel-wing-sterling-silver-chunky-bangle): Angel Wing chunky sterling silver bangle: 98 lab-grown moissanites, rhodium plated flexible open-wing cuff, 3 sizes. Celebrate your angels. BLOOMTINE UK.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T12:20:53Z
   Vendor: BLOOMTINE
   Product Type: Bangle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Sterling_silver_chunky_angel_Wing_bangle_bloomtine.jpg?v=1786930653
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Angel_wing_bangle_bloomtine_024a41c0-912c-415a-b1c9-61844dc1041a_6bc0e029-13b8-4e98-b798-30441574352d.png?v=1795832585
   - [Small / US 5 / 57 x 45mm internally](https://www.bloomtine.co.uk/products/angel-wing-sterling-silver-chunky-bangle?variant=54605829636435)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Sterling_silver_chunky_angel_Wing_bangle_bloomtine.jpg?v=1786930653
@@ -1008,12 +1005,19 @@
     Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Sterling_silver_chunky_angel_Wing_bangle_bloomtine.jpg?v=1786930653
     Price: £595.00 GBP
 - [18K Solid Gold Lab Diamond Butterfly Studs | BLOOMTINE](https://www.bloomtine.co.uk/products/enchanting-flutterfly™-18k-gold-butterfly-studs): Enchanting Flutterfly 18K solid gold butterfly studs set with 8 lab-grown diamonds in total. A meaningful gift for graduations and fresh starts.
-  Updated: 2026-11-21T20:47:30Z
+  Updated: 2026-11-28T00:17:24Z
   Vendor: BLOOMTINE
   Product Type: Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/bloomtine-flutterfly-18k-solid-gold-lab-diamond-butterfly-studs-1.jpg?v=1793747582
   Price: £525.00 GBP
+- [Chain + Clasp Repair | Subsidised Jewellery Repair | BLOOMTINE](https://www.bloomtine.co.uk/products/chain-subsidised-repair-service): Chain and clasp repair for BLOOMTINE jewellery: snapped chains and broken clasps fixed at a subsidised rate for customers, UK and US. BLOOMTINE UK.
+  Updated: 2026-11-24T00:10:13Z
+  Vendor: BLOOMTINE
+  Product Type: Repair Service
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0939/7541/3075/files/Chain_Subsidised_Repair_Service_BLOOMTINE.jpg?v=1790019644
+  Price: £30.00 GBP
 - [Full Jewellery Refurbishment | Subsidised Repair | BLOOMTINE](https://www.bloomtine.co.uk/products/general-refurbishment-subsidised-repair-service): Full jewellery refurbishment: restore your BLOOMTINE piece to its original condition at a subsidised rate for customers, UK and US. BLOOMTINE UK.
   Updated: 2026-11-21T20:47:30Z
   Vendor: BLOOMTINE
@@ -1026,10 +1030,10 @@
 ## Collections
 
 - [Home page](https://www.bloomtine.co.uk/collections/frontpage)
-  Updated: 2026-11-11T12:23:24Z
+  Updated: 2026-11-27T12:37:14Z
   Total Products: 6
 - [Repair Service](https://www.bloomtine.co.uk/collections/repair-service)
-  Updated: 2026-11-10T00:07:43Z
+  Updated: 2026-11-24T00:10:14Z
   Total Products: 3
 - [Glitter Bomb Candles](https://www.bloomtine.co.uk/collections/glitter-bomb-candles): Glitter candles that reveal a dazzling pool of sparkle as they burn. Scented soy wax, ~45-hour burn time, gift-wrapped as standard. BLOOMTINE UK.
   Updated: 2026-11-17T19:40:28Z
@@ -1038,55 +1042,55 @@
   Updated: 2026-11-13T14:34:37Z
   Total Products: 13
 - [Illuminess™](https://www.bloomtine.co.uk/collections/illuminess-collection): Shop Illuminess™ jewellery: good humans glow. Sparkle that celebrates the light inside her, made to be gifted. Gift-wrapped as standard.
-  Updated: 2026-11-16T21:03:05Z
+  Updated: 2026-11-29T12:28:27Z
   Total Products: 44
 - [Loves Frequency™](https://www.bloomtine.co.uk/collections/loves-frequency-collection): Shop Loves Frequency™ heart jewellery in 316L stainless steel with PVD plating. Where there is love, there is magic. Gift-wrapped as standard.
-  Updated: 2026-11-19T21:14:12Z
+  Updated: 2026-11-27T12:37:14Z
   Total Products: 22
 - [Hidden Stories™](https://www.bloomtine.co.uk/collections/hidden-stories-collection): Celebrate your angels with Hidden Stories™: halo wings, angel wing bangles and talismans in gold vermeil and sterling silver.
-  Updated: 2026-11-13T14:23:48Z
+  Updated: 2026-11-27T14:51:37Z
   Total Products: 16
 - [What's New](https://www.bloomtine.co.uk/collections/whats-new): Shop the latest BLOOMTINE necklaces, bracelets, earrings and rings: new sentimental jewellery made to be gifted. Gift-wrapped as standard.
-  Updated: 2026-11-21T18:53:22Z
+  Updated: 2026-11-29T12:28:27Z
   Total Products: 55
 - [Best Sellers](https://www.bloomtine.co.uk/collections/shop-best-sellers-jewellery-candles-the-perfect-gift-destination): Shop BLOOMTINE best sellers: sentimental jewellery and candles, gift-wrapped as standard and made to be gifted.
-  Updated: 2026-11-19T21:14:12Z
+  Updated: 2026-11-29T12:28:27Z
   Total Products: 64
 - [Gift Guide](https://www.bloomtine.co.uk/collections/gift-guide): Your gift guide to sentimental jewellery and candles: shop by budget or by meaning. Love, protection, transformation and light, gift-wrapped.
-  Updated: 2026-11-21T18:53:22Z
+  Updated: 2026-11-29T12:28:27Z
   Total Products: 104
 - [Under £125](https://www.bloomtine.co.uk/collections/under-125): Shop sentimental jewellery and Glitter Bomb candles under £125, in sterling silver, gold vermeil and stainless steel. Gift-wrapped as standard.
-  Updated: 2026-11-21T18:53:22Z
+  Updated: 2026-11-28T16:25:43Z
   Total Products: 62
 - [From £125 - £250](https://www.bloomtine.co.uk/collections/from-125-250): Shop gifts from £125 to £250 for someone special: angel wings, heartbeat lockets, lariats and more in gold vermeil and sterling silver.
-  Updated: 2026-11-19T21:14:12Z
-  Total Products: 35
+  Updated: 2026-11-29T12:28:27Z
+  Total Products: 36
 - [Over £250](https://www.bloomtine.co.uk/collections/over-250): Shop luxury gifts over £250: hallmarked solid gold and diamond fine jewellery, and sterling silver stamped 925, for the moments that matter.
-  Updated: 2026-11-12T23:42:42Z
+  Updated: 2026-11-27T14:51:37Z
   Total Products: 31
 - [Necklaces](https://www.bloomtine.co.uk/collections/necklaces): Shop necklaces, chokers, lariats and pendants in sterling silver, gold vermeil, solid gold and stainless steel. Gift-wrapped as standard.
-  Updated: 2026-11-21T18:53:22Z
+  Updated: 2026-11-27T12:37:14Z
   Total Products: 45
 - [Bracelets](https://www.bloomtine.co.uk/collections/bracelets): Shop bracelets, bangles and silk cord bracelets in gold, silver and rose gold. Angel wing bangles and more, made to be gifted.
-  Updated: 2026-11-19T21:14:12Z
+  Updated: 2026-11-27T14:51:37Z
   Total Products: 21
 - [Earrings](https://www.bloomtine.co.uk/collections/earrings): Shop studs, huggies and ear cuffs: shooting stars, butterflies, flowers and hearts in sterling silver, gold vermeil and solid gold.
-  Updated: 2026-11-21T18:52:54Z
+  Updated: 2026-11-28T16:25:43Z
   Total Products: 26
 - [Rings](https://www.bloomtine.co.uk/collections/rings): Shop stacking rings, combi rings and butterfly rings in sterling silver and gold vermeil, made to wear alone or layered.
   Updated: 2026-11-12T16:51:30Z
   Total Products: 8
 - [Anklets](https://www.bloomtine.co.uk/collections/anklets): Shop sterling silver and gold vermeil anklets, including our Apah Water Goddess droplet designs. Sparkle made to be gifted.
-  Updated: 2026-11-13T12:23:04Z
+  Updated: 2026-11-29T12:28:27Z
   Total Products: 10
 - [Fine Jewellery](https://www.bloomtine.co.uk/collections/fine-jewellery): Shop fine jewellery: hallmarked solid gold, plus sterling silver and diamond pieces, made to be gifted and treasured. Gift-wrapped as standard.
-  Updated: 2026-11-12T16:51:30Z
+  Updated: 2026-11-27T14:51:37Z
   Total Products: 27
 - [All Jewellery](https://www.bloomtine.co.uk/collections/all-jewellery): Shop all BLOOMTINE jewellery: necklaces, earrings, bracelets, rings and anklets in sterling silver, gold vermeil, solid gold and stainless steel.
-  Updated: 2026-11-21T18:53:22Z
+  Updated: 2026-11-29T12:28:27Z
   Total Products: 105
 - [Eternal Bloom™](https://www.bloomtine.co.uk/collections/eternal-bloom): Shop lotus flower jewellery in solid gold, sterling silver and gold vermeil, with natural diamonds and moissanite. Her bloom is eternal.
-  Updated: 2026-11-21T18:53:22Z
+  Updated: 2026-11-28T16:25:43Z
   Total Products: 8
 - [Forest Flower™](https://www.bloomtine.co.uk/collections/forest-flower™): Coming Soon 2027
   Updated: 2026-11-10T00:07:44Z
@@ -1095,28 +1099,28 @@
   Updated: 2026-11-12T16:49:20Z
   Total Products: 0
 - [Landing Page Mix](https://www.bloomtine.co.uk/collections/landing-page-mix)
-  Updated: 2026-11-21T18:52:36Z
+  Updated: 2026-11-28T16:25:43Z
   Total Products: 38
 - [Angel Wing Bracelets & Bangles](https://www.bloomtine.co.uk/collections/angel-wing-bracelets-bangles): Shop Bloomtine's Angel Wing bracelets and bangles in gold vermeil and sterling silver — Mini Halo Wings, statement bangles and chunky designs.
-  Updated: 2026-11-10T00:07:44Z
+  Updated: 2026-11-27T14:51:37Z
   Total Products: 6
 - [Gold Vermeil Jewellery](https://www.bloomtine.co.uk/collections/gold-vermeil-jewellery): Shop gold vermeil jewellery: necklaces, earrings, bracelets and rings with a gold finish over sterling silver. Gift-wrapped as standard.
-  Updated: 2026-11-21T18:53:22Z
+  Updated: 2026-11-29T12:28:27Z
   Total Products: 42
 - [Sterling Silver Jewellery](https://www.bloomtine.co.uk/collections/sterling-silver-jewellery): Shop sterling silver jewellery: symbolic necklaces, earrings, bracelets and rings, gift-wrapped as standard and made to be gifted.
-  Updated: 2026-11-21T18:53:07Z
+  Updated: 2026-11-27T14:51:37Z
   Total Products: 44
 - [Solid Gold Jewellery](https://www.bloomtine.co.uk/collections/solid-gold-jewellery): Shop solid gold and diamond jewellery for milestone gifts. Fine pieces in 14K and 18K gold, gift-wrapped as standard.
   Updated: 2026-11-12T15:59:35Z
   Total Products: 16
 - [Stainless Steel Jewellery](https://www.bloomtine.co.uk/collections/stainless-steel-jewellery): Shop 316L stainless steel jewellery with PVD plating: heart necklaces, chokers and huggies in gold and silver tones, gift-wrapped.
-  Updated: 2026-11-12T23:46:20Z
+  Updated: 2026-11-27T12:37:14Z
   Total Products: 8
 - [Under £75](https://www.bloomtine.co.uk/collections/under-75): Shop gifts under £75: sentimental jewellery from £45 and Glitter Bomb candles at £35. Stocking fillers made to be gifted and gift-wrapped.
-  Updated: 2026-11-21T18:53:59Z
+  Updated: 2026-11-28T16:26:21Z
   Total Products: 28
 - [From £75 - £125](https://www.bloomtine.co.uk/collections/from-75-125): Shop gifts from £75 to £125: everyday sparkle in sterling silver and gold vermeil, from rings and studs to necklaces. Gift-wrapped as standard.
-  Updated: 2026-11-21T18:53:59Z
+  Updated: 2026-11-28T16:26:22Z
   Total Products: 31
 
 ## Blogs
