@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2021-07-21T21:37:44Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T01:05:25.468Z
+- Updated At: 2026-11-30T01:12:01.935Z
 
 ## Products
 
 - [Sunset Photo Tee](https://dustin-lynch.merchmadeeasy.com/products/sunset-photo-tee): 100% Cotton Black Unisex Tee with relaxed fit
-  Updated: 2026-11-17T17:39:58Z
+  Updated: 2026-11-27T04:54:08Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Ladies Sunset Tank - White](https://dustin-lynch.merchmadeeasy.com/products/ladies-logo-tank): 65% poly, 35% viscose Slouchy fit White
-  Updated: 2026-11-20T05:32:57Z
+  Updated: 2026-11-25T12:49:35Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -53,14 +53,14 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Tullahoma CD](https://dustin-lynch.merchmadeeasy.com/products/tullahoma-cd): Tracklist: Momma's House Dirt Road Thinking 'Bout You (featuring Lauren Alaina) Ridin' Roads Old Country Song The World Ain't Yours and Mine Country Star Workin' On You Little Town Livin Red Dirt, Blue Eyes Good Girl
-  Updated: 2026-11-17T18:18:35Z
+  Updated: 2026-11-24T22:07:15Z
   Vendor: Dustin Lynch
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLTULLAHOMACD.png?v=1788384401
   Price: $10.99 USD
 - [Drinkin' Bout You Tie Dye Tee](https://dustin-lynch.merchmadeeasy.com/products/drinkin-bout-you-tie-dye-tee): Each tie dye tee is unique in color 50/50 combed ringspun cotton/polyester jersey
-  Updated: 2026-11-20T05:32:58Z
+  Updated: 2026-11-24T17:24:43Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -81,7 +81,7 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Ladies Sunset Tank - Grey](https://dustin-lynch.merchmadeeasy.com/products/grey-tank): Heather Stone Flowy fit
-  Updated: 2026-11-17T19:09:32Z
+  Updated: 2026-11-28T11:34:16Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -102,7 +102,7 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Tequila On A Boat Tee](https://dustin-lynch.merchmadeeasy.com/products/tequila-on-a-boat-tee-pre-order): Unisex
-  Updated: 2026-11-17T15:00:14Z
+  Updated: 2026-11-26T00:26:05Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -123,7 +123,7 @@
     Availability: Available
     Price: $14.00 USD
 - [Party Mode Long Sleeve](https://dustin-lynch.merchmadeeasy.com/products/party-mode-long-sleeve): Natural crewneck, long sleeve with 'Dustin Lynch Party Mode' printed on the front chest in blue ink. Available in sizes S-2XL Unisex fit
-  Updated: 2026-11-17T15:00:15Z
+  Updated: 2026-11-24T17:24:43Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -144,7 +144,7 @@
     Availability: Not Available
     Price: $20.00 USD
 - [Party Mode Character Tee](https://dustin-lynch.merchmadeeasy.com/products/party-mode-character-tee): White crewneck with 'PARTY MODE' character printed on the front chest. Available in sizes S-2XL Unisex fit
-  Updated: 2026-11-17T17:25:19Z
+  Updated: 2026-11-26T00:26:05Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -165,7 +165,7 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Party Mode Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/official-party-mode-tour-tee): Black crewneck with the Party Mode tour dates on the back. Available in sizes S-2XL Unisex fit
-  Updated: 2026-11-21T18:30:46Z
+  Updated: 2026-11-24T17:24:43Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -183,21 +183,21 @@
     Availability: Available
     Price: $12.00 USD
 - [Party Mode Flask](https://dustin-lynch.merchmadeeasy.com/products/party-mode-flask): Stainless steel 5 oz. hip flask with hinged screw on top. Item size: 3 3/4" x 4"
-  Updated: 2026-11-20T05:32:57Z
+  Updated: 2026-11-25T12:49:38Z
   Vendor: Dustin Lynch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLFLASK.png?v=1788385423
   Price: $6.00 USD
 - [Party Mode 1.5 oz Shooter](https://dustin-lynch.merchmadeeasy.com/products/party-mode-shot-glass): Plastic 1.5 oz
-  Updated: 2026-11-17T15:00:17Z
+  Updated: 2026-11-26T00:26:05Z
   Vendor: Dustin Lynch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLSHOOTER.png?v=1788385500
   Price: $0.80 USD
 - [Live Tour Tee '23 - Natural](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-natural): This natural, unisex tee is composed of 100% cotton and features the official tour dates on the back.
-  Updated: 2026-11-19T14:37:54Z
+  Updated: 2026-11-27T20:31:17Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -218,7 +218,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Live Tour Tee '23 - Black](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-black): This black, unisex tee is composed of 100% cotton and features the official tour dates on the back.
-  Updated: 2026-11-21T18:30:36Z
+  Updated: 2026-11-24T17:24:42Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -239,14 +239,14 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Black Tour 2023 Koozie](https://dustin-lynch.merchmadeeasy.com/products/black-tour-2023-koozie): Official 2023 tour koozie. Double sided.
-  Updated: 2026-11-17T18:18:35Z
+  Updated: 2026-11-24T17:24:42Z
   Vendor: Dustin Lynch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLTOURKOOZIE.png?v=1788385320
   Price: $2.00 USD
 - [Party Mode White Tank](https://dustin-lynch.merchmadeeasy.com/products/party-mode-white-tank)
-  Updated: 2026-11-17T15:00:20Z
+  Updated: 2026-11-24T17:24:42Z
   Vendor: Dustin Lynch
   Product Type: 
   Availability: Available
@@ -267,14 +267,14 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Killed The Cowboy CD](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-cd): Release Date: September 29, 2023 Tracklist: Killed The Cowboy Honky Tonk Heartbreaker George Straight Jr. Chevrolet (feat. Jelly Roll) If I Stop Drinkin' Only Girl In This Town Breakin' Up Down Trouble With This Truck Blue Lights Lone Star Listen To The Radio Long Way Home
-  Updated: 2026-11-17T15:08:28Z
+  Updated: 2026-11-26T02:23:47Z
   Vendor: Dustin Lynch
   Product Type: Music CDs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLKTCCD.png?v=1788384460
   Price: $14.98 USD
 - [Live On Tour 2024 Tee](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee): Dustin Lynch's 2024 Live on Tour Official Tee featuring photo print on front and dates printed on back. Made of 100% airlume combed and ring-spun cotton.Unisex fit Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-22T00:15:26Z
+  Updated: 2026-11-29T00:51:07Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -298,7 +298,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Killed The Cowboy Longhorn Tee](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee): Dustin Lynch's Killed the Cowboy classic longhorn graphic tee featuring DL on front left chest and eye-catching longhorn graphic printed on back.Made of 100% airlume combed and ring-spun cotton. Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-17T15:00:21Z
+  Updated: 2026-11-27T22:51:03Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -322,7 +322,7 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Killed The Cowboy 2024 Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee): Dustin Lynch's 2024 Killed the Cowboy Official Tour Tee! Photo printed on front with dateback on 100% airlume combed and ring-spun cotton. Unisex fit Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-21T18:30:45Z
+  Updated: 2026-11-29T00:51:07Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -346,7 +346,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Killed The Cowboy Grey Wash Hoodie](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-grey-wash-hoodie): Dustin Lynch's Killed the Cowboy Hoodie featuring Killed the Cowboy on the back and the tour dates printed on the front right sleeve. Made of grey washed 50/50 poly-cotton blended fabric. Unisex fit Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 20 33 1/2 M 28 22 34 1/2 L 29 24 35 1/2 XL 30 26 36 1/2 2XL 31 28 37 1/2
-  Updated: 2026-11-21T18:30:45Z
+  Updated: 2026-11-29T00:50:56Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -370,7 +370,7 @@
     Availability: Available
     Price: $26.00 USD
 - [Summer Photo Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee): Dustin Lynch 2025 photo tour tee in natural with front and back print. Dates on the back may vary.Made of 100% airlume combed and ring-spun cotton. Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-17T18:18:36Z
+  Updated: 2026-11-24T18:00:21Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -394,14 +394,14 @@
     Availability: Not Available
     Price: $14.00 USD
 - [Pong Pack](https://dustin-lynch.merchmadeeasy.com/products/pong-pack-1): Pack contains: 20 plastic cups and 2 pong balls
-  Updated: 2026-11-17T15:00:24Z
+  Updated: 2026-11-26T00:27:15Z
   Vendor: Dustin Lynch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLPONGPACK.png?v=1788385116
   Price: $8.00 USD
 - [2025 Photo Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1): Dustin Lynch 2025 photo tour tee in natural with front and back print. Made of 100% airlume combed and ring-spun cotton. Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-17T19:39:30Z
+  Updated: 2026-11-27T20:31:22Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -425,14 +425,14 @@
     Availability: Available
     Price: $14.00 USD
 - [Bull Koozie](https://dustin-lynch.merchmadeeasy.com/products/bull-koozie): 12 oz. double-sided koozie
-  Updated: 2026-11-17T17:42:26Z
+  Updated: 2026-11-29T00:51:06Z
   Vendor: Dustin Lynch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLBULLKOOZIE.png?v=1788384121
   Price: $2.00 USD
 - [Bull Hoodie](https://dustin-lynch.merchmadeeasy.com/products/bull-hoodie): Dustin Lynch Bull Hoodie in shade "Vintage Arctic" with front print only.
-  Updated: 2026-11-19T02:30:52Z
+  Updated: 2026-11-28T21:36:27Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -456,7 +456,7 @@
     Availability: Available
     Price: $26.00 USD
 - [Photo Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-2): Dustin Lynch 2026 photo tour tee in natural with front and back print.
-  Updated: 2026-11-20T05:32:56Z
+  Updated: 2026-11-29T04:32:53Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -477,7 +477,7 @@
     Availability: Available
     Price: $14.00 USD
 - [North American Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/north-american-tour-tee): Dustin Lynch 2026 North American Tour Tee in grey with front print only.
-  Updated: 2026-11-17T17:35:16Z
+  Updated: 2026-11-28T04:15:18Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -498,7 +498,7 @@
     Availability: Available
     Price: $14.00 USD
 - [Live Photo Hoodie](https://dustin-lynch.merchmadeeasy.com/products/live-photo-hoodie): Dustin Lynch Live Photo Hoodie in Vintage Black with front and back print.
-  Updated: 2026-11-21T18:30:45Z
+  Updated: 2026-11-26T02:23:06Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
@@ -522,7 +522,7 @@
     Availability: Not Available
     Price: $28.00 USD
 - [Dustin Lynch Setlist Staples – 10 #1’s CD (SIGNED)](https://dustin-lynch.merchmadeeasy.com/products/setlist-staples-10-1-s-cd-smudged-signature): SIGNED Dustin Lynch Setlist Staples – 10 #1’s CD Please note: signature smudge will vary, price has been updated to reflect the damage. Tracklist: 1. “Hell of a Night”2. “Seein’ Red”3. “Thinking ‘Bout You” (feat. MacKenzie Porter)4. “Where It’s At”5. “Chevrolet” (feat. Jelly Roll)6. “Ridin’ Roads”7. “Mind Reader”8. “Good Girl”9. “Stars Like Confetti”10. “Small Town Boy”
-  Updated: 2026-11-17T19:10:05Z
+  Updated: 2026-11-29T00:51:06Z
   Vendor: Dustin Lynch
   Product Type: Music CDs
   Availability: Available
@@ -532,34 +532,34 @@
 ## Collections
 
 - [Home page](https://dustin-lynch.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 20
 - [Apparel](https://dustin-lynch.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 44
 - [Accessories](https://dustin-lynch.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-28T12:21:52Z
   Total Products: 32
 - [](https://dustin-lynch.merchmadeeasy.com/collections/-1)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-26T12:20:03Z
   Total Products: 11
 - [All](https://dustin-lynch.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 90
 - [Featured Merch](https://dustin-lynch.merchmadeeasy.com/collections/featured-merch)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 48
 - [Stay Country](https://dustin-lynch.merchmadeeasy.com/collections/stay-country)
   Updated: 2026-07-22T20:37:33Z
   Total Products: 1
 - [Music](https://dustin-lynch.merchmadeeasy.com/collections/music)
-  Updated: 2026-11-18T12:15:10Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 10
 - [Hats](https://dustin-lynch.merchmadeeasy.com/collections/hats-1)
   Updated: 2026-07-22T20:37:33Z
   Total Products: 5
 - [Featured Items](https://dustin-lynch.merchmadeeasy.com/collections/featured-items)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 9
 - [Blue In The Sky](https://dustin-lynch.merchmadeeasy.com/collections/blue-in-the-sky)
   Updated: 2026-10-28T19:45:55Z
@@ -571,31 +571,31 @@
   Updated: 2026-07-08T20:17:33Z
   Total Products: 0
 - [Party Mode Tour Merch](https://dustin-lynch.merchmadeeasy.com/collections/party-mode-tour-merch)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-26T12:20:03Z
   Total Products: 12
 - [2023 Tour Merch](https://dustin-lynch.merchmadeeasy.com/collections/2023-tour-merch)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-28T12:21:52Z
   Total Products: 3
 - [Killed The Cowboy](https://dustin-lynch.merchmadeeasy.com/collections/killed-the-cowboy)
-  Updated: 2026-11-17T15:08:29Z
+  Updated: 2026-11-26T12:20:03Z
   Total Products: 6
 - [Killed The Cowboy 2024 Tour](https://dustin-lynch.merchmadeeasy.com/collections/2024-tour-collection)
-  Updated: 2026-11-18T12:15:10Z
+  Updated: 2026-11-28T12:21:52Z
   Total Products: 8
 - [Outerwear](https://dustin-lynch.merchmadeeasy.com/collections/outerwear)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 6
 - [T-Shirts](https://dustin-lynch.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 29
 - [SIGNED KILLED THE COWBOY](https://dustin-lynch.merchmadeeasy.com/collections/signed-killed-the-cowboy)
   Updated: 2026-08-31T19:40:38Z
   Total Products: 2
 - [Killed The Cowboy](https://dustin-lynch.merchmadeeasy.com/collections/killed-the-cowboy-1)
-  Updated: 2026-11-18T12:15:10Z
+  Updated: 2026-11-28T12:21:52Z
   Total Products: 8
 - [New Arrivals](https://dustin-lynch.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-11-20T12:15:45Z
+  Updated: 2026-11-29T12:22:44Z
   Total Products: 5
 - [Clean Slate](https://dustin-lynch.merchmadeeasy.com/collections/clean-slate)
   Updated: 2026-11-16T18:35:11Z
