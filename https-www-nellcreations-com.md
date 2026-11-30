@@ -6,33 +6,26 @@
 - Timezone: Europe/Paris
 - Created At: 2025-04-21T12:46:29Z
 - Contact Email: annienellcreations@gmail.com
-- Updated At: 2026-11-23T00:31:40.698Z
+- Updated At: 2026-11-30T00:33:44.212Z
 
 ## Products
 
-- [Démaquillant yeux Avril bio apaisant au bleuet](https://www.nellcreations.com/products/demaquillant-yeux-150-ml-certifie-bio): Le démaquillant yeux certifié bio Avril nettoie le visage. Sa formule contient de l'eau florale de bleuet pour apaiser la zone du contour de l'oeil.
-  Updated: 2026-10-16T16:20:26Z
-  Vendor: Nellcréations
-  Product Type: démaquillant yeux
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/demaquillant-yeux-avril-bouteille-plastique-transparente-etiquette-936.webp?v=1780330797
-  Price: 7,00 € EUR
 - [Gel nettoyant visage Avril bio cosmétique peau douce](https://www.nellcreations.com/products/gel-nettoyant-visage-100ml-certifie-bio): Ce gel nettoyant visage Avril certifié bio élimine les impuretés de l'épiderme. Sa formule pour peaux sèches ou grasses contient un parfum naturel d'agrumes.
-  Updated: 2026-11-21T18:40:16Z
+  Updated: 2026-11-26T17:23:55Z
   Vendor: Nellcréations
   Product Type: Gel nettoyant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gel-nettoyant-visage-avril-tube-bleu-clair-897.webp?v=1780330815
   Price: 5,00 € EUR
 - [Soin bio Avril contour yeux lèvres zones fragiles](https://www.nellcreations.com/products/soin-contour-des-yeux-et-levres): Ce soin bio Avril hydrate les zones fragiles du visage. Sa formule naturelle traite la peau délicate du contour des yeux et des lèvres avec douceur et précision.
-  Updated: 2026-11-18T16:55:35Z
+  Updated: 2026-11-24T14:47:49Z
   Vendor: Nellcréations
   Product Type: contour des yeux et lèvres
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/soin-contour-des-yeux-et-levres-avril-tube-souple-couleur-lavande-pale-899.webp?v=1780330841
-  Price: 3,60 € EUR
+  Price: 9,00 € EUR
 - [Crème jour et nuit Avril bio hydratation visage](https://www.nellcreations.com/products/creme-jour-et-nuit-50-ml-certifiee-bio): La crème jour et nuit certifiée bio Avril contient de l'aloe vera et du beurre de karité. Ce soin hydrate les peaux normales, sèches, grasses, mixtes ou matures.
-  Updated: 2026-11-19T10:32:55Z
+  Updated: 2026-11-26T17:27:17Z
   Vendor: Nellcréations
   Product Type: crème visage jour et nuit
   Availability: Available
@@ -60,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/creme-visage-et-corps-avril-tube-bleu-clair-899.webp?v=1780330936
   Price: 8,00 € EUR
 - [Gel Aloé Vera Avril Soin Bio Corps Visage Cheveux](https://www.nellcreations.com/products/gel-d-aloe-vera-150-ml-certifie-bio): Le gel d aloe vera certifié bio Avril apaise le corps, le visage et les cheveux. Ce soin testé sous contrôle dermatologique convient à tous les types de peaux.
-  Updated: 2026-10-06T07:26:17Z
+  Updated: 2026-11-26T17:23:26Z
   Vendor: Nellcréations
   Product Type: gel aloe vera
   Availability: Available
@@ -81,19 +74,19 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/taille-crayon-double-avec-recuperateur-et-lame-nettoyante-avril-825.webp?v=1780331095
   Price: 2,00 € EUR
 - [ perte de poids Epycure détox minceur naturelle](https://www.nellcreations.com/products/-perte-de-poids-1-mois): Cette  Epycure favorise l'élimination des toxines et des excès d'eau. Les gélules réduisent les fringales de sucre et stimulent les dépenses énergétiques.
-  Updated: 2026-06-24T14:06:08Z
+  Updated: 2026-11-24T14:44:23Z
   Vendor: Nellcréations
   Product Type: Complément alimentaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/-perte-de-poids-epycure-complement-alimentaire-pochette-elegante-776.webp?v=1780331106
-  Price: 27,00 € EUR
+  Price: 16,20 € EUR
 - [Gummies anti ballonnements Epycure digestion légère](https://www.nellcreations.com/products/gummies-anti-ballonnements): Ces gummies Epycure sont des compléments alimentaires pour le rééquilibrage de la flore intestinale. Ils réduisent les gaz et facilitent la digestion après un repas.
-  Updated: 2026-07-01T16:01:06Z
+  Updated: 2026-11-24T14:44:24Z
   Vendor: Nellcréations
   Product Type: Complément alimentaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gummies-anti-ballonnements-epycure-complement-alimentaire-pochon-vert-270.webp?v=1780331116
-  Price: 25,00 € EUR
+  Price: 15,00 € EUR
 - [Gel raffermissant corps prêle lierre tonifiant](https://www.nellcreations.com/products/gel-raffermissant): Ce gel raffermissant Nellcréations contient des extraits de prêle, de lierre et du collagène marin. Ses actifs favorisent l'élasticité, la souplesse et le tonus.
   Updated: 2026-10-14T09:32:17Z
   Vendor: Nellcréations
@@ -203,10 +196,10 @@
 ## Collections
 
 - [Compléments alimentaires - Naturels - Epycure](https://www.nellcreations.com/collections/minceur): Nellcréations propose la gamme Epycure avec des compléments alimentaires naturels comme les gummies anti ballonnements et les cures perte de poids pour la santé.
-  Updated: 2026-07-21T09:31:26Z
+  Updated: 2026-11-24T14:44:25Z
   Total Products: 2
 - [Avril cosmétiques](https://www.nellcreations.com/collections/soin-visage-avril): Nellcréations propose la gamme Avril cosmétiques incluant des soins du visage, du corps et du maquillage bio comme la BB crème, le sérum lissant ou le gommage.
-  Updated: 2026-11-19T12:22:33Z
+  Updated: 2026-11-26T17:24:59Z
   Total Products: 16
 - [Nellcréations - Gamme ambiance](https://www.nellcreations.com/collections/nellcreations-gamme-ambiance): La collection ambiance Nellcréations propose des bouquets parfumés, bougies et parfums pour la maison au parfum nuage de coton pour créer une atmosphère douce.
   Updated: 2026-11-01T12:21:59Z
@@ -224,7 +217,7 @@
   Updated: 2026-11-19T12:22:33Z
   Total Products: 10
 - [New! Shopify performance sharing is now turned on](https://www.nellcreations.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-19T12:22:33Z
+  Updated: 2026-11-26T17:24:59Z
   Total Products: 40
 
 ## Blogs
@@ -292,15 +285,13 @@
   Updated: 2026-08-09T14:23:06Z
 - [Bijoux fantaisies en résine et fleurs séchées](https://www.nellcreations.com/pages/bijoux-fantaisies-faits-main-en-resine-uv-et-fleurs-sechees): Laissez une émotion prendre forme dans un bijou unique Vous imaginez un bijou qui ne ressemble à aucun autre… une création délicate, façonnée à la ...
   Updated: 2026-06-15T14:32:20Z
-- [Offres du moment soins exclusifs beauté bien être](https://www.nellcreations.com/pages/offres-du-moment): ✨ Le soin inédit du mois Chaque mois, Le salon de beauté Nellcréations vous propose un soin exclusif, imaginé pour sublimer votre peau et vous offr...
-  Updated: 2026-07-21T14:53:11Z
 - [Guide bien-être](https://www.nellcreations.com/pages/guide-bien-etre): Le bien-être commence par soi Découvrir le guide Prendre soin de soi, c'est aussi apprendre à s'écouter, comprendre son corps et s'accorder du temp...
   Updated: 2026-11-21T19:53:50Z
 
 ## Policies
 
 - [Privacy Policy](https://www.nellcreations.com/policies/privacy-policy)
-  Updated: 2026-10-31T13:51:46Z
+  Updated: 2026-11-25T22:50:09Z
 - [Shipping Policy](https://www.nellcreations.com/policies/shipping-policy)
   Updated: 2026-09-30T10:13:29Z
 - [Refund Policy](https://www.nellcreations.com/policies/refund-policy)
