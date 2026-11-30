@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-12-30T08:25:36Z
 - Contact Email: info@pickapuzzle.com
-- Updated At: 2026-11-23T00:24:50.481Z
+- Updated At: 2026-11-30T00:27:27.522Z
 
 ## Products
 
@@ -401,7 +401,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Whimsical Wooden Jigsaw Puzzle- hippopotamus](https://pickapuzzle.com/products/whimsical-wooden-jigsaw-puzzle-hippopotamus): Large 34*32.4cm 13.4*12.7in 250pcs Medium 29*27.6cm 11.4*10.8in 190pcs Small 21.5*20.5cm 8.5*8in 100pcs
-  Updated: 2026-08-29T10:03:33Z
+  Updated: 2026-11-28T21:02:57Z
   Vendor: pickApuzzle
   Product Type: Animal Puzzles
   Availability: Available
@@ -3206,27 +3206,12 @@
   - [Extra Large](https://pickapuzzle.com/products/whimsical-wooden-jigsaw-puzzle-phoenix?variant=43518146019387)
     Availability: Available
     Price: $49.99 USD
-- [Whimsical Wooden Jigsaw Puzzle-colorful jellyfish](https://pickapuzzle.com/products/whimsical-wooden-jigsaw-puzzle-colorful-jellyfish): Size Metric Dimensions Imperial Dimensions Piece Count Large 32 x 31.3 centimeters 12.5 x 12.3 inches 280 pieces Medium 25.8 x 25.3 centimeters 10.1 x 9.9 inches 170 pieces Small 22.2 x 21.8 centimeters 8.7 x 8.5 inches 120 pieces
-  Updated: 2026-08-29T10:04:17Z
-  Vendor: pickApuzzle
-  Product Type: Animal Puzzles
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/5743/1355/files/wooden-jigsaw-puzzle-colorful-jellyfish-2023-10-05_08-31-52_631526.jpg?v=1779256806
-  - [Small](https://pickapuzzle.com/products/whimsical-wooden-jigsaw-puzzle-colorful-jellyfish?variant=43530549002299)
-    Availability: Available
-    Price: $19.99 USD
-  - [Medium](https://pickapuzzle.com/products/whimsical-wooden-jigsaw-puzzle-colorful-jellyfish?variant=43530549035067)
-    Availability: Available
-    Price: $29.99 USD
-  - [Large](https://pickapuzzle.com/products/whimsical-wooden-jigsaw-puzzle-colorful-jellyfish?variant=43530549067835)
-    Availability: Available
-    Price: $39.99 USD
-[List Continued](https://pickapuzzle.com/a/llms-agent/llms.txt?shop=b7iywv-rv.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjA3ODI0MTU0NjgzLCJsYXN0X3ZhbHVlIjoiNzYwNzgyNDE1NDY4MyJ9)
+[List Continued](https://pickapuzzle.com/a/llms-agent/llms.txt?shop=b7iywv-rv.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjA2MTY3MDQ0MTU1LCJsYXN0X3ZhbHVlIjoiNzYwNjE2NzA0NDE1NSJ9)
 
 ## Collections
 
 - [Animal Puzzles](https://pickapuzzle.com/collections/animal-puzzles): - PickApuzzle
-  Updated: 2026-10-03T11:26:44Z
+  Updated: 2026-11-29T12:21:44Z
   Total Products: 366
 - [Food Puzzles](https://pickapuzzle.com/collections/food-puzzles): - PickApuzzle
   Updated: 2026-09-08T07:33:01Z
@@ -3271,7 +3256,7 @@
   Updated: 2026-09-08T07:32:53Z
   Total Products: 13
 - [wildlife wooden puzzles](https://pickapuzzle.com/collections/wildlife-wooden-puzzles): - PickApuzzle
-  Updated: 2026-09-08T07:32:58Z
+  Updated: 2026-11-29T12:21:44Z
   Total Products: 44
 - [wolf jigsaw puzzles](https://pickapuzzle.com/collections/wolf-jigsaw-puzzles)
   Updated: 2026-09-08T07:32:58Z
@@ -3298,13 +3283,13 @@
   Updated: 2026-09-08T07:32:40Z
   Total Products: 23
 - [Best Sellers](https://pickapuzzle.com/collections/best-sellers): - PickApuzzle
-  Updated: 2026-10-18T11:19:59Z
-  Total Products: 159
+  Updated: 2026-11-29T12:21:44Z
+  Total Products: 160
 - [New Arrivals](https://pickapuzzle.com/collections/new-arrivals): - PickApuzzle
   Updated: 2026-10-06T01:00:47Z
   Total Products: 0
 - [On ](https://pickapuzzle.com/collections/on-): 💛This collection is already specially priced, so additional discounts do not apply. - PickApuzzle
-  Updated: 2026-09-08T07:33:00Z
+  Updated: 2026-11-29T12:21:44Z
   Total Products: 30
 - [FZKXL](https://pickapuzzle.com/collections/fzkxl): - PickApuzzle
   Updated: 2026-10-18T11:19:59Z
@@ -3549,6 +3534,15 @@
     Author: pickApuzzle
   - [Are Intricate Wooden Jigsaw Puzzles Suitable for Beginners](https://pickapuzzle.com/blogs/general/are-intricate-wooden-jigsaw-puzzles-suitable-for-beginners): Are Intricate Wooden Jigsaw Puzzles Suitable for Beginners
     Updated: 2026-11-21T00:06:01Z
+    Author: pickApuzzle
+  - [Expert Tips for Completing Detailed Wooden Jigsaw Puzzles Efficiently](https://pickapuzzle.com/blogs/general/expert-tips-for-completing-detailed-wooden-jigsaw-puzzles-efficiently): Expert Tips for Completing Detailed Wooden Jigsaw Puzzles Efficiently
+    Updated: 2026-11-23T01:04:01Z
+    Author: pickApuzzle
+  - [The Role of Wooden Jigsaw Puzzles in Building Fine Motor Skills](https://pickapuzzle.com/blogs/general/the-role-of-wooden-jigsaw-puzzles-in-building-fine-motor-skills): The Role of Wooden Jigsaw Puzzles in Building Fine Motor Skills
+    Updated: 2026-11-25T01:05:43Z
+    Author: pickApuzzle
+  - [Understanding Patterns: The Science Behind Crafting Wooden Jigsaw Puzzles](https://pickapuzzle.com/blogs/general/understanding-patterns-the-science-behind-crafting-wooden-jigsaw-puzzles): Understanding Patterns: The Science Behind Crafting Wooden Jigsaw Puzzles
+    Updated: 2026-11-28T00:06:04Z
     Author: pickApuzzle
 
 ## Store Pages
