@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2025-04-16T15:55:12Z
 - Contact Email: admin@hypesinventory.com
-- Updated At: 2026-11-22T01:02:05.703Z
+- Updated At: 2026-11-30T00:56:19.548Z
 
 ## Products
 
@@ -205,7 +205,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/flaire-flared-leggings-light-gray-s-flaire-30-high-waisted-flare-leggings-with-pockets-yoga-athleisure-pants-36483823304957.webp?v=1775785958
     Price: $34.95 USD
 - [Pressed Powder – PHOFAY Matte Setting Powder Oil-Control Finish](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder): Shop pressed powder by PHOFAY. This pressed powder controls oil, blurs pores, and sets makeup for a smooth, matte, long-lasting finish with lightweight coverage.
-  Updated: 2026-11-06T16:40:37Z
+  Updated: 2026-11-25T04:29:56Z
   Vendor: Hypes Inventory
   Product Type: Setting Powder
   Availability: Available
@@ -231,7 +231,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/Pressed-Powder-_-PHOFAY-Matte-Setting-Powder_Hypes-Inventory-34682460.webp?v=1778901499
     Price: $13.99 USD
   - [02](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder?variant=46260558299389)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159644504317.webp?v=1775784818
     Price: $13.99 USD
   - [06](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder?variant=46260558332157)
@@ -247,7 +247,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159630348541.webp?v=1775784835
     Price: $13.99 USD
 - [Lip Liner Pencil – PHOFAY Waterproof Long-Lasting Lip Liner](https://hypesinventory.com/products/phofay-lip-liner-pencil-waterproof): Shop lip liner pencil by PHOFAY. Waterproof, long-lasting formula defines, shapes, and contours lips for smooth, precise, and fade-resistant wear.
-  Updated: 2026-11-19T10:19:47Z
+  Updated: 2026-11-27T12:13:55Z
   Vendor: Hypes Inventory
   Product Type: Lip Liner
   Availability: Available
@@ -331,13 +331,13 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-liquid-blush-pink-liquid-blush-phofay-mousse-lightweight-blush-35159685595389.webp?v=1775784972
     Price: $19.98 USD
 - [Cream and Powder Blush Duo | PHOFAY Buildable Glow](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo): Shop cream and powder blush duo by PHOFAY. Buildable cream and powder blush delivers a smooth, radiant glow with long-lasting, lightweight coverage in one compact.
-  Updated: 2026-11-22T00:14:17Z
+  Updated: 2026-11-29T20:16:07Z
   Vendor: Hypes Inventory
   Product Type: Blush Duo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-blush-duo-set-1pcs-phofay-cream-and-powder-blush-buildable-blush-duo-for-radiant-glow-35159659348221.webp?v=1775784977
   - [Set / 1PCS](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo?variant=46260579926269)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-blush-duo-set-1pcs-phofay-cream-and-powder-blush-buildable-blush-duo-for-radiant-glow-35159659348221.webp?v=1775784977
     Price: $37.58 USD
   - [04 / 1PCS](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo?variant=46260579959037)
@@ -2853,7 +2853,7 @@
   Updated: 2026-10-21T00:09:52Z
   Total Products: 15
 - [Flairé Fashion Collection](https://hypesinventory.com/collections/flaire-fashion-collection): Explore Flairé women’s denim, leggings, workout sets and everyday clothing. Browse individual product details and size charts at Hypes Inventory.
-  Updated: 2026-11-13T07:37:15Z
+  Updated: 2026-11-24T09:12:10Z
   Total Products: 39
 - [Health & Beauty](https://hypesinventory.com/collections/health-beauty): Explore health and beauty products at Hypes Inventory. Compare product details, available options and everyday care accessories before choosing your essentials.
   Updated: 2026-11-09T12:39:29Z
@@ -2868,19 +2868,19 @@
   Updated: 2026-11-13T04:41:19Z
   Total Products: 11
 - [Bag Charms for Purses](https://hypesinventory.com/collections/bag-charms-for-purses): Shop bag charms for purses, keychains, and accessories. Cute, trendy, and gift-ready styles to elevate your bags and everyday look.
-  Updated: 2026-11-21T15:52:23Z
+  Updated: 2026-11-25T12:04:02Z
   Total Products: 29
 - [New Fashion Arrivals ✨](https://hypesinventory.com/collections/new-fashion-arrivals): Shop new fashion arrivals featuring trending women’s activewear, accessories, handbags, jewelry, and stylish everyday fashion.
   Updated: 2026-11-17T12:38:06Z
   Total Products: 10
 - [Women’s Activewear Collection](https://hypesinventory.com/collections/womens-activewear): Shop the Women’s Activewear Collection for leggings, workout sets, gym clothing, and stylish activewear designed for comfort.
-  Updated: 2026-11-13T07:37:15Z
+  Updated: 2026-11-24T09:12:10Z
   Total Products: 35
 - [The Bag Edit](https://hypesinventory.com/collections/bag-edit): Shop The Bag Edit for stylish everyday bags, totes, handbags, and crossbody styles made to elevate your outfits with ease.
-  Updated: 2026-11-19T16:09:07Z
+  Updated: 2026-11-28T20:38:55Z
   Total Products: 32
 - [Mothers Day Gifts](https://hypesinventory.com/collections/mothers-day-gifts): Shop mothers day gifts designed for style and everyday use. Discover elegant bags and thoughtful gift ideas perfect for moms.
-  Updated: 2026-11-19T16:09:07Z
+  Updated: 2026-11-28T20:38:55Z
   Total Products: 9
 
 ## Blogs
