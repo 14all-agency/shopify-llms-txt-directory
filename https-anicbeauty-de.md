@@ -10,12 +10,12 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
 - Created At: 2024-12-21T15:29:50Z
 - Contact Email: info@anicbeauty.de
 - Address: 74564 Crailsheim
-- Updated At: 2026-11-23T00:38:26.005Z
+- Updated At: 2026-11-30T00:38:41.789Z
 
 ## Products
 
 - [Mini Bart- & Haarglätter-Kamm – Herren Styling | LUX-Anic](https://anicbeauty.de/products/mini-beard-hair-straightener-comb-safe-styling-for-men): Kompakter Bart- & Haarglätter für Herren mit Anti-Verbrennungsschutz & EU-Stecker. Glattes Ergebnis in Minuten.
-  Updated: 2026-11-22T07:25:21Z
+  Updated: 2026-11-29T16:12:48Z
   Vendor: LUX-Anic
   Product Type: Accessories
   Availability: Available
@@ -23,13 +23,13 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [Gold](https://anicbeauty.de/products/mini-beard-hair-straightener-comb-safe-styling-for-men?variant=50701596262664)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S89e4c60270e548fb8a4feaf1b255b882X.webp?v=1789645319
-    Price: 14,90 € EUR
+    Price: 11,90 € EUR
   - [WHITE](https://anicbeauty.de/products/mini-beard-hair-straightener-comb-safe-styling-for-men?variant=50701596360968)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S254ae45478774a4ca600c0ab55745bb7C.webp?v=1789645345
-    Price: 14,90 € EUR
+    Price: 11,90 € EUR
 - [5-in-1 Profi-Haarstyling-Set – Föhnen, Wellen & Glätten | LUX-Anic](https://anicbeauty.de/products/5-in-1-professional-hair-styling-tool-dry-curl-wave-and-straighten): 5-in-1 / 3-in-1 Haarstyling-Set für Salon-Ergebnisse zu Hause. Föhnen, locken, glätten & wellen – EU-Stecker.
-  Updated: 2026-10-31T18:03:57Z
+  Updated: 2026-11-29T13:10:54Z
   Vendor: LUX-Anic
   Product Type: Accessories
   Availability: Available
@@ -37,7 +37,7 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [Purple 3 in 1](https://anicbeauty.de/products/5-in-1-professional-hair-styling-tool-dry-curl-wave-and-straighten?variant=52864880476424)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/3-in-1_Hair_Dryer.jpg?v=1789645357
-    Price: 26,90 € EUR
+    Price: 23,90 € EUR
   - [Purple 5 in 1](https://anicbeauty.de/products/5-in-1-professional-hair-styling-tool-dry-curl-wave-and-straighten?variant=50701599408392)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S67f807acb406448eaae658db863ef146n.webp?v=1789645351
@@ -47,7 +47,7 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S50a0c2adb7134f289b7fdb91181233d4l.webp?v=1789645362
     Price: 59,90 € EUR
 - [Kurze Lockige Perücke mit Pony | Blond · Braun · Grau | LUX-Anic](https://anicbeauty.de/products/hand-finished-short-curly-gray-wig-with-bangs): Kurze lockige Kunsthaarperücke mit Pony – hitzebeständig bis 150°C, verstellbare Kappe, 3 Farben. Schnelle Lieferung
-  Updated: 2026-10-31T18:03:58Z
+  Updated: 2026-11-29T13:10:54Z
   Vendor: LUX-Anic
   Product Type: Wigs
   Availability: Available
@@ -55,17 +55,17 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [Gray](https://anicbeauty.de/products/hand-finished-short-curly-gray-wig-with-bangs?variant=53315112403208)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Short_curly_hair.jpg?v=1789645451
-    Price: 24,90 € EUR
+    Price: 21,90 € EUR
   - [Blond](https://anicbeauty.de/products/hand-finished-short-curly-gray-wig-with-bangs?variant=53315112829192)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Short_curly_hair__2.jpg?v=1789645432
-    Price: 24,90 € EUR
+    Price: 21,90 € EUR
   - [Brown](https://anicbeauty.de/products/hand-finished-short-curly-gray-wig-with-bangs?variant=53315112861960)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Short_curly_hair__4.jpg?v=1789645418
-    Price: 24,90 € EUR
+    Price: 21,90 € EUR
 - [Lace Tint Spray Wasserfest – Perücken Concealer | LUX-Anic](https://anicbeauty.de/products/waterproof-lace-closure-tint-melting-mousse-spray-concealer-front-wigs): Wasserfester Lace Tint Spray für Lace Front Perücken, Flechtfrisuren & alle Haartypen. Kaschiert die Lace für einen natürlichen Auftritt.
-  Updated: 2026-11-07T18:05:56Z
+  Updated: 2026-11-29T13:10:55Z
   Vendor: LUX-Anic
   Product Type: Accessories
   Availability: Available
@@ -73,17 +73,17 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [Light Brown](https://anicbeauty.de/products/waterproof-lace-closure-tint-melting-mousse-spray-concealer-front-wigs?variant=57909751972104)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Lace_Tint_Spray_Concealer.avif?v=1790368452
-    Price: 14,90 € EUR
+    Price: 11,90 € EUR
   - [Medium Brown](https://anicbeauty.de/products/waterproof-lace-closure-tint-melting-mousse-spray-concealer-front-wigs?variant=57909751939336)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Lace_Tint_Spray_Concealer.avif?v=1790368452
-    Price: 14,90 € EUR
+    Price: 11,90 € EUR
   - [Dark Brown](https://anicbeauty.de/products/waterproof-lace-closure-tint-melting-mousse-spray-concealer-front-wigs?variant=57909751906568)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Lace_Tint_Spray_Concealer.avif?v=1790368452
-    Price: 14,90 € EUR
+    Price: 11,90 € EUR
 - [Multifunktionale Haarglätter-Bürste – Alle Haartypen | LUX-Anic](https://anicbeauty.de/products/multifunctional-heated-hair-straightening-brush-effortless-styling): Haarglätter-Bürste für Salon-Ergebnisse zu Hause. Glättet, kämmt & pflegt in einem Schritt – Hitzeschutz-Technologie.
-  Updated: 2026-11-22T07:25:21Z
+  Updated: 2026-11-29T13:10:55Z
   Vendor: LUX-Anic
   Product Type: LUX-Anic Accessories
   Availability: Available
@@ -91,13 +91,13 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [95721](https://anicbeauty.de/products/multifunctional-heated-hair-straightening-brush-effortless-styling?variant=52899702669576)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S35a5f00c276a42bda3c1bd04f814e3a0q.jpg?v=1789645509
-    Price: 22,90 € EUR
+    Price: 19,90 € EUR
   - [24515](https://anicbeauty.de/products/multifunctional-heated-hair-straightening-brush-effortless-styling?variant=52899702702344)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Hair_straightener.jpg?v=1789645556
-    Price: 22,90 € EUR
+    Price: 19,90 € EUR
 - [Ultraschall Haut Scrubber | Gesichtsspatula Peeling](https://anicbeauty.de/products/ultraschall-haut-scrubber-face-spatula-peeling-dead-skin-removal): Ultraschall Gesichtsspatula für Tiefenreinigung, Peeling & Hautstraffung. Vibrationspeeling entfernt Schmutz & abgestorbene Zellen
-  Updated: 2026-11-22T07:25:21Z
+  Updated: 2026-11-29T13:10:55Z
   Vendor: LUX-Anic
   Product Type: Accessories
   Availability: Available
@@ -105,48 +105,55 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [Green](https://anicbeauty.de/products/ultraschall-haut-scrubber-face-spatula-peeling-dead-skin-removal?variant=51137042546952)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/EMS-Ultraschall-Haut-W-scher-Vibration-Gesichts-Spachtel-Peeling-Schaufel-Ionen-Akne-Mitesser-Entferner-Reinigen-Kavitation.jpg_640x640_081a6dd2-c65f-493b-b879-53af782a0b95.jpg?v=1789645572
-    Price: 16,95 € EUR
+    Price: 13,95 € EUR
   - [White](https://anicbeauty.de/products/ultraschall-haut-scrubber-face-spatula-peeling-dead-skin-removal?variant=51137042579720)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Hailicare-purateur-ultrasonique-pour-la-peau-du-visage-appareil-EMS-micro-courant-pour-pelletage-du-visage.jpg_640x640_acfbb146-48dd-411f-84ac-a84bf5863200_1.jpg?v=1789645560
-    Price: 16,95 € EUR
-- [Forever Aloe Lips™ Jojoba | Lippenpflege Aloe Vera & Jojobaöl](https://anicbeauty.de/products/pack-3forever-aloe-lips™-with-jojoba-powerful-soothing-moisture-for-any-season): Entdecken Sie Forever Aloe Lips™ Jojoba – die optimale Lippenpflege mit Aloe Vera & Jojobaöl für samtweiche Lippen. Ideal für jede Jahreszeit im praktischen 3er Pack!
-  Updated: 2026-11-04T17:41:48Z
+    Price: 13,95 € EUR
+- [Forever Aloe Lips – Lippenpflege 3er-Pack | LUX-Anic](https://anicbeauty.de/products/pack-3forever-aloe-lips™-with-jojoba-powerful-soothing-moisture-for-any-season): Forever Aloe Lips mit Aloe Vera, Jojobaöl und natürlichen Wachsen. Pflegender Lippenbalsam für trockene Lippen im praktischen 3er-Pack.
+  Updated: 2026-11-29T20:03:28Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Green_and_White_Photography_Give_Away_Skincare_Instagram_Post_78.png?v=1790585899
-  Price: 16,75 € EUR
-- [Forever Aloe Spray mit 81% Aloe Vera – Feuchtigkeit & Schutz](https://anicbeauty.de/products/forever-aloe-spray-moisturizes-and-nourishes-body-face-and-hair-473-ml): Entdecken Sie das Forever Aloe Spray mit 81% Aloe Vera – Ihre optimale Lösung für hydro Haut- und Haarpflege. Schützen Sie sich rundum mit natürlicher Frische!
-  Updated: 2026-10-31T18:03:58Z
+  Price: 13,75 € EUR
+- [Forever Aloe First – Aloe Vera Pflegespray | LUX-Anic](https://anicbeauty.de/products/forever-aloe-spray-moisturizes-and-nourishes-body-face-and-hair-473-ml): Forever Aloe First mit 80 % Aloe Vera, Bienenpropolis und Pflanzenextrakten. Erfrischende Pflege für Haut, Haare und Kopfhaut. 473 ml.
+  Updated: 2026-11-29T20:03:27Z
   Vendor: LUX-Anic
   Product Type: Forever Hair care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/aloe_first_pd_main_512_X_512_1785150344678_31531c3d-75de-4cf9-9cc2-763d485c737a.png?v=1789645630
-  Price: 26,95 € EUR
-- [Set Aloe Ever-Shield Deostift + Toothgel + 3 Aloe Lips | LUX-Anic](https://anicbeauty.de/products/set-1-aloe-ever-shield-deostift-1-forever-bright-toothgel-3-aloe-lips): Pflege-Set von Forever Living: Aloe Ever-Shield Deostift (ohne Aluminium), Forever Bright Toothgel (fluoridfrei) & 3x Aloe Lips.
-  Updated: 2026-10-31T18:03:57Z
+  Price: 23,95 € EUR
+- [Forever Aloe-Pflegeset 5-teilig | LUX-Anic](https://anicbeauty.de/products/set-1-aloe-ever-shield-deostift-1-forever-bright-toothgel-3-aloe-lips): Aloe-Pflegeset mit Forever Ever-Shield Deo-Stick, Bright Toothgel und 3 Aloe Lips. Praktisches Set für die tägliche Körper-, Mund- und Lippenpflege.
+  Updated: 2026-11-29T20:03:27Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/EverLipsBright34.jpg?v=1789645664
-  Price: 34,95 € EUR
-- [Forever Aloe Gelly | Sonnenschutz Gel mit 85% Aloe Vera für Hautberuhigung](https://anicbeauty.de/products/forever-aloe-vera-gelly-moisturizing-cream-85-aloe-vera-gel-118ml): Forever Aloe Gelly 118 ml mit 85% Aloe-Vera-Gel. Sofortige Hautberuhigung & Erfrischung nach Sonne, Sport & bei Reizungen. Leichte Textur.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 31,95 € EUR
+- [Forever Aloe Vera Gelly – Aloe Vera Hautgel | LUX-Anic](https://anicbeauty.de/products/forever-aloe-vera-gelly-moisturizing-cream-85-aloe-vera-gel-118ml): Entdecken Sie Forever Aloe Vera Gelly mit Aloe Vera und Allantoin. Leichtes, erfrischendes Feuchtigkeitsgel für Ihre tägliche Hautpflege. 118 ml.
+  Updated: 2026-11-29T20:03:28Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Forever_Aloe_Gelly.jpg?v=1789645710
-  Price: 23,90 € EUR
-- [Forever Aloe Activator | Gesichtstoner 99% Aloe Vera Gel | Anti Aging](https://anicbeauty.de/products/forever-aloe-activator-facial-toner-anti-aging-cleanses-freshens-130ml): Forever Aloe Activator Gesichtstoner 130 ml mit 99% reinem Aloe-Vera-Gel. Reinigt, beruhigt & revitalisiert. Anti-Aging Pflege für jeden Hauttyp.
-  Updated: 2026-11-04T17:41:48Z
+  Price: 20,90 € EUR
+- [Forever Aloe Moisturizing Lotion 118 ml | LUX-Anic](https://anicbeauty.de/products/aloe-moisturizing-lotion-face-and-body-37-pure-aloe-vera-gel-118ml): Forever Aloe Moisturizing Lotion mit 34 % Aloe Vera, Aprikosenkernöl und Jojobaöl. Silikonfreie Feuchtigkeitspflege für Gesicht, Körper und Hände.
+  Updated: 2026-11-29T20:03:29Z
+  Vendor: LUX-Anic
+  Product Type: Forever Skin and Personal care
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/aloe_moisturizing_lotion_pd_main_512_X_512_1791530830229.jpg?v=1795870063
+  Price: 20,90 € EUR
+- [Forever Aloe Activator 130 ml | LUX-Anic](https://anicbeauty.de/products/forever-aloe-activator-facial-toner-anti-aging-cleanses-freshens-130ml): Erfrischendes Gesichtswasser mit 99 % Aloe Vera und Allantoin. Forever Aloe Activator, 130 ml.
+  Updated: 2026-11-29T20:03:28Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Green_and_White_Photography_Give_Away_Skincare_Instagram_Post_76.jpg?v=1789646997
-  Price: 18,95 € EUR
-- [Aloe Vera Zahngel für die ganze Familie – Fluoridfreies Zahnvergnügen](https://anicbeauty.de/products/forever-bright-toothgel): Entdecken Sie das Aloe Vera Zahngel für die ganze Familie! Fluoridfrei, erfrischend und sanft - perfekt für Kinder und Erwachsene. Jetzt bestellen und gesunde Zähne genießen!
-  Updated: 2026-10-31T18:03:58Z
+  Price: 15,95 € EUR
+- [Forever Bright Toothgel – Aloe Vera Zahngel | LUX-Anic](https://anicbeauty.de/products/forever-bright-toothgel): Forever Bright Zahngel mit 36 % Aloe Vera, Bienenpropolis und frischem Minzgeschmack. Fluoridfreie Zahnpflege für Ihre tägliche Mundpflege.
+  Updated: 2026-11-29T20:03:28Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
@@ -154,83 +161,83 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [3 Pcs](https://anicbeauty.de/products/forever-bright-toothgel?variant=51137047888136)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Forever_Bright.jpg?v=1789647046
-    Price: 26,75 € EUR
+    Price: 23,75 € EUR
   - [2 Pcs](https://anicbeauty.de/products/forever-bright-toothgel?variant=51137047920904)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Forever_Bright_LUX-Anic.png?v=1789647021
-    Price: 19,55 € EUR
-- [Forever Aloe Propolis Creme 113 g | Aloe Vera & Propolis Hautpflege | Forever Living – LUX-Anic](https://anicbeauty.de/products/aloe-propolis-creme-moisturizing-anti-irritations-neurodermatitis-113g): Entdecken Sie die Forever Aloe Propolis Creme – Ihre perfekte Aloe Vera & Propolis Hautpflege für intensive Feuchtigkeit und Beruhigung, ideal für alle Hauttypen.
-  Updated: 2026-11-01T02:42:00Z
+    Price: 16,55 € EUR
+- [Forever Aloe Propolis Creme 113 g | LUX-Anic](https://anicbeauty.de/products/aloe-propolis-creme-moisturizing-anti-irritations-neurodermatitis-113g): Forever Aloe Propolis Creme mit 71 % Aloe Vera, Bienenpropolis und Kamille. Reichhaltige Feuchtigkeitspflege für trockene Haut. 113 g.
+  Updated: 2026-11-29T20:03:30Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/1ff148e7-f1bb-40db-bf36-a253f4d2c6d9.png?v=1769638938
-  Price: 26,50 € EUR
-- [Forever Aloe-Jojoba Shampoo | Natürliche Haarpflege mit Aloe & Argan](https://anicbeauty.de/products/forever-aloe-jojoba-oil-shampoo-with-argan-oil-296-ml): Entdecken Sie das Forever Aloe-Jojoba Shampoo mit Aloe Vera & Arganöl für gesundes, glänzendes Haar. Pflege für alle Haartypen jetzt bestellen!
-  Updated: 2026-10-31T18:03:58Z
+  Price: 23,50 € EUR
+- [Forever Aloe-Jojoba Shampoo 296 ml | LUX-Anic](https://anicbeauty.de/products/forever-aloe-jojoba-oil-shampoo-with-argan-oil-296-ml): Aloe-Jojoba Shampoo von Forever Living mit 40 % Aloe Vera, Jojobaöl und Arganöl. Sanfte Reinigung und Pflege für alle Haartypen. 296 ml.
+  Updated: 2026-11-29T20:03:29Z
   Vendor: LUX-Anic
   Product Type: Forever Hair care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/aloe-jojoba_shampoo_pd_main_512_X_512_1674141021283_05ebfd08-8f13-4c90-8a6d-838df00055e1.jpg?v=1789645984
-  Price: 27,95 € EUR
-- [Forever Aloe Conditioner Haarspülung – Strahlendes Haar leicht gemacht](https://anicbeauty.de/products/forever-aloe-conditioner-with-aloe-vera-jojoba-oil-argan-oil-296ml): Entdecken Sie die Forever Aloe Conditioner Haarspülung, die Ihr Haar mit Aloe Vera, Jojobaöl und Arganöl intensiv pflegt und zum Strahlen bringt. Jetzt kaufen!
-  Updated: 2026-10-31T18:03:58Z
+  Price: 24,95 € EUR
+- [Forever Aloe-Jojoba Conditioner 296 ml | LUX-Anic](https://anicbeauty.de/products/forever-aloe-conditioner-with-aloe-vera-jojoba-oil-argan-oil-296ml): Forever Aloe-Jojoba Conditioner mit 40 % Aloe Vera und drei Pflanzenölen. Vegane Haarspülung für geschmeidiges, leicht kämmbares Haar. 296 ml.
+  Updated: 2026-11-29T20:03:29Z
   Vendor: LUX-Anic
   Product Type: Forever Hair care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/aloe-jojoba_conditioner_pd_main_512_X_512_1674141220588_8ba00c4d-73a2-44aa-81eb-dcbec919b99d.png?v=1744475046
-  Price: 27,95 € EUR
-- [Forever Marine Collagen Portionsbeutel | Strahlende Haut für dich](https://anicbeauty.de/products/forever-marine-collagen™-luminous-youthful-and-smooth-skin-30packets): Entdecke die Forever Marine Collagen Portionsbeutel für straffe, leuchtende Haut! Unterstütze die Kollagenbildung und genieße strahlende Haut mit Leichtigkeit.
-  Updated: 2026-11-11T11:55:48Z
+  Price: 24,95 € EUR
+- [Forever Marine Collagen – 30 Portionsbeutel | LUX-Anic](https://anicbeauty.de/products/forever-marine-collagen™-luminous-youthful-and-smooth-skin-30packets): Forever Marine Collagen mit 3 g Fischkollagen, Vitamin C, Zink und Biotin pro Portion. Flüssiges Nahrungsergänzungsmittel, 30 × 15 ml.
+  Updated: 2026-11-28T22:45:41Z
   Vendor: LUX-Anic
   Product Type: Forever Hair care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_marine_collagen__pd_main_512_X_512_1666949434151.jpg?v=1789646034
   Price: 69,95 € EUR
-- [Aloe Liquid Soap – Sanfte Reinigung mit Aloe Vera & Arganöl](https://anicbeauty.de/products/aloe-liquid-soap-aloe-vera-gel-argan-oil-and-jojoba-liquid-soap-473ml): Erleben Sie sanfte Reinigung mit der Aloe Liquid Soap. Perfekt für Gesicht, Körper und Haare. Holen Sie sich intensive Pflege für jeden Hauttyp!
-  Updated: 2026-11-04T17:45:18Z
+- [Forever Aloe Liquid Soap 473 ml | LUX-Anic](https://anicbeauty.de/products/aloe-liquid-soap-aloe-vera-gel-argan-oil-and-jojoba-liquid-soap-473ml): Forever Aloe Liquid Soap mit 40 % Aloe Vera, Arganöl und Jojoba. Milde Flüssigseife für die tägliche Reinigung von Händen und Körper. 473 ml.
+  Updated: 2026-11-29T20:03:30Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Aloe_Liquid_Soap.jpg?v=1789646060
-  Price: 24,95 € EUR
-- [Aloe Cooling Lotion für müde Muskeln – Erfrischende Erleichterung](https://anicbeauty.de/products/aloe-cooling-lotion-massage-gel-with-menthol-eucalyptus-rosemary-118ml): Die Aloe Cooling Lotion für müde Muskeln sorgt für erfrischende Kühlung mit Menthol & Eukalyptus. Ideal nach dem Sport – jetzt einfach bestellen und wohltuende Erleichterung genießen!
-  Updated: 2026-11-04T17:41:48Z
+  Price: 21,95 € EUR
+- [Forever Aloe Cooling Lotion 118 ml | LUX-Anic](https://anicbeauty.de/products/aloe-cooling-lotion-massage-gel-with-menthol-eucalyptus-rosemary-118ml): Erfrischendes Massagegel mit 43 % Aloe Vera, Menthol, Eukalyptusöl, Kampfer und Rosmarinextrakt. Ideal zur Massage beanspruchter Körperpartien nach dem Sport oder einem langen Tag.
+  Updated: 2026-11-29T20:03:31Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/aloe_cooling_lotion_pd_main_512_X_512_1672391034670.webp?v=1789646096
-  Price: 19,95 € EUR
-- [Forever Hydrating Serum – Feuchtigkeit für strahlende Haut](https://anicbeauty.de/products/hydrating-serum-moisturizing-with-aloe-vera-and-hyaluronic-acid-50ml): Entdecken Sie das Forever Hydrating Serum mit Aloe Vera & Hyaluronsäure für strahlende, gut hydrierte Haut. Ideal für tägliche Anwendung und Schutz vor Umweltstress.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 16,95 € EUR
+- [Forever Hydrating Serum 50 ml | LUX-Anic](https://anicbeauty.de/products/hydrating-serum-moisturizing-with-aloe-vera-and-hyaluronic-acid-50ml): Feuchtigkeitsserum mit 37 % Aloe Vera und vier Formen von Hyaluronsäure für Ihre tägliche Gesichtspflege.
+  Updated: 2026-11-29T20:03:30Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/hydrating_serum_pd_main_512_X_512_1669197244049.webp?v=1789646201
   Price: 40,99 € EUR
-- [Intensive Feuchtigkeitscreme Nachtpflege für strahlende Haut](https://anicbeauty.de/products/deep-moisturizing-cream-71-g-night-care): Entdecke die Intensive Feuchtigkeitscreme Nachtpflege für seidig weiche Haut. Regeneriere deine trockene Haut über Nacht und erwache strahlend frisch!
-  Updated: 2026-10-31T18:03:58Z
+- [Forever Deep Moisturizing Cream 71 g | LUX-Anic](https://anicbeauty.de/products/deep-moisturizing-cream-71-g-night-care): Reichhaltige Nachtcreme mit Aloe Vera, Macadamiaöl und Ceramiden. Feuchtigkeitspflege für trockene Haut.
+  Updated: 2026-11-29T20:03:31Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/deep_moisturizing_cream_pd_main_512_X_512_1691998447887.webp?v=1789646215
-  Price: 37,99 € EUR
-- [Gesichtspeeling mit Aloe Vera – Forever Smoothing Exfoliator](https://anicbeauty.de/products/smoothing-exfoliator-facial-scrub-with-aloe-to-smooth-the-skin-60-ml): Entdecken Sie unser Smoothing Exfoliator – Glättendes Gesichtspeeling mit Aloe Vera. Sanfte Exfoliation für strahlend schöne Haut. Jetzt bestellen und Vitalität erleben!
-  Updated: 2026-10-31T18:03:58Z
+  Price: 34,99 € EUR
+- [Forever Smoothing Exfoliator 60 ml | LUX-Anic](https://anicbeauty.de/products/smoothing-exfoliator-facial-scrub-with-aloe-to-smooth-the-skin-60-ml): Gesichtspeeling mit 35 % Aloe Vera, Jojobaperlen, Bambuspuder und Enzymen aus Papaya und Ananas. 60 ml.
+  Updated: 2026-11-29T20:03:31Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/smoothing_exfoliator_pd_main_512_X_512_1669196664944.webp?v=1789646229
-  Price: 21,95 € EUR
-- [Forever Aloe Lips™ mit Jojobaöl – Weiche Lippen für jeden Tag](https://anicbeauty.de/products/pack-12-forever-aloe-lips™-with-jojoba-oil-soothing-for-any-season): 12er Pack Forever Aloe Lips™ mit Jojobaöl. Langanhaltende Feuchtigkeit & Schutz für jede Jahreszeit. Natürliche Formel
-  Updated: 2026-10-31T18:03:58Z
+  Price: 18,95 € EUR
+- [Forever Aloe Lips – Lippenpflege 12er-Pack | LUX-Anic](https://anicbeauty.de/products/pack-12-forever-aloe-lips™-with-jojoba-oil-soothing-for-any-season): Forever Aloe Lips mit Aloe Vera und Jojobaöl. Geschmeidige Lippenpflege für jeden Tag im praktischen 12er-Vorteilspack.
+  Updated: 2026-11-29T20:03:30Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Lips_Pack_012.jpg?v=1790586058
   Price: 53,75 € EUR
-- [Aloe Vera Deodorant ohne Aluminiumsalze – Natürliche Frische für Sie](https://anicbeauty.de/products/forever-aloe-ever-shield™-deodorant-stick-without-aluminum-salt): Entdecken Sie unser Aloe Vera Deodorant ohne Aluminiumsalze für natürliche Frische und sanfte Hautpflege. Ideal für empfindliche Haut – für ein sicheres, angenehmes Gefühl den ganzen Tag.
-  Updated: 2026-11-10T09:18:57Z
+- [Forever Aloe Ever-Shield Deo ohne Aluminiumsalze | LUX-Anic](https://anicbeauty.de/products/forever-aloe-ever-shield™-deodorant-stick-without-aluminum-salt): Forever Aloe Ever-Shield Deo-Stick mit Aloe Vera. Ohne Aluminiumsalze, sanfte Pflege und zuverlässiger Schutz vor Schweißgeruch. Im 2er- und 3er-Pack.
+  Updated: 2026-11-29T20:03:31Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
@@ -238,181 +245,132 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [3 Pcs](https://anicbeauty.de/products/forever-aloe-ever-shield™-deodorant-stick-without-aluminum-salt?variant=51199663440136)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Deodorant_stick.jpg?v=1789646271
-    Price: 26,95 € EUR
+    Price: 23,95 € EUR
   - [2 Pcs](https://anicbeauty.de/products/forever-aloe-ever-shield™-deodorant-stick-without-aluminum-salt?variant=51199663472904)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Forever_Aloe_Ever-Shield_-Deodorant_stick.jpg?v=1789646278
-    Price: 19,95 € EUR
-- [Nährendes Haaröl Aloe Vera & 6 Botanische Öle 30 ml](https://anicbeauty.de/products/nourishing-hair-oil-with-aloe-vera-and-six-botanical-oils-30-ml): Leichtes Trockenöl mit Aloe Vera & 6 botanischen Ölen, 30 ml. Silikonfreie Formel für Feuchtigkeit, Glanz & Frizz-Kontrolle. Für alle Haartypen
-  Updated: 2026-10-31T18:03:58Z
+    Price: 16,95 € EUR
+- [Forever Nourishing Hair Oil – Aloe Vera Haaröl | LUX-Anic](https://anicbeauty.de/products/nourishing-hair-oil-with-aloe-vera-and-six-botanical-oils-30-ml): Pflegendes Haaröl von Forever Living mit Aloe Vera und sechs Pflanzenölen. Silikonfreie Leave-in-Pflege für Glanz, Geschmeidigkeit und weniger Frizz.
+  Updated: 2026-11-29T20:03:32Z
   Vendor: LUX-Anic
   Product Type: Forever Hair care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/nourishing_hair_oil_pd_main_512_X_512_1695629288148.png?v=1792231368
-  Price: 31,95 € EUR
-- [Forever Aloe Vera Gel™ Forever Living | 99% Reines Aloe Gel – LUX-Anic](https://anicbeauty.de/products/forever-aloe-vera-gel™-99-aloe-vera-gel-sugar-free-1-liter): Forever Aloe Vera Gel™ – 99% reines, zuckerfreies Aloe-Barbadensis-Gel. IASC-zertifiziert. Jetzt kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 28,95 € EUR
+- [Forever Aloe Vera Gel 1 L | LUX-Anic](https://anicbeauty.de/products/forever-aloe-vera-gel™-99-aloe-vera-gel-sugar-free-1-liter): Zuckerfreies Aloe-Vera-Trinkgel mit 99,7 % Aloe Vera und Vitamin C. Ohne zugesetzte Konservierungsstoffe.
+  Updated: 2026-11-29T20:03:32Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_aloe_vera_gel__pd_main_512_X_512_1717685468725.jpg?v=1789646327
-  Price: 35,95 € EUR
-- [Forever Aloe Berry Nectar™ Forever Living | Cranberry & Apfel – LUX-Anic](https://anicbeauty.de/products/forever-berry-nectar™-90-7-aloe-vera-gel-apple-and-cranberry-1-liter): Forever Aloe Berry Nectar™ – 90,7% Aloe Vera Gel mit Apfelsaft & Cranberry. IASC-zertifiziert. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 32,95 € EUR
+- [Forever Aloe Berry Nectar 1 L | LUX-Anic](https://anicbeauty.de/products/forever-berry-nectar™-90-7-aloe-vera-gel-apple-and-cranberry-1-liter): Forever Aloe Berry Nectar mit 90,7 % Aloe-Vera-Gel, Apfel und Cranberry. Fruchtiger Aloe-Vera-Genuss in der 1-Liter-Flasche.
+  Updated: 2026-11-29T20:03:32Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Forever_Berry_Nectar_90_7_Aloe-Vera-Gel_Apple_and_Cranberry-1_Liter.jpg?v=1789646424
-  Price: 35,95 € EUR
-- [Clean 9 Detox Programm – Ihr 9-Tage Neustart mit Aloe Vera & Vanille](https://anicbeauty.de/products/clean-9-aloe-gel-vanilla-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Erleben Sie mit dem Clean 9 Detox Programm einen gesunden Neustart! 9 Tage Detox mit Aloe Vera Gel und leckerem Vanille-Shake für Ihr Wohlbefinden.
-  Updated: 2026-10-31T18:03:57Z
+  Price: 32,95 € EUR
+- [Forever C9 Aloe Vanille | LUX-Anic](https://anicbeauty.de/products/clean-9-aloe-gel-vanilla-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Forever C9 9-Tage-Programm mit Aloe Vera Gel, Vanille-Shake, Garcinia Plus, Therm und Fiber. Entdecken Sie das Set bei LUX-Anic.
+  Updated: 2026-11-29T20:03:32Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Pack_Clean_9_8.jpg?v=1789646366
+  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/CLEAN_9_-Aloe_Gel_Vanilla-Garcinia_Plus-Therm-Fiber-Repower-_Body_Shape-9_Day_Program.jpg?v=1789646371
   Price: 126,95 € EUR
-- [Clean 9 Detox Programm – Aloe Vera Gel & Schokolade für Dein Wohlbefinden](https://anicbeauty.de/products/clean-9-aloe-gel-chocolate-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Clean 9 Aloe Vera Gel & Schokolade von Forever Living – 9-Tage Detox & Schlankheitsprogramm, reines Aloe Vera Gel, Schokoladen-Shake, Garcinia Plus.
-  Updated: 2026-10-31T18:03:57Z
+- [Forever C9 Aloe Schokolade | LUX-Anic](https://anicbeauty.de/products/clean-9-aloe-gel-chocolate-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Forever C9 9-Tage-Programm mit Aloe Vera Gel, Schokolade-Shake, Garcinia Plus, Therm und Fiber. Entdecken Sie das Set bei LUX-Anic.
+  Updated: 2026-11-29T20:03:33Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Pack_Clean_9_10.jpg?v=1771856430
+  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/CLEAN_9_-Aloe_Gel_Chocolate_-Garcinia_Plus-Therm-Fiber-Repower-_Body_Shape-9_Day_Program.jpg?v=1789646391
   Price: 126,95 € EUR
-- [Clean 9 Programm | Aloe Berry Vanille + Garcinia Plus | 9-Tage Detox](https://anicbeauty.de/products/clean-9-aloe-berry-vanilla-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Clean 9 Vanille von Forever Living – 9-Tage Detox & Schlankheitsprogramm mit Aloe Berry Nectar, Vanille-Shake, Garcinia Plus & Therm. Komplett-Set.
-  Updated: 2026-10-31T18:03:57Z
+- [Forever C9 Berry Vanille | LUX-Anic](https://anicbeauty.de/products/clean-9-aloe-berry-vanilla-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Forever C9 9-Tage-Programm mit Aloe Berry Nectar, Vanille-Shake, Garcinia Plus, Therm und Fiber. Entdecken Sie das Set bei LUX-Anic.
+  Updated: 2026-11-29T20:03:32Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Pack_Clean_9_11.jpg?v=1771856425
+  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/CLEAN_9_-Aloe_Berry_Vanilla-Garcinia_Plus-Therm-Fiber-Repower-_Body_Shape-9_Day_Program.jpg?v=1789646417
   Price: 126,95 € EUR
-- [Clean 9 Programm Aloe Berry Schokolade | 9-Tage Detox Forever Living | Gewichtsmanagement – LUX-Anic](https://anicbeauty.de/products/clean-9-aloe-berry-chocolate-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Clean 9 von Forever Living – 9-Tage Detox & Schlankheitsprogramm mit Aloe Berry Nectar, Schokoladen-Shake, Garcinia Plus & Therm. Komplett-Set.
-  Updated: 2026-10-31T18:03:57Z
+- [Forever C9 Berry Schokolade | LUX-Anic](https://anicbeauty.de/products/clean-9-aloe-berry-chocolate-garcinia-plus-therm-fiber-repower-body-shape-9-day-program): Forever C9 9-Tage-Programm mit Aloe Berry Nectar, Schokolade-Shake, Garcinia Plus, Therm und Fiber. Entdecken Sie das Set bei LUX-Anic.
+  Updated: 2026-11-29T20:03:33Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/CLEAN_9_-Aloe_Berry_Chocolate-Garcinia_Plus-Therm-Fiber-Repower-_Body_Shape-9_Day_Program.jpg?v=1789646441
   Price: 126,95 € EUR
-- [Forever Ultra™ Schokolade Forever Living | 95 kcal Mahlzeitersatz – LUX-Anic](https://anicbeauty.de/products/forever-ultra™-chocolate-shake-mix-405-g): Forever Ultra™ Schokolade – proteinreicher Shake mit 95 kcal & 22 Vitaminen. Bestandteil Clean 9 & F15. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
+- [Forever Ultra Chocolate Shake Mix 405 g | LUX-Anic](https://anicbeauty.de/products/forever-ultra™-chocolate-shake-mix-405-g): Forever Ultra Chocolate Shake Mix mit Sojaprotein und Schokoladengeschmack. 405 g Pulver zur Zubereitung mit Milch.
+  Updated: 2026-11-29T20:03:33Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_ultra__chocolate_shake_mix_pd_zoomedimage_1000_X_1000_1673614601990.jpg?v=1789646472
-  Price: 26,95 € EUR
-- [Forever Ultra™ Vanille Forever Living | 95 kcal Mahlzeitersatz – LUX-Anic](https://anicbeauty.de/products/forever-ultra™-vanilla-shake-mix-375-g): Forever Ultra™ Vanille – proteinreicher Shake-Mahlzeitersatz mit 95 kcal & 22 Vitaminen. Clean 9 & F15. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 23,95 € EUR
+- [Forever Ultra Vanilla Shake Mix 375 g | LUX-Anic](https://anicbeauty.de/products/forever-ultra™-vanilla-shake-mix-375-g): Forever Ultra Vanilla Shake Mix mit Sojaprotein und Vanillegeschmack. 375 g Pulver zur Zubereitung mit Milch.
+  Updated: 2026-11-29T20:03:34Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_ultra__vanilla_shake_mix_pd_main_512_X_512_1673614467891.jpg?v=1789646482
-  Price: 26,95 € EUR
-- [Forever Lean™ Forever Living | Ballaststoffe Chrom Wohlbefinden – LUX-Anic](https://anicbeauty.de/products/forever-lean-™-forever-living-for-active-and-healthy-lifestyle-120-capsules): Forever Lean™ – Feigenkaktus-Ballaststoffe, Chrom & Kidneybohnen-Extrakt. Bestandteil Clean 9 & F15. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Forever_Lean_Forever_Living.jpg?v=1789646493
-  Price: 42,95 € EUR
-- [Aloe Blossom Herbal Tea® Forever Living | Kräutertee Koffeinfrei – LUX-Anic](https://anicbeauty.de/products/aloe-blossom-herbal-tea®-infusion-drink-25-filter-bags): Aloe Blossom Herbal Tea® – Aloe Vera Blüten mit Zimt, Nelken & Kamille. Koffeinfrei, 25 Beutel. Kaufen bei LUX-Anic.
-  Updated: 2026-11-04T17:41:48Z
+  Price: 23,95 € EUR
+- [Forever Aloe Blossom Kräutertee – 25 Beutel | LUX-Anic](https://anicbeauty.de/products/aloe-blossom-herbal-tea®-infusion-drink-25-filter-bags): Koffeinfreier Kräutertee mit Aloe-Vera-Blüten, Zimt, Nelken und weiteren Kräutern. 25 Filterbeutel für heißen oder kalten Genuss.
+  Updated: 2026-11-29T20:03:33Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/aloe_blossom_herbal_tea__pd_main_512_X_512_1674127907655_19608c34-000e-46a9-ad03-f24224784c32.webp?v=1789646526
-  Price: 20,95 € EUR
-- [Forever Arctic Sea® Forever Living | Omega-3 EPA DHA Herz Gehirn – LUX-Anic](https://anicbeauty.de/products/forever-arctic-sea®-anti-aging-your-daily-omega-3-boost-120-softgels): Forever Arctic Sea® – Omega-3 aus Sardellen, Sardinen & Calamari. EPA & DHA für Herz & Gehirn. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 17,95 € EUR
+- [Forever Arctic Sea Omega-3 120 Kapseln | LUX-Anic](https://anicbeauty.de/products/forever-arctic-sea®-anti-aging-your-daily-omega-3-boost-120-softgels): Forever Arctic Sea mit Omega-3-Fettsäuren EPA und DHA aus Fisch- und Calamariöl. 120 Weichkapseln.
+  Updated: 2026-11-29T22:59:37Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_arctic_sea__pd_main_512_X_512_1666948895782_1.jpg?v=1789646557
-  Price: 39,95 € EUR
-- [Forever Freedom® Forever Living | Glucosamin Chondroitin Gelenke – LUX-Anic](https://anicbeauty.de/products/forever-freedom®-for-active-people-athletes-and-best-agers-1-liter): Forever Freedom® – Aloe Vera mit Glucosamin, Chondroitin & Vitamin C für Gelenke & Mobilität. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 36,95 € EUR
+- [Forever Freedom 1 L | LUX-Anic](https://anicbeauty.de/products/forever-freedom®-for-active-people-athletes-and-best-agers-1-liter): Nahrungsergänzungsmittel mit Aloe Vera, Glucosamin, Chondroitin und MSM. Mit Zitrusgeschmack.
+  Updated: 2026-11-29T20:03:33Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_freedom__pd_main_512_X_512_1761286193322.jpg?v=1789646573
   Price: 49,95 € EUR
-- [Forever Garcinia Plus™ Forever Living | Gewichtsmanagement Chrom – LUX-Anic](https://anicbeauty.de/products/forever-garcinia-plus™-70-softgels): Forever Garcinia Plus™ – Garcinia Cambogia & Chrom für normalen Blutzucker & Gewichtsmanagement. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_garcinia_plus__pd_zoomedimage_1000_X_1000_1672141682877.jpg?v=1789646878
-  Price: 38,95 € EUR
-- [F15 Vanille 15-Tage Fitnessprogramm | Forever Living Aloe Vera & Garcinia | Gewichtsmanagement – LUX-Anic](https://anicbeauty.de/products/f15™-vanilla-15-day-fitness-and-weight-management-program): F15 Vanille 15-Tage Fitnessprogramm von Forever Living – Aloe Vera Gel, Vanille-Shake, Garcinia Plus & Therm. Ideal nach Clean 9 für nachhaltige Ergebnisse. Lieferung nach DE, AT & CH.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/F15-Vanilla-15-Day_Fitness_Program.jpg?v=1789646894
-  - [Vanilla](https://anicbeauty.de/products/f15™-vanilla-15-day-fitness-and-weight-management-program?variant=58738715066632)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Forever_FIT_3.jpg?v=1789646919
-    Price: 136,95 € EUR
-  - [Chocolate](https://anicbeauty.de/products/f15™-vanilla-15-day-fitness-and-weight-management-program?variant=58738715099400)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/f15__chocolate_pd_main_512_X_512_1718614759241.jpg?v=1789646898
-    Price: 136,95 € EUR
-- [Aloe MSM Gel Forever Living | Bindegewebe Gelenke Haut – LUX-Anic](https://anicbeauty.de/products/aloe-msm-gel-forever-living-bindegewebe-gelenke-haut): Aloe MSM Gel – 40% Aloe Vera mit MSM für Bindegewebe, Gelenke & Haut. Mit Teebaumöl & Rosmarin. Ideal für Sportler. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:57Z
+- [Forever Aloe MSM Gel 118 ml | LUX-Anic](https://anicbeauty.de/products/aloe-msm-gel-forever-living-bindegewebe-gelenke-haut): Pflegendes Gel mit 40 % Aloe Vera, MSM, Teebaumöl und Pflanzenextrakten. Zieht leicht ein und hinterlässt ein gepflegtes Hautgefühl.
+  Updated: 2026-11-29T20:03:35Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/aloe_msm_gel_pd_main_512_X_512_1771942674788.jpg?v=1789646923
-  Price: 35,90 € EUR
-- [Forever Aloe Mango™ Forever Living | 86% Aloe Vera mit Mango – LUX-Anic](https://anicbeauty.de/products/forever-aloe-mango™-86-aloe-vera-gel-kombiniert-mit-mango): Forever Aloe Mango™ – 86% Aloe Vera Gel mit natürlichem Mangogeschmack. IASC-zertifiziert. Jetzt kaufen bei LUX-Anic.
-  Updated: 2026-11-22T07:25:20Z
+  Price: 32,90 € EUR
+- [Forever Aloe Mango 1 L | LUX-Anic](https://anicbeauty.de/products/forever-aloe-mango™-86-aloe-vera-gel-kombiniert-mit-mango): Aloe-Vera-Trinkgel mit 86 % Aloe Vera und 10 % Mango-Püree-Konzentrat. Fruchtiger Genuss.
+  Updated: 2026-11-29T20:03:35Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_aloe_mango__pd_main_512_X_512_1718720274113.avif?v=1789647118
-  Price: 35,90 € EUR
-- [Forever Tightening Mask & Aloe Activator Toner](https://anicbeauty.de/products/tightening-mask-powder-refreshed-nourished-skin-29gr): Forever Tightening Mask Powder 29 g + Aloe Activator Toner. Sträfft, reinigt & spendet Feuchtigkeit – mit Kamille & Allantoin. Lieferung nach DE, EU & CH.
-  Updated: 2026-11-22T07:25:20Z
-  Vendor: LUX-Anic
-  Product Type: Forever Skin and Personal care
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/tightening_mask_powder_pd_main.jpg?v=1789646990
-  - [Mask Powder](https://anicbeauty.de/products/tightening-mask-powder-refreshed-nourished-skin-29gr?variant=58737822040328)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/tightening_mask_powder_pd_main.jpg?v=1789646990
-    Price: 18,95 € EUR
-  - [Activator](https://anicbeauty.de/products/tightening-mask-powder-refreshed-nourished-skin-29gr?variant=58737822073096)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Green_and_White_Photography_Give_Away_Skincare_Instagram_Post_76.jpg?v=1789646997
-    Price: 18,95 € EUR
-- [Forever Vitamin C Gesichtsmilch 30 ml | 6% Vitamin C Brightening | Anti-Aging – LUX-Anic](https://anicbeauty.de/products/forever-vitamin-c™-brightening-facial-milk): Forever Vitamin C Brightening Facial Milk 30 ml mit 6% Vitamin C. Reduziert dunkle Flecken & Falten, strahlendes Hautbild. Antioxidativer Schutz. Lieferung nach DE, AT & CH.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 32,90 € EUR
+- [Forever Vitamin C Brightening Facial Milk 30 ml | LUX-Anic](https://anicbeauty.de/products/forever-vitamin-c™-brightening-facial-milk): Gesichtsmilch mit 6 % Vitamin C und 37 % Aloe Vera. Leichte Morgenpflege für einen ebenmäßig wirkenden Teint.
+  Updated: 2026-11-29T20:03:35Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_vitamin_c__brightening_facial_milk_pd_main_512_X_512_1758609038042.jpg?v=1789413245
   Price: 54,30 € EUR
-- [Forever Bakuchiol Gesichtsmilch 30 ml | Sanfte Retinol-Alternative | Anti-Aging – LUX-Anic](https://anicbeauty.de/products/forever-bakuchiol™-nourishing-facial-milk-30ml): Forever Bakuchiol Gesichtsmilch 30 ml mit 1% Bakuchiol. Sanfte Retinol-Alternative, verfeinert Hauttextur, reduziert Poren & Unreinheiten. Lieferung nach DE, AT & CH.
-  Updated: 2026-10-31T18:03:58Z
+- [Forever Bakuchiol Nourishing Facial Milk 30 ml | LUX-Anic](https://anicbeauty.de/products/forever-bakuchiol™-nourishing-facial-milk-30ml): Gesichtsmilch mit 1 % Bakuchiol und 38 % Aloe Vera für die tägliche Abendpflege.
+  Updated: 2026-11-29T20:03:36Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_bakuchiol__nourishing_facial_milk_pd_main_512_X_512_1758698882514.jpg?v=1789412987
   Price: 54,30 € EUR
-- [Forever Therm® Forever Living | B-Vitamine Energieboost – LUX-Anic](https://anicbeauty.de/products/forever-therm®): Nahrungsergänzung mit Grüntee-Extrakt, B-Vitaminen & natürlichem Koffein für aktiven Energiestoffwechsel. Teil von Clean 9 & F15. ✅ Lieferung DE & EU.
-  Updated: 2026-11-04T17:45:18Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_therm__pd_main_512_X_512_1672322430454.jpg?v=1789415573
-  Price: 41,95 € EUR
-- [Forever Fiber™ Forever Living | Ballaststoffe Verdauung – LUX-Anic](https://anicbeauty.de/products/forever-fiber®-food-for-fiber-supply): Lebensmittel zur Ballaststoffversorgung mit Akazienfasern & Maisfasern. 5 g pro Portion. Bestandteil von Clean 9 & F15. ✅ Lieferung DE & EU.
-  Updated: 2026-11-22T07:25:20Z
+- [Forever Fiber Fusion – 30 Portionsbeutel | LUX-Anic](https://anicbeauty.de/products/forever-fiber®-food-for-fiber-supply): Forever Fiber Fusion mit 8 g Ballaststoffen pro Tagesportion, Apfelgeschmack, Aloe Vera und Zink. 30 praktische Jelly-Sticks.
+  Updated: 2026-11-29T20:03:35Z
   Vendor: LUX-Anic
   Product Type: Forever Active Life
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_fiber_fusion_pd_main_512_X_512_1785323623151.png?v=1789407429
-  Price: 39,95 € EUR
+  Price: 36,95 € EUR
 - [Herren-Umhängetasche aus Kunstleder | LUX-Anic](https://anicbeauty.de/products/herren-umhaengetasche-kunstleder-crossbody): Entdecken Sie die Herren-Umhängetasche aus Kunstleder mit Reißverschluss. Kompaktes Crossbody-Design, 20 × 7 × 24 cm, für Alltag und Reisen.
-  Updated: 2026-11-22T07:25:20Z
+  Updated: 2026-11-29T13:11:03Z
   Vendor: LUX-Anic
   Product Type: Accessories
   Availability: Available
@@ -420,136 +378,90 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   - [light brown](https://anicbeauty.de/products/herren-umhaengetasche-kunstleder-crossbody?variant=58737824203016)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Shoulder_Umhaengetaschen.jpg?v=1789412077
-    Price: 25,90 € EUR
+    Price: 22,90 € EUR
   - [dark brown](https://anicbeauty.de/products/herren-umhaengetasche-kunstleder-crossbody?variant=58737824235784)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Shoulder_Umhaengetaschen_2.jpg?v=1789412077
-    Price: 25,90 € EUR
-- [Set Aloe Body Wash & Aloe Body Lotion - Nourish Your Skin](https://anicbeauty.de/products/gift-set-1-aloe-body-wash-1-aloe-body-lotion): Set Aloe Body Wash & Aloe Body Lotion - aloe vera, jojoba oil, and argan oil. Ideal for hydration and skin protection. Perfect gift for all occasions.
-  Updated: 2026-10-31T18:03:58Z
+    Price: 22,90 € EUR
+- [Forever Aloe Body Wash & Body Lotion 236 ml | LUX-Anic](https://anicbeauty.de/products/gift-set-1-aloe-body-wash-1-aloe-body-lotion): Aloe Vera Duschgel und feuchtigkeitsspendende Bodylotion von Forever Living. Wählen Sie Ihre Körperpflege, jeweils 236 ml.
+  Updated: 2026-11-29T20:03:35Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/LUX-Anic_Kit_2_Body_Wash_Body_Lotion.jpg?v=1789409931
-  - [Kit 2er Body Wash & Body Lotion](https://anicbeauty.de/products/gift-set-1-aloe-body-wash-1-aloe-body-lotion?variant=58737824366856)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/LUX-Anic_Kit_2_Body_Wash_Body_Lotion.jpg?v=1789409931
-    Price: 51,95 € EUR
   - [Aloe Body Wash](https://anicbeauty.de/products/gift-set-1-aloe-body-wash-1-aloe-body-lotion?variant=58737824399624)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/muttertags-set_aloe_body_wash___aloe_body_lotion_pd_zoomedimage_1000_X_1000_1744807080784.jpg?v=1789409703
-    Price: 26,75 € EUR
+    Price: 23,75 € EUR
   - [Aloe Body Lotion](https://anicbeauty.de/products/gift-set-1-aloe-body-wash-1-aloe-body-lotion?variant=58737824432392)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/muttertags-set_aloe_body_wash___aloe_body_lotion_pd_zoomedimage_1000_X_1000_1744807106179.jpg?v=1789409703
-    Price: 27,75 € EUR
-- [LUX-Anic | Gentleman's Pride Aftershave & Lotion 118ml](https://anicbeauty.de/products/gentlemans-pride-aftershave-and-lotion): Gentleman's Pride® - Aftershave and lotion in one product 118 ml offers soothing, nourishing care after shaving for soft, fresh-smelling skin.
-  Updated: 2026-11-04T17:39:06Z
-  Vendor: LUX-Anic
-  Product Type: Forever Skin and Personal care
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/gentleman_s_pride__pd_main_512_X_512_1667477215420.jpg?v=1789405145
-  Price: 19,90 € EUR
-- [Kit Logic by Forever™ – Simple and Effective Skincare](https://anicbeauty.de/products/logic-by-forever™-your-simple-effective-skin-care-line): Discover Kit Logic by Forever™ – your simple, effective skin care line. Gentle, plant-based care ideal for all skin types. Perfect for travelers!
-  Updated: 2026-10-31T18:03:58Z
+    Price: 24,75 € EUR
+- [Logic by Forever Gesichtspflege-Set | LUX-Anic](https://anicbeauty.de/products/logic-by-forever™-your-simple-effective-skin-care-line): Logic by Forever Gesichtspflege-Set mit Aloe Vera. Reinigungsgel, Gesichtswasser und Feuchtigkeitsgel für Ihre tägliche 3-Schritte-Pflegeroutine.
+  Updated: 2026-11-29T20:03:36Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/logic_by_forever__skincare_kit_pd_main_512_X_512_1744880368464.jpg?v=1789405409
   Price: 78,95 € EUR
-- [Forever Berry Nectar™ 4er-Pack Forever Living | Cranberry & Apfel – LUX-Anic](https://anicbeauty.de/products/forever-berry-nectar™-90-7-aloe-vera-gel-apple-and-cranberry-4-pack): Forever Aloe Berry Nectar™ 4x1L – 90,7% Aloe Vera Gel mit Apfel & Cranberry im Vorteilspack. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/4-Pack_Forever_Aloe_Berry_Nectar.jpg?v=1789646355
-  Price: 124,90 € EUR
-- [Forever Aloe Vera Gel™ 4er-Pack Forever Living | 99% Reines Gel – LUX-Anic](https://anicbeauty.de/products/forever-aloe-vera-gel™-99-aloe-vera-gel-sugar-free-4-pack): Forever Aloe Vera Gel™ 4x1L – zuckerfreies IASC-zertifiziertes Aloe Vera Gel im Vorteilspack. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/4-Pack_Forever_Aloe_Vera_Gel__pd_main_512_X_512_1743161234881.jpg?v=1789646344
-  Price: 124,90 € EUR
-- [Replenishing Skin Oil Forever | Vitamin A, C & E – LUX-Anic](https://anicbeauty.de/products/replenishing-skin-oil-uv-strahlen-spendet-feuchtigkeit-und-beruhigt): Gesichtsfluid mit Vitamin A, C & E, Borretschöl & Aloe Vera. Schützt vor UV & Hautalterung. Dermatest® Excellent. ✅ Lieferung DE & EU.
-  Updated: 2026-10-31T18:03:58Z
+- [Forever Replenishing Skin Oil 30 ml | LUX-Anic](https://anicbeauty.de/products/replenishing-skin-oil-uv-strahlen-spendet-feuchtigkeit-und-beruhigt): Leichtes Pflegeöl mit Borretschöl, Safloröl, Aloe-Vera-Extrakt und Vitamin A, C und E. 30 ml.
+  Updated: 2026-11-29T20:03:36Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/replenishing_skin_oil_pd_main_512_X_512_1721379923674.jpg?v=1789406690
-  Price: 38,90 € EUR
-- [Refining Gel Mask Forever | Nacht-Regeneration – LUX-Anic](https://anicbeauty.de/products/refining-gel-mask-regeneration-der-haut-uber-nacht): Nacht-Gel-Maske mit Aloe Vera, Vitamin C & Rotkleeextrakt. Regeneriert & befeuchtet die Haut über Nacht. ✅ Schnelle Lieferung nach Deutschland & EU.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 35,90 € EUR
+- [Forever Refining Gel Mask 59 ml | LUX-Anic](https://anicbeauty.de/products/refining-gel-mask-regeneration-der-haut-uber-nacht): Leichte Gelmaske mit Aloe Vera, Apfel- und Rotkleeblütenextrakt sowie Vitamin C. 59 ml.
+  Updated: 2026-11-29T20:03:36Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/refining_gel_mask_pd_main_512_X_512_1745920846077_1.jpg?v=1789406485
-  Price: 29,90 € EUR
-- [Awakening Eye Cream Forever | Peptide & Aloe – LUX-Anic](https://anicbeauty.de/products/awakening-eye-cream-peptiden-kollagen-und-aloe-fur-eine-frische-augenpartie): Augencreme mit 36% Aloe Vera, Peptiden & Hyaluronsäure. Mindert feine Linien & Augenringe. Dermatest® Sehr Gut. ✅ Lieferung nach DE & EU.
-  Updated: 2026-11-04T17:45:18Z
+  Price: 26,90 € EUR
+- [Forever Awakening Eye Cream 21 g | LUX-Anic](https://anicbeauty.de/products/awakening-eye-cream-peptiden-kollagen-und-aloe-fur-eine-frische-augenpartie): Leichte Augencreme mit 36 % Aloe Vera, Hyaluronsäure, Peptiden, Kollagen und Seidenbaumextrakt. 21 g.
+  Updated: 2026-11-29T20:03:37Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/awakening_eye_cream_pd_main_512_X_512_1669196798597.jpg?v=1789406972
-  Price: 23,90 € EUR
-- [Forever Aloe Moisturizing Lotion | Gesicht & Körper 118 ml – LUX-Anic](https://anicbeauty.de/products/forever-aloe-moisturizing-lotion-gesicht-korper-118-ml): Forever Aloe Moisturizing Lotion, Aloe-Vera-Gel, Kollagen, Aprikosenkernöl & Jojobaöl, 118 ml. Intensive Hydration für Gesicht & Körper – schnelle Lieferung .
-  Updated: 2026-11-04T17:45:18Z
-  Vendor: LUX-Anic
-  Product Type: Forever Skin and Personal care
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Aloe-20Moisturizing-20Lotion_00063_e1_1400x933_8909fd13-c667-41a7-abbb-f69fc288dc0e.jpg?v=1789645756
-  Price: 23,90 € EUR
-- [Forever Renewing Skin Crème | Anti-Aging AHAs Kollagen – LUX-Anic](https://anicbeauty.de/products/renewing-skin-creme-regeneriert-die-haut-mit-anti-aging-effekt-56-7-g): Renewing Skin Crème – Aloe Vera, Kollagen, AHAs & Vitamine A+E für Anti-Aging, Feuchtigkeit & Hauterneuerung. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
+  Price: 20,90 € EUR
+- [Forever Renewing Skin Crème 56,7 g | LUX-Anic](https://anicbeauty.de/products/renewing-skin-creme-regeneriert-die-haut-mit-anti-aging-effekt-56-7-g): Pflege mit Aloe Vera, Squalan, Kollagen, Fruchtsäuren und den Vitaminen A und E für ein geschmeidiges, frisch wirkendes Hautbild. 56,7 g.
+  Updated: 2026-11-29T20:03:37Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/renewing_skin_cr_me_pd_main_512_X_512_1756111201745.jpg?v=1789406339
   Price: 41,90 € EUR
-- [Vital5 Freedom Forever Living | 30 Tage Basisversorgung – LUX-Anic](https://anicbeauty.de/products/vital5-freedom-30-tage-basisversorgung): Vital5 Freedom – 30-Tage-Paket von Forever Living: Freedom, Arctic Sea, Pro-B, Daily & ARGI+ für Gelenke, Omega-3 & Vitamine. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/vital5__freedom_pd_main_512_X_512_1761287531178.jpg?v=1789405941
-  Price: 355,80 € EUR
-- [Vital5 Aloe Vera Gel | 30 Tage Basisversorgung – LUX-Anic](https://anicbeauty.de/products/vital5-aloe-vera-gel-30-tage-basisversorgung): 30-Tage-Kit mit Forever Aloe Vera Gel (4x1L), Arctic Sea, Active Pro-B, Daily und ARGI+ Sticks. Jetzt kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/vital_5__aloe_vera_gel__pd_main_512_X_512_1718354931693.jpg?v=1789405941
-  Price: 299,90 € EUR
-- [Vital5 Berry | 30 Tage Basisversorgung – LUX-Anic](https://anicbeauty.de/products/vital5-berry-30-tage-basisversorgung): 30-Tage-Kit mit Forever Aloe Berry Nectar (4x1L), Arctic Sea, Active Pro-B, Daily und ARGI+ Sticks. Jetzt kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/vital_5__berry_pd_main_512_X_512_1718614598742.jpg?v=1789405940
-  Price: 299,90 € EUR
-- [Forever Plant Protein Vanille | 17 g veganes Protein – LUX-Anic](https://anicbeauty.de/products/forever-plant-protein-veganer-protein-shake-mit-vanille-geschmack): Forever Plant Protein – veganer Vanille-Shake mit 17 g Protein aus Erbsen & Kürbis. Sojafrei, glutenfrei, ohne Gentechnik. 15 Portionen. Kaufen bei LUX-Anic.
-  Updated: 2026-10-31T18:03:58Z
-  Vendor: LUX-Anic
-  Product Type: Forever Active Life
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/forever_plant_protein__pd_main_512_X_512_1666947577279.jpg?v=1789405828
-  Price: 59,90 € EUR
 - [Kurze Lockige Lace Front Echthaarperücke – Naturschwarz 13x1](https://anicbeauty.de/products/kurze-lockige-lace-front-echthaarperucke-naturschwarz-13x1): Kurze Lockige Lace Front Echthaarperücke – Naturschwarz 13x1 - LUX-Anic - Perücke
-  Updated: 2026-11-22T07:21:46Z
+  Updated: 2026-11-29T22:52:36Z
   Vendor: LUX-Anic
   Product Type: Perücke
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Sae1a2f7aa5a54f90afea6bcdfd635477f.jpg?v=1789420032
-  Price: 32,90 € EUR
+  Price: 29,90 € EUR
+- [Kurze Bob Perücke mit Pony | Brasilianisches Remy Echthaar | Mittelteil mit Pony | Glatt](https://anicbeauty.de/products/kurze-bob-perucke-mit-pony-brasilianisches-remy-echthaar-mittelteil-mit-pony-glatt): Kurze Bob Perücke mit Pony: 3x1 Lace Middle Part, 180% Dichte, brasilianisches Remy-Echthaar, 10 Zoll, hitzestylebar. Jetzt bestellen!
+  Updated: 2026-11-29T16:12:46Z
+  Vendor: LUX-Anic
+  Product Type: Perücke
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S128baeab4dfa4828b6aacfdb27148911y_1.webp?v=1789457163
+  - [1B#180% Dichte/10 Zoll](https://anicbeauty.de/products/kurze-bob-perucke-mit-pony-brasilianisches-remy-echthaar-mittelteil-mit-pony-glatt?variant=58739941736712)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Short_pony_wig_hair__13_6e9974be-aa0c-438d-bf54-71b0006d1ae1.jpg?v=1789421145
+    Price: 49,90 € EUR
+  - [1B/Middle Part/180%/10 Zoll](https://anicbeauty.de/products/kurze-bob-perucke-mit-pony-brasilianisches-remy-echthaar-mittelteil-mit-pony-glatt?variant=58739941769480)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S128baeab4dfa4828b6aacfdb27148911y_1.webp?v=1789457163
+    Price: 57,90 € EUR
 - [Headband Perücke Echthaar Body Wave Naturfarbe Brasilianisches Remy](https://anicbeauty.de/products/headband-perucke-echthaar-body-wave-naturfarbe-brasilianisches-remy): Headband Perücke Echthaar Body Wave Naturfarbe Brasilianisches Remy - LUX-Anic - Perücke
-  Updated: 2026-11-22T07:07:37Z
+  Updated: 2026-11-29T22:52:36Z
   Vendor: LUX-Anic
   Product Type: Perücke
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Headband_Wig_Human_Hair_Body_Wave_hair__11.jpg?v=1789420101
   Price: 69,90 € EUR
 - [Body Wave Echthaar Perücke 13x4 Transparente Lace Front |](https://anicbeauty.de/products/body-wave-echthaar-perucke-13x4-transparente-lace-front-brasilianisches-haar-180-dichte-20-zoll): Body Wave Echthaar Perücke 13x4 Transparente Lace Front | Brasilianisches Haar 180% Dichte | 20 Zoll - LUX-Anic - Perücke
-  Updated: 2026-11-22T07:07:37Z
+  Updated: 2026-11-29T22:52:36Z
   Vendor: LUX-Anic
   Product Type: Perücke
   Availability: Available
@@ -563,146 +475,55 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/4x4_Transparent_Lace_Wig_Body_Wave_23c4e662-8c57-4f3e-b49d-1e07df7ac7d2.jpg?v=1789421287
     Price: 69,90 € EUR
 - [99J Burgunder Kurze Bob Perücke Glatt 13x4 HD Lace Front | 100%](https://anicbeauty.de/products/99j-burgunder-kurze-bob-perucke-glatt-13x4-hd-lace-front-100-echthaar-200-dichte): 99J Burgunder Kurze Bob Perücke Glatt 13x4 HD Lace Front | 100% Echthaar 200% Dichte - LUX-Anic - Perücke
-  Updated: 2026-11-22T07:21:23Z
+  Updated: 2026-11-29T22:52:36Z
   Vendor: LUX-Anic
   Product Type: Perücke
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/99J_Burgundy_Straight_Bob_Wig__9_b1d89d72-582d-4704-b91f-7175baf63530.jpg?v=1789420139
   Price: 69,90 € EUR
 - [4/27 Highlight Blonde Kurze Bob Perücke Glueless | Deep Wave Echthaar](https://anicbeauty.de/products/4-27-highlight-blonde-kurze-bob-perucke-glueless-deep-wave-echthaar-250-dichte-13x4-lace): 4/27 Highlight Blonde Kurze Bob Perücke Glueless | Deep Wave Echthaar 250% Dichte 13x4 Lace - LUX-Anic - Perücke
-  Updated: 2026-11-22T07:21:23Z
+  Updated: 2026-11-29T22:52:36Z
   Vendor: LUX-Anic
   Product Type: Perücke
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Short_curly_hair__7_526644a1-4292-412a-a2fc-ba1a0d846a54.jpg?v=1789421179
   Price: 69,90 € EUR
 - [Lace Melting Spray für Perücken, 120 ml | LUX-Anic](https://anicbeauty.de/products/lace-melting-spray-peruecken-120-ml): Lace Melting Spray für Lace-Front- und Full-Lace-Perücken. Entdecken Sie das 120-ml-Spray zum Fixieren der Lace für einen nahtlosen Look.
-  Updated: 2026-11-18T21:55:01Z
+  Updated: 2026-11-29T22:52:36Z
   Vendor: LUX-Anic
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Sb6a5c92c1ad04cc6ab0b4f675d896661D.png?v=1790600323
-  Price: 14,90 € EUR
-- [Haustier Reisetasche | Sicher & Komfortabel Reisen](https://anicbeauty.de/products/dog-and-cat-travel-bag-by-pawzone): Transporttasche für Hund & Katze aus strapazierfähigem Material. Weiche Schaumseiten, verstärkter Boden – sicher & komfortabel bei jeder Reise.
-  Updated: 2026-11-16T09:37:08Z
-  Vendor: LUX-Anic
-  Product Type: LUX-Anic Accessoires
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/16483_11.webp?v=1791814050
-  Price: 23,95 € EUR
-- [Katzenbett Hausform 34×37 cm | Gemütlich & Warm](https://anicbeauty.de/products/plusch-katzenbett-haus-stil-box-34-x-37-cm): Katzenbett im Hausformat aus weichem Plüsch, 34×37 cm. Perfekter gemütlicher Rückzugsort für deine Katze – warm, sicher & leicht zu reinigen.
-  Updated: 2026-11-15T21:36:06Z
-  Vendor: LUX-Anic
-  Product Type: LUX-Anic Accessoires
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/16817_1_de6ba35e-33f1-41ae-8520-953013cd431a.jpg?v=1791814080
-  Price: 22,95 € EUR
-- [Bambus-Frühstückstablett XL | Faltbares Betttablett](https://anicbeauty.de/products/bamboo-foldable-breakfast-table-large-laptop-desk): XL Bambus-Frühstückstablett, faltbar & stabil – ideal zum Frühstücken im Bett oder Arbeiten am Laptop. Aus nachhaltigem Bambus, leicht zu reinigen.
-  Updated: 2026-11-16T09:34:29Z
-  Vendor: LUX-Anic
-  Product Type: LUX-Anic Accessoires
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Breakfasttable_3.jpg?v=1791814083
-  Price: 19,95 € EUR
-- [Bambus-Laptoptisch | Verstellbar & Belüftet](https://anicbeauty.de/products/bambus-laptop-tisch-verstellbar-beluftet): Verstellbarer Bambus-Laptoptisch für bis zu 17 Zoll Laptops. Belüftetes Design, nachhaltig & leicht – komfortables Arbeiten überall. Schnelle Lieferung.
-  Updated: 2026-11-16T09:33:37Z
-  Vendor: LUX-Anic
-  Product Type: LUX-Anic Accessoires
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Laptop_table.jpg?v=1791814104
-  Price: 24,95 € EUR
-- [Klapprad für Kinder "EasyRoll" - 200mm Räder, Bremse - für Kinder ab 8 Jahren](https://anicbeauty.de/products/faltbarer-kinderroller-easyroll-200mm-rader-bremse-ab-8-jahren): Klapprad für Kinder "EasyRoll" - 200mm Räder, Bremse - für Kinder ab 8 Jahren - LUX-Anic - LUX-Anic Accessoires
-  Updated: 2026-11-22T07:26:29Z
-  Vendor: LUX-Anic
-  Product Type: LUX-Anic Accessoires
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Foldable_Kids_Scooter_200_mm_Wheels_Brake_Strap_13_6cd4149e-5e34-4752-b668-988e8a1ece6c.jpg?v=1791814159
-  - [Schwarz](https://anicbeauty.de/products/faltbarer-kinderroller-easyroll-200mm-rader-bremse-ab-8-jahren?variant=58968117870856)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Foldable_Kids_Scooter_200_mm_Wheels_Brake_Strap_5_21c7cd86-a57c-48fa-99d9-8f673578739d.jpg?v=1791814144
-    Price: 42,95 € EUR
-  - [Rosa](https://anicbeauty.de/products/faltbarer-kinderroller-easyroll-200mm-rader-bremse-ab-8-jahren?variant=58968117903624)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Foldable_Kids_Scooter_200_mm_Wheels_Brake_Strap_10_4ceab8ba-1d8c-44f3-b05a-347c6d89374e.jpg?v=1791814149
-    Price: 42,95 € EUR
-- [Hundebett Purlov Gepolstert | Kleine & Mittlere Hunde](https://anicbeauty.de/products/purlov-soft-padded-dog-bed-for-small-medium-dogs): Weiches, gepolstertes Hundebett für kleine bis mittelgroße Hunde. Warme Polsterung, erhöhte Seiten für Geborgenheit & Komfort – schnelle Lieferung.
-  Updated: 2026-11-11T02:30:40Z
-  Vendor: LUX-Anic
-  Product Type: LUX-Anic Accessoires
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/619jwRhNYRL._AC_SL1280.jpg?v=1791811624
-  Price: 18,90 € EUR
-- [Rundes Katzenbett 60 cm | Flauschig für Hunde & Katzen](https://anicbeauty.de/products/60cm-katzenbett-rund-flauschig-haustierbett-fur-grosse-hunde-und-katz): Weiches, rundes Haustierbett 60 cm mit hohen Seiten für Geborgenheit. Ideal für Katzen & kleine Hunde – gemütlicher Rückzugsort. Schnelle Lieferung.
-  Updated: 2026-11-11T02:30:41Z
-  Vendor: LUX-Anic
-  Product Type: LUX-Anic Accessoires
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/16916_1.jpg?v=1791814232
-  Price: 16,90 € EUR
-- [LOCKMIO Natural Lace Tint Spray Dyed Foam Mousse for Women 100ML Wigs Mesh Skin-fitting Invisible Colorant Cosplay Wig Dye Mist](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist): SPECIFICATIONSBrand Name: lockmioChoice: yesHigh-concerned chemical: NoneOrigin: Mainland China
-  Updated: 2026-11-22T19:39:07Z
-  Vendor: LUX-Anic
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S2c7035cefbfa4ea7bf3ef683481b4a6cv.webp?v=1795333143
-  - [100ml Dark Brown](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108703496)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/S207c6098098c427ebd3969a5665540a5t.webp?v=1795333143
-    Price: 12,90 € EUR
-  - [100ml Medium Brown](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108736264)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Se79913654f4b4c6994e7ad56ee8872ccf.webp?v=1795333144
-    Price: 12,90 € EUR
-  - [Dark Brown Kit](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108769032)
-    Availability: Available
-    Price: 19,90 € EUR
-  - [Light Brown Kit](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108801800)
-    Availability: Available
-    Price: 18,90 € EUR
-  - [Medium Brown Kit](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108834568)
-    Availability: Available
-    Price: 19,90 € EUR
-  - [100ml Light Brown](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108867336)
-    Availability: Available
-    Price: 11,90 € EUR
-  - [light-brown-16g-30g](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108900104)
-    Availability: Available
-    Price: 21,90 € EUR
-  - [medium-brown-16g-30g](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108932872)
-    Availability: Available
-    Price: 23,90 € EUR
-  - [dark-brown-16g-30g](https://anicbeauty.de/products/lockmio-natural-lace-tint-spray-dyed-foam-mousse-for-women-100ml-wigs-mesh-skin-fitting-invisible-colorant-cosplay-wig-dye-mist?variant=59637108965640)
-    Availability: Available
-    Price: 23,90 € EUR
+  Price: 11,90 € EUR
 
 ## Collections
 
 - [Startseite](https://anicbeauty.de/collections/home-page): LUX-Anic – Dein Shop für Forever Living Naturkosmetik, Aloe Vera Pflege. Schnelle Lieferung nach Deutschland & ganz Europa.
-  Updated: 2026-11-22T07:25:21Z
-  Total Products: 76
+  Updated: 2026-11-29T14:43:19Z
+  Total Products: 77
 - [Echthaar-Perücken-Haarstyling-Geräte und Zubehör](https://anicbeauty.de/collections/echthaar-perucken-haarstyling-gerate): Entdecke unsere Echthaar-Perücken – natürlicher Look, hoher Tragekomfort & vielseitige Frisuren für jeden Anlass. Kostenloser Versand
-  Updated: 2026-11-22T07:25:21Z
-  Total Products: 13
-- [Neuheiten](https://anicbeauty.de/collections/new-arrivals): Entdecke die neuesten Produkte bei LUX-Anic – Forever Living Naturkosmetik, Aloe Vera Pflege. Immer frisch, immer aktuell.
-  Updated: 2026-11-10T12:24:01Z
-  Total Products: 5
+  Updated: 2026-11-29T13:11:05Z
+  Total Products: 14
+- [Bestseller](https://anicbeauty.de/collections/bestseller): Entdecken Sie die Bestseller von LUX-Anic: Forever Living Produkte, Aloe-Vera-Pflege, Haarpflege, Perücken und Beauty-Accessoires für Ihre tägliche Routine.
+  Updated: 2026-11-29T13:11:05Z
+  Total Products: 19
 - [Forever Essentials - Hautpflege](https://anicbeauty.de/collections/skin-and-personal-care-aloe-vera-by-forever-living): Entdecke Forever Living Naturkosmetik – Aloe Vera Gels, Cremes & Serum für Feuchtigkeit, Straffung & Regeneration. Für alle Hauttypen. Kaufen bei LUX-Anic.
-  Updated: 2026-11-15T21:29:40Z
+  Updated: 2026-11-29T13:26:08Z
   Total Products: 35
-- [Hair Care - gesundes und glänzendes Haar](https://anicbeauty.de/collections/hair-care-collection-aloe-vera-by-forever-living): Forever Living Aloe Vera Haarpflege – Shampoos, Conditioner & Haarkuren für gesundes, glänzendes Haar. Natürliche Inhaltsstoffe. Kaufen bei LUX-Anic.
-  Updated: 2026-11-11T11:55:50Z
-  Total Products: 6
+- [Haarpflege mit Aloe Vera – Forever Living](https://anicbeauty.de/collections/hair-care-collection-aloe-vera-by-forever-living): Entdecken Sie Aloe Vera Shampoo, Conditioner, nährendes Haaröl und Pflegespray von Forever Living. Ihre tägliche Haarpflege bei LUX-Anic.
+  Updated: 2026-11-29T13:11:01Z
+  Total Products: 4
 - [Aktives Leben – Sport & Fitness – von Forever Living](https://anicbeauty.de/collections/active-life-sport-fitness-by-forever-living): Forever Living Sport & Fitness – Aloe Vera Getränke, Shakes, Nahrungsergänzungsmittel & Vitamine für einen aktiven Lebensstil. Kaufen bei LUX-Anic.
-  Updated: 2026-11-15T21:29:43Z
-  Total Products: 24
+  Updated: 2026-11-29T14:43:19Z
+  Total Products: 15
 - [Forever Living Products](https://anicbeauty.de/collections/forever-living-products): Alle Forever Living Produkte auf einen Blick – Aloe Vera Gels, Naturkosmetik, Nahrungsergänzung & mehr. Kaufen bei LUX-Anic, schnelle Lieferung.
-  Updated: 2026-11-15T21:29:43Z
+  Updated: 2026-11-29T14:43:19Z
   Total Products: 63
 - [Haarstyling-Geräte und Zubehör](https://anicbeauty.de/collections/accessories): Entdecke professionelle Haarstyling-Geräte & Zubehör bei LUX-Anic – Haarglätter, Lockenwickler, Bürsten & mehr für perfekte Frisuren zu Hause.
-  Updated: 2026-11-19T12:29:24Z
+  Updated: 2026-11-29T13:11:05Z
   Total Products: 8
 - [Clean 9 Programm – 9-Tage-Kur von Forever Living](https://anicbeauty.de/collections/clean-9-programm): Clean 9 Programm von Forever Living kaufen – 9-Tage-Kur mit Aloe Vera Gel, Garcinia Plus, Fiber & Shakes. Alle 4 Varianten & Einzelprodukte bei LUX-Anic.
-  Updated: 2026-09-18T22:15:36Z
+  Updated: 2026-11-29T14:43:19Z
   Total Products: 13
 
 ## Blogs
@@ -739,27 +560,27 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
 
 ## Store Pages
 
-- [KONTAKT](https://anicbeauty.de/pages/contact): Unser Team ist immer für Sie da. E-mail: info@anicbeauty.de /+49 176 71639386 Mit Sitz in 74564 Crailsheim, DE
-  Updated: 2026-06-02T06:51:05Z
-- [FAQ](https://anicbeauty.de/pages/faq): Häufig gestellte Fragen (FAQ) 1. Welche Zahlungsmethoden akzeptieren Sie? Wir akzeptieren gängige Kreditkarten (Visa, MasterCard, American Express)...
-  Updated: 2026-08-07T11:31:05Z
+- [Kontakt](https://anicbeauty.de/pages/contact): Wir sind gerne für Sie da.Haben Sie Fragen zu unseren Produkten, Ihrer Bestellung oder Ihrer Lieferung? Kontaktieren Sie uns gerne über einen der f...
+  Updated: 2026-11-29T12:32:56Z
+- [FAQ](https://anicbeauty.de/pages/faq): Hier finden Sie Antworten auf häufig gestellte Fragen rund um Ihren Einkauf bei LUX-Anic.Produkte & PflegeSind die Forever Living Produkte Original...
+  Updated: 2026-11-29T12:32:56Z
 - [LUX-Anic QR-Code](https://anicbeauty.de/pages/create-qr-codes): .text-center {text-align: center;} Processing QR Code.... Download
   Updated: 2026-10-02T09:21:08Z
-- [Über LUX-Anic](https://anicbeauty.de/pages/about-lux-anic): LUX-Anic, Ihr Online-Shop auf anicbeauty.de, wurde 2021 in 74564 Crailsheim gegründet, aus einer einfachen Vision: Ihre Routine in ein Ritual der G...
-  Updated: 2026-10-02T17:03:43Z
+- [Über LUX-Anic – Schönheit, Pflege & Wohlbefinden](https://anicbeauty.de/pages/about-lux-anic): Wo Schönheit auf Pflege trifft.Willkommen bei LUX-Anic – Ihrem Online-Shop für Schönheit, Pflege und Wohlbefinden.Seit unserer Gründung im Jahr 202...
+  Updated: 2026-11-29T12:26:20Z
 - [---](https://anicbeauty.de/pages/track-your-order)
   Updated: 2026-05-31T15:52:32Z
 
 ## Policies
 
 - [Privacy Policy](https://anicbeauty.de/policies/privacy-policy)
-  Updated: 2026-11-21T03:09:38Z
+  Updated: 2026-11-28T04:30:31Z
 - [Shipping Policy](https://anicbeauty.de/policies/shipping-policy)
-  Updated: 2026-11-01T16:34:10Z
+  Updated: 2026-11-27T21:08:33Z
 - [Refund Policy](https://anicbeauty.de/policies/refund-policy)
-  Updated: 2026-11-20T08:26:20Z
+  Updated: 2026-11-26T23:01:35Z
 - [Terms of Service](https://anicbeauty.de/policies/terms-of-service)
-  Updated: 2026-11-21T03:08:30Z
+  Updated: 2026-11-28T04:29:42Z
 - [Contact Information](https://anicbeauty.de/policies/contact-information)
   Updated: 2026-07-04T20:02:47Z
 
