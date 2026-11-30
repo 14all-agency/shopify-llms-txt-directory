@@ -10,7 +10,7 @@
 - Contact Email: ekaacouture@gmail.com
 - Contact Phone: 5713150058
 - Address: 3065 C Centreville Road Herndon VA 20171
-- Updated At: 2026-11-23T00:39:48.436Z
+- Updated At: 2026-11-30T00:40:33.225Z
 
 ## Products
 
@@ -57,28 +57,28 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/rn-image_picker_lib_temp_76774aaf-85a5-43d6-b085-629f8e580e51.jpg?v=1757953960
 - [Blue CZ Necklace Set](https://www.moharbyec.com/products/statement-red-cz-necklace-set-copy-copy): A statement necklace set in blue cubic zirconia stones with clear stone accents, a versatile piece for sangeet, mehendi, or party wear at a mid-range price point. Availability: In-Store | Ready to ShipCare: Do not put in water. Questions? Call or WhatsApp +1 571-315-0058 or email ekaacouture@gmail.com
-  Updated: 2026-10-28T13:50:43Z
+  Updated: 2026-11-25T21:37:42Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Jewelry
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/rn-image_picker_lib_temp_d746769d-7b79-4fb2-8886-9d119a6d74d9.jpg?v=1757953931
 - [Royal Blue Butterfly AD Stone Necklace Set](https://www.moharbyec.com/products/delicate-blue-butterfly-ad-stone-necklace-set-copy): A delicate necklace set with royal blue butterfly-motif American Diamond stones — a lighter-weight piece suited to mehendi or day functions rather than heavy bridal wear. Availability: In-Store | Ready to ShipCare: Do not put in water. Questions? Call or WhatsApp +1 571-315-0058 or email ekaacouture@gmail.com
-  Updated: 2026-10-30T11:48:46Z
+  Updated: 2026-11-25T21:38:17Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Jewelry
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/rn-image_picker_lib_temp_fa5fe38f-bedd-4406-a8e9-66fa4ab14cf5.jpg?v=1757953874
 - [Elegant royal blue Party Wear Necklace Set](https://www.moharbyec.com/products/elegant-american-diamond-party-wear-set-copy): An elegant royal blue American Diamond necklace set designed specifically for party wear — lighter than our bridal sets, built for sangeet or reception evenings. Availability: In-Store | Ready to ShipCare: Do not put in water. Questions? Call or WhatsApp +1 571-315-0058 or email ekaacouture@gmail.com
-  Updated: 2026-09-01T00:55:08Z
+  Updated: 2026-11-25T21:38:48Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Jewelry
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/rn-image_picker_lib_temp_fed20433-2e2d-47ef-bf42-4a7bb90244b8.jpg?v=1757953781
 - [Handcrafted Kundan Bridal Necklace](https://www.moharbyec.com/products/traditional-ruby-emerald-golden-kundan-set-copy): A handcrafted Kundan-style bridal necklace in traditional ruby and emerald tones set in a gold-finish base, reflecting the classic Mughal-inspired Kundan technique. Availability: In-Store | Ready to ShipCare: Do not put in water. Questions? Call or WhatsApp +1 571-315-0058 or email ekaacouture@gmail.com
-  Updated: 2026-11-06T13:49:31Z
+  Updated: 2026-11-25T21:39:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Jewelry
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/rn-image_picker_lib_temp_daedf793-fe5e-49fa-886b-ebd9eee98546.jpg?v=1757953736
 - [Green Kundan Choker Set](https://www.moharbyec.com/products/royal-gold-kundan-choker-set-copy): A Kundan-style choker set in green stones with a gold-finish base, giving a traditional, regal look suited to engagement or wedding functions. Availability: In-Store | Ready to ShipCare: Do not put in water. Questions? Call or WhatsApp +1 571-315-0058 or email ekaacouture@gmail.com
   Updated: 2026-09-01T00:55:10Z
@@ -125,7 +125,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/ink-blue-wave-reception-lehenga?variant=48285136027801)
     Availability: Available
 - [Fall printed georgette lehenga](https://www.moharbyec.com/products/fall-printed-georgette-lehenga): Elevate your festive wardrobe with this exquisite lehenga set, featuring a printed organza fabric lehenga adorned with an elegant Benarasi woven border. Perfect for a sangeet or a friend’s wedding, the hand-embroidered blouse with short sleeves adds delicate charm, while the embellished net dupatta completes the look with subtle sophistication. The harmonious blend of grey, brown, and maroon hues makes it an ideal choice for the fall season, combining tradition with contemporary style effortlessly. Make a lasting impression at any celebration with this graceful ensemble. Features: Top: Hand-embroidered blouse with short sleeves, offering delicate craftsmanship and refined style Lehenga: Printed organza fabric lehenga with elegant Benarasi woven border, adding a rich and traditional touch Dupatta: Embellished net dupatta that enhances the overall look with subtle sophistication Care Instructions:Dry clean only to retain color vibrancy and protect embroidery. Why You'll Love It:A bold blend of traditional artistry and vibrant color play, this lehenga is perfect for bridesmaids, sisters of the bride, or anyone ready to light up the dance floor. 🔥 Ready to ship – Celebrate loud, bright, and beautiful.
-  Updated: 2026-10-14T05:33:35Z
+  Updated: 2026-11-23T21:19:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Not Available
@@ -213,7 +213,7 @@
   - [42 - XL](https://www.moharbyec.com/products/deep-navy-blue-indo-western?variant=48285132914841)
     Availability: Not Available
 - [Bright Pink Anarkali-Style](https://www.moharbyec.com/products/bright-pink-anarkali-style): It is a traditional long Anarkali-style outfit. It features a flared, floor-length silhouette with a fitted bodice and flowing skirt, creating an elegant and graceful look. It has printed ethnic motifs and patterns across the fabric, giving it a festive and cultural touch. The neckline is a V- shape with golden embroidery, adding richness and sophistication It has long sleeves, making it look regal and suitable for traditional occasions. The outfit is paired with a matching pink dupatta that has printed and embroidered designs, completing the overall attire. The dress is perfect for festive occasions, weddings, or cultural celebrations, as it blends elegance with vibrant traditional charm. #CocktailDress #FormalWear #FashionForward #StatementPiece #NightOutOutfit #BronzeAndGold #SparkleAndShine #StylishOutfit #Lookbook #OOTD #DressToImpress Care Instructions:Dry clean only to retain color vibrancy and protect embroidery. Why You'll Love It: 🔥 Ready to ship – Celebrate loud, glamorous and beautiful.
-  Updated: 2026-09-01T00:55:16Z
+  Updated: 2026-11-23T07:29:08Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Anarkali
   Availability: Available
@@ -257,7 +257,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/soft-lavender-shade-anarkali?variant=48285132193945)
     Availability: Available
 - [Bright Pink Anarkali](https://www.moharbyec.com/products/bright-pink-anarkali): The outfit features a long, flared Anarkali kurta with a fitted bodice and flowy bottom. It has long sleeves with embroidered cuffs and a rounded neckline embellished with intricate detailing. The bodice and neckline are highlighted with silver embroidery and sequin work, adding shimmer and elegance. The hemline is finished with a wide, embellished silver border that enhances the richness of the dress. The dupatta is in matching pink shade with subtle silver patterns and a broad silver border, Completing the Anarkali perfectly. The dress has a festive, royal charm-ideal for weddings, receptions, or festive gatherings. It strikes a balance between traditional elegance and modern vibrancy. #CocktailDress #FormalWear #FashionForward #StatementPiece #NightOutOutfit #BronzeAndGold #SparkleAndShine #StylishOutfit #Lookbook #OOTD #DressToImpress Care Instructions:Dry clean only to retain color vibrancy and protect embroidery. Why You'll Love It: 🔥 Ready to ship – Celebrate loud, glamorous and beautiful.
-  Updated: 2026-09-01T00:55:18Z
+  Updated: 2026-11-23T07:29:06Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Anarkali
   Availability: Available
@@ -321,7 +321,7 @@
   - [42 - XL / Red](https://www.moharbyec.com/products/bright-red-lehenga-set?variant=67694916010137)
     Availability: Available
 - [Beige-Mustard-Gold Floor-Length Gown](https://www.moharbyec.com/products/beige-mustard-gold-floor-length-gown): It features a long, front-jacket style silhouette with full sleeves. The upper portion has a fitted bodice with a deep V-neckline, paired with a matching inner blouse. The flared bottom gives it a graceful flow. The entire jacket is richly adorned with intricate geometric embroidery and sequin work in a symmetrical pattern. The outer jacket is made of sheer fabric heavily embroidered, while the inner layer is a plain mustard-gold flowy skirt that adds contrast and depth. The outfit is tied at the waist with tassel strings, leaving a small front opening to showcase the inner layer. The dress is perfect pick for weddings, receptions, or festive occasions, giving a balance of traditional embroidery with a chic modern cut. #CocktailDress #FormalWear #FashionForward #StatementPiece #NightOutOutfit #BronzeAndGold #SparkleAndShine #StylishOutfit #Lookbook #OOTD #DressToImpress Care Instructions:Dry clean only to retain color vibrancy and protect embroidery. Why You'll Love It: 🔥 Ready to ship – Celebrate loud, glamorous and beautiful.
-  Updated: 2026-09-01T00:55:24Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Anarkali
   Availability: Available
@@ -353,7 +353,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/gold-olive-base-with-pastel-accents-long-gown?variant=48285128949913)
     Availability: Not Available
 - [Soft Blush Pink Floor Length Gown](https://www.moharbyec.com/products/soft-blush-pink-floor-length-gown): The gown is sleeveless with a broad V- neckline and a fitted bodice that flows into a flared, floor-length skirt. It has a princess-cut style, giving a graceful, streamlined look that enhances height and body shape. The fabric features intricate floral embroidery all over in a delicate lace-like pattern. The dress exudes a modern, chic, and elegant vibe, making it suitable for receptions, cocktail parties, or evening formal events. It's more contemporary compared to the traditional lehengas. #CocktailDress #FormalWear #FashionForward #StatementPiece #NightOutOutfit #BronzeAndGold #SparkleAndShine #StylishOutfit #Lookbook #OOTD #DressToImpress Care Instructions:Dry clean only to retain color vibrancy and protect embroidery. Why You'll Love It: 🔥 Ready to ship – Celebrate loud, glamorous and beautiful.
-  Updated: 2026-09-01T00:55:26Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Gowns
   Availability: Available
@@ -385,7 +385,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/pastel-mint-greenbembroidered-maxi-dress?variant=48285128130713)
     Availability: Not Available
 - [generate a ecommerce listing description of this product](https://www.moharbyec.com/products/off-white-gold-embroidered-lehenga-set): Stunning champagne gold lehenga set with intricate embroidery. Perfect for weddings, receptions & celebrations. Premium silk blend, complete 3-piece set. Shop now!
-  Updated: 2026-10-14T05:14:40Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -399,7 +399,7 @@
   - [42 - XL / White](https://www.moharbyec.com/products/off-white-gold-embroidered-lehenga-set?variant=67694914797721)
     Availability: Not Available
 - [Golden Embroidered Bridal Lehenga Set](https://www.moharbyec.com/products/luxurious-golden-embroidered-lehenga-set): Stunning golden embroidered lehenga set with intricate threadwork. Perfect for weddings & celebrations. Premium silk blend, complete 3-piece designer set.
-  Updated: 2026-10-14T05:14:37Z
+  Updated: 2026-11-23T12:10:00Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -459,7 +459,7 @@
   - [42 - XL / Blue](https://www.moharbyec.com/products/teal-silver-embroidered-bridal-lehenga-set?variant=67694913552537)
     Availability: Not Available
 - [Fuchsia Mirror work Bridal Lehenga Set](https://www.moharbyec.com/products/pink-golden-embroidered-bridal-lehenga-set): Stunning pink bridal lehenga with heavy golden embroidery. Perfect for weddings, receptions & celebrations. Luxury 3-piece bridal set by MOHAR.
-  Updated: 2026-11-18T19:23:52Z
+  Updated: 2026-11-27T15:33:02Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -473,7 +473,7 @@
   - [42 - XL](https://www.moharbyec.com/products/pink-golden-embroidered-bridal-lehenga-set?variant=48285126557849)
     Availability: Available
 - [Red Kashmiri Embroidered Salwar Suit](https://www.moharbyec.com/products/fuchsia-pink-golden-embroidered-salwar-suit): Stunning fuchsia pink salwar suit with golden embroidery. Perfect for festivals & celebrations. Premium traditional Indian wear with vibrant elegance.
-  Updated: 2026-09-01T00:55:29Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Salwar Suits
   Availability: Available
@@ -545,7 +545,7 @@
   - [52 - 6XL](https://www.moharbyec.com/products/golden-yellow-embroidered-kurta-copy?variant=48285120659609)
     Availability: Available
 - [Purple Bandani Mashro Silk Chaniya Choli - Navratri](https://www.moharbyec.com/products/purple-bandani-mashro-silk-chaniya-choli-navratri): Elegant purple & mustard lehenga choli set with intricate embroidery. Perfect for weddings, sangeet & festivals. Premium silk blend traditional Indian outfit.
-  Updated: 2026-10-14T04:53:03Z
+  Updated: 2026-11-23T21:09:40Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -587,7 +587,7 @@
   - [42 - XL / Yellow](https://www.moharbyec.com/products/radiant-yellow-floral-lehenga-choli-set?variant=67694852472985)
     Availability: Not Available
 - [Traditional Dandiya Dance Chaniya - Navratri](https://www.moharbyec.com/products/traditional-dandiya-dance-chaniya-navratri): Stunning wine burgundy lehenga with rose gold embroidery. Perfect for weddings, receptions & special occasions. Premium traditional wear with elegant dupatta.
-  Updated: 2026-10-14T05:33:21Z
+  Updated: 2026-11-23T19:59:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -601,7 +601,7 @@
   - [42 - XL / Red](https://www.moharbyec.com/products/traditional-dandiya-dance-chaniya-navratri?variant=67695018082457)
     Availability: Available
 - [Green Gold Navratri Chaniya Choli](https://www.moharbyec.com/products/green-gold-navratri-chaniya-choli): Stunning wine burgundy lehenga with rose gold embroidery. Perfect for weddings, receptions & special occasions. Premium traditional wear with elegant dupatta.
-  Updated: 2026-10-14T04:52:54Z
+  Updated: 2026-11-23T11:38:50Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -631,23 +631,23 @@
   - [40 - L](https://www.moharbyec.com/products/luxurious-black-embroidered-bandhgala-suit?variant=48285118562457)
     Availability: Not Available
 - [Striped Sage Lehenga](https://www.moharbyec.com/products/copy-burnt-orange-corsette-blouse-lehenga): Beautiful sage green floral lehenga choli with multicolor embroidery & net dupatta. Perfect for mehendi & celebrations. Premium botanical traditional wear.
-  Updated: 2026-11-19T14:35:04Z
+  Updated: 2026-11-27T15:34:56Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/rn-image_picker_lib_temp_cd668eeb-7e5b-48bc-96a1-36b8eee4fe70.jpg?v=1760063057
   - [36 - S](https://www.moharbyec.com/products/copy-burnt-orange-corsette-blouse-lehenga?variant=48285117776025)
-    Availability: Available
+    Availability: Not Available
   - [38 - M](https://www.moharbyec.com/products/copy-burnt-orange-corsette-blouse-lehenga?variant=48285117808793)
-    Availability: Available
+    Availability: Not Available
   - [40 - L](https://www.moharbyec.com/products/copy-burnt-orange-corsette-blouse-lehenga?variant=48285117841561)
-    Availability: Available
+    Availability: Not Available
   - [42 - XL](https://www.moharbyec.com/products/copy-burnt-orange-corsette-blouse-lehenga?variant=48285117874329)
     Availability: Not Available
   - [44 - 2XL](https://www.moharbyec.com/products/copy-burnt-orange-corsette-blouse-lehenga?variant=48285117907097)
     Availability: Not Available
 - [Sage Green Embroidered Bridal Lehenga](https://www.moharbyec.com/products/sage-green-embroidered-bridal-lehenga-set): Stunning sage green embroidered bridal lehenga set with intricate hand embroidery. Perfect for modern brides seeking elegant, non-traditional wedding attire. Ready to ship.
-  Updated: 2026-10-14T05:14:42Z
+  Updated: 2026-11-23T11:35:50Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -663,7 +663,7 @@
   - [44 - 2XL / Green](https://www.moharbyec.com/products/sage-green-embroidered-bridal-lehenga-set?variant=67694908997785)
     Availability: Available
 - [Bronze Sequin Embroidered Bridal Lehenga](https://www.moharbyec.com/products/bronze-sequin-embroidered-bridal-lehenga-set): Luxurious bronze sequin embroidered bridal lehenga with dramatic train. Heavy embellished designer lehenga perfect for grand weddings & receptions. Ready to ship.
-  Updated: 2026-10-14T04:52:48Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -679,7 +679,7 @@
   - [44 - 2XL / Brown](https://www.moharbyec.com/products/bronze-sequin-embroidered-bridal-lehenga-set?variant=67694907916441)
     Availability: Available
 - [Red Embroidered Bridal Lehenga with Scalloped Border](https://www.moharbyec.com/products/red-embroidered-bridal-lehenga-set-with-scalloped-border): Classic red bridal lehenga with silver embroidery & unique scalloped border. Traditional Indian wedding lehenga perfect for pheras & ceremonies. Ready to ship.
-  Updated: 2026-10-14T04:53:00Z
+  Updated: 2026-11-23T11:01:45Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -711,7 +711,7 @@
   - [44 - 2XL / Pink](https://www.moharbyec.com/products/blush-pink-silver-embroidered-bridal-lehenga-set?variant=67694906179737)
     Availability: Available
 - [Olive Green Embroidered Bridal Lehenga Set](https://www.moharbyec.com/products/olive-green-embroidered-bridal-lehenga-set): Exquisite olive green bridal lehenga with intricate gold embroidery, silk blend fabric & traditional craftsmanship. Perfect for weddings & special occasions. Ready to ship.
-  Updated: 2026-10-14T05:14:03Z
+  Updated: 2026-11-23T15:49:26Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -743,7 +743,7 @@
   - [44 - 2XL / Red](https://www.moharbyec.com/products/maroon-sequin-embroidered-lehenga-set?variant=67694904869017)
     Availability: Available
 - [Silver Grey Embroidered Bridal Lehenga Set](https://www.moharbyec.com/products/silver-grey-embroidered-lehenga-set): Elegant silver grey lehenga with intricate geometric embroidery. Perfect for weddings, receptions & festive occasions. Premium silk blend. Ready to ship from MOHAR.
-  Updated: 2026-10-14T05:14:01Z
+  Updated: 2026-11-23T12:59:15Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -819,7 +819,7 @@
   - [42 - XL](https://www.moharbyec.com/products/navy-blue-sequin-embroidered-kurta?variant=48285114433689)
     Availability: Available
 - [Olive Green Embroidered Chevron Men's Kurta](https://www.moharbyec.com/products/olive-green-embroidered-chevron-kurta): Sophisticated olive green kurta with all-over chevron embroidery. Premium men's ethnic wear perfect for weddings, festivals & special celebrations.
-  Updated: 2026-10-10T22:24:17Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -831,7 +831,7 @@
   - [42- XL](https://www.moharbyec.com/products/olive-green-embroidered-chevron-kurta?variant=67663573155993)
     Availability: Available
 - [Purple Sequin Embellished Men's Kurta](https://www.moharbyec.com/products/purple-sequin-embellished-kurta): Stunning purple sequin kurta with all-over embellishment. Glamorous men's ethnic wear perfect for weddings, sangeet, receptions & special celebrations.
-  Updated: 2026-09-01T00:55:43Z
+  Updated: 2026-11-23T07:29:08Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -945,7 +945,7 @@
   - [42 - XL / Blue](https://www.moharbyec.com/products/turquoise-blue-bridal-lehenga-with-silver-embroidery?variant=67694902050969)
     Availability: Not Available
 - [Lavender Embroidered Ball Gown with Floral Details](https://www.moharbyec.com/products/lavender-embroidered-ball-gown-with-floral-embellishments-feather-details): Stunning lavender ball gown with all-over floral embroidery, feather details & dramatic silhouette. Perfect for weddings, galas & special occasions.
-  Updated: 2026-09-01T12:08:48Z
+  Updated: 2026-11-23T07:29:10Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Gowns
   Availability: Available
@@ -959,7 +959,7 @@
   - [42 - XL](https://www.moharbyec.com/products/lavender-embroidered-ball-gown-with-floral-embellishments-feather-details?variant=48285111910553)
     Availability: Available
 - [Maroon Sequin Embroidered Bridal Lehenga Set](https://www.moharbyec.com/products/maroon-sequin-embroidered-bridal-lehenga-set-copy): Stunning maroon bridal lehenga with intricate sequin embroidery & floral embellished blouse. Perfect for weddings, receptions & special occasions. Ready to ship.
-  Updated: 2026-09-01T00:55:48Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -973,7 +973,7 @@
   - [42 - XL](https://www.moharbyec.com/products/maroon-sequin-embroidered-bridal-lehenga-set-copy?variant=48285111779481)
     Availability: Available
 - [Regal Maroon Sequin Embroidered Bridal Lehenga Set](https://www.moharbyec.com/products/regal-maroon-sequin-embroidered-bridal-lehenga-set): Exquisite maroon bridal lehenga with intricate sequin & gold embroidery. Complete set with embellished blouse & dupatta. Perfect for weddings & special occasions. Shop now!
-  Updated: 2026-10-14T04:52:34Z
+  Updated: 2026-11-23T15:45:16Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1029,7 +1029,7 @@
   - [42 - XL / White](https://www.moharbyec.com/products/ivory-gold-embroidered-bridal-lehenga-set?variant=67694899363993)
     Availability: Not Available
 - [Rose Gold Bronze Bridal Lehenga Set](https://www.moharbyec.com/products/rose-gold-bronze-embroidered-bridal-lehenga-set): Stunning rose gold & bronze bridal lehenga with heavy gold embroidery & mirror work. Complete set with embellished blouse & dupatta. Premium silk blend. Perfect for weddings!
-  Updated: 2026-10-14T05:13:24Z
+  Updated: 2026-11-23T14:25:20Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1057,7 +1057,7 @@
   - [42 - XL / Red](https://www.moharbyec.com/products/red-black-sequin-embroidered-bridal-lehenga-set?variant=67694850506905)
     Availability: Not Available
 - [Mint Green Pastel Floral Lehenga Set](https://www.moharbyec.com/products/mint-green-pastel-floral-embroidered-lehenga-set): Stunning mint green lehenga with 3D pastel floral embroidery. Pink, peach & silver roses. Complete set with blouse & peach dupatta. Perfect for weddings & celebrations!
-  Updated: 2026-11-19T14:35:05Z
+  Updated: 2026-11-28T21:51:13Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1071,7 +1071,7 @@
   - [42 - XL](https://www.moharbyec.com/products/mint-green-pastel-floral-embroidered-lehenga-set?variant=48285110042777)
     Availability: Available
 - [Mustard Yellow Silver Embroidered Anarkali Gown](https://www.moharbyec.com/products/maroon-red-heavy-embroidered-bridal-gown-copy): Stunning mustard yellow anarkali gown with intricate silver embroidery. Floor-length with full sleeves & dupatta. Perfect for mehendi, haldi, sangeet & festive occasions!
-  Updated: 2026-09-01T00:55:52Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: gowns
   Availability: Available
@@ -1099,7 +1099,7 @@
   - [42 - XL](https://www.moharbyec.com/products/mustard-yellow-silver-embroidered-anarkali-gown-copy?variant=48285109321881)
     Availability: Available
 - [Golden Yellow Silver Embroidered Lehenga Set](https://www.moharbyec.com/products/golden-yellow-silver-embroidered-lehenga-set): Stunning golden yellow lehenga with intricate silver embroidery. Complete set with sleeveless blouse & dupatta. Perfect for mehendi, haldi, sangeet & festive occasions!
-  Updated: 2026-09-01T00:55:52Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: gowns
   Availability: Available
@@ -1113,7 +1113,7 @@
   - [42 - XL](https://www.moharbyec.com/products/golden-yellow-silver-embroidered-lehenga-set?variant=48285109190809)
     Availability: Available
 - [Golden Yellow Embroidered Lehenga Choli](https://www.moharbyec.com/products/golden-yellow-embroidered-lehenga-choli): Stunning golden yellow embroidered lehenga choli with heavy pink & gold embroidery work. Perfect for weddings, sangeet, mehendi & festive celebrations. Premium bridal ethnic wear. Ready to ship. Shop now!
-  Updated: 2026-09-01T00:55:53Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga Choli
   Availability: Available
@@ -1127,7 +1127,7 @@
   - [42 - XL](https://www.moharbyec.com/products/golden-yellow-embroidered-lehenga-choli?variant=48285109059737)
     Availability: Available
 - [Light Pink Embellished Lehenga Choli](https://www.moharbyec.com/products/light-pink-embellished-lehenga-choli): Stunning rose gold lehenga with silver embellishments & dual-tone design. Features embellished corset blouse, embroidered skirt & dupatta. Perfect for beach weddings & destination events.
-  Updated: 2026-10-17T15:20:41Z
+  Updated: 2026-11-23T12:59:15Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1163,13 +1163,13 @@
   - [42 - XL](https://www.moharbyec.com/products/ivory-white-sequined-pre-stitched-saree-with-elegant-drape?variant=48285107388569)
     Availability: Not Available
 - [Black Sherwani with Brown Jacquard Design](https://www.moharbyec.com/products/black-sherwani-with-brown-jacquard-design): Elegant black sherwani with brown jacquard patterns. Handcrafted luxury Indo-Western menswear perfect for weddings, parties & celebrations. Complete 3-piece set.
-  Updated: 2026-09-01T00:55:56Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: Ekaa Couture
   Product Type: Sherwani
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/Photo_1760909103243.jpg?v=1761342592
 - [Light Peach tissue organza saree](https://www.moharbyec.com/products/light-peach-tissue-organza-saree): Stunning blush pink net saree with all-over sequin & floral embroidery. Luxurious designer saree perfect for weddings, receptions & special occasions. Premium quality.
-  Updated: 2026-09-01T11:57:24Z
+  Updated: 2026-11-23T14:35:17Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Saree
   Availability: Available
@@ -1183,7 +1183,7 @@
   - [42 - XL](https://www.moharbyec.com/products/light-peach-tissue-organza-saree?variant=48285105193113)
     Availability: Available
 - [Dark Green Embellished Saree](https://www.moharbyec.com/products/dark-green-embellished-saree-elegant-designer-wear): Sophisticated dark green saree with all-over silver embroidery. Perfect for evening weddings, cocktail parties & formal events. Elegant designer quality.
-  Updated: 2026-09-01T11:23:56Z
+  Updated: 2026-11-23T14:35:18Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Saree
   Availability: Available
@@ -1197,7 +1197,7 @@
   - [42 - XL](https://www.moharbyec.com/products/dark-green-embellished-saree-elegant-designer-wear?variant=48285104865433)
     Availability: Available
 - [Magenta Embellished Saree - Designer Floral work](https://www.moharbyec.com/products/magenta-embellished-saree-designer-floral-work): Vibrant magenta saree with intricate pink & maroon floral embroidery. Perfect for weddings, sangeet, mehendi & festive celebrations. Designer quality with gradient blouse.
-  Updated: 2026-09-01T00:55:57Z
+  Updated: 2026-11-23T14:35:18Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Saree
   Availability: Available
@@ -1241,7 +1241,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/regal-maroon-embellished-silk-saree-with-gold-embroidery?variant=48285104079001)
     Availability: Not Available
 - [Elegant Sage Green Embellished Saree](https://www.moharbyec.com/products/elegant-sage-green-embellished-saree-with-floral-embroidery): Beautiful sage green organza saree with delicate floral embroidery and red contrast blouse. Perfect for weddings, parties & festive occasions. Lightweight designer saree.
-  Updated: 2026-09-01T00:55:58Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Saree
   Availability: Available
@@ -1257,7 +1257,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/elegant-sage-green-embellished-saree-with-floral-embroidery?variant=48285103915161)
     Availability: Not Available
 - [Cream Floral Embroidered Lehenga with Cape Sleeves](https://www.moharbyec.com/products/cream-floral-embroidered-lehenga-choli-with-cape-sleeves): Romantic cream lehenga with floral embroidery & dramatic cape sleeves. Perfect for weddings, parties & festive occasions. Complete designer set with choli & dupatta.
-  Updated: 2026-09-01T00:55:59Z
+  Updated: 2026-11-29T02:29:26Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1295,7 +1295,7 @@
   - [40 - L](https://www.moharbyec.com/products/deep-purple-embroidered-satin-pre-stitched-saree?variant=48285102768281)
     Availability: Not Available
 - [Blush Pink Embroidered Pre-Stitched Saree](https://www.moharbyec.com/products/blush-pink-embroidered-organza-pre-stitched-saree): Stunning blush pink organza saree with delicate silver embroidery & sheer blouse. Pre-stitched for easy draping. Perfect for weddings & special occasions. Shop now!
-  Updated: 2026-09-01T11:34:38Z
+  Updated: 2026-11-23T14:35:19Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: PRE-STITCHED SAREE
   Availability: Available
@@ -1307,7 +1307,7 @@
   - [40 - L](https://www.moharbyec.com/products/blush-pink-embroidered-organza-pre-stitched-saree?variant=48285102571673)
     Availability: Available
 - [Champagne Silver Ombre Net Saree](https://www.moharbyec.com/products/champagne-silver-ombre-net-saree-with-heavy-embroidery): Luxurious champagne to silver ombre net saree with all-over embroidery & sequins. Perfect for brides & weddings. Premium bridal collection. Shop now!
-  Updated: 2026-09-01T12:01:13Z
+  Updated: 2026-11-23T07:29:06Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Saree
   Availability: Available
@@ -1321,7 +1321,7 @@
   - [42 - XL](https://www.moharbyec.com/products/champagne-silver-ombre-net-saree-with-heavy-embroidery?variant=48285101850777)
     Availability: Available
 - [Chartreuse Green Embroidered Anarkali Gown](https://www.moharbyec.com/products/chartreuse-green-embroidered-anarkali-gown): Stunning chartreuse green Anarkali gown with intricate silver embroidery and sheer sleeves. Perfect for weddings, sangeet & special occasions. Shop luxury Indian wear.
-  Updated: 2026-09-01T00:56:02Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Anarkali
   Availability: Available
@@ -1353,7 +1353,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/lavender-dreams-embroidered-lehenga?variant=48285100834969)
     Availability: Not Available
 - [Mauve Embroidered Lehenga](https://www.moharbyec.com/products/mauve-twilight-embroidered-lehenga): Stunning mauve-lavender lehenga with silver embroidery. Perfect for evening destination weddings, Santorini celebrations & twilight events. Sophisticated bridal wear.
-  Updated: 2026-09-01T00:56:03Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1367,7 +1367,7 @@
   - [42 - XL](https://www.moharbyec.com/products/mauve-twilight-embroidered-lehenga?variant=48285100572825)
     Availability: Available
 - [Powder Blue Embroidered Lehenga Spaghetti Strap Choli](https://www.moharbyec.com/products/powder-blue-embroidered-lehenga-with-spaghetti-strap-choli): Stunning powder blue lehenga with modern spaghetti strap choli & silver embroidery. Perfect for weddings, sangeet & festive occasions. Ready to ship!
-  Updated: 2026-09-22T18:23:03Z
+  Updated: 2026-11-28T00:55:55Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1397,7 +1397,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/soft-pink-embroidered-salwar-suit-with-sheer-dupatta?variant=48285099557017)
     Availability: Available
 - [Cream Floral Print Salwar Suit with Organza Dupatta - MOHAR](https://www.moharbyec.com/products/cream-floral-print-salwar-suit-with-organza-dupatta): Artistic cream salwar suit with hand-painted style floral prints and flowing organza dupatta. Perfect for daytime weddings and garden parties. Ready to ship.
-  Updated: 2026-10-16T15:05:53Z
+  Updated: 2026-11-23T07:29:08Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Salwar Suits
   Availability: Available
@@ -1413,7 +1413,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/cream-floral-print-salwar-suit-with-organza-dupatta?variant=48285099393177)
     Availability: Available
 - [Royal Blue Embellished Salwar Suit with Dupatta](https://www.moharbyec.com/products/mustard-yellow-floral-print-salwar-suit-with-dupatta): Regal royal blue salwar suit with hand-embroidered silver motifs and luxurious Banarasi dupatta. Perfect for destination weddings and premium occasions. Ready to ship.
-  Updated: 2026-09-01T00:56:06Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Salwar Suits
   Availability: Available
@@ -1527,7 +1527,7 @@
   - [40 - L](https://www.moharbyec.com/products/deep-plum-embellished-indo-western-crop-top-draped-skirt-set?variant=48285097459865)
     Availability: Available
 - [Navy Embellished Indo-Western Tunic & Pant Set | MOHAR](https://www.moharbyec.com/products/navy-embellished-indo-western-tunic-pant-set): Luxurious navy indo-western tunic and pant set with embellished yoke, statement tassels & asymmetric hem. Perfect for sangeet, weddings & festive celebrations.
-  Updated: 2026-10-29T18:30:41Z
+  Updated: 2026-11-25T21:23:28Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Indo Western
   Availability: Available
@@ -1651,7 +1651,7 @@
   - [46 - 3XL](https://www.moharbyec.com/products/petal-rose-sharara-set?variant=48285092249753)
     Availability: Available
 - [Rose Gold Sharara Set](https://www.moharbyec.com/products/rose-gold-sharara-set): Stunning Magenta Pink Sharara Set with intricate gold floral embroidery. Perfect for weddings, Eid, and festive celebrations. Premium quality 3-piece set, ready to ship.
-  Updated: 2026-09-01T00:56:19Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Sharara Set
   Availability: Available
@@ -1667,7 +1667,7 @@
   - [46 - 3XL](https://www.moharbyec.com/products/rose-gold-sharara-set?variant=48285091659929)
     Availability: Available
 - [Blush Pink & Ruby Red Patiala Set](https://www.moharbyec.com/products/blush-pink-ruby-red-patiala-set): Stunning Magenta Pink Sharara Set with intricate gold floral embroidery. Perfect for weddings, Eid, and festive celebrations. Premium quality 3-piece set, ready to ship.
-  Updated: 2026-09-01T11:33:04Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Sharara Set
   Availability: Available
@@ -1709,7 +1709,7 @@
   - [42 - XL](https://www.moharbyec.com/products/gold-bronze-sharara-set?variant=48285091037337)
     Availability: Not Available
 - [Royal Wine Embroidered Lehenga Choli Set](https://www.moharbyec.com/products/royal-wine-embroidered-lehenga-choli-set): Vibrant lemon yellow Haldi lehenga perfect for pre-wedding ceremonies. Exquisite traditional craftsmanship with contemporary design. Complete festive ensemble.
-  Updated: 2026-10-18T15:50:36Z
+  Updated: 2026-11-23T11:38:50Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Not Available
@@ -1723,7 +1723,7 @@
   - [42 - XL / Red](https://www.moharbyec.com/products/royal-wine-embroidered-lehenga-choli-set?variant=67694895136921)
     Availability: Not Available
 - [Royal Plum Embroidered Lehenga Set with Peach Dupatta](https://www.moharbyec.com/products/royal-plum-embroidered-lehenga-set-with-peach-dupatta): Vibrant lemon yellow Haldi lehenga perfect for pre-wedding ceremonies. Exquisite traditional craftsmanship with contemporary design. Complete festive ensemble.
-  Updated: 2026-10-14T05:12:52Z
+  Updated: 2026-11-23T14:25:20Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1735,7 +1735,7 @@
   - [42 - XL / Purple](https://www.moharbyec.com/products/royal-plum-embroidered-lehenga-set-with-peach-dupatta?variant=67694893990041)
     Availability: Available
 - [Beige Embroidered Lehenga Set with Deep Green Organza Dupatta](https://www.moharbyec.com/products/beige-embroidered-lehenga-set-with-deep-green-organza-dupatta): Vibrant lemon yellow Haldi lehenga perfect for pre-wedding ceremonies. Exquisite traditional craftsmanship with contemporary design. Complete festive ensemble.
-  Updated: 2026-10-14T04:52:08Z
+  Updated: 2026-11-23T15:41:31Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1759,7 +1759,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/rani-pink-heavy-embroidered-sharara-suit?variant=48284955017369)
     Availability: Available
 - [Elegant Pale Yellow Embroidered Sharara Suit Set](https://www.moharbyec.com/products/elegant-pale-yellow-embroidered-sharara-suit-set): Stunning Magenta Pink Sharara Set with intricate gold floral embroidery. Perfect for weddings, Eid, and festive celebrations. Premium quality 3-piece set, ready to ship.
-  Updated: 2026-09-01T00:56:25Z
+  Updated: 2026-11-23T07:29:12Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Sharara Set
   Availability: Available
@@ -1837,23 +1837,23 @@
   - [36 - S / White](https://www.moharbyec.com/products/ivory-fairytale-lehenga?variant=67694893334681)
     Availability: Not Available
 - [Peacock Sangeet Lehenga Set | Bridal Couture | MOHAR](https://www.moharbyec.com/products/peacock-sangeet-lehenga): Shop the Peacock Sangeet Lehenga Set — Halter neck corset blouse with voluminous sequin skirt & dupatta. Perfect for bridal receptions & sangeets.
-  Updated: 2026-10-14T05:32:41Z
+  Updated: 2026-11-25T21:22:41Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/IMG_20260320_194125.png?v=1774579735
   - [38 - M / Pink](https://www.moharbyec.com/products/peacock-sangeet-lehenga?variant=48285088186521)
     Availability: Not Available
   - [40 - L / Pink](https://www.moharbyec.com/products/peacock-sangeet-lehenga?variant=48285088219289)
-    Availability: Available
+    Availability: Not Available
   - [42 - XL / Pink](https://www.moharbyec.com/products/peacock-sangeet-lehenga?variant=48285088252057)
-    Availability: Available
+    Availability: Not Available
   - [44 - 2XL / Pink](https://www.moharbyec.com/products/peacock-sangeet-lehenga?variant=48285088284825)
-    Availability: Available
+    Availability: Not Available
   - [46 - 3XL / Pink](https://www.moharbyec.com/products/peacock-sangeet-lehenga?variant=49007031451801)
-    Availability: Available
+    Availability: Not Available
   - [48 - 4XL / Pink](https://www.moharbyec.com/products/peacock-sangeet-lehenga?variant=49007031484569)
-    Availability: Available
+    Availability: Not Available
 - [Chartreuse Green Embroidered Anarkali Gown](https://www.moharbyec.com/products/floral-gown): Stunning chartreuse green Anarkali gown with intricate silver embroidery and sheer sleeves. Perfect for weddings, sangeet & special occasions. Shop luxury Indian wear.
   Updated: 2026-11-11T22:48:06Z
   Vendor: MOHAR by EKAA COUTURE
@@ -1909,7 +1909,7 @@
   - [46 - 3XL](https://www.moharbyec.com/products/new-1?variant=48285087760537)
     Availability: Not Available
 - [Peacock Sangeet Lehenga Set | Bridal Couture | MOHAR](https://www.moharbyec.com/products/navy-blue-floral-print-lehenga-set-with-pink-halter-choli-red-banarasi-dupatta-copy): Shop the Peacock Sangeet Lehenga Set — Halter neck corset blouse with voluminous sequin skirt & dupatta. Perfect for bridal receptions & sangeets.
-  Updated: 2026-10-09T13:35:05Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1937,7 +1937,7 @@
   - [42 - XL](https://www.moharbyec.com/products/royal-purple-embellished-lehenga-set-copy-1?variant=48285085958297)
     Availability: Not Available
 - [Lavender Floral Lehenga](https://www.moharbyec.com/products/karina-dusty-rose-lehenga-copy): Bloom into every celebration with this enchanting Lavender Floral Print Lehenga Set — a dreamy fusion of delicate embellishment and vibrant floral artistry, crafted for the woman who brings sunshine wherever she goes. The star of this set is the breathtaking white and yellow floral print organza skirt, featuring large, painterly yellow lily motifs that cascade across the voluminous flared silhouette — light, airy, and utterly romantic. Paired with a lavender embellished bralette-style blouse adorned with intricate pearl, sequin, and floral embroidery, finished with delicate dangling pearl embellishments at the hem for a touch of ethereal glamour. The set is completed with a sheer lavender dupatta, softly scattered with embellishments and finished with a satin border — perfect for draping gracefully over the shoulder. Details Style: Lehenga Choli Set with Dupatta Colour: Lavender & White with Yellow Floral Print Fabric: Organza Skirt with Embellished Blouse Blouse: Lavender bralette-style, pearl & sequin embroidery, dangling pearl hem embellishments, spaghetti straps Skirt: Full flared organza lehenga with large yellow lily floral print Dupatta: Sheer lavender with scattered embellishments & satin border Occasion: Sangeet, Mehendi, Engagement, Wedding Guest, Festive Celebrations, Summer Wedding Care Instructions Dry clean only. Store in a breathable garment bag away from direct sunlight.
-  Updated: 2026-09-01T00:56:36Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -1979,7 +1979,7 @@
   - [42 - XL](https://www.moharbyec.com/products/pichwai-position-print-embroidered-anarkali-jacket-with-skirt-copy?variant=48285084876953)
     Availability: Not Available
 - [Chartreuse Green Embroidered Anarkali Gown](https://www.moharbyec.com/products/blush-floral-anarkali-gown-with-dupatta-gold-embellishments-copy): Stunning chartreuse green Anarkali gown with intricate silver embroidery and sheer sleeves. Perfect for weddings, sangeet & special occasions. Shop luxury Indian wear.
-  Updated: 2026-10-16T15:06:00Z
+  Updated: 2026-11-23T07:29:08Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Anarkali
   Availability: Available
@@ -2015,7 +2015,7 @@
   - [46 - 3XL](https://www.moharbyec.com/products/ivory-gold-zardozi-embroidered-anarkali-gown-with-dupatta-copy?variant=48285084549273)
     Availability: Available
 - [Bridal Ghara Embroidery Lehenga](https://www.moharbyec.com/products/dusty-rose-silk-lehenga-copy): Make a breathtaking entrance in this Bridal Ghara Embroidery Georgette Lehenga Set — a celebration of India's finest hand-embroidery traditions, reimagined for the contemporary bride.The Set Includes Choli (Blouse): Short-sleeve blouse in deep purple with a square neckline and back tie closure, densely embroidered with multicolor floral and paisley motifs in coral, pink, teal, gold, and cream thread work. Ghara Lehenga Skirt: Voluminous, full-flare georgette lehenga in a rich deep purple/wine base, completely covered in intricate multicolor thread embroidery featuring floral, botanical, and paisley patterns. Features a heavily embroidered statement border at the hem. Dupatta: Deep purple silk dupatta with dense gold and multicolor medallion embroidery in an elegant lattice pattern — perfect as a veil or shoulder drape. Fabric & CraftsmanshipCrafted in premium georgette with all-over hand-embroidered resham and zari work, this lehenga is a true heirloom piece. The rich jewel-toned palette and intricate detailing make it ideal for the bride who wants to stand out.Perfect ForBridal wear, wedding ceremonies, reception, sangeet, festive celebrations, and grand occasions.A MOHAR by EKAA COUTURE exclusive — where heritage craftsmanship meets modern luxury.
-  Updated: 2026-09-01T00:56:40Z
+  Updated: 2026-11-26T07:17:40Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2047,7 +2047,7 @@
   - [46 - 3XL](https://www.moharbyec.com/products/ivory-floral-anarkali-with-ombre-bandhani-dupatta-copy?variant=48285083074713)
     Availability: Available
 - [Chartreuse Green Embroidered Anarkali Gown](https://www.moharbyec.com/products/forest-green-banarasi-floral-gown-copy): Stunning chartreuse green Anarkali gown with intricate silver embroidery and sheer sleeves. Perfect for weddings, sangeet & special occasions. Shop luxury Indian wear.
-  Updated: 2026-10-16T15:06:00Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Anarkali
   Availability: Available
@@ -2065,7 +2065,7 @@
   - [46 - 3XL](https://www.moharbyec.com/products/forest-green-banarasi-floral-gown-copy?variant=48285082681497)
     Availability: Available
 - [Hot Pink Embroidered Lehenga Set | MOHAR Bridal Wear](https://www.moharbyec.com/products/dusty-rose-silk-lehenga-copy-1): Shop this stunning hot pink & purple lehenga set with zardozi embroidery. Perfect for bridal, sangeet & festive occasions. Ready to ship from MOHAR.
-  Updated: 2026-09-01T00:56:43Z
+  Updated: 2026-11-27T23:16:48Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2113,7 +2113,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/peach-banarasi-silk-lehenga-set-copy?variant=48285081796761)
     Availability: Available
 - [Orange Benarasi Floral Jaal Lehenga | Festive Bridal Wear | MOHAR](https://www.moharbyec.com/products/orange-benarasi-floral-jaal-lehenga): Shop this vibrant orange floral jaal lehenga with embroidered blouse & dupatta. Perfect for mehendi, haldi, sangeet & festive celebrations. Ready to ship from MOHAR.
-  Updated: 2026-10-14T04:51:06Z
+  Updated: 2026-11-23T11:27:48Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2129,7 +2129,7 @@
   - [44 - 2XL / Orange](https://www.moharbyec.com/products/orange-benarasi-floral-jaal-lehenga?variant=48285081469081)
     Availability: Available
 - [Dusty Rose Silk Embroidered Lehenga Set | Silver Zardozi Bridal Wear | MOHAR](https://www.moharbyec.com/products/dusty-rose-silk-embroidered-lehenga-set): Shop this dusty rose silk lehenga with silver zardozi embroidery, pearl blouse & embroidered dupatta. Perfect for reception, engagement & weddings. Ready to ship from MOHAR.
-  Updated: 2026-10-14T13:35:30Z
+  Updated: 2026-11-23T09:49:50Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2155,7 +2155,7 @@
   - [42 - XL](https://www.moharbyec.com/products/plum-purple-embellished-kaftan-tunic-palazzo-set-copy?variant=48285080617113)
     Availability: Available
 - [Plum Purple Embellished Kaftan & Palazzo Set | MOHAR Indo-Western](https://www.moharbyec.com/products/chocolate-brown-backless-indowestern-set-copy): Luxurious plum purple kaftan tunic & palazzo set with silver embroidery. Perfect for sangeet, weddings & festive celebrations. Sizes S-L.
-  Updated: 2026-09-01T00:56:46Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Indo Western
   Availability: Available
@@ -2169,7 +2169,7 @@
   - [42 - XL](https://www.moharbyec.com/products/chocolate-brown-backless-indowestern-set-copy?variant=48285080486041)
     Availability: Available
 - [Sage Gold Lehenga Set | Zardozi Bridal Wear | MOHAR](https://www.moharbyec.com/products/sage-gold-lehenga-set): Shop this sage gold lehenga set with zardozi embroidery, sequin kurta & embroidered dupatta. Perfect for mehendi, sangeet & weddings. Ready to ship from MOHAR.
-  Updated: 2026-10-25T21:01:49Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2191,7 +2191,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/front-view_7888c797-b8a8-40ed-840a-5cd198ccc31d.png?v=1778846845
 - [Ivory Embroidered Sherwani Set](https://www.moharbyec.com/products/midnight-navy-crystal-embellished-suit-set-copy): Bold midnight blue sherwani with all-over sequin embellishments. Perfect for modern grooms and evening celebrations. Ready to ship.
-  Updated: 2026-09-01T00:56:47Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: Ekaa Couture
   Product Type: Sherwani
   Availability: Available
@@ -2225,7 +2225,7 @@
   - [42 - XL](https://www.moharbyec.com/products/y?variant=48285079830681)
     Availability: Available
 - [Navy Blue Sequin Embroidered Men's Kurta](https://www.moharbyec.com/products/ombre-bandhini-kurta-set-copy): Stunning navy blue sequin kurta with all-over chevron pattern. Premium embroidered men's ethnic wear perfect for weddings, festivals & special occasions.
-  Updated: 2026-10-11T13:35:07Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -2263,13 +2263,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/image_5bef5d68-fd32-4fea-977e-9b4d57c21dd4.png?v=1779048838
 - [Navy Blue Sequin Embroidered Men's Kurta](https://www.moharbyec.com/products/purple-sequin-chikankari-kurta-copy): Stunning navy blue sequin kurta with all-over chevron pattern. Premium embroidered men's ethnic wear perfect for weddings, festivals & special occasions.
-  Updated: 2026-09-01T11:25:47Z
+  Updated: 2026-11-23T07:29:07Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/image_8c19fa6a-c04c-4ba4-8dfa-f82792e9c775.png?v=1779049024
 - [Navy Blue Sequin Embroidered Men's Kurta](https://www.moharbyec.com/products/saffron-butti-print-kurta-copy): Stunning navy blue sequin kurta with all-over chevron pattern. Premium embroidered men's ethnic wear perfect for weddings, festivals & special occasions.
-  Updated: 2026-09-01T00:56:49Z
+  Updated: 2026-11-23T07:29:08Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -2281,7 +2281,7 @@
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/image_b0ef2489-3f86-41b3-9165-7e37ebd16a1e.png?v=1779049370
 - [Navy Blue Sequin Embroidered Men's Kurta](https://www.moharbyec.com/products/wine-brocade-kurta-set-copy): Stunning navy blue sequin kurta with all-over chevron pattern. Premium embroidered men's ethnic wear perfect for weddings, festivals & special occasions.
-  Updated: 2026-09-01T00:56:49Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -2293,21 +2293,21 @@
   - [44 - 2XL](https://www.moharbyec.com/products/wine-brocade-kurta-set-copy?variant=48285079371929)
     Availability: Available
 - [Floral Embroidered Lehenga Set | MOHAR Bridal](https://www.moharbyec.com/products/floral-embroidered-lehenga-set): Shop the Floral Embroidered Lehenga Set by MOHAR — a 3-piece bridal ensemble featuring a hand-embroidered choli, printed lehenga, and dupatta. Perfect for weddings & festive occasions.
-  Updated: 2026-11-20T20:09:30Z
+  Updated: 2026-11-25T21:21:05Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/image_02579eed-146a-4a0a-bdea-a2d6b36377d0.png?v=1779489401
   - [36 - S / Multicolor](https://www.moharbyec.com/products/floral-embroidered-lehenga-set?variant=48285078782105)
-    Availability: Available
+    Availability: Not Available
   - [38 - M / Multicolor](https://www.moharbyec.com/products/floral-embroidered-lehenga-set?variant=48285078814873)
-    Availability: Available
+    Availability: Not Available
   - [40 - L / Multicolor](https://www.moharbyec.com/products/floral-embroidered-lehenga-set?variant=48285078847641)
-    Availability: Available
+    Availability: Not Available
   - [42 - XL / Multicolor](https://www.moharbyec.com/products/floral-embroidered-lehenga-set?variant=48285078880409)
-    Availability: Available
+    Availability: Not Available
 - [Dark Pink Embellished Lehenga Set | MOHAR Bridal](https://www.moharbyec.com/products/dark-pink-embellished-lehenga): Shop the Dark Pink Embellished Lehenga Set by MOHAR — a 3-piece bridal set with sequin mirror-work skirt, zardozi blouse & dupatta. Perfect for weddings & sangeets.
-  Updated: 2026-10-14T04:51:02Z
+  Updated: 2026-11-23T09:49:50Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2321,7 +2321,7 @@
   - [42 - XL / Pink](https://www.moharbyec.com/products/dark-pink-embellished-lehenga?variant=48284941811865)
     Availability: Available
 - [Floral Embroidered Lehenga Set | MOHAR Bridal](https://www.moharbyec.com/products/dark-pink-embellished-lehenga-copy): Shop the Floral Embroidered Lehenga Set by MOHAR — a 3-piece bridal ensemble featuring a hand-embroidered choli, printed lehenga, and dupatta. Perfect for weddings & festive occasions.
-  Updated: 2026-09-12T04:51:25Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2355,7 +2355,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0343/0852/2043/files/image_a34837f9-9919-4080-835c-dad5c0d2d914.png?v=1780847117
 - [Yellow Chikankari Kurta Set | MOHAR](https://www.moharbyec.com/products/white-ombre-sequin-kurta-copy): Shop the Yellow Chikankari Kurta Set by MOHAR — vibrant yellow kurta with gold thread embroidery and fitted white churidar. Perfect for Indian wedding guests.
-  Updated: 2026-10-16T15:06:03Z
+  Updated: 2026-11-23T07:29:09Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -2383,7 +2383,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/yellow-chikankari-kurta-set-copy?variant=48285076947097)
     Availability: Not Available
 - [Rose Gold Bronze Bridal Lehenga Set](https://www.moharbyec.com/products/rose-gold-bronze-embroidered-bridal-lehenga-set-copy): Stunning rose gold & bronze bridal lehenga with heavy gold embroidery & mirror work. Complete set with embellished blouse & dupatta. Premium silk blend. Perfect for weddings!
-  Updated: 2026-09-01T00:56:54Z
+  Updated: 2026-11-29T00:23:54Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2397,7 +2397,7 @@
   - [42 - XL](https://www.moharbyec.com/products/rose-gold-bronze-embroidered-bridal-lehenga-set-copy?variant=48285076816025)
     Availability: Available
 - [Rose Gold Bronze Bridal Lehenga Set](https://www.moharbyec.com/products/maroon-gold-bridal-lehenga-set-copy-1): Stunning rose gold & bronze bridal lehenga with heavy gold embroidery & mirror work. Complete set with embellished blouse & dupatta. Premium silk blend. Perfect for weddings!
-  Updated: 2026-09-07T16:43:51Z
+  Updated: 2026-11-27T13:06:17Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2411,7 +2411,7 @@
   - [42 - XL](https://www.moharbyec.com/products/maroon-gold-bridal-lehenga-set-copy-1?variant=48284939878553)
     Availability: Available
 - [Rose Gold Bronze Bridal Lehenga Set](https://www.moharbyec.com/products/crimson-gold-bridal-lehenga-copy): Stunning rose gold & bronze bridal lehenga with heavy gold embroidery & mirror work. Complete set with embellished blouse & dupatta. Premium silk blend. Perfect for weddings!
-  Updated: 2026-09-07T16:41:51Z
+  Updated: 2026-11-27T18:36:13Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2425,7 +2425,7 @@
   - [42 - XL](https://www.moharbyec.com/products/crimson-gold-bridal-lehenga-copy?variant=48284939747481)
     Availability: Available
 - [Rose Gold Bronze Bridal Lehenga Set](https://www.moharbyec.com/products/crimson-bridal-lehenga-set-copy): Stunning rose gold & bronze bridal lehenga with heavy gold embroidery & mirror work. Complete set with embellished blouse & dupatta. Premium silk blend. Perfect for weddings!
-  Updated: 2026-11-21T14:35:15Z
+  Updated: 2026-11-27T15:35:02Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2439,7 +2439,7 @@
   - [42 - XL](https://www.moharbyec.com/products/crimson-bridal-lehenga-set-copy?variant=48285076521113)
     Availability: Not Available
 - [Blush Sequin Lehenga Set | MOHAR Bridal](https://www.moharbyec.com/products/teal-mirror-lehenga-set-copy): Shop the Blush Sequin Lehenga Set by MOHAR — a 3-piece bridal ensemble with silver lattice net skirt, sequin blouse & sheer dupatta. Perfect for weddings.
-  Updated: 2026-09-01T00:56:56Z
+  Updated: 2026-11-23T14:35:26Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Lehenga
   Availability: Available
@@ -2485,7 +2485,7 @@
   - [42 - XL](https://www.moharbyec.com/products/pink-purple-lehenga-set-copy?variant=48285074456729)
     Availability: Available
 - [Navy Embroidered Kurta Set for Men | MOHAR](https://www.moharbyec.com/products/teal-geometric-print-kurta-copy-2): Shop this navy blue embroidered kurta set for men at MOHAR. Features tonal diamond-paisley embroidery, mandarin collar, and white pajama — ideal for festive and wedding occasions.
-  Updated: 2026-11-13T19:39:55Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -2515,7 +2515,7 @@
   - [46 - 3XL](https://www.moharbyec.com/products/jacquard-silk-kurta-set?variant=48303349334169)
     Availability: Available
 - [Magenta Banarasi Silk Kurta Set for Men | MOHAR](https://www.moharbyec.com/products/magenta-banarasi-silk-kurta-set): Shop this deep magenta Banarasi silk kurta set for men at MOHAR. Features gold zari motifs, woven neckline, forest-scene hem border, and white pajama — perfect for weddings and festive occasions.
-  Updated: 2026-10-11T17:57:34Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Not Available
@@ -2525,7 +2525,7 @@
   - [42 - XL](https://www.moharbyec.com/products/magenta-banarasi-silk-kurta-set?variant=48285073440921)
     Availability: Not Available
 - [Blush Ombre Jacquard Kurta Set | MOHAR](https://www.moharbyec.com/products/blush-ombre-jacquard-kurta-set): Shop the Blush Ombre Jacquard Kurta Set by MOHAR — a silk-blend kurta with geometric embroidery paired with a white cotton pajama. Perfect for festive occasions.
-  Updated: 2026-10-11T17:54:13Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -2535,7 +2535,7 @@
   - [44 - 2XL](https://www.moharbyec.com/products/blush-ombre-jacquard-kurta-set?variant=48285073375385)
     Availability: Available
 - [Royal Purple Banarasi Kurta Set | MOHAR](https://www.moharbyec.com/products/royal-purple-banarasi-kurta-set): Shop the Royal Purple Banarasi Kurta Set by MOHAR — knee-length silk-blend kurta with gold bootis and Banarasi border, paired with straight white pants.
-  Updated: 2026-10-11T17:42:19Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: Ekaa Couture
   Product Type: Men's Ethnic Wear
   Availability: Available
@@ -2575,7 +2575,7 @@
   - [42 - XL](https://www.moharbyec.com/products/hot-pink-banarasi-corset-set-copy?variant=48285824516249)
     Availability: Available
 - [Hot Pink Banarasi Corset Set with Wide Leg Pants | MOHAR](https://www.moharbyec.com/products/dusty-rose-sequin-palazzo-set-copy): Shop this hot pink Banarasi corset top and wide-leg pants set at MOHAR. Gold zari weave, structured boning, and necklace dupatta — perfect for sangeet and reception wear.
-  Updated: 2026-09-13T16:18:53Z
+  Updated: 2026-11-23T07:29:11Z
   Vendor: MOHAR by EKAA COUTURE
   Product Type: Indo Western
   Availability: Available
@@ -2636,23 +2636,23 @@
   Updated: 2026-11-20T23:44:13Z
   Total Products: 36
 - [Women](https://www.moharbyec.com/collections/women): Discover your perfect style at MOHAR, the top boutique for women's clothing in the USA. Explore a curated collection of trendy and timeless fashion pieces, designed to elevate your wardrobe. Shop now to experience premium quality and impeccable style.
-  Updated: 2026-11-23T00:03:32Z
-  Total Products: 1192
+  Updated: 2026-11-28T23:01:07Z
+  Total Products: 1207
 - [Lehenga Choli](https://www.moharbyec.com/collections/lehenga): Elevate your style with MOHAR's exquisite collection of Indian Lehenga Choli in the USA. Discover a fusion of tradition and contemporary trends, handcrafted to perfection. Step into the spotlight with our enchanting designs and make heads turn at every event. Shop now!
-  Updated: 2026-11-23T00:03:32Z
-  Total Products: 533
+  Updated: 2026-11-28T19:59:29Z
+  Total Products: 542
 - [Saree](https://www.moharbyec.com/collections/saree): Experience the grace and beauty of Indian Traditional Sarees at MOHAR - your ultimate destination for ethnic wear in the USA. Browse our handpicked collection of exquisite sarees, each a masterpiece of craftsmanship. Step into the world of elegance and shop now!
   Updated: 2026-11-01T23:23:46Z
   Total Products: 65
 - [Men](https://www.moharbyec.com/collections/men): Discover the epitome of style at MOHAR, the finest Indian Men's Boutique in the USA. Explore our curated collection of traditional and contemporary menswear, exuding elegance and sophistication. From classic sherwanis to modern kurta sets, find the perfect ensemble to elevate your look.
-  Updated: 2026-11-22T18:12:56Z
+  Updated: 2026-11-28T16:13:05Z
   Total Products: 194
 - [Children](https://www.moharbyec.com/collections/children)
   Updated: 2026-01-29T22:41:22Z
   Total Products: 0
 - [Anarkali / Gown](https://www.moharbyec.com/collections/anarkali-gown)
-  Updated: 2026-11-20T23:22:03Z
-  Total Products: 153
+  Updated: 2026-11-28T23:01:07Z
+  Total Products: 159
 - [](https://www.moharbyec.com/collections/): Celebrate the Year End  in the USA with MOHAR! Enjoy exclusive discounts on our captivating collection of Indian fashion and jewelry. Embrace the elegance of ethnic wear and exquisite designs. Don't miss this limited-time opportunity to elevate your style and save big.
   Updated: 2026-11-20T23:29:32Z
   Total Products: 85
@@ -2666,10 +2666,10 @@
   Updated: 2026-07-10T20:49:05Z
   Total Products: 0
 - [Ready to Ship](https://www.moharbyec.com/collections/ready-to-ship): Adorn yourself with the brilliance of Ready-to-Ship Indian Boutique Jewelry from MOHAR in the USA. Explore our curated collection, featuring exquisite designs handcrafted to perfection. Shop now and experience express delivery.
-  Updated: 2026-11-23T00:03:32Z
-  Total Products: 1098
+  Updated: 2026-11-28T23:01:07Z
+  Total Products: 1113
 - [Lehenga 2](https://www.moharbyec.com/collections/lehenga-2): Step into a world of elegance with MOHAR's Indian Boutique Lehenga collection in the USA. Discover exquisite designs and timeless craftsmanship, tailored to perfection. Elevate your style with our stunning lehengas, perfect for weddings and special occasions. Shop now!
-  Updated: 2026-11-20T23:19:08Z
+  Updated: 2026-11-25T12:05:43Z
   Total Products: 497
 - [Diwali Diya](https://www.moharbyec.com/collections/diwali-diya): We bring designer diyas for Diwali. Use these with wax tea lights or battery operated lights. Bring the festive celebration to your house!
   Updated: 2026-11-09T12:05:10Z
@@ -2684,8 +2684,8 @@
   Updated: 2026-11-23T00:05:15Z
   Total Products: 109
 - [Lehenga Ready to Ship](https://www.moharbyec.com/collections/lehenga-ready-to-ship): At MOHAR, find your dream Lehenga Ready to Ship! Explore our stunning collection of Indian dresses in the USA, crafted to perfection. Get ready to dazzle in traditional elegance with a modern twist. Don't wait – shop now and experience express delivery for your special occasions.
-  Updated: 2026-11-21T21:16:29Z
-  Total Products: 194
+  Updated: 2026-11-25T21:22:55Z
+  Total Products: 190
 - [Sherwani Ready to Ship](https://www.moharbyec.com/collections/sherwani-ready-to-ship)
   Updated: 2026-11-13T18:51:53Z
   Total Products: 64
@@ -2717,14 +2717,14 @@
   Updated: 2026-11-18T12:05:48Z
   Total Products: 31
 - [Products](https://www.moharbyec.com/collections/all)
-  Updated: 2026-11-23T00:03:32Z
-  Total Products: 1683
+  Updated: 2026-11-28T23:01:07Z
+  Total Products: 1698
 - [Women Plus Size](https://www.moharbyec.com/collections/women-plus-size)
-  Updated: 2026-11-23T00:01:36Z
-  Total Products: 126
+  Updated: 2026-11-28T22:59:51Z
+  Total Products: 128
 - [New Arrivals](https://www.moharbyec.com/collections/new-arrivals)
-  Updated: 2026-11-21T21:16:29Z
-  Total Products: 331
+  Updated: 2026-11-25T21:39:42Z
+  Total Products: 325
 - [bridal lehenga](https://www.moharbyec.com/collections/bridal-lehenga)
   Updated: 2026-10-15T10:02:22Z
   Total Products: 9
@@ -2732,13 +2732,13 @@
   Updated: 2026-11-20T23:30:54Z
   Total Products: 53
 - [Wedding Guests - Women](https://www.moharbyec.com/collections/wedding-guests-women)
-  Updated: 2026-11-21T12:05:31Z
+  Updated: 2026-11-25T12:05:43Z
   Total Products: 331
 - [Lehenga under $250](https://www.moharbyec.com/collections/lehenga-under-250)
   Updated: 2026-11-18T18:45:31Z
   Total Products: 32
 - [Sangeet - Ladies](https://www.moharbyec.com/collections/sangeet-outfits-for-guests)
-  Updated: 2026-11-21T12:05:31Z
+  Updated: 2026-11-25T12:05:43Z
   Total Products: 280
 - [Sangeet outfit for Men Guests](https://www.moharbyec.com/collections/sangeet-outfit-for-men-guests)
   Updated: 2026-07-08T21:12:51Z
@@ -2756,7 +2756,7 @@
   Updated: 2026-10-15T10:00:10Z
   Total Products: 14
 - [Men's Kurta](https://www.moharbyec.com/collections/mens-kurta)
-  Updated: 2026-11-22T18:12:56Z
+  Updated: 2026-11-28T16:13:05Z
   Total Products: 85
 - [Sherwani](https://www.moharbyec.com/collections/sherwani)
   Updated: 2026-11-13T18:49:18Z
@@ -2765,14 +2765,14 @@
   Updated: 2026-10-15T10:00:23Z
   Total Products: 10
 - [Salwaar / Sharara](https://www.moharbyec.com/collections/anarkali-gown-copy)
-  Updated: 2026-11-21T12:05:31Z
+  Updated: 2026-11-25T12:05:43Z
   Total Products: 217
 - [sharara](https://www.moharbyec.com/collections/sharara)
-  Updated: 2026-11-21T12:05:31Z
+  Updated: 2026-11-25T12:05:43Z
   Total Products: 108
 - [Ceremony - Ladies](https://www.moharbyec.com/collections/ceremony-ladies)
-  Updated: 2026-11-23T00:03:32Z
-  Total Products: 338
+  Updated: 2026-11-28T19:59:29Z
+  Total Products: 347
 - [Reception- Ladies](https://www.moharbyec.com/collections/reception-ladies)
   Updated: 2026-11-20T23:30:54Z
   Total Products: 236
@@ -2780,7 +2780,7 @@
   Updated: 2026-11-20T23:44:48Z
   Total Products: 1
 - [Guest Lehenga](https://www.moharbyec.com/collections/guest-lehenga)
-  Updated: 2026-11-20T23:16:41Z
+  Updated: 2026-11-25T12:05:43Z
   Total Products: 455
 - [Haldi](https://www.moharbyec.com/collections/haldi)
   Updated: 2026-11-20T23:12:34Z
