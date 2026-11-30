@@ -6,7 +6,7 @@
 - Timezone: Africa/Casablanca
 - Created At: 2026-06-20T20:18:48Z
 - Contact Email: gelnext1@gmail.com
-- Updated At: 2026-11-23T00:53:22.377Z
+- Updated At: 2026-11-30T01:01:13.227Z
 
 ## Products
 
@@ -440,104 +440,104 @@
     Availability: Available
     Price: 20 000,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup)
-  Updated: 2026-09-20T22:37:43Z
+  Updated: 2026-11-29T17:06:42Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_14-12-2025_19150_www.prada.com.jpg?v=1789943858
   - [37](https://gelnext.click/products/prada-cup?variant=52385217806618)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup?variant=52385217839386)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup?variant=52385217872154)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup?variant=52385217904922)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup?variant=52385217937690)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup?variant=52385217970458)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup?variant=52385218003226)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup?variant=52385218035994)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup?variant=52385218068762)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup-1)
-  Updated: 2026-09-20T22:36:46Z
+  Updated: 2026-11-29T17:05:56Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_14-12-2025_19216_www.prada.com.jpg?v=1789943805
   - [37](https://gelnext.click/products/prada-cup-1?variant=52385224982810)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup-1?variant=52385225015578)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup-1?variant=52385225048346)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup-1?variant=52385225081114)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup-1?variant=52385225113882)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup-1?variant=52385225146650)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup-1?variant=52385225179418)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup-1?variant=52385225212186)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup-1?variant=52385225244954)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup-2)
-  Updated: 2026-09-21T10:42:15Z
+  Updated: 2026-11-29T17:08:09Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_14-12-2025_191652_www.prada.com.jpg?v=1789944037
   - [37](https://gelnext.click/products/prada-cup-2?variant=52385229963546)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup-2?variant=52385229996314)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup-2?variant=52385230029082)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup-2?variant=52385230061850)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup-2?variant=52385230094618)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup-2?variant=52385230127386)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup-2?variant=52385230160154)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup-2?variant=52385230192922)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup-2?variant=52385230225690)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
 - [New balance 530](https://gelnext.click/products/new-balance-530)
   Updated: 2026-09-30T20:47:56Z
   Vendor: GelNext
@@ -2402,71 +2402,38 @@
     Availability: Available
     Price: 28 000,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup-3)
-  Updated: 2026-09-19T12:33:45Z
+  Updated: 2026-11-29T17:21:13Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_19-9-2026_23313_www.prada.com.jpg?v=1789778005
+  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_29-11-2026_181713_www.prada.com.jpg?v=1795972731
   - [37](https://gelnext.click/products/prada-cup-3?variant=52910411317530)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup-3?variant=52910411350298)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup-3?variant=52910411383066)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup-3?variant=52910411415834)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup-3?variant=52910411448602)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup-3?variant=52910411481370)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup-3?variant=52910411514138)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup-3?variant=52910411546906)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup-3?variant=52910411579674)
     Availability: Available
-    Price: 55 000,00 FCFA XAF
-- [Prada cup - GelNext](https://gelnext.click/products/prada-cup-4): - GelNext
-  Updated: 2026-09-26T00:42:38Z
-  Vendor: GelNext
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_19-9-2026_2321_www.prada.com.jpg?v=1790383341
-  - [37](https://gelnext.click/products/prada-cup-4?variant=52910411874586)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [38](https://gelnext.click/products/prada-cup-4?variant=52910411907354)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [39](https://gelnext.click/products/prada-cup-4?variant=52910411940122)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [40](https://gelnext.click/products/prada-cup-4?variant=52910411972890)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [41](https://gelnext.click/products/prada-cup-4?variant=52910412005658)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [42](https://gelnext.click/products/prada-cup-4?variant=52910412038426)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [43](https://gelnext.click/products/prada-cup-4?variant=52910412071194)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [44](https://gelnext.click/products/prada-cup-4?variant=52910412103962)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
-  - [45](https://gelnext.click/products/prada-cup-4?variant=52910412136730)
-    Availability: Available
-    Price: 55 000,00 FCFA XAF
+    Price: 30 000,00 FCFA XAF
 - [Dior B30](https://gelnext.click/products/dior-b30)
   Updated: 2026-09-23T21:18:08Z
   Vendor: GelNext
@@ -2698,39 +2665,6 @@
   - [45](https://gelnext.click/products/new-balance-531?variant=52938212081946)
     Availability: Available
     Price: 12 000,00 FCFA XAF
-- [Air Jordan 1 Low x Travis Scott](https://gelnext.click/products/air-jordan-1-low-x-travis-scott)
-  Updated: 2026-11-12T13:04:51Z
-  Vendor: GelNext
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_14-10-2026_19325_www.nike.com.jpg?v=1791997527
-  - [37](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785420570)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [38](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785453338)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [39](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785486106)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [40](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785518874)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [41](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785551642)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [42](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785584410)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [43](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785617178)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [44](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785649946)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
-  - [45](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785682714)
-    Availability: Available
-    Price: 16 000,00 FCFA XAF
 
 ## Collections
 
@@ -2744,7 +2678,7 @@
   Updated: 2026-09-28T11:19:59Z
   Total Products: 4
 - [Prada cup Trinity](https://gelnext.click/collections/prada-cup): - GelNext
-  Updated: 2026-09-23T19:20:07Z
+  Updated: 2026-11-29T17:21:13Z
   Total Products: 5
 - [Birkenstock boston](https://gelnext.click/collections/birkenstock-boston): - GelNext
   Updated: 2026-10-30T11:19:18Z
@@ -2786,7 +2720,7 @@
   Updated: 2026-09-23T19:13:54Z
   Total Products: 4
 - [Air Jordan](https://gelnext.click/collections/jordan): - GelNext
-  Updated: 2026-11-13T12:23:15Z
+  Updated: 2026-11-26T12:23:53Z
   Total Products: 1
 
 ## Store Pages
