@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-07-21T05:22:02Z
 - Contact Email: ascorenutra@gmail.com
-- Updated At: 2026-11-22T00:21:12.845Z
+- Updated At: 2026-11-30T00:26:07.247Z
 
 ## Products
 
@@ -165,6 +165,12 @@
     Author: Manan Mehta
   - [KSM-66 Ashwagandha Benefits: What Makes This Form Different](https://allovedaai.com/blogs/alloveda-ai/ksm-66-ashwagandha-benefits)
     Updated: 2026-11-04T13:13:41Z
+    Author: Manan Mehta
+  - [What Are Anti-Inflammatory Supplements? Complete Guide](https://allovedaai.com/blogs/alloveda-ai/what-are-anti-inflammatory-supplements): What Are Anti-Inflammatory Supplements? Complete Guide
+    Updated: 2026-11-25T06:47:17Z
+    Author: Manan Mehta
+  - [Ayurveda and Modern : How They Work Together](https://allovedaai.com/blogs/alloveda-ai/ayurveda-and-modern-): Ayurveda and Modern : How They Work Together
+    Updated: 2026-11-25T06:58:44Z
     Author: Manan Mehta
 
 ## Store Pages
