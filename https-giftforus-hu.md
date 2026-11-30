@@ -6,7 +6,7 @@
 - Timezone: Europe/Vienna
 - Created At: 2025-03-06T08:40:55Z
 - Contact Email: info@myprintpix.hu
-- Updated At: 2026-11-22T00:59:19.009Z
+- Updated At: 2026-11-30T01:01:32.114Z
 
 ## Products
 
@@ -369,7 +369,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/68774c761ec91.webp?v=1752648882
     Price: 9990,00 Ft HUF
 - [Bakelit - személyre szabott ajndékok pároknak](https://giftforus.hu/products/bakelit-szemelyre-szabott-ajndekok-paroknak): Van egy dal, ami csak rólunk szól... és most már örökre látható is. 🎶❤️ A Bakelit egy egyedi, romantikus poszter, amely tökéletes Valentin-napi vagy évfordulós ajándék szerelmeseknek. A design egy bakelit lemezt formáz, ahol a lemez közepén a közös fotótok kap helyet, a kedvenc dalotok vagy saját dalszövegetek pedig spirál alakban öleli körbe azt. 🎵 Mitől lesz igazán személyes? Megadhatod a számotokra fontos dalszöveget – lehet ismert dal, vagy akár a saját történetetekből írt sorok A saját fotótokat elhelyezzük a lemez közepén – ott, ahol a szív dobban A háttér stílusát is kiválaszthatod 💘 Tökéletes ajándék: Valentin-napra meglepetésként Évfordulóra, amikor újra felidéznétek az első közös dalt Esküvőre vagy eljegyzésre egy emlékezetes meglepetésként Vagy csak úgy – mert a szeretet nem igényel külön alkalmat 🕒 1 munkanapos gyártás – gyorsan, gondoskodással🎨 Teljesen személyre szabható háttér, dalszöveg, kép📞 Kiemelt ügyfélszolgálat, ha segítség kell a tervezéshez✅ 100% elégedettségi garancia A ti dalotok, a ti pillanatotok – most már látható formában is örökre megmarad.Ajándékozz szívből, ritmusra, szerelemmel.
-  Updated: 2026-10-24T18:35:53Z
+  Updated: 2026-11-29T20:34:39Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -1057,7 +1057,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/6943d78339cfb.webp?v=1766053771
     Price: 7990,00 Ft HUF
 - [Holdfázisok - személyre szabott ajándékok](https://giftforus.hu/products/holdfazisok-szemelyre-szabott-ajandekok): Egy csillag született, de a Hold volt a tanúja. 🌙👶 A Holdfázisok egy különleges, érzelmekkel teli poszter, amely megmutatja, hogyan nézett ki a Hold a gyermeked születésének éjszakáján – pontosan azon a helyen, abban a pillanatban. Sőt, még a szülők Holdfázisa is megjeleníthető, így igazán személyes és különleges csillagképes emlék születik belőle. 🌕 Mit adhatsz meg hozzá? A gyermek születési dátumát és helyszínét, hogy elkészítsük az akkor égi Hold képét A szülők (anya és apa) születési dátumát és helyszínét, így az ő Holdjuk is megjelenik a poszteren Kiválasztható a gyermekek száma – így akár több testvér holdképe is szerepelhet a képen Kérhetsz idézetet vagy személyes üzenetet is, amit a poszter alján elhelyezünk Választhatsz többféle design közül – éjjeli égbolt, akvarell, minimalista stílus vagy éppen mesevilág hangulatban 🎁 Ajándéknak tökéletes: Újszülött érkezésekor Keresztelőre, névadóra Anyák napjára vagy apák napjára, ha igazán megható emléket szeretnél adni Gyerekszobába dekorációnak, hogy a Hold mindig emlékeztessen arra az éjszakára 🕒 1 munkanapos gyártás – gyors és precíz🌙 Valós holdfázis ábrázolás a megadott dátum és hely szerint👨👩👧👦 Szülők és gyerekek holdja egy képen, választható designban📞 Kiemelt ügyfélszolgálat✅ 100% elégedettségi garancia Ahogy a Hold is vigyázott rájuk – most ti is megőrizhetitek ezt az égi pillanatot.Készíts egy örök emléket, ami a születés fényét hordozza magában.
-  Updated: 2025-08-21T23:57:59Z
+  Updated: 2026-11-29T09:19:47Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -1235,7 +1235,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/687775894e148.webp?v=1752667397
     Price: 7990,00 Ft HUF
 - [Szerelmünk csillagai - személyre szabott ajándékok pároknak](https://giftforus.hu/products/szerelmunk-csillagai-szemelyre-szabott-ajandekok-paroknak): Egy pillanat, amikor a csillagok is értetek ragyogtak. ✨💑 A Szerelmünk Csillagai egy lenyűgöző, személyre szabható poszter, amely megmutatja, hogyan álltak a csillagok azon a napon és azon a helyen, amikor számotokra minden megváltozott. Legyen az első randi, az eljegyzés, az esküvő vagy a nászút, ez a poszter örökre megőrzi azt az égi pillanatot, amit csak ti értetek igazán. 🌌 Mit tudsz megadni hozzá? Egy dátumot, ami számotokra különleges (pl. első találkozás, eljegyzés napja) Egy pontos helyszínt, ahol ez történt Egy saját fotót, amit a csillagkép mellé vagy alá helyezünk el Egy idézetet vagy személyes üzenetet, amit te írsz meg, vagy választhatsz az oldal előre beállított szövegei közül is A megadott adatok alapján megjelenítjük az akkori égbolt csillagképét – ahogy akkor látszott. Ezzel a poszterrel nemcsak emléket adsz, hanem egy olyan ajándékot, ami túlmutat a földi dolgokon. 🎁 Tökéletes ajándék: Valentin-napra vagy évfordulóra Esküvői vagy eljegyzési meglepetésként Nászajándékba barátoknak Vagy saját magatoknak, mert vannak pillanatok, amiket érdemes örökre megőrizni 🕒 1 munkanapos gyártás – gyors, precíz kivitelezés🌠 Valódi csillagállás, az adott hely és idő szerint📸 Saját fotóval és személyes szöveggel kiegészítve📞 Kiemelt ügyfélszolgálat✅ 100% elégedettségi garancia Mert a ti történeteteket az ég is írta.Őrizd meg azt az éjszakát, amikor a csillagok is veletek voltak – örökre a falon.
-  Updated: 2026-03-17T16:03:39Z
+  Updated: 2026-11-27T18:16:34Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -2641,19 +2641,19 @@
 ## Collections
 
 - [Ajándékok nőknek](https://giftforus.hu/collections/ajandekok-noknek): Alkoss egyedi fényképes ajándékokat online, egyszerűen, gyorsan. Ajándékötletek édesanyáknak, barátnőnek, barátoknak, vagy lánytestvérnek. Ajándékok születésnapra, évfordulóra, karácsonyra, nőnapra, velantin napra, anyák napajára.
-  Updated: 2026-10-29T11:36:07Z
+  Updated: 2026-11-28T12:57:40Z
   Total Products: 29
 - [Ajándékok férfiaknak](https://giftforus.hu/collections/ajandekok-ferfiaknak): Alkoss egyedi fényképes ajándékokat online, egyszerűen, gyorsan. Ajándékötletek édeapáknak, nagypapának,férfiaknak, barátoknak, vagy testvérnek. Ajándékok születésnapra, névnapra, ballagásra, évfordulóra, karácsonyra.
   Updated: 2026-11-11T12:42:17Z
   Total Products: 25
 - [Csaladnak](https://giftforus.hu/collections/csaladnak)
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-11-23T12:45:48Z
   Total Products: 23
 - [Párok](https://giftforus.hu/collections/parok)
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-11-28T12:57:40Z
   Total Products: 35
 - [Gyermekeknek](https://giftforus.hu/collections/gyermekeknek)
-  Updated: 2026-10-14T11:58:00Z
+  Updated: 2026-11-28T12:57:40Z
   Total Products: 16
 - [Barátoknak](https://giftforus.hu/collections/baratoknak)
   Updated: 2026-11-11T12:42:17Z
@@ -2665,22 +2665,22 @@
   Updated: 2026-11-11T12:42:17Z
   Total Products: 4
 - [Újdonságok](https://giftforus.hu/collections/ujdonsagok)
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-11-28T12:57:40Z
   Total Products: 23
 - [Szezonális](https://giftforus.hu/collections/szezonalis)
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-11-28T12:57:40Z
   Total Products: 8
 - [Képek - fotókollázsok](https://giftforus.hu/collections/kepek-fotokollazsok): Alkoss egyedi fotókollázsokat a család minden tagja számára.
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-11-29T12:46:38Z
   Total Products: 54
 - [Anyák napja](https://giftforus.hu/collections/anyak-napja): Egyedi, megszemélyesített ajándékok Anyák napjára.
   Updated: 2026-10-11T11:36:23Z
   Total Products: 28
 - [Apák napja](https://giftforus.hu/collections/apak-napja): Egyedi ajándékötletek Apák napjára. Kényelmes online felület, különleges megoldások, a siker garantált.
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-11-29T12:46:38Z
   Total Products: 14
 - [Szülőknek, nagyszülőknek](https://giftforus.hu/collections/szuloknek-nagyszuloknek): Egyedi ajándékok szülőknek, nagyszülőknek.
-  Updated: 2026-10-29T11:36:07Z
+  Updated: 2026-11-29T12:46:38Z
   Total Products: 16
 - [Születésnap](https://giftforus.hu/collections/szuletesnapi-ajandekotletek)
   Updated: 2026-10-25T11:32:09Z
@@ -2689,10 +2689,10 @@
   Updated: 2026-09-23T11:38:35Z
   Total Products: 4
 - [Csillagok varázsa](https://giftforus.hu/collections/asztrologia-kedveloknek): Alkoss egyedi csillagtérképeket vagy holdfázisokat a legfontosabb eseményekről. Kiváló ajándéknak is.
-  Updated: 2026-09-18T11:38:40Z
+  Updated: 2026-11-29T12:46:38Z
   Total Products: 9
 - [Karácsony](https://giftforus.hu/collections/karacsony): Egyedi fényképes ajándékötletek karácsonyra a család minden tagja számára
-  Updated: 2025-12-11T12:55:47Z
+  Updated: 2026-11-23T12:45:48Z
   Total Products: 7
 
 ## Blogs
