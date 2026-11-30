@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2016-08-27T01:53:23Z
 - Contact Email: admin@thewifeycollection.ca
-- Updated At: 2026-11-23T00:19:30.918Z
+- Updated At: 2026-11-30T00:20:30.283Z
 
 he Wifey Collection is a Canadian luxury modest fashion brand. We handcraft abayas, kaftans, gowns, cloaks, and outerwear in Canada. Our pieces are made to order, modest in silhouette, and designed for the woman who dresses with intention and grace.
 
@@ -343,6 +343,18 @@ he Wifey Collection is a Canadian luxury modest fashion brand. We handcraft abay
     Updated: 2026-11-21T09:00:51Z
     Author: The Wifey Collection
     Tags: chic modesty, embrace modest dressing, fashion, modern modesty, modest fashion, modest fashion styles, modesty, timeless
+  - [Eloquence Unraveled: Navigating Modern Modest Fashion with Finesse](https://thewifeycollection.ca/blogs/news/eloquence-unraveled-navigating-modern-modest-fashion-with-finesse): Eloquence Unraveled: Navigating Modern Modest Fashion with Finesse
+    Updated: 2026-11-24T09:00:23Z
+    Author: The Wifey Collection
+    Tags: chic modest wear, contemporary modesty, curated modest outfits, fashion, modest, modest attire, modest fashion trends, style
+  - [Time-Honored Artistry: A Return to the Foundations of Modest Dressing](https://thewifeycollection.ca/blogs/news/time-honored-artistry-a-return-to-the-foundations-of-modest-dressing): Time-Honored Artistry: A Return to the Foundations of Modest Dressing
+    Updated: 2026-11-26T09:00:52Z
+    Author: The Wifey Collection
+    Tags: classic modest styles, elegant modest outfits, fashion, modest, modest dressing, modest fashion, style, traditional attire
+  - [Enduring Artistry: The Lasting Allure of Canadian Craft in Fashion](https://thewifeycollection.ca/blogs/news/enduring-artistry-the-lasting-allure-of-canadian-craft-in-fashion): Enduring Artistry: The Lasting Allure of Canadian Craft in Fashion
+    Updated: 2026-11-28T09:00:48Z
+    Author: The Wifey Collection
+    Tags: artisan apparel, canadian fashion, contemporary modest fashion, craft, fashion, modest, sustainable style, timeless fashion craftsmanship
 
 ## Store Pages
 
