@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2023-03-01T03:47:21Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T00:20:23.718Z
+- Updated At: 2026-11-30T00:18:42.727Z
 
 ## Products
 
 - [LIVE Zip Hoodie](https://livetheband.com/products/live-zip-hoodie): Limited Sizes Left LIVE graphics on the front and back Unisex Zip-Up Hoodie in Black
-  Updated: 2026-11-20T06:00:15Z
+  Updated: 2026-11-27T19:21:12Z
   Vendor: +LIVE+
   Product Type: Outerwear
   Availability: Available
@@ -44,7 +44,7 @@
     Availability: Not Available
     Price: $22.75 USD
 - [Sand Logo Tee](https://livetheband.com/products/sand-tee): Live graphic on the front Unisex tee in Sand 100% cotton
-  Updated: 2026-11-20T06:00:14Z
+  Updated: 2026-11-28T21:59:35Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -65,7 +65,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Red Logo Long Sleeve](https://livetheband.com/products/red-logo-long-sleeve): LIVE graphics on the front and sleeve Unisex Long sleeve in Red
-  Updated: 2026-11-20T06:00:12Z
+  Updated: 2026-11-22T21:09:32Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -93,14 +93,14 @@
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/6.png?v=1771279148
   Price: $22.75 USD
 - [Metal Keychain](https://livetheband.com/products/metal-keychain): Blue LIVE Keychain with silver accents
-  Updated: 2026-11-20T06:00:12Z
+  Updated: 2026-11-29T21:54:25Z
   Vendor: +LIVE+
   Product Type: Keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/5.png?v=1743776717
   Price: $7.80 USD
 - [Cream Betta Fish Tee](https://livetheband.com/products/cream-betta-fish-tee): Betta fish design on a cream tee 100% cotton tee Unisex
-  Updated: 2026-11-20T06:00:23Z
+  Updated: 2026-11-28T00:55:37Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -124,7 +124,7 @@
     Availability: Not Available
     Price: $22.75 USD
 - [Black Snake Zip Hoodie](https://livetheband.com/products/black-snake-zip-hoodie): LIVE logo on the front LIVE graphic and rattlesnake on the back Rattlesnake design on both sleeves Full-Zip Hooded Sweatshirt Unisex
-  Updated: 2026-11-20T18:54:22Z
+  Updated: 2026-11-28T20:20:06Z
   Vendor: +LIVE+
   Product Type: Hoodie
   Availability: Available
@@ -133,7 +133,7 @@
     Availability: Available
     Price: $42.25 USD
   - [M](https://livetheband.com/products/black-snake-zip-hoodie?variant=50554611433793)
-    Availability: Available
+    Availability: Not Available
     Price: $42.25 USD
   - [L](https://livetheband.com/products/black-snake-zip-hoodie?variant=50554611466561)
     Availability: Available
@@ -148,7 +148,7 @@
     Availability: Available
     Price: $42.25 USD
 - [Royal Snake Tee](https://livetheband.com/products/royal-snake-tee): LIVE rattlesnake design on the front and back 100% cotton tee in royal Unisex
-  Updated: 2026-11-20T06:00:18Z
+  Updated: 2026-11-28T04:54:15Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -172,35 +172,28 @@
     Availability: Not Available
     Price: $22.75 USD
 - [Black Birds Patch Hat](https://livetheband.com/products/black-birds-patch-hat): Custom LIVE patch embroidered on the front Mesh back hat in black Structured, six-panel, mid-profile Permacurv® visor Snapback closure
-  Updated: 2026-11-20T16:25:07Z
+  Updated: 2026-11-27T17:10:46Z
   Vendor: +LIVE+
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/BlackBirdsPatchHat.png?v=1771279273
   Price: $22.75 USD
-- [Olive Logo Dad Hat](https://livetheband.com/products/olive-logo-dad-hat): LIVE embroidery graphic on the front 100% cotton bio-washed chino twill hat in olive Unstructured, six-panel, low-profile Self-fabric tri-glide buckle closure - antique brass
-  Updated: 2026-11-20T06:00:19Z
-  Vendor: +LIVE+
-  Product Type: Hat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/OliveLogoDadHat.png?v=1771279287
-  Price: $19.50 USD
 - [Rattlesnake Bandana](https://livetheband.com/products/rattlesnake-bandana): Blue and Black LIVE bandana with rattlesnake graphic 22x22"
-  Updated: 2026-11-20T06:00:19Z
+  Updated: 2026-11-28T04:54:17Z
   Vendor: +LIVE+
   Product Type: Bandana
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/RattlesnakeBandana.png?v=1750878452
   Price: $16.25 USD
 - [Higher Better Deeper Tote](https://livetheband.com/products/higher-better-deeper-tote): Live graphic on the front in black and orange 100% cotton canvas tote 22" self-fabric handles 14 1/2"W x 15 1/2"H
-  Updated: 2026-11-20T06:00:20Z
+  Updated: 2026-11-27T21:10:23Z
   Vendor: +LIVE+
   Product Type: Tote Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/HigherBetterDeeperTote.png?v=1771279477
   Price: $13.00 USD
 - [Rattlesnake Blanket | Official LIVE Merchandise Store](https://livetheband.com/products/rattlesnake-blanket): Woven blanket with rattlesnake design in orange and denim blue Fabrication: Cotton 50x60"
-  Updated: 2026-11-21T13:16:46Z
+  Updated: 2026-11-29T15:43:25Z
   Vendor: +LIVE+
   Product Type: Blanket
   Availability: Available
@@ -213,36 +206,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/LIVETurntable.png?v=1751903964
   Price: $350.00 USD
-- [The Distance to Here Special Edition Double Vinyl | Official LIVE Merch Store](https://livetheband.com/products/the-distance-to-here-special-edition-double-vinyl): Back in print on vinyl for the first time in years, this exclusive 2LP release is pressed on opaque, 2-color Apple Red and Orange vinyl. This version has a bonus 5 song Acoustic Session recorded live in Brussels, Belgium, April 2000.
-  Updated: 2026-11-21T19:34:55Z
-  Vendor: +LIVE+
-  Product Type: Vinyl
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/LIVEVinyl1_3550c866-4c73-49a6-9031-594eecf1a498.png?v=1753806125
-  Price: $25.99 USD
 - [The Distance to Here Turntable Slipmat | Official LIVE Merch Store](https://livetheband.com/products/the-distance-to-here-turntable-slipmat): Showcasing artwork from the iconic The Distance to Here album 12" – fits all standard turntables Vivid, high-resolution print of The Distance to Here album artwork
-  Updated: 2026-11-20T16:25:07Z
+  Updated: 2026-11-28T04:54:16Z
   Vendor: +LIVE+
   Product Type: Slipmat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/SlipmatonTurntable.png?v=1754412136
   Price: $13.00 USD
-- [The Distance to Here Special Edition Double Vinyl | Official LIVE Merch Store](https://livetheband.com/products/throwing-copper-double-vinyl-25th-anniversary-edition): Back in print on vinyl for the first time in years, this exclusive 2LP release is pressed on opaque, 2-color Apple Red and Orange vinyl. This version has a bonus 5 song Acoustic Session recorded live in Brussels, Belgium, April 2000.
-  Updated: 2026-11-21T20:32:45Z
-  Vendor: +LIVE+
-  Product Type: Vinyl
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/LIVETCVinyl.png?v=1755808806
-  Price: $22.74 USD
-- [The Distance to Here Special Edition Double Vinyl | Official LIVE Merch Store](https://livetheband.com/products/mental-jewelry-vinyl): Back in print on vinyl for the first time in years, this exclusive 2LP release is pressed on opaque, 2-color Apple Red and Orange vinyl. This version has a bonus 5 song Acoustic Session recorded live in Brussels, Belgium, April 2000.
-  Updated: 2026-11-21T19:34:56Z
-  Vendor: +LIVE+
-  Product Type: Vinyl
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/LIVEMJVinyl.png?v=1755809090
-  Price: $19.49 USD
 - [Black Koi Fish Tee](https://livetheband.com/products/black-koi-fish-tee-copy): Koi fish design on the front 100% cotton tee Unisex
-  Updated: 2026-11-20T06:00:24Z
+  Updated: 2026-11-29T21:27:07Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -263,10 +235,10 @@
     Availability: Not Available
     Price: $22.75 USD
   - [3XL](https://livetheband.com/products/black-koi-fish-tee-copy?variant=50858111828289)
-    Availability: Available
+    Availability: Not Available
     Price: $22.75 USD
 - [Rollin Thunder Tee - Green](https://livetheband.com/products/rollin-thunder-tee-green): Rollin Thunder graphic on the front 100% cotton tee in Green Unisex
-  Updated: 2026-11-20T06:00:24Z
+  Updated: 2026-11-29T16:34:15Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -290,7 +262,7 @@
     Availability: Not Available
     Price: $22.75 USD
 - [Waves Tee](https://livetheband.com/products/waves-tee): Waves graphic on the front 100% cotton tee in Navy Unisex
-  Updated: 2026-11-20T16:28:16Z
+  Updated: 2026-11-28T20:20:17Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -311,10 +283,10 @@
     Availability: Available
     Price: $22.75 USD
   - [3XL](https://livetheband.com/products/waves-tee?variant=51362219721025)
-    Availability: Available
+    Availability: Not Available
     Price: $22.75 USD
 - [Birds Tee](https://livetheband.com/products/bird-tee): Bird graphic on the front 100% cotton tee in Grey Unisex
-  Updated: 2026-11-20T17:00:50Z
+  Updated: 2026-11-29T21:54:22Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -338,7 +310,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Moon Zip Hoodie](https://livetheband.com/products/moon-zip-hoodie): LIVE logo on the front chest LIVE graphic and moon phases on the back Full-Zip Hooded Sweatshirt Unisex
-  Updated: 2026-11-20T18:55:38Z
+  Updated: 2026-11-28T05:34:35Z
   Vendor: +LIVE+
   Product Type: Hoodie
   Availability: Available
@@ -362,28 +334,28 @@
     Availability: Available
     Price: $48.75 USD
 - [LIVE Logo Beanie](https://livetheband.com/products/live-logo-beanie): Heather Charcoal beanie with LIVE logo embroidered on the front
-  Updated: 2026-11-20T17:22:58Z
+  Updated: 2026-11-29T22:11:46Z
   Vendor: +LIVE+
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/Tour-Beanie-New.png?v=1771279623
   Price: $19.50 USD
 - [Logo Corduroy Hat](https://livetheband.com/products/logo-corduroy-hat): LIVE embroidery graphic on the front 100% cotton corduroy in a muted blue Flat peak, adjustable metal clasp fastener, and tonal under-peak lining Mid-weight, unstructured six-panel cap
-  Updated: 2026-11-20T17:22:56Z
+  Updated: 2026-11-26T04:22:00Z
   Vendor: +LIVE+
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/Tour-Cord-Hat.png?v=1771279630
   Price: $26.00 USD
 - [Rollin' Thunder Koozie](https://livetheband.com/products/rollin-thunder-koozie): Thunder graphic with LIVE logo printed on both sides Black koozie
-  Updated: 2026-11-21T19:34:56Z
+  Updated: 2026-11-29T15:43:25Z
   Vendor: +LIVE+
   Product Type: Koozie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/6452/2817/files/NewKoozie.png?v=1771279638
   Price: $3.25 USD
 - [Rollin Thunder Tour Tee](https://livetheband.com/products/rollin-thunder-tour-tee): Rollin Thunder graphic on the front Tour cities on the back 100% cotton tee in Black Unisex
-  Updated: 2026-11-20T17:00:57Z
+  Updated: 2026-11-28T01:54:57Z
   Vendor: +LIVE+
   Product Type: T-Shirt
   Availability: Available
@@ -410,58 +382,58 @@
 ## Collections
 
 - [Home page](https://livetheband.com/collections/frontpage)
-  Updated: 2026-11-20T06:00:17Z
+  Updated: 2026-11-28T12:13:03Z
   Total Products: 3
 - [Apparel](https://livetheband.com/collections/apparel)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 24
 - [Accessories](https://livetheband.com/collections/accessories)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-28T12:13:03Z
   Total Products: 14
 - [New Arrivals](https://livetheband.com/collections/new-arrivals)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 8
 - [Memorial Day ](https://livetheband.com/collections/memorial-day-)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 40
 - [Unity Tour](https://livetheband.com/collections/summer-unity-tour)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 12
 - [All](https://livetheband.com/collections/all)
-  Updated: 2026-11-21T12:08:22Z
-  Total Products: 27
+  Updated: 2026-11-29T12:10:38Z
+  Total Products: 25
 - [The Distance to Here](https://livetheband.com/collections/the-distance-to-here)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-28T12:13:03Z
   Total Products: 6
 - [Outerwear](https://livetheband.com/collections/outerwear)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 6
 - [Music](https://livetheband.com/collections/music)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-28T12:13:03Z
   Total Products: 3
 - [Stocking Stuffers](https://livetheband.com/collections/stocking-stuffers)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-28T12:13:03Z
   Total Products: 9
 - [$10 Bin](https://livetheband.com/collections/10-bin)
-  Updated: 2026-11-20T06:00:15Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 6
 - [$20 Bin](https://livetheband.com/collections/20-bin)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-28T12:13:03Z
   Total Products: 10
 - [$30 Bin](https://livetheband.com/collections/30-bin)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-28T12:13:03Z
   Total Products: 8
 - [EG All Products - DO NOT EDIT](https://livetheband.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu’elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 43
 - [Best Sellers](https://livetheband.com/collections/best-sellers)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 15
 - [T-Shirts](https://livetheband.com/collections/t-shirts)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 19
 - [Black Friday](https://livetheband.com/collections/black-friday)
-  Updated: 2026-11-21T12:08:22Z
+  Updated: 2026-11-29T12:10:38Z
   Total Products: 27
 
 ## Store Pages
