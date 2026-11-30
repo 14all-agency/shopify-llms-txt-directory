@@ -6,7 +6,7 @@
 - Timezone: Asia/Phnom_Penh
 - Created At: 2025-12-30T03:37:42Z
 - Contact Email: franceajluxe@gmail.com
-- Updated At: 2026-11-23T00:33:21.572Z
+- Updated At: 2026-11-30T00:35:01.192Z
 
 ## Products
 
@@ -513,13 +513,38 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/d0e01c13-2232-4b73-9b9c-f20281c14d8a_trans.jpg?v=1790135032
     Price: 34,99 € EUR
-- [Lampe de Projection Noël & Halloween — 6 à 8 Objectifs Plafond | AJ Euro](https://ajeuro.com/products/lampe-projection-plafond-noel-halloween-objectifs-interchangeables): Projecteur de plafond festif avec 6 objectifs Noël ou 8 objectifs Halloween. Décoration intérieure instantanée, livré en boîte kraft. Livré en France.
-  Updated: 2026-09-26T13:47:17Z
+- [Negative-ion Hair Straightener And Curler Dual-purpose Flat Iron](https://ajeuro.com/products/negative-ion-hair-straightener-and-curler-dual-purpose-flat-iron): Product information: Target Audience: General consumers Specifications: Upgraded model in black, upgraded model in pink, upgraded model in purple, standard model in gold Material: ABS Dimensions: 15–20 cm Packing list: Straightening comb*1 Product Image:
+  Updated: 2026-11-27T20:44:48Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/bf3abe4f-32e6-4b0c-9ac9-be4303c72fa1.jpg?v=1790387233
-  Price: 24,99 € EUR
+  Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/9d4a74ec-1ea8-4c7d-9287-c6992ae79698_trans.jpg?v=1795769081
+  - [Upgraded Black](https://ajeuro.com/products/negative-ion-hair-straightener-and-curler-dual-purpose-flat-iron?variant=51033855328448)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/bc94d2e0-ec11-4281-b7b1-427afbd94f31_trans.jpg?v=1795769081
+    Price: 24,00 € EUR
+  - [Upgraded Pink](https://ajeuro.com/products/negative-ion-hair-straightener-and-curler-dual-purpose-flat-iron?variant=51033855361216)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/269ab090-8917-403d-8840-588699871619_trans.jpg?v=1795769081
+    Price: 24,00 € EUR
+  - [Upgraded Purple](https://ajeuro.com/products/negative-ion-hair-straightener-and-curler-dual-purpose-flat-iron?variant=51033855393984)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/3fc0e347-1669-4c4f-a830-7bdbe1ac7dcb_trans.jpg?v=1795769081
+    Price: 24,00 € EUR
+- [Household Electric Ice Cream Maker](https://ajeuro.com/products/household-electric-ice-cream-maker): Product information: Power Supply: AC Power Color: Peach, Light Blue Safety Features: Overheat Protection Rated Power: 15W Function: Ice Cream Making Rated Voltage: 220V/110V Rated Frequency: 50Hz Capacity: 500ml Packing list: 1*Ice Cream Maker Product Image:
+  Updated: 2026-11-28T16:13:26Z
+  Vendor: Company of Animals
+  Product Type: Electronics, Mobile communication and ac
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/62154e29-475e-4dd8-af01-4f432092cec0.jpg?v=1795839201
+  - [Light Blue / US](https://ajeuro.com/products/household-electric-ice-cream-maker?variant=51043812802752)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/a4b48ddd-2f5e-4da2-acfd-b89b40ff8875.jpg?v=1795839201
+    Price: 54,99 € EUR
+  - [Peach / US](https://ajeuro.com/products/household-electric-ice-cream-maker?variant=51043812835520)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/1cea4aff-f147-4d00-a081-7dff0bb9d02e.jpg?v=1795839201
+    Price: 54,99 € EUR
 
 ## Collections
 
@@ -577,7 +602,7 @@
 ## Policies
 
 - [Privacy Policy](https://ajeuro.com/policies/privacy-policy)
-  Updated: 2026-10-30T21:48:57Z
+  Updated: 2026-11-25T21:30:10Z
 
 ## Optional
 
