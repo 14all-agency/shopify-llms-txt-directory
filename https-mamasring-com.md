@@ -43,7 +43,7 @@ The website includes an interactive jewelry builder that helps customers preview
 - Contact Email: emeloul@aol.com
 - Contact Phone: (800)709-9445
 - Address: Central Diamond Center, 818 South Central Expressway, Suite 1 Richardson, Texas 75080, USA
-- Updated At: 2026-11-22T00:34:26.757Z
+- Updated At: 2026-11-30T00:33:01.601Z
 
 # Mama’s Ring
 
@@ -806,7 +806,7 @@ The website includes interactive customization tools that allow customers to pre
 ## Collections
 
 - [Ring](https://mamasring.com/collections/ring)
-  Updated: 2026-10-29T08:24:57Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 79
 - [Mothers Pendents](https://mamasring.com/collections/mothers-pendants)
   Updated: 2026-10-15T11:20:07Z
@@ -827,7 +827,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-06-06T10:57:49Z
   Total Products: 7
 - [All Products New](https://mamasring.com/collections/all-products-new)
-  Updated: 2026-11-21T12:14:10Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 6009
 - [Necklace](https://mamasring.com/collections/necklace)
   Updated: 2026-10-28T06:11:04Z
@@ -845,7 +845,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-14T11:20:16Z
   Total Products: 20
 - [Rings](https://mamasring.com/collections/rings-1)
-  Updated: 2026-10-29T08:24:57Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 79
 - [Earrings](https://mamasring.com/collections/earrings2)
   Updated: 2026-09-21T11:13:35Z
@@ -857,7 +857,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:09Z
   Total Products: 9
 - [Mother Birthstone Jewelry](https://mamasring.com/collections/mothers-jwelery)
-  Updated: 2026-10-22T11:17:12Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 23
 - [Gemstone Jewelry](https://mamasring.com/collections/gemstone-jewelry)
   Updated: 2026-10-14T11:20:16Z
@@ -869,7 +869,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-21T11:13:35Z
   Total Products: 27
 - [Mothers Rings](https://mamasring.com/collections/mothers-rings)
-  Updated: 2026-10-22T11:17:12Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 21
 - [Mothers Necklaces](https://mamasring.com/collections/mothers-necklaces)
   Updated: 2026-10-15T11:20:07Z
@@ -923,22 +923,22 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-05-08T22:07:50Z
   Total Products: 1
 - [Mothers Day ](https://mamasring.com/collections/mothers-day-)
-  Updated: 2026-10-29T08:38:02Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 451
 - [All Products](https://mamasring.com/collections/all-products)
-  Updated: 2026-11-21T12:14:10Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 209
 - [No Returns](https://mamasring.com/collections/no-returns)
   Updated: 2026-10-22T11:17:12Z
   Total Products: 4174
 - [Personalized Family Jewelry](https://mamasring.com/collections/personalized-family-jewelry)
-  Updated: 2026-10-28T06:11:04Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 20
 - [New Christmas ](https://mamasring.com/collections/new-christmas-)
-  Updated: 2026-10-29T08:38:02Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 205
 - [Birthstone Products](https://mamasring.com/collections/birthstone-products)
-  Updated: 2026-10-29T08:24:57Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 33
 - [Round Cut  Product Collection](https://mamasring.com/collections/round-stones-product-collection)
   Updated: 2026-09-01T03:19:37Z
@@ -962,7 +962,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-11-21T12:14:10Z
   Total Products: 18
 - [$10 Off  Collection](https://mamasring.com/collections/mothers-day--2026)
-  Updated: 2026-10-29T08:24:57Z
+  Updated: 2026-11-22T12:12:55Z
   Total Products: 63
 - [20% Off  Collection](https://mamasring.com/collections/20-off-collection)
   Updated: 2026-11-21T12:14:10Z
