@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2024-07-16T06:16:58Z
 - Contact Email: support-eu@mowrator.com
-- Updated At: 2026-11-22T00:33:27.141Z
+- Updated At: 2026-11-30T00:31:00.394Z
 
 ## Products
 
@@ -25,14 +25,14 @@
     Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/4WD_3.jpg?v=1781282509
     Price: €4,399.00 EUR
 - [56V 12Ah LiFePO4 Battery | Up to 3000m² Per Charge](https://eu.mowrator.com/products/12ah-56v-battery-for-mowrator-s1): Mowrator's long-lasting battery for the remote control lawn mower offers a reliable power source that can last up to 10 years. With durable construction and efficient performance, this battery ensures consistent and extended operation for a hassle-free mowing experience.
-  Updated: 2026-11-12T11:59:16Z
+  Updated: 2026-11-25T13:23:24Z
   Vendor: MOWRATOR
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/848d54e497c60fcde373939472b2e8e5_ccfb1470-de04-479c-a879-ccb5ad66de34.png?v=1721112518
+  Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/12Ah_-_1.png?v=1795612987
   Price: €720.00 EUR
 - [Auto Dumping Bag For Mowrator S1 Remote Control Electric Lawn Mower](https://eu.mowrator.com/products/auto-dumping-bag-for-mowrator-s1-rc-electric-lawn-mower): The auto-dumping bag for S1 remote control lawn mower - a convenient solution for hassle-free grass disposal. Simply activate the remote control feature to effortlessly empty the bag without manual effort. Enjoy a seamless mowing experience with this innovative accessory.
-  Updated: 2026-11-12T12:08:29Z
+  Updated: 2026-11-23T03:06:05Z
   Vendor: MOWRATOR
   Product Type: 
   Availability: Available
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/20241108-101638.webp?v=1736502298
   Price: €69.99 EUR
 - [Mowrator High Lift Mowing Blade 3pcs](https://eu.mowrator.com/products/high-lift-mowing-blade-3-pcs): Estimated Time of Delivery: In Stock, 3-7 days delivery Mowrator 53 cm High Lift Mowing Blade For Mowrator Lawn Mower The innovative sunken blade design provides excellent suction for the efficient collection of grass clippings, particularly in wet conditions. Proficient in cutting and collecting wet grass to prevent clogging. 53 cm cutting width, high mowing efficiency. Made of high-quality 40MnB material, it is highly durable. Customer Support Backed by Mowrator's renowned customer service team for any queries or assistance. Specifications Material: 40MnB Size: 510 x 56 x 20mm Net Weight: 480g Set Quantity: 3pcs Compatible Model: Mowrator S1 Series Thickness: 2.5mm
-  Updated: 2026-11-12T11:55:12Z
+  Updated: 2026-11-24T03:51:39Z
   Vendor: MOWRATOR
   Product Type: 
   Availability: Available
@@ -60,7 +60,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/1716008046526-ckt_7d4c6b95-10fb-45e2-94da-2714e70d16cb.png?v=1721112518
   Price: €419.00 EUR
 - [18Ah 56V LiFePO4 Long Lasting Battery For Mowrator S1 Lawn Mower](https://eu.mowrator.com/products/18ah-56v-lifepo4-battery-for-mowrator-s1): Mowrator's long-lasting battery for the remote control lawn mower offers a reliable power source that can last up to 10 years. With durable construction and efficient performance, this battery ensures consistent and extended operation for a hassle-free mowing experience.
-  Updated: 2026-11-12T11:58:55Z
+  Updated: 2026-11-28T09:06:01Z
   Vendor: MOWRATOR
   Product Type: 
   Availability: Available
@@ -74,7 +74,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/warranty.webp?v=1784120133
   Price: €409.00 EUR
 - [Mowrator Neck Strap](https://eu.mowrator.com/products/neck-strap): Estimated Time of Delivery: In Stock, 3-7 days delivery Mowrator Neck Strap High-Quality Lanyard: Premium materials ensure durability and longevity, with an adjustable length and padded design for a snug, comfortable fit. Convenient Installation: User-friendly twist-lock mechanism allows for quick attachment and detachment. Anti-Slip Interior: Designed with an anti-slip surface to prevent the remote control from sliding or shifting during use. Secure Clip Design: High-quality clip minimizes the risk of accidental drops, keeping the remote control in place. Specifications Material: PU+fiber cloth Size: 610 x 30 x 5.5mm Net Weight: 60g Set Quantity: 1pc Compatible Model: Mowrator S1 Remote Controller
-  Updated: 2026-11-12T11:58:34Z
+  Updated: 2026-11-24T03:51:43Z
   Vendor: MOWRATOR
   Product Type: 
   Availability: Available
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/save_as_2024-05-28T08_23_06.323Z_ce2e8437-40df-428f-aa33-d01bca287a4d.png?v=1721112517
   Price: €69.00 EUR
 - [Mowrator Pipe Connector](https://eu.mowrator.com/products/mowrator-pipe-connector): Estimated Time of Delivery: In Stock, 3-7 days delivery Mowrator Pipe Connector Durable and Reliable: High-quality materials withstand prolonged water flushing and pressure. Secure Connection: Precisely designed for a tight fit, preventing leaks and seepage. Easy Installation: Simple, quick setup requires no specialized tools. Great Functionality: Effectively removes debris and dirt from the -cutting machine, ensuring optimal cleaning. Specifications Material: ABS Size: Φ41*62mm Net Weight: 19g Set Quantity: 1pc Compatible Model: Mowrator S1 Series
-  Updated: 2026-07-17T09:27:07Z
+  Updated: 2026-11-23T07:43:55Z
   Vendor: MOWRATOR
   Product Type: 
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/418-2.webp?v=1755497783
   Price: €5,333.00 EUR
 - [Pair of Wide Wheels | For 85% Slope](https://eu.mowrator.com/products/2-pairs-of-wide-wheels): Pair of Mowrator S1 Lawn Mower Wide Wheels Wide Wheels (Optional Upgrade): Slope Capability: Capable of tackling slopes up to 85% Upgrade to the wide wheel kit for enhanced traction and stability on slopes or uneven terrain. The increased footprint and aggressive tread pattern provide superior grip, preventing wheel spin and slippage. These wider wheels also disperse the machine's weight more effectively, further reducing turf damage. Take on challenging mowing conditions with confidence knowing your mower can handle them while still delivering a flawless cut. Specification Name Wide Wheels Material: PU Size: Φ250*100mm Net Weight: 2.8kg Set Quantity: 1 Pair (2 PCS) Compatible Model: 4WD
-  Updated: 2026-11-12T11:47:34Z
+  Updated: 2026-11-26T17:13:16Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -158,21 +158,21 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/Self-sharpeningMowingBlade.webp?v=1730283072
   Price: €81.99 EUR
 - [Mowrator Self-sharpening High Lift Mowing Blade 3pcs](https://eu.mowrator.com/products/mowrator-21-inches-self-sharpening-high-lift-mowing-blade-3pcs): Estimated Time of Delivery: In Stock, 3-7 days delivery Mowrator Self-Sharpening High Lift Blade For Mowrator Lawn Mower Combine the advantages of a self-sharpening blade and high lift blade: Self-Sharpening Technology: The innovative design with a special protective covering keeps the blade sharp, minimizing the need for frequent sharpening. Tough Protective Coating: Special covering enhances blade durability and longevity. High Lift Design: This design provides superior suction for effective grass clipping collection, especially in wet conditions. Durable Construction: Constructed from high-quality, corrosion-resistant 40MnB steel, it enhances the blade's durability and longevity. Easy Installation: Seamlessly integrates with Mowrator S1 models, allowing for quick and straightforward replacement. Customer Support Backed by Mowrator's renowned customer service team for any queries or assistance. Specifications Material: 40MnB + wear-resistant coating Size: 510 x 56 x 20mm Net Weight: 1.44kg Set Quantity: 3pcs Compatible Model: Mowrator S1 Series Thickness: 2.5mm
-  Updated: 2026-11-12T11:50:53Z
+  Updated: 2026-11-24T03:51:44Z
   Vendor: MOWRATOR
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/2x.jpg?v=1735538427
   Price: €124.00 EUR
 - [Mowrator Snow Plow Kit – Fits Only S1 4WD](https://eu.mowrator.com/products/mowrator-snow-plow-kit): Note: The snow plow kit is compatible only with the Mowrator S1 4WD model.
-  Updated: 2026-11-06T09:15:22Z
+  Updated: 2026-11-27T08:15:48Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/Mowrator-S1-2WD-snow-plow_3.png?v=1792073836
+  Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/SNP_d8acb7d7-c1e1-4c25-9685-22f46ca179b9_1.webp?v=1795593835
   - [Snow Plow Kit](https://eu.mowrator.com/products/mowrator-snow-plow-kit?variant=67720261402723)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/Mowrator-S1-2WD-snow-plow_3.png?v=1792073836
+    Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/SNP_d8acb7d7-c1e1-4c25-9685-22f46ca179b9_1.webp?v=1795593835
     Price: €715.00 EUR
   - [Snow Plow Kit + 2 Pairs 4WD Standard Tires](https://eu.mowrator.com/products/mowrator-snow-plow-kit?variant=67720261435491)
     Availability: Available
@@ -193,7 +193,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/4WD_5.png?v=1781282842
   Price: €5,465.00 EUR
 - [Mowrator Trailer Hitch Kit](https://eu.mowrator.com/products/mowrator-trailer-hitch-kit): Download the User Manual Here Mowrator Trailer Hitch Kit Mowrator Upgrade- Transform your Mowrator into a time-saving powerhouse Universal Fit Multi-Purpose Towing- Fits 99% lawn/garden trailers with 320-480mm height adjustment, haul carts, trailers, sprayers, and more Secure Clamps- The clamps grip 30-52mm bars firmly, with soft rubber pads to prevent scratching of the machine All-Weather Steel- Rust-resistant steel that withstands harsh weather Install-Friendly- No drilling required, easy to assemble and disassemble Key Towing Specifications Precision Tested Performance S1 4WD 55kg Towing Force on hard flat surfaces with counterweight configuration 45kg Towing Force on hard flat surfaces in standard configuration S1 2WD 40kg Towing Force on hard flat surfaces with counterweight configuration 30kg Towing Force on hard flat surfaces in standard configuration Proven Capability Tows 1.8-tonne wheeled vehicles (cars/equipment trailers) Installation Guide-Video
-  Updated: 2026-11-12T12:09:08Z
+  Updated: 2026-11-29T17:26:47Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -270,7 +270,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/412-3.webp?v=1755496568
   Price: €4,783.00 EUR
 - [Shipping Protection](https://eu.mowrator.com/products/shipping-protection): Add xCotton Shipping Protection at checkout to protect your package against damage, loss and theft. Visit sp.xcottons.com/parcel#/more to learn more.
-  Updated: 2026-11-14T18:15:56Z
+  Updated: 2026-11-29T17:26:48Z
   Vendor: xcotton
   Product Type: shipping-protection
   Availability: Available
@@ -426,7 +426,7 @@
     Availability: Available
     Price: €19.22 EUR
 - [Mowrator Grip Holder for Remote Button](https://eu.mowrator.com/products/mowrator-grip-holder-for-remote-button): Note: 1. Grip holder for remote button is compatible with both left and right sides.2. Remote control is NOT included in the package. Engineered to eliminate continuous button-pressing strain, the Grip Holder converts finger force into natural palm pressure through its pad. Crafted with Eco-PVC and stainless steel, it reduces finger stress by 90% during 2-hour operations—no more aching joints. The soft silicone contact layer conforms to your controller’s buttons, preventing scratches and pressure damage. Fixed to RC surfaces with screw-fastened threaded holes, this grip holder offers instant left/right hand transfer without any tools. Specifications Material PVC, stainless steel, &silicone Dimension 98.8*67.5*25.0mm Weight 29.8g (incl. mounting screws) Installation Guide-Video
-  Updated: 2026-11-14T18:15:56Z
+  Updated: 2026-11-24T03:51:53Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -461,7 +461,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/4WD_10.jpg?v=1781515930
   Price: €4,849.00 EUR
 - [Mowrator S1 4WD Leaf & Lawn Extreme Slope Bundle – 119% (50°) + 4 Free Standard Tires](https://eu.mowrator.com/products/mowrator-s1-remote-control-lawn-mower-4wd-100-extreme-slope-bundle): Mowrator S1, a Battery-Powered Remote-Control Lawn Mower tailored for Big Yards & Slopes, which delivers all-season lawn care: mowing, collecting, leaf vacuuming, snow removal, land clearing and towing. It easily handles challenging terrains such as 100% steep slopes, lawn dips and obstacles.
-  Updated: 2026-10-18T15:21:51Z
+  Updated: 2026-11-27T17:00:36Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -475,7 +475,7 @@
     Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/4WD_-_1_1a34f57b-9a40-4f0a-9639-f6ee7d6d921f.jpg?v=1787242670
     Price: €5,567.00 EUR
 - [Pair of Grip Tread Tires｜For 119% (50°) Slope](https://eu.mowrator.com/products/pair-of-deformable-tires-for-119-50-slope): Grip Tread Tires (Optional Upgrade): Slope Capability: Capable of tackling slopes up to 119% Deep, Narrow Tread Design: Maximizes ground contact and friction for enhanced traction and stability on uneven or sloped terrain. Adaptive Tire Deformation: Soft tires flex to terrain contours, increasing tread contact and significantly boosting grip by maximizing friction. Optimized Climbing Performance with Tire and Drive Configurations: The S1 2WD model combined with added Metel Hubcaps and Grip Tread Tires climbs slopes up to 45%. Upgrading to S1 4WD with Grip Tread Tires raises slope capability to an impressive 119% (50°). Spend less time worrying about terrain challenges—tackle steep hills and rough landscapes effortlessly, expanding your mowing reach with confidence. Compare Standard Wheels Wide Wheels Grip Tread Tires - Included by default - Optional traction-boosting upgrade - Optional traction-boosting upgrade - For Slope ≤75% - For Slope ≤85% - For Slope ≤119% Specifications Material: PU Size: Φ240*100mm Net Weight: 3kg Set Quantity: 2pcs Compatible Model: Mowrator S1 Series
-  Updated: 2026-10-18T15:21:51Z
+  Updated: 2026-11-24T03:51:47Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -489,7 +489,7 @@
     Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/1_3e3b7a19-7b66-446b-aa0f-002a155435a3.webp?v=1759222011
     Price: €610.00 EUR
 - [Mowrator Mulching Blade 3pcs |  Vacuum Leaves & Mow](https://eu.mowrator.com/products/mowrator-53-cm-mulching-blade-3pcs-leaf-grass-mulching): Mowrator Mulching Blade– Smart Cutting, Lasting Performance Dual-Stage Shredding Tech: Unique high-low blade design enables double shredding for finer cuts and superior leaf suction． Enhanced Power Efficiency: Engineered for low power consumption, it maximizes suction while ensuring longer battery life. Premium Durability: Made from corrosion-resistant 40MnB steel, delivering outstanding strength and extended blade life． Easy Installation: Perfectly compatible with Mowrator S1 models for fast, hassle-free blade replacement． Customer Support Backed by Mowrator's renowned customer service team for any queries or assistance. Specifications Material: 40MnB Size: 508 x 56.5 x 27.5mm Net Weight: 2kg Set Quantity: 3pcs Compatible Model: Mowrator S1 Series Thickness: 3mm
-  Updated: 2026-11-12T11:46:42Z
+  Updated: 2026-11-25T14:17:47Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -517,7 +517,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/bundle.webp?v=1755516252
   Price: €479.00 EUR
 - [Mowrator S1 4WD12Ah Winter Prep Bundle](https://eu.mowrator.com/products/mowrator-s1-4wd-12ah-indoor-mow-snow-bundle-snow-plow-mowfun-fpv-kit): Mowrator S1 4WD meticulously designed to handle even the most demanding lawns effortlessly. The Mowrator S1's all-wheel drive can handle slopes up to 75% (37°), making it the perfect choice for conquering challenging terrain. Winter-ready: Convert your mower to a snow blower. Snow plow Kit: Safe and effortless snow removal. MOWFUN FPV: No sun, no icy winds. Conquer Every Season.
-  Updated: 2026-11-20T02:23:39Z
+  Updated: 2026-11-28T05:34:16Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -559,7 +559,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/4WD-AS.webp?v=1779212195
   Price: €6,303.00 EUR
 - [Mowrator S1 Leaf & Lawn 4WD 18Ah 119%(50°) Extreme Slope with Leaf Shredding Vacuum](https://eu.mowrator.com/products/mowrator-s1-remote-control-lawn-mower-4wd-18ah-100-45-extreme-slope-with-leaf-shredding-vacuum-bundle): Mowrator S1, a Battery-Powered Remote-Control Lawn Mower tailored for Big Yards & Slopes, which delivers all-season lawn care: mowing, collecting, leaf vacuuming, snow removal, land clearing and towing. It easily handles challenging terrains such as 100% steep slopes, lawn dips and obstacles.
-  Updated: 2026-11-20T02:21:31Z
+  Updated: 2026-11-23T11:54:30Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -573,7 +573,7 @@
   Image: https://cdn.shopify.com/s/files/1/0590/6622/0643/files/4WD_4.png?v=1781282841
   Price: €4,865.00 EUR
 - [Mowrator S1 Leaf & Lawn 2WD 45% Slope Remote Control Lawn Mower with Leaf Shredding Vacuum](https://eu.mowrator.com/products/mowrator-s1-2wd-45-slope-remote-control-lawn-mower-with-leaf-shredding-vacuum): 53cm deck, 1985W Peak Cutting Power for Dense Grass & Leaves 45% Slope, Covers 2,000m² Per Hour Runtime Up to 2.25h with 18Ah Battery / 1.5h with 12Ah Battery 4.5–11.6cm Adjustable Cutting Height 4-in-1: Mulch, Bag, Discharge + NEW Leaf Shredding Vacuum
-  Updated: 2026-11-04T17:56:36Z
+  Updated: 2026-11-24T01:24:30Z
   Vendor: Mowrator EU
   Product Type: 
   Availability: Available
@@ -663,31 +663,31 @@
   Updated: 2026-11-20T02:22:56Z
   Total Products: 12
 - [AVADA - Best Sellers](https://eu.mowrator.com/collections/avada-best-sellers)
-  Updated: 2026-11-20T02:23:40Z
+  Updated: 2026-11-27T17:34:02Z
   Total Products: 81
 - [S-Series| Remote Control Lawn Mower](https://eu.mowrator.com/collections/m-serious): Remote Control Lawn Mower Series——Experience the unparalleled power and convenience of the Handheld Remote Control Lawn Mower. Embrace a new era of effortless mowing, precision, and connectivity. Discover the limitless possibilities of a beautifully manicured lawn without the constraints of traditional mowing methods. Embrace innovation today and redefine your lawn care routine.
-  Updated: 2026-11-20T02:23:40Z
+  Updated: 2026-11-27T17:34:02Z
   Total Products: 35
 - [All-Season Land Accessories](https://eu.mowrator.com/collections/accessories): Mowrator S1遥控割草机的配件
-  Updated: 2026-11-20T10:19:44Z
+  Updated: 2026-11-27T12:15:59Z
   Total Products: 36
 - [10% OFF Add-ons](https://eu.mowrator.com/collections/10-off-add-ons)
   Updated: 2026-11-12T12:08:30Z
   Total Products: 2
 - [S1 Bundle](https://eu.mowrator.com/collections/s1-bundle): Mowrator S1, the world's first 5-in-1 battery-powered remote control lawn mower with the powerful Beast™ Powertrain System, can effortlessly conquer steep slopes up to 100% (45°) and handles challenging terrains with ease. Designed for tough, thick, and high grass, it delivers gasoline mower-level cutting power.
-  Updated: 2026-11-20T02:23:40Z
+  Updated: 2026-11-27T17:34:02Z
   Total Products: 38
 - [Remote Control Lawn Mower](https://eu.mowrator.com/collections/remote-control-lawn-mower)
-  Updated: 2026-11-20T02:21:49Z
+  Updated: 2026-11-24T12:15:48Z
   Total Products: 7
 - [Scenario Bundle](https://eu.mowrator.com/collections/scenario-bundle): Meet Mowrator — the multifunctional RC Beast™ lawn mower that adapts with specialized attachments to tackle all your outdoor (and indoor) tasks year-round. Whether it’s mowing grass, hauling trailers, vacuuming leaves, clearing snow, or even indoor trimming, Mowrator handles it all with ease. Ditch the hassle and switch to Mowrator. Save time, save money, and save your back.
-  Updated: 2026-11-20T02:23:40Z
+  Updated: 2026-11-27T17:34:02Z
   Total Products: 16
 - [All-Season Bundle](https://eu.mowrator.com/collections/all-season-bundle-1)
   Updated: 2026-11-03T02:30:41Z
   Total Products: 5
 - [Terrain Bundle](https://eu.mowrator.com/collections/terrain-bundle): Mowrator S1, the world's first 5-in-1 battery-powered remote control lawn mower with the powerful Beast™ Powertrain System, can effortlessly conquer steep slopes up to 100% (45°) and handles challenging terrains with ease. Designed for tough, thick, and high grass, it delivers gasoline mower-level cutting power.
-  Updated: 2026-11-20T02:21:32Z
+  Updated: 2026-11-24T12:15:48Z
   Total Products: 9
 - [Beast LeafVac](https://eu.mowrator.com/collections/beast-leafvac)
   Updated: 2026-11-16T20:42:52Z
@@ -696,16 +696,16 @@
   Updated: 2026-11-20T02:21:32Z
   Total Products: 7
 - [Snow Removal Bundle](https://eu.mowrator.com/collections/snow-removal-bundle)
-  Updated: 2026-11-20T02:23:40Z
+  Updated: 2026-11-27T17:34:02Z
   Total Products: 4
 - [Remote Control Slope Mowers](https://eu.mowrator.com/collections/remote-control-slope-mowers)
-  Updated: 2026-11-20T02:23:40Z
+  Updated: 2026-11-27T17:34:02Z
   Total Products: 42
 - [Mowrator S1](https://eu.mowrator.com/collections/mowrator-s1)
-  Updated: 2026-11-20T02:21:49Z
+  Updated: 2026-11-24T12:15:48Z
   Total Products: 5
 - [Accessories](https://eu.mowrator.com/collections/accessories-1)
-  Updated: 2026-11-15T12:14:26Z
+  Updated: 2026-11-27T12:15:59Z
   Total Products: 32
 
 ## Blogs
