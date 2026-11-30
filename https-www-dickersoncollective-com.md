@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-05-06T18:06:04Z
 - Contact Email: bonitainteriors@yahoo.com
-- Updated At: 2026-11-22T01:11:58.308Z
+- Updated At: 2026-11-30T00:58:17.403Z
 
 ## Products
 
@@ -1736,7 +1736,7 @@
   Updated: 2026-11-13T12:08:39Z
   Total Products: 286
 - [Vases](https://www.dickersoncollective.com/collections/vases): Shop Vases at Dickerson Collective.
-  Updated: 2026-11-13T12:08:39Z
+  Updated: 2026-11-23T12:06:22Z
   Total Products: 305
 - [Vessels](https://www.dickersoncollective.com/collections/vessels): Shop Vessels at Dickerson Collective.
   Updated: 2026-10-12T03:14:07Z
@@ -1751,7 +1751,7 @@
   Updated: 2026-07-30T00:07:58Z
   Total Products: 0
 - [Decorative Objects](https://www.dickersoncollective.com/collections/decorative-objects): Shop Decorative Objects at Dickerson Collective.
-  Updated: 2026-10-17T17:23:42Z
+  Updated: 2026-11-24T00:12:14Z
   Total Products: 63
 - [Sculptural Objects](https://www.dickersoncollective.com/collections/sculptural-objects): Shop Sculptural Objects at Dickerson Collective.
   Updated: 2026-07-30T00:08:58Z
@@ -1862,7 +1862,7 @@
   Updated: 2026-07-30T00:08:15Z
   Total Products: 0
 - [Brass](https://www.dickersoncollective.com/collections/brass): Shop Brass at Dickerson Collective.
-  Updated: 2026-10-29T18:32:50Z
+  Updated: 2026-11-23T12:06:22Z
   Total Products: 121
 - [Bronze](https://www.dickersoncollective.com/collections/bronze): Shop Bronze at Dickerson Collective.
   Updated: 2026-10-12T03:09:43Z
@@ -1952,7 +1952,7 @@
   Updated: 2026-07-30T00:07:40Z
   Total Products: 0
 - [Art](https://www.dickersoncollective.com/collections/art): Explore original paintings, mixed media, sculpture and artwork by Angela Dickerson at Dickerson Collective in Los Angeles. Shop online or visit by appointment.
-  Updated: 2026-11-21T21:41:05Z
+  Updated: 2026-11-24T00:12:14Z
   Total Products: 320
 - [Angela Dickerson](https://www.dickersoncollective.com/collections/angela-dickerson): Discover original abstract and mixed-media artwork by Angela Dickerson. Featured in Presumed Innocent, Emily Henderson interiors, and Houzz.
   Updated: 2026-11-21T21:41:05Z
@@ -2000,7 +2000,7 @@
   Updated: 2026-10-09T03:15:37Z
   Total Products: 3
 - [Sculpture](https://www.dickersoncollective.com/collections/sculpture): Shop Sculpture at Dickerson Collective.
-  Updated: 2026-10-17T17:23:42Z
+  Updated: 2026-11-24T00:12:14Z
   Total Products: 140
 - [Ceramic Sculpture](https://www.dickersoncollective.com/collections/ceramic-sculpture): Shop Ceramic Sculpture at Dickerson Collective.
   Updated: 2026-07-30T00:07:55Z
@@ -2045,7 +2045,7 @@
   Updated: 2026-07-30T00:08:47Z
   Total Products: 0
 - [Fashion](https://www.dickersoncollective.com/collections/fashion): Discover vintage and secondhand clothing, shoes, handbags and accessories at Dickerson Collective in Los Angeles. Shop online or book a store visit.
-  Updated: 2026-10-15T04:09:25Z
+  Updated: 2026-11-26T12:08:15Z
   Total Products: 163
 - [Dresses](https://www.dickersoncollective.com/collections/dresses): Shop Dresses at Dickerson Collective.
   Updated: 2026-10-12T03:15:27Z
@@ -2078,7 +2078,7 @@
   Updated: 2026-07-30T00:08:32Z
   Total Products: 0
 - [Belts](https://www.dickersoncollective.com/collections/belts): Shop Belts at Dickerson Collective.
-  Updated: 2026-10-12T03:15:40Z
+  Updated: 2026-11-26T12:08:15Z
   Total Products: 15
 - [Scarves](https://www.dickersoncollective.com/collections/scarves): Shop Scarves at Dickerson Collective.
   Updated: 2026-07-30T00:08:57Z
@@ -2111,19 +2111,19 @@
   Updated: 2026-07-30T00:08:09Z
   Total Products: 0
 - [Under $100](https://www.dickersoncollective.com/collections/under-100): Shop one-of-a-kind vintage art, pottery, clothing and objects priced under $100 from Dickerson Collective.
-  Updated: 2026-11-20T00:49:51Z
-  Total Products: 393
+  Updated: 2026-11-25T15:08:51Z
+  Total Products: 392
 - [Under $500](https://www.dickersoncollective.com/collections/under-500): Shop one-of-a-kind vintage art, pottery, fashion, furniture and objects priced under $500 from Dickerson Collective.
-  Updated: 2026-11-20T00:49:51Z
-  Total Products: 1025
+  Updated: 2026-11-25T15:08:51Z
+  Total Products: 1023
 - [Best  Products](https://www.dickersoncollective.com/collections/best--products)
-  Updated: 2026-11-21T21:41:05Z
+  Updated: 2026-11-26T12:08:15Z
   Total Products: 1585
 - [Newest Products](https://www.dickersoncollective.com/collections/newest-products)
-  Updated: 2026-11-21T21:41:05Z
+  Updated: 2026-11-26T12:08:15Z
   Total Products: 1585
 - [Accessories](https://www.dickersoncollective.com/collections/accessories): Shop Accessories at Dickerson Collective.
-  Updated: 2026-10-12T03:15:40Z
+  Updated: 2026-11-26T12:08:15Z
   Total Products: 76
 - [Appointments](https://www.dickersoncollective.com/collections/appointments): Shop Appointments at Dickerson Collective.
   Updated: 2026-07-30T00:07:36Z
@@ -2180,7 +2180,7 @@
   Updated: 2026-07-30T00:08:43Z
   Total Products: 0
 - [Pottery & Objects](https://www.dickersoncollective.com/collections/pottery-and-objects): Shop Pottery & Objects at Dickerson Collective.
-  Updated: 2026-11-20T00:48:46Z
+  Updated: 2026-11-24T00:12:14Z
   Total Products: 569
 - [Production Rentals](https://www.dickersoncollective.com/collections/production-rentals)
   Updated: 2026-07-30T00:08:54Z
@@ -2369,7 +2369,7 @@
   Updated: 2026-07-30T00:08:26Z
   Total Products: 0
 - [Decorative Vases](https://www.dickersoncollective.com/collections/decorative-vases): Shop Decorative Vases at Dickerson Collective.
-  Updated: 2026-09-15T15:40:44Z
+  Updated: 2026-11-23T12:06:22Z
   Total Products: 23
 - [Decorative Vessels](https://www.dickersoncollective.com/collections/decorative-vessels): Shop Decorative Vessels at Dickerson Collective.
   Updated: 2026-10-09T03:16:40Z
