@@ -6,7 +6,7 @@
 - Timezone: Europe/Vilnius
 - Created At: 2024-10-31T17:49:19Z
 - Contact Email: hello@ciatau.com
-- Updated At: 2026-11-22T00:35:02.626Z
+- Updated At: 2026-11-30T00:36:30.594Z
 
 ## Products
 
