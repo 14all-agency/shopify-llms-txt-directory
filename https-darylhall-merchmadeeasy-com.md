@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2020-03-02T15:47:42Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T01:14:41.248Z
+- Updated At: 2026-11-30T01:11:15.035Z
 
 ## Products
 
 - [LFDH Guitar Strap](https://darylhall.merchmadeeasy.com/products/lfdh-guitar-strap): Custom Guitar Strap Regular/Adjustable (45" - 55") 2" Polyester Durable Plastic Hardware
-  Updated: 2026-11-20T06:00:08Z
+  Updated: 2026-11-27T17:22:23Z
   Vendor: Daryl Hall
   Product Type: Accessories
   Availability: Available
@@ -46,7 +46,7 @@
     Availability: Not Available
     Price: $19.50 USD
 - [Daryl's House Wine Glass](https://darylhall.merchmadeeasy.com/products/wine-glass): This 9-ounce stemless wine glass is perfect for tasting your favorite wine! Daryl's House logo on the front
-  Updated: 2026-11-22T00:22:32Z
+  Updated: 2026-11-26T20:02:51Z
   Vendor: Daryl Hall
   Product Type: Accessories
   Availability: Available
@@ -60,7 +60,7 @@
   Image: https://cdn.shopify.com/s/files/1/0348/0459/6875/files/Dfinalalbumartwork_b518d18d-3bd9-4cf4-ad10-7a94f9f8421b.png?v=1786567304
   Price: $9.75 USD
 - [Daryl Hall Signature Long Sleeve](https://darylhall.merchmadeeasy.com/products/daryl-hall-signature): 100% Cotton Long Sleeve in Graphite Daryl Hall photo with signature screen print on the front
-  Updated: 2026-11-20T06:00:21Z
+  Updated: 2026-11-28T00:35:24Z
   Vendor: Daryl Hall
   Product Type: Long Sleeve
   Availability: Available
@@ -75,13 +75,13 @@
     Availability: Available
     Price: $22.75 USD
   - [XL](https://darylhall.merchmadeeasy.com/products/daryl-hall-signature?variant=44499576881291)
-    Availability: Available
+    Availability: Not Available
     Price: $22.75 USD
   - [2X](https://darylhall.merchmadeeasy.com/products/daryl-hall-signature?variant=44499576914059)
     Availability: Not Available
     Price: $22.75 USD
 - [Daryl Hall Signature Tee](https://darylhall.merchmadeeasy.com/products/daryl-hall-signature-1): 100% Cotton Tee in Dark Grey Daryl Hall photo and signature screen print on the front.
-  Updated: 2026-11-20T06:00:22Z
+  Updated: 2026-11-28T17:18:52Z
   Vendor: Daryl Hall
   Product Type: T-Shirt
   Availability: Available
@@ -105,7 +105,7 @@
     Availability: Available
     Price: $19.50 USD
 - [BeforeAfter CD](https://darylhall.merchmadeeasy.com/products/daryl-hall-beforeafter-cd): Drawing from 35 years of recordings, Before After unites highlights from Daryl Hall’s five studio albums and his groundbreaking Live From Daryl’s House performance series. Compiled and sequenced by Hall, its 30 songs paint a deeply soulful self-portrait of the artist, exposing the emotional depth at the core of his every musical impulse. Before After draws unexpected and satisfying connections between the esoteric and accessible sides of Daryl Hall’s creativity. The spontaneity on display in Live From Daryl’s House is revealed at the core of Hall’s studio work. Heard together on Before After, a truer understanding emerges of Daryl Hall: intuitive, visionary, boundaryless singer, songwriter, and musician. Track-listing: Disc One Dreamtime Babs and Babs Foolish Pride Can’t Stop Dreaming Here Comes the Rain Again (Live From Daryl’s House) - with Dave Stewart Someone Like You Talking to You (Is Like Talking to Myself) Sacred Songs Right as Rain Survive North Star (Live From Daryl’s House) - with Monte Montgomery In My Own Dream (Live From Daryl’s House) NYCNY What’s Gonna Happen to Us Disc Two Love Revelation Fools Rush In I’m in a Philly Mood Send Me Justify Borderline Stop Loving Me, Stop Loving You Eyes for You (Ain’t No Doubt About It) The Farther Away I Am Why Was It So Easy Can We Still Be Friends (Live From Daryl’s House) - with Todd Rundgren Cab Driver Our Day Will Come (Live From Daryl’s House) Laughing Down Crying (Live From Daryl’s House) Problem with You (Live From Daryl’s House) Neither One of Us (Wants to Be the First to Say Goodbye) (Live From Daryl’s House)
-  Updated: 2026-11-20T18:08:36Z
+  Updated: 2026-11-26T16:11:16Z
   Vendor: Daryl Hall
   Product Type: Music
   Availability: Available
@@ -119,14 +119,14 @@
   Image: https://cdn.shopify.com/s/files/1/0348/0459/6875/files/Myproject-1-28_1.png?v=1742497658
   Price: $63.70 USD
 - [Daryl's House Hat](https://darylhall.merchmadeeasy.com/products/lfdh-hat): Snapback Hat with Daryl's House embroidered in Red
-  Updated: 2026-11-20T06:00:14Z
+  Updated: 2026-11-26T16:11:17Z
   Vendor: Daryl Hall
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0348/0459/6875/files/DHHat.png?v=1742501445
   Price: $16.25 USD
 - [Daryl Hall BeforeAfter Raglan Tee](https://darylhall.merchmadeeasy.com/products/daryl-hall-before-after-raglan-baseball-tee): 3/4 Sleeve Raglan Baseball Tee in White/Heather Olive
-  Updated: 2026-11-20T06:00:15Z
+  Updated: 2026-11-26T10:59:36Z
   Vendor: Daryl Hall
   Product Type: T-Shirt
   Availability: Available
@@ -147,7 +147,7 @@
     Availability: Available
     Price: $22.75 USD
 - [Daryl's House Tee - Red](https://darylhall.merchmadeeasy.com/products/daryls-house-tee-red): 100% Cotton Black Tee Daryl's House screen print in red on the front.
-  Updated: 2026-11-21T00:21:58Z
+  Updated: 2026-11-28T20:34:36Z
   Vendor: Daryl Hall
   Product Type: T-Shirt
   Availability: Available
@@ -178,7 +178,7 @@
   Image: https://cdn.shopify.com/s/files/1/0348/0459/6875/files/DVinylPromov2nobck.png?v=1742497628
   Price: $29.25 USD
 - [Daryl Hall - Soul Alone (CD)](https://darylhall.merchmadeeasy.com/products/daryl-hall-soul-alone-cd): Tracklist Power Of Seduction This Time Love Revelation I'm In A Philly Mood Borderline Stop Loving Me, Stop Loving You Help Me Find A Way To Your Heart Send Me Wildfire Money Changes Everything Written In Stone
-  Updated: 2026-11-20T06:00:18Z
+  Updated: 2026-11-26T16:11:21Z
   Vendor: Daryl Hall
   Product Type: Music
   Availability: Available
@@ -243,34 +243,34 @@
 ## Collections
 
 - [Accessories](https://darylhall.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-28T12:10:18Z
   Total Products: 28
 - [Apparel](https://darylhall.merchmadeeasy.com/collections/apparel): Visit to shop all Daryl Hall apparel including tees, hoodies, long sleeves and more!
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-29T12:07:05Z
   Total Products: 22
 - [All](https://darylhall.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-21T18:10:28Z
+  Updated: 2026-11-29T12:07:05Z
   Total Products: 18
 - [Music](https://darylhall.merchmadeeasy.com/collections/music)
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-27T12:07:37Z
   Total Products: 8
 - [](https://darylhall.merchmadeeasy.com/collections/)
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-29T12:07:05Z
   Total Products: 25
 - [Our Favorites](https://darylhall.merchmadeeasy.com/collections/home-page)
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-28T12:10:18Z
   Total Products: 8
 - [2025 Tour Merch](https://darylhall.merchmadeeasy.com/collections/2025-tour-merch)
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-28T12:10:18Z
   Total Products: 7
 - [Stocking Stuffers](https://darylhall.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-28T12:10:18Z
   Total Products: 6
 - [$5 FRENZY ](https://darylhall.merchmadeeasy.com/collections/5-frenzy-)
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-29T12:07:05Z
   Total Products: 21
 - [EG All Products - DO NOT EDIT](https://darylhall.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu’elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-11-21T12:06:06Z
+  Updated: 2026-11-29T12:07:05Z
   Total Products: 58
 
 ## Store Pages
