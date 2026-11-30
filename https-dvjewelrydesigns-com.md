@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2024-10-21T15:48:20Z
 - Contact Email: info@dvjewelrydesigns.com
-- Updated At: 2026-11-22T00:35:49.655Z
+- Updated At: 2026-11-30T00:37:42.821Z
 
 ## Products
 
 - [Moss Agate Ring - Sterling Silver Twig Design | DV Jewelry](https://dvjewelrydesigns.com/products/moss-agate-gemstone-ring): Hand-sculpted sterling silver moss agate ring with twig crown design. 8x6mm faceted gemstone. Nature-inspired jewelry. Free shipping.
-  Updated: 2026-11-11T18:23:57Z
+  Updated: 2026-11-24T19:53:03Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -155,7 +155,7 @@
     Availability: Available
     Price: $245.00 USD
 - [Pear Moissanite Engagement Ring Set - 14k Gold Twig Design | DV Jewelry](https://dvjewelrydesigns.com/products/pear-shaped-moissanite-twig-solid-gold-wedding-ring-set): Stunning pear-shaped moissanite bridal set in 14k rose gold with hand-sculpted leaf accents. VVS1 D color, 1.25ct stone. Unique nature-inspired design. Free shipping.
-  Updated: 2026-11-11T18:23:56Z
+  Updated: 2026-11-24T19:53:02Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -206,7 +206,7 @@
     Availability: Available
     Price: $2,095.00 USD
 - [Blue Natural Zircon Gemstone Beach Ring | Sterling Silver](https://dvjewelrydesigns.com/products/zircons-sea-fan-coral-ring): Blue Natural Zircon Gemstone Beach Ring in hand-sculpted sterling silver features three natural blue zircon stones, sea fan coral details, and polished oxidation finish.
-  Updated: 2026-11-17T05:32:28Z
+  Updated: 2026-11-29T05:21:40Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -302,7 +302,7 @@
     Availability: Available
     Price: $375.00 USD
 - [Sea Fan Coral Earrings - Sterling Silver Beach Jewelry | DV Designs](https://dvjewelrydesigns.com/products/sterling-silver-beach-style-earrings-in-a-sea-fan-coral-design): Hand-sculpted sea fan coral dangle earrings in sterling silver. 1 7/8" height, French hook wires. Award-winning ocean-inspired Fusion® design.
-  Updated: 2026-11-11T18:23:56Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -314,7 +314,7 @@
     Availability: Available
     Price: $210.00 USD
 - [Sea Fan Coral Pendant - Sterling Silver Beach Jewelry | DV Designs](https://dvjewelrydesigns.com/products/handmade-coral-sea-fan-silver-pendant-with-tiny-sea-bubbles): Hand-sculpted sea fan coral pendant in sterling silver with tiny bubbles. 2 3/8" unique beach-inspired design. Lost wax casting. Perfect ocean lover gift.
-  Updated: 2026-11-11T18:23:56Z
+  Updated: 2026-11-29T05:21:41Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -327,7 +327,7 @@
     Availability: Available
     Price: $230.00 USD
 - [Raw Diamond Twig Pendant in Sterling Silver](https://dvjewelrydesigns.com/products/raw-rough-diamond-hand-sculpted-pendant-in-sterling-silver): Unique hand-sculpted diamond pendant by DV Jewelry Designs. One-of-a-kind raw rough diamond set in sterling silver twig style design.
-  Updated: 2026-11-12T08:12:26Z
+  Updated: 2026-11-29T07:07:13Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -357,7 +357,7 @@
     Availability: Available
     Price: $455.00 USD
 - [Unisex Ocean and Beach Style Wedding Band - Hand-sculpted](https://dvjewelrydesigns.com/products/unisex-beach-style-ring): Hand-sculpted unisex wedding band inspired by the ocean and beach. Available in sterling silver with polished or oxidized finish. Unique Fusion® design.
-  Updated: 2026-11-11T18:23:56Z
+  Updated: 2026-11-24T19:53:02Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -420,7 +420,7 @@
     Availability: Available
     Price: $170.00 USD
 - [Gold Leaf and Vine Twig Cuff Bracelet in 14k Gold | DV Jewelry Designs](https://dvjewelrydesigns.com/products/leaf-and-vine-twig-cuff-bracelet-in-solid-gold): Hand-sculpted 14k gold leaf and vine twig cuff bracelet. Available in white, yellow, or rose gold in 5 sizes. A nature-inspired fine jewelry statement piece.
-  Updated: 2026-11-11T18:23:56Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -471,7 +471,7 @@
     Availability: Available
     Price: $1,930.00 USD
 - [Moss Agate Pendant - Sterling Silver Twig Design | DV Jewelry](https://dvjewelrydesigns.com/products/moss-agate-pendant): Handmade nature-inspired jewelry featuring a genuine Moss Agate gemstone set in sterling silver twig design. Available in oxidized or polished finish.
-  Updated: 2026-11-11T18:23:56Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
@@ -484,7 +484,7 @@
     Availability: Available
     Price: $275.00 USD
 - [Moss Agate Gemstone Sterling Silver Leaf and Twig Necklace](https://dvjewelrydesigns.com/products/moss-agate-leaf-necklace): Hand-sculpted Moss Agate Leaf Pendant, genuine sterling silver. A beautiful bridesmaid gift for nature lovers. Carry nature close to your heart.
-  Updated: 2026-11-12T08:12:24Z
+  Updated: 2026-11-24T19:53:03Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
@@ -508,7 +508,7 @@
     Availability: Available
     Price: $305.00 USD
 - [Beach Style Wedding Band Starfish Jewelry](https://dvjewelrydesigns.com/products/fan-coral-cuff): Hand-sculpted Sea Fan Coral Cuff Bracelet in Sterling Silver with optional customization options. Perfect for wrist sizes Small to X-Large.
-  Updated: 2026-11-11T18:23:57Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -529,7 +529,7 @@
     Availability: Available
     Price: $530.00 USD
 - [Sterling Silver Leaf Twig Vine Stackable Rings Set](https://dvjewelrydesigns.com/products/stacking-rings): Hand sculpted silver leaf rings with a touch of nature. Oxidized finish adds depth. Available in polished/shiny upon request. Unique and creative jewelry.
-  Updated: 2026-11-11T18:23:56Z
+  Updated: 2026-11-24T19:53:02Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -587,14 +587,14 @@
     Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/leaf-twig-vine-stackable-rings-in-sterling-silver-set-of-3-319360.jpg?v=1753721787
     Price: $220.00 USD
 - [Starfish Coral Ring - Sterling Silver Beach Jewelry | DV Jewelry](https://dvjewelrydesigns.com/products/sterling-silver-starfish-and-sea-coral-ring): Dive into the beauty of the ocean with our handmade Fan Coral and Starfish Ring. A stunning piece of nature-inspired jewelry in Sterling Silver.
-  Updated: 2026-11-11T18:23:57Z
+  Updated: 2026-11-24T19:53:03Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/sterling-silver-starfish-and-sea-coral-ring-290168.jpg?v=1741121954
   Price: $145.00 USD
 - [Gold Twig Ring Guard - 14k/18k Wedding Band | DV Jewelry](https://dvjewelrydesigns.com/products/twig-and-branch-ring-guard-in-solid-gold): Handmade nature-inspired 14k/18k gold Twig Ring Guard by DV Jewelry Designs. Made to order and fits most DV Ring Designs. Polished finish.
-  Updated: 2026-11-11T18:24:02Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -735,7 +735,7 @@
     Availability: Available
     Price: $1,365.00 USD
 - [DV Jewelry Designs Gift Card - Perfect for any occasion](https://dvjewelrydesigns.com/products/gift-card): Give the gift of choice with a gift card for that special someone who is hard to shop for.
-  Updated: 2026-11-20T18:37:22Z
+  Updated: 2026-11-24T19:53:02Z
   Vendor: DV Jewelry Designs
   Product Type: Gift Card
   Availability: Available
@@ -771,7 +771,7 @@
     Availability: Available
     Price: $500.00 USD
 - [Gold Twig Wedding Band - Hand-Sculpted Branch Ring | DV Jewelry](https://dvjewelrydesigns.com/products/twig-branch-wedding-band-in-solid-gold): Hand-sculpted solid gold twig branch wedding band. Stackable, nature-inspired, perfect as a unique wedding ring or anniversary band | DV Jewelry Designs.
-  Updated: 2026-11-11T18:24:02Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -960,68 +960,68 @@
     Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/twig-branch-wedding-band-in-solid-gold-688315.png?v=1741121954
     Price: $600.00 USD
 - [Labradorite Sterling Silver Pendant | DV Jewelry Designs](https://dvjewelrydesigns.com/products/labradorite-silver-pendant-1): Handcrafted labradorite cabochon pendant in oxidized sterling silver. One-of-a-kind, lost-wax cast. A stunning nature-inspired statement piece.
-  Updated: 2026-11-11T18:23:57Z
+  Updated: 2026-11-29T00:37:39Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/labradorite-silver-pendant-762562.jpg?v=1741121960
   Price: $610.00 USD
-- [Handcrafted Round Topaz Starfish and Sea Coral Ring](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design): Handcrafted round topaz starfish and sea coral ring using Lost Wax method. Swiss blue topaz, oxidized finish. Comes with ring box and tote.
-  Updated: 2026-11-11T18:24:02Z
+- [Topaz Ring Starfish | Sea Fan Coral Design, Swiss Blue Gem](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design): Topaz Ring Starfish features a sea fan coral design, handcrafted using the Lost Wax method, with round 8mm natural Swiss blue topaz and an oxidized finish.
+  Updated: 2026-11-24T19:53:02Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design-769948.png?v=1741121956
-  - [3.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741960937757)
+  - [3.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741960937757)
     Availability: Available
     Price: $400.00 USD
-  - [4](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741960970525)
+  - [4](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741960970525)
     Availability: Available
     Price: $400.00 USD
-  - [4.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961003293)
+  - [4.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961003293)
     Availability: Available
     Price: $400.00 USD
-  - [5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961036061)
+  - [5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961036061)
     Availability: Available
     Price: $400.00 USD
-  - [5.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961068829)
+  - [5.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961068829)
     Availability: Available
     Price: $400.00 USD
-  - [6](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961101597)
+  - [6](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961101597)
     Availability: Available
     Price: $400.00 USD
-  - [6.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961134365)
+  - [6.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961134365)
     Availability: Available
     Price: $400.00 USD
-  - [7](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961167133)
+  - [7](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961167133)
     Availability: Available
     Price: $400.00 USD
-  - [7.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961199901)
+  - [7.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961199901)
     Availability: Available
     Price: $400.00 USD
-  - [8](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961232669)
+  - [8](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961232669)
     Availability: Available
     Price: $400.00 USD
-  - [8.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961265437)
+  - [8.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961265437)
     Availability: Available
     Price: $400.00 USD
-  - [9](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961298205)
+  - [9](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961298205)
     Availability: Available
     Price: $400.00 USD
-  - [9.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961330973)
+  - [9.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961330973)
     Availability: Available
     Price: $400.00 USD
-  - [10](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961363741)
+  - [10](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961363741)
     Availability: Available
     Price: $400.00 USD
-  - [11](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961396509)
+  - [11](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961396509)
     Availability: Available
     Price: $400.00 USD
-  - [11.5](https://dvjewelrydesigns.com/products/sterling-silver-topaz-ring-with-a-starfish-and-sea-fan-coral-design?variant=49741961429277)
+  - [11.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961429277)
     Availability: Available
     Price: $400.00 USD
 - [Radiant Cut Moissanite Engagement Ring | 1.5ct Solitaire](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-engagement-ring): Radiant Cut Moissanite Engagement Ring, hand-sculpted using the lost wax method. Features a 1.5ct stone, with a ring box and small ring tote included.
-  Updated: 2026-11-16T21:29:59Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1176,68 +1176,68 @@
   - [7 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-engagement-ring?variant=49741978140957)
     Availability: Available
     Price: $2,350.00 USD
-- [Radiant Cut Moissanite Twig Ring Guard Bridal Set](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold): A hand-sculpted 1.5ct radiant-cut moissanite bridal set with a twig-style ring guard in recycled solid gold. Choose metals for the solitaire and guard.
-  Updated: 2026-11-11T20:08:01Z
+- [Radiant Cut Moissanite | Bridal Set with Ring Guard Style](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set): Radiant Cut Moissanite bridal set featuring a 1.5ct radiant stone and branch-style ring guard. Includes GRA certificate, warranty card, ring box, and ring tote.
+  Updated: 2026-11-24T19:53:02Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/15-carat-moissanite-twig-branch-ring-guard-style-bridal-set-in-solid-gold-785147.jpg?v=1741121953
-  - [3.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005666077)
+  - [3.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005666077)
     Availability: Available
     Price: $3,715.00 USD
-  - [4](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005698845)
+  - [4](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005698845)
     Availability: Available
     Price: $3,715.00 USD
-  - [4.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005731613)
+  - [4.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005731613)
     Availability: Available
     Price: $3,715.00 USD
-  - [5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005764381)
+  - [5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005764381)
     Availability: Available
     Price: $3,715.00 USD
-  - [5.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005797149)
+  - [5.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005797149)
     Availability: Available
     Price: $3,715.00 USD
-  - [6](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005829917)
+  - [6](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005829917)
     Availability: Available
     Price: $3,715.00 USD
-  - [6.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005862685)
+  - [6.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005862685)
     Availability: Available
     Price: $3,715.00 USD
-  - [7](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005895453)
+  - [7](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005895453)
     Availability: Available
     Price: $3,715.00 USD
-  - [7.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005928221)
+  - [7.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005928221)
     Availability: Available
     Price: $3,715.00 USD
-  - [8](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005960989)
+  - [8](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005960989)
     Availability: Available
     Price: $3,715.00 USD
-  - [8.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742005993757)
+  - [8.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742005993757)
     Availability: Available
     Price: $3,715.00 USD
-  - [9](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742006026525)
+  - [9](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742006026525)
     Availability: Available
     Price: $3,715.00 USD
-  - [9.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742006059293)
+  - [9.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742006059293)
     Availability: Available
     Price: $3,715.00 USD
-  - [10](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742006092061)
+  - [10](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742006092061)
     Availability: Available
     Price: $3,715.00 USD
-  - [10.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742006124829)
+  - [10.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742006124829)
     Availability: Available
     Price: $3,715.00 USD
-  - [11](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742006157597)
+  - [11](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742006157597)
     Availability: Available
     Price: $3,715.00 USD
-  - [11.5](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742006190365)
+  - [11.5](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742006190365)
     Availability: Available
     Price: $3,715.00 USD
-  - [12](https://dvjewelrydesigns.com/products/1-5-carat-moissanite-twig-branch-style-bridal-set-in-solid-gold?variant=49742006223133)
+  - [12](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set?variant=49742006223133)
     Availability: Available
     Price: $3,715.00 USD
 - [Pear Moissanite Ring - 14k Gold Engagement Ring | DV Jewelry](https://dvjewelrydesigns.com/products/pear-shaped-moissanite): Handmade nature inspired jewelry featuring a 1.5ct Pear Shape Moissanite Diamond set in Solid 14k Yellow Gold. Perfect for weddings and anniversaries.
-  Updated: 2026-11-11T18:24:01Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1360,7 +1360,7 @@
     Availability: Available
     Price: $1,400.00 USD
 - [Yellow Gold Rough Diamond Twig Bridal Set](https://dvjewelrydesigns.com/products/rough-diamond-twig-engagement-bridal-set-in-solid-yellow-gold): Unique hand-sculpted twig design engagement ring set with raw uncut diamond in solid 14k yellow gold. Truly one-of-a-kind creation.
-  Updated: 2026-11-11T18:24:01Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1516,7 +1516,7 @@
     Availability: Available
     Price: $1,750.00 USD
 - [Raw Diamond Leaf Wedding Set - Black Rhodium Branch Rings](https://dvjewelrydesigns.com/products/black-rhodium-raw-diamond-leaf-branch-wedding-set-2-rings): Hand-sculpted Raw Diamond Wedding Set, unique creation in 14k Yellow Solid Gold with Black Rhodium Plating. Genuine diamonds sourced responsibly.
-  Updated: 2026-11-11T18:24:01Z
+  Updated: 2026-11-24T19:53:01Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -1575,167 +1575,167 @@
   - [12](https://dvjewelrydesigns.com/products/black-rhodium-raw-diamond-leaf-branch-wedding-set-2-rings?variant=49745819074845)
     Availability: Available
     Price: $3,800.00 USD
-- [Sea Fan Coral Pendant in Sterling Silver | DV Jewelry Designs](https://dvjewelrydesigns.com/products/sea-fan-coral-pendant): Hand-sculpted sterling silver sea fan coral pendant. Unisex ocean-inspired design, award-winning Fusion® collection. A unique gift for beach and ocean lovers.
-  Updated: 2026-11-11T18:24:01Z
+- [Sea Fan Coral Pendant – Hand-Sculpted Sterling Silver Art](https://dvjewelrydesigns.com/products/sea-fan-coral-pendant): Sea Fan Coral Pendant in solid sterling silver, hand-sculpted with a polished finish and light oxidation. A unisex ocean-inspired statement, approximately 1⅞ inches tall.
+  Updated: 2026-11-29T03:39:16Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/sea-fan-coral-pendant-607807.jpg?v=1741121956
   Price: $255.00 USD
-- [Aquamarine Engagement Ring - 14k Gold Twig Design | DV Jewelry](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set): Hand-sculpted Aquamarine Twig Engagement Ring in 14k Rose Gold. Handmade nature inspired jewelry by DV Jewelry Designs.
-  Updated: 2026-11-11T18:24:02Z
+- [Pear Shaped Aquamarine | Twig Engagement Ring or Wedding Set](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set): Pear Shaped Aquamarine twig engagement ring or wedding set, hand-sculpted and made to order in 14k rose gold. Features a 7 × 5mm, 0.70 carat gemstone.
+  Updated: 2026-11-24T19:53:02Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set-526983.jpg?v=1741121959
-  - [3.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041504029)
+  - [3.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041504029)
     Availability: Available
     Price: $1,800.00 USD
-  - [3.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041536797)
+  - [3.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041536797)
     Availability: Available
     Price: $1,800.00 USD
-  - [3.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041569565)
+  - [3.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041569565)
     Availability: Available
     Price: $1,800.00 USD
-  - [4 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041602333)
+  - [4 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041602333)
     Availability: Available
     Price: $1,800.00 USD
-  - [4 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041635101)
+  - [4 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041635101)
     Availability: Available
     Price: $1,800.00 USD
-  - [4 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041667869)
+  - [4 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041667869)
     Availability: Available
     Price: $1,800.00 USD
-  - [4.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041700637)
+  - [4.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041700637)
     Availability: Available
     Price: $1,800.00 USD
-  - [4.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041733405)
+  - [4.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041733405)
     Availability: Available
     Price: $1,800.00 USD
-  - [4.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041766173)
+  - [4.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041766173)
     Availability: Available
     Price: $1,800.00 USD
-  - [5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041798941)
+  - [5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041798941)
     Availability: Available
     Price: $1,800.00 USD
-  - [5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041831709)
+  - [5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041831709)
     Availability: Available
     Price: $1,800.00 USD
-  - [5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041864477)
+  - [5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041864477)
     Availability: Available
     Price: $1,800.00 USD
-  - [5.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041897245)
+  - [5.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041897245)
     Availability: Available
     Price: $1,800.00 USD
-  - [5.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041930013)
+  - [5.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041930013)
     Availability: Available
     Price: $1,800.00 USD
-  - [5.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041962781)
+  - [5.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041962781)
     Availability: Available
     Price: $1,800.00 USD
-  - [6 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746041995549)
+  - [6 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746041995549)
     Availability: Available
     Price: $1,800.00 USD
-  - [6 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042028317)
+  - [6 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042028317)
     Availability: Available
     Price: $1,800.00 USD
-  - [6 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042061085)
+  - [6 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042061085)
     Availability: Available
     Price: $1,800.00 USD
-  - [6.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042093853)
+  - [6.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042093853)
     Availability: Available
     Price: $1,800.00 USD
-  - [6.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042126621)
+  - [6.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042126621)
     Availability: Available
     Price: $1,800.00 USD
-  - [6.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042159389)
+  - [6.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042159389)
     Availability: Available
     Price: $1,800.00 USD
-  - [7 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042192157)
+  - [7 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042192157)
     Availability: Available
     Price: $1,800.00 USD
-  - [7 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042224925)
+  - [7 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042224925)
     Availability: Available
     Price: $1,800.00 USD
-  - [7 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042257693)
+  - [7 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042257693)
     Availability: Available
     Price: $1,800.00 USD
-  - [7.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042290461)
+  - [7.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042290461)
     Availability: Available
     Price: $1,800.00 USD
-  - [7.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042323229)
+  - [7.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042323229)
     Availability: Available
     Price: $1,800.00 USD
-  - [7.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042355997)
+  - [7.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042355997)
     Availability: Available
     Price: $1,800.00 USD
-  - [8 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042388765)
+  - [8 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042388765)
     Availability: Available
     Price: $1,800.00 USD
-  - [8 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042421533)
+  - [8 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042421533)
     Availability: Available
     Price: $1,800.00 USD
-  - [8 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042454301)
+  - [8 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042454301)
     Availability: Available
     Price: $1,800.00 USD
-  - [8.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042487069)
+  - [8.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042487069)
     Availability: Available
     Price: $1,800.00 USD
-  - [8.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042519837)
+  - [8.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042519837)
     Availability: Available
     Price: $1,800.00 USD
-  - [8.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042552605)
+  - [8.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042552605)
     Availability: Available
     Price: $1,800.00 USD
-  - [9 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042585373)
+  - [9 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042585373)
     Availability: Available
     Price: $1,800.00 USD
-  - [9 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042618141)
+  - [9 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042618141)
     Availability: Available
     Price: $1,800.00 USD
-  - [9 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042650909)
+  - [9 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042650909)
     Availability: Available
     Price: $1,800.00 USD
-  - [9.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042683677)
+  - [9.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042683677)
     Availability: Available
     Price: $1,800.00 USD
-  - [9.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042716445)
+  - [9.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042716445)
     Availability: Available
     Price: $1,800.00 USD
-  - [9.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042749213)
+  - [9.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042749213)
     Availability: Available
     Price: $1,800.00 USD
-  - [10 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042781981)
+  - [10 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042781981)
     Availability: Available
     Price: $1,800.00 USD
-  - [10 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042814749)
+  - [10 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042814749)
     Availability: Available
     Price: $1,800.00 USD
-  - [10 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042847517)
+  - [10 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042847517)
     Availability: Available
     Price: $1,800.00 USD
-  - [10.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042880285)
+  - [10.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042880285)
     Availability: Available
     Price: $1,800.00 USD
-  - [10.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042913053)
+  - [10.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042913053)
     Availability: Available
     Price: $1,800.00 USD
-  - [10.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042945821)
+  - [10.5 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042945821)
     Availability: Available
     Price: $1,800.00 USD
-  - [11 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746042978589)
+  - [11 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746042978589)
     Availability: Available
     Price: $1,800.00 USD
-  - [11 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746043011357)
+  - [11 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746043011357)
     Availability: Available
     Price: $1,800.00 USD
-  - [11 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746043044125)
+  - [11 / 14k Rose Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746043044125)
     Availability: Available
     Price: $1,800.00 USD
-  - [11.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746043076893)
+  - [11.5 / 14k White Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746043076893)
     Availability: Available
     Price: $1,800.00 USD
-  - [11.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-or-wedding-set?variant=49746043109661)
+  - [11.5 / 14k Yellow Gold](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set?variant=49746043109661)
     Availability: Available
     Price: $1,800.00 USD
 - [Driftwood Style Blue Sapphire Wedding Band in Sterling Silver | DV Jewelry Designs](https://dvjewelrydesigns.com/products/driftwood-style-blue-sapphire-wedding-band): Hand-sculpted driftwood wedding band with a 3mm natural blue sapphire. Sterling silver in oxidized or polished finish. Sizes 3.5–9.5. Unique nature-inspired ring.
@@ -3625,7 +3625,7 @@
     Availability: Available
     Price: $325.00 USD
 - [Solid Gold Twig Pendant with Rough Uncut Diamond | DV Jewelry Designs](https://dvjewelrydesigns.com/products/solid-gold-twig-pendant-with-rough-uncut-diamond): Hand-sculpted 14k gold twig pendant with a 1.4–1.75ct cruelty-free rough diamond. White, yellow, or rose gold with 16–20" chain. A unique nature-inspired gift.
-  Updated: 2026-10-22T08:31:25Z
+  Updated: 2026-11-29T07:09:15Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
@@ -3760,7 +3760,7 @@
     Availability: Available
     Price: $135.00 USD
 - [Raw Diamond Pendant - Sterling Silver Twig | DV Jewelry](https://dvjewelrydesigns.com/products/raw-rough-diamond-hand-sculpted-pendant-in-sterling-silver-long): Unique raw diamond twig pendant in oxidized sterling silver. One-of-a-kind design with 2.5ct rough diamond. Can be polished or oxidized.
-  Updated: 2026-08-31T23:30:25Z
+  Updated: 2026-11-29T07:58:32Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
