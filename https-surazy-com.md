@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-07-05T10:38:43Z
 - Contact Email: hdmans@yahoo.com
-- Updated At: 2026-11-22T01:27:48.148Z
+- Updated At: 2026-11-30T01:12:02.035Z
 
 ## Products
 
@@ -2243,14 +2243,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/d5fa61f1-787a-46c8-806d-8665d50087da.jpg?v=1698012885
   Price: $18.75 USD
-- [Sterling Silver Necklace Women's Fashion Design Water Drop](https://surazy.com/products/sterling-silver-necklace-womens-fashion-design-water-drop): Shimmering Perfection: Make a statement with our Sterling Silver Necklace featuring a captivating water drop design. The carefully polished silver reflects light, creating a shimmering effect that adds a touch of glamour to your outfit. Elevate your style with our exquisite Sterling Silver Necklace featuring a captivating water drop design, tailored for the modern woman. Crafted with precision and adorned with sterling silver, this fashion-forward accessory seamlessly combines elegance and trendsetting flair. Embrace sophistication and make a statement with this stunning necklace, a perfect addition to your jewelry collection. Shop now for timeless beauty that complements any outfit. Process: Electroplating Color: S925 Teardrop Flower Necklace Chain Style: O-Shaped Necklace Material: Silver Size: 40+ 5.5cm Packing list: Necklace * 1
-  Updated: 2026-07-27T10:05:07Z
-  Vendor: SURAZY
-  Product Type: JEWELLERY
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/db81e0b5-bcf7-4047-bd6f-6288086e32c7_trans.jpg?v=1698013131
-  Price: $97.99 USD
-[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4Nzg0OTUzMzExNTM2LCJsYXN0X3ZhbHVlIjoiODc4NDk1MzMxMTUzNiJ9)
+[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4Nzg0OTUwMjY0MTEyLCJsYXN0X3ZhbHVlIjoiODc4NDk1MDI2NDExMiJ9)
 
 ## Collections
 
@@ -2261,7 +2254,7 @@
   Updated: 2026-11-16T01:40:30Z
   Total Products: 218
 - [Clothing](https://surazy.com/collections/clothing)
-  Updated: 2026-07-10T15:22:31Z
+  Updated: 2026-11-28T12:13:38Z
   Total Products: 444
 - [Shoes](https://surazy.com/collections/shoes)
   Updated: 2026-07-10T15:21:32Z
@@ -2276,7 +2269,7 @@
   Updated: 2026-07-10T15:22:28Z
   Total Products: 155
 - [Coats & Jackets](https://surazy.com/collections/coats-jackets)
-  Updated: 2026-07-10T15:22:21Z
+  Updated: 2026-11-28T12:13:38Z
   Total Products: 50
 - [Luggage & Bags](https://surazy.com/collections/luggage-bags)
   Updated: 2026-07-10T15:22:25Z
@@ -2309,7 +2302,7 @@
   Updated: 2026-07-10T15:20:44Z
   Total Products: 33
 - [MEN'S CLOTHING](https://surazy.com/collections/mens-clothing)
-  Updated: 2026-07-10T15:22:21Z
+  Updated: 2026-11-28T12:13:38Z
   Total Products: 60
 - [LINGERIE](https://surazy.com/collections/lingerie)
   Updated: 2026-07-10T15:20:44Z
@@ -2360,7 +2353,7 @@
   Updated: 2026-07-10T15:20:22Z
   Total Products: 1
 - [Apparel & Accessories](https://surazy.com/collections/apparel-accessories)
-  Updated: 2026-07-10T15:22:31Z
+  Updated: 2026-11-28T12:13:38Z
   Total Products: 113
 - [Electronics](https://surazy.com/collections/electronics)
   Updated: 2026-07-10T15:21:28Z
@@ -2489,8 +2482,8 @@
   Updated: 2026-07-10T13:12:11Z
   Total Products: 0
 - [SNEAKERS](https://surazy.com/collections/sneakers-1)
-  Updated: 2026-07-10T13:12:11Z
-  Total Products: 0
+  Updated: 2026-11-29T00:14:58Z
+  Total Products: 1
 - [SPORT WEAR](https://surazy.com/collections/sport-wear-1)
   Updated: 2026-07-10T13:12:11Z
   Total Products: 0
@@ -3073,6 +3066,18 @@
     Author: Surazy.com
   - [Effortlessly Chic Style: How to Wear the Umgee Collared Button Down Romper for Any Occasion](https://surazy.com/blogs/news/effortlessly-chic-style-how-to-wear-the-umgee-collared-button-down-romper-for-any-occasion): Effortlessly Chic Style: How to Wear the Umgee Collared Button Down Romper for Any Occasion
     Updated: 2026-11-21T00:07:33Z
+    Author: Surazy.com
+  - [Mastering Raglan Tailoring: Creating Looks with Your Denim Jacket](https://surazy.com/blogs/news/mastering-raglan-tailoring-creating-looks-with-your-denim-jacket): Mastering Raglan Tailoring: Creating Looks with Your Denim Jacket
+    Updated: 2026-11-23T00:48:57Z
+    Author: Surazy.com
+  - [Enhance Your Laundry Routine with a Portable and Foldable Mini Washer for Small Spaces](https://surazy.com/blogs/news/enhance-your-laundry-routine-with-a-portable-and-foldable-mini-washer-for-small-spaces): Enhance Your Laundry Routine with a Portable and Foldable Mini Washer for Small Spaces
+    Updated: 2026-11-25T00:42:42Z
+    Author: Surazy.com
+  - [Discover Beach Fashion Forward with the 3pcs Halterneck Swimsuit Set](https://surazy.com/blogs/news/discover-beach-fashion-forward-with-the-3pcs-halterneck-swimsuit-set): Discover Beach Fashion Forward with the 3pcs Halterneck Swimsuit Set
+    Updated: 2026-11-28T00:07:25Z
+    Author: Surazy.com
+  - [How to Optimize Your Spring Wardrobe with an Umgee Button Down Charmeuse Romper](https://surazy.com/blogs/news/how-to-optimize-your-spring-wardrobe-with-an-umgee-button-down-charmeuse-romper): How to Optimize Your Spring Wardrobe with an Umgee Button Down Charmeuse Romper
+    Updated: 2026-11-30T00:49:22Z
     Author: Surazy.com
 
 ## Store Pages
