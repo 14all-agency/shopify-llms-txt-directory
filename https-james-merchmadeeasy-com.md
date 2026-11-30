@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-12-01T19:12:19Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-22T01:33:07.208Z
+- Updated At: 2026-11-30T01:12:18.782Z
 
 ## Products
 
 - [2025 Tour Tee](https://james.merchmadeeasy.com/products/2025-tour-tee): 100% combed ring-spun cotton t-shirt in charcoal grey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-21T15:32:45Z
+  Updated: 2026-11-29T19:02:05Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -236,7 +236,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0634/6076/9895/files/JMSS_Pin_Set.png?v=1766428339
   Price: $10.50 USD
 - [Laid - Vinyl LP](https://james.merchmadeeasy.com/products/laid-vinyl-lp): Laid, the 5th studio album by James, pressed on vinyl. Track listing Out to Get You Sometimes (Lester Piggott) Dream Thrum One of the Three Say Something Five-O P.S. Everybody Knows Knuckle Too Far Low Low Low Laid Lullaby Skindiving
-  Updated: 2026-11-18T16:23:27Z
+  Updated: 2026-11-29T17:21:48Z
   Vendor: James US
   Product Type: Vinyl
   Availability: Available
@@ -246,16 +246,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://james.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-20T12:14:08Z
+  Updated: 2026-11-22T12:14:21Z
   Total Products: 13
 - [Apparel](https://james.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-20T12:14:08Z
+  Updated: 2026-11-22T12:14:21Z
   Total Products: 5
 - [Accessories](https://james.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-20T12:14:08Z
+  Updated: 2026-11-22T12:14:21Z
   Total Products: 8
 - [All](https://james.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-20T12:14:08Z
+  Updated: 2026-11-22T12:14:21Z
   Total Products: 13
 
 ## Store Pages
