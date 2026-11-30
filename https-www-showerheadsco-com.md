@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-16T09:01:37Z
 - Contact Email: showerheadsco@gmail.com
-- Updated At: 2026-11-22T01:00:46.218Z
+- Updated At: 2026-11-30T00:57:48.703Z
 
 Shower Heads Co. is a US-based online store specializing in filtered 
 showerheads and the replacement filter cartridges that fit them.
@@ -28,7 +28,7 @@ Shipping within the United States. Free shipping on all US orders.
 ## Products
 
 - [Filtered Handheld Showerhead for Hard Water — 10 Modes](https://www.showerheadsco.com/products/filtered-handheld-showerhead-for-hard-water-10-spray-modes-chrome): Filtered handheld showerhead for hard water with 10 spray modes, 59-inch stainless steel hose, adjustable bracket, chrome finish, and air-induction design.
-  Updated: 2026-11-19T18:00:30Z
+  Updated: 2026-11-28T17:26:50Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -50,7 +50,7 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/17621dbb59370091499f2aff07d74302.jpg?v=1786881575
     Price: $49.06 USD
 - [Filtered Showerhead for Hard Water — 6-Inch Chrome](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-high-pressure-6-inch-chrome): Filtered showerhead for hard water with a 6-inch stainless steel head, adjustable swivel connector, tool-free setup, and replaceable filtration system.
-  Updated: 2026-11-19T11:42:08Z
+  Updated: 2026-11-29T00:00:06Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -58,11 +58,11 @@ Shipping within the United States. Free shipping on all US orders.
   - [6 Inch / Chrome](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-high-pressure-6-inch-chrome?variant=48156205547685)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/37948d3b344b5f7e7dc79431fe9a531f.jpg?v=1786881570
-    Price: $25.24 USD
+    Price: $24.93 USD
   - [6 Inch / Black](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-high-pressure-6-inch-chrome?variant=48156205580453)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/84cb36d320d12a113af966067092d1d9.jpg?v=1786881570
-    Price: $32.94 USD
+    Price: $33.72 USD
   - [8 Inch / Chrome](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-high-pressure-6-inch-chrome?variant=48156205613221)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/9b7899820ddcf1cb8e01a8ba366a5bd0.jpg?v=1786881570
@@ -70,9 +70,9 @@ Shipping within the United States. Free shipping on all US orders.
   - [8 Inch / Black](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-high-pressure-6-inch-chrome?variant=48156205645989)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/1767eaf1d694d3b3e7fc104e23bb3a25.jpg?v=1786881570
-    Price: $37.10 USD
+    Price: $36.79 USD
 - [Filtered Showerhead for Hard Water — 7 Spray Settings](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-7-spray-settings-chrome): Filtered showerhead with seven spray settings, universal G1/2-inch fit, adjustable angle, chrome finish, and a transparent replaceable filter cartridge.
-  Updated: 2026-11-21T01:31:49Z
+  Updated: 2026-11-28T10:35:32Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -84,15 +84,15 @@ Shipping within the United States. Free shipping on all US orders.
   - [Carbon Filter / Brushed Nickel (Carbon Filter)](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-7-spray-settings-chrome?variant=48156206334117)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/875c256c3f3ccdb2aa91b8b84fcd083a.jpg?v=1786881585
-    Price: $37.88 USD
+    Price: $37.51 USD
   - [Premium Filter / Matte Black](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-7-spray-settings-chrome?variant=48156206366885)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/6b857d5c1d8f0d46dc181388f5a6c7b5.jpg?v=1786881585
-    Price: $39.26 USD
+    Price: $38.95 USD
   - [Premium Filter / Radiant Rainbow](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-7-spray-settings-chrome?variant=48156206399653)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/a475f1dbf50bb7f0b3ad8cd7dc13ed66.jpg?v=1786881585
-    Price: $12.70 USD
+    Price: $51.94 USD
   - [Carbon Filter / Matte Black (Carbon Filter)](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-7-spray-settings-chrome?variant=48156206432421)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/bfae061f664dccc8f620132ebf7c6213.jpg?v=1786881585
@@ -102,15 +102,15 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/8c036ec06627fececa49b2929530758b.jpg?v=1786881585
     Price: $38.95 USD
   - [Premium Filter / Gold](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-7-spray-settings-chrome?variant=48156206497957)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/5a9b0903679a0ac75d5e85d6e59de9e7.jpg?v=1786881585
-    Price: $192.15 USD
+    Price: $37.51 USD
   - [Premium Filter / Brushed Nickel](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-7-spray-settings-chrome?variant=48156206530725)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/293fba54b224768f96980bf5b8f8e2b6.jpg?v=1786881585
     Price: $43.28 USD
 - [Filtered Showerhead for Hard Water — 5 Spray Modes](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-5-spray-modes-chrome): Filtered showerhead with five spray modes, high-pressure flow, adjustable angle, chrome finish, and tool-free installation with a replaceable filter.
-  Updated: 2026-11-20T19:35:13Z
+  Updated: 2026-11-28T10:35:33Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -126,17 +126,17 @@ Shipping within the United States. Free shipping on all US orders.
   - [Oil Rubbed Bronze](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-5-spray-modes-chrome?variant=48156221243557)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/f64bb99d0e69ff4105f3daf68a265cfd.jpg?v=1786882549
-    Price: $37.94 USD
+    Price: $37.63 USD
   - [Nickel Brushed](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-5-spray-modes-chrome?variant=48156221276325)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/25a3dd0e2b5fbe80502220228ad0d91d.jpg?v=1786882549
-    Price: $37.94 USD
+    Price: $37.63 USD
   - [Golden](https://www.showerheadsco.com/products/filtered-showerhead-for-hard-water-5-spray-modes-chrome?variant=48156221309093)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/972ba282413c52a0b969fc2c67d21380.jpg?v=1786882549
     Price: $37.63 USD
 - [Filtered Handheld Showerhead — 6 Spray Modes, Matte Black](https://www.showerheadsco.com/products/filtered-handheld-showerhead-matte-black): Filtered handheld showerhead with six spray modes, universal G1/2-inch threading, 1.8 GPM flow rate, matte black finish, and replaceable filtration.
-  Updated: 2026-11-21T19:29:06Z
+  Updated: 2026-11-28T10:35:32Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -176,7 +176,7 @@ Shipping within the United States. Free shipping on all US orders.
   - [Square / 2. Matte Black](https://www.showerheadsco.com/products/filtered-handheld-showerhead-matte-black?variant=48156221604005)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/858d7589deb388f0e87a10ae69729c51.jpg?v=1786882552
-    Price: $40.71 USD
+    Price: $34.93 USD
   - [Round (Built-In Power Wash) / 3. Chrome Plated](https://www.showerheadsco.com/products/filtered-handheld-showerhead-matte-black?variant=48156221636773)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/309851a5b327d63459b4b9609f1281d3.jpg?v=1786882553
@@ -192,7 +192,7 @@ Shipping within the United States. Free shipping on all US orders.
   - [Round / 1. Chrome](https://www.showerheadsco.com/products/filtered-handheld-showerhead-matte-black?variant=48156221735077)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/9a5bd8f6b3cb7680af9015aae52c8d02.jpg?v=1786882552
-    Price: $34.93 USD
+    Price: $34.62 USD
   - [Square / 2. Chrome Plated](https://www.showerheadsco.com/products/filtered-handheld-showerhead-matte-black?variant=48156221767845)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/591b9641e8a811957f22785d62a4391b.jpg?v=1786882553
@@ -202,7 +202,7 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/2d7b439c527d47fd6b098d3287c6a254.jpg?v=1786882553
     Price: $58.03 USD
 - [Dual Filtered Showerhead Combo for Hard Water — 10 Modes](https://www.showerheadsco.com/products/dual-filtered-showerhead-combo): Dual filtered showerhead combo with 8-inch rainfall head, 10-mode handheld, universal G1/2 fit, adjustable positioning, and 59-inch stainless steel hose.
-  Updated: 2026-11-19T20:40:13Z
+  Updated: 2026-11-28T10:36:41Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -218,7 +218,7 @@ Shipping within the United States. Free shipping on all US orders.
   - [8 Inch Filtered / Chrome](https://www.showerheadsco.com/products/dual-filtered-showerhead-combo?variant=48156221898917)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/8f29644f43e0b4cb655e24b45deb431a.jpg?v=1786882552
-    Price: $115.76 USD
+    Price: $81.56 USD
   - [8 Inch Standard / Brushed Nickel](https://www.showerheadsco.com/products/dual-filtered-showerhead-combo?variant=48156221931685)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/c21c76dabe4493a2e0a2c29f6445a187.jpg?v=1786882553
@@ -262,9 +262,9 @@ Shipping within the United States. Free shipping on all US orders.
   - [8 Inch Standard / Gold](https://www.showerheadsco.com/products/dual-filtered-showerhead-combo?variant=48156222259365)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/df0939a3f8632ccf4ec6bc4871602ab9.jpg?v=1786882552
-    Price: $101.02 USD
+    Price: $75.38 USD
 - [Filtered Handheld Showerhead — High Pressure, Chrome](https://www.showerheadsco.com/products/filtered-handheld-showerhead-high-pressure-chrome-finish): Filtered handheld showerhead with high-pressure spray, universal 1/2-inch connections, 59-inch stainless steel hose, and replaceable filtration system.
-  Updated: 2026-11-17T23:13:16Z
+  Updated: 2026-11-29T05:19:45Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -282,7 +282,7 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/d2b2de51f8e0d78282b4eb9197632f49.jpg?v=1786882548
     Price: $73.85 USD
 - [Filtered Handheld Showerhead — 6 Spray Modes, Chrome](https://www.showerheadsco.com/products/filtered-handheld-showerhead): Filtered handheld showerhead with six spray modes, a universal G1/2-inch thread, 1.8 GPM flow rate, chrome finish, and replaceable filtration cartridge.
-  Updated: 2026-11-21T19:29:11Z
+  Updated: 2026-11-28T10:35:32Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -290,65 +290,65 @@ Shipping within the United States. Free shipping on all US orders.
   - [Round / 1. Chrome](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222488741)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/9a5bd8f6b3cb7680af9015aae52c8d02_3e670e0b-4387-4993-99ac-52b866793021.jpg?v=1786882553
-    Price: $29.99 USD
+    Price: $34.62 USD
   - [Round / 1. Matte Black (2.0 Carbon)](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222521509)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/05807b66dd30460fe75dc21d3e7c552b_39d194c0-1305-488d-ac31-94f623ca73d9.jpg?v=1786882553
-    Price: $49.78 USD
+    Price: $58.03 USD
   - [Round / 1. Chrome (2.0 Carbon)](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222554277)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/0a7f8438ba15f04b5849d699f4e03bcb_dbefaf00-6516-46f4-89b2-8a8891c1d2cd.jpg?v=1786882553
-    Price: $49.78 USD
+    Price: $58.03 USD
   - [Round / 1. Egyptian Gold](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222587045)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/bbcc7cb8462080f349c24da7e3f1bfdf_4087d064-65a2-42a2-9f64-96e7166eca6d.jpg?v=1786882553
-    Price: $43.60 USD
+    Price: $50.81 USD
   - [Round / 1. Elegant Brushed Nickel](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222619813)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/43d955f435dda6984aca06a81a29ee67_c92ffcbb-9c4b-435d-a9e7-1e4184fb10a0.jpg?v=1786882553
-    Price: $37.30 USD
+    Price: $43.46 USD
   - [Round (Built-In Power Wash) / 3. Matte Black](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222652581)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/1bb8ee64254e48cf737c89153cc7e482_336da569-d6ac-41e7-a60c-2d9c371c7a4e.jpg?v=1786882553
-    Price: $37.30 USD
+    Price: $43.46 USD
   - [Square / 2. Brushed Nickel](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222685349)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/ef16ae534ffc6394048025229bdb7120_50c80eed-d9ac-44ad-a8a0-8c11fe55bbd9.jpg?v=1786882553
-    Price: $41.12 USD
+    Price: $47.92 USD
   - [Round / 1. Brushed Nickel (2.0 Carbon)](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222718117)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/2e6a768efbee48411f510ae56ed1d358_38dfebf3-ad2b-4a95-bcc6-aff3e83ca0b7.jpg?v=1786882553
-    Price: $57.20 USD
+    Price: $66.69 USD
   - [Square / 2. Matte Black](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222750885)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/858d7589deb388f0e87a10ae69729c51_41cd65c3-94e3-45fa-a6a9-74596bd527f2.jpg?v=1786882553
-    Price: $34.94 USD
+    Price: $34.93 USD
   - [Round (Built-In Power Wash) / 3. Chrome Plated](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222783653)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/309851a5b327d63459b4b9609f1281d3_36041a1a-f73a-4332-9308-a99bb0b2e67e.jpg?v=1786882557
-    Price: $37.30 USD
+    Price: $43.46 USD
   - [Round (Built-In Power Wash) / 3. Brushed Nickel](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222816421)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/3aac6de659f26e141df1b3021f0bb834_8c564085-580a-4d2e-9bdc-9222bffb8266.jpg?v=1786882553
-    Price: $44.83 USD
+    Price: $52.25 USD
   - [Round / 1. Matte Black](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222849189)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/d9816e75227f8d434a2de9e9dad75822_7bdfe92f-7ba1-459c-9f9d-6f9c029fd689.jpg?v=1786882553
-    Price: $34.81 USD
+    Price: $40.56 USD
   - [Round / 1. Oil Rubbed Bronze](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222881957)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/f1531d773e9c8276df7607c527f5b1c8_2872fd0a-a0b7-4837-adf4-7ca91a391117.jpg?v=1786882553
-    Price: $43.60 USD
+    Price: $50.81 USD
   - [Square / 2. Chrome Plated](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222914725)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/591b9641e8a811957f22785d62a4391b_1b4eba56-62e0-4688-8ef1-3d3ab6d79fc5.jpg?v=1786882553
-    Price: $33.70 USD
+    Price: $39.26 USD
   - [Square / 2. Oil Rubbed Bronze](https://www.showerheadsco.com/products/filtered-handheld-showerhead?variant=48156222947493)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/2d7b439c527d47fd6b098d3287c6a254_4fd07dce-b69f-47b6-acee-b51aea36f27d.jpg?v=1786882553
-    Price: $49.78 USD
+    Price: $58.03 USD
 - [Filtered Showerhead for Hard Water — High Pressure](https://www.showerheadsco.com/products/filtered-showerhead-hard-water): Filtered showerhead for hard water with high pressure, universal fit for standard shower fixtures, and a filter rated up to 90 days for a family of three.
-  Updated: 2026-11-19T20:34:43Z
+  Updated: 2026-11-28T10:35:32Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -360,13 +360,13 @@ Shipping within the United States. Free shipping on all US orders.
   - [Black](https://www.showerheadsco.com/products/filtered-showerhead-hard-water?variant=48156222423205)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/23fe33389ca35966f534f7bcbe2016e1.jpg?v=1786882546
-    Price: $86.89 USD
+    Price: $86.58 USD
   - [Brushed Metal](https://www.showerheadsco.com/products/filtered-showerhead-hard-water?variant=48156222455973)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/b16ef0b9565fbd21fc6636d0744cbb3e.jpg?v=1786882546
     Price: $86.58 USD
 - [Inline Shower Filter for 1/2-Inch Arms, Chrome Finish](https://www.showerheadsco.com/products/inline-shower-filter-chrome): Inline shower filter for standard 1/2-inch shower arms, with tool-free installation, replaceable cartridges, and compatibility with common shower types.
-  Updated: 2026-11-19T21:54:39Z
+  Updated: 2026-11-29T19:49:25Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -378,7 +378,7 @@ Shipping within the United States. Free shipping on all US orders.
   - [Nickel](https://www.showerheadsco.com/products/inline-shower-filter-chrome?variant=48156223013029)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/db084bd2f2f3ead92e7c08520de06b2c.jpg?v=1786882549
-    Price: $38.83 USD
+    Price: $45.38 USD
   - [Matte Gold](https://www.showerheadsco.com/products/inline-shower-filter-chrome?variant=48156223045797)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/0fe4d656461bf71e278a05e8d26dfb0c.jpg?v=1786882549
@@ -386,11 +386,11 @@ Shipping within the United States. Free shipping on all US orders.
   - [Oil Rubbed Bronze](https://www.showerheadsco.com/products/inline-shower-filter-chrome?variant=48156223078565)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/a48cc9c8b660d233554a9f97de054644.jpg?v=1786882549
-    Price: $55.14 USD
+    Price: $46.60 USD
   - [Matte Black](https://www.showerheadsco.com/products/inline-shower-filter-chrome?variant=48156223111333)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/258cbbdf6212ae8b62b6286e8e8a0744.jpg?v=1786882549
-    Price: $55.14 USD
+    Price: $46.60 USD
 - [3-Pack Shower Filter Cartridges for SSJ781 & DSSJ781](https://www.showerheadsco.com/products/ssj781-dssj781-shower-filter-cartridges): Replace select MakeFit and HOPOPRO shower filters with this 3-pack featuring KDF, calcium sulfite, Maifanshi, negative-ion, and tourmaline media.
   Updated: 2026-11-14T19:33:07Z
   Vendor: Shower Heads Co.
@@ -452,7 +452,7 @@ Shipping within the United States. Free shipping on all US orders.
   Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/1e7f5b63be753ea6f404a05d84eb2928.jpg?v=1786892194
   Price: $37.82 USD
 - [AquaHomeGroup 20-Stage Shower Filter Replacement Cartridge](https://www.showerheadsco.com/products/aquahomegroup-20-stage-shower-filter-cartridge): Replace a compatible 15- or 20-stage shower filter with this AquaHomeGroup cartridge featuring KDF-55, activated carbon, calcium sulfite, and vitamins.
-  Updated: 2026-11-21T23:35:02Z
+  Updated: 2026-11-28T10:35:32Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -472,17 +472,17 @@ Shipping within the United States. Free shipping on all US orders.
   - [4 Count (Pack Of 4) / 20 Stage](https://www.showerheadsco.com/products/aquahomegroup-20-stage-shower-filter-cartridge?variant=48156385869989)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/35f6b8a30a8a0cd2928f40d82d01ef02_66e36791-8480-4157-8dce-fbb80f3e34f0.jpg?v=1786893205
-    Price: $49.32 USD
+    Price: $49.01 USD
   - [2 Count (Pack Of 2) / 20 Stage](https://www.showerheadsco.com/products/aquahomegroup-20-stage-shower-filter-cartridge?variant=48156385902757)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/630a0ae6715e26636437cd13711ec9a1_75a6e6ec-db2a-49bc-b6c6-f86ec0e8733f.jpg?v=1786893205
-    Price: $28.47 USD
+    Price: $28.16 USD
   - [4 Count (Pack Of 4) / 20 Stage With Spin Propeller](https://www.showerheadsco.com/products/aquahomegroup-20-stage-shower-filter-cartridge?variant=48156385935525)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/dfc82797214c78edf636ac760906486a_c9926f5c-a1dd-4c01-b645-848a9ae5aec8.jpg?v=1786893205
-    Price: $46.81 USD
+    Price: $46.56 USD
 - [MakeFit Shower Filter Replacement Cartridge – 1 Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge-1-pack): Replace compatible MakeFit handheld showerhead filters with this multi-stage cartridge featuring KDF-55, calcium sulfite, vitamin C, and mineral media.
-  Updated: 2026-11-21T07:36:17Z
+  Updated: 2026-11-28T03:29:16Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -500,13 +500,13 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/19f6c89b4b6d79c405cb93a0b6b4b95f.jpg?v=1786893203
     Price: $43.28 USD
 - [Magichome Shower Filter Replacement Cartridges – 2 Pack](https://www.showerheadsco.com/products/magichome-shower-filter-replacement-cartridges): Replace compatible Magichome handheld shower filters with this 2-pack featuring 20-layer filtration with KDF, maifan stone, and vitamin C media.
-  Updated: 2026-11-19T12:17:26Z
+  Updated: 2026-11-28T03:29:15Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/3adaebae7401b3b74f78f0f2d1a9b139.jpg?v=1786893204
   - [White](https://www.showerheadsco.com/products/magichome-shower-filter-replacement-cartridges?variant=48156386328741)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/3adaebae7401b3b74f78f0f2d1a9b139.jpg?v=1786893204
     Price: $26.27 USD
   - [White 4Pack](https://www.showerheadsco.com/products/magichome-shower-filter-replacement-cartridges?variant=48156386361509)
@@ -569,13 +569,6 @@ Shipping within the United States. Free shipping on all US orders.
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/3d921991c303247b8b09b57f27643a05.jpg?v=1786893206
     Price: $46.17 USD
-- [ZYNAFLO 15-Stage Shower Filter Cartridges – 2 Pack](https://www.showerheadsco.com/products/zynaflo-shower-filter-replacement-cartridges): Replace compatible shower filters with this 2-pack of ZYNAFLO 15-stage cartridges featuring KDF-55, calcium sulphite, coconut carbon, and mineral media.
-  Updated: 2026-11-09T18:45:16Z
-  Vendor: Shower Heads Co.
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/03fdb85aa865f92974d96daa839b357a.jpg?v=1786893205
-  Price: $27.66 USD
 - [MakeFit Shower Filter Replacement Cartridge – 1 Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge): Replace your MakeFit filtered showerhead cartridge with a multi-stage filter designed to reduce chlorine, fluoride, heavy metals, and other contaminants.
   Updated: 2026-11-21T07:36:15Z
   Vendor: Shower Heads Co.
@@ -595,7 +588,7 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/19f6c89b4b6d79c405cb93a0b6b4b95f_05e96e64-b19e-4146-be7b-ce918827109d.jpg?v=1786893207
     Price: $43.28 USD
 - [AquaBliss SFC100 Shower Filter Replacement Cartridge](https://www.showerheadsco.com/products/aquabliss-sfc100-shower-filter-cartridge): Replace your AquaBliss SF100 or SF220 shower filter with the SFC100 cartridge featuring vitamin C, tourmaline, activated carbon, zeolite, and mineral beads.
-  Updated: 2026-11-19T10:40:00Z
+  Updated: 2026-11-28T10:35:31Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -603,13 +596,13 @@ Shipping within the United States. Free shipping on all US orders.
   - [1](https://www.showerheadsco.com/products/aquabliss-sfc100-shower-filter-cartridge?variant=48156386885797)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/e436ee6aa980573432ca8b82623698e6.jpg?v=1786893210
-    Price: $23.60 USD
+    Price: $23.29 USD
   - [3](https://www.showerheadsco.com/products/aquabliss-sfc100-shower-filter-cartridge?variant=48156386918565)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/eff4a408e99b3ae44a71de096cd52523_39c9cf91-613e-48e2-9d71-d6c391ab07ab.jpg?v=1786893210
     Price: $53.05 USD
 - [Replacement Shower Filter Cartridge 2-Pack — Hard Water](https://www.showerheadsco.com/products/replacement-shower-filter-cartridge): Replacement shower filter cartridge 2-pack for similar-design filter housings. Designed to reduce chlorine, heavy metals, sediment, rust, fluoride and VOCs.
-  Updated: 2026-11-21T23:35:04Z
+  Updated: 2026-11-28T10:35:31Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -617,7 +610,7 @@ Shipping within the United States. Free shipping on all US orders.
   - [2 Count (Pack Of 2) / 20 Stage](https://www.showerheadsco.com/products/replacement-shower-filter-cartridge?variant=48156427059365)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/630a0ae6715e26636437cd13711ec9a1.jpg?v=1786898796
-    Price: $28.47 USD
+    Price: $28.16 USD
   - [1 Count (Pack Of 1) / 20 Stage With Spin Propeller](https://www.showerheadsco.com/products/replacement-shower-filter-cartridge?variant=48156427092133)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/8e0f3eeb70d019457c82b90d2631c931.jpg?v=1786898796
@@ -633,11 +626,11 @@ Shipping within the United States. Free shipping on all US orders.
   - [1 Count (Pack Of 1) / 20 Stage](https://www.showerheadsco.com/products/replacement-shower-filter-cartridge?variant=48156427190437)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/b615fb1e54f15925f790d19dbc303068.jpg?v=1786898796
-    Price: $17.43 USD
+    Price: $17.12 USD
   - [4 Count (Pack Of 4) / 20 Stage With Spin Propeller](https://www.showerheadsco.com/products/replacement-shower-filter-cartridge?variant=48156427223205)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/dfc82797214c78edf636ac760906486a.jpg?v=1786898796
-    Price: $46.81 USD
+    Price: $46.56 USD
 - [Shower Filter Replacement Cartridges for FEELSO – 4 Pack](https://www.showerheadsco.com/products/feelso-shower-filter-replacement-cartridges): Replace compatible FEELSO handheld shower filters with this 4-pack of cartridges designed to filter dust, sediment, rust, impurities, and precipitates.
   Updated: 2026-11-17T23:13:17Z
   Vendor: Shower Heads Co.
@@ -652,10 +645,10 @@ Shipping within the United States. Free shipping on all US orders.
   Updated: 2026-08-18T02:15:33Z
   Total Products: 0
 - [Filtered Showerhead](https://www.showerheadsco.com/collections/filtered-showerhead)
-  Updated: 2026-11-19T21:54:40Z
+  Updated: 2026-11-28T10:35:34Z
   Total Products: 10
 - [Replacement Filter Cartridge](https://www.showerheadsco.com/collections/replacement-filter-cartridge)
-  Updated: 2026-11-21T19:24:53Z
+  Updated: 2026-11-29T19:50:57Z
   Total Products: 18
 
 ## Store Pages
