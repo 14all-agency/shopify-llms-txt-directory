@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2026-04-11T11:58:19Z
 - Contact Email: larolyn.young@gmail.com
-- Updated At: 2026-11-23T00:21:54.635Z
+- Updated At: 2026-11-30T00:25:54.439Z
 
 ## Products
 
 - [Complete Ebon Ritual Skincare Set for Black & Brown Skin | House of Maryland](https://www.houseofmaryland.skin/products/ebon-collection): The full 6-step P.I.E. Ritual in one set. Botanically formulated for melanin-rich skin. Cleanse, exfoliate, hydrate, and glow — $65.
-  Updated: 2026-11-02T00:10:51Z
+  Updated: 2026-11-27T23:15:18Z
   Vendor: House of Maryland
   Product Type: 
   Availability: Available
@@ -58,8 +58,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/balance-body-lotion-6415809.jpg?v=1780906747
   Price: $22.00 USD
-- [Luxury Body Care Bundle for Melanated Skin | House of Maryland](https://www.houseofmaryland.skin/products/body-bundle): Four-step body ritual for Black and Brown skin. Cleanse, exfoliate, hydrate, and seal in glow with botanical ingredients. Save when you bundle.
-  Updated: 2026-10-08T11:30:08Z
+- [The Velvet Body Ritual | Body Care Bundle for Melanin-Rich Skin | House of Maryland](https://www.houseofmaryland.skin/products/body-bundle): Four-step body ritual for Black and Brown skin. Cleanse, exfoliate, hydrate, and seal in glow with botanical ingredients. Save when you bundle.
+  Updated: 2026-11-27T23:12:46Z
   Vendor: House of Maryland
   Product Type: 
   Availability: Available
@@ -894,7 +894,7 @@
 - [About Redefine Your Lifestyle with Intentional Care Products](https://www.houseofmaryland.skin/pages/about): House of Maryland House of Maryland is a ritual-driven lifestyle brand rooted in love, legacy, and intentional care. Created as a tribute to Momma ...
   Updated: 2026-06-08T11:24:15Z
 - [The Ebon Collection, Explore the Ebon Series](https://www.houseofmaryland.skin/pages/the-ebon-collection): The Ebon Collection The Ebon Collection is a ritual-based skincare system created to nourish, restore, and enhance the natural beauty of Black and ...
-  Updated: 2026-06-08T11:06:03Z
+  Updated: 2026-11-26T09:37:00Z
 - [Ebon Bundle Prices – Ritual Skincare for Black & Brown Skin](https://www.houseofmaryland.skin/pages/ebon-bundle-prices): 🛍️ FULL BUNDLE (The Complete Ebon Ritual)⭐ Best Value Intro Offer: $65 (first 30 customers only)Regular Price: $85 Includes: Facial Cleanser Body C...
   Updated: 2026-08-07T00:19:30Z
 - [The Ebon Travel Ritual – 6-Piece Luxury Travel Collection | House of Maryland](https://www.houseofmaryland.skin/pages/the-ebon-travel-ritual): Your ritual. Anywhere. Experience the essence of House of Maryland with our TSA- luxury discovery collection thoughtfully crafted for melan...
@@ -907,8 +907,8 @@
   Updated: 2026-06-14T12:12:46Z
 - [Terms and Condition](https://www.houseofmaryland.skin/pages/terms-and-condition): Terms and Conditions Welcome to House of Maryland. These Terms and Conditions govern your use of our website and your purchase of our premium skinc...
   Updated: 2026-06-14T12:33:03Z
-- [FAQ — House of Maryland | Skincare for Melanin-Rich Skin](https://www.houseofmaryland.skin/pages/faq): Frequently Asked QuestionsEverything you need to know about your ritual, your order, and your skin.Orders & ShippingHow long does shipping take?Sta...
-  Updated: 2026-06-26T16:02:46Z
+- [FAQ — House of Maryland | Skincare for Melanin-Rich Skin](https://www.houseofmaryland.skin/pages/faq): Frequently Asked QuestionsEverything you need to know about your ritual, your order, and your skin.About House of MarylandWhat is House of Maryland...
+  Updated: 2026-11-26T07:53:04Z
 - [What Goes Into Your Ritual — Ebon Collection Ingredients | House of Maryland](https://www.houseofmaryland.skin/pages/ingredients): What Goes Into Your RitualEvery ingredient in the Ebon Collection is chosen with intention — not trend. Here is what is in your products and exactl...
   Updated: 2026-07-11T14:36:30Z
 
