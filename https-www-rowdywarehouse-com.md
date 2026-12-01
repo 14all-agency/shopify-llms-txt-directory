@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-10-01T04:27:42Z
 - Contact Email: rowdywarehouse1@gmail.com
-- Updated At: 2026-11-23T00:36:36.050Z
+- Updated At: 2026-12-01T00:38:03.882Z
 
 ## Products
 
@@ -25,21 +25,28 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/6148774b53804bba356d50972c6ed3bf_64be9c62-f43c-4314-b68e-aff2a59cc7d1.jpg?v=1776386554
   Price: $11.99 USD
 - [ARB Adapter Jic4M Jic4M 2Pk](https://www.rowdywarehouse.com/products/arb-adapter-jic4m-jic4m-2pk): ARB Air Line Adapter Fitting; Male Flare Fitting; JIC-04; 37 Degree Male Flare Fitting On Both Ends; Spanner Size 14mm; Nickel Plated Brass; 2 Pack;
-  Updated: 2026-11-16T19:46:41Z
+  Updated: 2026-11-30T20:06:57Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/83db7bbf170d65c6842714ba21a8b1f9_5a7ce950-f9c1-476c-a697-e27b0c90fa8b.jpg?v=1776243297
   Price: $9.99 USD
+- [ARB Adapter Jic4M Tee 2Pk](https://www.rowdywarehouse.com/products/arb-adapter-jic4m-tee-2pk): ARB Air Line Adapter Fitting; Adapter Tee Fitting; 3 Way; JIC-04; 37 Degree; Male Flare Fitting Tee; Nickel Plated Brass; 2 Pack;
+  Updated: 2026-11-27T20:05:23Z
+  Vendor: ARB
+  Product Type: Air Compressors
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/15c1840ced61e657a8fa5f0180538210_cef263f9-7752-4550-afe0-5898a19611e6.jpg?v=1776170820
+  Price: $16.99 USD
 - [ARB Elbow Jic4M Jic4F 2Pk](https://www.rowdywarehouse.com/products/arb-elbow-jic4m-jic4f-2pk): Use This Fitting To Connect A Male JIC-04 37 Degree Flare Fitting (For Example From A Compressor Outlet) To A Hose Where Space Is Limited And The Hose Must Bend Sharply.
-  Updated: 2026-11-16T19:46:42Z
+  Updated: 2026-11-30T20:06:58Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/95f7e376ddc78ef42e7d2b5caf50f34e_1e287d7a-607b-4f2d-ae76-00f10b9debf5.jpg?v=1776156764
   Price: $11.99 USD
 - [ARB Adapter 1/8BspM Jic4M 2Pk](https://www.rowdywarehouse.com/products/arb-adapter-1-8bspm-jic4m-2pk): ARB Air Line Adapter Fitting; JIC-04; 37 Degree; Flare To 1/8 in. BSP Parallel Fitting w/O-Ring Seal; Spanner Size 14mm; Nickel Plated Brass; 2 Pack;
-  Updated: 2026-11-20T23:06:35Z
+  Updated: 2026-11-30T20:06:53Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
@@ -53,35 +60,35 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/05243bd79c7b3bc6979ef4e81f5cda81_291dfa0f-640f-4d3b-bad4-f3b660fb19d3.jpg?v=1776461523
   Price: $17.99 USD
 - [ARB 90 Elbow Jic4M 1/4NptM 2Pk](https://www.rowdywarehouse.com/products/arb-90-elbow-jic4m-1-4nptm-2pk): ARB Air Systems will supplement the line of air compressors by introducing complete vehicle-specific solutions for enthusiasts looking to equip their vehicles with compressors and accessories. The product range will include items such as air fittings, various lengths of stainless braided PTFE hose, and air chuck mounting solutions. Together, these will provide all the necessary components to fit a complete air compressor system to a 4wd, allowing a vehicle to be outfitted front to back with on-demand air. The ARB 90-Degree Elbow Fitting is used to connect a ? NPT port (such as on an ARB CKM series compressor) to a 07402XX series hose where space is limited, and the hose would otherwise have to bend sharply.
-  Updated: 2026-11-16T19:46:44Z
+  Updated: 2026-11-30T21:09:26Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/19b6f68e9232e0724fbea85531a29397_deccd377-8815-45da-a5ef-e295d6c2d19f.jpg?v=1776321705
   Price: $11.99 USD
 - [ARB Hose Coupling Us Std Jic-4 1Pk](https://www.rowdywarehouse.com/products/arb-hose-coupling-us-std-jic-4-1pk): ARB Air Systems will supplement the line of air compressors by introducing complete vehicle-specific solutions for enthusiasts looking to equip their vehicles with compressors and accessories. The product range will include items such as air fittings, various lengths of stainless braided PTFE hose, and air chuck mounting solutions. Together, these will provide all the necessary components to fit a complete air compressor system to a 4wd, allowing a vehicle to be outfitted front to back with on-demand air. The Hose Coupling is used to mount a hose coupling to suit the ARB high temperature inflation hose to a surface in or on your vehicle. This fitting can then be connected to your ARB compressor with a 07402XX series hose and a 0740101 or 0740105 fitting where necessary.
-  Updated: 2026-11-20T23:06:27Z
+  Updated: 2026-11-30T21:09:30Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/4a364c63dc3b560a1049415920362510_af4b4e72-e03a-4cac-9b75-684a18925b86.jpg?v=1776208493
   Price: $18.99 USD
 - [ARB Hose Coupling Us Std Npt 1Pk](https://www.rowdywarehouse.com/products/arb-hose-coupling-us-std-npt-1pk): The Hose Coupling is a US Industrial Standard (ISO 6150 B) female to 1/4 x 18 NPT male fitting. The Hose Coupling can be used to connect an ARB high temperature inflation hose to the 1/4 NPT port of an ARB compressor, tank, or manifold kit.
-  Updated: 2026-11-16T19:46:44Z
+  Updated: 2026-11-30T23:06:47Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/c3b5fbcbcf9e7d139f42a7254e4deefb_7f4a5178-7f89-4d61-b458-2760d54fa9da.jpg?v=1776320031
   Price: $18.99 USD
 - [ARB Hose Coupling Dust Cap 1Pk](https://www.rowdywarehouse.com/products/arb-hose-coupling-dust-cap-1pk): The Hose Coupling Dust Cap is designed to prevent dust ingress into ARB US Industrial Standard (ISO 6150 B) female fittings with a rubber heat grip. Compatible with fittings 0740111 and 0740112 (not included).
-  Updated: 2026-11-20T23:06:40Z
+  Updated: 2026-11-30T21:09:28Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f36820eff88f7677cd870e001ed6b923_d475c9f7-50a6-410c-bf3e-50efc3c6513f.jpg?v=1776255001
   Price: $5.99 USD
 - [ARB Hose Reinforced Jic-4 0.3M 1Pk](https://www.rowdywarehouse.com/products/arb-hose-reinforced-jic-4-0-3m-1pk): High Flow Stainless Steel Braided PTFE Hose. Use This To Deliver Air From Your ARB Compressor Throughout Your Vehicle.
-  Updated: 2026-11-16T19:46:45Z
+  Updated: 2026-11-25T06:05:32Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
@@ -95,28 +102,28 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/c1e602773f94deb32a3c6f5b321c5cff_6d4bdd25-8006-4347-bd4f-5e90102738aa_h2fad4.jpg?v=1777395795
   Price: $38.99 USD
 - [ARB Hose Reinforced Jic-4 1M 1Pk](https://www.rowdywarehouse.com/products/arb-hose-reinforced-jic-4-1m-1pk): High Flow Stainless Steel Braided PTFE Hose. Use This To Deliver Air From Your ARB Compressor Throughout Your Vehicle.
-  Updated: 2026-11-19T17:11:34Z
+  Updated: 2026-11-30T20:08:08Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/b7b6cc6770987c9181c08c2afc9e01e0_feb3242f-0ab9-458d-b1a7-5f0b10cc070d.jpg?v=1776396207
   Price: $50.99 USD
 - [ARB Air Compressor Reinforced Hose - JIC-4 1.5M 1PK](https://www.rowdywarehouse.com/products/arb-air-compressor-reinforced-hose-jic-4-1-5m-1pk): High Flow Stainless Steel Braided PTFE Hose. Use This To Deliver Air From Your ARB Compressor Throughout Your Vehicle.
-  Updated: 2026-11-20T00:07:55Z
+  Updated: 2026-11-30T15:07:46Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/32551e37bcaac0a1164e91b94965e80a_a98b1334-8b06-4f22-b54e-ec87398d3380_b9pn8w.jpg?v=1777359712
   Price: $59.99 USD
 - [ARB Hose Reinforced Jic-4 2M 1Pk](https://www.rowdywarehouse.com/products/arb-hose-reinforced-jic-4-2m-1pk): High Flow Stainless Steel Braided PTFE Hose. Use This To Deliver Air From Your ARB Compressor Throughout Your Vehicle.
-  Updated: 2026-11-20T23:06:37Z
+  Updated: 2026-11-30T20:08:06Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/52b2d7b584d198198b4cf097c7e64900_f3154340-0568-4330-b350-ac3b8be04287.jpg?v=1776266521
   Price: $71.99 USD
 - [ARB Hose Reinforced Jic-4 3M 1Pk](https://www.rowdywarehouse.com/products/arb-hose-reinforced-jic-4-3m-1pk): High Flow Stainless Steel Braided PTFE Hose. Use This To Deliver Air From Your ARB Compressor Throughout Your Vehicle.
-  Updated: 2026-11-20T00:07:55Z
+  Updated: 2026-11-25T23:06:55Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
@@ -129,15 +136,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/6bfd4be073c79755cb8074d25fcd5c77_95d45841-98ea-4a1e-8000-2d792109a39a.jpg?v=1776446997
   Price: $469.99 USD
+- [ARB Shim Driver](https://www.rowdywarehouse.com/products/arb-shim-driver): ARBs new Air Locker(TM) Shim Driver is a professional automotive differential service tool for installing/servicing common shim pre-loaded differentials. Insufficient carrier bearing pre-load can result in premature bearing failure and ring and pinion failure in all differentials, and possible oil/air leakage issues in an Air Locker(TM) differential. Most common Salisbury style axle assemblies(e.g., Dana Spicer model 44) require the pre-load shims to be tapped into place in order to achieve the required pre-load during set-up. Tapping shims into a tight space from a single point on the outside edge of the shim can cause damage to the shim and render it useless, resulting in extra cost and labor to the installation. As part of ARBs new Air Locker(TM) Tools range of differential service/installation equipment, ARBs Air Locker(TM) Shim Driver is comprised of 6 different sized steel profiles designed to evenly distribute the installation force (from tapping) around the outside edge of a differential shim as it is tapped into place in the assembly. This allows thinner shims to be inserted into tighter places than would be possible without the Shim Driver.
+  Updated: 2026-11-30T22:10:47Z
+  Vendor: ARB
+  Product Type: Differentials
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f3ff9978a000eb1039d9be583b4aaca4_1e443ad8-6246-4837-8564-d34e081875a2.jpg?v=1776423867
+  Price: $85.99 USD
 - [ARB Sp Seal Housing Kit O Rings Included](https://www.rowdywarehouse.com/products/arb-sp-seal-housing-kit-o-rings-included): ARB Sp Seal Housing Kit O Rings Included
-  Updated: 2026-11-16T22:25:36Z
+  Updated: 2026-11-30T22:10:41Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/35035eaa4e43b88b35a4c55ba50e3c3a_00b73a3b-ef73-492f-8d62-62a35a44067d.jpg?v=1776347551
   Price: $121.99 USD
 - [ARB Sp Seal Housing Kit O Rings Included](https://www.rowdywarehouse.com/products/arb-sp-seal-housing-kit-o-rings-included-1): ARB Sp Seal Housing Kit O Rings Included
-  Updated: 2026-11-16T19:46:49Z
+  Updated: 2026-11-30T22:10:39Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
@@ -151,7 +165,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/35035eaa4e43b88b35a4c55ba50e3c3a_27744b34-ed0c-4ec2-b1c0-f515fe60c1c1.jpg?v=1776328275
   Price: $81.99 USD
 - [ARB Sp Seal Housing Kit 129 O Rings Included](https://www.rowdywarehouse.com/products/arb-sp-seal-housing-kit-129-o-rings-included): ARB Sp Seal Housing Kit 129 O Rings Included
-  Updated: 2026-11-16T19:46:50Z
+  Updated: 2026-11-26T01:09:05Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
@@ -172,7 +186,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/35035eaa4e43b88b35a4c55ba50e3c3a_7f9bbc94-44fa-48fd-b741-57e11d4e0762.jpg?v=1776407613
   Price: $90.99 USD
 - [ARB Sp Seal Housing Kit O Rings Included](https://www.rowdywarehouse.com/products/arb-sp-seal-housing-kit-o-rings-included-3): ARB Sp Seal Housing Kit O Rings Included
-  Updated: 2026-11-16T19:46:51Z
+  Updated: 2026-11-25T01:09:30Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
@@ -193,14 +207,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/35035eaa4e43b88b35a4c55ba50e3c3a_d82798d6-68e8-472c-a190-991b4812011f.jpg?v=1776407576
   Price: $118.99 USD
 - [ARB Sp Seal Housing Kit O Rings Included](https://www.rowdywarehouse.com/products/arb-sp-seal-housing-kit-o-rings-included-6): ARB Sp Seal Housing Kit O Rings Included
-  Updated: 2026-11-16T19:46:52Z
+  Updated: 2026-11-24T23:08:55Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/35035eaa4e43b88b35a4c55ba50e3c3a_0729dffa-74aa-4994-b68a-26b86ae5d7da.jpg?v=1776323263
   Price: $132.99 USD
 - [ARB Sp Seal Housing Kit O Rings Included](https://www.rowdywarehouse.com/products/arb-sp-seal-housing-kit-o-rings-included-7): ARB Sp Seal Housing Kit O Rings Included
-  Updated: 2026-11-20T01:11:00Z
+  Updated: 2026-11-30T23:06:38Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
@@ -214,14 +228,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/35035eaa4e43b88b35a4c55ba50e3c3a_e431d88a-b263-4060-867f-76fdd4ca3206.jpg?v=1776219095
   Price: $103.99 USD
 - [ARB Speedy Seal Sii Repair Kit Series 2](https://www.rowdywarehouse.com/products/arb-speedy-seal-sii-repair-kit-series-2): Its frustrating to get flat tires, but sooner or later its going to happen. Being prepared can turn your emergency into a quick fix and save you from using your spare. Supplied in a compact, high visibility carry case, the ARB Speedy Seal Series II, includes all the components necessary to repair up to 40 tubeless radial or cross ply tires, without removing the tire from the vehicle or rim. The perfect companion to your recovery kit, the ARB Speedy Seal II includes a premium spring steel insertion needle with cast handle, hardened steel reamer tool, 40 vulcanizing repair cords, lubricant, quality pliers, blade, spare valve cores, spare valve caps, allen key and a dual chuck pencil type tire gauge to make checking your pressures a snap. Great value at the same affordable price, the updates to the ARB Speedy Seal II over its predecessor includes 10 additional self-vulcanizing repair cords, quality pliers, spare valve stems, blade and improved high-vis orange case, making the ARB Speedy Seal Series II a true all in one kit for emergency tire repairs. Additional packs of self-vulcanizing repair cords (50 cords) can be ordered as part number 10100010 to keep your ARB Speedy Seal Series II stocked and ready for many years of service.
-  Updated: 2026-11-18T18:51:04Z
+  Updated: 2026-11-30T20:08:06Z
   Vendor: ARB
   Product Type: Camping Equipment
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/502e63adc4245c59b7c15741c91aad3d_1513f001-b025-4e05-829d-bbd26461278e.jpg?v=1776474216
   Price: $54.99 USD
 - [ARB Snatch Block Ultra Light 20000](https://www.rowdywarehouse.com/products/arb-snatch-block-ultra-light-20000): ARB snatch blocks feature side plates that sit snug against the pulley, eliminating the possibility of the winch cable becoming trapped between the pulley and the side plates. The groove on the pulley itself tapers down to the center allowing for a variety of cable sizes (1/4-1/2) to be used and ensures the cable is seated securely in the pulley, minimizing lateral movement.
-  Updated: 2026-11-18T00:09:52Z
+  Updated: 2026-11-24T04:18:05Z
   Vendor: ARB
   Product Type: Camping Equipment
   Availability: Available
@@ -241,13 +255,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/35e4d2ba020f711b4725476130a17ff2_c9ce1997-cec5-4259-97de-95cf650789aa.jpg?v=1776150238
   Price: $81.99 USD
-- [ARB Base Camp Chair](https://www.rowdywarehouse.com/products/arb-base-camp-chair): The ARB Base Camp Chair is the perfect all-round chair for traveling. It features a sturdy, sleek black steel frame with contrasting charcoal crossbars. The chair's body is made from 600D polyester and 420D ripstop panels and features a tonal print and internal padding. Padded armrests provide homelike comfort. The chair also features a rear mesh storage pocket and a swivel cup holder to keep your drink close. A spacious 600D polyester carry bag accompanies the chair, featuring webbing straps and a premium shoulder pad for easy storage and carrying.
-  Updated: 2026-11-14T19:17:38Z
-  Vendor: ARB
-  Product Type: Camping Equipment
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/9d0706c15436fc8c353ca7412c2eea50L_f2786791-ded7-4c9b-aff9-980724744490_vcg6g0.jpg?v=1777388948
-  Price: $80.99 USD
 - [ARB Hydraulic Recovery Jack](https://www.rowdywarehouse.com/products/arb-hydraulic-recovery-jack): What happens when engineers get creative and bring hydraulic technology into the recovery space? Theres little doubt that the traditional farm jack is a handy piece of equipment to have when youre driving off road. You can use it to move your vehicle out of awkward situations, lifting vehicles to fill in voids beneath the tires or even as a bead breaker when you have to make a tire repair. But, as we all know, farm jacks can be dangerous. Theyre inherently unstable and there are countless YouTube videos of users getting injured from a rogue handle or getting their hands caught between the handle and the body of the jack. With this problem in mind, ARBs team of engineers was determined to come up with a better solution to the unsafe farm jack problem. The focus was to design a safer and easier mechanical jack while being lighter and more compact. Adding a new dimension to traditional techniques, the long-travel ARB JACK is backed by the unique power of hydraulic technology. Kicking into action when even the lightest force is applied to the handle, the hydraulics will smoothly jack the vehicle up at .5in increments with each downward maneuver. While in action, a black rubber body bumper shields the vehicle from risk of damage during the recovery. The easy-to-access red lowering lever ensures lowering the vehicle is achieved swiftly and safely thanks to the two-stage descent feature and safety stop. With the press of a lever, the user is able to adjust the lower speed between a slow or rapid descent. Carefully designed on the basis of matching ergonomic form with safe and reliable functionality, the handles high position and top pivot function provides users with ultimate control while preventing the need to uncomfortably kneel down to operate. Standing true to its adaptable character, JACK features an adjustable foot that can be rotated 360? via the shaft to match the angle of the terrain and reach a firm, stable connection between the base and ground.
   Updated: 2026-11-20T16:19:42Z
   Vendor: ARB
@@ -262,13 +269,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/adc7c6e67feb28d0565c7c8d68b05c20_e8dda98b-4c39-4942-a6c7-7288243c921c.jpg?v=1776318625
   Price: $58.99 USD
-- [ARB Threaded Socket Surface Mount ARB Fridge](https://www.rowdywarehouse.com/products/arb-threaded-socket-surface-mnt-arb-fridge): The Threaded Socket Surface Mount provides a replacement for your ARB Fridge Freezer.
-  Updated: 2026-11-16T19:46:57Z
-  Vendor: ARB
-  Product Type: Fridges
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/4f9bc21480364abdf42e70d744207f4d_a0845f1a-82fa-4a77-8b64-760a8cbe0161.jpg?v=1776277830
-  Price: $11.99 USD
 - [ARB Fridge Tie Down Kit Elements 63Q](https://www.rowdywarehouse.com/products/arb-fridge-tie-down-kit-elements-63q): For semi-permanent or temporary securing of the Elements Fridge Freezer, a new tie down system has been developed. The system incorporates unique replacement fridge handle fasteners to accept the stainless steel strap brackets that also double up as a convenient bottle opener. Lower brackets can be directly mounted to provisions on the Elements Fridge Slide or to any other hard surface. Another handy addition is the power cable retention buckle that keeps cords away from moving parts to avoid damage.
   Updated: 2026-11-16T19:46:57Z
   Vendor: ARB
@@ -284,7 +284,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/222ac47f4daeaf3eac4f0d3c697afcef_3952de8c-fe41-4ef5-8176-4324cc2bea5f.jpg?v=1776235339
   Price: $173.99 USD
 - [ARB Zero Fridge Freezer Tie Down Kit (For arb10802602)](https://www.rowdywarehouse.com/products/arb-zero-fridge-freezer-tie-down-kit-for-arb10802602): For semi-permanent or temporary securing of the Zero Fridge Freezer, a new tie- down system has been developed. The system attaches directly below the fridge handle using a stainless steel bracket system. Lower brackets can be directly mounted to provisions on the Zero Fridge Slide or to any other hard surface.
-  Updated: 2026-11-18T20:08:26Z
+  Updated: 2026-11-27T20:05:26Z
   Vendor: ARB
   Product Type: Fridges
   Availability: Available
@@ -312,7 +312,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/05542a2bab8d3ad2ef1cd88b2bc9741a_5ef82103-09eb-466a-9d88-b06500440333.jpg?v=1776240175
   Price: $193.99 USD
 - [ARB Zero Fridge Transit Bag- For Use with 73Q Dual Zone Fridge Freezer](https://www.rowdywarehouse.com/products/arb-zero-fridge-transit-bag-for-use-with-73q-dual-zone-fridge-freezer): Protect your ARB Zero Fridge/Freezer and boost cooling efficiency with the ARB Zero Fridge Transit Bag. Discover ARB coolers solutions today.
-  Updated: 2026-11-02T17:06:46Z
+  Updated: 2026-11-30T22:10:38Z
   Vendor: ARB
   Product Type: Fridges
   Availability: Available
@@ -326,7 +326,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/15b3592f0f5cc1a428c5de2d3b4a8c14_80ed020d-7430-406a-a662-30f8dac0fa4d.jpg?v=1776196973
   Price: $231.99 USD
 - [ARB Cord Dc Screw/Cig Type](https://www.rowdywarehouse.com/products/arb-cord-dc-screw-cig-type): A new DC plug which will be standard specification within ALL ARB fridges in the very near future. The DC lead provides for installation into a standard cigarette DC power outlet in a vehicle, ideal for the weekend picnic. For the more adventurous 4WD owner who wants to minimize the voltage drop in the electrical connection and have a secure plug when traversing corrugated roads, the cigarette plug tip can be removed and the special two pin plug can be screwed into the matching ARB power socket for a secure connection.
-  Updated: 2026-11-19T17:45:52Z
+  Updated: 2026-11-26T10:45:50Z
   Vendor: ARB
   Product Type: Fridges
   Availability: Available
@@ -340,21 +340,21 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/c9eb4566f269966edc25ca5a1438583a_e2b6713d-47de-4360-973c-3c7f98747eac_g2v3pf_36dc5k.jpg?v=1780816880
   Price: $69.99 USD
 - [ARB Pump Up Kit US STD 7M 150 PSI High Temp V2 Orange](https://www.rowdywarehouse.com/products/arb-pump-up-kit-us-std-7m-150-psi-high-temp-v2-orange): Airing and maintaining a proper tire pressure is critical, and now you can get back on the trails more quickly with the durable and user-friendly Pump Up Kit featuring a high-temperature air hose and accessories. The high-quality internal structure of the air hose prevents kinking and unwanted bending during use. The quick-connect air coupling ensures air leaks are a thing of the past and includes a dust cap that keeps dirt and moisture out. Tire inflation is a breeze with the quick-connect inflator chuck that securely grips the tire valve preventing leaks and the need to hold it in place. Simply click it on and let it do the work.
-  Updated: 2026-11-20T16:16:38Z
+  Updated: 2026-12-01T00:05:28Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/74540e97d880b772465f783a07de67ce_124d6e03-74b1-44f3-ac26-5a90d64d4c6b_71am8u_v4lgr7.jpg?v=1780715550
   Price: $99.99 USD
 - [ARB Remote Hose Coupling Mount Kit](https://www.rowdywarehouse.com/products/arb-remote-hose-coupling-mount-kit): A Kit To Allow Mounting Of An ARB US Industrial Standard Quick Connect Hose Coupling Anywhere On A Vehicle. Designed For Use With An ARB Compressor And 07402XX Series Braided Hose. The Kit Includes A Female US Industrial Standard Fitting And A Bracket Which Allows Mounting Of The Fitting In 3 Different Orientations To Suit Every Application.
-  Updated: 2026-11-19T17:46:07Z
+  Updated: 2026-11-25T23:06:57Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/2a4481489f6f2d0ed5ed863a26199fb2_7cf3cfcd-0887-4933-9998-fa52cf208289.jpg?v=1776318607
   Price: $55.99 USD
 - [ARB Air Filter Relocation Kit](https://www.rowdywarehouse.com/products/arb-air-filter-relocation-kit): Where An ARB CKM Series Compressor Is Mounted On A Vehicle And May Be Submersed During Water Crossings, This Kit Allows Relocation Of The Air Filter To Above The Waterline. This Kit Can Also Be Used Where The Compressor Is Mounted In Hot Or Dusty Environments, To Relocate The Air Filter To A Position That Allows Intake Of Cool, Clean Air.
-  Updated: 2026-11-16T19:47:00Z
+  Updated: 2026-11-24T19:08:33Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
@@ -368,21 +368,21 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/c24841de7ad38fd592076dbbc492eb72_b94326b7-7d47-4f39-88bb-7608fbe948e0.jpg?v=1776213063
   Price: $39.99 USD
 - [ARB Manifold Kit Ckmta](https://www.rowdywarehouse.com/products/arb-manifold-kit-ckmta): Designed to work seamlessly with ARB's maximum performance on-board compressors, the Air Locker(TM) Manifold Kit enables easy installation of Air Locker(TM) solenoids to an air source such as a compressor or regular gas bottle. With a working pressure of 150Psi (1030kPa), the manifold kit incorporates multiple ports for use with ARB's Pump Up kit, as well as mounting brackets, and a Teflon stainless steel braided hose designed to cool air supply for tire inflation.
-  Updated: 2026-11-19T17:45:55Z
+  Updated: 2026-11-30T23:06:46Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/271a6e818dba7ca44f7f254af779bd73_239a4f7d-b273-4f1f-98ad-5d57de65eb61.jpg?v=1776220991
   Price: $99.99 USD
 - [ARB 4L Alloy Air Tank w/ 4 Fittings for High Output Compressors](https://www.rowdywarehouse.com/products/arb-4l-alloy-air-tank-w-4-fittings-for-high-output-compressors): Ideal for use with ARB’s Air Compressors and rated to a maximum working pressure of 150 psi, the 1-gallon Aluminum Air Tank delivers high volume air output suitable for rapid tire inflation and running most air powered tools.
-  Updated: 2026-11-18T16:48:59Z
+  Updated: 2026-11-27T18:09:19Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/d58f70b71fa70b43cc9a1323f34c299b_8acee6c3-e561-44fe-a252-4fe45c8f0ab2.jpg?v=1776464725
   Price: $189.99 USD
 - [ARB BASE Rack Tie Down (Eyebolt x4)](https://www.rowdywarehouse.com/products/arb-baserack-tie-down-eyebolt-x4): The BASE Rack takes accessories and cargo loading to a whole new level of simplicity, speed and personalisation. With a choice of sizes, accessories and attachments, you can truly Make It Your Own. By incorporating a dovetail extrusion around both the full perimeter and along each edge of the internal beams, the BASE Rack provides endless mounting and attachment options. Adding, removing and repositioning accessories and roof loads is quick and easy with the BASE Rack's dovetail system, making it easier to install and remove individual items without disturbing the whole load. Plus, unlike traditional roof rack channels, the BASE Rack dovetail extrusion won't collect dust and debris. Each BASE Rack accessory or fixture attaches to the rack with a simple clamp mount, including larger hardware such as Hi-Lift(TM) Jack mounts, rollers, recovery boards and even a BASE Rack custom light bar.
-  Updated: 2026-11-21T17:06:34Z
+  Updated: 2026-11-24T22:10:56Z
   Vendor: ARB
   Product Type: Roof Rack
   Availability: Available
@@ -396,7 +396,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/0905543d58bbd20533873e00a98036eb_b3d6ac6a-385d-423b-8ed8-25bb20cb468a.jpg?v=1776203704
   Price: $23.99 USD
 - [ARB BASE Rack T-Slot Adaptor - Pair](https://www.rowdywarehouse.com/products/arb-base-rack-t-slot-adaptor-pair): The BASE Rack takes accessories and cargo loading to a whole new level of simplicity, speed and personalisation. With a choice of sizes, accessories and attachments, you can truly Make It Your Own. By incorporating a dovetail extrusion around both the full perimeter and along each edge of the internal beams, the BASE Rack provides endless mounting and attachment options. Adding, removing and repositioning accessories and roof loads is quick and easy with the BASE Rack's dovetail system, making it easier to install and remove individual items without disturbing the whole load. Plus, unlike traditional roof rack channels, the BASE Rack dovetail extrusion won't collect dust and debris. Each BASE Rack accessory or fixture attaches to the rack with a simple clamp mount, including larger hardware such as Hi-Lift(TM) Jack mounts, rollers, recovery boards and even a BASE Rack custom light bar.
-  Updated: 2026-11-19T16:26:46Z
+  Updated: 2026-11-30T21:09:26Z
   Vendor: ARB
   Product Type: Roof Rack
   Availability: Available
@@ -417,14 +417,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/dd23db3cd4041c80cf1f5252ce27a69b_76460af0-db79-4d30-8bad-2e5f47450052.jpg?v=1776141024
   Price: $60.99 USD
 - [ARB BASE Rack Shovel Holder](https://www.rowdywarehouse.com/products/arb-base-rack-shovel-holder): Easily store your shovel or spade on your BASE Rack with this rattle free mount. With the innovative dovetail extrusion, you can quickly attach the mount into any of the four unique mounting positions. This lockable solution uses a flip open, quick release system with high clamping force and ease and speed of use. The mount is UV stable and stands up to the harshest environments.
-  Updated: 2026-11-19T15:46:35Z
+  Updated: 2026-11-27T20:05:27Z
   Vendor: ARB
   Product Type: Roof Rack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/19edd6f622cedfc50ff1ad4b8883ddc2_f3311d61-90b4-4e67-949f-1d6618203a05.jpg?v=1776302306
   Price: $76.99 USD
 - [ARB BASE Rack Recovery Track Bracket](https://www.rowdywarehouse.com/products/arb-baserack-recovery-track-bracket): The BASE Rack takes accessories and cargo loading to a whole new level of simplicity, speed and personalisation. With a choice of sizes, accessories and attachments, you can truly Make It Your Own. By incorporating a dovetail extrusion around both the full perimeter and along each edge of the internal beams, the BASE Rack provides endless mounting and attachment options. Adding, removing and repositioning accessories and roof loads is quick and easy with the BASE Rack's dovetail system, making it easier to install and remove individual items without disturbing the whole load. Plus, unlike traditional roof rack channels, the BASE Rack dovetail extrusion won't collect dust and debris. Each BASE Rack accessory or fixture attaches to the rack with a simple clamp mount, including larger hardware such as Hi-Lift(TM) Jack mounts, rollers, recovery boards and even a BASE Rack custom light bar.
-  Updated: 2026-11-02T16:10:56Z
+  Updated: 2026-11-27T20:05:24Z
   Vendor: ARB
   Product Type: Roof Rack
   Availability: Available
@@ -452,14 +452,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/7429db4d63407b3977d4113222ab5fb3_036e8be6-1b6d-48bf-8202-bbeb9363f86b.jpg?v=1776263308
   Price: $594.99 USD
 - [ARB BASE Rack Alloy Block Set](https://www.rowdywarehouse.com/products/arb-base-rack-alloy-block-set): The BASE Rack takes accessories and cargo loading to a whole new level of simplicity, speed and personalization. One of the most versatile BASE Rack accessories, the Alloy Block Set Nut and Bolt Kit is a set of four powder-coated aluminum blocks that attach to the dovetail on any location of the BASE Rack. Configure your BASE Rack for about any cargo load with these must-have attachments. By incorporating a dovetail extrusion around both the full perimeter and along each edge of the internal beams, the BASE Rack provides endless mounting and attachment options. Adding, removing and repositioning accessories and roof loads is quick and easy with the BASE Rack's dovetail system, making it easier to install and remove individual items without disturbing the whole load. Plus, unlike traditional roof rack channels, the BASE Rack dovetail extrusion won't collect dust and debris.
-  Updated: 2026-11-16T19:47:03Z
+  Updated: 2026-11-25T17:09:27Z
   Vendor: ARB
   Product Type: Roof Rack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/53141b023fff6c45f7358adf0d9451f4_817a654e-d079-4700-a29d-33a7d22767ea.jpg?v=1776389613
   Price: $90.99 USD
 - [ARB Sp Nipple Solenoid Alu 12Vdc1/8In](https://www.rowdywarehouse.com/products/arb-sp-nipple-solenoid-alu-12vdc1-8in): ARB provides a wide range of compressor components and replacement parts. The line includes air hoses, air fittings and air chucks, manifold kits, and mounting solutions.
-  Updated: 2026-11-16T19:47:03Z
+  Updated: 2026-11-23T17:09:17Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
@@ -480,14 +480,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/4c736147499b3b8cf3fa9f08442b7824_8de96727-9955-4a8a-a10e-575420baf58a.jpg?v=1776170839
   Price: $29.99 USD
 - [ARB O Ring Set 8 Ckma/P](https://www.rowdywarehouse.com/products/arb-o-ring-set-8-ckma-p): The ARB Compressor O-Ring Set comes in a package of 8 and can be used with ARB CKMA and CKMP Compressors.
-  Updated: 2026-11-16T19:47:03Z
+  Updated: 2026-11-30T21:09:24Z
   Vendor: ARB
   Product Type: Air Compressors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/104e8602de2218c53627560c527f8dc7_3738d202-cc05-4e3d-b826-82f701cbe68b.jpg?v=1776290969
   Price: $25.99 USD
 - [ARB Spacer Kit Warn Lmw](https://www.rowdywarehouse.com/products/arb-spacer-kit-warn-lmw): ARB offers a wide array of bumper accessories such as winch installation kits, driving lights, looms, license plate kits, and hardware to complement our range of different bumpers, from the sleek Deluxe and Sahara styles, to the more functional Commercial bumper.
-  Updated: 2026-11-22T14:40:53Z
+  Updated: 2026-11-30T15:36:25Z
   Vendor: ARB
   Product Type: Bull Bars
   Availability: Available
@@ -501,7 +501,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/67bd2e9650868e0cdbe83d7b67df169e_69470a6c-0dd4-4b2b-8570-a849df39cc95.jpg?v=1776240186
   Price: $123.99 USD
 - [ARB Light Loom Deutsch Sckts](https://www.rowdywarehouse.com/products/arb-light-loom-deutsch-sckts): With the introduction of the new ARB Intensity LED driving lights and their use of Deutsch waterproof connectors, ARB has developed a new loom based on the 3500440 Auxiliary Lighting Loom. The new loom features the same mouse style switch and harness, with Deutsch DT-06 connectors in place of the bullet type connectors used for ARB fog lights and IPF lights.
-  Updated: 2026-11-16T19:47:05Z
+  Updated: 2026-11-27T22:10:58Z
   Vendor: ARB
   Product Type: Wire Loom
   Availability: Available
@@ -515,7 +515,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/2cf5d3d52164aa815d56c57cc8419d67_5d540ef0-4e7d-4bfb-8e91-2a57cb47c5a6.jpg?v=1776334507
   Price: $55.99 USD
 - [ARB Fog Light Kit LH & RH - Small](https://www.rowdywarehouse.com/products/arb-fog-light-kit-lh-rh-small): Optional fog light installation kit for vehicles with OE Factory Fog Lights. Different part numbers required to install the optional foglight kit for vehicles that did not come with OE Fog Lamps. See vehicle application guide for details.
-  Updated: 2026-11-17T15:17:46Z
+  Updated: 2026-11-27T22:11:10Z
   Vendor: ARB
   Product Type: Fog Lights
   Availability: Available
@@ -529,28 +529,21 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/da6001c3bf563702e56f22e98df96b4c_8e3d5b2f-c3bc-4a39-8b1e-8e9e98450e36.jpg?v=1776192419
   Price: $145.99 USD
 - [ARB Universal Switch Coupling Bracket](https://www.rowdywarehouse.com/products/arb-universal-switch-coupling-bracket): Like the unique destinations off-roaders travel to, each vehicle is different from the next. The Universal Switch Coupling Bracket from ARB helps you create a purposeful 4x4 vehicle by making the installation process that much easier.
-  Updated: 2026-11-16T19:47:05Z
+  Updated: 2026-11-23T20:08:07Z
   Vendor: ARB
   Product Type: Wiring Connectors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/14476d642ec23b0cf1036187a4628db4_fd87d660-64cc-4667-9ba9-1de1d5e714bc.jpg?v=1776289378
   Price: $39.99 USD
-- [ARB Lamp Kit Led Indicator ](https://www.rowdywarehouse.com/products/arb-lamp-kit-led-indicator-): ARB offers a wide array of bumper accessories such as winch installation kits, driving lights, looms, license plate kits, and hardware to complement our range of different bumpers, from the sleek Deluxe and Sahara styles, to the more functional Commercial bumper.
-  Updated: 2026-11-22T14:40:53Z
-  Vendor: ARB
-  Product Type: Bull Bars
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/7762c5295879705cb870840576458633_63f15c37-da96-4e70-8086-418fced980f3.jpg?v=1776417308
-  Price: $139.99 USD
 - [ARB Deluxe Awning Room W/Floor 2.5M98Lg 2500X2500mm 98X98In](https://www.rowdywarehouse.com/products/arb-dlxe-awn-room-w-flr-2-5m98lg-2500x2500mm-98x98in): The Deluxe Awning room features a durable waterproof floor and its own separate ceiling, enhancing insulation from the sun. All 4-wall panels incorporate zipper operated access doors. The rear wall, located towards the vehicle, can be unzipped to provide access to the vehicle. The mesh pocket organize can be located on the right or left of the rear panel to house your magazines or personal items, helping everything have its place. Two zippered ports located in the top corners allow for power cable access and power cord guides are incorporated into the roof corners to keep cables tidy and safe. The 3 exterior walls are dual layers, featuring solid external panels, which can be zipped closed for protection and privacy or rolled up to reveal the internal mesh panels. The D shaped front mesh panel can be fully opened to reveal the natural setting while the side mesh incorporates zippers in the middle and base to accommodate entry and exit of the room.
-  Updated: 2026-11-16T19:47:07Z
+  Updated: 2026-11-24T20:06:59Z
   Vendor: ARB
   Product Type: Awnings & Panels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1200694e72410911e94c432898e069a0_101f753a-f445-4586-a2d7-6bad5a00766a_3ox70w.jpg?v=1777356555
   Price: $307.99 USD
 - [ARB Awning Bracket L Galvanized](https://www.rowdywarehouse.com/products/arb-awning-bkt-l-galvanised): The OS850 awning bracket is designed with welded gussets to provide additional strength when awnings are mounted to roof bars on vehicles used off road or under extreme conditions. Zinc plated and powder coated for corrosion resistance and designed to mount either upright or inverted, the OS850 awning bracket is 50 mm wide allowing it to fit over both Thule SquareBar and Rhino Heavy Duty in the inverted position, or upright using T-bolts or channel nuts on Thule ProfessionalBar, WingBar and AeroBar or Rhino Heavy Duty. Pre-drilled to accept 8mm bolts, at least 2, but preferably 3 bolts should be used to mount to the roof bar for maximum strength. The outer bolt hole between the gussets must always be used for the gusset to be effective. Three slotted 6mm holes are provided to mount the awning. The 813402 awning bracket is not supplied with hardware. Due to different bar designs, it is recommended to use T-bolts and channel nuts supplied by the roof bar manufacturer. Units are now in stock with additional shipments due mid June. The current awning bracket P/No OS3071 has recently been upgraded from 3mm to 4mm construction however it is considered lighter duty and designated for highway use.
-  Updated: 2026-11-16T19:47:07Z
+  Updated: 2026-11-24T21:07:57Z
   Vendor: ARB
   Product Type: Awnings & Panels
   Availability: Available
@@ -564,7 +557,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/127ad32a154ab40393cd3a02dd25f2a9_25d04832-d11e-4f68-9465-d2b7145718d0.jpg?v=1776222337
   Price: $15.99 USD
 - [ARB Awning Pvc Bag 1.25M49Lg Usa/Ca Spec 1250X2100mm49X83](https://www.rowdywarehouse.com/products/arb-awning-pvc-bag-1-25m49lg-usa-ca-spec-1250x2100mm49x83): Attaching neatly to most vehicles, these self-standing retractable awnings fit onto the side of most roof racks and roof bars, and are conveniently stored for immediate use on arrival. Specifically designed for harsh wilderness conditions, the awnings feature anodized height adjustable telescopic legs, hook and loop ties to secure roof, thick reinforced aluminum extrusions all secured and free from the outside elements in a heavy duty nylon reinforced PVC bag. Constructed from tough PU coated 300gsm poly/cotton rip stop canvas, the awnings are fully waterproof and offer a UVP 50+ rating. ARB Awnings come in three great sizes, and fit up to 6.9ft (2.1m) high mounting points. (Length being the distance from the vehicle out). Comes with pegs and guy ropes for securing legs, stainless steel mounting nuts and bolts and comprehensive instructions.
-  Updated: 2026-11-19T00:07:56Z
+  Updated: 2026-11-27T14:53:26Z
   Vendor: ARB
   Product Type: Awnings & Panels
   Availability: Available
@@ -578,14 +571,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/36805c820631d2d7f169877ed1cb6d9e_06769680-d81f-45fa-bfcb-33ec46d60857_9oi35r.jpg?v=1777392042
   Price: $118.99 USD
 - [ARB Air Locker Switch Bracket 1Gang](https://www.rowdywarehouse.com/products/arb-air-locker-switch-brkt-1gang): ARB Air Locker(TM) Switch Bracket; 1 Gang; for use with ARB Air Locker(TM) s.
-  Updated: 2026-11-16T23:09:46Z
+  Updated: 2026-11-24T18:08:03Z
   Vendor: ARB
   Product Type: Differentials
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/837959d01c3ad0773012e4ccdab05433_992f3087-da98-4888-898b-b91600d9af51.jpg?v=1776357825
   Price: $9.99 USD
 - [ARB Air Locker Switch Bracket 2Gang](https://www.rowdywarehouse.com/products/arb-air-locker-switch-brkt-2gang): ARB Air Locker(TM) Switch Bracket; 2 Gang; for use with ARB Air Locker(TM) s.
-  Updated: 2026-11-16T19:47:11Z
+  Updated: 2026-11-30T21:09:26Z
   Vendor: ARB
   Product Type: Differentials
   Availability: Available
@@ -613,7 +606,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/63ef81f6d4006e91d4b5de2b788a6584_690bad65-26ff-4a33-aeb0-43d461205510_wucb5x.jpg?v=1777399559
   Price: $68.99 USD
 - [ARB Recovery Damper](https://www.rowdywarehouse.com/products/arb-recovery-damper): One winching precaution is the fitting of a recovery damper prior to a load being applied. In the unlikely event of a wire rope or strap failure, the recovery damper will absorb most of the energy in the cable or strap, significantly reducing the recoil. ARBs recovery damper is manufactured from heavy duty vinyl and features storage pockets which come in handy for carrying snatch blocks and shackles when walking from your 4wd to an anchor point. As recovery dampers are now mandatory accessories for most 4wd competitions, the ARB damper exceeds minimum competition weight requirements.
-  Updated: 2026-11-16T19:47:14Z
+  Updated: 2026-11-27T22:11:06Z
   Vendor: ARB
   Product Type: Tow Straps
   Availability: Available
@@ -627,7 +620,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f2d7af33ddeddf08db95b3c373d3393f_69d11892-8d43-4853-b7bf-7f77a3d78d26.jpg?v=1776334528
   Price: $106.99 USD
 - [ARB E-Z Deflator Kit Psi Gauge](https://www.rowdywarehouse.com/products/arb-e-z-deflator-kit-psi-gauge): The unique, patented design of the E-Z deflator allows for removal of the valve core for rapid tire deflation, while also providing accurate pressure reading via the simple movement of a sliding valve. Corrosion Resistant Brass/Stainless Deflator Tool. Quality Bronze Bourdon Tube Gauge Design Ensures Accuracy is Not Affected by Changes in Temperature, Humidity or Altitude. Fully Geared, Solid Brass Precision Movement. Protective Rubber Gauge Guard. Easy to Read Dial with One PSI Increments. Thoroughly Designed and Tested to Ensure Accuracy. Includes Protective Canvas Pouch and Instruction Sheet.
-  Updated: 2026-11-22T21:09:22Z
+  Updated: 2026-11-28T18:09:46Z
   Vendor: ARB
   Product Type: Hardware Kits - Other
   Availability: Available
@@ -641,7 +634,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1f8e48d0fb01115a63d1b757d42295cb_66dd34b1-8c58-41cb-b404-b2eaced9aaf4.jpg?v=1776481050
   Price: $74.99 USD
 - [ARB Snatch Strap 24000Lb](https://www.rowdywarehouse.com/products/arb-snatch-strap-24000lb): This ability to stretch is a distinction between a snatch strap and a tow strap, ARB Snatch Strap is elastic when under load whereas a tow strap is not, the benefits of which are twofold. Firstly, the kinetic energy generated by the elasticity actually aids the recovery itself, and secondly, the elasticity greatly reduces the likelihood of vehicle damage during recovery. The enormous weight of each 4x4 and the weighted force of whatever caused the immobilization puts enormous strain on the point where the strap is attached, and without some elasticity, there is a substantial risk of damaging the vehicle. For vehicle recovery, a snatch strap is more suitable than a tow strap.
-  Updated: 2026-11-16T19:47:16Z
+  Updated: 2026-11-28T20:06:32Z
   Vendor: ARB
   Product Type: Tow Straps
   Availability: Available
@@ -655,7 +648,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/afb6f5769df0ce04b0b04fe38d0bc96f_451b31f6-be32-4d09-a9f3-63e2bdd75833.jpg?v=1776200578
   Price: $134.99 USD
 - [ARB Tree Protector 10Ft](https://www.rowdywarehouse.com/products/arb-tree-protector-10ft): When using a tree as an anchor point in a recovery situation, wrapping cable, rope or chain around it causes damage to both your equipment and the tree. Tree trunk protectors help eliminate the risk of ring barking and ensure safe vehicle recovery while keeping your recovery gear undamaged and anchor point unharmed.
-  Updated: 2026-11-16T19:47:17Z
+  Updated: 2026-11-30T01:08:26Z
   Vendor: ARB
   Product Type: Tow Straps
   Availability: Available
@@ -676,42 +669,49 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/7dfb47b5153406f28059acdfe55361da_ca4f2a3f-9ebf-4a1e-9c63-d9527d31d2c9.jpg?v=1776182371
   Price: $1,696.99 USD
 - [ARB Airline Service Kit - 5mm Blue](https://www.rowdywarehouse.com/products/arb-airline-service-kit-5mm-blue): Kit includes 6 ft. blue nylon hose, emergency line coupler, and spare ferrules. Kit does not include tube support, compression nuts or retaining spring.
-  Updated: 2026-11-17T19:34:56Z
+  Updated: 2026-11-30T22:10:47Z
   Vendor: ARB
   Product Type: Differentials
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/3489057b34a5f52a49ac68e2a9c4aaf2_c859b860-b6df-4766-a99f-5e26f9a7af76_s2zrve.jpg?v=1777362432
   Price: $39.99 USD
+- [ARB Drawer Fridge Cable Guide](https://www.rowdywarehouse.com/products/arb-drawer-fridge-cable-guide): Messy and pinched cables for your fridge or batteries are now a thing of the past with the ARB Cable guide accessory. Guiding your cables, a nylon cable track prevents pinching and keeps it from being crushed by fridge rollers or frayed on sharp points. The cable guide provides an enclosed track for your fridge or battery cables to seamlessly move with the sliding motion of the fridge roller and prevents cables dropping down into your drawer below or getting caught on your cargo while in motion. Using two powder-coated brackets to assist with mounting and aligning of the cable guide, it assists in positioning your cables before they enter the cable runner. Suitable for use with most automotive cables and ARB roller floors (RF), (RFH) and (RDRF) drawer modules of any size. The cable guide can be shortened to accommodate fridge size and drawer length. It includes an S Bracket suitable for RDRF applications while the flat bracket is suitable for RF/RFH modules with RFFKADP adaptors. Cables can be run under side floors or power outlets added to the side floors for a more professional finish and free from moving cargo.
+  Updated: 2026-11-27T20:05:22Z
+  Vendor: ARB
+  Product Type: Tool Storage
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/c610668ea745c1291c58d96ed6562e6e_929f0d85-ff95-4bab-8202-8a72159c8912_e6bhez.jpg?v=1777381274
+  Price: $26.99 USD
 - [ARB Brushless Single Motor On-Board 12V Air Compressor Kit](https://www.rowdywarehouse.com/products/arb-brushless-single-motor-on-board-12v-air-compressor-kit): ARB has expanded its line of premium air compressors with the new Brushless series. Long known as a leader in onboard and portable air compressors, the new ARB Brushless lineup offers the ultimate air compressors, featuring brushless electric motors, built in fans for active cooling, cutting-edge smart technology, and an impressive 50% increase in air output compared to ARB’s current market-leading compressors. ARB Brushless Air Compressors are compatible with ARB’s existing range of air accessories and hose kits, and ARB Air Lockers, making upgrading your current air system super easy! ARB Brushless Air Compressors allow you to spend less time inflating, and more time having fun: Quick Air, More Adventures.
-  Updated: 2026-11-22T18:09:29Z
+  Updated: 2026-11-30T20:08:06Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/d9dce5db4a5b5713c9500e9213c78b29L_6262edd5-e8de-4b70-8edc-280b275fac18.jpg?v=1776466218
   Price: $503.99 USD
 - [ARB Portable Brushless Single Compressor - 12V](https://www.rowdywarehouse.com/products/arb-portable-brushless-single-compressor-12v): ARB has expanded its line of premium air compressors with the new Brushless series. Long known as an leader in onboard and portable air compressors, the new ARB Brushless lineup offers the ultimate air compressors, featuring brushless electric motors, built in fans for active cooling, cutting-edge smart technology, and an impressive 50% increase in air output compared to ARB’s current market-leading compressors. ARB Brushless Air Compressors are compatible with ARB’s existing range of air accessories and hose kits, and ARB Air Lockers, making upgrading your current air system super easy! ARB Brushless Air Compressors allow you to spend less time inflating, and more time having fun: Quick Air, More Adventures.
-  Updated: 2026-11-20T16:19:59Z
+  Updated: 2026-11-29T02:06:31Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/8e66a8b80c938560e62238b06185b4b9L_9bc00de7-34ae-422e-9ae8-e33288983792.jpg?v=1776329756
   Price: $782.99 USD
 - [ARB Brushless Twin Motor On-Board 12V Air Compressor Kit](https://www.rowdywarehouse.com/products/arb-brushless-twin-motor-on-board-12v-air-compressor-kit): ARB has expanded its line of premium air compressors with the new Brushless series. Long known as a leader in onboard and portable air compressors, the new ARB Brushless lineup offers the ultimate air compressors, featuring brushless electric motors, built in fans for active cooling, cutting-edge smart technology, and an impressive 50% increase in air output compared to ARB’s current market-leading compressors. ARB Brushless Air Compressors are compatible with ARB’s existing range of air accessories and hose kits, and ARB Air Lockers, making upgrading your current air system super easy! ARB Brushless Air Compressors allow you to spend less time inflating, and more time having fun: Quick Air, More Adventures.
-  Updated: 2026-11-20T16:19:58Z
+  Updated: 2026-11-30T21:09:28Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/cf8bbbf2dd1d2357228fc0c95c7d3de3L_53cdaff9-0dba-487a-8b51-f44f03d60052.jpg?v=1776435481
   Price: $854.99 USD
 - [ARB Portable 12V Brushless Twin Compressor](https://www.rowdywarehouse.com/products/arb-portable-12v-brushless-twin-compressor): ARB has expanded its line of premium air compressors with the new Brushless series. Long known as an leader in onboard and portable air compressors, the new ARB Brushless lineup offers the ultimate air compressors, featuring brushless electric motors, built in fans for active cooling, cutting-edge smart technology, and an impressive 50% increase in air output compared to ARB’s current market-leading compressors. ARB Brushless Air Compressors are compatible with ARB’s existing range of air accessories and hose kits, and ARB Air Lockers, making upgrading your current air system super easy! ARB Brushless Air Compressors allow you to spend less time inflating, and more time having fun: Quick Air, More Adventures.
-  Updated: 2026-11-20T16:19:58Z
+  Updated: 2026-11-30T17:09:58Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/0ba65cf3651abc1c0b6b1ff49a1c7f0fL_d1877620-50fa-445a-8838-2a7f73a3ea80.jpg?v=1776197038
   Price: $1,241.99 USD
 - [ARB Compressor Mdm Air Locker 12V](https://www.rowdywarehouse.com/products/arb-compressor-mdm-air-locker-12v): Few 4x4 accessories offer as many advantages to off-roaders as readily available on-board air. Considered by 4x4 owners around the world to be a staple accessory for off road travel, an ARB 4x4 Air Compressor provides an immediate source of compressed air anywhere a 12 or 24 volt power source is available. Tires perform best when they are set at a pressure that is appropriate for the terrain. While highway use calls for a relatively high pressure rate, lowering your air pressure will dramatically improve your 4x4s traction in a range of off road environments. Compressed air allows you the freedom to adjust the tire inflation level of your truck to suit the conditions. An equally beneficial feature of on-board air is the ability to re-inflate tires that have been repaired - it is not unusual to get several punctures in one day when traveling in extreme off-road conditions. In this environment, the value of owning an air compressor is priceless. When coupled with good quality tire repair equipment, an ARB air compressor provides the off road traveler with independence and peace of mind. ARB 4x4 Air Compressors are individually leak tested, current draw tested and flow tested under load at the factory before packaging and come with a comprehensive 2 year warranty. And ARBs after-sales service is second to none with many of the compressor components readily available and easily sourced. Along with ARB Air Compressors, ARB also offers a range of tire accessories including tire deflators, tire inflators and tire repair kit. A perfect pairing with ARB Air Compressors.
-  Updated: 2026-11-20T16:19:44Z
+  Updated: 2026-12-01T00:05:36Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
@@ -725,35 +725,35 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/875f31b69096a2a33518f4f1f6521ab1_3b270210-69bb-4888-98aa-31b3db12adf6_68cc4a.jpg?v=1777353056
   Price: $323.99 USD
 - [ARB Portable 12V Air Compressor Single Motor](https://www.rowdywarehouse.com/products/arb-portable-12v-air-compressor-single-motor): This compact, portable, 12V air compressor is designed to take with you on the go. Conveniently air up after a day on the trails or a weekend at the beach. The impact resistant weather-proof case, provides protection for the compressor in various conditions, making it more versatile and reliable for outdoor use. The stainless-steel heat shield covers the hot touch areas of the compressor making it safer for operation.
-  Updated: 2026-11-20T16:19:55Z
+  Updated: 2026-12-01T00:05:37Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/9d9fed9bce0d17a223333817fb37f1a2_17ceebd6-d51e-4878-888e-fcbe0b1b7d71.jpg?v=1776477488
   Price: $449.99 USD
 - [ARB Compressor Twin 12V](https://www.rowdywarehouse.com/products/arb-compressor-twin-12v): ARBs new CKMTA12 and CKMTA24 twin on-board compressor kits were designed to fill the market need for a compact sized yet high-volume compressed air source to suit the high volume airflow needs of most air powered tools, and also to suit the actuation and control needs of the ARB Air Locker(TM) , and the harsh and demanding environment of the ARB Air Locker(TM) user.
-  Updated: 2026-11-20T16:19:45Z
+  Updated: 2026-11-30T23:06:46Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/61abe7f60f799eb2f0ad938062195452_53168c89-0ba8-49df-8be4-ea69c5f555fa_34zs1z.jpg?v=1777374916
   Price: $593.99 USD
 - [ARB Compressor Twin 24V](https://www.rowdywarehouse.com/products/arb-compressor-twin-24v): ARB's new CKMTA12 and CKMTA24 twin on-board compressor kits were designed to fill the market need for a compact sized yet high-volume compressed air source to suit the high volume airflow needs of most air powered tools, and also to suit the actuation and control needs of the ARB Air Locker(TM) , and the harsh and demanding environment of the ARB Air Locker(TM) user.
-  Updated: 2026-11-20T16:19:45Z
+  Updated: 2026-11-30T22:10:48Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/42d415b06cb78c7694fec2076db58807_cae00a17-f8bc-449c-9551-693821d1a603.jpg?v=1776287685
   Price: $593.99 USD
 - [ARB Compressor Twin Portable 12V](https://www.rowdywarehouse.com/products/arb-compressor-twin-portable-12v): ARB's new CKMTP12 twin portable air compressor was designed to fill the market need for a compact sized yet high performance compressed air source for rapid inflation of large tires as well as the high volume air needs of most air powered tools. The ARB CKMTP12 is a world class recreational product designed and built to commercial/industrial standards to survive harsh and demanding outback conditions.
-  Updated: 2026-11-20T16:19:46Z
+  Updated: 2026-11-23T19:06:41Z
   Vendor: ARB
   Product Type: Air Compressor Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/0a8c45eef2da22eacd1366f2bc7d54ff_8e2553d2-d7bd-4e47-9d37-67c3b6153c18.jpg?v=1776432178
   Price: $953.99 USD
 - [ARB Xl To Suit El095R 96R](https://www.rowdywarehouse.com/products/arb-xl-to-suit-el095r-96r): Old Man Emu leaf springs are engineered to provide optimum ride performance irrespective of the operating conditions in which they operate. Numerous spring options are available to suit a multitude of applications, allowing you to set your vehicle up for recreational or commercial purposes. Feature packed, a set of Old Man Emu leaf springs, matched to a set of Old Man Emu 4?4 shock absorbers will deliver vastly improved ride, handling and load carrying capability.
-  Updated: 2026-11-20T16:19:46Z
+  Updated: 2026-11-24T20:06:54Z
   Vendor: ARB
   Product Type: Leaf Springs & Accessories
   Availability: Available
@@ -774,7 +774,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/154b0f86e51eccbc93c51c1c924737ec_cac0614c-5e65-432d-94fc-8bfadf6ca563.jpg?v=1776216220
   Price: $659.99 USD
 - [ARB Coil Spring Packer Rear](https://www.rowdywarehouse.com/products/arb-coil-spring-packer-rear): The complete Old Man Emu suspension range incorporates more than just 4X4 shock absorbers and springs. At ARB, we take integration to the highest level with our own selection of bushes, U-bolts, centre bolts, spring liners, trim packers and suspension fitting kits.
-  Updated: 2026-11-13T18:19:29Z
+  Updated: 2026-11-29T18:07:56Z
   Vendor: ARB
   Product Type: Suspension Arm Bushings
   Availability: Available
@@ -795,14 +795,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/0f4a8d29970cf8723815a5612efddbe3_6694e63a-bbd0-4d4c-ae16-4b7e0ac6b9ae.jpg?v=1776459993
   Price: $1,104.99 USD
 - [ARB Weekender Recovery Kit Incl 17600lb Recovery Strap/4.75T Shackles](https://www.rowdywarehouse.com/products/arb-weekender-recovery-kit-incl-17600lb-recovery-strap-4-75t-shackles): The updated ARB Weekender Recovery kit sports a new heavy-duty PVC outer shell and modernized color. The 600gsm PVC outer material provides a rugged exterior that is not only ideal for recovery situations, but also provides easy cleaning and prevents the bag from getting damp. Its slim design allows easy storage in your vehicle or ARB Outback Solutions drawers, and keeps vital recovery equipment at-the-ready. Included in the kit is the high-quality ARB 17,600 lbs snatch strap (ARB705LB), two type ?S Galvanized 4.75T rated shackles, one set of recovery gloves, and the rugged PVC recovery bag featuring dual internal pockets with the ARB topographic design print. Dual compartments provide space for a recovery dampener (ARB220, sold separately) to further complement your weekend recovery setup. When your vehicle is stuck in knee-deep mud, bogged in the desert, or aiding a recovery at the beach, reliability, performance and durability of your recovery gear is paramount. You can rely on ARB recovery products for you and your vehicle's safety.
-  Updated: 2026-11-12T03:08:27Z
+  Updated: 2026-11-28T18:09:46Z
   Vendor: ARB
   Product Type: Tow Straps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1c5a74af250c2038b48913d388e9832e_3bdf64fa-6851-4c5b-ac43-4b69b7003fbc_6o3dl9.jpg?v=1777380493
   Price: $154.99 USD
 - [ARB Intensity SOLIS 21 LED Flood](https://www.rowdywarehouse.com/products/arb-intensity-solis-21-led-flood): The ARB Intensity Solis(TM) 21 Flood light produces a crisp light with a refined color temperature that reduces eye strain to reduce fatigue and improve driver comfort. Featuring a digitally controlled touchpad, interchangeable red and black bezels, and 21 15 x 4W LEDs, the ARB Intensity Solis(TM) 21 promises a stylish solution to low light driving with a beam pattern that is perfected for a wide range of driving conditions. Pair with the ARB Intensity Solis(TM) 21 Spot light to be prepared for any low-lighting or long distance situation.
-  Updated: 2026-11-18T21:08:16Z
+  Updated: 2026-11-23T14:25:21Z
   Vendor: ARB
   Product Type: Driving Lights
   Availability: Available
@@ -830,7 +830,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/9d2d6d03c4aa10636ae60f2bd778bd91_ea71ad8d-c42c-4cc9-800c-2ce74457776f.jpg?v=1776292626
   Price: $321.99 USD
 - [ARB Quick Release Retaining Pin Pk 2](https://www.rowdywarehouse.com/products/arb-quick-release-retaining-pin-pk-2): The TRED Quick Release Mounting Pins make installing a recovery board to your vehicle or trailer a breeze. The ratchet handle design allows for quicker and more user-friendly operation. These pins will also work on other branded recovery boards within the stacking height range.
-  Updated: 2026-11-12T03:08:27Z
+  Updated: 2026-11-23T17:09:11Z
   Vendor: ARB
   Product Type: Diff Rebuild Kits
   Availability: Available
@@ -844,14 +844,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1f9f1350c6db32e7d35175b2bee56f65_d974f388-85c1-4fba-a5ad-6e80c0145a53.jpg?v=1776320056
   Price: $108.99 USD
 - [ARB TRED Quick Release Mounting Kit](https://www.rowdywarehouse.com/products/arb-tred-quick-release-mounting-kit): The TRED Quick Release Mounting Kit makes installing a recovery board to your vehicle or trailer a breeze. The combo of TRED Mounting Baseplate and TRED Quick Release Pins with a ratchet handle design allows for quicker and more user-friendly operation.
-  Updated: 2026-10-31T19:11:01Z
+  Updated: 2026-11-26T01:09:05Z
   Vendor: ARB
   Product Type: Shock Mounts & Camber Plates
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/807d9d07bbfd280c8df4125eefab3ae9_d9bf45ac-0691-4391-85a6-8fe55d0b3e78.jpg?v=1776362806
   Price: $89.99 USD
 - [ARB Tred Pro Black Board/Orange Nodules](https://www.rowdywarehouse.com/products/arb-tred-pro-black-board-orange-nodules): TRED Pro(TM) is the gold standard of recovery boards designed for the serious adventurer who eats, sleeps, and breathes exploring. TRED Pro(TM) is the next generation of the world's most advanced all-in-one off-road vehicle recovery boards. It's specifically designed to get your 4WD, ATV, and equipment out of seriously adventurous trouble when traction is lost in sand, mud or snow. Developed and manufactured in Australia, TRED Pro(TM) out-performs any other traction aid in the market allowing you to explore with confidence whatever the terrain.
-  Updated: 2026-11-03T21:08:17Z
+  Updated: 2026-11-30T21:09:29Z
   Vendor: ARB
   Product Type: Recovery Boards
   Availability: Available
@@ -865,7 +865,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/079adfa0bcddd9df211e893300f88065_6c278482-7fba-4a08-b0dd-2102d24c8510_ouz1ze.jpg?v=1777361591
   Price: $359.99 USD
 - [ARB / OME Center Bolt & Nut](https://www.rowdywarehouse.com/products/arb-ome-center-bolt-nut-1): The complete Old Man Emu suspension range incorporates more than just 4X4 shock absorbers and springs. At ARB, we take integration to the highest level with our own selection of bushes, U-bolts, centre bolts, spring liners, trim packers and suspension fitting kits.
-  Updated: 2026-11-12T03:08:26Z
+  Updated: 2026-11-30T19:06:43Z
   Vendor: ARB
   Product Type: Bolts
   Availability: Available
@@ -900,7 +900,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/a080b862f8e40d553532938eb1746a39_e9259e05-b1a6-4278-b6a5-038633e903b1.png?v=1776178971
   Price: $205.99 USD
 - [Atturo AZ 850 Tire - 305/35R20 107Y XL - AZ850-KBJR2PA](https://www.rowdywarehouse.com/products/atturo-az-850-tire-305-35r20-107y-xl): Ultra-High-Performance with an asymmetrical pattern designed for optimal contact patch! A solid center rib provides directional stability and large outside tread blocks give increased cornering abilities.
-  Updated: 2026-11-14T22:06:57Z
+  Updated: 2026-11-30T20:08:03Z
   Vendor: Atturo Tire
   Product Type: Automotive/UTV Tires - On Road
   Availability: Available
@@ -928,14 +928,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/b5832b4245c3320323841983bbcdd288_73de9a21-edef-44fd-a2d1-2902a8255de2.png?v=1776224120
   Price: $206.99 USD
 - [Atturo Trail Blade BOSS SxS Tire - 30X10R14 74N - 19004](https://www.rowdywarehouse.com/products/atturo-trail-blade-boss-sxs-tire-30x10r14-74n): The race-proven tread pattern of the Trail Blade BOSS has made it to the SxS market. The Trail Blade BOSS SxS is a no-compromise, go-anywhere tire for those looking to "go their own way" for the ultimate SxS experience.
-  Updated: 2026-11-15T00:08:10Z
+  Updated: 2026-11-24T20:06:47Z
   Vendor: Atturo Tire
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/b5832b4245c3320323841983bbcdd288_43acaa23-7b7b-4448-9945-25320685f0ca.png?v=1776169217
   Price: $227.99 USD
 - [Atturo Trail Blade BOSS SxS Tire - 30x10R15 73N](https://www.rowdywarehouse.com/products/atturo-trail-blade-boss-sxs-tire-30x10r15-73n): The race-proven tread pattern of the Trail Blade BOSS has made it to the SxS market. The Trail Blade BOSS SxS is a no-compromise, go-anywhere tire for those looking to "go their own way" for the ultimate SxS experience.
-  Updated: 2026-11-18T18:01:48Z
+  Updated: 2026-11-30T19:06:43Z
   Vendor: Atturo Tire
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
@@ -962,13 +962,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1f012a4bd0a54fb454ca445eb09e3837_09ec6493-2e53-4653-afc0-c70e5d2a1b90.png?v=1776428837
   Price: $248.99 USD
-- [Atturo Trail Blade BOSS SxS Tire - 30x11R14 77N](https://www.rowdywarehouse.com/products/atturo-trail-blade-boss-sxs-tire-30x11r14-77n): The race-proven tread pattern of the Trail Blade BOSS has made it to the SxS market. The Trail Blade BOSS SxS is a no-compromise, go-anywhere tire for those looking to "go their own way" for the ultimate SxS experience.
-  Updated: 2026-10-31T19:11:06Z
-  Vendor: Atturo Tire
-  Product Type: Automotive/UTV Tires - Off Road
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1f012a4bd0a54fb454ca445eb09e3837_00ef668d-49f4-4310-a0d1-00030dcca5c9.png?v=1776225822
-  Price: $238.99 USD
 - [Atturo Trail Blade BOSS SxS Tire - 29x11R14 75N](https://www.rowdywarehouse.com/products/atturo-trail-blade-boss-sxs-tire-29x11r14-75n): The race-proven tread pattern of the Trail Blade BOSS has made it to the SxS market. The Trail Blade BOSS SxS is a no-compromise, go-anywhere tire for those looking to "go their own way" for the ultimate SxS experience.
   Updated: 2026-11-18T13:09:48Z
   Vendor: Atturo Tire
@@ -977,14 +970,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1f012a4bd0a54fb454ca445eb09e3837_d1af2254-ce4a-4b65-9be5-3253849b878d.png?v=1776350990
   Price: $223.99 USD
 - [Atturo Trail Blade X/T SxS Tire - 30X10R15 73N - 20006](https://www.rowdywarehouse.com/products/atturo-trail-blade-x-t-sxs-tire-30x10r15-73n): Designed after the popular Trail Blade X/T, this hybrid tire is ready to hit the trail! The Trail Blade SxS has all the capabilities of a mud-terrain tire, combined with technology for a smoother ride on hard pack.
-  Updated: 2026-11-22T02:48:33Z
+  Updated: 2026-11-27T22:11:09Z
   Vendor: Atturo Tire
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1f012a4bd0a54fb454ca445eb09e3837_75521340-284d-446c-bade-dfda028573dc.png?v=1776190561
   Price: $217.99 USD
 - [Atturo Trail Blade X/T SxS Tire - 35X10R15 84N - 20011](https://www.rowdywarehouse.com/products/atturo-trail-blade-x-t-sxs-tire-35x10r15-84n): Designed after the popular Trail Blade X/T, this hybrid tire is ready to hit the trail! The Trail Blade SxS has all the capabilities of a mud-terrain tire, combined with technology for a smoother ride on hard pack.
-  Updated: 2026-11-21T23:10:31Z
+  Updated: 2026-11-30T18:08:06Z
   Vendor: Atturo Tire
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
@@ -998,7 +991,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1f012a4bd0a54fb454ca445eb09e3837_268b68d6-97b8-4927-ad84-14d91a8c87dd.png?v=1776453535
   Price: $233.99 USD
 - [Atturo Trail Blade X/T SxS Tire - 29X11R14 75N - 20003](https://www.rowdywarehouse.com/products/atturo-trail-blade-x-t-sxs-tire-29x11r14-75n): Designed after the popular Trail Blade X/T, this hybrid tire is ready to hit the trail! The Trail Blade SxS has all the capabilities of a mud-terrain tire, combined with technology for a smoother ride on hard pack.
-  Updated: 2026-11-16T18:09:46Z
+  Updated: 2026-11-25T19:08:08Z
   Vendor: Atturo Tire
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
@@ -1025,127 +1018,99 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1c91d4ffbcd39fd71cffa96b9f9503c6_33161201-8f79-438e-a702-1384bb3e28b0.jpg?v=1776166207
   Price: $525.99 USD
-- [BFGoodrich Mud-Terrain T/A KM3 35X11.00R15 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-35x11-00r15-nhs): BFGoodrich Mud-Terrain T/A KM3 35X11.00R15 NHS
-  Updated: 2026-11-19T19:10:57Z
+- [BFGoodrich Mud-Terrain T/A KM3 35X11.00R15 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-35x11-00r15-nhs): Engineered specifically for side-by-side enthusiasts tackling deep mud, jagged rock gardens, and rugged backcountry trails, the BFGoodrich Mud-Terrain T/A KM3 UTV delivers extreme off-road traction and race-bred toughness. Built for high-performance UTVs and recreational SxS builds, this purpose-built powersports tire balances responsive trail navigation with relentless durability when conditions turn severe. Its Baja-proven off-road heritage keeps side-by-sides climbing and clawing forward through demanding terrain.
+  Updated: 2026-11-24T03:18:04Z
   Vendor: BFGoodrich
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f70d976a53a180af2752bfac49ccac6c_c083a0b3-4c74-4c68-a380-2b1fed5d7d94.png?v=1776354614
   Price: $384.99 USD
-- [BFGoodrich Mud-Terrain T/A KM3 29X11.00R14 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-29x11-00r14-nhs): BFGoodrich Mud-Terrain T/A KM3 29X11.00R14 NHS
-  Updated: 2026-11-16T19:16:31Z
+- [BFGoodrich Mud-Terrain T/A KM3 29X11.00R14 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-29x11-00r14-nhs): Engineered specifically for side-by-side enthusiasts tackling deep mud, jagged rock gardens, and rugged backcountry trails, the BFGoodrich Mud-Terrain T/A KM3 UTV delivers extreme off-road traction and race-bred toughness. Built for high-performance UTVs and recreational SxS builds, this purpose-built powersports tire balances responsive trail navigation with relentless durability when conditions turn severe. Its Baja-proven off-road heritage keeps side-by-sides climbing and clawing forward through demanding terrain.
+  Updated: 2026-11-24T03:18:42Z
   Vendor: BFGoodrich
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f70d976a53a180af2752bfac49ccac6c_d6482d69-52ff-4280-81b7-78ace32ee734.png?v=1776200596
   Price: $264.99 USD
-- [BFGoodrich Mud-Terrain T/A KM3 32X10.00R15 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-32x10-00r15-nhs): BFGoodrich Mud-Terrain T/A KM3 32X10.00R15 NHS
-  Updated: 2026-11-16T19:16:31Z
+- [BFGoodrich Mud-Terrain T/A KM3 32X10.00R15 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-32x10-00r15-nhs): Engineered specifically for side-by-side enthusiasts tackling deep mud, jagged rock gardens, and rugged backcountry trails, the BFGoodrich Mud-Terrain T/A KM3 UTV delivers extreme off-road traction and race-bred toughness. Built for high-performance UTVs and recreational SxS builds, this purpose-built powersports tire balances responsive trail navigation with relentless durability when conditions turn severe. Its Baja-proven off-road heritage keeps side-by-sides climbing and clawing forward through demanding terrain.
+  Updated: 2026-11-26T02:09:27Z
   Vendor: BFGoodrich
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f70d976a53a180af2752bfac49ccac6c_98a7b04b-f243-42e1-a15d-f66ed26a4a53.png?v=1776211416
   Price: $274.99 USD
-- [BFGoodrich Mud-Terrain T/A KM3 30X10.00R15 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-30x10-00r15-nhs): BFGoodrich Mud-Terrain T/A KM3 30X10.00R15 NHS
-  Updated: 2026-11-19T19:10:57Z
+- [BFGoodrich Mud-Terrain T/A KM3 30X10.00R15 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-30x10-00r15-nhs): Engineered specifically for side-by-side enthusiasts tackling deep mud, jagged rock gardens, and rugged backcountry trails, the BFGoodrich Mud-Terrain T/A KM3 UTV delivers extreme off-road traction and race-bred toughness. Built for high-performance UTVs and recreational SxS builds, this purpose-built powersports tire balances responsive trail navigation with relentless durability when conditions turn severe. Its Baja-proven off-road heritage keeps side-by-sides climbing and clawing forward through demanding terrain.
+  Updated: 2026-11-24T03:18:20Z
   Vendor: BFGoodrich
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f70d976a53a180af2752bfac49ccac6c_42fd0830-267e-4678-8894-eff841954e59.png?v=1776229277
   Price: $264.99 USD
-- [BFGoodrich All Terrain T/A KO3 LT285/70R17 116/113S](https://www.rowdywarehouse.com/products/bfgoodrich-all-terrain-t-a-ko3-lt285-70r17-116-113s): BFGoodrich All Terrain T/A KO3 LT285/70R17 116/113S
-  Updated: 2026-11-19T22:06:43Z
+- [BFGoodrich All Terrain T/A KO3 LT285/70R17 116/113S](https://www.rowdywarehouse.com/products/bfgoodrich-all-terrain-t-a-ko3-lt285-70r17-116-113s): Built to conquer demanding off-road trails while delivering dependable highway composure, the BFGoodrich All-Terrain T/A KO3 represents the next evolution of legendary all-terrain performance for pickups, SUVs, and overland builds. Engineered for drivers who split miles between daily pavement, loose gravel, mud, and winter weather, this versatile light-truck tire pairs Baja-bred toughness with long-lasting tread life. Its balanced on- and off-road manners deliver confident traction and durability across every season.
+  Updated: 2026-11-30T18:08:17Z
   Vendor: BFGoodrich
   Product Type: Automotive/UTV Tires - On Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/56d667edb015d9ccfddd6bcbf03e9a87L_c1c9cce3-1eba-43d2-9d25-d015a0769f67.jpg?v=1776316879
   Price: $371.99 USD
-- [BFGoodrich Mud-Terrain T/A KM3 30X10.00R14 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-30x10-00r14-nhs): BFGoodrich Mud-Terrain T/A KM3 30X10.00R14 NHS
-  Updated: 2026-11-16T19:16:33Z
+- [BFGoodrich Mud-Terrain T/A KM3 30X10.00R14 NHS](https://www.rowdywarehouse.com/products/bfgoodrich-mud-terrain-t-a-km3-30x10-00r14-nhs): Engineered specifically for side-by-side enthusiasts tackling deep mud, jagged rock gardens, and rugged backcountry trails, the BFGoodrich Mud-Terrain T/A KM3 UTV delivers extreme off-road traction and race-bred toughness. Built for high-performance UTVs and recreational SxS builds, this purpose-built powersports tire balances responsive trail navigation with relentless durability when conditions turn severe. Its Baja-proven off-road heritage keeps side-by-sides climbing and clawing forward through demanding terrain.
+  Updated: 2026-11-24T03:18:08Z
   Vendor: BFGoodrich
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/f70d976a53a180af2752bfac49ccac6c_ebaf5e98-206f-44b9-a05c-116334327dea.png?v=1776320049
   Price: $254.99 USD
 - [Boss Audio Systems ATV Bluetooth Sound System/ Amplified 6.5in Speakers](https://www.rowdywarehouse.com/products/boss-audio-systems-atv-bluetooth-sound-system-amplified-6-5in-speakers): Turn up your outdoor adventures with the BOSS Audio Systems ATV30BRGB - the ultimate all-terrain sound system designed for ATVs, UTVs, and side-by-sides. This rugged, weatherproof soundbar features dual 6.5 inch speakers and 1.5 inch tweeters powered by a built-in amplifier, delivering deep bass and crisp highs. With Bluetooth connectivity, RGB multi-color lighting, and a fully marinized design, the ATV30BRGB is built to perform wherever the trail takes you.
-  Updated: 2026-11-22T15:01:30Z
+  Updated: 2026-11-30T16:08:14Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/10b69a9ffceeedf794c514d3b9b58ee0_5ec6e3e4-81ea-421c-b9d7-b2a3034563d9.png?v=1776291073
   Price: $439.99 USD
-- [Boss Audio Systems ATV Bluetooth Sound System/ 8in Amplified Speakers](https://www.rowdywarehouse.com/products/boss-audio-systems-atv-bluetooth-sound-system-8in-amplified-speakers): Get ready to dominate the outdoors with the BOSS Audio Systems ATVB95LED, a fully-loaded all-terrain sound system built to bring thunderous sound and eye-catching style to your ride. Designed for ATVs, UTVs, and side-by-sides, this powerhouse features dual 8 inch woofers, 1.5 inch tweeters, a built-in Class D amplifier, and dynamic multi-color LED lighting. With Bluetooth® streaming, weatherproof durability, and plug-and-play convenience, the ATVB95LED is your ticket to taking the party off-road.
-  Updated: 2026-11-22T15:01:31Z
-  Vendor: Boss Audio
-  Product Type: Audio
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/53bcc92036dac5938c674f7e00299911_111dcec3-1884-4abc-9270-e03060072eb0.png?v=1776295657
-  Price: $549.99 USD
 - [Boss Audio Systems 26in UTV Bluetooth Amplified Sound Bar IPX5 4in Speakers](https://www.rowdywarehouse.com/products/boss-audio-systems-26in-utv-bluetooth-amplified-sound-bar-ipx5-4in-speakers): Elevate your ride with the BOSS Audio Systems BRT26A, an all-in-one amplified soundbar built for rugged adventures and crystal-clear audio. Designed for ATVs, UTVs, and side-by-sides, this 26-inch soundbar packs powerful performance with four high-quality speakers and two tweeters, all housed in a weatherproof enclosure. With Bluetooth® streaming, multiple input options, and a built-in Class D amplifier, the BRT26A delivers premium sound and hassle-free connectivity wherever the trail leads.
-  Updated: 2026-11-22T15:01:31Z
+  Updated: 2026-11-30T19:06:50Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/54677c2cf4b37a96320d8159cd6dec8c_37d97ddb-09f7-4d6f-9190-e446c351d1af.png?v=1776241831
   Price: $329.99 USD
 - [Boss Audio Systems ATV UTV 26in Sound Bar System w/ RGB Illumination](https://www.rowdywarehouse.com/products/boss-audio-systems-atv-utv-26in-sound-bar-system-w-rgb-illumination): Light up your ride with powerful sound and vibrant style using the BOSS Audio Systems BRT26RGB - a 26-inch amplified Bluetooth® soundbar built for off-road fun. Designed for ATVs, UTVs, and side-by-sides, this rugged all-in-one system features four full-range speakers, two tweeters, a built-in Class D amplifier, and dynamic RGB LED lighting that syncs with your music. With weatherproof construction and multiple connectivity options, the BRT26RGB is ready to turn any terrain into a party.
-  Updated: 2026-11-22T15:01:31Z
+  Updated: 2026-11-30T19:06:42Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/91fa35b928427f0bb1f8b8b1a3d67b97_0b11596e-044b-4afe-aa70-9197188e1079.png?v=1776289422
   Price: $329.99 USD
 - [Boss Audio Systems Motorcycle Speaker Amplifier/ Bluetooth/ 3in Speakers](https://www.rowdywarehouse.com/products/boss-audio-systems-motorcycle-speaker-amplifier-bluetooth-3in-speakers): Unleash powerful, crystal-clear sound on every ride with the BOSS Audio Systems MC420B, a rugged and compact all-in-one audio system engineered for motorcycles, ATVs, UTVs, and other 12 volt vehicles. This system packs 3 inch weatherproof chrome speakers and an integrated Class-D amplifier into a streamlined package designed to withstand the elements, providing room-filling music and true wireless connectivity. Whether cruising city streets or hitting rugged trails, the MC420B delivers performance, durability, and style-all controlled with ease.
-  Updated: 2026-11-22T15:01:33Z
+  Updated: 2026-11-30T16:08:17Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/76c343efed83f1c45d85eb8762b0c108_700a2d1a-18ee-4365-bb0b-63800c269733.png?v=1776150283
   Price: $138.99 USD
-- [Boss Audio Systems Motorcycle Speaker Amplifier / Bluetooth / 3in Speakers](https://www.rowdywarehouse.com/products/boss-audio-systems-motorcycle-speaker-amplifier-bluetooth-3in-speakers-1): Rev up your ride with the BOSS Audio Systems CRMC425BA -refurb motorcycle speaker system-engineered for riders who demand powerful sound and rugged durability. Featuring integrated Bluetooth streaming, compact 3 inch full-range speakers, and a built-in Class D amplifier, this all-in-one unit offers big sound in a streamlined, weather-resistant design. Handlebar volume control makes adjustments easy and safe while in motion, and its IPX-5 rating ensures reliable performance in rain or trail spray. Whether cruising city streets or carving canyon roads, the CRMC425BA delivers audio excitement every mile.
-  Updated: 2026-11-22T15:01:33Z
-  Vendor: Boss Audio
-  Product Type: Audio
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/a827be3e17e3c41c542b38632d61b0a3_099a5621-9488-4f43-90e4-20917ed84bd7.png?v=1776365755
-  Price: $219.99 USD
-- [Boss Audio Systems 4 Channel Weatherproof Bluetooth Amplifier/ 500 Watts](https://www.rowdywarehouse.com/products/boss-audio-systems-4-channel-weatherproof-bluetooth-amplifier-500-watts): Take your audio experience to the next level with the BOSS Audio Systems MC900B - a compact, high-performance 4-channel Bluetooth amplifier engineered for motorcycles, ATVs, and powersports vehicles. With weatherproof construction and powerful output, this amp delivers clean, dynamic sound while withstanding the elements. Wireless Bluetooth streaming and easy installation make the MC900B a must-have upgrade for any rider looking to amplify their soundtrack on the go.
-  Updated: 2026-11-22T15:01:34Z
-  Vendor: Boss Audio
-  Product Type: Audio
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/5e580ff895ad99df34b5d382257ec847_6e63451a-d1fd-476c-9622-aa2a472b3eed.png?v=1776316910
-  Price: $207.99 USD
 - [Boss Audio Systems Motorcycle Speaker Amplifier/ Bluetooth/ 3in Speakers Pair- Black](https://www.rowdywarehouse.com/products/boss-audio-systems-motorcycle-speaker-amplifier-bluetooth-3in-speakers-pair-black): Rev up your ride with the BOSS Audio Systems MCBK420B, a compact 3 inch motorcycle audio system built for adventure-seekers who demand big sound in rugged conditions. Featuring weatherproof chrome speakers and a built-in Class D amplifier, this package delivers crystal-clear performance, intuitive control, and hassle-free installation-perfect for taking your soundtrack off-road or on the highway.
-  Updated: 2026-11-22T15:01:34Z
+  Updated: 2026-11-30T16:08:18Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/de1b42518cf2b2c5b4ff2435abc616ce_9dcad651-17a0-409d-9d97-52e70e44f293.png?v=1776150322
   Price: $138.99 USD
 - [Boss Audio Systems Motorcycle Speaker Built In Amplifier/ Bluetooth 3in Speakers- Black](https://www.rowdywarehouse.com/products/boss-audio-systems-motorcycle-speaker-built-in-amplifier-bluetooth-3in-speakers-black): Elevate your riding experience with the BOSS Audio Systems MCBK425BA, a compact yet powerful 3 inch motorcycle speaker system designed for outdoor adventures. This system features a built-in Bluetooth® amplifier, allowing you to stream your favorite music wirelessly from your smartphone or MP3 player. With a maximum power output of 600 watts and weatherproof construction, the MCBK425BA delivers clear, robust sound in all conditions. Its versatile mounting options and wired remote volume control ensure easy installation and convenient operation, making it an ideal choice for motorcycles, scooters, and ATVs.
-  Updated: 2026-11-22T15:01:34Z
+  Updated: 2026-11-30T16:08:18Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/6063c352ccaa6db3ddfe7fcccb17a744_7c796f73-6801-42d3-9aa9-89d02353c979.png?v=1776464759
   Price: $219.99 USD
-- [Boss Audio Systems Motorcycle Speaker Amplifier/ Bluetooth/ 3in Speakers 2 Pair- Black](https://www.rowdywarehouse.com/products/boss-audio-systems-motorcycle-speaker-amplifier-bluetooth-3in-speakers-2-pair-black): Experience the ultimate ride soundtrack with the BOSS Audio Systems MCBK470B, a rugged, Bluetooth motorcycle speaker system designed for off-road living. Featuring two pairs of 3 inch IPX-5 weather-resistant speakers driven by a compact Class D amplifier, this powerhouse delivers up to 1,000 watt peak sound in a streamlined, handlebar-friendly package. With wireless streaming, wired volume control, and universal mounting, the MCBK470B delivers crisp, room-filling audio wherever the road (or trail) takes you.
-  Updated: 2026-11-22T15:01:35Z
-  Vendor: Boss Audio
-  Product Type: Audio
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/5ee93976e0a8fc6553d580886b07c061_c88b8786-f2fa-4e48-9166-9907aad462fe.png?v=1776460025
-  Price: $279.99 USD
 - [Boss Audio Systems Marine Receiver / Bluetooth / USB / SD / No CD](https://www.rowdywarehouse.com/products/boss-audio-systems-marine-receiver-bluetooth-usb-sd-no-cd): AM/FM Receiver with switchable US & EU tuner frequencies. Detachable front panel, Bluetooth® Hands-free, Wireless Remote Control.
-  Updated: 2026-11-22T15:01:35Z
+  Updated: 2026-11-30T17:09:58Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/d060043fa9e9e247b425ce9dd033cf6a_9eb1d660-f55e-441b-96e8-398a4c203aae.png?v=1776361103
   Price: $109.99 USD
 - [Boss Audio Systems Marine Waketower Speakers/ 400 Watts/Pair/ 4in/ 2 Way](https://www.rowdywarehouse.com/products/boss-audio-systems-marine-waketower-speakers-400-watts-pair-4in-2-way): Enhance your marine audio setup with the Boss Audio Systems Marine Wake Tower Speakers MRWT40 (4 inch 2-way, 400 watt pair) - designed to deliver booming sound and rugged durability on your boat, ATV, or UTV. These compact yet powerful speakers provide crystal-clear highs and punchy mid-bass, even at highway speeds or out on the water. Built to withstand harsh conditions, they feature marine-grade weatherproofing, UV-resistant materials, and precision clamps that fit 1.5 inch to 2 inch tubing. Perfect for rider safety and entertainment, the MRWT40s combine performance and reliability in one sleek package.
-  Updated: 2026-11-22T15:01:36Z
+  Updated: 2026-11-30T16:08:20Z
   Vendor: Boss Audio
   Product Type: Audio
   Availability: Available
@@ -1159,7 +1124,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/cb8042ff0bd52d602095b9c361912cdf_f7f7a9db-b139-48f8-8edd-38500ae3b4d7.png?v=1776339531
   Price: $189.99 USD
 - [Cognito 11-24 Chev Silv/Sierra 2500/3500 HD 2WD/4WD 1in Block and 16in U-bolt Kit (steel/straight)](https://www.rowdywarehouse.com/products/cognito-11-24-chev-silv-sierra-2500-3500-hd-2wd-4wd-1in-block-and-16in-u-bolt-kit-steel-straight): Upgrade your truck’s rear suspension with the Cognito 1.0-Inch Block and U-Bolt Kit, designed to provide a clean, functional lift while maintaining reliable performance and durability. This kit includes durable 1.0-inch tall cast steel lift blocks finished in a semi-gloss black powder coat, paired with heavy-duty 16.0-inch straight zinc-plated U-bolts.
-  Updated: 2026-11-18T18:36:50Z
+  Updated: 2026-11-25T14:38:40Z
   Vendor: Cognito
   Product Type: Leaf Springs & Accessories
   Availability: Available
@@ -1208,7 +1173,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/d1a34688e33657aacb7e6e8d67e7010b_f61df1d6-74a5-4545-a8c0-b7f99745dd74.png?v=1776410874
   Price: $319.99 USD
 - [DragonFire Racing Kopa Paddle Tire 32X11-15 – UTV Sand Tires](https://www.rowdywarehouse.com/products/dragonfire-racing-kopa-paddle-tire-32x11-15-2-ply): Conquer sand dunes effortlessly with DragonFire Racing Tires. The Kopa Paddle Tire delivers superior flotation, spin, and traction for UTVs on soft terrain.
-  Updated: 2026-11-15T21:15:49Z
+  Updated: 2026-11-23T17:09:17Z
   Vendor: DragonFire Racing
   Product Type: Automotive/UTV Tires - Off Road
   Availability: Available
@@ -1229,14 +1194,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/71800cbc27e41225ba21fd88bb476588_b8c86d10-25d2-4cbf-8892-3328df92e17a.png?v=1776361083
   Price: $139.99 USD
 - [DragonFire Racing 13-19 Polaris Ranger XP 900/ Ranger 1000 UTV Doors](https://www.rowdywarehouse.com/products/dragonfire-racing-13-19-polaris-ranger-xp-900-ranger-1000-utv-doors): No matter if you are dominating the trail, bagging your next kill or working on the ranch, the DragonFire Racing® UTV Doors have what you need. With their O.E.M. matching design, steel frame construction and industry leading latch system with two handle points, these doors are a must have.This Part Fits: Year Make Model Submodel 2015-2025 Polaris Ranger 570 Full-Size Base 2013-2017 Polaris Ranger 900 XP Base 2013 Polaris Ranger 900 XP Bronze Mist LE Base 2014 Polaris Ranger 900 XP Deluxe Base 2013-2017 Polaris Ranger 900 XP EPS Base 2013-2014 Polaris Ranger 900 XP EPS Browning LE Base 2015 Polaris Ranger 900 XP EPS Deluxe Base 2016 Polaris Ranger 900 XP EPS High Lifter Edition Base 2015-2016 Polaris Ranger 900 XP EPS Hunter Deluxe Edition Base 2015-2016 Polaris Ranger 900 XP EPS Hunter Edition Base 2013-2015 Polaris Ranger 900 XP EPS LE Base 2015-2016 Polaris Ranger 900 XP EPS Northstar Edition Base 2016 Polaris Ranger 900 XP EPS Trail Edition Base 2013 Polaris Ranger 900 XP LE Base 2018 Polaris Ranger XP 900 Base
-  Updated: 2026-11-15T21:15:50Z
+  Updated: 2026-11-25T18:08:06Z
   Vendor: DragonFire Racing
   Product Type: Doors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/1e48697f28e0e8a73915c23abdeb76ee_9b6334dc-485d-4861-a4c6-bb40cb293838.png?v=1776167742
   Price: $799.99 USD
 - [DragonFire Racing Harness- H-Style- 4-Point- 2in Youth- Black](https://www.rowdywarehouse.com/products/dragonfire-racing-harness-h-style-4-point-2in-youth-black): H-style harness restraint with extended sewn-in shoulder pads with memory foam.
-  Updated: 2026-11-16T16:46:25Z
+  Updated: 2026-11-28T19:09:36Z
   Vendor: DragonFire Racing
   Product Type: Seat Belts & Harnesses
   Availability: Available
@@ -1264,21 +1229,21 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/50f934588abd30f11cee45ff9d2ec4a9_190cf75f-b44b-4c68-ac48-f67e5e20700b.png?v=1776225802
   Price: $16.99 USD
 - [DragonFire Racing Lighted Switch On/Off Rocker Switch Red Lite](https://www.rowdywarehouse.com/products/dragonfire-racing-lighted-switch-on-off-rocker-switch-red-lite): Designed with offroad use in mind, the On/Off Rocker Switch includes an LED back light for night conditions and a grip button that allows for ease of use during riding. Common size fits most panels and can be flush-mounted in dash.
-  Updated: 2026-11-15T21:15:52Z
+  Updated: 2026-11-24T02:10:46Z
   Vendor: DragonFire Racing
   Product Type: Relays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/74e9ca2b2f693e51cc718c97ff8d91b2_d749ced3-de33-499c-8ed3-626740f9f23d.png?v=1776200559
   Price: $16.99 USD
 - [DragonFire Racing 12-19 Polaris Ranger Crew 570/900/1000  UTV Doors -  4 Doors](https://www.rowdywarehouse.com/products/dragonfire-racing-12-19-polaris-ranger-crew-570-900-1000-utv-doors-4-doors): No matter if you are dominating the trail, bagging your next kill or working on the ranch, the DragonFire Racing® UTV Doors have what you need. With their O.E.M. matching design, steel frame construction and industry leading latch system with two handle points, these doors are a must have.This Part Fits: Year Make Model Submodel 2015 Polaris Ranger 570 Crew Full-Size Base 2022-2025 Polaris Ranger Crew 570 Full-Size Base 2020 Polaris Ranger Crew 570-6 Base
-  Updated: 2026-11-16T18:09:46Z
+  Updated: 2026-11-30T15:17:24Z
   Vendor: DragonFire Racing
   Product Type: Doors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/6b4653287c6b143e2050e536df8c68ab_8a8eff75-4bea-46ef-b274-c40070648af6.png?v=1776485318
   Price: $1,499.99 USD
 - [DragonFire Racing Harness Mounting Spring Clip - 2 in. Strap Slot](https://www.rowdywarehouse.com/products/dragonfire-racing-harness-mounting-spring-clip-2-in-strap-slot): DragonFire Racing Harness Mounting Spring Clip - 2 in. Strap Slot
-  Updated: 2026-11-15T21:15:53Z
+  Updated: 2026-11-27T18:09:30Z
   Vendor: DragonFire Racing
   Product Type: Seat Belts & Harnesses
   Availability: Available
@@ -1292,14 +1257,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/aa4e91b6894661207671aa1514738dab_3228b34f-4dff-4b59-ada0-5cc5b5fe2e91.png?v=1776451913
   Price: $12.99 USD
 - [DragonFire Racing Led Dome Light Kit](https://www.rowdywarehouse.com/products/dragonfire-racing-led-dome-light-kit): Don't get left in the dark again. This LED Dome Light was designed to be as useful as possible while staying simple. Equipped with a 304 stainless steel mount that attaches to almost any cage tube and uses low-profile zip ties to attach, keeping it clean and simple. The light is a battery powered multifunction LED light featuring a flood light top portion, side spot flashlight, magnetic backing and a useful pop out hanging hook. The best part of the whole set-up is the light can easily slide in or out of the mount, making it not only a great dome light, but a portable handheld light as well.This Part Fits: Year Make Model Submodel 2010-2014 Polaris Ranger 4x4 400 Base
-  Updated: 2026-11-17T04:06:38Z
+  Updated: 2026-11-23T19:06:47Z
   Vendor: DragonFire Racing
   Product Type: Interior Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/4713e7770dceb03144fe73693b67f762_9fd15061-ca65-4dfc-97a6-db601cc9cb7c.png?v=1776221086
   Price: $38.99 USD
 - [DragonFire Racing Harness- H-Style- 4-Point- 2in Buckle- Black](https://www.rowdywarehouse.com/products/dragonfire-racing-harness-h-style-4-point-2in-buckle-black): Can-Am® Commander/Maverick and 15-19 Polaris® UTV models require Harness Override Plug part number dfr520879 for installation of 4-Point harnesses
-  Updated: 2026-11-19T05:37:18Z
+  Updated: 2026-11-29T17:12:06Z
   Vendor: DragonFire Racing
   Product Type: Seat Belts & Harnesses
   Availability: Available
@@ -1334,7 +1299,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/6d7bd3b5c87a0a48b4eab9ff7e2c717a_28a101da-0125-4383-99b6-bdfce15c9683.png?v=1776263363
   Price: $50.99 USD
 - [DragonFire Racing Arctic Cat/Can-Am/PolarisQuick Release Spline Adapter/Hub Kit](https://www.rowdywarehouse.com/products/dragonfire-racing-arctic-cat-can-am-polarisquick-release-spline-adapter-hub-kit): DragonFire Racing® Steering Wheel Hubs are designed to fit all DragonFire Steering Wheels and most 6-lug steering wheels.This Part Fits: Year Make Model Submodel 2016 Arctic Cat HDX 700 SE Hunter Edition Base 2014 Arctic Cat Prowler XTX 700 Base 2012-2015 Arctic Cat Wildcat 1000 Base 2013-2014 Arctic Cat Wildcat 1000 LTD Base 2013-2014 Arctic Cat Wildcat 4 1000 Base 2014-2017 Arctic Cat Wildcat 4X Base 2014-2015 Arctic Cat Wildcat 4X Limited Base 2015-2017 Arctic Cat Wildcat Sport XT Base 2016-2017 Arctic Cat Wildcat Trail SE Base 2014-2017,2020 Arctic Cat Wildcat Trail XT Base 2016 Arctic Cat Wildcat X Base 2014-2015 Arctic Cat Wildcat X 1000 Base 2020-2023 Arctic Cat Wildcat XX Base 2023-2024 Arctic Cat Wildcat XX Black Hills Edition Base 2022-2024 Arctic Cat Wildcat XX LTD Base 2022-2024 Arctic Cat Wildcat XX SE Base 2016-2018,2020-2026 Can-Am Defender DPS HD10 Base 2016-2018,2020-2021 Can-Am Defender DPS HD8 Base 2021 Can-Am Defender DPS HD8 CAB Base 2016-2018 Can-Am Defender HD10 Base 2020-2026 Can-Am Defender HD10 6X6 DPS Base 2023-2026 Can-Am Defender HD10 6X6 Limited Base 2021-2026 Can-Am Defender HD10 6X6 XT Base 2020-2025 Can-Am Defender HD10 Limited Base 2017-2020 Can-Am Defender HD10 Mossy Oak Hunting Edition Base 2018-2025 Can-Am Defender HD10 X mr Base 2023-2025 Can-Am Defender HD10 X mr with Doors Base 2022-2025 Can-Am Defender HD10 XT Base 2018-2020 Can-Am Defender HD10 XT-P Base 2016-2018,2020-2021 Can-Am Defender HD8 Base 2017-2025 Can-Am Defender MAX HD10 DPS Base 2020-2025 Can-Am Defender MAX HD10 Limited Base 2018-2025 Can-Am Defender MAX HD10 Lone Star Base 2023-2025 Can-Am Defender MAX HD10 Lone Star CAB Base 2020-2025 Can-Am Defender MAX HD10 X mr Base 2023-2025 Can-Am Defender MAX HD10 X mr with Doors Base 2017-2025 Can-Am Defender MAX HD10 XT Base 2018-2020 Can-Am Defender MAX HD10 XT CAB Base 2017-2021 Can-Am Defender MAX HD8 DPS Base 2016-2021 Can-Am Defender XT HD8 Base 2021-2023 Can-Am Maverick X3 DS Turbo Base 2020-2021 Can-Am Maverick X3 DS Turbo R Base 2022-2023 Can-Am Maverick X3 DS Turbo RR Base 2021-2023 Can-Am Maverick X3 Max DS Turbo Base 2020-2021 Can-Am Maverick X3 Max DS Turbo R Base 2022-2023 Can-Am Maverick X3 Max DS Turbo RR Base 2020-2021 Can-Am Maverick X3 Max RS Turbo R Base 2022-2023 Can-Am Maverick X3 Max RS Turbo RR Base 2018-2020 Can-Am Maverick X3 Max Turbo Base 2017-2019 Can-Am Maverick X3 Max Turbo R Base 2017-2019 Can-Am Maverick X3 Max X ds Turbo R Base 2020-2023 Can-Am Maverick X3 Max X ds Turbo RR Base 2020-2023 Can-Am Maverick X3 Max X mr Turbo RR Base 2017-2019 Can-Am Maverick X3 Max X rs Turbo R Base 2020-2023 Can-Am Maverick X3 Max X rs Turbo RR Base 2021-2023 Can-Am Maverick X3 Max X rs Turbo RR Smart-Shox Base 2017-2019 Can-Am Maverick X3 X ds Turbo R Base 2020-2023 Can-Am Maverick X3 X ds Turbo RR Base 2018-2019 Can-Am Maverick X3 X mr Turbo R Base 2020-2021 Can-Am Maverick X3 X mr Turbo RR Base 2018-2021 Can-Am Maverick X3 X rc Turbo Base 2018-2019 Can-Am Maverick X3 X rc Turbo R Base 2020-2021 Can-Am Maverick X3 X rc Turbo RR Base 2017-2019 Can-Am Maverick X3 X rs Turbo R Base 2020-2023 Can-Am Maverick X3 X rs Turbo RR Base 2017-2019 Polaris ACE 500 Base 2016-2017 Polaris ACE 570 Base 2018-2019 Polaris ACE 570 EPS Base 2016-2017 Polaris ACE 570 SP Base 2018-2019 Polaris ACE 900 XC Base 2020-2021 Polaris General 1000 Base 2020-2022 Polaris General 1000 Deluxe Base 2016-2019 Polaris General 1000 EPS Base 2016-2019 Polaris General 1000 EPS Deluxe Base 2017-2019 Polaris General 1000 EPS Hunter Edition Base 2019 Polaris General 1000 EPS Limited Edition Base 2018-2019 Polaris General 1000 EPS Premium Base 2017-2019 Polaris General 1000 EPS Ride Command Edition Base 2020-2022,2024-2025 Polaris General 1000 Premium Base 2012-2014 Polaris Ranger 4x4 400 Base 2012-2013 Polaris Ranger 500 Crew Base 2012-2013 Polaris Ranger 500 EFI Base 2012-2013 Polaris Ranger 500 EFI LE Base 2015-2021 Polaris Ranger 570 Base 2015 Polaris Ranger 570 Crew Full-Size Base 2014 Polaris Ranger 570 EFI Base 2015-2020 Polaris Ranger 570 EPS Base 2015-2016 Polaris Ranger 570 EPS Full-Size Base 2014 Polaris Ranger 570 EPS LE Base 2012-2017 Polaris Ranger 6x6 800 Base 2012-2014 Polaris Ranger 800 Crew Base 2012 Polaris Ranger 800 Crew EPS Base 2012-2013 Polaris Ranger 800 Crew EPS LE Base 2013-2014 Polaris Ranger 800 EFI Base 2013 Polaris Ranger 800 EFI EPS Base 2013-2014 Polaris Ranger 800 EFI EPS LE Base 2013 Polaris Ranger 800 EFI LE Base 2013-2014 Polaris Ranger 800 EFI Mid-Size Base 2014 Polaris Ranger 800 EPS Mid-Size LE Base 2012 Polaris Ranger 800 HD EPS Base 2012 Polaris Ranger 800 XP Base 2014-2015 Polaris Ranger 900 Crew Base 2014-2015 Polaris Ranger 900 Crew EPS Base 2014 Polaris Ranger 900 Crew EPS LE Base 2013-2017 Polaris Ranger 900 XP Base 2013 Polaris Ranger 900 XP Bronze Mist LE Base 2014 Polaris Ranger 900 XP Deluxe Base 2013-2017 Polaris Ranger 900 XP EPS Base 2013-2014 Polaris Ranger 900 XP EPS Browning LE Base 2015 Polaris Ranger 900 XP EPS Deluxe Base 2015-2016 Polaris Ranger 900 XP EPS Hunter Deluxe Edition Base 2015-2016 Polaris Ranger 900 XP EPS Hunter Edition Base 2013-2015 Polaris Ranger 900 XP EPS LE Base 2015-2016 Polaris Ranger 900 XP EPS Northstar Edition Base 2016 Polaris Ranger 900 XP EPS Trail Edition Base 2016 Polaris Ranger 900-5 Crew Base 2016 Polaris Ranger 900-5 Crew EPS Base 2015-2016 Polaris Ranger 900-6 Crew Base 2015-2016 Polaris Ranger 900-6 Crew EPS Base 2022-2024 Polaris Ranger Crew 570 Full-Size Base 2020 Polaris Ranger Crew 570-6 Base 2022 Polaris Ranger Crew XP 1000 Big Game Edition Base 2018-2019 Polaris Ranger Crew XP 1000 EPS Base 2019 Polaris Ranger Crew XP 1000 EPS 20th Anniversary Base 2019 Polaris Ranger Crew XP 1000 EPS Back Country Edition Base 2018-2019 Polaris Ranger Crew XP 1000 EPS High Lifter Edition Base 2019-2020 Polaris Ranger Crew XP 1000 EPS Northstar Edition Base 2018-2019 Polaris Ranger Crew XP 1000 EPS Northstar HVAC Edition Base 2019 Polaris Ranger Crew XP 1000 EPS Premium Base 2020-2022 Polaris Ranger Crew XP 1000 High Lifter Edition Base 2022 Polaris Ranger Crew XP 1000 NorthStar Big Game Edition Base 2021-2026 Polaris Ranger Crew XP 1000 NorthStar Edition Trail Boss Base 2020-2026 Polaris Ranger Crew XP 1000 NorthStar Premium Base 2025-2026 Polaris Ranger Crew XP 1000 NorthStar Texas Edition Base 2020-2026 Polaris Ranger Crew XP 1000 NorthStar Ultimate Base 2020,2022-2026 Polaris Ranger Crew XP 1000 Premium Base 2020-2026 Polaris Ranger Crew XP 1000 Texas Edition Base 2021-2022 Polaris Ranger Crew XP 1000 Trail Boss Base 2022,2025 Polaris Ranger Crew XP 1000 Waterfowl Edition Base 2017-2019 Polaris Ranger Crew XP 900 Base 2017-2019 Polaris Ranger Crew XP 900 EPS Base 2015-2016 Polaris Ranger ETX Base 2012-2022 Polaris Ranger EV Base 2016-2018 Polaris Ranger EV Li-Ion Base 2012 Polaris Ranger EV LSV Base 2017 Polaris Ranger XP 1000 Base 2022 Polaris Ranger XP 1000 Big Game Edition Base 2017-2019 Polaris Ranger XP 1000 EPS Base 2019 Polaris Ranger XP 1000 EPS 20th Anniversary Base 2017-2019 Polaris Ranger XP 1000 EPS High Lifter Edition Base 2017 Polaris Ranger XP 1000 EPS Hunter Edition Base 2017-2019 Polaris Ranger XP 1000 EPS Northstar HVAC Edition Base 2019 Polaris Ranger XP 1000 EPS Premium Base 2017 Polaris Ranger XP 1000 EPS Ranch Edition Base 2020-2022 Polaris Ranger XP 1000 High Lifter Edition Base 2020 Polaris Ranger XP 1000 Northstar Edition Base 2021-2026 Polaris Ranger XP 1000 NorthStar Edition Trail Boss Base 2020-2026 Polaris Ranger XP 1000 NorthStar Premium Base 2020-2026 Polaris Ranger XP 1000 NorthStar Ultimate Base 2020-2026 Polaris Ranger XP 1000 Premium Base 2021-2022 Polaris Ranger XP 1000 Trail Boss Base 2022 Polaris Ranger XP 1000 Waterfowl Edition Base 2018-2019 Polaris Ranger XP 900 EPS Base 2014 Polaris RZR 170 Base 2014 Polaris RZR 4 800 EPS LE Base 2015-2017 Polaris RZR 4 900 EPS Base 2014 Polaris RZR 4 900 EPS LE Base 2014-2021 Polaris RZR 570 Base 2017-2019 Polaris RZR 570 EPS Base 2014 Polaris RZR 570 EPS LE Base 2015-2016 Polaris RZR 570 EPS Trail Base 2014 Polaris RZR 570 EPS Trail LE Base 2020-2021 Polaris RZR 570 Premium Base 2014 Polaris RZR 800 Base 2014 Polaris RZR 800 EPS LE Base 2014-2020 Polaris RZR 900 Base 2017-2019 Polaris RZR 900 EPS Base 2014 Polaris RZR 900 EPS LE Base 2015-2016 Polaris RZR 900 EPS Trail Base 2016 Polaris RZR 900 EPS Trail Fox Edition LE Base 2020 Polaris RZR 900 Fox Edition Base 2020 Polaris RZR 900 Premium Base 2016-2021 Polaris RZR S 1000 EPS Base 2014 Polaris RZR S 800 Base 2014 Polaris RZR S 800 EPS LE Base 2015-2021 Polaris RZR S 900 Base 2015-2019 Polaris RZR S 900 EPS Base 2020 Polaris RZR S 900 Premium Base 2018 Polaris RZR S4 900 EPS Base 2016-2019 Polaris RZR XP 1000 EPS Base 2015 Polaris RZR XP 1000 EPS Desert Edition Base 2015 Polaris RZR XP 1000 EPS Fox Edition Base 2017 Polaris RZR XP 1000 EPS Gold Matte Metallic LE Base 2015-2019 Polaris RZR XP 1000 EPS High Lifter Edition Base 2017 Polaris RZR XP 1000 EPS Velocity Blue LE Base 2014-2019 Polaris RZR XP 4 1000 EPS Base 2019 Polaris RZR XP 4 1000 EPS DYNAMIX Edition Base 2017-2019 Polaris RZR XP 4 1000 EPS High Lifter Edition Base 2018-2019 Polaris RZR XP 4 1000 EPS Ride Command Edition Base 2020-2021 Polaris RZR XP 4 Turbo Base
-  Updated: 2026-11-20T00:08:07Z
+  Updated: 2026-11-27T20:05:35Z
   Vendor: DragonFire Racing
   Product Type: Quick Release Adapters
   Availability: Available
@@ -1348,14 +1313,14 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/a202f6e4942f64372641245311347658_69f9200c-22d8-42f7-9dfe-c92b34dfaf6f.png?v=1776318682
   Price: $105.99 USD
 - [DragonFire Racing Harness- H-Style- 4-Point- 3in Buckle- Black](https://www.rowdywarehouse.com/products/dragonfire-racing-harness-h-style-4-point-3in-buckle-black): Can-Am® Commander/Maverick and 15-19 Polaris® UTV models require Harness Override Plug part number dfr520879 for installation of 4-Point harnesses
-  Updated: 2026-11-21T16:16:58Z
+  Updated: 2026-11-23T20:08:09Z
   Vendor: DragonFire Racing
   Product Type: Seat Belts & Harnesses
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/d30c6e2d912ffc9faa8732fc2671f126_58fdf6d0-52f7-4590-a1d4-7d059a9f43d5.png?v=1776401131
   Price: $119.99 USD
 - [DragonFire Racing Harness- H-Style- 4-Point- 3in Buckle- Red](https://www.rowdywarehouse.com/products/dragonfire-racing-harness-h-style-4-point-3in-buckle-red): Can-Am® Commander/Maverick and 15-19 Polaris® UTV models require Harness Override Plug part number dfr520879 for installation of 4-Point harnesses
-  Updated: 2026-11-15T21:15:57Z
+  Updated: 2026-11-30T16:38:14Z
   Vendor: DragonFire Racing
   Product Type: Seat Belts & Harnesses
   Availability: Available
@@ -1376,7 +1341,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/0b3453d54295fd2017ca3c469a63e1ae_33b15fc7-7762-44a9-94b3-6a2e2f543ee3.png?v=1776305377
   Price: $119.99 USD
 - [DragonFire Racing Spare Tire Rack for Polaris General – Secure Tire Storage](https://www.rowdywarehouse.com/products/dragonfire-racing-16-polaris-general-spare-tire-rack): Free up storage and keep your spare secure with the DragonFire Racing Spare Tire Rack for Polaris. Space-saving design delivers full bed access.
-  Updated: 2026-11-15T21:15:59Z
+  Updated: 2026-11-26T16:01:41Z
   Vendor: DragonFire Racing
   Product Type: Spare Tire Carriers
   Availability: Available
@@ -1453,7 +1418,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/4807ab608bd75b5601170ca83806bdb4_4b7a23f4-8e2d-42b9-83b1-7a8dfb5563b5.png?v=1776460041
   Price: $46.99 USD
 - [DragonFire Racing 11in Single Row Light Bar](https://www.rowdywarehouse.com/products/dragonfire-racing-11in-single-row-light-bar): High-powered, single row LED light bars provide superior lighting in low light conditions.
-  Updated: 2026-11-15T21:16:03Z
+  Updated: 2026-11-30T20:08:07Z
   Vendor: DragonFire Racing
   Product Type: Light Bars & Cubes
   Availability: Available
@@ -1474,7 +1439,7 @@
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/9337efe4fdf16ce1364ffaec78aaeb57_17646eb8-acdc-4252-a8cd-1700b01c5edc.png?v=1776238691
   Price: $279.99 USD
 - [DragonFire Racing Extreme LED Light Bar Harnesses - Single](https://www.rowdywarehouse.com/products/dragonfire-racing-extreme-led-light-bar-harnesses-single): Wiring harness for the Single or Dual Row Extreme LED Light Bars.
-  Updated: 2026-11-15T21:16:04Z
+  Updated: 2026-11-30T19:06:43Z
   Vendor: DragonFire Racing
   Product Type: Wiring Harnesses
   Availability: Available
@@ -1494,7 +1459,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/0a90db8603d6a24499e895fb234d9a77_f02073b2-977c-451c-99a3-b39321b5c275.png?v=1776225846
   Price: $149.99 USD
-[List Continued](https://www.rowdywarehouse.com/a/llms-agent/llms.txt?shop=04803a-fb.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MjM5NjUxMDI1MTA5LCJsYXN0X3ZhbHVlIjoiOTIzOTY1MTAyNTEwOSJ9)
+- [DragonFire Racing Spare Tire Carrier  - 1.78 in. Clamp](https://www.rowdywarehouse.com/products/dragonfire-racing-spare-tire-carrier-1-78-in-clamp): Don't get stranded with a flat tire. The DragonFire Spare Tire Carrier mounts to any cage with a 1.75" or 1.78" diameter and features a universal bolt pattern that works with most O.E.M. and aftermarket wheels.
+  Updated: 2026-11-24T23:09:06Z
+  Vendor: DragonFire Racing
+  Product Type: Spare Tire Carriers
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0712/6600/9301/files/4398afde4d6bbec5c606ac32936981da_7b11a9df-dbd3-49da-a6ac-133e661a747e.png?v=1776367609
+  Price: $149.99 USD
+[List Continued](https://www.rowdywarehouse.com/a/llms-agent/llms.txt?shop=04803a-fb.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MjM5NjUxMDU3ODc3LCJsYXN0X3ZhbHVlIjoiOTIzOTY1MTA1Nzg3NyJ9)
 
 ## Collections
 
@@ -1685,7 +1657,7 @@
   Updated: 2026-04-13T19:41:32Z
   Total Products: 0
 - [Boots](https://www.rowdywarehouse.com/collections/boots)
-  Updated: 2026-11-21T15:14:01Z
+  Updated: 2026-11-30T15:24:37Z
   Total Products: 60
 - [Gear Bags / Travel](https://www.rowdywarehouse.com/collections/gear-bags-travel)
   Updated: 2026-04-13T19:41:32Z
@@ -1709,7 +1681,7 @@
   Updated: 2026-04-13T19:41:33Z
   Total Products: 0
 - [Shirts](https://www.rowdywarehouse.com/collections/shirts)
-  Updated: 2026-08-15T16:01:08Z
+  Updated: 2026-11-25T15:23:00Z
   Total Products: 4
 - [Stickers / Decals](https://www.rowdywarehouse.com/collections/stickers-decals)
   Updated: 2026-04-13T19:41:33Z
@@ -1802,7 +1774,7 @@
   Updated: 2026-04-13T19:41:35Z
   Total Products: 0
 - [Baja Designs](https://www.rowdywarehouse.com/collections/baja-designs-1)
-  Updated: 2026-11-22T14:52:47Z
+  Updated: 2026-11-27T15:43:37Z
   Total Products: 970
 - [Force Turbos](https://www.rowdywarehouse.com/collections/force-turbos)
   Updated: 2026-06-08T20:55:06Z
@@ -1826,7 +1798,7 @@
   Updated: 2026-06-08T20:14:38Z
   Total Products: 28
 - [Rigid industries](https://www.rowdywarehouse.com/collections/rigid-industries)
-  Updated: 2026-11-17T15:32:56Z
+  Updated: 2026-11-26T11:58:32Z
   Total Products: 341
 - [Rugged Radios](https://www.rowdywarehouse.com/collections/rugged-radios)
   Updated: 2026-11-14T18:18:52Z
@@ -1850,34 +1822,34 @@
   Updated: 2026-04-13T19:41:36Z
   Total Products: 0
 - [RZR Pro R](https://www.rowdywarehouse.com/collections/pro-r)
-  Updated: 2026-11-20T09:07:48Z
+  Updated: 2026-11-25T15:23:44Z
   Total Products: 541
 - [Polaris](https://www.rowdywarehouse.com/collections/polaris)
-  Updated: 2026-11-21T15:44:35Z
+  Updated: 2026-11-30T16:40:45Z
   Total Products: 11876
 - [Can-Am](https://www.rowdywarehouse.com/collections/can-am)
-  Updated: 2026-11-22T15:04:04Z
-  Total Products: 9152
+  Updated: 2026-11-30T16:40:45Z
+  Total Products: 9160
 - [CFMOTO](https://www.rowdywarehouse.com/collections/cfmoto)
-  Updated: 2026-11-21T15:44:35Z
+  Updated: 2026-11-30T16:40:45Z
   Total Products: 7086
 - [Yamaha](https://www.rowdywarehouse.com/collections/yamaha)
-  Updated: 2026-11-22T15:04:05Z
-  Total Products: 7658
+  Updated: 2026-11-30T16:40:45Z
+  Total Products: 7662
 - [Honda](https://www.rowdywarehouse.com/collections/honda)
-  Updated: 2026-11-22T15:04:02Z
-  Total Products: 7782
+  Updated: 2026-11-30T16:40:45Z
+  Total Products: 7790
 - [Kawasaki](https://www.rowdywarehouse.com/collections/kawasaki)
-  Updated: 2026-11-22T15:04:04Z
-  Total Products: 7878
+  Updated: 2026-11-30T16:40:45Z
+  Total Products: 7894
 - [Segway](https://www.rowdywarehouse.com/collections/segway)
-  Updated: 2026-11-21T15:44:35Z
+  Updated: 2026-11-30T16:40:45Z
   Total Products: 7149
 - [Arctic Cat](https://www.rowdywarehouse.com/collections/arctic-cat)
-  Updated: 2026-11-22T15:04:05Z
-  Total Products: 7391
+  Updated: 2026-11-30T16:40:45Z
+  Total Products: 7395
 - [RZR](https://www.rowdywarehouse.com/collections/rzr)
-  Updated: 2026-11-20T09:07:48Z
+  Updated: 2026-11-25T15:23:44Z
   Total Products: 2962
 - [Ranger](https://www.rowdywarehouse.com/collections/ranger)
   Updated: 2026-11-12T09:16:37Z
@@ -1889,10 +1861,10 @@
   Updated: 2026-06-26T22:29:56Z
   Total Products: 150
 - [RZR Pro XP](https://www.rowdywarehouse.com/collections/rzr-pro-xp)
-  Updated: 2026-11-20T09:07:36Z
+  Updated: 2026-11-25T15:23:11Z
   Total Products: 605
 - [RZR XP](https://www.rowdywarehouse.com/collections/rzr-xp)
-  Updated: 2026-11-12T09:16:02Z
+  Updated: 2026-11-23T11:12:11Z
   Total Products: 268
 - [RZR Pro S / Turbo R](https://www.rowdywarehouse.com/collections/rzr-pro-s-turbo-r)
   Updated: 2026-08-09T09:30:09Z
@@ -1961,7 +1933,7 @@
   Updated: 2026-09-19T20:31:01Z
   Total Products: 359
 - [Maverick](https://www.rowdywarehouse.com/collections/maverick)
-  Updated: 2026-11-20T16:30:05Z
+  Updated: 2026-11-26T08:16:35Z
   Total Products: 1482
 - [Defender](https://www.rowdywarehouse.com/collections/defender)
   Updated: 2026-11-12T09:16:39Z
@@ -1970,10 +1942,10 @@
   Updated: 2026-11-12T09:15:56Z
   Total Products: 311
 - [Maverick X3](https://www.rowdywarehouse.com/collections/maverick-x3)
-  Updated: 2026-11-20T09:07:47Z
+  Updated: 2026-11-26T08:16:35Z
   Total Products: 999
 - [Maverick R](https://www.rowdywarehouse.com/collections/maverick-r)
-  Updated: 2026-11-20T16:30:05Z
+  Updated: 2026-11-25T15:23:50Z
   Total Products: 339
 - [Maverick Sport](https://www.rowdywarehouse.com/collections/maverick-sport)
   Updated: 2026-06-08T23:56:36Z
@@ -2060,8 +2032,8 @@
   Updated: 2026-06-08T00:49:18Z
   Total Products: 4
 - [Carli Suspension](https://www.rowdywarehouse.com/collections/carli-suspension)
-  Updated: 2026-11-19T17:45:02Z
-  Total Products: 569
+  Updated: 2026-11-27T16:06:47Z
+  Total Products: 571
 - [Cognito](https://www.rowdywarehouse.com/collections/cognito)
   Updated: 2026-10-10T00:09:48Z
   Total Products: 106
@@ -2126,7 +2098,7 @@
   Updated: 2026-11-17T19:39:54Z
   Total Products: 252
 - [Dodge Ram](https://www.rowdywarehouse.com/collections/dodge-ram)
-  Updated: 2026-11-20T09:21:19Z
+  Updated: 2026-11-27T15:01:35Z
   Total Products: 972
 - [Dodge Ram 1500](https://www.rowdywarehouse.com/collections/dodge-ram-1500)
   Updated: 2026-06-08T21:09:13Z
@@ -2135,7 +2107,7 @@
   Updated: 2026-06-09T00:20:49Z
   Total Products: 36
 - [Ford](https://www.rowdywarehouse.com/collections/ford)
-  Updated: 2026-11-20T09:21:14Z
+  Updated: 2026-11-27T15:01:38Z
   Total Products: 774
 - [Ford F150](https://www.rowdywarehouse.com/collections/ford-f150)
   Updated: 2026-06-08T13:21:13Z
@@ -2147,7 +2119,7 @@
   Updated: 2026-06-08T20:06:24Z
   Total Products: 9
 - [Toyota](https://www.rowdywarehouse.com/collections/toyota)
-  Updated: 2026-11-19T13:33:48Z
+  Updated: 2026-11-30T12:02:26Z
   Total Products: 420
 - [4Runner](https://www.rowdywarehouse.com/collections/4runner)
   Updated: 2026-06-09T05:12:19Z
@@ -2165,7 +2137,7 @@
   Updated: 2026-06-26T22:33:12Z
   Total Products: 122
 - [Jeep](https://www.rowdywarehouse.com/collections/jeep)
-  Updated: 2026-11-17T19:39:57Z
+  Updated: 2026-11-25T15:21:49Z
   Total Products: 199
 - [Cherokee](https://www.rowdywarehouse.com/collections/cherokee)
   Updated: 2026-06-24T17:11:22Z
