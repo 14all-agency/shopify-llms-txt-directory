@@ -6,12 +6,12 @@
 - Timezone: Asia/Kuwait
 - Created At: 2025-12-01T14:08:17Z
 - Contact Email: hello@seissense.com
-- Updated At: 2026-11-24T20:45:51.481Z
+- Updated At: 2026-12-01T20:51:04.654Z
 
 ## Products
 
 - [Pollock Leggings](https://gcc.seissense.com/products/pollock-leggings): Leggings built for full range of motion, every session.Made from recycled nylon and elastane with FUZE™ technology, the Pollock delivers four-way stretch and moisture-wicking performance for workouts or daily wear. Quick-dry fabric keeps you comfortable no matter how the session goes. Recycled nylon and elastane — Comfort and sustainability in one fabric FUZE™ technology — Antimicrobial protection and odour control Four-way stretch — Full freedom of motion Moisture-wicking and quick-dry — Keeps you fresh throughout UV refraction — Added protection outdoors Perfect for: Training, running, everyday wearMaterials: Recycled nylon and elastane with FUZE™ 
-  Updated: 2026-11-22T07:18:42Z
+  Updated: 2026-11-26T06:45:40Z
   Vendor: Seissense
   Product Type: Women
   Availability: Available
@@ -631,7 +631,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIK012632_KIDS_JOGGER_SAND_BOYS_01_1200x1800_8ffee246-c1b5-42d7-a333-5016c01d3948.webp?v=1781071485
     Price: AED 113.40 AED
 - [Morisot Men's Endurance Fitted Jacket](https://gcc.seissense.com/products/morisot-mens-endurance-fitted-jacket): A fitted training jacket built to move, breathe, and last.Made from recycled fibers with FUZE™ technology, the Morisot is designed for training and outdoor sessions that push into every direction. Four-way stretch keeps the fit close without restricting, while moisture-wicking fabric dries fast and stays fresh between wears. Recycled fibers — Performance construction with a lower footprint FUZE™ technology — Antimicrobial protection and odour control UV refraction — Added protection during outdoor sessions Four-way stretch — Full freedom of movement Quick-dry — Stays fresh through back-to-back sessions Perfect for: Training, outdoor workouts, layering, everyday wearMaterials: Recycled fibers with FUZE™ 
-  Updated: 2026-11-24T01:13:57Z
+  Updated: 2026-11-30T22:49:07Z
   Vendor: Seissense
   Product Type: Men
   Availability: Available
@@ -693,7 +693,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIM012632MarisotFittedJacketCharcoal_02_1200x1800_b4dba620-cffd-4044-8017-6edcb8a8374a.jpg?v=1781071552
     Price: AED 240.00 AED
 - [Takashi Jacket](https://gcc.seissense.com/products/takashi-jacket): A modern jacket built for performance and everyday wear.Made from recycled fibers, viscose and elastane with FUZE™ technology, the Takashi is designed for training and casual wear alike. Moisture-wicking fabric keeps you fresh through the session, and quick-dry performance means it's ready to wear again sooner. Recycled fibers, viscose and elastane — Comfort, stretch and sustainability in one fabric FUZE™ technology — Antimicrobial protection and odour control UV refraction — Extra protection outdoors Quick-dry — Fresh and ready faster Durable construction — Built to hold up wear after wear Perfect for: Training, casual wear, layering, everyday useMaterials: Recycled fibers, viscose, elastane with FUZE™ 
-  Updated: 2026-11-24T02:10:45Z
+  Updated: 2026-11-26T10:56:41Z
   Vendor: Seissense
   Product Type: Men
   Availability: Available
@@ -761,7 +761,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIM012649CarterShortsSepia_02_1200x1800_78232609-b247-4de7-bd3f-7d60f6b491e3.webp?v=1781071654
     Price: AED 180.00 AED
 - [Francis Active Fitted Long Sleeve Tee](https://gcc.seissense.com/products/francis-active-fitted-long-sleeve-tee): A fitted long sleeve built for training in every condition.Made from recycled fibers and elastane with FUZE™ technology, the Francis is designed for training sessions and active days that need full coverage. Moisture-wicking fabric keeps you fresh, and the fitted cut moves with you without getting in the way. Recycled fibers and elastane — Performance and sustainability in one fabric FUZE™ technology — Antimicrobial protection and odour control Fitted cut — Moves with you, not against you Quick-dry — Fresh and ready faster UV refraction — Extra protection during outdoor sessions Perfect for: Training, active days, layeringMaterials: Recycled fibers and elastane with FUZE™ 
-  Updated: 2026-11-24T06:35:16Z
+  Updated: 2026-11-29T16:32:40Z
   Vendor: Seissense
   Product Type: Men
   Availability: Available
@@ -823,7 +823,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIM012672FrancisActiveTeeCharcoal_02_1200x1800_85ef204a-2fd0-4365-b868-6d50355c1446.webp?v=1781071704
     Price: AED 102.00 AED
 - [Hirst Running Slim Fit Short Sleeve Tee](https://gcc.seissense.com/products/hirst-running-slim-fit-short-sleeve-tee): A slim-fit running tee built for the miles that matter.Made from recycled fibers and elastane, the Hirst Short Sleeve is designed for runners who want stretch without extra weight. The slim fit stays out of the way on every stride, and moisture-wicking fabric pulls sweat away on hot runs. Available in a vibrant colour collection with six bold colourways. Recycled fibers and elastane — Stretch and sustainability together Slim fit — Aerodynamic without restricting the stride Moisture-wicking — Manages sweat on hot runs Short sleeve — Lightweight coverage for warmer sessions Six colourways — Fiery Red, Spicy Mustard, Cobalt Blue and more Perfect for: Running, training, warm weather sessionsMaterials: Recycled fibers and elastane
-  Updated: 2026-11-24T00:28:15Z
+  Updated: 2026-11-29T16:32:55Z
   Vendor: Seissense
   Product Type: Men
   Availability: Available
@@ -997,7 +997,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIM012673_Hirst_Short_Sleeve_Tee_Dark_Suntan_01.jpg?v=1781071784
     Price: AED 96.00 AED
 - [Hirst Running Slim Fit Long Sleeve Tee](https://gcc.seissense.com/products/hirst-running-slim-fit-long-sleeve-tee): A slim-fit running tee built for full coverage on every run.Made from recycled fibers and elastane, the Hirst Long Sleeve delivers a second-skin fit that never restricts your stride. Moisture-wicking fabric manages sweat over distance, and long sleeves add coverage for cooler conditions. Available in vibrant colours. Recycled fibers and elastane — Stretch and sustainability in one fabric Slim fit — Close to the body without restricting movement Moisture-wicking — Manages sweat on long runs Long sleeve — Full arm coverage for cooler conditions Vibrant colourways — Fiery Red, Spicy Mustard, Cobalt Blue and more Perfect for: Running, training, cooler weatherMaterials: Recycled fibers and elastane
-  Updated: 2026-11-24T03:12:27Z
+  Updated: 2026-11-29T16:32:41Z
   Vendor: Seissense
   Product Type: Men
   Availability: Available
@@ -1143,7 +1143,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIM012674_Hirst_Long_Sleeve_Tee_Dark_Suntan_02.jpg?v=1781071852
     Price: AED 108.00 AED
 - [Jackson Mid Impact Bra](https://gcc.seissense.com/products/jackson-mid-impact-bra-1): A mid-impact bra built for the sessions that ask more.Made from recycled nylon and elastane with FUZE™ technology, the Jackson delivers support and four-way stretch for mid-impact training. Moisture-wicking fabric keeps you fresh and supported through every rep. Recycled nylon and elastane — Support and sustainability together FUZE™ technology — Antimicrobial protection and odour control Four-way stretch — Unrestricted movement during training Moisture-wicking — Keeps you fresh and supported Quick-dry — Comfortable from warm-up to cool-down Perfect for: Mid-impact training, HIIT, cyclingMaterials: Recycled nylon and elastane with FUZE™ 
-  Updated: 2026-11-22T10:13:21Z
+  Updated: 2026-11-26T06:45:25Z
   Vendor: Seissense
   Product Type: Women
   Availability: Available
@@ -1239,7 +1239,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIW0126120_Morisot_Jacket_Charcoal_02_1200x1800_f047107b-de33-4267-bcf6-ac14d701d7af.webp?v=1781071893
     Price: AED 234.00 AED
 - [Nelson Sports Cap](https://gcc.seissense.com/products/nelson-sports-cap-1): A sports cap built to match everything you own.Made from recycled fibers, the Nelson has a structured front panel and adjustable back strap for a fit that actually works. Nine vibrant colourways that can be worn with any outfit. Recycled fibers — Sustainable construction from brim to strap Structured front panel — Holds its shape through use and wash Adjustable back strap — One size that actually fits Nine colourways — Core colours plus Valentine collection tones Unisex — Works for everyone Perfect for: Training, running, everyday wearMaterials: Recycled fibers
-  Updated: 2026-11-19T17:25:40Z
+  Updated: 2026-11-30T22:49:11Z
   Vendor: Seissense
   Product Type: Accessories
   Availability: Available
@@ -1343,7 +1343,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIM012607_Bernard_Tights_Cobalt_Blue_02.jpg?v=1781072055
     Price: AED 114.00 AED
 - [Granary Men's Basic Short](https://gcc.seissense.com/products/granary-mens-basic-short-x): The short you wear when you're not thinking about what to wear. The Granary Men's Basic Short is built from recycled fibers, lightweight and breathable, and comes in seven colourways including the Vibrant colours. Nothing complicated about it. Recycled fibers. Performance fabric that doesn't cost the environment. Lightweight and breathable. Stays comfortable through heat and intensity. FUZE™ technology. Antimicrobial and odour control throughout. Moisture-wicking. Stays dry whether you're training or just running errands. Elastic waist with drawcord. Secure and adjustable. PFAS-free. No forever chemicals against your skin. Seven colourways. Includes Fiery Red, Spicy Mustard, Cobalt Blue and more from the Vibrant collection. Perfect for: Training, running, everyday wearMaterials: Recycled fibers with FUZE™ 
-  Updated: 2026-11-24T00:51:48Z
+  Updated: 2026-11-29T16:32:56Z
   Vendor: Seissense
   Product Type: Men
   Availability: Available
@@ -1581,7 +1581,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIW012555SANZIOKAFTANIVYDECONSTRUCTED_02_567293d7-103e-4369-b837-038d77f4ee57.jpg?v=1781072209
     Price: AED 1,439.00 AED
 - [Hockney Striped  Crew Sock](https://gcc.seissense.com/products/hockney-crew-sock-striped): A limited-edition sock people actually notice.Same crew construction and cushioned sole as the core Hockney, with a stripe that stands out. One colourway, while stock lasts. Stripe design — Limited edition, won't be restocked Crew cut with structured cuff — Stays up through a full session Cushioned sole — Underfoot comfort without bulk Unisex — Available in three sizes Perfect for: Training, everyday wearMaterials: Wool blend
-  Updated: 2026-11-15T15:18:28Z
+  Updated: 2026-11-29T23:04:41Z
   Vendor: Seissense
   Product Type: Accessories
   Availability: Available
@@ -1633,7 +1633,7 @@
     Availability: Available
     Price: AED 2,500.00 AED
 - [Lail Compression Bra](https://gcc.seissense.com/products/lail-compression-bra): The bra built to align, not just support.Made from recycled fibers with FUZE™ technology, the Lail Bra sits right at your waist to align perfectly with the Lail legging line, no gap, no roll, no readjusting. The compression fit holds without digging in, through every session. Waistband-aligned design — Built to meet the Lail leggings exactly Recycled fibers — Sustainable construction that performs FUZE™ technology — Antimicrobial and odour control Compression fit — Holds without digging in PFAS-free — No forever chemicals against your skin Perfect for: Training, running, high-intensity sessionsMaterials: Recycled fibers with FUZE™ 
-  Updated: 2026-11-18T09:32:31Z
+  Updated: 2026-11-25T08:46:25Z
   Vendor: Seissense
   Product Type: Women
   Availability: Available
@@ -1921,7 +1921,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/SEIW012508_EMILE_LONG_SLEEVE_PIMA_HOODIE_GRANITE_2.webp?v=1781072794
     Price: AED 449.40 AED
 - [Collagen Performance Tee](https://gcc.seissense.com/products/collagen-performance-tee): A performance tee with a story unlike anything else in activewear.Woven with collagen yarn sourced from the ocean floor, the Collagen Tee gets softer with every wash and actively supports skin while you wear it. FUZE™ technology and recycled fibers round out a fabric with a genuine point of difference. Collagen-infused yarn — Sourced from the ocean floor, softens with washing FUZE™ technology — Antimicrobial and odour control Recycled fibers — Performance with a lower footprint Moisture-wicking — Manages sweat through the session PFAS-free — No forever chemicals against your skin Perfect for: Training, everyday wearMaterials: Collagen-infused yarn with recycled fibers
-  Updated: 2026-11-22T04:52:17Z
+  Updated: 2026-11-27T03:33:55Z
   Vendor: Seissense
   Product Type: Women
   Availability: Available
@@ -2485,7 +2485,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/4469/0661/files/80_SEIW012514_HENRI-COMPRESSION-CAPRI-WITH-RIB_BURNT-AMBER_3_bc5e7224-e728-402c-b579-cb8ecdd40b40.jpg?v=1781073292
     Price: AED 221.40 AED
 - [Gerard Basic Tee](https://gcc.seissense.com/products/gerard-basic-tee): A basic tee that's actually worth buying.Made from 100% organic cotton with FUZE™ technology, the Gerard handles odour and moisture the way a standard cotton tee simply can't. The relaxed fit works with everything, in eight colourways. 100% organic cotton — Grown without synthetic pesticides or fertilisers FUZE™ technology — Antimicrobial and odour control Moisture-wicking — Keeps you dry through training and beyond Relaxed fit — Neither boxy nor tight Eight colourways — Willow, Sand, Glacier and more Perfect for: Training, everyday wear, layeringMaterials: 100% organic cotton
-  Updated: 2026-11-18T09:32:31Z
+  Updated: 2026-11-26T23:22:11Z
   Vendor: Seissense
   Product Type: Women
   Availability: Available
@@ -2690,7 +2690,7 @@
   Updated: 2026-10-07T03:57:58Z
   Total Products: 0
 - [Summer Collection](https://gcc.seissense.com/collections/summer-collection): The Seissense summer collection: lightweight, breathable pieces for the Gulf. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 46
 - [Organic cotton-blend | Women](https://gcc.seissense.com/collections/organic-cotton-blend-women): Women's activewear and basics in soft organic cotton-blend fabrics. Shop Seissense online with fast delivery across the GCC.
   Updated: 2026-10-07T03:57:58Z
@@ -2714,7 +2714,7 @@
   Updated: 2026-11-03T06:19:02Z
   Total Products: 1
 - [PFAS-free | Women](https://gcc.seissense.com/collections/pfas-free-women): Women's activewear made without PFAS forever chemicals. Performance you can feel good about. Fast delivery across the GCC.
-  Updated: 2026-11-15T15:22:58Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 2
 - [PFAS-free | Men](https://gcc.seissense.com/collections/pfas-free-men): Men's activewear made without PFAS forever chemicals. Performance you can feel good about. Fast delivery across the GCC.
   Updated: 2026-10-07T03:57:58Z
@@ -2726,37 +2726,37 @@
   Updated: 2026-10-07T03:57:59Z
   Total Products: 0
 - [FUZE™ Treated](https://gcc.seissense.com/collections/fuze™-treated-women): Seissense activewear treated with FUZE technology, built to perform. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 47
 - [Shop The Look](https://gcc.seissense.com/collections/shop-the-look): Complete Seissense outfits styled for training, running and everyday wear. Shop the look with fast delivery across the GCC.
   Updated: 2026-10-07T03:57:59Z
   Total Products: 8
 - [New In](https://gcc.seissense.com/collections/new-in): Shop the latest Seissense drop: fresh activewear in core colours, built to move. Fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 81
 - [All Women](https://gcc.seissense.com/collections/all-women): Shop women's activewear: leggings, sports bras, shorts, hoodies and more. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 106
 - [Women's Leggings](https://gcc.seissense.com/collections/womens-leggings): Women's gym leggings, joggers and bottoms for training, running and yoga. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 15
 - [Women's Sports Bras](https://gcc.seissense.com/collections/womens-sports-bras): Sports bras for training, running and yoga. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-19T12:19:00Z
+  Updated: 2026-11-26T12:20:28Z
   Total Products: 9
 - [Women's Tanks](https://gcc.seissense.com/collections/womens-tanks): Women's tank tops for training, yoga and hot days. Light, breathable and easy to layer. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 8
 - [Women's Shorts](https://gcc.seissense.com/collections/womens-shorts): Women's gym and running shorts in breathable stretch fabric, from bike shorts to relaxed fits. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-15T15:29:40Z
+  Updated: 2026-11-26T12:20:28Z
   Total Products: 8
 - [Women's Joggers & Pants](https://gcc.seissense.com/collections/womens-joggers-pants): Women's joggers and relaxed pants for lounging, travel and every day. Shop Seissense online with fast delivery across the GCC.
-  Updated: 2026-11-15T15:29:02Z
+  Updated: 2026-11-27T12:21:58Z
   Total Products: 4
 - [Dresses & Kaftans](https://gcc.seissense.com/collections/dresses-kaftans): Kaftans and maxi dresses for everyday wear and warm weather. Free shipping across the GCC, duties and taxes included.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 12
 - [Women's Hoodies & Sweaters](https://gcc.seissense.com/collections/womens-hoodies-sweaters): Women's hoodies, sweaters and half zips for cooler evenings and layering. Shop Seissense online with fast delivery across the GCC.
-  Updated: 2026-11-15T15:28:59Z
+  Updated: 2026-11-27T12:21:58Z
   Total Products: 6
 - [Women's Jackets & Vests](https://gcc.seissense.com/collections/womens-jackets-vests): Women's bomber jackets, vests and performance jackets for layering. Shop Seissense online with fast delivery across the GCC.
   Updated: 2026-11-15T15:28:14Z
@@ -2765,40 +2765,40 @@
   Updated: 2026-11-21T12:18:58Z
   Total Products: 11
 - [All Men](https://gcc.seissense.com/collections/all-men): Shop men's activewear: shorts, tees, tights, hoodies and jackets. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 45
 - [Kids](https://gcc.seissense.com/collections/kids): Kids' activewear: tees, shorts, joggers and a UV hoodie. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
   Updated: 2026-11-16T12:18:25Z
   Total Products: 7
 - [All Accessories](https://gcc.seissense.com/collections/all-accessories): Gym socks, beanies, scarves, towels and yoga mats. The finishing touches. Shop Seissense with fast delivery across the GCC.
-  Updated: 2026-11-21T12:18:58Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 20
 - [Women's Gym & Training](https://gcc.seissense.com/collections/womens-gym-training): Women's gym and training clothes: leggings, sports bras, shorts and tops. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-18T12:19:03Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 33
 - [Women's Yoga & Pilates](https://gcc.seissense.com/collections/womens-yoga-pilates): Women's yoga and pilates clothes: leggings, sports bras and tops for studio sessions. Free shipping across the GCC.
-  Updated: 2026-11-21T12:18:58Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 32
 - [Women's Running](https://gcc.seissense.com/collections/womens-running): Women's running clothes: leggings, shorts, tops and jackets, including reflective styles. Free shipping across the GCC.
-  Updated: 2026-11-21T12:18:58Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 36
 - [Women's Lounge](https://gcc.seissense.com/collections/womens-lounge): Women's loungewear for rest days, travel and time at home. Free shipping across the GCC, duties and taxes included.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 28
 - [Men's Gym & Training](https://gcc.seissense.com/collections/mens-gym-training): Men's gym and training clothes: shorts, tees, tights and layers. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 14
 - [Men's Running](https://gcc.seissense.com/collections/mens-running): Men's running clothes: shorts, tights, tops and jackets, including reflective styles. Free shipping across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 21
 - [Men's Yoga](https://gcc.seissense.com/collections/mens-yoga): Men's yoga and stretch wear in flexible, breathable fabric. Shop Seissense online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-29T12:23:11Z
   Total Products: 16
 - [All Products](https://gcc.seissense.com/collections/all-products): Shop Seissense activewear for men, women and kids. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 187
 - [Men's Tights & Bottoms](https://gcc.seissense.com/collections/mens-bottoms): Performance shorts, joggers and tights built for the gym, the track and everything in between.
-  Updated: 2026-11-19T12:19:00Z
+  Updated: 2026-11-30T12:25:33Z
   Total Products: 10
 - [Men's Hoodies & Half Zips](https://gcc.seissense.com/collections/mens-hoodies-half-zips-1): Men's hoodies and half-zip tops for warm-ups and relaxed days. Free shipping across the GCC, duties and taxes included.
   Updated: 2026-11-17T12:19:58Z
@@ -2807,118 +2807,118 @@
   Updated: 2026-11-15T15:24:14Z
   Total Products: 3
 - [Men's Swim](https://gcc.seissense.com/collections/mens-swim): Men's swim shorts for the beach, the pool and time on the water. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-15T15:24:13Z
+  Updated: 2026-11-27T12:21:58Z
   Total Products: 2
 - [Caps & Beanies](https://gcc.seissense.com/collections/caps-beanies): Sports caps and beanies for training, running and everyday wear. Free shipping across the GCC, duties and taxes included.
-  Updated: 2026-11-21T12:18:58Z
+  Updated: 2026-11-27T12:21:58Z
   Total Products: 5
 - [Socks](https://gcc.seissense.com/collections/socks): Gym and sports socks for training, running and everyday wear. Free shipping across the GCC, duties and taxes included.
-  Updated: 2026-11-21T12:18:58Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 8
 - [Bags & Towels](https://gcc.seissense.com/collections/bags-towels): Gym bags and towels for training, travel and the pool. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
   Updated: 2026-11-15T15:25:22Z
   Total Products: 4
 - [Best Seller](https://gcc.seissense.com/collections/best-seller): Seissense's best- activewear, picked by our customers. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 4
 - [The Dress Edit](https://gcc.seissense.com/collections/the-dress-edit): The Dress Edit: our most-loved kaftans and maxi dresses in sustainable fabrics. Shop Seissense online with fast delivery across the GCC.
   Updated: 2026-11-15T15:54:59Z
   Total Products: 5
 - [Women's Jacket & Hoodies](https://gcc.seissense.com/collections/womens-outerwear): Women's hoodies and jackets for training, warm-ups and cooler days. Free shipping across the GCC.
-  Updated: 2026-11-15T15:29:02Z
+  Updated: 2026-11-30T12:25:33Z
   Total Products: 11
 - [Men's Jacket & Hoodies](https://gcc.seissense.com/collections/mens-outerwear): Men's hoodies and training jackets for warm-ups, travel and cooler days. Free shipping across the GCC.
-  Updated: 2026-11-20T12:19:24Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 10
 - [Men's Swim & Lounge](https://gcc.seissense.com/collections/mens-swim-lounge): Men's swim shorts and lounge essentials for rest and recovery. Shop Seissense online with fast delivery across the GCC.
-  Updated: 2026-11-20T12:19:24Z
+  Updated: 2026-11-27T12:21:58Z
   Total Products: 5
 - [Best Sellers](https://gcc.seissense.com/collections/best-sellers): The Seissense best sellers: most-loved pieces, tried and trusted by customers. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 13
 - [Swim & Beach](https://gcc.seissense.com/collections/swim-beach): Swimwear, rashguards and beach essentials for the Gulf summer. Shop Seissense online with fast delivery across the GCC.
-  Updated: 2026-11-21T12:18:58Z
+  Updated: 2026-11-27T12:21:58Z
   Total Products: 15
 - [The Lounge](https://gcc.seissense.com/collections/the-lounge): The Lounge: tracksuits, dresses and hoodies for slow days done right. Shop Seissense online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 22
 - [Run Collection](https://gcc.seissense.com/collections/run-collection): Running clothes for men and women: performance tees, leggings, shorts and windbreakers. Shop Seissense with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 15
 - [Men's Tees & Tanks](https://gcc.seissense.com/collections/mens-tees-tanks): Men's gym tees, compression tops and tank tops for training. Free shipping across the GCC, duties and taxes included.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 11
 - [Women's Tees & Tanks](https://gcc.seissense.com/collections/womens-tees-tanks): Women's gym and training tees and tank tops. Free shipping across the GCC, duties and taxes included.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 13
 - [Men's Lounge](https://gcc.seissense.com/collections/mens-lounge-1): Men's loungewear for rest days, travel and time at home. Free shipping across the GCC, duties and taxes included.
-  Updated: 2026-11-16T12:18:25Z
+  Updated: 2026-11-29T12:23:11Z
   Total Products: 2
 - [Women's Leggings & Bottoms](https://gcc.seissense.com/collections/womens-bottoms)
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 26
 - [Bundle & Sets](https://gcc.seissense.com/collections/bundles-sets): Activewear bundles and complete sets for training, travel and every day. Shop Seissense with fast delivery across the GCC.
   Updated: 2026-10-07T03:58:47Z
   Total Products: 0
 - [Women Summer Collection](https://gcc.seissense.com/collections/women-summer-collection): Women's summer collection: light, breathable styles for the Gulf summer. Shop Seissense online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-26T07:09:04Z
   Total Products: 15
 - [Women New In](https://gcc.seissense.com/collections/women-new-in): The latest women's activewear and loungewear from Seissense. Shop new arrivals online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 29
 - [New Arrivals](https://gcc.seissense.com/collections/active-essesntials): Shop the newest Seissense arrivals: active essentials for men and women. Fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 25
 - [Women New Arrivals](https://gcc.seissense.com/collections/women-new-arrivals): The newest women's activewear arrivals from Seissense. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 13
 - [Men New Arrivals](https://gcc.seissense.com/collections/men-new-arrivals): The newest men's activewear arrivals from Seissense. Shop online with fast delivery across the GCC.
-  Updated: 2026-11-20T12:19:24Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 9
 - [Buy 2 Get 1 – Men](https://gcc.seissense.com/collections/buy-2-get-1-men): Add any 3 men's pieces and the lowest-priced one is free at checkout. Shop Seissense men's essentials with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 33
 - [Buy 2 Get 1 – Women](https://gcc.seissense.com/collections/buy-2-get-1-women): Add any 3 women's pieces and the lowest-priced one is free at checkout. Shop Seissense with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 69
 - [Buy 2 Get 1 – All](https://gcc.seissense.com/collections/buy-2-get-1-all): Add any 3 pieces and the lowest-priced one is free at checkout. Shop the Seissense offer before it ends.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 88
 - [Best  Products](https://gcc.seissense.com/collections/best--products): Best- Seissense products across activewear, loungewear, swim and accessories. Fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 187
 - [Newest Products](https://gcc.seissense.com/collections/newest-products): The newest Seissense products across activewear, loungewear, swim and accessories. Fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 187
 - [Mega Menu - Featured Products](https://gcc.seissense.com/collections/mega-menu-featured-products): Featured Seissense pieces picked for performance and style. Shop online with fast delivery across the GCC.
   Updated: 2026-10-07T03:58:47Z
   Total Products: 1
 - [Vacation With No More Forever Chemicals](https://gcc.seissense.com/collections/vacation-with-no-more-forever-chemicals): Chlorine-resistant, non-toxic swimwear for men and women. From the sea to the pool. Shop Seissense with fast delivery across the GCC.
-  Updated: 2026-11-15T15:28:59Z
+  Updated: 2026-11-27T12:21:58Z
   Total Products: 12
 - [Women's Shorts](https://gcc.seissense.com/collections/womens-shorts-1): Women's running, gym and bike shorts. Free shipping across the GCC with duties and taxes included.
-  Updated: 2026-11-15T15:29:40Z
+  Updated: 2026-11-26T12:20:28Z
   Total Products: 5
 - [Men's Shorts](https://gcc.seissense.com/collections/mens-shorts): Men's gym, running and training shorts. Free shipping across Bahrain, Saudi Arabia, UAE, Kuwait, Qatar and Oman.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-11-30T12:25:34Z
   Total Products: 8
 - [Sand](https://gcc.seissense.com/collections/sand): Shop Seissense pieces in Sand, one of our six core colours. Activewear and basics with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 41
 - [Granite](https://gcc.seissense.com/collections/granite): Shop Seissense pieces in Granite, one of our six core colours. Activewear and basics with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 50
 - [Willow](https://gcc.seissense.com/collections/willow): Shop Seissense pieces in Willow, one of our six core colours. Activewear and basics with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 39
 - [Driftwood](https://gcc.seissense.com/collections/driftwood): Shop Seissense pieces in Driftwood, one of our six core colours. Activewear and basics with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 43
 - [Glacier](https://gcc.seissense.com/collections/glacier): Shop Seissense pieces in Glacier, one of our six core colours. Activewear and basics with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 41
 - [Charcoal](https://gcc.seissense.com/collections/charcoal): Shop Seissense pieces in Charcoal, one of our six core colours. Activewear and basics with fast delivery across the GCC.
-  Updated: 2026-11-24T12:19:46Z
+  Updated: 2026-12-01T12:28:21Z
   Total Products: 96
 - [Eden Prints](https://gcc.seissense.com/collections/eden-print-limited-edition)
   Updated: 2026-11-15T15:54:56Z
