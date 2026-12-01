@@ -6,68 +6,68 @@
 - Timezone: Australia/Melbourne
 - Created At: 2021-12-14T01:29:47Z
 - Contact Email: support@andatech.com.au
-- Updated At: 2026-11-23T00:27:40.367Z
+- Updated At: 2026-12-01T00:25:51.736Z
 
 ## Products
 
 - [Ionmax ION610 6L Desiccant Dehumidifier - Ionmax Australia](https://ionmax.com.au/products/ionmax-ion610-6l-dehumidifier): Remove up to 6L of moisture per day with the ION610 desiccant dehumidifier. Automatic louvre. 1.8L water tank. Continuous drainage option. 2 years warranty
-  Updated: 2026-11-19T05:32:02Z
+  Updated: 2026-11-30T06:36:21Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ionmax-ion610-desiccant-dehumidifier-choice.webp?v=1739325292
   Price: $379.00 AUD
 - [Ionmax Serene Ultrasonic Humidifier Aroma Diffuser - Ionmax Australia](https://ionmax.com.au/products/ionmax-serene-humidifier): Unwind with Ionmax Serene ultrasonic humidifier & aroma diffuser, featuring a built-in alarm clock & colour-changing LEDs. Buy now for a serene atmosphere.
-  Updated: 2026-08-22T09:10:10Z
+  Updated: 2026-11-26T14:39:03Z
   Vendor: Ionmax
   Product Type: Humidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ionmax-serene-pic.jpg?v=1654134477
   Price: $95.00 AUD
 - [Ionmax Ray Far Infrared Heater - Ionmax Australia](https://ionmax.com.au/products/ionmax-ray-far-infrared-heater): Warm up with Ionmax Ray far infrared heater. Enjoy instant, comfortable sensation of warmth like the sun with infrared heat that does not dry up the air.
-  Updated: 2026-08-10T01:42:32Z
+  Updated: 2026-11-26T15:48:13Z
   Vendor: Ionmax
   Product Type: Heater
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ionmax-ray-far-infrared-heater-in-black-front.webp?v=1707360778
   Price: $489.00 AUD
 - [Nano Silver antibacterial replacement filter for Ionmax ION90](https://ionmax.com.au/products/ion90-nanosilver-filter): Compatible with Ionmax ION90 humidifier. Replace every 3 months or 80 uses to avoid mineral buildup, prevent bacteria growth, and maintain efficiency.
-  Updated: 2026-11-15T00:43:36Z
+  Updated: 2026-11-30T10:35:32Z
   Vendor: Ionmax
   Product Type: Humidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion90-filter.jpg?v=1639462095
   Price: $19.00 AUD
 - [HEPA 3-in-1 replacement filter for Ionmax ION430](https://ionmax.com.au/products/ion430-hepa-filter): Buy HEPA 3-in-1 replacement filter for your Ionmax ION430 air purifier! Enjoy cleaner air and enhanced performance. Order yours today for a healthier home.
-  Updated: 2026-11-19T06:41:56Z
+  Updated: 2026-11-27T08:01:36Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion430-filter-set.jpg?v=1639462116
   Price: $69.00 AUD
 - [HEPA 3-in-1 replacement filter for Ionmax Selah](https://ionmax.com.au/products/selah-hepa-filter): Replacement filter for Ionmax Selah available now! Keep your air clean and fresh by changing your HEPA 3-in-1 filter every 6 months. Shop today!
-  Updated: 2026-11-20T10:18:45Z
+  Updated: 2026-11-29T01:07:36Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion360-filter.jpg?v=1639462127
   Price: $45.00 AUD
 - [Ionmax Vienne 10L Desiccant Dehumidifier - Ionmax Australia](https://ionmax.com.au/products/ionmax-vienne-10l-dehumidifier): Remove 10L moisture daily with Ionmax Vienne desiccant dehumidifier. Ideal for the Australian climate. CHOICE recommended & Sensitive Choice .
-  Updated: 2026-11-21T15:21:35Z
+  Updated: 2026-11-30T07:37:26Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ionmax-vienne-ion630-desiccant-dehumidifier-choice.webp?v=1773636610
   Price: $549.00 AUD
 - [Ionmax Breeze Plus Antiviral Smart Air Purifier - Ionmax Austrakia](https://ionmax.com.au/products/ionmax-breeze-plus-antiviral-air-purifier): Stay safe indoors with Ionmax Breeze Plus antiviral HEPA air purifier with mobile app. Proven to reduce viral infectivity by 99.97%. 2+2 years warranty.
-  Updated: 2026-11-18T13:32:26Z
+  Updated: 2026-11-24T22:27:26Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_Breeze_Plus_UV_HEPA_air_purifier_with_mobile_app.jpg?v=1770622302
   Price: $399.00 AUD
 - [Antiviral HEPA 3-in-1 replacement filter for Ionmax Breeze series](https://ionmax.com.au/products/breeze-antiviral-hepa-filter): Buy replacement filters for Ionmax Breeze and Breeze Plus! Ensure optimal air quality by changing your antiviral HEPA filter every 12 months. Buy now.
-  Updated: 2026-11-22T08:06:46Z
+  Updated: 2026-11-30T23:13:59Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax-Breeze-Plus-ION422-UV-Antiviral-HEPA-Air-Purifier-extendedwarranty.webp?v=1685676989
   Price: $69.00 AUD
 - [Germicidal UV-C replacement light for Ionmax Breeze series](https://ionmax.com.au/products/breeze-uvc-light): Compatible with Ionmax Breeze and Breeze Plus. Replace the germicidal UV-C light when necessary.
-  Updated: 2026-10-13T05:21:47Z
+  Updated: 2026-11-27T12:09:36Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ionmax-vienne-ion630-desiccant-dehumidifier-extendedwarranty.png?v=1645147202
   Price: $99.00 AUD
 - [Humidistat control for Ionmax+ EcorPro DryFan® series](https://ionmax.com.au/products/humidistat-control-dryfan): Compatible with Ionmax+ EcorPro DryFan® and INOX DryFan®. Comes with a 5m / 15″ connecting cable and jack plug connected to the device. 1 year warranty.
-  Updated: 2025-08-06T04:55:58Z
+  Updated: 2026-11-25T14:23:18Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
@@ -137,49 +137,49 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ion801-ionmax-ray-extendedwarranty.webp?v=1707371745
   Price: $89.00 AUD
 - [Replacement filter for Ionmax ION60, ION70, and ION85](https://ionmax.com.au/products/ion60-ion70-ion-85-filter): Compatible with older models of Ionmax humidifiers, such as Ionmax ION60, ION70, and ION85. Ionmax ION60, ION70, and ION85 have been discontinued.
-  Updated: 2026-10-29T04:55:25Z
+  Updated: 2026-11-26T08:31:50Z
   Vendor: Ionmax
   Product Type: Humidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion60-ion70-ion85-humidifier-filter.jpg?v=1646012252
   Price: $19.00 AUD
 - [Replacement pre-filters for Ionmax ION450](https://ionmax.com.au/products/ion450-filter): Buy Ionmax ION450 air purifier replacement pre-filters! Ensure cleaner air & healthier environment with our reliable, easy-to-install filters. Buy it now.
-  Updated: 2026-06-22T09:28:47Z
+  Updated: 2026-11-25T06:38:43Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion450-pre-filter.jpg?v=1646013871
   Price: $16.00 AUD
 - [Replacement filter set for Ionmax ION330](https://ionmax.com.au/products/ion330-filter): Compatible with Ionmax ION330. Ionmax ION330 air purifier has been discontinued.
-  Updated: 2025-08-13T21:17:59Z
+  Updated: 2026-11-25T15:49:32Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion330-filter-set.jpg?v=1646018076
   Price: $37.00 AUD
 - [Replacement 3-in-1 Filter for Ionmax ION390 air purifier](https://ionmax.com.au/products/ion390-filter): Buy replacement 3-in-1 filter for your Ionmax ION390. Enhance your air quality & enjoy cleaner, fresher air in your home today! Buy now direct from Ionmax.
-  Updated: 2026-11-08T03:41:56Z
+  Updated: 2026-11-25T08:38:09Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion390-3in1-filter.jpg?v=1646018770
   Price: $27.00 AUD
 - [Replacement filter for Ionmax ION610](https://ionmax.com.au/products/ion610-filter): Compatible with Ionmax ION610 desiccant dehumidifiers.
-  Updated: 2026-11-12T00:48:15Z
+  Updated: 2026-11-29T07:55:11Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ION610-filter_1.jpg?v=1646203044
   Price: $18.00 AUD
 - [HEPA filter for Ionmax+ ED18](https://ionmax.com.au/products/ed18-hepa-filter): Buy your Ionmax ED18 replacement filter today! Enjoy cleaner air by replacing your HEPA filter every 6 months for maximum performance and health benefits.
-  Updated: 2026-10-29T04:53:45Z
+  Updated: 2026-11-25T07:34:08Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ionmax_ED18dehumidifier-HEPAfilter.png?v=1651040037
   Price: $129.00 AUD
 - [Deodorising HEPA filter for Ionmax+ ED18](https://ionmax.com.au/products/ed18-deodorising-hepa-filter): Buy replacement deodorising HEPA filters compatible with Ionmax ED18! Enjoy optimal air  performance by replacing every 6 months. Buy now.
-  Updated: 2026-11-02T10:33:09Z
+  Updated: 2026-11-25T05:30:46Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
@@ -193,7 +193,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ionmax_ED18dehumidifier-extendedwarranty.png?v=1651105802
   Price: $369.00 AUD
 - [Ionmax+ Aire High-Performance Smart Air Purifier - Ionmax Australia](https://ionmax.com.au/products/ionmax-aire-air-purifier): Enjoy healthier air with Ionmax+ Aire air purifier. Sensitive Choice  & CHOICE recommended air purifier. Buy now with 2 years warranty.
-  Updated: 2026-11-22T21:26:26Z
+  Updated: 2026-11-30T02:48:01Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
@@ -214,42 +214,42 @@
     Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_-Aire-X-Air-Purifier-2-Years-Extended-Warranty.webp?v=1685674361
     Price: $219.00 AUD
 - [Antibacterial HEPA 3-in-1 replacement filter for Ionmax+ Aire (For ION900PRO)](https://ionmax.com.au/products/aire-hepa-filter): Replacement filters for Ionmax Aire. Enhance air purifier performance with a set of 2 antibacterial HEPA filters, designed for yearly replacement. Buy now.
-  Updated: 2026-11-22T09:46:46Z
+  Updated: 2026-11-30T00:12:46Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_Aireairpurifierreplacementfiltersset.webp?v=1712887219
   Price: $300.00 AUD
 - [Antibacterial HEPA 3-in-1 replacement filter for Ionmax+ Aire X (For ION1000PRO)](https://ionmax.com.au/products/aire-x-hepa-filter): Compatible with Ionmax+ AIRE X air purifier. Comes with 2 sets of True HEPA H13 filters.
-  Updated: 2026-11-22T08:06:46Z
+  Updated: 2026-11-30T02:06:23Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_AireXairpurifierreplacementfiltersset.webp?v=1712887233
   Price: $350.00 AUD
 - [UV Light Replacement for Ionmax+ Aire](https://ionmax.com.au/products/aire-uv-light): Compatible with Ionmax+ Aire and Ionmax+ Aire X air purifiers.
-  Updated: 2026-11-01T03:27:15Z
+  Updated: 2026-11-25T07:07:19Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_-Aire-X-Air-Purifier-UV-Light-Replacement_8ff87f79-8235-4a69-a85c-562c92abddc8.webp?v=1685675378
   Price: $50.00 AUD
 - [Replacement filter for Ionmax+ EcorPro DryFan](https://ionmax.com.au/products/ecorpro-dryfan-filter): Easy to maintain and washable foam filter. Compatible with all Ionmax+ EcorPro DryFan industrial dehumidifiers.
-  Updated: 2026-10-29T02:41:36Z
+  Updated: 2026-11-25T10:09:41Z
   Vendor: Ecorpro
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ionmax_DryFandehumidifier-filter.png?v=1677032247
   Price: $30.00 AUD
 - [Ionmax+ Aire X High-Performance Smart Air Purifier - Ionmax Australia](https://ionmax.com.au/products/ionmax-aire-x-air-purifier): Enjoy healthier air with Ionmax+ Aire X air purifier with mobile app. Highest clean air delivery rate for large spaces. Sensitive Choice . Buy now!
-  Updated: 2026-11-15T22:43:43Z
+  Updated: 2026-11-30T00:42:51Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/AIRE_X.webp?v=1739325199
   Price: $1,199.00 AUD
 - [Replacement UV Light for Ionmax ION390 - Ionmax](https://ionmax.com.au/products/ion390-uv-light): Buy replacement UV light for Ionmax ION390 & restore your air purifier’s efficiency. Safe and easy to install and replace. Buy now direct from Ionmax.
-  Updated: 2026-10-29T02:36:05Z
+  Updated: 2026-11-25T14:23:22Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
@@ -263,42 +263,42 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ionmax-breeze-plus-air-purifier-filters-bundle.webp?v=1729755974
   Price: $499.00 AUD
 - [Ionmax+ Aire Smart Air Purifier Bundle - Ionmax Australia](https://ionmax.com.au/products/ionmax-aire-filter-bundle): Elevate indoor air quality with the Ionmax Aire air purifier bundle! Mobile app enabled and smart controls. Get free filters & save with the bundle today.
-  Updated: 2026-11-22T06:26:56Z
+  Updated: 2026-11-26T17:11:35Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_Aireairpurifierfiltersbundle.webp?v=1729750722
   Price: $1,299.00 AUD
 - [Ionmax+ Aire X Smart Air Purifier Bundle - Ionmax Australia](https://ionmax.com.au/products/ionmax-aire-x-filter-bundle): Get the high performance Ionmax+ Aire X with filters bundle today and save big! Get a set of free filters with every purchase. Buy now while stocks last.
-  Updated: 2026-11-14T03:03:42Z
+  Updated: 2026-11-24T14:29:34Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_AireXairpurifierfiltersbundle.webp?v=1729750845
   Price: $1,549.00 AUD
 - [Ionmax Q10 Air Quality Monitor](https://ionmax.com.au/products/ionmax-q10-air-quality-monitor): Measure PM2.5, TVOC, CO2, humidity & temperature within seconds. 4 colour air quality index. Clear large digital display, compact & rechargeable. Buy now.
-  Updated: 2026-11-20T21:43:46Z
+  Updated: 2026-11-29T05:40:56Z
   Vendor: Ionmax
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ionmaxq10airqualitymonitor.webp?v=1724283824
   Price: $149.00 AUD
 - [Carbon HEPA filter for Ionmax Vienne](https://ionmax.com.au/products/vienne-carbon-hepa-filter): Remove odours & harmful particles with the deodorising Carbon HEPA filter for the Ionmax Vienne dehumidifier. Order yours today for a healthier home.
-  Updated: 2026-11-21T20:19:17Z
+  Updated: 2026-11-30T07:37:26Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/carbon_hepa_filter_for_ionmax_vienne_dehumidifier.webp?v=1773636610
   Price: $39.00 AUD
 - [Ionmax+ ED12 12L Smart Industrial Dehumidifier Air Purifier](https://ionmax.com.au/products/ionmax-ed12-12l-industrial-dehumidifier): Industrial desiccant dehumidifier and air purifier in one, with up to 12L/day of heavy moisture removal. HEPA filter available. Control with a mobile app.
-  Updated: 2026-10-29T02:12:47Z
+  Updated: 2026-11-28T03:26:46Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_ED12industrialdesiccantdehumidifierwithmobileapp.webp?v=1741746130
   Price: $1,800.00 AUD
 - [HEPA H11 filter for Ionmax+ ED12](https://ionmax.com.au/products/ed12-hepa-filter): Buy your Ionmax ED12 replacement filter today! Enjoy cleaner air by replacing your HEPA filter every 6 months for maximum performance and health benefits.
-  Updated: 2026-10-29T02:31:50Z
+  Updated: 2026-11-25T11:26:51Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
@@ -312,14 +312,14 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/2_yrs_extended_warranty_Ionmax_ED12_dehumidifier.jpg?v=1748916679
   Price: $279.00 AUD
 - [Ionmax Rhine Pro 50L Smart Compressor Dehumidifier Air Purifier](https://ionmax.com.au/products/ionmax-rhine-pro-50l-smart-compressor-dehumidifier-air-purifier): Powerful dehumidifier & HEPA air purifier in one. Removes up to 50L moisture daily. Breathe cleaner air. Smart WiFi control with mobile app. Shop now!
-  Updated: 2026-11-22T01:21:11Z
+  Updated: 2026-11-29T11:44:36Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Rhine_Pro.jpg?v=1773636275
   Price: $649.00 AUD
-- [Ionmax Venta 8L Desiccant Dehumidifier (Pre-order for Early November)](https://ionmax.com.au/products/ionmax-venta-8l-desiccant-dehumidifier): Keep your home fresh and dry with the Ionmax Venta Desiccant Dehumidifier. Removes up to 8L daily while purifying air with a H13 HEPA filter. Shop now.
-  Updated: 2026-10-06T11:08:36Z
+- [Ionmax Venta 8L Desiccant Dehumidifier in Australia](https://ionmax.com.au/products/ionmax-venta-8l-desiccant-dehumidifier): Shop the Ionmax Venta 8L Desiccant Dehumidifier in Australia. Effectively manage excess humidity and moisture for a more comfortable indoor environment.
+  Updated: 2026-11-28T11:29:19Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
@@ -333,21 +333,21 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Lavish_ION350_HEPA_air_purifier.jpg?v=1773635527
   Price: $399.00 AUD
 - [Ionmax Lavish Plus Smart Antibacterial HEPA Air Purifier](https://ionmax.com.au/products/ionmax-lavish-plus-air-purifier): Breathe healthier with the Ionmax Lavish Plus Smart Antibacterial HEPA Air Purifier. Featuring 5-stage filtration with UV-C light, ioniser, and app control for whole-home air purification. Shop now.
-  Updated: 2026-11-02T04:02:05Z
+  Updated: 2026-11-24T14:29:35Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/LavishPlusION530.webp?v=1773635974
   Price: $499.00 AUD
 - [Ionmax Leone Pro 25L Compressor Dehumidifier Air Purifier](https://ionmax.com.au/products/ionmax-leone-pro-25l-compressor-dehumidifier-air-purifier): Remove up to 25L of moisture daily with the Ionmax Leone Pro dehumidifier and HEPA air purifier. Compact, efficient and Wi-Fi enabled for easy control.
-  Updated: 2026-11-12T09:40:16Z
+  Updated: 2026-11-24T07:23:20Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_Leone_Pro_ION626.webp?v=1773636494
   Price: $549.00 AUD
 - [MedSense DT060 Infrared Forehead Thermometer](https://ionmax.com.au/products/medsense-dt060): The MedSense DT-060 Infrared Forehead Thermometer is compact, lightweight, and easy to use. Delivers quick, contact-free temperature readings in just 2 seconds—ideal for both professional and home use.
-  Updated: 2026-04-13T01:17:06Z
+  Updated: 2026-11-28T20:08:14Z
   Vendor: Ionmax
   Product Type: 
   Availability: Available
@@ -389,91 +389,91 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/LavishION350_1.jpg?v=1762906539
   Price: $79.00 AUD
 - [Antibacterial HEPA replacement filter for Ionmax Lavish Plus](https://ionmax.com.au/products/lavish-plus-hepa-filter): Replacement filter for Ionmax Lavish Plus. Enhance air purifier performance with an antibacterial HEPA filter, designed for yearly replacement. Buy now.
-  Updated: 2026-11-17T01:18:07Z
+  Updated: 2026-11-25T14:23:41Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/LavishPlusION530Filter.jpg?v=1773635974
   Price: $99.00 AUD
 - [Antibacterial HEPA replacement filter for Ionmax Lavish](https://ionmax.com.au/products/lavish-hepa-filter): Replacement filter for Ionmax Lavish ION350. Enhance air purifier performance with an antibacterial HEPA filter, designed for yearly replacement. Buy now.
-  Updated: 2026-10-29T02:15:43Z
+  Updated: 2026-11-25T07:59:38Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/LavishION350Filter.jpg?v=1773635527
   Price: $79.00 AUD
 - [HEPA H13 filter for Ionmax Venta ION615 Dehumidifier](https://ionmax.com.au/products/venta-hepa-filter): Keep your Ionmax Venta dehumidifier performing at its best. The optional HEPA H13 filter removes dust, allergens, and odours. Order yours today for a healthier home.
-  Updated: 2026-11-18T20:58:17Z
+  Updated: 2026-11-25T12:08:37Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/VentaION615Filter.jpg?v=1773636745
   Price: $45.00 AUD
 - [HEPA filter for Ionmax Leone Pro ION626 Dehumidifier](https://ionmax.com.au/products/leone-pro-hepa-filter): Transform your Ionmax Leone Pro dehumidifier into a full air purifier with the optional HEPA filter. Remove dust, allergens, and odours for cleaner, healthier indoor air. Order yours today for a healthier home.
-  Updated: 2026-11-18T08:33:36Z
+  Updated: 2026-11-30T01:28:23Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/LeoneProFilter.jpg?v=1773636494
   Price: $47.00 AUD
 - [HEPA filter for Ionmax Rhine Pro ION651 Dehumidifier](https://ionmax.com.au/products/rhine-pro-hepa-filter): Upgrade your Ionmax Rhine Pro dehumidifier with the optional HEPA filter. Remove dust, allergens, and odours for cleaner, healthier indoor air. Order yours today for a healthier home.
-  Updated: 2026-11-20T07:33:06Z
+  Updated: 2026-11-30T10:39:31Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/RhineProFilter.jpg?v=1773636275
   Price: $49.00 AUD
 - [Ionmax+ ED18 19L Smart Industrial Dehumidifier Air Purifier](https://ionmax.com.au/products/ionmax-ed18-19l-smart-industrial-dehumidifier): Industrial desiccant dehumidifier and air purifier in one, with up to 19L/day of heavy moisture removal. HEPA filter available. Control with a mobile app.
-  Updated: 2026-11-02T10:33:09Z
+  Updated: 2026-11-24T00:54:41Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ED_IONMAX_BLACK_app.jpg?v=1768271208
   Price: $2,400.00 AUD
 - [Ionmax Lavish Air Purifier Filter Bundle - Ionmax Australia](https://ionmax.com.au/products/ionmax-lavish-ion350-filter-bundle): Breathe cleaner air with the Ionmax Lavish filter bundle! Enjoy 99.97% effectiveness against viruses & added savings with free filters. Shop now.
-  Updated: 2026-10-14T22:11:05Z
+  Updated: 2026-11-29T07:06:36Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Lavish_ION350_2_Filter_Bundle.jpg?v=1773635527
   Price: $478.00 AUD
 - [Ionmax Lavish Plus Air Purifier Filter Bundle - Ionmax Australia](https://ionmax.com.au/products/ionmax-lavish-plus-ion530-filter-bundle): Breathe cleaner air with the Ionmax Lavish Plus filter bundle! Enjoy 99.97% effectiveness against viruses & added savings with free filters. Shop now.
-  Updated: 2026-11-19T21:52:51Z
+  Updated: 2026-11-25T14:23:41Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Lavish_Plus_ION530_2_Filter_Bundle.jpg?v=1773635974
   Price: $598.00 AUD
 - [Ionmax Venta ION615 Desiccant Dehumidifier Filter Bundle](https://ionmax.com.au/products/ionmax-venta-ion615-filter-bundle): Keep your home fresh and dry with the Ionmax Venta desiccant dehumidifier bundle! Removes up to 8L daily while purifying air with a H13 HEPA filter. Shop now.
-  Updated: 2026-10-25T23:31:35Z
+  Updated: 2026-11-26T06:38:41Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Venta_ION615_2_Filter.jpg?v=1773636745
   Price: $544.00 AUD
 - [Ionmax Vienne ION630 Desiccant Dehumidifier Filter Bundle](https://ionmax.com.au/products/ionmax-vienne-ion630-filter-bundle): Remove 10L moisture daily with Ionmax Vienne desiccant dehumidifier bundle! Ideal for the Australian climate. CHOICE recommended & Sensitive Choice .
-  Updated: 2026-11-07T09:26:16Z
+  Updated: 2026-11-26T00:39:15Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Vienne_ION630_2_Filter.jpg?v=1773636610
   Price: $588.00 AUD
 - [Ionmax Leone Pro ION626 Compressor Dehumidifier Filter Bundle](https://ionmax.com.au/products/ionmax-leone-pro-ion626-filter-bundle): Remove up to 25L of moisture daily with the Ionmax Leone Pro dehumidifier and HEPA air purifier bundle. Compact, efficient and Wi-Fi enabled for easy control.
-  Updated: 2026-10-24T13:13:36Z
+  Updated: 2026-11-25T07:53:09Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Leone_Pro_2_Filter.jpg?v=1773636494
   Price: $596.00 AUD
 - [Ionmax Rhine Pro ION651 Compressor Dehumidifier Filter Bundle](https://ionmax.com.au/products/ionmax-rhine-pro-ion651-filter-bundle): Powerful dehumidifier & HEPA air purifier in one bundle. Removes up to 50L moisture daily. Breathe cleaner air. Smart WiFi control with mobile app. Shop now!
-  Updated: 2026-10-22T00:37:15Z
+  Updated: 2026-11-25T10:03:18Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Rhine_Pro_2_Filter.jpg?v=1773636275
   Price: $698.00 AUD
 - [IONMAX Lavish + Q10 Bundle | Air Purifier Australia](https://ionmax.com.au/products/ionmax-lavish-q10-bundle): Improve your indoor air quality with the IONMAX Lavish + Q10 Bundle. Get smart HEPA air purification and real-time air quality monitoring in one bundle.
-  Updated: 2026-11-20T21:43:56Z
+  Updated: 2026-11-29T05:41:06Z
   Vendor: Ionmax
   Product Type: 
   Availability: Available
@@ -483,19 +483,19 @@
 ## Collections
 
 - [Replacement filters & accessories](https://ionmax.com.au/collections/filters-and-accessories): Shop HEPA filters, replacement filters and accessories for IONMAX air purifiers in Australia. Find genuine filters and accessories to maintain optimal air purification performance.
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 31
 - [Smart Products Filter Index - Do not delete](https://ionmax.com.au/collections/globofilter-best--products-index)
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 101
 - [Dehumidifiers](https://ionmax.com.au/collections/dehumidifiers): Buy IONMAX dehumidifiers online in Australia. Prevent mould, dry laundry faster, and improve air quality with desiccant and compressor models.
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 17
 - [Humidifiers](https://ionmax.com.au/collections/humidifiers): Buy ultrasonic humidifiers from IONMAX Australia. Reduce dry air discomfort and create a healthier indoor environment for your home.
   Updated: 2026-09-27T17:06:31Z
   Total Products: 3
 - [Air Purifiers](https://ionmax.com.au/collections/air-purifiers): Shop the best air purifiers in Australia with HEPA filtration. Explore IONMAX air purifiers designed to help reduce dust, allergens and airborne particles.
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 19
 - [Heaters](https://ionmax.com.au/collections/heaters): Get cosy and stay warm during the winter season with Ionmax far infrared heaters. 2 years warranty, extendable. Free shipping for orders over $500.
   Updated: 2026-08-10T11:09:59Z
@@ -504,55 +504,55 @@
   Updated: 2026-11-11T11:14:04Z
   Total Products: 24
 - [Winter Wellness](https://ionmax.com.au/collections/): Shop the IONMAX  and save on premium dehumidifiers, air purifiers, heaters, humidifiers, and accessories. Limited-time offers with Australia-wide delivery.
-  Updated: 2026-11-21T12:09:59Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 5
 - [Air Purifiers (Filterable)](https://ionmax.com.au/collections/air-purifiers-filterable)
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 17
 - [Air ](https://ionmax.com.au/collections/air-)
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 38
 - [View all Ionmax products](https://ionmax.com.au/collections/all): Buy air quality  appliances from CHOICE recommended and Sensitive Choice  dehumidifiers to UV HEPA air purifiers for your home or office.
-  Updated: 2026-11-22T12:09:37Z
-  Total Products: 50
+  Updated: 2026-11-30T12:11:31Z
+  Total Products: 53
 - [Desiccant Dehumidifiers](https://ionmax.com.au/collections/desiccant-dehumidifiers): Shop IONMAX desiccant dehumidifiers in Australia. Reduce moisture, condensation and mould with efficient humidity control for cold and warm climates.
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 9
-- [Compressor Dehumidifiers](https://ionmax.com.au/collections/compressor-dehumidifiers): Remove moisture up to 50L/daily with compressor dehumidifiers. Prevent mould & mildew.  Sensitive Choice . 2+2 years warranty. Shop the range now.
-  Updated: 2026-11-22T12:09:37Z
+- [Compressor Dehumidifiers](https://ionmax.com.au/collections/compressor-dehumidifiers): Shop Ionmax compressor dehumidifiers in Australia. Remove excess moisture, prevent mould, and dry laundry faster with energy-efficient models.
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 4
 - [Filter Subscription Plans](https://ionmax.com.au/collections/filter-subscription-plans): Get 10 to 15% off replacement filters via subscription. Choose your preferred delivery frequency. Subscribe to an air purifier filter management plan now.
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 14
 - [CHOICE Recommended & Sensitive Choice  dehumidifiers & air purifiers](https://ionmax.com.au/collections/sensitive-choice-dehumidifiers-air-purifiers): Shop CHOICE Recommended & Sensitive Choice  air purifiers & dehumidifiers to reduce allergies, asthma triggers, mould & improve indoor air quality.
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 9
 - [Air Purifier Bundles](https://ionmax.com.au/collections/air-purifiers-bundles): Explore Ionmax Air Purifier Value Bundles for cleaner air and more savings!
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 8
 - [24/7 Industrial Dehumidifiers](https://ionmax.com.au/collections/industrial-dehumidifiers): Shop high performance industrial & commercial dehumidifiers in Australia. Remove up to 19L of moisture & prevent mould 24/7. 2 years warranty. Shop now!
-  Updated: 2026-11-02T12:07:38Z
+  Updated: 2026-11-29T12:11:51Z
   Total Products: 3
 - [Ionmax EOFY ](https://ionmax.com.au/collections/eofy): Up to 20% off Ionmax air purifiers and dehumidifiers this EOFY. Breathe cleaner air and control indoor humidity for less. Shop our biggest  of the year!
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 8
 - [Afterpay Day](https://ionmax.com.au/collections/afterpay-day)
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 15
-- [HEPA Air Purifiers](https://ionmax.com.au/collections/hepa-air-purifiers)
-  Updated: 2026-11-22T12:09:37Z
+- [HEPA Air Purifiers](https://ionmax.com.au/collections/hepa-air-purifiers): Shop HEPA air purifiers and 3-in-1 replacement filters at IONMAX Australia. Discover advanced air purification solutions for cleaner, fresher indoor air.
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 7
 - [Other air quality essentials](https://ionmax.com.au/collections/other-air-quality-essentials)
   Updated: 2026-09-23T00:16:44Z
   Total Products: 4
 - [Dehumidifier Bundles](https://ionmax.com.au/collections/dehumidifier-bundles): Explore Ionmax Dehumidifier Value Bundles for cleaner air and more savings!
-  Updated: 2026-11-07T12:09:58Z
+  Updated: 2026-11-26T12:11:07Z
   Total Products: 4
 - [Filter Bundles](https://ionmax.com.au/collections/filter-bundles): For Black Friday Use
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 9
 - [Black Friday Filters](https://ionmax.com.au/collections/black-friday-filters)
-  Updated: 2026-11-22T12:09:37Z
+  Updated: 2026-11-30T12:11:31Z
   Total Products: 18
 
 ## Blogs
@@ -1517,12 +1517,12 @@
   Updated: 2025-12-01T02:29:51Z
 - [Reviews](https://ionmax.com.au/pages/reviews): See what real customers have to say about Ionmax’s products and service. From dehumidifiers to air purifiers, our air  solutions help crea...
   Updated: 2025-02-21T07:39:46Z
-- [Partner with Ionmax | Innovative Air Purification Solutions](https://ionmax.com.au/pages/collab-with-us): 
-  Updated: 2024-09-19T01:29:17Z
+- [Collaborate with IONMAX | Brand Partnerships Australia](https://ionmax.com.au/pages/collab-with-us): 
+  Updated: 2026-11-28T11:23:52Z
 - [Ionmax 2 Year Warranty](https://ionmax.com.au/pages/warranty): At Ionmax, we are committed to delivering excellence in both product quality and customer care. All Ionmax products come with a standard 2-year war...
   Updated: 2025-08-01T00:26:08Z
-- [Where to buy Ionmax products](https://ionmax.com.au/pages/where-to-buy): Selected Ionmax products are available from these major retailers, online retailers and marketplaces. Find a physical store near you or shop online...
-  Updated: 2024-09-23T03:09:02Z
+- [Where to Buy IONMAX Products in Australia](https://ionmax.com.au/pages/where-to-buy): Selected Ionmax products are available from these major retailers, online retailers and marketplaces. Find a physical store near you or shop online...
+  Updated: 2026-11-28T11:26:14Z
 - [Talk to Sales](https://ionmax.com.au/pages/talk-to-sales): Purchasing for your company or business? Talk to us about your requirements - we offer corporate and industry pricing on all our products.
   Updated: 2023-06-22T01:21:29Z
 - [Become a Distributor or Retailer for Ionmax](https://ionmax.com.au/pages/become-a-distributor): Interested in reselling or distributing Ionmax air quality products through your business? Connect with our team today to express your interest and...
@@ -1545,8 +1545,8 @@
   Updated: 2026-08-23T08:30:10Z
 - [Mould Prevention Dehumidifiers | Control Moisture & Stop Mould](https://ionmax.com.au/pages/mould-dehumidifiers): Mould thrives in damp spaces, damaging your home and affecting your health. Excess moisture can lead to persistent mould growth, musty odours, and ...
   Updated: 2025-03-05T09:32:19Z
-- [Why trust Ionmax?](https://ionmax.com.au/pages/why-trust-ionmax): At Ionmax, we are committed to improving the air quality in Australian homes with innovative, reliable, and high-performing air  solutions...
-  Updated: 2025-02-21T06:51:53Z
+- [Why Trust IONMAX? | Air Quality Experts Australia](https://ionmax.com.au/pages/why-trust-ionmax): At Ionmax, we are committed to improving the air quality in Australian homes with innovative, reliable, and high-performing air  solutions...
+  Updated: 2026-11-28T11:22:01Z
 - [Gym Air Purifiers & Dehumidifiers](https://ionmax.com.au/pages/gyms-air-purifiers-dehumidifiers): A clean, well-ventilated gym enhances workout performance and member satisfaction. Poor air circulation leads to odours, airborne bacteria, and hig...
   Updated: 2026-08-23T08:40:16Z
 - [Air Purifiers & Dehumidifiers for Schools & Universities](https://ionmax.com.au/pages/air-purifiers-dehumidifiers-schools-universities): Clean air and balanced humidity are essential for student well-being and academic performance. Poor air quality can trigger allergies, asthma, and ...
