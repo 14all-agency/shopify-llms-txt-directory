@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-08-20T17:34:28Z
 - Contact Email: chenjie520225@gmail.com
-- Updated At: 2026-11-24T01:00:31.746Z
+- Updated At: 2026-12-01T01:07:16.567Z
 
 VOGUE CUR is an upscale fashion brand specializing in luxury handbags, footwear and fine accessories.
 We focus on premium craftsmanship and timeless style, shipping to most countries around the world.
@@ -1720,8 +1720,8 @@ All products are carefully inspected before dispatch to guarantee quality.
   Updated: 2026-11-06T18:00:02Z
   Total Products: 106
 - [All Products](https://voguecur.com/collections/best-sellers): - Fashion Boutique
-  Updated: 2026-11-16T20:15:06Z
-  Total Products: 603
+  Updated: 2026-11-24T20:00:20Z
+  Total Products: 607
 - [CHANEL Collection](https://voguecur.com/collections/lali-ga): - Fashion Boutique
   Updated: 2026-11-06T18:00:02Z
   Total Products: 39
@@ -1738,11 +1738,11 @@ All products are carefully inspected before dispatch to guarantee quality.
   Updated: 2026-11-06T18:00:02Z
   Total Products: 1
 - [LOUIS VUITTON Bags](https://voguecur.com/collections/men): - Fashion Boutique
-  Updated: 2026-11-06T18:00:02Z
-  Total Products: 72
+  Updated: 2026-11-24T20:00:20Z
+  Total Products: 76
 - [LOUIS VUITTON  Collection](https://voguecur.com/collections/louis-vuitton): - Fashion Boutique
-  Updated: 2026-11-06T18:00:02Z
-  Total Products: 72
+  Updated: 2026-11-24T20:00:20Z
+  Total Products: 76
 - [HERMES Collection](https://voguecur.com/collections/hermes): - Fashion Boutique
   Updated: 2026-11-16T20:15:06Z
   Total Products: 33
@@ -1876,10 +1876,10 @@ All products are carefully inspected before dispatch to guarantee quality.
   Updated: 2026-11-06T18:00:05Z
   Total Products: 3
 - [Luxury Bestsellers](https://voguecur.com/collections/luxury-bestsellers): Curated top- luxury bags, watches and fashion accessories, classic styles hot  all year round
-  Updated: 2026-11-14T12:21:16Z
-  Total Products: 78
+  Updated: 2026-11-24T20:08:02Z
+  Total Products: 91
 - [Designer Handbags](https://voguecur.com/collections/designer-handbags): Curated collection of luxury designer handbags, featuring iconic styles from top fashion houses.
-  Updated: 2026-11-14T12:21:16Z
+  Updated: 2026-11-24T19:42:39Z
   Total Products: 65
 - [Stylish Footwear](https://voguecur.com/collections/designer-sneakers): Premium designer sneakers and luxury footwear for everyday style.
   Updated: 2026-11-06T18:00:05Z
@@ -1891,8 +1891,8 @@ All products are carefully inspected before dispatch to guarantee quality.
   Updated: 2026-11-06T18:00:06Z
   Total Products: 33
 - [New Arrivals: Curated Luxury](https://voguecur.com/collections/discover-more-new-products): Be the first to explore our latest selection of luxury masterpieces. Curated based on standards of quality, craftsmanship, and enduring value—ranging from rare treasures to limited-edition collectibles—these new arrivals are created exclusively for those who appreciate extraordinary beauty.
-  Updated: 2026-11-14T12:21:16Z
-  Total Products: 85
+  Updated: 2026-11-24T20:03:37Z
+  Total Products: 89
 
 ## Blogs
 
