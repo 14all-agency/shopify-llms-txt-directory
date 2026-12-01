@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2022-10-23T14:51:10Z
 - Contact Email: info@levarneilsonjewelry.com
-- Updated At: 2026-11-23T00:33:14.051Z
+- Updated At: 2026-12-01T00:27:25.899Z
 
 ## Products
 
@@ -117,7 +117,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/716db626-2333-4e0d-a2b7-c4ef9673b05e.jpg?v=1783161526
     Price: $57.00 USD
 - [Cuban chain with diamond design exquisite fashion bracelet](https://levarjewelry.com/products/cuban-chain-with-diamond-design-exquisite-fashion-bracelet): This bracelet adopts a Cuban chain structure with diamond inlay design, presenting a unique style of exquisiteness and fashion. The chain links are full and stylish, the details are polished, and the overall shape is gorgeous but not ostentatious, suitable for wearers who pursue texture and fashion.0.8cm/0.31inMaterial: S925 Silver; DiamondDesign highlights:Cuban chain structure: The chain links are tight, and the lines are smooth, showing a strong and neat masculine temperament.Diamond decoration: The diamond design with partial embellishment enhances the overall refinement, enhances the visual level, and the details are more attentive.Fashion texture: Full luster, comfortable to wear, suitable for a variety of dressing styles, whether it is daily or occasional style, it can be easily controlled.Summary:This bracelet cleverly combines exquisite diamond inlay with tough structure, which not only retains the power of metal, but also adds fashionable light. It is an ideal choice to show taste and personality.
-  Updated: 2026-11-06T02:46:29Z
+  Updated: 2026-11-30T13:03:24Z
   Vendor: Le'Var
   Product Type: Bracelets
   Availability: Available
@@ -874,7 +874,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/08f31986d5734cde90d8fe04ed41f710-Max.webp?v=1778042387
     Price: $95.25 USD
 - [1 Carat Moissanite Stud Earrings | 925 Sterling Silver | Le'Var](https://levarjewelry.com/products/1-carat-moissanite-925-sterling-silver-stud-earrings): Shop our 1 carat moissanite stud earrings in 925 sterling silver. Gold & platinum finishes available. Certificate included. Free shipping over $75.
-  Updated: 2026-10-31T02:40:11Z
+  Updated: 2026-11-29T12:28:31Z
   Vendor: Le'Var
   Product Type: Earrings
   Availability: Available
@@ -912,7 +912,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/cbdc6146020341449978405fa5b3d6c6-Max.jpg?v=1778042411
     Price: $69.00 USD
 - [1 Carat Moissanite Necklace & Earrings Set | 925 Sterling Silver | Le'Var](https://levarjewelry.com/products/1-carat-moissanite-925-sterling-silver-necklace-and-earrings): Shop our 1 carat moissanite necklace & earrings gift set in 925 sterling silver. Gold & platinum finishes. Certificate included. Free shipping over $75.
-  Updated: 2026-11-17T11:16:57Z
+  Updated: 2026-11-29T12:28:36Z
   Vendor: Le'Var
   Product Type: Necklaces
   Availability: Available
@@ -1020,7 +1020,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/levar-neilson-gift-card.png?v=1781426418
     Price: $1,000.00 USD
 - [Infinity Symbol Photo Projection Bracelet | Le'Var](https://levarjewelry.com/products/customized-infinity-symbol-photo-projection-bracelet): Infinity symbol photo projection bracelet in copper or S925 silver. Your photo hidden inside the gemstone. Unique personalized gift. Free shipping available.
-  Updated: 2026-10-31T02:40:18Z
+  Updated: 2026-11-30T13:03:26Z
   Vendor: Le'Var
   Product Type: Bracelets
   Availability: Available
@@ -1050,7 +1050,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/1e48376d-4a70-4295-be9b-aae1dfd394d0.jpg?v=1782576012
     Price: $91.00 USD
 - [Personalized Snowflake Projection Pendant Necklace | Le'Var](https://levarjewelry.com/products/personalized-snowflake-projection-pendant): Custom photo projection snowflake pendant necklace. Available in S925 silver, 18K gold, or rose gold. Unique personalized gift. Free shipping available.
-  Updated: 2026-10-31T02:42:51Z
+  Updated: 2026-11-30T13:03:27Z
   Vendor: Le'Var
   Product Type: Necklaces
   Availability: Available
@@ -1068,7 +1068,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/4b22dfb2-d441-4186-bcdf-33f48c4afd17.jpg?v=1782576468
     Price: $49.00 USD
 - [Heart Photo Projection Bangle Bracelet | Le'Var](https://levarjewelry.com/products/customized-heart-photo-projection-bangle-bracelet): Heart photo projection bangle bracelet in S925 silver, 18K gold, or rose gold. Your photo hidden inside the gemstone. Unique personalized gift. Free shipping.
-  Updated: 2026-10-31T02:40:16Z
+  Updated: 2026-11-30T13:03:27Z
   Vendor: Le'Var
   Product Type: Bracelets
   Availability: Available
@@ -1800,7 +1800,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/74ac15a6-2382-474f-9f66-f64a58ec1d6e.jpg?v=1782577118
     Price: $46.00 USD
 - [U-Shape Projection Pendant Necklace — Personalized Photo | Le'Var](https://levarjewelry.com/products/fashion-and-simple-u-shaped-projection-necklace): Personalized U-shape projection necklace in gold, silver, and rose gold. Upload your photo and wear your memory in stunning clarity. Free shipping. Le'Var jewelry.
-  Updated: 2026-10-31T02:40:19Z
+  Updated: 2026-11-30T13:03:28Z
   Vendor: Le'Var
   Product Type: Necklaces
   Availability: Available
@@ -2500,34 +2500,34 @@
   Updated: 2026-10-23T08:03:39Z
   Total Products: 7
 - [Necklaces](https://levarjewelry.com/collections/necklaces): Discover necklaces for men and women at Le'Var Neilson. Find your signature piece, refine your everyday look, or choose a meaningful gift.
-  Updated: 2026-10-23T07:44:57Z
+  Updated: 2026-11-30T13:26:42Z
   Total Products: 265
 - [Rings](https://levarjewelry.com/collections/rings): Explore rings for men and women at Le'Var Neilson. Express your personal style, celebrate a connection, or find a meaningful gift.
-  Updated: 2026-11-22T10:39:10Z
-  Total Products: 149
+  Updated: 2026-11-30T09:36:19Z
+  Total Products: 188
 - [Bridal & Engagement Jewelry](https://levarjewelry.com/collections/bridal-engagement-jewelry): Explore bridal and engagement jewelry at Le'Var Neilson. Celebrate your commitment, honor your connection, and find a piece for your next chapter.
-  Updated: 2026-11-22T10:33:55Z
-  Total Products: 48
+  Updated: 2026-11-30T09:36:20Z
+  Total Products: 59
 - [Earrings](https://levarjewelry.com/collections/earrings): Explore earrings for men and women at Le'Var Neilson. Find your everyday finishing touch, express your personal style, or choose a meaningful gift.
-  Updated: 2026-10-23T07:46:34Z
-  Total Products: 27
+  Updated: 2026-11-26T12:10:11Z
+  Total Products: 30
 - [Gift Cards](https://levarjewelry.com/collections/gift-cards): Give the gift of fine moissanite jewelry with a Le'Var Neilson Gift Card. Redeemable on any piece, delivered instantly, and never expires.
   Updated: 2026-08-16T07:44:26Z
   Total Products: 0
 - [Bracelets](https://levarjewelry.com/collections/bracelets-smart): Explore bracelets at Le'Var. Find your signature finishing touch, build a personal stack, or choose a meaningful gift.
-  Updated: 2026-11-21T11:23:42Z
+  Updated: 2026-11-28T12:07:40Z
   Total Products: 76
 - [Women's Bracelets](https://levarjewelry.com/collections/womens-bracelets-smart): Explore women’s bracelets at Le’Var. Find your everyday finishing touch, build a personal stack, or choose a meaningful gift.
-  Updated: 2026-11-21T11:23:42Z
+  Updated: 2026-11-28T12:07:40Z
   Total Products: 17
 - [Photo Projection Jewelry](https://levarjewelry.com/collections/photo-projection-jewelry): Explore Le'Var photo projection jewelry for meaningful gifts inspired by cherished memories. See each piece for customization and photo-submission details.
-  Updated: 2026-10-23T07:57:12Z
+  Updated: 2026-11-28T12:07:40Z
   Total Products: 71
 - [Projection Necklaces](https://levarjewelry.com/collections/projection-necklaces): Explore Le'Var projection necklaces for meaningful gifts and personal style. See each necklace for projection, customization, and viewing details.
   Updated: 2026-10-23T07:58:02Z
   Total Products: 42
 - [Projection Bracelets](https://levarjewelry.com/collections/projection-bracelets): Explore Le'Var projection bracelets for meaningful gifts and personal style. See each bracelet for customization, sizing, and viewing instructions.
-  Updated: 2026-10-23T07:59:40Z
+  Updated: 2026-11-28T12:07:40Z
   Total Products: 21
 - [Projection Rings](https://levarjewelry.com/collections/projection-rings): Explore Le'Var projection rings for meaningful gifts and personal style. See each ring for customization, sizing, materials, and viewing instructions.
   Updated: 2026-10-23T08:00:57Z
@@ -2539,8 +2539,8 @@
   Updated: 2026-10-23T07:03:01Z
   Total Products: 12
 - [Moissanite Everyday Stack](https://levarjewelry.com/collections/moissanite-everyday-stack): Shop moissanite everyday stack jewelry at Le'Var Neilson. Mix & match rings, bracelets, and necklaces for effortless daily luxury.
-  Updated: 2026-11-21T03:29:09Z
-  Total Products: 17
+  Updated: 2026-11-27T04:34:42Z
+  Total Products: 18
 - [Men's Necklaces](https://levarjewelry.com/collections/mens-necklaces): Shop premium men's necklaces at Le'Var — Cuban link chains, cross pendants, dragon designs & more. Bold jewelry for men who lead.
   Updated: 2026-10-23T07:39:18Z
   Total Products: 35
@@ -2551,14 +2551,14 @@
   Updated: 2026-10-23T07:09:47Z
   Total Products: 6
 - [Women's Earrings](https://levarjewelry.com/collections/womens-earrings): Shop premium women's earrings at Le'Var — moissanite studs, drop earrings, hoops & custom designs in 925 sterling silver.
-  Updated: 2026-10-23T07:35:24Z
-  Total Products: 9
+  Updated: 2026-11-26T12:10:11Z
+  Total Products: 12
 - [Personalized Jewelry](https://levarjewelry.com/collections/personalized-jewelry): Explore personalized jewelry at Le'Var Neilson. Celebrate your story or choose a meaningful gift. See each piece for available customization options.
-  Updated: 2026-10-23T07:50:27Z
+  Updated: 2026-11-30T13:16:54Z
   Total Products: 197
 - [Women's Necklaces](https://levarjewelry.com/collections/womens-necklaces): Shop premium women's necklaces at Le'Var — moissanite pendants, diamond-cut chains & personalized pieces in sterling silver and gold.
-  Updated: 2026-10-23T07:29:18Z
-  Total Products: 52
+  Updated: 2026-11-30T13:27:12Z
+  Total Products: 55
 - [Birthstone Jewelry](https://levarjewelry.com/collections/birthstone-jewelry): Explore birthstone jewelry at Le'Var for meaningful birthday gifts and personal style. See each piece for stone details, materials, and available options.
   Updated: 2026-10-23T07:52:41Z
   Total Products: 20
@@ -2566,11 +2566,11 @@
   Updated: 2026-10-23T07:56:18Z
   Total Products: 4
 - [Men's Rings](https://levarjewelry.com/collections/mens-rings): Explore Le'Var men's rings, from sterling silver and moissanite designs to bold everyday styles made to stand apart.
-  Updated: 2026-11-16T09:23:58Z
-  Total Products: 5
+  Updated: 2026-11-26T11:45:54Z
+  Total Products: 6
 - [Women's Rings](https://levarjewelry.com/collections/womens-rings): Explore Le'Var women's rings, from sterling silver and moissanite designs to refined everyday styles made to stand apart.
-  Updated: 2026-11-22T10:33:56Z
-  Total Products: 47
+  Updated: 2026-11-30T09:19:56Z
+  Total Products: 62
 - [Jewelry Sets](https://levarjewelry.com/collections/jewelry-sets): Shop coordinated jewelry sets from Le’Var, featuring polished finishes, symbolic details, and gift-worthy styles for effortless everyday elegance.
   Updated: 2026-11-15T03:23:49Z
   Total Products: 8
@@ -2578,8 +2578,11 @@
   Updated: 2026-11-18T09:46:55Z
   Total Products: 2
 - [Silverbene Collections](https://levarjewelry.com/collections/silverbene-collections)
-  Updated: 2026-11-22T10:39:10Z
-  Total Products: 40
+  Updated: 2026-11-30T09:36:20Z
+  Total Products: 81
+- [Art-shiney Collections](https://levarjewelry.com/collections/art-shiney-collections): Internal collection of Le’Var jewelry sourced through Artshiney, including personalized necklaces, rings, bracelets, earrings, and statement chains. Use this collection to organize supplier products and review listings in one place.
+  Updated: 2026-11-30T13:26:42Z
+  Total Products: 343
 
 ## Blogs
 
@@ -2668,6 +2671,9 @@
     Author: Le'Var Neilson Jewelry
   - [Breaking Down the Basics: Understanding Gemstone Grading](https://levarjewelry.com/blogs/news/breaking-down-the-basics-understanding-gemstone-grading): Breaking Down the Basics: Understanding Gemstone Grading
     Updated: 2026-11-22T00:03:11Z
+    Author: Le'Var Neilson Jewelry
+  - [How to Identify the Best Gemstone for Meditation and Healing](https://levarjewelry.com/blogs/news/how-to-identify-the-best-gemstone-for-meditation-and-healing): How to Identify the Best Gemstone for Meditation and Healing
+    Updated: 2026-11-29T00:03:37Z
     Author: Le'Var Neilson Jewelry
 
 ## Store Pages
