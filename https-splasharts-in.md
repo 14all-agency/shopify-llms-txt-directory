@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-09-08T14:30:33Z
 - Contact Email: info@splasharts.in
-- Updated At: 2026-11-23T00:21:13.479Z
+- Updated At: 2026-12-01T00:22:22.861Z
 
 ## Products
 
@@ -656,7 +656,7 @@
     Availability: Available
     Price: ₹2,300.00 INR
 - [Unicorn DIY Fridge magnet|Paint Your Own Fridge Magnet](https://splasharts.in/products/unicorn-diy-fridge-magnet): Create magical moments with our Unicorn DIY Fridge magnet, perfect for adding a whimsical touch to your home decor or as a fun craft activity!
-  Updated: 2026-07-10T12:12:48Z
+  Updated: 2026-11-30T14:56:07Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -1050,7 +1050,7 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/minecraft-photo-frame-diy-kit-for-kids-paint-your-own-pixel-splash-541.webp?v=1779703153
   Price: ₹599.00 INR
 - [3 Layer Rainbow Photo Frame Fridge Magnet DIY Kit for Kids](https://splasharts.in/products/rainbow-photo-frame-fridge-magnet-diy-kit): 3 layer rainbow photo frame fridge magnet DIY kit for kids. Paint your own colorful magnet, perfect for birthday return gifts, party favors & creative fun.
-  Updated: 2026-10-29T07:34:53Z
+  Updated: 2026-11-27T02:37:25Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
@@ -1756,7 +1756,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/holi-fridge-magnet-diy-kit-for-kids-paint-your-own-festival-craft-277.jpg?v=1779697892
     Price: ₹599.00 INR
 - [Theme Personalised Fridge Magnet DIY Kit |Paint Your Own Magnet](https://splasharts.in/products/name-fridge-magnet-diy-kit): Personalized fridge magnet in themes like Unicorn, Spiderman, Roblox, Peppa Pig, Minion, Teddy, Mermaid, Fairy, Ronaldo & Rumi. Perfect birthday return gift.
-  Updated: 2026-11-19T04:02:51Z
+  Updated: 2026-11-27T12:25:56Z
   Vendor: SplashArts
   Product Type: returngift, nameboard, fridge magnet
   Availability: Available
@@ -2574,7 +2574,7 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/space-diy-photo-frame-kit-for-kids-paint-your-own-splash-by-arts-600.png?v=1779698290
   Price: ₹599.00 INR
 - [Bird & Bee Block Painting DIY Kit | Paint Your Tote Bag](https://splasharts.in/products/bird-bee-block-painting-diy-kit-splash-diy-kit): Bird & Bee Block Painting DIY Kit for kids. Includes wooden blocks, colors, and tools for a fun, creative activity—perfect for learning, gifting, and return favors.
-  Updated: 2026-07-10T12:13:05Z
+  Updated: 2026-11-24T04:46:02Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -2643,7 +2643,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Kpop Demon Hunter Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/nameboard-diy-kit-for-kids-personalized-paint-your-own-name-board): Kpop Demon Hunter Nameplate DIY Kit for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts.
-  Updated: 2026-11-20T10:48:03Z
+  Updated: 2026-11-29T19:02:27Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2792,7 +2792,7 @@
     Availability: Available
     Price: ₹2,599.00 INR
 - [Blooming Roses Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/blooming-roses-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance): Blooming Roses Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-10-28T04:22:05Z
+  Updated: 2026-11-24T12:26:25Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2829,7 +2829,7 @@
   Availability: Available
   Price: ₹0.00 INR
 - [Tulip Elegance  Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/tulips-elegance-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance): Tulip Elegance Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-11-16T13:40:56Z
+  Updated: 2026-11-30T17:15:47Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2841,7 +2841,7 @@
     Availability: Available
     Price: ₹2,699.00 INR
 - [Kids Nameboard DIY Kit in box packing | Personalized Paint Your Own Kit](https://splasharts.in/products/personalized-kids-nameboard-diy-kit-box-packing-paint-your-own-name-board-birthday-return-gifts): Kids Nameplate DIY Kit in box packing for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts.
-  Updated: 2026-11-12T06:52:25Z
+  Updated: 2026-11-27T12:38:45Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -3072,7 +3072,7 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WarmHouseNameplateDisplay.png?v=1791295611
   Price: ₹2,799.00 INR
 - [Block Painting DIY Kit | Paint Your Tote Bag](https://splasharts.in/products/block-painting-diy-kit-paint-your-own-tote-bag-splash-diy-by-splash-arts-co): Block Painting DIY Kit for kids. Includes wooden blocks, colors, and tools for a fun, creative activity—perfect for learning, gifting, and return favors.
-  Updated: 2026-11-12T06:54:09Z
+  Updated: 2026-11-24T04:46:02Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -3175,7 +3175,7 @@
   Updated: 2026-08-11T11:10:42Z
   Total Products: 12
 - [Fridge Magnets and Key Chain DIY Kit](https://splasharts.in/collections/fridge-magnets): SplashArts offers Splash DIY kits for fridge magnets and keychains. The collection includes animal themes, nameboards, tote painting, coasters, and photo frames.
-  Updated: 2026-11-22T12:16:50Z
+  Updated: 2026-11-28T12:33:00Z
   Total Products: 39
 - [Bookmarks Making DIY Kit](https://splasharts.in/collections/bookmarks): SplashArts offers the Butterfly Bookmark DIY Kit featuring paintable wooden bookmarks. This Splash DIY collection includes creative art and craft activities for kids.
   Updated: 2026-07-28T09:39:13Z
@@ -3184,19 +3184,19 @@
   Updated: 2026-07-28T09:39:13Z
   Total Products: 3
 - [Kids Nameboard DIY kit](https://splasharts.in/collections/diy-kids-nameboard): SplashArts offers personalized SPLASH DIY nameboard kits for kids featuring themes like Aeroplane and Aqua World alongside tote painting and fridge magnet sets.
-  Updated: 2026-11-20T12:16:50Z
+  Updated: 2026-11-30T12:22:26Z
   Total Products: 24
 - [NAMEPLATES](https://splasharts.in/collections/house-nameplates): SplashArts offers handcrafted personalized wooden nameplates for home entrances including the Royale Luxe, Elegance Edge, Love Nest, and Nanaks Grace collections.
-  Updated: 2026-11-22T12:16:50Z
+  Updated: 2026-11-25T12:18:43Z
   Total Products: 61
 - [DIY KIT](https://splasharts.in/collections/diy-kits): SplashArts offers Splash DIY kits for fridge magnets, nameboards, tote painting, coasters, and bookmarks. This collection features themed and festival gift sets.
-  Updated: 2026-11-22T12:16:50Z
+  Updated: 2026-11-30T12:22:26Z
   Total Products: 96
 - [Tote Painting DIY Kit](https://splasharts.in/collections/block-painting-diy-kit): SplashArts offers a diverse collection of Tote Painting DIY Kits and themed sets including Squid Game designs, Bird and Bee block painting, and fridge magnets.
   Updated: 2026-10-09T07:01:22Z
   Total Products: 9
 - [Photo Frame DIY kit](https://splasharts.in/collections/photo-frame-diy-kit): SplashArts offers Splash DIY photo frame kits for kids featuring unicorn and space themes along with fridge magnets, keychains, and tote painting craft sets.
-  Updated: 2026-10-29T11:15:34Z
+  Updated: 2026-11-27T12:21:11Z
   Total Products: 10
 - [PAINTINGS](https://splasharts.in/collections/paintings-1): SplashArts offers original textured paintings including urban skylines, seascapes, cosmic abstracts, waves, butterflies, birds, florals, and golden sail artworks.
   Updated: 2026-07-28T09:39:13Z
@@ -3208,7 +3208,7 @@
   Updated: 2026-09-09T06:10:22Z
   Total Products: 19
 - [Best Sellers DIY](https://splasharts.in/collections/best-sellers-diy): SplashArts offers best  DIY kits including fridge magnets, nameboards, tote painting, coasters, and festive rangoli designs from the Splash DIY brand.
-  Updated: 2026-11-22T12:16:50Z
+  Updated: 2026-11-30T12:22:26Z
   Total Products: 18
 - [Clock DIY Kit](https://splasharts.in/collections/clock)
   Updated: 2026-11-17T12:14:45Z
@@ -3217,7 +3217,7 @@
   Updated: 2026-09-09T05:49:55Z
   Total Products: 6
 - [Return Gifts](https://splasharts.in/collections/return-gifts)
-  Updated: 2026-11-22T12:16:50Z
+  Updated: 2026-11-30T12:22:26Z
   Total Products: 12
 
 ## Blogs
