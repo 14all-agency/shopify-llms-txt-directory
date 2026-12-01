@@ -6,7 +6,7 @@
 - Timezone: Europe/Sofia
 - Created At: 2026-09-27T15:45:47Z
 - Contact Email: tbgnik200@gmail.com
-- Updated At: 2026-11-24T00:16:55.119Z
+- Updated At: 2026-12-01T00:17:00.628Z
 
 ## Products
 
@@ -911,6 +911,19 @@
     Author: User
   - [Exploring the Versatility of the Urban Edge Heavyweight Hoodie Oversized Streetwear Zip](https://urbanedgeoutfit.myshopify.com/blogs/news/exploring-the-versatility-of-the-urban-edge-heavyweight-hoodie-oversized-streetwear-zip): Exploring the Versatility of the Urban Edge Heavyweight Hoodie Oversized Streetwear Zip
     Updated: 2026-11-23T00:43:20Z
+    Author: User
+  - [Gothic Graphic Tees – Dark Style, Heavy Fabric, No Excuses](https://urbanedgeoutfit.myshopify.com/blogs/news/gothic-graphic-tees-dark-style-heavy-fabric-no-excuses): Gothic Graphic Tees – Dark Style, Heavy Fabric, No Excuses
+    Updated: 2026-11-30T07:06:10Z
+    Author: The Urban Edge Team
+    Tags: dark fashion, gothic tees, graphic shirts, streetwear, urban style
+  - [How the Urban Edge Heavyweight Hoodie Defines Modern Streetwear Fashion](https://urbanedgeoutfit.myshopify.com/blogs/news/how-the-urban-edge-heavyweight-hoodie-defines-modern-streetwear-fashion): How the Urban Edge Heavyweight Hoodie Defines Modern Streetwear Fashion
+    Updated: 2026-11-25T00:29:28Z
+    Author: User
+  - [Top Styling Tips for Wearing the Urban Essential Unisex Hoodie & Jogger Set](https://urbanedgeoutfit.myshopify.com/blogs/news/top-styling-tips-for-wearing-the-urban-essential-unisex-hoodie-jogger-set): Top Styling Tips for Wearing the Urban Essential Unisex Hoodie & Jogger Set
+    Updated: 2026-11-27T00:24:57Z
+    Author: User
+  - [Embrace the Gothic Aesthetic with a Washed Graphic Tee Perfect for Every Look](https://urbanedgeoutfit.myshopify.com/blogs/news/embrace-the-gothic-aesthetic-with-a-washed-graphic-tee-perfect-for-every-look): Embrace the Gothic Aesthetic with a Washed Graphic Tee Perfect for Every Look
+    Updated: 2026-11-30T00:43:13Z
     Author: User
 
 ## Store Pages
