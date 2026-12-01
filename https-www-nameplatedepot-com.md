@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2020-01-08T15:55:40Z
 - Contact Email: info@nameplatedepot.com
-- Updated At: 2026-11-24T00:46:22.616Z
+- Updated At: 2026-12-01T00:55:40.498Z
 
 ## Products
 
 - [Sterling Silver Classic Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace): Here it is! The perfect silver name necklace. Our Personalized Classic Name Necklace in .925 Sterling Silver is a favorite. This beautiful necklace  - NamePlateDepot
-  Updated: 2026-11-17T20:02:10Z
+  Updated: 2026-11-30T21:35:11Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -28,96 +28,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-Rose-Gold-Name-Necklace.jpg?v=1766256478
     Price: $68.00 USD
-  - [Sterling Silver #MWS Options 2258869984](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=46292191510821)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $63.00 USD
-  - [Gold Plated Silver #MWS Options 3932135328](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=46547746586917)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/currsive-font-necklace.jpg?v=1766256499
-    Price: $73.00 USD
-  - [Sterling Silver #MWS Options 2150735579](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=46646709158181)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $58.00 USD
-  - [Sterling Silver #MWS Options 2172427996](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=46752117227813)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $68.00 USD
-  - [Gold Plated Silver #MWS Options 3824000923](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=47218631213349)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/currsive-font-necklace.jpg?v=1766256499
-    Price: $68.00 USD
-  - [Sterling Silver #MWS Options 2280562401](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=47233531674917)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $73.00 USD
-  - [Sterling Silver #MWS Options 2215616222](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=47428410999077)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $63.00 USD
-  - [Sterling Silver #MWS Options 2302058210](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=47458570731813)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $58.00 USD
-  - [Sterling Silver #MWS Options 2237308639](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=47532491768101)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $73.00 USD
-  - [Sterling Silver #MWS Options 2323750627](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=47582397727013)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $68.00 USD
-  - [Sterling Silver #MWS Options 2599738546](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=48263362478373)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $58.00 USD
-  - [Sterling Silver #MWS Options 2467159214](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=48284430598437)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $63.00 USD
-  - [Sterling Silver #MWS Options 2500385967](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=48524428738853)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $73.00 USD
-  - [Sterling Silver #MWS Options 2632965299](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=48933386125605)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $68.00 USD
-  - [Sterling Silver #MWS Options 4213366126](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=49037958250789)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $58.00 USD
-  - [Sterling Silver #MWS Options 4079738218](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=49229539770661)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $63.00 USD
-  - [Rose Gold Plating #MWS Options 57073109](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=49641497264421)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-Rose-Gold-Name-Necklace.jpg?v=1766256478
-    Price: $68.00 USD
-  - [Gold Plated Silver #MWS Options 3857571374](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=49925392466213)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/currsive-font-necklace.jpg?v=1766256499
-    Price: $68.00 USD
-  - [Sterling Silver #MWS Options 4246855023](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=49928604844325)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $68.00 USD
-  - [Gold Plated Silver #MWS Options 3723943466](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=49979469267237)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/currsive-font-necklace.jpg?v=1766256499
-    Price: $73.00 USD
-  - [Sterling Silver #MWS Options 4113227115](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=49993184739621)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-2.jpg?v=1766256472
-    Price: $73.00 USD
-  - [Rose Gold Plating #MWS Options 4217429457](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace?variant=50079129174309)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/AJS043-Rose-Gold-Name-Necklace.jpg?v=1766256478
-    Price: $73.00 USD
 - [Kids 3D Nameplate Necklace with Diamond Accent at NamePlateDepot](https://www.nameplatedepot.com/products/kids-3d-nameplate-necklace-with-diamond-accent): Make your little one sparkle with this elegant Kids 3D Nameplate Necklace with Diamond Accent. Expertly crafted with 15 dazzling cubic zirconia, this  - NamePlateDepot
-  Updated: 2026-11-20T16:07:35Z
+  Updated: 2026-11-24T19:13:46Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -141,7 +53,7 @@
     Availability: Not Available
     Price: $262.00 USD
 - [Double Name Plate Necklace with Diamond Cut at NamePlateDepot](https://www.nameplatedepot.com/products/double-name-plate-necklace-with-diamond-cut): Enjoy timeless elegance with this custom-made Petite Double Name Plate Necklace with Diamond Cut and 15 CZ. Crafted from fine-quality metal and  - NamePlateDepot
-  Updated: 2026-11-20T16:07:35Z
+  Updated: 2026-11-24T19:13:45Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -159,7 +71,7 @@
     Availability: Not Available
     Price: $267.00 USD
 - [Personalized 3D Nameplate Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/personalized-3d-nameplate-necklace): Show off your unique style with a personalized 3D Nameplate Necklace with 10 CZ. Crafted with care, this custom-made nameplate features a diamond-cut  - NamePlateDepot
-  Updated: 2026-11-20T16:07:35Z
+  Updated: 2026-11-24T19:13:46Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -174,7 +86,7 @@
     Availability: Available
     Price: $325.00 USD
 - [Double Nameplate Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/double-nameplate-necklace): This personalized double nameplate necklaces comes with sparkling CZ set on rhodium cut to give max bling impact. Specs: Type: Double 3D Style Base  - NamePlateDepot
-  Updated: 2026-11-20T16:07:34Z
+  Updated: 2026-11-24T19:13:45Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -189,7 +101,7 @@
     Availability: Available
     Price: $325.00 USD
 - [Custom 3D Nameplate Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/custom-3d-nameplate-necklace): Make a unique statement with our Custom 3D Nameplate Necklace, featuring a double plate with wave pattern for a 3D look. The diamond cut and 20 CZ  - NamePlateDepot
-  Updated: 2026-11-20T16:07:34Z
+  Updated: 2026-11-25T02:38:20Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -213,7 +125,7 @@
     Availability: Not Available
     Price: $306.00 USD
 - [Nameplate Chain Necklace with Heart at NamePlateDepot](https://www.nameplatedepot.com/products/nameplate-chain-necklace-with-heart): This exquise Nameplate Chain Necklace wh Heart is crafted wh love and care, outfted wh 20 dazzling CZ stones for maximum sparkle. Customize  - NamePlateDepot
-  Updated: 2026-11-20T16:07:34Z
+  Updated: 2026-11-24T19:13:49Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -228,7 +140,7 @@
     Availability: Available
     Price: $315.00 USD
 - [3D Heart Nameplate Necklace  at NamePlateDepot](https://www.nameplatedepot.com/products/3d-heart-nameplate-necklace): Adorn yourself in luxury with the 3D Hert Nmeplte Necklce Extr Big with 20 CZ. This chic nme plte necklce showcses  double plte design with  - NamePlateDepot
-  Updated: 2026-11-20T16:07:33Z
+  Updated: 2026-11-24T19:13:51Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -246,7 +158,7 @@
     Availability: Not Available
     Price: $315.00 USD
 - [Personalized Necklace Name Plate at NamePlateDepot](https://www.nameplatedepot.com/products/personalized-necklace-name-plate): Featuring a big, bold nameplate design, this timeless personalized necklace is sure to become your go-to accessory for any special occasion. Boasting  - NamePlateDepot
-  Updated: 2026-11-20T16:07:33Z
+  Updated: 2026-11-24T19:13:51Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -261,7 +173,7 @@
     Availability: Available
     Price: $340.00 USD
 - [Two Heart Nameplate Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/two-heart-nameplate-necklace): This two-heart nameplate necklace with 20 CZ offers a custom made design to give you something truly unique and special. Its diamond cut accents  - NamePlateDepot
-  Updated: 2026-11-20T16:07:33Z
+  Updated: 2026-11-24T19:13:55Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -285,7 +197,7 @@
     Availability: Not Available
     Price: $267.00 USD
 - [Double Personalized Necklace with Heart at NamePlateDepot](https://www.nameplatedepot.com/products/double-personalized-necklace-with-heart): This double personalized necklace with heart is a luxurious expression of affection. Its name plate necklace is adorned with a wave design below the  - NamePlateDepot
-  Updated: 2026-11-20T16:07:32Z
+  Updated: 2026-11-24T19:13:55Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -313,7 +225,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP32.jpg?v=1766256530
     Price: $306.00 USD
 - [3D Nameplate Necklace with Bird & Heart at NamePlateDepot](https://www.nameplatedepot.com/products/3d-nameplate-necklace-with-bird-heart): This 3D Nameplate Necklace with Bird &amp; Heart with 20 CZ exudes chic elegance and understated sophistication. The diamond-cut nameplate necklace  - NamePlateDepot
-  Updated: 2026-11-20T16:07:32Z
+  Updated: 2026-11-24T19:13:55Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -340,7 +252,7 @@
     Availability: Not Available
     Price: $301.00 USD
 - [Two Tone Nameplate Necklace with at Bow at NamePlateDepot](https://www.nameplatedepot.com/products/two-tone-nameplate-necklace-with-at-bow): This exquisite Two Tone Nameplate Necklace will elevate y look to luxurious heights. Crafted from sterling silver, this personalized piece features  - NamePlateDepot
-  Updated: 2026-11-20T16:07:32Z
+  Updated: 2026-11-24T19:14:01Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -355,7 +267,7 @@
     Availability: Available
     Price: $315.00 USD
 - [Big Small Letter Nameplate Necklace Two Tone at NamePlateDepot](https://www.nameplatedepot.com/products/big-small-letter-nameplate-necklace-two-tone): This dazzling two-tone  necklace brings a touch of elegance to any look. Crafted in sterling silver and plated in gold, it features a  - NamePlateDepot
-  Updated: 2026-11-20T16:07:31Z
+  Updated: 2026-11-24T19:14:01Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -373,7 +285,7 @@
     Availability: Not Available
     Price: $315.00 USD
 - [Custom 3D Nameplate Necklace with Birthstone Heart at NamePlateDepot](https://www.nameplatedepot.com/products/custom-3d-nameplate-necklace-with-birthstone-heart): Perfect for a unique expression of love, this custom 3D nameplate necklace features a diamond-cut name and a birthstone heart at its center. Crafted  - NamePlateDepot
-  Updated: 2026-11-20T16:07:31Z
+  Updated: 2026-11-24T19:14:06Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -403,7 +315,7 @@
     Availability: Not Available
     Price: $346.00 USD
 - [3D Name Plate Necklace with Heart at NamePlateDepot](https://www.nameplatedepot.com/products/3d-name-plate-necklace-with-heart): Adorn your neck in sparkling diamond-cut elegance with this exquisitely crafted custom-made 3D Name Plate Necklace with Heart. Featuring 20  - NamePlateDepot
-  Updated: 2026-11-20T16:07:31Z
+  Updated: 2026-11-24T19:14:06Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -418,7 +330,7 @@
     Availability: Available
     Price: $306.00 USD
 - [Big Size Nameplate Necklace with Tail at NamePlateDepot](https://www.nameplatedepot.com/products/big-size-nameplate-necklace-with-tail): This Big Size Nameplate Necklace with Tail provides a personalized touch to a classic design. Crafted with 20 cubic zirconia stones set in a double  - NamePlateDepot
-  Updated: 2026-11-20T16:07:31Z
+  Updated: 2026-11-24T19:14:06Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -433,7 +345,7 @@
     Availability: Available
     Price: $335.00 USD
 - [Custom 3D Name Plate Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/custom-3d-name-plate-necklace): This sophisticated name plate necklace is the perfect way to show your everlasting love and admiration with its exquisite design. The sparkling 10 CZs  - NamePlateDepot
-  Updated: 2026-11-20T16:07:30Z
+  Updated: 2026-11-24T19:14:15Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -467,7 +379,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP39.jpg?v=1766256554
     Price: $536.00 USD
 - [Personalized Double Plate 3D Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/personalized-double-plate-3d-name-necklace): Adorn yourself with a timeless keepsake--the Personalized Double Plate 3D Name Necklace with 20 CZ. Showcasing your personal name or the name of a  - NamePlateDepot
-  Updated: 2026-11-20T16:07:30Z
+  Updated: 2026-11-24T19:14:15Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -486,7 +398,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP40.jpg?v=1766256561
     Price: $315.00 USD
 - [Curved 3D Nameplate Necklace with Two Hearts at NamePlateDepot](https://www.nameplatedepot.com/products/curved-3d-nameplate-necklace-with-two-hearts): Introducing the Curved 3D Nameplate Necklace with Two Hearts with 10 CZ! This unique  stylish necklace is the perfect way to show your personality  - NamePlateDepot
-  Updated: 2026-11-20T16:07:30Z
+  Updated: 2026-11-26T09:18:43Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -644,7 +556,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/JME001-3.jpg?v=1766256561
     Price: $615.50 USD
 - [Big 3D Double Plated CZ Nameplate Necklace with Crown at NamePlateDepot](https://www.nameplatedepot.com/products/big-3d-double-plated-cz-nameplate-necklace-with-crown): Admirably opulent, this Big 3D Double Plated CZ Nameplate Necklace with Crown is the perfect statement piece for the modern queen. Featuring a  - NamePlateDepot
-  Updated: 2026-11-20T16:07:29Z
+  Updated: 2026-11-25T02:38:18Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -665,7 +577,7 @@
     Availability: Not Available
     Price: $325.00 USD
 - [Valentines Ruby Hearts Nameplate Necklace for Women at NamePlateDepot](https://www.nameplatedepot.com/products/valentines-ruby-hearts-nameplate-necklace-for-women): This Valentines Ruby Hearts Nameplate Necklace is a perfect way for her to show off her personal style. Crafted from two-tone silver with a classic  - NamePlateDepot
-  Updated: 2026-11-20T16:07:29Z
+  Updated: 2026-11-24T19:14:46Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -683,7 +595,7 @@
     Availability: Not Available
     Price: $572.00 USD
 - [Valentine Day Two Hearts Nameplate Necklace for Women at NamePlateDepot](https://www.nameplatedepot.com/products/valentine-day-two-hearts-nameplate-necklace-for-women): Celebrate love and affection with this Valentine Day Two Hearts Nameplate Necklace for Women. Crafted with a two-tone design, the necklace features a  - NamePlateDepot
-  Updated: 2026-11-20T16:07:29Z
+  Updated: 2026-11-24T19:14:51Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -698,7 +610,7 @@
     Availability: Available
     Price: $383.00 USD
 - [3D Nameplate Neckalce with Back Plate in Sterling Silver at NamePlateDepot](https://www.nameplatedepot.com/products/3d-nameplate-neckalce-with-back-plate-in-sterling-silver): Adorn your neck with style, elegance, and exclusivity with our 3D Nameplate Necklace. Crafted in sterling silver and adorned with 20 dazzling CZ  - NamePlateDepot
-  Updated: 2026-11-20T16:07:28Z
+  Updated: 2026-11-24T19:14:51Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -719,7 +631,7 @@
     Availability: Not Available
     Price: $335.00 USD
 - [Butterfly Name Plate Necklace Big in Gold Overlay at NamePlateDepot](https://www.nameplatedepot.com/products/butterfly-name-plate-necklace-big-in-gold-overlay): This exquisite Butterfly Name Plate Necklace Big with 10 CZ is the perfect way to express your individuality in style. Crafted with a double plate  - NamePlateDepot
-  Updated: 2026-11-20T16:07:28Z
+  Updated: 2026-11-24T19:14:56Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -746,7 +658,7 @@
     Availability: Not Available
     Price: $354.00 USD
 - [Curssive Font Nameplate Necklace Double Plated at NamePlateDepot](https://www.nameplatedepot.com/products/curssive-font-nameplate-necklace-double-plated): Fully loaded nameplate necklace with 20 sparkling crystals will make it stand out in any necklace.   Specs: Type: Double 3D Style Base Metal: .925  - NamePlateDepot
-  Updated: 2026-11-20T16:07:28Z
+  Updated: 2026-11-24T19:15:01Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -776,7 +688,7 @@
     Availability: Not Available
     Price: $335.00 USD
 - [3D Nameplate Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/3d-nameplate-necklace): Enhance your look with this exquisite 3D Nameplate Necklace with 20 CZ. Crafted from sterling silver with an elegant plating option, this impressive  - NamePlateDepot
-  Updated: 2026-11-20T16:07:27Z
+  Updated: 2026-11-24T19:15:01Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -791,7 +703,7 @@
     Availability: Available
     Price: $295.00 USD
 - [ Double Plated Name Necklace in Gold Overlay at NamePlateDepot](https://www.nameplatedepot.com/products/-double-plated-name-necklace-in-gold-overlay): Stay ahead of the trends with this stylish and luxurious  Double Plated Name Necklace in Gold Overlay with 20 CZ. This high-end fashion  - NamePlateDepot
-  Updated: 2026-11-20T16:07:27Z
+  Updated: 2026-11-24T19:15:06Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -815,7 +727,7 @@
     Availability: Not Available
     Price: $315.00 USD
 - [3D Block Nameplate Necklace  at NamePlateDepot](https://www.nameplatedepot.com/products/3d-block-nameplate-necklace): Designed for the fashion-forward man, this 3D Block Nameplate Necklace with 20 CZs stands out with its bold, block letters and luxurious nameplate. An  - NamePlateDepot
-  Updated: 2026-11-20T16:07:27Z
+  Updated: 2026-11-24T19:15:10Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -834,7 +746,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP50.jpg?v=1766256594
     Price: $286.00 USD
 - [Large Personalized Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/large-personalized-name-necklace): This luxurious Large Personalized Name Necklace will add a touch of sophistication and class to your look. Crafted from sterling silver, the delicate  - NamePlateDepot
-  Updated: 2026-11-20T16:07:26Z
+  Updated: 2026-11-24T19:15:11Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -858,14 +770,14 @@
     Availability: Not Available
     Price: $185.00 USD
 - [Name Plate Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/name-plate-necklace): Specs: Base Metal: .925 Sterling Silver Colors: Sterling Silver, Yellow Gold Overlay or Rose Gold Overlay : Polish  or Brushed Satin  - NamePlateDepot
-  Updated: 2026-11-20T16:07:26Z
+  Updated: 2026-11-24T19:15:15Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PNP09B.jpg?v=1766256613
   Price: $131.00 USD
 - [Personalized Curssive Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/personalized-curssive-name-necklace): A classic, subtle style with a personalized touch, this personalized cursive name necklace is perfect for wearing every day. Its timeless design will  - NamePlateDepot
-  Updated: 2026-11-20T16:07:25Z
+  Updated: 2026-11-24T19:15:16Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -886,7 +798,7 @@
     Availability: Not Available
     Price: $176.00 USD
 - [Curssive Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/curssive-name-necklace): For the perfect blend of personal customisation and sophisticated luxury, our sterling silver block name necklace is the perfect choice. Handcrafted  - NamePlateDepot
-  Updated: 2026-11-20T16:07:25Z
+  Updated: 2026-11-24T19:15:21Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -919,19 +831,19 @@
     Availability: Not Available
     Price: $166.00 USD
 - [Personalized Classic Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/personalized-classic-name-necklace): Specs: Base Metal: .925 Sterling Silver Colors: Sterling Silver, Yellow Gold Overlay or Rose Gold Overlay : Polish  or Brushed Satin  - NamePlateDepot
-  Updated: 2026-11-20T16:07:24Z
+  Updated: 2026-11-25T19:23:52Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PNP12B.jpg?v=1766256630
-  - [Default Title](https://www.nameplatedepot.com/products/personalized-classic-name-necklace?variant=35156611792941)
+  - [Sterling Silver](https://www.nameplatedepot.com/products/personalized-classic-name-necklace?variant=35156611792941)
     Availability: Available
     Price: $121.00 USD
-  - [Default Title #MWS Options 922014237](https://www.nameplatedepot.com/products/personalized-classic-name-necklace?variant=50031570288933)
+  - [Gold Plated Silver](https://www.nameplatedepot.com/products/personalized-classic-name-necklace?variant=50031570288933)
     Availability: Not Available
     Price: $121.00 USD
 - [Large Name Necklace Princess Style at NamePlateDepot](https://www.nameplatedepot.com/products/large-name-necklace-princess-style): Specs: Base Metal: .925 Sterling Silver Colors: Sterling Silver, Yellow Gold Overlay or Rose Gold Overlay : Polish  or Brushed Satin  - NamePlateDepot
-  Updated: 2026-11-20T16:07:24Z
+  Updated: 2026-11-24T19:15:26Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -946,7 +858,7 @@
     Availability: Not Available
     Price: $176.00 USD
 - [Styled Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/styled-name-necklace): This elegant name necklace is the perfect choice to add a touch of sophistication and timeless style to your jewelry collection. Crafted with precise  - NamePlateDepot
-  Updated: 2026-11-20T16:07:24Z
+  Updated: 2026-11-24T19:15:28Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -982,7 +894,7 @@
     Availability: Not Available
     Price: $225.00 USD
 - [Two Name Necklace with Heart at NamePlateDepot](https://www.nameplatedepot.com/products/two-name-necklace-with-heart): This exquisite two name necklace is hand-cut with a diamond accent to commemorate a special bond or union. The top name and bottom name curve  - NamePlateDepot
-  Updated: 2026-11-20T16:07:24Z
+  Updated: 2026-11-24T19:15:31Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1003,7 +915,7 @@
     Availability: Not Available
     Price: $259.00 USD
 - [Gothic Name Necklace with All Capital Letters at NamePlateDepot](https://www.nameplatedepot.com/products/gothic-name-necklace-with-all-capital-letters): Crafted from sterling silver and finely detailed with a blockish font, this luxurious Gothic Name Necklace offers a sophisticated and exclusive way to  - NamePlateDepot
-  Updated: 2026-11-20T16:07:23Z
+  Updated: 2026-11-24T19:15:36Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1027,7 +939,7 @@
     Availability: Not Available
     Price: $176.00 USD
 - [Custom Name Necklace with Heart on Top at NamePlateDepot](https://www.nameplatedepot.com/products/custom-name-necklace-with-heart-on-top): This exclusive Custom Nme Necklce with Hert on Top is the perfect gift for the little girl in your life. Crfted from sterling silver nd feturing  - NamePlateDepot
-  Updated: 2026-11-20T16:07:22Z
+  Updated: 2026-11-24T19:15:41Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1048,7 +960,7 @@
     Availability: Not Available
     Price: $160.00 USD
 - [Curved Name Necklace with Heart & Accent at NamePlateDepot](https://www.nameplatedepot.com/products/curved-name-necklace-with-heart-accent): Elevate your wardrobe with this sophisticated curved name necklace made of sterling silver and gold overlay. Increase your style with the additional  - NamePlateDepot
-  Updated: 2026-11-20T16:07:21Z
+  Updated: 2026-11-24T19:15:41Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1066,7 +978,7 @@
     Availability: Not Available
     Price: $131.00 USD
 - [Kids' Solid Gold Name Necklace with Birthstone](https://www.nameplatedepot.com/products/gold-name-necklace-with-birthstone): Personalize a kids' name necklace with a birthstone in solid 10K or 14K gold, with available gold-color options and a matching 16-inch gold chain.
-  Updated: 2026-11-20T16:07:21Z
+  Updated: 2026-11-24T19:15:46Z
   Vendor: Nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1105,7 +1017,7 @@
     Availability: Not Available
     Price: $808.50 USD
 - [Kids 3D Nameplate Necklace with Diamond Accent - NamePlateDepot](https://www.nameplatedepot.com/products/kids-3d-gold-nameplate-necklace): Introducing the Kids 3D Nameplate Necklace with Diamond Accent! This dainty and oh-so-cute piece is perfect for any new mama looking to adorn her  - NamePlateDepot
-  Updated: 2026-11-20T16:07:20Z
+  Updated: 2026-11-24T19:15:56Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1141,7 +1053,7 @@
     Availability: Not Available
     Price: $1,023.50 USD
 - [Double-Plated Gold Nameplate Necklace | Diamond Cut](https://www.nameplatedepot.com/products/10k-14k-gold-double-name-plate-necklace-with-diamond-cut): Personalize a 10K or 14K gold double-plated nameplate necklace with diamond-cut lettering and a raised 3D design.
-  Updated: 2026-11-17T20:04:36Z
+  Updated: 2026-11-24T19:16:01Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1178,7 +1090,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP02_1f90d653-59b0-4c93-ab12-2f48d60fd188.jpg?v=1766256684
     Price: $1,818.50 USD
 - [Personalized 3D Gold Nameplate Necklace | Double Plate](https://www.nameplatedepot.com/products/real-gold-personalized-3d-nameplate-necklace): Shop a personalized double-plate 3D gold nameplate necklace with diamond-cut lettering, heart detail and genuine diamond or CZ options.
-  Updated: 2026-11-20T16:07:20Z
+  Updated: 2026-11-24T19:16:05Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1214,7 +1126,7 @@
     Availability: Not Available
     Price: $1,218.50 USD
 - [Double-Plated Gold Nameplate Necklace | Cursive](https://www.nameplatedepot.com/products/gold-double-nameplate-necklace): Personalize a cursive double-plated gold nameplate necklace with a raised 3D design, diamond-cut detail and genuine diamond or CZ options.
-  Updated: 2026-11-20T16:07:20Z
+  Updated: 2026-11-24T19:16:10Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1247,7 +1159,7 @@
     Availability: Not Available
     Price: $2,065.50 USD
 - [Custom 3D Gold Nameplate Necklace | 10K & 14K](https://www.nameplatedepot.com/products/custom-3d-nameplate-necklace-in-10k-14k-gold): Personalize a double-plated 3D nameplate necklace in solid 10K or 14K gold with white, yellow or rose gold options and diamond or CZ accents.
-  Updated: 2026-11-20T16:07:19Z
+  Updated: 2026-11-24T19:16:16Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1294,7 +1206,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP08_0b0d0a1b-b75e-450c-a2b3-da981b82b6b6.jpg?v=1766256697
     Price: $2,253.50 USD
 - [Double-Plated Gold Heart Nameplate Necklace | 10K & 14K](https://www.nameplatedepot.com/products/10k-14k-gold-nameplate-chain-necklace-with-heart): Personalize a double-plated 3D gold nameplate necklace with a heart detail, diamond-cut lettering and genuine diamond or cubic zirconia options.
-  Updated: 2026-11-20T16:07:19Z
+  Updated: 2026-11-24T19:16:20Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1326,7 +1238,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP10_a705f90e-d415-4c0a-aeb1-6f89675d691f.jpg?v=1766256702
     Price: $1,646.50 USD
 - [3D Gold Heart Nameplate Necklace | 10K & 14K](https://www.nameplatedepot.com/products/real-gold-3d-heart-nameplate-necklace): Shop a personalized double-plated 3D heart nameplate necklace in solid 10K or 14K gold with three gold colors and diamond or CZ options.
-  Updated: 2026-11-20T16:07:19Z
+  Updated: 2026-11-24T19:16:25Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1356,14 +1268,14 @@
     Availability: Not Available
     Price: $2,686.50 USD
 - [Personalized Double-Plated Gold Nameplate | 10K & 14K](https://www.nameplatedepot.com/products/gold-personalized-necklace-name-plate): Shop a personalized double-plated 3D nameplate necklace in solid 10K or 14K gold with white, yellow or rose gold and diamond or CZ options.
-  Updated: 2026-11-20T16:07:18Z
+  Updated: 2026-11-24T19:16:26Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP21_425e045a-440a-4236-8fab-8aab1c0c7cb0.jpg?v=1766256708
   Price: $1,828.50 USD
 - [Two-Heart Double-Plated Gold Nameplate Necklace](https://www.nameplatedepot.com/products/two-heart-nameplate-necklace-in-10k-14k-gold): Personalize a double-plated 3D gold nameplate necklace with two heart details, diamond-cut styling and genuine diamond or cubic zirconia options.
-  Updated: 2026-11-20T16:07:18Z
+  Updated: 2026-11-24T19:16:30Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1391,7 +1303,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP31.jpg?v=1766256715
     Price: $1,282.50 USD
 - [Double-Plated Gold Name Necklace with Heart | 10K & 14K](https://www.nameplatedepot.com/products/10k-14k-gold-double-personalized-necklace-with-heart): Personalize a double-plated 3D name necklace in solid 10K or 14K gold with a heart and wave detail, three gold colors and stone options.
-  Updated: 2026-11-20T16:07:18Z
+  Updated: 2026-11-24T19:16:36Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1427,7 +1339,7 @@
     Availability: Not Available
     Price: $2,554.50 USD
 - [3D Nameplate Necklace with Bird & Heart - NamePlateDepot](https://www.nameplatedepot.com/products/real-gold-3d-nameplate-necklace-with-bird-heart): Show your love for NYC with this stunning 3D Nameplate Necklace with Bird &amp; Heart! Our classic diamond-cut gold nameplate is elevated with a  - NamePlateDepot
-  Updated: 2026-11-20T16:07:18Z
+  Updated: 2026-11-24T19:16:41Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1445,7 +1357,7 @@
     Availability: Available
     Price: $1,882.50 USD
 - [Two-Tone 3D Nameplate Necklace with Bow | Double Plate](https://www.nameplatedepot.com/products/gold-two-tone-nameplate-necklace-with-at-bow): Shop a personalized two-tone double-plated 3D nameplate necklace with a bow-style underline and genuine diamond or cubic zirconia options.
-  Updated: 2026-11-20T16:07:17Z
+  Updated: 2026-11-24T19:16:39Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1463,7 +1375,7 @@
     Availability: Available
     Price: $1,882.50 USD
 - [Two-Tone Double-Plated Gold Nameplate | 10K & 14K](https://www.nameplatedepot.com/products/big-small-letter-nameplate-necklace-two-tone-in-10k-14k-gold): Personalize a two-tone double-plated nameplate necklace in solid 10K or 14K gold with mixed-size letters, a 3D design and diamond or CZ options.
-  Updated: 2026-11-20T16:07:17Z
+  Updated: 2026-11-24T19:16:45Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1484,7 +1396,7 @@
     Availability: Not Available
     Price: $2,261.50 USD
 - [3D Gold Nameplate Necklace with Birthstone Heart](https://www.nameplatedepot.com/products/gold-custom-3d-nameplate-necklace): Shop a personalized double-plate 3D gold nameplate necklace with a birthstone heart detail and custom name design.
-  Updated: 2026-11-17T20:05:40Z
+  Updated: 2026-11-24T19:17:06Z
   Vendor: Nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1601,7 +1513,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP36_f5a6048f-c778-4344-aafe-d4d987bf2c86.jpg?v=1766256741
     Price: $1,882.50 USD
 - [3D Gold Nameplate Necklace with Heart | Personalized](https://www.nameplatedepot.com/products/real-gold-3d-name-plate-necklace-with-heart): Personalize a double-plated 3D gold nameplate necklace with an engraved heart detail, diamond-cut styling and genuine diamond or CZ options.
-  Updated: 2026-11-20T16:07:17Z
+  Updated: 2026-11-24T19:17:05Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1622,7 +1534,7 @@
     Availability: Not Available
     Price: $1,388.50 USD
 - [Large Double-Plated Gold Nameplate Necklace | 10K & 14K](https://www.nameplatedepot.com/products/gold-big-size-nameplate-necklace-with-tail): Personalize a large double-plated 3D nameplate necklace in solid 10K or 14K gold with a tail detail, three gold colors and diamond or CZ options.
-  Updated: 2026-11-20T16:07:16Z
+  Updated: 2026-11-24T19:17:10Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1637,7 +1549,7 @@
     Availability: Not Available
     Price: $2,846.50 USD
 - [Our Everlasting Love: 3D Name Plate Necklace in 10K / 14K Gold -](https://www.nameplatedepot.com/products/custom-3d-name-plate-necklace-in-10k-14k-gold): Our Everlasting Love Nameplate Necklace serves as a beautiful reminder of the ones we hold dear. Expertly personalized and custom-made, this piece  - NamePlateDepot
-  Updated: 2026-11-20T16:07:16Z
+  Updated: 2026-11-24T19:17:16Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1688,7 +1600,7 @@
     Availability: Not Available
     Price: $2,368.50 USD
 - [Double-Plated Gold Name Necklace | Personalized 3D](https://www.nameplatedepot.com/products/10k-14k-gold-personalized-double-plate-3d-name-necklace): Shop a personalized double-plated 3D gold name necklace with an underline and heart detail plus genuine diamond or cubic zirconia options.
-  Updated: 2026-11-20T16:07:16Z
+  Updated: 2026-11-24T19:17:21Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1718,7 +1630,7 @@
     Availability: Not Available
     Price: $2,046.50 USD
 - [Curved 3D Diamond Nameplate Pendant in Solid Gold & Diamonds](https://www.nameplatedepot.com/products/diamond-heart-necklace): Get this curved nameplate necklace personalized in solid gold 10K &amp; 14K and add diamonds to any name.
-  Updated: 2026-11-20T16:07:15Z
+  Updated: 2026-11-29T02:27:40Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1733,7 +1645,7 @@
     Availability: Available
     Price: $1,200.00 USD
 - [Double-Plated Gold Crown Nameplate Necklace | 10K & 14K](https://www.nameplatedepot.com/products/gold-big-3d-double-plated-cz-nameplate-necklace-with-crown): Personalize a large double-plated 3D crown nameplate necklace in solid 10K or 14K gold with white, yellow or rose gold and diamond or CZ options.
-  Updated: 2026-11-20T16:07:15Z
+  Updated: 2026-11-24T19:17:26Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1760,7 +1672,7 @@
     Availability: Not Available
     Price: $1,500.50 USD
 - [Valentines Ruby Hearts Nameplate Necklace for Women - NamePlateDepot](https://www.nameplatedepot.com/products/gold-nameplate-necklace-for-women): This Vlentines Ruby Herts Nmeplte Necklce is your pssport to  posh look. Feturing two herts, you cn customize it with your nme nd even dd  - NamePlateDepot
-  Updated: 2026-11-20T16:07:15Z
+  Updated: 2026-11-24T19:17:31Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1787,7 +1699,7 @@
     Availability: Not Available
     Price: $2,046.50 USD
 - [Two-Heart 3D Gold Nameplate Necklace | 10K & 14K](https://www.nameplatedepot.com/products/gold-two-hearts-nameplate-necklace-for-women): Shop a personalized two-heart double-plated 3D nameplate necklace in solid 10K or 14K gold with white, yellow or rose gold and stone options.
-  Updated: 2026-11-20T16:07:14Z
+  Updated: 2026-11-24T19:17:36Z
   Vendor: Nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1830,7 +1742,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/PDP44_ef9d3e38-e661-4a07-bf3f-fab36676f62e.jpg?v=1766256768
     Price: $3,175.50 USD
 - [3D Gold Nameplate Necklace with Back Plate | 10K & 14K](https://www.nameplatedepot.com/products/real-gold-3d-nameplate-neckalce-with-back-plate): Personalize a back-plate 3D nameplate necklace in solid 10K or 14K gold with white, yellow or rose gold and genuine diamond or CZ options.
-  Updated: 2026-11-20T16:07:14Z
+  Updated: 2026-11-24T19:17:41Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1842,7 +1754,7 @@
     Availability: Not Available
     Price: $3,600.50 USD
 - [Gold Butterfly Name Plate Necklace Big - NamePlateDepot](https://www.nameplatedepot.com/products/gold-butterfly-name-plate-necklace-big-in-gold-overlay): This elegant Gold Butterfly Name Plate Necklace Big is a luxurious fashion statement crafted from real gold for an unmistakably opulent finish.  - NamePlateDepot
-  Updated: 2026-11-20T16:07:14Z
+  Updated: 2026-11-24T19:17:41Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1869,7 +1781,7 @@
     Availability: Not Available
     Price: $2,904.50 USD
 - [Cursive Double-Plated Gold Nameplate | 10K & 14K](https://www.nameplatedepot.com/products/curssive-font-nameplate-necklace-double-plated-gold): Personalize a cursive double-plated nameplate necklace in solid 10K or 14K gold with a layered 3D design, heart-wave detail and stone options.
-  Updated: 2026-11-20T16:07:13Z
+  Updated: 2026-11-24T19:17:50Z
   Vendor: Nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -1922,7 +1834,7 @@
 ## Collections
 
 - [Personalized Name Necklaces & Nameplate Necklaces](https://www.nameplatedepot.com/collections/my-name-necklaces): Shop personalized nameplate necklaces and custom name necklaces in classic, old-school, vintage-inspired, script, block, Old English and statement styles.
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-30T12:05:55Z
   Total Products: 61
 - [Sterling Silver Name Necklaces](https://www.nameplatedepot.com/collections/sterling-silver-name-necklaces): Shop personalized sterling silver name necklaces in classic, cursive, block and Old English styles. Custom-made in .925 silver with your name or word.
   Updated: 2026-11-20T02:29:38Z
@@ -1934,13 +1846,13 @@
   Updated: 2026-07-10T13:13:17Z
   Total Products: 0
 - [Personalized Name Rings](https://www.nameplatedepot.com/collections/custom-name-rings): Shop personalized name rings with names, two names, birthstones and custom styles in sterling silver and solid gold. Explore nameplate and statement rings.
-  Updated: 2026-11-21T18:50:21Z
+  Updated: 2026-11-30T17:57:26Z
   Total Products: 144
 - [Personalized Name Bracelets](https://www.nameplatedepot.com/collections/name-bracelets): Shop personalized name bracelets with names, children’s names, grandkids’ names, birthstones and family details in silver, plated and select gold styles.
-  Updated: 2026-11-20T12:04:18Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 20
 - [Sterling Silver Name Rings & Nameplate Rings](https://www.nameplatedepot.com/collections/silver-name-ring): Shop personalized sterling silver name rings with names, two-name styles, birthstones, script and block fonts, kids’ designs and statement nameplates.
-  Updated: 2026-11-19T22:50:21Z
+  Updated: 2026-11-30T17:57:26Z
   Total Products: 27
 - [Solid Gold Name Rings & Nameplate Rings](https://www.nameplatedepot.com/collections/gold-name-rings): Shop personalized solid gold name rings in 10K and 14K gold, including nameplate, two-name, birthstone, script, block and statement styles.
   Updated: 2026-11-19T23:01:11Z
@@ -1949,16 +1861,16 @@
   Updated: 2026-08-08T01:42:59Z
   Total Products: 28
 - [Trending Personalized Jewelry](https://www.nameplatedepot.com/collections/trending): Explore the latest jewelry trends in 2023. Discover vibrant colors, layered styles, and sustainability in your jewelry choices.
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-28T12:05:56Z
   Total Products: 22
 - [10K & 14K Solid Gold Name Necklaces](https://www.nameplatedepot.com/collections/gold-name-necklace): Shop personalized solid gold name necklaces in 10K and 14K gold. Choose classic, cursive, block and statement styles in yellow, white or rose gold.
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-30T12:05:55Z
   Total Products: 20
 - [Hip Hop Name Chains](https://www.nameplatedepot.com/collections/hip-hop-pendants): Discover the significance of hip hop name chains. Learn how they symbolize identity and unique style in hip hop culture.
-  Updated: 2026-11-20T01:49:52Z
+  Updated: 2026-11-24T04:30:30Z
   Total Products: 9
 - [Personalized Engraved Rings](https://www.nameplatedepot.com/collections/engraved-rings): Shop personalized engraved rings with names, dates, messages, handwriting, fingerprints and birthstones. Create a custom ring with meaningful engraving.
-  Updated: 2026-11-21T18:50:21Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 33
 - [Personalized Initial Rings](https://www.nameplatedepot.com/collections/initial-rings-1): Shop personalized initial rings with one or two letters, signet styles, heart and geometric designs, plus sterling silver and solid-gold options.
   Updated: 2026-08-08T14:21:02Z
@@ -1967,7 +1879,7 @@
   Updated: 2026-03-11T15:23:30Z
   Total Products: 0
 - [Personalized Engraved Bracelets](https://www.nameplatedepot.com/collections/engraved-bracelet): Shop personalized engraved bracelets with names, dates, messages, handwriting, coordinates and family details in cuff, leather, beaded and charm styles.
-  Updated: 2026-11-20T12:04:18Z
+  Updated: 2026-11-24T05:34:22Z
   Total Products: 19
 - [Personalized Monogram Necklaces](https://www.nameplatedepot.com/collections/monogram-necklace): Shop personalized monogram necklaces with two or more initials. Explore interlocking, disc and statement monogram styles for gifts, weddings and everyday wear.
   Updated: 2026-11-19T23:09:01Z
@@ -1976,46 +1888,46 @@
   Updated: 2026-11-21T15:58:58Z
   Total Products: 47
 - [Personalized Engraved Necklaces](https://www.nameplatedepot.com/collections/engraved-necklaces): Shop personalized engraved necklaces with names, dates, messages, handwriting, fingerprints and photos across hearts, bars, discs and keepsake styles.
-  Updated: 2026-11-21T18:49:23Z
+  Updated: 2026-11-30T18:00:40Z
   Total Products: 172
 - [Personalized Mother's Day Gifts & Jewelry](https://www.nameplatedepot.com/collections/mothers_day_gifts): Shop personalized Mother's Day jewelry gifts with children's names, initials, birthstones, family details and meaningful engraving for Mom and Grandma.
-  Updated: 2026-11-21T18:50:23Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 46
 - [Personalized Jewelry Gifts by Occasion & Recipient](https://www.nameplatedepot.com/collections/gifts-for-occasions): Shop personalized jewelry gifts with names, initials, dates and birthstones. Find custom necklaces, rings and bracelets for birthdays, family and more.
-  Updated: 2026-11-20T23:13:52Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 18
 - [Personalized Birthday Gifts & Birthday Jewelry](https://www.nameplatedepot.com/collections/birthday-gifts): Shop personalized birthday jewelry gifts with names, initials, birthstones, dates and meaningful engraving across necklaces, rings and bracelets.
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-28T12:05:56Z
   Total Products: 24
 - [Personalized Anniversary Gifts & Jewelry](https://www.nameplatedepot.com/collections/anniversary-gifts): Shop personalized anniversary jewelry with two names, initials, dates, coordinates, fingerprints and matching pieces for couples and milestone years.
-  Updated: 2026-11-21T12:09:13Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 33
 - [Personalized Wedding Gifts & Wedding Jewelry](https://www.nameplatedepot.com/collections/wedding-gifts): Shop personalized wedding jewelry gifts with names, initials, wedding dates, coordinates, fingerprints, monograms and matching pieces for couples.
-  Updated: 2026-11-20T03:03:53Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 25
 - [Personalized Baby Shower Gifts & Jewelry](https://www.nameplatedepot.com/collections/baby-shower-gifts): Shop personalized baby shower jewelry with baby names, footprints, birth details, initials and keepsakes for new moms, new dads and growing families.
-  Updated: 2026-11-21T18:50:23Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 15
 - [Personalized Graduation Gifts & Graduation Jewelry](https://www.nameplatedepot.com/collections/graduation-gifts): Shop personalized graduation gifts and jewelry including name necklaces, initial rings, engraved tags, compass designs and custom keepsakes for graduates.
-  Updated: 2026-11-19T22:55:35Z
+  Updated: 2026-11-30T12:05:55Z
   Total Products: 19
 - [Personalized Father's Day Gifts & Jewelry](https://www.nameplatedepot.com/collections/father-day-gifts): Shop personalized Father's Day jewelry gifts with names, initials, children's names and meaningful details across necklaces, rings and bracelets for Dad.
-  Updated: 2026-11-20T02:08:18Z
+  Updated: 2026-11-24T06:30:32Z
   Total Products: 16
 - [Personalized Valentine's Day Gifts & Jewelry](https://www.nameplatedepot.com/collections/valentines-day-gifts): Shop personalized Valentine's Day jewelry gifts including name necklaces, initials, engraved pieces and meaningful jewelry for partners and loved ones.
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-28T12:05:56Z
   Total Products: 23
 - [Personalized Christmas Gifts & Jewelry](https://www.nameplatedepot.com/collections/christmas-gifts): Shop personalized Christmas jewelry gifts including custom name necklaces, initial jewelry, engraved rings and meaningful keepsakes for family and loved ones.
-  Updated: 2026-11-21T18:50:27Z
+  Updated: 2026-11-30T12:05:55Z
   Total Products: 23
 - [Personalized Thanksgiving Jewelry Gifts](https://www.nameplatedepot.com/collections/thanksgiving-gifts): Shop personalized Thanksgiving jewelry gifts with names, initials, handwriting and meaningful engraving for family, hosts and people you appreciate.
-  Updated: 2026-11-20T02:09:18Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 7
 - [Personalized Sympathy Gifts & Memorial Jewelry](https://www.nameplatedepot.com/collections/sympathy-gifts): Shop personalized memorial jewelry and sympathy gifts with fingerprints, handwriting, photos, names and meaningful details across necklaces, rings and bracelets.
-  Updated: 2026-11-21T18:49:23Z
+  Updated: 2026-11-24T09:31:37Z
   Total Products: 27
 - [Personalized Retirement Gifts & Retirement Jewelry](https://www.nameplatedepot.com/collections/personalized-retirement-gifts-engraved-retirement-jewelry-mementos): Shop personalized retirement gifts and jewelry with names, messages, handwriting and coordinates for a meaningful keepsake to mark the next chapter.
-  Updated: 2026-11-20T02:09:41Z
+  Updated: 2026-11-24T05:37:08Z
   Total Products: 5
 - [Earrings](https://www.nameplatedepot.com/collections/earrings): - NamePlateDepot
   Updated: 2026-07-10T13:13:20Z
@@ -2024,16 +1936,16 @@
   Updated: 2026-07-10T13:13:21Z
   Total Products: 0
 - [Bestsellers](https://www.nameplatedepot.com/collections/bestsellers): - NamePlateDepot
-  Updated: 2026-07-10T17:07:54Z
+  Updated: 2026-11-24T06:31:12Z
   Total Products: 4
 - [Personalized Gifts for Him & Men's Jewelry](https://www.nameplatedepot.com/collections/for-him): Shop personalized jewelry gifts for him including name necklaces, signet rings, men’s name rings, engraved bracelets, initials, dog tags and custom styles.
-  Updated: 2026-11-20T02:09:18Z
+  Updated: 2026-11-24T09:31:39Z
   Total Products: 44
 - [Shop All Necklace Styles](https://www.nameplatedepot.com/collections/personalized_necklace_name): Discover beautiful personalized necklace names that reflect your style. Create a meaningful piece today!
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-30T18:00:40Z
   Total Products: 511
 - [Personalized Gifts for Her & Jewelry for Women](https://www.nameplatedepot.com/collections/gifts-for-her): Shop personalized jewelry gifts for her with names, initials, birthstones and family details across necklaces, rings and bracelets for women, Mom, Grandma and Daughter.
-  Updated: 2026-11-21T18:50:27Z
+  Updated: 2026-11-24T05:34:23Z
   Total Products: 45
 - [Personalized Gifts for Kids & Kids Jewelry](https://www.nameplatedepot.com/collections/gifts-for-kid): Shop personalized jewelry gifts for kids including name rings, initial necklaces, birthstones, princess styles, animal charms and meaningful keepsakes.
   Updated: 2026-11-19T22:49:27Z
@@ -2042,10 +1954,10 @@
   Updated: 2026-11-21T12:09:13Z
   Total Products: 32
 - [Personalized Necklaces](https://www.nameplatedepot.com/collections/necklaces): Shop personalized necklaces by style and customization, including name, initial, engraved, heart, bar, cross and monogram designs.
-  Updated: 2026-11-23T12:04:25Z
-  Total Products: 74
+  Updated: 2026-11-30T18:00:40Z
+  Total Products: 467
 - [Best- Personalized Name Necklaces](https://www.nameplatedepot.com/collections/necklace-best-sellers): Shop best- personalized name necklaces in sterling silver, solid gold, Carrie, Old English, birthstone, heart and 3D nameplate styles.
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-30T12:05:55Z
   Total Products: 13
 - [Today's Deals](https://www.nameplatedepot.com/collections/deals): Enjoy Online Deals &amp; Surprise Discounts on Surprise Days&amp;nbspfrom NamePlateDepot. Plus, free ground shipping on all orders to the U.S. &amp; Canada.
   Updated: 2026-07-10T13:13:22Z
@@ -2054,31 +1966,31 @@
   Updated: 2026-09-11T11:05:16Z
   Total Products: 10
 - [Personalized Initial Necklaces](https://www.nameplatedepot.com/collections/initial-necklaces): Shop personalized initial necklaces and letter pendants in silver, gold, rose gold and select 14K styles. Choose classic, cursive, Gothic, birthstone and multi-initial designs.
-  Updated: 2026-11-21T12:09:13Z
+  Updated: 2026-11-24T09:31:39Z
   Total Products: 132
 - [Personalized Cross Necklaces](https://www.nameplatedepot.com/collections/personalized-cross-necklaces): Shop personalized cross necklaces engraved with names, initials, birthstones and meaningful messages. Explore classic, Orthodox, Jerusalem and modern cross styles.
-  Updated: 2026-11-20T01:48:14Z
+  Updated: 2026-11-26T23:31:12Z
   Total Products: 25
 - [Personalized Bar Necklaces](https://www.nameplatedepot.com/collections/personalized-bar-necklaces): Shop personalized bar necklaces engraved with names, initials, dates, coordinates, handwriting, birthstones and messages in horizontal, vertical and 3D styles.
-  Updated: 2026-11-21T18:50:23Z
+  Updated: 2026-11-30T18:00:40Z
   Total Products: 38
 - [Grandma Bracelets With Grandkids Names](https://www.nameplatedepot.com/collections/grandma-bracelets-with-grandkids-names): Shop personalized grandma bracelets with grandkids’ names, birthstones and family details. Meaningful grandmother gifts for birthdays, Mother’s Day and more.
-  Updated: 2026-11-20T12:04:18Z
+  Updated: 2026-11-24T05:31:25Z
   Total Products: 3
 - [Personalized Gifts for Mom](https://www.nameplatedepot.com/collections/personalized-gifts-for-mom): Shop personalized jewelry gifts for Mom with children’s names, initials, birthstones, family details and meaningful engraving across necklaces, rings and bracelets.
-  Updated: 2026-11-21T18:50:27Z
+  Updated: 2026-11-24T05:34:23Z
   Total Products: 40
 - [Personalized Gifts for Dad & Dad Jewelry](https://www.nameplatedepot.com/collections/personalized-gifts-for-dad): Shop personalized jewelry gifts for Dad including name necklaces, signet and name rings, leather bracelets, kids’ names and custom engraved styles.
-  Updated: 2026-11-20T02:08:18Z
+  Updated: 2026-11-24T05:34:18Z
   Total Products: 14
 - [Personalized Gifts for Grandma](https://www.nameplatedepot.com/collections/personalized-gifts-for-grandma): Shop personalized gifts for Grandma with grandchildren’s names, birthstones and family details across necklaces, rings and bracelets made to celebrate her family.
-  Updated: 2026-11-21T18:50:27Z
+  Updated: 2026-11-24T05:34:23Z
   Total Products: 11
 - [Personalized Gifts for Daughter](https://www.nameplatedepot.com/collections/personalized-gifts-for-daughter): Shop personalized gifts for your daughter including mother-daughter necklace sets, initial jewelry, heart designs and birthstone keepsakes for meaningful occasions.
   Updated: 2026-08-08T14:48:51Z
   Total Products: 10
 - [Personalized Push Present Gifts & Jewelry](https://www.nameplatedepot.com/collections/personalized-push-present-jewelry): Shop personalized push present jewelry for new moms with baby names, initials, birthstones, birth dates and meaningful family details.
-  Updated: 2026-11-21T18:50:23Z
+  Updated: 2026-11-26T23:15:43Z
   Total Products: 12
 - [Personalized Engagement Gifts & Jewelry](https://www.nameplatedepot.com/collections/personalized-engagement-gifts): Shop personalized engagement jewelry gifts with initials, names, dates, fingerprints, birthstones and meaningful coordinates for newly engaged couples.
   Updated: 2026-08-08T17:15:30Z
@@ -2102,16 +2014,16 @@
   Updated: 2026-11-20T03:03:53Z
   Total Products: 17
 - [Personalized Gifts for Boyfriend](https://www.nameplatedepot.com/collections/personalized-gifts-for-boyfriend): Shop personalized gifts for your boyfriend built around his initials, name, an important date or a message that belongs to the two of you. Choose engraved leather bracelets, initial and dog-tag necklaces, personalized rings, signets and statement men’s jewelry for birthdays, anniversaries and Valentine’s Day.
-  Updated: 2026-11-20T02:09:18Z
+  Updated: 2026-11-24T05:34:20Z
   Total Products: 16
 - [Personalized Gifts for Husband](https://www.nameplatedepot.com/collections/personalized-gifts-for-husband): Shop personalized gifts for your husband built around your marriage, his name, initials, an anniversary date or the family you share. Choose engraved bracelets, children’s-name jewelry, signet rings, personalized men’s rings, initial necklaces and bold namepieces for anniversaries, birthdays, Valentine’s Day and new-Dad milestones.
-  Updated: 2026-11-20T02:09:18Z
+  Updated: 2026-11-24T05:34:20Z
   Total Products: 14
 - [Personalized New Baby Gifts & Jewelry](https://www.nameplatedepot.com/collections/personalized-new-baby-gifts-jewelry): Celebrate the new arrival with personalized new baby gifts and jewelry made around the details that are finally known: the baby’s name, birth date, birthstone, footprint, initial or birth statistics. Choose baby-name necklaces, footprint jewelry, new-mom keepsakes, initial charms, birthstone pieces and personalized gifts for new dads. New-baby gifting is different from shopping before the birth. Once the baby has arrived, you can use the final spelling, actual birth month, birth date, footprint and other confirmed details to create a more specific keepsake.
-  Updated: 2026-11-21T18:50:23Z
+  Updated: 2026-11-24T05:34:21Z
   Total Products: 14
 - [Personalized Baptism Gifts & Cross Jewelry](https://www.nameplatedepot.com/collections/personalized-baptism-gifts-cross-jewelry): Mark a baptism or christening with personalized baptism gifts and cross jewelry made around a name, initial, birthstone or faith symbol. Choose engraved cross necklaces, initial crosses, personalized cross rings, birthstone-cross jewelry and Orthodox or traditional cross styles that can become a wearable keepsake of the occasion. This collection is curated around the religious milestone rather than every cross design on the site. Start with the recipient and the type of personalization you want, then choose the cross style and material that fit them.
-  Updated: 2026-11-19T23:10:15Z
+  Updated: 2026-11-26T23:28:58Z
   Total Products: 15
 - [Personalized Monogram Rings](https://www.nameplatedepot.com/collections/personalized-monogram-rings): Shop personalized monogram rings featuring interlocking, cutout, and bold initial designs in sterling silver, 24K gold plating, and rose gold plating.
   Updated: 2026-08-08T17:31:17Z
@@ -2132,10 +2044,10 @@
   Updated: 2026-11-19T23:08:39Z
   Total Products: 5
 - [Personalized 21st Birthday Gifts & Jewelry](https://www.nameplatedepot.com/collections/personalized-21st-birthday-gifts-jewelry): Celebrate turning 21 with personalized 21st birthday gifts and jewelry made around a name, initial, birthstone, birth year or meaningful date. This collection is curated for a young- milestone, with personalized necklaces, rings and bracelets for her and him rather than kid-focused birthday styles.
-  Updated: 2026-11-20T02:09:18Z
+  Updated: 2026-11-24T05:34:20Z
   Total Products: 17
 - [Personalized Milestone Birthday Gifts & Jewelry](https://www.nameplatedepot.com/collections/personalized-milestone-birthday-gifts-jewelry): Celebrate a significant birthday with personalized milestone birthday gifts and jewelry made around a name, birthstone, birth year, meaningful date or personal message. This collection is curated for milestone ages such as the 30th, 40th, 50th, 60th and 70th birthday, with more substantial name, engraved, birthstone and real-gold options than the general Birthday collection.
-  Updated: 2026-11-23T12:04:25Z
+  Updated: 2026-11-28T12:05:56Z
   Total Products: 16
 - [Personalized Bar & Bat Mitzvah Gifts & Jewish Jewelry](https://www.nameplatedepot.com/collections/personalized-bar-bat-mitzvah-gifts-jewish-jewelry): Celebrate a Bar or Bat Mitzvah with personalized Jewish jewelry and Mitzvah gifts made around a Hebrew name, initial, meaningful word or Star of David design. This collection is curated specifically for the milestone, with Hebrew-name necklaces and rings, personalized Star of David jewelry and faith- or heritage-inspired pieces that can remain meaningful after the celebration. Rather than separating Bar Mitzvah and Bat Mitzvah into near-duplicate pages, this collection serves both occasions while helping shoppers choose by jewelry style, personalization and recipient.
   Updated: 2026-11-19T23:08:28Z
