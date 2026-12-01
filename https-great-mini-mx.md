@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2016-12-13T17:20:00Z
 - Contact Email: virgilio@great-mini.mx
-- Updated At: 2026-11-23T00:27:32.880Z
+- Updated At: 2026-12-01T00:25:14.833Z
 
 # GREAT + MINI · Mobiliario Corporativo y Equipamiento Integral
 
@@ -1846,7 +1846,7 @@ Enfoque principal: Transformar espacios de trabajo e infraestructura comercial e
   Updated: 2026-11-17T17:57:16Z
   Total Products: 10
 - [BÁSICOS FOOD SERVICE](https://great-mini.mx/collections/food-service)
-  Updated: 2026-10-23T20:27:30Z
+  Updated: 2026-11-24T21:43:36Z
   Total Products: 104
 - [FREGADEROS](https://great-mini.mx/collections/fregaderos)
   Updated: 2026-10-31T00:05:11Z
@@ -1954,7 +1954,7 @@ Enfoque principal: Transformar espacios de trabajo e infraestructura comercial e
   Updated: 2026-10-09T12:49:03Z
   Total Products: 20
 - [METALFRIO](https://great-mini.mx/collections/metalfrio): Compra refrigeradores, congeladores y cerveceros Metalfrio en Great-Mini.mx. Equipos comerciales con gas R290, bajo consumo y envío a todo México. ¡Cotiza aquí!
-  Updated: 2026-10-10T05:32:31Z
+  Updated: 2026-11-24T21:43:36Z
   Total Products: 15
 - [MIGSA](https://great-mini.mx/collections/migsa): Descubre el catálogo completo de equipos gastronómicos MIGSA en Great-Mini.mx. Refrigeración, hornos, batidoras, freidoras y maquinaria comercial con envío a todo México. ⚙️🚀
   Updated: 2026-10-12T02:29:16Z
