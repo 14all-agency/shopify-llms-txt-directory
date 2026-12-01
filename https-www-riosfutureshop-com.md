@@ -6,7 +6,7 @@
 - Timezone: Europe/Lisbon
 - Created At: 2025-01-24T22:11:47Z
 - Contact Email: sales@riosfutureshop.com
-- Updated At: 2026-11-24T00:28:56.207Z
+- Updated At: 2026-12-01T00:36:42.689Z
 
 ## Products
 
@@ -2576,26 +2576,26 @@
   Updated: 2026-11-21T15:15:16Z
   Total Products: 20
 - [Maquinas Estética](https://www.riosfutureshop.com/collections/maquinas-estetica): Máquinas de estética de alta performance para cuidados da pele em casa. Top-rated, fáceis de usar e com resultados profissionais. Compre já!
-  Updated: 2026-11-21T15:15:16Z
-  Total Products: 48
+  Updated: 2026-11-24T03:03:18Z
+  Total Products: 49
 - [Electronics](https://www.riosfutureshop.com/collections/tecnologia-1): Descubra a melhor seleção de eletrónica: gadgets, dispositivos e tecnologia de ponta a preços acessíveis. Envio rápido para Portugal e Europa.
   Updated: 2026-11-21T15:15:16Z
   Total Products: 83
 - [Smartphones](https://www.riosfutureshop.com/collections/smart-phones): Compre smartphones top-rated com ótima relação qualidade-preço. Modelos para todos os perfis, com envio rápido para Portugal e Europa.
-  Updated: 2026-11-21T15:15:16Z
-  Total Products: 104
+  Updated: 2026-11-24T03:03:18Z
+  Total Products: 105
 - [TVs & SmartTv](https://www.riosfutureshop.com/collections/tvs-e-smarttv): Compre TVs e Smart TVs com qualidade de imagem excecional. Marcas top, preços acessíveis e envio rápido para Portugal e Europa. Veja a nossa seleção!
-  Updated: 2026-11-21T15:15:16Z
-  Total Products: 34
+  Updated: 2026-11-24T03:03:18Z
+  Total Products: 35
 - [Computers & Laptops](https://www.riosfutureshop.com/collections/computadores-laptops): Shop top computers and laptops at unbeatable prices. Performance, reliability & fast shipping to Portugal and the EU.
   Updated: 2026-11-21T15:15:16Z
   Total Products: 34
 - [Pets](https://www.riosfutureshop.com/collections/pets): Shop top-rated pet beds, toys, feeders & accessories for dogs and cats. Unbeatable prices, fast EU shipping. Your pet deserves the best!
-  Updated: 2026-11-21T15:15:16Z
-  Total Products: 24
+  Updated: 2026-11-24T03:03:18Z
+  Total Products: 25
 - [Crianças](https://www.riosfutureshop.com/collections/criancas): Discover top-rated toys, games & accessories for kids of all ages. Safe, fun & affordable. Fast shipping to Portugal and the EU.
-  Updated: 2026-11-21T15:15:16Z
-  Total Products: 109
+  Updated: 2026-11-24T03:03:18Z
+  Total Products: 110
 - [Smartwatches](https://www.riosfutureshop.com/collections/smartwatches-smartwatches): Shop top-rated smartwatches for men and women. Fitness tracking, heart rate monitor & stylish design. Best prices, fast EU shipping.
   Updated: 2026-11-21T15:15:16Z
   Total Products: 93
@@ -2603,16 +2603,16 @@
   Updated: 2026-11-22T17:55:52Z
   Total Products: 105
 - [US Market](https://www.riosfutureshop.com/collections/us-market): US Market - Rios Future Shop
-  Updated: 2026-11-21T15:15:16Z
+  Updated: 2026-11-28T12:34:45Z
   Total Products: 318
 - [PORTUGAL- Rios Future Shop](https://www.riosfutureshop.com/collections/portugal-armazem): PORTUGAL- Rios Future Shop - Rios Future Shop
   Updated: 2026-11-23T18:10:02Z
   Total Products: 39
 - [Spain+Portugal 24h/48h](https://www.riosfutureshop.com/collections/espana-portugal): Spain+Portugal 24h/48h - Rios Future Shop
-  Updated: 2026-11-22T12:20:46Z
-  Total Products: 160
+  Updated: 2026-11-30T21:14:16Z
+  Total Products: 161
 - [Todos os Produtos](https://www.riosfutureshop.com/collections/todos-produtos): Todos os Produtos - Rios Future Shop
-  Updated: 2026-11-22T17:55:52Z
+  Updated: 2026-11-28T12:34:45Z
   Total Products: 700
 - [Jogos Video](https://www.riosfutureshop.com/collections/jogos-video): Jogos Video - Rios Future Shop
   Updated: 2026-11-21T15:15:17Z
@@ -2621,8 +2621,8 @@
   Updated: 2026-11-21T15:15:17Z
   Total Products: 12
 - [New Arrivals 2026](https://www.riosfutureshop.com/collections/new-arrivals): Discover Rios Future Shop's New Arrivals 2026: latest products, trending innovations, and must-have new releases. Explore the newest collections, shop new-in items, and find fresh product.
-  Updated: 2026-11-22T12:20:46Z
-  Total Products: 36
+  Updated: 2026-11-30T21:14:16Z
+  Total Products: 33
 - [Mundial de Futebol 2026 | World Cup 2026](https://www.riosfutureshop.com/collections/mundial-futebol-2026-world-cup): Celebra o FIFA World Cup 2026! Os melhores produtos para o maior evento de futebol do mundo. USA, Canada & Mexico 2026.
   Updated: 2026-11-21T15:15:17Z
   Total Products: 14
@@ -2669,10 +2669,10 @@
   Updated: 2026-11-20T20:30:21Z
   Total Products: 11
 - [[Envio] Perfil geral](https://www.riosfutureshop.com/collections/shipping-121444303113)
-  Updated: 2026-11-23T18:10:45Z
-  Total Products: 791
+  Updated: 2026-11-30T21:14:16Z
+  Total Products: 792
 - [International Shipping](https://www.riosfutureshop.com/collections/international-shipping): Explore our selection of products for international shipping. Delivery options, costs, and availability depend on your destination and are confirmed at checkout.
-  Updated: 2026-11-23T18:10:02Z
+  Updated: 2026-11-28T12:34:45Z
   Total Products: 674
 
 ## Blogs
