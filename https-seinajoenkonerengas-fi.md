@@ -6,12 +6,12 @@
 - Timezone: Europe/Athens
 - Created At: 2026-02-12T10:15:08Z
 - Contact Email: info@seinajoenkonerengas.fi
-- Updated At: 2026-11-23T00:30:08.885Z
+- Updated At: 2026-12-01T00:35:52.017Z
 
 ## Products
 
 - [Husqvarna 125B puhallin](https://seinajoenkonerengas.fi/products/husqvarna-125b-puhallin): Husqvarna 125B puhaltimessa on yhdistetty erinomainen puhallusteho ja käyttäjäystävällisyys. Erittäin tasapainoinen puhallin on helposti hallittava ja helppokäyttöinen.
-  Updated: 2026-11-18T13:54:45Z
+  Updated: 2026-11-27T13:35:05Z
   Vendor: Husqvarna
   Product Type: Husqvarna puhaltimet
   Availability: Available
@@ -130,7 +130,7 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/husqvarna_pitka_kaatorauta.jpg?v=1772435810
   Price: 119,00 € EUR
 - [Husqvarna nostokoukku](https://seinajoenkonerengas.fi/products/husqvarna-nostokoukku): Uusi entistä terävämpi koukku on tehdasteroitettu. Karkaistun teräksen uuden pintakäsittelyn ansiosta tuote on kestävä ja vähemmän altis ruostumiselle.
-  Updated: 2026-09-04T04:07:47Z
+  Updated: 2026-11-30T08:22:55Z
   Vendor: Husqvarna
   Product Type: Husqvarna työkalut ja tarvikkeet
   Availability: Available
@@ -235,7 +235,7 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/husqvarna_a2400_yleiskirves.jpg?v=1772435829
   Price: 92,00 € EUR
 - [Husqvarna S1600 halkaisukirves](https://seinajoenkonerengas.fi/products/husqvarna-s1600-halkaisukirves): Husqvarna S1600 halkaisukirves helpottaa polttopuiden halkaisemista. Tarttumaton terä, tasapainoinen rakenne ja kestävä lasikuituvahvisteinen varsi tehostavat työtä.
-  Updated: 2026-09-23T23:38:02Z
+  Updated: 2026-11-28T10:03:28Z
   Vendor: Husqvarna
   Product Type: Husqvarna työkalut ja tarvikkeet
   Availability: Available
@@ -277,7 +277,7 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/milwaukee_m18_bmt-421c_monitoimityokalu.jpg?v=1772435833
   Price: 389,00 € EUR
 - [Milwaukee M18 B5 5,0 Ah Akku](https://seinajoenkonerengas.fi/products/milwaukee-m18-b5-5-0-ah-akku): Milwaukee M18 B5 5,0 Ah akku tarjoaa jopa 2,5x pidemmän käyttöajan, 20 % enemmän tehoa ja kestää jopa -20°C pakkasissa ilman käyttöajan vähenemistä.
-  Updated: 2026-11-19T11:23:55Z
+  Updated: 2026-11-26T11:03:58Z
   Vendor: Seinäjoen Konerengas Oy
   Product Type: Milwaukee akkutyökalut
   Availability: Available
@@ -361,14 +361,14 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/husqvarna_sr600-2_kumiharjatela.jpg?v=1772435849
   Price: 439,00 € EUR
 - [Husqvarna 536LiBX akkupuhallin runko](https://seinajoenkonerengas.fi/products/husqvarna-536libx-akkupuhallin-runko): Tehokas, kevyt ja hiljainen akkukäyttöinen puhallin ammattilaiskäyttöön. Käytetään reppuakun kanssa.
-  Updated: 2026-09-28T10:18:08Z
+  Updated: 2026-11-24T07:05:10Z
   Vendor: Husqvarna
   Product Type: Husqvarna akkupuhaltimet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/husqvarna_536libx.jpg?v=1772435850
   Price: 249,00 € EUR
 - [Husqvarna X-Cut SP33G .325" 1,3 mm 13" 56L teräketju](https://seinajoenkonerengas.fi/products/husqvarna-x-cut-sp33g-325-1-3-mm-13-56l-teraketju): Tutustu Husqvarna X-Cut SP33G teräketjuun! Tämä kestävä ja tehokas 13" ketju, optimaalinen ammattilaisille ja vaativille käyttäjille. Erinomainen sahaustulos!
-  Updated: 2026-11-18T13:25:06Z
+  Updated: 2026-11-26T14:08:05Z
   Vendor: Husqvarna
   Product Type: Husqvarna teräketjut
   Availability: Available
@@ -606,7 +606,7 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/sahkolammitin_9kw_meganex_MEG09.jpg?v=1772435900
   Price: 119,00 € EUR
 - [Älykäs akkulaturi 12V 2/10/15A](https://seinajoenkonerengas.fi/products/alykas-akkulaturi-12v-2-10-15a): Tutustu älykkääseen akkulaturiin, joka lataa 12V akkuja 2A, 10A tai 15A nopeudella. Turvallinen, energiatehokas ja mikroprosessoriohjattu latausratkaisu.
-  Updated: 2026-10-28T09:23:30Z
+  Updated: 2026-11-30T23:27:17Z
   Vendor: Seinäjoen Konerengas Oy
   Product Type: Akkulaturit ja apukäynnistimet
   Availability: Available
@@ -648,14 +648,14 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/apukaynnistin-varavirtalahde_CRX1220.jpg?v=1772435915
   Price: 79,00 € EUR
 - [Helly Hansen Chelsea housut sininen/musta C46](https://seinajoenkonerengas.fi/products/helly-hansen-chelsea-housut-sininen-musta-c46): Suosituin housumallimme palvelualan ja teollisuuden tarpeisiin! Nämä mukavat housut näyttävät hyviltä, hylkivät likaa ja kestävät kovaa käyttöä.
-  Updated: 2026-09-04T04:07:55Z
+  Updated: 2026-11-25T04:56:36Z
   Vendor: Helly Hansen
   Product Type: Outlet - poistotuotteet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/helly_hansen_chelsea_tyohousut_sininen-musta_1.jpg?v=1772435928
   Price: 25,00 € EUR
 - [Helly Hansen Lifa Max kerrastohousut musta S](https://seinajoenkonerengas.fi/products/helly-hansen-lifa-max-kerrastohousut-musta-s): Helly Hansen Lifa Max kerrastohousut musta S pitää sinut lämpimänä ja kuivana. Kaksikerroksinen Lifa®-materiaali siirtää kosteuden iholta aktiivisessa työssä ja liikunnassa.
-  Updated: 2026-09-28T10:18:11Z
+  Updated: 2026-11-25T04:56:36Z
   Vendor: Helly Hansen
   Product Type: Outlet - poistotuotteet
   Availability: Available
@@ -676,7 +676,7 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/milwaukee_m18_gg-0_rasvapuristin_runko.jpg?v=1772435936
   Price: 245,00 € EUR
 - [Milwaukee M12-18 FC pikalaturi](https://seinajoenkonerengas.fi/products/milwaukee-m12-18-fc-pikalaturi): Milwaukee M12-18 FC pikalaturi lataa kaikki M18™, M14™ ja M12™ REDLITHIUM™-ION -akut nopeasti ja tehokkaasti. Laturissa on peräkkäinen latausmahdollisuus, joka säästää aikaa.
-  Updated: 2026-11-19T11:23:51Z
+  Updated: 2026-11-25T13:44:45Z
   Vendor: Seinäjoen Konerengas Oy
   Product Type: Milwaukee akkutyökalut
   Availability: Available
@@ -802,7 +802,7 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/milwaukee_m12_fdd_akkuporakone_runko.jpg?v=1772435979
   Price: 169,00 € EUR
 - [Milwaukee M12 FIR38-0 Räikkäavain Runko](https://seinajoenkonerengas.fi/products/milwaukee-m12-fir38-0-raikkaavain-runko): Milwaukee M12 FIR38-0 räikkäavain runko tarjoaa jopa 75 Nm vääntömomentin sekä edistyksellisen REDLINK PLUS™-teknologian parantaen työkalun suorituskykyä ja kestävyyttä.
-  Updated: 2026-11-09T11:44:01Z
+  Updated: 2026-11-26T06:01:45Z
   Vendor: Seinäjoen Konerengas Oy
   Product Type: Milwaukee akkutyökalut
   Availability: Available
@@ -886,7 +886,7 @@
   Image: https://cdn.shopify.com/s/files/1/1048/3371/2466/files/milwaukee_shockwave_kulmaruuvauspaa.jpg?v=1772436014
   Price: 28,90 € EUR
 - [Husqvarna 130 II moottorisaha](https://seinajoenkonerengas.fi/products/husqvarna-130-ii-moottorisaha): Husqvarna 130 II moottorisaha on kevyt ja tehokas työkalu. Helppo käsitellä, täydellinen polttopuiden tekoon sekä pienten puiden kaatoon ja karsintaan.
-  Updated: 2026-11-19T10:43:36Z
+  Updated: 2026-11-25T04:56:37Z
   Vendor: Husqvarna
   Product Type: Husqvarna moottorisahat
   Availability: Available
@@ -1228,13 +1228,13 @@
   Updated: 2026-11-12T12:30:31Z
   Total Products: 39
 - [Husqvarna raivaussahat](https://seinajoenkonerengas.fi/collections/husqvarna-raivaussahat): Löydä tehokkaat Husqvarna raivaussahat metsän töihin! Valitse luotettavat mallit ja nauti työskentelystä tehokkuudella ja erinomaisella ergonomialla. Käy katsomassa!
-  Updated: 2026-10-26T11:32:34Z
+  Updated: 2026-11-30T12:47:07Z
   Total Products: 10
 - [Husqvarna suojavarusteet](https://seinajoenkonerengas.fi/collections/husqvarna-suojavarusteet): Husqvarna suojavarusteet takaavat turvallisuuden ja mukavuuden metsätyössä. Valitse meiltä oikeat metsurinvarusteet ja työskentele turvallisesti!
-  Updated: 2026-11-21T12:29:08Z
+  Updated: 2026-11-28T12:47:06Z
   Total Products: 63
 - [Milwaukee M18 akkutyökalut](https://seinajoenkonerengas.fi/collections/milwaukee-m18-akkutyokalut): Milwaukee M18 akkutyökalut tarjoavat kevyet ja tehokkaat ratkaisut, jotka tekevät työstäsi helppoa. Hanki omasi nyt ja tunne ero!
-  Updated: 2026-11-18T11:58:27Z
+  Updated: 2026-11-24T12:35:14Z
   Total Products: 156
 - [Milwaukee M12 akkutyökalut](https://seinajoenkonerengas.fi/collections/milwaukee-m12-akkutyokalut): Tutustu Milwaukee M12 akkutyökaluihin! Kevyet ja tehokkaat Milwaukee M12 akkutyökalut tekevät työskentelystä sujuvampaa ja tehokkaampaa. Luotettava valinta ammattilaisille!
   Updated: 2026-11-18T11:54:00Z
@@ -1294,13 +1294,13 @@
   Updated: 2026-09-21T11:30:49Z
   Total Products: 5
 - [Husqvarna akkukoneet](https://seinajoenkonerengas.fi/collections/husqvarna-akkukoneet): Tutustu Husqvarnan akkukoneisiin, jotka tarjoavat tehoa ja käyttömukavuutta. Valitse luotettavat tuotteet joka tarpeeseen ja vie työt hallintaan!
-  Updated: 2026-11-19T12:31:34Z
+  Updated: 2026-11-30T12:47:07Z
   Total Products: 64
 - [Husqvarna akkusahat](https://seinajoenkonerengas.fi/collections/husqvarna-akkusahat): Tutustu Husqvarna akkusahoihin, tehokkaisiin ja hiljaisiin sahausratkaisuihin! Meiltä Seinäjoelta löydät kaikki mallit, akut ja tarvikkeet. Osta nyt!
   Updated: 2026-10-10T11:28:04Z
   Total Products: 15
 - [Husqvarna akkutrimmerit](https://seinajoenkonerengas.fi/collections/husqvarna-akkutrimmerit): Tutustu Husqvarnan akkutrimmerivalikoimaan! Kevyet ja tehokkaat trimmerit takaavat huipputulokset puutarhanhoidossa. Valitse oma ja nauti vapaudesta!
-  Updated: 2026-08-25T08:39:53Z
+  Updated: 2026-11-30T12:47:07Z
   Total Products: 10
 - [Husqvarna akkupuhaltimet](https://seinajoenkonerengas.fi/collections/husqvarna-akkupuhaltimet): Husqvarna akkupuhaltimet tarjoavat kevyen ja tasapainoisen käyttökokemuksen. Koe tärinättömyys ja huipputeknologia. Löydä suosikkisi nyt!
   Updated: 2026-11-13T12:28:28Z
@@ -1321,19 +1321,19 @@
   Updated: 2026-11-21T12:29:08Z
   Total Products: 13
 - [Husqvarna turvahousut ja -haalarit](https://seinajoenkonerengas.fi/collections/husqvarna-turvahousut-ja-haalarit): Tutustu Husqvarnan turvahousuihin ja -haalareihin, jotka tarjoavat turvallisuutta ja tyyliä jokaiselle työpäivälle. Valitse suosikkisi ja pysy suojassa!
-  Updated: 2026-11-19T12:31:34Z
+  Updated: 2026-11-24T12:35:14Z
   Total Products: 16
 - [Husqvarna kypärät](https://seinajoenkonerengas.fi/collections/husqvarna-kyparat): Husqvarna tarjoaa laadukkaita kypäriä metsätyökäyttöön. Valitse suosikkisi valikoimistamme ja suojaa pääsi työskennellessäsi!
   Updated: 2026-10-02T11:36:44Z
   Total Products: 17
 - [Husqvarna jalkineet](https://seinajoenkonerengas.fi/collections/husqvarna-jalkineet): Tutustu Husqvarnan mukaviin ja turvallisiin turvajalkineisiin metsätyöhön. Laaja valikoima, joka täyttää kaikki metsätaloustöiden vaatimukset!
-  Updated: 2026-08-05T11:31:29Z
+  Updated: 2026-11-28T12:47:06Z
   Total Products: 6
 - [Husqvarna käsineet](https://seinajoenkonerengas.fi/collections/husqvarna-kasineet): Tutustu Husqvarnan mukaviin käsineisiin, jotka sopivat kaikkiin töihin puutarhasta metsätöihin. Tilaa omasi ja varmista kättesi suojaus!
   Updated: 2026-10-24T11:27:35Z
   Total Products: 12
 - [Husqvarna sadeasut](https://seinajoenkonerengas.fi/collections/husqvarna-sadeasut): Tutustu Husqvarna sadeasuihin, joissa yhdistyvät hengittävyys ja vedenpitävyys. Valitse itsellesi sopivat takit ja housut. Osta nyt lisää ja pysy kuivana!
-  Updated: 2026-11-12T12:30:31Z
+  Updated: 2026-11-24T12:35:14Z
   Total Products: 6
 - [Husqvarna Rider ajoleikkurit](https://seinajoenkonerengas.fi/collections/husqvarna-rider-ajoleikkurit): Tutustu Husqvarna Rider ajoleikkureihin, joissa yhdistyvät mukavuus ja tehokkuus. Valitse suosikkisi ja tee ruohonleikkauksesta hauskaa. Osta oma nyt!
   Updated: 2026-09-24T13:10:32Z
@@ -1354,7 +1354,7 @@
   Updated: 2026-06-04T08:58:41Z
   Total Products: 2
 - [Husqvarna lumilingot](https://seinajoenkonerengas.fi/collections/husqvarna-lumilingot): Tutustu Husqvarna lumilinkoihin, jotka pitävät pihaasi turvallisena talven aikana. Valitse malli, joka sopii tarpeisiisi ja pidä kulkuväylät auki!
-  Updated: 2026-11-20T11:34:58Z
+  Updated: 2026-11-23T13:39:45Z
   Total Products: 13
 - [Husqvarna puutarhajyrsimet](https://seinajoenkonerengas.fi/collections/husqvarna-puutarhajyrsimet): Löydä Husqvarna puutarhajyrsimet, jotka tekevät maankäsittelystä helppoa ja tehokasta. Valitse suosikkisi ja tilaa unelmiesi puutarha tänään!
   Updated: 2026-06-04T09:19:36Z
@@ -1369,7 +1369,7 @@
   Updated: 2026-09-21T13:11:39Z
   Total Products: 43
 - [Milwaukee akkutyökalut](https://seinajoenkonerengas.fi/collections/milwaukee-akkutyokalut): Tutustu Milwaukee akkutyökaluihin, jotka tarjoavat kevyen ja tehokkaan työskentelyn. Löydä parhaat työkalut ja takuut meiltä! Osta Milwaukee nyt!
-  Updated: 2026-11-18T11:58:27Z
+  Updated: 2026-11-30T12:47:07Z
   Total Products: 510
 - [Milwaukee testaus- ja mittauslaitteet](https://seinajoenkonerengas.fi/collections/milwaukee-testaus-ja-mittauslaitteet): Tutustu Milwaukee mittauslaitteisiin, jotka takaavat tarkkuuden ja luotettavuuden työssäsi. Valikoimastamme löydät huipputuotteita ammattilaisille ja kotiharrastajille!
   Updated: 2026-11-17T10:11:01Z
@@ -1432,7 +1432,7 @@
   Updated: 2026-11-05T08:55:41Z
   Total Products: 25
 - [Ambra & Akcela öljyt](https://seinajoenkonerengas.fi/collections/ambra-akcela-oljyt): Tutustu laadukkaisiin Ambra ja Akcela öljyihin, jotka toimitamme rahtivapaasti. Valitse parhaita öljyjä Case IH ja New Hollandi koneisiin. Tilaa nyt!
-  Updated: 2026-11-18T07:35:17Z
+  Updated: 2026-11-30T21:35:10Z
   Total Products: 8
 - [Ram Mounts kiinnikkeet](https://seinajoenkonerengas.fi/collections/ram-mounts-kiinnikkeet): Tutustu laajaan valikoimaan RAM® Mounts -kiinnikkeitä, jotka tarjoavat kestäviä ja monikäyttöisiä ratkaisuja laitteidesi turvalliseen asentamiseen.
   Updated: 2026-10-29T11:33:54Z
@@ -1444,7 +1444,7 @@
   Updated: 2026-05-18T12:39:32Z
   Total Products: 15
 - [Tasku- ja otsalamput](https://seinajoenkonerengas.fi/collections/tasku-ja-otsalamput)
-  Updated: 2026-10-31T11:25:53Z
+  Updated: 2026-11-30T12:47:07Z
   Total Products: 35
 - [Työkengät ja suojaimet](https://seinajoenkonerengas.fi/collections/tyokengat-ja-suojaimet)
   Updated: 2026-11-22T12:29:18Z
@@ -1465,7 +1465,7 @@
   Updated: 2026-09-24T11:46:10Z
   Total Products: 2
 - [Työkalut](https://seinajoenkonerengas.fi/collections/tyokalut)
-  Updated: 2026-11-13T12:28:28Z
+  Updated: 2026-11-25T12:33:46Z
   Total Products: 375
 - [Aggregaatit](https://seinajoenkonerengas.fi/collections/aggregaatit): Tutustu aggregaattivalikoimaamme, joka pitää työmaan ja mökin sähköt toimintakunnossa! Osta nyt ja varmista varavirta kätevästi!
   Updated: 2026-11-13T12:28:28Z
@@ -1507,7 +1507,7 @@
   Updated: 2026-09-03T07:53:31Z
   Total Products: 43
 - [Korjaamo- ja erikoistyökalut](https://seinajoenkonerengas.fi/collections/korjaamo-ja-erikoistyokalut)
-  Updated: 2026-10-22T10:30:07Z
+  Updated: 2026-11-25T12:33:46Z
   Total Products: 72
 - [Kuormansidontaliinat](https://seinajoenkonerengas.fi/collections/kuormansidontaliinat)
   Updated: 2026-05-12T13:23:17Z
@@ -1534,7 +1534,7 @@
   Updated: 2026-06-01T05:53:17Z
   Total Products: 15
 - [Husqvarna puutarha ja metsänhoito](https://seinajoenkonerengas.fi/collections/husqvarna-puutarha-metsanhoito): Löydä Husqvarnan laadukkaat puutarha- ja metsänhoitotuotteet! Innovatiiviset ratkaisut, robottiruohonleikkurit ja moottorisahat odottavat sinua. Tilaa nyt!
-  Updated: 2026-11-21T12:29:08Z
+  Updated: 2026-11-30T12:47:07Z
   Total Products: 613
 - [Milwaukee puukkosahanterät](https://seinajoenkonerengas.fi/collections/milwaukee-puukkosahanterat): Löydä Milwaukee puukkosahanterät, jotka tarjoavat parhaan suorituskyvyn puun ja muovin sahaamiseen. Tutustu kokoelmaamme ja paranna työsi sujuvuutta!
   Updated: 2026-11-18T14:27:32Z
@@ -1570,7 +1570,7 @@
   Updated: 2026-09-03T10:33:07Z
   Total Products: 2
 - [Milwaukee M18 muut koneet](https://seinajoenkonerengas.fi/collections/milwaukee-m18-muut-koneet): Tutustu Milwaukee M18 -sarjan puutarhakoneisiin, jotka yhdistävät voiman ja käyttäjäystävällisyyden. Akut kestävät pitkiä työskentelyaikoja, joten työskentely on esteetöntä!
-  Updated: 2026-11-18T11:55:19Z
+  Updated: 2026-11-26T12:51:23Z
   Total Products: 72
 - [Husqvarna laikkaleikkurit](https://seinajoenkonerengas.fi/collections/husqvarna-laikkaleikkurit-1): Tutustu Husqvarna laikkaleikkureiden valikoimaan! Tehokkaat mallit, kuten akkulaikkaleikkurit ja vesisäiliöt, odottavat sinua. Shoppaile ja löydä paras työväline!
   Updated: 2026-09-23T12:33:04Z
@@ -1579,16 +1579,16 @@
   Updated: 2026-06-04T10:58:51Z
   Total Products: 1
 - [Milwaukee puutarhatyökalut](https://seinajoenkonerengas.fi/collections/milwaukee-puutarhatyokalut): Milwaukee puutarhatyökalut tarjoavat laajan ammattilaisille suunnitellun valikoiman. Tehokkaat, akkukäyttöiset työkalut ovat valmiina auttamaan puutarhanhoidossa!
-  Updated: 2026-11-18T11:55:19Z
+  Updated: 2026-11-24T12:35:14Z
   Total Products: 41
 - [Kverneland auran osat](https://seinajoenkonerengas.fi/collections/kverneland-auran-osat): Löydä laadukkaat Kverneland auran osat: vantaat, auransiivet, veitsileikkurit, tuet ja pultit. Tilaa sopivat varaosat helposti ja pidä aura tehokkaassa käytössä.
-  Updated: 2026-10-26T08:45:52Z
+  Updated: 2026-11-30T21:45:03Z
   Total Products: 54
 - [Kverneland heinäkoneiden osat](https://seinajoenkonerengas.fi/collections/kverneland-heinakoneiden-osat): Kverneland heinäkoneiden osat niittokoneisiin, karhottimiin ja murskaimiin. Löydä terälaput, piikit, pultit ja muut laadukkaat varaosat helposti verkkokaupasta.
   Updated: 2026-10-22T11:47:22Z
   Total Products: 19
 - [Kverneland varaosat](https://seinajoenkonerengas.fi/collections/kverneland-varaosat): Kverneland varaosat, kuten terät, piikit, pultit ja kiinnikkeet, nopeasti maatalouskoneisiin. Löydä laadukkaat varaosat verkkokaupasta helposti.
-  Updated: 2026-10-26T08:45:52Z
+  Updated: 2026-11-30T21:45:03Z
   Total Products: 73
 
 ## Store Pages
@@ -1636,7 +1636,7 @@
 - [New Holland RB125 yhdistelmäpaalain](https://seinajoenkonerengas.fi/pages/new-holland-rb125-yhdistelmapaalain): Urakointiluokan rakenne Uusilla urakointiluokan New Holland -paalainkäärimillä syntyy erittäin tiiviitä paaleja ja valmista kerta-ajolla. Paalainkä...
   Updated: 2026-11-19T10:46:45Z
 - [New Holland FR Ajosilppurit](https://seinajoenkonerengas.fi/pages/new-holland-fr-ajosilppurit): Uusinta teknologiaa yli 60 vuoden kokemuksella New Holland on valmistanut ajosilppureita yli 60 vuoden ajan. Tänä aikana ajosilppuritekniikasta ker...
-  Updated: 2026-11-19T10:47:03Z
+  Updated: 2026-11-26T11:22:54Z
 - [New Holland kurottajat](https://seinajoenkonerengas.fi/pages/new-holland-kurottajat): New Holland -kurottajien mallisto on helppo tunnistaa muiden New Holland -maanrakennus- ja kuormauskoneiden kanssa yhdenmukaisen keltaisen värinsä ...
   Updated: 2026-11-19T10:47:22Z
 - [New Holland minikaivinkoneet](https://seinajoenkonerengas.fi/pages/new-holland-minikaivinkoneet): Suuren luokan suorituskyky ahtaissakin tiloissa New Hollandin uusi C-sarjan minikaivinkoneiden mallisto kattaa kokoluokat 1,7 - 6,0 tonnia, ja niid...
@@ -1721,29 +1721,27 @@
   Updated: 2026-06-17T10:29:58Z
 - [Peruutuslomake](https://seinajoenkonerengas.fi/pages/eu-peruutuslomake)
   Updated: 2026-06-17T11:38:28Z
-- [Avoimet työpaikat](https://seinajoenkonerengas.fi/pages/avoimet-tyopaikat): Etsimme vakituiseen työsuhteeseen Maatalouskonemyyjää Vastaamaan menestyksekkäästä New Holland, Case IH, Faresin, Kverneland, Potila ja Strautmann ...
-  Updated: 2026-11-05T12:39:01Z
-- [Case IH traktorit | Tehokas Case IH traktorimallisto](https://seinajoenkonerengas.fi/pages/case-ih-traktorit): Case IH traktorimallistoTutustu monipuoliseen Case IH traktorimallistoomme, joka tarjoaa luotettavat ja tehokkaat ratkaisut erilaisiin maatalouden ...
-  Updated: 2026-11-20T10:54:38Z
+- [Case IH traktorit | Tehokas Case IH traktorimallisto](https://seinajoenkonerengas.fi/pages/case-ih-traktorit): Case IH traktorimallisto Tutustu monipuoliseen Case IH traktorimallistoomme, joka tarjoaa luotettavat ja tehokkaat ratkaisut erilaisiin maatalouden...
+  Updated: 2026-11-26T10:57:54Z
 - [Case IH Farmall C traktori | Kuormaintraktori](https://seinajoenkonerengas.fi/pages/case-ih-farmall-c-traktori): Lyömätöntä perustekniikaa kokonaisedullisessa paketissa. Farmall C-mallisto koostuu Farmall 90 C, 100 C , 110 C ja 120 C -malleista. Moottoreina on...
-  Updated: 2026-11-20T10:44:52Z
+  Updated: 2026-11-26T11:12:18Z
 - [Case IH Maxxum traktori | Tehoa ja tekniikkaa](https://seinajoenkonerengas.fi/pages/case-ih-maxxum-traktori): Case IH Maxxum-mallisto muodostuu kolmesta versiosta: ActiveDrive 4, ActiveDrive 8 ja CVX. Maxxum ActiveDrive 8 mallissa on 24x24 vaihteisto ja 8 p...
-  Updated: 2026-11-20T10:48:41Z
+  Updated: 2026-11-26T11:10:15Z
 - [Case IH Vestrum traktori | CVX](https://seinajoenkonerengas.fi/pages/case-ih-vestrum-traktori): Case IH Vestrum on kokonaan uusi mallisto, joka tarjoaa joustavan, ketterän ja monipuolisen, portaattomalla vaihteistolla varustetun traktorin teho...
-  Updated: 2026-11-20T10:55:22Z
-- [Case IH Puma SWB traktori | Tehoa](https://seinajoenkonerengas.fi/pages/case-ih-puma-swb-traktori): Varma ote joka pellollaUusi Case IH Puma SWB on lyhyen akselivälin traktori, joka on rakennettu alusta alkaen uudelleen pitkiä työpäiviä varten. Se...
-  Updated: 2026-11-20T10:50:30Z
-- [Case IH Puma traktori – tehoa ja mukavuutta](https://seinajoenkonerengas.fi/pages/case-ih-puma-traktori): MallistoCase IH Puma-sarja on suunniteltu vastaamaan nykyaikaisten maatilojen ja vaativan urakoinnin tarpeisiin. Se yhdistää tehokkaan suorituskyvy...
-  Updated: 2026-11-20T10:51:30Z
-- [Case IH Optum traktori – tehoa ja tarkkuutta](https://seinajoenkonerengas.fi/pages/case-ih-optum-traktori): Uutta mukavuutta ja täsmäviljelyn tekniikkaaCase IH Optum CVX on ollut alusta lähtien kompakti ja hyvin varusteltu suuremman teholuokan traktori, j...
-  Updated: 2026-11-20T10:49:47Z
-- [Case IH Quadtrac ja Steiger traktorit](https://seinajoenkonerengas.fi/pages/case-ih-quadtrac-ja-steiger-traktorit): Maailman tehokkain traktoriMallisarjan historia alkoi 1986 jolloin rakennettiin ensimmäinen Case IH Steiger. Case IH on aina panostanut erittäin pa...
-  Updated: 2026-11-20T10:52:42Z
+  Updated: 2026-11-26T10:59:28Z
+- [Case IH Puma SWB traktori | Tehoa](https://seinajoenkonerengas.fi/pages/case-ih-puma-swb-traktori): Varma ote joka pellolla Uusi Case IH Puma SWB on lyhyen akselivälin traktori, joka on rakennettu alusta alkaen uudelleen pitkiä työpäiviä varten. S...
+  Updated: 2026-11-26T11:05:51Z
+- [Case IH Puma traktori – tehoa ja mukavuutta](https://seinajoenkonerengas.fi/pages/case-ih-puma-traktori): Mallisto Case IH Puma-sarja on suunniteltu vastaamaan nykyaikaisten maatilojen ja vaativan urakoinnin tarpeisiin. Se yhdistää tehokkaan suorituskyv...
+  Updated: 2026-11-26T11:03:11Z
+- [Case IH Optum traktori – tehoa ja tarkkuutta](https://seinajoenkonerengas.fi/pages/case-ih-optum-traktori): Uutta mukavuutta ja täsmäviljelyn tekniikkaa Case IH Optum CVX on ollut alusta lähtien kompakti ja hyvin varusteltu suuremman teholuokan traktori, ...
+  Updated: 2026-11-26T11:07:53Z
+- [Case IH Quadtrac ja Steiger traktorit](https://seinajoenkonerengas.fi/pages/case-ih-quadtrac-ja-steiger-traktorit): Maailman tehokkain traktori Mallisarjan historia alkoi 1986 jolloin rakennettiin ensimmäinen Case IH Steiger. Case IH on aina panostanut erittäin p...
+  Updated: 2026-11-26T10:56:46Z
 
 ## Policies
 
 - [Privacy Policy](https://seinajoenkonerengas.fi/policies/privacy-policy)
-  Updated: 2026-11-04T09:51:10Z
+  Updated: 2026-11-25T21:24:11Z
 - [Shipping Policy](https://seinajoenkonerengas.fi/policies/shipping-policy)
   Updated: 2026-03-27T08:47:05Z
 - [Refund Policy](https://seinajoenkonerengas.fi/policies/refund-policy)
