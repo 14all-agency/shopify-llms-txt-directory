@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2026-05-05T20:56:38Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-23T00:19:52.590Z
+- Updated At: 2026-12-01T00:20:44.927Z
 
 ## Products
 
 - [Diamond Eye Tee](https://passionpit.merchmadeeasy.com/products/diamond-eye-tee): Diamond Eye design on a 100% cotton tee Unisex
-  Updated: 2026-11-20T06:00:10Z
+  Updated: 2026-11-25T16:03:49Z
   Vendor: Passion Pit
   Product Type: T-Shirt
   Availability: Available
@@ -56,7 +56,7 @@
     Availability: Not Available
     Price: $26.25 USD
 - [Teeth Tee](https://passionpit.merchmadeeasy.com/products/teeth-tee): Teeth design on a 100% cotton tee in Kelly Green or Olive Green
-  Updated: 2026-11-20T06:00:12Z
+  Updated: 2026-11-23T11:49:47Z
   Vendor: Passion Pit
   Product Type: T-Shirt
   Availability: Available
@@ -107,7 +107,7 @@
     Availability: Not Available
     Price: $26.25 USD
 - [Orb Tee](https://passionpit.merchmadeeasy.com/products/orb-tee-copy): 100% cotton tee in Black Unisex
-  Updated: 2026-11-20T06:00:14Z
+  Updated: 2026-11-28T04:14:35Z
   Vendor: Passion Pit
   Product Type: T-Shirt
   Availability: Available
@@ -132,7 +132,7 @@
   Image: https://cdn.shopify.com/s/files/1/1022/5854/0827/files/Passion-Pit-Bottle-opener.png?v=1779310995
   Price: $3.75 USD
 - [Faces Tote Bag](https://passionpit.merchmadeeasy.com/products/faces-tote-bag): Cotton canvas tote bag with faces graphic on the front
-  Updated: 2026-11-20T06:00:15Z
+  Updated: 2026-11-30T19:54:52Z
   Vendor: Passion Pit
   Product Type: Tote
   Availability: Available
@@ -153,7 +153,7 @@
   Image: https://cdn.shopify.com/s/files/1/1022/5854/0827/files/Passion_Pit_0000_Chunk-of-Change-Vinyl.png?v=1778188939
   Price: $29.98 USD
 - [2026 Tour Photo Tee](https://passionpit.merchmadeeasy.com/products/2026-tour-photo-tee): Passion Pit graphic on the front 2026 tour dates on the back 100% cotton tee in Black
-  Updated: 2026-11-20T06:00:16Z
+  Updated: 2026-11-29T18:25:54Z
   Vendor: Passion Pit
   Product Type: T-Shirt
   Availability: Available
@@ -165,7 +165,7 @@
     Availability: Available
     Price: $26.25 USD
   - [L](https://passionpit.merchmadeeasy.com/products/2026-tour-photo-tee?variant=52211732513051)
-    Availability: Available
+    Availability: Not Available
     Price: $26.25 USD
   - [XL](https://passionpit.merchmadeeasy.com/products/2026-tour-photo-tee?variant=52211732545819)
     Availability: Available
@@ -199,7 +199,7 @@ Unisex
 - [Smile Upon Me Tee](https://passionpit.merchmadeeasy.com/products/smile-tee): you'll always smile upon me and i'll smile upon you too
 100% cotton tee in Beige
 Unisex
-  Updated: 2026-11-20T06:00:10Z
+  Updated: 2026-11-23T19:10:46Z
   Vendor: Passion Pit
   Product Type: T-Shirt
   Availability: Available
@@ -220,21 +220,21 @@ Unisex
     Availability: Not Available
     Price: $29.75 USD
 - [Sleepyhead Hat](https://passionpit.merchmadeeasy.com/products/sleepyhead-hat): Sleepyhead embroidered in blue on the front Passion Pit embroidered on the back Tan baseball cap
-  Updated: 2026-11-20T06:00:10Z
+  Updated: 2026-11-28T08:43:26Z
   Vendor: Passion Pit
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1022/5854/0827/files/Sleepyhead-Hat-A.png?v=1778791339
   Price: $34.00 USD
 - [Passion Pit Tote](https://passionpit.merchmadeeasy.com/products/passion-pit-tote): Passion Pit graphic in orange printed on the front 100% cotton canvas
-  Updated: 2026-11-20T06:00:17Z
+  Updated: 2026-11-26T14:09:26Z
   Vendor: Passion Pit
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1022/5854/0827/files/Mockup_0007_Passion-Pit-Tote.png?v=1778791414
   Price: $18.75 USD
 - [Sticker Pack](https://passionpit.merchmadeeasy.com/products/sticker-pack): Set of 5 stickers
-  Updated: 2026-11-20T06:00:17Z
+  Updated: 2026-11-28T08:43:26Z
   Vendor: Passion Pit
   Product Type: Stickers
   Availability: Available
@@ -244,34 +244,34 @@ Unisex
 ## Collections
 
 - [Home page](https://passionpit.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-20T06:00:16Z
+  Updated: 2026-11-29T12:30:27Z
   Total Products: 10
 - [Apparel](https://passionpit.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-20T06:00:17Z
+  Updated: 2026-11-30T12:27:56Z
   Total Products: 9
 - [Accessories](https://passionpit.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-20T06:00:18Z
+  Updated: 2026-11-29T12:30:27Z
   Total Products: 5
 - [Music](https://passionpit.merchmadeeasy.com/collections/music)
-  Updated: 2026-11-16T12:20:12Z
+  Updated: 2026-11-23T12:33:21Z
   Total Products: 2
 - [Pretty Penny Tour](https://passionpit.merchmadeeasy.com/collections/tour)
-  Updated: 2026-11-20T06:00:18Z
+  Updated: 2026-11-30T12:27:56Z
   Total Products: 6
 - [Hats](https://passionpit.merchmadeeasy.com/collections/hats)
   Updated: 2026-09-21T17:41:03Z
   Total Products: 0
 - [All](https://passionpit.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-20T06:00:18Z
+  Updated: 2026-11-30T12:27:56Z
   Total Products: 15
 - [T-Shirts](https://passionpit.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-11-20T06:00:17Z
+  Updated: 2026-11-30T12:27:56Z
   Total Products: 7
 - [Black Friday ](https://passionpit.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-11-20T06:00:18Z
+  Updated: 2026-11-30T12:27:56Z
   Total Products: 13
 - [EG All Products - DO NOT EDIT](https://passionpit.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-11-20T06:00:18Z
+  Updated: 2026-11-30T12:27:56Z
   Total Products: 16
 
 ## Store Pages
