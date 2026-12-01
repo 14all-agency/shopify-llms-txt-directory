@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-04-21T18:24:19Z
 - Contact Email: Jewelryluxeus@gmail.com
-- Updated At: 2026-11-23T00:28:16.821Z
+- Updated At: 2026-12-01T00:28:20.376Z
 
 ## Products
 
@@ -2521,7 +2521,7 @@
   Updated: 2026-11-10T06:51:07Z
   Total Products: 91
 - [Necklaces](https://jewelryluxeus.shop/collections/necklace): Shop personalized necklaces in sterling silver, gold, and rose gold. Memorial pendants, name necklaces, and custom engravings — meaningful jewelry for every moment.
-  Updated: 2026-11-22T18:57:16Z
+  Updated: 2026-11-27T12:31:12Z
   Total Products: 250
 - [Rings](https://jewelryluxeus.shop/collections/ring): Shop personalized and memorial rings in gold, silver, and platinum. Engravable bands, gemstone rings, and custom designs for every meaningful occasion.
   Updated: 2026-11-06T09:34:39Z
@@ -2530,8 +2530,8 @@
   Updated: 2026-11-22T18:57:11Z
   Total Products: 7
 - [Custom Gifts](https://jewelryluxeus.shop/collections/custom-gifts): Find the perfect personalized gift — engraved jewelry, memorial keepsakes, and custom pieces for birthdays, anniversaries, and remembrance. Ships ready to gift.
-  Updated: 2026-11-22T18:58:48Z
-  Total Products: 344
+  Updated: 2026-11-29T14:57:14Z
+  Total Products: 354
 - [Keychains](https://jewelryluxeus.shop/collections/keychains): Shop personalized engraved keychains — custom names, dates, and messages. Meaningful memorial keepsakes and unique gifts for every occasion.
   Updated: 2026-11-22T18:57:08Z
   Total Products: 17
@@ -2542,8 +2542,8 @@
   Updated: 2026-11-22T18:58:48Z
   Total Products: 10
 - [All Products](https://jewelryluxeus.shop/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront. - JewelryLuxeUS.Shop
-  Updated: 2026-11-22T20:37:57Z
-  Total Products: 1088
+  Updated: 2026-11-29T15:22:22Z
+  Total Products: 1096
 - [Candles](https://jewelryluxeus.shop/collections/candles): Shop hand-poured soy candles in calming and uplifting scents. Meaningful memorial gifts and luxury home accessories — perfect for gifting or personal comfort.
   Updated: 2026-11-10T06:50:51Z
   Total Products: 29
@@ -2551,8 +2551,8 @@
   Updated: 2026-11-22T18:57:11Z
   Total Products: 166
 - [Christmas](https://jewelryluxeus.shop/collections/seasonal-and-holiday): Shop personalized Christmas gifts — custom jewelry, memorial keepsakes, and engraved pieces. Meaningful holiday gifts for the people you love most.
-  Updated: 2026-11-21T21:11:05Z
-  Total Products: 374
+  Updated: 2026-11-29T15:22:52Z
+  Total Products: 385
 - [Bracelets](https://jewelryluxeus.shop/collections/bracelets): Shop personalized bracelets in sterling silver, gold, and rose gold. Memorial charm bracelets, engraved bangles, and custom designs for every occasion.
   Updated: 2026-11-22T18:57:14Z
   Total Products: 9
@@ -2560,8 +2560,8 @@
   Updated: 2026-11-22T18:57:05Z
   Total Products: 2
 - [Plates](https://jewelryluxeus.shop/collections/jewelry-dish): Wedding Plates, Christmas plates, Anniversary Plates
-  Updated: 2026-11-22T20:37:57Z
-  Total Products: 110
+  Updated: 2026-11-29T15:22:52Z
+  Total Products: 107
 - [Wedding & Anniversary Gifts](https://jewelryluxeus.shop/collections/wedding-anniversary): Discover the epitome of elegance and timeless romance with our exclusive Wedding and Anniversary Collection. Meticulously curated to celebrate the most cherished milestones, this collection embodies sophistication and grace, offering a stunning array of pieces designed to commemorate love's most beautiful moments. Our Wedding Collection features an exquisite selection of bridal jewelry, including luminous diamond necklaces, delicately crafted earrings, and statement bracelets that perfectly complement the radiance of a bride's special day. Each piece is thoughtfully designed to capture the essence of true love, ensuring that every bride feels extraordinary as she walks down the aisle. Our collection also offers a range of elegant accessories for the groom, from classic cufflinks to sophisticated tie clips, each piece crafted to add a touch of refinement to his wedding attire. Celebrate enduring love with our Anniversary Collection, where every piece tells a story of commitment and devotion. From intricately designed rings symbolizing everlasting bonds to elegant pendants and bracelets that mark years of cherished memories, this collection is a testament to love that grows stronger with each passing year. Choose from an array of precious metals and gemstones, each expertly crafted to honor the unique journey of every couple. Whether you are planning a wedding or celebrating an anniversary, our collection offers timeless pieces that will be treasured for a lifetime. Embrace the beauty of love with our Wedding and Anniversary Collection, where every piece is a testament to the elegance and enduring nature of true romance. - JewelryLuxeUS.Shop
   Updated: 2026-11-22T18:57:05Z
   Total Products: 76
@@ -2572,23 +2572,23 @@
   Updated: 2026-11-21T12:24:02Z
   Total Products: 120
 - [Home Decor](https://jewelryluxeus.shop/collections/home-decor)
-  Updated: 2026-11-22T18:57:04Z
-  Total Products: 228
+  Updated: 2026-11-24T11:20:01Z
+  Total Products: 226
 - [Kitchen](https://jewelryluxeus.shop/collections/kitchen)
-  Updated: 2026-11-22T20:37:57Z
-  Total Products: 433
+  Updated: 2026-11-29T15:22:52Z
+  Total Products: 431
 - [Wall Art](https://jewelryluxeus.shop/collections/wall-art)
   Updated: 2026-11-10T06:49:53Z
   Total Products: 107
 - [Jewelry](https://jewelryluxeus.shop/collections/jewelry)
-  Updated: 2026-11-22T18:57:16Z
+  Updated: 2026-11-27T12:31:12Z
   Total Products: 291
 - [Napkins, Towels, Table Runners](https://jewelryluxeus.shop/collections/napkins)
   Updated: 2026-11-10T06:51:11Z
   Total Products: 90
 - [Seasonal & Holidays](https://jewelryluxeus.shop/collections/seasonal-holidays)
-  Updated: 2026-11-22T18:57:04Z
-  Total Products: 447
+  Updated: 2026-11-29T15:22:52Z
+  Total Products: 458
 - [Ornaments](https://jewelryluxeus.shop/collections/ornaments)
   Updated: 2026-11-13T09:45:22Z
   Total Products: 47
