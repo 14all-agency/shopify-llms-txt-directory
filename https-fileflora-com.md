@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-10-15T18:04:26Z
 - Contact Email: nitin.sharma1171998@gmail.com
-- Updated At: 2026-11-24T00:54:12.247Z
+- Updated At: 2026-12-01T01:04:11.239Z
 
 ## Products
 
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0811/1000/8030/files/01_flutter_870_bundle.jpg?v=1793012794
   Price: ₹299.00 INR
 - [STL 3D Models Mega Bundle – ₹199 | FileFlora](https://fileflora.com/products/80m-stl-3d-models-mega-bundle-digital-3d-printing-files): Explore STL design collections for 3D printing: planters, flexi dragons, lamps, masks, vases and organizers. Digital access guide from FileFlora. ₹199.
-  Updated: 2026-11-22T04:14:25Z
+  Updated: 2026-11-24T19:29:55Z
   Vendor: File Flora
   Product Type: Digital STL Files
   Availability: Available
@@ -145,7 +145,7 @@
 ## Collections
 
 - [Home page](https://fileflora.com/collections/frontpage)
-  Updated: 2026-11-22T12:23:23Z
+  Updated: 2026-11-25T12:26:45Z
   Total Products: 10
 - [Automation Templates](https://fileflora.com/collections/automation-templates): Discover n8n automation workflow resources for email, webhooks, APIs and business tools. Explore digital templates and integration ideas.
   Updated: 2026-10-20T18:05:24Z
@@ -166,7 +166,7 @@
   Updated: 2026-10-20T18:05:24Z
   Total Products: 1
 - [All Products](https://fileflora.com/collections/all-products): Shop all Fileflora digital products: Canva designs, AI prompts, MP4 video clips, n8n workflow templates, printable worksheets and eBooks.
-  Updated: 2026-11-22T12:23:23Z
+  Updated: 2026-11-25T12:26:45Z
   Total Products: 21
 - [Education](https://fileflora.com/collections/education)
   Updated: 2026-11-14T10:14:19Z
@@ -226,6 +226,15 @@
     Author: Fileflora Editorial Team
   - [Top Canva Templates for Custom Social Media Posts](https://fileflora.com/blogs/guides/top-canva-templates-for-custom-social-media-posts): Top Canva Templates for Custom Social Media Posts
     Updated: 2026-11-23T00:41:08Z
+    Author: Fileflora Editorial Team
+  - [Harness AI Image Prompts for Creative Projects](https://fileflora.com/blogs/guides/harness-ai-image-prompts-for-creative-projects): Harness AI Image Prompts for Creative Projects
+    Updated: 2026-11-25T00:27:11Z
+    Author: Fileflora Editorial Team
+  - [Customize Short-Form Videos to Boost Engagement](https://fileflora.com/blogs/guides/customize-short-form-videos-to-boost-engagement): Customize Short-Form Videos to Boost Engagement
+    Updated: 2026-11-27T00:22:47Z
+    Author: Fileflora Editorial Team
+  - [How Effective AI Video Prompts Enhance Campaigns](https://fileflora.com/blogs/guides/how-effective-ai-video-prompts-enhance-campaigns): How Effective AI Video Prompts Enhance Campaigns
+    Updated: 2026-11-30T00:40:54Z
     Author: Fileflora Editorial Team
 
 ## Store Pages
