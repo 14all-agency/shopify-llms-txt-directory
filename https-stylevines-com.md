@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-09-03T23:30:58Z
 - Contact Email: stylevinesfashion@gmail.com
-- Updated At: 2026-11-23T01:04:15.795Z
+- Updated At: 2026-12-01T01:11:19.419Z
 
 ## Products
 
@@ -3637,25 +3637,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/7076/8064/files/plaid-pattern-gloves-style-vines-iTq.jpg?v=1794343066
   Price: $14.00 USD
-- [Plaid Pattern Gloves Style Vines](https://stylevines.com/products/wh2hda-tt8432-id-wh2249963): Style Vines
-  Updated: 2026-11-11T16:04:50Z
-  Vendor: Style Vines
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0779/7076/8064/files/plaid-pattern-gloves-style-vines-oRI.jpg?v=1794338732
-  - [Black](https://stylevines.com/products/wh2hda-tt8432-id-wh2249963?variant=48966894715072)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0779/7076/8064/files/plaid-pattern-gloves-style-vines-oRI.jpg?v=1794338732
-    Price: $14.00 USD
-  - [Green](https://stylevines.com/products/wh2hda-tt8432-id-wh2249963?variant=48966894747840)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0779/7076/8064/files/plaid-pattern-gloves-style-vines-T8P.jpg?v=1794338732
-    Price: $14.00 USD
-  - [Red](https://stylevines.com/products/wh2hda-tt8432-id-wh2249963?variant=48966894780608)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0779/7076/8064/files/plaid-pattern-gloves-style-vines-TDm.jpg?v=1794338865
-    Price: $14.00 USD
-[List Continued](https://stylevines.com/a/llms-agent/llms.txt?shop=hgz5r7-z1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzI2OTU2NzM2NzA0LCJsYXN0X3ZhbHVlIjoiODcyNjk1NjczNjcwNCJ9)
+[List Continued](https://stylevines.com/a/llms-agent/llms.txt?shop=hgz5r7-z1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzI2OTU2NjM4NDAwLCJsYXN0X3ZhbHVlIjoiODcyNjk1NjYzODQwMCJ9)
 
 ## Collections
 
@@ -3839,6 +3821,18 @@
     Author: Style Vines
   - [How to Mix and Match Patterns Like a Pro](https://stylevines.com/blogs/news/how-to-mix-and-match-patterns-like-a-pro): How to Mix and Match Patterns Like a Pro
     Updated: 2026-11-21T09:00:39Z
+    Author: Style Vines
+  - [An In-Depth Look at the Latest Fashion Innovations and Their Impact](https://stylevines.com/blogs/news/an-in-depth-look-at-the-latest-fashion-innovations-and-their-impact): An In-Depth Look at the Latest Fashion Innovations and Their Impact
+    Updated: 2026-11-23T09:01:26Z
+    Author: Style Vines
+  - [From Casual to Formal Mastering Style Transitions](https://stylevines.com/blogs/news/from-casual-to-formal-mastering-style-transitions): From Casual to Formal Mastering Style Transitions
+    Updated: 2026-11-25T09:01:19Z
+    Author: Style Vines
+  - [How to Choose Accessories That Enhance Your Outfit](https://stylevines.com/blogs/news/how-to-choose-accessories-that-enhance-your-outfit): How to Choose Accessories That Enhance Your Outfit
+    Updated: 2026-11-28T09:00:36Z
+    Author: Style Vines
+  - [Fashion FAQs What You Need to Know About Color Coordination](https://stylevines.com/blogs/news/fashion-faqs-what-you-need-to-know-about-color-coordination): Fashion FAQs What You Need to Know About Color Coordination
+    Updated: 2026-11-30T09:01:20Z
     Author: Style Vines
 
 ## Store Pages
