@@ -6,7 +6,7 @@
 - Timezone: Asia/Tokyo
 - Created At: 2022-09-30T02:43:56Z
 - Contact Email: help@drplus-usa.com
-- Updated At: 2026-11-24T00:37:00.398Z
+- Updated At: 2026-12-01T00:39:50.900Z
 
 ## Products
 
@@ -286,6 +286,9 @@
     Author: Dr.Plus Formula
   - [サプリメントの選び方|栄養補助食品を無理なく続けるための基本と見直しのコツ](https://drplus-japan.com/blogs/ブログ/栄養補助の基本と選び方-目的別に迷わないコツ)
     Updated: 2026-11-15T00:00:03Z
+    Author: Dr.Plus Formula
+  - [カムカムパウダーとは？選び方と毎日の取り入れ方をやさしく解説](https://drplus-japan.com/blogs/ブログ/カムカムパウダーの効能と得られる嬉しい変化)
+    Updated: 2026-11-25T23:49:40Z
     Author: Dr.Plus Formula
 
 ## Store Pages
