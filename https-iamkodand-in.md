@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-01-04T18:48:03Z
 - Contact Email: kunwarjadaorganics@gmail.com
-- Updated At: 2026-11-23T00:22:42.396Z
+- Updated At: 2026-12-01T00:23:07.570Z
 
 # Kodand Honey
 
@@ -100,7 +100,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/WhatsApp_Image_2026-10-08_at_11.35.43_2.jpg?v=1791530941
     Price: ₹275.00 INR
 - [HONEY - KODAND Wild Forest Honey 1 kg | Pure & Raw](https://iamkodand.in/products/wild-forest-honey-1kg-pure-raw-honey-with-strong-immunity-benefits-kodand): Indulge in KODAND Wild Forest Honey, a 100% pure multifloral honey packed with natural sweetness and health benefits. Perfect for wellness and culinary uses.
-  Updated: 2026-11-10T06:25:06Z
+  Updated: 2026-11-26T10:09:36Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Wild Forest Honey
   Availability: Available
@@ -219,7 +219,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
   Updated: 2026-09-29T09:00:29Z
   Total Products: 0
 - [Best seller](https://iamkodand.in/collections/best-seller): - KODAND® | Pure. Natural. Ethical. All Rights Reserved.
-  Updated: 2026-11-10T06:04:52Z
+  Updated: 2026-11-26T12:26:41Z
   Total Products: 9
 
 ## Blogs
@@ -589,6 +589,14 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Updated: 2026-11-18T12:02:13Z
     Author: Kodand Honey Team
     Tags: health benefits, honey, honey benefits, indian cuisine, indian honey, jamun, jamun honey, kodand honey, natural honey, natural sweetener benefits, pure honey, raw honey, recipes, showcasing festive delights
+  - [Facts You Need to Know About Jamun Honey Benefits](https://iamkodand.in/blogs/news/facts-you-need-to-know-about-jamun-honey-benefits): Facts You Need to Know About Jamun Honey Benefits
+    Updated: 2026-11-24T12:00:36Z
+    Author: Kodand Honey Team
+    Tags: benefits, health benefits, honey, honey benefits, immune booster, indian honey, jamun, jamun honey, jamun honey uses, kodand honey, natural honey, natural sweetener, nutritional value of jamun honey, pure honey, raw honey
+  - [Natural and Raw Honey: A Comprehensive Buying Guide](https://iamkodand.in/blogs/news/natural-and-raw-honey-a-comprehensive-buying-guide): Natural and Raw Honey: A Comprehensive Buying Guide
+    Updated: 2026-11-25T12:02:27Z
+    Author: Kodand Honey Team
+    Tags: benefits, buying guide for honey, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, jamun honey uses, kodand honey, natural honey, natural sweetener, pure honey, raw honey
 - [Benefits of Raw Honey – Why KODAND Raw Honey is a Daily Superfood](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood)
   - [Honey: Your Complete Guide to Pure, Raw & Natural Honey](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood/honey-the-ultimate-guide-to-pure-raw-natural-honey-benefits-uses-buying-guide): Honey: Your Complete Guide to Pure, Raw & Natural Honey
     Updated: 2026-08-19T11:23:29Z
