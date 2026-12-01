@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-09T00:13:32Z
 - Contact Email: pdfdepository.shopify@gmail.com
-- Updated At: 2026-11-24T00:22:24.969Z
+- Updated At: 2026-12-01T00:25:14.003Z
 
 ## Products
 
@@ -531,6 +531,18 @@
     Updated: 2026-11-23T00:52:16Z
     Author: PDF Depository
     Tags: budgeting, budgeting & finance, career strategies, financial wellness, growth, improve mental health, money, parenting & family, personal development, relationships, self-help tools, well-being, what are career growth strategies, what is the difference between health an
+  - [What Is the Difference Between Health and Wellness in Budgeting Approaches?](https://www.pdfdepository.com/blogs/news/what-is-the-difference-between-health-and-wellness-in-budgeting-approaches): What Is the Difference Between Health and Wellness in Budgeting Approaches?
+    Updated: 2026-11-25T01:02:26Z
+    Author: PDF Depository
+    Tags: approaches to budgeting, budgeting, budgeting & finance, financial well-being, health, health and wellness budgeting, money, parenting & family, personal finance strategies, relationships, self-help tips, wellness, what are career growth strategies, what is the difference between health an
+  - [How to Develop Relationship Trust with Money Management Skills](https://www.pdfdepository.com/blogs/news/how-to-develop-relationship-trust-with-money-management-skills): How to Develop Relationship Trust with Money Management Skills
+    Updated: 2026-11-27T00:47:53Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, develop budgeting skills, financial literacy tips, money, money management, parenting & family, personal finance, relationship goals, relationships, skills, trust, what are career growth strategies, what is the difference between health an
+  - [Educate Yourself on Budget and Finance for Family Prosperity and Harmony](https://www.pdfdepository.com/blogs/news/educate-yourself-on-budget-and-finance-for-family-prosperity-and-harmony): Educate Yourself on Budget and Finance for Family Prosperity and Harmony
+    Updated: 2026-11-30T00:51:26Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, effective budgeting strategies, family budgeting, finance, financial prosperity for families, money, parenting & family, personal finance, relationships, self-help tips, well-being, what are career growth strategies, what is the difference between health an
 
 ## Store Pages
 
