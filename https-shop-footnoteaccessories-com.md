@@ -12,7 +12,7 @@ The storefront is available at two mirrored domains: footnoteaccessories.co (pri
 - Timezone: America/New_York
 - Created At: 2025-01-03T03:41:48Z
 - Contact Email: Service@futuragear.com
-- Updated At: 2026-11-24T00:35:02.648Z
+- Updated At: 2026-12-01T00:39:15.334Z
 
 ## Collections
 
