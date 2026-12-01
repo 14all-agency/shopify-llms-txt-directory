@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-11-16T02:56:27Z
 - Contact Email: support@peamactees.com
-- Updated At: 2026-11-23T00:46:09.853Z
+- Updated At: 2026-12-01T00:50:41.881Z
 
 PeaMacTees is a Canadian online apparel brand offering fun, expressive, and giftable graphic t-shirts and accessories. Our collections focus on hobbies, lifestyle passions, and feel-good self-expression, including pickleball, pets, positivity themes, and playful personality statements.
 
@@ -333,7 +333,7 @@ The official website is https://www.peamactees.com
   Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Stainless-Steel-Dinking-Diva-Pickleball-Hydration-Bottle-20oz-Sports-Bottle-img5-PeaMacTees.jpg?v=1788296295
   Price: $30.00 USD
 - [Pickleball Christmas Ornaments | Decorative Gingerbread Style | 4 Festive Holiday Decor Shapes | Gift for Pickler Friends & Family](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style): Playful holiday cheer, pickleball style. These gingerbread-inspired ornaments bring joy to any tree.
-  Updated: 2026-11-22T18:53:36Z
+  Updated: 2026-11-25T14:27:01Z
   Vendor: PeaMac Pickleball
   Product Type: Home Decor
   Availability: Available
@@ -341,51 +341,51 @@ The official website is https://www.peamactees.com
   - [Circle / 1 pc / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493173102)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img2-PeaMacTees.jpg?v=1788300848
-    Price: $17.00 USD
+    Price: $22.00 USD
   - [Circle / 3 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493205870)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img3-PeaMacTees.jpg?v=1788300848
-    Price: $51.00 USD
+    Price: $38.00 USD
   - [Circle / 5 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493238638)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img4-PeaMacTees.jpg?v=1788300849
-    Price: $85.00 USD
+    Price: $53.00 USD
   - [Heart / 1 pc / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493271406)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img5-PeaMacTees.jpg?v=1788300849
-    Price: $17.00 USD
+    Price: $22.00 USD
   - [Heart / 3 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493304174)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img6-PeaMacTees.jpg?v=1788300849
-    Price: $51.00 USD
+    Price: $38.00 USD
   - [Heart / 5 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493336942)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img7-PeaMacTees.jpg?v=1788300849
-    Price: $85.00 USD
+    Price: $53.00 USD
   - [Star / 1 pc / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493369710)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img1-PeaMacTees.jpg?v=1788300848
-    Price: $17.00 USD
+    Price: $22.00 USD
   - [Star / 3 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493402478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img8-PeaMacTees.jpg?v=1788300849
-    Price: $51.00 USD
+    Price: $38.00 USD
   - [Star / 5 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493435246)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img9-PeaMacTees.jpg?v=1788300849
-    Price: $85.00 USD
+    Price: $53.00 USD
   - [Snowflake / 1 pc / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493468014)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img10-PeaMacTees.jpg?v=1788300849
-    Price: $17.00 USD
+    Price: $22.00 USD
   - [Snowflake / 3 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493500782)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img11-PeaMacTees.jpg?v=1788300849
-    Price: $51.00 USD
+    Price: $38.00 USD
   - [Snowflake / 5 pcs / One size](https://peamactees.com/products/pickleball-christmas-ornaments-decorative-gingerbread-style?variant=53972493533550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Christmas-Ornaments-Decorative-Gingerbread-Style-4-Festive-Holiday-Decor-Shapes-img12-PeaMacTees.jpg?v=1788300849
-    Price: $85.00 USD
+    Price: $53.00 USD
 - [Dinking Diva Pickleball Mug — Pink Filigree Ceramic Coffee Cup | 11oz & 15oz](https://peamactees.com/products/dinking-diva-pickleball-mug-pink-filigree-ceramic-coffee-cup-11oz-15oz): Dinking Diva pickleball mug with pink filigree on glossy white ceramic. 11 or 15 oz, microwave and dishwasher safe. A morning-coffee gift from $17.
   Updated: 2026-11-11T23:41:17Z
   Vendor: PeaMac Pickleball
@@ -2379,8 +2379,8 @@ The official website is https://www.peamactees.com
   Updated: 2026-10-27T19:52:50Z
   Total Products: 8
 - [Dink the Halls](https://peamactees.com/collections/dink-the-halls): Dink the Halls - Holiday Gifts for Players Shop pickleball Christmas ornaments & holiday gifts — festive ornaments, HO Ho Ho short and long sleeve tees. Unique pickleball gifts for players.
-  Updated: 2026-11-20T03:00:45Z
-  Total Products: 3
+  Updated: 2026-11-25T03:14:06Z
+  Total Products: 4
 - [Pickler Funny Definition Collection](https://peamactees.com/collections/picklers): Shop the Pickler Funny Definition collection — witty His & Hers pickleball tees, mugs & tote bags. A top funny pickleball gift for devoted players and couples.
   Updated: 2026-10-27T19:52:50Z
   Total Products: 6
@@ -2400,8 +2400,8 @@ The official website is https://www.peamactees.com
   Updated: 2026-05-29T04:03:24Z
   Total Products: 0
 - [Recommended products (Seguno)](https://peamactees.com/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-11-22T20:21:41Z
-  Total Products: 111
+  Updated: 2026-11-27T05:09:38Z
+  Total Products: 114
 - [Youth Graphic Tees](https://peamactees.com/collections/youth): Shop pickleball t-shirts for kids — soft, breathable youth tees with bold pickleball graphics for boys and girls. Perfect for play, tournaments & pickleball gifts.
   Updated: 2026-11-16T18:05:13Z
   Total Products: 5
@@ -2421,26 +2421,26 @@ The official website is https://www.peamactees.com
   Updated: 2026-11-11T23:30:02Z
   Total Products: 3
 - [Accessories](https://peamactees.com/collections/accessories): Shop pickleball accessories including tote bags, hats, mugs, phone cases & home decor. Bold original designs for players who live the pickleball lifestyle.
-  Updated: 2026-11-11T23:39:55Z
-  Total Products: 54
+  Updated: 2026-11-25T03:14:06Z
+  Total Products: 55
 - [Funny Pickleball Tees & Accessories](https://peamactees.com/collections/funny-pickleball-tees): Shop funny pickleball t-shirts with clever sayings and original designs. Soft, comfortable tees perfect for players and as pickleball gifts for any occasion.
-  Updated: 2026-11-15T12:17:26Z
-  Total Products: 9
+  Updated: 2026-11-23T18:47:54Z
+  Total Products: 10
 - [Graphic Lifestyle Tees & Accessories](https://peamactees.com/collections/graphic-lifestyle-tees): Shop original pickleball graphic tees for players who live the game on and off the court. Bold designs, premium soft cotton, relaxed fit. Ships across Canada & the US.
-  Updated: 2026-11-11T19:20:59Z
-  Total Products: 28
+  Updated: 2026-11-23T18:47:54Z
+  Total Products: 29
 - [LOVE Pickleball Shirts, Tote Bags, Mugs & Pride Apparel | PeaMac Tees](https://peamactees.com/collections/love-collection): Celebrate the spirit of pickleball with LOVE-inspired shirts, tote bags, and LGBTQ2+ apparel. Unique pickleball gifts and stylish court-ready designs for players across Canada and the USA.
   Updated: 2026-11-11T20:11:27Z
   Total Products: 10
 - [Pickleball Gifts](https://peamactees.com/collections/pickleball-gifts): Find the perfect pickleball gift — premium tees, hats, mugs, tote bags, and accessories for every player on your list.
-  Updated: 2026-11-11T23:49:16Z
-  Total Products: 68
+  Updated: 2026-11-25T03:14:06Z
+  Total Products: 69
 - [New Arrivals](https://peamactees.com/collections/new-arrivals): Fresh off the court. PeaMac Tees' newest designs — check back often as new pickleball apparel drops regularly.
-  Updated: 2026-11-22T20:21:41Z
-  Total Products: 108
+  Updated: 2026-11-27T05:09:38Z
+  Total Products: 111
 - [T-Shirts](https://peamactees.com/collections/t-shirts): Shop premium pickleball tees for men, women, and kids. Bold graphics, soft fabrics, and styles made for players who love the game.
-  Updated: 2026-11-22T20:21:41Z
-  Total Products: 44
+  Updated: 2026-11-23T18:48:25Z
+  Total Products: 45
 - [Matrix Collection](https://peamactees.com/collections/matrix-collection)
   Updated: 2026-11-11T23:39:55Z
   Total Products: 22
@@ -2450,14 +2450,14 @@ The official website is https://www.peamactees.com
 - [Dinking Diva](https://peamactees.com/collections/dinking-diva)
   Updated: 2026-10-27T19:52:51Z
   Total Products: 8
-- [Best Pickleball Outfits for Summer](https://peamactees.com/collections/best-pickleball-outfits-for-summer): Find summer pickleball outfits with court-to-café style at PeaMac Tees. Explore women's and men's pickleball tees for sunny court days and post-game catch-ups.
-  Updated: 2026-11-21T05:33:20Z
+- [Best Pickleball Outfits for Summer](https://peamactees.com/collections/best-pickleball-outfits-for-summer): Find summer pickleball outfits with court-to-café style at PeaMac Tees. Shop women's and men's pickleball tees for sunny court days and relaxed post-game plans.
+  Updated: 2026-11-24T16:35:43Z
   Total Products: 12
 - [Southampton Ontario Canada](https://peamactees.com/collections/southampton-ontario-canada): A classic take on Southampton, a vintage graphic that showcases the Chantry Island Lighthouse and keeper’s cottage surrounded by Lake Huron, sandy shoreline and windswept dunes.
   Updated: 2026-11-20T12:18:18Z
   Total Products: 10
 - [Christmas & Holiday Collection](https://peamactees.com/collections/christmas-holiday-collection): Bring a little pickleball spirit to the most wonderful time of the year! 🎄 Our Christmas Collection combines festive fun with a touch of court-inspired creativity, making it easy to share your love of pickleball throughout the holiday season. Discover four beautifully designed Christmas ornaments, each bringing its own festive personality to your tree, along with our playful HO HO HO Christmas shirts, available in both short and long sleeves. Whether you're decorating your home, looking for a thoughtful gift for your favourite pickleball partner, or adding a little holiday humour to your wardrobe, there's something here to make the season extra special. Because Christmas is even better when there's a little pickleball in it! Perfect for pickleball players, holiday gift-giving, and anyone who believes that Christmas and a little court time make a wonderful combination.
-  Updated: 2026-11-11T02:21:11Z
+  Updated: 2026-11-25T03:14:06Z
   Total Products: 3
 
 ## Blogs
