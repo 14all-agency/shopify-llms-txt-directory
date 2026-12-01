@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2023-09-19T18:40:40Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-24T00:25:04.997Z
+- Updated At: 2026-12-01T00:34:48.666Z
 
 ## Products
 
 - [AM I DREAMING? TEE](https://store.wesghost.com/products/am-i-dreaming-tee): do I want her? or do I just want love instead? 100% heavyweight cotton t-shirt in crystal black
-  Updated: 2026-11-14T05:00:15Z
+  Updated: 2026-11-27T19:36:26Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -29,10 +29,10 @@
     Availability: Not Available
     Price: $40.00 USD
   - [2XL](https://store.wesghost.com/products/am-i-dreaming-tee?variant=50178055995688)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
 - [SUMMER 2025 TOUR TEE](https://store.wesghost.com/products/summer-2025-tour-tee): 100% heavyweight US cotton t-shirt in black
-  Updated: 2026-10-09T09:39:05Z
+  Updated: 2026-11-30T18:22:06Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -53,14 +53,14 @@
     Availability: Not Available
     Price: $40.00 USD
 - [WESGHOST COLLECTIVE PATCH](https://store.wesghost.com/products/wesghost-collective-patch): Woven patch
-  Updated: 2026-11-20T16:05:20Z
+  Updated: 2026-11-28T20:29:35Z
   Vendor: WesGhost
   Product Type: Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESG_Collective_Patch.png?v=1764020764
   Price: $10.00 USD
 - [NAILS TEE](https://store.wesghost.com/products/nails-tee): 100% heavyweight US cotton t-shirt in black
-  Updated: 2026-11-23T18:19:32Z
+  Updated: 2026-11-27T19:02:55Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -81,35 +81,14 @@
     Availability: Available
     Price: $40.00 USD
 - [BULLET BALACLAVA](https://store.wesghost.com/products/bullet-balaclava): 100% acrylic braided knit balaclava in red
-  Updated: 2026-11-23T23:21:14Z
+  Updated: 2026-11-30T18:22:16Z
   Vendor: WesGhost
   Product Type: Mask
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESGRedMask.png?v=1776892934
   Price: $45.00 USD
-- [REDGHOST TOUR TEE](https://store.wesghost.com/products/redghost-tour-tee): 100% heavyweight US cotton t-shirt in black
-  Updated: 2026-11-23T00:47:56Z
-  Vendor: WesGhost
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESGRedGhostTourTee.png?v=1789157651
-  - [S](https://store.wesghost.com/products/redghost-tour-tee?variant=52372271399208)
-    Availability: Available
-    Price: $40.00 USD
-  - [M](https://store.wesghost.com/products/redghost-tour-tee?variant=52372271431976)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [L](https://store.wesghost.com/products/redghost-tour-tee?variant=52372271464744)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [XL](https://store.wesghost.com/products/redghost-tour-tee?variant=52372271497512)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [2XL](https://store.wesghost.com/products/redghost-tour-tee?variant=52372271530280)
-    Availability: Not Available
-    Price: $40.00 USD
 - [SOUL SCARS TEE](https://store.wesghost.com/products/soul-scars-tee): 100% heavyweight US cotton t-shirt in black
-  Updated: 2026-11-20T19:31:35Z
+  Updated: 2026-11-29T11:52:45Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -130,19 +109,19 @@
     Availability: Available
     Price: $40.00 USD
 - [GRAVEYARD TEE](https://store.wesghost.com/products/graveyard-tee): 100% heavyweight ringspun cotton t-shirt in mineral wash grey
-  Updated: 2026-11-23T21:16:55Z
+  Updated: 2026-11-29T19:51:55Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESGGraveyardTee.png?v=1789157651
   - [S](https://store.wesghost.com/products/graveyard-tee?variant=52381284991272)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [M](https://store.wesghost.com/products/graveyard-tee?variant=52381285024040)
     Availability: Available
     Price: $40.00 USD
   - [L](https://store.wesghost.com/products/graveyard-tee?variant=52381285056808)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [XL](https://store.wesghost.com/products/graveyard-tee?variant=52381285089576)
     Availability: Not Available
@@ -164,13 +143,13 @@
   Updated: 2026-04-14T21:03:14Z
   Total Products: 4
 - [Apparel](https://store.wesghost.com/collections/apparel)
-  Updated: 2026-11-23T12:12:38Z
+  Updated: 2026-11-30T15:39:13Z
   Total Products: 21
 - [Accessories](https://store.wesghost.com/collections/accessories)
-  Updated: 2026-11-23T12:12:38Z
+  Updated: 2026-11-29T12:16:19Z
   Total Products: 21
 - [All](https://store.wesghost.com/collections/all)
-  Updated: 2026-11-23T12:12:38Z
+  Updated: 2026-11-30T15:39:13Z
   Total Products: 48
 - [Don't Worry, I'll Be Fine Tour Merch](https://store.wesghost.com/collections/dont-worry-ill-be-fine-tour-merch)
   Updated: 2026-06-06T15:51:41Z
@@ -182,10 +161,10 @@
   Updated: 2024-09-30T15:06:24Z
   Total Products: 0
 - [ROT](https://store.wesghost.com/collections/rot)
-  Updated: 2026-11-18T12:12:53Z
+  Updated: 2026-11-30T15:39:13Z
   Total Products: 4
 - [Am I Dreaming? Collection](https://store.wesghost.com/collections/am-i-dreaming-collection)
-  Updated: 2026-11-21T12:14:32Z
+  Updated: 2026-11-29T12:16:19Z
   Total Products: 7
 - [2025 Tour](https://store.wesghost.com/collections/2025-tour)
   Updated: 2026-11-23T12:12:38Z
@@ -194,13 +173,13 @@
   Updated: 2026-10-14T11:16:26Z
   Total Products: 4
 - [2026 Tour](https://store.wesghost.com/collections/2026-tour)
-  Updated: 2026-11-23T12:12:38Z
+  Updated: 2026-11-30T12:16:20Z
   Total Products: 13
 - [GHOSTCORE.](https://store.wesghost.com/collections/ghostcore)
-  Updated: 2026-11-20T12:14:04Z
+  Updated: 2026-11-29T12:16:19Z
   Total Products: 9
 - [If It's Not Forever Tour Merch](https://store.wesghost.com/collections/if-its-not-forever-tour-merch)
-  Updated: 2026-11-23T12:12:38Z
+  Updated: 2026-11-30T12:16:20Z
   Total Products: 8
 
 ## Store Pages
