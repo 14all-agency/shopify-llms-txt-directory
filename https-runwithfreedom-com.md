@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2025-10-08T13:44:36Z
 - Contact Email: runwithfreedom1@gmail.com
-- Updated At: 2026-11-23T00:46:58.879Z
+- Updated At: 2026-12-01T00:51:09.869Z
 
 ## Products
 
 - [Challenger Running Hydration Vest + 500ml Flask | Run With Freedom®](https://runwithfreedom.com/products/challenger-running-vest): Running Vest with Water Bottle – Lightweight, Breathable Designed Reflective Hydration Vest with Pockets. 2-year guarantee. Perfect for UK marathon training.
-  Updated: 2026-11-22T21:43:12Z
+  Updated: 2026-11-29T22:07:53Z
   Vendor: Run With Freedom
   Product Type: Running Vest
   Availability: Available
@@ -51,7 +51,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Run_With_Freedom_Digital_Gift_Card_60_e59d67e1-3c02-4c0c-b6d7-fcfd62e0a9c7.png?v=1789039511
     Price: £60.00 GBP
 - [Enertor Running Insoles | Shock Absorbing PX1 | Run With Freedom](https://runwithfreedom.com/products/running-insoles): Protect your joints and boost energy return with Enertor Running Insoles. Powered by PX1 technology to absorb impact and reduce injury risk. Shop now!
-  Updated: 2026-11-22T23:30:57Z
+  Updated: 2026-11-30T23:50:26Z
   Vendor: ENERTOR®
   Product Type: Insoles
   Availability: Available
@@ -373,7 +373,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/MeltedSmlleyPurple-145893.jpg?v=1789039865
     Price: £13.99 GBP
 - [Girl Power](https://runwithfreedom.com/products/girl-power): Girl Power Who Run The World?! Girls. Multiple colourways are now available! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-03T13:51:05Z
+  Updated: 2026-11-27T10:14:27Z
   Vendor: HEXXEE
   Product Type: Girl Power Socks
   Availability: Available
@@ -675,7 +675,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/GreyHaze-244852.jpg?v=1789040012
     Price: £13.99 GBP
 - ['Send It' Socks](https://runwithfreedom.com/products/send-it-socks): Send It Socks We gave them an update with some wild pop art and FRESH WHITE SEND IT socks! Check out the matching headband! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-03T13:50:38Z
+  Updated: 2026-11-25T15:39:23Z
   Vendor: HEXXEE
   Product Type: Send It Socks
   Availability: Available
@@ -1393,7 +1393,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Skulls-801728.jpg?v=1789040484
     Price: £13.99 GBP
 - [Leopard Print](https://runwithfreedom.com/products/leopard-print): Leopard Print A pattern for those who really like to catch the eye. We've adapted and tweaked the print to make it our own and added some FUNKY colourways to go with it. - You can now buy a matching headband in our original leopard print here. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-03T13:51:03Z
+  Updated: 2026-11-25T15:40:19Z
   Vendor: HEXXEE
   Product Type: Leopard Print Socks
   Availability: Available
@@ -1611,7 +1611,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Fresh Prince](https://runwithfreedom.com/products/fresh-prince): Fresh Prince Born and raised in these funky socks. Check out the matching headband! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:41Z
+  Updated: 2026-11-25T15:36:45Z
   Vendor: HEXXEE
   Product Type: Fresh Prince
   Availability: Available
@@ -1665,7 +1665,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Marble Socks](https://runwithfreedom.com/products/marble-socks): Marble Socks These marble socks are one you simply cannot leave out. Possibly one of our coolest designs yet... full of colour and will definitely ensure you have the best socks out of all your friends! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-30T22:32:15Z
+  Updated: 2026-11-25T15:40:09Z
   Vendor: HEXXEE
   Product Type: Marble Socks
   Availability: Available
@@ -2039,7 +2039,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/b3414e9f-aa54-411c-8da9-9bc1b2ef039e-517849.jpg?v=1789040900
     Price: £13.99 GBP
 - [Graffiti Animation](https://runwithfreedom.com/products/graffiti-animation): Graffiti Animation Certainly one for those that like a bold and eyecatching design. We've taken inspo from street art, played with some colours and made it our own. These 3 designs are a must-have for both casually AND in the gym. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-25T10:00:31Z
+  Updated: 2026-11-25T15:38:47Z
   Vendor: HEXXEE
   Product Type: Graffiti Socks
   Availability: Available
@@ -2419,22 +2419,22 @@
 ## Collections
 
 - [Recommended products (Seguno)](https://runwithfreedom.com/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-11-21T13:16:49Z
-  Total Products: 1285
+  Updated: 2026-11-30T17:01:18Z
+  Total Products: 1270
 - [All Products](https://runwithfreedom.com/collections/all-products): Shop Run With Freedom® premium running gear. Discover our bounce-free hydration vests, insoles, and gift cards. Free UK shipping & 2-Year Guarantee.
-  Updated: 2026-11-17T12:29:16Z
+  Updated: 2026-11-30T12:37:02Z
   Total Products: 893
 - [Enertor®](https://runwithfreedom.com/collections/enertor): Protect your joints and reduce pain with Enertor® insoles. Featuring advanced PX1 technology for maximum shock absorption and energy return. Shop now.
   Updated: 2026-10-27T11:25:33Z
   Total Products: 3
 - [HEXXEE®](https://runwithfreedom.com/collections/hexxee): Upgrade your workout with HEXXEE® performance socks. Made in the UK with DriFIT technology, reinforced impact zones, and unapologetically bold designs.
-  Updated: 2026-11-17T12:29:16Z
+  Updated: 2026-11-30T12:37:02Z
   Total Products: 888
 - [Purendure](https://runwithfreedom.com/collections/purendure)
   Updated: 2026-09-15T08:52:11Z
   Total Products: 4
 - [Run With Freedom](https://runwithfreedom.com/collections/run-with-freedom): Premium hydration packs, technical vests, and training essentials engineered for endurance athletes. Explore the official Run With Freedom signature collection and find the exact tools you need to stay fueled, light, and focused on the road ahead.
-  Updated: 2026-11-14T12:41:11Z
+  Updated: 2026-11-29T12:28:48Z
   Total Products: 2
 - [KYMIRA Infrared Recovery Apparel](https://runwithfreedom.com/collections/kymira-infrared-recovery-apparel): Boost your recovery with KYMIRA infrared activewear at Run With Freedom. Shop clinically proven gear designed to accelerate muscle recovery for runners and triathletes.
   Updated: 2026-11-07T12:28:19Z
