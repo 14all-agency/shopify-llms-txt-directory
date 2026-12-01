@@ -6,7 +6,7 @@
 - Timezone: America/Halifax
 - Created At: 2023-03-08T15:01:41Z
 - Contact Email: info@cheetals.com
-- Updated At: 2026-11-23T01:12:40.826Z
+- Updated At: 2026-12-01T01:15:34.566Z
 
 ## Products
 
@@ -161,6 +161,14 @@
     Updated: 2026-11-19T12:01:11Z
     Author: CHEETALS
     Tags: build wealth, first time home buyers, home buyer due-diligence, income strategy, , passive income, properties for , real estate, revenue, доход
+  - [Navigating Home Buyer Due-Diligence: Common Pitfalls to Avoid](https://cheetals.com/blogs/news/navigating-home-buyer-due-diligence-common-pitfalls-to-avoid): Navigating Home Buyer Due-Diligence: Common Pitfalls to Avoid
+    Updated: 2026-11-24T12:00:55Z
+    Author: CHEETALS
+    Tags: common pitfalls to avoid, due diligence, first time home buyers, home buyer due-diligence, home buyers, income,  properties, money, passive income, purchasing a home guide, real estate
+  - [Essential FAQs for First-Time Home Buyers Entering the Housing Market](https://cheetals.com/blogs/news/essential-faqs-for-first-time-home-buyers-entering-the-housing-market): Essential FAQs for First-Time Home Buyers Entering the Housing Market
+    Updated: 2026-11-26T12:01:06Z
+    Author: CHEETALS
+    Tags: first time home buyers, first-time home buyers guide, home buyer due-diligence, home buying, housing market faqs, income, , passive income, passive investing, property market, real estate
 
 ## Store Pages
 
