@@ -8,12 +8,12 @@
 - Timezone: Australia/Melbourne
 - Created At: 2021-03-17T00:53:52Z
 - Contact Email: contact@thetownroaster.com.au
-- Updated At: 2026-11-23T00:36:00.271Z
+- Updated At: 2026-12-01T00:39:43.782Z
 
 ## Products
 
 - [Big Easy Espresso Blend coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/big-easy-espresso-blend): Buy our most popular coffee, Big Easy Espresso Blend coffee beans from The Town Roaster. A rich coffee with a sweet chocolate finish. Free Delivery for orders over $30.
-  Updated: 2026-11-22T20:47:26Z
+  Updated: 2026-12-01T00:23:10Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -73,11 +73,11 @@
     Availability: Available
     Price: $68.00 AUD
 - [Coffee Espresso Blend Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/espresso-blend-subscription): Never run out of coffee again with Espresso Blend Subscription coffee beans from The Town Roaster. With Free Delivery for all subscriptions.
-  Updated: 2026-11-21T04:07:27Z
+  Updated: 2026-12-01T00:02:19Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Spring26Easy.jpg?v=1788474579
+  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/EasyXmas26.jpg?v=1796083318
   - [Whole / 250g](https://www.thetownroaster.com.au/products/espresso-blend-subscription?variant=39419025621175)
     Availability: Available
     Price: $27.00 AUD
@@ -133,7 +133,7 @@
     Availability: Available
     Price: $62.00 AUD
 - [Coffee Single Origin Espresso Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/single-origin-espresso-subscription): Never run out of coffee again with Single Origin Espresso Roast Subscription coffee beans from The Town Roaster. With Free Delivery for all subscriptions.
-  Updated: 2026-11-20T20:46:17Z
+  Updated: 2026-11-27T23:22:26Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -213,68 +213,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Aeropress_Filters.png?v=1774053346
   Price: $16.50 AUD
-- [Colombia Manos Juntas](https://www.thetownroaster.com.au/products/colombia-manos-juntas): There are currently eight producers participating in the Manos Juntas program, each one a smallholder with 1–2 hectares of coffee.
-  Updated: 2026-11-20T21:59:16Z
-  Vendor: The Town Roaster
-  Product Type: Coffee
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Manos_Juntas_ba3d6b5a-a774-4a6d-a034-737991c6d217.jpg?v=1793172757
-  - [Whole / 250g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419029881015)
-    Availability: Available
-    Price: $25.00 AUD
-  - [Whole / 500g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030077623)
-    Availability: Available
-    Price: $47.00 AUD
-  - [Whole / 1kg](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=41849490669751)
-    Availability: Available
-    Price: $91.00 AUD
-  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419029913783)
-    Availability: Available
-    Price: $25.00 AUD
-  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030110391)
-    Availability: Available
-    Price: $47.00 AUD
-  - [Ground Espresso / 1kg](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=41849490702519)
-    Availability: Available
-    Price: $91.00 AUD
-  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419029946551)
-    Availability: Available
-    Price: $25.00 AUD
-  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030143159)
-    Availability: Available
-    Price: $47.00 AUD
-  - [Ground Aeropress / 1kg](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=41849490735287)
-    Availability: Available
-    Price: $91.00 AUD
-  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419029979319)
-    Availability: Available
-    Price: $25.00 AUD
-  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030175927)
-    Availability: Available
-    Price: $47.00 AUD
-  - [Ground Pour-over / 1kg](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=41849490768055)
-    Availability: Available
-    Price: $91.00 AUD
-  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030012087)
-    Availability: Available
-    Price: $25.00 AUD
-  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030208695)
-    Availability: Available
-    Price: $47.00 AUD
-  - [Ground Plunger / 1kg](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=41849490800823)
-    Availability: Available
-    Price: $91.00 AUD
-  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030044855)
-    Availability: Available
-    Price: $25.00 AUD
-  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=39419030241463)
-    Availability: Available
-    Price: $47.00 AUD
-  - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/colombia-manos-juntas?variant=41849490833591)
-    Availability: Available
-    Price: $91.00 AUD
 - [Colombia Popayan Decaf coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/colombia-decaf): Buy Colombia Popayan Decaf coffee beans from The Town Roaster. This coffee is nicely balanced with a chocolate sweetness. With Free Delivery for orders over $30.
-  Updated: 2026-11-22T09:08:26Z
+  Updated: 2026-11-30T21:31:51Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -334,7 +274,7 @@
     Availability: Available
     Price: $78.00 AUD
 - [Coffee Filters Moccamaster #1 Filters at The Town Roaster](https://www.thetownroaster.com.au/products/moccamaster-1-filters): Buy Moccamaster No 1 Filters from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-11-19T21:23:48Z
+  Updated: 2026-11-23T05:10:18Z
   Vendor: The Town Roaster
   Product Type: Coffee Filters
   Availability: Available
@@ -402,11 +342,11 @@
     Availability: Available
     Price: $60.00 AUD
 - [Coffee Coffee Gift Box  at The Town Roaster](https://www.thetownroaster.com.au/products/gift-box): Buy Coffee Beans Gift Box - Seasonal Blend and Featured Single Origin from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-11-07T09:44:57Z
+  Updated: 2026-11-30T16:10:42Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Manos_Spring_Box.jpg?v=1793915470
+  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Box_with_Xmas_Sumatra.jpg?v=1796012026
   - [Whole](https://www.thetownroaster.com.au/products/gift-box?variant=41143987470519)
     Availability: Available
     Price: $45.00 AUD
@@ -446,66 +386,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Hario_Tritan_02_Dripper.jpg?v=1793491479
   Price: $24.20 AUD
-- [Coffee Beans Spring Blend at The Town Roaster](https://www.thetownroaster.com.au/products/spring-blend): Buy Seasonal Spring Espresso Blend from The Town Roaster. Rich and sweet coffee great with milk or black. With Free Delivery for orders over $30.
-  Updated: 2026-11-19T19:35:15Z
-  Vendor: The Town Roaster
-  Product Type: Coffee
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Spring.jpg?v=1793915857
-  - [Whole / 250g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353388884151)
-    Availability: Available
-    Price: $21.00 AUD
-  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353388916919)
-    Availability: Available
-    Price: $21.00 AUD
-  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353388949687)
-    Availability: Available
-    Price: $21.00 AUD
-  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353388982455)
-    Availability: Available
-    Price: $21.00 AUD
-  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389015223)
-    Availability: Available
-    Price: $21.00 AUD
-  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389047991)
-    Availability: Available
-    Price: $21.00 AUD
-  - [Whole / 500g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389080759)
-    Availability: Available
-    Price: $38.00 AUD
-  - [Whole / 1kg](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389113527)
-    Availability: Available
-    Price: $70.00 AUD
-  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389146295)
-    Availability: Available
-    Price: $38.00 AUD
-  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389179063)
-    Availability: Available
-    Price: $38.00 AUD
-  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389211831)
-    Availability: Available
-    Price: $38.00 AUD
-  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389244599)
-    Availability: Available
-    Price: $38.00 AUD
-  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389277367)
-    Availability: Available
-    Price: $38.00 AUD
-  - [Ground Espresso / 1kg](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389310135)
-    Availability: Available
-    Price: $70.00 AUD
-  - [Ground Aeropress / 1kg](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389342903)
-    Availability: Available
-    Price: $70.00 AUD
-  - [Ground Pour-over / 1kg](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389375671)
-    Availability: Available
-    Price: $70.00 AUD
-  - [Ground Plunger / 1kg](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389408439)
-    Availability: Available
-    Price: $70.00 AUD
-  - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/spring-blend?variant=41353389441207)
-    Availability: Available
-    Price: $70.00 AUD
 - [Coffee Prepaid Gift Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/big-easy-gift-subscription): Buy Prepaid Coffee Gift Subscription - Big Easy Espresso Blend coffee beans from The Town Roaster. With Free Delivery for all subscriptions.
   Updated: 2026-11-19T22:50:58Z
   Vendor: The Town Roaster
@@ -598,7 +478,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/CamperMugLifeonEasyStreet.png?v=1732062922
   Price: $16.50 AUD
 - [Coffee Single Origin Filter Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/single-origin-filter-subscription): Never run out of coffee again with Single Origin Filter Roast Subscription coffee beans from The Town Roaster. Free Delivery for all subscriptions.
-  Updated: 2026-11-13T22:16:27Z
+  Updated: 2026-11-27T22:19:58Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -658,7 +538,7 @@
     Availability: Available
     Price: $73.00 AUD
 - [Organic Espresso Blend coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/organic-blend): Buy Organic Espresso Blend coffee beans from The Town Roaster. Sourced from Fair-Trade & Organic coffee producers. With Free Delivery for orders over $30.
-  Updated: 2026-11-22T23:05:57Z
+  Updated: 2026-11-30T21:51:41Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -755,8 +635,68 @@
   - [Ground Stovetop](https://www.thetownroaster.com.au/products/am-pm-coffee-kit?variant=44731048427703)
     Availability: Available
     Price: $41.00 AUD
+- [Coffee beans Ethiopia Guji Guribea Organic at The Town Roaster](https://www.thetownroaster.com.au/products/ethiopia-guribea): Buy Single Origin Ethiopia Guji Guribea Organic coffee beans from The Town Roaster. Coffee is organically grown and harvested. With Free Delivery for orders over $30.
+  Updated: 2026-12-01T00:14:01Z
+  Vendor: The Town Roaster
+  Product Type: Coffee
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Guribea_Organic_bag_ae67a1e5-1ed7-4fa3-8314-7b481795bfc4.jpg?v=1794271735
+  - [Whole / 250g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345254583)
+    Availability: Available
+    Price: $24.00 AUD
+  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345287351)
+    Availability: Available
+    Price: $24.00 AUD
+  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345320119)
+    Availability: Available
+    Price: $24.00 AUD
+  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345352887)
+    Availability: Available
+    Price: $24.00 AUD
+  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345385655)
+    Availability: Available
+    Price: $24.00 AUD
+  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345418423)
+    Availability: Available
+    Price: $24.00 AUD
+  - [Whole / 500g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345451191)
+    Availability: Available
+    Price: $45.00 AUD
+  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345483959)
+    Availability: Available
+    Price: $45.00 AUD
+  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345516727)
+    Availability: Available
+    Price: $45.00 AUD
+  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345549495)
+    Availability: Available
+    Price: $45.00 AUD
+  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345582263)
+    Availability: Available
+    Price: $45.00 AUD
+  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345615031)
+    Availability: Available
+    Price: $45.00 AUD
+  - [Whole / 1kg](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345647799)
+    Availability: Available
+    Price: $87.00 AUD
+  - [Ground Espresso / 1kg](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345680567)
+    Availability: Available
+    Price: $87.00 AUD
+  - [Ground Aeropress / 1kg](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345713335)
+    Availability: Available
+    Price: $87.00 AUD
+  - [Ground Pour-over / 1kg](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345746103)
+    Availability: Available
+    Price: $87.00 AUD
+  - [Ground Plunger / 1kg](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345778871)
+    Availability: Available
+    Price: $87.00 AUD
+  - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/ethiopia-guribea?variant=44815345811639)
+    Availability: Available
+    Price: $87.00 AUD
 - [Single Origin Ethiopia Alaka coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/ethiopia-alaka): Buy Ethiopia Alaka Single Origin coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-11-12T14:51:42Z
+  Updated: 2026-12-01T00:13:56Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -815,66 +755,6 @@
   - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/ethiopia-alaka?variant=45092469309623)
     Availability: Available
     Price: $83.00 AUD
-- [Coffee beans Costa Rica Finca Don Jose at The Town Roaster](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose): Buy Costa Rica Finca Don Jose Light Espresso Roast Single Origin coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-11-16T21:05:21Z
-  Vendor: The Town Roaster
-  Product Type: Coffee
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Costa_Don_Jose_Esp.jpg?v=1788931217
-  - [Whole / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184104119)
-    Availability: Available
-    Price: $24.00 AUD
-  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184136887)
-    Availability: Available
-    Price: $24.00 AUD
-  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184169655)
-    Availability: Available
-    Price: $24.00 AUD
-  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184202423)
-    Availability: Available
-    Price: $24.00 AUD
-  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184235191)
-    Availability: Available
-    Price: $24.00 AUD
-  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184267959)
-    Availability: Available
-    Price: $24.00 AUD
-  - [Whole / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184300727)
-    Availability: Available
-    Price: $45.00 AUD
-  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184333495)
-    Availability: Available
-    Price: $45.00 AUD
-  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184366263)
-    Availability: Available
-    Price: $45.00 AUD
-  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184399031)
-    Availability: Available
-    Price: $45.00 AUD
-  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184431799)
-    Availability: Available
-    Price: $45.00 AUD
-  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184464567)
-    Availability: Available
-    Price: $45.00 AUD
-  - [Whole / 1kg](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184497335)
-    Availability: Available
-    Price: $87.00 AUD
-  - [Ground Espresso / 1kg](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184530103)
-    Availability: Available
-    Price: $87.00 AUD
-  - [Ground Aeropress / 1kg](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184562871)
-    Availability: Available
-    Price: $87.00 AUD
-  - [Ground Pour-over / 1kg](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184595639)
-    Availability: Available
-    Price: $87.00 AUD
-  - [Ground Plunger / 1kg](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184628407)
-    Availability: Available
-    Price: $87.00 AUD
-  - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/costa-rica-finca-don-jose?variant=49134184661175)
-    Availability: Available
-    Price: $87.00 AUD
 - [Huskee Steel 12oz Reusable Cup with The Town Roaster Logo](https://www.thetownroaster.com.au/products/huskee-steel-12oz): Buy Huskee Steel Black or White 12oz Reusable Cup with The Town Roaster Logo. With Free Delivery for orders over $30.
   Updated: 2026-09-22T12:16:52Z
   Vendor: The Town Roaster
@@ -888,7 +768,7 @@
     Availability: Available
     Price: $38.00 AUD
 - [Cascara Tea 100gm](https://www.thetownroaster.com.au/products/cascara-tea): Cascara is the Spanish word used to describe the dried pulp of the coffee cherry once it is removed from the seed, which is used to make a tea-like infusion.
-  Updated: 2026-11-21T21:33:13Z
+  Updated: 2026-11-27T22:03:27Z
   Vendor: The Town Roaster
   Product Type: 
   Availability: Available
@@ -961,20 +841,200 @@
   - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/ethiopia-abel-guribea-filter-roast?variant=57909110341815)
     Availability: Available
     Price: $91.00 AUD
+- [Single Origin Rwanda filter roast coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast): Buy Rwanda Gishamwana Island Filter Roast Single Origin coffee beans from The Town Roaster. With Free Delivery for orders over $30.
+  Updated: 2026-12-01T00:15:51Z
+  Vendor: The Town Roaster
+  Product Type: Coffee
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Rwanda_Gishamwana_Island_sm.jpg?v=1795482001
+  - [Whole / 250g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555475127)
+    Availability: Available
+    Price: $23.00 AUD
+  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555507895)
+    Availability: Available
+    Price: $23.00 AUD
+  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555540663)
+    Availability: Available
+    Price: $23.00 AUD
+  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555573431)
+    Availability: Available
+    Price: $23.00 AUD
+  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555606199)
+    Availability: Available
+    Price: $23.00 AUD
+  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555638967)
+    Availability: Available
+    Price: $23.00 AUD
+  - [Whole / 500g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555671735)
+    Availability: Available
+    Price: $43.00 AUD
+  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555704503)
+    Availability: Available
+    Price: $43.00 AUD
+  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555737271)
+    Availability: Available
+    Price: $43.00 AUD
+  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555770039)
+    Availability: Available
+    Price: $43.00 AUD
+  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555802807)
+    Availability: Available
+    Price: $43.00 AUD
+  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555835575)
+    Availability: Available
+    Price: $43.00 AUD
+  - [Whole / 1kg](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555868343)
+    Availability: Available
+    Price: $83.00 AUD
+  - [Ground Espresso / 1kg](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555901111)
+    Availability: Available
+    Price: $83.00 AUD
+  - [Ground Aeropress / 1kg](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555933879)
+    Availability: Available
+    Price: $83.00 AUD
+  - [Ground Pour-over / 1kg](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555966647)
+    Availability: Available
+    Price: $83.00 AUD
+  - [Ground Plunger / 1kg](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128555999415)
+    Availability: Available
+    Price: $83.00 AUD
+  - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast?variant=58128556032183)
+    Availability: Available
+    Price: $83.00 AUD
+- [Single Origin Sumatra Asman Gayo Mill coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill): Buy Single Origin Sumatra Asman Gayo Mill Light Espresso Roast coffee beans from The Town Roaster. With Free Delivery for orders over $30.
+  Updated: 2026-11-26T23:24:15Z
+  Vendor: The Town Roaster
+  Product Type: Coffee
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/SumatraAsmanGayo.jpg?v=1795480579
+  - [Whole / 250g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128589881527)
+    Availability: Available
+    Price: $25.00 AUD
+  - [Whole / 500g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128589914295)
+    Availability: Available
+    Price: $47.00 AUD
+  - [Whole / 1kg](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128589947063)
+    Availability: Available
+    Price: $91.00 AUD
+  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128589979831)
+    Availability: Available
+    Price: $25.00 AUD
+  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590012599)
+    Availability: Available
+    Price: $47.00 AUD
+  - [Ground Espresso / 1kg](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590045367)
+    Availability: Available
+    Price: $91.00 AUD
+  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590078135)
+    Availability: Available
+    Price: $25.00 AUD
+  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590110903)
+    Availability: Available
+    Price: $47.00 AUD
+  - [Ground Aeropress / 1kg](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590143671)
+    Availability: Available
+    Price: $91.00 AUD
+  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590176439)
+    Availability: Available
+    Price: $25.00 AUD
+  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590209207)
+    Availability: Available
+    Price: $47.00 AUD
+  - [Ground Pour-over / 1kg](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590241975)
+    Availability: Available
+    Price: $91.00 AUD
+  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590274743)
+    Availability: Available
+    Price: $25.00 AUD
+  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590307511)
+    Availability: Available
+    Price: $47.00 AUD
+  - [Ground Plunger / 1kg](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590340279)
+    Availability: Available
+    Price: $91.00 AUD
+  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590373047)
+    Availability: Available
+    Price: $25.00 AUD
+  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590405815)
+    Availability: Available
+    Price: $47.00 AUD
+  - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill?variant=58128590438583)
+    Availability: Available
+    Price: $91.00 AUD
+- [Coffee Beans Christmas Espresso Blend at The Town Roaster](https://www.thetownroaster.com.au/products/christmas-blend): Buy Seasonal Christmas Espresso Blend from The Town Roaster. Rich and sweet coffee great with milk or black. With Free Delivery for orders over $30.
+  Updated: 2026-12-01T00:23:06Z
+  Vendor: The Town Roaster
+  Product Type: Coffee
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Christmas_Blend_26.jpg?v=1795736861
+  - [Whole / 250g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819604663)
+    Availability: Available
+    Price: $22.00 AUD
+  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819637431)
+    Availability: Available
+    Price: $22.00 AUD
+  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819670199)
+    Availability: Available
+    Price: $22.00 AUD
+  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819702967)
+    Availability: Available
+    Price: $22.00 AUD
+  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819735735)
+    Availability: Available
+    Price: $22.00 AUD
+  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819768503)
+    Availability: Available
+    Price: $22.00 AUD
+  - [Whole / 500g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819801271)
+    Availability: Available
+    Price: $40.00 AUD
+  - [Whole / 1kg](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819834039)
+    Availability: Available
+    Price: $74.00 AUD
+  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819866807)
+    Availability: Available
+    Price: $40.00 AUD
+  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819899575)
+    Availability: Available
+    Price: $40.00 AUD
+  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819932343)
+    Availability: Available
+    Price: $40.00 AUD
+  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819965111)
+    Availability: Available
+    Price: $40.00 AUD
+  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338819997879)
+    Availability: Available
+    Price: $40.00 AUD
+  - [Ground Espresso / 1kg](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338820030647)
+    Availability: Available
+    Price: $74.00 AUD
+  - [Ground Aeropress / 1kg](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338820063415)
+    Availability: Available
+    Price: $74.00 AUD
+  - [Ground Pour-over / 1kg](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338820096183)
+    Availability: Available
+    Price: $74.00 AUD
+  - [Ground Plunger / 1kg](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338820128951)
+    Availability: Available
+    Price: $74.00 AUD
+  - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/christmas-blend?variant=58338820161719)
+    Availability: Available
+    Price: $74.00 AUD
 
 ## Collections
 
 - [Coffee Beans](https://www.thetownroaster.com.au/collections/products): Buy coffee beans online from The Town Roaster. Espresso blends, Single Origins and Filter Roast coffee beans available.
-  Updated: 2026-11-22T12:07:15Z
-  Total Products: 41
+  Updated: 2026-12-01T00:32:50Z
+  Total Products: 44
 - [Coffee Subscriptions](https://www.thetownroaster.com.au/collections/subscriptions): Buy The Town Roaster Coffee Subscription and never run out of coffee
-  Updated: 2026-11-22T12:07:15Z
+  Updated: 2026-12-01T00:34:27Z
   Total Products: 7
 - [Equipment](https://www.thetownroaster.com.au/collections/equipment): Filter papers and reuasble cups for your coffee making needs.
-  Updated: 2026-11-16T12:07:20Z
+  Updated: 2026-12-01T00:37:52Z
   Total Products: 16
 - [Gifts](https://www.thetownroaster.com.au/collections/gifts): The Town Roaster gift ideas for the coffee lovers in your life
-  Updated: 2026-10-20T04:05:40Z
+  Updated: 2026-12-01T00:36:19Z
   Total Products: 12
 
 ## Blogs
