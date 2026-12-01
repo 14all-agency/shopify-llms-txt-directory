@@ -8,12 +8,12 @@
 - Timezone: Europe/Madrid
 - Created At: 2025-01-17T18:18:40Z
 - Contact Email: contact@cryptomaniaclothing.com
-- Updated At: 2026-11-23T00:34:26.810Z
+- Updated At: 2026-12-01T00:34:18.549Z
 
 ## Products
 
 - [Bitcoin – Web3 Trucker Cap](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap): Shop the Bitcoin — a  trucker cap for BTC traders and HODLers. Breathable mesh back, adjustable snapback. Great gift under €35. Ships worldwide.
-  Updated: 2026-10-19T14:35:35Z
+  Updated: 2026-11-23T05:25:52Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -464,7 +464,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-black-white-front-69677a520ed82.jpg?v=1779406494
     Price: €29.90 EUR
 - [AI Inspired Trucker – Blockchain Trucker Hat](https://www.cryptomaniaclothing.com/products/ai-inspired-trucker-hat): Shop the AI Inspired — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift under €35.
-  Updated: 2026-08-29T01:34:56Z
+  Updated: 2026-11-26T05:21:35Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -940,7 +940,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69651b86cc426.jpg?v=1779406509
     Price: €29.90 EUR
 - [XRP Inspired Trucker – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/xrp-logo-trucker-hat-1): Shop the XRP Inspired Trucker — a  trucker cap for XRP holders and digital asset traders. Breathable mesh back, adjustable snapback. Great gift.
-  Updated: 2026-08-29T01:35:05Z
+  Updated: 2026-11-24T06:12:55Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1880,7 +1880,7 @@
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/coinbase-mug-white-1.jpg?v=1779976808
   Price: €19.90 EUR
 - [Ethereum ETH Variations Mug –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/ethereum-eth-logo-variations-mug): Shop the Ethereum ETH Variations Mug for  Market Enthusiasts — a ceramic coffee cup for ETH holders and Web3 builders. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:27Z
+  Updated: 2026-11-23T18:01:53Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1927,7 +1927,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/black-glossy-mug-black-11-oz-handle-on-right-67b8686344835_7ad61e3f-e779-458c-9fe1-8d500749893a.jpg?v=1780936566
     Price: €19.90 EUR
 - [White Ethereum ETH  Mug for –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/ethereum-eth-mug): Shop the Ethereum ETH  Mug for Web3 & Blockchain Culture — a ceramic coffee cup for ETH holders and Web3 builders. Dishwasher safe, desk-ready daily
-  Updated: 2026-08-29T01:35:28Z
+  Updated: 2026-11-23T18:01:54Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2259,7 +2259,7 @@
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-revolution-mug-1.jpg?v=1779974023
   Price: €19.90 EUR
 - [White Bitcoin BTC HODL Your – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hodl-your-bitcoinball-mug): Shop the Bitcoin BTC HODL Your Bitcoinball Collector Mug for  Degens — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T10:30:28Z
+  Updated: 2026-11-24T06:13:13Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2669,19 +2669,19 @@
   Updated: 2026-06-22T14:13:17Z
   Total Products: 0
 - [ Clothing — Premium Bitcoin, Ethereum & Web3 Apparel](https://www.cryptomaniaclothing.com/collections/-clothing): The complete  clothing store — Bitcoin hoodies, Ethereum tees, Solana streetwear and Web3 accessories for traders and HODLers. Ships worldwide.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 1655
 - [New Arrivals — Latest  Clothing & Blockchain Streetwear](https://www.cryptomaniaclothing.com/collections/new-arrivals): The latest  clothing drops — new Bitcoin hoodies, Ethereum tees, Solana streetwear and Web3 designs added regularly Ships to US, EU and UAE.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 244
 - [Bitcoin Clothing — Premium BTC Apparel for Traders & HODLers](https://www.cryptomaniaclothing.com/collections/bitcoin-clothing): Bitcoin clothing for traders and HODLers — BTC hoodies, t-shirts, sweatshirts, caps and mugs in clean minimal design Fast worldwide tracked delivery.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 799
 - [Ethereum Clothing — Premium ETH Apparel for Web3 Builders](https://www.cryptomaniaclothing.com/collections/ethereum-clothing): Ethereum clothing for DeFi traders and Web3 builders — ETH hoodies, t-shirts, mugs and accessories in clean minimal design Ships to US, EU and UAE.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 66
 - [Solana Clothing — SOL Apparel for the Fast Blockchain Community](https://www.cryptomaniaclothing.com/collections/solana-clothing): Solana clothing for the SOL community — SOL hoodies, t-shirts, caps, beanies and mugs in fast modern design. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-07T12:25:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 125
 - [XRP Clothing — Ripple-Inspired Apparel for the XRP Community](https://www.cryptomaniaclothing.com/collections/xrp-clothing): XRP clothing for the Ripple community — XRP hoodies, t-shirts and accessories in clean minimal Ripple-inspired design Fast worldwide tracked delivery.
   Updated: 2026-10-07T10:32:01Z
@@ -2705,40 +2705,40 @@
   Updated: 2026-11-13T12:26:25Z
   Total Products: 143
 - [Shop by Coin — Bitcoin, Ethereum, Solana, XRP & Altcoin Apparel](https://www.cryptomaniaclothing.com/collections/-coins): Find  apparel by your coin — Bitcoin, Ethereum, Solana, XRP, Cardano, Dogecoin and 16+ blockchain communities Fast worldwide tracked delivery.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 1445
 - [Oversized  T-Shirts — Heavyweight Web3 Streetwear Tees](https://www.cryptomaniaclothing.com/collections/oversized--tshirts): Oversized  t-shirts — heavyweight Web3 streetwear tees in Bitcoin, Ethereum and blockchain designs. Relaxed fit Fast worldwide tracked delivery.
   Updated: 2026-06-30T08:51:19Z
   Total Products: 14
 - [ T-Shirts — Premium Bitcoin, Ethereum & Web3 Tees](https://www.cryptomaniaclothing.com/collections/-tshirts):  t-shirts in Bitcoin, Ethereum, Solana and Web3 designs — soft cotton, built for traders and HODLers. Perfect gift Ships to US, EU and UAE.
-  Updated: 2026-10-14T11:49:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 548
 - [ Hoodies — Premium Bitcoin, Ethereum & Web3 Streetwear](https://www.cryptomaniaclothing.com/collections/-hoodies):  hoodies in Bitcoin, Ethereum, Solana and Web3 designs — heavyweight cotton for traders and HODLers. Gift-ready Fast worldwide tracked delivery.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 453
 - [ Beanies — Premium Winter Hats for BTC & Web3 Fans](https://www.cryptomaniaclothing.com/collections/-beanies):  beanies in Bitcoin, Ethereum, Solana and Web3 designs — warm knit winter hats for cold-weather blockchain culture Ships to US, EU and UAE.
-  Updated: 2026-11-07T12:25:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 97
 - [ Sweatshirts — Premium Crewneck Apparel for Traders](https://www.cryptomaniaclothing.com/collections/-sweatshirts):  sweatshirts and crewnecks — Bitcoin, Ethereum and Web3 designs in heavyweight cotton for daily blockchain wear Fast worldwide tracked delivery.
   Updated: 2026-06-30T08:50:28Z
   Total Products: 49
 - [ Mugs — Premium Bitcoin & Web3 Coffee Cups for Traders](https://www.cryptomaniaclothing.com/collections/-mugs):  mugs in Bitcoin, Ethereum, Solana and Web3 designs — ceramic coffee cups for traders and collectors. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 346
 - [Best Sellers — Most Popular  Clothing & Bitcoin Apparel](https://www.cryptomaniaclothing.com/collections/best-sellers): Cryptomania's most popular  clothing — Bitcoin hoodies, Ethereum tees and Web3 streetwear trusted by traders and HODLers. Ships fast Ships globally.
   Updated: 2026-11-07T12:25:30Z
   Total Products: 55
 - [Exclusive  Drops — Limited-Edition Blockchain Streetwear](https://www.cryptomaniaclothing.com/collections/exclusive--drops): Limited-edition  drops at Cryptomania — rare Bitcoin hoodies, Ethereum streetwear and Web3 apparel for collectors Fast worldwide tracked delivery.
-  Updated: 2026-06-30T08:53:26Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 22
 - [ Gifts — Best Bitcoin & Web3 Gift Ideas for Every Budget](https://www.cryptomaniaclothing.com/collections/-gifts): The best  gifts — Bitcoin hoodies,  mugs, Ethereum tees and Web3 accessories for traders and HODLers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 567
 - [Shop by Product —  Hoodies, T-Shirts, Mugs & Accessories](https://www.cryptomaniaclothing.com/collections/-products): Shop  clothing by product — hoodies, t-shirts, sweatshirts, caps, beanies, mugs and lifestyle accessories. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 1102
 - [Shop by Theme — Bitcoin Culture,  Identity & Web3 Apparel](https://www.cryptomaniaclothing.com/collections/-themes): Shop  clothing by theme — HODL, Bull Market, Bear Market Survivor, Traders, Web3 Culture, Viral Quotes and Degens Fast worldwide tracked delivery.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 691
 - [Chainlink Clothing — LINK Apparel for Oracle & DeFi Believers](https://www.cryptomaniaclothing.com/collections/chainlink-clothing): Chainlink clothing for LINK holders — LINK-inspired hoodies, t-shirts and accessories for decentralised oracle believers Ships to US, EU and UAE.
   Updated: 2026-06-30T08:47:45Z
@@ -2765,25 +2765,25 @@
   Updated: 2026-09-24T11:24:12Z
   Total Products: 9
 - [Altcoin Clothing — Premium Apparel for Every  Community](https://www.cryptomaniaclothing.com/collections/altcoin-clothing): Altcoin clothing for every blockchain — Solana, XRP, Cardano, AVAX, Chainlink, Dogecoin, SHIB and 16+ coins. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 479
 - [ Gifts Under €10 — Affordable Blockchain Accessories & Stickers](https://www.cryptomaniaclothing.com/collections/gifts-under-10):  gifts under €10 — affordable Bitcoin stickers, blockchain accessories and small gifts for  fans. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-06-09T13:29:52Z
   Total Products: 0
 - [ Gifts Under €20 — Affordable Bitcoin & Web3 Gift Ideas](https://www.cryptomaniaclothing.com/collections/gifts-under-20):  gifts under €20 — Bitcoin mugs, stickers, blockchain accessories and Web3 ideas that impress on any budget Fast worldwide tracked delivery.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 343
 - [ Gifts Under €50 — Premium Bitcoin & Web3 Gift Ideas](https://www.cryptomaniaclothing.com/collections/gifts-under-50):  gifts under €50 — Bitcoin t-shirts,  caps, mugs and Web3 accessories for traders and HODLers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-07T12:25:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 794
 - [ Gifts Under €100 - Bitcoin Hoodies & Web3 Gift Sets](https://www.cryptomaniaclothing.com/collections/gifts-under-100):  gifts under €100 — heavyweight Bitcoin hoodies, Ethereum sweatshirts and premium Web3 apparel for HODLers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 521
 - [Degens & Meme Coins —  Streetwear for the Degen Community](https://www.cryptomaniaclothing.com/collections/degens-meme-coins): Degen and meme coin clothing — DOGE, SHIB, BONK and viral meme coin streetwear for the degen community. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-11-11T12:34:32Z
   Total Products: 116
 - [Traders & Chart Masters — Technical Analysis  Apparel](https://www.cryptomaniaclothing.com/collections/trader-apparel): Traders and Chart Masters clothing —  hoodies and tees for day traders, analysts and chart watchers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-10-07T10:32:52Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 133
 - [Bitcoin Mining Apparel — PoW Clothing for  Miners](https://www.cryptomaniaclothing.com/collections/bitcoin-mining): Bitcoin mining apparel — Proof of Work hoodies, t-shirts and streetwear for  miners and hash rate believers Fast worldwide tracked delivery.
   Updated: 2026-10-05T18:47:46Z
@@ -2798,16 +2798,16 @@
   Updated: 2026-10-07T10:32:52Z
   Total Products: 12
 - [Bull Market Energy —  Apparel for Bull Run Season](https://www.cryptomaniaclothing.com/collections/bull-market-energy): Bull Market Energy clothing — Bitcoin hoodies and t-shirts for bull run season and green candle culture. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-10-07T10:32:35Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 67
 - [Bear Market Survivor —  Apparel for Those Who Held](https://www.cryptomaniaclothing.com/collections/bear-market-survivor): Bear Market Survivor clothing — Bitcoin hoodies and t-shirts for traders who held through  winter. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-10-07T10:32:15Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 27
 - [Web3 & Blockchain Culture — Apparel for the Decentralised Future](https://www.cryptomaniaclothing.com/collections/web3): Web3 and blockchain culture clothing —  apparel for builders, founders and believers in the decentralised internet Ships to US, EU and UAE.
-  Updated: 2026-10-14T11:49:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 283
 - [ Accessories — Bitcoin & Web3 Lifestyle Essentials](https://www.cryptomaniaclothing.com/collections/-accessories):  accessories — Bitcoin and Web3 caps, beanies, phone cases, bags, stickers and lifestyle gear for traders. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-07T12:25:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 207
 - [ Caps & Hats — Premium Bitcoin & Web3 Streetwear Headwear](https://www.cryptomaniaclothing.com/collections/-caps-hats):  caps and hats — Bitcoin trucker caps, snapbacks, beanies and bucket hats for Web3 traders and HODLers. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-08-28T11:27:25Z
@@ -2867,7 +2867,7 @@
   Updated: 2026-05-26T10:08:51Z
   Total Products: 0
 - [Classic  T-Shirts — Everyday Bitcoin & Web3 Essentials](https://www.cryptomaniaclothing.com/collections/classic--tshirts): Classic  t-shirts — everyday Bitcoin, Ethereum and Web3 tees in clean minimal design. Foundation of every  wardrobe. Ships worldwide.
-  Updated: 2026-10-14T11:49:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 534
 - [ Jerseys — Premium Web3 Sports-Inspired Tees for Traders](https://www.cryptomaniaclothing.com/collections/-jerseys):  jerseys — Web3 sports-inspired jersey tees for  traders and blockchain culture enthusiasts worldwide Fast worldwide tracked delivery.
   Updated: 2026-05-26T10:08:53Z
@@ -2876,7 +2876,7 @@
   Updated: 2026-05-26T10:09:00Z
   Total Products: 0
 - [Classic  Hoodies — Bitcoin, Ethereum & Solana Streetwear](https://www.cryptomaniaclothing.com/collections/classic--hoodies): Classic  hoodies — Bitcoin, Ethereum and Solana pullover designs in clean minimal style. Foundation of every  wardrobe. Ships worldwide.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 440
 - [Zip-Up  Hoodies — Premium Bitcoin & Ethereum Zip Streetwear](https://www.cryptomaniaclothing.com/collections/zip--hoodies): Zip-up  hoodies — Bitcoin and Ethereum full-zip streetwear for traders, HODLers and Web3 enthusiasts who want versatile layering. Ships worldwide.
   Updated: 2026-06-30T08:52:27Z
@@ -2936,10 +2936,10 @@
   Updated: 2026-05-26T10:08:21Z
   Total Products: 0
 - [ Home & Living — Bitcoin Mugs, Drinkware & Blockchain Decor](https://www.cryptomaniaclothing.com/collections/home-living):  home and living products — Bitcoin mugs, ceramic drinkware, blockchain decor and Web3 accessories for home Fast worldwide tracked delivery.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 346
 - [ Drinkware — Bitcoin Mugs, Tumblers &  Desk Cups](https://www.cryptomaniaclothing.com/collections/-drinkware):  drinkware — Bitcoin mugs, ceramic coffee cups, travel mugs and tumblers for traders and  home offices Fast worldwide tracked delivery.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 346
 - [ Travel Mugs — Insulated On-The-Go Drinkware for Traders](https://www.cryptomaniaclothing.com/collections/-travel-mugs):  travel mugs — insulated Bitcoin and Web3 on-the-go coffee cups for  traders and HODLers. Ships worldwide. Fast worldwide tracked delivery.
   Updated: 2026-06-30T08:52:22Z
@@ -2984,7 +2984,7 @@
   Updated: 2026-05-26T10:08:36Z
   Total Products: 0
 - [Bitcoin Hoodies — Premium BTC Streetwear Hoodies for HODLers](https://www.cryptomaniaclothing.com/collections/bitcoin-hoodies): Bitcoin hoodies — heavyweight BTC pullover and zip-up designs for traders, investors and long-term holders. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-13T12:26:25Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 183
 - [Bitcoin T-Shirts — Premium BTC Tees for Traders & HODLers](https://www.cryptomaniaclothing.com/collections/bitcoin-tshirts): 400+ unique Bitcoin t-shirts — BTC graphic tees in minimal and bold designs for traders and HODLers. Ships worldwide. Fast worldwide tracked delivery.
   Updated: 2026-10-14T11:49:30Z
@@ -3029,10 +3029,10 @@
   Updated: 2026-06-30T08:52:13Z
   Total Products: 5
 - [Ethereum Mugs — ETH Coffee Cups for Web3 Traders & Developers](https://www.cryptomaniaclothing.com/collections/ethereum-mugs): Ethereum mugs — ETH ceramic coffee cups for DeFi traders and Web3 developers. Best ETH gift under $30. Ships worldwide. Fast worldwide tracked delivery.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 19
 - [Ethereum Home & Living — ETH Mugs & Blockchain Home Decor](https://www.cryptomaniaclothing.com/collections/ethereum-home-living): Ethereum home and living — ETH mugs, ceramic drinkware and blockchain home decor for DeFi traders. Ships worldwide. Fast worldwide tracked delivery.
-  Updated: 2026-11-11T12:34:32Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 19
 - [Ethereum Beanies — ETH Winter Hats for Web3 Community](https://www.cryptomaniaclothing.com/collections/ethereum-beanies): Ethereum beanies — ETH knit winter hats for DeFi traders, Web3 developers and blockchain enthusiasts. Ships worldwide. Fast worldwide tracked delivery.
   Updated: 2026-06-30T08:47:58Z
@@ -3041,7 +3041,7 @@
   Updated: 2026-08-19T11:29:36Z
   Total Products: 13
 - [Solana Hoodies — Premium SOL Streetwear for the Web3 Community](https://www.cryptomaniaclothing.com/collections/solana-hoodies): Solana hoodies — heavyweight SOL streetwear for Solana holders, DeFi traders and Web3 community members. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-11-07T12:25:30Z
+  Updated: 2026-11-24T12:30:11Z
   Total Products: 60
 - [Solana Sweatshirts — Premium SOL Crewneck Apparel](https://www.cryptomaniaclothing.com/collections/solana-sweatshirts-crewnecks): Solana sweatshirts and crewnecks — heavyweight SOL apparel for Solana holders, DeFi traders and Web3 fans. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-06-30T08:50:28Z
