@@ -6,7 +6,7 @@
 - Timezone: Australia/Adelaide
 - Created At: 2026-07-29T02:11:14Z
 - Contact Email: carlos.r.lauthier@gmail.com
-- Updated At: 2026-11-23T01:14:18.050Z
+- Updated At: 2026-12-01T01:01:56.043Z
 
 Conscious Soulopreneur UK is an online bookstore specialising in self-discovery and spiritual philosophy books published in English and Spanish. Our curated collection guides readers on transformative journeys of inner growth, mindfulness, and conscious living. We serve a global audience with a focus on English and Spanish-speaking markets.
 
