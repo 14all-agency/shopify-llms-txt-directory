@@ -10,7 +10,7 @@
 - Contact Email: info@sineolabs.com
 - Contact Phone: +1 (302) 209-5999
 - Address: 15 Boulden Blvd, New Castle, DE 19720, United States
-- Updated At: 2026-11-23T01:17:12.932Z
+- Updated At: 2026-12-01T00:56:03.191Z
 
 ## Products
 
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/berberine-hero.png?v=1793448082
   Price: $39.99 USD
 - [Eye Health & Vision Support Supplement - Lutein, Bilberry, Eyebright, Vitamins C & E, Zinc for Macular & Retinal Support and Healthy Vision](https://www.sineolabs.com/products/vision-support-formula): Vitamins C and E, zinc, bilberry and lutein from marigold flowers in two capsules a day, made to support healthy vision and eye health with antioxidants.* Supports healthy vision with 200 mg of bilberry and lutein from marigold flowers in every serving.* Antioxidant vitamins C and E, 500 mg and 30 mg, help support everyday eye health.* Zinc and copper, plus eyebright, a small meadow herb, round out each two-capsule serving. Made in the USA; one bottle of 60 capsules lasts 30 days at two a day. Berries, Marigolds and MineralsSome of the nutrients your eyes use come from colorful plants.* Lutein is a yellow pigment found in leafy greens like spinach and kale, and it collects in the eye.* Bilberry, a small dark blue cousin of the blueberry, is rich in anthocyanins, the pigments behind its color.Vision Support Formula pairs bilberry and lutein from marigold flowers with antioxidant vitamins C and E, zinc and copper, and eyebright, a meadow herb with small white flowers. Two capsules a day, made to support healthy vision and eye health.*What's InsidePer serving (2 capsules): Vitamin C (as ascorbic acid), 500 mg: an antioxidant vitamin, for eye health.* Vitamin E (as d-alpha tocopherol acetate), 30 mg: a fat-soluble antioxidant vitamin, for eye health.* Zinc (as zinc citrate), 80 mg: an essential mineral, for healthy vision.* Copper (as copper gluconate), 0.9 mg: a trace mineral that works alongside zinc.* Bilberry Powder (fruit), 200 mg: a dark blue berry rich in anthocyanins, for healthy vision.* Eyebright Extract 10:1 (whole herb), 10 mg: a flowering meadow herb, for eye health.* Lutein 5% (Tagetes erecta, marigold flower), 2 mg: a yellow plant pigment, for eye health.* Other ingredients: gelatin (the capsule) and brown rice flour.How to Take ItAs a dietary supplement, adults take two (2) capsules daily. For best results, take them with 6–8 oz of water, or as directed by your  professional. One bottle holds 60 capsules, 30 servings, so it lasts 30 days. Keeping the bottle beside your water glass makes the habit easy to remember.Quality & SafetyMade in the USA in an FDA-registered facility that follows Good Manufacturing Practices (GMP). The capsules are gelatin, which comes from animals, and the only other added ingredient is brown rice flour. Do not exceed the recommended dose. Pregnant or nursing mothers, anyone under 18, and anyone with a known  condition should ask a physician before use. Keep out of the reach of children. Do not use if the safety seal is damaged or missing. Store in a cool, dry place.
-  Updated: 2026-11-11T12:23:52Z
+  Updated: 2026-11-29T13:01:56Z
   Vendor: SineoLabs
   Product Type: Supplements > Vitamins & Minerals
   Availability: Available
@@ -497,14 +497,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/resveratrol-50-600mg-hero.jpg?v=1793535366
   Price: $39.99 USD
-- [BCAA Post Workout Powder 2:1:1, Honeydew Watermelon](https://www.sineolabs.com/products/bcaa-post-workout-powder-honeydew-watermelon): 4,000 mg of BCAAs in a 2:1:1 ratio plus 1,000 mg of glutamine, in a cool honeydew watermelon drink, to support muscle recovery after hard training.* Supports muscle recovery and lean muscle with 4,000 mg of BCAAs in a 2:1:1 ratio.* Adds 1,000 mg of L-glutamine and 2.5 mg of vitamin B6 to support your recovery routine.* A light honeydew and watermelon flavor, mixed into 8–10 oz of any cold drink. Gluten-free and made in the USA, with 45 servings in every jar. Why BCAAs Matter After TrainingLeucine, isoleucine and valine are the branched-chain amino acids, or BCAAs. They are essential, which means your body cannot make them, and your muscles use them directly, leucine above all, to start building new protein after a workout.*Each half scoop gives you 4,000 mg of BCAAs in a 2:1:1 ratio, two parts leucine to one part each of isoleucine and valine, plus 1,000 mg of glutamine. Mixed cold, the honeydew watermelon flavor is a light, fresh way to end a session.What's InsidePer serving (1/2 scoop, 6.5 g): BCAAs 2:1:1: 4,000 mg. Leucine, isoleucine and valine, two parts leucine to one part each of the others, to support muscle recovery and lean muscle.* L-glutamine: 1,000 mg. An amino acid, to support recovery.* Vitamin B6 (as pyridoxine hydrochloride): 2.5 mg (147% DV). A B vitamin that helps your body use protein.* Other ingredients: citric acid, potassium citrate, honeydew and watermelon flavors, silicon dioxide, sucralose, sea salt, beet powder and grape skin extract (for color), and acesulfame potassium.How to Take ItMix half a scoop (6.5 g) into 8–10 oz (236–295 ml) of a cold drink. Give it a few minutes, since the powder takes a little time to fully dissolve. Take it before training, after training or between meals. One jar holds 45 servings.Quality & SafetyMade in the USA in an FDA-registered facility that follows Good Manufacturing Practices (GMP). Gluten-free and hormone-free. Sweetened with sucralose and acesulfame potassium. Do not exceed the recommended serving. If you are pregnant or nursing, under 18, or have a known  condition, consult a physician before using this or any dietary supplement. Keep out of reach of children. Do not use if the safety seal is damaged or missing. Store in a cool, dry place.
-  Updated: 2026-11-11T13:53:26Z
-  Vendor: SineoLabs
-  Product Type: Supplements > Sports Nutrition > Amino Acids
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/bcaa-post-workout-powder-honeydew-watermelon-hero.jpg?v=1793470596
-  Price: $59.99 USD
-[List Continued](https://www.sineolabs.com/a/llms-agent/llms.txt?shop=knv2pq-x1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjQxODYzMDc2MjgzMSwibGFzdF92YWx1ZSI6IjE2NDE4NjMwNzYyODMxIn0%3D)
+[List Continued](https://www.sineolabs.com/a/llms-agent/llms.txt?shop=knv2pq-x1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjQxODYzMDM2OTYxNSwibGFzdF92YWx1ZSI6IjE2NDE4NjMwMzY5NjE1In0%3D)
 
 ## Collections
 
@@ -1331,6 +1324,18 @@
     Updated: 2026-11-23T00:31:15Z
     Author: Connor Davis
     Tags: boost energy levels, energy, enhance physical performance, health tips, herbal remedy, maca, natural energy, supplements
+  - [How Fish Oil Enhances Joint Flexibility Naturally](https://www.sineolabs.com/blogs/wellness-insights/how-fish-oil-enhances-joint-flexibility-naturally): How Fish Oil Enhances Joint Flexibility Naturally
+    Updated: 2026-11-25T00:30:30Z
+    Author: Connor Davis
+    Tags: enhance joint health, fish, health, improve mobility naturally, joint supplements, natural flexibility, oil, omega-3 benefits
+  - [Discovering Boswellia: Inflammation Fighter Focus](https://www.sineolabs.com/blogs/wellness-insights/discovering-boswellia-inflammation-fighter-focus): Discovering Boswellia: Inflammation Fighter Focus
+    Updated: 2026-11-27T00:27:04Z
+    Author: Connor Davis
+    Tags: anti-inflammatory health supplements., boswellia, boswellia benefits for arthritis, health, inflammation fighter, joint support, natural remedies, supplements
+  - [Probiotics for Gut Health: Everyday Use Guide](https://www.sineolabs.com/blogs/wellness-insights/probiotics-for-gut-health-everyday-use-guide): Probiotics for Gut Health: Everyday Use Guide
+    Updated: 2026-11-30T00:30:23Z
+    Author: Connor Davis
+    Tags: benefits of probiotics, digestive health, everyday use, gut health, health, probiotic supplement guide, probiotics, supplements
 
 ## Store Pages
 
