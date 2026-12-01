@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-02T13:28:30Z
 - Contact Email: officialrovano@gmail.com
-- Updated At: 2026-11-23T00:32:06.781Z
+- Updated At: 2026-12-01T00:30:36.411Z
 
 ## Products
 
@@ -781,7 +781,7 @@
     Image: https://cdn.shopify.com/s/files/1/1010/1791/1590/files/Men_s_Black_Slim_Fit_Leather_Jacket.webp?v=1784734865
     Price: $219.99 USD
 - [Corsaro Black Quilted Motorcycle Leather Jacket For Men | Rovano](https://rovanoleather.com/products/corsaro-black-quilted-motorcycle-leather-jacket): Shop the Corsaro Black Quilted Motorcycle Leather Jacket. Available in supple sheepskin or durable cowhide, with quilted detailing and an asymmetrical closure. Free shipping worldwide.
-  Updated: 2026-11-10T10:52:25Z
+  Updated: 2026-11-27T12:04:43Z
   Vendor: Rovano
   Product Type: Biker Leather Jacket
   Availability: Available
@@ -849,7 +849,7 @@
   - [4XL / Cowhide Leather / Black](https://rovanoleather.com/products/corsaro-black-quilted-motorcycle-leather-jacket?variant=53781790458150)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1010/1791/1590/files/Men_s_Black_Biker_Leather_Jacket.webp?v=1784734222
-    Price: $194.99 USD
+    Price: $209.99 USD
 - [Neroceano Black Vintage Oversized Motorcycle Leather Jacket  | Rovano](https://rovanoleather.com/products/neroceano-black-vintage-oversized-motorcycle-leather-jacket): Shop Neroceano Black Vintage Oversized Motorcycle Leather Jacket For Unisex. Available in supple sheepskin or durable cowhide, umz zipper front. Free shipping worldwide.
   Updated: 2026-11-10T10:53:02Z
   Vendor: Rovano
@@ -3142,6 +3142,10 @@
     Updated: 2026-11-18T12:12:39Z
     Author: Rovano Leather
     Tags: casual leather fashion, leather jacket outfits, leather jackets, leather outfit ideas, mens leather jacket outfits, rovano, street style jackets, style guide, womens leather jacket outfits
+  - [Cropped Leather Jackets for Women: The Italian Way to Style Fall 2026](https://rovanoleather.com/blogs/news/cropped-leather-jackets-for-women-the-italian-way-to-style-fall-2026)
+    Updated: 2026-11-27T12:47:20Z
+    Author: Rovano Leather
+    Tags: Cropped Leather Jackets for Women, fall outfits, Italian-inspired style
   - [How to Care for a Leather Jacket | Rovano](https://rovanoleather.com/blogs/news/how-to-care-for-a-leather-jacket): How to Care for a Leather Jacket | Rovano
     Updated: 2026-11-18T13:48:00Z
     Author: Rovano Leather
