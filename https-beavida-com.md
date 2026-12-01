@@ -6,7 +6,7 @@
 - Timezone: Europe/Madrid
 - Created At: 2025-09-02T12:59:54Z
 - Contact Email: hello@beavida.com
-- Updated At: 2026-11-23T00:39:10.053Z
+- Updated At: 2026-12-01T00:32:48.920Z
 
 Welcome to Beavida
 
