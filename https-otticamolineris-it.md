@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2022-01-13T10:57:35Z
 - Contact Email: info@otticamolineris.it
-- Updated At: 2026-11-25T00:57:22.079Z
+- Updated At: 2026-12-02T01:03:16.799Z
 
 ## Products
 
@@ -47,7 +47,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716737475218_q45_4e73e540-d926-48fa-bd24-819fec5d8315.jpg?v=1791676871
     Price: 205,00 € EUR
 - [FT0526 TOM FORD - Ottica Molineris](https://otticamolineris.it/products/alasdhair-ft-0526): TOM FORD FT0526: occhiali da sole da uomo firmati TOM FORD, con montatura geometrica in metallo. Design e comfort si incontrano in un accessorio pensato per accompagnarti tutto il giorno.Misure: calibro 55 mm, ponte 17 mm, aste 145 mm. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-22T03:57:39Z
+  Updated: 2026-11-30T13:15:18Z
   Vendor: TOM FORD
   Product Type: Occhiali da sole
   Availability: Available
@@ -90,7 +90,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736389325_q45.jpg?v=1791421352
     Price: 210,00 € EUR
 - [FT0539 TOM FORD - Ottica Molineris](https://otticamolineris.it/products/andrea-02-ft-0539): TOM FORD FT0539: occhiali da sole da uomo firmati TOM FORD, con montatura rotonda in acetato. Design e comfort si incontrano in un accessorio pensato per accompagnarti tutto il giorno.Misure: calibro 48 mm, ponte 20 mm, aste 145 mm. Disponibile in 5 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-22T03:57:39Z
+  Updated: 2026-11-27T21:15:05Z
   Vendor: TOM FORD
   Product Type: Occhiali da sole
   Availability: Available
@@ -321,7 +321,7 @@
     Availability: Available
     Price: 172,00 € EUR
 - [BALLISTIC M FRAME 2.0 OO 9213 OAKLEY - Ottica Molineris](https://otticamolineris.it/products/ballistic-m-frame-2-0-oo-9213): OAKLEY BALLISTIC M FRAME 2.0 OO 9213: occhiali da sole da uomo firmati OAKLEY. Design e comfort si incontrano in un accessorio pensato per accompagnarti tutto il giorno.Le lenti in policarbonato offrono una visione nitida e confortevole in ogni condizione di luce.Misure: calibro 32 mm, ponte 13 mm, aste 136 mm. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-22T03:57:39Z
+  Updated: 2026-11-25T10:13:56Z
   Vendor: OAKLEY
   Product Type: Occhiali da sole
   Availability: Available
@@ -576,6 +576,13 @@
   - [53/17/140 / Rose gold pink](https://otticamolineris.it/products/butterfly-va-1015?variant=53491600654664)
     Availability: Available
     Price: 230,00 € EUR
+- [BUENA VISTA MK 3030 MICHAEL KORS - Ottica Molineris](https://otticamolineris.it/products/buena-vista-mk-3030): MICHAEL KORS BUENA VISTA MK 3030: un articolo firmato MICHAEL KORS della linea occhiali da vista, realizzato in metallo.Garanzia ufficiale di 2 anni. - Ottica Molineris
+  Updated: 2026-11-26T21:15:01Z
+  Vendor: MICHAEL KORS
+  Product Type: Occhiali da vista
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/0725125010078_q45.jpg?v=1783578856
+  Price: 130,00 € EUR
 - [BV1032O BOTTEGA VENETA - Ottica Molineris](https://otticamolineris.it/products/bv1032o): BOTTEGA VENETA BV1032O: un articolo firmato BOTTEGA VENETA della linea occhiali da vista, realizzato in acetato.Garanzia ufficiale di 2 anni. - Ottica Molineris
   Updated: 2026-11-17T13:57:46Z
   Vendor: BOTTEGA VENETA
@@ -601,7 +608,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/889652383422_q45_5e372e1a-24de-45bb-baa5-e492d5bf5c7f.jpg?v=1785510916
     Price: 345,00 € EUR
 - [CAILYE KATE SPADE - Ottica Molineris](https://otticamolineris.it/products/cailye): KATE SPADE NY CAILYE: un articolo firmato KATE SPADE NY della linea occhiali da vista, realizzato in acetato.Disponibile in 2 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:11Z
+  Updated: 2026-11-28T19:15:07Z
   Vendor: KATE SPADE NY
   Product Type: Occhiali da vista
   Availability: Available
@@ -772,13 +779,13 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736713045_q45.jpg?v=1791677086
     Price: 138,00 € EUR
 - [CARRERA 1014/S CARRERA - Ottica Molineris](https://otticamolineris.it/products/carrera-1014-s): Gli occhiali da sole da uomo CARRERA 1014/S presentano una montatura squadrata in poliammide dalle linee curate. Un modello versatile, facile da abbinare in ogni occasione.Misure: calibro 64 mm, ponte 10 mm, aste 135 mm. Disponibile in 8 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-10-30T13:12:45Z
+  Updated: 2026-12-01T09:15:20Z
   Vendor: CARRERA
   Product Type: Occhiali da sole
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/197737333751_q45.jpg?v=1791677056
   - [64/10/135 / Havana](https://otticamolineris.it/products/carrera-1014-s?variant=54269975593288)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/197737333751_q45.jpg?v=1791677056
     Price: 185,00 € EUR
   - [64/10/135 / Black ruthenium](https://otticamolineris.it/products/carrera-1014-s?variant=54269975626056)
@@ -964,7 +971,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/8053672788761_q45.jpg?v=1790084235
     Price: 173,00 € EUR
 - [CARRERA 8055/S CARRERA - Ottica Molineris](https://otticamolineris.it/products/carrera-8055-s): CARRERA 8055/S è un modello di occhiali da sole da uomo firmato CARRERA caratterizzato da una montatura rettangolare in poliammide. Design e comfort si incontrano in un accessorio pensato per accompagnarti tutto il giorno.Misure: calibro 58 mm, ponte 16 mm, aste 145 mm. Disponibile in 4 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-23T19:12:47Z
+  Updated: 2026-11-28T19:15:26Z
   Vendor: CARRERA
   Product Type: Occhiali da sole
   Availability: Available
@@ -1063,7 +1070,7 @@
   Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/4251386521238_q45.jpg?v=1783578871
   Price: 418,00 € EUR
 - [CAZAL 6004-3 - Ottica Molineris](https://otticamolineris.it/products/cazal-6004-3): Occhiali da sole originali Cazal CAZAL 6004-3. Modello unisex, di forma geometrica della collezione Cazal 2023. La montatura è in acetato. Tutti gli occhiali da sole sono originali e garantiti. E’ moda, design, attitudine. . . Parliamo della collezione Cazal. . . che vi lascerà a bocca aperta! Il brand propone una collezione creata negli anni '80, uno stile che ha definito la scena hip-hop di New York, fino ad oggi. Montature in acetato massiccio che sono diventate lo stile e lo status symbol di rapper e break-dancers. Le forme stravaganti e il design audace sono uniche nel loro aspetto e parlano una lingua che è estranea agli scettici di design. - Ottica Molineris
-  Updated: 2026-11-23T03:26:27Z
+  Updated: 2026-12-01T23:49:32Z
   Vendor: Cazal
   Product Type: Occhiali da sole
   Availability: Available
@@ -1144,7 +1151,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/827886223435_q45.jpg?v=1791676867
     Price: 100,00 € EUR
 - [CF 7004/S CHIARA FERRAGNI - Ottica Molineris](https://otticamolineris.it/products/cf-7004-s): CHIARA FERRAGNI CF 7004/S: occhiali da sole da donna firmati CHIARA FERRAGNI, con montatura ovale in propionato. Un modello versatile, facile da abbinare in ogni occasione.Misure: calibro 50 mm, ponte 21 mm, aste 140 mm. Disponibile in 2 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:07Z
+  Updated: 2026-11-27T19:15:52Z
   Vendor: CHIARA FERRAGNI
   Product Type: Occhiali da sole
   Availability: Available
@@ -1239,7 +1246,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/4251386521276_q45_1665e068-a9b9-4576-b52e-a2438a74f704.jpg?v=1783430850
     Price: 438,00 € EUR
 - [CK20527 CALVIN KLEIN - Ottica Molineris](https://otticamolineris.it/products/ck20527): CALVIN KLEIN CK20527: un articolo firmato CALVIN KLEIN della linea occhiali da vista, realizzato in acetato.Disponibile in 6 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-23T09:12:40Z
+  Updated: 2026-12-01T09:15:15Z
   Vendor: CALVIN KLEIN
   Product Type: Occhiali da vista
   Availability: Available
@@ -1252,7 +1259,7 @@
     Availability: Not Available
     Price: 116,00 € EUR
   - [49/20/145 / Black (001)](https://otticamolineris.it/products/ck20527?variant=54269857562952)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/883901131499_q45_431d9bf2-1d01-4bae-8e6f-45ffd36ab075.jpg?v=1793887947
     Price: 149,90 € EUR
   - [49/20/145 / Crystal beige](https://otticamolineris.it/products/ck20527?variant=54264856707400)
@@ -1484,7 +1491,7 @@
     Availability: Available
     Price: 221,00 € EUR
 - [DB 1015 DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-1015): DAVID BECKHAM DB 1015: un articolo firmato DAVID BECKHAM della linea occhiali da vista, realizzato in metallo.Disponibile in 4 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-20T19:13:06Z
+  Updated: 2026-12-01T19:16:37Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da vista
   Availability: Available
@@ -1509,7 +1516,7 @@
     Availability: Not Available
     Price: 120,00 € EUR
 - [DB 1061/S DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-1061-s): DAVID BECKHAM DB 1061/S: occhiali da sole da uomo firmati DAVID BECKHAM, con montatura in acciaio. Un modello versatile, facile da abbinare in ogni occasione.Misure: calibro 58 mm, ponte 17 mm, aste 145 mm. Disponibile in 3 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:06Z
+  Updated: 2026-11-28T19:15:21Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da sole
   Availability: Available
@@ -1545,7 +1552,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736692050_q45_41c5999f-18b6-40fc-8ba1-efd7eed03e1a.jpg?v=1791421484
     Price: 215,00 € EUR
 - [DB 7000/S BOLD DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-7000-s-bold): DAVID BECKHAM DB 7000/S BOLD: occhiali da sole da uomo firmati DAVID BECKHAM, con montatura in acetato. Un equilibrio riuscito tra carattere e leggerezza.Misure: calibro 52 mm, ponte 20 mm, aste 145 mm. Disponibile in 5 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-24T19:13:37Z
+  Updated: 2026-12-01T19:16:48Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da sole
   Availability: Available
@@ -1583,7 +1590,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736793597_q45.jpg?v=1791676881
     Price: 279,00 € EUR
 - [DB 7025 DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-7025): DAVID BECKHAM DB 7025: un articolo firmato DAVID BECKHAM della linea occhiali da vista, realizzato in acetato.Disponibile in 4 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:07Z
+  Updated: 2026-12-01T19:15:51Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da vista
   Availability: Available
@@ -1596,7 +1603,7 @@
     Availability: Available
     Price: 129,00 € EUR
   - [52/20/145 / Black](https://otticamolineris.it/products/db-7025?variant=54244143661384)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736325910_q45.jpg?v=1791421271
     Price: 215,00 € EUR
   - [52/20/145 / Brown havana](https://otticamolineris.it/products/db-7025?variant=53491272515912)
@@ -1678,7 +1685,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736431000_q45_f62e490b-3175-4f88-8186-63814d3a8368.jpg?v=1791421434
     Price: 169,00 € EUR
 - [DB 7075/G DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-7075-g): DAVID BECKHAM DB 7075/G: un articolo firmato DAVID BECKHAM della linea occhiali da vista, realizzato in metallo.Disponibile in 2 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:11Z
+  Updated: 2026-12-01T19:16:07Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da vista
   Availability: Available
@@ -1692,7 +1699,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736433332_q45.jpg?v=1791676897
     Price: 269,00 € EUR
 - [DB 1018 DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-1018): DAVID BECKHAM DB 1018: un articolo firmato DAVID BECKHAM della linea occhiali da vista, realizzato in acetato.Disponibile in 18 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:14Z
+  Updated: 2026-11-27T19:15:52Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da vista
   Availability: Available
@@ -1742,7 +1749,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736431109_q45_6c661b2b-7a54-478e-92fa-13652bad9901.jpg?v=1791676969
     Price: 179,00 € EUR
   - [47/20/145 / Grey](https://otticamolineris.it/products/db-1018?variant=54252759581000)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736431116_q45_717c6c67-e8d2-4006-86d8-958d10f3fa32.jpg?v=1791676969
     Price: 179,00 € EUR
   - [49/20/150 / Grey](https://otticamolineris.it/products/db-1018?variant=53491147309384)
@@ -1809,7 +1816,7 @@
     Availability: Not Available
     Price: 219,00 € EUR
 - [DB 1007/S - Ottica Molineris](https://otticamolineris.it/products/db-1007-s): Occhiali da sole originali David Beckham DB 1007/S. Modello uomo, di forma arrotondata della collezione David Beckham 2023. La montatura è in acetato. Tutti gli occhiali da sole sono originali e garantiti. "Il mio percorso di stile mi ha insegnato il potere della semplicità e l'importanza dei dettagli e dell'artigianato". David Beckham ha curato una collezione di montature senza tempo realizzate con i migliori materiali. Il suo gusto esigente e il suo occhio per i dettagli hanno unito un'estetica contemporanea eccezionale all'artigianato tradizionale. Il marchio riflette la visione di David, con una costante dedizione alla qualità. - Ottica Molineris
-  Updated: 2026-11-21T10:37:03Z
+  Updated: 2026-12-01T09:15:36Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da sole
   Availability: Available
@@ -1875,7 +1882,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/827886072811_q45.jpg?v=1790084324
     Price: 179,00 € EUR
   - [49/24/145 / Green](https://otticamolineris.it/products/db-1007-s?variant=54110036066632)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/827886532940_q45.jpg?v=1790084323
     Price: 179,00 € EUR
   - [49/24/145 / Yellow](https://otticamolineris.it/products/db-1007-s?variant=54110036099400)
@@ -1905,7 +1912,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736326405_q45.jpg?v=1791586876
     Price: 259,00 € EUR
 - [DB 1019 DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-1019): DAVID BECKHAM DB 1019: un articolo firmato DAVID BECKHAM della linea occhiali da vista, realizzato in acetato.Disponibile in 12 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:14Z
+  Updated: 2026-12-01T19:16:35Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da vista
   Availability: Available
@@ -1927,7 +1934,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736255583_q45_e4519b33-8ab5-48c5-9739-8bbeb7980e68.jpg?v=1794478371
     Price: 179,00 € EUR
   - [54/16/150 / Black](https://otticamolineris.it/products/db-1019?variant=53491152453960)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736255590_q45_22213589-8720-444d-95a0-df9dd9435d6d.jpg?v=1794478370
     Price: 179,00 € EUR
   - [54/16/150 / Brown havana](https://otticamolineris.it/products/db-1019?variant=54264247058760)
@@ -1986,7 +1993,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/827886526321_q45.jpg?v=1794478370
     Price: 175,00 € EUR
 - [FT0834 TOM FORD - Ottica Molineris](https://otticamolineris.it/products/dante-ft-0834): TOM FORD FT0834: occhiali da sole da uomo firmati TOM FORD, con montatura rotonda in acetato. Un modello versatile, facile da abbinare in ogni occasione.Misure: calibro 50 mm, ponte 21 mm, aste 145 mm. Disponibile in 3 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-24T17:12:38Z
+  Updated: 2026-11-26T09:16:25Z
   Vendor: TOM FORD
   Product Type: Occhiali da sole
   Availability: Available
@@ -2016,7 +2023,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/889214218964_q45.jpg?v=1791677084
     Price: 280,00 € EUR
 - [DB 1036/S DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-1036-s): DAVID BECKHAM DB 1036/S: occhiali da sole da uomo firmati DAVID BECKHAM, con montatura in acetato. Design e comfort si incontrano in un accessorio pensato per accompagnarti tutto il giorno.Misure: calibro 49 mm, ponte 23 mm, aste 145 mm. Disponibile in 9 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-22T05:12:25Z
+  Updated: 2026-12-01T09:15:27Z
   Vendor: DAVID BECKHAM
   Product Type: Occhiali da sole
   Availability: Available
@@ -2030,7 +2037,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736324401_q45.jpg?v=1791676974
     Price: 179,00 € EUR
   - [49/23/145 / Black horn](https://otticamolineris.it/products/db-1036-s?variant=54252766232904)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736324418_q45_d11f624b-84a1-4030-b7ba-71acd3a19eac.jpg?v=1791676975
     Price: 179,00 € EUR
   - [49/23/145 / Red havana](https://otticamolineris.it/products/db-1036-s?variant=54269934272840)
@@ -2046,7 +2053,7 @@
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736431185_q45.jpg?v=1791676974
     Price: 179,00 € EUR
   - [49/23/145 / Grey](https://otticamolineris.it/products/db-1036-s?variant=54210659516744)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736431192_q45_6514b77e-a4d2-4a19-8bc6-647e842dfcf1.jpg?v=1791676974
     Price: 179,00 € EUR
   - [49/23/145 / Mud](https://otticamolineris.it/products/db-1036-s?variant=54264254792008)
@@ -2057,91 +2064,55 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/827886072842_q45_380ea052-895f-488b-9115-5e3e7556723f.jpg?v=1791676974
     Price: 179,00 € EUR
-- [DB 1045/S DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-1045-s): DAVID BECKHAM DB 1045/S: occhiali da sole da uomo firmati DAVID BECKHAM, con montatura rettangolare in acetato. Un modello versatile, facile da abbinare in ogni occasione.Misure: calibro 54 mm, ponte 18 mm, aste 145 mm. Disponibile in 4 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-21T10:37:08Z
-  Vendor: DAVID BECKHAM
-  Product Type: Occhiali da sole
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365503_q45.jpg?v=1791421461
-  - [54/18/145 / Havana](https://otticamolineris.it/products/db-1045-s?variant=54244330307912)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365503_q45.jpg?v=1791421461
-    Price: 185,00 € EUR
-  - [54/18/145 / Black](https://otticamolineris.it/products/db-1045-s?variant=54231559864648)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365510_q45.jpg?v=1791421461
-    Price: 185,00 € EUR
-  - [54/18/145 / Black silver](https://otticamolineris.it/products/db-1045-s?variant=54244330340680)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365527_q45.jpg?v=1791421461
-    Price: 215,00 € EUR
-  - [54/18/145 / Brown havana](https://otticamolineris.it/products/db-1045-s?variant=53466140082504)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365534_q45_58990900-4097-4d8a-baeb-f71f23df3056.jpg?v=1791421461
-    Price: 185,00 € EUR
-- [DB 1039/S/FD DAVID BECKHAM - Ottica Molineris](https://otticamolineris.it/products/db-1039-s-fd-folding): Gli occhiali da sole da uomo DAVID BECKHAM DB 1039/S/FD presentano una montatura a goccia in poliammide dalle linee curate. Un equilibrio riuscito tra carattere e leggerezza.Misure: calibro 54 mm, ponte 20 mm, aste 140 mm. Disponibile in 2 varianti colore. Garanzia ufficiale di 2 anni. - Ottica Molineris
-  Updated: 2026-11-22T03:57:42Z
-  Vendor: DAVID BECKHAM
-  Product Type: Occhiali da sole
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365862_q45_dd3c2f43-5ff2-4d57-b5d5-ae11cd71f5ac.jpg?v=1783430928
-  - [54/20/140 / Havana](https://otticamolineris.it/products/db-1039-s-fd-folding?variant=53466136674632)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365848_q45_72730eb9-d162-4080-b0bc-c59e29b3e73a.jpg?v=1783430928
-    Price: 299,00 € EUR
-  - [54/20/140 / Black gold](https://otticamolineris.it/products/db-1039-s-fd-folding?variant=53466136707400)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0622/6273/9179/files/716736365862_q45_dd3c2f43-5ff2-4d57-b5d5-ae11cd71f5ac.jpg?v=1783430928
-    Price: 299,00 € EUR
-[List Continued](https://otticamolineris.it/a/llms-agent/llms.txt?shop=molineris.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3ODYwNTUyNTY0OTcxLCJsYXN0X3ZhbHVlIjoiNzg2MDU1MjU2NDk3MSJ9)
+[List Continued](https://otticamolineris.it/a/llms-agent/llms.txt?shop=molineris.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3ODYwNTUxMzg1MzIzLCJsYXN0X3ZhbHVlIjoiNzg2MDU1MTM4NTMyMyJ9)
 
 ## Collections
 
 - [Donna](https://otticamolineris.it/collections/donna): - Ottica Molineris
-  Updated: 2026-11-25T00:12:47Z
-  Total Products: 33296
+  Updated: 2026-12-01T22:14:47Z
+  Total Products: 33285
 - [Uomo](https://otticamolineris.it/collections/uomo): - Ottica Molineris
-  Updated: 2026-11-25T00:12:47Z
-  Total Products: 31165
+  Updated: 2026-12-01T22:14:47Z
+  Total Products: 31115
 - [Occhiali da sole uomo](https://otticamolineris.it/collections/occhiali-da-sole): Definisci il tuo stile con la collezione di occhiali da sole da uomo di Ottica Molineris. Una selezione pensata per l'uomo contemporaneo che esige il massimo in termini di protezione visiva, materiali premium e design inconfondibile. Che tu preferisca l'eleganza di una montatura squadrata, il fascino retrò di un modello aviatore o linee più sportive e avvolgenti, qui troverai l'occhiale perfetto per ogni occasione. Il nostro catalogo spazia dal lusso assoluto di Cartier e Tom Ford, alle forme decise di Cazal, fino allo stile dinamico e versatile di brand come Calvin Klein, Arnette e Oliver Peoples. - Ottica Molineris
-  Updated: 2026-11-24T19:14:32Z
-  Total Products: 3467
+  Updated: 2026-12-01T19:17:31Z
+  Total Products: 3442
 - [Occhiali da vista uomo](https://otticamolineris.it/collections/occhiali-da-vista-uomo): Praticità, resistenza e uno stile che non passa mai di moda: scopri la linea di occhiali da vista da uomo di Ottica Molineris. Una proposta di montature progettate per accompagnarti in ogni momento della giornata, dal lavoro al tempo libero, garantendo sempre un comfort assoluto e una visione nitida. Scegli tra modelli classici in tartaruga, eleganti forme tondeggianti o versatili montature rettangolari. Un'attenzione particolare è riservata alle collezioni Hally & Son, che uniscono l'artigianalità di ispirazione vintage a soluzioni moderne e intelligenti, come i comodissimi occhiali da vista dotati di clip-on solare magnetico, perfetti per trasformare il tuo occhiale da vista in un occhiale da sole in un solo istante. - Ottica Molineris
   Updated: 2026-10-15T10:18:44Z
   Total Products: 21
 - [Occhiali da sole donna](https://otticamolineris.it/collections/occhiali-da-sole-donna): Scopri la selezione esclusiva di occhiali da sole da donna curata da Ottica Molineris. Che tu stia cercando una montatura oversize per un look da diva, un intramontabile modello cat-eye o linee geometriche moderne, il nostro catalogo offre le migliori soluzioni per esaltare il tuo viso proteggendo i tuoi occhi dai raggi UV. Nel nostro shop online e nel nostro punto vendita di Biella, proponiamo solo marchi di altissima qualità che uniscono design ricercato e lenti certificate. Lasciati conquistare dall'eleganza senza tempo di Tom Ford e Saint Laurent, dal fascino iconico di Prada, o dallo stile audace di Cazal e Oliver Peoples. - Ottica Molineris
-  Updated: 2026-11-24T21:13:12Z
-  Total Products: 4813
+  Updated: 2026-12-01T21:15:41Z
+  Total Products: 4768
 - [Occhiali da vista donna](https://otticamolineris.it/collections/occhiali-da-vista-donna): L'occhiale da vista è diventato molto più di una necessità: è l'accessorio di stile che definisce il tuo volto ogni giorno. La collezione di occhiali da vista da donna di Ottica Molineris è pensata per offrirti il perfetto equilibrio tra estetica raffinata, leggerezza e comfort visivo prolungato. Abbiamo selezionato con cura montature capaci di valorizzare ogni fisionomia, dai modelli in acetato più spessi e di carattere, fino alle montature in metallo ultra-sottili per un look minimal chic. Esplora il nostro catalogo e scopri le ultime novità firmate Givenchy, l'ironia pop di Love Moschino, il design contemporaneo di Mila ZB e l'eleganza vintage di Hally & Son. - Ottica Molineris
   Updated: 2026-10-15T10:18:44Z
   Total Products: 29
 - [Nike](https://otticamolineris.it/collections/nike): La collezione di occhiali Nike soddisfa le esigenze di ogni atleta. Fedele alla sua missione, la collezione di occhiali Nike offre una tecnologia superiore. - Ottica Molineris
-  Updated: 2026-11-24T18:13:21Z
-  Total Products: 410
+  Updated: 2026-12-01T09:16:08Z
+  Total Products: 411
 - [Prada](https://otticamolineris.it/collections/prada): Gli occhiali di Prada sono tra i più brillanti, colorati e briosi. Spesso anticipano e influenzano le tendenze future: da design ricercati arricchiti da particolari preziosi a modelli vintage in diverse nuance di colori. Una collezione imperdibile per chi vuole mostrare un’eleganza aristocratica. - Ottica Molineris
-  Updated: 2026-11-24T10:13:20Z
-  Total Products: 91
+  Updated: 2026-11-27T21:15:45Z
+  Total Products: 92
 - [Oakley](https://otticamolineris.it/collections/oakley): Da quasi 40 anni Oakley sperimenta nuove tecnologie per i suoi occhiali, fondendo scienza ed arte. A questo marchio sono stati riconosciuti oltre seicento brevetti in tutto il mondo. Oggi Oakley è sinonimo di eccellenza per coloro che affrontano la vita senza scendere a compromessi. Per questa ragione è il brand preferito degli sportivi. - Ottica Molineris
-  Updated: 2026-11-23T21:13:05Z
-  Total Products: 114
+  Updated: 2026-12-01T06:15:51Z
+  Total Products: 116
 - [David Beckham](https://otticamolineris.it/collections/david-beckham): "Il mio percorso di stile mi ha insegnato il potere della semplicità e l'importanza dei dettagli e dell'artigianato". David Beckham ha curato una collezione di montature senza tempo realizzate con i migliori materiali. Il suo gusto esigente e il suo occhio per i dettagli hanno unito un'estetica contemporanea eccezionale all'artigianato tradizionale. Il marchio riflette la visione di David, con una costante dedizione alla qualità. - Ottica Molineris
-  Updated: 2026-11-24T19:14:05Z
-  Total Products: 269
+  Updated: 2026-12-01T19:17:14Z
+  Total Products: 262
 - [Coach](https://otticamolineris.it/collections/coach): Fondato nel 1941 come laboratorio a conduzione familiare in un loft di Manhattan, Coach è diventato un marchio di moda americano leader per donne e uomini in tutto il mondo. La collezione di occhiali Coach esprime perfettamente lo stile newyorkese senza sforzo e l'autentica eredità americana. - Ottica Molineris
   Updated: 2026-11-17T10:14:06Z
   Total Products: 1
 - [Michael Kors](https://otticamolineris.it/collections/michael-kors): Fondato nel 1981 Michael Kors propone un lifestyle da perfetto jet setter. Uno stile tanto sofisticato quando indulgente, tanto iconico quanto moderno. La collezione di occhiali unisce al lusso una squisita fattura e un glamour esplosivo. - Ottica Molineris
-  Updated: 2026-11-18T19:13:11Z
-  Total Products: 112
+  Updated: 2026-11-26T21:15:35Z
+  Total Products: 113
 - [Tory Burch](https://otticamolineris.it/collections/tory-burch): Tory Burch è un marchio americano di lifestyle di lusso: conosciuta per la sua estetica preppy bohémien, Tory Burch ha lanciato la sua collezione di occhiali con Luxottica nel 2009. Il suo uso audace di colori, stampe grafiche e dettagli eclettici sono tutti segni del marchio. - Ottica Molineris
   Updated: 2026-11-17T10:14:37Z
   Total Products: 1
 - [Versace](https://otticamolineris.it/collections/versace): Versace è il marchio moda e lifestyle dedicato a chi ama il lusso glamurous e desidera distinguersi con uno stile unico e personale. Il design innovativo e raffinato delle collezioni di occhiali Versace celebra l’ esclusività e l’eleganza senza tempo della Maison. - Ottica Molineris
-  Updated: 2026-11-20T11:12:58Z
+  Updated: 2026-11-28T16:15:31Z
   Total Products: 96
 - [Dita](https://otticamolineris.it/collections/dita): La collezione Dita si ispira alle montature in voga tra gli anni 50 e gli anni 80 che imitavano le bobine del cinema hollywoodiano. Ora sono ideati con materiali moderni e con un ideale contemporaneo. I designer Dita hanno una filosofia precisa in mente: “non vediamo le cose come sono, le vediamo come siamo." - Ottica Molineris
-  Updated: 2026-11-21T05:13:11Z
-  Total Products: 36
+  Updated: 2026-11-26T12:15:50Z
+  Total Products: 38
 - [Thom Browne](https://otticamolineris.it/collections/thom-browne): Il designer Thom Browne spicca nel suo settore per l'artigianalità e l'attenzione quasi ossessiva ai dettagli che utilizza. Nella collezione metallo le montature sono realizzate con titanio di alta qualità assicurando resistenza, leggerezza e comfort. Ma in generale ogni occhiale Thom Browne è un pezzo d'arte al quale nessuno potrà resistere. - Ottica Molineris
   Updated: 2026-11-17T10:15:21Z
   Total Products: 10
@@ -2149,77 +2120,77 @@
   Updated: 2026-10-13T20:50:29Z
   Total Products: 0
 - [Oliver Peoples](https://otticamolineris.it/collections/oliver-peoples): Gusto retrò, eleganza e grande attenzione ai dettagli e alla qualità dei materiali. Chi sceglie gli occhiali Oliver Peoples vuole modelli senza tempo che non si conformino alle tendenze stagionali, ma che siano sempre attuali. - Ottica Molineris
-  Updated: 2026-11-21T02:13:17Z
-  Total Products: 68
+  Updated: 2026-12-01T22:15:21Z
+  Total Products: 71
 - [Calvin Klein](https://otticamolineris.it/collections/calvin-klein): La nuova collezione di occhiali da uomo e da donna CALVIN KLEIN offre uno stile audace e contemporaneo e un'estetica seducente, spesso minimale. È ricercata, attuale e alla moda. Con palette di colori audaci, design distintivo e mix di materiali, la collezione è un ritratto aggiornato e autentico del marchio iconico. - Ottica Molineris
-  Updated: 2026-11-24T19:13:56Z
-  Total Products: 624
+  Updated: 2026-12-01T09:15:56Z
+  Total Products: 618
 - [Calvin Klein Jeans](https://otticamolineris.it/collections/calvin-klein-jeans): Gli occhiali CALVIN KLEIN JEANS offrono un design senza tempo che attira l'attenzione per la sobrietà e l’elegante semplicità, oltre che per gli esclusivi elementi di design ripresi dalla linea denim. La nuova collezione eyewear CALVIN KLEIN JEANS presenta una gamma di modelli di tendenza che presentano lenti flash e combinazioni di colori uniche. Tocchi di colore e un mix deciso di materiali interpretano l'immagine sexy e giovane del marchio. - Ottica Molineris
   Updated: 2026-10-13T20:50:35Z
   Total Products: 97
 - [Salvatore Ferragamo](https://otticamolineris.it/collections/salvatore-ferragamo): La collezione di occhiali Salvatore Ferragamo presenta modelli caratterizzati da un design classico e sobrio. La linea, pensata sia per le donne sia per gli uomini, vanta occhiali realizzati in acetato e metallo ma anche decorati con dettagli di cristalli e pelle. Per essere glam in ogni occasione. - Ottica Molineris
-  Updated: 2026-11-18T12:13:09Z
-  Total Products: 33
+  Updated: 2026-11-26T19:16:40Z
+  Total Products: 32
 - [Lacoste](https://otticamolineris.it/collections/lacoste): La collezione di occhiali Lacoste comprende colori vivaci, la trama classica piquet ed il sempre riconoscibile logo del coccodrillo. Una collezione elegante caratterizzata da uno stile preciso. - Ottica Molineris
-  Updated: 2026-11-22T19:13:39Z
-  Total Products: 287
+  Updated: 2026-12-01T09:16:07Z
+  Total Products: 284
 - [Liu Jo](https://otticamolineris.it/collections/liu-jo): Liu Jo è sinonimo di stile moderno Italiano, fondato nei primi anni ’90. La filosofia del brand si basa sul voler sottolineare la naturale femminilità e bellezza di ogni donna. Lo stile Liu Jo eyewear è sempre raffinato, glamour, aperto all’interpretazione personale di ogni donna, femminile e seducente, un marchio sempre rivolto al futuro pur rimanendo fedele alle proprie radici. - Ottica Molineris
-  Updated: 2026-11-18T09:13:31Z
+  Updated: 2026-11-26T09:17:04Z
   Total Products: 195
 - [Arnette](https://otticamolineris.it/collections/arnette): Se pratichi sport da tavola e quel che cerchi è massimo comfort la collezione eyewear di Arnette è quello che stai cercando. Nato nel 1992, questo brand è stato fin da subito amato da surfisti e snowboarder. I modelli, oltre che dalla massima funzionalità, sono caratterizzati da un design accattivante. - Ottica Molineris
   Updated: 2026-11-17T10:14:09Z
   Total Products: 31
 - [Gucci](https://otticamolineris.it/collections/gucci): Fondata a Firenze nel 1921 Gucci è una delle marche protagoniste della scena mondiale della moda e del lusso. All'inizio del 2015 Gucci si è imbarcata nel capitolo successivo della sua storia, sotto la direzione creativa di Alessandro Michele, con l'introduzione di una nuova visione. Eclettico, romantico, e soprattutto contemporaneo, Gucci sta attualmente reinventando un approccio alla moda completamente moderno, ridefinendo così il lusso del 21esimo secolo. - Ottica Molineris
-  Updated: 2026-11-24T16:14:13Z
-  Total Products: 187
+  Updated: 2026-12-01T11:16:19Z
+  Total Products: 186
 - [Police](https://otticamolineris.it/collections/police): Police è sinonimo di stile underground. Questo brand, con le sue linee aggressive, è molto amato dai giovani che hanno un animo forte, sexy e ribelle. gli occhiali Police sono per chiunque possegga una personalità magnetica e indipendente. - Ottica Molineris
-  Updated: 2026-11-24T19:13:37Z
-  Total Products: 426
+  Updated: 2026-11-30T09:16:43Z
+  Total Products: 432
 - [Lozza](https://otticamolineris.it/collections/lozza): Nata nel 1878, Lozza è la più antica azienda italiana di occhiali. Si è sempre distinta con modelli sobri e raffinati. Le linee vintage rivisitano gli anni ‘70, che pur nella novità hanno un forte potere evocativo, con articoli classici ed eleganti. - Ottica Molineris
-  Updated: 2026-11-24T18:13:12Z
+  Updated: 2026-11-30T09:16:50Z
   Total Products: 211
 - [Chopard](https://otticamolineris.it/collections/chopard): La collezione di occhiali Chopard è ispirata ai concetti di alta gioielleria e orologeria che la casa svizzera ha proposto negli anni. ICE CUBE, RADIANT EXTRAVAGANZA e HAPPY DIAMONDS sono le linee guida del loro design raffinato, elegante e contemporaneo. Il risultato è una collezione esclusiva dove l’alta gioielleria e l’orologeria di qualità si fondono creando dei stili unici e sorprendenti. - Ottica Molineris
-  Updated: 2026-11-24T19:14:22Z
-  Total Products: 91
+  Updated: 2026-11-30T09:16:36Z
+  Total Products: 83
 - [Furla](https://otticamolineris.it/collections/furla): Linee morbide e raffinate per una clientela esigente e di stile sempre attenta alla moda. Questi i fondamenti del brand Furla, casa di moda creata nel 1927. Materiali di qualità e tecnologie avanzate per chi è sicuro di sè e vuole essere sempre alla moda. - Ottica Molineris
-  Updated: 2026-11-23T19:13:27Z
-  Total Products: 208
+  Updated: 2026-12-01T19:17:10Z
+  Total Products: 215
 - [Garrett Leight](https://otticamolineris.it/collections/garrett-leight): Concepita a Venice Beach e modellata in L.A. la collezione eyewear Garrett Leight è cool e easy, ispirata allo stile di vita californiano. Garrett si impegna a produrre occhiali che combinano alta artigianalità ad un' estetica senza tempo... - Ottica Molineris
-  Updated: 2026-11-24T06:13:14Z
-  Total Products: 53
+  Updated: 2026-12-01T02:15:08Z
+  Total Products: 49
 - [Rodenstock](https://otticamolineris.it/collections/rodenstock): Il marchio Rodenstock è sinonimo di prodotti altamente sofisticati dal punto di vista tecnologico ed eccellenti dal punto di vista qualitativo. Questo è l’unico brand a prestare attenzione e produrre sia montature che lenti. Da qui nascono le soluzioni per creare prodotti innovativi. La collezione spazia tra modelli classici, garantendo ampia scelta e comfort alla clientela. - Ottica Molineris
-  Updated: 2026-11-19T16:12:33Z
-  Total Products: 191
+  Updated: 2026-11-30T09:17:02Z
+  Total Products: 187
 - [Porsche Design](https://otticamolineris.it/collections/porsche-design): Passione, performance, purezza, precisione. Questi i quattro pilastri del marchio Porsche Design. Le forme sono pulite e lineari, ottenute con l’impiego dei materiali più avanzati e di primissima qualità. Il lusso è essenziale, figlio di un classicismo moderno. - Ottica Molineris
-  Updated: 2026-11-24T18:13:27Z
+  Updated: 2026-11-30T09:17:00Z
   Total Products: 137
 - [Mykita](https://otticamolineris.it/collections/mykita): MYKITA porta un’ondata di novità nelle tendenze eyewear. L’acciaio freddo e lucente nelle sue forme radical incontra le linee calde e i colori intensi dell’acetato: una straordinaria varietà di materiali e superfici frutto di sapiente maestria e nuove tecnologie. Per creazioni sempre moderne e sorprendenti! - Ottica Molineris
-  Updated: 2026-11-25T00:13:22Z
-  Total Products: 24
+  Updated: 2026-12-01T20:17:25Z
+  Total Products: 21
 - [Cazal](https://otticamolineris.it/collections/cazal): E’ moda, design, attitudine...Parliamo della collezione Cazal...che vi lascerà a bocca aperta! Il brand propone una collezione creata negli anni '80, uno stile che ha definito la scena hip-hop di New York, fino ad oggi. Montature in acetato massiccio che sono diventate lo stile e lo status symbol di rapper e break-dancers. Le forme stravaganti e il design audace sono uniche nel loro aspetto e parlano una lingua che è estranea agli scettici di design. - Ottica Molineris
   Updated: 2026-11-17T10:15:17Z
   Total Products: 45
 - [Maui Jim](https://otticamolineris.it/collections/maui-jim): La filosofia Maui Jim si contraddistingue dall'Aloha Spirit. La “ohana” ("famiglia", in Hawaiano) Maui Jim crea con passione i migliori occhiali da sole del pianeta. "Perché, a fine giornata, vogliamo vedere il mondo al meglio, come voi, ovunque viviate. Aloha, amici!" è lo slogan del brand. - Ottica Molineris
-  Updated: 2026-11-17T10:14:49Z
-  Total Products: 40
+  Updated: 2026-11-28T01:21:18Z
+  Total Products: 36
 - [Moschino](https://otticamolineris.it/collections/moschino): Creativo, ironico, dissacrante… ecco a voi Moschino! Sotto la direzione creativa di Jeremy Scott, Moschino si distingue per la sua abilità di abbinare elementi di glamour satirico al lusso! Gli occhiali riportano gli elementi iconici del brand: le catene, le borchie, l’orsetto, tutti riproposti in chiave moderna e unica. - Ottica Molineris
-  Updated: 2026-11-24T19:13:59Z
-  Total Products: 205
+  Updated: 2026-12-01T09:15:57Z
+  Total Products: 198
 - [Hugo Boss](https://otticamolineris.it/collections/hugo-boss): La collezione di occhiali Boss - Hugo Boss racchiude in sé classe e fine eleganza, attenzione ai dettagli ed ai materiali di grande qualità. I prodotti BOSS, con uno stile che ben si adatta ad ogni situazione, riflettono un'ispirazione classica. - Ottica Molineris
-  Updated: 2026-11-24T19:14:32Z
-  Total Products: 752
+  Updated: 2026-12-01T19:17:12Z
+  Total Products: 747
 - [Jimmy Choo](https://otticamolineris.it/collections/jimmy-choo): La collezione di occhiali di Jimmy Choo propone occhiali dedicati ad una donna dall’eleganza moderna e seducente. Lo stile è sofisticato, impreziosito dal tocco glamour di cristalli o dettagli glitter, che aggiungono un’allure audace ad un design senza tempo. - Ottica Molineris
-  Updated: 2026-11-24T19:14:28Z
-  Total Products: 113
+  Updated: 2026-12-01T19:17:14Z
+  Total Products: 111
 - [Tommy Hilfiger](https://otticamolineris.it/collections/tommy-hilfiger): La collezione di occhiali Tommy Hilfiger incarna lo stile di vita preppy e contorto del marchio, che è diventato un simbolo globale dello spirito americano. Gli occhiali sono stati appositamente progettati con un tocco classico e moderno che rispecchia lo stile di Tommy Hilfiger. - Ottica Molineris
-  Updated: 2026-11-24T19:13:59Z
-  Total Products: 373
+  Updated: 2026-11-30T10:16:12Z
+  Total Products: 368
 - [Carrera](https://otticamolineris.it/collections/carrera): Con tecnologie di ultima generazione e un design sempre attuale, l’heritage sportiva di Carrera contamina l’urban style, fondendo perfettamente le due anime del brand. Gli occhiali Carrera sono vintage, sempre in linea con le ultime tendenze ma ispirati dai modelli cult del passato e modelli sportivi con un elevato contenuto di design e protezione. - Ottica Molineris
-  Updated: 2026-11-24T19:14:10Z
-  Total Products: 365
+  Updated: 2026-12-01T09:15:55Z
+  Total Products: 363
 - [Polaroid](https://otticamolineris.it/collections/polaroid): POLAROID eyewear è creato per permettere alle persone di vedere il mondo da un altro punto di vista: oltre il riverbero, oltre la superficie, oltre il già visto – per scoprire prospettive inaspettate e sempre nuove. Grazie alle leggendarie lenti polarizzate del marchio, gli occhiali da sole POLAROID ti permettono di vedere oltre, garantendo una visione perfetta ed una protezione assoluta, ma mantenendo sempre un carattere fresco e playful. - Ottica Molineris
-  Updated: 2026-11-24T10:13:27Z
-  Total Products: 584
+  Updated: 2026-12-01T19:16:53Z
+  Total Products: 589
 - [Love Moschino](https://otticamolineris.it/collections/love-moschino): Love Moschino è la linea contemporary del brand Moschino. Un mix di leggerezza ed ironia che creano un cocktail irresistibile, dando vita a collezioni che hanno come spunto i concetti di “peace and love”, con creatività e spensieratezza. La giovinezza e l’irriverenza delle collezioni eyewear di Love Moschino mescolano lo stile urbano con l’ironia e dettagli colorati. Le collezioni sono composte da un’ampia scelta di modelli che ogni giorno ti permettono di trasformare i tuoi occhiali in un accessorio fashion. L’attenzione al dettaglio rende il brand facilmente riconoscibile: le aste sono caratterizzate da grafiche accattivanti (con logo o con la fantasia stagionale) o avane colorate e brillanti. - Ottica Molineris
   Updated: 2026-11-24T19:14:00Z
   Total Products: 50
@@ -2227,7 +2198,7 @@
   Updated: 2026-10-13T20:51:19Z
   Total Products: 0
 - [Marc Jacobs](https://otticamolineris.it/collections/marc-jacobs): Marc Jacobs è in grado di esprimere diversi stati d'animo nelle sue collezioni, soffermandosi su qualcosa, per poi cambiare la sua visione di 180 gradi nella stagione successiva. Le sue linee trasmettono uno stile contemporaneo, con un perfetto mix tra eleganza ed ispirazione sporty. - Ottica Molineris
-  Updated: 2026-11-24T20:13:17Z
+  Updated: 2026-12-01T19:17:01Z
   Total Products: 514
 - [Missoni](https://otticamolineris.it/collections/missoni): La collezione Eyewear Missoni Cuspidi trasforma l’iconico design fiammato del brand in una gamma di occhiali da sole ricca di glamour. Silhouette espressive si uniscono a colori audaci e terminali a zig zag per un inconfondibile fascino in stile Missoni. Un mondo caleidoscopico , dedicato a donne indipendenti e contemporanee.La famiglia Missoni, già alla terza generazione, continua a dettare lo stile della moda italiana con l’iconica texture zig zag.Colori brillanti, geometrie e giochi di luce creano uno stile allegro e multicolore, glamour e dotato di forte personalità.La collezione eyewear rispecchia il DNA del brand: una palette varia e sofisticata, fantasie striate, toni luminosi e forme geometriche. Le aste sono spesso arricchite di dettagli sobri ed eleganti, grazie alla reinterpretazione del mood Missoni. - Ottica Molineris
   Updated: 2026-11-24T19:13:59Z
@@ -2239,11 +2210,11 @@
   Updated: 2026-07-31T11:56:30Z
   Total Products: 0
 - [Fendi](https://otticamolineris.it/collections/fendi): Fendi è sinonimo di eleganza assoluta. Questa caratteristica è ciò che contraddistingue la collezione di occhiali, in linea con la tradizione del brand. L’obiettivo è stupire e farsi guardare. Finalità che viene raggiunta grazie a modelli esagerati, colorati e unici. - Ottica Molineris
-  Updated: 2026-11-18T20:12:57Z
+  Updated: 2026-12-01T19:16:53Z
   Total Products: 150
 - [Isabel Marant](https://otticamolineris.it/collections/isabel-marant): Con un’estetica disinvolta e ricercata in puro stile parigino, gli occhiali Isabel Marant presentano silhouette classiche dall’animo cool.Isabel ha sempre avuto un amore sconfinato per la moda. È stata un’adolescente ribelle, in lotta con le convenzioni, che creava da sé i propri look riadattando giubbe militari e maglioni del padre. È stato il suo amore per gli abiti e per i materiali a portarla allo Studio Berçot - che non ha più lasciato.C’è chi sogna le icone femminili delle riviste patinate, ma Isabel veste le donne reali, che camminano per la strada e sfrecciano in scooter. Prova personalmente tutto ciò che crea nel suo atelier. Ha sempre incoraggiato le lavorazioni manuali, e collezione dopo collezione si è impegnata a mantenere vive questo savoir-faire tradizionale, un approccio che definisce “l’ecologia della moda”. - Ottica Molineris
-  Updated: 2026-11-22T19:13:18Z
-  Total Products: 181
+  Updated: 2026-11-30T19:16:08Z
+  Total Products: 182
 - [Carrera Ducati](https://otticamolineris.it/collections/carrera-ducati): Due brand sinonimi di eccellenza, uno del mondo motori, l’altro fashion ma con forti richiami verso quell’universo, si sono uniti per creare una collezione di occhiali audace e perfetta per gli sportivi.La collezione CARRERA|DUCATI si compone di occhiali da sole e da vista rivolti a un target giovane e dinamico che può interpretare bene il carattere audace di entrambi i brand. Al tempo stesso la linea di occhiali mantiene gli standard qualitativi e l'approccio innovativo al prodotto e al design. Il risultato sono occhiali speciali, pensati per i piloti del team Ducati Lenovo, ma adatta a tutti gli sportivi. La collezione prende ispirazione dall’iconico design della moto più sportiva e performante della casa, la DUCATI Panigale V4 e ogni particolare è stato studiato per rispecchiare le creazioni del team di design di Ducati, a partire dal dettaglio sulle aste ispirato al profilo della Panigale. - Ottica Molineris
   Updated: 2026-11-24T19:13:50Z
   Total Products: 44
@@ -2251,17 +2222,17 @@
   Updated: 2026-11-11T10:17:35Z
   Total Products: 11
 - [Serengeti](https://otticamolineris.it/collections/serengeti): Non appena indosserai un paio di occhiali da sole Serengeti, vedrai il mondo con nuovi occhi e con colori sono naturali, nitidi. La tecnologia utilizzata da Serengeti infatti concentra tutta la propria attenzione sull'occhio stesso. Una storia di piccoli passi sempre mirati alla ricerca di soluzioni per una visita perfetta e protetta. - Ottica Molineris
-  Updated: 2026-11-24T10:13:35Z
-  Total Products: 1
+  Updated: 2026-11-28T10:15:43Z
+  Total Products: 0
 - [zerOne five](https://otticamolineris.it/collections/zerone-five): Stile contemporaneo ispirato alle bellezze italiane! Terra di tessitori e filatori, luogo di tradizioni secolari e di passati importanti; in Italia, la cura dei dettagli e la selezione dei materiali sono scritte nel nostro patrimonio genetico. Ripartiamo da qui, verso un futuro diverso, più lento, più verde, nel mondo in cui vorremmo vivere. E lo facciamo raccontando l'amore per il nostro territorio attraverso ciò che meglio sappiamo costruire: occhiali. - Ottica Molineris
   Updated: 2026-10-13T20:51:35Z
   Total Products: 0
 - [Matsuda](https://otticamolineris.it/collections/matsuda): “Creo abiti per i sognatori che vogliono avere un look credibile”. Mitushiro Matsuda aveva questa visione quando propose pre la prima volta la sua collezione eyewear che letteralmente dominò il mercato dell’occhialeria di lusso. Gli occhiali derivano da un alta artigianalità abbinata ad un design estremamente creativo, dove la tradizione orientale si sposa alle tendenze contemporanee. - Ottica Molineris
-  Updated: 2026-11-25T00:13:12Z
-  Total Products: 26
+  Updated: 2026-12-01T20:17:22Z
+  Total Products: 24
 - [Silhouette](https://otticamolineris.it/collections/silhouette): Flessibile e dinamici, questa la caratteristica principale degli occhiali Silhouette. Molti i modelli, per cambiare stile a secondo delle occasioni, creati con materiali innovativi. Con Silhouette gli occhiali diventano un accessorio camaleontico per essere sempre trendy. - Ottica Molineris
-  Updated: 2026-11-17T10:15:00Z
-  Total Products: 21
+  Updated: 2026-12-01T10:17:01Z
+  Total Products: 22
 - [Salice](https://otticamolineris.it/collections/salice): Salice occhiali è il marchio sportivo d' Italia, 90 anni di storia nello sport azzurro certificato da Italcheck e riconosciuto dai migliori campioni del mondo. Sotto il logo tricolore di Salice occhiali c'è la vera Identità italiana, quel mix in cui si fondono creatività, artigianalità, innovazione, ricerca, qualità, tradizione, stile e bellezza unici del Bel Paese. Salice occhiali è una garanzia perché è studiato dagli sportivi per gli sportivi. - Ottica Molineris
   Updated: 2026-11-24T16:13:32Z
   Total Products: 18
@@ -2272,8 +2243,8 @@
   Updated: 2026-11-17T10:14:12Z
   Total Products: 1
 - [Ray-Ban](https://otticamolineris.it/collections/ray-ban): Stile, autenticità, libertà di esprimersi, qualità e funzionalità sono i valori chiave alla base della filosofia del marchio di occhiali Ray-Ban. Ray-Ban, da sempre sinonimo di alta qualità delle lenti e dei materiali, è l’occhiale da sole per eccellenza e di gran lunga il più venduto al mondo, per il suo stile e design inconfondibile. - Ottica Molineris
-  Updated: 2026-11-24T21:12:38Z
-  Total Products: 800
+  Updated: 2026-12-01T16:14:49Z
+  Total Products: 801
 - [Revo](https://otticamolineris.it/collections/revo): Il marchio di occhiali REVO è caratterizzato da una lente innovativa che deriva da una tecnologia sviluppata dalla NASA per gli oblò dei satellite e che è in grado di offrire la massima protezione dai raggi ultravioletti ed infrarossi. REVO è l’occhiale ideale per quelle persone che hanno bisogno di una visione perfetta nelle loro attività sportive all’aria aperta o che necessitano di una specifica protezione degli occhi. - Ottica Molineris
   Updated: 2026-10-13T20:51:48Z
   Total Products: 0
@@ -2284,8 +2255,8 @@
   Updated: 2026-11-17T10:14:26Z
   Total Products: 5
 - [Prada Linea Rossa](https://otticamolineris.it/collections/prada-linea-rossa): Lanciato nel 1997, Prada Linea Rossa è il partner ufficiale del team di vela Luna Rossa. Gli occhiali di questa collezione sono un perfetto mix di eleganza e innovazione tecnologica. Tutti i modelli, ultra leggeri, sono ideali per l’attività sportiva. - Ottica Molineris
-  Updated: 2026-11-17T10:14:57Z
-  Total Products: 14
+  Updated: 2026-12-01T16:15:15Z
+  Total Products: 15
 - [Vogue](https://otticamolineris.it/collections/vogue): Il marchio di occhiali Vogue è nato nel 1973 con lo stesso nome della famosa rivista di moda. I modelli Vogue si distinguono per il design innovativo, per il grande assortimento di colori e montature e per i dettagli sulle aste che trasformano l’occhiale in un ambito accessorio “fashion”. - Ottica Molineris
   Updated: 2026-11-18T10:13:21Z
   Total Products: 124
@@ -2302,8 +2273,8 @@
   Updated: 2026-11-18T22:13:10Z
   Total Products: 88
 - [Valentino](https://otticamolineris.it/collections/valentino): Il marchio Valentino è associato al glamour, all'esclusività e allo stile. La collezione di occhiali Valentino è un'armonia di contrasti, caratteristiche profonde, espressioni di femminilità ed elementi iconici del mondo di Valentino. - Ottica Molineris
-  Updated: 2026-11-20T19:13:34Z
-  Total Products: 31
+  Updated: 2026-11-30T09:16:42Z
+  Total Products: 33
 - [Polo Ralph Lauren](https://otticamolineris.it/collections/polo-ralph-lauren): La collezione Polo by Ralph Lauren propone articoli dall’aspetto sobrio e pulito , sportivi, con un inimitabile gusto chic metropolitano. Lo stile incrocia il mondo delle università della costa orientale americana e la raffinatezza della tradizione inglese. La scelta del brand cade sulle forme intramontabili di ieri, come il modello aviatore con ricercatezze stilistiche di dettagli originali. - Ottica Molineris
   Updated: 2026-11-17T10:15:00Z
   Total Products: 61
@@ -2320,14 +2291,14 @@
   Updated: 2026-10-13T20:52:15Z
   Total Products: 0
 - [Miu Miu](https://otticamolineris.it/collections/miu-miu): La collezione di occhiali Miu Miu è indirizzata ad una clientela particolarmente attenta alle nuove tendenze, disinvolta e sofisticata. Il marchio Miu Miu è urbano, giovane, sofisticato e sensuale, una visione alternativa, un “nuovo classico”. - Ottica Molineris
-  Updated: 2026-11-17T10:15:21Z
-  Total Products: 37
+  Updated: 2026-12-01T07:15:42Z
+  Total Products: 43
 - [Kuboraum](https://otticamolineris.it/collections/kuboraum): Kuboraum si distingue per produrre delle vere e proprie "maschere" sui visi dei suoi fan. Gli occhiali Kuboraum sottolieneano la personalità e danno libero sfogo all'identità di ognuno. Appaiono come stanze cubiche dentro le quali uno si sente a suo agio con se stesso e con il mondo che lo circonda. Sono oggetti da collezione, unici manufatti! - Ottica Molineris
   Updated: 2026-11-17T10:14:20Z
   Total Products: 3
 - [Cartier](https://otticamolineris.it/collections/cartier): Gli occhiali Cartier incorniciano lo sguardo rendendo quest’accessorio un gioiello a cui non è possibile rinunciare. Modelli originali e ricercati che riflettono in ogni momento l’eccellenza e la passione per i dettagli della Maison francese. - Ottica Molineris
-  Updated: 2026-11-24T11:13:32Z
-  Total Products: 45
+  Updated: 2026-12-01T16:15:23Z
+  Total Products: 50
 - [Etnia Barcelona](https://otticamolineris.it/collections/etnia-barcelona): La collezione Etnia Barcelona eyewear riflette gli eventi culturalmente importanti che hanno riguardato Barcellona nel corso della storia a partire dagli anni 20. Il brand nasce a fine anni Novanta proponendo veri e propri capolavori che si distinguono per 4 aspetti fondamentali: Qualità, Arte, Cultura e Moda. La collezione sole viene proposta con lenti di altissima qualità in cristallo, Barberini. - Ottica Molineris
   Updated: 2026-11-17T10:14:37Z
   Total Products: 5
@@ -2335,11 +2306,11 @@
   Updated: 2026-11-17T10:14:23Z
   Total Products: 21
 - [Tom Ford](https://otticamolineris.it/collections/tom-ford): Stravaganti e con la voglia di esprimere qualcosa di nuovo e di diverso. Questa la base della collezione eyewear Tom Ford, che rientra nel perfetto stile glam dello stilista americano. Altissimo il quoziente di  appeal, abbinato ad un crescente ritmo di audacia ed elegante sfrontatezza. Per queste sue caratteristiche Tom Ford diventa la scelta di James Bond! In "Skyfall" è apparso con il modello Marko FT 0144 mentre nel suo ultimo "Spectre" rivela tutta la sua eleganza con il Snowdon FT 0237. - Ottica Molineris
-  Updated: 2026-11-24T17:13:32Z
-  Total Products: 743
+  Updated: 2026-12-01T09:16:16Z
+  Total Products: 739
 - [Guess](https://otticamolineris.it/collections/guess): GUESS fu fondata nel 1981 dai fratelli Marciano che lasciarono il sud della Francia a caccia del sogno americano. La visione dei fratelli Marciano spinse il brand verso nuove frontiere: GUESS diventò, così, l’emblema di uno stile di vita giovane, sexy e avventuroso. GUESS si rivolge ad un pubblico giovane e alla moda. Una linea di occhiali moderna con dettagli ispirati alle ultime tendenze della moda: l’ampia gamma d’offerta incarna completamente l’essenza valoriale del brand, con forme di tendenza e audaci combinazioni interpretate con silhouettes contemporanee e un design sempre aggiornato. L’offerta sole e quella vista include modelli per lei e lui, come anche per bambini e ragazzi. - Ottica Molineris
-  Updated: 2026-11-24T19:14:01Z
-  Total Products: 515
+  Updated: 2026-12-01T09:16:04Z
+  Total Products: 500
 - [Max&Co.](https://otticamolineris.it/collections/max-co): Le collezioni di occhiali da sole e da vista MAX&Co. sono un imprescindibile complemento di stile, caratterizzati da design impeccabile e ricercato, forme sempre aggiornate, colori originali e materiali all’avanguardia. Un must-have da vera fashionista. - Ottica Molineris
   Updated: 2026-10-13T20:52:28Z
   Total Products: 30
@@ -2347,47 +2318,47 @@
   Updated: 2026-10-13T20:52:30Z
   Total Products: 0
 - [Moncler](https://otticamolineris.it/collections/moncler): I nuovi occhiali da sole Moncler esaltano gli elementi iconici dello stile senza tempo del marchio e si dividono in tre categorie: “sport”, nati per la montagna ma facilmente portabili in città; “duvet”, ossia le proposte che combinano funzionalità estetica e ricerca tecnologica; “timeless”, occhiali iconici, senza tempo d’ispirazione vintage. - Ottica Molineris
-  Updated: 2026-11-22T19:13:22Z
+  Updated: 2026-12-01T19:16:42Z
   Total Products: 132
 - [Adidas](https://otticamolineris.it/collections/adidas): Quattro concetti esprimono la qualità degli occhiali firmati Adidas: ottima visione e protezione, vestibilità personalizzata e durata nel tempo. La collezione dello storico marchio sportivo tedesco utilizza materiali tecnologicamente avanzati, testando il prodotto finito con i migliori atleti del mondo. Questi modelli saranno amati soprattutto dagli sportivi. - Ottica Molineris
-  Updated: 2026-11-24T19:13:27Z
-  Total Products: 596
+  Updated: 2026-11-27T19:15:36Z
+  Total Products: 595
 - [Tod's](https://otticamolineris.it/collections/tods): La collezione di occhiali Tod's è caratterizzata da una serie di design contemporaneo che ha uno spirito classico e senza tempo. - Ottica Molineris
   Updated: 2026-11-19T19:13:49Z
   Total Products: 160
 - [Max Mara](https://otticamolineris.it/collections/max-mara): Max Mara è espressione di femminilità e di un'autentica eleganza senza tempo: si caratterizza per l'alta qualità dei materiali, il design moderno, il taglio sartoriale. Nei prodotti Max Mara si compenetrano modernità e tradizione, eleganza e semplicità. Max Mara è un marchio indirizzato alla donna moderna che cerca occhiali, sofisticati caratterizzati da dettagli classici e non appariscenti. - Ottica Molineris
-  Updated: 2026-11-24T19:13:27Z
-  Total Products: 335
+  Updated: 2026-12-01T19:17:27Z
+  Total Products: 329
 - [Swarovski](https://otticamolineris.it/collections/swarovski): Gli occhiali Swarovski sono sinonimo di innovazione, creatività e precisione. Le collezioni dimostrano la volontà della società di incorporare i caratterici tipici del marchio nei modelli di occhiali, inserendo i cristalli in modo originale. - Ottica Molineris
-  Updated: 2026-11-24T19:13:50Z
-  Total Products: 153
+  Updated: 2026-12-01T19:17:09Z
+  Total Products: 149
 - [Saint Laurent](https://otticamolineris.it/collections/saint-laurent): Fondata nel 1961, Yves Saint Laurent è stata la prima maison di moda a lanciare, nel 1966, il concetto del prêt-à-porter di lusso con la creazione della linea "Saint Laurent Rive Gauche", sinonimo di gioventù e di libertà. Questo cambiamento ha rappresentato un primo passo fondamentale nella modernizzazione della moda e ha rivoluzionato lo scenario socio-culturale. Nel corso degli anni, gli stili rivoluzionari della Maison sono diventati punti di riferimento culturali e artistici emblematici e il suo fondatore, il sarto Yves Saint Laurent, si è imposto come uno dei più grandi stilisti del XX secolo. Membro del gruppo Kering, la Maison è rimasta fedele alla sua identità, sempre all'avanguardia della moda. Con la direzione creativa di Anthony Vaccarello da aprile 2016, la Maison offre oggi una gamma completa di articoli di prêt-à-porter femminile e maschile, pelletteria, calzature, gioielli e occhiali con il logo "Saint Laurent Paris". - Ottica Molineris
-  Updated: 2026-11-23T09:13:32Z
-  Total Products: 56
+  Updated: 2026-11-30T16:18:10Z
+  Total Products: 65
 - [Balenciaga](https://otticamolineris.it/collections/balenciaga): Creazioni di glam e di lusso sono la parola d’ordine degli occhiali del marchio Balenciaga. un Design innovativo, volumi inediti, offrendoci vasta scelta, dalle forme più rigorose a modelli con linee sinuose, sono le principali qualità di questo brand esclusivo. I materiali sono di estrema qualità e danno vita a montature da sole e da vista sofisticati ed eleganti. - Ottica Molineris
-  Updated: 2026-11-22T16:00:10Z
+  Updated: 2026-12-01T19:16:54Z
   Total Products: 24
 - [Montblanc](https://otticamolineris.it/collections/montblanc): La collezione di occhiali Montblanc comprende una gamma di stili classici e straordinari. Le forme sono contemporanee e diverse in termini di dimensioni e stile. - Ottica Molineris
-  Updated: 2026-11-17T10:14:07Z
-  Total Products: 37
+  Updated: 2026-11-30T13:16:03Z
+  Total Products: 36
 - [Bottega Veneta](https://otticamolineris.it/collections/bottega-veneta): Riservatezza, qualità e una manualità artigianale impareggiabile: fin dalla sua fondazione nel 1966 il brand veneto ha dettato i nuovi canoni del lusso. I suoi mastri artigiani infondono alle proprie creazioni tutta l’attenzione per i dettagli, la precisione e la perfezione tipiche della tradizione artigianale Italiana. Nell’atmosfera unica della villa Ottocentesca che ospita l’Atelier di Montebello Vicentino gli artigiani di Bottega Veneta lavorano con le mani, con gli occhi e con il cuore e trasformano la lavorazione del cuoio in una vera e propria arte. - Ottica Molineris
-  Updated: 2026-11-24T20:13:13Z
-  Total Products: 86
+  Updated: 2026-11-30T17:16:01Z
+  Total Products: 78
 - [Alexander McQueen](https://otticamolineris.it/collections/alexander-mcqueen): Alexander McQueen, la casa del teschio, celebre per il suo stile “tormentato”, dove eros e tanathos trionfano e in cui luce e oscurità si fondono creando modelli quasi gotici, che hanno un fascino unico. Per essere sempre enigmatici e alla moda. - Ottica Molineris
-  Updated: 2026-11-21T19:13:14Z
-  Total Products: 18
+  Updated: 2026-11-27T19:15:46Z
+  Total Products: 17
 - [Chloé](https://otticamolineris.it/collections/chloe): Se sei una donna pragmatica e vuoi esaltare la tua femminilità, la collezione di occhiali firmata Chloé è quella giusta per te. Questi modelli giocano con volumi e sfumature, unendo linee morbide alle forme molto grandi, donando a chi li indossa un’eleganza senza tempo. - Ottica Molineris
-  Updated: 2026-11-24T21:13:12Z
+  Updated: 2026-11-29T10:15:19Z
   Total Products: 69
 - [Persol](https://otticamolineris.it/collections/persol): Persol è la leggenda vivente degli occhiali “made in Italy”. Il suo nome è evocativo, in quanto significa “Per il sole” e i suoi modelli fondono estetica e tecnologia con un design senza tempo. L’alta qualità del prodotto offre a chi li indossa un marchio distintivo. Sono considerati gli occhiali preferiti delle star dello showbusiness. - Ottica Molineris
-  Updated: 2026-11-23T09:13:21Z
-  Total Products: 79
+  Updated: 2026-11-26T21:15:33Z
+  Total Products: 80
 - [Kartell](https://otticamolineris.it/collections/kartell): Kartell si prepara a guardare il mondo con occhi nuovi. Anzi, con occhiali di design che racchiudono tutta la tradizione, la storia, l’innovazione e la cifra stilistica del noto marchio. Il brand ha infatti deciso di buttarsi a capofitto nel mondo della moda lanciando Kartell Eyewear, la sua prima linea di occhiali da sole e vista. Due le collezioni attualmente presenti: la Main Collection e la Design Collection, un ventaglio di modelli interpretati e studiati da quattro dei più noti designer: Rodolfo Dordoni, Ferruccio Laviani, Piero Lissoni e Fabio Novembre. Fil rouge di questo nuovo progetto, la trasparenza, chiave estetica di Kartell, che viene declinata nei colori più disparati e accostata a un ventaglio variegato di materiali. Materiali che, lavorati attraverso giochi geometrici di linee e forme, strizzano l’occhio all’ambiente, sottolineando la costante ricerca e l’impegno di Kartell per la sostenibilità. - Ottica Molineris
   Updated: 2026-10-13T20:52:55Z
   Total Products: 2
 - [Web](https://otticamolineris.it/collections/web): Ispirato ai temi del viaggio e delle esplorazioni, Web Eyewear, nel corso degli anni si è evoluto interpretando a suo modo le tendenze senza dimenticare il suo passato. Accenti vintage e attitude moderna rappresentano il mix vincente che identifica Web Eyewear determinando il successo del suo stile senza tempo.Il brand si distingue per un design accattivante dei modelli proposti e collezioni easy-to-wear dall’allure atemporale.Gli occhiali da vista e da sole coniugano tendenza e funzionalità per offrire un prodotto di carattere.Web Eyewear è adatto a chi affronta la vita con curiosità e interesse verso ciò che è nuovo ed inusuale, a uomini e donne dinamici e sicuri di sé che cercano un accessorio moderno ma dal fascino senza tempo, che li accompagni nelle loro avventure quotidiane. L’occhiale diventa un accessorio essenziale, un compagno di viaggio per chi continua ad esplorare, emozionarsi e vivere. - Ottica Molineris
-  Updated: 2026-11-24T19:14:08Z
-  Total Products: 227
+  Updated: 2026-12-01T19:17:31Z
+  Total Products: 222
 - [Kador](https://otticamolineris.it/collections/kador): Kador venne fondata nel 1962 in Cadore, zona conosciuta come uno dei primi distretti dell’occhiale. La volontà del brand è quella di produrre occhiali artigianali di qualità attraverso antiche tecniche che possono essere definite pura arte. L’ispirazione arriva dalle mode passate che vengono però rivisitate in chiave moderna ed è per questo che ogni occhiale Kador è un pezzo di design unico. Obiettivo finale: creare un accessorio unico che risalti la personalità di chi li indossa. - Ottica Molineris
   Updated: 2026-10-13T20:52:59Z
   Total Products: 18
@@ -2404,23 +2375,23 @@
   Updated: 2026-11-16T16:08:06Z
   Total Products: 6
 - [tutti i prodotti](https://otticamolineris.it/collections/tutti-i-prodotti): - Ottica Molineris
-  Updated: 2026-11-25T00:12:47Z
-  Total Products: 39226
+  Updated: 2026-12-01T22:14:47Z
+  Total Products: 39290
 - [I best seller](https://otticamolineris.it/collections/le-novita-dai-brand)
-  Updated: 2026-11-23T09:12:48Z
+  Updated: 2026-12-01T12:14:38Z
   Total Products: 15
 - [Non disponibili](https://otticamolineris.it/collections/non-disponibili): - Ottica Molineris
-  Updated: 2026-11-25T00:12:47Z
-  Total Products: 27593
+  Updated: 2026-12-01T22:15:21Z
+  Total Products: 27851
 - [Solo disponibili](https://otticamolineris.it/collections/solo-disponibili): - Ottica Molineris
-  Updated: 2026-11-25T00:13:22Z
-  Total Products: 22240
+  Updated: 2026-12-01T22:15:21Z
+  Total Products: 22093
 - [Carolina Herrera](https://otticamolineris.it/collections/carolina-herrera): - Ottica Molineris
-  Updated: 2026-11-24T17:13:18Z
-  Total Products: 285
+  Updated: 2026-11-28T19:15:44Z
+  Total Products: 282
 - [Prodotti non in saldo](https://otticamolineris.it/collections/prodotti-non-in-saldo): - Ottica Molineris
-  Updated: 2026-11-25T00:13:22Z
-  Total Products: 22240
+  Updated: 2026-12-01T22:15:21Z
+  Total Products: 22093
 - [Marcelo Burlon County of Milan](https://otticamolineris.it/collections/marcelo-burlon-county-of-milan): - Ottica Molineris
   Updated: 2026-10-13T20:54:22Z
   Total Products: 0
@@ -2428,8 +2399,8 @@
   Updated: 2026-11-17T10:13:59Z
   Total Products: 3
 - [Dior](https://otticamolineris.it/collections/dior): - Ottica Molineris
-  Updated: 2026-11-24T11:13:29Z
-  Total Products: 256
+  Updated: 2026-12-01T16:15:25Z
+  Total Products: 258
 - [Look](https://otticamolineris.it/collections/look): LOOK si fa portavoce dello stile italiano nell’occhialeria indipendente, interpretando le tendenze cromatiche con modernità e con uno sguardo al futuro. Con oltre 40 anni di esperienza nel settore, porta avanti l’impegno di realizzare prodotti unici, completamente made in Italy e dalle qualità eccellenti, studiati per migliorare il benessere visivo delle persone. L'uso di materiali innovativi e di tecnologie alternative per lavorarli è alla base dello sviluppo di ogni montatura LOOK. Tra questi troviamo il NIL, materiale plastico che permette di creare forme uniche senza rinunciare alla leggerezza; lo XINOX, un acciaio hi-tech ultraleggero e infine l'ALUMIX, una lega metallica composta da alluminio, titanio e acciaio che risulta 2,5 volte più leggero del titanio mantenendo robustezza ed elasticità. - Ottica Molineris
   Updated: 2026-10-13T20:54:28Z
   Total Products: 19
@@ -2467,14 +2438,14 @@
   Updated: 2026-11-11T10:16:59Z
   Total Products: 57
 - [Philipp Plein](https://otticamolineris.it/collections/philipp-plein): Le collezioni di Philipp Plein sono divertenti, provocanti, massimaliste e sempre sfarzose. Grazie ad un’estetica inconfondibile e a codici stilistici forti e innovativi, il brand Philipp Plein rende omaggio ad appassionati individualisti che trasformano i loro desideri più profondi in realtà. - Ottica Molineris
-  Updated: 2026-11-24T18:13:31Z
-  Total Products: 136
+  Updated: 2026-11-30T17:16:11Z
+  Total Products: 129
 - [Matthew Williamson by Linda Farrow](https://otticamolineris.it/collections/matthew-williamson-by-linda-farrow): Rinomato per l'uso di colori brillanti e l'iconico pattern a farfalla, l'approccio di Matthew Williamson verso l'occhialeria non è molto distante da quello per la sua collezione moda. Abbina eleganti forme femminili con un accento floreale a lenti chiare dai toni neutri. - Ottica Molineris
   Updated: 2026-11-11T10:19:00Z
   Total Products: 72
 - [Markus Lupfer by Linda Farrow](https://otticamolineris.it/collections/markus-lupfer-by-linda-farrow): Il marchio di Markus Lupfer ha raccolto un seguito cult per quasi 20 anni. Offrendo maglieria eccentrica adornata con motivi di paillettes e slogan accanto a una collezione di abiti su misura, stampe T-shirt e abiti da festa, Markus Lupfer si adatta anche ad un mercato di abbigliamento maschile, con felpe casual e pantaloncini all-over print. - Ottica Molineris
-  Updated: 2026-11-11T10:18:22Z
-  Total Products: 6
+  Updated: 2026-11-26T19:16:26Z
+  Total Products: 5
 - [Kris Van Assche by Linda Farrow](https://otticamolineris.it/collections/kris-van-assche-by-linda-farrow): Kris Van Assche ridefinisce la mascolinità nel mondo dell'eyewear con uno stile audace e contemporaneo. La linea segue un'ispirazione urban dagli accenti forti. - Ottica Molineris
   Updated: 2026-11-11T10:17:08Z
   Total Products: 38
@@ -2491,14 +2462,14 @@
   Updated: 2026-10-18T18:14:26Z
   Total Products: 7
 - [Dsquared2](https://otticamolineris.it/collections/dsquared2): - Ottica Molineris
-  Updated: 2026-11-23T19:13:21Z
-  Total Products: 243
+  Updated: 2026-12-01T19:16:49Z
+  Total Products: 240
 - [Jplus](https://otticamolineris.it/collections/jplus): - Ottica Molineris
   Updated: 2026-10-13T20:55:02Z
   Total Products: 0
 - [Lunor](https://otticamolineris.it/collections/lunor): - Ottica Molineris
-  Updated: 2026-11-19T18:13:01Z
-  Total Products: 17
+  Updated: 2026-11-29T15:15:30Z
+  Total Products: 16
 - [Neubau](https://otticamolineris.it/collections/neubau): - Ottica Molineris
   Updated: 2026-10-13T20:55:05Z
   Total Products: 0
@@ -2509,14 +2480,14 @@
   Updated: 2026-10-13T20:55:07Z
   Total Products: 0
 - [Smith](https://otticamolineris.it/collections/smith): - Ottica Molineris
-  Updated: 2026-11-11T19:14:22Z
-  Total Products: 136
+  Updated: 2026-11-30T09:17:01Z
+  Total Products: 134
 - [Eyepetizer](https://otticamolineris.it/collections/eyepetizer): - Ottica Molineris
   Updated: 2026-11-19T19:14:11Z
   Total Products: 26
 - [CHANEL](https://otticamolineris.it/collections/chanel): - Ottica Molineris
-  Updated: 2026-11-17T10:14:02Z
-  Total Products: 6
+  Updated: 2026-11-26T21:15:40Z
+  Total Products: 8
 - [GIVENCHY](https://otticamolineris.it/collections/givenchy): - Ottica Molineris
   Updated: 2026-11-17T10:14:48Z
   Total Products: 110
@@ -2533,11 +2504,11 @@
   Updated: 2026-11-24T19:13:48Z
   Total Products: 144
 - [STELLA MCCARTNEY](https://otticamolineris.it/collections/stella-mccartney): - Ottica Molineris
-  Updated: 2026-11-17T10:15:12Z
+  Updated: 2026-11-29T19:14:59Z
   Total Products: 58
 - [Under Armour](https://otticamolineris.it/collections/under-armour): - Ottica Molineris
-  Updated: 2026-11-23T10:13:13Z
-  Total Products: 166
+  Updated: 2026-11-27T09:15:54Z
+  Total Products: 167
 - [Scuderia Ferrari](https://otticamolineris.it/collections/scuderia-ferrari): - Ottica Molineris
   Updated: 2026-07-31T11:57:11Z
   Total Products: 0
@@ -2551,20 +2522,20 @@
   Updated: 2026-07-31T11:57:12Z
   Total Products: 0
 - [Prodotti in Saldo](https://otticamolineris.it/collections/prodotti-in-saldo): Scopri tutti i prodotti in saldo: occhiali da sole e da vista dei migliori brand a prezzi ridotti. - Ottica Molineris
-  Updated: 2026-11-24T20:13:17Z
-  Total Products: 2101
+  Updated: 2026-12-01T19:16:56Z
+  Total Products: 2085
 - [Prodotti Disponibili](https://otticamolineris.it/collections/prodotti-disponibili): - Ottica Molineris
-  Updated: 2026-11-25T00:13:22Z
-  Total Products: 22240
+  Updated: 2026-12-01T22:15:21Z
+  Total Products: 22093
 - [Occhiali da sole](https://otticamolineris.it/collections/occhiali-da-sole-1): - Ottica Molineris
-  Updated: 2026-11-25T00:12:47Z
-  Total Products: 18775
+  Updated: 2026-12-01T22:14:47Z
+  Total Products: 18805
 - [StoreRank.ai All Products](https://otticamolineris.it/collections/storerank-ai-all-products): - Ottica Molineris
-  Updated: 2026-11-25T00:12:47Z
-  Total Products: 39227
+  Updated: 2026-12-01T22:14:47Z
+  Total Products: 39291
 - [All Products (ChatGPT-AI Product Description)](https://otticamolineris.it/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront. - Ottica Molineris
-  Updated: 2026-11-25T00:12:47Z
-  Total Products: 39227
+  Updated: 2026-12-01T22:14:47Z
+  Total Products: 39291
 
 ## Blogs
 
@@ -2716,6 +2687,15 @@
   - [Versatilità e Stile: Scopri il Fascino del BEO1105 Benetton per Ogni Occasione](https://otticamolineris.it/blogs/notizie/versatilita-e-stile-scopri-il-fascino-del-beo1105-benetton-per-ogni-occasione): Versatilità e Stile: Scopri il Fascino del BEO1105 Benetton per Ogni Occasione
     Updated: 2026-11-23T10:02:19Z
     Author: Massimiliano Vercellino
+  - [Come la CK25537S CALVIN KLEIN Ridefinisce l'Essenza degli Occhiali da Sole per Ogni Occasione](https://otticamolineris.it/blogs/notizie/come-la-ck25537s-calvin-klein-ridefinisce-lessenza-degli-occhiali-da-sole-per-ogni-occasione): Come la CK25537S CALVIN KLEIN Ridefinisce l'Essenza degli Occhiali da Sole per Ogni Occasione
+    Updated: 2026-11-25T10:40:18Z
+    Author: Massimiliano Vercellino
+  - [Scopri Come Gli Occhiali PLD 4120GSX POLAROID Possono Rivoluzionare il Tuo Stile](https://otticamolineris.it/blogs/notizie/scopri-come-gli-occhiali-pld-4120gsx-polaroid-possono-rivoluzionare-il-tuo-stile): Scopri Come Gli Occhiali PLD 4120GSX POLAROID Possono Rivoluzionare il Tuo Stile
+    Updated: 2026-11-28T10:00:49Z
+    Author: Massimiliano Vercellino
+  - [Guida alla Scelta Ideale degli Occhiali da Sole PLD 4137S Polaroid per Un'Esperienza Visiva Perfetta](https://otticamolineris.it/blogs/notizie/guida-alla-scelta-ideale-degli-occhiali-da-sole-pld-4137s-polaroid-per-unesperienza-visiva-perfetta): Guida alla Scelta Ideale degli Occhiali da Sole PLD 4137S Polaroid per Un'Esperienza Visiva Perfetta
+    Updated: 2026-11-30T10:02:09Z
+    Author: Massimiliano Vercellino
 
 ## Store Pages
 
@@ -2725,8 +2705,8 @@
   Updated: 2026-08-01T20:59:58Z
 - [Condizioni di Vendita: Acquisti Sicuri e Veloce Spedizione](https://otticamolineris.it/pages/condizioni-di-vendita): Condizioni di Vendita Ottimizzate: La Tua Guida alle Esperienze di Acquisto Sicure e di QualitàLe condizioni di vendita ottimizzate sono il cuore d...
   Updated: 2026-08-01T21:00:47Z
-- [Spedizioni](https://otticamolineris.it/pages/spedizioni): Stato Tempi di consegna Importo Quantità Italia 3-4 giorni 9,99€ importi fino a 49,90€ Italia 3-4 giorni 0,00€ importi superiori a 49,90€ Unione Eu...
-  Updated: 2026-08-25T13:50:33Z
+- [Spedizioni](https://otticamolineris.it/pages/spedizioni): Stato Tempi di consegna Importo Quantità Italia 5-10 giorni 9,99€ importi fino a 49,90€ Italia 5-10 giorni 0,00€ importi superiori a 49,90€ Unione ...
+  Updated: 2026-11-26T17:36:34Z
 - [Privacy Policy](https://otticamolineris.it/pages/privacy-policy): INFORMATIVA ai sensi del D.lgs. n. 196 del 30.06.2003 Gentile Utente,ai sensi dell’art.13 del D.Lgs. n. 196 del 30.6.2003 (Codice sulla Privacy) de...
   Updated: 2022-05-30T14:44:45Z
 - [Cookies Policy](https://otticamolineris.it/pages/cookies-policy): Cookies Policy
