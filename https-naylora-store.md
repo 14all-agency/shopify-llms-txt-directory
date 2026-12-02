@@ -6,12 +6,12 @@
 - Timezone: Australia/Melbourne
 - Created At: 2026-06-28T06:45:04Z
 - Contact Email: support@digicollex.com
-- Updated At: 2026-11-24T01:09:19.127Z
+- Updated At: 2026-12-02T01:50:32.130Z
 
 ## Products
 
 - [Restora™ Heart Shaped Memory Foam Pillow](https://naylora.store/products/love-heart-shaped-memory-foam-leg-pillow): Product information: Restora™Size: 25*23 * 13CM Color: dark blue jacquard, gray, blue, white, pink, yellow Material: Memory Foam Details of bedding: memory pillow Applicable object:  Packing list: Foam Leg Pillow x1pc Product Image:
-  Updated: 2026-11-08T15:07:46Z
+  Updated: 2026-11-30T10:25:38Z
   Vendor: Digi Collex
   Product Type: Leg Pillow
   Availability: Available
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/f8397fdc-2e88-4651-9477-92d65870773f.png?v=1785065350
   Price: $17.99 USD
 - [Nuvella Collagen Neck Wrinkle Cream](https://naylora.store/products/collagen-scraping-neck-wrinkle-cream): Product information: 💖 Restore Youthful, Firmer & Smoother Skin in Just Minutes a Day Turn your daily skincare routine into a luxurious anti-aging ritual. Our Collagen Neck Wrinkle Cream™ combines a deeply nourishing collagen formula with an innovative built-in Gua Sha massage applicator Ingredients: water, glycerin, mineral oil, glycerol stearate, 1,2- hexanediol, carbomer, arginine, hydrolyzed collagen, DNA sodium. Packing list: Neck cream *1
-  Updated: 2026-09-15T05:30:46Z
+  Updated: 2026-11-30T10:25:35Z
   Vendor: Digi Collex
   Product Type: Neck Wrinkle Cream
   Availability: Available
@@ -450,7 +450,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_19_2026_03_21_04_PM_1.png?v=1789795328
     Price: $39.99 USD
 - [Ergonomic Cervical Memory Foam Pillow](https://naylora.store/products/hot--slow-rebound-memory-pillow): Product information: Product dimensions: 60*40*12 cm Manufacturing process: Foaming process Material: Memory foam Filler: Polyurethane Packing list: Pillow*1 Product Image:
-  Updated: 2026-11-17T18:05:45Z
+  Updated: 2026-11-30T10:34:35Z
   Vendor: Digi Collex
   Product Type: neck pillow
   Availability: Available
@@ -468,7 +468,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_02_01_15_PM.png?v=1790481695
     Price: $34.99 USD
 - [Reliva™ Easy-Zip Compression Socks](https://naylora.store/products/mens-and-womens-sports-zipper-elastic-socks): Product information: Pattern: solid color Color: gray, skin color, black, copper skin color, Copper Black, butterfly, stripes Length of socks: Middle calf Size: S/M,L/XL,XXL Thickness: medium Fabric name: Nylon Yarn Main fabric composition: Nylon Inventory Type: entire transaction Function: breathable, shaping, sweat absorption, anti-friction Suitable season: summer, winter, spring, autumn Style: Sports Craft: Jacquard Packing list: Socks*1(Pair) Product Image: Actual Product Photo
-  Updated: 2026-11-18T06:29:15Z
+  Updated: 2026-11-30T10:34:35Z
   Vendor: naylora
   Product Type: zip socks
   Availability: Available
@@ -544,7 +544,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Oct_9_2026_10_05_57_AM.png?v=1791500964
     Price: $43.99 USD
 - [Spiora™ Lower Back Spinal support Belt](https://naylora.store/products/lower-back-spinal-care-support-belt): SIZE（cm) Length(cm） waistline(cm） S 110 75-100 M 110 75-100 L 125 90-113 XL 125 90-113 1. three-level detachable back support, to provide more support at the back. A. It is designed according to the physiological curvature of the spine. B. Consumers can adjust the support force according to their own needs or even remove it. 2. Two detachable magical sized stands that can provide more support for our size. Consumers can adjust the position according to their size and do not need to worry about their body type.
-  Updated: 2026-10-20T07:52:23Z
+  Updated: 2026-11-26T12:38:16Z
   Vendor: naylora
   Product Type: Lower Back Belt Spinal Care
   Availability: Available
@@ -580,7 +580,7 @@
     Availability: Available
     Price: $98.99 USD
 - [Travora™ 4-in-1 Travel Toiletry Dispenser](https://naylora.store/products/4-in-1-travel-dispenser-portable-travel-bottles-leak-proof-leakproof-travel-container-for-perfume-shampoo-conditioner-lotion): Overview: 1. [4-in-1 Travel Set] This innovative 4-in-1 travel dispenser offers travel convenience. Its compact design cleverly houses four independent refillable bottles, perfectly suited for your cleanser, shower gel, lotion, and makeup remover, making your travel grooming routine easy and convenient. 2. Leak-proof design: The bottle features a safety screw cap and a foldable pump head, providing double-seal protection to effectively prevent leaks and accidental spills. Travel with peace of mind; your toiletries are safely stored and won't soil your luggage. 3. This tranquil green travel dispenser is made from select premium plastic for durability. Measuring approximately 16.5 cm (6.5 inches) high and 5.5 cm (2.2 inches) wide, it's easy to carry and ideal for travel. 4. Easy filling, moderate capacity. Each individual inner bottle holds 30 ml, meeting the carry-on liquid capacity limits of most airlines. The wide opening and easy disassembly design allow you to quickly and easily refill your bottles without any hassle. 5. Compact and portable, with included label stickers. This travel travel bottle features a stylish and compact design, taking up minimal space in your suitcase or handbag. It's the perfect companion for business trips, vacations, camping, or fitness. Each set also includes a label sticker for easy identification of the contents of each bottle. Product information: Specifications: Green (English sticker), Gray (English sticker), Green and Gray (English sticker) Material: Plastic Capacity: 600 Packing list: Dispensing Bottle*1/*2 Product Image:
-  Updated: 2026-11-22T10:34:26Z
+  Updated: 2026-11-30T14:55:07Z
   Vendor: Digi Collex
   Product Type: 1 Hair Growth Cap
   Availability: Available
@@ -594,7 +594,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Oct_30_2026_05_20_21_PM-2_ac2d3241-b607-4d35-83f1-c2f045eb7681.png?v=1793341278
     Price: $19.45 USD
 - [Smooth Lightweight Hair Care](https://naylora.store/products/smooth-lightweight-hair-care): Product information: Makeup tool category: Other Suitable population: General population Dimensions: 5*5*15 Color classification: 200ML (only for export sales, prohibited domestic sales, purchase equivalent to default disclaimer) Net content: 200mL Packing list: Shampoo x 1pc Product Image:
-  Updated: 2026-11-12T21:01:52Z
+  Updated: 2026-11-30T10:36:26Z
   Vendor: naylora
   Product Type: 1 Hair Growth Cap
   Availability: Available
@@ -623,7 +623,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Nov_1_2026_10_34_08_AM-4_6caee598-237d-4308-88ec-378628b1ed96.png?v=1793489740
     Price: $30.00 USD
 - [Misto™ Cooking Oil Dispenser](https://naylora.store/products/kitchen-glass-oil-dispenser): Product information: Function: automatically enable and disable Material: 304 stainless steel Style: modern simplicity Capacity: straight [100ml] [color box free]] Packing list: Fuel injection bottle+funnel *1 Product Image:
-  Updated: 2026-11-07T15:16:13Z
+  Updated: 2026-11-30T10:34:35Z
   Vendor: NAYLORA
   Product Type: Oil Dispenser
   Availability: Available
@@ -664,14 +664,32 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/cf6bb3a5-0627-4a93-9c05-1f1942d25f91.png?v=1794992105
   Price: $13.00 USD
+- [CloudRest™ Reading Pillow](https://naylora.store/products/backrest-reading-pillow): Product information: Color: Dark gray, green, light gray, gray with pineapple pattern Weaving technique: Sewn Dimensions: 49*70*43 Filling material: Sponge Packing list: 1*Pillow Product Image:
+  Updated: 2026-11-28T07:50:35Z
+  Vendor: NAYLORA
+  Product Type: Bed Pillow
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/2751764f-6bbf-4162-b725-8d0046fde401.jpg?v=1795511941
+  - [Beige](https://naylora.store/products/backrest-reading-pillow?variant=54809780060443)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/e5236fd1-8897-4e4f-80e3-18a498003e35.jpg?v=1795511941
+    Price: $89.40 USD
+  - [Dark Gray](https://naylora.store/products/backrest-reading-pillow?variant=54809780093211)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/2751764f-6bbf-4162-b725-8d0046fde401.jpg?v=1795511941
+    Price: $89.40 USD
+  - [Gray Pineapple Plaid](https://naylora.store/products/backrest-reading-pillow?variant=54809780125979)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/227b5b14-0d87-4862-ad58-4dfcbc357f13.jpg?v=1795511941
+    Price: $89.40 USD
 
 ## Collections
 
 - [Home page](https://naylora.store/collections/frontpage)
-  Updated: 2026-11-09T12:18:31Z
+  Updated: 2026-12-01T12:29:28Z
   Total Products: 16
 - [Quality Products](https://naylora.store/collections/quality-products)
-  Updated: 2026-11-20T23:31:15Z
+  Updated: 2026-12-01T12:29:28Z
   Total Products: 7
 - [Must Buy](https://naylora.store/collections/must-buy): Key Features ✅ Warm Fleece Lining – Soft 230G fleece keeps you warm and comfortable in cold weather. ✅ High-Waist Support – Stretchy, tummy-control waistband for a secure and flattering fit. ✅ Comfortable & Flexible – 4-way stretch fabric moves with you without slipping. ✅ Stylish Winter Essential – Pairs perfectly with dresses, skirts, shorts, boots, or jeans. ✅ Perfect for Any Occasion – Great for work, travel, shopping, outdoor activities, and everyday wear. ✅ Lightweight Warmth – Keeps your legs cozy without adding bulk.
   Updated: 2026-08-10T23:49:52Z
@@ -707,7 +725,7 @@
   Updated: 2026-10-14T07:56:59Z
   Total Products: 0
 - [Trending Now](https://naylora.store/collections/best-seller)
-  Updated: 2026-11-18T12:20:04Z
+  Updated: 2026-11-26T00:35:16Z
   Total Products: 23
 - [SwiftChop™ Vegetable Chopper](https://naylora.store/collections/swiftchop™-vegetable-chopper)
   Updated: 2026-08-14T11:29:29Z
