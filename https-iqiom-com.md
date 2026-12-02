@@ -8,7 +8,7 @@
 - Contact Email: shop@iqiom.com
 - Contact Phone: +44 1624 620121
 - Address: VICTORY HOUSE, Douglas IM99 1AH
-- Updated At: 2026-11-25T01:03:09.385Z
+- Updated At: 2026-12-02T01:14:56.647Z
 
 ## Products
 
@@ -20,14 +20,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-5830817.png?v=1742659164
   Price: £129.00 GBP
 - [Apple Pencil (1st Generation) - Includes USB-C to Apple Pencil Adapter](https://iqiom.com/products/2022-apple-pencil-1st-generation-includes-usb-c-to-apple-pencil-adapter-myqw3zm-a): Apple Pencil expands the versatility of iPad and opens up new creative possibilities. It’s sensitive to pressure and tilt so you can easily vary line weight, create subtle shading, and produce a wide range of artistic effects — all with pixel-perfect precision, so it’s as natural to use as a pencil. Apple Pencil (1st generation) pairs and charges via Lightning.
-  Updated: 2026-11-24T13:59:47Z
+  Updated: 2026-12-01T10:47:36Z
   Vendor: Apple
   Product Type: Apple Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-5637917.png?v=1742659163
   Price: £99.00 GBP
 - [Apple Watch Magnetic Charging Cable (2 m)](https://iqiom.com/products/apple-watch-magnetic-charging-cable-2-m-mw6a3zm-a): We wanted to make charging your Apple Watch utterly effortless. So we arrived at a solution that combines our MagSafe technology with inductive charging. It’s a completely sealed system free of exposed contacts. And it’s very forgiving, requiring no precise alignment. You simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically.
-  Updated: 2026-11-23T15:48:42Z
+  Updated: 2026-11-27T12:23:37Z
   Vendor: Apple
   Product Type: Cable
   Availability: Available
@@ -48,7 +48,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526552.png?v=1742659130
   Price: £49.00 GBP
 - [USB-C to 3.5mm Headphone Jack Adapter](https://iqiom.com/products/usb-c-to-3-5mm-headphone-jack-adapter-mw2q3zm-a): The USB-C to 3.5mm Headphone Jack Adapter lets you connect devices that use a standard 3.5mm audio plug — like headphones or speakers — to your USB-C devices.
-  Updated: 2026-11-23T15:48:37Z
+  Updated: 2026-11-27T12:22:37Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
@@ -111,7 +111,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-14666227.png?v=1745833988
   Price: £49.00 GBP
 - [USB-C to Lightning Cable (1m)](https://iqiom.com/products/usb-c-to-lightning-cable-1m-muq93zm-a): Connect your iPhone, iPad or iPod with Lightning connector to your USB-C– or Thunderbolt 3 (USB-C)–enabled Mac for syncing and charging, or to your USB-C–enabled iPad for charging.
-  Updated: 2026-11-20T14:50:36Z
+  Updated: 2026-12-01T13:19:47Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
@@ -132,14 +132,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-13079441.jpg?v=1747309859
   Price: £79.00 GBP
 - [Lightning to USB Cable (1m)](https://iqiom.com/products/lightning-to-usb-cable-1m-muqw3zm-a): Use the Lightning to USB Cable to charge and sync your iPhone, iPad or iPod with Lightning connector to your Mac or Windows PC.
-  Updated: 2026-11-05T13:07:47Z
+  Updated: 2026-11-25T10:46:32Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-5650283.png?v=1742658959
   Price: £19.00 GBP
 - [Apple Pencil Pro](https://iqiom.com/products/2024-apple-pencil-pro-mx2d3zm-a): Apple Pencil Pro adds even more magical capabilities to help bring your ideas to life. Advanced features like squeeze, barrel roll, and haptic feedback make marking up, taking notes, and creating a masterpiece more intuitive than ever. Use Apple Pencil hover to preview exactly where Apple Pencil Pro will touch down on the display,1 and double-tap to quickly switch tools. And if you misplace it while you’re out and about or at home, you can easily locate it in the Find My app. Apple Pencil Pro pairs, charges, and stores magnetically on the side of your iPad.
-  Updated: 2026-11-19T10:11:37Z
+  Updated: 2026-12-01T13:05:42Z
   Vendor: Apple
   Product Type: Apple Pencil
   Availability: Available
@@ -293,7 +293,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526824.png?v=1742658684
   Price: £49.00 GBP
 - [Apple Pencil (USB-C)](https://iqiom.com/products/2023-apple-pencil-usb-c-muwa3zm-a): An affordable Apple Pencil with advanced features. Perfect for note-taking, sketching, annotating, journaling, and more. It magnetically attaches to your iPad for storage and pairs and charges with USB-C.
-  Updated: 2026-11-23T15:48:27Z
+  Updated: 2026-11-28T11:33:02Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
@@ -314,7 +314,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-13079435.jpg?v=1742658660
   Price: £99.00 GBP
 - [EarPods (USB-C)](https://iqiom.com/products/earpods-usb-c-myqy3zm-a): Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.
-  Updated: 2026-11-23T13:54:36Z
+  Updated: 2026-12-01T14:03:25Z
   Vendor: Apple
   Product Type: Audio
   Availability: Available
@@ -440,7 +440,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526821_a2274e6a-df34-4239-bacf-485102e0758d.png?v=1745833787
   Price: £49.00 GBP
 - [iPad Wi-Fi 256GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md4p4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-23T14:26:06Z
+  Updated: 2026-12-01T10:44:27Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -503,14 +503,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714581_m_jpg_1.jpg?v=1742658323
   Price: £79.00 GBP
 - [iPad Wi-Fi 128GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md3y4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-24T13:55:37Z
+  Updated: 2026-11-27T15:18:47Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744992.jpg?v=1742658319
   Price: £429.00 GBP
 - [iPad Wi-Fi 256GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md4g4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-24T10:25:47Z
+  Updated: 2026-12-01T12:11:26Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -566,7 +566,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744976.jpg?v=1742658280
   Price: £729.00 GBP
 - [iPad Wi-Fi 128GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md4e4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-23T15:46:22Z
+  Updated: 2026-12-01T11:14:16Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -678,7 +678,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744926_ae01534d-dd18-4a5b-9170-f7dd10fdf8b5.jpg?v=1742658229
   Price: £679.00 GBP
 - [iPad Wi-Fi 256GB - Yellow (A16)](https://iqiom.com/products/2025-ipad-a16-md4j4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-23T10:42:56Z
+  Updated: 2026-12-01T10:44:21Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -734,7 +734,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/E892122A-EBC6-49EA-A04E-A561836C_fe0fc55f-b08a-4266-a586-b669e2f5681c.png?v=1745833143
   Price: £23.00 GBP
 - [Belkin Boost Charge Braided USB-C to USB-C Cable - 1m - White](https://iqiom.com/products/belkin-boost-charge-braided-usb-c-to-usb-c-cable-1m-white)
-  Updated: 2026-11-24T19:00:27Z
+  Updated: 2026-11-27T15:14:37Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
@@ -769,14 +769,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/SatechiUSB-CtoEthernetAdapter-SpaceGrey_9318e151-96e1-4115-91b7-92d8a03768d1.jpg?v=1745833136
   Price: £29.00 GBP
 - [Belkin USB-C to USB A Adapter (USB 3.0)](https://iqiom.com/products/belkin-usb-c-to-usb-a-adapter-usb-3-0)
-  Updated: 2026-11-24T11:51:36Z
+  Updated: 2026-11-30T12:24:26Z
   Vendor: Belkin
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/E832A193-AA2B-490E-9169-68CE2E4EE075_fb5cdff2-5514-4803-a1cd-1937a0acf837.jpg?v=1744385515
   Price: £18.00 GBP
 - [Belkin Secure Holder with Strap for AirTag - Black](https://iqiom.com/products/belkin-secure-holder-with-strap-for-airtag-black): The Belkin Secure Holder with Strap is the perfect sidekick to your new AirTag. The strap is ultrastrong and easy to attach to your belongings, everything from a water bottle to your favorite backpack. Twist & Lock design ensures your AirTag is secured inside a protective shell. And thoughtful design maintains full visibility while the edges are slightly raised for advanced scratch protection. The Secure Holder firmly grips the edges of your AirTag while keeping the elegant design and your personalized engravings visible. Choose from four colors and personalize your look.
-  Updated: 2026-11-13T14:09:26Z
+  Updated: 2026-12-01T13:42:16Z
   Vendor: Belkin
   Product Type: Holder with Strap for AirTag
   Availability: Available
@@ -818,7 +818,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/B63903A2-4FDD-4A17-8342-4E52F8EF9D4D_eb34ce76-8857-4c77-bb34-c719fcc086bd.jpg?v=1744386171
   Price: £4,599.00 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 1m - Black](https://iqiom.com/products/belkin-boost-charge-braided-lightning-cable-1m-black)
-  Updated: 2026-09-17T10:10:28Z
+  Updated: 2026-12-01T10:49:48Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
@@ -839,7 +839,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MWR23B.jpg?v=1745845344
   Price: £299.00 GBP
 - [Magic Keyboard for iPad Air 13-inch (M3) - British English - White](https://iqiom.com/products/magic-keyboard-for-ipad-air-13-inch-m3-british-english-white): Magic Keyboard is the perfect companion for iPad Air. It delivers an amazing typing experience and a trackpad for precision tasks in a sleek, portable design. The keyboard includes a 14‑key function row, a USB‑C connector for pass‑through charging, and front and back protection for your iPad. The floating cantilever design smoothly adjusts to multiple viewing angles and a large glass trackpad expands how you can work with iPadOS.
-  Updated: 2026-11-23T15:53:21Z
+  Updated: 2026-12-01T10:47:51Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -853,7 +853,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/2A41BC07-A4B0-4B17-894B-C1F14CDEBECC.jpg?v=1745845447
   Price: £5,499.00 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 1m - White](https://iqiom.com/products/belkin-boost-charge-braided-lightning-cable-1m-white)
-  Updated: 2026-10-15T10:42:44Z
+  Updated: 2026-12-01T10:49:42Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
@@ -895,14 +895,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MJ1L2.jpg?v=1748912509
   Price: £69.00 GBP
 - [Apple Magic Keyboard Folio for iPad (10th generation) - White](https://iqiom.com/products/apple-magic-keyboard-folio-for-ipad-10th-generation-white): The Magic Keyboard Folio is the perfect iPad (A16) companion. It features an incredible typing experience, a built-in trackpad to handle tasks with precision and a 14-key function row. The versatile two-piece design includes a detachable keyboard and a protective back panel that both attach magnetically to iPad. An adjustable stand offers smooth, continuous viewing. And the Magic Keyboard Folio helps iPad stay protected wherever you go.
-  Updated: 2026-11-23T14:26:22Z
+  Updated: 2026-12-01T10:47:49Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MQDP3B.jpg?v=1750667402
   Price: £249.00 GBP
 - [Apple 20W USB-C Power Adapter](https://iqiom.com/products/apple-20w-usb-c-power-adapter)
-  Updated: 2026-11-24T12:41:41Z
+  Updated: 2026-12-01T13:19:56Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -923,7 +923,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MJ1M2.jpg?v=1748912346
   Price: £19.00 GBP
 - [Apple 240W USB-C Charge Cable (2m)](https://iqiom.com/products/apple-240w-usb-c-charge-cable-2m)
-  Updated: 2026-11-20T09:36:16Z
+  Updated: 2026-12-01T10:27:01Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -1105,7 +1105,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download_24.jpg?v=1748600511
   Price: £69.99 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 2m - Black](https://iqiom.com/products/belkin-boost-charge-braided-lightning-cable-2m-black)
-  Updated: 2026-10-01T14:05:59Z
+  Updated: 2026-11-28T14:28:27Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1133,14 +1133,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/3bbf4e3bc368fc59_CAA010bt1MWH_MCB314_Elite_Silicone_Cable_A-LTG_4_1.jpg?v=1748911421
   Price: £22.99 GBP
 - [Belkin 10K Power Bank with USB-C 15W & Dual USB-A (inc 15cm USB-A to C Cable) - Black](https://iqiom.com/products/belkin-10k-power-bank-with-usb-c-15w-dual-usb-a-inc-15cm-usb-a-to-c-cable-black)
-  Updated: 2026-11-24T10:51:46Z
+  Updated: 2026-11-26T14:44:06Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/aisbpb012btbk_5__ea03a91e_1.jpg?v=1748911307
   Price: £19.99 GBP
 - [Belkin Boost Charge Power Bank 20K - Black](https://iqiom.com/products/belkin-boost-charge-power-bank-20k-black)
-  Updated: 2026-11-24T11:31:10Z
+  Updated: 2026-12-01T10:49:26Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1224,7 +1224,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/629ff3e1f2575f53_AV10175_2_Flat_1800px_1.jpg?v=1748910681
   Price: £30.00 GBP
 - [USB4 to 2.5GB Ethernet Adapter](https://iqiom.com/products/usb4-to-2-5gb-ethernet-adapter)
-  Updated: 2026-11-24T11:36:31Z
+  Updated: 2026-11-28T19:00:57Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1252,7 +1252,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/125861402525eb9b_G3H0002btBLK_SoundFormWiredEarbudswithUSB-CConnector_01_web.jpg?v=1750667935
   Price: £15.00 GBP
 - [SOUNDFORM™ - Headphones with USB-C™ Connector, White](https://iqiom.com/products/soundform-headphones-with-usb-c-connector-white)
-  Updated: 2026-11-19T15:22:36Z
+  Updated: 2026-12-01T10:49:27Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1322,28 +1322,28 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/1-1474ipad2022origamioriginalblackfrontcover.webp?v=1749022060
   Price: £45.00 GBP
 - [iPad 10th Gen (2022) Origami No1 Original - Navy](https://iqiom.com/products/ipad-10th-gen-2022-origami-no1-original-navy): If you're the sort of person who wants a slim iPad case but doesn't want to compromise on protection or functionality, the Origami No1 TPU Case is for you. The Original Origami, our most popular iPad Case, is as good as it gets when it comes to enhancing your iPad experience, due to its versatile 5-in-1 folding design that you won’t want to live without. It also packs a punch when it comes to keeping your iPad safe with its shock absorbent TPU shell, internal air pockets and magnetic front cover. But it doesn’t just protect your iPad, the case is also made using our new range of custom 100%  Antibacterial materials to help protect you. It'll never wipe off or lose potency and remain independently  to kill 99.9% of bacteria for the life of the case. It also has a wipe-clean finish and auto sleep-wake functionality to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-23T14:55:42Z
+  Updated: 2026-11-26T12:42:17Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/ipad-2022-origami-original-navy-front-cover-1002660525.jpg?v=1749022298
   Price: £45.00 GBP
 - [iPad 10th Gen (2022) Origami No3 Pencil Case - Black](https://iqiom.com/products/ipad-10th-gen-2022-origami-no3-pencil-case-black)
-  Updated: 2026-11-19T12:01:21Z
+  Updated: 2026-11-26T12:42:37Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/ipad-pro-13-2024-origami-no3-pencil-case-black-front-cover-129705767_1.jpg?v=1748908161
   Price: £50.00 GBP
 - [iPad 10th Gen (2022) Origami No3 Pencil Case - Dark Blue](https://iqiom.com/products/ipad-10th-gen-2022-origami-no3-pencil-case-dark-blue)
-  Updated: 2026-11-23T10:43:06Z
+  Updated: 2026-11-26T12:42:42Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-03T025343.166.png?v=1748908435
   Price: £50.00 GBP
 - [iPad 10th Gen (2022) Origami No1 Original Case - Light Blue](https://iqiom.com/products/ipad-10th-gen-2022-origami-no1-original-case-light-blue): If you're the sort of person who wants a slim iPad case but doesn't want to compromise on protection or functionality, the Origami No1 TPU Case is for you. The Original Origami, our most popular iPad Case, is as good as it gets when it comes to enhancing your iPad experience, due to its versatile 5-in-1 folding design that you won’t want to live without. It also packs a punch when it comes to keeping your iPad safe with its shock absorbent TPU shell, internal air pockets and magnetic front cover. But it doesn’t just protect your iPad, the case is also made using our new range of custom 100%  Antibacterial materials to help protect you. It'll never wipe off or lose potency and remain independently  to kill 99.9% of bacteria for the life of the case. It also has a wipe-clean finish and auto sleep-wake functionality to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-19T12:01:36Z
+  Updated: 2026-11-26T12:42:51Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1371,7 +1371,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-02T143653.816.png?v=1748864228
   Price: £45.00 GBP
 - [iPad Air 11 (2024) iPad Air 10.9 (2022/2020) Origami No3 Pencil Case - Light Blue](https://iqiom.com/products/ipad-air-11-2024-ipad-air-10-9-2022-2020-origami-no3-pencil-case-light-blue)
-  Updated: 2026-11-19T12:01:41Z
+  Updated: 2026-11-26T12:43:06Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1406,7 +1406,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-03T025343.166.png?v=1748908435
   Price: £45.00 GBP
 - [iPad Air 13 (2024) Origami No1 Original Case - Black](https://iqiom.com/products/ipad-air-13-2024-origami-no1-original-case-black)
-  Updated: 2026-10-13T11:44:51Z
+  Updated: 2026-11-25T09:22:27Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1455,14 +1455,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/product_16.png?v=1748861943
   Price: £45.00 GBP
 - [iPad (A16) / iPad (2022) Origami No1 Original Case - Teal](https://iqiom.com/products/ipad-a16-ipad-2022-origami-no1-original-case-teal-teal): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, the Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has the versatile 5-in-1 folding Origami cover that you won’t want to live without, that allows you to easily fold the front cover and position the iPad into: A portrait position (perfect for reading and video calls) A landscape viewing position (same as Apple's Smart cover) A landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) A landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) An ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-19T12:01:55Z
+  Updated: 2026-11-26T12:43:26Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/product_16.png?v=1748861943
   Price: £45.00 GBP
 - [iPad (A16) / iPad (2022)  Origami No1 Original Case - Metallic Purple](https://iqiom.com/products/ipad-a16-ipad-2022-origami-no1-original-case-metallic-purple-metallic-purple): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, the Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has the versatile 5-in-1 folding Origami cover that you won’t want to live without, that allows you to easily fold the front cover and position the iPad into: A portrait position (perfect for reading and video calls) A landscape viewing position (same as Apple's Smart cover) A landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) A landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) An ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-19T12:01:45Z
+  Updated: 2026-11-26T12:43:17Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1532,7 +1532,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/uag-uag-metropolis-se-case-for-ipad-pro-13-m4-2024_1.webp?v=1748863763
   Price: £75.00 GBP
 - [Thunderbolt 5 (USB‑C) Pro Cable (1m)](https://iqiom.com/products/thunderbolt-5-usb-c-pro-cable-1m-mdw94zm-a): Featuring a black braided design that coils without tangling, this 1-metre cable supports Thunderbolt 5 data transfer up to 120Gb/s;¹ Thunderbolt 3, Thunderbolt 4 and USB 4 data transfer up to 40Gb/s; USB 3 data transfer up to 10Gb/s; DisplayPort 2.1 video output; and charging up to 240W. Use this cable to connect a Mac with Thunderbolt 3, 4 or 5 (USB-C) ports to Thunderbolt (USB-C) and USB displays and devices such as Studio Display, Pro Display XDR, docks and external drives. You can also use this cable to connect iPhone and iPad models with USB-C to your Mac.
-  Updated: 2026-11-16T14:39:47Z
+  Updated: 2026-11-25T16:32:36Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
@@ -1712,7 +1712,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-18072068_m_jpeg_1.jpg?v=1757469767
   Price: £1,099.00 GBP
-[List Continued](https://iqiom.com/a/llms-agent/llms.txt?shop=iq-isle-of-man.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM4OTI1NjcxMjI2NSwibGFzdF92YWx1ZSI6IjE1Mzg5MjU2NzEyMjY1In0%3D)
+[List Continued](https://iqiom.com/a/llms-agent/llms.txt?shop=iq-isle-of-man.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM4OTI1Njc0NTAzMywibGFzdF92YWx1ZSI6IjE1Mzg5MjU2NzQ1MDMzIn0%3D)
 
 ## Collections
 
@@ -1930,7 +1930,7 @@
   Updated: 2025-05-20T12:17:49Z
   Total Products: 0
 - [apl_ps_2022 Apple Pencil (1st Generation) - Includes USB-C to Apple Pencil Adapter](https://iqiom.com/collections/apl-ps-2022-apple-pencil-1st-generation-includes-usb-c-to-apple-pencil-adapter)
-  Updated: 2026-07-02T09:07:57Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 1
 - [apl_ps_2023 Apple Watch Trail Loop](https://iqiom.com/collections/apl-ps-2023-apple-watch-trail-loop)
   Updated: 2025-05-20T12:17:52Z
@@ -2032,7 +2032,7 @@
   Updated: 2026-07-03T07:33:37Z
   Total Products: 0
 - [apl_ps_iPhone 16e Silicone Case](https://iqiom.com/collections/apl-ps-iphone-16e-silicone-case)
-  Updated: 2026-11-12T10:30:20Z
+  Updated: 2026-11-25T10:30:02Z
   Total Products: 6
 - [apl_ps_iPhone 16e](https://iqiom.com/collections/apl-ps-iphone-16e)
   Updated: 2026-11-09T09:44:52Z
@@ -2080,7 +2080,7 @@
   Updated: 2025-04-28T13:08:01Z
   Total Products: 0
 - [Deco](https://iqiom.com/collections/deco)
-  Updated: 2026-11-24T19:00:30Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 290
 - [iPhone Cases](https://iqiom.com/collections/iphone-cases)
   Updated: 2025-04-23T05:35:12Z
@@ -2179,7 +2179,7 @@
   Updated: 2026-02-12T16:42:14Z
   Total Products: 0
 - [apl_ps_2022 Apple Pencil (1st Generation) - Includes USB-C to Apple Pencil Adapter](https://iqiom.com/collections/apl_ps_2022-apple-pencil-1st-generation-includes-usb-c-to-apple-pencil-adapter)
-  Updated: 2026-07-02T09:07:57Z
+  Updated: 2026-11-28T12:13:33Z
   Total Products: 1
 - [apl_ps_2022 Apple TV Remote](https://iqiom.com/collections/apl_ps_2022-apple-tv-remote)
   Updated: 2025-04-23T05:35:14Z
