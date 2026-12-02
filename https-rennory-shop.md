@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-09-21T15:52:49Z
 - Contact Email: acevedosimone4@gmail.com
-- Updated At: 2026-11-24T12:54:20.912Z
+- Updated At: 2026-12-02T01:00:32.181Z
 
 ## Products
 
@@ -3405,145 +3405,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/100054-006_DET_1.jpg?v=1794640308
   Price: $598.99 USD
-- [Iris Dining Chair - Dinner Table Seat | Rennory](https://rennory.shop/products/iris-dining-chair): Rennory Iris Dining Chair, a dining chair for your dining room. Shop now with free US shipping.
-  Updated: 2026-11-14T19:11:55Z
-  Vendor: Rennory
-  Product Type: Dining Chairs
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/MTO-IrisDiningChair4-DustyBlueHeritageStripe.jpg?v=1794640311
-  - [Amber Textured Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040429214)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Amber_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Terracotta Textured Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040461982)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Terracotta_Textured_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Laurel Textured Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040494750)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Laurel_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Chocolate Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040527518)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Chocolate_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Olive Classic Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040560286)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Olive_Classic_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Seaglass Classic Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040593054)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Seaglass_Classic_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Talc Classic Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040625822)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Talc_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Linen Classic Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040658590)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Linen_Classic_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Sandstone Classic Linen](https://rennory.shop/products/iris-dining-chair?variant=68041040691358)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Sandstone_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Walnut Performance Velvet](https://rennory.shop/products/iris-dining-chair?variant=68041040724126)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Walnut_Velvet-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Moss Performance Velvet](https://rennory.shop/products/iris-dining-chair?variant=68041040756894)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Moss_Velvet-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Lichen Performance Velvet](https://rennory.shop/products/iris-dining-chair?variant=68041040789662)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Lichen_Velvet-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Copper Performance Velvet](https://rennory.shop/products/iris-dining-chair?variant=68041040822430)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Copper_Velvet-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Chocolate Performance Velvet](https://rennory.shop/products/iris-dining-chair?variant=68041040855198)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Chocolate_Velvet-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Olive Olivia Blockprint](https://rennory.shop/products/iris-dining-chair?variant=68041040887966)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Olive_Olivia-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Natural Olivia Blockprint](https://rennory.shop/products/iris-dining-chair?variant=68041040920734)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Natural_Olivia-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Brown Dobby Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041040953502)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Brown_Dobby-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Navy Dobby Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041040986270)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Navy_Dobby_Stripe-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Ivory Dobby Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041041019038)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Ivory_Dobby-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Mahogany Heritage Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041041051806)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Mahogany_Stripe-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Terracotta Heritage Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041041084574)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Terracotta_Stripe-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Sandstone Heritage Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041041117342)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Sandstone_Stripe-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Spruce Heritage Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041041150110)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Spruce_Stripe-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Dusty Blue Heritage Stripe](https://rennory.shop/products/iris-dining-chair?variant=68041041182878)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/MTO-IrisDiningChair4-DustyBlueHeritageStripe.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Natural Thea Blockprint](https://rennory.shop/products/iris-dining-chair?variant=68041041215646)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Natural_Thea-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Chestnut Heirloom Tapestry](https://rennory.shop/products/iris-dining-chair?variant=68041041248414)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Chestnut_Tapestry-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Olive Grove Heirloom Tapestry](https://rennory.shop/products/iris-dining-chair?variant=68041041281182)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Olive_Tapestry-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Alabaster Heirloom Tapestry](https://rennory.shop/products/iris-dining-chair?variant=68041041313950)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Alabaster_Tapestry-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Meadow Mist Heirloom Tapestry](https://rennory.shop/products/iris-dining-chair?variant=68041041346718)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Meadow_Mist_Tapestry-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Classic Linen Navy](https://rennory.shop/products/iris-dining-chair?variant=68041041379486)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Navy_Classic_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [Ocean Performance Velvet](https://rennory.shop/products/iris-dining-chair?variant=68041041412254)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Ocean_Velvet-1.jpg?v=1794640311
-    Price: $557.99 USD
-  - [Charcoal Textured Linen](https://rennory.shop/products/iris-dining-chair?variant=68041041445022)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-Charcoal_Textured_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-  - [White Textured Linen](https://rennory.shop/products/iris-dining-chair?variant=68041041477790)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/6804/4190/files/Iris_Dining_Chair-White_Textured_Linen-1.jpg?v=1794640311
-    Price: $527.99 USD
-[List Continued](https://rennory.shop/a/llms-agent/llms.txt?shop=j06k37-4b.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTQ3MTQ4NTEyNDc2NiwibGFzdF92YWx1ZSI6IjE1NDcxNDg1MTI0NzY2In0%3D)
+[List Continued](https://rennory.shop/a/llms-agent/llms.txt?shop=j06k37-4b.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTQ3MTQ4NDkyODE1OCwibGFzdF92YWx1ZSI6IjE1NDcxNDg0OTI4MTU4In0%3D)
 
 ## Collections
 
@@ -3566,7 +3428,7 @@
   Updated: 2026-11-14T08:06:44Z
   Total Products: 126
 - [Decor](https://rennory.shop/collections/decor)
-  Updated: 2026-11-14T08:09:17Z
+  Updated: 2026-11-28T12:22:40Z
   Total Products: 185
 - [Tabletop](https://rennory.shop/collections/tabletop)
   Updated: 2026-11-14T08:11:28Z
@@ -3575,7 +3437,7 @@
   Updated: 2026-11-14T08:12:36Z
   Total Products: 116
 - [Living Room](https://rennory.shop/collections/living-room)
-  Updated: 2026-11-14T08:14:47Z
+  Updated: 2026-11-28T12:22:40Z
   Total Products: 1161
 - [Area Rugs](https://rennory.shop/collections/area-rugs)
   Updated: 2026-11-14T08:15:30Z
@@ -3587,7 +3449,7 @@
   Updated: 2026-11-14T08:16:45Z
   Total Products: 136
 - [Brass](https://rennory.shop/collections/brass)
-  Updated: 2026-11-14T08:17:16Z
+  Updated: 2026-11-28T12:22:40Z
   Total Products: 245
 - [Wool](https://rennory.shop/collections/wool)
   Updated: 2026-11-14T08:17:53Z
@@ -3616,6 +3478,15 @@
     Author: Rennory
   - [Transform Your Space: Timeless Home Styling with the Rennory Larkspur Floral Stem and Vintage Inspired Furniture](https://rennory.shop/blogs/news/transform-your-space-timeless-home-styling-with-the-rennory-larkspur-floral-stem-and-vintage-inspired-furniture): Transform Your Space: Timeless Home Styling with the Rennory Larkspur Floral Stem and Vintage Inspired Furniture
     Updated: 2026-11-24T11:04:26Z
+    Author: Rennory
+  - [Transform Your Cozy Living Room: Incorporating Rennory Liam Ceramic Pitcher Vase into Timeless Home Styling with Organic Modern Decor](https://rennory.shop/blogs/news/transform-your-cozy-living-room-incorporating-rennory-liam-ceramic-pitcher-vase-into-timeless-home-styling-with-organic-modern-decor): Transform Your Cozy Living Room: Incorporating Rennory Liam Ceramic Pitcher Vase into Timeless Home Styling with Organic Modern Decor
+    Updated: 2026-11-25T11:05:16Z
+    Author: Rennory
+  - [Timeless Home Styling with the Rennory Farrah Scalloped Rattan Table Lamp in Mist Blue for Warm Minimalist Decor and Coziness](https://rennory.shop/blogs/news/timeless-home-styling-with-the-rennory-farrah-scalloped-rattan-table-lamp-in-mist-blue-for-warm-minimalist-decor-and-coziness): Timeless Home Styling with the Rennory Farrah Scalloped Rattan Table Lamp in Mist Blue for Warm Minimalist Decor and Coziness
+    Updated: 2026-11-30T11:05:01Z
+    Author: Rennory
+  - [Transforming Your Living Space: How Rennory Glass Vintage Inspired Apothecary Canister Complements Warm Minimalist Decor and heirloom quality furniture](https://rennory.shop/blogs/news/transforming-your-living-space-how-rennory-glass-vintage-inspired-apothecary-canister-complements-warm-minimalist-decor-and-heirloom-quality-furniture): Transforming Your Living Space: How Rennory Glass Vintage Inspired Apothecary Canister Complements Warm Minimalist Decor and heirloom quality furniture
+    Updated: 2026-12-01T11:04:10Z
     Author: Rennory
 
 ## Store Pages
