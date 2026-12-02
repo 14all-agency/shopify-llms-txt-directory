@@ -8,14 +8,14 @@
 - Timezone: Europe/London
 - Created At: 2026-11-02T21:17:38Z
 - Contact Email: vyropremiumstreetwear@gmail.com
-- Updated At: 2026-11-25T01:09:08.338Z
+- Updated At: 2026-12-02T01:29:24.560Z
 
 Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringing together heavyweight quality, modern design and distinctive style. Explore our exclusive tracksuit collections and discover the VYRO difference.
 
 ## Products
 
-- [Men’s Heavyweight Tracksuit | Premium Streetwear UK | VYRO](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-premium-heavyweight-tracksuit-preorder): Pre-order the VYRO Heavyweight Tracksuit. Discover premium men’s streetwear featuring a matching hoodie and joggers. Shop VYRO Premium Streetwear UK.
-  Updated: 2026-11-25T00:13:40Z
+- [Premium heavyweight tracksuit: oversized 400 GSM | VYRO](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-premium-heavyweight-tracksuit-preorder): Pre-order the VYRO Heavyweight Tracksuit, a premium heavyweight tracksuit featuring custom branding and 400 GSM fabric. Includes hoodie and trousers.
+  Updated: 2026-11-27T10:19:41Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
@@ -39,7 +39,7 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
     Availability: Available
     Price: £120.00 GBP
 - [Men’s Blue Tracksuit Set | VYRO ELITE Premium Streetwear](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-elite-blue-400gsm-tracksuit): Shop the VYRO ELITE Blue Tracksuit, featuring a matching men’s hoodie and jogger set. Discover premium sportswear and streetwear from VYRO UK.
-  Updated: 2026-11-25T00:14:05Z
+  Updated: 2026-12-01T09:11:21Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
@@ -62,8 +62,8 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
   - [XXL](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-elite-blue-400gsm-tracksuit?variant=59894104129884)
     Availability: Available
     Price: £120.00 GBP
-- [Men’s Grey Tracksuit Set | VYRO ELITE Premium Streetwear](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-elite-premium-tracksuit): Discover the VYRO ELITE Signature Grey Tracksuit. Shop a matching men’s hoodie and jogger set with premium streetwear styling from VYRO UK.
-  Updated: 2026-11-23T10:00:05Z
+- [Grey heavyweight premium tracksuit with signature branding](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-elite-premium-tracksuit): Upgrade your style with this grey heavyweight premium tracksuit. Featuring a full-zip hoodie and joggers, this charcoal set is designed for everyday wear.
+  Updated: 2026-12-01T09:10:09Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
@@ -86,12 +86,12 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
   - [XXL](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-elite-premium-tracksuit?variant=59894236938588)
     Availability: Available
     Price: £120.00 GBP
-- [Men’s Burgundy Tracksuit Set | Premium Streetwear | VYRO](https://vyropremiumstreetwear.myshopify.com/products/b-vyro-burgundy-premium-tracksuit): Shop the VYRO Burgundy Men’s Tracksuit, featuring a matching hoodie and jogger set. Discover premium men’s streetwear from VYRO UK.
-  Updated: 2026-11-22T00:34:48Z
+- [Burgundy premium tracksuit with champagne detail | VYRO](https://vyropremiumstreetwear.myshopify.com/products/b-vyro-burgundy-premium-tracksuit): Elevate your streetwear with the VYRO burgundy premium tracksuit. This hoodie and jogger set features signature embroidery and champagne detailing.
+  Updated: 2026-12-01T09:11:57Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1069/0379/8108/files/vyro-burgundy-editionwear-the-difference.jpg?v=1794845288
+  Image: https://cdn.shopify.com/s/files/1/1069/0379/8108/files/a6318e8a-cbc8-4731-897c-5a1c719b1e9b.jpg?v=1795588880
   - [XS](https://vyropremiumstreetwear.myshopify.com/products/b-vyro-burgundy-premium-tracksuit?variant=59924341129564)
     Availability: Available
     Price: £120.00 GBP
@@ -107,8 +107,8 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
   - [XL](https://vyropremiumstreetwear.myshopify.com/products/b-vyro-burgundy-premium-tracksuit?variant=59924341260636)
     Availability: Available
     Price: £120.00 GBP
-- [Men’s Forest Green Tracksuit Set | VYRO Streetwear](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-forest-green-premium-tracksuit): Shop the VYRO Forest Green Men’s Tracksuit. Discover a matching hoodie and jogger set from VYRO Premium Streetwear. Shop online in the UK.
-  Updated: 2026-11-23T21:24:42Z
+- [VYRO STREET WEAR – VYRO Streetwear Forest Green Tracksuit](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-forest-green-premium-tracksuit): Elevate your look with the Forest Green Premium Tracksuit by VYRO STREETWEAR. Shop VYRO STREET WEAR at VYRO STREETWEAR.
+  Updated: 2026-11-27T10:19:40Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
@@ -131,15 +131,15 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
   - [XXL](https://vyropremiumstreetwear.myshopify.com/products/v-vyro-forest-green-premium-tracksuit?variant=59924363772252)
     Availability: Available
     Price: £120.00 GBP
-- [Untitled 25 Nov at 00:14 | VYRO STREETWEAR](https://vyropremiumstreetwear.myshopify.com/products/vyro-shadow-elite): VYRO STREETWEAR
-  Updated: 2026-11-25T00:20:30Z
+- [VYRO SHADOW ELITE Premium Athletic Tracksuit | VYRO](https://vyropremiumstreetwear.myshopify.com/products/vyro-shadow-elite): The Shadow Elite men's tracksuit pairs a sleek black finish with charcoal-grey detailing for a bold, sophisticated streetwear look built for style and comfort.
+  Updated: 2026-12-01T09:12:18Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1069/0379/8108/files/50efdc18-e9aa-4b5d-8bc8-eb8f92b5afa0.jpg?v=1795565717
   Price: £120.00 GBP
-- [Untitled 25 Nov at 00:18 | VYRO STREETWEAR](https://vyropremiumstreetwear.myshopify.com/products/vyro-polar-elite): VYRO STREETWEAR
-  Updated: 2026-11-25T00:21:25Z
+- [VYRO POLAR ELITE: Premium Black and White Tracksuit | VYRO](https://vyropremiumstreetwear.myshopify.com/products/vyro-polar-elite): The Polar Elite men's tracksuit combines a black-and-white colourway with a pullover hoodie and contrasting white panels for a clean, powerful streetwear look.
+  Updated: 2026-12-01T09:12:41Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
@@ -150,8 +150,8 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
   - [Geometric](https://vyropremiumstreetwear.myshopify.com/products/vyro-polar-elite?variant=60041954853212)
     Availability: Available
     Price: £120.00 GBP
-- [Untitled 25 Nov at 00:20 | VYRO STREETWEAR](https://vyropremiumstreetwear.myshopify.com/products/vyro-redline-elite): VYRO STREETWEAR
-  Updated: 2026-11-25T00:24:40Z
+- [VYRO REDLINE ELITE: Premium Athletic Streetwear | VYRO](https://vyropremiumstreetwear.myshopify.com/products/vyro-redline-elite): The Redline Elite men's tracksuit features a grey colourway with a bold red vertical chest stripe and sleek black accents for a standout streetwear look.
+  Updated: 2026-12-01T09:13:03Z
   Vendor: VYRO STREETWEAR
   Product Type: 
   Availability: Available
@@ -160,9 +160,9 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
 
 ## Collections
 
-- [VYRO Premium Tracksuits | Men's Streetwear](https://vyropremiumstreetwear.myshopify.com/collections/tracksuits): Six matching VYRO tracksuits — hoodie with joggers, £120 each. Heavyweight 400 GSM cotton-blend, sizes XS to XXXL. Shop the collection.
-  Updated: 2026-11-25T00:23:31Z
-  Total Products: 5
+- [VYRO Premium Tracksuits | Men's Streetwear](https://vyropremiumstreetwear.myshopify.com/collections/tracksuits): Shop VYRO Premium Tracksuits | Men's Streetwear for comfort and style. Explore our signature ELITE designs and modern sportswear for your everyday look.
+  Updated: 2026-11-27T10:20:01Z
+  Total Products: 8
 
 ## Blogs
 
@@ -196,22 +196,33 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
     Author: VYROPREMIUMSTREETWEAR
     Tags: Outdoors
   - [Why the VYRO Elite Grey Tracksuit is a Must-Have for Your Wardrobe](https://vyropremiumstreetwear.myshopify.com/blogs/news/why-the-vyro-elite-grey-tracksuit-is-a-must-have-for-your-wardrobe): Why the VYRO Elite Grey Tracksuit is a Must-Have for Your Wardrobe
-    Updated: 2026-11-18T01:22:53Z
+    Updated: 2026-11-27T10:19:22Z
     Author: VYROPREMIUMSTREETWEAR
   - [Mastering Modern Comfort with the VYRO Premium Heavyweight Tracksuit](https://vyropremiumstreetwear.myshopify.com/blogs/news/mastering-modern-comfort-with-the-vyro-premium-heavyweight-tracksuit): Mastering Modern Comfort with the VYRO Premium Heavyweight Tracksuit
-    Updated: 2026-11-19T00:24:51Z
+    Updated: 2026-11-27T10:19:23Z
     Author: VYROPREMIUMSTREETWEAR
   - [Discover Effortless Style and Comfort with the VYRO Elite Grey 400 GSM Tracksuit](https://vyropremiumstreetwear.myshopify.com/blogs/news/discover-effortless-style-and-comfort-with-the-vyro-elite-grey-400-gsm-tracksuit): Discover Effortless Style and Comfort with the VYRO Elite Grey 400 GSM Tracksuit
-    Updated: 2026-11-24T00:03:41Z
+    Updated: 2026-11-27T10:19:22Z
     Author: VYROPREMIUMSTREETWEAR
   - [5 Ways the VYRO Forest Green Premium Tracksuit Elevates Your Casual Fashion](https://vyropremiumstreetwear.myshopify.com/blogs/news/5-ways-the-vyro-forest-green-premium-tracksuit-elevates-your-casual-fashion): 5 Ways the VYRO Forest Green Premium Tracksuit Elevates Your Casual Fashion
-    Updated: 2026-11-25T00:49:49Z
+    Updated: 2026-11-27T10:19:22Z
+    Author: VYROPREMIUMSTREETWEAR
+  - [10 Reasons the VYRO Premium Heavyweight Tracksuit is the Best for Year-Round Comfort](https://vyropremiumstreetwear.myshopify.com/blogs/news/10-reasons-the-vyro-premium-heavyweight-tracksuit-is-the-best-for-year-round-comfort): 10 Reasons the VYRO Premium Heavyweight Tracksuit is the Best for Year-Round Comfort
+    Updated: 2026-11-27T10:19:23Z
+    Author: VYROPREMIUMSTREETWEAR
+  - [Elevate Your Wardrobe with the Versatile VYRO Premium Heavyweight Tracksuit](https://vyropremiumstreetwear.myshopify.com/blogs/news/elevate-your-wardrobe-with-the-versatile-vyro-premium-heavyweight-tracksuit): Elevate Your Wardrobe with the Versatile VYRO Premium Heavyweight Tracksuit
+    Updated: 2026-12-01T00:04:01Z
+    Author: VYROPREMIUMSTREETWEAR
+  - [VYRO Forest Green Tracksuit: Practical Fashion Essentials for the Eco-conscious Wearer](https://vyropremiumstreetwear.myshopify.com/blogs/news/vyro-forest-green-tracksuit-practical-fashion-essentials-for-the-eco-conscious-wearer): VYRO Forest Green Tracksuit: Practical Fashion Essentials for the Eco-conscious Wearer
+    Updated: 2026-12-02T00:52:11Z
     Author: VYROPREMIUMSTREETWEAR
 
 ## Store Pages
 
 - [Contact](https://vyropremiumstreetwear.myshopify.com/pages/contact): GET IN TOUCH WITH VYRO STREETWEAR BUILT DIFFERENT. WE’RE HERE TO HELP. Have a question about an order, sizing, delivery or one of our products? We’...
   Updated: 2026-11-07T13:50:54Z
+- [Your Privacy Choices](https://vyropremiumstreetwear.myshopify.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
+  Updated: 2026-11-27T00:43:19Z
 - [Sitemap](https://vyropremiumstreetwear.myshopify.com/pages/sitemap): Collections Home page Products VYRO PREMIUM TRACKSUIT PRE ORER VYRO ELITE – Premium 400 GSM Blue Tracksuit VYRO ELITE – Premium Grey 400 GSM Tracks...
   Updated: 2026-11-16T16:04:28Z
 - [Contact](https://vyropremiumstreetwear.myshopify.com/pages/contact-1): VYRO — CONTACT INFORMATION Business name: VYRO Premium Streetwear Customer support: For questions about orders, products, sizing, delivery, returns...
@@ -219,11 +230,13 @@ Welcome to VYRO STREETWEAR – a premium streetwear and sportswear brand bringin
 - [About VYRO](https://vyropremiumstreetwear.myshopify.com/pages/about): About VYROVYRO Premium Streetwear is a UK streetwear label making matching heavyweight tracksuit sets: a hoodie with matching joggers or trousers, ...
   Updated: 2026-11-23T11:45:12Z
 - [FAQ](https://vyropremiumstreetwear.myshopify.com/pages/faq): SizingSizing varies by set. The Heavyweight Tracksuit comes in S–XXXL. The ELITE Blue, ELITE Signature Grey and Forest Green sets come in XS–XXL, a...
-  Updated: 2026-11-23T11:45:04Z
+  Updated: 2026-11-25T18:49:26Z
 - [VYRO PREMIUM STREETWEAR](https://vyropremiumstreetwear.myshopify.com/pages/vyro-premium-streetwear): About VYRO Welcome to VYRO Premium Streetwear. VYRO is an independent streetwear brand combining premium sportswear influences with modern streetwe...
   Updated: 2026-11-23T11:44:44Z
 - [Contact VYRO](https://vyropremiumstreetwear.myshopify.com/pages/contact-vyro): Contact VYRO We’re here to help. At VYRO Premium Streetwear, customer satisfaction matters to us. If you have questions about our products, orders,...
   Updated: 2026-11-23T11:44:34Z
+- [Delivery information](https://vyropremiumstreetwear.myshopify.com/pages/delivery-information): VYRO STREETWEAR – DELIVERY INFORMATION Premium Streetwear. Delivered to Your Door. Thank you for choosing VYRO STREETWEAR. We aim to make your shop...
+  Updated: 2026-11-30T20:54:27Z
 
 ## Policies
 
