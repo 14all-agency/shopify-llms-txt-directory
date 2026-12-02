@@ -6,7 +6,7 @@
 - Timezone: Asia/Shanghai
 - Created At: 2026-06-10T10:44:50Z
 - Contact Email: opptekoki@gmail.com
-- Updated At: 2026-11-25T01:09:05.302Z
+- Updated At: 2026-12-02T01:18:17.210Z
 
 ## Products
 
@@ -159,7 +159,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/6ff7d5528715baa848ad7fd10a88c405.jpg?v=1794142463
     Price: $39.99 USD
 - [Center Console Dog Car Seat for Small Dogs | PSUQ](https://ps1uq1-td.myshopify.com/products/center-console-dog-car-seat): Give your small dog a cozy place during car rides with the PSUQ Center Console Dog Car Seat. Features a padded interior, structured sides and convenient attachment straps. Available in black and gray.
-  Updated: 2026-11-24T19:11:36Z
+  Updated: 2026-11-29T09:56:07Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -407,23 +407,37 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/6682ad5515321c55178ad7120c4b46ec_3e61c342-9e27-42cf-a301-afe151b79109.jpg?v=1795160419
     Price: $39.80 USD
 - [3.8L Gravity Pet Water Dispenser | tailkindco](https://ps1uq1-td.myshopify.com/products/3-8l-gravity-pet-water-dispenser): Shop the tailkindco 3.8L gravity pet water dispenser in three colors. A no-electricity, easy-to-clean waterer for cats and small, medium or large dogs.
-  Updated: 2026-11-23T22:11:15Z
+  Updated: 2026-11-28T12:20:37Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/596642acd6b0a1adb7915a313e14ab60.jpg?v=1795428670
+  Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/596642acd6b0a1adb7915a313e14ab60.jpg?v=1795595454
   - [Light Gray-Green](https://ps1uq1-td.myshopify.com/products/3-8l-gravity-pet-water-dispenser?variant=68460534235325)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/f9ad7cc7585652bf1beb2d72db059162.jpg?v=1795428670
-    Price: $1.32 USD
+    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/f9ad7cc7585652bf1beb2d72db059162.jpg?v=1795595454
+    Price: $23.80 USD
   - [Mint Green](https://ps1uq1-td.myshopify.com/products/3-8l-gravity-pet-water-dispenser?variant=68460534268093)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/3b2dd2a7d50cefcb7ba4d57ba283652a.jpg?v=1795428670
-    Price: $1.32 USD
+    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/3b2dd2a7d50cefcb7ba4d57ba283652a_a5b69115-03cd-4115-b1b1-91f20071aba2.jpg?v=1795595454
+    Price: $23.80 USD
   - [Sakura Pink](https://ps1uq1-td.myshopify.com/products/3-8l-gravity-pet-water-dispenser?variant=68460534300861)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ae23adf31426bcb3274de6c9e914d6f3.jpg?v=1795428670
-    Price: $1.32 USD
+    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ae23adf31426bcb3274de6c9e914d6f3_9687ad91-40d1-4644-b2d1-60f32585c673.jpg?v=1795595454
+    Price: $23.80 USD
+- [Christmas Dog Toy 3-Piece Set | tailkindco](https://ps1uq1-td.myshopify.com/products/christmas-dog-toy-3-piece-set): Shop the tailkindco Christmas dog toy 3-piece set in Santa or Snowman styles. Each set includes a plush toy, tennis ball and knotted chew rope.
+  Updated: 2026-11-28T10:31:55Z
+  Vendor: PSUQ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/fbb917d3e6f479163bf782ae107ba0e0.jpg?v=1795597137
+  - [Santa Set](https://ps1uq1-td.myshopify.com/products/christmas-dog-toy-3-piece-set?variant=68484367581373)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ccde339199a23dd4f193bd53fccae055.jpg?v=1795597137
+    Price: $19.99 USD
+  - [Snowman Set](https://ps1uq1-td.myshopify.com/products/christmas-dog-toy-3-piece-set?variant=68484367614141)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/8e81ace457c6e8661e2b1ad6f1960eca.jpg?v=1795597136
+    Price: $19.99 USD
 
 ## Collections
 
@@ -431,7 +445,7 @@
   Updated: 2026-10-24T08:38:57Z
   Total Products: 1
 - [Pet Care](https://ps1uq1-td.myshopify.com/collections/pet-care): Shop pet care essentials at PSUQ. Discover everyday grooming, dental care, hygiene, and cleaning products for your furry friends
-  Updated: 2026-11-24T12:20:27Z
+  Updated: 2026-11-30T12:24:47Z
   Total Products: 9
 - [Toys & Play](https://ps1uq1-td.myshopify.com/collections/toys-play): Shop fun and interactive pet toys at PSUQ. Discover engaging toys and playtime essentials for dogs and cats, designed to keep your furry friends active, entertained, and happy.
   Updated: 2026-11-19T09:51:18Z
@@ -443,7 +457,7 @@
   Updated: 2026-11-19T09:51:41Z
   Total Products: 2
 - [Best Sellers](https://ps1uq1-td.myshopify.com/collections/best-sellers): Explore featured pet essentials at PSUQ. Discover carefully selected products for dogs and cats, including pet care, toys, comfort, and everyday supplies.
-  Updated: 2026-11-24T12:20:27Z
+  Updated: 2026-11-30T12:24:47Z
   Total Products: 4
 
 ## Store Pages
