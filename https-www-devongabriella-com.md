@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-11-10T20:51:38Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-24T21:39:17.744Z
+- Updated At: 2026-12-02T01:30:00.429Z
 
 ## Products
 
 - [miss you tee](https://www.devongabriella.com/products/miss-you-tee): but i don't miss us 100% ringspun heavyweight cotton, Comfort Colors t-shirt in bay; garment-dyed and pre-shrunk for a lived-in feel
-  Updated: 2026-11-20T16:24:09Z
+  Updated: 2026-11-25T15:11:44Z
   Vendor: Devon Gabriella
   Product Type: T-Shirt
   Availability: Available
@@ -109,7 +109,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [i <3 DG tank](https://www.devongabriella.com/products/i-3-dg-tank): 100% cotton jersey tank in white with I ❤️ DG design printed on front
-  Updated: 2026-11-20T16:23:53Z
+  Updated: 2026-11-25T15:11:51Z
   Vendor: Devon Gabriella
   Product Type: Tank
   Availability: Available
@@ -130,7 +130,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [all at once hoodie](https://www.devongabriella.com/products/all-at-once-hoodie): 80% cotton, 20% recycled polyester hoodie in blue mist featuring "all at once" design printed on the front
-  Updated: 2026-11-20T16:23:45Z
+  Updated: 2026-11-25T15:11:47Z
   Vendor: Devon Gabriella
   Product Type: Hoodie
   Availability: Available
@@ -151,7 +151,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $65.00 USD
 - [i <3 DG trucker hat](https://www.devongabriella.com/products/i-3-dg-trucker-hat): 5-panel, mid-profile trucker hat with mesh backing and snapback closure. Features I ❤️ DG design embroidered on front
-  Updated: 2026-11-20T16:23:40Z
+  Updated: 2026-11-25T15:11:46Z
   Vendor: Devon Gabriella
   Product Type: Hat
   Availability: Available
