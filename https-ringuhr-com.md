@@ -16,7 +16,7 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
 - Created At: 2025-05-06T13:37:57Z
 - Contact Email: contact@ringuhr.com
 - Address: Königstraße 27, 70173 Stuttgart, Germany
-- Updated At: 2026-11-25T00:32:58.264Z
+- Updated At: 2026-12-02T00:37:51.911Z
 
 ## Collections
 
@@ -54,6 +54,12 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
     Author: Siegfried Heinrich Huber
   - [Edelstahlring mit Uhr: Vorteile, Pflege und Kaufhilfe](https://ringuhr.com/blogs/journal/edelstahlring-mit-uhr-warum-edelstahl-fuer-ringuhren-beliebt-ist): Edelstahlring mit Uhr: Vorteile, Pflege und Kaufhilfe
     Updated: 2026-11-11T08:28:36Z
+    Author: Siegfried Heinrich Huber
+  - [Ringgroesse messen: Anleitung und Tabelle fuer Ringuhren](https://ringuhr.com/blogs/journal/ringgroesse-messen-so-finden-sie-die-richtige-groesse-fuer-eine-ringuhr): Ringgroesse messen: Anleitung und Tabelle fuer Ringuhren
+    Updated: 2026-12-01T00:00:26Z
+    Author: Siegfried Heinrich Huber
+  - [Ringuhr Herren: Stilvolle Modelle gezielt auswaehlen](https://ringuhr.com/blogs/journal/ringuhr-herren-welche-modelle-wirken-stilvoll-statt-verspielt): Ringuhr Herren: Stilvolle Modelle gezielt auswaehlen
+    Updated: 2026-12-02T00:00:27Z
     Author: Siegfried Heinrich Huber
 
 ## Store Pages
