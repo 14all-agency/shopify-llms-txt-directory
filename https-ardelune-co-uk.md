@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T15:57:18Z
 - Contact Email: kimberlydwain0@gmail.com
-- Updated At: 2026-11-24T13:26:35.278Z
+- Updated At: 2026-12-02T01:19:27.044Z
 
 ## Products
 
@@ -3390,10 +3390,10 @@
   Updated: 2026-11-19T03:27:21Z
   Total Products: 1
 - [Rugs](https://ardelune.co.uk/collections/rugs)
-  Updated: 2026-11-19T04:02:22Z
+  Updated: 2026-11-30T12:28:43Z
   Total Products: 125
 - [Pillows](https://ardelune.co.uk/collections/pillows)
-  Updated: 2026-11-19T04:04:22Z
+  Updated: 2026-11-27T12:25:48Z
   Total Products: 67
 - [Bedding & Bath](https://ardelune.co.uk/collections/bedding-bath)
   Updated: 2026-11-19T04:08:07Z
@@ -3419,6 +3419,15 @@
     Author: Ardelune
   - [Elevate Your Space with Ardelune Plush Grid Hand Knotted Area Rugs and the Perfect Fusion of Handmade Rugs and Natural Home Decor](https://ardelune.co.uk/blogs/news/elevate-your-space-with-ardelune-plush-grid-hand-knotted-area-rugs-and-the-perfect-fusion-of-handmade-rugs-and-natural-home-decor): Elevate Your Space with Ardelune Plush Grid Hand Knotted Area Rugs and the Perfect Fusion of Handmade Rugs and Natural Home Decor
     Updated: 2026-11-24T11:04:37Z
+    Author: Ardelune
+  - [Maximize Your Natural Home Decor with the Ardelune Stone Blue Kilim Lumbar Pillow and Expert Tips on Solid Wood Furniture and Handmade Rugs](https://ardelune.co.uk/blogs/news/maximize-your-natural-home-decor-with-the-ardelune-stone-blue-kilim-lumbar-pillow-and-expert-tips-on-solid-wood-furniture-and-handmade-rugs): Maximize Your Natural Home Decor with the Ardelune Stone Blue Kilim Lumbar Pillow and Expert Tips on Solid Wood Furniture and Handmade Rugs
+    Updated: 2026-11-25T11:05:26Z
+    Author: Ardelune
+  - [Exploring the Elegance of the Ardelune Four Panel Afghan Area Rug How Solid Wood Furniture and Handmade Rugs Define Natural Home Decor](https://ardelune.co.uk/blogs/news/exploring-the-elegance-of-the-ardelune-four-panel-afghan-area-rug-how-solid-wood-furniture-and-handmade-rugs-define-natural-home-decor): Exploring the Elegance of the Ardelune Four Panel Afghan Area Rug How Solid Wood Furniture and Handmade Rugs Define Natural Home Decor
+    Updated: 2026-11-30T11:05:13Z
+    Author: Ardelune
+  - [Discover the Art of Blending Solid Wood Furniture with Ardelune Sculptural Acacia Side Table Stool and Stylish Handmade Rugs and Natural Home Decor](https://ardelune.co.uk/blogs/news/discover-the-art-of-blending-solid-wood-furniture-with-ardelune-sculptural-acacia-side-table-stool-and-stylish-handmade-rugs-and-natural-home-decor): Discover the Art of Blending Solid Wood Furniture with Ardelune Sculptural Acacia Side Table Stool and Stylish Handmade Rugs and Natural Home Decor
+    Updated: 2026-12-01T11:04:20Z
     Author: Ardelune
 
 ## Store Pages
