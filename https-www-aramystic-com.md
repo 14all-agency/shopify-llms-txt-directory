@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2024-10-03T17:25:56Z
 - Contact Email: hello@aramystic.com
-- Updated At: 2026-11-24T00:34:35.390Z
+- Updated At: 2026-12-02T00:32:30.888Z
 
 ## Products
 
@@ -17,64 +17,57 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/64-min_1d9c2eaa-214d-4c37-8afe-ecbb1fa1fa7f.png?v=1790680368
   Price: £18.00 GBP
-- [Sapil Nancy Green for Women 50ml EDP | Aramystic](https://www.aramystic.com/products/sapil-nancy-for-women-edp-50ml): Sapil Nancy Green for Women 50ml EDP: a fresh floral-fruity perfume with citrus and sweet berries. Authentic, with fast UK dispatch.
-  Updated: 2026-11-03T16:10:20Z
-  Vendor: Aramystic
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/91Y57QLwR9L._SL1500.jpg?v=1790680459
-  Price: £4.50 GBP
 - [Sapil Ode for Women 100ml EDP | Aramystic](https://www.aramystic.com/products/sapil-ode-for-women-edp-100ml): Sapil Ode for Women 100ml EDP: a floral-fruity perfume with citrus and juicy peach. Authentic, with fast UK dispatch. A great gift idea.
-  Updated: 2026-11-03T12:24:34Z
+  Updated: 2026-11-28T16:18:27Z
   Vendor: Aramystic
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Ode-Bottle-1.jpg?v=1790680325
   Price: £12.50 GBP
 - [Sapil Iconic for Men 100ml EDP | Aramystic](https://www.aramystic.com/products/sapil-iconic-for-men-edp-100ml): Sapil Iconic for Men 100ml EDP: a men's perfume with citrus and fresh spices. Authentic fragrance at a great price, with fast UK dispatch from Aramystic.
-  Updated: 2026-11-21T23:58:25Z
+  Updated: 2026-11-30T17:38:17Z
   Vendor: Aramystic
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Iconic-Bottle-1.jpg?v=1790680457
   Price: £9.50 GBP
 - [Oud Noir 10ml Perfume Oil | Rose & Oud | Aramystic](https://www.aramystic.com/products/aramystic-oud-noir-10ml-perfume-oil): Oud Noir: a bold, smooth perfume oil built around rich oud and rose. Highly concentrated, alcohol-free 10ml roll-on. Free satin pouch and 3ml tester.
-  Updated: 2026-11-21T15:22:25Z
+  Updated: 2026-11-30T17:20:56Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_10.png?v=1790680273
   Price: £15.99 GBP
 - [Aether 10ml Perfume Oil | Fresh Citrus & Ginger | Aramystic](https://www.aramystic.com/products/aramystic-aether-10ml-perfume-oil): Aether: a bright citrus perfume oil with ginger, neroli and a clean incense dry-down. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-23T20:28:06Z
+  Updated: 2026-11-30T21:27:48Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_9.png?v=1790680286
   Price: £18.99 GBP
 - [Titan 10ml Perfume Oil | Bold Woody Spice | Aramystic](https://www.aramystic.com/products/aramystic-titan-10ml-perfume-oil): Titan: a bold perfume oil with nutmeg, cinnamon, cardamom and dark woods. Highly concentrated, alcohol-free 10ml roll-on. Free satin pouch and 3ml tester.
-  Updated: 2026-11-10T09:13:56Z
+  Updated: 2026-11-30T00:38:21Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_23.png?v=1790680356
   Price: £13.99 GBP
 - [Deep Blue 10ml Perfume Oil | Clean Citrus & Woods](https://www.aramystic.com/products/aramystic-deep-blue-10ml-perfume-oil): Deep Blue: a crisp, versatile perfume oil with citrus, soft incense and smooth woods. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-12T07:19:01Z
+  Updated: 2026-11-30T21:27:36Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_13.png?v=1790680298
   Price: £13.99 GBP
 - [Oud Tonka 10ml Perfume Oil | Smoky Oud & Tonka | Aramystic](https://www.aramystic.com/products/aramystic-oud-tonka-10ml-perfume-oil): Oud Tonka: a smoky, seductive perfume oil with oud, saffron and sweet tonka. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-21T15:22:22Z
+  Updated: 2026-11-30T21:07:07Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/23.png?v=1790680312
   Price: £15.99 GBP
 - [Imperium 10ml Perfume Oil | Regal Oud & Amber | Aramystic](https://www.aramystic.com/products/aramystic-imperium-10ml-perfume-oil): Imperium: a regal perfume oil with bergamot, smoky oud, white amber and leather. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-10T09:13:55Z
+  Updated: 2026-11-25T09:08:06Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -88,14 +81,14 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_12.png?v=1790680262
   Price: £13.99 GBP
 - [Vanille 28 10ml Perfume Oil | Warm Vanilla & Amber](https://www.aramystic.com/products/aramystic-vanille-28-10ml-perfume-oil): Vanille 28: a warm, creamy perfume oil with vanilla orchid, brown sugar and amber. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-16T09:15:36Z
+  Updated: 2026-11-28T03:34:16Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_11.png?v=1790680238
   Price: £13.99 GBP
 - [Fabulous 10ml Perfume Oil | Lavender & Leather | Aramystic](https://www.aramystic.com/products/aramystic-fabulous-10ml-perfume-oil): Fabulous: a bold perfume oil with lavender, leather, bitter almond and vanilla. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-17T23:51:39Z
+  Updated: 2026-11-28T03:34:15Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -116,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_17.png?v=1790680310
   Price: £13.99 GBP
 - [Hudson 10ml Perfume Oil | Blackcurrant & Saffron | Aramystic](https://www.aramystic.com/products/aramystic-hudson-10ml-perfume-oil): Hudson: a warm, woody perfume oil with blackcurrant, saffron and amber. Highly concentrated, alcohol-free 10ml roll-on. Free satin pouch and 3ml tester.
-  Updated: 2026-11-21T15:22:26Z
+  Updated: 2026-11-27T07:55:23Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -129,6 +122,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/e789d7c7-cd0a-4f1c-b546-5755fd34a9e4.png?v=1790680381
   Price: £19.99 GBP
+- [Layali 10ml Perfume Oil | Amber, Saffron & Vanilla](https://www.aramystic.com/products/aramystic-layali-10ml-perfume-oil): Layali: a warm perfume oil with rum, saffron, white tobacco, amber and vanilla. Highly concentrated and alcohol-free in a 10ml roll-on.
+  Updated: 2026-11-28T08:26:45Z
+  Vendor: Aramystic
+  Product Type: Perfume Oil
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_25.png?v=1790680318
+  Price: £14.99 GBP
 - [Heritage 10ml Perfume Oil | Earl Grey, Suede & Oud](https://www.aramystic.com/products/aramystic-heritage-10ml-perfume-oil): Heritage: a refined perfume oil with Earl Grey, velvet suede and smooth oud. Highly concentrated and alcohol-free in a 10ml roll-on.
   Updated: 2026-11-10T09:13:56Z
   Vendor: Aramystic
@@ -179,42 +179,42 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Gemini_Generated_Image_qx26ntqx26ntqx26_90a3e9b2-8857-482a-84da-22f303ad42d6.png?v=1790680252
   Price: £45.00 GBP
 - [Salalah 10ml Perfume Oil | Frankincense & Oud | Aramystic](https://www.aramystic.com/products/aramystic-salalah-10ml-perfume-oil): Salalah: a smoky, resinous perfume oil with frankincense, Sichuan pepper and oud. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-20T12:17:19Z
+  Updated: 2026-11-26T17:28:41Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260307_023339_a990a111-a9b8-4254-b06c-a617bf748635.png?v=1790680365
   Price: £15.99 GBP
 - [Perfume Oil Discovery Set | 5 x 3ml Scents | Aramystic](https://www.aramystic.com/products/aramystic-discovery-set-5-3ml-perfume-oils): Five highly concentrated, alcohol-free perfume oils in one set, including Aether, Oud Tonka and Vanille 28. Find your signature before a full bottle.
-  Updated: 2026-11-23T23:21:15Z
+  Updated: 2026-12-01T16:15:59Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260322_164542_63517906-5de8-4fd7-a023-fe8c766b4a72.png?v=1790680386
   Price: £16.50 GBP
 - [Elixir Vanille 10ml Perfume Oil | Spiced Date & Vanilla](https://www.aramystic.com/products/aramystic-elixir-vanille-10ml-perfume-oil): Elixir Vanille: a decadent perfume oil with spiced dates, praline and warm vanilla. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-17T23:51:41Z
+  Updated: 2026-11-28T18:38:55Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260307_023523_f66efbfb-1b9e-4b28-a1ee-db15c552e84e.png?v=1790680267
   Price: £8.99 GBP
 - [Milano 10ml Perfume Oil | Grapefruit & Ginger | Aramystic](https://www.aramystic.com/products/aramystic-milano-10ml-perfume-oil): Milano: a polished, fresh perfume oil with grapefruit, ginger and clean musk. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-10T09:13:56Z
+  Updated: 2026-11-28T18:25:19Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260307_023237_dab07767-771b-4463-8d7d-06f1a6c5a84e.png?v=1790680474
   Price: £14.99 GBP
 - [Red Tobacco 10ml Perfume Oil | Tobacco & Spice | Aramystic](https://www.aramystic.com/products/aramystic-red-toboacco-10ml-perfume-oil): Red Tobacco: an intense perfume oil with bold tobacco, cinnamon and smoky oud. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-10T09:13:56Z
+  Updated: 2026-11-28T12:35:06Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260307_023629_bbbd50b8-5d75-41c7-afce-7d2cee9be34a.png?v=1790680249
   Price: £14.99 GBP
 - [Aramystic Flora 10ml Perfume Oil | Soft Rose & Peony](https://www.aramystic.com/products/aramystic-flora-10ml-perfume-oil): Experience Aramystic Flora. A 10ml perfume oil with peony, rose, and soft citrus notes. Elegant, floral, and long-lasting. Alcohol-free.
-  Updated: 2026-11-10T09:13:56Z
+  Updated: 2026-11-25T09:08:06Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -248,15 +248,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260206_212443_658eb056-b939-46d8-b199-fbf9eb2e4dbe.jpg?v=1790680236
   Price: £5.00 GBP
+- [Layali 3ml Perfume Oil | Golden Amber Trial Size | Aramystic](https://www.aramystic.com/products/aramystic-layali-3ml-perfume-oil): Try Layali in a 3ml mini: saffron, white tobacco, amber and vanilla. A highly concentrated, alcohol-free perfume oil with about two weeks of daily wear.
+  Updated: 2026-11-28T08:26:25Z
+  Vendor: Aramystic
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260206_213541_f8870022-a5c6-4fde-a1da-4df5691f1d43.png?v=1790680253
+  Price: £5.00 GBP
 - [Deep Blue 3ml Perfume Oil | Clean & Fresh | Aramystic](https://www.aramystic.com/products/aramystic-deep-blue-3ml-perfume-oil): Try Deep Blue in a 3ml mini: citrus, incense and soft woods. A highly concentrated, alcohol-free perfume oil with about two weeks of daily wear.
-  Updated: 2026-11-20T15:17:40Z
+  Updated: 2026-11-28T09:15:21Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260421_112717_a09b267f-7d82-4cb4-b5ed-912a55afda90.png?v=1790680381
   Price: £5.00 GBP
 - [Imperium 3ml Perfume Oil | Regal Oud Trial Size | Aramystic](https://www.aramystic.com/products/aramystic-imperium-3ml-perfume-oil): Try Imperium in a 3ml mini: bergamot, oud, amber and leather. A highly concentrated, alcohol-free perfume oil with about two weeks of daily wear.
-  Updated: 2026-11-16T09:15:36Z
+  Updated: 2026-11-28T12:35:07Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -270,7 +277,7 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260421_112943_b6532c42-2df4-4d71-80ef-0b11847701d8.png?v=1790680339
   Price: £5.00 GBP
 - [Salalah Aroma Oil 10ml | Home Fragrance | Aramystic](https://www.aramystic.com/products/aramystic-salalah-20ml-aroma-oil): Fill your home with Salalah: frankincense, smoky oud and warm earth in a highly concentrated 10ml aroma oil for oil burners. Free UK delivery over £25.
-  Updated: 2026-11-10T07:34:26Z
+  Updated: 2026-11-29T14:10:15Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -280,9 +287,9 @@
     Price: £14.99 GBP
   - [With candle burner](https://www.aramystic.com/products/aramystic-salalah-20ml-aroma-oil?variant=60417985446233)
     Availability: Available
-    Price: £18.49 GBP
+    Price: £20.99 GBP
 - [Vanille 28 Aroma Oil 10ml | Home Fragrance | Aramystic](https://www.aramystic.com/products/aramystic-vanille-28-20ml-aroma-oil): Fill your home with Vanille 28: vanilla, brown sugar and tonka in a highly concentrated 10ml aroma oil for oil burners. Free UK delivery over £25.
-  Updated: 2026-11-10T07:34:26Z
+  Updated: 2026-11-29T14:10:15Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -292,9 +299,9 @@
     Price: £14.99 GBP
   - [With candle burner](https://www.aramystic.com/products/aramystic-vanille-28-20ml-aroma-oil?variant=60417983512921)
     Availability: Available
-    Price: £18.49 GBP
+    Price: £20.99 GBP
 - [Heritage Aroma Oil 10ml | Home Fragrance | Aramystic](https://www.aramystic.com/products/aramystic-heritage-20ml-aroma-oil): Fill your home with Heritage: Earl Grey, suede and smooth oud in a highly concentrated 10ml aroma oil for oil burners. Free UK delivery over £25.
-  Updated: 2026-11-10T07:34:26Z
+  Updated: 2026-11-29T14:10:16Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -304,9 +311,9 @@
     Price: £14.99 GBP
   - [With candle burner](https://www.aramystic.com/products/aramystic-heritage-20ml-aroma-oil?variant=60417983545689)
     Availability: Available
-    Price: £18.49 GBP
+    Price: £20.99 GBP
 - [Ombre 10ml Perfume Oil | Smoky Oud & Raspberry | Aramystic](https://www.aramystic.com/products/aramystic-ombre-10ml-perfume-oil): Ombre: a smoky, majestic perfume oil with oud, raspberry, incense and leather. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-23T20:28:06Z
+  Updated: 2026-11-28T03:34:11Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -320,14 +327,14 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/Perfume_Oils_625_x_625_px_1_ceb90d64-e45b-405b-a68e-6259204a279d.png?v=1790680234
   Price: £8.99 GBP
 - [Oud Tonka 20ml Perfume Oil | Smoky Oud & Tonka | Aramystic](https://www.aramystic.com/products/aramystic-oud-tonka-20ml-perfume-oil-pipette): Oud Tonka in a 20ml pipette bottle for your dressing table: oud, saffron and sweet tonka. Highly concentrated, alcohol-free, 8–12 hours on skin.
-  Updated: 2026-11-21T23:01:15Z
+  Updated: 2026-11-30T13:46:56Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260514_214759_fca6e2ef-7e6b-44f8-b21a-16ebf88e34d6.png?v=1790680550
   Price: £23.99 GBP
 - [Ombre 20ml Perfume Oil – Dark, Warm & Mysterious | Aramystic](https://www.aramystic.com/products/aramystic-ombre-20ml-perfume-oil-pipette): Ombre perfume oil — rich, dark, and layered with warm amber and deep woody notes. Lasts 8–12 hours. 20ml pipette bottle. Free UK delivery over £25.
-  Updated: 2026-11-23T16:30:51Z
+  Updated: 2026-11-28T18:25:22Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -348,7 +355,7 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/MAISON-DE-ROSE-BOTTLE.webp?v=1790680549
   Price: £13.50 GBP
 - [Aether 20ml Perfume Oil | Fresh Citrus & Ginger | Aramystic](https://www.aramystic.com/products/aramystic-aether-20ml-perfume-oil-pipette): Aether in a 20ml pipette bottle for your dressing table: ginger, citrus and neroli. Highly concentrated, alcohol-free, 6–8 hours on skin.
-  Updated: 2026-11-10T09:14:16Z
+  Updated: 2026-11-30T13:46:57Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -376,21 +383,21 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/511cRj06R9L._AC_SL1000.jpg?v=1790680549
   Price: £9.50 GBP
 - [Euphrates Dark Rose Oud Perfume Oil Roll-On 10ml | Aramystic](https://www.aramystic.com/products/aramystic-euphrates-10ml-perfume-oil): Euphrates perfume oil roll-on — dark black rose with oud, leather & warm spice in one mysterious blend. Alcohol-free, long-lasting 10ml. A scent that's only yours.
-  Updated: 2026-11-11T21:53:35Z
+  Updated: 2026-11-27T07:55:23Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260621_153846_70d60315-7854-4bf9-a325-fa9f128585f1.png?v=1790680533
   Price: £11.99 GBP
 - [Sweet Oud 10ml Perfume Oil | Saffron, Rose & Oud | Aramystic](https://www.aramystic.com/products/aramystic-sweet-oud-10ml-perfume-oil): Sweet Oud: a warm, smoky perfume oil with saffron, rose and sweet oud. Highly concentrated, alcohol-free 10ml roll-on. Free satin pouch and 3ml tester.
-  Updated: 2026-11-10T09:13:56Z
+  Updated: 2026-11-27T07:55:26Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/hf_20260307_023958_5d01211b-9818-44bb-9d05-bedad983fd73.png?v=1790680533
   Price: £13.99 GBP
 - [Meydaan 10ml Perfume Oil | Leather, Oud & Tobacco](https://www.aramystic.com/products/aramystic-meydaan-10ml-perfume-oil): Meydaan: a bold perfume oil with smoky leather, oud, tobacco and warm spice. Highly concentrated and alcohol-free in a 10ml roll-on.
-  Updated: 2026-11-10T09:13:56Z
+  Updated: 2026-11-28T03:34:16Z
   Vendor: Aramystic
   Product Type: Perfume Oil
   Availability: Available
@@ -418,7 +425,7 @@
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/aramystic-noble-3ml-perfume-oil.png?v=1791230749
   Price: £5.00 GBP
 - [Hypnotic 3ml Perfume Oil | Saffron & Amberwood – Aramystic](https://www.aramystic.com/products/aramystic-hypnotic-3ml-perfume-oil): Try Hypnotic in 3ml: radiant saffron and jasmine over amberwood and a warm ambergris glow. Highly concentrated, alcohol-free, lasts 8–12 hours.
-  Updated: 2026-11-20T15:17:40Z
+  Updated: 2026-11-28T09:15:10Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -431,20 +438,20 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/23.png?v=1790680312
   Price: £36.75 GBP
-- [Aramystic Aroma Oil Discovery Set – 5 Scents + Candle Burner](https://www.aramystic.com/products/aramystic-aroma-oil-discovery-set): Five Aramystic aroma oils (Salalah, Aether, Oud Tonka, Heritage, Vanille 28) with a candle burner, in a free Satin Pouch. £20, or £16.50 for the oils only.
-  Updated: 2026-11-12T23:38:41Z
+- [Aramystic Aroma Oil Discovery Set – 5 Scents + Candle Burner](https://www.aramystic.com/products/aramystic-aroma-oil-discovery-set): Five Aramystic aroma oils (Salalah, Aether, Oud Tonka, Heritage, Vanille 28) with a candle burner, in a free Satin Pouch. £22.50, or £16.50 for the oils only.
+  Updated: 2026-11-29T12:04:52Z
   Vendor: Aramystic
   Product Type: Aroma Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/aroma-oil-discovery-set-candle-burner.jpg?v=1794173611
   - [With candle burner](https://www.aramystic.com/products/aramystic-aroma-oil-discovery-set?variant=60400440869209)
     Availability: Available
-    Price: £20.00 GBP
+    Price: £22.50 GBP
   - [Oils only](https://www.aramystic.com/products/aramystic-aroma-oil-discovery-set?variant=60400440901977)
     Availability: Available
     Price: £16.50 GBP
 - [Aether Aroma Oil 10ml | Home Fragrance | Aramystic](https://www.aramystic.com/products/aramystic-aether-10ml-aroma-oil): Fill your home with Aether: bright ginger and zesty citrus in a highly concentrated 10ml aroma oil for oil burners. Free UK delivery over £25.
-  Updated: 2026-11-09T20:41:39Z
+  Updated: 2026-11-29T14:10:16Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -454,9 +461,9 @@
     Price: £14.99 GBP
   - [With candle burner](https://www.aramystic.com/products/aramystic-aether-10ml-aroma-oil?variant=60417985479001)
     Availability: Available
-    Price: £18.49 GBP
+    Price: £20.99 GBP
 - [Oud Tonka Aroma Oil 10ml | Home Fragrance | Aramystic](https://www.aramystic.com/products/aramystic-oud-tonka-10ml-aroma-oil): Fill your home with Oud Tonka: creamy oud and soft tonka in a highly concentrated 10ml aroma oil for oil burners. Free UK delivery over £25.
-  Updated: 2026-11-12T23:37:30Z
+  Updated: 2026-11-29T14:10:16Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -466,23 +473,23 @@
     Price: £14.99 GBP
   - [With candle burner](https://www.aramystic.com/products/aramystic-oud-tonka-10ml-aroma-oil?variant=60417985511769)
     Availability: Available
-    Price: £18.49 GBP
+    Price: £20.99 GBP
 - [Ombre 3ml Perfume Oil | Smoky Oud & Raspberry – Aramystic](https://www.aramystic.com/products/aramystic-ombre-3ml-perfume-oil): Try Ombre in 3ml: smoky incense and raspberry over leathery oud, velvet rose and amber. Highly concentrated and alcohol-free.
-  Updated: 2026-11-21T06:03:35Z
+  Updated: 2026-11-28T18:25:17Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/aramystic-ombre-3ml-perfume-oil.png?v=1795126714
   Price: £5.00 GBP
 - [Milano 3ml Perfume Oil | Grapefruit & Ginger – Aramystic](https://www.aramystic.com/products/aramystic-milano-3ml-perfume-oil): Try Milano in 3ml: sparkling grapefruit and bergamot over ginger, orris and clean musk. Highly concentrated and alcohol-free.
-  Updated: 2026-11-21T06:03:35Z
+  Updated: 2026-11-29T19:46:05Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/aramystic-milano-3ml-perfume-oil.png?v=1795126729
   Price: £5.00 GBP
 - [Sweet Oud 3ml Perfume Oil | Saffron, Rose & Oud – Aramystic](https://www.aramystic.com/products/aramystic-sweet-oud-3ml-perfume-oil): Try Sweet Oud in 3ml: glowing saffron and soft rose over resinous labdanum and warm, sweet oud. Highly concentrated and alcohol-free.
-  Updated: 2026-11-21T06:03:36Z
+  Updated: 2026-11-28T18:25:17Z
   Vendor: Aramystic
   Product Type: 
   Availability: Available
@@ -495,6 +502,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/12-scents-of-christmas-product.jpg?v=1794867618
   Price: £36.00 GBP
+- [Aroma Oil Gift Set with Candle Burner | Aramystic](https://www.aramystic.com/products/aroma-oil-gift-set): Five concentrated aroma oils and a black candle burner in a sleek black gift box. A thoughtful gift for the home or office, £22.50.
+  Updated: 2026-12-01T02:19:45Z
+  Vendor: Aramystic
+  Product Type: Aroma Oil Gift Set
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0888/3657/1481/files/aroma-oil-gift-set-open-box.jpg?v=1796006368
+  Price: £22.50 GBP
 
 ## Collections
 
@@ -502,31 +516,31 @@
   Updated: 2026-11-03T12:25:20Z
   Total Products: 0
 - [Aramystic: Premium Artisan Perfume Scent Oils Collection](https://www.aramystic.com/collections/perfume-oils): Shop Aramystic perfume oils: highly concentrated, alcohol-free and vegan, made with Swiss, French and UAE ingredients. Wear alone or layer.
-  Updated: 2026-11-22T12:18:29Z
+  Updated: 2026-12-01T12:34:18Z
   Total Products: 43
 - [Explore Aramystic's Artisanal Perfume Scent Oils](https://www.aramystic.com/collections/shop-perfume-oils): Every Aramystic perfume oil in one place: 10ml roll-ons, 20ml pipettes, 3ml minis and discovery sets. Highly concentrated and alcohol-free.
-  Updated: 2026-11-23T12:22:01Z
+  Updated: 2026-12-01T12:34:18Z
   Total Products: 46
 - [Discover Aramystic Perfume Minis Set - Artisanal Scents](https://www.aramystic.com/collections/perfume-oils-minis): Try any Aramystic scent in a 3ml mini: a highly concentrated, alcohol-free perfume oil with about two weeks of wear. Mix and match your favourites.
-  Updated: 2026-11-22T12:18:29Z
+  Updated: 2026-11-30T12:29:11Z
   Total Products: 23
 - [Aramystic Aroma Oils: Home Fragrance for Oil Burners](https://www.aramystic.com/collections/aramystic-aroma-oils): Fill your home with Aramystic aroma oils: Aether, Oud Tonka, Salalah, Vanille 28 and Heritage for oil burners. Highly concentrated home fragrance.
-  Updated: 2026-11-09T19:34:23Z
+  Updated: 2026-12-01T12:34:18Z
   Total Products: 8
 - [Aramystic Perfume Oils: Luxurious 10ml Roll-Ons](https://www.aramystic.com/collections/perfume-oils-roll-ons): Pocket-sized 10ml perfume oil roll-ons, highly concentrated and alcohol-free. Every roll-on comes with a free satin pouch and a free 3ml tester.
-  Updated: 2026-11-22T12:18:29Z
+  Updated: 2026-12-01T12:34:18Z
   Total Products: 39
 - [Aramystic Perfume Oil: Premium 20ml Pipette Scents](https://www.aramystic.com/collections/aramystic-perfume-oil-20ml): Our favourite scents in a 20ml pipette bottle for your dressing table. Highly concentrated, alcohol-free perfume oils. Free UK delivery over £25.
-  Updated: 2026-11-22T12:18:29Z
+  Updated: 2026-12-01T12:34:18Z
   Total Products: 6
 - [Perfumes](https://www.aramystic.com/collections/perfumes): Everything must go: spray perfumes at 30% off one, 40% off two or 50% off three or more. No restocks, so once they're gone, they're gone.
-  Updated: 2026-11-09T19:34:07Z
-  Total Products: 20
+  Updated: 2026-12-01T03:39:20Z
+  Total Products: 19
 - [Build Your Trio: Any 3 Perfume Roll Ons for £23](https://www.aramystic.com/collections/perfume-oils-build-your-trio): Pick any 3 Aramystic perfume oil roll-ons for £23. Highly concentrated and alcohol-free. Mix scents for day and night, or build your own gift set.
-  Updated: 2026-11-14T12:19:14Z
+  Updated: 2026-11-29T12:21:36Z
   Total Products: 11
 - [Best Sellers](https://www.aramystic.com/collections/best-sellers): Our most-loved perfume oils, chosen by customers. Start with the scents everyone comes back for: highly concentrated, alcohol-free and long-lasting.
-  Updated: 2026-11-22T12:18:29Z
+  Updated: 2026-12-01T12:34:18Z
   Total Products: 3
 
 ## Blogs
@@ -1255,6 +1269,22 @@
     Updated: 2026-11-23T06:49:53Z
     Author: Aramystic
     Tags: Guides, Oud
+  - [How to Make Perfume Oil Last Longer | Aramystic](https://www.aramystic.com/blogs/blog/how-to-make-perfume-oil-last-longer): How to Make Perfume Oil Last Longer | Aramystic
+    Updated: 2026-11-25T06:49:41Z
+    Author: Aramystic
+    Tags: Guides, How-to
+  - [Perfume Oil Gifts for Her: Picks by Taste | Aramystic](https://www.aramystic.com/blogs/blog/perfume-oil-gifts-for-her): Perfume Oil Gifts for Her: Picks by Taste | Aramystic
+    Updated: 2026-11-27T06:50:26Z
+    Author: Aramystic
+    Tags: Gifts, Guides
+  - [How to Store Perfume Oil: Keep It Fresh | Aramystic](https://www.aramystic.com/blogs/blog/how-to-store-perfume-oil): How to Store Perfume Oil: Keep It Fresh | Aramystic
+    Updated: 2026-11-29T06:50:01Z
+    Author: Aramystic
+    Tags: Care, Guides, Roll-ons
+  - [Aether Perfume Oil: What It Smells Like | Aramystic](https://www.aramystic.com/blogs/blog/aether-perfume-oil-what-it-smells-like): Aether Perfume Oil: What It Smells Like | Aramystic
+    Updated: 2026-11-30T06:50:42Z
+    Author: Aramystic
+    Tags: Aether, Scent profiles
 
 ## Store Pages
 
@@ -1315,7 +1345,7 @@
 - [Find Your Scent | Aramystic Perfume Oil Discovery Set](https://www.aramystic.com/pages/find-your-scent): Five 3ml perfume oils in one box. Wear one a day, then keep the one that feels like you. Shop the Discovery Set.
   Updated: 2026-11-06T21:45:13Z
 - [Aroma Oils for the Home | Aramystic Aroma Oil Discovery Set](https://www.aramystic.com/pages/aroma-oils): Five aroma oils and a candle burner for your home. Shop the Aroma Oil Discovery Set.
-  Updated: 2026-11-06T21:45:13Z
+  Updated: 2026-11-29T14:11:02Z
 - [Perfume Oil Gifts | Aramystic Gift Sets](https://www.aramystic.com/pages/gifts): Perfume oil gifts, packed by hand in a gift-ready box. Shop the Discovery Set.
   Updated: 2026-11-06T21:45:13Z
 - [Alcohol-Free Perfume Oil | Vegan & Halal-Friendly | Aramystic](https://www.aramystic.com/pages/alcohol-free-perfume): Highly concentrated, alcohol-free perfume oils. Vegan and halal-friendly. Shop roll-ons.
@@ -1323,7 +1353,7 @@
 - [Build Your Set | Mix & Save on Perfume Oil Roll-Ons | Aramystic](https://www.aramystic.com/pages/build-your-set): Mix any 10ml roll-ons and save: 2nd bottle 20% off, 3rd bottle 25% off. Shop roll-ons.
   Updated: 2026-11-06T21:45:13Z
 - [Aroma Oil Discovery Set with Candle Burner](https://www.aramystic.com/pages/aroma-oil-discovery-set): .rte:has(.ro), .scroll-trigger:has(.ro) { transform:none !important; animation:none !important; opacity:1 !important; } @media (max-width:899px) { ...
-  Updated: 2026-11-12T23:41:42Z
+  Updated: 2026-11-29T12:43:31Z
 - [The 12 Scents of Christmas – 12 Perfume Oils for £36 | Aramystic](https://www.aramystic.com/pages/12-scents-of-christmas): .main-page-title{display:none!important} .shopify-section-group-header-group{display:none!important} .a12{--ink:#0D0B0A;--gold:#9E7700;--gold2:#C9A...
   Updated: 2026-11-19T22:21:59Z
 - [Stock Aramystic Perfume Oils in Your Shop | Buy £2.25,  £5](https://www.aramystic.com/pages/stockists): .rte:has(.ro), .scroll-trigger:has(.ro) { transform:none !important; animation:none !important; opacity:1 !important; } #ro-stockist { padding-bott...
