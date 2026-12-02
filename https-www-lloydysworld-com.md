@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-01-10T16:02:05Z
 - Contact Email: Contact@lloydysworld.co.uk
-- Updated At: 2026-11-24T00:34:33.115Z
+- Updated At: 2026-12-02T00:40:20.684Z
 
 ## Products
 
@@ -1264,13 +1264,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0980/3671/1767/files/1_8f3ff910-9b47-4930-a946-49ad0c62dfa2.png?v=1794514813
   Price: £14.00 GBP
-- [Next Black Polka Dot Jumper Womens UK 10 V Neck Knit Long Sleeve Casual](https://www.lloydysworld.com/products/next-black-polka-dot-jumper-womens-uk-10-v-neck-knit-long-sleeve-casual): Excellent preloved condition with no noticeable marks, stains, or damage. Clean, well-cared for, and shows minimal signs of wear. Overview This Next Black Polka Dot Jumper in UK size 10 is a stylish and comfortable casual wardrobe staple. Crafted from soft cotton knit fabric, this jumper features a classic black colour with contrasting white polka dots, a flattering V-neckline and a comfortable regular fit. Perfect for everyday wear during the cooler months, this fine knit pullover offers lightweight warmth and easy styling. Made in Turkmenistan, it pairs effortlessly with jeans, skirts or trousers for a timeless casual look. Key Features Brand: Next Size: UK 10 Colour: Black Pattern: Polka Dot Type: Jumper Style: Pullover Material: Cotton Fabric Type: Knit Knit Style: Fine Knit Fit: Regular Neckline: V-Neck Sleeve Length: Long Sleeve Features: Stretch Accents: Polka Dot Occasion: Casual Season: Autumn Winter Care: Machine Washable Country of Origin: Turkmenistan Why It's a Great Choice Classic black and white polka dot design Comfortable soft cotton knit fabric Flattering V-neck style Easy-to-wear regular fit Perfect for layering in cooler weather Versatile everyday wardrobe essential Condition Preloved and quality checked by LloydysWorld CIC. Clean, ready to wear and dispatched quickly from Southsea UK. Thank you for supporting LloydysWorld CIC Every purchase helps us provide clothing parcels and essential items to people in need across Portsmouth and Southsea Your support allows us to continue redistributing preloved clothing reducing waste and helping our community We appreciate you choosing to shop with us and backing the work we do every day Pattern: Polka Dot Knit Style: Tight-Knit Sleeve Length: Long Sleeve Neckline: Round Neck Occasion: Casual Size: 10 Garment Care: Machine Washable Sleeve Type: 3/4 Material: Cotton Fabric Type: Knit Accents: Polka Dot Colour: Black Vintage: No Fit: Regular Brand: NEXT Size Type: Regular Department: Women Type: Jumper Style: Pullover Features: Stretch Season: Autumn Country of Origin: Turkmenistan Personalise: No
-  Updated: 2026-11-10T20:05:05Z
-  Vendor: NEXT
-  Product Type: Women's Jumper
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0980/3671/1767/files/1_3c51ad90-1a32-434e-b329-d887d61ba73e.png?v=1793016186
-  Price: £7.99 GBP
 - [Reiss Wrap Blouse White UK 14](https://www.lloydysworld.com/products/reiss-womens-wrap-blouse-white-v-neck-knit-long-sleeve-button-casual-uk-14): Overview This Reiss Women's White Wrap Blouse in UK size 14 is a stylish and versatile wardrobe essential. Made from a comfortable elastane blend knit fabric, it offers a flattering regular fit with a soft stretch feel for all-day comfort. The elegant wrap style, V-neckline, and long sleeves create a timeless look suitable for casual wear throughout the year. The clean white colour makes it easy to pair with jeans, trousers, skirts, and tailored pieces for effortless styling. Key Features Brand: Reiss Size: UK 14 Size Type: Regular Department: Women Type: Blouse Style: Wrap Colour: White Pattern: Solid Material: Elastane Blend Fabric Type: Knit Fit: Regular Neckline: V-Neck Sleeve Length: Long Sleeve Sleeve Type: Long Sleeve Closure: Pullover Features: All Seasons Occasion: Casual Season: Spring and All Seasons Garment Care: Machine Washable Country of Origin: China Vintage: No Handmade: No Strap Type: Strapless Personalise: No Why It's a Great Choice Elegant wrap-style design Comfortable stretch knit fabric Flattering V-neckline Classic long-sleeve silhouette Versatile white colour Ideal for casual and smart-casual outfits Premium Reiss quality Condition Excellent preloved condition with no noticeable marks, stains, or damage. Clean, well-cared for, and shows minimal signs of wear. Preloved and quality checked by LloydysWorld CIC. Clean, ready to wear and dispatched quickly from Southsea UK. Thank you for supporting LloydysWorld CIC Every purchase helps us provide clothing parcels and essential items to people in need across Portsmouth and Southsea Your support allows us to continue redistributing preloved clothing reducing waste and helping our community We appreciate you choosing to shop with us and backing the work we do every day Pattern: Solid Sleeve Length: Long Sleeve Neckline: V-Neck Strap Type: Strapless Closure: Pullover Occasion: Casual Size: 14 Sleeve Type: Long Sleeve Material: Elastane Fabric Type: Knit Colour: White Vintage: No Brand: Reiss Fit: Regular Size Type: Regular Department: Women Type: Blouse Style: Wrap Features: All Seasons Season: Spring Handmade: No Country of Origin: China Personalise: No
   Updated: 2026-11-11T18:52:01Z
   Vendor: Reiss
@@ -1367,7 +1360,7 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
   Updated: 2026-11-07T17:52:56Z
   Total Products: 16
 - [Women's Hoodies & Sweatshirts](https://www.lloydysworld.com/collections/womens-hoodies-sweatshirts): Shop preloved women’s hoodies and sweatshirts at lloydysworld. Casual and cosy layers. UK sourced, inspected and affordably priced.
-  Updated: 2026-11-14T16:20:13Z
+  Updated: 2026-11-30T04:27:36Z
   Total Products: 5
 - [Women's Coats & Jackets](https://www.lloydysworld.com/collections/womens-coats-jackets): Shop preloved women’s coats and jackets at lloydysworld. Casual, smart and everyday outerwear. UK sourced, inspected and affordably priced.
   Updated: 2026-11-07T17:52:56Z
@@ -1385,7 +1378,7 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
   Updated: 2026-11-12T19:51:55Z
   Total Products: 86
 - [All Women's](https://www.lloydysworld.com/collections/all-womens): Browse preloved women's clothing at LloydysWorld. Sustainable fashion UK — designer and high street brands given a second life.
-  Updated: 2026-11-14T16:20:13Z
+  Updated: 2026-11-30T04:27:36Z
   Total Products: 150
 - [All Kids](https://www.lloydysworld.com/collections/all-kids): Shop preloved kids clothing at LloydysWorld. Affordable, sustainable children's fashion — quality brands at honest prices.
   Updated: 2026-11-07T17:52:57Z
@@ -1418,7 +1411,7 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
   Updated: 2026-11-07T17:52:57Z
   Total Products: 6
 - [Next](https://www.lloydysworld.com/collections/next): Shop preloved Next clothing at LloydysWorld. Authentic preloved Next pieces — sustainable fashion UK at fair prices.
-  Updated: 2026-11-08T21:07:27Z
+  Updated: 2026-11-30T04:27:36Z
   Total Products: 21
 - [Tommy Hilfiger](https://www.lloydysworld.com/collections/tommy-hilfiger): Shop preloved Tommy Hilfiger at LloydysWorld. Authentic preloved Tommy Hilfiger pieces — sustainable fashion UK at fair prices.
   Updated: 2026-11-07T17:52:57Z
@@ -1556,17 +1549,17 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
   Updated: 2026-11-08T21:11:41Z
   Total Products: 14
 - [All Jumpers](https://www.lloydysworld.com/collections/all-jumpers): Shop preloved jumpers and sweatshirts at LloydysWorld CIC. Men's & women's styles in a range of sizes and fits. Quality secondhand knitwear supporting Portsmouth.
-  Updated: 2026-11-14T16:20:13Z
+  Updated: 2026-11-30T04:27:36Z
   Total Products: 15
 - [All tops](https://www.lloydysworld.com/collections/all-tops): Shop preloved tops and t-shirts at LloydysWorld CIC. Men's & women's styles in a range of sizes and fits. Quality secondhand tops supporting Portsmouth communities.
   Updated: 2026-11-07T17:53:00Z
   Total Products: 59
 - [Women’s Preloved Jumpers](https://www.lloydysworld.com/collections/women-s-preloved-jumpers): Discover preloved women’s jumpers for everyday comfort and easy layering. Find your next favourite knit and give clothing a second life, from lightweight styles for milder days to cosy jumpers for cooler weather.Every purchase supports LloydysWorld CIC, helping us provide clothing parcels and essential items to people in need across Portsmouth and Southsea.
-  Updated: 2026-11-14T16:20:13Z
+  Updated: 2026-11-30T04:27:36Z
   Total Products: 9
 - [New In](https://www.lloydysworld.com/collections/new-in): Fresh on the rail at LloydysWorld. Explore our latest preloved menswear and womenswear, from everyday essentials to cosy layers and distinctive finds. Find something you love and give good clothing another chapter.Every purchase helps LloydysWorld CIC provide clothing parcels and essential items to people in need across Portsmouth and Southsea. Shop preloved, reduce waste and support your community.
-  Updated: 2026-11-18T07:38:02Z
-  Total Products: 182
+  Updated: 2026-11-30T04:28:12Z
+  Total Products: 181
 
 ## Blogs
 
@@ -1857,6 +1850,18 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
     Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
   - [Supporting Portsmouth Communities: Preloved Fashion for Rehabilitation and Reintegration](https://www.lloydysworld.com/blogs/news/supporting-portsmouth-communities-preloved-fashion-for-rehabilitation-and-reintegration): Supporting Portsmouth Communities: Preloved Fashion for Rehabilitation and Reintegration
     Updated: 2026-11-22T11:01:33Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Building Stability: Practical Support through Donation of Preloved Clothing](https://www.lloydysworld.com/blogs/news/building-stability-practical-support-through-donation-of-preloved-clothing): Building Stability: Practical Support through Donation of Preloved Clothing
+    Updated: 2026-11-27T11:00:59Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Preloved Parcels: Sustainable Clothing for Community Reintegration Support](https://www.lloydysworld.com/blogs/news/preloved-parcels-sustainable-clothing-for-community-reintegration-support): Preloved Parcels: Sustainable Clothing for Community Reintegration Support
+    Updated: 2026-11-28T11:03:54Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Community Support Portsmouth: Reusable Fashion for Safe Guardianship](https://www.lloydysworld.com/blogs/news/community-support-portsmouth-reusable-fashion-for-safe-guardianship): Community Support Portsmouth: Reusable Fashion for Safe Guardianship
+    Updated: 2026-11-29T11:01:04Z
     Author: lloydysworld CIC
     Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
 
