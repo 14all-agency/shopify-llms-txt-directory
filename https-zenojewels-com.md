@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-02-26T05:46:13Z
 - Contact Email: zeno.jewells@gmail.com
-- Updated At: 2026-11-25T01:00:49.897Z
+- Updated At: 2026-12-02T01:14:17.147Z
 
 ## Products
 
@@ -79,7 +79,7 @@
     Availability: Available
     Price: ₹1,599.00 INR
 - [Men's 925 Silver Cuban Evil Eye Bracelet | Zenojewels](https://zenojewels.com/products/mens-925-silver-cuban-evil-eye-bracelet): Buy the Men's 925 Silver Cuban Evil Eye Bracelet at Zenojewels. Bold protection jewellery for men crafted in pure sterling silver. Shop now.
-  Updated: 2026-11-25T00:10:11Z
+  Updated: 2026-11-30T01:07:13Z
   Vendor: Zeno Jewels
   Product Type: Silver Bracelet
   Availability: Available
@@ -184,7 +184,7 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/925SilverLongChainEarringswithTripleEvilEyeCharms_Anti-NazarDangler-2.png?v=1790737155
   Price: ₹1,499.00 INR
 - [Nazariya Black Thread Bracelet with 925 Silver Beads – (Pack of 2) - Zeno Jewels](https://zenojewels.com/products/nazariya-black-thread-bracelet-with-925-silver-beads-adjustable): Nazariya Black Thread Bracelet with 925 Silver Beads This bracelet blends tradition and modern style in a simple yet elegant way. It features rows of polished 925 sterling silver beads placed on a soft black thread, creating a clean and minimal look. The design is subtle, yet it stands out because of its shine and handcrafted charm. As a result, it works well for both daily wear and special moments. The black cord is handwoven with care. It feels smooth on the skin and offers long-lasting comfort. In addition, the adjustable pull-string closure allows the bracelet to fit almost any wrist size. Because of this, it is a great unisex accessory for men, women, and even teenagers. Many customers also choose it as a Rakhi for brothers who prefer classy and simple designs. The polished silver beads create a balanced look that is neither too bold nor too plain. They bring a touch of sophistication while keeping the overall style minimal. This makes the bracelet suitable for ethnic outfits, western wear, office looks, or casual everyday styling. You can pair it with pieces from our Unisex Silver Collection or explore our Minimal Bracelet Range for matching accessories (internal links). If you want to read more about silver, you can check Sterling Silver on Wikipedia: https://en.wikipedia.org/wiki/Sterling_silver . Lightweight and skin-friendly, the bracelet is easy to wear throughout the day. It also makes a thoughtful gift for loved ones who enjoy meaningful and stylish jewellery. With its symbolic charm and clean aesthetic, the silver bead black thread bracelet is a wonderful choice for daily use. Moreover, it adds a personal touch to festive gifting, birthdays, anniversaries, and casual celebrations. Overall, the silver bead black thread bracelet brings together tradition, comfort, and style in one beautiful piece—making it a timeless addition to any jewellery collection. Material: 925 sterling silver beadsThread: Durable soft black cord Closure: Adjustable pull-string - Zeno Jewels
-  Updated: 2026-10-02T00:40:58Z
+  Updated: 2026-11-26T05:50:41Z
   Vendor: Zeno Jewels
   Product Type: variable
   Availability: Available
@@ -196,7 +196,7 @@
     Availability: Available
     Price: ₹2,899.00 INR
 - [925 Silver & Black Bead Bracelet with Lobster Clasp – Unisex Minimal Jewelry - Zeno Jewels](https://zenojewels.com/products/925-silver-black-bead-bracelet-with-lobster-clasp-unisex-minimal-jewelry): Sleek, timeless, and perfect for everyday wear, this black bead 925 silver bracelet blends modern minimalism with classic elegance. Designed with alternating black glass beads and pure 925 sterling silver beads, it creates a striking contrast that complements both Indian and Western outfits. Lightweight, non-tarnishing, and expertly crafted, this bracelet offers comfort along with refined style. Secured with a sturdy lobster clasp and an adjustable extension chain, the bracelet ensures a perfect fit for most wrist sizes. Its unisex design makes it a versatile accessory—ideal for those who prefer understated, minimal jewelry. Whether you’re searching for a meaningful Rakhi, a thoughtful gift, or a sleek daily accessory, this black bead 925 silver bracelet adds a touch of sophistication to any look. Key features include high-quality 925 sterling silver beads, durable black glass beads, and a minimalist alternating pattern that looks effortlessly stylish when worn alone or layered with other pieces. Each bracelet is handcrafted with precision, offering long-lasting shine and reliable wear. Perfect for birthdays, anniversaries, Raksha Bandhan, return gifts, or couple accessories, this bracelet is loved by minimal jewelry enthusiasts who appreciate subtle details. Its non-tarnish finish makes it travel-friendly and low-maintenance, while the neutral color palette ensures it pairs beautifully with any outfit. To maintain your bracelet’s shine, store it in a soft pouch and wipe it gently with a jewelry cloth after use. Avoid harsh chemicals or perfumes to preserve the brilliance of both the silver and beads. Explore more minimal silver styles in our Sterling Silver Collection or visit our blog on styling minimal jewelry for outfit tips. This black bead 925 silver bracelet is a timeless addition to your wardrobe—simple, elegant, and perfect for gifting or personal wear. - Zeno Jewels
-  Updated: 2026-11-14T06:28:15Z
+  Updated: 2026-11-30T01:06:21Z
   Vendor: Zeno Jewels
   Product Type: simple
   Availability: Available
@@ -250,12 +250,12 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_2224.jpg?v=1790737146
   Price: ₹18,999.00 INR
 - [The Infinity Sparkle Sterling 925 Silver Ring - Zeno Jewels](https://zenojewels.com/products/the-infinity-sparkle-sterling-925-silver-ring): A Stunning Symbol of Elegance: The Solitaire Twist Ring Some jewellery pieces are made to be admired, and others are made to be cherished. Our beautifully crafted solitaire twist ring does both. Designed to blend modern charm with timeless sophistication, this ring features a brilliant-cut cubic zirconia stone that radiates incredible sparkle from every angle. Held securely in a classic four-prong setting, the stone captures the light effortlessly, creating a dazzling focal point. What makes this ring truly unique is its gracefully twisted band. One side of the twist shines with a smooth, polished finish, while the other glimmers with delicate pave-set CZ stones. This thoughtful contrast adds depth, elegance, and a gentle movement to the design, making the ring stand out while remaining beautifully refined. Crafted from genuine 925 sterling silver, it offers durability, shine, and comfort for everyday wear. The adjustable, open-cuff fit ensures the ring molds comfortably to your finger, making it a wonderful gift choice for someone special—or a meaningful treat for yourself. Whether worn as a promise ring, an engagement style, or a sparkling everyday accessory, this piece adapts effortlessly to every moment. For a complete jewellery pairing, explore our Sterling Silver Earrings Collection or match it with our Elegant CZ Pendant Necklaces (insert internal links). To learn more about cubic zirconia and its brilliance, you may visit the Wikipedia page on cubic zirconia: https://en.wikipedia.org/wiki/Cubic_zirconia Hand-crafted with precision and designed with emotion, the solitaire twist ring is more than jewellery—it’s a statement of elegance, love, and individuality. Its timeless design ensures it remains a treasured part of your collection for years to come. - Zeno Jewels
-  Updated: 2026-10-02T00:41:45Z
+  Updated: 2026-12-01T14:57:13Z
   Vendor: Zeno Jewels
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_2221.jpg?v=1790737097
-  Price: ₹2,199.00 INR
+  Price: ₹2,099.00 INR
 - [Black Clover 925 Silver Pendant - Zeno Jewels](https://zenojewels.com/products/black-clover-925-silver-pendant): A Statement of Style: Black Clover 925 Silver Pendant In a world full of trends, some pieces of jewellery stand out by simply being themselves. This pendant is one of those pieces. Crafted from genuine 925 sterling silver, it’s a confident and stylish accessory that feels both classic and completely contemporary. The design is centered around a distinctive, tiered rectangular frame that sits gracefully on the finger. The stepped, layered appearance of the frame gives it a sophisticated architectural feel, making it a true conversation starter. The polished finish of the frame catches the light beautifully, highlighting its precise and clean lines. Adding to its unique character, the band itself features a subtle, textured pattern that provides a perfect contrast to the smooth, geometric centerpiece. It's this attention to detail that sets the ring apart, making it a piece that's as interesting up close as it is from a distance. This geometric sterling silver pendant is an ideal choice for the modern man or woman who loves to express their personality through their accessories. It’s a versatile piece that looks fantastic on its own or stacked with other rings. Whether you're dressing for the office or a night out, this is sure to become a favorite in your collection. - Zeno Jewels
   Updated: 2026-10-02T00:42:15Z
   Vendor: Zeno Jewels
@@ -264,12 +264,12 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_2212.jpg?v=1790737132
   Price: ₹1,899.00 INR
 - [The Sparkle Link Sterling Silver Ring - Zeno Jewels](https://zenojewels.com/products/the-sparkle-link-sterling-silver-ring): Intertwined Style: The Sparkle Link Sterling Silver Ring Elevate your everyday style with a jewellery piece that blends sophistication, shine, and modern craftsmanship. This beautifully designed ring features a clean, elongated chain-link style that adds a bold edge while still maintaining elegance. Crafted from premium 925 sterling silver, it is polished to a smooth, long-lasting finish that ensures comfort and durability for everyday wear. The highlight of the design is the central link, which is beautifully paved with sparkling cubic zirconia stones, giving the ring a luxurious glow without overpowering your look. This piece is perfect for those who love modern accessories with a touch of subtle glamour. You can wear it alone as a statement ring or stack it with minimalist bands for a stylish layered look. The lightweight yet sturdy structure makes it suitable for daily use, special events, or gifting. To build a complete jewellery combination, browse through our Silver Bracelet Collection (internal link) or explore our 925 Earrings Collection (internal link) for matching accessories that complement the design perfectly. If you’d like to learn more about the material used in this piece, you can read more about Sterling Silver on Wikipedia: https://en.wikipedia.org/wiki/Sterling_silver . The craftsmanship behind this design ensures that the ring remains resilient while maintaining its rich shine. Whether worn casually with everyday outfits or styled for formal occasions, this piece adapts effortlessly to any wardrobe. Its clean lines, radiant sparkle, and chain-link silhouette create a balanced look suitable for all jewellery lovers. Our sterling silver link ring brings together timeless appeal and contemporary fashion, making it a versatile and eye-catching addition to your jewellery collection. - Zeno Jewels
-  Updated: 2026-10-02T00:39:49Z
+  Updated: 2026-12-01T14:58:36Z
   Vendor: Zeno Jewels
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_2222.jpg?v=1790737095
-  Price: ₹2,099.00 INR
+  Price: ₹1,949.00 INR
 - [The Bow Sparkle 925 Silver Necklace - Zeno Jewels](https://zenojewels.com/products/the-bow-sparkle-925-silver-necklace): A Delicate Necklace That Adds Effortless Charm Some jewellery pieces do more than just complete your outfit. They make you feel beautiful. This crystal bow pearl necklace is one of them. It blends sparkle, softness, and feminine elegance in a way that feels special but still easy to wear. The pendant features a small bow with smooth, sculpted curves. Each ribbon is lined with bright cubic zirconia crystals. These stones catch the light and create a gentle shine. At the center of the bow sits a luminous freshwater pearl. The mix of crystals and pearl gives the necklace a graceful and youthful look. The pendant hangs from a high-quality 925 sterling silver chain. It sits comfortably on the neckline and adds a soft glow to your everyday style. The chain is light, durable, and easy to wear for long hours. You can style this necklace for daily use or pair it with dressier outfits. For a coordinated look, explore our Pearl Jewellery Collection or our Sparkling CZ Necklace Collection (internal links). If you want to learn more about how pearls form, visit this pearl information guide. This necklace makes a thoughtful gift for birthdays, anniversaries, or personal milestones. It is also a lovely treat for yourself. With its delicate lines and timeless design, it will stay a favourite in your jewellery box. Whether worn with a casual dress or a formal outfit, the crystal bow pearl necklace brings sweetness and elegance to every moment. - Zeno Jewels
   Updated: 2026-10-02T00:47:39Z
   Vendor: Zeno Jewels
@@ -299,7 +299,7 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Classic_Snake_Chain_925_Silver_Bracelet_2.jpg?v=1790737072
   Price: ₹3,499.00 INR
 - [999 Pure Silver Coin - Om design - Zeno Jewels](https://zenojewels.com/products/999-pure-silver-coin-om-design): Auspicious & Pure 999 Silver Om Shubh Labh Coin Celebrate prosperity, purity, and divine blessings with this beautifully crafted 999 silver om shubh labh coin from Zeno Jewels. Made with 99.9% pure silver, this coin shines with a flawless finish and is designed to represent spiritual harmony and positivity. It’s a meaningful keepsake for collectors, a thoughtful gift for loved ones, and a powerful symbol to include in your prayer space. The front of the coin features the sacred Om symbol, known for grounding energy and creating spiritual balance. The weight of the coin is clearly inscribed, giving it both authenticity and collectible value. On the back, the coin displays the auspicious Shubh Labh motif with Goddess Lakshmi and Lord Ganesha. Lakshmi represents wealth and abundance, while Ganesha removes obstacles and brings success. Together, these symbols make the 999 silver om shubh labh coin a beautiful blessing for new beginnings, homes, and businesses. Why This 999 Silver Om Shubh Labh Coin Stands Out The coin is crafted with precision to maintain its shine and texture. Its 999 purity ensures exceptional value, making it ideal as both a devotional piece and a long-term . It comes in protective packaging that prevents scratches and helps preserve the coin’s brilliance. Because the motifs hold deep cultural relevance, the coin becomes a perfect gift for festivals like Diwali, Raksha Bandhan, Akshaya Tritiya, housewarmings, weddings, or baby ceremonies. Meaningful Use, Care & More Place this coin in your pooja room, office desk, locker, or home temple to invite blessings and prosperity. You can also pair it with our Spiritual Silver Collection to create a complete devotional set. To learn more about silver purity standards, you may visit this silver purity guide. Handle the coin gently and store it in its protective case when not in use. Avoid moisture and chemicals to maintain its shine. This coin blends spirituality, purity, and craftsmanship — making it a timeless treasure for gifting, worship, and personal collections. - Zeno Jewels
-  Updated: 2026-11-02T12:47:51Z
+  Updated: 2026-11-28T04:00:19Z
   Vendor: Zeno Jewels
   Product Type: variable
   Availability: Available
@@ -401,13 +401,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Itallian_oxidised_bracelet.png?v=1790737075
   Price: ₹5,499.00 INR
-- [925 Sterling Silver Men’s Twisted Rope Bracelet - Zeno Jewels](https://zenojewels.com/products/925-sterling-silver-men-s-twisted-rope-bracelet): Classic Rope Design with Everyday Appeal This men rope silver bracelet features a traditional twisted rope pattern that delivers a clean and timeless look. The interwoven links reflect light evenly and create a subtle shine that works well for daily wear. The design stays balanced and masculine, making it suitable for men who prefer jewellery that looks refined without being flashy. Comfortable Weight with a Secure Fit Crafted using 925 sterling silver, the bracelet offers a solid yet comfortable feel on the wrist. The 10-gram weight gives it a premium presence while remaining easy to wear throughout the day. The smooth inner surface helps prevent irritation, allowing the bracelet to sit naturally even during long hours of use. The 8.5-inch length provides a relaxed fit for most men. Men Rope Silver Bracelet with Timeless Styling This men rope silver bracelet pairs easily with casual outfits, office wear, and traditional clothing. The twisted rope structure adds texture without overwhelming the look. It works well as a standalone piece and also complements watches or rings without clashing. The classic style ensures it remains relevant across changing trends. Twisted Rope Bracelet for Daily Use The tightly woven rope links help the bracelet maintain its shape during everyday movement. In addition, the polished finish reduces surface wear and limits tangling. A sturdy clasp keeps the bracelet securely in place, which is important for men who wear jewellery daily. With simple care, the bracelet keeps its finish and structure for a long time. Reliable Craftsmanship from Zeno Jewels Zeno Jewels focuses on durability, clean finishing, and practical design. This men rope silver bracelet is made from  925 sterling silver with carefully finished links and a secure clasp intended for regular wear. Buyers choose it for its comfort, strength, and classic appearance that suits everyday use. - Zeno Jewels
-  Updated: 2026-11-21T16:55:11Z
+- [Zeno Men’s Twisted Rope Bracelet in 925 Sterling Silver](https://zenojewels.com/products/zeno-men-s-twisted-rope-bracelet-in-925-sterling-silver): This men rope silver bracelet is made from  925 sterling silver with carefully finished links and a secure clasp intended for regular wear. Buyers choose it for its comfort, strength, and classic appearance that suits everyday use. - Zeno Jewels
+  Updated: 2026-11-30T01:06:26Z
   Vendor: Zeno Jewels
   Product Type: simple
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Men_s_Twisted_rope_bracelet.png?v=1790737072
-  Price: ₹2,899.00 INR
+  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Gemini_Generated_Image_ujn0c9ujn0c9ujn0.png?v=1795838815
+  Price: ₹3,599.00 INR
 - [925 Sterling Silver Men’s Twisted Rope Chain – 20 Inch - Zeno Jewels](https://zenojewels.com/products/925-sterling-silver-men-s-twisted-rope-chain-20-inch): Classic Rope Chain with a Clean Masculine Look This men rope silver chain is designed for men who want a traditional chain with a strong yet refined appearance. The twisted rope pattern creates a balanced shine and gives the chain a structured look without appearing bulky. It works well for everyday wear and suits men who prefer simple, reliable jewellery. Comfortable Weight with a Premium Feel Crafted from 925 sterling silver, the chain offers a solid build that feels premium around the neck. The 18-gram weight provides presence without causing discomfort during long hours of wear. The smooth finish allows the chain to rest comfortably on the skin while maintaining a polished appearance throughout the day. Men Rope Silver Chain with Timeless Styling This men rope silver chain stands out best when worn on its own. The twisted design adds texture while keeping the overall look clean and classic. It pairs easily with casual outfits, office wear, and traditional clothing, making it a dependable choice for daily styling. Twisted Rope Design Built for Daily Use The tightly woven rope links help the chain hold its shape during regular movement. In addition, the polished surface reduces tangling and surface wear. The secure clasp keeps the chain firmly in place, which is important for men who wear chains every day. Quality You Can Trust from Zeno Jewels Zeno Jewels focuses on durability and clean craftsmanship. This men rope silver chain is made using  925 sterling silver with carefully finished links and a secure clasp designed for long-term use. Buyers choose it for its comfort, strength, and classic design that remains stylish over time. - Zeno Jewels
   Updated: 2026-09-30T02:59:23Z
   Vendor: Zeno Jewels
@@ -416,19 +416,12 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Men_s_twisted_rope_chain_20_inc_-_18gm_price_4600.png?v=1790737128
   Price: ₹7,499.00 INR
 - [Men’s Curve Cut Bracelet in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/925-sterling-silver-men-s-curve-cut-bracelet): Clean Curve-Cut Design with Modern Appeal This men silver bracelet features a refined curve-cut pattern that creates a sleek and modern look on the wrist. The smooth, flowing cuts reflect light evenly and give the bracelet a sharp yet balanced appearance. Its minimal design makes it suitable for everyday wear without looking heavy or overdone. Comfortable Weight with Smooth Finish Crafted from 925 sterling silver, the bracelet offers a solid 10-gram weight that feels premium while remaining comfortable for long hours. The inner surface stays smooth against the skin, allowing easy movement throughout the day. The polished finish adds a clean shine that suits daily use. Men Silver Bracelet with Curve-Cut Styling This men silver bracelet works well as a standalone accessory and does not require additional jewellery to complete the look. The curve-cut detailing adds texture while keeping the design clean and masculine. It pairs naturally with casual outfits, office wear, and traditional clothing. Designed for Daily Movement The structured links help the bracelet maintain its shape during regular activity. In addition, the curve-cut finish helps reduce visible wear over time. The secure clasp keeps the bracelet firmly in place, which is important for men who wear jewellery daily. Trusted Craftsmanship from Zeno Jewels Zeno Jewels focuses on durability, clean finishing, and everyday practicality. This men silver bracelet is made using  925 sterling silver, carefully finished links, and a secure clasp designed for long-term use. Buyers choose it for its comfort, strength, and modern design that stays relevant. - Zeno Jewels
-  Updated: 2026-11-14T21:20:10Z
+  Updated: 2026-11-30T09:26:25Z
   Vendor: Zeno Jewels
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Gemini_Generated_Image_idiqdridiqdridiq.png?v=1790737073
-  Price: ₹3,799.00 INR
-- [Vector Link 925 Sterling Silver Bracelet - Zeno Jewels](https://zenojewels.com/products/vector-link-925-sterling-silver-bracelet): Product Overview Redefining the classic link. Our signature 925 sterling silver bracelet features custom-engineered rectangular links with a subtle, textured finish for a multi-dimensional glint. Designed to catch the light in high-contrast environments, it offers a substantial feel on the wrist without sacrificing a streamlined silhouette. Technical Specifications Material: Solid 925 Sterling Silver (Hallmarked) Link Geometry: Precision-cut rectangular blocks Finish: High-clarity polish with micro-etched detailing Weight: Heavy-gauge construction for a premium feel Clasp: Secure integrated lobster box clasp Weight: 5.8g Dimensions: 22 x 2.1 x 1.2 cm - Zeno Jewels
-  Updated: 2026-11-24T07:05:58Z
-  Vendor: Zeno Jewels
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Gemini_Generated_Image_pvuxu7pvuxu7pvux.png?v=1790737477
-  Price: ₹2,799.00 INR
+  Price: ₹3,699.00 INR
 - [Gift Instructions - Zeno Jewels](https://zenojewels.com/products/gift-wrap): - Zeno Jewels
   Updated: 2026-11-21T16:55:16Z
   Vendor: Zeno Jewels
@@ -479,21 +472,21 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3440.jpg?v=1790737088
   Price: ₹2,099.00 INR
 - [Cascade Link Bracelet in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/cascade-link-bracelet-in-925-sterling-silver): Fluid & Rhythmic DesignCapture the essence of movement with the Liquid Multi-Strand Bracelet. Featuring five delicate, intertwined chains—including a textured ball-link strand—this piece is designed to drape effortlessly around the wrist. It creates a shimmering, "liquid metal" effect that catches the light beautifully with every gesture.Textured Layering ExcellenceWhy settle for one chain when you can have the depth of many? This bracelet combines various link styles to create a rich, tiered look without the hassle of tangling. It offers a bold, substantial feel while maintaining the minimalist elegance that defines Zeno Jewels. 925 Pure SilverHand-finished in high-grade sterling silver, this multi-strand piece is a testament to "Made in India" craftsmanship. Each strand is securely anchored to high-polish silver end-caps, ensuring durability and a premium finish that resists tarnishing and retains its signature shine.Secure & Adjustable FitEquipped with a sturdy spring-ring clasp and an extension chain, this bracelet offers a customizable fit for any wrist size. The high-polish finish ensures it feels smooth and breathable against the skin, making it a reliable choice for all-day wear.Versatile Statement PieceWhether paired with a crisp white shirt for the office or a sleek evening dress, the Liquid Multi-Strand Bracelet adds a touch of sophisticated luxury. It carries enough visual "weight" to stand alone, yet its clean lines allow it to be stacked with silver cuffs for a more maximalist look. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-09-30T02:58:32Z
+  Updated: 2026-11-26T05:50:40Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3441.jpg?v=1790737104
   Price: ₹3,099.00 INR
 - [Luna Drop Necklace in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/luna-drop-necklace-in-925-sterling-silver): Playful & Radiant DesignEmbrace a touch of celestial charm with the Luna Disc Drop Necklace. Featuring five precision-cut, high-polish silver discs suspended from a delicate cable chain, this piece is designed to catch the light with every turn of your head. The minimalist "drop" aesthetic offers a modern, bohemian vibe that feels both effortless and intentional.Handcrafted 925 Pure SilverEvery disc is meticulously polished to a mirror finish by Indian artisans, ensuring a premium "Made in India" quality that stands out. Crafted in  925 sterling silver, this necklace is designed to maintain its brilliant shine and structural "weight," making it a durable staple for your jewelry collection.Versatile Layering EssentialWith its dainty silhouette, the Luna Disc Drop is the perfect base for a layered necklace look. It sits beautifully at the collarbone, pairing seamlessly with longer pendants or bold silver chains, yet it possesses enough character to shine as a solitary, minimalist statement.Perfect Fit & Daily ComfortEquipped with a secure lobster clasp and an adjustable extension chain, this necklace can be worn as a tight choker or a traditional short necklace. The lightweight, nickel-free silver ensures it is hypoallergenic and comfortable for all-day wear, even on the most sensitive skin.The Gift of Modern EleganceWhether you’re treating yourself or a loved one, this piece embodies the "bold minimalist" edge of Zeno Jewels. Its timeless coin-drop design makes it an ideal gift for birthdays, anniversaries, or those looking for a piece of "armor" that feels light as air. Material : 925 Silver - Zeno Jewels
-  Updated: 2026-10-02T00:47:41Z
+  Updated: 2026-11-25T04:45:22Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3447.jpg?v=1790737103
   Price: ₹1,699.00 INR
 - [Bansuri Link Mangalsutra in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/bansuri-link-mangalsutra-in-925-sterling-silver): Contemporary Heritage DesignRedefine tradition with the Bansuri Sacred Thread, a modern evolution of the classic Mangalsutra. This piece features a minimalist, fluidly designed Krishna Flute pendant in high-polish silver, suspended from a single strand of deep black beads. It’s designed for the modern woman who honors her roots while embracing a sleek, architectural aesthetic.Handcrafted 925 Pure SilverThe central Bansuri motif is meticulously hand-finished by Indian artisans to ensure sharp lines and a mirror-like glow. Crafted in  925 sterling silver, the pendant is both a symbol of peace and a testament to premium "Made in India" craftsmanship that retains its shine through daily wear.Symbolic & Protective ElementsCombining the protective energy of traditional black beads with the divine harmony associated with the flute, this necklace serves as a powerful daily talisman. It offers a "bold edge" to a sacred symbol, making it wearable for both professional environments and special cultural occasions.Lightweight & Everyday ComfortEngineered for all-day wear, the strand is lightweight and smooth, ensuring it sits comfortably against the skin. The hypoallergenic 925 silver components are nickel-free, making it safe for sensitive skin and a reliable choice for your permanent jewelry collection.Versatile Styling StatementWith its clean silhouette and monochromatic palette, the Bansuri Sacred Thread layers beautifully with other silver chains or stands alone as a sophisticated statement. It’s the perfect blend of "weight" and grace, making it an ideal gift for weddings, anniversaries, or a personal milestone. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-10-02T00:29:50Z
+  Updated: 2026-11-25T04:45:20Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
@@ -507,35 +500,35 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3448.jpg?v=1790737111
   Price: ₹2,699.00 INR
 - [Serene Wave Ring in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/serene-wave-ring-in-925-sterling-silver): Fluid & Sculptural Design Embrace the beauty of motion with the Serene Wave Ring. Its unique, undulating silhouette mimics the soft ebb and flow of a wave, punctuated by a continuous line of hand-set pavé stones. This architectural curve offers a modern twist on the classic band, designed for the woman who appreciates a bold yet minimalist edge. 925 Pure Silver Handcrafted in high-grade 925 sterling silver, this ring is polished to a high-shine finish by expert Indian artisans. The "Made in India" craftsmanship ensures a premium feel and a durable structure that maintains its mirror-like glow and character through everyday wear.The Ultimate Stacking Essential Designed with a slim, contoured profile, the Serene Wave is the perfect companion for stacking. Its arched shape allows it to sit flush against traditional solitaire rings or layer seamlessly with other silver bands, adding a touch of sophisticated texture to your "finger stack."Hypoallergenic & Breathable Fit Engineered for all-day comfort, the ring features a smooth interior and a lightweight design that feels natural on the finger. Crafted from nickel-free, skin-friendly silver, it is safe for sensitive skin—making it a reliable signature piece for your daily wardrobe.A Gift of Modern Luxury Whether given as a symbol of life's "ebbs and flows" or as a chic addition to a jewelry collection, this ring represents quiet luxury. Its timeless design and premium silver weight make it an ideal gift for birthdays, anniversaries, or a personal style milestone. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-10-02T00:27:32Z
+  Updated: 2026-12-01T14:57:58Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3435.jpg?v=1790737106
   - [1.8 gm / 5](https://zenojewels.com/products/serene-wave-ring-in-925-sterling-silver?variant=53296692396331)
     Availability: Available
-    Price: ₹1,899.00 INR
+    Price: ₹1,799.00 INR
   - [1.8 gm / 6](https://zenojewels.com/products/serene-wave-ring-in-925-sterling-silver?variant=53299590725931)
     Availability: Available
-    Price: ₹1,899.00 INR
+    Price: ₹1,799.00 INR
   - [1.8 gm / 7](https://zenojewels.com/products/serene-wave-ring-in-925-sterling-silver?variant=53299590758699)
     Availability: Available
-    Price: ₹1,899.00 INR
+    Price: ₹1,799.00 INR
 - [Infinity Ring in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/infinity-ring-in-925-sterling-silver): Timeless Symbolism & DesignCelebrate the concept of forever with the Eternal Infinity Ring. This piece features a beautifully balanced infinity motif, with one half finished in high-polish silver and the other adorned with precision-set pavé stones. Its graceful, looping silhouette offers a modern take on a timeless symbol of empowerment and connection.Solid & Secure ConstructionCrafted as a solid, continuous band, this ring is designed for those who appreciate the permanence and security of a fixed-size piece. The seamless construction enhances the ring's structural integrity, providing a sleek, uninterrupted aesthetic that wraps perfectly around the finger.Premium 925 Pure SilverHandcrafted in  925 sterling silver, this ring is polished to a brilliant mirror finish by expert Indian artisans. The "Made in India" craftsmanship ensures a premium feel and a durable structure that maintains its character and shine through daily wear.Minimalist Layering EssentialWith its clean lines and subtle sparkle, the Eternal Infinity Ring is a versatile addition to any jewelry collection. It wears beautifully as a standalone statement of quiet luxury or can be layered with other silver bands to create a personalized, bold look.Skin-Friendly & All-Day ComfortDesigned for the modern woman on the move, this ring is crafted from hypoallergenic, nickel-free silver. The smooth interior finish ensures a breathable, comfortable fit against the skin, making it a reliable signature piece from morning meetings to evening celebrations. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-11-24T06:47:25Z
+  Updated: 2026-12-01T14:57:25Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3432.jpg?v=1790737076
   - [1.9 gm / 5](https://zenojewels.com/products/infinity-ring-in-925-sterling-silver?variant=53296696525099)
     Availability: Available
-    Price: ₹1,949.00 INR
+    Price: ₹1,899.00 INR
   - [1.9 gm / 6](https://zenojewels.com/products/infinity-ring-in-925-sterling-silver?variant=53299592757547)
     Availability: Available
-    Price: ₹1,949.00 INR
+    Price: ₹1,899.00 INR
   - [1.9 gm / 7](https://zenojewels.com/products/infinity-ring-in-925-sterling-silver?variant=53299592790315)
     Availability: Available
-    Price: ₹1,949.00 INR
+    Price: ₹1,899.00 INR
 - [Opal Adjustable Ring in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/opal-adjustable-ring-in-925-sterling-silver): Ethereal & Radiant Design Capture the magic of light with the Aura Opal Bypass Ring. Featuring a central lab-created opal with a soft, milky iridescence, this piece is designed in a modern bypass silhouette. The stone is complemented by a graceful arc of pavé-set accents, creating a delicate balance of color and brilliance that shifts with every movement.One-Size-Fits-All Versatility Engineered for ultimate flexibility, this ring features a high-quality adjustable band. The open bypass design allows you to gently tailor the fit to any finger, making it an exceptional "free-size" gift option and a versatile staple that can be moved from index to ring finger effortlessly.Premium 925 Pure Silver Hand-finished in  925 sterling silver, this ring reflects the "Made in India" excellence of Zeno Jewels. Every setting is meticulously polished to a high-shine mirror finish, ensuring a piece that holds its character, weight, and premium glow for years to come.A Modern Daily Talisman Opals have long been symbols of hope and creativity. This ring brings that ancient symbolism into a contemporary context with its clean lines and "bold minimalist" edge. It’s light enough for all-day wear but distinctive enough to serve as a signature conversation starter.Hypoallergenic & Skin-Friendly Crafted from nickel-free, hypoallergenic silver, the Aura Opal Ring is designed for comfort. Its smooth interior and breathable adjustable fit make it safe for sensitive skin, providing a premium feel that is as gentle as it is beautiful. Material: 925 Silver - Zeno Jewels
   Updated: 2026-10-02T00:31:08Z
   Vendor: Zeno Jewels
@@ -544,22 +537,22 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3434.jpg?v=1790737082
   Price: ₹2,099.00 INR
 - [Nova Solitaire Ring in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/nova-solitaire-ring-in-925-sterling-silver): Timeless Solitaire EleganceCapture a moment of pure brilliance with the Nova Solitaire Ring. Featuring a single, high-clarity center stone precision-cut to maximize light reflection, this piece is the epitome of classic luxury. The six-prong setting elevates the stone, allowing it to take center stage with a clean and sophisticated silhouette.Solid & Secure Fixed BandDesigned as a traditional fixed-size band, this ring offers the ultimate in structural integrity and a premium, secure fit. The smooth, tapered shoulders of the band draw the eye toward the center stone, providing a balanced and comfortable feel for daily wear.Premium 925 Pure SilverHand-finished in  925 sterling silver, the Nova Solitaire reflects a mirror-like glow that complements the brilliance of its center stone. This "Made in India" masterpiece is built to retain its character and shine, offering a high-end aesthetic that stands the test of time.Versatile Minimalist StatementWhether worn as a modern promise ring or a standalone fashion statement, the Nova Solitaire blends seamlessly with any style. Its minimalist edge makes it perfect for layering with other silver bands or allowing it to shine on its own as a symbol of quiet sophistication.Hypoallergenic & Daily ComfortCrafted with nickel-free, hypoallergenic silver, this ring is engineered for all-day breathability and comfort. The smooth interior finish ensures a gentle feel against the skin, making it an ideal choice for a signature piece you’ll never want to take off. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-10-02T00:32:33Z
+  Updated: 2026-12-01T14:58:17Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3436.jpg?v=1790737111
   - [1.95 gm / 5](https://zenojewels.com/products/nova-solitaire-ring-in-925-sterling-silver?variant=53296706814251)
     Availability: Available
-    Price: ₹1,800.00 INR
+    Price: ₹1,699.00 INR
   - [1.95 gm / 6](https://zenojewels.com/products/nova-solitaire-ring-in-925-sterling-silver?variant=53299595378987)
     Availability: Available
-    Price: ₹1,800.00 INR
+    Price: ₹1,699.00 INR
   - [1.95 gm / 7](https://zenojewels.com/products/nova-solitaire-ring-in-925-sterling-silver?variant=53299595411755)
     Availability: Available
-    Price: ₹1,800.00 INR
+    Price: ₹1,699.00 INR
 - [The Dolphin Anklet in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/the-dolphin-anklet-in-925-sterling-silver): Playful Coastal AestheticDive into summer with the Dolphin Anklet. Featuring five hand-finished dolphin charms that dance along a delicate silver chain, this piece is punctuated by vibrant sky-blue and deep navy enamel stations. It’s a whimsical, nautical-inspired accessory that brings a splash of coastal energy to your look.Premium 925 Pure SilverHandcrafted in  925 sterling silver, this anklet is built to withstand the elements while maintaining its brilliant shine. The "Made in India" craftsmanship ensures that every charm and enamel detail is meticulously applied, offering a high-end feel and bold character.Adjustable & Secure FitEquipped with a sturdy lobster clasp and an adjustable extender chain, this anklet is designed to fit a variety of ankle sizes comfortably. Whether you prefer a loose, low-hanging style or a snug fit, the secure closure ensures it stays in place during all your seaside adventures.Lightweight Daily WearCrafted with a focus on comfort, the Dolphin Dreams Anklet is lightweight and breathable. Made from hypoallergenic, nickel-free silver, it is gentle on the skin, making it the perfect signature piece for those who never want to leave the beach behind. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-09-30T02:58:41Z
+  Updated: 2026-11-25T04:45:20Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
@@ -573,7 +566,7 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3424.jpg?v=1790737091
   Price: ₹3,899.00 INR
 - [Luna Phase Anklet in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/luna-phase-anklet-in-925-sterling-silver): Celestial & Rhythmic DesignCarry the energy of the night with the Luna Phase Anklet. Featuring five high-polish Full moon charms, this piece captures the shifting beauty of the lunar cycle. The minimalist "drop" style allows the moons to catch the light with every movement, creating a subtle, shimmering glow around the ankle.Premium 925 Pure SilverHand-finished in  925 sterling silver, this anklet reflects high-tier craftsmanship. Each moon charm is meticulously polished to a mirror finish, ensuring the piece retains its brilliant shine and bold character through daily wear and adventurous travels.Customizable & Secure FitEquipped with a sturdy lobster clasp and a 1-inch extender chain, the Luna Phase Anklet offers a personalized fit for any ankle size. Whether styled snugly for a clean look or worn loosely for a bohemian drape, the secure engineering ensures it stays in place from morning to moonlight.The Ultimate Celestial LayerWith its clean lines and symbolic "weight," this anklet is a masterclass in minimalist luxury. It makes a stunning standalone signature piece but also pairs beautifully with other silver chains or charms to create a textured, celestial-themed stack.Hypoallergenic & Daily ComfortCrafted with nickel-free, hypoallergenic silver, this piece is designed for all-day comfort. Its lightweight, breathable construction and smooth finish make it gentle on the skin, providing a premium feel that is as resilient as it is beautiful. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-09-30T02:58:46Z
+  Updated: 2026-11-25T04:46:06Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
@@ -601,7 +594,7 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/DSC_3418.jpg?v=1790737080
   Price: ₹2,699.00 INR
 - [Zinnia Twist Solitaire Toe Rings in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/zinnia-twist-solitaire-toe-rings-in-925-sterling-silver): Elegant Solitaire with a Sculptural TwistRedefine your everyday elegance with the Zinnia Twist Solitaire Toe Rings. This pair features a refined 925 sterling silver band that twists gracefully into a four-prong setting, securely holding a brilliant-cut solitaire stone. It’s a perfect fusion of classic sparkle and a bold, modern, structural design, making it a standout accessory for your summer aesthetic.Handcrafted 925 Pure SilverExpertly hand-finished in  925 sterling silver, this pair reflects premium "Made in India" craftsmanship. Each ring is polished to a mirror shine to accentuate the high luster of the silver and the fire of the center stone, ensuring it retains its signature bold character through daily wear.Adjustable "Free-Size" FitDesigned for the ultimate comfort of the modern woman, each toe ring features an adjustable open-back band. This allows you to gently tailor the fit to any toe, ensuring a secure and breathable feel that stays put from morning to moonlight, whether in sandals, heels, or barefoot on the sand.The Perfect Daily SignatureWith its clean lines and understated luxury, the Zinnia Twist Toe Rings make a perfect standalone signature piece or can be layered with other silver anklets for a sophisticated, curated look. This pair is engineered for 24/7 durability and style.Hypoallergenic & Skin-FriendlyCrafted from high-quality, nickel-free, hypoallergenic silver, this pair is gentle on sensitive skin. The lightweight construction and smooth finish ensure a premium experience that is as comfortable as it is beautiful. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-10-02T00:31:02Z
+  Updated: 2026-11-30T23:17:29Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
@@ -629,7 +622,7 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/forgelinkBracelet.png?v=1790737128
   Price: ₹4,699.00 INR
 - [Matrix Men’s Link Bracelet in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/matrix-men-s-link-bracelet-in-925-sterling-silver): Geometric Precision & Modern EdgeThe Matrix Link Bracelet redefines the classic Figaro silhouette for the modern era. Featuring precision-cut geometric links that play with light and negative space, this piece offers a sharp, architectural look. Designed for the man who seeks a "bold minimalist" aesthetic, it serves as a sophisticated daily anchor that balances industrial strength with refined luxury.Premium 925 Pure SilverHand-finished in  925 sterling silver, the Matrix Bracelet is a testament to top-tier craftsmanship. The flat-link design is meticulously polished to a mirror luster, highlighting the bright authenticity of the silver. Its solid construction provides the signature "weight" you expect from a premium piece, ensuring it remains a durable part of your personal armor for years to come.Engineered for the Modern ManWith its streamlined profile and secure, heavy-duty lobster clasp, this bracelet is built for 24/7 resilience. It sits flush against the wrist, making it comfortable for all-day wear—whether it’s making a statement on its own or paired with a high-end timepiece.Hypoallergenic & ResilientCrafted from nickel-free, hypoallergenic silver, the Matrix Bracelet is as gentle as it is durable. The "Made in India" pride is evident in every hand-finished link, offering a unique blend of global style and authentic soul. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-11-24T07:04:47Z
+  Updated: 2026-11-27T06:03:37Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
@@ -651,7 +644,7 @@
     Availability: Available
     Price: ₹5,099.00 INR
 - [Drop-Chain Pearl Earrings in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/drop-chain-pearl-earrings-in-925-sterling-silver): Celestial Grace & Architectural DesignThe Pearl Drop Earrings are a celebration of light and movement. Featuring a brilliant pavé-set crescent stud and a rhythmic box-chain drop, these earrings are designed to frame the face with a sophisticated, celestial glow. This design offers a "bold minimalist" edge, blending sharp industrial lines with the timeless softness of a central pearl.Premium 925 Pure Silver & LusterHandcrafted in  925 sterling silver, these earrings showcase a high-tier level of craftsmanship and detail. The mirror-polished finish of the silver chain and the vibrant sparkle of the zircons highlight the authenticity of the materials. Each pearl is selected for its brightness and luster, ensuring the piece maintains its "Made in India" soul and artistic character for a lifetime.Versatile Movement for Every OccasionDesigned for the modern individual, the Lunar Earrings provide an effortless transition from daily signature style to formal evening looks. The lightweight drop-chain construction ensures maximum comfort and breathability, allowing the pearls to dance with every movement. They serve as a powerful standalone statement or can be paired with other minimalist silver talismans.Hypoallergenic & Durable EleganceCrafted from nickel-free, hypoallergenic 925 silver, these earrings are designed to be gentle on sensitive skin. Their resilient construction and secure butterfly backings ensure they remain a permanent and reliable part of your style narrative, reflecting both strength and modern grace. Material: 925 Silver - Zeno Jewels
-  Updated: 2026-10-02T00:26:06Z
+  Updated: 2026-11-26T05:50:48Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
@@ -701,14 +694,14 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Gemini_Generated_Image_e38pm9e38pm9e38p.png?v=1790737115
   Price: ₹2,599.00 INR
 - [Oxidised Caviar Bracelet in 925 Silver - Zeno Jewels](https://zenojewels.com/products/oxidised-caviar-bracelet-in-925-silver): Embrace a dark, textured aesthetic with the Oxidised Caviar Bracelet. Forging a perfect balance between rugged edge and refined craftsmanship, this 925 sterling silver piece trades traditional high-shine chains for a moody, deeply oxidized, tactile design that demands a closer look. Product Specifications Length: 8 inch (20cm) Material: 925 Sterling Silver Finish: Deeply oxidized beadwork with a high-polish, tarnish-resistant clasp Texture: Flexible, tight-knit micro-caviar mesh Clasp Type: Heavy-duty, polished spring-ring clasp with a stamped teardrop charm Style Profile: Unisex, contemporary, industrial-chic Styling Tip The ultimate layering piece. Its dark, textured profile makes it the perfect anchor for a mixed-metal wrist stack. Pair it with a high-shine silver cuff to let the contrast pop, or wear it solo for a subtle, mysterious statement. - Zeno Jewels
-  Updated: 2026-11-24T07:03:28Z
+  Updated: 2026-12-01T01:30:25Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Gemini_Generated_Image_301et0301et0301e.png?v=1790737136
-  Price: ₹2,399.00 INR
+  Price: ₹2,199.00 INR
 - [Men's Dome Hoops in 925 Sterling Silver - Zeno Jewels](https://zenojewels.com/products/mens-dome-hoops-in-925-sterling-silver): Our Men's Dome Hoops move away from thin, traditional earrings to deliver a heavy-looking, architectural statement. Forged from high-grade 925 sterling silver, these mid-sized huggies feature a wide, rounded profile that offers a strong, masculine aesthetic with a premium, liquid-metal shine. Product Specifications Material: Solid 925 Sterling Silver (hypoallergenic and nickel-free) Finish: High-polish, tarnish-resistant mirror finish Closure: Heavy-duty hinged snap-bar (huggie style) Width: Chunky, wide-dome profile Style Profile: Bold minimalist, streetwear-chic, modern masculine Styling Tip These hoops are incredibly versatile. Wear them as a matching pair for a balanced, symmetrical look, or wear a single hoop solo for a classic, understated edge. They pair seamlessly with a heavy silver curb chain or a minimalist signet ring. - Zeno Jewels
-  Updated: 2026-10-02T00:38:45Z
+  Updated: 2026-11-27T05:12:41Z
   Vendor: Zeno Jewels
   Product Type: 
   Availability: Available
@@ -721,13 +714,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Gemini_Generated_Image_4z45qd4z45qd4z45.png?v=1790737137
   Price: ₹3,099.00 INR
-- [Classic Studded Rakhi in 925 Sterling Silver-Evil Eye - Blue String - Zeno Jewels](https://zenojewels.com/products/classic-studded-rakhi-in-925-sterling-silver-evil-eye-blue-string): Celebrate the eternal bond of love, protection, and brotherhood with this stunning collection of Premium Studded Rakhis crafted in 925 Sterling Silver. Meticulously designed for the modern brother who appreciates traditional roots, each Rakhi features a high-quality silver centerpiece adorned with brilliant, shimmering faux-diamond embellishments. Far from being just a temporary thread, these exquisite pieces double as stylish, permanent bracelets that your brother can cherish long after the festivities are over. Far from being a simple, temporary festive thread, these premium creations are built to last. They easily transition into sleek, everyday wristwear, allowing your brother to carry your  of love and protection long after the Rakhi festivities are over. Key Features: Material:  925 Sterling Silver. Premium Detailing: High-grade micro-paved studs for a luxurious, diamond-like sparkle. Versatility: Designed with durable braided and beaded threading so it can easily transition into a daily wear bracelet. Perfect Gifting: An ideal blend of sentimental value, spiritual significance, and premium craftsmanship. - Zeno Jewels
-  Updated: 2026-09-30T02:59:18Z
-  Vendor: Zeno Jewels
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Evil_Eye_blue_610rs_c96abb80-7cf5-4a3d-b848-345f55d171d7.png?v=1790737125
-  Price: ₹1,899.00 INR
 - [925 Silver Protection Jewelry Combo – Evil Eye Clover Necklace & Triple Evil Eye Earrings - Zeno Jewels](https://zenojewels.com/products/925-silver-protection-jewelry-combo-evil-eye-clover-necklace-triple-evil-eye-earrings): 925 Silver Evil Eye Protection Combo – Clover Pendant Necklace & Triple Evil Eye Long Chain Earrings Elegant & Protective 92.5 Sterling Silver Evil Eye Jewelry Set Complete your jewelry collection with this beautifully crafted 925 Silver Evil Eye Protection Combo by Zeno Jewels. This exclusive set includes a Clover Evil Eye Pendant Necklace and a pair of Triple Evil Eye Long Chain Earrings, both handcrafted in 92.5 sterling silver. Designed to bring together elegance, symbolism, and everyday versatility, this matching jewelry set is perfect for women who appreciate meaningful accessories with timeless style. The necklace features a graceful four-petal clover design with the iconic blue evil eye enamel at its center. Representing good luck, positivity, prosperity, and spiritual protection, it offers a delicate yet meaningful touch to your everyday look. Complementing the necklace, the long chain earrings feature three vibrant evil eye charms suspended along elegant silver chains, creating beautiful movement and adding a sophisticated finish to both traditional and contemporary outfits. Finished with a brilliant high-polish shine, both pieces are lightweight, comfortable, and designed for daily wear. Whether you're heading to work, attending a festive celebration, or enjoying a casual outing, this coordinated jewelry set effortlessly enhances your style while carrying the timeless symbolism of protection against negative energy. Why You'll Love This Combo This carefully curated jewelry set combines two of Zeno Jewels' signature evil eye designs into one elegant collection. The clover pendant symbolizes luck and growth, while the triple evil eye charms reinforce the traditional belief of protection and positivity. Together, they create a stylish matching set that balances modern minimalism with meaningful symbolism. Crafted with precision from genuine 92.5 sterling silver, the necklace and earrings feature premium blue enamel detailing, a radiant polished finish, and hypoallergenic construction for lasting comfort. The necklace comes with a matching silver chain, while the earrings feature secure push-back closures for effortless everyday wear. Perfect For Daily wear Office and casual styling Festive and traditional occasions Birthdays and anniversaries Raksha Bandhan and festive gifting Weddings and special celebrations Thoughtful gifts for women and girls Styling & Care Wear the necklace and earrings together for a coordinated statement look, or style each piece individually with your favorite silver jewelry. They pair beautifully with bracelets, rings, and layered necklaces to create a sophisticated ensemble. To maintain their shine, gently wipe the jewelry with a soft cloth after use and store it in the Zeno Jewels gift box. Avoid exposure to water, perfumes, lotions, and harsh chemicals to preserve the silver finish and vibrant enamel detailing. Elegant, meaningful, and crafted to last, this 925 Silver Evil Eye Protection Combo is the perfect blend of style, positivity, and everyday sophistication. - Zeno Jewels
   Updated: 2026-11-23T05:56:50Z
   Vendor: Zeno Jewels
@@ -777,6 +763,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/0560B2C1-18B5-4ACB-9C70-D9476A60C061.jpg?v=1790737123
   Price: ₹2,299.00 INR
+- [Silver Care Kit for 925 Sterling Silver | Zeno Jewels](https://zenojewels.com/products/zeno-jewels-silver-care-kit): Keep your 925 silver shining like new with the Zeno Silver Care Kit: cleaning solution, microfiber cloth, QR care guide, all in one box.
+  Updated: 2026-12-01T11:16:30Z
+  Vendor: zenojewels
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/D6E41AF7-059D-4F12-BEBB-F5E906D2C7E6.png?v=1790737152
+  Price: ₹99.00 INR
 - [Love & Bloom Bracelet in Sterling Silver](https://zenojewels.com/products/love-bloom-bracelet-in-sterling-silver): Love & Bloom Bracelet – 925 Sterling Silver Celebrate love and the beauty of blooming moments with the Love & Bloom Bracelet, a delicate and elegant piece crafted in 925 sterling silver. Featuring a graceful double-layer chain, a sparkling floral charm, and a polished heart pendant, this bracelet beautifully blends romantic symbolism with timeless style. Its refined silver finish and dainty detailing make it perfect for everyday elegance, meaningful gifting, or adding a feminine touch to special occasions. Key Features Premium Material: Crafted from 925 sterling silver for a timeless, sophisticated look. Elegant Double-Chain Design: Delicate layered chains create a graceful, contemporary appearance. Floral Charm: A flower-inspired pendant with sparkling stone detailing adds a touch of bloom and brilliance. Heart Pendant: A polished heart charm symbolizes love, affection, and meaningful connections. Adjustable Fit: Extension chain allows for a more flexible, comfortable fit. Secure Closure: Lobster clasp fastening offers convenient and reliable wear. Versatile Styling: Perfect for everyday wear, date nights, celebrations, and special occasions. Thoughtful Gift: An ideal choice for birthdays, anniversaries, Valentine's Day, or simply to express love.
   Updated: 2026-10-17T13:04:10Z
   Vendor: zenojewels
@@ -911,12 +904,19 @@
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/22b8b124-a962-44de-a4e8-1066e68c1fab.png?v=1792194670
   Price: ₹1,399.00 INR
 - [Titan Link Bracelet in 925 Sterling Silver](https://zenojewels.com/products/titan-link-bracelet-in-925-sterling-silver): Titan Link Bracelet Elevate your everyday style with the Titan Link Bracelet by Zeno Jewels. Featuring a sleek, intricately structured silver link design, this bracelet blends contemporary sophistication with timeless appeal. Its polished finish and distinctive detailing make it the perfect accessory for effortless styling, whether you're dressing up for an occasion or keeping it minimal every day. Product Highlights Premium Design: A modern, structured link pattern for a bold yet refined look. Sleek Silver Finish: A versatile metallic shine that complements every outfit. Contemporary Style: Clean lines and intricate detailing for a sophisticated aesthetic. Versatile Styling: Perfect for everyday wear, casual outings, and special occasions. Effortless Pairing: Style it solo for a minimalist look or layer it with your favourite accessories. Timeless Appeal: A statement piece designed for the modern man. Wear your aura. Make every detail count with Zeno Jewels.
-  Updated: 2026-11-24T07:02:44Z
+  Updated: 2026-12-01T14:33:25Z
   Vendor: zenojewels
   Product Type: Silver Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/WhatsAppImage2026-10-18at1.46.45AM_1.jpg?v=1792268812
   Price: ₹2,749.00 INR
+- [The Royal Heritage Coin Set -3 coins (2.5gm each)](https://zenojewels.com/products/the-royal-heritage-coin-set): The Royal Heritage Collection 👑 A timeless tribute to history, royalty, and heritage. The Royal Heritage Collection is a thoughtfully presented set of three collectible coins featuring iconic royal portraits and the timeless Banyan Tree motif. Housed in an elegant gift box, this collection brings together history, artistry, and collectible charm. ✨ Key Features Exclusive Set of 3 Coins: A distinctive collection featuring three Medallion coins. Banyan Tree Motif: Coins showcasing the intricate Banyan Tree design. Distinctive Finishes: A combination of copper-toned, gold-toned, and silver-toned coins. Elegant Presentation: Comes in a decorative blue gift box with individual coin holders. Collector’s Appeal: A charming addition to a coin collection or a thoughtful gift for history enthusiasts. Timeless Keepsake: Celebrates the beauty of numismatic artistry and historical heritage. 🎁 Perfect For Coin collectors and history enthusiasts Vintage and heritage-inspired collections Special occasions and thoughtful gifting Collectors who appreciate royal memorabilia A little piece of history, beautifully preserved.
+  Updated: 2026-11-29T11:04:37Z
+  Vendor: zenojewels
+  Product Type: Coins
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Scalloped_Tree_Motif_Coin_Gift_Set.png?v=1795837938
+  Price: ₹3,499.00 INR
 - [Zeno Signature Stud in 925 Sterling Silver - Unisex](https://zenojewels.com/products/zeno-signature-stud-in-925-sterling-silver-unisex): Zeno Signature Stud in 925 Sterling Silver – Unisex Timeless, elegant, and effortlessly versatile. The Zeno Signature Stud is designed to make a subtle yet striking statement. Featuring a brilliant round-cut sparkling stone set in premium 925 Sterling Silver, these studs bring refined sophistication to every look. Key Features: Premium 925 Sterling Silver: Crafted with genuine sterling silver for lasting elegance. Brilliant Round-Cut Stone: A dazzling centrepiece that catches the light beautifully. Unisex Design: A versatile style suitable for both men and women. Secure Push-Back Closure: Designed for a comfortable and secure fit. Everyday Elegance: Perfect for daily wear, casual outings, and special occasions. Minimal Yet Statement-Making: A timeless accessory that complements every style. Style it your way. Wear it with confidence. Only at Zeno Jewels.
   Updated: 2026-11-24T10:38:30Z
   Vendor: zenojewels
@@ -924,14 +924,28 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/IMG_6763.png?v=1794630463
   Price: ₹1,199.00 INR
-- [Aero Chain Bracelet in 925 Sterling Silver](https://zenojewels.com/products/aero-chain-bracelet-in-925-sterling-silver): The Aero Chain Bracelet is crafted from genuine 925 sterling silver, featuring sleek, elongated paperclip links designed for comfortable, everyday wear. Its open-link silhouette delivers a sharp, contemporary look that wears effortlessly on its own or stacked alongside your favorite watch. Key Features: Minimalist Open-Link Design: Streamlined, elongated links offer a bold yet airy profile without feeling heavy on the wrist. Secure Clasp: Finished with a sturdy spring-ring clasp for a reliable, easy-to-wear fit. Everyday Versatility: Built to transition seamlessly from casual daily wear to elevated evening outfits. Specifications: Material: Solid 925 Sterling Silver Net Silver Weight: 5 gm Length: 8 inches (Standard men's fit) Link Width: ~4mm Finish: High-polish silver Origin: Handcrafted in India
-  Updated: 2026-11-24T19:53:28Z
+- [Men's Aero Chain Bracelet in 925 Sterling Silver](https://zenojewels.com/products/mens-aero-chain-bracelet-in-925-sterling-silver): The Aero Chain Bracelet is crafted from genuine 925 sterling silver, featuring sleek, elongated paperclip links designed for comfortable, everyday wear. Its open-link silhouette delivers a sharp, contemporary look that wears effortlessly on its own or stacked alongside your favorite watch. Key Features: Minimalist Open-Link Design: Streamlined, elongated links offer a bold yet airy profile without feeling heavy on the wrist. Secure Clasp: Finished with a sturdy spring-ring clasp for a reliable, easy-to-wear fit. Everyday Versatility: Built to transition seamlessly from casual daily wear to elevated evening outfits. Specifications: Material: Solid 925 Sterling Silver Net Silver Weight: 5 gm Length: 8 inches (Standard men's fit) Link Width: ~4mm Finish: High-polish silver Origin: Handcrafted in India
+  Updated: 2026-11-28T16:26:24Z
   Vendor: zenojewels
   Product Type: Silver Bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/SilverChainBraceletClose-Up.png?v=1795506642
   Price: ₹2,299.00 INR
-[List Continued](https://zenojewels.com/a/llms-agent/llms.txt?shop=u0anv1-8i.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU1NTgyMTAxMTI0MywibGFzdF92YWx1ZSI6IjE1NTU1ODIxMDExMjQzIn0%3D)
+- [Zeno Men’s Byzantine Link Bracelet in 925 Sterling Silver](https://zenojewels.com/products/zeno-men-s-byzantine-link-bracelet-in-925-sterling-silver): Elevate your style with the timeless sophistication of the Zeno Men’s Byzantine Link Bracelet. Crafted in premium 925 Sterling Silver, this bracelet features an intricate interwoven Byzantine link design that reflects exceptional craftsmanship and bold masculine elegance. Its distinctive texture and refined finish make it a versatile statement piece, perfect for adding a touch of understated luxury to any look. Product Details: Weight: 10 gm Material: 925 Sterling Silver Design: Intricate Byzantine Link Pattern Finish: Premium Polished Silver Style: Classic, Bold & Contemporary Occasion: Everyday Wear, Casual & Formal Styling
+  Updated: 2026-11-29T22:24:27Z
+  Vendor: zenojewels
+  Product Type: Silver Bracelet
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Gemini_Generated_Image_apelfaapelfaapel.png?v=1795838815
+  Price: ₹4,099.00 INR
+- [Zeno Men’s Twisted Chain Bracelet in 925 Sterling Silver](https://zenojewels.com/products/zeno-men-s-twisted-chain-bracelet-in-925-sterling-silver): Make a bold yet sophisticated statement with the Zeno Men’s Twisted Chain Bracelet, crafted in premium 925 Sterling Silver. Featuring an intricately twisted chain pattern, this bracelet brings together modern craftsmanship and timeless masculine elegance. Its distinctive design adds texture, depth, and character to your everyday style, making it a versatile accessory for every occasion. Whether paired with casual outfits or formal ensembles, this bracelet effortlessly elevates your look with understated luxury. Key Features: Premium Material: Crafted from authentic 925 Sterling Silver. Distinctive Design: Intricately twisted chain links for a bold and refined appearance. Contemporary Appeal: A perfect balance of modern aesthetics and timeless elegance. Versatile Styling: Complements both everyday outfits and special occasion looks. Statement Accessory: Designed for men who appreciate subtle detailing with a strong style presence. Perfect Gifting Choice: An ideal gift for birthdays, anniversaries, and special celebrations.
+  Updated: 2026-12-01T20:04:56Z
+  Vendor: zenojewels
+  Product Type: Silver Bracelet
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0986/8240/5163/files/Silver_Link_Bracelet_on_Linen_Pocket.png?v=1795838816
+  Price: ₹2,699.00 INR
+[List Continued](https://zenojewels.com/a/llms-agent/llms.txt?shop=u0anv1-8i.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU3NTMzMjI1ODA5MSwibGFzdF92YWx1ZSI6IjE1NTc1MzMyMjU4MDkxIn0%3D)
 
 ## Collections
 
@@ -939,23 +953,23 @@
   Updated: 2026-08-25T23:13:46Z
   Total Products: 0
 - [Accessories](https://zenojewels.com/collections/accessories): - Zeno Jewels
-  Updated: 2026-11-24T12:20:16Z
-  Total Products: 122
+  Updated: 2026-12-01T14:58:37Z
+  Total Products: 124
 - [Best Seller](https://zenojewels.com/collections/best-sellers): Best  Silver Jewelry – 925 Sterling SilverDiscover Zeno Jewels' most loved 925 silver jewelry India pieces — handpicked by our customers. From bold evil eye bracelets to elegant silver pendants, these are the top- styles that combine premium craftsmanship with meaningful design.Customer Favourites – Tried, Loved & TrustedEach piece in our best  silver jewelry collection is crafted in pure 92.5 sterling silver and finished to the highest standard. Whether you're shopping for yourself or looking for the perfect silver jewelry gift for men India or women, these are the pieces our customers keep coming back for.Why These Are Our Best Sellers  925 sterling silver – hypoallergenic & skin-safe Top-rated designs – evil eye, snake chain, pendants & more Perfect for daily wear and gifting Beautifully packaged – ready to gift Free shipping available across India - Zeno Jewels
-  Updated: 2026-11-24T07:08:11Z
+  Updated: 2026-12-01T14:58:18Z
   Total Products: 41
 - [New Arrival](https://zenojewels.com/collections/new-arrival): - Zeno Jewels
-  Updated: 2026-11-24T12:20:16Z
+  Updated: 2026-12-01T14:58:18Z
   Total Products: 58
 - [On ](https://zenojewels.com/collections/on-): - Zeno Jewels
-  Updated: 2026-11-24T07:08:11Z
-  Total Products: 32
+  Updated: 2026-11-29T15:38:07Z
+  Total Products: 33
 - [For Him 🎁](https://zenojewels.com/collections/silver-jewelry-for-men-india): Silver Jewelry for Men – 925 Sterling Silver CollectionDiscover Zeno Jewels' curated silver jewelry for men India collection — handcrafted in pure 92.5 sterling silver. From bold evil eye bracelets and Cuban link chains to sleek snake chain bracelets, every piece is designed for the modern man who values strength, style, and symbolism.Bold. Minimal. Made for Men.Each piece in our 925 silver bracelet for men India range features a premium polish, secure clasp, and durable construction — built for daily wear and meaningful gifting. Whether it's a Rakhi gift, birthday surprise, or a personal style upgrade, we have the perfect piece for him.Why Choose Zeno Jewels for Men's Silver Jewelry?  925 sterling silver – hypoallergenic & skin-safe Bold designs – evil eye, Cuban link, snake chain & more Ideal for daily wear, Rakhi & birthday gifting Handcrafted with premium finish Free shipping available across India - Zeno Jewels
-  Updated: 2026-11-24T12:20:16Z
-  Total Products: 32
+  Updated: 2026-12-01T12:27:43Z
+  Total Products: 34
 - [Men’s Bracelet](https://zenojewels.com/collections/mens-silver-bracelets): Men's Silver Bracelets – 925 Sterling Silver CollectionExplore Zeno Jewels' premium men's silver bracelets India collection — handcrafted in pure 92.5 sterling silver. From bold Cuban link evil eye bracelets to sleek snake chain bracelets, every piece is designed for the modern man who values style, strength, and symbolism.Bold Designs for Every StyleWhether you're looking for a 925 silver bracelet for men India for daily wear, a meaningful gift, or a statement piece, our collection has it all. Each bracelet features a premium polish, secure lobster clasp, and adjustable fit — built to last and look great every day.Why Choose Zeno Jewels Men's Bracelets?  925 sterling silver – hypoallergenic & skin-safe Bold designs – Cuban link, snake chain, evil eye & more Ideal for daily wear, Rakhi gifting & special occasions Unisex options available for men & women Free shipping available across India - Zeno Jewels
-  Updated: 2026-11-24T07:59:06Z
-  Total Products: 17
+  Updated: 2026-12-01T12:27:43Z
+  Total Products: 19
 - [Men’s Chain](https://zenojewels.com/collections/men-s-chain): - Zeno Jewels
   Updated: 2026-10-17T21:58:21Z
   Total Products: 8
@@ -963,13 +977,13 @@
   Updated: 2026-11-23T12:18:08Z
   Total Products: 9
 - [Bracelets](https://zenojewels.com/collections/bracelets): - Zeno Jewels
-  Updated: 2026-11-24T07:59:06Z
-  Total Products: 34
+  Updated: 2026-12-01T12:27:43Z
+  Total Products: 36
 - [Kada & Bracelets](https://zenojewels.com/collections/kada-bracelets): - Zeno Jewels
-  Updated: 2026-11-24T07:08:11Z
+  Updated: 2026-12-01T12:27:43Z
   Total Products: 34
 - [Coins](https://zenojewels.com/collections/coins): - Zeno Jewels
-  Updated: 2026-11-04T12:17:39Z
+  Updated: 2026-11-29T11:04:38Z
   Total Products: 2
 - [Toe Rings](https://zenojewels.com/collections/toe-rings): - Zeno Jewels
   Updated: 2026-10-18T05:14:50Z
@@ -978,37 +992,37 @@
   Updated: 2026-10-17T21:58:21Z
   Total Products: 16
 - [Rings](https://zenojewels.com/collections/rings): - Zeno Jewels
-  Updated: 2026-11-24T07:09:21Z
+  Updated: 2026-12-01T14:58:37Z
   Total Products: 12
 - [Necklace](https://zenojewels.com/collections/necklace): - Zeno Jewels
   Updated: 2026-10-17T21:58:21Z
   Total Products: 19
 - [Earrings](https://zenojewels.com/collections/925-silver-earrings-india): 925 Sterling Silver Earrings – India's Premium CollectionElevate your look with Zeno Jewels' curated 925 silver earrings India collection — handcrafted in pure 92.5 sterling silver. From delicate silver stud earrings to bold evil eye dangler earrings, every pair is designed for comfort, elegance, and everyday wear.Styles for Every OccasionWhether you're looking for minimal everyday studs or statement danglers for a special occasion, our sterling silver earrings India range has the perfect pair. Each piece is hypoallergenic, lightweight, and crafted with a premium finish — safe for sensitive ears and built to last.Why Choose Zeno Jewels Silver Earrings?  925 sterling silver – hypoallergenic & skin-safe Wide range – studs, danglers, hoops & evil eye designs Lightweight & comfortable for all-day wear Perfect for gifting – beautifully packaged Free shipping available across India - Zeno Jewels
-  Updated: 2026-11-24T12:20:16Z
+  Updated: 2026-11-27T12:22:17Z
   Total Products: 19
 - [Toe Ring](https://zenojewels.com/collections/toe-ring): - Zeno Jewels
   Updated: 2026-10-18T05:14:50Z
   Total Products: 7
 - [Silver](https://zenojewels.com/collections/silver): - Zeno Jewels
-  Updated: 2026-11-24T12:20:16Z
-  Total Products: 56
+  Updated: 2026-12-01T14:58:18Z
+  Total Products: 58
 - [Evil Eye Collection](https://zenojewels.com/collections/evil-eye-collection): Evil Eye Jewelry Collection – 925 Sterling SilverDiscover Zeno Jewels' curated evil eye jewelry India collection — handcrafted in pure 92.5 sterling silver. From bold Nazar bracelets to delicate protection pendants, every piece combines ancient symbolism with modern minimal design. Wear your shield in style.Protection Talisman Jewelry for Every OccasionThe evil eye symbol has been cherished across cultures for centuries as a powerful guard against negativity. Our evil eye bracelet silver India pieces and pendants bring this timeless tradition into contemporary jewelry — perfect for daily wear, gifting, and meaningful moments.Why Choose Zeno Jewels Evil Eye Collection?  925 sterling silver – hypoallergenic & skin-safe Blue enamel evil eye charms – authentic Nazar design Bracelets, pendants & necklaces for men, women & teens Ideal for gifting – beautifully packaged Free shipping available across India - Zeno Jewels
-  Updated: 2026-11-22T12:18:04Z
+  Updated: 2026-11-29T12:23:36Z
   Total Products: 7
 - [Anklets And Toe Rings](https://zenojewels.com/collections/anklets-and-toe-rings): - Zeno Jewels
   Updated: 2026-11-23T12:18:08Z
   Total Products: 14
 - [Under1499](https://zenojewels.com/collections/under1499): - Zeno Jewels
-  Updated: 2026-10-18T05:17:54Z
+  Updated: 2026-12-01T14:57:04Z
   Total Products: 31
 - [Under2499](https://zenojewels.com/collections/under2499): - Zeno Jewels
-  Updated: 2026-11-24T07:59:06Z
+  Updated: 2026-12-01T14:58:37Z
   Total Products: 33
 - [Under3599](https://zenojewels.com/collections/under3599): - Zeno Jewels
-  Updated: 2026-11-24T07:09:21Z
-  Total Products: 47
+  Updated: 2026-12-01T14:58:37Z
+  Total Products: 48
 - [Under4599](https://zenojewels.com/collections/under4599): - Zeno Jewels
-  Updated: 2026-11-24T07:09:21Z
+  Updated: 2026-12-01T14:58:37Z
   Total Products: 48
 - [Above5000](https://zenojewels.com/collections/above5000): - Zeno Jewels
   Updated: 2026-09-29T22:51:43Z
@@ -1023,10 +1037,10 @@
   Updated: 2026-11-24T07:09:21Z
   Total Products: 4
 - [Rakhi](https://zenojewels.com/collections/rakhi-gifts-silver-jewelry): Rakhi Gifts for Brother – 925 Sterling Silver JewelryMake this Raksha Bandhan unforgettable with a gift that lasts a lifetime. Zeno Jewels' Rakhi gifts for brother India collection features premium 925 sterling silver bracelets, evil eye pendants, and protection talisman jewelry — meaningful pieces that go beyond the ordinary.Why Silver Makes the Perfect Rakhi GiftA 925 silver bracelet Rakhi gift is more than just jewellery — it's a symbol of your bond, protection, and love. Our pieces are handcrafted, hypoallergenic, and beautifully packaged, making them ready to gift straight from the box. Whether your brother loves bold evil eye bracelets or sleek snake chain bracelets, we have the perfect piece for him.Why Choose Zeno Jewels for Rakhi?  925 sterling silver – a lasting, meaningful gift Evil eye bracelets, snake chains, Cuban links & more Beautifully packaged – ready to gift on Raksha Bandhan Hypoallergenic & skin-safe for daily wear Free shipping available across India - Zeno Jewels
-  Updated: 2026-09-18T05:27:55Z
+  Updated: 2026-11-27T01:32:24Z
   Total Products: 13
 - [For Her 🎁](https://zenojewels.com/collections/silver-jewelry-for-women-india): Silver Jewelry for Women – 925 Sterling Silver CollectionDiscover Zeno Jewels' curated silver jewelry for women India collection — handcrafted in pure 92.5 sterling silver. From delicate star charm necklaces and evil eye pendants to elegant CZ heart pendants, every piece is designed for the woman who loves meaningful, minimal luxury.Elegant Designs for Every OccasionWhether you're looking for a silver jewelry gift for women India, a daily wear piece, or something special for a birthday, anniversary, or Valentine's Day — our collection has the perfect piece for her. Each item is hypoallergenic, lightweight, and beautifully packaged.Why Choose Zeno Jewels for Women's Silver Jewelry?  925 sterling silver – hypoallergenic & skin-safe Elegant designs – pendants, necklaces, earrings & bracelets Perfect for birthdays, anniversaries, Valentine's Day & Rakhi Beautifully packaged – ready to gift Free shipping available across India - Zeno Jewels
-  Updated: 2026-11-24T12:20:16Z
+  Updated: 2026-12-01T14:58:18Z
   Total Products: 74
 
 ## Blogs
