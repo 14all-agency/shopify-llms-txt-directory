@@ -6,7 +6,7 @@
 - Timezone: Asia/Tokyo
 - Created At: 2021-02-17T12:40:11Z
 - Contact Email: info@motom-ec.com
-- Updated At: 2026-11-25T01:01:30.084Z
+- Updated At: 2026-12-02T01:20:03.661Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/gch002-6_0323_8a6bb92a-bb52-4658-9029-7b125509f16d.jpg?v=1764903191
   Price: ￥49,500.00 JPY
 - [LEDテーブルランプ GS1704 | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/gs1704): 〈MotoM〉LEDテーブルランプ GS1704は、木材と金属のツートーンデザインでアンティークな佇まいが人気。コンパクトながら消費電力5Wで白熱電球40W相当の明るさ（400lm）を実現し、ベッドサイドや書斎、リビングサイドテーブルで本を手にしたくなる灯りを提供。さらに葉物野菜の水耕栽培も楽しめる多用途な一台です。
-  Updated: 2026-11-21T09:51:23Z
+  Updated: 2026-12-01T07:29:16Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -40,7 +40,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/GS1704db_pr_adb9b71e-db33-40ec-8c42-9d995e1db9fd.jpg?v=1746015492
     Price: ￥6,028.00 JPY
 - [ワイヤレスチャージャー機能付きLEDデスクスタンドライトGST006Q｜おしゃれなインテリア照明店MotoMモトム](https://shop.motom-jp.com/products/gst006q): 〈MotoM〉LEDデスクスタンドライト GST006Qは、レザー調の高級感ある仕上げで、デスク周りをスタイリッシュに演出。ワイヤレスチャージャー対応でスマホを置くだけで充電可能、さらに2.1A USBポートも搭載。読書やデスクワーク、在宅勤務など様々なシーンで活躍し、黒・白の2色展開でインテリアに合わせやすい便利でおしゃれなデスクスタンドです。
-  Updated: 2026-11-12T00:48:56Z
+  Updated: 2026-12-01T07:29:16Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -62,7 +62,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/146256146_o3.jpg?v=1746015486
     Price: ￥12,628.00 JPY
 - [LEDタッチランプ GST005 | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/gst005w): 〈MotoM〉LEDタッチランプ GST005は、大きな液晶パネルで時計・カレンダー・温度を確認でき、バックライト付きで夜間でも見やすいデスクライトです。タッチ操作で3段階調光が可能。シンプルでスタイリッシュなデザインは書斎や寝室、子供部屋、リビングのサイドテーブルなど、さまざまなインテリアに馴染み、手元をやさしく照らします。
-  Updated: 2026-10-18T15:19:11Z
+  Updated: 2026-11-26T02:46:22Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -76,7 +76,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/gst005_rap.jpg?v=1746015481
     Price: ￥5,478.00 JPY
 - [充電式多機能LEDライト GST004 | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/gst004): 〈MotoM〉充電式多機能LEDライト GST004は、USB充電で約3時間の充電後、約2時間コードレス点灯が可能な便利なライト。付属のマグネット付き台座と支柱を使えばデスクスタンドにも早変わり。読書灯や非常灯、持ち運びライトとしても活躍します。スタイリッシュな白（GST004W）・黒（GST004B）の2色展開。
-  Updated: 2026-10-18T15:19:11Z
+  Updated: 2026-12-01T07:29:11Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -89,7 +89,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/gst004_rap_88300853-cb51-420a-a1bf-e4c0f6d2c204.jpg?v=1746015478
     Price: ￥8,828.00 JPY
 - [LEDスリムテーブルランプ GS1703P | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/gs1703): 〈MotoM〉LEDスリムテーブルランプ GS1703P（ローズレッド）は、JIS AA形相当の明るさで手元をしっかり照らす高機能デスクライト。3色の色温度切替と3段階調光でシーンに合わせた光を演出できます。角度調整やUSBポート搭載で利便性も抜群。折りたたむと厚さ約4.5cmとスリムで、デスク周りをすっきり美しく保ちます。
-  Updated: 2026-10-18T15:19:11Z
+  Updated: 2026-11-25T01:46:55Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -101,7 +101,7 @@
     Availability: Available
     Price: ￥11,528.00 JPY
 - [LED ツインリフラクションランプ GS1705 | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/gs1705): 〈MotoM〉LEDツインリフラクションランプ GS1705は、2屈折構造で自由に照射角度や範囲を調整可能。手元灯から間接照明まで幅広く使えます。メタリックの質感がおしゃれでスタイリッシュな卓上ライト。6段階調光・5段階色温度切替で、読書や勉強、デスクワークに最適。USBポート搭載でスマホやタブレットの充電も可能な多機能デスクライトです。
-  Updated: 2026-11-21T09:51:24Z
+  Updated: 2026-12-01T07:29:17Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -139,7 +139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/gs1705ws_rap.jpg?v=1746015463
     Price: ￥13,530.00 JPY
 - [ワイヤレスチャージャー機能付き LEDツインリフラクションランプGS1706B | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/gs1706b): 〈MotoM〉LEDツインリフラクションランプ GS1706Bは、2屈折構造で照射角度・範囲を自由に調節できる卓上ライト。手元から間接照明まで幅広く使えます。JIS A形相当の明るさを確保し、読書や勉強、デスクワークに最適。ワイヤレスチャージャー機能搭載でスマホ充電も可能なスタイリッシュなデスクライトです。
-  Updated: 2026-11-21T09:51:27Z
+  Updated: 2026-12-01T07:28:36Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -152,14 +152,14 @@
     Availability: Available
     Price: ￥13,728.00 JPY
 - [LEDスマートテーブルランプ GS1702S | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/gs1702s): 〈MotoM〉LEDスマートテーブルランプ GS1702Sは、JIS A形相当の明るさで手元をしっかり照らす読書にぴったりの卓上ライト。面発光でまぶしさを抑え、目にやさしい光を実現。3色温度切り替え・5段階調光で、作業やリラックスタイムに合わせて調整できます。USBポート付きでスマホ・タブレットの充電も可能。折りたたんでコンパクトに収納できるスマートなデザインです。
-  Updated: 2026-10-09T23:21:29Z
+  Updated: 2026-11-30T20:56:48Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/gs1702s_02.jpg?v=1746015454
   Price: ￥10,978.00 JPY
 - [水耕栽培も楽しめるライト MST01 | デスクライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/mst01): 水耕栽培も楽しめる LEDデスクスタンドライト MST01について、毎日照らす灯りはお部屋のインテリアとしてその場に過ごす人にとって重要です。デザインはもちろん、心地良く楽しめるものであること。そのような思いから誕生した水耕栽培も楽しめるライト。色は２色展開、アイボリー（MST01-IV）、ブラック（MST01-BK）。
-  Updated: 2026-10-18T15:19:12Z
+  Updated: 2026-11-30T20:56:49Z
   Vendor: MotoM
   Product Type: デスクライト
   Availability: Available
@@ -171,13 +171,13 @@
     Availability: Available
     Price: ￥10,780.00 JPY
 - [コンパクトリーディングライト 丸型 MBK022 ｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/mbk022z): ショートボディ丸型リーディングライトMBK022は、直径わずか10cmのコンパクトサイズでホテルや寝室のベッドヘッドボードに最適。首振り90度・回転320度で読書灯として手元を自在に照らせます。黒・ニッケル・ブロンズの3色展開で、寝室照明やホテルインテリアに合わせやすいデザインです。
-  Updated: 2026-11-24T03:24:04Z
+  Updated: 2026-12-01T07:29:06Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk022z.jpg?v=1746015446
   - [r_black](https://shop.motom-jp.com/products/mbk022z?variant=43664127754470)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk022b_6f9a5658-27bd-422a-ac55-d2be1e2bde7d.jpg?v=1747792213
     Price: ￥23,980.00 JPY
   - [r_nickel](https://shop.motom-jp.com/products/mbk022z?variant=43664127787238)
@@ -189,7 +189,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk022z_16d7b563-3aa1-4d87-9c1a-c7f14d8a97b6.jpg?v=1747792278
     Price: ￥23,980.00 JPY
 - [リーディングライト 角型 ショートボディ MBK023｜ベッドルーム照明｜おしゃれなインテリア照明店モトム](https://shop.motom-jp.com/products/mbk023l): ショートボディリーディングライト角型 MBK023は、コンパクト設計でベッドボードにぴったり。首振り90度・回転320度で読書や就寝前の手元照明に最適。黒・ニッケル・ブロンズの3色展開でホテルライクな上質感を演出。コードも隠せ、寝室を落ち着いた空間に仕上げる読書灯としてもおすすめです。
-  Updated: 2026-10-18T15:19:12Z
+  Updated: 2026-12-01T07:28:17Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
@@ -203,11 +203,11 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK023L_jpg.jpg?v=1749372003
     Price: ￥23,980.00 JPY
   - [r_bronze](https://shop.motom-jp.com/products/mbk023l?variant=45916997714150)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK023z_e9e29920-7c97-4fff-9341-e35ddbacdce2.jpg?v=1777458383
     Price: ￥23,980.00 JPY
 - [リーディングライト MBK026 ヘッドボード専用 寝室・ホテル照明 読書灯｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトム](https://shop.motom-jp.com/products/mbk026b): シリーズ最小の直径65mmリーディングライト(読書灯) MBK026。ヘッドボードにスッキり収まるコンパクト設計。黒・ニッケル・ブロンズ3色。ACアダプター給電で電気工事不要。※取付面裏側にACアダプターを差し込むための空間が必要です。寝室・ホテルライクな寒室を演出。
-  Updated: 2026-11-21T09:51:34Z
+  Updated: 2026-12-01T07:28:46Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
@@ -225,13 +225,13 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK026Z-1.jpg?v=1763691319
     Price: ￥18,480.00 JPY
 - [間接リーディングライト丸型 MBK024 ｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/mbk024w): ベッドボードに設置する間接光リーディングライト丸型 MBK024は、やわらかな間接光で空間を優しく照らしつつ、スポット光で読書や手元作業も快適。間接光とスポット光は独立スイッチで操作可能。黒・白・ニッケルメッキの3色展開でホテルライクな寝室や高級感あふれる客室に最適なデザイン照明です。
-  Updated: 2026-11-24T03:24:03Z
+  Updated: 2026-12-01T07:28:47Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk024w_1.jpg?v=1746015438
   - [r_black](https://shop.motom-jp.com/products/mbk024w?variant=43664151281894)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk024_B1.jpg?v=1763692866
     Price: ￥30,580.00 JPY
   - [r_white](https://shop.motom-jp.com/products/mbk024w?variant=43664151314662)
@@ -243,7 +243,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk024_L1_064cd1e8-b531-41e1-8c66-cc40a217518e.jpg?v=1763692866
     Price: ￥30,580.00 JPY
 - [間接リーディングライト角型 MBK025 ｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/mbk025b): 間接光リーディングライト角型 MBK025は、やわらかな間接光でベッドルームやホテル客室を優雅に演出。読書灯としても使えるスポット光と間接光は独立スイッチで操作可能。黒・白・ニッケルメッキの3色展開で、ベッドヘッドライトとして高級感ある空間照明を実現します。
-  Updated: 2026-10-30T06:25:16Z
+  Updated: 2026-12-01T07:28:46Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
@@ -261,13 +261,13 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK024L_1.jpg?v=1763694534
     Price: ￥30,580.00 JPY
 - [ロングボディ リーディングライト MBK006｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/mbk006b): MotoMのロングボディリーディングライトMBK006は、ヘッドボードに設置できる上質な読書灯。首振り90°・回転320°で手元を自在に照らし、読書やナイトライトに最適。黒色塗装・ニッケルメッキ・ブロンズメッキの3色展開で、ホテルライクで落ち着いた寝室や高級感あふれるインテリア空間に上質な光と洗練されたデザインを演出します。
-  Updated: 2026-11-12T00:48:07Z
+  Updated: 2026-12-01T07:28:46Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk006b_img.jpg?v=1769846054
   - [r_black](https://shop.motom-jp.com/products/mbk006b?variant=43664144302310)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk006b_img.jpg?v=1769846054
     Price: ￥23,980.00 JPY
   - [r_nickel](https://shop.motom-jp.com/products/mbk006b?variant=45916997517542)
@@ -275,11 +275,11 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk006l_img.jpg?v=1769847315
     Price: ￥23,980.00 JPY
   - [r_bronze](https://shop.motom-jp.com/products/mbk006b?variant=45916997550310)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk006z_img_a652745c-b9aa-4192-82a9-2f6fd6fa53f9.jpg?v=1769848281
     Price: ￥23,980.00 JPY
 - [フラットリーディングライト MBK027B MBK027L MBK027Z｜リーディングライト(読書灯)｜おしゃれなインテリア照明店モトム](https://shop.motom-jp.com/products/mbk027): MotoMフラットリーディングライトMBK027は、引き出すだけで自動点灯、収納で自動消灯するスマート読書灯。フラットに収納でき邪魔にならず、ベッド周りをすっきり演出。黒色塗装・ニッケルメッキ・ブロンズメッキの3色展開で、寝室やホテル、施設に最適なヘッドボード専用リーディングライト。
-  Updated: 2026-11-21T09:51:35Z
+  Updated: 2026-12-01T07:29:17Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
@@ -297,7 +297,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk027Z-001.jpg?v=1748587529
     Price: ￥30,580.00 JPY
 - [USBポート付きリーディングライト(読書灯)  MBK008｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/mbk008b): USBポート付きリーディングライトMBK008は、ベッドヘッドボード埋込専用の高級感ある読書灯。スマホやタブレットを充電しながら快適に読書できる便利な寝室照明です。黒色塗装・ブロンズメッキ・ニッケルメッキつや消しの3色展開。省スペース設計と上質なデザインで、ホテルライクな寝室空間を演出します。
-  Updated: 2026-11-24T03:24:05Z
+  Updated: 2026-12-01T07:28:55Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
@@ -333,7 +333,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/GBK014Z_1.jpg?v=1763695360
     Price: ￥57,200.00 JPY
 - [LEDリーディングライト(読書灯)GBK012｜おしゃれなインテリア照明店モトム](https://shop.motom-jp.com/products/gbk012l): リーディングライトシリーズ フラットタイプ【丸型リーディングライト】 フラットタイプ【角型リーディングライト】 ショートボディー【丸型リーディングライト】 ショートボディー【角型リーディングライト】 調光タイプ【丸型リーディングライト】 調光タイプ【角型リーディングライト】 間接光【丸型リーディングライト】 間接光【角型リーディングライト】 USBポート【棚付きリーディングライト】 USBポート【リーディングライト】 アストロ社【デザインリーディングライト】 アストロ社【デザインリーディングライト】 アストロ社【収納型リーディングライト】 アストロ社【折り畳み型リーディングライト】 イギリスのブランド〈astro〉スタイリッシュリーディングライト デザインと品質・こだわりを持ったイギリスのブランド〈astro〉リーディングライトです。 ※本製品は、ベッドヘッドボード用の照明です。 イギリス照明ブランド「astro」社の照明器具を日本仕様にして販売 アストロ社は、洗面スペース・寝室向けの照明を中心に、高品位なデザインが評価されている照明ブランドです。 イギリスのビジネス界において最も高い評価とされるクイーンズ・賞を2度受賞されています。 長寿命のLEDライトを使用 光源寿命は40,000時間（目安として8〜10年）と、長寿命です。でも十分な光量があり、読書などにぴったりです。※設置場所によりLEDが切れる場合がございます。 灯具の角度を垂直90度、小型回転270度まで調節できます。読書のときなどに使用するときは灯具を出して使用、使用しないときは灯具を下ろして収納できるので場所を取りません。 点灯時に光が多くの場所に広がらず対象ののみを照らすので、隣で就寝中の方にも迷惑になりません。 ON/OFFスイッチで操作が簡単 スイッチ自体が目立たないスタイリッシュなデザインで、ON/OFF操作で簡単に点灯・消灯ができます。 電気工事不要 壁に埋め込むタイプの照明ですが、埋め込み穴からコンセントにプラグを差し込んで接続するので電気工事の必要はありません。ご利用いただけます。 設置方法 （１）ブレーカーを落としてから作業を行います。ベッドボードの施工したい場所に埋め込み穴を開けて、穴の四隅に木ネジ取付穴を開けます。そして、プラグ付コードを埋め込み穴に通します（２）プレートを本体から外し、埋め込み穴に本体とプレートをセットします。※プレートを本体から外して、作業を行ってください。（３）木ネジで本体を施工面に取り付けます。（５）コンセントにつかないで、設置完了です。 ※設置する際は必ず取扱説明書を確認の上、設置してください。 カラーバリエーション 1.クロームメッキ（GBK012M）2.ニッケルメッキつや消し（GBK012L）3.白色塗装（GBK012W）4.黒色塗装（GBK012B）5.ブロンズ塗装（GBK012Z） お部屋に合ったカラーが選べます カラーは、クロームメッキ、ニッケルメッキつや消し、白色塗装、ブロンズブロンズ塗装の5種類の色があります。 ブロンズメッキは、ブロンズが経年変化で色褪せくすんだ色合いで、アンティークな家具や高級感を演出する空間ニッケルメッキつや消しは指紋も付き傷つきにくいため、美しい状態を長く保つことができます。 商品詳細 コンパクトなサイズ。 サイズ幅75×出幅32（収納時）〜115（最大）×高さ180mm、埋込穴サイズ160×50mm、埋込深さ40mm 〈ASTRO〉リーディングライト GBK012L ニッケルメッキつや消し 型 番 GBK012M（黒色メッキ）【台数限定品】GBK012L（ニッケルメッキつや消し）【台数限定品】GBK012W（白色塗装）【台数限定品】GBK012B（黒色塗装）GBK012Z（ブロンズ塗装） サイズ 幅75×出幅32(収納時)〜115(最大)×高さ180mm灯具幅φ30×高さ110mm 可動範囲 首振り角度90度、回転角270度 埋込穴サイズ 160×50mm 埋め込み深さ 40mm 質量 0.5kg 消費電力 LEDモジュール4.3W 限界光束 170ルーメン 固有エネルギー消費効率 39.5ルーメン/W 色温度 2700K 平均演色評価数 Ra80 光源寿命 40,000時間 素材 鋼板 取付 コンセントプラグ/ベッドボード埋め込み専用 保証期間 商品ご購入日より1年間 その他 スイッチ付き 注意事項 ※設置する際、ベッドのヘッドボードに穴をあける必要がございます。※壁面(取付面)の向こうでコンセントプラグを差し込むための空間が必要です。 ※この器具は調光器と組み合わせて使用​​できません。※製品の色調はお客様のご使用のモニターやブラウザなどの環境により、実物と異なる場合がございます。 取扱説明書 PDFダウンロードはこちら 仕様図 PDFダウンロードはこちら ※スケポのアプリをダウンロードしてご覧ください。
-  Updated: 2026-11-23T02:38:42Z
+  Updated: 2026-12-01T07:28:47Z
   Vendor: ASTRO
   Product Type: リーディングライト
   Availability: Available
@@ -359,7 +359,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/139971608_b25a3018-3950-489c-b47f-8fdea58e79eb.jpg?v=1746015406
     Price: ￥40,480.00 JPY
 - [USBポート付きリーディングライト 読書灯 ニッケルメッキつや消し MBK009 要施工｜｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/mbk009l): MotoMオリジナルのUSBポート付き＆棚付きの便利な読書灯MBK009。スマートフォンを充電しながら置けるので快適です。ベッドボードにすっきり埋込設置でき、黒色塗装・ニッケルメッキつや消し・ブロンズメッキの3色展開で、落ち着いた寝室空間にマッチ。上質でホテルライクな寝室照明を実現します。
-  Updated: 2026-11-24T03:24:05Z
+  Updated: 2026-12-01T07:28:56Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
@@ -377,7 +377,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK009Z-1.jpg?v=1763698515
     Price: ￥30,580.00 JPY
 - [〈astro〉リーディングライトGBK009 ｜読書灯｜おしゃれなインテリア照明店モトム](https://shop.motom-jp.com/products/gbk009l): イギリスの有名照明ブランド〈astro〉のリーディングライトGBK009。クロームメッキ・ニッケルメッキつや消し・ゴールドメッキつや消し・白色塗装・黒色塗装・ブロンズ塗装の6色展開で、ホテルや高級寝室に調和。角度調整可能で手元を快適に照らし、ラグジュアリーな空間を演出。ソリッドなデザインと高品質LEDで、ベッドボード専用の読書灯として最適です。
-  Updated: 2026-11-24T03:24:03Z
+  Updated: 2026-12-01T07:28:50Z
   Vendor: ASTRO
   Product Type: リーディングライト
   Availability: Available
@@ -407,7 +407,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/139971619_87c09a11-d6d8-400f-be54-67e7f284caba.jpg?v=1746015401
     Price: ￥50,600.00 JPY
 - [astro LEDリーディングライトGBK010｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/gbk010b): イギリスの照明ブランドastro(アストロ)社のリーディングライトGBK010は、ベッドヘッドボードに取付できるの読書灯。銀色ニッケルメッキ、白色塗装、黒色塗装、ブロンズ塗装の4色展開で、ホテルはもちろん新築戸建の寝室ベッドライトとしても人気。洗練されたデザインで快適な読書空間を演出します。
-  Updated: 2026-11-24T03:24:06Z
+  Updated: 2026-12-01T07:28:56Z
   Vendor: ASTRO
   Product Type: リーディングライト
   Availability: Available
@@ -421,7 +421,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/139971625_12399238-ff65-4dea-a515-d3eb117f1464.jpg?v=1746015399
     Price: ￥47,300.00 JPY
   - [r_black](https://shop.motom-jp.com/products/gbk010b?variant=43664168419558)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/139971626_238cac26-c810-47de-a26e-93619b933a50.jpg?v=1746015399
     Price: ￥47,300.00 JPY
   - [r_bronze](https://shop.motom-jp.com/products/gbk010b?variant=43664168452326)
@@ -433,7 +433,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/GBK010_zaiko.jpg?v=1746015400
     Price: ￥47,300.00 JPY
 - [LEDリーディングライト(読書灯)GBK019｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/gbk019): イギリス〈Astro〉社のLEDリーディングライトGBK019は、ベッドヘッドボード用の読書灯でホテル採用実績もある高級デザイン。寝室やホテル客室に最適な間接照明として、快適な読書空間を演出します。カラーはニッケルメッキつや消し、金色メッキつや消し、黒色塗装、ブロンズ塗装、白色塗装の5色展開で、おしゃれでラグジュアリーな空間づくりにぴったりです。
-  Updated: 2026-11-23T02:38:43Z
+  Updated: 2026-12-01T07:29:16Z
   Vendor: ASTRO
   Product Type: リーディングライト
   Availability: Available
@@ -504,28 +504,6 @@
   - [600×900サイズ / 4000K 白色](https://shop.motom-jp.com/products/mbk017r-l?variant=45916997124326)
     Availability: Available
     Price: ￥110,000.00 JPY
-- [前面光450×600LED一体型ミラーライト下面にスイッチ｜ミラーライト｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムoo](https://shop.motom-jp.com/products/mbk010-l): 狭い空間でも有効活用できる450×600mmのLED一体型ミラーライト。光の色は２色展開。温かみのある電球色3000K・自然な明るさの白色4000Kから選べます。近接スイッチで非接触操作可能。自宅の洗面室をホテルのような非日常のラグジュアリー空間へ。
-  Updated: 2026-11-23T02:38:43Z
-  Vendor: MotoM
-  Product Type: ミラーライト
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk011l.jpg?v=1746015383
-  - [3000K 電球色 / 曇り止めヒーター無し](https://shop.motom-jp.com/products/mbk010-l?variant=43659645485286)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk010l-00.jpg?v=1757914699
-    Price: ￥94,270.00 JPY
-  - [3000K 電球色 / 曇り止めヒーター付き](https://shop.motom-jp.com/products/mbk010-l?variant=45916996993254)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk011l_img.jpg?v=1757914699
-    Price: ￥99,880.00 JPY
-  - [4000K 白色 / 曇り止めヒーター無し](https://shop.motom-jp.com/products/mbk010-l?variant=45916997026022)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk010w_dded4f9d-5a30-4200-91bd-f87387ae7a38.jpg?v=1757914699
-    Price: ￥94,270.00 JPY
-  - [4000K 白色 / 曇り止めヒーター付き](https://shop.motom-jp.com/products/mbk010-l?variant=45916997058790)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mnbk011w_imag.jpg?v=1757914699
-    Price: ￥99,880.00 JPY
 - [前面光450×600LED一体型ミラーライト MBK010R MBK011R｜ミラーライト｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトム](https://shop.motom-jp.com/products/mbk010r-l-2): ミラーライトMBK010R MBK011R は、鏡面にLEDライトが埋め込んた鏡で壁に設置します。洗面台・化粧台、美容院・ホテル、店舗照明、施設照明に人気! スタイリッシュなデザインと明るい　LEDライトの光で、メイクや身だしなみチェックに最適。MBK010R-L：450×600mm、3000K 電球色、曇り止めヒーターなし。MBK010R-W：450×600mm、4000K 白色、曇り止めヒーターなし。MBK011R-L：450×600mm、3000K 電球色、曇り止めヒーター付き。MBK011R-W：450×600mm、4000K 白色、曇り止めヒーター付き。
   Updated: 2026-11-23T02:38:40Z
   Vendor: MotoM
@@ -599,7 +577,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk013-wwp.jpg?v=1758358615
     Price: ￥181,500.00 JPY
 - [ミラーライト 600×900 MBK012RN2 MBK013RN2｜ミラーライト｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトム](https://shop.motom-jp.com/products/mbk012rn2): 600×900mmの大きめLED一体型ミラーライト。曇り止めヒーターなしMBK012RN2と曇り止めヒーター付きMBK013RN2、電球色3000K・白色4000Kを選べ、鏡の下面（縦取り付けの場合）にON/OFFスイッチ付き。影が出にくくメイクや身だしなみに最適、自宅やホテルの洗面室を上質な空間へと演出します。
-  Updated: 2026-11-12T00:48:36Z
+  Updated: 2026-12-01T07:28:12Z
   Vendor: MotoM
   Product Type: ミラーライト
   Availability: Available
@@ -609,7 +587,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk012_013_rn2-l.jpg?v=1751856298
     Price: ￥110,000.00 JPY
   - [3000K 電球色 / 曇り止めヒーター付き](https://shop.motom-jp.com/products/mbk012rn2?variant=45916996632806)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk012_013_rn2-l.jpg?v=1751856298
     Price: ￥115,610.00 JPY
   - [4000K 白色 / 曇り止めヒーター無し](https://shop.motom-jp.com/products/mbk012rn2?variant=45916996665574)
@@ -617,7 +595,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk012_013_rn2-w.jpg?v=1751856298
     Price: ￥110,000.00 JPY
   - [4000K 白色 / 曇り止めヒーター付き](https://shop.motom-jp.com/products/mbk012rn2?variant=45916996698342)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk012_013_rn2-w.jpg?v=1751856298
     Price: ￥115,610.00 JPY
 - [LED拡大鏡（拡大倍率３倍）角形 GBK023 クロームメッキ｜ミラーライト｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトム](https://shop.motom-jp.com/products/gbk023): 自宅の洗面台やパウダールームに最適な角型LED拡大鏡。3倍拡大でメイクやコンタクト、髭剃りも正確に確認できます。クロームメッキはモダンで洗練された印象、黒色メッキはシックで落ち着いた雰囲気を演出。やわらかなLEDライトが日常の身支度をラグジュアリーな空間に。ホテルのパウダールームのような洗練された雰囲気を、自宅でも気軽に体感できます。
@@ -634,34 +612,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/GBK023_m.jpg?v=1759635974
     Price: ￥47,080.00 JPY
-- [間接光Φ500 LED一体型ミラーライト 曇り止めヒーター無し MBK019R 非調光タイプ｜ミラーライト｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトム](https://shop.motom-jp.com/products/mbk019r-l): 鏡背面からほんのり照らす間接光のミラーライトMBK019R。光の色が3000K（電球色）MBK019R-Lと、4000K（白色）MBK019R-Wから選べます。シンプルなデザインで、鏡の背面から柔らかな間接光で空間を照らす直径50センチのミラーライト。主に洗面台上の壁に設置します。ホテル・飲食店・エステ・レジャー施設などの洗面室、化粧台、パウダールーム、レストルーム、トイレなどにぴったりです。
-  Updated: 2026-11-23T02:38:44Z
-  Vendor: MotoM
-  Product Type: ミラーライト
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk019r.jpg?v=1746015353
-  - [3000K 電球色](https://shop.motom-jp.com/products/mbk019r-l?variant=43659783274726)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK019RL.jpg?v=1750407537
-    Price: ￥94,270.00 JPY
-  - [4000K 白色](https://shop.motom-jp.com/products/mbk019r-l?variant=45916996468966)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK019Rw.jpg?v=1750407537
-    Price: ￥94,270.00 JPY
-- [間接光Φ500 LED一体型ミラーライト（曇り止めヒーター無し）MBK019R 非調光タイプ｜おしゃれなインテリア照明店MotoMモトム](https://shop.motom-jp.com/products/mbk019r-w): 間接光Φ500 LED一体型ミラーライトMBK019Rは、壁面に柔らかく反射する光で落ち着いた高級感のある空間を演出。3000Kの温かみのある電球色と4000Kの清潔感ある白色の2種類から光を選べ、手をかざすだけで操作できる近接センサー付き。ホテルや店舗、自宅の玄関・洗面空間でもスタイリッシュな雰囲気を実現します。
-  Updated: 2026-11-12T00:47:57Z
-  Vendor: MotoM
-  Product Type: ミラーライト
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk019Rw2.jpg?v=1752638651
-  - [白色光](https://shop.motom-jp.com/products/mbk019r-w?variant=46455603200230)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk019Rw2.jpg?v=1752638651
-    Price: ￥94,270.00 JPY
-  - [電球色](https://shop.motom-jp.com/products/mbk019r-w?variant=46455603232998)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk019Rl_3538ca60-ee78-493d-9b77-a1c7c14511d3.jpg?v=1752638651
-    Price: ￥94,270.00 JPY
 - [astro 鏡の上に設置するミラーライト 5灯 GBK020 4灯 GBK021｜ミラーライト｜おしゃれなインテリア照明店 MotoM ONLINE STOREモトム](https://shop.motom-jp.com/products/gbk020): 洗面台や洗面室の鏡上に設置できる〈astro〉LEDミラーライト。女優ミラー・ハリウッドミラーとしても人気で、丸型ガラスグローブが可愛らしくもスタイリッシュな空間を演出。小さなLED光源で顔を明るく照らし、メイクや身だしなみのチェックに最適です。5灯・4灯と、鏡のサイズに合わせて選べ、新築・リフォームやホテル・サロンの洗面空間にもおすすめ。デザイン性と機能性を兼ね備えた人気のLED照明付きミラーです。
   Updated: 2026-11-22T03:12:05Z
   Vendor: ASTRO
@@ -699,7 +649,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk013R-w.jpg?v=1775992967
     Price: ￥115,610.00 JPY
 - [洗面所 LEDライト付き拡大ミラー (LED拡大鏡) 3倍 丸形 GBK022-W クロームメッキ  GBK022-B 黒｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトム](https://shop.motom-jp.com/products/gbk022): 洗面台にそっと置くだけで上質な空間を演出する丸形拡大鏡。3倍の拡大率で、メイクの仕上がりやコンタクト装着、髭剃りなどの細部までしっかり確認できます。歯科や美容院などプロにも愛用される、実用性とデザインを兼ね備えたライト付きミラーです。
-  Updated: 2026-11-12T00:48:46Z
+  Updated: 2026-12-01T07:29:05Z
   Vendor: MotoM
   Product Type: ミラーライト
   Availability: Available
@@ -720,7 +670,7 @@
   Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/ec_gbk026bimg_b2d2bdd5-30e9-42e1-9290-4d55ad27e238.jpg?v=1746015290
   Price: ￥168,300.00 JPY
 - [LEDシャンデリア6灯｜おしゃれなインテリア照明店モトム](https://shop.motom-jp.com/products/gch003-6): ＜MotoM＞LEDシャンデリア6灯 GCH003-6は、ブロンズ調のアームと乳白グローブが織りなす上質な輝きが魅力。温かみのある光が空間を包み、リビングやホテル、レストラン、サロンなどを洗練された雰囲気に演出します。クラシックとモダンを融合したデザインで、省エネLEDを採用した高級感あふれるシャンデリア照明です。
-  Updated: 2026-11-20T10:16:50Z
+  Updated: 2026-12-01T19:31:25Z
   Vendor: MotoM
   Product Type: シャンデリア
   Availability: Available
@@ -748,7 +698,7 @@
   Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/134607635_4ad0a760-d36e-4523-b649-ad6eef6fcca1.jpg?v=1746015277
   Price: ￥36,300.00 JPY
 - [LEDシーリングライト角形GCL005｜シーリングライト｜おしゃれなインテリア照明店](https://shop.motom-jp.com/products/gcl005): 〈ASTRO〉LEDシーリングライト角形GCL005は、上質な仕上げとモダンなフォルムで空間にアクセントを加えるシーリングライトです。
-  Updated: 2026-10-09T23:21:40Z
+  Updated: 2026-11-25T01:46:48Z
   Vendor: ASTRO
   Product Type: シーリングライト
   Availability: Available
@@ -769,7 +719,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/IMG_1020.jpg?v=1746015272
     Price: ￥45,980.00 JPY
 - [スフィアシリーズ 5灯シーリングライト MCL010-5 Φ100mm | ダイニング 店舗照明 | おしゃれなインテリア照明店 MotoMオンラインストア](https://shop.motom-jp.com/products/mcl010-5): 球状ランプが5灯リズミカルに並ぶスフィアシリーズシーリングMCL010-5。白・黒2色、グローブの向きを自由に調整可能。電球色で2700Kの温かみある光がリビング・ダイニング・カフェ空間をおしゃれに演出。引掛シーリング対応。
-  Updated: 2026-11-23T02:38:48Z
+  Updated: 2026-12-01T07:29:15Z
   Vendor: MotoM
   Product Type: シーリングライト
   Availability: Available
@@ -843,7 +793,7 @@
     Availability: Available
     Price: ￥67,100.00 JPY
 - [スフィアシリーズ ペンダントライト 2灯 引掛シーリング ・ダクトレール対応 MPN034-2  | ペンダントライト | おしゃれなインテリア照明店モトム](https://shop.motom-jp.com/products/mpn034-2): 乳白フロストガラスが柔らかく光を広げるスフィアシリーズΦ100×2灯ペンダントMPN034-2。白・黒2色、引掛シーリング・ダクトレール対応。ダイニング・リビングに温もりを演出。
-  Updated: 2026-11-21T09:51:39Z
+  Updated: 2026-12-01T07:29:16Z
   Vendor: MotoM
   Product Type: ペンダントライト
   Availability: Available
@@ -865,7 +815,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mpn034-2_page4_10.jpg?v=1759220119
     Price: ￥25,080.00 JPY
 - [磁器ペンダント MPN20 引掛シーリング MPN20D ダクトプラグ レール用 | ペンダント | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/mpn20): 磁器ペンダントライト MPN20 型 番 MPN20：引掛シーリング全長620〜1320mm、0.8kg MPN20D：ダクトプラグ(レール用)全長540〜1040mm、0.7kg サイズ 直径φ111×高さ147mm、 消費電力 LEDミニクリプトン形電球4.4W（E17） 定格光束 393 lm 固有エネルギー消費効率 90 lm/W 色温度 2700K 平均演色評価数 Ra80 光源寿命 20,000時間 素 材 磁器 その他 吊り高さ調節可能 電気料目安 1日10時間使用して、約37円※1kWh単価27円31日計算。 注意事項 ※この器具は調光器と組み合わせて使用できません。組み合わせて使用すると破損、発煙、短寿命の原因になります。 取扱説明書 引掛シーリング >> ＰＤＦダウンロードはこちらダクトレール用 >> ＰＤＦダウンロードはこちら 仕様図 引掛シーリング >> ＰＤＦダウンロードはこちらダクトレール用 >> ＰＤＦダウンロードはこちら 昼と夜と違った表情で楽しむペンダントライト MotoM（モトム）ブランドから磁器ペンダントが登場。ダイニング等お部屋のワンポイントに清潔感あふれる純白な磁器素材を用いたシリーズ。自然由来の素材なので、ナチュラルな空間にマッチします。 職人がていねいに焼き上げた磁器を使った照明 LED磁器ペンダントは職人がひとつひとつ釜でていねいに焼きあげた磁器をシェードに使いました。昼間は磁器の白さがお部屋に清潔感をあたえ、夜は磁器からもれる灯りがお部屋をほっとあたたかくともします。 ろうそくの炎に近いあたたかみのある灯り 照明の光の色は、ケルビンという単位（K）をもつ色温度で表記されます。色温度が低いと赤く、中間では白く、高いと青くなっていきます。ロウソクの炎は1900Kで色温度が低く赤みのある暖かな色、一般用の白熱電球は2800Kで中間で白い色です。この磁器セードをつかって色温度を計測したところ、2435K（MPN11）、穴のあいたデザイン（MPN12）は2278Kで、一般の電球と比べると色温度が低いことがわかります。（参考：当社他素材セード〜乳泊ガラス2723K、乳白アクリル2747K）人の肌は健康的な赤みがある肌色に照らしてくれるあたたかで柔らかな光色は、落ち着いた空間をつくり、表情の陰影をより魅力的に照らしてくれるでしょう。 届いたらすぐに設置、コードが隠れるタイプ 磁器ペンダントライト は引掛シーリングとダクトプラグの取り付けが2タイプ。天井に引掛シーリング対応の配線器具またはダクトプラグ用のダクトレールが設置されていれば、商品到着後すぐに設置できます。※設置する際は、十分ご注意ください。 E17口金のLED電球付きで、長寿命・省エネ 磁器ペンダントはLED電球を使用しています。そのため、朝８時から夜12時まで16時間点灯して１ヵ月（31日）使用した場合の電気料は約60円です。※1kWh単価27円で計算。電球が切れても、お近くの家電量販店などでLED電球を購入して付け替えていただければ、引き続きご使用いただけます。 全部で８デザイン、質感は2タイプから選べます 磁器照明ペンダントシリーズは8デザイン。質感はマットな素焼き仕上げ（MPN11・MPN19・MPN11・MPN17）と、有子釉薬仕上（MPN10・MPN12・MPN２1）がございます。好きなデザインの「引掛シーリング」または「ダクトプラグ」のどちらかをお選びいただけます。 ※スケポスのアプリをダウンロードしてご覧ください。
-  Updated: 2026-11-22T03:12:07Z
+  Updated: 2026-12-01T07:28:21Z
   Vendor: MotoM
   Product Type: ペンダントライト
   Availability: Available
@@ -889,7 +839,7 @@
     Availability: Not Available
     Price: ￥8,580.00 JPY
 - [切子ペンダント | 引掛シーリング | ペンダントライト｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトム](https://shop.motom-jp.com/products/kri03): MotoM切子LED3灯ペンダントとについて。お部屋を明るく和モダンに切子照明の販売・通販なら 【灯菜Akarina】
-  Updated: 2026-10-18T15:19:37Z
+  Updated: 2026-11-25T01:46:50Z
   Vendor: MotoM
   Product Type: ペンダントライト
   Availability: Available
@@ -903,7 +853,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/KRI003R.jpg?v=1780893989
     Price: ￥64,680.00 JPY
 - [円筒ペンダント3灯 | 引掛シーリング | ペンダント | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/mpn06-3): LED3灯円筒ペンダントライト  MPN06GO-3・MPN06SI-3について、金・銀の本体とオプティカルパーツから溢れる灯りがリビングルームをおしゃれな空間へ。取り付けは引掛シーリングのみ対応、コード長が調節できカバー内に収納。
-  Updated: 2026-11-21T09:51:23Z
+  Updated: 2026-12-01T07:28:16Z
   Vendor: MotoM
   Product Type: ペンダントライト
   Availability: Available
@@ -1032,7 +982,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mpn05-k.jpg?v=1765689716
     Price: ￥10,780.00 JPY
 - [スフィアシリーズ 2灯ペンダントライト MPN035-2 | 引掛シーリング・MPN035D-2 ダクトレール | MotoM](https://shop.motom-jp.com/products/mpn035d-2): 球状のガラスグローブに「ひろがり」を持たせてレイアウトした２灯ペンダントライト（スフィアシリーズΦ100×2灯ペンダントMPN035-2）。白・黒2色、引掛シーリング・ダクトレール対応。ダイニング・カフェなどのお店・吹き抜け空間を上品に演出。
-  Updated: 2026-11-20T10:16:50Z
+  Updated: 2026-12-01T07:29:11Z
   Vendor: MotoM
   Product Type: ペンダントライト
   Availability: Available
@@ -1054,7 +1004,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mpn035db2.jpg?v=1759220221
     Price: ￥25,080.00 JPY
 - [ぴたっとLED MBK039 MBK040 黒 白｜リーディングライト(読書灯)｜おしゃれなインテリア照明店 MotoM ONLINE STORE モトムオンラインストア](https://shop.motom-jp.com/products/mbk039): ぴたっとLED MBK039は、黒（MBK039B）・白（MBK039W）の2色展開で、マグネット式だからピタッと後付け可能。ベッドヘッドボードやブックエンドに設置できる球状LEDライトで、リーディングライトとして最適。角度調整できるので快適な照明環境を実現します。クリップ付きぴたっとLED MBK040もおすすめ。
-  Updated: 2026-11-23T02:38:38Z
+  Updated: 2026-12-01T07:28:25Z
   Vendor: MotoMオンラインストア
   Product Type: リーディングライト
   Availability: Available
@@ -1090,7 +1040,7 @@
     Availability: Not Available
     Price: ￥7,150.00 JPY
 - [ベッドボードブラケット本体 非調光MBK032 調光MBK032-DIM｜リーディングライト｜おしゃれなインテリア照明店モトム](https://shop.motom-jp.com/products/mbk032): ベッドボードブラケットMBK032は、非調光タイプ（MBK032）と調光タイプ（MBK032-DIM）をラインナップ。黒色塗装・ニッケルメッキつや消し・ブロンズメッキの高級感ある3色展開で、ベッドボードに埋込設置可能。フラットで出幅を抑えた洗練デザインはホテルライクな寝室にも最適。電気工事不要のコンセント給電、布セードは別売。
-  Updated: 2026-11-24T03:24:04Z
+  Updated: 2026-12-01T07:28:51Z
   Vendor: MotoM
   Product Type: リーディングライト
   Availability: Available
@@ -1124,7 +1074,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK032l-DIM00.jpg?v=1763534113
     Price: ￥45,100.00 JPY
   - [r_nickel / 調光タイプ / 布セード無し](https://shop.motom-jp.com/products/mbk032?variant=43674841219302)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk032l_dim_fae7b747-fba8-4219-bae0-1e8b28c381aa.jpg?v=1763534326
     Price: ￥40,700.00 JPY
   - [r_bronze / 非調光タイプ / 布セード付き](https://shop.motom-jp.com/products/mbk032?variant=39906361213093)
@@ -1132,7 +1082,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/MBK032Z0.jpg?v=1763531109
     Price: ￥31,900.00 JPY
   - [r_bronze / 非調光タイプ / 布セード無し](https://shop.motom-jp.com/products/mbk032?variant=43674841252070)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk032z.jpg?v=1746015178
     Price: ￥27,500.00 JPY
   - [r_bronze / 調光タイプ / 布セード付き](https://shop.motom-jp.com/products/mbk032?variant=43664169763046)
@@ -1143,8 +1093,22 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk032z_dim_5f10769a-1b94-4bf8-9dea-3bca50780a60.jpg?v=1746015178
     Price: ￥40,700.00 JPY
+- [ブラケットライト MBK034 Φ100mm スフィアシリーズ 壁付け照明 | おしゃれなインテリア照明店 MotoMオンラインストア](https://shop.motom-jp.com/products/mbk034): おしゃれな壁付け照明 MBK034。球状グローブのスフィアシリーズ、黒・白2色展開。天井・壁面兼用で玄関・廊下・寝室に最適。電球付き、電気工事要。MotoM公式ストア。
+  Updated: 2026-12-01T08:12:46Z
+  Vendor: MotoM
+  Product Type: ブラケット
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/347617510_1366722294172346_7659762152779563571_n.jpg?v=1746015174
+  - [ホワイト](https://shop.motom-jp.com/products/mbk034?variant=48074275782886)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk034w-00.jpg?v=1785283756
+    Price: ￥11,880.00 JPY
+  - [ブラック](https://shop.motom-jp.com/products/mbk034?variant=48074275815654)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk034b-00.jpg?v=1785283766
+    Price: ￥11,880.00 JPY
 - [球状ランプ ブラケットライト MBK035 黒・白 壁付け照明  | ブラケットライト | おしゃれなインテリア照明店 MotoMオンラインストア](https://shop.motom-jp.com/products/mbk035): おしゃれな球状ランプ（Φ65mm）1灯のブラケットライトMBK035。黒・白2色展開で玄関・廊下・寝室・店舗照明に最適。天井・壁面兼用で設置場所を選ばず、スフィアシリーズとのコーディネートも人気。¥10,780（税込）。シンプルで上品な壁付照明として、他のスフィアシリーズと組み合わせたコーディネートもおすすめです。
-  Updated: 2026-11-21T09:51:37Z
+  Updated: 2026-12-01T07:29:16Z
   Vendor: MotoM
   Product Type: ブラケット
   Availability: Available
@@ -1158,7 +1122,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/156210891_o1.jpg?v=1746015173
     Price: ￥10,780.00 JPY
 - [Φ65×2灯 ブラケットライト MBK036-2 | ブラケットライト | おしゃれなインテリア照明店MotoMオンラインストア](https://shop.motom-jp.com/products/mbk036-2): Φ65mm球状ランプ2灯のブラケットライトMBK036-2は、壁や天井の色に合わせて黒・白からベースを選択可能。ナチュラルなデザインで、店舗の壁付照明としても最適。内玄関や廊下、寝室に加え、同シリーズのペンダントライトやシーリングライトと組み合わせることで、統一感ある明るくおしゃれな空間演出が可能です。
-  Updated: 2026-11-21T09:51:37Z
+  Updated: 2026-12-01T07:29:11Z
   Vendor: MotoM
   Product Type: ブラケット
   Availability: Available
@@ -1172,7 +1136,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk036b-2.jpg?v=1746015171
     Price: ￥22,000.00 JPY
 - [Φ65×3灯ブラケットライト MBK037-3 | ブラケットライト | おしゃれなインテリア照明店MotoMオンラインストア](https://shop.motom-jp.com/products/mbk037-3): 縦向き・横向きどちらでも設置できるスフィアシリーズ Φ65球状ランプ3灯ブラケットライト MBK037-3。黒・白のベースから選べ、玄関・廊下・寝室から店舗照明まで、柔らかくナチュラルな光で空間をやさしく彩ります。他のスフィアシリーズと組み合わせれば、統一感のあるおしゃれなインテリアアクセントとしても活躍します。
-  Updated: 2026-11-21T09:51:32Z
+  Updated: 2026-12-01T07:29:11Z
   Vendor: MotoM
   Product Type: ブラケット
   Availability: Available
@@ -1186,7 +1150,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mbk037b3.jpg?v=1746015170
     Price: ￥32,780.00 JPY
 - [Φ100×3灯ブラケットライトMBK038-3 | ブラケットライト | おしゃれなインテリア照明店MotoMオンラインストア](https://shop.motom-jp.com/products/mbk038-3): 内玄関や廊下、寝室、カフェやショップの通路にもぴったりの壁付照明、Φ100×3灯ブラケットライトMBK038-3。天井や壁の色に合わせて黒・白のベースから選べ、空間に自然に馴染みます。フック付きで小物や鍵も掛けられ、他のスフィアシリーズと組み合わせれば、住宅でも店舗でもナチュラルで落ち着いた空間演出が可能です。
-  Updated: 2026-11-21T09:51:33Z
+  Updated: 2026-12-01T07:29:17Z
   Vendor: MotoM
   Product Type: ブラケット
   Availability: Available
@@ -1200,7 +1164,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mbk038b3.jpg?v=1746015167
     Price: ￥36,080.00 JPY
 - [フロアスタンドライト 直接光 MST02 | フロアライト | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/mst02): フロアスタンドライト 直接光 MST02は、どんな部屋にも合わせやすいシンプルなLED照明。色は白（MST02）、黒（MST02-BK）の2色展開。コンパクトだから机の上やちょっと暗い玄関や廊下、狭いスペースでも明るくします。コンセントプラグに差し込むだけで簡単設置できます。他に間接光タイプのフロアスタンドライトもございます。
-  Updated: 2026-10-18T15:19:51Z
+  Updated: 2026-12-01T07:29:06Z
   Vendor: MotoM
   Product Type: フロアスタンドライト
   Availability: Available
@@ -1296,7 +1260,7 @@
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/mai11_1.jpg?v=1781929498
     Price: ￥4,950.00 JPY
 - [LED植物育成器 Akarina10 | LED植物シェルフ | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/mai10): MotoMLED植物育成器 Akarina10について、お部屋の中で、苔玉・鉢植えの蘭・サボテン・多肉植物をLEDの光を照らして育てる木製のLED植物シェルフ。水耕栽培用のケースにスポンジとレタス・サラダ菜やハーブの種をセットしてLEDライト照らして育てることができます。
-  Updated: 2026-10-18T15:19:51Z
+  Updated: 2026-11-26T02:46:13Z
   Vendor: MotoM
   Product Type: 灯菜 LED水耕栽培器
   Availability: Available
@@ -1309,7 +1273,57 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/mai10_002_150315.jpg?v=1746015132
     Price: ￥14,080.00 JPY
-[List Continued](https://shop.motom-jp.com/a/llms-agent/llms.txt?shop=motom-ec.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2Njk2NDUyMzkxMDc3LCJsYXN0X3ZhbHVlIjoiNjY5NjQ1MjM5MTA3NyJ9)
+- [Akarina05 OMA05 | 灯菜 LED水耕栽培器 | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/oma05): LED水耕栽培器 Akarina05は、室内で日光の代わりにLEDを照らして、手軽に葉物野菜（サラダ菜・レタス）やハーブ（バジル・クレソン・レジナトマト）が水耕栽培できます。デザインは、カラフルな道具箱をイメージした家庭菜園用のプランター。色はアイボリー（OMA05-IV）、ピンク（OMA05-PN）、ブルー（OMA05-SB）、オレンジ（OMA05-OR）の4色展開。
+  Updated: 2026-12-01T07:29:10Z
+  Vendor: MotoM
+  Product Type: 灯菜 LED水耕栽培器
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/oma05_IMG_7494_c0ec9ef1-eadc-45b9-9ac7-055fae6367e1.png?v=1746015121
+  - [Ivory](https://shop.motom-jp.com/products/oma05?variant=39946301079717)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/oma05_IMG_7494_c0ec9ef1-eadc-45b9-9ac7-055fae6367e1.png?v=1746015121
+    Price: ￥18,480.00 JPY
+  - [Pink](https://shop.motom-jp.com/products/oma05?variant=39946301112485)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/oma05pn_2_26d01e8c-b538-4836-be5f-dea079e6a668.png?v=1746015121
+    Price: ￥18,480.00 JPY
+  - [Skyblue](https://shop.motom-jp.com/products/oma05?variant=39946301145253)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/files/oma05sb_img_jpg_ad6a1db3-4952-4859-8a8a-1540d5a17b4a.png?v=1759217561
+    Price: ￥18,480.00 JPY
+  - [Orange](https://shop.motom-jp.com/products/oma05?variant=39946301178021)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/oma05y_612cdf67-164f-44b2-a7a3-b004d9c77e98.png?v=1746015121
+    Price: ￥18,480.00 JPY
+- [Akarina06 OMA06 | 灯菜 LED水耕栽培器 | おしゃれなインテリア照明店 MotoM モトム MotoM モトム](https://shop.motom-jp.com/products/oma06): LED水耕栽培機 Akarina06 灯菜は、キッチに合わせやすい木製の家庭菜園用プランター。届いたその日から、サラダ菜のタネを育てられえ、約４週間で収穫できます。※収穫日数は植物・環境によって異なります。オプション販売のバジル・クレソン・ケールなども栽培可能。
+  Updated: 2026-12-01T07:29:11Z
+  Vendor: MotoM
+  Product Type: 灯菜 LED水耕栽培器
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/88605563_53d81acc-6fe2-495b-9b0c-385d17703482.jpg?v=1746015118
+  - [Brown](https://shop.motom-jp.com/products/oma06?variant=39946311729317)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/88605563_53d81acc-6fe2-495b-9b0c-385d17703482.jpg?v=1746015118
+    Price: ￥20,680.00 JPY
+  - [White](https://shop.motom-jp.com/products/oma06?variant=39946311762085)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/88605563_o3.jpg?v=1746015119
+    Price: ￥20,680.00 JPY
+- [Akarina01 OMA01 | 灯菜 LED水耕栽培器 | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/oma01): LED水耕栽培キット Akarina01 アカリーナは、お部屋でLEDを照らしてサラダ菜をタネから育てられる家庭用プランター。おしゃれなデザインで、テレビ番組に紹介されました。光量が強くレジナトマトの栽培が可能。栽培ケースが3個付きで同時に違う植物を育てられます。
+  Updated: 2026-12-01T19:31:21Z
+  Vendor: MotoM
+  Product Type: 灯菜 LED水耕栽培器
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/88604815_o20.jpg?v=1746015115
+  Price: ￥37,180.00 JPY
+- [Akarina01 ハロウィンVer OMA01RN-HRW | 灯菜 LED水耕栽培器 | おしゃれなインテリア照明店 MotoM モトム](https://shop.motom-jp.com/products/oma01rn-hrw): 水耕栽培器 Akarina01 ハロウィン Verは、パンプキンをイメージしたオレンジのプランター。室内で日光の代わりに植物育成用のLEDライトを照らして、水耕栽培（養液栽培）でサラダ菜の種やバジル・ルッコラ・クレソンなどのハーブを育てることができます。土いらずで水と養液で育てられ、お部屋を汚さず、白い光で育てます。
+  Updated: 2026-10-09T23:21:53Z
+  Vendor: MotoM
+  Product Type: 灯菜 LED水耕栽培器
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0539/0113/1941/products/107963846_a3220b22-ed41-4bc7-8cad-27d8f002acf8.jpg?v=1746015106
+  Price: ￥43,780.00 JPY
+[List Continued](https://shop.motom-jp.com/a/llms-agent/llms.txt?shop=motom-ec.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2Njk2NDUzODAwMTAxLCJsYXN0X3ZhbHVlIjoiNjY5NjQ1MzgwMDEwMSJ9)
 
 ## Collections
 
@@ -1317,20 +1331,20 @@
   Updated: 2026-09-18T06:33:30Z
   Total Products: 8
 - [メイクアップミラー](https://shop.motom-jp.com/collections/mirrorlight): ミラーライトとは、鏡とライトが一体型になった照明付き鏡のことです。ハリウッドミラーとも呼ばれていたり、女優さんがメイク時に使用する鏡というイメージが多く人気のアイテムです。顔を明るく照らすことで不自然な影が顔にかかることなく、メイク作業が捗ります。新築・リフォームの洗面室に人気の商品です。 ミラーライトの比較表はこちら
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 63
+  Updated: 2026-11-29T12:10:43Z
+  Total Products: 64
 - [リーディングライト(読書灯)](https://shop.motom-jp.com/collections/readinglight): ベッドのヘッドボードに設置するリーディングライト（読書灯 読書ライト ベッドライト）。ホテルライクな寝室での読書に、手元をピンポイントに照らせるので、隣に人が寝ていても迷惑をかけません。お休み前の優雅なひとときを演出します。
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-30T12:09:14Z
   Total Products: 37
 - [ペンダントライト](https://shop.motom-jp.com/collections/pendantlight): テーブルの上をおしゃれに飾るペンダントライト。天井の配線器具をご確認上、引掛シーリングとダクトプラグ(レール用)の2タイプからお選びください。また工事は必要な商品もございますので、商品内容を確認の上、ご購入ください。
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 100
 - [シャンデリア](https://shop.motom-jp.com/collections/chandelier): 部屋のイメージがぐっとおしゃれに変わるシャンデリア。 クラシカルなものから、シンプルモダンなものまで部屋のテイストに合わせてお選びください。
-  Updated: 2026-11-16T23:56:47Z
+  Updated: 2026-12-01T09:58:07Z
   Total Products: 15
-- [読書灯（Desk Light デスクライト）](https://shop.motom-jp.com/collections/desklight): 読書・勉強・パソコン作業にぴったりな机の上を照らすデスクライト。手元を明るくすることで目の負担を軽減することができます。多機能のもの、デザイン性が高いものとバリエーション豊富に取り揃えました。
-  Updated: 2026-11-20T02:14:53Z
-  Total Products: 49
+- [書斎/ワークスペース](https://shop.motom-jp.com/collections/desklight): 読書・勉強・パソコン作業にぴったりな机の上を照らすデスクライト。手元を明るくすることで目の負担を軽減することができます。多機能のもの、デザイン性が高いものとバリエーション豊富に取り揃えました。
+  Updated: 2026-12-01T07:54:52Z
+  Total Products: 62
 - [水耕栽培用種子セット](https://shop.motom-jp.com/collections/hydroponicsseed): 別売りのLED水耕栽培器「灯菜」で栽培できる種子セット。タネと計量しやすい液体肥料と根がはりやすいとご好評いただいているスポンジのセット。単品でご購入でしたら、定形外郵便を。日時指定での配達をご希望でしたら、宅配便でご注文ください。※郵送方法は定形外郵便か宅配便のどちらかをお選びになってご注文ください。混在でのご注文はお受けできません。
   Updated: 2026-11-16T12:08:20Z
   Total Products: 22
@@ -1344,47 +1358,47 @@
   Updated: 2026-11-24T12:07:49Z
   Total Products: 122
 - [5001円〜10000円](https://shop.motom-jp.com/collections/5001円-10000円)
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 130
 - [10001円〜20000円](https://shop.motom-jp.com/collections/10001円-20000円): MotoMオンラインストアで販売している10,001円〜20,000円のアイテム。
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 189
 - [20,001円〜50,000円](https://shop.motom-jp.com/collections/20001円-50000円)
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 134
 - [50001円〜](https://shop.motom-jp.com/collections/50001円)
-  Updated: 2026-11-20T12:08:09Z
-  Total Products: 125
+  Updated: 2026-12-01T09:58:07Z
+  Total Products: 126
 - [インスタグラム掲載商品](https://shop.motom-jp.com/collections/instagram)
   Updated: 2026-09-18T11:08:16Z
   Total Products: 5
 - [商品一覧](https://shop.motom-jp.com/collections/all): 空間をおしゃれに演出するスタイリッシュな照明器具をお探しでしたら、ぜひMotoM（モトム）の通販をお役立てください。新築戸建・リフォーム・店舗改装にぴったりなシーリングライト、ペンダントライト、ブラケットライト(壁付照明)、スポットライト、ミラーライト、リーディングライト(読書灯)などデザインバリエーション豊富に取り揃えております。
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 676
+  Updated: 2026-12-01T12:10:23Z
+  Total Products: 677
 - [MotoM](https://shop.motom-jp.com/collections/motom): 1966年創業オリンピア照明オリジナルブランドMotoM(モトム)。お客様からの「こんな商品が欲しい」という声をカタチにしたデザイン性の高いLED照明を開発しています。
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 565
+  Updated: 2026-12-01T12:10:23Z
+  Total Products: 566
 - [astro](https://shop.motom-jp.com/collections/astro): 世界の5つ星ホテルに多数実績を持つ「astro社」。MotoMでは、電源を日本仕様にしてPSE取得の上、2019年より販売しております。
-  Updated: 2026-11-11T02:56:35Z
+  Updated: 2026-11-30T12:09:14Z
   Total Products: 45
 - [灯菜　Akarina](https://shop.motom-jp.com/collections/akarina): 「灯菜 Akarina」とは、お部屋の中で太陽の代わりにLEDを照らして、葉物野菜やハーブを育てられるLED水耕栽培器の名称。サラダ菜で約30〜40日ぐらいで栽培できます。※お部屋の環境・温度・タネにより収穫時期は異なります。
   Updated: 2026-11-16T12:08:20Z
   Total Products: 5
 - [人気商品](https://shop.motom-jp.com/collections/ranking)
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-27T12:08:24Z
   Total Products: 37
 - [スタンドライト](https://shop.motom-jp.com/collections/floor-stand): スタンドライトとは、フロアスタンド・フロアライトなど床に直接置くタイプ、テーブルに置くらテーブルライトなどのことです。 玄関・リビングなど、ちょっと暗い部屋に少し照明が欲しいときに、おすすめです。
-  Updated: 2026-10-20T11:09:49Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 34
 - [シーリングライト](https://shop.motom-jp.com/collections/ceiling-light): 部屋全体を照らすタイプと間接光タイプなど、空間に合わせてお選びください。
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 23
 - [ブラケットライト](https://shop.motom-jp.com/collections/bracket): ブラケットライトは壁に取り付ける照明です。工事が必要になるため。電気工事業者に依頼をお願いいたします。新築・リフォーム・店舗改装などにおすすめの照明です。
-  Updated: 2026-11-19T12:07:20Z
+  Updated: 2026-11-27T12:08:24Z
   Total Products: 23
 - [間接照明](https://shop.motom-jp.com/collections/indirect-lighting)
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 23
+  Updated: 2026-11-29T08:24:11Z
+  Total Products: 24
 - [エクステリアライト](https://shop.motom-jp.com/collections/exterior-light)
   Updated: 2026-06-08T05:11:19Z
   Total Products: 6
@@ -1392,10 +1406,10 @@
   Updated: 2026-09-11T01:14:26Z
   Total Products: 4
 - [オプション](https://shop.motom-jp.com/collections/option): 水耕栽培器「灯菜」で使える栽培ケース、液体肥料、スポンジ、Akarina05・Akarina06にご使用いただけるタイマーも販売しております。
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-11-28T12:11:26Z
   Total Products: 88
 - [簡易ダクトレールなど](https://shop.motom-jp.com/collections/other): 引掛シーリングタイプの簡易ダクトレールやダクトレール用の引掛シーリングボディやランプ、アダプターなどその他オプション商品を取り扱っております。
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-11-28T12:11:26Z
   Total Products: 44
 - [ポイント割引対象外 (EasyPoints)](https://shop.motom-jp.com/collections/easy-points--exclusion)
   Updated: 2026-03-02T07:40:03Z
@@ -1407,35 +1421,35 @@
   Updated: 2026-09-11T00:47:05Z
   Total Products: 0
 - [レトロ調](https://shop.motom-jp.com/collections/retro-style): インデストリアルデザイン好きな方におすすめです。レトロ調なデザインの照明器具。
-  Updated: 2026-11-18T07:51:45Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 48
 - [リビング](https://shop.motom-jp.com/collections/living): 部屋の大きさに合わせて、ダウンライトなどと併用してご使用ください。
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 132
+  Updated: 2026-12-01T12:10:23Z
+  Total Products: 146
 - [ダイニング](https://shop.motom-jp.com/collections/ダイニング)
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 105
 - [寝室・ベッドルーム](https://shop.motom-jp.com/collections/bedroom)
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 126
 - [キッチン](https://shop.motom-jp.com/collections/kitchenlight): アイランドキッチンやカウントキッチンにぴったりなペンダントライトをご紹介。
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-12-01T09:58:07Z
   Total Products: 94
 - [玄関・エントランス](https://shop.motom-jp.com/collections/玄関-エントランス)
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-12-01T09:58:07Z
   Total Products: 55
 - [子ども部屋・キッズルーム](https://shop.motom-jp.com/collections/kidsroom)
   Updated: 2026-11-16T12:08:20Z
   Total Products: 67
 - [書斎・ホームオフィス](https://shop.motom-jp.com/collections/書斎-ホームオフィス)
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-30T12:09:14Z
   Total Products: 67
 - [和室](https://shop.motom-jp.com/collections/和室)
-  Updated: 2026-08-24T11:07:59Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 9
 - [洗面所](https://shop.motom-jp.com/collections/洗面所)
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 46
+  Updated: 2026-11-29T12:10:43Z
+  Total Products: 47
 - [スポットライト](https://shop.motom-jp.com/collections/spotlight): 天井にダクトレールが設置されていれば、簡単に設置できるスポットライトと、MotoMオリジナルの小さくて明るい24Vダクトレールシリーズのスポットライト。シンプルでスタイリッシュなデザインと高い照明効果を誇ります。どちらのスポットライトも、品質と機能性にこだわったMotoMならではの製品です。お客様のライティングニーズに合った最適な一品をお選びください。
   Updated: 2026-09-11T00:47:05Z
   Total Products: 13
@@ -1443,7 +1457,7 @@
   Updated: 2026-09-04T06:22:53Z
   Total Products: 3
 - [24Vダクトレールシリーズ](https://shop.motom-jp.com/collections/24vductrailseries): スリムなダクトレールに24Vを給電し、コンパクトな専用器具を取り揃えた「24V ダクトレール」シリーズ。オリジナルのダクトレールは従来品に比べて断面積比約1/2とスリムな設計です。専用のダクトレールにスポットライト・バーライトを選び、専用パーツを組み合わせることで使用できます。 着脱がカンタン！レイアウトも自由自在 空間に合わせてスポットライト(1灯・2灯)・バーライト・接続パーツを組み合わせます。専用のダクトレールにマグネット式のスポットライトやバーライトを簡単に着脱できます。
-  Updated: 2026-09-11T00:47:05Z
+  Updated: 2026-11-26T12:08:22Z
   Total Products: 23
 - [New Item](https://shop.motom-jp.com/collections/new-item): オリンピア照明のオリジナルブランドMotoM(モトム)の新商品です。
   Updated: 2026-11-24T12:07:49Z
@@ -1452,10 +1466,10 @@
   Updated: 2026-11-24T12:07:49Z
   Total Products: 14
 - [おすすめ商品](https://shop.motom-jp.com/collections/newlife)
-  Updated: 2026-11-20T12:08:09Z
-  Total Products: 206
+  Updated: 2026-12-01T09:58:07Z
+  Total Products: 207
 - [シリンダー（Cylinder）シリーズ](https://shop.motom-jp.com/collections/cylinder): シンプルでどんな部屋にも合わせやすおしゃれな円筒(シリンダー)照明シリーズ。
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 11
 - [miior社](https://shop.motom-jp.com/collections/miior): miior社は革新的なミラーライトをデザインしています。女性でも片手で軽々引き出せるミラーライト(ライト付きの鏡)。ミラーを顔のそばに引き寄せることで、より明るくクローズアップして使用できます。革新的なデザインと機能性、モダンさで海外の高級ホテルでも採用されています。
   Updated: 2026-09-11T00:47:06Z
@@ -1467,52 +1481,52 @@
   Updated: 2026-11-11T02:56:35Z
   Total Products: 69
 - [MotoM ONLINE STORE 限定商品](https://shop.motom-jp.com/collections/osusume): MotoMスタッフがおすすめする商品です。
-  Updated: 2026-11-18T07:50:31Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 12
 - [MotoMリーディングライト](https://shop.motom-jp.com/collections/motomreadingright): オリンピア照明株式会社オリジナルブランドMotoM。日本の住環境にあわせたコンパクトな設計とこだわりの機能を詰め込んだラインナップ。
-  Updated: 2026-11-20T12:08:09Z
-  Total Products: 19
+  Updated: 2026-12-01T12:10:23Z
+  Total Products: 57
 - [astro リーディングライト](https://shop.motom-jp.com/collections/astroreadingright): アストロ社は、1997年イギリスでJohn Fearon と James Bassant によって設立された照明メーカーです。アストロ社のリーディングライトは世界中のアグジュアリーホテルで採用されています。
-  Updated: 2026-10-28T11:07:32Z
+  Updated: 2026-11-30T12:09:14Z
   Total Products: 10
 - [前面発光 ミラーライト](https://shop.motom-jp.com/collections/front-emittingmirrorlight): 鏡面にライトが埋め込まれたタイプのミラーライト。丸型・角型、色温度（3000K電球色・4000K白色）、曇り止めヒーター付き・無し、調光タイプ・非調光タイプとバリエーション豊富に取り揃えております。
   Updated: 2026-09-11T00:47:06Z
   Total Products: 15
 - [ラウンド 前面発光 ミラーライト](https://shop.motom-jp.com/collections/round_front-emitting_mirrorlight): 空間を柔らかな雰囲気にするミラーライト前面発光のラウンドタイプ。
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 4
 - [間接発光 ミラーライト](https://shop.motom-jp.com/collections/indirectluminescence_mirrorlight): 鏡の背面からほんのり照らす間接発光のミラーライト(ライト付き鏡)。丸型・角型、色温度（3000K電球色・4000K白色）からお選びください。空間演出として飲食店・ホテルに使用されています。
-  Updated: 2026-11-18T06:00:29Z
-  Total Products: 8
+  Updated: 2026-11-29T08:24:11Z
+  Total Products: 9
 - [スクエア 前面発光 ミラーライト](https://shop.motom-jp.com/collections/squaremirrolight): 鏡面にライトが埋め込まれたタイプのミラーライト。丸型・角型、色温度（3000K電球色・4000K白色）、曇り止めヒーター付き・無し、調光タイプ・非調光タイプとバリエーション豊富に取り揃えております。
   Updated: 2026-09-11T01:14:26Z
   Total Products: 13
 - [ラウンド 間接発光 ミラーライト](https://shop.motom-jp.com/collections/round_indirectluminescence_mirrorlight): 鏡の背面からほんのり照らす間接発光のミラーライトラウンドタイプ。色温度は3000K 電球色または 4000K白色からお選びください。空間演出として飲食店・ホテルに使用されています。
-  Updated: 2026-11-12T12:08:30Z
-  Total Products: 4
+  Updated: 2026-11-29T08:24:11Z
+  Total Products: 5
 - [スクエア 間接発光 ミラーライト](https://shop.motom-jp.com/collections/square_indirectluminescence_mirrorlight): 鏡の背面からほんのり照らす間接発光のミラーライトスクエア(角型)タイプ。3000K 電球色または 4000K白色の色温度からお選びください。空間演出として飲食店・ホテルに使用されています。
   Updated: 2026-11-18T06:00:29Z
   Total Products: 4
 - [拡大鏡](https://shop.motom-jp.com/collections/magnifyingglass)
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 5
 - [ミラーキャビネット](https://shop.motom-jp.com/collections/mirrorcabinet)
   Updated: 2026-11-20T12:08:09Z
   Total Products: 1
 - [MotoM リーディングライト](https://shop.motom-jp.com/collections/motomreadinglight)
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-26T12:08:22Z
   Total Products: 20
 - [アストロリーディングライト](https://shop.motom-jp.com/collections/astro-readinglight): 世界の五つ星ホテルに多数の実績を持つイギリスの「astro(アストロ)社」。MotoMでは電源を日本仕様にしてPSEを取得の上、2019年より販売開始。
-  Updated: 2026-10-28T11:07:32Z
+  Updated: 2026-11-30T12:09:14Z
   Total Products: 10
 - [1灯ペンダントライト](https://shop.motom-jp.com/collections/onelightpendantlight)
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 42
 - [3灯ペンダントライト](https://shop.motom-jp.com/collections/treependantlight)
   Updated: 2026-09-22T11:07:38Z
   Total Products: 5
 - [スフィアブラケットライト](https://shop.motom-jp.com/collections/spherebracketlight): 「スフィア」シリーズの壁付け照明（ブラケットライト）。球体の美しいフォルムから生まれるやわらかな光が、空間をミニマルかつ上質に演出します。ガラスの種類、デザイン、大きさなどバリエーション豊富にご紹介します。
-  Updated: 2026-11-19T12:07:20Z
+  Updated: 2026-11-27T12:08:24Z
   Total Products: 9
 - [その他ブラケットライト](https://shop.motom-jp.com/collections/otherbracketlights)
   Updated: 2026-09-11T00:47:06Z
@@ -1524,13 +1538,13 @@
   Updated: 2026-09-11T00:47:06Z
   Total Products: 5
 - [24V DUCT RAIL SERIES](https://shop.motom-jp.com/collections/24v-duct-rail-series): 超コンパクト でレイアウト自由のスポットライト 「コンパクトなのに十分な明るさがある」とご好評の声 24VダクトレールシリーズのスポットライトGSP001は直径28ミリ、奥行き51ミリと、コンパクトサイズにもかかわらず、白熱灯30W相当の明るさです。また、本製品は専用のダクトレールに装着して使用しますが、そのダクトレールも従来品に比べて断面積比約1/2とスリムな設計です。 着脱がカンタン！レイアウトも自由自在 空間に合わせてスポットライト(1灯・2灯)・バーライト・接続パーツを組み合わせることができます。専用のダクトレールにマグネット式のスポットライトやバーライトを簡単に着脱できます。
-  Updated: 2026-09-11T00:47:06Z
+  Updated: 2026-11-26T12:08:22Z
   Total Products: 20
 - [フロアライト](https://shop.motom-jp.com/collections/floorlight): ソファやデスクの近くに設置するフロアライト。リビングルームや寝室の隅に置くと、空間に深みを与え、おしゃれな雰囲気を演出します。
-  Updated: 2026-10-06T11:08:25Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 21
 - [テーブルライト](https://shop.motom-jp.com/collections/tablelight)
-  Updated: 2026-10-20T11:09:49Z
+  Updated: 2026-11-28T12:11:26Z
   Total Products: 17
 - [その他](https://shop.motom-jp.com/collections/others): オリンピア照明のオリジナルブランドMotoM(モトム)公式オンラインストア。照明器具以外にその他、キッチンタイマー、空気清浄機、玄関や廊下にお花をライトアップして演出するベース照明など、品数豊富に取り揃えております。
 ‎
@@ -1540,38 +1554,38 @@
   Updated: 2026-09-18T06:33:30Z
   Total Products: 6
 - [階段にお勧めのブラケットライト](https://shop.motom-jp.com/collections/bracket-for-stairs): 階段まわりの明りとりに加え、デザインのアクセントにもなるMotoMのブラケットライト。 一般住宅(新築・リフォーム)だけでなく、店舗の改装にもおすすめです。 ※取付けには電気工事士の有資格者による工事が必要です。
-  Updated: 2026-11-19T12:07:20Z
+  Updated: 2026-11-27T12:08:24Z
   Total Products: 23
 - [ダイニングにお勧めのペンダントライト](https://shop.motom-jp.com/collections/pendantlight-for-dining)
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 100
 - [キッチン向けペンダントライト](https://shop.motom-jp.com/collections/pendantlight-for-kitchen)
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 29
 - [トイレ向けペンダントライト](https://shop.motom-jp.com/collections/pendantlight-for-toilet)
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 39
 - [寝室向けペンダントライト](https://shop.motom-jp.com/collections/pendantlight-for-bedroom)
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 100
 - [玄関向けペンダントライト](https://shop.motom-jp.com/collections/pendantlight-for-entrance)
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 37
 - [廊下向けペンダントライト](https://shop.motom-jp.com/collections/pendantlight-for-hallway)
-  Updated: 2026-11-23T12:07:45Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 39
 - [リビング向けブラケットライト](https://shop.motom-jp.com/collections/bracket-for-living)
-  Updated: 2026-11-19T12:07:20Z
-  Total Products: 23
+  Updated: 2026-12-01T08:08:36Z
+  Total Products: 40
 - [廊下向けブラケットライト](https://shop.motom-jp.com/collections/bracket-for-hallway)
-  Updated: 2026-11-19T12:07:20Z
+  Updated: 2026-11-27T12:08:24Z
   Total Products: 23
 - [メイクアップミラー](https://shop.motom-jp.com/collections/mirrorlight-tabletop): ミラーライト(照明付き鏡)とは、鏡の周りに設置するライトや鏡とライトが一体型になった鏡のことです。女優ミラー、ハリウッドライトとも呼ばれています。顔を明るく照らすので、メイクの際に影が気にならないので、作業が捗ります。新築・リフォームの洗面室や玄関に人気の商品です。
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 2
 - [洗面台向け・壁掛けミラーライト（女優ミラー）](https://shop.motom-jp.com/collections/mirrorlight-wallmounted): ミラーライト(照明付き鏡)とは、鏡の周りに設置するライトや鏡とライトが一体型になった鏡のことです。女優ミラー、ハリウッドライトとも呼ばれています。顔を明るく照らすので、メイクの際に影が気にならないので、作業が捗ります。新築・リフォームの洗面室や玄関に人気の商品です。
-  Updated: 2026-11-20T12:08:09Z
-  Total Products: 28
+  Updated: 2026-11-29T08:24:11Z
+  Total Products: 29
 - [GREEN LIGHTING](https://shop.motom-jp.com/collections/green-lighting): GREEN LIGHTING（グリーンライティング）は、バイオフィリックデザインを取り入れた照明器具。自然のやさしさと心地よさを暮らしにもたらします。必要な明かりを確保しながら、植物のそばに木漏れ日のような光を添え、空間に穏やかな雰囲気を演出。光と緑の調和が、日々の生活にさりげない豊かさと癒しを与えます。
   Updated: 2026-09-04T06:22:55Z
   Total Products: 6
@@ -1594,7 +1608,7 @@
   Updated: 2026-09-11T00:47:06Z
   Total Products: 4
 - [キャンペーン](https://shop.motom-jp.com/collections/matomegai)
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 14
 - [特注販売](https://shop.motom-jp.com/collections/特注販売)
   Updated: 2026-09-04T06:22:56Z
@@ -1606,31 +1620,31 @@
   Updated: 2026-11-23T12:07:45Z
   Total Products: 10
 - [リーディングライト](https://shop.motom-jp.com/collections/reading-light): 寝室ベッドのヘッドボードに設置する読書灯。スタイリッシュなフォルムと豊富なカラーバリエーションで様々な寝室、ベッドサイドにマッチします。 リーディングライトの比較表はこちら
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-30T12:09:14Z
   Total Products: 37
 - [磁器ペンダントライト](https://shop.motom-jp.com/collections/porcelain-pendant-light)
   Updated: 2026-11-17T12:07:57Z
   Total Products: 6
 - [新着商品](https://shop.motom-jp.com/collections/new)
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 50
+  Updated: 2026-11-29T12:10:43Z
+  Total Products: 51
 - [LED対応商品](https://shop.motom-jp.com/collections/led): 蛍光灯からLED照明への切り替えはお早めに！詳細はこちらから※経済産業省のホームページへ移動します
-  Updated: 2026-11-24T12:07:49Z
-  Total Products: 553
+  Updated: 2026-12-01T12:10:23Z
+  Total Products: 554
 - [取り付けかんたん](https://shop.motom-jp.com/collections/取り付けかんたん)
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 5
 - [調光・調色できる](https://shop.motom-jp.com/collections/調光-調色できる)
-  Updated: 2026-09-26T11:42:47Z
+  Updated: 2026-12-01T12:10:23Z
   Total Products: 6
 - [ダクトレール対応](https://shop.motom-jp.com/collections/ダクトレール対応)
-  Updated: 2026-11-20T12:08:09Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 5
 - [目にやさしい](https://shop.motom-jp.com/collections/目にやさしい)
   Updated: 2026-10-03T11:09:02Z
   Total Products: 5
 - [コードレスで使える](https://shop.motom-jp.com/collections/コードレスで使える)
-  Updated: 2026-11-24T12:07:49Z
+  Updated: 2026-11-29T12:10:43Z
   Total Products: 4
 - [電球交換ができる](https://shop.motom-jp.com/collections/電球交換ができる)
   Updated: 2026-10-19T11:08:27Z
@@ -1639,8 +1653,8 @@
   Updated: 2026-11-04T12:07:51Z
   Total Products: 5
 - [間接光を楽しむ](https://shop.motom-jp.com/collections/間接光を楽しむ)
-  Updated: 2026-11-18T06:00:29Z
-  Total Products: 5
+  Updated: 2026-11-29T08:22:16Z
+  Total Products: 6
 
 ## Blogs
 
@@ -1812,7 +1826,7 @@
     Updated: 2026-11-24T14:41:48Z
     Author: 株式会社Wedia
   - [おしゃれに決まるスリムタイプのスタンドライトの魅力｜種類やおすすめ設置場所も紹介](https://shop.motom-jp.com/blogs/article/slim-floor-lamp)
-    Updated: 2026-09-14T09:32:14Z
+    Updated: 2026-12-01T12:25:14Z
     Author: 株式会社Wedia
   - [アイアン素材のシーリングライトのおしゃれな実例｜テイストや選ぶ際のポイントも解説](https://shop.motom-jp.com/blogs/article/ceiling-light-iron)
     Updated: 2026-07-30T00:52:05Z
@@ -2216,22 +2230,22 @@
     Updated: 2026-07-23T01:50:08Z
     Author: Wedia入稿用
   - [LED調光ライトとは？種類やメリット、調色機能との違い、選び方を解説](https://shop.motom-jp.com/blogs/article/led-dimmable-light)
-    Updated: 2026-11-24T14:42:03Z
+    Updated: 2026-11-25T03:25:01Z
     Author: Wedia入稿用
   - [ホテルライクでナチュラルな空間とは？実例やインテリアに合う色味、明るさ、素材の選び方を解説](https://shop.motom-jp.com/blogs/article/hotel-style-natural)
-    Updated: 2026-07-21T13:45:06Z
+    Updated: 2026-12-01T12:54:09Z
     Author: Wedia入稿用
   - [LEDフロアライトとは？メリットや選び方、インテリアに活用するコツを解説](https://shop.motom-jp.com/blogs/article/led-floor-light)
     Updated: 2026-07-17T00:06:10Z
     Author: Wedia入稿用
   - [6畳の寝室をホテルライクにする方法｜照明を活かしたインテリア実例やレイアウトのコツを解説](https://shop.motom-jp.com/blogs/article/hotel-style-bedroom)
-    Updated: 2026-10-16T07:26:21Z
+    Updated: 2026-12-01T09:38:50Z
     Author: Wedia入稿用
   - [洗面所ライトの選び方｜明るさや設置場所、失敗しないポイントを解説](https://shop.motom-jp.com/blogs/article/washroom-lights)
-    Updated: 2026-10-06T03:59:34Z
+    Updated: 2026-12-01T09:33:53Z
     Author: 株式会社Wedia
   - [バスルームをホテルライクに整えるには？照明の選び方やリフォーム事例を紹介](https://shop.motom-jp.com/blogs/article/hotel-style-bathroom)
-    Updated: 2026-10-16T06:30:14Z
+    Updated: 2026-12-01T12:04:16Z
     Author: Wedia入稿用
   - [LEDウォールランプとは？ブラケットライトとの違いや種類、選び方、インテリアコーディネート例を解説](https://shop.motom-jp.com/blogs/article/led-wall-lamp)
     Updated: 2026-11-24T14:44:00Z
@@ -2243,10 +2257,10 @@
     Updated: 2026-06-23T05:41:27Z
     Author: Wedia入稿用
   - [洗面所ライトのおすすめの選び方は？明るさや設置場所の確認ポイント](https://shop.motom-jp.com/blogs/article/vanity-light-best)
-    Updated: 2026-10-06T04:11:06Z
+    Updated: 2026-12-01T09:35:25Z
     Author: Wedia入稿用
   - [ベッドライトでホテルのような寝室にするには？選び方や設置場所を解説](https://shop.motom-jp.com/blogs/article/bedside-light-hotel)
-    Updated: 2026-10-06T04:15:02Z
+    Updated: 2026-12-01T12:31:46Z
     Author: Wedia入稿用
   - [ワークスペースの照明はどのように選ぶ？書斎やWeb会議に適した照明計画や実例を紹介](https://shop.motom-jp.com/blogs/article/workspace-lighting): <p>在宅ワークや書斎づくりでは、デスクやチェアに注目しがちですが、作業効率や空間の<strong style="color: #b72e26;">快適性</strong>を左右するうえで重要なのがワークスペースの照明です。</p>
 <p>照明は手元の明るさを確保するだけでなく、集中しやすさや目の疲れ、さらにWeb会議での見え方にも影響します。</p>
@@ -2255,10 +2269,10 @@
     Updated: 2026-09-15T01:36:24Z
     Author: Wedia入稿用
   - [寝ながら使える読書ライトとは？テイストごとの特徴やおしゃれな選び方も解説](https://shop.motom-jp.com/blogs/article/reading-light-bed)
-    Updated: 2026-10-16T04:27:20Z
+    Updated: 2026-12-01T12:03:07Z
     Author: Wedia入稿用
   - [ベッドでの読書が快適になるライトとは？読書灯の選び方と使い方のコツを解説](https://shop.motom-jp.com/blogs/article/bed-readinglight)
-    Updated: 2026-11-24T14:42:06Z
+    Updated: 2026-11-25T03:36:07Z
     Author: Wedia入稿用
   - [洗面所をホテルライクにするには？洗面台と照明、収納のポイントを解説](https://shop.motom-jp.com/blogs/article/bathroom-hotel-style)
     Updated: 2026-07-23T02:42:24Z
@@ -2276,13 +2290,13 @@
     Updated: 2026-10-06T02:57:28Z
     Author: Wedia入稿用
   - [照明にポータブルを活用する魅力は？種類や使用シーン、選び方を解説](https://shop.motom-jp.com/blogs/article/lighting-portable)
-    Updated: 2026-11-24T14:41:50Z
+    Updated: 2026-11-25T07:25:22Z
     Author: Wedia入稿用
   - [リビングを照明でモダンに演出するには？種類や選び方のポイント、コーディネート例を解説](https://shop.motom-jp.com/blogs/article/living-room-lighting-modern)
     Updated: 2026-09-15T01:03:33Z
     Author: Wedia入稿用
   - [寝室で読書するときのスタンドライトの選び方｜読書灯の明るさとベッド横で使う際のポイント](https://shop.motom-jp.com/blogs/article/floor-lamp-bedroom-reading)
-    Updated: 2026-11-24T14:42:13Z
+    Updated: 2026-11-25T03:25:08Z
     Author: Wedia入稿用
   - [寝室で読書するときのライトはどう選ぶ？ベッドで使う読書灯の種類と眩しさ対策を解説](https://shop.motom-jp.com/blogs/article/light-bedroom-reading)
     Updated: 2026-11-24T14:42:13Z
@@ -2311,7 +2325,7 @@
 <p>しかし、デスクライトや間接照明との<strong style="color: #b72e26;">違い</strong>がわかりにくく、どのタイプを選べばよいのか悩む方も少なくありません。</p>
 <p>特に工務店や設計士にとってはデザイン性だけでなく、施工性や提案しやすさ、採用後の扱いやすさも重要な判断基準になります。</p>
 <p>この記事では、リーディングライトの種類ごとの特徴や設置時の注意点までを解説し、用途や現場条件に合った照明選びにつなげます。</p>
-    Updated: 2026-11-24T14:42:05Z
+    Updated: 2026-11-25T03:25:02Z
     Author: Wedia入稿用
   - [寝室をおしゃれに見せるライトは？照明の種類と明るさのポイント](https://shop.motom-jp.com/blogs/article/bedroom-lights-stylish)
     Updated: 2026-10-07T01:23:38Z
@@ -2335,10 +2349,10 @@
     Updated: 2026-10-05T01:46:43Z
     Author: Wedia入稿用
   - [寝室のベッドライトはどう選ぶ？おすすめの種類や置き方を解説](https://shop.motom-jp.com/blogs/article/bedroom-bed-lights)
-    Updated: 2026-11-24T14:42:08Z
+    Updated: 2026-11-25T03:25:05Z
     Author: 株式会社Wedia
   - [寝室に使うライトの色とは？種類や快適な選び方、おしゃれな寝室の作り方まで解説](https://shop.motom-jp.com/blogs/article/bedroom-light-color)
-    Updated: 2026-11-24T14:42:11Z
+    Updated: 2026-11-25T03:25:08Z
     Author: Wedia入稿用
   - [北欧調の寝室ライトの選び方｜シーリングライトや間接照明でつくるおしゃれな空間](https://shop.motom-jp.com/blogs/article/bedroom-light-nordic)
     Updated: 2026-10-06T02:40:23Z
@@ -2353,16 +2367,16 @@
     Updated: 2026-11-24T14:42:09Z
     Author: 株式会社Wedia
   - [洗面所ライトをおしゃれに選ぶには？明るさや設置場所の確認ポイントを解説](https://shop.motom-jp.com/blogs/article/washroom-lights-stylish)
-    Updated: 2026-10-16T04:37:53Z
+    Updated: 2026-12-01T09:34:27Z
     Author: 株式会社Wedia
   - [ローラアシュレイの家具の特徴とは？英国調インテリアの選び方を解説](https://shop.motom-jp.com/blogs/article/laura-ashley-furniture)
     Updated: 2026-10-26T04:39:38Z
     Author: Wedia入稿用
   - [クリスタルシャンデリアの選び方とは？種類やリビングに合うサイズを解説](https://shop.motom-jp.com/blogs/article/crystal-chandelier)
-    Updated: 2026-10-28T05:49:37Z
+    Updated: 2026-12-01T09:34:57Z
     Author: Wedia入稿用
   - [ホテルのシャンデリアの種類とは？自宅で叶える演出と選び方を解説](https://shop.motom-jp.com/blogs/article/hotel-chandelier)
-    Updated: 2026-10-28T06:05:01Z
+    Updated: 2026-12-01T09:37:36Z
     Author: Wedia入稿用
   - [化粧の仕上がりは照明に左右される！コスメと照明の関係について](https://shop.motom-jp.com/blogs/article/kesyou)
     Updated: 2026-07-21T08:58:52Z
@@ -2414,15 +2428,7 @@
 - [company-register](https://shop.motom-jp.com/pages/company-register)
   Updated: 2025-06-03T10:08:27Z
 - [コラム一覧](https://shop.motom-jp.com/pages/colimn): .containeritemsyoukai { display: block; } .itemsyoukai{ width:100%; margin-bottom:15px; } .itemsyoukai h2{ font-size:1.5em; } .itemsyoukair{ width:...
-  Updated: 2026-07-23T04:58:34Z
-- [【2025年度版】照明の配線は意外に簡単！天井付けの照明器具の基本](https://shop.motom-jp.com/pages/haisen): .containeritemsyoukai { display: block; } .itemsyoukai{ width:100%; } .itemsyoukair{ width:100%; } .columnheadimg img{ width:100%; margin:0 auto; t...
-  Updated: 2025-08-28T05:03:25Z
-- [ダウンライトの交換は自分でできる？ダウンライト交換時の注意点は？](https://shop.motom-jp.com/pages/downlight): .containeritemsyoukai { display: block; } .itemsyoukai{ width:100%; } .itemsyoukair{ width:100%; } .columnheadimg img{ width:100%; margin:0 auto; t...
-  Updated: 2025-08-28T12:33:27Z
-- [【2025年度版】照明器具が直付けの場合の交換方法は？自分でできる？](https://shop.motom-jp.com/pages/jikaduke): .containeritemsyoukai { display: block; } .itemsyoukai{ width:100%; } .itemsyoukair{ width:100%; } .columnheadimg img{ width:100%; margin:0 auto; t...
-  Updated: 2025-08-28T12:46:26Z
-- [【2025年度版】引っ掛けシーリングは自分で取り付けることができるの？](https://shop.motom-jp.com/pages/hikkake): .containeritemsyoukai { display: block; } .itemsyoukai{ width:100%; } .itemsyoukair{ width:100%; } .columnheadimg img{ width:100%; margin:0 auto; t...
-  Updated: 2025-08-28T13:02:15Z
+  Updated: 2026-11-26T05:18:34Z
 - [プライバシーの選択](https://shop.motom-jp.com/pages/data-sharing-opt-out): 当社のプライバシーポリシーに記載されているように、当社は、Cookieや類似のテクノロジーを通じて、当社および当社のウェブサイトとのやり取りから個人情報を収集します。当社は、この個人情報を広告パートナーを含む第三者と共有する場合もあります。これは、お客様の興味に関連性の高い他のウェブサイトで広...
   Updated: 2026-01-24T12:17:08Z
 - [インドアグリーン × 照明の新しい試み　ー GREEN LIGHTING](https://shop.motom-jp.com/pages/greenlighting): /* 全体のレイアウト設定 */ .sphere_main { padding-left: 80px; padding-right: 80px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helve...
