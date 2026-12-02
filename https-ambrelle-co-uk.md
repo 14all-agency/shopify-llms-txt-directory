@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T16:15:17Z
 - Contact Email: mullenedelman@gmail.com
-- Updated At: 2026-11-24T13:50:41.302Z
+- Updated At: 2026-12-02T01:20:17.969Z
 
 ## Products
 
@@ -3390,28 +3390,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_6_Credenza-Chair-Vignette_942_Site-crop_2_Lifestyle_efca9fa8-b176-4a4e-9e7f-4fc0a79ee9dd.jpg?v=1795070753
   Price: $37.99 USD
-- [Coratte Rattan Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/coratte-rattan-and-wicker-table-lamp): Rattan table lamp in black and white finishes for bedrooms and living rooms. Shop the Coratte Rattan and Wicker Table Lamp with free US shipping.
-  Updated: 2026-11-21T18:50:29Z
-  Vendor: Ambrelle
-  Product Type: Table Lamps
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LampVignettes_3908-SITECROP.jpg?v=1795070754
-  - [Black](https://ambrelle.co.uk/products/coratte-rattan-and-wicker-table-lamp?variant=68112451698961)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/YarrowTableLamp-black-small_A0655696-1659.jpg?v=1795070754
-    Price: $14.99 USD
-  - [White](https://ambrelle.co.uk/products/coratte-rattan-and-wicker-table-lamp?variant=68112451731729)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/YarrowTableLamp-white-large_A0655697-88.jpg?v=1795070754
-    Price: $25.99 USD
-- [Salril Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/salril-double-brass-wall-sconce): Brass wall sconce in natural finish for hallways and bedrooms. Shop the Salril Double Brass Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:46:02Z
-  Vendor: Ambrelle
-  Product Type: Wall Sconces
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/H650102-AGB.jpg?v=1795070755
-  Price: $44.99 USD
-[List Continued](https://ambrelle.co.uk/a/llms-agent/llms.txt?shop=bv7fev-r8.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyOTk3Mzk3MzI2NSwibGFzdF92YWx1ZSI6IjE1NTI5OTczOTczMjY1In0%3D)
+[List Continued](https://ambrelle.co.uk/a/llms-agent/llms.txt?shop=bv7fev-r8.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyOTk3Mzc0Mzg4OSwibGFzdF92YWx1ZSI6IjE1NTI5OTczNzQzODg5In0%3D)
 
 ## Collections
 
@@ -3431,7 +3410,7 @@
   Updated: 2026-11-19T07:20:26Z
   Total Products: 120
 - [Table Lamps](https://ambrelle.co.uk/collections/table-lamps)
-  Updated: 2026-11-19T07:20:59Z
+  Updated: 2026-11-27T12:48:46Z
   Total Products: 334
 - [Floor Lamps](https://ambrelle.co.uk/collections/floor-lamps)
   Updated: 2026-11-19T07:19:32Z
@@ -3446,13 +3425,13 @@
   Updated: 2026-11-19T07:26:48Z
   Total Products: 453
 - [Bed Room](https://ambrelle.co.uk/collections/bed-room)
-  Updated: 2026-11-19T07:28:42Z
+  Updated: 2026-11-27T12:48:46Z
   Total Products: 1002
 - [Living Room](https://ambrelle.co.uk/collections/living-room)
-  Updated: 2026-11-19T07:30:08Z
+  Updated: 2026-11-27T12:48:46Z
   Total Products: 1099
 - [Brass](https://ambrelle.co.uk/collections/brass)
-  Updated: 2026-11-19T07:31:00Z
+  Updated: 2026-11-27T12:48:46Z
   Total Products: 712
 - [Black](https://ambrelle.co.uk/collections/black)
   Updated: 2026-11-19T07:31:48Z
@@ -3484,6 +3463,15 @@
     Author: Ambrelle
   - [Maximize Your Space: The Ultimate Chandelier Size Guide and Secrets to Hanging Brass Pendant and Flush Mount Ceiling Lights in Your Dining Room](https://ambrelle.co.uk/blogs/news/maximize-your-space-the-ultimate-chandelier-size-guide-and-secrets-to-hanging-brass-pendant-and-flush-mount-ceiling-lights-in-your-dining-room): Maximize Your Space: The Ultimate Chandelier Size Guide and Secrets to Hanging Brass Pendant and Flush Mount Ceiling Lights in Your Dining Room
     Updated: 2026-11-24T10:02:06Z
+    Author: Ambrelle
+  - [Mastering Home Lighting: Chandelier Size Guide & Tips for Hanging Brass Pendant Lights and Wall Sconces in Your Bedroom Dining Room](https://ambrelle.co.uk/blogs/news/mastering-home-lighting-chandelier-size-guide-tips-for-hanging-brass-pendant-lights-and-wall-sconces-in-your-bedroom-dining-room): Mastering Home Lighting: Chandelier Size Guide & Tips for Hanging Brass Pendant Lights and Wall Sconces in Your Bedroom Dining Room
+    Updated: 2026-11-25T10:02:45Z
+    Author: Ambrelle
+  - [Mastering Home Ambience: How High to Hang Pendant Lights in Your Dining Room with Ambrelle G25 LED Filament Bulbs](https://ambrelle.co.uk/blogs/news/mastering-home-ambience-how-high-to-hang-pendant-lights-in-your-dining-room-with-ambrelle-g25-led-filament-bulbs): Mastering Home Ambience: How High to Hang Pendant Lights in Your Dining Room with Ambrelle G25 LED Filament Bulbs
+    Updated: 2026-11-30T10:00:25Z
+    Author: Ambrelle
+  - [Enhance Your Dining Experience: How High to Hang the Ambrelle Yartal Pendant Light with a Comprehensive Chandelier Size Guide for Bedrooms](https://ambrelle.co.uk/blogs/news/enhance-your-dining-experience-how-high-to-hang-the-ambrelle-yartal-pendant-light-with-a-comprehensive-chandelier-size-guide-for-bedrooms): Enhance Your Dining Experience: How High to Hang the Ambrelle Yartal Pendant Light with a Comprehensive Chandelier Size Guide for Bedrooms
+    Updated: 2026-12-01T10:01:54Z
     Author: Ambrelle
 
 ## Store Pages
