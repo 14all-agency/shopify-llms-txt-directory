@@ -6,17 +6,17 @@
 - Timezone: America/New_York
 - Created At: 2025-09-22T21:55:26Z
 - Contact Email: Info@nestncuddle.com
-- Updated At: 2026-11-25T01:18:33.697Z
+- Updated At: 2026-12-02T01:20:18.101Z
 
 ## Products
 
 - [Premium Postpartum Recovery Essentials Kit (20-Piece) | Hospital Bag Essentials for New Moms](https://nestncuddle.com/products/postpartum-recovery-care-kit): All-in-one postpartum care kit with peri bottle, witch hazel foam, ice pads & recovery underwear. Hospital-to-home healing essentials for new mothers.
-  Updated: 2026-11-24T12:15:22Z
+  Updated: 2026-11-29T16:24:54Z
   Vendor: Nest&Cuddle
   Product Type: recovery kit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/nest-cuddle-kit-lifestyle-a3d5b772.png?v=1794105839
-  Price: $119.99 CAD
+  Price: $109.99 CAD
 - [Disposable Postpartum Underwear (5-Pack) | High-Waist Recovery Underwear](https://nestncuddle.com/products/disposable-postpartum-underwears): Ultra-soft, breathable disposable postpartum underwear with high-waist fit. Securely holds pads. Perfect for hospital & home recovery.
   Updated: 2026-11-23T10:06:13Z
   Vendor: Nest&Cuddle
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/rn-image_picker_lib_temp_a5fdce74-5188-4320-930c-bea5b76c6d3c.png?v=1773052889
   Price: $14.99 CAD
 - [Labour & Delivery Hospital Gown | Nursing & Postpartum Robe with Easy-Snap Access](https://nestncuddle.com/products/maternity-clothes): Experience labor, delivery, and postpartum recovery in ultra-soft comfort and complete dignity with the Nest & Cuddle Labor and Delivery Hospital Gown—thoughtfully engineered for expecting and nursing mothers. Standard hospital-issue gowns are scratchy, oversized, and leave your back exposed when you walk the maternity ward halls. The Nest & Cuddle Maternity Labor & Delivery Gown is a hospital bag essential that gives you the  functionality doctors and nurses need, paired with the modest coverage, softness, and effortless nursing access you deserve. One Size Fits All — Designed with stretchy, flexible fabric to comfortably fit all body types throughout pregnancy and postpartum recovery. Why Moms Pack the Nest & Cuddle Delivery Gown Full Back Coverage & Modesty: Walk the labor ward halls with confidence. Secure rear snaps eliminate awkward gaps while still allowing quick, unobstructed access for epidural placement and fetal monitoring. Effortless Skin-to-Skin & Nursing Access: Dual shoulder snaps fold down in seconds for immediate golden-hour skin-to-skin bonding and comfortable breastfeeding without removing your gown. Doctor & Doula  Functionality: Easy-snap openings along the shoulders and back make IV checks, blood pressure cuffs, and  exams seamless during active labor and recovery. Ultra-Soft, Tagless & Breathable Fabric: Crafted with gentle, stretchy, tagless material that never irritates sensitive pregnancy or fourth-trimester skin. From Labor Room to Postpartum Loungewear: Stylish and comfortable enough to wear during your entire hospital stay and throughout your first weeks of recovery and late-night feedings at home. Key Features at a Glance Shoulder Snaps on Both Sides: Quick one-handed access for breastfeeding, pumping, and immediate newborn skin-to-skin contact. Full-Length Rear Snap Closure: Keeps you completely covered while standing or walking, with easy access for epidurals and spinal blocks. Tagless Neckline: Zero scratchy tags or rough seams for uninterrupted comfort during labor and sleep. Machine Washable & Durable: Easy-care fabric built to last from third-trimester maternity wear through fourth-trimester nursing. Frequently Asked Questions Are you allowed to wear your own gown during labor and delivery?Yes! Most hospitals and birthing centers welcome your own labor and delivery gown as long as it provides easy snap access for fetal monitors, IV lines, and epidurals—all of which are built right into the Nest & Cuddle gown. Does this gown work for both vaginal deliveries and C-sections?Absolutely. The soft, stretchy fit and full snap access make it ideal for active labor, postpartum recovery, and gentle comfort around sensitive C-section incisions after surgery. What size should I order?The Nest & Cuddle Hospital Gown is one size fits all. The stretchy, flexible fabric is designed to comfortably accommodate all body types during pregnancy and postpartum.
-  Updated: 2026-11-23T12:18:01Z
+  Updated: 2026-11-25T14:01:40Z
   Vendor: Nest&Cuddle
   Product Type: maternity gown
   Availability: Available
@@ -60,30 +60,30 @@
   Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/rn-image_picker_lib_temp_e9fa84de-43a9-49db-997c-31decb25248e.png?v=1774663093
   Price: $24.99 CAD
 - [Nest&Cuddle Premium C-Section Recovery Kit (21 piece)|Postpartum Cesarean Hospital Bag Essentials with Belly Band, Silicone Scar Sheets & Skip Shower Wipes](https://nestncuddle.com/products/c-section-recovery-essentials-kit): Prepare for your postpartum days with Nest&Cuddle’s C-section Recovery Essentials Kit. A thoughtful addition to your hospital bag and care routine at home.
-  Updated: 2026-11-24T00:07:25Z
+  Updated: 2026-11-29T16:24:45Z
   Vendor: Nest&Cuddle
   Product Type: recovery kit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/23628.png?v=1795260813
   Price: $84.99 CAD
 - [Premium Postpartum Recovery Care Kit (19-Piece) | Hospital Bag Essentials for New Moms](https://nestncuddle.com/products/19pc-postpartum-and-delivery-care-kit): Prepare for baby with Nest&Cuddle’s 19-piece postpartum care kit, featuring a peri bottle, cold pads, briefs and more for your hospital bag and home.
-  Updated: 2026-11-24T12:13:42Z
+  Updated: 2026-11-29T16:24:35Z
   Vendor: Nest&Cuddle
   Product Type: recovery kit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/22999_44deda4f-e9be-482d-9030-d0be08f79a61.png?v=1795022587
-  Price: $94.99 CAD
+  Price: $89.99 CAD
 
 ## Collections
 
 - [Featured products](https://nestncuddle.com/collections/frontpage): Discover Nest & Cuddle postpartum and C-section recovery kits. Thoughtfully curated with cooling liners, hospital gowns, and peri care for complete comfort.
-  Updated: 2026-11-22T02:50:27Z
+  Updated: 2026-11-29T12:21:18Z
   Total Products: 8
 - [New! Shopify performance sharing is now turned on](https://nestncuddle.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-21T18:03:12Z
+  Updated: 2026-11-29T12:21:18Z
   Total Products: 11
 - [Recovery Kits](https://nestncuddle.com/collections/recovery-kits)
-  Updated: 2026-11-21T18:03:12Z
+  Updated: 2026-11-29T12:21:18Z
   Total Products: 3
 
 ## Blogs
@@ -127,6 +127,15 @@
     Author: Nest&Cuddle
   - [How to Make Feeding Time More Comfortable, and What Helps](https://nestncuddle.com/blogs/news/how-to-make-feeding-time-more-comfortable-and-what-helps): How to Make Feeding Time More Comfortable, and What Helps
     Updated: 2026-11-24T13:05:09Z
+    Author: Nest&Cuddle
+  - [Self-Care Ideas for New Mothers on Days When You Have Five Minutes](https://nestncuddle.com/blogs/news/self-care-ideas-for-new-mothers-on-days-when-you-have-five-minutes): Self-Care Ideas for New Mothers on Days When You Have Five Minutes
+    Updated: 2026-11-26T13:10:04Z
+    Author: Nest&Cuddle
+  - [What to Put in a Postpartum Kit, and Why Each Item Matters](https://nestncuddle.com/blogs/news/what-to-put-in-a-postpartum-kit-and-why-each-item-matters): What to Put in a Postpartum Kit, and Why Each Item Matters
+    Updated: 2026-11-28T13:05:09Z
+    Author: Nest&Cuddle
+  - [A Baby-Shower Gift Guide for Friends Who Want to Help a New Mom](https://nestncuddle.com/blogs/news/a-baby-shower-gift-guide-for-friends-who-want-to-help-a-new-mom): A Baby-Shower Gift Guide for Friends Who Want to Help a New Mom
+    Updated: 2026-12-01T13:00:18Z
     Author: Nest&Cuddle
 
 ## Store Pages
