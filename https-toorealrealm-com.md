@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-10-19T22:36:24Z
 - Contact Email: contact@toorealent.com
-- Updated At: 2026-11-24T01:15:01.586Z
+- Updated At: 2026-12-02T01:31:21.263Z
 
 ## Products
 
@@ -347,7 +347,7 @@
   Image: https://cdn.shopify.com/s/files/1/0816/9537/5592/files/0e621510-19dc-4918-8426-846e5493b39f.jpg?v=1794160974
   Price: $20.78 USD
 - [Makeup Brush](https://toorealrealm.com/products/makeup-brush-2)
-  Updated: 2026-11-23T09:26:37Z
+  Updated: 2026-11-25T09:28:04Z
   Vendor: My Store
   Product Type: 0
   Availability: Available
