@@ -9,7 +9,7 @@
 - Created At: 2025-12-15T18:58:27Z
 - Contact Email: online@tamos.ro
 - Contact Phone: +40745171717
-- Updated At: 2026-11-25T01:17:45.173Z
+- Updated At: 2026-12-02T01:44:21.466Z
 
 ## Products
 
@@ -20,13 +20,13 @@
 - [Privacy Policy](https://www.tamos.ro/policies/privacy-policy)
   Updated: 2026-06-29T09:33:23Z
 - [Shipping Policy](https://www.tamos.ro/policies/shipping-policy)
-  Updated: 2026-07-03T12:46:36Z
+  Updated: 2026-12-01T10:02:17Z
 - [Refund Policy](https://www.tamos.ro/policies/refund-policy)
-  Updated: 2026-07-03T12:45:26Z
+  Updated: 2026-11-30T09:49:25Z
 - [Terms of Service](https://www.tamos.ro/policies/terms-of-service)
-  Updated: 2026-06-29T09:32:52Z
+  Updated: 2026-11-30T09:58:51Z
 - [Contact Information](https://www.tamos.ro/policies/contact-information)
-  Updated: 2026-11-24T10:35:02Z
+  Updated: 2026-11-30T10:16:09Z
 
 ## Optional
 
