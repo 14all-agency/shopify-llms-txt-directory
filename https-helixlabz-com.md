@@ -6,26 +6,26 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-09-05T17:17:19Z
 - Contact Email: infohelixlabz@gmail.com
-- Updated At: 2026-11-26T00:16:52.482Z
+- Updated At: 2026-12-03T00:17:34.043Z
 
 ## Products
 
 - [Helix Labz Steel Shaker Bottle (Black)- 700ml](https://helixlabz.com/products/steel-shaker): Discover the Helix Labz 700ml Steel Shaker Bottle in black, perfect for workouts and hydration on-the-go. Durable and stylish design!
-  Updated: 2026-10-09T19:27:07Z
+  Updated: 2026-11-29T04:13:05Z
   Vendor: Helix Labz
   Product Type: shaker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/WhatsApp_Image_2025-02-26_at_5.52.16_PM.jpg?v=1740573220
   Price: ₹599.00 INR
 - [Helix Labz Gym Bag (Black)](https://helixlabz.com/products/helix-labz-gym-bag-black): Helix Labz Duffel Bag is sleek, durable, and designed to keep you organized—whether heading to the gym or off on a weekend getaway! 🔹 Versatile Gym and Travel Bag—Your perfect companion for workouts, travel, or daily commutes! With multiple compartments, it keeps all your essentials neatly stored and easily accessible. 🔹 Durable & Reliable – Crafted with strong stitching and sturdy zippers, ensuring long-lasting performance. 🔹 Ventilated Shoe Compartment – Keep your shoes separate from your clean clothes with a breathable shoe compartment—no more unwanted odors! 🔹 Comfortable & Adjustable Strap – Designed for a secure grip and easy carrying, even when packed with heavy gear. Stay organized and travel with ease with the *Helix Labz Duffel Bag! 💪🎒
-  Updated: 2026-11-08T15:59:45Z
+  Updated: 2026-11-29T05:21:26Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/WhatsApp_Image_2025-02-26_at_5.55.59_PM.jpg?v=1740573247
   Price: ₹799.00 INR
 - [Helix Labz Gym T-Shirt](https://helixlabz.com/products/helix-labz-gym-t-shirt): Helix Labz Gym T-Shirt Unisex T shirt for gym goer Made in India 60/40 cotton/recycled polyester. Wide, open round neck, Free arms, and deltoids Flat seams for maximum comfort Logos: Chest / Back With its wide, open neck and arms, the Classic T-shirt for both men and women allows total freedom in your athletic movements, as well as a feeling of lightness. A T-shirt that complements any body shape and will highlight everyone's muscles. Made from 60/40 cotton or recycled polyester, it is perfectly suited for all indoor sports: CrossFit, bodybuilding, fitness, boxing, basketball, etc. Instruction: Classic machine wash Care label instructions Ultra-fast air drying
-  Updated: 2026-10-18T21:03:15Z
+  Updated: 2026-11-29T07:53:58Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
@@ -40,14 +40,14 @@
     Availability: Available
     Price: ₹699.00 INR
 - [Helix Labz High Protein Oats – Dark Chocolate | 750g](https://helixlabz.com/products/helix-labz-high-protein-oats-dark-chocolate-750gm): Shop Helix High Protein Oats – 750g Dark Chocolate flavor with 23g protein per serving. Gluten-free, fiber-rich, and enriched with jaggery & superfoods. Quick, tasty, and nutritious.
-  Updated: 2026-11-25T08:34:52Z
+  Updated: 2026-12-02T05:54:04Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/oats-main2.png?v=1782210015
   Price: ₹599.00 INR
 - [Helix Labz Protein Bar Combo – 20g Protein, Chocolate & Berry Punch | 6 Pack](https://helixlabz.com/products/helix-labz-high-quality-protein-bar-20g-protein): Buy Helix Labz Protein Bars Combo – Chocolate & Berry Punch flavors  (Pack of 6). Each bar offers 20g protein, high fiber, low sugar. Grab your now!
-  Updated: 2026-11-14T17:57:16Z
+  Updated: 2026-12-01T15:14:47Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
@@ -72,18 +72,18 @@
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/strawberry-bar2.png?v=1781505386
     Price: ₹349.00 INR
 - [Kraken Pre Workout](https://helixlabz.com/products/helix-labz-kraken-pre-workout): Boost your workout performance with Helix Labz Kraken Pre-Workout. Packed with powerful ingredients for increased energy, focus, and endurance, Kraken helps you crush your fitness goals.
-  Updated: 2026-11-25T21:00:10Z
+  Updated: 2026-12-02T19:57:10Z
   Vendor: Helix Labz
   Product Type: Powder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/fruits-fury-white-kraken_6d468af0-f9bc-42ec-881c-f9aecbdb095e.jpg?v=1782907258
-  - [Berry Storm / 30](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=52675699704101)
+  - [Fruits Fury / 30](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=52675699671333)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/30-serving-berrystorm_abf8e5f8-5fab-4e38-89a3-0a24a5a7d411.png?v=1782907729
+    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/30-serving.fruits-fury.png?v=1782907609
     Price: ₹999.00 INR
-  - [Berry Storm / 60](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=51354048594213)
+  - [Fruits Fury / 60](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=51354048561445)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/kraken-white-berry-storm_07f2718c-1a84-4690-96d4-668046f2aac9.jpg?v=1782907259
+    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/fruits-fury-white-kraken_6d468af0-f9bc-42ec-881c-f9aecbdb095e.jpg?v=1782907258
     Price: ₹1,599.00 INR
   - [Orange Rush / 30](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=52675699736869)
     Availability: Available
@@ -93,14 +93,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/kraken-orange-white_13c4687c-1a68-46ab-8277-e4cd804ed188.jpg?v=1782907259
     Price: ₹1,599.00 INR
-  - [Fruits Fury / 30](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=52675699671333)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/30-serving.fruits-fury.png?v=1782907609
-    Price: ₹999.00 INR
-  - [Fruits Fury / 60](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=51354048561445)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/fruits-fury-white-kraken_6d468af0-f9bc-42ec-881c-f9aecbdb095e.jpg?v=1782907258
-    Price: ₹1,599.00 INR
   - [Mango / 30](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=52675699769637)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/30-serving-mango.png?v=1782907667
@@ -108,6 +100,14 @@
   - [Mango / 60](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=52336048636197)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/krakin-white-mango_7628de7d-b59b-4095-86f8-fd0fc76ec364.jpg?v=1782907259
+    Price: ₹1,599.00 INR
+  - [Berry Storm / 30](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=52675699704101)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/30-serving-berrystorm_abf8e5f8-5fab-4e38-89a3-0a24a5a7d411.png?v=1782907729
+    Price: ₹999.00 INR
+  - [Berry Storm / 60](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=51354048594213)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/kraken-white-berry-storm_07f2718c-1a84-4690-96d4-668046f2aac9.jpg?v=1782907259
     Price: ₹1,599.00 INR
   - [Watermelon Blast / 30](https://helixlabz.com/products/helix-labz-kraken-pre-workout?variant=54277316968741)
     Availability: Available
@@ -118,7 +118,7 @@
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/WhatsApp_Image_2026-09-30_at_11.34.56_AM_1.jpg?v=1793171314
     Price: ₹1,599.00 INR
 - [Active Whey Protein | Informed Sport  - 900Gm (2Lbs), 25 Servings](https://helixlabz.com/products/helixlabz-active-whey-protein-informed-sport--900gm): HelixLabz Active Whey Protein delivers premium muscle-building nutrition in every scoop. This Informed Sport  formula ensures you're getting a clean, tested product free from banned substances—perfect for serious athletes and fitness enthusiasts. With 25 servings per 900g pack, you get consistent quality to support your training goals. Each serving provides the protein your body needs to recover stronger and build lean muscle mass. Whether you're hitting the gym or recovering post-workout, Active Whey Protein is your reliable partner in achieving peak performance.
-  Updated: 2026-11-23T17:14:56Z
+  Updated: 2026-12-02T18:35:24Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
@@ -136,7 +136,7 @@
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/main1-active-whey.png?v=1782801588
     Price: ₹3,499.00 INR
 - [Helix Labz L-Carnitine Liquid 3500mg, 30 Servings](https://helixlabz.com/products/helix-labz-l-carnitine-liquid-3500mg-450ml-30-servings): Shop Helix Labz L-Carnitine Liquid 3500mg (450ml). Supports fat metabolism, boosts energy, and aids workout recovery. Convenient liquid format with 30 servings.
-  Updated: 2026-11-15T15:50:57Z
+  Updated: 2026-11-29T11:32:38Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
@@ -175,14 +175,14 @@
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/muffindavanilla1.png?v=1773493869
     Price: ₹5,999.00 INR
 - [HelixLabz Gallon Gym Bottle 2.46 litre for Gym workout, gallon for adults, water bottle 2+ litres, Leakproof BPA Free](https://helixlabz.com/products/helixlabz-gallon-gym-bottle-2-46-litre-for-gym-workout-gallon-for-adults-water-bottle-2-litres-leakproof-bpa-free): Stay hydrated during intense workouts with the HelixLabz Gallon Gym Bottle. This 2.46-litre capacity ensures you have enough water to power through your entire training session without frequent refills. Designed for serious gym enthusiasts, the leakproof construction keeps your gym bag dry while the BPA-free material guarantees safe, clean hydration. The large gallon size is perfect for tracking daily water intake and maintaining peak performance. Durable, reliable, and built for the demands of your fitness journey.
-  Updated: 2026-11-09T19:17:06Z
+  Updated: 2026-11-29T06:02:55Z
   Vendor: Helix Labz
   Product Type: shaker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/WhatsAppImage2026-02-28at7.39.49PM_1.jpg?v=1774443846
   Price: ₹999.00 INR
 - [HelixLabz New Platinum Series Performance Whey Protein 2.2kg (4.89Lbs)](https://helixlabz.com/products/helixlabz-new-platinum-series-performance-whey-protein-2-2kg-4-89lbs): HelixLabz New Platinum Series Performance Whey Protein 2.2kg (4.89 lbs) – Dutch Chocolate Premium Whey Protein for Muscle Growth, Recovery & Strength Take your fitness journey to the next level with HelixLabz New Platinum Series Performance Whey Protein, a high-quality protein supplement crafted to support lean muscle growth, faster recovery, and improved workout performance. Packed with 24g of premium protein per serving, this advanced formula is ideal for gym-goers, athletes, and fitness enthusiasts looking for clean and effective nutrition. 🔍 Why Choose HelixLabz Performance Whey Protein? HelixLabz Performance Whey is engineered using a fast-absorbing whey protein blend, helping your muscles recover quickly after intense workouts. Enriched with BCAAs and L-Glutamine, it supports muscle repair, reduces fatigue, and enhances endurance. Whether your goal is muscle building, fat loss, or strength training, this whey protein delivers consistent results without unnecessary fillers. 💪 Key Benefits Supports lean muscle growth and recovery Enhances strength, stamina, and endurance Promotes fast muscle repair post-workout Helps maintain optimal protein intake Ideal for gym beginners and professional athletes 🧪 Nutritional Value (Per Serving – 37g) Protein: 24g Energy: 130 kcal Carbohydrates: 4g Fat: 2g Sugar: 0g Advanced Muscle Recovery Blend L-Arginine: 1500 mg L-Glutamine: 1000 mg BCAA Profile Leucine: 2.75g Isoleucine: 1.38g Valine: 1.38g ⚡ High-Performance Formula Fast Absorption: Quickly delivers protein to muscles Zero Added Sugar: Clean and lean nutrition Easy Mixing: Smooth texture with no lumps Great Taste: Rich Dutch Chocolate flavor 🥤 How to Use Mix 1 scoop (37g) with 200–250 ml water or milk.Consume post-workout or anytime to meet your daily protein requirements. 🎯 Who Should Use It? Bodybuilders & gym enthusiasts Athletes & sports professionals Beginners looking for muscle gain Anyone needing a high-quality daily protein supplement ⚠️ Important Information Store in a cool and dry place Not for medicinal use Keep out of reach of children Consult a  professional before use if needed 🏆 Conclusion If you're looking for a reliable, high-quality whey protein in India, HelixLabz Performance Whey Protein is the perfect choice to help you build muscle, recover faster, and perform better every day.
-  Updated: 2026-11-04T10:52:10Z
+  Updated: 2026-11-27T08:58:32Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
@@ -200,7 +200,7 @@
     Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/vanillaicecream1.png?v=1774517427
     Price: ₹7,199.00 INR
 - [HelixLabz Gallon Gym Bottle 1.8 litre for Gym workout, gallon for adults, Leakproof BPA Free](https://helixlabz.com/products/helixlabz-gallon-gym-bottle-1-8-litre-for-gym-workout-gallon-for-adults-leakproof-bpa-free): Stay hydrated during intense workouts with the HelixLabz Gallon Gym Bottle. This 1.8 litre capacity ensures you have enough water to power through your entire training session without frequent refills. Designed for serious gym enthusiasts, the leakproof construction keeps your gym bag dry while the BPA-free material guarantees safe, clean hydration. The large gallon size is perfect for tracking daily water intake and maintaining peak performance. Durable, reliable, and built for the demands of your fitness journey.
-  Updated: 2026-07-19T14:55:56Z
+  Updated: 2026-11-29T00:52:53Z
   Vendor: Helix Labz
   Product Type: shaker
   Availability: Available
@@ -228,7 +228,7 @@
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/1_aeda89f4-d405-4d1f-8d5d-f99d92ed3409.png?v=1778054076
   Price: ₹1,249.00 INR
 - [Burn Queen Slimming Capsules for Women (90 Veg Capsules)](https://helixlabz.com/products/helixlabz-burn-queen-slimming-capsules-for-women-metabolism-booster-appetite-control-formula-90-veg-capsules): Description: Take charge of your wellness journey with Helixlabz Burn Queen Slimming Capsules, a thoughtfully crafted nutraceutical designed to support women’s weight management goals. Powered by a blend of natural ingredients like Garcinia Cambogia, Moringa, Spirulina, Green Tea Extract, and Green Coffee Bean, this formula works to boost metabolism, help control appetite, and support fat-burning processes. Each serving delivers a potent combination of plant-based extracts known for their role in promoting energy, enhancing metabolic activity, and supporting overall vitality. With 100% vegetarian capsules and no fillers or common allergens, it’s a clean and convenient addition to your daily routine. Key Benefits: Supports healthy metabolism Helps manage appetite and cravings Aids in fat-burning support Made with natural, plant-based extracts Vegetarian-friendly and easy to consume Usage: Take 3 capsules daily, preferably 30 minutes before meals with water, or as advised by your  professional. Note: This product is a dietary supplement and should not replace a balanced diet or healthy lifestyle.
-  Updated: 2026-11-23T08:58:20Z
+  Updated: 2026-11-27T17:27:38Z
   Vendor: Helix Labz
   Product Type: capsules
   Availability: Available
@@ -270,7 +270,7 @@
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/OMEGA1.png?v=1778063510
   Price: ₹1,099.00 INR
 - [HelixLabz Plastic Gym Bottle 2 litre for Gym workout](https://helixlabz.com/products/helixlabz-plastic-gym-bottle-2-litre-for-gym-workout): Stay hydrated during intense workouts with the HelixLabz Plastic Gym Bottle. This 1.8 litre capacity ensures you have enough water to power through your entire training session without frequent refills. Designed for serious gym enthusiasts, the leakproof construction keeps your gym bag dry while the BPA-free material guarantees safe, clean hydration. The large gallon size is perfect for tracking daily water intake and maintaining peak performance. Durable, reliable, and built for the demands of your fitness journey.
-  Updated: 2026-09-07T23:08:54Z
+  Updated: 2026-11-27T23:03:19Z
   Vendor: Helix Labz
   Product Type: shaker
   Availability: Available
@@ -291,14 +291,14 @@
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/images_7c7b7d57-ac56-4d34-91fc-07067007d511.png?v=1786554182
   Price: ₹499.00 INR
 - [🎁 Helix labz Gym Vest](https://helixlabz.com/products/🎁-helix-labz-gym-vest)
-  Updated: 2026-11-25T21:01:03Z
+  Updated: 2026-12-02T19:46:06Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0893/0194/2565/files/images_e706d042-35d7-4d2a-96f3-ba8795906688.png?v=1786604916
   Price: ₹0.00 INR
 - [Helix Creatine Monohydrate Powder – Rocket Pop | 250g](https://helixlabz.com/products/helix-labz-creatine-monohydrate-ultra-micronised-creatine-307-g-83-serving): Shop Helix Creatine Monohydrate Powder – 250g Rocket Pop flavour. Delivers 3.4g micronized creatine per serving. Order Now!
-  Updated: 2026-11-25T16:52:20Z
+  Updated: 2026-12-01T13:02:46Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
@@ -316,7 +316,7 @@
     Availability: Available
     Price: ₹999.00 INR
 - [🎁 Kraken Preworkout Sachet - 1N](https://helixlabz.com/products/🎁-kraken-preworkout-sachet-1n)
-  Updated: 2026-11-25T21:01:04Z
+  Updated: 2026-12-02T19:56:07Z
   Vendor: Helix Labz
   Product Type: 
   Availability: Available
@@ -326,10 +326,10 @@
 ## Collections
 
 - [Fat Burner](https://helixlabz.com/collections/fat-burner): Shop Helix Labz Fat Burner Capsules online, designed to support metabolism and daily energy needs. Ideal for fitness enthusiasts focusing on weight management and active living.
-  Updated: 2026-11-16T12:12:44Z
+  Updated: 2026-11-30T12:19:41Z
   Total Products: 2
 - [Pre-Workouts](https://helixlabz.com/collections/pre-workout): Buy premium & powerful pre-workout supplements online from Helix Labz at best prices in India. Explore energy-boosting pre-workout drinks & amino acids.
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 3
 - [PEANUT BUTTER](https://helixlabz.com/collections/peanut-butter): Shop Helix Labz Peanut Butter in exciting flavors like Chocolate, Mango, Cookies & Vanilla. High-protein, naturally sweetened with jaggery, gluten-free & freshly made for athletes & healthy snacking.
   Updated: 2026-06-29T06:53:54Z
@@ -338,19 +338,19 @@
   Updated: 2026-06-29T06:53:54Z
   Total Products: 2
 - [Protein Powder](https://helixlabz.com/collections/protein-powder)
-  Updated: 2026-11-24T12:15:24Z
+  Updated: 2026-11-30T12:19:41Z
   Total Products: 5
 - [AMINO ACID](https://helixlabz.com/collections/amino-acids): Shop Helix Labz EAA supplements online. All 9 essential amino acids + electrolytes for hydration & recovery. Order your now!
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 3
 - [WHEY PROTEIN](https://helixlabz.com/collections/whey-protein-1): Shop premium quality Helix Labz Whey Protein online. Choose 100% Whey Protein blends crafted for superior mixability and taste. Get authentic products delivered with exclusive offers.
-  Updated: 2026-11-24T12:15:24Z
+  Updated: 2026-11-30T12:19:41Z
   Total Products: 4
 - [EAA'S](https://helixlabz.com/collections/best-range-of-eaas): Shop premium Essential Amino Acid (EAA) supplements online. Packed with all 9 essential amino acids, electrolytes, and refreshing flavors to fuel workouts.
   Updated: 2026-06-29T06:53:58Z
   Total Products: 1
 - [CREATINE](https://helixlabz.com/collections/creatines): Shop Helix Labz Creatine Monohydrate – Pure, Micronized Creatine Powder for enhanced workout performance, muscle volume & fast absorption. Available online.
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 2
 - [ISOLATE PROTEIN](https://helixlabz.com/collections/isolate-protein): Shop Helix Labz Isolate Protein online. High-quality whey protein isolate designed for lean muscle support and recovery. Order Now!
   Updated: 2026-06-15T10:35:59Z
@@ -359,25 +359,25 @@
   Updated: 2026-11-06T12:16:19Z
   Total Products: 2
 - [PRE-WORKOUT/FAT BURNER](https://helixlabz.com/collections/gainers-pre-workout)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 4
 - [NEW ARRIVAL](https://helixlabz.com/collections/new-arrival)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-11-30T12:19:41Z
   Total Products: 17
 - [Apparel & Accessories](https://helixlabz.com/collections/apparel-accessories)
-  Updated: 2026-11-10T12:14:46Z
+  Updated: 2026-11-27T12:16:49Z
   Total Products: 7
 - [Protein](https://helixlabz.com/collections/protein)
-  Updated: 2026-11-24T12:15:24Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 7
 - [Protein Bar](https://helixlabz.com/collections/protein-bar): Shop Helix Labz Protein Bars online. Enjoy high-protein, delicious bars made with natural ingredients like jaggery & roasted peanuts. Perfect for fitness, weight management & daily snacking.
-  Updated: 2026-11-15T12:17:06Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 1
 - [Best Sellers](https://helixlabz.com/collections/best-sellers)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 12
 - [Shop](https://helixlabz.com/collections/shop)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 51
 - [Rice Cake](https://helixlabz.com/collections/rice-cake): Explore Helix Labz Rice Cakes – low-calorie, high-fiber snacks made for fitness and flavor. Ideal for weight management, clean snacking & energy.
   Updated: 2026-11-08T12:17:44Z
@@ -386,16 +386,16 @@
   Updated: 2026-11-25T12:16:11Z
   Total Products: 1
 - [Foods](https://helixlabz.com/collections/foods)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 11
 - [Superfoods](https://helixlabz.com/collections/superfoods)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 11
 - [Gainer+Amino](https://helixlabz.com/collections/gainer-amino)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 5
 - [Wellness Series](https://helixlabz.com/collections/wellness-series)
-  Updated: 2026-11-16T12:12:44Z
+  Updated: 2026-11-28T12:21:04Z
   Total Products: 11
 - [Gut Sheild](https://helixlabz.com/collections/gut-sheild)
   Updated: 2026-10-29T11:16:18Z
@@ -404,7 +404,7 @@
   Updated: 2026-11-16T12:12:44Z
   Total Products: 1
 - [Diwali Festive ](https://helixlabz.com/collections/diwali-festive-)
-  Updated: 2026-11-25T12:16:11Z
+  Updated: 2026-12-02T12:18:32Z
   Total Products: 7
 
 ## Blogs
