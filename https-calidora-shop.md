@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-28T08:45:38Z
 - Contact Email: lutebuther339@gmail.com
-- Updated At: 2026-11-26T01:23:00.601Z
+- Updated At: 2026-12-03T01:48:17.532Z
 
 ## Products
 
@@ -3413,43 +3413,43 @@
   Updated: 2026-10-17T03:52:57Z
   Total Products: 1
 - [Furniture](https://calidora.shop/collections/furniture)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-11-29T12:27:08Z
   Total Products: 416
 - [Rugs](https://calidora.shop/collections/rugs)
   Updated: 2026-10-17T03:52:57Z
   Total Products: 177
 - [Wall Decor](https://calidora.shop/collections/wall-decor)
-  Updated: 2026-11-21T12:23:56Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 286
 - [Lighting](https://calidora.shop/collections/lighting)
   Updated: 2026-10-17T03:52:57Z
   Total Products: 126
 - [Florals + Vases](https://calidora.shop/collections/florals-vases)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 99
 - [Bedding](https://calidora.shop/collections/bedding)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 49
 - [Holiday](https://calidora.shop/collections/holiday)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 137
 - [Living Room](https://calidora.shop/collections/living-room)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 896
 - [Dining Room](https://calidora.shop/collections/dining-room)
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 290
 - [Bedroom](https://calidora.shop/collections/bedroom)
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 251
 - [Kitchen](https://calidora.shop/collections/kitchen)
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 111
 - [New](https://calidora.shop/collections/new)
   Updated: 2026-10-17T03:52:58Z
   Total Products: 86
 - [Best Sellers](https://calidora.shop/collections/best-sellers)
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-11-30T12:28:21Z
   Total Products: 125
 
 ## Blogs
@@ -3517,6 +3517,15 @@
     Author: Calidora
   - [Elevate Your Living Room Decor with Calidora™ Antiqued Wood Paper Towel Holder: Modern Vintage Home Decor with Timeless Charm](https://calidora.shop/blogs/news/elevate-your-living-room-decor-with-calidora™-antiqued-wood-paper-towel-holder-modern-vintage-home-decor-with-timeless-charm): Elevate Your Living Room Decor with Calidora™ Antiqued Wood Paper Towel Holder: Modern Vintage Home Decor with Timeless Charm
     Updated: 2026-11-25T11:02:25Z
+    Author: Calidora
+  - [8 Ways to Integrate Calidora™ Carmella Checkered Marble Coasters into Your Modern Vintage Home Decor for Timeless Living Room Styling](https://calidora.shop/blogs/news/8-ways-to-integrate-calidora™-carmella-checkered-marble-coasters-into-your-modern-vintage-home-decor-for-timeless-living-room-styling): 8 Ways to Integrate Calidora™ Carmella Checkered Marble Coasters into Your Modern Vintage Home Decor for Timeless Living Room Styling
+    Updated: 2026-11-30T11:01:58Z
+    Author: Calidora
+  - [Explore Modern Vintage Home Decor with Calidora™ Pressed Floral Utensil Crock: Timeless Kitchen Countertop Styling Tips Featuring Curated Living Room Furniture and Vintage Inspired Accents](https://calidora.shop/blogs/news/explore-modern-vintage-home-decor-with-calidora™-pressed-floral-utensil-crock-timeless-kitchen-countertop-styling-tips-featuring-curated-living-room-furniture-and-vintage-inspired-accents): Explore Modern Vintage Home Decor with Calidora™ Pressed Floral Utensil Crock: Timeless Kitchen Countertop Styling Tips Featuring Curated Living Room Furniture and Vintage Inspired Accents
+    Updated: 2026-12-01T11:01:13Z
+    Author: Calidora
+  - [How Calidora™ French White Stoneware Coaster Set Enhances Modern Vintage Home Decor for Timeless Living Room Styling and Cozy Bedroom Aesthetic](https://calidora.shop/blogs/news/how-calidora™-french-white-stoneware-coaster-set-enhances-modern-vintage-home-decor-for-timeless-living-room-styling-and-cozy-bedroom-aesthetic): How Calidora™ French White Stoneware Coaster Set Enhances Modern Vintage Home Decor for Timeless Living Room Styling and Cozy Bedroom Aesthetic
+    Updated: 2026-12-02T11:02:32Z
     Author: Calidora
 
 ## Store Pages
