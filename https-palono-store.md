@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2026-08-05T11:23:29Z
 - Contact Email: support@palono.store
-- Updated At: 2026-11-26T00:53:58.597Z
+- Updated At: 2026-12-03T00:54:28.873Z
 
 ## Products
 
@@ -94,6 +94,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1028/0180/1593/files/c41LEhnGibetnwTmU8PdNfwNAdsgBo9s.jpg?v=1788509794
   Price: 19,99 € EUR
+- [Sunscreen SPF30, with tint](https://palono.store/products/sunscreen-spf30-with-tint): PALONO Tinted SPF30 Sunscreen Daily protection with a natural-looking finish. A lightweight tinted sunscreen designed to combine everyday sun care with a subtle complexion-enhancing finish. Formulated with Hyaluronic Acid, it helps leave skin feeling comfortable and moisturised. Why you'll love it * SPF30 sun protection * Tinted finish * Contains Hyaluronic Acid * Lightweight everyday formula * Combines skincare and sun care How to use: Apply generously as the final step of your morning skincare routine before sun exposure. Reapply regularly. PALONO — Your beauty. Your ritual. High protection, Moisturising, Easy to spread, face-care, Sunscreen (Type), Dermatologically tested (Claims), Sun care (Concern), All skin types (Skin type), Hyaluronic Acid (Active ingredients), White (Packaging color) Zinc Oxide Raspberry Seed Oil Sea Buckthorn Extract Hyaluronic Acid
+  Updated: 2026-11-30T07:11:11Z
+  Vendor: Selfnamed
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1028/0180/1593/files/a_LTGcSNcWf5jFXd7yXbo5fqOFgePp16.jpg?v=1788510184
+  Price: 29,99 € EUR
 - [Peptide Age - Defying Eye Cream](https://palono.store/products/peptide-age-defying-eye-cream): PALONO Peptide Age-Defying Eye Cream A refined ritual for the delicate eye area. A lightweight eye cream formulated with peptides and Vitamin C to complement your daily eye-care routine. Its smooth texture helps leave the delicate eye area feeling moisturised and looking refreshed. Why you'll love it * Designed specifically for the eye area * Contains peptides * Contains Vitamin C * Lightweight texture * Ideal for everyday eye care How to use: Gently tap a small amount around the eye area. Avoid direct contact with the eyes. PALONO — Your beauty. Your ritual. Smoothes fine lines, Hydrating, face-care, Eye cream (Type), Gluten Free (Claims), Nut Free (Claims), Vegan (Claims), Anti-age (Concern), Mature (Skin type), Vitamin C (Active ingredients), Peptides (Active ingredients), Vitamin E (Active ingredients), Sodium PCA (Active ingredients), White (Packaging color) Peptides Vitamin C Vitamin E Sodium PCA
   Updated: 2026-11-23T18:27:01Z
   Vendor: Selfnamed
@@ -158,7 +165,7 @@
   Image: https://cdn.shopify.com/s/files/1/1028/0180/1593/files/5kVvPG9PIyFe5gZealz1Dj4Ao8XYcdLM.jpg?v=1788513454
   Price: 24,99 € EUR
 - [Omega 6-9 Glowing Skin Body Oil](https://palono.store/products/omega-6-9-glowing-skin-body-oil): PALONO Omega 6-9 Glowing Skin Body Oil Nourished skin. Silky softness. A beautiful, radiant-looking glow. Treat your body to the PALONO Omega 6-9 Glowing Skin Body Oil, a luxurious body oil designed to leave skin feeling soft, smooth and beautifully nourished. Its elegant texture glides effortlessly over the skin, making it the perfect finishing step for your daily body-care ritual. Why you'll love it * Luxurious body oil texture * Helps leave skin feeling soft and smooth * Designed for dehydrated skin * Contains Vitamin E * Leaves skin looking radiant and healthy * Perfect for everyday body care How to use: Apply to clean, slightly damp skin and gently massage until absorbed. Use daily or whenever your skin needs extra nourishment. PALONO — Your beauty. Your ritual. Rejuvenating, Adds Healthy Glow, Hydrating, body-care, Body Oil (Type), Gluten Free (Claims), Vegan (Claims), Organic  (Claims), Dehydrated skin (Concern), All skin types (Skin type), Vitamin E (Active ingredients), Argan Oil (Active ingredients), Black (Packaging color) Sunflower Seed Oil Argan Oil Rosehip Oil Jojoba Oil Sweet Almond Oil Raspberry Seed Oil
-  Updated: 2026-11-23T18:27:03Z
+  Updated: 2026-11-28T23:52:15Z
   Vendor: Selfnamed
   Product Type: 
   Availability: Available
@@ -297,8 +304,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1028/0180/1593/files/I6bXTogr8ZK7uJWG7k0v8S0HmR1fqJ8g.jpg?v=1792235493
   Price: 29,99 € EUR
+- [The Complete Daily Face Ritual – Morning & Evening Set](https://palono.store/products/the-complete-daily-face-ritual-morning-evening-set): Your complete face care ritual in one set. This 8-piece collection is designed to take you from clean skin to protected, hydrated, comfortable skin — morning and night. Each product has a clear role, so you always know what to use and in what order. What’s included Cleansing Foam Glycolic Acid Exfoliating Toner Hydrating Serum Double Hydration Boost Gel + HA Bioactive Prebiotics Jelly Serum Peptide Age-Defying Eye Cream Peptide Ageless AM/PM Cream Sunscreen SPF30 with Tint Clean formulas. Simple steps. One complete daily ritual. How to Use Apply products from lightest to richest. A small amount of each is enough. Morning Ritual Cleansing Foam — Cleanse face and neck, then pat dry. Hydrating Serum — Apply a thin layer for everyday moisture. Double Hydration Boost Gel + HA — Layer on top for a deeper hydration boost. Bioactive Prebiotics Jelly Serum — Press in until absorbed to support a comfortable skin barrier. Peptide Age-Defying Eye Cream — Dot around the eye area and gently pat in. Peptide Ageless AM/PM Cream — Apply to face and neck to lock in moisture. Sunscreen SPF30 with Tint — Finish every morning as the final step. Skip the Glycolic Acid Exfoliating Toner in the morning. Evening Ritual Cleansing Foam — Cleanse face and neck, then pat dry. Glycolic Acid Exfoliating Toner — Sweep over the face. Start 2–3 evenings a week. Increase only if your skin feels comfortable. Skip on sensitive nights. Hydrating Serum — Apply a thin layer. Double Hydration Boost Gel + HA — Follow with a second hydration layer. Bioactive Prebiotics Jelly Serum — Massage in until absorbed. Peptide Age-Defying Eye Cream — Apply around the eyes. Peptide Ageless AM/PM Cream — Seal everything in for overnight care. Why both hydration steps Hydrating Serum = lightweight everyday moisture base Double Hydration Boost Gel + HA = extra hydration layer on top Use them in that order, then follow with the Prebiotics Jelly Serum and moisturiser. Short version (if you need a shorter Shopify text) Your complete morning and evening face ritual in one set. Cleanse, hydrate, treat, nourish, and protect with 8 carefully paired products. Follow the simple step-by-step order for soft, comfortable, well-cared-for skin every day.
+  Updated: 2026-11-30T07:11:18Z
+  Vendor: Palono
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1028/0180/1593/files/fKE90QImg9A5kzkc-4xhMd3PyPAXfJHJ.jpg?v=1789036835
+  Price: 214,99 € EUR
 - [The Complete Hair Ritual – Cleanse, Strengthen & Shine Set (6 Products)](https://palono.store/products/the-complete-hair-ritual-cleanse-strengthen-shine-set-6-products): Your complete hair care ritual in one set. This 6-piece collection covers every step — from deep scalp cleansing to daily shine and weekly repair — so your hair looks and feels stronger, softer, and healthier. What’s included Deep Cleanse Scalp Scrub, Rosemary & Mint Gloss Shampoo, Smoky Green Vetiver Gloss Conditioner, Smoky Green Vetiver Keratin Intensive Rescue Hair Mask Keratin Shine Leave-In Hair Mist Rosemary Hair & Scalp Strengthening Oil Stronger. Shinier. Healthier-looking hair — simply and beautifully. How to Use Daily / Regular Wash Days Gloss Shampoo — Massage into wet hair and scalp, rinse. Gloss Conditioner — Apply from mid-lengths to ends, leave 1–2 minutes, rinse. Keratin Shine Leave-In Hair Mist — Spray on damp (or dry) hair for soft shine and protection. Rosemary Hair & Scalp Strengthening Oil — Optional: a few drops on scalp or ends before bed or on non-wash days. Weekly (1–2 times) Deep Cleanse Scalp Scrub — Before shampoo, massage into wet scalp, rinse thoroughly. Shampoo + Conditioner as usual. Keratin Intensive Rescue Hair Mask — After shampoo, apply to mid-lengths and ends. Leave 5–10 minutes, then rinse. Skip regular conditioner on mask days if preferred. Finish with Leave-In Mist. Tip: Use the scalp scrub and hair mask on the same day for a full reset, then keep the rest of the week simple: shampoo → conditioner → leave-in mist.
-  Updated: 2026-11-25T20:15:32Z
+  Updated: 2026-11-26T08:06:38Z
   Vendor: Palono
   Product Type: 
   Availability: Available
