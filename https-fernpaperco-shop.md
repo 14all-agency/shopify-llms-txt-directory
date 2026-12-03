@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:24:20Z
 - Contact Email: youngwilliambrandon15041992@gmail.com
-- Updated At: 2026-11-26T01:09:42.556Z
+- Updated At: 2026-12-03T01:48:41.973Z
 
 ## Products
 
@@ -2449,7 +2449,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCK028-01_c64cc587-e4e0-480e-b88f-76ff22a9c6e8.jpg?v=1790156022
   Price: $5.85 USD
 - [FernPaperCo™ 2026-2027 17-Month Academic Covered Spiral Planner - La](https://fernpaperco.shop/products/2026-2027-17-month-academic-covered-spiral-planner-ladies-night-book-club): Shop the authentic FernPaperCo™ 2026-2027 17-Month Academic Covered Spiral Planner - Ladies Night Book Club. Crafted with exceptional quality, timeless des...
-  Updated: 2026-10-03T07:51:50Z
+  Updated: 2026-11-26T11:25:36Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
@@ -3455,51 +3455,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/pil192-01.jpg?v=1790156244
   Price: $125.10 USD
-- [FernPaperCo™ Percale Duvet Cover - Garden Party](https://fernpaperco.shop/products/percale-duvet-cover-garden-party): Shop the authentic FernPaperCo™ Percale Duvet Cover - Garden Party. Crafted with exceptional quality, timeless design, and unmatched style. Order now from ...
-  Updated: 2026-10-03T07:52:08Z
-  Vendor: FernPaperCo™
-  Product Type: Bedding & Bath > Blankets & Throws
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BDDC04-01_e9e32e22-8852-4576-8165-770afc30a4de.jpg?v=1790156246
-  - [Garden Party / Twin/Twin XL](https://fernpaperco.shop/products/percale-duvet-cover-garden-party?variant=44332463849559)
-    Availability: Available
-    Price: $107.10 USD
-  - [Garden Party / Full](https://fernpaperco.shop/products/percale-duvet-cover-garden-party?variant=44332463882327)
-    Availability: Available
-    Price: $129.60 USD
-  - [Garden Party / Full/Queen](https://fernpaperco.shop/products/percale-duvet-cover-garden-party?variant=44332463915095)
-    Availability: Available
-    Price: $147.60 USD
-  - [Garden Party / King/Cal. King](https://fernpaperco.shop/products/percale-duvet-cover-garden-party?variant=44332463947863)
-    Availability: Available
-    Price: $170.10 USD
-- [FernPaperCo™ Sateen Flat Sheet - Peacock Blush](https://fernpaperco.shop/products/sateen-flat-sheet-peacock-blush): Shop the authentic FernPaperCo™ Sateen Flat Sheet - Peacock Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:52:08Z
-  Vendor: FernPaperCo™
-  Product Type: Bedding & Bath > Blankets & Throws
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BDFT30-01.jpg?v=1790156248
-  - [Peacock Blush / Twin/Twin XL](https://fernpaperco.shop/products/sateen-flat-sheet-peacock-blush?variant=44332463980631)
-    Availability: Available
-    Price: $53.10 USD
-  - [Peacock Blush / Full](https://fernpaperco.shop/products/sateen-flat-sheet-peacock-blush?variant=44332464013399)
-    Availability: Available
-    Price: $62.10 USD
-  - [Peacock Blush / Queen](https://fernpaperco.shop/products/sateen-flat-sheet-peacock-blush?variant=44332464046167)
-    Availability: Available
-    Price: $71.10 USD
-  - [Peacock Blush / King/Cal King](https://fernpaperco.shop/products/sateen-flat-sheet-peacock-blush?variant=44332464078935)
-    Availability: Available
-    Price: $80.10 USD
-[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc1MDQxMTExLCJsYXN0X3ZhbHVlIjoiNzc5MTE3NTA0MTExMSJ9)
+[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0OTQyODA3LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDk0MjgwNyJ9)
 
 ## Collections
 
 - [Desk & Stationery](https://fernpaperco.shop/collections/desk-stationery): Browse desk and stationery essentials for notes, planning, and everyday organization at Rug2Racks.
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-11-26T12:23:40Z
   Total Products: 74
 - [Calendars & Planners](https://fernpaperco.shop/collections/calendars-planners): Shop calendars and planners for your desk, wall, and daily schedule at Rug2Racks.
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-11-26T12:23:40Z
   Total Products: 26
 - [Home Decor](https://fernpaperco.shop/collections/home-decor): Explore rugs, wallpaper, pillows, furniture, throws, and more home decor at Rug2Racks.
   Updated: 2026-10-03T07:51:28Z
@@ -3585,6 +3549,15 @@
     Author: Fern Paper Co
   - [FernPaperCo™ Baseball Cap – Garden Study: A Guide to Our Botanical Stationery and Floral Lifestyle Gifts](https://fernpaperco.shop/blogs/news/fernpaperco™-baseball-cap-garden-study-a-guide-to-our-botanical-stationery-and-floral-lifestyle-gifts): FernPaperCo™ Baseball Cap – Garden Study: A Guide to Our Botanical Stationery and Floral Lifestyle Gifts
     Updated: 2026-11-25T11:02:13Z
+    Author: Fern Paper Co
+  - [Transform Your Bathroom Into a Cozy Woodland Haven with FernPaperCo™ Percale Shower Curtain Featuring Botanic Charm and Thoughtful Stationery Delights](https://fernpaperco.shop/blogs/news/transform-your-bathroom-into-a-cozy-woodland-haven-with-fernpaperco™-percale-shower-curtain-featuring-botanic-charm-and-thoughtful-stationery-delights): Transform Your Bathroom Into a Cozy Woodland Haven with FernPaperCo™ Percale Shower Curtain Featuring Botanic Charm and Thoughtful Stationery Delights
+    Updated: 2026-11-30T11:01:46Z
+    Author: Fern Paper Co
+  - [10 Ways FernPaperCo™ Farmhouse Cotton Fabric - Cream Can Transform Your Space with Botanical Stationery and Illustrated Paper Goods](https://fernpaperco.shop/blogs/news/10-ways-fernpaperco™-farmhouse-cotton-fabric-cream-can-transform-your-space-with-botanical-stationery-and-illustrated-paper-goods): 10 Ways FernPaperCo™ Farmhouse Cotton Fabric - Cream Can Transform Your Space with Botanical Stationery and Illustrated Paper Goods
+    Updated: 2026-12-01T11:01:00Z
+    Author: Fern Paper Co
+  - [Create the Perfect Floral Lifestyle with FernPaperCo™ Garden Party Wallpaper Mural Black and Thoughtful Stationery Gifts: Featuring Botanical Rugs Botanical Stationery and Vintage Floral Wallpaper](https://fernpaperco.shop/blogs/news/create-the-perfect-floral-lifestyle-with-fernpaperco™-garden-party-wallpaper-mural-black-and-thoughtful-stationery-gifts-featuring-botanical-rugs-botanical-stationery-and-vintage-floral-wallpaper): Create the Perfect Floral Lifestyle with FernPaperCo™ Garden Party Wallpaper Mural Black and Thoughtful Stationery Gifts: Featuring Botanical Rugs Botanical Stationery and Vintage Floral Wallpaper
+    Updated: 2026-12-02T11:02:20Z
     Author: Fern Paper Co
 
 ## Store Pages
