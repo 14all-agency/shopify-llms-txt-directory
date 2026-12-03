@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-10-25T01:18:03Z
 - Contact Email: support@thecomfortshop.store
-- Updated At: 2026-11-25T22:11:43.264Z
+- Updated At: 2026-12-03T01:19:14.499Z
 
 The Comfort Shop is a small, Houston-based online store  premium dog travel gear: car seat covers, harnesses and leashes, travel essentials, beds, and grooming and cleaning supplies. We help dog owners keep their car clean, keep their dog safe, and make every ride a little more comfortable.
 
@@ -20,14 +20,14 @@ We're a small shop run by real people who love dogs and the open road. Everythin
 ## Products
 
 - [Adjustable Dog Car Seat Belt (18–30 in)](https://thecomfortshop.store/products/adjustable-dog-car-seat-belt-18-30-in): Keep your dog safely in place on every ride — no jumping into the front seat, no sliding around. 🐾 Bundle & save: Get this seat belt for just $9.99 when you buy it with our Waterproof Dog Car Seat Hammock. The  is applied automatically in your cart. Why You’ll Love It Headrest attachment – Loops around your car’s headrest, no tools needed. Adjustable length (18–30 in) – Give your dog room to sit or lie down while keeping them in the back seat. Secure clip – Attaches easily to your dog’s harness. Fits most cars & SUVs – Works with any vehicle that has adjustable headrests. Safety Tip: Always attach to a harness, not a collar. Includes: 1 dog car seat belt
-  Updated: 2026-11-25T18:52:49Z
+  Updated: 2026-11-26T07:47:36Z
   Vendor: The Comfort Shop
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0865/0938/7988/files/7230575d-f063-4421-9b89-03fd10b1a7b2.png?v=1794983751
-  Price: $16.99 USD
+  Price: $23.99 USD
 - [Waterproof Dog Car Seat Hammock](https://thecomfortshop.store/products/waterproof-dog-car-seat-hammock): Protect your back seat from mud, hair, scratches and spills — and give your dog a comfy, secure spot for every ride. 🐾 Bundle & save: Add our Adjustable Dog Car Seat Belt for just $9.99 (regularly $16.99). The  is applied automatically in your cart. Why You’ll Love It Waterproof 3-layer build – Tough 600D Oxford outer layer, soft cotton padding and a polyester lining keep muddy paws, drool and spills off your seats. Stays in place – Non-slip rubber backing, 4 adjustable headrest straps and 2 seat anchors help keep it from sliding around. Seat belt openings – Clip in your dog’s harness or pet seat belt without removing the cover. Hammock or bench cover – Use it as a hammock to keep your dog in the back, or unclip the front straps to turn it into a regular seat cover when passengers ride in back. Side flaps & storage pockets – Flaps protect your doors; pockets keep leashes, treats and bags within reach. Easy to clean – Just wipe with a damp cloth or hand wash. Folds compact – Packs into the included storage bag (17.7 x 13.8 x 3.1 in). Specifications Size: 57.9 x 53.9 in (147 x 137 cm) Material: 600D Oxford cloth, cotton padding, 190T polyester lining Fits: most cars and SUVs Includes: 1 dog seat hammock, 1 storage bag Weight: about 3.1 lbs (1.4 kg)
-  Updated: 2026-11-25T19:26:40Z
+  Updated: 2026-11-26T07:47:32Z
   Vendor: The Comfort Shop
   Product Type: 
   Availability: Available
@@ -40,7 +40,7 @@ We're a small shop run by real people who love dogs and the open road. Everythin
   Updated: 2026-11-25T19:25:28Z
   Total Products: 1
 - [Harnesses & Leashes](https://thecomfortshop.store/collections/harnesses-leashes): No-pull and reflective dog harnesses, retractable and LED leashes, and double leashes for walking two dogs.
-  Updated: 2026-11-25T19:25:28Z
+  Updated: 2026-11-26T05:48:45Z
   Total Products: 1
 - [Travel Essentials](https://thecomfortshop.store/collections/travel-essentials): Portable dog water bottles, travel bowls, treat pouches, carriers and poop bags for walks and road trips with your dog.
   Updated: 2026-11-25T19:25:28Z
@@ -71,9 +71,9 @@ We're a small shop run by real people who love dogs and the open road. Everythin
 - [Return & Refund Policy](https://thecomfortshop.store/pages/return-and-refund-policy): You have 30 days from delivery to request a return.Eligibility. To be eligible, items must be unused, unwashed, free of pet hair, and in their orig...
   Updated: 2026-11-13T18:56:11Z
 - [Shipping Policy](https://thecomfortshop.store/pages/shipping-policy): Most orders arrive within 5–10 business days of being placed. Please allow up to 12 business days. Each product page shows your estimated delivery ...
-  Updated: 2026-11-15T04:21:42Z
+  Updated: 2026-11-25T22:24:16Z
 - [Track Your Order](https://thecomfortshop.store/pages/track-order): Enter the tracking number from your shipping confirmation email at 17track.net to see where your package is.New tracking numbers can take 24–48 hou...
-  Updated: 2026-11-13T20:28:55Z
+  Updated: 2026-11-25T22:24:16Z
 - [About Us](https://thecomfortshop.store/pages/about-us): The Comfort Shop is a small dog travel and comfort shop from Houston, Texas. We focus on products that solve real problems for dogs on the road and...
   Updated: 2026-11-17T07:38:00Z
 
