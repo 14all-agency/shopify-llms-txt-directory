@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-11-04T13:46:48Z
 - Contact Email: 261111286@qq.com
-- Updated At: 2026-11-26T01:18:26.750Z
+- Updated At: 2026-12-03T01:52:01.937Z
 
 ## Products
 
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/1064/8793/9355/files/IE-014-01.jpg?v=1794148891
   Price: ¥0.00 CNY
 - [Modular Retail Gondola Shelving Run | YANGMING](https://ymeeng.com/products/modular-retail-gondola-shelving-run): Modular retail gondola shelving supports long single- or double-sided runs in multiple lengths and heights. Send your aisle plan to confirm the layout.
-  Updated: 2026-11-18T22:50:39Z
+  Updated: 2026-12-02T18:00:40Z
   Vendor: Industrial Equipment
   Product Type: Retail Shelving
   Availability: Available
@@ -277,7 +277,7 @@
   Image: https://cdn.shopify.com/s/files/1/1064/8793/9355/files/IE-039-01.jpg?v=1794149609
   Price: ¥0.00 CNY
 - [Heavy-Duty Industrial Warehouse Shelving | YANGMING](https://ymeeng.com/products/heavy-duty-industrial-warehouse-shelving): Heavy-duty industrial warehouse shelving is available as starter or add-on bays in three to five tiers. Confirm the load rating and dimensions before quoting.
-  Updated: 2026-11-18T22:53:42Z
+  Updated: 2026-11-30T20:02:56Z
   Vendor: Industrial Equipment
   Product Type: Warehouse Shelving
   Availability: Available
@@ -360,7 +360,7 @@
   Updated: 2026-11-16T13:12:48Z
   Total Products: 50
 - [Supermarket & Retail Shelving](https://ymeeng.com/collections/supermarket-retail-shelving): Metal supermarket and retail shelving for grocery, convenience, pharmacy and specialty stores. Share aisle layout, bay size and finish to request a quote.
-  Updated: 2026-11-18T08:23:51Z
+  Updated: 2026-12-02T18:04:28Z
   Total Products: 12
 - [Retail Display Racks & Fixtures](https://ymeeng.com/collections/retail-display-racks-fixtures): Shop metal display racks for pegboard, hooks, baskets, checkout and crossbar merchandising. Share fixture dimensions for a YANGMING project quote.
   Updated: 2026-11-18T08:23:51Z
@@ -369,7 +369,7 @@
   Updated: 2026-11-18T08:23:51Z
   Total Products: 6
 - [Warehouse Storage Shelving](https://ymeeng.com/collections/warehouse-storage-shelving): Metal warehouse and stockroom shelving, including heavy-duty and angle-iron models. Share bay dimensions, shelf layout and target load to request a quote.
-  Updated: 2026-11-18T08:23:52Z
+  Updated: 2026-11-30T08:02:25Z
   Total Products: 5
 - [Material Handling & Warehouse Equipment](https://ymeeng.com/collections/material-handling-warehouse-equipment): Browse mobile carts and selected warehouse access equipment. Confirm model dimensions, load requirements and any ESD criteria before requesting a project quote.
   Updated: 2026-11-18T08:23:52Z
@@ -383,13 +383,13 @@
 
 ## Blogs
 
-- [新闻](https://ymeeng.com/blogs/新闻): Company and product updates from YANGMING on metal shelving, retail displays, warehouse storage and OEM projects. Contact our team for product information.
-  - [Why China’s Metal Shelving and Retail Display Manufacturing Is Expanding Inland](https://ymeeng.com/blogs/新闻/china-metal-shelving-retail-display-manufacturing-inland): <p>Explore why China’s metal shelving production is expanding inland, how Sheqi in Henan developed a shelving cluster, and what it means for warehouse shelving, supermarket shelving and related metal display fixtures.</p>
-    Updated: 2026-11-21T10:57:57Z
+- [Shelving Buying Guides](https://ymeeng.com/blogs/新闻): Practical guides to sourcing shelving, planning retail layouts and comparing freight and purchase costs for your next project.
+  - [China's Inland Shelving Manufacturing | YANGMING](https://ymeeng.com/blogs/新闻/china-metal-shelving-retail-display-manufacturing-inland): China's Inland Shelving Manufacturing | YANGMING
+    Updated: 2026-11-28T13:13:47Z
     Author: Nanyang Yangming Metal Products Co., Ltd.
     Tags: China Manufacturing, Metal Shelving, OEM Metal Products, Retail Display Fixtures
-  - [Is Importing Shelving from China Really Cheaper? Freight Costs Explained](https://ymeeng.com/blogs/新闻/importing-shelving-from-china-cost-and-freight): Chinese shelving may have a competitive factory price, but freight, packing, duties and local delivery all affect the final cost. Learn how to compare LCL, FCL and local sourcing.
-    Updated: 2026-11-21T10:58:20Z
+  - [Importing Shelving from China: Cost & Freight | YANGMING](https://ymeeng.com/blogs/新闻/importing-shelving-from-china-cost-and-freight): Importing Shelving from China: Cost & Freight | YANGMING
+    Updated: 2026-12-02T18:01:47Z
     Author: Nanyang Yangming Metal Products Co., Ltd.
     Tags: freight, import costs, shelving, warehouse shelving
 
@@ -398,7 +398,7 @@
 - [Contact YANGMING](https://ymeeng.com/pages/contact): For product enquiries, include your product type, approximate quantity and destination country. Our team will review the details and follow up. Com...
   Updated: 2026-11-17T03:40:28Z
 - [OEM Metal Display Cabinets | YANGMING](https://ymeeng.com/pages/oem-custom-manufacturing): YANGMING offers OEM metal product manufacturing for warehouse racking and industrial shelving, supermarket shelving, stainless steel work tables, m...
-  Updated: 2026-11-18T17:18:09Z
+  Updated: 2026-12-02T18:01:18Z
 - [Small-Batch Wholesale](https://ymeeng.com/pages/wholesale): YANGMING accepts small-batch wholesale enquiries starting from 10 sets across our metal shelving and display-equipment range. The exact configurati...
   Updated: 2026-11-18T17:18:09Z
 - [Global Agent & Distributor Partnerships | YANGMING](https://ymeeng.com/pages/distributor-partners): YANGMING is seeking agents, distributors and project partners worldwide for our warehouse racking and supermarket shelving ranges. We welcome busin...
@@ -409,7 +409,7 @@
 ## Policies
 
 - [Privacy Policy](https://ymeeng.com/policies/privacy-policy)
-  Updated: 2026-11-04T13:46:54Z
+  Updated: 2026-11-30T10:05:26Z
 
 ## Optional
 
