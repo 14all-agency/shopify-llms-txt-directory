@@ -6,12 +6,12 @@
 - Timezone: America/Toronto
 - Created At: 2025-09-19T13:59:29Z
 - Contact Email: contact@voltarcpower.com
-- Updated At: 2026-11-25T05:29:09.962Z
+- Updated At: 2026-12-03T00:19:26.422Z
 
 ## Products
 
-- [10 HP Rotary Screw Air Compressor - MasterAire](https://voltarcpower.com/products/10-hp-rotary-screw-air-compressor-with-refrigerated-air-dryer-tank-filters-and-automatic-drainers): 10 HP Rotary Screw Air Compressor. Refrigerated Air Dryer, Tank, Filters and Automatic Drainers. 10-year Warranty with Free parts and service guidance.
-  Updated: 2026-11-05T15:23:04Z
+- [10 HP Rotary Screw Air Compressor](https://voltarcpower.com/products/10-hp-rotary-screw-air-compressor-with-refrigerated-air-dryer-tank-filters-and-automatic-drainers): 10 HP Rotary Screw Air Compressor. Refrigerated Air Dryer, Tank, Filters and Automatic Drainers. 10-year Warranty with Free parts and service guidance.
+  Updated: 2026-12-02T16:34:11Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -574,8 +574,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0781/1402/9812/files/Temperature_Sensor_7e5c32f3-d265-4dd2-92de-26de1691ba1a.png?v=1773082819
   Price: $0.00 CAD
-- [Spider Direct Coupler for Motor & Air End | Industrial Compressor Parts](https://voltarcpower.com/products/spider-direct-coupler-for-motor-and-air-end): Spider direct coupler designed for connecting motor and air end in rotary screw compressors. Ensures smooth power transmission, durability, and reliable performance.
-  Updated: 2026-11-05T15:23:14Z
+- [Spider Direct Coupler for Air Compressor Motor | Voltarc Power](https://voltarcpower.com/products/spider-direct-coupler-for-motor-and-air-end): Connect compressor motors and air ends with a spider direct coupler for rotary screw air compressor drive systems. View product details at Voltarc Power.
+  Updated: 2026-11-27T16:37:58Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -596,7 +596,7 @@
   Image: https://cdn.shopify.com/s/files/1/0781/1402/9812/files/VFD_Inverter_for_10_HP_Screw_Air_Compressor_39874693-7e31-4671-b297-f9a7756ea1c3.jpg?v=1773082816
   Price: $720.00 CAD
 - [Air Dryer for Compressors | 135 CFM Refrigerated Air Dryer](https://voltarcpower.com/products/135-cfm-refrigerated-air-dryer): 135 CFM Refrigerated Air Dryer with Max pressure: 145 PSI. Suitable to incorporate with 30 HP Rotary Screw Air Compressor. On-time support to customers.
-  Updated: 2026-11-05T15:23:15Z
+  Updated: 2026-11-27T16:31:49Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -610,14 +610,14 @@
   Image: https://cdn.shopify.com/s/files/1/0781/1402/9812/files/aav-7_8e0153be-e3e7-405e-94c8-f8850943a2c4.jpg?v=1773082813
   Price: $4,949.00 CAD
 - [495 CFM Refrigerated Air Dryer for ](https://voltarcpower.com/products/495-cfm-refrigerated-air-dryer): 495 CFM Refrigerated Air Dryer with automatic electronic moisture drain valve. Ideal for up to 100 HP Rotary Screw Air Compressor. Pre-, post- support.
-  Updated: 2026-11-05T15:23:15Z
+  Updated: 2026-11-27T16:28:52Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0781/1402/9812/files/aav-17_c4d7a5a6-d146-42c9-832d-629b7a2c1ea1.jpg?v=1773082812
   Price: $7,874.00 CAD
-- [Shop For Dual Tower Regenerating Adsorption Desiccant Air Dryer 280 CFM](https://voltarcpower.com/products/dual-tower-regenerating-adsorption-desiccant-air-dryer-212-cfm): Dual Tower Regenerating Absorption Desiccant Air Dryer 212 CFM is suitable for up to a 20 HP Rotary Screw Air Compressor. Max pressure 145 PSI. Shipping is calculated at checkout.
-  Updated: 2026-11-05T15:23:15Z
+- [212 CFM Dual Tower Desiccant Air Dryer | Voltarc Power](https://voltarcpower.com/products/dual-tower-regenerating-adsorption-desiccant-air-dryer-212-cfm): Improve compressed air quality with a 212 CFM dual tower regenerating desiccant air dryer. Find industrial moisture control solutions at Voltarc Power.
+  Updated: 2026-11-27T16:25:42Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -653,8 +653,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0781/1402/9812/files/ScreenShot2022-02-09at4.28.05PM_f1e48271-c341-4248-8bad-17357ba424ef.png?v=1773082763
   Price: $562.00 CAD
-- [C+T+A grade precision air filters (40 HP rotary screw air) – Voltarc Power](https://voltarcpower.com/products/c-t-a-grade-precision-air-filters-set-of-3-for-40-hp-rotary-screw-air-compressors): CTA, AA & H high-efficiency precision air filters, Separator/Airline/Oil removal filter. Robust aluminum housing that can withstand high air pressure. High temperature and corrosion resistance of condensed layers. Strong filter media ensures minimum pressure drop and is able to trap a large number of particulates.
-  Updated: 2026-11-05T15:23:17Z
+- [40 HP C+T+A Precision Air Filter Set (3-Piece) | Voltarc Power](https://voltarcpower.com/products/c-t-a-grade-precision-air-filters-set-of-3-for-40-hp-rotary-screw-air-compressors): Shop a 3-piece C+T+A grade precision air filter set for 40 HP rotary screw air compressors. Find compressed air filtration components at Voltarc Power.
+  Updated: 2026-11-27T16:20:08Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -716,8 +716,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0781/1402/9812/files/ScreenShot2022-02-09at4.28.05PM_b821f80b-64f5-410b-be80-8891b6612fc7.png?v=1773082751
   Price: $540.00 CAD
-- [Shop 15 kW Natural Gas/Propane Generator 600V Three Phase 60Hz At MasterAire](https://voltarcpower.com/products/15-kw-natural-gas-propane-generator-600v-three-phase-60hz): Synchronous Natural Gas/ Propane generator. 1-year warranty with Free Service guidance. Rotary Oil Filter & Low Oil Pressure Shut down.
-  Updated: 2026-11-05T15:23:20Z
+- [15 kW 600V Natural Gas & Propane Generator | Voltarc Power](https://voltarcpower.com/products/15-kw-natural-gas-propane-generator-600v-three-phase-60hz): Synchronous Natural Gas/ Propane generator. 1-year warranty with Free Service guidance. Rotary Oil Filter & Low Oil Pressure Shut down.
+  Updated: 2026-11-27T16:07:57Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -752,8 +752,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/20-kw-natural-gas-propane-generator-600v-three-phase-60hz?variant=47834723320052)
     Availability: Available
     Price: $9,719.00 CAD
-- [30 kW Dual Fuel | Natural Gas Generator | Propane Generator](https://voltarcpower.com/products/30-kw-natural-gas-propane-generator-600v-three-phase-60hz): 30 kW Natural Gas/Propane Dual Fuel Generator. Get a 1000 hours warranty with Lifetime Service Guidance.
-  Updated: 2026-11-05T15:23:20Z
+- [30 kW Dual Fuel Natural Gas Generator | Propane Generator](https://voltarcpower.com/products/30-kw-natural-gas-propane-generator-600v-three-phase-60hz): 30 kW Natural Gas/Propane Dual Fuel Generator. Get a 1000 hours warranty with Lifetime Service Guidance.
+  Updated: 2026-11-25T15:46:51Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -770,8 +770,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/30-kw-natural-gas-propane-generator-600v-three-phase-60hz?variant=47834723713268)
     Availability: Available
     Price: $11,519.00 CAD
-- [100 kW Diesel Generator Perkins Engine | 600V 3 Phase 60Hz | Voltarc Power](https://voltarcpower.com/products/100-kw-perkins-diesel-generator-600v-three-phase-60hz): 100 kW diesel generator powered by Perkins engine with 600V, 3-phase, 60Hz output. Reliable and efficient solution for industrial and backup power applications.
-  Updated: 2026-11-05T15:23:21Z
+- [100 kW Perkins Diesel Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/100-kw-perkins-diesel-generator-600v-three-phase-60hz): 100 kW diesel generator powered by Perkins engine with 600V, 3-phase, 60Hz output. Reliable and efficient solution for industrial and backup power applications.
+  Updated: 2026-11-26T17:02:55Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -824,8 +824,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/115-kw-prime-power-volvo-diesel-generator-600v-three-phase-60hz?variant=47834725810420)
     Availability: Available
     Price: $39,149.00 CAD
-- [150 kW Diesel Generator Perkins Engine | 600V 3 Phase 60Hz | Voltarc Power](https://voltarcpower.com/products/150-kw-perkins-diesel-generator-600v-three-phase-60hze-60hz): 150 kW diesel generator powered by Perkins engine with 600V, 3-phase, 60Hz output. Reliable solution for industrial and backup power applications.
-  Updated: 2026-11-05T15:23:22Z
+- [150 kW Perkins Diesel Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/150-kw-perkins-diesel-generator-600v-three-phase-60hze-60hz): 150 kW diesel generator powered by Perkins engine with 600V, 3-phase, 60Hz output. Reliable solution for industrial and backup power applications.
+  Updated: 2026-11-26T16:52:24Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -860,8 +860,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/15-kw-perkins-diesel-generator-600v-three-phase-60hz?variant=47834730594548)
     Availability: Available
     Price: $12,599.00 CAD
-- [Buy 600V Three Phase 60Hz 150 kW Volvo Diesel Generator - Voltarc Power](https://voltarcpower.com/products/150-kw-volvo-diesel-generator-600v-three-phase-60hz): 150 kW Volvo Diesel Generators with industrial silencers, Stamford alternators & SmartGen control panels. 1-year warranty & service guidance. Buy now!
-  Updated: 2026-11-05T15:23:22Z
+- [Buy 600V Three Phase 60Hz 150 kW Volvo Diesel Generator](https://voltarcpower.com/products/150-kw-volvo-diesel-generator-600v-three-phase-60hz): 150 kW Volvo Diesel Generators with industrial silencers, Stamford alternators & SmartGen control panels. 1-year warranty & service guidance. Buy now!
+  Updated: 2026-11-26T16:45:10Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -878,8 +878,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/150-kw-volvo-diesel-generator-600v-three-phase-60hz?variant=47834731020532)
     Availability: Available
     Price: $42,524.00 CAD
-- [1000 kW (1 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/1000-kw-prime-power-natural-gas-generator-480v-three-phase-60hz): 1000 kW (1 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 1000kW / 1250kVA.
-  Updated: 2026-11-05T15:23:23Z
+- [1000 kW Natural Gas Generator, 480V 3-Phase | Voltarc Power](https://voltarcpower.com/products/1000-kw-prime-power-natural-gas-generator-480v-three-phase-60hz): Power industrial operations with a 1000 kW (1 MW) prime power natural gas generator featuring 480/277V, three-phase, 60Hz output from Voltarc Power.
+  Updated: 2026-11-26T15:39:29Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -890,8 +890,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/1000-kw-prime-power-natural-gas-generator-480v-three-phase-60hz?variant=47834731806964)
     Availability: Available
     Price: $495,000.00 CAD
-- [1750 kW (1.75 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/1750-kw-prime-power-natural-gas-generator-480v-three-phase-60hz): 1750 kW (1.75 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 1750 kW / 2187.5 kVA.
-  Updated: 2026-11-05T15:23:23Z
+- [1750 kW Natural Gas Generator, 480V 3-Phase | Voltarc Power](https://voltarcpower.com/products/1750-kw-prime-power-natural-gas-generator-480v-three-phase-60hz): Compare the 1750 kW (1.75 MW) prime power natural gas generator with 480V, three-phase, 60Hz output. Review product specifications at Voltarc Power.
+  Updated: 2026-11-26T15:34:20Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -902,8 +902,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/1750-kw-prime-power-natural-gas-generator-480v-three-phase-60hz?variant=47834732298484)
     Availability: Available
     Price: $450,000.00 CAD
-- [1250 kW (1.25 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/1250-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): 1250 kW (1.25 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 1250 kW / 1562.5 kVA.
-  Updated: 2026-11-05T15:23:23Z
+- [1250 kW Natural Gas Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/1250-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): Find a 1250 kW (1.25 MW) prime power natural gas generator with 600/347V, three-phase, 60Hz output. Review specifications at Voltarc Power.
+  Updated: 2026-11-26T15:28:17Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -914,8 +914,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/1250-kw-prime-power-natural-gas-generator-600v-three-phase-60hz?variant=47834733314292)
     Availability: Available
     Price: $215,000.00 CAD
-- [1500 kW (1.5 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/1500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): 1500 kW (1.5 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 1500 kW / 1875 kVA.
-  Updated: 2026-11-05T15:23:23Z
+- [1500 kW Natural Gas Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/1500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): Choose a 1500 kW (1.5 MW) prime power natural gas generator with 600V, three-phase, 60Hz output. Check specifications at Voltarc Power.
+  Updated: 2026-11-26T15:25:20Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -926,8 +926,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/1500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz?variant=47834733445364)
     Availability: Available
     Price: $675,000.00 CAD
-- [2000 kW (2 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/2000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): 2000 kW (2 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 2000kW / 2500kVA.
-  Updated: 2026-11-05T15:23:24Z
+- [2000 kW Natural Gas Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/2000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): Find a 2000 kW (2 MW) prime power natural gas generator with 600V, three-phase, 60Hz output. Review product details at Voltarc Power.
+  Updated: 2026-11-26T15:22:01Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -938,8 +938,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/2000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz?variant=47834733674740)
     Availability: Available
     Price: $990,000.00 CAD
-- [2500 kW (2.5 mW) Prime Power Natural Gas Generator (480/277V Three Phase 60Hz)](https://voltarcpower.com/products/2500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): 2500 kW (2.5 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 2500 kW / 3125 kVA.
-  Updated: 2026-11-05T15:23:24Z
+- [2500 kW Natural Gas Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/2500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): Shop the 2500 kW prime power natural gas generator with 600V, three-phase, 60Hz output. View product details at Voltarc Power.
+  Updated: 2026-11-26T15:17:43Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -950,8 +950,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/2500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz?variant=47834734002420)
     Availability: Available
     Price: $1,125,000.00 CAD
-- [3000 kW (3 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/3000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): 3000 kW (3 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 3000 kW / 3750 kVA.
-  Updated: 2026-11-05T15:23:24Z
+- [3000 kW Natural Gas Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/3000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): Shop the 3000 kW prime power natural gas generator with 600V, three-phase, 60Hz output. View product details at Voltarc Power.
+  Updated: 2026-11-26T15:12:22Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -974,8 +974,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/3500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz?variant=47834734264564)
     Availability: Available
     Price: $1,440,000.00 CAD
-- [4000 kW (4 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/4000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): 4000 kW (4 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 4000 kW / 5000 kVA.
-  Updated: 2026-11-05T15:23:24Z
+- [4000 kW (4 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/4000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): Shop the 4000 kW prime power natural gas generator with 600V, three-phase, 60Hz output. View product details at Voltarc Power.
+  Updated: 2026-11-26T14:57:58Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -986,8 +986,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/4000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz?variant=47834734395636)
     Availability: Available
     Price: $1,800,000.00 CAD
-- [5000 kW (5 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/5000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): 5000 kW (5 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 5000 kW / 6250 kVA.
-  Updated: 2026-11-05T15:23:25Z
+- [5000 kW Natural Gas Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/5000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz): Shop the 5000 kW prime power natural gas generator with 600V, three-phase, 60Hz output. View specifications and pricing from Voltarc Power.
+  Updated: 2026-11-26T14:48:48Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -998,8 +998,8 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/5000-kw-prime-power-natural-gas-generator-600v-three-phase-60hz?variant=47834734526708)
     Availability: Available
     Price: $2,115,000.00 CAD
-- [4500 kW (4.5 mW) Prime Power Natural Gas Generator | Voltarc Power](https://voltarcpower.com/products/4500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz-1): 4500 kW (4.5 mW) Prime Power Natural Gas Generator. Fully integrated power generation system designed for optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Suitable for 4500 kW / 5625 kVA.
-  Updated: 2026-11-05T15:23:25Z
+- [4500 kW Natural Gas Generator, 600V 3-Phase | Voltarc Power](https://voltarcpower.com/products/4500-kw-prime-power-natural-gas-generator-600v-three-phase-60hz-1): Shop the 4500 kW prime power natural gas generator with 600V, three-phase, 60Hz output. View product details and pricing at Voltarc Power.
+  Updated: 2026-11-26T14:43:16Z
   Vendor: Voltarc
   Product Type: 
   Availability: Available
@@ -2311,7 +2311,14 @@
   - [600/347V Three Phase 60Hz](https://voltarcpower.com/products/100-kw-diesel-generator-deutz-engine-600-347v-three-phase-60hz?variant=47834783842548)
     Availability: Available
     Price: $39,599.00 CAD
-[List Continued](https://voltarcpower.com/a/llms-agent/llms.txt?shop=5we7fn-em.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5Mzc5MDUzMzcxNjM2LCJsYXN0X3ZhbHVlIjoiOTM3OTA1MzM3MTYzNiJ9)
+- [100 kW Prime Power Diesel Generator (John Deere Engine) (120/240V Single Phase 60Hz)](https://voltarcpower.com/products/100-kw-prime-power-diesel-generator-john-deere-engine-120-240v-single-phase-60hz): *All Pictures shown are for illustration purposes only. Actual product may vary due to enhancement* 8 - 12 Week Lead Time 1-year/1000 hours Warranty with Free parts and service guidance! Master industrial generator sets are fully integrated power generation systems that provide optimum performance, dependability, and versatility for standby power, prime power and continuous power applications. Powered by John Deere Engine, Stamford Alternator, and Deepsea Control Panel Included Features Technologically advanced Remote Wifi Controller Next-Generation Brushless Stamford CSA  Alternator Inbuilt Webasto Style Coolant Heater to prevent cold starts and increase the engine's longevity Silent Soundproof Weather Protection Canopy/Enclosure Standard 8 Hour Dual Wall Base Fuel Tank Electronic Speed Governor Prime power This rating is for continuous electrical power supply (at variable load). There is no limit on the annual hours of operation, and 10% overload power can be supplied for 1 hour in 12. Standby power This rating is for the supply of continuous electrical power (at variable load) in the event of a utility power failure. No overload is permitted. Features Every generator set is subjected to a comprehensive test program which includes 50% load, 75% load, 100% load, 110% load and the checking and proving of all control and safety shut-down functions 24V DC start motor Equipped 24V high-performance maintenance-free lead-acid starting batteries Equipped with industrial silencer and flexible exhaust hose Designed to Comply with ISO8528/GB2820, NEC, CEC John Deere Engine Technical Data Model 4045HF285 Manufacturer John Deere Number of Cylinders 4 Cylinders Inline Cycle 4 Stroke Aspiration Turbocharged & Air-to-Air Aftercooled Bore x Stroke (mm x mm) 106 x 127 Displacement 4.5 L Compression Ratio 19:1 Speed Governor ECM Combustion System Unit Injection Coolant Capacity (Engine) 8.5 L Fuel Consumption at 100% Load 23.2 L/H Starter Motor DC24V Alternator DC24V Stamford Alternator Technical Data Alternator Model UCI274C CSA  Power 100 kW Frequency/Speed 60Hz/1800rpm Exciter Type Single Bearing, Brushless, Self-excited Power Factor 0.8 Voltage Adjust Range ≥5% Voltage Regulation NL-FL ≤+1% Insulation Grade H Protection Grade IP23 Phase 1 Deepsea Control Panel Technical Data Model DSE6020 The control module gives digital readouts of (Including but not limited to): Generator voltage Output frequency Engine speed Battery voltage Engine hours run The control module has indicators for the following failure information (Including but not limited to): Overspeed/underspeed Emergency stop Low oil pressure High water temperature Failure to start Battery charger failure Automatic shutdown occurs under (Including but not limited to): Low engine oil pressure High engine water temperature Overspeed/underspeed Failure to start after three attempts Options/Add-Ons Available
+  Updated: 2026-08-29T22:54:18Z
+  Vendor: Voltarc
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0781/1402/9812/files/a-a-1-4_4a29bb7e-5ede-430a-844b-e6464649f733.jpg?v=1786673351
+  Price: $33,749.00 CAD
+[List Continued](https://voltarcpower.com/a/llms-agent/llms.txt?shop=5we7fn-em.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5Mzc5MDUzNDA0NDA0LCJsYXN0X3ZhbHVlIjoiOTM3OTA1MzQwNDQwNCJ9)
 
 ## Collections
 
@@ -2352,7 +2359,7 @@
   Updated: 2026-11-18T15:36:59Z
   Total Products: 5
 - [Air Center Systems](https://voltarcpower.com/collections/air-center-systems): Explore Voltarc Power's air compressor air center systems for efficient compressed air solutions. Find reliable industrial systems for your business needs.
-  Updated: 2026-11-17T16:52:10Z
+  Updated: 2026-12-02T16:29:37Z
   Total Products: 4
 - [Oil Free Scroll Compressor](https://voltarcpower.com/collections/oil-free-scroll-compressor): Explore oil-free scroll air compressors from Voltarc Power. Discover reliable compressed air solutions for industrial, commercial,  and other applications.
   Updated: 2026-11-24T14:10:13Z
@@ -2370,14 +2377,17 @@
   - [How to Choose an Industrial Generator | Voltarc Power](https://voltarcpower.com/blogs/news/industrial-generators-how-to-pick-the-right-power-setup-for-your-business): How to Choose an Industrial Generator | Voltarc Power
     Updated: 2026-11-23T15:01:33Z
     Author: Amit Singh
-  - [How to Choose the Right Industrial Air Compressor for Your Business](https://voltarcpower.com/blogs/news/how-to-choose-the-right-industrial-air-compressor-for-your-business)
-    Updated: 2026-11-23T15:11:12Z
+  - [How to Choose an Industrial Air Compressor](https://voltarcpower.com/blogs/news/how-to-choose-the-right-industrial-air-compressor-for-your-business): How to Choose an Industrial Air Compressor
+    Updated: 2026-12-02T16:25:20Z
+    Author: Amit Singh
+  - [One Engine, Two Ratings: Why the Number on a Generator Label Isn't the Whole Story](https://voltarcpower.com/blogs/news/one-engine-two-ratings-why-the-number-on-a-generator-label-isnt-the-whole-story)
+    Updated: 2026-11-30T15:18:13Z
     Author: Amit Singh
 
 ## Store Pages
 
-- [Contact Voltarc Power | Sales & Customer Support | Voltarc Power](https://voltarcpower.com/pages/contact): 
-  Updated: 2026-11-20T16:23:08Z
+- [Contact Voltarc Power | Sales & Customer Support | Voltarc Power](https://voltarcpower.com/pages/contact): Looking for the right industrial power solution? Connect with our team for expert guidance on generators, air compressors and compressed air equipm...
+  Updated: 2026-12-02T16:20:12Z
 - [Manage Your Data Sharing Preferences | Voltarc Power](https://voltarcpower.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-11-20T16:33:02Z
 - [Our Story & Industrial Heritage Since 1962 | Voltarc Power](https://voltarcpower.com/pages/about-us): 
