@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-04-23T07:14:05Z
 - Contact Email: info@folkmarket.com
-- Updated At: 2026-11-26T01:09:31.064Z
+- Updated At: 2026-12-03T01:33:40.673Z
 
 ## Products
 
@@ -1580,14 +1580,14 @@
   Updated: 2026-07-09T16:48:31Z
   Total Products: 0
 - [New Arrivals Crafts](https://www.folkmarket.com/collections/new-arrivals): Latest Crystals Deals, vintage jewelry, handicrafts,
-  Updated: 2026-11-25T06:37:27Z
+  Updated: 2026-11-27T22:03:24Z
   Total Products: 192
 - [All Type Jewelry](https://www.folkmarket.com/collections/unique-handmade-jewelry): Shop raw crystal pendants, Afghan Kuchi jewelry, Rose Quartz, Amethyst & gemstone necklaces. Artisan-crafted, wholesale-friendly. Free global shipping available.
   Updated: 2026-11-22T23:16:46Z
   Total Products: 179
 - [Sales Deals on Crystal and Crafts](https://www.folkmarket.com/collections/sales-deals-with-folkmarket): Shop authentic crystals, vintage jewelry, artisan crafts, home decor & more on . Premium quality at special prices. Limited stock available.
-  Updated: 2026-11-25T16:35:11Z
-  Total Products: 97
+  Updated: 2026-12-02T19:26:57Z
+  Total Products: 93
 - [Polished Crystals - Loose Gems](https://www.folkmarket.com/collections/polished-crystals): Explore high-quality loose gemstones online at Folkmarket Crystal Store. Buy loose gemstones for jewelry or collection — emeralds, rubies, sapphires, peridots, tourmalines, amethysts, and more. Trusted worldwide for loose gemstones for  and gemstones and crystals near me.
   Updated: 2026-10-28T12:01:45Z
   Total Products: 17
@@ -1595,13 +1595,13 @@
   Updated: 2026-07-09T20:07:46Z
   Total Products: 1
 - [Under $500](https://www.folkmarket.com/collections/under-500)
-  Updated: 2026-11-25T06:42:31Z
+  Updated: 2026-12-02T09:26:46Z
   Total Products: 403
 - [Under $300USD](https://www.folkmarket.com/collections/deals-under-300-usd)
-  Updated: 2026-11-25T06:42:31Z
+  Updated: 2026-11-27T22:03:24Z
   Total Products: 362
 - [Deals $100 USD Crystals | Jewelry | Crafts](https://www.folkmarket.com/collections/folkmarket-craft-sales-under-100-usd): Discover crystals, vintage jewelry, handicrafts, packaging supplies, handbags & home decor under $100. Premium artisan products at affordable prices.
-  Updated: 2026-11-22T23:16:46Z
+  Updated: 2026-11-27T22:03:24Z
   Total Products: 198
 - [Turquoise Crystals](https://www.folkmarket.com/collections/turquoise-crystals): Shop natural turquoise crystals, loose stones & jewelry at Folkmarket. Ethically sourced, bohemian-luxury pieces for collectors & healers.
   Updated: 2026-08-24T20:10:44Z
@@ -1610,7 +1610,7 @@
   Updated: 2026-11-22T23:14:40Z
   Total Products: 127
 - [Start Up Crafts Materials](https://www.folkmarket.com/collections/deals-for-beginners): Start Up Material for New Businesses
-  Updated: 2026-11-25T06:42:31Z
+  Updated: 2026-12-02T09:26:46Z
   Total Products: 368
 - [Afghan Vintage Rings](https://www.folkmarket.com/collections/afghan-kuchi-tribal-rings): Shop Afghan Kuchi vintage rings in single pieces & wholesale sets. Handmade in Peshawar with turquoise, coral & lapis lazuli. Buy now at Folkmarket.
   Updated: 2026-07-09T23:44:08Z
@@ -1679,7 +1679,7 @@
   Updated: 2026-10-06T12:43:10Z
   Total Products: 34
 - [Home & Lifestyle Décor Artisans Made](https://www.folkmarket.com/collections/home-decor-home-accessories-crafts): Shop hand-carved artisan home décor and wellness lighting. Natural crystal lamps, sphere lights & salt room kits from $39. Authentic. Secure checkout.
-  Updated: 2026-11-24T09:20:38Z
+  Updated: 2026-12-02T09:26:18Z
   Total Products: 27
 - [Featured Collections](https://www.folkmarket.com/collections/featured-collections): Shop handmade tribal jewelry, natural crystals, boho bags & artisan crafts at Folkmarket. Wholesale deals from $10. Secure checkout. Shop now.
   Updated: 2026-07-09T20:07:55Z
@@ -1697,13 +1697,13 @@
   Updated: 2026-08-06T21:47:23Z
   Total Products: 2
 - [All Printing / Packaging](https://www.folkmarket.com/collections/printing-packaging-): Wholesale printing, packaging &  solutions at Folkmarket. Custom boxes, printed stationery, corporate gift sets, tech items & print-on-demand services.
-  Updated: 2026-11-03T22:14:38Z
+  Updated: 2026-11-27T22:03:24Z
   Total Products: 27
 - [Packaging](https://www.folkmarket.com/collections/packaging-supplies): Shop wholesale packaging & shipping supplies with custom design options. Premium quality boxes, mailers, and protective materials at competitive prices for your business.
   Updated: 2026-10-18T11:13:25Z
   Total Products: 5
 - [Promotions and Branding](https://www.folkmarket.com/collections/-items): Custom corporate  items with logo branding. Wholesale ordering available for pens, notebooks, t-shirts, caps, and tote bags. Custom design and material options for your business.
-  Updated: 2026-11-03T22:14:38Z
+  Updated: 2026-11-27T22:03:24Z
   Total Products: 22
 - [Printing](https://www.folkmarket.com/collections/printing): Custom printing services including business cards, flyers, brochures, pharmaceutical packaging, makeup boxes, labels & more. Quality prints at competitive prices.
   Updated: 2026-07-17T15:33:47Z
