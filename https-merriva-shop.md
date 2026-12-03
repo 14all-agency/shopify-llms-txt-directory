@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:25:43Z
 - Contact Email: gomezroseronald20012001@gmail.com
-- Updated At: 2026-11-26T01:17:03.442Z
+- Updated At: 2026-12-03T01:43:52.191Z
 
 ## Products
 
@@ -2085,28 +2085,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Italy-Figural-Scenery-Ball-Polish-Glass-Christmas-Ornament-Decoration-Poland_995d0ea4-91e6-4e7b-9b6f-c1b3c2880cad.d98847ebb5985421643888b9a41a74fc.jpg?v=1790357661
   Price: $69.95 USD
-- [Merriva™ iTopRoad Lighted Snowman, Christmas Snowman Outdoor](https://merriva.shop/products/itoproad-lighted-snowman-christmas-snowman-outdoor-indoor-home-decor-holiday-decoration-with-100-leds-4ft): Shop the iTopRoad Lighted Snowman, Christmas Snowman Outdoo by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:15Z
-  Vendor: Merriva™
-  Product Type: Seasonal & Holiday Decorations
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/iTopRoad-Lighted-Snowman-Christmas-Snowman-Outdoor-Indoor-Home-Decor-Holiday-Decoration-with-100-LEDs-4Ft_68750add-aaa7-4bb4-b249-7676e62ab72c.44e0e5d6fcc50071e41303b41b63d5e8.jpg?v=1790357662
-  Price: $65.99 USD
-- [Merriva™ Japanese Chin or Spaniel Standing Dog](https://merriva.shop/products/japanese-chin-or-spaniel-standing-dog-polish-glass-christmas-ornament-decoration): Shop the Japanese Chin or Spaniel Standing Dog Polish Glass by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:16Z
-  Vendor: Merriva™
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Japanese-Chin-or-Spaniel-Standing-Dog-Polish-Glass-Christmas-Ornament-Decoration_93566173-21ad-4be9-bb8f-55c2a2f60b0e.08b1f86b29bfcd7c45d671bba1ccc031.jpg?v=1790357663
-  Price: $43.37 USD
-- [Merriva™ Jigsaw Puzzle Polish Glass Christmas Tree](https://merriva.shop/products/jigsaw-puzzle-polish-glass-christmas-tree-ornament-toy-game-decoration-poland): Shop the Jigsaw Puzzle Polish Glass Christmas Tree Ornament by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:16Z
-  Vendor: Merriva™
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Jigsaw-Puzzle-Polish-Glass-Christmas-Tree-Ornament-Toy-Game-Decoration-Poland_6ec0cde8-4b32-4acd-8a14-2a322d3ed56f.6e81849d0b50333b86f9a52c611c1fe7.jpg?v=1790357664
-  Price: $44.95 USD
-[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjM1Njg3NiwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MzU2ODc2In0%3D)
+[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjI1ODU3MiwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MjU4NTcyIn0%3D)
 
 ## Collections
 
@@ -2123,7 +2102,7 @@
   Updated: 2026-10-03T12:10:52Z
   Total Products: 26
 - [Ornaments & Baubles](https://merriva.shop/collections/ornaments-baubles)
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-01T12:26:39Z
   Total Products: 141
 - [Holiday Tabletop & Accents](https://merriva.shop/collections/holiday-tabletop-accents)
   Updated: 2026-10-03T12:10:52Z
@@ -2218,6 +2197,15 @@
     Author: Merriva
   - [Merriva™ Santa Swing Christmas Ornaments: Turn Your Holiday Home Decor into a Dreamy Wonderland with Shatterproof Elegance and Permanent Outdoor Lights](https://merriva.shop/blogs/news/merriva™-santa-swing-christmas-ornaments-turn-your-holiday-home-decor-into-a-dreamy-wonderland-with-shatterproof-elegance-and-permanent-outdoor-lights): Merriva™ Santa Swing Christmas Ornaments: Turn Your Holiday Home Decor into a Dreamy Wonderland with Shatterproof Elegance and Permanent Outdoor Lights
     Updated: 2026-11-25T11:03:07Z
+    Author: Merriva
+  - [Crafting a Holiday Wonderland: Incorporating Merriva™ Monarch Butterfly Suncatchers into Your Christmas Decorations with Pre Lit Trees and Outdoor Holiday Lights](https://merriva.shop/blogs/news/crafting-a-holiday-wonderland-incorporating-merriva™-monarch-butterfly-suncatchers-into-your-christmas-decorations-with-pre-lit-trees-and-outdoor-holiday-lights): Crafting a Holiday Wonderland: Incorporating Merriva™ Monarch Butterfly Suncatchers into Your Christmas Decorations with Pre Lit Trees and Outdoor Holiday Lights
+    Updated: 2026-11-30T11:02:45Z
+    Author: Merriva
+  - [Brighten Your Holiday with Merriva™ Lighted Deer: The Perfect Christmas Decoration for Realistic Artificial Christmas Trees and Waterproof Holiday Lights](https://merriva.shop/blogs/news/brighten-your-holiday-with-merriva™-lighted-deer-the-perfect-christmas-decoration-for-realistic-artificial-christmas-trees-and-waterproof-holiday-lights): Brighten Your Holiday with Merriva™ Lighted Deer: The Perfect Christmas Decoration for Realistic Artificial Christmas Trees and Waterproof Holiday Lights
+    Updated: 2026-12-01T11:01:57Z
+    Author: Merriva
+  - [How Merriva™ Lighted Blow Mold Dachshund Elevates Your Holiday Home Decor with Realistic Artificial Christmas Trees and Outdoor Holiday Lights](https://merriva.shop/blogs/news/how-merriva™-lighted-blow-mold-dachshund-elevates-your-holiday-home-decor-with-realistic-artificial-christmas-trees-and-outdoor-holiday-lights): How Merriva™ Lighted Blow Mold Dachshund Elevates Your Holiday Home Decor with Realistic Artificial Christmas Trees and Outdoor Holiday Lights
+    Updated: 2026-12-02T11:03:13Z
     Author: Merriva
 
 ## Store Pages
