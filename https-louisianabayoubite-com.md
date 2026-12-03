@@ -6,7 +6,7 @@
 - Timezone: America/Denver
 - Created At: 2026-08-17T20:15:00Z
 - Contact Email: Lbballigator@gmail.com
-- Updated At: 2026-11-26T01:15:21.650Z
+- Updated At: 2026-12-03T01:37:52.757Z
 
 ## Products
 
@@ -80,7 +80,7 @@
   Image: https://cdn.shopify.com/s/files/1/0763/7952/1180/files/1454.heic?v=1790445799
   Price: $225.00 USD
 - [Genuine Alligator Bifold Wallet for Men | Handcrafted Exotic Leather](https://louisianabayoubite.com/products/bi-fold-alligator-hide-wallet): Handcrafted in Louisiana from 100% genuine wild American alligator hide. Seamless stitchless spine, premium full-grain interior, and 3 layout options.
-  Updated: 2026-11-23T22:44:31Z
+  Updated: 2026-12-01T14:38:10Z
   Vendor: Louisiana Bayou Bites
   Product Type: wallet
   Availability: Available
@@ -90,13 +90,13 @@
     Image: https://cdn.shopify.com/s/files/1/0763/7952/1180/files/genuine-wild-louisiana-alligator-bifold-wallet-for-men-handcrafted-seamless-exotic-leather-billfold-6782081.jpg?v=1794824137
     Price: $175.98 USD
   - [Classic Seamless Bifold + Interior ID Slot](https://louisianabayoubite.com/products/bi-fold-alligator-hide-wallet?variant=47708117008540)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0763/7952/1180/files/genuine-wild-louisiana-alligator-bifold-wallet-for-men-handcrafted-seamless-exotic-leather-billfold-6773805.jpg?v=1794824137
     Price: $175.00 USD
   - [Front Quick-Access Slot + Interior ID Slot](https://louisianabayoubite.com/products/bi-fold-alligator-hide-wallet?variant=47708117041308)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0763/7952/1180/files/genuine-wild-louisiana-alligator-bifold-wallet-for-men-handcrafted-seamless-exotic-leather-billfold-6782081.jpg?v=1794824137
-    Price: $200.00 USD
+    Price: $165.00 USD
 - [Wild Louisiana Alligator Trifold Chain Wallet | Louisiana Bayou Bites](https://louisianabayoubite.com/products/genuine-wild-louisiana-alligator-trifold-chain-wallet-handcrafted-brown-leather-mens-wallet-with-hidden-stitching-zip-pocket): Handcrafted in Louisiana from genuine wild alligator hide and tough cowhide. Features concealed stitching, secure gold chain, 10+ slots, and coin zip pocket.
   Updated: 2026-11-26T00:57:27Z
   Vendor: Louisiana Bayou Bites
@@ -178,16 +178,16 @@
 ## Collections
 
 - [Home page](https://louisianabayoubite.com/collections/frontpage)
-  Updated: 2026-11-24T12:22:33Z
+  Updated: 2026-11-26T12:22:43Z
   Total Products: 9
 - [Leather Goods example products](https://louisianabayoubite.com/collections/leather-goods-example-products)
   Updated: 2026-11-16T03:45:42Z
   Total Products: 3
 - [wallets, purses, and padfolios](https://louisianabayoubite.com/collections/wallets-purses-and-padfolios): Everyday Luxury, Forged in the Bayou. > Explore our signature collection of handcrafted wild Louisiana alligator wallets, luxury women’s purses, and executive leather padfolios. Every piece in this collection is crafted from 100% genuine, ethically harvested American alligator hide (Alligator mississippiensis) and paired with rugged full-grain leather interiors. From seamless hidden-stitch men’s bifold billfolds to statement crossbody bags and heirloom tablet folios, each item showcases one-of-a-kind wild scale geometry built to last for generations.
-  Updated: 2026-11-24T12:22:33Z
+  Updated: 2026-12-01T14:38:11Z
   Total Products: 5
 - [New! Shopify performance sharing is now turned on](https://louisianabayoubite.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-24T12:22:33Z
+  Updated: 2026-12-01T14:38:11Z
   Total Products: 17
 - [bibles](https://louisianabayoubite.com/collections/bibles): all our hand made bibles in one easy place.
   Updated: 2026-11-16T10:04:09Z
