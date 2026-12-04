@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-06-20T19:56:13Z
 - Contact Email: pitreshandcrafted2025@gmail.com
-- Updated At: 2026-11-26T01:21:56.537Z
+- Updated At: 2026-12-04T01:17:22.304Z
 
 ## Products
 
@@ -375,13 +375,13 @@
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/vibelisting_gen_1794793910570_9ve913.png?v=1794793968
   Price: $125.00 USD
 - [Alligator scutes Louisiana | Vulture Culture Specimens](https://pitreshandcrafted.com/products/alligator-scutes-louisiana-alligator-backbones-vulture-culture): Alligator scutes Louisiana specimens from Bayou Lafourche bring natural character to a vulture culture collection. The bones are fossilized and whitened through processing.
-  Updated: 2026-11-17T14:47:38Z
+  Updated: 2026-11-26T21:18:30Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Sculpture
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/1294d15f200265b14fd6ce8506ff249cb3713ab3afca3115a14a258be9829af2.jpg?v=1794787588
   - [small ($3.75)](https://pitreshandcrafted.com/products/alligator-scutes-louisiana-alligator-backbones-vulture-culture?variant=49588821950692)
-    Availability: Available
+    Availability: Not Available
     Price: $5.82 USD
   - [xlarge ($10.50)](https://pitreshandcrafted.com/products/alligator-scutes-louisiana-alligator-backbones-vulture-culture?variant=49588821983460)
     Availability: Available
@@ -418,7 +418,7 @@
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/d67372507c7dcfce6b836907dcc23ddb16bbfa58f48b50dd454a2e07065b6dd4.jpg?v=1794787524
   Price: $27.00 USD
 - [Gator Tooth Christian Fish Pendant | Handcrafted Boho Necklace](https://pitreshandcrafted.com/products/gator-tooth-christian-fish-pendant-necklace-boho): Gator Tooth Christian Fish Pendant necklace pairs a genuine natural alligator tooth with a hand-carved Jesus fish charm and an adjustable rope or leather cord.
-  Updated: 2026-11-16T00:05:10Z
+  Updated: 2026-11-29T22:10:48Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Pendant/Charm Necklace
   Availability: Available
@@ -789,7 +789,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/8c65e73b57c83f13df571c9ec6b2fe6cc5ff345eeed0394755435a008093e242.jpg?v=1794787121
     Price: $16.88 USD
 - [Custom Handbound Leather Bible and Devotional Set](https://pitreshandcrafted.com/products/custom-handbound-leather-bible-devotional-set): Give Bibles and devotionals a personal, lasting presentation with custom genuine alligator leather bindings, handcrafted with Louisiana heritage. Get in touch
-  Updated: 2026-11-17T18:12:36Z
+  Updated: 2026-11-30T08:31:44Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Book - 
   Availability: Available
@@ -1725,7 +1725,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/57c7099f751e6535f9e8dfca8cdeaeb1c169e213986c9e9c4909b85626e93277.jpg?v=1794782178
     Price: $40.00 USD
 - [Allgator Tooth Earrings – Handcrafted Louisiana Statement Jewelry](https://pitreshandcrafted.com/products/allgator-tooth-earrings-natural-earth-bone-louisiana-plated): Allgator Tooth Earrings are handcrafted in Louisiana with genuine alligator teeth and plated metal findings. Choose minimalist or adorned styles with unique natural variations.
-  Updated: 2026-11-20T04:06:13Z
+  Updated: 2026-11-29T22:10:47Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Dangle Earrings
   Availability: Available
@@ -2208,7 +2208,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/3461.jpg?v=1795115344
     Price: $15.00 USD
 - [Hand-Burned Christmas Wood Sign | Cypress and Cedar Wall Art](https://pitreshandcrafted.com/products/hand-burned-christmas-wood-sign-solid-louisiana-sinker-cypress-red-cedar-wall-decor): Hand-Burned Christmas Wood Sign made with solid Louisiana cypress or aromatic red cedar. Each plaque is hand-burned, hand-colored, and sealed with a protective finish.
-  Updated: 2026-11-24T18:46:50Z
+  Updated: 2026-11-26T14:06:50Z
   Vendor: pitreshandcrafted
   Product Type: 
   Availability: Available
@@ -2230,7 +2230,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/3548.jpg?v=1795485071
     Price: $50.00 USD
 - [Hand-Burned Christmas Wooden Cooking Spatula | Cypress Gift](https://pitreshandcrafted.com/products/hand-burned-christmas-wooden-cooking-spatula-flat-edge-cypress-roux-paddle-holiday-kitchen-gift-wooden-utensil): Hand-Burned Christmas Wooden Cooking Spatula crafted from solid Louisiana Cypress, with hand-shaped details and traditional pyrography. A distinctive holiday kitchen gift.
-  Updated: 2026-11-25T09:19:49Z
+  Updated: 2026-11-26T13:31:39Z
   Vendor: pitreshandcrafted
   Product Type: 
   Availability: Available
@@ -2259,16 +2259,16 @@
 ## Collections
 
 - [🐊 Alligator Jewelry](https://pitreshandcrafted.com/collections/alligator-jewelry): Shop Alligator Jewelry featuring genuine alligator tooth necklaces, bracelets, earrings, leather accessories, and handcrafted Louisiana gifts Jewelry handcrafted....
-  Updated: 2026-11-25T12:23:20Z
+  Updated: 2026-11-30T12:26:48Z
   Total Products: 32
 - [alligator leather wallets, bibles, bracelets, earrings, etc.](https://pitreshandcrafted.com/collections/leather-goods): Shop premium Leather Goods handcrafted from genuine Louisiana alligator leather. Explore wallets, Bible covers, bracelets, padfolios and custom leather gifts Leather
   Updated: 2026-11-25T17:13:05Z
   Total Products: 20
 - [🐊 Alligator Heads & Taxidermy](https://pitreshandcrafted.com/collections/alligator-heads): Shop authentic Alligator Heads from Louisiana. Explore taxidermy mounts, trophy alligator heads, rustic wall décor, Cajun collectibles, and handcrafted displays.....
-  Updated: 2026-11-25T12:23:20Z
+  Updated: 2026-11-26T12:23:44Z
   Total Products: 14
 - [🦴 Bones & Craft Supplies](https://pitreshandcrafted.com/collections/bones-craft-supplies): Shop Bones & Craft Supplies including alligator teeth, scutes, bones, antlers, and natural materials for jewelry making, taxidermy, and crafts Bones & Craft Supplies
-  Updated: 2026-11-25T12:23:20Z
+  Updated: 2026-11-27T12:22:21Z
   Total Products: 14
 - [🪵 Handmade Wood Decor](https://pitreshandcrafted.com/collections/handmade-wood-decor): Shop Handmade Wood Decor featuring handcrafted cypress and cedar wall art, signs, serving boards, pyrography, and rustic Louisiana wood crafts natural Bring natural.
   Updated: 2026-11-24T12:22:12Z
@@ -2277,13 +2277,13 @@
   Updated: 2026-11-16T03:56:47Z
   Total Products: 12
 - [🏡 Home Decor](https://pitreshandcrafted.com/collections/home-decor): Shop Home Decor featuring handcrafted wood art, alligator taxidermy rustic accents, wildlife décor and unique Louisiana-nspired home accessories our handcrafted Home
-  Updated: 2026-11-25T17:13:05Z
+  Updated: 2026-11-26T12:23:44Z
   Total Products: 38
 - [✝️ Religious Gifts](https://pitreshandcrafted.com/collections/religious-gifts): Shop Religious Gifts including personalized Bible covers Christian wall art, handcrafted wood signs and meaningful faith-inspired keepsakes Religious Gifts Religious
   Updated: 2026-11-21T02:05:59Z
   Total Products: 8
 - [all](https://pitreshandcrafted.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-25T17:13:05Z
+  Updated: 2026-11-30T12:26:48Z
   Total Products: 103
 
 ## Store Pages
