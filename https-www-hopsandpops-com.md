@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-12-18T15:55:45Z
 - Contact Email: support@hopsandpops.com
-- Updated At: 2026-11-26T00:49:33.490Z
+- Updated At: 2026-12-04T00:50:38.139Z
 
 Sitemap containing all images at this link: https://hopsandpops.com/image-sitemap.xml
 
@@ -335,7 +335,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-chonk-cube-cats-squishy-square-plush-pillows-catplush-stuffedanimal-black-25x20x20cm-648537.jpg?v=1756493019
     Price: $115.08 USD
 - [SnuggleMeow Round Cat Plush Pillow – Soft & Huggable](https://www.hopsandpops.com/products/snugglemeow-adorable-round-cat-plush-pillow): Meet SnuggleMeow: an oversized, ultra-soft round cat plush that doubles as a pillow. Perfect gift for cat lovers. Free US shipping, ships in 2-3 days.
-  Updated: 2026-10-18T20:12:51Z
+  Updated: 2026-11-29T05:54:55Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -636,7 +636,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-shiba-squish-chubby-cheerful-plushies-dogplush-stuffedanimal-35cm-sitting-534163.jpg?v=1756492410
     Price: $53.99 USD
 - [Lazy Pug Loaf Plush](https://www.hopsandpops.com/products/lazy-pug-loaf-plush): Meet the Pug Loaf Plush, the extra-long, chonky, and delightfully sleepy plush pup that’s ready to be your new favorite snuggle buddy! With its droopy eyes, tiny tongue, and ultra-soft fur, this plush is perfect for cuddling, lounging, and napping like a true lazy pug. 🐾 Why You’ll Love It☁️ Super Soft & Squishy - Made with premium plush fabric and fluffy PP cotton for cloud-like comfort.🐶 Adorably Chubby & Long - Designed to maximize huggability, making it perfect for naps and relaxation.💤 Sleepy Expression - This pug’s droopy eyes and tiny tongue make it extra charming and lovable!🎁 Perfect Gift for Pug Lovers - A fun and cozy surprise for birthdays, holidays, or anyone who loves squishy plushies.🛋 Great for Decor & Comfort - Whether you use it as a pillow, bed buddy, or hug-sized plush, it’s perfect for any cozy corner. 📐 Size & Material✨ Available Sizes: 55cm, 65cm, 75cm, 90cm🧵 Material: Ultra-soft plush fabric with premium PP cotton filling 🛁 Easy Care✔️ Hand wash recommended with mild soap & water.✔️ Air dry to keep your Pug Loaf fresh and fluffy! Bring home the Pug Loaf Plush today and experience endless cuddles and cozy vibes! 🐕✨
-  Updated: 2026-10-18T20:12:56Z
+  Updated: 2026-12-03T20:34:52Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -819,7 +819,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-09-19T12:29:57Z
   Total Products: 12
 - [Animal Kingdom Plushies](https://www.hopsandpops.com/collections/animal-kingdom-plushies): Shop 150+ animal plush toys & stuffed animals. Cats, dinos, ducks, capybaras, pandas & more. Kawaii soft plushies, body pillows & cuddly gifts. Free shipping. Hops & Pops.
-  Updated: 2026-11-21T12:04:14Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 118
 - [Looong Plushies](https://www.hopsandpops.com/collections/looong-plushies): Looking for extra cuddles? Our Looong Plushies are oversized stuffed animals designed for ultimate snuggling and body pillow comfort. Stretching over 90cm, these plush toys are perfect for beds, couches, or cozy corners. Ideal for both kids and adults who love plush hugs that never end.
   Updated: 2026-11-18T12:05:21Z
@@ -843,7 +843,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-11-18T12:05:21Z
   Total Products: 21
 - [Cats](https://www.hopsandpops.com/collections/cats): Shop every cat plush style: extra-long huggers, round cat pillows, chonky cube cats & sleepy cats. Soft, oversized, and gift-ready. Free US shipping.
-  Updated: 2026-11-14T12:06:37Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 30
 - [Caterpillars](https://www.hopsandpops.com/collections/caterpillars): Bring color and fun to your space with our caterpillar plushies! These soft, vibrant caterpillar stuffed animals are perfect for imaginative play, snuggles, or unique gifting.
   Updated: 2026-07-10T13:27:01Z
@@ -936,61 +936,61 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-07-10T13:12:34Z
   Total Products: 0
 - [Unicorns](https://www.hopsandpops.com/collections/unicorns): Shop kawaii unicorn plushies & stuffed animals - sleeping unicorns, giant unicorns, pastel unicorns & rainbow unicorn plush pillows. Soft cuddly gifts. Free shipping.
-  Updated: 2026-09-20T12:59:00Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 11
 - [Zebras](https://www.hopsandpops.com/collections/zebras): Stripes have never been this cuddly! Our zebra plushies at Hops & Pops are soft, snuggly, and full of charm, perfect for cozy hugs, playful decor, or an adorable gift.
   Updated: 2026-07-10T13:12:34Z
   Total Products: 0
 - [Best  Plushies](https://www.hopsandpops.com/collections/best--plushies)
-  Updated: 2026-11-21T12:04:14Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 240
 - [Pink Happy Unicorn Plushies](https://www.hopsandpops.com/collections/pink-happy-unicorn-plushies): Introducing the Pink Happy Unicorn Plushies, your new favorite stuffed animal from Hops & Pops. These cute and kawaii plushies are perfect for cuddling and bringing joy to any room. With their squishy texture and vibrant colors, they are an irresistible plush companion.
   Updated: 2026-07-10T13:26:43Z
   Total Products: 1
 - [Pink Unicorn Plushies](https://www.hopsandpops.com/collections/pink-unicorn-plushies): Discover the magic of Pink Unicorn Plushies from Hops & Pops. These cute and squishy stuffed animals are perfect for unicorn lovers of all ages. With their kawaii charm and soft design, they make the ideal companion for cuddles and playtime.
-  Updated: 2026-09-20T12:59:00Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 10
 - [Big Unicorn Plushies](https://www.hopsandpops.com/collections/big-unicorn-plushies): Discover the magical world of Big Unicorn Plushies from Hops & Pops. These cute and squishy stuffed animals are perfect for anyone who adores kawaii plushies. Soft, plush, and irresistibly adorable, they make the perfect companion for all ages.
-  Updated: 2026-09-20T12:59:00Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 9
 - [Big Pink Unicorn Plushies](https://www.hopsandpops.com/collections/big-pink-unicorn-plushies): Discover the magic of Big Pink Unicorn Plushies, where every cuddle brings a smile. These delightful plush companions are crafted by Hops & Pops, known for their cute and squishy designs. Perfect for unicorn lovers, these stuffed animals are not only adorable but also incredibly cuddly. Experience the charm of these kawaii plushies today!
-  Updated: 2026-09-20T12:59:00Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 9
 - [White Unicorn Plushies](https://www.hopsandpops.com/collections/white-unicorn-plushies): Discover the magical world of White Unicorn Plushies by Hops & Pops. These adorable plush companions are perfect for anyone who loves cute and kawaii designs. With their squishy texture and charming details, these stuffed animals are sure to bring joy to your day.
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 8
 - [Yellow Unicorn Plushies](https://www.hopsandpops.com/collections/yellow-unicorn-plushies): Discover the magic of Hops & Pops with our Yellow Unicorn Plushies. These adorable stuffed animals are the perfect combination of cute and kawaii, making them ideal companions for both children and adults. Each plush is crafted with soft, squishy materials that provide endless cuddles and comfort.
-  Updated: 2026-07-10T13:26:47Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 2
 - [Big White Unicorn Plushies](https://www.hopsandpops.com/collections/big-white-unicorn-plushies): Discover the magic of Big White Unicorn Plushies from Hops & Pops. These delightful plush companions are perfect for anyone who loves cute and kawaii designs. With their squishy textures and enchanting appearance, these stuffed animals are sure to become cherished friends.
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 7
 - [Sleeping Unicorn Plushies](https://www.hopsandpops.com/collections/sleeping-unicorn-plushies): Discover the magic of Sleeping Unicorn Plushies from Hops & Pops. These adorable stuffed animals are the perfect companions for anyone who loves cute and kawaii plushies. With their squishy and soft design, they make nap time or playtime extra special.
   Updated: 2026-07-10T13:12:35Z
   Total Products: 0
 - [Rectangular Unicorn Plushies](https://www.hopsandpops.com/collections/rectangular-unicorn-plushies): Meet the Rectangular Unicorn Plushies from Hops & Pops, where magic meets comfort. These stuffed animals are perfect for any unicorn lover seeking a cute and squishy companion. Our plushies are designed to be both kawaii and cuddly, making them the ideal addition to your collection.
-  Updated: 2026-07-10T13:26:49Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 7
 - [Sleepy Unicorn Plushies](https://www.hopsandpops.com/collections/sleepy-unicorn-plushies): Meet the magical world of Sleepy Unicorn Plushies by Hops & Pops! These delightful stuffed animals are the perfect blend of cute, kawaii, and squishy charm. Each plush is designed to be your ultimate cuddly companion, bringing a whimsical touch to any room. With their soft textures and enchanting designs, these plushies capture the essence of fairy-tale magic.
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 5
 - [Standing Unicorn Plushies](https://www.hopsandpops.com/collections/standing-unicorn-plushies): Meet the enchanting Standing Unicorn Plushies from Hops & Pops. These delightful plushies are perfect for those who adore cute and squishy companions. Each plush is crafted with love, offering a kawaii design that brightens any room. Experience the magic of these adorable stuffed animals today!
   Updated: 2026-07-10T13:26:43Z
   Total Products: 4
 - [Blue Unicorn Plushies](https://www.hopsandpops.com/collections/blue-unicorn-plushies): Welcome to the magical world of Blue Unicorn Plushies by Hops & Pops. Our irresistibly cute and squishy plushies are perfect for anyone who adores kawaii stuffed animals. These charming companions bring joy and warmth to children and adults alike. Discover the enchantment with our Blue Unicorn!
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 5
 - [Big Sleeping Unicorn Plushies](https://www.hopsandpops.com/collections/big-sleeping-unicorn-plushies): Meet the enchanting Big Sleeping Unicorn Plushies from Hops & Pops. These adorable plush companions are not just stuffed animals; they're your new squishy friends. With their cute and kawaii design, these plushies are perfect for cuddling and comforting. Discover the magic of Hops & Pops through these delightful plushies.
   Updated: 2026-07-10T13:12:35Z
   Total Products: 0
 - [Pink Rectangular Unicorn Plushies](https://www.hopsandpops.com/collections/pink-rectangular-unicorn-plushies): Discover the magic of Pink Rectangular Unicorn Plushies by Hops & Pops. These adorable plush friends are not just any stuffed animals; they are the epitome of cuteness and kawaii charm. Soft, squishy, and perfect for cuddling, our unicorn plushies are designed to bring joy and warmth to every moment.
-  Updated: 2026-07-10T13:26:49Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 7
 - [Pink Sleeping Unicorn Plushies](https://www.hopsandpops.com/collections/pink-sleeping-unicorn-plushies): Meet the enchanting Pink Sleeping Unicorn Plushies from Hops & Pops, where dreams come to life! These adorable plush companions are the perfect blend of cute and cozy, offering a touch of kawaii magic to any space. With their squishy, stuffed animal charm, they promise endless cuddles and comfort.
   Updated: 2026-07-10T13:12:36Z
   Total Products: 0
 - [Pink Sleepy Unicorn Plushies](https://www.hopsandpops.com/collections/pink-sleepy-unicorn-plushies): Meet the Pink Sleepy Unicorn Plushies from Hops & Pops! These enchanting stuffed animals are the perfect blend of cute, kawaii, and squishy. With their dreamy pink hue and sleepy expression, they're sure to become your new favorite plush friends.Crafted with care, these plushies bring a touch of magic to any room. Perfect for cuddling, they capture the essence of whimsical unicorn charm.
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 5
 - [Whimsical Unicorn Plushies](https://www.hopsandpops.com/collections/whimsical-unicorn-plushies): Meet the Whimsical Unicorn Plushies by Hops & Pops, a delightful collection of cute and squishy plush toys that bring joy to every day. These kawaii stuffed animals are perfect companions for anyone who loves a touch of magic. Experience the charm and softness of our plushies that are designed to make you smile.
   Updated: 2026-07-10T13:26:49Z
@@ -1002,7 +1002,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-09-20T12:59:00Z
   Total Products: 3
 - [Big Rectangular Unicorn Plushies](https://www.hopsandpops.com/collections/big-rectangular-unicorn-plushies): Discover the whimsical world of Big Rectangular Unicorn Plushies by Hops & Pops. These plush companions are the perfect blend of cute and kawaii, offering a squishy and delightful experience. Ideal for any stuffed animal lover, they bring a touch of magic to your collection.
-  Updated: 2026-07-10T13:26:49Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 6
 - [Big Whimsical Unicorn Plushies](https://www.hopsandpops.com/collections/big-whimsical-unicorn-plushies): Discover the magic of Big Whimsical Unicorn Plushies from Hops & Pops. These charming stuffed animals are perfect for anyone who loves cute, kawaii designs. Each plush is squishy and comforting, making them the ideal companion for both playtime and relaxation.
   Updated: 2026-07-10T13:26:49Z
@@ -1011,22 +1011,22 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-07-10T13:26:49Z
   Total Products: 4
 - [Big Sleepy Unicorn Plushies](https://www.hopsandpops.com/collections/big-sleepy-unicorn-plushies): Discover the magic of Big Sleepy Unicorn Plushies from Hops & Pops. These plush companions are not only incredibly cute but also wonderfully squishy, making them the perfect stuffed animal friend for all ages. Experience the enchanting world of kawaii plushies and bring home a delightful touch of whimsy.
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 4
 - [White Rectangular Unicorn Plushies](https://www.hopsandpops.com/collections/white-rectangular-unicorn-plushies): Meet the White Rectangular Unicorn Plushies from Hops & Pops, your new favorite stuffed animal companions. These cute, kawaii, and squishy plushies are perfect for snuggles and adventures. Crafted with love and care, they're the ideal plush friends for unicorn enthusiasts of all ages.
-  Updated: 2026-07-10T13:26:49Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 6
 - [White Sleepy Unicorn Plushies](https://www.hopsandpops.com/collections/white-sleepy-unicorn-plushies): Meet the enchanting White Sleepy Unicorn Plushies, the perfect companion for magical adventures and cozy snuggles. These plush friends are a delightful blend of cute and kawaii, capturing hearts with their squishy softness. With Hops & Pops, you're not just getting a stuffed animal; you're welcoming a new plush friend into your world.
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 5
 - [Pink Standing Unicorn Plushies](https://www.hopsandpops.com/collections/pink-standing-unicorn-plushies): Meet the Pink Standing Unicorn Plushies from Hops & Pops, the perfect combination of cute and kawaii. These plushies are not just stuffed animals; they are squishy companions designed to bring joy and magic to your life. Let your imagination soar with this delightful plush friend.
   Updated: 2026-07-10T13:26:43Z
   Total Products: 3
 - [Big Yellow Unicorn Plushies](https://www.hopsandpops.com/collections/big-yellow-unicorn-plushies): Meet the delightful Big Yellow Unicorn Plushies from Hops & Pops, where magic meets cuddles. These plush companions are as cute as they are squishy, offering a kawaii design that's perfect for all ages. Discover the joy of having your very own stuffed animal friend today.
-  Updated: 2026-07-10T13:26:47Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 1
 - [Big Blue Unicorn Plushies](https://www.hopsandpops.com/collections/big-blue-unicorn-plushies): Meet the enchanting Big Blue Unicorn Plushies from Hops & Pops, where magic and cuddles combine! These adorable stuffed animals are perfect for anyone who loves cute and kawaii designs. With their squishy texture, these plushies make irresistible companions for all ages.
-  Updated: 2026-07-10T13:27:12Z
+  Updated: 2026-12-01T12:06:19Z
   Total Products: 4
 - [Big Long Unicorn Plushies](https://www.hopsandpops.com/collections/big-long-unicorn-plushies): Meet the magical world of Big Long Unicorn Plushies by Hops & Pops, where every plush brings a touch of enchantment to your day. These delightful stuffed animals are perfect for anyone who loves cute, kawaii, and squishy companions. Crafted with love and care, each unicorn plush promises endless cuddles and comfort.
   Updated: 2026-09-20T12:59:00Z
@@ -1047,16 +1047,16 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-07-10T13:27:49Z
   Total Products: 16
 - [Gray Cat Plushies](https://www.hopsandpops.com/collections/gray-cat-plushies): Discover the delightful world of Gray Cat Plushies by Hops & Pops. These plush companions are perfect for adding a touch of whimsy to your bedroom or gifting to a loved one. With their cute and kawaii design, these stuffed animals bring comfort and joy to any space. Embrace the cozy lifestyle with our collection of soft and squishy plushies.
-  Updated: 2026-11-14T12:06:37Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 14
 - [Pink Cat Plushies](https://www.hopsandpops.com/collections/pink-cat-plushies): Welcome to the world of Pink Cat Plushies by Hops & Pops. These adorable plush companions bring a touch of kawaii charm to any space. Perfect for decorating bedrooms, gifting to loved ones, or adding to your collection, each plush is crafted to deliver comfort and joy. With their soft pink hue and cheerful expressions, these plushies embody cozy living and playful vibes.
   Updated: 2026-11-14T12:06:37Z
   Total Products: 10
 - [Cat Plushies](https://www.hopsandpops.com/collections/cat-plushies): Welcome to the enchanting world of Cat Plushies by Hops & Pops. These adorable companions bring joy with their cute and kawaii designs, perfect for adding a touch of coziness to your living space. Whether you're a collector of stuffed animals or seeking a delightful gift, our plushies offer warmth and charm for every occasion.
-  Updated: 2026-11-14T12:06:37Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 30
 - [White Cat Plushies](https://www.hopsandpops.com/collections/white-cat-plushies): Welcome to the delightful world of White Cat Plushies by Hops & Pops, where charm and comfort meet in the most adorable way. These plush friends are perfect for adding a touch of cuteness to any space, whether it's snuggling in a cozy bedroom or enhancing a playful living room. With their kawaii aesthetic and irresistibly squishy design, these stuffed animals make wonderful gifts for loved ones or a charming addition to any plush collection. Embrace the soft and cute style that only Hops & Pops can deliver.
-  Updated: 2026-11-14T12:06:37Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 13
 - [Big Happy Cat Plushies](https://www.hopsandpops.com/collections/big-happy-cat-plushies): Welcome to the delightful world of Big Happy Cat Plushies, where joy and charm come together in the most endearing way. These plush companions are perfect for adding a touch of whimsy to bedroom decor or for giving as the ultimate cute gift. Embrace the kawaii aesthetic with these lovable stuffed animals from Hops & Pops, designed to bring comfort and happiness to any playful space.
   Updated: 2026-07-10T13:27:49Z
@@ -1089,7 +1089,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-07-10T13:27:04Z
   Total Products: 8
 - [Small Cat Plushies](https://www.hopsandpops.com/collections/small-cat-plushies): Welcome to the delightful world of Small Cat Plushies from Hops & Pops. These adorable plush companions are designed to bring joy and comfort to any space. Perfect for bedroom decor or as a thoughtful gift, these cute, squishy stuffed animals embody the kawaii aesthetic. Whether you're collecting or simply adding a touch of coziness, our plushies offer a playful charm that's irresistible.
-  Updated: 2026-11-07T12:04:23Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 8
 - [Big Pink Cat Plushies](https://www.hopsandpops.com/collections/big-pink-cat-plushies): Welcome to the world of Big Pink Cat Plushies, where charm meets comfort! These delightful plush companions are perfect for adding a touch of whimsy to any space. With their soft pink hues and generous size, they make a wonderful addition to bedroom decor, gift-giving, or simply collecting. Embrace the kawaii aesthetic and cozy living with these irresistibly cute, squishy, and cuddly plushies from Hops & Pops.
   Updated: 2026-07-10T13:27:03Z
@@ -1101,19 +1101,19 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-11-14T12:06:37Z
   Total Products: 7
 - [Whimsical Cat Plushies](https://www.hopsandpops.com/collections/whimsical-cat-plushies): Welcome to the delightful world of Whimsical Cat Plushies by Hops & Pops. These adorable companions feature playful expressions and soft, cuddly textures that are perfect for adding a touch of whimsy to any room. Whether you're a collector or simply want a cute friend for comfort, these plushies fit seamlessly into a kawaii-inspired lifestyle. Ideal for bedroom decor or as a special gift, they bring joy and warmth wherever they go.
-  Updated: 2026-11-07T12:04:23Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 8
 - [Sitting Cat Plushies](https://www.hopsandpops.com/collections/sitting-cat-plushies): Welcome to the delightful world of Sitting Cat Plushies by Hops & Pops. These cute and squishy companions are perfect for bringing a touch of charm to your bedroom decor or as a thoughtful gift for a loved one. Embrace the kawaii aesthetic and cozy living with our collection of stuffed animal plushies that promise comfort and joy. Whether you're a collector or simply seeking a playful addition to your space, our Sitting Cat Plushies are here to brighten your day.
-  Updated: 2026-11-14T12:06:37Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 7
 - [Sleeping Cat Plushies](https://www.hopsandpops.com/collections/sleeping-cat-plushies): Discover the enchanting world of Sleeping Cat Plushies by Hops & Pops, where each plush is crafted to bring peace and comfort into your life. These adorable companions are perfect for bedroom decor, gifting, or adding a touch of kawaii charm to any space. With their cute and kawaii design, these plushies are an ideal choice for those who cherish cozy living and playful spaces.
   Updated: 2026-11-07T12:04:23Z
   Total Products: 10
 - [Round Cat Plushies](https://www.hopsandpops.com/collections/round-cat-plushies): Discover the delightful world of Round Cat Plushies by Hops & Pops. These adorable companions feature a charmingly round shape, perfect for adding a touch of whimsy to any space. Ideal for bedroom decor, gift-giving, or simply collecting, these plushies embody a kawaii aesthetic that brightens up playful and cozy living spaces. Enjoy the comfort and cuteness of these squishy stuffed animals.
-  Updated: 2026-10-21T11:07:28Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 7
 - [Black Cat Plushies](https://www.hopsandpops.com/collections/black-cat-plushies): Discover the enchanting world of Black Cat Plushies by Hops & Pops. These plush companions are perfect for those who adore the mysterious allure of black cats. Whether used as cozy bedroom decor or delightful gifts for loved ones, these cute stuffed animals add a touch of kawaii charm to any space. Embrace the playful and squishy nature of these plushies and let them bring a little magic into your everyday life.
-  Updated: 2026-10-21T11:07:28Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 10
 - [Giant Happy Cat Plushies](https://www.hopsandpops.com/collections/giant-happy-cat-plushies): Discover the joy of Giant Happy Cat Plushies from Hops & Pops. These plush companions are perfect for adding a touch of whimsy to any space. With their soft, oversized charm, they make ideal gifts for plush lovers or delightful additions to your bedroom decor. Embrace the kawaii aesthetic with these cute, squishy friends designed for cozy living and playful spaces.
   Updated: 2026-07-10T13:27:49Z
@@ -1122,7 +1122,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-07-10T13:27:49Z
   Total Products: 8
 - [Orange Cat Plushies](https://www.hopsandpops.com/collections/orange-cat-plushies): Discover the Orange Cat Plushies collection, where each plush is a delightful combination of vibrant colors and charming features. Perfect for adding a pop of color to any bedroom or play space, these plushies make wonderful companions for comforting moments and playful adventures. Embrace the kawaii aesthetic with Hops & Pops and let these cute, squishy stuffed animals bring joy to your life.
-  Updated: 2026-10-21T11:07:28Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 7
 - [White Happy Cat Plushies](https://www.hopsandpops.com/collections/white-happy-cat-plushies): Discover the charm of White Happy Cat Plushies from Hops & Pops! These adorable plush companions are designed with cheerful expressions and a soft, white fur that adds a touch of joy to any space. Perfect for bedroom decor, collecting, or gift-giving, these stuffed animals embody a cozy and kawaii aesthetic, making every moment a little more joyful.
   Updated: 2026-07-10T13:27:03Z
@@ -1140,7 +1140,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-07-10T13:27:45Z
   Total Products: 4
 - [Small Sitting Cat Plushies](https://www.hopsandpops.com/collections/small-sitting-cat-plushies): Discover the charm of Small Sitting Cat Plushies from Hops & Pops. Perfectly sized for cozy spaces, these cute and squishy companions make delightful additions to any bedroom decor. Their adorable expressions invite warmth and joy, embodying the kawaii aesthetic that brings playfulness to your living space. Ideal for gift-giving or collecting, these plushies offer comfort and style.
-  Updated: 2026-11-07T12:04:23Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 5
 - [Gray Standing Cat Plushies](https://www.hopsandpops.com/collections/gray-standing-cat-plushies): Welcome to the charming world of Gray Standing Cat Plushies by Hops & Pops. These delightful plush companions offer a perfect blend of comfort and style, making them ideal for bedroom decor, thoughtful gifts, or simply adding a touch of kawaii to any space. With their cute and squishy design, these stuffed animals are a staple for cozy living and playful spaces, embodying the essence of Hops & Pops.
   Updated: 2026-09-04T11:14:25Z
@@ -1167,13 +1167,13 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
   Updated: 2026-07-10T13:12:42Z
   Total Products: 0
 - [Small Round Cat Plushies](https://www.hopsandpops.com/collections/small-round-cat-plushies): Discover the charm of Small Round Cat Plushies from Hops & Pops. These adorable plush companions are perfect for adding a touch of kawaii to any room. Their cute, round shape makes them a delightful addition to your decor, whether it's for your bedroom, office, or any cozy space. Ideal for gift-giving, collecting, or simply enjoying a moment of comfort, these plushies embody the playful and cozy lifestyle that Hops & Pops is known for.
-  Updated: 2026-10-21T11:07:28Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 6
 - [Round Happy Cat Plushies](https://www.hopsandpops.com/collections/round-happy-cat-plushies): Welcome to the delightful world of Round Happy Cat Plushies by Hops & Pops. These charming plush companions are perfect for adding a touch of joy to your home decor or gifting to someone special. With their adorable round shape and cheerful expressions, they embody the kawaii aesthetic, making them ideal for cozy living and playful spaces. Each plush is designed to bring comfort and smiles, perfect for any collection of plushies or stuffed animals.
   Updated: 2026-09-04T11:14:25Z
   Total Products: 4
 - [Gray Round Cat Plushies](https://www.hopsandpops.com/collections/gray-round-cat-plushies): Welcome to the world of Gray Round Cat Plushies, where every plush offers comfort and joy. These adorable companions are perfect for adding a touch of kawaii charm to any bedroom or play space. Whether you're a collector, gift-giver, or simply someone who loves cozy living, Hops & Pops has designed these plushies to bring endless smiles.
-  Updated: 2026-09-11T11:11:54Z
+  Updated: 2026-11-30T12:05:41Z
   Total Products: 5
 - [Happy Sleeping Cat Plushies](https://www.hopsandpops.com/collections/happy-sleeping-cat-plushies): Introducing the Happy Sleeping Cat Plushies collection by Hops & Pops, where each plush friend embodies serene slumber and happiness. Perfect as a stuffed animal companion for your bedroom or a delightful gift for loved ones, these plushies bring a touch of cute and kawaii charm to any space. Embrace the cozy living lifestyle with these squishy friends that promise comfort and joy.
   Updated: 2026-07-10T13:27:49Z
