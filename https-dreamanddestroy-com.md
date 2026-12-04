@@ -6,75 +6,68 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-09-01T05:30:25Z
 - Contact Email: david@dreamanddestroy.com
-- Updated At: 2026-11-27T00:51:04.512Z
+- Updated At: 2026-12-04T00:58:20.820Z
 
 ## Products
 
 - [VICKY TIEL BLUE RUCHED BOW GOWN](https://dreamanddestroy.com/products/vicky-tiel-blue-ruched-bow-gown): Shop the stunning VICKY TIEL BLUE RUCHED BOW GOWN, size 2, brand new, never worn, perfect for a chic and elegant look!
-  Updated: 2026-07-14T22:17:27Z
+  Updated: 2026-11-28T15:01:00Z
   Vendor: vicky tiel
   Product Type: women
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/products/Myproject-1-2023-01-05T124736.222.jpg?v=1677404299
   Price: $250.00 USD
 - [AKRIS PUNTO BLACK WOOL BLEND RIDING ZIPPER PANTS](https://dreamanddestroy.com/products/akris-punto-black-wool-blend-riding-zipper-pants): Discover the elegance of AKRIS PUNTO BLACK WOOL BLEND RIDING ZIPPER PANTS, featuring a chic riding seam detail and zippers for a modern touch.
-  Updated: 2026-07-08T21:39:54Z
+  Updated: 2026-11-28T14:59:20Z
   Vendor: Akris punto
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/6ccd5e33-1ed6-44a8-81e4-cdacdf794512.jpg?v=1757115438
   Price: $300.00 USD
 - [RALPH LAUREN BLACK LABEL GUNMETAL WAX WIDE LEG JEANS I](https://dreamanddestroy.com/products/ralph-lauren-black-label-gunmetal-wax-wide-leg-jeans): Shop the RALPH LAUREN BLACK LABEL GUNMETAL WAX WIDE LEG JEANS I, never worn and in excellent condition. Perfect for a trendy, stylish look!
-  Updated: 2026-07-16T03:51:24Z
+  Updated: 2026-11-28T14:58:26Z
   Vendor: Ralph Lauren Black Label
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/e7cdc934-d9c5-45a5-8996-27421578b878.jpg?v=1757115914
   Price: $400.00 USD
 - [JOHN ELLIOTT THE CAST 2 SPRING DIRTY JEANS](https://dreamanddestroy.com/products/bnwt-john-elliott-the-cast-2-spring-dirty-jeans-1): Shop original JOHN ELLIOTT THE CAST 2 SPRING DIRTY JEANS. Slim fit, brand new, with unique factory markings. Ideal for style enthusiasts!
-  Updated: 2026-11-16T16:24:23Z
+  Updated: 2026-11-28T14:57:34Z
   Vendor: John Elliott
   Product Type: MEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/JOHN_ELLIOTT_THE_CAST_2_SPRING_DIRTY_JEANS.jpg?v=1780711227
   Price: $450.00 USD
 - [MARGIELA WHITE LABEL MAIN LINE WIDE LEG PAPER BAG PANTS](https://dreamanddestroy.com/products/margiela-white-label-main-line-wide-leg-paper-bag-pants): Explore the MARGIELA WHITE LABEL MAIN LINE WIDE LEG PAPER BAG PANTS—crafted in a luxurious cotton-silk blend with a chic paper bag waist design.
-  Updated: 2026-11-16T16:22:31Z
+  Updated: 2026-12-01T07:19:53Z
   Vendor: Maison Margiela
   Product Type: WOMEN
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/dda6ff38-3616-4ce3-86cc-25f5e49d1d85.jpg?v=1757119026
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Margiela_pants.jpg?v=1795838398
   Price: $650.00 USD
 - [HERVE LEGER Metallic Bandage Dress](https://dreamanddestroy.com/products/herve-leger-bandage-bodycon-mini-bondage-metallic-dress-m): HERVE LEGER SILVER BANDAGE DRESS IN A SIZE MEDIUM.
-  Updated: 2026-11-16T16:20:33Z
+  Updated: 2026-11-28T14:55:42Z
   Vendor: Herve Leger
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/HERVE_LEGER_BANDAGE_DRESS.jpg?v=1791502991
   Price: $495.00 USD
 - [ADER ERROR 2020 Runway Cropped Sweater](https://dreamanddestroy.com/products/ader-error-2020-runway-cropped-sweater): Shop the ADER ERROR 2020 Runway Cropped Sweater, an avant-garde piece in pristine condition, perfect for a stylish fall/winter look.
-  Updated: 2026-11-16T16:19:27Z
+  Updated: 2026-11-28T14:27:13Z
   Vendor: ADER ERROR
   Product Type: MEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/441b3c61-2f8b-488d-bb3f-204773702b66.jpg?v=1757120380
-  - [M / Cream](https://dreamanddestroy.com/products/ader-error-2020-runway-cropped-sweater?variant=44859639234755)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/03b7b206-8a80-430e-bef2-45f043ac3d9f.jpg?v=1757120380
-    Price: $300.00 USD
-  - [MEDIUM / CREAM](https://dreamanddestroy.com/products/ader-error-2020-runway-cropped-sweater?variant=54119791493315)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/03b7b206-8a80-430e-bef2-45f043ac3d9f.jpg?v=1757120380
-    Price: $300.00 USD
+  Price: $300.00 USD
 - [HELMUT LANG PARACHUTE STRAPS JACKET](https://dreamanddestroy.com/products/helmut-lang-parachute-straps-jacket): Discover the stylish HELMUT LANG PARACHUTE STRAPS JACKET, featuring iconic bondage straps in pristine condition. Perfect for any modern wardrobe.
-  Updated: 2026-11-16T04:16:57Z
+  Updated: 2026-11-28T14:54:16Z
   Vendor: Helmut Lang
   Product Type: vintage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/707fecad-c2a7-4696-a53a-ea7381b28b99.jpg?v=1757120941
   Price: $1,250.00 USD
 - [MOLLIE PARNIS STUDIO COUTURE DRESS](https://dreamanddestroy.com/products/mollie-parnis-studio-couture-dress): Discover the MOLLIE PARNIS STUDIO COUTURE DRESS, a stunning size 6 piece with dolman sleeves and pristine condition. Perfect for your elegant wardrobe!
-  Updated: 2026-11-16T04:15:27Z
+  Updated: 2026-11-28T14:52:33Z
   Vendor: MOLLIE PARNIS
   Product Type: vintage
   Availability: Available
@@ -207,7 +200,7 @@
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/4bc14c35-bea5-44b8-9f51-b98f38ac0d38.jpg?v=1757206283
   Price: $750.00 USD
 - [FABIANA FILIPPI CROPPED PINSTRIPE ELASTIC WAIST PANTS](https://dreamanddestroy.com/products/fabiana-filippi-cropped-pinstripe-elastic-waist-pants): Shop FABIANA FILIPPI CROPPED PINSTRIPE ELASTIC WAIST PANTS in size XXS. Like new, only $895! Check measurements for your perfect fit.
-  Updated: 2026-11-16T16:10:34Z
+  Updated: 2026-11-28T14:49:04Z
   Vendor: Fabiana Filippi
   Product Type: WOMEN
   Availability: Available
@@ -221,133 +214,140 @@
     Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/FABIANA_FILIPPI_CROPPED_PINSTRIPE_ELASTIC_WAIST_PANTS.jpg?v=1780876620
     Price: $350.00 USD
 - [THE ROW STRATTON STRETCH DENIM CROPPED HIGH RISE LEGGINGS](https://dreamanddestroy.com/products/the-row-stratton-stretch-denim-cropped-high-rise-leggings): Shop THE ROW STRATTON STRETCH DENIM CROPPED HIGH RISE LEGGINGS in size L. Perfect condition with detailed measurements for the ideal fit. Limited find!
-  Updated: 2026-11-16T16:10:10Z
+  Updated: 2026-11-28T14:48:07Z
   Vendor: THE ROW
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/25b84d83-6da0-47df-aa5d-b3a42c1cee90.jpg?v=1764987078
   Price: $500.00 USD
 - [Eskandar Oversized Rich Tweed Boucle Coat Jacket](https://dreamanddestroy.com/products/eskandar-oversized-rich-tweed-boucle-coat-jacket): Discover the Eskandar Oversized Rich Tweed Boucle Coat Jacket, a blend of elegance and sophistication in pristine condition, perfect for any occasion.
-  Updated: 2026-11-16T16:02:34Z
+  Updated: 2026-11-28T14:47:10Z
   Vendor: eskandar
   Product Type: women
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/ebd38799-50e0-463e-ac77-8e246a8edb74.jpg?v=1764990889
   Price: $2,100.00 USD
+- [Goyard Artois MM Tote Bag- Goyardine](https://dreamanddestroy.com/products/goyard-artois-mm-tote-bag-goyardine): Shop the pristine Goyard Artois MM Tote Bag- Goyardine, complete with care cards and dustbag. Authenticity !
+  Updated: 2026-11-28T15:04:02Z
+  Vendor: Goyard
+  Product Type: accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Goyard_Tote.jpg?v=1791500988
+  Price: $4,000.00 USD
 - [TOM FORD BLACK DRESS SPECIAL OCCASION PANTS 38- 6](https://dreamanddestroy.com/products/tom-ford-black-dress-special-occasion-pants-38-6): Elevate your style with TOM FORD BLACK DRESS SPECIAL OCCASION PANTS, designed for comfort and elegance, perfect for any special event.
-  Updated: 2026-11-16T16:01:15Z
+  Updated: 2026-12-01T07:46:48Z
   Vendor: Tom Ford
   Product Type: WOMEN
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Tom_Ford_pants.jpg?v=1780708916
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/tom_ford_pants_7231ced9-7dcb-4d42-a7ee-f97c7022aea6.jpg?v=1795839890
   Price: $650.00 USD
 - [YVES SAINT LAURENT YSL EMBROIDERED NECKTIE](https://dreamanddestroy.com/products/yves-saint-laurent-ysl-embroidered-logo-neck-tie): Elevate your style with the YVES SAINT LAURENT YSL EMBROIDERED NECKTIE, a refined piece perfect for any formal occasion.
-  Updated: 2026-11-16T04:00:13Z
+  Updated: 2026-11-28T14:45:12Z
   Vendor: Saint Laurent
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Saint_Laurent_tie.jpg?v=1781650677
   Price: $150.00 USD
 - [CELINE Geometric Logo Print Neck Tie - Elegant Accessory](https://dreamanddestroy.com/products/celine-geometric-logo-print-neck-tie): Elevate your style with the CELINE GEOMETRIC LOGO PRINT NECK TIE. A perfect blend of sophistication and timeless elegance for any outfit.
-  Updated: 2026-11-16T15:58:31Z
+  Updated: 2026-11-28T14:44:26Z
   Vendor: CÉLINE
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/dbd0f1ab-8742-416b-8eea-7fecc9818fc7.jpg?v=1781650825
   Price: $150.00 USD
-- [COMME DES GARCONS HOMME GEORGE COX DIANO CREEPERS SHOES](https://dreamanddestroy.com/products/comme-des-garcons-homme-george-cox-diano-creepers-shoes-9): BRAND NEW IN BOX COMME DES GARCONS HOMME PLUS X GEORGE COX BLACK ORIGINAL CREEPERS WITH GROMMETS IN A MARKED SIZE 9. THE SHOES WERE TAKEN OUT OF THE PLASTIC BAG JUST TO TAKE THESE IMAGES, I PURCHASED THESE FROM H LORENZO IN LOS ANGELES ONLINE NOT ACTUALLY REALIZING THE POINTED TOE SOMETHING I CANNOT WEAR AS A HAIRSTYLIST DUE TO MOBILITY WITH MY STYLIST CHAIR, MY $700 PURCHASE IS MY LOSS AND YOUR GAIN. NEVER WORN, NEVER TRIED ON AND NEVER TOUCHED THE FLOOR.The Comme des Garçons Homme Plus Spring/Summer 2025 collection presents the Derby shoes in collaboration with George Cox. The creeper-style design features a pointed moc toe in black leather, metal eyelet embellishments at the vamp and sides, and lace-up closure.
-  Updated: 2026-11-16T15:56:14Z
+- [Comme des Garcons Homme Plus x George Cox Diano Creepers Men's Shoes Size 9](https://dreamanddestroy.com/products/comme-des-garcons-homme-george-cox-diano-creepers-shoes-9): Comme des Garçons Homme Plus x George Cox creeper-style Derby shoes from the Spring/Summer 2025 collection. Black leather uppers feature a pointed moc toe, metal grommets across the vamp and sides, and a lace-up closure. Size — Marked 9. Condition — Brand new in the original box. Never worn, tried on, or placed on the floor. Removed from the plastic packaging only for listing photos. Purchase details — Purchased online from H. Lorenzo in Los Angeles for $700.
+  Updated: 2026-11-28T14:42:53Z
   Vendor: COMME DES GARCONS X GEORGE COX
   Product Type: shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/COMME_DES_GARCONS_GEORGE_COX_CREEPERS.jpg?v=1790300291
   Price: $700.00 USD
-- [GABRIELA HEARST GUNNERSBURY CASHMERE MIDI SWEATER](https://dreamanddestroy.com/products/gabriela-hearst-gunnersbury-cashmere-midi-cardigan-sweater-s): GABRIELA HEARST GUNNERSBURY CASHMERE AND SILK BLEND MIDI CARDIGAN SWEATER IN A SOFT HEATHER GRAY THAT WILL FIT A SIZE S. OPEN DESIGN, HIP POCKETS. VARIOUS KNIT USE THROUGHOUT. SUPER SOFT!THE INTERIOR CARE TAG HAS BEEN REMOVED/FALLEN OFF- SEE LAST IMAGE FOR REMNANTS OF THE TAG.RETAILED FOR $2460MEASUREMENTS ARE APPROXIMATE AS THERE ARE NO SHOULDER SEAMS AND AN OPEN DESIGN.SHOULDER: 18 X CHEST: 21 X LENGTH: 36 INCHES.PLEASE NOTE: YOU WILL NOT GET THE IVORY COLOR IN THE STOCK IMAGE. THIS IS FOR BETTER A IMAGE... YOU WILL GET THE HEATHER GRAY THAT I HAVE MULTIPLE IMAGES OF.
-  Updated: 2026-11-16T15:55:52Z
+- [Share Gabriela Hearst Gunnersbury Cashmere Midi Cardigan Sweater Size S](https://dreamanddestroy.com/products/gabriela-hearst-gunnersbury-cashmere-midi-cardigan-sweater-s): Gabriela Hearst Gunnersbury midi cardigan in soft heather gray. Made from a cashmere and silk blend, it features an open front, hip pockets, and a mix of knit textures throughout. Best fits a size Small. Original retail price was $2,460. The interior care tag is missing. Remnants of the tag are visible in the last photo. Approximate Measurements Across shoulder area — 18" Across chest — 21" Length — 36" Shoulder and chest measurements are approximate due to the open front and lack of defined shoulder seams. ColorThe cardigan for  is heather gray, as shown in the item photos. The ivory stock photo shows the design and fit.
+  Updated: 2026-11-28T14:41:55Z
   Vendor: GABRIELA HEARST
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/GABRIELA_HEARST_CASHMERE.jpg?v=1790385060
   Price: $850.00 USD
-- [HELMUT LANG GRAY PLAID PATENT MINI SKIRT](https://dreamanddestroy.com/products/nwot-helmut-lang-gray-plaid-patent-mini-skirt-size-us-0-26): HARD TO FIND! AUTHENTIC HELMUT LANG POLY VINYL COATING MINI SKIRT IN A MARKED SIZE 0- WILL FIT A U.S SIZE 26. THE SKIRT FEATURES A HIDDEN SIDE ZIP, ALINE CUT WITH A VINYL COATING OVER A GRAY PLAID FABRIC WITH SILK TRIM.PRISTINE, UNWORN CONDITION.MEASUREMENTS: WAIST: 13 X HEM: 19.5 X LENGTH: 15
-  Updated: 2026-11-16T15:55:25Z
+- [Helmut Lang Gray Plaid Patent Mini Skirt Avant Garde Size US 0 26 NWOT](https://dreamanddestroy.com/products/nwot-helmut-lang-gray-plaid-patent-mini-skirt-size-us-0-26): Hard-to-find Helmut Lang A-line mini skirt in gray plaid with a vinyl coating, silk trim, and a concealed side zipper. Authentic, unworn, and in pristine condition. Tagged US size 0. The waist measures 13″ laid flat, or approximately 26″ around. Approximate flat measurements Measurement Inches Waist 13″ Hem width 19.5″ Length 15″
+  Updated: 2026-11-28T14:40:42Z
   Vendor: Helmut Lang
   Product Type: women
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Helmut_Lang_Vinyl_skirt.jpg?v=1790385677
   Price: $150.00 USD
-- [GUNEX BY BRUNELLO CUCINELLI  DRESS PANTS](https://dreamanddestroy.com/products/gunex-by-brunello-cucinelli-black-stretch-dress-crease-pants-6): GUNEX BY BRUNELLO CUCINELLI BLACK STRETCH DRESS CREASE PANTS IN A MARKED SIZE 6. FEATURES A BLACK STRETCH COTTON, CREASE DOWN THE CENTER OF LEGS, FLAT FRONT WITH A ZIP CLOSURE. GORGEOUS PANTS.MEASUREMENTS: 16 X INSEAM: 29 X FOOT: 7
-  Updated: 2026-11-16T15:54:44Z
+- [Gunex by Brunello Cucinelli Women's Black Stretch Tailored Dress Pants Size 6](https://dreamanddestroy.com/products/gunex-by-brunello-cucinelli-black-stretch-dress-crease-pants-6): Gunex by Brunello Cucinelli dress pants in black stretch cotton, marked size 6. The flat front and pressed center-leg creases give these trousers a tailored look. Finished with a zip closure. Approximate measurements in inches Waist, laid flat — 16″ Inseam — 29″ Leg opening, laid flat — 7″
+  Updated: 2026-11-28T14:39:15Z
   Vendor: Gunex
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/gunex_by_brunello_cucinelli.jpg?v=1790986294
   Price: $125.00 USD
-- [ENZA COSTA SAILOR DENIM PANTS](https://dreamanddestroy.com/products/enza-costa-wide-leg-sailor-pleats-cotton-twill-denim-pants-6): ENZA COSTA WIDE LEG SAILOR PLEATS COTTON TWILL DENIM PANTS THAT WILL FIT A SIZE 6. THE PANTS FEATURE A WIDE LEG, SLASH POCKETS, SIDE ZIP CLOSURE WITH FRONT PLEATS IN A THICK COTTON TWILL DENIM FABRIC.NO VISIBLE ISSUES.MEASUREMENTS:WAIST: 15 X INSEAM: 33.5 X FOOT: 11.5 X FRONT RISE: 12
-  Updated: 2026-11-16T15:53:52Z
+- [Enza Costa Ivory Cotton Twill Denim Sailor Pants Pleated Wide Leg](https://dreamanddestroy.com/products/enza-costa-wide-leg-sailor-pleats-cotton-twill-denim-pants-6): Enza Costa sailor-style pants in heavyweight cotton twill denim. Front pleats and a 12″ front rise complement the wide-leg cut. Finished with slash pockets and a side zip closure. Estimated to fit a size 6. Compare the measurements below with a pair you own to confirm fit. No visible flaws. Approximate measurements in inches Measurement Inches Waist, laid flat 15″ Front rise 12″ Inseam 33.5″ Leg opening, laid flat 11.5″
+  Updated: 2026-11-28T14:38:30Z
   Vendor: Enza Costa
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/ENZA_COSTA_WIDE_LEG_PANTS.jpg?v=1790986787
   Price: $250.00 USD
-- [Alexander McQueen MCQ Swallow sweater](https://dreamanddestroy.com/products/alexander-mcqueen-mcq-swallow-embroidered-crewneck-sweater): ALEXANDER MCQUEEN MCQ SWALLOW BIRDS OF PREY EMBROIDERED CREWNECK SWEATER IN A MARKED SIZE SMALL. THE ITEM IS IN PRISTINE CONDITION WITH NO VISIBLE ISSUES.MEASUREMENTS:SHOULDER: 20 X CHEST: 19 X LENGTH: 22.5
-  Updated: 2026-11-16T15:53:27Z
+- [Share McQ Alexander McQueen Swallow Bird Embroidered Crewneck Sweater Size Small](https://dreamanddestroy.com/products/alexander-mcqueen-mcq-swallow-embroidered-crewneck-sweater): McQ Alexander McQueen crewneck sweater featuring embroidered Swallow Birds of Prey artwork. Tagged size Small and in pristine condition with no visible flaws. Approximate flat measurements Measurement Inches Shoulder to shoulder 20″ Chest, pit to pit 19″ Length 22.5″
+  Updated: 2026-11-28T14:37:37Z
   Vendor: Alexander McQueen
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/alexander_mcqueen_crewneck.jpg?v=1790988521
   Price: $200.00 USD
-- [BARBARA I GONGINI BLACK LINEN JACKET](https://dreamanddestroy.com/products/barbara-i-gongini-black-linen-avant-garde-jacket-38-m): BARBARA I GONGINI BLACK LINEN DISCONNECTED ASYMMETRICAL AVANT GARDE JACKET IN A MARKED SIZE 38- FITS A U.S SIZE S/M BEST (SMALL IF PREFERRED OVERSIZED FOR LAYERING). THE JACKET IS INSANE! IT FEATURES A PATCHWORK DESIGN IN BLACK LINEN THAT IS PIECED TOGETHER AND ATTACHED WITH MULTIPLE BLACK MATTE BUTTONS. THERE IS A SINGLE CURVED FRONT CHEST POCKET, ONE ARMPIT THE SLEEVE IS ATTACHED BY BUTTONS WITH A HOLE IN THE ARMPIT- THE OTHER OTHER SLEEVE FEATURES A DOLMAN SLEEVE WITH NO BUTTONS. THE HEM IS ASYMMETRICAL WITH A PANEL THAT IS ATTACHED TO THE THE PANEL WITH BUTTONS FOR AN AVANT GARDE CUT- PERFECT FOR LAYERING (AS STYLED ON THE FIRST IMAGE ON THE MODEL) UNISEX ITEM THIS IS FROM THE FALL/WINTER 2016 COLLECTION SHOWS AT THE COPENHAGEN FASHION WEEK.PLEASE NOTE: THE JACKET IS SOLID BLACK, SOME OF THE IMAGES WERE LIGHTENED/BRIGHTENED SO YOU CAN SEE THE DESIGN OF THE ITEM.MEASUREMENTS: SHOULDER: 30 X CHEST: 29 AND LENGTH (LONGEST PIECE): 52
-  Updated: 2026-11-16T15:53:00Z
+- [Barbara I Gongini Black Linen Deconstructed Asymmetric Avant Garde Jacket 38 M](https://dreamanddestroy.com/products/barbara-i-gongini-black-linen-avant-garde-jacket-38-m): Barbara I Gongini solid black linen jacket from the Fall/Winter 2016 collection, shown at Copenhagen Fashion Week. The deconstructed patchwork panels are joined with matte black buttons. One sleeve attaches with buttons and leaves an opening at the underarm, while the other is a dolman sleeve. A curved chest pocket and a long button-attached panel finish the asymmetrical hem. Size & FitMarked size 38. Best fits a U.S. Small or Medium, with an oversized fit on a Small that works well for layering. Approximate Measurements (inches) Shoulder — 30" Chest — 29" Length at longest point — 52" The jacket is solid black. Some listing photos were brightened to show the construction and button details.
+  Updated: 2026-11-28T14:36:39Z
   Vendor: BARBARA I GONGINI
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/BARBARA_I_GONGINI_JACKET.jpg?v=1791502139
   Price: $1,200.00 USD
-- [ST. JOHN COLLECTION PRINT STRETCH BLOUSE](https://dreamanddestroy.com/products/bnwt-st-john-white-label-multi-print-stretch-blouse): BNWT ST. JOHN WHITE LABEL COLLECTION MULTI PRINT STRETCH BLOUSE IN A MARKED SIZE LARGE. VISCOSE AND SPANDEX FABRIC IN A GREEN PYTHON PRINT. PRISTINE, UNWORN CONDITION.MEASUREMENTS:SHOULDER: 19 X CHEST: 21 X LENGTH: 25RETAILED FOR: $395
-  Updated: 2026-11-16T15:51:41Z
+- [St John White Label Collection Snakeskin Animal Print Skirt NWT](https://dreamanddestroy.com/products/bnwt-st-john-white-label-multi-print-stretch-blouse): St. John White Label Collection blouse in a multicolor green python print. Made from a stretchy viscose-spandex blend and marked size Large. Brand new with original tags attached. Pristine, unworn condition. Originally retailed for $395. Approximate measurements in inches Shoulder — 19″ Chest — 21″ Length — 25″
+  Updated: 2026-11-28T14:35:24Z
   Vendor: St. John
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/St._John_blouse.jpg?v=1791673846
   Price: $250.00 USD
-- [SHIRIN GUILD JACKET](https://dreamanddestroy.com/products/shirin-guild-tiered-tuxedo-button-closure-jacket-large): SHIRIN GUILD TUXEDO LIKE JACKET IN A MARKED SIZE LARGE. THE JACKET FEATURES AN ACETATE AND VISCOSE BODY, WITH A HIGH- LOW DESIGN, BUTTON CLOSURE, LONG SLEEVES, SHARP LAPELS, TIERED HEM AT THE BACK WITH A SLIT AT THE BACK HEM. FULLY LINED AND IN STUNNING CONDITION. RELAXED FIT.MEASUREMENTS:SHOULDER: 18 X CHEST: 23 X BACK LENGTH: 26 X FRONT LENGTH: 23 X WAIST APPROX AREA: 22
-  Updated: 2026-11-16T15:51:15Z
+- [Share Shirin Guild Black Tiered Tuxedo Jacket Asymmetric Hem Avant Garde Blazer](https://dreamanddestroy.com/products/shirin-guild-tiered-tuxedo-button-closure-jacket-large): Shirin Guild tuxedo-style jacket in an acetate and viscose blend, tagged size Large. Cut for a relaxed fit with sharp lapels, long sleeves, and a button-front closure. The high-low hem falls longer at the back, where it features tiered detailing and a slit. Fully lined and in excellent condition. Approximate flat measurements Measurement Inches Shoulder to shoulder 18″ Chest, pit to pit 23″ Waist area 22″ Front length 23″ Back length 26″
+  Updated: 2026-11-28T14:34:34Z
   Vendor: Shirin Guild
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Shirin_Guild_Jacket.jpg?v=1791674611
   Price: $375.00 USD
-- [Vintage Christian Dior Tuxedo Jacket](https://dreamanddestroy.com/products/vintage-christian-dior-tuxedo-jacket-44r-union-made): VINTAGE AND AUTHENTIC CHRISTIAN DIOR BLACK TUXEDO JACKET THAT FITS A 54R- U.S 44R. THE JACKET FEATURES A BLACK WOOL BODY WITH SILK LAPELS AND PIPING ALONG THE POCKETS. THE JACKET IS IN PRISTINE CONDITION WITH NO VISIBLE ISSUES. FULLY LINED AND IS UNION MADE IN THE UNITED STATES.PLEASE NOTE: ITEM PHOTOGRAPHED IN NATURAL LOFT LIGHTING. ITEM IS SOLID BLACK.HARD TO FIND, PERFECT SIZE. ALTHOUGH SIZE IS UNMARKED THE CHEST IS AT A 54R/44R U.S. FOLLOW MEASUREMENTS BELOW:SHOULDER: 19 X CHEST: 22 X LENGTH: 31.
-  Updated: 2026-11-16T15:50:47Z
+- [Vintage Christian Dior Men's Black Wool Tuxedo Jacket Blazer 44R Union Made](https://dreamanddestroy.com/products/vintage-christian-dior-tuxedo-jacket-44r-union-made): Authentic vintage Christian Dior tuxedo jacket in solid black wool with silk lapels and piped pockets. Fully lined and union-made in the USA. In pristine vintage condition with no visible flaws. Size is unmarked. Estimated fit is US 44R / EU 54R. Compare the measurements below with a jacket you own to check the fit. Photographed in natural loft lighting. The fabric is solid black. Approximate measurements Measurement Inches Shoulder to shoulder 19″ Chest, laid flat 22″ Length 31″
+  Updated: 2026-11-28T14:33:36Z
   Vendor: Dior
   Product Type: vintage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Christian_Dior_Tuxedo_Jacket.jpg?v=1791675059
   Price: $200.00 USD
-- [LAFAYETTE 148 Baby Blue Oversized Jacket](https://dreamanddestroy.com/products/lafayette-148-baby-blue-oversize-pleated-ruched-3-4-sleeve-blazer-jacket-l-12-14): LAFAYETTE 148 Baby Blue Oversize Pleated Ruched 3/4 Sleeve Blazer Jacket in a marked size Large. Features cinched sleeves, open design with sharp lapels, long cut fit and in pristine condition.Size: Large = 12/14 USColor: baby blueBust 46" (23" laying flat)Length 31"Shoulder/Shoulder 17"Sleeve Length 20"Open Front Oversize Blazer JacketRuched, Pleated 3/4 SleeveSide Seam PocketsLinedNon-Stretch Fabric71% Acetate, 29% Polyester
-  Updated: 2026-11-16T15:50:22Z
+- [Lafayette 148 New York Baby Blue Oversized Blazer Ruched 3/4 Sleeve Jacket](https://dreamanddestroy.com/products/lafayette-148-baby-blue-oversize-pleated-ruched-3-4-sleeve-blazer-jacket-l-12-14): Lafayette 148 baby blue blazer with a long, oversized cut, an open front, and sharp lapels. Pleated, ruched three-quarter sleeves add shape, and side-seam pockets keep the front clean. Fully lined in a non-stretch fabric made of 71% acetate and 29% polyester. Tagged size Large (US 12–14). In pristine condition. Approximate measurements Measurement Inches Bust 46″ around (23″ laid flat) Shoulder to shoulder 17″ Sleeve length 20″ Jacket length 31″
+  Updated: 2026-11-28T14:32:38Z
   Vendor: Lafayette 148 New York
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Lafayette_jacket.jpg?v=1791676094
   Price: $300.00 USD
-- [Noah NYC Houndstooth Flannel Shirt](https://dreamanddestroy.com/products/noah-nyc-houndstooth-flannel-button-down-shirt-mens-xs): NOAH HOUNDSTOOTH BUTTON DOWN IN A MARKED SIZE XS. THE SHIRT FEATURES LONG SLEEVES, BUTTON DOWN, COLLARED AND IS IN EXCELLENT CONDITION. IN A BRUSHED FELT LIKE COTTON.MEASUREMENTS:SHOULDER: 17 X CHEST: 20 X LENGTH: 28RETAILED AT: 198
-  Updated: 2026-11-16T15:49:53Z
+- [Noah NYC Men's Blue Houndstooth Flannel Button Down Shirt XS Streetwear](https://dreamanddestroy.com/products/noah-nyc-houndstooth-flannel-button-down-shirt-mens-xs): Noah houndstooth shirt in brushed cotton with a soft, felt-like texture. Features a collar, long sleeves, and a button-down front. Tagged size XS and in excellent condition. Originally retailed for $198. Approximate flat measurements Measurement Inches Shoulder to shoulder 17″ Chest, pit to pit 20″ Length 28″
+  Updated: 2026-11-28T14:31:40Z
   Vendor: NOAH
   Product Type: MEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/NOAH_NYC_SHIRT.jpg?v=1791676602
   Price: $110.00 USD
-- [Marrika Nakk Floral Boho Wedding Mariposa Dress 0/S](https://dreamanddestroy.com/products/marrika-nakk-floral-lace-dress-tiered-boho-wedding-mariposa-dress-0-s): AUTHENTIC MARRIKA NAKK BOHO WEDDING DRESS IN A RELEASED ONE SIZE FITS ALL- SEE MEASUREMENTS BELOW. THE DRESS IS A CURRENT DESIGN AND CAME IN 3 DIFFERENT DESIGNS, THIS DRESS WAS THE WEDDING RELEASE AND FEATURES LONGER LACE AT THE BOTTOM. SEE LAST IMAGE SHOWCASING THE DRESS ON HER BUSINESS PAGE.THE DRESS FEATURES AND OVERSIZED BOHO FIT IN A WHITE BODY WITH PURPLE FLORAL PRINT WITH TIERED WITH LACE AT THE HEM AND THE OPERA SLEEVES. THE DRESS IS LIMITED EDITION AND A SMALL RELEASE.NO CONDITION ISSUES TO MENTION. SHOULDER: 20 X CHEST: 22 X WAIST: 24 X LENGTH WITH THE LONGEST PORTION OF LACE: 51.
-  Updated: 2026-11-16T15:49:00Z
+- [Marrika Nakk Mariposa Floral Lace Tiered Boho Romantic Wedding Dress](https://dreamanddestroy.com/products/marrika-nakk-floral-lace-dress-tiered-boho-wedding-mariposa-dress-0-s): Authentic Marrika Nakk limited-edition boho wedding dress in white with a purple floral print. This wedding release features a relaxed, oversized silhouette, opera sleeves, and a tiered hem finished with extended lace. The final listing photo shows the dress on Marrika Nakk’s business page. Released in one size. Compare the flat measurements below with a dress you own to check the fit. No visible condition issues. Approximate flat measurements Measurement Inches Shoulder to shoulder 20″ Chest, pit to pit 22″ Waist 24″ Length to longest point of lace 51″
+  Updated: 2026-11-28T14:30:50Z
   Vendor: Marrika Nakk
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Marikka_nakk_dress.jpg?v=1791677922
   Price: $400.00 USD
-- [Needles Deconstructed H.D. Sweatpants Cotton French Terry Purple L NEPENTHES](https://dreamanddestroy.com/products/needles-deconstructed-h-d-sweatpants-cotton-french-terry-purple-l-nepenthes): BRAND NEW WITH TAGS NEEDLES HD DECONSTRUCTED TERRY SWEATPANTS IN THE HARD TO FIND FADED PURPLE COLORWAY IN A SIZE LARGE. THE PANTS FEATURE A FADED BODY, WITH THE SIGNATURE BUTTERFLY LOGO AT THE THIGH, ZIP POCKETS, HIDDEN DRAWSTRING ELASTIC WAISTBAND WITH A SLIGHT BARREL LEG FIT.THESE ARE SOLD OUT WORLDWIDE!!!THESE WERE PURCHASED IN SEOUL AT THE FAMED BEAKER STORE. I HAD TO GO TO 3 STORES IN SEOUL TO FIND THESE AND GOT THE LAST PAIR. I LOST 40 POUNDS AND THESE JUST NO LONGER WORK AS THEY ARE VERY LOOSE FITTING.MEASUREMENTS:WAIST: 16.5 X INSEAM: 30 X FOOT: 14.5 X FRONT RISE: 15.5Highlights- purple- distressed finish- butterfly motif on the front- elasticated waistband- wide leg
-  Updated: 2026-10-12T14:26:30Z
+- [Needles H.D. Deconstructed Purple Cotton French Terry Sweatpants L Nepenthes](https://dreamanddestroy.com/products/needles-deconstructed-h-d-sweatpants-cotton-french-terry-purple-l-nepenthes): Brand new with tags, these Needles H.D. Deconstructed Terry Sweatpants are a size Large in the hard-to-find faded purple colorway. They have a loose, wide-leg fit with a slight barrel shape, a distressed finish, and the signature Needles butterfly logo at the thigh. Details include zip pockets and an elastic waistband with a concealed drawstring. Purchased at BEAKER in Seoul for ₩565,000. A redacted receipt photo is included in the listing images as proof of purchase. The original receipt will be kept for privacy. Measurements (inches) Waist — 16.5" Inseam — 30" Leg opening — 14.5" Front rise — 15.5"
+  Updated: 2026-11-28T14:29:20Z
   Vendor: Needles
   Product Type: MEN
   Availability: Available
@@ -361,19 +361,19 @@
   Updated: 2026-07-08T21:45:30Z
   Total Products: 17
 - [Vintage](https://dreamanddestroy.com/collections/vintage): Used, Pre-owned, Deadstock items of clothing. Vintage t-shirts and street styles from around the world.
-  Updated: 2026-11-16T04:03:45Z
+  Updated: 2026-11-28T02:54:12Z
   Total Products: 21
 - [Men](https://dreamanddestroy.com/collections/men): High End Luxury Clothing For Men.
-  Updated: 2026-11-16T04:24:37Z
+  Updated: 2026-11-28T02:57:31Z
   Total Products: 31
 - [Women](https://dreamanddestroy.com/collections/women): High End Luxury Items for Women.
-  Updated: 2026-11-16T04:22:26Z
+  Updated: 2026-11-28T03:03:58Z
   Total Products: 92
 - [Shoes](https://dreamanddestroy.com/collections/shoes): A Collection of Men and Women's shoes
-  Updated: 2026-11-16T03:56:06Z
+  Updated: 2026-11-28T02:42:49Z
   Total Products: 14
 - [Collection of Accessories](https://dreamanddestroy.com/collections/best-fashion-accessories): Explore our collection of accessories that elevate your style and complement your wardrobe. Discover unique designs and quality craftsmanship.
-  Updated: 2026-10-08T23:16:30Z
+  Updated: 2026-11-28T03:03:58Z
   Total Products: 18
 - [BIOGRAPHY FOR DAVID GARCIA AND JOVAN TOWNSEND](https://dreamanddestroy.com/collections/about-us-biography): BIOGRAPHY FOR DAVID GARCIA AND JOVAN TOWNSEND. GET TO KNOW THE STYLISTS THAT BRING YOU  THE ITEMS AVAILABLE.
   Updated: 2026-07-08T21:34:16Z
@@ -381,8 +381,8 @@
 
 ## Store Pages
 
-- [Biography for David Garcia and Jovan Townsend](https://dreamanddestroy.com/pages/biography-for-david-garcia-and-jovan-townsend): Biography for David Garcia and Jovan Townsend DAVID GARCIA David graduated from the renowned FIDM in Los Angeles, Ca. in 2005. Having a reputation ...
-  Updated: 2026-11-22T09:19:23Z
+- [Biography for David Garcia and Jovan Townsend](https://dreamanddestroy.com/pages/biography-for-david-garcia-and-jovan-townsend): DAVID GARCIA CREATOR · DESIGNER · SCREEN PRINTER A 2005 graduate of the renowned Fashion Institute of Design & Merchandising (FIDM) in Los Angeles,...
+  Updated: 2026-11-29T03:06:29Z
 - [CONTACT INFORMATION- GET A HOLD OF US](https://dreamanddestroy.com/pages/contact-information-get-a-hold-of-us): CONTACT INFORMATION- GET A HOLD OF US. WE HAVE ENABLED THE MUCH QUICKER CHAT FEATURE, PLEASE EXPECT A RESPONSE WITHIN 60 MINUTES OF SENDING IN A RE...
   Updated: 2026-04-02T02:23:22Z
 
