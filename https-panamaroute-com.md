@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2025-04-23T15:52:29Z
 - Contact Email: stefano@panamaroute.com
-- Updated At: 2026-11-27T00:56:38.815Z
+- Updated At: 2026-12-04T00:58:03.640Z
 
 ## Products
 
@@ -1958,7 +1958,7 @@
 - [Shipping Policy](https://panamaroute.com/policies/shipping-policy)
   Updated: 2026-11-05T04:44:36Z
 - [Refund Policy](https://panamaroute.com/policies/refund-policy)
-  Updated: 2026-10-20T09:54:05Z
+  Updated: 2026-11-30T17:01:54Z
 - [Terms of Service](https://panamaroute.com/policies/terms-of-service)
   Updated: 2026-10-20T08:37:04Z
 - [Contact Information](https://panamaroute.com/policies/contact-information)
