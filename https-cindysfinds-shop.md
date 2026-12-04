@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2026-08-09T03:23:04Z
 - Contact Email: mzsk55@icloud.com
-- Updated At: 2026-11-27T00:16:21.828Z
+- Updated At: 2026-12-04T00:20:04.530Z
 
 ## Products
 
 - [The Sierra Satchel - Goat Leather Bag with Brass Hardware](https://cindysfinds.shop/products/the-sierra-satchel-goat-leather): The Sierra Satchel is a brown genuine goat leather purse with running stitches, a semi-glossy surface, cotton interior, brass hardware, and multiple pockets.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-12-03T16:22:56Z
   Vendor: Classy Leather Bags
   Product Type: Crossbody Bags
   Availability: Available
@@ -20,12 +20,12 @@
     Availability: Available
     Price: $59.99 USD
   - [13 Inch](https://cindysfinds.shop/products/the-sierra-satchel-goat-leather?variant=50175394545921)
-    Availability: Available
+    Availability: Not Available
     Price: $69.99 USD
 - [Silicone Strap Apple Watch Bands for Series 1 to 6 and SE](https://cindysfinds.shop/products/silicone-strap-apple-watch-bands): Silicone Strap Apple Watch Bands are compatible with Apple Watch Series 6, SE, Series 1 through 5, and watch sizes 38mm, 40mm, 42mm, and 44mm.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-12-03T13:32:42Z
   Vendor: Vogueen
-  Product Type: 
+  Product Type: Watch Bands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/product-image-1647991513.jpg?v=1794745642
   - [Cornflower / 38 or 40 mm M-L](https://cindysfinds.shop/products/silicone-strap-apple-watch-bands?variant=50175394644225)
@@ -229,9 +229,9 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/product-image-1647991573.jpg?v=1794745512
     Price: $19.90 USD
 - [Eberlestock Fade Sling – Ambidextrous Lightweight EDC Bag](https://cindysfinds.shop/products/eberlestock-fade-sling-lightweight-edc-bag-ccw-pocket): Eberlestock Fade Sling is a lightweight, ambidextrous EDC bag with a loop-lined interior, CCW back panel, YKK zippers, and passthroughs for comms wires and hydration systems.
-  Updated: 2026-11-26T19:31:10Z
+  Updated: 2026-12-03T13:32:43Z
   Vendor: Atomic Defense
-  Product Type: 
+  Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/FS1MO-sqaure_e51b0e29-34e9-478d-8d18-549a649eea6b.webp?v=1794745473
   - [Steel](https://cindysfinds.shop/products/eberlestock-fade-sling-lightweight-edc-bag-ccw-pocket?variant=50175397888257)
@@ -247,7 +247,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/FS1MO-sqaure_e51b0e29-34e9-478d-8d18-549a649eea6b.webp?v=1794745473
     Price: $95.20 USD
 - [Superbloom - Sweet Lemon Oolong Tea | Citrus Floral Blend](https://cindysfinds.shop/products/superbloom-sweet-lemon-oolong-green-tea): Superbloom - Sweet Lemon Oolong Tea offers bright floral and soft mineral notes, with sweet lemon custard flavor. Enjoy it hot with wildflower honey or iced.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-12-03T23:19:05Z
   Vendor: August Uncommon Tea
   Product Type: Beverages > Teas > Oolong Teas
   Availability: Available
@@ -264,10 +264,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/1069S_Superbloom_4_cup_delxue_sample_2020-08_Inventory_Reshoot3087_1.jpg?v=1794743510
     Price: $4.99 USD
-- [Anti-Wrinkle Forehead Patches | Hydrogel Skin Renewal Formula](https://cindysfinds.shop/products/anti-wrinkle-forehead-patches): Anti-Wrinkle Forehead Patches feature an inner hydrogel layer with an anti-aging formula. Apply to help relax facial muscles and create a smooth, refreshed look.
-  Updated: 2026-11-26T19:31:15Z
+- [Anti-Wrinkle Forehead Patches – Hydrogel | Cindy's Finds](https://cindysfinds.shop/products/anti-wrinkle-forehead-patches): Anti-Wrinkle Forehead Patches feature an inner hydrogel layer with an anti-aging formula. Apply to help relax facial muscles and create a smooth, refreshed look.
+  Updated: 2026-12-03T20:26:08Z
   Vendor: Maree
-  Product Type: 
+  Product Type: Skincare Patches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Forehead_patches.webp?v=1794743471
   - [1 item - Complete your routine](https://cindysfinds.shop/products/anti-wrinkle-forehead-patches?variant=50175405097217)
@@ -283,7 +283,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/forehead_patches_3_22_11zon.webp?v=1794743443
     Price: $29.99 USD
 - [SYB Phone Pouch | Neoprene Belt and Pocket Carry Case](https://cindysfinds.shop/products/syb-phone-pouch): The SYB Phone Pouch is made with 3mm thick neoprene and a nickel-cobalt alloy rear lining. Carry your phone on your belt or in your pocket in XL or XXL.
-  Updated: 2026-11-26T22:55:26Z
+  Updated: 2026-12-03T16:49:07Z
   Vendor: Shield Your Body
   Product Type: Mobile Phone Accessories
   Availability: Available
@@ -317,7 +317,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Red_Pouch_w_Phone_1000x1000_20170601_72ec24d5-2427-4bd6-8ec4-9291eeffcf77.jpg?v=1794745360
     Price: $25.48 USD
 - [Umbra Australian Cotton Towels | Plush 600 GSM, Quick-Drying](https://cindysfinds.shop/products/umbra-australian-cotton-towels): Umbra Australian Cotton Towels are made from 100% Australian cotton with a plush 600 GSM weave, subtle triangular print, and quick-drying construction for daily use.
-  Updated: 2026-11-26T21:42:26Z
+  Updated: 2026-12-03T22:53:36Z
   Vendor: Italic
   Product Type: Home - Bath
   Availability: Available
@@ -379,7 +379,7 @@
     Availability: Not Available
     Price: $197.00 USD
 - [Luxe Australian Sateen – 400 Thread Count Cotton Sheet Set](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set): Luxe Australian Sateen sheets are woven from long-staple Australian cotton in smooth sateen, with a subtle sheen that relaxes beautifully over time. 400 thread count.
-  Updated: 2026-11-26T20:11:31Z
+  Updated: 2026-12-03T21:50:13Z
   Vendor: Italic
   Product Type: Home - Bed
   Availability: Available
@@ -424,7 +424,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/8US4A2NhGjSX72_wX9lOD_mtKCN9rR.jpg?v=1794745129
     Price: $246.00 USD
-  - [Ecru & Sage / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177969946881)
+  - [Ecru & Sage / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953770241)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/VO9xlvVLB3Jg_T6CRdJ_p_1_9f290449-42c8-4f69-95db-50a69abae517.jpg?v=1794745102
     Price: $186.00 USD
@@ -444,7 +444,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/VO9xlvVLB3Jg_T6CRdJ_p_1_9f290449-42c8-4f69-95db-50a69abae517.jpg?v=1794745102
     Price: $246.00 USD
-  - [Blue & White / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177969619201)
+  - [Blue & White / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953803009)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/rReZjgN70WfKIJM7vJ7tW_pQCGCafx_1_ebb0e014-e4df-4bca-be59-06125e5f759e.jpg?v=1794745225
     Price: $186.00 USD
@@ -480,15 +480,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Black_Ecru_Mini_Stripe_Sateen_Sheet_5_-_Alvaro.png?v=1794745210
     Price: $246.00 USD
-  - [Black Mini Stripes / California King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177969914113)
+  - [Black Mini Stripes / California King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953835777)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Black_Ecru_Mini_Stripe_Sateen_Sheet_5_-_Alvaro.png?v=1794745210
     Price: $246.00 USD
-  - [Pale Lilac / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970110721)
+  - [Pale Lilac / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953868545)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/feodUJtXFfw6r3dM7F_h0_XhfJO5hD.jpg?v=1794745168
     Price: $171.00 USD
-  - [Pale Lilac / Full](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970143489)
+  - [Pale Lilac / Full](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953901313)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/feodUJtXFfw6r3dM7F_h0_XhfJO5hD.jpg?v=1794745168
     Price: $194.00 USD
@@ -496,15 +496,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/feodUJtXFfw6r3dM7F_h0_XhfJO5hD.jpg?v=1794745168
     Price: $209.00 USD
-  - [Pale Lilac / King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970209025)
+  - [Pale Lilac / King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953934081)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/feodUJtXFfw6r3dM7F_h0_XhfJO5hD.jpg?v=1794745168
     Price: $224.00 USD
-  - [Pale Lilac / California King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970241793)
+  - [Pale Lilac / California King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953966849)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/feodUJtXFfw6r3dM7F_h0_XhfJO5hD.jpg?v=1794745168
     Price: $224.00 USD
-  - [White / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970274561)
+  - [White / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472953999617)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/a0851d66-c055-4bbf-a8b9-f3dbde6ee838_3f86be72-e97d-4541-b997-13822c237ab4.jpg?v=1794745195
     Price: $171.00 USD
@@ -524,19 +524,19 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/a0851d66-c055-4bbf-a8b9-f3dbde6ee838_3f86be72-e97d-4541-b997-13822c237ab4.jpg?v=1794745195
     Price: $224.00 USD
-  - [Pale Blue / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970438401)
+  - [Pale Blue / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472954032385)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/62fcbc75-e2dc-494e-ba62-c0a4c99f9662_414b8591-adcd-4e50-9771-58b97bc6e5c5.jpg?v=1794745118
     Price: $55.00 USD
-  - [Pale Blue / Full](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970471169)
+  - [Pale Blue / Full](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472954065153)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/62fcbc75-e2dc-494e-ba62-c0a4c99f9662_414b8591-adcd-4e50-9771-58b97bc6e5c5.jpg?v=1794745118
     Price: $104.00 USD
-  - [Pale Blue / Queen](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970503937)
+  - [Pale Blue / Queen](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472954097921)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/62fcbc75-e2dc-494e-ba62-c0a4c99f9662_414b8591-adcd-4e50-9771-58b97bc6e5c5.jpg?v=1794745118
     Price: $51.00 USD
-  - [Pale Blue / California King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970536705)
+  - [Pale Blue / California King](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472954130689)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/62fcbc75-e2dc-494e-ba62-c0a4c99f9662_414b8591-adcd-4e50-9771-58b97bc6e5c5.jpg?v=1794745118
     Price: $56.00 USD
@@ -560,11 +560,11 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/47fde68b-f1e7-4323-ab6c-86862c6308bd_1ed6acb3-174a-4a52-b8eb-b991d04b2c1c.jpg?v=1794745229
     Price: $224.00 USD
-  - [Concrete Gray / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970733313)
+  - [Concrete Gray / Twin](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472954163457)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/70076456-bf8a-41e1-9cb4-0759a7837dc2.jpg?v=1794745133
     Price: $55.00 USD
-  - [Concrete Gray / Full](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=50177970766081)
+  - [Concrete Gray / Full](https://cindysfinds.shop/products/luxe-australian-sateen-sheet-set?variant=51472954196225)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/70076456-bf8a-41e1-9cb4-0759a7837dc2.jpg?v=1794745133
     Price: $69.00 USD
@@ -584,22 +584,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/70076456-bf8a-41e1-9cb4-0759a7837dc2.jpg?v=1794745133
     Price: $224.00 USD
-- [Emilia Mirror 20-Piece Flatware Set | 18/10 Steel Cutlery](https://cindysfinds.shop/products/emilia-mirror-20-piece-flatware-set): Emilia Mirror 20-Piece Flatware Set features mirror-finished 18/10 stainless steel in silver or gold, with four each of knives, forks, table spoons and dessert pieces.
-  Updated: 2026-11-26T20:40:46Z
-  Vendor: Italic
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/emilia-gold-7_464cdb20-0abf-4046-9c2f-aa0298498302.jpg?v=1794745125
-  - [Gold](https://cindysfinds.shop/products/emilia-mirror-20-piece-flatware-set?variant=50177973879041)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/emilia-gold-7_464cdb20-0abf-4046-9c2f-aa0298498302.jpg?v=1794745125
-    Price: $89.00 USD
-  - [Silver](https://cindysfinds.shop/products/emilia-mirror-20-piece-flatware-set?variant=50177973911809)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Emilia_Silver_V2.png?v=1794745006
-    Price: $74.00 USD
-- [Luxe Australian Sateen | Cotton Bedding Bundle, 400 Thread Count](https://cindysfinds.shop/products/products-australian-sateen-bedding-bundle): Luxe Australian Sateen bedding bundle features long-staple cotton, a 400 thread count and sateen weave, with sheets, pillowcases and a duvet cover in the set.
-  Updated: 2026-11-26T20:15:30Z
+- [Luxe Australian Sateen Bedding Bundle, 400 TC](https://cindysfinds.shop/products/products-australian-sateen-bedding-bundle): Luxe Australian Sateen bedding bundle features long-staple cotton, a 400 thread count and sateen weave, with sheets, pillowcases and a duvet cover in the set.
+  Updated: 2026-12-03T20:26:09Z
   Vendor: Italic
   Product Type: Home - Bed
   Availability: Available
@@ -737,11 +723,11 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/luxe-australian-sateen-white-cotton-sateen-bedding-bundle-32.jpg?v=1794743548
     Price: $396.00 USD
   - [White / King](https://cindysfinds.shop/products/products-australian-sateen-bedding-bundle?variant=50177977286913)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/luxe-australian-sateen-white-cotton-sateen-bedding-bundle-32.jpg?v=1794743548
     Price: $431.00 USD
   - [White / California King](https://cindysfinds.shop/products/products-australian-sateen-bedding-bundle?variant=50177977319681)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/luxe-australian-sateen-white-cotton-sateen-bedding-bundle-32.jpg?v=1794743548
     Price: $431.00 USD
   - [Moss / Twin](https://cindysfinds.shop/products/products-australian-sateen-bedding-bundle?variant=50177977352449)
@@ -805,14 +791,14 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/luxe-australian-sateen-charcoal-grey-cotton-bedding-set-9.jpg?v=1794745022
     Price: $431.00 USD
 - [Super Serum Silk Bronzing Drops | Buildable Radiant Glow](https://cindysfinds.shop/products/super-serum-silk-bronzing-drops): Super Serum Silk Bronzing Drops blend into moisturizer, serum, or foundation for buildable warmth and luminous radiance. Wear alone or customize your glow.
-  Updated: 2026-11-26T19:31:11Z
+  Updated: 2026-12-02T00:38:16Z
   Vendor: YENSA
   Product Type: Bronzer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/SSSBronzingDrops-Default.jpg?v=1794744828
   Price: $39.00 USD
 - [Ultimate Flex Jogger Sweatpants | Stretch, Pockets & Fit](https://cindysfinds.shop/products/ultimate-flex-jogger-sweatpants): Ultimate Flex Jogger Sweatpants feature a roomy, flexible design, customizable inseam, moisture-wicking cotton blend, zippered pockets, and adjustable waistband for active wear.
-  Updated: 2026-11-26T19:31:11Z
+  Updated: 2026-12-03T13:33:07Z
   Vendor: SCR Sportswear
   Product Type: MEN'S JOGGERS SWEATPANTS
   Availability: Available
@@ -974,7 +960,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/frontcroped.jpg?v=1794744783
     Price: $78.00 USD
 - [All-Day Comfort Hooded – Slim Fit Full-Zip Sweatshirt](https://cindysfinds.shop/products/all-day-comfort-hooded-sweatshirt-slim-fit): All-Day Comfort Hooded sweatshirt features a slim fit, full-zip design, kangaroo pockets, and soft OEKO-TEX Standard 100  fabric for everyday wear and outings.
-  Updated: 2026-11-25T15:39:56Z
+  Updated: 2026-11-30T19:27:59Z
   Vendor: SCR Sportswear
   Product Type: Men's Athletic-Casual Top Hoodie-K508
   Availability: Available
@@ -1080,7 +1066,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/T-11508-BLK-1_copy.jpg?v=1794744721
     Price: $74.00 USD
   - [M / Regular / Light Grey Heather](https://cindysfinds.shop/products/all-day-comfort-hooded-sweatshirt-slim-fit?variant=50387351994625)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/440A9535.jpg?v=1794743658
     Price: $74.00 USD
   - [M / Regular / Navy](https://cindysfinds.shop/products/all-day-comfort-hooded-sweatshirt-slim-fit?variant=50387352027393)
@@ -1096,7 +1082,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/T-11508-BLK-1_copy.jpg?v=1794744721
     Price: $74.00 USD
   - [M / Tall / Light Grey Heather](https://cindysfinds.shop/products/all-day-comfort-hooded-sweatshirt-slim-fit?variant=50387352125697)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/440A9535.jpg?v=1794743658
     Price: $74.00 USD
   - [M / Tall / Navy](https://cindysfinds.shop/products/all-day-comfort-hooded-sweatshirt-slim-fit?variant=50387352158465)
@@ -1180,9 +1166,9 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/11508-HR-2_copy.jpg?v=1794743703
     Price: $74.00 USD
 - [Pure Organic Cold Pressed | Hexane-Free Castor Oil Sizes](https://cindysfinds.shop/products/pure-organic-cold-pressed-hexane-free-castor-oil): Pure Organic Cold Pressed castor oil is  organic, hexane-free, and cold pressed. Available in 16 fl oz (473 ml) and 8 fl oz (236 ml) sizes.
-  Updated: 2026-11-26T23:59:27Z
+  Updated: 2026-12-04T00:13:42Z
   Vendor: Pretty farm girl
-  Product Type: Castor Oil
+  Product Type: Cleanser & Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Organic-Castor-Oil-Farm.png?v=1795049565
   - [16 oz Organic Castor Oil](https://cindysfinds.shop/products/pure-organic-cold-pressed-hexane-free-castor-oil?variant=50387354583297)
@@ -1194,49 +1180,49 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/castor-oil-organic-8oz-hero.webp?v=1794743631
     Price: $19.99 USD
 - [Anti-Aging Skincare Routine | 6-Item Essentials Kit](https://cindysfinds.shop/products/anti-aging-skincare-routine-essentials-kit): Explore the Anti-Aging Skincare Routine Essentials Kit with six items: cleansing oil, cream soap bar, rose toner, two serums, and Fresh Face Cream.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-11-29T19:19:45Z
   Vendor: Pretty farm girl
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Anti-Aging_Kit_1x1_36850d3b-6bc7-4592-9b01-b913baad3374.jpg?v=1794744641
   Price: $168.95 USD
 - [Hyaluronic Plumping Serum – Vitamin B5 + Snow Mushroom](https://cindysfinds.shop/products/hyaluronic-plumping-serum-vitamin-b5-snow-mushroom): Hyaluronic Plumping Serum with Vitamin B5 and Snow Mushroom. Includes 1 fl oz (30 ml) of serum in a glass bottle with a dropper, packaged inside a box.
-  Updated: 2026-11-26T20:37:05Z
+  Updated: 2026-12-03T21:06:47Z
   Vendor: Pretty farm girl
   Product Type: Face Serum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/PFG_Hyaluronic_Plumping_Serum_Approved_2026-11-17.png?v=1795051353
   Price: $38.00 USD
 - [Lymph Love Body Oil | Botanical Infusion Massage Oil](https://cindysfinds.shop/products/lymph-love-body-oil-massage): Lymph Love Body Oil is an essential oil and botanical infusion body oil for massage, with jojoba, black cumin, broccoli seed oil, rose, and other botanicals.
-  Updated: 2026-11-26T21:41:25Z
+  Updated: 2026-12-03T13:33:08Z
   Vendor: Pretty farm girl
   Product Type: Health & Beauty
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Lymph_Love_Body_Oil_Pretty_Farm_Girl-1.jpg?v=1794744634
   Price: $49.99 USD
 - [Magnesium Mist Body Spray | 4oz Glass Spray Bottle](https://cindysfinds.shop/products/magnesium-mist-body-spray): Magnesium Mist Body Spray comes in a 4oz glass bottle with a spray top. Ingredients: water and genuine magnesium chloride hexahydrate. View product details.
-  Updated: 2026-11-26T22:03:16Z
+  Updated: 2026-12-03T21:05:56Z
   Vendor: Pretty farm girl
-  Product Type: Toner
+  Product Type: Body Spray
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/PFG_Magnesium_Mist_Approved_2026-11-24.jpg?v=1795538469
   Price: $24.99 USD
-- [Skin Redness Skincare Routine | Five-Piece Kit with Blue Beauty](https://cindysfinds.shop/products/skin-redness-skincare-routine-kit): Skin Redness Skincare Routine kit includes Clarifying Cleansing Oil, Blue Beauty Soap Bar, Clarifying Toner, Blue Balance Serum, and Blue Beauty Cream.
-  Updated: 2026-11-26T19:31:11Z
+- [Skin Redness Skincare Routine Kit (5-Piece)](https://cindysfinds.shop/products/skin-redness-skincare-routine-kit): Skin Redness Skincare Routine kit includes Clarifying Cleansing Oil, Blue Beauty Soap Bar, Clarifying Toner, Blue Balance Serum, and Blue Beauty Cream.
+  Updated: 2026-12-03T20:26:10Z
   Vendor: Pretty farm girl
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Skin_Redness_Kit_PDP_a2c95f2c-544f-4616-b4c8-e1e5bfe605d1.jpg?v=1794744592
   Price: $138.95 USD
 - [Radiance Glow Kit | Rose Toner, Face Cream and Glow Serum](https://cindysfinds.shop/products/radiance-glow-kit): Radiance Glow Kit includes Rose Facial Toner, Fresh Face Cream, and Rose Glow Serum in glass containers. Explore this curated kit and visit product pages for use instructions.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-12-03T13:33:11Z
   Vendor: Pretty farm girl
   Product Type: Health & Beauty
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Radiance_Glow_Kit_PDP.jpg?v=1794744576
   Price: $85.97 USD
-- [ZIP Hoodie French Terry | Soft Zip-Up Pullover for All Seasons](https://cindysfinds.shop/products/zip-hoodie-french-terry-4030): ZIP Hoodie French Terry features soft French Terry fabric and a convenient zip-up design for easy layering. Choose from a variety of sizes and trendy colors.
-  Updated: 2026-11-26T19:31:15Z
+- [French Terry Zip Hoodie – Soft Year-Round Layer](https://cindysfinds.shop/products/zip-hoodie-french-terry-4030): ZIP Hoodie French Terry features soft French Terry fabric and a convenient zip-up design for easy layering. Choose from a variety of sizes and trendy colors.
+  Updated: 2026-12-03T20:26:11Z
   Vendor: SpectraUSA
   Product Type: Fleece
   Availability: Available
@@ -1298,7 +1284,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/4030-_0005s_0000_Red-Heather-Front.jpg?v=1794744560
     Price: $15.75 USD
 - [Zip Hoodie Midweight P2008 | Fleece Zip-Up, Standard Fit](https://cindysfinds.shop/products/zip-hoodie-midweight-p2008): Zip Hoodie Midweight P2008 features 3-end fleece, a fleece hood, cotton draw-cord, and zipper. With side seams, ribbed cuffs and waistband, and a tear-away label.
-  Updated: 2026-11-26T19:31:18Z
+  Updated: 2026-12-03T23:02:13Z
   Vendor: SpectraUSA
   Product Type: Fleece
   Availability: Available
@@ -1356,7 +1342,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Prepared-P2008-Unisex-Full-Zip-Hoodie-NAVY_2048-women_bottom_02.png?v=1794744552
     Price: $27.00 USD
   - [NAVY / 3XL](https://cindysfinds.shop/products/zip-hoodie-midweight-p2008?variant=50387356483841)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Prepared-P2008-Unisex-Full-Zip-Hoodie-NAVY_2048-women_bottom_02.png?v=1794744552
     Price: $27.00 USD
   - [ATHLETIC HEATHER / XS](https://cindysfinds.shop/products/zip-hoodie-midweight-p2008?variant=50387356516609)
@@ -1444,7 +1430,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Prepared-P2008-Unisex-Full-Zip-Hoodie-CHARCOAL-HEATHER_2048.jpg?v=1794744508
     Price: $27.00 USD
 - [Excel Women's Workout Shorts | Stretchy Fit & Pocket](https://cindysfinds.shop/products/excel-womens-workout-shorts): Excel Women's Workout Shorts feature ultra-stretchy fabric, extra coverage, a hidden drawcord, and a discreet waistband pocket to keep essentials close during your day.
-  Updated: 2026-11-26T19:39:56Z
+  Updated: 2026-12-03T13:33:12Z
   Vendor: Goal Five
   Product Type: Training
   Availability: Available
@@ -1454,7 +1440,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/11-11-25GF_Studio129_5e6636cb-a969-480c-bbef-3766b065ef72.jpg?v=1794744366
     Price: $59.00 USD
   - [Black / S](https://cindysfinds.shop/products/excel-womens-workout-shorts?variant=50387357466881)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/11-11-25GF_Studio129_5e6636cb-a969-480c-bbef-3766b065ef72.jpg?v=1794744366
     Price: $59.00 USD
   - [Black / M](https://cindysfinds.shop/products/excel-womens-workout-shorts?variant=50387357499649)
@@ -1518,7 +1504,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/11-11-25GF_Studio109_868c5f4a-7f4b-4ed7-91ab-ce8a70ec1f7f.jpg?v=1794744486
     Price: $59.00 USD
   - [Malachite / S](https://cindysfinds.shop/products/excel-womens-workout-shorts?variant=50387357827329)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/11-11-25GF_Studio109_868c5f4a-7f4b-4ed7-91ab-ce8a70ec1f7f.jpg?v=1794744486
     Price: $59.00 USD
   - [Malachite / M](https://cindysfinds.shop/products/excel-womens-workout-shorts?variant=50387357860097)
@@ -1650,7 +1636,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/EXCEL-TRAINING-SHORT_HOT-CORAL-NECTAR_back.jpg?v=1794744431
     Price: $28.97 USD
 - [Pionxr Bra Top | Clean Seams, Bold Color Blocking Style](https://cindysfinds.shop/products/pionxr-bra-top): Pionxr Bra Top features clean seams, bold color blocking and a slightly longer length. Thoughtfully designed for athletes who want fashion, function and performance.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-11-29T03:28:35Z
   Vendor: Goal Five
   Product Type: Training
   Availability: Available
@@ -1756,7 +1742,7 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Goal5_-_Bras_-_Pionxr_-_Hot_Coral_Merlot_Black.jpg?v=1794744295
     Price: $59.00 USD
 - [Equal Play Women's Soccer T Shirt - Soft Cotton Casual Tee](https://cindysfinds.shop/products/equal-play-womens-soccer-t-shirt): Equal Play Women's Soccer T Shirt is a casual tee with a form-following fit and freedom to express yourself, crafted from soothingly soft, 100% ring-spun cotton.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-12-03T02:07:35Z
   Vendor: Goal Five
   Product Type: Lifestyle
   Availability: Available
@@ -1802,21 +1788,21 @@
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Equal-Play-T-Shirt-Black.jpg?v=1794744273
     Price: $19.99 USD
 - [SYB Purse – Vegan Leather Bag with Four Compartments](https://cindysfinds.shop/products/syb-purse-vegan-leather-bag): Carry your phone and other belongings in the SYB Purse, made with SaferBody™ and vegan leather. It has four compartments, handles, and a removable shoulder strap.
-  Updated: 2026-11-26T20:37:02Z
+  Updated: 2026-11-30T03:31:55Z
   Vendor: Shield Your Body
   Product Type: Mobile Phone Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/purse_full_whiteBCKGRND_2048x2048v2.jpg?v=1794744292
   Price: $96.87 USD
-- [SYB Sling Bag – Adjustable Strap, Three Compartments, 100% Polyester](https://cindysfinds.shop/products/syb-sling-bag): SYB Sling Bag has three compartments, an adjustable strap and two clips for either shoulder. Made from 100% polyester, it fits portable devices up to 10 x 7 inches.
-  Updated: 2026-11-26T19:31:15Z
+- [SYB Sling Bag – 3 Compartments, Adjustable Strap](https://cindysfinds.shop/products/syb-sling-bag): SYB Sling Bag has three compartments, an adjustable strap and two clips for either shoulder. Made from 100% polyester, it fits portable devices up to 10 x 7 inches.
+  Updated: 2026-12-03T20:26:12Z
   Vendor: Shield Your Body
   Product Type: Backpacks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/bag-primary-1000x1000-20210715.jpg?v=1794744322
   Price: $42.11 USD
 - [SYB Baby Beanie | Silver Thread EMF Shielding Cotton Cap](https://cindysfinds.shop/products/syb-baby-beanie-silver-thread): SYB Baby Beanie features SaferBody Silver 42 fabric with 42% silver thread, cotton and nylon. Laboratory tested for 5G up to 26 GHz; machine washable.
-  Updated: 2026-11-22T22:41:08Z
+  Updated: 2026-12-01T08:33:25Z
   Vendor: Shield Your Body
   Product Type: Baby & Toddler Hats
   Availability: Available
@@ -1837,13 +1823,13 @@
     Availability: Available
     Price: $28.97 USD
 - [SYB Baby Blanket | Soft Cozy Comfort for Your Little One](https://cindysfinds.shop/products/syb-baby-blanket): Shop the SYB Baby Blanket, a thoughtfully named baby blanket for your product collection. Explore the listing details and find this SYB Baby Blanket online today.
-  Updated: 2026-11-26T19:31:15Z
+  Updated: 2026-12-03T15:30:27Z
   Vendor: Shield Your Body
-  Product Type: Baby & Toddler
+  Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/blanket_blue_primary_1000x1000_20181005.jpg?v=1794743833
   - [Dark blue with white dots](https://cindysfinds.shop/products/syb-baby-blanket?variant=50387362447617)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/blanket_blue_primary_1000x1000_20181005_ad0549eb-67df-4ff0-82f7-8499619495cb.jpg?v=1794743806
     Price: $149.00 USD
   - [Solid grey](https://cindysfinds.shop/products/syb-baby-blanket?variant=50387362480385)
@@ -1862,10 +1848,10 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/blanket_gray_primary_1000x1000_20181005.jpg?v=1794743810
     Price: $149.00 USD
-- [Women's Sexy Backless | Halter Sleeveless Short Jumpsuit](https://cindysfinds.shop/products/womens-sexy-backless-tank-rompers-bodycon-one-piece-halter-sleeveless-bodysuit-short-jumpsuits): Women's Sexy Backless one-piece features a halter neckline, sleeveless tank top, and bodycon fit. Explore this short romper jumpsuit with a backless design for women.
-  Updated: 2026-11-22T22:41:04Z
+- [Backless Halter Bodysuit Romper | Cindy's Finds](https://cindysfinds.shop/products/womens-sexy-backless-tank-rompers-bodycon-one-piece-halter-sleeveless-bodysuit-short-jumpsuits): Women's Sexy Backless one-piece features a halter neckline, sleeveless tank top, and bodycon fit. Explore this short romper jumpsuit with a backless design for women.
+  Updated: 2026-12-03T20:26:13Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Rompers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S44631bedaa5c42ea8b13f2f6454ed95f0.webp?v=1794746292
   - [DEEP BLUE / L](https://cindysfinds.shop/products/womens-sexy-backless-tank-rompers-bodycon-one-piece-halter-sleeveless-bodysuit-short-jumpsuits?variant=51151960768769)
@@ -2008,10 +1994,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S3069fbecd1804458b96a0e567e51ad42q.webp?v=1794746289
     Price: $14.99 USD
-- [Strap Solid Bodycon | White Sleeveless Summer Bodysuit Top](https://cindysfinds.shop/products/strap-solid-bodycon-white-summer-bodysuit-women): Strap Solid Bodycon white summer bodysuit features a sleeveless design and sheer style. This slim bodycon jumpsuit is listed as a casual basic top for women.
-  Updated: 2026-11-22T22:41:08Z
+- [Sleeveless Strappy Bodysuit – Summer Basic Top](https://cindysfinds.shop/products/strap-solid-bodycon-white-summer-bodysuit-women): Strap Solid Bodycon white summer bodysuit features a sleeveless design and sheer style. This slim bodycon jumpsuit is listed as a casual basic top for women.
+  Updated: 2026-12-03T20:26:14Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Bodysuits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S97b51d9560f542e09a84dc4ab40569b6Q.webp?v=1794746353
   - [Blue / S](https://cindysfinds.shop/products/strap-solid-bodycon-white-summer-bodysuit-women?variant=51151974367489)
@@ -2038,17 +2024,17 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Sc9f3f2dfcaa24b8ca6b129fc6b2144e2J.webp?v=1794746285
     Price: $11.99 USD
-- [Compact Tap-Mounted Spice Shelf – Sink Organizer with Drainage](https://cindysfinds.shop/products/compact-tap-mounted-spice-shelf-sink-organizer-drainage-rack): Compact Tap-Mounted Spice Shelf offers tap-mounted storage for spices, kitchen tools, and essentials, with a drainage rack for drying utensils, sponges, and cleaning tools.
-  Updated: 2026-11-22T22:41:07Z
+- [Tap-Mounted Sink Organizer & Spice Shelf](https://cindysfinds.shop/products/compact-tap-mounted-spice-shelf-sink-organizer-drainage-rack): Compact Tap-Mounted Spice Shelf offers tap-mounted storage for spices, kitchen tools, and essentials, with a drainage rack for drying utensils, sponges, and cleaning tools.
+  Updated: 2026-12-03T20:26:15Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Kitchen Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S54976e3fdd824d50ad35cf6a04015e64p.webp?v=1794746365
   Price: $11.99 USD
-- [Women's Sexy Backless – Halter Tank Romper Bodysuit Jumpsuit](https://cindysfinds.shop/products/womens-sexy-backless-tank-rompers-bodycon-halter-sleeveless-bodysuit-short-jumpsuits): Women's Sexy Backless tank romper features a halter, sleeveless design, bodycon fit, and one-piece style with short jumpsuit bottoms. Explore this women's apparel.
-  Updated: 2026-11-22T22:41:13Z
+- [Backless Halter Tank Romper – Style 2 | Cindy's Finds](https://cindysfinds.shop/products/womens-sexy-backless-tank-rompers-bodycon-halter-sleeveless-bodysuit-short-jumpsuits): Women's Sexy Backless tank romper features a halter, sleeveless design, bodycon fit, and one-piece style with short jumpsuit bottoms. Explore this women's apparel.
+  Updated: 2026-12-03T20:26:16Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Rompers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S44631bedaa5c42ea8b13f2f6454ed95f0_b61a8909-2e18-46af-8b9c-e9a476453258.webp?v=1794747318
   - [M / Brown](https://cindysfinds.shop/products/womens-sexy-backless-tank-rompers-bodycon-halter-sleeveless-bodysuit-short-jumpsuits?variant=51152011297025)
@@ -2191,10 +2177,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S2e03dae3a9d84b908d3ff9d56631f2adS_c58892f3-5dfc-48d2-bc69-d1e37c555f66.webp?v=1794747193
     Price: $13.99 USD
-- [200 Pounds Plus Size – V-Neck Solid Color Office Blouse](https://cindysfinds.shop/products/200-pounds-plus-size-elastic-waist-v-neck-blouse): Shop the 200 Pounds Plus Size V-neck blouse, featuring an elastic waist, solid color design, and French chic style. A women's office shirt and basic top.
-  Updated: 2026-11-22T22:41:12Z
+- [Plus Size V-Neck Blouse – Elastic Waist Everyday Top](https://cindysfinds.shop/products/200-pounds-plus-size-elastic-waist-v-neck-blouse): Shop the 200 Pounds Plus Size V-neck blouse, featuring an elastic waist, solid color design, and French chic style. A women's office shirt and basic top.
+  Updated: 2026-12-03T20:26:17Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Blouses
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S75973833791c415fb4ffa27b7e261e54b.webp?v=1794747310
   - [U041-Coffee / 4XL](https://cindysfinds.shop/products/200-pounds-plus-size-elastic-waist-v-neck-blouse?variant=51152010477825)
@@ -2397,10 +2383,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Se40c4c9722c24f89b14ffb060edc91daY.webp?v=1794747159
     Price: $23.99 USD
-- [Women's Color Blocking Yoga Leggings | Seamless High Waist](https://cindysfinds.shop/products/new-womens-color-blocking-yoga-leggings-seamless-knitted-tights): Women's Color Blocking Yoga Leggings feature a seamless knitted design, high waist, hip-lifting style, and white edge details for gym workouts and yoga sessions.
-  Updated: 2026-11-22T22:41:11Z
+- [Color-Block Seamless Yoga Leggings – High Waist](https://cindysfinds.shop/products/new-womens-color-blocking-yoga-leggings-seamless-knitted-tights): Women's Color Blocking Yoga Leggings feature a seamless knitted design, high waist, hip-lifting style, and white edge details for gym workouts and yoga sessions.
+  Updated: 2026-12-03T20:26:18Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Leggings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S3131cc0ae01c4dbb937632b01f3197dcO.webp?v=1794747337
   - [XS / green](https://cindysfinds.shop/products/new-womens-color-blocking-yoga-leggings-seamless-knitted-tights?variant=51152016081153)
@@ -2603,10 +2589,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S3664d730f9534534984d2e35313b3b186.webp?v=1794747254
     Price: $26.99 USD
-- [Women Fleece Leggings - Translucent Slim Winter Thermal Tights](https://cindysfinds.shop/products/women-fleece-leggings-translucent-slim-pantyhose): Women Fleece Leggings feature a translucent, slim pantyhose style with elastic stretch. Choose 80g, 220g, or 320g fleece options for different seasons and temperatures.
-  Updated: 2026-11-22T22:41:08Z
+- [Fleece-Lined Thermal Tights – Sheer-Look Winter Leggings](https://cindysfinds.shop/products/women-fleece-leggings-translucent-slim-pantyhose): Women Fleece Leggings feature a translucent, slim pantyhose style with elastic stretch. Choose 80g, 220g, or 320g fleece options for different seasons and temperatures.
+  Updated: 2026-12-03T20:26:19Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Tights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S4b04defbbb064b7599b8d17d0920259d8.webp?v=1794747284
   - [Black Pantyhose2 / Thin 80g](https://cindysfinds.shop/products/women-fleece-leggings-translucent-slim-pantyhose?variant=51152016900353)
@@ -2729,10 +2715,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Sc7b0dec0a2574fb28877741ac683fc0cF.webp?v=1794747208
     Price: $17.99 USD
-- [Sun Quick Drying Sports Coat | Women's Slim Fit Zipper Jacket](https://cindysfinds.shop/products/sun-quick-drying-sports-coat-womens-yoga-jacket): Sun Quick Drying Sports Coat features a sporty solid pattern, slim fit, long sleeves, and smooth zipper closure. Available in sizes S-3XL for all-season fitness activities.
-  Updated: 2026-11-22T22:41:08Z
+- [Women's Quick-Dry Zip-Up Yoga Jacket | Cindy's Finds](https://cindysfinds.shop/products/sun-quick-drying-sports-coat-womens-yoga-jacket): Sun Quick Drying Sports Coat features a sporty solid pattern, slim fit, long sleeves, and smooth zipper closure. Available in sizes S-3XL for all-season fitness activities.
+  Updated: 2026-12-03T20:26:20Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Activewear Jackets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S888de70bc9d74b35b4e58e5b7f9d936cB.webp?v=1794747170
   - [S / Honey pomelo powder](https://cindysfinds.shop/products/sun-quick-drying-sports-coat-womens-yoga-jacket?variant=51152023879937)
@@ -2935,10 +2921,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Sd32de37edf49406aa8651ab2da1f99a7P.webp?v=1794747103
     Price: $25.99 USD
-- [Solid Color Knitted Cardigan for Women, Long Sleeve Round Neck](https://cindysfinds.shop/products/solid-color-knitted-women-cardigan-round-neck-long-sleeve): Shop the Solid Color Knitted women's cardigan with a round neck, single-breasted front, and long sleeves. See listed shoulder, bust, length, and sleeve measurements.
-  Updated: 2026-11-22T22:41:07Z
+- [Women's Crew Neck Knit Cardigan – Long Sleeve](https://cindysfinds.shop/products/solid-color-knitted-women-cardigan-round-neck-long-sleeve): Shop the Solid Color Knitted women's cardigan with a round neck, single-breasted front, and long sleeves. See listed shoulder, bust, length, and sleeve measurements.
+  Updated: 2026-12-03T20:26:21Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Cardigans
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S815e9d2773314d1fa6a66063d6759e92X.webp?v=1794747114
   - [grey / One Size](https://cindysfinds.shop/products/solid-color-knitted-women-cardigan-round-neck-long-sleeve?variant=51152024699137)
@@ -2977,10 +2963,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Sef2ce22919824c839d83752baef012cfx.webp?v=1794746910
     Price: $20.99 USD
-- [Yoga Fitness Women Leggings – High Waist Tights with Pocket](https://cindysfinds.shop/products/yoga-fitness-women-leggings-high-waist-tights-pocket): Yoga Fitness Women Leggings feature a high waist, pocket, and stretchy fit. These tights are described for gym workouts, running, and casual wear in a skinny style.
-  Updated: 2026-11-22T22:41:08Z
+- [High-Waist Pocket Leggings for Yoga & Gym](https://cindysfinds.shop/products/yoga-fitness-women-leggings-high-waist-tights-pocket): Yoga Fitness Women Leggings feature a high waist, pocket, and stretchy fit. These tights are described for gym workouts, running, and casual wear in a skinny style.
+  Updated: 2026-12-03T20:26:22Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Leggings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Sf51a1cdb79ec4ec9aef3b6575d21a89fq.webp?v=1794746454
   - [Dark Navy Blue / L](https://cindysfinds.shop/products/yoga-fitness-women-leggings-high-waist-tights-pocket?variant=51152024994049)
@@ -3079,10 +3065,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/S622f8ef964a94d9e9ea5fce60219d332V.webp?v=1794746373
     Price: $17.99 USD
-- [Yoga Fitness Women Leggings High Waist Tights with Pocket Gym Workout Running Stretchy Sexy Butt Liftting Casual Skinny Pants](https://cindysfinds.shop/products/yoga-fitness-women-leggings-high-waist-tights-with-pocket-gym-workout-running-stretchy-sexy-butt-liftting-casual-skinny-pants-95391023361-qgbby): Size suitable for waist circumference: S 62cm, M 66cm, L 70cm, XL 74cmSize suitable for hip circumference: S 80cm, M 84cm, L 88cm, XL 92cm
-  Updated: 2026-11-22T22:41:09Z
+- [High-Waist Pocket Leggings – Style 2 | Cindy's Finds](https://cindysfinds.shop/products/yoga-fitness-women-leggings-high-waist-tights-with-pocket-gym-workout-running-stretchy-sexy-butt-liftting-casual-skinny-pants-95391023361-qgbby): High-waist stretch leggings with a side pocket for yoga, gym and running. Sizes S–XL. Free U.S. shipping on orders $70+ from Cindy's Finds.
+  Updated: 2026-12-03T20:26:23Z
   Vendor: thewithc
-  Product Type: 
+  Product Type: Leggings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0835/2907/2897/files/Sf51a1cdb79ec4ec9aef3b6575d21a89fq_86ca90ff-1fd7-4eff-bd22-d1f28a5e2de4.webp?v=1794746948
   - [L / Dark Grey](https://cindysfinds.shop/products/yoga-fitness-women-leggings-high-waist-tights-with-pocket-gym-workout-running-stretchy-sexy-butt-liftting-casual-skinny-pants-95391023361-qgbby?variant=51152030105857)
@@ -3186,35 +3172,56 @@
 ## Collections
 
 - [Home page](https://cindysfinds.shop/collections/frontpage): - thewithc
-  Updated: 2026-11-22T17:08:01Z
+  Updated: 2026-12-03T20:27:06Z
   Total Products: 1
 - [Other example products](https://cindysfinds.shop/collections/other-example-products): - thewithc
-  Updated: 2026-11-22T17:08:01Z
+  Updated: 2026-12-03T20:27:06Z
   Total Products: 0
 - [Digital Goods VAT Tax](https://cindysfinds.shop/collections/digital-goods-vat-tax): - thewithc
-  Updated: 2026-11-15T11:41:40Z
+  Updated: 2026-12-03T20:27:06Z
   Total Products: 0
 - [Bags](https://cindysfinds.shop/collections/bags): Shop our curated collection of bags including crossbody satchels and lightweight EDC slings. Stylish, functional bags for everyday carry.
-  Updated: 2026-11-22T17:08:01Z
+  Updated: 2026-12-03T13:32:44Z
   Total Products: 2
 - [Accessories](https://cindysfinds.shop/collections/accessories): Shop curated accessories including silicone Apple Watch bands, knit hats, and phone pouches. Stylish and functional everyday essentials.
-  Updated: 2026-11-26T18:42:03Z
+  Updated: 2026-12-03T13:32:43Z
   Total Products: 2
 - [Wellness & Beauty](https://cindysfinds.shop/collections/wellness-beauty): Shop wellness and beauty essentials including anti-wrinkle forehead patches and self-care must-haves. Curated for your everyday routine.
-  Updated: 2026-11-22T17:08:01Z
+  Updated: 2026-12-03T13:32:45Z
   Total Products: 1
 - [Home](https://cindysfinds.shop/collections/home): Shop our premium home collection featuring Australian sateen sheets, cotton towels, flatware sets, and bedding bundles for an elevated home.
-  Updated: 2026-11-22T17:08:01Z
-  Total Products: 4
+  Updated: 2026-12-03T12:53:57Z
+  Total Products: 3
 - [Tea](https://cindysfinds.shop/collections/tea): Shop our curated tea collection featuring sweet lemon oolong and green tea blends. Perfect for your daily wellness ritual.
   Updated: 2026-11-22T17:08:01Z
   Total Products: 1
-- [The Sierra Satchel](https://cindysfinds.shop/collections/the-sierra-satchel): - Cindy's Finds
-  Updated: 2026-11-22T17:08:01Z
+- [The Sierra Satchel](https://cindysfinds.shop/collections/the-sierra-satchel): Shop The Sierra Satchel: genuine goat leather with brass hardware, built for everyday carry. Free U.S. shipping on orders $70+.
+  Updated: 2026-12-03T20:23:25Z
   Total Products: 4
 - [Best sellers](https://cindysfinds.shop/collections/best-sellers): Shop best- products and customer favorites from Cindy’s Finds, curated in one easy-to-browse collection.
-  Updated: 2026-11-26T18:42:03Z
-  Total Products: 84
+  Updated: 2026-12-03T13:32:58Z
+  Total Products: 71
+- [Bed & Bath](https://cindysfinds.shop/collections/bed-bath): Shop hotel-quality Australian cotton sateen sheet sets, bedding bundles and plush towels. Free U.S. shipping on orders $70+.
+  Updated: 2026-12-03T20:23:26Z
+  Total Products: 3
+- [Women](https://cindysfinds.shop/collections/womens): Shop women's leggings, bodysuits, knit tops and workout sets at everyday prices. Curated in NYC. Free U.S. shipping on $70+.
+  Updated: 2026-12-03T20:23:27Z
+  Total Products: 23
+- [Men](https://cindysfinds.shop/collections/mens): Shop men's joggers, zip hoodies, cargo shorts and matching sets. Comfortable everyday style. Free U.S. shipping on $70+.
+  Updated: 2026-12-03T20:23:27Z
+  Total Products: 14
+- [Beauty](https://cindysfinds.shop/collections/beauty-wellness): Shop clean skincare kits, serums, body oils and self-care essentials. Hand-picked beauty finds with free U.S. shipping on $70+.
+  Updated: 2026-12-03T20:23:29Z
+  Total Products: 11
+- [Accessories](https://cindysfinds.shop/collections/bags-accessories): Shop satchels, sling bags, sun visors, Apple Watch bands and everyday accessories. Affordable luxury, free U.S. shipping on $70+.
+  Updated: 2026-12-03T20:23:29Z
+  Total Products: 14
+- [Home & Pet](https://cindysfinds.shop/collections/home-baby-pet): Shop kitchen organizers, baby blankets, pet carriers and pet hoodies that make home life easier. Free U.S. shipping on $70+.
+  Updated: 2026-12-03T20:23:30Z
+  Total Products: 6
+- [Gift Shop](https://cindysfinds.shop/collections/gift-shop): Shop hand-picked holiday gifts: sateen bedding, plush towels, skincare, visors, bags and gifts under $50. Save 10% on 3+ items. Free U.S. shipping on $70+.
+  Updated: 2026-12-03T20:40:33Z
+  Total Products: 20
 
 ## Blogs
 
@@ -3222,10 +3229,26 @@
   - [Bedding Sets Guide: Styles, Fabrics, and Sizes](https://cindysfinds.shop/blogs/news/bedding-sets-guide): Bedding Sets Guide: Styles, Fabrics, and Sizes
     Updated: 2026-09-29T19:35:47Z
     Author: Cindy King
-  - [Why Shop thewithc? A Practical Buying Guide](https://cindysfinds.shop/blogs/news/why-shop-thewithc-start-with-what-works-for-you): Why Shop thewithc? A Practical Buying Guide
-    Updated: 2026-11-26T19:41:50Z
+  - [Why Shop thewithc? A Practical Buying Guide](https://cindysfinds.shop/blogs/news/why-shop-cindys-finds): Why Shop thewithc? A Practical Buying Guide
+    Updated: 2026-12-03T13:26:58Z
     Author: Cindy King
     Tags: Buying Guides, Informed Shopping, thewithc
+  - [Best Australian Cotton Sateen Sheets: Buyer's Guide | Cindy's Finds](https://cindysfinds.shop/blogs/news/best-australian-cotton-sateen-sheets): Best Australian Cotton Sateen Sheets: Buyer's Guide | Cindy's Finds
+    Updated: 2026-12-03T20:41:27Z
+    Author: Cindy's Finds
+    Tags: bedding, buying guide, sateen sheets
+  - [How to Choose High-Waist Leggings | Cindy's Finds](https://cindysfinds.shop/blogs/news/how-to-choose-high-waist-leggings): How to Choose High-Waist Leggings | Cindy's Finds
+    Updated: 2026-12-03T20:41:28Z
+    Author: Cindy's Finds
+    Tags: activewear, buying guide, leggings
+  - [Simple Winter Skincare Routine for Dry Skin | Cindy's Finds](https://cindysfinds.shop/blogs/news/simple-winter-skincare-routine): Simple Winter Skincare Routine for Dry Skin | Cindy's Finds
+    Updated: 2026-12-03T20:41:30Z
+    Author: Cindy's Finds
+    Tags: beauty, routine, skincare
+  - [Holiday Gifts Under $50 | Gift Ideas | Cindy's Finds](https://cindysfinds.shop/blogs/news/holiday-gifts-under-50): Holiday Gifts Under $50 | Gift Ideas | Cindy's Finds
+    Updated: 2026-12-03T20:41:31Z
+    Author: Cindy's Finds
+    Tags: gift guide, gifts under 50, holiday
 
 ## Store Pages
 
@@ -3233,37 +3256,39 @@
   Updated: 2026-08-09T03:23:07Z
 - [Your Privacy Choices](https://cindysfinds.shop/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-08-09T03:23:10Z
-- [ Dashboard](https://cindysfinds.shop/pages/)
-  Updated: 2026-08-27T05:04:07Z
+- [ Program](https://cindysfinds.shop/pages/): Partner with Cindy's Finds Love affordable luxury? Join the Cindy's Finds  program and earn a  when your followers shop the home...
+  Updated: 2026-12-03T14:01:43Z
 - [Return & Refund Policy | Cindy's Finds](https://cindysfinds.shop/pages/return-refund-policy): Our Return & Refund PolicyWe want you to love your purchase from Cindy's Finds. If you're not completely satisfied, we're here to help.ReturnsYou h...
-  Updated: 2026-11-22T21:34:18Z
-- [Terms and Conditions | Cindy's Finds](https://cindysfinds.shop/pages/terms-and-conditions): Terms and ConditionsLast updated: August 27, 2026Welcome to Cindy's Finds (operated by thewithc). By accessing or using our website at cindysfinds....
-  Updated: 2026-11-22T21:34:18Z
+  Updated: 2026-12-03T13:26:58Z
+- [Terms and Conditions | Cindy's Finds](https://cindysfinds.shop/pages/terms-and-conditions): Terms and ConditionsLast updated: December 3, 2026Welcome to Cindy's Finds, a trade name of Sinagod LLC, a New York limited liability company that ...
+  Updated: 2026-12-03T13:58:05Z
 - [html sitemap products](https://cindysfinds.shop/pages/html-sitemap-products): Products The Sierra Satchel Silicone Strap Apple Watch Ban... Eberlestock Fade Sling - Light... The Superior Knit Hat Superbloom - Sweet Lemon Oolo...
-  Updated: 2026-08-31T21:39:58Z
+  Updated: 2026-12-03T20:27:10Z
 - [html sitemap collections](https://cindysfinds.shop/pages/html-sitemap-collections): Collections Home page Other example products Bags Accessories Wellness & Beauty Home Tea .seoant-html-sitemap-row { margin-bottom: 2.1rem; } .seoan...
-  Updated: 2026-08-31T21:40:00Z
+  Updated: 2026-12-03T20:27:10Z
 - [html sitemap blogs](https://cindysfinds.shop/pages/html-sitemap-blogs): Blogs News .seoant-html-sitemap-row { margin-bottom: 2.1rem; } .seoant-html-sitemap-row a { color: inherit; } .seoant-html-sitemap-row > h3 { margi...
-  Updated: 2026-08-31T21:40:01Z
+  Updated: 2026-12-03T20:27:09Z
 - [html sitemap pages](https://cindysfinds.shop/pages/html-sitemap-pages): Pages Contact Your Privacy Choices  Dashboard html sitemap products html sitemap collections html sitemap blogs .seoant-html-sitemap-row {...
-  Updated: 2026-08-31T21:40:03Z
+  Updated: 2026-12-03T20:27:09Z
 - [html sitemap](https://cindysfinds.shop/pages/html-sitemap): Products The Sierra Satchel Silicone Strap Apple Watch Ban... Eberlestock Fade Sling - Light... The Superior Knit Hat Superbloom - Sweet Lemon Oolo...
-  Updated: 2026-08-31T21:40:03Z
+  Updated: 2026-12-03T20:27:09Z
 - [Product Sitemap](https://cindysfinds.shop/pages/product-sitemap): Product Wireless Lapel Microphone, Lightning Connector Only, mini Clip Microphone, Suitable for Live Streaming, Vlogs, Interviews. TWS Pro 5 Wirele...
-  Updated: 2026-11-22T15:51:38Z
+  Updated: 2026-12-03T20:27:06Z
 - [Sitemap](https://cindysfinds.shop/pages/sitemap): Product Wireless Lapel Microphone, Lightning Connector Only, mini Clip Microphone, Suitable for Live Streaming, Vlogs, Interviews. TWS Pro 5 Wirele...
-  Updated: 2026-11-22T15:51:39Z
+  Updated: 2026-12-03T20:27:06Z
 - [Product Sitemap](https://cindysfinds.shop/pages/product-sitemap-1): Product Wireless Lapel Microphone, Lightning Connector Only, mini Clip Microphone, Suitable for Live Streaming, Vlogs, Interviews. TWS Pro 5 Wirele...
-  Updated: 2026-11-22T15:51:44Z
+  Updated: 2026-12-03T20:27:06Z
 - [Sitemap](https://cindysfinds.shop/pages/sitemap-1): Product Wireless Lapel Microphone, Lightning Connector Only, mini Clip Microphone, Suitable for Live Streaming, Vlogs, Interviews. TWS Pro 5 Wirele...
-  Updated: 2026-11-22T15:51:45Z
-- [About thewithc | About Me & Business Facts](https://cindysfinds.shop/pages/about-me-business-facts): Welcome to thewithcThank you for stopping by my store. I’m the owner of thewithc, and I’m glad you’re here. This page is a simple introduction to t...
-  Updated: 2026-11-22T21:34:17Z
+  Updated: 2026-12-03T20:27:06Z
+- [About thewithc | About Me & Business Facts](https://cindysfinds.shop/pages/about): Hi, I'm Cindy.Cindy's Finds is my small online shop, run from New York City. I started it to share the things I'd happily recommend to a friend, fr...
+  Updated: 2026-12-03T13:58:06Z
+- [Bulk Orders & Corporate Gifts – Save up to 15% | Cindy's Finds](https://cindysfinds.shop/pages/bulk-orders): Outfitting a team, planning an event, or checking off a big gift list? Cindy's Finds makes buying in quantity simple, with savings that apply autom...
+  Updated: 2026-12-03T20:44:41Z
 
 ## Policies
 
 - [Privacy Policy](https://cindysfinds.shop/policies/privacy-policy)
-  Updated: 2026-11-22T22:42:35Z
+  Updated: 2026-12-03T13:35:52Z
 - [Shipping Policy](https://cindysfinds.shop/policies/shipping-policy)
   Updated: 2026-11-26T21:40:39Z
 - [Refund Policy](https://cindysfinds.shop/policies/refund-policy)
@@ -3271,7 +3296,7 @@
 - [Terms of Service](https://cindysfinds.shop/policies/terms-of-service)
   Updated: 2026-11-22T22:47:33Z
 - [Contact Information](https://cindysfinds.shop/policies/contact-information)
-  Updated: 2026-08-27T06:57:16Z
+  Updated: 2026-12-03T13:59:05Z
 
 ## Optional
 
