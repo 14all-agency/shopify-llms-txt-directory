@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-27T00:19:29Z
 - Contact Email: ramirezmelissaqkwnb2382@gmail.com
-- Updated At: 2026-11-26T01:56:33.551Z
+- Updated At: 2026-12-04T01:34:32.175Z
 
 ## Products
 
@@ -2024,7 +2024,7 @@
   Updated: 2026-10-03T12:47:32Z
   Total Products: 1
 - [Christmas Trees](https://avelune.art/collections/christmas-trees)
-  Updated: 2026-11-19T12:20:58Z
+  Updated: 2026-12-02T12:24:50Z
   Total Products: 72
 - [Ornaments & Tree Trimmings](https://avelune.art/collections/ornaments-tree-trimmings)
   Updated: 2026-11-20T12:20:19Z
@@ -2036,13 +2036,13 @@
   Updated: 2026-10-03T12:47:33Z
   Total Products: 33
 - [Figurines & Tabletop Village](https://avelune.art/collections/figurines-tabletop-village)
-  Updated: 2026-11-18T12:21:00Z
+  Updated: 2026-11-30T12:27:08Z
   Total Products: 77
 - [Outdoor](https://avelune.art/collections/outdoor)
   Updated: 2026-11-19T12:20:58Z
   Total Products: 131
 - [Best Sellers](https://avelune.art/collections/best-sellers)
-  Updated: 2026-10-03T12:47:33Z
+  Updated: 2026-12-02T12:24:50Z
   Total Products: 46
 
 ## Blogs
@@ -2125,6 +2125,15 @@
     Author: Avelune
   - [Avelune™ Lighted Blow Mold Flamingo: Unique Holiday Decor Accent to Complement Pre-Lit Christmas Trees and Flocked Xmas Trees](https://avelune.art/blogs/news/avelune™-lighted-blow-mold-flamingo-unique-holiday-decor-accent-to-complement-pre-lit-christmas-trees-and-flocked-xmas-trees): Avelune™ Lighted Blow Mold Flamingo: Unique Holiday Decor Accent to Complement Pre-Lit Christmas Trees and Flocked Xmas Trees
     Updated: 2026-11-25T01:01:00Z
+    Author: Avelune
+  - [Transform Your Holiday Decor with Avelune™ Christmas Village Log Cabin Tabletop Display Featuring Pre-Lit Christmas Trees and Festive Home Accents](https://avelune.art/blogs/news/transform-your-holiday-decor-with-avelune™-christmas-village-log-cabin-tabletop-display-featuring-pre-lit-christmas-trees-and-festive-home-accents): Transform Your Holiday Decor with Avelune™ Christmas Village Log Cabin Tabletop Display Featuring Pre-Lit Christmas Trees and Festive Home Accents
+    Updated: 2026-11-30T00:12:12Z
+    Author: Avelune
+  - [Creating Holiday Magic with Avelune™ Stitch Santa Claus Disney for Festive Home Accents Featuring Pre-Lit Christmas Trees Realistic Pine and Flocked Holiday Decor](https://avelune.art/blogs/news/creating-holiday-magic-with-avelune™-stitch-santa-claus-disney-for-festive-home-accents-featuring-pre-lit-christmas-trees-realistic-pine-and-flocked-holiday-decor): Creating Holiday Magic with Avelune™ Stitch Santa Claus Disney for Festive Home Accents Featuring Pre-Lit Christmas Trees Realistic Pine and Flocked Holiday Decor
+    Updated: 2026-12-01T00:22:01Z
+    Author: Avelune
+  - [Avelune™ Standing Mrs. Claus: The Perfect Addition for Your Holiday Decor With Pre-Lit Xmas Trees and Shatterproof Ornaments](https://avelune.art/blogs/news/avelune™-standing-mrs-claus-the-perfect-addition-for-your-holiday-decor-with-pre-lit-xmas-trees-and-shatterproof-ornaments): Avelune™ Standing Mrs. Claus: The Perfect Addition for Your Holiday Decor With Pre-Lit Xmas Trees and Shatterproof Ornaments
+    Updated: 2026-12-02T01:03:09Z
     Author: Avelune
 
 ## Store Pages
