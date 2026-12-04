@@ -5,28 +5,28 @@
 - Contact Email: ask@boomandmellow.com
 - Contact Phone: +971566949790
 - Address: Ground Floor Shop #21 Town Centre Jumeirah, 75B Street, Jumeira Road, Jumeira 1, Dubai, U.A.E.
-- Updated At: 2026-11-27T00:38:59.079Z
+- Updated At: 2026-12-04T00:47:02.452Z
 
 Boom & Mellow is the UAE's leading curated concept store for women seeking unique, boho-chic jewelry, accessories, bags, clothing, and gifts. Founded in 2005 by Sima Barazi, the store is known for its free-spirited aesthetic and carefully sourced global designers. We offer free same-day 3-hour delivery in Dubai, free gift wrapping, and worldwide shipping on orders over 1,000 AED.
 
 ## Collections
 
 - [Bags](https://www.boomandmellow.com/collections/bags): Women's bags at Boom & Mellow, with beach bags for days in the sun, along with pouches, travel organizers and clutch bags designed for everyday use and travel, each selected for its design and everyday use.
-  Total Products: 130
+  Total Products: 132
 - [Clothing](https://www.boomandmellow.com/collections/clothing): Women's clothing at Boom & Mellow — kaftans, dresses, tops, knitwear, sleepwear and beach cover-ups, chosen for design and wearability.
-  Total Products: 75
+  Total Products: 79
 - [Fine Jewelry](https://www.boomandmellow.com/collections/fine-jewelry): Women's fine jewelry at Boom & Mellow — gold jewelry, diamond pieces, necklaces, earrings, rings and bracelets from independent designer jewelry brands.
-  Total Products: 215
+  Total Products: 201
 - [Accessories](https://www.boomandmellow.com/collections/accessories): Women's accessories at Boom & Mellow — necklaces, earrings, bracelets, rings, anklets, hats, hair accessories and scarves, chosen for their design and details.
-  Total Products: 364
+  Total Products: 367
 - [Crossbody & Shoulder Bags](https://www.boomandmellow.com/collections/crossbody-and-shoulder-bags): Buy women’s crossbody and shoulder bags online in Dubai. Discover designer sling bags, everyday handbags, and stylish shoulder bags curated from independent fashion labels.
-  Total Products: 53
+  Total Products: 57
 - [Pouches & Cosmetic Bags](https://www.boomandmellow.com/collections/pouches-and-cosmetic-bags): Shop pouches and cosmetic bags for women at Boom & Mellow. Explore beach pouches, toiletry bags, and everyday cosmetic bags designed for travel and organization.
   Total Products: 462
 - [Beach Bags & Tote Bags](https://www.boomandmellow.com/collections/beach-bags-and-tote-bags): Women's beach bags and tote bags at Boom & Mellow — woven bags, jute totes and printed designs, chosen for design and everyday wearability.
-  Total Products: 23
+  Total Products: 29
 - [Necklaces](https://www.boomandmellow.com/collections/necklaces): Women's necklaces at Boom & Mellow — layering necklaces, statement necklaces, chokers, gold-plated styles and everyday chains, chosen for design and character.
-  Total Products: 118
+  Total Products: 119
 - [Rings](https://www.boomandmellow.com/collections/rings): Women's rings at Boom & Mellow — statement rings, gold-plated styles, stacking rings and everyday designs, chosen for their craft and character.
   Total Products: 664
 - [Anklets](https://www.boomandmellow.com/collections/anklets): Shop women’s anklets at Boom & Mellow. Discover gold-plated, beaded, chain & stacking styles.
@@ -40,9 +40,9 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Bracelets](https://www.boomandmellow.com/collections/bracelets): Women's bracelets at Boom & Mellow — beaded styles, cuffs, evil eye and zodiac bracelets, pearl and stacking designs, chosen for design and meaning.
   Total Products: 72
 - [Earrings](https://www.boomandmellow.com/collections/earrings): Women's earrings at Boom & Mellow — stud earrings, hoop earrings, statement earrings and gold-plated styles, chosen for design and character.
-  Total Products: 64
+  Total Products: 65
 - [Fashion Accessories Brooches & Pins](https://www.boomandmellow.com/collections/brooches): Shop  fashion accessories women's brooches online, three hour delivery in Dubai,  on delivery
-  Total Products: 47
+  Total Products: 48
 - [Hats](https://www.boomandmellow.com/collections/hats): Women's hats at Boom & Mellow — beaded and painted embellished designs for the beach, travel, and everyday wear.
   Total Products: 291
 - [Fashion Accessories Belts](https://www.boomandmellow.com/collections/belts)
@@ -74,33 +74,33 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [ - Fashion Accessories](https://www.boomandmellow.com/collections/-fashion-accessories): Don't miss out our . Find the best deals with up to 70% off online. Save big on women's fashion.
   Total Products: 2841
 - [](https://www.boomandmellow.com/collections/): Shop and get up to 10% to 70% off for fashion accessories, bags, clothes.
-  Total Products: 68
+  Total Products: 65
 - [Kismet by Milka](https://www.boomandmellow.com/collections/kismet-by-milka): Discover Kismet by Milka at Boom & Mellow — modern fine jewelry with symbolic design, crafted to celebrate individuality, strength, and self-expression.
   Total Products: 872
 - [Personalize](https://www.boomandmellow.com/collections/personalize)
   Total Products: 17
 - [Gifts under 500 AED](https://www.boomandmellow.com/collections/gifts-under-500-aed): Buy gifts under 500 AED, including jewelry, accessories, candles, bags, and thoughtful finds for every occasion. Gift wrapping available
-  Total Products: 1279
+  Total Products: 1295
 - [Gifts under 1000 AED](https://www.boomandmellow.com/collections/gifts-under-1000-aed): Check out gifts under 1000 AED, including fine jewelry, accessories, home decor, and thoughtful finds for every occasion. Enjoy our Same-day 3-hour delivery and worldwide shipping.
-  Total Products: 991
+  Total Products: 1000
 - [Fine Anklets](https://www.boomandmellow.com/collections/fine-anklets): Shop fine anklets for women at Boom & Mellow. Explore elegant gold anklets set with diamonds and precious stones, designed for effortless sophistication.
   Total Products: 15
 - [Gifts under 300 AED](https://www.boomandmellow.com/collections/gifts-under-300-aed): Buy gifts under 300 AED, including jewelry, accessories, home decor, and thoughtful finds for every occasion. Enjoy same-day 3-hour delivery in dubai and worldwide shipping.
   Total Products: 10241
 - [For Friends](https://www.boomandmellow.com/collections/for-friends)
-  Total Products: 3657
+  Total Products: 3673
 - [Gifts for Her](https://www.boomandmellow.com/collections/gifts-for-her): Find meaningful gifts for her, including fine jewelry, accessories, candles, and curated lifestyle pieces for every occasion. Enjoy Same-day 3-hour Dubai delivery and worldwide shipping.
-  Total Products: 6824
+  Total Products: 6851
 - [Kids & Baby Accessories](https://www.boomandmellow.com/collections/kids-and-baby-accessories)
   Total Products: 13
 - [Layering Necklaces](https://www.boomandmellow.com/collections/layering-necklaces): Discover layering necklaces at Boom & Mellow. Explore modern necklaces and curated jewelry designed for effortless everyday styling.
-  Total Products: 3190
+  Total Products: 3197
 - [Fashion Accessories Pendants](https://www.boomandmellow.com/collections/fashion-accessories-pendants): Shop pendant and charm, skull, feather, round, moon, star
   Total Products: 14
 - [Gifts for Mom](https://www.boomandmellow.com/collections/gifts-for-mom): Find the perfect gift for Mom at Boom & Mellow. From fine jewelry to thoughtful keepsakes - curated for Mother’s Day, birthdays & special occasions.
   Total Products: 1499
 - [Home Decor](https://www.boomandmellow.com/collections/home-decor): Discover curated home decor including decorative accents, serving trays, and unique pieces for stylish interiors, hosting, and gifting.
-  Total Products: 117
+  Total Products: 113
 - [Christmas Gifts](https://www.boomandmellow.com/collections/christmas-gifts)
   Total Products: 3195
 - [Phone Accessories](https://www.boomandmellow.com/collections/phone-acessories)
@@ -128,7 +128,7 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Sleepwear](https://www.boomandmellow.com/collections/sleepwear): Discover soft women's sleepwear, pajama sets & relaxed nightwear at Boom & Mellow. Designed for restful nights, comfort and effortless at-home wear. Buy now.
   Total Products: 56
 - [Explore Our Collections](https://www.boomandmellow.com/collections/all): Explore all collections at Boom & Mellow — fine jewelry, accessories, clothing and lifestyle. Browse and find what speaks to you.
-  Total Products: 16523
+  Total Products: 16552
 - [Gifts under 200 AED](https://www.boomandmellow.com/collections/gifts-under-200-aed): Shop gifts for women under 200 AED at Boom & Mellow UAE. Enjoy free gift wrapping, 3-hour Dubai delivery, 10% off first order & worldwide shipping.
   Total Products: 9031
 - [Fine Brooches](https://www.boomandmellow.com/collections/fine-brooches): Shop fine brooches for women at Boom & Mellow. Explore elegant gold designs set with diamonds and precious stones, created to bring refined detail and timeless appeal.
@@ -138,13 +138,13 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Healing Stones & Crystals](https://www.boomandmellow.com/collections/healing-stones-and-crystals): Explore healing stones and crystals at Boom & Mellow, curated for mindfulness, balance, and thoughtful home styling. Ideal for personal rituals or meaningful gifts.
   Total Products: 18
 - [Home](https://www.boomandmellow.com/collections/home): Home decor at Boom & Mellow — candles, trays, plates, evil eye decor and healing stones, chosen as thoughtful gifts or considered additions to any home.
-  Total Products: 149
+  Total Products: 142
 - [Hair Care & Beauty](https://www.boomandmellow.com/collections/hair-care-and-beauty): Buy hair care and beauty essentials, grooming kits, and self-care accessories thoughtfully selected for modern routines with same day 3-hour delivery in Dubai
   Total Products: 27
 - [Clothes Sweatshirts](https://www.boomandmellow.com/collections/sweatshirts)
   Total Products: 8
 - [Coats & Jackets](https://www.boomandmellow.com/collections/coats-and-jackets): Explore women's coats & jackets at Boom & Mellow. Shop versatile outerwear and easy layering styles designed for every season. Shop our collections now.
-  Total Products: 48
+  Total Products: 50
 - [Personalized Jewelry](https://www.boomandmellow.com/collections/personalized-jewelry)
   Total Products: 7
 - [Towels](https://www.boomandmellow.com/collections/home-and-beach-towels)
@@ -156,13 +156,13 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [For Kids & Baby](https://www.boomandmellow.com/collections/for-kids-and-baby): Discover curated kids & baby collections at Boom & Mellow from graphic long sleeve tops & festive styles to delicate kids bracelets. Avail Same-day 3-hour delivery in Dubai.
   Total Products: 78
 - [Gifts under 500AED](https://www.boomandmellow.com/collections/gifts-under-500aed): Shop gifts for women under 500 AED at Boom & Mellow UAE. Enjoy free gift wrapping, 3-hour Dubai delivery, 10% off first order & worldwide shipping.
-  Total Products: 592
+  Total Products: 591
 - [Travel Organizers](https://www.boomandmellow.com/collections/travel-organizers): Shop travel organizers for women at Boom & Mellow. Browse jewelry organizers, makeup cases, lingerie travel bags & compact travel pouches.
   Total Products: 55
 - [Candles & Accessories](https://www.boomandmellow.com/collections/candles-and-accessories): Explore scented candles, diffusers, candle accessories, and elegant home fragrance pieces curated for stylish interiors, hosting, and meaningful gifting with same-day 3-hour delivery in Dubai.
   Total Products: 151
 - [Gifts over 1000 AED](https://www.boomandmellow.com/collections/gifts-over-1000-aed): Shop gifts for women over 1000 AED at Boom & Mellow UAE. Enjoy free gift wrapping, 3-hour Dubai delivery, 10% off first order & worldwide shipping.
-  Total Products: 1096
+  Total Products: 1098
 - [Lifestyle Accessories](https://www.boomandmellow.com/collections/accessories-others): Women's lifestyle accessories at Boom & Mellow — phone straps, shoe accessories and unique everyday finds that are practical, well-made and a little unexpected.
   Total Products: 218
 - [Wallets](https://www.boomandmellow.com/collections/wallets): Explore women's wallets & coin pouches at Boom & Mellow. Check out embroidered pouches, card holder wallets & stylish everyday accessories designed for work, travel & daily use.
@@ -186,19 +186,19 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Knitwear](https://www.boomandmellow.com/collections/knitwear): Browse women's knitwear, sweaters & cardigans at Boom & Mellow. Lightweight yet cozy styles designed for layering, comfort and effortless everyday wear. Buy now
   Total Products: 11
 - [Beach Bags](https://www.boomandmellow.com/collections/beach-bags): Explore stylish beach bags and tote bags for sunny days and travel. High-quality designs perfect for coastal style.
-  Total Products: 775
+  Total Products: 782
 - [Valentine's Gifts](https://www.boomandmellow.com/collections/valentines-gifts): Discover curated Valentine’s gifts including jewellery, accessories and thoughtful keepsakes designed for meaningful gifting.
-  Total Products: 87
+  Total Products: 89
 - [Luxury Home Fragrance](https://www.boomandmellow.com/collections/luxury-home-fragrance): Shop Baobab Collection at Boom & Mellow — luxury scented candles and diffusers, available in-store and online with same-day 3-hour delivery.
   Total Products: 97
 - [Baobab Collection](https://www.boomandmellow.com/collections/baobab-collection): Shop Baobab Collection at Boom & Mellow — Belgian luxury scented candles and diffusers hand-poured into mouth-blown glass. Beautiful home fragrance gift sets in Dubai.
-  Total Products: 14
+  Total Products: 11
 - [Gifts](https://www.boomandmellow.com/collections/gifts): Shop gifts for women at Boom & Mellow UAE. Enjoy free gift wrapping, 3-hour Dubai delivery, 10% off first order & worldwide shipping.
-  Total Products: 5158
+  Total Products: 5184
 - [Faith Jewelry](https://www.boomandmellow.com/collections/faith-jewelry): Discover faith jewelry featuring meaningful designs inspired by prayers, sacred words and symbols, created to be worn with intention every day.
   Total Products: 5
 - [Galentine's Gifts](https://www.boomandmellow.com/collections/galentines-gifts): Galentine's Gifts for your favorites girls!
-  Total Products: 119
+  Total Products: 121
 - [Ramadan Gifts](https://www.boomandmellow.com/collections/ramadan-gifts): Whether you’re hosting, visiting loved ones, or sending something heartfelt from afar, our Ramadan gift collection makes it easy to give thoughtfully.
   Total Products: 743
 - [Polina](https://www.boomandmellow.com/collections/polina): Explore Polina Firenze at Boom & Mellow, a contemporary Italian accessories brand inspired by craftsmanship, refined design, and everyday style.
@@ -230,7 +230,7 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Catherine Page Jewelry](https://www.boomandmellow.com/collections/catherine-page-jewelry): Shop Catherine Page Jewelry at Boom & Mellow — handmade semi-precious stone necklaces, earrings and bracelets. Colourful everyday jewelry designed to reflect who you are.
   Total Products: 0
 - [Chant Arzo](https://www.boomandmellow.com/collections/chant-arzo): Shop Chant Arzo at Boom & Mellow — handcrafted Lebanese sterling silver statement rings, necklaces, earrings and bracelets made with recycled silver and natural gemstones.
-  Total Products: 22
+  Total Products: 21
 - [Cofin Paris](https://www.boomandmellow.com/collections/cofin-paris): Shop Cofin Paris at Boom & Mellow — handcrafted French travel pouches, makeup bags and toiletry bags made in Paris. Beautiful accessories crafted for women on the go.
   Total Products: 8
 - [Creative Brands](https://www.boomandmellow.com/collections/creative-brands): Shop Creative Brands at Boom & Mellow — gift-ready fashion accessories, printed tote bags, home gifts and baby pieces. Thoughtfully curated gifts for every occasion.
@@ -260,7 +260,7 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Griff](https://www.boomandmellow.com/collections/griff): Griff Jewelry creates luxury fine jewelry that speaks to modern women who value individuality, elegance, and quality craftsmanship. Since 2014, our designer jewelry brand has specialized in 18k gold jewelry, diamond jewelry, gold rings, gold necklaces, earrings, and bracelets using the finest materials for enduring beauty and style. Each piece of women’s jewelry reflects confidence, grace, and a unique personal story, perfect for everyday wear, gifting, weddings, anniversaries, birthdays, and special moments. Discover our curated collection of gold and diamond rings, statement necklaces, elegant earrings, and timeless bracelets that blend classic simplicity with contemporary design.
   Total Products: 26
 - [Inaash](https://www.boomandmellow.com/collections/inaash): Shop Inaash at Boom & Mellow. Palestinian embroidery gifts with hand-stitched tatreez, empowering women artisans and preserving cultural heritage.
-  Total Products: 37
+  Total Products: 33
 - [Jennifer Boghossian](https://www.boomandmellow.com/collections/jennifer-boghossian): Jennifer Boghossian is a luxury fine jewelry brand rooted in a rich legacy of craftsmanship that began with Elie Boghossian & Sons in Beirut in 1932. Re imagined in 2021 under designer Jennifer Boghossian, the brand blends 18k gold, diamonds, and semi‑precious stones into modern, stylish necklaces, rings, bracelets, earrings, and charms that elevate everyday wear with timeless elegance and contemporary flair. Known for premium quality, sustainable sourcing,  appeal, and unique design, Jennifer Boghossian jewelry delivers luxury you can wear daily, from signature heart pendants and evil eye necklaces to diamond‑set bracelets, perfect for gifting, special occasions, and everyday glamour.
   Total Products: 50
 - [Joey & Pooh](https://www.boomandmellow.com/collections/joey-pooh): Joey and Pooh headbands are premium designer turban headbands which are handcrafted by artisans. Each headband takes over 50 hours to make using special skills and techniques.Turban headbands are made with best quality fabrics, a metal band, different embroideries are created on these fabrics and all handcrafted & encapsulated into one headband, proudly manufactured in India.
@@ -294,7 +294,7 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Nathan & Moe](https://www.boomandmellow.com/collections/nathan-moe): Nathan & Moe jewelry is a designer jewelry brand founded in Manhattan in 2002 by Nancy Rabinowitz, offering a curated collection of boho chic necklaces, bracelets, earrings and fine jewelry. Known for handmade fashion jewelry with edgy yet wearable style, Nathan & Moe blends bold design with everyday elegance. Loved by celebrities and fashion insiders, each piece reflects refined craftsmanship and trend‑forward style. Shop unique statement pieces and timeless designer accessories curated for modern fashion‑forward women.
   Total Products: 0
 - [Orchid Jewelry](https://www.boomandmellow.com/collections/orchid-jewelry): Shop Orchid Jewelry at Boom & Mellow — Lebanese handmade 18K gold jewelry with diamonds and natural stones. Statement necklaces, rings, earrings and bracelets.
-  Total Products: 24
+  Total Products: 11
 - [Organiks Plus](https://www.boomandmellow.com/collections/organiks-plus): Shop Organiks Plus at Boom & Mellow — premium Pakistani table linens and tray mats from the Pahari Collection, handcrafted by women artisans with embroidery and print.
   Total Products: 13
 - [Pitusa](https://www.boomandmellow.com/collections/pitusa): Pitusa is a vibrant, female‑led resort wear & beachwear brand known for high‑quality, comfortable, colorful apparel that transitions from beach to street. Inspired by world travels and cultural diversity, pitusa crafts flattering dresses, kaftans, tops, bottoms, jumpsuits, Pima cotton tees and breezy cover‑ups using luxurious Peruvian and Indian fabrics. Founded in 2010 with no outside , pitusa’s ethical, stylish collections combine bold colors, boho‑chic aesthetics and effortless comfort, making it a top choice for summer styles, vacation looks, lounge wear, and everyday fashion.
@@ -336,11 +336,11 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [RELAX RE-LUX](https://www.boomandmellow.com/collections/relax-re-lux): Shop RELAX RE-LUX at Boom & Mellow — handmade upcycled clothing and embroidered pouches crafted from vintage household textiles. Sustainable one-of-a-kind fashion with a story to tell.
   Total Products: 22
 - [Brands with Purpose](https://www.boomandmellow.com/collections/brands-with-purpose): Shop brands with purpose at Boom & Mellow Dubai — sustainable fashion, upcycled accessories and ethical jewelry from independent brands that give back and make a difference.
-  Total Products: 87
+  Total Products: 80
 - [Graduation Gifts](https://www.boomandmellow.com/collections/graduation-gifts): Graduation gifts in Dubai at Boom & Mellow — fine jewelry and personalized gifts, with same-day 3-hour delivery across Dubai.
   Total Products: 2794
 - [By Delcy](https://www.boomandmellow.com/collections/by-delcy): Shop By Delcy at Boom & Mellow — Lebanese fine jewelry necklaces, earrings, rings and bracelets including their signature origami jewelry collection. Timeless pieces made to be worn and treasured.
-  Total Products: 19
+  Total Products: 18
 - [Theia Candles](https://www.boomandmellow.com/collections/theia-candles): Shop Theia Candles at Boom & Mellow — UAE handmade soy wax candles infused with crystals and dried flowers. Beautiful scented candle gift sets for every occasion.
   Total Products: 10
 - [Vacation Essentials](https://www.boomandmellow.com/collections/vacation-essentials)
@@ -356,29 +356,29 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Boutique Flô](https://www.boomandmellow.com/collections/boutique-flo): Shop Boutique Flô at Boom & Mellow — Lebanese embroidered shirt dresses, denim jackets and tops. Unique womenswear with bold embroidery and vibrant design.
   Total Products: 27
 - [Clutch Bags & Pouches](https://www.boomandmellow.com/collections/clutch-bags-and-pouches)
-  Total Products: 81
-- [You & Eye](https://www.boomandmellow.com/collections/you-eye)
-  Total Products: 83
+  Total Products: 73
+- [You & Eye](https://www.boomandmellow.com/collections/you-eye): Shop You & Eye at Boom & Mellow. Evil eye jewelry, accessories and gifts, from delicate to bold. Made to protect and bring good fortune.
+  Total Products: 92
 - [ZORÁE](https://www.boomandmellow.com/collections/zorae): Shop ZORÁE at Boom & Mellow — Dubai-born fine jewelry with  lab-grown diamonds. Modern limited edition diamond necklaces, rings and earrings.
   Total Products: 14
 - [The Evil Eye Edit](https://www.boomandmellow.com/collections/evil-eye): Discover Evil Eye fine jewelry, accessories and home decor at Boom & Mellow. Protective talismans curated for everyday wear and gifting.
-  Total Products: 76
+  Total Products: 67
 - [What's New](https://www.boomandmellow.com/collections/whats-new): Discover the latest arrivals at Boom & Mellow, featuring curated accessories, fine jewelry, bags, clothing and home décor from distinctive designers and brands.
-  Total Products: 84
+  Total Products: 88
 - [Nayla's Ceramics](https://www.boomandmellow.com/collections/naylas-ceramics): Shop Nayla's Ceramics at Boom & Mellow — handbuilt Dubai pottery bowls in a range of shapes and colorways. Unique ceramic home gifts made in the UAE.
-  Total Products: 19
+  Total Products: 17
 - [Hostess Gifts](https://www.boomandmellow.com/collections/hostess-gifts)
-  Total Products: 97
+  Total Products: 91
 - [SEP](https://www.boomandmellow.com/collections/sep): Shop SEP at Boom & Mellow — Jordanian hand-embroidered keffiyehs in merino, silk and cotton. Conscious fashion rooted in Levantine heritage and social impact.
   Total Products: 13
 - [Rima Design](https://www.boomandmellow.com/collections/rima-design): Shop Rima Design at Boom & Mellow — Lebanese handmade Arabic initial necklaces, statement earrings and cuff bracelets with semi-precious stones.
-  Total Products: 22
+  Total Products: 25
 - [City Girl](https://www.boomandmellow.com/collections/city-girl): Shop City Girl at Boom & Mellow — Dubai-made hand-painted straw clutch bags and sun hats. Unique summer accessories with evil eye and feather motifs, no two alike.
   Total Products: 7
 - [Onyx](https://www.boomandmellow.com/collections/onyx): Shop Onyx at Boom & Mellow — Lebanese crystal jewelry including healing stone necklaces, earrings and bracelets. Meaningful gifts for birthdays, friends and family.
-  Total Products: 46
+  Total Products: 44
 - [Healing Crystals, Jewelry & Spiritual Gifts](https://www.boomandmellow.com/collections/healing-crystals-jewelry-spiritual-gifts): Healing crystal jewelry and spiritual gifts in Dubai at Boom & Mellow — birthstone jewelry, crystal bracelets, healing stone sets and crystal candles for gifting or personal wear.
-  Total Products: 62
+  Total Products: 60
 - [Kamaria](https://www.boomandmellow.com/collections/kamaria): Shop Kamaria at Boom & Mellow — opal butterfly necklaces, hamsa necklaces and crystal lariat designs. Meaningful jewelry where every purchase gives back.
   Total Products: 5
 - [Sweaters & Hoodies](https://www.boomandmellow.com/collections/sweaters-and-hoodies)
@@ -392,7 +392,7 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Sugarboo & Co](https://www.boomandmellow.com/collections/sugarboo-co): Shop Sugarboo & Co at Boom & Mellow — hand carved wood wall art, decoupage plates, canvas pouches and art prints with heartfelt messages. Beautiful gifts for every occasion.
   Total Products: 9
 - [All Collections](https://www.boomandmellow.com/collections/all-collections)
-  Total Products: 884
+  Total Products: 875
 - [Find Something You Love](https://www.boomandmellow.com/collections/find-something-you-love): Explore a curated selection of clothing, jewelry, accessories, home pieces, and gifts at Boom & Mellow, Dubai's destination for thoughtful finds.
   Total Products: 50
 - [Coluri](https://www.boomandmellow.com/collections/coluri): Shop Coluri at Boom & Mellow — 18K gold and silver charm jewelry including letter charms, zodiac charms, talisman charms and charm chain necklaces and bracelets.
@@ -408,9 +408,9 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [Noura B](https://www.boomandmellow.com/collections/noura-b): Shop Noura B at Boom & Mellow — Lebanese luxury fine jewelry in 18k gold with diamonds and enamel. Necklaces, rings and earrings inspired by the heritage of Beirut.
   Total Products: 5
 - [Romy Collection](https://www.boomandmellow.com/collections/romy-collection): Shop Romy Collection at Boom & Mellow — modern jewelry necklaces, rings, earrings and bracelets crafted for everyday elegance and quiet confidence.
-  Total Products: 19
-- [Bandana Jacket](https://www.boomandmellow.com/collections/bandana-jacket): Women’s bandana zip jacket at Boom & Mellow Dubai — a printed zip-up jacket by You & Eye with same-day delivery across Dubai.
-  Total Products: 4
+  Total Products: 17
+- [Bandana Jackets](https://www.boomandmellow.com/collections/bandana-jacket): Women’s bandana zip jacket at Boom & Mellow Dubai — a printed zip-up jacket by You & Eye with same-day delivery across Dubai.
+  Total Products: 6
 - [Tina Kotsoni](https://www.boomandmellow.com/collections/tina-kotsoni): Shop Tina Kotsoni at Boom & Mellow — handmade Greek sculptural jewelry including statement necklaces, cuff bracelets, earrings and rings from Athens.
   Total Products: 6
 - [Home Gifts](https://www.boomandmellow.com/collections/home-gifts): Holiday home gifts in Dubai at Boom & Mellow, from scented candles and decor to Arabic-inspired pieces for Christmas, hostess gifts, and housewarmings.
@@ -424,7 +424,13 @@ Boom & Mellow is the UAE's leading curated concept store for women seeking uniqu
 - [LoveLab Antwerp](https://www.boomandmellow.com/collections/lovelab-antwerp)
   Total Products: 21
 - [Find a Gift They'll Love](https://www.boomandmellow.com/collections/find-a-gift-theyll-love-christmas-gifts-dubai): Looking for a Christmas gift? Shop jewelry, bags, and clothing at Boom & Mellow, a Dubai concept store, for everyone on your list.
-  Total Products: 49
+  Total Products: 59
+- [Fine Jewelry Gifts](https://www.boomandmellow.com/collections/fine-jewelry-gifts)
+  Total Products: 80
+- [Marlon](https://www.boomandmellow.com/collections/marlon): Shop Marlon at Boom & Mellow. Handmade Italian leather tote bags, crossbody bags and wallets in a wide range of colors. A lasting gift for everyday.
+  Total Products: 11
+- [Federica Rossi](https://www.boomandmellow.com/collections/federica-rossi): Shop Federica Rossi at Boom & Mellow. Italian brand with handmade gold plated statement jewelry, earrings and necklaces for parties and every occasion.
+  Total Products: 3
 
 ## Policies
 
