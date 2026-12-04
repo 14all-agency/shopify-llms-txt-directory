@@ -6,14 +6,14 @@
 - Timezone: Europe/Istanbul
 - Created At: 2024-09-12T13:08:00Z
 - Contact Email: mmeziad@trefir.com
-- Updated At: 2026-11-27T00:43:43.886Z
+- Updated At: 2026-12-04T00:50:54.688Z
 
 Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying clogs, sandals, slippers, and casual shoes in bulk to retailers worldwide, with no minimum order quantity. Based in Istanbul, Türkiye, with 12+ years of manufacturing experience and 6 million+ pairs shipped to buyers in 30+ countries. Trefir is also the factory behind the Dr. Klompa® and Dr. Mez® brands.
 
 ## Products
 
 - [Women's Slippers Wholesale | Synthetic Fanetta](https://wholesale.trefir.com/products/womens-slippers-154001): Shop women's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic fanetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:33:26Z
+  Updated: 2026-12-01T22:04:05Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -190,7 +190,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-15-50-07.jpg?v=1751008998
     Price: $52.00 USD
 - [Women's Sabo Clogs Wholesale | Synthetic Felt](https://wholesale.trefir.com/products/womens-sabo-154013): Shop women's sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic felt material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:33:22Z
+  Updated: 2026-12-04T00:49:45Z
   Vendor: tigerline
   Product Type: 
   Availability: Available
@@ -336,7 +336,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DT1YZE.SM009.41.00094.jpg?v=1781626538
     Price: $52.00 USD
 - [Women's Slippers Wholesale | Synthetic Mozaik](https://wholesale.trefir.com/products/womens-slippers-154052): Shop women's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic mozaik material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:33:21Z
+  Updated: 2026-12-01T22:04:29Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -421,7 +421,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154065_Print--Synthetic-Pranetta_1.jpg?v=1751008987
   Price: $55.20 USD
 - [Men's Slippers Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-slippers-154084): Shop men's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:33:18Z
+  Updated: 2026-11-29T22:02:32Z
   Vendor: tigerline
   Product Type: 
   Availability: Available
@@ -583,7 +583,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-15-59-04.jpg?v=1751008986
     Price: $52.00 USD
 - [Men's Slippers Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-slippers-154088): Shop men's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-23T11:47:00Z
+  Updated: 2026-12-01T22:04:12Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -1016,7 +1016,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_1541040_Print--Synthetic-Pranetta_1.jpg?v=1751008956
   Price: $55.20 USD
 - [Men's Sabo Clogs Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-sabo-1541043): Shop men's sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-24T08:14:46Z
+  Updated: 2026-12-02T20:12:08Z
   Vendor: tigerline
   Product Type: 
   Availability: Available
@@ -1461,7 +1461,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-14-11.jpg?v=1751008922
     Price: $52.00 USD
 - [Men's Slippers Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-slippers-154133): Shop men's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pvc outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:32:45Z
+  Updated: 2026-12-04T00:49:44Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -1793,7 +1793,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-18-16.jpg?v=1751008914
     Price: $52.00 USD
 - [Men's Slippers Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-slippers-154143): Shop men's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-25T12:37:05Z
+  Updated: 2026-12-04T00:49:48Z
   Vendor: tigerline
   Product Type: 
   Availability: Available
@@ -2025,7 +2025,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Availability: Available
     Price: $63.20 USD
 - [Women's Slippers Wholesale | Synthetic Nubuck Rugan Fanetta](https://wholesale.trefir.com/products/womens-slippers-154160): Source women's slippers wholesale from Türkiye. Explore product options and contact Trefir Wholesale for bulk ordering details.
-  Updated: 2026-11-19T08:32:36Z
+  Updated: 2026-12-02T20:12:10Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2341,7 +2341,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DK1YME.SM025.07.01125.jpg?v=1778185011
     Price: $58.00 USD
 - [Men's Sandals Wholesale | Synthetic Fanetta](https://wholesale.trefir.com/products/mens-sandals-154170): Shop men's sandals wholesale from Trefir Wholesale in Türkiye. Synthetic fanetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:32:32Z
+  Updated: 2026-12-01T22:04:09Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2631,7 +2631,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Mens_Sandals_154181_Navy--Synthetic-Nubuck-3_1.jpg?v=1778761008
     Price: $68.00 USD
 - [Women's Sabo Clogs Wholesale | Synthetic Nubuck Fanetta](https://wholesale.trefir.com/products/womens-sabo-154182): Shop women's sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck fanetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-23T12:50:35Z
+  Updated: 2026-12-02T14:08:57Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2860,14 +2860,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154218_Print--Synthetic-Pranetta_1.jpg?v=1751008886
   Price: $55.20 USD
-- [Women's Printed Sabo Clogs Wholesale | Synthetic Pranetta](https://wholesale.trefir.com/products/womens-sabo-154219): Shop women's printed sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic pranetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:32:23Z
-  Vendor: tigerline
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154219_Print--Synthetic-Pranetta_1.jpg?v=1751008885
-  Price: $55.20 USD
-[List Continued](https://wholesale.trefir.com/a/llms-agent/llms.txt?shop=a2f363-e4.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTAyNTg2NDgzNTM5NiwibGFzdF92YWx1ZSI6IjE1MDI1ODY0ODM1Mzk2In0%3D)
+[List Continued](https://wholesale.trefir.com/a/llms-agent/llms.txt?shop=a2f363-e4.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTAyNTg2NDYzODc4OCwibGFzdF92YWx1ZSI6IjE1MDI1ODY0NjM4Nzg4In0%3D)
 
 ## Collections
 
@@ -2896,7 +2889,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-11-18T20:33:08Z
   Total Products: 177
 - [Men's Footwear Wholesale – Slippers, Clogs, Sandals & Shoes](https://wholesale.trefir.com/collections/mens-footwear-wholesale): Explore men's footwear wholesale from Turkey. Source slippers, sabo clogs, sandals and casual shoes in bulk for retailers, wholesalers and distributors at Trefir.
-  Updated: 2026-11-24T19:13:54Z
+  Updated: 2026-11-30T15:59:00Z
   Total Products: 445
 - [Clogs & Sabo Wholesale – Men's & Women's Clogs from Turkey](https://wholesale.trefir.com/collections/clogs-sabo-wholesale): Explore men's and women's clogs and sabo wholesale from Turkey. Source classic, printed and seasonal styles in bulk for retailers and distributors at Trefir.
   Updated: 2026-11-19T13:48:13Z
@@ -3060,6 +3053,9 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
 - [Catalog - sabo mens](https://wholesale.trefir.com/collections/catalog-sabo-mens)
   Updated: 2026-11-19T13:48:13Z
   Total Products: 43
+- [Discounted Wholesale Footwear – Special Offers](https://wholesale.trefir.com/collections/discounted-wholesale-footwear): Shop discounted wholesale footwear from Türkiye. Discover factory-direct deals on clogs, sandals, slippers, and shoes for retailers and distributors.
+  Updated: 2026-12-01T12:00:50Z
+  Total Products: 78
 
 ## Blogs
 
@@ -3226,6 +3222,9 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Author: Mahmoud Aljabouli
   - [Wholesale Footwear Trends 2027: Retailer's Guide | Trefir](https://wholesale.trefir.com/blogs/news/wholesale-footwear-trends-2027): Wholesale Footwear Trends 2027: Retailer's Guide | Trefir
     Updated: 2026-11-24T18:31:09Z
+    Author: Mahmoud Aljabouli
+  - [Wholesale Clogs & Sabo Shoes | Retailer's Buying Guide](https://wholesale.trefir.com/blogs/news/wholesale-clogs-sabo-shoes-buying-guide): Wholesale Clogs & Sabo Shoes | Retailer's Buying Guide
+    Updated: 2026-11-30T12:57:49Z
     Author: Mahmoud Aljabouli
 
 ## Store Pages
