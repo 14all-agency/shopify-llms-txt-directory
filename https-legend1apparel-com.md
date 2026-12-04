@@ -6,7 +6,7 @@
 - Timezone: America/Phoenix
 - Created At: 2026-06-21T13:13:20Z
 - Contact Email: legend1apparel@gmail.com
-- Updated At: 2026-11-27T12:53:16.219Z
+- Updated At: 2026-12-04T12:54:42.605Z
 
 ## Products
 
@@ -4515,25 +4515,25 @@
 ## Collections
 
 - [Home page](https://legend1apparel.com/collections/frontpage)
-  Updated: 2026-11-25T12:23:51Z
+  Updated: 2026-12-04T12:33:25Z
   Total Products: 419
 - [Route 66 Centennial T-Shirt](https://legend1apparel.com/collections/route-66-centennial-t-shirt): Route 66 Centennial T-Shirt. Featuring Different Classic cars or Trucks on Route 66 100 Year anniversary. All watermarks will be removed on the final print on shirt.
-  Updated: 2026-11-25T12:23:51Z
+  Updated: 2026-12-02T12:26:20Z
   Total Products: 90
 - [American Muscle T-shirt](https://legend1apparel.com/collections/american-muscle-t-shirt): American Muscle T-shirt, Featuring Classic cars or Trucks. All watermarks will be removed from final print on shirt
-  Updated: 2026-11-24T12:22:05Z
+  Updated: 2026-12-04T12:33:25Z
   Total Products: 83
 - [Bowtie Nation T-shirt](https://legend1apparel.com/collections/bowtie-nation-t-shirt): Shop the Bowtie Nation T-shirt collection at Legend 1 Apparel.
-  Updated: 2026-11-24T12:22:05Z
+  Updated: 2026-12-03T12:31:01Z
   Total Products: 62
 - [American Classic T-shirt](https://legend1apparel.com/collections/american-classic-t-shirt): Shop American Classic graphic tees with bold retro Americana designs. Premium quality t-shirts for car and vintage culture enthusiasts.
-  Updated: 2026-11-23T12:20:33Z
+  Updated: 2026-12-04T12:33:25Z
   Total Products: 86
 - [Route 66 America's Heartland](https://legend1apparel.com/collections/route-66-americas-heartland): Shop Route 66 America's Heartland graphic tees. Bold Americana designs inspired by the iconic highway and classic roadside culture.
-  Updated: 2026-11-23T12:20:33Z
+  Updated: 2026-11-29T12:29:05Z
   Total Products: 84
 - [Your Car Custom T-shirt](https://legend1apparel.com/collections/your-car-custom-t-shirt)
-  Updated: 2026-10-22T11:30:56Z
+  Updated: 2026-11-28T12:27:51Z
   Total Products: 16
 
 ## Store Pages
