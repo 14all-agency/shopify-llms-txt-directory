@@ -6,7 +6,7 @@
 - Timezone: Europe/Warsaw
 - Created At: 2026-07-25T12:17:20Z
 - Contact Email: rzannywieslaw@interia.pl
-- Updated At: 2026-11-26T01:50:37.895Z
+- Updated At: 2026-12-04T01:02:38.547Z
 
 ## Products
 
@@ -18,48 +18,33 @@
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_6900.heic?v=1784988509
   Price: 1200,00 zł PLN
 - [Profesjonalna bieżnia AsVIVA T18 do domu 20 km/h](https://dlfitness.pl/products/profesjonalna-bieznia-asviva-t18): Bieżnia AsVIVA T18 do domu z prędkością do 20 km/h. Solidna konstrukcja, komfortowy trening i funkcje idealne do regularnego biegania.
-  Updated: 2026-10-11T17:54:17Z
-  Vendor: Mój sklep 3
+  Updated: 2026-11-27T22:02:43Z
+  Vendor: AsVIVA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_5438.jpg?v=1785098093
   Price: 4000,00 zł PLN
 - [Bieżnia elektryczna do mieszkania AsVIVA 12 km/h](https://dlfitness.pl/products/bieznia-asviva-12-km-h-kompaktowa-i-idealna-do-mieszkania): Bieżnia elektryczna do mieszkania AsVIVA 12 km/h. Kompaktowa, łatwa w składaniu i przechowywaniu. Idealna do codziennych treningów w domu.
-  Updated: 2026-09-15T18:24:11Z
-  Vendor: DL
+  Updated: 2026-11-27T22:03:06Z
+  Vendor: AsVIVA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_6913.heic?v=1788266165
   Price: 1100,00 zł PLN
 - [Bieżnia CardioStrong TR70i składana | DL Fitness](https://dlfitness.pl/products/bieznia-cardiostrong-tr70i-skladana-do-domu-ekran-nachylenie): Bieżnia CardioStrong TR70i do domu z ekranem i regulacją nachylenia. Składana konstrukcja, wygodny trening i oszczędność miejsca. Sprawdź ofertę DL Fitness!
-  Updated: 2026-10-21T05:20:29Z
-  Vendor: DL
+  Updated: 2026-11-27T22:03:29Z
+  Vendor: CardioStrong
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_8805.png?v=1791188876
   Price: 2900,00 zł PLN
-- [Bieżnia składana 12 km/h z nachyleniem | DL Fitness](https://dlfitness.pl/products/bieznia-skladana-12-km-h-z-regulacja-nachylenia-do-domu): Bieżnia składana 12 km/h z regulacją nachylenia to idealny wybór do domu. Kompaktowa konstrukcja, wygodny trening i łatwe przechowywanie. Sprawdź ofertę!
-  Updated: 2026-10-21T05:23:34Z
-  Vendor: DL
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_8789.jpg?v=1791189712
-  Price: 800,00 zł PLN
 - [Bieżnia ArtSport 22 km/h – Nachylenie 22% | DL Fitness](https://dlfitness.pl/products/bieznia-artsport-22-km-h-22-nachylenia-skladana-do-domu): Bieżnia ArtSport 22 km/h z automatycznym nachyleniem do 22%. Składana konstrukcja do domu, szeroki pas biegowy i komfortowy trening. Sprawdź ofertę!
-  Updated: 2026-10-21T05:18:10Z
-  Vendor: DL
+  Updated: 2026-11-27T22:04:20Z
+  Vendor: ArtSport
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_8779.jpg?v=1791190015
   Price: 2700,00 zł PLN
-- [Bieżnia elektryczna Kinetic – Składana do domu | DL Fitness](https://dlfitness.pl/products/bieznia-elektryczna-kinetic-skladana): Meta description
-Bieżnia elektryczna Kinetic do 10 km/h. Składana konstrukcja, ręczna regulacja nachylenia. Używana bieżnia do mieszkania.
-  Updated: 2026-11-10T16:52:45Z
-  Vendor: DL
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9093.png?v=1794329371
-  Price: 800,00 zł PLN
 - [Orbitrek FINNLO Ellypsis E3000 używany | DL Fitness](https://dlfitness.pl/products/orbitrek-finnlo-e3000): Używany orbitrek FINNLO Ellypsis E3000 za 1500 zł. Podświetlany wyświetlacz i czujniki pulsu. Odbiór w Wolsztynie, możliwy dowóz. Sprawdź!
   Updated: 2026-11-19T09:54:46Z
   Vendor: DL
@@ -74,12 +59,40 @@ Bieżnia elektryczna Kinetic do 10 km/h. Składana konstrukcja, ręczna regulacj
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/xxxxorxxxx.png?v=1795428297
   Price: 350,00 zł PLN
+- [Bieżnia elektryczna Christopeit 12 km/h | DL Fitness](https://dlfitness.pl/products/bieznia-elektryczna-christopeit-12-kmh): Bieżnia elektryczna Christopeit 12 km/h z ręczną regulacją nachylenia. Idealna do chodzenia i biegania w domu. Sprawdź ofertę DL Fitness.
+  Updated: 2026-11-27T21:46:51Z
+  Vendor: Christopeit
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9407.png?v=1795772531
+  Price: 750,00 zł PLN
+- [Bieżnia U.N.O. SpeedMaster 1.8 – 18 km/h, 15% | DL Fitness](https://dlfitness.pl/products/bieznia-uno-speedmaster-18-kmh-15): Bieżnia elektryczna U.N.O. SpeedMaster 1.8, prędkość 18 km/h, automatyczne nachylenie 15% i składana konstrukcja. Sprawdź ofertę DL Fitness.
+  Updated: 2026-11-27T09:52:01Z
+  Vendor: U.N.O. Fitness
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9405.png?v=1795772903
+  Price: 1350,00 zł PLN
+- [Bieżnia U.N.O. SpeedMaster 1.8 Black – 18 km/h | DL Fitness](https://dlfitness.pl/products/bieznia-uno-speedmaster-black-18-kmh-15): Używana bieżnia elektryczna U.N.O. SpeedMaster 1.8 Black, prędkość 18 km/h, automatyczne nachylenie 15% i składana konstrukcja. Sprawdź DL Fitness.
+  Updated: 2026-11-27T10:00:10Z
+  Vendor: U.N.O. Fitness
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9406.png?v=1795773362
+  Price: 1350,00 zł PLN
+- [Bieżnia elektryczna 10 km/h – składana | DL Fitness](https://dlfitness.pl/products/bieznia-elektryczna-10-kmh-skladana): Kompaktowa bieżnia elektryczna 10 km/h z ręczną regulacją nachylenia. Składana konstrukcja idealna do małego mieszkania. Sprawdź ofertę DL Fitness.
+  Updated: 2026-11-27T10:14:07Z
+  Vendor: DL
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9192.png?v=1795774148
+  Price: 800,00 zł PLN
 
 ## Collections
 
 - [Strona główna](https://dlfitness.pl/collections/frontpage)
-  Updated: 2026-11-23T10:08:00Z
-  Total Products: 7
+  Updated: 2026-11-30T23:57:27Z
+  Total Products: 9
 - [DL Model I](https://dlfitness.pl/collections/dl-model-i)
   Updated: 2026-08-30T21:35:39Z
   Total Products: 0
@@ -87,16 +100,16 @@ Bieżnia elektryczna Kinetic do 10 km/h. Składana konstrukcja, ręczna regulacj
   Updated: 2026-09-15T05:49:38Z
   Total Products: 1
 - [Używane](https://dlfitness.pl/collections/uzywane)
-  Updated: 2026-11-23T10:08:00Z
-  Total Products: 8
+  Updated: 2026-11-30T23:57:27Z
+  Total Products: 10
 - [Bieżnie do mieszkania](https://dlfitness.pl/collections/bieznie-do-mieszkania): Bieżnie elektryczne do mieszkania – kompaktowe i składane modele do chodzenia i treningu w domu. Sprawdź dostępne bieżnie w DL Fitness.
-  Updated: 2026-11-10T16:52:34Z
-  Total Products: 5
+  Updated: 2026-11-30T23:57:27Z
+  Total Products: 7
 - [Bieżnie do chodzenia](https://dlfitness.pl/collections/bieznie-do-chodzenia): Bieżnie do chodzenia i marszu w domu. Sprawdź kompaktowe i składane bieżnie elektryczne dostępne w DL Fitness i wybierz model dla siebie.
-  Updated: 2026-11-10T16:52:34Z
-  Total Products: 4
+  Updated: 2026-11-30T23:57:27Z
+  Total Products: 6
 - [Bieżnie premium](https://dlfitness.pl/collections/bieznie-premium): Bieżnie premium i profesjonalne do intensywnego treningu. Sprawdź zaawansowane modele AsVIVA i wybierz bieżnię dopasowaną do swoich potrzeb.
-  Updated: 2026-11-03T13:42:03Z
+  Updated: 2026-11-27T10:04:15Z
   Total Products: 3
 - [Orbitreki](https://dlfitness.pl/collections/orbitreki-do-domu): Odkryj orbitreki do domu w DL Fitness! Nowe i używane modele w atrakcyjnych cenach. Popraw kondycję i trenuj całe ciało. Odbiór w Wolsztynie, możliwy dowóz.
   Updated: 2026-11-23T10:08:00Z
@@ -161,6 +174,18 @@ Bieżnia elektryczna Kinetic do 10 km/h. Składana konstrukcja, ręczna regulacj
     Updated: 2026-11-25T09:01:06Z
     Author: DL Fitness
     Tags: bieżnia, bieżnia do domu, cardio, najlepsza bieżnia do mieszkania, recenzje bieżni do domu, sprzęt fitness, trening, zdrowe życie
+  - [Bieżnia składana: Idealna elektryczna bieżnia do mieszkania](https://dlfitness.pl/blogs/aktualnosci/bieznia-skladana-idealna-elektryczna-bieznia-do-mieszkania): Bieżnia składana: Idealna elektryczna bieżnia do mieszkania
+    Updated: 2026-11-27T09:01:41Z
+    Author: DL Fitness
+    Tags: bieżnia, bieżnia do mieszkania, bieżnia elektryczna, bieżnia składana recenzje, elektryczna, komfortowe bieżnie do mieszkań, najlepsze bieżnie elektryczne, składana
+  - [Bieżnia składana do mieszkania z funkcją regulacji nachylenia](https://dlfitness.pl/blogs/aktualnosci/bieznia-skladana-do-mieszkania-z-funkcja-regulacji-nachylenia): Bieżnia składana do mieszkania z funkcją regulacji nachylenia
+    Updated: 2026-11-30T09:01:04Z
+    Author: DL Fitness
+    Tags: bieżnia, bieżnia do mieszkania, bieżnia składana recenzje, funkcjonalna bieżnia, nachylenie, najlepsza bieżnia do mieszkania, regulacja nachylenia, składana
+  - [Bieżnia do mieszkania: AsVIVA T18 - Najlepszy wybór dla Ciebie](https://dlfitness.pl/blogs/aktualnosci/bieznia-do-mieszkania-asviva-t18-najlepszy-wybor-dla-ciebie): Bieżnia do mieszkania: AsVIVA T18 - Najlepszy wybór dla Ciebie
+    Updated: 2026-12-02T10:40:30Z
+    Author: DL Fitness
+    Tags: asviva t18, bieżnia, bieżnia do mieszkania, bieżnia domowa, fitness, jak wybrać bieżnię, najlepiej oceniane maszyny, zdrowie
 
 ## Store Pages
 
