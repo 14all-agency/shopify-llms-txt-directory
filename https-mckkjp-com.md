@@ -6,26 +6,26 @@
 - Timezone: Asia/Tokyo
 - Created At: 2025-01-22T02:51:28Z
 - Contact Email: support@mckkjp.com
-- Updated At: 2026-11-28T01:02:36.784Z
+- Updated At: 2026-12-05T01:20:53.270Z
 
 ## Products
 
 - [天然由来96.9% スクラブ入りハンドウォッシュ｜ヒノキ天然精油の香り](https://mckkjp.com/products/handwash_hinoki): 天然由来成分96.9%。酒蔵で生まれた米ぬかエキスと、ヒノキの天然精油で作ったスクラブ入りハンドウォッシュ。手を洗う所作が、静かに感覚をひらいていきます。
-  Updated: 2026-11-13T02:30:20Z
+  Updated: 2026-12-02T00:51:36Z
   Vendor: MCKK
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0896/2480/5745/files/MCKK_Hand_Wash_be6694b0-8357-422b-bf1f-adb490d4fcca.jpg?v=1772281755
   Price: ￥4,675.00 JPY
 - [淡路島の職人が手仕事で仕上げた天然由来100%のお香｜安息・活力・集中](https://mckkjp.com/products/incense_3set): 淡路島の職人がつくる、人工香料不使用・植物性100％の日本製お香。3種の香りで、集中・安息・活力の“寄り道”体験をお楽しみください。
-  Updated: 2026-11-23T15:00:35Z
+  Updated: 2026-12-04T07:51:04Z
   Vendor: MCKK
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0896/2480/5745/files/mckk-incense-front.jpg?v=1766459217
   Price: ￥2,970.00 JPY
 - [オリジナルショッパー](https://mckkjp.com/products/shopper): サイズ： 高さ200mm×横幅250mm×マチ90mm オリジナルショッパー（紙袋） です。 贈り物でお渡しする際にご利用ください。
-  Updated: 2026-11-13T02:30:20Z
+  Updated: 2026-12-01T09:14:17Z
   Vendor: MCKK｜エムシーケーケー
   Product Type: 
   Availability: Available
@@ -86,7 +86,7 @@
 ## Collections
 
 - [すべての商品](https://mckkjp.com/collections/all)
-  Updated: 2026-11-24T12:14:44Z
+  Updated: 2026-12-03T12:18:31Z
   Total Products: 7
 
 ## Blogs
@@ -120,6 +120,10 @@
     Updated: 2026-08-29T05:21:01Z
     Author: UrumaErika
     Tags: 自然とともにある暮らし
+  - [大阪・長川仁三郎商店さんに伺う、香りの仕事](https://mckkjp.com/blogs/column/incense-craftsmanship)
+    Updated: 2026-12-01T09:37:50Z
+    Author: UrumaErika
+    Tags: 文化をひもとく
 - [お知らせ](https://mckkjp.com/blogs/news)
   - [MCKKの公式WEBサイトを公開しました](https://mckkjp.com/blogs/news/20250501)
     Updated: 2025-07-01T10:28:27Z
