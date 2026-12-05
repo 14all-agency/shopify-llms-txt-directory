@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-07-23T20:15:53Z
 - Contact Email: jpcustoms.store@gmail.com
-- Updated At: 2026-11-27T00:50:39.610Z
+- Updated At: 2026-12-05T00:48:56.837Z
 
 JP Customs offers premium automotive parts, exterior upgrades, interior accessories, and lighting solutions for car enthusiasts in the UK and internationally at a lower price point than most automotive online stores. Specializing in show-quality finishes and durable engineering, we provide professional-grade automotive upgrades with fast UK delivery and worldwide shipping.
 
@@ -111,7 +111,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/lrgscale17546-90ASC4-Scorpion-Car-Exhaus-Upgrade-Kit-90mm-Carbon-Ascari-All-Makes-and-Models-1498-0.jpg?v=1757275185
     Price: £510.00 GBP
 - [Magnetic Numberplate Kit SWIFTMAG Removable License](https://jpcustoms.shop/products/swiftmag-magnetic-removable-numberplate-kit): SWIFTMAG magnetic numberplate kit - install or remove in seconds. No screws, no tape, no damage. Strong magnets ensure secure, reliable fitting.
-  Updated: 2026-11-25T13:01:07Z
+  Updated: 2026-12-01T19:47:41Z
   Vendor: Diversion Automotive
   Product Type: Numberplate Holder
   Availability: Available
@@ -158,7 +158,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Not Available
     Price: £49.99 GBP
 - [Subaru Impreza Hoodie - Premium Automotive Apparel](https://jpcustoms.shop/products/impreza-hoodie): Subaru Impreza hoodie premium automotive apparel. High-quality streetwear for enthusiasts. Comfortable fit, bold design. UK stock.
-  Updated: 2026-11-18T23:02:51Z
+  Updated: 2026-11-27T21:03:46Z
   Vendor: Late Brake
   Product Type: Hoodie
   Availability: Available
@@ -247,203 +247,6 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   - [Black / 5XL](https://jpcustoms.shop/products/future-hoodie?variant=59992793514309)
     Availability: Not Available
     Price: £49.99 GBP
-- [Honda Racing Sunstrip - Premium Windscreen Visor Decal](https://jpcustoms.shop/products/premium-wrap-sunstrip-h-racing): Honda Racing sunstrip premium windscreen visor decal. High-quality vinyl, easy application. Show-ready finish for enthusiasts. UK stock.
-  Updated: 2026-08-29T04:24:31Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_26_fa091b9f-7d52-4842-8d4a-bcdd9eefe457.png?v=1762979624
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-h-racing?variant=56247214014789)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_26_ac6404d9-6785-4cee-9116-b175402c4d51.png?v=1762979623
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-h-racing?variant=56247214047557)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_27_14755868-269f-4a59-80b6-1ba967fad41a.png?v=1762979623
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-h-racing?variant=56247214080325)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_26_b88e21db-33fe-40d1-a888-e50cc11812a2.png?v=1762979623
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-h-racing?variant=56247214113093)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_27_eb531ce0-91c7-4137-8db9-909d8f5de1d2.png?v=1762979624
-    Price: £30.00 GBP
-- [BMW M Performance Sunstrip Windscreen Wrap | Genuine](https://jpcustoms.shop/products/premium-wrap-sunstrip-mperformance): BMW M Performance sunstrip windscreen wrap genuine. Authentic OEM-quality vinyl, precision fit. Show-ready finish for M enthusiasts. UK stock.
-  Updated: 2026-08-29T04:24:31Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_30_b18f52ea-e7db-4180-a601-0b0c9c889f44.png?v=1762979624
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-mperformance?variant=56247214145861)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_30_a1ec37e5-1614-46ed-9947-fe1f6c934717.png?v=1762979624
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-mperformance?variant=56247214178629)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_29_4740d5f9-0663-437d-8667-cf6761bf899d.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-mperformance?variant=56247214211397)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_30_67ded7cb-46a6-4b1c-85d0-c02a7fe09e28.png?v=1762979623
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-mperformance?variant=56247214244165)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_29_6de3bb4d-4691-499d-93d9-39f3077c528f.png?v=1762979624
-    Price: £30.00 GBP
-- [Ford Performance Sunstrip - Windscreen Visor Decal Wrap](https://jpcustoms.shop/products/premium-wrap-sunstrip-ford-performance): Ford Performance sunstrip windscreen visor decal wrap. High-quality vinyl, precision fit. Race-ready finish for enthusiasts. UK stock.
-  Updated: 2026-08-29T04:24:31Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_20_614a9499-544b-44cd-ab63-1f8c751ebb78.png?v=1762979623
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-ford-performance?variant=56247214408005)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_20_2b4fcf2f-7f7a-41ab-85c8-25d55b3126a7.png?v=1762979623
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-ford-performance?variant=56247214440773)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_21_7877de4e-fe86-4c2c-b310-bc47ea0830c9.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-ford-performance?variant=56247214473541)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_20_2afe0281-90a7-44a0-bdad-ec429a2c85e3.png?v=1762979623
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-ford-performance?variant=56247214506309)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_21_7eb4d34f-df82-434b-b56d-e8b47835a3a9.png?v=1762979624
-    Price: £30.00 GBP
-- [Ralliart Sunstrip - Premium Windscreen Visor Decal Wrap](https://jpcustoms.shop/products/premium-wrap-sunstrip-ralli-art): Official Ralliart sunstrip windscreen wrap. Premium vinyl with UV protection, bubble-free application. Perfect for Lancer Evolution and all Mitsubishi models.
-  Updated: 2026-08-29T04:24:32Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_1_9f518056-ade8-4cfa-9a35-383134af449b.png?v=1762979623
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-ralli-art?variant=56247214276933)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_1_fbe23cc6-71b3-432c-b750-c6977cedb736.png?v=1762979623
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-ralli-art?variant=56247214309701)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_2be364b2-253a-4f21-aa67-6f1fc030f066.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-ralli-art?variant=56247214342469)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_1_1f759da2-bbb3-4394-b4ea-c6789672047d.png?v=1762979623
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-ralli-art?variant=56247214375237)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_1_1f759da2-bbb3-4394-b4ea-c6789672047d.png?v=1762979623
-    Price: £30.00 GBP
-- [Toyo Tires Sunstrip - Premium Windscreen Visor Decal](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyo-tires): Official Toyo Tires sunstrip windscreen wrap. Premium vinyl with UV protection, bubble-free application. Perfect for drift, track, and performance builds.
-  Updated: 2026-08-29T04:24:32Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/toyo_9e7e83c7-1b03-403b-8222-4313c08e7286.png?v=1762979624
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyo-tires?variant=56247214539077)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/toyo_0725cd51-dc2b-4c60-af45-9bc8de2a7202.png?v=1762979624
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyo-tires?variant=56247214571845)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/toyo_0725cd51-dc2b-4c60-af45-9bc8de2a7202.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyo-tires?variant=56247214604613)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/toyo_b5913a68-8521-4766-aefa-9355ca0bd07d.png?v=1762979623
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyo-tires?variant=56247214637381)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/toyo_b5913a68-8521-4766-aefa-9355ca0bd07d.png?v=1762979623
-    Price: £30.00 GBP
-- [Subaru Sunstrip | Premium Windscreen Wrap | Rally Heritage](https://jpcustoms.shop/products/premium-wrap-sunstrip-subaru): Official Subaru sunstrip windscreen wrap. Premium vinyl with UV protection, bubble-free application. Perfect for WRX, STI, BRZ, Impreza and all Subaru models.
-  Updated: 2026-08-29T04:24:33Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_14_4f564f0d-8b1a-42d9-8129-c9f81f91e579.png?v=1762979623
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-subaru?variant=56247214670149)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_14_c796aef1-4cb6-48ea-bdd6-95d9cf7414d2.png?v=1762979624
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-subaru?variant=56247214702917)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_14_c796aef1-4cb6-48ea-bdd6-95d9cf7414d2.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-subaru?variant=56247214735685)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_14_cd33e0f2-7958-4b80-83d7-f6538e140358.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-subaru?variant=56247214768453)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_14_cd33e0f2-7958-4b80-83d7-f6538e140358.png?v=1762979624
-    Price: £30.00 GBP
-- [Toyota Sunstrip - Premium Windscreen Visor Decal Wrap](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyota): Official Toyota sunstrip windscreen wrap. Premium vinyl with UV protection, bubble-free application. Perfect for Supra, GT86, GR Yaris and all Toyota models.
-  Updated: 2026-08-29T04:24:33Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_34_5d722235-50bd-4600-878f-78afb406987b.png?v=1762979624
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyota?variant=56247214801221)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_22.png?v=1762979623
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyota?variant=56247214833989)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_23.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyota?variant=56247214866757)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_22_63286ee4-8c10-430f-ab53-9a8b37628ce2.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-toyota?variant=56247214899525)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_23_891bfb27-4395-4927-96d4-c390ecd41988.png?v=1762979624
-    Price: £30.00 GBP
-- [BMW M Power Sunstrip - Premium Windscreen Visor Decal](https://jpcustoms.shop/products/premium-wrap-sunstrip-mpower): BMW M Power sunstrip premium windscreen visor decal. High-quality vinyl, precision fit. Show-ready finish for M enthusiasts. UK stock.
-  Updated: 2026-08-29T04:24:33Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_28_76986f7a-7f92-4200-9b02-37277349a273.png?v=1762979624
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-mpower?variant=56247214997829)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_28_4da0dda8-9ff5-4c51-b28e-0e95708a58ce.png?v=1762979623
-    Price: £30.00 GBP
-  - [140cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-mpower?variant=56247215030597)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_19_e7e1a07f-7d88-47ca-9730-dccebab32918.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-mpower?variant=56247215063365)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_28_269722e5-5c2a-4fb4-a10f-73d64f4aed40.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / White](https://jpcustoms.shop/products/premium-wrap-sunstrip-mpower?variant=56247215096133)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Artboard_1_19_f53f0f05-130f-4cdf-bb3c-266ff75e7222.png?v=1762979624
-    Price: £30.00 GBP
-- [Sparco Sunstrip - Premium Windscreen Visor Decal Wrap](https://jpcustoms.shop/products/premium-wrap-sunstrip-sparco): Official Sparco sunstrip windscreen wrap. Premium vinyl with UV protection, bubble-free application. Authentic motorsport branding for your car.
-  Updated: 2026-08-29T04:24:34Z
-  Vendor: Visual Impact Graphics
-  Product Type: sunstrip
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/sparco_e4dc6897-16e2-4bd5-be2f-1a0304b1f47b.png?v=1762979624
-  - [140cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-sparco?variant=56247214932293)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/sparco_ffda7281-7848-4fc5-af05-b890b4bc71e3.png?v=1762979624
-    Price: £30.00 GBP
-  - [150cm x 25cm / Black](https://jpcustoms.shop/products/premium-wrap-sunstrip-sparco?variant=56247214965061)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/sparco_7f3233b2-082d-4489-b65a-e7bc13afaa28.png?v=1762979624
-    Price: £30.00 GBP
-- [VW Crafter Headlight Guards – Gloss Black (2018+) | Van-X](https://jpcustoms.shop/products/for-vw-crafter-new-shape-headlight-guards-gloss-black-premium-protection-van-x): VW Crafter headlight guards gloss black 2018+ Van-X. Premium protection, sleek finish. Perfect fit, durable construction. UK stock.
-  Updated: 2026-11-03T16:02:25Z
-  Vendor: Van-X
-  Product Type: Exterior Styling
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/655-GB-2.jpg?v=1767027431
-  Price: £82.00 GBP
 - [Auto Finesse Aqua Deluxe Drying Towel 1200GSM XL](https://jpcustoms.shop/products/auto-finesse-aqua-deluxe-drying-towel-xl): Auto Finesse Aqua Deluxe drying towel 1200GSM XL. Professional microfiber, ultra-absorbent. Scratch-free finish, premium quality. UK stock.
   Updated: 2026-10-08T19:04:27Z
   Vendor: Diversion Automotive
@@ -452,7 +255,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Aqua-Deluxe-Microfibre-Drying-Towel_2048x2048_96b9f849-924f-45bb-bd08-ee74d2fb6cd3.jpg?v=1767109943
   Price: £22.00 GBP
 - [Faraday Pouch for Car Keys - BOGO](https://jpcustoms.shop/products/faraday-pouch-for-car-keys-buy-one-get-one-free): Faraday pouch for car keys BOGO. Signal-blocking protection, prevents relay theft. Premium quality, compact design. Buy one get one free. UK stock.
-  Updated: 2026-08-29T04:24:36Z
+  Updated: 2026-12-02T14:35:09Z
   Vendor: P1 Autocare
   Product Type: 
   Availability: Available
@@ -467,7 +270,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £12.00 GBP
 - [600g Car Fire Extinguisher | BSI  | 5 Year Warranty](https://jpcustoms.shop/products/600g-car-fire-extinguisher): BSI  600g dry powder car fire extinguisher. Safe for electrical fires, 21B rating, 5-year warranty. Essential safety equipment for every vehicle.
-  Updated: 2026-10-31T07:10:12Z
+  Updated: 2026-12-03T10:06:41Z
   Vendor: P1 Autocare
   Product Type: Fire Extinguishers
   Availability: Available
@@ -1196,7 +999,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/SCEXVDM2_BAG-900x900.jpg?v=1769013668
   Price: £45.00 GBP
 - [Draper Storm Force Pressure Washer - High Power Cleaning](https://jpcustoms.shop/products/draper-storm-force-pressure-washer-105bar-1400w-jet-power-washer-snow-foam-gun-1522psi-patio-and-car-cleaner-98674-blue): Draper Storm Force pressure washer high power cleaning. Professional-grade performance for vehicles and exteriors. Durable build, UK stock.
-  Updated: 2026-11-11T19:26:21Z
+  Updated: 2026-12-03T22:18:06Z
   Vendor: Jolof Store
   Product Type: Pressure Washers
   Availability: Available
@@ -1217,19 +1020,11 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/S-CMS-1011Y.jpg?v=1769270932
     Price: £6.00 GBP
 - [T10 LED Bulb W5W SMD-3030 Side Light Interior Marker](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v): T10 LED bulb W5W SMD-3030 for side lights, interior markers. Bright, energy-efficient upgrade. 12V DC. Direct replacement for halogen bulbs.
-  Updated: 2026-11-09T06:12:32Z
+  Updated: 2026-11-27T05:29:37Z
   Vendor: Mira Sales
   Product Type: In Car
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/led_bulbs_different_colours_56a32deb-9705-4852-96de-9e9a63bf0ec3.jpg?v=1769270208
-  - [2 SMD-3030 / Pink Light](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v?variant=56969679339845)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5067FL.jpg?v=1769270208
-    Price: £3.00 GBP
-  - [2 SMD-3030 / Red Light](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v?variant=56969679372613)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5067RL.jpg?v=1769270208
-    Price: £3.00 GBP
   - [2 SMD-3030 / Yellow Light](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v?variant=56969679438149)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5067YL.jpg?v=1769270208
@@ -1240,6 +1035,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   - [2 SMD-3030 / Blue Light](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v?variant=56969679307077)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5067BL.jpg?v=1769270208
+    Price: £3.00 GBP
+  - [2 SMD-3030 / Pink Light](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v?variant=56969679339845)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5067FL.jpg?v=1769270208
+    Price: £3.00 GBP
+  - [2 SMD-3030 / Red Light](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v?variant=56969679372613)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5067RL.jpg?v=1769270208
     Price: £3.00 GBP
   - [2 SMD-3030 LEDs / White Light](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v?variant=56969679405381)
     Availability: Available
@@ -1683,14 +1486,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £174.99 GBP
 - [Invisible Number Plate Holder | PlexiClick Frameless Clip UK](https://jpcustoms.shop/products/plexiclick®-invisible-number-plate-holder-clip): Invisible number plate holder with frameless PlexiClick clips. No drilling, quick install, easy removal for shows. UK plates only. Weather-resistant design.
-  Updated: 2026-11-26T21:22:46Z
+  Updated: 2026-12-04T14:08:07Z
   Vendor: Car Enhancements UK
   Product Type: Number Plate Holder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/3_2755384e-fe2f-4f92-bf7b-2e1e9967b65f.webp?v=1770556172
   Price: £12.00 GBP
 - [Universal Footwell Light Kit | Plug & Play LED Ambient Set](https://jpcustoms.shop/products/universal-permanent-footwell-light-kit-ceuk-plug-play-ambient-upgrade): Universal footwell light kit with plug & play installation. Ultra-bright 12SMD LEDs, 6 colours, auto on/off with ignition. Fits any vehicle in 10 minutes.
-  Updated: 2026-11-24T00:34:25Z
+  Updated: 2026-12-04T10:06:57Z
   Vendor: Car Enhancements UK
   Product Type: Ambient Lighting Kit
   Availability: Available
@@ -1907,7 +1710,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/50672B23-D067-4E26-A670-CBEDE6782130.jpg?v=1771367581
   Price: £55.00 GBP
 - [Electronic Essential Oil Diffuser - AIRED. PRO1 Silver Car](https://jpcustoms.shop/products/pro1-in-car-home-mini-luxury-electronic-rechargeable-essential-oils-diffuser-by-aired-silver): Premium electronic essential oil diffuser by AIRED. Machined aluminium body, USB-C rechargeable, whisper-quiet diffusion. Perfect for cars & home. PRO1 Silver.
-  Updated: 2026-08-29T04:24:55Z
+  Updated: 2026-11-27T21:22:03Z
   Vendor: AIRED.
   Product Type: Electronic Diffuser
   Availability: Available
@@ -1977,14 +1780,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_01_59_56_PM.png?v=1771367693
   Price: £8.00 GBP
 - [One Million Essential Oil - AIRED. 10ml Bold Spicy Fragrance](https://jpcustoms.shop/products/aired-one-million-scented-essential-oil-aromatherapy-oil-10ml): One Million essential oil by AIRED. Bold spicy-sweet fragrance with citrus & amber notes. 100% natural, energizing scent. Perfect for diffusers & cars. 10ml.
-  Updated: 2026-08-29T04:25:00Z
+  Updated: 2026-11-27T21:22:00Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_02_21_09_PM.png?v=1771367694
   Price: £8.00 GBP
 - [Amber Oud Essential Oil - AIRED. 10ml Luxury Warm Fragrance](https://jpcustoms.shop/products/aired-amber-oud-scented-essential-oil-aromatherapy-oil-10ml): Amber oud essential oil by AIRED. Rich, warm luxury fragrance with deep resinous notes. 100% natural. Perfect for diffusers, relaxation & cars. 10ml bottle.
-  Updated: 2026-08-29T04:25:00Z
+  Updated: 2026-12-03T13:24:06Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
@@ -2151,7 +1954,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/60040CD7-970B-485A-8233-00FBF0FD56B6.jpg?v=1776798787
   Price: £8.00 GBP
 - [Ultra Bright 4 LED Micro R65 Strobe Grille Lamp | IP67 Amber 9–30V](https://jpcustoms.shop/products/ultra-bright-4-led-micro-r65-strobe-grille-lamp): Compact 4 LED micro R65 strobe grille lamp. 26 flash patterns, IP67, 9–30V DC. ECE R65 & R10 . Ideal for recovery, utility and emergency vehicles.
-  Updated: 2026-11-14T23:19:20Z
+  Updated: 2026-12-03T19:51:47Z
   Vendor: Lightbar UK Limited
   Product Type: 
   Availability: Available
@@ -2264,7 +2067,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/TBD0606717201.jpg?v=1780857079
   Price: £16.00 GBP
 - [AXISDefender Covert R65 Dual Colour LED Warning Lamp 12/24V | IP69K | JP Customs](https://jpcustoms.shop/products/axisdefender™-covert-r65-ta2-dual-colour-led-fend-off-lamp-12-24v): AXISDefender Covert R65- dual colour LED warning lamp. 8×5W LEDs, IP69K, 13 flash patterns, 12/24V. Ideal for emergency, recovery & utility vehicles.
-  Updated: 2026-10-01T21:48:58Z
+  Updated: 2026-11-30T10:31:05Z
   Vendor: Lightbar UK Limited
   Product Type: 
   Availability: Available
@@ -2701,6 +2504,22 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Tags: automotive products, car accessories, car care, car mods
   - [Enhance Your Driving Experience with These Car Accessories](https://jpcustoms.shop/blogs/product-insights/enhance-your-driving-experience-with-these-car-accessories): Enhance Your Driving Experience with These Car Accessories
     Updated: 2026-11-26T18:02:12Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [Simplify Vehicle Maintenance with Top Car mods](https://jpcustoms.shop/blogs/product-insights/simplify-vehicle-maintenance-with-top-car-mods): Simplify Vehicle Maintenance with Top Car mods
+    Updated: 2026-11-27T18:02:25Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [How to Choose Car Care Products for Optimal Vehicle Protection](https://jpcustoms.shop/blogs/product-insights/how-to-choose-car-care-products-for-optimal-vehicle-protection): How to Choose Car Care Products for Optimal Vehicle Protection
+    Updated: 2026-12-02T18:00:24Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [ with Wear and Tear Using Innovative Car Mods](https://jpcustoms.shop/blogs/product-insights/-with-wear-and-tear-using-innovative-car-mods):  with Wear and Tear Using Innovative Car Mods
+    Updated: 2026-12-03T18:02:35Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [Discover Automotive Products Shaping the Future of Car Care](https://jpcustoms.shop/blogs/product-insights/discover-automotive-products-shaping-the-future-of-car-care): Discover Automotive Products Shaping the Future of Car Care
+    Updated: 2026-12-04T18:02:34Z
     Author: Jamie, JP Customs
     Tags: automotive products, car accessories, car care, car mods
 
