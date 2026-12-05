@@ -6,7 +6,7 @@
 - Timezone: Africa/Algiers
 - Created At: 2018-10-08T16:46:06Z
 - Contact Email: Helpdesk.eternalgems@gmail.com
-- Updated At: 2026-11-28T01:13:29.323Z
+- Updated At: 2026-12-05T01:35:01.615Z
 
 ## Products
 
@@ -161,7 +161,7 @@
     Availability: Available
     Price: ₦1,950,000.00 NGN
 - [Crown Royale 18K Yellow Gold Bridal Ring Set | Cushion Cut Halo & Baguette Band](https://eternalgems.com.ng/products/18karat-gold-bridal-set-3): Discover the Crown Royale™ Bridal Ring Set crafted in luxurious 18K yellow gold. Featuring a dazzling cushion-cut cubic zirconia engagement ring with halo accents and a stunning baguette eternity wedding band.
-  Updated: 2026-08-28T18:04:35Z
+  Updated: 2026-11-30T20:12:11Z
   Vendor: Eternal Gems
   Product Type: 18karat Gold Bridal set
   Availability: Available
@@ -185,7 +185,7 @@
     Availability: Available
     Price: ₦4,500,000.00 NGN
 - [The Everheart Halo 18K Yellow Gold Bridal Ring Set](https://eternalgems.com.ng/products/18karat-gold-bridal-set-7): Celebrate a Love That Lasts Forever Elegant, romantic, and timeless, the Everheart Halo 18K Yellow Gold Bridal Ring Set is designed for the woman whose love story deserves to shine. Beautifully crafted from genuine 18K yellow gold, this stunning bridal set features a brilliant heart-shaped centre stone embraced by a sparkling halo of accent stones and complemented by a perfectly matching contoured wedding band.
-  Updated: 2026-08-28T18:04:35Z
+  Updated: 2026-11-30T20:12:32Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Bridal set
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: ₦2,500,000.00 NGN
 - [Sovereign Luxe Cushion Cut Halo Ring | 18K Yellow Gold Engagement Ring](https://eternalgems.com.ng/products/18karat-gold-bridal-set-10): Discover the Sovereign Luxe Halo Ring crafted in 18K yellow gold. Featuring a brilliant cushion-cut AAA cubic zirconia centre stone, geometric pavé halo, and triple-row pavé shoulders for timeless elegance.
-  Updated: 2026-08-28T18:04:35Z
+  Updated: 2026-11-30T20:12:25Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Bridal set
   Availability: Available
@@ -230,7 +230,7 @@
     Availability: Available
     Price: ₦2,850,000.00 NGN
 - [Imperial Regent 18K Yellow Gold Statement Ring Set | Emerald Cut Luxury Ring](https://eternalgems.com.ng/products/18karat-gold-bridal-set-16): Discover the Imperial Regent™ Statement Ring Set in luxurious 18K yellow gold. Featuring a stunning emerald-cut cubic zirconia centre stone, triple pavé halo, and multi-band split shank design for exceptional brilliance and timeless elegance.
-  Updated: 2026-08-28T18:04:36Z
+  Updated: 2026-11-30T20:12:21Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Bridal set
   Availability: Available
@@ -251,7 +251,7 @@
     Availability: Available
     Price: ₦3,500,000.00 NGN
 - [Crimson Royale 18K Yellow Gold Ruby Halo Bridal Ring Set | Eternal Gems](https://eternalgems.com.ng/products/khloe-red-eye-18karat-gold-bridal-set): Celebrate forever with the Crimson Royale™ 18K Yellow Gold Ruby Halo Bridal Ring Set. Featuring a stunning cushion-cut ruby, double halo pavé design, and matching wedding band, crafted in genuine 18K yellow gold.
-  Updated: 2026-08-28T18:04:39Z
+  Updated: 2026-11-30T20:12:28Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Bridal set
   Availability: Available
@@ -272,7 +272,7 @@
     Availability: Available
     Price: ₦2,490,000.00 NGN
 - [Emerald Empress 18K Yellow Gold Statement Ring | Emerald-Cut Green Stone Ring](https://eternalgems.com.ng/products/exquisite-18karat-gold-bridal-set): Discover the Emerald Empress Statement Ring in luxurious 18K yellow gold. Featuring a stunning emerald-cut green cubic zirconia centre stone, double pavé halo, and elegant split-shank design for timeless sophistication.
-  Updated: 2026-08-28T18:04:39Z
+  Updated: 2026-11-30T20:12:21Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Bridal set
   Availability: Available
@@ -293,7 +293,7 @@
     Availability: Available
     Price: ₦2,500,000.00 NGN
 - [Lumina Grace™ 18K White Gold Bridal Ring Set | Eternal Gems](https://eternalgems.com.ng/products/folas-timeless-18karat-gold-bridal-set): Discover the Lumina Grace™ 18K White Gold Bridal Ring Set. Featuring a dazzling cushion-cut centre stone, sparkling halo, and matching pavé wedding band. Crafted in genuine 18K white gold for timeless elegance.
-  Updated: 2026-08-28T18:04:39Z
+  Updated: 2026-11-30T20:12:21Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Bridal set
   Availability: Available
@@ -314,7 +314,7 @@
     Availability: Available
     Price: ₦2,400,000.00 NGN
 - [Solstice Halo Bridal Ring Set | 18K Yellow Gold Halo Engagement Ring Set](https://eternalgems.com.ng/products/lams-exclusive-18karat-gold-bridal-set): Discover the Solstice Halo™ Bridal Ring Set in luxurious 18K yellow gold. Featuring a brilliant round cubic zirconia centre stone with a sparkling halo and matching pavé wedding band. Perfect for engagements, weddings and anniversaries.
-  Updated: 2026-08-28T18:04:40Z
+  Updated: 2026-11-30T20:12:26Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Bridal set
   Availability: Available
@@ -713,7 +713,7 @@
     Availability: Available
     Price: ₦225,000.00 NGN
 - [The Sovereign Edge Titanium Wedding Band | Gold Faceted Comfort Fit Ring](https://eternalgems.com.ng/products/new-5): Discover The Sovereign Edge™ Titanium Wedding Band featuring a modern faceted brushed and polished finish. Lightweight, hypoallergenic and crafted for lasting comfort. Perfect for weddings and everyday wear.
-  Updated: 2026-09-26T16:20:16Z
+  Updated: 2026-12-01T22:27:48Z
   Vendor: Eternal Gems
   Product Type: 
   Availability: Available
@@ -872,7 +872,7 @@
     Availability: Available
     Price: ₦2,490,000.00 NGN
 - [The Infinity Grace Moissanite Infinity Engagement Ring | Eternal Gems](https://eternalgems.com.ng/products/the-radiant-halo-engagement-ring-copy): Elegant infinity-style engagement ring featuring a brilliant round moissanite centre stone with pavé accents in a luxurious yellow gold finish. Crafted for timeless beauty and everlasting love.
-  Updated: 2026-08-28T18:04:59Z
+  Updated: 2026-12-03T21:13:26Z
   Vendor: Eternal Gems
   Product Type: 18 karat Gold Engagement ring
   Availability: Available
@@ -1566,34 +1566,7 @@
   - [12](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115199577)
     Availability: Available
     Price: ₦50,000.00 NGN
-- [The Crownstone Titanium Wedding Band | Gold-Tone Milgrain Wedding Ring](https://eternalgems.com.ng/products/new-22): Discover The Crownstone Titanium Wedding Band featuring an 18K gold-tone finish, satin-brushed centre, precision milgrain edges, comfort-fit interior, complimentary engraving, luxury gift box, 7-day size exchange, and a one-year warranty.
-  Updated: 2026-08-28T18:05:12Z
-  Vendor: Eternal Gems
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0059/0505/5833/files/IMG_47902.jpg?v=1784755911
-  - [6](https://eternalgems.com.ng/products/new-22?variant=43685117362265)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [7](https://eternalgems.com.ng/products/new-22?variant=43685117395033)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [8](https://eternalgems.com.ng/products/new-22?variant=43685117427801)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [9](https://eternalgems.com.ng/products/new-22?variant=43685117460569)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [10](https://eternalgems.com.ng/products/new-22?variant=43685117493337)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [11](https://eternalgems.com.ng/products/new-22?variant=43685117526105)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [12](https://eternalgems.com.ng/products/new-22?variant=43685117558873)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-[List Continued](https://eternalgems.com.ng/a/llms-agent/llms.txt?shop=eternalgems.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MjgxOTMxMzgyODczLCJsYXN0X3ZhbHVlIjoiODI4MTkzMTM4Mjg3MyJ9)
+[List Continued](https://eternalgems.com.ng/a/llms-agent/llms.txt?shop=eternalgems.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MjgxOTI5ODEwMDA5LCJsYXN0X3ZhbHVlIjoiODI4MTkyOTgxMDAwOSJ9)
 
 ## Collections
 
@@ -1601,7 +1574,7 @@
   Updated: 2026-11-26T12:08:55Z
   Total Products: 173
 - [Men’s Rings](https://eternalgems.com.ng/collections/men-rings): Shop men’s rings in Nigeria. Wedding bands and statement rings crafted in gold, silver and moissanite for modern gentlemen.
-  Updated: 2026-11-18T12:07:57Z
+  Updated: 2026-12-02T12:11:08Z
   Total Products: 110
 - [All Collections](https://eternalgems.com.ng/collections/all-collections): .
   Updated: 2026-07-18T17:12:36Z
@@ -1640,7 +1613,7 @@
   Updated: 2026-11-26T12:08:55Z
   Total Products: 589
 - [Gold Titanium Rings](https://eternalgems.com.ng/collections/gold-titanium-rings): Titanium has become one of the most sought-after materials for modern wedding bands because it combines incredible strength with outstanding comfort. It's lightweight, comfortable for all-day wear, highly durable for everyday use, resistant to scratches and corrosion and it's designed to retain its appearance for years to come.
-  Updated: 2026-11-18T12:07:57Z
+  Updated: 2026-12-02T12:11:08Z
   Total Products: 11
 - [Silver Titanium Rings](https://eternalgems.com.ng/collections/silver-titanium-rings): Titanium has become one of the most sought-after materials for modern wedding bands because it combines incredible strength with outstanding comfort. It's lightweight, comfortable for all-day wear, highly durable for everyday use, resistant to scratches and corrosion and it's designed to retain its appearance for years to come.
   Updated: 2026-07-22T21:41:48Z
@@ -3732,6 +3705,27 @@ Shop engagement rings, proposal rings, and wedding rings at our stores in Lagos,
     Author: Eternal Gems
   - [Why Choose Moissanite Wedding Rings Over Traditional Diamond Wedding Rings?](https://eternalgems.com.ng/blogs/know-your-rings/why-choose-moissanite-wedding-rings-over-traditional-diamond-wedding-rings): Why Choose Moissanite Wedding Rings Over Traditional Diamond Wedding Rings?
     Updated: 2026-11-28T00:52:08Z
+    Author: Eternal Gems
+  - [Where's the Best Place to Buy Wedding and Proposal Rings in Lagos: Eternal Gems](https://eternalgems.com.ng/blogs/know-your-rings/wheres-the-best-place-to-buy-wedding-and-proposal-rings-in-lagos-eternal-gems): Where's the Best Place to Buy Wedding and Proposal Rings in Lagos: Eternal Gems
+    Updated: 2026-11-29T00:46:40Z
+    Author: Eternal Gems
+  - [Comparing 18k Gold and Sterling Silver Rings for Your Special Day](https://eternalgems.com.ng/blogs/know-your-rings/comparing-18k-gold-and-sterling-silver-rings-for-your-special-day): Comparing 18k Gold and Sterling Silver Rings for Your Special Day
+    Updated: 2026-11-30T01:02:48Z
+    Author: Eternal Gems
+  - [How to Select Affordable Wedding Rings: From Diamonds to Titanium](https://eternalgems.com.ng/blogs/know-your-rings/how-to-select-affordable-wedding-rings-from-diamonds-to-titanium): How to Select Affordable Wedding Rings: From Diamonds to Titanium
+    Updated: 2026-12-01T00:49:42Z
+    Author: Eternal Gems
+  - [The Growing Popularity of Tungsten Wedding Rings and Bands Explained](https://eternalgems.com.ng/blogs/know-your-rings/the-growing-popularity-of-tungsten-wedding-rings-and-bands-explained): The Growing Popularity of Tungsten Wedding Rings and Bands Explained
+    Updated: 2026-12-02T01:01:49Z
+    Author: Eternal Gems
+  - [FAQs About Engagement Rings: From Moissanite to Diamonds and 18k Gold Options](https://eternalgems.com.ng/blogs/know-your-rings/faqs-about-engagement-rings-from-moissanite-to-diamonds-and-18k-gold-options): FAQs About Engagement Rings: From Moissanite to Diamonds and 18k Gold Options
+    Updated: 2026-12-03T00:48:24Z
+    Author: Eternal Gems
+  - [Essential Tips for Choosing the Perfect Moissanite Engagement Rings Without Outshining Diamond Rings in Lagos](https://eternalgems.com.ng/blogs/know-your-rings/essential-tips-for-choosing-the-perfect-moissanite-engagement-rings-without-outshining-diamond-rings-in-lagos): Essential Tips for Choosing the Perfect Moissanite Engagement Rings Without Outshining Diamond Rings in Lagos
+    Updated: 2026-12-04T01:04:54Z
+    Author: Eternal Gems
+  - [Exploring 18k Gold Engagement Rings: Are They the Right Fit for Your Memorable Proposal?](https://eternalgems.com.ng/blogs/know-your-rings/exploring-18k-gold-engagement-rings-are-they-the-right-fit-for-your-memorable-proposal): Exploring 18k Gold Engagement Rings: Are They the Right Fit for Your Memorable Proposal?
+    Updated: 2026-12-05T00:47:48Z
     Author: Eternal Gems
 - [Care & Tips](https://eternalgems.com.ng/blogs/care-tips): Read about taking care of your rings and how to retain their brilliance always. Find a variety of steps on maintaining sterling silver rings, gold plated rings, diamond rings, gold rings and much more.
 Visit Eternal Gems stores in Lagos, Abuja, Owerri, Ibadan | Nigeria for more info.
