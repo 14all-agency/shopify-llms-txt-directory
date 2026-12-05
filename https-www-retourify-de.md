@@ -10,7 +10,7 @@
 - Contact Email: a.motschenbacher@retourify.de
 - Contact Phone: +4995116094240
 - Address: Geisfelder Straße 16, 96050 Bamberg
-- Updated At: 2026-11-28T00:39:37.087Z
+- Updated At: 2026-12-05T00:47:04.554Z
 
 ## Products
 
@@ -36,14 +36,14 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/100-retourify-gutschein-505729.webp?v=1725464388
   Price: 100,00 € EUR
 - [Hoop Hula-Hoop-Reifen pink B-Ware kaufen | Retourify](https://www.retourify.de/products/hoop-reifur-fur-training-ind-zir-gewichtsreduktion): Hula-Hoop-Reifen in Pink, geprüfte B-Ware mit stabilen Steckverbindern – ideal für Sport, Fitness & Freizeit. Jetzt günstig sichern!
-  Updated: 2026-11-05T18:49:35Z
+  Updated: 2026-12-01T20:39:01Z
   Vendor: Hoop
   Product Type: Hula Hoop
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/hoop-reifen-fur-spiel-sport-pinke-ausfuhrung-b-ware-224063.webp?v=1748691149
   Price: 9,95 € EUR
 - [Hoop Hula-Hoop-Reifen blau B-Ware kaufen | Retourify](https://www.retourify.de/products/hoop-reifen-fur-spiel-sport-blaue-ausfuhrung): Hula-Hoop-Reifen in Blau, geprüfte B-Ware mit stabilen Steckverbindern – ideal für Sport, Fitness & Freizeit. Jetzt günstig sichern!
-  Updated: 2026-11-05T19:01:26Z
+  Updated: 2026-12-01T20:39:01Z
   Vendor: Hoop
   Product Type: Hula Hoop
   Availability: Available
@@ -64,7 +64,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/haarglatter-owim-25-w-keramikbeschichtete-heizplatten-b-ware-8257840.jpg?v=1758788334
   Price: 9,95 € EUR
 - [Mini Tischtennisplatte 60x30cm B-Ware kaufen | Retourify](https://www.retourify.de/products/tischtennis): Mini Tischtennisplatte 60x30 cm inkl. Ball & Schlägern, geprüfte B-Ware – ideal für Camping & unterwegs. Jetzt sichern!
-  Updated: 2026-11-05T19:04:06Z
+  Updated: 2026-12-01T20:39:00Z
   Vendor: Mister Gadget
   Product Type: Tischtennisplatte
   Availability: Available
@@ -156,7 +156,7 @@
     Availability: Available
     Price: 19,95 € EUR
 - [Blomus HEXA Schale Eiche hellbraun B-Ware | Retourify](https://www.retourify.de/products/blomus-hexa-schale-schussel-schalchen-eiche-hellbraun-b-ware): Blomus HEXA Schale aus Eiche in hellbraunem Ton, geprüfte B-Ware – dekorativ & praktisch. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T18:51:05Z
+  Updated: 2026-12-02T18:50:47Z
   Vendor: Blomus
   Product Type: Hausdekoration innen
   Availability: Available
@@ -223,7 +223,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/solenova-solarleuchte-monstera-blatt-outdoorgeeignet-neuware-5317477.jpg?v=1758788323
   Price: 17,95 € EUR
 - [Color & Geometry Schmutzfangteppich B-Ware | Retourify](https://www.retourify.de/products/color-geometry-indoormatte): Color & Geometry Schmutzfangteppich, waschbare Indoormatte, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T18:51:05Z
+  Updated: 2026-12-02T18:52:28Z
   Vendor: Color & Geometry
   Product Type: Schmutzfangmatten
   Availability: Available
@@ -237,7 +237,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/2x-fitueyes-monitorerhohungen-sehr-stylisch-neuware-6638633.jpg?v=1758788348
   Price: 39,95 € EUR
 - [Tatum Lights Kronleuchter 78x78cm B-Ware | Retourify](https://www.retourify.de/products/tatum-lights-ray1133): Tatum Lights Kronleuchter Deckenlampe, 78x78 cm, geprüfte B-Ware – elegantes Design. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T19:06:58Z
+  Updated: 2026-12-01T20:39:02Z
   Vendor: Tatum Lights
   Product Type: Deckenlampen
   Availability: Available
@@ -333,7 +333,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/royalty-line-kuchenhelfer-set-6-teilig-neuware-6429260.jpg?v=1758788343
   Price: 19,95 € EUR
 - [Emil Lux Grillbesteck-Set Edelstahl B-Ware | Retourify](https://www.retourify.de/products/grillbesteck-set-emil-lux-edelstahl-robust-b-ware-1): Grillbesteck-Set Emil Lux aus robustem Edelstahl, geprüfte B-Ware – ideal für jeden Grillmeister. Jetzt sichern!
-  Updated: 2026-11-05T18:59:56Z
+  Updated: 2026-12-02T18:51:42Z
   Vendor: Emil Lux
   Product Type: Camping - Outdoor
   Availability: Available
@@ -432,21 +432,21 @@
     Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/xiaomi-mi-akkusauger-staubsauger-g9-ersatzteile-sonderposten-gebraucht-8600936.jpg?v=1758787370
     Price: 29,95 € EUR
 - [Meliconi Wäschetrocknersäulen-Set L60 B-Ware | Retourify](https://www.retourify.de/products/meliconi-base-torre-pro-l60-waschetrocknersaulen-set-tuv-sud-gepruft-b-ware): Meliconi Base Torre Pro L60 Wäschetrocknersäulen-Set, TÜV-geprüft, B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-06T07:45:21Z
+  Updated: 2026-12-02T18:50:18Z
   Vendor: Meliconi
   Product Type: Waschmaschinenzubehör
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/meliconi-base-torre-pro-l60-waschetrocknersaulen-set-tuv-sud-gepruft-b-ware-1027135.jpg?v=1758787329
   Price: 49,95 € EUR
 - [Pentair Flotec Compac 150 Pumpe B-Ware | Retourify](https://www.retourify.de/products/pentair-flotec-compac-150-klarwasser-pumpe-kompakt-leistungsstark-b-ware): Pentair Flotec Compac 150 Klarwasserpumpe, TÜV/GS-geprüft, B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T19:05:30Z
+  Updated: 2026-11-30T21:43:02Z
   Vendor: Pentair Flotec
   Product Type: Tauchpumpe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/pentair-flotec-compac-150-klarwasser-pumpe-tuv-gs-gepruft-b-ware-9297056.jpg?v=1758787357
   Price: 240,00 € EUR
 - [Blomus Vase Peat Rudea anthrazit B-Ware | Retourify](https://www.retourify.de/products/2-er-set-blomus-vase-peat-rudea-anthrazit-b-ware): Blomus Vase Peat Rudea in Anthrazit, geprüfte B-Ware – elegantes Wohnaccessoire. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T18:51:04Z
+  Updated: 2026-12-01T20:39:00Z
   Vendor: Blomus
   Product Type: Dekoration und Basteln
   Availability: Available
@@ -634,14 +634,14 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/kimiso-k12-bluetooth-lautsprecher-weiss-akku-multifunktional-neu-9766134.png?v=1758787363
   Price: 14,20 € EUR
 - [Belkin Soundform Nano Kinder B-Ware | Retourify](https://www.retourify.de/products/belkin-sondform-nano-inear-kopfhorer-fur-kinder-b-ware): Belkin Soundform Nano Kopfhörer für Kinder ab 7 Jahren, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T18:49:36Z
+  Updated: 2026-12-02T18:52:30Z
   Vendor: belkin
   Product Type: Kopfhörer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/belkin-soundform-nano-inear-kopfhorer-fur-kinder-b-ware-6057419.png?v=1758787361
   Price: 21,95 € EUR
 - [Hopcd IR Fülllichtfeld IP66 B-Ware | Retourify](https://www.retourify.de/products/hopcd-ir-infrarot-fulllichtfeld-wasserdicht-nach-ip66-b-ware): Hopcd IR-Infrarot Fülllichtfeld, wasserdicht nach IP66, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-10T17:03:00Z
+  Updated: 2026-12-03T23:14:12Z
   Vendor: Hopcd
   Product Type: Beleuchtung außen
   Availability: Available
@@ -669,7 +669,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/cecotec-grandheat-3110-mikrowelle-7001000-watt-20-liter-defekt-teiletrager-ersatzteile-9359340.jpg?v=1758787282
   Price: 36,95 € EUR
 - [N-PIR Kniekissen Seitenschläfer Neuware | Retourify](https://www.retourify.de/products/ergonomisches-kniekissen-fur-seitenschlafer-von-n-per-health-neu-1): N-PIR Health ergonomisches Kniekissen für Seitenschläfer, Neuware & OVP. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-08T17:48:46Z
+  Updated: 2026-12-03T23:14:16Z
   Vendor: N-PIR Health
   Product Type: Kniekissen
   Availability: Available
@@ -690,7 +690,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/imex-grill-platte-fur-portable-gasofen-305-25-cm-durchmesser-neu-1703531.jpg?v=1758787351
   Price: 11,95 € EUR
 - [Country Side Grillschutzhülle B-Ware | Retourify](https://www.retourify.de/products/country-side-grillschutzhuller-zwei-grossen-top-b-ware): Country Side Grillschutzhülle in zwei Größen, geprüfte B-Ware – schützt vor Regen & Schmutz. Jetzt sichern!
-  Updated: 2026-11-05T18:51:06Z
+  Updated: 2026-12-03T23:14:14Z
   Vendor: Country Side
   Product Type: Grills und Zubehör
   Availability: Available
@@ -736,7 +736,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/modetro-sports-kniebandage-bambuskohlefaser-grosse-xl-7828663.jpg?v=1758787287
   Price: 11,95 € EUR
 - [Tchibo Buchstütze Bookend B-Ware | Retourify](https://www.retourify.de/products/buchstutze-bookend-designed-by-cornan-von-tchibo-sehr-gute-b-ware): Tchibo Buchstütze Bookend (Designed by Conran), geprüfte B-Ware, mit Bundlerabatt. Jetzt sichern!
-  Updated: 2026-11-05T19:06:58Z
+  Updated: 2026-11-30T21:43:35Z
   Vendor: Tchibo
   Product Type: Hausdekoration innen
   Availability: Available
@@ -757,14 +757,14 @@
     Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/royal-swiss-elektrischer-wasserkocher-abm-207-1-in-drei-farben-verfugbar-neuware-8813961.webp?v=1758787476
     Price: 12,95 € EUR
 - [Olympia TF 400 Türalarm 3er-Bundle B-Ware | Retourify](https://www.retourify.de/products/3er-bundle-olympia-tf-400-tur-fensteralarm-1-gebrauchtes-set-gratis-dazu): Olympia TF 400 Tür-/Fensteralarm im 3er-Bundle, geprüfte B-Ware, sichert bis zu 12 Türen. Jetzt sichern!
-  Updated: 2026-11-05T18:58:36Z
+  Updated: 2026-12-02T19:29:13Z
   Vendor: Olympia
   Product Type: Alarmanlage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/3er-bundle-olympia-tf-400-tur-fensteralarm-neu-1-gebrauchtes-set-gratis-dazu-5219550.webp?v=1758787255
   Price: 19,95 € EUR
 - [DMS Germany Hartschalenkofferset B-Ware | Retourify](https://www.retourify.de/products/dms-germany-7-tlg-trolley-hartschalenkofferset-rk-3800db-dunkelblau-neuware): DMS Germany 7-teiliges Trolley-Hartschalenkofferset, dunkelblau, geprüfte B-Ware. Jetzt günstig sichern!
-  Updated: 2026-11-05T18:51:06Z
+  Updated: 2026-12-02T19:03:44Z
   Vendor: DMS
   Product Type: Kofferset
   Availability: Available
@@ -792,7 +792,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/gluhbirnenset-sicherungsset-fur-autos-h4-neuware-2082391.jpg?v=1758787252
   Price: 9,95 € EUR
 - [DBPower PTZ IP Kamera B-Ware kaufen | Retourify](https://www.retourify.de/products/db-power-mega-pixel-ptz-ip-camera): DBPower Mega Pixel PTZ IP-Kamera, Schwenk- & Neigefunktion, geprüfte B-Ware. Jetzt günstig sichern!
-  Updated: 2026-11-05T18:51:06Z
+  Updated: 2026-11-30T21:43:06Z
   Vendor: DBPower
   Product Type: Hifi - Multimedia
   Availability: Available
@@ -839,13 +839,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/9002759321185-Kopie-Photoroom_1d76f549-648a-497b-a193-b9a39b26bae3.jpg?v=1761249170
   Price: 19,95 € EUR
-- [KitchenCraft Weihnachts-Nudelhölzer Neuware | Retourify](https://www.retourify.de/products/kitchencraft-3er-set-weihnachts-nudelholzer-neu): KitchenCraft 3er-Set Weihnachts-Nudelhölzer Keksroller, Neuware – festliche Backstube. Jetzt sichern!
-  Updated: 2026-11-25T09:07:35Z
-  Vendor: KitchenCraft
-  Product Type: Nudelhölzer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20251018_184500.jpg?v=1761571467
-  Price: 11,95 € EUR
 - [LED-Wandbild Herbstwald Weltbild Neuware | Retourify](https://www.retourify.de/products/led-wandbild-herbstwald-von-weltbild-40x30-cm-neuware): LED-Wandbild "Herbstwald" von Weltbild, 40x30 cm, Neuware – stilvolle Wanddekoration. Jetzt sichern!
   Updated: 2026-11-05T19:01:46Z
   Vendor: Weltbild
@@ -861,14 +854,14 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/temp_3irP643.jpg?v=1761581535
   Price: 15,15 € EUR
 - [Silit Stielkasserolle Collexio B-Ware | Retourify](https://www.retourify.de/products/silit-stielkasserolle-collexio-16-cm-top-b-ware): Silit Stielkasserolle "Collexio", 16 cm Durchmesser, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T19:07:01Z
+  Updated: 2026-12-02T18:51:19Z
   Vendor: Silit
   Product Type: Kochgeschirr
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20251027_173930.jpg?v=1761584695
   Price: 29,95 € EUR
 - [Bolan Home Aufbewahrungshocker Neuware | Retourify](https://www.retourify.de/products/bolan-home-aufbewahrungshocker-sitzhocker-im-baumstamm-look-neuware): Bolan Home Aufbewahrungshocker im Teebox-Look, Neuware – Stauraum & Sitzkomfort. Jetzt günstig sichern!
-  Updated: 2026-11-05T18:51:06Z
+  Updated: 2026-12-02T18:52:00Z
   Vendor: Retourify e. K.
   Product Type: Hausdekoration innen
   Availability: Available
@@ -931,14 +924,14 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/51bYftHKS1L._AC_SL1500_-Kopie-Photoroom.jpg?v=1763397421
   Price: 9,80 € EUR
 - [Reality Stehleuchte Leavy Chrom B-Ware | Retourify](https://www.retourify.de/products/reality-stehleuchte-leavy-chrom-1800-mm-x-700-mm-x-700-mm-b-ware): Reality Stehleuchte Leavy in Chrom, Blattform-Design, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T19:05:29Z
+  Updated: 2026-12-02T18:52:28Z
   Vendor: Reality Leuchten GmbH
   Product Type: Beleuchtung innen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/24df1229-834e-46e2-a483-9e8ddf447d00_1920x1920-Photoroom.jpg?v=1763463272
   Price: 74,93 € EUR
 - [Gourmetmaxx Wasserkocher 11009 B-Ware | Retourify](https://www.retourify.de/products/gourmetmaxx-wasserkocher-11009-modernes-frostglas-design-top-b-ware): Gourmetmaxx Wasserkocher 11009 im modernen Frostglas-Design, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T18:59:56Z
+  Updated: 2026-12-02T19:03:05Z
   Vendor: Gourmetmaxx
   Product Type: Wasserkocher
   Availability: Available
@@ -1025,21 +1018,21 @@
     Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20251211_150729_1_4507502a-0fcb-4601-8dba-54551f0fb258.jpg?v=1765466362
     Price: 10,95 € EUR
 - [Ikea Innehallsrik Aufbewahrungsdose B-Ware | Retourify](https://www.retourify.de/products/ikea-innehallsrik-aufbewahrungsdose-blau-weiss-gestreift-b-ware): Ikea INNEHÅLLSRIK Aufbewahrungsdose, blau-weiß gestreift, geprüfte B-Ware, einzeln. Jetzt günstig sichern!
-  Updated: 2026-11-05T19:01:26Z
+  Updated: 2026-11-30T21:43:11Z
   Vendor: Ikea
   Product Type: Dekoration und Basteln
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20260120_114907.jpg?v=1768911682
   Price: 12,95 € EUR
 - [Ikea Innehallsrik Aufbewahrungsdose 2er B-Ware | Retourify](https://www.retourify.de/products/ikea-innehallsrik-aufbewahrungsdose-blau-weiss-gestreift-b-ware-2er-set): Ikea INNEHÅLLSRIK Aufbewahrungsdose, blau-weiß gestreift, geprüfte B-Ware, 2er-Set. Jetzt günstig sichern!
-  Updated: 2026-11-05T19:01:21Z
+  Updated: 2026-11-30T21:43:07Z
   Vendor: Ikea
   Product Type: Dekoration und Basteln
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20260120_115003.jpg?v=1768912406
   Price: 21,95 € EUR
 - [Ikea Innehallsrik Aufbewahrungsdose 3er B-Ware | Retourify](https://www.retourify.de/products/ikea-innehallsrik-aufbewahrungsdose-blau-weiss-gestreift-b-ware-3er-set): Ikea INNEHÅLLSRIK Aufbewahrungsdose, blau-weiß gestreift, geprüfte B-Ware, 3er-Set. Jetzt günstig sichern!
-  Updated: 2026-11-05T19:01:26Z
+  Updated: 2026-11-30T21:43:07Z
   Vendor: Ikea
   Product Type: Dekoration und Basteln
   Availability: Available
@@ -1060,7 +1053,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20260123_144627.jpg?v=1769181892
   Price: 8,95 € EUR
 - [Wilkinson Vulcan BBQ Grillpfanne B-Ware | Retourify](https://www.retourify.de/products/wilkinson-vulcan-bbq-range-premium-edelstahl-sieb-b-ware-32-cm-durchmesser): Wilkinson Vulcan BBQ Edelstahl Grillpfanne, 2 Henkel, 32cm, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-11-05T19:07:01Z
+  Updated: 2026-12-01T20:39:05Z
   Vendor: Wilkinson
   Product Type: Garten
   Availability: Available
@@ -1113,7 +1106,7 @@
     Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20260303_144441.jpg?v=1772546264
     Price: 34,95 € EUR
 - [Hendi Durchlauftoaster Gastro B-Ware | Retourify](https://www.retourify.de/products/hendi-261200-durchlauftoaster-b-ware): Hendi Durchlauftoaster Conveyor Toaster Single, Profi-Gerät für Hotellerie & Buffet, geprüfte B-Ware.
-  Updated: 2026-11-06T09:18:12Z
+  Updated: 2026-12-02T18:51:44Z
   Vendor: Hendi
   Product Type: Durchlauftoaster
   Availability: Available
@@ -1145,7 +1138,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/wfx-fitnessmatte-platesmatte-neu-pink-front.webp?v=1781004815
   Price: 16,95 € EUR
 - [Maxxmee Jump-Ball-Set Outdoor Neuware | Retourify](https://www.retourify.de/products/maxxmee-jump-ball-set-outdor-fun-sportspiel-neuware): Maxxmee Jump-Ball-Set Outdoor Fun Sportspiel, 2-gegen-2, Neuware. Actiongeladener Spielspaß für die Familie.
-  Updated: 2026-11-05T19:04:05Z
+  Updated: 2026-12-02T18:50:23Z
   Vendor: Maxxmee
   Product Type: Freizeit - Spiel und Spaß
   Availability: Available
@@ -1460,7 +1453,7 @@
   Updated: 2026-08-07T09:45:38Z
   Total Products: 0
 - [Haushaltswaren](https://www.retourify.de/collections/haushaltswaren): Praktische Haushaltswaren als Retourenware & B-Ware – geprüft, transparent bewertet, bis zu 70% günstiger. Jetzt Sonderposten sichern.
-  Updated: 2026-11-24T12:19:00Z
+  Updated: 2026-12-03T12:20:30Z
   Total Products: 22
 - [_Kochgeschirr](https://www.retourify.de/collections/kochgeschirr): Probleme beim Kochen? Mit unserem hochwertigen Kochgeschirr erlebst Du langlebige Pfannen und vielseitige Töpfe für kreative Küchenmomente. Jetzt bei Retourify!
   Updated: 2026-08-07T09:41:26Z
@@ -1511,13 +1504,13 @@
   Updated: 2026-11-16T09:13:31Z
   Total Products: 9
 - [_Preisupdates - täglich aktualisiert](https://www.retourify.de/collections/preisupdates-taglich-aktualisiert): Artikel bei Retourify | Schnelle Lieferung | Attraktive Bundles | Geprüfte B Ware und Retourenware | Versandkostenfrei schon ab 49 Euro! | Retourify
-  Updated: 2026-11-24T12:19:00Z
+  Updated: 2026-12-03T12:20:30Z
   Total Products: 230
 - [Optionize Add-ons](https://www.retourify.de/collections/optionize-add-ons): Artikel bei Retourify | Schnelle Lieferung | Attraktive Bundles | Geprüfte B Ware und Retourenware | Versandkostenfrei schon ab 49 Euro! | Retourify
-  Updated: 2026-11-24T12:19:00Z
+  Updated: 2026-12-03T12:20:30Z
   Total Products: 244
 - [All products](https://www.retourify.de/collections/all): Artikel bei Retourify | Schnelle Lieferung | Attraktive Bundles | Geprüfte B Ware und Retourenware | Versandkostenfrei schon ab 49 Euro! | Retourify
-  Updated: 2026-11-24T12:19:00Z
+  Updated: 2026-12-03T12:20:30Z
   Total Products: 269
 - [_Weihnachtsdeko - Fertigsets](https://www.retourify.de/collections/weihnachten-fertigsets): Weihnachtsdeko stressfrei gestalten mit unseren Weihnachtsdeko - Fertigsets. Schnell und nachhaltig dekorieren, dabei Geld sparen. Jetzt bei Retourify bestellen!
   Updated: 2026-10-21T15:17:39Z
@@ -1526,7 +1519,7 @@
   Updated: 2026-09-16T09:07:20Z
   Total Products: 1
 - [AVADA - Best Sellers](https://www.retourify.de/collections/avada-best-sellers)
-  Updated: 2026-11-24T12:19:00Z
+  Updated: 2026-12-03T12:20:30Z
   Total Products: 244
 - [Schnapper 5,- bis 10,- Euro](https://www.retourify.de/collections/schnapper-bis-10-euro): Hochwertige Retouren und geprüfte B-Ware zum Sparpreis in unserer Schnapper 5,- bis 10,- Euro. Top-Qualität ohne Kompromisse. Jetzt nachhaltige Deals sichern bei Retourify!
   Updated: 2026-11-18T12:18:12Z
@@ -1708,13 +1701,13 @@
 ## Policies
 
 - [Privacy Policy](https://www.retourify.de/policies/privacy-policy)
-  Updated: 2026-11-26T19:32:26Z
+  Updated: 2026-12-03T20:43:24Z
 - [Shipping Policy](https://www.retourify.de/policies/shipping-policy)
   Updated: 2026-09-15T15:32:45Z
 - [Refund Policy](https://www.retourify.de/policies/refund-policy)
-  Updated: 2026-11-26T19:36:29Z
+  Updated: 2026-12-03T20:45:27Z
 - [Terms of Service](https://www.retourify.de/policies/terms-of-service)
-  Updated: 2026-11-26T19:21:44Z
+  Updated: 2026-12-03T20:41:21Z
 - [Contact Information](https://www.retourify.de/policies/contact-information)
   Updated: 2023-05-05T13:40:01Z
 
