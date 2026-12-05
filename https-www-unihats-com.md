@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-17T05:39:00Z
 - Contact Email: bonillacross00@gmail.com
-- Updated At: 2026-11-27T01:15:52.494Z
+- Updated At: 2026-12-05T00:19:54.507Z
 
 ## Products
 
@@ -85,7 +85,7 @@
     Image: https://cdn.shopify.com/s/files/1/0715/8330/1750/files/flatcap-1018-3-1.jpg?v=1793440989
     Price: $23.99 USD
 - [Corduroy Newsboy Cap - Washed Cotton Texture | Uhatsco](https://www.unihats.com/products/washed-corduroy-newsboy-cap-8-panel-cotton-baker-boy-style): Corduroy newsboy cap in washed cotton with a balloon crown and top button. Six colors with a soft feel. Shop now with free US shipping.
-  Updated: 2026-11-04T17:17:44Z
+  Updated: 2026-12-01T03:01:36Z
   Vendor: Uhatsco
   Product Type: Newsboy Caps
   Availability: Available
@@ -3334,23 +3334,23 @@
   Updated: 2026-11-04T17:17:43Z
   Total Products: 71
 - [Baseball Caps](https://www.unihats.com/collections/baseball-caps)
-  Updated: 2026-11-04T17:17:43Z
-  Total Products: 24
+  Updated: 2026-11-28T16:15:18Z
+  Total Products: 45
 - [Beanies](https://www.unihats.com/collections/beanies)
-  Updated: 2026-11-04T17:17:43Z
-  Total Products: 21
+  Updated: 2026-11-28T16:15:19Z
+  Total Products: 24
 - [Newsboy Caps](https://www.unihats.com/collections/newsboy-caps)
-  Updated: 2026-11-04T17:17:43Z
+  Updated: 2026-12-01T12:30:33Z
   Total Products: 13
 - [Bucket Hats](https://www.unihats.com/collections/bucket-hats)
-  Updated: 2026-11-04T17:17:43Z
-  Total Products: 10
+  Updated: 2026-11-28T16:15:09Z
+  Total Products: 13
 - [Best Sellers](https://www.unihats.com/collections/best-sellers)
   Updated: 2026-11-04T17:17:43Z
   Total Products: 17
 - [New Arrivals](https://www.unihats.com/collections/new-arrivals)
-  Updated: 2026-11-04T17:17:43Z
-  Total Products: 14
+  Updated: 2026-11-28T16:16:52Z
+  Total Products: 27
 - [Cadet Caps](https://www.unihats.com/collections/cadet-caps)
   Updated: 2026-11-12T12:19:48Z
   Total Products: 18
@@ -3396,6 +3396,15 @@
     Author: Uhatsco
   - [Exploring the Timeless Appeal of Uhatsco's Swallow Embroidered Baseball Cap and Vintage Trucker Hats for Casual Outdoor Adventures](https://www.unihats.com/blogs/news/exploring-the-timeless-appeal-of-uhatscos-swallow-embroidered-baseball-cap-and-vintage-trucker-hats-for-casual-outdoor-adventures): Exploring the Timeless Appeal of Uhatsco's Swallow Embroidered Baseball Cap and Vintage Trucker Hats for Casual Outdoor Adventures
     Updated: 2026-11-25T11:04:21Z
+    Author: Uhatsco
+  - [Maximize Cozy Roadtrip Style with Uhatsco Angora Blend Beanie and Vintage Truckers Retro Caps and Distressed Casuals](https://www.unihats.com/blogs/news/maximize-cozy-roadtrip-style-with-uhatsco-angora-blend-beanie-and-vintage-truckers-retro-caps-and-distressed-casuals): Maximize Cozy Roadtrip Style with Uhatsco Angora Blend Beanie and Vintage Truckers Retro Caps and Distressed Casuals
+    Updated: 2026-11-30T11:04:06Z
+    Author: Uhatsco
+  - [Revamp Your Roadtrip Style with Uhatsco Crystal Stud Flower Cadet Cap and Its Vintage Trucker Hat Charm Through Worn-In Fashion](https://www.unihats.com/blogs/news/revamp-your-roadtrip-style-with-uhatsco-crystal-stud-flower-cadet-cap-and-its-vintage-trucker-hat-charm-through-worn-in-fashion): Revamp Your Roadtrip Style with Uhatsco Crystal Stud Flower Cadet Cap and Its Vintage Trucker Hat Charm Through Worn-In Fashion
+    Updated: 2026-12-01T11:03:15Z
+    Author: Uhatsco
+  - [Adding Timeless Flair to Your Roadtrip Ensemble with Uhatsco's Albatross Embroidered Trucker Hat Starry Night Patch Vintage Trucker Hats and More](https://www.unihats.com/blogs/news/adding-timeless-flair-to-your-roadtrip-ensemble-with-uhatscos-albatross-embroidered-trucker-hat-starry-night-patch-vintage-trucker-hats-and-more): Adding Timeless Flair to Your Roadtrip Ensemble with Uhatsco's Albatross Embroidered Trucker Hat Starry Night Patch Vintage Trucker Hats and More
+    Updated: 2026-12-02T11:04:20Z
     Author: Uhatsco
 
 ## Store Pages
