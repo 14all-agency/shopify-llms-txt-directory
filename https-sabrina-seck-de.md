@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2025-10-16T17:13:43Z
 - Contact Email: exklusive-art@gmx.de
-- Updated At: 2026-11-27T10:01:50.962Z
+- Updated At: 2026-12-05T01:24:02.428Z
 
 ## Products
 
@@ -1270,6 +1270,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/blackpearl_1_-klein.jpg?v=1795718621
   Price: 3.900,00 € EUR
+- [love is pink - Modernes Pop-Art-Gemälde mit dem Pink Panther](https://sabrina-seck.de/products/love-is-pink-modernes-pop-art-gemalde-mit-dem-pink-panther): Unikat Acrylgemälde auf Leinwand/Keilrahmen Größe: 110 cm x 110 cm Mit dem Werk "love is pink" verbinde ich moderne Pop-Art, abstrakte Malerei und ausdrucksstarke Comic-Kunst zu einem außergewöhnlichen Kunstwerk voller Lebensfreude, Charme und Emotionen. Der Pink-Panther und seine Liebe begegnen dem Betrachter mit selbstbewusster Gelassenheit, verspielter Eleganz und einem Hauch von Verführung. Ihre ausdrucksstarken Gesichter erzählen von Zuneigung, Vertrautheit und der Leichtigkeit des gemeinsamen Seins. Intensive Pink-, Türkis-, Blau-, Orange und Gelbtöne verschmelzen mit dynamischen, organischen Formen und filigranen goldfarbenen Konturen. Die detailreiche Malerei auf Leinwand schafft eine faszinierende Verbindung zwischen figurativer und abstrakter Kunst. "love is pink" ist eine Hommage an die Liebe, die Individualität und den Mut, Farbe zu bekennen. Ein modernes Statement-Piece für Menschen, die außergewöhnliche Kunst lieben und ihrem zu Hause Persönlichkeit, Exklusivität und Ausdruck verleihen möchten. Ein Kunstwerk, das nicht nur Räume verändert, sondern auch Emotionen weckt.
+  Updated: 2026-11-30T10:26:10Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/loveispink_1_-klein.jpg?v=1796033482
+  Price: 4.500,00 € EUR
 
 ## Collections
 
@@ -1280,8 +1287,8 @@
   Updated: 2026-11-26T18:56:59Z
   Total Products: 40
 - [PopArt](https://sabrina-seck.de/collections/hydra)
-  Updated: 2026-10-23T10:22:36Z
-  Total Products: 64
+  Updated: 2026-11-30T10:25:59Z
+  Total Products: 65
 - [Catwoman und mehr...](https://sabrina-seck.de/collections/figurlich)
   Updated: 2026-10-03T10:06:58Z
   Total Products: 11
@@ -1356,8 +1363,8 @@
   Updated: 2026-11-14T12:55:41Z
 - [Kunstpreise](https://sabrina-seck.de/pages/kunstpreise): 2025 Verleihung des "Excellence Award" des Haegeumgang Theme Museum Korea. Das Werk "Hydra VI" überzeugte unter 400 Einsendungen die Jury und verbl...
   Updated: 2026-01-23T16:53:15Z
-- [Presse](https://sabrina-seck.de/pages/presse): Toller Artikel über meine Ausstellungseröffnung am 04.12.2026 in der InspireArt Galerie Dresden https://pressnetwork.de/sabrina-seck-hydra-ausstell...
-  Updated: 2026-11-02T07:53:30Z
+- [Presse](https://sabrina-seck.de/pages/presse): Interview mit mir und Singulart - Hier können Sie noch einiges über mich und meine Arbeit erfahren. - 30.11.2026 https://www.singulart.com/blog/de/...
+  Updated: 2026-11-30T08:22:53Z
 - [Charity](https://sabrina-seck.de/pages/charity): Ich freue mich riesig über die Zusammenarbeit mit VGT – VEREIN GEGEN TIERFABRIKEN http://www.vgt.at/ Die Gala findet am 09.12.2026 in Wien statt un...
   Updated: 2026-10-25T20:32:32Z
 - [Machen Sie mir ein Angebot](https://sabrina-seck.de/pages/machen-sie-mir-ein-angebot): Ihnen gefällt ein Werk besonders gut? Kontaktieren Sie mich mit der Nennung des Titels des Werkes und wir finden eine Lösung.
