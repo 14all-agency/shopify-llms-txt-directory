@@ -6,12 +6,12 @@
 - Timezone: America/Phoenix
 - Created At: 2024-10-26T17:05:09Z
 - Contact Email: wright92a@tutanota.com
-- Updated At: 2026-11-28T00:25:28.652Z
+- Updated At: 2026-12-05T00:35:41.857Z
 
 ## Products
 
 - [Orgonite Tower Busters – Black Sun Orgone Energy Generator](https://orgoniteandy.us/products/black-sun-orgonite-tower-buster): Black Sun Orgonite Tower Busters for EMF protection, energy clearing & 5G defense. Great for gifting, gridding, and harmonizing your space.
-  Updated: 2026-11-27T15:49:55Z
+  Updated: 2026-12-03T03:18:56Z
   Vendor: OrgoniteAndy
   Product Type: Tower Buster
   Availability: Available
@@ -61,7 +61,7 @@
     Image: https://cdn.shopify.com/s/files/1/0906/8779/9581/files/black-sun-orgonite-tower-busters-puck-set.jpg?v=1793842772
     Price: $224.95 USD
 - [Orgonite Tower Buster – Reiki, Chakra & Energy Healing Tool](https://orgoniteandy.us/products/red-rock-sedona-orgonite-tower-buster): Andy's Red Vortex Orgonite Tower Buster made for Reiki, chakra healing, meditation, and energy balancing. A perfect tool for healers and spiritual practitioners
-  Updated: 2026-11-27T15:49:55Z
+  Updated: 2026-12-04T01:36:27Z
   Vendor: OrgoniteAndy
   Product Type: Tower Buster
   Availability: Available
@@ -228,7 +228,7 @@
     Availability: Available
     Price: $21.95 USD
 - [Orgonite Tower Buster – Black Sun Orgone Energy Generator](https://orgoniteandy.us/products/large-black-sun-orgonite-tower-buster-crystals): Discover Andy's Large Black Sun Orgonite Tower Buster, a powerful orgone generator handcrafted using the Black Sun Blend for unparalleled EMF protection.
-  Updated: 2026-11-25T22:50:31Z
+  Updated: 2026-12-04T01:36:35Z
   Vendor: OrgoniteAndy
   Product Type: Tower Buster
   Availability: Available
@@ -278,7 +278,7 @@
     Image: https://cdn.shopify.com/s/files/1/0906/8779/9581/files/large-black-sun-orgonite-pucks-product-closeup.jpg?v=1791398582
     Price: $175.95 USD
 - [Orgonite Pendant – EMF Protection | Orgone Energy Necklace](https://orgoniteandy.us/products/black-sun-orgonite-pendant-donut-necklace): Handcrafted Black Sun Orgonite Pendant for EMF protection, grounding & energy balance. Features premium crystals, metals & 432Hz healing frequency.
-  Updated: 2026-11-25T04:24:07Z
+  Updated: 2026-12-03T21:39:56Z
   Vendor: OrgoniteAndy
   Product Type: Pendant
   Availability: Available
@@ -310,7 +310,7 @@
     Availability: Available
     Price: $45.95 USD
 - [Red Rock Sedona Vortex Orgonite Pendant | Crystal Energy Jewelry](https://orgoniteandy.us/products/sedona-red-rock-orgonite-pendant-necklace): Handmade Sedona Red Rock Orgonite Pendant Necklace – Orgone energy vortex harmonizer with 7 healing crystals for chakra balance, grounding & positive energy.
-  Updated: 2026-11-24T01:08:27Z
+  Updated: 2026-12-03T21:39:56Z
   Vendor: OrgoniteAndy
   Product Type: Pendant
   Availability: Available
@@ -324,7 +324,7 @@
   Image: https://cdn.shopify.com/s/files/1/0906/8779/9581/files/large-black-sun-orgonite-tower-buster.jpg?v=1791398165
   Price: $16.95 USD
 - [Orgonite Energy - Large Sedona Vortex Tower Buster Pucks](https://orgoniteandy.us/products/large-sedona-orgonite-tower-buster): Discover Orgone Energy with orgonite tower buster for EMF protection & chakra healing. Handcrafted with powerful crystals & metals for energy balance.
-  Updated: 2026-11-25T02:00:21Z
+  Updated: 2026-12-03T21:39:51Z
   Vendor: OrgoniteAndy
   Product Type: Tower Buster
   Availability: Available
@@ -377,7 +377,7 @@
   Image: https://cdn.shopify.com/s/files/1/0906/8779/9581/files/sedona-red-rock-orgonite-tower-busters.jpg?v=1791398129
   Price: $5.95 USD
 - [Shungite Bracelet - EMF Protection | 8mm Beads - Stretch Fit](https://orgoniteandy.us/products/shungite-bracelet-8mm-beads): Authentic Russian Shungite bracelet with 8mm beads. Benefits include EMF protection, energy healing, and stylish wearable wellness.
-  Updated: 2026-11-21T00:48:17Z
+  Updated: 2026-12-03T21:02:56Z
   Vendor: OrgoniteAndy
   Product Type: Bracelet
   Availability: Available
@@ -420,7 +420,7 @@
   Image: https://cdn.shopify.com/s/files/1/0906/8779/9581/files/il_340x270.2173152803_tgpd.jpg?v=1754276842
   Price: $11.95 USD
 - [Shungite Pendant - Eclipse - Black - EMF Protection Necklace](https://orgoniteandy.us/products/black-shungite-pendant-2-inch-round-eclipse-emf-necklace): Discover our handcrafted Shungite pendant, designed to neutralize EMF radiation and promote emotional balance with style.
-  Updated: 2026-11-27T04:29:06Z
+  Updated: 2026-12-04T01:36:25Z
   Vendor: OrgoniteAndy
   Product Type: Pendant
   Availability: Available
@@ -434,7 +434,7 @@
   Image: https://cdn.shopify.com/s/files/1/0906/8779/9581/files/polished-black-shungite-oval-bead-necklace.jpg?v=1791399135
   Price: $74.95 USD
 - [Orgonite Starter Set Bundle – Tower Busters, Shungite & Phone Sticker](https://orgoniteandy.us/products/orgonite-starter-set-bundle): Complete handcrafted orgonite starter bundle with 7 Tower Busters, genuine Shungite Eclipse necklace, and EMF phone sticker. Made in Arizona. Free U.S. shipping.
-  Updated: 2026-11-27T04:29:06Z
+  Updated: 2026-12-03T21:02:56Z
   Vendor: OrgoniteAndy
   Product Type: Orgonite Bundle
   Availability: Available
@@ -462,14 +462,14 @@
 ## Collections
 
 - [Orgonite Andy's Home page](https://orgoniteandy.us/collections/orgonite-andys-home-page): OrgoniteAndy.us – Handcrafted orgonite crystals, and chakra jewelry for EMF protection, energy balancing, meditation, and spiritual wellness.
-  Updated: 2026-11-27T12:16:47Z
+  Updated: 2026-12-04T12:24:53Z
   Total Products: 5
 - [What Is a Orgonite Tower Buster?](https://orgoniteandy.us/collections/orgonite-tower-busters): Boost your space with Orgonite Tower Busters—handcrafted orgone energy generators that neutralize EMFs, cleanse energy, and restore balance in your environment.
-  Updated: 2026-11-26T12:16:18Z
+  Updated: 2026-12-04T12:24:53Z
   Total Products: 6
 - [Orgonite Pendants & Shungite Jewelry](https://orgoniteandy.us/collections/orgonite-pendants-chakra-jewlery): Handcrafted Orgonite pendants & chakra jewelry for EMF protection, energy balance, chakra alignment, and spiritual wellness—wear daily for positive vibes.
-  Updated: 2026-11-27T12:16:47Z
-  Total Products: 7
+  Updated: 2026-12-04T19:38:59Z
+  Total Products: 8
 - [Shungite Chips, Crushed Quartz & Crystal Stones](https://orgoniteandy.us/collections/shungite-quartz-crystal-chips): Shop shungite chips, crushed clear quartz, and crystal stones for orgonite making, resin crafts, inlay art, and décor. Find fine granules and coarse chips.
   Updated: 2026-11-06T20:37:41Z
   Total Products: 4
@@ -480,8 +480,8 @@
   Updated: 2026-11-27T12:16:47Z
   Total Products: 2
 - [Recommended Products (Wiz Email)](https://orgoniteandy.us/collections/recommended-products-wiz-email): This collection was generated by Wiz for internal app use. It won't appear on your storefront or other sales channels. It automatically includes your best- products that are in stock.
-  Updated: 2026-11-27T12:16:47Z
-  Total Products: 24
+  Updated: 2026-12-04T19:36:42Z
+  Total Products: 25
 
 ## Blogs
 
