@@ -6,19 +6,19 @@
 - Timezone: Asia/Shanghai
 - Created At: 2021-09-03T03:31:14Z
 - Contact Email: support@oupes.com
-- Updated At: 2026-11-27T01:00:53.763Z
+- Updated At: 2026-12-05T00:55:52.531Z
 
 ## Products
 
 - [100W Portable Solar Panel - OUPES](https://oupes.com/products/oupes-100-portable-solar-panel): Charge your devices anywhere with the OUPES 100W Portable Solar Panel. Lightweight, efficient, and foldable—this 100W Portable Solar Panel is perfect for camping, RVs, and off-grid adventures.
-  Updated: 2026-11-26T22:12:36Z
+  Updated: 2026-12-04T03:59:48Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/New_100W_Solar_Panel_1.png?v=1785482457
   Price: $153.00 USD
 - [240W Portable Solar Panels - OUPES](https://oupes.com/products/oupes-portable-solar-panel-240w): Harness clean energy with OUPES 240W solar panels. These portable solar panels are perfect for charging your power station on the go, ideal for camping, RVs, and off-grid adventures.
-  Updated: 2026-11-26T23:15:46Z
+  Updated: 2026-12-05T00:33:05Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -40,28 +40,28 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/oupes-240w-portable-solar-panel-440873.png?v=1761806013
     Price: $2,142.00 USD
 - [OUPES B2 Multi-functional Extra Battery](https://oupes.com/products/b2-battery): Discover the OUPES B2 Multi-functional Extra Battery—portable RV power with LiFePO4 safety and smart app control. Charge anywhere, anytime with ease.
-  Updated: 2026-11-26T23:15:45Z
+  Updated: 2026-12-05T00:00:06Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/b2-multi-functional-extra-battery-for-mega-123-titan-3-power-station-322895.webp?v=1761806013
   Price: $578.00 USD
 - [OUPES Multi-functional Flashlight](https://oupes.com/products/oupes-multinational-flashlight)
-  Updated: 2026-11-26T15:52:56Z
+  Updated: 2026-11-28T14:58:26Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/oupes-multi-functional-flashlight-416069.png?v=1761806013
   Price: $39.00 USD
 - [OUPES 4ft Charging Cable Adapter (Made for Mega Series Power Station)](https://oupes.com/products/oupes-4ft-charging-cable-adapter): A specific charging cable for Mega/Titan series power stations.
-  Updated: 2026-11-26T20:55:15Z
+  Updated: 2026-12-04T21:06:13Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/oupes-4ft-charging-cable-adapter-958823.png?v=1761806018
   Price: $19.00 USD
 - [B2/B5 Battery connection cable](https://oupes.com/products/b2-b5-battery-connection-cable): Not for G5 Battery Used to connect B2 or B5 batteries to the Mega/Titan series power station.
-  Updated: 2026-11-22T02:27:06Z
+  Updated: 2026-12-04T04:05:06Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -79,7 +79,7 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/b2b5-battery-connection-cable-313967.jpg?v=1761806017
     Price: $139.00 USD
 - [OUPES T-Shirt | White XL](https://oupes.com/products/oupes-t-shirt-white)
-  Updated: 2026-11-09T13:35:36Z
+  Updated: 2026-11-27T09:27:35Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -93,7 +93,7 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Black_T_shirt_1.png?v=1761806027
     Price: $29.00 USD
 - [OUPES T-Shirt | Black XL](https://oupes.com/products/oupes-t-shirt-black)
-  Updated: 2026-11-10T15:48:47Z
+  Updated: 2026-11-27T09:27:35Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -107,14 +107,14 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/White_T_shirt_1.png?v=1761806027
     Price: $29.00 USD
 - [Hand Truck Sturdy Roll Cart](https://oupes.com/products/oupes-hand-truck-sturdy-roll-cart): Designed for the Mega 1, and Mega 2 and OUPES 2400W power stations. Holding up to 60 lbs Smooth Mobility with Sturdy Wheels
-  Updated: 2026-11-20T03:39:50Z
+  Updated: 2026-11-27T19:30:06Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/hand-truck-sturdy-roll-cart-387570.jpg?v=1761806027
   Price: $89.00 USD
 - [OUPES Mega 1 Portable Power Station For Home Backup | 2000W 1024Wh](https://oupes.com/products/oupes-mega-1-home-backup-portable-power-station-2000w-1024wh): OUPES Mega 1 portable power station with 2000W output and 1024Wh capacity for home backup, RVs, and camping. Fast shipping and 30-day free returns.
-  Updated: 2026-11-26T17:13:56Z
+  Updated: 2026-12-04T17:57:49Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -144,70 +144,77 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/product-media-oupes-mega-1-portable-power-station-6.png?v=1765934582
     Price: $1,599.00 USD
 - [OUPES Mega 1 Solar Generator with 2*240W Panels](https://oupes.com/products/oupes-mega-1-480w-solar-generator-kit): OUPES Mega 1 solar generator kit with 2×240W solar panels for camping, RVs, and backup power. Fast shipping, 30-day free returns, and a 5+1 year warranty.
-  Updated: 2026-11-26T16:19:21Z
+  Updated: 2026-11-27T09:28:21Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/mega-1-2240w-solar-panel-solar-generator-kits-798466.png?v=1761806027
   Price: $999.00 USD
 - [OUPES Mega 1 Portable Solar Generator With 240W Solar Panel](https://oupes.com/products/mega-1-240w-solar-panel-solar-generator-kit): OUPES MEGA 1, Portable 2000W solar generator with 1024Wh capacity and 240W solar charging for RVs, camping, emergency backup, and off-grid living.
-  Updated: 2026-11-26T16:19:26Z
+  Updated: 2026-12-01T03:13:17Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/mega-1-240w-solar-panel-solar-generator-kit-261289.png?v=1761806031
   Price: $749.00 USD
 - [Mega 1 Solar Power Generator Kit | B2 Extra Battery + 2*240W Solar Panel](https://oupes.com/products/mega-1-b2-extra-battery-2-240w-solar-panel-solar-generator-kit): Mega 1 solar power generator kit, featuring a B2 Extra Battery and 2*240W Solar Panels, OUPES solar panel generator kit offers reliable off-grid power for outdoor activities and emergencies.
-  Updated: 2026-11-26T16:19:21Z
+  Updated: 2026-12-02T03:21:26Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/mega-1-b2-extra-battery-2240w-solar-panel-solar-generator-kit-326944.png?v=1747215260
   Price: $1,599.00 USD
 - [Mega 1 & B2 Extra Battery | Home Backup Battery](https://oupes.com/products/mega-1-b2-extra-battery-home-backup-battery): 3,072Wh Capacity | 2,000W Output LiFePO4 Battery with 3,500+ Life Cycles to 80% Expandable Up to 5.12kWh with B2*2 12 Outputs For Multiple Devices Smart HD LCD display Fastest Charging Speed: Fully charge in 36 mins 2,200W Max. Input charging speed Anderson Recharging Input Seamless UPS Backup (2,000W Max) Smart Control & Monitor in Cleanergy App
-  Updated: 2026-11-26T16:19:25Z
+  Updated: 2026-11-27T18:58:01Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/mega-1-b2-extra-battery-home-backup-battery-491704.png?v=1741944425
   Price: $1,129.00 USD
 - [OUPES 2* 240W Foldable & Portable Solar Panels](https://oupes.com/products/oupes-2-240w-portable-solar-panel): Set of 2 OUPES 240w solar panels, foldable and portable for charging power stations on the go. These durable foldable portable solar panels are ideal for camping and off-grid use.
-  Updated: 2026-11-22T03:42:31Z
+  Updated: 2026-11-27T09:27:32Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/oupes-240w-portable-solar-panel-640497.png?v=1761806013
   Price: $714.00 USD
 - [OUPES 4*240W Portable Solar Panels](https://oupes.com/products/oupes-4-240w-portable-solar-panel): Four OUPES 240W solar panels provide portable, high-efficiency charging for power stations—ideal for RV trips, camping, and off-grid power needs.
-  Updated: 2026-11-22T03:42:32Z
+  Updated: 2026-11-27T09:27:35Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/oupes-240w-portable-solar-panel-560804.png?v=1761806013
   Price: $1,428.00 USD
 - [OUPES 6*240W Solar Panel For Power Station](https://oupes.com/products/oupes-6-240w-portable-solar-panel): Six OUPES 240W solar panels deliver portable, efficient charging for power stations, making these portable solar panels ideal for camping, RVs, and off-grid living.
-  Updated: 2026-11-22T03:42:31Z
+  Updated: 2026-11-27T09:27:35Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/oupes-240w-portable-solar-panel-440873.png?v=1761806013
   Price: $2,142.00 USD
 - [Mega 1 Solar Power Generator Kit | B2 Extra Battery + 2*240W Solar Panel](https://oupes.com/products/mega-1-b2-extra-battery-240w-solar-panel-solar-generator-kit): Mega 1 solar power generator kit, featuring a B2 Extra Battery and 2*240W Solar Panels, OUPES solar panel generator kit offers reliable off-grid power for outdoor activities and emergencies.
-  Updated: 2026-11-26T16:18:41Z
+  Updated: 2026-11-27T09:28:21Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/product-media-oupes-mega-1-portable-power-station-5.png?v=1761806221
   Price: $1,399.00 USD
 - [OUPES G5 Extra Battery : Reliable Power Solution For Power Station](https://oupes.com/products/oupes-g5-extra-battery): Extend your energy capacity with the OUPES Extra Battery. The G5 Battery is a powerful Extra Battery For Power Station, offering reliable, long-lasting performance for home backup and off-grid use.
-  Updated: 2026-11-26T23:02:25Z
+  Updated: 2026-12-04T23:29:55Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/G5_Extra_Battery_-_2.png?v=1769740263
   Price: $1,190.00 USD
+- [G5 Battery Connection Cable For Guardian Series Power Station - OUPES](https://oupes.com/products/g5-battery-connection-cable): Not for B2/B5 Battery Used to connect G5 batteries to the Guardian series power station.
+  Updated: 2026-12-04T16:56:26Z
+  Vendor: OUPES
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/b2b5-battery-connection-cable-761572.jpg?v=1761806018
+  Price: $89.00 USD
 - [Mega 1 Lite Portable Power Station For Home Backup - OUPES](https://oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh): Meet the OUPES Mega 1 Lite Portable Power Station 2000W, your go-to solution for home backup and travel. Enjoy robust 1024Wh power anytime, anywhere.
-  Updated: 2026-11-26T17:52:41Z
+  Updated: 2026-12-04T19:09:36Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -215,15 +222,15 @@
   - [Mega 1 Lite (Unit Only)](https://oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh?variant=46731440881841)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_1_Lite.png?v=1783579565
-    Price: $439.00 USD
+    Price: $489.00 USD
   - [Mega 1 Lite + 100W Solar Panel](https://oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh?variant=46731440914609)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_1_Lite_100W.png?v=1783579581
-    Price: $629.00 USD
+    Price: $649.00 USD
   - [Mega 1 Lite + 100W Bifacial Solar Panel](https://oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh?variant=48245704982705)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_1_lite_New_100W.jpg?v=1795710438
-    Price: $639.00 USD
+    Price: $689.00 USD
   - [Mega 1 Lite + 240W Solar Panel](https://oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh?variant=46731440947377)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_1_Lite_240W.png?v=1783579576
@@ -233,7 +240,7 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_1_Lite_480W.png?v=1783579571
     Price: $999.00 USD
 - [OUPES Guardian 6000 V2 Portable Power Station](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
-  Updated: 2026-11-27T00:43:51Z
+  Updated: 2026-12-05T00:33:05Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -242,79 +249,79 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian6000-1.png?v=1785918394
     Price: $2,699.00 USD
-  - [Guardian 6000 V2 + 240W Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898009777)
+  - [Guardian 6000 V2 + 240W Bifacial Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48242992513201)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_480W.png?v=1785918554
-    Price: $3,519.00 USD
-  - [Guardian 6000 V2 + 240W Solar Panel*4](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898042545)
+    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_New_240W_2.jpg?v=1795712113
+    Price: $3,659.00 USD
+  - [Guardian 6000 V2 + 240W Bifacial Solar Panel*4](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48245479047345)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_960W.png?v=1785918586
+    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_New_240W_4.jpg?v=1795712114
     Price: $4,379.00 USD
   - [Guardian 6000 V2 + G5 Extra Battery](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898075313)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5.png?v=1785918620
     Price: $4,099.00 USD
-  - [Guardian 6000 V2 + G5 Extra Battery + 240W Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898108081)
+  - [Guardian 6000 V2 + G5 Extra Battery + 240W Bifacial Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48245479080113)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_B5_New_240W_2.jpg?v=1795712114
+    Price: $4,919.00 USD
+  - [Guardian 6000 V2 + G5 Extra Battery + 240W Bifacial Solar Panel*4](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48245479112881)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5_New_240W_4.jpg?v=1795712114
+    Price: $6,019.00 USD
+  - [Guardian 6000 V2 + 240W Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898009777)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_480W.png?v=1785918554
+    Price: $3,519.00 USD
+  - [Guardian 6000 V2 + 240W Solar Panel*4](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898042545)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_960W.png?v=1785918586
+    Price: $4,379.00 USD
+  - [Guardian 6000 V2 + G5 Extra Battery + 240W Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898108081)
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5_480W.png?v=1785918639
     Price: $4,919.00 USD
   - [Guardian 6000 V2 + G5 Extra Battery + 240W Solar Panel*4](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=47455898140849)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5_960W.png?v=1785918648
     Price: $5,779.00 USD
-  - [Guardian 6000 V2 + 240W Bifacial Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48242992513201)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_New_240W_2.jpg?v=1795712113
-    Price: $3,659.00 USD
-  - [Guardian 6000 V2 + 240W Bifacial Solar Panel*4](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48245479047345)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_New_240W_4.jpg?v=1795712114
-    Price: $4,379.00 USD
-  - [Guardian 6000 V2 + G5 Extra Battery + 240W Bifacial Solar Panel*2](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48245479080113)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_B5_New_240W_2.jpg?v=1795712114
-    Price: $4,919.00 USD
-  - [Guardian 6000 V2 + G5 Extra Battery + 240W Bifacial Solar Panel*4](https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station?variant=48245479112881)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5_New_240W_4.jpg?v=1795712114
-    Price: $6,019.00 USD
-- [OUPES Guardian 6000 V2 + 2*240W Solar Panel | Solar Generator Kit](https://oupes.com/products/oupes-guardian-6000-v2-2-240w-solar-panel-solar-generator-kit): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
-  Updated: 2026-11-26T18:31:05Z
+- [OUPES Guardian 6000 V2 + 2*240W Bifacial Solar Panel | Solar Generator Kit](https://oupes.com/products/oupes-guardian-6000-v2-2-240w-solar-panel-solar-generator-kit): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
+  Updated: 2026-12-04T05:50:28Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_480W.png?v=1785918554
-  Price: $3,519.00 USD
-- [OUPES Guardian 6000 V2 + 4*240W Solar Panel | Solar Generator Kit](https://oupes.com/products/oupes-guardian-6000-v2-4-240w-solar-panel-solar-generator-kit): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
-  Updated: 2026-11-26T16:46:35Z
+  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_New_240W_2.jpg?v=1795712113
+  Price: $3,659.00 USD
+- [OUPES Guardian 6000 V2 + 4*240W Bifacial Solar Panel | Solar Generator Kit](https://oupes.com/products/oupes-guardian-6000-v2-4-240w-solar-panel-solar-generator-kit): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
+  Updated: 2026-12-03T01:09:07Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_960W.png?v=1785918586
+  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_New_240W_4.jpg?v=1795712114
   Price: $4,379.00 USD
 - [OUPES Guardian 6000 V2 + G5 Extra Battery | Home Backup Battery](https://oupes.com/products/oupes-guardian-6000-v2-g5-extra-battery-home-backup-battery): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
-  Updated: 2026-11-26T14:51:42Z
+  Updated: 2026-12-03T17:36:46Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5.png?v=1785918620
   Price: $4,099.00 USD
-- [OUPES Guardian 6000 V2 + G5 Extra Battery + 4*240W Solar Panel | Solar Generator Kit](https://oupes.com/products/oupes-guardian-6000-v2-g5-extra-battery-4-240w-solar-panel-solar-generator-kit): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
-  Updated: 2026-11-26T22:19:45Z
+- [OUPES Guardian 6000 V2 + G5 Extra Battery + 4*240W Bifacial Solar Panel | Solar Generator Kit](https://oupes.com/products/oupes-guardian-6000-v2-g5-extra-battery-4-240w-solar-panel-solar-generator-kit): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
+  Updated: 2026-12-04T01:10:46Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5_960W.png?v=1785918648
-  Price: $5,779.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5_New_240W_4.jpg?v=1795712114
+  Price: $6,019.00 USD
 - [OUPES Guardian 6000 V2 + G5 Extra Battery + 2*240W Solar Panel | Solar Generator Kit](https://oupes.com/products/oupes-guardian-6000-v2-g5-extra-battery-2-240w-solar-panel-solar-generator-kit): Power your home, RV, and outdoor adventures with the OUPES Guardian 6000 V2 portable power station. Enjoy fast shipping, a 5-year warranty, and 30-day free returns.
-  Updated: 2026-11-26T18:25:15Z
+  Updated: 2026-12-04T00:17:52Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Guardian_6000_V2_G5_480W.png?v=1785918639
   Price: $4,919.00 USD
 - [OUPES Exodus 288Wh 350W Portable Power Station](https://oupes.com/products/oupes-exodus-350-portable-power-station-350w-288wh): Empower Your Adventures with the Exodus 350 Series Portable Power Station! The OUPES 350W portable power station features a 288Wh capacity and 350W output, offering lightweight, reliable, and versatile energy for all your outdoor activities.
-  Updated: 2026-11-25T13:25:32Z
+  Updated: 2026-12-04T16:30:21Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -332,7 +339,7 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Exodus_350_240W.png?v=1785918160
     Price: $719.00 USD
 - [OUPES Exodus 576Wh 700W Portable Power Station](https://oupes.com/products/oupes-exodus-700-portable-power-station-700w-576wh): Empower Your Adventures with the Exodus 700 Series Portable Power Station! The OUPES 700W portable power station features a 576Wh capacity and 700W output, offering lightweight, reliable, and versatile energy for all your outdoor activities.
-  Updated: 2026-11-26T23:11:26Z
+  Updated: 2026-12-01T23:50:13Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -350,63 +357,63 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Exodus_700_240W.png?v=1785918266
     Price: $819.00 USD
 - [OUPES Exodus 288Wh 350W Portable Power Station](https://oupes.com/products/exodus-350-100w-solar-panel-solar-generator-kits): Empower Your Adventures with the Exodus 350 Series Portable Power Station! The OUPES 350W portable power station features a 288Wh capacity and 350W output, offering lightweight, reliable, and versatile energy for all your outdoor activities.
-  Updated: 2026-11-09T16:17:26Z
+  Updated: 2026-11-27T09:27:31Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Exodus_350_100W.png?v=1785918160
   Price: $479.00 USD
 - [OUPES Exodus 288Wh 350W Portable Power Station](https://oupes.com/products/exodus-350-240w-solar-panel-solar-generator-kits): Empower Your Adventures with the Exodus 350 Series Portable Power Station! The OUPES 350W portable power station features a 288Wh capacity and 350W output, offering lightweight, reliable, and versatile energy for all your outdoor activities.
-  Updated: 2026-11-09T12:23:55Z
+  Updated: 2026-11-27T09:27:30Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Exodus_350_240W.png?v=1785918160
   Price: $719.00 USD
 - [OUPES Exodus 576Wh 700W Portable Power Station](https://oupes.com/products/exodus-700-100w-solar-panel-solar-generator-kits): Empower Your Adventures with the Exodus 700 Series Portable Power Station! The OUPES 700W portable power station features a 576Wh capacity and 700W output, offering lightweight, reliable, and versatile energy for all your outdoor activities.
-  Updated: 2026-11-09T12:49:55Z
+  Updated: 2026-11-27T09:27:31Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Exodus_700_100W.png?v=1785918266
   Price: $579.00 USD
 - [OUPES Exodus 576Wh 700W Portable Power Station](https://oupes.com/products/exodus-700-240w-solar-panel-solar-generator-kits): Empower Your Adventures with the Exodus 700 Series Portable Power Station! The OUPES 700W portable power station features a 576Wh capacity and 700W output, offering lightweight, reliable, and versatile energy for all your outdoor activities.
-  Updated: 2026-11-20T12:58:06Z
+  Updated: 2026-11-27T09:27:30Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Exodus_700_240W.png?v=1785918266
   Price: $819.00 USD
 - [OUPES UPS 1200 UPS Battery 368Wh 1200W](https://oupes.com/products/oupes-ups-1200-ups-battery-368wh-1200w): 1,200W Power, 368Wh Capacity: Reliable backup for gaming PCs, home offices, NAS systems, and essential networking equipment. True 0ms Power Protection: Online double-conversion technology delivers uninterrupted power during outages, keeping games, video calls, and critical tasks running smoothly. Online & Eco Modes: Choose Online Mode for 0ms protection of sensitive equipment, or Eco Mode for lower energy consumption with ≤10ms transfer. Long-Life LiFePO₄ Battery: Built for 3,000+ charge cycles and up to 10 years of service, delivering dependable backup for everyday work and entertainment. Pure Sine Wave, 10 Outputs: Eight AC outlets and two DC outputs deliver clean power for active-PFC PCs, servers, routers, and other essential devices. Smart Monitoring & Control: Monitor power, receive outage alerts, and manage safe computer shutdowns via the Cleanergy app and UPSilon, with OTA updates supported. Compact & Quiet Backup: Weighs just 16 lbs and operates at ≤40 dB, with one-touch alarm mute. Estimated runtime is 30 minutes at half load or 10 minutes at full load, depending on connected equipment.
-  Updated: 2026-11-26T19:06:16Z
+  Updated: 2026-12-04T19:45:46Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/UPS1200-3.jpg?v=1790125635
-  Price: $429.00 USD
+  Price: $499.00 USD
 - [OUPES UPS 1800 UPS Battery 552Wh 1800W](https://oupes.com/products/oupes-ups-1800-ups-battery-552wh-1800w): 1,800W Power, 552Wh Capacity: Reliable backup for gaming PCs, home offices, NAS systems, and essential networking equipment. True 0ms Power Protection: Online double-conversion technology delivers uninterrupted power during outages, keeping games, video calls, and critical tasks running smoothly. Online & Eco Modes: Choose Online Mode for 0ms protection of sensitive equipment, or Eco Mode for lower energy consumption with ≤10ms transfer. Long-Life LiFePO₄ Battery: Built for 3,000+ charge cycles and up to 10 years of service, delivering dependable backup for everyday work and entertainment. Pure Sine Wave, 10 Outputs: Eight AC outlets and two DC outputs deliver clean power for active-PFC PCs, servers, routers, and other essential devices. Smart Monitoring & Control: Monitor power, receive outage alerts, and manage safe computer shutdowns via the Cleanergy app and UPSilon, with OTA updates supported. Compact & Quiet Backup: Weighs just 20 lbs and operates at ≤45 dB, with one-touch alarm mute. Estimated runtime is 30 minutes at half load or 10 minutes at full load, depending on connected equipment.
-  Updated: 2026-11-26T15:55:43Z
+  Updated: 2026-12-01T08:50:45Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/UPS1200-3.jpg?v=1790125635
-  Price: $666.00 USD
+  Price: $749.00 USD
 - [OUPES 240V/120V 12AWG C19 Charging Cable (Made for Guardian Series Power Station)](https://oupes.com/products/oupes-240v-c19-charging-cable-made-for-guardian-series-power-station): Made for Guardian Series 120V & 240V Charging 12AWG, 3-Conductor Cable 6.6 ft (2 m) Length
-  Updated: 2026-11-23T18:47:03Z
+  Updated: 2026-12-02T17:47:33Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/oupes-4ft-charging-cable-adapter-958823.png?v=1761806018
   Price: $49.00 USD
 - [OUPES MC4 to Anderson Cable](https://oupes.com/products/oupes-mc4-to-anderson-cable)
-  Updated: 2026-11-25T18:22:56Z
+  Updated: 2026-12-04T18:57:56Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/MC4to.png?v=1793865092
   Price: $49.00 USD
 - [OUPES Mega 2 V2 Home Backup & Portable Power Station](https://oupes.com/products/oupes-mega-2-v2-home-backup-portable-power-station-2500w-2048wh): OUPES Mega 2  V2 Power Station with 2500W AC Inverter and 2048Wh LiFePO4 battery
-  Updated: 2026-11-27T00:55:55Z
+  Updated: 2026-12-05T00:52:16Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
@@ -440,132 +447,288 @@
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_2_V2_New_240W_2_b2.jpg?v=1795710634
     Price: $3,209.00 USD
 - [OUPES B2 Multi-functional Extra Battery](https://oupes.com/products/oupes-b2-v2-multi-functional-extra-battery): Discover the OUPES B2 Multi-functional Extra Battery—portable RV power with LiFePO4 safety and smart app control. Charge anywhere, anytime with ease.
-  Updated: 2026-11-26T23:54:01Z
+  Updated: 2026-12-02T03:02:06Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/B2V2-7.jpg?v=1794880892
   Price: $500.00 USD
 - [OUPES Mega 2 V2 Home Backup & Portable Power Station](https://oupes.com/products/mega-2-v2-240w-solar-panel-solar-generator-kit): OUPES Mega 2  V2 Power Station with 2500W AC Inverter and 2048Wh LiFePO4 battery
-  Updated: 2026-11-26T16:40:21Z
+  Updated: 2026-12-04T14:27:51Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega2V2_240W.png?v=1794880347
-  Price: $2,019.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_2_V2_New_240W.jpg?v=1795710634
+  Price: $2,079.00 USD
 - [OUPES Mega 2 V2 Home Backup & Portable Power Station](https://oupes.com/products/mega-2-v2-2-240w-solar-panel-solar-generator-kit): OUPES Mega 2  V2 Power Station with 2500W AC Inverter and 2048Wh LiFePO4 battery
-  Updated: 2026-11-26T15:25:05Z
+  Updated: 2026-12-02T08:53:07Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega2V2_240W_2.png?v=1794880347
   Price: $2,439.00 USD
 - [OUPES Mega 2 V2 Home Backup & Portable Power Station](https://oupes.com/products/mega-2-v2-b2-extra-battery-home-backup-battery): OUPES Mega 2  V2 Power Station with 2500W AC Inverter and 2048Wh LiFePO4 battery
-  Updated: 2026-11-26T15:25:05Z
+  Updated: 2026-12-04T01:31:05Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega2V2_b2.png?v=1794880347
   Price: $2,249.00 USD
 - [OUPES Mega 2 V2 Home Backup & Portable Power Station](https://oupes.com/products/mega-2-v2-b2-v2-extra-battery-2-240w-solar-panel-solar-generator-kit): OUPES Mega 2  V2 Power Station with 2500W AC Inverter and 2048Wh LiFePO4 battery
-  Updated: 2026-11-26T15:25:06Z
+  Updated: 2026-12-02T08:53:06Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega2V2_240W_2_b2.png?v=1794880347
-  Price: $3,089.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Mega_2_V2_New_240W_2_b2.jpg?v=1795710634
+  Price: $3,209.00 USD
 - [240W Bifacial Portable Solar Panels - OUPES](https://oupes.com/products/oupes-240w-bifacial-portable-solar-panel): Harness clean energy with OUPES 240W solar panels. These portable solar panels are perfect for charging your power station on the go, ideal for camping, RVs, and off-grid adventures.
-  Updated: 2026-11-26T15:52:26Z
+  Updated: 2026-12-03T14:52:38Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/240WBifacialSolarPanel-1.jpg?v=1795663476
-  - [240W Portable Solar Panel](https://oupes.com/products/oupes-240w-bifacial-portable-solar-panel?variant=48241471619249)
+  - [240W Bifacial Portable Solar Panel](https://oupes.com/products/oupes-240w-bifacial-portable-solar-panel?variant=48241471619249)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/240WBifacialSolarPanel-1.jpg?v=1795663476
     Price: $408.00 USD
-  - [240W Portable Solar Panel*2](https://oupes.com/products/oupes-240w-bifacial-portable-solar-panel?variant=48241471652017)
+  - [240W Bifacial Portable Solar Panel*2](https://oupes.com/products/oupes-240w-bifacial-portable-solar-panel?variant=48241471652017)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/240W_Bifacial_Solar_Panel_-_6_755ac2d1-0efd-403f-9689-4a353c139cea.jpg?v=1795665027
     Price: $816.00 USD
 - [100W Portable Solar Panel - OUPES](https://oupes.com/products/oupes-100w-bifacial-portable-solar-panel): Charge your devices anywhere with the OUPES 100W Portable Solar Panel. Lightweight, efficient, and foldable—this 100W Portable Solar Panel is perfect for camping, RVs, and off-grid adventures.
-  Updated: 2026-11-26T15:52:45Z
+  Updated: 2026-12-02T01:54:21Z
   Vendor: OUPES
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/100WBifacialSolarPanel-1.jpg?v=1795663132
   Price: $170.00 USD
+- [Worry-Free Purchase](https://oupes.com/products/worry-free-purchase): Worry-Free Shopping with SeelGive shoppers extra post-purchase benefits for complete peace of mind on their order. Program details vary by order.Learn more about your selected post-purchase program in the Seel widget at checkout. Complete program information will also be delivered in a confirmation email.Having issues with your order? Submit a request at the Seel Resolution Center for easy resolution.Note: This is a value-added service by Seel. Do not purchase as a standalone item.
+  Updated: 2026-12-03T20:01:35Z
+  Vendor: Seel
+  Product Type: SEEL-WFP
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0599/0137/8737/files/Worry-Free-Purchase.png?v=1796119325
+  - [1 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305840849073)
+    Availability: Available
+    Price: $0.98 USD
+  - [2 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305840881841)
+    Availability: Available
+    Price: $1.18 USD
+  - [3 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305840914609)
+    Availability: Available
+    Price: $1.28 USD
+  - [4 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305840947377)
+    Availability: Available
+    Price: $1.38 USD
+  - [5 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305840980145)
+    Availability: Available
+    Price: $1.48 USD
+  - [6 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841012913)
+    Availability: Available
+    Price: $1.58 USD
+  - [7 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841045681)
+    Availability: Available
+    Price: $1.68 USD
+  - [8 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841078449)
+    Availability: Available
+    Price: $1.78 USD
+  - [9 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841111217)
+    Availability: Available
+    Price: $1.88 USD
+  - [10 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841143985)
+    Availability: Available
+    Price: $1.98 USD
+  - [11 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841176753)
+    Availability: Available
+    Price: $2.09 USD
+  - [12 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841209521)
+    Availability: Available
+    Price: $2.49 USD
+  - [13 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841242289)
+    Availability: Available
+    Price: $2.89 USD
+  - [14 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841275057)
+    Availability: Available
+    Price: $3.29 USD
+  - [15 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841307825)
+    Availability: Available
+    Price: $3.79 USD
+  - [16 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841340593)
+    Availability: Available
+    Price: $4.19 USD
+  - [17 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841373361)
+    Availability: Available
+    Price: $4.69 USD
+  - [18 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841406129)
+    Availability: Available
+    Price: $5.19 USD
+  - [19 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841438897)
+    Availability: Available
+    Price: $5.69 USD
+  - [20 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841471665)
+    Availability: Available
+    Price: $5.98 USD
+  - [21 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841504433)
+    Availability: Available
+    Price: $6.19 USD
+  - [22 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841537201)
+    Availability: Available
+    Price: $6.89 USD
+  - [23 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841569969)
+    Availability: Available
+    Price: $7.69 USD
+  - [24 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841602737)
+    Availability: Available
+    Price: $8.39 USD
+  - [25 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841635505)
+    Availability: Available
+    Price: $9.29 USD
+  - [26 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841668273)
+    Availability: Available
+    Price: $10.19 USD
+  - [27 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841701041)
+    Availability: Available
+    Price: $11.09 USD
+  - [28 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841733809)
+    Availability: Available
+    Price: $11.99 USD
+  - [29 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841766577)
+    Availability: Available
+    Price: $12.89 USD
+  - [30 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841799345)
+    Availability: Available
+    Price: $13.79 USD
+  - [31 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841832113)
+    Availability: Available
+    Price: $14.89 USD
+  - [32 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841864881)
+    Availability: Available
+    Price: $15.89 USD
+  - [33 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841897649)
+    Availability: Available
+    Price: $16.99 USD
+  - [34 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841930417)
+    Availability: Available
+    Price: $17.99 USD
+  - [35 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841963185)
+    Availability: Available
+    Price: $19.09 USD
+  - [36 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305841995953)
+    Availability: Available
+    Price: $20.09 USD
+  - [37 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842028721)
+    Availability: Available
+    Price: $21.29 USD
+  - [38 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842061489)
+    Availability: Available
+    Price: $22.49 USD
+  - [39 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842094257)
+    Availability: Available
+    Price: $24.19 USD
+  - [40 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842127025)
+    Availability: Available
+    Price: $25.49 USD
+  - [41 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842159793)
+    Availability: Available
+    Price: $26.89 USD
+  - [42 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842192561)
+    Availability: Available
+    Price: $28.79 USD
+  - [43 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842225329)
+    Availability: Available
+    Price: $30.79 USD
+  - [44 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842258097)
+    Availability: Available
+    Price: $32.69 USD
+  - [45 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842290865)
+    Availability: Available
+    Price: $34.69 USD
+  - [46 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842323633)
+    Availability: Available
+    Price: $36.59 USD
+  - [47 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842356401)
+    Availability: Available
+    Price: $38.69 USD
+  - [48 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842389169)
+    Availability: Available
+    Price: $40.79 USD
+  - [49 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842421937)
+    Availability: Available
+    Price: $42.89 USD
+  - [50 / This purchase is backed by Seel’s worry-free program.](https://oupes.com/products/worry-free-purchase?variant=48305842454705)
+    Availability: Available
+    Price: $44.99 USD
 
 ## Collections
 
 - [Accessories](https://oupes.com/collections/accessories): OUPES Portable Power Station Accessories are perfect for your next trip. Equip yourself with the best tools for reliable power on-demand!
-  Updated: 2026-11-26T12:10:38Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 16
 - [Mega Series](https://oupes.com/collections/mega-series): Explore OUPES Mega Series portable power stations with high output, expandable capacity and fast charging. Enjoy fast shipping, 30-day free returns and a 5+1 year warranty.
-  Updated: 2026-11-26T16:26:14Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 14
 - [OUPES Portable Power Station](https://oupes.com/collections/portable-power-station): Explore OUPES portable power stations for camping, RVs, road trips, and emergency backup. Fast shipping, 30-day free returns, and a 5+1 year warranty.
-  Updated: 2026-11-26T16:26:14Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 6
 - [OUPES Extra Battery](https://oupes.com/collections/extra-battery): The OUPES Power Station Extra Battery offers extended power capacity, ensuring longer off-grid energy supply for your devices. Perfect for enhancing your OUPES power station’s performance during outdoor activities and emergencies.
-  Updated: 2026-11-26T12:10:38Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 3
 - [Accessories for Mega Series](https://oupes.com/collections/accessories-for-mega-series): Explore accessories for OUPES Mega power station, including expansion batteries, solar panels, and essential add-ons for reliable backup power.
-  Updated: 2026-11-26T12:10:38Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 4
 - [All](https://oupes.com/collections/all): Discover OUPES power stations, solar kits, and accessories built for reliable, portable energy. Perfect for home backup, outdoor adventures, and off-grid living .
-  Updated: 2026-11-26T16:26:14Z
-  Total Products: 117
+  Updated: 2026-12-04T12:14:58Z
+  Total Products: 118
 - [Google ads use](https://oupes.com/collections/google-ads-use)
-  Updated: 2026-11-26T16:26:14Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 52
 - [Home Backup Power](https://oupes.com/collections/home-backup): Discover reliable home backup power solutions from OUPES. Keep essential appliances running during outages with clean battery backup, fast US shipping, local repair support, and a 30-Day Price Match.
-  Updated: 2026-11-26T16:18:42Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 3
 - [Solar Generators](https://oupes.com/collections/solar-generators): Reliable portable solar generators for emergencies, RVs, and outdoor adventures. Includes fast shipping, 5x24H customer support, and 30-day price match.
-  Updated: 2026-11-26T16:18:43Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 16
 - [Titan Series](https://oupes.com/collections/titan-series): Oupes Titan solar generator: Your ultimate portable power station for outdoor adventures. Explore OUPES power station for reliable energy on the go!
   Updated: 2026-11-26T15:36:24Z
   Total Products: 2
 - [Exodus Series](https://oupes.com/collections/exodus-series): OUPES Exodus portable power stations deliver reliable energy for RVs, outdoor camping, and outages with premium customer support and fast U.S. shipping.
-  Updated: 2026-11-26T15:47:20Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 21
 - [Solar Panel](https://oupes.com/collections/solar-panel): Power your adventures with OUPES Portable Solar Panels—lightweight, high-efficiency solar charging for OUPES Power Stations. Ideal for camping, emergencies, and off-grid living. Enjoy eco-friendly energy, fast setup, and durable design.
-  Updated: 2026-11-26T15:52:40Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 7
 - [Hurricane Preparedness](https://oupes.com/collections/hurricane-preparedness-offers): Keep lights, refrigerators, and essentials running during hurricanes with OUPES portable backup power and fast U.S. shipping.Save up to 54% OFF!
-  Updated: 2026-11-26T16:19:22Z
-  Total Products: 7
+  Updated: 2026-12-04T12:14:58Z
+  Total Products: 40
 - [Warranty Register](https://oupes.com/collections/warranty-register)
   Updated: 2026-11-06T03:05:07Z
   Total Products: 0
 - [Portable Solar Power Station](https://oupes.com/collections/portable-solar-power-station): Reliable solar-ready backup power for emergencies and outdoor adventures. Includes fast shipping, 5x24H customer support, and 30-day price match.
-  Updated: 2026-11-26T16:18:43Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 6
 - [Guardian Series](https://oupes.com/collections/guardian-series): Explore OUPES Guardian Series portable power stations for reliable home backup power. Fast shipping, 30-day free returns, and a 5+1 year warranty.
-  Updated: 2026-11-26T15:42:10Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 9
 - [Solar Generator With Panels](https://oupes.com/collections/solar-generator-with-panels): Reliable portable solar generators for emergencies, RVs, and outdoor adventures. Includes fast shipping, 5x24H customer support, and 30-day price match.
-  Updated: 2026-11-26T16:18:43Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 11
 - [Portable Power Station With Solar Panels](https://oupes.com/collections/portable-power-station-with-solar-panels): Reliable portable solar generators for emergencies, RVs, and outdoor adventures. Includes fast shipping, 5x24H customer support, and 30-day price match.
-  Updated: 2026-11-26T16:18:43Z
-  Total Products: 13
+  Updated: 2026-12-04T12:14:58Z
+  Total Products: 14
 - [Portable Power Station For Refrigerator](https://oupes.com/collections/portable-power-station-for-refrigerator): Keep refrigerators and freezers running during power outages with OUPES portable power stations. Reliable backup power with fast shipping, free returns, and a 5+1 year warranty.
-  Updated: 2026-11-26T16:26:14Z
-  Total Products: 5
-- [Portable Power Station For Camping](https://oupes.com/collections/portable-power-station-for-camping): Power your camping trips, RV adventures, and outdoor activities with OUPES portable power stations. Quiet, solar-ready, and built for reliable off-grid energy.
-  Updated: 2026-11-26T16:26:14Z
-  Total Products: 7
-- [Portable Power Station For Gas Furnace](https://oupes.com/collections/portable-power-station-for-gas-furnace): Power your gas furnace during outages with an OUPES portable power station. Discover dependable home backup solutions with pure sine wave output, fast shipping, and a 5-year warranty.
-  Updated: 2026-11-26T16:26:14Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 4
-- [UPS series](https://oupes.com/collections/ups-series)
-  Updated: 2026-11-26T12:10:38Z
+- [Portable Power Station For Camping](https://oupes.com/collections/portable-power-station-for-camping): Power your camping trips, RV adventures, and outdoor activities with OUPES portable power stations. Quiet, solar-ready, and built for reliable off-grid energy.
+  Updated: 2026-12-04T12:14:58Z
+  Total Products: 6
+- [Portable Power Station For Gas Furnace](https://oupes.com/collections/portable-power-station-for-gas-furnace): Power your gas furnace during outages with an OUPES portable power station. Discover dependable home backup solutions with pure sine wave output, fast shipping, and a 5-year warranty.
+  Updated: 2026-12-04T12:14:58Z
+  Total Products: 4
+- [UPS series](https://oupes.com/collections/ups-series): Keep your essential devices running with OUPES UPS battery backup. Explore LiFePO4 power solutions for computers, home offices, and network equipment.
+  Updated: 2026-12-04T03:39:59Z
   Total Products: 2
 - [15% OFF Accessory ](https://oupes.com/collections/15-off-accessory-)
-  Updated: 2026-11-26T15:52:40Z
+  Updated: 2026-12-04T12:14:58Z
   Total Products: 6
 
 ## Blogs
@@ -1769,7 +1932,7 @@
     Updated: 2026-11-18T07:21:19Z
     Author: OUPESSupport
   - [How to Choose an OUPES MEGA Series Power Station: 2026 Buying Guide](https://oupes.com/blogs/blogs/oupes-how-to-choose-an-oupes-mega-series-power-station-2026-buying-guide)
-    Updated: 2026-07-23T09:53:18Z
+    Updated: 2026-11-27T03:21:03Z
     Author: OUPESSupport
   - [2026 Hurricane Season Guide: Forecast, Emergency Checklist, and Backup Power Planning](https://oupes.com/blogs/blogs/oupes-2026-hurricane-season-guide-forecast-emergency-checklist-and-backup-power-planning)
     Updated: 2026-07-27T02:33:57Z
@@ -2007,6 +2170,15 @@
   - [Thanksgiving Gift Guide: Thoughtful, Practical Gifts for Family and Friends](https://oupes.com/blogs/buying-guides/thanksgiving-gift-guide-thoughtful-practical-gifts-for-family-and-friends)
     Updated: 2026-11-23T08:28:58Z
     Author: STOREOUPES
+  - [OUPES’ New 240W Bifacial Solar Panel: Lighter to Carry, More Ways to Harness the Sunlight Around You](https://oupes.com/blogs/buying-guides/oupes-new-240w-bifacial-solar-panel-lighter-gear-more-ways-to-harness-sunlight)
+    Updated: 2026-11-27T07:32:21Z
+    Author: STOREOUPES
+  - [OUPES Cyber Monday Guide: Find the Right Power Setup for Your Needs](https://oupes.com/blogs/buying-guides/oupes-cyber-monday-guide-find-the-right-power-setup-for-your-needs)
+    Updated: 2026-12-01T02:11:19Z
+    Author: STOREOUPES
+  - [OUPES UPS 1200 vs. UPS 1800: Which UPS Is Right for You?](https://oupes.com/blogs/buying-guides/oupes-ups-1200-vs-ups-1800-which-ups-is-right-for-you)
+    Updated: 2026-12-02T02:40:35Z
+    Author: STOREOUPES
 - [Power Outages](https://oupes.com/blogs/power-outages): Prepare for power outages with practical guides on backup power, emergency planning, essential appliances, outage safety, and keeping your home powered.
   - [Hurricane Season Is Entering Its Active Phase: Prepare Your Home with the OUPES Hurricane Preparedness Event](https://oupes.com/blogs/power-outages/oupes-hurricane-season-prepare-your-home)
     Updated: 2026-07-29T01:31:52Z
@@ -2230,7 +2402,7 @@
 - [APS-Overview](https://oupes.com/pages/aps-overview): 1.1 Purpose This policy aims to enhance your after-sales service experience and standardize procedures to ensure efficient and high-quality support...
   Updated: 2025-12-18T03:45:43Z
 - [APS-Warranty Terms](https://oupes.com/pages/aps-warranty-period): 2.1 Warranty Coverage Product Category Warranty Period Guardian/Mega/Exodus Series 5 years G5/B5/B2 Extra Batteries 5 years 800W Alternator Charger...
-  Updated: 2025-12-16T02:24:36Z
+  Updated: 2026-11-30T02:52:08Z
 - [APS-Warranty Service](https://oupes.com/pages/aps-what-this-after-sales-policy-does-not-cover): 4.1 Warranty Coverage a. During the warranty period, if the product does not operate as expected, OUPES will provide warranty service and cover the...
   Updated: 2025-12-16T02:26:11Z
 - [APS-Refurbished Products Policy](https://oupes.com/pages/aps-refurbished-product-after-sales-policy): a. All refurbished products meet standard functional requirements and perform equivalently to new units. b. Refurbished products are OUPES-certifie...
@@ -2294,7 +2466,7 @@
 - [Mother's Day](https://oupes.com/pages/mothers-day)
   Updated: 2025-04-28T08:58:53Z
 - [OUPES Power Station - Warranty and Return](https://oupes.com/pages/warranty-return): 1. Overview 1.1 Purpose This policy aims to enhance your after-sales service experience and standardize procedures to ensure efficient and high-qua...
-  Updated: 2026-08-26T03:37:24Z
+  Updated: 2026-11-30T02:52:00Z
 - [FAQ Mega 1](https://oupes.com/pages/faq-mega-1)
   Updated: 2025-04-28T08:00:50Z
 - [Community](https://oupes.com/pages/community)
@@ -2375,8 +2547,6 @@
   Updated: 2026-10-30T09:16:24Z
 - [OUPES Guardian 6000 Referral Program Official Terms & Conditions](https://oupes.com/pages/oupes-guardian-6000-referral-program-official-terms-conditions): Program Overview The OUPES Guardian 6000 Referral Program (the "Program") allows eligible OUPES customers ("Referrers") to share a unique referral ...
   Updated: 2025-11-25T07:03:48Z
-- [🎉Your $299 Mega 1 Power Station is waiting.](https://oupes.com/pages/🎉reminder-set-24hflashsale-nov28): We'll email you a reminder right as our 24-hour Black Friday Flash  kicks off!
-  Updated: 2025-11-21T09:28:15Z
 - [Don't Miss Out Black Friday 48H Extended Flash ](https://oupes.com/pages/black-friday-48h-extended-flash-): We'll email you a reminder when our 48-hour Black Friday Extended Flash  kicks off!
   Updated: 2025-11-21T09:29:04Z
 - [Don't Miss Out The Final Round! Bestsellers at Flash  Prices.](https://oupes.com/pages/dont-miss-out-the-final-round-bestsellers-at-flash--prices): We'll email you a reminder when our Cyber Monday Encore  goes live!
