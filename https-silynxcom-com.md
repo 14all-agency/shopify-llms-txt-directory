@@ -9,7 +9,7 @@
 - Created At: 2026-04-06T10:15:38Z
 - Contact Email: info@silynxcom.com
 - Contact Phone: +1 571-748-7152
-- Updated At: 2026-11-28T00:40:23.372Z
+- Updated At: 2026-12-05T00:42:16.218Z
 
 ## Products
 
@@ -122,7 +122,7 @@
   - [Tan](https://silynxcom.com/products/kenwood-multi-pin-cable-adaptor?variant=43282651676775)
     Availability: Not Available
 - [L3/Harris PRC-163 19-Pin Cable Adaptor | Silynx Communications](https://silynxcom.com/products/l3-harris-prc-163-19-pin-cable-adaptor): Silynx L3/Harris PRC-163 19-pin cable adaptor for CLARUS. Available with or without EUD. Black and Tan versions available.
-  Updated: 2026-08-12T19:55:22Z
+  Updated: 2026-11-30T21:43:44Z
   Vendor: Silynx
   Product Type: Cable Adaptors
   Availability: Not Available
@@ -168,7 +168,7 @@
   - [Kenwood NX300 / TK5210](https://silynxcom.com/products/hazmat-chest-ptt-cable?variant=43282998427751)
     Availability: Not Available
 - [Vehicle Intercom System-5 (VIC-5) Cable Adaptor | Silynx Communications](https://silynxcom.com/products/vehicle-intercom-system-5-vic-5-cable-adaptor): Silynx VIC-5 cable adaptor connects CLARUS control box to VIC-5 vehicle intercom system. SKU: CA0326-00.
-  Updated: 2026-08-11T09:45:00Z
+  Updated: 2026-11-30T21:43:41Z
   Vendor: Silynx
   Product Type: Cable Adaptors
   Availability: Not Available
@@ -186,7 +186,7 @@
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0659/9134/4231/files/6pinarmyplug710MBITRPRC117152CableAdaptor_DSC0431.jpg?v=1780207065
 - [Silicone Earplugs (Tan) 100 Pairs S/M/L | Silynx Communications](https://silynxcom.com/products/silicone-earplugs-tan-100-pairs): Silynx silicone earplugs in Tan, 100 pairs per pack in S/M/L sizes. Compatible with Silynx in-ear headsets. SKU: AC0001-06.
-  Updated: 2026-08-11T09:44:59Z
+  Updated: 2026-12-02T18:52:49Z
   Vendor: Silynx
   Product Type: Accessories
   Availability: Not Available
@@ -222,7 +222,7 @@
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0659/9134/4231/files/MBITRBatteryDualsplitterwithradio.png?v=1779873719
 - [Silynx to Peltor/Sordin Headset Adaptor | Silynx Communications](https://silynxcom.com/products/silynx-to-peltor-sordin-headset-adaptor): Silynx to Peltor/Sordin headset adaptor with NATO wiring. Available in Tan (CA0015-N-D-03) and Black. SKU: CA0015-N-B-00.
-  Updated: 2026-08-11T09:44:58Z
+  Updated: 2026-12-02T18:52:17Z
   Vendor: Silynx
   Product Type: Accessories
   Availability: Not Available
@@ -389,7 +389,7 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0659/9134/4231/files/FortisCableTan_DSC1292.jpg?v=1781514763
 - [PROTEGO STD — In-Ear Tactical Hearing Protection NRR 31 | Silynx](https://silynxcom.com/products/protego-std): Silynx PROTEGO STD — in-ear hearing protection NRR 31 dB. Hear-Thru, in-ear voice mic, IP68 waterproof. Standard tactical in-ear sound protection headset.
-  Updated: 2026-08-11T09:44:54Z
+  Updated: 2026-11-30T21:43:51Z
   Vendor: Silynx
   Product Type: In-Ear sound protection Headsets
   Availability: Not Available
@@ -401,7 +401,7 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0659/9134/4231/files/Eartip_earbud_tan_3c8ba890-0c5c-43d2-9634-b9924db4c656.jpg?v=1778765538
 - [PROTEGO SNG — Single-Side In-Ear Tactical Headset NRR 30 | Silynx](https://silynxcom.com/products/protego-sng): Silynx PROTEGO SNG — single-sided in-ear tactical headset for snipers and spotters. NRR 30 dB hearing protection in one ear, ambient awareness in the other.
-  Updated: 2026-08-11T09:44:54Z
+  Updated: 2026-11-30T21:43:47Z
   Vendor: Silynx
   Product Type: In-Ear sound protection Headsets
   Availability: Not Available
@@ -413,7 +413,7 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0659/9134/4231/files/Eartip_earbud_tan_3c8ba890-0c5c-43d2-9634-b9924db4c656.jpg?v=1778765538
 - [PROTEGO MLD — Custom-Molded Tactical In-Ear Headset | Silynx](https://silynxcom.com/products/protego-mld): Silynx PROTEGO MLD — custom-molded in-ear tactical headset with otoplastic earplugs. The personalized PROTEGO PRO for long-duration tactical missions.
-  Updated: 2026-08-11T09:44:54Z
+  Updated: 2026-11-30T21:43:43Z
   Vendor: Silynx
   Product Type: In-Ear sound protection Headsets
   Availability: Not Available
@@ -475,7 +475,7 @@
   - [Tan](https://silynxcom.com/products/motorola-xts-mts-cable-adaptor?variant=43283565609063)
     Availability: Not Available
 - [Vehicle Intercom System (VIS) Cable Adaptor | Silynx Communications](https://silynxcom.com/products/vehicle-intercom-system-vis-cable-adaptor): Silynx VIS cable adaptor connects CLARUS to military vehicle intercom systems. PTT or open mic switch. Black and Tan. SKU: CA0008-10/11.
-  Updated: 2026-08-11T09:44:52Z
+  Updated: 2026-11-30T21:43:49Z
   Vendor: Silynx
   Product Type: Cable Adaptors
   Availability: Not Available
@@ -945,6 +945,10 @@
     Tags: investor-relations, press-release
   - [Press Release: Silynxcom Reports Over $1 Million in Orders Since September, Including Over $440,000 from Government Entities](https://silynxcom.com/blogs/press-releases/silynxcom-reports-over-1-million-in-orders-since-september-including-over-440-000-from-government-entities): Press Release: Silynxcom Reports Over $1 Million in Orders Since September, Including Over $440,000 from Government Entities
     Updated: 2026-11-24T19:51:05Z
+    Author: Silynx Communications
+    Tags: investor-relations, press-release
+  - [Press Release: Silynxcom Announces Exploration of Strategic Alternatives to Maximize Shareholder Value](https://silynxcom.com/blogs/press-releases/silynxcom-announces-exploration-of-strategic-alternatives-to-maximize-shareholder-value): Press Release: Silynxcom Announces Exploration of Strategic Alternatives to Maximize Shareholder Value
+    Updated: 2026-12-02T00:53:14Z
     Author: Silynx Communications
     Tags: investor-relations, press-release
 
