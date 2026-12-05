@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2020-09-26T19:01:05Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-28T00:17:38.867Z
+- Updated At: 2026-12-05T00:20:30.127Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/HM-LEG-KICK-POP-SOCKET.png?v=1734383651
   Price: $5.00 USD
 - [Absolutely Not Slides](https://shop.heatherontour.com/products/absolutely-not-slides): Absolutely Not rubber slides, slip on style with cheetah sole and black print on top of foot. Size Guide: Size Women's US Size Euro Size S 5/6 36 M 7/8 38 L 9/10 40 XL 11/12 42 2X 12/13 44
-  Updated: 2026-11-12T20:34:22Z
+  Updated: 2026-12-01T03:18:16Z
   Vendor: Heather McMahan
   Product Type: Accessory
   Availability: Available
@@ -39,7 +39,7 @@
     Availability: Available
     Price: $20.00 USD
 - [Arrivederci Crewneck](https://shop.heatherontour.com/products/arrivederci-crewneck): Arrivederci Crewneck in blue with front print. 100% Cotton
-  Updated: 2026-11-25T04:43:55Z
+  Updated: 2026-12-01T23:36:26Z
   Vendor: Heather McMahan
   Product Type: Sweatshirt
   Availability: Available
@@ -63,7 +63,7 @@
     Availability: Not Available
     Price: $50.00 USD
 - [Absolutely Not Trucker Hat](https://shop.heatherontour.com/products/absolutely-not-trucker-hat): Absolutely Not Trucker Hat in camo with pink print. Adjustable sizing with snapback closure
-  Updated: 2026-11-17T21:00:56Z
+  Updated: 2026-12-02T22:13:14Z
   Vendor: Heather McMahan
   Product Type: Accessory
   Availability: Available
@@ -94,7 +94,7 @@
     Availability: Available
     Price: $70.00 USD
 - [Bamboozled Tour Tee](https://shop.heatherontour.com/products/bamboozled-tour-tee): Bamboozled Tour Tee in black with front and back print. 100% Cotton Unisex
-  Updated: 2026-11-12T20:34:22Z
+  Updated: 2026-12-02T20:19:05Z
   Vendor: Heather McMahan
   Product Type: T-Shirt
   Availability: Available
@@ -112,7 +112,7 @@
     Availability: Not Available
     Price: $29.00 USD
   - [2XL](https://shop.heatherontour.com/products/bamboozled-tour-tee?variant=46494746902757)
-    Availability: Available
+    Availability: Not Available
     Price: $29.00 USD
   - [3XL](https://shop.heatherontour.com/products/bamboozled-tour-tee?variant=49123404972261)
     Availability: Available
@@ -180,14 +180,14 @@
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/Heather-Tote.png?v=1772040694
   Price: $25.00 USD
 - [Captains Trucker Hat](https://shop.heatherontour.com/products/captains-trucker-hat): Take the cruise home with you in this Captains Trucker Hat! This classic black style goes with any outfit and the gold embellishments elevate your style.
-  Updated: 2026-11-25T16:26:58Z
+  Updated: 2026-12-01T01:49:16Z
   Vendor: Heather McMahan
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/CAPTAINSHAT.png?v=1743538112
   Price: $40.00 USD
 - [Absolutely Not Mask](https://shop.heatherontour.com/products/absolutely-not-eye-mask): Take the cruise home with you in this Captains Trucker Hat! This classic black style goes with any outfit and the gold embellishments elevate your style.
-  Updated: 2026-11-25T16:27:08Z
+  Updated: 2026-12-05T00:20:25Z
   Vendor: Heather McMahan
   Product Type: Accessory
   Availability: Available
@@ -242,7 +242,7 @@
     Availability: Available
     Price: $29.00 USD
 - [Tiramisu B!tch Bracelet](https://shop.heatherontour.com/products/tiramisu-bitch-bracelet): In collaboration with Tiny Words Project Tiramisu Bitch design S/M Fits up to 6.25’’ wrist comfortably M/L Fits up to 7’’ wrist comfortably
-  Updated: 2026-11-24T16:17:08Z
+  Updated: 2026-12-01T23:50:02Z
   Vendor: Heather McMahan
   Product Type: Bracelet
   Availability: Available
@@ -254,14 +254,14 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Rise & Relax Trucker Hat](https://shop.heatherontour.com/products/rise-relax-trucker-hat): Take the cruise home with you in this Captains Trucker Hat! This classic black style goes with any outfit and the gold embellishments elevate your style.
-  Updated: 2026-11-12T20:34:20Z
+  Updated: 2026-12-02T04:09:30Z
   Vendor: Heather McMahan
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/HMHAT_6d6d5cda-0222-4cca-9801-4ca836071f33.png?v=1747171512
   Price: $25.00 USD
 - [Tiramisu Bitch Pocket Tee](https://shop.heatherontour.com/products/tiramisu-bitch-blue-tee): Tiramisu Bitch! IYKYK Garment-dyed for soft, lived-in feel Relaxed fit on a chambray comfort colors pocket tee 100% cotton Unisex
-  Updated: 2026-11-24T22:28:41Z
+  Updated: 2026-12-01T05:23:45Z
   Vendor: Heather McMahan
   Product Type: T-Shirt
   Availability: Available
@@ -285,13 +285,13 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Ciao Bella Sage Sweatpants](https://shop.heatherontour.com/products/ciao-bella-sweatpants): Ciao Bella Baby Garment-washed for softness and unique sage color Classic, slim fit sweatpant. Size up for a looser look. Monochrome Ciao Bella screen print on the front Cotton/Poly fabric blend Size Inseam Waist Laid Flat S 29 3/4 26-27 M 29 3/4 28-29 L 30 1/4 30-31 XL 30 1/4 32-33 2XL 31 34-35
-  Updated: 2026-11-24T21:13:57Z
+  Updated: 2026-11-28T19:47:56Z
   Vendor: Heather McMahan
   Product Type: Sweatpant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/CiaoBellaSweatpants.png?v=1751470679
   - [S](https://shop.heatherontour.com/products/ciao-bella-sweatpants?variant=46952348975333)
-    Availability: Available
+    Availability: Not Available
     Price: $50.00 USD
   - [M](https://shop.heatherontour.com/products/ciao-bella-sweatpants?variant=46952349008101)
     Availability: Not Available
@@ -341,7 +341,7 @@
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/HeatherMcMahanKeychain_447a40a9-45cc-4d2d-bd49-f9e7fbd19dc4.png?v=1754505322
   Price: $5.00 USD
 - [Absolutely Not Crewneck](https://shop.heatherontour.com/products/absolutely-not-crewneck): Unisex crewneck in light grey with martini graphic Absolutely Not graphic with martini glasses on the front 50/50 cotton/polyester
-  Updated: 2026-11-26T13:29:26Z
+  Updated: 2026-12-03T21:14:46Z
   Vendor: Heather McMahan
   Product Type: Sweatshirt
   Availability: Available
@@ -365,14 +365,14 @@
     Availability: Not Available
     Price: $55.00 USD
 - [Hotline Hat](https://shop.heatherontour.com/products/hotline-hat): Trucker Hat in maroon Absolutely Not production's number embroidered on the front Heather McMahan embroidered on the back Adjustable sizing with snapback closure
-  Updated: 2026-11-26T14:09:45Z
+  Updated: 2026-12-02T23:16:58Z
   Vendor: Heather McMahan
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/Hotline-Hat.png?v=1762294777
   Price: $40.00 USD
 - [Gift Tag Sticker Sheets](https://shop.heatherontour.com/products/gift-tag-sticker-sheets): Set of 2 sticker pages 8x10" sheets
-  Updated: 2026-11-25T08:26:46Z
+  Updated: 2026-12-02T21:24:34Z
   Vendor: Heather McMahan
   Product Type: Stickers
   Availability: Available
@@ -392,7 +392,7 @@ Adjustable closure
   Image: https://cdn.shopify.com/s/files/1/0489/9861/3148/files/Mockup_0012_HRMM-BALCP8-167357-2-13-R.png?v=1778768894
   Price: $40.00 USD
 - [A Special Night Tee](https://shop.heatherontour.com/products/a-special-night-tee): I had a special night with Heather McMahan Tee from the taping of Heather's special in Knoxville, Tn Garment-dyed for soft, lived-in feel Relaxed fit on a watermelon comfort colors pocket tee 100% cotton Unisex
-  Updated: 2026-11-27T14:39:59Z
+  Updated: 2026-12-01T23:43:43Z
   Vendor: Heather McMahan
   Product Type: T-Shirt
   Availability: Available
@@ -419,55 +419,55 @@ Adjustable closure
 ## Collections
 
 - [Shop All](https://shop.heatherontour.com/collections/shop-all)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T22:48:31Z
   Total Products: 72
 - [Apparel](https://shop.heatherontour.com/collections/apparel)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T22:48:31Z
   Total Products: 29
 - [Accessories](https://shop.heatherontour.com/collections/accessories)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 31
 - [Classics Collection](https://shop.heatherontour.com/collections/classics)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 21
 - [](https://shop.heatherontour.com/collections/shop-)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 25
 - [Bamboozled Tour Collection](https://shop.heatherontour.com/collections/bamboozled-tour-collection)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 16
 - [EasyGift All Products](https://shop.heatherontour.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T22:48:31Z
   Total Products: 72
 - [Mother's Day ](https://shop.heatherontour.com/collections/mothers-day-)
-  Updated: 2026-11-25T12:08:14Z
+  Updated: 2026-12-02T12:08:59Z
   Total Products: 16
 - [Under $10](https://shop.heatherontour.com/collections/under-10)
   Updated: 2026-11-27T12:08:16Z
   Total Products: 12
 - [Absolutely Knot Cruise](https://shop.heatherontour.com/collections/absolutely-knot-cruise)
-  Updated: 2026-11-26T12:08:26Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 9
 - [Summer Abroad Collection](https://shop.heatherontour.com/collections/summer-abroad)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T22:48:31Z
   Total Products: 13
 - [New Arrivals](https://shop.heatherontour.com/collections/new-arrivals)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 12
 - [Bracelets](https://shop.heatherontour.com/collections/bracelets)
   Updated: 2026-11-25T12:08:14Z
   Total Products: 4
 - [New Merch Sleigh](https://shop.heatherontour.com/collections/holiday)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 3
 - [Black Friday ](https://shop.heatherontour.com/collections/all-but-5-bin)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T22:48:31Z
   Total Products: 28
 - [$5 bin](https://shop.heatherontour.com/collections/5-bin)
-  Updated: 2026-11-25T12:08:14Z
+  Updated: 2026-12-02T12:08:59Z
   Total Products: 14
 - [Gifts Under $30](https://shop.heatherontour.com/collections/gifts)
-  Updated: 2026-11-27T12:08:16Z
+  Updated: 2026-12-03T12:09:06Z
   Total Products: 41
 
 ## Store Pages
