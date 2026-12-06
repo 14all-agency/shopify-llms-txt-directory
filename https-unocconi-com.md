@@ -9,7 +9,7 @@
 - Created At: 2023-02-25T10:04:29Z
 - Contact Email: valentin.nittbaur@unocconi.com
 - Address: Römersteinweg 21, 70794 Filderstadt
-- Updated At: 2026-11-29T00:59:00.162Z
+- Updated At: 2026-12-06T01:00:36.521Z
 
 ## Products
 
@@ -239,41 +239,41 @@
   - [140 cm / Montageset & Reinigungszubehör](https://unocconi.com/products/duschplatte-pure?variant=53909184020808)
     Availability: Available
     Price: 349,00 € EUR
-- [Duschplatte mit Wärmetauscher: Pure & Original im Vergleich](https://unocconi.com/products/duschplatte-uebersicht): Duschplatte mit Wärmetauscher im Vergleich: Original mit Bambus oder Pure aus Edelstahl. Bis zu 38 % Wirkungsgrad beim Duschen, ab 349 €, ohne Handwerker.
-  Updated: 2026-11-15T09:32:50Z
+- [Duschplatte mit Wärmetauscher: Pure & Original](https://unocconi.com/products/duschplatte-uebersicht): Duschplatte mit Wärmetauscher: 37,6 % der Wärme aus dem Duschwasser zurückgewinnen. Pure für 349 €, Original mit Bambus für 499 €. Selbst eingebaut.
+  Updated: 2026-12-05T20:15:49Z
   Vendor: Unocconi
   Product Type: Duschplatte mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Orginal.png?v=1787759236
-  - [110 cm / Montageset & Reinigungszubehör / nachwachsender Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967550280)
+  - [110 cm / Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967550280)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Orginal.png?v=1787759236
     Price: 499,00 € EUR
-  - [110 cm / Montageset & Reinigungszubehör / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393149256)
+  - [110 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393149256)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
     Price: 349,00 € EUR
-  - [120 cm / Montageset & Reinigungszubehör / nachwachsender Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967583048)
+  - [120 cm / Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967583048)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Orginal.png?v=1787759236
     Price: 499,00 € EUR
-  - [120 cm / Montageset & Reinigungszubehör / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393182024)
+  - [120 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393182024)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
     Price: 349,00 € EUR
-  - [130 cm / Montageset & Reinigungszubehör / nachwachsender Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967615816)
+  - [130 cm / Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967615816)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Orginal.png?v=1787759236
     Price: 499,00 € EUR
-  - [130 cm / Montageset & Reinigungszubehör / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393214792)
+  - [130 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393214792)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
     Price: 349,00 € EUR
-  - [140 cm / Montageset & Reinigungszubehör / nachwachsender Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967648584)
+  - [140 cm / Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967648584)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Orginal.png?v=1787759236
     Price: 499,00 € EUR
-  - [140 cm / Montageset & Reinigungszubehör / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393247560)
+  - [140 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393247560)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
     Price: 349,00 € EUR
@@ -286,8 +286,8 @@
 - [Duschrohre mit Wärmetauscher](https://unocconi.com/collections/shop-fallrohr-mit-warmetauscher): Duschrohre mit Wärmetauscher im Unocconi Shop: Counter Flow 170 cm, 210 cm und 210 cm HF mit 53–69 % Wärmerückgewinnung beim Duschen. 10 Jahre Garantie.
   Updated: 2026-11-26T12:17:14Z
   Total Products: 3
-- [Alle Produkte](https://unocconi.com/collections/shop): Alle Produkte zur Wärmerückgewinnung beim Duschen: Duschrinnen, Duschrohre und Duschplatten mit Wärmetauscher. Bis zu 69 % Wirkungsgrad, bis 10 J. Garantie.
-  Updated: 2026-11-26T12:17:14Z
+- [Alle Produkte](https://unocconi.com/collections/shop): Duschplatten ab 349 €, Duschrohre und Duschrinnen mit Wärmetauscher kaufen. Bis 69 % Wirkungsgrad, bis 10 Jahre Garantie, Versand nach DE und AT.
+  Updated: 2026-11-29T21:50:02Z
   Total Products: 11
 - [Duschrinne 5-Rohr mit Wärmetauscher](https://unocconi.com/collections/duschrinne-joulia-5-rohr): Duschrinne 5-Rohr mit integriertem Wärmetauscher: 49 % Wärmerückgewinnung beim Duschen bei 120 mm Einbautiefe. DVGW-zertifiziert, 5 Jahre Garantie, 20 % Bonus.
   Updated: 2026-11-14T21:33:08Z
@@ -392,21 +392,21 @@
 ## Store Pages
 
 - [Impressum – Unocconi GmbH | Filderstadt](https://unocconi.com/pages/impressum-unocconi-gmbh): 1. Angaben gemäß § 5 DDGUnocconi GmbHRömersteinweg 2170794 FilderstadtDeutschlandVertretungsberechtigter Geschäftsführer:Steffen Nittbaur2. Kontakt...
-  Updated: 2026-11-28T18:00:14Z
+  Updated: 2026-11-30T23:05:07Z
 - [Datenschutzerklärung (DSGVO) | Unocconi GmbH](https://unocconi.com/pages/datenschutz): 1. Allgemeine Hinweise und Grundsätze der DatenverarbeitungWir freuen uns, dass Sie unsere Website besuchen. Der Schutz Ihrer Privatsphäre und der ...
-  Updated: 2026-11-28T18:00:14Z
-- [Versandbedingungen – Versandkosten & Lieferzeiten | Unocconi](https://unocconi.com/pages/versandbedingungen-unocconi-gmbh): Wir bieten Ihnen einen zuverlässigen und versicherten Versandservice mit DHL für Ihre Bestellungen an. Unsere Produkte werden sorgfältig verpackt u...
-  Updated: 2026-11-28T18:00:14Z
-- [Kontakt & Beratung – Wärmerückgewinnung beim Duschen | Unocconi](https://unocconi.com/pages/kontakt-unocconi-gmbh): 
-  Updated: 2026-11-28T18:09:54Z
+  Updated: 2026-11-30T23:25:19Z
+- [Versandbedingungen & Lieferzeiten | Unocconi GmbH](https://unocconi.com/pages/versandbedingungen-unocconi-gmbh): Wir bieten Ihnen einen zuverlässigen und versicherten Versandservice mit DHL für Ihre Bestellungen an. Unsere Produkte werden sorgfältig verpackt u...
+  Updated: 2026-12-02T12:02:33Z
+- [Kontakt & Beratung | Unocconi GmbH, Filderstadt](https://unocconi.com/pages/kontakt-unocconi-gmbh): 
+  Updated: 2026-12-01T00:10:02Z
 - [Duschrinne Wärmetauscher: Zertifikate & Downloads | Unocconi](https://unocconi.com/pages/zertifikate-und-downloads-duschrinnen-mit-integriertem-waermetauscher): 
   Updated: 2026-11-28T18:00:14Z
 - [Duschrinne mit Wärmetauscher: Montage & Reinigung | Unocconi](https://unocconi.com/pages/reinigung-und-montage-duschrinnen-mit-waermetauscher): 
   Updated: 2026-11-28T18:00:14Z
 - [FAQ Wärmerückgewinnung beim Duschen: 35 Antworten | Unocconi](https://unocconi.com/pages/fragen-und-antworten): 
   Updated: 2026-11-28T18:00:14Z
-- [Presse-Kit: Pressemitteilungen, Bilder & Logos | Unocconi](https://unocconi.com/pages/presse-kit-unocconi-gmbh): 
-  Updated: 2026-11-28T18:00:14Z
+- [Presse-Kit: Pressemitteilungen & Pressebilder | Unocconi GmbH](https://unocconi.com/pages/presse-kit-unocconi-gmbh): 
+  Updated: 2026-12-01T00:38:03Z
 - [Presseartikel über Unocconi: 26 Medienberichte | Unocconi](https://unocconi.com/pages/presseartikel-unocconi-gmbh): 
   Updated: 2026-11-28T18:00:14Z
 - [Joulia Inline 3-Rohr Duschrinne mit Wärmetauscher | Unocconi](https://unocconi.com/pages/joulia-inline-3-rohr-duschrinne-mit-integriertem-waermetauscher): 
@@ -424,9 +424,9 @@
 - [Über uns: Unocconi GmbH aus Filderstadt | Unocconi](https://unocconi.com/pages/ueber-uns-unocconi-gmbh): 
   Updated: 2026-11-28T18:00:14Z
 - [AGB & Widerrufsrecht | Unocconi GmbH](https://unocconi.com/pages/agb): §1 Allgemeines, Geltungsbereich1.1. Diese Allgemeinen Geschäftsbedingungen (AGB) der Firma Unocconi GmbH, Römersteinweg 21, 70794 Filderstadt (Verk...
-  Updated: 2026-11-28T18:00:14Z
-- [Duschrohre mit Wärmetauscher: bis 69 % Wärme zurück | Unocconi](https://unocconi.com/pages/duschrohr-ubersicht): 
-  Updated: 2026-11-28T18:00:14Z
+  Updated: 2026-11-30T23:32:01Z
+- [Duschrohr mit Wärmetauscher: Modelle und Preise | Unocconi](https://unocconi.com/pages/duschrohr-ubersicht): 
+  Updated: 2026-12-05T23:49:25Z
 - [Duschrohr mit Wärmetauscher 170 cm | 63 % | Unocconi](https://unocconi.com/pages/duschrohr-waermetauscher-170cm): 
   Updated: 2026-11-28T18:00:14Z
 - [Duschrohr mit Wärmetauscher 210 cm | 69 % | Unocconi](https://unocconi.com/pages/duschrohr-waermetauscher-210cm): 
@@ -438,11 +438,11 @@
 - [Zertifikate & Downloads Duschrohre | Unocconi](https://unocconi.com/pages/fallrohr-waermetauscher-zertifikate-downloads): 
   Updated: 2026-11-28T18:00:14Z
 - [Duschrinnen mit Wärmetauscher: Schweizer Technik | Unocconi](https://unocconi.com/pages/duschrinne-ubersicht): 
-  Updated: 2026-11-28T18:00:14Z
+  Updated: 2026-12-02T23:45:24Z
 - [Unocconi Magazin: Ratgeber Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/unocconi-blog): 
   Updated: 2026-11-27T22:14:41Z
-- [Unocconi Partner in Ihrer Nähe finden](https://unocconi.com/pages/unocconi-partner): Loading store locator from Stockist store locator...
-  Updated: 2026-10-27T21:13:54Z
+- [Unocconi Partner: Fachbetrieb finden oder Partner werden](https://unocconi.com/pages/unocconi-partner): Loading store locator from Stockist store locator...
+  Updated: 2026-11-30T22:34:36Z
 - [Wir finden Ihren Unocconi Partner](https://unocconi.com/pages/unocconi-partner-finden): 
   Updated: 2026-10-27T21:13:54Z
 - [Kooperationspartner werden – Unocconi](https://unocconi.com/pages/kooperationspartner-werden): 
@@ -500,7 +500,7 @@
 - [Energieberatung Göhl: Partner für Wärmerückgewinnung](https://unocconi.com/pages/partner-energieberatung-goehl): 
   Updated: 2026-11-28T18:00:14Z
 - [Ausschreibungstexte Duschrinne & Duschrohr | Unocconi](https://unocconi.com/pages/ausschreibungs-texte): 
-  Updated: 2026-11-28T18:00:14Z
+  Updated: 2026-11-29T22:14:43Z
 - [Traschütz Klingenmünster: Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-traschuetz): 
   Updated: 2026-11-28T18:00:14Z
 - [Referenzen: Wärmerückgewinnung beim Duschen in der Praxis](https://unocconi.com/pages/referenzen): 
@@ -523,6 +523,10 @@
   Updated: 2026-10-27T21:15:30Z
 - [MEF MyEnergy.Farm – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-mef-myenergy-farm-gmbh): 
   Updated: 2026-10-27T21:15:30Z
+- [DevaEnergia Ludwigswinkel – Energieberater & Architekt](https://unocconi.com/pages/partner-devaenergia): 
+  Updated: 2026-11-29T20:58:15Z
+- [DevaEnergia](https://unocconi.com/pages/devaenergia)
+  Updated: 2026-11-30T11:57:21Z
 
 ## Policies
 
