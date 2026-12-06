@@ -83,33 +83,33 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-08-30T20:50:56Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-29T01:34:40.539Z
+- Updated At: 2026-12-06T01:37:48.330Z
 
 ## Products
 
 - [Aren't You Embarrassed? - Signed DVD](https://store.sebastianlive.com/products/arent-you-embarrased-dvd): Sebastian's 2014 live comedy special on DVD in a hard cover case. Hand-signed by Sebastian Maniscalco!
-  Updated: 2026-10-05T13:03:05Z
+  Updated: 2026-11-29T23:24:21Z
   Vendor: Sebastian Maniscalco
   Product Type: DVD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4606/9282/files/SMAYEDVD.png?v=1692195989
   Price: $15.00 USD
 - [What's Wrong With People Signed DVD](https://store.sebastianlive.com/products/whats-wrong-with-people-cd): Sebastian's 2012 live comedy special on DVD.
-  Updated: 2026-11-27T16:40:47Z
+  Updated: 2026-11-29T23:24:26Z
   Vendor: Sebastian Maniscalco
   Product Type: DVD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4606/9282/files/SMWWWPDVD_735860e3-4435-49af-81e4-cea6d6ce9837.png?v=1692196592
   Price: $12.00 USD
 - [Why Would You Do That? Signed DVD](https://store.sebastianlive.com/products/why-would-you-do-that-dvd): Sebastian's 2016 live comedy special on DVD.
-  Updated: 2026-11-01T01:00:42Z
+  Updated: 2026-11-29T23:24:26Z
   Vendor: Sebastian Maniscalco
   Product Type: DVD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4606/9282/files/SMWWYDTDVDflat.png?v=1692196295
   Price: $12.00 USD
 - [It Ain't Right Tour Hoodie](https://store.sebastianlive.com/products/it-aint-right-tour-hoodie): 100% cotton face exterior made from a 60/40 cotton/polyester blend, heavyweight hoodie in black Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 M 29 22 35 L 30 24 36 XL 31 26 37 2XL 32 27 38 3XL 33 28 39
-  Updated: 2026-10-08T21:30:19Z
+  Updated: 2026-12-02T18:12:40Z
   Vendor: Sebastian Maniscalco
   Product Type: Hoodie
   Availability: Available
@@ -133,7 +133,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $45.00 USD
 - [Sicilian Tee](https://store.sebastianlive.com/products/sicilian-tee): 100% ringspun USA cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-10-27T15:09:47Z
+  Updated: 2026-12-02T18:51:16Z
   Vendor: Sebastian Maniscalco
   Product Type: T-Shirt
   Availability: Available
@@ -205,7 +205,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $60.00 USD
 - [Italian Basketball Tee](https://store.sebastianlive.com/products/italian-basketball-tee): Who says Italians can't play basketball?? 100% combed ringspun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-01T16:56:45Z
+  Updated: 2026-12-03T22:37:19Z
   Vendor: Sebastian Maniscalco
   Product Type: T-Shirt
   Availability: Available
@@ -253,7 +253,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $15.00 USD
 - [Full House Tee](https://store.sebastianlive.com/products/full-house-tee): Now that's a good hand 100% combed ringspun cotton t-shirt in heavy metal grey Size Chart Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-10-08T21:30:03Z
+  Updated: 2026-12-03T22:37:21Z
   Vendor: Sebastian Maniscalco
   Product Type: T-Shirt
   Availability: Available
@@ -274,7 +274,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [High Roller Tee](https://store.sebastianlive.com/products/high-roller-tee): Up the ante 100% combed ringspun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-19T04:05:57Z
+  Updated: 2026-12-03T22:37:23Z
   Vendor: Sebastian Maniscalco
   Product Type: T-Shirt
   Availability: Available
@@ -302,7 +302,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0586/4606/9282/files/SMAC_0001_165829_1_304460_d.png?v=1758128253
   Price: $5.00 USD
 - [Club Cefalù Tee](https://store.sebastianlive.com/products/club-cefalu-tee): 100% combed ringspun cotton t-shirt in bone Size Chart Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-10-08T21:30:02Z
+  Updated: 2026-12-03T16:52:36Z
   Vendor: Sebastian Maniscalco
   Product Type: T-Shirt
   Availability: Available
@@ -365,7 +365,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $75.00 USD
 - [Wake Up! Mug](https://store.sebastianlive.com/products/wake-up-mug): 12oz ceramic mug in ivory
-  Updated: 2026-11-21T16:04:34Z
+  Updated: 2026-12-02T18:51:16Z
   Vendor: Sebastian Maniscalco
   Product Type: Mug
   Availability: Available
@@ -378,13 +378,13 @@ your agent can transact everywhere.
   Updated: 2026-04-14T21:02:30Z
   Total Products: 0
 - [All Products](https://store.sebastianlive.com/collections/all-products)
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 81
 - [Apparel](https://store.sebastianlive.com/collections/apparel)
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 48
 - [Accessories](https://store.sebastianlive.com/collections/accessories)
-  Updated: 2026-11-22T12:07:11Z
+  Updated: 2026-12-01T12:12:55Z
   Total Products: 27
 - [Outerwear](https://store.sebastianlive.com/collections/outerwear)
   Updated: 2026-06-12T14:40:26Z
@@ -396,7 +396,7 @@ your agent can transact everywhere.
   Updated: 2026-06-12T14:46:18Z
   Total Products: 23
 - [Media](https://store.sebastianlive.com/collections/media)
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-11-30T12:09:21Z
   Total Products: 6
 - [Nobody Does This Merchandise](https://store.sebastianlive.com/collections/nobody-does-this)
   Updated: 2026-06-12T14:40:25Z
@@ -411,7 +411,7 @@ your agent can transact everywhere.
   Updated: 2026-06-12T14:40:27Z
   Total Products: 2
 - [Full House](https://store.sebastianlive.com/collections/atlantic-city)
-  Updated: 2026-11-19T12:07:50Z
+  Updated: 2026-12-01T12:12:55Z
   Total Products: 9
 - [](https://store.sebastianlive.com/collections/)
   Updated: 2026-11-20T12:16:11Z
@@ -420,7 +420,7 @@ your agent can transact everywhere.
   Updated: 2026-08-17T11:08:55Z
   Total Products: 11
 - [$20](https://store.sebastianlive.com/collections/20)
-  Updated: 2026-11-22T12:07:11Z
+  Updated: 2026-12-01T12:12:55Z
   Total Products: 15
 - [$30](https://store.sebastianlive.com/collections/30)
   Updated: 2026-08-12T18:07:36Z
@@ -429,28 +429,28 @@ your agent can transact everywhere.
   Updated: 2026-11-28T12:11:23Z
   Total Products: 6
 - [$40](https://store.sebastianlive.com/collections/40)
-  Updated: 2026-11-19T12:07:50Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 7
 - [It Ain't Right Tour](https://store.sebastianlive.com/collections/it-aint-right-tour)
-  Updated: 2026-11-20T12:16:11Z
+  Updated: 2026-12-01T12:12:55Z
   Total Products: 8
 - [EasyGift All Products](https://store.sebastianlive.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 81
 - [$20.24](https://store.sebastianlive.com/collections/20-24)
   Updated: 2026-04-14T21:02:31Z
   Total Products: 0
 - [Tour Merch](https://store.sebastianlive.com/collections/tour-merch)
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 27
 - [$5](https://store.sebastianlive.com/collections/5-bin)
   Updated: 2026-08-17T11:08:55Z
   Total Products: 8
 - [Best Sellers](https://store.sebastianlive.com/collections/best-sellers)
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 81
 - [New Arrivals](https://store.sebastianlive.com/collections/new-arrivals)
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 81
 - [$20.25](https://store.sebastianlive.com/collections/20-25)
   Updated: 2026-04-14T21:02:31Z
@@ -459,7 +459,7 @@ your agent can transact everywhere.
   Updated: 2026-08-12T18:07:37Z
   Total Products: 0
 - [2026 Tour Merch](https://store.sebastianlive.com/collections/2026-tour-merch)
-  Updated: 2026-11-28T12:11:23Z
+  Updated: 2026-12-04T12:16:39Z
   Total Products: 4
 
 ## Store Pages
