@@ -6,12 +6,12 @@
 - Timezone: Europe/Bucharest
 - Created At: 2026-03-29T10:46:00Z
 - Contact Email: contact@tractariauto-bucuresti-ilfov.ro
-- Updated At: 2026-11-29T16:50:33.636Z
+- Updated At: 2026-12-06T20:52:52.508Z
 
 ## Policies
 
 - [Privacy Policy](https://www.tractari-auto-bucuresti-ilfov-nonstop.ro/policies/privacy-policy)
-  Updated: 2026-11-05T15:52:33Z
+  Updated: 2026-12-04T20:52:08Z
 
 ## Optional
 
