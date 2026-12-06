@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-05-23T17:41:50Z
 - Contact Email: info@tradeborder.com
-- Updated At: 2026-11-29T00:53:51.823Z
+- Updated At: 2026-12-06T00:58:04.261Z
 
 ## Products
 
@@ -39,7 +39,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/2014082018592.jpg?v=1779723473
   Price: $27,30 USD
 - [Tuş Beyinli 1 - Gıcıklığın Lüzumu Var (Ciltli)](https://www.booksiblings.com/products/tus-beyinli-1-gicikligin-luzumu-var-ciltli): Hey, eger sen de benim kalin kafali bir çocuk oldugumu düsünüyorsan, bu kitabi aldigin yere koy. Çünkü ben kus beyinli degil tus beyinliyim. Ara sira saçmaladigim oluyor belki. Ama aslinda çok fedakâr, güvenilir ve cana yakin biriyimdir. Buna ragmen beni her konuda destekleyecek bir arkadasim yok! Yanlis anlama hiç arkadasim yok demedim, bir arkadasim yok dedim. Acaba sen benim en iyi arkadasim olur musun? Eger kabul edersen söz sana hiç tus beyinlilik yapmam! -Ürün Adı: Tuş Beyinli 1 - Gıcıklığın Lüzumu Var (Ciltli)Ürün Kodu: 9786051624396Yazar: Yusuf AsalBasım Yılı: 2020Kapak Türü: CiltliSayfa Sayısı: 248Kağıt Cinsi: 2. HamurÇevirmen:
-  Updated: 2026-11-28T21:37:36Z
+  Updated: 2026-12-03T17:29:06Z
   Vendor: Nesil Yayınları
   Product Type: Çocuk Kitapları>7-12 Yaş
   Availability: Available
@@ -74,7 +74,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/2016000014501.jpg?v=1779723481
   Price: $11,20 USD
 - [Buzzi Zeka Oyunları 4](https://www.booksiblings.com/products/buzzi-zeka-oyunlari-4): Ürün Adı: Buzzi Zeka Oyunları 4Ürün Kodu: 9786059290364Yazar: KolektifBasım Yılı: Kapak Türü: Karton KapakSayfa Sayısı: 48Kağıt Cinsi: KuşeÇevirmen:
-  Updated: 2026-11-16T10:57:07Z
+  Updated: 2026-12-03T12:08:01Z
   Vendor: Mor Elma Yayıncılık
   Product Type: Çocuk Kitapları>Okul Öncesi
   Availability: Available
@@ -94,13 +94,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786059778886.jpg?v=1779723484
   Price: $9,80 USD
-- [Çeto (Çocuk Edebiyatı Tercüme Ofisi) Dergisi Sayı 5](https://www.booksiblings.com/products/ceto-cocuk-edebiyati-tercume-ofisi-dergisi-sayi-5): Ürün Adı: Çeto (Çocuk Edebiyatı Tercüme Ofisi) Dergisi Sayı 5Ürün Kodu: 2016000019940Yazar: KolektifBasım Yılı: 2018Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-28T05:41:36Z
-  Vendor: ÇETO Dergisi
-  Product Type: Dergi
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/2016000019940.jpg?v=1779723485
-  Price: $7,00 USD
 - [Doğa Öyküleri Serisi 10 Kitap Takım](https://www.booksiblings.com/products/doga-oykuleri-serisi-10-kitap-takim): Ürün Adı: Doğa Öyküleri Serisi 10 Kitap TakımÜrün Kodu: 2017050211216Yazar: KolektifBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
   Updated: 2026-11-01T09:06:21Z
   Vendor: Parıltı Yayınları
@@ -108,6 +101,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/2017050211216.jpg?v=1779723487
   Price: $32,40 USD
+- [Andersen Masalları - 10 Kitap Takım](https://www.booksiblings.com/products/andersen-masallari-10-kitap-takim): ANDERSEN MASALLARI – 10 KİTAP SET – DEĞERLENDİRME KİTAPÇIĞI İLAVELİSerideki kitaplar :1- Geleceğe At Koşturmak2- Leylekler3- Kral Çıplak4- Kibritçi Kız5- Zalim Kral6- Ekmeğe Basan Kız7- Çirkin Ördek Yavrusu8- Bülbül9- Baba Ne Yapsa Yeridir10- AnnaliseÜrün Adı: Andersen Masalları - 10 Kitap TakımÜrün Kodu: 2019102313510Yazar: KolektifBasım Yılı: 2019Kapak Türü: Karton KapakSayfa Sayısı: 160Kağıt Cinsi: 1. HamurÇevirmen:
+  Updated: 2026-12-05T14:51:53Z
+  Vendor: Parıltı Yayınları
+  Product Type: Çocuk Kitapları>Hikaye
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/2019102313510.jpg?v=1779723489
+  Price: $11,03 USD
 - [Dede Korkut Masalları - 10 Kitap Takım](https://www.booksiblings.com/products/dede-korkut-masallari-10-kitap-takim): DEDE KORKUT MASALLARI – 10 KİTAP SET – DEĞERLENDİRME KİTAPÇIĞI İLAVELİSerideki kitaplar :1- Boğaç Han2- Salur Kazan’ın Evinin Yağmalanması3- Deli Dumrul4- Kanlı Koca Oğlu Kanturalı5- Bamsı Beyrek ile Banı Çiçek6- Kazılık Koca Oğlu Yegenek7- Tepegöz8- Begil Oğlu Emren9- Uşun Koca Oğlu Segrek10- Salur Kazan Oğlu UruzÜrün Adı: Dede Korkut Masalları - 10 Kitap TakımÜrün Kodu: 2019102313527Yazar: Ekrem AytarBasım Yılı: 2019Kapak Türü: Karton KapakSayfa Sayısı: 160Kağıt Cinsi: 1. HamurÇevirmen:
   Updated: 2026-11-23T21:09:32Z
   Vendor: Parıltı Yayınları
@@ -123,14 +123,14 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/2019102313534.jpg?v=1779723491
   Price: $11,03 USD
 - [Keloğlan Masalları - 10 Kitap Takım](https://www.booksiblings.com/products/keloglan-masallari-10-kitap-takim): KELOĞLAN MASALLARI – 10 KİTAP SET – DEĞERLENDİRME KİTAPÇIĞI İLAVELİSerideki kitaplar :1- Keloğlan ile Kırk Haramiler2- Keloğlan ile Yavru Kartal3- Keloğlan ile Keleş Dev4- Keloğlan ile Kayın Ağacındaki Yatak5- Keloğlan ile Dev Anası6- Keloğlan ile Annesi7- Keloğlan ile Padişahın Kızı8- Keloğlan ile Aslan Çocuk9- Keloğlan ile Geyik Yavruları10- Keloğlan ile Büyülü GömlekÜrün Adı: Keloğlan Masalları - 10 Kitap TakımÜrün Kodu: 2019102313541Yazar: Ekrem AytarBasım Yılı: 2019Kapak Türü: Karton KapakSayfa Sayısı: 160Kağıt Cinsi: 1. HamurÇevirmen:
-  Updated: 2026-11-23T21:09:46Z
+  Updated: 2026-12-01T18:43:46Z
   Vendor: Parıltı Yayınları
   Product Type: Çocuk Kitapları>Hikaye
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/2019102313541.jpg?v=1779723493
   Price: $11,03 USD
 - [La Fonten Masalları - 10 Kitap Takım](https://www.booksiblings.com/products/la-fonten-masallari-10-kitap-takim): LA FONTEN MASALLARI – 10 KİTAP SET – DEĞERLENDİRME KİTAPÇIĞI İLAVELİSerideki kitaplar :1- Ağustos Böceği ile Karınca2- Tilki ve Üzümler3- Karga ile Tilki4- Tilki ile Leylek5- Yunus ile Maymun6- Altın Yumurtlayan Tavuk7- Meşe ile Saz8- Tilkinin Kuyruğu9- Serçe ile Kedi10- Şehir Faresi ile Tarla FaresiÜrün Adı: La Fonten Masalları - 10 Kitap TakımÜrün Kodu: 2019102313558Yazar: Ekrem AytarBasım Yılı: 2019Kapak Türü: Karton KapakSayfa Sayısı: 160Kağıt Cinsi: 1. HamurÇevirmen:
-  Updated: 2026-11-28T16:27:26Z
+  Updated: 2026-12-01T18:43:47Z
   Vendor: Parıltı Yayınları
   Product Type: Çocuk Kitapları>Hikaye
   Availability: Available
@@ -255,6 +255,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8008002002574.jpg?v=1779723519
   Price: $10,08 USD
+- [Leopar Gri Defter](https://www.booksiblings.com/products/leopar-gri-defter): En / Boy: 13,00 / 20,00 cmÜrün Adı: Leopar Gri DefterÜrün Kodu: 8008002002673Yazar: KolektifBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
+  Updated: 2026-12-05T14:51:55Z
+  Vendor: Ela's Paper
+  Product Type: Hobi>Diğer
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8008002002673.jpg?v=1779723521
+  Price: $10,58 USD
 - [Puantiyeli Defter](https://www.booksiblings.com/products/puantiyeli-defter): En / Boy: 13,00 / 20,00 cmÜrün Adı: Puantiyeli DefterÜrün Kodu: 8008002002727Yazar: KolektifBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
   Updated: 2026-11-01T09:06:22Z
   Vendor: Ela's Paper
@@ -459,117 +466,117 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681176322398.jpg?v=1779723565
   Price: $12,25 USD
 - [Funny Mat - Arttırma 33,5x48cm](https://www.booksiblings.com/products/funny-mat-arttirma-33-5x48cm): Ürün Adı: Funny Mat - Arttırma 33,5x48cmÜrün Kodu: 8681379310321Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:18:42Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379310321.jpg?v=1779723568
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Eksiltme 33,5x48cm](https://www.booksiblings.com/products/funny-mat-eksiltme-33-5x48cm): Ürün Adı: Funny Mat - Eksiltme 33,5x48cmÜrün Kodu: 8681379310338Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:18:43Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379310338.jpg?v=1779723568
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Çarpım Tablosu 33,5x48cm](https://www.booksiblings.com/products/funny-mat-carpim-tablosu-33-5x48cm): Ürün Adı: Funny Mat - Çarpım Tablosu 33,5x48cmÜrün Kodu: 8681378310346Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-28T11:00:22Z
+  Updated: 2026-12-01T18:43:46Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379310346.jpg?v=1779723570
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Akademi Çocuk - Funny Mat - Anıtkabir (Yeni)](https://www.booksiblings.com/products/akademi-cocuk-funny-mat-anitkabir-yeni): Ürün Adı: Akademi Çocuk - Funny Mat - Anıtkabir (Yeni)Ürün Kodu: 8681379310369Yazar: KolektıfBasım Yılı: 2020Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:18:45Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379310369.jpg?v=1779723571
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Derin Deniz - Küçük 33,5x48cm](https://www.booksiblings.com/products/funny-mat-derin-deniz-kucuk-33-5x48cm): Ürün Adı: Funny Mat - Derin Deniz - Küçük 33,5x48cmÜrün Kodu: 8681379311021Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-20T21:35:43Z
+  Updated: 2026-12-01T05:18:46Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311021.jpg?v=1779723572
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Hayvanlar Alemi Dünya Dilsiz Haritası - Küçük 33,5x48cm](https://www.booksiblings.com/products/funny-mat-hayvanlar-alemi-dunya-dilsiz-haritasi-kucuk-33-5x48cm): Ürün Adı: Funny Mat - Hayvanlar Alemi Dünya Dilsiz Haritası - Küçük 33,5x48cmÜrün Kodu: 8681379311069Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:18:47Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311069.jpg?v=1779723573
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - İş Makineleri - 33,5x48cm](https://www.booksiblings.com/products/funny-mat-i̇s-makineleri-33-5x48cm): Ürün Adı: Funny Mat - İş Makineleri - 33,5x48cmÜrün Kodu: 8681379311120Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-20T21:35:45Z
+  Updated: 2026-12-01T05:18:48Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311120.jpg?v=1779723574
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Evcil Hayvanlar - 33,5x48cm](https://www.booksiblings.com/products/funny-mat-evcil-hayvanlar-33-5x48cm): Ürün Adı: Funny Mat - Evcil Hayvanlar - 33,5x48cmÜrün Kodu: 8681379311137Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-25T11:15:57Z
+  Updated: 2026-12-01T05:18:49Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311137.jpg?v=1779723575
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Vahşi Hayvanlar 33,5x48cm](https://www.booksiblings.com/products/funny-mat-vahsi-hayvanlar-33-5x48cm): Ürün Adı: Funny Mat - Vahşi Hayvanlar 33,5x48cmÜrün Kodu: 8681379311144Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-20T21:35:41Z
+  Updated: 2026-12-01T05:18:50Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311144.jpg?v=1779723577
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Çiftlik - 33,5x48cm](https://www.booksiblings.com/products/funny-mat-ciftlik-33-5x48cm): Ürün Adı: Funny Mat - Çiftlik - 33,5x48cmÜrün Kodu: 8681379311366Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-28T00:38:32Z
+  Updated: 2026-12-01T05:18:51Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311366.jpg?v=1779723578
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Duygular - Küçük 33,5x48cm](https://www.booksiblings.com/products/funny-mat-duygular-kucuk-33-5x48cm): Ürün Adı: Funny Mat - Duygular - Küçük 33,5x48cmÜrün Kodu: 8681379311397Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-11T14:28:55Z
+  Updated: 2026-12-01T05:18:51Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311397.jpg?v=1779723579
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Çalışma Masam (My Desk - Küçük Boy) - 33,5x48cm](https://www.booksiblings.com/products/funny-mat-calisma-masam-my-desk-kucuk-boy-33-5x48cm): Ürün Adı: Funny Mat - Çalışma Masam (My Desk - Küçük Boy) - 33,5x48cmÜrün Kodu: 8681379311410Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-23T15:06:07Z
+  Updated: 2026-12-01T05:18:52Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311410.jpg?v=1779723580
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Çatıdaki Leylek (Küçük Boy) - 33,5x48cm](https://www.booksiblings.com/products/funny-mat-catidaki-leylek-kucuk-boy-33-5x48cm): Ürün Adı: Funny Mat - Çatıdaki Leylek (Küçük Boy) - 33,5x48cmÜrün Kodu: 8681379311434Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:18:53Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311434.jpg?v=1779723581
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Serbest Çalışma (Küçük Boy) - 33,5x48cm](https://www.booksiblings.com/products/funny-mat-serbest-calisma-kucuk-boy-33-5x48cm): Ürün Adı: Funny Mat - Serbest Çalışma (Küçük Boy) - 33,5x48cmÜrün Kodu: 8681379311441Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-04T14:41:26Z
+  Updated: 2026-12-01T05:18:54Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311441.jpg?v=1779723582
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat - Çalışma Masam (Business Planer - Küçük Boy) - 33,5x48cm](https://www.booksiblings.com/products/funny-mat-calisma-masam-business-planer-kucuk-boy-33-5x48cm): Ürün Adı: Funny Mat - Çalışma Masam (Business Planer - Küçük Boy) - 33,5x48cmÜrün Kodu: 8681379311458Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-20T21:35:46Z
+  Updated: 2026-12-01T05:18:54Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311458.jpg?v=1779723583
-  Price: $7,27 USD
+  Price: $8,90 USD
 - [Funny Mat Mini Set 16x21cm](https://www.booksiblings.com/products/funny-mat-mini-set-16x21cm): Ürün Adı: Funny Mat Mini Set 16x21cmÜrün Kodu: 8681379311465Yazar: KolektıfBasım Yılı: 2018Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-28T11:43:46Z
+  Updated: 2026-12-03T02:25:06Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311465.jpg?v=1779723584
-  Price: $13,50 USD
+  Price: $16,16 USD
 - [Akademi Çocuk-Gelişim Seti Yeni-20 li 38x45cm](https://www.booksiblings.com/products/akademi-cocuk-gelisim-seti-yeni-20-li-38x45cm): Funny Mat Gelişim Seti, her biri farklı desen ve fonksiyona sahip 21 farklı Funny Mat ve kalemlerinden oluşur. Matların üzerindeki desenler, özellikle müfredatta yer alan kavramlara uygun hazırlanmıştır. Sanatsaldır: Funny Mat'ın üzerindeki desenler su bazlı keçeli kalemle boyanır. Desenlere eklemeler yapılabilir. Su ile yıkandığında ya da ıslak bezle silindiğinde boyalar hemen çıkar ve tekrar tekrar boyanabilir. Fonksiyoneldir: Funny Mat, aynı zamanda bir masa koruyucudur. Oyun hamuru şekillendirirken, kilden heykeller yaparken, sulu boya çalışırken masanın temiz kalmasını sağlar. Eğlencelidir: Funny Mat, yemek masalarında servis olarak da kullanılır. Özellikle çocukların yemek saatleri bu eğlenceli desenlerle bir şölene dönüşür. Çevrecidir: Funny Mat, yıkanarak tekrar tekrar kullanılabilir. Çok uzun ömürlüdür. Geri dönüştürülebilir. Ve en önemlisi kâğıt kullanımını azaltır. Sağlıklıdır: Funny Mat PP ‘den üretilmiştir. PVC değildir. Zararlı hiçbir madde içermez.Ürün Adı: Akademi Çocuk-Gelişim Seti Yeni-20 li 38x45cmÜrün Kodu: 8681379311472Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
   Updated: 2026-11-01T09:06:23Z
   Vendor: Akademi Çocuk
@@ -578,60 +585,88 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311472.jpg?v=1779723585
   Price: $72,00 USD
 - [Funny Mat Mini Set - Bugün Çok İşim Var Çok!](https://www.booksiblings.com/products/funny-mat-mini-set-bugun-cok-i̇sim-var-cok): Funny Mat Mini Set: “Bugün Çok İşim Var Çok!” Set, çocukların günlük rutinlerini eğlenceli bir aktiviteye dönüştürüyor. Çocuklar, evde geçirilen vaktin ve çoğu zaman sıkıcı olan rutinlerin nasıl bir oyuna dönüştüğüne çok şaşıracaklar. Her gün yeniden kurulabilecek bir oyun, hem de her gün! “Bugün ne yesem? Bugün ne giysem? Bugün ne oyna sam?” gibi sorulara cevap arayacak, çizecek, boyayacak, yıkayıp tekrar tekrar bu oyunu oynayacaklar. Funny Mat Mini Set, çocukların bilişsel, sosyal ve sanat sal becerilerinin gelişimine katkı sağlar. Yaratıcı düşünme gücüne destek olur. Ayrıca ince motor gelişimlerini hızlandırır. Eğlenceli, eğiti ci ve sanatsal ögeler içerir. Set içerisinde 6 farklı yıkanabilir sayfa yer alır. İlk sayfa yaratıcı etkinlikler için boş olarak hazırlanmıştır. Çocuk bu sayfayı istediği gibi yazar, çizer ve boyar. Diğer 5 sayfa ise aktivite ile uyumlu çizimlerden oluşur. Çocuk düşünür, eklemeler yapar, boyar, yazar, çizer. Funny Mat Mini Set su bazlı keçeli kalemle kullanılır ve suyla kolayca yıkanır ya da ıslak mendille silinir.İstenirse yumuşak kuru boya kalemleriyle de kullanılabilir ve silgiyle silinebilir.Böylece defalarca kullanmak mümkün olur.Evde, okulda, tatilde, seyahatlerde rahatça kullanabile cek boyutlarda hazırlanmıştır.Yaratıcı, eğitici ve eğlencelidirÜrün Adı: Funny Mat Mini Set - Bugün Çok İşim Var Çok!Ürün Kodu: 8681379311632Yazar: KolektıfBasım Yılı: 2021Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-20T21:35:45Z
+  Updated: 2026-12-01T05:18:56Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311632.jpg?v=1779723587
-  Price: $13,50 USD
+  Price: $16,16 USD
 - [Funny Mat Mini Set - Bugün Hava Nasıl?](https://www.booksiblings.com/products/funny-mat-mini-set-bugun-hava-nasil): Set, çocukların kendilerine ve doğaya karşı fakındalık geliştirmelerini hedefliyor. Çocuklar, her gün hava duru munu gözlemliyorlar. Buna uygun giysilerin neler olabilece ğini düşünüyor, seçiyor ve boyuyorlar. Seçim yapma sorumluluğunu deneyimliyorlar. Hem de eğlenceli bir akti vite ile. Üstelik bu oyun her gün yeni baştan kuruluyor. Funny Mat Mini Set, çocukların bilişsel, sosyal ve sanat sal becerilerinin gelişimine katkı sağlar. Yaratıcı düşünme gücüne destek olur.Ayrıca ince motor gelişimlerini hızlandırır. Eğlenceli, eğiti ci ve sanatsal ögeler içerir. Set içerisinde 6 farklı yıkanabilir sayfa yer alır. İlk sayfa yaratıcı etkinlikler için boş olarak hazırlanmıştır. Çocuk bu sayfayı istediği gibi yazar, çizer ve boyar. Diğer 5 sayfa ise aktivite ile uyumlu çizimlerden oluşur. Çocuk düşünür, eklemeler yapar, boyar, yazar, çizer. Funny Mat Mini Set su bazlı keçeli kalemle kullanılır ve suyla kolayca yıkanır ya da ıslak mendille silinir.İstenirse yumuşak kuru boya kalemleriyle de kullanılabilir ve silgiyle silinebilir. Böylece defalarca kullanmak mümkün olur.Evde, okulda, tatilde, seyahatlerde rahatça kullanabile cek boyutlarda hazırlanmıştır.Yaratıcı, eğitici ve eğlencelidirÜrün Adı: Funny Mat Mini Set - Bugün Hava Nasıl?Ürün Kodu: 8681379311649Yazar: KolektıfBasım Yılı: 2021Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:18:58Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311649.jpg?v=1779723588
-  Price: $13,50 USD
+  Price: $16,16 USD
 - [Funny Mat Mini Set - Hangi Yolu Kullansam?](https://www.booksiblings.com/products/funny-mat-mini-set-hangi-yolu-kullansam): Oyun sırasında çözülen basit problemler çocuklar için gerçek hayatın ilk provalarıdır. Set, çocukları düşündürü yor, farklı zorluklarda, karar vermeleri gereken durumlarla karşı karşıya bırakıyor.Değişik yolları denemelerine olanak veriyor. Yanlış yapar larsa silip tekrar tekrar deneyebiliyorlar.Funny Mat Mini Set, çocukların bilişsel, sosyal ve sanat sal becerilerinin gelişimine katkı sağlar. Yaratıcı düşünme gücüne destek olur.Ayrıca ince motor gelişimlerini hızlandırır. Eğlenceli, eğiti ci ve sanatsal ögeler içerir.Set içerisinde 6 farklı yıkanabilir sayfa yer alır. İlk sayfa yaratıcı etkinlikler için boş olarak hazırlanmıştır. Çocuk bu sayfayı istediği gibi yazar, çizer ve boyar. Diğer 5 sayfa ise aktivite ile uyumlu çizimlerden oluşur.Çocuk düşünür, eklemeler yapar, boyar, yazar, çizer. Funny Mat Mini Set su bazlı keçeli kalem ile kullanılır ve su ile kolayca yıkanır ya da ıslak mendil ile silinir.İstenirse yumuşak kuru boya kalemleri ile de kullanılabilir ve silgi ile silinebilir.Böylece defalarca kullanmak mümkün olur. Evde, okulda, tatilde, seyahatlerde rahatça kullanabile cek boyutlarda hazırlanmıştır. Yaratıcı, eğitici ve eğlencelidir.Ürün Adı: Funny Mat Mini Set - Hangi Yolu Kullansam?Ürün Kodu: 8681379311656Yazar: KolektıfBasım Yılı: 2021Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-20T21:35:56Z
+  Updated: 2026-12-01T05:18:58Z
   Vendor: Akademi Çocuk
   Product Type: Diğer>Muhtelif
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379311656.jpg?v=1779723589
-  Price: $13,50 USD
+  Price: $16,16 USD
 - [Tükenmez Resim Defteri-1 Ressam Kediler - 35x50cm](https://www.booksiblings.com/products/tukenmez-resim-defteri-1-ressam-kediler-35x50cm): Ürün Adı: Tükenmez Resim Defteri-1 Ressam Kediler - 35x50cmÜrün Kodu: 8681379330053Yazar: KolektıfBasım Yılı: 2018Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: 1. HamurÇevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:18:59Z
   Vendor: Akademi Çocuk
   Product Type: Çocuk Kitapları>7-12 Yaş
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330053.jpg?v=1779723590
-  Price: $16,77 USD
+  Price: $19,46 USD
 - [Tükenmez Resim Defteri 2 - 35x50cm](https://www.booksiblings.com/products/tukenmez-resim-defteri-2-35x50cm): Ürün Adı: Tükenmez Resim Defteri 2 - 35x50cmÜrün Kodu: 8681379330060Yazar: KolektıfBasım Yılı: 2018Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: 1. HamurÇevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:19:00Z
   Vendor: Akademi Çocuk
   Product Type: Çocuk Kitapları>7-12 Yaş
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330060.jpg?v=1779723592
-  Price: $16,77 USD
+  Price: $19,46 USD
+- [Tükenmez Not Defteri 1 - 15x21 cm](https://www.booksiblings.com/products/tukenmez-not-defteri-1-15x21-cm): Ürün Adı: Tükenmez Not Defteri 1 - 15x21 cmÜrün Kodu: 8681379330077Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
+  Updated: 2026-12-03T17:29:16Z
+  Vendor: Akademi Çocuk
+  Product Type: Diğer
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330077.jpg?v=1779723593
+  Price: $11,66 USD
+- [Tükenmez Not Defteri - 2 (Ressam Kediler) - 15x21 cm](https://www.booksiblings.com/products/tukenmez-not-defteri-2-ressam-kediler-15x21-cm): Ürün Adı: Tükenmez Not Defteri - 2 (Ressam Kediler) - 15x21 cmÜrün Kodu: 8681379330084Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
+  Updated: 2026-12-03T17:29:16Z
+  Vendor: Akademi Çocuk
+  Product Type: Diğer
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330084.jpg?v=1779723594
+  Price: $11,66 USD
+- [Tükenmez Not Defteri 3 - 13x16 cm](https://www.booksiblings.com/products/tukenmez-not-defteri-3-13x16-cm): Ürün Adı: Tükenmez Not Defteri 3 - 13x16 cmÜrün Kodu: 8681379330091Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
+  Updated: 2026-12-03T17:29:13Z
+  Vendor: Akademi Çocuk
+  Product Type: Diğer
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330091.jpg?v=1779723595
+  Price: $11,14 USD
 - [Tükenmez Not Defteri - 4 (Ressam Kediler) - 13x16 cm](https://www.booksiblings.com/products/tukenmez-not-defteri-4-ressam-kediler-13x16-cm): Ürün Adı: Tükenmez Not Defteri - 4 (Ressam Kediler) - 13x16 cmÜrün Kodu: 8681379330107Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-17T19:08:46Z
+  Updated: 2026-12-04T13:54:25Z
   Vendor: Akademi Çocuk
   Product Type: Diğer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330107.jpg?v=1779723596
-  Price: $9,51 USD
+  Price: $11,14 USD
 - [Tükenmez Resim Defteri - Ressam Kediler - 25x35 cm](https://www.booksiblings.com/products/tukenmez-resim-defteri-ressam-kediler-25x35-cm): Çiz, Boya, Yıka, Tekrar Tekrar Kullan!Yıkanabilir keçeli kalem ile kullanılır, suyla yıkanabilir ya da ıslak mendil ile silinir.Ya da kuru boya kalemleri ile kullanılabilir ve silgi ile silinebilir.Böylece aynı sayfalar defalarca kullanılabilir.Eğlence şimdi başlıyor!PP'den üretilmiştir. PVC ve zararlı madde içermez.Keçeli kalem ile kullanırken, boyanın ele daha az bulaşması için üst kısımlardan başlanıp aşağıya doğru devam edilmelidir.Önerilen boya kalemlerinin kullanılması durumunda, boya elinize ya da giysinize bulaşsa bile yıkandığında çıkacaktır.Dilerseniz bazı çalışmalarıınızı yıkamadan/ silmeden sayfa üzerinde bırakabilirsiniz.Ya da fotoğraflayarak kalıcı hale getirebilirsiniz.Yıkanabilir keçeli kalem ve kuru boya kalemleri dışında farklı bir kalem ya da boya kullanılmamalıdır.Sayfalar, su ile yıkandıktan ya da silindikten sonra kuru bir bez ya da kâğıt mendil ile kurulanmalıdır.Sıcak ile temas ettirilmemelidir. Katlanmamalı ve kesilmemelidir.Ürün Adı: Tükenmez Resim Defteri - Ressam Kediler - 25x35 cmÜrün Kodu: 8681379330121Yazar: KolektıfBasım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:19:02Z
   Vendor: Akademi Çocuk
   Product Type: Çocuk Kitapları
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330121.jpg?v=1779723597
-  Price: $13,50 USD
+  Price: $15,71 USD
 - [Akademi Çocuk-Resim Defteri 25X35](https://www.booksiblings.com/products/akademi-cocuk-resim-defteri-25x35): Çiz, Boya, Yıka, TEKRAR TEKRAR KULLAN!Yıkanabilir keçeli kalem ile kullanılır,suyla yıkanabilir ya da ıslak mendil ile silinir.Ya da kuru boya kalemleri ile kullanılabilir ve silgi ile silinebilir.Böylece aynı sayfalar defalarca kullanılabilir.Eğlence şimdi başlıyor!Ürün Özellikleri - Kullanım Önerileri:PP'den üretilmiştir. PVC ve zararlı madde içermez.Keçeli kalem ile kullanırken, boyanın ele daha az bulaşması için üst kısımlardan başlanıp aşağıya doğru devam edilmelidir.Önerilen boya kalemlerinin kullanılması durumunda, boya elinize ya da giysinize bulaşsa bile yıkandığında çıkacaktır.Dilerseniz bazı çalışmalarıınızı yıkamadan/ silmeden sayfa üzerinde bırakabilirsiniz.Ya da fotoğraflayarak kalıcı hale getirebilirsiniz.Yıkanabilir keçeli kalem ve kuru boya kalemleri dışında farklı bir kalem ya da boya kullanılmamalıdır.Sayfalar, su ile yıkandıktan ya da silindikten sonra kuru bir bez ya da kâğıt mendil ile kurulanmalıdır.Sıcak ile temas ettirilmemelidir.Katlanmamalı ve kesilmemelidir.Ürün Adı: Akademi Çocuk-Resim Defteri 25X35Ürün Kodu: 8681379330138Yazar: KolektıfBasım Yılı: 2019Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:23Z
+  Updated: 2026-12-01T05:19:03Z
   Vendor: Akademi Çocuk
   Product Type: Çocuk Kitapları
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681379330138.jpg?v=1779723599
+  Price: $15,71 USD
+- [Türkiyemiz Yer Puzzle](https://www.booksiblings.com/products/turkiyemiz-yer-puzzle): Ürün Adı: Türkiyemiz Yer PuzzleÜrün Kodu: 8681889040091Yazar: Basım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
+  Updated: 2026-12-03T12:08:05Z
+  Vendor: Ca Games
+  Product Type: Hobi>Puzzle
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681889040091.jpg?v=1779723599
   Price: $13,50 USD
 - [Mıraculous Puzzle 100](https://www.booksiblings.com/products/miraculous-puzzle-100): Ürün Adı: Mıraculous Puzzle 100Ürün Kodu: 8681889040169Yazar: Basım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
   Updated: 2026-11-01T09:06:23Z
@@ -669,7 +704,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681889040398.jpg?v=1779723606
   Price: $13,50 USD
 - [Eğitici Puzzle - Neşeli Hayvanlar](https://www.booksiblings.com/products/egitici-puzzle-neseli-hayvanlar): Ürün Adı: Eğitici Puzzle - Neşeli HayvanlarÜrün Kodu: 8681889040428Yazar: Basım Yılı: Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:24Z
+  Updated: 2026-12-02T10:49:56Z
   Vendor: Ca Games
   Product Type: Hobi>Puzzle
   Availability: Available
@@ -690,7 +725,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8681889040633.jpg?v=1779723609
   Price: $20,59 USD
 - [Örnek İnsanlar Dizisi-3 Muhammed Ali](https://www.booksiblings.com/products/ornek-i̇nsanlar-dizisi-3-muhammed-ali): 1960’lı yılların başında boks ringlerine, kelebek gibi uçan, arı gibi sokan bir boksör çıktı... Cassius M. Clay adındaki bu zenci delikanlı, ringlerde fırtınalar gibi esmekte ve yumruklarını sadece rakibine değil, beyaz adamın ırkçılıktan bulanmış kafasına gözüne indirmekteydi...Kısa zamanda bir boks efsanesi haline gelen Cassius M. Clay, şöhret basamaklarını hızla tırmandığı yıllarda, herkese Müslüman olduğunu ilan etti. Adını da Muhammed Ali olarak değiştirdi...Haksız bir savaş olarak gördüğü Vietnam Savaşı’na gitmeyerek Amerika Devleti’ne kafa tuttu... Onu ezmeye çalıştılar ama ezemediler... Üzerine gidildikçe sesi daha çok çıktı... Muhammed Ali, sadece ringlerde yumruklarını konuşturan başarılı bir sporcu değildi... Gerçek bir boks efsanesi olarak ringlere, bütün mazlumların, bütün ezilenlerin ve hor görülenlerin sevgilisi olarak veda etti...Sadece bir sporcu olarak değil, müthiş bir insan olarak da milyonlarca gence örnek oldu.Ürün Adı: Örnek İnsanlar Dizisi-3 Muhammed AliÜrün Kodu: 9786055523688Yazar: Sevgi BaşmanBasım Yılı: 2023Kapak Türü: Karton KapakSayfa Sayısı: 96Kağıt Cinsi: 2. HamurÇevirmen:
-  Updated: 2026-11-27T13:31:31Z
+  Updated: 2026-12-05T19:30:37Z
   Vendor: Uğurböceği Yayınları
   Product Type: Edebiyat>Biyografi-Otobiyografi
   Availability: Available
@@ -739,26 +774,33 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8697911213456.jpg?v=1779723618
   Price: $12,15 USD
 - [Fen ve Teknoloji Serisi Seti (4 Kitap)](https://www.booksiblings.com/products/fen-ve-teknoloji-serisi-seti-4-kitap): Yepyeni setlerimiz; hayranlikla okudugu serilere kütüphanesinde bir bütün olarak yer vermek isteyen koleksiyoncu kitapkurtlari, binlerce okuru pesinden sürükleyen efsane serileri kesfetmek isteyen yeni okurlar ve kitap hediye etmekten hoslanan edebiyatseverler için kaçirilmayacak bir firsat!..(Tanitim Bülteninden)Ürün Adı: Fen ve Teknoloji Serisi Seti (4 Kitap)Ürün Kodu: 8699237593717Yazar: Toprak IşıkBasım Yılı: 2014Kapak Türü: Sayfa Sayısı: 584Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:24Z
+  Updated: 2026-12-01T05:19:07Z
   Vendor: Tudem Yayınları
   Product Type: Çocuk Kitapları>Kaynak Kitaplar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8699237593717.jpg?v=1779723620
-  Price: $48,24 USD
+  Price: $54,00 USD
 - [Cennetin Arka Bahçesi - Gavur İmamdan Çakırın Romanına ( Kutu )](https://www.booksiblings.com/products/cennetin-arka-bahcesi-gavur-i̇mamdan-cakirin-romanina-kutu): Ürün Adı: Cennetin Arka Bahçesi - Gavur İmamdan Çakırın Romanına ( Kutu )Ürün Kodu: 8699237595124Yazar: Habib BektaşBasım Yılı: Kapak Türü: Jelatin PoşetSayfa Sayısı: 0Kağıt Cinsi: 1. HamurÇevirmen:
-  Updated: 2026-11-01T09:06:24Z
+  Updated: 2026-12-01T05:19:08Z
   Vendor: Deli Dolu
   Product Type: Edebiyat>Roman
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8699237595124.jpg?v=1779723621
-  Price: $24,96 USD
+  Price: $26,91 USD
 - [İşlem Tamam 4 Kitap](https://www.booksiblings.com/products/i̇slem-tamam-4-kitap): Toprak Işık’ın, matematiğin göründüğünden çok daha keyifli olabileceğini kanıtlayan dört kitaplık başvuru serisi “İşlem Tamam”, indirimli fiyat avantajı ve özel saklama kutusuyla set halinde raflardaki yerini alıyor.Doğru dille ve yöntemle anlatılan matematiğin, katıksız bir eğlenceye dönüşebileceğini savunan Işık, “İşlem Tamam”da yaşattığı benzersiz matematik deneyimi ile okurları sayıların büyülü dünyasında sihirli bir yolculuğa çıkarıyor.Toprak Işık’ın mizahi anlatımını Doğan Gençsoy’un karikatür esintili resimleriyle buluşturan seri, öğrencilere matematiği sevdirmenin keyifli yollarını sunuyor.“Matematiği sevsin ya da sevmesin, sıkıcı bulsun ya da bulmasın tüm çocuklara gönül rahatlığıyla önerebileceğiniz bir eser İşlem Tamam. Öte yandan sıkıcı bulanların, bu düşüncelerini gözden geçirmeleri için güzel bir fırsat olduğu da kesin. Doğan Gençsoy’un güzel çizimleri bu fırsatı daha da çekici hale getiriyor.”Ürün Adı: İşlem Tamam 4 KitapÜrün Kodu: 8699237599627Yazar: Toprak IşıkBasım Yılı: 2016Kapak Türü: KutuSayfa Sayısı: 0Kağıt Cinsi: 2. HamurÇevirmen:
-  Updated: 2026-11-01T09:06:24Z
+  Updated: 2026-12-01T05:19:11Z
   Vendor: Tudem Yayınları
   Product Type: Çocuk Kitapları>7-12 Yaş
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8699237599627.jpg?v=1779723622
-  Price: $59,40 USD
+  Price: $68,40 USD
+- [Süperhügo Serisi (5 Kitap Takım)](https://www.booksiblings.com/products/superhugo-serisi-5-kitap-takim): Ve karşınızda, tüm zamanların en süper köpeği Süperhügo!Salah Naoura ile SaBine Büchner'in ortak imzasını taşıyan 5 kitaplık "Süperhügo", "Küçük Yıldızlar - İlk Okuma Kitaplığı” serisindeki yerini alıyor."Okuma Seviyesi 2" olarak sınıflandırılan "Süperhügo" kitapları, okumayı söken 1. sınıf öğrencilerini ve hızlanmak için alıştırma yapan 2. sınıf ilk dönem öğrencilerini sakar köpek Hügo'nun peşinde maceradan maceraya koşturuyor.Büyükanne Frida ile huzurlu ve azıcık da miskin bir yaşam süren Hügo, günlerden bir gün, evdeki şöminenin içine yuvarlanıverir. Hügo, daha önce hiç görmediği bu esrarengiz odada, kitaplara konu olan efsanevi Süperköpek'in gizli sığınağını bulur. Tesadüf bu ya, Süperköpek de tıpkı kendisine benzemektedir. Hügo, onun kıyafetlerini kuşanır; artık o Süperhügo'dur! Ve işte bu noktadan sonra macera başlar... Minik kedi Mimi'nin izini sürer, hırsız tilkiyi yakalar, sular altına yolculuk edip küçük sardalyayı kurtarır ve son olarak da uzaya çıkıp küçük kurbağaya yardım eder. Kahraman olmak zordur ama Süperhügo olmak çok daha zordur...Ürün Adı: Süperhügo Serisi (5 Kitap Takım)Ürün Kodu: 8682328730979Yazar: Salah NaouraBasım Yılı: 2019Kapak Türü: Karton Kapak Sayfa Sayısı: 280Kağıt Cinsi: 1. HamurÇevirmen:
+  Updated: 2026-12-04T13:54:25Z
+  Vendor: Tudem Yayınları
+  Product Type: Çocuk Kitapları>Diğer
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/8699237599658.jpg?v=1779723623
+  Price: $43,20 USD
 - [Kafiyeli Masallar Seti (5 Kitap Takım)](https://www.booksiblings.com/products/kafiyeli-masallar-seti-5-kitap-takim): Grimm Kardeşler’in en bilinen, en sevilen klasik masalları şimdi şiir olarak karşınızda! Memo Tembelçizer’in dizeleri ve çizgileriyle bu şiirler de şimdiden klasikleşmeye aday. Okuması son derece keyifli “Kafiyeli Masallar dizisi” kafiyeleriyle kulağa, güzel resimleriyle göze hitap ediyor.Bremen Mızıkacıları – Çizer : Emre KaracanÇizmeli Kedi – Çizer : Murat KalkavanPamuk Prenses ve Yedi Cüceler - Çizer: Memo TembelçizerHansel ve Gretel- Çizer : Zeynep ÖzatalayKırmızı Başlıklı Kız – Çizer : Oğuz DemirÜrün Adı: Kafiyeli Masallar Seti (5 Kitap Takım)Ürün Kodu: 9286054176064Yazar: Memo TembelçizerBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 220Kağıt Cinsi: Kitap KağıdıÇevirmen:
   Updated: 2026-11-01T09:06:24Z
   Vendor: Tekir Kitap
@@ -837,21 +879,21 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9780194248891.jpg?v=1779723637
   Price: $13,16 USD
 - [Ömer Seyfettin Kitaplığı - 10 Kitap](https://www.booksiblings.com/products/omer-seyfettin-kitapligi-10-kitap): Ürün Adı: Ömer Seyfettin Kitaplığı - 10 KitapÜrün Kodu: 9780342584666Yazar: Ömer SeyfettinBasım Yılı: 2018Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: 2.HamurÇevirmen:
-  Updated: 2026-11-05T22:30:56Z
+  Updated: 2026-12-03T22:24:36Z
   Vendor: Karatay Yayınları
   Product Type: Çocuk Kitapları>Hikaye
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9780342584666.jpg?v=1779723639
   Price: $17,55 USD
 - [Türkçe Sözlük (Yeni Basım)](https://www.booksiblings.com/products/turkce-sozluk-yeni-basim): Ürün Adı: Türkçe Sözlük (Yeni Basım)Ürün Kodu: 9783425848273Yazar: KolektifBasım Yılı: 2018Kapak Türü: Karton KapakSayfa Sayısı: 400Kağıt Cinsi: 1. HamurÇevirmen:
-  Updated: 2026-11-28T11:43:58Z
+  Updated: 2026-11-30T23:51:27Z
   Vendor: Karatay Yayınları
   Product Type: Başvuru Kitapları>Sözlük-İmla Kılavuzu
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9783425848273.jpg?v=1779723639
   Price: $10,08 USD
 - [English Dictionary İngilizce - Türkçe Türkçe - İngilizce (Yeni Basım)](https://www.booksiblings.com/products/english-dictionary-i̇ngilizce-turkce-turkce-i̇ngilizce-yeni-basim): Ürün Adı: English Dictionary İngilizce - Türkçe Türkçe - İngilizce (Yeni Basım)Ürün Kodu: 9783425848280Yazar: KolektifBasım Yılı: 2018Kapak Türü: Karton KapakSayfa Sayısı: 384Kağıt Cinsi: 1. HamurÇevirmen:
-  Updated: 2026-11-01T09:06:24Z
+  Updated: 2026-12-03T02:25:16Z
   Vendor: Karatay Yayınları
   Product Type: Başvuru Kitapları>Sözlük-İmla Kılavuzu
   Availability: Available
@@ -921,14 +963,14 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050204070.jpg?v=1779723652
   Price: $1,05 USD
 - [Batı Anadolu 1830](https://www.booksiblings.com/products/bati-anadolu-1830): Bilge insanlar için bir sey kaleme aldigim iddiasinda degilim, zaten bu mektuplari da onlar için yayinlamiyorum, çünkü onlara ögretebilecegim hiçbir sey yok; gezdigim yerlerin hiçbirinde döndügümde egitici olabilecek bilgi edinmeme yetecek süre kalmadim ki. Yani bu sayfalarda bilimsel baglamda Dogu'yla ilgili bir sey yok, ama Dogu'yu tarihten, ozanlarin dizelerinden ögrenmis birinin, ilk kez kendi gözleriyle görmesi var. Ben bu mektuplari ciddi ve metodik seylerden hoslananlar için de yayimliyor degilim. Ben bu mektuplari aslinda dostlarima yazdim". Haçlilar Tarihi'nin mütevazi yazari Michaud ve yol arkadasi Poujoulat'nin rotasi bu kez Izmir'den Istanbul'a uzaniyor. Izmir'i, Efes'i ve Kral Priamos'un topraklarini gezen seyyahlar, kâh Priamos'un mezari sanilan tepeye tirmanir, yerini bilmedikleri Troya kapilarinda Homeros'u ve Virgilius'u okurlar, kâh köylülerle sohbet ederler. Bir ay boyunca Çanakkale, Lâpseki, Gelibolu ve Erdek çevresini gezen seyyahlarimizin yeni hedefi Istanbul'dur. Michaud ve Poujoulat'nin kaleminden çikanlar bize Bati Anadolu'nun 185 yil öncesinden tablolar sunuyor.(Tanitim Bülteninden)Ürün Adı: Batı Anadolu 1830Ürün Kodu: 9786050204117Yazar: J. B. PontalisBasım Yılı: 2015Kapak Türü: Sayfa Sayısı: 280Kağıt Cinsi: Çevirmen: Nedim Demirtaş
-  Updated: 2026-11-27T13:31:45Z
+  Updated: 2026-11-30T12:44:56Z
   Vendor: Say Yayınları
   Product Type: Tarih>Dünya
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050204117.jpg?v=1779723652
   Price: $1,40 USD
 - [Bir Faytoncunun Serüvenleri](https://www.booksiblings.com/products/bir-faytoncunun-seruvenleri): "Ertesi sabahin erken saatlerinde uyanip hemen güverteye firladigimda, hayranlikla etrafi seyreden digerleri ile beraber, her tarafin mukayese kabul etmez bir muhtesemlikte olan manzarasi karsisinda, saskinligimdan ve hayranligimdan söyleyecek bir söz bulamadim. Gözlerime inanamadim ve geceleyin Binbir Gece Masallari diyarina geçtigimizi zannettim. Mamafih, hakikatin tam ortasinda, Avrupa ile Asya arasindaki sinirda bulunuyordum ve zaman geçtikçe gözüm, seyrettigi bu muhtesemlige yavas yavas alismaya ve kalbimin sessiz hayranligi kendini sesli bir coskuya birakmaya basladi...Sonsuz bolluk ve güzellikte isildayan tabiatin bitmeyen büyüsü yakin uzak her yerde görülürken kalbime hâkim olan tek bir düsüncem vardi; dünyanin hiçbir yerinde ikinci bir Istanbul yoktur."Fayton imalat kalfasi Ernst Christoph Döbel'in seyahati çagdasi seyyahlardan oldukça farkli gelismistir. Her seyden önce o seyahat masraflarini, seyahat sirasinda basta araba tamirati olmak üzere çalistigi farkli islerden kazandigi parayla karsilamaktadir. Bu nedenle harcadigi her kurusun hesabini yapar; kalabilecegi en ucuz mekânlarda kalir, karnini mütevazi bir sekilde doyurur, en hesapli sekilde yolculuk etmenin yollarini arar. Çalisma aletleri her daim yanindadir, bazi yerlerde para kazanmak için uzun süreli ikamet eder, bazi yerlerden sadece geçer gider.Bu kitapta, fayton imalat kalfasi Ernst Christoph Döbel "tuhaf ve garip sergüzestini" naklediyor.(Tanitim Bülteninden)Ürün Adı: Bir Faytoncunun SerüvenleriÜrün Kodu: 9786050204407Yazar: Ernst Christoph DöbelBasım Yılı: 2015Kapak Türü: Sayfa Sayısı: 224Kağıt Cinsi: Çevirmen: Cristina Schnettger
-  Updated: 2026-11-20T11:55:27Z
+  Updated: 2026-11-30T12:44:56Z
   Vendor: Say Yayınları
   Product Type: Tarih>Dünya
   Availability: Available
@@ -942,7 +984,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050205138.jpg?v=1779723655
   Price: $11,20 USD
 - [Freud Düşüncesinin Büyüklüğü ve Sınırları](https://www.booksiblings.com/products/freud-dusuncesinin-buyuklugu-ve-sinirlari): “Kendini yanilgilara yönelten kosullari degistirebilmesi için insanin önce bu kosullari doguran yanlisliklari yok etmesi gerekir.”Freud da böyle bir tanimlama yapabilirdi. Marx’inkine benzer bir cümle, psikanaliz teorisini kullanarak tedavi uygulayan bir bilim dali için çok uygun bir slogan olurdu. Gerçek kavramini epeyce genisleten Freud’un en özgün yani, gerçegin bilinçli zihinle düsünülen ya da inanilan sey degil de, asil düsünmek istenilmedigi için bastirilan olgular oldugunu ortaya koymasidir.Onun buluslarinin büyüklügü, gerçek sanilanlarin ötesindeki gizli ve üzeri örtülü olarak duran asil gerçege nasil varilacaginin yöntemini göstermesinden kaynaklanir. Bir insani iyi etmenin yolu, onun ruhsal yapisini anlayip bastirma olayini yok etmekten geçer. Bunu deneysel çalismalariyla kanitlayan Freud, gerçegin iyilestirip kurtaracak tek yol oldugu ilkesini çalismalarinda (yani pratikte) uygulamistir. Her ne kadar uygulamada bazi bozulmalara ugramis ve yeni yanilgilara yol açmissa da bu ilke, onun insanlik tarihine yaptigi en önemli katkidir.Ürün Adı: Freud Düşüncesinin Büyüklüğü ve SınırlarıÜrün Kodu: 9786050205343Yazar: Erich FrommBasım Yılı: 2019Kapak Türü: Karton KapakSayfa Sayısı: 200Kağıt Cinsi: 2. HamurÇevirmen:
-  Updated: 2026-11-25T16:00:58Z
+  Updated: 2026-12-02T16:29:05Z
   Vendor: Say Yayınları
   Product Type: Psikoloji
   Availability: Available
@@ -1032,6 +1074,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050602098.jpg?v=1779723674
   Price: $11,20 USD
+- [Kendine Ait Bir Oda](https://www.booksiblings.com/products/kendine-ait-bir-oda): “Ama kadınlar için diye düşündüm, boş raflara bakarak, bu güçlükler çok daha fazla ürkütücüydü. Bir kere, aile gerçekten varlıklı değilse, ya da soylu değilse bırakın sakin bir odayı ya da ses geçirmez bir odayı, kendine ait bir odası olması bile söz konusu değildi kadının, on dokuzuncu yüzyılın başına kadar durum buydu. Evleneceği erkeğe verilen para, ki kızın babasının iyi niyetine bağlıydı bu, sadece üstüne başına yeterdi kızın, hepsi de yoksul erkekler olan Keats, Tennyson ya da Carlyle’ı avutan şeylerden bile yoksundu kız, bir gezintiden, Fransa’ya kısa bir yolculuktan, ne kadar perişan olsa da kendisini ailesinin taleplerinden ve baskılarından koruyan ayrı bir evden. Bu tür maddi zorluklar çok ürkütücüydü; ama maddi olmayanlar çok daha kötüydü. Keats ve Flaubert ve diğer üstün yetenekli adamlar dünyanın kendilerine kayıtsız kalmasına güç dayanıyorlardı, ama kadınlara baktığımızda bu kayıtsızlığın yerini düşmanlık alıyordu. Dünya kadına, erkeklere dediği gibi ‘İstersen yaz, umurumda değil’, demiyordu. Dünya kaba kaba gülerek, ‘Yazmak mı?’ diyordu. ‘Yazman ne işe yarıyor?’”Virginia Woolf’un sesi, aradan neredeyse yüz yıl geçmesine rağmen, Kendine Ait Bir Oda’daki söylemiyle, düşünceleriyle, gücünü ve etkisini yitirmeden günümüze ulaşıyor.Ürün Adı: Kendine Ait Bir OdaÜrün Kodu: 9786050602203Yazar: Virginia WoolfBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 128Kağıt Cinsi: Kitap KağıdıÇevirmen:
+  Updated: 2026-12-04T13:54:46Z
+  Vendor: Sia Kitap
+  Product Type: Edebiyat>Roman
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050602203.jpg?v=1779723675
+  Price: $9,24 USD
 - [Nereden Çıktı Bu Çocuk?](https://www.booksiblings.com/products/nereden-cikti-bu-cocuk): NEREDEN ÇIKTI BU ÇOCUK?On yaşındaki Cantekin yaz tatili başladığında kendince planlar yapar, oturdukları sitedeki arkadaşlarıyla her gün oyun oynayacak, spor yapacak, istediği kadar eğlenecek ve elbette bol bol tembellik edecektir. Ancak bir cumartesi sabahı uyandığında, daha doğrusu kız kardeşi tarafından uyandırıldığında evde olağanüstü bir hareketlilik olduğunu görür. Herkes süslenmiş, gezmeye ya da önemli bir yere gidecek gibi hazırlanmıştır. Üstelik saat de erkendir. Bu telaşın neden olduğunu bilmeyen yalnızca Cantekin’dir. Annesiyle babasının sürprizinin ne olduğunu öğrenen Cantekin şaşırır, ancak pek mutlu olmaz. Planları umduğu gibi gerçekleşmese de beklenmedik bir konuk Cantekin’e farklı bir tatil yaşatacaktır.Ürün Adı: Nereden Çıktı Bu Çocuk?Ürün Kodu: 9786050602210Yazar: İlknur ÖzdemirBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 88Kağıt Cinsi: Kitap KağıdıÇevirmen:
   Updated: 2026-11-24T19:05:36Z
   Vendor: Sia Kitap
@@ -1075,19 +1124,19 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050602296.jpg?v=1779723682
   Price: $11,20 USD
 - [Saat Kaç?](https://www.booksiblings.com/products/saat-kac): Biz dört insan ve bir uzaylıdan oluşan harika bir astronot ekibiyiz! Tüm gün çalıştık ve akşam yemeğinde lezzetli mi lezzetli bir pizza yemek için sabırsızlanıyoruz!Ama kafamızı kurcalayan bir soru var:Akşam yemeğine kaç saat kaldı?Bu galaksiler arası macerada bize katılıp saatleri, dakikaları, saniyeleri; analog ve dijital saatlerin farkını ve daha pek çok şeyi öğrenmeye ne dersiniz? Haydi! Gelin ve hep birlikte saatlerin gizemli dünyasını keşfedelim!Ürün Adı: Saat Kaç?Ürün Kodu: 9786050603156Yazar: David A. AdlerBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 32Kağıt Cinsi: Kuşe Çevirmen: Ece Çavuşlu
-  Updated: 2026-11-01T09:06:24Z
+  Updated: 2026-12-02T05:23:05Z
   Vendor: İthaki Yayınları
   Product Type: Çocuk Kitapları>Hikaye
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050603156.jpg?v=1779723683
-  Price: $11,70 USD
+  Price: $12,60 USD
 - [Hayalperest](https://www.booksiblings.com/products/hayalperest): Şilili usta şair Pablo Neruda’nın hayatından yola çıkılarak kurgulanmış nefis bir çocukluk öyküsü...Neftali, çocukluğundan beri gizemli bir sesin çağrısını işitiyordu. Mahallesindeki çocuklar sataştığında, dediğim dedik babası onunla dalga geçtiğinde ve hatta kendinden şüphe ettiğinde bile bu çağrıyı duymazdan gelemiyordu. Gür çam ormanlarında, engin ve korkutucu okyanusun kıyısında, dinmek bilmeyen Şili yağmurunda, daima bu sesi işitir ve takip ederdi.Biyografi, şiir ve öykünün ustaca harmanlandığı bu kitapta, Pam Muñoz Ryan ve Peter Sís insanı alıp götüren resimleri büyülü gerçekçilikle birleştirerek okurları insan kalbinin ve hayal gücünün merkezine doğru bir yolculuğa çıkarıyor.Ürün Adı: HayalperestÜrün Kodu: 9786050603187Yazar: Pam Munoz RyanBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 384Kağıt Cinsi: Kitap KağıdıÇevirmen: Özge Nur Küskün
-  Updated: 2026-11-28T11:00:33Z
+  Updated: 2026-12-02T10:08:26Z
   Vendor: İthaki Yayınları
   Product Type: Çocuk Kitapları>Hikaye
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050603187.jpg?v=1779723685
-  Price: $18,72 USD
+  Price: $21,45 USD
 - [Ceri ve Deri - Kuş Evi Yapalım](https://www.booksiblings.com/products/ceri-ve-deri-kus-evi-yapalim): Kedi Ceri ve Köpek Deri, öğrenmeyi seven iki dosttur.Ceri ve Deri, evsiz bir kuş bulurlar ve onun için bir ev yapmaya karar verirler. Kusursuz bir ev tasarlamak çok eğlencelidir, peki ya inşa etmek o kadar kolay mı?Çocuklarla beraber okumak için dört dörtlük bir hikâye olan Kuş Evi Yapalım, küçük çocuklar için harika bir tasarıma giriş kitabı olmasının yanı sıra çocukların okuma becerilerini de geliştirmeyi amaçlıyor. YAZAR HAKKINDA Max Low, Hereford School of Art’tan mezun olmuştur. Çok satan çocuk kitaplarının yazarı Nicola Davies’in Bee Boy and The Moonflowers adlı kitabının ve Graffeg Yayınevi’ne ait Shadows and Lights adlı serisinin çizerliğini yapmıştır. Ceri ve Deri serisi ilk defa yazarlık ve tek başına çizerlik yaptığı ilk seridir. Ürün Adı: Ceri ve Deri - Kuş Evi YapalımÜrün Kodu: 9786050604009Yazar: Max LowBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 36Kağıt Cinsi: Kitap KağıdıÇevirmen: Berrin Şahin
   Updated: 2026-11-01T09:06:24Z
   Vendor: The Çocuk
@@ -1103,21 +1152,21 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050605600.jpg?v=1779723688
   Price: $15,30 USD
 - [Beyaz Kitap](https://www.booksiblings.com/products/beyaz-kitap): Booker ödüllü, uluslararası çoksatan Vejetaryen ve Çocuk Geliyor’un yazarı Han Kang, uzun süredir beklenen son kitabında beyazı prizmadan geçiriyor, okuru rengarenk bir metinle sınıyor.Beyaz şeylerle ilgili yazmaya karar verdiğim bahar, ilk yaptığım bir liste çıkarmak oldu.Her bir sözcüğü yazarken tuhaftır, çok sarsıldım. Bu kitabı mutlaka tamamlamak istediğimi ve yazım sürecinin bir şeyleri değiştireceğini hissettim.Yaraya sürülen beyaz merhem, üstüne sarılan beyaz sargı bezi gibi bir şeylerin gerekli olduğunu da.Zamana dair duyuların keskinleştiği anlar vardır.Böyle keskin zamanın kenarında, her saniye yenilenen şeffaf bir uçurumun ucunda ilerlemeye devam ederiz.Cesur olduğumuzdan değil, başka bir çıkar yolu olmadığından. Han Kang, hafızaya, geçmişe, kayıplara ve yeniden doğmaya dair epik bir anlatıya imza atıyor.Beyaz köpek ve kesme şekerle, anne sütü ve pirinçle insanın büyük çaresizliğini anlatıyor.Yıkıntılardan yeni hayatlar doğurmayı, acının coğrafyasını keşfetmeyi, kırılganlığı ve gücü, sıradan hayatın sıradan objeleriyle aktarıyor.Beyazın evreninden dünyaya eşsiz bir masal fısıldıyor.“Usta işi, kusursuz.”Booklist“Kang kayıplardan oluşan boşlukları, edebiyat ve zarafetle dolduruyor.”Library Journal“Beyaz Kitap gizemli bir eser, bir yönüyle dünyevi bir dua kitabı. Kang bir kez daha, acıyla dili kullanarak başa çıkma arzusunu gözler önüne seriyor.”GuardianÜrün Adı: Beyaz KitapÜrün Kodu: 9786050605655Yazar: Han KangBasım Yılı: 2021Kapak Türü: Karton KapakSayfa Sayısı: 152Kağıt Cinsi: 2. HamurÇevirmen: Göksel Türközü
-  Updated: 2026-11-26T22:01:24Z
+  Updated: 2026-11-30T13:39:16Z
   Vendor: April Yayıncılık
   Product Type: Edebiyat>Roman
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050605655.jpg?v=1779723689
   Price: $14,40 USD
 - [Jaguara Dokunmak](https://www.booksiblings.com/products/jaguara-dokunmak): 40'tan Fazla Dilde Uluslararası ÇoksatanBir Ekonomik Tetikçinin İtirafları'nın yazarından Amazon şamanlarıyla doymak bilmez tüketim baronları arasındaki vicdani uçurumdan sesleniyor: Modern zaman kâhini, ekonomik tetikçi John Perkins. “Bu muhteşem kitap, göz alıcı gezegenimizde insan olmaya dair yeni bir gerçeklik yaratmamız için ilham veriyor.”Deepak Chopra Ekonomik tetikçiler (ET'ler) yerküre üzerindeki ülkeleri trilyonlarca dolar dolandıran yüksek ücretli profesyonellerdir. Dünya Bankası, ABD Uluslararası Kalkınma Ajansı ve diğer yabancı "yardım" kuruluşlarından büyük şirketlerin kasalarına ve gezegenimizin doğal kaynaklarını kontrol eden birkaç varlıklı ailenin ceplerine para aktarırlar. Kullandıkları araçlar arasında sahte finansal raporlar, hileli seçimler, darbeler, rüşvet, zorbalık ve cinayet bulunmaktadır. Nereden mi biliyorum? Ben de bir ET idim.Her şey Perkins’in Barış Gönüllüleri’ne katılmasıyla başladı.Gittiği ülkelerde yıllar boyunca yaptıklarının yıkıcı etkisini gördü.Yerli halkların yok oluşuna, köleleşmesine tanık oldu.Ve sonunda anladı, en azılı suçluların ortağıydı.Sonra bir gün, bir Amazon kabilesinde, jaguara dokundu. Jaguara Dokunmak bir tetikçinin Ölüm Ekonomisi'yle savaşan bir kahramana dönüşmesini anlatıyor.Hayatlarımızı ve topraklarımızı yıkıcı sistem ve projelerden korumamızın ipuçlarını veriyor.John Perkins bu kez iyinin yanında, bize yeni hayatın haritasını açıyor.Şimdi elimizi taşın altına koyma zamanı! Perkins son kitabı Jaguara Dokunmak ile okurları korkularıyla yüzleşme, sorumluluk alma ve gerekli değişimleri yapma konusunda yüreklendiriyor.Publishers Weekly Zamanımızda tutulmuş en önemli kayıtlardan biri. Ruhunuza dokunacak, cesaretinizi artıracak, kalbinizi ısıtacak. Büyülü, isyankar ve gerçek. Perkins’ten bir başyapıt.Lynne Twist, Paranın Ruhu kitabının yazarı Yıkıcı Ölüm Ekonomisi'ni sürdürülebilir bir Yaşam Ekonomisi'ne nasıl dönüştürebiliriz? Kendimizin en iyi versiyonu olmanın önünde ne engel var? John güçlü, zekice yanıtlar veriyor. Okuyun!”Marci Shimoff, #1 New York Times çoksatan yazarı Ürün Adı: Jaguara DokunmakÜrün Kodu: 9786050605679Yazar: John PerkinsBasım Yılı: 2021Kapak Türü: Karton Kapak Sayfa Sayısı: 296Kağıt Cinsi: Kitap KağıdıÇevirmen: Esra Even
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-05T14:51:53Z
   Vendor: April Yayıncılık
   Product Type: Siyaset
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050605679.jpg?v=1779723691
   Price: $11,70 USD
 - [Bana Renk Ver - Mandala](https://www.booksiblings.com/products/bana-renk-ver-mandala): Mandala ile alternatif meditasyon şeklini keşfedin.Mandala, uzakdoğu dinlerinde ruhsal ve törensel açıdan Evren'i temsil eden görsellere verilen isimdir. Bireysel meditasyon ve evren ile bütünleşebilme niyetindeki kişiler mandala çalışmaları yapmaktadır.Bugün de modern hayatın stresinden kurtulmak isteyenlerin yeni gözdesi haline geldi. Beyaz sayfaları renklendirirken bir yandan da ruhunu yansıtanlar, renklerin arasında dinlendiklerini söylüyorlar.Siz de farklı desenlerden oluşturulmuş bu kitapla kendi ruhunuzda bir yolculuğa çıkabilirsiniz.Ürün Adı: Bana Renk Ver - MandalaÜrün Kodu: 9786050606126Yazar: KolektifBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 48Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-01T12:49:13Z
   Vendor: Yade Yayınları
   Product Type: Hobi
   Availability: Available
@@ -1131,7 +1180,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050606164.jpg?v=1779723693
   Price: $6,30 USD
 - [Bana Renk Ver Mandala - Mutluluk Terapisi](https://www.booksiblings.com/products/bana-renk-ver-mandala-mutluluk-terapisi): Mandala ile alternatif meditasyon şeklini keşfedin.Mandala, uzakdoğu dinlerinde ruhsal ve törensel açıdan Evren'i temsil eden görsellere verilen isimdir. Bireysel meditasyon ve evren ile bütünleşebilme niyetindeki kişiler mandala çalışmaları yapmaktadır.Bugün de modern hayatın stresinden kurtulmak isteyenlerin yeni gözdesi haline geldi. Beyaz sayfaları renklendirirken bir yandan da ruhunu yansıtanlar, renklerin arasında dinlendiklerini söylüyorlar.Siz de farklı desenlerden oluşturulmuş bu kitapla kendi ruhunuzda bir yolculuğa çıkabilirsiniz.Ürün Adı: Bana Renk Ver Mandala - Mutluluk TerapisiÜrün Kodu: 9786050606171Yazar: KolektıfBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 48Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-22T18:26:06Z
+  Updated: 2026-12-05T14:41:27Z
   Vendor: Yade Yayınları
   Product Type: Hobi>Boyama
   Availability: Available
@@ -1299,7 +1348,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050621051.jpg?v=1779723723
   Price: $12,25 USD
 - [Bu Durum Bambamı Asla İlgilendirmez!](https://www.booksiblings.com/products/bu-durum-bambami-asla-i̇lgilendirmez): Ürün Adı: Bu Durum Bambamı Asla İlgilendirmez!Ürün Kodu: 9786050621068Yazar: Hande Çenesiz Er, Gözde EyceBasım Yılı: 2021Kapak Türü: CiltliSayfa Sayısı: 0Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-23T10:14:21Z
+  Updated: 2026-11-30T12:45:06Z
   Vendor: Masal Seramik Evi
   Product Type: Çocuk Kitapları>Hikaye
   Availability: Available
@@ -1341,14 +1390,14 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050635270.jpg?v=1779723730
   Price: $3,85 USD
 - [İşaretlerin Peşinde](https://www.booksiblings.com/products/i̇saretlerin-pesinde): Çocuk ve gençlik edebiyatının özgün, cesur ve yenilikçi kalemlerinden Ülker Kurtcan, bizi ülkemizin yedi bölgesinde dolaştırırken hem o bölgelerin özelliklerini tanıtıyor hem de hepsi birbirinden farklı yedi öykü anlatıyor. Bu öykülerde yer alan kahramanların hepsi akıllı, azimli, başarıya odaklı gençler. Kâh dağlarda geziyoruz, kâh mutfakta özgün tatları deniyoruz, kâh deve güreşi izliyor, kâh arkeologların peşine takılıyoruz. Başarmanın, çalışmanın, merak duygusunu canlı tutmanın hayatımızı nasıl dönüştüreceğinin örneklerini okuyoruz. Anadolu’nun gizli hazinelerini siz de keşfetmek isterseniz bu gençlerimizin peşine takılın ve öykülerin içinden geçin diyoruz.Ürün Adı: İşaretlerin PeşindeÜrün Kodu: 9786050635287Yazar: Ülker KurtcanBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 168Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-27T19:07:58Z
+  Updated: 2026-12-04T13:54:46Z
   Vendor: Sia Kitap
   Product Type: Edebiyat>Roman
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050635287.jpg?v=1779723732
   Price: $11,20 USD
 - [Orman Ailesi - Bilgi Dolu İlk Kitaplarım](https://www.booksiblings.com/products/orman-ailesi-bilgi-dolu-i̇lk-kitaplarim): Ağaçlarla dolu ormanda kimler oynuyor?Görülecek ve keşfedilecek o kadar çok şey var ki!Okul öncesi dönemdeki çocuğunuz bu kitapla orman hayvanlarını eğlenerek öğrenecek.Ürün Adı: Orman Ailesi - Bilgi Dolu İlk KitaplarımÜrün Kodu: 9786050639940Yazar: Kevser AyaBasım Yılı: 2021Kapak Türü: Karton KapakSayfa Sayısı: 10Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-11-30T23:51:35Z
   Vendor: Sincap Kitap
   Product Type: Çocuk Kitapları>Hikaye
   Availability: Available
@@ -1362,26 +1411,26 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050639964.jpg?v=1779723735
   Price: $7,84 USD
 - [Kiracı](https://www.booksiblings.com/products/kiraci): Beni kâbus fabrikasının battaniyesine sarınmış insanlar biçimlendirdi. Yokluklarıyla biçimlendirdiler beni. Ama artık biçim veren benim. Ben, bıçakçı. Hikâyeyi ben yazıyorum. Kendi hikâyemi.Genç bir kadının kendi dairesinde vahşice öldürüldüğü ortaya çıktığında, davaya Kopenhag polis dedektifleri Jeppe Kørner ve Anette Werner atanır. Dedektifler, kurban Julie ile içkiye biraz fazla düşkün olan ve sanatçı arkadaşlarıyla partiler düzenleyen ev sahibesi Esther arasında bir bağlantı kurar. Esther aynı zamanda roman yazarı olmaya çalışmaktadır ve Julie, henüz bitmemiş kitabında bir cinayet kurbanı olarak ortaya çıktığında, kurgu ile gerçek hayat arasındaki bağlantı daha tehlikeli hale gelir.Ancak bu karışık senaryoda Esther’in rolü ilk göründüğü kadar net değildir. Esther suçlu mu yoksa sapkın bir intikam oyununun tuzağına düşen başka bir kurban mıdır? Dedektifler, ipleri elinde tutan acımasız kukla ustasının kimliğini keşfetmek için iki kadının geçmişini daha derinlemesine incelemek zorundadır.Şimdiye dek dünya çapında 25 farklı dilde yayımlanan ve yılın en çok ilgi gören kitapları listelerinde defalarca yer alan Kiracı okuyuculara karanlık aile sırları ve bolca sürpriz vaat ediyor.Ürün Adı: KiracıÜrün Kodu: 9786050640687Yazar: Katrine EngbergBasım Yılı: 2021Kapak Türü: Karton KapakSayfa Sayısı: 344Kağıt Cinsi: 2. HamurÇevirmen: Belkıs Çorakçı Dişbudak
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-04T19:39:46Z
   Vendor: The Kitap
   Product Type: Edebiyat>Polisiye
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050640687.jpg?v=1779723736
   Price: $17,55 USD
 - [Kağıttan Şeyler](https://www.booksiblings.com/products/kagittan-seyler): Ari’nin annesinin, ölmeden önce ondan ve abisi Gage’den iki dileği vardı: İki kardeş birbirlerini asla bırakmayacak ve Ari beşinci sınıftan sonra yetenekli öğrencilerin gittiği Carter Ortaokulu’nda okuyacaktı.Bu nedenle, Gage on dokuz yaşına gelip de koruyucuları Janna’nın evinden ayrılma kararı aldığında Ari onunla gitmesi gerektiğini biliyordu. Fakat aradan haftalar geçmesine rağmen Gage ne bir iş ne de bir ev bulabilmişti. O ve Ari bazen bir tanıdığın salonundaki kanepede, bazen sığınma evinde, bazense küçücük bir depoda geceyi geçirirken, bütün bu yaşam mücadelesinin arasında Ari’nin derslerindeki başarısını sürdürüp Carter Ortaokulu’na kabul edilmesi giderek zorlaşıyordu. Yoksa Ari, annesinin son iki dileğinin birinden vazgeçmek zorunda mı kalacaktı?Mücadeleci ve cesur Ari’nin başından geçenler; evsizliği, aitlik duygusunu, kararlılığı ve sadakati on bir yaşındaki bir kız çocuğun gözünden yansıtırken sizlere bambaşka duyguları aynı anda yaşatacak.Ürün Adı: Kağıttan ŞeylerÜrün Kodu: 9786050643022Yazar: Jennifer Richard JacobsonBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 328Kağıt Cinsi: 2. HamurÇevirmen:
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-02T05:23:10Z
   Vendor: İthaki Yayınları
   Product Type: Çocuk Kitapları>Roman
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050643022.jpg?v=1779723737
-  Price: $17,10 USD
+  Price: $17,55 USD
 - [Ressam Kedi Pablo ve Diğer Öyküler](https://www.booksiblings.com/products/ressam-kedi-pablo-ve-diger-oykuler): Çok sevilen çocuk kitapları yazarı Zeynep Alpaslan’dan, başkarakterlerini birbirinden sevimli kedilerin oluşturduğu, nefis bir öykü kitabı…İçinde bulunan sekiz öykünün her birinde farklı bir patili dostumuzla tanışacak, ressam kedi Pablo’nun, yazar kedi Kömür’ün, robot kedi Yuki’nin, çöp kedisi Misket’in ve diğerlerinin sımsıcak hikâyelerine ortak olacağız.Burcu Güdücü’nün sevimli resimlerinin eşlik ettiği, kediler dünyasında geçen ve sevginin, dostluğun, hayal kurmanın, hayallerin peşinden koşmanın önemini hatırlatan her bir öykü, yüzünüzde umut dolu bir gülümseme bırakacak.Ürün Adı: Ressam Kedi Pablo ve Diğer ÖykülerÜrün Kodu: 9786050643039Yazar: Zeynep AlpaslanBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 104Kağıt Cinsi: 2. HamurÇevirmen:
-  Updated: 2026-11-19T13:33:03Z
+  Updated: 2026-12-02T05:23:10Z
   Vendor: İthaki Yayınları
   Product Type: Çocuk Kitapları>Roman
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050643039.jpg?v=1779723739
-  Price: $12,25 USD
+  Price: $12,60 USD
 - [Acaba Havuç Tadında Sinek Var Mıdır?](https://www.booksiblings.com/products/acaba-havuc-tadinda-sinek-var-midir): Biriyle yakın arkadaş olmak, her şeyi onunla birlikte yapmayı mı gerektirir? Var mısınız, Nuli ve Pirizut’un sevgi dolu hikayesinde bu sorunun cevabını bulmaya?Ürün Adı: Acaba Havuç Tadında Sinek Var Mıdır?Ürün Kodu: 9786050648454Yazar: Matthias SodtkeBasım Yılı: 2021Kapak Türü: Karton KapakSayfa Sayısı: 32Kağıt Cinsi: Kitap KağıdıÇevirmen: Elif Alkan Haertwig
   Updated: 2026-11-01T09:06:25Z
   Vendor: Nito Kitap
@@ -1397,28 +1446,28 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050648478.jpg?v=1779723741
   Price: $10,78 USD
 - [Sudoku X](https://www.booksiblings.com/products/sudoku-x): X SudokuKlasik oyundaki kurallar geçerlidir, ancak gri olan çapraz hanelerde (genel görünüm X) sayılar yine 1-9 arası olmalı ve tekrarlanmamalıdır.Ürün Adı: Sudoku XÜrün Kodu: 9786050663105Yazar: Serap KoçBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 200Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-02T00:17:52Z
   Vendor: Girdap Kitap
   Product Type: Hobi>Oyunlar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050663105.jpg?v=1779723742
   Price: $12,25 USD
 - [Sudoku Süper](https://www.booksiblings.com/products/sudoku-super): Süper SudokuKlasik oyundaki kurallar geçerlidir, 4x9 gri hanelerdeki (4 kare) sayılar yine 1-9 arası olmalı ve tekrarlanmamalıdır.Ürün Adı: Sudoku SüperÜrün Kodu: 9786050663112Yazar: Serap KoçBasım Yılı: 2020Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-02T00:17:52Z
   Vendor: Girdap Kitap
   Product Type: Hobi>Oyunlar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050663112.jpg?v=1779723744
   Price: $12,25 USD
 - [Samurai Sudoku](https://www.booksiblings.com/products/samurai-sudoku): Samurai SudokuKlasik oyundaki kurallar geçerlidir, sadece ortada 1 ortak kare bulunmaktadır.Ürün Adı: Samurai SudokuÜrün Kodu: 9786050663129Yazar: Serap KoçBasım Yılı: 2020Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-02T00:17:56Z
   Vendor: Girdap Kitap
   Product Type: Hobi>Oyunlar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050663129.jpg?v=1779723745
   Price: $12,25 USD
 - [Sudoku Jigsaw](https://www.booksiblings.com/products/sudoku-jigsaw): Jigsaw SudokuJigsaw Sudokuda, diğer Sudokulardan farklı olarak kare yerine asimetrik şekiller vardır. Klasik oyunda olduğu gibi, bu şekillerin içerisindeki sayıların 1-9 arası olması ve tekrarlanmaması gerekir.Ürün Adı: Sudoku JigsawÜrün Kodu: 9786050663136Yazar: Serap KoçBasım Yılı: 2020Kapak Türü: Sayfa Sayısı: 0Kağıt Cinsi: Çevirmen:
-  Updated: 2026-11-01T09:06:25Z
+  Updated: 2026-12-02T00:17:52Z
   Vendor: Girdap Kitap
   Product Type: Hobi>Oyunlar
   Availability: Available
@@ -1509,7 +1558,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/9762/0022/files/9786050671469.jpg?v=1779723761
   Price: $9,52 USD
 - [Dikkatli Çizgiler - 5-7 Yaş - (3 Kitap SET)](https://www.booksiblings.com/products/dikkatli-cizgiler-5-7-yas-3-kitap-set): Ürün Adı: Dikkatli Çizgiler - 5-7 Yaş - (3 Kitap SET)Ürün Kodu: 9786050671483Yazar: Doç.Dr. Osman AbalıBasım Yılı: 2021Kapak Türü: Karton KapakSayfa Sayısı: 0Kağıt Cinsi: Kitap KağıdıÇevirmen:
-  Updated: 2026-11-28T00:38:46Z
+  Updated: 2026-12-03T22:24:56Z
   Vendor: Adeda Yayıncılık
   Product Type: Çocuk Kitapları>Diğer
   Availability: Available
@@ -1579,8 +1628,8 @@
   Updated: 2026-10-24T19:41:18Z
   Total Products: 1
 - [Akademik](https://www.booksiblings.com/collections/akademik)
-  Updated: 2026-11-27T20:47:45Z
-  Total Products: 150
+  Updated: 2026-12-04T21:56:45Z
+  Total Products: 151
 - [Başvuru Kitapları](https://www.booksiblings.com/collections/basvuru-kitaplari)
   Updated: 2026-11-27T20:47:57Z
   Total Products: 402
@@ -1588,7 +1637,7 @@
   Updated: 2026-11-11T04:22:40Z
   Total Products: 50
 - [Bilim-Mühendislik](https://www.booksiblings.com/collections/bilim-muhendislik): Popüler bilim, fizik, matematik, biyoloji ve mühendislik üzerine Türkçe kitaplar. Tüm dünyaya kargo, 50 USD üzeri siparişlerde ücretsiz.
-  Updated: 2026-11-28T12:12:36Z
+  Updated: 2026-12-04T04:06:17Z
   Total Products: 850
 - [Dergi](https://www.booksiblings.com/collections/dergi)
   Updated: 2026-10-25T12:41:06Z
@@ -1597,38 +1646,38 @@
   Updated: 2026-10-25T11:29:15Z
   Total Products: 17
 - [Din](https://www.booksiblings.com/collections/din): Dinler tarihi, ahlak, dua kitapları, Kur'an-ı Kerim ve mealleri dahil Türkçe dini kitaplar. Yurt dışına kargo, 50 USD üzeri ücretsiz gönderim.
-  Updated: 2026-11-21T08:23:54Z
-  Total Products: 1079
+  Updated: 2026-12-05T15:02:20Z
+  Total Products: 1083
 - [Diğer](https://www.booksiblings.com/collections/diger)
-  Updated: 2026-11-28T12:21:18Z
-  Total Products: 8777
+  Updated: 2026-12-05T15:29:28Z
+  Total Products: 8805
 - [Türkçe Dışındaki Yayınlar](https://www.booksiblings.com/collections/turkce-disindaki-yayinlar)
-  Updated: 2026-11-27T20:47:41Z
+  Updated: 2026-12-01T13:05:42Z
   Total Products: 543
 - [Edebiyat](https://www.booksiblings.com/collections/edebiyat): Yurt dışındaki okurlar için binlerce Türkçe roman, öykü, şiir ve klasik. Tüm dünyaya kargo, 50 USD üzeri siparişlerde ücretsiz gönderim.
-  Updated: 2026-11-28T12:27:03Z
-  Total Products: 32485
+  Updated: 2026-12-05T15:29:54Z
+  Total Products: 32588
 - [Ekonomi](https://www.booksiblings.com/collections/ekonomi): Ekonomi, girişimcilik, finans, yönetim ve pazarlama üzerine Türkçe kitaplar. Tüm dünyaya kargo, 50 USD üzeri siparişlerde ücretsiz.
-  Updated: 2026-11-28T11:20:21Z
-  Total Products: 998
+  Updated: 2026-12-05T15:29:13Z
+  Total Products: 1007
 - [Eğitim](https://www.booksiblings.com/collections/egitim): Yurt dışında büyüyen çocuklar için Türkçe okuma ve alıştırma kitapları, veliler ve öğretmenler için kaynaklar. Tüm dünyaya kargo.
-  Updated: 2026-11-28T11:21:54Z
-  Total Products: 2020
+  Updated: 2026-12-05T09:42:59Z
+  Total Products: 2021
 - [Eğlence-Mizah](https://www.booksiblings.com/collections/eglence-mizah)
-  Updated: 2026-11-27T20:48:19Z
-  Total Products: 446
+  Updated: 2026-12-05T10:08:51Z
+  Total Products: 447
 - [Felsefe-Düşünce](https://www.booksiblings.com/collections/felsefe-dusunce): Felsefe, sosyoloji, siyaset ve düşünce tarihi üzerine Türkçe kitaplar. Yurt dışına kargo, 50 USD üzeri siparişlerde ücretsiz gönderim.
-  Updated: 2026-11-28T12:10:17Z
-  Total Products: 2099
+  Updated: 2026-12-04T21:57:05Z
+  Total Products: 2104
 - [Hobi](https://www.booksiblings.com/collections/hobi): Yemek, el işleri, bahçecilik, satranç ve sanat üzerine Türkçe hobi kitapları. Tüm dünyaya kargo, 50 USD üzeri siparişlerde ücretsiz.
-  Updated: 2026-11-28T06:18:37Z
-  Total Products: 1666
+  Updated: 2026-12-05T10:08:55Z
+  Total Products: 1689
 - [Hukuk](https://www.booksiblings.com/collections/hukuk)
   Updated: 2026-11-11T04:17:16Z
   Total Products: 168
 - [İslam](https://www.booksiblings.com/collections/islam): Kur'an, hadis, siyer, tefsir ve tasavvuf üzerine Türkçe İslami kitaplar. Yurt dışına kargo, 50 USD üzeri siparişlerde ücretsiz gönderim.
-  Updated: 2026-11-27T20:47:59Z
-  Total Products: 4170
+  Updated: 2026-12-05T15:11:28Z
+  Total Products: 4176
 - [İstanbul Kitapları](https://www.booksiblings.com/collections/i̇stanbul-kitaplari)
   Updated: 2026-11-25T16:38:06Z
   Total Products: 33
@@ -1639,71 +1688,71 @@
   Updated: 2026-11-21T08:15:26Z
   Total Products: 484
 - [Müzik](https://www.booksiblings.com/collections/muzik)
-  Updated: 2026-11-20T06:11:44Z
+  Updated: 2026-12-02T05:42:20Z
   Total Products: 178
 - [Orijinal Dil](https://www.booksiblings.com/collections/orijinal-dil)
   Updated: 2026-10-25T11:29:22Z
   Total Products: 21
 - [Psikoloji](https://www.booksiblings.com/collections/psikoloji): Psikoloji, kişisel gelişim, ilişkiler ve ebeveynlik üzerine Türkçe kitaplar. Yurt dışına kargo, 50 USD üzeri siparişlerde ücretsiz gönderim.
-  Updated: 2026-11-28T11:26:55Z
-  Total Products: 1623
+  Updated: 2026-12-05T10:07:01Z
+  Total Products: 1629
 - [Peluş Oyuncaklar](https://www.booksiblings.com/collections/pelus-oyuncaklar): Yumuşacık peluş oyuncaklar. Küçük okurlara ve sevdiklerinize hediye için.
-  Updated: 2026-11-16T05:57:21Z
+  Updated: 2026-11-30T05:58:48Z
   Total Products: 243
 - [Kırtasiye](https://www.booksiblings.com/collections/kirtasiye): Defter, kalem, boyama setleri ve kırtasiye ürünleri. Tüm dünyaya kargo; 50 USD üzeri siparişlerde ücretsiz gönderim.
   Updated: 2026-10-02T21:39:52Z
   Total Products: 40
 - [İş Bankası Kültür Yayınları](https://www.booksiblings.com/collections/is-bankasi-kultur-yayinlari): Hasan Âli Yücel Klasikleri ve Modern Klasikler başta olmak üzere, Türkiye İş Bankası Kültür Yayınlarının tüm katalogları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-28T12:14:30Z
-  Total Products: 3589
+  Updated: 2026-12-04T21:56:51Z
+  Total Products: 3591
 - [Yapı Kredi Yayınları](https://www.booksiblings.com/collections/yapi-kredi-yayinlari): Orhan Pamuk'tan Tanpınar'a, Yapı Kredi Yayınlarının edebiyat, şiir ve düşünce kitapları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-28T11:54:09Z
-  Total Products: 2462
+  Updated: 2026-12-05T15:29:28Z
+  Total Products: 2467
 - [Can Yayınları](https://www.booksiblings.com/collections/can-yayinlari): Türk ve dünya edebiyatının en sevilen isimleriyle Can Sanat Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-27T20:47:56Z
-  Total Products: 1575
+  Updated: 2026-12-04T21:57:40Z
+  Total Products: 1577
 - [İthaki Yayınları](https://www.booksiblings.com/collections/ithaki-yayinlari): Bilimkurgu, fantastik ve polisiyenin adresi İthaki Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-28T11:49:18Z
+  Updated: 2026-12-04T15:34:10Z
   Total Products: 1081
 - [Pegasus Yayınları](https://www.booksiblings.com/collections/pegasus-yayinlari): Çok satan romanlar, gençlik edebiyatı ve çeviri kitaplarıyla Pegasus Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-27T20:47:16Z
-  Total Products: 1192
+  Updated: 2026-12-05T14:46:25Z
+  Total Products: 1193
 - [Ketebe Yayınları](https://www.booksiblings.com/collections/ketebe-yayinlari): Edebiyat, düşünce ve tarih kitaplarıyla Ketebe Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-27T20:48:16Z
-  Total Products: 1176
+  Updated: 2026-12-05T15:28:40Z
+  Total Products: 1183
 - [Timaş Yayınları](https://www.booksiblings.com/collections/timas-yayinlari): Tarih, biyografi ve edebiyat kitaplarıyla Timaş Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-28T12:08:07Z
-  Total Products: 595
+  Updated: 2026-12-04T21:56:01Z
+  Total Products: 600
 - [Everest Yayınları](https://www.booksiblings.com/collections/everest-yayinlari): Çağdaş Türk edebiyatı ve dünya klasikleriyle Everest Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-27T20:48:17Z
-  Total Products: 519
+  Updated: 2026-12-04T21:57:36Z
+  Total Products: 523
 - [İletişim Yayınları](https://www.booksiblings.com/collections/iletisim-yayinlari): Sosyal bilimler, tarih ve edebiyatta İletişim Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-25T01:02:55Z
+  Updated: 2026-12-03T08:03:12Z
   Total Products: 351
 - [Metis Yayınları](https://www.booksiblings.com/collections/metis-yayinlari): Edebiyat, eleştiri ve düşünce kitaplarıyla Metis Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-28T11:21:15Z
+  Updated: 2026-12-05T14:56:50Z
   Total Products: 208
 - [Alfa Yayınları](https://www.booksiblings.com/collections/alfa-yayinlari): Tarih, felsefe ve klasiklerle Alfa Yayınları. Orijinal baskılar, dünyanın her yerine kargo.
-  Updated: 2026-11-28T12:10:17Z
-  Total Products: 382
+  Updated: 2026-12-04T21:57:36Z
+  Total Products: 385
 - [Defter & Ajanda](https://www.booksiblings.com/collections/defter-ajanda): Not defterleri, çizgili ve bez ciltli defterler, süresiz ajandalar. Okurken not almak için.
-  Updated: 2026-11-27T20:47:24Z
-  Total Products: 196
+  Updated: 2026-12-04T21:57:31Z
+  Total Products: 204
 - [Puzzle](https://www.booksiblings.com/collections/puzzle): İstanbul manzaraları, haritalar ve sanat eserlerinden yapbozlar. Her yaşa uygun parça seçenekleri.
-  Updated: 2026-11-27T20:47:51Z
+  Updated: 2026-11-30T05:58:46Z
   Total Products: 394
 - [Eğitici Oyunlar](https://www.booksiblings.com/collections/egitici-oyunlar): Eğitici kart oyunları, zekâ oyunları ve sudoku. Çocuklar ve aileler için.
-  Updated: 2026-11-23T19:42:49Z
+  Updated: 2026-11-30T05:58:44Z
   Total Products: 139
 - [Boyama](https://www.booksiblings.com/collections/boyama): Mandala ve yetişkin boyama kitapları, boyama kartpostalları. Renklerle dinlenmek için.
-  Updated: 2026-11-28T06:18:37Z
-  Total Products: 237
+  Updated: 2026-12-04T21:56:55Z
+  Total Products: 240
 - [Takvim](https://www.booksiblings.com/collections/takvim): Masa ve duvar takvimleri. Sanat, kedi ve çocuk temalı seçenekler.
-  Updated: 2026-11-27T20:48:10Z
-  Total Products: 38
+  Updated: 2026-12-04T21:57:26Z
+  Total Products: 43
 - [Yeni Çıkan Kitaplar](https://www.booksiblings.com/collections/yeni-cikan-kitaplar): Mağazamıza en son eklenen kitaplar. Romandan öyküye, taze başlıkları ilk sen keşfet.
-  Updated: 2026-11-28T22:13:26Z
-  Total Products: 74165
+  Updated: 2026-12-05T20:40:49Z
+  Total Products: 74203
 
 ## Store Pages
 
