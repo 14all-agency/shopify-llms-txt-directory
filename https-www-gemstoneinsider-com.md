@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-05-06T11:58:58Z
 - Contact Email: imrangulzar1110@gmail.com
-- Updated At: 2026-11-29T00:53:51.478Z
+- Updated At: 2026-12-06T01:03:43.335Z
 
 ## Products
 
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Pink_Topaz_Gem.jpg?v=1769870300
   Price: $250.00 USD
 - [23.46 Carat Round Brilliant Yellow Sapphires](https://www.gemstoneinsider.com/products/23-46-carat-yellow-sapphire): Grab this round cut Yellow sapphire for making jewelry. This Stone has rare Unique color of sapphire. Round Brilliant Yellow Sapphire can be used in making jewelry . Key Features Of Star Sapphire Stone: Round Cut Yellow Sapphire Clarity: VS, to eye clean Color: Yellow Total: 23.46 carats : No Origin: Tanzania Check 23.46 carat cut round yellow sapphire for making jewelry. The stones are eye clean to loupe clean. The dimension are under 3.5 3.5 2.2. This is a perfect parcel for those who are professional in making jewelry. Why is yellow sapphire so expensive? Rarity: High-quality yellow sapphires are rare, especially those with intense and for bright yellow color Color: The vibrant, rich yellow hue is highly sought after, with more vivid colors commanding higher prices. Clarity: Yellow sapphires with fewer inclusions and higher clarity are more valuable. Cut and Carat: Well-cut sapphires that maximize brilliance Origin: Sapphires from renowned locations like Tanzania
-  Updated: 2026-07-08T21:19:47Z
+  Updated: 2026-12-04T00:52:30Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -191,7 +191,7 @@
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Aquamarine_rough.jpg?v=1769867310
   Price: $300.00 USD
 - [23.46 Carat Round Brilliant Yellow Sapphire Loose Stone ](https://www.gemstoneinsider.com/products/23-46-carat-round-brilliant-yellow-sapphire-loose-stones-copy): Grab this round cut Yellow sapphire for making jewelry. This Stone has rare Unique color of sapphire. Round Brilliant Yellow Sapphire can be used in making jewelry . Key Features Of Star Sapphire Stone: Round Cut Yellow Sapphire Clarity: VS, to eye clean Color: Yellow Total: 23.46 carats : No Origin: Tanzania Check 23.46 carat cut round yellow sapphire for making jewelry. The stones are eye clean to loupe clean. The dimension are under 3.5 3.5 2.2. This is a perfect parcel for those who are professional in making jewelry. Why is yellow sapphire so expensive? Rarity: High-quality yellow sapphires are rare, especially those with intense and for bright yellow color Color: The vibrant, rich yellow hue is highly sought after, with more vivid colors commanding higher prices. Clarity: Yellow sapphires with fewer inclusions and higher clarity are more valuable. Cut and Carat: Well-cut sapphires that maximize brilliance Origin: Sapphires from renowned locations like Tanzania
-  Updated: 2026-07-08T21:19:51Z
+  Updated: 2026-12-04T00:52:30Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -662,7 +662,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Rough_Aquamarine_Stones.jpg?v=1760388391
   Price: $285.00 USD
 - [500 Gram Ruby and Sapphire Cabs Grade Quality Lapidary Rough](https://www.gemstoneinsider.com/products/beautiful-big--of-ruby-and-sapphire-cabs-grade-quality-lapidary-rough): Purchase an uncut sapphire and ruby crystal parcel weighing 500 grams. The parcel comes with striking ruby crystals exhibiting hexagonal perfection alongside numerous exhibiting clear trigonal features—a quintessential blend for every collector and crystal lover. The parcel also features rough sapphire specimens, adding vivid variety to lapidary corundum stones in their raw form. These geodes are perfect for lapidary artists as they can be faceted into translucent gems, cabbed, or even sculpted. From display purposes to cutting, creative projects, and crafting exquisite bead jewelry, this parcel offers true gems of rubies and sapphires. Key Features Of Star Sapphire And Ruby Stone Sizes:under 1 gram to 2 grams per piece Stone: Ruby Sapphire Clarity: Cabs grade | Opaque | Translucent Shape: Raw Color: Pink and Blue Total: 500 grams : No Origin: Mozambique This parcel contains 500 grams of natural, untreated raw ruby and sapphire crystals sourced from Mozambique. Each piece ranges in weight from under 1 gram to 2 grams, offering a diverse selection ideal for collectors and lapidary artists alike. The stones come in their raw, unpolished form, showcasing a mix of beautiful pink and blue hues characteristic of ruby and sapphire. Clarity ranges from opaque to translucent, with many pieces suitable for cabochon cutting (cab grade). These vibrant corundum crystals are perfect for a variety of lapidary work, including cabbing, carving, tumbling, or bead-making. Untouched by any treatments, these stones preserve their natural beauty and authenticity.
-  Updated: 2026-07-08T21:20:09Z
+  Updated: 2026-12-02T20:15:00Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -893,7 +893,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/faceted_sapphire_stone.jpg?v=1770835909
   Price: $2,400.00 USD
 - [1500 Carat Rough Swiss Blue Topaz](https://www.gemstoneinsider.com/products/300-gram-rough-blue-topaz-stones-bulk-wholesale-): Experience the captivating brilliance of 300 grams of rough Swiss Blue Topaz, a premium wholesale lot perfect for gemstone cutters, jewelry designers, and collectors seeking natural elegance and superior clarity. Product Highlights: Stone Name: Blue Topaz — a gemstone celebrated for its calming energy, vibrant color, and timeless beauty.Color: Stunning Swiss Blue, featuring a bright oceanic hue that radiates sophistication and charm in every piece.Origin: Sourced from Brazil, a globally recognized region known for producing some of the finest-quality blue topaz gemstones.Birth Month: Representing November, this stone symbolizes honesty, clarity, and emotional balance, making it a meaningful gift or jewelry choice.: Expertly heated to enhance its natural blue tone while maintaining authenticity and brilliance.Clarity: Exceptional eye clean to loupe clean, ensuring maximum transparency and sparkling beauty when cut or polished.Sizes: Mixed rough pieces ranging from 2 grams up to 6 grams, ideal for gemstone cutting, jewelry crafting, or collector assortments. What Makes Swiss Blue Topaz Different from Sky Blue or London Blue Topaz? Swiss Blue Topaz stands out for its vivid and bright ocean-blue color, which is more intense than Sky Blue Topaz and lighter than London Blue Topaz. The stones in this 300-gram rough Swiss Blue Topaz wholesale lot are sourced from Brazil and professionally heat-treated to achieve their signature radiant hue. With eye clean to loupe clean clarity and sizes ranging from 2 grams up to 6 grams, Swiss Blue Topaz offers exceptional brilliance and purity—making it a preferred choice for high-end rings, pendants, and fine jewelry compared to the lighter or darker shades of blue topaz. Is Swiss Blue Topaz a Good Stone for Jewelry? Yes, Swiss Blue Topaz is an excellent stone for jewelry. With its bright ocean-blue color, eye clean to loupe clean clarity, and sizes ranging from 2 grams up to 6 grams, it offers both beauty and versatility for different jewelry designs. Sourced from Brazil and professionally heat-treated to enhance its brilliance, this gemstone is durable enough for everyday wear. Its radiant color and sparkle make it a perfect choice for rings, pendants, earrings, and custom jewelry creations.
-  Updated: 2026-07-08T21:20:20Z
+  Updated: 2026-12-04T00:52:32Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -928,14 +928,14 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Rough_Tourmaline.jpg?v=1760997202
   Price: $10,000.00 USD
 - [59 Gram/ 295 Carat Bi-Colour Facet Grade Rough Tourmaline Bulk Wholesale ](https://www.gemstoneinsider.com/products/59-gram-295-carat-bi-colour-facet-grade-rough-tourmaline-bulk-wholesale-): Check Out the natural charm of Afghanistan’s gemstone treasures with this 59 Gram Bi-Colour Facet Grade Rough Tourmaline Bulk Wholesale , perfect for gemstone cutters, collectors, and jewellery makers who value purity, colour contrast, and fine clarity. Each piece features beautiful bi-colour tones of rich green and light blue, showcasing nature’s artistry in every crystal. The lot includes facet-grade rough stones, ideal for cutting into high-quality, brilliantly colored gemstones. Stones range in size from under 1 gram up to 3 grams, making them perfect for creating delicate faceted gems or fine jewellery. Clarity is eye-clean, ensuring superior transparency and minimal inclusions for precision cutting. 100% natural and untreated, preserving the authentic colour and energy of the stone. Origin: Afghanistan, known worldwide for producing vibrant and high-quality tourmaline varieties. Birthstone for October, symbolizing creativity, protection, and emotional balance. What is the ideal size or weight range for rough bi-colour tourmaline suitable for jewellery cutting? The ideal size range for rough bi-colour tourmaline suitable for jewellery cutting is under 1 gram up to 3 grams, as these sizes are perfect for creating delicate, well-proportioned faceted gemstones with excellent brilliance and clarity. What are the most common colour combinations found in bi-colour tourmaline? The most common colour combinations found in bi-colour tourmaline are rich green and light blue, which beautifully blend to create a natural gradient effect. These colours highlight the unique charm and brilliance of Afghan-origin tourmaline.
-  Updated: 2026-07-08T21:20:21Z
+  Updated: 2026-12-04T00:52:33Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/bi-color_tourmaline_facet.jpg?v=1769882412
   Price: $2,000.00 USD
 - [100 Carat Colour Rich Green Rough Emeralds Bulk](https://www.gemstoneinsider.com/products/100-carat-top-color-rich-green-facet-grade-rough-emerald): Check out the natural beauty of Swat, Pakistan’s finest emeralds with this 100 Carat Top Colour Facet Grade Rough Emerald Small  — perfect for gemstone collectors, cutters, and jewellery makers who value authenticity and brilliance. Product Highlights: Stone Name: EmeraldColour: Displays a rich, deep green hue that reflects the true elegance and rarity of high-quality Swat emeralds.Origin: Responsibly sourced from Swat, Pakistan, renowned worldwide for producing some of the most vibrant green emeralds.Birth Month: May — known as the birthstone symbolizing love, success, and renewal.: Completely natural with no , maintaining the gem’s original purity and value.Size: Ranges from under 1 carat up to 6 carats, ideal for cutting, faceting, or creating unique jewellery pieces.Clarity: Slightly included, showcasing the natural identity and authenticity of genuine emeralds.A perfect choice for those seeking top-colour emerald rough with unmatched natural charm and Swat-origin prestige. Is the rough Swat emerald clean enough for faceting or jewelry making? Yes, the rough Swat emerald is clean enough for faceting or jewellery making. it has slight inclusions and is of facet grade quality, which means it can be cut and polished into beautiful gemstones suitable for fine jewellery. How can I test the quality of a Swat emerald at home? You can test the quality of a Swat emerald at home by observing its colour, clarity, and natural inclusions. Genuine Swat emeralds show a rich green colour with slight inclusions and no . If the stone has a natural deep green tone and visible natural patterns (not glassy or overly clear), it indicates good quality and authenticity. How can I identify if a rough Swat emerald is natural or treated? You can identify if a rough Swat emerald is natural or treated by examining its colour, clarity, and inclusions.Genuine Swat emeralds have a rich green colour, slight inclusions, and no . The presence of natural inclusions and an even green tone indicates authenticity, while an overly clear or glassy appearance may suggest the stone has been treated.
-  Updated: 2026-09-25T11:22:15Z
+  Updated: 2026-12-02T20:59:43Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -949,28 +949,28 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/rich_green_emerald_rough.jpg?v=1769881788
   Price: $3,500.00 USD
 - [62 Carat Rich Green Rough Emerald Crystals](https://www.gemstoneinsider.com/products/62-carat-facet-grade-rough-emerald-small-): This rough emerald lot displays a rich green colour, representing exceptional quality and natural beauty from the Swat region of Pakistan, known for producing some of the finest emeralds in the world. Each piece varies in size from under 1 carat up to 7 carats, making it ideal for faceting into gemstones or for collectors seeking premium rough material.The clarity ranges from transparent to semi-transparent, allowing excellent light reflection and brilliance after cutting. These emeralds are 100% natural and untreated, ensuring genuine quality straight from the mine. As the birthstone for May, emeralds symbolise love, growth, and prosperity, making this 62-carat small  a perfect choice for jewellers and gemstone enthusiasts. What is the best colour and clarity to look for when buying a rough emerald? The best colour to look for when buying a rough emerald is a rich or vivid green tone, as it shows the highest quality and natural beauty, especially those sourced from Swat, Pakistan. In terms of clarity, transparent to semi-transparent emeralds are most desirable because they allow better light reflection and are ideal for faceting into fine gemstones. These qualities together make the emerald both visually stunning and valuable.
-  Updated: 2026-07-08T21:20:22Z
+  Updated: 2026-12-02T20:15:05Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/emerald_lapidary_rough.jpg?v=1769881567
   Price: $2,770.00 USD
 - [120 Carat Rich Green Rough Emerald For Lapidary](https://www.gemstoneinsider.com/products/120-carat-facet-grade-rough-emerald-for-lapidary): Explore the natural beauty of this 120 carat Rich Green facet grade rough emerald sourced directly from Swat, Pakistan, a region known for producing some of the world’s most vibrant emeralds. Each piece showcases the deep, rich green hue and exceptional clarity that make Swat emeralds highly sought after by gem cutters and collectors. Perfect for faceting, jewellery making, or gemstone , this small  offers a balance of beauty and value in every stone. Product Highlights: Stone Name: Emerald Colour: Rich Green Total Weight: 120 Carat Sizes : Under 1 carat up-to 5 carat Origin: Swat, Pakistan Birth Month: May : No Clarity: Transparent to Semi Transparent ✨ Ideal for gem lovers seeking authentic, untreated rough emeralds ready for cutting or collection. What are the spiritual or astrological benefits of Swat emeralds? Swat emeralds are believed to bring powerful spiritual and astrological benefits. Known as the birthstone of May, emeralds symbolize wisdom, growth, and harmony. Wearing a natural Swat emerald is said to enhance mental clarity, improve communication, and attract prosperity. Spiritually, it promotes inner peace and emotional balance, while astrologically, it is associated with Mercury (Budh)—helping to strengthen intelligence, creativity, and confidence. Because Swat emeralds are natural and untreated, they are highly valued for their pure, positive energy and healing vibrations.
-  Updated: 2026-07-08T21:20:23Z
+  Updated: 2026-12-02T20:15:06Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/facet_grade_emerald_rough.jpg?v=1769881347
   Price: $3,750.00 USD
 - [35 Carat Natural Rough Emerald Pakistan | Facet Grade Lapidary Gemstone](https://www.gemstoneinsider.com/products/35-carat-facet-grade-rough-emerald-for-lapidary): Premium 35ct facet-grade rough emerald from Swat, Pakistan. 100% natural, untreated emerald crystals for lapidary, jewelry making & collecting. May birthstone. Rare gemstone quality.
-  Updated: 2026-07-08T21:20:23Z
+  Updated: 2026-12-02T20:52:41Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/emerald_facet_rough.jpg?v=1769880889
   Price: $980.00 USD
 - [500 Gram African Ruby Crystals Lapidary Rough Gemstones](https://www.gemstoneinsider.com/products/500-gram-african-ruby-crystals-natural-untreated-rough): Product: Natural African Ruby Crystals (Rough) Total Weight: 500 Grams (Wholesale Lot) Individual Stone Size: Under 1 gram up to 4 grams each Origin: Africa : None (100% Natural, Untreated) Shape/Form: Natural rough crystal form Color: Natural ruby red to pinkish-red variations Quality: Earth-mined crystals, ideal for collectors, crystal healing, lapidary, and study purposes Usage: Suitable for gemstone collectors, metaphysical use, educational samples, and jewelry rough selection Are African rubies good quality? Yes, African rubies are good quality.these rubies are earth-mined, 100% natural, and untreated. They have natural ruby red to pinkish-red color and are suitable for collectors, lapidary work, crystal healing, study, and jewelry rough selection, which shows they are considered good quality for these purposes. What is African ruby? African ruby is a natural, untreated ruby crystal from Africa.It comes in natural rough form, with colours ranging from ruby red to pinkish-red, and is suitable for collectors, jewelry making, crystal healing, and study purposes.
-  Updated: 2026-07-08T21:20:24Z
+  Updated: 2026-12-02T20:15:10Z
   Vendor: Gemstone Insider
   Product Type: Lapidary Rough
   Availability: Available
@@ -984,14 +984,14 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Blue_Apatite_Rough.jpg?v=1769879412
   Price: $250.00 USD
 - [54 Carat Purple Kashmir Sapphire Rough Gemstones](https://www.gemstoneinsider.com/products/54-carat-purple-kashmir-rough-gemstones-small-whole--lot): Total Weight: 54 carats (lot) Individual Stone Size: 1 carat up to 4.20 carats Gemstone: Natural Purple Kashmir Gemstone : No  – 100% natural Origin: Kashmir Birthstone: September Form: Rough / Uncut stones Use: Suitable for gem cutting, faceting, cabochon making, jewelry projects, or mineral collection Color: Natural purple tones Quality: Hand-selected rough with good potential for lapidary work Authenticity: Genuine natural gemstones, not synthetic or enhanced Is the purple Kashmir sapphire natural and untreated? Yes, the purple Kashmir sapphire is 100% natural and untreated. According to the given details, no heat or any other  has been applied. These are genuine natural rough sapphire gemstones from Kashmir. Is the rough sapphire suitable for cutting and faceting? Yes, the rough sapphire is suitable for cutting and faceting. Based on the given details, the stones range in size from 1 carat up to 4.20 carats, making them appropriate for faceting, cabochon cutting, jewelry making, as well as gemstone collection.
-  Updated: 2026-07-08T21:20:24Z
+  Updated: 2026-12-02T20:15:10Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/facet_grade_Kashmir_sapphire.jpg?v=1769879163
   Price: $500.00 USD
 - [500 Carat Katlang topaz | Big Whole  ](https://www.gemstoneinsider.com/products/500-carat-rough-qatalang-topaz-parcel-big-whole--): Gemstone: Katlang Topaz (Rough / Uncut) Total Weight: Approx. 500 carats (parcel) Individual Stone Size: 2 carats up to 80 carats Colour: Golden & Pink : No  (Natural) Origin: Pakistan Use: Ideal for faceting, cabochon cutting, lapidary work, and gemstone collections Birthstone: November Condition: Natural rough crystals with original surfaces Quality: Attractive colour material suitable for cutters and collectors Is the Katlang Topaz natural and untreated? Yes, the Katlang Topaz is natural and untreated. it has no  and comes in its natural rough form from Pakistan. What is the size and weight range of the rough stones? The rough stones have a total weight of approximately 500 carats, with individual stone sizes ranging from 2 carats up to 80 carats.
-  Updated: 2026-07-08T21:20:25Z
+  Updated: 2026-12-04T00:52:35Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -1019,7 +1019,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Facet_Grade_Rough.jpg?v=1769682138
   Price: $350.00 USD
 - [100 Carat Rough Iolite For Cutting](https://www.gemstoneinsider.com/products/100-carat-natural-rough-iolite-gemstone): Total Weight: 100 carats (natural rough gemstone lot)Gemstone: Genuine Iolite (Cordierite)Color: Natural bluish grey hueStone Sizes: Ranging from 1.7 carat up to 10 carats per pieceForm: Rough / Uncut gemstonesOrigin: MadagascarTreatment: No  – completely naturalBirthstone Month: SeptemberIdeal For: Gem cutting, faceting, cabochon making, jewellery design, collectors, and lapidary work Is the rough iolite natural or treated? Yes, the rough iolite is 100% natural and untreated. it has no , and the bluish grey colour is completely natural. Is this rough good for faceting or only for cabochons? the rough iolite is suitable for faceting, cabochons, and other jewellery or lapidary work, as it comes in sizes ranging from 1.7 carat up to 10 carat and is natural and untreated.
-  Updated: 2026-07-08T21:20:26Z
+  Updated: 2026-12-04T00:52:36Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -1054,14 +1054,14 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/natural_Afghanite_rough.jpg?v=1769844060
   Price: $200.00 USD
 - [250 Carat raw Prasiolite Green Amethyst Rough Crystals](https://www.gemstoneinsider.com/products/250-carat-rough-green-amethyst-for-cutting): Stone Name: Green Amethyst (Prasiolite) Total Weight: 250 carats (lot) Individual Piece Size: From 11 carats up to 35 carats Form:rough stone, suitable for cutting and lapidary work Colour: Natural green  : Heat Origin: Brazil Birthstone Month: February Quality: Rough stones with natural crystal structure and character Uses: Gem cutting, faceting, cabochons, lapidary projects, gemstone collection What is the origin of the green amethyst? The green amethyst (Prasiolite) originates from Brazil, a well-known source for high-quality natural green amethyst stones. What is the best use for rough green amethyst? Green amethyst crystal rough is best used for gem cutting, faceting, cabochons, lapidary projects, and gemstone collections. Its natural crystal structure and rough form make it ideal for creating polished gemstones and custom jewelry pieces.
-  Updated: 2026-07-08T21:20:28Z
+  Updated: 2026-12-02T20:15:11Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/natural_prasiolite_rough.jpg?v=1769795718
   Price: $300.00 USD
 - [275 Carat Peridot Rough Lot](https://www.gemstoneinsider.com/products/275-carat-rough-peridot-stone-mix-parcel): Stone Name: Peridot Stones Total Weight: 275 Carat Stone Type: Natural Peridot Shape: Rough Stones Individual Sizes: 1 Carat up to 13 Carat Colour: Natural Green : No  Origin: Pakistan Birthstone: August Suitable for: Cutting, lapidary work, jewellery making, and collections Is the rough peridot natural and untreated8mm x 9mm x10mm The rough peridot is natural and untreated. It features a green colour, comes from Pakistan, and is suitable for cutting, jewellery making, and gemstone collections. What are the sizes and total weight available? The rough peridot parcel has a total weight of 275 Carat, with individual stone sizes ranging from 1 Carat up to 13 Carat.
-  Updated: 2026-10-25T05:10:40Z
+  Updated: 2026-12-04T00:52:37Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -1089,7 +1089,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Panjshir_beryl_emerald.jpg?v=1769845843
   Price: $1,350.00 USD
 - [400 Carat Apple Green Raw Peridot Stones](https://www.gemstoneinsider.com/products/400-carat-apple-colour-raw-peridot-stones): Product: Natural Raw Peridot StonesTotal Weight: 400 Carats (Lot)Individual Stone Size: Approx. 2 Carat up to 15 CaratColour: Apple Green Origin: PakistanBirthstone: AugustTreatment: 100% NaturalClarity: Slightly Included to Eye CleanCut/Form: Raw / UncutLuster: Natural Vitreous ShineUsage: Cutting, Faceting, Lapidary Work, CollectionQuality: Genuine Natural Peridot with Attractive Colour and Good Transparency Is peridot found in Pakistan? The origin of the peridot is Pakistan, which confirms that peridot is mined there. Is raw peridot expensive? Raw peridot is not very expensive. raw peridot is available in larger quantities, in various sizes (2 to 15 carats), and is natural, which makes it more affordable compared to many precious gemstones. Peridot is often used as an alternative to emerald because it has a similar green colour, especially the apple-green shade. Emerald is much more expensive than peridot because emerald is rarer, usually has more inclusions, and belongs to the beryl family, which is considered more valuable in the gemstone market. Due to its lower price, attractive colour, and natural beauty, peridot is a popular and budget-friendly substitute for emerald. What is the rarest colour of peridot? The rarest and most valuable colour of peridot is a pure, vivid apple green colour.The rough peridot stones have an apple green colour, which is highly desirable because it shows good quality and natural beauty without treatments.
-  Updated: 2026-10-25T05:10:13Z
+  Updated: 2026-12-04T00:52:37Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -1352,7 +1352,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
     Author: Samina Gulzar
     Tags: Faceting and Lapidary Tips
   - [Aquamarine Price Per Carat: How Much Is Aquamarine Worth?](https://www.gemstoneinsider.com/blogs/gemstone-insider/aquamarine-price-per-carat): Aquamarine Price Per Carat: How Much Is Aquamarine Worth?
-    Updated: 2026-10-07T11:36:14Z
+    Updated: 2026-12-04T17:30:05Z
     Author: Samina Gulzar
     Tags: A to Z Gemstones, Aquamarine, Beryl, Gemstone and Minerals Scinece
   - [ Gemstone Price Per Carat: What Determines Value?](https://www.gemstoneinsider.com/blogs/gemstone-insider/-gemstone-price-per-carat): What really determines  gemstone price per carat? A complete guide to color, clarity, cut, , origin, and carat weight, with a practical pricing model for sapphires, rubies, and emeralds.
