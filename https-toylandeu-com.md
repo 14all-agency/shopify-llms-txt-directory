@@ -12,7 +12,7 @@
 - Contact Email: Toys@toylandeu.com
 - Contact Phone: 19492595481
 - Address: 6547 North Academy Boulevard
-- Updated At: 2026-11-29T00:46:38.037Z
+- Updated At: 2026-12-06T00:53:16.899Z
 
 ## Products
 
@@ -125,7 +125,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Marble-Run-Building-Blocks-Maze-Toy-Set-for-Kids-Educational-Pipeline-50123812831571.webp?v=1792150740
     Price: $48.67 USD
 - [EC135 Brushless Remote Control Helicopter - 6CH Double Paddle Aileron](https://toylandeu.com/products/rc-ultimate-ec135-brushless-6ch-rc-helicopter-for-aerial-adventures): Experience Ultimate Control with the EC135 Brushless Remote Control Helicopter Remote Distance:  - ToylandEU
-  Updated: 2026-11-27T00:42:31Z
+  Updated: 2026-12-04T08:12:13Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -133,11 +133,11 @@
   - [dark khaki](https://toylandeu.com/products/rc-ultimate-ec135-brushless-6ch-rc-helicopter-for-aerial-adventures?variant=49041327522131)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/EC135-Brushless-Remote-Control-Helicopter-6CH-Double-Paddle-Aileron-50123821941075.webp?v=1792150741
-    Price: $334.99 USD
+    Price: $345.99 USD
   - [Blue](https://toylandeu.com/products/rc-ultimate-ec135-brushless-6ch-rc-helicopter-for-aerial-adventures?variant=49041327554899)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/EC135-Brushless-Remote-Control-Helicopter-6CH-Double-Paddle-Aileron-50123821973843.webp?v=1792150740
-    Price: $331.99 USD
+    Price: $338.99 USD
 - [RC Helicopter | 80 cm XY002 Dual Propeller | Toylandeu™](https://toylandeu.com/products/rc-80cm-led-dual-propeller-rc-helicopter-fly-with-anti-crash-tech): XY002 80 cm RC helicopter with dual propeller, LED lights and a 150 m range plus anti-crash design. Bring the fun home. Add it to your cart at Toylandeu™.
   Updated: 2026-11-27T00:42:40Z
   Vendor: ToylandEU
@@ -638,7 +638,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Ultimate-Volantex-Spitfire-EPP-400mm-RC-Warbird-with-Aerobatic-Key-50123843961171.webp?v=1792150785
     Price: $218.08 USD
 - [6CH Dual Brushless RC Helicopter | 120-150 m Range | Toylandeu™](https://toylandeu.com/products/rc-ultimate-6ch-brushless-rc-helicopter-with-app-control-3d-technology): 6CH dual brushless RC helicopter with a 120-150 m range, app control and 3D optical flow. Discover more at Toylandeu™ and add it to your collection today.
-  Updated: 2026-11-27T00:43:31Z
+  Updated: 2026-12-02T03:03:41Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -1079,95 +1079,81 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/12-Piece-Jujutsu-Kaisen-Gojo-Satoru-Figure-PVC-Models-Set-for-Kids-50123872141651.webp?v=1792150851
   Price: $77.63 USD
-- [Kawaii Jujutsu Kaisen 7.87" Plush Toy - Satoru Gojo & Getou Suguru](https://toylandeu.com/products/kawaii-jujutsu-kaisen-plush-set-adorable-satoru-gojo-getou-suguru): Experience the Magic of Kawaii  Kaisen with our Plush Toy Duo! Bring the enchanting world of  - ToylandEU
-  Updated: 2026-11-27T00:44:26Z
-  Vendor: ToylandEU
-  Product Type: Stuffed Animals
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Kawaii-Jujutsu-Kaisen-7-87-Plush-Toy-Satoru-Gojo-Getou-Suguru-50123874632019.webp?v=1792150859
-  - [black](https://toylandeu.com/products/kawaii-jujutsu-kaisen-plush-set-adorable-satoru-gojo-getou-suguru?variant=49041338466643)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Kawaii-Jujutsu-Kaisen-7-87-Plush-Toy-Satoru-Gojo-Getou-Suguru-50123874730323.webp?v=1792150868
-    Price: $29.63 USD
-  - [WHITE](https://toylandeu.com/products/kawaii-jujutsu-kaisen-plush-set-adorable-satoru-gojo-getou-suguru?variant=49041338499411)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Kawaii-Jujutsu-Kaisen-7-87-Plush-Toy-Satoru-Gojo-Getou-Suguru-50123874828627.webp?v=1792150867
-    Price: $29.92 USD
-[List Continued](https://toylandeu.com/a/llms-agent/llms.txt?shop=5b3581-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzMzMDY4NDY0NDY3LCJsYXN0X3ZhbHVlIjoiOTMzMzA2ODQ2NDQ2NyJ9)
+[List Continued](https://toylandeu.com/a/llms-agent/llms.txt?shop=5b3581-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzMzMDY4NDMxNjk5LCJsYXN0X3ZhbHVlIjoiOTMzMzA2ODQzMTY5OSJ9)
 
 ## Collections
 
 - [Water Toys | Water , Slides & Bubble Makers](https://toylandeu.com/collections/summer-water-toys): Water , slip n slides, bubble machines & more. Everything for backyard splash days. Free shipping!
-  Updated: 2026-11-25T07:58:09Z
-  Total Products: 606
+  Updated: 2026-12-05T04:32:09Z
+  Total Products: 605
 - [Toy Cars & Trucks](https://toylandeu.com/collections/cars-trucks): Race cars, monster trucks & everyday rides built for real play. Durable, fun & ready for adventure.
-  Updated: 2026-11-28T16:07:52Z
-  Total Products: 844
+  Updated: 2026-12-05T04:07:51Z
+  Total Products: 835
 - [Dolls](https://toylandeu.com/collections/dolls): Realistic and classic dolls in every skin tone, size & style. Play that reflects every child. Shop now!
-  Updated: 2026-11-28T09:43:10Z
-  Total Products: 1506
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 1503
 - [Educational Toys](https://toylandeu.com/collections/educational): Montessori sets, sensory boards & skill-building toys. Learning made fun for toddlers & kids. Shop now!
-  Updated: 2026-11-20T09:21:12Z
+  Updated: 2026-12-05T07:51:39Z
   Total Products: 239
 - [Best  Products](https://toylandeu.com/collections/best--products): Discover our Best  Products collection, featuring the hottest items that everyone is raving about!  Toyland EU - Free Shipping Worldwide.
-  Updated: 2026-11-29T00:31:11Z
-  Total Products: 62640
+  Updated: 2026-12-05T19:03:49Z
+  Total Products: 62495
 - [Newest Products](https://toylandeu.com/collections/newest-products): Newest Products Discover our Newest Products, where excitement meets innovation! This exclusive collection features the latest toys and more.
-  Updated: 2026-11-29T00:31:11Z
-  Total Products: 62647
+  Updated: 2026-12-05T19:03:49Z
+  Total Products: 62502
 - [Wooden Toys](https://toylandeu.com/collections/wooden-toys): Sustainable wooden toys, blocks & puzzles built for imaginative, screen-free play. Shop now!
-  Updated: 2026-11-28T13:26:04Z
-  Total Products: 800
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 795
 - [Toy Planes](https://toylandeu.com/collections/planes): RC planes, gliders & classic model aircraft for young pilots. Shop the skies today!
-  Updated: 2026-11-26T05:15:18Z
+  Updated: 2026-12-05T03:01:16Z
   Total Products: 247
 - [Kids Play Kitchen Toys](https://toylandeu.com/collections/kitchen): Play kitchens, pretend food & cooking sets for imaginative role play. Shop now!
-  Updated: 2026-11-29T00:26:34Z
-  Total Products: 126
+  Updated: 2026-12-05T18:26:36Z
+  Total Products: 123
 - [Bath Toys](https://toylandeu.com/collections/bath-toys): Fun, safe bath toys that turn bathtime into playtime. Shop now!
-  Updated: 2026-11-26T15:25:34Z
-  Total Products: 92
+  Updated: 2026-12-04T13:52:50Z
+  Total Products: 91
 - [Construction Toys | Building Sets & RC Construction Vehicles](https://toylandeu.com/collections/construction): Shop construction toys — hands-on building sets and RC construction vehicles like excavators & cranes. Educational, engaging play. Shop now!
-  Updated: 2026-11-29T00:26:34Z
-  Total Products: 358
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 357
 - [Farm Toys](https://toylandeu.com/collections/farming): Tractors, farm animals & barnyard playsets for hours of farm-life fun. Shop now!
-  Updated: 2026-11-26T05:04:48Z
+  Updated: 2026-12-05T10:05:49Z
   Total Products: 159
 - [Toddler & Preschool Toys | Early Learning & Development](https://toylandeu.com/collections/toddler-toys): Shop toddler and preschool toys — safe, non-toxic toys that build early learning skills through hands-on, sensory play. Shop now!
-  Updated: 2026-11-20T09:21:12Z
+  Updated: 2026-12-05T07:51:39Z
   Total Products: 239
 - [Teddy Bears](https://toylandeu.com/collections/teddy-bears): Classic teddy bears in every size, ready for a lifetime of hugs. Shop now!
-  Updated: 2026-11-25T12:15:27Z
+  Updated: 2026-12-05T09:57:31Z
   Total Products: 124
 - [Plush Toys](https://toylandeu.com/collections/plush-toys): Soft, huggable plushies and stuffed animals for kids of all ages. Shop now!
-  Updated: 2026-11-28T12:22:42Z
-  Total Products: 1933
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 1927
 - [Kids Musical Instruments](https://toylandeu.com/collections/musical-instruments): Guitars, keyboards, drums & xylophones for little musicians. Shop now!
-  Updated: 2026-11-26T05:19:19Z
-  Total Products: 176
+  Updated: 2026-12-04T17:39:34Z
+  Total Products: 175
 - [Puzzles](https://toylandeu.com/collections/puzzles): Jigsaw, 3D & wooden puzzles for all ages. Screen-free fun, shop now!
-  Updated: 2026-11-28T12:22:41Z
-  Total Products: 792
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 791
 - [Board Games & Card Games](https://toylandeu.com/collections/games): Board games, card games & party games for the whole family. Shop now!
-  Updated: 2026-11-28T12:22:42Z
-  Total Products: 1049
+  Updated: 2026-12-04T16:37:38Z
+  Total Products: 1048
 - [STEM Toys](https://toylandeu.com/collections/experiments-science): Science kits, coding robots & engineering sets that make learning fun. Shop now!
-  Updated: 2026-11-28T12:22:42Z
+  Updated: 2026-12-05T12:13:47Z
   Total Products: 700
 - [Art & Writing Supplies](https://toylandeu.com/collections/writing-tools): Markers, sketchbooks & craft kits for young creators. Shop now!
-  Updated: 2026-11-28T12:22:41Z
-  Total Products: 820
+  Updated: 2026-12-05T09:43:42Z
+  Total Products: 819
 - [Craft Kits](https://toylandeu.com/collections/crafts): DIY craft kits, jewellery making & clay sets for creative hands-on fun. Shop now!
-  Updated: 2026-11-25T03:00:04Z
+  Updated: 2026-11-30T01:56:58Z
   Total Products: 12
 - [Baby Toys](https://toylandeu.com/collections/baby-toys): Safe sensory toys, rattles & teethers for newborns and infants. Shop now!
-  Updated: 2026-11-27T07:46:25Z
-  Total Products: 3166
+  Updated: 2026-12-05T10:20:15Z
+  Total Products: 3164
 - [Kids Wall Decor](https://toylandeu.com/collections/wall-design): Wall stickers, decals & posters for nurseries and playrooms. Shop now!
-  Updated: 2026-11-19T11:32:23Z
+  Updated: 2026-12-04T17:23:17Z
   Total Products: 60
 - [Sports Training Gear](https://toylandeu.com/collections/sports-training): Agility ladders, cones & fitness gear to train smarter and play harder. Shop now!
-  Updated: 2026-11-26T15:47:46Z
+  Updated: 2026-12-04T17:52:40Z
   Total Products: 398
 - [NEW](https://toylandeu.com/collections/new): Shop the latest new toys, games & collectibles at Toyland EU. Fresh arrivals updated regularly across all categories. See what's new!
   Updated: 2026-11-12T15:54:28Z
@@ -1176,58 +1162,58 @@
   Updated: 2026-11-12T15:54:28Z
   Total Products: 5
 - [Stickers](https://toylandeu.com/collections/stickers): Sticker books, reward stickers & holographic sets for kids. Shop now!
-  Updated: 2026-11-25T03:01:00Z
+  Updated: 2026-12-04T17:23:17Z
   Total Products: 100
 - [Kids Boots](https://toylandeu.com/collections/boots): Wellies, snow boots & waterproof styles built for every kind of weather. Shop now!
-  Updated: 2026-11-19T12:08:12Z
+  Updated: 2026-12-04T18:07:45Z
   Total Products: 352
 - [Kids Sandals](https://toylandeu.com/collections/sandals): Lightweight velcro sandals & flip flops for warm-weather fun. Shop now!
-  Updated: 2026-11-19T11:48:01Z
+  Updated: 2026-12-04T14:56:27Z
   Total Products: 81
 - [Kids Footwear](https://toylandeu.com/collections/all-footwear): Trainers, school shoes, boots & sandals for every season. Shop now!
-  Updated: 2026-11-25T03:00:36Z
+  Updated: 2026-12-05T09:24:24Z
   Total Products: 427
 - [Kids Art Supplies](https://toylandeu.com/collections/art): Paint sets, drawing kits & colouring supplies for young artists. Shop now!
-  Updated: 2026-11-28T12:22:41Z
+  Updated: 2026-12-04T17:45:07Z
   Total Products: 139
 - [RC Toys](https://toylandeu.com/collections/rc-toys-remote-control-toys-hand-controlled): RC cars, drones & trucks for thrilling remote control fun. Shop now!
-  Updated: 2026-11-27T12:25:20Z
-  Total Products: 1158
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 1160
 - [Toy Trains](https://toylandeu.com/collections/trains): Wooden and electric train sets for toddlers, kids & collectors. Shop now!
-  Updated: 2026-11-28T04:52:18Z
-  Total Products: 219
+  Updated: 2026-12-05T12:13:46Z
+  Total Products: 218
 - [Robot Toys](https://toylandeu.com/collections/robots): Programmable and coding robots that teach tech through play. Shop now!
-  Updated: 2026-11-28T12:22:42Z
-  Total Products: 586
+  Updated: 2026-12-04T17:40:54Z
+  Total Products: 585
 - [Kids Coats & Jackets](https://toylandeu.com/collections/coats-jackets): Winter coats, rain jackets & fleeces built to keep kids warm and dry. Shop now!
-  Updated: 2026-11-26T05:19:19Z
+  Updated: 2026-12-04T18:09:41Z
   Total Products: 131
 - [Buy 1 Get 1 Free Toyland EU Toy Gift Cards](https://toylandeu.com/collections/gift-card-black-friday-best-black-friday-toy-): Looking for the best Black Friday toy deals? Don't miss out on our gift certificate offer! Buy 1 Get 1 Free on all Toyland Toy Gift Cards.
   Updated: 2026-11-12T15:54:29Z
   Total Products: 1
 - [Kites](https://toylandeu.com/collections/kites): Stunt kites, delta kites & novelty flyers for park & beach days. Shop now!
-  Updated: 2026-11-19T11:50:41Z
-  Total Products: 180
+  Updated: 2026-12-05T07:14:22Z
+  Total Products: 179
 - [Puppets](https://toylandeu.com/collections/puppets): Hand puppets, finger puppets & marionettes for creative storytelling. Shop now!
-  Updated: 2026-11-24T12:17:47Z
+  Updated: 2026-12-04T12:13:47Z
   Total Products: 95
 - [Kids Backpacks](https://toylandeu.com/collections/backpacks-rucksacks): Durable backpacks & character bags for school and everyday adventures. Shop now!
-  Updated: 2026-11-26T05:20:30Z
-  Total Products: 476
+  Updated: 2026-12-04T18:12:55Z
+  Total Products: 474
 - [Action Figures](https://toylandeu.com/collections/converter-figures-robot-toys-for-kids): Superhero, anime & movie action figures for kids and collectors alike. Shop now!
-  Updated: 2026-11-28T12:22:42Z
-  Total Products: 2844
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 2843
 - [Costumes & Cosplay | Halloween, KPop Demon Hunters & More](https://toylandeu.com/collections/creative-halloween-costumes): Shop costumes for every occasion — Halloween, cosplay & KPop Demon Hunters costumes (Rumi, Zoey, Mira) for kids and fans. Shop now!
-  Updated: 2026-11-28T12:22:42Z
+  Updated: 2026-12-05T12:13:47Z
   Total Products: 2180
 - [Personalized Sports Gear](https://toylandeu.com/collections/personalized-kids-sports-gear): Custom name & number jerseys for kids and adults. The perfect sports gift. Shop now!
-  Updated: 2026-11-19T11:36:21Z
+  Updated: 2026-12-04T10:44:06Z
   Total Products: 172
 - [TT Shop](https://toylandeu.com/collections/usa-tiktok-shipping): Shop trending toys, plush, and collectibles from ToylandEU™'s TT Shop collection, curated for fast USA shipping.
-  Updated: 2026-11-28T12:22:41Z
+  Updated: 2026-12-05T12:13:47Z
   Total Products: 1052
 - [Cross Stitch Kits](https://toylandeu.com/collections/cross-stitch): Cross stitch kits & embroidery sets for beginners and pros alike. Shop now!
-  Updated: 2026-11-19T10:55:52Z
+  Updated: 2026-12-04T10:55:39Z
   Total Products: 97
 - [Punch Needle & Needlepoint](https://toylandeu.com/collections/punch-needle-needlepoint): Relaxing punch needle & needlepoint kits for teens and adults. Shop now!
   Updated: 2026-11-19T10:55:54Z
@@ -1236,79 +1222,79 @@
   Updated: 2026-11-12T15:54:29Z
   Total Products: 4
 - [Building Block Sets | Compatible Bricks & MOC Kits](https://toylandeu.com/collections/moc-blocks-bricks): Shop building block sets and compatible brick kits — MOC builds, Technic-style sets & more. A great alternative for builders of all ages. Shop now!
-  Updated: 2026-11-28T12:22:41Z
-  Total Products: 893
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 892
 - [title parking descrip](https://toylandeu.com/collections/title-parking-descrip)
   Updated: 2026-01-18T12:40:55Z
   Total Products: 0
 - [Inflatables](https://toylandeu.com/collections/inflatables-summer-toys): Pool floats, bouncy castles & water slides for backyard summer fun. Shop now!
-  Updated: 2026-11-26T05:21:24Z
-  Total Products: 860
+  Updated: 2026-12-05T09:25:01Z
+  Total Products: 861
 - [USA Tariff-Free Toys](https://toylandeu.com/collections/usa-domestic-shipping): Toys shipped to the USA with no import duties or hidden fees. Shop now!
-  Updated: 2026-11-28T12:22:42Z
-  Total Products: 24587
+  Updated: 2026-12-05T19:03:49Z
+  Total Products: 24585
 - [Phonics & Math Toys](https://toylandeu.com/collections/language-math): Alphabet puzzles, math games & phonics toys for early learners. Shop now!
-  Updated: 2026-11-28T10:49:15Z
-  Total Products: 733
+  Updated: 2026-12-05T07:51:39Z
+  Total Products: 732
 - [Montessori Toys](https://toylandeu.com/collections/montessori): Wooden, sensory & practical-life toys for child-led learning. Shop now!
-  Updated: 2026-11-20T09:21:12Z
+  Updated: 2026-12-05T07:51:39Z
   Total Products: 239
 - [Labubu Gear](https://toylandeu.com/collections/labubu-style-clothes-accessories): Labubu figures, plush toys & blind boxes for collectors and fans. Shop now!
-  Updated: 2026-11-24T09:41:58Z
+  Updated: 2026-12-04T18:11:23Z
   Total Products: 175
 - [Officially Licensed Team Fan Gear | NFL, NBA, MLB, NHL, MLS & NCAA](https://toylandeu.com/collections/nfl-nba-mlb-nhl-mls-ncaa): Shop officially licensed NFL, NBA, MLB, NHL, MLS & NCAA team fan gear — license plate frames, mugs, flags, apparel & more. Free worldwide shipping. Shop now!
   Updated: 2026-11-27T12:25:20Z
   Total Products: 20041
 - [APPPlaza - Best Sellers](https://toylandeu.com/collections/appplaza-best-sellers): Browse ToylandEU™'s best- toys, collectibles, and children's products across every category - customer favorites loved worldwide.
-  Updated: 2026-11-29T00:31:11Z
-  Total Products: 62654
+  Updated: 2026-12-05T19:03:49Z
+  Total Products: 62509
 - [Winter Gear](https://toylandeu.com/collections/winter): Thermal hats, gloves & scarves to keep kids warm all winter. Shop now!
-  Updated: 2026-11-19T12:00:26Z
+  Updated: 2026-12-04T17:25:08Z
   Total Products: 356
 - [Reborn Baby Dolls | Lifelike Realistic Newborn Dolls](https://toylandeu.com/collections/reborn-dolls): Shop lifelike reborn baby dolls — realistic newborn dolls in silicone & cloth-body styles. Handcrafted detail, perfect for collectors & gifts. Shop now!
-  Updated: 2026-11-28T09:43:10Z
+  Updated: 2026-12-05T10:20:15Z
   Total Products: 309
 - [Die-Cast Toy Vehicles | Cars, Trucks & Collectible Models](https://toylandeu.com/collections/die-cast-toys): Shop die-cast toy vehicles — cars, trucks & collectible models for kids and collectors. Unique gifts built to last. Shop now!
-  Updated: 2026-11-28T16:07:52Z
-  Total Products: 3323
+  Updated: 2026-12-05T16:08:06Z
+  Total Products: 3254
 - [new descrip](https://toylandeu.com/collections/new-descrip)
-  Updated: 2026-11-27T17:15:24Z
+  Updated: 2026-12-01T15:20:48Z
   Total Products: 62
 - [LEGO® Official Collectibles](https://toylandeu.com/collections/lego®-official-collectibles): Official LEGO Icons, Art & Technic sets for  builders and collectors. Shop now!
-  Updated: 2026-11-28T12:22:42Z
+  Updated: 2026-12-05T12:13:47Z
   Total Products: 403
 - [Funko Pop Figures](https://toylandeu.com/collections/funko): Funko Pop vinyl figures from movies, TV, gaming & anime. Shop now!
-  Updated: 2026-11-28T20:49:36Z
-  Total Products: 1492
+  Updated: 2026-12-05T15:54:22Z
+  Total Products: 1487
 - [bulk edit 1](https://toylandeu.com/collections/bulk-edit-1): dsfadsaf
-  Updated: 2026-11-27T12:25:20Z
+  Updated: 2026-12-04T10:42:48Z
   Total Products: 76
 - [Minifigures](https://toylandeu.com/collections/minifigs-1): Rare & popular minifigs for builders, kids and collectors. Shop now!
-  Updated: 2026-11-29T00:15:00Z
-  Total Products: 4045
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 4040
 - [DIY Kits](https://toylandeu.com/collections/kits): Weaving, painting & sand art kits for fun, creative play. Shop now!
-  Updated: 2026-11-28T12:22:42Z
+  Updated: 2026-12-04T12:24:08Z
   Total Products: 27
 - [Custom Bobbleheads](https://toylandeu.com/collections/custom-bobble-heads): Personalised bobblehead figures for birthdays, weddings & unique gifts. Shop now!
   Updated: 2026-11-19T10:55:02Z
   Total Products: 5
 - [collective](https://toylandeu.com/collections/collective)
-  Updated: 2026-11-29T00:31:11Z
-  Total Products: 21898
+  Updated: 2026-12-05T18:26:36Z
+  Total Products: 21727
 - [Calming & Sensory Toys | Fidget Spinners & Sensory Tools](https://toylandeu.com/collections/calming-sensory-toys-fidget-spinners-stress-relief): Shop calming and sensory toys including fidget spinners, sensory boards, and ADHD-friendly fidget toys. Support focus and comfort. Shop now!
-  Updated: 2026-11-28T12:22:42Z
-  Total Products: 482
+  Updated: 2026-12-04T18:01:25Z
+  Total Products: 477
 - [Best Sellers](https://toylandeu.com/collections/best-sellers): Our top 25 most-loved toys, updated daily. See what's trending now. Shop now!
-  Updated: 2026-11-28T12:22:42Z
-  Total Products: 25
+  Updated: 2026-12-05T12:13:47Z
+  Total Products: 24
 - [Kids Shoes](https://toylandeu.com/collections/shoes): Sneakers, school shoes & sandals for boys, girls and toddlers. Shop now!
-  Updated: 2026-11-19T11:47:17Z
-  Total Products: 224
+  Updated: 2026-12-05T09:24:24Z
+  Total Products: 223
 - [Coloring & Activity Books](https://toylandeu.com/collections/coloring-activity-books): A collection of coloring books, color-by-number books, and drawing/activity books for kids, teens, and adults looking for a relaxing, screen-free creative outlet.
-  Updated: 2026-11-28T10:49:15Z
+  Updated: 2026-12-04T12:11:58Z
   Total Products: 43
 - [Toy Blasters, Archery & Gel  | Foam Darts, Airsoft & Bows](https://toylandeu.com/collections/toy-blasters-gel--foam-darts-airsoft-slingshots): Foam dart blasters, gel ball blasters, airsoft pistols and rifles, and slingshots for outdoor target practice and backyard battle games.
-  Updated: 2026-11-27T10:52:05Z
+  Updated: 2026-12-04T16:44:09Z
   Total Products: 656
 
 ## Blogs
@@ -2624,6 +2610,34 @@
     Updated: 2026-11-28T04:00:30Z
     Author: T. Holland 
     Tags: clean diecast cars, en
+  - [Kids Party Games That Work: Ideas by Age, With Rules](https://toylandeu.com/blogs/articles/kids-party-games): Kids party games that actually work: how to pick by age, 6-year-old favorites, easy Minute to Win It challenges, safety tips and prizes worth giving.
+    Updated: 2026-11-29T03:00:44Z
+    Author: T. Holland 
+    Tags: en, kids party games
+  - [Cuisenaire Rods Activities: 12 Hands-On Ideas by Age](https://toylandeu.com/blogs/articles/cuisenaire-rods-activities): Cuisenaire rods activities for home and classroom: free play, number sense, addition, multiplication, fractions and games, with step-by-step ideas by age.
+    Updated: 2026-11-30T01:30:49Z
+    Author: T. Holland 
+    Tags: cuisenaire rods activities, en
+  - [International Online Shopping Tips for US Buyers](https://toylandeu.com/blogs/articles/international-online-shopping-tips): Shopping from overseas stores as a US buyer? Learn how to vet a seller, check toy safety, estimate customs costs and protect your payment before you order.
+    Updated: 2026-12-01T05:00:35Z
+    Author: T. Holland 
+    Tags: en, international online shopping tips
+  - [Beginner Kite Tricks: 6 Easy Moves to Learn First](https://toylandeu.com/blogs/articles/beginner-kite-tricks): Easy kite tricks for beginners: the control skills to learn first, then stalls, axels and more, with wind speeds, line lengths and safety rules.
+    Updated: 2026-12-02T03:30:14Z
+    Author: T. Holland 
+    Tags: beginner kite tricks, en
+  - [Finger Puppets vs Hand Puppets: Which One to Buy](https://toylandeu.com/blogs/articles/finger-puppets-vs-hand-puppets): Finger puppets vs hand puppets: how each works, which ages suit them, safety basics and how to pick the right one for a child or classroom.
+    Updated: 2026-12-03T01:31:49Z
+    Author: T. Holland 
+    Tags: en, finger puppets vs hand puppets
+  - [Geoboard Activities: Shapes, Challenges and Ideas by Age](https://toylandeu.com/blogs/articles/geoboard-activities): Easy geoboard activities and challenges for ages 3 to 10: shape making, symmetry, area and perimeter, plus how to set up safely and choose the right level.
+    Updated: 2026-12-04T03:00:29Z
+    Author: T. Holland 
+    Tags: en, geoboard activities
+  - [Space Gifts for Kids: Ideas by Age That Get Played With](https://toylandeu.com/blogs/articles/space-gifts-for-kids): Space gifts for kids by age: building kits, solar system models, rockets and space-themed toys, plus the safety rules to check before you buy.
+    Updated: 2026-12-05T03:30:16Z
+    Author: T. Holland 
+    Tags: en, space gifts for kids
 
 ## Store Pages
 
