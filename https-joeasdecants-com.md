@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-03-26T00:24:38Z
 - Contact Email: joeadecants@gmail.com
-- Updated At: 2026-11-29T00:40:32.267Z
+- Updated At: 2026-12-06T00:42:08.773Z
 
 Joe A.’s Decants
 [!IMPORTANT]
@@ -1442,7 +1442,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $21.00 USD
 - [Le Mâle Le Parfum](https://joeasdecants.com/products/le-male-le-parfum): Top Notes: Cardamom Mid Notes: Lavender, Iris Base Notes: Vanilla, Oriental Notes, Woodsy Notes
-  Updated: 2026-11-21T02:00:26Z
+  Updated: 2026-12-05T20:34:55Z
   Vendor: Jean Paul Gaultier
   Product Type: Le Mâle Le Parfum
   Availability: Available
@@ -3277,7 +3277,7 @@ This document provides a structured overview of our offerings, brand standards, 
   Updated: 2026-11-18T18:23:44Z
   Total Products: 59
 - [All Products](https://joeasdecants.com/collections/catalog): All of Joe A.'s Products.
-  Updated: 2026-11-27T12:19:21Z
+  Updated: 2026-12-05T12:18:12Z
   Total Products: 2212
 - [The Adventurer](https://joeasdecants.com/collections/the-adventurer)
   Updated: 2026-11-18T18:23:44Z
