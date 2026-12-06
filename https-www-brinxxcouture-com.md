@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-09-21T14:43:25Z
 - Contact Email: support@brinxxcouture.com
-- Updated At: 2026-11-29T00:45:51.200Z
+- Updated At: 2026-12-06T00:48:59.680Z
 
 ## Products
 
@@ -29,7 +29,7 @@
     Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Versace-Bright-Crystal-Eau-De-Toilette-Brinxx-Couture-1268.jpg?v=1739985112
     Price: $130.00 USD
 - [Lux Mesh Bodycon Dress - Brinxx Couture](https://www.brinxxcouture.com/products/lux-mesh-bodycon-dress): Elevate your style with the Lux Mesh Bodycon Dress, featuring a layered mesh lining and a flattering V-neck. It's bubble sleeves add a touch of drama.
-  Updated: 2026-10-14T12:02:28Z
+  Updated: 2026-12-04T22:26:36Z
   Vendor: Brinxx Couture
   Product Type: 
   Availability: Available
@@ -39,7 +39,7 @@
     Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Lux-Mesh-Bodycon-Dress-Brinxx-Couture-320.jpg?v=1739985178
     Price: $49.99 USD
   - [M](https://www.brinxxcouture.com/products/lux-mesh-bodycon-dress?variant=41811281215670)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Lux-Mesh-Bodycon-Dress-Brinxx-Couture-320.jpg?v=1739985178
     Price: $49.99 USD
   - [L](https://www.brinxxcouture.com/products/lux-mesh-bodycon-dress?variant=41811281248438)
@@ -123,51 +123,6 @@
   - [3XL](https://www.brinxxcouture.com/products/bba2-24-bwd92223x-id-55591a?variant=41817929580726)
     Availability: Available
     Price: $79.99 USD
-- [Black Cable Pullover Top](https://www.brinxxcouture.com/products/her2-18-22921-black-id-57161): Imported 100% Acrylic Black
-  Updated: 2026-11-01T13:19:16Z
-  Vendor: Brinxx Couture
-  Product Type: Default
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Black-Cable-Pullover-Top-Brinxx-Couture-7937.jpg?v=1739985524
-  - [S](https://www.brinxxcouture.com/products/her2-18-22921-black-id-57161?variant=41863048233142)
-    Availability: Available
-    Price: $44.99 USD
-  - [M](https://www.brinxxcouture.com/products/her2-18-22921-black-id-57161?variant=41863048265910)
-    Availability: Not Available
-    Price: $44.99 USD
-  - [L](https://www.brinxxcouture.com/products/her2-18-22921-black-id-57161?variant=41863048298678)
-    Availability: Not Available
-    Price: $44.99 USD
-- [Mocha Cable Pullover Top - Brinxx Couture](https://www.brinxxcouture.com/products/mocha-cable-pullover-top): Stay cozy and stylish with our Mocha Cable Pullover Top. Made with high-quality material, this top offers a comfortable fit and a classic cable knit design. Perfect for any occasion.
-  Updated: 2026-11-01T13:19:16Z
-  Vendor: Brinxx Couture
-  Product Type: Default
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Mocha-Cable-Pullover-Top-Brinxx-Couture-9624.jpg?v=1739985546
-  - [S](https://www.brinxxcouture.com/products/mocha-cable-pullover-top?variant=41863051641014)
-    Availability: Available
-    Price: $44.99 USD
-  - [M](https://www.brinxxcouture.com/products/mocha-cable-pullover-top?variant=41863051673782)
-    Availability: Not Available
-    Price: $44.99 USD
-  - [L](https://www.brinxxcouture.com/products/mocha-cable-pullover-top?variant=41863051706550)
-    Availability: Not Available
-    Price: $44.99 USD
-- [Animal Print Black Dress - Brinxx Couture](https://www.brinxxcouture.com/products/cap2-24-cd2787-id-55570): Stand out from the crowd in this sexy Animal Print Black Dress at Brinxx Couture. Form fitting thigh length long sleeve dress. Great for evening, birthdays and the club.
-  Updated: 2026-10-28T08:42:56Z
-  Vendor: Brinxx Couture
-  Product Type: Dress
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Animal-Print-Long-Sleeve-Mock-Neck-Mini-Dress-Brinxx-Couture-5873.jpg?v=1739985568
-  - [S](https://www.brinxxcouture.com/products/cap2-24-cd2787-id-55570?variant=41866591731894)
-    Availability: Available
-    Price: $59.99 USD
-  - [M](https://www.brinxxcouture.com/products/cap2-24-cd2787-id-55570?variant=41866591764662)
-    Availability: Not Available
-    Price: $59.99 USD
-  - [L](https://www.brinxxcouture.com/products/cap2-24-cd2787-id-55570?variant=41866591797430)
-    Availability: Not Available
-    Price: $59.99 USD
 - [Printed Tierd Shirt Dress With Puff Sleeves - Brinxx Couture](https://www.brinxxcouture.com/products/printed-tierd-shirt-dress-with-puff-sleeves): Look your best in this Printed Tierd Shirt Dress With Puff Sleeves. Showing off your designer flair and showcasing your fashionable side.
   Updated: 2026-07-16T19:02:06Z
   Vendor: Brinxx Couture
@@ -1041,7 +996,7 @@
     Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Contrast-Fringe-Trim-Cover-Up-Dress-Brinxx-Couture-1909.jpg?v=1709286506
     Price: $33.00 USD
 - [Long Sleeve Round Neck Openwork Cover-Up](https://www.brinxxcouture.com/products/long-sleeve-round-neck-openwork-cover-up): Cover up in style with our Long Sleeve Openwork Cover-Up! Perfect for any occasion. Get affordable, stylish women's clothing at Brinxx Couture.
-  Updated: 2026-07-08T20:15:47Z
+  Updated: 2026-12-03T08:04:33Z
   Vendor: Brinxx Couture
   Product Type: 
   Availability: Available
@@ -2166,7 +2121,7 @@
   Updated: 2026-07-08T20:15:34Z
   Total Products: 0
 - [Dresses](https://www.brinxxcouture.com/collections/dresses): Discover elegant dresses for every occasion. From casual day dresses to formal evening gowns, find your perfect fit and style.
-  Updated: 2026-11-19T08:19:54Z
+  Updated: 2026-12-04T08:30:12Z
   Total Products: 244
 - [Beauty](https://www.brinxxcouture.com/collections/beauty): Discover curated beauty essentials from prestige brands. Premium skincare, makeup, and fragrances that elevate your daily ritual. Free shipping.
   Updated: 2026-07-08T21:35:27Z
@@ -2175,19 +2130,19 @@
   Updated: 2026-10-07T20:47:53Z
   Total Products: 66
 - [Plus Size Clothing](https://www.brinxxcouture.com/collections/plus-size-clothing-for-women): Discover stylish plus size clothing designed to celebrate your confidence. From dresses to activewear, find pieces that fit beautifully.
-  Updated: 2026-11-11T07:58:13Z
+  Updated: 2026-12-02T12:15:52Z
   Total Products: 41
 - [Activewear](https://www.brinxxcouture.com/collections/best-womens-activewear): Discover stylish activewear designed for performance and comfort. From leggings to sports bras, elevate your fitness wardrobe.
-  Updated: 2026-10-07T20:44:43Z
+  Updated: 2026-12-04T08:26:41Z
   Total Products: 17
 - [Accessories](https://www.brinxxcouture.com/collections/accessories): Discover curated accessories including jewelry, handbags, scarves, and belts. Elevate any outfit with refined finishing touches.
   Updated: 2026-10-07T20:47:50Z
   Total Products: 36
 - [Jackets](https://www.brinxxcouture.com/collections/womens-jackets): Discover refined jackets and outerwear for every season. From tailored blazers to cozy coats, find the perfect layer to elevate your style.
-  Updated: 2026-10-29T02:40:50Z
+  Updated: 2026-12-04T08:26:27Z
   Total Products: 25
 - [Tops](https://www.brinxxcouture.com/collections/womens-tops): Discover refined tops and blouses for every occasion. From casual tees to elegant blouses, find versatile pieces that elevate your wardrobe.
-  Updated: 2026-10-29T03:14:05Z
+  Updated: 2026-12-04T08:31:19Z
   Total Products: 50
 - [Bottoms](https://www.brinxxcouture.com/collections/bottoms): Discover refined bottoms for every occasion. From tailored pants to flowing skirts, find versatile pieces that elevate your everyday style.
   Updated: 2026-10-07T20:47:36Z
@@ -2202,7 +2157,7 @@
   Updated: 2026-10-07T20:47:33Z
   Total Products: 11
 - [Sleepwear](https://www.brinxxcouture.com/collections/womens-sleepwear): Discover comfortable sleepwear and pajamas for restful nights. From cozy sets to elegant robes, find pieces for relaxation.
-  Updated: 2026-10-07T20:45:42Z
+  Updated: 2026-12-04T08:29:46Z
   Total Products: 5
 - [Wigs](https://www.brinxxcouture.com/collections/wigs): Discover high-quality wigs in various styles and colors. From natural looks to bold transformations, find your perfect hair.
   Updated: 2026-09-07T16:24:23Z
@@ -2214,10 +2169,10 @@
   Updated: 2026-07-08T21:35:02Z
   Total Products: 1
 - [Swimwear](https://www.brinxxcouture.com/collections/womens-swimwear): Discover stylish swimwear for every body. From classic bikinis to elegant one-pieces, find the perfect suit for sun and surf.
-  Updated: 2026-10-07T20:48:04Z
+  Updated: 2026-12-04T08:27:54Z
   Total Products: 46
 - [On ](https://www.brinxxcouture.com/collections/): Shop our biggest ! Save up to 70% on women's clothing, dresses, tops & accessories. Limited time offers on trendy fashion. Free shipping on all orders.
-  Updated: 2026-10-17T01:43:11Z
+  Updated: 2026-12-02T12:15:52Z
   Total Products: 25
 - [Shapewear](https://www.brinxxcouture.com/collections/shapewear-for-women): Discover comfortable shapewear for smoothing and sculpting. From bodysuits to high-waist shorts, find confidence-boosting essentials.
   Updated: 2026-10-07T20:43:43Z
@@ -2226,7 +2181,7 @@
   Updated: 2026-10-15T11:17:04Z
   Total Products: 40
 - [Curvy & Confident Tops](https://www.brinxxcouture.com/collections/curvy-confident-tops): Shop stylish plus size tops at Brinxx Couture. Flattering blouses, tees & tunics in sizes XL-5XL. Free shipping on all orders. Embrace your curves.
-  Updated: 2026-11-16T08:31:53Z
+  Updated: 2026-12-04T08:27:40Z
   Total Products: 27
 - [Plus Size Dresses](https://www.brinxxcouture.com/collections/plus-size-dresses): Discover stylish plus size dresses for every occasion at Brinxx Couture. Shop now for trendy designs and unbeatable prices!
   Updated: 2026-11-11T07:58:13Z
@@ -2238,7 +2193,7 @@
   Updated: 2026-10-07T20:42:46Z
   Total Products: 14
 - [Plus Size Sets](https://www.brinxxcouture.com/collections/plus-size-sets): Discover stylish plus size clothing sets at Brinxx Couture. Shop matching tops and bottoms for a coordinated look.
-  Updated: 2026-10-07T20:45:03Z
+  Updated: 2026-12-02T12:15:52Z
   Total Products: 2
 - [Christmas Fashion](https://www.brinxxcouture.com/collections/christmas-fashion): Shop the latest Christmas fashion trends at Brinxx Couture! Find everything from festive dresses and sweaters to cozy pajamas and accessories.
   Updated: 2024-05-21T06:39:42Z
@@ -2259,10 +2214,10 @@
   Updated: 2026-10-30T19:19:55Z
   Total Products: 41
 - [Best Sellers](https://www.brinxxcouture.com/collections/best-sellers): Discover the best sellers in women’s clothing at our store. Shop trendy, stylish outfits perfect for every occasion. Free shipping on best sellers!
-  Updated: 2026-10-07T20:47:38Z
+  Updated: 2026-12-04T08:26:27Z
   Total Products: 13
 - [Jeans](https://www.brinxxcouture.com/collections/jeans): Find the perfect pair of jeans at Brinxx Couture. Shop our collection of stylish and comfortable jeans for women in various fits and styles.
-  Updated: 2026-10-07T20:44:08Z
+  Updated: 2026-12-04T08:29:51Z
   Total Products: 8
 - [Skirts](https://www.brinxxcouture.com/collections/skirts): Discover our collection of trendy skirts for women. From casual to dressy, find the perfect skirt for any occasion at Brinxx Couture.
   Updated: 2026-10-07T20:47:36Z
@@ -2271,7 +2226,7 @@
   Updated: 2026-10-07T20:44:30Z
   Total Products: 16
 - [Coats](https://www.brinxxcouture.com/collections/affordable-womens-coats-and-jackets): Explore our collection of women's coats. Shop winter, trench, wool, and more. Stay warm and stylish with our latest arrivals. Perfect for every season. Shop now
-  Updated: 2026-11-11T07:42:17Z
+  Updated: 2026-12-04T08:29:44Z
   Total Products: 41
 - [Scarves](https://www.brinxxcouture.com/collections/scarves): Add a touch of elegance to your outfit with our fashionable scarves. Shop a variety of styles and colors at Brinxx Couture.
   Updated: 2026-10-07T20:45:27Z
