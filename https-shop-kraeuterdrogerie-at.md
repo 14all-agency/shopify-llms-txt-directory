@@ -6,7 +6,7 @@
 - Timezone: Europe/Vienna
 - Created At: 2024-02-22T10:59:22Z
 - Contact Email: shop@kraeuterdrogerie.at
-- Updated At: 2026-11-29T01:01:30.366Z
+- Updated At: 2026-12-06T01:13:57.676Z
 
 ## Products
 
@@ -25,14 +25,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Oxymel-Wacholder-Wiener-Bezirksimkerie-Die-Kraeuterdrogerie_4cfef17f-9e47-4857-93bb-e1215f320f50.webp?v=1753207796
   Price: 11,50 € EUR
 - [Wiener Bezirks Oxymel - Ingwer-Kurkuma 100ml](https://shop.kraeuterdrogerie.at/products/wiener-bezirks-oxymel-ingwer-kurkuma-100ml): Oxymel - eine uralte Rezeptur Überlieferungen zu Oxymel und seiner Verwendung findet man schon in antiken Medizin- und Heilschriften, wie zum Beispiel von Galenus von Pergamon (129-199) oder auch im Mittelalter von Hildegard von Bingen. Honig und Essig - jedes für sich ein kraftvolles Hausmittel mit unzähligen positiven Eigenschaften - werden vermengt und als Draufgabe kann man dieses starke Gemisch auch noch mit (Heil-)Kräutern versetzen. Lange, lange Zeit hatte der sogenannte Sauerhonig seinen fixen Platz als Arzneiform bei Heiler:innen und Ärzt:innen. Tatsächlich ist der Trunk vielfältig einsetzbar: 1-2 Esslöffel pur eine halbe Stunde vor der ersten Mahlzeit, 1:10 verdünnt mit warmem oder kaltem Wasser oder - für noch mehr Erfrischung - mit kaltem Mineralwasser. Aber auch der Einsatz in der Küche lädt zum kreativen Experimentieren ein. Honig enthält über 180 verschiedene Inhaltsstoffe. Neben verschiedenen Zuckerarten kommen Vitamine, Mineralstoffe, Flavonoide und Polyphenole (wirken als Antioxidantien) sowie Enzyme der Biene vor. Letztere sind unter anderem für die entzündungshemmende Wirkung von Honig verantwortlich. Die Kraft der Bienen, Mikroorganismen und Pflanzen Essig ist ein Fermentationsprodukt wobei der Alkohol eines Obstweines mithilfe von Mikroorganismen in Säure umgewandelt wird. Wegen seiner diätischen Wirkung wurde Essig schon von Hippokrates (Begründer der modernen Medizin) hoch gelobt. Sowohl Essig als auch Honig verfügen über eine starke Extraktionskraft. Gibt man also Kräuter oder Gewürze hinzu, werden die wertvollen ätherischen Öle sowie sekundäre Pflanzenstoffe schonend gelöst und im Honig-Essig-Trunk bestens konserviert. Für unsere Oxymele verwenden wir neben unserem Bio-Honig auch für die anderen Zutaten nur Produkte in kontrolliert biologischer Qualität von österreichischen Manufakturen, wie z.B. Sonnentor und Gölles.
-  Updated: 2026-11-21T10:40:05Z
+  Updated: 2026-11-30T16:55:41Z
   Vendor: Wiener Bezirksimkerei
   Product Type: Lebensmittel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Oxymel-Ingwer-Kurkuma-Wiener-Bezirksimkerie-Die-Kraeuterdrogerie.webp?v=1753207773
   Price: 11,50 € EUR
 - [Wiener Bezirks Oxymel - Heidelbeere 100ml](https://shop.kraeuterdrogerie.at/products/wiener-bezirks-oxymel-heidelbeere-100ml): Oxymel - eine uralte Rezeptur Überlieferungen zu Oxymel und seiner Verwendung findet man schon in antiken Medizin- und Heilschriften, wie zum Beispiel von Galenus von Pergamon (129-199) oder auch im Mittelalter von Hildegard von Bingen. Honig und Essig - jedes für sich ein kraftvolles Hausmittel mit unzähligen positiven Eigenschaften - werden vermengt und als Draufgabe kann man dieses starke Gemisch auch noch mit (Heil-)Kräutern versetzen. Lange, lange Zeit hatte der sogenannte Sauerhonig seinen fixen Platz als Arzneiform bei Heiler:innen und Ärzt:innen. Tatsächlich ist der Trunk vielfältig einsetzbar: 1-2 Esslöffel pur eine halbe Stunde vor der ersten Mahlzeit, 1:10 verdünnt mit warmem oder kaltem Wasser oder - für noch mehr Erfrischung - mit kaltem Mineralwasser. Aber auch der Einsatz in der Küche lädt zum kreativen Experimentieren ein. Honig enthält über 180 verschiedene Inhaltsstoffe. Neben verschiedenen Zuckerarten kommen Vitamine, Mineralstoffe, Flavonoide und Polyphenole (wirken als Antioxidantien) sowie Enzyme der Biene vor. Letztere sind unter anderem für die entzündungshemmende Wirkung von Honig verantwortlich. Die Kraft der Bienen, Mikroorganismen und Pflanzen Essig ist ein Fermentationsprodukt wobei der Alkohol eines Obstweines mithilfe von Mikroorganismen in Säure umgewandelt wird. Wegen seiner diätischen Wirkung wurde Essig schon von Hippokrates (Begründer der modernen Medizin) hoch gelobt. Sowohl Essig als auch Honig verfügen über eine starke Extraktionskraft. Gibt man also Kräuter oder Gewürze hinzu, werden die wertvollen ätherischen Öle sowie sekundäre Pflanzenstoffe schonend gelöst und im Honig-Essig-Trunk bestens konserviert. Für unsere Oxymele verwenden wir neben unserem Bio-Honig auch für die anderen Zutaten nur Produkte in kontrolliert biologischer Qualität von österreichischen Manufakturen, wie z.B. Sonnentor und Gölles.
-  Updated: 2026-11-13T17:10:36Z
+  Updated: 2026-11-30T16:55:37Z
   Vendor: Wiener Bezirksimkerei
   Product Type: Lebensmittel
   Availability: Available
@@ -74,11 +74,11 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Labdanum_RW_glas_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1755532630
   Price: 9,90 € EUR
 - [Zitronenverbene / Eisenkraut französisch 20g](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch-20g)
-  Updated: 2026-11-25T23:10:33Z
+  Updated: 2026-12-03T10:50:56Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Franzoesisches-Eisenkraut-ganz-Die-Kraeuterdrogerie-Copyright-Christoph-Moser.jpg?v=1753115964
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Franzoesisches-Eisenkraut-ganz_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138940
   Price: 3,20 € EUR
 - [Ut Öl 30ml](https://shop.kraeuterdrogerie.at/products/ut-oel-30ml)
   Updated: 2026-11-27T16:07:35Z
@@ -88,296 +88,241 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Bahnhof-Apotheke_Ut_Oel_30ml_Die-Kraeuterdrogerie_a780cbeb-b498-4b38-ba0f-70c16df0bf35.webp?v=1751581350
   Price: 10,50 € EUR
 - [Rosenblüten](https://shop.kraeuterdrogerie.at/products/rosenblueten)
-  Updated: 2026-11-25T23:17:21Z
+  Updated: 2026-12-01T21:10:48Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Rosenbluetenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587236
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Rose_Bluete-rund-offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie_a9c67232-0ecf-4f26-8310-6f685150aa18.webp?v=1796139610
   - [50g](https://shop.kraeuterdrogerie.at/products/rosenblueten?variant=48212427800914)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Rosenbluetenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587236
     Price: 6,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/rosenblueten?variant=48212427833682)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Rosenbluetenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587236
     Price: 10,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/rosenblueten?variant=48212427866450)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Rosenbluetenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587236
     Price: 15,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/rosenblueten?variant=48212427899218)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Rosenbluetenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587236
     Price: 21,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/rosenblueten?variant=48212427931986)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Rosenbluetenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587236
     Price: 25,00 € EUR
 - [Kornblume](https://shop.kraeuterdrogerie.at/products/kornblume)
-  Updated: 2026-11-25T23:13:56Z
+  Updated: 2026-12-02T19:18:38Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kornblume_Bluete_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587246
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kornblume_Bluete_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139431
   - [20g](https://shop.kraeuterdrogerie.at/products/kornblume?variant=48212429013330)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kornblume_Bluete_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587246
     Price: 8,00 € EUR
   - [50g](https://shop.kraeuterdrogerie.at/products/kornblume?variant=48212428882258)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kornblume_Bluete_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587246
     Price: 18,20 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/kornblume?variant=48212428915026)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kornblume_Bluete_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587246
     Price: 35,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/kornblume?variant=48212428947794)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kornblume_Bluete_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587246
     Price: 52,50 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/kornblume?variant=48212428980562)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kornblume_Bluete_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587246
     Price: 70,00 € EUR
 - [Zitronenverbene / Eisenkraut französisch](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch)
-  Updated: 2026-11-25T23:10:41Z
+  Updated: 2026-12-02T19:05:12Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Franzoesisches-Eisenkraut-ganz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser_7d3e85be-ee01-4b68-95b9-0505031e24e1.jpg?v=1748587266
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Franzoesisches-Eisenkraut-ganz_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138940
   - [20g](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch?variant=52607807619410)
     Availability: Available
     Price: 3,40 € EUR
   - [50g](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch?variant=48212429701458)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Franzoesisches-Eisenkraut-ganz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser_7d3e85be-ee01-4b68-95b9-0505031e24e1.jpg?v=1748587266
     Price: 6,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch?variant=48212429734226)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Franzoesisches-Eisenkraut-ganz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser_7d3e85be-ee01-4b68-95b9-0505031e24e1.jpg?v=1748587266
     Price: 12,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch?variant=48212429766994)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Franzoesisches-Eisenkraut-ganz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser_7d3e85be-ee01-4b68-95b9-0505031e24e1.jpg?v=1748587266
     Price: 18,00 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch?variant=48212429799762)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Franzoesisches-Eisenkraut-ganz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser_7d3e85be-ee01-4b68-95b9-0505031e24e1.jpg?v=1748587266
     Price: 24,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch?variant=48212429832530)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Franzoesisches-Eisenkraut-ganz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser_7d3e85be-ee01-4b68-95b9-0505031e24e1.jpg?v=1748587266
     Price: 28,50 € EUR
 - [Berberitzenfrucht](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht): Fructus Berberidis Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:08:30Z
+  Updated: 2026-12-02T15:22:04Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Berberitzenfrucht_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587276
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Berberitzenfrucht_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138942
   - [50g](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht?variant=48212430225746)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Berberitzenfrucht_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587276
     Price: 6,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht?variant=48212430258514)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Berberitzenfrucht_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587276
     Price: 10,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht?variant=48212430291282)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Berberitzenfrucht_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587276
     Price: 15,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht?variant=48212430324050)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Berberitzenfrucht_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587276
     Price: 21,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht?variant=48212430356818)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Berberitzenfrucht_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587276
     Price: 25,00 € EUR
 - [Katzenkralle](https://shop.kraeuterdrogerie.at/products/katzenkralle)
-  Updated: 2026-11-25T23:14:21Z
+  Updated: 2026-12-02T18:47:53Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Katzenkralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587285
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Katzenkralle_Rinde_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139431
   - [50g](https://shop.kraeuterdrogerie.at/products/katzenkralle?variant=48212430946642)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Katzenkralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587285
     Price: 6,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/katzenkralle?variant=48212430979410)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Katzenkralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587285
     Price: 10,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/katzenkralle?variant=48212431012178)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Katzenkralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587285
     Price: 15,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/katzenkralle?variant=48212431044946)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Katzenkralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587285
     Price: 21,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/katzenkralle?variant=48212431077714)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Katzenkralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587285
     Price: 25,00 € EUR
 - [Taubnesselkraut](https://shop.kraeuterdrogerie.at/products/taubnesselkraut)
-  Updated: 2026-11-25T23:18:42Z
+  Updated: 2026-12-02T19:23:57Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Taubnesselkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587294
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Taubnessel_Kraut_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139843
   - [50g](https://shop.kraeuterdrogerie.at/products/taubnesselkraut?variant=48212431569234)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Taubnesselkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587294
     Price: 4,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/taubnesselkraut?variant=48212431602002)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Taubnesselkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587294
     Price: 8,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/taubnesselkraut?variant=48212431634770)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Taubnesselkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587294
     Price: 12,00 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/taubnesselkraut?variant=48212431667538)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Taubnesselkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587294
     Price: 16,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/taubnesselkraut?variant=48212431700306)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Taubnesselkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587294
     Price: 19,00 € EUR
 - [Frauenmantel](https://shop.kraeuterdrogerie.at/products/frauenmantel)
-  Updated: 2026-11-28T12:00:08Z
+  Updated: 2026-12-01T19:12:07Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Frauenmantel-geschnitten-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587304
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Frauenmantel-geschnitten-krt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138940
   - [50g](https://shop.kraeuterdrogerie.at/products/frauenmantel?variant=48212432093522)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Frauenmantel-geschnitten-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587304
     Price: 3,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/frauenmantel?variant=48212432126290)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Frauenmantel-geschnitten-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587304
     Price: 6,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/frauenmantel?variant=48212432159058)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Frauenmantel-geschnitten-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587304
     Price: 9,00 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/frauenmantel?variant=48212432191826)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Frauenmantel-geschnitten-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587304
     Price: 12,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/frauenmantel?variant=48212432224594)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Frauenmantel-geschnitten-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587304
     Price: 14,30 € EUR
 - [Orangenschale süß](https://shop.kraeuterdrogerie.at/products/orangenschale-suess)
-  Updated: 2026-11-25T23:17:05Z
+  Updated: 2026-12-02T18:30:35Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenschale-suess_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587314
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Orange_suess_Schale-rund-offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie_61d94627-50c1-435b-90a6-a0ab630d0b3c.webp?v=1796139568
   - [50g](https://shop.kraeuterdrogerie.at/products/orangenschale-suess?variant=48212432552274)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenschale-suess_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587314
     Price: 3,50 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/orangenschale-suess?variant=48212432585042)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenschale-suess_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587314
     Price: 5,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/orangenschale-suess?variant=48212432617810)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenschale-suess_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587314
     Price: 8,30 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/orangenschale-suess?variant=48212432650578)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenschale-suess_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587314
     Price: 11,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/orangenschale-suess?variant=48212432683346)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenschale-suess_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587314
     Price: 13,10 € EUR
 - [Maishaar / Maisgriffel](https://shop.kraeuterdrogerie.at/products/maishaar-maisgriffel)
-  Updated: 2026-11-25T23:15:32Z
+  Updated: 2026-12-03T10:33:43Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Maishaar_Mausgriffel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587325
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Maisgriffel_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139569
   - [50g](https://shop.kraeuterdrogerie.at/products/maishaar-maisgriffel?variant=48212433371474)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Maishaar_Mausgriffel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587325
     Price: 4,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/maishaar-maisgriffel?variant=48212433404242)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Maishaar_Mausgriffel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587325
     Price: 6,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/maishaar-maisgriffel?variant=48212433437010)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Maishaar_Mausgriffel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587325
     Price: 9,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/maishaar-maisgriffel?variant=48212433469778)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Maishaar_Mausgriffel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587325
     Price: 13,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/maishaar-maisgriffel?variant=48212433502546)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Maishaar_Mausgriffel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587325
     Price: 15,50 € EUR
 - [Hirtentäschel](https://shop.kraeuterdrogerie.at/products/hirtentaeschel)
-  Updated: 2026-11-25T23:12:29Z
+  Updated: 2026-12-02T19:13:08Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Hirtentaeschel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587333
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Hirtentaeschel_Kraut_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139430
   - [50g](https://shop.kraeuterdrogerie.at/products/hirtentaeschel?variant=48212434125138)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Hirtentaeschel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587333
     Price: 3,50 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/hirtentaeschel?variant=48212434157906)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Hirtentaeschel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587333
     Price: 5,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/hirtentaeschel?variant=48212434190674)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Hirtentaeschel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587333
     Price: 8,30 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/hirtentaeschel?variant=48212434223442)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Hirtentaeschel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587333
     Price: 11,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/hirtentaeschel?variant=48212434256210)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Hirtentaeschel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587333
     Price: 13,10 € EUR
 - [Heidekraut](https://shop.kraeuterdrogerie.at/products/heidekraut)
-  Updated: 2026-11-25T23:11:38Z
+  Updated: 2026-12-03T10:45:41Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Heidekraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587343
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Heidekraut_Kraut_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139431
   - [50g](https://shop.kraeuterdrogerie.at/products/heidekraut?variant=48212434911570)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Heidekraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587343
     Price: 3,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/heidekraut?variant=48212434944338)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Heidekraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587343
     Price: 6,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/heidekraut?variant=48212434977106)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Heidekraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587343
     Price: 9,00 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/heidekraut?variant=48212435009874)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Heidekraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587343
     Price: 12,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/heidekraut?variant=48212435042642)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Heidekraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587343
     Price: 14,30 € EUR
 - [Orange Love – Fruchtige Genussmischung](https://shop.kraeuterdrogerie.at/products/orange-love-60g): Der Duft von Orange und feinen Gewürzen in einer Tasse. Ein Tee für alle Sinne, der Wärme und Freude spendet. Ideal für Genießer.
-  Updated: 2026-10-21T18:04:20Z
+  Updated: 2026-12-01T17:23:25Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -429,7 +374,7 @@
     Availability: Available
     Price: 2,70 € EUR
 - [Stoffwechsel-Power Tee – Für die Figur | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/stoffwechsel-power-tee-120g): Unterstützt den Stoffwechsel und die Fettverbrennung. Ideal als Begleiter während einer Diät oder Entschlackungskur.
-  Updated: 2026-11-01T20:04:11Z
+  Updated: 2026-11-29T14:51:55Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -450,11 +395,11 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Magenstimmung-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761302638
   Price: 8,40 € EUR
 - [Hanftee – 40g](https://shop.kraeuterdrogerie.at/products/hanftee-40g): Zutaten: Zubereitung: 1 Teelöffel mit 1/4 Liter kochendem Wasser übergießen, 10 Minuten ziehen lassen.
-  Updated: 2026-11-25T23:11:18Z
+  Updated: 2026-12-03T10:36:31Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Hanftee-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587453
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Hanftee-krt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139428
   Price: 6,20 € EUR
 - [Stilltee – Unterstützt die Milchbildung sanft](https://shop.kraeuterdrogerie.at/products/stilltee-100g): Hochwertige, milchbildungsfördernde Kräuter für eine entspannte Stillzeit. Die bewährte Mischung aus der Kräuterdrogerie.
   Updated: 2026-10-14T19:20:56Z
@@ -555,33 +500,28 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/abwehrer.jpg?v=1715894958
   Price: 16,00 € EUR
 - [Zitronenverbene / Eisenkraut französisch geschnitten](https://shop.kraeuterdrogerie.at/products/zitronenverbene)
-  Updated: 2026-11-25T23:20:09Z
+  Updated: 2026-12-02T19:22:41Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zitroneverbene-KRT_Die-Kraeuterdrogerie_cChristoph-Moser.webp?v=1748587639
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Franzoesisches-Eisenkraut-geschnitten_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138940
   - [50g](https://shop.kraeuterdrogerie.at/products/zitronenverbene?variant=48212448543058)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zitroneverbene-KRT_Die-Kraeuterdrogerie_cChristoph-Moser.webp?v=1748587639
     Price: 7,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/zitronenverbene?variant=48212448575826)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zitroneverbene-KRT_Die-Kraeuterdrogerie_cChristoph-Moser.webp?v=1748587639
     Price: 12,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/zitronenverbene?variant=48212448608594)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zitroneverbene-KRT_Die-Kraeuterdrogerie_cChristoph-Moser.webp?v=1748587639
     Price: 18,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/zitronenverbene?variant=48212448641362)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zitroneverbene-KRT_Die-Kraeuterdrogerie_cChristoph-Moser.webp?v=1748587639
     Price: 25,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/zitronenverbene?variant=48212448674130)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zitroneverbene-KRT_Die-Kraeuterdrogerie_cChristoph-Moser.webp?v=1748587639
     Price: 29,70 € EUR
 - [Sanft Gestärkt – Abwehrkräfte für alle | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/sanft-gestaerkt-90g): Die milde Immun-Mischung für die ganze Familie. Schmeckt gut und stärkt die Widerstandskraft von Klein und Groß.
-  Updated: 2026-06-12T14:52:35Z
+  Updated: 2026-12-01T17:23:21Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -623,14 +563,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/18707_sternentraum_duftmischung_bio_pdp_jpg.webp?v=1748587697
   Price: 10,90 € EUR
 - [Zimt & Sterne Duftmischung 5ml](https://shop.kraeuterdrogerie.at/products/zimt-sterne-duftmischung-5ml): Winterliche Komposition mit Orange und erlesenen Gewürznoten von Zimt und Tonka. Der Duft nach Zimt und Orange erinnert unweigerlich an gemütliche Weihnachtstage zuhause, an frisches Gebäck und Zeit mit den Liebsten. Die winterliche Duftmischung Zimt & Sterne fängt die Erinnerung an diese zauberhaften Duftmomente ein. Ihre warme Komposition aus fruchtig-süßer Orange und erlesenen Gewürznoten von Zimt und Tonka versüßt kalte Wintertage und harmonisiert die Raumluft. Dieser Duft schenkt Winterstimmung, Inspiration und Gelassenheit in Wohn-, Schlaf- und Arbeitszimmern. Orange stimmungshebend Tonka wärmend Zimt anregend
-  Updated: 2026-11-07T11:30:35Z
+  Updated: 2026-12-01T14:19:20Z
   Vendor: Primavera
   Product Type: Aromatherapie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/zimt-und-sterne-bio-pdp_jpg.webp?v=1748587707
   Price: 10,90 € EUR
 - [Oh Tannenbaum, Aromamischung 5ml](https://shop.kraeuterdrogerie.at/products/oh-tannenbaum-aromamischung-5ml): Oh Tannenbaum, oh Nadeltraum, wie fein sind deine Düfte. Dein Duft tut Geist und Seele gut, entspannt, schenkt Kraft und frischen Mut. Oh Tannenbaum, oh Weihnachtstraum, wie fein sind deine Düfte! Aromamischung mit 100% naturreinen ätherischen Ölen (Fichte, Weisstanne, Zirbelkiefer u.a.).
-  Updated: 2026-11-18T15:15:36Z
+  Updated: 2026-12-01T12:09:38Z
   Vendor: Farfalla
   Product Type: Aromatherapie
   Availability: Available
@@ -671,6 +611,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/DesignohneTitel-2023-01-05T212752_412_1080x_jpg.webp?v=1748587766
   Price: 29,00 € EUR
+- [Vulva Fresh Intim-Pflegeöl 30ml](https://shop.kraeuterdrogerie.at/products/vulva-fresh-intim-pflegeoel-30ml): harmonisiert die Vaginalflora * stärkt die Schutzfunktion * antimikrobiell Vulva Fresh verleiht deiner Vulva einen vorbeugenden und begleitendenden Hautschutz gegen äußere Einflüsse wie beispielsweise Sauna, Schwimmbad oder dem Liebesakt. Naturreines Mandelöl mit beruhigendem Lavendel schenken rasche Linderung bei gereizten Vulvalippen. Schafgarbe und Niaouli sind bekannt für ihre reinigenden Eigenschaften und verleihen ein wohltuendes und regenerierendes Gefühl auf der Haut. Thymian Linalool ist stark und sanft zugleich und wirkt in Kombination mit hautberuhigendem Majoran geruchsbindend. Der heiter-erfrischende Duft der Grapefruit setzt Endorphine frei und regt den Hautstoffwechsel an. Eine wahre Wohltat für empfindliche Yonis. Inhalt: Natives süßes Mandelöl, äth. Öle aus: Lavendel fein, Palmarosa, Thymian Linalool, Niaouli, Grapefruit, Schafgarben, Jasmin, Absolue, Vitamin E
+  Updated: 2026-12-04T00:31:13Z
+  Vendor: Wilde Urnatur
+  Product Type: Naturkosmetik – Intimpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Vulva_Fresh_bearb_2_Quadrat_1080x_jpg.webp?v=1748587776
+  Price: 39,00 € EUR
 - [Womb Wisdom Unterbauch-Massageöl 30ml](https://shop.kraeuterdrogerie.at/products/womb-wisdom-unterbauch-massageoel-30ml): entspannend * ausgleichend * bringt Energie ins Fließen Basierend auf dem Wissen traditioneller Hebammen Guatemalas wurde dieses besondere Massageöl für den Unterbauch entwickelt. Pflanzenauszüge aus wilden Johanniskrautblüten lassen den Bauch in eine tiefe Entspannung kommen und blockierte Energie kommt wieder ins Fließen. Genieße diese samtig-warme Duft- Symphonie, welche ein rundum wohliges und umarmendes Gefühl verleiht. Die erdende Komposition reinster ätherischer Öle aus Kampfer, Zimt und Nelke durchwärmt deine gesamte Bauchregion und wird mit einem zart zitronigen Duft abgerundet. Die ausgleichend wirkende Rosengeranie mit ihrem feinen, blumigen Duft harmonisiert zudem den weiblichen Hormonhaushalt nachhaltig und beeinflusst das Gefühlsleben positiv. Inhalt: Sojaöl, Mandelöl, Jojobaöl, Johanniskrautöl, Lavendel fein, Rosengeranie, Nelkenknospe, Eukalyptus Staigeriana, Zimtrinde, Kampfer Wildwuchs, Vitamin E
   Updated: 2026-11-16T10:11:55Z
   Vendor: Wilde Urnatur
@@ -679,21 +626,21 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/DesignohneTitel-2022-12-24T015839_767_1080x_png.webp?v=1748587786
   Price: 39,00 € EUR
 - [Busen Schön Brust-Massageöl 30ml](https://shop.kraeuterdrogerie.at/products/busen-schoen-brust-massageoel-30ml): sanft umhüllend * duftig verwöhnend * wohltuend bei Spannungsgefühlen Busen Schön ist ein umhüllendes Brust-Massageöl, welches dich einlädt deine Brüste bewusster wahrzunehmen, sie liebevoll zu berühren und sie streichelzart zu pflegen. Tauche ein in ein intensives Blütenduft- Erlebnis aus tropischem Ylang-Ylang, frischem Lemongras und unwiderstehlichen Jasmin-Blüten. Die Selektion wertvoller Pflanzenöle wie schützendes Jojobaöl sowie durch Kaltpressung gewonnenes Mandelöl machen deine Brüste geschmeidig, zart und festigen das Bindegewebe. Brustmassage-Rituale fördern die Sensibilität in den Brüsten, stärken die innere Mitte und steigern die orgastische Fähigkeit nachhaltig. Inhalt: Sojaöl, Mandelöl, Jojobaöl, Johanniskrautöl, Ylang Ylang Öl, Orangeöl, Lavendelöl fein, Lemongras, Jasmin Absolue, Vitamin E
-  Updated: 2026-11-25T15:37:25Z
+  Updated: 2026-11-30T08:37:06Z
   Vendor: Wilde Urnatur
   Product Type: Massage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/DesignohneTitel-2022-12-24T015512_149_1080x_png.webp?v=1748587797
   Price: 39,00 € EUR
 - [Holy Yoni Intim-Massageöl 30ml](https://shop.kraeuterdrogerie.at/products/holy-yoni-intim-massageoel-30ml): intensiv-pflegend * befeuchtend * örend königlicher Duft Holy Yoni verwöhnt deine Yoni (Sanskrit: योनि: weibl. Intimbereich) mit köstlichen Blütenauszügen und edlem Mandelöl für wundervolle Selbstliebe-Rituale, wilde Liebesnächte und für die tägliche Intimpflege. Die Auswahl fein abgestimmter ätherischer Öle ist speziell für die Bedürfnisse der Yoni komponiert. Die Rose gilt seit der Antike als die „Königin der Blumen“. Sie symbolisiert die Vollkommenheit und ehrt das heilige Tor des Lebens und der zelebrierenden Lust. Der sinnliche Duft der persischen Damaszener-Rose verleiht deiner Yoni eine königliche Aura. Inhalt: Rosengeranienöl, Lavendelöl fein, Palmarosaöl, Jasminöl Absolue, echte persische Rose in Mandelöl und VitaminE
-  Updated: 2026-11-25T10:32:55Z
+  Updated: 2026-12-04T00:31:15Z
   Vendor: Wilde Urnatur
   Product Type: Massage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Holy_Yoni_bearb_Quadrat_1080x_jpg.webp?v=1748587806
   Price: 39,00 € EUR
 - [Intimpflegecreme Neroli Ylang 30ml](https://shop.kraeuterdrogerie.at/products/intimpflegecreme-neroli-ylang-30ml)
-  Updated: 2026-11-26T14:08:35Z
+  Updated: 2026-11-30T08:31:59Z
   Vendor: Bahnhof-Apotheke / Stadelmann
   Product Type: Rund um die Geburt
   Availability: Available
@@ -707,21 +654,21 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Bahnhof-Apotheke_Veilchenwurzel_Die-Kraeuterdrogerie.jpg?v=1751581093
   Price: 16,90 € EUR
 - [Rosmarinhydrolat 100ml](https://shop.kraeuterdrogerie.at/products/rosmarinhydrolat-100ml)
-  Updated: 2026-11-28T11:27:36Z
+  Updated: 2026-11-30T14:05:27Z
   Vendor: Bahnhof-Apotheke / Stadelmann
   Product Type: Aromatherapie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/rosmarinhydrolat_100ml_Stadelmann_Die-KraeuterdrogerieKopie_5db9b7bf-56aa-4af1-88a4-bcb5eccd56f1.webp?v=1748587845
   Price: 8,50 € EUR
 - [Ringelblumensalbe 120ml](https://shop.kraeuterdrogerie.at/products/ringelblumensalbe-120ml): Zur Pflege von wunder, irritierter Haut, nicht nur für den empfindlichen BabypoRingelblumen in Mandelöl; Wollwachs; Ringelblumentinktur, Bienenwachs
-  Updated: 2026-11-10T15:19:06Z
+  Updated: 2026-12-01T13:34:56Z
   Vendor: Bahnhof-Apotheke / Stadelmann
   Product Type: Rund um die Geburt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Bahnhof-Apotheke_Ringelblumensalbe_120ml_Die-Kraeuterdrogerie.webp?v=1751581265
   Price: 19,50 € EUR
 - [Hamamelis-Myrte Balsam 50ml](https://shop.kraeuterdrogerie.at/products/hamamelis-myrte-balsam-50ml): Wohltuend bei äußeren Hämorrhoiden. Zusammenziehend bei gestauten Gefäßen, pflegt irritierte und gereizte Haut, auch bei Rhagaden und Schürfwunden.Wollwachs; Hamamelishydrolat; Sheabutter; Johanniskraut in Olivenöl; Myrte, Zypresse, Lavendel, Meersalz
-  Updated: 2026-11-25T17:02:31Z
+  Updated: 2026-11-29T09:08:15Z
   Vendor: Bahnhof-Apotheke / Stadelmann
   Product Type: Rund um die Geburt
   Availability: Available
@@ -742,14 +689,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Jacobs_Vitamin_D3K2-1_Die-Kraeuterdrogerie.webp?v=1748587884
   Price: 23,90 € EUR
 - [Zink](https://shop.kraeuterdrogerie.at/products/zink-50-kapseln): – für die Immunabwehr – für die Fruchtbarkeit bei Männern – für gesunde Haut, Nägel und Haare 50 Kapseln - für die Immunabwehr - für die Fruchtbarkeit bei Männern - für gesunde Haut, Nägel und Haare Dieser wichtige Mineralstoff befindet sich in allen Organen, Geweben und Körperflüssigkeiten. Es wird für die Funktion von mehr als 70 Enzymen aller Enzymklassen benötigt. Die Form Bisglycinat sorgt für die effektive Absorption. Einen negativen Einfluss haben Phytinsäure aus Getreide, Oxalsäure (Spinat, Schokolade, Tee) und Calcium (Milchprodukte). Die Spirulina Alge ist reich an Zink und der seltenen SuperoxidDismutase, einem Enzym, das für den Schutz der Zellen vor schädlichen Superoxid-Radikalen verantwortlich ist. Kürbiskerne und Acaibeeren liefern Zink und Kupfer, die in einem gesunden Organismus immer im entsprechenden Gleichgewicht sein müssen. Verzehrempfehlung 1-2 Kapseln täglich zu den Mahlzeiten.
-  Updated: 2026-10-23T15:55:16Z
+  Updated: 2026-11-30T17:05:57Z
   Vendor: Terra Nova
   Product Type: Nahrungsergänzung
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zink-Terranova.jpg?v=1748587923
   Price: 16,70 € EUR
 - [Wiener Bezirks Oxymel - Heidelbeere 200ml](https://shop.kraeuterdrogerie.at/products/wiener-bezirks-oxymel-heidelbeere-200ml): Oxymel - eine uralte Rezeptur Überlieferungen zu Oxymel und seiner Verwendung findet man schon in antiken Medizin- und Heilschriften, wie zum Beispiel von Galenus von Pergamon (129-199) oder auch im Mittelalter von Hildegard von Bingen. Honig und Essig - jedes für sich ein kraftvolles Hausmittel mit unzähligen positiven Eigenschaften - werden vermengt und als Draufgabe kann man dieses starke Gemisch auch noch mit (Heil-)Kräutern versetzen. Lange, lange Zeit hatte der sogenannte Sauerhonig seinen fixen Platz als Arzneiform bei Heiler:innen und Ärzt:innen. Tatsächlich ist der Trunk vielfältig einsetzbar: 1-2 Esslöffel pur eine halbe Stunde vor der ersten Mahlzeit, 1:10 verdünnt mit warmem oder kaltem Wasser oder - für noch mehr Erfrischung - mit kaltem Mineralwasser. Aber auch der Einsatz in der Küche lädt zum kreativen Experimentieren ein. Honig enthält über 180 verschiedene Inhaltsstoffe. Neben verschiedenen Zuckerarten kommen Vitamine, Mineralstoffe, Flavonoide und Polyphenole (wirken als Antioxidantien) sowie Enzyme der Biene vor. Letztere sind unter anderem für die entzündungshemmende Wirkung von Honig verantwortlich. Die Kraft der Bienen, Mikroorganismen und Pflanzen Essig ist ein Fermentationsprodukt wobei der Alkohol eines Obstweines mithilfe von Mikroorganismen in Säure umgewandelt wird. Wegen seiner diätischen Wirkung wurde Essig schon von Hippokrates (Begründer der modernen Medizin) hoch gelobt. Sowohl Essig als auch Honig verfügen über eine starke Extraktionskraft. Gibt man also Kräuter oder Gewürze hinzu, werden die wertvollen ätherischen Öle sowie sekundäre Pflanzenstoffe schonend gelöst und im Honig-Essig-Trunk bestens konserviert. Für unsere Oxymele verwenden wir neben unserem Bio-Honig auch für die anderen Zutaten nur Produkte in kontrolliert biologischer Qualität von österreichischen Manufakturen, wie z.B. Sonnentor und Gölles.
-  Updated: 2026-11-06T12:02:47Z
+  Updated: 2026-11-30T16:55:37Z
   Vendor: Wiener Bezirksimkerei
   Product Type: Lebensmittel
   Availability: Available
@@ -790,13 +737,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kiefernsprossen.webp?v=1760181823
   Price: 3,50 € EUR
-- [Verbundenheit](https://shop.kraeuterdrogerie.at/products/verbundenheit): Der Heilige Hain Ob bewusst oder unbewusst: Wir alle sehnen uns nach tiefer Verbundenheit. Nicht nur mit anderen Menschen, sondern mit allem, was uns umgibt: Einer höheren Wirklichkeit, die alles durchdringt und die wir als Gott, Liebe oder Licht bezeichnen können. Eigentlich sind wir immer verbunden, denn es ist unsere wahre Natur. Wir sind ein Teil des großen Ganzen. Erfahren wir dieses Einssein in der Meditation, bei einem Spaziergang oder in einer intensiven Begegnung, ist es ein Geschenk, das uns tief im Herzen bewegt. Doch oft kommt uns dieses Gefühl im Alltag abhanden und wir leben in der Illusion der Trennung. In diesem Licht haben wir die Essenzen unserer Heilkräuterkerzen „Geist der Bäume“ miteinander verbunden, um einen Heiligen Hain zu schaffen. Es gab und gibt solche Haine in vielen Kulturen und Religionen auf der Welt. Erhabene Baumriesen stehen als starke Gemeinschaft zusammen und bilden einen Tempel, in dem diese Verbundenheit mit dem großen Ganzen schwingt. So ein göttlicher Wald ist eine Brücke zum unendlichen Raum, in dem sich Grenzen auflösen und Glückseligkeit und vollkommene Harmonie schwingen. ALLES und JEDER hat seinen Platz darin. Wir sind alle Mitgeschöpfe des Ganzen, so unterschiedlich wir auch sein mögen. Der Heilige Hain lässt uns erkennen, dass die Erde nicht bloß eine Ressource ist. Als ihre Bewohner sind wir verantwortlich für die Tiere und unseren gemeinsamen Lebensraum, die Natur. Letztendlich haben wir alle einen Heiligen Hain in uns, er ist ein Ort in uns selbst. Aus diesem Raum heraus, sehen und verstehen wir andere mit all ihrer Einzigartigkeit. Wohl kaum etwas ist erfüllender für uns, wenn wir uns ganz angenommen und anderen zugehörig fühlen. Pflegen wir diese Verbundenheit mit unseren Lieblingsmenschen mit Zeit und ungeteilter Aufmerksamkeit, kann der Heilige Hain in unser aller Herzen wieder wachsen und gedeihen. Deshalb können wir uns selbst und anderen kein schöneres Geschenk machen, als ihnen durch eine liebevolle Geste zu zeigen, dass wir ihnen ganz nahe sind und ihnen damit sagen: Wie schön, dass Du in meinem Leben bist. Im Heiligen Hain fließen alle Energien der Serie „Geist der Bäume“ zusammen, unterstützt vom erdigen Duft des Vetiver. Allgäuer Heilkräuterkerzen werden in einer kleinen Manufaktur von Hand hergestellt, bestehen aus 100% pflanzlichem Stearin und einer auf das jeweilige Lebensthema abgestimmten Mischung aus Pflanzenauszügen, Heilkräuteressenzen, ätherischen Ölen und mehr. Die Wirkungsweise ist ähnlich einer feinen Räucherung: Transformiert durch das Feuer wird die Information und Schwingung der Auszüge freigesetzt und unterstützt geistige Intentionen und mentale Absichten. Allgäuer Heilkräuterkerzen sind keine Duftkerzen im klassischen Sinn, sie brennen bis zu 40 Stunden und sind tropffrei, solange sie keiner Zugluft ausgesetzt sind. Mehr über Allgäuer Heilkräuterkerzen.
-  Updated: 2026-11-28T13:34:55Z
-  Vendor: Allgäuer Kräuterwerkstatt
-  Product Type: Kerzen
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/verbundenheit_07_800x800px.jpg?v=1748588030
-  Price: 21,90 € EUR
 - [Wertschätzung](https://shop.kraeuterdrogerie.at/products/wertschaetzung): Die Linde Wir alle wünschen uns, wertgeschätzt zu werden, so wie wir sind. Es ist ein Grundbedürfnis aller Lebewesen auf diesem Planeten und der Schlüssel für ein harmonisches Miteinander. Nur in einer wertschätzenden, wohlwollenden Atmosphäre können wir gedeihen und unsere besten Seiten entwickeln. Wertschätzung ist gleichsam eine Herz- und Geisteshaltung, auf die wir uns bewusst besinnen können: Wer und was ist es mir „wert“, meine Lebenszeit und meine Ressourcen zu investieren? Sie ist also ein Wegweiser, der uns zu einem (herz-)erfüllten Leben verhilft. Seit langer Zeit wird die Linde in Liedern besungen und in Mythen und Gedichten verehrt. Unter ihr saßen Alt und Jung beisammen, es wurde gelacht, getanzt und Hochzeit gefeiert. Noch heute ist sie der Mittelpunkt in vielen Dörfern und ein Symbol für Gemeinschaft, Miteinander und Heimat. So lädt die majestätische Linde uns ein, an ihren dicken Stamm anzulehnen und das sanfte Licht zu betrachten, das durch ihre freundlich grünen, herzförmigen Blätter fällt. Ihr Name bezieht sich auf ihr weiches, geschmeidiges Holz, das schon bei den Germanen als heilig galt. Ganz „linde“ zeigt sie uns, wie es sich anfühlt, von ihr umarmt zu werden. Damit öffnet sie uns ein Tor, uns selbst und andere wohlwollend zu betrachten und sich der Schätze, die jeder in sich trägt, bewusst zu werden und dankbar dafür zu sein. So fällt es uns leichter, unser Herz für die Bedürfnisse der anderen zu öffnen, denn es tut uns selbst gut, wenn wir ihnen zeigen, dass wir sie wertschätzen. Mit einem Lächeln, einer Umarmung oder diesem warmen Licht sagen wir: Ich mag Dich genauso wie Du bist! Die Linde wird begleitet von den herzwärmenden Ölen der Rosengeranie, von Tonka und Petit Grain. Allgäuer Heilkräuterkerzen werden in einer kleinen Manufaktur von Hand hergestellt, bestehen aus 100% pflanzlichem Stearin und einer auf das jeweilige Lebensthema abgestimmten Mischung aus Pflanzenauszügen, Heilkräuteressenzen, ätherischen Ölen und mehr. Die Wirkungsweise ist ähnlich einer feinen Räucherung: Transformiert durch das Feuer wird die Information und Schwingung der Auszüge freigesetzt und unterstützt geistige Intentionen und mentale Absichten. Allgäuer Heilkräuterkerzen sind keine Duftkerzen im klassischen Sinn, sie brennen bis zu 40 Stunden und sind tropffrei, solange sie keiner Zugluft ausgesetzt sind. Mehr über Allgäuer Heilkräuterkerzen.
   Updated: 2026-11-25T09:55:25Z
   Vendor: Allgäuer Kräuterwerkstatt
@@ -805,30 +745,25 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/wertschaetzung_06_800x800px.jpg?v=1748588040
   Price: 21,90 € EUR
 - [Eichenblätter](https://shop.kraeuterdrogerie.at/products/eichenblaetter)
-  Updated: 2026-11-25T23:10:17Z
+  Updated: 2026-12-02T18:54:48Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd_krt_Eichenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588051
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd_krt_Eichenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.webp?v=1796237523
   - [50g](https://shop.kraeuterdrogerie.at/products/eichenblaetter?variant=48212463485266)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd_krt_Eichenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588051
     Price: 3,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/eichenblaetter?variant=48212463518034)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd_krt_Eichenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588051
     Price: 6,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/eichenblaetter?variant=48212463550802)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd_krt_Eichenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588051
     Price: 9,00 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/eichenblaetter?variant=48212463583570)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd_krt_Eichenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588051
     Price: 12,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/eichenblaetter?variant=48212463616338)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd_krt_Eichenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588051
     Price: 14,30 € EUR
 - [Eistee N°2 – Die natürliche  Erfrischung | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/eistee-nr-2-100g): Schluss mit Fertig-Eistee! Unsere aromatische Kräuterbasis für den schnell zubereiteten, gesunden Eistee. Natürlich erfrischend.
   Updated: 2026-06-12T14:52:36Z
@@ -906,7 +841,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Lavendeloel_Nani-Wien.jpg?v=1748588200
   Price: 13,90 € EUR
 - [Deocreme Patchouli](https://shop.kraeuterdrogerie.at/products/deocreme-patchouli): erdig, rauchig, süßlicher Duft vegane Deocreme in Österreich produziert Die krautige Pflanze Patchouli (Pogostemon cablin) hat einen schweren und tiefen Geruch. Veredelt wurde er mit einem Hauch ätherischer Rosengeranie (Pelargonii odorantissimi). Das Ergebnis ist ein beruhigender, süßlich, intensiver Duft, der nicht nur jeder Frau, sondern auch jedem Mann schmeichelt. Das ätherische Patchouli Öl wirkt antibakteriell und stark feuchtigkeitsspendend und hat einen wahrnehmbaren Pheromoncharakter, daher wirkt es euphorisierend. Das Öl der Rosengeranie ist ein sehr ausgleichendes und stimmungsaufhellendes ätherisches Öl. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-24T17:20:37Z
+  Updated: 2026-12-04T00:31:15Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
@@ -941,32 +876,32 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Bergamottminze_top_SQ_Freig-Kopie.webp?v=1760351109
   Price: 16,90 € EUR
 - [Deocreme Rose](https://shop.kraeuterdrogerie.at/products/deocreme-rose): rosig süßer Duft vegane Deocreme in Österreich produziert Der Duft der Rose öffnet das Herz, heißt es. Rosenöl wirkt entspannend und löst durch sein warmes Aroma Ängste und Anspannungen. Es zählt seit jeher zu den edelsten und wertvollsten ätherischen Ölen: 5 Tonnen Rosenblätter werden benötigt um 1 Liter Rosenöl zu gewinnen. Diese Deocreme mit Rosenduft ist für Damen- als auch Herrenachseln wunderbar geeignet. Um den Duft abzurunden, wurde das enthaltene ätherische Rosenöl mit ätherischen Ölen von Palmarosa, Geranie und Zeder verfeinert. Der wohltuende Geruch der Rose entspannt, ihm wird eine erotisierende und anregende Wirkung zugesprochen. Rosenöl und Rosenhydrolat gehört in der fernöstlichen Medizin zu den wichtigsten Heilmitteln. Auch in Europa wird das kostbare Öl in der Aromatherapie und Aromapflege häufig verwendet. Ätherisches Rosenöl gilt zudem als wertvolle Zutat in der Komposition von Düften und Kosmetika. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-24T17:20:38Z
+  Updated: 2026-12-01T15:45:01Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Rose_top_SQ_Freig-Kopie.webp?v=1760352104
   Price: 16,90 € EUR
 - [Gelbwurz gemahlen  250g](https://shop.kraeuterdrogerie.at/products/gelbwurz-gemahlen-250g): Gelbwurz, ist ein Gewürz, das aus den getrockneten und pulverisierten Wurzeln der Kurkumapflanze gewonnen wird. Es ist vor allem für seine leuchtend goldgelbe Farbe bekannt, die von dem aktiven Inhaltsstoff Curcumin stammt. Geschmacklich ist gemahlene Kurkuma mild und leicht bitter, mit einem warmen, erdigen Aroma, das an eine Mischung aus Ingwer und Orange erinnert. Es ist weitaus milder als Ingwer und seine Hauptaufgabe ist es, eine subtile, warme Basis zu schaffen und Gerichten eine tiefgoldene Farbe zu verleihen. In der Küche ist Kurkumapulver ein unverzichtbarer Bestandteil fast jeder Curry-Mischung und findet breite Anwendung in südasiatischen, indischen und nordafrikanischen Gerichten. Es wird in Currys, Dals (Linsengerichten), Reisspeisen wie Pilaf, Suppen und Marinaden verwendet. Aufgrund seiner intensiven Färbekraft wird es auch als natürlicher Farbstoff eingesetzt. Auch außerhalb der Küche wird es in der Heilkunde geschätzt und ist ein Hauptbestandteil von "goldener Milch".
-  Updated: 2026-08-13T08:44:51Z
+  Updated: 2026-12-02T11:52:56Z
   Vendor: Die Kräuterdrogerie
   Product Type: Gewürze
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Gelbwurzel-Kurkuma_KRT_offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1752764054
   Price: 15,00 € EUR
 - [Soba Cha – 100g](https://shop.kraeuterdrogerie.at/products/soba-cha-100g)
-  Updated: 2026-11-25T23:18:22Z
+  Updated: 2026-12-02T18:48:54Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Soba-Cha-krt_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588278
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Soba-Cha-krt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139841
   Price: 7,00 € EUR
 - [Flohsamen – 150g](https://shop.kraeuterdrogerie.at/products/flohsamen-150g): Psyllii semen Bei Verstopfung: 1 Esslöffel voll Flohsamen 2- bis 3mal täglich unzerkleinert mit wenig Wasser vorquellen lassen und mit reichlich Flüssigkeit zu den Mahlzeiten einnehmen. Die Wirkung tritt nach 12 - 24 Stunden ein. Warnhinweis: Bei unklaren Bauchbeschwerden mit Verdacht auf Darmverschluss nicht anwenden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-09-03T13:49:07Z
+  Updated: 2026-12-02T09:54:30Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Flohsamen_Samen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588287
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Flohsamen_Samen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138942
   Price: 8,30 € EUR
 - [Silbermantel](https://shop.kraeuterdrogerie.at/products/silbermantel)
   Updated: 2026-11-25T23:18:22Z
@@ -997,120 +932,103 @@
     Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Rosenwurz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588317
     Price: 45,00 € EUR
 - [Rosenknospen](https://shop.kraeuterdrogerie.at/products/rosenknospen)
-  Updated: 2026-11-25T23:17:32Z
+  Updated: 2026-12-03T10:30:55Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Rosenknospen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588327
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Rosenknospen-Stack_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139610
   - [50g](https://shop.kraeuterdrogerie.at/products/rosenknospen?variant=48212474265938)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Rosenknospen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588327
     Price: 9,20 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/rosenknospen?variant=48212474298706)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Rosenknospen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588327
     Price: 17,00 € EUR
   - [Mini](https://shop.kraeuterdrogerie.at/products/rosenknospen?variant=53774370668882)
     Availability: Available
     Price: 3,90 € EUR
 - [Lapacho](https://shop.kraeuterdrogerie.at/products/lapacho)
-  Updated: 2026-11-25T23:14:43Z
+  Updated: 2026-12-03T10:29:29Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-LaPacho_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588337
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Lapacho_Rinde_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139490
   - [50g](https://shop.kraeuterdrogerie.at/products/lapacho?variant=48212474593618)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-LaPacho_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588337
     Price: 4,20 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/lapacho?variant=48212474626386)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-LaPacho_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588337
     Price: 7,00 € EUR
 - [Dillsamen](https://shop.kraeuterdrogerie.at/products/dillsamen)
-  Updated: 2026-11-25T23:09:21Z
+  Updated: 2026-12-03T10:49:14Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dillsamen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588347
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Dillsamen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138941
   - [50g](https://shop.kraeuterdrogerie.at/products/dillsamen?variant=48212474888530)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dillsamen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588347
     Price: 3,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/dillsamen?variant=48212474921298)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dillsamen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588347
     Price: 6,00 € EUR
 - [Brennnesselsamen](https://shop.kraeuterdrogerie.at/products/brennnesselsamen)
-  Updated: 2026-11-25T23:08:57Z
+  Updated: 2026-12-02T19:18:26Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Brennnesselsamen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588357
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Brennnesselsamen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.webp?v=1796236970
   - [50g](https://shop.kraeuterdrogerie.at/products/brennnesselsamen?variant=48212475216210)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Brennnesselsamen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588357
     Price: 6,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/brennnesselsamen?variant=48212475248978)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Brennnesselsamen_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588357
     Price: 10,50 € EUR
 - [Bohnenschale](https://shop.kraeuterdrogerie.at/products/bohnenschale)
-  Updated: 2026-11-25T23:08:55Z
+  Updated: 2026-12-03T10:46:54Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Bohnenschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588366
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Bohnenschale_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138941
   - [50g](https://shop.kraeuterdrogerie.at/products/bohnenschale?variant=48212475543890)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Bohnenschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588366
     Price: 4,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/bohnenschale?variant=48212475576658)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Bohnenschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588366
     Price: 6,50 € EUR
 - [Gelbwurzel](https://shop.kraeuterdrogerie.at/products/gelbwurz): Curcumae xanthorrhizae rhizoma Zur Steigerung des Gallenflusses bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit Wasser kochen und nach 15 Minuten abseihen. Alle 2 Stunden 1 Esslöffel voll einnehmen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:27:10Z
+  Updated: 2026-12-02T15:18:49Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gelbwurzel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588376
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Gelbwurz_Wurzel_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139430
   - [50g](https://shop.kraeuterdrogerie.at/products/gelbwurz?variant=48212476002642)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gelbwurzel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588376
     Price: 4,20 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/gelbwurz?variant=48212475871570)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gelbwurzel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588376
     Price: 7,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/gelbwurz?variant=48212475904338)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gelbwurzel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588376
     Price: 10,50 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/gelbwurz?variant=48212475969874)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gelbwurzel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588376
     Price: 14,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/gelbwurz?variant=48212475937106)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gelbwurzel_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588376
     Price: 16,70 € EUR
 - [Orangenblüte bitter](https://shop.kraeuterdrogerie.at/products/bitterorangenblueten): Aurantii amari flos auch Bitterorangenblüte Bei Erregungszuständen und Einschlafstörungen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich und vor dem Schlafengehen eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:24:40Z
+  Updated: 2026-12-02T15:20:52Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenblueten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588386
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Orange_Bluete_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139567
   - [40g](https://shop.kraeuterdrogerie.at/products/bitterorangenblueten?variant=53846839230802)
     Availability: Available
     Price: 5,60 € EUR
   - [50g](https://shop.kraeuterdrogerie.at/products/bitterorangenblueten?variant=48212476330322)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenblueten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588386
     Price: 6,50 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/bitterorangenblueten?variant=48212476363090)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Orangenblueten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588386
     Price: 11,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/bitterorangenblueten?variant=50461493657938)
     Availability: Available
@@ -1119,293 +1037,238 @@
     Availability: Available
     Price: 23,00 € EUR
 - [Teufelskrallenwurzel](https://shop.kraeuterdrogerie.at/products/teufelskrallenwurzel): Harpagophyti radix Anwendung als Tee bei Gelenksschmerzen. Bei Gelenksschmerzen 1 Teelöffel mit 300-500 ml kochendem Wasser übergießen und 8 Stunden bei Raumtemperatur stehen lassen, dann abseihen. In 3 Portionen über den Tag verteilt trinken. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:19:22Z
+  Updated: 2026-12-02T09:51:22Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Teufelskralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588396
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Teufelskralle_Wurzel_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139842
   - [50g](https://shop.kraeuterdrogerie.at/products/teufelskrallenwurzel?variant=48212477051218)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Teufelskralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588396
     Price: 5,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/teufelskrallenwurzel?variant=48212477083986)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Teufelskralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588396
     Price: 8,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/teufelskrallenwurzel?variant=48212477116754)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Teufelskralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588396
     Price: 12,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/teufelskrallenwurzel?variant=48212477149522)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Teufelskralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588396
     Price: 17,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/teufelskrallenwurzel?variant=48212477182290)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Teufelskralle_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588396
     Price: 20,20 € EUR
 - [Ehrenpreiskraut](https://shop.kraeuterdrogerie.at/products/ehrenpreiskraut): Herba Veronicae Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:09:57Z
+  Updated: 2026-12-02T15:34:46Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Ehrenpreis_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588407
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Ehrenpreis_Kraut_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138943
   - [50g](https://shop.kraeuterdrogerie.at/products/ehrenpreiskraut?variant=48212477673810)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Ehrenpreis_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588407
     Price: 4,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/ehrenpreiskraut?variant=48212477706578)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Ehrenpreis_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588407
     Price: 8,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/ehrenpreiskraut?variant=48212477739346)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Ehrenpreis_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588407
     Price: 12,00 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/ehrenpreiskraut?variant=48212477772114)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Ehrenpreis_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588407
     Price: 16,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/ehrenpreiskraut?variant=48212477804882)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Ehrenpreis_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588407
     Price: 19,00 € EUR
 - [Ingwerwurzel](https://shop.kraeuterdrogerie.at/products/ingwerwurzel): Zingiberis rhizoma Zur Vorbeugung gegen die Symptome der Reisekrankheit, wie Schwindel, Übelkeit und Erbrechen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 15 Minuten abseihen. Mehrmals täglich 1 Tasse Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:12:45Z
+  Updated: 2026-12-02T14:20:34Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Ingwerwurzel-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588418
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Ingwer_Wurzel_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139431
   - [50g](https://shop.kraeuterdrogerie.at/products/ingwerwurzel?variant=48212478132562)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Ingwerwurzel-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588418
     Price: 4,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/ingwerwurzel?variant=48212478165330)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Ingwerwurzel-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588418
     Price: 6,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/ingwerwurzel?variant=48212478198098)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Ingwerwurzel-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588418
     Price: 9,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/ingwerwurzel?variant=48212478230866)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Ingwerwurzel-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588418
     Price: 13,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/ingwerwurzel?variant=48212478263634)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-Ingwerwurzel-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588418
     Price: 15,50 € EUR
 - [Buchweizenkraut](https://shop.kraeuterdrogerie.at/products/buchweizenkraut): Herba Fagopyri
-  Updated: 2026-11-25T23:09:17Z
+  Updated: 2026-12-02T16:23:31Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Buchweizenkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588429
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Buchweizenkraut_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138941
   - [50g](https://shop.kraeuterdrogerie.at/products/buchweizenkraut?variant=48212478886226)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Buchweizenkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588429
     Price: 3,70 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/buchweizenkraut?variant=48212478918994)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Buchweizenkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588429
     Price: 6,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/buchweizenkraut?variant=48212478951762)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Buchweizenkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588429
     Price: 9,00 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/buchweizenkraut?variant=48212478984530)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Buchweizenkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588429
     Price: 12,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/buchweizenkraut?variant=48212479017298)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Buchweizenkraut_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588429
     Price: 14,30 € EUR
 - [Klettenwurzel](https://shop.kraeuterdrogerie.at/products/klettenwurzel): Radix Bardanae Schweißtreibend bei Erkältungskrankheiten. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:13:39Z
+  Updated: 2026-12-02T14:10:13Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Klettenwurzel-2_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588439
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Klettenwurzel_Wurzel_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139431
   - [50g](https://shop.kraeuterdrogerie.at/products/klettenwurzel?variant=48212479803730)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Klettenwurzel-2_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588439
     Price: 4,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/klettenwurzel?variant=48212479836498)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Klettenwurzel-2_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588439
     Price: 6,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/klettenwurzel?variant=48212479869266)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Klettenwurzel-2_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588439
     Price: 9,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/klettenwurzel?variant=48212479902034)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Klettenwurzel-2_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588439
     Price: 13,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/klettenwurzel?variant=48212479934802)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Klettenwurzel-2_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588439
     Price: 15,50 € EUR
 - [Dostenkraut / Oregano](https://shop.kraeuterdrogerie.at/products/dostenkraut-oregano): Herba Origani Zur Förderung der Verdauung. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-11-25T23:09:41Z
+  Updated: 2026-12-02T16:02:25Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dostenkraut-Oregano_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588450
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Dost_Kraut_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138943
   - [50g](https://shop.kraeuterdrogerie.at/products/dostenkraut-oregano?variant=48212480426322)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dostenkraut-Oregano_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588450
     Price: 3,50 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/dostenkraut-oregano?variant=48212480459090)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dostenkraut-Oregano_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588450
     Price: 5,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/dostenkraut-oregano?variant=48212480491858)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dostenkraut-Oregano_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588450
     Price: 8,30 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/dostenkraut-oregano?variant=48212480524626)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dostenkraut-Oregano_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588450
     Price: 11,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/dostenkraut-oregano?variant=48212480557394)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Dostenkraut-Oregano_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588450
     Price: 13,10 € EUR
 - [Gundelrebe](https://shop.kraeuterdrogerie.at/products/gundelrebe)
-  Updated: 2026-11-25T23:11:16Z
+  Updated: 2026-12-02T19:11:48Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gundelrebe-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588460
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Gundelrebe-geschnitten_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139429
   - [50g](https://shop.kraeuterdrogerie.at/products/gundelrebe?variant=48212480917842)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gundelrebe-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588460
     Price: 4,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/gundelrebe?variant=48212480950610)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gundelrebe-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588460
     Price: 6,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/gundelrebe?variant=48212480983378)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gundelrebe-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588460
     Price: 9,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/gundelrebe?variant=48212481016146)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gundelrebe-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588460
     Price: 13,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/gundelrebe?variant=48212481048914)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Gundelrebe-geschnitten_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588460
     Price: 15,50 € EUR
 - [Kakaoschalen](https://shop.kraeuterdrogerie.at/products/kakaoschalen)
-  Updated: 2026-11-25T23:13:20Z
+  Updated: 2026-12-02T19:17:20Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-kakaoschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588470
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kakao_Schale-rund-offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie_68b95951-a4c9-4111-b7eb-483f06a93c04.webp?v=1796139430
   - [50g](https://shop.kraeuterdrogerie.at/products/kakaoschalen?variant=48212481507666)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-kakaoschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588470
     Price: 3,50 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/kakaoschalen?variant=48212481540434)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-kakaoschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588470
     Price: 5,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/kakaoschalen?variant=48212481573202)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-kakaoschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588470
     Price: 8,30 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/kakaoschalen?variant=48212481605970)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-kakaoschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588470
     Price: 11,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/kakaoschalen?variant=48212481638738)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-kakaoschale_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588470
     Price: 13,10 € EUR
 - [Haferkraut](https://shop.kraeuterdrogerie.at/products/haferkraut)
-  Updated: 2026-11-25T23:11:59Z
+  Updated: 2026-12-02T19:19:14Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Haferstroh_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588480
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Haferstroh_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.webp?v=1796238545
   - [50g](https://shop.kraeuterdrogerie.at/products/haferkraut?variant=48212481999186)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Haferstroh_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588480
     Price: 3,50 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/haferkraut?variant=48212482031954)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Haferstroh_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588480
     Price: 5,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/haferkraut?variant=48212482064722)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Haferstroh_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588480
     Price: 8,30 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/haferkraut?variant=48212482097490)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Haferstroh_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588480
     Price: 11,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/haferkraut?variant=48212482130258)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Haferstroh_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588480
     Price: 13,10 € EUR
 - [Olivenblätter](https://shop.kraeuterdrogerie.at/products/olivenblaetter)
-  Updated: 2026-11-25T23:16:45Z
+  Updated: 2026-12-02T19:03:27Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Olivenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588490
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Olive_Blatt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139568
   - [50g](https://shop.kraeuterdrogerie.at/products/olivenblaetter?variant=48212482621778)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Olivenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588490
     Price: 5,20 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/olivenblaetter?variant=48212482654546)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Olivenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588490
     Price: 9,00 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/olivenblaetter?variant=48212482687314)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Olivenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588490
     Price: 13,50 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/olivenblaetter?variant=48212482720082)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Olivenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588490
     Price: 18,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/olivenblaetter?variant=48212482752850)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Olivenblaetter_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588490
     Price: 21,40 € EUR
 - [Alantwurzel](https://shop.kraeuterdrogerie.at/products/alantwurzel)
-  Updated: 2026-11-25T23:08:13Z
+  Updated: 2026-12-02T18:42:37Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Alant-wrz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588499
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Alant-wrz_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138943
   - [50g](https://shop.kraeuterdrogerie.at/products/alantwurzel?variant=48212483014994)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Alant-wrz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588499
     Price: 4,00 € EUR
   - [100g](https://shop.kraeuterdrogerie.at/products/alantwurzel?variant=48212483080530)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Alant-wrz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588499
     Price: 6,50 € EUR
   - [150g](https://shop.kraeuterdrogerie.at/products/alantwurzel?variant=48212483113298)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Alant-wrz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588499
     Price: 9,80 € EUR
   - [200g](https://shop.kraeuterdrogerie.at/products/alantwurzel?variant=48212483146066)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Alant-wrz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588499
     Price: 13,00 € EUR
   - [250g](https://shop.kraeuterdrogerie.at/products/alantwurzel?variant=48212483178834)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt_Alant-wrz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588499
     Price: 15,50 € EUR
 - [Vitamin C Tee – Der Immun-Booster | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/vitamin-c-120g): Volle Ladung natürliches Vitamin C aus Hagebutte und Co. Schützt das Immunsystem und schmeckt fruchtig frisch.
-  Updated: 2026-10-13T18:35:26Z
+  Updated: 2026-12-01T17:23:20Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1625,7 +1488,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kalkreiniger_0_5L_WEB_Die-Kraeuterdrogerie.webp?v=1748588855
   Price: 24,90 € EUR
 - [Sprühflasche Foxy Plus 500ml](https://shop.kraeuterdrogerie.at/products/spruhflasche-foxy-plus-500ml): Handsprühgerät zum vielseitigen Einsatz. Flüssigkeit kann in jeder Position versprüht werden, auch über Kopf Qualitätssprühgerät von Birchmaier Sprühgerät, mit dem in jeder Position gesprüht werden kann. Jeder kennt das Problem: Wird ein Handsprühgerät schräg angesetzt, kommt keine Flüssigkeit mehr heraus. Eine geniale Lösung hierfür bietet da der neue Foxy Plus von Birchmeier. In jeder Position kann gesprüht werden: über Kopf, schräg, im 90°-Winkel. Nutzen Sie dieses praktische, vielseitig einsetzbare Qualitätssprühgerät!
-  Updated: 2026-11-26T09:23:16Z
+  Updated: 2026-12-01T10:15:32Z
   Vendor: Multikraft
   Product Type: Effektive Mikroorganismen
   Availability: Available
@@ -1639,7 +1502,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Textilreiniger_0_5L_WEB_Die-Kraeuterdrogerie.webp?v=1748588875
   Price: 19,90 € EUR
 - [Textilreiniger 1l](https://shop.kraeuterdrogerie.at/products/emc-textilreiniger-1l): Probiotischer Textilreiniger zum Sprühen und als Waschzusatz. Textilauffrischer für Vorhänge, Kleidung, Matratzen und Polstermöbel Neutralisiert Gerüche Reduziert den Waschmittelverbrauch Qualität aus Österreich Kräuterdrogistinnen LIEBEN eMC-Reiniger! Sie bauen mit Hilfe probiotischer Mikroorganismen Verunreinigungen auf natürliche Weise ab. Der eMC Textilreiniger beseitigt Gerüche und pflegt porentief. Beim Einsatz in der Waschmaschine kann Waschpulver um bis zu 50 % reduziert werden, bei 40 °C Wäsche und leichter Vermutzung kann sogar gänzlich darauf verzichtet werden. Bei längerer Einwirkzeit können auch hartnäckige Flecken optimal entfernt werden. Wir führen EM-Produkte seit vielen Jahren, haben umfassende Erfahrung und beraten Sie gerne. Informationen dazu finden Sie auch auf unserer Website kräuterdrogerie.at/effektive-mikroorganismen
-  Updated: 2026-11-20T15:01:55Z
+  Updated: 2026-12-01T10:12:25Z
   Vendor: Multikraft
   Product Type: Effektive Mikroorganismen
   Availability: Available
@@ -1695,7 +1558,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Fruehlingszauber_RM_offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1752585893
   Price: 4,50 € EUR
 - [Allzweckreiniger Citrus 1l](https://shop.kraeuterdrogerie.at/products/emc-citrus-allzweckreiniger-1l): Probiotischer Reiniger mit Zitrusduft Ökolgisch & wasserschonend eMC Reiniger verringern die Wiederverschmutzung Qualität aus Österreich Kräuterdrogistinnen LIEBEN eMC-Reiniger! Sie bauen mit Hilfe probiotischer Mikroorganismen Verunreinigungen auf natürliche Weise ab. Die regelmäßige Anwendung fördert ein gesundes Raumklima in allen Bereichen des Alltags und wirkt nachhaltig, weil die Wiederverschmutzung verzögert wird. eMC Reiniger sind für's tägliche Putzen bestens geeignet und besonders sparsam in der Anwendung (1 Liter eMC Reiniger ergibt bis zu 1000 Liter gebrauchsfertige Lösung). Der eMC Allzweckreiniger Citrus ist optimal für die Reinigung in Sanitärräumen sowie im Haushalt und verleiht den Räumen einen angenehmen Citrus-Duft. Probiotische Mikroorganismen in den eMC Reinigern bauen Verunreinigungen auf natürliche Weise ab. Die regelmäßige Anwendung fördert ein gesundes Raumklima. Wir führen EM-Produkte seit vielen Jahren, haben umfassende Erfahrung und beraten Sie gerne. Informationen dazu finden Sie auch auf unserer Website kräuterdrogerie.at/effektive-mikroorganismen
-  Updated: 2026-11-13T11:49:06Z
+  Updated: 2026-12-01T10:15:36Z
   Vendor: Multikraft
   Product Type: Effektive Mikroorganismen
   Availability: Available
@@ -1716,7 +1579,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Allzweckreiniger_Citrus_0_5L_WEB_Die-Kraeuterdrogerie.webp?v=1748588984
   Price: 11,90 € EUR
 - [Frühlings Tag- und Nachtgleiche](https://shop.kraeuterdrogerie.at/products/fruehlings-tag-und-nachtgleiche): Licht und Dunkel halten sich das Gleichgewicht. Die Göttin Ostara zieht mit der wärmenden Sonnenkraft über das Land und berührt das neue Leben. Schlüsselblumen, Huflattichblüten und Wildkräuter spiegeln das Licht der Frühlingssonne welche nun geerntet werden. Heilkräuter unterstützen uns mit ihrer Grünkraft, um Körper Geist und Seele zu reinigen. In der Natur ist das Erwachen, Aufbruch und der Neubeginn spürbar. Folgende Pflanzen sind enthalten: Lärche, Schlüsselblume und Veilchen u.a. Allgäuer Heilkräuterkerzen werden in einer kleinen Manufaktur von Hand hergestellt, bestehen aus 100% pflanzlichem Stearin und einer auf das jeweilige Lebensthema abgestimmten Mischung aus Pflanzenauszügen, Heilkräuteressenzen, ätherischen Ölen und mehr. Die Wirkungsweise ist ähnlich einer feinen Räucherung: Transformiert durch das Feuer wird die Information und Schwingung der Auszüge freigesetzt und unterstützt geistige Intentionen und mentale Absichten. Allgäuer Heilkräuterkerzen sind keine Duftkerzen im klassischen Sinn, sie brennen bis zu 40 Stunden und sind tropffrei, solange sie keiner Zugluft ausgesetzt sind. Mehr über Allgäuer Heilkräuterkerzen.
-  Updated: 2026-03-17T08:48:07Z
+  Updated: 2026-12-04T00:31:16Z
   Vendor: Allgäuer Kräuterwerkstatt
   Product Type: Kerzen
   Availability: Available
@@ -1792,7 +1655,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Schwarzkiefernharz.jpg?v=1748589086
   Price: 13,90 € EUR
 - [Zirbenwald bio Raumspray 50ml](https://shop.kraeuterdrogerie.at/products/zirbenwald-raumspray-bio-50ml): Unser Zirbenwald Raumspray bio wurde als „Bestes Bio 2023“ ausgezeichnet. Der warm-holzige Zirbenduft bringt den Wald in unser Zuhause. Augen schließen. Atmen. Wohlfühlen. Er erdet uns. Duftprofil frisch, holzig, süß, zitrusartig Duftthema erdend Anwendung Nach Bedarf in die Luft sprühen. Inhaltsstoffe Alkohol* bio, Wasser, Zirbelkiefernöl* bio * = kontrolliert biologischer Anbau natürliche Trübung möglich
-  Updated: 2026-11-27T14:57:15Z
+  Updated: 2026-11-30T13:53:27Z
   Vendor: Primavera
   Product Type: Aromatherapie
   Availability: Available
@@ -1806,7 +1669,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/waldspaziergang-raumspray-bio-50-ml.jpg?v=1748589106
   Price: 14,90 € EUR
 - [Earl Grey Blow Dry Spray 150ml](https://shop.kraeuterdrogerie.at/products/earl-grey-blow-dry-spray-150ml): Föhnlotion für natürliches Volumen, leichten Halt & Glanz Für feines und normales Haar Föhnlotion, die speziell feinem-normalem Haar natürliches Volumen, leichten Halt & Glanz schenkt, das Haar wird beim Föhnen geschützt, die Haarstruktur gekräftigt. Hauptwirkstoffe: Pullulan Natürlicher Filmbildner biotechnologisch gewonnen aus pflanzlichen Rohstoffen, bildet einen flexiblen Film, spendet Glanz und Volumen. verbessert die Haarstruktur und die Kämmbarkeit sowie die Sprungkraft von lockigem Haar. Orangeblütenwasser1Hautpflegend und regenerierend, blumig frischer Duft. Aromawirkung - 100% organische Essenzen Orangenblüte1, Rose1, sizilianische Bergamotte1, Stimmungsaufhellend, erhebend. Kopfhaut-tonisierend. 1aus kontrolliert biologischem Anbau Anwendung: Vor dem Föhnen gleichmässig auf feuchtes Haar sprühen.
-  Updated: 2026-11-25T16:56:01Z
+  Updated: 2026-12-01T21:49:44Z
   Vendor: Less is More
   Product Type: Naturkosmetik – Haarpflege
   Availability: Available
@@ -1833,84 +1696,250 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMLICO24_PHYTONUTRIENT_HAIRROOT_SERUM_30ml.png?v=1748589164
   Price: 49,00 € EUR
-[List Continued](https://shop.kraeuterdrogerie.at/a/llms-agent/llms.txt?shop=9e9047-de.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTI1NjM3ODM3MTM4LCJsYXN0X3ZhbHVlIjoiODkyNTYzNzgzNzEzOCJ9)
+- [Mascobadogel 150ml](https://shop.kraeuterdrogerie.at/products/mascobadogel-150ml): VOLUMEN ALLE HAARTYPEN klassisches Stylinggel & Föhnfestiger für maximales Volumen Vielseitiges Gel für starken Halt, das als klassisches Stylinggel und auch als Föhnfestiger für maximales Volumen eingesetzt werden kann. Feuchtigkeitsspendend. Hauptwirkstoffe: Fair Trade Mascobado Rohrzucker1,3 Traditioneller Vollrohrzucker von den Philippinen. Mascobado ist der getrocknete, unraffinierte Saft des Zuckerrohrs. Enthält wertvolle Mineralstoffe wie Calcium, Magnesium, Zink, Eisen, Phosphor und gibt dem Haar Form und starken Halt. Waldhonig1 Kostbarer Waldhonig aus dem Mühlviertler Rannatal spendet Feuchtigkeit, pflegt und nährt Haar und Kopfhaut. Aloe Vera1 - reiner Frischsaft Intensiv feuchtigkeitsspendend für Haare und Kopfhaut, unterstützt die Zellerneuerung der Haut, wirkt kühlend, hautberuhigend. Aromawirkung - 100% organische Essenzen Sizilianische Bergamotte1, Kamille blau1, Zypresse1. Stimmungsaufhellend, besänftigend, erhebend. Kopfhaut-tonisierend. 1aus kontrolliert biologischem Anbau 3fair trade Anwendung: Für maximales Volumen vor dem Föhnen in die Ansätze einarbeiten. Als klassisches Stylinggel gleichmässig im feuchten Haar verteilen, Lufttrocknen. Für Textur und zum Definieren einzelner Partien ins trockene Haar einarbeiten.
+  Updated: 2026-10-19T15:47:55Z
+  Vendor: Less is More
+  Product Type: Naturkosmetik – Haarpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMSTY35_MASCOBADOGEL_150ml.png?v=1748589174
+  Price: 38,00 € EUR
+- [Limesouffle 150ml](https://shop.kraeuterdrogerie.at/products/limesouffle-150ml): ALLE HAARTYPEN leichtes Gelwachs für Textur, Definition & mittleren flexiblen Halt Leichtes Gelwachs für Textur, Definition & mittleren flexiblen Halt. Für unkomplizierte Styles von Done bis Undone, ohne das Haar zu beschweren. Hauptwirkstoffe: LINDENBLÜTENWASSER1 Zart duftendes Blütenwasser aus der Wasserdampfdestillation von Lindenblüten mit hautberuhigender, entspannender Wirkung. MYRICA WACHS Ein veganes Fruchtwachs aus Wildsammlung, gewonnen aus Beeren des Myrica-Baums. Verfügt über einzigartige Stylingeigenschaften, verleiht Halt und lässt sich zugleich sehr gut auftragen. OLIVENÖL1 Nährendes Pflanzenöl, pflegt und schützt das Haar. Aromawirkung - 100% organische Essenzen Sizilianische Zitrone1, Petitgrain Mandarinier1, Vanille1. Stimmungsaufhellend, köstlich. Kopfhaut-beruhigend. 1aus kontrolliert biologischem Anbau Anwendung: In den Händen verreiben, ins feuchte oder trockene Haar einarbeiten für Form, Definition und Finish, bei Bedarf in Schichten.
+  Updated: 2026-10-27T08:59:56Z
+  Vendor: Less is More
+  Product Type: Naturkosmetik – Haarpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMSTY37_LIMESOUFFLe_150ml.png?v=1748589183
+  Price: 38,00 € EUR
+- [Honeywax 50ml](https://shop.kraeuterdrogerie.at/products/honeywax-50ml): NORMALES-DICKES HAAR pflegendes Finish flexible Textur & leichter Glanz Pflegendes Finish für flexible Textur & leichter Glanz – geeignet zum Modellieren von kurzem und längerem Haar. RUNNING CHANGE: Aufgrund einer Design-Umstellung können gelieferte Artikel von den Abbildungen abweichen. Hauptwirkstoffe: Waldhonig1 Kostbarer Waldhonig aus dem Mühlviertler Rannatal spendet Feuchtigkeit, pflegt und nährt Haar und Kopfhaut. Bienenwachs1 Unbehandeltes Bienenwachs aus dem Mühlviertel ist ein natürlicher Konsistenzgeber, bringt die Haare in Form, schützt und pflegt Haare und Kopfhaut. Duftet intensiv. Jojobaöl1 In seiner naturreinen Form ist es eines der hervorragendsten Haut- und Haarpflegeöle, das die Natur je hervorgebracht hat. Das Jojoba-Öl mit seinen erstaunlichen Eigenschaften ist bei den Indianern Arizonas und Mexikos als „die goldenen Tropfen“ bekannt. seit Generationen nutzen sie dieses vielseitige, doch rare und kostbare Öl für die Haar- und Körperpflege. reich an Vitamin E. Aromawirkung - 100% organische Essenzen Sizilianische Orange1. Stimmungsaufhellend, sinnlich. Kopfhaut-beruhigend. 1aus kontrolliert biologischem Anbau Anwendung: In den Händen verreiben, ins trockene Haar einarbeiten zum Formen & Texturieren. Professional Tip Spiky Look – HONEYWAX ins trockene kurze Haar einarbeiten und mit THYME LACQUE die Spitzen separieren. Für einen gewollt ungewollten Look bei kurzem und mittellangem Haar HONEYWAX und FLOWER WHIP im trockenen Haar verteilen und das Haar mit dem Föhn auf höchster Stufe zerzausen.
+  Updated: 2026-11-18T08:58:05Z
+  Vendor: Less is More
+  Product Type: Naturkosmetik – Haarpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMSTY32_HONEYWAX_50ml.png?v=1748589193
+  Price: 33,00 € EUR
+- [Herbal tonic 150 ml](https://shop.kraeuterdrogerie.at/products/herbal-tonic-150-ml): klärt, erfrischt & beruhigt die Kopfhaut Ein hochwirksames Kräuter-Tonikum, das die Kopfhaut klärt, erfrischt & beruhigt. Hauptwirkstoffe: Neemextrakt1 stammt ursprünglich aus Indien, dort ist seine vielseitige Wirkung seit Jahrhunderten bekannt, mancherorts auch ‚Wunderbaum’ genannt. hilft bei einer Vielzahl von Hautproblemen, u.a. bei Kopfhautschuppen. Zaubernussextrakt1 Tonisierend, hautpflegend. Ringelblumenextrakt1 Hautpflegend, beruhigend für irritierte Kopfhaut. Brennnesselextrakt1 Gegen Kopfschuppen und fettes Haar. Birkenextrakt1 Bei Haarausfall (stimulierend auf die Haarwurzeln), Schuppen, Kopfhautirritationen. Melissenextrakt1 wird seit mehr als 2000 Jahren in der Heilkunde hochgeschätzt. Hat anti-oxidative, anti-bakterielle, beruhigende und resistenzstärkende Eigenschaften, schützt die Kopfhaut. Schachtelhalmextrakt1 Schachtelhalm kräftigt das Haar von der Wurzel, wirkt tonisierend auf die Kopfhaut und harmonisiert die Talgproduktion. Aromawirkung - 100% organische Essenzen Rosmarin1, Lavendel1, Immortelle1. Entspannend, vitalisierend, belebend. 1aus kontrolliert biologischem Anbau Anwendung: Direkt auf die Kopfhaut auftragen, einmassieren, nicht ausspülen.
+  Updated: 2026-11-11T15:12:46Z
+  Vendor: Less is More
+  Product Type: Naturkosmetik – Haarpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMLICO23_HERBAL_TONIC_150ml.png?v=1748589203
+  Price: 39,00 € EUR
+- [Herbal scalp relieve shampoo 200ml](https://shop.kraeuterdrogerie.at/products/herbal-scalp-relieve-shampoo-200ml): KLÄREND · BERUHIGEND · AUSGLEICHEND lindernd bei irritierter Kopfhaut Kopfhaut klärende, milde Formulierung, die hilft irritierte Kopfhaut (Schuppen, Juckreiz, stark fettend, etc.) zu beruhigen und zurück ins Gleichgewicht zu bringen. Hauptwirkstoffe: Hamamelis (Zaubernuss)1 Verfügt über einen hohen Gerbstoffgehalt. Wirkt tonisierend, hautpflegend adstringierend und entzündungshemmend. Ideal für Kopfhaut mit besonderen Bedürfnissen. Erbsenprotein stellt die Haarfeuchtigkeit wieder her und revitalisiert die Kraft der Haare, die durch Schäden verloren gegangen ist. Da die Aminosäurezusammensetzung ähnlich der von hydrolysiertem Keratin ist, ist auch die Funktion ähnlich. Aromawirkung - 100% organische Essenzen Teebaum1, Rosmarin1, Niaouli1, Vetiver1. Klärend, beruhigend, harmonisierend. Kopfhaut-stärkend. 1aus kontrolliert biologischem Anbau Anwendung: Eine kleine Menge des Shampookonzentrats in nasses Haar und Kopfhaut einmassieren, ausspülen. Bei Bedarf wiederholen.
+  Updated: 2026-11-11T15:12:55Z
+  Vendor: Less is More
+  Product Type: Naturkosmetik – Haarpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMSH04_HERBAL_SCALP_RELIEF_SHAMPOO_200ml.png?v=1748589214
+  Price: 38,00 € EUR
+- [Elderflower salt spray 150ml](https://shop.kraeuterdrogerie.at/products/elderflower-salt-spray-150ml): ALLE HAARTYPEN entspannter Strandlook Textur, Griffigkeit sanfter Halt mit mattem Finish Texturierendes & feuchtigkeitsspendendes Salzspray für zerzauste Strand-Wellen, Struktur & sanften Halt, nonchalantes Volumen & Griffigkeit mit mattem Finish. Ideale Vorbereitung für Hochsteck- und Flechtfrisuren, besonders für feine und glatte Haare. Farbschutz. Hauptwirkstoffe: Altausseer Bergkernsalz Sole Mineralreicher ‚Bergkern‘ aus Altaussee stammt aus den besten, reinsten Natursalzlagerstätten. zur Herstellung der Sole im kristallklaren Wasser des Altausseer Sees gelöst. verleiht dem Haar Definition, Textur, Griffikeit & Volumen. Aloe Vera1 - reiner Frischsaft Intensiv feuchtigkeitsspendend für Haare und Kopfhaut, unterstützt die Zellerneuerung der Haut, wirkt kühlend, hautberuhigend. Holundersamenöl1 Exquisites natives Öl aus Kaltpressung der Samen der schwarzen Holunderbeere. haut-beruhigend und entzündungshemmend durch seinen hohen Anteil an alpha-Linolensäure & Phytosterolen. Schützt und pflegt Haar & Kopfhaut. Aromawirkung - 100% organische Essenzen Holunderblüte1, Petitgrain Clementine1, Orangenblüte1. Sommerlaune, erfrischend. Kopfhaut-beruhigend. 1aus kontrolliert biologischem Anbau Anwendung: Strand Wellen Für einen zerzaust welligen Strand-Look großzügig ins feuchte oder trockene Haar sprühen, mit den Fingern einkneten & stylen. Lufttrocknen oder föhnen. Volumen & trockene Textur Auf Haaransatz & Finger sprühen, in einzelne Haarpartien für zusätzliche Definition einarbeiten.
+  Updated: 2026-12-01T10:20:06Z
+  Vendor: Less is More
+  Product Type: Naturkosmetik – Haarpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMSTY40_ELDERFLOWER_SALT_SPRAY_150ml.png?v=1748589225
+  Price: 33,00 € EUR
+- [Angelroot Volume Spray 150 ml](https://shop.kraeuterdrogerie.at/products/angelroot-volume-spray-150-ml): Föhnlotion für maximales Volumen & Fülle antistatisch Der Föhnfestiger und Ansatz-Booster schenkt maximales Volumen ohne zu beschweren. Verleiht Kraft und Fülle und sorgt für gesunden Glanz. Hauptwirkstoffe: Rübenzucker Österreichischer Bio-Rübenzucker verleiht dem Haar Volumen, starken Halt und spendet Feuchtigkeit. Pullulan Natürlicher Filmbildner biotechnologisch gewonnen aus pflanzlichen Rohstoffen, bildet einen flexiblen Film, spendet Glanz und Volumen. Verbessert die Haarstruktur und die Kämmbarkeit sowie die Sprungkraft von lockigem Haar. Erbsenprotein1 stellt die Haarfeuchtigkeit wieder her und revitalisiert die Kraft der Haare, die durch Schäden verloren gegangen ist. Da die Aminosäurezusammensetzung ähnlich der von hydrolysiertem Keratin ist, ist auch die Funktion ähnlich. Aromawirkung - 100% organische Essenzen Angelikawurzel1, sizilianische Zitrone1, Melisse1. Stärkend, erhebend, stimmungserhellend. Kopfhaut-tonisierend. Anwendung: Vor dem Föhnen gleichmäßig auf den Ansatz in das handtuchtrockene Haar sprühen. Dann die Haarwurzeln durch Bürsten bewegen und trocken föhnen. Der Ansatz-Booster wird erst mit der Föhnhitze aktiviert. Je nach Haarlänge und -dicke dosieren. Als Festiger für Form und Definition ANGELROOT VOLUME SPRAY ins feuchte oder trockene Haar einarbeiten.
+  Updated: 2026-11-23T09:47:06Z
+  Vendor: Less is More
+  Product Type: Naturkosmetik – Haarpflege
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMSTY39_ANGELROOT_VOLUME_SPRAY_150ml.png?v=1748589234
+  Price: 33,00 € EUR
+- [Effektive Mikroorganismen Aktiv (EMa) 5L](https://shop.kraeuterdrogerie.at/products/effektive-mikroorganismen-aktiv-ema-5l): EM Aktiv (EMa) wird im Garten, Teich und bei der Kompostierung verwendet. Es kommt überall dort zum Einsatz, wo Wachstum geschieht, Fermentationsprozesse in Gang sind und Fäulnisprozesse verhindert werden sollen. Im Boden verbessert es den biologischen, chemischen und physikalischen Zustand, wodurch eine Lebensgrundlage für viele nützliche Bodenlebewesen geschaffen wird. Im Teich werden Algenwachstum und Schlammbildung reduziert, bei der Kompostierung die Umwandlung beschleunigt und bei Pflanzen die Keimung, Wurzelbildung, Blüte, der Fruchtansatz und die Reifung von Pflanzen gefördert.EM Aktiv wird mit Wasser verdünnt aufgesprüht oder in der Gießkanne bzw. mit der Bewässerung ausgebracht, diese Lösung sollte gleich nach dem vermischen angewendet werden, da die Effektiven Mikroorganismen zu diesem Zeitpunkt am aktivsten sind. pH-Wert: 3,5 - 4.Hergestellt aus EM Urlösung und Zuckerrohrmelasse.Einzelgenehmigt gem. § 9a DMG 1994. Gelistet im Betriebsmittelkatalog für die biologische Landwirtschaft durch InfoXgen.
+  Updated: 2026-11-30T13:38:46Z
+  Vendor: Multikraft
+  Product Type: Effektive Mikroorganismen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Multikraft_EMA_5L_11822_640x640_2x_41adbf9c-96de-474e-94a7-7a66d0cd99af.png?v=1748589282
+  Price: 25,90 € EUR
+- [EM Klar Aktiv 5L](https://shop.kraeuterdrogerie.at/products/em-klar-aktiv-5l): Neutralisiert Gerüche und verbessert das Raumklima. EM Klar Aktiv kann als universeller Lufterfrischer für zu Hause oder unterwegs eingesetzt werden. Es wirkt besonders effektiv gegen Staub und kann auch als Waschzusatz verwendet werden. EM Klar Aktiv eignet sich auch hervorragend zum Besprühen von Rest- und Biomüll, auch bei Haustieren sorgt EM Klar Aktiv für ein glänzendes Fell und reduziert unangenehmen Geruch in der Katzentoilette. EM Klar Aktiv sorgt ohne natürliche ätherische Öle oder ätherische Öle für natürliches Wohlbefinden und ist daher besonders für empfindliche Personen geeignet.Einsatz in der TierhaltungEM Klar Aktiv kann als universeller Lufterfrischer für den Stall eingesetzt werden. Es eignet sich hervorragend zur Geruchsreduktion in Ställen oder Katzentoiletten. Auch bei Haustieren sorgt EM Klar Aktiv für ein glänzendes Fell und frischt Schlafplätze auf.Einsatz bei Bau, Sanierung und RenovierungEffektive Mikroorganismen lassen sich auch beim Bauen, Sanieren und Renovieren auf vielfältigste Weise einsetzen. Durch die neutrale Farbe kommt hier EM Klar Aktiv zum Einsatz. Es wird direkt mit Baumaterialien wie Beton, Zement oder Mörtel vermischt und kann auf Wände aufgesprüht werden. So kann es negative Auswirkungen von schädlichen Substanzen reduzieren, das Wohlbefinden in Räumen erhöhen und Schimmelbildung vorbeugen.Gelistet im Betriebsmittelkatalog für die biologische Landwirtschaft durch InfoXgen.Ausgangsstoffe: Wasser, Milchsäure- und Photosynthesebakterien, Hefen und Bio-Glukosesirup
+  Updated: 2026-09-23T09:02:37Z
+  Vendor: Multikraft
+  Product Type: Effektive Mikroorganismen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Multikraft_EM-Klar-Aktiv-5L_11702__640x640_2x_294599fa-3329-4cb6-96c6-00f88df5ff20.png?v=1748589291
+  Price: 26,90 € EUR
+- [Pitta Tee – Ayurveda-Mischung - Bitter & klärend | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/pitta-tee-no2): Reduziert das Pitta-Dosha: Ideal bei Hitze, Reizbarkeit und Entzündungen. Die ayurvedische Mischung für Ausgleich und Ruhe.
+  Updated: 2026-11-01T20:04:11Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Pitta-Tee-2-TMA_offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1755532780
+  Price: 6,90 € EUR
+- [Kapha Tee – Belebung & Schwung | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/kapha-tee-no1): Bringen Sie Schwung in den Stoffwechsel. Die ideale ayurvedische Mischung bei Trägheit und Frühjahrsmüdigkeit. Würzig, anregend und klärend.
+  Updated: 2026-06-12T14:52:53Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kapha-tma_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761302336
+  Price: 4,90 € EUR
+- [Manager:innentee – Fokus & Nervenstärke | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/manager-innen-tee-50g): Konzentration und Gelassenheit im stressigen Alltag. Eine Mischung, die das Nervensystem stärkt und die geistige Leistung fördert.
+  Updated: 2026-12-01T17:23:25Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Manager-innen-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761225329
+  Price: 4,90 € EUR
+- [Inneres Gleichgewicht – Tee für die Mitte | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/inneres-gleichgewicht-50g): Finden Sie Ihre Balance wieder. Eine ausgleichende Komposition, die nervöse Unruhe lindert und erdet. Ihre Tasse Gelassenheit aus der Kräuterdrogerie.
+  Updated: 2026-08-29T12:45:16Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Inneres-Gleichgewicht-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761222691
+  Price: 4,90 € EUR
+- [Sanft Entspannt – Lösen Sie Anspannung | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/sanft-entspannt-50g): Eine milde Mischung, die hilft, den Körper zu lockern und Stress abzubauen. Perfekt für das Ende eines anstrengenden Tages.
+  Updated: 2026-09-23T07:01:22Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Sanft-Entspannt-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761302087
+  Price: 4,90 € EUR
+- [Griechischer Bergtee - 50g](https://shop.kraeuterdrogerie.at/products/griechischer-bergtee-50g)
+  Updated: 2026-12-03T10:27:57Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Kräuter
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Griechischer-Bergtee-krt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139430
+  Price: 5,70 € EUR
+- [Herbsttee – Stärker durch die Übergangszeit | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/herbsttee-80g): Wärmende und immunstärkende Kräuter, die Sie gut durch Wind und Wetter begleiten. Genuss und Schutz im goldenen Herbst.
+  Updated: 2026-11-15T11:41:51Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Herbsttee-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761302254
+  Price: 5,90 € EUR
+- [Bleib Gesund Tee – Stärkt die Abwehrkräfte | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/bleib-gesund-tee-100g): Ihre natürliche Schutzmauer in der kalten Jahreszeit. Immunsystemstärkende Kräuter für Widerstandskraft und Vitalität. Jetzt vorsorgen!
+  Updated: 2026-12-01T17:23:21Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Bleib-Gesund-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761225277
+  Price: 6,90 € EUR
+- [Hauttee – Für eine klare, gesunde Haut | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/hauttee-100g): Schönheit kommt von innen: Spezielle Kräuter, die den Stoffwechsel und damit das Hautbild positiv beeinflussen. Reinheit und Pflege.
+  Updated: 2026-06-22T13:35:51Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Hauttee-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761303438
+  Price: 6,90 € EUR
+- [Schoko-Traum – Sinnlicher Dessert-Tee | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/schoko-traum-100g): Die kalorienarme Versuchung: Ein Genuss-Tee mit Kakao, der sanft süßlich schmeckt und die Seele verwöhnt.
+  Updated: 2026-11-21T20:53:46Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Schokotraum-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761303383
+  - [70g](https://shop.kraeuterdrogerie.at/products/schoko-traum-100g?variant=53683155861842)
+    Availability: Available
+    Price: 7,50 € EUR
+  - [Mini](https://shop.kraeuterdrogerie.at/products/schoko-traum-100g?variant=53683156091218)
+    Availability: Available
+    Price: 2,70 € EUR
+- [Punsch & Glüh – Winterlicher Gewürzgenuss | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/punsch-glueh-100g): Die Basis für Ihren selbstgemachten Punsch oder Glühwein. Aromatische Gewürze für einen stimmungsvollen Winterabend.
+  Updated: 2026-06-12T14:52:59Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Punsch-und-Glueh-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1760568864
+  Price: 7,50 € EUR
+- [Kindertee – Milde Kräuter für die Kleinen | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/kindertee-100g): Ein liebevoll gemischter, milder Tee, den Kinder gerne trinken. Beruhigend und ohne Reizstoffe. Von Müttern und Drogistinnen empfohlen.
+  Updated: 2026-10-09T15:44:47Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Teemischungen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kindertee-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761303297
+  Price: 7,50 € EUR
+- [Rooibos natur - 100g](https://shop.kraeuterdrogerie.at/products/rooibos-natur-100g)
+  Updated: 2026-12-03T10:23:59Z
+  Vendor: Die Kräuterdrogerie
+  Product Type: Kräuter
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Rooibos-krt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139610
+  Price: 7,50 € EUR
+- [EM Klar Aktiv 1L](https://shop.kraeuterdrogerie.at/products/em-klar-aktiv-1l): Zahlreiche Einsatzbereiche: Garten, Kompost, Zimmerpflanzen, Teiche Unterbindet Fäulnisprozesse Aufbau eines Milieus, wo regenerative Mikroorganismen vorherrschen Beschreibung Neutralisiert Gerüche und verbessert das Raumklima. EM Klar Aktiv kann als universeller Lufterfrischer für zu Hause oder unterwegs eingesetzt werden. Es wirkt besonders effektiv gegen Staub und kann auch als Waschzusatz verwendet werden. EM Klar Aktiv eignet sich auch hervorragend zum Besprühen von Rest- und Biomüll, auch bei Haustieren sorgt EM Klar Aktiv für ein glänzendes Fell und reduziert unangenehmen Geruch in der Katzentoilette. EM Klar Aktiv sorgt ohne natürliche ätherische Öle oder ätherische Öle für natürliches Wohlbefinden und ist daher besonders für empfindliche Personen geeignet. Einsatz in der Tierhaltung EM Klar Aktiv kann als universeller Lufterfrischer für den Stall eingesetzt werden. Es eignet sich hervorragend zur Geruchsreduktion in Ställen oder Katzentoiletten. Auch bei Haustieren sorgt EM Klar Aktiv für ein glänzendes Fell und frischt Schlafplätze auf. Einsatz bei Bau, Sanierung und Renovierung Effektive Mikroorganismen lassen sich auch beim Bauen, Sanieren und Renovieren auf vielfältigste Weise einsetzen. Durch die neutrale Farbe kommt hier EM Klar Aktiv zum Einsatz. Es wird direkt mit Baumaterialien wie Beton, Zement oder Mörtel vermischt und kann auf Wände aufgesprüht werden. So kann es negative Auswirkungen von schädlichen Substanzen reduzieren, das Wohlbefinden in Räumen erhöhen und Schimmelbildung vorbeugen. Gelistet im Betriebsmittelkatalog für die biologische Landwirtschaft durch InfoXgen. Ausgangsstoffe: Wasser, Milchsäure- und Photosynthesebakterien, Hefen und Bio-Glukosesirup
+  Updated: 2026-11-30T16:26:02Z
+  Vendor: Multikraft
+  Product Type: Effektive Mikroorganismen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Multikraft_11701__640x640_8b3a8976-9ddd-4f75-b477-9cb9f73b11f5.png?v=1748589451
+  Price: 9,90 € EUR
+[List Continued](https://shop.kraeuterdrogerie.at/a/llms-agent/llms.txt?shop=9e9047-de.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTI1NjM5NTczODQyLCJsYXN0X3ZhbHVlIjoiODkyNTYzOTU3Mzg0MiJ9)
 
 ## Collections
 
 - [Kräuter - Heilkräuter und Monodrogen](https://shop.kraeuterdrogerie.at/collections/kraeuter): Die Kräuterdrogerie bietet Heilkräuter & Monodrogen in Arzneibuchqualität. Wohltuend seit 1793 verbinden wir Tradition & Innovation für dein Wohlbefinden.
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 167
 - [Ayurveda](https://shop.kraeuterdrogerie.at/collections/ayurveda): Ayurvedische Produkte, Gewürze und Literatur für Balance und Wohlbefinden. Lassen Sie sich von unseren Wiener Kräuterdrogistinnen beraten.
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 110
 - [Gewürze](https://shop.kraeuterdrogerie.at/collections/gewuerze): Gewürze: Aroma und Gesundheit in Arzneibuch-Qualität Unsere Gewürze sind mehr als nur Würzmittel – sie sind oft von so hoher Reinheit und Qualität, dass sie den strengen Standards der Arzneibuchqualität (Arzneimittelqualität) entsprechen. Wir garantieren Frische, intensive Aromen und höchste Verträglichkeit. Entdecken Sie Einzelgewürze für die Gourmetküche, die ayurvedische Ernährung oder zur gezielten gesundheitlichen Anwendung. Seit 1793 steht die Kräuterdrogerie Wien für kompromisslose Qualität bei Kräutern und Gewürzen.
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 118
 - [Ostern](https://shop.kraeuterdrogerie.at/collections/ostern): Besondere Kräuter, Tees und Dekoratives für Ostern. Natürliche Geschenke und Frühlingsprodukte von Ihrer Kräuterdrogerie. Jetzt entdecken!
   Updated: 2026-10-24T08:08:21Z
   Total Products: 11
 - [Immunsystem](https://shop.kraeuterdrogerie.at/collections/immunsystem): Immunsystem: Stärken Sie Ihre Abwehrkräfte natürlich Ein starkes Immunsystem ist die beste Gesundheitsvorsorge. In dieser Kollektion finden Sie gezielt Produkte zur Stärkung Ihrer Abwehrkräfte: Stärkende Tees, spezielle Heilkräuterwie Echinacea oder Zistrose, Tinkturen, Oxymel und essentielle Mikronährstoffe. Wir kombinieren traditionelles Kräuterwissen mit modernen Nahrungsergänzung-Erkenntnissen, um Ihnen die beste natürliche Unterstützung aus unserer Drogerie in Wien zu bieten.
-  Updated: 2026-11-17T12:17:51Z
+  Updated: 2026-11-29T12:22:03Z
   Total Products: 31
 - [Naturkosmetik](https://shop.kraeuterdrogerie.at/collections/naturkosmetik): Hochwertige Naturkosmetik für Gesicht und Körper. Sanfte Pflege mit der Kraft der Kräuter. Biologisch und nachhaltig aus Wien.
-  Updated: 2026-11-27T12:27:14Z
+  Updated: 2026-12-03T21:42:33Z
   Total Products: 478
 - [Medizinalkräuter](https://shop.kraeuterdrogerie.at/collections/medizinalkraeuter): Echte Medizinalkräuter und Monodrogen in Arzneibuch-Qualität. Expertenberatung seit 1793 in Ihrer Kräuterdrogerie Wien.
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 107
 - [Räuchern](https://shop.kraeuterdrogerie.at/collections/raeuchern): Alles zum Thema Räuchern: Harze, Kräuter, Kohle und Zubehör. Für eine klärende Atmosphäre – Beratung in der Kräuterdrogerie Wien.
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 155
 - [Aromatherapie](https://shop.kraeuterdrogerie.at/collections/aromatherapie): Tauchen Sie in die Welt der Aromatherapie ein! Naturreine Ätherische Öle, Duftmischungen und Expertenberatung von der Kräuterdrogerie Wien.
-  Updated: 2026-11-21T12:16:54Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 162
 - [Frauenleben](https://shop.kraeuterdrogerie.at/collections/frauenleben): Das Frauenleben natürlich begleiten: Menstruation, Geburt & Menopause Die Kräuterdrogerie Wien ist Ihr Spezialist für die Begleitung des Frauenlebens durch die Kraft der Natur. In dieser umfassenden Kollektion finden Sie alles von sanfter Unterstützung während der Menstruation bis hin zur Begleitung durch die Menopause. Wir bieten spezielle Heilkräuter, Teemischungen und Tinkturen, oft basierend auf traditionellem Hebammenwissen (wie den Stadelmann Aromamischungen). Vertrauen Sie auf unser fundiertes Kräuterwissen und unsere persönliche Beratung, um die Herausforderungen jeder Lebensphase wohltuend zu meistern.
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 92
 - [Rund um die Geburt](https://shop.kraeuterdrogerie.at/collections/rund-um-die-geburt): Produkte rund um die Geburt: Stadelmann Aromamischungen, Kräuter und Tees für Schwangerschaft, Geburt & Stillzeit. Beratung in Wien.
-  Updated: 2026-11-25T23:28:24Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 66
 - [Bücher](https://shop.kraeuterdrogerie.at/collections/buecher): Geballtes Kräuterwissen, Rezepte & Infos zu Naturkosmetik und Räuchern. Die Fachliteratur Ihrer Kräuterdrogerie Wien seit 1793.
   Updated: 2026-10-23T14:45:00Z
   Total Products: 48
 - [Teemischungen](https://shop.kraeuterdrogerie.at/collections/teemischungen): Unsere beliebten, frisch gemischten Teemischungen. Heiltees, Genusstees und Kräutermischungen in bester Qualität seit 1793.
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 103
 - [10% MwSt](https://shop.kraeuterdrogerie.at/collections/10-mwst): Produkte mit 10% MwSt innerhalb Österreichs
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 412
 - [Lebensmittel](https://shop.kraeuterdrogerie.at/collections/lebensmittel): Ausgewählte, natürliche Lebensmittel in bester Qualität: Superfoods, Tees und besondere Zutaten für die gesunde Küche. Jetzt in Wien shoppen!
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-04T12:28:21Z
   Total Products: 198
 - [Bitterstoffe](https://shop.kraeuterdrogerie.at/collections/bitterstoffe): Stärken Sie Ihre Verdauung natürlich mit Bitterstoffen. Entdecken Sie Tinkturen und Pulver, empfohlen von unseren Kräuterexperten. Jetzt bestellen!
-  Updated: 2026-11-25T23:23:14Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 15
 - [Basisches](https://shop.kraeuterdrogerie.at/collections/basisches): Basische Produkte für mehr Balance und Säure-Basen-Haushalt. Hochwertige Salze, Bäder & mehr von Ihrer Kräuterdrogerie in Wien.
   Updated: 2026-11-07T12:20:49Z
   Total Products: 32
 - [Gewürzmischungen](https://shop.kraeuterdrogerie.at/collections/gewuerzmischungen): Unsere beliebten, frisch gemischten Gewürzmischungen. Großteils in Arzneimittelqualität, perfekt zum Kochen und Würzen. Kräuterdrogerie Wien.
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-11-30T12:26:46Z
   Total Products: 36
 - [Spagyrische Essenzen](https://shop.kraeuterdrogerie.at/collections/spagyrische-essenzen): Hochwertige Spagyrische Essenzen in bester Qualität. Traditionelle Pflanzenheilkunde von der Kräuterdrogerie Wien. Jetzt entdecken!
   Updated: 2026-11-03T12:21:52Z
   Total Products: 42
 - [Sommer](https://shop.kraeuterdrogerie.at/collections/sommer): Natürliche Sommerprodukte: Heilkräuter, Sonnencreme, Insektenschutz & Pflege für einen gesunden, entspannten Sommer aus der Kräuterdrogerie.
-  Updated: 2026-11-14T12:15:41Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 38
 - [Allergie](https://shop.kraeuterdrogerie.at/collections/allergie): Natürliche Unterstützung bei Allergien. Entdecken Sie ausgewählte Heilkräuter, Mischungen und ätherische Öle von der Kräuterdrogerie in Wien. Jetzt online bestellen!
   Updated: 2026-11-24T12:19:14Z
   Total Products: 1
 - [Teezubehör](https://shop.kraeuterdrogerie.at/collections/teezubehoer): Alles rund um den Tee: Filter, Kannen, Siebe und schönes Zubehör. Für den perfekten Teegenuss. Jetzt in Wien bestellen!
-  Updated: 2026-11-14T12:15:41Z
+  Updated: 2026-12-04T12:28:21Z
   Total Products: 21
 - [Vegane Produkte](https://shop.kraeuterdrogerie.at/collections/vegane-produkte): Vegane Naturkosmetik, Lebensmittel und Nahrungsergänzung. Entdecken Sie unser komplettes veganes Sortiment.
-  Updated: 2026-11-02T12:22:11Z
+  Updated: 2026-12-04T12:28:21Z
   Total Products: 28
 - [Körperpflege](https://shop.kraeuterdrogerie.at/collections/koerperpflege): Körperpflege: Das Beste der Natur für Ihren Körper Von Kopf bis Fuß perfekt gepflegt – unsere Körperpflege-Kollektion umfasst alles, was Ihre Haut braucht. Von sanften Seifen und Duschbutter über feuchtigkeitsspendende Lotionen und Körperöle. Wir setzen auf biologische, natürliche Inhaltsstoffe und die wirksame Kraft unserer Heilkräuter und Pflanzenextrakte. Erleben Sie Naturkosmetik in bester Qualität.
-  Updated: 2026-11-27T12:27:14Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 467
 - [Made in Vienna](https://shop.kraeuterdrogerie.at/collections/made-in-vienna): Entdecken Sie unsere Produkte, die mit Liebe und Expertise direkt in Wien hergestellt wurden. Tradition und Qualität seit 1793.
-  Updated: 2026-11-27T12:27:14Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 440
 - [Kleine Kooperativen](https://shop.kraeuterdrogerie.at/collections/kleine-kooperativen): Entdecken Sie Produkte aus kleinen, nachhaltigen Kooperativen. Unterstützen Sie regionale Qualität und faire Herstellung in Wien.
   Updated: 2026-11-16T12:18:20Z
@@ -1919,40 +1948,40 @@
   Updated: 2026-11-27T12:27:14Z
   Total Products: 19
 - [Süßungsmittel](https://shop.kraeuterdrogerie.at/collections/suessungsmittel): Natürliche Süßungsmittel: Honig, Sirup und gesunde Alternativen zu Zucker. Für bewusste Ernährung. Jetzt in Wien entdecken!
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 13
 - [Ätherische Öle](https://shop.kraeuterdrogerie.at/collections/aetherische-oele): Reine, hochwertige Ätherische Öle für Aromatherapie, Kosmetik und Wohlbefinden. Ihr Spezialist seit 1793 in Wien. Jetzt Öle kaufen!
-  Updated: 2026-11-20T12:18:39Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 106
 - [Nahrungsergänzung & Mikronährstoffe](https://shop.kraeuterdrogerie.at/collections/nahrungsergaenzung): Hochwertige Mikronährstoffe und Nahrungsergänzungsmittel für Ihre Gesundheit. Expertenberatung in der Kräuterdrogerie Wien seit 1793.
-  Updated: 2026-11-25T12:12:46Z
+  Updated: 2026-12-02T12:21:19Z
   Total Products: 194
 - [Nicht Vorrätig](https://shop.kraeuterdrogerie.at/collections/nicht-vorraetig): Diese Produkte sind aktuell leider nicht vorrätig. Wir arbeiten daran, sie schnellstmöglich wieder für Sie in Wien verfügbar zu machen.
-  Updated: 2026-11-28T15:55:43Z
-  Total Products: 521
+  Updated: 2026-12-04T12:28:21Z
+  Total Products: 514
 - [Herbst](https://shop.kraeuterdrogerie.at/collections/herbst): Stärken Sie Ihr Immunsystem für den Herbst! Tees, stärkende Kräuter und Vitamine für die kalte Jahreszeit. Jetzt vorsorgen!
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 144
 - [Grand Cru](https://shop.kraeuterdrogerie.at/collections/grand-cru): Die erlesensten Ätherischen Öle in Grand Cru Qualität. Reinheit und höchste Potenz für anspruchsvolle Aromatherapie. Jetzt entdecken!
   Updated: 2026-11-05T12:30:04Z
   Total Products: 30
 - [Geringer Lagerbestand](https://shop.kraeuterdrogerie.at/collections/geringer-lagerbestand)
-  Updated: 2026-11-28T16:03:03Z
-  Total Products: 229
+  Updated: 2026-12-03T15:19:32Z
+  Total Products: 215
 - [Neu im Sortiment](https://shop.kraeuterdrogerie.at/collections/neu-im-sortiment): Entdecken Sie die neuesten Naturprodukte der Kräuterdrogerie! Heilkräuter, Kosmetik und mehr – frisch für Sie in Wien eingetroffen.
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 2396
 - [Angebote](https://shop.kraeuterdrogerie.at/collections/deals): Angebote: ausgewählte Produkte aus Kräutern, Naturkosmetik &amp; Lebensmitteln zu attraktiven Preisen – Qualität zum Vorteilspreis.
   Updated: 2026-11-11T18:25:53Z
   Total Products: 7
 - [Stadelmann Aromamischungen](https://shop.kraeuterdrogerie.at/collections/stadelmann-aromamischungen): Original Stadelmann Aromamischungen und Öle für Schwangerschaft, Geburt und Alltag. Qualität, auf die Du vertrauen kannst.
-  Updated: 2026-11-25T12:18:23Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 58
 - [Kerzen](https://shop.kraeuterdrogerie.at/collections/kerzen): Natürliche Bienenwachs- und Duftkerzen für eine gemütliche Atmosphäre. Umweltfreundlich und von Hand gefertigt. Jetzt in Wien kaufen.
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-12-04T12:28:21Z
   Total Products: 49
 - [Alle Produkte](https://shop.kraeuterdrogerie.at/collections/alle-produkte): Entdecken Sie alle Heilkräuter, Naturkosmetik, Ätherischen Öle und Räuchermischungen der Kräuterdrogerie – wohltuend seit 1793 in Wien. Beratung inklusive!
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 2396
 - [1001 Organic](https://shop.kraeuterdrogerie.at/collections/1001-organic): Hochwertige 1001 Organic Naturprodukte. Entdecken Sie Bio-Qualität für Kosmetik und Wohlbefinden bei der Kräuterdrogerie in Wien.
   Updated: 2026-06-02T13:40:36Z
@@ -1976,7 +2005,7 @@
   Updated: 2026-11-21T12:16:54Z
   Total Products: 9
 - [Duftmischung](https://shop.kraeuterdrogerie.at/collections/duftmischung): Fertige, naturreine Duftmischungen für Diffuser, Lampen oder Sauna. Erleben Sie die Kraft der Aromatherapie von der Kräuterdrogerie Wien.
-  Updated: 2026-11-20T14:47:26Z
+  Updated: 2026-11-29T12:22:03Z
   Total Products: 46
 - [Duftsackerl](https://shop.kraeuterdrogerie.at/collections/duftsackerl): Natürliche Duftsackerl für frische Wäsche, Schränke oder als Mottenabwehr. Gefüllt mit duftenden Blüten und Kräutern. Jetzt entdecken!
   Updated: 2026-09-19T11:16:06Z
@@ -1985,7 +2014,7 @@
   Updated: 2026-11-05T12:30:04Z
   Total Products: 80
 - [Verdauung](https://shop.kraeuterdrogerie.at/collections/verdauung): Natürliche Unterstützung für eine gesunde Verdauung. Kräuter, Tees und Bitterstoffe, empfohlen von Deinen Kräuterexperten in Wien.
-  Updated: 2026-11-25T23:39:43Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 32
 - [Zahnpflege](https://shop.kraeuterdrogerie.at/collections/zahnpflege): Zahnpflege: Natürliche Produkte für ein gesundes Lächeln Unsere Zahnpflege-Kollektion bietet Zahnpasten und Mundpflege ohne aggressive Inhaltsstoffe, mit der reinigenden und pflegenden Kraft von Kräutern und Mineralien.
   Updated: 2026-10-01T11:22:52Z
@@ -1994,10 +2023,10 @@
   Updated: 2025-10-21T23:46:28Z
   Total Products: 0
 - [Seifenschalen](https://shop.kraeuterdrogerie.at/collections/seifenschalen): Stilvolle Seifenschalen aus Naturmaterialien. Die perfekte Ergänzung für Ihre Naturseifen. Jetzt in Wien entdecken!
-  Updated: 2026-06-02T14:46:33Z
+  Updated: 2026-12-02T18:10:39Z
   Total Products: 8
 - [Räucherzubehör](https://shop.kraeuterdrogerie.at/collections/raeucherzubehor): Das passende Zubehör für Ihr Räucherritual: Kohle, Sand, Zangen und Siebstövchen. Qualität und Beratung in der Kräuterdrogerie Wien.
-  Updated: 2026-11-24T12:19:14Z
+  Updated: 2026-12-01T12:37:42Z
   Total Products: 42
 - [Hanfprodukte](https://shop.kraeuterdrogerie.at/collections/hanfprodukte): Hochwertige Hanfprodukte: CBD-Öle, Kosmetik und Lebensmittel. Expertise und natürliche Qualität von der Kräuterdrogerie Wien.
   Updated: 2026-11-22T15:32:26Z
@@ -2006,7 +2035,7 @@
   Updated: 2026-11-11T12:17:03Z
   Total Products: 12
 - [Räuchergefäße](https://shop.kraeuterdrogerie.at/collections/raeuchergefaesse): Edle Räuchergefäße, Schalen und Stövchen für Ihr Räucherritual. Hochwertiges Zubehör von der Kräuterdrogerie Wien.
-  Updated: 2026-11-23T12:20:43Z
+  Updated: 2026-12-02T12:21:19Z
   Total Products: 26
 - [Pflanzenstärkung](https://shop.kraeuterdrogerie.at/collections/pflanzenstarkung): Natürliche Mittel zur Pflanzenstärkung und Schädlingsabwehr. EM-Produkte und mehr für gesunde Pflanzen im Garten und Haus.
   Updated: 2026-06-02T14:46:38Z
@@ -2027,37 +2056,37 @@
   Updated: 2026-10-06T11:18:42Z
   Total Products: 24
 - [Räuchermischungen](https://shop.kraeuterdrogerie.at/collections/raeuchermischungen): Unsere beliebten, handgemischten Räuchermischungen für Reinigung, Entspannung und Ritual. Tradition seit 1793. Jetzt in Wien und online kaufen!
-  Updated: 2026-11-25T12:18:23Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 20
 - [Raumsprays](https://shop.kraeuterdrogerie.at/collections/raumsprays): Natürliche Raumsprays mit Ätherischen Ölen für ein angenehmes Raumklima. Frische Düfte und klärende Mischungen. Jetzt in Wien kaufen!
   Updated: 2026-11-23T12:20:43Z
   Total Products: 43
 - [Körper & Massageöle](https://shop.kraeuterdrogerie.at/collections/koerper-massageoele): Hochwertige Körper- und Massageöle mit naturreinen ätherischen Ölen und Pflanzenextrakten. Entspannung und Pflege aus Wien.
-  Updated: 2026-11-23T12:20:43Z
+  Updated: 2026-12-01T12:37:42Z
   Total Products: 56
 - [Räucherstäbchen](https://shop.kraeuterdrogerie.at/collections/raeucherstabchen): Natürliche Räucherstäbchen aus Harzen und Kräutern. Für sanfte Beduftung und Entspannung. Jetzt online bei uns in Wien bestellen.
-  Updated: 2026-11-23T12:20:43Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 24
 - [Ernährung](https://shop.kraeuterdrogerie.at/collections/ernaehrung): Bewusste Ernährung beginnt hier: Ausgewählte Lebensmittel, Öle, Tees und Superfoods für Ihre gesunde Küche. Jetzt online kaufen!
   Updated: 2025-10-21T23:31:28Z
   Total Products: 0
 - [Shampoo & Festes Shampoo](https://shop.kraeuterdrogerie.at/collections/shampoo-festes-shampoo): Natürliches Shampoo und festes Shampoo ohne Silikone. Für eine sanfte und effektive Haarpflege. Jetzt in Wien bestellen!
-  Updated: 2026-11-19T12:18:30Z
+  Updated: 2026-11-29T12:22:03Z
   Total Products: 43
 - [Seife & Duschbutter](https://shop.kraeuterdrogerie.at/collections/seife-duschbutter): Natürliche Seifen und pflegende Duschbutter. Sanfte Reinigung und Pflege mit biologischen Ölen. Jetzt online von der Kräuterdrogerie!
-  Updated: 2026-11-06T12:19:59Z
+  Updated: 2026-12-02T18:10:39Z
   Total Products: 96
 - [Hautpflege](https://shop.kraeuterdrogerie.at/collections/hautpflege): Umfassende Naturkosmetik für jeden Hauttyp. Cremes, Öle und Seren mit der besten Kraft der Kräuter. Beratung in der Kochgasse 34.
-  Updated: 2026-11-25T23:41:39Z
+  Updated: 2026-12-03T12:20:41Z
   Total Products: 101
 - [Räucherwerk](https://shop.kraeuterdrogerie.at/collections/raeucherwerk): Hochwertiges Räucherwerk, Harze und Kräuter. Klären Sie Ihre Räume und schaffen Sie eine bewusste Atmosphäre. Jetzt in Wien entdecken!
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 69
 - [Fußpflege](https://shop.kraeuterdrogerie.at/collections/fusspflege): Wohltuende Fußpflege mit der Kraft der Natur. Entdecken Sie Balsame, Salze und Cremes für gepflegte und entspannte Füße.
   Updated: 2026-10-10T11:17:06Z
   Total Products: 4
 - [Intimpflege](https://shop.kraeuterdrogerie.at/collections/intimpflege): Sanfte, natürliche Intimpflege ohne unnötige Zusätze. Für ein gutes Gefühl und sensibles Wohlbefinden. Jetzt online entdecken!
-  Updated: 2026-11-24T12:19:14Z
+  Updated: 2026-12-02T12:21:19Z
   Total Products: 12
 - [Gesichtspflege](https://shop.kraeuterdrogerie.at/collections/gesichtspflege): Hochwertige, natürliche Gesichtspflege aus biologischen Inhaltsstoffen. Für jeden Hauttyp die passende Creme oder das passende Serum finden.
   Updated: 2026-10-24T08:08:54Z
@@ -2078,7 +2107,7 @@
   Updated: 2026-10-21T11:19:44Z
   Total Products: 62
 - [Menstruation](https://shop.kraeuterdrogerie.at/collections/menstruation): Sanfte Unterstützung während der Menstruation. Entspannende Tees, Kräuter und natürliche Produkte für Ihr Wohlbefinden. Jetzt in Wien!
-  Updated: 2026-11-26T12:22:24Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 7
 - [Menopause](https://shop.kraeuterdrogerie.at/collections/menopause): Natürliche Begleitung durch die Menopause. Wohltuende Kräuter, Tees und Essenzen zur Unterstützung in dieser Lebensphase.
   Updated: 2025-10-21T23:44:14Z
@@ -2087,14 +2116,14 @@
   Updated: 2026-11-27T12:27:14Z
   Total Products: 128
 - [APPPlaza - Best Sellers](https://shop.kraeuterdrogerie.at/collections/appplaza-best-sellers)
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 2396
 - [AVADA - Best Sellers](https://shop.kraeuterdrogerie.at/collections/avada-best-sellers)
-  Updated: 2026-11-28T12:27:31Z
+  Updated: 2026-12-05T12:15:18Z
   Total Products: 2396
 - [20%](https://shop.kraeuterdrogerie.at/collections/20)
-  Updated: 2026-11-28T12:27:31Z
-  Total Products: 1590
+  Updated: 2026-12-05T12:15:18Z
+  Total Products: 1587
 
 ## Store Pages
 
