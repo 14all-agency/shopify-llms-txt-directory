@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-10-06T05:57:22Z
 - Contact Email: hello@garimas.com
-- Updated At: 2026-11-29T00:57:15.115Z
+- Updated At: 2026-12-06T01:05:10.087Z
 
 ## Products
 
@@ -120,22 +120,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Screenshot2025-11-10at10.54.31AM_a37dcb09-1487-4cca-9168-14673152acb5.png?v=1791478840
   Price: ₹199.00 INR
-- [Multicolour Necklace and Bracelet Set for Baby Girls | GARIMAS](https://garimas.in/products/multicolor-necklace-and-bracelet-set-for-baby-girls-1): Shop a multicolour necklace and bracelet set for baby girls at GARIMAS. A cheerful accessory set for dress-up, celebrations and gifting.
-  Updated: 2026-11-06T14:09:40Z
-  Vendor: GARIMAS
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Screenshot_20250924_103333_Gallery.jpg?v=1791478840
-  Price: ₹249.00 INR
 - [Girls Necklace and Bracelet Jewellery Set | GARIMAS](https://garimas.in/products/necklace-and-bracelet-set-for-girls): Shop a necklace and bracelet set for girls at GARIMAS. A coordinated jewellery choice for dress-up, birthdays and special occasions.
-  Updated: 2026-11-06T14:09:41Z
+  Updated: 2026-12-01T21:38:16Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/rn-image_picker_lib_temp_6af9843e-da82-4b9e-ab91-89f9b5164cb1.png?v=1791478842
   Price: ₹249.00 INR
 - [Pearl and Gold Bead Necklace Set with Earrings | GARIMAS](https://garimas.in/products/necklace-set-with-pearls-and-golden-metallic-beads-with-earring): Shop a necklace set with pearls, golden metallic beads and matching earrings at GARIMAS. Style this coordinated jewellery set for parties and celebrations.
-  Updated: 2026-11-06T14:09:40Z
+  Updated: 2026-12-04T00:18:00Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
@@ -720,12 +713,26 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas_pink_earrings_02_amazon_white_background.png?v=1794465755
   Price: ₹349.00 INR
-[List Continued](https://garimas.in/a/llms-agent/llms.txt?shop=yj6rzf-it.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5Njk3MTI2ODQyNDIyLCJsYXN0X3ZhbHVlIjoiOTY5NzEyNjg0MjQyMiJ9)
+- [Traditional Lakshmi Maang Tikka with Pearl Drops | GARIMAS](https://garimas.in/products/traditional-gold-plated-lakshmi-maang-tikka-with-ruby-green-stones-pearl-drops): Shop a traditional gold-tone Lakshmi Maang Tikka with ruby-pink and emerald-green stones and pearl drops at GARIMAS. Perfect for weddings and festive occasions.
+  Updated: 2026-11-30T18:11:06Z
+  Vendor: GARIMAS
+  Product Type: Maang Tikka
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/83487.webp?v=1796062062
+  Price: ₹299.00 INR
+- [Gold Kundan Pearl Drop Maang Tikka | GARIMAS](https://garimas.in/products/gold-tone-kundan-pearl-drop-maang-tikka): Shop the GARIMAS gold-tone Kundan-style Maang Tikka with sparkling stones and elegant pearl drops. A traditional accessory for weddings, festivals and special occasions.
+  Updated: 2026-12-05T06:51:17Z
+  Vendor: GARIMAS
+  Product Type: Maang Tikka
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kundan-pearl-drop-maang-tikka.webp?v=1796194303
+  Price: ₹299.00 INR
+[List Continued](https://garimas.in/a/llms-agent/llms.txt?shop=yj6rzf-it.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5OTAwNTM3ODM5NjcwLCJsYXN0X3ZhbHVlIjoiOTkwMDUzNzgzOTY3MCJ9)
 
 ## Collections
 
 - [Best Seller](https://garimas.in/collections/best-seller): Shop best- jewellery and fashion accessories at GARIMAS. Discover popular earrings, necklace sets, bracelets and thoughtful gifts for every occasion.
-  Updated: 2026-11-23T05:05:35Z
+  Updated: 2026-11-30T12:22:47Z
   Total Products: 18
 - [Bracelets](https://garimas.in/collections/bracelets): Explore stylish bracelets at Garimas, from everyday beaded designs to charming accessories. Find versatile pieces to layer, gift and wear your way.
   Updated: 2026-11-13T05:03:53Z
@@ -734,19 +741,19 @@
   Updated: 2026-11-05T16:47:36Z
   Total Products: 4
 - [Kids Jewellery](https://garimas.in/collections/kids-jewellery): Discover kids jewellery at GARIMAS, including playful necklace and bracelet sets for little ones. Explore colourful accessories and gift ideas for birthdays and celebrations.
-  Updated: 2026-11-05T16:48:20Z
+  Updated: 2026-11-30T12:22:47Z
   Total Products: 5
 - [Necklace Sets](https://garimas.in/collections/necklace-sets-garimas): Shop necklace sets at GARIMAS, from American diamond designs to colourful pendant sets. Discover coordinated jewellery for parties, festive looks and gifting.
   Updated: 2026-11-23T05:08:01Z
   Total Products: 23
 - [New Arrivals](https://garimas.in/collections/new-arrivals): Shop new arrivals at GARIMAS and discover fresh earrings, necklace sets and fashion accessories. Explore new styles for everyday outfits, festive occasions and gifting.
-  Updated: 2026-11-23T05:07:14Z
-  Total Products: 18
+  Updated: 2026-12-03T05:01:24Z
+  Total Products: 20
 - [Pendants](https://garimas.in/collections/pendants): Shop pendant sets at GARIMAS, including colourful stone and crystal designs with matching chains. Explore jewellery for parties, gifting and special occasions.
   Updated: 2026-11-06T12:16:36Z
   Total Products: 13
 - [Earrings](https://garimas.in/collections/earrings): Shop fashion earrings at Garimas, including sparkling drops, elegant studs and statement designs. Find versatile earrings for parties, gifting and everyday wear.
-  Updated: 2026-11-13T05:03:01Z
+  Updated: 2026-11-30T12:22:47Z
   Total Products: 51
 - [Phone Charms](https://garimas.in/collections/phone-charms-1): Shop cute phone charms at Garimas to personalise your phone with playful style. Discover charming accessories for everyday use and thoughtful gifting.
   Updated: 2026-11-05T16:46:58Z
@@ -767,8 +774,14 @@
   Updated: 2026-10-28T14:51:56Z
   Total Products: 9
 - [Google](https://garimas.in/collections/google)
-  Updated: 2026-11-04T17:36:32Z
+  Updated: 2026-11-30T12:22:47Z
   Total Products: 35
+- [MANGTIKKA](https://garimas.in/collections/mangtikka): Discover traditional maang tikkas at GARIMAS, featuring festive ethnic designs and elegant details for weddings, celebrations and gifting.
+  Updated: 2026-12-02T06:51:31Z
+  Total Products: 2
+- [MANGTIKKA](https://garimas.in/collections/mangtikka-1): Explore the GARIMAS collection of elegant maang tikkas, featuring traditional-inspired designs for weddings, festive celebrations and special occasions.
+  Updated: 2026-12-02T06:51:04Z
+  Total Products: 1
 
 ## Blogs
 
@@ -835,6 +848,15 @@
     Author: GARIMAS
   - [GARIMAS Girls Fashion Must-Have: Red Quilted Silicone Handbag with Fur Handle for Kids Fashion](https://garimas.in/blogs/news/garimas-girls-fashion-must-have-red-quilted-silicone-handbag-with-fur-handle-for-kids-fashion): GARIMAS Girls Fashion Must-Have: Red Quilted Silicone Handbag with Fur Handle for Kids Fashion
     Updated: 2026-11-28T17:00:48Z
+    Author: GARIMAS
+  - [GARIMAS Pink Stone with American Diamond Drop Earrings A Chic Addition to Girls Fashion and Kids Jewellery](https://garimas.in/blogs/news/garimas-pink-stone-with-american-diamond-drop-earrings-a-chic-addition-to-girls-fashion-and-kids-jewellery): GARIMAS Pink Stone with American Diamond Drop Earrings A Chic Addition to Girls Fashion and Kids Jewellery
+    Updated: 2026-12-01T17:01:05Z
+    Author: GARIMAS
+  - [Revamp Your Little Diva's Wardrobe with GARIMAS Kids Silicone Handbag for a Touch of Girls Fashion and Jewel-like Elegance](https://garimas.in/blogs/news/revamp-your-little-divas-wardrobe-with-garimas-kids-silicone-handbag-for-a-touch-of-girls-fashion-and-jewel-like-elegance): Revamp Your Little Diva's Wardrobe with GARIMAS Kids Silicone Handbag for a Touch of Girls Fashion and Jewel-like Elegance
+    Updated: 2026-12-03T17:00:43Z
+    Author: GARIMAS
+  - [Adorn Your Little Glamour Queen with GARIMAS Silver Plated American Diamond Necklace Sets for Ultimate Girls Fashion and Jewellery](https://garimas.in/blogs/news/adorn-your-little-glamour-queen-with-garimas-silver-plated-american-diamond-necklace-sets-for-ultimate-girls-fashion-and-jewellery): Adorn Your Little Glamour Queen with GARIMAS Silver Plated American Diamond Necklace Sets for Ultimate Girls Fashion and Jewellery
+    Updated: 2026-12-05T17:00:38Z
     Author: GARIMAS
 
 ## Store Pages
