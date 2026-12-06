@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2022-03-23T15:53:03Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-29T01:37:31.747Z
+- Updated At: 2026-12-06T01:39:12.762Z
 
 ## Products
 
 - [Serpentina Vinyl](https://banks.merchmadeeasy.com/products/serpentina-lp-white-pre-order): BANKS' 2022 vinyl, pressed on opaque white vinyl
-  Updated: 2026-11-20T16:27:16Z
+  Updated: 2026-12-05T04:27:06Z
   Vendor: BANKS
   Product Type: Vinyl
   Availability: Available
@@ -155,15 +155,8 @@
   - [3X-Large](https://banks.merchmadeeasy.com/products/meteorite-tee?variant=43214577565942)
     Availability: Available
     Price: $25.00 USD
-- [Plant Eyes Beret](https://banks.merchmadeeasy.com/products/banks-beret): A classic beret featuring a custom illustration by BANKS embroidered on the front
-  Updated: 2026-11-05T16:16:12Z
-  Vendor: BANKS
-  Product Type: Hoodie
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/products/BANKSBERET.png?v=1680113162
-  Price: $15.00 USD
 - [Plant Eyes Tee](https://banks.merchmadeeasy.com/products/plant-eyes-tee): BANKS Plant Eyes Tee 100% combed ring spun cotton
-  Updated: 2026-11-27T14:38:37Z
+  Updated: 2026-11-30T18:44:36Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -266,7 +259,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Serpentina Tie Dye Tee](https://banks.merchmadeeasy.com/products/serpentina-tie-dye-tee): Banks "Serpentina" photo graphic on red and black tie dye tee.
-  Updated: 2026-11-23T17:22:16Z
+  Updated: 2026-11-30T21:05:16Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -312,13 +305,13 @@
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/products/banksmask_3a8816a1-ae14-4ccc-9d89-266b775552b8.png?v=1680113502
   Price: $3.99 USD
 - [Serpentina Anniversary Cropped Tee](https://banks.merchmadeeasy.com/products/serpentina-anniversary-cropped-tee): Celebrating BANKS' Serpentina Anniversary with this cropped, black tee! 100% combed ringspun cotton
-  Updated: 2026-11-23T20:07:32Z
+  Updated: 2026-12-04T22:37:17Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/products/BANKSCROPPEDTEEcopy.png?v=1680631854
   - [S](https://banks.merchmadeeasy.com/products/serpentina-anniversary-cropped-tee?variant=45010976932086)
-    Availability: Available
+    Availability: Not Available
     Price: $25.00 USD
   - [L](https://banks.merchmadeeasy.com/products/serpentina-anniversary-cropped-tee?variant=45010976997622)
     Availability: Not Available
@@ -330,7 +323,7 @@
     Availability: Available
     Price: $25.00 USD
 - [The Altar CD](https://banks.merchmadeeasy.com/products/the-altar-cd): Altar CD by BANKS
-  Updated: 2026-11-05T16:16:12Z
+  Updated: 2026-12-02T01:21:36Z
   Vendor: BANKS
   Product Type: CD
   Availability: Available
@@ -339,7 +332,7 @@
 - [Mineral Wash Photo Tee](https://banks.merchmadeeasy.com/products/goddess-anniversary-tee): BANKS photo tee in black and white
 
 100% pre-shrunk heavyweight cotton
-  Updated: 2026-11-23T20:07:41Z
+  Updated: 2026-12-03T13:17:26Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -370,7 +363,7 @@
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/files/BANKS_OWHH_Poster.png?v=1737067323
   Price: $30.00 USD
 - [Off With Her Head - Standard Vinyl](https://banks.merchmadeeasy.com/products/off-with-her-head-mauve-vinyl): "Off With Her Head" Vinyl by BANKS. The vinyl itself is displayed in a rich mauve color.
-  Updated: 2026-11-05T16:16:12Z
+  Updated: 2026-12-05T16:14:08Z
   Vendor: BANKS
   Product Type: Vinyl
   Availability: Available
@@ -470,7 +463,7 @@
     Availability: Available
     Price: $60.00 USD
 - [Off With Her Head - CD (Signed)](https://banks.merchmadeeasy.com/products/off-with-her-head-cd-copy): Limited signed quantity now available. The brand new studio album from BANKS. The CD edition features exclusive artwork and lyrics. Tracklist: Guillotine I  Your Ex-Girlfriend (feat. Doechii) Love Is Unkind Delulu Move Stay Best Friends Meddle In The Mold Direction Make It Up River Off With Her Head Release Date: February 28, 2025
-  Updated: 2026-11-20T18:16:04Z
+  Updated: 2026-12-03T13:41:39Z
   Vendor: BANKS
   Product Type: CD
   Availability: Available
@@ -573,16 +566,16 @@
 ## Collections
 
 - [Home page](https://banks.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 58
 - [Apparel](https://banks.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 24
 - [Music](https://banks.merchmadeeasy.com/collections/music)
-  Updated: 2026-11-21T12:17:05Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 14
 - [Accessories](https://banks.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-27T12:17:09Z
+  Updated: 2026-12-01T19:47:49Z
   Total Products: 32
 - [Digital Albums](https://banks.merchmadeeasy.com/collections/digital-albums)
   Updated: 2026-07-08T20:56:27Z
@@ -591,10 +584,10 @@
   Updated: 2026-07-08T20:56:27Z
   Total Products: 0
 - [All](https://banks.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 77
 - [NEW](https://banks.merchmadeeasy.com/collections/new)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 10
 - [FROM THE VAULT](https://banks.merchmadeeasy.com/collections/from-the-vault-drop-1)
   Updated: 2026-06-10T16:22:49Z
@@ -603,10 +596,10 @@
   Updated: 2026-06-02T01:19:53Z
   Total Products: 2
 - [Featured](https://banks.merchmadeeasy.com/collections/featured)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 32
 - [Tees](https://banks.merchmadeeasy.com/collections/tees)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 18
 - [$40 Hoodies](https://banks.merchmadeeasy.com/collections/40-hoodies)
   Updated: 2026-11-28T12:20:18Z
@@ -618,43 +611,43 @@
   Updated: 2026-11-28T12:20:18Z
   Total Products: 3
 - [BFCM Additional Markdowns](https://banks.merchmadeeasy.com/collections/bfcm-additional-markdowns)
-  Updated: 2026-11-21T12:17:05Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 12
 - [Serpentina](https://banks.merchmadeeasy.com/collections/serpentina): "This album was made mostly during covid. I lived alone at the time and therefore lived in my head. It was a really hard time. I put it all into music and learning how to produce, so I’m so grateful I had the time for it. My friend Tala came to stay with me for a few weeks and I remember so many magical late nights dancing on my couch listening to what we had just stayed up for days creating. I remember the hikes I took while writing. How I found my favorite rock to sit on. And a random swing on a tree that kind of freaked me out cuz it coulda been a horror story. But I ended up swinging on it and it was alllllll good. In general, I worked through a lot of crud I kept in my belly with this album, and fell in love with myself again :) it helped me turn a page and open up to lightness. I am forever grateful. And I LOVE the songs.. i hope more and more people discover Serpentina and her beauty. I love u all so much. "
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 16
 - [EasyGift All Products](https://banks.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 75
 - [Goddess 10th Anniversary Collection](https://banks.merchmadeeasy.com/collections/goddess-10th-anniversary-collection)
-  Updated: 2026-11-24T12:15:57Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 9
 - [BFCM 2024](https://banks.merchmadeeasy.com/collections/bfcm-2024)
   Updated: 2026-07-08T20:56:28Z
   Total Products: 0
 - [Off With Her Head](https://banks.merchmadeeasy.com/collections/off-with-her-head)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 16
 - [Off With Her Head Tour Merch](https://banks.merchmadeeasy.com/collections/off-with-her-head-tour-merch)
   Updated: 2026-11-28T12:20:18Z
   Total Products: 8
 - [Music & Prints](https://banks.merchmadeeasy.com/collections/music-prints)
-  Updated: 2026-11-25T12:16:45Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 24
 - [Signature Collection](https://banks.merchmadeeasy.com/collections/signature-collection)
-  Updated: 2026-11-21T12:17:05Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 13
 - [](https://banks.merchmadeeasy.com/collections/)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-01T19:47:46Z
   Total Products: 24
 - [National Vinyl Record Day](https://banks.merchmadeeasy.com/collections/national-vinyl-record-day)
-  Updated: 2026-11-21T12:17:05Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 2
 - [VINYL](https://banks.merchmadeeasy.com/collections/vinyl)
-  Updated: 2026-11-21T12:17:05Z
+  Updated: 2026-12-05T12:19:40Z
   Total Products: 8
 - [Black Friday ](https://banks.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-11-28T12:20:18Z
+  Updated: 2026-12-04T12:34:34Z
   Total Products: 62
 
 ## Store Pages
