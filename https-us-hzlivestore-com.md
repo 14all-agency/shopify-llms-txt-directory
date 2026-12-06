@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-03-17T20:12:10Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-29T01:17:23.135Z
+- Updated At: 2026-12-06T01:35:00.154Z
 
 ## Products
 
 - [Admat Tour Tee](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim): 100% combed cotton t-shirt in Black Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-25T20:14:35Z
+  Updated: 2026-12-01T16:07:04Z
   Vendor: Hans Zimmer Live
   Product Type: T-Shirt
   Availability: Available
@@ -96,303 +96,303 @@ your agent can transact everywhere.
   - [2024 Dates / Small](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41658299252870)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ADMATTOURBACK.png?v=1742418860
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2024 Dates / Medium](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41658299285638)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ADMATTOURBACK.png?v=1742418860
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2024 Dates / Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41658299318406)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ADMATTOURBACK.png?v=1742418860
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2024 Dates / X-Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41658299351174)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ADMATTOURBACK.png?v=1742418860
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2024 Dates / XX-Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41658299383942)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ADMATTOURBACK.png?v=1742418860
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2024 Dates / -Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41658299416710)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ADMATTOURBACK.png?v=1742418860
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2025 Dates / Small](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41718500655238)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/162491_7_299772_d.png?v=1744062601
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2025 Dates / Medium](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41718500688006)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/162491_7_299772_d.png?v=1744062601
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2025 Dates / Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41718500720774)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/162491_7_299772_d.png?v=1744062601
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2025 Dates / X-Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41718500753542)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/162491_7_299772_d.png?v=1744062601
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2025 Dates / XX-Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41718500786310)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/162491_7_299772_d.png?v=1744062601
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [2025 Dates / -Large](https://us.hzlivestore.com/products/admat-tour-t-shirt-black-zim?variant=41718500819078)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/162491_7_299772_d.png?v=1744062601
-    Price: $24.50 USD
+    Price: $30.00 USD
 - [Titles Tee](https://us.hzlivestore.com/products/titles-t-shirt-black-zim): 100% cotton tee in Black
-  Updated: 2026-11-25T20:14:36Z
+  Updated: 2026-12-04T03:47:47Z
   Vendor: Hans Zimmer Live
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/TRACKLISTTFRONT.png?v=1742418886
   - [Small](https://us.hzlivestore.com/products/titles-t-shirt-black-zim?variant=41658360463494)
     Availability: Available
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [Medium](https://us.hzlivestore.com/products/titles-t-shirt-black-zim?variant=41658360496262)
     Availability: Available
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [Large](https://us.hzlivestore.com/products/titles-t-shirt-black-zim?variant=41658360529030)
     Availability: Not Available
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [X-Large](https://us.hzlivestore.com/products/titles-t-shirt-black-zim?variant=41876010827910)
     Availability: Not Available
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [XX-Large](https://us.hzlivestore.com/products/titles-t-shirt-black-zim?variant=41658360594566)
     Availability: Not Available
-    Price: $24.50 USD
+    Price: $30.00 USD
   - [-Large](https://us.hzlivestore.com/products/titles-t-shirt-black-zim?variant=41658360627334)
     Availability: Available
-    Price: $24.50 USD
+    Price: $30.00 USD
 - [Tracklist Zip Hoodie](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim): 80% cotton / 20% polyester zip hoodie in Black Size Guide Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/2 M 29 22 35 1/2 L 30 24 36 1/2 XL 31 26 37 1/2 2XL 32 28 38 1/2 3XL 33 30 39 1/2
-  Updated: 2026-11-25T20:14:35Z
+  Updated: 2026-12-01T16:07:07Z
   Vendor: Hans Zimmer Live
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/TRACKLISTHOODIEFRONT.png?v=1742418897
   - [Small](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim?variant=41658364657798)
     Availability: Not Available
-    Price: $49.00 USD
+    Price: $65.00 USD
   - [Medium](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim?variant=41658364690566)
     Availability: Not Available
-    Price: $49.00 USD
+    Price: $65.00 USD
   - [Large](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim?variant=41658364723334)
     Availability: Available
-    Price: $49.00 USD
+    Price: $65.00 USD
   - [X-Large](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim?variant=41658364756102)
     Availability: Available
-    Price: $49.00 USD
+    Price: $65.00 USD
   - [XX-Large](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim?variant=41658364788870)
     Availability: Available
-    Price: $49.00 USD
+    Price: $65.00 USD
   - [-Large](https://us.hzlivestore.com/products/titles-hooded-sweatshirt-black-zim?variant=41658364821638)
     Availability: Available
-    Price: $49.00 USD
+    Price: $65.00 USD
 - [Photo Poster](https://us.hzlivestore.com/products/photo-poster-zim): 11x17 poster
-  Updated: 2026-11-18T14:06:10Z
+  Updated: 2026-12-01T16:07:08Z
   Vendor: Hans Zimmer Live
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/HANSPOSTER.png?v=1742418905
-  Price: $14.00 USD
+  Price: $15.00 USD
 - [Live Audience Poster](https://us.hzlivestore.com/products/live-audience-poster-zim): 11x17" poster
-  Updated: 2026-11-18T14:06:10Z
+  Updated: 2026-12-01T16:07:08Z
   Vendor: Hans Zimmer Live
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ARENAPOSTER.png?v=1742418909
-  Price: $14.00 USD
+  Price: $15.00 USD
 - [Sheet Music White Mug](https://us.hzlivestore.com/products/sheet-music-white-mug-zim): 12oz ceramic mug in White, featuring Hans Zimmer sheet music.
-  Updated: 2026-11-18T18:23:25Z
+  Updated: 2026-12-02T01:10:45Z
   Vendor: Hans Zimmer Live
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/INTERSTELLAMUG.png?v=1742418914
-  Price: $14.00 USD
+  Price: $15.00 USD
 - [Logo Trucker Hat](https://us.hzlivestore.com/products/logo-trucker-hat-black-zim): Mid-profile, mesh-back trucker hat in Black
-  Updated: 2026-11-26T16:45:48Z
+  Updated: 2026-12-01T16:07:09Z
   Vendor: Hans Zimmer Live
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/TRUCKER.png?v=1742418931
-  Price: $24.50 USD
+  Price: $30.00 USD
 - [Logo Beanie](https://us.hzlivestore.com/products/logo-beanie-black-zim): 100% acrylic beanie in Black with embroidered design
-  Updated: 2026-11-18T14:06:41Z
+  Updated: 2026-12-01T16:07:10Z
   Vendor: Hans Zimmer Live
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/BEANIE.png?v=1742418937
-  Price: $24.50 USD
+  Price: $30.00 USD
 - [Bottle Opener Keychain](https://us.hzlivestore.com/products/keychainbottle-opener-silver-zim): Silver-colored keychain with guitar pick design. Doubles as a bottle opener!
-  Updated: 2026-11-18T14:06:41Z
+  Updated: 2026-12-01T16:07:10Z
   Vendor: Hans Zimmer Live
   Product Type: Keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/BOTTLEOPENER.png?v=1742418948
-  Price: $7.00 USD
+  Price: $7.50 USD
 - [Logo Koozie](https://us.hzlivestore.com/products/logo-koozie-black-zim): Neoprene koozie in Black
-  Updated: 2026-11-18T18:23:21Z
+  Updated: 2026-12-01T16:07:11Z
   Vendor: Hans Zimmer Live
   Product Type: Koozie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/KOOZIE.png?v=1742418954
-  Price: $3.50 USD
+  Price: $4.00 USD
 - [Logo Tote Bag](https://us.hzlivestore.com/products/logo-tote-bag-black-zim): 100% cotton tote bag in Black
-  Updated: 2026-11-28T19:05:57Z
+  Updated: 2026-12-01T16:07:11Z
   Vendor: Hans Zimmer Live
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/LOGOTOTE.png?v=1742418959
-  Price: $17.50 USD
+  Price: $20.00 USD
 - [Logo Notebook](https://us.hzlivestore.com/products/logo-notebook): Black notebook with logo print
-  Updated: 2026-11-25T17:27:40Z
+  Updated: 2026-12-03T15:21:22Z
   Vendor: Hans Zimmer Live
   Product Type: Notebook
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/HZ_notebook.png?v=1744135068
-  Price: $7.00 USD
+  Price: $10.00 USD
 - [2025 WOHZ Admat Tour Tee - Black](https://us.hzlivestore.com/products/2025-the-world-of-hans-zimmer-tour-tee): 100% combed cotton t-shirt in Black Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-11-18T14:06:46Z
+  Updated: 2026-12-03T15:08:37Z
   Vendor: The World of Hans Zimmer
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_0009_165574_1_303917_d.png?v=1755115804
   - [Small](https://us.hzlivestore.com/products/2025-the-world-of-hans-zimmer-tour-tee?variant=42383325855878)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [Medium](https://us.hzlivestore.com/products/2025-the-world-of-hans-zimmer-tour-tee?variant=42383325888646)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [Large](https://us.hzlivestore.com/products/2025-the-world-of-hans-zimmer-tour-tee?variant=42383325921414)
     Availability: Not Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [X-Large](https://us.hzlivestore.com/products/2025-the-world-of-hans-zimmer-tour-tee?variant=42383325954182)
     Availability: Not Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [XX-Large](https://us.hzlivestore.com/products/2025-the-world-of-hans-zimmer-tour-tee?variant=42383325986950)
     Availability: Not Available
-    Price: $28.00 USD
+    Price: $35.00 USD
 - [Setlist Tee - Black](https://us.hzlivestore.com/products/2025-titles-tee-black): 100% combed cotton t-shirt in Black Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-11-28T19:05:46Z
+  Updated: 2026-12-01T16:07:13Z
   Vendor: The World of Hans Zimmer
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_0013_165572_1_303931_d.png?v=1757085659
   - [Small](https://us.hzlivestore.com/products/2025-titles-tee-black?variant=42383327166598)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [Medium](https://us.hzlivestore.com/products/2025-titles-tee-black?variant=42383327199366)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [Large](https://us.hzlivestore.com/products/2025-titles-tee-black?variant=42383327232134)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [X-Large](https://us.hzlivestore.com/products/2025-titles-tee-black?variant=42383327264902)
     Availability: Not Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [XX-Large](https://us.hzlivestore.com/products/2025-titles-tee-black?variant=42383327297670)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [-Large](https://us.hzlivestore.com/products/2025-titles-tee-black?variant=42523633713286)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
 - [Sheet Music Tee - White](https://us.hzlivestore.com/products/sheet-music-tee-white): 100% combed cotton t-shirt in white Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-11-18T14:06:47Z
+  Updated: 2026-12-01T16:07:14Z
   Vendor: The World of Hans Zimmer
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_0010_165573_1_303916_d_f108485a-afb7-4447-acb8-53496a051af7.png?v=1756495066
   - [Small](https://us.hzlivestore.com/products/sheet-music-tee-white?variant=42407899332742)
     Availability: Not Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [Medium](https://us.hzlivestore.com/products/sheet-music-tee-white?variant=42407899365510)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [Large](https://us.hzlivestore.com/products/sheet-music-tee-white?variant=42407899398278)
     Availability: Not Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [X-Large](https://us.hzlivestore.com/products/sheet-music-tee-white?variant=42407899431046)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
   - [XX-Large](https://us.hzlivestore.com/products/sheet-music-tee-white?variant=42407899463814)
     Availability: Available
-    Price: $28.00 USD
+    Price: $35.00 USD
 - [Setlist Hoodie - Black](https://us.hzlivestore.com/products/titles-hoodie-black): 80% cotton / 20% polyester zip hoodie in black Size Guide Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/2 M 29 22 35 1/2 L 30 24 36 1/2 XL 31 26 37 1/2 2XL 32 28 38 1/2
-  Updated: 2026-11-25T20:14:35Z
+  Updated: 2026-12-01T16:07:15Z
   Vendor: The World of Hans Zimmer
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_0012_165572_2_303928_d.png?v=1756495447
   - [Small](https://us.hzlivestore.com/products/titles-hoodie-black?variant=42407900315782)
     Availability: Available
-    Price: $56.00 USD
+    Price: $70.00 USD
   - [Medium](https://us.hzlivestore.com/products/titles-hoodie-black?variant=42407900348550)
     Availability: Available
-    Price: $56.00 USD
+    Price: $70.00 USD
   - [Large](https://us.hzlivestore.com/products/titles-hoodie-black?variant=42407900381318)
     Availability: Available
-    Price: $56.00 USD
+    Price: $70.00 USD
   - [X-Large](https://us.hzlivestore.com/products/titles-hoodie-black?variant=42407900414086)
     Availability: Not Available
-    Price: $56.00 USD
+    Price: $70.00 USD
   - [XX-Large](https://us.hzlivestore.com/products/titles-hoodie-black?variant=42407900446854)
     Availability: Available
-    Price: $56.00 USD
+    Price: $70.00 USD
   - [-Large](https://us.hzlivestore.com/products/titles-hoodie-black?variant=42523633746054)
     Availability: Available
-    Price: $56.00 USD
+    Price: $70.00 USD
 - [2025 Tour Program](https://us.hzlivestore.com/products/2025-tour-program): 310 × 180 mm tour program
-  Updated: 2026-11-18T14:06:48Z
+  Updated: 2026-12-01T16:07:15Z
   Vendor: The World of Hans Zimmer
   Product Type: Program
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/HZ_BOOK_2025_2.png?v=1756495852
-  Price: $10.50 USD
+  Price: $15.00 USD
 - [WOHZ Hat](https://us.hzlivestore.com/products/wohz-hat): 100% cotton twill embroidered baseball cap in black with adjustable strap
-  Updated: 2026-11-27T12:14:36Z
+  Updated: 2026-12-03T20:56:35Z
   Vendor: The World of Hans Zimmer
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_0006_165576_1_303919_d.png?v=1755115788
-  Price: $24.50 USD
+  Price: $30.00 USD
 - [WOHZ Tote - Black](https://us.hzlivestore.com/products/wohz-tote-black): 100% cotton tote bag in black
-  Updated: 2026-11-18T14:06:50Z
+  Updated: 2026-12-01T16:07:17Z
   Vendor: The World of Hans Zimmer
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_0007_165575_1_303918_d.png?v=1755115788
-  Price: $14.00 USD
+  Price: $20.00 USD
 - [WOHZ Admat Poster](https://us.hzlivestore.com/products/wohz-admat-poster): 11x17" holo-foil poster
-  Updated: 2026-11-18T14:06:50Z
+  Updated: 2026-12-01T16:07:18Z
   Vendor: The World of Hans Zimmer
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_Poster.png?v=1761146112
-  Price: $17.50 USD
+  Price: $20.00 USD
 
 ## Collections
 
 - [Home page](https://us.hzlivestore.com/collections/frontpage)
-  Updated: 2026-11-28T12:23:59Z
+  Updated: 2026-12-05T12:26:06Z
   Total Products: 29
 - [HZL Apparel](https://us.hzlivestore.com/collections/apparel)
-  Updated: 2026-11-26T12:27:02Z
+  Updated: 2026-12-05T12:26:06Z
   Total Products: 5
 - [HZL Accessories](https://us.hzlivestore.com/collections/accessories)
-  Updated: 2026-11-27T12:27:59Z
+  Updated: 2026-12-04T12:28:50Z
   Total Products: 13
 - [All HZL Merch](https://us.hzlivestore.com/collections/all)
-  Updated: 2026-11-27T12:27:59Z
+  Updated: 2026-12-05T12:26:06Z
   Total Products: 18
 - [WOHZ Apparel](https://us.hzlivestore.com/collections/wohz-apparel)
-  Updated: 2026-11-27T12:27:59Z
+  Updated: 2026-12-04T12:28:50Z
   Total Products: 4
 - [WOHZ Accessories](https://us.hzlivestore.com/collections/wohz)
-  Updated: 2026-11-28T12:23:59Z
+  Updated: 2026-12-04T12:28:50Z
   Total Products: 7
 - [All WOHZ Merch](https://us.hzlivestore.com/collections/all-wohz-merch)
-  Updated: 2026-11-28T12:23:59Z
+  Updated: 2026-12-04T12:28:50Z
   Total Products: 11
 
 ## Store Pages
