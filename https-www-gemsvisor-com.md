@@ -6,19 +6,19 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-02-24T17:17:41Z
 - Contact Email: shfgemspk@gmail.com
-- Updated At: 2026-11-29T00:58:10.946Z
+- Updated At: 2026-12-06T01:00:10.857Z
 
 ## Products
 
 - [Buy Bulk  of Facet Rough Citrine Stone - Raw Gemstones Wholesale](https://www.gemsvisor.com/products/orangish-yellow-citrine-facet-grade-rough-stone-uncut-raw-gemstones): Explore the beauty of our Orangish Yellow Citrine Facet Grade Rough Stone. Perfect for gemstone cutters and lapidary artists. Shop now for unique, raw gemstones.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:40Z
   Vendor: Rough Facet Grade Gems
   Product Type: Citrine
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/WhatsAppImage2024-01-31at9.15.17PM.jpg?v=1711394572
   Price: $2,500.00 USD
 - [Shop Natural Facet Grade Raw Emerald - Uncut Green Emerald Crystals](https://www.gemsvisor.com/products/natural-facet-grade-raw-emerald-uncut-green-emerald): Shop beauty of Natural Facet Grade Raw Emerald. This uncut green emerald from Swat is perfect for faceting or cabbing. Get yours today!
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-02T17:59:18Z
   Vendor: GemsVisor
   Product Type: Facet grade rough
   Availability: Available
@@ -32,42 +32,42 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/kashmir_sapphire_ring.jpg?v=1772048710
   Price: $595.00 USD
 - [Facet Grade Rough Lavender Quartz / Facet Quality Gems](https://www.gemsvisor.com/products/copy-natural-faceted-oval-shape-peridot-50-carats): Total weight :- 34.37 grams per piece weight :- 1.73 gram to 3.26gram clarity :- si , vs , vvs and clean origin :- Brazil This is parcel of facet Quality rough gems. This 34.37 grams of facet grade rough gems offers a diverse range of sizes, from 1.37gram to 3.26gram per piece providing flexibility for various gemstone. The clarity spectrum, ranging from si , vs , vvs and clean indicates a stones with some visible inclusions to virtually flawless pieces and mostly are clean no included. These facet grade natural lavender Quartz raw minerals that to be shaped and faceted in oval shapes best for faceting and this small parcel best for faceter and try his own design from this raw facet quality gems .
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-01T19:46:41Z
   Vendor: Rough Facet Grade Gems
   Product Type: Lavender Quartz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/lavender_star_rose_quartz.jpg?v=1756508080
   Price: $226.00 USD
 - [Natural faceted Oval shape Peridot 50 carats | Wholesale Loose Gemstones](https://www.gemsvisor.com/products/natural-faceted-oval-shape-peridot-50-carats): This is 50 Carats Faceted Peridot Parcel of oval shape. These loose gemstones of faceted peridot are best for any jewellery design and collection. Specifications: Total Weight: 50 carats Per Piece Weight: Ranging from 1ct to 2ct Clarity: SI to VS, VVS, and Clean This parcel of 50 carats of faceted cut peridot boasts exceptional quality and beauty. Each piece offers a diverse range of sizes, from 1ct to 2ct, providing flexibility for various gemstone creations. Clarity Spectrum: The clarity spectrum includes SI (slightly included) to VS (very slightly included), VVS (very very slightly included), and clean stones. This means you'll find a variety of peridots in this parcel, from pieces with some visible inclusions to virtually flawless gems. Quality: These natural peridot gems have been carefully cut and faceted into elegant oval shapes, perfect for creating exquisite peridot jewelry pieces. The majority of these gems are clean, with no visible inclusions, ensuring a brilliant and dazzling appearance. Whether you're a jewelry designer looking for top-quality peridots or a collector seeking exceptional gems, this parcel offers a fantastic selection. Don't miss the opportunity to add these beautiful, Pakistani-origin peridots to your collection or creations! Shop now and explore the beauty of faceted peridot at GemsVisor
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-02T18:00:50Z
   Vendor: New-GemsVisor
   Product Type: Peridots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/david_yurman_peridot_gem.jpg?v=1740675357
   Price: $585.00 USD
 - [Buy Natural Vivid Green Swat Emerald 1.10carats | Real Emerald Loose Gemstone](https://www.gemsvisor.com/products/natural-vivid-green-swat-emerald-1-10-loose-gemstone): This are two pieces of natural Swat emerald untreated, vivid green color is very beautiful . These are 1.10 carats consist of two pieces. These emeralds excavate from the mines of Swat Origin in Pakistan. Features : Collection: 2 pieces of Facet Loose Gemstone Total Weight: 1.10 carat Origin: Swat-Pakistan : no  Shipping: worldwide shipping through DHL / UPS /Fedex
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-03T22:28:51Z
   Vendor: Loose Gems
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/may_birthstone.jpg?v=1772064806
   Price: $765.00 USD
 - [800 grams Facet grade Amethyst, lemon quartz, citrine & praisiolite bundle  | Uncut Rough Gemstones](https://www.gemsvisor.com/products/800-grams-facet-grade-amethyst-lemon-quartz-citrine-and-praisiolite-bundle-): This is facet grade amethyst , lemon Quartz, praisiolite (green amethyst ) and citrine 1000 carats/ 200 grams each stone  for gemstones cutter for faceting. This is 4000 carats different type uncut roughy gemstones bundle from Africa Region Features:- 1. Citrine sizes weight is 5gram to 40gram per piece total weight 200 grams 2. Praisiolite sizes 4 grams Up to 12 grams total weight 200 grams 3. lemon Quartz 3gram to 16gram per piece total weight 200 grams 4. Amethyst 2gram to 15gram per piece total weight : 200 grams 5. Origin: Africa 6. Quality: VS and VVS total 800 grams of different gemstones  for faceting in different ways.
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-01T19:46:42Z
   Vendor: Rough Facet Grade Gems
   Product Type: Quartz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/C2F117AE-4593-41EF-91AE-1B50B48F4120.jpg?v=1711394668
   Price: $1,550.00 USD
 - [Facet Grade Rough Spodumene Kunzite for faceting | Raw Crystals for Faceting](https://www.gemsvisor.com/products/facet-grade-rough-spodumene-kunzite-for-faceting-raw-crystals-for-faceting): 350 grams / 1750 carats Facet Grade Rough Spodumene Kunzite. Increase your gem collection with this cutting grade parcel of Spodumene Kunzite. With a total weight of 350 grams (1750 carats), this parcel consists of 50 pieces, each carefully selected for quality. Specifications: Total Weight: 350 grams / 1750 carats Total Pieces: 50 pieces Average Weight per Piece: 1.70 grams to 38 grams Origin: Afghanistan Mix color Quality: SI to VVS Clean Shipping: Worldwide shipping is free
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-03T22:28:53Z
   Vendor: Rough Facet Grade Gems
   Product Type: Kunzite
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/kunzite_yellow.jpg?v=1772049181
   Price: $950.00 USD
 - [Small  of Cutting grade raw Amethyst](https://www.gemsvisor.com/products/small--of-cutting-grade-amethyst): Small  of Cutting grade Raw Amethyst. Sizes are 15 ct plus to 42 ct. Quality is : VVS , VS and SI origin: Brazil Total Pieces: 5 This is small parcel of cutting grade amethyst rough stones. Gemstones Faceting artist and lapidary artist can take this parcel for their cutting projects. Grab this parcel and enjoy your faceting expertise.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-11-30T21:07:34Z
   Vendor: Rough Facet Grade Gems
   Product Type: Amethyst
   Availability: Available
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/amber_gemstone.jpg?v=1738160908
   Price: $220.00 USD
 - [Brazil Raw Amethyst for faceting](https://www.gemsvisor.com/products/beautiful-purple-amethyst): Buy this beautiful dark purple colored amethyst for faceting. The color and quality is very nice. this is very nice quality of raw amethyst , 1000 grams are truly amazing crystals ready for faceting in any shapes. Features Product: Qty: 1000 grams / 1kg Sizes: 5grams, 10 grams, 20grams, 30grams and 50 grams plus Origin: Brazil Color: Dark purple Quality: VS, VVS and SI after cutting
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-03T22:28:54Z
   Vendor: Rough Facet Grade Gems
   Product Type: Amethyst
   Availability: Available
@@ -95,7 +95,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/madagascar_ruby_stone.jpg?v=1740598822
   Price: $280.00 USD
 - [Natural Spinels 350 Grams](https://www.gemsvisor.com/products/natural-spinels-350-grams): This is mix grade of Natural Spinels Parcel . This is good for faceting , cabbing and for mineral collection. Sizes : under 1 to 1 gram Total weight: 350 Grams Untreated mix quality like cabbing and for faceting. quality: SI and Translucent Origin: Mayamer (Burma) color: mix color
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-11-30T21:07:35Z
   Vendor: Medium Rough Stones
   Product Type: Spinels
   Availability: Available
@@ -144,7 +144,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/garnet_jewelry.jpg?v=1738236273
   Price: $350.00 USD
 - [Buy Watermelon Tourmaline || Genuine watermelon tourmaline for jewlery](https://www.gemsvisor.com/products/buy-watermelon-tourmaline-only-in-950-us): This is a very nice parcel of 100 carats natural watermelon tourmaline slices for making jewellery, earrings and pendants. Beautiful Watermelon slices 2 lots 100 carats: 4 mm to 11mm beautiful natural pink and green color combination origin: Afghanistan : No
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-01T19:46:45Z
   Vendor: Loose Gems
   Product Type: Tourmaline
   Availability: Available
@@ -158,14 +158,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emera888_de4a64de-ad08-41e4-a39c-a33a2b47155d.jpg?v=1711395515
   Price: $15,000.00 USD
 - [1000 Grams Facet Rough Amethyst Stones | Cutting Grade Raw Amethyst Gemstones](https://www.gemsvisor.com/products/1000-grams-facet-rough-amethyst-stones): Grab this parcel of 1000 grams of facet grade rough amethyst stones for faceting into different shape. These raw gemstones source from the mines of Brazil. These lapidary rough facet grade stones can cut into various sizes. Lapidary artist can carve these pieces into different shapes. Product Features. Material: Amethyst Sizes: 2grams to , 20grams Type: Brazilian Origin: Brazil Condition: Rough Weight: 1000grams Shape: raw stones Color: light to dark purple Clarity: SI, VS and VVS after cutting : Heated Origin: Brazil
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-12-01T19:46:44Z
   Vendor: New-GemsVisor
   Product Type: Amethyst
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/rough_amethyst.jpg?v=1737536689
   Price: $1,550.00 USD
 - [Prasiolite Rough Crystals 1 kg Parcel || Green Quartz](https://www.gemsvisor.com/products/prasiolite-green-amethyst-rough-crystals-1-kg): Grab this 1 Kg Prasiolite (Green Quartz) Facet grade rough stones for cutting and faceting into various shapes and designs descriptions. Total Weight: 1 kg Total Quantity: 1000grams Dimension: 4 grams upto 13 grams Shape: rough crystals Colors: Green Clarity: VVS to VS Origin: Brazil : Heated This is a very nice parcel of 1 kg Prasiolite , sizes are 4 grams to 13 grams. Prasiolite, is known as Vermarine or Green Amethyst. Prasiolite is quite simply Green Quartz.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-02T18:00:25Z
   Vendor: Rough Facet Grade Gems
   Product Type: Amethyst
   Availability: Available
@@ -193,7 +193,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/peridot_green.jpg?v=1740500309
   Price: $225.00 USD
 - [Facet Grade Rough Rhodolite Purple Garnet 70 grams | Raw Gemstones for Faceting](https://www.gemsvisor.com/products/facet-grade-rough-rhodolite-purple-garnet-70-grams-raw-gemstones-for-faceting): Introducing here Our Madagascar's natural Facet Grade Rough Rhodolite Purple Garnet. This is very good parcel for lapidary artist for faceting into different crystals shapes. These are originating from the beautiful lands of Madagascar, these gems are a true wonder of nature. This is 70 grams garnet having beautiful purplish pink color. Product Details: Sizes: Approximately 7mmx5mm to 17mmx15mm per piece Rhodolite Purple GarnetUnder 1 gram to 1.5 grams Total Weight: 70 grams : None - All natural, pure beauty straight from the earth! Origin: Madagascar Rhodolite garnets are renowned for their magnetic purple hues, blending the richness of deep purples with hints of pinks. Each piece is uniquely rough-cut, offering a brief look into the raw beauty of these gemstones. These uncut gems have undergone no . They are as nature intended, allowing you to appreciate their natural
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-02T17:58:29Z
   Vendor: GemsVisor
   Product Type: Garnets
   Availability: Available
@@ -207,21 +207,21 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Topaz_stone.jpg?v=1740497627
   Price: $250.00 USD
 - [49 Carats  Blue Topaz Facet Rough Gemstones](https://www.gemsvisor.com/products/blue-topaz-facet-rough): Get a parcel containing six pieces of Blue Topaz facet rough gemstones, totaling 49 carats in weight. The stones exhibit a pleasing color and nice clarity, making them ideal for gemstone cutters and faceting artists. With sizes ranging from under 5 carats to 12 carats, this parcel offers versatility for professional lapidaries or faceting enthusiasts. It's an excellent choice for both practice and precision work. Stone: Sky Blue Topaz Sizes : 5.35ct , 6ct ,6ct , 9.16ct , 10.28 , 12.31ct per piece Clarity: VS to Eye Clean Total: 49 carats Dimension : 11.75mmX11.46mm , 16.15mmX11.73mm , 9.59mmX9.11mm , 9mmX8.36mm , 11.43mmX10mm , 10.67mmX7.21mm : Heated Origin and Locality: Madagascar
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-02T18:09:38Z
   Vendor: GemsVisor
   Product Type: Topaz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/topaz_jewelry.png?v=1737987128
   Price: $250.00 USD
 - [Tourmaline Cut Stones Collection 18 carats](https://www.gemsvisor.com/products/tourmaline-cut-stones-collection-18-carats-seafoam-tourmaline-and-pink-tourmaline): Welcome to our latest collection of Tourmaline cut stones! Dive into a world of vibrant greens and delicate pinks with these carefully faceted gems. Perfect for creating stunning jewelry designs, this collection features 20 dazzling pieces, each with its unique beauty. Product Details: Stone Name: Natural Tourmaline Crystals Weight: 18 carats (Total) Total Pieces: 20 Average Weight: Ranging from under 1 carat to an impressive average of 2.55 carats Transparency: Si, VS Colors: Green, Blue, Pink Shape: Cut Crystals Variety: Tourmaline is a group of several different minerals : None Geographic Origin: Afghanistan Chic Bracelets: Adorn your wrist with a bracelet that reflects your style. Timeless Pendants: Design pendants that capture the beauty of these exquisite stones.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-03T22:28:57Z
   Vendor: GemsVisor
   Product Type: Tourmaline
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/pink_tourmaline.png?v=1740497119
   Price: $550.00 USD
 - [80 carats Natural Tsavorite Garnet - Vivid Green Gemstone for Jewelry Making and Collectors](https://www.gemsvisor.com/products/untitled-mar29_04-25): Discover the genuine Natural Tsavorite Garnet, available in a range of sizes from 22 carats to 0.60 carats. This rare gemstone, with its mesmerizing green hues, is perfect for those seeking a unique addition to their collection. Each stone is semi-transparent with natural inclusions, adding to its character and authenticity. Product Details : Quality: Semi-transparent with natural inclusions Sizes Available: 22ct, 11.80ct, 9.65ct, 7ct, 4.95ct, 3.20ct, 4.25ct, 3.45ct, 2.25ct, 2ct, 1.70ct, 0.90ct, 0.60ct : Untreated and unheated Shipping: We offer worldwide shipping for your convenience
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-11-30T21:07:37Z
   Vendor: New-GemsVisor
   Product Type: 
   Availability: Available
@@ -248,7 +248,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/EE4BC376-0940-4B98-B7E6-2F08F8D8B6E6_f4a90734-d707-4288-9200-17a6b37d2733.jpg?v=1772064878
   Price: $450.00 USD
 - [Goshenite Rough 25.8 ct: Sizes 2.8 to 8.6 ct | Raw Gemstones for Crafting](https://www.gemsvisor.com/products/goshenite): Elevate your collection with 25.8 ct of Goshenite Rough, featuring sizes ranging from 2.8 to 8.6 ct each. This exquisite raw gemstone is perfect for crafting unique pieces. These rough gemstones come from the valley of skrdu. these are untreated gemstones and 100% natural. Product Details: Total weight :- 25.8ct per piece weight :- 2.8 to 8.6ct No of Pieces: 5 pcs clarity :- SI , VS and VVS origin :- Pakistan What is Goshenite Gemstone:- Goshenite is a colorless variety of Beryl. This is the same mineral family that includes Emeralds and Aquamarines. Actually this is a pure, clear, or white form of Beryl. Unlike other Beryl varieties that get their colors from impurities , "like Chromium for Emeralds or Iron for Aquamarine",. Goshenite's lack of color comes from its pure chemical composition. It's a beautiful gemstone used in jewelry, and because of its clarity, it's often used as a diamond substitute in jewelry designs. Goshenite, has not a traditional zodiac stone. This is believed that goshenite support for Gemini and Taurus signs.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-03T22:28:59Z
   Vendor: New-GemsVisor
   Product Type: Aquamarine
   Availability: Available
@@ -269,28 +269,28 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/aquamarine_earrings.jpg?v=1738159240
   Price: $390.00 USD
 - [425 carats Facet grade rough Smokey Citrine for Faceting | Rough Gemstones](https://www.gemsvisor.com/products/85-grams-facet-grade-rough-citrine-for-faceting-and-lapidary-artist): Discover 85 grams /425 carats of Facet Grade Rough Smokey Citrine. This is a small parcel perfect for your faceting and lapidary projects. This collection includes 5 pieces. Sizes start from 12.91g to 21.51g. Clarity ranging of VS, VVS, and clean quality. Originating from Madagascar, these gemstones promise to raise your creations. The key features of Citrine:- Total weight : 425 Carats / 85 grams Total Pieces: 5 pieces Sizes: 12.91g, 14.52g, 15.78g, 20.88g, 21.51g Clarity: VS, VVS, and clean Origin: Madagascar Variety: Smokey - Citrine
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-01T19:46:46Z
   Vendor: New-GemsVisor
   Product Type: Citrine
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/58AFA532-00C1-4191-B13D-052E1602C4B1.jpg?v=1713192235
   Price: $325.00 USD
 - [182 carats Raw Amethyst Stone for Faceting](https://www.gemsvisor.com/products/raw-amethyst-stone-for-faceting): Grab this small parcel of raw amethyst stone for faceting. These are 182 Carats amethyst cutting grade rough gemstones. The sizes of rough amethyst are 27 carats to 47.5 carats. These sizes are good for faceting stones into different unique styles. This is very nice cutting grade suff sourced from the Brazil, thus it have small inclusion inside. Small gemstones cutter take this parcel and enjoy their cutting skills on it. Products Details:- Stone: Amethyst Shape: Natural loose Rough Total Weight: 182 carats Sizes: 27 carats to 47 carats No of Pieces: 05 Pieces Clarity: SI-VS Color: Light Purple : Non Origin: Brazil
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-01T19:46:46Z
   Vendor: New-GemsVisor
   Product Type: Amethyst
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/AMETHYST2.jpg?v=1713295957
   Price: $175.00 USD
 - [Facet Quality Morganite Raw Stone](https://www.gemsvisor.com/products/rough-morgantie-facet-raw-stone): This is a 40-gram parcel of raw Morganite, offering natural facet-quality stones. These rough Morganite gems are ideal for faceting or cabbing, and they feature a beautiful, very light pink color. These stones are 100% natural with no treatments applied. Features of the Morganite Gemstone Parcel: Total Weight: 40 grams Total Pieces: Approximately 45 pieces Sizes: Under 1 gram to 3grams each Average Size: Around 4 carats per stone Shape: Rough Clarity: Included to SI Color: Very light pink to pink : None (100% Natural) Origin: Brazil This lot is perfect for those looking to create custom faceted designs or cabochons from good-quality Morganite.
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-03T22:29:00Z
   Vendor: New-GemsVisor
   Product Type: Morganite
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/IMG_4494.jpg?v=1713386172
   Price: $320.00 USD
 - [100 Gram Facet Rough Raw Lemon Quartz](https://www.gemsvisor.com/products/raw-lemon-quartz): 100 Gram Facet Rough Raw Lemon Quartz From Brazil . Key Features Of Lemon Quartz . Stone Name:_________________ Lemon Quartz Total Weight:__________________ 100 GramSizes :_________________________ 4 gram to 19 gramTreatment:____________________ NoColor :________________________ Yellow Origin:_______________________ Brazil
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-11-30T21:07:40Z
   Vendor: New-GemsVisor
   Product Type: lemon Quartz
   Availability: Available
@@ -304,7 +304,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/lemonquartz.jpg?v=1713296154
   Price: $250.00 USD
 - [Natural Scapolite 86 carats for Faceting | Rare Gemstones](https://www.gemsvisor.com/products/natural-scapolite-86-carats-for-faceting-rare-gemstones): Grab this exclusive collection of rare scapolite Raw crystals. it’s total weight is 86 carats. Best for those who want to practice their rare new minerals. These unique rare gemstones are sourced from the region of Afghanistan. These scapolite crystals having very appealing colours like pink, violet and orange. Scapolite is extremely rare and it does not produce in good quantity. Product Features : total weight: 86 Carats Sizes: Under 1 to 4 plus carat Origin: Afghanistan Color: Pink, Violet and Orange : Non Shape: Rough loos raw crystals Transparency: SI , VS Scapolite is famous for its unique purple, violet pink and orange color. It is also famous because of its crystal clarity . Scapolite is from the group of silicate minerals which are composition of aluminium , calcium , sodium silicate with chlorine , carbonate and sulphate. Take this parcel in your hand and enjoy the essence of rare minerals.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:47Z
   Vendor: New-GemsVisor
   Product Type: scapolite
   Availability: Available
@@ -332,14 +332,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/ruby_and_oscar.jpg?v=1772050269
   Price: $975.00 USD
 - [Cutting Grade Raw Amethyst Gemstones](https://www.gemsvisor.com/products/cutting-grade-raw-amethyst-gemstones): This is a parcel dark color amethyst gemstones. These facet grade rough stones are sourced from the region of Africa. These amethyst rough stones have beautiful dark purple color. These raw crystals have clarity grading SI , VS and VSS . It can be facet into different shapes like oval , pear, cushion, emerald, round as per you want to facet them Product Features: Total weight: 1000 grams ( 1kg) Sizes: 1 to 3 grams Color: Dark purple Clarity: SI, VS to VVS Stone: Quartz shape: Rough : Non Origin: Africa
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-11-30T21:07:40Z
   Vendor: New-GemsVisor
   Product Type: Amethyst
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Amethyst.jpg?v=1737536358
   Price: $625.00 USD
 - [250 carats Rare Mali Garnet Facet Rough Gemstones](https://www.gemsvisor.com/products/mali-garnet): Grab this parcel of 250 carats /50 grams Natural Rare Mali Garnet for faceting, beading & cabbing. These raw gemstones sourced from the region of Mali . These Mali garnets are rare beauty in the species of garnets. That have very yummy and attractive color. Mali garnets stones are perfect for lapidary artist and gemstones enthusiasts Product Features: Total weight: 250 carats ( 50 grams) Sizes: under 1 to 2.5 grams Colors: mix color like green, light green, dark green, brownish-green, yellowish-green. Clarity: Semi Transparent to Si (Slightly Included) Stone: Garnet shape: Rough Natural : Non Origin: Mali GemsVisor offering natural Mali Garnets collection. These gemmy rough stones have a clarity ranging from translucent to VS. These natural crystals are ideal for crafting in beads, cabochons, or stunning cutting-grade pieces. These Mali garnets have a natural round shape and perfect for beading project. The pieces show stunning beautiful color and luster. Some stones may have few inclusions after the cutting. The stones are from the region Mali, Africa. These stones presents the beauty and authenticity of their origin.
-  Updated: 2026-09-17T16:41:29Z
+  Updated: 2026-12-01T19:46:47Z
   Vendor: New-GemsVisor
   Product Type: 
   Availability: Available
@@ -374,21 +374,21 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/opal.jpg?v=1738156413
   Price: $4,500.00 USD
 - [1kg Top Quality Rough Amethyst Stones| Amethyst Raw Gemstones](https://www.gemsvisor.com/products/1kg-top-quality-rough-amethyst-stones-amethyst-raw-gemstones): Shop now this 1 kg top quality rough amethyst for cutting. These purple quartz have cutting grade quality. The quality is very nice for faceting purpose. these raw amethyst stones have good sizes like 12 grams to 50 grams plus. it has nice medium to dark color.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-11-30T21:07:42Z
   Vendor: New-GemsVisor
   Product Type: Facet grade rough
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Dark_Purple_Amethyst_gems.jpg?v=1737639720
   Price: $1,750.00 USD
 - [Dark Color Rough amethyst stones | Purple quartz for faceting](https://www.gemsvisor.com/products/beautiful-dark-color-amethyst): Get this this 1 kg dark color rough amethyst for cutting. These amethyst quartz have cutting grade stuff. The quality is very nice for faceting purpose. these raw amethyst stones have good sizes like 15 grams to 50 grams plus. it has nice medium to dark color.
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-01T19:46:48Z
   Vendor: New-GemsVisor
   Product Type: Amethyst
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/EventLine-upPhotoCollageinPastelPurpleAmethystPurpleSoftOrganicStyle_1.png?v=1713991975
   Price: $1,680.00 USD
 - [1kg Facet Grade Natural Lemon Quartz](https://www.gemsvisor.com/products/1kg-facet-grade-natural-lemon-quartz): Buy this 1 kg facet grade natural lemon quartz parcel for faceting. This is nice quality facet grade raw stones. The result will come VS &amp; VVS and clean after cutting. This is African quartz source from the region of Madagascar.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-11-29T19:03:08Z
   Vendor: New-GemsVisor
   Product Type: lemon Quartz
   Availability: Available
@@ -416,21 +416,21 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/5D2309AE-89DD-442F-A6A4-42BA4724A1E1.jpg?v=1714110036
   Price: $325.00 USD
 - [Lapidary Rough Rose Quartz Stones](https://www.gemsvisor.com/products/lapidary-rough-rose-quartz-stones): Begin your lapidary journey with our rough rose quartz stones. Ideal for crafting cabochons and faceting. This raw rose quartz boasts a charming pink color. Customize your lapidary art and faceting expertise in gemstone cutting on rose quartz Product Feature. Stone: Rose Quartz Form: Raw Sizes: Ranging from 2 to 20 grams per piece Clarity: Semi-transparent to Transparent Colors: Pink : None Origin; Africa
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-02T18:31:43Z
   Vendor: New-GemsVisor
   Product Type: rose quartz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/rose_quartz.jpg?v=1715016435
   Price: $450.00 USD
 - [Buy Online Black tourmaline Natural Crystals](https://www.gemsvisor.com/products/black-tourmaline-natural-crystals): Get some nice, big black tourmaline crystals for lapidary art. They total weight is 1000 grams. They're in good shape and are pretty good slices. They're dark black in color for cutting and lapidary work. You can use these crystals for wrapping wire around them, making pendants, and for anything else you want. They come from Skardu, Pakistan. They're less than 1 to 4 inches in size. They're natural and haven't been treated They are excellent quality and naturally shiny. Origin: Skardu, PakistanTotal Weight: 1000 gramsDimension: under 1 to 4 inchesShape: Natural Raw Fine CrystalsColors: BlackTreatment: NonQuality: Excellent naturally polished
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-02T18:01:03Z
   Vendor: New-GemsVisor
   Product Type: Tourmaline
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/indicolite_tourmaline.jpg?v=1738239627
   Price: $680.00 USD
 - [100 Gram Blue Zircon Rough](https://www.gemsvisor.com/products/blue-zircon-rough): 100 Gram Blue Zircon Rough From Combodia Key Features Of Blue Zircon. Stone Name: Blue ZirconTotal Weight: 100 GramSizes: under Gram To 2 GramTreatment: NoOrigin : Combodia
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-12-02T18:00:31Z
   Vendor: New-GemsVisor
   Product Type: Aquamarine
   Availability: Available
@@ -444,7 +444,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/214A6050-C428-4839-B0C1-6C061A5A16AC.jpg?v=1772051108
   Price: $550.00 USD
 - [Wholesale 5 kgs  for crystals rubies](https://www.gemsvisor.com/products/wholesale-5-kgs--for-crystals-rubies): Natural African Rubies Crystals for lapidary 5 kg special  These are natural un cut rough rubies. these are unheated and untreated having very nice hexagonal natural shape. Sizes are under 1 to 3 grams. origin: Madagascar Unheated and untreated They are very ideal for pendents, cabbing, beading and other lapidary projects. Grab this  in wholesale and enjoy your lapidary art project
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:49Z
   Vendor: New-GemsVisor
   Product Type: 
   Availability: Available
@@ -465,28 +465,28 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald.jpg?v=1738158895
   Price: $2,650.00 USD
 - [2.40 ct Natural Green Emerald for  | Loose Gemstones](https://www.gemsvisor.com/products/natural-green-emerald-facet-cut): If you are looking natural green emerald in low cost. This is stunning piece of natural emerald. This is mined from Panjsher region of Afghanistan. This facet cut emerald boasts a captivating green hue. Product Features: Gemstone Type: Natural Emerald Weight: 2.40 carats Dimensions: 8.1 x 6 x 6.4 mm Origin: Afghanistan, Panjsher Clarity: Slight inclusions : Untreated Birthstone: May
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-02T17:59:11Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_necklace.jpg?v=1737717731
   Price: $1,350.00 USD
 - [Natural Zambian Emerald Stone for | Loose Gemstones](https://www.gemsvisor.com/products/natural-zambian-emerald-stone-for-): Buy this beautiful natural Zambian emerald stone. This is good quality single cut stone having good color and clarity. This gemstone sourced from the region of Zambia. The color is beautiful rich green. This 3.20 ct facet cut stone can be central piece of any jewellery and can make your jewel more beautiful and luxurious. This emerald stone is also  from the gemological lab. The product features are give below:- Species: Emerald Variety : Natural Beryl Shape and Cutting Style: Emerald Cut Issue Date / April: Weight: 3.20 carats Measurements: 9.17 x 7.52 × 5.93 mm Color: Green Origin: ZAMBIA Certificate: Available
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-03T22:29:02Z
   Vendor: New-GemsVisor
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Screenshot2024-05-12at11.57.37PM.png?v=1715544348
   Price: $9,850.00 USD
 - [Natural Purple Kashmir Traipiche Sapphire](https://www.gemsvisor.com/products/natural-kashmir-sapphire): Natural Kashmir Sapphire Trapieche 10.50 carats Key Feature Of Kashmir Traipiche Sapphire Stone: ___________Kashmir Sapphire Shape: ___________ princess cut Sizes: ____________10.50 Dimensions:- ________11.36mmx15.08mm Pieces: ____________ 1 Color: ____________ purplish pink :__________ No
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-02T18:05:46Z
   Vendor: New-GemsVisor
   Product Type: Sapphire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/5D33917A-4469-4A79-B178-DE0DDB07E535.jpg?v=1772051374
   Price: $350.00 USD
 - [6.35 carat Natural Purplish pink Kashmir Sapphire Traipiche](https://www.gemsvisor.com/products/natural-kashmir-sapphire-1): Natural Kashmir trapiche 6.35 carats Beautiful Cut Stones. Key Features Of Natural Kashmir Traipiche Sapphire Cut Stones. Stone: ___________ Kashmir Traipiche Sapphire Weight:___________ 6.35 carat Shape: ___________ Princess Cut Sizes: ____________ 6.35 Carat Pieces: ____________ 1 Clarity: ____________ SI Colors: ____________ Purplish Pink :__________ No Origin:_______________ Kashmir Pakistan
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-02T18:00:32Z
   Vendor: New-GemsVisor
   Product Type: Sapphire
   Availability: Available
@@ -549,7 +549,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/amethyst_necklace.jpg?v=1738237051
   Price: $1,950.00 USD
 - [20 Kg Lapis Lazuli Gemstones for Lapidary Art , Cabochon, beading and crafting](https://www.gemsvisor.com/products/20-kg-lapis-lazuli-gemstones-for-lapidary-art-cabochon-beading-and-crafting): Grab 20 kg Lapislazulli in wholesale. Lapis lu ki is a blue gemstones for lapidary art. You can make cabechoon, beading , wire wrapping jewelry, crafting into different artwork. These beautiful blue rocks comes from the mines of Afghanistan Product Details : Gemstone: Lapislazuli Quantity: 20kg Sizes: 50 grams to 3 kg plus Origin; Afghanistan  : Non Color : Blue
-  Updated: 2026-09-17T16:41:29Z
+  Updated: 2026-12-03T22:29:03Z
   Vendor: New-GemsVisor
   Product Type: Lapislazuli
   Availability: Available
@@ -612,14 +612,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_uncut_price.jpg?v=1738160068
   Price: $625.00 USD
 - [150 Gram Blue Facet Grade Quality Topaz](https://www.gemsvisor.com/products/blue-swiss-topaz): Good quality clean big sizes Topaz facet grade quality 150 grams parcel Available in very good price Key Features Of Natural Blue Swiss Topaz. Stone Name :____ Blue Swiss Topaz ;Weight :____ 150 Gram.Sizes:_____ 4 Gram upto 8 GramColor:_____ BlueTreatment:____HeatedOrigin:_____ Brazil Blue Swiss Topaz is one of the most fascinating gems out there, which take on a deep blue hue. These stones come in sizes of between 4 and 8 grams each, and all told the small stones weigh 150 grams, which means that there is a good range of options for various jewellery pieces. This meteorite size gemstone is unenhanced and has not undergone any form of  and as such boasts a snap, rake, and juicy pink color. Blue Swiss Topaz: Brazilian gemstone with blue tint and superior quality with clarity of light dispersion. It is particularly well suited to rings, pendants and earrings, and is associated with the two concepts adding a touch of calmness to any creation. It is said to have calming effect and thus its blue color is said to have a good effect on communications.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-11-30T21:07:44Z
   Vendor: GemsVisor
   Product Type: blue topaz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/IMG-0915.jpg?v=1721307621
   Price: $1,250.00 USD
 - [Natural Swat Emerald 150 carats - Uncut Gemstones](https://www.gemsvisor.com/products/natural-swat-emerald-150-carats-uncut-gemstones): Discover the beauty of our exquisite Natural Swat Emeralds. This lot contains a total of 150 carats of premium quality emeralds, meticulously categorized to help you choose the perfect gemstones for your needs. Total Weight: 150 Carats Weight Categories: Under Carat (0.99 carat or less): 32 Carats Carat Plus (1 carat or more): 118 Carats Product Features: Type: Natural Swat Emerald Origin: Swat Valley, Pakistan Total Weight: 150 Carats Under Carat: 32 Carats (small emeralds, ideal for intricate jewelry designs) Carat Plus: 118 Carats (larger emeralds, perfect for statement pieces) Color: Vivid Green Clarity: Transparent to slightly included
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-11-30T21:07:44Z
   Vendor: New-GemsVisor
   Product Type: Emerald
   Availability: Available
@@ -639,7 +639,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Tourmaline-raw-crystal.jpg?v=1755371079
   Price: $450.00 USD
 - [51 Gram Citrine Stone](https://www.gemsvisor.com/products/citrine-50-grams): 51 Gram Citrine Stone From Brazil . Key Features Of Citrine Rough Stone. Stone Name:__________________ Citrine StoneTotal Weight:__________________ 51 GramSizes:__________________________ 2 Gram Upto 5 gramTreatment :_____________________ No Color :___________________________ Oringish Yellow Origin:___________________________ Brazil
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-02T17:58:50Z
   Vendor: GemsVisor
   Product Type: Citrine
   Availability: Available
@@ -653,21 +653,21 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/0586595B-0F72-4D14-903B-4B19962C5693.jpg?v=1724879260
   Price: $350.00 USD
 - [Natural Sapphires raw stone for lapidary](https://www.gemsvisor.com/products/natural-sapphires-crystals): Rough sapphires from Africa, available in raw form, can be used for various lapidary purposes such as beading, cabochons, and wire wrapping. Following the detail of this peridot raw stone Stone: Sapphire Total Weight: 300 grams Individual Weights: under 1 gram to 10gram per piece Clarity: opaque : Untreated (Natural) Color: greish and greenish blue Type: corundum Origin: Africa
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-03T22:29:04Z
   Vendor: GemsVisor
   Product Type: Sapphire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/E2088557-7C2C-470D-B874-C976E6787DA8.jpg?v=1724879376
   Price: $285.00 USD
 - [Brazil Blue Topaz for Faceting || Facet Grade Rough Stones for Cutting](https://www.gemsvisor.com/products/blue-topaz-for-faceting-facet-grade-rough-stones-for-cutting): 250 CaratsFacet Grade Quality Sky Blue Topaz From Brazil. Key Feautures Of Sky Blue Topaz. Stone Name: __________________ Sky Blue TopazTotal Weight :__________________ 250 CaratSized :_________________________ 20 Carat to 40 CaratTreatment:_____________________ HeatedColor : __________________________ Sky Blue Origin:___________________________ Brazil
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-11-30T21:07:45Z
   Vendor: New-GemsVisor
   Product Type: Topaz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/london_blue_topaz.jpg?v=1738237327
   Price: $520.00 USD
 - [63 carats Natural Raw Emerald Stone  for Faceting](https://www.gemsvisor.com/products/63-carats-natural-raw-emerald-stone-): 63 Carats Rough Green Emeralds in Hexagonal shaper from Swat -Pakistan Key Feautures Of Green Emeralds. Stone Name: __________________ EmeraldTotal Weight :__________________ 63 CaratSized :_________________________ 4 CT to 16 CTTreatment:_____________________ minor oilColor : __________________________ Rich Vivid Green Origin:___________________________ Swat-Pakistan
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-01T19:46:51Z
   Vendor: New-GemsVisor
   Product Type: Emerald
   Availability: Available
@@ -681,7 +681,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/C0EE2FA5-6288-4485-8292-01030E5DEDCC.jpg?v=1725303934
   Price: $80.00 USD
 - [AAA Quality Dark Purple  Amethyst 1000 Grams](https://www.gemsvisor.com/products/aaa-quality-rough-amethyst-rawstone): This is AAA Quality raw stone Deep Purple Amethyst 1000 Grams Main Features of Raw Stone Amethyst: * Gemstone Name: Purple Amethyst* Total Weight: 1000 grams* Weight Per Piece: 4 grams to 28 grams* Clarity: VVS, to Clean* Color: Purple* Shape: Rough* : Standard Heat * Origin: Brazil Description: Introducing our raw stone AAA quality amethyst package weighing 1000 grams. These rough amethyst stones are of facet-grade quality, showcasing a deep purple hue and remarkable clarity, available in larger sizes. Perfect for lapidary work, these stones can be cut into various shapes or utilized for carving. Sourced from Brazil, we offer this high-quality amethyst in substantial quantities, with availability up to 20 kilos. For bulk purchases, please reach out using the contact details on our website.
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-01T19:46:52Z
   Vendor: GemsVisor
   Product Type: Amethyst
   Availability: Available
@@ -716,7 +716,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/536A3218-3C1D-417B-9346-F87B0F95A46A.jpg?v=1772048207
   Price: $195.00 USD
 - [Natural Sapphires in heart shape cut Stone](https://www.gemsvisor.com/products/beautiful-sapphires-in-heart-shape-cut): Description : These are beautiful heart-shaped cut sapphires in multiple colors, perfect for use in jewelry. You can create various pieces such as sapphire rings, earrings, necklaces, or even use them in your wire-wrapping designs. These Ceylon sapphires are from Sri Lanka and are all 100% natural. We can provide a certificate for one piece; simply choose a random stone, and let us know which one for certification. The certificate will be issued by an authentic gem lab. "Details about the heart shape sapphire cut are provided below." Weight: 9 carats Per piece weight : 0.63ct to 0.87 carat per piece Total Pieces: 12 pieces Shape: heart Cut Clarity: si to vs Luster: Very Good Color: blue, yellow , purple , green , red and pink Dimensions: 4.7mm to 6.9mm per piece Origin: Srilanka : Standard Heat
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-03T22:29:04Z
   Vendor: GemsVisor
   Product Type: Sapphire
   Availability: Available
@@ -737,7 +737,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/E0C59A4F-8F98-4D33-A2C9-8065903E5D16.jpg?v=1772047854
   Price: $420.00 USD
 - [100 Grams Sky Blue Topaz Facet Rough Gemstones](https://www.gemsvisor.com/products/100-grams-sky-blue-topaz-facet-rough-gemstones): Get a parcel containing six pieces of Sky Blue Topaz facet rough gemstones, total 100 grams in weight. The stones exhibit a pleasing color and nice clarity, making them ideal for gemstone cutters and faceting artists. With sizes ranging from under 5 grams to 7.8 grams , this parcel offers versatility for professional lapidaries or faceting enthusiasts. It's an excellent choice for both practice and precision work. Stone: Sky Blue Topaz Sizes : 5grams to 7.80 Grams Clarity: VS to Eye Clean Total: 100 Grams Origin and Locality: Madagascar
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-11-30T21:07:47Z
   Vendor: GemsVisor
   Product Type: Facet grade rough
   Availability: Available
@@ -765,21 +765,21 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/amethyst_necklace.jpg?v=1738237051
   Price: $1,950.00 USD
 - [Ludwigite included Raw Stone Peridots for cutting](https://www.gemsvisor.com/products/ludwigite-included-green-peridots-for-cutting): This is a natural raw Peridot stone from Pakistan. These stones are in their raw form, ideal for faceting. You can shape this rough material into various designs, showcasing your cutting skills. These Peridots feature rare Ludwigite inclusions, adding unique character and value. What is inclusions of ludwigite in peridot ? Ludwigite inclusions in Peridot are rare, needle-like or fibrous mineral formations trapped within the gemstone during its formation. These inclusions create unique patterns, enhancing the stone's character and collectible value. Following the detail of this peridot raw stone Stone: Rare Ludwigite-Included Peridots Total Weight: 40 carats Individual Weights: 12, 7.8, 9.9, 8.8, 6.7 carats per piece Average Size: Approximately 8.95 grams Clarity: VS to Eye Clean : Untreated (Natural) Color: Light green with black inclusions Type: Sodalite Origin: Pakistan
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-11-30T21:07:32Z
   Vendor: GemsVisor
   Product Type: Peridots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/olive_green_rough_peridot.jpg?v=1742334961
   Price: $260.00 USD
 - [Dark Purple Amethyst of AAA Qualityt](https://www.gemsvisor.com/products/big-size-amethyst): This is AAA-grade raw amethyst with a rich purple hue, ideal for lapidary work and faceting.This Is packages of 1000 grams raw stone amethyst. Key Features of Raw Amethyst Stones: Gemstone Name: Purple Amethyst Total Weight: 1000 grams Weight Per Piece: 6 grams to 29 grams Clarity: VVS to Clean Color: Purple Shape: Rough : Standard Heat  Origin: Brazil
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-11-30T21:07:47Z
   Vendor: GemsVisor
   Product Type: Amethyst
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/raw_uncut_amethyst.jpg?v=1742334649
   Price: $2,550.00 USD
 - [Neon blue Raw Stone Apatite 1000 grams](https://www.gemsvisor.com/products/neon-blue-raw-stone-apatite-1000-grams-copy): This is a 1000-gram package of mixed-quality raw neon blue apatite gemstones. Color: Neon Blue Quality: Cutting grade or suitable for cabbing Clarity: SI to VS Origin: Madagascar Sizes :- under 1ct to 10ct per piece
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:51Z
   Vendor: GemsVisor
   Product Type: neon blue apatite
   Availability: Available
@@ -793,14 +793,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/sapphire.jpg?v=1772054688
   Price: $750.00 USD
 - [12 Pieces Oval Peridot Stones I Green Gemstone](https://www.gemsvisor.com/products/12-pieces-loose-stone-peridot-i-green-gemstone): This is a 20-carat package of loose Peridot stones. Material: 20ct Peridot Size: 1 carat to 1.3 carats per piece : None Origin: Pakistan and China Type: orthorhombic system Dimensions: 7mm to 9mm Shape: Oval Color: Green Clarity: VS to VVS Available Quantity: 1000 carats (available upon request)
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-03T22:29:03Z
   Vendor: GemsVisor
   Product Type: Peridots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/green_peridot_earrings.jpg?v=1772054773
   Price: $300.00 USD
 - [Raw Stone Amethyst  in Pastel Colors](https://www.gemsvisor.com/products/pastel-color-rough-amethyst-stone-copy): This is a 1-kilogram lot of light purple Amethyst, perfect for faceting. The stones feature a delicate lavender color with a very light pinkish-purple hue. Key Features of Raw Stone Amethyst Total Weight: 1 kilogram (1000 Gram) Shape: Raw stone amethyst Weight per Piece: Ranges from under 1 gram to 10 grams or more Clarity: VS : No heat  Color: Light Purple, Pastel Amethyst Origin: Brazil This 1-kilogram raw Amethyst is ideal for faceting or other lapidary arts such as beading, cabbing, tumbling, and carving. Amethyst, the birthstone for February, is a popular choice among collectors. Known for its beauty, it is also favored by gemstone cutters. This lot offers an excellent opportunity for beginners to practice faceting without a high cost.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:49Z
   Vendor: New-GemsVisor
   Product Type: Amethyst
   Availability: Available
@@ -814,7 +814,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/yellow_hessonite_garnet.jpg?v=1742328759
   Price: $350.00 USD
 - [20 Pieces Loose Stone Amethyst  I Purple Gemstone](https://www.gemsvisor.com/products/20-pieces-loose-stone-amethyst-i-purple-gemstone): This is a 30-carat package of loose Amethystt stones. Material: 20ct amethyst Size: under 1 carat to 2 carats per piece : heated Origin: Brazil Type: trigonal system Dimensions: 6mm to 9mm approximately Shape: Oval Color: Purple Clarity: VS to VVS Available Quantity: 1000 carats (available upon request)
-  Updated: 2026-09-17T16:41:29Z
+  Updated: 2026-12-02T18:05:46Z
   Vendor: GemsVisor
   Product Type: Amethyst
   Availability: Available
@@ -842,14 +842,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/watermelon_tourmaline_natural.jpg?v=1772055237
   Price: $450.00 USD
 - [Polished Watermelon tourmaline slices](https://www.gemsvisor.com/products/polished-watermelon-tourmaline-slices-gemstone): This is package of 9.80carats carats watermelon tourmaline slices. This kind of watermelon tourmaline slices are famous from Afghanistan Material: Watermelon tourmaline slices Total Weight: 9.80carats Size: Ranging from 1.10ct to 1.70ct Dimensions: 6.30mmx6.93mm to 9.73mmx7.03mm : Heat Origin: Afghanistan Shape: Slices Color: Blue Available Quantity: 1000 carats (upon request) These Good-quality, polished watermelon tourmaline slices are natural stones, ideal for crafting rings, earrings, pendants, or for use in wire wrapping. A certificate of authenticity can be provided for individual piece.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:51Z
   Vendor: New-GemsVisor
   Product Type: Tourmaline
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/watermelon_tourmaline_slices_for_sale.jpg?v=1772055201
   Price: $220.00 USD
 - [120 Grams Spodumene Yellow Kunzite Stone  Facet Quality](https://www.gemsvisor.com/products/120-grams-spodumene-yellow-kunzite-stone-facet-quality-copy-1): 120 Grams of Single Piece of Facet Quality Spodumene Yellow Kunzite Material: Spodumene Kunzite Total Weight: 120 grams/ 600 carats Color Varieties: Yellow Origin: Afghanistan Cut Type: Rough Kunzite Shape: Rough Loose Crystal Clarity: Resulting clarity from VS to VVS : None
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-01T19:46:53Z
   Vendor: GemsVisor
   Product Type: Kunzite
   Availability: Available
@@ -870,14 +870,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/chinese_turquoise_cabochons.jpg?v=1772055499
   Price: $150.00 USD
 - [Natural Tsavorite Garnet | Raw Stone](https://www.gemsvisor.com/products/natural-tsavorite-garnet-raw-stones): 150 Carats of Natural Tsavorite Garnet – Stunning Green Gemstones for Jewelry and Collecting Explore our selection of genuine Natural Tsavorite Garnet, available in sizes ranging from 3ct to 10ct. Known for its vibrant green color, this rare gemstone is perfect for collectors or those looking to add a unique piece to their jewelry collection. Each stone is semi-transparent and features natural inclusions, highlighting its authenticity and charm. Product Details: Quality: Semi-transparent with natural inclusions Sizes Available: 3ct to 10ct : Untreated and unheated Shipping: Worldwide shipping available Why Choose Natural Tsavorite Garnet?Tsavorite Garnet is famous for its bright green shade, which is often compared to the lush forests of Tsavo National Park. Each stone is untreated and unheated, showcasing the pure beauty of nature’s design. It’s a rare and valuable gem that makes a distinctive addition to any collection. Perfect for: Jewelry Making: Ideal for rings, necklaces, earrings, and more. Collectors: A must-have for gemstone enthusiasts. Gifts: A unique and thoughtful gift for birthdays, anniversaries, or special occasions. Birthstone: Tsavorite is the birthstone for January. Shop with ConfidenceAt GemsVisor, we are dedicated to offering only the highest quality gemstones, sourced from trusted suppliers. Don’t miss the chance to own a piece of nature’s brilliance. Order your Natural Tsavorite Garnet today, and enjoy worldwide shipping! Note: As these are natural stones, each piece may slightly vary in color and appearance, making each one truly unique.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:54Z
   Vendor: GemsVisor
   Product Type: Tsavorite
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/3BB32579-52CC-486A-8E10-AB95C7668BDA.jpg?v=1725306771
   Price: $450.00 USD
 - [Spodumene Pink Kunzite For Faceting | Raw Ceystals For Faceting](https://www.gemsvisor.com/products/spodumene-pink-kunzite-for-faceting-raw-ceystals-for-faceting-1): 50 Grams of Single Piece of Facet Quality Spodumene Pink Kunzite Material: Spodumene Kunzite Total Weight: 50grams/ 250 carats Color Varieties: Pink Origin: Afghanistan Cut Type: Rough Kunzite Dimension: 57X27mm Shape: Rough Loose Crystal Clarity: Resulting clarity from SI to VVS : None
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-02T18:05:07Z
   Vendor: GemsVisor
   Product Type: Kunzite
   Availability: Available
@@ -891,28 +891,28 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/IMG_3692_1.jpg?v=1772055647
   Price: $150.00 USD
 - [Deep Purple Cabs Grade Zambian Amethyst For Lapidary](https://www.gemsvisor.com/products/deep-purple-cabs-grade-zambian-amethyst-for-lapidary): This is Packages of Cabs grade Good Quality raw stone Deep Purple Amethyst 1000 Grams Main Features of Raw Stone Amethyst: * Gemstone Name: Purple Amethyst* Total Weight: 1000 grams* Weight Per Piece: 2 grams to 6 grams* Clarity: opaque to is * Color: Purple* Shape: Rough* : Standard Heat * Origin: Zambia
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-11-30T21:07:48Z
   Vendor: GemsVisor
   Product Type: Amethyst
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/C25EC1AE-E9B3-46F8-A392-BF26BFCF9211.jpg?v=1736165567
   Price: $550.00 USD
 - [Facet Grade Aquamarine Raw Stone](https://www.gemsvisor.com/products/facet-grade-aquamarine-raw-stone): This is package of 200 grams.natural good quality for faceting Aquamarine raw stone Main Features of Raw Stone Amethyst: * Gemstone Name: Aquamarine* Total Weight: 200 grams* Weight Per Piece: 1grams to 8grams* Clarity: is , vs and vvs* Color: blue* Shape: Rough* : natural * Origin: Madagascar
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-02T17:59:28Z
   Vendor: GemsVisor
   Product Type: Aquamarine
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/CC818AA7-0D7C-43CC-AE7F-97730B5517B4.jpg?v=1736165589
   Price: $1,450.00 USD
 - [Katlang Topaz Facet Grade Raw Stone](https://www.gemsvisor.com/products/katlang-topaz-facet-grade-raw-stone): This is package of 130 carats.natural good quality for faceting Katlang topaz raw stone. The topaz has beautiful natural brilliance and colors. Many of the stones are well-formed. The parcel has a mix of clarity levels: some pieces are eye-clean, some have small inclusions, and others have only a few inclusions. Main Features of Raw Stone Katlang Topaz: Gemstone Name: Katlang Topaz* Total Weight: 130 carats * Weight Per Piece: under 1 to 28 carats per piece * Clarity: Si to vs With few Eye clean* Color: peach and pink* Shape: Rough* : natural * Origin: Katlang , Pakistan
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-02T18:01:01Z
   Vendor: GemsVisor
   Product Type: katlang topaz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/BF9CCD8A-509C-43C6-BEEC-79498EE93C19.jpg?v=1736173321
   Price: $450.00 USD
 - [45 Grams / 225 Carats Natural Spodumene Kunzite Stone For Faceting](https://www.gemsvisor.com/products/kunzit): Grab this 45Grams of Spodumene Kunzite Gemstone for cutting in wholesale. Product Key Features:- Stones : Spoduemen Kunzite Total Quantity : 45grams / 225Carats Sizes : 4carats to 10.6carats plus per piece more or less Average : 8.3carats Clarity : VVS, VS Pieces : 27 Piece Color : Lilac , Lavender , Light Pink , Purple , yellow , grey  : No Origin : Afghanistan
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-11-30T21:07:48Z
   Vendor: GemsVisor
   Product Type: Kunzite
   Availability: Available
@@ -947,14 +947,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/ROUND_BRILLIANT_SAPPHIRES.jpg?v=1772056047
   Price: $550.00 USD
 - [Olivia Citrine Quartz 1kg Facet Grade Rough Stones](https://www.gemsvisor.com/products/olivia-citrine-quartz-1kg-facet-grade-rough-stones): Shop now wholesale facet grade Olivia Citrine Quartz for faceting and lapidary art. Product Features:- Stones : Rough Olivia Citrine Quartz Total Quantity : 1000 grams / 5000 Carats Sizes : 2 gram to 15 plus grams per piece more or less Clarity : VVS, VS, SI Color : Golden Yellow . : Heated Origin : Brazil
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-01T19:46:54Z
   Vendor: GemsVisor
   Product Type: Olivia Citrine Quartz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/OLIVIA_CITRINE.jpg?v=1751908370
   Price: $1,250.00 USD
 - [1000 grams Faceting-grade Smoky Citrine Rough](https://www.gemsvisor.com/products/1000-grams-faceting-grade-smoky-citrine-rough): Grab this 1000 grams of Smokey Citrine Gemstone for cutting in wholesale. Product Key Features:- Stones : Smokey Quartz Total Quantity : 1000 grams / 5000 Carats Sizes : 5 grams to 50 grams plus per piece more or less Clarity : VVS, VS, SI Color : Smokey Golden Yellow  : Heated Origin : Brazil
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-11-29T19:03:10Z
   Vendor: GemsVisor
   Product Type: Smokey Citrine
   Availability: Available
@@ -996,14 +996,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/watermelon_tourmaline.jpg?v=1748531065
   Price: $350.00 USD
 - [SKY BLUE FACET GRADE TOPAZ RAW STONE FOR LAPIDARY](https://www.gemsvisor.com/products/sky-blue-facet-grade-topaz-raw-stone-for-lapidary): This parcel of Sky Blue Topaz rough gemstones, weighing a total of 150 grams. The stones have a beautiful color and good clarity, making them perfect for gemstone cutters and faceting artists. The sizes range from under 2 grams to 7grams, offering flexibility for professional lapidaries or hobbyists. Whether you're practicing or working on precision cuts, this parcel is a great option. Stone: Sky Blue Topaz Sizes : 2grams to 7Grams Clarity: VS to Eye Clean Total: 150 Grams Origin and Locality: Brazil
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-11-30T21:07:49Z
   Vendor: GemsVisor
   Product Type: blue topaz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/WhatsAppImage2025-01-07at5.28.25PM.jpg?v=1736444641
   Price: $1,150.00 USD
 - [SKY BLUE FACET GRADE TOPAZ RAW STONE FOR GEMS CUTTER](https://www.gemsvisor.com/products/sky-blue-facet-grade-topaz-raw-stone-for-gems-cutter): This parcel of Sky Blue Topaz rough gemstones, weighing a total of 300 grams. The stones have a beautiful color and good clarity, making them perfect for gemstone cutters and faceting artists. The sizes range from under 2 grams to 7grams, offering flexibility for professional lapidaries or hobbyists. Whether you're practicing or working on precision cuts, this parcel is a great option. Stone: Sky Blue Topaz Sizes : 2grams to 7Grams Clarity: VS to Eye Clean Total: 300 Grams Origin and Locality: Brazil
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-11-30T21:07:48Z
   Vendor: GemsVisor
   Product Type: blue topaz
   Availability: Available
@@ -1059,7 +1059,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_cut_engagement_rings.jpg?v=1750864023
   Price: $12,000.00 USD
 - [1000 Carats Big Sizes Faceted Blue Swiss Topaz | Loose Stone](https://www.gemsvisor.com/products/big-sizes-faceted-blue-swiss-topaz): This is a wholesale  for loose sky blue topaz gemstones. Save big with this special offer, which includes 1000 carats of loose blue topaz in different sizes. These stones feature excellent clarity, sparkle, and quality, making them perfect for your creations. Plus, enjoy free shipping when you buy in bulk! DETAIL OF THE BLUE TOPAZ LOT : Total Weight: 1000 carats Quantity: Around 35 to 65 pieces Dimensions: Sizes range from 11mm to 50mm Per Piece weight: 3ct to 45ct per piec Shapes: A mix of Oval, Pear, Emerald, Square, and Round Color: Blue Cut: Excellent Clarity: clean and vvs Origin: Madagascar : Heated
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-12-01T19:46:54Z
   Vendor: GemsVisor
   Product Type: blue topaz
   Availability: Available
@@ -1115,7 +1115,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/tanzanite_rings.jpg?v=1750006420
   Price: $1,425.00 USD
 - [8.35 CARATS PRINCES CUT NATURAL FACETED RUBY STONE](https://www.gemsvisor.com/products/natural-ruby): Purchase a pair of 8.35 carat natural ruby princes. Cut off any loose stones. They have a lovely reddish colour and range in size from 1.9 to 2.8 mm per piece. This implies that the package might contain numerous pieces or pairs of pieces of the same size. About Ruby StonesRuby is a valuable gemstone because of its deep red colour. If you're looking for a ruby stone with a princess cut, there are options that can fit your budget. Princess cut is square in shape and sparkles brilliantly. The Rubies Stones' characteristicsWeight in total: 8.3 caratsThere are between 74 and 78 pieces total. Sizes approximately: ____ less than one caratMeasurement: ____ 1.9 mm to 2.8 mm Clarity: ___ Si to VVS Shape: ___RoughOrigin: ___ Mozambique Colour: ___ Red : ___ Natural normal heated
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-03T22:29:05Z
   Vendor: GemsVisor
   Product Type: Ruby
   Availability: Available
@@ -1136,7 +1136,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/ametrine_crystal.jpg?v=1772056953
   Price: $1,800.00 USD
 - [100 CARATS YELLOW WHITE ETHIOPIAN OPAL CABACHONS WHOLESALE ](https://www.gemsvisor.com/products/natural-ethiopian-opal-cabochons): Among the offered parcels is a bulk lot of 100 Ethiopian opals  at a very low price. Each opal is 1-5 carats in weight, and 4-20 mm in size. These opals are famous for their remarkable play of colors, and most of them are oval. Under yellow light, they display a yellow hue while a fiery white display is observed under white light. DETAIL OF OPAL CABOCHONS Total Weight: 100carats Dimension: 4 mm to 20mm Shape: Oval, round, pear, square mixed cut Colors: white, yellowish-white and off white Origin: Ethiopia : None
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-12-03T22:29:06Z
   Vendor: GemsVisor
   Product Type: opal
   Availability: Available
@@ -1171,21 +1171,21 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/moonstone_gems.jpg?v=1772057397
   Price: $1,250.00 USD
 - [200 CARATS PERIDOT FOR FACETING](https://www.gemsvisor.com/products/peridot): Get these clean, 200 carat raw peridots for faceting at a reasonable price. Details Of Green Peridot Stone: Natural 200 carats of rough peridots for cutting Dimensions: less than 1 to 11 carats Included: Clarity, Si to VVS to Eye Clean, Raw Shape Color: Green No  Origin: Pakistan's Supat Mine
-  Updated: 2026-09-17T16:41:29Z
+  Updated: 2026-11-30T21:07:51Z
   Vendor: GemsVisor
   Product Type: Peridots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Rough_Green_Peridot_Jewellery.jpg?v=1772057436
   Price: $950.00 USD
 - [1000 GRAMS SUNSTONE GEMS || LAPIDARY](https://www.gemsvisor.com/products/1000-grams-natural-raw-stone-sunstone-lapidary): Description : Grab this 1000-gram lot now! This is a package of natural rough sunstones in raw form, perfect for lapidary artists. The lot contains mostly large pieces, allowing you to create your best designs. You can carve, make beads, or create cabochons, and with carving, you have the flexibility to create various shapes. Details of Sunstone Parcel Stone: SunStone Raw Stones Weight of the Parcel: 1000 grams to 5000 Grams Sizes: under 38grams to 100 grams plus more or less Color: glittering brown Clarity: Opaque : Natural Geographic Origin: Madgascar
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-02T17:58:53Z
   Vendor: GemsVisor
   Product Type: Sunstone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/orange_sunstone.jpg?v=1772057527
   Price: $750.00 USD
 - [100 CARATS SKY TOPAZ LOOSE GEMSTONE](https://www.gemsvisor.com/products/sky-blue-topaz-loosegemstone): Take advantage of our wholesale on blue topaz loose gem stones and save huge. This is a special offer & only available for you to add to your collection 100 carats of mixed size blue topaz for making your own jewellery such as rings, necklaces, pendants, bracelets, etc. DETAILS OF THE LOOSE TOPAZ: Total Weight: 100 carats Shape: Oval, Pear, Emerald , Square , Round shape mixed color : Blue Cut : Excellent Clarity: VVS to VS Origin: Madagascar : Heated
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-12-03T22:29:06Z
   Vendor: GemsVisor
   Product Type: blue topaz
   Availability: Available
@@ -1207,14 +1207,14 @@ Origin: Mozambique
 ABOUT RUBY STONE:
 
 Ruby is a precious and widely recognized gemstone, known for its beauty and rarity. People around the world appreciate this stone for its stunning colors and scarcity. The most common rubies come from famous producing regions like Burma, Madagascar, and Kashmir. Ruby is truly a beautiful gemstone, especially with its vibrant color. This lot features loose rubies in a princess cut shape, perfect for creating stunning jewelry designs. The princess cut enhances the overall beauty of the jewelry, making it even more attractive. The color of these rubies is also captivating. A certificate can be provided for one piece from this lot.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-03T22:29:06Z
   Vendor: GemsVisor
   Product Type: Ruby
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/ruby_gems.jpg?v=1751885561
   Price: $850.00 USD
 - [300 Grams  Facet Grade Rough Rhodolite Garnet Stone](https://www.gemsvisor.com/products/300-grams-rough-rhodolite-garnet-stone): Grab this parcel of 300 grams of Rough Rhodolite Garnet fora faceting and lapidary art. Key Features Of Product:- Stone Name: Rhodolite Garnet Total Weight: 339grams Sizes: 1 to 3 grams Shape: Natural Raw Crystals Family: Silicate Minerals Origin: Africa : Untreated Quality: SI, VS and VVS
-  Updated: 2026-09-17T16:41:29Z
+  Updated: 2026-11-30T21:07:50Z
   Vendor: GemsVisor
   Product Type: Garnets
   Availability: Available
@@ -1361,7 +1361,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_rough.jpg?v=1748367748
   Price: $8,000.00 USD
 - [1kg Facet Grade Rough Amethyst Crystals](https://www.gemsvisor.com/products/1kg-facet-grade-rough-amethyst-crystals): Discover the serene beauty of our Facet Grade Rough Amethyst Crystals. These rough Crystals have weighing between 2g to 10g. These natural, godo-quality gemstones are perfect for collectors, jewelry makers, for crystal healing and for lapidary artists. Product Features: Amethyst: Sourced from reputable mines, ensuring genuine and high-quality stones. Weight Range: Each piece weighs between 2g to 10g, suitable for various usea. Ideal for Crafting: Perfect for creating healing crystal jewelry, crystal pendants, and meditation tools. Metaphysical Properties: Known for promoting spiritual awareness, calming the mind, and enhancing emotional balance. Worldwide Shipping: We offer worldwide shipping to ensure you receive your crystals no matter where you are. Why Choose Our Amethyst Crystals? Top-Ranking Quality: Our amethyst crystals are among the best in the market, ensuring you receive only the finest. Versatile Use: Whether you're into crystal healing, spiritual practices, or gemstone jewelry, our amethyst crystals fit all purposes. Customer Satisfaction: We prioritize your satisfaction, offering secure packaging and prompt delivery.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-02T18:00:46Z
   Vendor: GemsVisor
   Product Type: Amethyst
   Availability: Available
@@ -1382,14 +1382,14 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/amethyst_and_ametrine.jpg?v=1772058011
   Price: $175.00 USD
 - [20 Carats Heart-Shaped Rhodolite Garnet For ](https://www.gemsvisor.com/products/20-carats-heart-shaped-rhodolite-garnet-for-): Heart-Shaped Rhodolite Garnets: 20 Pieces of beautiful Color This Beautiful collection of 20 heart-shaped Rhodolite garnets, recognized for their relaxing deep pink to raspberry-red hues, will transport you to a universe of outstanding elegance. With a total weight of around 20 carats, these wonderfully faceted stones range in size from 5.3 x 5.4 mm to 6.4 x 6.4 mm, with individual weights ranging from 0.6 ct to 1 ct. Gemstone Details: Gemstone: Rhodolite Garnet. Shape: Heart cut. Total pieces: 20 Total weight: around 20 carats. Per piece weight: ranges from 0.6 to 1 ct. Dimensions range from 5.3 x 5.4 mm to 6.4 x 6.4 mm. Color: Vivid rose-pink to raspberry red. Clarity: Eye-clean to very slightly included. Cut Quality: Excellent symmetry and polish. What makes Rhodolite unique? Rhodolite is a rare garnet with a composition that falls somewhere between almandine and pyrope, providing excellent brilliance and a distinct color range not found in normal red garnet. Its name is derived from the Greek word "rhodon," which means "rose," indicating its delicate, romantic tones. Perfect for custom creations. These heart-shaped Rhodolite garnet are precisely proportioned and matched to be used in: Couples Jewelry - Matching rings, earrings, or pendants Bridal jewelry sets are romantic and meaningful for weddings and anniversaries. High-End Designer Projects: Statement Necklaces or Halo-Set Heart Rings Healing or Chakra Jewelry is recognized for its emotional warmth and heart chakra energy. The Metaphysical Meaning Rhodolite garnet is linked to love, compassion, emotional healing, and self-esteem. Its heart form highlights its symbolic connection to the emotional and spiritual hearts, making it an ideal gift or addition to any healing crystal collection.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-03T22:29:07Z
   Vendor: Loose Gems
   Product Type: Garnets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/rhodolite_price_per_carat.jpg?v=1772058049
   Price: $220.00 USD
 - [12-Carat Prasiolite  Stone For ](https://www.gemsvisor.com/products/12-carat-prasiolite-stone-for-): 12-Carat Prasiolite – A Rare Green Quartz Gemstone Prasiolite, sometimes known as green amethyst, is a rare and alluring member of the quartz family. This magnificent 12-carat gemstone has a soft green color that exudes freshness and sophistication, making it an ideal focal point for handmade luxury jewelry. This gemstone, measuring between 15.05 mm and 17.58 mm, exudes a dominating presence while keeping a serene, polished appearance due to its gentle color and outstanding clarity. Gemstone Details: Gemstone: Prasiolite (Green Quartz)Weight: 12 caratsDimensions: 15.05 mm to 17.58 mmShape/Cut: Custom or Fancy Cut (specify)Color: Light to medium green with a minty toneClarity: Eye cleanOrigin: Madagascar Prasiolite: What is it? The lovely green hue of prasiolite, a naturally occurring or heat-treated variety of quartz, is caused by iron compounds found in the stone. Prasiolite, a green form of quartz that is valued for its earthy and peaceful hue, is sometimes referred to as green amethyst. Why Go for Prasiolite? Elegant Color: Its gentle green hue pairs well with both gold and silver jewelry settings and complements all skin tones.Size and Presence: This gemstone, weighing 12 carats and measuring up to 17.58 mm, is perfect for a bold ring, pendant, or brooch.Affordable Luxury: Combines the unique allure of a rare green tint with the brilliance of quartz.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-02T18:01:15Z
   Vendor: Loose Gems
   Product Type: Prasiolite
   Availability: Available
@@ -1445,14 +1445,14 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Natural_Yellow_Citrine_Price_Per_Carat.jpg?v=1753187105
   Price: $550.00 USD
 - [Raw Amethyst Blue Topaz Lemon Quartz Citrine Gemstone Package - GemsVisor](https://www.gemsvisor.com/products/mix-stone-package): Premium raw gemstone collection featuring Amethyst, Blue Topaz, Lemon Quartz & Dark Citrine. Perfect for jewelry making, crystal healing & collecting. 0.2kg package.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-11-30T21:07:49Z
   Vendor: GemsVisor
   Product Type: Lemon Quartz, Blue topaz,, citrine,, amethyst,
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/rough_gemstones_for_sale.jpg?v=1772058433
   Price: $420.00 USD
 - [Beautiful Small Package Of Green Amethyst , Citrine And Purple Amethyst|  Loose Rough Stones](https://www.gemsvisor.com/products/beautiful-small-package-of-green-amethyst-citrine-and-purple-amethyst-loose-rough-stones): Description If you're looking for a high-quality, adaptable gemstone lot that can be used for both design and resale, this 1500-carat parcel is a fantastic find. This parcel, which contains generous quantities of purple amethyst, green amethyst (prasiolite), and citrine in substantial individual sizes, provides remarkable beauty at a reasonable price. Parcel Overview:Total Weight: 1500 caratsGemstone Varieties: Purple Amethyst – 500 caratsGreen Amethyst – 500 caratsCitrine – 500 caratsAverage Piece Size: 25 to 45 carats eachEstimated Number of Stones: 10 to 20 per type (depending on sizes) Purple Amethyst – 500 Carats of Rich Regal ColorKnown for its deep violet brilliance and spiritual significance, purple amethyst remains a timeless favorite in both modern and traditional jewelry. This parcel includes sizable stones, each weighing between 25 to 45 carats, ideal for statement pieces, carvings, or metaphysical display. The stones are well-faceted to highlight clarity and color depth, with a bold presence that's impossible to overlook. Green Amethyst (Prasiolite)—500 Carats of Soothing EleganceGreen amethyst, also known as prasiolite, is a refreshing twist on a classic. With a gentle green hue and exceptional clarity, these stones exude calmness and sophistication. The large sizes (25–45 carats) make them perfect for high-end pendants, cocktail rings, or collector pieces. Their soft, serene color complements both gold and silver settings beautifully. Citrine – 500 Carats of Golden WarmthRounding out this remarkable parcel is 500 carats of citrine, prized for its sunny yellow to amber tones. With per-piece weights ranging from 25 to 45 carats, these gems are perfect for both bold jewelry designs and resale. Each stone is expertly cut to maximize brilliance, offering a warm, inviting glow that makes citrine a consistent best-seller in the gem world.
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-03T22:29:08Z
   Vendor: GemsVisor
   Product Type: Green Amethyst, Citrine , Purpple Amethyst ,
   Availability: Available
@@ -1480,7 +1480,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Burmese_Red_Spinels.jpg?v=1772058684
   Price: $9,000.00 USD
 - [Panjshir Emerald Stones - 4.8 Carats Loose Melee Gemstones| Loose Cut Gemstone|](https://www.gemsvisor.com/products/panjshir-emerald-stones): This is a  of melee-sized loose emerald stones perfect for jewelry designing. The total weight of the stones is 4.8 carats. Key Features Of Panjshir Emerald Stone Name: Panjshir Emerald Stones Total Weight: 4.80 carats Dimension: 2.5 mm to 5.4 mm Clarity: Si (Slightly Included), VVS, Eye Clean : No Origin: Afghanistan Why Are Emeralds Special? Vivid Green Hue: Known for their stunning green color, which is a result of either vanadium or chromium Precious Gemstone: One of the four most valuable gemstones, along with sapphire, ruby, and diamond Natural Inclusions: Inclusions are common in natural emeralds and are even appreciated Cultural Significance: In many cultures, it is linked to rebirth, love, and prosperity Historic Origins: Mined in historically vital regions, including Colombia, Zambia, and Brazil Unique Beauty: Despite being somewhat softer than other jewels, they are still highly valued for their uniqueness and beauty
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-03T22:29:08Z
   Vendor: Loose Gems
   Product Type: Emerald
   Availability: Available
@@ -1522,14 +1522,14 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/prasiolite_stone.jpg?v=1772058984
   Price: $450.00 USD
 - [1000g Natural Malachite Gemstones | Madagascar Origin | GemsVisor](https://www.gemsvisor.com/products/malachite-cabochons): Premium 1000g Malachite collection from Madagascar. Natural loose gemstones, 10-35 carats, untreated. Perfect for jewelry making & collecting. Shop now!
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-02T18:24:28Z
   Vendor: GemsVisor
   Product Type: Malachite
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/raw_malachite.jpg?v=1772059081
   Price: $1,250.00 USD
 - [1000 Grams Natural Morgonite Gemstone |Natural Rough Gemstone](https://www.gemsvisor.com/products/1000-grams-natural-morgonite-gemstone-available-for--natural-rough-gemstone): Premium Morganite_1000 Grams Explore 1000 grams of natural morganite, with each piece weighing between under 1 gram and 5 grams. These soft pink- to peach-toned stones bring a gentle, calming presence. Key Features: Stone Name: Morganite Total Weight: 1000 Grams Sizes: under 1 gram to 5 grams Color: pink | Peach : No Origin: Madagascar What is so special about morganite? Morganite is one of the rarest types of beryl, just behind red beryl. Because it's so hard to find—especially the high-quality stuff.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-01T19:46:55Z
   Vendor: GemsVisor
   Product Type: Morganite
   Availability: Available
@@ -1557,7 +1557,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/real_aquamarine_stone.jpg?v=1755361807
   Price: $500.00 USD
 - [58 Carats Puple Kashmir Sapphire For  | Natural Rough Kashmir Sapphire](https://www.gemsvisor.com/products/58-carats-puple-kashmir-sapphire-for-): Check out the beauty of these beautiful 58-carat natural Kashmir sapphires. These are directly sourced from the Kashmir sapphire mine. These are unheated Kashmir sapphires. Product Features: Stone Name: Kashmir Sapphires Total Weight: 58 carats Sizes: 1 carat to 3.8 carats Color: Purple : Unheated Origin: Kashmir, Pakistan Dimensions: 7x4 mm to 14x10 mm Are Kashmir sapphires valuable? Yes, Kashmir sapphires are valuable due to their unique origin and velvety cornflower purple color. They were only mined in the 1800s, and they  for tens, if not hundreds, of thousands of dollars per carat, particularly if they are untreated and .
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-03T22:29:09Z
   Vendor: GemsVisor
   Product Type: Facet grade rough
   Availability: Available
@@ -1578,14 +1578,14 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/raw_aquamarine_stone.jpg?v=1772063957
   Price: $250.00 USD
 - [1000 Grams Purple Amethyst |Natural Rough Gemstone For Faceting](https://www.gemsvisor.com/products/1000-grams-purple-amethyst): Premium Quality of Rough, Uncut Amethyst This is the  for 1000 grams of natural raw amethyst. The sizes of natural rough amethyst are 5 grams to 15 grams. These raw amethyst stones are from Brazil. There is no  on these raw, uncut amethysts. Product Features: Stone Name: Amethyst Total Weight: 1000 grams Color: Purple Sizes: 5 grams to 15 grams : Unheated Origin: Brazil What is amethyst used for? We can use amethyst in jewelry, and it can also be used for healing the soul of the human body. This real raw amethyst reduces stress and anxiety and helps with religious awareness.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-01T19:46:55Z
   Vendor: GemsVisor
   Product Type: Facet grade rough
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/raw_amethyst_for_sale.jpg?v=1755532782
   Price: $1,250.00 USD
 - [25 Carats Swat Emerald For Faceting |Natural Rough Gemstone](https://www.gemsvisor.com/products/25-carats-swat-emerald-for-faceting-natural-rough-gemstone): Description Check out this beautiful 25 Carats emerald available for Faceting. These are sourced from Swat Emerald Mine. These are totally untreated. The sizes are 1 to 5 carats. These are naturally formed hexagonal crystals and solid thickness. Key Features: Stone Name: Natural Ekerald Total Weight: 25 carats Sizes: under 1 to 5 carats per piece Clarity: Vs to SI : No Origin: Swat, Pakistan
-  Updated: 2026-09-17T16:41:29Z
+  Updated: 2026-12-01T19:46:56Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
@@ -1611,20 +1611,13 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/amethyst_in_raw_form.jpg?v=1755762555
   Price: $1,650.00 USD
 - [1000 Grams Labradorite Crystal | Loose Cut Gemstone](https://www.gemsvisor.com/products/1000-grams-labradorite-crystal-1): Check out the wholesale  of 1000 grams of beautiful labradorite crystal. The sizes of this beautiful  are 15 mm to 45 mm. They are untreated. The origin of these stones is Africa. Key Features: Stone Name: Labradorite | Labradorite Crystal Total Weight: 1000 Grams | 5000 Carats Sizes: 15 mm to 45mm Color: Peacock : No Origin: Africa Which zodiac sign can wear labradorite? Astrologically, labradorite zodiac stones grace the sign of Cancer, and the labradorite variety spectrolite is lucky for Scorpio, Sagittarius, and Leo. The labradorite planet is Uranus or Pluto, though some astrologers recommend wearing labradorite during significant Venus phases.
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-03T22:29:11Z
   Vendor: GemsVisor
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/labradorite_necklaces.jpg?v=1772063801
   Price: $1,250.00 USD
-- [1.27 Carats Natural Rhodolite Garnets | Loose Rhodolite Garnet Gemstone](https://www.gemsvisor.com/products/1-27-carats-natural-rhodolite-garnets): Check out this beautiful natural loose stone of 1.27 carats of natural rhodolite garnet. The origin is Pakistan. Key Features: Stone Name: Loose Rhodolite Garnet | Natural Rhodolite Garnet | Crystal Necklaces Total Pieces: 1 Color: Red Purple / Purple red Dimension: 6.62mm x 6.87mm x 3.44mm : No Origin: Pakistan Shape: Red Cutting: Brilliant and Fancy Metaphysical Properties Natural amethyst: encourages self-confidence, inspiration, and emotional healing. The heart chakra, which promotes love, forgiveness, and compassion, has a mark on it. Meditation technique: This technique is commonly employed to maintain emotional equilibrium when meditating. What is the composition of rhodolite? Chemically, rhodolite can be pure pyrope but may also be a mixture of about 70% pyrope and 30% almandine. Rhodolite gems vary in color from a rose-pink to purple-pink or purple-red and also raspberry-red.
-  Updated: 2026-09-17T16:41:27Z
-  Vendor: GemsVisor
-  Product Type: Loose Gemstones
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/david_yurman_rhodolite_garnet_stone.jpg?v=1772064222
-  Price: $150.00 USD
-[List Continued](https://www.gemsvisor.com/a/llms-agent/llms.txt?shop=feed0b-5e.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3ODYwNzY2NzAzNzE1LCJsYXN0X3ZhbHVlIjoiNzg2MDc2NjcwMzcxNSJ9)
+[List Continued](https://www.gemsvisor.com/a/llms-agent/llms.txt?shop=feed0b-5e.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3ODYwNzQ1Njk5NDI3LCJsYXN0X3ZhbHVlIjoiNzg2MDc0NTY5OTQyNyJ9)
 
 ## Collections
 
@@ -1632,7 +1625,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-11-26T11:15:53Z
   Total Products: 186
 - [All Rough Gemstones](https://www.gemsvisor.com/collections/raw-crystal-collections): Explore our Rough Gemstones Collection featuring natural crystals perfect for faceting, lapidary. Discover a variety of gemstones in their raw form, ideal for cutting and polishing. Shop now for unique mineral specimens.
-  Updated: 2026-11-27T08:40:44Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 223
 - [Uncut gemstones | Wholesale Raw Gemstones for ](https://www.gemsvisor.com/collections/buy-uncut-raw-gemstones-wholesale): Variety of Uncut Gemstones Available with us | Buy Wholesale Raw Gemstones Welcome to GemsVisor, where we present wholesale mesmerising collection of raw gemstones in its natural beauty . Our Uncut Gemstones Collection is nature's raw, unfiltered beauty, carefully collected for those who appreciate the genuine appeal of gemstones. As you explore this collection, you'll discover a world of natural taste. We are offering a unique opportunity to acquire these treasures in bulk for your creative endeavours.
   Updated: 2026-07-15T11:12:50Z
@@ -1641,7 +1634,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-11-27T08:40:44Z
   Total Products: 148
 - [All Gemstones for ](https://www.gemsvisor.com/collections/shop-all-gemstones-raw-cut): Gemsvisor offers your variety of natural gemstones in form of rough gemstones for faceting / lapidary, loose gemstones for jewelry designers, and Mineral collections.
-  Updated: 2026-11-27T08:40:44Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 431
 - [Crystal Pendants](https://www.gemsvisor.com/collections/crystal-pendants): Explore our Crystal Pendants Collection featuring healing crystals and gemstones. Each pendant is crafted to bring positive energy and spiritual healing. Shop now for unique, meaningful jewelry.
   Updated: 2026-08-01T08:00:49Z
@@ -1650,7 +1643,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-11-26T11:15:53Z
   Total Products: 194
 - [Lapidary Rough Gemstones](https://www.gemsvisor.com/collections/buy-wholesale-lapidary-rough-gemstones): Explore our wholesale Lapidary Rough collection of natural raw gemstones perfect for jewelry making, cabochons, and faceting. Shop now for agate, citrine, amethyst, and more at GemsVisor!
-  Updated: 2026-11-07T12:13:12Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 124
 - [Fine Mineral Specimens](https://www.gemsvisor.com/collections/fine-mineral-specimens): Buy variety of rare fine mineral specimens for collections. Gemsvisor is proud to offer unique and rare rocks, crystal collections and mineral specimens. We collect mineral specimens mainly from Skardu, Nagar, Gilgit, Pakistan, Afghanistan.
   Updated: 2026-09-20T12:22:13Z
@@ -1668,7 +1661,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-30T12:22:37Z
   Total Products: 42
 - [New Arrivals](https://www.gemsvisor.com/collections/new-arrivals-natural-gemstones)
-  Updated: 2026-11-27T08:40:44Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 447
 - [Rubies](https://www.gemsvisor.com/collections/rubies-gemstones): Explore our Natural Rubies Gemstones Collection featuring luxury red gemstones. Perfect for those seeking a touch of elegance and allure. Shop now!
   Updated: 2026-11-15T12:12:57Z
@@ -1695,7 +1688,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:04:43Z
   Total Products: 18
 - [Peridot](https://www.gemsvisor.com/collections/peridot-gemstones): At GemsVisor, we have good collection of natural Peridot gemstones. We have green peridot direct from the mines of Kohistan -Pakistan and have Olivine Peridots from other origin. From Facet Cut to Raw Crystals we have all at very affordable rates. Shop today and enjoy the feast
-  Updated: 2026-11-08T07:34:55Z
+  Updated: 2026-12-05T06:53:48Z
   Total Products: 28
 - [Buy Himalayan Salt Rock Lamps | Himalayn Pink Salt Crafts](https://www.gemsvisor.com/collections/pink-himalayan-salt-rock-lamps): Explore our premium collection of Himalayan salt products. Experience the natural benefits of 100% pure, hand-mined Himalayan salt for wellness and home decor.
   Updated: 2026-07-09T16:48:54Z
@@ -1746,7 +1739,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:02:53Z
   Total Products: 2
 - [Blue Gemstones](https://www.gemsvisor.com/collections/blue-gemstones)
-  Updated: 2026-11-08T07:34:55Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 102
 - [Calcite Gemstone](https://www.gemsvisor.com/collections/calcite-gemstone)
   Updated: 2026-07-09T16:48:55Z
@@ -1773,13 +1766,13 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T16:48:56Z
   Total Products: 0
 - [Discounts on Gemstones Deals](https://www.gemsvisor.com/collections/discounts-on-gemstones-deals)
-  Updated: 2026-11-27T08:40:44Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 545
 - [Epidote Crystals](https://www.gemsvisor.com/collections/epidote-crystals)
   Updated: 2026-07-09T18:02:56Z
   Total Products: 1
 - [Facet Rough and Lapidary Rough](https://www.gemsvisor.com/collections/facet-rough-and-lapidary-rough)
-  Updated: 2026-11-27T08:40:44Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 185
 - [Faden Quartz](https://www.gemsvisor.com/collections/faden-quartz)
   Updated: 2026-07-09T16:48:56Z
@@ -1794,7 +1787,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-11-08T07:34:55Z
   Total Products: 39
 - [Gemstones and Minerals on ](https://www.gemsvisor.com/collections/gemstones-and-minerals-on-)
-  Updated: 2026-07-15T11:12:50Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 41
 - [Gemstones for Valentines Day](https://www.gemsvisor.com/collections/gemstones-for-valentines-day)
   Updated: 2026-07-13T19:11:16Z
@@ -1836,7 +1829,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:04:47Z
   Total Products: 8
 - [Lapis Lazulli](https://www.gemsvisor.com/collections/lapis-lazulli)
-  Updated: 2026-09-20T12:41:34Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 16
 - [Lemon Quartz](https://www.gemsvisor.com/collections/lemon-quartz)
   Updated: 2026-07-09T18:02:41Z
@@ -1971,10 +1964,10 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:03:19Z
   Total Products: 1
 - [ Deals on Gemstones and Minerals](https://www.gemsvisor.com/collections/-deals-on-gemstones-and-minerals)
-  Updated: 2026-07-15T11:12:50Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 41
 - [Semi Precious Stones](https://www.gemsvisor.com/collections/semi-precious-stones)
-  Updated: 2026-11-08T07:34:55Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 83
 - [Serpentine Minerals](https://www.gemsvisor.com/collections/serpentine-minerals)
   Updated: 2026-07-09T16:49:00Z
@@ -1983,8 +1976,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T16:49:00Z
   Total Products: 0
 - [Sold Out Gems and Minerals](https://www.gemsvisor.com/collections/sold-out-gems-and-minerals)
-  Updated: 2026-11-27T08:42:06Z
-  Total Products: 80
+  Updated: 2026-12-01T12:19:15Z
+  Total Products: 81
 - [Sold Out Gemstones and Minerals](https://www.gemsvisor.com/collections/sold-out-gemstones-and-minerals)
   Updated: 2026-07-09T16:49:01Z
   Total Products: 0
@@ -2022,10 +2015,10 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:03:10Z
   Total Products: 8
 - [Under $300USD Gems ](https://www.gemsvisor.com/collections/under-300usd-gems-)
-  Updated: 2026-11-08T07:34:55Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 184
 - [Under $500 Gems Deals](https://www.gemsvisor.com/collections/under-500-gems-deals)
-  Updated: 2026-11-17T11:13:41Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 274
 - [Vayrynenite Minerals](https://www.gemsvisor.com/collections/vayrynenite-minerals)
   Updated: 2026-07-09T16:49:01Z
@@ -2070,7 +2063,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-11-27T08:40:44Z
   Total Products: 53
 - [September Birthstone](https://www.gemsvisor.com/collections/september-birthstone)
-  Updated: 2026-09-20T12:41:34Z
+  Updated: 2026-12-01T12:19:15Z
   Total Products: 61
 - [October Birthstone](https://www.gemsvisor.com/collections/october-birthstone)
   Updated: 2026-11-26T11:15:53Z
@@ -2111,6 +2104,9 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
 - [Batakundi Rough Sapphires](https://www.gemsvisor.com/collections/batakundi-rough-sapphires)
   Updated: 2026-07-09T18:04:19Z
   Total Products: 1
+- [All Gemstones A to Z](https://www.gemsvisor.com/collections/all-gemstones-a-to-z): Explore every gemstone at Gemsvisor, listed from A to Z. Each stone is natural and hand-picked. You will find peridot, ruby, emerald, sapphire, topaz, amethyst and many more. Browse by name, check the details, and choose the stone that suits you. We ship worldwide.
+  Updated: 2026-12-05T10:30:56Z
+  Total Products: 544
 
 ## Blogs
 
