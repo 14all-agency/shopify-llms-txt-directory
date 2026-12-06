@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-18T14:51:11Z
 - Contact Email: thedailygrindhouse2026@gmail.com
-- Updated At: 2026-11-28T00:31:00.735Z
+- Updated At: 2026-12-06T00:25:40.043Z
 
 ## Products
 
@@ -541,8 +541,8 @@
   - [Whole Bean / 12 LB](https://thedailygrindhouse.com/products/cinnamon-hazelnut?variant=49110414196978)
     Availability: Available
     Price: $169.99 USD
-- [Caramel Flavored Ground Coffee | Medium Roast | The Daily Grindhouse](https://thedailygrindhouse.com/products/caramel): Sweet, buttery, and irresistibly smooth — our Caramel flavored coffee wraps a medium roast specialty-grade Arabica in a rich, all-natural caramel flavor that’s
-  Updated: 2026-11-04T01:02:29Z
+- [Caramel Flavored Coffee | Medium Roast Ground Coffee](https://thedailygrindhouse.com/products/caramel): Sweet, buttery, and irresistibly smooth — our Caramel flavored coffee wraps a medium roast specialty-grade Arabica in a rich, all-natural caramel flavor that’s
+  Updated: 2026-11-29T16:47:51Z
   Vendor: The Daily Grindhouse
   Product Type: coffee
   Availability: Available
@@ -3354,7 +3354,7 @@
     Image: https://cdn.shopify.com/s/files/1/0825/3574/3730/files/unisex-garment-dyed-heavyweight-t-shirt-bay-front-2-69eb96a04f018.jpg?v=1785328594
     Price: $31.00 USD
 - [Men’s Box Tee - The Daily Grindhouse](https://thedailygrindhouse.com/products/men-s-box-tee): Want a tee with a flattering fit and sturdy construction? Look no further. Men’s boxy tee is the best choice for relaxed streetwear looks and layering. With a
-  Updated: 2026-11-27T08:59:03Z
+  Updated: 2026-12-02T09:11:28Z
   Vendor: The Daily Grindhouse
   Product Type: T-SHIRT
   Availability: Available
@@ -3448,11 +3448,11 @@
     Image: https://cdn.shopify.com/s/files/1/0825/3574/3730/files/mens-box-tee-vintage-white-front-69eb96ad3b0ff.jpg?v=1785328643
     Price: $30.00 USD
   - [Vintage White / M](https://thedailygrindhouse.com/products/men-s-box-tee?variant=49110483304690)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0825/3574/3730/files/mens-box-tee-vintage-white-front-69eb96ad3b0ff.jpg?v=1785328643
     Price: $30.00 USD
   - [Vintage White / L](https://thedailygrindhouse.com/products/men-s-box-tee?variant=49110483337458)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0825/3574/3730/files/mens-box-tee-vintage-white-front-69eb96ad3b0ff.jpg?v=1785328643
     Price: $30.00 USD
   - [Vintage White / XL](https://thedailygrindhouse.com/products/men-s-box-tee?variant=49110483370226)
@@ -4100,8 +4100,8 @@
   Updated: 2026-08-11T20:56:23Z
 - [About The Daily Grindhouse | Fresh Roasted Coffee & Tea](https://thedailygrindhouse.com/pages/about-the-daily-grindhouse): About The Daily GrindhouseGood coffee should feel personal. It should have a story, a sense of place, and a little room for you to make it your own...
   Updated: 2026-11-04T01:33:13Z
-- [Frequently Asked Questions | The Daily Grindhouse](https://thedailygrindhouse.com/pages/faq): Is your coffee roasted to order?Yes. Our coffee is roasted after your order is received, then shipped by our roasting partner. That means a little ...
-  Updated: 2026-11-04T01:49:46Z
+- [Frequently Asked Questions | The Daily Grindhouse](https://thedailygrindhouse.com/pages/faq): Is your coffee roasted to order? Yes. Our coffee is roasted after your order is received, then shipped by our roasting partner. That means a little...
+  Updated: 2026-11-29T17:42:01Z
 
 ## Policies
 
