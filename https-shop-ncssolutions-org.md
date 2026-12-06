@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2021-07-07T19:04:04Z
 - Contact Email: shopify@ncssolutions.org
-- Updated At: 2026-11-29T00:18:29.033Z
+- Updated At: 2026-12-06T00:19:50.246Z
 
 ## Products
 
@@ -42,7 +42,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Easter Offering Envelope (Premium)](https://shop.ncssolutions.org/products/premium-easter-offering-envelopes): Prepare for the Easter season with high quality Easter offering envelopes for your church! Our bulk / pew envelopes are pre-printed and sold in quantities of 100.
-  Updated: 2026-09-25T18:17:27Z
+  Updated: 2026-11-30T18:56:55Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -96,7 +96,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/3509/3186/products/ccdesign6.jpg?v=1635171917
   Price: $20.00 USD
 - [Christmas Envelope (Blue)](https://shop.ncssolutions.org/products/christmas-envelope-blue): Celebrate the Christmas season with our beautiful, full color church offering envelopes! Our special bulk / pew envelopes start at just $6.95 per 100!
-  Updated: 2026-11-09T17:47:56Z
+  Updated: 2026-12-02T21:28:16Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -108,7 +108,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Christmas Envelope (Gold)](https://shop.ncssolutions.org/products/christmas-envelope-gold): Celebrate the Christmas season with our beautiful, full color church offering envelopes! Our special bulk / pew envelopes start at just $6.95 per 100!
-  Updated: 2026-11-11T17:50:07Z
+  Updated: 2026-12-02T23:49:44Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -222,7 +222,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Advent Offering Envelope](https://shop.ncssolutions.org/products/advent-offering-envelope): Celebrate Advent with pre-printed church offering envelopes! Our bulk / pew envelopes start at just $6.95 per 100!
-  Updated: 2026-11-11T22:31:18Z
+  Updated: 2026-12-05T00:26:50Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -246,7 +246,7 @@
     Availability: Available
     Price: $28.95 USD
 - [All Saints Offering Envelope](https://shop.ncssolutions.org/products/all-saints-offering-envelope): Pre-printed All Saints special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-25T18:12:42Z
+  Updated: 2026-12-02T00:16:44Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -258,7 +258,7 @@
     Availability: Available
     Price: $28.95 USD
 - [All Souls Offering Envelope](https://shop.ncssolutions.org/products/all-souls-offering-envelope): Pre-printed All Souls special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-25T18:12:42Z
+  Updated: 2026-12-02T00:14:38Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -282,7 +282,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Ascension of Jesus Offering Envelope](https://shop.ncssolutions.org/products/ascension-thursday-offering-envelope): Pre-printed Ascension Thursday special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-25T18:12:41Z
+  Updated: 2026-12-02T21:24:59Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -294,7 +294,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Ash Wednesday Offering Envelope (Spanish)](https://shop.ncssolutions.org/products/ash-wednesday-offering-envelope-spanish): Pre-printed Ash Wednesday special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-28T14:06:18Z
+  Updated: 2026-12-05T16:10:06Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -306,7 +306,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Ascension of Jesus Offering Envelope (Spanish)](https://shop.ncssolutions.org/products/ascension-thursday-offering-envelope-spanish): Pre-printed Ascension Thursday special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-28T14:06:18Z
+  Updated: 2026-12-05T00:48:56Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -330,7 +330,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Building Fund Offering Envelope (Spanish)](https://shop.ncssolutions.org/products/building-fund-offering-envelope-spanish): Pre-printed Building Fund special offering envelopes for your church. Sold in quantities of 100 and 500, starting at just $6.95!
-  Updated: 2026-09-28T14:06:18Z
+  Updated: 2026-12-02T17:27:06Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -1010,7 +1010,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Christmas Envelope (Premium)](https://shop.ncssolutions.org/products/premium-christmas-envelope): Celebrate Christmas with our beautiful, full color offering envelopes for your church! Available in packs of 100 and 500 starting at just $9.50.
-  Updated: 2026-10-21T16:30:10Z
+  Updated: 2026-12-02T23:28:20Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -1592,7 +1592,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Assumption of Mary Offering Envelope (Spanish)](https://shop.ncssolutions.org/products/assumption-of-mary-offering-envelope-spanish): Pre-printed Assumption special offering envelopes for your church. Sold in quantities of 100 and 500, starting at just $6.95!
-  Updated: 2026-09-28T14:01:51Z
+  Updated: 2026-12-03T23:58:53Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -1604,7 +1604,7 @@
     Availability: Available
     Price: $28.95 USD
 - [All Saints Offering Envelope (Spanish)](https://shop.ncssolutions.org/products/all-saints-offering-envelope-spanish): Pre-printed All Saints special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-28T14:01:51Z
+  Updated: 2026-12-03T22:25:04Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -1640,7 +1640,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Anniversary Offering Envelope (Spanish)](https://shop.ncssolutions.org/products/anniversary-offering-envelope-spanish): Pre-printed Anniversary special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-28T14:01:50Z
+  Updated: 2026-12-03T23:58:55Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -1814,7 +1814,7 @@
     Availability: Available
     Price: $28.95 USD
 - [Christmas Envelope (Blessing)](https://shop.ncssolutions.org/products/christmas-envelope-blessing): Celebrate the Christmas season with our beautiful, full color church offering envelopes! Our special bulk / pew envelopes start at just $6.95 per 100!
-  Updated: 2026-10-16T15:55:39Z
+  Updated: 2026-12-02T00:14:58Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -2068,7 +2068,7 @@
     Availability: Available
     Price: $28.95 USD
 - [All Souls Offering Envelope - w/ In Memory Of Lines](https://shop.ncssolutions.org/products/all-souls-offering-envelope-w-in-memory-of-lines): Pre-printed All Souls special offering envelopes for your church. Sold in quantities of 100, starting at just $6.95!
-  Updated: 2026-09-25T16:26:07Z
+  Updated: 2026-12-02T00:42:07Z
   Vendor: National Church Solutions
   Product Type: 
   Availability: Available
@@ -2459,7 +2459,7 @@
   Updated: 2026-04-15T16:27:32Z
   Total Products: 0
 - [All](https://shop.ncssolutions.org/collections/all)
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 245
 - [Communion Cups](https://shop.ncssolutions.org/collections/communion-cups)
   Updated: 2026-07-13T14:58:26Z
@@ -2468,31 +2468,31 @@
   Updated: 2026-08-29T21:12:06Z
   Total Products: 1
 - [Specialty Envelopes](https://shop.ncssolutions.org/collections/specialty-envelopes)
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 144
 - [DipJar](https://shop.ncssolutions.org/collections/dipjar)
   Updated: 2026-04-15T16:27:33Z
   Total Products: 5
 - [Christmas Collection](https://shop.ncssolutions.org/collections/christmas)
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 44
 - [Push Pay Box Sets](https://shop.ncssolutions.org/collections/push-pay-box-sets)
   Updated: 2026-04-15T16:27:33Z
   Total Products: 3
 - [Spring Collection](https://shop.ncssolutions.org/collections/spring-collection)
-  Updated: 2026-11-12T12:13:01Z
+  Updated: 2026-12-01T12:14:25Z
   Total Products: 26
 - [OrderlyEmails - Recommended Products](https://shop.ncssolutions.org/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 229
 - [Spanish Collection](https://shop.ncssolutions.org/collections/specialty-envelopes-spanish)
-  Updated: 2026-11-12T12:13:01Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 39
 - [Holy Days](https://shop.ncssolutions.org/collections/holy-days)
-  Updated: 2026-11-12T12:13:01Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 23
 - [Most Popular](https://shop.ncssolutions.org/collections/most-popular)
-  Updated: 2026-11-20T12:12:14Z
+  Updated: 2026-12-01T12:14:25Z
   Total Products: 25
 - [Church Welcome Packets](https://shop.ncssolutions.org/collections/church-welcome-packets)
   Updated: 2026-08-29T21:12:08Z
@@ -2510,7 +2510,7 @@
   Updated: 2026-08-29T21:12:07Z
   Total Products: 4
 - [Seasonal Envelopes](https://shop.ncssolutions.org/collections/seasonal-envelopes)
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 33
 - [Seasonal](https://shop.ncssolutions.org/collections/seasonal)
   Updated: 2026-04-15T16:27:34Z
@@ -2519,7 +2519,7 @@
   Updated: 2026-08-29T21:12:07Z
   Total Products: 12
 - [Easter Collection](https://shop.ncssolutions.org/collections/easter)
-  Updated: 2026-11-12T12:13:01Z
+  Updated: 2026-12-01T12:14:25Z
   Total Products: 37
 - [Easter Greeting Cards](https://shop.ncssolutions.org/collections/easter-greeting-cards)
   Updated: 2026-04-15T16:27:34Z
@@ -2552,22 +2552,22 @@
   Updated: 2026-10-24T11:12:36Z
   Total Products: 16
 - [Easter Envelopes](https://shop.ncssolutions.org/collections/easter-envelopes)
-  Updated: 2026-11-12T12:13:01Z
+  Updated: 2026-12-01T12:14:25Z
   Total Products: 24
 - [Field Trips/School Money Envelopes](https://shop.ncssolutions.org/collections/field-trips-school-envelopes): School envelopes are ideal for both teachers and parents! They are used for school money, field trips and notes to the teacher!
   Updated: 2026-08-29T21:12:07Z
   Total Products: 10
 - [New Specialty Envelope Designs](https://shop.ncssolutions.org/collections/new-specialty-envelope-designs)
-  Updated: 2026-11-20T12:12:14Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 111
 - [Christmas Envelopes](https://shop.ncssolutions.org/collections/christmas-envelopes)
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 20
 - [Catholic Collection](https://shop.ncssolutions.org/collections/catholic-collection)
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 115
 - [Improvement, Building and Energy Needs](https://shop.ncssolutions.org/collections/improvement-building-and-energy-needs)
-  Updated: 2026-10-13T18:36:34Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 14
 - [Special Offerings](https://shop.ncssolutions.org/collections/special-offerings)
   Updated: 2026-10-02T11:19:59Z
@@ -2600,7 +2600,7 @@
   Updated: 2026-11-11T16:38:24Z
   Total Products: 15
 - [Thanksgiving & Christmas Envelopes](https://shop.ncssolutions.org/collections/thanksgiving-christmas-envelopes)
-  Updated: 2026-11-28T12:15:37Z
+  Updated: 2026-12-03T12:15:25Z
   Total Products: 31
 
 ## Store Pages
