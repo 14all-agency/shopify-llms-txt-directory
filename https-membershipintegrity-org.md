@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-26T10:06:58Z
 - Contact Email: larolyn.young@gmail.com
-- Updated At: 2026-11-29T00:25:16.701Z
+- Updated At: 2026-12-06T00:28:06.747Z
 
 ## Collections
 
@@ -240,7 +240,16 @@
     Updated: 2026-11-26T04:58:10Z
     Author: Membership Integrity
   - [Enhancing Member Onboarding Through Volunteer Screening](https://membershipintegrity.org/blogs/news/enhancing-member-onboarding-through-volunteer-screening): Enhancing Member Onboarding Through Volunteer Screening
-    Updated: 2026-11-29T00:09:01Z
+    Updated: 2026-11-30T01:02:07Z
+    Author: Membership Integrity
+  - [Understanding Background Checks For Nonprofits](https://membershipintegrity.org/blogs/news/understanding-background-checks-for-nonprofits): Understanding Background Checks For Nonprofits
+    Updated: 2026-12-01T23:04:09Z
+    Author: Membership Integrity
+  - [Effective Fraternal Organization Governance Practices](https://membershipintegrity.org/blogs/news/effective-fraternal-organization-governance-practices): Effective Fraternal Organization Governance Practices
+    Updated: 2026-12-03T21:06:09Z
+    Author: Membership Integrity
+  - [Best Practices in Risk Management for Membership Groups](https://membershipintegrity.org/blogs/news/best-practices-in-risk-management-for-membership-groups): Best Practices in Risk Management for Membership Groups
+    Updated: 2026-12-06T00:09:46Z
     Author: Membership Integrity
 
 ## Store Pages
@@ -256,7 +265,7 @@
 - [About Membership Integrity, Background Screening for Membership Organizations](https://membershipintegrity.org/pages/about): Who We AreMembership Integrity is a background screening company with a specific focus: membership-based organizations. We exist because the organi...
   Updated: 2026-11-27T11:43:41Z
 - [Screening Packages | Membership Integrity](https://membershipintegrity.org/pages/solutions): Screening PackagesExplore Membership Integrity's existing screening packages for organizations and individuals. This website provides screening inf...
-  Updated: 2026-11-09T11:39:54Z
+  Updated: 2026-11-29T03:22:22Z
 - [Partner Program — Membership Integrity](https://membershipintegrity.org/pages/partner-program): Screening Tools for Your OrganizationTake the guesswork out of background screening. Membership Integrity helps organizations streamline screening ...
   Updated: 2026-11-09T01:09:04Z
 - [How It Works — Membership Integrity Background Screening](https://membershipintegrity.org/pages/law-enforcement-security-background-checks): Official Background Screening for Law Enforcement & Security Professionals Help membership-based organizations build a structured screening process...
@@ -302,7 +311,7 @@
 - [Youth Worker Screening | Membership Integrity](https://membershipintegrity.org/pages/solutions-youth-worker-screening): Explore Screening OptionsYouth Worker Screening: Supporting Safeguarding for Children and TeenagersOrganizations serving children and teenagers thr...
   Updated: 2026-11-09T01:56:02Z
 - [Why Organizations Choose Membership Integrity | Background Screening](https://membershipintegrity.org/pages/why-membership-integrity): Why Organizations Choose Membership IntegrityMembership Integrity helps membership-based organizations coordinate background screening for members,...
-  Updated: 2026-11-09T19:41:46Z
+  Updated: 2026-11-29T03:21:59Z
 - [Screening Pricing | Membership Integrity](https://membershipintegrity.org/pages/pricing): Screening Packages and PricingMembership Integrity offers two screening packages for membership-based organizations.Core Screening — $13.99 /Ali...
   Updated: 2026-11-09T01:27:24Z
 - [Free Volunteer Screening Policy Template | Membership Integrity](https://membershipintegrity.org/pages/volunteer-screening-policy-template): Get Your Free Volunteer Screening Policy Template — Built for Membership OrganizationsMost membership organizations know they need to screen volunt...
