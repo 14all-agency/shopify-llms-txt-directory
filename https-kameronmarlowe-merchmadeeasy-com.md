@@ -6,89 +6,89 @@
 - Timezone: America/Chicago
 - Created At: 2025-09-09T19:39:10Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-29T00:27:49.567Z
+- Updated At: 2026-12-06T00:32:02.570Z
 
 ## Products
 
 - [Sad Songs Text Hoodie](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-text-hoodie): Printed on a relaxed mid-weight 80% cotton/20% recycled polyester CVC fleece hoodie in green. Back design features puff ink.
-  Updated: 2026-11-27T23:08:36Z
+  Updated: 2026-12-05T17:19:00Z
   Vendor: Kameron Marlowe
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/SAD-SONGS-TITLE-HOODIE-Back_afea44f0-a76f-4cde-b673-a63e6175a82a.webp?v=1758310958
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-text-hoodie?variant=45733599871129)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-text-hoodie?variant=45733599903897)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-text-hoodie?variant=45733599936665)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-text-hoodie?variant=45733599969433)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-text-hoodie?variant=45733600002201)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
 - [Sad Songs Cover Hoodie](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-cover-hoodie): Printed on a relaxed mid-weight 80% cotton/20% recycled polyester CVC fleece hoodie in green.
-  Updated: 2026-11-24T16:55:56Z
+  Updated: 2026-12-01T16:00:15Z
   Vendor: Kameron Marlowe
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/SAD-SONGS-COVER-HOODIE-Back_a1671f5e-da2c-484d-b0d3-499a8bef9931.webp?v=1758311193
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-cover-hoodie?variant=45733604491417)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-cover-hoodie?variant=45733604524185)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-cover-hoodie?variant=45733604556953)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-cover-hoodie?variant=45733604589721)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-cover-hoodie?variant=45733604622489)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
 - [Sad Songs Sweatpants](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-sweatpants): Printed on mid-heavy weight 80% cotton/ 20% recycled polyester anti-pill CVC fleece sweatpants in green. Elastic waistband with drawstring
-  Updated: 2026-11-27T23:08:26Z
+  Updated: 2026-12-01T16:00:15Z
   Vendor: Kameron Marlowe
   Product Type: Sweatpants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/Sad-Songs-Sweat-Pants.webp?v=1758310974
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-sweatpants?variant=45733605310617)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-sweatpants?variant=45733605343385)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-sweatpants?variant=45733605376153)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-sweatpants?variant=45733605408921)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-sweatpants?variant=45733605441689)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
 - [Sad Songs Hat](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-hat): Embroidered front and side design on a 65/35 poly/cotton 5-panel, structured, mid-profile baseball hat in green/natural. Front design features puff embroidery.
-  Updated: 2026-11-19T15:00:33Z
+  Updated: 2026-12-04T17:54:15Z
   Vendor: Kameron Marlowe
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Sad_Songs_Hat.png?v=1761324791
-  Price: $30.00 USD
+  Price: $40.00 USD
 - [Sad Songs for the Soul Vinyl](https://kameronmarlowe.merchmadeeasy.com/products/sad-songs-for-the-soul-vinyl): May take 1-2 weeks to ship Tracklist:1. Burning House2. Friend of Mine3. Hello Whiskey4. Here Lies the Fool5. Hungover You6. The Basement7. Highway Song8. How's the Leaving Going9. Dear God10. If You Stay Release Date: February 21, 2025
-  Updated: 2026-11-27T14:12:55Z
+  Updated: 2026-12-05T03:16:15Z
   Vendor: Kameron Marlowe
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/Sad_Songs_For_The_Soul_Vinyl.webp?v=1758310974
   Price: $30.00 USD
 - [Keepin' the Lights On Tour Tee](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-tee): 100% cotton t-shirt in black or white Size Chart Size Body Length (in) Chest Width (in) S 26 1/2 18 1/4 M 28 20 1/4 L 29 1/2 22 XL 30 3/4 24 2XL 31 1/2 26
-  Updated: 2026-11-20T00:41:15Z
+  Updated: 2026-12-04T03:07:36Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
@@ -96,92 +96,92 @@
   - [S / Black](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-tee?variant=45823706726553)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Keppin_Tour_Tee_Black.png?v=1775597895
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [M / Black](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-tee?variant=46926357266585)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Keppin_Tour_Tee_Black.png?v=1775597895
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [L / Black](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-tee?variant=46926357332121)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Keppin_Tour_Tee_Black.png?v=1775597895
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [XL / Black](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-tee?variant=46926357397657)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Keppin_Tour_Tee_Black.png?v=1775597895
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [XL / White](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-tee?variant=46926357430425)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/Keepin_Tour_Tee_White.png?v=1775597895
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [2XL / Black](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-tee?variant=46926357463193)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Keppin_Tour_Tee_Black.png?v=1775597895
-    Price: $18.75 USD
+    Price: $25.00 USD
 - [Keepin' the Lights On Hoodie](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-hoodie): Cotton/polyester hoodie in black
-  Updated: 2026-11-22T07:50:46Z
+  Updated: 2026-12-01T16:00:16Z
   Vendor: Kameron Marlowe
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/472085232_18476118364012327_6940484098973368956_n.png?v=1765207612
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-hoodie?variant=45989060280473)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-hoodie?variant=45989060313241)
     Availability: Not Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-hoodie?variant=45989060346009)
     Availability: Not Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-hoodie?variant=45989060378777)
     Availability: Available
-    Price: $56.25 USD
+    Price: $75.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-tour-hoodie?variant=45989060411545)
     Availability: Not Available
-    Price: $56.25 USD
+    Price: $75.00 USD
 - [Horse Tee](https://kameronmarlowe.merchmadeeasy.com/products/horse-tee): 100% heavyweight cotton, garment-dyed t-shirt in bone Size Chart Size Body Length (in) Chest Width (in) S 27 3/4 20 M 29 21 1/2 L 30 1/2 23 1/4 XL 31 3/4 24 3/7 2XL 33 1/4 26 1/4
-  Updated: 2026-11-19T15:00:34Z
+  Updated: 2026-12-03T00:17:10Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Horse_Tee_Compp.png?v=1766010359
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/horse-tee?variant=46019836149913)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/horse-tee?variant=46019836182681)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/horse-tee?variant=46019836215449)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/horse-tee?variant=46019836248217)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/horse-tee?variant=46019836280985)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
 - [Marlowe Tee](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tee): 100% heavyweight cotton, garment-dyed t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 26 1/2 18 1/4 M 28 20 1/4 L 29 1/2 22 XL 30 3/4 24 2XL 31 1/2 26
-  Updated: 2026-11-20T19:42:55Z
+  Updated: 2026-12-05T18:04:35Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Marlowe_Tee_Comp.png?v=1766010541
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tee?variant=46019879698585)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tee?variant=46019879731353)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tee?variant=46019879764121)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tee?variant=46019879796889)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tee?variant=46019879829657)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
 - [Tennessee Don't Mind Crewneck](https://kameronmarlowe.merchmadeeasy.com/products/tennessee-dont-mind-crewneck): 80% ringspun US cotton / 20% polyester garment-dyed crewneck sweater in crimson Size Chart Size Body Length (in) Chest Width (in) S 27 1/2 21 M 28 1/2 23 L 29 1/2 25 XL 30 1/2 26 1/2 2XL 31 1/2 28
-  Updated: 2026-11-28T13:51:26Z
+  Updated: 2026-12-05T17:31:28Z
   Vendor: Kameron Marlowe
   Product Type: Crewneck
   Availability: Available
@@ -189,207 +189,207 @@
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/tennessee-dont-mind-crewneck?variant=46019950018713)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/LM_TN_Crew_Red.png?v=1766011509
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/tennessee-dont-mind-crewneck?variant=46019953819801)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/LM_TN_Crew_Red.png?v=1766011509
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/tennessee-dont-mind-crewneck?variant=46019953885337)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/LM_TN_Crew_Red.png?v=1766011509
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/tennessee-dont-mind-crewneck?variant=46019953950873)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/LM_TN_Crew_Red.png?v=1766011509
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/tennessee-dont-mind-crewneck?variant=46019954016409)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/LM_TN_Crew_Red.png?v=1766011509
-    Price: $45.00 USD
+    Price: $60.00 USD
 - [Keepin' The Lights On - Vinyl](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-vinyl): Tracklist: 911 Nothin' Slowin' Us Down On My Way Out Never Really Know Tennessee Don't Mind Leaning On You I Can Run High Hopes One That I Don't Call Lock Me Up Will It Be There in the Morning Quit You Smaller Strangers by Kameron Marlowe & Ella Langley Broke Down in a Truck Keepin' The Lights On Release Date: May 31, 2024
-  Updated: 2026-11-26T00:29:35Z
+  Updated: 2026-12-05T16:36:38Z
   Vendor: Kameron Marlowe
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Unsigned_Lights_Vinyl.png?v=1767380672
   Price: $30.00 USD
 - [Est. 1997 Tee](https://kameronmarlowe.merchmadeeasy.com/products/est-1997-tee): 100% cotton t-shirt in ivory
-  Updated: 2026-11-26T23:42:26Z
+  Updated: 2026-12-01T16:00:17Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Est_1997_Tee.png?v=1775596461
-  Price: $15.00 USD
+  Price: $20.00 USD
 - [Race Car Tee](https://kameronmarlowe.merchmadeeasy.com/products/race-car-tee): 100% cotton t-shirt in black
-  Updated: 2026-11-19T15:00:34Z
+  Updated: 2026-12-01T16:00:17Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Race_Car_Tee.png?v=1769016491
-  Price: $22.50 USD
+  Price: $30.00 USD
 - [Marlowe Crewneck](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-crewneck): Crewneck in tan featuring a front print
-  Updated: 2026-11-27T17:48:35Z
+  Updated: 2026-12-01T21:01:17Z
   Vendor: Kameron Marlowe
   Product Type: Crewneck
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Marlowe_Crewneck.png?v=1769017909
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-crewneck?variant=46101318598809)
-    Availability: Not Available
-    Price: $45.00 USD
+    Availability: Available
+    Price: $60.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-crewneck?variant=46101318664345)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-crewneck?variant=46101318729881)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-crewneck?variant=46854777634969)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
 - [Marlowe's Bait & Tackle Tee](https://kameronmarlowe.merchmadeeasy.com/products/marlowes-bait-tackle-tee): Open year round! 100% cotton, heavyweight unisex t-shirt in cream Size Chart Size Body Length (in) Chest Width (in) S 26 1/2 18 M 28 1/2 20 L 30 1/2 22 XL 31 1/2 24 2XL 32 1/2 26 3XL 33 1/2 28
-  Updated: 2026-11-22T00:55:42Z
+  Updated: 2026-12-04T16:53:53Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Bait_and_Tackle_Tee.png?v=1771429816
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/marlowes-bait-tackle-tee?variant=46147547791513)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/marlowes-bait-tackle-tee?variant=46147548217497)
-    Availability: Not Available
-    Price: $30.00 USD
+    Availability: Available
+    Price: $40.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/marlowes-bait-tackle-tee?variant=46147548250265)
-    Availability: Not Available
-    Price: $30.00 USD
+    Availability: Available
+    Price: $40.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowes-bait-tackle-tee?variant=46147548283033)
-    Availability: Not Available
-    Price: $30.00 USD
+    Availability: Available
+    Price: $40.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowes-bait-tackle-tee?variant=46147548315801)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [3XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowes-bait-tackle-tee?variant=46147548348569)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
 - [Duck Hoodie - Army Green](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-army-green): 80/20 ring-spun cotton/polyester hoodie in army green Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 M 29 22 35 L 30 24 36 XL 31 26 37 2XL 32 28 38
-  Updated: 2026-11-27T19:47:26Z
+  Updated: 2026-12-02T03:38:56Z
   Vendor: Kameron Marlowe
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Duck_Hoodie_Green.png?v=1771429828
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-army-green?variant=46147630661785)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-army-green?variant=46147630694553)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-army-green?variant=46147630727321)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-army-green?variant=46147630760089)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-army-green?variant=46147630792857)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
 - [Duck Hoodie - Brown](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-brown): 80/20 ring-spun cotton/polyester hoodie in cocoa brown Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 M 29 22 35 L 30 24 36 XL 31 26 37 2XL 32 28 38
-  Updated: 2026-11-28T20:53:53Z
+  Updated: 2026-12-01T16:00:17Z
   Vendor: Kameron Marlowe
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_Duck_Hoodie_Brown.png?v=1771429809
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-brown?variant=46147635871897)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-brown?variant=46147635904665)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-brown?variant=46147635937433)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-brown?variant=46147635970201)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/duck-hoodie-brown?variant=46147636002969)
     Availability: Available
-    Price: $60.00 USD
+    Price: $80.00 USD
 - [Underrated Hat](https://kameronmarlowe.merchmadeeasy.com/products/underrated-hat): 100% cotton 5-panel, structured, mid-profile hat in natural/walnut. Front design features puff embroidery.
-  Updated: 2026-11-24T17:41:36Z
+  Updated: 2026-12-05T02:42:30Z
   Vendor: Kameron Marlowe
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_0004_166752_1_306709_d.png?v=1770669516
-  Price: $30.00 USD
+  Price: $40.00 USD
 - [I Can Lie Hat - White](https://kameronmarlowe.merchmadeeasy.com/products/can-i-lie-hat): Trucker hat with mesh back hat in white
-  Updated: 2026-11-19T15:00:36Z
+  Updated: 2026-12-02T02:34:28Z
   Vendor: Kameron Marlowe
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Truth_Is_Hat.png?v=1775832151
-  Price: $15.00 USD
+  Price: $20.00 USD
 - [Marlowe Tour Crewneck - Black](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tour-crewneck-black): Crewneck in black featuring a front print
-  Updated: 2026-11-24T16:51:26Z
+  Updated: 2026-12-01T16:00:18Z
   Vendor: Kameron Marlowe
   Product Type: Crewneck
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_0013_Marlowe-Tour-Crewneck.png?v=1775596462
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tour-crewneck-black?variant=46926341079193)
     Availability: Available
-    Price: $45.00 USD
+    Price: $60.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/marlowe-tour-crewneck-black?variant=46926341177497)
     Availability: Not Available
-    Price: $45.00 USD
+    Price: $60.00 USD
 - [We Were Cowboys Tour Tee - Black](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee): 100% cotton t-shirt in black
-  Updated: 2026-11-19T18:22:29Z
+  Updated: 2026-12-01T16:00:18Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/Cowboys_Tour_Tee.png?v=1775598260
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee?variant=46926344323225)
     Availability: Available
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee?variant=46926344355993)
     Availability: Available
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee?variant=46926344388761)
     Availability: Available
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee?variant=46926344421529)
     Availability: Available
-    Price: $18.75 USD
+    Price: $25.00 USD
 - [North Carolina Tee](https://kameronmarlowe.merchmadeeasy.com/products/north-carolina-tee): 100% cotton t-shirt in black
-  Updated: 2026-11-29T00:12:38Z
+  Updated: 2026-12-01T16:00:19Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_North_Carolina_Tee.png?v=1775596463
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/north-carolina-tee?variant=46926374961305)
     Availability: Available
-    Price: $22.50 USD
+    Price: $30.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/north-carolina-tee?variant=46926374994073)
     Availability: Not Available
-    Price: $22.50 USD
+    Price: $30.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/north-carolina-tee?variant=46926375026841)
     Availability: Not Available
-    Price: $22.50 USD
+    Price: $30.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/north-carolina-tee?variant=46926375059609)
     Availability: Not Available
-    Price: $22.50 USD
+    Price: $30.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/north-carolina-tee?variant=46926375092377)
     Availability: Available
-    Price: $22.50 USD
+    Price: $30.00 USD
 - [Tekoa Mesh Hat](https://kameronmarlowe.merchmadeeasy.com/products/tekoa-mesh-hat): Mesh trucker hat with embroidered design
-  Updated: 2026-11-20T00:41:15Z
+  Updated: 2026-12-05T01:22:27Z
   Vendor: Kameron Marlowe
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_0000_Tekoa-Hat-Nat-Teal.png?v=1775596463
-  Price: $22.50 USD
+  Price: $30.00 USD
 - [Logo Tallboy Koozie](https://kameronmarlowe.merchmadeeasy.com/products/logo-tallboy-koozie): Open-bottom neoprene koozie
-  Updated: 2026-11-26T23:42:25Z
+  Updated: 2026-12-02T02:39:02Z
   Vendor: Kameron Marlowe
   Product Type: Koozie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Logo_Koozie.png?v=1775834440
-  Price: $3.75 USD
+  Price: $5.00 USD
 - [Keepin' The Lights On - CD](https://kameronmarlowe.merchmadeeasy.com/products/keepin-the-lights-on-cd): Tracklist: 911 Nothin' Slowin' Us Down On My Way Out Never Really Know Tennessee Don't Mind Leaning On You I Can Run High Hopes One That I Don't Call Lock Me Up Will It Be There in the Morning Quit You Smaller Strangers by Kameron Marlowe & Ella Langley Broke Down in a Truck Keepin' The Lights On Release Date: May 31, 2024
   Updated: 2026-11-20T21:51:59Z
   Vendor: Kameron Marlowe
@@ -398,14 +398,14 @@
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Light_On_Cd.png?v=1775835783
   Price: $10.00 USD
 - [I Can Lie Hat - Tan](https://kameronmarlowe.merchmadeeasy.com/products/i-can-lie-hat-tan): Trucker hat with mesh back in tan
-  Updated: 2026-11-19T15:00:37Z
+  Updated: 2026-12-02T01:20:10Z
   Vendor: Kameron Marlowe
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Truth_Is_Hat_Tan.png?v=1776096125
-  Price: $15.00 USD
+  Price: $20.00 USD
 - [We Were Cowboys Tour Tee - White](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee-white): 100% cotton t-shirt in white
-  Updated: 2026-11-20T00:41:16Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
@@ -413,279 +413,219 @@
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee-white?variant=47899661435033)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Cowboys_Wht_Tee.png?v=1775834458
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee-white?variant=47899661500569)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Cowboys_Wht_Tee.png?v=1775834458
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee-white?variant=47899661566105)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Cowboys_Wht_Tee.png?v=1775834458
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee-white?variant=47899661631641)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Cowboys_Wht_Tee.png?v=1775834458
-    Price: $18.75 USD
+    Price: $25.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/we-were-cowboys-tour-tee-white?variant=47899661664409)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Cowboys_Wht_Tee.png?v=1775834458
-    Price: $18.75 USD
-- [Mystery Bag](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle): Get a bundle of mystery items for only $50 – 2 Tees and a Hat! Please note, if you purchase more than one bundle, you will receive the same items.
-  Updated: 2026-11-27T02:35:15Z
-  Vendor: Kameron Marlowe
-  Product Type: Bundle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMAR_Mystery_Bag.png?v=1794951625
-  - [S / S](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=47899674214553)
-    Availability: Not Available
-    Price: $50.00 USD
-  - [S / M](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694509721)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [S / L](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694542489)
-    Availability: Available
-    Price: $78.75 USD
-  - [S / XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694575257)
-    Availability: Available
-    Price: $78.75 USD
-  - [S / 2XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694608025)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [M / S](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694640793)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [M / M](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694673561)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [M / L](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694706329)
-    Availability: Available
-    Price: $78.75 USD
-  - [M / XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694739097)
-    Availability: Available
-    Price: $78.75 USD
-  - [M / 2XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694771865)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [L / S](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694804633)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [L / M](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694837401)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [L / L](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694870169)
-    Availability: Available
-    Price: $78.75 USD
-  - [L / XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694902937)
-    Availability: Available
-    Price: $78.75 USD
-  - [L / 2XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694935705)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [XL / S](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176694968473)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [XL / M](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695001241)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [XL / L](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695034009)
-    Availability: Available
-    Price: $78.75 USD
-  - [XL / XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695066777)
-    Availability: Available
-    Price: $78.75 USD
-  - [XL / 2XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695099545)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [2XL / S](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695132313)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [2XL / M](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695165081)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [2XL / L](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695197849)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [2XL / XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695230617)
-    Availability: Not Available
-    Price: $78.75 USD
-  - [2XL / 2XL](https://kameronmarlowe.merchmadeeasy.com/products/mystery-bundle?variant=68176695263385)
-    Availability: Not Available
-    Price: $78.75 USD
+    Price: $25.00 USD
 - [Cannon Ballers x Kameron Marlowe Tee](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-tee): 100% cotton t-shirt in black
-  Updated: 2026-11-19T15:00:37Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/DSC05998.jpg?v=1784394358
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-tee?variant=47915440963737)
     Availability: Available
-    Price: $36.00 USD
+    Price: $48.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-tee?variant=47915440996505)
     Availability: Available
-    Price: $36.00 USD
+    Price: $48.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-tee?variant=47915441029273)
     Availability: Available
-    Price: $36.00 USD
+    Price: $48.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-tee?variant=47915441062041)
     Availability: Available
-    Price: $36.00 USD
+    Price: $48.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-tee?variant=47915441094809)
     Availability: Available
-    Price: $36.00 USD
+    Price: $48.00 USD
 - [Cannon Ballers x Kameron Marlowe Corduroy Hat](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-corduroy-hat): Corduroy baseball cap in black
-  Updated: 2026-11-19T15:00:38Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Kameron Marlowe
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/DSC06017.jpg?v=1784394358
-  Price: $31.50 USD
+  Price: $42.00 USD
 - [Cannon Ballers x Kameron Marlowe Trucker Hat](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-black-white-hat): Black and white trucker hat with embroidered design
-  Updated: 2026-11-19T15:00:38Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Kameron Marlowe
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/DSC06033.jpg?v=1784394358
-  Price: $31.50 USD
+  Price: $42.00 USD
 - [Cannon Ballers x Kameron Marlowe Jersey](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-jersey): Baseball-style jersey in black
-  Updated: 2026-11-19T15:00:38Z
+  Updated: 2026-12-01T16:00:24Z
   Vendor: Kameron Marlowe
   Product Type: Jersey
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/DSC06004.jpg?v=1784394357
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-jersey?variant=48327379255449)
     Availability: Available
-    Price: $93.75 USD
+    Price: $125.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-jersey?variant=48327379288217)
     Availability: Available
-    Price: $93.75 USD
+    Price: $125.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-jersey?variant=48327379320985)
     Availability: Available
-    Price: $93.75 USD
+    Price: $125.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-jersey?variant=48327379353753)
     Availability: Available
-    Price: $93.75 USD
+    Price: $125.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/cannon-ballers-x-kameron-marlowe-jersey?variant=48327379386521)
     Availability: Available
-    Price: $93.75 USD
+    Price: $125.00 USD
 - [Kameron Marlowe - Window Pane Crystal Clear Vinyl [SIGNED]](https://kameronmarlowe.merchmadeeasy.com/products/kameron-marlowe-window-pane-crystal-clear-vinyl): Please note: this is a pre-order item. Orders containing this item will ship on or around January 22, 2027. Kameron Marlowe’s self-titled album on crystal clear vinyl, personally signed by Kameron. Release Date: January 22, 2027
-  Updated: 2026-11-28T20:53:59Z
+  Updated: 2026-12-05T20:04:47Z
   Vendor: Kameron Marlowe
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_SelfTitled_Signed_VinylMockup_2000x2000-2.png?v=1790801645
   Price: $36.98 USD
 - [Kameron Marlowe - Exclusive Candy Apple Red Vinyl [SIGNED]](https://kameronmarlowe.merchmadeeasy.com/products/kameron-marlowe-exclusive-candy-apple-red-vinyl): Please note: this is a pre-order item. Orders containing this item will ship on or around January 22, 2027. Kameron Marlowe’s self-titled album on an exclusive candy apple red vinyl, personally signed by Kameron. Release Date: January 22, 2027
-  Updated: 2026-11-28T02:43:28Z
+  Updated: 2026-12-05T21:31:06Z
   Vendor: Kameron Marlowe
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_SelfTitled_ExclusiveRed_SignedVinylMockup_2000x2000_V2.png?v=1790801644
   Price: $36.98 USD
 - [Kameron Marlowe - CD [SIGNED]](https://kameronmarlowe.merchmadeeasy.com/products/kameron-marlowe-cd-signed): Please note: this is a pre-order item. Orders containing this item will ship on or around January 22, 2027. Kameron Marlowe’s self-titled album on CD, personally signed by Kameron Release Date: January 22, 2027
-  Updated: 2026-11-28T22:03:27Z
+  Updated: 2026-12-04T16:48:16Z
   Vendor: Kameron Marlowe
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_SelfTitled_SignedCD_2000x2000-2.png?v=1790801645
   Price: $11.98 USD
+- [Painted Vintage Self-Titled Hoodie](https://kameronmarlowe.merchmadeeasy.com/products/painted-vintage-self-titled-hoodie): Heavyweight premium 80% cotton / 20% polyester hoodie in painted vintage red. Each hoodie is hand-painted and unique, therefore final product may vary from mockup.
+  Updated: 2026-12-01T16:00:14Z
+  Vendor: Kameron Marlowe
+  Product Type: Hoodie
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMARPaintedHoodie.png?v=1790706655
+  - [S](https://kameronmarlowe.merchmadeeasy.com/products/painted-vintage-self-titled-hoodie?variant=67592183578777)
+    Availability: Not Available
+    Price: $100.00 USD
+  - [M](https://kameronmarlowe.merchmadeeasy.com/products/painted-vintage-self-titled-hoodie?variant=67592183611545)
+    Availability: Not Available
+    Price: $100.00 USD
+  - [L](https://kameronmarlowe.merchmadeeasy.com/products/painted-vintage-self-titled-hoodie?variant=67592183644313)
+    Availability: Not Available
+    Price: $100.00 USD
+  - [XL](https://kameronmarlowe.merchmadeeasy.com/products/painted-vintage-self-titled-hoodie?variant=67592183677081)
+    Availability: Available
+    Price: $100.00 USD
+  - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/painted-vintage-self-titled-hoodie?variant=67592183709849)
+    Availability: Available
+    Price: $100.00 USD
 - [Vintage Signature Tee](https://kameronmarlowe.merchmadeeasy.com/products/vintage-signature-tee): 100% cotton, heavyweight boxy fit t-shirt in vintage black.
-  Updated: 2026-11-28T22:16:56Z
+  Updated: 2026-12-01T16:00:14Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KMARSignatureTee.png?v=1790706655
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/vintage-signature-tee?variant=67592229159065)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/vintage-signature-tee?variant=67592229191833)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/vintage-signature-tee?variant=67592229224601)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/vintage-signature-tee?variant=67592229257369)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/vintage-signature-tee?variant=67592229290137)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [3XL](https://kameronmarlowe.merchmadeeasy.com/products/vintage-signature-tee?variant=67592229322905)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $40.00 USD
 - [I Won't Ringer Tee](https://kameronmarlowe.merchmadeeasy.com/products/i-wont-ringer-tee): 100% premium cotton ringer t-shirt in cream/navy.
-  Updated: 2026-11-25T00:20:56Z
+  Updated: 2026-12-05T00:44:15Z
   Vendor: Kameron Marlowe
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/2753/5769/files/KM_I_Won_t_Navy_Ringer.png?v=1791399650
   - [S](https://kameronmarlowe.merchmadeeasy.com/products/i-wont-ringer-tee?variant=67592251670681)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [M](https://kameronmarlowe.merchmadeeasy.com/products/i-wont-ringer-tee?variant=67592251703449)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [L](https://kameronmarlowe.merchmadeeasy.com/products/i-wont-ringer-tee?variant=67592251736217)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [XL](https://kameronmarlowe.merchmadeeasy.com/products/i-wont-ringer-tee?variant=67592251768985)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [2XL](https://kameronmarlowe.merchmadeeasy.com/products/i-wont-ringer-tee?variant=67592251801753)
     Availability: Available
-    Price: $30.00 USD
+    Price: $40.00 USD
   - [3XL](https://kameronmarlowe.merchmadeeasy.com/products/i-wont-ringer-tee?variant=67592251834521)
-    Availability: Available
-    Price: $30.00 USD
+    Availability: Not Available
+    Price: $40.00 USD
 
 ## Collections
 
 - [Home page](https://kameronmarlowe.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-28T12:20:41Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 57
 - [Apparel](https://kameronmarlowe.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-28T12:20:41Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 34
 - [Accessories](https://kameronmarlowe.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-27T12:18:50Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 14
 - [All](https://kameronmarlowe.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-28T12:20:41Z
-  Total Products: 58
+  Updated: 2026-12-05T12:25:37Z
+  Total Products: 59
 - [Best Sellers](https://kameronmarlowe.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-11-28T12:20:41Z
-  Total Products: 58
+  Updated: 2026-12-05T12:25:37Z
+  Total Products: 59
 - [](https://kameronmarlowe.merchmadeeasy.com/collections/)
-  Updated: 2026-11-28T12:20:41Z
-  Total Products: 58
+  Updated: 2026-12-05T12:25:37Z
+  Total Products: 59
 - [Music](https://kameronmarlowe.merchmadeeasy.com/collections/music)
-  Updated: 2026-11-28T12:20:41Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 8
 - [Sad Songs for the Soul](https://kameronmarlowe.merchmadeeasy.com/collections/sad-songs-for-the-soul)
-  Updated: 2026-11-28T12:20:41Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 6
 - [$10 & Under](https://kameronmarlowe.merchmadeeasy.com/collections/20-26)
-  Updated: 2026-11-27T12:18:50Z
-  Total Products: 4
+  Updated: 2026-12-04T21:10:29Z
+  Total Products: 5
 - [2026 Tour Merch](https://kameronmarlowe.merchmadeeasy.com/collections/2026-tour-merch)
-  Updated: 2026-11-28T12:20:41Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 10
 - [$20](https://kameronmarlowe.merchmadeeasy.com/collections/10-under-copy)
-  Updated: 2026-11-19T15:01:23Z
-  Total Products: 0
+  Updated: 2026-12-01T16:01:02Z
+  Total Products: 3
 - [$30](https://kameronmarlowe.merchmadeeasy.com/collections/20-copy)
-  Updated: 2026-11-28T12:20:41Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 14
 - [$40 & Above](https://kameronmarlowe.merchmadeeasy.com/collections/30-copy)
-  Updated: 2026-11-28T12:20:41Z
-  Total Products: 13
+  Updated: 2026-12-05T12:25:37Z
+  Total Products: 27
 - [Mystery Bag](https://kameronmarlowe.merchmadeeasy.com/collections/birthday-drop)
-  Updated: 2026-11-19T15:29:19Z
+  Updated: 2026-12-01T16:00:21Z
   Total Products: 1
 - [Kameron Marlowe x Kannapolis Cannon Ballers](https://kameronmarlowe.merchmadeeasy.com/collections/kameron-marlowe-x-kannapolis-cannon-ballers)
-  Updated: 2026-11-19T15:00:39Z
+  Updated: 2026-12-01T16:00:26Z
   Total Products: 4
 - [Kameron Marlowe](https://kameronmarlowe.merchmadeeasy.com/collections/kameron-marlowe)
-  Updated: 2026-11-28T12:20:41Z
+  Updated: 2026-12-05T12:25:37Z
   Total Products: 6
 
 ## Store Pages
