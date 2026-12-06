@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-09-14T20:53:46Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-29T00:59:43.816Z
+- Updated At: 2026-12-06T01:08:36.919Z
 
 ## Products
 
@@ -60,7 +60,7 @@
     Availability: Available
     Price: $80.00 USD
 - [Elizabeth Nichols Kiss and Tour Tee 100% Cotton](https://elizabethnichols.merchmadeeasy.com/products/kiss-and-tour-tee): Kiss and Tour Tee in white with front print and back print. 100% Cotton
-  Updated: 2026-11-25T15:52:31Z
+  Updated: 2026-11-30T20:45:06Z
   Vendor: Elizabeth Nichols
   Product Type: Apparel
   Availability: Available
@@ -72,7 +72,7 @@
     Availability: Available
     Price: $40.00 USD
   - [L](https://elizabethnichols.merchmadeeasy.com/products/kiss-and-tour-tee?variant=48369213440236)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [XL](https://elizabethnichols.merchmadeeasy.com/products/kiss-and-tour-tee?variant=48369213473004)
     Availability: Available
@@ -84,10 +84,10 @@
 ## Collections
 
 - [Home page](https://elizabethnichols.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-26T12:28:51Z
+  Updated: 2026-12-01T12:37:59Z
   Total Products: 4
 - [Apparel](https://elizabethnichols.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-26T12:28:51Z
+  Updated: 2026-12-01T12:37:59Z
   Total Products: 3
 - [Accessories](https://elizabethnichols.merchmadeeasy.com/collections/accessories)
   Updated: 2026-11-14T12:25:48Z
@@ -99,7 +99,7 @@
   Updated: 2026-09-28T18:28:59Z
   Total Products: 0
 - [All](https://elizabethnichols.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-26T12:28:51Z
+  Updated: 2026-12-01T12:37:59Z
   Total Products: 4
 
 ## Store Pages
