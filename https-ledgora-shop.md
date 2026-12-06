@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-18T11:46:25Z
 - Contact Email: kinggracepaul28091994@gmail.com
-- Updated At: 2026-11-28T16:32:22.810Z
+- Updated At: 2026-12-06T01:29:39.690Z
 
 ## Products
 
@@ -2885,37 +2885,7 @@
   - [4](https://ledgora.shop/products/16-inch-floating-shelves-metal-brackets-rustic-wood?variant=63710678286476)
     Availability: Available
     Price: $30.99 USD
-- [3 Tier Cube Storage Organizer - Open Storage | Ledgora](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood): Shop the Ledgora 3 Tier Bookcase with 7 Cube Storage Wood, a cube storage organizer for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:31Z
-  Vendor: Ledgora
-  Product Type: Cube Storage Organizers
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/7b312b8b-b2aa-4c13-9b0c-80934d457c68.40ba66b54533ae7711beaba2eec3296c.jpg?v=1794127887
-  - [Black / 6 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678483084)
-    Availability: Available
-    Price: $46.99 USD
-  - [Black / 8 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678515852)
-    Availability: Available
-    Price: $37.99 USD
-  - [Black / 9 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678548620)
-    Availability: Available
-    Price: $37.99 USD
-  - [Brown / 7 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678581388)
-    Availability: Available
-    Price: $47.99 USD
-  - [White / 6 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678614156)
-    Availability: Available
-    Price: $30.99 USD
-  - [White / 8 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678646924)
-    Availability: Available
-    Price: $36.99 USD
-  - [White / 9 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678679692)
-    Availability: Available
-    Price: $37.99 USD
-  - [Wood / 7 Cubes](https://ledgora.shop/products/3-tier-bookcase-with-7-cube-storage-wood?variant=63710678712460)
-    Availability: Available
-    Price: $47.99 USD
-[List Continued](https://ledgora.shop/a/llms-agent/llms.txt?shop=3jvgnm-a7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDg5MTk4MjQ3MTMwOCwibGFzdF92YWx1ZSI6IjEwODkxOTgyNDcxMzA4In0%3D)
+[List Continued](https://ledgora.shop/a/llms-agent/llms.txt?shop=3jvgnm-a7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDg5MTk4MjQwNTc3MiwibGFzdF92YWx1ZSI6IjEwODkxOTgyNDA1NzcyIn0%3D)
 
 ## Collections
 
@@ -3006,6 +2976,15 @@
     Author: Ledgora
   - [Maximize Your Space with Ledgora's 53 Inch Narrow 5 Tier Bookshelf: The Modern Bookshelf Solution with Wall Mounted and Heavy Duty Floating Shelves for Efficient Home Storage](https://ledgora.shop/blogs/news/maximize-your-space-with-ledgoras-53-inch-narrow-5-tier-bookshelf-the-modern-bookshelf-solution-with-wall-mounted-and-heavy-duty-floating-shelves-for-efficient-home-storage): Maximize Your Space with Ledgora's 53 Inch Narrow 5 Tier Bookshelf: The Modern Bookshelf Solution with Wall Mounted and Heavy Duty Floating Shelves for Efficient Home Storage
     Updated: 2026-11-25T11:05:04Z
+    Author: Ledgora
+  - [Unlock Home Storage Solutions with Ledgora 12 Cube Organizer and Charging Station Featuring Rustic Wood Floating Shelves and Modern Bookshelves](https://ledgora.shop/blogs/news/unlock-home-storage-solutions-with-ledgora-12-cube-organizer-and-charging-station-featuring-rustic-wood-floating-shelves-and-modern-bookshelves): Unlock Home Storage Solutions with Ledgora 12 Cube Organizer and Charging Station Featuring Rustic Wood Floating Shelves and Modern Bookshelves
+    Updated: 2026-11-30T11:04:50Z
+    Author: Ledgora
+  - [Top 7 Reasons Ledgora's 71 Inch L Shaped Corner Bookshelf is the Perfect Wooden Bookcase Solution for Small Spaces with Modern Living Room Wall Storage and Display Bookshelf Features](https://ledgora.shop/blogs/news/top-7-reasons-ledgoras-71-inch-l-shaped-corner-bookshelf-is-the-perfect-wooden-bookcase-solution-for-small-spaces-with-modern-living-room-wall-storage-and-display-bookshelf-features): Top 7 Reasons Ledgora's 71 Inch L Shaped Corner Bookshelf is the Perfect Wooden Bookcase Solution for Small Spaces with Modern Living Room Wall Storage and Display Bookshelf Features
+    Updated: 2026-12-01T11:03:57Z
+    Author: Ledgora
+  - [The Ledgora 7 Layer Open Shelf Bookcase: Unleashing Creative Home Storage Solutions with Modern Bookshelves and Rustic Wood Floating Shelf Options](https://ledgora.shop/blogs/news/the-ledgora-7-layer-open-shelf-bookcase-unleashing-creative-home-storage-solutions-with-modern-bookshelves-and-rustic-wood-floating-shelf-options): The Ledgora 7 Layer Open Shelf Bookcase: Unleashing Creative Home Storage Solutions with Modern Bookshelves and Rustic Wood Floating Shelf Options
+    Updated: 2026-12-02T11:05:09Z
     Author: Ledgora
 
 ## Store Pages
