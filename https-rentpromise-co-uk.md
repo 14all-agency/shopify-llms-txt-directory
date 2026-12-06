@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-10-06T14:11:41Z
 - Contact Email: enquiries@rentpromise.co.uk
-- Updated At: 2026-11-29T00:59:24.802Z
+- Updated At: 2026-12-06T00:59:56.365Z
 
 ## Collections
 
@@ -319,6 +319,18 @@
     Updated: 2026-11-27T09:04:39Z
     Author: RentPromise Team
     Tags:  rent for landlords,  rent scheme,  rent schemes,  rent social housing investmen,  rent uk, hands-off property management for landlo, housing, housing association lease , housing association leasing options, no void social housing , property, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living , supported living   r, supported living services
+  - [How  Rent Social Housing  Reduces UK Landlord Stress](https://rentpromise.co.uk/blogs/news/how--rent-social-housing--reduces-uk-landlord-stress): How  Rent Social Housing  Reduces UK Landlord Stress
+    Updated: 2026-11-30T09:08:04Z
+    Author: RentPromise Team
+    Tags:  rent,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off property management, housing, housing association lease , , no void social housing , property management, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living , supported living   r, supported living property
+  - [Practical Steps to a No Void Supported Living  UK](https://rentpromise.co.uk/blogs/news/practical-steps-to-a-no-void-supported-living--uk): Practical Steps to a No Void Supported Living  UK
+    Updated: 2026-12-02T09:05:23Z
+    Author: RentPromise Team
+    Tags: ,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, housing, housing association lease , no void social housing , property management, rent, social housing  uk, social housing  with guarantee, social housing lease , social housing leasing, specialist supported housing , supported living, supported living , supported living   r, uk landlord solutions
+  - [Understanding Housing Association Leases for Secure  Returns](https://rentpromise.co.uk/blogs/news/understanding-housing-association-leases-for-secure--returns): Understanding Housing Association Leases for Secure  Returns
+    Updated: 2026-12-04T09:05:37Z
+    Author: RentPromise Team
+    Tags:  rent,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off property management, housing, housing association lease , housing association leases, no void social housing , property, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living, supported living , supported living   r
 
 ## Store Pages
 
@@ -410,7 +422,7 @@
 ## Policies
 
 - [Privacy Policy](https://rentpromise.co.uk/policies/privacy-policy)
-  Updated: 2026-11-02T08:35:16Z
+  Updated: 2026-12-03T17:41:09Z
 - [Terms of Service](https://rentpromise.co.uk/policies/terms-of-service)
   Updated: 2026-03-31T15:40:01Z
 - [Contact Information](https://rentpromise.co.uk/policies/contact-information)
