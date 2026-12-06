@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-02-12T12:33:32Z
 - Contact Email: info@minoki.de
-- Updated At: 2026-11-28T00:38:45.418Z
+- Updated At: 2026-12-06T00:37:45.470Z
 
 ## Products
 
@@ -1796,10 +1796,10 @@
 ## Collections
 
 - [Startseite](https://minoki.de/collections/frontpage): Liebevolle Kinderzimmer Poster und Babyzimmer Bilder mit sanften Tiermotiven. Entdecke Waldtiere, Safari Tiere und Bauernhof Poster in A4 bis A1 – modern, ruhig und kindgerecht.
-  Updated: 2026-11-25T12:38:11Z
+  Updated: 2026-11-28T12:39:18Z
   Total Products: 100
 - [Tiere](https://minoki.de/collections/tiere): Tierposter fürs Kinderzimmer: Waldtiere, Safari- und Bauernhoftiere in sanften Farben. Einzeln oder als Set, A4 bis A1. Findet euer Lieblingstier!
-  Updated: 2026-11-25T12:38:11Z
+  Updated: 2026-11-28T12:39:18Z
   Total Products: 63
 - [Sommer](https://minoki.de/collections/sommer): Sommer-Poster fürs Kinderzimmer: lachende Sonne und Bär mit Biene im Gänseblümchen-Ballon. Sanftes Aquarell in warmen Farben, einzeln in A4 bis A1.
   Updated: 2026-11-11T12:31:28Z
@@ -1811,7 +1811,7 @@
   Updated: 2026-11-25T12:38:11Z
   Total Products: 38
 - [Safari Poster für das Kinderzimmer](https://minoki.de/collections/safari-kinderzimmer-poster): Safari fürs Kinderzimmer: Poster mit Elefant, Giraffe, Löwe und Zebra in sanftem Aquarell. Einzeln oder als Set in vier DIN-Größen ab 16,90 €.
-  Updated: 2026-11-25T12:38:11Z
+  Updated: 2026-11-28T12:39:18Z
   Total Products: 13
 - [Bauernhof Poster für das Kinderzimmer](https://minoki.de/collections/bauernhof-kinderzimmer-poster): Bauernhof Poster fürs Kinderzimmer: Kuh, Schaf, Ziege, Ente & weitere Tiere in sanften Farben. Einzeln oder als Set, in A4 bis A1 erhältlich.
   Updated: 2026-11-25T12:38:11Z
@@ -1829,7 +1829,7 @@
   Updated: 2026-11-09T11:02:53Z
   Total Products: 1
 - [Neu im Shop](https://minoki.de/collections/neu-im-shop): Frisch illustriert: unsere neuesten Kinderzimmer Poster, immer automatisch nach Erscheinungsdatum sortiert.
-  Updated: 2026-11-25T12:38:11Z
+  Updated: 2026-11-28T12:39:18Z
   Total Products: 100
 - [Babyzimmer Poster & Bilder](https://minoki.de/collections/babyzimmer-poster): Babyzimmer Poster und Bilder in ruhigen Naturtönen: Waldtiere, Safari, Meer und Mondmotive im Aquarellstil. Als Einzelposter oder Set, A4 bis A1.
   Updated: 2026-11-23T15:40:10Z
@@ -1853,7 +1853,7 @@
 ## Policies
 
 - [Privacy Policy](https://minoki.de/policies/privacy-policy)
-  Updated: 2026-11-26T01:56:43Z
+  Updated: 2026-12-03T09:06:40Z
 - [Refund Policy](https://minoki.de/policies/refund-policy)
   Updated: 2026-03-24T08:27:20Z
 - [Terms of Service](https://minoki.de/policies/terms-of-service)
