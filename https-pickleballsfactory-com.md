@@ -6,7 +6,7 @@
 - Timezone: Asia/Shanghai
 - Created At: 2020-03-04T07:46:09Z
 - Contact Email: pickleballsfactory@gmail.com
-- Updated At: 2026-11-28T02:01:42.088Z
+- Updated At: 2026-12-06T00:19:18.686Z
 
 ## Products
 
@@ -2218,7 +2218,7 @@ gx6 pickleball paddle,head radical pickleball paddle,margaritaville pickleball p
   Updated: 2026-06-08T09:15:54Z
   Total Products: 185
 - [New Arrival](https://pickleballsfactory.com/collections/pickleball-paddles-new-arrival): Pickleballsfactory have some patent of newest technology include: TUP FR5 edgegards fits paddle quite well and not fall of during long time using to prolong the life time of pickleball paddles. Every new arrival pickleball paddles are use TUP FR5 edge gards.
-  Updated: 2026-11-06T02:53:10Z
+  Updated: 2026-12-03T09:16:23Z
   Total Products: 277
 - [Pickleball Paddles Set](https://pickleballsfactory.com/collections/pickleball-paddles-set): Pickleballsfactory paddle is a middle-weight pickleball paddle that features cutting edge construction, which enhances and transforms your game. It has NeuCore Technology, a 25% thicker large-cell core that provides a quieter, more responsive feel. It has a signature honeycomb cushion grip. It also has predictable power and high-intensity control. The handle is ergonomic and helps the player hit with more confidence.
   Updated: 2026-06-08T09:15:54Z
@@ -2294,7 +2294,7 @@ gx6 pickleball paddle,head radical pickleball paddle,margaritaville pickleball p
   Updated: 2026-04-13T08:06:21Z
   Total Products: 4
 - [PRO V](https://pickleballsfactory.com/collections/gen-5-pro-v-pickleball-paddle)
-  Updated: 2026-06-29T02:20:01Z
+  Updated: 2026-12-03T09:16:23Z
   Total Products: 8
 - [TitanGrain](https://pickleballsfactory.com/collections/titangrain)
   Updated: 2026-11-06T02:53:10Z
