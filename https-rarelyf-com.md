@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-06-09T11:03:01Z
 - Contact Email: rarelyfllc@gmail.com
-- Updated At: 2026-11-29T01:04:44.343Z
+- Updated At: 2026-12-06T01:28:28.926Z
 
 ## About RareLyf 
 
@@ -42,14 +42,14 @@
 ## Products
 
 - [RareLyf Calm](https://rarelyf.com/products/calm): RareLyf Calm supports stress, sleep, mood, restoration, and the absorption layer that decides whether any of it reaches you. No melatonin. No proprietary blends. No morning fog. Just 15 ingredients with every dose printed on the label. ✔ Quiet the mind instead of sedating the body✔ Wake up clear, not heavy✔ Five layers covered, not one✔ Know exactly what you're taking, down to the milligram Cover one layer and the other four still decide how the night goes.
-  Updated: 2026-11-24T16:59:55Z
+  Updated: 2026-12-05T19:50:47Z
   Vendor: RareLyf
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyf_Calm_Hero_-_Ayurvedic_positioning.jpg?v=1793436340
+  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyfCalmHero-calmer-days.png?v=1796499804
   Price: $59.99 USD
 - [90 Days Restoration Scratchcard](https://rarelyf.com/products/90-days-restoration-scratchcard)
-  Updated: 2026-10-22T12:17:34Z
+  Updated: 2026-12-01T05:55:59Z
   Vendor: RareLyf
   Product Type: 
   Availability: Available
@@ -61,6 +61,34 @@
 - [Home page](https://rarelyf.com/collections/frontpage)
   Updated: 2026-10-25T06:11:48Z
   Total Products: 0
+
+## Blogs
+
+- [The Journal](https://rarelyf.com/blogs/journal)
+  - [Why you wake at 3am, and what's going on in your body](https://rarelyf.com/blogs/journal/why-you-wake-at-3am): <p>Waking at 3am has a clear cause in your body's daily cortisol rhythm. Here's what's happening, and the simple changes that help you sleep through it.</p>
+    Updated: 2026-12-05T20:38:46Z
+    Author: RareLyf Research Team
+    Tags: art-3am, Sleep
+  - [Tired but wired: why you're exhausted and still can't switch off](https://rarelyf.com/blogs/journal/tired-but-wired): <p>Exhausted all day, wide awake at 10pm? Here's why your body can feel tired and wired at the same time, and how to help it switch off.</p>
+    Updated: 2026-12-05T20:39:18Z
+    Author: RareLyf Research Team
+    Tags: art-wired, Stress
+  - [Ashwagandha, saffron, magnesium: what the research actually says](https://rarelyf.com/blogs/journal/ashwagandha-saffron-magnesium-what-the-research-says): <p>What the clinical trials found for three of the most popular stress and sleep ingredients, on whom and at what amounts, including where the evidence is thin.</p>
+    Updated: 2026-12-05T20:39:50Z
+    Author: RareLyf Research Team
+    Tags: art-herbs, Research
+  - [Why melatonin stops working for some people](https://rarelyf.com/blogs/journal/why-melatonin-stops-working): <p>Melatonin is a timing signal, not an off switch. Here's what the research shows, why it can seem to fade, and what to try next.</p>
+    Updated: 2026-12-05T20:40:16Z
+    Author: RareLyf Research Team
+    Tags: art-melatonin, Sleep
+  - [Why one fix rarely holds: the stress and sleep loop](https://rarelyf.com/blogs/journal/why-one-fix-rarely-holds): <p>Stress, sleep and mood feed each other. Here's why one change often fades after a week or two, and how to turn the loop in your favor.</p>
+    Updated: 2026-12-05T20:40:44Z
+    Author: RareLyf Research Team
+    Tags: art-loop, Stress
+  - [An evening wind-down routine that fits around real life](https://rarelyf.com/blogs/journal/evening-wind-down-routine): <p>A four-step evening routine that works around kids, late emails and busy nights. About 20 minutes of effort, spread across your evening.</p>
+    Updated: 2026-12-05T20:41:10Z
+    Author: RareLyf Research Team
+    Tags: art-routine, Routine
 
 ## Store Pages
 
@@ -84,11 +112,13 @@
   Updated: 2026-09-30T06:15:32Z
 - [The Sleep Fix Quiz](https://rarelyf.com/pages/sleep-quiz): #sfq {--cream: #FAFAF5; --cream-dark: #F2F0EA; --ink: #111111; --grey: #6B6B6B; --line: #E4E0D6; --gold: #B8960A; --gold-light: #D4AE2E; --violet: ...
   Updated: 2026-10-26T10:16:14Z
+- [Lab Reports](https://rarelyf.com/pages/lab-reports)
+  Updated: 2026-12-05T09:31:08Z
 
 ## Policies
 
 - [Privacy Policy](https://rarelyf.com/policies/privacy-policy)
-  Updated: 2026-10-31T06:05:22Z
+  Updated: 2026-12-05T06:04:37Z
 - [Shipping Policy](https://rarelyf.com/policies/shipping-policy)
   Updated: 2026-07-07T07:32:03Z
 - [Refund Policy](https://rarelyf.com/policies/refund-policy)
