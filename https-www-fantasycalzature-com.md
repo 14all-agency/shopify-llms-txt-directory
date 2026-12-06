@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2023-12-01T15:50:56Z
 - Contact Email: servizioclienti@fantasycalzature.com
-- Updated At: 2026-11-29T00:29:19.352Z
+- Updated At: 2026-12-06T00:36:36.796Z
 
 ## Products
 
@@ -309,7 +309,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/JsmKAyqXu4u0w4xvimg_2D_0001.jpg?v=1725525473
     Price: 215,00 € EUR
 - [1028401 Sandalo BIRKENSTOCK](https://www.fantasycalzature.com/products/1028401-sandalo-birkenstock): Sandalo Arizona SFB in pelle Oiled con plantare originale BIRKENSTOCK anatomicoTomaia: pelle nabuk oliataSottopiede: pelle scamosciataSuola: EVADettagli: due cinturini con fibbie ad ardiglione in metallo regolabili individualmentefondo gomma
-  Updated: 2026-10-10T15:30:20Z
+  Updated: 2026-12-03T23:41:04Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -415,7 +415,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/t13qP3xDTgAxnNDYimg_2D_0001_435e31b7-0ded-4360-98c8-65d943e22c19.jpg?v=1744874440
     Price: 80,00 € EUR
 - [Sandalo BIRKENSTOCK 1019016 - Comfort e Stile](https://www.fantasycalzature.com/products/1019016-sandalo-birkenstock): Scopri il sandalo Arizona BS in pelle con plantare anatomico. Design pratico e regolabile, ideale per il comfort quotidiano.
-  Updated: 2026-10-10T15:30:11Z
+  Updated: 2026-12-03T23:41:06Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -1107,7 +1107,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ZH8VL8va7ylkqStJimg_2D_0001.jpg?v=1760113177
     Price: 168,00 € EUR
 - [Stivale Premium Timberland Waterproof 6"](https://www.fantasycalzature.com/products/tb110061-boot-timberland): Scopri il nostro stivale premium Timberland da 6" waterproof, perfetto per comfort e grip in ogni condizione. Acquista ora!
-  Updated: 2026-11-26T04:12:07Z
+  Updated: 2026-11-30T20:08:48Z
   Vendor: TIMBERLAND
   Product Type: Scarpe
   Availability: Available
@@ -1121,15 +1121,15 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
     Price: 230,00 € EUR
   - [Giallo / 43](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757475934473)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
     Price: 230,00 € EUR
   - [Giallo / 42](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757475967241)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
     Price: 230,00 € EUR
   - [Giallo / 41](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757476000009)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
     Price: 230,00 € EUR
 - [BYPS60A155 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps60a155-portafoglio-by-byblos): Portafoglio Pisa in ecopellechiusura con cernieradimensioni 20x10x2 cm Scopri il Portafoglio Pisa, il compagno perfetto per chi non vuole rinunciare a stile e praticità! Realizzato in ecopelle sostenibile, questo wallet compatto è dotato di una comoda chiusura con cerniera che mantiene al sicuro i tuoi essenziali. Con le sue dimensioni smart di 20x10x2 cm, si infilza senza sforzo in tasca, borsa o zaino. Che tu stia correndo per la città o preparandoti per un'avventura, questo portafoglio è il tuo alleato fedele per organizzare carte, monete e documenti con un tocco di eleganza consapevole.
@@ -2453,54 +2453,24 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/XF9TZjrcM20Ap7aN4744_001.jpg?v=1776186542
     Price: 160,00 € EUR
-- [sandali estivi eleganti GU358 Sandalo GOLD&GOLD](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold): Scopri i sandali estivi eleganti GU358, con cinturino alla caviglia e zeppa alta. Comfort e stile per le tue giornate estive!
-  Updated: 2026-11-23T04:17:31Z
-  Vendor: GOLD&GOLD
-  Product Type: Scarpe
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
-  - [Beige / 41](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663948041)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
-    Price: 29,00 € EUR
-  - [Beige / 40](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663980809)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
-    Price: 29,00 € EUR
-  - [Beige / 39](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991664013577)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
-    Price: 29,00 € EUR
-  - [Beige / 38](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663849737)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
-    Price: 29,00 € EUR
-  - [Beige / 37](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663882505)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
-    Price: 29,00 € EUR
-  - [Beige / 36](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663915273)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
-    Price: 29,00 € EUR
-[List Continued](https://www.fantasycalzature.com/a/llms-agent/llms.txt?shop=468faf-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU0ODYwNTYyODY4MSwibGFzdF92YWx1ZSI6IjE1NTQ4NjA1NjI4NjgxIn0%3D)
+[List Continued](https://www.fantasycalzature.com/a/llms-agent/llms.txt?shop=468faf-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU0ODYwNTU5NTkxMywibGFzdF92YWx1ZSI6IjE1NTQ4NjA1NTk1OTEzIn0%3D)
 
 ## Collections
 
 - [UOMO](https://www.fantasycalzature.com/collections/uomo): Scopri la nostra collezione moda uomo eleganza, dove il design si unisce a stile e raffinatezza per un look impeccabile.
-  Updated: 2026-11-28T12:27:47Z
-  Total Products: 114
+  Updated: 2026-12-04T18:50:08Z
+  Total Products: 113
 - [DONNA](https://www.fantasycalzature.com/collections/donna): Scopri la moda esclusiva collezione donna, per un look elegante e distintivo. Rinnova il tuo guardaroba con i nostri pezzi unici.
-  Updated: 2026-11-26T12:19:41Z
-  Total Products: 423
+  Updated: 2026-12-04T18:52:25Z
+  Total Products: 422
 - [UNISEX](https://www.fantasycalzature.com/collections/unisex): Scopri la nostra collezione di moda unisex elegante. Abbigliamento sofisticato e alla moda per tutti. Rinnova il tuo guardaroba oggi!
-  Updated: 2026-11-21T19:07:45Z
+  Updated: 2026-12-04T18:52:22Z
   Total Products: 24
 - [Cura della scarpa](https://www.fantasycalzature.com/collections/cura-della-scarpa): Scopri i migliori prodotti per la cura delle scarpe, dai creme ai trattamenti specifici per ogni tipo di materiale. Mantieni le tue scarpe sempre al top!
   Updated: 2026-11-13T18:10:14Z
   Total Products: 0
 - [Smart Products Filter Index - Do not delete](https://www.fantasycalzature.com/collections/globofilter-best--products-index): Scopri prodotti intelligenti innovativi, progettati per migliorare la tua vita con tecnologia all'avanguardia e design funzionale.
-  Updated: 2026-11-28T12:27:47Z
+  Updated: 2026-12-04T18:52:25Z
   Total Products: 560
 - [OUTLET](https://www.fantasycalzature.com/collections/outlet): Scopri il nostro Outlet Scontato Moda Elettronica. Offerte esclusive ti aspettano, non perdere questa occasione!
   Updated: 2026-11-13T18:10:14Z
@@ -2509,82 +2479,82 @@
   Updated: 2026-11-13T18:10:14Z
   Total Products: 7
 - [Scarpe Donna](https://www.fantasycalzature.com/collections/scarpe-donna): Scopri la nostra selezione di scarpe donna eleganti 2024. Modelli esclusivi per ogni occasione, con comfort e stile garantiti!
-  Updated: 2026-11-26T12:19:41Z
-  Total Products: 217
+  Updated: 2026-12-04T18:52:25Z
+  Total Products: 216
 - [Sneakers Donna](https://www.fantasycalzature.com/collections/sneakers-donna): Scopri le sneakers donna esclusive per il tuo stile unico. Comfort e tendenze in una collezione dedicata a te.
-  Updated: 2026-11-21T19:15:24Z
-  Total Products: 46
+  Updated: 2026-12-04T18:50:00Z
+  Total Products: 45
 - [Boot Donna](https://www.fantasycalzature.com/collections/boot-donna): Esplora la nostra collezione di stivali eleganti da donna per un look raffinato e alla moda. Scegli il tuo paio ideale e brinda al tuo stile!
-  Updated: 2026-11-21T19:15:22Z
+  Updated: 2026-12-04T18:52:21Z
   Total Products: 29
 - [Decollette Donna](https://www.fantasycalzature.com/collections/decollette-donna): Scopri le decollette da donna eleganti, perfette per ogni occasione. Scegli il tuo paio ideale e aggiungi un tocco di classe al tuo guardaroba.
-  Updated: 2026-11-21T19:07:53Z
+  Updated: 2026-12-04T18:49:39Z
   Total Products: 9
 - [Derby Donna](https://www.fantasycalzature.com/collections/derby-donna): Scopri la collezione di scarpe eleganti Derby donna per un look sofisticato e confortevole. Trova il paio perfetto per ogni occasione!
-  Updated: 2026-11-21T19:14:23Z
+  Updated: 2026-12-04T18:48:28Z
   Total Products: 3
 - [Tronchetto Donna](https://www.fantasycalzature.com/collections/tronchetto-donna): Esplora la nostra collezione di tronchetti donna eleganti, dove l'eleganza incontra il comfort. Trova il tuo stile perfetto per ogni occasione!
-  Updated: 2026-11-21T19:15:05Z
+  Updated: 2026-12-04T18:52:25Z
   Total Products: 21
 - [Slip on Donna](https://www.fantasycalzature.com/collections/slip-on-donna): Scopri le migliori slip on comode per donna, unite a moda e comfort per ogni occasione.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Beatles Donna](https://www.fantasycalzature.com/collections/beatles-donna): Scopri la nostra moda vintage Beatles donna, un mix di stile e icone per ogni fan. Acquista la tua parte della storia oggi stesso!
-  Updated: 2026-11-21T19:14:46Z
+  Updated: 2026-12-04T18:49:33Z
   Total Products: 15
 - [Accollato Donna](https://www.fantasycalzature.com/collections/accollato-donna): Scopri la nostra collezione di abiti eleganti accollato donna, progettati per offrirti stile e comfort in ogni occasione.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Stivale Donna](https://www.fantasycalzature.com/collections/stivale-donna): Scopri la nostra collezione di stivali donna eleganti, perfetti per ogni occasione. Stile unico e comfort senza compromessi. Acquista ora!
-  Updated: 2026-11-26T12:19:41Z
+  Updated: 2026-12-04T18:52:22Z
   Total Products: 27
 - [Mocassino Donna](https://www.fantasycalzature.com/collections/mocassino-donna): Scopri la nostra selezione di mocassini donna eleganti. Comfort e stile si uniscono per ogni occasione. Esplora ora la collezione!
-  Updated: 2026-11-21T19:15:04Z
+  Updated: 2026-12-04T18:52:24Z
   Total Products: 20
 - [Sandalo Donna](https://www.fantasycalzature.com/collections/sandalo-donna): Esplora i nostri sandali donna estivi per un look fresco e alla moda. Comfort e stile in ogni passo, perfetti per la tua estate.
-  Updated: 2026-11-13T18:10:15Z
+  Updated: 2026-12-04T18:48:13Z
   Total Products: 36
 - [Pantofole Donna](https://www.fantasycalzature.com/collections/pantofole-donna): Scopri le nostre pantofole donna comode, ideali per il tuo relax quotidiano. Comfort e stile uniti in un'unica collezione.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 2
 - [Borsa Donna](https://www.fantasycalzature.com/collections/borsa-donna): Esplora la nostra selezione di borse donna eleganti, perfette per ogni occasione. Scegli il tuo stile e distinguiti con un tocco di classe.
-  Updated: 2026-11-23T12:18:47Z
+  Updated: 2026-12-04T18:50:11Z
   Total Products: 168
 - [Borsa a Mano Donna](https://www.fantasycalzature.com/collections/borsa-a-mano-donna): Esplora le borse a mano da donna eleganti, uniche e raffinate per ogni occasione. Dai un tocco di classe al tuo outfit con i nostri modelli esclusivi.
-  Updated: 2026-11-21T19:15:14Z
+  Updated: 2026-12-04T18:50:09Z
   Total Products: 27
 - [Shopper Donna](https://www.fantasycalzature.com/collections/shopper-donna): Esplora la nostra collezione di shopper donna eleganti. Eleganza e praticità per ogni occasione. Trova il tuo stile unico!
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Shopping Donna](https://www.fantasycalzature.com/collections/shopping-donna): Scopri la selezione di shopping moda donna: outfit trendy e accessori per esprimere il tuo stile personale.
-  Updated: 2026-11-21T19:15:23Z
+  Updated: 2026-12-04T18:50:11Z
   Total Products: 23
 - [Borsa a Spalla Donna](https://www.fantasycalzature.com/collections/borsa-a-spalla-donna): Esplora la nostra selezione di borse a spalla donna eleganti, perfette per ogni occasione. Scegli il tuo modello ideale e completa il tuo look.
-  Updated: 2026-11-23T12:18:47Z
+  Updated: 2026-12-04T18:49:19Z
   Total Products: 55
 - [Zaino Donna](https://www.fantasycalzature.com/collections/zaino-donna): Scopri la nostra selezione di zaini donna eleganti, perfetti per ogni occasione. Trova il design che esprime il tuo stile unico.
-  Updated: 2026-11-21T19:15:28Z
+  Updated: 2026-12-04T18:50:10Z
   Total Products: 16
 - [Tracollina Donna](https://www.fantasycalzature.com/collections/tracollina-donna): Esplora le tracolle donna eleganti per ogni occorrenza. Aggiungi un tocco di classe al tuo outfit con le nostre ultime creazioni.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Borsa a Tracolla Donna](https://www.fantasycalzature.com/collections/borsa-a-tracolla-donna): Scopri la collezione di borse a tracolla donna eleganti per aggiungere un tocco di classe al tuo look quotidiano.
-  Updated: 2026-11-21T19:15:14Z
+  Updated: 2026-12-04T18:49:20Z
   Total Products: 26
 - [Pochette Donna](https://www.fantasycalzature.com/collections/pochette-donna): Esplora la nostra esclusiva collezione di pochette da donna eleganti. Trova il tuo accessorio perfetto e aggiungi un tocco di classe al tuo outfit!
-  Updated: 2026-11-21T19:15:06Z
+  Updated: 2026-12-04T18:49:21Z
   Total Products: 14
 - [Secchiello Donna](https://www.fantasycalzature.com/collections/secchiello-donna): Scopri la nostra selezione esclusiva di secchielli donna eleganti. Qualità e design unici per ogni occasione.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Accessori Donna](https://www.fantasycalzature.com/collections/accessori-donna): Esplora la nostra selezione di accessori donna eleganti per ogni occasione. Trova il pezzo perfetto per arricchire il tuo stile.
-  Updated: 2026-11-21T19:15:21Z
+  Updated: 2026-12-04T18:49:27Z
   Total Products: 38
 - [Cintura Donna](https://www.fantasycalzature.com/collections/cintura-donna): Scopri la nostra collezione di cinture moda donna eleganti. Scegli il design perfetto per elevare il tuo stile e completare il tuo outfit.
   Updated: 2026-11-13T18:10:15Z
   Total Products: 0
 - [Portafoglio Donna](https://www.fantasycalzature.com/collections/portafoglio-donna): Esplora la nostra collezione di portafogli donna eleganti, perfetti per ogni occasione. Design raffinato per il tuo stile quotidiano.
-  Updated: 2026-11-21T19:15:21Z
+  Updated: 2026-12-04T18:49:27Z
   Total Products: 37
 - [Cappelli Donna](https://www.fantasycalzature.com/collections/cappelli-donna): Scopri la nostra selezione di cappelli da donna eleganti, perfetti per ogni occasione. Aggiungi classe al tuo outfit con i nostri ultimi modelli.
   Updated: 2026-11-13T18:10:16Z
@@ -2599,16 +2569,16 @@
   Updated: 2026-10-19T08:01:46Z
   Total Products: 0
 - [Scarpe Uomo](https://www.fantasycalzature.com/collections/scarpe-uomo): Scopri le migliori scarpe eleganti e casual uomo per ogni occasione. Stile e comfort ti aspettano nella nostra esclusiva collezione.
-  Updated: 2026-11-28T12:27:47Z
-  Total Products: 68
+  Updated: 2026-12-04T18:49:45Z
+  Total Products: 67
 - [Sneakers Uomo](https://www.fantasycalzature.com/collections/sneakers-uomo): Scopri le Sneakers Uomo Comfort, perfette per ogni occasione. Combina stile e praticità in un'unica collezione!
-  Updated: 2026-11-28T12:27:47Z
-  Total Products: 36
+  Updated: 2026-12-04T18:49:43Z
+  Total Products: 35
 - [Beatles Uomo](https://www.fantasycalzature.com/collections/beatles-uomo): Esplora la moda vintage uomo Beatles, una collezione unica che unisce stile e qualità per veri appassionati di fashion.
-  Updated: 2026-11-21T19:07:07Z
+  Updated: 2026-12-04T18:48:56Z
   Total Products: 6
 - [Derby Uomo](https://www.fantasycalzature.com/collections/derby-uomo): Scopri le nostre Scarpe Derby Uomo Eleganti, perfette per ogni occasione. Stile impeccabile e comfort senza pari per il tuo guardaroba.
-  Updated: 2026-11-21T19:06:19Z
+  Updated: 2026-12-04T18:48:12Z
   Total Products: 1
 - [Accollato Uomo](https://www.fantasycalzature.com/collections/accollato-uomo): Esplora la nostra elegant men's accollato collection per un look raffinato e moderno. Scopri i must-have per ogni uomo attento allo stile.
   Updated: 2026-11-13T18:10:16Z
@@ -2617,49 +2587,49 @@
   Updated: 2026-11-13T18:10:16Z
   Total Products: 1
 - [Polacchino Uomo](https://www.fantasycalzature.com/collections/polacchino-uomo): Scopri la collezione di polacchino uomo eleganti e casual. Scarpe versatili per ogni occasione, unite comfort e tendenze di moda.
-  Updated: 2026-11-24T12:18:44Z
+  Updated: 2026-12-04T18:49:45Z
   Total Products: 10
 - [Stivaletto Uomo](https://www.fantasycalzature.com/collections/stivaletto-uomo): Esplora la nostra selezione di stivaletto uomo elegante, dove eleganza e comfort si incontrano. Scegli il tuo paio ideale e acquista subito!
   Updated: 2026-11-13T18:10:16Z
   Total Products: 0
 - [Boot Uomo](https://www.fantasycalzature.com/collections/boot-uomo): Acquista stivali uomo di qualità che uniscono stile e comfort. Scopri la nostra collezione di modelli unici e raffinati.
-  Updated: 2026-11-21T19:06:58Z
+  Updated: 2026-12-04T18:48:49Z
   Total Products: 5
 - [Pedula Uomo](https://www.fantasycalzature.com/collections/pedula-uomo): Esplora le nostre scarpe pedula uomo avventura, perfette per ogni attività outdoor. Comfort e stile per la tua prossima avventura!
   Updated: 2026-10-19T08:01:46Z
   Total Products: 0
 - [Allacciato Uomo](https://www.fantasycalzature.com/collections/allacciato-uomo): Scopri la nostra selezione di scarpe eleganti allacciato uomo, perfette per ogni occasione speciale e per un look sofisticato. Acquista ora!
-  Updated: 2026-11-21T19:14:31Z
+  Updated: 2026-12-04T18:49:07Z
   Total Products: 6
 - [Pantofole Uomo](https://www.fantasycalzature.com/collections/pantofole-uomo): Scopri le pantofole uomo confortevoli nella nostra collezione. Perfette per chi cerca stile e benessere per i propri piedi.
   Updated: 2026-10-19T08:01:43Z
   Total Products: 0
 - [Borsa Uomo](https://www.fantasycalzature.com/collections/borsa-uomo): Esplora la nostra collezione di borse da uomo eleganti. Design unico e materiali pregiati per ogni occasione.
-  Updated: 2026-11-21T19:15:27Z
+  Updated: 2026-12-04T18:50:08Z
   Total Products: 35
 - [Zaino Uomo](https://www.fantasycalzature.com/collections/zaino-uomo): Scopri la nostra selezione di zaini uomo eleganti e pratici, perfetti per ogni stile e necessità. Trova il tuo zaino ideale oggi stesso!
-  Updated: 2026-11-21T19:15:27Z
+  Updated: 2026-12-04T18:50:08Z
   Total Products: 5
 - [Cartella Uomo](https://www.fantasycalzature.com/collections/cartella-uomo): Esplora la nostra gamma di cartelle uomo eleganti, pensate per il professionista moderno che cerca stile e funzionalità.
   Updated: 2026-10-19T08:01:46Z
   Total Products: 0
 - [Borsa a Tracolla Uomo](https://www.fantasycalzature.com/collections/borsa-a-tracolla-uomo): Scopri le borse a tracolla uomo eleganti, perfette per ogni occasione. Trova il tuo accessorio ideale per combinare praticità e stile.
-  Updated: 2026-11-21T19:13:50Z
+  Updated: 2026-12-04T18:46:11Z
   Total Products: 1
 - [Pochette Uomo](https://www.fantasycalzature.com/collections/pochette-uomo): Scopri la nostra collezione di pochette uomo eleganti, ideali per aggiungere un tocco di classe al tuo outfit. Esplora ora le nostre opzioni raffinate!
-  Updated: 2026-11-21T19:13:55Z
+  Updated: 2026-12-04T18:50:08Z
   Total Products: 29
 - [Accessori Uomo](https://www.fantasycalzature.com/collections/accessori-uomo): Scopri la nostra collezione di accessori eleganti per uomo, perfetta per ogni occasione e con un tocco di classe.
-  Updated: 2026-11-21T19:15:19Z
+  Updated: 2026-12-04T18:50:00Z
   Total Products: 11
 - [Porta Carte Uomo](https://www.fantasycalzature.com/collections/porta-carte-uomo): Esplora la nostra selezione di porta carte da uomo eleganti, dove fusione di stile e funzionalità si incontrano per soddisfare ogni tua esigenza.
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Portafoglio Uomo](https://www.fantasycalzature.com/collections/portafoglio-uomo): Scopri il nostro portafoglio uomo elegante. Design raffinato e praticità per un accessorio indispensabile. Scegli il tuo stile oggi!
-  Updated: 2026-11-21T19:15:19Z
+  Updated: 2026-12-04T18:50:00Z
   Total Products: 11
 - [Tracolla Uomo](https://www.fantasycalzature.com/collections/tracolla-uomo): Scopri la nostra collezione di tracolla uomo eleganza funzionalità, perfette per chi cerca stile e praticità in ogni momento della giornata.
-  Updated: 2026-11-21T19:13:50Z
+  Updated: 2026-12-04T18:46:11Z
   Total Products: 1
 - [Sciarpe Uomo](https://www.fantasycalzature.com/collections/sciarpe-uomo): Scopri le sciarpe uomo eleganti della nostra collezione. Tessuti pregiati e design esclusivi per un look impeccabile. Scegli il tuo stile oggi!
   Updated: 2026-11-13T18:10:17Z
@@ -2668,13 +2638,13 @@
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Pochette Uomo](https://www.fantasycalzature.com/collections/pochette-uomo-1): Scopri la nostra collezione di pochette uomo elegante, perfette per aggiungere un tocco di classe e stile al tuo look quotidiano.
-  Updated: 2026-11-21T19:13:55Z
+  Updated: 2026-12-04T18:50:08Z
   Total Products: 29
 - [Cinture Uomo](https://www.fantasycalzature.com/collections/cinture-uomo): Scopri la nostra collezione di cinture uomo moda, perfette per ogni outfit e occasione. Scegli il tuo stile unico oggi!
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Scarpe Unisex](https://www.fantasycalzature.com/collections/scarpe-unisex): Scopri la nostra collezione di scarpe unisex alla moda, perfette per ogni occasione e all'insegna del comfort e dello stile.
-  Updated: 2026-11-21T19:07:45Z
+  Updated: 2026-12-04T18:52:22Z
   Total Products: 24
 - [Borsa Unisex](https://www.fantasycalzature.com/collections/borsa-unisex): Scopri la nostra selezione di borse unisex moda, ideali per ogni occasione e per chi ama il comfort senza rinunciare allo stile.
   Updated: 2026-10-19T08:01:43Z
@@ -2683,16 +2653,16 @@
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [Ultimate Search - Do not delete](https://www.fantasycalzature.com/collections/ultimate-search-do-not-delete): Scopri il nostro best  items app per trovare i prodotti più venduti con Ultimate Search.
-  Updated: 2026-11-28T12:27:47Z
+  Updated: 2026-12-04T18:52:25Z
   Total Products: 560
 - [Valigie e Trolley](https://www.fantasycalzature.com/collections/valigeria): Scopri la nostra collezione di valigie e trolley da viaggio, perfetti per ogni avventura. Scegli il tuo stile e parti con classe!
   Updated: 2026-11-13T18:10:17Z
   Total Products: 0
 - [AI27](https://www.fantasycalzature.com/collections/ai27): Scopri la collezione autunno inverno 2027 di calzature e accessori. Eleganza e comfort per rinnovare il tuo look con stile.
-  Updated: 2026-11-28T12:27:47Z
+  Updated: 2026-12-04T18:52:25Z
   Total Products: 458
 - [BIRKENSTOCK](https://www.fantasycalzature.com/collections/birkenstock): Scopri la nostra collezione di sandali Birkenstock, dove comfort e stile si incontrano per il tuo benessere quotidiano.
-  Updated: 2026-11-17T06:30:49Z
+  Updated: 2026-12-04T18:52:22Z
   Total Products: 42
 
 ## Blogs
@@ -2946,6 +2916,14 @@
     Updated: 2026-11-28T00:04:41Z
     Author: Fantasy
     Tags: calzature, calzature donna, calzature sostenibili ecologiche, calzature uomo, ecologiche, migliori calzature, scarpe, scarpe donna, scarpe eco-friendly per tutti, scarpe uomo
+  - [Trucchi per Ampliar la Longevità delle Tue Scarpe Preferite](https://www.fantasycalzature.com/blogs/calzature/trucchi-per-ampliar-la-longevita-delle-tue-scarpe-preferite): Trucchi per Ampliar la Longevità delle Tue Scarpe Preferite
+    Updated: 2026-12-01T00:07:09Z
+    Author: Fantasy
+    Tags: calzature, come pulire scarpe, cura scarpe, manutenzione calzature, materiali scarpe, prolungare vita calzature, scarpe, scarpe donna, scarpe uomo, soletta
+  - [Come Adattare le Scarpe Uomo alle Ultime Tendenze Moda](https://www.fantasycalzature.com/blogs/calzature/come-adattare-le-scarpe-uomo-alle-ultime-tendenze-moda): Come Adattare le Scarpe Uomo alle Ultime Tendenze Moda
+    Updated: 2026-12-05T00:04:18Z
+    Author: Fantasy
+    Tags: calzature, calzature uomini, come scegliere scarpe, moda, scarpe, scarpe donna, scarpe eleganti, scarpe uomo, stili scarpe, tendenze, ultime tendenze scarpe uomo
 - [Accessori Moda](https://www.fantasycalzature.com/blogs/accessori-moda): Esplora le ultime tendenze in fatto di accessori moda: borse, cinture, gioielli e molto altro. Consigli di stile e guide all'acquisto dal team di Fantasy Calzature e Accessori.
   - [Borse Moda Occasioni Trendy: Stili Imperdibili per Te](https://www.fantasycalzature.com/blogs/accessori-moda/borse-moda-ogni-occasione-stili-trendy): Borse Moda Occasioni Trendy: Stili Imperdibili per Te
     Updated: 2026-11-06T11:13:32Z
@@ -3071,6 +3049,10 @@
     Updated: 2026-11-26T00:04:10Z
     Author: Fantasy
     Tags: accessori, accessori vintage, borse, collezioni di moda, evoluzione moda, moda, occhiali, stili, storia degli accessori, tendenze accessori
+  - [Borse e Occhiali: Gli Accessori Essenziali dell’Autunno-Inverno](https://www.fantasycalzature.com/blogs/accessori-moda/borse-e-occhiali-gli-accessori-essenziali-dell-autunno-inverno): Borse e Occhiali: Gli Accessori Essenziali dell’Autunno-Inverno
+    Updated: 2026-12-03T00:03:59Z
+    Author: Fantasy
+    Tags: accessori, accessori moda, borse, borse di design per l’inverno, moda, occhiali, occhiali per il freddo, stili invernali, tendenze autunno
 
 ## Store Pages
 
@@ -3113,7 +3095,7 @@
 - [A-Z Brand Directory: Discover Top Brands Effortlessly](https://www.fantasycalzature.com/pages/brands-1): .page-width{ max-width: 90%; } .page-content{ max-width: 1000px; } .page-width--narrow{ padding-left: 0; padding-right: 0; } div#sbp::after { conte...
   Updated: 2026-11-06T11:23:50Z
 - [Brand Directory: Scopri le Migliori Marche](https://www.fantasycalzature.com/pages/brands-2): .page-width{ max-width: 90%; } .page-content{ max-width: 1000px; } .page-width--narrow{ padding-left: 0; padding-right: 0; } div#sbp::after { conte...
-  Updated: 2026-11-25T17:43:17Z
+  Updated: 2026-12-04T16:22:17Z
 - [Rivista Online: Scopri le Ultime Novità e Tendenze](https://www.fantasycalzature.com/pages/magazine): 
   Updated: 2026-11-06T11:23:50Z
 - [Diritto Di Recesso: Tutto Quello Che Devi Sapere](https://www.fantasycalzature.com/pages/diritto-di-recesso): 
