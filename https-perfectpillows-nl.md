@@ -10,20 +10,20 @@
 - Contact Email: info@perfectpillows.nl
 - Contact Phone: 06-14567151
 - Address: Jarmuiden 30-b, 1046 AD Amsterdam
-- Updated At: 2026-11-29T00:38:38.488Z
+- Updated At: 2026-12-06T00:38:45.810Z
 
 ## Products
 
 - [Strak kussen](https://perfectpillows.nl/products/strak-kussen): Kies een strak kussen met schuimvulling en een strakke afwerking van PerfectPillows. Stel jouw kussen op maat samen voor een comfortable zitplek.
-  Updated: 2026-11-28T20:28:16Z
+  Updated: 2026-12-05T22:00:07Z
 - [Strak kussen met schuine  kanten](https://perfectpillows.nl/products/strak-kussen-met-schuine-kanten): Een kussen nodig met één of twee schuine zijden? Stel jouw strakke kussen op maat samen bij PerfectPillows, passend bij de vorm van jouw zitplek.
-  Updated: 2026-11-28T04:35:06Z
+  Updated: 2026-12-05T19:59:45Z
 - [Rugkussen schuin](https://perfectpillows.nl/products/rugkussen-schuin): Geef je zitplek ondersteuning met een schuin rugkussen van PerfectPillows. Strak afgewerkt en op maat samen te stellen voor jouw bank of zithoek.
-  Updated: 2026-11-28T12:32:11Z
+  Updated: 2026-12-05T12:42:30Z
 - [Plof kussen met zijband](https://perfectpillows.nl/products/plof-kussen-met-zijband): Ontdek het plofkussen met zijband van PerfectPillows. Een zacht kussen met vlokvulling, op maat samen te stellen voor jouw zitplek.
-  Updated: 2026-11-28T14:27:30Z
+  Updated: 2026-12-05T11:54:12Z
 - [Plof kussen zonder zijband](https://perfectpillows.nl/products/plof-kussen-zonder-zijband): Kies een plofkussen zonder zijband met vlokvulling van PerfectPillows. Stel jouw kussen samen in een formaat tot 100 cm.
-  Updated: 2026-11-28T10:17:05Z
+  Updated: 2026-12-05T21:49:43Z
 - [Sunbrella Natté](https://perfectpillows.nl/products/sunbrella-furniture-natte)
   Updated: 2026-10-28T10:31:44Z
 - [Sunbrella Solids](https://perfectpillows.nl/products/sunbrella-furniture-solids)
@@ -121,7 +121,7 @@
   Updated: 2026-09-30T19:43:11Z
   Total Products: 3
 - [Alle producten](https://perfectpillows.nl/collections/all): Ontdek al onze kussens op maat en stel eenvoudig jouw ideale kussen samen. Voor binnen en buiten, perfect passend en binnen 7 dagen geleverd.
-  Updated: 2026-11-27T12:41:40Z
+  Updated: 2026-12-02T12:33:07Z
   Total Products: 5
 - [Matrassen](https://perfectpillows.nl/collections/matrassen): Ontdek de matrassen van PerfectPillows en vind een oplossing die past bij jouw slaapwensen. Laat je adviseren over de mogelijkheden en het comfort.
   Updated: 2026-11-11T10:08:35Z
@@ -290,6 +290,8 @@
   Updated: 2026-11-04T22:14:09Z
 - [Hoe dik moet een zitkussen zijn? | PerfectPillows](https://perfectpillows.nl/pages/hoe-dik-moet-een-zitkussen-zijn): 
   Updated: 2026-11-08T16:19:49Z
+- [Welk schuim is geschikt voor mijn zitkussen? | PerfectPillows](https://perfectpillows.nl/pages/welk-schuim-is-het-beste-voor-een-zitkussen): 
+  Updated: 2026-11-30T20:21:14Z
 
 ## Policies
 
