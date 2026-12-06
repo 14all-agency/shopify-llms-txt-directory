@@ -6,12 +6,12 @@
 - Timezone: Europe/Berlin
 - Created At: 2023-08-31T08:07:01Z
 - Contact Email: info@minadays.com
-- Updated At: 2026-11-29T01:13:03.001Z
+- Updated At: 2026-12-06T01:21:12.240Z
 
 ## Products
 
 - [CBD-Tampons mit Kamille für die Periode | MinaDays®](https://www.minadays.com/products/tampons-normal-wohlfuehl-komplex): Entdecke MinaDays® CBD-Tampons Normal mit patentiertem Pflanzenkomplex und Kamille – für komfortable Periodenpflege mit hochwertigen Materialien.
-  Updated: 2026-11-18T20:36:41Z
+  Updated: 2026-12-03T16:43:11Z
   Vendor: MinaDays
   Product Type: 
   Availability: Available
@@ -43,14 +43,14 @@
   Image: https://cdn.shopify.com/s/files/1/0774/2878/5484/files/Slipeinlagen-Bambusviskose-kaufen.webp?v=1787550792
   Price: 7,50 € EUR
 - [CBD-Tampons mit Kamille für die Periode | MinaDays®](https://www.minadays.com/products/tampons-mit-cbd-kamille-normal): Entdecke MinaDays® CBD-Tampons Normal mit patentiertem Pflanzenkomplex und Kamille – für komfortable Periodenpflege mit hochwertigen Materialien.
-  Updated: 2026-11-25T22:53:07Z
+  Updated: 2026-12-03T16:43:11Z
   Vendor: MinaDays
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/2878/5484/files/Tampons-Normal_1.jpg?v=1791469973
   Price: 0,00 € EUR
 - [MinaDays Perioden-Set](https://www.minadays.com/products/minadays-perioden-set): Hier im Set erhältst du unsere 3 Perioden-Produkte: 1x 16 CBD-Tampons (Super oder Normal), 1x 20 Slipeinlagen und 1x 45 Binden. So kannst du alle unsere Produkte einmal ausprobieren! 16 Tampons aus Viskose mit Cannabidiol (CBD)* und römischer Kamille** 100 % vegan, chlorfrei gebleicht (TCF) Abbildung dient nur als Beispiel, Design der Verpackung kann abweichen. 45 Premium-Slipeinlagen aus Bambus mit weicher Oberfläche und ultradünn. 20 Premium-Binden aus Bambusviskose mit weicher Oberfläche und hoher Saugkraft. Jeweils aus Bambusviskose * Cannabidiol (CBD) ist ein Bestandteil der Hanfpflanze und gehört zur Gruppe der sogenannten Cannabinoide (natürliche Verbindungen in der Pflanze). * * Römische Kamille ist eine traditionelle Pflanze aus dem Mittelmeerraum, die seit langem in verschiedenen Pflegeprodukten genutzt wird.
-  Updated: 2026-10-14T13:54:06Z
+  Updated: 2026-12-05T23:38:45Z
   Vendor: MinaDays® GmbH
   Product Type: 
   Availability: Available
@@ -65,7 +65,7 @@
 ## Collections
 
 - [Produkte](https://www.minadays.com/collections/all): Mit CBD-Tampons & Bambus-Binden durch deine Tage
-  Updated: 2026-11-26T12:23:45Z
+  Updated: 2026-12-04T12:28:01Z
   Total Products: 11
 - [Intimpflege](https://www.minadays.com/collections/intimpflege)
   Updated: 2026-10-21T11:16:55Z
@@ -83,7 +83,7 @@
   Updated: 2026-10-21T11:16:55Z
   Total Products: 2
 - [Tampons](https://www.minadays.com/collections/tampons)
-  Updated: 2026-11-26T12:23:45Z
+  Updated: 2026-12-04T12:28:01Z
   Total Products: 2
 - [Binden](https://www.minadays.com/collections/binden)
   Updated: 2026-10-19T11:14:05Z
@@ -92,7 +92,7 @@
   Updated: 2026-10-21T11:16:55Z
   Total Products: 1
 - [Orderly Emails - Recommended Products](https://www.minadays.com/collections/orderly-emails-recommended-products): This collection is used by the Orderly Emails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the Orderly Emails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-11-26T12:23:45Z
+  Updated: 2026-12-04T12:28:01Z
   Total Products: 6
 
 ## Blogs
