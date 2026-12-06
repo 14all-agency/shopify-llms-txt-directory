@@ -6,7 +6,7 @@
 - Timezone: Asia/Karachi
 - Created At: 2023-07-31T11:42:42Z
 - Contact Email: folkmarketgems@gmail.com
-- Updated At: 2026-11-28T01:23:10.423Z
+- Updated At: 2026-12-06T00:58:48.594Z
 
 ## Products
 
