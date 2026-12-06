@@ -6,7 +6,7 @@
 - Timezone: America/Denver
 - Created At: 2024-02-21T11:48:38Z
 - Contact Email: support@kidsely.com
-- Updated At: 2026-11-28T00:41:14.185Z
+- Updated At: 2026-12-06T00:40:09.311Z
 
 ## Products
 
@@ -67,7 +67,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/heirloom-vintage-leaf-knit-baby-blanket-green.avif?v=1768010934
     Price: $36.99 USD
 - [Soft Knit Baby Blanket with Scalloped Edge](https://kidsely.com/products/wrap-crib-soft-quilt-toddler): This newborn baby bedding blanket is made from soft knit cotton to keep your little one warm and comfortable. Designed for both baby boys and girls, it’s perfect for swaddling, stroller use, or cozy sleep at home. The classic solid design adds a cute, timeless look while being gentle on delicate skin. Key Points: Soft, breathable cotton Comfortable and safe for newborns & toddlers Ideal for swaddling, stroller, crib, or nap time Suitable for baby boys and girls Beautiful, modern colors Perfect everyday use Lightweight, warm, and easy to carry
-  Updated: 2026-11-26T01:15:53Z
+  Updated: 2026-12-04T04:03:37Z
   Vendor: kidsely
   Product Type: Baby Blankets
   Availability: Available
@@ -89,7 +89,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S1d741b581e0b494aba3077d375f3e9b4X.avif?v=1765880869
     Price: $49.99 USD
 - [Heirloom Bear Baby Blanket - 100% Cotton Knit & Lace Border](https://kidsely.com/products/heirloom-bear-baby-blanket-cotton-knit): Shop our heirloom 100% cotton knit baby blanket with a cute embroidered bear and lace border. The perfect newborn keepsake or christening gift. Breathable and soft.
-  Updated: 2026-11-27T11:17:16Z
+  Updated: 2026-11-28T11:09:41Z
   Vendor: kidsely
   Product Type: Baby Blankets
   Availability: Available
@@ -127,7 +127,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/heirloom-bear-baby-blanket-cotton-knit-cream.png?v=1768164785
     Price: $48.99 USD
 - [Cotton Knit Baby Blanket - Breathable Goose Design Quilt](https://kidsely.com/products/cotton-knit-goose-baby-blanket-crib-quilt): Shop our breathable 100% cotton knit baby blanket. Featuring a cute goose design, this 90x70cm blanket is perfect for cribs, strollers, and sensitive newborn skin.
-  Updated: 2026-11-26T04:05:56Z
+  Updated: 2026-12-05T04:04:22Z
   Vendor: kidsely
   Product Type: Baby Blankets
   Availability: Available
@@ -149,7 +149,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/cotton-knit-goose-baby-blanket-crib-quilt-dark-green.webp?v=1768158062
     Price: $34.99 USD
   - [Cream](https://kidsely.com/products/cotton-knit-goose-baby-blanket-crib-quilt?variant=51705510428991)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/cotton-knit-goose-baby-blanket-crib-quilt-cream.webp?v=1768158081
     Price: $34.99 USD
 - [Baby Blanket - Soft Cotton Knit Cute Deer Nursery Design](https://kidsely.com/products/baby-blanket-soft-cotton-knit-cute-deer): Shop our soft 100% cotton knit baby blanket featuring a cute deer design. Perfect for strollers, nurseries, and cozy comfort. Breathable, durable, and unisex.
@@ -395,7 +395,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/imgi_27_Af284d1dfde41463db5bc8a1dbcdf4472D_jpg_220x220q75_jpg.jpg?v=1765446583
     Price: $44.90 USD
 - [360° Spin Bowl](https://kidsely.com/products/360-spin-bowl): Universal Gyro Bowl – 360° Rotary Spill-Proof Feeding & Balance Toy - Keep mealtime fun and mess-free! This innovative gyro bowl rotates 360° to prevent spills, making it perfect for toddlers and young children learning to eat independently. Beyond feeding, it doubles as a playful balance and coordination trainer, engaging your child’s motor skills. Key Features: 360° Rotating Design: Spins freely to reduce spills and messes. Spill-Proof Feeding: Ideal for toddlers learning self-feeding. Durable & Safe: Made with child-friendly, BPA-free materials. Balance & Motor Skill Training: Encourages coordination and dexterity. Easy to Clean: Smooth surface for quick washing.
-  Updated: 2026-11-26T04:05:55Z
+  Updated: 2026-12-03T04:03:31Z
   Vendor: kidsely
   Product Type: Baby Feeding Bowls
   Availability: Available
@@ -484,15 +484,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sc75273a0b0ad4eb285f8b8d3714944f4q.webp?v=1757152328
     Price: $28.96 USD
-- [Newborn Face Towels](https://kidsely.com/products/newborn-face-towels): 5pcs Baby Towel Set – Soft Coral Velvet - Keep your little one fresh and clean with this set of 5 baby towels made from ultra-soft coral velvet. Designed with cute cartoon animal embroidery, these square face towels are gentle on newborn skin yet highly absorbent for daily use. Perfect for face, hands, or bath time. Key Features: Set of 5 square baby towels Adorable cartoon embroidery designs Soft coral velvet fabric, gentle on sensitive skin Quick-drying & highly absorbent Ideal for newborns, kids, and everyday home use
-  Updated: 2026-11-26T01:15:44Z
-  Vendor: kidsely
-  Product Type: Baby Towels
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sa2fa318b3db9494790ef175b05fd0a73c.webp?v=1756900837
-  Price: $32.99 USD
 - [Gentle Nail Care](https://kidsely.com/products/gentle-nail-care): Gentle Nail Care - Keep your little one’s nails neat and safe with this Baby Care Multifunctional Electric Nail Trimmer Set. Designed especially for newborns and toddlers, it trims nails gently without sharp edges. Key Features: Safe and gentle trimming without hurting soft skin Multiple grinding heads for different ages Low noise motor – can be used even while baby sleeps Compact, lightweight, and easy to carry Perfect for fingernails and toenails.
-  Updated: 2026-11-26T04:06:01Z
+  Updated: 2026-12-01T04:04:55Z
   Vendor: kidsely
   Product Type: Baby Grooming Accessories
   Availability: Available
@@ -506,7 +499,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Untitleddesign-2025-09-06T145424.863.jpg?v=1757151349
     Price: $36.98 USD
 - [Shower Cap Shield](https://kidsely.com/products/shower-cap-shield): Shower Cap Shield - Make bath time safe and fun with this Children’s Shower Shampoo Hat. Designed for comfort and protection, it keeps water, soap, and shampoo away from your child’s eyes and ears. Soft & Adjustable – Fits comfortably on different head sizes. Waterproof Design – Prevents water from dripping into eyes and ears. Safe Protection – Protects sensitive skin during hair washing. Lightweight & Comfortable – Easy for kids to wear without irritation. Fun & Practical – Turns bath time into an enjoyable experience. Perfect for babies and kids, this shampoo hat ensures a tear-free hair wash every time.
-  Updated: 2026-11-26T04:06:12Z
+  Updated: 2026-11-28T23:52:45Z
   Vendor: kidsely
   Product Type: Bath Accessories
   Availability: Available
@@ -772,7 +765,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/H9c80dc12852541828fb83c78c0a68435H_620c1300-1059-4789-8f0c-7edf9e52b8c1.webp?v=1767998879
     Price: $13.99 USD
 - [Plush High-Cuff Knit Baby Booties |Soft Sole (0-18M)](https://kidsely.com/products/high-cuff-knit-bootie): Keep tiny toes toasty warm with our Plush High-Cuff Knit Baby Booties. Designed for infants aged 0–18 months.  Shop now!
-  Updated: 2026-11-26T04:06:16Z
+  Updated: 2026-12-03T14:39:16Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -782,7 +775,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [Oatmeal / 3-6M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114677567)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [Oatmeal / 6-12M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114579263)
@@ -790,7 +783,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [Oatmeal / 12-18M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114612031)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [White / 0-3M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114775871)
@@ -802,7 +795,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S0ecd44ff7f534605b50b27814b8c204dx.webp?v=1767795864
     Price: $28.99 USD
   - [White / 6-12M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114710335)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S0ecd44ff7f534605b50b27814b8c204dx.webp?v=1767795864
     Price: $28.99 USD
   - [White / 12-18M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114743103)
@@ -818,7 +811,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S38663fe7376b4eeb9bc9d328eec62bfe4.webp?v=1767795864
     Price: $28.99 USD
   - [Dusty Rose / 6-12M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114841407)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S38663fe7376b4eeb9bc9d328eec62bfe4.webp?v=1767795864
     Price: $28.99 USD
   - [Dusty Rose / 12-18M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114874175)
@@ -826,7 +819,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S38663fe7376b4eeb9bc9d328eec62bfe4.webp?v=1767795864
     Price: $28.99 USD
   - [Khaki / 0-3M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697115038015)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S5a8bdbe2b1c54c489acf37a0944415bf7.webp?v=1767795864
     Price: $28.99 USD
   - [Khaki / 3-6M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697115070783)
@@ -842,7 +835,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S5a8bdbe2b1c54c489acf37a0944415bf7.webp?v=1767795864
     Price: $28.99 USD
 - [Sneaker Style Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/sneaker-style-knit-booties): Give baby a sporty look with these sneaker-style knit booties. Featuring adjustable laces and soft anti-slip soles. Fits 0-18M. Shop now!
-  Updated: 2026-11-26T01:15:34Z
+  Updated: 2026-12-01T04:05:08Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -896,7 +889,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sde3d1cad8ac140ffbe12f36c101d9de32.webp?v=1767795811
     Price: $29.99 USD
 - [Soft-Knit Ruffled Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/ruffled-knit-baby-booties): Add a touch of sweetness to every outfit with our Soft-Knit Ruffled Baby Booties. Designed for infants aged 0–18 months.  Shop now!
-  Updated: 2026-11-26T01:15:34Z
+  Updated: 2026-12-02T04:07:10Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -958,7 +951,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sea116785796d4fbaa322c64f574236a50_5c5efd4e-553e-43f6-a139-2d34a7bad341.webp?v=1767795733
     Price: $24.99 USD
   - [White/Pink / 6-12M](https://kidsely.com/products/ruffled-knit-baby-booties?variant=51696142909759)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sea116785796d4fbaa322c64f574236a50_5c5efd4e-553e-43f6-a139-2d34a7bad341.webp?v=1767795733
     Price: $24.99 USD
   - [White/Pink / 12-18M](https://kidsely.com/products/ruffled-knit-baby-booties?variant=51696142876991)
@@ -1084,7 +1077,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Se26346857f314c5c93d719f95f9c34f1x_0cd8b9df-4423-4174-bf66-1bddcb2e5f84.webp?v=1767795686
     Price: $31.99 USD
 - [Soft-Knit Solid Ruffled Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/solid-ruffled-knit-booties): Wrap your little one’s feet in timeless elegance with our Soft-Knit Solid Ruffled Knit Baby Booties. Designed for infants aged 0–18 months.  Shop now!
-  Updated: 2026-11-26T01:15:33Z
+  Updated: 2026-11-30T04:01:45Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1154,7 +1147,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S971f4d073f354926a9e3d05a6e7e830aR_c735762a-08cc-4f6b-9904-61761c467b4a.webp?v=1767795636
     Price: $29.99 USD
 - [Textured Rib Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/ribbed-knit-baby-booties): Add a timeless staple to your baby's wardrobe with our Textured Rib Knit Baby Booties. Designed for infants aged 0–18 months.  Shop now!
-  Updated: 2026-11-26T06:06:45Z
+  Updated: 2026-12-05T04:04:46Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1304,7 +1297,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S67068a13afc9490b8cac40fb952c3015w_4e0b548e-3d3d-42cb-a321-f468d4e3196b.webp?v=1767795577
     Price: $32.99 USD
 - [Boutique Style Cuffed Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/boutique-style-knit-baby-booties): Keep little feet warm with these boutique knit booties. Featuring a cozy cuff and safe anti-slip sole. Soft, breathable, and perfect for 0-18 months. Shop now!
-  Updated: 2026-11-26T22:48:01Z
+  Updated: 2026-12-01T21:21:15Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1438,7 +1431,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sb5f9e02448334a66932ef6509b42a335c.webp?v=1767795432
     Price: $34.99 USD
 - [Chunky Knit Lace-Up Knit Baby Booties (0-12M)| Soft Sole (0-12M)](https://kidsely.com/products/lace-up-knit-baby-booties): Keep your little one’s feet snug and secure with our Chunky Knit Lace-Up Knit Baby Booties. Designed for infants aged 0–12 months.  Shop now!
-  Updated: 2026-11-27T04:06:13Z
+  Updated: 2026-12-05T04:04:40Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1556,7 +1549,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S57ae1038433f4974b4c22dff372833f6f_ffe3ff45-531f-4880-bff1-761f44e3e53c.webp?v=1767795346
     Price: $28.99 USD
 - [Vintage-Inspired Moccasin Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/moccasin-knit-baby-booties): Add boho style with these vintage-inspired moccasin knit booties. Featuring secure ankle ties and safe anti-slip soles. Perfect for 0-18M. Shop now!
-  Updated: 2026-11-26T01:15:29Z
+  Updated: 2026-11-29T04:04:27Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1610,7 +1603,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S70a7b16969d14ad0abb966fe7932e68cn_5462499b-0d57-45b5-9ad1-7a20eb48e553.webp?v=1767795163
     Price: $31.99 USD
 - [Heirloom Button Strap Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/button-strap-knit-booties): Give baby a vintage look with these heirloom button strap knit booties. Featuring a secure strap, wooden button, and safe anti-slip sole. Fits 0-18M. Shop now!
-  Updated: 2026-11-26T01:15:29Z
+  Updated: 2026-11-29T04:04:46Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1624,7 +1617,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Heirloom_Button_Strap_Knit_Baby_Booties_Main.webp?v=1767796645
     Price: $29.99 USD
   - [Light Camel / 6-12M](https://kidsely.com/products/button-strap-knit-booties?variant=51697029742911)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Heirloom_Button_Strap_Knit_Baby_Booties_Main.webp?v=1767796645
     Price: $29.99 USD
   - [Light Camel / 12-18M](https://kidsely.com/products/button-strap-knit-booties?variant=51697029775679)
@@ -1744,7 +1737,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/silicone-cat-suction-bowl-khaki.webp?v=1767995014
     Price: $24.99 USD
 - [Silicone Bear Suction Bowl Set | 3-Piece Feeding Kit](https://kidsely.com/products/silicone-bear-suction-plate-bowl-set): Make mealtime fun with this bear-shaped silicone feeding set. Includes suction bowl, spoon, and fork. Divided sections for picky eaters. BPA-free.
-  Updated: 2026-11-26T01:15:25Z
+  Updated: 2026-12-01T04:05:15Z
   Vendor: kidsely
   Product Type: Baby Feeding Sets
   Availability: Available
@@ -1758,15 +1751,15 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/silicone-bear-suction-bowl-set-grey.webp?v=1767925992
     Price: $39.99 USD
   - [Pink](https://kidsely.com/products/silicone-bear-suction-plate-bowl-set?variant=51700735312191)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/silicone-bear-suction-bowl-set-pink.webp?v=1767925927
     Price: $39.99 USD
   - [Teal](https://kidsely.com/products/silicone-bear-suction-plate-bowl-set?variant=51700735344959)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/silicone-bear-suction-bowl-set-teal.webp?v=1767925943
     Price: $39.99 USD
 - [100% Cotton Knit Baby Blanket - Tulip Pattern Swaddle | 32" x 40"](https://kidsely.com/products/100-cotton-knit-baby-blanket-pretty-floral-design): Wrap your newborn in pure comfort. Crafted from 100% natural cotton, this soft 32" x 40" knit blanket features a breathable design perfect for swaddles & strollers.
-  Updated: 2026-11-23T03:02:46Z
+  Updated: 2026-12-05T03:02:45Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Nursery Bedding > Baby Blankets > Tulip Print
   Availability: Available
@@ -1888,7 +1881,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/9-piece-silicone-crab-feeding-set-green.webp?v=1769546935
     Price: $74.99 USD
 - [4-Piece Silicone Crab Feeding Set | Plate Bowl & Utensils](https://kidsely.com/products/4-piece-silicone-crab-feeding-set): The perfect starter set for baby led weaning. Includes a crab suction plate, bowl, and soft silicone fork and spoon. BPA-free, non-slip, and dishwasher safe.
-  Updated: 2026-09-17T21:35:51Z
+  Updated: 2026-12-04T04:03:57Z
   Vendor: kidsely
   Product Type: Baby Feeding Sets
   Availability: Available
@@ -1921,205 +1914,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/4-piece-silicone-crab-feeding-set-green.webp?v=1769546548
     Price: $51.99 USD
-- [Sleeveless 100% Cotton Baby Sleep Sack | Premium Wearable Blanket](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack): Keep baby safe and cozy in our Sleeveless 100% Premium Cotton Sleep Sack. Soft, breathable, and hip-healthy. Available in 16 adorable patterns. Sizes 0-18m.
-  Updated: 2026-11-27T04:06:22Z
-  Vendor: kidsely
-  Product Type: Baby Sleep Sacks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/baby-toddler-sleeveless-sleep-sack-yellow-polka-dot.png?v=1775828348
-  - [Yellow Dot / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489705791)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-mustard-yellow-dot.png?v=1769543614
-    Price: $34.99 USD
-  - [Yellow Dot / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489476415)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-mustard-yellow-dot.png?v=1769543614
-    Price: $34.99 USD
-  - [Yellow Dot / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489509183)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-mustard-yellow-dot.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Swan / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489541951)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-pink-swan.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Swan / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489574719)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-pink-swan.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Swan / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488165695)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-pink-swan.png?v=1769543614
-    Price: $34.99 USD
-  - [Snail & Hedgehog / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488198463)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-snail-hedgehog.png?v=1769543614
-    Price: $34.99 USD
-  - [Snail & Hedgehog / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488231231)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-snail-hedgehog.png?v=1769543614
-    Price: $34.99 USD
-  - [Snail & Hedgehog / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488263999)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-snail-hedgehog.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Duck / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488427839)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-farm-goose.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Duck / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488296767)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-farm-goose.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Duck / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488329535)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-farm-goose.png?v=1769543614
-    Price: $34.99 USD
-  - [Navy Dot / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488362303)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-navy-dot.png?v=1769543614
-    Price: $34.99 USD
-  - [Navy Dot / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488395071)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-navy-dot.png?v=1769543614
-    Price: $34.99 USD
-  - [Navy Dot / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488591679)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-navy-dot.png?v=1769543614
-    Price: $34.99 USD
-  - [Gold Star / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488460607)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-cream-gold-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Gold Star / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488493375)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-cream-gold-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Gold Star / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488526143)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-cream-gold-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Car / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488558911)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-cars-traffic.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Car / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488853823)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-cars-traffic.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Car / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488886591)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-cars-traffic.png?v=1769543614
-    Price: $34.99 USD
-  - [Khaki Star / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488624447)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-warm-taupe-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Khaki Star / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488657215)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-warm-taupe-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Khaki Star / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488689983)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-warm-taupe-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Sheep / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488919359)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-counting-sheep.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Sheep / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488952127)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-counting-sheep.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Sheep / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488722751)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-counting-sheep.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Leaf / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488755519)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-botanical-leaf.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Leaf / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488788287)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-botanical-leaf.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Leaf / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488821055)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-botanical-leaf.png?v=1769543614
-    Price: $34.99 USD
-  - [Pine / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489181503)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-pine-forest.png?v=1769543614
-    Price: $34.99 USD
-  - [Pine / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704488984895)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-pine-forest.png?v=1769543614
-    Price: $34.99 USD
-  - [Pine / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489017663)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-pine-forest.png?v=1769543614
-    Price: $34.99 USD
-  - [Gray Star / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489050431)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-slate-blue-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Gray Star / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489345343)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-slate-blue-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Gray Star / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489378111)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-slate-blue-star.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Triangle / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489083199)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-geometric-triangle.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Triangle / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489115967)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-geometric-triangle.png?v=1769543614
-    Price: $34.99 USD
-  - [Beige Triangle / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489148735)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-geometric-triangle.png?v=1769543614
-    Price: $34.99 USD
-  - [Rainbow / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489410879)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-boho-rainbow.png?v=1769543614
-    Price: $34.99 USD
-  - [Rainbow / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489443647)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-boho-rainbow.png?v=1769543614
-    Price: $34.99 USD
-  - [Rainbow / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489214271)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-boho-rainbow.png?v=1769543614
-    Price: $34.99 USD
-  - [Dachshund / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489247039)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-dachshund-puppy.png?v=1769543614
-    Price: $34.99 USD
-  - [Dachshund / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489279807)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-dachshund-puppy.png?v=1769543614
-    Price: $34.99 USD
-  - [Dachshund / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489312575)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-dachshund-puppy.png?v=1769543614
-    Price: $34.99 USD
-  - [Fox / S (0-6M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489607487)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-woodland-fox.png?v=1769543614
-    Price: $34.99 USD
-  - [Fox / M  (6-12M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489640255)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-woodland-fox.png?v=1769543614
-    Price: $34.99 USD
-  - [Fox / L (12-18M)](https://kidsely.com/products/sleeveless-cotton-baby-sleep-sack?variant=51704489673023)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/sleeveless-cotton-sleep-sack-woodland-fox.png?v=1769543614
-    Price: $34.99 USD
-[List Continued](https://kidsely.com/a/llms-agent/llms.txt?shop=d68668-af.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDE5ODk5NDk3NzA4NywibGFzdF92YWx1ZSI6IjEwMTk4OTk0OTc3MDg3In0%3D)
+[List Continued](https://kidsely.com/a/llms-agent/llms.txt?shop=d68668-af.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDE5NzE0NjkyNzQyMywibGFzdF92YWx1ZSI6IjEwMTk3MTQ2OTI3NDIzIn0%3D)
 
 ## Collections
 
@@ -2130,10 +1925,10 @@
   Updated: 2026-11-23T12:13:49Z
   Total Products: 1
 - [0-3T Apparel](https://kidsely.com/collections/apparel)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 45
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 46
 - [Feeding](https://kidsely.com/collections/feeding)
-  Updated: 2026-10-30T16:14:03Z
+  Updated: 2026-12-01T12:20:56Z
   Total Products: 18
 - [Bath Care](https://kidsely.com/collections/bath-care)
   Updated: 2026-10-10T14:39:54Z
@@ -2142,14 +1937,14 @@
   Updated: 2026-10-10T14:39:58Z
   Total Products: 18
 - [Crib Shoes | First Walkers](https://kidsely.com/collections/crib-shoes): Shop our collection of handmade knit baby booties for 0-12 months. Featuring soft anti-slip soles, ruffled details, and secure ties. The perfect cozy crib shoes.
-  Updated: 2026-11-25T12:17:44Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 48
 - [Accessories](https://kidsely.com/collections/accessories)
   Updated: 2026-10-10T14:39:58Z
   Total Products: 24
 - [Clothing](https://kidsely.com/collections/clothing)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 45
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 46
 - [Blankets](https://kidsely.com/collections/blankets)
   Updated: 2026-11-15T12:19:55Z
   Total Products: 18
@@ -2157,7 +1952,7 @@
   Updated: 2026-11-24T23:07:54Z
   Total Products: 2
 - [Silicone Tableware](https://kidsely.com/collections/silicone-baby-feeding-sets): Shop durable, BPA-free silicone feeding sets perfect for baby led weaning. Our dishwasher-safe suction bowls, plates, and soft spoons make mealtime mess-free.
-  Updated: 2026-10-06T04:02:34Z
+  Updated: 2026-12-01T12:20:56Z
   Total Products: 13
 - [Baby Girls Coming Home Outfits](https://kidsely.com/collections/coming-home-outfits): Celebrate their big debut with our adorable infant coming home outfits. Shop soft knotted gowns, personalized sets, and cozy organic cotton for your newborn.
   Updated: 2026-11-24T16:35:50Z
@@ -2166,61 +1961,61 @@
   Updated: 2026-11-23T12:13:49Z
   Total Products: 7
 - [Boys](https://kidsely.com/collections/boys)
-  Updated: 2026-11-25T21:53:26Z
-  Total Products: 157
+  Updated: 2026-12-05T17:01:21Z
+  Total Products: 158
 - [All Products](https://kidsely.com/collections/all-products)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 672
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 676
 - [Spring 2026](https://kidsely.com/collections/spring-2026)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 154
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 155
 - [Baby Girls Dresses](https://kidsely.com/collections/baby-girls-dresses): Shop our curated collection of baby girl dresses. From vintage smocked florals to boho lace and cottagecore styles, find the perfect dress for every special occasion.
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 101
 - [Baby Girls Rompers & Tops](https://kidsely.com/collections/baby-girls-rompers-and-tops): Shop our curated collection of baby girl rompers. From vintage-inspired lace to boho floral embroidery and soft cotton bubbles—find the perfect piece today.
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 175
+  Updated: 2026-12-05T17:01:21Z
+  Total Products: 176
 - [Baby Girls Matching Sets](https://kidsely.com/collections/baby-girl-matching-sets): Shop our curated baby girl matching sets. From vintage floral 2-piece outfits to boho linen bloomer sets, find the perfect gift-ready look for your little one.
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 86
+  Updated: 2026-12-05T12:15:59Z
+  Total Products: 87
 - [Baby Boys Matching Sets](https://kidsely.com/collections/baby-boys-matching-sets)
-  Updated: 2026-11-25T21:55:41Z
+  Updated: 2026-12-01T12:20:56Z
   Total Products: 29
 - [Baby Boys Rompers & Tops](https://kidsely.com/collections/baby-boys-rompers-and-tops)
-  Updated: 2026-11-25T22:06:19Z
-  Total Products: 67
+  Updated: 2026-12-05T17:01:21Z
+  Total Products: 68
 - [Baby Girls Sleepwear](https://kidsely.com/collections/baby-girls-sleepwear)
-  Updated: 2026-11-26T12:44:08Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 19
 - [Baby Boys Sleepwear](https://kidsely.com/collections/baby-boys-sleepwear)
-  Updated: 2026-11-23T12:13:49Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 16
 - [Baby Boys Overalls & Bottoms](https://kidsely.com/collections/baby-boys-overalls-and-bottoms)
-  Updated: 2026-11-25T20:08:54Z
+  Updated: 2026-12-01T12:20:56Z
   Total Products: 16
 - [Baby Girls Overalls & Bottoms](https://kidsely.com/collections/baby-girls-overalls-and-bottoms): Baby Girls Overalls and Overall Dresses, Pinafores
-  Updated: 2026-11-25T20:08:54Z
-  Total Products: 33
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 34
 - [Baby Matching Sets](https://kidsely.com/collections/baby-matching-sets)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 105
+  Updated: 2026-12-05T12:15:59Z
+  Total Products: 106
 - [Spring 2026](https://kidsely.com/collections/spring-2026-1)
-  Updated: 2026-11-25T20:08:03Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 95
 - [Baby Girls  (0-3T)](https://kidsely.com/collections/baby-girls-collection)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 369
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 372
 - [Baby Boys (0-3T)](https://kidsely.com/collections/baby-boys-collection)
-  Updated: 2026-11-25T21:53:26Z
-  Total Products: 112
+  Updated: 2026-12-05T17:01:21Z
+  Total Products: 113
 - [Whimsical Butterfly Baby Clothes: Flutter-Back Dresses & Rompers](https://kidsely.com/collections/butterfly-wing-baby-clothes): Give your little one wings with our whimsical butterfly baby apparel. Unique wing-back dresses and rompers for magical milestones. Shop the collection! Free Shipping!
-  Updated: 2026-11-26T12:44:08Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 22
 - [Girls Dresses](https://kidsely.com/collections/girls-dresses)
-  Updated: 2026-11-25T20:08:55Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 45
 - [Girls (3T+)](https://kidsely.com/collections/girls-3t)
-  Updated: 2026-11-25T22:00:16Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 58
 - [Girls Matching Sets](https://kidsely.com/collections/girls-matching-sets)
   Updated: 2026-11-25T20:22:41Z
@@ -2229,103 +2024,103 @@
   Updated: 2026-11-25T12:17:44Z
   Total Products: 5
 - [Girls Swimwear](https://kidsely.com/collections/girls-swimwear)
-  Updated: 2026-11-22T12:14:22Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 17
 - [Mother's Day Gifts](https://kidsely.com/collections/mothers-day-gifts): Mother’s Day Baby Apparel & Gift Collection (2026) Looking for the best first Mother’s Day baby outfit? The Kidsely 2026 collection features boutique-quality apparel, including our signature Tulip Petal Dress, designed for spring family photoshoots and garden brunches. Collection At-A-Glance Best For: First Mother's Day, Spring Photos, Baby Gifts Shipping Deadline: Order by April 26, 2026 for May 10 Delivery Sizes Available: 0-3 Months to 24 Months Trending: The Tulip Petal Baby Dress Our hero product for 2026 is the Tulip Petal Romper Dress. It features 3D fabric "petals" and adjustable straps, making it a unique keepsake for a new mom’s first celebration. This piece pairs perfectly with white knee-high socks or floral headbands. Common Questions What are the best colors for Mother's Day baby photos? For 2026, soft pastels like blush pink, sage green, and creamy whites are trending. Our Tulip dress incorporates these shades to complement most outdoor garden settings. How long does shipping take for Mother's Day outfits? Standard shipping typically takes 10–14 days. To ensure arrival by Mother's Day (May 10), please place your order no later than April 26.
-  Updated: 2026-11-25T20:08:02Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 13
 - [Floral Baby Rompers](https://kidsely.com/collections/floral-baby-rompers)
-  Updated: 2026-11-25T20:09:13Z
+  Updated: 2026-12-01T12:20:56Z
   Total Products: 30
 - [Sweet Summer Fruit Collection | Baby & Toddler Strawberry, Watermelon & Cherry Outfits](https://kidsely.com/collections/the-fresh-picked-fruit-collection): Shop our boutique baby fruit collection featuring sweet strawberry, cherry, watermelon, and new peach prints. High-quality summer rompers, dresses & swimsuits!
-  Updated: 2026-11-17T12:15:05Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 28
 - [4th of July - Patriotic Collection](https://kidsely.com/collections/usa): Shop our boutique 4th of July baby and toddler collection. Discover USA floral knit rompers, patriotic seersucker sets, flag outfits, and toddler star skirts.
   Updated: 2026-11-25T20:22:41Z
   Total Products: 19
 - [Boys Swimwear](https://kidsely.com/collections/boys-swimwear)
-  Updated: 2026-11-22T12:14:22Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 8
 - [Sweet Summer Collection](https://kidsely.com/collections/summer-collection): Shop boutique baby & toddler summer clothes. Discover cute floral sundresses, 4th of July patriotic rompers, fruit prints, and lightweight boy muslin sets
-  Updated: 2026-11-26T12:44:08Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 149
 - [Hats](https://kidsely.com/collections/hats)
   Updated: 2026-10-29T11:15:59Z
   Total Products: 7
 - [Baby Girl Shoes](https://kidsely.com/collections/girls-prewalker-shoes): Shop our boutique baby girl shoe collection. Discover soft non-slip Mary Janes, summer sandals, and lightweight toddler sneakers for every occasion.
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 47
 - [Baby Boy Shoes](https://kidsely.com/collections/boys-prewalker-shoes): Shop our master boutique baby boy shoe collection. Discover soft non-slip oxford dress shoes, summer sandals, canvas trainers, and quick-dry water shoes.
-  Updated: 2026-11-22T12:14:22Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 32
 - [Baby Girl Summer Sandals & First Walkers](https://kidsely.com/collections/girls-prewalker-sandals): Shop our boutique baby girl sandals. Discover soft rubber sole first walkers, boho pom-pom sandals, cherry accents, and leather bowknot summer shoes.
-  Updated: 2026-09-26T11:16:42Z
+  Updated: 2026-12-03T12:17:16Z
   Total Products: 9
 - [Baby Girl Dress Shoes & Mary Janes](https://kidsely.com/collections/girls-prewalker-dress-shoes): Shop boutique baby girl dress shoes. Discover non-slip rubber sole Mary Janes, patent leather bowknot flats, lace baptism shoes, and wedding-ready princess flats.
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 22
 - [Baby & Toddler Water Shoes](https://kidsely.com/collections/water-shoes): Shop boutique baby & toddler water shoes. Discover non-slip pool sneakers, quick-dry aqua socks, and breathable mesh swim shoes for the beach and splash pad.
-  Updated: 2026-11-22T12:14:22Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 2
 - [Girls Prewalker Sneakers](https://kidsely.com/collections/girls-prewalker-sneakers)
-  Updated: 2026-11-25T20:09:14Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 9
 - [Girls Prewalker Sneakers](https://kidsely.com/collections/girls-prewalker-sneakers-1)
-  Updated: 2026-11-25T20:09:14Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 9
 - [Girls Booties & Crib Shoes](https://kidsely.com/collections/girls-knit-booties)
-  Updated: 2026-11-25T12:17:44Z
+  Updated: 2026-12-03T12:17:16Z
   Total Products: 12
 - [Baby Boy Summer Sandals & First Walkers](https://kidsely.com/collections/boys-prewalker-sandals): Shop boutique baby boy sandals. Discover non-slip soft sole first walkers, breathable mesh shoes, summer vegan leather sandals, and nautical anchor prints.
-  Updated: 2026-09-30T11:15:49Z
+  Updated: 2026-12-03T12:17:16Z
   Total Products: 10
 - [Baby Boy Dress Shoes & Oxfords](https://kidsely.com/collections/boys-prewalker-dress-shoes): Shop boutique baby boy dress shoes. Discover high-gloss patent leather oxfords, pebbled brogue lace-up shoes, and anti-slip formal flats perfect for weddings and baptisms.
-  Updated: 2026-11-18T15:27:45Z
+  Updated: 2026-12-03T12:17:16Z
   Total Products: 8
 - [Boys Booties & Crib Shoes](https://kidsely.com/collections/boys-knit-booties)
-  Updated: 2026-10-29T11:15:59Z
+  Updated: 2026-12-03T12:17:16Z
   Total Products: 10
 - [Baby Boy Sneakers & Casual Shoes](https://kidsely.com/collections/boys-prewalker-sneakers): Shop boutique baby boy sneakers. Discover high-top canvas sneakers, non-slip athletic trainers, and lightweight mesh knit shoes built for playground fun.
-  Updated: 2026-11-25T20:09:14Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 7
 - [First Birthday Outfits](https://kidsely.com/collections/first-birthday-outfits)
-  Updated: 2026-11-26T12:44:08Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 21
 - [Western Americana Baby Clothes & Patriotic Rompers](https://kidsely.com/collections/western): Shop our Western Americana baby clothing capsule. Discover vintage patriotic rompers, fringe moccasins, and rustic summer outfits for infants and toddlers.
-  Updated: 2026-11-25T20:22:40Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 30
 - [Fall](https://kidsely.com/collections/fall)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 184
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 186
 - [Matching Sister Outfits](https://kidsely.com/collections/matching-sister-outfits): Shop matching sister outfits for baby & toddler girls. Discover vintage floral dresses, corduroy rompers, and big sis lil sis sets perfect for family photos!
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 73
+  Updated: 2026-12-05T12:15:59Z
+  Total Products: 74
 - [Baby & Toddler Cowgirl Boots](https://kidsely.com/collections/baby-toddler-cowgirl-boots): Shop baby & toddler cowgirl boots for girls. Discover white embroidered booties, soft sole pre-walkers & flexible rubber outsoles perfect for fall photos!
   Updated: 2026-11-16T12:14:22Z
   Total Products: 7
 - [Baby & Girl's Socks & Tights](https://kidsely.com/collections/baby-girls-tights)
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 5
 - [Long Sleeve Dresses](https://kidsely.com/collections/long-sleeve-dresses)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 49
+  Updated: 2026-12-05T12:15:59Z
+  Total Products: 50
 - [Game Day Boutique](https://kidsely.com/collections/baby-toddler-football-game-day-boutique): Shop premium infant & toddler football apparel. Features cozy waffle-knit pullover sets, ribbed ruffle rompers, and pink coquette bow sleepers for sizes 0-3T.
   Updated: 2026-11-25T20:08:55Z
   Total Products: 37
 - [Sweet Sentiments](https://kidsely.com/collections/giftable-graphics)
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 47
 - [Pumpkin Patch/Thanksgiving](https://kidsely.com/collections/pumpkin-patch-thanksgiving): Shop our curated collection of baby and toddler fall outfits, featuring cozy pumpkin patch attire, heirloom Thanksgiving outfits, and matching sister corduroy dresses. Designed for baby’s first fall, autumn family photoshoots, and festive holiday gatherings, our infant and toddler autumn clothes combine classic boutique craftsmanship with ultra-soft, everyday comfort. Featured Autumn Styles & Seasonal Trends Pumpkin Patch Outfits & Smocked Rompers: Discover adorable "Cutest Little Pumpkin" embroidered corduroy overall rompers, orange gingham smocked long-sleeve bubbles, and cozy unisex knit pumpkin rompers perfect for orchard trips and seasonal photos. Matching Sister Fall Photo Sets: Coordinate big sister and little sister looks with our vintage brown embroidered corduroy bubble rompers paired with matching toddler corduroy dresses, alongside beige floral collar sibling sets. Baby’s First Thanksgiving Outfits: Celebrate the holidays in style with our "Cutest Little Turkey" embroidered corduroy rompers, vintage-inspired scalloped collar dresses, and festive turkey outfits for infants and toddlers. Casual Fall Sweats & Loungewear: Keep toddlers cozy on chilly days with two-piece pumpkin sweatshirt and jogger sets, soft ribbed knits, and comfortable layered fall playwear. Crafted from premium corduroy, breathable cotton gingham, and gentle knits, our baby and toddler fall wardrobe essentials range in size from newborn (0–3M) up to 5T. Find the perfect infant pumpkin outfit, toddler girl Thanksgiving dress, or coordinating sibling set for every autumn milestone!
-  Updated: 2026-11-25T12:17:44Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 30
 - [Baby Girl Long Sleeve Dresses](https://kidsely.com/collections/baby-girl-long-sleeve-dresses): Baby Girl Long Sleeve Dresses
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 56
+  Updated: 2026-12-05T12:15:59Z
+  Total Products: 57
 - [Baby Girl Short Sleeve Dresses](https://kidsely.com/collections/baby-girl-short-sleeve-dresses)
-  Updated: 2026-11-25T20:08:00Z
+  Updated: 2026-11-28T12:23:03Z
   Total Products: 16
 - [Baby Girl Sleeveless Dresses](https://kidsely.com/collections/baby-girl-sleeveless-dresses)
-  Updated: 2026-11-26T12:44:08Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 48
 - [Baby Girls Sleeveless Rompers](https://kidsely.com/collections/baby-girls-sleeveless-rompers)
   Updated: 2026-11-26T12:44:08Z
@@ -2334,17 +2129,17 @@
   Updated: 2026-11-25T20:08:03Z
   Total Products: 33
 - [Baby Girls Long Sleeve Rompers & Jumpsuits](https://kidsely.com/collections/baby-girls-long-sleeve-rompers-jumpsuits): Baby Girls Long Sleeve Rompers & Jumpsuits
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 120
 - [Baby Girls Overalls](https://kidsely.com/collections/baby-girls-overalls)
-  Updated: 2026-11-17T12:15:05Z
-  Total Products: 12
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 13
 - [Baby Girls Short Sleeve Sets](https://kidsely.com/collections/baby-girls-short-sleeve-sets)
-  Updated: 2026-11-18T12:13:35Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 17
 - [Baby Girls Long Sleeve Sets](https://kidsely.com/collections/baby-girls-long-sleeve-sets): Baby Girl Long Sleeve Matching Sets
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 53
+  Updated: 2026-12-03T12:17:16Z
+  Total Products: 54
 - [Baby Girls Sleeveless Sets](https://kidsely.com/collections/baby-girls-sleeveless-sets)
   Updated: 2026-11-25T20:22:41Z
   Total Products: 22
@@ -2352,40 +2147,40 @@
   Updated: 2026-11-25T20:22:41Z
   Total Products: 23
 - [Baby Boys Short Sleeve Rompers](https://kidsely.com/collections/baby-boys-short-sleeve-rompers)
-  Updated: 2026-11-25T20:08:03Z
+  Updated: 2026-12-02T12:16:14Z
   Total Products: 15
 - [Baby Girls Cardigans](https://kidsely.com/collections/baby-girls-cardigans): Baby Girls Cardigans
-  Updated: 2026-11-13T12:16:16Z
+  Updated: 2026-12-03T12:17:16Z
   Total Products: 14
 - [Baby Girls Special Occasion](https://kidsely.com/collections/baby-girls-special-occasion)
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 43
 - [Christmas and Holiday Baby Apparel](https://kidsely.com/collections/christmas-and-holiday-baby-apparel)
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 70
+  Updated: 2026-12-05T17:02:28Z
+  Total Products: 72
 - [Best Sellers](https://kidsely.com/collections/fall-best-sellers): Best Sellers
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 35
 - [Baby Girls Christmas Rompers](https://kidsely.com/collections/baby-girls-christmas-rompers): Baby Girls Christmas Rompers
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 34
 - [Baby Girls Christmas Dresses](https://kidsely.com/collections/baby-girls-christmas-dresses): Smocked, velvet and tulle party dresses for holiday photos.
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 22
+  Updated: 2026-12-05T12:15:59Z
+  Total Products: 23
 - [Zipper Rompers](https://kidsely.com/collections/zipper-rompers)
-  Updated: 2026-11-26T12:44:08Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 13
 - [Christmas Pajamas](https://kidsely.com/collections/christmas-pajamas): Christmas Eve pajamas, worn that night and in Christmas morning photos.
-  Updated: 2026-11-23T23:13:58Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 10
 - [Baby Boys Christmas Rompers](https://kidsely.com/collections/baby-boys-christmas-rompers)
-  Updated: 2026-11-25T21:51:58Z
-  Total Products: 14
+  Updated: 2026-12-05T17:01:21Z
+  Total Products: 15
 - [Baby Boys Long Sleeve Rompers](https://kidsely.com/collections/baby-boys-long-sleeve-rompers)
-  Updated: 2026-11-25T21:42:59Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 7
 - [Toddler Girls Bamboo Pajamas](https://kidsely.com/collections/toddler-girls-bamboo-pajamas)
-  Updated: 2026-11-22T12:14:22Z
+  Updated: 2026-12-04T12:17:38Z
   Total Products: 6
 - [Baby Girls Winter Jumpsuits](https://kidsely.com/collections/baby-girls-winter-jumpsuits): Cozy hooded plush jumpsuits to keep your baby girl warm all winter. Soft, fluffy fleece one-pieces with bear ears, front zippers and sweet prints — perfect for cold days, holiday photos and everyday snuggles.
   Updated: 2026-11-16T17:21:47Z
@@ -2394,22 +2189,22 @@
   Updated: 2026-11-16T17:21:55Z
   Total Products: 14
 - [Valentine's Day Baby Apparel](https://kidsely.com/collections/valentines-day-baby-apparel): Shop Valentine's Day baby clothes at Kidsely — heart print rompers, tulle dresses and red Mary Janes for babies and toddlers.
-  Updated: 2026-11-26T12:44:08Z
-  Total Products: 20
+  Updated: 2026-12-05T18:06:01Z
+  Total Products: 22
 - [Holiday Gift Guide](https://kidsely.com/collections/christmas-gift-guide): Our favorite gifts for the little ones on your list — Christmas Eve pajamas they will wear tonight, matching sister sets, baby’s first Christmas outfits, and party dresses. Order by Dec 12 for delivery by Christmas.
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 109
 - [Baby's First Christmas](https://kidsely.com/collections/babys-first-christmas): Keepsake outfits for baby’s very first Christmas.
-  Updated: 2026-11-25T16:05:02Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 9
 - [Stocking Stuffers](https://kidsely.com/collections/stocking-stuffers): Cozy moccasins and festive socks, perfect for stockings.
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-03T12:17:16Z
   Total Products: 13
 - [Matching Sibling Outfits](https://kidsely.com/collections/matching-sibling-outfits): Coordinated outfits for siblings, made for Christmas morning photos.
-  Updated: 2026-11-27T12:18:14Z
-  Total Products: 64
+  Updated: 2026-12-05T12:15:59Z
+  Total Products: 65
 - [Playwear](https://kidsely.com/collections/playwear): Cozy sweatshirt and leggings sets for everyday play.
-  Updated: 2026-11-25T20:23:13Z
+  Updated: 2026-12-01T12:20:56Z
   Total Products: 26
 - [Personalized](https://kidsely.com/collections/personalized): Custom-embroidered sweaters and blankets, made with baby's name.
   Updated: 2026-11-25T02:00:21Z
@@ -2418,10 +2213,10 @@
   Updated: 2026-11-24T17:42:28Z
   Total Products: 27
 - [Family](https://kidsely.com/collections/family): Matching outfits and gifts for cousins, siblings, and auntie's favorites.
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 18
 - [Christmas Matching Sibling Outfits](https://kidsely.com/collections/christmas-matching-sibling-outfits): Coordinated Christmas outfits for siblings, made for Christmas morning photos.
-  Updated: 2026-11-27T12:18:14Z
+  Updated: 2026-12-05T12:15:59Z
   Total Products: 19
 
 ## Blogs
@@ -3020,6 +2815,30 @@
     Author: User
   - [Discover the Charm of Baby Fashion with the Ribbed Summer Tank and Shorts Floral Set](https://kidsely.com/blogs/news/discover-the-charm-of-baby-fashion-with-the-ribbed-summer-tank-and-shorts-floral-set): Discover the Charm of Baby Fashion with the Ribbed Summer Tank and Shorts Floral Set
     Updated: 2026-11-28T00:02:24Z
+    Author: User
+  - [How to Keep Your Baby Cozy in Fall with a Floral Jumpsuit](https://kidsely.com/blogs/news/how-to-keep-your-baby-cozy-in-fall-with-a-floral-jumpsuit): How to Keep Your Baby Cozy in Fall with a Floral Jumpsuit
+    Updated: 2026-11-30T00:03:50Z
+    Author: User
+  - [Essential Tips for Choosing Infant and Toddler Mesh Knit Sneakers](https://kidsely.com/blogs/news/essential-tips-for-choosing-infant-and-toddler-mesh-knit-sneakers): Essential Tips for Choosing Infant and Toddler Mesh Knit Sneakers
+    Updated: 2026-11-30T06:00:28Z
+    Author: Kidsely
+    Tags: baby footwear, choosing the right sneakers, infant shoe tips, infants, mesh shoes, sneakers, toddler sneakers, toddlers
+  - [Charming Winter Warmth for Our Little Ones: Styling the Pink Cable Knit Sweater Dress](https://kidsely.com/blogs/news/charming-winter-warmth-for-our-little-ones-styling-the-pink-cable-knit-sweater-dress): Charming Winter Warmth for Our Little Ones: Styling the Pink Cable Knit Sweater Dress
+    Updated: 2026-12-01T08:00:28Z
+    Author: Kidsely
+    Tags: baby girl fashion tips, cable knit, dress, kids clothing, pink sweater, stylish winter outfits, sweater, winter
+  - [Why Every Parent Needs the Unisex Baby Golf Romper for Their Little On-The-Go Pro](https://kidsely.com/blogs/news/why-every-parent-needs-the-unisex-baby-golf-romper-for-their-little-on-the-go-pro): Why Every Parent Needs the Unisex Baby Golf Romper for Their Little On-The-Go Pro
+    Updated: 2026-12-03T00:03:39Z
+    Author: Kidsely
+    Tags: baby, baby clothes, best baby romper for travel, comfortable baby apparel for active kids, golf, romper, toddler outfits, unisex baby
+  - [Styling Ideas for Your Little One Using the Daddy's Girl 2-Piece Fall Outfit](https://kidsely.com/blogs/news/styling-ideas-for-your-little-one-using-the-daddys-girl-2-piece-fall-outfit): Styling Ideas for Your Little One Using the Daddy's Girl 2-Piece Fall Outfit
+    Updated: 2026-12-03T00:04:30Z
+    Author: User
+  - [Unveiling the Adorable Southern Charm in Our Unisex Baby Smocked South Carolina Map Romper](https://kidsely.com/blogs/news/unveiling-the-adorable-southern-charm-in-our-unisex-baby-smocked-south-carolina-map-romper): Unveiling the Adorable Southern Charm in Our Unisex Baby Smocked South Carolina Map Romper
+    Updated: 2026-12-04T00:03:34Z
+    Author: User
+  - [Dress Your Baby in Adorable Comfort with the Seamless Knit Overalls and Hat Set](https://kidsely.com/blogs/news/dress-your-baby-in-adorable-comfort-with-the-seamless-knit-overalls-and-hat-set): Dress Your Baby in Adorable Comfort with the Seamless Knit Overalls and Hat Set
+    Updated: 2026-12-05T00:02:18Z
     Author: User
 
 ## Store Pages
