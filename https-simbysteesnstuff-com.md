@@ -8,7 +8,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-04-27T19:41:54Z
 - Contact Email: simbysteesnstuff@gmail.com
-- Updated At: 2026-11-29T00:46:00.757Z
+- Updated At: 2026-12-06T00:49:16.413Z
 
 ## Products
 
@@ -900,7 +900,7 @@ Running late? At least you’ll look good doing it.
   Image: https://cdn.shopify.com/s/files/1/0939/0460/1407/files/Cute_Dog_20oz_Tumbler.jpg?v=1760898294
   Price: $19.99 USD
 - [Hot Cocoa Season Sweatshirt – Cozy Christmas Graphic Apparel](https://simbysteesnstuff.com/products/hot-cocoa-season-graphic-sweatshirt): Stay festive with our Hot Cocoa Season Sweatshirt! Cozy Christmas sweatshirt with a cute snowman in hot chocolate perfect for the holidays.
-  Updated: 2026-11-14T15:29:11Z
+  Updated: 2026-11-29T21:42:56Z
   Vendor: SimbysTeesNStuff
   Product Type: Sweatshirts
   Availability: Available
@@ -1638,7 +1638,7 @@ Running late? At least you’ll look good doing it.
   Image: https://cdn.shopify.com/s/files/1/0939/0460/1407/files/Busier_Than_a_Cucumber_in_a_Women_s_Prison_Funny_T-Shirt-white.png?v=1780854301
   Price: $23.99 USD
 - [I May Be Wrong But I Doubt It Graphic T-Shirt | Funny Sarcastic Tee](https://simbysteesnstuff.com/products/i-may-be-wrong-but-i-doubt-it-graphic-t-shirt): Shop the I May Be Wrong But I Doubt It graphic tee — bold, witty, and relatable. Perfect for sarcasm lovers, confident personalities, and everyday wear.
-  Updated: 2026-11-14T14:30:02Z
+  Updated: 2026-12-02T02:07:52Z
   Vendor: SimbysTeesNStuff
   Product Type: T-Shirts
   Availability: Available
@@ -2320,28 +2320,28 @@ Running late? At least you’ll look good doing it.
   Updated: 2026-10-11T14:33:32Z
   Total Products: 17
 - [Women’s Collection of Graphic T-Shirts & Sweatshirts](https://simbysteesnstuff.com/collections/women): Shop bold and trendy women’s graphic t-shirts and sweatshirts. Soft, stylish, and made to express your mood—find your new favorite graphic top today.
-  Updated: 2026-11-26T20:47:08Z
-  Total Products: 440
+  Updated: 2026-12-05T22:24:50Z
+  Total Products: 450
 - [Men’s Graphic Tees, T-Shirts & Sweatshirts – Built for Self-Expression](https://simbysteesnstuff.com/collections/men): Shop men’s graphic tees, t-shirts, and sweatshirts designed for bold style and everyday comfort. Streetwear-inspired pieces made for self-expression.
-  Updated: 2026-11-24T00:21:30Z
-  Total Products: 131
+  Updated: 2026-12-05T22:24:50Z
+  Total Products: 133
 - [Sarcastic Graphic T-Shirts — Bold, Witty & Funny Styles](https://simbysteesnstuff.com/collections/quotes-sayings): Shop sarcastic graphic tees with passive-aggressive quotes, funny humor, and brutally honest sayings made for bold personalities who stand out.
-  Updated: 2026-11-25T18:29:45Z
-  Total Products: 77
+  Updated: 2026-12-04T13:00:32Z
+  Total Products: 79
 - [Holiday Graphic T-Shirts & Sweatshirts Collection](https://simbysteesnstuff.com/collections/holidays): Shop holiday graphic t-shirts and sweatshirts for Christmas, Halloween, Easter, Thanksgiving, and more. Festive styles for every season.
-  Updated: 2026-11-28T15:58:24Z
+  Updated: 2026-12-03T12:20:32Z
   Total Products: 239
 - [Shop By Theme](https://simbysteesnstuff.com/collections/shop-by-theme): Browse graphic tees and sweatshirts organized by theme. Find the perfect design for your style at Simby's Tees N Stuff.
-  Updated: 2026-10-06T21:55:30Z
-  Total Products: 1
+  Updated: 2026-12-04T12:44:46Z
+  Total Products: 2
 - [Pride Collection LGBTQIA+ Graphic T-Shirts](https://simbysteesnstuff.com/collections/pride): Shop LGBTQIA+ Pride graphic tees and inclusive apparel celebrating love, identity, and self-expression. Bold designs for Pride Month and every day.
   Updated: 2026-08-15T20:20:22Z
   Total Products: 2
 - [Graphic T-Shirts & Sweatshirts for Adults — Attitude & Humor](https://simbysteesnstuff.com/collections/adults-only): Shop Adults Only graphic tees and sweatshirts with bold humor, edgy attitude, and unapologetic designs made for adults who love to stand out.
-  Updated: 2026-11-25T18:29:45Z
-  Total Products: 79
+  Updated: 2026-12-04T13:00:32Z
+  Total Products: 84
 - [Witchy Vibes Collection of Graphic Apparel](https://simbysteesnstuff.com/collections/witchy-vibes): Channel your inner magic with our Witchy Vibes Collection of t-shirts— where mystical meets modern. Whether you're into moon phases, tarot cards or crystals .
-  Updated: 2026-11-26T20:47:08Z
+  Updated: 2026-12-02T12:19:32Z
   Total Products: 20
 - [4/20 Graphic T-Shirts & High Vibes Sweatshirts](https://simbysteesnstuff.com/collections/4-20-): Shop 4/20 graphic tees and sweatshirts designed for the chill, the bold, and the unapologetically elevated. Funny -inspired styles for every mood.
   Updated: 2026-09-18T21:52:26Z
@@ -2356,8 +2356,8 @@ Running late? At least you’ll look good doing it.
   Updated: 2026-11-15T13:03:04Z
   Total Products: 65
 - [New Releases - T-Shirts, Sweatshirts & More](https://simbysteesnstuff.com/collections/new-releases): Shop our latest new releases featuring fresh graphic tees, sweatshirts, tumblers, mugs, and wind spinners with trendy designs and bold style.
-  Updated: 2026-11-28T15:58:24Z
-  Total Products: 285
+  Updated: 2026-12-05T22:28:12Z
+  Total Products: 297
 - [Tester Tees & Tumblers  – One-of-a-Kind Samples](https://simbysteesnstuff.com/collections/ready-to-ship-ts): Unique tester shirts featuring sample prints and one-off designs. Ready to ship with possible minor imperfections noted in listing.
   Updated: 2026-11-13T21:38:15Z
   Total Products: 5
@@ -2365,13 +2365,13 @@ Running late? At least you’ll look good doing it.
   Updated: 2026-10-11T14:51:03Z
   Total Products: 6
 - [Mugs - 15oz](https://simbysteesnstuff.com/collections/15-oz-mug): Shop 15oz graphic mugs with bold, funny, and unique designs. Perfect for coffee and tea lovers. Find your favorite at Simby's Tees N Stuff.
-  Updated: 2026-07-08T20:15:15Z
-  Total Products: 0
+  Updated: 2026-12-05T21:43:18Z
+  Total Products: 1
 - [Mugs, Tumblers & Wind Spinners](https://simbysteesnstuff.com/collections/tumblers): From cozy sips to outdoor charm, this collection has it all! Find stylish mugs for your coffee, durable tumblers wind spinners to brighten up your yard.
   Updated: 2026-11-14T17:08:40Z
   Total Products: 9
 - [Christmas T-Shirts & Cozy Sweatshirts Collection](https://simbysteesnstuff.com/collections/christmas): Shop our Christmas Collection of graphic t-shirts & cozy sweatshirts! Perfect for holiday parties, gifts & festive cheer. Available for men, women & kids.
-  Updated: 2026-11-28T15:58:24Z
+  Updated: 2026-11-29T21:42:26Z
   Total Products: 170
 - [Awareness Collection of Graphic Apparel](https://simbysteesnstuff.com/collections/awareness): Shop awareness graphic tees and sweatshirts supporting cancer, mental health, suicide prevention, and more. Wear your support and inspire change.
   Updated: 2026-11-24T00:24:25Z
@@ -2386,14 +2386,14 @@ Running late? At least you’ll look good doing it.
   Updated: 2026-11-15T15:31:23Z
   Total Products: 45
 - [Shop All](https://simbysteesnstuff.com/collections/front-page): Simby's Tees N Stuff is your ultimate destination for cool graphic tees, sweatshirts & accessories. Bold prints, clever sayings & quality styles that stand out.
-  Updated: 2026-11-28T15:58:24Z
-  Total Products: 633
+  Updated: 2026-12-05T22:24:50Z
+  Total Products: 648
 - [Wind Spinners](https://simbysteesnstuff.com/collections/wind-spinners): Bring your outdoor space to life with our beautifully crafted 10" wind spinners, designed to add movement, color, and personality to any garden, patio, or porch. Made from durable stainless steel, these decorative spinners are built to withstand the elements while creating a mesmerizing display as they catch the breeze and sunlight. Each wind spinner features vibrant artwork and intricate designs that reflect light beautifully, creating a stunning visual effect from every angle. Whether you're decorating your backyard, flower beds, front porch, or gifting one to someone who loves unique outdoor décor, these spinners make the perfect statement piece. Easy to hang and designed for lasting beauty, our stainless steel wind spinners are a simple way to add charm and character to your outdoor décor. Perfect for year-round display, they make thoughtful gifts for birthdays, holidays, housewarmings, or anyone who enjoys adding a little magic and motion to their space.
   Updated: 2026-09-04T14:12:44Z
   Total Products: 1
-- [Animal Collection of Graphic T-Shirts & Sweatshirts](https://simbysteesnstuff.com/collections/animals-graphic-apparel): Shop animal graphic t-shirts and cozy sweatshirts featuring dogs, cats, cows, chickens & more. Soft, fun designs for pet lovers & farm fans!
-  Updated: 2026-11-25T18:29:45Z
-  Total Products: 280
+- [Animal Graphic T-Shirts & Sweatshirts](https://simbysteesnstuff.com/collections/animals-graphic-apparel): Shop animal graphic t-shirts and sweatshirts with dogs, cats, cows, chickens & more. Pressed-to-order apparel and gifts for pet lovers and farm fans.
+  Updated: 2026-12-05T22:24:50Z
+  Total Products: 281
 - [Thanksgiving Graphic Tees & Cozy Sweatshirt Collection](https://simbysteesnstuff.com/collections/thanksgiving-themed-apparel): Shop festive Thanksgiving shirts, fall graphic tees & cozy sweatshirts. Perfect for family gatherings, Friendsgiving, or gifting this holiday season!
   Updated: 2026-10-27T11:23:35Z
   Total Products: 13
@@ -2401,10 +2401,10 @@ Running late? At least you’ll look good doing it.
   Updated: 2026-10-11T14:29:25Z
   Total Products: 6
 - [Easter Graphic T-shirt Collection](https://simbysteesnstuff.com/collections/easter-collection): Celebrate spring with our Easter graphic tees and sweatshirts! Cute bunny prints, pastel designs & cozy fits—perfect for Easter brunch or gifting.
-  Updated: 2026-09-07T22:11:27Z
-  Total Products: 11
+  Updated: 2026-12-01T13:37:09Z
+  Total Products: 12
 - [New Year's Graphic T-Shirt and Sweatshirt Collection](https://simbysteesnstuff.com/collections/new-years-collection): Celebrate in Style. Shop our New Year’s Graphic T-Shirt & Sweatshirt Collection is all about fresh starts, bold energy, and celebrating every moment that’s ahead.
-  Updated: 2026-11-23T16:28:19Z
+  Updated: 2026-12-03T12:20:32Z
   Total Products: 14
 - [Valentines Day Graphic T-Shirt & Sweatshirt Collection](https://simbysteesnstuff.com/collections/valentines-day-graphic-t-shirt-sweatshirt-collection): Get ready to fall in love with our Valentine’s Day graphic t-shirts and sweatshirts, designed to make your outfit as sweet as the season!
   Updated: 2026-11-24T00:26:58Z
@@ -2413,7 +2413,7 @@ Running late? At least you’ll look good doing it.
   Updated: 2026-07-09T02:49:19Z
   Total Products: 1
 - [On  — Graphic T-Shirts & Sweatshirts](https://simbysteesnstuff.com/collections/): Shop discounted graphic tees, sweatshirts & more at SimbysTeesNStuff. Bold prints, premium quality, limited stock grab your favorites before they're gone.
-  Updated: 2026-11-24T00:30:43Z
+  Updated: 2026-12-03T13:52:42Z
   Total Products: 46
 - [Occupation Themed Graphic T-Shirts](https://simbysteesnstuff.com/collections/occupation-themed-graphic-t-shirts): Shop occupation-themed graphic tees for teachers, nurses, first responders, and more with funny, stylish designs that celebrate what you do.
   Updated: 2026-11-15T14:53:02Z
@@ -2430,8 +2430,8 @@ Running late? At least you’ll look good doing it.
 - [Build Your Own Apparel](https://simbysteesnstuff.com/collections/build-your-own-apparel): Our Build Your Own Apparel collection lets you customize your favorite t-shirts, sweatshirts, hoodies, tank tops, and more by choosing one of our designs.
   Updated: 2026-11-15T13:03:04Z
   Total Products: 8
-- [Highland Cow Collection T-Shirts &  More](https://simbysteesnstuff.com/collections/highland-cow-collection-t-shirts-more): Shop Highland cow graphic tees for kids & adults. Soft, cute farm animal designs pressed to order. Find your moo-worthy style at SimbysTeesNStuff.
-  Updated: 2026-11-20T14:47:39Z
+- [Highland Cow T-Shirts & More](https://simbysteesnstuff.com/collections/highland-cow-collection-t-shirts-more): Shop Highland cow t-shirts for adults and kids. Cute graphic tees pressed to order, with farm-inspired designs and gifts for cow lovers.
+  Updated: 2026-12-02T01:48:41Z
   Total Products: 85
 - [Toddler Graphic T-Shirts & Sweatshirts Collection](https://simbysteesnstuff.com/collections/toddler-graphic-t-shirts-sweatshirts-collection): Shop toddler graphic tees & sweatshirts with playful, colorful designs. Pressed to order on soft, comfy blanks. Perfect for gifting or everyday wear.
   Updated: 2026-11-01T14:33:35Z
@@ -2440,16 +2440,16 @@ Running late? At least you’ll look good doing it.
   Updated: 2026-11-28T15:58:24Z
   Total Products: 50
 - [Seasons Collection - Spring, Summer, Fall and Winter](https://simbysteesnstuff.com/collections/seasons-collection-spring-summer-fall-and-winter): Shop seasonal graphic tees & sweatshirts for spring, summer, fall & winter. Playful pressed-to-order designs for men, women & kids. Style for every season.
-  Updated: 2026-10-20T22:02:47Z
-  Total Products: 31
+  Updated: 2026-12-01T22:36:37Z
+  Total Products: 32
 - [Summer Collection Graphic T-Shirts](https://simbysteesnstuff.com/collections/summer-collection-graphic-t-shirts): Shop summer graphic tees with bold, playful designs. Pressed to order for men, women & kids. Bright, fun styles made for warm weather and good vibes.
   Updated: 2026-10-11T14:25:13Z
   Total Products: 11
 - [Spring Collection Graphic T-Shirts & Sweatshirts](https://simbysteesnstuff.com/collections/spring-collection-graphic-t-shirts): Shop spring graphic tees & sweatshirts with fresh, playful designs. Pressed to order for men, women & kids. Bright styles perfect for the new season.
-  Updated: 2026-10-14T20:14:53Z
-  Total Products: 2
+  Updated: 2026-12-01T22:36:37Z
+  Total Products: 3
 - [Winter Collection Graphic T-Shirt & Sweatshirts](https://simbysteesnstuff.com/collections/winter-collection-graphic-t-shirt-sweatshirts): Shop winter graphic tees & sweatshirts with bold seasonal designs. Pressed to order for men, women & kids. Perfect for gifting or cozy cold-weather style.
-  Updated: 2026-10-18T22:40:03Z
+  Updated: 2026-11-29T21:42:26Z
   Total Products: 22
 - [Dog Collection](https://simbysteesnstuff.com/collections/dog-collection): Shop dog graphic tees featuring lovable breeds, wildflowers, and cottagecore charm. Find your favorite pup or a gift for dog lovers at SimbysTeesNStuff.
   Updated: 2026-10-16T14:46:03Z
@@ -2532,13 +2532,15 @@ Running late? At least you’ll look good doing it.
 ## Policies
 
 - [Privacy Policy](https://simbysteesnstuff.com/policies/privacy-policy)
-  Updated: 2026-10-30T08:54:32Z
+  Updated: 2026-12-04T19:04:39Z
 - [Shipping Policy](https://simbysteesnstuff.com/policies/shipping-policy)
   Updated: 2026-11-14T20:41:41Z
 - [Refund Policy](https://simbysteesnstuff.com/policies/refund-policy)
   Updated: 2026-03-18T15:02:48Z
 - [Terms of Service](https://simbysteesnstuff.com/policies/terms-of-service)
   Updated: 2025-05-11T18:16:49Z
+- [Contact Information](https://simbysteesnstuff.com/policies/contact-information)
+  Updated: 2026-12-04T19:04:45Z
 
 ## Optional
 
