@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-08-28T21:36:06Z
 - Contact Email: arjun@botanicalbottles.com
-- Updated At: 2026-11-29T00:38:34.185Z
+- Updated At: 2026-12-06T00:40:31.878Z
 
 ## Bulk Glass Packaging & Component Supply
 Botanical Bottles is a wholesale supplier of commercial-grade glass packaging and precision closures. We specialize in providing reliable, high-volume inventory for cosmetic brands, essential oil producers, skincare lines, and wellness manufacturers who need a consistent supply of premium components.
@@ -117,19 +117,19 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/1oz-amber-boston-round-360-bottles-per-case-bottle-cosmetic-pack-502421.jpg?v=1730413433
   Price: $0.19 USD
 - [2oz Glass Amber Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/empty-2oz-amber-brown-boston-round-bottles-case-of-240-pcs): Wholesale 2oz Amber glass Boston Round bottles in 240 Pcs. Durable glass containers for cosmetics & formulations.
-  Updated: 2026-10-15T08:24:58Z
+  Updated: 2026-12-02T20:23:23Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Bottle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/2oz-amber-boston-round-240-bottles-per-case-bottle-cosmetic-pack-927269.jpg?v=1730413538
   Price: $0.25 USD
 - [1oz Glass Clear Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/1oz-flint-clear-boston-round): Wholesale 1oz Clear glass Boston Round bottles in 360 Pcs. Durable glass containers for cosmetics & formulations.
-  Updated: 2026-11-25T01:11:26Z
+  Updated: 2026-12-02T20:58:58Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Bottle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/1oz_BR_Flint_c39854c8-d85f-4a46-899d-4150f89eac67.jpg?v=1710972233
-  Price: $0.15 USD
+  Price: $0.18 USD
 - [2oz Glass Clear Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/2oz-glass-flint-clear-boston-round-case-of-240-pcs): Wholesale 2oz Clear glass Boston Round bottles in 240 Pcs. Durable glass containers for cosmetics & formulations.
   Updated: 2026-10-15T08:25:11Z
   Vendor: Botanical Bottles
@@ -152,14 +152,14 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/boston-round-4oz-flint_6b4c57e3-08e2-40ef-9da0-6ba25fe2dbba.jpg?v=1711132346
   Price: $0.39 USD
 - [1oz Amber Glass Straight-Sided Cream Jar | Wholesale Pack...](https://botanicalbottles.com/products/1oz-amber-cream-jar-with-lid-and-liner-case-of-288pcs): Order bulk 1oz Amber glass Straight-Sided Cream Jar bottles with matching 48/400 Black Metal Screw Cap in 288 Pcs. Built for essential oils & skincare.
-  Updated: 2026-11-12T23:05:36Z
+  Updated: 2026-11-30T22:41:01Z
   Vendor: Botanical Bottles
   Product Type: Complete Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/COSMETIC-PACK-8.jpg?v=1711133008
   Price: $0.38 USD
 - [2oz Amber Glass Straight-Sided Cream Jar | Wholesale Pack...](https://botanicalbottles.com/products/2oz-amber-cream-jar-with-lid-and-liner-case-of-120pcs): Order bulk 2oz Amber glass Straight-Sided Cream Jar bottles with matching 53/400 Black Metal Screw Cap in 120 Pcs. Built for essential oils & skincare.
-  Updated: 2026-10-20T14:40:25Z
+  Updated: 2026-11-30T22:41:07Z
   Vendor: Botanical Bottles
   Product Type: Complete Sets
   Availability: Available
@@ -222,7 +222,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/0007_15_ml_euro_blue.jpg?v=1725568813
   Price: $0.14 USD
 - [15ml Cobalt Blue Glass Euro Round | 18/415 Black Tamper-E...](https://botanicalbottles.com/products/15ml-euro-blue-with-cap): Order bulk 15ml Cobalt Blue Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 312 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-10-15T08:24:39Z
+  Updated: 2026-12-01T21:51:32Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
@@ -236,7 +236,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/0010_15_ml_euro_amber.jpg?v=1725568895
   Price: $0.16 USD
 - [15ml Amber Glass Euro Round | 18/415 Black Tamper-Evident...](https://botanicalbottles.com/products/15ml-euro-black-tamper-evodent-orifice-reducer-cap-312-sets-per-case): Order bulk 15ml Amber Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 312 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-10-15T08:24:43Z
+  Updated: 2026-11-30T22:41:06Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
@@ -390,7 +390,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/2oz-flint-boston-round-with-fine-mist-sprayer-white.jpg?v=1719531114
   Price: $0.48 USD
 - [2oz Amber Glass Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/2oz-empty-amber-brown-boston-round-20-400-black-fine-mist-sprayer-set-combination): Order bulk 2oz Amber glass Boston Round bottles with matching 20/400 Black Fine-Mist Sprayer in 720 Pcs. Built for essential oils & skincare.
-  Updated: 2026-10-15T08:24:39Z
+  Updated: 2026-12-04T00:34:14Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Set
   Availability: Available
@@ -467,42 +467,42 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/1_oz_boston_round_blue.jpg?v=1761714377
   Price: $0.25 USD
 - [10ml Amber Glass Euro Round | 18/415 Black Tamper-Evident...](https://botanicalbottles.com/products/10ml-amber-euro-round-18-415-tamper-evident-orifice-reducer-caps-192-sets-per-case): Order bulk 10ml Amber Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 192 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-10-20T01:17:54Z
+  Updated: 2026-12-01T21:51:34Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/10mlAmberEuro_BlackTamperEvidentCap.jpg?v=1773434899
   Price: $0.27 USD
 - [10ml Clear Glass Euro Round | 18/415 Black Tamper-Evident...](https://botanicalbottles.com/products/10ml-flint-euro-round-18-415-tamper-evident-orifice-reducer-caps-256-sets-per-case): Order bulk 10ml Clear Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 256 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-10-15T08:24:15Z
+  Updated: 2026-12-01T21:51:54Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/10mlClearEuro_BlackTamperEvidentCap.jpg?v=1773434860
   Price: $0.27 USD
 - [10ml Cobalt Blue Glass Euro Round | 18/415 Black Tamper-E...](https://botanicalbottles.com/products/10ml-cobalt-blue-euro-round-18-415-tamper-evident-orifice-reducer-caps-192-sets-per-case): Order bulk 10ml Cobalt Blue Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 192 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-10-15T08:24:17Z
+  Updated: 2026-12-01T21:51:34Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/10mlBlueEuro_BlackTamperEvidentCap.jpg?v=1773434828
   Price: $0.27 USD
 - [5ml Amber Glass Euro Round | 18/415 Black Tamper-Evident ...](https://botanicalbottles.com/products/5ml-amber-euro-round-18-415-tamper-evident-orifice-reducer-caps-255-sets-per-case): Order bulk 5ml Amber Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 255 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-11-11T16:26:10Z
+  Updated: 2026-12-01T21:51:35Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/5mlAmberEuro_BlackTamperEvidentCap.jpg?v=1773434767
   Price: $0.26 USD
 - [5ml Amber Glass Euro Round | 18/415 Black Tamper-Evident ...](https://botanicalbottles.com/products/5ml-amber-euro-round-18-415-tamper-evident-orifice-reducer-caps-255-sets-per-case-1): Order bulk 5ml Amber Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 255 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-10-15T08:24:01Z
+  Updated: 2026-12-01T21:51:48Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/5mlBlueEuro_BlackTamperEvidentCap.jpg?v=1773434733
   Price: $0.26 USD
 - [5ml Clear Glass Euro Round | 18/415 Black Tamper-Evident ...](https://botanicalbottles.com/products/5ml-flint-euro-round-18-415-tamper-evident-orifice-reducer-caps-255-sets-per-case): Order bulk 5ml Clear Glass Euro Round bottles with matching 18/415 Black Tamper-Evident Dropper Caps in 255 Pcs. Ideal for essential oils & extracts.
-  Updated: 2026-10-15T08:24:08Z
+  Updated: 2026-12-01T21:51:32Z
   Vendor: Botanical Bottles
   Product Type: Euro Round Set
   Availability: Available
@@ -565,7 +565,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/DSCF6535-Edit.jpg?v=1753469416
   Price: $0.18 USD
 - [28/400 Black Phenolic Screw Cap | Wholesale Packaging](https://botanicalbottles.com/products/28-400-black-phenolic-cap-30-pieces): Buy wholesale 28/400 Black Phenolic Screw Cap in 30 Pcs. Precision threaded for leak-resistant sealing.
-  Updated: 2026-10-15T08:23:49Z
+  Updated: 2026-12-04T11:51:23Z
   Vendor: Botanical Bottles
   Product Type: Caps & Dispensers
   Availability: Available
@@ -593,7 +593,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/bluewhitewhitespace.png?v=1761717094
   Price: $0.47 USD
 - [1oz Cobalt Blue Glass Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/1oz-30ml-glass-cobalt-blue-boston-round-black-dropper-360-bottles-per-case): Order bulk 1oz Cobalt Blue glass Boston Round bottles with matching 20/400 Black Glass Dropper in 360 Pcs. Built for essential oils & skincare.
-  Updated: 2026-10-15T08:23:44Z
+  Updated: 2026-11-30T22:41:07Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Set
   Availability: Available
@@ -649,7 +649,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/2ozAmberBoston_GraduatedDropperblack.jpg?v=1773436299
   Price: $0.44 USD
 - [4oz Amber Glass Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/4oz-glass-amber-boston-round-black-dropper): Order bulk 4oz Amber glass Boston Round bottles with matching 24/400 Black Glass Dropper in 128 Pcs. Built for essential oils & skincare.
-  Updated: 2026-10-21T20:06:56Z
+  Updated: 2026-12-01T13:57:36Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Set
   Availability: Available
@@ -768,7 +768,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/30mlClearEuro_BlackTamperEvidentCap.jpg?v=1773438600
   Price: $0.30 USD
 - [4oz Amber Glass Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/4oz-glass-amber-boston-round-22-400-sprayer-set): Order bulk 4oz Amber glass Boston Round bottles with matching 22/400 Black Fine-Mist Sprayer in 128 Pcs. Built for essential oils & skincare.
-  Updated: 2026-10-15T09:00:11Z
+  Updated: 2026-12-04T18:26:18Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Set
   Availability: Available
@@ -810,12 +810,12 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/8oz-Amber-Boston-with-Sprayer.jpg?v=1792088291
   Price: $0.57 USD
 - [8oz Amber Glass Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/8oz-glass-amber-boston-round-24-400-screw-cap-set): Order bulk 8oz Amber glass Boston Round bottles with matching 24/400 Black Screw Cap in 96 Pcs. Built for essential oils & skincare.
-  Updated: 2026-10-15T19:10:32Z
+  Updated: 2026-12-02T21:33:09Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/8oz-Amber-Boston-with-Cap.jpg?v=1792088291
-  Price: $0.49 USD
+  Price: $0.59 USD
 - [8oz Clear Glass Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/8oz-glass-clear-boston-round-24-400-sprayer-set): Order bulk 8oz Clear glass Boston Round bottles with matching 24/400 Black Fine-Mist Sprayer in 96 Pcs. Built for essential oils & skincare.
   Updated: 2026-10-15T19:10:52Z
   Vendor: Botanical Bottles
@@ -831,7 +831,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/8oz-Clear-Boston-with-Cap.jpg?v=1792088291
   Price: $0.52 USD
 - [24/400 Black Fine-Mist Sprayer | Wholesale Packaging](https://botanicalbottles.com/products/24-400-black-fine-mist-sprayer): Buy wholesale 24/400 Black Fine-Mist Sprayer in 48 Pcs. Precision threaded for leak-resistant sealing.
-  Updated: 2026-10-17T02:07:01Z
+  Updated: 2026-12-04T11:51:28Z
   Vendor: Botanical Bottles
   Product Type: Caps & Dispensers
   Availability: Available
@@ -845,14 +845,14 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/24-400_black_phenolic_cap.jpg?v=1791922190
   Price: $0.20 USD
 - [8oz Glass Amber Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/8oz-glass-amber-boston-round-bottle): Wholesale 8oz Amber glass Boston Round bottles in 96 Pcs. Durable glass containers for cosmetics & formulations.
-  Updated: 2026-10-15T19:11:36Z
+  Updated: 2026-12-02T21:32:37Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Bottle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/8oz-Amber-Boston.jpg?v=1792088291
-  Price: $0.36 USD
+  Price: $0.46 USD
 - [8oz Glass Clear Boston Round | Wholesale Packaging](https://botanicalbottles.com/products/8oz-glass-clear-boston-round-bottle): Wholesale 8oz Clear glass Boston Round bottles in 96 Pcs. Durable glass containers for cosmetics & formulations.
-  Updated: 2026-10-15T18:18:37Z
+  Updated: 2026-12-04T11:51:28Z
   Vendor: Botanical Bottles
   Product Type: Boston Round Bottle
   Availability: Available
@@ -929,7 +929,7 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Image: https://cdn.shopify.com/s/files/1/0818/8893/6251/files/4oz_amber_candle_jar_silver_metal_cap_130ml.jpg?v=1791922190
   Price: $0.50 USD
 - [58/400 Black Metal Screw Cap | Wholesale Packaging](https://botanicalbottles.com/products/58-400-black-metal-screw-cap): Buy wholesale 58/400 Black Metal Screw Cap in 63 Pcs. Precision threaded for leak-resistant sealing.
-  Updated: 2026-10-15T08:22:52Z
+  Updated: 2026-12-02T16:00:56Z
   Vendor: Botanical Bottles
   Product Type: Caps & Dispensers
   Availability: Available
@@ -968,49 +968,49 @@ Our catalog features highly standardized dimensions, making it easy to match our
 ## Collections
 
 - [Home page](https://botanicalbottles.com/collections/frontpage): Explore our full range of glass bottles, sprayers, droppers, closures & packaging supplies for cosmetics, oils, tinctures, serums, and DIY formulations.
-  Updated: 2026-11-25T12:13:17Z
+  Updated: 2026-12-03T12:13:50Z
   Total Products: 4
 - [Caps and Dispensers](https://botanicalbottles.com/collections/closures): Find bottle closures including screw caps, fine‑mist sprayers, droppers, tamper‑evident caps, and more  compatible with Euro rounds and Boston round bottles.
-  Updated: 2026-11-11T12:14:52Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 35
 - [Boston Rounds](https://botanicalbottles.com/collections/boston-rounds): Browse Boston round glass bottles in amber, clear, matte black, and more. Perfect for essential oils, serums, tinctures, and small‑batch liquids.
-  Updated: 2026-11-25T12:13:17Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 75
 - [Euro Rounds](https://botanicalbottles.com/collections/euro-rounds): Shop Euro round glass bottles in amber, clear, cobalt blue and more. Ideal for oils, aprayers , serums, tinctures, cosmetics, and liquid products.
   Updated: 2026-11-19T12:12:07Z
   Total Products: 43
 - [Complete Sets](https://botanicalbottles.com/collections/sets): Discover bottle sets with matching closures droppers, caps and sprayers included. Great for ready‑to‑fill products and packaging efficiency.
-  Updated: 2026-11-26T12:13:41Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 84
 - [Euro Round Sets](https://botanicalbottles.com/collections/euro-round-sets): Complete Euro round bottle sets with matching droppers, sprayers, and caps. Perfect for oils, tinctures, serums, and DIY cosmetics products.
   Updated: 2026-10-14T22:45:02Z
   Total Products: 1
 - [20-400 threaded bottles](https://botanicalbottles.com/collections/20-400-threaded-bottles): Glass bottles with 20-400 threads in amber, clear, and cobalt blue. Perfect for essential oils, serums, tinctures, and small-batch liquid products.
-  Updated: 2026-11-25T12:13:17Z
+  Updated: 2026-12-03T12:13:50Z
   Total Products: 4
 - [All](https://botanicalbottles.com/collections/all): Browse all glass bottles, droppers, sprayers, and closures. Boston and Euro rounds in amber, clear, and cobalt blue for DIY oils, serums, and tinctures.
-  Updated: 2026-11-26T12:13:41Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 119
 - [Smart Products Filter Index - Do not delete](https://botanicalbottles.com/collections/globofilter-best--products-index)
-  Updated: 2026-11-26T12:13:41Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 165
 - [Cobalt Blue](https://botanicalbottles.com/collections/cobalt-blue): Cobalt blue glass bottles for essential oils, tinctures, serums, and DIY cosmetics. Available as Boston rounds, Euro rounds, and full bottle sets.
   Updated: 2026-10-20T19:35:47Z
   Total Products: 16
 - [Amber](https://botanicalbottles.com/collections/amber): Amber glass bottles in Boston and Euro round styles. Ideal for oils, serums, tinctures, and DIY cosmetics. Available individually or in bulk sets.
-  Updated: 2026-11-19T12:12:07Z
+  Updated: 2026-12-03T12:13:50Z
   Total Products: 26
 - [Flint/Transparent](https://botanicalbottles.com/collections/clear): Shop clear glass bottles in Boston and Euro round styles. Perfect for serums, tinctures, oils, and DIY liquid products, available individually or in sets.
-  Updated: 2026-11-25T12:13:17Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 42
 - [Essential Oil and Aromatherapy](https://botanicalbottles.com/collections/essential-oil-and-skin-care)
-  Updated: 2026-11-26T12:13:41Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 92
 - [Beverages and other Liquids](https://botanicalbottles.com/collections/beverages-and-liquid-storage)
-  Updated: 2026-11-13T12:12:21Z
+  Updated: 2026-12-03T12:13:50Z
   Total Products: 24
 - [UV-Protected](https://botanicalbottles.com/collections/uv-protected)
-  Updated: 2026-11-26T12:13:41Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 75
 - [Candle and Cream Jars](https://botanicalbottles.com/collections/candle-and-cream-jars)
   Updated: 2026-11-26T12:13:41Z
@@ -1025,25 +1025,25 @@ Our catalog features highly standardized dimensions, making it easy to match our
   Updated: 2026-10-22T22:16:19Z
   Total Products: 9
 - [Sprayers](https://botanicalbottles.com/collections/sprayers)
-  Updated: 2026-11-11T12:14:52Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 8
 - [Screw Caps](https://botanicalbottles.com/collections/screw-caps)
-  Updated: 2026-11-02T04:51:13Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 13
 - [Tamper Evident](https://botanicalbottles.com/collections/tamper-evident)
   Updated: 2026-10-14T22:47:55Z
   Total Products: 5
 - [Dropper Bottles](https://botanicalbottles.com/collections/dropper-bottles)
-  Updated: 2026-10-29T11:15:57Z
+  Updated: 2026-12-02T12:15:41Z
   Total Products: 21
 - [Bottles and Jars](https://botanicalbottles.com/collections/bottles-and-jars)
-  Updated: 2026-11-26T12:13:41Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 129
 - [Sprayer Bottles](https://botanicalbottles.com/collections/sprayer-bottles)
-  Updated: 2026-10-29T11:15:57Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 15
 - [Skin-Care and More](https://botanicalbottles.com/collections/essential-oils-and-aromatherapy)
-  Updated: 2026-11-26T12:13:41Z
+  Updated: 2026-12-05T12:12:26Z
   Total Products: 92
 
 ## Blogs
