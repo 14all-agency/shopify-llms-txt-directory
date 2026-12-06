@@ -6,7 +6,7 @@
 - Timezone: America/Bogota
 - Created At: 2026-05-28T21:11:21Z
 - Contact Email: creativita.110@gmail.com
-- Updated At: 2026-11-28T00:19:15.910Z
+- Updated At: 2026-12-06T00:17:46.926Z
 
 ## Products
 
@@ -2719,8 +2719,8 @@
   Updated: 2026-11-14T22:49:17Z
   Total Products: 152
 - [OFERTAS Y DESCUENTOS](https://shopcreativita.com/collections/ofertas-y-descuentos): No dejes pasar el estilo que buscas a un precio irrepetible. Hemos seleccionado piezas clave en calzado, Salud, moda y tecnología con descuentos especiales por tiempo limitado. ¿Por qué aprovechar ahora? Precios Imbatibles: Calidad premium con el mejor ahorro. Seguridad Total: Pago Contra Entrega, Sistecrédito, tarjetas, PSE y transferencia. Despacho Inmediato: Recibe tu pedido sin largas esperas.
-  Updated: 2026-11-21T01:30:30Z
-  Total Products: 31
+  Updated: 2026-12-01T19:19:54Z
+  Total Products: 32
 - [Colección Nike: Estilo Urbano de Alta Gama](https://shopcreativita.com/collections/nike-rendimiento-y-maestria): En Creativita Shop, elegimos cada par de nuestra colección Nike buscando la máxima precisión y confort. Estilo urbano diseñado para quienes no se detienen. ¿Por qué elegirnos? Calidad Superior: Acabados premium en cada detalle. Compra Fácil y Segura: Pago Contra Entrega, PSE, tarjetas, transferencia y Sistecredito. Tu ritmo, tu elección.
   Updated: 2026-11-19T12:21:19Z
   Total Products: 79
@@ -2728,7 +2728,7 @@
   Updated: 2026-09-24T17:07:49Z
   Total Products: 107
 - [PERFUMERÍA](https://shopcreativita.com/collections/perfumeria): Explora perfumes, sets y fragancias para mujer, hombre y unisex en Creativita Shop. Compra en Colombia con opciones de pago flexibles.
-  Updated: 2026-11-24T15:48:38Z
+  Updated: 2026-12-01T20:26:40Z
   Total Products: 104
 - [UNIVERSO FEMENINO: Moda y Accesorios](https://shopcreativita.com/collections/universo-femenino-moda-y-accesorios): Bienvenida a nuestro espacio exclusivo para ti. En Universo Femenino hemos reunido todo lo necesario para complementar tu estilo en un solo lugar. Desde las últimas tendencias en moda urbana hasta los accesorios que marcan la diferencia en tu look diario. ¿Qué encuentras en esta colección? Moda Versátil: Camisetas, conjuntos, pantalonetas y prendas diseñadas para combinar comodidad y estilo. Accesorios Esenciales: El toque final para elevar cualquier outfit y resaltar tu personalidad. Calidad Garantizada: Materiales seleccionados para ofrecerte durabilidad en cada prenda. Variedad Constante: Actualizamos nuestra selección para que siempre encuentres algo nuevo. Compra fácil, recibe rápido: Olvídate de las complicaciones. Selecciona lo que te gusta, elige tu método de pago —incluyendo pago contra entrega— y recibe en la puerta de tu casa.
   Updated: 2026-11-21T19:22:29Z
@@ -2913,6 +2913,18 @@
     Updated: 2026-11-27T00:27:24Z
     Author: CREATIVITA SHOP
     Tags: compras, compras online, encontrar moda moderna, estilo de vida, estrategias de compra, moda, moda y tecnologia, ofertas y descuentos, perfumería, piezas de moda, salud y belleza, tecnología, tecnología adaptable, tendencias, tenis y calzado
+  - [Tendencias emergentes en perfumería: Cómo encontrar el aroma perfecto](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-emergentes-en-perfumeria-como-encontrar-el-aroma-perfecto): Tendencias emergentes en perfumería: Cómo encontrar el aroma perfecto
+    Updated: 2026-11-30T00:45:47Z
+    Author: CREATIVITA SHOP
+    Tags: aroma, cómo elegir perfume, compras online, estilo de vida, fragancias populares, mejores olores para regalar, moda y tecnologia, ofertas y descuentos, perfumería, perfumes, salud y belleza, tendencias, tendencias 2026, tenis y calzado
+  - [Tendencias en tenis y calzado que marcan el diseño contemporáneo](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-en-tenis-y-calzado-que-marcan-el-diseno-contemporaneo): Tendencias en tenis y calzado que marcan el diseño contemporáneo
+    Updated: 2026-12-02T00:42:09Z
+    Author: CREATIVITA SHOP
+    Tags: calzado, calzado urbano, compras online, diseño de sneakers, estilo de vida, moda contemporánea, moda y tecnologia, ofertas y descuentos, perfumería, salud y belleza, tendencias, tendencias de moda 2026, tenis, tenis y calzado, últimas tendencias en calzado
+  - [Consejos de experto para seleccionar productos de salud y belleza basados en tendencias](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/consejos-de-experto-para-seleccionar-productos-de-salud-y-belleza-basados-en-tendencias): Consejos de experto para seleccionar productos de salud y belleza basados en tendencias
+    Updated: 2026-12-04T00:30:25Z
+    Author: CREATIVITA SHOP
+    Tags: belleza, compras online, consejos de compra, cuidado de la piel, estilo de vida, moda y tecnologia, ofertas y descuentos, perfumería, productos de belleza, salud, salud y belleza, selección de productos de salud, tendencias, tendencias actuales en belleza, tenis y calzado
 
 ## Store Pages
 
