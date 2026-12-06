@@ -8,7 +8,7 @@
 - Contact Email: hello@aytexcel.com
 - Contact Phone: +91 98200 22205
 - Address: Esperanza, 1101/02, Linking Rd, next to Just in Time, Bandra West, Mumbai, Maharashtra 400050
-- Updated At: 2026-11-29T00:31:10.396Z
+- Updated At: 2026-12-06T00:34:08.637Z
 
 # Aytexcel — India's Premier Destination for Premium Home Projectors & Home Cinema
 
@@ -445,35 +445,35 @@ Our expert team is standing by to help you choose the perfect projector and scre
 ## Products
 
 - [Formovie Cinema Edge 4K UST Laser Projector | Aytexcel](https://aytexcel.com/products/formovie-cinema-edge): Formovie Cinema Edge 4K ultra short throw laser TV: 2100 ISO lumens, 80-150" image, Google TV with native Netflix, Wi-Fi 6. Official India warranty.
-  Updated: 2026-11-27T05:30:10Z
+  Updated: 2026-11-30T22:14:06Z
   Vendor: Formovie
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/cinema.jpg?v=1737455868
   Price: ₹257,500.00 INR
 - [Formovie R1 Full HD UST Laser Projector India | Aytexcel](https://aytexcel.com/products/formovie-r1): Formovie R1 ultra short throw laser projector: ALPD, 1600 ANSI lumens, Dolby Audio, TUV low blue light . Official India warranty, GST invoice.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-11-30T22:14:06Z
   Vendor: Formovie
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/R1.jpg?v=1737456756
   Price: ₹125,000.00 INR
 - [Formovie V10 4K Gaming Projector India | Aytexcel](https://aytexcel.com/products/formovie-v10): Formovie V10 4K projector: 2500 ANSI lumens, 240Hz refresh, 12ms latency, 15W subwoofer and Dolby Audio, autofocus. Official India warranty, GST invoice.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-11-30T22:14:09Z
   Vendor: Formovie
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/V104K.jpg?v=1737457082
   Price: ₹130,000.00 INR
 - [Xming Page One Google TV Projector India | Aytexcel](https://aytexcel.com/products/xming-page-one): Xming Page One Full HD projector: Google TV with  Netflix, 320 ISO lumens, 40-120" image, Boston Acoustics sound, autofocus. GST invoice.
-  Updated: 2026-11-27T05:30:11Z
+  Updated: 2026-12-01T21:18:58Z
   Vendor: Formovie
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/xming.jpg?v=1737457579
   Price: ₹32,000.00 INR
 - [JMGO N1 Ultra 4K Triple Laser Projector India | Aytexcel](https://aytexcel.com/products/jmgo-n1s-ultra): JMGO N1 Ultra in India: 4K RGB triple laser, 2,800 ISO lumens, 1600:1 contrast, auto alignment and Netflix-licensed Google TV. Official warranty, GST invoice.
-  Updated: 2026-11-27T05:30:11Z
+  Updated: 2026-12-01T21:19:00Z
   Vendor: JMGO
   Product Type: 
   Availability: Available
@@ -501,7 +501,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/41U36QmcNgL._SL1200.jpg?v=1737529976
   Price: ₹70,000.00 INR
 - [Fscreen Fresnel Iris ALR Screen for Long Throw | Aytexcel](https://aytexcel.com/products/fresnel-iris-series-magnetic-rollable-projection-screen-for-long-throw): Fscreen Fresnel Iris magnetic rollable ALR screen for long throw projectors: up to 85% ambient light rejection, 1.6 gain, 160° view. India stock.
-  Updated: 2026-11-27T05:30:13Z
+  Updated: 2026-12-02T19:30:25Z
   Vendor: Fscreen
   Product Type: 
   Availability: Available
@@ -513,7 +513,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
     Availability: Available
     Price: ₹140,000.00 INR
 - [Fscreen Fresnel Aura Rollable ALR Screen for UST | Aytexcel](https://aytexcel.com/products/formovie-fresnel): Fscreen Fresnel Aura magnetic rollable ALR screen for UST projectors: up to 85% light rejection, 1.6 gain, 160° viewing angle. India stock, GST invoice.
-  Updated: 2026-11-27T05:30:08Z
+  Updated: 2026-12-03T23:55:06Z
   Vendor: Fscreen
   Product Type: 
   Availability: Available
@@ -525,7 +525,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
     Availability: Available
     Price: ₹140,000.00 INR
 - [Fscreen Fresnel Aura FD Fixed Frame UST Screen | Aytexcel](https://aytexcel.com/products/fresnel-aura): Fscreen Fresnel Aura FD fixed frame ALR screen for UST projectors: 8-layer optics, up to 85% light rejection, 1.22mm frame. India stock, GST invoice.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-12-03T23:55:10Z
   Vendor: Fscreen
   Product Type: 
   Availability: Available
@@ -564,14 +564,14 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/TableStandJMGO2.jpg?v=1737962936
   Price: ₹18,999.00 INR
 - [Dangbei Atom Projector Stand, 360° Tilt | Aytexcel](https://aytexcel.com/products/dangbei-atom-stand): Dangbei Atom projector stand: tilt and rotate 360° to project on walls or ceilings, aluminium alloy, holds up to 8.8 lb, 3-step setup. India stock.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-12-03T23:55:10Z
   Vendor: Dangbei
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/stand.jpg?v=1737965123
   Price: ₹15,999.00 INR
 - [Dangbei Adjustable Projector Mount, 180° Tilt | Aytexcel](https://aytexcel.com/products/dangbei-ceiling-mount): Dangbei adjustable projector mount: over 180° tilt for ceiling viewing, two-arm aluminium alloy design holds up to 11 lb, 2-step assembly. India stock.
-  Updated: 2026-11-27T05:30:11Z
+  Updated: 2026-12-03T23:55:10Z
   Vendor: Dangbei
   Product Type: 
   Availability: Available
@@ -592,21 +592,21 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Untitled_design_-_2026-03-31T130632.227.jpg?v=1774942619
   Price: ₹185,000.00 INR
 - [Valerion VisionMaster Pro 2 4K Laser Projector | Aytexcel](https://aytexcel.com/products/valerion-vissionmaster-pro-2): Valerion VisionMaster Pro 2: 4K RGB triple-laser home cinema projector, 3000 ISO lumens, Google TV, built for films and gaming. India warranty, GST invoice.
-  Updated: 2026-11-27T05:30:08Z
+  Updated: 2026-12-01T21:19:04Z
   Vendor: Valerion
   Product Type: Long Throw Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/04.jpg?v=1748504197
   Price: ₹309,500.00 INR
 - [JMGO N1S Infinity Triple Laser Projector India | Aytexcel](https://aytexcel.com/products/jmgo-n1s-infinity): JMGO N1S Infinity: MALC 2.0 triple-laser projector with 2,250 ISO lumens, 1600:1 contrast and 110% BT.2020 colour. Official India warranty and GST invoice.
-  Updated: 2026-11-27T05:30:06Z
+  Updated: 2026-12-01T21:19:04Z
   Vendor: JMGO
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Untitleddesign_10.jpg?v=1748506317
   Price: ₹180,000.00 INR
 - [Valerion VisionMaster Plus 2 4K Laser Projector | Aytexcel](https://aytexcel.com/products/valerion-visionmaster-plus-2-4k-triple-laser-projector): Valerion VisionMaster Plus 2 4K RGB triple laser projector for home cinema. Buy from authorised India distributor Aytexcel: official warranty, GST invoice.
-  Updated: 2026-11-27T05:30:13Z
+  Updated: 2026-12-02T19:55:05Z
   Vendor: Valerion
   Product Type: Long Throw Projector
   Availability: Available
@@ -647,13 +647,6 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/photo.jpg?v=1784613631
   Price: ₹479,999.00 INR
-- [Hisense M2 Pro 4K Triple Laser Projector India | Aytexcel](https://aytexcel.com/products/hisense-m2-pro): Hisense M2 Pro: 4K triple-laser mini projector, 1,300 ANSI lumens, Dolby Vision, auto focus, keystone, AirPlay 2, Netflix and Disney+. Official India warranty.
-  Updated: 2026-11-27T05:30:10Z
-  Vendor: Hisense
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Untitled_design_-_2025-08-20T161548.594.jpg?v=1755686882
-  Price: ₹125,000.00 INR
 - [Vividstorm PRO Slimline Motorised UST ALR Screen | Aytexcel](https://aytexcel.com/products/pro-slimline-tension-screen-with-ultra-short-throw-ambient-light-rejecting-for-ust-alr-laser-projectors): Vividstorm PRO Slimline motorised drop-down tension ALR screen for UST laser projectors, in 100, 120 and 130 inch sizes. India stock, GST invoice.
   Updated: 2026-11-27T05:30:11Z
   Vendor: Vividstorm
@@ -685,7 +678,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
     Availability: Available
     Price: ₹340,000.00 INR
 - [Vividstorm Phantom In-Ceiling UST ALR Screen | Aytexcel](https://aytexcel.com/products/vividstorm-phantom-recessed-in-ceiling-motorized-tension-ust-alr-projector-screen): Vividstorm Phantom recessed in-ceiling motorised tension ALR screen for UST projectors: 0.6 gain, 170° viewing angle, silent motor. India stock, GST invoice.
-  Updated: 2026-11-27T05:30:11Z
+  Updated: 2026-11-30T08:11:35Z
   Vendor: Vividstorm
   Product Type: 
   Availability: Available
@@ -703,12 +696,12 @@ Our expert team is standing by to help you choose the perfect projector and scre
     Availability: Not Available
     Price: ₹310,000.00 INR
 - [Valerion VisionMaster Max 4K Laser Projector | Aytexcel](https://aytexcel.com/products/valerion-visionmaster-max-4k-triple-laser-projector): Valerion VisionMaster Max 4K RGB triple laser projector: 3500 ISO lumens, Dolby Vision, 110% Rec.2020, up to 300" image. India warranty, GST invoice.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-12-03T06:44:06Z
   Vendor: Valerion
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Instagram_posts_8.jpg?v=1762949490
-  Price: ₹485,000.00 INR
+  Price: ₹477,500.00 INR
 - [C1 Nano Smart Flip Laser TV Cabinet for UST | Aytexcel](https://aytexcel.com/products/c1-nano-compact-smart-flip-laser-tv-cabinet-for-ust-projector): C1 Nano compact smart flip laser TV cabinet for UST projectors: flip-open design with built-in LED ambient light, auto projector memory. India stock.
   Updated: 2026-11-27T05:30:07Z
   Vendor: AYTEXCEL 
@@ -724,7 +717,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/03_bde226e3-acd1-4fd0-b457-41d6c27d3c28.webp?v=1766472641
   Price: ₹85,000.00 INR
 - [Vividstorm S PRO P PLUS Floor Rising UST Screen | Aytexcel](https://aytexcel.com/products/vividstorm-s-pro-p-plus-motorized-tension-floor-rising-screen-made-for-ultra-short-throw-laser-projectors): Vividstorm S PRO P PLUS motorised floor rising ALR/CLR screen for UST laser projectors, 100 to 130 inch, rejects ceiling light. India stock, GST invoice.
-  Updated: 2026-11-27T05:30:13Z
+  Updated: 2026-12-03T23:55:11Z
   Vendor: Vividstorm
   Product Type: Screens
   Availability: Available
@@ -745,26 +738,33 @@ Our expert team is standing by to help you choose the perfect projector and scre
     Availability: Available
     Price: ₹280,000.00 INR
 - [Hisense XR10 4K Laser Projector, 6000 Lumens | Aytexcel](https://aytexcel.com/products/hisense-xr10): Hisense XR10 in India: 4K triple laser, up to 6,000 ANSI lumens, 65–300-inch image, optical zoom and lens shift. Official warranty, GST invoice, Bandra demo.
-  Updated: 2026-11-27T05:30:13Z
+  Updated: 2026-12-04T07:40:58Z
   Vendor: Hisense
   Product Type: Long Throw Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Untitled_design_12.png?v=1781158258
-  Price: ₹569,499.00 INR
+  Price: ₹475,000.00 INR
 - [AWOL Vision Aetherion Max 4K UST Projector | Aytexcel](https://aytexcel.com/products/aetherion-max-rgb-laser-ust-projector): AWOL Vision Aetherion Max 4K RGB laser UST projector: 3300 ISO lumens, up to 200" image, 6000:1 contrast, anti-RBE, VRR and 1ms latency. GST invoice.
-  Updated: 2026-11-27T05:30:06Z
+  Updated: 2026-11-30T22:14:14Z
   Vendor: AWOL Vision
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Untitled_1080x1080px_4.jpg?v=1777886288
   Price: ₹465,000.00 INR
 - [JMGO N3 Ultimate 4K Triple Laser Projector India | Aytexcel](https://aytexcel.com/products/jmgo-n3-ultimate): Buy the JMGO N3 Ultimate in India: 5,800 ISO lumens, MALC 5.0 4K triple laser, optical zoom, lens shift and AI gimbal. Official warranty and GST invoice.
-  Updated: 2026-11-27T05:30:11Z
+  Updated: 2026-12-03T23:55:12Z
   Vendor: JMGO
   Product Type: ULTRA LONG THROW PROJECTOR
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/jmgo-n3-ultimate-front-view_1400x1400_f67ad56e-1026-4f74-8db2-a9dc0ae3cd0b.webp?v=1780394348
   Price: ₹323,000.00 INR
+- [Hisense PX4 Pro 4K UST Laser Projector India | Aytexcel](https://aytexcel.com/products/hisense-px4-pro-4k-ultra-short-throw-projector): Hisense PX4 Pro 4K UST laser projector: 100 inches from about 45 cm, 3,500 ANSI lumens, 66W Devialet Dolby Atmos, 240Hz gaming. India warranty, GST invoice.
+  Updated: 2026-12-02T04:15:58Z
+  Vendor: Hisense
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/01_f7946ba4-5f94-4f6c-b036-234b9db10708.jpg?v=1783926532
+  Price: ₹410,000.00 INR
 - [NECTUNT F10 Motorised Projector Lift Cabinet | Aytexcel](https://aytexcel.com/products/nectunt-f10-smart-invisible-projection-cabinet-motorized-projector-lift-cabinet-premium-smart-home-solution): NECTUNT F10 smart invisible projection cabinet: motorised lift hides your projector when not in use, furniture-grade finish, hidden cable management.
   Updated: 2026-11-27T05:30:07Z
   Vendor: NECTUNT
@@ -780,12 +780,12 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Slider.jpg?v=1784029001
   Price: ₹49,999.00 INR
 - [Hisense C3 Ultra 4K Laser Projector Price India | Aytexcel](https://aytexcel.com/products/hisense-c3-ultra-trichroma-smart-projector): Buy the Hisense C3 Ultra 4K TriChroma laser projector in India: 4,000 ANSI lumens, 65-300" picture, Devialet sound. GST invoice, official warranty, Bandra demo.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-12-01T07:28:16Z
   Vendor: Hisense
   Product Type: Long Throw Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/hisense-c3-ultra-4k-4000-lumens-trichroma-laser-projector-a-600x600.jpg?v=1784531949
-  Price: ₹339,500.00 INR
+  Price: ₹329,499.00 INR
 - [JMGO 100 Inch Portable Foldable Projector Screen | Aytexcel](https://aytexcel.com/products/jmgo-100-inch-portable-projector-screen-4k-foldable-outdoor-projection-screen): JMGO 100 inch portable projector screen: wrinkle-resistant fabric, lightweight aluminium frame, tool-free setup, front and rear projection, 4K ready.
   Updated: 2026-11-27T05:30:07Z
   Vendor: JMGO
@@ -808,7 +808,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/01stand.jpg?v=1787641644
   Price: ₹14,500.00 INR
 - [AWOL Vision UST RGB Station Projector Cabinet | Aytexcel](https://aytexcel.com/products/lates-awol-vision-ust-rgb-station): AWOL Vision UST RGB Station cabinet for UST projectors: manual pull-out projector tray, built-in power and cable management, 7-colour ambient lighting.
-  Updated: 2026-11-27T05:30:08Z
+  Updated: 2026-11-30T22:14:14Z
   Vendor: AWOL Vision
   Product Type: Screens
   Availability: Available
@@ -822,26 +822,26 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Untitled_1080x1080px_3.jpg?v=1788344595
   Price: ₹385,000.00 INR
 - [JMGO IRIS Ultra Max 4K 120Hz Laser Projector | Aytexcel](https://aytexcel.com/products/jmgo-iris-ultra-max): JMGO IRIS Ultra Max: 4K@120Hz triple-laser projector, 6,500 ISO lumens, 10,000:1 native contrast, dual iris. Coming soon to India – enquire with Aytexcel.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-12-04T10:03:59Z
   Vendor: JMGO
   Product Type: Long Throw Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/JMGO_Iris_Ultra_01.jpg?v=1788786500
-  Price: ₹450,000.00 INR
+  Price: ₹500,000.00 INR
 - [JMGO IRIS Ultra 4K 120Hz Laser Projector India | Aytexcel](https://aytexcel.com/products/jmgo-iris-ultra): JMGO IRIS Ultra: 4K@120Hz triple-laser projector, 4,500 ISO lumens, 7,000:1 native contrast, dual iris. Coming soon to India – enquire with Aytexcel for price.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-12-04T07:18:53Z
   Vendor: JMGO
   Product Type: Long Throw Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/01_9e131fbf-d6d5-41c8-9bb6-8bfc2ed210d5.jpg?v=1788768280
-  Price: ₹345,000.00 INR
+  Price: ₹400,000.00 INR
 - [Hisense L9Q Pro Triple Laser UST Projector India | Aytexcel](https://aytexcel.com/products/hisense-l9q-pro-4kprojector): Hisense L9Q Pro: 4K triple-laser UST projector, 5,500 ANSI lumens, up to 200 inches, 6.2.2 Devialet sound, 240Hz gaming. Official India warranty, GST invoice.
-  Updated: 2026-11-27T05:30:07Z
+  Updated: 2026-12-03T06:06:38Z
   Vendor: Hisense
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/JMGO_picoplay_13.jpg?v=1772455213
-  Price: ₹649,500.00 INR
+  Price: ₹640,000.00 INR
 - [NECTUNT T21 Smart Laser TV Module for UST | Aytexcel](https://aytexcel.com/products/nectunt-t21-smart-laser-module): NECTUNT T21 smart laser TV module: a motorised sliding cabinet module for ultra short throw laser projectors, with a sleek minimalist design. India stock.
   Updated: 2026-11-27T05:30:07Z
   Vendor: NECTUNT
@@ -860,7 +860,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
 ## Collections
 
 - [JMGO](https://aytexcel.com/collections/jmgo-projectors): Shop JMGO 4K laser projectors in India: N3 4K, O2S Ultra, N1S Ultra and N1S Ultimate with MALC triple-laser optics. Official India warranty and GST invoice.
-  Updated: 2026-11-20T06:14:06Z
+  Updated: 2026-12-04T10:04:00Z
   Total Products: 11
 - [Formovie](https://aytexcel.com/collections/formovie-projectors): Shop Formovie 4K UST laser projectors in India: Theater, Theater Premium, Cinema Edge, R1, V10 and Xming models. Official India warranty, GST invoice.
   Updated: 2026-11-23T12:39:52Z
@@ -875,13 +875,13 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-11-20T06:14:06Z
   Total Products: 3
 - [Hisense](https://aytexcel.com/collections/hisense-projectors): Hisense 4K laser projectors in India: C3 Ultra, XR10, L9HE, L9Q Pro and PX4 Pro TriChroma laser models. Authorised distributor, India warranty, GST invoice.
-  Updated: 2026-11-23T12:37:54Z
+  Updated: 2026-12-04T07:40:59Z
   Total Products: 11
 - [Ultra Short Throw Projector](https://aytexcel.com/collections/ultra-short-throw-projectors): Shop 4K ultra short throw laser projectors in India from Hisense, JMGO, Formovie and AWOL Vision: a 100-150 inch picture from a console. 1-year warranty.
-  Updated: 2026-11-23T12:39:52Z
+  Updated: 2026-12-03T06:06:40Z
   Total Products: 14
 - [Long Throw Projector](https://aytexcel.com/collections/long-throw-projectors): Shop long throw 4K laser and gimbal projectors in India from Hisense, JMGO, Valerion, Formovie and Dangbei. Authorised distributor, India warranty, GST invoice.
-  Updated: 2026-11-23T12:37:54Z
+  Updated: 2026-12-04T10:04:00Z
   Total Products: 21
 - [Portable Projector](https://aytexcel.com/collections/portable-projectors-india): Portable projectors in India for travel, bedrooms and outdoor movies, including battery-powered smart models from JMGO, Dangbei and Formovie. GST invoice.
   Updated: 2026-11-20T06:14:06Z
@@ -890,7 +890,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-11-20T06:14:06Z
   Total Products: 13
 - [Projectors](https://aytexcel.com/collections/projectors): Buy 4K laser, ultra short throw and portable projectors in India from Hisense, JMGO, Valerion, Formovie, Dangbei and AWOL. 1-year warranty, GST invoice.
-  Updated: 2026-11-23T12:39:52Z
+  Updated: 2026-12-03T06:06:40Z
   Total Products: 28
 - [Screens](https://aytexcel.com/collections/projector-screens): Buy ALR, Fresnel and motorised projector screens in India for UST and long throw projectors from Vividstorm, Fscreen and Formovie. India stock, GST invoice.
   Updated: 2026-11-20T06:14:06Z
@@ -899,7 +899,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-11-20T05:54:06Z
   Total Products: 4
 - [Valerion](https://aytexcel.com/collections/valerion-projectors): Shop Valerion VisionMaster 4K RGB triple laser projectors in India, including the VisionMaster Plus 2, Pro 2 and Max. Official India warranty, GST invoice.
-  Updated: 2026-11-23T12:34:14Z
+  Updated: 2026-12-03T06:44:07Z
   Total Products: 3
 - [Featured Collection](https://aytexcel.com/collections/featured-collection): A hand-picked selection of 4K laser projectors and projector screens from Aytexcel, India's authorised distributor. Official warranty and GST invoice.
   Updated: 2026-11-23T12:34:14Z
@@ -908,10 +908,10 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-03-02T12:56:14Z
   Total Products: 0
 - [New Arrivals](https://aytexcel.com/collections/new-arrivals): The newest 4K laser, ultra short throw and portable projectors and screens at Aytexcel, shipped from India stock with an official warranty and GST invoice.
-  Updated: 2026-11-23T12:37:54Z
+  Updated: 2026-12-03T06:44:07Z
   Total Products: 10
 - [Best ](https://aytexcel.com/collections/best-sellers): Aytexcel's best- 4K laser projectors, ultra short throw projectors and ALR screens, shipped from India stock with an official warranty and GST invoice.
-  Updated: 2026-11-23T12:36:27Z
+  Updated: 2026-12-03T06:06:40Z
   Total Products: 8
 - [AWOL VISION](https://aytexcel.com/collections/awol): Buy AWOL Vision Aetherion RGB triple-laser UST projectors in India from authorised distributor Aytexcel. Local stock, 1-year warranty, GST invoice.
   Updated: 2026-11-20T06:14:06Z
