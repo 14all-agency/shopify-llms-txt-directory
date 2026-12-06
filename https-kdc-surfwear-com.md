@@ -6,30 +6,12 @@
 - Timezone: Europe/Paris
 - Created At: 2026-02-17T08:15:22Z
 - Contact Email: contact@kdc-surfwear.com
-- Updated At: 2026-11-29T00:24:32.955Z
+- Updated At: 2026-12-06T00:28:00.177Z
 
 ## Products
 
-- [Top bikini surf & kitesurf technique – Rangiroa Aruba | KDC Surfwear](https://kdc-surfwear.com/products/top-bikini-surf-kitesurf-kdc-rangiroa-aruba): Top bikini surf technique femme : Stretch4D, doublure blanche, séchage rapide. Pour surf, kitesurf et paddle. Marque française indépendante éco-responsable.
-  Updated: 2026-07-17T22:10:49Z
-  Vendor: KDC-Surfwear
-  Product Type: Haut de Bikini
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Top-Bikini-surf-KDC-aruba.jpg?v=1771399845
-  - [Extra Small](https://kdc-surfwear.com/products/top-bikini-surf-kitesurf-kdc-rangiroa-aruba?variant=52406025126235)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Top-Bikini-surf-KDC-aruba.jpg?v=1771399845
-    Price: 17,50 € EUR
-  - [Small](https://kdc-surfwear.com/products/top-bikini-surf-kitesurf-kdc-rangiroa-aruba?variant=52406025159003)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Top-Bikini-surf-KDC-aruba.jpg?v=1771399845
-    Price: 17,50 € EUR
-  - [Medium](https://kdc-surfwear.com/products/top-bikini-surf-kitesurf-kdc-rangiroa-aruba?variant=52406025191771)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Top-Bikini-surf-KDC-aruba.jpg?v=1771399845
-    Price: 17,50 € EUR
 - [Bas de bikini surf & kitesurf technique – Rangiroa Aruba | KDC Surfwear](https://kdc-surfwear.com/products/bas-de-bikini-kitesurf-surf-kdc): Bas de bikini surf & kitesurf technique : Stretch4D 4 directions, séchage rapide, ultra léger. À assortir avec le top Rangiroa Aruba. KDC Surfwear.
-  Updated: 2026-07-20T15:02:26Z
+  Updated: 2026-12-04T11:26:31Z
   Vendor: KDC-Surfwear
   Product Type: Bas de Bikini
   Availability: Available
@@ -65,7 +47,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/bas-Bikini-surf-KDC_8f8fb788-2c8b-4b62-8ef7-342183381ff7.jpg?v=1771399859
     Price: 15,71 € EUR
 - [Poncho surf 100 % coton terry – BIGOU | KDC Surfwear](https://kdc-surfwear.com/products/poncho-surf-coton-bigou): Poncho surf 100% coton terry double face. Capuche large, ouvertures latérales pour se changer. Idéal surf, kitesurf, plage. Taille unique adulte. KDC Surfwear.
-  Updated: 2026-11-28T15:34:03Z
+  Updated: 2026-12-05T16:36:45Z
   Vendor: KDC-Surfwear
   Product Type: Poncho
   Availability: Available
@@ -194,7 +176,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short-femme-de-kitesurf-recycl_C3_A9e.jpg?v=1775029310
     Price: 39,00 € EUR
 - [Carte cadeau surfwear | KDC Surfwear](https://kdc-surfwear.com/products/carte-cadeau): Offrez la carte cadeau KDC Surfwear, valable sur tout le site : boardshorts, bikinis, sweats… Un cadeau qui soutient une marque française indépendante.
-  Updated: 2026-11-18T12:19:10Z
+  Updated: 2026-11-30T15:54:11Z
   Vendor: KDC-Surfwear
   Product Type: Carte Cadeau
   Availability: Available
@@ -493,7 +475,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort-kitesurf-recycle-wasp.jpg?v=1771400071
     Price: 59,00 € EUR
 - [Boardshort surf homme recyclé 20'' – MASCARET | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-en-matiere-recyclee-mascaret): Boardshort surf homme 20'' (51 cm) en bouteilles plastique recyclées : stretch, séchage rapide, ultra léger. Surf, kite, wake, paddle.
-  Updated: 2026-11-18T12:19:12Z
+  Updated: 2026-11-30T11:31:58Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Homme
   Availability: Available
@@ -902,7 +884,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort-surf-kook-18inch-recycle.webp?v=1771400161
     Price: 59,00 € EUR
 - [Boardshort surf homme recyclé 18'' – CORAIL | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-de-surf-18inch-corail-recycled): Boardshort surf de longueur 18'' , Stretch et Quickdry, hyper léger, fabriqué à partir de bouteilles plastique recyclées
-  Updated: 2026-11-26T11:10:51Z
+  Updated: 2026-12-04T11:26:26Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Homme
   Availability: Available
@@ -1032,7 +1014,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort_de_surf_KDC_recycle.jpg?v=1779438273
     Price: 59,00 € EUR
 - [Short de bain femme surf & kitesurf recyclé 11'' – ELECTRO | KDC Surfwear](https://kdc-surfwear.com/products/short-bain-femme-electro-recycle): Short de bain femme 11'' en bouteilles recyclées : Stretch4D, séchage rapide, ceinture extensible, poche zippée. Surf et kitesurf.
-  Updated: 2026-11-18T12:19:14Z
+  Updated: 2026-12-04T11:26:27Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Femme
   Availability: Available
@@ -1054,13 +1036,13 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Electro_4.png?v=1775025434
     Price: 39,00 € EUR
 - [Boardshort femme surf & kitesurf recyclé 11'' – WURFEUSE | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-femme-wurfeuse-recycle): Boardshort femme recyclé 11'' pour surfeuses et kitesurfeuses : 8 bouteilles recyclées, Stretch4D, séchage rapide. Éco-responsable. KDC Surfwear.
-  Updated: 2026-11-27T16:58:52Z
+  Updated: 2026-12-03T15:56:06Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Femme
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Wurfeuse_KDC_4.png?v=1775025226
   - [Large](https://kdc-surfwear.com/products/boardshort-femme-wurfeuse-recycle?variant=52406046556507)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Wurfeuse_KDC_4.png?v=1775025226
     Price: 39,00 € EUR
   - [Extra Small](https://kdc-surfwear.com/products/boardshort-femme-wurfeuse-recycle?variant=52406046589275)
@@ -1098,32 +1080,20 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Chill_KDC_3.png?v=1775030744
     Price: 39,00 € EUR
 - [Poncho surf 100 % coton – PASTEK | KDC Surfwear](https://kdc-surfwear.com/products/poncho-surf-coton-pastek): Poncho surf 100% coton terry double face. Capuche large contrastée, ouvertures latérales. Idéal surf, kitesurf, plage. Taille unique adulte. KDC Surfwear.
-  Updated: 2026-11-28T18:42:45Z
+  Updated: 2026-12-05T21:34:22Z
   Vendor: KDC-Surfwear
   Product Type: Poncho
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Poncho_Surf_Pastek_KDC_9.png?v=1775640422
   Price: 49,00 € EUR
-- [Gourde isotherme inox 470 ml avec infuseur | KDC Surfwear](https://kdc-surfwear.com/products/gourde-kdc): Gourde thermos KDC en inox 470 ml à double paroi, avec infuseur et base en liège. Garde vos boissons chaudes ou fraîches toute la journée.
-  Updated: 2026-11-28T17:16:36Z
-  Vendor: KDC Surfwear
-  Product Type: Gourde
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/gourde_KDC_bdfecb02-f7b0-4bfe-94f2-82ebc500f9f3.jpg?v=1794399306
-  - [Bleu marine](https://kdc-surfwear.com/products/gourde-kdc?variant=55032262525275)
-    Availability: Available
-    Price: 24,00 € EUR
-  - [Noir](https://kdc-surfwear.com/products/gourde-kdc?variant=55032466276699)
-    Availability: Available
-    Price: 24,00 € EUR
 
 ## Collections
 
 - [Line-up](https://kdc-surfwear.com/collections/line-up): Collection au line-up
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-05T12:28:57Z
   Total Products: 12
 - [Accessoires](https://kdc-surfwear.com/collections/accessoires): Accessoires KDC : ponchos, casquettes, mugs, gourdes, stickers et porte-clés en néoprène recyclé. Idées cadeaux pour riders.
-  Updated: 2026-11-18T11:16:36Z
+  Updated: 2026-12-01T12:43:09Z
   Total Products: 3
 - [Vestes](https://kdc-surfwear.com/collections/vestes): Vestes en néoprène et softshell, imperméables et coupe-vent, pour rester au chaud avant et après la session de surf ou de kitesurf.
   Updated: 2026-11-18T11:16:36Z
@@ -1135,19 +1105,19 @@
   Updated: 2026-11-18T11:16:37Z
   Total Products: 1
 - [Boardshorts Homme](https://kdc-surfwear.com/collections/boardshort-homme-long-court-pour-surf-kitesurf): Boardshorts surf & kitesurf homme en bouteilles plastique recyclées. Stretch4D, séchage rapide, ultra légers. Marque française éco-engagée.
-  Updated: 2026-11-26T12:36:51Z
+  Updated: 2026-12-01T12:43:09Z
   Total Products: 12
 - [Boardshort Femme](https://kdc-surfwear.com/collections/boardshort-femme-long-court-surf-kitesurf): Boardshorts femme pour le surf et le kitesurf, en bouteilles recyclées. Stretch4D, séchage rapide, poche zippée. Marque française éco-engagée.
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-04T12:42:59Z
   Total Products: 7
 - [Bikinis](https://kdc-surfwear.com/collections/bikinis): Bikinis techniques pour surfeuses et kitesurfeuses, en nylon ECONYL® issu de filets de pêche recyclés. Stretch 4D, tient dans les vagues.
-  Updated: 2026-11-18T11:16:37Z
+  Updated: 2026-12-01T12:43:09Z
   Total Products: 12
 - [Bons Plans](https://kdc-surfwear.com/collections/soldes-boardshort-bikini-hoodies-teeshirts-kdc): Fins de série et bons plans KDC Surfwear : boardshorts, bikinis, hoodies et t-shirts éco-responsables jusqu'à -70 %.
-  Updated: 2026-11-18T11:16:37Z
+  Updated: 2026-12-01T12:43:09Z
   Total Products: 11
 - [Ponchos Surf](https://kdc-surfwear.com/collections/poncho-serviette): Ponchos de surf en coton éponge 380 g/m² certifié OEKO-TEX®, pour se changer facilement et rester au chaud après la session.
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-05T12:28:57Z
   Total Products: 2
 - [Hoodies](https://kdc-surfwear.com/collections/hoodies): Hoodies surf unisexes imprimés en France, parfaits avant et après la session de surf ou de kitesurf. Marque française éco-engagée.
   Updated: 2026-11-18T11:16:37Z
@@ -1177,19 +1147,19 @@
   Updated: 2026-11-18T11:16:37Z
   Total Products: 2
 - [Maillots recyclés](https://kdc-surfwear.com/collections/maillot-recycle): Maillots de bain, boardshorts et bikinis en matières recyclées : bouteilles plastique et filets de pêche. Techniques et éco-responsables.
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-04T12:42:59Z
   Total Products: 21
 - [Leggings et brassières](https://kdc-surfwear.com/collections/legging-brassiere-sport-yoga): Leggings et brassières de yoga et de sport en ECONYL® recyclé (filets de pêche). Stretch 4D, résistants aux UV, au chlore et au sel.
   Updated: 2026-11-18T11:16:37Z
   Total Products: 8
 - [Boardshorts Homme – Smart](https://kdc-surfwear.com/collections/boardshorts-homme-smart)
-  Updated: 2026-11-26T12:36:51Z
+  Updated: 2026-12-01T12:43:09Z
   Total Products: 12
 - [Boardshorts Femme – Smart](https://kdc-surfwear.com/collections/boardshorts-femme-smart)
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-04T12:42:59Z
   Total Products: 7
 - [Bikinis – Smart](https://kdc-surfwear.com/collections/bikinis-smart)
-  Updated: 2026-09-07T11:23:15Z
+  Updated: 2026-12-01T12:43:09Z
   Total Products: 12
 - [Leggings &amp; Brassières – Smart](https://kdc-surfwear.com/collections/leggings-amp-brassieres-smart)
   Updated: 2026-07-21T11:27:46Z
@@ -1198,16 +1168,16 @@
   Updated: 2026-06-20T11:24:07Z
   Total Products: 7
 - [Maillots Recyclés – Smart](https://kdc-surfwear.com/collections/maillots-recycles-smart)
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-04T12:42:59Z
   Total Products: 21
 - [Accessoires &amp; Lifestyle – Smart](https://kdc-surfwear.com/collections/accessoires-amp-lifestyle-smart)
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-05T12:28:57Z
   Total Products: 12
 - [Bikinis, leggings, brassières, maillots en matières recyclées](https://kdc-surfwear.com/collections/bikinis-leggings-brassieres-maillots-en-matieres-recyclees): Bikinis, leggings et brassières en nylon ECONYL® issu de filets de pêche recyclés. Pour le surf, le kitesurf et le yoga. Marque française.
-  Updated: 2026-11-18T11:16:37Z
+  Updated: 2026-12-01T12:43:09Z
   Total Products: 19
 - [Gourde](https://kdc-surfwear.com/collections/gourde): Gourde thermos en inox 470 ml à double paroi, avec infuseur et base en liège. Garde au chaud ou au frais toute la journée.
-  Updated: 2026-11-28T12:42:03Z
+  Updated: 2026-12-03T12:32:14Z
   Total Products: 1
 
 ## Blogs
