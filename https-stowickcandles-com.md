@@ -8,7 +8,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2023-11-28T06:29:44Z
 - Contact Email: stowickcandles@gmail.com
-- Updated At: 2026-11-28T22:49:31.761Z
+- Updated At: 2026-12-06T00:15:50.134Z
 
 ## Products
 
@@ -20,7 +20,7 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/alpenglow_tumbler_candle.jpg?v=1764832968
   Price: $30.00 USD
 - [City of Roses Scented Candle | Rose Garden Home Fragrance](https://stowickcandles.com/products/city-of-roses-candle): City of roses tumbler candle made with pure soy and coconut wax hand poured in Oregon. Home fragrance made with notes of freshly cut roses, petrichor and ozone.
-  Updated: 2026-11-19T16:04:12Z
+  Updated: 2026-12-05T06:56:07Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -160,7 +160,7 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/alpenglow_mini_candle_front.png?v=1762748635
   Price: $10.00 USD
 - [Palo Santo Soy Candle | Earthy & Grounding Fragrance | By Stowick](https://stowickcandles.com/products/palo-santo-tumbler-candle): Hand poured palo santo tumbler candle made with pure soy and coconut wax for a cleaner burn
-  Updated: 2026-11-19T16:03:05Z
+  Updated: 2026-12-05T06:55:36Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -230,7 +230,7 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/lump_of_coal_tumbler_candle_5.png?v=1765145853
   Price: $30.00 USD
 - [Lumber Scented Pure Soy Wax Candle | Hardware Store Fragrance](https://stowickcandles.com/products/hardware-store-tumbler-candle): Hand poured Hardware Store lumber scented tumbler candle made in small batches with pure soy wax.
-  Updated: 2026-11-19T16:05:25Z
+  Updated: 2026-12-05T06:55:02Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -293,7 +293,7 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/mt_hood_wax_melts.png?v=1766961471
   Price: $5.00 USD
 - [Dulce De Leche Soy Wax Melts | Caramel Vanilla Gourmand Fragrance](https://stowickcandles.com/products/dulce-de-leche-wax-melts): Dulce De Leche Wax Melts: our best- gourmand dessert fragrance with caramel, brown sugar & vanilla. Stowick 2.2oz wax melts made with pure soy wax.
-  Updated: 2026-11-19T16:01:52Z
+  Updated: 2026-12-05T18:44:16Z
   Vendor: Stowick
   Product Type: Soy Wax Melts
   Availability: Available
@@ -377,7 +377,7 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/houseplant_tumbler_candle.jpg?v=1778011848
   Price: $30.00 USD
 - [Christmas tree cake gifts - Stowick vanilla Christmas cake candle](https://stowickcandles.com/products/vanilla-christmas-cake-tumbler-candle): Shop our Houseplant Candle — a natural soy & coconut wax candle with notes of succulent, fresh vine, bamboo & petrichor. Phthalate-free, dye-free & hand-poured in the Pacific Northwest. The perfect gift for plant lovers, housewarming, or anyone who loves clean, botanical home fragrance. Free of harsh chemicals.
-  Updated: 2026-11-28T21:07:44Z
+  Updated: 2026-12-05T18:44:11Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -406,7 +406,7 @@
 
 - [Stowick Guides](https://stowickcandles.com/blogs/guides): Tips and tricks to get the most out of your soy wax candles. Maximize your scent throw with our candle lamp tips.
   - [Candle Warmer and Lamp Guide](https://stowickcandles.com/blogs/guides/candle-warmer-and-lamp-guide)
-    Updated: 2026-04-18T20:18:18Z
+    Updated: 2026-11-29T18:07:12Z
 
 ## Store Pages
 
@@ -424,7 +424,7 @@
 - [Privacy Policy](https://stowickcandles.com/policies/privacy-policy)
   Updated: 2026-10-29T17:28:16Z
 - [Shipping Policy](https://stowickcandles.com/policies/shipping-policy)
-  Updated: 2026-07-03T18:28:53Z
+  Updated: 2026-12-02T03:12:05Z
 - [Refund Policy](https://stowickcandles.com/policies/refund-policy)
   Updated: 2025-05-27T05:25:46Z
 - [Terms of Service](https://stowickcandles.com/policies/terms-of-service)
