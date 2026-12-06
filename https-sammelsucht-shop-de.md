@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-05-02T20:36:05Z
 - Contact Email: deniz@sammelsucht-shop.de
-- Updated At: 2026-11-29T00:33:18.619Z
+- Updated At: 2026-12-06T00:34:55.452Z
 
 ## Products
 
@@ -72,13 +72,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_06459b38-e218-431c-92ed-72271b62b10d.jpg?v=1779371724
   Price: 9,99 € EUR
-- [Beatori ex SFA 038 Nebel der Sagen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/beatori-ex-sfa-038-nebel-der-sagen-pokemon-karte-deutsch-near-mint): Beatori ex SFA 038 Nebel der Sagen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-10-30T22:51:46Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_2bcb9f28-2c12-4e7c-87f4-1b82ad6cc149.jpg?v=1779371726
-  Price: 4,49 € EUR
 - [Bauz MEP 043 MEP Black Star Promos kaufen | Sammelsucht](https://sammelsucht-shop.de/products/bauz-mep-043-mep-black-star-promos-pokemon-karte-deutsch-near-mint): Bauz MEP 043 MEP Black Star Promos (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-09-24T06:29:12Z
   Vendor: Sammelsucht
