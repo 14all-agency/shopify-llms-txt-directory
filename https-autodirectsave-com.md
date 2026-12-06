@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-10-02T02:47:03Z
 - Contact Email: triciatoussi262@gmail.com
-- Updated At: 2026-11-28T01:21:12.289Z
+- Updated At: 2026-12-06T01:06:43.884Z
 
 ## Products
 
@@ -1141,7 +1141,7 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/6-head-euro-led-strobe-red-and-white-led-strobe-lights-kit-52046d16.jpg?v=1794794510
   Price: $79.99 USD
 - [12W SMD LED Super Bright Mini Light Bar Amber Warning](https://autodirectsave.com/products/12w-smd-led-super-bright-mini-light-bar-amber-warning-lights-vehicle-safety-lighting): Amber LED Mini Light Bar, Very Bright, 24 High Quality, Very Powerful SMD LED's Two powerful magnets on the bottom for Mounting on top of your vehicle
-  Updated: 2026-11-16T10:05:27Z
+  Updated: 2026-12-04T00:15:42Z
   Vendor: Auto Direct Save
   Product Type: 
   Availability: Available
@@ -1203,7 +1203,7 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/6061-aluminum-1-4-pentadecagon-pentagon-hexagon-octagon-30-pc-flat-plate-round-81c575f2.jpg?v=1794796555
   Price: $34.99 USD
 - [Gasket Material N-8090 .020" Thickness 12" x  39" Interface](https://autodirectsave.com/products/gasket-material-n-8090-020-thickness-12-x-39-interface-lydall): One roll 12" x 39" N-8090 Gasket Material .020" thick N-8090Synesael / Non asbestos Gasket Material Description:N-8090 has a latent  nitrile butadiene
-  Updated: 2026-11-16T10:05:54Z
+  Updated: 2026-12-03T23:58:12Z
   Vendor: Auto Direct Save
   Product Type: Gasket Material
   Availability: Available
@@ -1237,10 +1237,10 @@
   Updated: 2026-11-16T01:43:19Z
   Total Products: 1
 - [All](https://autodirectsave.com/collections/all): Shop All is the Auto Direct Save catalog: LED light bars, strobe and warning lights, made-in-USA forklift hitches, shift knobs, relays, and harnesses. Every buyer gets the same wholesale price. There is no membership and no minimum order. In-stock parts ship from California. Search by SKU or part number when you already have one, or start from the category pages for light bars, strobes, hitches, and accessories. Each product page lists the LED layout, voltage, mount, and size when the original listing included those details. The store has sold this equipment wholesale since 1999, and the hitch line is made in the USA.
-  Updated: 2026-11-25T17:14:32Z
+  Updated: 2026-12-04T12:36:57Z
   Total Products: 179
 - [Gasket Material](https://autodirectsave.com/collections/gasket-material): Gasket Material
-  Updated: 2026-11-16T01:45:28Z
+  Updated: 2026-12-04T12:36:57Z
   Total Products: 3
 - [Forklift Trailer Hitches](https://autodirectsave.com/collections/forklift-hitches): Forklift trailer hitches are steel receiver attachments for moving a trailer with a forklift. Auto Direct Save has sold wholesale equipment since 1999, and this hitch line is made in the USA. Two active receivers are in this collection. There is no membership fee and no minimum order. In-stock hitches ship from California. The product page is where the receiver and the mount are described, so match the hitch to the forklift carriage and the trailer coupler before you order. Every buyer pays the same wholesale price. These are individual stocked parts, not a fleet contract. Send the forklift model with the trailer coupler if you want the listing checked before you buy.
   Updated: 2026-11-16T01:42:42Z
