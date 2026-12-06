@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-05T05:41:06Z
 - Contact Email: meyermarlonkl031023@gmail.com
-- Updated At: 2026-11-28T01:49:34.752Z
+- Updated At: 2026-12-06T00:17:39.182Z
 
 ## Products
 
@@ -3127,14 +3127,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0745/3605/9041/files/ORNAM1432-Setof2Rose_Pink_GoldBeadedPearl_GemChristmasBallOrnament_2.jpg?v=1792476770
     Price: $15.99 USD
-- [Boxwood and Red Berry Bush Winter Greenery Pick | Yulemere](https://yulemere.shop/products/boxwood-and-red-berry-bush-faux-winter-greenery-pick): Boxwood and Red Berry Bush Faux Winter Greenery Pick. A stem for vases, wreaths and garlands. Order from Yulemere.
-  Updated: 2026-10-20T18:12:56Z
-  Vendor: Yulemere
-  Product Type: Holiday Stems
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0745/3605/9041/files/FLWSTM3084Boxwood_RedBerryBushFauxWinterGreeneryPick-21_2.jpg?v=1792476772
-  Price: $16.99 USD
-[List Continued](https://yulemere.shop/a/llms-agent/llms.txt?shop=3yu0md-rp.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4ODA5MTk1MzcyNzA1LCJsYXN0X3ZhbHVlIjoiODgwOTE5NTM3MjcwNSJ9)
+[List Continued](https://yulemere.shop/a/llms-agent/llms.txt?shop=3yu0md-rp.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4ODA5MTk1Mjc0NDAxLCJsYXN0X3ZhbHVlIjoiODgwOTE5NTI3NDQwMSJ9)
 
 ## Collections
 
@@ -3148,7 +3141,7 @@
   Updated: 2026-10-20T18:32:08Z
   Total Products: 56
 - [Holiday Stems](https://yulemere.shop/collections/holiday-stems)
-  Updated: 2026-11-17T12:18:15Z
+  Updated: 2026-11-28T12:26:27Z
   Total Products: 91
 - [Christmas Ornaments](https://yulemere.shop/collections/christmas-ornaments)
   Updated: 2026-10-20T18:34:10Z
@@ -3247,6 +3240,15 @@
   - [Yulemere Seeding Needle Leaf Christmas Wreath A Perfect Blend of Outdoor Christmas Wreaths and Front Door Holiday Decor](https://yulemere.shop/blogs/news/yulemere-seeding-needle-leaf-christmas-wreath-a-perfect-blend-of-outdoor-christmas-wreaths-and-front-door-holiday-decor): Yulemere Seeding Needle Leaf Christmas Wreath A Perfect Blend of Outdoor Christmas Wreaths and Front Door Holiday Decor
     Updated: 2026-11-25T11:03:48Z
     Author: Yulemere
+  - [Creating Luxurious Holiday Ambiance with Yulemere Deluxe Greeney Norfolk and Lebanon Cedar Branches for Vintage Christmas Decor Aesthetic](https://yulemere.shop/blogs/news/creating-luxurious-holiday-ambiance-with-yulemere-deluxe-greeney-norfolk-and-lebanon-cedar-branches-for-vintage-christmas-decor-aesthetic): Creating Luxurious Holiday Ambiance with Yulemere Deluxe Greeney Norfolk and Lebanon Cedar Branches for Vintage Christmas Decor Aesthetic
+    Updated: 2026-11-30T11:03:31Z
+    Author: Yulemere
+  - [Transform Your Holiday Space with Yulemere Real Touch Snowy Norfolk Pine Branch for a Vintage Christmas Decor Aesthetic](https://yulemere.shop/blogs/news/transform-your-holiday-space-with-yulemere-real-touch-snowy-norfolk-pine-branch-for-a-vintage-christmas-decor-aesthetic): Transform Your Holiday Space with Yulemere Real Touch Snowy Norfolk Pine Branch for a Vintage Christmas Decor Aesthetic
+    Updated: 2026-12-01T11:02:40Z
+    Author: Yulemere
+  - [Enhancing Outdoor Christmas Wreaths with the Yulemere Antique Gold Bell Ornament for a Luxurious Holiday Aesthetic](https://yulemere.shop/blogs/news/enhancing-outdoor-christmas-wreaths-with-the-yulemere-antique-gold-bell-ornament-for-a-luxurious-holiday-aesthetic): Enhancing Outdoor Christmas Wreaths with the Yulemere Antique Gold Bell Ornament for a Luxurious Holiday Aesthetic
+    Updated: 2026-12-02T11:03:45Z
+    Author: Yulemere
 
 ## Store Pages
 
@@ -3260,7 +3262,7 @@
 ## Policies
 
 - [Privacy Policy](https://yulemere.shop/policies/privacy-policy)
-  Updated: 2026-10-29T15:07:54Z
+  Updated: 2026-12-04T11:36:03Z
 - [Shipping Policy](https://yulemere.shop/policies/shipping-policy)
   Updated: 2026-10-29T15:07:55Z
 - [Refund Policy](https://yulemere.shop/policies/refund-policy)
