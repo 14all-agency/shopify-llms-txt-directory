@@ -6,7 +6,7 @@
 - Timezone: Pacific/Auckland
 - Created At: 2014-08-05T01:45:52Z
 - Contact Email: info@littlebambinos.co.nz
-- Updated At: 2026-11-29T00:50:14.123Z
+- Updated At: 2026-12-06T00:55:19.440Z
 
 ## Products
 
@@ -87,74 +87,74 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/OrangeFizz1.jpg?v=1594112040
   Price: $10.00 NZD
 - [BIBS Pacifier - Natural Rubber - Blush](https://www.littlebambinos.co.nz/products/bibs-blush-two-pack): The BIBS pacifier has been a bestseller for more than 30 years. The natural soft latex cherry shaped nipple and matte lightweight shield is designed to be the most similar shape to a motherÃ¢â‚¬â„¢s breast and is therefore recommended by midwifes to support natural breastfeeding.
-  Updated: 2026-11-22T08:20:12Z
+  Updated: 2026-12-03T20:00:14Z
   Vendor: BIBS
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/Blush2.jpg?v=1622246759
   - [Size 1](https://www.littlebambinos.co.nz/products/bibs-blush-two-pack?variant=32200181514334)
     Availability: Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/bibs-blush-two-pack?variant=32200181547102)
     Availability: Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
 - [BIBS Pacifiers Sky Blue Two Pack](https://www.littlebambinos.co.nz/products/bibs-sky-blue-two-pack): The BIBS pacifier has been a bestseller for more than 30 years. The natural soft latex cherry shaped nipple and matte lightweight shield is designed to be the most similar shape to a motherÃ¢â‚¬â„¢s breast and is therefore recommended by midwifes to support natural breastfeeding. The round light shield faces away from the babyÃ¢â‚¬â„¢s face to ensure the supply of air to the sensitive skin around the mouth. The pacifiers are all made of highest quality and are completely free from BPA, PVC and phthalates.
-  Updated: 2026-11-22T08:20:13Z
+  Updated: 2026-12-03T20:00:15Z
   Vendor: BIBS
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SkyBlue2.jpg?v=1622247541
   - [Size 1](https://www.littlebambinos.co.nz/products/bibs-sky-blue-two-pack?variant=32200183578718)
     Availability: Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/bibs-sky-blue-two-pack?variant=32200183611486)
     Availability: Not Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
 - [BIBS Pacifier - Natural Rubber - Heather](https://www.littlebambinos.co.nz/products/bibs-heather-two-pack): The BIBS pacifier has been a bestseller for more than 30 years. The natural soft latex cherry shaped nipple and matte lightweight shield is designed to be the most similar shape to a mothers breast and is therefore recommended by midwifes to support natural breastfeeding. The round light shield faces away from the babys face to ensure the supply of air to the sensitive skin around the mouth. The pacifiers are all made of highest quality and are completely free from BPA, PVC and phthalates. Recommended to replace after 4-6 weeks of regular use. SIZING Size 1 Suitable from newborn until 6 months of age Nipple: H:27 mm x W:15 mmShield diameter: 4.5cm Size 2Labelled as 6-18 months, but are suitable from newborn as per the manufacturers recommendation.Nipple: H:30 mm x W:14 mmShield diameter: 4.5cm Sizing recommendations above are an approx. age for each size, this should only be used as a guideline. The anatomy of small children is different, and some children prefer a larger or smaller nipple. We therefore advise you to try what fits your baby. KEY FEATURES Nipple shape: 100% Natural Rubber 'Cherry' shaped nipple like mothers breast, the favourite pacifier for most children. Design: Iconic round lightweight shield, with a visible gathering. Safety & Care: Compliant with the highest of safety standards. Quality: Designed and made in Denmark. MATERIALS The nipple is produced from natural rubber latex. The rubber is a natural material colour variations may occur. The shield is made of polypropylene (PP) a very light plastic material with a high strength and is extremely wear-resisting. CARE INSTRUCTIONS Always inspect the product carefully before each use. Discard it at the first sign of damage or weakness. Never attach ribbons or cords to a pacifier, your baby could be strangled by them. Do not store pacifier in direct sunlight. How to sterilise the pacifiers: Put the pacifiers in a clean bowl Pour boiling water over them. Leave to sit for approx. 5 mins. Take them out and let them dry on a clean towel. Use towel to press excess water out of the nipple. How often should you clean them? 0-3 months: Must be sterilised every time it has been on the floor and at least once a day. 3+ months: Sterilise pacifier once a day and rinse under cold tap if it has been on the floor.
-  Updated: 2026-11-22T08:20:12Z
+  Updated: 2026-12-03T20:00:14Z
   Vendor: BIBS
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/Heather2.jpg?v=1601531478
   - [Size 1](https://www.littlebambinos.co.nz/products/bibs-heather-two-pack?variant=32200184430686)
     Availability: Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/bibs-heather-two-pack?variant=32200184463454)
     Availability: Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
 - [TOSHI Flap Cap Baby - Sage](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-sage): The Toshi Flap Cap Baby is their most popular baby sunhat. Shielding precious babies form the elements is the priority and our flap cap has a contoured neck flap. Rated UPF 50+, this Toshi Sunhat offers maximised sun protection. DETAILS A head tie creates adjustable sizing and the chin tie secures the cap. The cap is fully lined for increased comfort. Made from the finest quality cotton knit, the baby sunhat is gentle to wear, functional and practical. Flap Cap Baby Sage features a khaki green stripe and is an ideal gender-neutral baby sunhat for fun in the sun. SIZING Size Head Circumference (cm) Age Guide XXS 37 Premmy - Newborn XS 43 Up to 8m S 52 8m - 2y M 54 2y - Small Grown Up L 56 Big Kid - Grown Up
-  Updated: 2026-11-27T19:55:29Z
+  Updated: 2026-12-03T19:42:21Z
   Vendor: Toshi
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/files/FC_BAB_SAG_A_Toshi.jpg?v=1723160225
   - [XXS](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-sage?variant=32228806623326)
     Availability: Available
-    Price: $30.99 NZD
+    Price: $34.00 NZD
   - [XS](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-sage?variant=32228806459486)
     Availability: Not Available
-    Price: $30.99 NZD
+    Price: $34.00 NZD
   - [S](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-sage?variant=32228806295646)
     Availability: Not Available
-    Price: $30.99 NZD
+    Price: $34.00 NZD
   - [M](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-sage?variant=32228804690014)
     Availability: Not Available
-    Price: $30.99 NZD
+    Price: $34.00 NZD
 - [TOSHI Flap Cap Baby - Blush](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-blush): The cute Toshi Flap Cap Baby has a neck flap for increased sun protection. A head tie creates adjustable sizing and the chin tie secures the cap. Made from quality cotton, the Flap Cap Baby is functional, practical and gentle to wear. DETAILS Head tie for adjustable sizing Chin ties to secure hat 100% cotton (polyester/cotton lining) SIZING Size Head Circumference (cm) Age Guide XXS 37 Premmy - Newborn XS 43 Up to 8m S 52 8m - 2y M 54 2y - Small Grown Up L 56 Big Kid - Grown Up
-  Updated: 2026-11-27T20:44:02Z
+  Updated: 2026-12-03T19:42:20Z
   Vendor: Toshi
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/FlapCapBabyBlush1.jpg?v=1603155362
   - [XXS](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-blush?variant=32228808294494)
     Availability: Not Available
-    Price: $31.99 NZD
+    Price: $34.00 NZD
   - [XS](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-blush?variant=32228808261726)
     Availability: Not Available
-    Price: $31.99 NZD
+    Price: $34.00 NZD
   - [M](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-blush?variant=42977202667614)
     Availability: Available
-    Price: $31.99 NZD
+    Price: $34.00 NZD
 - [TOSHI Flap Cap Baby - Sky](https://www.littlebambinos.co.nz/products/toshi-flap-cap-baby-sky): The cute Toshi Flap Cap Baby has a neck flap for increased sun protection. A head tie creates adjustable sizing and the chin tie secures the cap. Made from quality cotton, the Flap Cap Baby is functional, practical and gentle to wear. DETAILS Head tie for adjustable sizing Chin ties to secure hat 100% cotton (polyester/cotton lining) SIZINGÂ Size Head Circumference (cm) Age Guide XXS 37 Premmy - Newborn XS 43 Up to 8m S 52 8m - 2y M 54 2y - Small Grown Up L 56 Big Kid - Grown Up Â
   Updated: 2026-11-22T09:12:54Z
   Vendor: Toshi
@@ -206,18 +206,25 @@
   - [NZ $500](https://www.littlebambinos.co.nz/products/gift-card?variant=39969025884254)
     Availability: Available
     Price: $500.00 NZD
+- [HONEYSTICKS Bath Drops Colour Magic](https://www.littlebambinos.co.nz/products/honeysticks-bath-colour-drops): Drop. Fizz. Wonder. Transform the tub into a canvas of colour with Honeysticks Bath Drops Colour Magic 36pk. Crafted with care from food-grade ingredients, these fizzy little wonders invite mini creators to swirl, mix and explore – all while soaking up safe, sensory fun. Pure fizz, endless colour: Each tin includes 36 vibrant drops in red, yellow and blue – perfect for colour mixing, mini science experiments, or simply adding a splash of joy to bath time. No fragrance. No residue. Just fizzy fun made from cosmetic- and food-grade colourants. No nasties, just pure creativity: Handmade in New Zealand using safe, food-grade ingredients like baking soda, citric acid, plant fibres and binders. We use only food- and cosmetic-grade pigments for colour – formulated for peace of mind and gentle on the skin. Fragrance-free, worry-free. No mess, no stains: Designed for worry-free play – no staining on skin, tubs, or towels. More than a bath toy: Great for water play, sensory setups and creative activities outside the tub, too. Ready to gift (or refill): Comes in a cheerful, recyclable tin that’s made to reuse, refill or repurpose. Planet-friendly, parent-: Crafted by a team of New Zealand parents who believe in a better way to play – safe for little ones and kinder to the planet.
+  Updated: 2026-12-03T23:32:41Z
+  Vendor: Honeysticks
+  Product Type: Bath Toysss
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0604/4077/files/Bath_Drops_36pk.webp?v=1763600117
+  Price: $24.95 NZD
 - [KONGES SLOJD Newborn Body - Cherry](https://www.littlebambinos.co.nz/products/konges-slojd-new-born-body-poire): Body made of 100% organic GOTS- cotton CARE Washable at 30 degrees C
-  Updated: 2026-11-28T19:28:38Z
+  Updated: 2026-12-03T20:19:14Z
   Vendor: Konges slojd
   Product Type: Bodysuit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/files/KS3555-NEWBORNBODYGOTS-CHERRY-Main.jpg?v=1709672407
   - [Prem](https://www.littlebambinos.co.nz/products/konges-slojd-new-born-body-poire?variant=32331309678686)
     Availability: Available
-    Price: $26.99 NZD
+    Price: $43.99 NZD
   - [0-1m](https://www.littlebambinos.co.nz/products/konges-slojd-new-born-body-poire?variant=32331309744222)
     Availability: Not Available
-    Price: $26.99 NZD
+    Price: $43.99 NZD
 - [MARMAR COPENHAGEN Primo Pants - Forrest Shadow](https://www.littlebambinos.co.nz/products/marmar-copenhagen-primo-pants-forrest-shadow): Â Cool chinos with pockets and belt straps. High quality and a good fit. Easy to dress up or down depending on the occasion. DETAILS 97% Cotton 3% Elasthane CARE Machine wash 30Â°C Wash with similar colours Wash inside out Close all fastenings before cleaning Before wearing wash separately Do not bleach Do not tumble dry Iron on reverse whilst damp Dry cleaning possible
   Updated: 2026-11-08T21:01:12Z
   Vendor: MarMar Copenhagen
@@ -225,13 +232,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/211-264-02-0557copy.jpg?v=1611355090
   Price: $35.00 NZD
-- [TOSHI Organic Baby Socks - Rose](https://www.littlebambinos.co.nz/products/toshi-organic-socks-rose): Toshi presents a beautifully curated collection of organic cotton baby socks. Crafting of the socks evolves from a blend of finely textured organic cotton melange yarn. The cotton yarn is  organic and this ensures Toshi socks are gentle on delicate baby feet, as well as our precious environment.
-  Updated: 2026-11-22T08:24:08Z
-  Vendor: Toshi
-  Product Type: Socks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SOC_OJA_ROS_A_Toshicopy.jpg?v=1617843226
-  Price: $4.99 NZD
 - [POUDRE ORGANIC Bonnet - Fleurs](https://www.littlebambinos.co.nz/products/poudre-organic-bonnet-fleurs): Adorable bonnet for newborns. Poudre Organic is a french label that focuses on making sustainable clothing for children. Made in Portugal.
   Updated: 2026-11-28T20:33:42Z
   Vendor: Poudre Organic
@@ -257,7 +257,7 @@
     Availability: Available
     Price: $10.00 NZD
 - [POUDRE ORGANIC Bonnet - Lipstick](https://www.littlebambinos.co.nz/products/poudre-organic-bonnet-lipstick): Adorable bonnet for newborns. DETAILS 100% cotton from organic farming Made in Portugal SIZE True to size, choose the size you usually wear.
-  Updated: 2026-11-08T21:01:10Z
+  Updated: 2026-11-29T02:42:11Z
   Vendor: Poudre Organic
   Product Type: Baby Hats
   Availability: Available
@@ -349,13 +349,6 @@
   - [3-6m](https://www.littlebambinos.co.nz/products/rylee-cru-terry-henly-sunrise?variant=39275108761694)
     Availability: Not Available
     Price: $14.99 NZD
-- [MOONIE Organic Humming Bear 2.0 - Cappuccino](https://www.littlebambinos.co.nz/products/moonie-organic-humming-bear-night-lamp-cappuccino): MOONIE the humming bear is a professional baby sleep aid, helping babies easily fall a sleep. Thanks to safe, natural pink noise, it allows children to calm down and fall asleep faster. And that's not all... MOONIE is also night lamp. These special toys are made of  organic cotton and each toyâ€™s filling comes from recycled materials. Can be used from birth. Made in Poland. Free shipping within New Zealand on orders over $149.
-  Updated: 2026-11-26T10:06:25Z
-  Vendor: MOONIE
-  Product Type: Sleep Aid
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0604/4077/files/01_CAPPUCCINONATUR.jpg?v=1706577199
-  Price: $119.99 NZD
 - [SUSUKOSHI Headband - Terracotta Pointelle](https://www.littlebambinos.co.nz/products/susukoshi-headband-terracotta-pointelle): Beautiful super stretchy headbands that is a perfect match with Susukoshi collections. Made from 95% organic cotton, 5% elastane and organic dye. Designed in Australia, ethically made in China. Fully adjustable with great stretch. Free shipping within NZ on orders over $100.
   Updated: 2026-11-29T00:19:47Z
   Vendor: Susukoshi
@@ -398,7 +391,7 @@
     Availability: Not Available
     Price: $14.99 NZD
 - [POUDRE ORGANIC Ribbed Onesie - Almond Milk](https://www.littlebambinos.co.nz/products/poudre-organic-ribbed-pyjama-onesie-almond-milk): Beautiful one-piece pyjamas for babies in a gorgeous almond rib. The Airelle style opens on the front and crotch for easy changing. Made from 100% cotton from organic farms. Made in Portugal.
-  Updated: 2026-11-22T08:23:57Z
+  Updated: 2026-12-04T01:07:13Z
   Vendor: Poudre Organic
   Product Type: Onesie
   Availability: Available
@@ -425,21 +418,21 @@
     Availability: Not Available
     Price: $29.99 NZD
 - [RYLEE + CRU Knit Leggings - Sunburst](https://www.littlebambinos.co.nz/products/rylee-cru-knit-leggings-sunburst): Sunny leggings for summer days! Made from a soft knit these cosy leggings feature an elastic waistband for a perfect fit. Shop Rylee and Cru for children. Free shipping within New Zealand on orders over $149.
-  Updated: 2026-11-08T21:00:58Z
+  Updated: 2026-12-03T22:40:32Z
   Vendor: rylee + cru
   Product Type: Leggings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/RC_AW21_D1_Studio107copy.jpg?v=1753847084
   Price: $19.99 NZD
 - [LION + LAMB Eco Peace Teether](https://www.littlebambinos.co.nz/products/lion-lamb-eco-peace-teether): A beautiful eco friendly natural wood teether. Specially designed for soothing delicate sore gums when teething. Beech wood is a solid, hard timber that won't splinter and is naturally antibacterial. The Natural Beech Wood Peace Teethers are 100%  non-toxic and hand sanded to a smooth finish. Each teether is left unpolished, uncoated and untreated great for skin sensitivities and possible allergies.
-  Updated: 2026-11-28T22:13:46Z
+  Updated: 2026-12-03T20:19:16Z
   Vendor: Lion + Lamb
   Product Type: Teether
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/Peace2.jpg?v=1633809619
-  Price: $11.99 NZD
+  Price: $14.00 NZD
 - [QUINCY MAE Fleece Sweatshirt - Stars](https://www.littlebambinos.co.nz/products/quincy-mae-fleece-sweatshirt-stars): A soft, cosy sweatshirt in a brushed fleece. All sizes have snap closures at the shoulder for easy changing. The sweater features a star print on an ash background.  Made from 96% organic cotton, 4% elastane. Shop Quincy Mae. Free shipping on orders over $149 within New Zealand.
-  Updated: 2026-11-08T21:00:57Z
+  Updated: 2026-12-02T18:53:58Z
   Vendor: Quincy Mae
   Product Type: sweater
   Availability: Available
@@ -466,19 +459,19 @@
     Availability: Not Available
     Price: $25.99 NZD
 - [CONNETIX Bright Starter 56 Piece Magnetic Tiles | Little Bambinos](https://www.littlebambinos.co.nz/products/connetix-bright-starter-pack-56pc): CONNETIX Bright Starter Pack 56 piece magnetic tiles in eight bright colours. An ideal first set for creative building in NZ. Shop now at Little Bambinos.
-  Updated: 2026-11-28T03:59:27Z
+  Updated: 2026-12-03T19:32:29Z
   Vendor: Connetix
   Product Type: Magnetic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/files/56PCBrightStarterPack_Refresh.png?v=1789346135
-  Price: $110.99 NZD
+  Price: $124.99 NZD
 - [CONNETIX Bright Mega Pack 202pc Magnetic Tiles | Little Bambinos](https://www.littlebambinos.co.nz/products/connetix-bright-mega-pack-202pc): Shop the CONNETIX Bright Mega Pack 202 piece magnetic tiles in NZ. 11 tile shapes, 8 bright colours and 2 car bases. Free NZ shipping over $149.
-  Updated: 2026-11-28T19:56:56Z
+  Updated: 2026-12-05T07:51:55Z
   Vendor: Connetix
   Product Type: Magnetic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/files/202BrightMegaPack_Refresh.png?v=1789344688
-  Price: $310.99 NZD
+  Price: $349.99 NZD
 - [VIVA LA VULVA Perineal Power - Soothing Postpartum Ice Pack](https://www.littlebambinos.co.nz/products/viva-la-vulva-perineal-power-soothing-postpartum-ice-pack): Let this postpartum perineal icepack take care of down there while you take care of your baby. Viva La Vulva Postpartum Ice Packs have been specifically designed and contoured to fit down there to help you â€˜chillâ€™ comfortably. Cold therapy is a safe and natural way to soothe pain and reduce swelling from postpartum tearing, haemorrhoids and wounds. You got this mama!
   Updated: 2026-11-26T17:23:25Z
   Vendor: Viva La Vulva
@@ -571,12 +564,12 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SwimHatDreamer1.jpg?v=1639781503
   Price: $35.99 NZD
 - [MUSHIE Rainbow Silicone Teether - Cambridge Blue](https://www.littlebambinos.co.nz/products/mushie-rainbow-silicone-teether-cambridge-blue): Help soothe your baby's irritated gums with our line of rainbow teethers. Made from 100% non-toxic, food-grade silicone, they're safe for your baby to use and their whimsical design and sophisticated colours make them a stylish addition to your home.
-  Updated: 2026-11-22T09:08:53Z
+  Updated: 2026-12-03T20:19:36Z
   Vendor: Mushie
   Product Type: Teether
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/RainbowTeetherCambridgeBlue.jpg?v=1640826548
-  Price: $25.99 NZD
+  Price: $27.99 NZD
 - [MUSHIE Bear Teether - Dried Thyme](https://www.littlebambinos.co.nz/products/mushie-bear-teether-dried-thyme): Very cute bear teether made from 100% non-toxic, food grade silicone, and are BPA and phthalate free making it safe for your baby to enjoy.
   Updated: 2026-11-29T00:28:46Z
   Vendor: Mushie
@@ -585,14 +578,14 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/BearDriedThyme.jpg?v=1640827477
   Price: $18.99 NZD
 - [MUSHIE Cat Teether - Blush](https://www.littlebambinos.co.nz/products/mushie-cat-teether-blush): Very cute bear teether made from 100% non-toxic, food grade silicone, and are BPA and phthalate free making it safe for your baby to enjoy.
-  Updated: 2026-11-29T00:26:55Z
+  Updated: 2026-12-03T20:19:20Z
   Vendor: Mushie
   Product Type: Teether
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/CatTeetherBlush.jpg?v=1640827665
-  Price: $18.99 NZD
+  Price: $20.99 NZD
 - [MUSHIE Teething Bracelet Flower - Steel Dove Grey Stone](https://www.littlebambinos.co.nz/products/mushie-teething-bracelet-flower-steel-dove-grey-stone): Help soothe your baby's irritated gums with Mushie's line of bracelet teethers. Made from 100% non-toxic, food-grade silicone, they're safe for your baby to use Ã¢â‚¬â€ and their whimsical design, along with sophisticated colours make them a stylish accessory.
-  Updated: 2026-11-22T09:08:54Z
+  Updated: 2026-12-02T18:07:49Z
   Vendor: Mushie
   Product Type: Teether
   Availability: Available
@@ -605,62 +598,55 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/FlowerTeetherRose.jpg?v=1640828279
   Price: $18.99 NZD
-- [MUSHIE Teething Bracelet Flower - Sunshine Dried Thyme Clay](https://www.littlebambinos.co.nz/products/mushie-teething-bracelet-flower-sunshine-dried-thyme-clay): Help soothe your baby's irritated gums with Mushie's line of bracelet teethers. Made from 100% non-toxic, food-grade silicone, they're safe for your baby to use Ã¢â‚¬â€ and their whimsical design, along with sophisticated colours make them a stylish accessory.
-  Updated: 2026-11-22T09:08:55Z
-  Vendor: Mushie
-  Product Type: Teether
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0604/4077/products/FlowerTeetherSunshine.jpg?v=1640828479
-  Price: $18.99 NZD
 - [MUSHIE Pacifier Holder - Dried Thyme](https://www.littlebambinos.co.nz/products/mushie-pacifier-holder-dried-thyme): Keep your babyÃ¢â‚¬â„¢s pacifier safe and clean with a pacifier case from Mushie! The pacifier holder is easy to use as you can hang it from the stroller bar or diaper bag. The holder will keep your babyÃ¢â‚¬â„¢s pacifier safe and clean while not in use and has room to fit up to three pacifiers.
-  Updated: 2026-11-28T21:28:31Z
+  Updated: 2026-12-03T20:19:34Z
   Vendor: Mushie
   Product Type: Pacifier Case
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/PacifierClipGreen.jpg?v=1640828933
-  Price: $29.99 NZD
+  Price: $30.00 NZD
 - [MUSHIE Pacifier Holder - Shifting sand](https://www.littlebambinos.co.nz/products/mushie-pacifier-holder-shifting-sand): Keep your babyÃ¢â‚¬â„¢s pacifier safe and clean with a pacifier case from Mushie! The pacifier holder is easy to use as you can hang it from the stroller bar or diaper bag. The holder will keep your babyÃ¢â‚¬â„¢s pacifier safe and clean while not in use and has room to fit up to three pacifiers.
-  Updated: 2026-11-22T09:08:55Z
+  Updated: 2026-12-04T22:40:57Z
   Vendor: Mushie
   Product Type: Pacifier Case
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/PacifierClipShiftingSand.jpg?v=1640829084
-  Price: $29.99 NZD
+  Price: $30.00 NZD
 - [MUSHIE Finger Toothbrush - Tradewinds/Stone](https://www.littlebambinos.co.nz/products/mushie-finger-toothbrush-tradewinds-stone): Help brushing go smoothly and begin building good habits with these 100% BPA-free, chemical-free finger toothbrushes! Made from food grade silicone, the bumps on the back assist with sore, teething gums while the bristles on the front keep your baby's teeth clean.
-  Updated: 2026-11-22T09:08:55Z
+  Updated: 2026-12-03T20:19:28Z
   Vendor: Mushie
   Product Type: Baby Toothbrush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/ToothbrushStone.jpg?v=1640829440
-  Price: $17.99 NZD
+  Price: $24.00 NZD
 - [MUSHIE Finger Toothbrush - Blush/Shifting Sand](https://www.littlebambinos.co.nz/products/mushie-finger-toothbrush-blush-shifting-sand): Help brushing go smoothly and begin building good habits with these 100% BPA-free, chemical-free finger toothbrushes! Made from food grade silicone, the bumps on the back assist with sore, teething gums while the bristles on the front keep your baby's teeth clean.
-  Updated: 2026-11-22T09:08:56Z
+  Updated: 2026-12-03T20:19:27Z
   Vendor: Mushie
   Product Type: Baby Toothbrush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/ToothbrushBlush.jpg?v=1640829798
-  Price: $17.99 NZD
+  Price: $24.00 NZD
 - [MUSHIE Lovey Blanket - Roman Green](https://www.littlebambinos.co.nz/products/mushie-lovey-blanket-roman-green): MushieÃ¢â‚¬â„¢s Lovey Blanket is a cute, cuddly, and calming blanket with a toy. It will bring comfort and security and stimulate your childÃ¢â‚¬â„¢s senses. The Lovey Blanket is ideal for naptime and playtime. You can also easily bring it with you when you are on the go. The Lovey Blankets are made of 100% organic cotton muslin, and they will stay soft after every wash.
-  Updated: 2026-11-27T11:10:34Z
+  Updated: 2026-12-03T20:19:32Z
   Vendor: Mushie
   Product Type: Baby Blankets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SnugglyGreen.jpg?v=1640830256
-  Price: $38.99 NZD
+  Price: $40.00 NZD
 - [MUSHIE Lovey Blanket - Fall Yellow](https://www.littlebambinos.co.nz/products/mushie-lovey-blanket-fall-yellow): MushieÃ¢â‚¬â„¢s Lovey Blanket is a cute, cuddly, and calming blanket with a toy. It will bring comfort and security and stimulate your childÃ¢â‚¬â„¢s senses. The Lovey Blanket is ideal for naptime and playtime. You can also easily bring it with you when you are on the go. The Lovey Blankets are made of 100% organic cotton muslin, and they will stay soft after every wash.
-  Updated: 2026-11-27T11:10:35Z
+  Updated: 2026-12-03T20:19:32Z
   Vendor: Mushie
   Product Type: Baby Blankets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SnugglyYellowcopy.jpg?v=1640831097
-  Price: $38.99 NZD
+  Price: $40.00 NZD
 - [MUSHIE Rainbow Toy - Tropical](https://www.littlebambinos.co.nz/products/mushie-rainbow-toy-tropical): A beautiful and playful Rainbow Stacker! Stimulate your baby with this fun and colourful rainbow toy. The rainbow will help develop both body and brain and will make sure that playtime will be fun and creative for hours. Let the imagination flow with the endless possibilities of stacking, sorting, and playing with the rainbow that promotes learning. You can also use it as a stylish decoration for your babyÃ¢â‚¬â„¢s room.
-  Updated: 2026-11-22T09:08:56Z
+  Updated: 2026-12-03T20:19:36Z
   Vendor: Mushie
   Product Type: Baby Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/RainbowStacker.jpg?v=1640835892
-  Price: $35.99 NZD
+  Price: $49.00 NZD
 - [MUSHIE Nesting Stars](https://www.littlebambinos.co.nz/products/mushie-nesting-stars): Shooting stars are lighting up the Danish town of Aarhus to make their way to your child's playroom. Little ones will love matching the muted colours while exploring their fine motor skills with this beautiful nesting star toy set.
   Updated: 2026-11-29T00:26:55Z
   Vendor: Mushie
@@ -683,43 +669,43 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/hattaupepointelle1.jpg?v=1642811410
   Price: $7.00 NZD
 - [BIBS Pacifier - Boheme - Natural Rubber - Ivory & Blossom](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-ivory-blossom): The Boheme pacifier is inspired by the modern bohemian style. The round natural rubber latex nipple is designed to resemble the shape and size of the motherÃ¢â‚¬â„¢s soft nipple and promotes a similar tongue placement and sucking technique when breastfeeding.
-  Updated: 2026-11-22T08:20:11Z
+  Updated: 2026-12-03T20:00:12Z
   Vendor: BIBS
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/Ivory1_89919c51-6abd-4f6f-9dae-16c63c8daebc.jpg?v=1643866705
   - [Size 1](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-ivory-blossom?variant=39619788406878)
     Availability: Available
-    Price: $13.99 NZD
+    Price: $27.00 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-ivory-blossom?variant=39619788439646)
     Availability: Available
-    Price: $13.99 NZD
+    Price: $27.00 NZD
 - [BIBS Pacifier - Boheme - Natural Rubber - Cloud & Blush](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-cloud-blush): The Boheme pacifier is inspired by the modern bohemian style. The round natural rubber latex nipple is designed to resemble the shape and size of the motherÃ¢â‚¬â„¢s soft nipple and promotes a similar tongue placement and sucking technique when breastfeeding.
-  Updated: 2026-11-22T08:20:10Z
+  Updated: 2026-12-03T20:00:12Z
   Vendor: BIBS
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/Cloud1_f52d3d48-a9de-404f-a390-da7f407a8b9c.jpg?v=1643866967
   - [Size 1](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-cloud-blush?variant=39619982458974)
     Availability: Available
-    Price: $13.99 NZD
+    Price: $27.00 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-cloud-blush?variant=39619982491742)
     Availability: Available
-    Price: $13.99 NZD
+    Price: $27.00 NZD
 - [MUSHIE Crib Pocket - Tradewinds](https://www.littlebambinos.co.nz/products/mushie-crib-pocket-tradewinds): This multifunctional crib pocket, made from 100% cotton, is compatible with most cots. It will help you organise babyÃ¢â‚¬â„¢s necessary essentials such as diapers, wipes, teethers and toys. You can easily fasten the crib pocket to cot bars, railings, or shelves with the 3 sets of attached ribbon ties.
-  Updated: 2026-11-22T09:08:57Z
+  Updated: 2026-12-03T20:19:23Z
   Vendor: Mushie
   Product Type: Crib Pockets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/CribPocketTradewindscopy.jpg?v=1644606348
-  Price: $29.99 NZD
+  Price: $40.00 NZD
 - [MUSHIE Crib Pocket - Rainbows](https://www.littlebambinos.co.nz/products/mushie-crib-pocket-rainbows): This multifunctional crib pocket, made from 100% cotton, is compatible with most cots. It will help you organise babyÃ¢â‚¬â„¢s necessary essentials such as diapers, wipes, teethers and toys. You can easily fasten the crib pocket to cot bars, railings, or shelves with the 3 sets of attached ribbon ties.
-  Updated: 2026-11-22T09:08:58Z
+  Updated: 2026-12-03T20:19:23Z
   Vendor: Mushie
   Product Type: Crib Pockets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/CribPocketRainbowscopy.jpg?v=1644606832
-  Price: $43.99 NZD
+  Price: $40.00 NZD
 - [RYLEE + CRU Terry Crewneck - Seaside Shell](https://www.littlebambinos.co.nz/products/pre-order-rylee-cru-terry-crewneck-seaside-shell): Loose fit crew neck pullover in a soft and cosy terry fabric. Coordinates perfectly with the terry sweatpants in shell. Shop Rylee and Cru for children. Free shipping within New Zealand on orders over $149.
   Updated: 2026-11-08T21:00:43Z
   Vendor: rylee + cru
@@ -768,7 +754,7 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/BBE_PRI_TBL_A_Toshicopy.jpg?v=1752023837
   Price: $21.99 NZD
 - [TOSHI Baby Beanie - Tractor](https://www.littlebambinos.co.nz/products/toshi-baby-beanie-tractor): Toshi Baby Beanie is crafted from the finest quality 100% cotton. The baby beanie features a cute top knot for adjustable height. The ribbed, knit border gently holds the beanie in place. This beanie features the Mr Tractor, a cute farm vehicle design.
-  Updated: 2026-11-22T09:12:55Z
+  Updated: 2026-12-05T18:39:10Z
   Vendor: Toshi
   Product Type: Beanie
   Availability: Available
@@ -811,7 +797,7 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/HB2451_1copy.jpg?v=1645829973
   Price: $21.99 NZD
 - [JESSICA URLICHS - Welcome to Motherhood Gift Cards](https://www.littlebambinos.co.nz/products/jessica-urlichs-gift-card-6-pack): Introducing the 'Welcome To Motherhood' gift card pack by Jessica Urlichs + Hey Weegs. These are the greeting cards that mother's truly need! From the pregnancy announcement, through baby's first birthday, show up for your mama friend throughout all the major stages of early motherhood, in ways she'll never forget (and take the hassle out of finding different cards for each occasion).
-  Updated: 2026-11-22T21:15:40Z
+  Updated: 2026-11-29T05:13:51Z
   Vendor: Jessica Urlichs
   Product Type: Gift Cards
   Availability: Available
@@ -847,7 +833,7 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/BlueLightViolet2.jpg?v=1648455183
   Price: $25.00 NZD
 - [SUMMER AND STORM 80 Denim Jean - Light-Wash](https://www.littlebambinos.co.nz/products/pre-order-summer-and-storm-80-denim-jean-light-wash): The perfect unisex jeans for kids. 80's style light wash denim. Ethically made from 100% Cotton. Free shipping within New Zealand on orders over $149.
-  Updated: 2026-11-22T08:24:02Z
+  Updated: 2026-12-03T21:42:29Z
   Vendor: Summer and Storm
   Product Type: Denim
   Availability: Available
@@ -868,7 +854,7 @@
     Availability: Not Available
     Price: $64.99 NZD
 - [RYLEE + CRU Girl's Flutter Tee - Luna Flower](https://www.littlebambinos.co.nz/products/rylee-cru-flutter-tee-luna-flower): Extra soft boxy tee with ruffle sleeves and longer back for extra comfort during all hours of play. Baby sizes 0-3m thru 18-24m have snaps at the shoulder for easy changing. Matching leggings available for a complete look. Shop Rylee and Cru for children. Free shipping within New Zealand on orders over $149.
-  Updated: 2026-11-08T21:00:37Z
+  Updated: 2026-12-02T21:34:43Z
   Vendor: rylee + cru
   Product Type: Tops
   Availability: Available
@@ -880,12 +866,12 @@
     Availability: Not Available
     Price: $14.99 NZD
 - [MUSHIE Baby Training Toothbrush - Blush](https://www.littlebambinos.co.nz/products/mushie-training-toothbrush-blush): Little ones will get a child-friendly introduction to brushing their teeth independently with this playful toothbrush from Mushie.
-  Updated: 2026-11-22T09:02:05Z
+  Updated: 2026-12-03T20:19:29Z
   Vendor: Mushie
   Product Type: Baby Toothbrush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/FlowerTrainingToothbrush-Blushcopy.jpg?v=1651054022
-  Price: $20.99 NZD
+  Price: $28.00 NZD
 - [MUSHIE Star Training Toothbrush - Cambridge Blue](https://www.littlebambinos.co.nz/products/mushie-training-toothbrush-cambridge-blue): Little ones will get a child-friendly introduction to brushing their teeth independently with this playful toothbrush from Mushie.
   Updated: 2026-11-25T19:17:57Z
   Vendor: Mushie
@@ -901,74 +887,74 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/StarTrainingToothbrush-ShiftingSand_1_copy.jpg?v=1651054359
   Price: $20.99 NZD
 - [MUSHIE Elephant Teether - Cloud](https://www.littlebambinos.co.nz/products/mushie-elephant-teether-cloud): Teethers help soothe your babyÃ¢â‚¬â„¢s irritated gums when teeth are starting to come out. This line of teethers are made from food-grade silicone, and they are designed to be easy to grasp by tiny baby hands.
-  Updated: 2026-11-22T09:02:06Z
+  Updated: 2026-12-03T20:19:25Z
   Vendor: Mushie
   Product Type: Teether
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/TeetherElephant-Cloudcopy.jpg?v=1651055144
-  Price: $18.99 NZD
+  Price: $20.99 NZD
 - [MUSHIE Flower Press Toy - Soft Lilac](https://www.littlebambinos.co.nz/products/mushie-flower-press-toy-soft-lilac): A fun press toy inspired by phones made for little hands to hold. The toy promotes fine motor skills and encourages sensory exploration with bubbles that can be pushed and popped.
-  Updated: 2026-11-29T00:26:52Z
+  Updated: 2026-12-03T20:19:28Z
   Vendor: Mushie
   Product Type: Baby Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/FlowerPressToy_SoftLilac_Daffodil_Ivory_copy.jpg?v=1651055898
-  Price: $27.99 NZD
+  Price: $38.00 NZD
 - [FRIGG Pacifier - Daisy - Natural Rubber - Croissant](https://www.littlebambinos.co.nz/products/frigg-daisy-pacifier-croissant): The daisy natural latex pacifiers has been thoughtfully designed for your baby's comfort. The outward curve keeps the pacifier off their delicate skin, while features like air holes and a security handle ensure your baby stays safe. Designed and manufactured in Denmark.
-  Updated: 2026-11-22T08:21:15Z
+  Updated: 2026-12-03T22:49:32Z
   Vendor: Frigg
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/FRIGGDaisyNaturalRubberPacifier_Croissant_5_copy.jpg?v=1719292035
   - [Size 1](https://www.littlebambinos.co.nz/products/frigg-daisy-pacifier-croissant?variant=39688004337758)
     Availability: Available
-    Price: $12.99 NZD
+    Price: $18.99 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/frigg-daisy-pacifier-croissant?variant=39688004370526)
     Availability: Available
-    Price: $12.99 NZD
+    Price: $18.99 NZD
 - [FRIGG Pacifier - Daisy - Natural Rubber - Pink Cream](https://www.littlebambinos.co.nz/products/frigg-daisy-pacifier-pink-cream): The daisy natural latex pacifiers has been thoughtfully designed for your baby's comfort. The outward curve keeps the pacifier off their delicate skin, while features like air holes and a security handle ensure your baby stays safe. Designed and manufactured in Denmark.
-  Updated: 2026-11-22T08:21:16Z
+  Updated: 2026-12-03T20:00:19Z
   Vendor: Frigg
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/FRIGGDaisyNaturalRubberPacifier_PinkCream_1_copy_1.jpg?v=1661051418
   - [Size 1](https://www.littlebambinos.co.nz/products/frigg-daisy-pacifier-pink-cream?variant=39688008761438)
     Availability: Available
-    Price: $12.99 NZD
+    Price: $18.99 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/frigg-daisy-pacifier-pink-cream?variant=39688008794206)
     Availability: Not Available
-    Price: $12.99 NZD
+    Price: $18.99 NZD
 - [CONNETIX Rainbow Replacement Ball Pack 12 Wooden Balls | NZ](https://www.littlebambinos.co.nz/products/connetix-rainbow-replacement-ball-pack): CONNETIX Rainbow Replacement Ball Pack: 12 wooden balls in six colours to top up or expand your magnetic ball run. Shop now at Little Bambinos NZ.
-  Updated: 2026-11-24T03:29:37Z
+  Updated: 2026-12-03T19:32:36Z
   Vendor: Connetix
   Product Type: Magnetic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/Repl.-12-packcopy.jpg?v=1651542080
-  Price: $14.99 NZD
+  Price: $19.00 NZD
 - [BIBS Pacifier - Boheme - Natural Rubber - Ivory & Sage](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-ivory-sage): The Boheme pacifier is inspired by the modern bohemian style. The round natural rubber latex nipple is designed to resemble the shape and size of the motherÃ¢â‚¬â„¢s soft nipple and promotes a similar tongue placement and sucking technique when breastfeeding.
-  Updated: 2026-11-23T23:17:21Z
+  Updated: 2026-12-03T20:00:13Z
   Vendor: BIBS
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/IvorySage1_51d8aa1f-984a-42e3-b5b9-09b40d9160af.jpg?v=1653448817
   - [Size 1](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-ivory-sage?variant=39707221819486)
     Availability: Available
-    Price: $13.99 NZD
+    Price: $27.00 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/bibs-boheme-pacifier-ivory-sage?variant=39707221852254)
     Availability: Available
-    Price: $13.99 NZD
+    Price: $27.00 NZD
 - [BIBS Pacifier - Natural Rubber - Blossom](https://www.littlebambinos.co.nz/products/bibs-pacifier-blossom-two-pack): BIBS dummies are the original pacifier with a round shield and a cherry shaped nipple. The cherry shaped nipple and matte lightweight shield is designed to imitate the shape of a motherÃ¢â‚¬â„¢s breast.
-  Updated: 2026-11-22T08:20:12Z
+  Updated: 2026-12-03T20:00:13Z
   Vendor: BIBS
   Product Type: Pacifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/Blossom1.jpg?v=1653449101
   - [Size 1](https://www.littlebambinos.co.nz/products/bibs-pacifier-blossom-two-pack?variant=39707225981022)
     Availability: Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
   - [Size 2](https://www.littlebambinos.co.nz/products/bibs-pacifier-blossom-two-pack?variant=39707226013790)
     Availability: Not Available
-    Price: $11.99 NZD
+    Price: $22.00 NZD
 - [KONGES SLOJD 10-Pack Mini Hair Clips Hearts - Rose](https://www.littlebambinos.co.nz/products/konges-slojd-10-pack-mini-hair-clips-heart-rose): These heart shaped clips are an adorable hair accessory.Â DETAILS Comes in a pack of 10 Made from 100 percent spring steel. WARNING: Not suitable for children under 3 years old
   Updated: 2026-11-08T21:00:27Z
   Vendor: Konges slojd
@@ -991,28 +977,28 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/hbclaysp1.png?v=1662802696
   Price: $7.00 NZD
 - [TOSHI Sunhat Claire- Dusk](https://www.littlebambinos.co.nz/products/toshi-sunhat-claire-dusk): The Classic Sunhat Claire is an ideal sunhat for children of all ages. The broad and well-structured brim offers increased sun protection. A head tie creates adjustable sizing and the chin tie with toggle secures the hat and offers ease of wear.Â Sunhat Claire is crafted from the finest quality 100% cotton and is fully lined for additional comfort.Â Size Head Circumference (cm) Age Guide XXS 37 Premmy - Newborn XS 43 Up to 8m S 52 8m - 2y M 54 2y - Small Grown Up L 56 Big Kid - Grown Up Â
-  Updated: 2026-11-22T09:10:52Z
+  Updated: 2026-12-02T20:09:50Z
   Vendor: Toshi
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SH_CLI_DUS_T_Toshi.jpg?v=1661247838
   Price: $31.99 NZD
 - [TOSHI Sunhat Claire- Sunny](https://www.littlebambinos.co.nz/products/toshi-sunhat-claire-sunny): The Classic Sunhat Claire is an ideal sunhat for children of all ages. The broad and well-structured brim offers increased sun protection. A head tie creates adjustable sizing and the chin tie with toggle secures the hat and offers ease of wear.Â Sunhat Claire is crafted from the finest quality 100% cotton and is fully lined for additional comfort.Â Size Head Circumference (cm) Age Guide XXS 37 Premmy - Newborn XS 43 Up to 8m S 52 8m - 2y M 54 2y - Small Grown Up L 56 Big Kid - Grown Up Â Â
-  Updated: 2026-11-22T09:10:52Z
+  Updated: 2026-12-04T22:36:14Z
   Vendor: Toshi
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SH_CLI_SUN_T_Toshi.jpg?v=1661247949
   Price: $31.99 NZD
 - [TOSHI Sunhat Playtime Beach Bums](https://www.littlebambinos.co.nz/products/toshi-sunhat-playtime-beach-bums): TheÂ Sunhat Playtime is a classic sunhat for children of all ages. The broad and well-structured brim offers increased sun protection. A head toggle creates adjustable sizing and the chin tie with toggle secures the hat and offers ease of wear.Â Sunhat Playtime is crafted from the finest quality 100% cotton and is fully lined for additional comfort.Â SIZING Size Head Circumference (cm) Age Guide XXS 37 Premmy - Newborn XS 43 Up to 8m S 52 8m - 2y M 54 2y - Small Grown Up L 56 Big Kid - Grown Up Â
-  Updated: 2026-11-22T09:10:52Z
+  Updated: 2026-12-04T21:28:05Z
   Vendor: Toshi
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/SH_PLA_BEB_T_Toshi.jpg?v=1661248304
   Price: $31.99 NZD
 - [TOSHI Sunhat Stephanie- Blush](https://www.littlebambinos.co.nz/products/toshi-sunhat-stephanie-blush): TheÂ SunhatÂ Stephanie is a classic sunhat for children of all ages. The broad and well-structured brim offers increased sun protection. A head toggle creates adjustable sizing and the chin tie with toggle secures the hat and offers ease of wear.Â Sunhat StephanieÂ is crafted from the finest quality 100% cotton and is fully lined for additional comfort.Â SIZING Size Head Circumference (cm) Age Guide XXS 37 Premmy - Newborn XS 43 Up to 8m S 52 8m - 2y M 54 2y - Small Grown Up L 56 Big Kid - Grown Up Â
-  Updated: 2026-11-22T09:10:52Z
+  Updated: 2026-12-04T21:20:24Z
   Vendor: Toshi
   Product Type: Hats
   Availability: Available
@@ -1037,7 +1023,7 @@
     Availability: Available
     Price: $25.99 NZD
 - [TOSHI Singlet Onesie - Cream](https://www.littlebambinos.co.nz/products/toshi-singlet-onesie-cream-1): This dreamy little baby onesie is created for the ultimate in baby comfort and functionality. Crafted from the finest quality 100% cotton, it is soft and gentle on delicate baby skin. The envelope neckline ensures convenient dressing and press studs assist in smooth nappy changes. The gorgeous cloud print features a classic and calming baby blue skyline and is an original in-house design exclusive to Toshi.
-  Updated: 2026-11-08T21:00:21Z
+  Updated: 2026-12-02T18:34:50Z
   Vendor: Toshi
   Product Type: Onesie
   Availability: Available
@@ -1096,27 +1082,34 @@
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/S_SU_PRI_BEB_T_Toshi.jpg?v=1661400192
   Price: $31.99 NZD
 - [TOSHI Reusable Swim Nappy Tea Rose](https://www.littlebambinos.co.nz/products/toshi-reusable-swim-nappy-tea-rose): A better choice this summer! This reusable, waterproof and durable swim nappy has multiple press studs for an adjustable fit. Nappy changes are easy and efficient with waterproof press studs and the legs are detailed with a soft elastic to ensure a secure and comfortable fit. Toshi swim nappies are designed to securely hold messy accidents and keep pool water clean all while your minimising environmental impact! Rated UPF50+, Toshi Swim offers maximised sun protection and water safety. The finest quality fabrication is fast drying, chlorine and salt water friendly.
-  Updated: 2026-11-22T09:10:53Z
+  Updated: 2026-12-03T21:04:37Z
   Vendor: Toshi
   Product Type: Swim Nappy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/S_NAP_PRI_TRS_A_Toshi.jpg?v=1661247493
   Price: $24.99 NZD
 - [TOSHI Swim Shorts - Tea Rose](https://www.littlebambinos.co.nz/products/copy-of-toshi-swim-shorts-beach-bums): Adorable dinosaur themed baby shorts crafted from the finest quality 100% cotton. Designed for comfort and mobility during little adventures and moments of vigorous play, these shorts are a great addition to the summer wardrobe.
-  Updated: 2026-11-22T09:10:53Z
+  Updated: 2026-12-05T12:21:02Z
   Vendor: Toshi
   Product Type: Bottoms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/S_SHO_PRI_TRS_A_Toshi.jpg?v=1661399935
   Price: $24.99 NZD
 - [TOSHI Swim Rashie Long Sleeve - Beach Bums](https://www.littlebambinos.co.nz/products/toshi-swim-rashie-long-sleeve-beach-bums): This adorable Toshi seamless swim rashie features back neck zip for ease of dressing. A high neckline ensures greater sun protection. The beauty, functionality and elevated quality for which Toshi is traditionally renowned, is crafted into an exquisite baby swimwear collection. Rated UPF50+, Toshi Swim offers maximised sun protection and water safety. The finest quality fabrication is fast drying, chlorine and salt water friendly. DETAILS Back zip for ease of dressing High neckline for greater sun protection Seamless armhole, sleeve and sideseam for comfort wear UPF 50+ UV protection Chlorine safe and pool friendly 80% Nylon 20% ElastaneÂ SIZINGÂ Size 0000 Â Â 000Â 00 0Â 1 2 3 Age premature to newborn newborn to 3 months 3 to 6 months 6 to 12 months 1 year 2 years 3 years Chest (cm)Â 42 46 48 50 52 56 60 Waist (cm)Â 43 43-48 47-52 50-55 53-58 55-60 60-65 Hip (cm 46 50 54 58 62 66 70 Height (cm) 55 62 68 76 84 92 100
-  Updated: 2026-11-22T09:10:53Z
+  Updated: 2026-12-02T19:39:20Z
   Vendor: Toshi
   Product Type: Swimwear
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0604/4077/products/S_RAL_PRI_BEB_A_Toshi.jpg?v=1661249266
   Price: $28.99 NZD
-[List Continued](https://www.littlebambinos.co.nz/a/llms-agent/llms.txt?shop=little-bambinos-nz.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2NzEwMDMwMjA1MDIyLCJsYXN0X3ZhbHVlIjoiNjcxMDAzMDIwNTAyMiJ9)
+- [TOSHI Swim Rashie Long Sleeve - Maya](https://www.littlebambinos.co.nz/products/toshi-swim-rashie-long-sleeve-maya): This adorable Toshi seamless swim rashie features back neck zip for ease of dressing. A high neckline ensures greater sun protection. The beauty, functionality and elevated quality for which Toshi is traditionally renowned, is crafted into an exquisite baby swimwear collection. Rated UPF50+, Toshi Swim offers maximised sun protection and water safety. The finest quality fabrication is fast drying, chlorine and salt water friendly. DETAILS Back zip for ease of dressing High neckline for greater sun protection Seamless armhole, sleeve and sideseam for comfort wear UPF 50+ UV protection Chlorine safe and pool friendly 80% Nylon 20% ElastaneÂ SIZINGÂ Size 0000 Â Â 000Â 00 0Â 1 2 3 Age premature to newborn newborn to 3 months 3 to 6 months 6 to 12 months 1 year 2 years 3 years Chest (cm)Â 42 46 48 50 52 56 60 Waist (cm)Â 43 43-48 47-52 50-55 53-58 55-60 60-65 Hip (cm 46 50 54 58 62 66 70 Height (cm) 55 62 68 76 84 92 100
+  Updated: 2026-12-03T02:11:37Z
+  Vendor: Toshi
+  Product Type: Swimwear
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0604/4077/products/S_RAL_PRI_MAY_A_Toshi.jpg?v=1661249220
+  Price: $28.99 NZD
+[List Continued](https://www.littlebambinos.co.nz/a/llms-agent/llms.txt?shop=little-bambinos-nz.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2NzEwMDMwNDAxNjMwLCJsYXN0X3ZhbHVlIjoiNjcxMDAzMDQwMTYzMCJ9)
 
 ## Collections
 
@@ -1217,8 +1210,8 @@
   Updated: 2026-05-26T16:18:30Z
   Total Products: 0
 - [Facebook Product Feed](https://www.littlebambinos.co.nz/collections/facebook-product-feed)
-  Updated: 2026-11-29T00:32:39Z
-  Total Products: 785
+  Updated: 2026-12-05T22:29:02Z
+  Total Products: 748
 - [Sleepy Doe](https://www.littlebambinos.co.nz/collections/sleepy-doe): A British sleepwear brand specialising in small, organic sleep collections for women and children. Founder Sophie launched Sleepy Doe in 2016 and is a firm believer that often the simple things are the best things in life. She wanted to create a line of long-lasting sleepwear to sit comfortably in any home and to be loved by both  and child. The collection is made with 100% Organic GOTS  cotton and all products are proudly manufactured in the U.K supporting independent factories and businesses. // window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'UA-172659890-2'); // ]]>
   Updated: 2026-08-18T21:33:41Z
   Total Products: 94
@@ -1226,7 +1219,7 @@
   Updated: 2026-11-22T08:24:03Z
   Total Products: 61
 - [Konges Slojd](https://www.littlebambinos.co.nz/collections/konges-slojd-2): Konges Slojd is located in Copenhagen, Denmark, and vouches for quality, functionality and simplicity. Konges Slojd has created a simple, Scandinavian, stylish and not leat quality- conscious universe for those most dear to us: Our Children.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 871
 - [Bebe Organic](https://www.littlebambinos.co.nz/collections/bebe-organic-1): Only the very best organic materials have been selected to produce unique, sustainable clothing, harmless to children’s sensitive skin. Our philosophy is to produce natural clothing of the highest standard and we pay a great attention to detail on every single piece.
   Updated: 2026-05-26T16:09:54Z
@@ -1238,7 +1231,7 @@
   Updated: 2026-11-22T07:08:54Z
   Total Products: 149
 - [BIBS Pacifiers](https://www.littlebambinos.co.nz/collections/bibs): BIBS dummies are the original pacifier with a round shield and a cherry shaped nipple. The cherry shaped nipple and matte lightweight shield is designed to imitate the shape of a mother’s breast.
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T20:00:16Z
   Total Products: 60
 - [Hubble + Duke](https://www.littlebambinos.co.nz/collections/hubble-duke): Shop our collection of Hubble and Duke
   Updated: 2026-06-06T04:43:22Z
@@ -1250,10 +1243,10 @@
   Updated: 2026-05-26T16:11:17Z
   Total Products: 0
 - [Newborn Essentials](https://www.littlebambinos.co.nz/collections/newborn-essentials)
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 416
 - [Rylee + Cru](https://www.littlebambinos.co.nz/collections/rylee-cru): Rylee + Cru merges art and imagination, offering unique clothing for the modern child. Each collection is built off of high quality basics that have soft and well-loved qualities matched with beautiful muted tones and timeless traits.
-  Updated: 2026-11-26T08:23:40Z
+  Updated: 2026-12-03T19:57:15Z
   Total Products: 303
 - [Tutu Du Monde](https://www.littlebambinos.co.nz/collections/tutu-du-monde)
   Updated: 2026-05-26T16:17:41Z
@@ -1274,7 +1267,7 @@
   Updated: 2026-08-09T05:51:27Z
   Total Products: 60
 - [NEW SEASON SWIMWEAR](https://www.littlebambinos.co.nz/collections/new-season-swimwear)
-  Updated: 2026-11-22T08:18:42Z
+  Updated: 2026-12-03T19:57:01Z
   Total Products: 5
 - [LITTLE BAMBINOS AW18 - Editorial Collection](https://www.littlebambinos.co.nz/collections/little-bambinos-aw18-editorial-collection): Shop our collection of Autumn/Winter
   Updated: 2026-05-26T16:21:14Z
@@ -1286,7 +1279,7 @@
   Updated: 2026-05-26T16:21:23Z
   Total Products: 0
 - [Quincy Mae](https://www.littlebambinos.co.nz/collections/quincy-mae): Quincy Mae is a baby basics apparel and accessory collection. The minimalist approach combined with soft wearable colours will always be the staple design features of Quincy Mae. Beautiful and soft clothing for your babies. Free shipping within NZ on orders over $100.
-  Updated: 2026-11-22T08:23:58Z
+  Updated: 2026-12-03T19:57:14Z
   Total Products: 388
 - [Petite Amalie](https://www.littlebambinos.co.nz/collections/petite-amalie): Petite Amalie was born from a love of timeless fashion pieces your child can cherish for years to come. Each piece is lovingly designed in Australia by a Melbourne mum of three beautiful girls. Each collection is a reflection of the designers classic style using beautiful fabrics, embroideries and trims. We hope you enjoy each collection as much as we do.
   Updated: 2026-05-26T16:21:41Z
@@ -1307,13 +1300,13 @@
   Updated: 2026-05-26T16:11:40Z
   Total Products: 0
 - [NEW ARRIVALS](https://www.littlebambinos.co.nz/collections/n-new-arrivals)
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 3257
 - [BABY BOY](https://www.littlebambinos.co.nz/collections/n-baby-boy-0-2y): Shop our collection of baby boy products
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 161
 - [Baby](https://www.littlebambinos.co.nz/collections/n-baby-girl-0-2y): Shop our collection of baby girl products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 3156
 - [NEW IN BABY GIRL](https://www.littlebambinos.co.nz/collections/n-new-in-baby-girl)
   Updated: 2026-05-26T16:21:32Z
@@ -1322,7 +1315,7 @@
   Updated: 2026-05-26T16:21:31Z
   Total Products: 1
 - [Baby - Bodysuits](https://www.littlebambinos.co.nz/collections/n-bodysuits-rompers-baby-girl): Shop our collection of baby bodysuits
-  Updated: 2026-11-26T08:23:08Z
+  Updated: 2026-12-03T20:19:15Z
   Total Products: 221
 - [Baby - Rompers + Overalls](https://www.littlebambinos.co.nz/collections/n-baby-boy-bodysuits-rompers): Shop our collection of baby boy rompers and overalls
   Updated: 2026-11-22T07:09:01Z
@@ -1331,19 +1324,19 @@
   Updated: 2026-11-22T08:24:10Z
   Total Products: 138
 - [Baby - Tops](https://www.littlebambinos.co.nz/collections/n-baby-girl-tops): Shop our collection of baby girl tops
-  Updated: 2026-11-22T08:13:55Z
+  Updated: 2026-12-03T19:48:23Z
   Total Products: 184
 - [BABY BOY - TOPS](https://www.littlebambinos.co.nz/collections/n-baby-boy-tops): Shop our collection of baby boy tops
   Updated: 2026-05-26T16:19:21Z
   Total Products: 4
 - [Baby - Jumpers + Cardigans](https://www.littlebambinos.co.nz/collections/n-baby-girl-jumpers-cardigans): Shop our collection of baby girl jumpers and cardigans
-  Updated: 2026-11-22T08:24:05Z
+  Updated: 2026-12-03T19:57:15Z
   Total Products: 193
 - [BABY BOY - JUMPERS + CARDIGANS](https://www.littlebambinos.co.nz/collections/n-baby-boy-jumpers-cardigans): Shop our collection of baby boy jumpers and cardigans
   Updated: 2026-05-26T16:19:15Z
   Total Products: 2
 - [Baby - Bottoms](https://www.littlebambinos.co.nz/collections/n-baby-girl-bottoms): Shop our collection of baby girl bottoms
-  Updated: 2026-11-22T08:24:05Z
+  Updated: 2026-12-03T19:51:02Z
   Total Products: 370
 - [BABY BOY - BOTTOMS](https://www.littlebambinos.co.nz/collections/n-baby-boy-bottoms)
   Updated: 2026-05-26T16:19:10Z
@@ -1352,31 +1345,31 @@
   Updated: 2026-05-26T16:18:52Z
   Total Products: 69
 - [BABY BOY - COATS + JACKETS](https://www.littlebambinos.co.nz/collections/n-baby-boy-coats-jackets): Shop our collection of baby boy coats and jackets
-  Updated: 2026-11-26T03:56:45Z
+  Updated: 2026-12-03T19:48:04Z
   Total Products: 5
 - [Baby - Onesies + Pyjamas](https://www.littlebambinos.co.nz/collections/n-baby-girl-pyjamas-underwear): Shop our collection of baby onesies and pyjamas
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-03T20:19:13Z
   Total Products: 226
 - [BABY BOY - PYJAMAS + UNDERWEAR](https://www.littlebambinos.co.nz/collections/n-baby-boy-pyjamas-underwear): Shop our collection of baby boy pyjamas and underwear
   Updated: 2026-05-26T16:19:19Z
   Total Products: 9
 - [Baby - Swimwear + Swim Accessories](https://www.littlebambinos.co.nz/collections/n-baby-girl-swimwear): Shop our collection of baby swimwear and swim accessories
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 338
 - [BABY BOY - SWIMWEAR](https://www.littlebambinos.co.nz/collections/n-baby-boy-swimwear): Shop our collection of baby boy swimwear
   Updated: 2026-11-22T09:10:54Z
   Total Products: 18
 - [Baby - Shoes & Booties](https://www.littlebambinos.co.nz/collections/n-baby-girl-footwear): Shop our collection of baby shoes and booties
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 117
 - [BABY BOY - FOOTWEAR](https://www.littlebambinos.co.nz/collections/n-baby-boy-footwear): Shop our collection of baby boy footwear
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 25
 - [Baby - Accessories](https://www.littlebambinos.co.nz/collections/n-baby-girl-accessories): Shop our collection of baby accessories
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 807
 - [BABY BOY - ACCESSORIES](https://www.littlebambinos.co.nz/collections/n-baby-girl-accessories-1)
-  Updated: 2026-11-22T09:12:55Z
+  Updated: 2026-12-03T20:00:15Z
   Total Products: 22
 - [GIRLS - ROMPERS + PLAYSUITS + OVERALLS](https://www.littlebambinos.co.nz/collections/n-girls-rompers-playsuits): Shop our collection of rompers, playsuits and overalls
   Updated: 2026-08-10T04:26:01Z
@@ -1388,25 +1381,25 @@
   Updated: 2026-11-22T07:10:20Z
   Total Products: 141
 - [GIRLS - TOPS](https://www.littlebambinos.co.nz/collections/n-girls-tops): Shop our collection of girls tops
-  Updated: 2026-11-22T08:24:03Z
+  Updated: 2026-12-03T19:48:23Z
   Total Products: 200
 - [BOYS - TOPS](https://www.littlebambinos.co.nz/collections/n-boys-tops): Shop our collection of boys tops
-  Updated: 2026-11-22T08:13:55Z
+  Updated: 2026-12-03T19:48:23Z
   Total Products: 137
 - [GIRLS - JUMPERS + CARDIGANS](https://www.littlebambinos.co.nz/collections/n-girls-jumpers-cardigans): Shop our collection of girls jumpers and cardigans
-  Updated: 2026-11-22T08:18:57Z
+  Updated: 2026-12-03T19:57:15Z
   Total Products: 168
 - [BOYS - JUMPERS + CARDIGANS](https://www.littlebambinos.co.nz/collections/n-boys-jumpers-cardigans): Shop our collection of boys jumpers and cardigans
-  Updated: 2026-11-22T08:13:55Z
+  Updated: 2026-12-03T19:48:23Z
   Total Products: 109
 - [GIRLS - BOTTOMS](https://www.littlebambinos.co.nz/collections/n-girls-bottoms): Shop our collection of girls bottoms
-  Updated: 2026-11-26T08:23:06Z
+  Updated: 2026-12-03T19:57:16Z
   Total Products: 212
 - [BOYS - BOTTOMS](https://www.littlebambinos.co.nz/collections/n-boys-bottoms): Shop our collection of boys bottoms
-  Updated: 2026-11-26T08:23:06Z
+  Updated: 2026-12-03T19:57:16Z
   Total Products: 155
 - [GIRLS - COATS + JACKETS](https://www.littlebambinos.co.nz/collections/n-girls-coats-jackets): Shop our collection of girls coats and jackets
-  Updated: 2026-11-26T03:56:45Z
+  Updated: 2026-12-03T19:48:04Z
   Total Products: 65
 - [BOYS - COATS + JACKETS](https://www.littlebambinos.co.nz/collections/n-boys-coats-jackets): Shop our collection of boys coats and jackets
   Updated: 2026-05-26T16:19:51Z
@@ -1418,40 +1411,40 @@
   Updated: 2026-05-26T16:20:00Z
   Total Products: 50
 - [GIRLS - SWIMWEAR](https://www.littlebambinos.co.nz/collections/n-girls-swimwear): Shop our collection of girls swimwear
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:00:10Z
   Total Products: 206
 - [BOYS - SWIMWEAR](https://www.littlebambinos.co.nz/collections/n-boys-swimwear): Shop our collection of boys swimwear
-  Updated: 2026-11-26T08:23:10Z
+  Updated: 2026-12-03T20:00:10Z
   Total Products: 135
 - [GIRLS - FOOTWEAR](https://www.littlebambinos.co.nz/collections/n-girls-footwear)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 125
 - [BOYS - FOOTWEAR](https://www.littlebambinos.co.nz/collections/n-boys-footwear): Shop our collection of boys footwear
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 78
 - [GIRLS - ACCESSORIES](https://www.littlebambinos.co.nz/collections/n-girls-accessories)
-  Updated: 2026-11-26T03:55:09Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 547
 - [BOYS - ACCESSORIES](https://www.littlebambinos.co.nz/collections/n-boys-accessories): Shop our collection of boys accessories
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 279
 - [GIRLS - NEW IN](https://www.littlebambinos.co.nz/collections/n-girls-new-in)
-  Updated: 2026-11-22T08:18:42Z
+  Updated: 2026-12-03T19:57:01Z
   Total Products: 14
 - [BOYS - NEW IN](https://www.littlebambinos.co.nz/collections/n-boys-new-in): Shop our collection of boys new in products
   Updated: 2026-05-26T16:19:57Z
   Total Products: 3
 - [WOMEN](https://www.littlebambinos.co.nz/collections/womanswear): Shop our collection of Women's wear
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 241
 - [DECOR](https://www.littlebambinos.co.nz/collections/decor): Shop our collection of decor products
-  Updated: 2026-11-22T08:21:27Z
+  Updated: 2026-12-03T20:19:17Z
   Total Products: 9
 - [Bassinet & Cot](https://www.littlebambinos.co.nz/collections/bedding-wraps): Shop our bassinet and cot collection
-  Updated: 2026-11-22T09:08:59Z
+  Updated: 2026-12-03T20:19:24Z
   Total Products: 64
 - [Baby - Teethers & Rattles](https://www.littlebambinos.co.nz/collections/gifts-toys): Shop our collection of baby teethers and rattles
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 107
 - [FOOTWEAR](https://www.littlebambinos.co.nz/collections/footwear)
   Updated: 2026-05-26T16:20:31Z
@@ -1466,19 +1459,19 @@
   Updated: 2026-05-26T16:18:34Z
   Total Products: 0
 - [GIRLS](https://www.littlebambinos.co.nz/collections/girls)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 1723
 - [BOYS](https://www.littlebambinos.co.nz/collections/boy): Shop our boys collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 969
 - [HUXBABY](https://www.littlebambinos.co.nz/collections/huxbaby): Huxbaby is about minimalist fashions for kids with an  level of style. Their designs blend super soft organic cotton with a clean aesthetic - clothes that allow kids to be kids without sacrificing style.
-  Updated: 2026-11-22T08:13:56Z
+  Updated: 2026-12-03T19:48:24Z
   Total Products: 169
 - [NEW IN - BABY](https://www.littlebambinos.co.nz/collections/new-in-baby)
-  Updated: 2026-11-22T08:19:57Z
+  Updated: 2026-12-03T20:00:00Z
   Total Products: 37
 - [All Bodysuits + Rompers](https://www.littlebambinos.co.nz/collections/all-bodysuits): Shop our collection of bodysuits
-  Updated: 2026-11-22T08:12:29Z
+  Updated: 2026-12-03T19:48:11Z
   Total Products: 17
 - [](https://www.littlebambinos.co.nz/collections/)
   Updated: 2026-05-26T16:20:16Z
@@ -1511,8 +1504,8 @@
   Updated: 2026-08-18T21:32:43Z
   Total Products: 75
 - [Shop All](https://www.littlebambinos.co.nz/collections/-all-1): We're having a Mid-Year clear out! Explore our  & shop your favourite brands. Get in quick to grab a bargain! Please choose carefully,  items cannot be returned or exchanged.
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 4717
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 4194
 - [Jumper, Cardigans and Sweatshirts](https://www.littlebambinos.co.nz/collections/second-birthday-celebration-day-3)
   Updated: 2026-05-26T16:21:09Z
   Total Products: 16
@@ -1526,7 +1519,7 @@
   Updated: 2026-05-26T16:22:19Z
   Total Products: 0
 - [Toshi](https://www.littlebambinos.co.nz/collections/toshi): Toshi is a designer lifestyle brand dedicated to the creation of children’s accessories, headwear, and organic baby gifts. Their objective is to offer beautiful, aesthetically driven product with high integrity and intelligent functionality.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:00:07Z
   Total Products: 263
 - [ALL Sleepwear](https://www.littlebambinos.co.nz/collections/all-sleepwear): Shop our collection of sleepwear
   Updated: 2026-05-26T16:18:39Z
@@ -1553,7 +1546,7 @@
   Updated: 2026-06-06T06:20:07Z
   Total Products: 4
 - [Zulu & Zephyr](https://www.littlebambinos.co.nz/collections/zulu-and-zephyr): Born in Bondi Beach, Australia and raised in Byron Bay, Zulu & Zephyr has always been a coastal girl at heart. The MINI swim collection is designed with sun protection, durability and style in mind. Made from regenerated nylon and carries a sun protection rating of UPF 50+.
-  Updated: 2026-11-26T08:23:41Z
+  Updated: 2026-12-03T20:00:10Z
   Total Products: 63
 - [WILD WAWA](https://www.littlebambinos.co.nz/collections/wild-wawa): Wild Wawa is a children's clothing brand focused on delivering high quality children's clothing made in Perú with 100% organic Pima cotton. Find uniquely beautiful heirloom garments for your little loves.
   Updated: 2026-05-26T16:18:15Z
@@ -1565,8 +1558,8 @@
   Updated: 2026-05-26T16:13:51Z
   Total Products: 0
 - [$50 to $100](https://www.littlebambinos.co.nz/collections/50-100): Shop our collection of products between $50 - $100
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 1514
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 1613
 - [ALL TOPS](https://www.littlebambinos.co.nz/collections/all-tops): Shop our collection of tops
   Updated: 2026-05-26T16:18:42Z
   Total Products: 1
@@ -1616,8 +1609,8 @@
   Updated: 2026-06-06T06:32:04Z
   Total Products: 4
 - [Last Ones](https://www.littlebambinos.co.nz/collections/last-ones): These pieces are all down to the last size, shop them now before they are gone for good. For a Limited Time save 15% on all of our Lucky Last pieces.Code: LUCKYLAST  only available on full priced stock and can not be used in conjunction with any other 
-  Updated: 2026-11-29T00:34:42Z
-  Total Products: 719
+  Updated: 2026-12-05T22:01:28Z
+  Total Products: 698
 - [HUXBABY | Wilderness 2020](https://www.littlebambinos.co.nz/collections/huxbaby-wilderness-2020)
   Updated: 2026-05-26T16:13:00Z
   Total Products: 0
@@ -1625,7 +1618,7 @@
   Updated: 2026-05-26T16:12:57Z
   Total Products: 0
 - [ALL Baby](https://www.littlebambinos.co.nz/collections/all-baby)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:00:12Z
   Total Products: 301
 - [RYLEE + CRU - HOMETOWN SS20](https://www.littlebambinos.co.nz/collections/hometown): RYLEE + CRU SS20 - HOMETOWN LAUNCHES 6AM 28.02 NZST FREE LOCAL SHIPPING - RCFREESHIP Ends Midnight 01.02.20 nzst
   Updated: 2026-06-06T06:38:14Z
@@ -1634,16 +1627,16 @@
   Updated: 2026-05-26T16:10:12Z
   Total Products: 0
 - [Veja Kids](https://www.littlebambinos.co.nz/collections/veja-kids): VEJA offers a different vision which combines fair trade, ecology and links together economy, social initiatives and the environment. They use organic or recycled and fairly traded cotton for the canvas of the shoes and wild & fairly traded rubber for the soles. Recycled plastic bottles are also used to create technological fabrics. All products are made in a high standard factory in Brazil. VEJA believes in sustainability, and is a proud  B Corporation brand.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 37
 - [Jamie Kay 'One Day in Budapest'](https://www.littlebambinos.co.nz/collections/jamie-kay-one-day-in-budapest): Online 17th March 1pm NZST Beautiful, bright & playful tones designed to inspire your child's imagination to run wild & free! Online to order 17.03 1pm NZT. We cannot wait to hear your favourite pieces! Free shipping on all Jamie Kay orders within NZ over $49 at the launch with the code JKFREESHIP
   Updated: 2026-05-26T16:13:07Z
   Total Products: 0
 - [Veja](https://www.littlebambinos.co.nz/collections/veja): Beautiful and sustainable sneakers for kids. The VEJA project creates a positive chain and produces sneakers that are made differently with the future in mind. Bringing you minimalist aesthetics using innovative technologies.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 37
 - [Easter ](https://www.littlebambinos.co.nz/collections/easter-): Take 25% off MarMar Copenhagen and Tiny Trove this Easter with the code: EASTER25. Shop 30% off By Billie, prices as marked.  ends Midnight Monday 5th April Please choose carefully as  items are not able to be exchanged or returned.
-  Updated: 2026-11-26T08:23:07Z
+  Updated: 2026-12-03T19:59:58Z
   Total Products: 354
 - [RYLEE + CRU GIFT WITH PURCHASE](https://www.littlebambinos.co.nz/collections/rylee-cru-gift-with-purchase): Receive a free accessory of your choice when you spend $150 or more on Rylee + Cru Hometown Collection. Code: RCGIFT Ends midnight Wednesday 6th May
   Updated: 2026-05-26T16:21:51Z
@@ -1676,13 +1669,13 @@
   Updated: 2026-06-06T07:03:00Z
   Total Products: 1
 - [All Girls](https://www.littlebambinos.co.nz/collections/all-girls)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T19:57:14Z
   Total Products: 277
 - [All Boys](https://www.littlebambinos.co.nz/collections/all-boys)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T19:57:14Z
   Total Products: 158
 - [Tiny Trove](https://www.littlebambinos.co.nz/collections/tiny-trove): Tiny Trove was simply born through a desire to curate an every-day wardrobe for little ones. Akin to opening up a treasure chest full of beloved pieces, each telling its own story and holding a memory - Tiny Trove hopes to create designs that will be well-worn, well-loved and cherished for a long time for all the tiny loves in your life.
-  Updated: 2026-11-26T08:23:07Z
+  Updated: 2026-12-03T19:59:58Z
   Total Products: 80
 - [Grech & Co](https://www.littlebambinos.co.nz/collections/grech-co): Grech & Co create collections inspired by the nurturing Mother, the free spirited Child, and the essence of Nature. From gorgeous hair clips, sunglasses, eco-friendly baby toys and sneakers. Each piece is carefully chosen, designed and created to nurture the soul and environment.
   Updated: 2026-11-22T07:08:01Z
@@ -1697,7 +1690,7 @@
   Updated: 2026-06-06T07:11:41Z
   Total Products: 47
 - [Lamington](https://www.littlebambinos.co.nz/collections/lamington): Merino wool socks + tights made right here in New Zealand. It was an accidental success story for founder Sarah Teensma. Lamington, her boutique range of merino socks and tights made in New Zealand, started out in 2005 as a kid's T-shirt brand. In 2008, socks were added as an extra for retailers. When stores began to request socks only, Sarah realised she had found her niche.
-  Updated: 2026-11-26T08:23:08Z
+  Updated: 2026-12-03T20:19:17Z
   Total Products: 42
 - [Little Secret](https://www.littlebambinos.co.nz/collections/little-secret): A beautiful collection of leather shoes and sandals for children. Designed in New Zealand.
   Updated: 2026-06-06T07:17:21Z
@@ -1709,7 +1702,7 @@
   Updated: 2026-06-06T07:22:01Z
   Total Products: 29
 - [Toys + Activities](https://www.littlebambinos.co.nz/collections/toys-activities): Shop our collection of Toys and Activities
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 320
 - [Girls - Matching Sets](https://www.littlebambinos.co.nz/collections/girls-matching-sets): Shop our collection of girls matching sets
   Updated: 2026-06-02T22:27:06Z
@@ -1718,22 +1711,22 @@
   Updated: 2026-06-02T22:27:06Z
   Total Products: 37
 - [Baby - Matching Sets](https://www.littlebambinos.co.nz/collections/baby-girl-matching-sets): Shop our collection of baby girl matching sets
-  Updated: 2026-11-22T08:24:05Z
+  Updated: 2026-12-03T19:48:29Z
   Total Products: 111
 - [Baby Boy - Matching Sets](https://www.littlebambinos.co.nz/collections/baby-boy-matching-sets): Shop our collection of baby boy matching sets
   Updated: 2026-05-26T16:19:16Z
   Total Products: 2
 - [Accessories](https://www.littlebambinos.co.nz/collections/accessories): Shop our collection of accessories
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:18Z
   Total Products: 149
 - [Ultimate Search Bestseller Collection - DO NOT DELETE](https://www.littlebambinos.co.nz/collections/ultimate-search-bestseller-collection-do-not-delete): Ultimate Search app uses this temporary collection to fetch best  items.Please do not delete this collection.If you have removed the app, it is safe to remove this collection.
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6448
 - [Ultimate Search Bestseller Collection - DO NOT DELETE](https://www.littlebambinos.co.nz/collections/ultimate-search-bestseller-collection-do-not-delete-1): Ultimate Search app uses this temporary collection to fetch best  items.Please do not delete this collection.If you have removed the app, it is safe to remove this collection.
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6448
 - [Teethers & Rattles](https://www.littlebambinos.co.nz/collections/teethers-rattles): Shop our collection of Teethers and Rattles
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 86
 - [Petite Lucette](https://www.littlebambinos.co.nz/collections/petite-lucette): Petite Lucette offers a charming collection of children’s clothing. A chic wardrobe combining elegant and comfortable pieces, as well as effortless, understated design with attention to detail.
   Updated: 2026-06-06T07:26:09Z
@@ -1745,7 +1738,7 @@
   Updated: 2026-06-06T07:27:00Z
   Total Products: 10
 - [Checks & Florals](https://www.littlebambinos.co.nz/collections/checks-florals): Shop our collection of checks and florals
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T19:59:59Z
   Total Products: 141
 - [Ribbed Essentials](https://www.littlebambinos.co.nz/collections/ribbed-essentials): Shop our collection of Ribbed Essentials
   Updated: 2026-11-26T08:23:06Z
@@ -1760,19 +1753,19 @@
   Updated: 2026-06-06T07:28:59Z
   Total Products: 100
 - [Summer Basics](https://www.littlebambinos.co.nz/collections/summer-basics): Shop our collection of Summer Basics
-  Updated: 2026-11-22T08:12:29Z
+  Updated: 2026-12-03T19:48:11Z
   Total Products: 113
 - [Gifts Under $50](https://www.littlebambinos.co.nz/collections/christmas-gifts-under-50): It's never too early to start shopping for Christmas! Shop easier with our curated Christmas gift guides. Everything under $50 x
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 420
 - [CHRISTMAS GIFT IDEAS $50 - $100](https://www.littlebambinos.co.nz/collections/christmas-gift-ideas-50-100): Shop our collection of Christmas gift ideas $50-$100
   Updated: 2026-09-22T01:54:08Z
   Total Products: 123
 - [Gifts Under $250](https://www.littlebambinos.co.nz/collections/christmas-gift-ideas-over-100): It's never too early to start shopping for Christmas! Shop easier with our curated Christmas gift guides. Everything under $250 x
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 106
 - [Dining](https://www.littlebambinos.co.nz/collections/dining)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:19:46Z
   Total Products: 226
 - [Black Friday 2020](https://www.littlebambinos.co.nz/collections/black-friday-2020): Shop our 2020 Black Friday collection
   Updated: 2026-05-26T16:19:43Z
@@ -1787,7 +1780,7 @@
   Updated: 2026-08-18T21:32:43Z
   Total Products: 37
 - [Honeysticks](https://www.littlebambinos.co.nz/collections/honeysticks): Be naturally creative! Natural, non-toxic goodness. Honeysticks beeswax crayons, soy/beeswax bath crayons and bath colour drops are handmade from 100% natural and non-toxic food grade ingredients. Honeysticks were developed for a New Zealand preschool that was looking for safe and natural crayons for it’s pupils. They proudly produce all our products right here in New Zealand. Honeysticks is a New Zealand owned and operated company.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 24
 - [Abilene The Label](https://www.littlebambinos.co.nz/collections/abilene-the-label): Products by Abilene The Label provide the same outcome; aesthetically pleasing but, highly practical. They are a lifestyle brand equipping you with functional products that can be used anywhere. Whether that is your lounge room floor, hiking through the Alps or a lazy day at the beach, it's their hope that their products will help you to create spaces where you can experience the fullness of rest.
   Updated: 2026-06-06T07:38:37Z
@@ -1796,34 +1789,34 @@
   Updated: 2026-06-06T07:43:57Z
   Total Products: 26
 - [Wilson & Frenchy](https://www.littlebambinos.co.nz/collections/wilson-frenchy): Made from the softest cotton blend with prints as unique and special as your little one, Wilson and Frenchy pieces are designed to spark joy. Shop Wilson & Frenchy for babies. Free shipping within NZ on orders over $100.
-  Updated: 2026-11-22T08:17:34Z
+  Updated: 2026-12-03T19:51:05Z
   Total Products: 233
 - [All Jackets, Jumpers & Cardigans](https://www.littlebambinos.co.nz/collections/all-jackets-jumpers-cardigans): Keep your little ones warm and toasty this winter in our collection of jackets, jumpers and cardigans.
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-05T00:38:03Z
   Total Products: 268
 - [For the love of pink!](https://www.littlebambinos.co.nz/collections/for-the-love-of-pink)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:59:59Z
   Total Products: 155
 - [Wooden Toys](https://www.littlebambinos.co.nz/collections/wooden-toys): Shop our collection of wooden toys
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:38:12Z
   Total Products: 101
 - [Soft Toys](https://www.littlebambinos.co.nz/collections/soft-toys): Shop our collection of soft toys
   Updated: 2026-07-15T03:34:11Z
   Total Products: 66
 - [Baby Gift Ideas](https://www.littlebambinos.co.nz/collections/for-baby): We've curated a collection of gift ideas for babies. Need a gift for a baby shower? We have you covered. Shop baby gift ideas at Little Bambinos. Free shipping within New Zealand on orders over $149.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 531
 - [For Girls](https://www.littlebambinos.co.nz/collections/for-girls): We've put together some wonderful gift ideas for girls to make life easier for you. Browse our range or clothing, accessories and toys that we think a little girl would love!
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T20:19:19Z
   Total Products: 248
 - [For Boys](https://www.littlebambinos.co.nz/collections/for-boys): We've put together some cool gift ideas for you. Check out our selection of clothing, toys and accessories that we think boys would love!
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-03T19:56:58Z
   Total Products: 116
 - [Playful Prints](https://www.littlebambinos.co.nz/collections/playful-prints): Fun playful prints for babies and children. Make their wardrobe fun with these bold prints. Little Bambinos is an online clothing boutique for children and babies. Free shipping within New Zealand on orders over $100.
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:42Z
   Total Products: 142
 - [Activities](https://www.littlebambinos.co.nz/collections/colouring-painting): Shop our collection of Activities
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:00:26Z
   Total Products: 39
 - [Tiny Table Co](https://www.littlebambinos.co.nz/collections/tiny-table): Tiny Table create pared back feeding essentials for babies that prioritise form and functionality. Made from the highest quality food grade silicone that is not only super safe for baby but oh so practical.
   Updated: 2026-06-06T07:54:28Z
@@ -1832,10 +1825,10 @@
   Updated: 2026-06-06T07:54:46Z
   Total Products: 7
 - [Bathtime](https://www.littlebambinos.co.nz/collections/bath): Shop our bathtime collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 71
 - [Books](https://www.littlebambinos.co.nz/collections/books): Shop our collection of books
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:00:18Z
   Total Products: 28
 - [Jellycat](https://www.littlebambinos.co.nz/collections/jellycat): Jellycat create the cuddliest soft toys for children. Irresistibly cuddly, sophisticatedly silly, hilariously humorous, a perfect gift for all ages! Established in London in 1999. Free shipping within New Zealand for orders over $100.
   Updated: 2026-06-06T07:55:34Z
@@ -1844,19 +1837,19 @@
   Updated: 2026-07-15T03:33:00Z
   Total Products: 42
 - [MOONIE](https://www.littlebambinos.co.nz/collections/moonie): MOONIE the humming friend is a professional baby sleep aid, that helps babies easily fall a sleep. Thanks to safe, natural pink noise, it allows children to calm down and fall asleep faster. And that's not all! MOONIE is also night lamp. Free shipping within New Zealand on orders over $149.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:20Z
   Total Products: 16
 - [Goober Crayons](https://www.littlebambinos.co.nz/collections/goober-crayons): Introducing the coolest kids crayons on the market! GOOBER is a brand with a focus on drawing. The brand produces a variety of drawing tools including crayons, drawing tops, cooking colouring books, and crayon bags.
   Updated: 2026-06-06T07:57:32Z
   Total Products: 5
 - [Beach](https://www.littlebambinos.co.nz/collections/beach): Shop our beach collection
-  Updated: 2026-11-22T08:18:42Z
+  Updated: 2026-12-03T19:57:01Z
   Total Products: 108
 - [The Woodlands](https://www.littlebambinos.co.nz/collections/the-woodlands): The Woodlands are a small New Zealand business creating beautiful wooden toys for children that have a low impact on the environment. Their toys take us back to basics, children having to work for their play outside of technology or battery operated toys means imaginations flourish! Proudly made in New Zealand.
   Updated: 2026-06-06T07:59:02Z
   Total Products: 30
 - [Bedding](https://www.littlebambinos.co.nz/collections/bedding): Shop our collection of bedding
-  Updated: 2026-11-22T09:08:59Z
+  Updated: 2026-12-03T20:19:24Z
   Total Products: 77
 - [Marching Bambino](https://www.littlebambinos.co.nz/collections/marching-bambinos): Wooden musical instruments for toddlers and children. Quality, open-ended wooden toys that encourage children to lead their own imaginative play. Together, let's celebrate joy, creativity and self-expression! Free shipping within New Zealand on orders over $100.
   Updated: 2026-06-06T08:01:24Z
@@ -1877,82 +1870,82 @@
   Updated: 2026-06-06T08:07:51Z
   Total Products: 16
 - [Grown](https://www.littlebambinos.co.nz/collections/grown): Grown launched in 2019 and is a knitwear label for babies and children from size NB to 5 years. Most of Grown's styles are unisex are created using natural, sustainable and eco-friendly fibres. They use small batch production focusing on ethical production practices.
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 329
 - [Sienna Blair](https://www.littlebambinos.co.nz/collections/sienna-blair): Sienna Blair is a New Zealand lifestyle brand for children. They bring you cool, effortless basics designed to be reached for daily, loved and passed on. Sienna Blair are committed to minimising their environmental footprint. They use manufacturers in Bali, India and China that pay their employees a fair wage and provide a safe working environment.
   Updated: 2026-06-06T08:08:03Z
   Total Products: 19
 - [Blankets](https://www.littlebambinos.co.nz/collections/blankets): Shop our blanket collection
-  Updated: 2026-11-22T08:21:21Z
+  Updated: 2026-12-03T20:00:25Z
   Total Products: 53
 - [Single Bed](https://www.littlebambinos.co.nz/collections/single-bed): Shop our collection of Single Bed products
   Updated: 2026-05-26T16:21:52Z
   Total Products: 19
 - [Swaddles](https://www.littlebambinos.co.nz/collections/swaddles): Shop our collection of Swaddles
-  Updated: 2026-11-22T09:09:00Z
+  Updated: 2026-12-03T19:48:08Z
   Total Products: 47
 - [Sleep Aids](https://www.littlebambinos.co.nz/collections/sleep-aids): Shop our collection of sleep aid products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:33Z
   Total Products: 27
 - [Baby Hats + Mittens](https://www.littlebambinos.co.nz/collections/baby-hats): Shop our collection of baby hats and mittens
-  Updated: 2026-11-25T12:01:59Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 248
 - [Baby Socks](https://www.littlebambinos.co.nz/collections/baby-socks): Shop our collection of baby socks
-  Updated: 2026-11-26T08:23:08Z
+  Updated: 2026-12-03T20:19:17Z
   Total Products: 100
 - [Hair Accessories](https://www.littlebambinos.co.nz/collections/baby-hair-accessories): Shop our collection of hair accessories
-  Updated: 2026-11-22T08:19:56Z
+  Updated: 2026-12-03T19:59:59Z
   Total Products: 61
 - [Pacifiers + Clips](https://www.littlebambinos.co.nz/collections/pacifiers-clips): Shop our collection of pacifiers and clips
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 120
 - [Lotions + Change Mats](https://www.littlebambinos.co.nz/collections/lotions): Shop our collection of lotions and change mats
-  Updated: 2026-11-22T09:09:01Z
+  Updated: 2026-12-03T19:57:05Z
   Total Products: 26
 - [Cloths + Mats](https://www.littlebambinos.co.nz/collections/cloths-mats): Shop our collection of cloths and mats
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:34Z
   Total Products: 38
 - [Baby Towels](https://www.littlebambinos.co.nz/collections/baby-towels): Shop our collection of baby towels
   Updated: 2026-05-26T16:19:29Z
   Total Products: 21
 - [Bibs](https://www.littlebambinos.co.nz/collections/bibs-1): Shop our collection of bibs
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-03T20:00:26Z
   Total Products: 59
 - [Sunglasses](https://www.littlebambinos.co.nz/collections/sunglasses): Shop our sunglasses collection
-  Updated: 2026-11-22T08:21:27Z
+  Updated: 2026-12-03T20:19:18Z
   Total Products: 44
 - [HUTTEliHUT](https://www.littlebambinos.co.nz/collections/huttelihut-1): The story of HUTTEliHUT began in a home office with a sewing machine in 2003 in Denmark. They create hats, dresses, daywear and woollen suits for babies and children. Today HUTTEliHUT is produced in Denmark, Poland and even in the Bolivian highlands. They are always guided by quality and sustainability.
   Updated: 2026-06-06T08:09:19Z
   Total Products: 15
 - [Jessica Urlichs Poetry](https://www.littlebambinos.co.nz/collections/jessica-urlichs-poetry): Poignant, raw and beautifully honest pieces on motherhood. Jess is a writer and poet from New Zealand. In her poetry she talks about the highs and the lows of motherhood, the things that maybe you're thinking too but haven't said... yet. You will find you relate so much to Jess's words, they will help you through the tough days of motherhood and make you laugh or cry when you need it most.
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-11-30T12:02:15Z
   Total Products: 4
 - [Salt Water Sandals](https://www.littlebambinos.co.nz/collections/salt-water-sandals): Salt Water sandals have never gone out of style. Made from beautiful leather and hand-finished with classic brass buckles, people have been rocking their Salties ever since the 1940s. Super comfy and casually stylish, you can dress them up, strap them on for a quick trip to the beach or pool.
   Updated: 2026-06-06T08:13:05Z
   Total Products: 6
 - [Lion + Lamb](https://www.littlebambinos.co.nz/collections/lion-lamb): Lion + Lamb the LABEL is an Australian lifestyle brand birthed from a love of design, minimalism and eco conscious living. They are inspired by raw, earthy tones and textures and offer a range of handmade for babies and children to enjoy.
-  Updated: 2026-11-22T08:21:27Z
+  Updated: 2026-12-03T20:19:19Z
   Total Products: 57
 - [Funny Bunny Kids](https://www.littlebambinos.co.nz/collections/funny-bunny-kids): Funny Bunny Kids is a New Zealand company that create beautiful artisan products for little hands and growing minds that last a lifetime.
   Updated: 2026-06-06T08:13:54Z
   Total Products: 8
 - [Stocking Stuffers OLD](https://www.littlebambinos.co.nz/collections/stocking-fillers): Shop our curated collection of Stocking Stuffer ideas for your children to help with Christmas shopping this year x
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 252
 - [Labour Day ](https://www.littlebambinos.co.nz/collections/labour-weekend-): Welcome to Little Bambino's Labour Day ! Enjoy 15% Off Storewide (full priced items only) Use code LD15 at checkoutAll items shown below are included in the . Exclusions apply. Full price items only. Does not include the Chloe Collection by Jamie Kay, Drop 2 Wilson & Frenchy, New Arrivals from Quincy Mae and Moonie Humming Bears/Bunnies. . ﻿Our Labour Day  will run from Thursday 21st October 7:30PM until Monday 25th October 11:59PM.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 933
 - [Leosun](https://www.littlebambinos.co.nz/collections/leosun): Flexible children's sunglasses. The idea for Leosun was born after founder Kristen struggled to find kids sunglasses that she loved the look of, that would last beyond one season AND offered amazing safety features. She then went on a mission to develop kids sunglasses that were not only beautiful but safe, practical and durable.
   Updated: 2026-06-06T08:15:30Z
   Total Products: 14
 - [Home of CONNETIX Magnetic Tiles NZ](https://www.littlebambinos.co.nz/collections/connetix): Shop CONNETIX magnetic tiles in NZ: starter, creative and mega packs, ball runs, roads, glitter and light tiles in Bright and Pastel. Free NZ shipping over $149.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 51
 - [Viva La Vulva](https://www.littlebambinos.co.nz/collections/viva-la-vulva): Viva La Vulva are here to take care of you postpartum! From sore breasts to helping your vagina heal you will find products to make those first few weeks after baby arrives easier. These products make excellent gifts for expecting mamas!
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:00:10Z
   Total Products: 14
 - [Subscriber Only ](https://www.littlebambinos.co.nz/collections/little-bambinos-flash-winter-): Winter ! Take 20% OFF STOREWIDE with the code STOREWIDE20 at checkout! Exclusions Apply. This weekend only. Winter  on baby clothing and accessories. Kids clothing  New Zealand.
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 4867
 - [Mama Bear](https://www.littlebambinos.co.nz/collections/mama-bear): Mama Bear is an Auckland based company offering organic, natural and environmental friendly products catering for the while family.
   Updated: 2026-11-21T00:30:28Z
@@ -1967,16 +1960,16 @@
   Updated: 2026-06-06T08:22:33Z
   Total Products: 4
 - [Mushie](https://www.littlebambinos.co.nz/collections/mushie): Mushie is best known for its Scandinavian designed silicone baby bibs, pacifier clips, organic muslin swaddles, children's dinnerware and toys. Mushie is an American baby brand.
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 280
 - [Nursery](https://www.littlebambinos.co.nz/collections/nursery)
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 96
 - [Cuddle Blankets](https://www.littlebambinos.co.nz/collections/snuggly-blankets): Shop our collection of Cuddle Blankets
-  Updated: 2026-11-22T09:08:57Z
+  Updated: 2026-12-03T20:19:33Z
   Total Products: 11
 - [Decor](https://www.littlebambinos.co.nz/collections/decor-1): Shop our collection of decor products
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 58
 - [Londji](https://www.littlebambinos.co.nz/collections/londji): Londji is a project born in Barcelona that brings together the world of art, games and toys. They create innovative, original and safe toys that are fun for children, make them think and share great moments together.
   Updated: 2026-06-06T08:26:08Z
@@ -1985,7 +1978,7 @@
   Updated: 2026-05-26T16:21:45Z
   Total Products: 5
 - [Baby Toys](https://www.littlebambinos.co.nz/collections/baby-toys): Shop our collection of baby toys
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 105
 - [Outerwear](https://www.littlebambinos.co.nz/collections/outerwear)
   Updated: 2026-06-02T22:32:26Z
@@ -2003,88 +1996,88 @@
   Updated: 2026-11-22T07:08:54Z
   Total Products: 90
 - [Mother's Day Edit](https://www.littlebambinos.co.nz/collections/mothers-day-edit)
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-11-30T12:02:15Z
   Total Products: 28
 - [Frigg](https://www.littlebambinos.co.nz/collections/frigg): Welcome to the world of FRIGG – pacifiers for our little human beings. Thoughtfully designed for your baby's comfort. Where form and function live in harmony. Free from all harmful substances.
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 50
 - [Art + Posters](https://www.littlebambinos.co.nz/collections/art-posters): Shop our collection of art and posters
   Updated: 2026-06-06T08:35:36Z
   Total Products: 3
 - [Night Lights + Lights](https://www.littlebambinos.co.nz/collections/night-lights-lights): Shop our collection of Night Lights and Lights
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:20Z
   Total Products: 24
 - [Playmats](https://www.littlebambinos.co.nz/collections/playmats)
-  Updated: 2026-11-01T12:02:16Z
+  Updated: 2026-11-30T12:02:15Z
   Total Products: 40
 - [Feeding Pillow](https://www.littlebambinos.co.nz/collections/feeding-pillow): Shop our collection of feeding pillows
   Updated: 2026-07-15T03:33:32Z
   Total Products: 12
 - [Milestone Plaques](https://www.littlebambinos.co.nz/collections/milestone-plaques): Shop our collection of milestones products
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:00:18Z
   Total Products: 16
 - [Baby Care](https://www.littlebambinos.co.nz/collections/baby-care): Shop our collection of baby care
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:31Z
   Total Products: 20
 - [Toothbrush](https://www.littlebambinos.co.nz/collections/toothbrush): Shop our toothbrush collection here
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:31Z
   Total Products: 11
 - [Wilderling](https://www.littlebambinos.co.nz/collections/wilderling): Wilderling is a baby and children's wear brand, from Queenstown, New Zealand. They specialise in making consciously crafted and timeless garments for ages 0-8years. Browse New Zealand merino wool baby and children's products. Designed and manufactured in New Zealand.
   Updated: 2026-06-06T08:35:50Z
   Total Products: 14
 - [Doll Accessories](https://www.littlebambinos.co.nz/collections/doll-accessories)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:13Z
   Total Products: 34
 - [Moving ](https://www.littlebambinos.co.nz/collections/moving-): We're on the move! This means we want to lighten our load a little, so welcome to our Moving ! Everything listed here is between 40% - 60% off! Hot tip, use our size filter to easily see what is available in the sizes you are looking for. . IMPORTANT: Items are for final .  items cannot be returned or exchanged. We will be rigid on this, so please make sure you are happy with these conditions before purchasing.
-  Updated: 2026-11-22T08:21:24Z
+  Updated: 2026-12-03T20:19:14Z
   Total Products: 323
 - [Rainwear](https://www.littlebambinos.co.nz/collections/rainwear): Shop our collection of Rainwear
   Updated: 2026-06-06T08:40:04Z
   Total Products: 12
 - [Queen's Birthday !](https://www.littlebambinos.co.nz/collections/queens-birthday-): Welcome to our Queen's Birthday ! . Enjoy 15% off full priced items from G.Nancy, Huxbaby, Quincy Mae, MarMar Copenhagen, Wilson & Frenchy, Rylee + Cru and Zulu & Zephyr! Use code QUEEN at checkout. . T&C's:  items are for final  and cannot be returned or exchanged. Offer cannot be used in conjunction with any other offer.  ends midnight Monday 6th June 2022.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:00:10Z
   Total Products: 443
 - [MIMI & LULA](https://www.littlebambinos.co.nz/collections/mimi-lula): MIMI & LULA is a stylish and playful kids accessories brand that brings the sparkle and shine back into playtime and daytime. Accessories designed to let kids express their personalities with flair and style.
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-03T19:48:27Z
   Total Products: 27
 - [Dress Ups](https://www.littlebambinos.co.nz/collections/dress-ups): Shop our collection of dress up products
-  Updated: 2026-11-22T07:09:41Z
+  Updated: 2026-11-30T12:02:17Z
   Total Products: 23
 - [Mid Winter Special](https://www.littlebambinos.co.nz/collections/mid-winter-special): Take 20% Off Huxbaby, Jamie Kay, Poudre Organic and MarMar Copenhagen. . Use code MIDWINTER at checkout. . Please note  items are for final . No returns will be accepted.
   Updated: 2026-05-26T16:14:12Z
   Total Products: 0
 - [All including  items & Some non  brands](https://www.littlebambinos.co.nz/collections/all-excluding--items)
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6363
 - [Christmas Gifts](https://www.littlebambinos.co.nz/collections/christmas-gifts): Shop our Christmas gift collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 256
 - [Sonnie](https://www.littlebambinos.co.nz/collections/sonnie): Each range consists of tracksuits, t-shirts, shorts, hoodies, sweatshirts, polo shirts, caps, socks and more for both boys and girls, with a focus on creating long-lasting organic clothing for kids that can be worn in all seasons.
-  Updated: 2026-11-22T08:24:03Z
+  Updated: 2026-12-03T19:57:16Z
   Total Products: 100
 - [Summer Edit](https://www.littlebambinos.co.nz/collections/summer-edit): Shop our Summer edit
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 445
 - [Forget Me Not Journals](https://www.littlebambinos.co.nz/collections/memory-journals): Inspired by a desire to record all of life’s most special memories, Forget Me Not Journals creates unique prompted keepsake books to encourage connection, reflection and gratituude while recording all of life’s most special and meaningful experiences.
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:00:18Z
   Total Products: 10
 - [Labour Day  Collection 23](https://www.littlebambinos.co.nz/collections/labour-day--22-excl-connetix-and-by-billie)
-  Updated: 2026-11-29T00:41:53Z
-  Total Products: 1571
+  Updated: 2026-12-05T18:31:32Z
+  Total Products: 1522
 - [Summer Edit](https://www.littlebambinos.co.nz/collections/summer-edit-1): Shop our Summer edit
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 636
 - [Liewood](https://www.littlebambinos.co.nz/collections/liewood): With a focus on functionality and innovation, LIEWOOD designs and produces toys, interior, furniture, accessories, wear and footwear for babies and children all which made with aesthetics, quality, and consciousness in mind. Exactly the core values that makes us love LIEWOOD.
   Updated: 2026-06-06T08:51:58Z
   Total Products: 18
 - [ For launch](https://www.littlebambinos.co.nz/collections/all-products-for-bf-22)
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6426
 - [CYBER  PAGE](https://www.littlebambinos.co.nz/collections/cyber--page): Shop our Cyber Monday 
   Updated: 2026-05-26T16:11:13Z
   Total Products: 0
 - [Lune & Co](https://www.littlebambinos.co.nz/collections/lune-co): Lune & Co is an online home decor store, based in New Zealand. They design and hand make beautiful cushions & feeding pillows that will complement your nurseries, bedrooms and lounges. Each piece is carefully designed to be timeless and unique.
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T12:03:02Z
   Total Products: 12
 - [Hubble + Duke](https://www.littlebambinos.co.nz/collections/hubble-duke-1): Shop our collection of Hubble and Duke products
   Updated: 2026-06-06T08:54:49Z
@@ -2096,79 +2089,79 @@
   Updated: 2026-06-06T08:56:14Z
   Total Products: 9
 - [Back To School](https://www.littlebambinos.co.nz/collections/back-to-school): Shop our back to school collection
-  Updated: 2026-11-26T08:23:07Z
+  Updated: 2026-12-03T19:59:58Z
   Total Products: 75
 - [New](https://www.littlebambinos.co.nz/collections/new): Shop our collection of New products
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 2413
 - [Prem](https://www.littlebambinos.co.nz/collections/n-prem): Shop our collection of prem products
-  Updated: 2026-11-26T08:23:08Z
+  Updated: 2026-12-03T20:19:15Z
   Total Products: 60
 - [Baby Outwear](https://www.littlebambinos.co.nz/collections/n-outwear): Shop our collection of baby outwear
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T00:38:35Z
   Total Products: 146
 - [Baby Jumpers & Cardigans](https://www.littlebambinos.co.nz/collections/n-jumpers-cardigans)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T00:38:41Z
   Total Products: 197
 - [Baby Rompers & Overalls](https://www.littlebambinos.co.nz/collections/n-rompers-overalls): Shop our collection of Baby Rompers and Overalls
-  Updated: 2026-11-24T01:30:05Z
+  Updated: 2026-12-05T00:37:37Z
   Total Products: 101
 - [Baby Dresses](https://www.littlebambinos.co.nz/collections/n-baby-dresses): Shop our collection of baby dresses
-  Updated: 2026-11-22T08:17:41Z
+  Updated: 2026-12-03T19:56:56Z
   Total Products: 71
 - [Baby Matching Sets](https://www.littlebambinos.co.nz/collections/n-baby-matching-sets): Shop our collection of matching baby sets
-  Updated: 2026-11-22T08:24:05Z
+  Updated: 2026-12-03T19:48:29Z
   Total Products: 81
 - [Baby Bottoms](https://www.littlebambinos.co.nz/collections/n-baby-bottoms): Shop our collection of baby bottoms
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 334
 - [Baby Tops](https://www.littlebambinos.co.nz/collections/n-baby-tops): Shop our collection of baby tops
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-05T00:38:37Z
   Total Products: 175
 - [Baby Bodysuits](https://www.littlebambinos.co.nz/collections/n-baby-bodysuits): Shop our collection of baby bodysuits
-  Updated: 2026-11-26T08:23:08Z
+  Updated: 2026-12-03T20:19:15Z
   Total Products: 115
 - [Baby Onesies & Zipsuits](https://www.littlebambinos.co.nz/collections/n-baby-onesies-sleepwear): Shop our collection of baby onesies and sleepwear
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-03T20:19:13Z
   Total Products: 230
 - [Baby Sunglasses](https://www.littlebambinos.co.nz/collections/n-baby-sunglasses): Shop our collection of baby sunglasses
   Updated: 2026-06-06T08:57:19Z
   Total Products: 19
 - [Baby Hats](https://www.littlebambinos.co.nz/collections/n-baby-hats): Shop our collection of baby hats
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 239
 - [Baby Beanies](https://www.littlebambinos.co.nz/collections/n-baby-beanies): Shop our collection of baby beanies
-  Updated: 2026-11-26T08:22:18Z
+  Updated: 2026-12-05T00:37:33Z
   Total Products: 45
 - [Bibs](https://www.littlebambinos.co.nz/collections/n-bibs): Shop our collection of bibs
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T20:00:26Z
   Total Products: 68
 - [Nappy Bags](https://www.littlebambinos.co.nz/collections/nappy-bags): We know how packed that nappy bag can get! Shop our range of nappy bags that have compartments for everything - make the frantic nappy bag search a thing of the past.
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 43
 - [Change Mats](https://www.littlebambinos.co.nz/collections/n-change-mats): Shop our collection of change mats here
-  Updated: 2026-11-22T09:10:52Z
+  Updated: 2026-12-03T20:19:36Z
   Total Products: 19
 - [Pacifiers](https://www.littlebambinos.co.nz/collections/n-pacifiers): Shop our collection of pacifiers
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 90
 - [Pacifiers Accessories](https://www.littlebambinos.co.nz/collections/n-pacifiers-accessories): Shop our collection of pacifier accessories
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:35Z
   Total Products: 22
 - [Baby Towels](https://www.littlebambinos.co.nz/collections/n-baby-towels): Shop our collection of baby towels
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T19:56:55Z
   Total Products: 42
 - [Baby Swim Accessories](https://www.littlebambinos.co.nz/collections/n-swim-accessories): Shop our collection of Baby Swim Accessories
-  Updated: 2026-11-22T09:12:55Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 36
 - [Baby Socks](https://www.littlebambinos.co.nz/collections/n-baby-socks): Shop our collection of baby socks
-  Updated: 2026-11-22T08:24:10Z
+  Updated: 2026-12-03T20:00:00Z
   Total Products: 81
 - [Wear](https://www.littlebambinos.co.nz/collections/wear): Shop our Wear Collection
   Updated: 2026-05-26T16:22:14Z
   Total Products: 0
 - [Play](https://www.littlebambinos.co.nz/collections/play): Shop our collection of play products
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:56:58Z
   Total Products: 7
 - [Brand](https://www.littlebambinos.co.nz/collections/mama)
   Updated: 2026-05-26T16:20:06Z
@@ -2180,58 +2173,58 @@
   Updated: 2026-09-18T11:02:08Z
   Total Products: 2
 - [Mama](https://www.littlebambinos.co.nz/collections/mama-1): Shop our collection of all thing Mama
-  Updated: 2026-11-22T08:12:33Z
+  Updated: 2026-12-03T19:48:14Z
   Total Products: 6
 - [Girls Tops](https://www.littlebambinos.co.nz/collections/n-girls-tops-1): Shop our collection of girls tops
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-05T00:38:37Z
   Total Products: 155
 - [Girls Bottoms](https://www.littlebambinos.co.nz/collections/n-girls-bottoms-1): Shop our collection of girls bottoms
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 287
 - [Girls Matching Sets](https://www.littlebambinos.co.nz/collections/n-matching-sets)
-  Updated: 2026-11-22T08:24:05Z
+  Updated: 2026-12-03T19:48:29Z
   Total Products: 57
 - [Girls Dresses](https://www.littlebambinos.co.nz/collections/n-girls-dresses): Shop our collection of girls dresses
-  Updated: 2026-11-22T08:17:41Z
+  Updated: 2026-12-03T19:56:56Z
   Total Products: 71
 - [Girls Rompers & Overalls](https://www.littlebambinos.co.nz/collections/n-girls-rompers-overalls): Shop our collection of girls rompers and overalls
-  Updated: 2026-11-22T08:13:51Z
+  Updated: 2026-12-03T19:48:21Z
   Total Products: 42
 - [Girls Jumpers & Cardigans](https://www.littlebambinos.co.nz/collections/n-girls-jumpers-cardigans-1): Shop our collection of girls jumpers and cardigans
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T00:38:41Z
   Total Products: 163
 - [Girls Outwear](https://www.littlebambinos.co.nz/collections/n-girls-outwear): Shop our collection of girls outwear
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T00:38:35Z
   Total Products: 141
 - [Girls Sleepwear](https://www.littlebambinos.co.nz/collections/n-girls-sleepwear): Shop our collection of girls sleepwear
   Updated: 2026-11-16T12:02:17Z
   Total Products: 48
 - [Girls Swimwear](https://www.littlebambinos.co.nz/collections/n-girls-swimwear-1): Shop our collection of girls swimwear
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 276
 - [Boys Tops](https://www.littlebambinos.co.nz/collections/n-boys-tops-1): Shop our collection of boys tops
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-05T00:38:37Z
   Total Products: 124
 - [Boys Matching Sets](https://www.littlebambinos.co.nz/collections/n-boys-matching-sets): Shop our selection of boys matching sets!
-  Updated: 2026-11-22T08:24:05Z
+  Updated: 2026-12-03T19:48:29Z
   Total Products: 36
 - [Boys Rompers & Overalls](https://www.littlebambinos.co.nz/collections/n-boys-rompers-overalls): Shop our collection of boys rompers and overalls
   Updated: 2026-08-10T04:26:01Z
   Total Products: 22
 - [Boys Jumpers & Cardigans](https://www.littlebambinos.co.nz/collections/n-boys-jumpers-cardigans-1): Shop our collection of boys jumpers and cardigans
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-05T00:37:46Z
   Total Products: 123
 - [Boys Outwear](https://www.littlebambinos.co.nz/collections/n-boys-outwear): Shop our collection of boys outwear
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T00:38:35Z
   Total Products: 126
 - [Boys Sleepwear](https://www.littlebambinos.co.nz/collections/n-boys-sleepwear): Shop our collection of boys sleepwear
   Updated: 2026-11-04T01:30:39Z
   Total Products: 47
 - [Boys Swimwear](https://www.littlebambinos.co.nz/collections/n-boys-swimwear-1): Shop our collection of boys swimwear
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 209
 - [Baby](https://www.littlebambinos.co.nz/collections/n-baby)
-  Updated: 2026-11-22T08:18:57Z
+  Updated: 2026-12-03T19:57:15Z
   Total Products: 1
 - [Baby Accessories](https://www.littlebambinos.co.nz/collections/n-baby-accessories)
   Updated: 2026-05-26T16:19:06Z
@@ -2240,106 +2233,106 @@
   Updated: 2026-06-06T08:57:38Z
   Total Products: 32
 - [Hats](https://www.littlebambinos.co.nz/collections/n-hats): Shop our collection of hats
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 259
 - [Beanies](https://www.littlebambinos.co.nz/collections/n-beanies): Shop our collection of beanies
-  Updated: 2026-11-26T08:22:18Z
+  Updated: 2026-12-05T00:37:33Z
   Total Products: 75
 - [Bags & Backpacks](https://www.littlebambinos.co.nz/collections/n-bags-backpacks): Shop our collection of bags and backpacks
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T00:37:30Z
   Total Products: 164
 - [Socks & Tights](https://www.littlebambinos.co.nz/collections/n-socks-tights): Shop our collection of Socks and Tights
-  Updated: 2026-11-26T08:23:08Z
+  Updated: 2026-12-03T20:19:17Z
   Total Products: 108
 - [Footwear](https://www.littlebambinos.co.nz/collections/all-footwear): Shop our footwear collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 185
 - [Hair Accessories](https://www.littlebambinos.co.nz/collections/n-hair-accessories): Shop our collection of hair accessories
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-03T20:00:17Z
   Total Products: 133
 - [Mittens & Gloves](https://www.littlebambinos.co.nz/collections/n-mittens-gloves): Shop our collection of mittens and gloves
   Updated: 2026-06-06T08:57:25Z
   Total Products: 22
 - [Boys Bottoms](https://www.littlebambinos.co.nz/collections/n-boys-bottoms-1): Shop our collection of boys bottoms
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 204
 - [Sleep](https://www.littlebambinos.co.nz/collections/n-sleep): Shop our collection of Sleep products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 405
 - [Bedding](https://www.littlebambinos.co.nz/collections/n-bedding): Shop our collection of bedding
-  Updated: 2026-11-22T09:10:51Z
+  Updated: 2026-12-03T20:19:24Z
   Total Products: 75
 - [Home Sleepwear](https://www.littlebambinos.co.nz/collections/n-sleepwear)
-  Updated: 2026-11-22T08:24:10Z
+  Updated: 2026-12-03T19:48:28Z
   Total Products: 157
 - [Swaddles & Sleepsacks](https://www.littlebambinos.co.nz/collections/n-swaddles-sleepsacks): Shop our collection of Swaddles and Sleepsacks
-  Updated: 2026-11-22T09:09:00Z
+  Updated: 2026-12-03T19:48:08Z
   Total Products: 90
 - [Sleep Aids](https://www.littlebambinos.co.nz/collections/n-sleep-aids): Shop our collection of sleep aid products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:33Z
   Total Products: 34
 - [Nightlight](https://www.littlebambinos.co.nz/collections/n-nightlight): Shop our collection of nightlight products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:20Z
   Total Products: 24
 - [Mobile](https://www.littlebambinos.co.nz/collections/n-mobile): Shop our collection of mobile products
-  Updated: 2026-11-22T08:21:24Z
+  Updated: 2026-12-03T20:19:14Z
   Total Products: 3
 - [Dinnerware](https://www.littlebambinos.co.nz/collections/n-dinnerware): Shop our collection of dinnerware
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 149
 - [Snack Cups](https://www.littlebambinos.co.nz/collections/n-snack-cups): Shop our collection of Snack Cups
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:46Z
   Total Products: 8
 - [Sippy Cups](https://www.littlebambinos.co.nz/collections/n-sippy-cups): Shop our collection of Sippy Cups
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 57
 - [Placemats](https://www.littlebambinos.co.nz/collections/n-placemats): Shop our collection of placemats
-  Updated: 2026-11-22T09:08:41Z
+  Updated: 2026-12-03T19:48:07Z
   Total Products: 11
 - [Teethers](https://www.littlebambinos.co.nz/collections/n-teethers): Shop our collection of Teethers
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 80
 - [Cloths](https://www.littlebambinos.co.nz/collections/n-cloths): Shop our collection of cloths
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-03T20:19:34Z
   Total Products: 24
 - [Skincare](https://www.littlebambinos.co.nz/collections/n-skincare): Shop our collection of Skincare
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 40
 - [Nappy Creme](https://www.littlebambinos.co.nz/collections/n-nappy-creme)
   Updated: 2026-05-26T16:14:46Z
   Total Products: 0
 - [Towels & Cloths](https://www.littlebambinos.co.nz/collections/n-towels-cloths): Shop our collection of towels and cloths
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-03T20:19:34Z
   Total Products: 97
 - [Toothbrush](https://www.littlebambinos.co.nz/collections/n-toothbrush): Shop our collection of toothbrush products
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:31Z
   Total Products: 11
 - [Change Mats](https://www.littlebambinos.co.nz/collections/n-change-mats-1): Shop our collection of change mats
-  Updated: 2026-11-22T09:10:52Z
+  Updated: 2026-12-03T20:19:36Z
   Total Products: 19
 - [Bath Toys](https://www.littlebambinos.co.nz/collections/n-bath-toys): Shop our bath toy collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 35
 - [Books](https://www.littlebambinos.co.nz/collections/n-books): Shop our book collection here
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:00:18Z
   Total Products: 30
 - [Crib Accessories](https://www.littlebambinos.co.nz/collections/n-crib-accessories): Shop our collection of crib accessories
-  Updated: 2026-11-22T09:08:59Z
+  Updated: 2026-12-03T20:19:24Z
   Total Products: 16
 - [Feeding Pillows](https://www.littlebambinos.co.nz/collections/n-feeding-pillows): Shop our collection of feeding pillows
   Updated: 2026-07-15T03:33:32Z
   Total Products: 12
 - [Baby Mats & Activity Rings](https://www.littlebambinos.co.nz/collections/baby-mats-activity-rings): Shop our collection of baby mats and activity rings
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T19:56:52Z
   Total Products: 55
 - [Milestones](https://www.littlebambinos.co.nz/collections/n-milestones): Shop our collection of milestones products
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:00:18Z
   Total Products: 16
 - [Decor](https://www.littlebambinos.co.nz/collections/n-decor): Shop our collection of decor products
-  Updated: 2026-11-22T08:21:27Z
+  Updated: 2026-12-03T20:19:17Z
   Total Products: 8
 - [Eat](https://www.littlebambinos.co.nz/collections/n-eat): Shop our collection of eating products
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T20:00:12Z
   Total Products: 15
 - [Care & Bath](https://www.littlebambinos.co.nz/collections/n-care-bath): Shop our collection of care and bath products
   Updated: 2026-05-26T16:20:07Z
@@ -2348,247 +2341,247 @@
   Updated: 2026-05-26T16:21:10Z
   Total Products: 0
 - [Toys](https://www.littlebambinos.co.nz/collections/n-toys): Shop our collection of Toys
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 562
 - [Pools](https://www.littlebambinos.co.nz/collections/n-pools): Shop our collection of pool products
-  Updated: 2026-11-22T08:18:42Z
+  Updated: 2026-12-03T19:57:01Z
   Total Products: 64
 - [Rattles](https://www.littlebambinos.co.nz/collections/n-rattles)
-  Updated: 2026-11-22T09:10:51Z
+  Updated: 2026-12-03T19:57:10Z
   Total Products: 16
 - [Puzzles & Games](https://www.littlebambinos.co.nz/collections/n-puzzles-games): Shop our collection of Puzzles and Games
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 71
 - [Dolls & Accessories](https://www.littlebambinos.co.nz/collections/n-dolls-accessories): Shop our collection of dolls and accessories
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:13Z
   Total Products: 34
 - [Dress Up](https://www.littlebambinos.co.nz/collections/n-dress-up): Shop our collection of dress up products
-  Updated: 2026-11-22T07:09:41Z
+  Updated: 2026-11-30T12:02:17Z
   Total Products: 23
 - [Soft Toys](https://www.littlebambinos.co.nz/collections/n-soft-toys): Shop our collection of soft toys
-  Updated: 2026-11-22T09:08:57Z
+  Updated: 2026-12-03T20:19:33Z
   Total Products: 70
 - [Wooden Toys](https://www.littlebambinos.co.nz/collections/n-wooden-toys): Shop our collection of wooden toys
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:38:12Z
   Total Products: 101
 - [Musical Toys](https://www.littlebambinos.co.nz/collections/musical-toys): Shop our collection of musical toys
   Updated: 2026-06-06T08:57:37Z
   Total Products: 10
 - [Arts & Crafts](https://www.littlebambinos.co.nz/collections/n-arts-crafts): Shop our collection of arts and crafts
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:00:26Z
   Total Products: 28
 - [Activity Rings](https://www.littlebambinos.co.nz/collections/n-activity-rings): Shop our collection of Activity Rings
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T19:56:52Z
   Total Products: 34
 - [Baby Mats](https://www.littlebambinos.co.nz/collections/n-baby-mats): Shop our collection of baby mats
   Updated: 2026-06-11T21:43:33Z
   Total Products: 14
 - [Bath Toys](https://www.littlebambinos.co.nz/collections/n-bath-toys-1): Shop our bath toy collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 35
 - [Womenswear](https://www.littlebambinos.co.nz/collections/n-womenswear): Shop our collection of Womenswear
   Updated: 2026-08-18T21:32:43Z
   Total Products: 73
 - [Women's Care](https://www.littlebambinos.co.nz/collections/n-womens-care): Shop our collection of Women's Care products
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T03:40:39Z
   Total Products: 126
 - [Bags](https://www.littlebambinos.co.nz/collections/n-bags): Shop our collection of bags
   Updated: 2026-05-26T16:09:43Z
   Total Products: 0
 - [Women Nursing](https://www.littlebambinos.co.nz/collections/n-women-nursing): Shop our collection of Women's Nursing products
-  Updated: 2026-11-26T08:24:31Z
+  Updated: 2026-12-05T03:40:39Z
   Total Products: 21
 - [All Mama](https://www.littlebambinos.co.nz/collections/n-all-mama): Shop our collection of all things Mama
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T03:40:39Z
   Total Products: 234
 - [As We Are Illustration](https://www.littlebambinos.co.nz/collections/as-we-are-illustration): Shop our collection of As We Are Illustrations
-  Updated: 2026-11-22T08:20:09Z
+  Updated: 2026-12-03T20:00:11Z
   Total Products: 4
 - [Baby Sleep](https://www.littlebambinos.co.nz/collections/n-baby-sleep): Shop our collection of baby sleep products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 431
 - [Baby Eat](https://www.littlebambinos.co.nz/collections/n-baby-eat): Shop our Bib collection
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T20:00:26Z
   Total Products: 61
 - [Baby Care](https://www.littlebambinos.co.nz/collections/n-baby-care): Shop our collection of baby care
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 209
 - [Baby Play](https://www.littlebambinos.co.nz/collections/n-baby-play): Shop our collection of baby play products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 242
 - [Baby Footwear](https://www.littlebambinos.co.nz/collections/n-baby-footwear): Shop our collection of baby footwear
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T00:37:24Z
   Total Products: 83
 - [Baby Bedding](https://www.littlebambinos.co.nz/collections/n-baby-bedding): Shop our collection of baby bedding
-  Updated: 2026-11-22T09:10:51Z
+  Updated: 2026-12-03T20:00:25Z
   Total Products: 58
 - [Change Table Accessories](https://www.littlebambinos.co.nz/collections/change-table-accessories): Shop our change table accessories collection
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T20:19:21Z
   Total Products: 18
 - [Storage](https://www.littlebambinos.co.nz/collections/n-storage): Shop our collection of Storage
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T19:57:14Z
   Total Products: 19
 - [Soll the Label](https://www.littlebambinos.co.nz/collections/soll-the-label): Soll the label aim to create everyday basics, made from good quality materials that can be passed down from little love to little love. Whilst being every day essentials, their collections are curated with the intention of bringing a sense of fun to children's fashion.Incorporating effortless textures and tones, inspired by the beauty around us, they believe it is 'the simple things' that bring us the most joy.
   Updated: 2026-06-06T08:58:43Z
   Total Products: 16
 - [Clothes](https://www.littlebambinos.co.nz/collections/n-wear): Shop our Wear Collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 2556
 - [Pure Mama](https://www.littlebambinos.co.nz/collections/pure-mama): PURE MAMA FOUNDER AND MAMA OF ONE - Lara Christie"When I fell pregnant I was really surprised by the lack of pregnancy-specific body products available, especially as our skin changes so much during this time and needs extra support.I wanted to create a product range that harnessed the powerful, natural ingredients often used in facial skincare, such as Pomegranate and Raspberry Seed Oil, and concentrated levels of Vitamin E, which are miracle workers for skin hydration, elasticity and repairing damage. We then married these with tried and trusted base blends of Coconut and Almond oils to create a new, more nourishing range of skincare for pregnant woman and nursing mothers."
-  Updated: 2026-08-19T11:03:08Z
+  Updated: 2026-11-30T12:02:15Z
   Total Products: 18
 - [Mama & Bird](https://www.littlebambinos.co.nz/collections/mama-bird): Mama & Bird Skincare is an Australian made and owned skincare brand, harnessing the power of botanical ingredients to create luxurious skincare solutions that bridge the gap between a woman's existing skincare routine and her evolving pre and postnatal needs.
   Updated: 2026-06-06T08:58:58Z
   Total Products: 5
 - [Eat](https://www.littlebambinos.co.nz/collections/n-eat-n): Shop our collection of eating products
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T00:37:28Z
   Total Products: 407
 - [Care & Bath](https://www.littlebambinos.co.nz/collections/n-care-bath-n): Shop our care and bath collection
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 176
 - [Kids Room & Nursery](https://www.littlebambinos.co.nz/collections/n-kids-room-nursery-n): Shop our collection of kids room and nursery products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 250
 - [Play](https://www.littlebambinos.co.nz/collections/n-play): Shop our collection of play products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 845
 - [Baby All Clothing](https://www.littlebambinos.co.nz/collections/n-baby-all-clothing-1): Shop our collection all things baby clothing
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 2022
 - [Baby Swimwear](https://www.littlebambinos.co.nz/collections/n-baby-swimwear): Shop our collection of baby swimwear
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 346
 - [Baby Accessories](https://www.littlebambinos.co.nz/collections/n-baby-accessories-n): Shop our collection of baby accessories
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 591
 - [Nursery](https://www.littlebambinos.co.nz/collections/n-nursery): Shop our collection of nursery products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:24Z
   Total Products: 190
 - [Mama](https://www.littlebambinos.co.nz/collections/mama-n): Shop our collection of all thing Mama
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T03:40:39Z
   Total Products: 270
 - [Baby](https://www.littlebambinos.co.nz/collections/n-baby-1): Shop our collection of baby products
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 1130
 - [Kokomo](https://www.littlebambinos.co.nz/collections/kokomo): Kokomo is childhood nostalgia in the form of quality kids clothes. Made for play. Created from an ever-evolving idea that's reminiscent of sandy toes, ice cream drips, and afternoons at the skate park, they aim to bring back the 90's through our classic oversized shapes and retro colour palette. They take inspiration from the California surf scene, and bring in bold colours to ensure it always feels like summer in a Kokomo tee. They've also kept our graphics cheeky, to make sure we measure up to the wearer.
   Updated: 2026-06-06T08:59:59Z
   Total Products: 7
 - [AFTERPAY  24](https://www.littlebambinos.co.nz/collections/afterpay-): 20% off Afterpay * including items already on .  applies to marked price on any item on our AFTERPAY DAY page. Selected styles online and some exclusions apply. All  purchases are final unless faulty, so please choose carefully. Use code: AFTERPAY20 at checkout.
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6377
 - [Best-Sellers](https://www.littlebambinos.co.nz/collections/best-sellers): Shop our collection of best sellers
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 49
 - [Love to dream](https://www.littlebambinos.co.nz/collections/love-to-dream): The Love To Dream, Newborn to Toddler Sleep System, provides the highest level of quality with trusted sleep solutions to the very real parenting challenge of better quality and longer sleep for the whole family. Try our products today and experience how Love To Dream can help your family achieve a better night’s sleep too.
-  Updated: 2026-11-22T08:07:01Z
+  Updated: 2026-12-03T19:35:34Z
   Total Products: 43
 - [Weight test](https://www.littlebambinos.co.nz/collections/weight-test)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:38:13Z
   Total Products: 61
 - [Crywolf](https://www.littlebambinos.co.nz/collections/crywolf): Crywolf is fun, functional and big on style and they have kids aged 1-14 years covered for their outdoor missions. Their collections feature limited edition prints and include Swimwear made from recycled materials, epic Beach Sandals, 100% waterproof Play Jackets and Overalls, Rain Boots and new Magic Jacket. Crywolf's innovative Eco-Puffer Jackets that are filled with recycled water bottles, with new styles being released every year.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 341
 - [Girls](https://www.littlebambinos.co.nz/collections/n-girls-1): Shop our collection of all girls products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 1214
 - [Girls All Clothing](https://www.littlebambinos.co.nz/collections/n-girls-all-clothing): Shop our collection of girls clothing
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 982
 - [Boys](https://www.littlebambinos.co.nz/collections/n-boys): Shop our boys collection
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 834
 - [Boys All Clothing](https://www.littlebambinos.co.nz/collections/n-boys-all-clothing): Shop our collection of all boys clothing
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 706
 - [Wear Accessories](https://www.littlebambinos.co.nz/collections/n-wear-accessories): Shop our Wear Accessories
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 1016
 - [Home](https://www.littlebambinos.co.nz/collections/n-home): Shop our collection of home products
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 1072
 - [Kids Room & Nursery](https://www.littlebambinos.co.nz/collections/n-kids-room-nursery-1): Shop our collection of kids room and nursery products
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:24Z
   Total Products: 125
 - [Baby Bottle](https://www.littlebambinos.co.nz/collections/baby-bottle): Shop our collection of Baby Bottles
-  Updated: 2026-11-25T12:01:59Z
+  Updated: 2026-12-03T20:00:12Z
   Total Products: 27
 - [Water Bottle](https://www.littlebambinos.co.nz/collections/water-bottle): Shop our collection of Water Bottles
-  Updated: 2026-11-25T12:01:59Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 79
 - [Lunch Box](https://www.littlebambinos.co.nz/collections/lunch-box): Shop our collection of lunch box products
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T00:37:28Z
   Total Products: 63
 - [Hair brushes & Combs](https://www.littlebambinos.co.nz/collections/hair-brushes-combs): Shop our collection or hairbrushes and combs
-  Updated: 2026-11-22T09:02:20Z
+  Updated: 2026-12-03T19:38:24Z
   Total Products: 3
 - [Clothes](https://www.littlebambinos.co.nz/collections/clothes): Shop our clothing collection
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-03T20:19:34Z
   Total Products: 24
 - [Baby Toy](https://www.littlebambinos.co.nz/collections/n-baby-toy)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:19:42Z
   Total Products: 24
 - [Baby Dinnerware](https://www.littlebambinos.co.nz/collections/baby-dinnerware): Shop our collection of baby dinnerware
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 104
 - [Winter Collections](https://www.littlebambinos.co.nz/collections/winter-collections): Shop our winter collection
-  Updated: 2026-11-26T03:56:45Z
+  Updated: 2026-12-03T19:57:16Z
   Total Products: 52
 - [Bink](https://www.littlebambinos.co.nz/collections/bink): A simple glass water bottle with hydration tracking designed to help you meet your daily recommended water needs. Because your health is your greatest asset, and drinking enough water should never feel abstract or unattainable. The Bink Day Bottle empowers you to be more mindful of the water you drink every day. Simple to follow AM/PM time markings on the bottle sleeve help you drink all day.
-  Updated: 2026-11-22T08:20:16Z
+  Updated: 2026-12-03T20:00:17Z
   Total Products: 29
 - [Silly Silas](https://www.littlebambinos.co.nz/collections/silly-silas): Shop our collection of Silly Silas Tights
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T19:57:15Z
   Total Products: 31
 - [Toshi](https://www.littlebambinos.co.nz/collections/toshi-1): Toshi is a designer lifestyle brand dedicated to the creation of children’s accessories, headwear, and organic baby gifts. Their objective is to offer beautiful, aesthetically driven product with high integrity and intelligent functionality.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 482
 - [EOFY](https://www.littlebambinos.co.nz/collections/eofy)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 4758
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 4231
 - [Test](https://www.littlebambinos.co.nz/collections/test)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:15Z
   Total Products: 213
 - [Huxbaby](https://www.littlebambinos.co.nz/collections/huxbaby-1): Shop our collection of Huxbaby products
-  Updated: 2026-11-22T08:18:39Z
+  Updated: 2026-12-03T19:56:58Z
   Total Products: 226
 - [Baby Eat](https://www.littlebambinos.co.nz/collections/baby-eat): Shop our Bib collection
   Updated: 2026-05-26T16:09:10Z
   Total Products: 0
 - [Spring Edit](https://www.littlebambinos.co.nz/collections/spring-edit): Spring is here! The season of blooming flowers, warm sunshine and longer days. It's time to embrace lighter fabrics, pastel colours and playful patterns perfect match with our Spring edit range. (could do emojis here)
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-03T20:00:17Z
   Total Products: 135
 - [Baby Gifting Collection](https://www.littlebambinos.co.nz/collections/baby-gifting-collection): Shop our Baby collection for the perfect baby gifts
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:34Z
   Total Products: 152
 - [Gifts for Mama](https://www.littlebambinos.co.nz/collections/gifts-for-mama): Shop our curated gift collection made for Mama's
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 52
 - [New Born Gifts](https://www.littlebambinos.co.nz/collections/new-born-gifts): Shop our collection of curated products perfect for newborns
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 154
 - [Christmas Gifts Under $50 2023](https://www.littlebambinos.co.nz/collections/christmas-gifts-under-50-2023): SIt's never too early to start shopping for Christmas right?! Get started with our Christmas gift guides and ease the last minute holiday stress. Shop our collection of Christmas gifts under $50
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 106
 - [Christmas Stocking Stuffers](https://www.littlebambinos.co.nz/collections/stocking-fillers-2023): Shop our curated collection of Stocking Stuffer ideas for your children to help with Christmas shopping this year x
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 174
 - [Gifts Under $100](https://www.littlebambinos.co.nz/collections/christmas-gifts-over-100): It's never too early to start shopping for Christmas! Shop easier with our curated Christmas gift guides. Everything under $100 x
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:14Z
   Total Products: 91
 - [Fruit Collection](https://www.littlebambinos.co.nz/collections/fruit-collection)
-  Updated: 2026-11-26T08:23:04Z
+  Updated: 2026-12-03T20:00:27Z
   Total Products: 40
 - [Gifts for New Mamas](https://www.littlebambinos.co.nz/collections/gifts-for-new-mamas): Shop our Curated Collection of Gift ideas for New Mother's x
-  Updated: 2026-11-22T08:25:04Z
+  Updated: 2026-12-03T20:00:17Z
   Total Products: 38
 - [Gifts for New Borns](https://www.littlebambinos.co.nz/collections/gifts-for-new-borns): Shop our Curated Collection of Gift Ideas for the new babes in your life x
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:33Z
   Total Products: 40
 - [Gifts for Toddlers](https://www.littlebambinos.co.nz/collections/gifts-for-toddlers): Shop our Curated Collection of Gift ideas for the Toddlers in your life x
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 34
 - [Noody](https://www.littlebambinos.co.nz/collections/noody)
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 5
 - [80% OFF GARAGE  COLLECTION](https://www.littlebambinos.co.nz/collections/bf-80): Shop our CRAZY 80% off page! Act fast - stock is limited! *T&Cs Prices as marked, no codes needed. Remember, all  purchases are final, so choose your favorites carefully. Happy shopping!
   Updated: 2026-06-06T09:28:51Z
@@ -2597,47 +2590,47 @@
   Updated: 2026-09-09T11:02:20Z
   Total Products: 49
 - [60% OFF GARAGE  COLLECTION](https://www.littlebambinos.co.nz/collections/bf-60): Shop our CRAZY 60% off page! Act fast - stock is limited! *T&Cs Prices as marked, no codes needed. Remember, all  purchases are final, so choose your favorites carefully. Please note there might be a delay in shipping due to the volume of orders. Happy shopping!
-  Updated: 2026-11-23T12:01:30Z
+  Updated: 2026-11-30T12:02:15Z
   Total Products: 201
 - [50% OFF GARAGE  COLLECTION](https://www.littlebambinos.co.nz/collections/bf-50): Shop our CRAZY 50% off page! Act fast - stock is limited! *T&Cs Prices as marked, no codes needed. Remember, all  purchases are final, so choose your favorites carefully. Please note there might be a delay in shipping due to the volume of orders. Happy shopping!
-  Updated: 2026-11-26T03:56:45Z
+  Updated: 2026-12-03T19:48:04Z
   Total Products: 109
 - [40% OFF GARAGE  COLLECTION](https://www.littlebambinos.co.nz/collections/bf-40): Shop our CRAZY 40% off page! Act fast - stock is limited! *T&Cs Prices as marked, no codes needed. Remember, all  purchases are final, so choose your favorites carefully. Please note there might be a delay in shipping due to the volume of orders. Happy shopping!
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 179
 - [30% OFF GARAGE  COLLECTION](https://www.littlebambinos.co.nz/collections/bf-30): Shop our EPIC 30% off page! Act fast - stock is limited! *T&Cs Prices as marked, no codes needed. Remember, all  purchases are final, so choose your favorites carefully. Please note there might be a delay in shipping due to the volume of orders. Happy shopping!
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:19:14Z
   Total Products: 568
 - [20% OFF GARAGE  COLLECTION](https://www.littlebambinos.co.nz/collections/bf-20): Shop our EPIC 20% off page! Act fast - stock is limited! *T&Cs Prices as marked, no codes needed. Remember, all  purchases are final, so choose your favorites carefully. Please note there might be a delay in shipping due to the volume of orders. Happy shopping!
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 390
 - [10% OFF MID-YEAR ](https://www.littlebambinos.co.nz/collections/bf-10): *Black Friday T&Cs Prices as marked, no codes needed. Happy shopping!
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 74
 - [Summer Essentials](https://www.littlebambinos.co.nz/collections/summer-essentials)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 736
 - [Afterpay 24](https://www.littlebambinos.co.nz/collections/boxing-day--ex-main)
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6379
 - [Back To School!](https://www.littlebambinos.co.nz/collections/back-to-school-1): Back to School is just around the corner! Shop our curated range of back-to-school favourites.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:19:46Z
   Total Products: 43
 - [Owala](https://www.littlebambinos.co.nz/collections/owala): RESTOCK COMING SOON All Owala styles will be restocked mid April. If you would like to be notified when the items come back into stock, simply click on the 'OUT OF STOCK? CLICK HERE' button.
-  Updated: 2026-11-25T12:01:59Z
+  Updated: 2026-12-03T19:42:10Z
   Total Products: 8
 - [Pram Accessories](https://www.littlebambinos.co.nz/collections/pram-accessories)
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 29
 - [Bunny Caddie](https://www.littlebambinos.co.nz/collections/bunny-caddie)
-  Updated: 2026-11-22T08:17:40Z
+  Updated: 2026-12-03T19:56:54Z
   Total Products: 3
 - [Organic Zoo](https://www.littlebambinos.co.nz/collections/organic-zoo)
   Updated: 2026-06-06T10:20:10Z
   Total Products: 17
 - [Welcome 10 ](https://www.littlebambinos.co.nz/collections/welcome-10-)
-  Updated: 2026-11-29T00:41:53Z
-  Total Products: 1571
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 2095
 - [Sunny Folk](https://www.littlebambinos.co.nz/collections/sunny-folk)
   Updated: 2026-06-06T10:58:33Z
   Total Products: 15
@@ -2651,10 +2644,10 @@
   Updated: 2026-06-06T11:03:03Z
   Total Products: 3
 - [Summer Holiday](https://www.littlebambinos.co.nz/collections/summer-holiday)
-  Updated: 2026-11-26T08:23:41Z
+  Updated: 2026-12-03T20:00:10Z
   Total Products: 125
 - [Winter Holiday](https://www.littlebambinos.co.nz/collections/winter-holiday)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T20:00:17Z
   Total Products: 77
 - [Indoor Play Gym](https://www.littlebambinos.co.nz/collections/indoor-play-gym)
   Updated: 2026-05-26T16:13:05Z
@@ -2666,29 +2659,29 @@
   Updated: 2026-05-26T16:19:39Z
   Total Products: 11
 - [Subo](https://www.littlebambinos.co.nz/collections/subo): Subo is dedicated to producing high quality, functional products for customers looking for innovative ways to make mealtimes easier.Their product ideas are formed through their own experiences and are born from necessity. Their ranges are supported by the philosophy that ‘life doesn’t need to stop at mealtimes.”
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-03T19:59:57Z
   Total Products: 3
 - [LAST CHANCE, FINAL SIZES!](https://www.littlebambinos.co.nz/collections/last-chance-final-sizes): Snap up some LAST CHANCE grabs! With only one size left, these won't last long. All  purchases are final, so please choose carefully. Shipping during our Black Friday  may be longer than usual.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:19:17Z
   Total Products: 341
 - [UNDER $15](https://www.littlebambinos.co.nz/collections/under-15): T&Cs - Prices as marked, limited time only. All  purchases are final, so please choose carefully. Shipping during our Black Friday  may be longer than usual.
-  Updated: 2026-11-27T12:01:44Z
-  Total Products: 351
+  Updated: 2026-12-04T12:04:01Z
+  Total Products: 294
 - [UNDER $25](https://www.littlebambinos.co.nz/collections/under-25): T&Cs - Prices as marked, limited time only. All  purchases are final, so please choose carefully. Shipping during our Black Friday  may be longer than usual.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 170
 - [UNDER $50](https://www.littlebambinos.co.nz/collections/under-50): T&Cs - Prices as marked, limited time only. All  purchases are final, so please choose carefully. Shipping during our Black Friday  may be longer than usual.
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-03T20:19:38Z
   Total Products: 382
 - [UNDER $75](https://www.littlebambinos.co.nz/collections/under-75): T&Cs - Prices as marked, limited time only. All  purchases are final, so please choose carefully. Shipping during our Black Friday  may be longer than usual.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:42:16Z
   Total Products: 104
 - [UNDER $100](https://www.littlebambinos.co.nz/collections/under-100): T&Cs - Prices as marked, limited time only. All  purchases are final, so please choose carefully. Shipping during our Black Friday  may be longer than usual.
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 197
+  Updated: 2026-12-05T03:13:52Z
+  Total Products: 187
 - [Boxing Day  24](https://www.littlebambinos.co.nz/collections/boxing-day--24): Shop our Boxing Day Spend & Save and get yourself a bargin - With prices already discounted, you could save up-to 60% Off! Spend $50, get another 10% off | Spend $100, get another 20% off | Spend $150, get another 30% off!
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 4812
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 4285
 - [Wear Boxing Day 24](https://www.littlebambinos.co.nz/collections/wear-boxing-day-24)
   Updated: 2026-05-26T16:18:09Z
   Total Products: 0
@@ -2696,212 +2689,212 @@
   Updated: 2026-05-26T16:12:46Z
   Total Products: 0
 - [Melii](https://www.littlebambinos.co.nz/collections/melii)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:48:26Z
   Total Products: 5
 - [Nestling](https://www.littlebambinos.co.nz/collections/nestling)
   Updated: 2026-06-06T13:26:52Z
   Total Products: 2
 - [Yogasleep](https://www.littlebambinos.co.nz/collections/yogasleep)
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T19:51:05Z
   Total Products: 5
 - [Favourite Back Packs](https://www.littlebambinos.co.nz/collections/favourite-back-packs)
-  Updated: 2026-11-22T09:05:40Z
+  Updated: 2026-12-03T19:57:08Z
   Total Products: 7
 - [Owala](https://www.littlebambinos.co.nz/collections/owala-1): I’m every kid’s #1 fan. I’ll happily sit through the 327th rewatch of their favorite show with no complaints - because hey, I don’t have ears. In addition to being a good friend, I keep water cold (thanks to my trusty insulation), I'm easy to sip, and spill resistant.
-  Updated: 2026-11-25T12:01:59Z
+  Updated: 2026-12-03T19:42:10Z
   Total Products: 8
 - [B.Box](https://www.littlebambinos.co.nz/collections/b-box): Baby and toddler drinking and feeding accessories. Functional, innovative and award-winning essentials to make life easier for parents and babies.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:48:18Z
   Total Products: 20
 - [Klaviyo Popup ](https://www.littlebambinos.co.nz/collections/klaviyo-popup-)
-  Updated: 2026-11-29T00:41:53Z
-  Total Products: 1658
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 2179
 - [Smart Products Filter Index - Do not delete](https://www.littlebambinos.co.nz/collections/globofilter-best--products-index)
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6448
 - [Oria Skin](https://www.littlebambinos.co.nz/collections/oria-skin): Oria Skin solves hormonal skin challenges using natural ingredients. Soothing, brightening, beautiful to use – it’s everything your skin has been asking for. Its hormonal support making it perfect for expecting, new or seasoned mothers.
-  Updated: 2026-11-22T08:08:09Z
+  Updated: 2026-12-03T19:38:08Z
   Total Products: 46
 - [Furniture](https://www.littlebambinos.co.nz/collections/furniture)
-  Updated: 2026-11-22T08:05:46Z
+  Updated: 2026-12-03T19:35:16Z
   Total Products: 53
 - [Easter](https://www.littlebambinos.co.nz/collections/easter-basket-magic-starts-here): Discover our handpicked collection of Easter toys – from soft and snuggly to fun and functional. Perfect for little bunnies big on play, these sweet finds are made to delight and designed to last through the cosy winter days ahead.
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:19:38Z
   Total Products: 18
 - [Moonie Bunny](https://www.littlebambinos.co.nz/collections/moonie-bunny)
   Updated: 2026-05-26T16:21:24Z
   Total Products: 3
 - [Winter Toy Must-Haves](https://www.littlebambinos.co.nz/collections/winter-toy-must-haves): As the chill sets in, it’s the perfect time to bring the fun indoors. This season, our Winter favourites are all about creativity, colour and connection!
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 27
 - [Modern Mini](https://www.littlebambinos.co.nz/collections/modern-mini): Modern Mini believes that parenthood should be both fashionable and functional. They’re dedicated to redefining baby essentials by blending aesthetics with practicality. Their goal is to provide stylish, contemporary essentials that meet the needs of today’s parents.
-  Updated: 2026-11-22T08:07:04Z
+  Updated: 2026-12-03T19:38:01Z
   Total Products: 10
 - [B.Box](https://www.littlebambinos.co.nz/collections/b-box-1)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 42
 - [Little Finch](https://www.littlebambinos.co.nz/collections/little-finch): Finally a play mat that compliments your home. Stylish, timeless and reversible designs.  non toxic and made from sustainable TPU memory foam. Waterproof and wipeclean.
-  Updated: 2026-11-01T12:02:16Z
+  Updated: 2026-11-30T12:02:15Z
   Total Products: 3
 - [Under $30](https://www.littlebambinos.co.nz/collections/under-30): Explore our oh-so-lovable picks under $30!
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 1892
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 1599
 - [Lucky Lasts](https://www.littlebambinos.co.nz/collections/lucky-lasts-1): These are our lucky lasts! Final sizes, final styles. Once they’re out the door, that’s all. Shop now before they're gone.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T20:19:17Z
   Total Products: 344
 - [Lil Moo](https://www.littlebambinos.co.nz/collections/lil-moo)
-  Updated: 2026-11-25T11:13:40Z
+  Updated: 2026-12-03T19:35:24Z
   Total Products: 9
 - [SOLVEJ SWINGS](https://www.littlebambinos.co.nz/collections/solvej-swings)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:38:12Z
   Total Products: 13
 - [Banwood](https://www.littlebambinos.co.nz/collections/banwood)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-03T19:32:52Z
   Total Products: 143
 - [Bikes & Scooters](https://www.littlebambinos.co.nz/collections/bikes-scooters)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 104
 - [Trybike](https://www.littlebambinos.co.nz/collections/trybike)
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-03T19:38:13Z
   Total Products: 17
 - [Little Luxury](https://www.littlebambinos.co.nz/collections/little-luxury): Playmats as fun and functional as they are beautiful. Nurturing your family's transition from newborn to childhood and beyond, with understated elegance and purposeful design.
   Updated: 2026-06-11T21:43:33Z
   Total Products: 5
 - [Stocking Fillers](https://www.littlebambinos.co.nz/collections/stocking-fillers-1)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 98
 - [Swimwear](https://www.littlebambinos.co.nz/collections/swimwear)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 466
 - [ - Gifting 25](https://www.littlebambinos.co.nz/collections/-gifting-25)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 4812
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 4285
 - [ on New Arrivals](https://www.littlebambinos.co.nz/collections/-on-new-arrivals)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 1822
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 1509
 - [Outdoor Play](https://www.littlebambinos.co.nz/collections/outdoor-toys)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 249
 - [Under $20](https://www.littlebambinos.co.nz/collections/under-20)
-  Updated: 2026-11-27T12:01:44Z
-  Total Products: 502
+  Updated: 2026-12-04T12:04:01Z
+  Total Products: 487
 - [Under $30](https://www.littlebambinos.co.nz/collections/under-20-copy)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 1406
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 1317
 - [Under $40](https://www.littlebambinos.co.nz/collections/under-30-copy)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 2303
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 2185
 - [Girls Clothing on ](https://www.littlebambinos.co.nz/collections/girls-clothing-on-)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 951
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 937
 - [Boys Clothing on ](https://www.littlebambinos.co.nz/collections/boys-all-clothing-)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 578
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 570
 - [Baby Clothing on ](https://www.littlebambinos.co.nz/collections/baby-clothing-on-)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 1189
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 1177
 - [Tops on ](https://www.littlebambinos.co.nz/collections/baby-clothing-on--copy)
-  Updated: 2026-11-23T12:01:30Z
-  Total Products: 55
+  Updated: 2026-12-05T00:38:37Z
+  Total Products: 54
 - [Clothing - Black Friday 25](https://www.littlebambinos.co.nz/collections/clothing-black-friday-25)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 1739
 - [Beach Days & Big Plays](https://www.littlebambinos.co.nz/collections/beach-days-big-plays): It's time for Beach Days & Big Plays! Sun, sand, and endless fun for your little adventurers.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 89
 - [Back to School 2026](https://www.littlebambinos.co.nz/collections/back-to-school-2026)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 688
 - [Inkah](https://www.littlebambinos.co.nz/collections/inkah)
   Updated: 2026-09-30T11:01:35Z
   Total Products: 78
 - [Buy One Get One](https://www.littlebambinos.co.nz/collections/jan26-bogo): Shop some of our favourite brands in our buy one get one 1/2 price . Online now.
-  Updated: 2026-11-26T08:23:40Z
+  Updated: 2026-12-03T19:57:16Z
   Total Products: 1017
 - [Jan26 Bogo**](https://www.littlebambinos.co.nz/collections/jan26-bogo-copy)
-  Updated: 2026-11-26T08:23:40Z
+  Updated: 2026-12-03T19:57:16Z
   Total Products: 1017
 - [Best of Summer](https://www.littlebambinos.co.nz/collections/best-of-summer)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 1734
 - [Grown Towels](https://www.littlebambinos.co.nz/collections/grown-towel)
-  Updated: 2026-11-22T08:17:40Z
+  Updated: 2026-12-03T19:56:55Z
   Total Products: 8
 - [Toshi Swim](https://www.littlebambinos.co.nz/collections/toshi-swim)
-  Updated: 2026-11-26T12:02:00Z
+  Updated: 2026-12-03T20:00:09Z
   Total Products: 129
 - [Konge Pool](https://www.littlebambinos.co.nz/collections/konge-pool)
   Updated: 2026-11-22T07:11:49Z
   Total Products: 27
 - [Kinderfeets](https://www.littlebambinos.co.nz/collections/kinderfeets)
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 63
 - [All Products (Excluding Selected Vendors)](https://www.littlebambinos.co.nz/collections/all-products-excluding-selected-vendors): Browse our full range of products at Little Bambinos NZ, excluding selected vendor brands.
-  Updated: 2026-11-29T00:41:53Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6314
 - [All you need bags](https://www.littlebambinos.co.nz/collections/all-you-need-bags)
-  Updated: 2026-11-26T08:24:31Z
+  Updated: 2026-12-03T19:56:59Z
   Total Products: 22
 - [Pretty Brave](https://www.littlebambinos.co.nz/collections/pretty-brave)
-  Updated: 2026-11-24T12:02:01Z
+  Updated: 2026-12-05T03:13:20Z
   Total Products: 60
 - [CONNETIX Pastel Magnetic Tiles](https://www.littlebambinos.co.nz/collections/connetix-pastel-magnetic-tiles): Shop CONNETIX Pastel magnetic tiles in NZ: starter, creative, mega, ball run and transport packs in soft pastel tones. Free NZ shipping over $149.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 13
 - [CONNETIX Bright Magnetic Tiles](https://www.littlebambinos.co.nz/collections/connetix-bright-magnetic-tiles): Shop CONNETIX Bright (formerly Rainbow) magnetic tiles in NZ: starter, creative, mega, ball run, transport and portal packs. Free NZ shipping over $149.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 12
 - [CONNETIX Magnetic Ball Runs](https://www.littlebambinos.co.nz/collections/connetix-ball-run): Shop CONNETIX magnetic ball runs in NZ: Bright, Pastel, Galaxy and Super Ball Run packs, expansions, launchers and replacement balls. Free NZ shipping over $149.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 9
 - [CONNETIX Roads & Transport](https://www.littlebambinos.co.nz/collections/connetix-roads-transport): Shop CONNETIX roads, ramps, car bases and transport packs in NZ. Build vehicles, roads and whole towns with magnetic tiles. Free NZ shipping over $149.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 6
 - [CONNETIX Glitter & Light Tiles](https://www.littlebambinos.co.nz/collections/connetix-glitter-light-tiles): Shop CONNETIX glitter and light-up magnetic tiles in NZ: Glitter Unicorn, Glitter Castle, Light Star, Light Rocket and Ball Run Galaxy packs.
-  Updated: 2026-11-27T12:01:44Z
+  Updated: 2026-12-04T12:04:01Z
   Total Products: 5
 - [CONNETIX Base Plates, Expansions & Add-ons](https://www.littlebambinos.co.nz/collections/connetix-base-plates-add-ons): Grow your CONNETIX collection: base plates, shape, rectangle, geometry and square expansions, ball run add-ons, car packs and replacement balls in NZ.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 13
 - [CONNETIX Starter Packs](https://www.littlebambinos.co.nz/collections/connetix-starter-packs): The best first CONNETIX set for ages 3+: Mini, Starter, Motion and Travel packs in Bright and Pastel. Shop magnetic tiles in NZ at Little Bambinos.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 6
 - [CONNETIX Large Sets](https://www.littlebambinos.co.nz/collections/connetix-large-sets): Shop large CONNETIX sets in NZ: Mega Packs (202pc), Creative Packs, 114pc ball runs, Super Ball Run and PRO Constructor. Ideal for families and classrooms.
-  Updated: 2026-11-28T12:02:12Z
+  Updated: 2026-12-05T12:02:16Z
   Total Products: 8
 - [CONNETIX Under $100](https://www.littlebambinos.co.nz/collections/connetix-under-100): CONNETIX magnetic tile gifts under $100 in NZ: mini packs, geometry, motion, light, car and base plate packs. Perfect birthday and Christmas gifts.
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 19
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 18
 - [Black Friday ](https://www.littlebambinos.co.nz/collections/black-friday-)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 4758
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 4231
 - [Black Friday: Under $20](https://www.littlebambinos.co.nz/collections/black-friday-under-20)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 761
+  Updated: 2026-12-05T00:38:10Z
+  Total Products: 655
 - [Black Friday: Under $30](https://www.littlebambinos.co.nz/collections/black-friday-under-30)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 1892
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 1599
 - [Black Friday: Under $50](https://www.littlebambinos.co.nz/collections/black-friday-under-50)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 3621
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 3237
 - [Black Friday: Under $100](https://www.littlebambinos.co.nz/collections/black-friday-under-100)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 4515
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 4089
 - [Black Friday: Wear](https://www.littlebambinos.co.nz/collections/black-friday-wear)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 2310
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 2237
 - [Black Friday: Play](https://www.littlebambinos.co.nz/collections/black-friday-play)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 491
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 314
 - [Black Friday: Home](https://www.littlebambinos.co.nz/collections/black-friday-home)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 661
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 427
 - [Black Friday: Mama](https://www.littlebambinos.co.nz/collections/black-friday-mama)
-  Updated: 2026-11-27T12:01:44Z
-  Total Products: 138
+  Updated: 2026-12-05T03:41:19Z
+  Total Products: 88
 - [Black Friday: Connetix](https://www.littlebambinos.co.nz/collections/black-friday-connetix)
-  Updated: 2026-11-28T12:02:12Z
-  Total Products: 41
+  Updated: 2026-12-05T12:02:16Z
+  Total Products: 37
 
 ## Blogs
 
@@ -3110,8 +3103,8 @@
   Updated: 2026-05-26T16:22:24Z
 - [20% Off Connetix*  Terms & Conditions](https://www.littlebambinos.co.nz/pages/warehouse--2025): Biggest Annual Connetix  Is LIVE T&C's Apply: Prices as marked. Cannot be used in conjunction with any other offer. Limited time only.  end...
   Updated: 2026-05-26T16:22:23Z
-- [Welcome10  Details](https://www.littlebambinos.co.nz/pages/welcome10--details): Welcome to Little Bambinos! As a new customer, you're eligible for our special Welcome10 . This  excludes all Owala, Inkah products...
-  Updated: 2026-05-26T16:22:52Z
+- [Welcome10  Details](https://www.littlebambinos.co.nz/pages/welcome10--details): Welcome to Little Bambinos! As a new customer, you're eligible for our special Welcome10 . This  excludes  items and all Owala,...
+  Updated: 2026-11-30T00:10:11Z
 - [CONNETIX Buying Guide NZ: Which Magnetic Tile Set to Buy?](https://www.littlebambinos.co.nz/pages/connetix-buying-guide): CONNETIX makes dozens of magnetic tile packs, so picking the right one can feel tricky. This guide covers which set to buy based on your child's ag...
   Updated: 2026-10-20T08:03:15Z
 - [CONNETIX Magnetic Tiles FAQs | Safety, Age & Compatibility](https://www.littlebambinos.co.nz/pages/connetix-faqs): Answers to the questions parents, grandparents and teachers ask us most about CONNETIX magnetic tiles. Safety & age Are CONNETIX magnetic tiles saf...
