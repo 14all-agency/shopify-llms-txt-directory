@@ -6,104 +6,21 @@
 - Timezone: America/Chicago
 - Created At: 2025-06-18T01:50:58Z
 - Contact Email: richsoleek@gmail.com
-- Updated At: 2026-11-29T01:00:32.030Z
+- Updated At: 2026-12-06T01:12:11.381Z
 
 ## Products
 
-- [“Rebels” Hoodie](https://www.rich-society.com/products/rebels-hoodie): The large fits like an oversized medium. Cropped fit
-  Updated: 2026-10-04T03:25:57Z
-  Vendor: RICHSO
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/IMG-3849.jpg?v=1779907331
-  - [S](https://www.rich-society.com/products/rebels-hoodie?variant=43235728261181)
-    Availability: Not Available
-    Price: $88.00 USD
-  - [M](https://www.rich-society.com/products/rebels-hoodie?variant=43235728293949)
-    Availability: Not Available
-    Price: $88.00 USD
-  - [L](https://www.rich-society.com/products/rebels-hoodie?variant=43235728326717)
-    Availability: Available
-    Price: $66.00 USD
-  - [XL](https://www.rich-society.com/products/rebels-hoodie?variant=43235728359485)
-    Availability: Not Available
-    Price: $88.00 USD
-- [“blessmeup”
- Pinstripe Hat](https://www.rich-society.com/products/angel-pinstripe-hat)
-  Updated: 2026-09-26T15:42:14Z
-  Vendor: RICHSO
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/B453D4C0-276D-4277-B809-7B2466A39AC3.jpg?v=1787105354
-  Price: $50.00 USD
-- [Traveller Set (navy blue/red/gray)](https://www.rich-society.com/products/riches-set-charcoal): ready to ship True to size 100 nylon
-  Updated: 2026-11-28T22:07:38Z
-  Vendor: RICHSO
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/IMG_6404.jpg?v=1795452604
-  - [S](https://www.rich-society.com/products/riches-set-charcoal?variant=43643473920061)
-    Availability: Available
-    Price: $160.00 USD
-  - [M](https://www.rich-society.com/products/riches-set-charcoal?variant=43643473952829)
-    Availability: Not Available
-    Price: $160.00 USD
-  - [L](https://www.rich-society.com/products/riches-set-charcoal?variant=43643473985597)
-    Availability: Not Available
-    Price: $160.00 USD
-  - [XL](https://www.rich-society.com/products/riches-set-charcoal?variant=43643474018365)
-    Availability: Available
-    Price: $160.00 USD
-  - [XXL](https://www.rich-society.com/products/riches-set-charcoal?variant=43643474051133)
-    Availability: Not Available
-    Price: $160.00 USD
-- [“blessmeup” unstructured hat(camo)](https://www.rich-society.com/products/angel-trucker-camo): Camo hat w/ embroidery patch.
-  Updated: 2026-10-28T13:43:11Z
-  Vendor: RICHSO
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/IMG_6668.jpg?v=1793194488
-  Price: $50.00 USD
-- [“blessmeup”
- unconstructed snapback (vintage black)](https://www.rich-society.com/products/angel-trucker-vintage-black): Vintage black hat w/ embroidery patch.
-  Updated: 2026-09-26T15:41:35Z
-  Vendor: RICHSO
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/31310C34-DC9F-458F-9630-9A4EDDAEDF5F.jpg?v=1789788135
-  Price: $50.00 USD
-- [Traveller Woven Set](https://www.rich-society.com/products/traveller-woven-set): ready to ship True to size 100% woven expect 2-3 days for processing and 1-3 for shipping
-  Updated: 2026-11-23T18:03:48Z
-  Vendor: RICHSO
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/2EF0537D-D8DF-4EAC-A8B2-00E9DD47DCBB.jpg?v=1791766527
-  - [S](https://www.rich-society.com/products/traveller-woven-set?variant=43796601995325)
-    Availability: Available
-    Price: $150.00 USD
-  - [M](https://www.rich-society.com/products/traveller-woven-set?variant=43796602028093)
-    Availability: Not Available
-    Price: $150.00 USD
-  - [L](https://www.rich-society.com/products/traveller-woven-set?variant=43796602060861)
-    Availability: Not Available
-    Price: $150.00 USD
-  - [XL](https://www.rich-society.com/products/traveller-woven-set?variant=43796602093629)
-    Availability: Not Available
-    Price: $150.00 USD
-  - [XXL](https://www.rich-society.com/products/traveller-woven-set?variant=43796602126397)
-    Availability: Not Available
-    Price: $150.00 USD
 - [“RICHTOPIA” Thermal](https://www.rich-society.com/products/richtopia-thermal): TRUE TO SIZE DISTRESSED TEE DTG PRINT
-  Updated: 2026-11-26T04:17:26Z
+  Updated: 2026-12-04T15:35:42Z
   Vendor: RICHSO
   Product Type: Shirts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/IMG_3006.jpg?v=1793194700
   - [S](https://www.rich-society.com/products/richtopia-thermal?variant=43904182747197)
-    Availability: Available
+    Availability: Not Available
     Price: $90.00 USD
   - [M](https://www.rich-society.com/products/richtopia-thermal?variant=43904182779965)
-    Availability: Not Available
+    Availability: Available
     Price: $90.00 USD
   - [L](https://www.rich-society.com/products/richtopia-thermal?variant=43904182812733)
     Availability: Not Available
@@ -112,7 +29,7 @@
     Availability: Not Available
     Price: $90.00 USD
 - [“RICHTOPIA” Crewneck](https://www.rich-society.com/products/richtopia-crewneck): TRUE TO SIZE DTG PRINT ONLY 3 MADE
-  Updated: 2026-11-23T16:47:17Z
+  Updated: 2026-11-30T18:07:39Z
   Vendor: RICHSO
   Product Type: Shirts
   Availability: Available
@@ -121,7 +38,7 @@
     Availability: Available
     Price: $100.00 USD
   - [M](https://www.rich-society.com/products/richtopia-crewneck?variant=43904188448829)
-    Availability: Available
+    Availability: Not Available
     Price: $100.00 USD
   - [L](https://www.rich-society.com/products/richtopia-crewneck?variant=43904188481597)
     Availability: Not Available
@@ -148,27 +65,36 @@
   - [Green / XL](https://www.rich-society.com/products/inspired-logo-side-snap-nylon-pant?variant=44497410555965)
     Availability: Not Available
     Price: $70.00 USD
-- [Traveller Set (black/green/yellow)](https://www.rich-society.com/products/traveller-set-black-green-yellow): ready to ship True to size 100 nylon
-  Updated: 2026-11-23T16:52:01Z
+- [Cash Chaos! Reworked Hoodie](https://www.rich-society.com/products/logo-inspired-ombre-hoodie)
+  Updated: 2026-12-05T03:46:06Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/IMG_6598.jpg?v=1795452605
-  - [S](https://www.rich-society.com/products/traveller-set-black-green-yellow?variant=44612873453629)
+  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/IMG_7602.jpg?v=1796398949
+  - [S / Multi Red/Black/Grey](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44542962270269)
     Availability: Not Available
-    Price: $160.00 USD
-  - [M](https://www.rich-society.com/products/traveller-set-black-green-yellow?variant=44612873486397)
+    Price: $105.00 USD
+  - [M / Multi Red/Black/Grey](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44542962303037)
     Availability: Available
-    Price: $160.00 USD
-  - [L](https://www.rich-society.com/products/traveller-set-black-green-yellow?variant=44612873519165)
+    Price: $105.00 USD
+  - [L / Multi Red/Black/Grey](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44542962335805)
     Availability: Not Available
-    Price: $160.00 USD
-  - [XL](https://www.rich-society.com/products/traveller-set-black-green-yellow?variant=44612873551933)
+    Price: $105.00 USD
+  - [XL / Multi Red/Black/Grey](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44542962368573)
+    Availability: Available
+    Price: $105.00 USD
+  - [S / Multi White/Navy/Salmon](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44736265781309)
+    Availability: Available
+    Price: $105.00 USD
+  - [M / Multi White/Navy/Salmon](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44736265814077)
+    Availability: Available
+    Price: $105.00 USD
+  - [L / Multi White/Navy/Salmon](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44736265846845)
+    Availability: Available
+    Price: $105.00 USD
+  - [XL / Multi White/Navy/Salmon](https://www.rich-society.com/products/logo-inspired-ombre-hoodie?variant=44736265879613)
     Availability: Not Available
-    Price: $160.00 USD
-  - [XXL](https://www.rich-society.com/products/traveller-set-black-green-yellow?variant=44612873584701)
-    Availability: Not Available
-    Price: $160.00 USD
+    Price: $105.00 USD
 - [“Bear Down Baddie” Hoodie](https://www.rich-society.com/products/bear-down-baddie-grey): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “BEAR DOWN BADDIE” STAMP PRINT
   Updated: 2026-11-28T03:58:47Z
   Vendor: RICHSO
@@ -200,7 +126,7 @@
     Availability: Available
     Price: $45.00 USD
 - [“Pretty Girls Bear Down” Hoodie](https://www.rich-society.com/products/pretty-girls-bear-down-hoodie): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “BEAR DOWN BADDIE” STAMP PRINT
-  Updated: 2026-11-28T03:58:47Z
+  Updated: 2026-12-05T21:54:35Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -236,16 +162,16 @@
   Updated: 2026-08-20T02:28:32Z
   Total Products: 0
 - [Headwear](https://www.rich-society.com/collections/headwear): Hats
-  Updated: 2026-10-28T13:35:39Z
+  Updated: 2026-12-04T15:36:33Z
   Total Products: 4
 - [Sets](https://www.rich-society.com/collections/sets): Jogging Suits
-  Updated: 2026-11-25T18:56:30Z
+  Updated: 2026-12-05T02:38:24Z
   Total Products: 9
 - [Tees](https://www.rich-society.com/collections/tees)
-  Updated: 2026-11-28T12:22:42Z
+  Updated: 2026-12-04T15:46:23Z
   Total Products: 13
 - [Hoodies](https://www.rich-society.com/collections/hoodies)
-  Updated: 2026-11-28T12:22:42Z
+  Updated: 2026-12-04T15:46:23Z
   Total Products: 7
 
 ## Store Pages
