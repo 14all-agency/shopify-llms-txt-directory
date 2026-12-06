@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2015-09-24T16:58:17Z
 - Contact Email: support@printableplanning.com
-- Updated At: 2026-11-29T16:51:06.423Z
+- Updated At: 2026-12-06T20:55:47.634Z
 
 Printable Planning is an online shop offering digital, printable PDF forms and checklists created to help with everyday organization and life management. The store focuses on practical, functional printables such as meal planners, budgeting and finance logs, bill trackers, care and household records, and general planning tools. All products are digital downloads delivered after purchase. No physical items are sold or shipped.
 
@@ -169,7 +169,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/GiftsReceivedList-OccasionOrganizer-PrintablePlanning.jpg?v=1687885609
   Price: $5.95 USD
 - [Christmas Gift Planner & Shopping List | Printable PDF](https://printableplanning.com/products/christmas-gift-planning-list-holiday-organizer-printable): Plan Christmas gifts for up to 14 people per page with spaces for names, gift ideas, costs, notes, and purchase check-offs on one printable shopping list.
-  Updated: 2026-11-24T09:48:33Z
+  Updated: 2026-12-01T02:25:08Z
   Vendor: Artistically Invited
   Product Type: Holiday and Occasion
   Availability: Available
@@ -834,7 +834,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/AthleticSportsSoccerBallAddressLabels-onenvelope2-PrintablePlanning.jpg?v=1686233973
   Price: $5.95 USD
 - [Winter Colorful Snowflake Address Labels - Printable](https://printableplanning.com/products/winter-colorful-snowflake-address-labels-printable): Printable 8.5" x 11" page of winter colorful snowflake address labels with colorful snowflake designs, with six different snowflake label colors, and personalized with your return address in gray. This brings convenience to you by allowing you to update the address as you need (4 lines), and print as many as you want, whenever you need them. This page was programmed that when you update the address on one label, the rest then all update. Colors included on one page: Pink, Red, Green, Turquoise, Blue, and Purple. This page matches Avery template #5160 (not included). Adobe Acrobat is recommended for printing these pages, as editing the address works best with this program. You will need to change the address every time you print, and you'll print one page at a time. Make sure you print on the correct label paper. ► You cannot change the size of the font for the address, so please use good judgement based on the examples shown to determine if your address will fit. Fonts and colors are only available as shown. Address format is 4 lines. SPECIFICATIONS: 8.5" x 11" printable PDF page. Use Avery template 5160 (or comparable, such as 5520, 5260, 5960, 8160, 8250, 8460, 18160, 45160, 48160, 48460). Label size: 2 5/8" x 1" 30 Labels per page. Edit the names and address (every time you print). 4 address lines. Edit one label and it updates every label. Print a new page every time you need more printable winter colorful snowflake address labels.
-  Updated: 2026-09-15T21:17:38Z
+  Updated: 2026-12-03T04:16:06Z
   Vendor: Artistically Invited
   Product Type: Address Labels
   Availability: Available
@@ -1384,31 +1384,31 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
 ## Collections
 
 - [Frontpage](https://printableplanning.com/collections/frontpage)
-  Updated: 2026-11-24T15:01:23Z
+  Updated: 2026-12-03T12:01:15Z
   Total Products: 424
 - [Digital Goods VAT Tax](https://printableplanning.com/collections/digital-goods-vat-tax)
-  Updated: 2026-11-24T15:01:23Z
+  Updated: 2026-12-03T12:01:15Z
   Total Products: 239
 - [Printable Downloads](https://printableplanning.com/collections/all): Shop printable downloads for caregiver forms, daily planning, home organization, school helpers, and financial tracking, made to be easy to use.
-  Updated: 2026-11-24T15:01:23Z
+  Updated: 2026-12-03T12:01:15Z
   Total Products: 424
 - [Miscellaneous Organization Pages](https://printableplanning.com/collections/miscellaneous-organization-pages): Everyday organization printables like  lists, call logs, trackers, and simple helpers for keeping daily details in one place.
   Updated: 2026-11-23T21:15:45Z
   Total Products: 15
 - [Caregiver, Health, and Housekeeping Forms](https://printableplanning.com/collections/caregivers-health-housekeeping): Printable caregiver forms and logs for families and pet care, plus health info sheets and housekeeping checklists to keep routines organized.
-  Updated: 2026-11-14T12:01:03Z
+  Updated: 2026-12-02T12:01:15Z
   Total Products: 49
 - [Financial Sheets](https://printableplanning.com/collections/financial-sheets): Printable financial sheets to track budgeting, bills, tithing, savings, and debt payoff. Simple pages for monthly planning and everyday money routines.
   Updated: 2026-11-09T12:01:05Z
   Total Products: 44
 - [Holiday and Occasion Printable Pages](https://printableplanning.com/collections/holiday-and-occasion-printable-pages): Holiday and occasion printables like gift tags, RSVP and guest list pages, gift planning lists, and more for organized celebrations.
-  Updated: 2026-11-24T15:01:23Z
+  Updated: 2026-12-01T12:01:45Z
   Total Products: 66
 - [Calendars and Planner Pages](https://printableplanning.com/collections/calendars-and-planner-pages): Printable calendars and planner pages with blank, undated layouts for monthly and weekly planning. Print as needed and organize your schedule your way.
   Updated: 2026-11-12T12:01:15Z
   Total Products: 26
 - [Address Labels](https://printableplanning.com/collections/address-labels): Personalized printable return address labels in many designs. Sized for Avery 5160 and compatible sheets. Print as needed for mail and gifts.
-  Updated: 2026-08-12T13:53:19Z
+  Updated: 2026-12-03T12:01:15Z
   Total Products: 54
 - [Meal Planning and Grocery Lists](https://printableplanning.com/collections/meal-planning-and-grocery-lists): Meal planning printables with grocery lists, weekly meal planners, and recipe pages. Simple layouts to plan meals, shop faster, and stay organized.
   Updated: 2026-11-24T15:01:23Z
@@ -1423,16 +1423,16 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Updated: 2026-11-20T12:00:55Z
   Total Products: 30
 - [Diet and Exercise Sheets](https://printableplanning.com/collections/diet-and-exercise-sheets): Diet and exercise printables for tracking meals, workouts, habits, and progress. Simple logs and goal sheets to support healthy routines.
-  Updated: 2026-10-30T11:00:42Z
+  Updated: 2026-12-02T12:01:15Z
   Total Products: 8
 - [Small Business Sheets and Forms](https://printableplanning.com/collections/small-business-sheets-and-forms): Small business printables for invoices, scheduling, bookkeeping, and tracking. Simple forms and sheets to organize work and clients.
-  Updated: 2026-10-29T11:01:24Z
+  Updated: 2026-12-02T12:01:15Z
   Total Products: 22
 - [To-Do Lists and Task Checklists](https://printableplanning.com/collections/to-do-lists-and-task-checklists): Printable to-do lists and task checklists for daily planning, weekly routines, and project tracking. Simple pages to keep tasks organized.
-  Updated: 2026-11-23T21:15:45Z
+  Updated: 2026-12-02T12:01:15Z
   Total Products: 35
 - [Low-Energy Planning Pages](https://printableplanning.com/collections/low-energy-planning-pages): Explore low-energy planning pages and gentle printable tools for overwhelming days, brain dumps, task sorting, life admin catch-up, home resets, and realistic daily planning.
-  Updated: 2026-10-28T11:00:44Z
+  Updated: 2026-12-02T12:01:15Z
   Total Products: 11
 
 ## Store Pages
