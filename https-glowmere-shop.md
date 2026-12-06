@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-08T11:39:53Z
 - Contact Email: gilebrooks@gmail.com
-- Updated At: 2026-11-28T01:30:57.251Z
+- Updated At: 2026-12-06T00:18:06.281Z
 
 ## Products
 
@@ -1669,6 +1669,15 @@
     Author: Glowmere
   - [Enhance Your Living Space: A Complete Guide to Integrating Glowmere™ Marlow Mini Table Lamp with Modern Floor and Cordless Lighting Techniques](https://glowmere.shop/blogs/news/enhance-your-living-space-a-complete-guide-to-integrating-glowmere™-marlow-mini-table-lamp-with-modern-floor-and-cordless-lighting-techniques): Enhance Your Living Space: A Complete Guide to Integrating Glowmere™ Marlow Mini Table Lamp with Modern Floor and Cordless Lighting Techniques
     Updated: 2026-11-25T11:04:10Z
+    Author: Glowmere
+  - [How to Elevate Home Decor with Glowmere™ Mila Marble Globe Lamps for Aesthetic Living Rooms and Cozy Bedrooms](https://glowmere.shop/blogs/news/how-to-elevate-home-decor-with-glowmere™-mila-marble-globe-lamps-for-aesthetic-living-rooms-and-cozy-bedrooms): How to Elevate Home Decor with Glowmere™ Mila Marble Globe Lamps for Aesthetic Living Rooms and Cozy Bedrooms
+    Updated: 2026-11-30T11:03:54Z
+    Author: Glowmere
+  - [Exploring Glowmere™ Elizabeth Lamp: Tips for Dimmable Brass Table Lamps Cordless Lamp Integration and Cozy Bedroom Lighting](https://glowmere.shop/blogs/news/exploring-glowmere™-elizabeth-lamp-tips-for-dimmable-brass-table-lamps-cordless-lamp-integration-and-cozy-bedroom-lighting): Exploring Glowmere™ Elizabeth Lamp: Tips for Dimmable Brass Table Lamps Cordless Lamp Integration and Cozy Bedroom Lighting
+    Updated: 2026-12-01T11:03:04Z
+    Author: Glowmere
+  - [Glowmere Lamina Double Dome Brass Table Lamp: The Key to Achieving a Cozy Mid-Century Modern Aesthetic in Bedrooms and Living Rooms](https://glowmere.shop/blogs/news/glowmere-lamina-double-dome-brass-table-lamp-the-key-to-achieving-a-cozy-mid-century-modern-aesthetic-in-bedrooms-and-living-rooms): Glowmere Lamina Double Dome Brass Table Lamp: The Key to Achieving a Cozy Mid-Century Modern Aesthetic in Bedrooms and Living Rooms
+    Updated: 2026-12-02T11:04:08Z
     Author: Glowmere
 
 ## Store Pages
