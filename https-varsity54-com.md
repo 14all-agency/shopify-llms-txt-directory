@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-05-07T16:14:32Z
 - Contact Email: hello@varsity54.com
-- Updated At: 2026-11-29T04:52:38.761Z
+- Updated At: 2026-12-06T08:49:11.116Z
 
 Varsity54 is a premium multi-brand fashion retailer and independent designer label. The store offers a curated selection of luxury and contemporary designer apparel, accessories, and footwear — including exclusive pieces from the Varsity54 house brand alongside a vetted roster of external designer partners. The shopping experience is editorial-driven, with a focus on authenticity, curation, and premium aesthetics.
 
@@ -15,7 +15,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
 ## Products
 
 - [University of Ghana Faded Blue Tee](https://varsity54.com/products/ug-faded-blue-tee): University of Ghana Faded Blue Tee with contrasting yellow vintage print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:33Z
+  Updated: 2026-12-03T20:38:06Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -169,7 +169,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $55.00 USD
 - [University of Ghana Premium Heather Crew](https://varsity54.com/products/ug-premium-crew-heather-grey): University of Ghana Premium Heather Crew with contrasting blue/yellow print High-Quality Cotton French Terry Crew.
-  Updated: 2026-09-28T13:06:09Z
+  Updated: 2026-12-04T00:03:37Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -631,7 +631,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana WOMEN'S Faded Blue Tee](https://varsity54.com/products/ug-womens-faded-blue-tee): University of Ghana WOMEN'S Faded Blue Tee with contrasting yellow vintage print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:48Z
+  Updated: 2026-12-04T00:03:38Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -652,7 +652,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $39.00 USD
 - [University of Ghana Women's Premium Heather Hoodie](https://varsity54.com/products/ug-womens-premium-hoodie-heather-grey): University of Ghana Women's Premium Heather Hoodie with contrasting blue/yellow print High-Quality Cotton French Terry Hoodie.
-  Updated: 2026-09-28T13:05:43Z
+  Updated: 2026-12-01T21:26:28Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -673,7 +673,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $55.00 USD
 - [University of Ghana Women's Premium Heather Crew](https://varsity54.com/products/ug-womens-premium-crew-heather-grey): University of Ghana Women's Premium Heather Crew with contrasting blue/yellow print High-Quality Cotton French Terry Crew.
-  Updated: 2026-09-28T13:05:46Z
+  Updated: 2026-12-01T21:26:29Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -694,7 +694,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $52.00 USD
 - [University of Ghana Yellow Tee](https://varsity54.com/products/ug-womens-yellow-tee-5): University of Ghana Women's Yellow Tee with contrasting bold blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:42Z
+  Updated: 2026-12-04T00:03:39Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -715,7 +715,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Heather Grey Tee](https://varsity54.com/products/ug-womens-heather-grey-tee-10): University of Ghana Women's Heather Grey Tee with contrasting top outline blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:42Z
+  Updated: 2026-12-04T00:03:41Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -736,7 +736,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Heather Grey Tee](https://varsity54.com/products/ug-womens-heather-grey-tee-11): University of Ghana Women's Heather Grey Tee with contrasting top outline blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:41Z
+  Updated: 2026-12-04T00:03:41Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -757,7 +757,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Heather Grey Tee](https://varsity54.com/products/ug-womens-heather-grey-tee-12): University of Ghana Women's Heather Grey Tee with contrasting top outline blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:39Z
+  Updated: 2026-12-04T00:03:42Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -799,7 +799,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Faded Navy Tee](https://varsity54.com/products/ug-womens-faded-navy-tee-14): University of Ghana Faded Navy Tee with contrasting print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:40Z
+  Updated: 2026-12-04T00:03:43Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -817,7 +817,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Faded Navy Tee](https://varsity54.com/products/ug-womens-faded-navy-tee-15): University of Ghana Faded Navy Tee with contrasting print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:43Z
+  Updated: 2026-12-04T00:03:44Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -985,7 +985,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $94.00 USD
 - [University of Ghana Yellow Tee](https://varsity54.com/products/ug-womens-yellow-tee-6): University of Ghana Women's Yellow Tee with contrasting bold blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:47Z
+  Updated: 2026-12-04T00:03:44Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -1006,7 +1006,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Yellow Tee](https://varsity54.com/products/ug-womens-yellow-tee-7): University of Ghana Women's Yellow Tee with contrasting bold blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:48Z
+  Updated: 2026-12-04T00:03:46Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -1027,7 +1027,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Heather Grey Tee](https://varsity54.com/products/ug-womens-heather-grey-tee-08): University of Ghana Women's Heather Grey Tee with contrasting top outline blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:05:54Z
+  Updated: 2026-12-04T00:03:45Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -1069,7 +1069,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
     Availability: Available
     Price: $32.00 USD
 - [University of Ghana Heather Grey Tee](https://varsity54.com/products/ug-womens-heather-grey-and-navy-crop-raglan): University of Ghana Women's Heather Grey Tee with contrasting top outline blue print High-Quality Cotton T-Shirt.
-  Updated: 2026-09-28T13:06:00Z
+  Updated: 2026-12-04T00:03:46Z
   Vendor: Varsity 54
   Product Type: T-Shirts
   Availability: Available
@@ -2814,10 +2814,10 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
 ## Collections
 
 - [Where Sport Meets Story. Africa’s Athletic Heritage, Reimagined.](https://varsity54.com/collections/athletics): Showcase your athletic pride with Varsity54’s Athletics Collection—apparel inspired by Africa's rich sports heritage. Celebrate champions and iconic sports from across the continent in style
-  Updated: 2026-11-09T17:29:25Z
+  Updated: 2026-11-30T12:26:51Z
   Total Products: 71
 - [RUGBY](https://varsity54.com/collections/rugby): Shop African rugby apparel at Varsity54. Springbok-inspired tees, hoodies &amp; shorts celebrating South Africa's rugby heritage. Officially licensed, premium cotton. Free shipping.
-  Updated: 2026-08-25T11:08:40Z
+  Updated: 2026-11-30T12:26:51Z
   Total Products: 8
 - [BASKETBALL](https://varsity54.com/collections/basketball): African basketball apparel at Varsity54. Graphic tees & tanks celebrating Africa's basketball heritage. University-style athletic streetwear. Shop now.
   Updated: 2026-04-10T11:55:14Z
@@ -2841,7 +2841,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:15Z
   Total Products: 1
 - [UNIVERSITY OF GHANA](https://varsity54.com/collections/university-of-ghana)
-  Updated: 2026-09-10T11:11:20Z
+  Updated: 2026-12-04T12:14:27Z
   Total Products: 58
 - [TENNIS](https://varsity54.com/collections/tennis): African tennis apparel at Varsity54. Country club meets Ivy League style. Vintage tournament graphics, premium fabrics, relaxed fit. Shop the collection.
   Updated: 2026-04-10T11:55:15Z
@@ -2856,22 +2856,22 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:15Z
   Total Products: 8
 - [MEN + UNISEX](https://varsity54.com/collections/mens): Shop men's and unisex tees, sweatshirts, jackets, denim, shorts & hats. Bold styles from heritage to streetwear — all in one place.
-  Updated: 2026-11-28T12:12:24Z
+  Updated: 2026-12-06T06:58:57Z
   Total Products: 3583
 - [TEES + POLOS](https://varsity54.com/collections/mens-tees-polos)
-  Updated: 2026-11-27T16:19:33Z
+  Updated: 2026-12-06T06:58:57Z
   Total Products: 1970
 - [SWEATSHIRTS](https://varsity54.com/collections/mens-sweatshirt)
   Updated: 2026-09-10T11:11:20Z
   Total Products: 21
 - [SHORTS](https://varsity54.com/collections/mens-shorts)
-  Updated: 2026-11-29T02:26:59Z
+  Updated: 2026-12-06T07:01:34Z
   Total Products: 767
 - [SWEATPANTS](https://varsity54.com/collections/mens-sweatpant)
   Updated: 2026-06-08T07:12:37Z
   Total Products: 7
 - [Africa’s Finest Institutions. Your New Uniform.](https://varsity54.com/collections/colleges)
-  Updated: 2026-10-21T11:10:13Z
+  Updated: 2026-12-04T12:14:27Z
   Total Products: 213
 - [Wear the Wild. National Parks Africa](https://varsity54.com/collections/national-parks): Explore Africa’s breathtaking landscapes with Varsity54’s National Parks Collection—apparel honoring the beauty and wildlife of Africa’s iconic parks. Wear the adventure and protect the legacy.
   Updated: 2026-05-14T16:06:25Z
@@ -2880,16 +2880,16 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-09T17:10:08Z
   Total Products: 43
 - [ACCESSORIES](https://varsity54.com/collections/mens-accessories)
-  Updated: 2026-11-29T01:08:04Z
+  Updated: 2026-12-06T03:32:31Z
   Total Products: 2153
 - [WOMENS TEES + POLOS](https://varsity54.com/collections/womens-tees-polos)
-  Updated: 2026-09-10T11:11:20Z
+  Updated: 2026-11-30T12:26:51Z
   Total Products: 28
 - [WOMENS SWEATPANT](https://varsity54.com/collections/womens-sweatpant)
   Updated: 2026-06-08T07:22:34Z
   Total Products: 4
 - [WOMEN](https://varsity54.com/collections/women)
-  Updated: 2026-11-29T02:27:16Z
+  Updated: 2026-12-06T03:37:53Z
   Total Products: 6182
 - [WOMENS SWEATSHIRT](https://varsity54.com/collections/womens-sweatshirt)
   Updated: 2026-06-08T07:22:37Z
@@ -2925,7 +2925,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-08-13T11:14:53Z
   Total Products: 101
 - [HEADWEAR](https://varsity54.com/collections/headwear)
-  Updated: 2026-11-29T01:08:04Z
+  Updated: 2026-12-06T03:32:31Z
   Total Products: 2106
 - [WOMEN'S SHORTS](https://varsity54.com/collections/womens-shorts)
   Updated: 2026-11-20T05:01:01Z
@@ -2946,8 +2946,8 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-10T11:55:18Z
   Total Products: 1
 - [OrderlyEmails - Recommended Products](https://varsity54.com/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-11-29T04:35:59Z
-  Total Products: 48934
+  Updated: 2026-12-06T07:34:03Z
+  Total Products: 48516
 - [Beach Towels](https://varsity54.com/collections/beach-towels)
   Updated: 2026-04-10T11:55:18Z
   Total Products: 1
@@ -2958,7 +2958,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-09T15:26:23Z
   Total Products: 5
 - [New In](https://varsity54.com/collections/new-in): Shop our latest drops — tees, sweatshirts, jackets, caps & more. Bold designs rooted in culture and heritage. Free shipping available.
-  Updated: 2026-11-28T12:12:24Z
+  Updated: 2026-12-06T06:58:57Z
   Total Products: 1851
 - [Collegiate Sweatshirts](https://varsity54.com/collections/collegiate-sweatshirts)
   Updated: 2026-11-27T16:19:11Z
@@ -2967,7 +2967,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-04-13T11:13:50Z
   Total Products: 12
 - [New! Shopify performance sharing is now turned on](https://varsity54.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-29T02:27:16Z
+  Updated: 2026-12-06T07:01:43Z
   Total Products: 77629
 - [BRANDS](https://varsity54.com/collections/world-merch)
   Updated: 2026-11-28T12:12:24Z
@@ -3009,7 +3009,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-22T12:14:01Z
   Total Products: 344
 - [COLLECTIVE BRANDS](https://varsity54.com/collections/collective-brands): Explore our curated collection of brands — hoodies, tees, jackets, fitted hats, shorts & accessories. From collegiate to streetwear, all in one place.
-  Updated: 2026-11-28T15:51:41Z
+  Updated: 2026-12-02T23:01:39Z
   Total Products: 1460
 - [Japanese Denim Jeans](https://varsity54.com/collections/japanese-denim-jeans)
   Updated: 2026-06-08T16:55:32Z
@@ -3018,7 +3018,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-05-14T16:12:39Z
   Total Products: 49
 - [Good Quality Human](https://varsity54.com/collections/good-quality-human)
-  Updated: 2026-11-22T12:19:50Z
+  Updated: 2026-12-02T23:01:39Z
   Total Products: 221
 - [Rock Band Apparel](https://varsity54.com/collections/rock-band-apparel)
   Updated: 2026-06-08T16:55:57Z
@@ -3048,7 +3048,7 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-07-22T10:14:06Z
   Total Products: 6
 - [Luetti 1980](https://varsity54.com/collections/luetti-1980)
-  Updated: 2026-11-25T03:08:31Z
+  Updated: 2026-12-04T02:57:40Z
   Total Products: 143
 - [DIALLO](https://varsity54.com/collections/diallo): Shop Diallo on Varsity54 — a lifestyle brand founded by Tyrod Taylor and Dex Robinson, blending classic American sportswear with modern athletic design. Based in the US and available to ship nationwide.
   Updated: 2026-07-15T11:10:38Z
@@ -3063,28 +3063,28 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-09T23:13:16Z
   Total Products: 190
 - [Footxo](https://varsity54.com/collections/footxo): Shop Footxo — Football fashion blending sport and street culture. Jerseys, tees & statement pieces designed for on and off the pitch.
-  Updated: 2026-11-25T17:03:25Z
+  Updated: 2026-12-02T12:09:34Z
   Total Products: 414
 - [Luosophy](https://varsity54.com/collections/luosophy): Shop Luosophy designer clothing, bags, and shoes from top luxury brands like Gucci, Fendi, Saint Laurent, Bottega and Prada. Authentic pieces at accessible prices.
-  Updated: 2026-11-29T02:27:16Z
+  Updated: 2026-12-06T03:37:53Z
   Total Products: 5474
 - [Shoes](https://varsity54.com/collections/shoes)
-  Updated: 2026-11-29T02:27:15Z
+  Updated: 2026-12-06T03:37:53Z
   Total Products: 1888
 - [findmenowthelabel](https://varsity54.com/collections/findmenowthelabel): Thoughtfully designed women's apparel for the woman who's always evolving. Fabrics built for character, silhouettes that adapt between life stages. From NYC, with love.
-  Updated: 2026-11-27T09:12:04Z
+  Updated: 2026-12-03T12:20:37Z
   Total Products: 39
 - [HYER GOODS](https://varsity54.com/collections/hyer-goods): Luxury Italian leather bags, wallets, and accessories made from deadstock materials. Small-batch, sustainably crafted. As seen in Vogue, Harper's Bazaar & WSJ. Free U.S. shipping over $100.
-  Updated: 2026-11-13T17:36:58Z
+  Updated: 2026-12-01T18:40:26Z
   Total Products: 21
 - [Bags & Totes](https://varsity54.com/collections/bags-totes)
-  Updated: 2026-11-29T02:27:16Z
+  Updated: 2026-12-06T03:37:46Z
   Total Products: 1175
 - [Del Toro Shoes](https://varsity54.com/collections/del-toro-shoes)
-  Updated: 2026-11-19T04:51:35Z
+  Updated: 2026-12-06T00:31:24Z
   Total Products: 84
 - [kids](https://varsity54.com/collections/kids)
-  Updated: 2026-11-28T09:27:12Z
+  Updated: 2026-12-05T10:26:28Z
   Total Products: 2180
 - [Quirks!](https://varsity54.com/collections/quirks)
   Updated: 2026-08-02T10:24:13Z
@@ -3093,10 +3093,10 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-28T15:51:41Z
   Total Products: 861
 - [Project Capri](https://varsity54.com/collections/project-capri)
-  Updated: 2026-11-22T22:21:51Z
+  Updated: 2026-12-06T06:58:57Z
   Total Products: 31
 - [Buki](https://varsity54.com/collections/buki)
-  Updated: 2026-11-23T14:33:22Z
+  Updated: 2026-12-01T05:00:59Z
   Total Products: 2
 - [Adirondack Field](https://varsity54.com/collections/adirondack-field): Shop Adirondack Field — American-made, sustainably crafted apparel from Lake Placid, NY. From New York-knit wool and alpaca to cut-and-sewn outerwear, every piece is built to last and made to Leisure Adventurously™
   Updated: 2026-11-22T12:10:39Z
@@ -3126,10 +3126,10 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-06-08T17:15:40Z
   Total Products: 336
 - [BEAUTY](https://varsity54.com/collections/beauty): Our beauty edit is built around Korean formulation and peptide-led actives, the ingredients doing the most interesting work in the category right now. Lightweight textures, considered formulas, and routines designed to strengthen skin over time rather than strip it. Serums, essences, and treatments from labels moving the science forward.
-  Updated: 2026-11-25T23:43:05Z
+  Updated: 2026-12-03T12:11:14Z
   Total Products: 635
 - [AsiaBeautyMall](https://varsity54.com/collections/asiabeautymall)
-  Updated: 2026-11-16T12:09:11Z
+  Updated: 2026-12-03T12:11:14Z
   Total Products: 599
 - [Lion Pose](https://varsity54.com/collections/lion-pose)
   Updated: 2026-11-03T16:57:23Z
@@ -3147,10 +3147,10 @@ Varsity54 is a premium multi-brand fashion retailer and independent designer lab
   Updated: 2026-11-25T06:43:02Z
   Total Products: 68
 - [Phenom Elite Brand](https://varsity54.com/collections/phenom-elite-brand)
-  Updated: 2026-11-22T12:09:21Z
+  Updated: 2026-11-30T15:46:56Z
   Total Products: 90
 - [Banlieue91](https://varsity54.com/collections/banlieue91)
-  Updated: 2026-10-27T16:22:28Z
+  Updated: 2026-12-04T18:39:47Z
   Total Products: 8424
 - [Kids Jerseys](https://varsity54.com/collections/kids-jerseys)
   Updated: 2026-11-25T16:54:49Z
