@@ -6,7 +6,7 @@
 - Timezone: America/Santiago
 - Created At: 2026-09-11T04:27:44Z
 - Contact Email: tutiendahomech@gmail.com
-- Updated At: 2026-11-29T00:49:12.059Z
+- Updated At: 2026-12-06T00:54:01.057Z
 
 ## Products
 
@@ -294,7 +294,7 @@
 ## Policies
 
 - [Privacy Policy](https://tiendahomech.com/policies/privacy-policy)
-  Updated: 2026-10-29T23:36:11Z
+  Updated: 2026-12-05T11:57:41Z
 - [Shipping Policy](https://tiendahomech.com/policies/shipping-policy)
   Updated: 2026-10-27T23:05:07Z
 - [Refund Policy](https://tiendahomech.com/policies/refund-policy)
