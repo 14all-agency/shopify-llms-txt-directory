@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-09-15T10:54:19Z
 - Contact Email: leviative@gmail.com
-- Updated At: 2026-11-30T01:03:21.175Z
+- Updated At: 2026-12-07T01:04:07.418Z
 
 ## Products
 
@@ -235,6 +235,15 @@
   - [Overcoming Challenges: Solutions for Identifying Ideal Suppliers in India](https://leviative.com/blogs/blog/overcoming-challenges-solutions-for-identifying-ideal-suppliers-in-india): Overcoming Challenges: Solutions for Identifying Ideal Suppliers in India
     Updated: 2026-11-30T00:25:47Z
     Author: Leviative
+  - [Unraveling the Mystique of Indian Suppliers for Winning Product Sales](https://leviative.com/blogs/blog/unraveling-the-mystique-of-indian-suppliers-for-winning-product-sales): Unraveling the Mystique of Indian Suppliers for Winning Product Sales
+    Updated: 2026-12-02T00:20:24Z
+    Author: Leviative
+  - [Educational Insights into Forming Strong Supplier Relations for Indian Ecommerce](https://leviative.com/blogs/blog/educational-insights-into-forming-strong-supplier-relations-for-indian-ecommerce): Educational Insights into Forming Strong Supplier Relations for Indian Ecommerce
+    Updated: 2026-12-04T00:09:02Z
+    Author: Leviative
+  - [Trends in Supplier Selections in India's Booming Ecommerce Sector](https://leviative.com/blogs/blog/trends-in-supplier-selections-in-indias-booming-ecommerce-sector): Trends in Supplier Selections in India's Booming Ecommerce Sector
+    Updated: 2026-12-07T00:25:14Z
+    Author: Leviative
 
 ## Store Pages
 
@@ -252,7 +261,7 @@
 ## Policies
 
 - [Privacy Policy](https://leviative.com/policies/privacy-policy)
-  Updated: 2026-10-30T08:47:23Z
+  Updated: 2026-12-03T17:29:57Z
 - [Shipping Policy](https://leviative.com/policies/shipping-policy)
   Updated: 2026-09-16T07:02:08Z
 - [Refund Policy](https://leviative.com/policies/refund-policy)
