@@ -10,12 +10,12 @@
 - Contact Email: info@paragonfaucets.com
 - Contact Phone: +1 (424) 999-9931
 - Address: 1950 W Corporate Way, Anaheim, California 92801
-- Updated At: 2026-11-30T01:03:02.059Z
+- Updated At: 2026-12-07T01:08:07.695Z
 
 ## Products
 
 - [Horten - Bathroom Sink Mixer with Hot and Cold Water Control](https://eu.paragonfaucets.com/products/horten): Introducing the Horten Modern Bathroom Sink Mixer, a perfect blend of style and functionality for contemporary bathrooms. This premium faucet features a sleek chrome finish, adding a touch of sophistication to any sink. Designed with a single handle for effortless control, the Horten mixer allows seamless switching between hot and cold water, making it both practical and elegant. Features You’ll Love: Sleek Chrome Finish: A modern look that enhances your bathroom’s aesthetics. Single-Handle Control: Smooth and precise control for both hot and cold water. Durable Construction: Made from high-quality brass, ensuring long-lasting performance. Effortless Installation: Comes with a complete set of mounting hardware and an easy-to-follow manual.
-  Updated: 2026-11-09T11:45:25Z
+  Updated: 2026-11-30T23:09:37Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Brass Bathroom Faucets > Waterfall Bathroom Sink Faucet
   Availability: Available
@@ -95,7 +95,7 @@
   Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/pixelcut-export_1_add650b3-466f-44c7-b5bc-ba1a68311aaf.jpg?v=1746888469
   Price: €179.00 EUR
 - [Nuremberg - Towel Bar Warmer with Screen](https://eu.paragonfaucets.com/products/nuremberg-towel-bar-warmer-of-stainless-steel): Nuremberg Premium Stainless Steel Electric Towel Warmer Elevate your post-shower experience with the Nuremberg Towel Bar Warmer, a high-performance heating solution designed to provide the ultimate comfort of a warm, dry towel. Beyond the luxury of heat, this electric rack serves as an essential hygiene tool, effectively drying damp fabrics to prevent the growth of bacteria and the development of musty odors, ensuring your bathroom remains fresh and inviting. Durable Stainless Steel Construction for Lifetime Reliability Unlike standard aluminum models, the Nuremberg is crafted from high-grade 304 stainless steel, offering exceptional structural integrity and the highest level of resistance to rust and corrosion in humid environments. The polished, heavy-duty bars provide a superior aesthetic and a large surface area for heat distribution, making it a robust and stylish focal point for any luxury master suite or guest bathroom. Energy-Efficient Performance with Seamless Integration Engineered for continuous use, this towel warmer utilizes low-wattage heating technology to provide consistent warmth while maintaining minimal energy consumption. Its compact, wall-mounted profile is designed to save space without sacrificing capacity, and the straightforward installation process ensures a seamless fit into your existing bathroom layout, delivering professional-grade performance with everyday simplicity. Key Specifications: Material: Premium 304 Stainless Steel Heating Technology: Electric Internal Heating Element Installation: Wall-Mounted (Space-Saving Design) Finish: High-Polish Chrome / Matte Options Safety: Integrated Overheat Protection and Waterproof Switch Energy Efficiency: Low-Power Consumption for 24/7 Use Functions: Towel Warming, Drying, and Bathroom Dehumidifying Included: All Mounting Brackets and Installation Hardware
-  Updated: 2026-10-31T20:31:16Z
+  Updated: 2026-12-04T13:13:46Z
   Vendor: Paragon Faucets
   Product Type: Home & Garden > Towel Warmers
   Availability: Available
@@ -147,14 +147,14 @@
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/Sf18f903362864e7689f52cb46d7e73587.png?v=1746888476
     Price: €129.90 EUR
 - [Amersfoort - Electric Water Heating Faucet](https://eu.paragonfaucets.com/products/amersfoort-water-heating-faucet): Amersfoort Instant Electric Water Heating Faucet with Digital LED Display Experience the ultimate convenience of on-demand warmth with the Amersfoort Water Heating Faucet. Engineered with an integrated high-efficiency heating element, this tankless tap provides instant hot water in seconds, eliminating the wait for water to travel from a central heater. The built-in LED digital display provides real-time temperature feedback, ensuring you have precise control for a comfortable and safe hand-washing experience every time. Energy-Efficient Tankless Technology for Modern Bathrooms Designed for both sustainability and performance, the Amersfoort faucet only heats the water you use, significantly reducing energy waste compared to traditional tank systems. Its intelligent terminal heating technology allows for a seamless transition between cold and hot water with a single lever, making it an ideal solution for guest bathrooms, workshops, or any space where a dedicated hot water line is unavailable or inefficient to install. Sleek Minimalist Design with Advanced Safety Protection Beyond its high-tech functionality, the Amersfoort boasts a minimalist contemporary silhouette that complements any modern basin. Safety is paramount, featuring a specialized internal design that completely separates the water flow from the electrical components. Constructed from high-quality, heat-resistant materials and finished in a corrosion-resistant coating, this faucet offers a sophisticated look that is built for long-term reliability and peace of mind. Key Specifications: Heating Type: Instant Electric Terminal Heating (Tankless) Display: Real-Time LED Digital Temperature Screen Material: High-Temperature Resistant ABS and Stainless Steel Water Temperature Range: Adjustable up to approximately 140°F (60°C) Safety Features: Water and Electricity Separation Protection Installation: Deck Mounted (Standard Single Hole) Voltage: Compatible with standard household outlets Control: Single-Lever Hot/Cold Mixer
-  Updated: 2026-11-28T13:25:35Z
+  Updated: 2026-12-01T13:43:07Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Electric Water Heating Kitchen Faucets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/22_711f7b0d-91d0-4fee-ad6b-6f69c452fa6e.png?v=1746888485
   Price: €79.90 EUR
 - [Faaborg - Pull-Out Kitchen Faucet](https://eu.paragonfaucets.com/products/faaborg-pull-out-kitchen-faucet): Faaborg Modern L-Shaped Pull-Out Kitchen Faucet with Dual-Mode Sprayer Upgrade your culinary workspace with the Faaborg Pull-Out Kitchen Faucet, a perfect fusion of Scandinavian-inspired minimalism and heavy-duty functionality. Featuring a sleek L-shaped silhouette, this faucet provides maximum  for filling oversized stock pots and cleaning deep basins, while its premium matte finish resists fingerprints and water spots to maintain a pristine, modern look in any high-traffic kitchen. Versatile Reach and Multi-Function Spray Technology Experience total sink coverage with the integrated pull-out sprayer head, equipped with a smooth-retract nylon hose for effortless maneuverability. The ergonomic spray head allows you to toggle instantly between a splash-free aerated stream for daily rinsing and a powerful high-pressure spray for heavy-duty scrubbing, ensuring that every corner of your sink is easily accessible and spotless. Durable Brass Engineering and Drip-Free Performance Built to withstand the demands of a busy household, the Faaborg is constructed from solid corrosion-resistant brass for long-lasting structural integrity. It features an advanced ceramic disc cartridge that has been tested for over 500,000 uses to guarantee a leak-free experience and precise temperature control, making it a reliable and stylish  for your home renovation. Key Specifications: Material: Premium Solid Brass Construction Finish: Corrosion-Resistant Matte Black / Brushed Steel Spout Type: 360-Degree Swivel L-Shaped Sprayer: Pull-Out Head with Dual Stream and Spray Modes Valve Core: Ceramic Disc (Leak-Proof Technology) Installation: Single-Hole Deck Mount Included: Flexible Hot/Cold Supply Lines and Mounting Hardware
-  Updated: 2026-11-22T10:31:56Z
+  Updated: 2026-12-02T07:39:46Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Pull-Out Spout Kitchen Faucets
   Availability: Available
@@ -172,7 +172,7 @@
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/pixelcut-export_19.jpg?v=1746888483
     Price: €107.90 EUR
 - [Arnhem - Smart Shower Set System](https://eu.paragonfaucets.com/products/arnhem-smart-shower-set-system): Arnhem Smart Digital Rainfall Shower System with Real-Time Monitoring Experience the ultimate in bathroom innovation with the Arnhem Smart Shower Set, featuring a self-powered LED digital display. This intelligent system monitors water temperature and shower duration in real-time, requiring no batteries or external electricity. By providing instant visual feedback, it ensures a safe and comfortable bathing environment, eliminating the guesswork and protecting your family from unexpected temperature spikes. Intuitive Piano Key Controls and Four-Way Water Versatility Take total command of your shower experience with the Arnhem’s modern piano-key mixer interface. This sleek control panel allows you to effortlessly toggle between four high-performance water functions: a wide-coverage overhead rainfall shower, a multi-mode handheld sprayer, a high-flow tub tap, and a convenient bidet spray. Whether you are looking for a relaxing soak or a targeted rinse, this system provides professional-grade flexibility for the whole family. Premium Solid Brass Construction with Anti-Clog Technology Built for durability and long-lasting elegance, the Arnhem system is crafted from heavy-duty solid brass that is naturally resistant to rust and corrosion. The high-quality finish is designed to repel water spots and fingerprints, while the easy-clean silicone nozzles on the shower heads prevent limescale and mineral buildup. This combination of premium materials and smart design ensures consistent water pressure and a maintenance-free performance for years to come. Key Specifications: Main Material: Premium Grade Solid Brass Valve Core: Ceramic Disc (Drip-Free Technology) Display: Self-Powered LED Temperature and Time Monitor Functions: Overhead Rainfall, Handheld Spray, Tub Spout, Bidet Spray Control Type: Quad Piano Key Mixer Valve Shower Head: Large Rainfall Plate with Easy-Clean Silicone Nozzles Mounting Type: Wall-Mounted / Concealed Installation Finish Options: Matte Black, Gunmetal Gray, White
-  Updated: 2026-11-13T13:00:30Z
+  Updated: 2026-12-04T01:14:33Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Bathroom Shower Faucet Kit
   Availability: Available
@@ -190,7 +190,7 @@
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/12_e05e0549-2700-4116-8ede-7a79fc3309f0.png?v=1746888491
     Price: €399.90 EUR
 - [Zwolle - Smart Shower Set System](https://eu.paragonfaucets.com/products/zwolle-smart-shower-set-system): Zwolle Smart Digital Rainfall Shower System with Real-Time Temperature Display Elevate your daily ritual with the Zwolle Smart Shower Set, a masterpiece of modern bathroom engineering. This intelligent system features a built-in LED digital display that accurately monitors water temperature and shower duration in real-time. Powered entirely by water flow—requiring no batteries or external electricity—it provides a safer, more comfortable bathing experience by helping you find your perfect temperature instantly. Innovative Piano Key Controls and Multi-Flow Versatility Take full command of your spa experience with the Zwolle’s intuitive piano-key interface. This sleek control panel allows you to seamlessly toggle between four high-performance water outlets: a wide-coverage overhead rainfall shower, a high-pressure handheld sprayer, a convenient lower tub spout, and a dedicated bidet spray. Whether you need a relaxing soak or a quick rinse, this system adapts to every family member's needs. Premium Solid Brass Construction with Anti-Clog Technology The Zwolle system is built for longevity, crafted from high-grade solid brass that is naturally resistant to rust and corrosion. The elegant matte finish is designed to repel fingerprints and water spots, maintaining its sophisticated look with minimal maintenance. To ensure a lifetime of powerful water pressure, the shower heads feature flexible silicone nozzles that can be easily cleaned of mineral buildup with a simple touch. Key Specifications: Main Material: Premium Solid Brass Valve Core: High-Quality Ceramic Disc Display: Self-Powered LED Digital Temperature Monitor Flow Functions: Rainfall, Handheld Spray, Tub Spout, Bidet Spray Control Type: Quad Piano Key Mixer Valve Shower Head: Large Rainfall Plate with Silicone Nozzles Mounting Type: Wall-Mounted / Concealed Finish Options: Matte Black, Gunmetal Gray, White
-  Updated: 2026-11-18T20:30:25Z
+  Updated: 2026-12-04T00:12:25Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Bathroom Shower Faucet Kit
   Availability: Available
@@ -212,7 +212,7 @@
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/13_7ae49dcb-b8be-4b5b-a677-cb4468c0eef1.png?v=1746888493
     Price: €389.90 EUR
 - [Dintel - Antique Brass Pull-Out Kitchen Faucet](https://eu.paragonfaucets.com/products/dintel-antique-brass-pull-out-kitchen-faucet): Dintel Antique Brass Pull-Out Kitchen Faucet Infuse your kitchen with timeless character using the Dintel Antique Pull-Out Faucet, a masterpiece that bridges the gap between classic European elegance and 21st-century convenience. This high-arc gooseneck tap features a stunning, hand-finished antique brass surface that resists fingerprints and water spots while serving as a warm, sophisticated centerpiece for traditional and farmhouse kitchens alike. Versatile Pull-Out Functionality and Precision Beyond its vintage silhouette, the Dintel is equipped with a modern pull-out spray head that extends your reach to every corner of the sink for effortless rinsing and pot filling. Solid Brass Durability and Smooth Operation Engineered for a lifetime of reliable service, the Dintel is constructed from heavy-duty solid brass to ensure maximum structural integrity and corrosion resistance. Internally, premium ceramic disc valves provide ultra-smooth handle movement and a  leak-free performance, making this faucet a perfect marriage of old-world charm and high-performance engineering. Key Specifications: Material: Solid Brass Construction Finish: Antique Brass (Corrosion-Resistant) Spout Type: High-Arc 360-Degree Swivel Sprayer: Pull-Out Head Valve Core: Ceramic Disc (Drip-Free) Installation: Deck Mounted (Single Hole) Included: Hot/Cold Waterlines and Mounting Hardware
-  Updated: 2026-11-26T13:01:02Z
+  Updated: 2026-12-03T13:00:48Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Pull-Down Spout Kitchen Faucets
   Availability: Available
@@ -240,7 +240,7 @@
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/18_e1874a80-11c1-4506-8b3f-8d1d8c7f11d5.png?v=1746888499
     Price: €479.90 EUR
 - [Karlstad - Three-Way Kitchen Faucet with Filter Tap & Pull-Down Spout for Kitchen Sink](https://eu.paragonfaucets.com/products/karlstad-three-way-kitchen-faucet-with-pull-out-filter-tap-for-kitchen-sink): Karlstad Modern Pulldown Kitchen Faucet, crafted from solid brass for durability. Enjoy 3-mode sprayer flexibility (stream, spray, pause) for efficient dish cleaning. Gooseneck design and 360-degree swivel spout offer convenience. Corrosion resistant finish. Separate waterway for filtered water. Pull-out hose included.
-  Updated: 2026-11-29T09:54:16Z
+  Updated: 2026-12-06T20:25:26Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Three Way Kitchen Faucets with Filter Tap > Three Way Kitchen Faucets with Filter Tap and Sprayer
   Availability: Available
@@ -266,7 +266,7 @@
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/H8ea0a250de1f4daf988a9e41d0bd04d9v2-fotor-20240630111814_9ad0b1db-1d0f-4e25-98e4-2a2c3a683127.jpg?v=1770055021
     Price: €198.00 EUR
 - [Svartan - Wall Mount Bathroom Faucet](https://eu.paragonfaucets.com/products/svartan-wall-mount-bathroom-faucet): Svartan Modern Wall-Mounted Bathroom Faucet Transform your vanity with the Svartan Wall-Mounted Faucet, an architectural masterpiece designed for clean, minimalist aesthetics. By moving the fixtures off the countertop and onto the wall, this set maximizes your usable sink space while providing a striking visual focal point that perfectly complements vessel sinks and modern basins. Precise Single-Handle Water Control The Svartan features a separate single-lever handle, allowing for intuitive and precise management of both water temperature and flow volume. This split-component design offers flexibility in installation, enabling you to customize the distance between the spout and the controller to fit your specific bathroom layout and ergonomic preferences. Space-Saving Architectural Durability Crafted for longevity and performance, this wall-mounted system is built from premium corrosion-resistant materials. The streamlined spout delivers a steady, aerated stream to prevent splashing, while the concealed mounting hardware provides a seamless, clutter-free look that is as easy to clean as it is beautiful to behold. Key Specifications: Installation Type: Wall Mounted / Concealed Handle Type: Single Lever (Independent) Design Style: Modern Minimalist / Industrial Mounting Holes: 2-Hole Configuration Material: High-Quality Solid Brass Finish: Matte Black / Polished Chrome Compatibility: Ideal for Vessel Sinks and Undermount Basins
-  Updated: 2026-10-31T20:31:20Z
+  Updated: 2026-12-01T22:33:15Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Wall-Mounted Bathroom Faucet
   Availability: Available
@@ -332,7 +332,7 @@
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/21_ce6bd081-0d11-4699-831c-87ffbbcf5526.png?v=1746888506
     Price: €149.90 EUR
 - [Bergen - Single Lever Modern Bathroom Faucet Single Hole Bathroom Mixer](https://eu.paragonfaucets.com/products/bergen-luxury-bathroom-faucet): Elevate your bathroom with our Bergen Faucet—a blend of convenience and style. Crafted with precision from solid brass and ceramic disc technology, it promises durability and 100% leak-free performance. Experience luxury at your fingertips with its rich feel and splendor designs, showcasing your exquisite taste. Resist
-  Updated: 2026-11-28T13:01:11Z
+  Updated: 2026-12-06T13:00:51Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Modern Bathroom Faucets > Single Hole Single Lever Bathroom Faucet
   Availability: Available
@@ -420,7 +420,7 @@ Warranty: 1 Year
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/O1CN01UNcyUD20gdNsABnwF__2214546446879-0-cib__2_-transformed.jpg?v=1746888526
     Price: €49.90 EUR
 - [Deckmount Plate for Kitchen Faucet](https://eu.paragonfaucets.com/products/deckmount-plate-for-kitchen-faucet): Our 10″ deck mount plate for kitchen faucets covers extra sink holes, providing a sleek, seamless look. Made from high-quality, durable materials, it ensures long-lasting performance. Available in various stylish colors, it matches your kitchen decor perfectly. Easy to install, this deck mount plate is a practical and attractive addition to any kitchen.
-  Updated: 2026-11-25T22:00:25Z
+  Updated: 2026-12-06T10:28:35Z
   Vendor: Paragon Faucets
   Product Type: 
   Availability: Available
@@ -478,7 +478,7 @@ Cartridge: Ceramic Disk Cartridge
 Maximum Flow Rate (GPM): 1.5 GPM
 Warranty: 2 Years
 Elevate your bathroom experience with the Bali Bathroom Washbasin Waterfall Faucet. Perfect for any modern bathroom, this faucet offers style, functionality, and high-quality construction.
-  Updated: 2026-10-31T20:31:15Z
+  Updated: 2026-12-06T11:23:16Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Brass Bathroom Faucets > Three Piece Split Waterfall Bathroom Sink Faucet
   Availability: Available
@@ -542,7 +542,7 @@ Key specifications:
 - Cartridge: Ceramic Disk Cartridge
 - Maximum Flow Rate (GPM): 1.75 GPM
 - Warranty: 2 Years
-  Updated: 2026-11-25T04:36:26Z
+  Updated: 2026-12-03T15:45:36Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Three Way Kitchen Faucets with Filter Tap
   Availability: Available
@@ -597,7 +597,7 @@ Enhance your kitchen's functionality and aesthetic with this versatile and styli
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/pixelcut-export_12_0f05274a-d138-40da-94e2-2b0ec7cdff76.jpg?v=1746888555
     Price: €189.90 EUR
 - [Stavanger - Professional Pull-Down Kitchen Faucet With High Arc](https://eu.paragonfaucets.com/products/transformer-pull-out-copper-kitchen-faucet): Experience ultimate flexibility with the Stavanger Single-Hole Dual Handle Kitchen Faucet featuring a Pull-Down Spring Spout. Choose between an aerated flow or a powerful spray, meeting all your modern kitchen requirements. The faucet's spiral details and robust brass construction make it a stunning statement piece that stands the test of time. With ceramic disc technology ensuring leak-free performance after 500,000 uses, this faucet is the perfect addition to complete your kitchen remodel.
-  Updated: 2026-11-28T12:59:26Z
+  Updated: 2026-12-06T18:47:51Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Spring Pull-Down Kitchen Faucets > Pre-Rinse Spring Pull-Down Kitchen Faucets with Sprayer
   Availability: Available
@@ -663,7 +663,7 @@ Style of Handle: Lever
 Cartridge: Ceramic Disk Cartridge
 Maximum Flow Rate (GPM): 1.8 GPM
 Warranty: 2 Years (can be extended to 5 Years)
-  Updated: 2026-11-28T17:55:31Z
+  Updated: 2026-12-05T19:07:26Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Spring Pull-Down Kitchen Faucets > Pre-Rinse Spring Pull-Down Kitchen Faucets with Sprayer
   Availability: Available
@@ -689,7 +689,7 @@ Warranty: 2 Years (can be extended to 5 Years)
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/6.webp?v=1746888568
     Price: €169.90 EUR
 - [Commercial Kitchen Faucet with Pull-Down Sprayer, Spring Spout, Pot Filler](https://eu.paragonfaucets.com/products/gothenburg-pull-out-kitchen-faucet): Discover the superior functionality of the Gothenburg commercial-level spring goose-neck mixer, an exceptional addition to your kitchen. Unleash the versatility of its highly flexible retractable pull-down nozzle, allowing you to precisely direct water flow wherever needed.
-  Updated: 2026-11-26T18:24:36Z
+  Updated: 2026-12-05T06:45:30Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Spring Pull-Down Kitchen Faucets > Pre-Rinse Spring Pull-Down Kitchen Faucets with Sprayer
   Availability: Available
@@ -707,7 +707,7 @@ Warranty: 2 Years (can be extended to 5 Years)
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/pixelcut-export_3_7ca986eb-73a3-4518-b613-f858edfcb1da.jpg?v=1746888569
     Price: €298.00 EUR
 - [Helsingborg - Smart Modern Pull-Out Bathroom Faucet, Bathroom Waterfall & Sink Faucet with Temperature Display](https://eu.paragonfaucets.com/products/helsingborg-intelligent-waterfall-bathroom-faucet): Introducing the Helsingborg - Smart Modern Style Waterfall & Pull-Out Bathroom Faucet, a revolutionary innovation in bathroom elegance crafted by Paragon Faucets. The Helsingborg bathroom sink faucet presents an intelligent solution for your bathroom needs, boasting a solid copper construction and an innovative battery-free digital display system that offers real-time water temperature without additional power sources. This faucet features an intelligent rotating nozzle that seamlessly transitions water flow from a soothing waterfall to a precise stream, bringing a new dimension to your bathroom. Available in classic chrome and trendy brushed carbon finishes, the faucet harmonizes effortlessly with various bathroom styles. Experience the convenience of Paragon Faucets' unique real-time water temperature display system and a three-function pull-out sprayer, enabling easy transitions between aerated stream, waterfall, and boost modes. The boost technology enhances the flow rate by 30%, catering to faster filling or more powerful cleaning tasks. Its easy-to-clean surface resists mineral buildup, ensuring a durable and enduring performance. Choose the Helsingborg - Smart Modern Style Waterfall & Pull-Out Bathroom Faucet from Paragon Faucets for an intelligent blend of modern style, smart technology, and versatile functionality, elevating your bathroom experience.
-  Updated: 2026-11-26T05:40:09Z
+  Updated: 2026-12-02T23:00:21Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Smart Modern Bathroom Faucets > Modern Faucets with Temperature Display
   Availability: Available
@@ -753,7 +753,7 @@ Key specifications:
 - Cartridge: Ceramic Disk Cartridge
 - Maximum Flow Rate (GPM): 1.75 GPM
 - Warranty: 2 Years
-  Updated: 2026-11-28T17:24:36Z
+  Updated: 2026-12-06T19:40:56Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Touch Kitchen Faucets > Touch Kitchen Faucets with Sprayer
   Availability: Available
@@ -791,7 +791,7 @@ Key specifications:
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/GlassyGold.png?v=1746888578
     Price: €149.90 EUR
 - [Leiden - Smart Modern Rotating Bathroom Faucet with Temperature Display](https://eu.paragonfaucets.com/products/leiden-smart-rotating-kitchen-bathroom-faucet): Introducing the Leiden Smart Rotating Kitchen & Bathroom Faucet by Paragon Faucets. This modern faucet combines sleek design with advanced features, including a battery-free digital display for real-time water temperature, and a smart rotating nozzle with three water modes: aerated stream, powerful spray, and boost mode. Made from solid copper, it ensures durability and longevity. Available in elegant finishes, it’s the perfect upgrade for any kitchen or bathroom.
-  Updated: 2026-11-24T09:05:16Z
+  Updated: 2026-11-30T23:09:41Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Smart Modern Bathroom Faucets > Modern Faucets with Temperature Display
   Availability: Available
@@ -817,7 +817,7 @@ Key specifications:
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/gold-main.png?v=1746888586
     Price: €158.90 EUR
 - [5-Year Warranty](https://eu.paragonfaucets.com/products/5-years-warranty): Extended 5-years warranty for all our products. When purchased, it works for all products in the order.
-  Updated: 2026-11-28T17:48:06Z
+  Updated: 2026-12-02T09:17:41Z
   Vendor: Paragon Faucets
   Product Type: Warranty
   Availability: Available
@@ -825,7 +825,7 @@ Key specifications:
   Price: €3.99 EUR
 - [Countertop Glass Rinser For Home / Cafe / Bar / Restaurant - Copper + ABS](https://eu.paragonfaucets.com/products/countertop-glass-rinser-for-home-cafe-bar-restaurant): Material: Copper + ABS
 Specification: Tee + hose + glass washer
-  Updated: 2026-11-15T13:30:46Z
+  Updated: 2026-12-03T00:02:22Z
   Vendor: Paragon Faucets
   Product Type: Accessory
   Availability: Available
@@ -839,7 +839,7 @@ Specification: Tee + hose + glass washer
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/pixelcut-export_92c73514-392e-4e38-bfec-b4a727b58942.png?v=1776536381
     Price: €49.90 EUR
 - [Kitchen Sink Soap Dispenser Pump, Deck Mounted](https://eu.paragonfaucets.com/products/kitchen-sink-soap-dispenser-pump-deck-mounted): Surface finishing: BrushedSize of holes: 26-40mmMaterial: ABS, Stainless Steel
-  Updated: 2026-11-26T17:45:36Z
+  Updated: 2026-12-05T19:07:25Z
   Vendor: Paragon Faucets
   Product Type: Accessory
   Availability: Available
@@ -892,7 +892,7 @@ Style of Handle: Lever
 Cartridge: Ceramic Disk Cartridge
 Maximum Flow Rate (GPM): 1.2 GPM
 Warranty: 2 Years
-  Updated: 2026-11-27T07:34:31Z
+  Updated: 2026-12-02T14:23:55Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Brass Bathroom Faucets > Waterfall Bathroom Sink Faucet
   Availability: Available
@@ -936,7 +936,7 @@ Style of Handle: Lever
 Cartridge: Ceramic Disk Cartridge
 Warranty: 2 Years
 Experience the perfect blend of style and functionality with the Odda Modern Waterfall Bathroom Sink Faucet. Ideal for any bathroom, this faucet offers modern aesthetics, high-quality construction, and easy installation.
-  Updated: 2026-11-27T15:46:05Z
+  Updated: 2026-12-03T13:00:48Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Brass Bathroom Faucets > Waterfall Bathroom Sink Faucet
   Availability: Available
@@ -962,7 +962,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/pixelcut-export_2_d4717efb-8cbe-4cff-a241-981e37a8ece5.jpg?v=1746888603
     Price: €159.90 EUR
 - [Bodo - Modern Waterfall Basin Bathroom Sink Faucet Single Handle Single Hole](https://eu.paragonfaucets.com/products/bodo-modern-waterfall-basin-bathroom-sink-faucet-single-handle-single-hole): Upgrade your bathroom with the Bodo Waterfall Bathroom Sink Faucet. This deck-mounted, single-hole bathroom faucet features a sleek, modern design and solid brass construction for durability. Enjoy easy installation and smooth water flow, making it a perfect blend of style and functionality for any bathroom.
-  Updated: 2026-11-29T22:15:29Z
+  Updated: 2026-12-05T13:00:57Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Brass Bathroom Faucets > Waterfall Bathroom Sink Faucet
   Availability: Available
@@ -992,7 +992,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/18.jpg?v=1746888611
     Price: €149.00 EUR
 - [Jorstad - Wall Mounted Kitchen Faucet Modern Foldable Cold Only Pot Filler](https://eu.paragonfaucets.com/products/jorstad-wall-mounted-foldable-kitchen-faucet): Introducing the Jorstad Modern Cold Only Pot Filler, a perfect blend of modern technology and exquisite design, thoughtfully created to transform your kitchen experience. This innovative pot filler is a symbol of our passion for merging sophistication with practicality, ensuring every use is both enjoyable and efficient.
-  Updated: 2026-11-26T05:40:01Z
+  Updated: 2026-12-05T14:48:57Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Wall Mounted Kitchen Faucets > Pot Fillers
   Availability: Available
@@ -1018,7 +1018,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/Jorstad_sophisticated_wall-mounted_kitchen_foldable_faucet.jpg?v=1746888610
     Price: €198.00 EUR
 - [Lovasen - Wall Mounted Double Handle Hot & Cold Rotatable Faucet for Bathroom Sink](https://eu.paragonfaucets.com/products/lovasen-wall-mounted-double-handle-bathroom-sink-faucet): Lovasen Wall-Mounted Double Handle Faucet, crafted from solid brass with a corrosion-resistant finish. Features dual cross handles for precise control, a 360-degree rotatable spout, and a splash-proof aerator. Ideal for space-saving bathroom installations.
-  Updated: 2026-10-31T20:31:10Z
+  Updated: 2026-12-01T22:33:09Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Bathroom Faucets > Wall-Mounted Bathroom Faucet
   Availability: Available
@@ -1048,7 +1048,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/Rose-Gold-Basin-Faucet-Wash-Faucet-Double-Handle-3-Holes-Wall-Mounted-Bathroom-Faucet-360-Rotate-Two-Handles-Hot-and-Cold-Upside-Down.jpg?v=1746888617
     Price: €189.90 EUR
 - [Tonsberg - Shower Head With Water Saving Filter](https://eu.paragonfaucets.com/products/shower-head-with-water-filter-tonsberg): Tonsberg High-Pressure Filtered Shower Head: Power Meets Purity Transform your bathroom into a rejuvenating sanctuary with the Tonsberg Filtered Shower Head. Engineered to solve the common problems of hard water and low pressure, this game-changing handheld sprayer utilizes a multi-stage filtration system to remove chlorine, heavy metals, and impurities. The result is "soft" water that is significantly gentler on your skin and hair, helping to reduce dryness and irritation from the very first use. Advanced Ionic Filtration and Mineral Infusion The Tonsberg features a transparent handle filled with natural bioactive mineral beads that act as an ionic filter. These beads work to balance the water's pH levels and infuse it with beneficial minerals while trapping sediment and toxins. This hidden technology ensures that every drop touching your skin is purified, providing a cleaner, more refreshing way to shower that traditional shower heads simply cannot match. Micro-Nozzle Technology for Maximum Water Pressure Experience a powerful, spa-like stream even in homes with low water pressure. The Tonsberg is designed with laser-cut micro-nozzle technology, which increases water flow speed and pressure by up to 200% while simultaneously reducing water consumption by up to 30%. This efficient design allows you to enjoy a high-intensity rinse while lowering your utility bills, making it a total upgrade to your daily hygiene routine. Key Specifications: Filtration: Multi-Stage Ionic Mineral Bead System Pressure Boost: Up to 200% Increase via Micro-Nozzle Design Water Saving: Up to 30% Reduction in Water Usage Material: Eco-Friendly ABS with Chrome/Clear Finish Installation: Universal G1/2” Thread (Fits all standard shower hoses) Modes: Targeted High-Pressure Spray Maintenance: Replaceable Mineral Beads for Continued Purity
-  Updated: 2026-11-29T13:01:47Z
+  Updated: 2026-12-05T13:00:57Z
   Vendor: Paragon Faucets
   Product Type: Plumbing Fixture Hardware & Parts > Shower Parts > Shower Heads
   Availability: Available
@@ -1090,7 +1090,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/pixelcut-export_18_edee05c5-eaa8-4db8-b7f7-fc9d1a3f5244.jpg?v=1746888637
     Price: €49.90 EUR
 - [Ristafallet Pro - Smart Workstation Kitchen Sink Waterfall Stainless Steel Dish Basin](https://eu.paragonfaucets.com/products/ristafallet-pro-smart-workstation-kitchen-sink-waterfall-stainless-steel-dish-basin): Introducing the Ristafallet Pro, the ultimate smart workstation sink that transforms your kitchen experience. This innovative all-in-one sink boasts a sleek pull-out faucet with 3 different modes to handle everyday tasks effortlessly, while the separate waterfall outlet brings an elegant touch to your washing routine. A digital display shows real-time water temperature and usage duration, adding convenience and control. With a dedicated tap for filtered water, you’ll always have fresh, clean drinking water at hand. Plus, the built-in glass rinser simplifies cleaning your drinkware. Combining modern style, functionality, and advanced features, the Ristafallet Pro is the ideal choice for upgrading your kitchen.
-  Updated: 2026-11-23T15:45:39Z
+  Updated: 2026-12-03T17:39:40Z
   Vendor: Paragon Faucets
   Product Type: Sinks > Kitchen Sinks > Smart Kitchen Workstation Sink
   Availability: Available
@@ -1112,7 +1112,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/photo_2025-09-17_20.56.12_059f36a5-3e25-454a-85aa-ac2b7dbcfd00.jpg?v=1776701646
     Price: €589.00 EUR
 - [Trier - Three-Way Kitchen Faucet with Filter Tap Reverse Osmosis Compatible and Pull-Down Spout](https://eu.paragonfaucets.com/products/trier-three-way-kitchen-faucet-with-filter-tap-reverse-osmosis-compatible-and-pull-down-spout): Trier Modern Pulldown Kitchen Faucet, crafted from solid brass or copper for durability. 360-degree spout offer convenience. Corrosion resistant finish. Separate waterway for filtered water compatible with Reverse Osmosis filter
-  Updated: 2026-11-03T21:12:45Z
+  Updated: 2026-12-03T15:55:20Z
   Vendor: Paragon Faucets
   Product Type: Faucets > Kitchen Faucets > Three Way Kitchen Faucets with Filter Tap > Three Way Kitchen Faucets with Filter Tap and Sprayer
   Availability: Available
@@ -1160,7 +1160,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/21_d6b2e6be-98eb-4196-b875-19a7d96e9b9d.png?v=1778167439
     Price: €198.90 EUR
 - [Middelburg - Three-Way Kitchen Faucet with Filter Tap Reverse Osmosis Compatible](https://eu.paragonfaucets.com/products/middelburg-three-way-kitchen-faucet-with-filter-tap-reverse-osmosis-compatible): Middelburg Modern Kitchen Faucet, crafted from solid brass or copper for durability. 90-degree spout offer convenience. Corrosion resistant finish. Separate waterway for filtered water compatible with Reverse Osmosis filter
-  Updated: 2026-11-28T17:48:05Z
+  Updated: 2026-12-06T10:25:05Z
   Vendor: Paragon Faucets EU
   Product Type: Faucets > Kitchen Faucets > Three Way Kitchen Faucets with Filter Tap
   Availability: Available
@@ -1202,7 +1202,7 @@ Experience the perfect blend of style and functionality with the Odda Modern Wat
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/19_a091486f-4763-44a1-b13a-8b4312ef674f.jpg?v=1778167481
     Price: €199.90 EUR
 - [Middelburg Pro - Three-Way Pull-Out Kitchen Faucet with Filter Tap Reverse Osmosis Compatible](https://eu.paragonfaucets.com/products/middelburg-pro-three-way-kitchen-faucet-with-filter-tap-reverse-osmosis-compatible): Middelburg Pro Modern Kitchen Faucet, crafted from solid brass or copper for durability. 90-degree spout offer convenience. Corrosion resistant finish. Separate waterway for filtered water compatible with Reverse Osmosis filter
-  Updated: 2026-11-29T16:20:52Z
+  Updated: 2026-12-02T09:17:35Z
   Vendor: Paragon Faucets EU
   Product Type: Faucets > Kitchen Faucets > Three Way Kitchen Faucets with Filter Tap > Three Way Kitchen Faucets with Filter Tap and Sprayer
   Availability: Available
@@ -1349,7 +1349,7 @@ Application: Ideal for bathrooms, hotels, and sports venues
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/gray_3b9a150b-56ab-4be0-9fd1-40600b3d9e63.jpg?v=1778167649
     Price: €249.90 EUR
 - [Moritz - Wall Mount Rain Shower Set](https://eu.paragonfaucets.com/products/moritz-wall-mount-rain-shower-set): Upgrade your bathroom with the Moritz Wall Mount Rain Shower Set - solid brass body, 8" rain head, swivel spout, and adjustable sliding bar.
-  Updated: 2026-10-31T20:31:16Z
+  Updated: 2026-11-30T14:44:03Z
   Vendor: Paragon Faucets EU
   Product Type: Faucets > Bathroom Faucets > Bathroom Shower Faucet Kit
   Availability: Available
@@ -1479,7 +1479,7 @@ Application: Ideal for bathrooms, hotels, and sports venues
   Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/Gemini_Generated_Image_xcj64xcj64xcj64x_9e365393-b486-4695-8ae7-6c474900f037.png?v=1778167989
   Price: €59.90 EUR
 - [Arvik - 3-Way Kitchen Sink Faucet with Dual Handles and Pure Water Filter Spout With Hot and Cold Water Mixer](https://eu.paragonfaucets.com/products/arvik-3-way-kitchen-sink-faucet-with-dual-handles-and-pure-water-filter-spout-with-hot-and-cold-water-mixer): The Arvik 3-Way Faucet blends vintage brass style with utility, featuring dual handles for hot, cold, and filtered water in one sleek, space-saving kitchen design.
-  Updated: 2026-11-17T13:03:58Z
+  Updated: 2026-11-30T18:15:21Z
   Vendor: Paragon Faucets EU
   Product Type: Faucets > Kitchen Faucets > Three Way Kitchen Faucets with Filter Tap
   Availability: Available
@@ -1557,7 +1557,7 @@ Application: Ideal for bathrooms, hotels, and sports venues
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/Modern_kitchen_sink_with_running_water_and_dishes_inside_on_a_light-colored_countertop..jpg?v=1778168214
     Price: €989.90 EUR
 - [Shipping Protection](https://eu.paragonfaucets.com/products/shipping-protection): Shipping Protection
-  Updated: 2026-11-27T20:11:56Z
+  Updated: 2026-12-02T14:23:54Z
   Vendor: Paragon Faucets EU
   Product Type: 
   Availability: Available
@@ -1707,7 +1707,7 @@ Application: Ideal for bathrooms, hotels, and sports venues
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/Bidet6.png?v=1778168583
     Price: €59.90 EUR
 - [Glomma  - Stainless Steel Bidet Spray Gun Set – Handheld Toilet Hygienic Shower with Double Outlet Angle Valve](https://eu.paragonfaucets.com/products/glomma-stainless-steel-bidet-spray-gun-set-handheld-toilet-hygienic-shower-with-double-outlet-angle-valve): Stainless Steel Bidet Spray Gun Set This Glomma Stainless Steel Handheld Bidet Sprayer Gun Set, designed for durability, convenience, and multi-purpose cleaning. The set includes a double control angle valve and spray gun, providing flexible water control and reliable performance for everyday bathroom use. Made from high-quality stainless steel metal, the angle valve and spray gun are resistant to rust, breakage, and water leakage. The pressure lever control allows you to easily adjust the water pressure depending on your needs, making it ideal for personal hygiene, cleaning tasks, and other household uses. The double outlet angle valve design allows two water outlets to operate simultaneously without affecting water flow. With a universal G1/2 threaded interface, this bidet sprayer easily connects to most standard bathroom hoses and plumbing systems. Its wall-mounted installation makes setup simple while keeping the bathroom neat and organized. Perfect for personal hygiene, toilet cleaning, baby diaper rinsing, pet bathing, flower watering, washing machine connection, and floor cleaning, this versatile spray kit is a practical addition to any modern bathroom. Key Features Durable Stainless Steel Construction – Rust-resistant and leak-proof design Adjustable Water Pressure – Easy pressure control using the spray lever Double Outlet Angle Valve – Two water outlets can be used at the same time Universal G1/2 Connection – Compatible with standard bathroom hoses Easy Wall-Mounted Installation – Quick and convenient setup Multipurpose Use – Ideal for hygiene, cleaning, baby care, pet washing, and more Specifications Angle Valve Material: Stainless Steel MetalSpray Gun Material: Stainless Steel MetalHose Material: ABSThread Interface: G1/2 Universal ConnectionInstallation Type: Wall MountedFaucet Opening: Single Hole .video-container { display: flex; gap: 10px; } .video-container video { width: 50%; height: auto; margin: 0 !important; } @media (max-width: 768px) { .video-container { flex-direction: column; } .video-container video { width: 100%; } }
-  Updated: 2026-11-19T18:09:57Z
+  Updated: 2026-12-03T13:00:48Z
   Vendor: Paragon Faucets EU
   Product Type: Faucets > Bathroom Faucets > Wall-Mounted Bathroom Faucet
   Availability: Available
@@ -1739,7 +1739,7 @@ Application: Ideal for bathrooms, hotels, and sports venues
     Image: https://cdn.shopify.com/s/files/1/0950/7232/1885/files/InclusionBidetGunSpray_14.png?v=1778168632
     Price: €199.90 EUR
 - [Vanern - Wall Mounted Dual Hole Kitchen Faucet Lead Free Hot Cold Water Mixer Tap Stream Spray Bubbler 360 Rotation Flexible Pipe Control](https://eu.paragonfaucets.com/products/vanern-wall-mounted-dual-hole-kitchen-faucet-lead-free-hot-cold-water-mixer-tap-stream-spray-bubbler-360-rotation-flexible-pipe-control): Wall Mount Kitchen Sink Faucet with Flexible Spout This Vanern wall-mounted kitchen faucet designed for convenience, durability, and smooth water control. It features a 360° rotatable flexible spout and dual water modes (stream and spray) to make washing dishes, fruits, and vegetables easier. The faucet is made from high-quality stainless steel with a polished chrome finish, ensuring long-lasting performance and resistance to rust and corrosion. The ceramic valve core provides precise control of hot and cold water while preventing leaks and ensuring durability for daily kitchen use. Key Features Hot & Cold Water Mixer – Easily adjust water temperature with the single handle. 360° Rotatable Flexible Spout – Allows full sink coverage for convenient cleaning. Stream & Spray Bubbler Mode – Switch between gentle stream or powerful spray for washing. Wall Mounted Design – Saves counter space and provides a clean modern look. Lead-Free Material – Safe and reliable for household use. Durable Ceramic Valve – Ensures smooth operation and long service life. Polished Chrome Finish – Rust-resistant and easy to clean. Specifications Type: Kitchen Faucet Style: Contemporary Installation Type: Wall Mounted Number of Installation Holes: 2 Holes Handle Type: Single Handle Valve Type: Ceramic Plate Spool Valve Core Material: Ceramic Surface Finish: Polished Chrome Material: Stainless Steel / Brass Components Spout Type: Flexible Rotatable: Yes (360° Rotation) Water Mode: Stream / Spray Bubbler Cold & Hot Water: Yes .video-container { display: flex; gap: 10px; } .video-container video { width: 50%; height: auto; margin: 0 !important; } @media (max-width: 768px) { .video-container { flex-direction: column; } .video-container video { width: 100%; } }
-  Updated: 2026-11-23T16:00:25Z
+  Updated: 2026-11-30T11:04:52Z
   Vendor: Paragon Faucets EU
   Product Type: Faucets > Kitchen Faucets > Wall Mounted Kitchen Faucets
   Availability: Available
@@ -1819,91 +1819,91 @@ Application: Ideal for bathrooms, hotels, and sports venues
 ## Collections
 
 - [Faucet Accessories](https://eu.paragonfaucets.com/collections/faucet-accessories)
-  Updated: 2026-11-25T12:24:42Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 18
 - [Products](https://eu.paragonfaucets.com/collections/products)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 56
 - [Bidet Faucets & Sprayers](https://eu.paragonfaucets.com/collections/bidet-faucets-sprayers)
   Updated: 2026-04-18T17:36:23Z
   Total Products: 0
 - [Simprosys Feed](https://eu.paragonfaucets.com/collections/simprosys-feed)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 79
 - [Faucets](https://eu.paragonfaucets.com/collections/faucets)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 60
 - [AVADA - Best Sellers](https://eu.paragonfaucets.com/collections/avada-best-sellers)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 114
 - [Modern Smart Digital Faucets](https://eu.paragonfaucets.com/collections/modern-smart-digital-faucets): Explore our diverse collection of modern kitchen and bathroom faucets. Featuring innovative designs with digital displays, versatile spray modes, and durable construction. Ideal for enhancing your space with practical style and efficiency.
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-02T12:22:21Z
   Total Products: 11
 - [Multifeeds - Bing Feed](https://eu.paragonfaucets.com/collections/multifeeds)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 78
 - [Kitchen Sinks](https://eu.paragonfaucets.com/collections/kitchen-sinks): Upgrade your kitchen with our smart sinks, combining sleek design and modern functionality. These innovative sinks feature multiple faucet modes, built-in waterfalls, and integrated accessories, making meal prep and cleanup a breeze. Crafted from durable stainless steel for lasting quality.
   Updated: 2026-11-19T12:23:10Z
   Total Products: 2
 - [Shower Sets](https://eu.paragonfaucets.com/collections/shower-sets)
-  Updated: 2026-11-28T12:33:06Z
+  Updated: 2026-12-05T12:21:26Z
   Total Products: 27
 - [Touch Kitchen Faucets](https://eu.paragonfaucets.com/collections/touch-kitchen-faucets)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 1
 - [Dish Racks](https://eu.paragonfaucets.com/collections/dish-racks)
   Updated: 2026-10-10T21:00:06Z
   Total Products: 4
 - [Towel Bars](https://eu.paragonfaucets.com/collections/towel-bars)
-  Updated: 2026-10-19T11:31:33Z
+  Updated: 2026-12-05T12:21:26Z
   Total Products: 3
 - [Heating Faucets](https://eu.paragonfaucets.com/collections/heating-faucets)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-02T12:22:21Z
   Total Products: 2
 - [Kitchen Faucets](https://eu.paragonfaucets.com/collections/kitchen-faucets): Our kitchen faucet collection features touch faucets, pull-down sprayer faucets, and single-handle & single-hole designs in finishes like black, gold & chrome.
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 13
 - [Bathroom Faucets](https://eu.paragonfaucets.com/collections/bathroom-faucets): Modern and stylish bathroom faucets include waterfall bathroom faucets, single, and dual-handle faucets in matte black, brushed gold, gold, chrome, white & more
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 12
 - [Commercial Style Pre-Rinse Kitchen Faucets with Sprayer](https://eu.paragonfaucets.com/collections/commercial-kitchen-faucets): Discover our collection of commercial-style pre-rinse kitchen faucets with sprayers, perfect for both home and professional use. These high-arc, flexible faucets offer powerful spray heads and durable construction, ensuring efficient dishwashing and cleaning. Upgrade your kitchen with a pre-rinse faucet with a sprayer!
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-04T12:34:00Z
   Total Products: 3
 - [3 Way Kitchen Faucets for Water Filters](https://eu.paragonfaucets.com/collections/3-way-kitchen-faucets-for-water-filters): Explore our collection of 3-way kitchen faucets compatible with RO water filters. Featuring a built-in drinking water tap, they are perfect for kitchens needing a faucet with filtered water dispenser. Enjoy the benefits of a three-way kitchen faucet with RO dispenser for pure water when connected to a filtering system.
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 4
 - [Waterfall Faucets](https://eu.paragonfaucets.com/collections/waterfall-faucets): Waterfall faucets for bathrooms with sleek spout designs creating cascading water flow. Features single handle waterfall bathroom faucets in popular finishes including chrome, brushed nickel, and matte black. Waterfall sink faucets available for standard bathroom sinks, vessel sinks, and wall mount installations with durable brass construction and ceramic disc valves.
-  Updated: 2026-11-28T12:33:06Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 6
 - [Paragon Flagships](https://eu.paragonfaucets.com/collections/paragon-flagships): Our bestselling waterfall bathroom faucet features a wide spout design creating a natural cascading stream. Constructed from solid brass with a ceramic cartridge ensuring smooth operation and drip-free performance. The sleek single-handle design offers precise temperature and flow control while complementing modern bathroom aesthetics.
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 8
 - [Flagships](https://eu.paragonfaucets.com/collections/flagships): Discover Paragon Faucets' Flagships collection, featuring our top-rated faucets known for their exceptional design and performance. Explore a range of innovative kitchen and bathroom faucets, crafted for durability and style. Upgrade your space with our premium faucets, engineered for reliability and aesthetic appeal.
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 6
 - [Commercial Style Pre-Rinse Kitchen Faucets with Sprayer](https://eu.paragonfaucets.com/collections/commercial-style-pre-rinse-kitchen-faucets): Discover our collection of commercial-style pre-rinse kitchen faucets with sprayers, perfect for both home and professional use. These high-arc, flexible faucets offer powerful spray heads and durable construction, ensuring efficient dishwashing and cleaning. Upgrade your kitchen with a pre-rinse faucet with a sprayer!
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-04T12:34:00Z
   Total Products: 5
 - [Waterfall Bathroom Faucets](https://eu.paragonfaucets.com/collections/waterfall-bathroom-faucets): Shop our collection of waterfall bathroom faucets. Featuring modern designs, sleek finishes, durable construction, and smooth water flow. Available in single hole faucets and three hole faucets, offering style, functionality, and easy installation. Upgrade with our high-quality waterfall bathroom sink faucets.
-  Updated: 2026-11-28T12:33:06Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 15
 - [Knife Sharpeners](https://eu.paragonfaucets.com/collections/knife-sharpeners)
   Updated: 2026-04-22T08:08:51Z
   Total Products: 0
 - [No upsell](https://eu.paragonfaucets.com/collections/no-upsell)
-  Updated: 2026-11-28T12:33:06Z
+  Updated: 2026-12-03T12:30:56Z
   Total Products: 1
 - [Frying Pans](https://eu.paragonfaucets.com/collections/frying-pans)
   Updated: 2026-10-05T22:29:08Z
   Total Products: 3
 - [Creator Collection](https://eu.paragonfaucets.com/collections/creator-collection)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 6
 - [Faucets + Sinks + Shower Sets + Towel Bars](https://eu.paragonfaucets.com/collections/faucets-sinks-shower-sets-towel-bars)
-  Updated: 2026-11-29T12:27:43Z
+  Updated: 2026-12-06T12:19:53Z
   Total Products: 96
 - [Arnie](https://eu.paragonfaucets.com/collections/arnie)
-  Updated: 2026-11-27T12:33:33Z
+  Updated: 2026-12-05T12:21:26Z
   Total Products: 31
 
 ## Store Pages
