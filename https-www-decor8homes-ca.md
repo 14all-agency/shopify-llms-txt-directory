@@ -6,7 +6,7 @@
 - Timezone: America/Toronto
 - Created At: 2025-08-10T20:26:08Z
 - Contact Email: decor8homesinc@gmail.com
-- Updated At: 2026-11-30T00:46:50.500Z
+- Updated At: 2026-12-07T00:48:09.683Z
 
 ## Products
 
@@ -552,6 +552,12 @@
 - [All Products](https://www.decor8homes.ca/collections/all-products-chatgpt-ai-product-description)
   Updated: 2026-11-17T12:24:17Z
   Total Products: 117
+- [[Shipping] Facebook Shipping](https://www.decor8homes.ca/collections/shipping-205331726563)
+  Updated: 2026-12-03T10:46:56Z
+  Total Products: 56
+- [[Shipping] General profile](https://www.decor8homes.ca/collections/shipping-115150913763)
+  Updated: 2026-12-03T10:46:56Z
+  Total Products: 6
 
 ## Blogs
 
@@ -573,7 +579,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.decor8homes.ca/policies/privacy-policy)
-  Updated: 2026-10-30T17:47:18Z
+  Updated: 2026-12-03T10:43:23Z
 - [Shipping Policy](https://www.decor8homes.ca/policies/shipping-policy)
   Updated: 2025-09-09T12:07:56Z
 - [Refund Policy](https://www.decor8homes.ca/policies/refund-policy)
