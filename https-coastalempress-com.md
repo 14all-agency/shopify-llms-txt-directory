@@ -20,7 +20,7 @@ Coastal Empress is a popular shopping destination for tourists visiting Long Bea
 - Contact Email: ce.boutiquelb@gmail.com
 - Contact Phone: 888-336-7396
 - Address: 2401 Pacific Ave N. Ste. A Long Beach, WA 98631
-- Updated At: 2026-11-30T00:33:34.715Z
+- Updated At: 2026-12-07T00:36:20.527Z
 
 Coastal Empress is a boutique gift shop located in Long Beach, WA on the Long Beach Peninsula. We specialize in unique gifts, seasonal home decor, self-care products, artisan teas, books, jewelry, bridal gifts, candles, bath and body products, gourmet treats, and thoughtfully curated collections. We feature products from women owned businesses, small makers and artisans across the United States. Visitors can discover new arrivals weekly, seasonal greenhouse displays and gifts for every occasion. Coastal Empress is a popular shopping destination for tourists visiting Long Beach, WA and the Washington Coast. 
 
@@ -37,7 +37,7 @@ Coastal Empress is a boutique gift shop located in Long Beach, WA on the Long Be
 ## Store Pages
 
 - [Contact Us](https://coastalempress.com/pages/contact)
-- [About Us](https://coastalempress.com/pages/about-us): Hi there, it's nice to meet you! My name is Virginia, the heart behind Coastal Empress and with me here is my hubby, Andrew. Opening this boutique ...
+- [About Us](https://coastalempress.com/pages/about-us): Hi there, it's nice to meet you! My name is Virginia, the heart behind Coastal Empress. Opening this boutique has been a dream come true- a place w...
 - [Privacy Policy](https://coastalempress.com/pages/privacy-policy): Last updated: March 2024 This Privacy Policy describes how Coastal Empress (the "Site", "we", "us", or "our") collects, uses, and discloses your pe...
 - [Your Privacy Choices](https://coastalempress.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
 - [Long Beach, WA Gift Shop](https://coastalempress.com/pages/long-beach-wa-boutique): Where Gifting Feels Special At Coastal Empress, we are proud to support women owned businesses. Every item in our boutique is handmade in the USA b...
