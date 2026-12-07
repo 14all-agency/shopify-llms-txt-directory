@@ -10,7 +10,7 @@
 - Contact Email: shop@iqjersey.com
 - Contact Phone: +44 1534 769320
 - Address: iQ Music and Computer Solutions Ltd, 54-60 King Street, Saint Helier, JE4 8NB, Jersey
-- Updated At: 2026-11-30T00:53:22.586Z
+- Updated At: 2026-12-07T00:59:31.188Z
 
 ## What We 
 
@@ -35,14 +35,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
 ## Products
 
 - [USB-C VGA Multiport Adapter](https://iqjersey.com/products/usb-c-vga-multiport-adapter)
-  Updated: 2026-03-12T19:04:38Z
+  Updated: 2026-12-03T23:28:41Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/36C2650B-3426-4B79-8E2D-058A28788D28_fceba2f0-44cc-476f-8919-292fd92e8d80.png?v=1742552264
   Price: £60.50 GBP
 - [Apple Smart Keyboard Folio for iPad Pro 11-inch (1st-4th GEN) and iPad Air (5th, 4th, 11-inch M2) - Black](https://iqjersey.com/products/apple-smart-keyboard-folio-for-ipad-pro-11-inch-1st-4th-gen-and-ipad-air-5th-4th-11-inch-m2-black)
-  Updated: 2026-06-30T09:53:34Z
+  Updated: 2026-12-06T13:25:47Z
   Vendor: Apple
   Product Type: Smart Keyboard Folio
   Availability: Available
@@ -63,14 +63,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/E892122A-EBC6-49EA-A04E-A561836C.png?v=1742552219
   Price: £20.00 GBP
 - [Belkin Boost Charge Braided USB-C to USB-C Cable - 1m - White](https://iqjersey.com/products/belkin-boost-charge-braided-usb-c-to-usb-c-cable-1m-white)
-  Updated: 2026-11-26T03:59:50Z
+  Updated: 2026-12-04T12:50:10Z
   Vendor: Belkin
   Product Type: Charging Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/4C0BD397-0FD6-41CE-8965-30ECF6FF.png?v=1742552218
   Price: £13.00 GBP
 - [USB-C 4-Port Mini Hub](https://iqjersey.com/products/usb-c-4-port-mini-hub)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-12-02T19:00:17Z
   Vendor: Belkin
   Product Type: Passthrough Hub
   Availability: Available
@@ -119,14 +119,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526618.png?v=1742551970
   Price: £43.00 GBP
 - [iPhone 16 Clear Case with MagSafe](https://iqjersey.com/products/iphone-16-clear-case-with-magsafe-ma6a4zm-a): Thin, light and easy to grip — this Apple-designed case shows off the brilliant coloured finish of iPhone 16 while providing extra protection. Crafted with a blend of optically clear polycarbonate and flexible materials, the case fits over the buttons for easy use. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. On the surface, a scratch-resistant coating has been applied to both the interior and exterior. And all materials and coatings are optimised to prevent yellowing over time. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-11-25T14:54:11Z
+  Updated: 2026-12-03T19:03:07Z
   Vendor: Apple
   Product Type: Silicone Case with MagSafe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-14666089.png?v=1742551966
   Price: £43.50 GBP
 - [iPhone 16 Silicone Case with MagSafe - Denim](https://iqjersey.com/products/iphone-16-silicone-case-with-magsafe-myy23zm-a): Designed by Apple to complement iPhone 16, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-10-05T09:56:26Z
+  Updated: 2026-12-02T14:24:37Z
   Vendor: Apple
   Product Type: Silicone Case with MagSafe
   Availability: Available
@@ -154,7 +154,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526573.png?v=1742551911
   Price: £43.00 GBP
 - [iPhone 16 128GB Black](https://iqjersey.com/products/iphone-16-mye73qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-11-29T19:11:15Z
+  Updated: 2026-12-02T14:24:37Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -182,7 +182,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526561.png?v=1742551768
   Price: £43.00 GBP
 - [iPhone 16 128GB Ultramarine](https://iqjersey.com/products/iphone-16-myec3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-11-24T14:13:12Z
+  Updated: 2026-12-01T19:03:06Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -245,7 +245,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-14666263.png?v=1742551442
   Price: £43.50 GBP
 - [iPhone 16 128GB Pink](https://iqjersey.com/products/iphone-16-myea3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-11-14T15:16:46Z
+  Updated: 2026-12-02T19:02:11Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -266,7 +266,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526873.png?v=1742551379
   Price: £43.00 GBP
 - [iPhone 16 128GB Teal](https://iqjersey.com/products/iphone-16-myed3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-11-29T19:37:17Z
+  Updated: 2026-12-02T19:02:17Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -343,14 +343,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10526670.png?v=1742551091
   Price: £43.00 GBP
 - [EarPods (USB-C)](https://iqjersey.com/products/earpods-usb-c-myqy3zm-a): Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.
-  Updated: 2026-11-28T19:02:06Z
+  Updated: 2026-12-02T21:14:34Z
   Vendor: Apple
   Product Type: Audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-10758699.png?v=1742551080
   Price: £17.00 GBP
 - [45mm Midnight Sky Nike Sport Band - S/M](https://iqjersey.com/products/2023-apple-watch-nike-sport-band-muv33zm-a): Made with compression-moulded perforations for breathability, the Nike Sport Band is durable and strong, yet surprisingly soft. It features colourful flakes that create a randomised pattern, making each strap completely unique. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. A new aluminium pin-and-tuck closure gives the pin a fresh matt finish. This strap contains at least 32% recycled fluoroelastomer, with each flake containing at least 66% recycled fluoroelastomer.
-  Updated: 2026-02-17T19:37:27Z
+  Updated: 2026-12-03T23:28:43Z
   Vendor: Apple
   Product Type: Apple Watch Band
   Availability: Available
@@ -392,7 +392,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16740428.jpg?v=1742551036
   Price: £2,187.00 GBP
 - [iPad Wi-Fi 256GB - Pink (A16)](https://iqjersey.com/products/2025-ipad-a16-md4p4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-26T13:21:41Z
+  Updated: 2026-12-01T08:36:31Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -434,14 +434,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16714693_m_jpg_1.jpg?v=1742551001
   Price: £43.00 GBP
 - [iPad Wi-Fi 128GB - Silver (A16)](https://iqjersey.com/products/2025-ipad-a16-md3y4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-29T19:37:19Z
+  Updated: 2026-12-05T19:02:57Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744992.jpg?v=1742550991
   Price: £376.00 GBP
 - [iPad Wi-Fi 256GB - Silver (A16)](https://iqjersey.com/products/2025-ipad-a16-md4g4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-26T12:15:47Z
+  Updated: 2026-12-03T15:58:28Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -469,7 +469,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16714679_m_jpg_1.jpg?v=1742550962
   Price: £43.00 GBP
 - [iPad Wi-Fi + Cellular 128GB - Silver (A16)](https://iqjersey.com/products/2025-ipad-a16-md7f4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-20T14:14:47Z
+  Updated: 2026-12-06T13:36:47Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -483,14 +483,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744909_e6c203ee-4288-490c-807a-e71143747b89.jpg?v=1742550953
   Price: £507.00 GBP
 - [iPad Wi-Fi 512GB - Silver (A16)](https://iqjersey.com/products/2025-ipad-a16-md4q4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-27T09:36:52Z
+  Updated: 2026-12-04T15:51:35Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744992_08598030-e9a4-4717-a21d-7f1f11233cc7.jpg?v=1742550950
   Price: £638.00 GBP
 - [iPad Wi-Fi 128GB - Pink (A16)](https://iqjersey.com/products/2025-ipad-a16-md4e4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-28T15:43:06Z
+  Updated: 2026-12-01T08:36:25Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -511,7 +511,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744917.jpg?v=1742550947
   Price: £770.00 GBP
 - [iPad Wi-Fi 256GB - Blue (A16)](https://iqjersey.com/products/2025-ipad-a16-md4h4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-26T15:01:00Z
+  Updated: 2026-12-01T19:04:32Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -532,7 +532,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744917_bb3c173b-bb2b-4351-a61f-bf2794e0571c.jpg?v=1742550931
   Price: £595.00 GBP
 - [iPad Wi-Fi 128GB - Yellow (A16)](https://iqjersey.com/products/2025-ipad-a16-md4d4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-24T19:04:25Z
+  Updated: 2026-12-01T08:36:22Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -553,7 +553,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744909_7d4ab23a-4716-4405-a8f4-6723460bfa57.jpg?v=1742550925
   Price: £770.00 GBP
 - [iPad Wi-Fi 512GB - Yellow (A16)](https://iqjersey.com/products/2025-ipad-a16-md5a4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-27T09:37:21Z
+  Updated: 2026-12-01T08:36:46Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -567,7 +567,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744917_22212ad5-6dc1-45b9-953a-dffaa49c1a4a.jpg?v=1742550920
   Price: £507.00 GBP
 - [iPad Wi-Fi 128GB - Blue (A16)](https://iqjersey.com/products/2025-ipad-a16-md4a4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-27T19:03:42Z
+  Updated: 2026-12-03T19:03:56Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -588,14 +588,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744926_c631b3b7-bf0b-4d2e-877b-0104e3d73848.jpg?v=1742550912
   Price: £595.00 GBP
 - [iPad Wi-Fi 256GB - Yellow (A16)](https://iqjersey.com/products/2025-ipad-a16-md4j4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-23T11:58:20Z
+  Updated: 2026-12-04T19:18:47Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16745000_8227ce5d-2391-4153-ae84-dfcb33c7b3b1.jpg?v=1742550900
   Price: £463.00 GBP
 - [42mm Aquamarine Sport Band - M/L](https://iqjersey.com/products/2025-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-mdt44zm-a): Made from a custom high-performance fluoroelastomer, the Sport Band is durable and strong, yet surprisingly soft. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. An innovative pin-and-tuck closure ensures a clean fit.
-  Updated: 2026-10-27T14:37:56Z
+  Updated: 2026-12-03T23:28:44Z
   Vendor: Apple
   Product Type: Apple Watch Band
   Availability: Available
@@ -609,14 +609,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/IMG-16744934_cf6775c5-8701-4be3-921f-78c64710652e.jpg?v=1742550882
   Price: £770.00 GBP
 - [Magic Keyboard for iPad Air](https://iqjersey.com/products/magic-keyboard-for-ipad-air)
-  Updated: 2026-11-23T19:04:25Z
+  Updated: 2026-12-01T12:16:06Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/637326FF-4683-4BC9-A1F0-DD3EF99454BA.jpg?v=1743592785
   Price: £236.00 GBP
 - [Smart Folio for iPad (A16)](https://iqjersey.com/products/smart-folio-for-ipad-a16)
-  Updated: 2026-11-23T12:02:46Z
+  Updated: 2026-12-02T11:20:55Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
@@ -630,21 +630,21 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/B63903A2-4FDD-4A17-8342-4E52F8EF9D4D.jpg?v=1743592796
   Price: £4,025.00 GBP
 - [Apple Pencil (2nd Generation)](https://iqjersey.com/products/apple-pencil-2nd-generation)
-  Updated: 2026-11-26T12:12:56Z
+  Updated: 2026-12-02T19:03:02Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/3FF065DE-98D5-448D-9288-6B966AFAC343.png?v=1743582114
   Price: £114.00 GBP
 - [Apple Pencil (1st Generation)](https://iqjersey.com/products/apple-pencil-1st-generation)
-  Updated: 2026-11-27T19:03:17Z
+  Updated: 2026-12-01T08:43:46Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MK0C2.jpg?v=1745843987
   Price: £87.00 GBP
 - [Magic Keyboard with Numeric Keypad](https://iqjersey.com/products/magic-keyboard-with-numeric-keypad)
-  Updated: 2026-08-04T11:14:39Z
+  Updated: 2026-12-01T19:04:07Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -658,28 +658,28 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK53.jpg?v=1745843949
   Price: £70.00 GBP
 - [Smart Folio for iPad Air](https://iqjersey.com/products/smart-folio-for-ipad-air)
-  Updated: 2026-11-20T13:05:07Z
+  Updated: 2026-12-06T13:25:57Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK53.jpg?v=1745843949
   Price: £70.00 GBP
 - [Magic Keyboard for iPad Pro](https://iqjersey.com/products/magic-keyboard-for-ipad-pro)
-  Updated: 2026-11-26T12:27:46Z
+  Updated: 2026-12-05T19:02:07Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/A6EE7C71-936B-4B8E-AF4E-9BD98E7D4C32.jpg?v=1743592831
   Price: £263.00 GBP
 - [Apple Pencil Pro](https://iqjersey.com/products/apple-pencil-pro)
-  Updated: 2026-11-28T19:01:57Z
+  Updated: 2026-12-03T19:02:27Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/A9D768CB-B954-4A3D-AF62-429EBC4988D2.jpg?v=1743592835
   Price: £114.00 GBP
 - [Beats Solo Buds - True Wireless Earbuds](https://iqjersey.com/products/beats-solo-buds-true-wireless-earbuds): More than a little powerful. Featuring the tiniest case we’ve ever made, these mighty small earbuds are packed with incredibly big sound. Fully custom acoustic architecture Ergonomically angled acoustic nozzles for a natural fit Extended earbud battery life with up to 18 hours of playback¹ Compatible with both iOS and Android, including one-touch pairing² Designed for music first. The cleanly balanced tuning gives you the full range and emotion of all your favorite music with richly detailed clarity and power with accurate bass reproduction. Custom dual-layer drivers. Each earbud is powered by dual-layer transducers designed to minimize micro-distortions across the frequency curve, and purposefully positioned parallel with each acoustic nozzle to deliver sound directly to your ears. Laser-cut venting. Staying true to our music-first approach, the earbuds’ laser-cut vents were engineered to improve bass performance – and they also gently reduce air pressure for added comfort. Four eartip sizes. To optimize comfort and passive noise isolation for diverse ear types and shapes, Beats Solo Buds come with four eartip sizes — large, medium, small and extra-small. Battery all day. These tiny buds have all-day battery life with up to 18 hours of playback.¹ For extra power on the go, they can charge directly from your phone,³ tablet or laptop. And with Fast Fuel, a 5-minute charge gives up to 1 hour of playback.⁴ iOS and Android friendly. Beats Solo Buds are ready to pair with your Apple or Android device right out of the box. This native compatibility means seamless one-touch pairing, automatic pre-pairing across your devices, plus Find My or Find My Device, for everybody.² Crystal-clear calls Each earbud is equipped with a custom-designed microphone powered by an advanced noise-learning algorithm to help deliver exceptional call quality. Enjoy extended range with fewer dropouts thanks to industry-leading Class 1 Bluetooth®.
-  Updated: 2026-10-09T13:51:21Z
+  Updated: 2026-12-03T23:28:48Z
   Vendor: Beats
   Product Type: Beats Solo Buds
   Availability: Available
@@ -693,21 +693,21 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/8222F322-B365-4CF9-8928-55CE996E159D.jpg?v=1743592955
   Price: £11.00 GBP
 - [Satechi USB-C to USB-C 100w Charging Cable](https://iqjersey.com/products/satechi-usb-c-to-usb-c-100w-charging-cable)
-  Updated: 2026-02-17T19:08:07Z
+  Updated: 2026-12-02T19:07:32Z
   Vendor: Satechi
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/91F4098B-78FB-4289-839A-9C6633E51E59.jpg?v=1743592959
   Price: £20.00 GBP
 - [Belkin USB-C to USB A Adapter (USB 3.0)](https://iqjersey.com/products/belkin-usb-c-to-usb-a-adapter-usb-3-0-1)
-  Updated: 2026-11-24T19:00:12Z
+  Updated: 2026-11-30T19:00:13Z
   Vendor: Belkin
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/E832A193-AA2B-490E-9169-68CE2E4EE075.jpg?v=1743593191
   Price: £14.50 GBP
 - [Apple USB-C to USB Adapter](https://iqjersey.com/products/apple-usb-c-to-usb-adapter)
-  Updated: 2026-11-16T11:25:02Z
+  Updated: 2026-12-04T19:02:07Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -721,14 +721,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/21955423-20B8-4FCD-A122-0F3FC12ED2D7.jpg?v=1743593217
   Price: £16.00 GBP
 - [Satechi Type-C Aluminum USB Hub & Card Reader](https://iqjersey.com/products/satechi-type-c-aluminum-usb-hub-card-reader)
-  Updated: 2026-02-17T19:03:07Z
+  Updated: 2026-12-01T20:53:43Z
   Vendor: Satechi
   Product Type: Card Reader
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/0D4D9E32-3EB5-4824-B85D-5D4760B0D4B5.jpg?v=1743593265
   Price: £29.00 GBP
 - [Satechi USB-C to 4K HDMi Adapter](https://iqjersey.com/products/satechi-usb-c-to-4k-hdmi-adapter)
-  Updated: 2026-02-17T19:02:37Z
+  Updated: 2026-11-30T21:53:26Z
   Vendor: Satechi
   Product Type: Adapter
   Availability: Available
@@ -742,14 +742,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/satechi_aluminum_usbc_to_ethernet_adapter_-168202438.jpg?v=1748005604
   Price: £25.50 GBP
 - [Belkin Boost Charge Braided USB-C to USB-C Cable - 1m - Black](https://iqjersey.com/products/belkin-boost-charge-braided-usb-c-to-usb-c-cable-1m-black)
-  Updated: 2026-11-24T04:48:14Z
+  Updated: 2026-12-04T19:00:17Z
   Vendor: Belkin
   Product Type: Charging Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T121208.467.png?v=1745831542
   Price: £13.00 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 1m - Black](https://iqjersey.com/products/belkin-boost-charge-braided-lightning-cable-1m-black)
-  Updated: 2026-11-20T17:53:31Z
+  Updated: 2026-12-01T19:00:27Z
   Vendor: Belkin
   Product Type: Charging Cable
   Availability: Available
@@ -784,7 +784,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T121631.867.png?v=1745831805
   Price: £18.00 GBP
 - [BOOST CHARGE™ 60w USB-C PD Dual 30w Wall Charger, White](https://iqjersey.com/products/boost-charge-60w-usb-c-pd-dual-30w-wall-charger-white)
-  Updated: 2026-11-11T11:32:43Z
+  Updated: 2026-11-30T12:33:57Z
   Vendor: Belkin
   Product Type: Wall Charger
   Availability: Available
@@ -805,7 +805,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/th-3962578325.jpg?v=1745843496
   Price: £123.00 GBP
 - [Belkin UltraHD HDMI® Cable - 2m](https://iqjersey.com/products/belkin-ultrahd-hdmi-cable-2m)
-  Updated: 2026-11-20T17:53:36Z
+  Updated: 2026-12-02T19:07:59Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
@@ -819,7 +819,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download-2025-04-28T115611.191.png?v=1745830587
   Price: £36.00 GBP
 - [BELKIN 8k 2.1 HDMI to HDMI cable M/M 2m](https://iqjersey.com/products/belkin-8k-2-1-hdmi-to-hdmi-cable-m-m-2m)
-  Updated: 2026-11-20T17:53:36Z
+  Updated: 2026-12-02T19:07:59Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
@@ -868,7 +868,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T124604.646.png?v=1745833577
   Price: £13.50 GBP
 - [SOUNDFORM™ - Headphones with USB-C™ Connector, White](https://iqjersey.com/products/soundform-headphones-with-usb-c-connector-white)
-  Updated: 2026-11-21T19:01:02Z
+  Updated: 2026-12-01T19:01:48Z
   Vendor: Belkin
   Product Type: Headphones
   Availability: Available
@@ -882,14 +882,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/19de7eb782b1fac7_WCH010_Belkin_1_MPW253_4-PortUsbCGaNWallCharger108W_Front_Web.jpg?v=1745842508
   Price: £75.00 GBP
 - [Belkin 10K Power Bank with USB-C 15W & Dual USB-A (inc 15cm USB-A to C Cable) - Black](https://iqjersey.com/products/belkin-10k-power-bank-with-usb-c-15w-dual-usb-a-inc-15cm-usb-a-to-c-cable-black)
-  Updated: 2026-11-24T19:00:46Z
+  Updated: 2026-12-01T19:00:41Z
   Vendor: Belkin
   Product Type: Power Bank
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/10k-power-bank-w-usb-c-15w-svart-bpb011btbk_5-188116334.jpg?v=1745842481
   Price: £17.50 GBP
 - [Belkin Boost Charge Power Bank 20K - Black](https://iqjersey.com/products/belkin-boost-charge-power-bank-20k-black)
-  Updated: 2026-11-25T19:00:20Z
+  Updated: 2026-12-03T19:00:26Z
   Vendor: Belkin
   Product Type: Power Bank
   Availability: Available
@@ -938,28 +938,28 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/satechi_st_salkpm_slim_wireless_bluetooth_keypad_1698092-3920899702.jpg?v=1745841369
   Price: £33.50 GBP
 - [iPad 10th Gen (2022) Origami No1 Original - Black](https://iqjersey.com/products/ipad-10th-gen-2022-origami-no1-original-black)
-  Updated: 2026-11-25T19:00:27Z
+  Updated: 2026-12-01T10:15:07Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/1-1474ipad2022origamioriginalblackfrontangle.webp?v=1745841336
   Price: £40.00 GBP
 - [iPad 10th Gen (2022) Origami No1 Original - Navy](https://iqjersey.com/products/ipad-10th-gen-2022-origami-no1-original-navy)
-  Updated: 2026-11-19T11:57:33Z
+  Updated: 2026-12-01T19:00:58Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ipad-2022-origami-original-navy-front-cover-1002660525.jpg?v=1745841324
   Price: £40.00 GBP
 - [iPad 10th Gen (2022) Origami No3 Pencil Case - Black](https://iqjersey.com/products/ipad-10th-gen-2022-origami-no3-pencil-case-black)
-  Updated: 2026-11-19T11:57:47Z
+  Updated: 2026-12-01T10:15:37Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/PPTP060BLK032000x2000_1445x-2445814084.jpg?v=1745841312
   Price: £44.00 GBP
 - [iPad 10th Gen (2022) Origami No3 Pencil Case - Dark Blue](https://iqjersey.com/products/ipad-10th-gen-2022-origami-no3-pencil-case-dark-blue)
-  Updated: 2026-11-26T19:00:31Z
+  Updated: 2026-12-01T10:15:51Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -1008,14 +1008,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/8051d91e-8dd4-4578-b4ed-3ca5dc022df3-180079063.jpg?v=1745840992
   Price: £45.00 GBP
 - [iPad 10th Gen (2022) Origami No1 Original Case - Light Blue](https://iqjersey.com/products/ipad-10th-gen-2022-origami-no1-original-case-light-blue)
-  Updated: 2026-11-19T11:57:56Z
+  Updated: 2026-12-01T10:16:05Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/bade7a1e97d86eae8210e77457335fcb4188b5db_643717-2804632471.jpg?v=1745840806
   Price: £39.50 GBP
 - [iPad Air 11 (2024) 10.9 (2022/2020)  Origami No1 Original Case - Black](https://iqjersey.com/products/ipad-air-11-2024-10-9-2022-2020-origami-no1-original-case-black)
-  Updated: 2026-11-17T14:17:17Z
+  Updated: 2026-12-05T19:02:27Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -1036,14 +1036,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/5060520955568_vooraanzicht_x_1_8929-3981948248.jpg?v=1745840697
   Price: £39.50 GBP
 - [iPad Pro 11 (2024) Origami No1 Original Case - Black](https://iqjersey.com/products/ipad-pro-11-2024-origami-no1-original-case-black)
-  Updated: 2026-10-12T14:20:29Z
+  Updated: 2026-12-05T19:02:37Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ipad-pro-13-2024-origami-black-front-cover-4231440603.jpg?v=1745840312
   Price: £39.50 GBP
 - [iPad Air 11 (2024) iPad Air 10.9 (2022/2020) Origami No3 Pencil Case - Light Blue](https://iqjersey.com/products/ipad-air-11-2024-ipad-air-10-9-2022-2020-origami-no3-pencil-case-light-blue)
-  Updated: 2026-11-19T11:58:01Z
+  Updated: 2026-12-01T10:16:17Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -1071,28 +1071,28 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/7e5eacf035e844e9e8e6f322979cd1586d44db11_633614-431196723.jpg?v=1745840688
   Price: £39.50 GBP
 - [iPad Air 13 (2024) Origami No1 Original Case - Black](https://iqjersey.com/products/ipad-air-13-2024-origami-no1-original-case-black)
-  Updated: 2026-11-27T14:04:35Z
+  Updated: 2026-12-02T19:02:38Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ipad-pro-13-2024-origami-black-front-cover-4231440603.jpg?v=1745840312
   Price: £44.00 GBP
 - [iPad Air 13 (2024) Origami No1 Original Case - Dark Blue](https://iqjersey.com/products/ipad-air-13-2024-origami-no1-original-case-dark-blue)
-  Updated: 2026-11-19T11:58:05Z
+  Updated: 2026-12-01T10:16:38Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/813854_5CLargeImage_5C8-2865322279.jpg?v=1745840547
   Price: £44.00 GBP
 - [iPad Pro 13 (2024) Origami No1 Original Case - Black](https://iqjersey.com/products/ipad-pro-13-2024-origami-no1-original-case-black)
-  Updated: 2026-11-18T15:22:36Z
+  Updated: 2026-11-30T21:53:36Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ipad-pro-13-2024-origami-black-front-cover-4231440603.jpg?v=1745840312
   Price: £44.00 GBP
 - [iPad Pro 13 (2024) Origami No3 Pencil Case - Black](https://iqjersey.com/products/ipad-pro-13-2024-origami-no3-pencil-case-black)
-  Updated: 2026-10-12T14:21:19Z
+  Updated: 2026-11-30T21:53:36Z
   Vendor: Pipetto
   Product Type: Smart Folio
   Availability: Available
@@ -1134,35 +1134,35 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/51_u1c0rB9L._AC_SL1500.jpg?v=1745837827
   Price: £23.00 GBP
 - [USB-C Multiport MX Adapter - Space Grey](https://iqjersey.com/products/usb-c-multiport-mx-adapter-space-grey)
-  Updated: 2026-09-16T14:45:25Z
+  Updated: 2026-12-02T19:04:57Z
   Vendor: Satechi
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/satechi_usbc_multiport_mx_adapter_space_grey_ac61467_64378.jpg?v=1745837216
   Price: £110.00 GBP
 - [USB-C Clamp Hub for 24" iMac - Silver](https://iqjersey.com/products/usb-c-clamp-hub-for-24-imac-silver)
-  Updated: 2026-04-25T18:02:55Z
+  Updated: 2026-12-01T20:53:52Z
   Vendor: Satechi
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/satechi_usbc_clamp_hub_for_24_imac_silver_ac61464_17959-843759251.jpg?v=1745836915
   Price: £52.50 GBP
 - [USB-C Slim Dock for 24” iMac - Silver](https://iqjersey.com/products/usb-c-slim-dock-for-24-imac-silver)
-  Updated: 2026-08-26T08:19:02Z
+  Updated: 2026-12-01T20:53:50Z
   Vendor: Satechi
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/0bb104f0-0aa6-48bf-8cf0-b39379f5a88c-3302017465.jpg?v=1745836847
   Price: £114.00 GBP
 - [145W USB-C 4-port GaN Travel Charger  - Space Grey](https://iqjersey.com/products/145w-usb-c-4-port-gan-travel-charger-space-grey)
-  Updated: 2026-03-16T10:59:48Z
+  Updated: 2026-12-01T20:53:49Z
   Vendor: Satechi
   Product Type: Charger
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/7-in-1-usb-c-slim-multiport-adapter-with-ethernet-satechi-space-grey-149430-3892621884.jpg?v=1745836809
   Price: £114.00 GBP
 - [Satechi Type-C - Type A USB Adapter](https://iqjersey.com/products/satechi-type-c-type-a-usb-adapter)
-  Updated: 2026-09-16T14:45:05Z
+  Updated: 2026-12-02T19:05:22Z
   Vendor: Satechi
   Product Type: Adapter
   Availability: Available
@@ -1176,21 +1176,21 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK33.jpg?v=1745836704
   Price: £70.00 GBP
 - [Apple Magic Keyboard Folio for iPad (10th generation) - White](https://iqjersey.com/products/apple-magic-keyboard-folio-for-ipad-10th-generation-white)
-  Updated: 2026-11-27T09:36:46Z
+  Updated: 2026-12-03T19:00:37Z
   Vendor: Apple
   Product Type: Magic Keyboard Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-23T153429.452.png?v=1745411677
   Price: £218.00 GBP
 - [Smart Folio for iPad Pro 11-inch (M4) - Denim](https://iqjersey.com/products/smart-folio-for-ipad-pro-11-inch-m4-denim)
-  Updated: 2026-11-17T19:01:18Z
+  Updated: 2026-11-30T21:53:35Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK43.jpg?v=1745836723
   Price: £70.00 GBP
 - [Smart Folio for iPad Pro 13-inch (M4) - White](https://iqjersey.com/products/smart-folio-for-ipad-pro-13-inch-m4-white)
-  Updated: 2026-06-15T11:50:19Z
+  Updated: 2026-11-30T21:53:37Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
@@ -1204,140 +1204,140 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWK33.jpg?v=1745836704
   Price: £88.00 GBP
 - [Smart Folio for iPad Pro 13-inch (M4) - Denim](https://iqjersey.com/products/smart-folio-for-ipad-pro-13-inch-m4-denim)
-  Updated: 2026-11-23T12:04:31Z
+  Updated: 2026-12-02T11:27:06Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/51Rb1-X5X9L._AC_SL1500.jpg?v=1745836591
   Price: £88.00 GBP
 - [Smart Folio for iPad Air 11-inch (M2) - Light Violet](https://iqjersey.com/products/smart-folio-for-ipad-air-11-inch-m2-light-violet)
-  Updated: 2026-11-24T11:04:36Z
+  Updated: 2026-11-30T21:53:36Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/51gOMnkq29L._AC_SL1500.jpg?v=1745836573
   Price: £70.00 GBP
 - [Magic Keyboard for iPad Pro 11‑inch (M4) - British English - Black](https://iqjersey.com/products/magic-keyboard-for-ipad-pro-11-inch-m4-british-english-black)
-  Updated: 2026-11-26T12:27:10Z
+  Updated: 2026-11-30T21:53:33Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWR23B.jpg?v=1745836550
   Price: £263.00 GBP
 - [Magic Keyboard for iPad Pro 13‑inch (M4) - British English - White](https://iqjersey.com/products/magic-keyboard-for-ipad-pro-13-inch-m4-british-english-white)
-  Updated: 2026-11-16T15:04:35Z
+  Updated: 2026-12-01T12:03:16Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWR43B.jpg?v=1745836490
   Price: £306.00 GBP
 - [Magic Keyboard for iPad Pro 13‑inch (M4) - British English - Black](https://iqjersey.com/products/magic-keyboard-for-ipad-pro-13-inch-m4-british-english-black)
-  Updated: 2026-11-16T12:30:58Z
+  Updated: 2026-12-03T19:02:17Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MWR53B-3367210797.jpg?v=1745836471
   Price: £306.00 GBP
 - [Magic Keyboard for iPad Air 13-inch (M3) - British English - White](https://iqjersey.com/products/magic-keyboard-for-ipad-air-13-inch-m3-british-english-white)
-  Updated: 2026-11-21T11:22:56Z
+  Updated: 2026-11-30T21:53:33Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/71CXovYO92L._AC_SL1500.jpg?v=1745836395
   Price: £262.00 GBP
 - [Smart Folio for iPad (A16) - Lemonade](https://iqjersey.com/products/smart-folio-for-ipad-a16-lemonade-lemonade)
-  Updated: 2026-11-23T12:02:58Z
+  Updated: 2026-11-30T21:53:33Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MDEN4.jpg?v=1745836321
   Price: £70.00 GBP
 - [Smart Folio for iPad (A16) - Watermelon](https://iqjersey.com/products/smart-folio-for-ipad-a16-watermelon-watermelon)
-  Updated: 2026-11-23T12:02:51Z
+  Updated: 2026-12-02T11:21:06Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MDEP4.jpg?v=1745836310
   Price: £70.00 GBP
 - [Smart Folio for iPad (A16) - Sky](https://iqjersey.com/products/smart-folio-for-ipad-a16-sky-sky)
-  Updated: 2026-11-23T12:02:52Z
+  Updated: 2026-12-03T13:26:58Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MDEQ4.jpg?v=1745836228
   Price: £70.00 GBP
 - [Apple Thunderbolt to Gigabit Ethernet Adapter](https://iqjersey.com/products/apple-thunderbolt-to-gigabit-ethernet-adapter)
-  Updated: 2026-04-18T18:00:20Z
+  Updated: 2026-12-01T20:53:49Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ThunderbolttoGigabitEthernetAdapter2_1200x1200-325066717.jpg?v=1745834199
   Price: £25.50 GBP
 - [Magic Keyboard with Touch ID - Apple Silicon - British English - White](https://iqjersey.com/products/magic-keyboard-with-touch-id-apple-silicon-british-english-white)
-  Updated: 2026-09-30T13:16:18Z
+  Updated: 2026-12-01T20:53:49Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MK2C3-2076514934_3395ed29-9043-4c06-848e-a7d727e0eb47.jpg?v=1745834109
   Price: £131.00 GBP
 - [Magic Keyboard - British English (USB-C)](https://iqjersey.com/products/magic-keyboard-british-english-usb-c)
-  Updated: 2026-11-28T14:12:50Z
+  Updated: 2026-12-03T12:38:19Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MXCL3B.jpg?v=1745834081
   Price: £87.00 GBP
 - [Magic Keyboard with Touch ID and Numeric Keypad - Apple silicon - British English - White Keys (USB-C)](https://iqjersey.com/products/magic-keyboard-with-touch-id-and-numeric-keypad-apple-silicon-british-english-white-keys-usb-c)
-  Updated: 2026-11-24T13:33:06Z
+  Updated: 2026-12-05T19:02:47Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MK2C3-2076514934.jpg?v=1745834056
   Price: £158.00 GBP
 - [Magic Keyboard with Touch ID and Numeric Keypad Apple Silicon - British English - Black Keys (USB-C)](https://iqjersey.com/products/magic-keyboard-with-touch-id-and-numeric-keypad-apple-silicon-british-english-black-keys-usb-c)
-  Updated: 2026-11-16T12:58:36Z
+  Updated: 2026-12-02T19:04:58Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MMMR3B-1575862347.jpg?v=1745834042
   Price: £174.00 GBP
 - [Magic Trackpad - White Multi-Touch Surface](https://iqjersey.com/products/magic-trackpad-white-multi-touch-surface)
-  Updated: 2026-09-12T16:04:42Z
+  Updated: 2026-12-02T19:07:49Z
   Vendor: Apple
   Product Type: Magic Trackpad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MXK93.jpg?v=1745834027
   Price: £113.00 GBP
 - [Magic Trackpad - Black Multi-Touch Surface](https://iqjersey.com/products/magic-trackpad-black-multi-touch-surface)
-  Updated: 2026-11-05T19:03:57Z
+  Updated: 2026-12-02T19:07:09Z
   Vendor: Apple
   Product Type: Magic Mouse
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/203E1553-DD23-4A9F-BF8A-1C35D2AD9D1F_c76e9dd6-9b83-4f76-af2c-e91b4c6e1101.jpg?v=1745833710
   Price: £131.00 GBP
 - [Magic Mouse - White - (USB-C)](https://iqjersey.com/products/magic-mouse-white-usb-c)
-  Updated: 2026-11-28T14:12:27Z
+  Updated: 2026-12-06T13:06:07Z
   Vendor: Apple
   Product Type: Magic Mouse
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MXK53.jpg?v=1745833981
   Price: £69.00 GBP
 - [Magic Mouse - Black - (USB-C)](https://iqjersey.com/products/magic-mouse-black-usb-c)
-  Updated: 2026-11-24T11:04:07Z
+  Updated: 2026-12-02T19:20:10Z
   Vendor: Apple
   Product Type: Magic Mouse
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MXK63.jpg?v=1745833972
   Price: £87.00 GBP
 - [Satechi Mac mini M4 Stand & Hub SSD Enclosure](https://iqjersey.com/products/satechi-mac-mini-m4-stand-hub-ssd-enclosure)
-  Updated: 2026-06-05T14:19:27Z
+  Updated: 2026-12-01T20:53:46Z
   Vendor: Satechi
   Product Type: Stand & Hub SSD Enclosure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/m-222487769.webp?v=1745833938
   Price: £88.00 GBP
 - [Apple 140W USB-C Power adapter](https://iqjersey.com/products/apple-140w-usb-c-power-adapter)
-  Updated: 2026-11-23T12:01:35Z
+  Updated: 2026-12-02T11:14:42Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
@@ -1372,42 +1372,42 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/MUQX3-4055668325.jpg?v=1745833533
   Price: £26.50 GBP
 - [Apple Pencil USB-C](https://iqjersey.com/products/apple-pencil-usb-c)
-  Updated: 2026-11-27T09:37:13Z
+  Updated: 2026-12-02T14:10:47Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/3FF065DE-98D5-448D-9288-6B966AFAC343_2c576be8-fd37-48bb-a9a2-256d75aa17e5.png?v=1745833417
   Price: £70.00 GBP
 - [Apple USB-C to Lightning Cable (1m)](https://iqjersey.com/products/apple-usb-c-to-lightning-cable-1m)
-  Updated: 2026-11-27T19:01:22Z
+  Updated: 2026-12-04T11:40:57Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/8A3DC3CC-27F6-45BF-A7A5-C42D79590929.png?v=1745833331
   Price: £17.00 GBP
 - [Apple Lightning to USB Cable (1m)](https://iqjersey.com/products/apple-lightning-to-usb-cable-1m)
-  Updated: 2026-11-23T19:01:39Z
+  Updated: 2026-12-05T19:01:17Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/EEDEF2FD-AAEF-4172-A3F4-6B4E5163A097.png?v=1745833293
   Price: £17.00 GBP
 - [Apple 20W USB-C Power Adapter](https://iqjersey.com/products/apple-20w-usb-c-power-adapter)
-  Updated: 2026-11-28T19:01:07Z
+  Updated: 2026-12-05T19:01:26Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/2FFB2B3F-FC5A-49EC-81D2-790190D9BDAD.png?v=1745833248
   Price: £17.00 GBP
 - [Apple 240W USB-C Charge Cable (2m)](https://iqjersey.com/products/apple-240w-usb-c-charge-cable-2m)
-  Updated: 2026-11-23T12:02:30Z
+  Updated: 2026-12-02T16:16:17Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/86ED2BC2-42E0-4889-96DB-FE10F4557A51.jpg?v=1745833176
   Price: £26.00 GBP
 - [USB-C to Headphone Jack Adapter](https://iqjersey.com/products/usb-c-to-headphone-jack-adapter)
-  Updated: 2026-11-23T19:03:37Z
+  Updated: 2026-12-03T19:03:36Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -1448,13 +1448,6 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T112541.953.png?v=1745828745
   Price: £44.00 GBP
-- [Beats iPhone 16 Case with MagSafe - Riptide Blue](https://iqjersey.com/products/beats-iphone-16-case-with-magsafe-riptide-blue): The Beats iPhone Case with MagSafe is available in four sizes, each precisely crafted to fit the design and buttons of its corresponding iPhone 16 model.
-  Updated: 2026-11-20T17:53:31Z
-  Vendor: Beats
-  Product Type: Silicone Case with MagSafe
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T112857.232.png?v=1745828940
-  Price: £44.00 GBP
 - [Beats iPhone 16 Case with MagSafe - Sunset Purple](https://iqjersey.com/products/beats-iphone-16-case-with-magsafe-sunset-purple): The Beats iPhone Case with MagSafe is available in four sizes, each precisely crafted to fit the design and buttons of its corresponding iPhone 16 model.
   Updated: 2026-11-20T17:53:31Z
   Vendor: Beats
@@ -1470,98 +1463,98 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T112420.893.png?v=1745828665
   Price: £44.00 GBP
 - [Beats Powerbeats Pro 2  - Jet Black](https://iqjersey.com/products/beats-powerbeats-pro-2-jet-black): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-11-05T12:06:28Z
+  Updated: 2026-12-02T19:07:31Z
   Vendor: Beats
   Product Type: Beats Powerbeats Pro 2
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111435.339.png?v=1745828076
   Price: £219.00 GBP
 - [Beats Powerbeats Pro 2  - Quick Sand](https://iqjersey.com/products/beats-powerbeats-pro-2-quick-sand): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-11-24T13:34:36Z
+  Updated: 2026-12-02T19:04:40Z
   Vendor: Beats
   Product Type: Beats Powerbeats Pro 2
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111319.827.png?v=1745828024
   Price: £219.00 GBP
 - [Beats Powerbeats Pro 2  - Electric Orange](https://iqjersey.com/products/beats-powerbeats-pro-2-electric-orange): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-11-26T10:32:16Z
+  Updated: 2026-12-02T19:04:36Z
   Vendor: Beats
   Product Type: Beats Powerbeats Pro 2
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111253.567.png?v=1745827976
   Price: £219.00 GBP
 - [Beats Powerbeats Pro 2  - Hyper Purple](https://iqjersey.com/products/beats-powerbeats-pro-2-hyper-purple): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-10-26T11:43:27Z
+  Updated: 2026-12-02T19:20:05Z
   Vendor: Beats
   Product Type: Beats Powerbeats Pro 2
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111150.611.png?v=1745827914
   Price: £219.00 GBP
 - [Beats Studio Buds + - True Wireless Noise Cancelling Earbuds - Black/Gold](https://iqjersey.com/products/beats-studio-buds-true-wireless-noise-cancelling-earbuds-black-gold-black-gold): More than a little powerful. Featuring the tiniest case we’ve ever made, these mighty small earbuds are packed with incredibly big sound. Fully custom acoustic architecture Ergonomically angled acoustic nozzles for a natural fit Extended earbud battery life with up to 18 hours of playback¹ Compatible with both iOS and Android, including one-touch pairing² Designed for music first. The cleanly balanced tuning gives you the full range and emotion of all your favorite music with richly detailed clarity and power with accurate bass reproduction. Custom dual-layer drivers. Each earbud is powered by dual-layer transducers designed to minimize micro-distortions across the frequency curve, and purposefully positioned parallel with each acoustic nozzle to deliver sound directly to your ears. Laser-cut venting. Staying true to our music-first approach, the earbuds’ laser-cut vents were engineered to improve bass performance – and they also gently reduce air pressure for added comfort. Four eartip sizes. To optimize comfort and passive noise isolation for diverse ear types and shapes, Beats Solo Buds come with four eartip sizes — large, medium, small and extra-small. Battery all day. These tiny buds have all-day battery life with up to 18 hours of playback.¹ For extra power on the go, they can charge directly from your phone,³ tablet or laptop. And with Fast Fuel, a 5-minute charge gives up to 1 hour of playback.⁴ iOS and Android friendly. Beats Solo Buds are ready to pair with your Apple or Android device right out of the box. This native compatibility means seamless one-touch pairing, automatic pre-pairing across your devices, plus Find My or Find My Device, for everybody.² Crystal-clear calls Each earbud is equipped with a custom-designed microphone powered by an advanced noise-learning algorithm to help deliver exceptional call quality. Enjoy extended range with fewer dropouts thanks to industry-leading Class 1 Bluetooth®.
-  Updated: 2026-10-09T14:31:47Z
+  Updated: 2026-12-03T23:28:48Z
   Vendor: Beats
   Product Type: Beats Studio Buds +
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111119.658.png?v=1745827881
   Price: £158.00 GBP
 - [Beats Studio Buds + - True Wireless Noise Cancelling Earbuds - Ivory](https://iqjersey.com/products/beats-studio-buds-true-wireless-noise-cancelling-earbuds-ivory-ivory): More than a little powerful. Featuring the tiniest case we’ve ever made, these mighty small earbuds are packed with incredibly big sound. Fully custom acoustic architecture Ergonomically angled acoustic nozzles for a natural fit Extended earbud battery life with up to 18 hours of playback¹ Compatible with both iOS and Android, including one-touch pairing² Designed for music first. The cleanly balanced tuning gives you the full range and emotion of all your favorite music with richly detailed clarity and power with accurate bass reproduction. Custom dual-layer drivers. Each earbud is powered by dual-layer transducers designed to minimize micro-distortions across the frequency curve, and purposefully positioned parallel with each acoustic nozzle to deliver sound directly to your ears. Laser-cut venting. Staying true to our music-first approach, the earbuds’ laser-cut vents were engineered to improve bass performance – and they also gently reduce air pressure for added comfort. Four eartip sizes. To optimize comfort and passive noise isolation for diverse ear types and shapes, Beats Solo Buds come with four eartip sizes — large, medium, small and extra-small. Battery all day. These tiny buds have all-day battery life with up to 18 hours of playback.¹ For extra power on the go, they can charge directly from your phone,³ tablet or laptop. And with Fast Fuel, a 5-minute charge gives up to 1 hour of playback.⁴ iOS and Android friendly. Beats Solo Buds are ready to pair with your Apple or Android device right out of the box. This native compatibility means seamless one-touch pairing, automatic pre-pairing across your devices, plus Find My or Find My Device, for everybody.² Crystal-clear calls Each earbud is equipped with a custom-designed microphone powered by an advanced noise-learning algorithm to help deliver exceptional call quality. Enjoy extended range with fewer dropouts thanks to industry-leading Class 1 Bluetooth®.
-  Updated: 2026-11-18T14:14:03Z
+  Updated: 2026-12-02T19:07:36Z
   Vendor: Beats
   Product Type: Beats Studio Buds +
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111055.449.png?v=1745827857
   Price: £158.00 GBP
 - [Beats Studio Buds + - True Wireless Noise Cancelling Earbuds - Transparent](https://iqjersey.com/products/beats-studio-buds-true-wireless-noise-cancelling-earbuds-transparent-transparent): More than a little powerful. Featuring the tiniest case we’ve ever made, these mighty small earbuds are packed with incredibly big sound. Fully custom acoustic architecture Ergonomically angled acoustic nozzles for a natural fit Extended earbud battery life with up to 18 hours of playback¹ Compatible with both iOS and Android, including one-touch pairing² Designed for music first. The cleanly balanced tuning gives you the full range and emotion of all your favorite music with richly detailed clarity and power with accurate bass reproduction. Custom dual-layer drivers. Each earbud is powered by dual-layer transducers designed to minimize micro-distortions across the frequency curve, and purposefully positioned parallel with each acoustic nozzle to deliver sound directly to your ears. Laser-cut venting. Staying true to our music-first approach, the earbuds’ laser-cut vents were engineered to improve bass performance – and they also gently reduce air pressure for added comfort. Four eartip sizes. To optimize comfort and passive noise isolation for diverse ear types and shapes, Beats Solo Buds come with four eartip sizes — large, medium, small and extra-small. Battery all day. These tiny buds have all-day battery life with up to 18 hours of playback.¹ For extra power on the go, they can charge directly from your phone,³ tablet or laptop. And with Fast Fuel, a 5-minute charge gives up to 1 hour of playback.⁴ iOS and Android friendly. Beats Solo Buds are ready to pair with your Apple or Android device right out of the box. This native compatibility means seamless one-touch pairing, automatic pre-pairing across your devices, plus Find My or Find My Device, for everybody.² Crystal-clear calls Each earbud is equipped with a custom-designed microphone powered by an advanced noise-learning algorithm to help deliver exceptional call quality. Enjoy extended range with fewer dropouts thanks to industry-leading Class 1 Bluetooth®.
-  Updated: 2026-05-05T12:00:57Z
+  Updated: 2026-12-02T19:07:27Z
   Vendor: Beats
   Product Type: Beats Studio Buds +
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T111014.000.png?v=1745827816
   Price: £158.00 GBP
 - [Beats Studio Pro Wireless Headphones - Black](https://iqjersey.com/products/beats-studio-pro-wireless-headphones-black-black): Featuring a fully custom acoustic platform. Personalized spatial audio with dynamic head tracking.3 Fully adaptive Active Noise Cancelling. Transparency mode. Lossless audio.2 Up to 40 hours of battery life1 and enhanced Apple and Android compatibility.4
-  Updated: 2026-10-31T15:18:22Z
+  Updated: 2026-12-03T23:28:47Z
   Vendor: Beats
   Product Type: Beats Studio Pro
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T110944.963.png?v=1745827792
   Price: £308.00 GBP
 - [Beats Studio Pro Wireless Headphones - Deep Brown](https://iqjersey.com/products/beats-studio-pro-wireless-headphones-deep-brown-deep-brown): Featuring a fully custom acoustic platform. Personalized spatial audio with dynamic head tracking.3 Fully adaptive Active Noise Cancelling. Transparency mode. Lossless audio.2 Up to 40 hours of battery life1 and enhanced Apple and Android compatibility.4
-  Updated: 2026-07-15T13:40:29Z
+  Updated: 2026-12-02T19:22:48Z
   Vendor: Beats
   Product Type: Beats Studio Pro
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T110811.391.png?v=1745827696
   Price: £308.00 GBP
 - [Beats Solo Buds - True Wireless Earbuds - Storm Grey](https://iqjersey.com/products/beats-solo-buds-true-wireless-earbuds-storm-grey-storm-grey): More than a little powerful. Featuring the tiniest case we’ve ever made, these mighty small earbuds are packed with incredibly big sound. Fully custom acoustic architecture Ergonomically angled acoustic nozzles for a natural fit Extended earbud battery life with up to 18 hours of playback¹ Compatible with both iOS and Android, including one-touch pairing² Designed for music first. The cleanly balanced tuning gives you the full range and emotion of all your favorite music with richly detailed clarity and power with accurate bass reproduction. Custom dual-layer drivers. Each earbud is powered by dual-layer transducers designed to minimize micro-distortions across the frequency curve, and purposefully positioned parallel with each acoustic nozzle to deliver sound directly to your ears. Laser-cut venting. Staying true to our music-first approach, the earbuds’ laser-cut vents were engineered to improve bass performance – and they also gently reduce air pressure for added comfort. Four eartip sizes. To optimize comfort and passive noise isolation for diverse ear types and shapes, Beats Solo Buds come with four eartip sizes — large, medium, small and extra-small. Battery all day. These tiny buds have all-day battery life with up to 18 hours of playback.¹ For extra power on the go, they can charge directly from your phone,³ tablet or laptop. And with Fast Fuel, a 5-minute charge gives up to 1 hour of playback.⁴ iOS and Android friendly. Beats Solo Buds are ready to pair with your Apple or Android device right out of the box. This native compatibility means seamless one-touch pairing, automatic pre-pairing across your devices, plus Find My or Find My Device, for everybody.² Crystal-clear calls Each earbud is equipped with a custom-designed microphone powered by an advanced noise-learning algorithm to help deliver exceptional call quality. Enjoy extended range with fewer dropouts thanks to industry-leading Class 1 Bluetooth®.
-  Updated: 2026-11-13T12:25:31Z
+  Updated: 2026-12-02T19:06:42Z
   Vendor: Beats
   Product Type: Beats Solo Buds
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T110655.687.png?v=1745827619
   Price: £71.00 GBP
 - [Beats Solo Buds - True Wireless Earbuds - Transparent Red](https://iqjersey.com/products/beats-solo-buds-true-wireless-earbuds-transparent-red-transparent-red): More than a little powerful. Featuring the tiniest case we’ve ever made, these mighty small earbuds are packed with incredibly big sound. Fully custom acoustic architecture Ergonomically angled acoustic nozzles for a natural fit Extended earbud battery life with up to 18 hours of playback¹ Compatible with both iOS and Android, including one-touch pairing² Designed for music first. The cleanly balanced tuning gives you the full range and emotion of all your favorite music with richly detailed clarity and power with accurate bass reproduction. Custom dual-layer drivers. Each earbud is powered by dual-layer transducers designed to minimize micro-distortions across the frequency curve, and purposefully positioned parallel with each acoustic nozzle to deliver sound directly to your ears. Laser-cut venting. Staying true to our music-first approach, the earbuds’ laser-cut vents were engineered to improve bass performance – and they also gently reduce air pressure for added comfort. Four eartip sizes. To optimize comfort and passive noise isolation for diverse ear types and shapes, Beats Solo Buds come with four eartip sizes — large, medium, small and extra-small. Battery all day. These tiny buds have all-day battery life with up to 18 hours of playback.¹ For extra power on the go, they can charge directly from your phone,³ tablet or laptop. And with Fast Fuel, a 5-minute charge gives up to 1 hour of playback.⁴ iOS and Android friendly. Beats Solo Buds are ready to pair with your Apple or Android device right out of the box. This native compatibility means seamless one-touch pairing, automatic pre-pairing across your devices, plus Find My or Find My Device, for everybody.² Crystal-clear calls Each earbud is equipped with a custom-designed microphone powered by an advanced noise-learning algorithm to help deliver exceptional call quality. Enjoy extended range with fewer dropouts thanks to industry-leading Class 1 Bluetooth®.
-  Updated: 2026-10-09T13:51:38Z
+  Updated: 2026-12-03T10:26:07Z
   Vendor: Beats
   Product Type: Beats Solo Buds
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T110610.849.png?v=1745827574
   Price: £71.00 GBP
 - [Beats Solo4 Wireless Headphones - On-Ear Wireless Headphones - Matte Black](https://iqjersey.com/products/beats-solo4-wireless-headphones-on-ear-wireless-headphones-matte-black-matte-black): The classic. Made new. The original go-to headphones for active music lovers are back — and better than ever. Spatial Audio with Dynamic Head Tracking¹ Lossless audio via USB-C or 3.5 mm audio cable² Up to 50 hours of Battery Life³ Compatible with iOS and Android Re-engineered for incredible sound. Upgraded drivers. Rebalanced acoustics. Improved frequency response. Custom-built 40 mm transducers minimize electronic artifacts, latency, and distortion for extraordinary clarity and range. Like being surrounded by 64 speakers at once. Personalized Spatial Audio with dynamic head tracking uses built-in gyroscopes and accelerometers to surround you with sound as you move, creating a truly immersive listening experience.¹ Powerful sound. Ultralight fit. The ergonomic design was developed with comfort in mind, starting with how light they are — at just 217 grams, you can almost forget you’re wearing them. Softer than soft. The UltraPlush ear cushions are designed for durability and a soft, light touch for all-day comfort. Fits great to sound great. The carefully balanced flex-grip headband, customizable sliders and ergonomically angled ear cups ensure that Beats Solo 4 is comfortable and stays put to deliver sound optimally to your ears. Up to 50 hours of battery life. That’s right — up to 50 hours of battery power.³ That’s a lot of reps. Or flights. Or calls.If you’re low on power, Fast Fuel means charging for just 10 minutes gives up to 5 hours of playback.⁴ No battery? No problem. Listening via the 3.5 mm audio cable doesn’t require any battery power at all — meaning you can enjoy truly endless playback without ever needing to charge. Lossless audio. Designed with a built-in Digital Analog Converter (DAC), Beats Solo 4 can deliver lossless audio.² Plug in via USB-C or 3.5 mm audio cable when you want to experience more richly detailed texture in your music. Apple or Android? Yes. Whether you’re on iOS or Android, you can enjoy the same seamless compatibility.⁵One touch pairing.Automatic pre-pairing across your devices.Find My and Find My Device.Audio sharing⁶Hey Siri⁷ Leveling up the iconic style. Beats Solo 4 comes in new premium colors and finishes, including brushed steel hinges. Style that travels well. With a compact foldable design and soft protective case, Beats Solo 4 is built to go everywhere you do. Exceptional call quality. Beats Solo 4 has multiple digital beam-forming microphones powered by an advanced voice-learning algorithm for environmental noise suppression. The algorithm was tested in over 7,000 hours of noisy environments to be better able to isolate your voice.
-  Updated: 2026-10-26T14:22:58Z
+  Updated: 2026-12-01T20:53:46Z
   Vendor: Beats
   Product Type: Beats Solo4 Wireless
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T110503.250.png?v=1745827507
   Price: £177.00 GBP
 - [Beats Solo4 Wireless Headphones - On-Ear Wireless Headphones - Cloud Pink](https://iqjersey.com/products/beats-solo4-wireless-headphones-on-ear-wireless-headphones-cloud): The classic. Made new. The original go-to headphones for active music lovers are back — and better than ever. Spatial Audio with Dynamic Head Tracking¹ Lossless audio via USB-C or 3.5 mm audio cable² Up to 50 hours of Battery Life³ Compatible with iOS and Android Re-engineered for incredible sound. Upgraded drivers. Rebalanced acoustics. Improved frequency response. Custom-built 40 mm transducers minimize electronic artifacts, latency, and distortion for extraordinary clarity and range. Like being surrounded by 64 speakers at once. Personalized Spatial Audio with dynamic head tracking uses built-in gyroscopes and accelerometers to surround you with sound as you move, creating a truly immersive listening experience.¹ Powerful sound. Ultralight fit. The ergonomic design was developed with comfort in mind, starting with how light they are — at just 217 grams, you can almost forget you’re wearing them. Softer than soft. The UltraPlush ear cushions are designed for durability and a soft, light touch for all-day comfort. Fits great to sound great. The carefully balanced flex-grip headband, customizable sliders and ergonomically angled ear cups ensure that Beats Solo 4 is comfortable and stays put to deliver sound optimally to your ears. Up to 50 hours of battery life. That’s right — up to 50 hours of battery power.³ That’s a lot of reps. Or flights. Or calls.If you’re low on power, Fast Fuel means charging for just 10 minutes gives up to 5 hours of playback.⁴ No battery? No problem. Listening via the 3.5 mm audio cable doesn’t require any battery power at all — meaning you can enjoy truly endless playback without ever needing to charge. Lossless audio. Designed with a built-in Digital Analog Converter (DAC), Beats Solo 4 can deliver lossless audio.² Plug in via USB-C or 3.5 mm audio cable when you want to experience more richly detailed texture in your music. Apple or Android? Yes. Whether you’re on iOS or Android, you can enjoy the same seamless compatibility.⁵One touch pairing.Automatic pre-pairing across your devices.Find My and Find My Device.Audio sharing⁶Hey Siri⁷ Leveling up the iconic style. Beats Solo 4 comes in new premium colors and finishes, including brushed steel hinges. Style that travels well. With a compact foldable design and soft protective case, Beats Solo 4 is built to go everywhere you do. Exceptional call quality. Beats Solo 4 has multiple digital beam-forming microphones powered by an advanced voice-learning algorithm for environmental noise suppression. The algorithm was tested in over 7,000 hours of noisy environments to be better able to isolate your voice.
-  Updated: 2026-10-09T13:52:28Z
+  Updated: 2026-12-03T23:28:46Z
   Vendor: Beats
   Product Type: Beats Solo4 Wireless
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_-_2025-04-28T110438.547.png?v=1745827482
   Price: £177.00 GBP
 - [Beats Solo4 Wireless Headphones - On-Ear Wireless Headphones - Slate Blue](https://iqjersey.com/products/beats-solo4-wireless-headphones-on-ear-wireless-headphones-slate-blue): The classic. Made new. The original go-to headphones for active music lovers are back — and better than ever. Spatial Audio with Dynamic Head Tracking¹ Lossless audio via USB-C or 3.5 mm audio cable² Up to 50 hours of Battery Life³ Compatible with iOS and Android Re-engineered for incredible sound. Upgraded drivers. Rebalanced acoustics. Improved frequency response. Custom-built 40 mm transducers minimize electronic artifacts, latency, and distortion for extraordinary clarity and range. Like being surrounded by 64 speakers at once. Personalized Spatial Audio with dynamic head tracking uses built-in gyroscopes and accelerometers to surround you with sound as you move, creating a truly immersive listening experience.¹ Powerful sound. Ultralight fit. The ergonomic design was developed with comfort in mind, starting with how light they are — at just 217 grams, you can almost forget you’re wearing them. Softer than soft. The UltraPlush ear cushions are designed for durability and a soft, light touch for all-day comfort. Fits great to sound great. The carefully balanced flex-grip headband, customizable sliders and ergonomically angled ear cups ensure that Beats Solo 4 is comfortable and stays put to deliver sound optimally to your ears. Up to 50 hours of battery life. That’s right — up to 50 hours of battery power.³ That’s a lot of reps. Or flights. Or calls.If you’re low on power, Fast Fuel means charging for just 10 minutes gives up to 5 hours of playback.⁴ No battery? No problem. Listening via the 3.5 mm audio cable doesn’t require any battery power at all — meaning you can enjoy truly endless playback without ever needing to charge. Lossless audio. Designed with a built-in Digital Analog Converter (DAC), Beats Solo 4 can deliver lossless audio.² Plug in via USB-C or 3.5 mm audio cable when you want to experience more richly detailed texture in your music. Apple or Android? Yes. Whether you’re on iOS or Android, you can enjoy the same seamless compatibility.⁵One touch pairing.Automatic pre-pairing across your devices.Find My and Find My Device.Audio sharing⁶Hey Siri⁷ Leveling up the iconic style. Beats Solo 4 comes in new premium colors and finishes, including brushed steel hinges. Style that travels well. With a compact foldable design and soft protective case, Beats Solo 4 is built to go everywhere you do. Exceptional call quality. Beats Solo 4 has multiple digital beam-forming microphones powered by an advanced voice-learning algorithm for environmental noise suppression. The algorithm was tested in over 7,000 hours of noisy environments to be better able to isolate your voice.
-  Updated: 2026-04-16T12:57:10Z
+  Updated: 2026-12-03T23:28:46Z
   Vendor: Beats
   Product Type: Beats Solo4 Wireless
   Availability: Available
@@ -1575,7 +1568,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_24.jpg?v=1748600395
   Price: £65.00 GBP
 - [Beats Flex – All-Day Wireless Earphones - Flame Blue](https://iqjersey.com/products/beats-flex-all-day-wireless-earphones-flame-blue): Flex all day In your ears or around your neck, Beats Flex are as versatile as the life you lead. Whether you’re listening to music, taking calls, or scrolling your social feed, you’ll always be ready for what’s next. Magnetic earbuds make listening that much easier by automatically playing music when they’re in your ears and pausing when they’re attached around your neck¹. The Flex-Form cable provides all-day comfort with durable Nitinol construction while four eartip options offer a personalized fit. And when you’re not wearing them, the magnetic earbuds keep Beats Flex tangle-free as they easily coil up into your pocket or purse. The music stops when you do Less charging. More flexing. Beats Flex boasts up to 12 hours of listening time for all-day use. If you need a little extra power, 10-minute Fast Fuel charging gives 1.5 hours of playback when battery is low.² Driven by premium sound Beats Flex employs a dual-chamber acoustic design and a proprietary layered driver to achieve outstanding stereo separation with rich and precise bass response. Laser cut micro-venting provides ear pressure relief, and the optimized driver angle ensures clear, crisp sound. An advanced digital processor fine-tunes your audio for an accurate and emotive listening experience. The result — rich, powerful sound that keeps you inspired all day long. Make the connection Stay connected no matter where your day takes you. With Class 1 Bluetooth® technology, Beats Flex offers extended wireless range and fewer dropouts. An advanced built-in microphone helps reduce wind noise for elevated voice clarity and call performance. On-device controls allow you to adjust volume as well as manage music, take calls, or activate voice assistant. Powered by the Apple W1 chip The Apple W1 chip seamlessly integrates Beats Flex into your world of Apple products. Simply power on and hold near your iPhone or iPad.³ From there, your Beats Flex are ready to be used with any Apple device that is synced to iCloud so you can seamlessly switch between products, check battery status, or share whatever you’re listening to with someone else via Audio Sharing. Listen with a friend Audio Sharing lets you wirelessly share audio with Beats Flex and another pair of Beats headphones or AirPods.⁴ From a song, to a podcast, or even a movie—some things are better together. Now you can easily share whatever you’re listening to on an iPhone, iPad, or Apple TV and each control your own volume. Simply bring the second set of compatible Bluetooth headphones near your Apple device and connect with a tap. All that’s left to do is listen—together. Find your headphones Need help finding your Beats Flex? When they’re nearby one of your Apple devices, use Find My5 to play a sound to locate them or see your headphones on a map. If your Beats Flex are lost or missing, the Find My app can still help you track them down using the vast and global Find My network, made up of hundreds of millions of Apple devices. Devices in the Find My network use secure Bluetooth technology to detect your devices nearby and report their approximate location back to you, so you can find them.
-  Updated: 2026-10-19T13:38:49Z
+  Updated: 2026-12-03T10:26:17Z
   Vendor: Beats
   Product Type: Beats Flex
   Availability: Available
@@ -1589,14 +1582,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/opt_8ac8-u00_00_wcom-3489947536.webp?v=1748845697
   Price: £85.00 GBP
 - [iPad Air 13 (M3/M2)  Origami No1 Original Case - Metallic Purple](https://iqjersey.com/products/ipad-air-13-m3-m2-origami-no1-original-case-metallic-purple-metallic-purple): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, our Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has our versatile 5-in-1 folding Origami cover that you won’t want to live without. It allows you to easily fold the front cover and position the iPad into: a portrait position (perfect for reading and video calls) a landscape viewing position (same as Apple's Smart cover) a landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) a landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) an ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep-wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-27T14:04:58Z
+  Updated: 2026-11-30T21:53:38Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/p052-126-ad-5-40275566.jpg?v=1750667306
   Price: £44.00 GBP
 - [Belkin Tempered Glass for iPad 7th/8th/9th Gen.](https://iqjersey.com/products/belkin-tempered-glass-for-ipad-7th-8th-9th-gen): Keep your iPad screen as pristine and protected as the day you got it. Engineered to be stronger than regular glass, TemperedGlass provides resilient, hard-wearing protection.
-  Updated: 2026-04-04T10:20:29Z
+  Updated: 2026-11-30T21:53:38Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1624,7 +1617,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/download_30.jpg?v=1748608426
   Price: £40.00 GBP
 - [iPad (A16) / iPad (2022)  Origami No1 Original Case - Teal](https://iqjersey.com/products/ipad-a16-ipad-2022-origami-no1-original-case-teal-teal): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, the Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has the versatile 5-in-1 folding Origami cover that you won’t want to live without, that allows you to easily fold the front cover and position the iPad into: A portrait position (perfect for reading and video calls) A landscape viewing position (same as Apple's Smart cover) A landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) A landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) An ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-28T16:20:02Z
+  Updated: 2026-12-01T19:05:23Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1694,14 +1687,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/imgi_21_MA6W4.jpg?v=1753165360
   Price: £40.00 GBP
 - [FindAll Card](https://iqjersey.com/products/findall-card): Keep your essentials secure and within reach with the FindAll™ Card, the sleek and durable accessory designed for modern life. Designed to slide seamlessly into your wallet, this slim tracker integrates with Apple Find My technology to offer reliable location tracking wherever life takes you. Built from premium aluminum and tempered glass, it’s not only stylish but also tough enough to handle the rigors of daily use. With a rechargeable battery and water-resistant (IP66-rated) construction, the FindAll™ Card ensures you can move forward with confidence, knowing your belongings are never far away.
-  Updated: 2025-09-05T08:15:33Z
+  Updated: 2026-12-02T19:07:25Z
   Vendor: iQ Jersey
   Product Type: iOS Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/imgi_5_findall-card-accessories-satechi-458238.webp?v=1753161225
   Price: £27.00 GBP
 - [Vegan-Leather FindAll Passport Cover](https://iqjersey.com/products/vegan-leather-findall-passport-cover): Introducing the new passport cover equipped with Find My technology – your ultimate travel companion for peace of mind and efficiency. Quickly and easily locate your passport cover, ensuring your important documents are always within reach. This elegant passport cover boasts a four-card holder, wireless charging capability, Bluetooth 5.2, and RFID protection. Stay secure and stay on track with the Vegan-Leather FindAll™ Passport Cover.
-  Updated: 2025-09-05T08:15:34Z
+  Updated: 2026-12-01T20:53:51Z
   Vendor: iQ Jersey
   Product Type: iOS Accessories
   Availability: Available
@@ -1763,7 +1756,14 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ST-HXRAJM-1.png?v=1754053011
   Price: £40.00 GBP
-[List Continued](https://iqjersey.com/a/llms-agent/llms.txt?shop=iq-jersey.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NTU1NDg3MDY4MzM4LCJsYXN0X3ZhbHVlIjoiODU1NTQ4NzA2ODMzOCJ9)
+- [4 port USB C hub with PD](https://iqjersey.com/products/4-port-usb-c-hub-with-pd): Upgrade your setup with the 4-Port USB-C Hub with Power Delivery. This sleek hub boasts 100W USB-C PD charging and four USB-C 3.2 Gen 2 ports, seamlessly combining four ports into one compact device.
+  Updated: 2025-09-05T08:15:43Z
+  Vendor: Satechi
+  Product Type: CPU Peripheral
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0686/4270/1490/files/ST-H4CPDM-1.png?v=1754053445
+  Price: £40.00 GBP
+[List Continued](https://iqjersey.com/a/llms-agent/llms.txt?shop=iq-jersey.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NTU1NDg3NDk0MzIyLCJsYXN0X3ZhbHVlIjoiODU1NTQ4NzQ5NDMyMiJ9)
 
 ## Collections
 
@@ -1894,7 +1894,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2025-05-27T06:11:53Z
   Total Products: 0
 - [apl_ps_iPhone 16](https://iqjersey.com/collections/apl_ps_iphone-16)
-  Updated: 2026-11-24T12:15:47Z
+  Updated: 2026-12-03T12:17:12Z
   Total Products: 30
 - [apl_ps_iPhone 15 Pro Max Silicone Case with MagSafe](https://iqjersey.com/collections/apl-ps-iphone-15-pro-max-silicone-case-with-magsafe)
   Updated: 2025-05-20T11:46:19Z
@@ -1945,7 +1945,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2025-05-27T06:12:29Z
   Total Products: 0
 - [apl_ps_iPhone 16 Silicone Case with MagSafe](https://iqjersey.com/collections/apl-ps-iphone-16-silicone-case-with-magsafe)
-  Updated: 2026-11-12T10:30:09Z
+  Updated: 2026-12-03T12:17:12Z
   Total Products: 10
 - [apl_ps_Lightning Digital AV Adapter](https://iqjersey.com/collections/apl-ps-lightning-digital-av-adapter)
   Updated: 2025-05-20T11:45:57Z
@@ -2011,7 +2011,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2025-05-27T06:12:21Z
   Total Products: 0
 - [apl_ps_EarPods (USB-C)](https://iqjersey.com/collections/apl-ps-earpods-usb-c)
-  Updated: 2026-11-24T12:15:47Z
+  Updated: 2026-12-03T12:17:12Z
   Total Products: 1
 - [apl_ps_AirPods Max](https://iqjersey.com/collections/apl-ps-airpods-max)
   Updated: 2026-11-09T10:03:53Z
@@ -2049,9 +2049,9 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
 - [apl_ps_iPhone 16e](https://iqjersey.com/collections/apl-ps-iphone-16e)
   Updated: 2026-11-09T10:03:30Z
   Total Products: 6
-- [trade in variety](https://iqjersey.com/collections/trade-in-variety)
-  Updated: 2026-11-24T10:30:03Z
-  Total Products: 7
+- [trade-in](https://iqjersey.com/collections/trade-in)
+  Updated: 2026-12-05T12:18:09Z
+  Total Products: 365
 - [apl_ps_Magic Keyboard for iPad Air 11‑inch (M3)](https://iqjersey.com/collections/apl-ps-magic-keyboard-for-ipad-air-11-inch-m3)
   Updated: 2026-06-04T00:39:32Z
   Total Products: 19
@@ -2059,7 +2059,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-11-09T10:03:28Z
   Total Products: 32
 - [apl_ps_2025 iPad A16](https://iqjersey.com/collections/apl-ps-2025-ipad-a16)
-  Updated: 2026-11-29T12:18:37Z
+  Updated: 2026-12-05T12:18:09Z
   Total Products: 24
 - [apl_ps_Magic Keyboard for iPad Air 13‑inch (M3)](https://iqjersey.com/collections/apl-ps-magic-keyboard-for-ipad-air-13-inch-m3)
   Updated: 2026-11-08T12:13:49Z
@@ -2089,7 +2089,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-11-24T10:30:44Z
   Total Products: 0
 - [Quick Checkout](https://iqjersey.com/collections/quick-checkout)
-  Updated: 2026-11-23T11:24:11Z
+  Updated: 2026-12-06T12:18:40Z
   Total Products: 9
 - [apl_ps_13-inch MacBook Air M2](https://iqjersey.com/collections/apl_ps_13-inch-macbook-air-m2)
   Updated: 2026-06-04T00:49:49Z
@@ -2248,7 +2248,7 @@ Sustainability is expressed mainly through its device trade-in and recycling pro
   Updated: 2026-11-09T10:03:18Z
   Total Products: 17
 - [apl_ps_240W USB-C Charge Cable (2m)](https://iqjersey.com/collections/apl_ps_240w-usb-c-charge-cable-2m)
-  Updated: 2026-10-21T11:16:34Z
+  Updated: 2026-12-02T12:20:02Z
   Total Products: 1
 - [apl_ps_30W USB-C Power Adapter](https://iqjersey.com/collections/apl_ps_30w-usb-c-power-adapter)
   Updated: 2026-09-14T11:20:12Z
