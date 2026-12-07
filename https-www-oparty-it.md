@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2021-01-09T19:52:42Z
 - Contact Email: opartysrl@gmail.com
-- Updated At: 2026-11-29T00:33:29.968Z
+- Updated At: 2026-12-07T00:30:42.171Z
 
 ## Products
 
