@@ -8,7 +8,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2024-08-28T15:17:32Z
 - Contact Email: contact@gradefruit.com
-- Updated At: 2026-11-29T00:46:46.175Z
+- Updated At: 2026-12-07T00:46:54.177Z
 
 ## Products
 
