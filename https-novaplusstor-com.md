@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-02-27T22:45:08Z
 - Contact Email: support@novaplusstor.com
-- Updated At: 2026-11-29T00:25:54.374Z
+- Updated At: 2026-12-07T00:21:49.086Z
 
 Nova+ est une boutique française spécialisée dans les genouillères et supports de genou pour la récupération, le sport et le quotidien. Site : novaplusstor.com
 
@@ -301,20 +301,20 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
 ## Collections
 
 - [Genouillère Rotulienne](https://novaplusstor.com/collections/genouillere-rotulienne): Découvrez nos genouillères rotuliennes pour soulager les douleurs de la rotule, syndrome rotulien et chondromalacie. Maintien optimal et confort.
-  Updated: 2026-11-20T18:57:06Z
-  Total Products: 6
+  Updated: 2026-12-03T17:00:09Z
+  Total Products: 11
 - [Genouillère Arthrose](https://novaplusstor.com/collections/genouillere-arthrose): Genouillères spéciales arthrose pour soulager les douleurs articulaires, réduire l'inflammation et retrouver de la mobilité au quotidien.
-  Updated: 2026-11-20T18:50:05Z
-  Total Products: 5
+  Updated: 2026-12-03T17:00:08Z
+  Total Products: 6
 - [Genouillère Ligamentaire](https://novaplusstor.com/collections/genouillere-ligamentaire): Genouillères ligamentaires pour stabiliser le genou après entorse, rupture du LCA ou LCL. Maintien fort et protection optimale.
-  Updated: 2026-11-20T18:50:05Z
-  Total Products: 7
+  Updated: 2026-12-02T22:42:41Z
+  Total Products: 30
 - [Genouillère ménisque](https://novaplusstor.com/collections/genouillere-menisque): Genouillères spéciales ménisque pour protéger et soulager les douleurs liées aux lésions méniscales. Maintien stable et confort durable.
-  Updated: 2026-11-20T18:57:06Z
-  Total Products: 10
+  Updated: 2026-11-29T15:18:10Z
+  Total Products: 14
 - [Genouillère tendinite](https://novaplusstor.com/collections/genouillere-tendinite): Genouillères pour tendinite rotulienne et tendinopathie du genou. Compression ciblée pour soulager la douleur et accélérer la récupération.
-  Updated: 2026-11-20T17:51:14Z
-  Total Products: 1
+  Updated: 2026-12-03T17:00:08Z
+  Total Products: 2
 - [Orthèse de genou](https://novaplusstor.com/collections/orthese-de-genou): Orthèses de genou rigides et semi-rigides pour stabilisation médicale, rééducation et protection après blessure ou opération.
   Updated: 2026-11-20T17:50:55Z
   Total Products: 1
@@ -387,9 +387,9 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
 - [Genouillère Protection Coque](https://novaplusstor.com/collections/genouillere-protection-coque): Genouillères à coque rigide pour protection maximale des genoux sur chantier et travaux intensifs. Résistantes et durables sur Nova+.
   Updated: 2026-08-12T16:50:52Z
   Total Products: 0
-- [Orthèse de Genou](https://novaplusstor.com/collections/orthese-genou): Retrouvez les orthèses de genou de notre catalogue. Comparez les différents niveaux de maintien, les réglages et les tailles pour identifier le modèle adapté à vos besoins. Vérifiez les caractéristiques et les conseils de port de chaque produit avant de choisir.
-  Updated: 2026-11-22T21:00:24Z
-  Total Products: 1
+- [Orthèse de Genou](https://novaplusstor.com/collections/orthese-genou): Découvrez notre sélection d’orthèses de genou. Comparez les modèles souples, articulés et renforcés selon le maintien, le confort et les réglages recherchés.
+  Updated: 2026-12-04T18:48:17Z
+  Total Products: 17
 
 ## Blogs
 
