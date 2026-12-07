@@ -6,7 +6,7 @@
 - Timezone: Europe/Prague
 - Created At: 2026-05-19T16:44:51Z
 - Contact Email: jogaspetrem@gmail.com
-- Updated At: 2026-11-30T00:21:56.104Z
+- Updated At: 2026-12-07T00:23:06.118Z
 
 Testosterone Yoga Therapy by Dinah Rodrigues is an online course for men 40+ who want to naturally boost testosterone levels through hormonal yoga. The program includes 6 video lessons guiding men from warm-up exercises to the full system. No prior yoga experience needed. Sessions take 22-35 minutes. Results felt within weeks of regular practice. 100% satisfaction guarantee with full refund if not satisfied.
 
