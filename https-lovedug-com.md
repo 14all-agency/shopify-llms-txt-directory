@@ -1,12 +1,12 @@
 # love dug (https://lovedug.com)
 
 - Contact Email: business@lovedug.com
-- Updated At: 2026-11-30T01:09:39.900Z
+- Updated At: 2026-12-07T01:10:55.044Z
 
 ## Products
 
 - [Love Dug | Multi-Use Purse Organizer](https://lovedug.com/products/multi-use-purse-organizer): Cute bow-tie clutch that doubles as a discreet pad/tampon pouch or mini makeup bag. Soft polyester, zipper closure, fits any handbag. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-02T10:05:21Z
   Vendor: Love Dug
   Product Type: Multi-Use Purse Organizer
   Availability: Available
@@ -14,25 +14,25 @@
   - [Puffy Bows](https://lovedug.com/products/multi-use-purse-organizer?variant=44323244015670)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Beige_66d2de05-a74b-4386-9ac3-85a7c45d2472.jpg?v=1784813920
-    Price: $19.00 USD
+    Price: $18.00 USD
   - [Floral bows](https://lovedug.com/products/multi-use-purse-organizer?variant=44323244048438)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/pink_1052.jpg?v=1784813920
-    Price: $19.00 USD
+    Price: $18.00 USD
   - [Floral](https://lovedug.com/products/multi-use-purse-organizer?variant=44323243982902)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/pink_200004891.jpg?v=1784813920
-    Price: $19.00 USD
+    Price: $18.00 USD
   - [Cheery Bows](https://lovedug.com/products/multi-use-purse-organizer?variant=44323244113974)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/pink_200006156.jpg?v=1784813920
-    Price: $19.00 USD
+    Price: $18.00 USD
   - [Butterfly Bows](https://lovedug.com/products/multi-use-purse-organizer?variant=44323244081206)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/White_baa3d514-1620-45cd-8191-e9a196e921d6.jpg?v=1784813920
-    Price: $20.00 USD
+    Price: $19.00 USD
 - [Love Dug | Pill Organizer – 10 Compartments, 175 Labels](https://lovedug.com/products/personal-vitamin-supplement-pills-organizer): Compact foldable pill organizer with 10 compartments and 175 medication labels. Fits pockets and travel bags. Safe, durable materials. Shop Love Dug.
-  Updated: 2026-11-25T23:38:10Z
+  Updated: 2026-12-04T04:11:56Z
   Vendor: Love Dug
   Product Type: Personal Vitamin & Supplement Pills Organizer
   Availability: Available
@@ -58,7 +58,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Yellow.jpg?v=1784813771
     Price: $21.00 USD
 - [Love Dug | Waterproof Car Trunk Organizer – 50L, Foldable](https://lovedug.com/products/multi-compartment-waterproof-car-trunk-organizer): 50L waterproof car trunk organizer in 600D fabric. Rigid shape, reinforced walls, foldable for storage. Fits cars, SUVs, trucks. Shop Love Dug.
-  Updated: 2026-11-29T12:27:30Z
+  Updated: 2026-12-06T20:13:03Z
   Vendor: Love Dug
   Product Type: Multi Compartment Waterproof Car Trunk Organizer
   Availability: Available
@@ -108,7 +108,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Floral_5ee8625e-36ea-4916-a990-7bfc1240024f.jpg?v=1784815440
     Price: $60.00 USD
 - [Love Dug | 2-in-1 Air Humidifier & Aroma Diffuser – USB Mini](https://lovedug.com/products/2-in-1-air-humidifier-aroma-diffuser): Compact USB-powered air humidifier and aroma diffuser with a colorful ambient glow. Continuous or intermittent mist. Fits car cup holders. Shop Love Dug.
-  Updated: 2026-11-25T23:51:04Z
+  Updated: 2026-11-30T11:40:56Z
   Vendor: Love Dug
   Product Type: 2-in-1 Air Humidifier & Aroma Diffuser
   Availability: Available
@@ -126,14 +126,14 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Grey_1.jpg?v=1784813511
     Price: $41.00 USD
 - [Love Dug | Home Electric 12-Inch Pizza Maker – Nonstick](https://lovedug.com/products/home-electric-12-inch-pizza-maker): Electric 12-inch pizza maker with nonstick plate, power and temperature-ready indicator lights, and compact cord wrap. Makes pizza, quesadillas & more. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-11-30T11:40:55Z
   Vendor: Love Dug
   Product Type: Home Electric 12-Inch Pizza Maker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Red_6ff1e416-84d4-4b54-befe-6f48364d310f.jpg?v=1784813458
   Price: $135.00 USD
 - [Love Dug | Women's Faux Fur Jacket Cardigan](https://lovedug.com/products/womens-faux-fur-jacket-cardigan): Soft faux fur jacket cardigan for women. Relaxed hip-length, hook-and-eye closure, polyester lining. Sizes S–2XL. Machine wash cold. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-02T11:59:40Z
   Vendor: Love Dug
   Product Type: Women's Faux Fur Jacket Cardigan
   Availability: Available
@@ -141,48 +141,48 @@
   - [Beige / Small](https://lovedug.com/products/womens-faux-fur-jacket-cardigan?variant=46965935013942)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Beige_1.jpg?v=1784813409
-    Price: $120.00 USD
+    Price: $90.00 USD
   - [Beige / Medium](https://lovedug.com/products/womens-faux-fur-jacket-cardigan?variant=46965938585654)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Beige_1.jpg?v=1784813409
-    Price: $117.00 USD
+    Price: $90.00 USD
   - [Beige / Large](https://lovedug.com/products/womens-faux-fur-jacket-cardigan?variant=44335229468726)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Beige_1.jpg?v=1784813409
-    Price: $117.00 USD
+    Price: $90.00 USD
   - [Beige / X-Large](https://lovedug.com/products/womens-faux-fur-jacket-cardigan?variant=46965935210550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Beige_1.jpg?v=1784813409
-    Price: $120.00 USD
+    Price: $90.00 USD
 - [Love Dug | Festive Tabletop Christmas Tree – Mini PVC Tree](https://lovedug.com/products/festive-table-top-christmas-tree): Mini festive tabletop Christmas tree with fluffable PVC branches and included accessories. Available in 11.8". Indoor and covered outdoor use. Shop Love Dug.
-  Updated: 2026-11-28T10:44:35Z
+  Updated: 2026-11-30T11:40:54Z
   Vendor: Love Dug
   Product Type: Festive Tabletop Christmas Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/ColourA.jpg?v=1784813344
   Price: $57.00 USD
 - [Love Dug | Rustic Wooden Cookbook Stand – Foldable Wood Holder](https://lovedug.com/products/rustic-wooden-cookbook-stand): Carbonized solid wood cookbook stand with rustic farmhouse grain. Holds hardcovers, tablets, and sheet music. Tool-free assembly, folds flat. Shop Love Dug.
-  Updated: 2026-11-25T23:51:04Z
+  Updated: 2026-11-30T11:40:54Z
   Vendor: Love Dug
   Product Type: Rustic Wooden Cookbook Stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/RusticStand.jpg?v=1784813272
   Price: $44.00 USD
 - [Love Dug | Portable Home Theater Projector – Smart HD Mini](https://lovedug.com/products/portable-home-theater-projector): Portable-size smart projector with Android 11, Wi-Fi 6, Bluetooth 5.0, and 720p native resolution. 40–130 inch screen, ~0.5 kg. Shop at Love Dug.
-  Updated: 2026-11-28T00:28:21Z
+  Updated: 2026-11-30T11:40:53Z
   Vendor: Love Dug
   Product Type: Portable Home Theater Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/BlackandWhite.jpg?v=1784813179
   Price: $123.01 USD
 - [Love Dug | Durable AirTag Case – IPX8 Waterproof, 4-Pack](https://lovedug.com/products/durable-airtag-case): IPX8 waterproof silicone AirTag case with 360° scratch and drop protection. 4 cases + 4 keychains included. Fits 1st and 2nd gen. Shop Love Dug.
-  Updated: 2026-11-25T23:51:04Z
+  Updated: 2026-12-06T13:37:51Z
   Vendor: Love Dug
   Product Type: Durable AirTag Case
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/AirTags.jpg?v=1784812982
   - [Black Green Pink Red (1 Each)](https://lovedug.com/products/durable-airtag-case?variant=46965927804982)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/AirTags.jpg?v=1784812982
     Price: $27.00 USD
   - [Black White Blue Pink (1 Each)](https://lovedug.com/products/durable-airtag-case?variant=44335229698102)
@@ -190,11 +190,11 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/black_white_blue_pink.png?v=1786641036
     Price: $27.00 USD
   - [Black Blue (2 Each)](https://lovedug.com/products/durable-airtag-case?variant=46965927837750)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/blackblue.png?v=1786641051
     Price: $30.00 USD
 - [Love Dug | Gourmet Cooking Oil Sprayer – 500 ml Mist & Pour](https://lovedug.com/products/gourmet-cooking-oil-sprayer): 500 ml refillable cooking oil sprayer with fine mist and smooth pour. Wide-mouth refill, food-safe, leak-resistant. Hand wash only. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-04T07:47:46Z
   Vendor: Love Dug
   Product Type: Gourmet Cooking Oil Sprayer
   Availability: Available
@@ -212,7 +212,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Green_ddbf6e2d-48b0-4466-9ac8-1074f958353a.jpg?v=1784800944
     Price: $15.00 USD
 - [Love Dug | Rechargeable Motion Sensor Light Bar – Wireless LED](https://lovedug.com/products/rechargeable-motion-sensor-light-bar): Rechargeable motion sensor light bar with magnetic mount. Perfect for closets, stairs, and cabinets. Zero wiring, modern design. Shop Love Dug.
-  Updated: 2026-11-25T23:51:04Z
+  Updated: 2026-11-30T11:40:51Z
   Vendor: Love Dug
   Product Type: Rechargeable Motion Sensor Light Bar
   Availability: Available
@@ -273,8 +273,57 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/50cm.jpg?v=1784800811
     Price: $39.00 USD
+- [Love Dug | Waterproof Diaper Bag Pouch – Wet/Dry TPU Tote](https://lovedug.com/products/waterproof-diaper-bag-pouch): Waterproof wet/dry diaper bag pouch with sealed leakproof compartment and zippered dry section. TPU material, machine washable, holds 5–7 diapers. Shop Love Dug.
+  Updated: 2026-12-04T12:07:12Z
+  Vendor: Love Dug
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WH85.jpg?v=1784892552
+  - [UFO](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335231696950)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W169_8af9482e-81bd-45c5-ae97-2c6075ee2e63.jpg?v=1784892563
+    Price: $18.00 USD
+  - [Unicorn](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335231729718)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W199_99d18c01-2956-42bd-9acb-65fbf8b20a7d.jpg?v=1784892603
+    Price: $21.00 USD
+  - [Snowman](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335231762486)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W214.jpg?v=1784892552
+    Price: $23.00 USD
+  - [Foxes](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335231828022)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WH14.jpg?v=1784892552
+    Price: $19.00 USD
+  - [Jungle](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335231991862)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WH61.jpg?v=1784892552
+    Price: $21.00 USD
+  - [Princess](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=49252951195702)
+    Availability: Available
+    Price: $20.00 USD
+  - [Forest](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335232188470)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W127.jpg?v=1784892552
+    Price: $17.00 USD
+  - [Mountain](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335232385078)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W155.jpg?v=1784892552
+    Price: $20.00 USD
+  - [Teddies](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335232548918)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W179.jpg?v=1784892552
+    Price: $21.00 USD
+  - [Spaceships](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335232679990)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W161.jpg?v=1784892552
+    Price: $21.00 USD
+  - [Roses](https://lovedug.com/products/waterproof-diaper-bag-pouch?variant=44335232909366)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WH85.jpg?v=1784892552
+    Price: $21.00 USD
 - [Love Dug | Handheld Milk Frother – USB Rechargeable, 3-Speed](https://lovedug.com/products/handheld-electric-coffee-milk-frother): Upgrade your coffee with this cordless handheld milk frother. USB rechargeable, 3-speed stainless steel whisk for silky lattes, matcha & cocoa. Shop now at Love Dug.
-  Updated: 2026-11-25T23:51:02Z
+  Updated: 2026-12-02T10:32:53Z
   Vendor: Love Dug
   Product Type: Handheld Electric Coffee Milk Frother
   Availability: Available
@@ -292,7 +341,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Love_Dug_Main_Image_1_green-2_f608b33b-6955-4afb-a191-416fa5bc6877.jpg?v=1775726362
     Price: $18.00 USD
 - [Love Dug | Clip-On Running & Cycling Safety Lights – 5 LED](https://lovedug.com/products/clip-on-running-cycling-safety-lights): 5-LED clip-on safety light for runners, cyclists, and hikers. Weather and water resistant, 3 modes, up to 96 hours runtime. Batteries included. Shop Love Dug.
-  Updated: 2026-11-25T23:51:02Z
+  Updated: 2026-12-02T08:10:20Z
   Vendor: Love Dug
   Product Type: Clip-On Running & Cycling Safety Lights
   Availability: Available
@@ -300,7 +349,7 @@
   - [1](https://lovedug.com/products/clip-on-running-cycling-safety-lights?variant=44335233171510)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/1pc.jpg?v=1784800416
-    Price: $18.00 USD
+    Price: $24.00 USD
   - [2](https://lovedug.com/products/clip-on-running-cycling-safety-lights?variant=44335233204278)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/2pcs.jpg?v=1784800416
@@ -318,14 +367,14 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/8pcs.jpg?v=1784800416
     Price: $72.00 USD
 - [Love Dug | 7-in-1 Pilates Reformer Home Workout System](https://lovedug.com/products/7-in-1-pilates-reformer-home-workout-system): 7-in-1 pilates reformer for home with stepper, glute trainer, ab machine, resistance bands, and core board. Foldable, adjustable, fits 5'0" to 6'5". Shop Love Dug.
-  Updated: 2026-11-25T23:51:02Z
+  Updated: 2026-11-30T11:40:48Z
   Vendor: Love Dug
   Product Type: 7-in-1 Pilates Reformer Home Workout System
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Pilates.jpg?v=1784800302
   Price: $126.00 USD
 - [Love Dug | Leash-Attachable Dog Poop Kit "Pop Art"](https://lovedug.com/products/leash-attachable-dog-poop-kit-pop-art): Rainbow print dog poop bag holder with pop art design. For leash attachment. Bold, fashion-forward style for daily dog walks. Bags not included. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Leash-Attachable Dog Poop Kit "Pop Art"
   Availability: Available
@@ -359,7 +408,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/GreyVIP.jpg?v=1784799771
     Price: $13.00 USD
 - [Love Dug | Cozy Cable Knit Leg Warmers "Classics"](https://lovedug.com/products/cozy-cable-knit-leg-warmers-classics): Classic knit leg warmers in acrylic and cotton. 42 cm and three colors (white, black, gray). Tall tube, warm, breathable. Shop Love Dug.
-  Updated: 2026-11-25T23:51:02Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Cozy Cable Knit Leg Warmers "Classics"
   Availability: Available
@@ -377,7 +426,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Black-42cm_3b4252a8-cffc-4cc0-b323-31cae634462f.jpg?v=1783506601
     Price: $14.00 USD
 - [Love Dug | Furry Touchscreen Women's Gloves – Plush & Warm](https://lovedug.com/products/furry-touchscreen-womens-gloves): Furry touchscreen winter gloves for women with fleece lining, plush decoration, and windproof design. Cold-resistant, stylish. Shop Love Dug.
-  Updated: 2026-11-26T00:26:08Z
+  Updated: 2026-12-02T10:32:52Z
   Vendor: Love Dug
   Product Type: Furry Touchscreen Women's Gloves
   Availability: Available
@@ -399,14 +448,14 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Jiaotangse.jpg?v=1783505787
     Price: $18.00 USD
 - [Love Dug | 10 Colors DIY Semi-Permanent Gel Nail Kit](https://lovedug.com/products/10-colors-diy-semi-permanent-gel-nail-kit): 10-color gel nail kit with UV/LED lamp, electric nail drill, poly extension gel, base and top coat. Soak-off formula, CE . Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-05T17:36:31Z
   Vendor: Love Dug
   Product Type: 10 Colors DIY Semi-Permanent Gel Nail Kit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/10_Colours.jpg?v=1783505399
-  Price: $103.00 USD
+  Price: $92.00 USD
 - [Love Dug | Non-Stick Mini Waffle Maker & Griddle Set – 4-Inch](https://lovedug.com/products/non-stick-mini-waffle-maker): Non-stick mini waffle maker and griddle set with 4-inch nonstick plates, even heating, and quick heat-up. PFAS free, recipe guide included. Shop Love Dug.
-  Updated: 2026-11-29T21:07:06Z
+  Updated: 2026-12-04T12:07:01Z
   Vendor: Love Dug
   Product Type: Non-Stick Mini Waffle Maker
   Availability: Available
@@ -424,10 +473,10 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Black_9893e898-77e5-4934-994c-a4a90af01994.jpg?v=1783504291
     Price: $399.00 USD
   - [Red/Aqua/White 3 Pack](https://lovedug.com/products/non-stick-mini-waffle-maker?variant=47189337112630)
-    Availability: Not Available
-    Price: $400.00 USD
+    Availability: Available
+    Price: $81.00 USD
 - [Love Dug | Resistance Workout & Stretch Bands](https://lovedug.com/products/resistance-workout-stretch-bands): Silicone resistance bands with 5 color-coded levels (10–40 lb). For squats, bridges, pilates, yoga. Includes carry bag. Unisex. Shop Love Dug.
-  Updated: 2026-11-26T21:23:06Z
+  Updated: 2026-12-06T07:24:22Z
   Vendor: Love Dug
   Product Type: Resistance Workout & Stretch Bands
   Availability: Available
@@ -439,7 +488,7 @@
   - [15LB](https://lovedug.com/products/resistance-workout-stretch-bands?variant=45569837137974)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Cherry_Powder_15lb_b8a401c6-002e-4ddc-81a2-6352c3ffa791.jpg?v=1783438774
-    Price: $11.00 USD
+    Price: $13.00 USD
   - [20LB](https://lovedug.com/products/resistance-workout-stretch-bands?variant=45569837072438)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Purple_Pink_c6ae6d48-0c5b-4545-8b5e-a32c912da9e6.jpg?v=1783438793
@@ -453,7 +502,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Grape_Purple_b56ac1ac-cfa5-47a5-ae1c-583b629f8f73.jpg?v=1783438824
     Price: $12.00 USD
 - [Love Dug | Premium Replacement Handbag Straps](https://lovedug.com/products/premium-replacement-handbag-straps): Adjustable PU leather replacement bag strap, 120 cm long, 1.2 cm wide. Works with crossbody bags, shoulder bags, and totes. Multicolor options. Shop Love Dug.
-  Updated: 2026-11-27T14:21:45Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Premium Replacement Handbag Straps
   Availability: Available
@@ -495,7 +544,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Purple_30cb3f89-09fe-4676-ab11-8f8e5da494f3.jpg?v=1786460163
     Price: $6.00 USD
 - [Love Dug | Christmas Fluffy House Slippers – Reindeer/Gingerbread](https://lovedug.com/products/christmas-fluffy-reindeer-house-slippers): Fluffy Christmas reindeer slippers with flannel upper, plush insole, PVC outsole, and festive animal print design. Indoor use. Runs small, size up. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Christmas Fluffy House Slippers – Reindeer/Gingerbread
   Availability: Available
@@ -541,7 +590,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Dark_Green.jpg?v=1783437336
     Price: $31.00 USD
 - [Love Dug | Women's Western Mid-Calf Embroidered Cowboy Boots](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots): Embroidered western cowboy boots for women with pointed toe, square heel, nubuck upper, microfiber lining, and side zipper. True to size. Shop Love Dug.
-  Updated: 2026-11-25T23:51:04Z
+  Updated: 2026-12-02T10:32:52Z
   Vendor: Love Dug
   Product Type: Women's Western Mid-Calf Embroidered Cowboy Boots
   Availability: Available
@@ -549,101 +598,101 @@
   - [Pink / 36 (23 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837613622)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Pink / 37  (23.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837646390)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Pink / 38  (24 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837679158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Pink / 39 (24.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837711926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Pink / 40 (25 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837744694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Pink / 41 (25.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837777462)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Pink / 42 (26 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837810230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Pink / 43 (26.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837842998)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Pink_fe7341b4-b795-4c79-b77f-1414e6f67dda.jpg?v=1783430375
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Khaki / 36 (23 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837351478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $90.00 USD
+    Price: $91.00 USD
   - [Khaki / 37  (23.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837384246)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Khaki / 38  (24 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837417014)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Khaki / 39 (24.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837449782)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Khaki / 40 (25 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837482550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Khaki / 41 (25.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837515318)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Khaki / 42 (26 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837548086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Khaki / 43 (26.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837580854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Khaki.jpg?v=1783430327
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 36 (23 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837875766)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 37  (23.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837908534)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 38  (24 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837941302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 39 (24.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684837974070)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 40 (25 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684838006838)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 41 (25.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684838039606)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 42 (26 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684838072374)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
   - [Brown / 43 (26.5 cm)](https://lovedug.com/products/womens-western-mid-calf-embroidered-cowboy-boots?variant=45684838105142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Embroidered_Dark_Brown_82c6e4d9-2f49-4b32-a0c8-95170a8d7934.jpg?v=1783430393
-    Price: $96.00 USD
+    Price: $97.00 USD
 - [Love Dug | Silicone Wedding Rings "Love Bands"](https://lovedug.com/products/silicone-wedding-rings-love-bands): Hypoallergenic silicone wedding rings. Flexible, lightweight, 4 mm wide. Perfect for sports, workouts, and daily wear. Shop Love Dug.
-  Updated: 2026-11-25T23:51:02Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Silicone Wedding Rings "Love Bands"
   Availability: Available
@@ -816,30 +865,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Pink_2d980a49-d43e-4ce2-8dd2-b06c92a928a6.jpg?v=1783428289
     Price: $13.00 USD
-- [Love Dug | Leash-Attachable Dog Poop Kit – Neighborhood-Friendly](https://lovedug.com/products/leash-attachable-dog-poop-kit): Clip-on polyester dog poop bag dispenser with zippered pouch, carabiner clip, and hook & loop leash straps. Lightweight, neighborhood-friendly. 4 colors. Shop Love Dug.
-  Updated: 2026-11-25T23:51:02Z
-  Vendor: Love Dug
-  Product Type: Leash-Attachable Dog Poop Kit
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Red.jpg?v=1783424848
-  - [Red](https://lovedug.com/products/leash-attachable-dog-poop-kit?variant=45725344464950)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Red.jpg?v=1783424848
-    Price: $15.00 USD
-  - [Green](https://lovedug.com/products/leash-attachable-dog-poop-kit?variant=45725344497718)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Green.jpg?v=1783424849
-    Price: $15.00 USD
-  - [Purple](https://lovedug.com/products/leash-attachable-dog-poop-kit?variant=45725344530486)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Purple.jpg?v=1783424848
-    Price: $9.00 USD
-  - [Blue](https://lovedug.com/products/leash-attachable-dog-poop-kit?variant=45725344563254)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Blue.jpg?v=1783424848
-    Price: $15.00 USD
 - [Love Dug | Mini Handheld Travel Iron](https://lovedug.com/products/mini-handheld-travel-iron): Mini handheld travel iron with 360° ironing, dry and wet modes, 30-second heat-up, and USB power. Aluminum soleplate, 32 W. Fits in any bag. Shop Love Dug.
-  Updated: 2026-11-25T23:51:01Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Mini Handheld Travel Iron
   Availability: Available
@@ -853,7 +880,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/White_12fe8a40-6e91-4a0c-8f74-7886ea1fa370.jpg?v=1783260494
     Price: $71.00 USD
 - [Love Dug | Portable Travel Laundry Washing Machine – Cordless](https://lovedug.com/products/portable-travel-laundry-washing-machine): Cordless mini washing machine with 4000mAh battery. Up to 20 washes per charge, 1-liter capacity, one-button use for delicates. Shop Love Dug.
-  Updated: 2026-11-25T23:51:00Z
+  Updated: 2026-12-04T21:28:17Z
   Vendor: Love Dug
   Product Type: Portable Travel Laundry Washing Machine
   Availability: Available
@@ -861,13 +888,13 @@
   - [Sky Blue](https://lovedug.com/products/portable-travel-laundry-washing-machine?variant=46793798877238)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Aqua_Blue.jpg?v=1783259524
-    Price: $56.00 USD
+    Price: $62.00 USD
   - [White](https://lovedug.com/products/portable-travel-laundry-washing-machine?variant=46793798910006)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/White.jpg?v=1783259542
-    Price: $62.00 USD
+    Price: $63.00 USD
 - [Love Dug | Thermal Touchscreen Men's Gloves – Waterproof Warm](https://lovedug.com/products/thermal-touchscreen-mens-gloves): Waterproof, windproof thermal touchscreen men's gloves with fleece lining. Fleece + cotton + polyester. For running, hiking, skiing. Black and Gray. Shop Love Dug.
-  Updated: 2026-11-25T23:51:02Z
+  Updated: 2026-12-04T11:10:46Z
   Vendor: Love Dug
   Product Type: Thermal Touchscreen Men's Gloves
   Availability: Available
@@ -875,44 +902,44 @@
   - [Black / M](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427423798)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Black_e24b8c7d-460f-4361-836f-3d12d861840c.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
   - [Black / L](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427259958)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Black_e24b8c7d-460f-4361-836f-3d12d861840c.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
   - [Black / XL](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427456566)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Black_e24b8c7d-460f-4361-836f-3d12d861840c.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
   - [Black / XXL](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427292726)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Black_e24b8c7d-460f-4361-836f-3d12d861840c.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
   - [Gray / M](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427391030)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Grey_9e915c80-be88-4231-9b97-9fb7c2584f1d.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
   - [Gray / L](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427325494)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Grey_9e915c80-be88-4231-9b97-9fb7c2584f1d.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
   - [Gray / XL](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427358262)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Grey_9e915c80-be88-4231-9b97-9fb7c2584f1d.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
   - [Gray / XXL](https://lovedug.com/products/thermal-touchscreen-mens-gloves?variant=46964427227190)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Grey_9e915c80-be88-4231-9b97-9fb7c2584f1d.jpg?v=1784797407
-    Price: $24.00 USD
+    Price: $25.00 USD
 - [Love Dug | Deep Tissue Neck Massage Pillow](https://lovedug.com/products/deep-tissue-neck-massage-pillow): Neck massage pillow with heated hot compress, vibration, and stretch traction. Air cotton memory core, ergonomic design, 3 heat + 3 vibration levels. CE . Shop Love Dug.
-  Updated: 2026-11-25T23:43:10Z
+  Updated: 2026-12-04T11:10:47Z
   Vendor: Love Dug
   Product Type: Deep Tissue Neck Massage Pillow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/NeckMassager.jpg?v=1784798784
-  Price: $99.00 USD
+  Price: $101.00 USD
 - [Love Dug | Women's Western Mid-Calf Retro Cowboy Boots](https://lovedug.com/products/womens-western-mid-calf-retro-cowboy-boots): Retro slip-on western cowboy boots for women. Pointed toe, square heel, PU leather, microfiber lining, rubber outsole, rivet detail. True to size. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-02T12:01:21Z
   Vendor: Love Dug
   Product Type: Women's Western Mid-Calf Retro Cowboy Boots
   Availability: Available
@@ -1038,7 +1065,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Retro_Black_3147787e-3361-4a89-b9a3-83ebb26b8bed.jpg?v=1786634704
     Price: $100.00 USD
 - [Love Dug | Warm Fur-Lined Winter Boots – Cozy Ankle, Slip-On](https://lovedug.com/products/warm-fur-lined-winter-boots): Warm fur-lined winter ankle boots for women. Flannel upper, soft lined interior, flat heel, rubber outsole, slip-on design. True to size. Shop Love Dug.
-  Updated: 2026-11-25T23:51:01Z
+  Updated: 2026-12-04T00:15:04Z
   Vendor: Love Dug
   Product Type: Warm Fur-Lined Winter Boots
   Availability: Available
@@ -1050,7 +1077,7 @@
   - [Khaki / 37](https://lovedug.com/products/warm-fur-lined-winter-boots?variant=47188586332214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Khaki_9887dcd7-cb07-44b6-9e34-5045b16fba5a.jpg?v=1786636625
-    Price: $62.00 USD
+    Price: $65.00 USD
   - [Khaki / 38](https://lovedug.com/products/warm-fur-lined-winter-boots?variant=47188586364982)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Khaki_9887dcd7-cb07-44b6-9e34-5045b16fba5a.jpg?v=1786636625
@@ -1116,7 +1143,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Brown_af4e6e7d-8cd5-4c64-b407-e3ce75b2475e.jpg?v=1786636625
     Price: $69.00 USD
 - [Love Dug | 12-Piece Silicone Kitchen Set – Wooden Handles + Holder](https://lovedug.com/products/food-grade-silicone-kitchen-set): 12-piece silicone kitchen utensil set with wooden handles and storage holder. Heat resistant, nonstick safe, compact design. Eco-friendly materials. Shop Love Dug.
-  Updated: 2026-11-25T23:51:00Z
+  Updated: 2026-12-02T10:32:50Z
   Vendor: Love Dug
   Product Type: Food-Grade Silicone Kitchen Set
   Availability: Available
@@ -1150,7 +1177,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Green_a90d6506-26e6-4fb9-af69-e1099b116e50.png?v=1786627544
     Price: $53.00 USD
 - [Love Dug | Salon-Perfect Press-On Nails](https://lovedug.com/products/salon-perfect-press-on-nails): 24-piece salon press-on nails in short almond shape. Lightweight ABS, multiple designs available. Easy application, gentle removal. Shop Love Dug.
-  Updated: 2026-11-25T23:51:04Z
+  Updated: 2026-12-04T11:10:51Z
   Vendor: Love Dug
   Product Type: Salon-Perfect Press-On Nails
   Availability: Available
@@ -1158,41 +1185,41 @@
   - [Seashells](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282175542)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/3XB1-14292.png?v=1786629397
-    Price: $20.00 USD
+    Price: $21.00 USD
   - [Ocean](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282077238)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Z1060_6f8299a1-b2bc-4bff-90a6-f1dd6919fe86.png?v=1786629354
-    Price: $19.00 USD
+    Price: $20.00 USD
   - [Citrus](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282110006)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WY821_3f7ee245-93ed-42ec-9321-4516d142de96.png?v=1786629366
-    Price: $18.00 USD
+    Price: $19.00 USD
   - [Beach](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282142774)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/HZ0402.png?v=1786629383
-    Price: $16.00 USD
+    Price: $17.00 USD
   - [Pink](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282208310)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/2XB1-14310.png?v=1786629414
-    Price: $19.00 USD
+    Price: $20.00 USD
   - [Black & Gold](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282273846)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/1XB1-13061.png?v=1786629513
-    Price: $15.00 USD
+    Price: $16.00 USD
   - [Emerald](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282306614)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/W1970.png?v=1786629534
-    Price: $16.00 USD
+    Price: $17.00 USD
   - [Romance](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282339382)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WY224.png?v=1786629547
-    Price: $19.00 USD
+    Price: $20.00 USD
   - [Strawberries](https://lovedug.com/products/salon-perfect-press-on-nails?variant=47228282241078)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/JP3740_d928bfc4-a9bd-4353-8b09-9c968dd3994c.png?v=1786630766
-    Price: $16.00 USD
+    Price: $17.00 USD
 - [Love Dug | Cozy Fireplace Flame Diffuser & Humidifier](https://lovedug.com/products/cozy-fireplace-flame-air-diffuser-humidifier): Fireplace flame aroma diffuser with 280 ml tank, remote control, 6/8/10-hour timer, rainbow LED modes, and auto shutoff. Type-C powered. Shop Love Dug.
-  Updated: 2026-11-25T23:51:00Z
+  Updated: 2026-12-04T11:09:10Z
   Vendor: Love Dug
   Product Type: Cozy Fireplace Flame Air Diffuser & Humidifier
   Availability: Available
@@ -1200,7 +1227,7 @@
   - [Dark Wood Grain](https://lovedug.com/products/cozy-fireplace-flame-air-diffuser-humidifier?variant=48288275431478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/DeepWoodgrain_98c7e02d-32b6-49fe-9b9d-4f57843e45c0.jpg?v=1792837165
-    Price: $91.00 USD
+    Price: $90.00 USD
   - [Light Wood Grain](https://lovedug.com/products/cozy-fireplace-flame-air-diffuser-humidifier?variant=48288275398710)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/LightWoodgrain_f9e8320b-b9c0-4a6d-bcf1-eb5fdff38891.jpg?v=1792837165
@@ -1214,14 +1241,14 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/White_2a54c125-4dd6-4516-b970-cf8488ee69c3.jpg?v=1792837165
     Price: $85.00 USD
 - [Love Dug | Cozy Cable Knit Leg Warmers "Pink"](https://lovedug.com/products/cozy-cable-knit-leg-warmers-pink): Cozy knit leg warmers for women in a solid color with hollowed-out heel design. Polyester, knee-high, Y2K-inspired. Perfect for layering and everyday styling. Shop Love Dug.
-  Updated: 2026-11-25T23:51:01Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Cozy Cable Knit Leg Warmers "Pink"
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Pink_8fab5c9d-ebaf-4948-b6f7-b97099db92cd.jpg?v=1792992304
   Price: $18.00 USD
 - [Love Dug | Fleece Touchscreen Women's Gloves – Warm Lined](https://lovedug.com/products/fleece-touchscreen-womens-gloves): Warm cotton winter gloves for women with velvet fleece lining and touchscreen-compatible fingertips. Thickened design for cold weather. Shop Love Dug.
-  Updated: 2026-11-25T23:51:03Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Fleece Touchscreen Women's Gloves
   Availability: Available
@@ -1247,7 +1274,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Khaki_692bf1d4-7a19-40ee-bffd-7fa54b6c6ff9.jpg?v=1786616622
     Price: $20.00 USD
 - [Love Dug | Compact 2-in-1 Travel Iron & Steamer](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer): Compact 2-in-1 travel iron and steamer with 180° rotation, 200°C max temp, 30-second heat-up, and 110–240V worldwide voltage. 50 ml tank. Shop Love Dug.
-  Updated: 2026-11-25T23:51:00Z
+  Updated: 2026-12-04T07:46:28Z
   Vendor: Love Dug
   Product Type: Compact 2-in-1 Travel Iron & Steamer
   Availability: Available
@@ -1255,37 +1282,37 @@
   - [Green / EU](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885534262)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardGreen.jpg?v=1786642081
-    Price: $66.00 USD
+    Price: $67.00 USD
   - [Green / UK](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885435958)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardGreen.jpg?v=1786642081
-    Price: $69.00 USD
+    Price: $70.00 USD
   - [Green / AU](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885468726)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardGreen.jpg?v=1786642081
-    Price: $67.00 USD
+    Price: $68.00 USD
   - [Green / US](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885501494)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardGreen.jpg?v=1786642081
-    Price: $66.00 USD
+    Price: $67.00 USD
   - [White / EU](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885304886)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardWhite.jpg?v=1786642081
-    Price: $66.00 USD
+    Price: $67.00 USD
   - [White / UK](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885337654)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardWhite.jpg?v=1786642081
-    Price: $69.00 USD
+    Price: $70.00 USD
   - [White / AU](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885370422)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardWhite.jpg?v=1786642081
-    Price: $67.00 USD
+    Price: $68.00 USD
   - [White / US](https://lovedug.com/products/compact-2-in-1-travel-iron-steamer?variant=48437885403190)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/StandardWhite.jpg?v=1786642081
-    Price: $68.00 USD
+    Price: $69.00 USD
 - [Love Dug | Festive Dog & Cat Holiday Costumes – Hat & Bib Set](https://lovedug.com/products/festive-dog-cat-holiday-costumes): Festive Christmas costume set for dogs and cats. Soft polyester-cotton hat and bandana bib for pets up to 15 kg. Shop pet holiday costumes at Love Dug.
-  Updated: 2026-11-25T23:51:00Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Festive Dog & Cat Holiday Costumes
   Availability: Available
@@ -1323,7 +1350,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/GreenBib.png?v=1786611868
     Price: $13.00 USD
 - [Love Dug | Soft Laundry Bags for Shoes – Mesh Shoe Wash Bag](https://lovedug.com/products/soft-laundry-bags-for-shoes): Protect your sneakers in the wash with these soft mesh shoe laundry bags. Zippered, breathable polyester doubles as a storage pouch. Shop shoe wash bags at Love Dug.
-  Updated: 2026-11-25T23:51:00Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: Soft Laundry Bags for Shoes
   Availability: Available
@@ -1345,7 +1372,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Yellow_2.png?v=1786609727
     Price: $45.00 USD
 - [Love Dug | Aesthetic Scented Dried Flower – Real Preserved Botanicals](https://lovedug.com/products/aesthetic-scented-dried-flowers): Natural dried flowers arranged and made from real preserved botanicals including hydrangea. For drawers, closets, shelves, and gifting. Colors vary naturally. Shop Love Dug.
-  Updated: 2026-11-25T23:51:02Z
+  Updated: 2026-11-30T11:40:26Z
   Vendor: Love Dug
   Product Type: Aesthetic Scented Dried Flowers
   Availability: Available
@@ -1375,7 +1402,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/M-34_a56e2b8d-b174-42bb-ba34-9d8c021659dc.jpg?v=1786436388
     Price: $28.00 USD
 - [Love Dug | "Carbage" Can with Lid – Portable Car Trash Bin](https://lovedug.com/products/carbage-can-with-lid): Compact car trash can with press-open lid and auto-rebound closure. Waterproof plastic, supports liner bags. Black, Pink, White. Shop Love Dug.
-  Updated: 2026-11-25T23:51:01Z
+  Updated: 2026-12-02T10:32:51Z
   Vendor: Love Dug
   Product Type: "Carbage" Can with Lid / Bags Included
   Availability: Available
@@ -1395,8 +1422,15 @@
   - [Extra Garbage Bags x 20 (1 Roll)](https://lovedug.com/products/carbage-can-with-lid?variant=48612309631030)
     Availability: Available
     Price: $11.00 USD
+- [Love Dug | Mini Travel Detangling Hair Brushes, 12-Pack](https://lovedug.com/products/mini-travel-detangling-hair-brush-set-12-pack): Keep a mini detangling brush in your carry-on, handbag, or desk drawer. Our 12-pack pairs soft bristles with a nonslip grip for everyday touch-ups.
+  Updated: 2026-12-02T21:52:08Z
+  Vendor: Love Dug
+  Product Type: Mini Travel Detangling Hair Brush Set — 12-Pack
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Multicolor_1.png?v=1796026956
+  Price: $45.00 USD
 - [Love Dug | Swedish Dishcloths for Kitchen — 6-Pack](https://lovedug.com/products/swedish-dishcloths): Make everyday cleanup a little lovelier. Shop reusable Swedish dishcloths in a 6-pack, made with cellulose and cotton. Choose from four pattern options.
-  Updated: 2026-11-25T22:52:28Z
+  Updated: 2026-11-30T11:40:25Z
   Vendor: Love Dug
   Product Type: Swedish Dishcloths for Kitchen — 6-Pack
   Availability: Available
@@ -1418,7 +1452,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WesternAztec2Pattern.png?v=1795627393
     Price: $18.00 USD
 - [Love Dug | Korean-Style Exfoliating Body Mitts, 8 × 5.5 in](https://lovedug.com/products/korean-style-exfoliating-body-mitts): Bring a little polish to your shower ritual. Korean-style exfoliating body mitts help lift surface dead skin. Explore three color and pattern options.
-  Updated: 2026-11-26T07:29:11Z
+  Updated: 2026-12-03T12:42:29Z
   Vendor: Love Dug
   Product Type: Korean-Style Exfoliating Body Mitts
   Availability: Available
@@ -1434,13 +1468,13 @@
   - [Pink, Black & Leopard / 8 x 5.5 in](https://lovedug.com/products/korean-style-exfoliating-body-mitts?variant=49152774176822)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Leopard_1c9ef047-aa89-444c-b80b-fe4d2d9da19d.png?v=1795626840
-    Price: $39.00 USD
+    Price: $40.00 USD
   - [3 Colors / 8 x 5.5 in](https://lovedug.com/products/korean-style-exfoliating-body-mitts?variant=49152774209590)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/3Colours.png?v=1795626840
     Price: $26.00 USD
 - [Love Dug | Snowflake LED Christmas String Lights — 9.8 ft](https://lovedug.com/products/snowflake-led-christmas-string-lights): Bring a little winter glow home with 9.8 ft snowflake Christmas string lights. Discover 20 LEDs, steady or flashing modes, and three light-color options.
-  Updated: 2026-11-27T00:40:55Z
+  Updated: 2026-12-05T11:22:51Z
   Vendor: Love Dug
   Product Type: Snowflake LED Christmas String Lights
   Availability: Available
@@ -1448,17 +1482,17 @@
   - [Warm White / 9.8 ft](https://lovedug.com/products/snowflake-led-christmas-string-lights?variant=49152848068662)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WarmWhite.png?v=1795621257
-    Price: $30.00 USD
+    Price: $27.00 USD
   - [White / 9.8 ft](https://lovedug.com/products/snowflake-led-christmas-string-lights?variant=49152848101430)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/White_a7d91ea8-2c0b-4ef6-a4c6-1bf16cdd6216.png?v=1795621258
-    Price: $30.00 USD
+    Price: $27.00 USD
   - [Multicolor / 9.8 ft](https://lovedug.com/products/snowflake-led-christmas-string-lights?variant=49152848134198)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Multicolor.png?v=1795621258
-    Price: $30.00 USD
+    Price: $27.00 USD
 - [Love Dug | Retro Hot Air Popcorn Maker — Oil-Free](https://lovedug.com/products/retro-hot-air-popcorn-maker): Bring movie-night charm home with our retro hot air popcorn maker. Pop without added oil, then finish with butter, salt, or your favorite seasonings.
-  Updated: 2026-11-29T21:07:07Z
+  Updated: 2026-12-03T09:45:57Z
   Vendor: Love Dug
   Product Type: Retro Hot Air Popcorn Maker
   Availability: Available
@@ -1470,11 +1504,11 @@
   - [Hot Air Vintage / White And Red](https://lovedug.com/products/retro-hot-air-popcorn-maker?variant=49152849805366)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/WhiteandRedHotAirVintage.png?v=1795625010
-    Price: $149.00 USD
+    Price: $114.00 USD
   - [Hot Air Retro / Black](https://lovedug.com/products/retro-hot-air-popcorn-maker?variant=49152849838134)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/BlackHotAirRetro.png?v=1795625010
-    Price: $73.00 USD
+    Price: $77.00 USD
   - [Hot Air Retro / Red](https://lovedug.com/products/retro-hot-air-popcorn-maker?variant=49152849870902)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/RedHotAirRetro.png?v=1795625010
@@ -1482,9 +1516,9 @@
   - [Hot Air Vintage / Red](https://lovedug.com/products/retro-hot-air-popcorn-maker?variant=49152849903670)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/RedHotAirVintage.png?v=1795625010
-    Price: $135.00 USD
+    Price: $105.00 USD
 - [Love Dug | 8-Piece Packing Cubes & Travel Organizer Set](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set): Pack a little more thoughtfully with an 8-piece travel organizer set. Explore packing cubes, matching pouches, and eight prints for your next getaway.
-  Updated: 2026-11-28T19:25:31Z
+  Updated: 2026-12-05T23:39:04Z
   Vendor: Love Dug
   Product Type: 8-Piece Packing Cubes & Travel Organizer Set
   Availability: Available
@@ -1492,37 +1526,37 @@
   - [Blue Flowers](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069350966)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/BlueFlowers.png?v=1795620351
-    Price: $48.00 USD
+    Price: $43.00 USD
   - [Khaki Checkered](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069383734)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/KhakiCheckered.png?v=1795620350
-    Price: $48.00 USD
+    Price: $43.00 USD
   - [Blue Checkered](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069416502)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/BlackCheckered.png?v=1795620351
-    Price: $51.00 USD
+    Price: $46.00 USD
   - [Bow Flowers](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069449270)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/BowFlowers.png?v=1795620351
-    Price: $48.00 USD
+    Price: $46.00 USD
   - [Cherry Bows](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069482038)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/CherryBows.png?v=1795620351
-    Price: $46.00 USD
+    Price: $23.00 USD
   - [Leopard](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069514806)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Leopard_70d7cf49-b398-4f36-a83d-9d692d1f291b.png?v=1795620351
-    Price: $48.00 USD
+    Price: $43.00 USD
   - [Black White Checkered](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069547574)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/BlackWhiteCheckered.png?v=1795620351
-    Price: $51.00 USD
+    Price: $46.00 USD
   - [Green Checkered](https://lovedug.com/products/8-piece-packing-cubes-travel-organizer-set?variant=49153069580342)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/GreenCheckered.png?v=1795620351
-    Price: $51.00 USD
+    Price: $46.00 USD
 - [Love Dug | Adjustable Tennis Necklace, Gold or Silver Plated](https://lovedug.com/products/adjustable-tennis-necklace): Shop an adjustable tennis necklace in 14K gold-plated or silver-plated finishes. Choose 2 mm or 3 mm stones, with a 13-inch length and 2-inch extender.
-  Updated: 2026-11-25T23:05:07Z
+  Updated: 2026-12-01T20:13:26Z
   Vendor: Love Dug
   Product Type: Adjustable Tennis Necklace
   Availability: Available
@@ -1530,21 +1564,28 @@
   - [Gold (2 mm)](https://lovedug.com/products/adjustable-tennis-necklace?variant=49153084620854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Gold2mm.png?v=1795617275
-    Price: $57.00 USD
+    Price: $42.00 USD
   - [Silver (2 mm)](https://lovedug.com/products/adjustable-tennis-necklace?variant=49153084686390)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Silver2mm.png?v=1795617275
-    Price: $57.00 USD
+    Price: $45.00 USD
   - [Gold (3 mm)](https://lovedug.com/products/adjustable-tennis-necklace?variant=49153084653622)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Gold3mm.png?v=1795617275
-    Price: $57.00 USD
+    Price: $45.00 USD
   - [Silver (3 mm)](https://lovedug.com/products/adjustable-tennis-necklace?variant=49153084588086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Silver3mm.png?v=1795617275
-    Price: $57.00 USD
+    Price: $45.00 USD
+- [Love Dug | 5-in-1 Curling Wand & Heated Brush Set](https://lovedug.com/products/5-in-1-curling-wand-heated-brush-set): One set, five ways to style. Create defined curls, softer waves, or brush-shaped volume with our 5-in-1 curling wand set and 10 heat settings.
+  Updated: 2026-11-30T11:46:41Z
+  Vendor: Love Dug
+  Product Type: 5-in-1 Curling Wand & Heated Brush Set
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/5in1CurlingIronSet.png?v=1795613970
+  Price: $129.00 USD
 - [Love Dug | Feather Cat Wand Toy Set, 3 Wooden Wands](https://lovedug.com/products/feather-cat-wand-toy-set): Make a little time for play. Choose a set of three cat wands with feathers and bells, in rope-wrapped or woven-fabric styles for supervised indoor games.
-  Updated: 2026-11-25T23:06:40Z
+  Updated: 2026-11-30T11:46:32Z
   Vendor: Love Dug
   Product Type: Feather Cat Wand Toy Set
   Availability: Available
@@ -1557,8 +1598,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Sisal.png?v=1795613191
     Price: $30.00 USD
+- [Love Dug | Cordless Stainless Steel Pet Water Fountain, 270oz](https://lovedug.com/products/cordless-stainless-steel-pet-water-fountain): Give fresh water a thoughtful place at home. Shop our 270oz stainless steel pet fountain with three flow styles, a level window, filters, and sponges.
+  Updated: 2026-12-01T15:05:36Z
+  Vendor: Love Dug
+  Product Type: Cordless Stainless Steel Pet Water Fountain
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Cordless_Stainless_Steel_Pet_Water_Fountain.webp?v=1796028046
+  Price: $240.00 USD
 - [Love Dug | Lightweight Running Hydration Vest, Phone Pocket](https://lovedug.com/products/lightweight-running-hydration-vest): Carry your run essentials with our lightweight running hydration vest. Mesh construction, adjustable straps, reflective details, and four colors. Vest only.
-  Updated: 2026-11-26T00:26:47Z
+  Updated: 2026-12-05T16:49:58Z
   Vendor: Love Dug
   Product Type: Lightweight Running Hydration Vest
   Availability: Available
@@ -1580,7 +1628,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Green_5962b273-8726-42d5-ac6a-856ee72a3f13.png?v=1795611476
     Price: $29.00 USD
 - [Love Dug | Cozy Fuzzy Socks for Women, Plush Home Socks](https://lovedug.com/products/cozy-fuzzy-socks-for-women): Make staying in feel special with cozy fuzzy socks for women. Plush polyester texture in eight neutral, pastel, printed, and festive assortments.
-  Updated: 2026-11-26T00:25:28Z
+  Updated: 2026-12-04T07:46:16Z
   Vendor: Love Dug
   Product Type: Cozy Fuzzy Socks for Women
   Availability: Available
@@ -1596,15 +1644,15 @@
   - [Christmas](https://lovedug.com/products/cozy-fuzzy-socks-for-women?variant=49153449164854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Red_2f33529d-6396-4180-9303-db3f16164414.png?v=1795609293
-    Price: $39.00 USD
+    Price: $27.00 USD
   - [Sunflower](https://lovedug.com/products/cozy-fuzzy-socks-for-women?variant=49153449197622)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Multicoloured-sunflower.png?v=1795609293
-    Price: $36.00 USD
+    Price: $30.00 USD
   - [Warm Neutrals](https://lovedug.com/products/cozy-fuzzy-socks-for-women?variant=49153449230390)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Tan.png?v=1795609293
-    Price: $36.00 USD
+    Price: $30.00 USD
   - [Blue Mix](https://lovedug.com/products/cozy-fuzzy-socks-for-women?variant=49153449263158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Blue.png?v=1795609293
@@ -1612,54 +1660,61 @@
   - [Animal Print](https://lovedug.com/products/cozy-fuzzy-socks-for-women?variant=49153449295926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/Leopard.png?v=1795609293
-    Price: $39.00 USD
+    Price: $45.00 USD
+- [Love Dug | 32 Colors DIY Semi-Permanent Gel Nail Kit](https://lovedug.com/products/32-colors-diy-semi-permanent-gel-nail-kit): 32-color gel nail polish kit with UV/LED lamp, matte, glossy, and glitter top coats, nail stickers, gems, and 17 tools. 54 pieces total. Shop Love Dug.
+  Updated: 2026-12-01T15:05:58Z
+  Vendor: Love Dug
+  Product Type: 32 Colors DIY Semi-Permanent Gel Nail Kit
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0682/9663/8518/files/New32ColorsDIYSemi-PermanentGelNailKit.webp?v=1796042208
+  Price: $96.00 USD
 
 ## Collections
 
 - [Shop All](https://lovedug.com/collections/shop-all): Browse the complete Love Dug catalog. From trending kitchen gadgets, cozy home decor, to trending fashion and smart travel solutions, find everything you need in one place.
-  Updated: 2026-11-29T21:07:08Z
+  Updated: 2026-12-06T20:13:04Z
   Total Products: 56
 - [New Arrivals](https://lovedug.com/collections/shop-new): Be the first to shop our newest arrivals. Discover the latest drop of smart gadgets, seasonal fashion items, home upgrades, and more.
-  Updated: 2026-11-29T21:07:08Z
+  Updated: 2026-12-05T23:39:05Z
   Total Products: 5
 - [Seasonal Favorites & Holiday Gear](https://lovedug.com/collections/shop-seasonal): Get ready for winter with our curated holiday picks. Shop festive decor, warm winter wear, and seasonal gifts.
-  Updated: 2026-11-28T10:39:11Z
+  Updated: 2026-12-06T20:13:04Z
   Total Products: 12
 - [Trending](https://lovedug.com/collections/shop-trending): Shop the products everyone is talking about. Discover our best- viral hits, from smart cleaning tools to innovative beauty hacks.
-  Updated: 2026-11-25T18:18:14Z
+  Updated: 2026-12-05T05:19:22Z
   Total Products: 5
 - [Home & Kitchen](https://lovedug.com/collections/home-kitchen): Upgrade your home with our top-rated kitchen tools. Shop the must-have pizza makers, smart lightings, and organization hacks.
-  Updated: 2026-11-29T21:07:08Z
+  Updated: 2026-12-05T05:19:22Z
   Total Products: 22
 - [Fashion & Beauty](https://lovedug.com/collections/fashion-beauty): Elevate your style with our fashion and beauty collection. Shop DIY nail kits, cozy winter boots, and handy travel organizers.
-  Updated: 2026-11-28T19:25:32Z
+  Updated: 2026-12-05T23:39:05Z
   Total Products: 23
 - [Fitness & Recovery](https://lovedug.com/collections/fitness-recovery): Achieve your fitness and wellness goals. Shop resistance bands, safety lights for runners, and deep tissue massage pillows for post-workout recovery.
-  Updated: 2026-11-26T21:23:03Z
+  Updated: 2026-12-06T07:24:14Z
   Total Products: 5
 - [Travel & Auto](https://lovedug.com/collections/travel-auto): Travel smarter with our auto and travel collection. Shop portable washing machines, car organizers, and travel irons for your next trip.
-  Updated: 2026-11-25T12:17:44Z
+  Updated: 2026-12-06T20:13:04Z
   Total Products: 7
 - [Holiday Gifts](https://lovedug.com/collections/gift-guide-holiday-gifts): Celebrate the holidays with unique gifts. Shop festive Christmas trees, holiday costumes for pets, and cozy seasonal presents.
   Updated: 2026-08-02T13:35:32Z
   Total Products: 0
 - [Gifts For Her](https://lovedug.com/collections/gift-guide-gifts-for-her): Find gifts she will love. Shop stylish boots, beauty tools, cozy knitwear, and smart accessories curated specifically for her.
-  Updated: 2026-11-28T10:39:11Z
+  Updated: 2026-12-02T12:01:10Z
   Total Products: 10
 - [Gifts For Him](https://lovedug.com/collections/gift-guide-gifts-for-him): Shop the best gifts for men. Discover car gadgets, tech accessories, and grooming tools that he will actually use and love.
-  Updated: 2026-11-28T00:28:22Z
+  Updated: 2026-12-04T11:10:46Z
   Total Products: 4
 - [Gifts Under $100](https://lovedug.com/collections/gift-guide-gifts-under-100): Shop impressive gifts without breaking the bank. Discover high-quality home goods, beauty kits, and tech gadgets all under $100.
-  Updated: 2026-11-25T12:13:47Z
+  Updated: 2026-12-04T07:46:28Z
   Total Products: 4
 - [Gifts Under $50](https://lovedug.com/collections/gift-guide-gifts-under-50): Find thoughtful gifts for any budget. Shop kitchen hacks, cozy winter wear, and fun accessories for under $50.
-  Updated: 2026-11-28T19:25:32Z
+  Updated: 2026-12-05T23:39:05Z
   Total Products: 5
 - [Gifts Under $30](https://lovedug.com/collections/gift-guide-gifts-under-30): Shop the best small but meaninful gifts. Discover useful gadgets, cute accessories, and travel essentials, all for under $30.
-  Updated: 2026-11-28T05:16:17Z
+  Updated: 2026-12-05T16:49:52Z
   Total Products: 8
 - [The Ultimate Gift Guide](https://lovedug.com/collections/gift-guide): Find the perfect gift for any occasion. Explore our curated gift guides for him, her, holidays, and budget-friendly finds under $30, $50, and $100.
-  Updated: 2026-11-28T10:39:11Z
+  Updated: 2026-12-04T11:10:46Z
   Total Products: 13
 - [Digital Goods VAT Tax](https://lovedug.com/collections/digital-goods-vat-tax)
   Updated: 2026-07-27T12:09:30Z
@@ -1673,7 +1728,7 @@
     Author: Love Dug Editorial Team
     Tags: The Love Dug Edit
   - [Love Dug | Home & Kitchen Essentials: A Practical Guide](https://lovedug.com/blogs/all/home-kitchen): Love Dug | Home & Kitchen Essentials: A Practical Guide
-    Updated: 2026-11-18T14:30:34Z
+    Updated: 2026-12-03T10:31:19Z
     Author: Love Dug Editorial Team
     Tags: Home & Kitchen
   - [Love Dug | Fashion & Beauty Essentials: Fit and Care](https://lovedug.com/blogs/all/fashion-beauty): Love Dug | Fashion & Beauty Essentials: Fit and Care
@@ -1689,7 +1744,7 @@
     Author: Love Dug Editorial Team
     Tags: Travel & Auto
   - [Love Dug | Thoughtful Gift Ideas: A Practical Guide](https://lovedug.com/blogs/all/gift-guide): Love Dug | Thoughtful Gift Ideas: A Practical Guide
-    Updated: 2026-11-12T08:45:41Z
+    Updated: 2026-12-03T07:30:23Z
     Author: Love Dug Editorial Team
     Tags: Gift Guide
   - [Love Dug | How to Choose a Handheld Milk Frother](https://lovedug.com/blogs/all/how-to-choose-a-handheld-milk-frother): Love Dug | How to Choose a Handheld Milk Frother
@@ -1713,7 +1768,7 @@
     Author: Love Dug Editorial Team
     Tags: Fashion & Beauty
   - [Love Dug | Gifts for Home Cooks: 3 Thoughtful Ideas](https://lovedug.com/blogs/all/gifts-for-home-cooks): Love Dug | Gifts for Home Cooks: 3 Thoughtful Ideas
-    Updated: 2026-11-06T17:13:42Z
+    Updated: 2026-12-03T07:33:57Z
     Author: Love Dug Editorial Team
     Tags: Gift Guide
   - [Love Dug | How to Choose a Tabletop Christmas Tree](https://lovedug.com/blogs/all/how-to-choose-tabletop-christmas-tree): Love Dug | How to Choose a Tabletop Christmas Tree
@@ -1733,7 +1788,7 @@
     Author: Love Dug Editorial Team
     Tags: Home & Kitchen
   - [Love Dug | Gifts for Frequent Travelers: 3 Useful Ideas](https://lovedug.com/blogs/all/gifts-for-frequent-travelers): Love Dug | Gifts for Frequent Travelers: 3 Useful Ideas
-    Updated: 2026-11-06T07:24:55Z
+    Updated: 2026-12-03T07:33:16Z
     Author: Love Dug Editorial Team
     Tags: Gift Guide
   - [Love Dug | Winter Accessories: 3 Easy Outfit Ideas](https://lovedug.com/blogs/all/winter-accessories-existing-outfit): Love Dug | Winter Accessories: 3 Easy Outfit Ideas
@@ -1757,7 +1812,7 @@
     Author: Love Dug Editorial Team
     Tags: Fashion & Beauty
   - [Love Dug | Gifts for Dog Owners and Their Daily Walk](https://lovedug.com/blogs/all/gifts-for-dog-owners): Love Dug | Gifts for Dog Owners and Their Daily Walk
-    Updated: 2026-11-19T07:51:01Z
+    Updated: 2026-12-03T07:31:05Z
     Author: Love Dug Editorial Team
     Tags: Gift Guide
   - [Love Dug | How to Choose a Closet Motion-Sensor Light](https://lovedug.com/blogs/all/how-to-choose-closet-motion-sensor-light): Love Dug | How to Choose a Closet Motion-Sensor Light
@@ -2009,13 +2064,21 @@
     Author: Love Dug Editorial Team
     Tags: Fitness & Recovery
   - [Love Dug | Heat or Vibration for an Evening Wind-Down?](https://lovedug.com/blogs/all/heat-vibration-neck-pillow): Love Dug | Heat or Vibration for an Evening Wind-Down?
-    Updated: 2026-11-24T13:09:40Z
+    Updated: 2026-12-03T07:23:30Z
     Author: Love Dug Editorial Team
     Tags: Fitness & Recovery
   - [Love Dug | How to Use and Care for Your Neck Massage Pillow](https://lovedug.com/blogs/all/neck-pillow-use-care): Love Dug | How to Use and Care for Your Neck Massage Pillow
     Updated: 2026-11-22T07:25:41Z
     Author: Love Dug Editorial Team
     Tags: Fitness & Recovery
+  - [Love Dug | Stocking Stuffer Ideas That Feel Picked for Them](https://lovedug.com/blogs/all/stocking-stuffer-ideas): Love Dug | Stocking Stuffer Ideas That Feel Picked for Them
+    Updated: 2026-12-03T07:29:25Z
+    Author: Love Dug Editorial Team
+    Tags: Gift Guide
+  - [Love Dug | Battery-Powered Christmas Window Lights](https://lovedug.com/blogs/all/battery-christmas-lights-indoor-window): Love Dug | Battery-Powered Christmas Window Lights
+    Updated: 2026-12-06T09:21:59Z
+    Author: Love Dug Editorial Team
+    Tags: Home & Kitchen
 
 ## Store Pages
 
