@@ -9,7 +9,7 @@
 - Created At: 2023-04-26T05:16:10Z
 - Contact Email: joliestoreuae@gmail.com
 - Contact Phone: +971502963596
-- Updated At: 2026-11-30T04:45:27.343Z
+- Updated At: 2026-12-07T08:45:28.639Z
 
 ## Products
 
@@ -35,7 +35,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SHISEIDO-FINO-Premium-Touch-Penetration-Essence-Hair-Oil-70-ml-SHISEIDO-FINO-JOLIE_S-131720535.jpg?v=1795889077
   Price: AED 60.00 AED
 - [SHISEIDO FINO Moist Shampoo Conditioner](https://www.jolies.ae/products/shiseido-fino-premium-touch-moist-shampoo-550-ml): Shop SHISEIDO FINO Moist Shampoo Conditioner at JOLIE'S UAE. Find product details, usage information and current online availability.
-  Updated: 2026-11-28T18:04:54Z
+  Updated: 2026-12-04T08:50:36Z
   Vendor: SHISEIDO FINO
   Product Type: Shampoo
   Availability: Available
@@ -43,15 +43,15 @@
   - [Shampoo](https://www.jolies.ae/products/shiseido-fino-premium-touch-moist-shampoo-550-ml?variant=49175093969217)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SHISEIDO-FINO-Premium-Touch-Moist-Shampoo-_-Conditioner-550-ml-SHISEIDO-FINO-JOLIE_S-131720951.png?v=1795889084
-    Price: AED 70.00 AED
+    Price: AED 50.00 AED
   - [Conditioner](https://www.jolies.ae/products/shiseido-fino-premium-touch-moist-shampoo-550-ml?variant=49175094001985)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SHISEIDO-FINO-Premium-Touch-Moist-Shampoo-_-Conditioner-550-ml-SHISEIDO-FINO-JOLIE_S-131721337.jpg?v=1795889091
-    Price: AED 70.00 AED
+    Price: AED 50.00 AED
   - [Set](https://www.jolies.ae/products/shiseido-fino-premium-touch-moist-shampoo-550-ml?variant=49175094034753)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SHISEIDO-FINO-Premium-Touch-Moist-Shampoo-_-Conditioner-550-ml-SHISEIDO-FINO-JOLIE_S-131720836.jpg?v=1795889082
-    Price: AED 130.00 AED
+    Price: AED 90.00 AED
 - [Beauty of Joseon Hanbang Sun Trio | JOLIES UAE](https://www.jolies.ae/products/beauty-of-joseon-perfect-hanbang-sun-trio-relief-sun-matte-sun-stick-sun-serum): Shop the Beauty of Joseon Hanbang Sun Trio with Relief Sun, Matte Sun Stick and Ginseng Moist Sun Serum for flexible daily SPF application.
   Updated: 2026-11-28T18:05:07Z
   Vendor: BEAUTY OF JOSEON
@@ -417,23 +417,23 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Mixsoon-Bean-Essence-50-ml-mixsoon-JOLIE_S-132767079.jpg?v=1795889037
   Price: AED 115.00 AED
 - [St Dalfour Philpina Cream and Soap | JOLIE'S UAE](https://www.jolies.ae/products/st-dalfour-philpina-beauty-whitening-strong-formula-cream-soap): Shop St Dalfour Philpina Cream and Soap at JOLIE'S UAE. Choose the full set or individual cream and soap options for a coordinated skincare routine.
-  Updated: 2026-11-28T18:14:58Z
+  Updated: 2026-12-06T04:42:33Z
   Vendor: St Dalfour
   Product Type: Bar Soap
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Philpina-Beauty-Whitening-Strong-Formula-Cream-_-Soap-St-Dalfour-JOLIE_S-133904119.jpg?v=1795889695
-  - [Cream & Soap](https://www.jolies.ae/products/st-dalfour-philpina-beauty-whitening-strong-formula-cream-soap?variant=49310295982401)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Philpina-Beauty-Whitening-Strong-Formula-Cream-_-Soap-St-Dalfour-JOLIE_S-133904119.jpg?v=1795889695
-    Price: AED 150.00 AED
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Philpina-Beauty-Whitening-Strong-Formula-Cream-_-Soap-St-Dalfour-JOLIE_S-133904084.png?v=1795889692
   - [Cream](https://www.jolies.ae/products/st-dalfour-philpina-beauty-whitening-strong-formula-cream-soap?variant=49310295916865)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Philpina-Beauty-Whitening-Strong-Formula-Cream-_-Soap-St-Dalfour-JOLIE_S-133904084.png?v=1795889692
     Price: AED 80.00 AED
   - [Soap](https://www.jolies.ae/products/st-dalfour-philpina-beauty-whitening-strong-formula-cream-soap?variant=49310295949633)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Philpina-Beauty-Whitening-Strong-Formula-Cream-_-Soap-St-Dalfour-JOLIE_S-133904271.jpg?v=1795889697
     Price: AED 80.00 AED
+  - [Cream & Soap](https://www.jolies.ae/products/st-dalfour-philpina-beauty-whitening-strong-formula-cream-soap?variant=49310295982401)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Philpina-Beauty-Whitening-Strong-Formula-Cream-_-Soap-St-Dalfour-JOLIE_S-133904119.jpg?v=1795889695
+    Price: AED 150.00 AED
 - [GOODAL Vitamin C Eye Cream 30 ml | JOLIES UAE](https://www.jolies.ae/products/goodal-vitamin-c-dark-circle-eye-cream): Shop GOODAL Vitamin C Dark Circle Eye Cream 30 ml for moisturising the eye area and improving the appearance of dullness.
   Updated: 2026-11-28T18:09:37Z
   Vendor: GOODAL
@@ -582,12 +582,12 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Embryolisse-Lait-Cr_me-Concentr_-Multi-function-Moisturiser-75-ml-Embryolisse-JOLIE_S-133061492.webp?v=1795889543
   Price: AED 100.00 AED
 - [SHISEIDO FINO Premium Touch Hair care Set | JOLIE'S UAE](https://www.jolies.ae/products/shiseido-fino-premium-touch-hair-care-set): Shop SHISEIDO FINO Premium Touch Hair care Set at JOLIE'S UAE. Find product details, usage information and current availability for convenient online beauty shopping.
-  Updated: 2026-11-28T18:12:42Z
+  Updated: 2026-12-04T20:52:07Z
   Vendor: SHISEIDO FINO
   Product Type: Hair Care Kit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SHISEIDO-FINO-Premium-Touch-Hair-care-Set-SHISEIDO-FINO-JOLIE_S-133067324.jpg?v=1795889552
-  Price: AED 220.00 AED
+  Price: AED 170.00 AED
 - [PURITO Wonder Releaf Daily Sun Lotion 60 ml | JOLIES UAE](https://www.jolies.ae/products/copy-of-daily-go-to-sunscreen-spf-50-pa-60ml): Shop PURITO Wonder Releaf Daily Sun Lotion 60 ml, a lightweight daily sunscreen designed for comfortable broad-spectrum UV protection.
   Updated: 2026-11-28T18:12:48Z
   Vendor: PURITO SEOUL
@@ -687,14 +687,14 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Secret-Key-Snow-White-Cream-50-g-brightening-SECRET-KEY-JOLIE_S-133591328.jpg?v=1795889687
   Price: AED 90.00 AED
 - [St Dalfour Secret Underarms Whitening | JOLIE'S UAE](https://www.jolies.ae/products/st-dalfour-secret-underarms-whitening-cream): Shop St Dalfour Secret Underarms Whitening at JOLIE'S UAE. Find product details, usage information and current availability for convenient online beauty shopping.
-  Updated: 2026-11-28T18:15:19Z
+  Updated: 2026-12-05T18:08:26Z
   Vendor: St Dalfour
   Product Type: Bar Soap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Secret-Underarms-Whitening-Cream-St-Dalfour-JOLIE_S-133912813.png?v=1795889718
   Price: AED 80.00 AED
 - [St Dalfour Gluta Sunscreen Cream | JOLIE'S UAE](https://www.jolies.ae/products/st-dalfour-gluta-sunscreen-cream): Shop St Dalfour Gluta Sunscreen Cream at JOLIE'S UAE. Find product details, usage information and current availability for convenient online beauty shopping.
-  Updated: 2026-11-28T18:15:13Z
+  Updated: 2026-12-05T18:08:26Z
   Vendor: St Dalfour
   Product Type: Bar Soap
   Availability: Available
@@ -901,7 +901,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Glow-Charging-Rice-Duo-Kit-Beauty-of-Joseon-JOLIE_S-169554826.png?v=1795890173
   Price: AED 160.00 AED
 - [St Dalfour Sunblock Cream | JOLIES UAE](https://www.jolies.ae/products/st-dalfour-sunblock-cream): Shop St Dalfour Sunblock Cream for daily UV protection. Verify the SPF rating, application amount and reapplication directions on the current package.
-  Updated: 2026-11-28T18:23:18Z
+  Updated: 2026-12-05T18:08:16Z
   Vendor: St Dalfour
   Product Type: Bar Soap
   Availability: Available
@@ -928,6 +928,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ANUA-_-DR-ALTHEA-Brighten-_-Soothe-Duo-JOLIE_S-JOLIE_S-173637538.jpg?v=1795890215
   Price: AED 179.00 AED
+- [ST DALFOUR Ultimate Whitening Trio | JOLIE'S UAE](https://www.jolies.ae/products/st-dalfour-ultimate-whitening-trio): Shop ST DALFOUR Ultimate Whitening Trio at JOLIE'S UAE. Find product details, usage information and current availability for convenient online beauty shopping.
+  Updated: 2026-12-05T18:08:16Z
+  Vendor: St Dalfour
+  Product Type: Facial Cleansing Kits
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ST-DALFOUR-Ultimate-Whitening-Trio-St-Dalfour-JOLIE_S-173637627.jpg?v=1795890217
+  Price: AED 200.00 AED
 - [Double-Sided Cushioned Prayer Mat | JOLIES UAE](https://www.jolies.ae/products/double-sided-prayer-mat): Shop a Double-Sided Prayer Mat with a comfortable foam layer and reversible styling for prayer at home, mosque or travel. Available from JOLIES UAE.
   Updated: 2026-11-28T18:25:06Z
   Vendor: JOLIE'S
@@ -2412,41 +2419,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Bobai-Sunscreen-Extra-Lightening-gel-spf-50-gm-Bobai-JOLIE_S-202940985.jpg?v=1795891795
   Price: AED 99.00 AED
-- [ACURE Brightening Skincare Duo Bundle Facial | JOLIE'S UAE](https://www.jolies.ae/products/acure-brightening-skincare-duo-bundle-facial-scrub-body-scrub): Shop ACURE Brightening Skincare Duo Bundle Facial at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:50:15Z
-  Vendor: ACURE
-  Product Type: Body Scrub
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ACURE-Brightening-Skincare-Duo-Bundle-_-Facial-Scrub-_-Body-Scrub-ACURE-JOLIE_S-202980568.png?v=1795891807
-  Price: AED 150.00 AED
-- [ACURE Daily Workout Shampoo and Conditioner | JOLIE'S UAE](https://www.jolies.ae/products/daily-workout-shampoo-and-conditioner-set): Shop ACURE Daily Workout Shampoo and Conditioner at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:51:20Z
-  Vendor: ACURE
-  Product Type: Shampoo & Conditioner Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ACURE-Daily-Workout-Shampoo-and-Conditioner-Set-ACURE-JOLIE_S-202983834.png?v=1795891879
-  Price: AED 120.00 AED
-- [ACURE Vivacious Volumizing Shampoo & | JOLIE'S UAE](https://www.jolies.ae/products/vivacious-volume-shampoo-conditioner-set): Shop ACURE Vivacious Volumizing Shampoo & at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:51:18Z
-  Vendor: ACURE
-  Product Type: Shampoo & Conditioner Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ACURE-Vivacious-Volumizing-Shampoo-_-Conditioner-Set-ACURE-JOLIE_S-202983762.png?v=1795891877
-  Price: AED 120.00 AED
-- [ACURE Curiously Clarifying Shampoo and | JOLIE'S UAE](https://www.jolies.ae/products/curiously-clarifying-shampoo-conditioner-set): Shop ACURE Curiously Clarifying Shampoo and at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:51:14Z
-  Vendor: ACURE
-  Product Type: Shampoo & Conditioner Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ACURE-Curiously-Clarifying-Shampoo-and-Conditioner-Set-ACURE-JOLIE_S-202983514.png?v=1795891873
-  Price: AED 120.00 AED
-- [ACURE Simply Smoothing Shampoo and | JOLIE'S UAE](https://www.jolies.ae/products/simply-smoothing-shampoo-and-conditioner-duo): Shop ACURE Simply Smoothing Shampoo and at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:51:16Z
-  Vendor: ACURE
-  Product Type: Shampoo & Conditioner Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ACURE-Simply-Smoothing-Shampoo-and-Conditioner-Set-ACURE-JOLIE_S-202983624.png?v=1795891875
-  Price: AED 120.00 AED
 - [Amazonico Professional Xtreme Liss Advance | JOLIE'S UAE](https://www.jolies.ae/products/amazonico-professional-xtreme-liss-advance-brazilian-protein-hair--set-1l-2-x-400ml-shampoo-conditioner): Shop Amazonico Professional Xtreme Liss Advance at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-11-28T19:30:19Z
   Vendor: AMAZONICO
@@ -3040,19 +3012,47 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/CELIMAX-Heart-Pink-Tone-Up-SPF50_-PA_-Sun-Cream-40ml-Celimax-JOLIE_S-203569582.png?v=1795893074
   Price: AED 89.00 AED
-[List Continued](https://www.jolies.ae/a/llms-agent/llms.txt?shop=joliesuae.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDA2MzAzMDc0NzQ1NywibGFzdF92YWx1ZSI6IjEwMDYzMDMwNzQ3NDU3In0%3D)
+- [CELIMAX Derma Nature Relief Madecica pH | JOLIE'S UAE](https://www.jolies.ae/products/celimax-derma-nature-relief-madecica-ph-balancing-foam-cleansing): Shop CELIMAX Derma Nature Relief Madecica pH at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-11-28T19:11:35Z
+  Vendor: Celimax
+  Product Type: Face Cleanser
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/CELIMAX-Derma-Nature-Relief-Madecica-pH-Balancing-Foam-Cleansing-Celimax-JOLIE_S-203570215.png?v=1795893086
+  Price: AED 89.00 AED
+- [Numbuzin No.3 Blue Bio-Retinol Pore Refining | JOLIE'S UAE](https://www.jolies.ae/products/numbuzin-no-3-blue-bio-retinol-pore-refining-serum-30ml): Shop Numbuzin No.3 Blue Bio-Retinol Pore Refining at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-11-28T19:12:14Z
+  Vendor: Numbuzin
+  Product Type: Face Serum
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Numbuzin-No.3-Blue-Bio-Retinol-Pore-Refining-Serum-30ml-Numbuzin-JOLIE_S-203575045.jpg?v=1795893096
+  Price: AED 99.00 AED
+- [Numbuzin No.2 Rose PDRN Collagen 2X Plumping | JOLIE'S UAE](https://www.jolies.ae/products/numbuzin-no-2-rose-pdrn-collagen-2x-plumping-serum-collagen-shot-30ml): Shop Numbuzin No.2 Rose PDRN Collagen 2X Plumping at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-11-28T19:14:51Z
+  Vendor: Numbuzin
+  Product Type: Face Serum
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Numbuzin-No.2-Rose-PDRN-Collagen-2X-Plumping-Serum-_-Collagen-Shot-30ml-Numbuzin-JOLIE_S-203570740.jpg?v=1795893135
+  Price: AED 99.00 AED
+- [NUMBUZIN No.5+ Vitamin Glutathione Dark Spot | JOLIE'S UAE](https://www.jolies.ae/products/numbuzin-no-5-vitamin-glutathione-dark-spot-cream): Shop NUMBUZIN No.5+ Vitamin Glutathione Dark Spot at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-11-28T19:15:01Z
+  Vendor: Numbuzin
+  Product Type: CREAM
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/NUMBUZIN-No.5_-Vitamin-Glutathione-Dark-Spot-Cream-Numbuzin-JOLIE_S-203573553.png?v=1795893292
+  Price: AED 105.00 AED
+[List Continued](https://www.jolies.ae/a/llms-agent/llms.txt?shop=joliesuae.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDA2MzAzMTE0MDY3MywibGFzdF92YWx1ZSI6IjEwMDYzMDMxMTQwNjczIn0%3D)
 
 ## Collections
 
 - [Hair ](https://www.jolies.ae/collections/hair-): Shop professional hair treatments, Brazilian protein and conditioning formulas online from JOLIE'S, with delivery across the UAE.
-  Updated: 2026-11-28T16:58:12Z
+  Updated: 2026-12-04T12:15:39Z
   Total Products: 27
 - [Hair Care](https://www.jolies.ae/collections/hair-care): Shop shampoos, conditioners, masks, oils, serums and scalp care products online from JOLIE'S, with delivery across the UAE.
-  Updated: 2026-11-28T16:26:21Z
-  Total Products: 87
+  Updated: 2026-12-05T22:13:06Z
+  Total Products: 86
 - [Skin Care](https://www.jolies.ae/collections/skin-care): Shop cleansers, serums, moisturizers, sunscreens, masks and skin care routines online in the UAE at JOLIE'S. UAE and international delivery available.
-  Updated: 2026-11-28T16:25:09Z
-  Total Products: 562
+  Updated: 2026-12-05T22:13:06Z
+  Total Products: 580
 - [Makeup](https://www.jolies.ae/collections/makeup): Shop makeup online in the UAE, including foundation, eyeshadow, lip, brow, contour and setting products from a range of beauty brands.
   Updated: 2026-11-28T16:25:04Z
   Total Products: 19
@@ -3063,8 +3063,8 @@
   Updated: 2026-11-28T16:26:19Z
   Total Products: 0
 - [Best Sellers](https://www.jolies.ae/collections/best-sellers): Shop popular skincare, hair care, treatments and beauty sets online in the UAE. Explore selected in-stock products available from JOLIE'S.
-  Updated: 2026-11-28T16:23:30Z
-  Total Products: 186
+  Updated: 2026-12-06T10:28:12Z
+  Total Products: 184
 - [Hair Dryer](https://www.jolies.ae/collections/hair-dryer): Shop professional hair dryers online in the UAE. Compare available wattages, designs and features for everyday or salon-style drying.
   Updated: 2026-11-28T16:26:22Z
   Total Products: 0
@@ -3075,7 +3075,7 @@
   Updated: 2026-11-28T16:25:05Z
   Total Products: 126
 - [Hair Care Gift Set](https://www.jolies.ae/collections/hair-care-gift-set): Shop hair care gift sets in the UAE with shampoos, conditioners, masks and treatments. Compare curated sets and order online from JOLIE'S.
-  Updated: 2026-11-28T16:23:08Z
+  Updated: 2026-12-01T12:16:19Z
   Total Products: 10
 - [Ramadan Collection](https://www.jolies.ae/collections/ramadan-collection): Shop Ramadan prayer mats for adults, couples and children online from JOLIE'S. Explore available styles and colours with delivery across the UAE.
   Updated: 2026-08-09T06:48:10Z
@@ -3084,11 +3084,11 @@
   Updated: 2026-10-03T12:14:33Z
   Total Products: 9
 - [Premium products](https://www.jolies.ae/collections/premium-products): - JOLIE'S
-  Updated: 2026-11-28T16:58:12Z
-  Total Products: 387
+  Updated: 2026-12-05T22:08:30Z
+  Total Products: 389
 - [Normal products](https://www.jolies.ae/collections/premium-products-copy): - JOLIE'S
-  Updated: 2026-11-28T16:26:21Z
-  Total Products: 311
+  Updated: 2026-12-05T22:10:41Z
+  Total Products: 326
 - [HAIR COLOR](https://www.jolies.ae/collections/hair-color): Shop professional hair colour, permanent colour creams, bleaching powders and highlighting products at JOLIE’S UAE. Explore natural, ash, golden, brown, red, platinum and creative shades for salon-inspired colour results.
   Updated: 2026-11-28T16:26:21Z
   Total Products: 6
