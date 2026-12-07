@@ -6,7 +6,7 @@
 - Timezone: America/Phoenix
 - Created At: 2021-03-12T22:00:33Z
 - Contact Email: info@azpiano.com
-- Updated At: 2026-11-29T01:06:05.446Z
+- Updated At: 2026-12-07T00:59:51.625Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/products/PearlRiver_GP150SP_24921_main.jpg?v=1626076924
   Price: $0.00 USD
 - [K. Kawai GE-1](https://azpiano.com/products/k-kawai-ge-1): MODEL NUMBER: GE-1 SERIAL NUMBER: 1822829 YEAR: 1988 SIZE: 5′1" COLOR/FINISH STYLE: Ebony Polish ADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-05-26T18:29:00Z
+  Updated: 2026-12-03T22:18:56Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
@@ -60,14 +60,14 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/products/Petrof_modeliii_main.jpg?v=1626978963
   Price: $0.00 USD
 - [Steinway & Sons Model A3](https://azpiano.com/products/steinway-sons-model-a3): MODEL NUMBER: A3 (Long A) SERIAL NUMBER: 186678 YEAR: 1917 SIZE: 6’4″ COLOR/FINISH STYLE: Satin Mahogany ADDITIONAL DETAILS: INCLUDES ARTIST BENCH
-  Updated: 2026-09-07T04:40:26Z
+  Updated: 2026-12-03T22:18:59Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/products/Steinwaysons_A_186678_main.jpg?v=1626979303
   Price: $0.00 USD
 - [Baldwin BP5](https://azpiano.com/products/baldwin-bp5): MODEL NUMBER: BP5 SERIAL NUMBER: 100519 YEAR: N/A SIZE: 49″ COLOR/FINISH STYLE: Polished Black ADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-07-07T08:24:36Z
+  Updated: 2026-12-02T17:48:11Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -508,7 +508,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/products/Mason_and_Hamlin_AA_main-600x600.jpg?v=1628479768
   Price: $0.00 USD
 - [Schimmel K280 Concert Grand](https://azpiano.com/products/schimmel-k280-concert-grand): MODEL NUMBER: K280 SERIAL NUMBER: 368.041 YEAR: N/A SIZE: 9’2″ COLOR/FINISH STYLE: Black Polish ADDITIONAL DETAILS: The Schimmel K280 emphasizes the abilities inherent to the instrument. Measuring in at 9’2″, the size and build of the instrument allows for an astounding bass and a beautiful clear treble. INCLUDES ARTIST BENCH AND WARRANTY
-  Updated: 2026-09-26T21:42:04Z
+  Updated: 2026-12-03T22:19:00Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
@@ -529,7 +529,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/products/ShigeruKawai_SK7_main3-600x600.jpg?v=1628484983
   Price: $131,295.00 USD
 - [Brodmann PE-124V](https://azpiano.com/products/brodmann-pe-124v): MODEL NUMBER: PE-124V (Vienna Series) SERIAL NUMBER: 124 0001069 YEAR: N/A SIZE: 48″ COLOR/FINISH STYLE: Ebony Polish with Bubinga Accents ADDITIONAL DETAILS: Features slow close fall board, carbon fiber action. INCLUDES BENCH AND WARRANTY
-  Updated: 2026-05-26T18:29:10Z
+  Updated: 2026-12-02T18:10:58Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -683,7 +683,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/products/DSC01112.jpg?v=1644888500
   Price: $0.00 USD
 - [K. Kawai GM-10](https://azpiano.com/products/k-kawai-gm-10): MODEL NUMBER: GM-10 SERIAL NUMBER: F041309 YEAR: N/A SIZE: N/A COLOR/FINISH STYLE: Polished Black ADDITIONAL DETAILS: INCLUDES BENCH AND WARRANTY
-  Updated: 2026-05-26T18:29:13Z
+  Updated: 2026-12-03T22:19:01Z
   Vendor: AZ PIANO
   Product Type: NEW KAWAI GRAND PIANO
   Availability: Available
@@ -760,7 +760,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20230527_182831.jpg?v=1685445122
   Price: $0.00 USD
 - [Yamaha U1](https://azpiano.com/products/yamaha-u1): MODEL NUMBER: U1 SERIAL NUMBER: 6327305 YEAR: N/A SIZE: 48" COLOR/FINISH STYLE: Ebony Polish ADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-09-08T04:13:15Z
+  Updated: 2026-12-02T17:48:12Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -774,28 +774,28 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20260904_141308.jpg?v=1789679688
   Price: $0.00 USD
 - [K. Kawai KG-2D](https://azpiano.com/products/k-kawai-kg-2d): MODEL NUMBER: KG-2D SERIAL NUMBER: 1766100 YEAR: N/A SIZE: 5′10" COLOR/FINISH STYLE: Ebony Polish ADDITIONAL DETAILS: INCLUDES BENCH.
-  Updated: 2026-08-06T15:29:37Z
+  Updated: 2026-12-03T22:19:02Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20230527_184738.jpg?v=1685580114
   Price: $0.00 USD
 - [Yamaha U1](https://azpiano.com/products/yamaha-u1-2): MODEL NUMBER: U1 SERIAL NUMBER: 5611175 YEAR: N/A SIZE: 48" COLOR/FINISH STYLE: Polished Black ADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-06-30T19:51:17Z
+  Updated: 2026-12-02T17:48:18Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20230713_155158.jpg?v=1689808445
   Price: $0.00 USD
 - [Wurlitzer](https://azpiano.com/products/wurlitzer-2): MODEL NUMBER: N/A SERIAL NUMBER: N/A YEAR: N/A SIZE: N/A COLOR/FINISH STYLE: N/A ADDITIONAL DETAILS: INCLUDES BENCH.
-  Updated: 2026-06-05T03:18:42Z
+  Updated: 2026-12-02T17:48:25Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20230713_160905.jpg?v=1689810456
   Price: $0.00 USD
 - [Baldwin Howard](https://azpiano.com/products/baldwin-2): MODEL NUMBER: N/A SERIAL NUMBER: 869279 YEAR: N/A SIZE: N/A COLOR/FINISH STYLE: N/A ADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-06-02T12:38:56Z
+  Updated: 2026-12-02T17:48:33Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -823,7 +823,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20260904_142012.jpg?v=1789681004
   Price: $0.00 USD
 - [Brodmann PE-124V](https://azpiano.com/products/brodmann-pe-124v-1): MODEL NUMBER: PE-124V SERIAL NUMBER: 1240001126 YEAR: N/A SIZE: N/A COLOR/FINISH STYLE: Polished Black ADDITIONAL DETAILS: INCLUDES BENCH AND WARRANTY
-  Updated: 2026-09-05T17:44:46Z
+  Updated: 2026-12-02T17:49:09Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -893,7 +893,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/Nordiska-Polished-Black-1.jpg?v=1702963738
   Price: $0.00 USD
 - [Henry F. Miller](https://azpiano.com/products/henry-f-miller-1): MODEL NUMBER: N/A SERIAL NUMBER: 506474 YEAR: N/A SIZE: N/A COLOR/FINISH STYLE: Mahogany ADDITIONAL DETAILS: Includes Bench
-  Updated: 2026-05-26T18:29:23Z
+  Updated: 2026-12-02T17:48:23Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -914,21 +914,21 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/HalletDavisCo-1.jpg?v=1721209803
   Price: $0.00 USD
 - [Conover Cable](https://azpiano.com/products/conover-cable): MODEL NUMBER: CC-185SERIAL NUMBER: KJJLG0202YEAR: N/ASIZE: 6’2"COLOR/FINISH STYLE: Black PolishedADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-06-10T20:41:17Z
+  Updated: 2026-12-03T22:19:02Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/conover-cable-1.jpg?v=1721209919
   Price: $0.00 USD
 - [Essex](https://azpiano.com/products/essex): MODEL NUMBER: EGP155SERIAL NUMBER: E145813CYEAR: N/ASIZE: 5’1"COLOR/FINISH STYLE: Walnut PolishedADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-05-26T18:29:24Z
+  Updated: 2026-12-03T22:19:02Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/essex-1.jpg?v=1721210180
   Price: $0.00 USD
 - [Baldwin Hamilton Studio](https://azpiano.com/products/baldwin-hamilton-studio): MODEL NUMBER: 243SERIAL NUMBER: 316632YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: Satin BlackADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-05-26T18:29:25Z
+  Updated: 2026-12-02T17:48:42Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -963,7 +963,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/GL20-Polished-Ebony.jpg?v=1729321638
   Price: $0.00 USD
 - [Samick SU-118FA](https://azpiano.com/products/samick-su-118fa): MODEL NUMBER: SU-118FASERIAL NUMBER: ILK01230YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: N/AADDITIONAL DETAILS: INCLUDES BENCH.
-  Updated: 2026-06-30T20:27:09Z
+  Updated: 2026-12-02T17:50:34Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -998,14 +998,14 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/mason-and-hamlin-used-upright.jpg?v=1731022581
   Price: $0.00 USD
 - [Nordiska](https://azpiano.com/products/nordiska): MODEL NUMBER: N/ASERIAL NUMBER: 16012YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: Polished BlackADDITIONAL DETAILS: Includes Bench
-  Updated: 2026-06-07T15:56:28Z
+  Updated: 2026-12-03T22:19:03Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/nordiska-used-grand-16012-1.jpg?v=1731025844
   Price: $0.00 USD
 - [Kawai K-300](https://azpiano.com/products/kawai-k-307): MODEL NUMBER K-300SERIAL NUMBER:: 2664135YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: Polished BlackADDITIONAL DETAILS: Soft Fall System
-  Updated: 2026-08-26T19:26:18Z
+  Updated: 2026-12-03T22:19:04Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -1019,21 +1019,21 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/kawai-k-200-F129074-1.jpg?v=1739866150
   Price: $0.00 USD
 - [Wurlitzer](https://azpiano.com/products/wurlitzer-3): MODEL NUMBER: N/ASERIAL NUMBER: N/AYEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: BlackADDITIONAL DETAILS: INCLUDES BENCH.
-  Updated: 2026-08-06T16:05:03Z
+  Updated: 2026-12-02T17:48:27Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/wurlitzer-1.jpg?v=1739868259
   Price: $0.00 USD
 - [Kawai 804-I](https://azpiano.com/products/kawai-804-i): MODEL NUMBER: 804-ISERIAL NUMBER: N/AYEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: Polished BlackADDITIONAL DETAILS: INCLUDES BENCH AND WARRANTY
-  Updated: 2026-07-06T11:50:37Z
+  Updated: 2026-12-03T22:19:04Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/kawai-804-I-1.jpg?v=1739868542
   Price: $0.00 USD
 - [Kawai 506N](https://azpiano.com/products/kawai-506n-2): MODEL NUMBER: 506NSERIAL NUMBER: N/AYEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: N/AADDITIONAL DETAILS: INCLUDES BENCH AND WARRANTY
-  Updated: 2026-09-10T07:16:01Z
+  Updated: 2026-12-03T22:19:06Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -1075,7 +1075,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20250502_134406.jpg?v=1746316551
   Price: $0.00 USD
 - [Yamaha B3 PEC](https://azpiano.com/products/yamaha-b2-pec-1): MODEL NUMBER: B3 PECSERIAL NUMBER: J34355362YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: Polished BlackADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-05-26T18:29:28Z
+  Updated: 2026-12-03T22:19:05Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
@@ -1096,7 +1096,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/20250502_135504.jpg?v=1746321132
   Price: $0.00 USD
 - [Baldwin E 8314](https://azpiano.com/products/baldwin-8314): MODEL NUMBER: E 8314SERIAL NUMBER: 23689YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: WalnutADDITIONAL DETAILS: INCLUDES ARTIST BENCH
-  Updated: 2026-07-23T19:24:58Z
+  Updated: 2026-12-03T22:19:06Z
   Vendor: AZ PIANO
   Product Type: USED GRAND PIANO
   Availability: Available
@@ -1124,14 +1124,14 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/Schimmel-Classic-P-product-2-2.jpg?v=1750551074
   Price: $0.00 USD
 - [Schimmel Classic P - 350.360](https://azpiano.com/products/schimmel-classic-p-350-360): MODEL NUMBER: Classic PSERIAL NUMBER: 350.360YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: Polished BlackADDITIONAL DETAILS: INCLUDES BENCH
-  Updated: 2026-08-28T02:39:36Z
+  Updated: 2026-12-02T17:48:22Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/Schimmel-Classic-P-product-3-1.jpg?v=1750551536
   Price: $0.00 USD
 - [Falcone FV-19T](https://azpiano.com/products/falcone-fv-19t): MODEL NUMBER: FV-19TSERIAL NUMBER: KD0375YEAR: N/ASIZE: N/ACOLOR/FINISH STYLE: Polished BlackADDITIONAL DETAILS: Includes Warranty
-  Updated: 2026-08-28T02:39:40Z
+  Updated: 2026-12-03T22:19:06Z
   Vendor: AZ PIANO
   Product Type: USED UPRIGHT PIANO
   Availability: Available
