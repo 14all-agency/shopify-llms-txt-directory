@@ -6,12 +6,12 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2026-07-17T10:31:35Z
 - Contact Email: apexevlabs@gmail.com
-- Updated At: 2026-11-30T00:21:35.940Z
+- Updated At: 2026-12-07T00:21:43.501Z
 
 ## Products
 
 - [Tesla Touchscreen Swivel Mount – 360° Tilt & Rotate | Apex EV Labs](https://apexevlabs.com/products/apex-360-cockpit-swivel-screen-mount-kit): Eliminate sun glare and improve ergonomics with the Apex 360° swivel screen mount for Tesla. Aerospace-grade aluminum, zero wobble, no permanent modifications.
-  Updated: 2026-11-29T23:05:43Z
+  Updated: 2026-12-06T09:46:35Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -151,7 +151,7 @@
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/E0897737-772E-4EA9-9053-E70038738238.jpg?v=1785854888
   Price: $289.00 USD
 - [Apex Screen-Edge Pro™ – Foldable MagSafe EV Phone Mount | Apex EV Labs](https://apexevlabs.com/products/apex-screen-edge-pro-magsafe-ev-mount): The cleanest MagSafe phone mount for Tesla Model 3/Y & modern EVs. Folds flat behind your screen. No vents, no clutter. Ships in 24hrs. Shop now.
-  Updated: 2026-11-27T21:00:26Z
+  Updated: 2026-12-01T14:19:56Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -499,7 +499,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Phantom](https://apexevlabs.com/products/apex-wheel-covers-phantom): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Phantom pattern — a near-solid disc face with subtle vents for a stealthy, blacked-out look Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-09-23T07:25:11Z
+  Updated: 2026-12-04T16:50:25Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -622,7 +622,7 @@
     Availability: Available
     Price: $339.99 USD
 - [Apex AutoShade Pro™ | Automatic Retractable Windshield Sunshade for Tesla & Any Car](https://apexevlabs.com/products/apex-autoshade-pro): Block heat before it builds. The Apex AutoShade Pro deploys in one touch, retracts flush when you drive, and is custom-cut for Tesla Model 3, Model Y, Model S, Model X — or any car. No tools, no folding, no oven cabin.
-  Updated: 2026-11-29T23:25:05Z
+  Updated: 2026-12-06T21:49:16Z
   Vendor: Apex EV Labs
   Product Type: Sunshade
   Availability: Available
@@ -733,7 +733,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Magnetic Mini Head Buddy - Tesla Car Interior Figurine](https://apexevlabs.com/products/magnetic-mini-head-buddy): Fun magnetic mini head figurine for your car's interior. Snaps onto Tesla and most vehicle dashboards. A quirky collectible gift for car lovers.
-  Updated: 2026-11-29T21:29:12Z
+  Updated: 2026-12-06T22:41:54Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -1024,7 +1024,7 @@
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/1ee6f42d-22b4-4940-ba6c-00f2e2e89adc.jpg?v=1789051122
   Price: $59.00 USD
 - [Apex AutoCover™ – Automatic Solar Car Cover with Remote | Apex EV Labs](https://apexevlabs.com/products/apex-autocover-automatic-solar-car-cover): Press once and your car is covered in 10 seconds. Solar-charged, 4-layer waterproof cover with touch alarm. Sized to your car, free worldwide shipping.
-  Updated: 2026-11-29T18:55:14Z
+  Updated: 2026-12-02T21:47:02Z
   Vendor: Apex EV Labs
   Product Type: Car Cover
   Availability: Available
@@ -1060,7 +1060,7 @@
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/pullshade-01.jpg?v=1790261148
   Price: $129.00 USD
 - [Tesla Center Console USB-C Hub 65W | Model 3 & Y | Apex](https://apexevlabs.com/products/apex-powerdock-65w-tesla-center-console-charging-hub): 65W USB-C + 30W Lightning retractable cables plus spare USB-C & USB-A, flush in your Model 3 Highland / Model Y Juniper console. Slides in, no tools. Free shipping.
-  Updated: 2026-11-24T15:50:37Z
+  Updated: 2026-12-06T00:16:47Z
   Vendor: Apex EV Labs
   Product Type: Tesla Charging Accessories
   Availability: Available
@@ -1211,7 +1211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/apex-glaco-06.png?v=1795003509
     Price: $22.99 USD
 - [Apex DuoView Visor™ — Day & Night Anti-Glare Clip-On Visor](https://apexevlabs.com/products/apex-duoview-day-night-anti-glare-visor): Low sun on the way to work. Bright headlights on the way home. The DuoView Visor clips onto your car's sun visor and gives you two lenses: a grey lens for strong daytime sun and an amber lens for oncoming headlights after dark. Both fold flat when you don't need them. Grey lens for daytime sun and glare Amber lens for headlights and night driving Clips onto most cars, SUVs and trucks in about 10 seconds, no tools Works with  glasses: nothing sits on your face In the box: 1 visor with a grey day lens, an amber night lens and a spring clip. Each lens is 12.6 × 4.7 in (32 × 12 cm).How to use: slide the clip onto your sun visor. Flip the grey lens down in bright sun. After dark, fold it up and bring the amber lens down. Do not use the grey lens at night. Always position it so it never blocks your view of the road.
-  Updated: 2026-11-29T20:25:56Z
+  Updated: 2026-12-06T18:58:12Z
   Vendor: Apex EV Labs
   Product Type: Driving Accessory
   Availability: Available
@@ -1232,19 +1232,19 @@
   Updated: 2026-09-23T07:25:03Z
   Total Products: 0
 - [Tesla Model S](https://apexevlabs.com/collections/tesla-model-s): Shop premium carbon fiber and Alcantara interior upgrades for Tesla Model S. Precision-crafted components for a luxury cabin experience.
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 8
 - [Tesla Model 3](https://apexevlabs.com/collections/tesla-model-3): Shop premium interior/exterior upgrades for Tesla Model 3. Precision-crafted components for a luxury cabin experience.
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 22
 - [Tesla Model X](https://apexevlabs.com/collections/tesla-model-x): Shop premium carbon fiber and Alcantara interior upgrades for Tesla Model X. Precision-crafted components for a luxury SUV cabin experience.
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 8
 - [Tesla Model Y](https://apexevlabs.com/collections/tesla-model-y): Shop premium interior/exterior upgrades for Tesla Model Y. Precision-crafted components for a luxury crossover cabin experience.
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 23
 - [Upgrades Under $200](https://apexevlabs.com/collections/upgrades-under-200): Shop the best Tesla upgrades under $200. Affordable interior mods, accessories, and lighting for Model 3 & Model Y. Fitment confirmed before you order.
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 26
 - [Lighting](https://apexevlabs.com/collections/lighting): Shop RGB ambient lighting, BSD alert strips, and illuminated door handles for Tesla Model 3 & Model Y. Premium lighting upgrades from Apex.
   Updated: 2026-09-23T07:25:03Z
@@ -1256,46 +1256,46 @@
   Updated: 2026-09-23T07:25:04Z
   Total Products: 2
 - [Wheel Covers](https://apexevlabs.com/collections/wheel-covers): Shop premium Tesla wheel covers for Model 3 & Model Y. Aero-optimized designs that improve range and transform your stance. Ships across the USA.
-  Updated: 2026-10-24T11:22:42Z
+  Updated: 2026-12-05T12:29:01Z
   Total Products: 28
 - [Best Sellers](https://apexevlabs.com/collections/best-sellers): Our best- upgrades, ranked by real sales.
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 10
 - [Steering Wheels](https://apexevlabs.com/collections/steering-wheels): Upgrade your Tesla interior with our collection of premium aftermarket steering wheels, featuring sporty yoke designs, carbon fiber finishes, and luxurious Nappa leather options. Designed for Tesla enthusiasts who want a more personalized and performance-inspired driving experience.
   Updated: 2026-10-28T12:37:53Z
   Total Products: 4
 - [Tesla Cybertruck](https://apexevlabs.com/collections/tesla-cybertruck): Upgrades that fit the Cybertruck: the custom-cut AutoShade Pro, the starlight sunshade, and universal cabin accessories.
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 9
 - [New in](https://apexevlabs.com/collections/new-in): The newest Apex EV Labs releases.
-  Updated: 2026-11-28T12:25:39Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 9
 - [Winter](https://apexevlabs.com/collections/winter): Frost, ice and snow protection for cold mornings — and the gear that keeps your car comfortable all year.
   Updated: 2026-11-09T12:43:05Z
   Total Products: 2
 - [Sunshades & Covers](https://apexevlabs.com/collections/sunshades-covers)
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 9
 - [Interior Style](https://apexevlabs.com/collections/interior-style)
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 7
 - [Charging & Keys](https://apexevlabs.com/collections/charging-keys)
-  Updated: 2026-11-25T12:21:48Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 4
 - [Car Care & Safety](https://apexevlabs.com/collections/car-care-safety)
   Updated: 2026-11-24T12:23:30Z
   Total Products: 4
 - [Screens & Mounts](https://apexevlabs.com/collections/screens-mounts)
-  Updated: 2026-11-28T12:25:39Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 5
 - [Storage & Comfort](https://apexevlabs.com/collections/storage-comfort)
   Updated: 2026-11-17T12:22:25Z
   Total Products: 3
 - [Cart upsell (best sellers, cheap)](https://apexevlabs.com/collections/cart-upsell)
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 8
 - [Black Friday — all products (gift rule)](https://apexevlabs.com/collections/bf-all-products)
-  Updated: 2026-11-29T12:26:28Z
+  Updated: 2026-12-06T12:29:47Z
   Total Products: 73
 
 ## Blogs
