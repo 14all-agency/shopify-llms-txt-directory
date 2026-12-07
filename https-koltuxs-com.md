@@ -6,7 +6,7 @@
 - Timezone: Europe/Istanbul
 - Created At: 2026-06-10T10:24:28Z
 - Contact Email: info@koltuxs.com
-- Updated At: 2026-11-29T01:27:36.565Z
+- Updated At: 2026-12-07T01:10:29.264Z
 
 ## Products
 
@@ -389,14 +389,14 @@
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/MilanoKoseTakimi-MetalBoruAyak-GirneKumas1.png?v=1786693371
   Price: ₺0,00 TRY
 - [Milano Köşe Takımı - Laia 04](https://koltuxs.com/products/milano-kose-takimi-laia-04): Zarif Laia 04 kumaş dokusu ve sıcak ceviz ayak detaylarıyla tasarlanan Milano Köşe Takımı, modern çizgileri ve konforlu sırt minderleriyle yaşam alanlarınıza hem estetik bir zarafet hem de üst düzey rahatlık kazandırır. Ürün Açıklaması Milano Köşe Takımı, şık hatları ve kaliteli ceviz ayak yapısıyla salonunuza sofistike ve davetkar bir atmosfer katar. Yumuşak dokulu Laia 04 kumaşı ve estetik dikiş detaylarına sahip kolları sayesinde hem görsel bir bütünlük sunar hem de günün yorgunluğunu atabileceğiniz geniş, konforlu bir oturma alanı yaratır. Geniş köşe yapısı ile kalabalık aileler ve misafirler için ideal bir kullanım imkanı sağlar. Ürün Özellikler Şık ve kaliteli Laia 04 kumaş döşemesi Sıcak ve modern ceviz ayak tasarımı Konforlu ve ergonomik sırt minderi yapısı Estetik dikiş detaylarına sahip zarif kolçaklar Geniş ve rahat oturum alanı Ölçü ve Takım İçeriği Köşe Ölçüsü: 310 x 250 cm Kanepe: W: 200 cm – G: 90 cm – H: 85 cm 2'li Modül: W: 140 cm – G: 90 cm – H: 85 cm Köşe Modülü: W: 110 cm – G: 90 cm – H: 85 cm
-  Updated: 2026-08-16T11:11:55Z
+  Updated: 2026-12-03T01:37:04Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/MilanoKoseTakimi-Laia04-CevizAyak.png?v=1786693758
   Price: ₺0,00 TRY
 - [Zirve Koltuk Takımı](https://koltuxs.com/products/zirve-koltuk-takimi): Yumuşak buklet dokulu kumaşı, yuvarlak hatlı modern formu ve entegre aydınlatmalı / kablosuz şarj özellikli akıllı orta sehpasıyla tasarlanan Zirve Koltuk Takımı, oturma odanıza hem lüks bir estetik hem de yüksek teknolojik konfor kazandırır. Ürün Açıklaması Zirve Koltuk Takımı, çağdaş tasarım çizgisini yenilikçi detaylarla harmanlayarak yaşam alanınızda sofistike bir atmosfer yaratır. Akıllı orta sehpa/konsol modülü üzerinde yer alan kablosuz telefon şarj alanı, LED aydınlatma detayları ve bardak tutuculu ahşap tepsi yüzeyi ile konforunuzu en üst seviyeye taşır. Bouclé (buklet) kumaşın zengin dokusu, dolgun minder yapısı ve döner mekanizmalı şık berjeriyle hem estetik bir bütünlük sunar hem de uzun ömürlü ve keyifli bir kullanım deneyimi sağlar. Ürün Özellikleri Yumuşak ve modern buklet (bouclé) kumaş döşemesi Yuvarlak hatlı, dolgun ve ergonomik oturum yapısı Entegre LED aydınlatmalı, kablosuz şarj özellikli ve bardaklıklı akıllı orta sehpa / modül Döner mekanizmalı konforlu berjer tasarımı Şık ve zengin desenli dekoratif kırlent uygulamaları Dayanıklı iskelet yapısı ve ahşap detaylı ayaklar Takım İçeriği Kanepe Modülleri Akıllı Orta Sehpa / Konsol Modülü Döner Berjer Dekoratif Kırlentler
-  Updated: 2026-08-15T10:49:16Z
+  Updated: 2026-12-02T23:59:04Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
@@ -746,14 +746,14 @@
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-08-2100.36.09.png?v=1787261799
   Price: ₺0,00 TRY
 - [Lotus Koltuk Takımı](https://koltuxs.com/products/lotus-koltuk-takimi)
-  Updated: 2026-08-20T22:24:38Z
+  Updated: 2026-12-05T18:05:19Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-08-2100.37.57.png?v=1787261950
   Price: ₺0,00 TRY
 - [Lotus Köşe Koltuk Takımı](https://koltuxs.com/products/lotus-kose-koltuk-takimi)
-  Updated: 2026-08-21T03:36:22Z
+  Updated: 2026-12-03T02:25:02Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
@@ -1277,7 +1277,98 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2522.29.03.png?v=1795635017
   Price: ₺0,00 TRY
-[List Continued](https://koltuxs.com/a/llms-agent/llms.txt?shop=htqbz3-g9.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUxNDQ5OTI1MjQ1MiwibGFzdF92YWx1ZSI6IjE1NTE0NDk5MjUyNDUyIn0%3D)
+- [Arlena Ahşap Sehpa](https://koltuxs.com/products/arlena-ahsap-sehpa): 75x75x42 0,236 m3 100x80x26 0,208 m3
+  Updated: 2026-12-02T23:11:53Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2923.42.23.png?v=1795985049
+  Price: ₺0,00 TRY
+- [Lanos 3D Masa](https://koltuxs.com/products/lanos-3d-masa): 210x100x75 0,1,575 m3 80 Kg
+  Updated: 2026-12-02T20:56:26Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-11-2923.44.50.png?v=1795985163
+  Price: ₺0,00 TRY
+- [Malta Koltuk Takımı](https://koltuxs.com/products/malta-koltuk-takimi): Malta Koltuk Takımı – Modern Tasarımın Zamansız Şıklığı Modern çizgileri, yumuşak hatları ve sofistike detaylarıyla Malta Koltuk Takımı, yaşam alanlarına zarafet ve konforu bir arada taşır. Krem tonlarının sıcaklığı, dolgun minderleri ve özel tasarım formuyla modern dekorasyon anlayışına kusursuz bir uyum sağlar. Geniş oturum alanı ve ergonomik yapısı sayesinde konforlu bir dinlenme deneyimi sunarken, heykelsi tasarıma sahip metal detaylı orta sehpa ve tamamlayıcı yan sehpalarla bütünsel bir estetik oluşturur. Zamansız tasarımı ve seçkin duruşuyla Malta Koltuk Takımı, yaşam alanlarında ayrıcalıklı bir atmosfer yaratmak isteyenler için tasarlandı. Malta ile konforu ve estetiği yeniden keşfedin.
+  Updated: 2026-12-02T23:35:40Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/malta1.jpg?v=1795986121
+  Price: ₺0,00 TRY
+- [Latte Koltuk Takımı](https://koltuxs.com/products/latte-koltuk-takimi): Latte Koltuk Takımı – Modern Konforun Sıcak Yorumu Doğal tonların zarafetini modern tasarımın güçlü çizgileriyle buluşturan Latte Koltuk Takımı, yaşam alanlarına sıcak ve sofistike bir atmosfer kazandırır. Zengin kahverengi kumaşı, geniş oturum alanı ve yumuşak hatlarıyla estetik ve konforu bir arada sunar. Derin oturum yapısı ve dolgun minderleriyle rahatlığı ön plana çıkaran tasarımı, tamamlayıcı berjer ve modern orta sehpayla bütünlüklü bir dekorasyon anlayışı oluşturur. Zamansız şıklığı, yalın formu ve davetkâr görünümüyle Latte Koltuk Takımı, evinizde konforun en zarif halini yaşatır. Latte ile yaşam alanınıza sıcaklık ve karakter katın.
+  Updated: 2026-12-02T23:03:06Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/latte1.jpg?v=1795986432
+  Price: ₺0,00 TRY
+- [Smart Koltuk Takımı](https://koltuxs.com/products/smart-koltuk-takimi): Smart Koltuk Takımı – Modern Yaşamın Zarif Dokunuşu Zarif detayları, dengeli formları ve modern çizgileriyle Smart Koltuk Takımı, yaşam alanlarına sofistike bir şıklık kazandırır. Yumuşak bej tonları, konforlu oturum alanı ve ahşap ayak detaylarıyla doğal estetiği çağdaş tasarımla buluşturur. Özenle tasarlanmış kolçakları, dolgun minderleri ve ergonomik sırt yapısıyla konforu ön plana çıkaran Smart Koltuk Takımı, tamamlayıcı berjeriyle dekorasyonda kusursuz bir bütünlük sağlar. Sade ama karakterli tasarımıyla farklı dekorasyon stillerine kolayca uyum sağlayan Smart, evinizde şıklık ve rahatlığı bir arada yaşatır. Smart ile yaşam alanınızda modern zarafete yer açın.
+  Updated: 2026-12-03T01:30:53Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/smart1.jpg?v=1795989778
+  Price: ₺0,00 TRY
+- [Vogg Köşe Koltuk Takımı](https://koltuxs.com/products/vogg-kose-koltuk-takimi): Vogg Köşe Koltuk Takımı – Modern Tasarımda Üstün Konfor Güçlü formu, geniş oturum alanı ve doğal dokusuyla Vogg Köşe Koltuk Takımı, modern yaşam alanlarına konforlu ve etkileyici bir karakter kazandırır. Yumuşak bej tonları, zarif kahverengi detayları ve ahşap dokunuşlarıyla sıcak bir dekorasyon anlayışını yansıtır. Geniş köşe tasarımı, derin oturum alanı ve destekleyici minderleriyle aileniz ve sevdiklerinizle keyifli anlar paylaşmanız için ideal bir konfor sunar. Özgün kolçak detayları ve tamamlayıcı berjeriyle estetik bütünlüğü ön plana çıkarır. Modern çizgileri ve zamansız tasarımıyla Vogg, yaşam alanınızın merkezinde hem şıklığı hem de rahatlığı buluşturur. Vogg ile konforun en geniş halini keşfedin.
+  Updated: 2026-12-03T01:39:58Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/vogg1.jpg?v=1795989940
+  Price: ₺0,00 TRY
+- [Teta Koltuk Takımı](https://koltuxs.com/products/teta-koltuk-takimi): Tetra Koltuk Takımı – Modern Şıklığın Güçlü Yorumu Modern tasarım anlayışını sofistike detaylarla buluşturan Tetra Koltuk Takımı, yaşam alanlarına özgün ve prestijli bir atmosfer kazandırır. Açık gri tonlarının zarafeti, güçlü geometrik hatları ve ahşap detaylarıyla çağdaş dekorasyonun seçkin bir temsilcisidir. Geniş oturum alanı, dolgun minderleri ve konforlu sırt yapısıyla rahatlığı ön plana çıkaran Tetra, özgün formdaki kolçakları ve modern tasarım ayaklarıyla estetik bir bütünlük sunar. Tamamlayıcı puf ve sehpa tasarımlarıyla yaşam alanınızda kusursuz bir uyum yaratan Tetra Koltuk Takımı, zamansız şıklığı ve konforu bir araya getirir. Tetra ile yaşam alanınızda fark yaratan bir stil yaratın.
+  Updated: 2026-12-03T00:29:24Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/tetra1.jpg?v=1795990091
+  Price: ₺0,00 TRY
+- [Loft Koltuk Takımı](https://koltuxs.com/products/loft-koltuk-takimi): Loft Koltuk Takımı – Şehirli Yaşamın Modern Estetiği Minimalist çizgileri ve zarif detaylarıyla Loft Koltuk Takımı, modern yaşam alanlarına sofistike bir dokunuş katar. Açık tonlardaki kumaş dokusu, ince metal ayakları ve dengeli tasarım hatlarıyla ferah ve çağdaş bir görünüm sunar. Geniş oturum alanları, konforlu minderleri ve ergonomik sırt yapısıyla günlük yaşamın her anında rahatlığı ön plana çıkarır. Özgün metal gövdeli berjeri ve tamamlayıcı puf ile sehpa tasarımları, koleksiyonun modern karakterini kusursuz bir şekilde tamamlar. Zamansız tasarımı ve yalın şıklığıyla Loft Koltuk Takımı, yaşam alanlarında estetik ve konforu bir arada arayanlar için ideal bir seçimdir. Loft ile modern yaşamın zarafetini evinize taşıyın.
+  Updated: 2026-12-03T01:16:03Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/lof1.jpg?v=1795990282
+  Price: ₺0,00 TRY
+- [Tesla Koltuk Takımı](https://koltuxs.com/products/tesla-koltuk-takimi): Tesla Koltuk Takımı – Güçlü Tasarım, Zamansız Zarafet Modern çizgileri ve karakteristik detaylarıyla Tesla Koltuk Takımı, yaşam alanlarına özgün bir stil ve sıcak bir atmosfer kazandırır. Bej tonlarının doğal zarafeti, ahşap kolçak detayları ve yumuşak hatlarıyla modern tasarımı klasik dokunuşlarla buluşturur. Geniş oturum alanı, konforlu minderleri ve ergonomik sırt yapısıyla günlük yaşamda rahatlığı ön plana çıkarır. Ahşap detaylarla zenginleştirilen kolçak tasarımı ve dekoratif kırlentleri, takıma kendine özgü bir karakter kazandırır. Tamamlayıcı berjeri ve modern orta sehpasıyla yaşam alanlarında estetik bir bütünlük oluşturan Tesla Koltuk Takımı, şıklık ve konforu aynı çizgide buluşturur. Tesla ile yaşam alanınızda güçlü bir tasarım anlayışını keşfedin.
+  Updated: 2026-12-03T01:18:02Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/tesla1.jpg?v=1795990414
+  Price: ₺0,00 TRY
+- [Time Koltuk Takımı](https://koltuxs.com/products/time-koltuk-takimi): Time Koltuk Takımı – Zarafetin ve Konforun Buluşması Yumuşak hatları ve modern tasarım detaylarıyla Time Koltuk Takımı, yaşam alanlarına sofistike ve davetkâr bir atmosfer kazandırır. Zarif bej tonları, dolgun minderleri ve özgün formuyla zamansız şıklığı modern konforla buluşturur. Geniş oturum alanı ve ergonomik sırt yapısı sayesinde rahatlığı ön planda tutan Time, metal ayak detayları ve karakteristik berjer tasarımıyla dikkat çeker. Desenli döşeme detayları ise takıma özgün ve dekoratif bir dokunuş kazandırır. Modern orta sehpasıyla tamamlanan bütünsel tasarımı, yaşam alanlarında estetik ve işlevselliği bir araya getirir. Time ile her anınıza şıklık ve konfor katın.
+  Updated: 2026-12-03T01:16:48Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/time1.jpg?v=1795990588
+  Price: ₺0,00 TRY
+- [Aura Koltuk Takımı](https://koltuxs.com/products/aura-koltuk-takimi): Aura Koltuk Takımı – Sade Şıklığın Modern Yorumu Zarif hatları, yumuşak dokusu ve dengeli tasarım detaylarıyla Aura Koltuk Takımı, yaşam alanlarına huzurlu ve sofistike bir atmosfer kazandırır. Zamansız bej tonları, yuvarlak formları ve özgün metal detaylarıyla modern dekorasyon anlayışını konforla buluşturur. Geniş oturum alanı, dolgun minderleri ve ergonomik sırt yapısıyla günlük yaşamda üst düzey rahatlık sunar. Yumuşak geçişlere sahip kolçak tasarımı ve tamamlayıcı berjeri, koleksiyonun yalın ama etkileyici karakterini ön plana çıkarır. Doğal ahşap detaylı orta sehpasıyla bütünlük kazanan Aura Koltuk Takımı, yaşam alanlarında sıcaklık, estetik ve konforu bir arada sunar. Aura ile yaşam alanınızda zarafetin doğal etkisini hissedin.
+  Updated: 2026-12-03T01:48:51Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/aur6.jpg?v=1795990823
+  Price: ₺0,00 TRY
+- [Hilton Köşe Koltuk Takımı](https://koltuxs.com/products/hilton-kose-koltuk-takimi): Hilton Köşe Koltuk Takımı – Modern Şıklık ve Kusursuz Konfor Geniş oturum alanı, zarif hatları ve modern detaylarıyla Hilton Köşe Koltuk Takımı, yaşam alanlarına sofistike bir karakter kazandırır. Açık renk kumaş dokusu, ince metal ayakları ve özgün tasarımıyla modern dekorasyonun şıklığını yansıtır. Uzanma modülüyle konforlu bir dinlenme alanı sunan Hilton, dolgun minderleri ve ergonomik sırt yapısıyla günlük yaşamın keyfini artırır. Geometrik desenli berjeri ve dekoratif kırlentleriyle tasarımına hareket ve özgünlük katar. Modern çizgileri ve fonksiyonel tasarımıyla Hilton Köşe Koltuk Takımı, estetik ve rahatlığı bir arada arayanlar için yaşam alanlarının vazgeçilmez bir parçası olmaya aday. Hilton ile konforun ve modern zarafetin keyfini çıkarın.
+  Updated: 2026-12-03T01:29:15Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/hilton1.jpg?v=1795991065
+  Price: ₺0,00 TRY
+- [Monza Yatak Odası Takımı](https://koltuxs.com/products/monza-yatak-odasi-takimi): Monza Yatak Odası Takımı, Homeset Modüler Serisi'nden %100 MDF gövdeli, Vizon Bej ve Zirve renk uyumuna sahip bir yatak odası takımıdır. LED aydınlatmalı döşemeli başlığı, aynalı dolabı ve modüler yapısıyla yatak odanıza hem konfor hem de şıklık katır. Ölçüler Dolap: G 246 x D 57 x Y 218 cm (her blok G 82 cm) Şifonyer: G 128 x D 43 x Y 84 cm Komodin: G 58 x D 43 x Y 45 cm Başlık: G 165 x Y 120 cm Dilsiz Uşak: G 104 x D 45 x Y 175 cm
+  Updated: 2026-12-06T12:25:48Z
+  Vendor: Koltuxs
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/monza-1.jpg?v=1796329653
+  Price: ₺0,00 TRY
+[List Continued](https://koltuxs.com/a/llms-agent/llms.txt?shop=htqbz3-g9.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU0Mzc1MDE5NzQ3NiwibGFzdF92YWx1ZSI6IjE1NTQzNzUwMTk3NDc2In0%3D)
 
 ## Collections
 
@@ -1285,14 +1376,14 @@
   Updated: 2026-11-03T12:16:32Z
   Total Products: 73
 - [Oturma Odası](https://koltuxs.com/collections/oturma-odasi)
-  Updated: 2026-11-25T19:29:09Z
-  Total Products: 28
+  Updated: 2026-11-29T22:24:28Z
+  Total Products: 39
 - [Koltuk Takımı](https://koltuxs.com/collections/koltuk-takimi)
-  Updated: 2026-11-25T19:31:25Z
-  Total Products: 15
+  Updated: 2026-11-29T22:20:35Z
+  Total Products: 23
 - [Köşe Koltuk Takımı](https://koltuxs.com/collections/kose-koltuk-takimi)
-  Updated: 2026-11-25T19:29:09Z
-  Total Products: 8
+  Updated: 2026-11-29T22:24:28Z
+  Total Products: 10
 - [Berjer](https://koltuxs.com/collections/berjer)
   Updated: 2026-11-25T18:17:20Z
   Total Products: 8
@@ -1300,8 +1391,8 @@
   Updated: 2026-11-25T19:24:54Z
   Total Products: 8
 - [Orta Sehpa](https://koltuxs.com/collections/orta-sehpasi)
-  Updated: 2026-11-25T19:21:52Z
-  Total Products: 6
+  Updated: 2026-11-29T20:44:23Z
+  Total Products: 7
 - [Zigon Sehpa](https://koltuxs.com/collections/zigon-sehpa)
   Updated: 2026-10-17T11:34:23Z
   Total Products: 10
@@ -1309,11 +1400,11 @@
   Updated: 2026-08-15T10:49:00Z
   Total Products: 0
 - [Yatak Odası](https://koltuxs.com/collections/yatak-odasi)
-  Updated: 2026-08-20T22:18:46Z
-  Total Products: 35
+  Updated: 2026-12-03T20:29:57Z
+  Total Products: 44
 - [Yatak Odası Takımı](https://koltuxs.com/collections/yatak-odasi-takimi)
-  Updated: 2026-08-20T22:18:46Z
-  Total Products: 34
+  Updated: 2026-12-03T20:29:57Z
+  Total Products: 43
 - [Genç Odası Takımı](https://koltuxs.com/collections/genc-odasi-takimi)
   Updated: 2026-08-15T10:49:01Z
   Total Products: 1
@@ -1348,8 +1439,8 @@
   Updated: 2026-09-20T11:24:14Z
   Total Products: 11
 - [Mutfak Masası](https://koltuxs.com/collections/mutfak-masasi)
-  Updated: 2026-11-25T19:22:54Z
-  Total Products: 1
+  Updated: 2026-11-29T20:46:17Z
+  Total Products: 2
 - [Sandalye](https://koltuxs.com/collections/sandalye)
   Updated: 2026-10-20T11:22:46Z
   Total Products: 13
