@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-05-06T18:06:04Z
 - Contact Email: bonitainteriors@yahoo.com
-- Updated At: 2026-11-30T00:58:17.403Z
+- Updated At: 2026-12-07T01:02:26.713Z
 
 ## Products
 
@@ -1425,12 +1425,12 @@
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/A42892D7-3296-4B1A-B275-A3DC76DC0F82.jpg?v=1780973649
   Price: $85.00 USD
 - [Art Deco Mappin & Webb Travel Clock – Kienzle Movement | DC](https://www.dickersoncollective.com/products/art-deco-mappin-webb-travel-clock-kienzle-movement): Vintage Art Deco Mappin & Webb travel clock with red-and-gilt chinoiserie design and original Kienzle movement.
-  Updated: 2026-10-28T13:39:29Z
+  Updated: 2026-12-02T12:59:17Z
   Vendor: Dickerson Collective
   Product Type: Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/AC56F776-E84E-429A-AA5F-765286454DEA.jpg?v=1780973854
-  Price: $325.00 USD
+  Price: $750.00 USD
 - [Vintage Chinese Red Cloisonné Floral Vase | Dickerson Collective](https://www.dickersoncollective.com/products/untitled-jun9_07-19-26): Vintage Chinese cloisonné vase with red enamel ground, floral vine motifs, and brass trim.
   Updated: 2026-10-28T13:40:15Z
   Vendor: Dickerson Collective
@@ -1919,7 +1919,7 @@
   Updated: 2026-11-13T19:51:21Z
   Total Products: 74
 - [Art Deco](https://www.dickersoncollective.com/collections/art-deco): Shop Art Deco at Dickerson Collective.
-  Updated: 2026-10-12T03:12:13Z
+  Updated: 2026-12-02T00:59:14Z
   Total Products: 9
 - [Primitive](https://www.dickersoncollective.com/collections/primitive): Shop Primitive at Dickerson Collective.
   Updated: 2026-10-12T03:14:07Z
@@ -2045,7 +2045,7 @@
   Updated: 2026-07-30T00:08:47Z
   Total Products: 0
 - [Fashion](https://www.dickersoncollective.com/collections/fashion): Discover vintage and secondhand clothing, shoes, handbags and accessories at Dickerson Collective in Los Angeles. Shop online or book a store visit.
-  Updated: 2026-11-26T12:08:15Z
+  Updated: 2026-12-04T12:16:59Z
   Total Products: 163
 - [Dresses](https://www.dickersoncollective.com/collections/dresses): Shop Dresses at Dickerson Collective.
   Updated: 2026-10-12T03:15:27Z
@@ -2063,7 +2063,7 @@
   Updated: 2026-10-12T03:15:28Z
   Total Products: 2
 - [Skirts](https://www.dickersoncollective.com/collections/skirts): Shop Skirts at Dickerson Collective.
-  Updated: 2026-09-29T16:39:54Z
+  Updated: 2026-12-04T12:16:59Z
   Total Products: 8
 - [Luxury Designer](https://www.dickersoncollective.com/collections/luxury-designer): Shop Luxury Designer at Dickerson Collective.
   Updated: 2026-07-30T00:08:36Z
@@ -2111,16 +2111,16 @@
   Updated: 2026-07-30T00:08:09Z
   Total Products: 0
 - [Under $100](https://www.dickersoncollective.com/collections/under-100): Shop one-of-a-kind vintage art, pottery, clothing and objects priced under $100 from Dickerson Collective.
-  Updated: 2026-11-25T15:08:51Z
-  Total Products: 392
+  Updated: 2026-12-03T16:58:21Z
+  Total Products: 391
 - [Under $500](https://www.dickersoncollective.com/collections/under-500): Shop one-of-a-kind vintage art, pottery, fashion, furniture and objects priced under $500 from Dickerson Collective.
-  Updated: 2026-11-25T15:08:51Z
-  Total Products: 1023
+  Updated: 2026-12-03T16:58:21Z
+  Total Products: 1021
 - [Best  Products](https://www.dickersoncollective.com/collections/best--products)
-  Updated: 2026-11-26T12:08:15Z
+  Updated: 2026-12-04T12:16:59Z
   Total Products: 1585
 - [Newest Products](https://www.dickersoncollective.com/collections/newest-products)
-  Updated: 2026-11-26T12:08:15Z
+  Updated: 2026-12-04T12:16:59Z
   Total Products: 1585
 - [Accessories](https://www.dickersoncollective.com/collections/accessories): Shop Accessories at Dickerson Collective.
   Updated: 2026-11-26T12:08:15Z
@@ -2204,7 +2204,7 @@
   Updated: 2026-07-30T00:09:14Z
   Total Products: 0
 - [Women's Clothing](https://www.dickersoncollective.com/collections/women-s-clothing): Shop vintage and secondhand women's dresses, tops, jackets, pants and skirts at Dickerson Collective in Los Angeles. Visit by appointment or shop online.
-  Updated: 2026-10-15T04:09:25Z
+  Updated: 2026-12-04T12:16:59Z
   Total Products: 89
 - [Lounge Chairs](https://www.dickersoncollective.com/collections/lounge-chairs): Shop Lounge Chairs at Dickerson Collective.
   Updated: 2026-11-19T02:21:45Z
