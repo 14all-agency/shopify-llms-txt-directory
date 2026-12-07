@@ -9,12 +9,12 @@
 - Created At: 2026-11-06T02:19:16Z
 - Contact Email: support@vettedarc.com
 - Contact Phone: 17753939406
-- Updated At: 2026-11-30T00:17:51.829Z
+- Updated At: 2026-12-07T00:19:15.425Z
 
 ## Products
 
 - [To My Beautiful Daughter, Just Hold This To Feel My Love](https://cllusterco.com/products/to-my-beautiful-daughter-just-hold-this-to-feel-my-love-shop-239178-7821): To My Beautiful Daughter If I could give you one thing in life, I would give you the ability to see yourself through my eyes. Only then would you realize how special you are to me. Always keep me in your heart, for you are always in mine. Nothing and nobody, not even time, will ever change that. I squeezed this necklace really tight and filled it with my love & light. If I'm ever not here & you need a hug, just hold this close to feel my love. Love, Mom Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:34Z
+  Updated: 2026-11-30T19:31:22Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -36,7 +36,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_aba86d15-6315-4330-a511-25f86a87ef0f.jpg?v=1794236144
     Price: $89.95 USD
 - [To My Beautiful Wife, Every Moment With You Leaves A Mark](https://cllusterco.com/products/to-my-beautiful-wife-every-moment-with-you-leaves-a-mark-shop-239178-3450): To My Beautiful Wife Every moment with you leaves a mark on me. The way you love, the way you speak, the way you look at me like I matter in ways no one else ever has. Your heart is a place I never take for granted. You bring meaning to my life, comfort to my spirit, and joy to my days. Loving you is the greatest honor my life has ever known, and I cherish you always. Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-11-30T19:31:16Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -58,7 +58,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_806e7dc8-a256-41df-aa0e-0350ad5e30c7.jpg?v=1794236142
     Price: $89.95 USD
 - [To My Daughter, You Will Always Be My Baby Girl](https://cllusterco.com/products/to-my-daughter-you-will-always-be-my-baby-girl-shop-239178-8770): To My Daughter Never feel that you are alone, no matter how near or far apart, I am always right there in your heart. Whenever you feel overwhelmed, remember whose daughter you are & straighten your crown. Always remember you are braver than you think, stronger than you seem, & loved more than you know. I will always be with you. You will always be my baby girl. Love, Dad Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-11-30T19:31:17Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -80,7 +80,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015.jpg?v=1794236138
     Price: $89.95 USD
 - [Love Knot Necklace for Daughter With Cubic ZirconiaGive your daughter](https://cllusterco.com/products/to-my-beautiful-daughter-you-are-braver-than-you-believe-shop-239178-4194): Love Knot Necklace for Daughter With Cubic ZirconiaGive your daughter a lasting reminder of your bond with this love knot necklace. Crafted from stainless steel and
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:00:53Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -102,7 +102,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_5ac96877-7030-4a2e-9a2e-4408450ee223.jpg?v=1794236142
     Price: $89.95 USD
 - [Love Knot Necklace for Granddaughter With Keepsake MessageGive your gr](https://cllusterco.com/products/to-my-granddaughter-hold-this-tight-to-feel-my-love-shop-239178-2070): Love Knot Necklace for Granddaughter With Keepsake MessageGive your granddaughter a lasting reminder of your love with this love knot necklace. The polished pendant
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:05:36Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -124,7 +124,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_ad9a0e40-1832-46ce-8316-6b496af7ea9f.jpg?v=1794236157
     Price: $89.95 USD
 - [To My Beautiful Daughter, You Are Special To Me](https://cllusterco.com/products/to-my-beautiful-daughter-you-are-special-to-me-shop-239178-2941): To My Beautiful Daughter If I could only give you one thing in this life, I would give you the ability to see yourself how I see you every single day. Your beauty, your kindness, how happy you make me and how proud I am of you. Perhaps then you would be able to understand just how special you are to me. I Love You. Love, Mom Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:05:30Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -146,7 +146,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_274178db-aec0-474d-bcaf-ceea46792f51.jpg?v=1794236157
     Price: $89.95 USD
 - [To My Baby Girl - You'll Always Be My Baby Girl](https://cllusterco.com/products/to-my-baby-girl-youll-always-be-my-baby-girl-shop-239178-4019): To My Baby Girl Never forget that I love you. If I had to choose between loving you and breathing, I would use my last breath to say I love you. Just remember that no matter how near or far apart I am always right there in your heart. You'll always be my Baby Girl. Love, Dad Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-11-30T19:31:16Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -168,7 +168,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107.jpg?v=1794236150
     Price: $94.95 USD
 - [To My Daughter, I'm Always Right Here In Your Heart](https://cllusterco.com/products/to-my-daughter-im-always-right-here-in-your-heart-shop-239178-9240): To My Daughter Never forget that I love you. If I had to choose between loving you and breathing, I would use my last breath to say I love you. Just remember that no matter how near or far apart I am always right there in your heart. You'll always be my Baby Girl. Love, Dad Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:00:51Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -190,7 +190,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_f22aef30-85b1-4f7e-b76b-63bdf3e00305.jpg?v=1794236154
     Price: $89.95 USD
 - [Love Knot Necklace for Bonus Daughter With CZ CrystalsCelebrate the la](https://cllusterco.com/products/to-my-bonus-daughter-always-shine-like-the-brightest-star-shop-239178-4678): Love Knot Necklace for Bonus Daughter With CZ CrystalsCelebrate the lasting bond you share with your bonus daughter with a love knot necklace crafted from stainless
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:01:52Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -212,7 +212,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_78daaacf-65cc-421b-8cef-47a32d233cfe.jpg?v=1794236153
     Price: $89.95 USD
 - [To My Sister Bond - A Link That Can Never Be Undone](https://cllusterco.com/products/to-my-sister-bond-a-link-that-can-never-be-undone-shop-239178-5378): Sister & Soul Sister It's a special bond that spans the years, through laughter, worry, smiles, and tears. A sense of trust that can't be broken, a depth of love sometimes unspoken. A lifelong friendship built on sharing, hugs and kisses, warmth and caring. Big sister and little sister, their hearts as one, a link that can never be undone. Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:38Z
+  Updated: 2026-12-02T20:03:13Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -234,7 +234,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_2cd111f6-4b4a-48c1-bbf9-122d7c88da73.jpg?v=1794236154
     Price: $94.95 USD
 - [To My Mom, I Loved You My Whole Life](https://cllusterco.com/products/to-my-mom-i-loved-you-my-whole-life-shop-239178-7979): To My Mom You have loved me for as long as I have lived, but I have loved you my whole life. Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:34Z
+  Updated: 2026-12-02T20:04:44Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -255,8 +255,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_dc0b615e-0e2e-4cff-a98c-15610e9b2c31.jpg?v=1794236168
     Price: $94.95 USD
-- [Love Knot Necklace for Wife - Cubic Zirconia Gift](https://cllusterco.com/products/to-my-beautiful-wife-i-filled-this-small--with-my-love-shop-239178-9657): Love Knot Necklace for Wife features a round cubic zirconia, adjustable chain and gold-tone finish. Choose a finish and gift box option for your meaningful gift.
-  Updated: 2026-11-20T17:50:07Z
+- [Love Knot Necklace With Cubic Zirconia for Wife](https://cllusterco.com/products/to-my-beautiful-wife-i-filled-this-small--with-my-love-shop-239178-9657): Give your wife a sparkling love knot necklace with cubic zirconia, an adjustable chain, personal message card, and gift-box options.
+  Updated: 2026-12-02T20:00:09Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -278,7 +278,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/love-knot-necklace-for-wife-gold-tone-knot-pendant-4.jpg?v=1795070663
     Price: $89.95 USD
 - [To My Sister Squeezed Love Knot Necklace Gift Set](https://cllusterco.com/products/to-my-sister-squeezed-love-knot-necklace-gift-set-shop-239178-7891): To My Sister Miles apart or staying alongside, we will always be connected by heart, no matter what life has in store for us. We can depend on each other. You are not only a wonderful sister, you are also my best friend. I squeezed this necklace really tight and filled it with my love & light. If I'm ever not here & you need a hug, just hold this close to feel my love. I will always love you Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-04T23:46:20Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -300,7 +300,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_d16251f3-380b-43db-ae47-d99033f51c10.jpg?v=1794236292
     Price: $89.95 USD
 - [To My Granddaughter, Always Keep Me In Your Heart](https://cllusterco.com/products/to-my-granddaughter-always-keep-me-in-your-heart-shop-239178-8824): To My Granddaughter If ever there is tomorrow when we're not together... there is something you must always remember. You are braver than you believe, stronger than you seem, smarter than you think, and loved more than you know. Always keep me in your heart, for you are always in mine. Nothing and nobody, not even time, will change that. Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:03:27Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -322,7 +322,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_8a865a3c-1aac-4be5-afdf-ca20feeaa24b.jpg?v=1794236292
     Price: $89.95 USD
 - [Granddaughter Heart Necklace With Loving Grandma MessageGive your gran](https://cllusterco.com/products/to-my-granddaughter-youll-feel-my-love-within-this-shop-239178-2053): Granddaughter Heart Necklace With Loving Grandma MessageGive your granddaughter a keepsake she can hold close whenever she needs a reminder of your love. This interl
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:05:32Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -344,7 +344,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_039bff42-a847-4a23-b0de-9c8416c816f8.jpg?v=1794236294
     Price: $94.95 USD
 - [To My Beautiful Daughter, I Promise To Love You For The Rest Of My Life](https://cllusterco.com/products/to-my-beautiful-daughter-i-promise-to-love-you-for-the-rest-of-my-life-shop-239178-8337): To My Beautiful Daughter Never forget that I love you. I hope you believe in yourself as much as I believe in you. When life tries to knock you down, this old lion will always have your back. I can't promise to be here for the rest of your life, but I can promise to love you for the rest of mine. Love, Dad Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:01:11Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -366,7 +366,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_64faa2f8-5160-42e9-8a66-0936a4f19776.jpg?v=1794236280
     Price: $89.95 USD
 - [To My Daughter, You'll Always Be My Baby Girl](https://cllusterco.com/products/to-my-daughter-youll-always-be-my-baby-girl-shop-239178-8372): To My Daughter Never forget that I love you. If I had to choose between loving you and breathing, I would use my last breath to say I love you. Just remember that no matter how near or far apart, I am always right there in your heart. You'll always be my Baby Girl. Love, Dad Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:01:11Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -388,7 +388,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_f94dcac9-6d29-4731-881f-d633ce74c3f0.jpg?v=1794236311
     Price: $89.95 USD
 - [To My Daughter, You Will Never Lose](https://cllusterco.com/products/to-my-daughter-you-will-never-lose-shop-239178-4927): To My Daughter I want you to believe deep in your heart that you are capable of achieving anything you put your mind to, that you will never lose, you either win or learn. Just go forth and aim for the skies. I can't promise to be here for the rest of your life, but I can promise to love you for the rest of mine. Love, Dad Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:00:41Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -410,7 +410,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_93b4d477-8061-4db3-b62c-375d8a0bef0b.jpg?v=1794236344
     Price: $89.95 USD
 - [To My Granddaughter, This Old Woman Will Always Have Your Back](https://cllusterco.com/products/to-my-granddaughter-this-old-woman-will-always-have-your-back-shop-239178-6362): To My Granddaughter When life tries to knock you down, this old woman will always have your back. I hope you believe in yourself as much as I believe in you. I love you for all that you are, all that you have been and all that you are yet to be. Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:02:58Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -432,7 +432,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_ee8cc9a2-2c7d-4f13-840b-7c39ba3b5770.jpg?v=1794236367
     Price: $94.95 USD
 - [To My Lovely Daughter, Hold This Tight To Feel My Love](https://cllusterco.com/products/to-my-lovely-daughter-hold-this-tight-to-feel-my-love-shop-239178-1997): To My Lovely Daughter Someday when the pages of my life end, I know that you will be one of the most beautiful chapters. Always keep me in your heart for you are always in mine. Nothing and nobody, not even time will change that. I squeezed this necklace really tight and filled it with my love and light. If I'm ever not here and you need a hug, just hold this tight to feel my love. Love, Mom Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:02:08Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -454,7 +454,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_565c23db-9bd8-4d95-bb86-52a3957892b9.jpg?v=1794236371
     Price: $94.95 USD
 - [To My Mother, Thank You For Always Being There](https://cllusterco.com/products/to-my-mother-thank-you-for-always-being-there-shop-239178-8710): To My Mother Thank you for always being there for me. Not just when I needed you, but for when I needed you most. Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:00:21Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -476,7 +476,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_49672232-a07e-4c43-ba85-cfea3875efb2.jpg?v=1794236532
     Price: $94.95 USD
 - [To My Baby Girl - I Am Always Right There In Your Heart](https://cllusterco.com/products/to-my-baby-girl-i-am-always-right-there-in-your-heart-shop-239178-4294): To My Baby Girl Never forget that I love you. If I had to choose between loving you and breathing, I would use my last breath to say I love you. Just remember that no matter how near or far apart I am always right there in your heart. You'll always be my Baby Girl. Love, Dad Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:34Z
+  Updated: 2026-12-02T20:04:31Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -498,21 +498,21 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_6d2cc493-b383-45d0-8625-7d90f84c927c.jpg?v=1794236535
     Price: $94.95 USD
 - [Grandpa No Magic Formula Square Acrylic Plaque](https://cllusterco.com/products/grandpa-no-magic-formula-square-acrylic-plaque-shop-239178-2027): Grandpa There is no magic formula for being a good Grandpa, and you are the one. Combine modern technology and a heartfelt message with our Square Acrylic Plaque!Your design is printed on crystal-clear premium acrylic and will easily become the centerpiece of any room.We offer 2 wooden base options to light up and display your artwork - a corded USB powered LED base, or a battery powered LED base (batteries not included).This product is perfect for loved ones celebrating any special occasion such as holidays, anniversaries, graduations, or “just because”. Let your creativity go wild! Product Specifications: Premium acrylic with UV printed design Acrylic Depth: 0.1" (5mm) Corded Wooden Base LED Features: Full product size: 6.5" (16.5cm) height x 5.9" (15cm) width x 1.8" (4.5cm) depth USB power cord (59.5" length) with attached controller to power on / off and to customize multiple lighting and color options First Class Energy Efficient (Electric current: 0.012A Power: 1 W) Battery Powered LED Base Features Full product size: 7" (17.8cm) height x 5.9" (15cm) width x 1.8" (45cm) depth Battery Powered LED Base uses a single button to customize light options with an On / Off switch located on the bottom of base First Class Energy Efficient (Electric current: 0.012A Power: 1 W) Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:00:14Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_5080_transformation_24591.jpg?v=1794236520
   Price: $39.95 USD
 - [Floral Scripture Love Journal](https://cllusterco.com/products/floral-scripture-love-journal-shop-239178-6518): Floral Scripture Do everything in love.1 Corinthians 16:14 What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-11-30T19:31:17Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_2645_transformation_10389.jpg?v=1794236529
   Price: $29.95 USD
 - [To My Granddaughter, I Love You For The Rest Of My Life](https://cllusterco.com/products/to-my-granddaughter-i-love-you-for-the-rest-of-my-life-shop-239178-6312): To My Granddaughter I'm always with you to support, protect, and encourage you in every step of your life. I can't promise to be here for the rest of your life, but I can promise to love you for the rest of mine. Love, Your Grandmother Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:04:19Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -534,7 +534,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_c7de8557-b663-45b2-bd28-173f69d2645d.jpg?v=1794236570
     Price: $94.95 USD
 - [To My Mom, I Will Always Be Your Little Boy](https://cllusterco.com/products/to-my-mom-i-will-always-be-your-little-boy-shop-239178-1573): To My Mom I know it's not easy for a woman to raise a man and there is no way I can pay you back. I just want to let you know that you are appreciated. It doesn't matter how far I go in life, I will always be your little boy, and you will always be my loving mother. Love You, Your Son Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:03:16Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -556,7 +556,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_67e82e3e-0c80-40a7-a5dc-295a5b3b73b7.jpg?v=1794236567
     Price: $94.95 USD
 - [To My Daughter, I Will Always Carry You In My Heart](https://cllusterco.com/products/to-my-daughter-i-will-always-carry-you-in-my-heart-shop-239178-6599): To My Beautiful Daughter I closed my eyes for but a moment and suddenly a woman stood where a girl used to be. I may not carry you in my arms anymore but I will always carry you in my heart. You have given me so many reasons to be proud of the woman you have become, but the proudest moment for me is telling others that you are my daughter. I Will Always Love You Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:01:15Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -578,7 +578,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4380_transformation_15015_80336cbc-d1cd-4b6f-a9c9-8fc61e229105.jpg?v=1794236578
     Price: $89.95 USD
 - [To My Mom, Thank You For Everything](https://cllusterco.com/products/to-my-mom-thank-you-for-everything-shop-239178-1585): To My Mom I am because you are. So much of me is made from what I learned from you. It doesn't matter how far I go in life, I will always be your little girl, and you will always be my loving mother. Thank you for the sacrifice you make every day. I love you with all my heart. To the world you may be just a mother, but to me you are the world. Love, Your Daughter Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:04:38Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -600,7 +600,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_ff06516c-3d2e-4623-8196-056d3f5de0b8.jpg?v=1794236571
     Price: $94.95 USD
 - [To My Mom, Thank You For Being My Friend](https://cllusterco.com/products/to-my-mom-thank-you-for-being-my-friend-shop-239178-6022): To My Mom There are not enough words to describe how important you are in my life, Mom. And you continue to influence how I live mine. I am forever grateful. Thank you for being my friend and confidante. I Love You! Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-11-30T19:31:16Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -622,21 +622,21 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_4dac5683-d9ab-433d-b69d-7d7ea48db6fb.jpg?v=1794236575
     Price: $94.95 USD
 - [Acrylic Pet Memorial Plaque With LED Wooden BaseKeep your beloved pet’](https://cllusterco.com/products/keepsake-acrylic-plaque-you-left-pawprints-in-my-heart-shop-239178-6106): Acrylic Pet Memorial Plaque With LED Wooden BaseKeep your beloved pet’s memory close with a glowing keepsake that honors the pawprints they left on your heart. This
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:05:21Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_5080_transformation_24591_0f19e6ae-6b4d-452d-ad2d-d910601853b7.jpg?v=1794236557
   Price: $39.95 USD
 - [Journal Notebook With Vegan Leather Cover and Sunset DesignCapture you](https://cllusterco.com/products/adventure-seeker-journal-wilderness-sunset-notebook-shop-239178-9210): Journal Notebook With Vegan Leather Cover and Sunset DesignCapture your next big idea wherever the trail leads with a lightweight journal that keeps your plans, goal
-  Updated: 2026-11-29T20:40:38Z
+  Updated: 2026-12-02T20:04:39Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_2645_transformation_10389_b356e890-3e59-42e8-bd4f-15366d33b099.jpg?v=1794236559
   Price: $29.95 USD
 - [To My Son, You Will Never Lose Cuban Link Chain](https://cllusterco.com/products/to-my-son-you-will-never-lose-cuban-link-chain-shop-239178-5745): To My Son I want you to believe deep in your heart that you are capable of achieving anything. You will never lose; you either win or learn. Just go forth and aim for the skies. I have and will continue to always believe in you. Your proud Mom Give your special someone a classic necklace that shows off their strength and style! Our Cuban Link Chain is the perfect gift for any occasion, including birthdays and holidays. Available in polished stainless steel or 18K yellow gold, you can be sure this wonderfully weighted necklace will be a staple piece in their wardrobe. And since the chain is adjustable, this necklace will look spectacular on everyone who wears it. Polished stainless steel and 18k yellow gold over stainless steel Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Chain width: 5 mm Weight: 28.5 grams (1.005 oz) Parrot clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:34Z
+  Updated: 2026-12-02T20:02:20Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -658,7 +658,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4351_transformation_11477.jpg?v=1794236582
     Price: $89.95 USD
 - [To My Sister, Thank You For Everything - Unbiological Sister](https://cllusterco.com/products/to-my-sister-thank-you-for-everything-unbiological-sister-shop-239178-3001): To My Sister There are friends, there is family and then there are friends who become family... Thank you for being my Unbiological Sister. Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:04:32Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -680,7 +680,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_447f7983-5d04-4e6e-a2f7-ea61a9dbd331.jpg?v=1794236582
     Price: $94.95 USD
 - [To My Soulmate, I Love You, Forever & Always](https://cllusterco.com/products/to-my-soulmate-i-love-you-forever-always-shop-239178-8817): To My Soulmate If I had one wish, it would be to turn back the clock so I could find you sooner and love you longer. If I had a second wish, it would be to give you the ability to see yourself through my eyes. Only then would you realize that you're the best thing that ever happened to me. In your eyes I have found my home. In your heart I have found my love. In your soul I have found my mate. Always remember: I Love You, Forever & Always. Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:06:12Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -702,14 +702,14 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_dc10f27c-f1f7-4c51-ab7b-d7660a3f710c.jpg?v=1794236580
     Price: $94.95 USD
 - [Acrylic Keepsake Plaque for Mom With LED Wooden BaseHonor Mom with a l](https://cllusterco.com/products/keepsake-acrylic-plaque-mom-i-am-forever-thankful-shop-239178-6138): Acrylic Keepsake Plaque for Mom With LED Wooden BaseHonor Mom with a lasting keepsake featuring a heartfelt message of gratitude, printed on premium crystal-clear ac
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T19:53:36Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_5080_transformation_24591_44980205-f85e-411a-82a9-425bbce59f94.jpg?v=1794236585
   Price: $39.95 USD
 - [To My Mommy, Love From Your Tummy](https://cllusterco.com/products/to-my-mommy-love-from-your-tummy-shop-239178-7767): To My Mommy I may just be a bump, but I love you more than you'll ever know. Keep this close to your heart until I can meet you and rest in your arms. Love, kisses and kicks from your tummy Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:00:48Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -731,7 +731,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_c6ddf71b-4946-4480-bfa2-cd683fd03533.jpg?v=1794236606
     Price: $94.95 USD
 - [To My Son, Never Forget That I Love You Cuban Link Chain](https://cllusterco.com/products/to-my-son-never-forget-that-i-love-you-cuban-link-chain-shop-239178-8218): To My Son Never forget that I love you. I hope you believe in yourself as much as I believe in you. When life tries to knock you down, this old lion will always have your back. I can't promise to be here for the rest of your life, but I can promise to love you for the rest of mine. I am proud to be your father. Love, Dad Give your special someone a classic necklace that shows off their strength and style! Our Cuban Link Chain is the perfect gift for any occasion, including birthdays and holidays. Available in polished stainless steel or 18K yellow gold, you can be sure this wonderfully weighted necklace will be a staple piece in their wardrobe. And since the chain is adjustable, this necklace will look spectacular on everyone who wears it. Polished stainless steel and 18k yellow gold over stainless steel Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Chain width: 5 mm Weight: 28.5 grams (1.005 oz) Parrot clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:00:21Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -753,21 +753,21 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4351_transformation_11477_38ba6085-a052-40e1-af28-5a4843809d05.jpg?v=1794236612
     Price: $89.95 USD
 - [Acrylic Plaque With LED Base for DaughterShare a lasting message of lo](https://cllusterco.com/products/keepsake-acrylic-plaque-to-my-daughter-wherever-your-journey-shop-239178-9476): Acrylic Plaque With LED Base for DaughterShare a lasting message of love with this square acrylic plaque for your daughter. A heartfelt reminder to stay safe, enjoy
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:01:38Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_5080_transformation_24591_8b2cdca8-a8c4-4202-9819-a3ca306c5109.jpg?v=1794236668
   Price: $39.95 USD
 - [Acrylic Keepsake Plaque for Daughter With LED BaseHonor the lasting bo](https://cllusterco.com/products/keepsake-acrylic-plaque-to-my-daughter-you-are-my-best-friend-shop-239178-9980): Acrylic Keepsake Plaque for Daughter With LED BaseHonor the lasting bond you share with your daughter with a square acrylic keepsake plaque featuring a heartfelt mes
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T19:55:55Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_5080_transformation_24591_a0fc3cf9-bd94-41c2-bf94-c2d54fd3ee5c.jpg?v=1794236667
   Price: $39.95 USD
 - [To My Mom, I Know It's Not Easy](https://cllusterco.com/products/to-my-mom-i-know-its-not-easy-shop-239178-3680): To My Mom I know it's not easy for a woman to raise a man and there is no way I can pay you back. I just want to let you know that you are appreciated. It doesn't matter how far I go in life, I will always be your little boy, and you will always be my loving mother. Love You, Your Son Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight. Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-12-02T20:04:12Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -789,7 +789,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_4385_transformation_12107_308fee48-f0af-4bdb-89c2-c6f9652743f7.jpg?v=1794236697
     Price: $94.95 USD
 - [To My Wife - Heirloom Woven Blanket](https://cllusterco.com/products/to-my-wife-heirloom-woven-blanket-shop-239178-1227): To My Wife Once upon a time, God knew my heart needed you and led me straight to you. Meeting you was fate; becoming your friend was a choice. But falling in love with you, I had no control, and marrying you was the best decision I have ever made. I love you forever & always. Love, Your Husband Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:38Z
+  Updated: 2026-12-02T20:03:53Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -807,7 +807,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_8413_transformation_25368.jpg?v=1794236757
     Price: $109.99 USD
 - [Bohemian Butterfly - Woven Blanket](https://cllusterco.com/products/bohemian-butterfly-woven-blanket-shop-239178-9938): Bohemian Butterfly & Celestial Moon Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:34Z
+  Updated: 2026-12-02T20:01:06Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -825,7 +825,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_8413_transformation_25368_7d921bce-ecf2-4f67-8263-3a1915d4a58d.jpg?v=1794236788
     Price: $109.99 USD
 - [Woven Blanket With Celtic Family Tree DesignCelebrate the bonds that c](https://cllusterco.com/products/family-roots-celtic-tree-woven-blanket-shop-239178-1903): Woven Blanket With Celtic Family Tree DesignCelebrate the bonds that connect your family with a woven blanket featuring a Celtic tree design and the sentiment, “Fami
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:01:26Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -843,14 +843,14 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_8413_transformation_25368_026d3798-7cf1-4d81-85c4-fe68193d9e6a.jpg?v=1794236794
     Price: $109.99 USD
 - [To My Daughter Butterfly Journal - Mom's Love Letter Notebook](https://cllusterco.com/products/to-my-daughter-butterfly-journal-moms-love-letter-notebook-shop-239178-6363): To My Daughter I wish you the strength to face challenges with confidence along with the wisdom to choose your battles carefully. I wish you adventure on your journey and may you always stop to help someone along the way. Listen to your heart & take risks carefully. Remember how much you are loved. I am so proud of you. Love, Mom What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:01:54Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_2645_transformation_10389_1f7fa4a2-d4b2-44ba-8936-1b393e94c388.jpg?v=1794236796
   Price: $29.95 USD
 - [Woven Blanket for Dad - Best Dad Ever KeepsakeGive Dad a lasting remin](https://cllusterco.com/products/best-dad-ever-woven-blanket-shop-239178-5040): Woven Blanket for Dad - Best Dad Ever KeepsakeGive Dad a lasting reminder that he’s the man, the myth, the legend. This cozy Best Dad Ever woven blanket turns your h
-  Updated: 2026-11-29T20:40:35Z
+  Updated: 2026-12-02T20:07:31Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -868,7 +868,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_8413_transformation_25368_7f521933-edb1-446b-84cb-8572387f8ce8.jpg?v=1794236819
     Price: $109.99 USD
 - [Snuggling Kitties - Woven Blanket](https://cllusterco.com/products/snuggling-kitties-woven-blanket-shop-239178-9516): Snuggling Kitties Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-12-02T20:02:14Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -886,7 +886,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_8413_transformation_25368_7fdd220c-92a6-4db9-afde-06ea87b882b0.jpg?v=1794236863
     Price: $109.99 USD
 - [To My Grandma - Elephant Woven Blanket](https://cllusterco.com/products/to-my-grandma-elephant-woven-blanket-shop-239178-4184): To My Grandma We hope every time you snuggle this blanket it reminds you how much we love you! Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:36Z
+  Updated: 2026-11-30T19:31:16Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -904,14 +904,14 @@
     Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_8413_transformation_25368_1ea5b46a-fe8f-4b0d-8cb6-8caddefeb55c.jpg?v=1794236830
     Price: $109.99 USD
 - [Journey Of A Thousand Miles - Graphic Journal](https://cllusterco.com/products/journey-of-a-thousand-miles-graphic-journal-shop-239178-6398): Journey Of A Thousand Miles A journey of a thousand miles begins with a single step. What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-11-30T19:31:18Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/8135/3906/files/asset_2645_transformation_10389_bbef76f0-7f78-44b9-bb5b-543ea87f6aea.jpg?v=1794236892
   Price: $29.95 USD
 - [Father's Legacy Journal - Tree of Life Notebook](https://cllusterco.com/products/fathers-legacy-journal-tree-of-life-notebook-shop-239178-4087): Father's Legacy Every story deserves a chapter of its own, and with this, may you write a lifetime of adventures, memories, and reflections that will inspire generations to come. What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care! Holiday production & delivery Free standard US shipping. During peak holiday periods, please allow an estimated 5–10 business days for production and delivery, excluding weekends and federal holidays. Delivery dates are estimates; Christmas arrival is not .
-  Updated: 2026-11-29T20:40:37Z
+  Updated: 2026-11-30T19:31:23Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
@@ -930,7 +930,7 @@
   Updated: 2026-11-20T17:40:24Z
   Total Products: 2
 - [To My Wife](https://cllusterco.com/collections/to-my-wife-thoughtful-gifts-wife): Thoughtful gifts for your wife include heartfelt message necklaces and an heirloom woven blanket. Choose a romantic keepsake for an anniversary, birthday, Valentine's Day, or a surprise.
-  Updated: 2026-11-20T17:42:18Z
+  Updated: 2026-11-30T16:57:27Z
   Total Products: 3
 - [To My Daughter](https://cllusterco.com/collections/to-my-daughter-heartfelt-gifts): To My Daughter gifts include heartfelt necklaces, acrylic keepsake plaques, and a butterfly journal. Find meaningful messages for birthdays, graduations, holidays, or just because.
   Updated: 2026-11-21T17:03:41Z
@@ -954,7 +954,7 @@
   Updated: 2026-11-21T17:00:20Z
   Total Products: 5
 - [Necklaces](https://cllusterco.com/collections/cl-luster-co-meaningful-necklaces): Explore CL Luster Co. necklaces, including love knots, interlocking hearts, and Cuban link chains with heartfelt messages for family, loved ones, and special occasions.
-  Updated: 2026-11-21T17:04:32Z
+  Updated: 2026-11-30T16:57:27Z
   Total Products: 33
 
 ## Blogs
@@ -984,6 +984,15 @@
   - [Are Personalized Gifts the Best Choice? Here’s a Comparison](https://cllusterco.com/blogs/news/are-personalized-gifts-the-best-choice-here-s-a-comparison): Are Personalized Gifts the Best Choice? Here’s a Comparison
     Updated: 2026-11-29T12:00:55Z
     Author: Custom jewelry
+  - [A Checklist for Buying Personalized Jewelry That Will Be Cherished](https://cllusterco.com/blogs/news/a-checklist-for-buying-personalized-jewelry-that-will-be-cherished): A Checklist for Buying Personalized Jewelry That Will Be Cherished
+    Updated: 2026-11-30T12:01:44Z
+    Author: Custom jewelry
+  - [Make Your Personalized Gifts Stand Out with These Tips](https://cllusterco.com/blogs/news/make-your-personalized-gifts-stand-out-with-these-tips): Make Your Personalized Gifts Stand Out with These Tips
+    Updated: 2026-12-03T12:01:45Z
+    Author: Custom jewelry
+  - [Personalized Jewelry: Why It Remains a Trending Gift Option](https://cllusterco.com/blogs/news/personalized-jewelry-why-it-remains-a-trending-gift-option): Personalized Jewelry: Why It Remains a Trending Gift Option
+    Updated: 2026-12-06T12:00:55Z
+    Author: Custom jewelry
 
 ## Store Pages
 
@@ -993,6 +1002,8 @@
   Updated: 2026-11-29T20:28:17Z
 - [About Us](https://cllusterco.com/pages/about-us): Welcome to CL Luster Co. I’m so glad you’re here.I believe the most meaningful things are the ones that feel personal. A thoughtful gift, a little ...
   Updated: 2026-11-29T20:28:17Z
+- [Sizing Charts & Product Dimensions | CL Luster Co.](https://cllusterco.com/pages/sizing-charts): A little guidance for choosing a gift that feels just right. Use the measurements below to compare sizes before placing your order.Necklace sizing ...
+  Updated: 2026-11-30T17:35:33Z
 
 ## Policies
 
