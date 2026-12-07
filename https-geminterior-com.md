@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-07-27T04:31:22Z
 - Contact Email: ramirezjoshuavpnwu7318@gmail.com
-- Updated At: 2026-11-29T01:32:36.656Z
+- Updated At: 2026-12-07T01:12:36.504Z
 
 ## Products
 
@@ -3131,6 +3131,18 @@
   - [Incorporating Melange Mini Flush Mount Light in Layered Ambient Lighting: A Comprehensive Guide to Modern Ceiling Lighting Tips for Dining Room Chandeliers and Coziness in Your Reading Nook](https://geminterior.com/blogs/news/incorporating-melange-mini-flush-mount-light-in-layered-ambient-lighting-a-comprehensive-guide-to-modern-ceiling-lighting-tips-for-dining-room-chandeliers-and-coziness-in-your-reading-nook): Incorporating Melange Mini Flush Mount Light in Layered Ambient Lighting: A Comprehensive Guide to Modern Ceiling Lighting Tips for Dining Room Chandeliers and Coziness in Your Reading Nook
     Updated: 2026-11-25T01:01:25Z
     Author: Geminterior
+  - [Transform Your Bedroom with Morstad Sconce: Embracing Modern Ceiling Lighting and Designer Pendant Lights for Warm Bedside Spaces](https://geminterior.com/blogs/news/transform-your-bedroom-with-morstad-sconce-embracing-modern-ceiling-lighting-and-designer-pendant-lights-for-warm-bedside-spaces): Transform Your Bedroom with Morstad Sconce: Embracing Modern Ceiling Lighting and Designer Pendant Lights for Warm Bedside Spaces
+    Updated: 2026-11-30T00:20:32Z
+    Author: Geminterior
+  - [Valencia Classic Box Pleat Lampshade: A Perfect Fusion of Designer Table Lamps and Modern Ceiling Lighting for Warm Beside Comfort](https://geminterior.com/blogs/news/valencia-classic-box-pleat-lampshade-a-perfect-fusion-of-designer-table-lamps-and-modern-ceiling-lighting-for-warm-beside-comfort): Valencia Classic Box Pleat Lampshade: A Perfect Fusion of Designer Table Lamps and Modern Ceiling Lighting for Warm Beside Comfort
+    Updated: 2026-12-01T00:22:21Z
+    Author: Geminterior
+  - [Discover Layered Ambient Lighting to Enhance Dining Rooms with The Ondelle Modern Chandelier Fixture and Cordless Rechargeable Lamps](https://geminterior.com/blogs/news/discover-layered-ambient-lighting-to-enhance-dining-rooms-with-the-ondelle-modern-chandelier-fixture-and-cordless-rechargeable-lamps): Discover Layered Ambient Lighting to Enhance Dining Rooms with The Ondelle Modern Chandelier Fixture and Cordless Rechargeable Lamps
+    Updated: 2026-12-02T01:03:30Z
+    Author: Geminterior
+  - [Transform Your Bedroom into a Sanctuary with Salo Sconce Lighting and Trendy Modern Ceiling & Pendant Lamp Innovations](https://geminterior.com/blogs/news/transform-your-bedroom-into-a-sanctuary-with-salo-sconce-lighting-and-trendy-modern-ceiling-pendant-lamp-innovations): Transform Your Bedroom into a Sanctuary with Salo Sconce Lighting and Trendy Modern Ceiling & Pendant Lamp Innovations
+    Updated: 2026-12-07T00:11:46Z
+    Author: Geminterior
 
 ## Store Pages
 
@@ -3146,13 +3158,13 @@
 - [Privacy Policy](https://geminterior.com/policies/privacy-policy)
   Updated: 2026-10-31T15:36:43Z
 - [Shipping Policy](https://geminterior.com/policies/shipping-policy)
-  Updated: 2026-09-30T12:08:36Z
+  Updated: 2026-11-30T10:01:45Z
 - [Refund Policy](https://geminterior.com/policies/refund-policy)
-  Updated: 2026-09-30T12:04:25Z
+  Updated: 2026-11-30T10:01:06Z
 - [Terms of Service](https://geminterior.com/policies/terms-of-service)
-  Updated: 2026-09-30T12:05:58Z
+  Updated: 2026-11-30T10:01:27Z
 - [Contact Information](https://geminterior.com/policies/contact-information)
-  Updated: 2026-09-30T12:08:52Z
+  Updated: 2026-11-30T10:02:01Z
 
 ## Optional
 
