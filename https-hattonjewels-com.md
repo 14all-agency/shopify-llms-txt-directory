@@ -8,7 +8,7 @@
 - Contact Email: info@hattonjewels.com
 - Contact Phone: 020 3116 0069
 - Address: 5 Hatton Place, London, EC1N 8RU
-- Updated At: 2026-11-30T00:35:33.976Z
+- Updated At: 2026-12-07T00:40:51.103Z
 
 Hatton Jewels is a specialist fine jewellery business based in Hatton Garden, London's historic jewellery district. We specialise in buying and  antique, vintage, pre-owned and luxury jewellery, bespoke jewellery design, engagement rings and professional jewellery valuations.
 
@@ -244,7 +244,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/Unity_Emerald_Cut_Diamond_Three_Stone_Engagement_Ring.jpg?v=1750952370
   Price: £5,000.00 GBP
 - [Timeless Diamond Solitaire Twist Engagement Ring](https://hattonjewels.com/products/timeless-diamond-solitaire-twist-engagement-ring): Beautifully handcrafted solitaire engagement ring with a twist design custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, paired with a natural Diamond of your choice, available in a range of carat weights, colour and clarity grades to create a piece that is uniquely yours. Part of our Timeless Collection, this ring embodies enduring elegance that will last a lifetime. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:21Z
+  Updated: 2026-12-04T01:02:10Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -262,7 +262,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £20,000.00 GBP
 - [Vintage Emerald Cut Diamond Engagement Ring](https://hattonjewels.com/products/vintage-emerald-cut-diamond-engagement-ring): Beautifully handcrafted Art Deco style engagement ring custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, with natural Diamonds or gemstones of your choice in any size and specification to create a piece that is uniquely yours. Part of our Vintage Collection, designed with the charm and romance of a bygone era, a celebration of enduring style and everlasting beauty. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:22Z
+  Updated: 2026-12-04T01:02:11Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -277,7 +277,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £20,000.00 GBP
 - [Timeless Asscher Cut Diamond Engagement Ring](https://hattonjewels.com/products/timeless-asscher-cut-diamond-engagement-ring): Beautifully handcrafted solitaire engagement ring design custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, paired with a natural Diamond of your choice, available in a range of carat weights, colour and clarity grades to create a piece that is uniquely yours. Part of our Timeless Collection, this ring embodies enduring elegance that will last a lifetime. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:26Z
+  Updated: 2026-12-04T01:02:11Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -357,7 +357,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/Unity_Emerald_Cut_and_Trapeze_Cut_Diamond_Ring.jpg?v=1751039774
   Price: £10,000.00 GBP
 - [Serene Diamond Bezel Eternity Ring](https://hattonjewels.com/products/serene-diamond-eternity-ring): A handmade rubover set eternity ring design, this ring has modern and durable design with a scalloped edge to enhance the Diamonds. Part of our Serene Collection, this design showcases a sleek and modern take on classic elegance. Choose from 18ct White, Yellow, Rose Gold or Platinum, in natural Diamonds or gemstones of your choice, available in a range of widths and specifications to create a piece that is uniquely yours. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:35Z
+  Updated: 2026-12-04T01:02:12Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -369,7 +369,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £3,000.00 GBP
 - [Micro-Set Diamond Eternity Ring](https://hattonjewels.com/products/micro-set-diamond-eternity-ring): A handmade micro-set eternity ring design, set with brilliant cut Diamonds. This ring has modern and durable design with a scalloped edge to enhance the shape of the Diamonds. Choose from 18ct White, Yellow, Rose Gold or Platinum, in natural Diamonds or gemstones of your choice, available in a range of widths and specifications to create a piece that is uniquely yours. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:36Z
+  Updated: 2026-12-02T20:24:56Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -388,7 +388,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/Everglow_Diamond_and_Baguette_Shoulders_Engagement_Ring.jpg?v=1751280374
   Price: £4,000.00 GBP
 - [Essence Five Stone Ring](https://hattonjewels.com/products/essence-five-stone-engagement-ring): Beautifully handcrafted five stone engagement ring designs custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, with natural Diamonds or gemstones of your choice in any size and specification to create a piece that is uniquely yours. Part of our Essence Collection embodies refined beauty and radiant sparkle, that celebrates the true spirit and brilliance of everlasting love. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:41Z
+  Updated: 2026-12-01T22:19:42Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -436,7 +436,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/DarlingTourmalineandDiamondFiveStone.jpg?v=1789726209
   Price: £3,000.00 GBP
 - [Mini Micro-Set Diamond Eternity Ring](https://hattonjewels.com/products/mini-micro-set-diamond-eternity-ring): A handmade delicate mini-micro set eternity ring design, set with brilliant cuts. Choose from 18ct White, Yellow, Rose Gold or Platinum, in natural Diamonds or gemstones of your choice, available in a range of widths and specifications to create a piece that is uniquely yours. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:46Z
+  Updated: 2026-12-04T01:02:15Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -448,7 +448,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £1,500.00 GBP
 - [Amity Heart Shape Diamond Ring](https://hattonjewels.com/products/amity-heart-shape-diamond-ring): A sweet heart shaped and marquise cut diamond three stone ring design. Beautifully handcrafted engagement ring uniquely designed and custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, with natural Diamonds or gemstones of your choice in any size and specification to create a piece that is uniquely yours. Part of our Amity Collection, this ring showcases a unique take on a classic three stone design, making for a stunning engagement ring or addition to a fine jewellery collection. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:49Z
+  Updated: 2026-12-04T01:02:14Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -503,7 +503,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/Darling_Oval_Sapphire_and_Diamond_Five_Stone_Ring.jpg?v=1751293317
   Price: £6,000.00 GBP
 - [French Cut Diamond Eternity Ring](https://hattonjewels.com/products/french-cut-diamond-eternity-ring): A handmade French cut Diamond eternity ring design. Choose from 18ct White, Yellow, Rose Gold or Platinum to compliment the natural Diamonds, available in a range of widths and specifications to create a piece that is uniquely yours. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:56Z
+  Updated: 2026-12-01T22:19:37Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -515,7 +515,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £3,000.00 GBP
 - [Channel Set Diamond Eternity Ring](https://hattonjewels.com/products/channel-set-diamond-eternity-ring): A handmade channel set Diamond eternity ring design. Choose from 18ct White, Yellow, Rose Gold or Platinum, in natural Diamonds or gemstones of your choice, available in a range of widths and specifications to create a piece that is uniquely yours. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:09:57Z
+  Updated: 2026-12-01T22:19:40Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -553,7 +553,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/Vintage_Sapphire_and_Diamond_Cluster_Ring.jpg?v=1751296058
   Price: £7,000.00 GBP
 - [Lumine Emerald Cut Diamond and Baguette Shoulders Engagement Ring](https://hattonjewels.com/products/lumine-emerald-cut-diamond-and-baguette-shoulders-engagement-ring): Beautifully handcrafted engagement ring designs custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, with natural Diamonds or gemstones of your choice in any size and specification to create a piece that is uniquely yours. Part of our Lumine collection, meticulously curated high jewellery designs, embodying everlasting elegance and love, and exquisite symbol of love for your most meaningful moment. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:10:02Z
+  Updated: 2026-12-02T20:25:01Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -568,7 +568,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £50,000.00 GBP
 - [Vertical Baguette Cut Diamond Eternity Ring](https://hattonjewels.com/products/vertical-baguette-cut-diamond-eternity-ring): A handmade vertical baguette cut Diamond eternity ring design. Choose from 18ct White, Yellow, Rose Gold or Platinum to compliment the natural Diamonds, available in a range of widths and specifications to create a piece that is uniquely yours. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:10:07Z
+  Updated: 2026-12-01T22:19:41Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -599,7 +599,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/DarlingSapphireandDiamondTrefoilRing.jpg?v=1751296600
   Price: £8,000.00 GBP
 - [Mixed Cut Diamond Eternity Ring](https://hattonjewels.com/products/mixed-cut-diamond-eternity-ring): A handmade mixed cut Diamond eternity ring design. Choose from 18ct White, Yellow, Rose Gold or Platinum to compliment the natural Diamonds, available in a range of Diamond cuts and specifications, in different widths to create a piece that is uniquely yours. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:10:06Z
+  Updated: 2026-12-01T22:19:42Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -661,7 +661,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/Unity_Oval_Diamond_and_Pear_Shape_Engagement_Ring5.jpg?v=1789726149
   Price: £8,000.00 GBP
 - [Eternelle Cushion Cut Diamond Halo Engagement Ring](https://hattonjewels.com/products/eternelle-cushion-cut-diamond-halo-engagement-ring): Beautifully handcrafted Diamond engagement ring design custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, with natural Diamonds or gemstones of your choice in any size and specification to create a piece that is uniquely yours. Part of our Eternelle Collection, designed to beautifully amplify its brilliance, a radiant symbol of love that lasts forever. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:10:15Z
+  Updated: 2026-12-02T20:25:04Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -748,7 +748,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £35,000.00 GBP
 - [Everglow Diamond Solitaire Engagement Ring](https://hattonjewels.com/products/everglow-diamond-solitaire-engagement-ring): Beautifully handcrafted engagement ring designs custom-made to your exact specifications. Choose from 18ct White, Yellow, Rose Gold or Platinum, with natural Diamonds or gemstones of your choice in any size and specification to create a piece that is uniquely yours. Part of our Everglow Collection, this ring captures an enduring radiance, symbolising a love that shines beautifully through every moment. Book an appointment with our expert team to create your perfect ring, tailored to you. Want a variation of this design? Our creativity knows no limits; use your imagination and our jewellery expertise to create the bespoke jewellery piece you're dreaming of.
-  Updated: 2026-11-29T05:10:31Z
+  Updated: 2026-11-30T23:00:30Z
   Vendor: Hatton Jewels
   Product Type: Ring
   Availability: Available
@@ -1261,7 +1261,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Availability: Available
     Price: £80,000.00 GBP
 - [Chopard 1.04ct Diamond Solitaire Ring](https://hattonjewels.com/products/pre-owned-chopard-1-04ct-diamond-solitaire-engagement-ring): A beautiful pre-owned Chopard diamond solitaire ring, expertly crafted in platinum and complemented by diamond set shoulders. At its centre sits a 1.04ct round brilliant cut diamond, GIA graded F in colour and VS2 in clarity, offering exceptional sparkle and timeless appeal. Ring Size: L (Complimentary ring sizing available*). The centre stone is held in four elegant talon claws, while Chopard’s signature ‘C’ detail can be found to the side of the shoulders. Each shoulder is further enhanced with seven brilliant cut diamonds, grain set to create a delicate finishing touch. Combining classic solitaire styling with the distinctive details of Chopard, this is a timeless design that will never go out of style. Ring comes with original Chopard presentation box and GIA hard copy certificate. This ring has been fully serviced by Hatton Jewels to be in excellent condition, with no signs of wear. Product Code: HJK3751
-  Updated: 2026-11-29T05:11:51Z
+  Updated: 2026-12-03T15:57:51Z
   Vendor: Chopard
   Product Type: Ring
   Availability: Available
@@ -1379,26 +1379,19 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/HJK5698_Bulgari_BZero.1_Diamond_Necklace_w_logo.jpg?v=1789725970
   Price: £7,000.00 GBP
-- [Bulgari Bzero1 Rock Bracelet](https://hattonjewels.com/products/pre-owned-bulgari-bzero1-bracelet): An exquisite pre-owned Bvlgari BZero1 Rock bracelet, crafted in 18ct rose gold, with studded spiral and diamond-set edges. A true icon since 1999, B.zero1 defies convention and trends with its signature blend of Roman inspiration, industrial design and state-of-the-art craftsmanship. Channelling the timeless aesthetics of Roman architecture, with an unmistakable, avant-garde identity that stands as a powerful expression of Bulgari’s creative vision and relentless drive for innovation. Size: Medium This bracelet comes with a Hatton Jewels presentation box and a Hatton Jewels authenticity certificate. This item has been fully serviced by Hatton Jewels to be in excellent condition, with no signs of wear. Product Code: HJK6056
-  Updated: 2026-11-29T05:12:16Z
-  Vendor: Bulgari
-  Product Type: Bracelet
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0911/1004/8089/files/HJK6056BulgariBZeroRGBracelet.jpg?v=1776078231
-  Price: £11,500.00 GBP
-[List Continued](https://hattonjewels.com/a/llms-agent/llms.txt?shop=fvqsc5-kz.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTY1Mzk1Mzk2MjMyOSwibGFzdF92YWx1ZSI6IjE1NjUzOTUzOTYyMzI5In0%3D)
+[List Continued](https://hattonjewels.com/a/llms-agent/llms.txt?shop=fvqsc5-kz.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTY1MzkzMDMwMzgzMywibGFzdF92YWx1ZSI6IjE1NjUzOTMwMzAzODMzIn0%3D)
 
 ## Collections
 
 - [New Arrivals](https://hattonjewels.com/collections/new-in): From timeless classics, contemporary designs and loved jewellery houses, our new arrivals are carefully selected to bring you exceptional craftsmanship and effortless style.
-  Updated: 2026-11-27T12:30:29Z
-  Total Products: 46
+  Updated: 2026-12-03T16:21:32Z
+  Total Products: 36
 - [Pre-Owned Cartier Jewellery](https://hattonjewels.com/collections/pre-owned-cartier-jewellery): Discover exquisite pre-owned Cartier jewellery at Hatton Jewels. Shop luxury pieces including rings, bracelets, necklaces, and more, all authenticated.
-  Updated: 2026-11-25T16:18:46Z
-  Total Products: 23
+  Updated: 2026-12-03T16:44:15Z
+  Total Products: 22
 - [Pre-Owned Jewellery](https://hattonjewels.com/collections/pre-owned-jewellery): Discover expertly curated pre-owned and second-hand jewellery at Hatton Jewels. Shop vintage & designer pieces including Cartier, Tiffany & Van Cleef, all quality-checked and .
-  Updated: 2026-11-27T12:30:29Z
-  Total Products: 397
+  Updated: 2026-12-04T10:15:31Z
+  Total Products: 400
 - [Engagement Rings](https://hattonjewels.com/collections/engagement-rings): Explore vintage, antique & bespoke engagement rings at Hatton Jewels. Discover 1–3 carat diamond rings, unique cuts & custom designs in Hatton Garden.
   Updated: 2026-09-22T10:07:31Z
   Total Products: 69
@@ -1442,20 +1435,20 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Updated: 2026-11-19T17:27:16Z
   Total Products: 26
 - [Pre-Owned  Tiffany & Co Jewellery](https://hattonjewels.com/collections/tiffany-co-jewellery): Explore our collection of pre-owned Tiffany & Co. jewellery at Hatton Jewels. Find timeless rings, necklaces, bracelets, and more, all authenticated. Shop now.
-  Updated: 2026-11-23T13:05:43Z
-  Total Products: 15
+  Updated: 2026-12-02T12:22:47Z
+  Total Products: 17
 - [Pre-Owned Van Cleef & Arpels Jewellery](https://hattonjewels.com/collections/van-cleef-arpels-jewellery): Discover exquisite pre-owned Van Cleef & Arpels jewellery at Hatton Jewels. Shop authenticated vintage and contemporary rings, necklaces, and more.
-  Updated: 2026-11-20T15:37:25Z
-  Total Products: 4
+  Updated: 2026-12-01T12:04:49Z
+  Total Products: 5
 - [Gifts Under £2000](https://hattonjewels.com/collections/gifts-under-2000)
-  Updated: 2026-11-26T17:18:47Z
-  Total Products: 34
+  Updated: 2026-12-01T20:47:50Z
+  Total Products: 35
 - [Necklaces & Pendants](https://hattonjewels.com/collections/necklaces-pendants): Explore Hatton Jewels’ collection of diamond necklaces for women, including solitaire diamond necklaces, diamond pendant necklaces, and sapphires. Shop now.
-  Updated: 2026-11-26T11:01:40Z
+  Updated: 2026-12-03T16:21:32Z
   Total Products: 18
 - [Gifts For Her](https://hattonjewels.com/collections/gifts-for-her): A hand selected collection of beautiful pieces, perfect for gifting to that special someone or for treating yourself.
-  Updated: 2026-11-27T12:30:29Z
-  Total Products: 109
+  Updated: 2026-12-03T16:44:16Z
+  Total Products: 108
 - [Jewellery Gifts](https://hattonjewels.com/collections/gifts-collection): Discover timeless jewellery gifts at Hatton Jewels. From diamond earrings to personalised pieces, find the perfect gift for every occasion and style.
   Updated: 2026-11-25T16:18:46Z
   Total Products: 47
@@ -1463,8 +1456,8 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Updated: 2026-06-02T14:40:51Z
   Total Products: 4
 - [Pre-Owned Engagement Rings](https://hattonjewels.com/collections/pre-owned-engagement-rings): Shop second-hand engagement rings at Hatton Jewels. Discover vintage & pre-owned diamond rings with timeless style, quality craftsmanship & great value.
-  Updated: 2026-11-26T17:18:47Z
-  Total Products: 54
+  Updated: 2026-11-30T10:27:33Z
+  Total Products: 53
 - [Wedding Jewellery](https://hattonjewels.com/collections/wedding-jewellery): Explore elegant wedding jewellery at Hatton Jewels. Discover wedding rings, diamond bracelets, and timeless pieces to celebrate your special day in style.
   Updated: 2026-11-25T16:22:02Z
   Total Products: 30
@@ -1472,14 +1465,14 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Updated: 2026-11-25T16:22:02Z
   Total Products: 16
 - [Antique & Vintage Jewellery](https://hattonjewels.com/collections/antique-jewellery): Discover jewellery with a story to tell. Our collection of antique and vintage jewellery brings together beautifully crafted pieces from bygone eras. Each piece is unique and full of character, ready for a new chapter.
-  Updated: 2026-11-27T12:30:29Z
+  Updated: 2026-12-03T16:21:32Z
   Total Products: 47
 - [Branded Luxury Jewellery](https://hattonjewels.com/collections/branded-jewellery): Discover the iconic collections of Cartier, the refined elegance of Tiffany & Co., and the exquisite beauty of Van Cleef & Arpels, alongside a curated selection of world-renowned jewellery houses designed to enchant and inspire.
-  Updated: 2026-11-27T12:30:29Z
-  Total Products: 87
+  Updated: 2026-12-03T16:44:16Z
+  Total Products: 90
 - [Summer Collection](https://hattonjewels.com/collections/summer-collection)
-  Updated: 2026-11-26T17:18:47Z
-  Total Products: 45
+  Updated: 2026-11-30T10:27:33Z
+  Total Products: 44
 - [Birthstone Jewellery](https://hattonjewels.com/collections/birthstone-jewellery)
   Updated: 2026-11-27T12:30:29Z
   Total Products: 26
@@ -1490,22 +1483,22 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Updated: 2026-07-02T12:31:05Z
   Total Products: 24
 - [Our Top Picks](https://hattonjewels.com/collections/our-top-picks): A handpicked selection of timeless treasures, chosen for their beauty and charm, each piece chosen with you in mind and ready for you to fall in love with.
-  Updated: 2026-11-25T16:22:02Z
-  Total Products: 71
+  Updated: 2026-12-04T10:11:11Z
+  Total Products: 72
 - [Pre-Owned High Jewellery](https://hattonjewels.com/collections/pre-owned-high-jewellery): Each piece in this meticulously curated collection is a testament to the artistry and dedication of master jewellers who have transformed precious materials into wearable works of art.
-  Updated: 2026-11-26T11:02:15Z
-  Total Products: 23
+  Updated: 2026-12-03T16:21:32Z
+  Total Products: 22
 - [Cartier Love Collection](https://hattonjewels.com/collections/cartier-love-collection): With its iconic screw motif design is one of the most notable lines of jewellery by Cartier. Timeless, easy-to-wear and instantly recognisable, the Cartier love pieces have become one of the most popular collections.
   Updated: 2026-11-25T16:18:46Z
   Total Products: 12
 - [Autumn Collection](https://hattonjewels.com/collections/autumn-collection): From delicate necklaces to chunky rings made to be noticed, discover the pieces that will become the finishing touch to your autumn wardrobe. Think warm rose gold, colourful gemstones and jewellery that layers beautifully with cosy knits, tailored coats and everything in between..
-  Updated: 2026-11-27T12:30:29Z
-  Total Products: 83
+  Updated: 2026-12-04T10:11:11Z
+  Total Products: 84
 - [Diamond Stud Earrings](https://hattonjewels.com/collections/diamond-stud-earrings)
   Updated: 2026-06-02T16:28:44Z
   Total Products: 8
 - [Cartier Trinity Collection](https://hattonjewels.com/collections/trinity-collection): Bold in every aspect with its unique colour combination, the seamless movement of its three interlocking bands, and its elegant simplicity.
-  Updated: 2026-11-23T09:55:18Z
+  Updated: 2026-12-04T10:11:11Z
   Total Products: 8
 - [Etincelle de Cartier Collection](https://hattonjewels.com/collections/etincelle-de-cartier-collection): Celebrating elegance with minimalist designs and pavé-set diamonds creating sleek, contemporary pieces, perfect for any occasion.
   Updated: 2026-11-20T11:57:58Z
@@ -1523,61 +1516,61 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Updated: 2026-07-20T09:23:04Z
   Total Products: 24
 - [VCA Alhambra](https://hattonjewels.com/collections/vca-alhambra)
-  Updated: 2026-11-20T15:37:25Z
-  Total Products: 3
+  Updated: 2026-12-01T12:04:49Z
+  Total Products: 4
 - [Tiffany 'By The Yard'](https://hattonjewels.com/collections/tiffany-by-the-yard)
-  Updated: 2026-11-20T11:56:14Z
-  Total Products: 0
+  Updated: 2026-12-01T11:42:10Z
+  Total Products: 1
 - [Bulgari B.Zero1](https://hattonjewels.com/collections/bulgari-b-zero1)
   Updated: 2026-11-25T16:10:09Z
   Total Products: 7
-- [Christmas Gifts](https://hattonjewels.com/collections/christmas-gifts): Gift with a story to tell. From timeless antiques and vintage treasures to coveted designer names, rare finds and everyday favourites, find something truly special for everyone on your list.
-  Updated: 2026-11-25T16:16:26Z
+- [Christmas Gifts](https://hattonjewels.com/collections/christmas-gifts): Use code gift15 for 15% Off Christmas Gifts and Stocking Fillers collections Gift with a story to tell. From timeless antiques and vintage treasures to coveted designer names, rare finds and everyday favourites, find something truly special for everyone on your list.
+  Updated: 2026-12-04T10:12:31Z
   Total Products: 34
-- [Stocking Fillers](https://hattonjewels.com/collections/stocking-fillers): Little luxuries, beautifully chosen. Discover our collection of thoughtful stocking fillers, from delicate everyday pieces to unique jewellery treasures, perfect for adding a little extra sparkle to their Christmas.
-  Updated: 2026-11-25T16:21:02Z
+- [Stocking Fillers](https://hattonjewels.com/collections/stocking-fillers): Use code gift15 for 15% Off Christmas Gifts and Stocking Fillers collections Little luxuries, beautifully chosen. Discover our collection of thoughtful stocking fillers, from delicate everyday pieces to unique jewellery treasures, perfect for adding a little extra sparkle to their Christmas.
+  Updated: 2026-12-04T10:14:15Z
   Total Products: 28
 - [Pre-Owned Rings](https://hattonjewels.com/collections/pre-owned-rings)
-  Updated: 2026-11-26T17:18:47Z
-  Total Products: 112
+  Updated: 2026-12-03T16:44:16Z
+  Total Products: 111
 - [Pre-Owned Earrings](https://hattonjewels.com/collections/pre-owned-earrings)
-  Updated: 2026-11-27T12:30:29Z
+  Updated: 2026-12-04T10:14:15Z
   Total Products: 29
 - [Pre-Owned Bracelets](https://hattonjewels.com/collections/pre-owned-bracelets)
-  Updated: 2026-11-25T16:10:09Z
-  Total Products: 24
+  Updated: 2026-12-02T12:22:47Z
+  Total Products: 26
 - [Pre-Owned Necklaces & Pendants](https://hattonjewels.com/collections/pre-owned-necklaces-pendants)
-  Updated: 2026-11-26T11:01:40Z
-  Total Products: 29
+  Updated: 2026-12-03T16:21:32Z
+  Total Products: 30
 - [Cartier Love Bracelets](https://hattonjewels.com/collections/cartier-love-bracelets)
   Updated: 2026-11-05T10:53:16Z
   Total Products: 21
 - [Pre-Owned Jewellery Essentials](https://hattonjewels.com/collections/jewellery-essentials): A curated selection of pieces that every jewellery box deserves, find the pieces to make your everyday looks feel effortless yet intentional, from chunky statement rings to simple diamond necklaces.
-  Updated: 2026-11-26T16:16:18Z
-  Total Products: 195
+  Updated: 2026-12-04T10:14:30Z
+  Total Products: 196
 - [Diamond Necklaces](https://hattonjewels.com/collections/diamond-necklaces)
   Updated: 2026-06-02T18:52:47Z
   Total Products: 11
 - [Winter Collection](https://hattonjewels.com/collections/winter-collection)
-  Updated: 2026-11-26T16:16:18Z
+  Updated: 2026-12-01T16:47:27Z
   Total Products: 16
 - [Valentine's Collection](https://hattonjewels.com/collections/valentines-day-jewellery): Fall in love all over again with our Valentine Collection, curated to celebrate every kind of love. Each piece is made to spark smiles, steal hearts, and turn simple moments into something unforgettable.
-  Updated: 2026-11-25T16:18:46Z
+  Updated: 2026-12-04T10:14:15Z
   Total Products: 41
 - [Spring Collection](https://hattonjewels.com/collections/spring-jewellery)
-  Updated: 2026-11-25T15:58:41Z
+  Updated: 2026-12-04T10:12:49Z
   Total Products: 37
 - [Cushion Cut Diamond Rings](https://hattonjewels.com/collections/cushion-cut-diamond-rings)
   Updated: 2026-07-02T12:30:29Z
   Total Products: 5
 - [Pre-Owned Wedding Jewellery](https://hattonjewels.com/collections/pre-owned-wedding-jewellery)
-  Updated: 2026-11-26T17:18:47Z
-  Total Products: 58
+  Updated: 2026-12-04T10:14:15Z
+  Total Products: 61
 - [Pre-Owned Bulgari Jewellery](https://hattonjewels.com/collections/pre-owned-bulgari): Bulgari is known for its bold aesthetic, combining classical Roman inspiration with modern Italian glamour. Renowned for vibrant colours, striking gemstones, and sculptural design
-  Updated: 2026-11-26T16:16:19Z
+  Updated: 2026-12-01T16:47:27Z
   Total Products: 16
 - [Special Prices](https://hattonjewels.com/collections/special-prices): A curated selection of exceptional pieces, currently available at a special price. Discover these timeless treasures before they're gone.
-  Updated: 2026-11-25T16:14:37Z
+  Updated: 2026-12-04T10:11:11Z
   Total Products: 32
 - [Pre-Owned Eternity Rings](https://hattonjewels.com/collections/pre-owned-eternity-rings)
   Updated: 2026-11-25T16:21:02Z
@@ -1586,10 +1579,10 @@ Customers can also purchase jewellery online or make enquiries without visiting 
   Updated: 2026-11-25T15:58:41Z
   Total Products: 20
 - [Re-Love Jewellery](https://hattonjewels.com/collections/re-love-jewellery): Fall in love with Pre-Owned, discover a curated selection of exceptional jewellery, ready to be re-loved.
-  Updated: 2026-11-25T16:22:02Z
+  Updated: 2026-12-04T10:12:31Z
   Total Products: 28
 - [Antique & Vintage Rings](https://hattonjewels.com/collections/antique-vintage-rings)
-  Updated: 2026-11-25T15:56:56Z
+  Updated: 2026-12-04T10:12:49Z
   Total Products: 48
 - [Everyday Essentials](https://hattonjewels.com/collections/everyday-essentials): An Ode to the Everyday After years of creating considered, beautifully crafted pieces for our customers, we’re delighted to launch our Everyday Essentials, a collection created by us, for you. Created to be worn and loved everyday, pieces you’ll reach for time and time again. Because fine jewellery isn’t just for special occasions. It’s part of the little moments, the everyday rituals and the memories we make along the way.
   Updated: 2026-11-25T15:54:20Z
@@ -2271,7 +2264,7 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Author: Rachel Smith
     Tags: In The Press
   - [Rare Ruby Jewellery at Hatton Jewels](https://hattonjewels.com/blogs/news/rare-ruby-jewellery-at-hatton-jewels)
-    Updated: 2026-09-18T12:31:07Z
+    Updated: 2026-12-02T15:08:58Z
     Author: Bethany Sims
     Tags: Spotlights
   - [New Antique and Vintage Jewellery Arrivals at Hatton Jewels](https://hattonjewels.com/blogs/news/new-antique-and-vintage-jewellery-arrivals-at-hatton-jewels)
@@ -2396,6 +2389,14 @@ Customers can also purchase jewellery online or make enquiries without visiting 
     Updated: 2026-11-25T09:50:19Z
     Author: Bethany Sims
     Tags: Guides, Lifestyle
+  - [The Cheapside Hoard: A Hidden Treasure Trove of Jewellery History](https://hattonjewels.com/blogs/news/the-cheapside-hoard-a-hidden-treasure-trove-of-jewellery-history)
+    Updated: 2026-11-30T14:48:17Z
+    Author: Bethany Sims
+    Tags: In The Press
+  - [Discover December’s Four Birthstones](https://hattonjewels.com/blogs/news/discover-december-s-four-birthstones)
+    Updated: 2026-11-30T14:50:13Z
+    Author: Bethany Sims
+    Tags: Spotlights
 
 ## Store Pages
 
