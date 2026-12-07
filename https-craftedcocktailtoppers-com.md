@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-05-06T04:35:08Z
 - Contact Email: info@craftedcocktailtoppers.com
-- Updated At: 2026-11-30T00:37:51.700Z
+- Updated At: 2026-12-07T00:43:40.183Z
 
 Crafted Cocktail Toppers is a premium provider of custom edible drink toppers designed for weddings, corporate events, and luxury celebrations. Our toppers can be personalized with logos, photos, monograms, and themed designs to elevate cocktails and create memorable drink experiences.
 
@@ -14,8 +14,8 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 
 ## Products
 
-- [Personalized Edible Monogram Drink Toppers - Custom Cocktail Garnishe](https://craftedcocktailtoppers.com/products/50-1000-personalized-edible-drink-toppers-monogram-cocktail-garnishes): Custom edible wafer paper drink toppers for cocktails, mocktails, champagne, and wine. Vegan, gluten free, kosher, and no dairy ingredients.
-  Updated: 2026-11-29T13:54:31Z
+- [Custom Edible Drink Toppers: Monogram & Logo Cocktail Toppers](https://craftedcocktailtoppers.com/products/50-1000-personalized-edible-drink-toppers-monogram-cocktail-garnishes): Personalized edible drink toppers with your monogram, initials or logo. Wafer paper cocktail toppers, 50 to 1000 per set. Vegan, gluten free and kosher.
+  Updated: 2026-12-06T23:30:07Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -84,12 +84,12 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6000475256_3sm7.webp?v=1746560972
     Price: $18.21 USD
-- [Personalized customizable foil stamping Napkins for Wedding, Custom Monogram Cocktail and Dinner Napkins, Engagement and Anniversary](https://craftedcocktailtoppers.com/products/personalized-customizable-foil-stamping-napkins-for-wedding-custom-monogram-cocktail-and-dinner-napkins-engagement-and-anniversary-3406690): Elevate your special day with our personalized customizable foil stamping napkins. Perfect for weddings, engagements, and anniversaries, these custom monogram beverage napkins add a luxurious touch to any event. Delight your guests with beautifully foiled stamped beverage napkins, crafted to match your style and theme. Make your moments memorable with our high-quality, elegant napkins.Product Features:Material: Made from three-ply tissue for a soft yet durable feel.Size: 4.75″ × 4.75″ beverage napkins.Quantity: 50 napkins per pack. For more, increase the quantity at checkout.Personalization: Foil-stamped on one side in your selected foil color.
-  Updated: 2026-11-26T09:28:02Z
+- [Foil Stamped Wedding Cocktail Napkins | Personalized Monogram](https://craftedcocktailtoppers.com/products/personalized-customizable-foil-stamping-napkins-for-wedding-custom-monogram-cocktail-and-dinner-napkins-engagement-and-anniversary-3406690): Three-ply beverage napkins foil stamped with your names or monogram, in 17 napkin colors and 6 foils from gold to rose gold. 50 napkins per pack.
+  Updated: 2026-12-06T23:21:36Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/a1d7496e-702f-4273-bd9e-56add4b52f27.jpg?v=1748461355
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/EX6MKTvzNTiGYzuFEQFI_URSxTyix.jpg?v=1796598510
   - [Wine (50) / Copper Foil](https://craftedcocktailtoppers.com/products/personalized-customizable-foil-stamping-napkins-for-wedding-custom-monogram-cocktail-and-dinner-napkins-engagement-and-anniversary-3406690?variant=43220453556294)
     Availability: Available
     Price: $59.00 USD
@@ -241,39 +241,48 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [Gold (50) / Rose Gold Foil](https://craftedcocktailtoppers.com/products/personalized-customizable-foil-stamping-napkins-for-wedding-custom-monogram-cocktail-and-dinner-napkins-engagement-and-anniversary-3406690?variant=43220455161926)
     Availability: Available
     Price: $59.00 USD
-- [Sexy Lips Edible Drink Topper - Edible Cocktail Garnish, Lips Shaped](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor): Custom edible wafer paper drink toppers for cocktails, mocktails, champagne, and wine. Vegan, gluten free, kosher, and no dairy ingredients.
-  Updated: 2026-07-08T20:24:31Z
+- [Sexy Lips Edible Drink Toppers | Bachelorette Cocktail Toppers](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor): Red lips edible drink toppers for bachelorette parties, birthdays and girls nights, with a name or phrase if you like. Sets of 50 to 1,000. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T23:21:24Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6238626397_m4n6.jpg?v=1750221289
-  - [50 / 2"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744770118)
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/lips-toppers-clover-club-bachelorette.jpg?v=1796598738
+  - [2" / 50](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744770118)
     Availability: Available
     Price: $30.00 USD
-  - [50 / 2.5"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744802886)
+  - [2.5" / 50](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744802886)
     Availability: Available
     Price: $32.00 USD
-  - [50 / 3"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744835654)
+  - [3" / 50](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744835654)
     Availability: Available
-    Price: $34.00 USD
-  - [250 / 2"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744868422)
+    Price: $35.00 USD
+  - [2" / 250](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744868422)
     Availability: Available
     Price: $110.00 USD
-  - [250 / 2.5"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744901190)
+  - [2.5" / 250](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744901190)
     Availability: Available
     Price: $114.00 USD
-  - [250 / 3"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744933958)
+  - [3" / 250](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744933958)
     Availability: Available
-    Price: $118.00 USD
-  - [500 / 2"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744966726)
+    Price: $120.00 USD
+  - [2" / 500](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744966726)
     Availability: Available
     Price: $220.00 USD
-  - [500 / 2.5"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744999494)
+  - [2.5" / 500](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455744999494)
     Availability: Available
     Price: $228.00 USD
-  - [500 / 3"](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455745032262)
+  - [3" / 500](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=43455745032262)
     Availability: Available
-    Price: $236.00 USD
+    Price: $240.00 USD
+  - [2" / 1000](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=51270275760198)
+    Availability: Available
+    Price: $410.00 USD
+  - [2.5" / 1000](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=51270275792966)
+    Availability: Available
+    Price: $426.00 USD
+  - [3" / 1000](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor?variant=51270275825734)
+    Availability: Available
+    Price: $450.00 USD
 - [Professional Custom Photo Editing Service | Personalized Photo Design | Enhance & Retouch Images](https://craftedcocktailtoppers.com/products/professional-custom-photo-editing-service-personalized-photo-design-enhance-retouch-images): Unlock the potential of your photos with our Custom Photo Editing Design Service! Whether you need to enhance, retouch, or completely transform your images, our expert team provides professional-grade edits tailored to your exact needs. From photo restoration and color correction to intricate photo manipulation and background removal, we handle it all with precision and creativity. Our service is ideal for anyone looking to elevate their images, be it for personal memories, professional portfolios, or social media presence. With years of experience in digital photo editing, we guarantee a finished product that exceeds your expectations. Order now and let us bring your vision to life! Why Choose Us? Custom Solutions: Every project is unique, and we provide personalized edits to match your specific requirements. Professional Quality: We use advanced techniques and tools to deliver superior results. Fast Turnaround: Get your edited photos back quickly without compromising on quality. Satisfaction : We work closely with you to ensure you‘re completely satisfied with the final product. How It Works: Upload your photos and specify your editing needs. Our skilled editors get to work, applying their expertise to enhance your images. Review the edits and request any revisions if necessary. Download your final, polished images ready for use! Make your photos stand out with our Custom Photo Editing Design Servicewhere every image is perfected to shine. Order today and take the first step towards stunning, professional-quality photos!
   Updated: 2026-07-08T20:24:31Z
   Vendor: Crafted Cocktail Toppers
@@ -281,150 +290,150 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6248530545_cwgk.jpg?v=1750221531
   Price: $14.43 USD
-- [Bulk Personalized Edible Drink Toppers – Custom Logo & Event Designs](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers): Custom edible wafer paper drink toppers for cocktails, mocktails, champagne, and wine. Vegan, gluten free, kosher, and no dairy ingredients.
-  Updated: 2026-10-20T04:02:48Z
+- [Bulk Custom Logo Edible Drink Toppers | 50 to 1,000](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers): Edible drink toppers printed with your logo, event name or artwork, in sets of 50 to 1,000. Made for bars, restaurants and events. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T22:49:41Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-  - [2" / 6](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369160262)
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+  - [2" / 50](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369160262)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $9.00 USD
-  - [2" / 12](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369193030)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $30.00 USD
+  - [2" / 250](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369193030)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $15.00 USD
-  - [2" / 20](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369225798)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $110.00 USD
+  - [2" / 500](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369225798)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $22.00 USD
-  - [2" / 25](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369258566)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $220.00 USD
+  - [2" / 1000](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369258566)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $25.00 USD
-  - [2.5" / 6](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369291334)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $410.00 USD
+  - [2.5" / 50](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369291334)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $10.00 USD
-  - [2.5" / 12](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369324102)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $32.00 USD
+  - [2.5" / 250](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369324102)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $17.00 USD
-  - [2.5" / 20](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369356870)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $114.00 USD
+  - [2.5" / 500](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369356870)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $25.00 USD
-  - [2.5" / 25](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369389638)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $228.00 USD
+  - [2.5" / 1000](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369389638)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $29.00 USD
-  - [3" / 6](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369422406)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $426.00 USD
+  - [3" / 50](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369422406)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $11.00 USD
-  - [3" / 12](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369455174)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $35.00 USD
+  - [3" / 250](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369455174)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $19.00 USD
-  - [3" / 20](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369487942)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $120.00 USD
+  - [3" / 500](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369487942)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $28.00 USD
-  - [3" / 25](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369520710)
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $240.00 USD
+  - [3" / 1000](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers?variant=43496369520710)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/77d265d49edf.png?v=1751245250
-    Price: $33.00 USD
-- [🎉 Edible Drink Toppers for 30th Birthday – Fun, Personalized Party D](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday): Custom edible wafer paper drink toppers for cocktails, mocktails, champagne, and wine. Vegan, gluten free, kosher, and no dairy ingredients.
-  Updated: 2026-09-18T23:51:48Z
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
+    Price: $450.00 USD
+- [30th Birthday Edible Drink Toppers | Custom Name Toppers](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday): Edible drink toppers for a 30th birthday with the guest of honor's name, a Dirty Thirty design or your artwork. Sets of 50 to 1,000. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T23:18:19Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/30.png?v=1751422850
-  - [2" / 6](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924772934)
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/30th-birthday-toppers-espresso-martinis-cheers-to-30.jpg?v=1796598738
+  - [2" / 50](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924772934)
     Availability: Available
-    Price: $9.00 USD
-  - [2" / 12](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924805702)
+    Price: $30.00 USD
+  - [2" / 250](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924805702)
     Availability: Available
-    Price: $15.00 USD
-  - [2" / 20](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924838470)
+    Price: $110.00 USD
+  - [2" / 500](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924838470)
     Availability: Available
-    Price: $22.00 USD
-  - [2" / 25](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924871238)
+    Price: $220.00 USD
+  - [2" / 1000](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924871238)
     Availability: Available
-    Price: $25.00 USD
-  - [2.5" / 6](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924904006)
+    Price: $410.00 USD
+  - [2.5" / 50](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924904006)
     Availability: Available
-    Price: $10.00 USD
-  - [2.5" / 12](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924936774)
+    Price: $32.00 USD
+  - [2.5" / 250](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924936774)
     Availability: Available
-    Price: $17.00 USD
-  - [2.5" / 20](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924969542)
+    Price: $114.00 USD
+  - [2.5" / 500](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503924969542)
     Availability: Available
-    Price: $25.00 USD
-  - [2.5" / 25](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925002310)
+    Price: $228.00 USD
+  - [2.5" / 1000](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925002310)
     Availability: Available
-    Price: $29.00 USD
-  - [3" / 6](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925035078)
+    Price: $426.00 USD
+  - [3" / 50](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925035078)
     Availability: Available
-    Price: $11.00 USD
-  - [3" / 12](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925067846)
+    Price: $35.00 USD
+  - [3" / 250](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925067846)
     Availability: Available
-    Price: $19.00 USD
-  - [3" / 20](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925100614)
+    Price: $120.00 USD
+  - [3" / 500](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925100614)
     Availability: Available
-    Price: $28.00 USD
-  - [3" / 25](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925133382)
+    Price: $240.00 USD
+  - [3" / 1000](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday?variant=43503925133382)
     Availability: Available
-    Price: $33.00 USD
-- [Personalized Edible Drink Toppers for Baby Shower – Custom Baby Showe](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower): Custom edible wafer paper drink toppers for cocktails, mocktails, champagne, and wine. Vegan, gluten free, kosher, and no dairy ingredients.
-  Updated: 2026-09-18T20:20:53Z
+    Price: $450.00 USD
+- [Baby Shower Edible Drink Toppers | Custom Name & Date](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower): Edible drink toppers with baby's name, the date or your shower design, for showers, sprinkles and gender reveals. Sets of 50 to 1,000. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T23:18:19Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/040.png?v=1751506193
-  - [2" / 6](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728697926)
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/baby-shower-toppers-strawberry-mocktails-oh-baby.jpg?v=1796598738
+  - [2" / 50](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728697926)
     Availability: Available
-    Price: $9.00 USD
-  - [2" / 12](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728730694)
+    Price: $30.00 USD
+  - [2" / 250](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728730694)
     Availability: Available
-    Price: $15.00 USD
-  - [2" / 20](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728763462)
+    Price: $110.00 USD
+  - [2" / 500](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728763462)
     Availability: Available
-    Price: $22.00 USD
-  - [2" / 25](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728796230)
+    Price: $220.00 USD
+  - [2" / 1000](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728796230)
     Availability: Available
-    Price: $25.00 USD
-  - [2.5" / 6](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728828998)
+    Price: $410.00 USD
+  - [2.5" / 50](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728828998)
     Availability: Available
-    Price: $10.00 USD
-  - [2.5" / 12](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728861766)
+    Price: $32.00 USD
+  - [2.5" / 250](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728861766)
     Availability: Available
-    Price: $17.00 USD
-  - [2.5" / 20](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728894534)
+    Price: $114.00 USD
+  - [2.5" / 500](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728894534)
     Availability: Available
-    Price: $25.00 USD
-  - [2.5" / 25](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728927302)
+    Price: $228.00 USD
+  - [2.5" / 1000](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728927302)
     Availability: Available
-    Price: $29.00 USD
-  - [3" / 6](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728960070)
+    Price: $426.00 USD
+  - [3" / 50](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728960070)
     Availability: Available
-    Price: $11.00 USD
-  - [3" / 12](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728992838)
+    Price: $35.00 USD
+  - [3" / 250](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506728992838)
     Availability: Available
-    Price: $19.00 USD
-  - [3" / 20](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506729025606)
+    Price: $120.00 USD
+  - [3" / 500](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506729025606)
     Availability: Available
-    Price: $28.00 USD
-  - [3" / 25](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506729058374)
+    Price: $240.00 USD
+  - [3" / 1000](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower?variant=43506729058374)
     Availability: Available
-    Price: $33.00 USD
-- [Custom Monogram Wedding Napkins | Personalized Cocktail Napkins](https://craftedcocktailtoppers.com/products/personalized-napkins-for-wedding-anniversary-engagement-custom-monogram-cocktail-napkins-printed-luncheon-dinner-guest-napkins): Custom monogram cocktail napkins for weddings, anniversaries, and engagements. Elegant printed napkins with personalized designs. Available in 50–1000 count packs. Perfect for guest tables and bar setups.
-  Updated: 2026-08-13T14:25:49Z
+    Price: $450.00 USD
+- [Custom Monogram Wedding Napkins | Personalized Cocktail Napkins](https://craftedcocktailtoppers.com/products/personalized-napkins-for-wedding-anniversary-engagement-custom-monogram-cocktail-napkins-printed-luncheon-dinner-guest-napkins): White beverage napkins printed with your monogram, names and date for weddings, anniversaries and engagement parties. Packs of 50 to 1,000.
+  Updated: 2026-12-06T23:21:36Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6011215358_rs61.jpg?v=1751588507
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/G8aC7uAMpOcWVCm3bVstK_1UQDQWVU.jpg?v=1796598509
   - [4.75" x 4.75" (100) / White](https://craftedcocktailtoppers.com/products/personalized-napkins-for-wedding-anniversary-engagement-custom-monogram-cocktail-napkins-printed-luncheon-dinner-guest-napkins?variant=43509470560326)
     Availability: Available
     Price: $64.14 USD
@@ -452,8 +461,8 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [4.75" x 4.75" (1000) / White](https://craftedcocktailtoppers.com/products/personalized-napkins-for-wedding-anniversary-engagement-custom-monogram-cocktail-napkins-printed-luncheon-dinner-guest-napkins?variant=43509470822470)
     Availability: Available
     Price: $374.64 USD
-- [He Popped The Question Beverage Napkins, Engagement Party Napkins, Bridal Shower Napkins, Wedding Reception Napkins, Proposal Party Decor](https://craftedcocktailtoppers.com/products/he-popped-the-question-beverage-napkins-engagement-party-napkins-bridal-shower-napkins-wedding-reception-napkins-proposal-party-decor): Celebrate your engagement with these elegant beverage napkins featuring the phrase "He Popped The Question". Perfect for engagement parties, bridal showers, and wedding receptions, these napkins add a touch of fun to your special occasion. Each pack comes with napkins designed to complement your party decor and make your proposal celebration memorable. Product Features: Material: Made from three-ply tissue for a soft yet durable feel. Size: Compact size at 4.75" x 4.75", perfect for beverages. Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities. Printing technique: 1 sided full color digital print Napkin color: White
-  Updated: 2026-07-08T20:24:33Z
+- [He Popped The Question Cocktail Napkins | Engagement Party Napkins](https://craftedcocktailtoppers.com/products/he-popped-the-question-beverage-napkins-engagement-party-napkins-bridal-shower-napkins-wedding-reception-napkins-proposal-party-decor): Three-ply beverage napkins printed in full color with He Popped The Question. Packs of 50 to 1,000 for engagement parties and bridal showers.
+  Updated: 2026-12-06T23:21:37Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -494,8 +503,8 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6088578339_m47h.jpg?v=1751588511
     Price: $374.64 USD
-- [Team Bride Beverage Napkins, Bachelorette Party Napkins, Bridal Shower Decoration, Engagement Party Accessories, Hen Party Essentials](https://craftedcocktailtoppers.com/products/team-bride-beverage-napkins-bachelorette-party-napkins-bridal-shower-decoration-engagement-party-accessories-hen-party-essentials): Celebrate your bachelorette party or bridal shower with these "Team Bride" beverage napkins. Perfect for adding a special touch to your party decor, these napkins are both practical and fun. They are ideal for engagement parties, hen nights, or any bridal event. Make your celebration memorable with these stylish and functional napkins. Product Features: Material: Made from three-ply tissue for a soft yet durable feel. Size: Compact size at 4.75" x 4.75", perfect for beverages. Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities. Printing technique: 1 sided full color digital print Napkin color: White
-  Updated: 2026-07-08T20:24:33Z
+- [Team Bride Cocktail Napkins | Bachelorette & Bridal Shower Napkins](https://craftedcocktailtoppers.com/products/team-bride-beverage-napkins-bachelorette-party-napkins-bridal-shower-decoration-engagement-party-accessories-hen-party-essentials): Three-ply beverage napkins printed in full color with Team Bride. Packs of 50 to 1,000 for bachelorette parties, hen nights and bridal showers.
+  Updated: 2026-12-06T23:21:37Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -728,8 +737,8 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [3" Toppers 300 ct. / White](https://craftedcocktailtoppers.com/products/customized-edible-drink-topper-and-personalized-beverage-napkins-bundle-perfect-for-engagements-and-weddings?variant=43509473312838)
     Availability: Available
     Price: $150.00 USD
-- [We're Poppin Bottles Beverage Napkins, Fun Party Supplies, Cute Drink Napkins, Elegant Wedding Decor, Funny Cocktail Napkins](https://craftedcocktailtoppers.com/products/were-poppin-bottles-beverage-napkins-fun-party-supplies-cute-drink-napkins-elegant-wedding-decor-funny-cocktail-napkins): Add a touch of fun to your party with these "We‘re Poppin Bottles" beverage napkins. Perfect for weddings, celebrations, and cocktail parties, these cute and elegant napkins will delight your guests and add a charming detail to your event. Product Features: Material: Made from three-ply tissue for a soft yet durable feel. Size: Compact size at 4.75" x 4.75", perfect for beverages. Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities. Printing technique: 1 sided full color digital print Napkin color: White
-  Updated: 2026-07-08T20:24:34Z
+- [We're Poppin Bottles Cocktail Napkins | Fun Party Napkins](https://craftedcocktailtoppers.com/products/were-poppin-bottles-beverage-napkins-fun-party-supplies-cute-drink-napkins-elegant-wedding-decor-funny-cocktail-napkins): Three-ply beverage napkins printed in full color with We're Poppin Bottles. Packs of 50 to 1,000 for weddings, birthdays and cocktail parties.
+  Updated: 2026-12-06T23:21:37Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -926,12 +935,12 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [3" Toppers 300 ct. / White](https://craftedcocktailtoppers.com/products/customized-edible-drink-topper-and-personalized-beverage-napkins-bundle-she-said-yes-engagement-party-decor-bridal-shower-gifts?variant=43509475082310)
     Availability: Available
     Price: $150.00 USD
-- [Custom Pet Photo Cocktail Stirrers | Personalized Acrylic Drink Sticks](https://craftedcocktailtoppers.com/products/personalized-pet-photo-cocktail-stirrers): Celebrate every sip with custom pet photo cocktail stirrers! 🎉 Personalized acrylic drink sticks are perfect for weddings, parties, and holidays.
-  Updated: 2026-10-21T00:11:24Z
+- [Custom Pet Photo Cocktail Stirrers | Personalized Acrylic](https://craftedcocktailtoppers.com/products/personalized-pet-photo-cocktail-stirrers): Clear acrylic cocktail stirrers printed with your pet's photo. Two lengths, packs of 10 to 100. A charming touch for weddings, parties and holidays.
+  Updated: 2026-12-06T23:21:34Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WeddingIdeas.png?v=1761430574
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/jet2BOnLKA5MRQl1OPlhL_EkFbRVgx.jpg?v=1796597007
   - [10pcs / 5.91inch Length](https://craftedcocktailtoppers.com/products/personalized-pet-photo-cocktail-stirrers?variant=44000001851462)
     Availability: Available
     Price: $28.98 USD
@@ -956,424 +965,424 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [100 PCS / 7.09inch Length](https://craftedcocktailtoppers.com/products/personalized-pet-photo-cocktail-stirrers?variant=44000002080838)
     Availability: Available
     Price: $101.98 USD
-- [Personalized Acrylic Cocktail Stirrers | Custom Drink Decor](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor): Premium cocktail decorations by Crafted Cocktail Toppers. Personalized edible drink toppers for weddings, parties, birthdays & luxe celebrations.
-  Updated: 2026-11-09T23:15:58Z
+- [Personalized Acrylic Cocktail Stirrers | Custom Monogram](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor): Laser-cut acrylic cocktail stirrers personalized with your initials, names or logo. 10 colors and mirror finishes, 15 or 18 cm, packs of 10 to 100.
+  Updated: 2026-12-06T23:21:33Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Crafted_drink_stirrers.png?v=1766898756
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/LzM1DGjZDx1sShIN90FZs_pc51HgyW.jpg?v=1796596934
   - [100pcs Black / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330242118)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $72.98 USD
   - [100pcs Black / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330274886)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
   - [50pcs Black / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330307654)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $47.98 USD
   - [50pcs Black / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330340422)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $55.98 USD
   - [30pcs Black / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329455686)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $37.98 USD
   - [30pcs Black / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329488454)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $41.98 USD
   - [10pcs Black / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329521222)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $25.98 USD
   - [10pcs Black / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329553990)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $28.98 USD
   - [100pcs White / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330504262)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $72.98 USD
   - [100pcs White / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330537030)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
   - [50pcs White / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330569798)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $47.98 USD
   - [50pcs White / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330602566)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $55.98 USD
   - [30pcs White / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329652294)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $37.98 USD
   - [30pcs White / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329685062)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $41.98 USD
   - [10pcs White / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330176582)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $25.98 USD
   - [10pcs White / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330209350)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $28.98 USD
   - [100pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329717830)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $72.98 USD
   - [100pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329750598)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
   - [50pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329783366)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $47.98 USD
   - [50pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329816134)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $55.98 USD
   - [30pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330373190)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $37.98 USD
   - [30pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330405958)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $41.98 USD
   - [10pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330438726)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $25.98 USD
   - [10pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330471494)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $28.98 USD
   - [100pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329979974)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $72.98 USD
   - [100pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330012742)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
   - [50pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330045510)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $47.98 USD
   - [50pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330078278)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $55.98 USD
   - [30pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329586758)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $37.98 USD
   - [30pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329619526)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $41.98 USD
   - [10pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330111046)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $25.98 USD
   - [10pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388330143814)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $28.98 USD
-  - [100pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331552838)
+  - [100pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331552838)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $72.98 USD
-  - [100pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331585606)
+  - [100pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331585606)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
-  - [50pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331618374)
+  - [50pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331618374)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $47.98 USD
-  - [50pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331651142)
+  - [50pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331651142)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $55.98 USD
-  - [30pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331159622)
+  - [30pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331159622)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $37.98 USD
-  - [30pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331192390)
+  - [30pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331192390)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $41.98 USD
-  - [10pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331225158)
+  - [10pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331225158)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $25.98 USD
-  - [10pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331257926)
+  - [10pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331257926)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $28.98 USD
   - [100pcs Rose Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331290694)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $72.98 USD
   - [100pcs Rose Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331323462)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
   - [50pcs Rose Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331356230)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $47.98 USD
   - [50pcs Rose Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331388998)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $55.98 USD
   - [30pcs Rose Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329848902)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $37.98 USD
   - [30pcs Rose Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329881670)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $41.98 USD
   - [10pcs Rose Mirror / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329914438)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $25.98 USD
   - [10pcs Rose Mirror / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388329947206)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $28.98 USD
   - [100pcs Magenta / 15cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331028550)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $72.98 USD
   - [100pcs Magenta / 18cm](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor?variant=44388331061318)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Product_stirrers.png?v=1766967181
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
-- [Personalized Acrylic Drink Tags (20–100pcs) | Crafted Cocktail Toppers](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards): Shop personalized acrylic drink tags that double as wine charms and place cards. Elegant, custom engraved details for weddings, events, and elevated hosting.
-  Updated: 2026-09-19T01:42:04Z
+- [Personalized Acrylic Drink Tags | Wine Glass Charms & Place Cards](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards): Acrylic drink tags cut with your initials or guest names. They hook over the rim as wine charms and double as place cards. Packs of 20, 50 or 100.
+  Updated: 2026-12-06T23:21:35Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Acrylic Drink Tags
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
   - [100pcs Light pink / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471906886)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $45.98 USD
   - [100pcs Light pink / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470432326)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $39.98 USD
   - [100pcs Light pink / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470530630)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $35.98 USD
   - [50pcs Light pink / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470465094)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $30.98 USD
   - [50pcs Light pink / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470497862)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $25.98 USD
   - [50pcs Light pink / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470727238)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $23.98 USD
   - [20pcs Light pink / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470694470)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $21.98 USD
   - [20pcs Light pink / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470760006)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $19.98 USD
   - [20pcs Light pink / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470596166)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $17.98 USD
   - [100pcs Blue / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470563398)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $45.98 USD
   - [100pcs Blue / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470661702)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $39.98 USD
   - [100pcs Blue / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470628934)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $35.98 USD
   - [50pcs Blue / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470956614)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $30.98 USD
   - [50pcs Blue / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470923846)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $25.98 USD
   - [50pcs Blue / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471022150)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $23.98 USD
   - [20pcs Blue / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470989382)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $21.98 USD
   - [20pcs Blue / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470825542)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $19.98 USD
   - [20pcs Blue / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470792774)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $17.98 USD
   - [100pcs Rose gold / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470891078)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $45.98 USD
   - [100pcs Rose gold / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391470858310)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $39.98 USD
   - [100pcs Rose gold / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471218758)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $35.98 USD
   - [50pcs Rose gold / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471185990)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $30.98 USD
   - [50pcs Rose gold / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471284294)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $25.98 USD
   - [50pcs Rose gold / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471251526)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $23.98 USD
   - [20pcs Rose gold / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471087686)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $21.98 USD
   - [20pcs Rose gold / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471054918)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $19.98 USD
   - [20pcs Rose gold / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471153222)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $17.98 USD
   - [100pcs Crystal / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471120454)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $45.98 USD
   - [100pcs Crystal / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391472103494)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $39.98 USD
   - [100pcs Crystal / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391472070726)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $35.98 USD
   - [50pcs Crystal / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391472169030)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $30.98 USD
   - [50pcs Crystal / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391472136262)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $25.98 USD
   - [50pcs Crystal / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471972422)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $23.98 USD
   - [20pcs Crystal / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471939654)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $21.98 USD
   - [20pcs Crystal / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391472037958)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $19.98 USD
   - [20pcs Crystal / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391472005190)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $17.98 USD
-  - [100pcs Glittersilver / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471317062)
+  - [100pcs Glitter silver / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471317062)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $45.98 USD
-  - [100pcs Glittersilver / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471448134)
+  - [100pcs Glitter silver / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471448134)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $39.98 USD
-  - [100pcs Glittersilver / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471415366)
+  - [100pcs Glitter silver / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471415366)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $35.98 USD
   - [50pcs Glitter silver / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471382598)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $30.98 USD
   - [50pcs Glitter silver / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471349830)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $25.98 USD
   - [50pcs Glitter silver / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471579206)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $23.98 USD
   - [20pcs Glitter silver / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471546438)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $21.98 USD
   - [20pcs Glitter silver / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471513670)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $19.98 USD
   - [20pcs Glitter silver / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471480902)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $17.98 USD
-  - [100pcs Glittergold / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471710278)
+  - [100pcs Glitter gold / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471710278)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $45.98 USD
-  - [100pcs Glittergold / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471677510)
+  - [100pcs Glitter gold / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471677510)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $39.98 USD
-  - [100pcs Glittergold / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471644742)
+  - [100pcs Glitter gold / 1.57 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471644742)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $35.98 USD
   - [50pcs Glitter gold / 2.36 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471611974)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $30.98 USD
   - [50pcs Glitter gold / 1.97 inches](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards?variant=44391471743046)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S7fdb8bb2feef4652a89585b98901faaaQ.webp?v=1766981996
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $25.98 USD
-- [Minimal Serif Monogram Edible Drink Toppers | Edible Wafer Paper Drin](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers): Custom edible wafer paper drink toppers for cocktails, mocktails, champagne, and wine. Vegan, gluten free, kosher, and no dairy ingredients.
-  Updated: 2026-11-17T17:30:07Z
+- [Minimal Serif Monogram Drink Toppers: Custom Edible Initials](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers): Custom edible drink toppers with a clean serif initial or monogram. Wafer paper cocktail toppers, 50 to 1,000 per set. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T22:25:15Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.7562569592_5g3g.jpg?v=1767406603
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/m4_4fJ9iNDiYOv_lc7s4h_KijAKzCJ.jpg?v=1796595056
   - [50 / 2"](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399824797766)
     Availability: Available
     Price: $30.00 USD
@@ -1386,9 +1395,6 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [50 / Rush Shipping Only](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399824896070)
     Availability: Available
     Price: $18.21 USD
-  - [50 / Digital Proof](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399824928838)
-    Availability: Available
-    Price: $0.59 USD
   - [250 / 2"](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399824961606)
     Availability: Available
     Price: $110.00 USD
@@ -1401,9 +1407,6 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [250 / Rush Shipping Only](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825059910)
     Availability: Available
     Price: $18.21 USD
-  - [250 / Digital Proof](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825092678)
-    Availability: Available
-    Price: $0.59 USD
   - [500 / 2"](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825125446)
     Availability: Available
     Price: $220.00 USD
@@ -1416,9 +1419,6 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [500 / Rush Shipping Only](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825223750)
     Availability: Available
     Price: $18.21 USD
-  - [500 / Digital Proof](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825256518)
-    Availability: Available
-    Price: $0.59 USD
   - [1000 / 2"](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825289286)
     Availability: Available
     Price: $410.00 USD
@@ -1431,221 +1431,260 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [1000 / Rush Shipping Only](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825387590)
     Availability: Available
     Price: $18.21 USD
-  - [1000 / Digital Proof](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers?variant=44399825420358)
-    Availability: Available
-    Price: $0.59 USD
-- [Personalized Wedding Cocktail Stirrers | Custom Acrylic](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers): Elevate your wedding bar with personalized acrylic cocktail stirrers. Custom name swizzle sticks in luxe finishes. Available in bulk. Fast turnaround.
-  Updated: 2026-08-28T00:06:16Z
+- [Wedding Name Cocktail Stirrers | Personalized Acrylic Swizzle Sticks](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers): Laser-cut acrylic stirrers with your names in script, in 10 finishes from gold mirror to avocado green. Packs of 10 to 100, in 15 or 18 cm lengths.
+  Updated: 2026-12-06T23:21:35Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
   - [100pcs Black / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971416646)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $71.98 USD
   - [100pcs Black / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971449414)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
   - [50pcs Black / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971809862)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $42.98 USD
   - [50pcs Black / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971842630)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $34.98 USD
   - [30pcs Black / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971744326)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $29.98 USD
   - [30pcs Black / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971777094)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $26.98 USD
   - [10pcs Black / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971678790)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $18.98 USD
   - [10pcs Black / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971711558)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $16.98 USD
   - [100pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970040390)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $71.98 USD
   - [100pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970073158)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
   - [50pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971088966)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $42.98 USD
   - [50pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971121734)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $34.98 USD
   - [30pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971023430)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $29.98 USD
   - [30pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971056198)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $26.98 USD
   - [10pcs Gold Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971547718)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $18.98 USD
   - [10pcs Gold Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971580486)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $16.98 USD
-  - [100pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969516102)
+  - [100pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969516102)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $71.98 USD
-  - [100pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969548870)
+  - [100pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969548870)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
-  - [50pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969974854)
+  - [50pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969974854)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $42.98 USD
-  - [50pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970007622)
+  - [50pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970007622)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $34.98 USD
-  - [30pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969909318)
+  - [30pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969909318)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $29.98 USD
-  - [30pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969942086)
+  - [30pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969942086)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $26.98 USD
-  - [10pcs Sliver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969843782)
+  - [10pcs Silver Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969843782)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $18.98 USD
-  - [10pcs Sliver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969876550)
+  - [10pcs Silver Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969876550)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $16.98 USD
   - [100pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970892358)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $71.98 USD
   - [100pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970925126)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
   - [50pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971351110)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $42.98 USD
   - [50pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971383878)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $34.98 USD
   - [30pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971285574)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $29.98 USD
   - [30pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971318342)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $26.98 USD
   - [10pcs Clear / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971220038)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $18.98 USD
   - [10pcs Clear / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694971252806)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $16.98 USD
   - [100pcs Pink / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969253958)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $71.98 USD
   - [100pcs Pink / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969286726)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
   - [50pcs Pink / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969712710)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $42.98 USD
   - [50pcs Pink / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969745478)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $34.98 USD
   - [30pcs Pink / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969647174)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $29.98 USD
   - [30pcs Pink / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969679942)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $26.98 USD
   - [10pcs Pink / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969581638)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $18.98 USD
   - [10pcs Pink / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969614406)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $16.98 USD
   - [100pcs Magenta / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970630214)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $71.98 USD
   - [100pcs Magenta / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694970662982)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
   - [50pcs Magenta / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969450566)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $42.98 USD
   - [50pcs Magenta / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969483334)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $34.98 USD
   - [30pcs Magenta / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969385030)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $29.98 USD
   - [30pcs Magenta / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969417798)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $26.98 USD
   - [10pcs Magenta / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969319494)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $18.98 USD
   - [10pcs Magenta / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969352262)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $16.98 USD
   - [100pcs Rose Mirror / 18cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969778246)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $71.98 USD
   - [100pcs Rose Mirror / 15cm](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers?variant=44694969811014)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/S6edfb137ef31451281be2126ba98b6bbS.webp?v=1772157303
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
-- [Custom Graduation Edible Drink Toppers | Personalized Party Decor](https://craftedcocktailtoppers.com/products/graduation-toppers): Celebrate graduation with custom edible drink toppers featuring photos, school logos, or names. Perfect for cocktails, mocktails, champagne, and parties.
-  Updated: 2026-09-21T18:17:09Z
+- [Photo Birthday Drink Toppers: Custom Edible Cocktail Toppers](https://craftedcocktailtoppers.com/products/birthday-toppers): Custom edible drink toppers with the birthday star's photo, name and age. Wafer paper cocktail toppers, 50 to 1,000 per set. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T22:07:20Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Thumbnail1.png?v=1783014995
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/3YceF0Woq3aper0m6-O4l_tUYWwA2M.png?v=1796591106
+  - [2" / 50](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=44955593769030)
+    Availability: Available
+    Price: $30.00 USD
+  - [2" / 250](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269549883462)
+    Availability: Available
+    Price: $110.00 USD
+  - [2" / 500](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269549916230)
+    Availability: Available
+    Price: $220.00 USD
+  - [2" / 1000](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269549948998)
+    Availability: Available
+    Price: $410.00 USD
+  - [2.5" / 50](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269549981766)
+    Availability: Available
+    Price: $32.00 USD
+  - [2.5" / 250](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269550014534)
+    Availability: Available
+    Price: $114.00 USD
+  - [2.5" / 500](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269550047302)
+    Availability: Available
+    Price: $228.00 USD
+  - [2.5" / 1000](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269550080070)
+    Availability: Available
+    Price: $426.00 USD
+  - [3" / 50](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269550112838)
+    Availability: Available
+    Price: $35.00 USD
+  - [3" / 250](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269550145606)
+    Availability: Available
+    Price: $120.00 USD
+  - [3" / 500](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269550178374)
+    Availability: Available
+    Price: $240.00 USD
+  - [3" / 1000](https://craftedcocktailtoppers.com/products/birthday-toppers?variant=51269550211142)
+    Availability: Available
+    Price: $450.00 USD
+- [Graduation Edible Drink Toppers | Custom Name & Class Year](https://craftedcocktailtoppers.com/products/graduation-toppers): Edible drink toppers with the graduate's name, class year, school colors or photo. Sets of 50 to 1,000 for grad parties and open houses. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T23:18:19Z
+  Vendor: Crafted Cocktail Toppers
+  Product Type: Edible Drink Toppers
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/graduation-toppers-whiskey-sours-congrats-maya.jpg?v=1796598738
   - [2" / 50](https://craftedcocktailtoppers.com/products/graduation-toppers?variant=45266012569670)
     Availability: Available
     Price: $30.00 USD
@@ -1694,220 +1733,232 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [Rush Production Service / 1000](https://craftedcocktailtoppers.com/products/graduation-toppers?variant=45266013061190)
     Availability: Available
     Price: $18.21 USD
-- [Personalized Napkins | C & W Wedding](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo): Custom wedding napkins featuring a sentimental quote and couple illustration. Perfect for your special day. Shop now.
-  Updated: 2026-07-08T20:24:37Z
+- [Personalized Photo Napkins with Quote | Custom Couple Cocktail Napkins](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo): White napkins printed in full color with your photo, a favorite quote and your initials, with an embossed border. 4.8 or 6.5 in, packs of 50 or 100.
+  Updated: 2026-12-06T23:21:36Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/e57b2c88-1f3c-4b15-b54c-db210e8d116d.jpg?v=1779378149
-  - [Kitchen Accessories - 4.8" x 4.8"White / 100](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880107590)
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Hu7diIQHzZWM02wf8pmle_tE7PvKH4.jpg?v=1796598510
+  - [4.8 in x 4.8 in, white / 100](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880107590)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/e57b2c88-1f3c-4b15-b54c-db210e8d116d.jpg?v=1779378149
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Hu7diIQHzZWM02wf8pmle_tE7PvKH4.jpg?v=1796598510
     Price: $97.82 USD
-  - [Kitchen Accessories - 4.8" x 4.8"White / 50](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880140358)
+  - [4.8 in x 4.8 in, white / 50](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880140358)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/e57b2c88-1f3c-4b15-b54c-db210e8d116d.jpg?v=1779378149
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Hu7diIQHzZWM02wf8pmle_tE7PvKH4.jpg?v=1796598510
     Price: $63.02 USD
-  - [Kitchen Accessories - 6.5" x 6.5"White / 100](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880173126)
+  - [6.5 in x 6.5 in, white / 100](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880173126)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/e57b2c88-1f3c-4b15-b54c-db210e8d116d.jpg?v=1779378149
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Hu7diIQHzZWM02wf8pmle_tE7PvKH4.jpg?v=1796598510
     Price: $107.56 USD
-  - [Kitchen Accessories - 6.5" x 6.5"White / 50](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880205894)
+  - [6.5 in x 6.5 in, white / 50](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo?variant=45072880205894)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/880601eb-365e-49e2-b3e7-f6b38031a267.jpg?v=1779378148
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Hu7diIQHzZWM02wf8pmle_tE7PvKH4.jpg?v=1796598510
     Price: $84.34 USD
-- [Custom Logo Cocktail Stirrers | Personalized Acrylic Swizzle Sticks](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers): Personalized acrylic cocktail stirrers featuring your logo, monogram, or custom text. Available in bulk quantities for corporate events, weddings, restaurants, bars, and brand activations.
-  Updated: 2026-07-08T20:24:37Z
+- [Custom Logo Cocktail Stirrers | Branded Acrylic Swizzle Sticks](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers): Acrylic cocktail stirrers with your logo on a round disc top, in clear, black, white or blue. Packs of 30 to 150 for bars, launches and corporate events.
+  Updated: 2026-12-06T23:21:34Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
   - [30 / Clear / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959352902)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $26.98 USD
   - [30 / Clear / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959418438)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $28.98 USD
   - [30 / Black / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958795846)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $26.98 USD
   - [30 / Black / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958894150)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $28.98 USD
   - [30 / White / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958664774)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $26.98 USD
   - [30 / White / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958763078)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $28.98 USD
   - [30 / Blue / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944321606)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $26.98 USD
   - [30 / Blue / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944354374)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $28.98 USD
   - [50 / Clear / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959385670)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $37.98 USD
   - [50 / Clear / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959615046)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $42.98 USD
   - [50 / Black / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958861382)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $37.98 USD
   - [50 / Black / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959221830)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $42.98 USD
   - [50 / White / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958730310)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $37.98 USD
   - [50 / White / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958566470)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $42.98 USD
   - [50 / Blue / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944387142)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $37.98 USD
   - [50 / Blue / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944419910)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $42.98 USD
   - [80 / Clear / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959582278)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $54.98 USD
   - [80 / Clear / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959680582)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $63.98 USD
   - [80 / Black / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959189062)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $54.98 USD
   - [80 / Black / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959287366)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $63.98 USD
   - [80 / White / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958533702)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $54.98 USD
   - [80 / White / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958632006)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $63.98 USD
   - [80 / Blue / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944452678)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $54.98 USD
   - [80 / Blue / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944485446)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $63.98 USD
   - [100 / Clear / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959647814)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $66.98 USD
   - [100 / Clear / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959483974)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $75.98 USD
   - [100 / Black / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959254598)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $66.98 USD
   - [100 / Black / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959090758)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $75.98 USD
   - [100 / White / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958599238)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $66.98 USD
   - [100 / White / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958959686)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $75.98 USD
   - [100 / Blue / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944518214)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $66.98 USD
   - [100 / Blue / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944550982)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $75.98 USD
   - [120 / Clear / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959451206)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $76.98 USD
   - [120 / Clear / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959549510)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $87.98 USD
   - [120 / Black / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959057990)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $76.98 USD
   - [120 / Black / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959156294)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $87.98 USD
   - [120 / White / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958926918)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $76.98 USD
   - [120 / White / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959025222)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $87.98 USD
   - [120 / Blue / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944583750)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $76.98 USD
   - [120 / Blue / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944616518)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $87.98 USD
   - [150 / Clear / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959516742)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $85.98 USD
   - [150 / Clear / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958697542)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $99.98 USD
   - [150 / Black / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959123526)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $85.98 USD
   - [150 / Black / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144959320134)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $99.98 USD
   - [150 / White / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958992454)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $85.98 USD
   - [150 / White / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45144958828614)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Scb61cf489083474eb528dab5da05232dH.webp?v=1780618706
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $99.98 USD
   - [150 / Blue / 5.91 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944649286)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $85.98 USD
   - [150 / Blue / 7.1 in](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers?variant=45294944682054)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $99.98 USD
-- [Personalized Cocktail Garnishes for Pet Weddings](https://craftedcocktailtoppers.com/products/pet-photo-wedding-cocktail-toppers): Add your pet photo to edible cocktail toppers for weddings, signature drinks, and luxury celebrations. A sweet way to include your fur baby.
-  Updated: 2026-11-20T02:19:54Z
+- [Pet Photo Wedding Drink Toppers | Custom Dog & Cat Toppers](https://craftedcocktailtoppers.com/products/pet-photo-wedding-cocktail-toppers): Put your dog or cat on every glass. Edible wafer paper toppers with your pet's photo, name and wedding date. Sets of 50 to 1,000. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T23:18:19Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Idotoo..png?v=1781906338
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pet-wedding-topper-golden-retriever-dog-of-honor.jpg?v=1796598738
   - [2" / 50](https://craftedcocktailtoppers.com/products/pet-photo-wedding-cocktail-toppers?variant=45152654458950)
     Availability: Available
     Price: $30.00 USD
@@ -1957,11 +2008,11 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $18.21 USD
 - [Floral Monogram Wedding Drink Stirrers | Custom Acrylic Sticks](https://craftedcocktailtoppers.com/products/floral-stirrers): Personalized floral monogram wedding drink stirrers for signature cocktails, bridal showers, engagement parties, and romantic acrylic bar decor.
-  Updated: 2026-07-08T20:24:37Z
+  Updated: 2026-12-06T23:21:35Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/floral-monogram-wedding-drink-stirrers.png?v=1781499908
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Lmf1FXrci1ZrIMOtNBMpb_mGgmDftJ.jpg?v=1796598509
   - [10pcs / 5.91inch Length](https://craftedcocktailtoppers.com/products/floral-stirrers?variant=45181888659526)
     Availability: Available
     Price: $28.98 USD
@@ -1986,12 +2037,12 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   - [100 PCS / 7.09inch Length](https://craftedcocktailtoppers.com/products/floral-stirrers?variant=45181888888902)
     Availability: Available
     Price: $101.98 USD
-- [Custom Fundraiser Edible Drink Toppers](https://craftedcocktailtoppers.com/products/custom-fundraiser-edible-drink-toppers): Personalized Edible Monogram Drink ToppersPersonalized Edible Monogram Drink Toppers are custom wafer paper cocktail garnishes designed for weddings, engagement parties, anniversaries, corporate events, restaurants, bars, and private celebrations. Add initials, a monogram, short text, logo, or custom artwork to create a refined detail that floats on cocktails, champagne, wine, mocktails, and signature drinks.These toppers are ideal when you want an elevated drink presentation that feels personal, branded, and event-ready.Perfect For Weddings and cocktail hours Engagement parties and anniversaries Corporate receptions and branded events Restaurants, bars, and hospitality programs Private parties and milestone celebrations Product Specifications Material: Wafer paper Personalization: Monogram, initials, text, logo, or custom artwork Drink types: Cocktails, champagne, wine, mocktails, coffee, and specialty drinks Use: Add to finished drinks close to serving time Made to order: Yes Frequently Asked QuestionsWhat are edible drink toppers?They are thin edible wafer paper garnishes printed with custom designs and used to decorate drinks.How do I upload my logo?Upload your logo, monogram, or artwork through the product customization/upload option after selecting your options.Are they food safe?Yes. They are made from edible wafer paper with food-safe printing materials.Are they gluten free?They are listed as gluten free, kosher, and vegan. Contact us before ordering for strict dietary certification needs.Are they vegan?Yes, they are listed as vegan-friendly.How long do they last?Store sealed and dry, away from humidity. For best presentation, place them on drinks just before serving.What image formats work best?Vector files, PNG, PDF, AI, SVG, and high-resolution JPEG artwork are recommended. Made from edible wafer paper and used as a cocktail, mocktail, champagne, or wine garnish. Custom printed with text, photo, logo, or artwork. Vegan, gluten free, kosher, and made with no dairy ingredients.
-  Updated: 2026-10-15T18:43:36Z
+- [Fundraiser Edible Drink Toppers | Custom Nonprofit Logo](https://craftedcocktailtoppers.com/products/custom-fundraiser-edible-drink-toppers): Edible drink toppers with your nonprofit's logo or event name for galas, benefits and school fundraisers. 50 to 1,000 per set. Vegan, gluten free, kosher.
+  Updated: 2026-12-06T22:46:36Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Faith_Foundation_Drink_Toppers_Menu.png?v=1782925091
+  Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/u8XFKCv2tZ5T6Mw0IiTXS_85D2n8VA.jpg?v=1796597190
   - [2" / 50](https://craftedcocktailtoppers.com/products/custom-fundraiser-edible-drink-toppers?variant=45261665894470)
     Availability: Available
     Price: $30.00 USD
@@ -2045,34 +2096,34 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 ## Collections
 
 - [Home page](https://craftedcocktailtoppers.com/collections/frontpage)
-  Updated: 2026-11-29T12:19:08Z
-  Total Products: 3
+  Updated: 2026-12-06T23:26:17Z
+  Total Products: 2
 - [Imported Products](https://craftedcocktailtoppers.com/collections/imported-products)
   Updated: 2026-11-19T17:53:21Z
   Total Products: 0
 - [AVADA - Best Sellers](https://craftedcocktailtoppers.com/collections/avada-best-sellers)
-  Updated: 2026-09-04T20:48:32Z
-  Total Products: 5
+  Updated: 2026-12-06T22:01:52Z
+  Total Products: 2
 - [Edible Drink Toppers](https://craftedcocktailtoppers.com/collections/edible-drink-toppers): Shop premium edible cocktail toppers that wow guests at weddings, bachelorettes, birthdays, and corporate events. Customizable designs that sit beautifully on any drink.
-  Updated: 2026-11-29T12:19:08Z
-  Total Products: 10
+  Updated: 2026-12-06T23:17:45Z
+  Total Products: 14
 - [Cocktail Decorations](https://craftedcocktailtoppers.com/collections/cocktail-decorations): Premium cocktail decorations by Crafted Cocktail Toppers. Personalized edible drink toppers for weddings, parties, birthdays & luxe celebrations.
-  Updated: 2026-11-10T12:15:24Z
+  Updated: 2026-12-06T23:14:46Z
   Total Products: 5
 - [Paper Napkins](https://craftedcocktailtoppers.com/collections/paper-napkins): Elevate your bar cart and event tables with premium cocktail napkins. Perfect for weddings, showers, and celebrations — pair seamlessly with our edible drink toppers.
-  Updated: 2026-10-15T19:48:41Z
+  Updated: 2026-12-06T23:15:05Z
   Total Products: 10
 - [New Arrivals](https://craftedcocktailtoppers.com/collections/new-arrivals)
-  Updated: 2026-10-21T11:16:46Z
+  Updated: 2026-12-06T23:14:46Z
   Total Products: 2
 - [Gift Sets](https://craftedcocktailtoppers.com/collections/gift-sets)
   Updated: 2026-11-19T17:54:09Z
   Total Products: 0
 - [Cocktail Decorations](https://craftedcocktailtoppers.com/collections/cocktail-decorations-1)
-  Updated: 2026-11-18T12:14:15Z
+  Updated: 2026-12-06T23:16:56Z
   Total Products: 4
 - [Cocktail Accessories](https://craftedcocktailtoppers.com/collections/cocktail-accessories): Personalized cocktail accessories for weddings, corporate events, restaurants, bars, hotels, and brand activations. Shop custom acrylic stirrers and drink accessories.
-  Updated: 2026-11-10T12:15:24Z
+  Updated: 2026-12-06T23:13:35Z
   Total Products: 5
 
 ## Blogs
