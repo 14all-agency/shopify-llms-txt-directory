@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2024-12-04T18:17:58Z
 - Contact Email: info@rawsupport.ca
-- Updated At: 2026-11-30T00:48:39.973Z
+- Updated At: 2026-12-07T01:02:16.630Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_c3c57da9-9096-4e62-abdd-1c999edd66d7.jpg?v=1764009789
   Price: $37.95 CAD
 - [Dog Allergy Supplement | Itchy Skin & Seasonal Allergy Support](https://www.rawsupport.ca/products/petallergysupport-allergies): Natural dog allergy supplement for itchy dogs. Supports seasonal allergies, environmental allergies, immune health, skin health, and overall wellness.
-  Updated: 2026-11-23T17:58:35Z
+  Updated: 2026-12-01T10:19:50Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplements
   Availability: Available
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_f61b9dfd-78b7-4b66-9c16-7ac601638d67.jpg?v=1764009746
   Price: $37.95 CAD
 - [Dog Probiotics Canada | Gut Health & Digestive Enzymes for Dogs](https://www.rawsupport.ca/products/petdigestivecare-digestion): Dog probiotics in Canada with probiotics, prebiotics & digestive enzymes. Supports gut health, digestion, stool quality and sensitive stomachs
-  Updated: 2026-11-27T14:32:14Z
+  Updated: 2026-12-02T11:08:36Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
@@ -53,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub_8347dca6-9758-44eb-ba9a-d8008a2872aa.jpg?v=1764009552
   Price: $37.95 CAD
 - [Cleanse | Supports Intestinal Health | 30 capsules](https://www.rawsupport.ca/products/intestinalhealthpets-cleanse): Raw Support Cleanse supports pet digestive health with high-quality ingredients designed to help maintain gut balance and overall well-being.
-  Updated: 2026-11-29T01:51:05Z
+  Updated: 2026-12-06T09:26:25Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
@@ -81,14 +81,14 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Calm-Front_749dbe36-6977-4db2-81ee-337cfddce0f9.png?v=1752068847
   Price: $28.95 CAD
 - [TCW | Supports Intestinal Health | 30 Capsules](https://www.rawsupport.ca/products/tcw-supports-intestinal-health): Raw Support TCW supports intestinal health and promotes total canine wellness. Ideal for daily use as part of your dog’s regular health routine.
-  Updated: 2026-11-20T04:58:38Z
+  Updated: 2026-12-01T10:19:51Z
   Vendor: Raw Support Inc
   Product Type: Pet Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Front_English_tub.jpg?v=1764009396
   Price: $34.95 CAD
 - [Beef Cakes | Beef Tripe Treats |  125g](https://www.rawsupport.ca/products/beef-cakes-natural-beef-tripe-treats): Bold, protein-packed dog treats made from 100% green beef tripe. Supports gut health, muscle gains & zoomies. Real nutrition, real results.
-  Updated: 2026-11-20T04:16:45Z
+  Updated: 2026-12-01T10:19:51Z
   Vendor: Raw Support Inc
   Product Type: Pet Treat
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0731/1946/5729/files/Lucky.jpg?v=1749134936
   Price: $14.95 CAD
 - [Quack Snack | Duck Wings | 150g](https://www.rawsupport.ca/products/quack-snack-duck-wings): Bold, crunchy duck wing treats for dogs who own the block. High in protein for muscle, joints, and shine. Quack Snack fuels greatness.
-  Updated: 2026-11-23T16:26:55Z
+  Updated: 2026-12-02T02:31:27Z
   Vendor: Raw Support Inc
   Product Type: Pet Treat
   Availability: Available
@@ -199,10 +199,10 @@
   Updated: 2026-11-28T12:23:50Z
   Total Products: 1
 - [Wormers](https://www.rawsupport.ca/collections/wormers)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 2
 - [Digestion](https://www.rawsupport.ca/collections/digestion)
-  Updated: 2026-11-23T12:17:28Z
+  Updated: 2026-12-03T12:26:07Z
   Total Products: 1
 - [Skin & Coat](https://www.rawsupport.ca/collections/skin-coat)
   Updated: 2026-11-28T12:23:50Z
@@ -211,10 +211,10 @@
   Updated: 2026-11-19T12:18:58Z
   Total Products: 2
 - [Allergy](https://www.rawsupport.ca/collections/allergy)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-02T12:22:12Z
   Total Products: 2
 - [Immune Boost](https://www.rawsupport.ca/collections/immune-boost)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-02T12:22:12Z
   Total Products: 2
 - [UTI](https://www.rawsupport.ca/collections/uti)
   Updated: 2026-11-28T12:23:50Z
@@ -226,16 +226,16 @@
   Updated: 2026-10-30T11:20:02Z
   Total Products: 1
 - [Best Sellers](https://www.rawsupport.ca/collections/best-sellers)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 7
 - [Liquid 1](https://www.rawsupport.ca/collections/liquid-1)
   Updated: 2026-11-26T12:32:00Z
   Total Products: 5
 - [Capsule](https://www.rawsupport.ca/collections/capsule): Boost your pet’s health naturally! Raw Support Capsule strengthens immunity and aids detox—give them the care they deserve. Order now for daily wellness!
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 3
 - [Powder](https://www.rawsupport.ca/collections/powder)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-03T12:26:07Z
   Total Products: 6
 - [Product FAQs](https://www.rawsupport.ca/collections/product-faqs)
   Updated: 2026-01-03T20:44:24Z
@@ -244,10 +244,10 @@
   Updated: 2026-01-03T20:44:24Z
   Total Products: 0
 - [Dewormer Cat](https://www.rawsupport.ca/collections/dewormer-cat): Eliminate parasites & boost your cat’s health with Raw Support Dewormer! Safe, natural, and easy to use. Shop now for free shipping & the best deals! 🐾🚀
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 1
 - [Digestion Cat](https://www.rawsupport.ca/collections/digestion-cat)
-  Updated: 2026-11-23T12:17:28Z
+  Updated: 2026-12-03T12:26:07Z
   Total Products: 1
 - [Skin, Coat & Hairballs](https://www.rawsupport.ca/collections/skin-coat-hairballs)
   Updated: 2026-11-28T12:23:50Z
@@ -262,7 +262,7 @@
   Updated: 2026-11-19T12:18:58Z
   Total Products: 2
 - [Allergy Cat](https://www.rawsupport.ca/collections/allergy-cat)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-02T12:22:12Z
   Total Products: 2
 - [Calming Cat](https://www.rawsupport.ca/collections/calming-cat)
   Updated: 2026-11-16T12:20:25Z
@@ -271,40 +271,40 @@
   Updated: 2026-11-26T12:32:00Z
   Total Products: 5
 - [Capsule Cat](https://www.rawsupport.ca/collections/capsule-cat): Boost your pet’s health with Raw Support Immunity & Cleanse Capsule! Order now for ✓ Free Shipping ✓ Best Offers. Shop online at Raw Support Inc. today!
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 2
 - [Powder Cat](https://www.rawsupport.ca/collections/powder-cat)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-03T12:26:07Z
   Total Products: 6
 - [Capsule Nutrition](https://www.rawsupport.ca/collections/shop-capsules): Boost immunity & support detox with Raw Support Immunity & Cleanse Capsules. Natural, vet- formula for dogs & cats. Order now for free shipping!
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 3
 - [Liquid Nutrition](https://www.rawsupport.ca/collections/shop-liquid)
   Updated: 2026-11-26T12:32:00Z
   Total Products: 5
 - [Powdered Nutrition](https://www.rawsupport.ca/collections/shop-powder)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-03T12:26:07Z
   Total Products: 6
 - [BOGO50](https://www.rawsupport.ca/collections/bogo50): BOGO50
   Updated: 2026-01-03T20:44:25Z
   Total Products: 0
 - [Dog Treats](https://www.rawsupport.ca/collections/dog-treats)
-  Updated: 2026-11-24T12:18:46Z
+  Updated: 2026-12-03T12:26:07Z
   Total Products: 8
 - [Supplements](https://www.rawsupport.ca/collections/supplements)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 14
 - [Cat Supplements](https://www.rawsupport.ca/collections/cat-supplements)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 11
 - [Best Seller (internal use)](https://www.rawsupport.ca/collections/best-seller-internal-use)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-06T12:24:09Z
   Total Products: 27
 - [Bundle & Save](https://www.rawsupport.ca/collections/bundle-save)
   Updated: 2026-01-03T20:44:26Z
   Total Products: 0
 - [HomeSense](https://www.rawsupport.ca/collections/homesense)
-  Updated: 2026-11-28T12:23:50Z
+  Updated: 2026-12-03T12:26:07Z
   Total Products: 4
 - [USA Supplements](https://www.rawsupport.ca/collections/usa-supplements)
   Updated: 2026-05-09T17:01:50Z
@@ -649,6 +649,34 @@
     Updated: 2026-11-29T03:01:11Z
     Author: Roger Hendricks
     Tags: brain health, health, omega-3 for pets, pet, pet nutrition, salmon, salmon oil, support pet brain
+  - [Supporting Intestinal Health with Cleansing Capsules](https://www.rawsupport.ca/blogs/news/supporting-intestinal-health-with-cleansing-capsules): Supporting Intestinal Health with Cleansing Capsules
+    Updated: 2026-11-30T03:00:49Z
+    Author: Roger Hendricks
+    Tags: capsules, cleansing, detox capsules, digestive wellness, health, intestinal health, supplement for digestion, support gut health
+  - [Balanced Approaches for Your Cat's Skin and Coat Care](https://www.rawsupport.ca/blogs/news/balanced-approaches-for-your-cats-skin-and-coat-care): Balanced Approaches for Your Cat's Skin and Coat Care
+    Updated: 2026-12-01T03:00:35Z
+    Author: Roger Hendricks
+    Tags: cat, cat care, coat, healthy coat, holistic approaches to cat care, optimal skin care for felines, skin, skin care
+  - [Salmon Oil Plus: Canadian Innovation for Heart Health](https://www.rawsupport.ca/blogs/news/salmon-oil-plus-canadian-innovation-for-heart-health): Salmon Oil Plus: Canadian Innovation for Heart Health
+    Updated: 2026-12-02T03:00:36Z
+    Author: Roger Hendricks
+    Tags: benefits of salmon oil, canadian innovation for wellness, cardiovascular support, health, heart supplement, oil, omega-3 fatty acids, salmon
+  - [Conquer Seasonal Allergies with All Bee Nutritional Support](https://www.rawsupport.ca/blogs/news/conquer-seasonal-allergies-with-all-bee-nutritional-support): Conquer Seasonal Allergies with All Bee Nutritional Support
+    Updated: 2026-12-03T03:00:59Z
+    Author: Roger Hendricks
+    Tags: allergies, allergy relief, bee, bee health solutions, conquer seasonal allergies, nutrition, nutritional benefits, seasonal support
+  - [Discover Salmon Oil Plus for Superior Brain and Joint Health](https://www.rawsupport.ca/blogs/news/discover-salmon-oil-plus-for-superior-brain-and-joint-health): Discover Salmon Oil Plus for Superior Brain and Joint Health
+    Updated: 2026-12-04T03:00:59Z
+    Author: Roger Hendricks
+    Tags: brain supplement, health, joint supplement, natural brain support, oil, omega-3 benefits, salmon, superior health
+  - [How to Enhance Your Cat's Coat with Balance Oil](https://www.rawsupport.ca/blogs/news/how-to-enhance-your-cats-coat-with-balance-oil): How to Enhance Your Cat's Coat with Balance Oil
+    Updated: 2026-12-05T03:01:04Z
+    Author: Roger Hendricks
+    Tags: cat, cat care, coat, enhance cat coat, health benefits, oil, pet grooming, using balance oil for cats
+  - [Naturally Calm Cats for Happy Homes](https://www.rawsupport.ca/blogs/news/naturally-calm-cats-for-happy-homes): Naturally Calm Cats for Happy Homes
+    Updated: 2026-12-06T03:01:01Z
+    Author: Roger Hendricks
+    Tags: bring peace to pets, calm, cat care, cats, feline wellbeing, happy, stress relief, tips for calm cats
 
 ## Store Pages
 
@@ -666,7 +694,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.rawsupport.ca/policies/privacy-policy)
-  Updated: 2026-10-30T02:16:03Z
+  Updated: 2026-12-03T16:44:45Z
 - [Shipping Policy](https://www.rawsupport.ca/policies/shipping-policy)
   Updated: 2025-01-06T00:59:44Z
 - [Refund Policy](https://www.rawsupport.ca/policies/refund-policy)
