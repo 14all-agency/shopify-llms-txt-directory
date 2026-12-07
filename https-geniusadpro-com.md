@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2025-03-14T23:38:05Z
 - Contact Email: support@geniusadvertisingagency.com
-- Updated At: 2026-11-29T00:37:55.404Z
+- Updated At: 2026-12-07T00:33:16.979Z
 
 ## Products
 
 - [Google Ads Management for Leads & Sales | Genius Ad Pro](https://geniusadpro.com/products/google-ads-campaign-setup-management): Get senior Google Ads management for Search, Shopping, Performance Max, and YouTube. We set up tracking, optimize campaigns, and report on leads and sales.
-  Updated: 2026-11-25T07:14:20Z
+  Updated: 2026-12-01T14:58:51Z
   Vendor: Genius Ad Pro
   Product Type: 
   Availability: Available
@@ -101,13 +101,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/4424/8048/files/genius-ad-pro-conversion-rate-optimization-cover.png?v=1794521283
   Price: $199.00 USD
-- [Website Design & Redesign for $199 | Genius Ad Pro](https://geniusadpro.com/products/website-design-and-redesign): Get site-wide website design or redesign for $199 on Shopify, WordPress, or Wix. Includes a design mockup and usually takes less than two weeks to complete.
-  Updated: 2026-11-17T14:28:22Z
+- [Website Design & Redesign for $299 | Genius Ad Pro](https://geniusadpro.com/products/website-design-and-redesign): Get site-wide website design or redesign for a flat $299 on Shopify, WordPress, or Wix. Includes a design mockup and usually takes less than two weeks.
+  Updated: 2026-12-04T06:49:06Z
   Vendor: Genius Ad Pro
   Product Type: Website Design Service
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0757/4424/8048/files/site-wide-website-redesign.png?v=1794752865
-  Price: $199.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0757/4424/8048/files/tlz-website-redesign-comparison.jpg?v=1794752904
+  Price: $299.00 USD
 - [ChatGPT Ads Management for $299 | Genius Ad Pro](https://geniusadpro.com/products/chatgpt-ads-management): Get senior-led ChatGPT Ads management for $299 per month. Includes campaign planning, setup, ad creative guidance, optimization, and reporting.
   Updated: 2026-11-17T07:19:34Z
   Vendor: Genius Ad Pro
@@ -119,7 +119,7 @@
 ## Collections
 
 - [Marketing Services](https://geniusadpro.com/collections/marketing-services): Explore managed Google Ads, Meta Ads, LinkedIn Ads, Bing Ads, SEO, social media, email marketing, and conversion optimization services from Genius Ad Pro.
-  Updated: 2026-11-15T14:46:51Z
+  Updated: 2026-12-03T18:49:01Z
   Total Products: 16
 - [Brand Visibility Growth Marketing](https://geniusadpro.com/collections/brand-visibility-growth-marketing): Explore growth marketing that combines SEO, email marketing, and targeted  to help businesses improve brand visibility and reach new audiences.
   Updated: 2026-11-15T14:46:51Z
@@ -627,6 +627,10 @@
     Updated: 2026-11-27T16:48:01Z
     Author: Genius Ad Pro
     Tags: On-Page SEO, Page Titles, SEO
+  - [Contact Form Optimization: Better Leads, Less Friction](https://geniusadpro.com/blogs/news/contact-form-optimization): Contact Form Optimization: Better Leads, Less Friction
+    Updated: 2026-12-04T16:49:55Z
+    Author: Genius Ad Pro
+    Tags: Contact Forms, Conversion Rate Optimization, Web Design
 
 ## Store Pages
 
@@ -636,8 +640,8 @@
   Updated: 2026-11-12T21:33:58Z
 - [About Genius Ad Pro | Senior Digital Marketing Experts](https://geniusadpro.com/pages/about-us): Meet Albert F. CEO of Genius Ad Pro · Military veteran · Master’s degree I’m Albert, a South Florida business owner with more than 20 years of adve...
   Updated: 2026-11-12T22:28:39Z
-- [Digital Marketing  Program | Genius Ad Pro](https://geniusadpro.com/pages/-program): Earn 20%  Promoting High-Value Digital  Services! Want to monetize your audience while helping businesses grow? Join our Adver...
-  Updated: 2026-11-12T21:33:58Z
+- [Google Ads & SEO  Program | Genius Ad Pro](https://geniusadpro.com/pages/-program): Give your clients a marketing partner. Earn 25% on eligible referrals. Refer businesses that need Google Ads, Meta Ads, or SEO management. Clients ...
+  Updated: 2026-12-02T17:35:13Z
 - [Google Ads and CRO Client Case Studies | Genius Ad Pro](https://geniusadpro.com/pages/case-studies): Explore client projects in paid search, SEO, conversion testing, and YouTube growth. Each study explains the goal, the work, and what the results m...
   Updated: 2026-11-14T17:57:03Z
 - [Customer Reviews](https://geniusadpro.com/pages/reviews): Read genuine customer feedback about Genius Ad Pro's  and marketing services.
