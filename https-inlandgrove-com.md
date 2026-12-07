@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-02-01T16:53:23Z
 - Contact Email: james.carlson@shopify.com
-- Updated At: 2026-11-30T00:57:58.146Z
+- Updated At: 2026-12-07T01:00:01.047Z
 
 ## Products
 
@@ -105,6 +105,13 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/caddy-bear-hoodietops-7885380.jpg?v=1781826548
     Price: $90.00 USD
+- [Inland Grove Socks](https://inlandgrove.com/products/inland-grove-socks): Socks with a woven Caddy graphic and two-tone design.
+  Updated: 2026-12-02T20:09:27Z
+  Vendor: Inland Grove
+  Product Type: Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/inland-grove-socksaccessories-8364710.png?v=1790029934
+  Price: $16.00 USD
 - [Hat Clip Ball Marker | Inland Grove](https://inlandgrove.com/products/inland-grove-hat-clip-ball-marker): A gold-finish golf ball marker that clips to your hat, so it's always in reach on the green.
   Updated: 2026-11-22T21:17:20Z
   Vendor: Inland Grove
@@ -418,11 +425,11 @@
     Availability: Available
     Price: $95.00 USD
 - [RIDGES BUTTON POLO](https://inlandgrove.com/products/athlete-zip-polo-copy-1): Vertical pinstripe polo in bone with black pinstripes, black collar and black sleeve cuffs. Black silicone Caddy logo on left chest and black silicone INLAND GROVE wordmark on back bottom left seam.
-  Updated: 2026-11-29T03:51:23Z
+  Updated: 2026-12-05T17:55:01Z
   Vendor: MZLF - Anna
   Product Type: Polos
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/image-generations_2Fi73XyJ17KkBBNhwTsmfz_2FbPw7asQf75cXso0MEJcPMyHJ6Qm2_2F6d71203b-62cd-4466-ac70-9ea10b201273-08d07d9b-a313-4ad7-9c3a-3cdf08aea9b9.jpg?v=1795884014
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/17D-2880.jpg?v=1796250102
   - [Bone / Black / XS](https://inlandgrove.com/products/athlete-zip-polo-copy-1?variant=45848710512674)
     Availability: Available
     Price: $95.00 USD
@@ -536,7 +543,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/hills-button-polotops-9047370.png?v=1784560871
     Price: $95.00 USD
 - [OPEN COLLAR POLO](https://inlandgrove.com/products/open-collar-polo): Open collar polo in bone with forest green side panels, collar and sleeve trim. Printed Caddy bear logo on bottom left front.
-  Updated: 2026-11-29T04:20:50Z
+  Updated: 2026-12-03T20:34:06Z
   Vendor: Qiandao
   Product Type: Polos
   Availability: Available
@@ -883,7 +890,7 @@
     Availability: Available
     Price: $68.00 USD
 - [SOCCER STRIPE SWEATER](https://inlandgrove.com/products/soccer-stripe-sweater): Soccer stripe sweater, with BONE, Grey and Pale blue detailing. INLAND GROVE wordmark across chest and caddy bear logo on back neck.
-  Updated: 2026-11-28T16:40:50Z
+  Updated: 2026-12-03T04:50:30Z
   Vendor: Fortuna
   Product Type: Sweaters
   Availability: Available
@@ -919,11 +926,11 @@
     Availability: Available
     Price: $140.00 USD
 - [CLASSIC SWEATER VEST](https://inlandgrove.com/products/classic-sweater-vest): Classic cable knit vest with Caddy bear logo on chest and INLAND GROVE wordmark down back left seam.
-  Updated: 2026-11-28T16:41:04Z
+  Updated: 2026-12-03T10:22:48Z
   Vendor: Fortuna
   Product Type: Vests
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/01D.jpg?v=1795823734
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/01D-2880.jpg?v=1796250102
   - [S / Forest Green](https://inlandgrove.com/products/classic-sweater-vest?variant=45852710502434)
     Availability: Available
     Price: $88.00 USD
@@ -937,7 +944,7 @@
     Availability: Available
     Price: $88.00 USD
 - [WINDSHIRT](https://inlandgrove.com/products/windshirt): Shortsleeve quarter zip popover windshirt with a tonal rubber Caddy bear logo on the left chest.
-  Updated: 2026-11-29T05:14:53Z
+  Updated: 2026-12-02T22:48:14Z
   Vendor: Qiandao
   Product Type: T-Shirts
   Availability: Available
@@ -1072,11 +1079,11 @@
     Availability: Available
     Price: $148.00 USD
 - [FAIRWAY WINDBREAKER](https://inlandgrove.com/products/fairway-windbreaker): Nylon windbreaker with IG chest branding, printed Caddy bear logo on the sleeve and mesh storm flap on back.
-  Updated: 2026-11-29T04:20:50Z
+  Updated: 2026-12-05T04:35:05Z
   Vendor: Qiandao
   Product Type: Jackets
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/11D.jpg?v=1795823797
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/11D-2880.jpg?v=1796248961
   - [XS / Forest Green / Bone](https://inlandgrove.com/products/fairway-windbreaker?variant=45852856549410)
     Availability: Available
     Price: $148.00 USD
@@ -1126,7 +1133,7 @@
     Availability: Available
     Price: $105.00 USD
 - [TECHNICAL PIPING SHORT](https://inlandgrove.com/products/technical-short): Technical stretch short with contrast piping down side hem with Caddy bear logo on front left leg and Inland Grove wordmark on back pocket.
-  Updated: 2026-11-28T16:41:04Z
+  Updated: 2026-12-03T05:13:22Z
   Vendor: Qiandao
   Product Type: Bottoms
   Availability: Available
@@ -1433,11 +1440,11 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/staple-performance-shortbottoms-2485419.png?v=1787295252
     Price: $68.00 USD
 - [RELAXED PANT](https://inlandgrove.com/products/relaxed-pant): Clean Daydrift pant, Caddy Bear embroidery and INLAND GROVE wordmark on back pocket.
-  Updated: 2026-11-27T23:58:02Z
+  Updated: 2026-12-03T10:01:57Z
   Vendor: Well Succeed - Lucia
   Product Type: Bottoms
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/18D.jpg?v=1795823798
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/19D.jpg?v=1795823798
   - [Khaki / S](https://inlandgrove.com/products/relaxed-pant?variant=45857502625826)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/19D.jpg?v=1795823798
@@ -1507,14 +1514,14 @@
   Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/standing-caddy-dad-hathats-4493122.png?v=1787295253
   Price: $48.00 USD
 - [INLAND GROVE SCRIPT HAT - BLACK WITH WHITE LOGO](https://inlandgrove.com/products/inland-grove-script-hat-2): Inland Grove script embroidery in white on black hat base. Snapback closure. 5 Panel.
-  Updated: 2026-11-27T23:58:14Z
+  Updated: 2026-12-02T22:22:42Z
   Vendor: Meidiney / Mosquito
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/04D.jpg?v=1795823734
   Price: $48.00 USD
 - [CADDY THE BEAR CLASSIC HAT - BONE WITH GREEN CADDY](https://inlandgrove.com/products/caddy-the-bear-classic-hat): Bear embroidery in Green on BONE base. Snapback closure. 5 Panel.
-  Updated: 2026-11-28T06:52:20Z
+  Updated: 2026-12-05T05:26:31Z
   Vendor: Meidiney / Mosquito
   Product Type: Hats
   Availability: Available
@@ -1563,7 +1570,7 @@
   Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/07D_1323b94d-955f-41b0-b9b0-ef9f9fb1f43a.jpg?v=1795848726
   Price: $48.00 USD
 - [CADDY THE BEAR CLASSIC HAT - GREEN TO BLACK](https://inlandgrove.com/products/caddy-the-bear-classic-hat-2): Caddy the Bear Logo, with bicolor bill in Green and skull in Black. Snapback closure. 6 Panel.
-  Updated: 2026-11-27T23:58:29Z
+  Updated: 2026-12-02T22:01:43Z
   Vendor: Meidiney / Mosquito
   Product Type: Hats
   Availability: Available
@@ -1970,7 +1977,7 @@
     Availability: Available
     Price: $68.00 USD
 - [CITRUS ROUND HOODY](https://inlandgrove.com/products/citrus-round-hoody): Circular Inland Grove wordmark anchored by an orange with leaf detail embroidered on back with Caddy bear embroidery on front center chest.
-  Updated: 2026-11-27T23:57:31Z
+  Updated: 2026-12-03T05:14:11Z
   Vendor: Sona
   Product Type: Hoodies
   Availability: Available
@@ -2154,11 +2161,11 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/signature-bear-crewneckcrewnecks-8738138.jpg?v=1787295253
     Price: $118.00 USD
 - [SIGNATURE QUARTER ZIP](https://inlandgrove.com/products/signature-quarter-zip): Quarter zip jersey sweatshirt with Caddy Bear logo embroidery on front left chest (black on Heather Grey, orange on Forest Green) and INLAND GROVE wordmark embroidery on bottom back left.
-  Updated: 2026-11-29T04:20:50Z
+  Updated: 2026-12-03T10:01:52Z
   Vendor: Sona
   Product Type: Sweaters
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/21D.jpg?v=1795823798
   - [Forest Green / XS](https://inlandgrove.com/products/signature-quarter-zip?variant=46065289297954)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/21D.jpg?v=1795823798
@@ -2189,31 +2196,31 @@
     Price: $118.00 USD
   - [Heather Grey / XS](https://inlandgrove.com/products/signature-quarter-zip?variant=69977541345314)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D-2880.jpg?v=1796250102
     Price: $118.00 USD
   - [Heather Grey / S](https://inlandgrove.com/products/signature-quarter-zip?variant=69977541378082)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D-2880.jpg?v=1796250102
     Price: $118.00 USD
   - [Heather Grey / M](https://inlandgrove.com/products/signature-quarter-zip?variant=69977541410850)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D-2880.jpg?v=1796250102
     Price: $118.00 USD
   - [Heather Grey / L](https://inlandgrove.com/products/signature-quarter-zip?variant=69977541443618)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D-2880.jpg?v=1796250102
     Price: $118.00 USD
   - [Heather Grey / XL](https://inlandgrove.com/products/signature-quarter-zip?variant=69977541476386)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D-2880.jpg?v=1796250102
     Price: $118.00 USD
   - [Heather Grey / XXL](https://inlandgrove.com/products/signature-quarter-zip?variant=69977541509154)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D-2880.jpg?v=1796250102
     Price: $118.00 USD
   - [Heather Grey / XXXL](https://inlandgrove.com/products/signature-quarter-zip?variant=69977541541922)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D.jpg?v=1795823799
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/20D-2880.jpg?v=1796250102
     Price: $118.00 USD
 - [SIGNATURE STAPLE POLO](https://inlandgrove.com/products/signature-staple-polo-copy): Button down polo with contrast embroidery of Caddy on left chest and Inland Grove script on back left hem.
   Updated: 2026-11-22T21:17:43Z
@@ -2576,11 +2583,11 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Front_5a2c8dd9-0100-4b41-82ca-32bf141ee5ac.png?v=1784767364
     Price: $95.00 USD
 - [CLUB PERFORMANCE POLO](https://inlandgrove.com/products/performance-button-polo-4): Classic 3 button down textured polo with Caddy embroidery logo on left chest, and INLAND GROVE wordmark embroidery on top center back.
-  Updated: 2026-11-28T18:52:39Z
+  Updated: 2026-12-03T10:01:53Z
   Vendor: Well Succeed - Lucia
   Product Type: Polos
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/13D_abeef855-429f-41aa-9167-922c6f1a8722.jpg?v=1795848726
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/14D_cb15f487-1bbd-455f-becf-d900b2547bdd.jpg?v=1795848726
   - [Cream / XS](https://inlandgrove.com/products/performance-button-polo-4?variant=46057866297378)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/14D_cb15f487-1bbd-455f-becf-d900b2547bdd.jpg?v=1795848726
@@ -2638,11 +2645,11 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/13D_abeef855-429f-41aa-9167-922c6f1a8722.jpg?v=1795848726
     Price: $95.00 USD
 - [GOLD RIDGES BUTTON POLO](https://inlandgrove.com/products/gold-ridges-button-polo): Horizontal stripe polo with fine white stripes, available in Teal and Red. Silicone Caddy logo on left chest and silicone INLAND GROVE wordmark on back bottom left seam.
-  Updated: 2026-11-29T04:41:14Z
+  Updated: 2026-12-05T17:55:01Z
   Vendor: MZLF - Anna
   Product Type: Polos
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
   - [Red / Gold / XS](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46057373466658)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
@@ -2673,37 +2680,37 @@
     Price: $95.00 USD
   - [Teal / Gold / XS](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46057373499426)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
     Price: $95.00 USD
   - [Teal / Gold / S](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876048930)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
     Price: $95.00 USD
   - [Teal / Gold / M](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876081698)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
     Price: $95.00 USD
   - [Teal / Gold / L](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876114466)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
     Price: $95.00 USD
   - [Teal / Gold / XL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876147234)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
     Price: $95.00 USD
   - [Teal / Gold / XXL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876180002)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
     Price: $95.00 USD
   - [Teal / Gold / XXXL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876212770)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
     Price: $95.00 USD
 
 ## Collections
 
 - [Summer 2026](https://inlandgrove.com/collections/summer-2026)
-  Updated: 2026-11-18T12:08:36Z
+  Updated: 2026-12-02T20:09:29Z
   Total Products: 22
 - [Spring Summer 2027](https://inlandgrove.com/collections/spring-summer-2027): Our biggest collection to date is here! Intentional designs that represents Spring & Summer through our eyes!
   Updated: 2026-11-24T18:39:09Z
