@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-20T07:48:41Z
 - Contact Email: floreshopejeffrey16071994@gmail.com
-- Updated At: 2026-11-29T01:13:41.595Z
+- Updated At: 2026-12-07T00:16:17.197Z
 
 ## Products
 
@@ -1603,189 +1603,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/Seasonwood-Floating-Shelves-Wall-Rustic-Farmhouse-24-Inch-Floating-Shelf-Bathroom-Wooden-Shelves-Wall-Mounted-Live-Edge-Pine-Wall-Shelf-Living-Room-B_f30342f1-6e71-4fbc-86e1-a34223a65.jpg?v=1788942565
   Price: $40.99 USD
-- [LANDMOK 12.7 Inch Deep Floating Shelf, 24 x12 Inch Large Wall Mounted Shelf for Kitchen, Bathroom, Living Room, White (2 Pack)](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack): Elevate Your Walls: Beyond Storage, It's Art Tired of cluttered countertops and cramped spaces? Our 12.7-inch deep floating shelves are your perfect solution. Imagine: In the kitchen, they securely hold your coffee maker and spice jars. In the living room, they elegantly display your book collection and greenery. In the bathroom, they neatly organize towels and toiletries—everything in its place, while the shelves themselves float effortlessly on your wall like a piece of modern art. How do we achieve this? The secret lies in the sturdy, hidden metal brackets inside, providing reliable support for up to 22 lbs per shelf. You get generous space and complete peace of mind. Crafted from wood-grain finished MDF, these shelves offer warm, rustic charm and lasting durability for any home. Upgrade your wall today. Transform clutter into your own beautiful scenery. 【Premium & Healthy Materials】- Crafted with P2-grade MDF that is CARB , our shelves ensure exceptional durability and meet strict emissions standards for indoor air quality. They are completely safe and free from irritating odors, guaranteeing peace of mind for your home environment. 【So Simple, It's Foolproof】- We've made installation a breeze. Every component you need is in the box, including rust-resistant galvanized steel brackets and pre-assembled hardware. Coupled with our crystal-clear instructions, you can achieve a perfect, professional-looking finish on your first try—no experience needed. 【Latge Sitorage Space】- Size 24"W x 12.7"D x 2"H. Each floating shelf is12..7 inches deep providing you with more storage space. It makes the most ofempty walls and makes rooms look bigger and neater 【Heavy-Duty & Surprisingly Strong:】-Confidently support up to 25 lbs of weight. This shelf is engineered not just for everyday decor, but also for heavier collections like stacks of books, dinnerware, or large vases. Decorate freely, without a second thought. 【Wide Range of Scenarios】 - The floating wall shelf can be applied to a variety of scenarios, use it in the kitchen to hold kitchenware and cutlery, for your entryway to hold keys and bags, and in the bedroom or living room to hold vases and books to help and facilitate your life SpecificationsDimensions: 12.75 x 24.00 x 2.00 inShelf material: MDFColor: WhiteShelf depth: 12.7 inBrand: LandmokNumber of tiers: 2Decor style: FarmhouseShape: RectangleWeight: 13.67 lbFinish: Wood-grainFeatures: Rust ResistantPiece count: 2Has written warranty: NoModel: FS1302-24-WH2-LM
-  Updated: 2026-11-26T12:16:57Z
-  Vendor: Havenwood™
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-  - [24 in. W x 12.75 in. D x 2 in. H / Black / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731631357)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $56.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Black / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731664125)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $83.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Black / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731696893)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $116.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Black Wood / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731729661)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $56.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Black Wood / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731762429)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $84.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Black Wood / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731795197)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $119.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Rustic Brown / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731827965)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $57.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Rustic Brown / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731860733)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $83.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Rustic Brown / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731893501)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $119.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Walnut / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731926269)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $58.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Walnut / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731959037)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $89.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / Walnut / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269731991805)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $124.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / White / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732024573)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $49.99 USD
-  - [24 in. W x 12.75 in. D x 2 in. H / White / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732057341)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $69.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Black / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732090109)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $53.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Black / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732122877)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $79.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Black / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732155645)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $106.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Black Wood / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732188413)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $54.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Black Wood / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732221181)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $82.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Black Wood / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732253949)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $108.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Rustic Brown / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732286717)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $53.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Rustic Brown / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732319485)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $79.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Rustic Brown / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732352253)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $106.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Walnut / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732385021)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $59.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Walnut / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732417789)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $89.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / Walnut / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732450557)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $119.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / White / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732483325)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $53.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / White / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732516093)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $79.99 USD
-  - [30 in. W x 12.75 in. D x 2 in. H / White / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732548861)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $106.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Black / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732581629)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $66.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Black / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732614397)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $107.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Black / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732647165)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-3-Pack_a676c0c2-7bc9-4ba5-9562-b3c0371b9ead.9f6b32ade3296fc3bc04b9639.jpg?v=1788942567
-    Price: $147.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Black Wood / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732679933)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $63.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Black Wood / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732712701)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $102.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Black Wood / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732745469)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Black-Wood-2-Pack_abf900ec-222e-477c-a466-be45df687dd1.06940f058a0cee2ed819.jpg?v=1788942567
-    Price: $137.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Rustic Brown / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732778237)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $58.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Rustic Brown / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732811005)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $89.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Rustic Brown / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732843773)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Rustic-Brown-1-Pack_79ea5ae0-0323-4e39-886e-1e038d3605c1.31ec4ecfc6a5eb28fb.jpg?v=1788942567
-    Price: $123.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Walnut / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732876541)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $63.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Walnut / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732909309)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $99.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / Walnut / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732942077)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-Walnut-2-Pack_589b9e4c-1845-49a0-a3ae-3622eb7caca1.6656de0b23db74cbe04a9761.jpg?v=1788942567
-    Price: $135.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / White / Single](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269732974845)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $59.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / White / 2 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269733007613)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $94.99 USD
-  - [36 in. W x 12.75 in. D x 2 in. H / White / 3 Pack](https://havenwood.design/products/landmok-12-7-inch-deep-floating-shelf-24-x12-inch-large-wall-mounted-shelf-for-kitchen-bathroom-living-room-white-2-pack?variant=71269733040381)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0831/7560/4477/files/LANDMOK-12-7-Inch-Deep-Floating-Shelf-24-x12-Inch-Large-Wall-Mounted-Shelf-for-Kitchen-Bathroom-Living-Room-White-2-Pack_56c3c3fe-19cf-4bbd-917d-954ab1da2e70.815dd6bda9fc84449230d5f9c.jpg?v=1788942567
-    Price: $128.99 USD
-[List Continued](https://havenwood.design/a/llms-agent/llms.txt?shop=pntwn9-zn.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTMzMTc2NzQxOTEzMywibGFzdF92YWx1ZSI6IjE1MzMxNzY3NDE5MTMzIn0%3D)
+[List Continued](https://havenwood.design/a/llms-agent/llms.txt?shop=pntwn9-zn.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTMzMTc2NzM4NjM2NSwibGFzdF92YWx1ZSI6IjE1MzMxNzY3Mzg2MzY1In0%3D)
 
 ## Collections
 
@@ -1793,19 +1611,19 @@
   Updated: 2026-10-03T14:12:46Z
   Total Products: 1
 - [Classic Floating Shelves](https://havenwood.design/collections/classic-floating-shelves)
-  Updated: 2026-11-22T12:19:39Z
+  Updated: 2026-11-29T12:26:50Z
   Total Products: 200
 - [Corner Shelves](https://havenwood.design/collections/corner-shelves)
   Updated: 2026-10-03T14:12:47Z
   Total Products: 24
 - [Bookshelves & Picture Ledges](https://havenwood.design/collections/bookshelves-picture-ledges)
-  Updated: 2026-11-20T12:20:16Z
+  Updated: 2026-11-29T12:26:50Z
   Total Products: 54
 - [Accent & Specialty Shelves](https://havenwood.design/collections/accent-specialty-shelves)
-  Updated: 2026-10-29T11:20:50Z
+  Updated: 2026-11-29T12:26:50Z
   Total Products: 33
 - [Best Sellers](https://havenwood.design/collections/best-sellers)
-  Updated: 2026-11-20T12:20:16Z
+  Updated: 2026-11-29T12:26:50Z
   Total Products: 38
 
 ## Blogs
@@ -1903,6 +1721,18 @@
     Author: Havenwood
   - [Havenwood™ 31in Industrial Wall Wine Rack: Transforming Space with Rustic Floating Shelves and Modern Wall Decor Solutions](https://havenwood.design/blogs/news/havenwood™-31in-industrial-wall-wine-rack-transforming-space-with-rustic-floating-shelves-and-modern-wall-decor-solutions): Havenwood™ 31in Industrial Wall Wine Rack: Transforming Space with Rustic Floating Shelves and Modern Wall Decor Solutions
     Updated: 2026-11-25T01:00:36Z
+    Author: Havenwood
+  - [Revitalize Your Space with Havenwood™ Floating Shelves: Perfect Home Wall Décor and Space Saving Solutions for Kitchens Bathrooms and Living Rooms](https://havenwood.design/blogs/news/revitalize-your-space-with-havenwood™-floating-shelves-perfect-home-wall-decor-and-space-saving-solutions-for-kitchens-bathrooms-and-living-rooms): Revitalize Your Space with Havenwood™ Floating Shelves: Perfect Home Wall Décor and Space Saving Solutions for Kitchens Bathrooms and Living Rooms
+    Updated: 2026-11-30T00:11:49Z
+    Author: Havenwood
+  - [Maximize Your Space with Havenwood Square Floating Shelves: Stylish Wood Wall Solutions for Bathrooms Kitchens and Living Room Decor](https://havenwood.design/blogs/news/maximize-your-space-with-havenwood-square-floating-shelves-stylish-wood-wall-solutions-for-bathrooms-kitchens-and-living-room-decor): Maximize Your Space with Havenwood Square Floating Shelves: Stylish Wood Wall Solutions for Bathrooms Kitchens and Living Room Decor
+    Updated: 2026-12-01T00:21:35Z
+    Author: Havenwood
+  - [Creating a Stunning Space with Havenwood™ Fly Modular Wall Mounted Floating Shelves Featuring Wine Racks and Over-the-Toilet Storage](https://havenwood.design/blogs/news/creating-a-stunning-space-with-havenwood™-fly-modular-wall-mounted-floating-shelves-featuring-wine-racks-and-over-the-toilet-storage): Creating a Stunning Space with Havenwood™ Fly Modular Wall Mounted Floating Shelves Featuring Wine Racks and Over-the-Toilet Storage
+    Updated: 2026-12-02T01:02:44Z
+    Author: Havenwood
+  - [Maximize Space with Rustic Floating Shelves: Innovative Ideas for Bathroom Over-the-Toilet Storage and Kitchen Spice Racks](https://havenwood.design/blogs/news/maximize-space-with-rustic-floating-shelves-innovative-ideas-for-bathroom-over-the-toilet-storage-and-kitchen-spice-racks): Maximize Space with Rustic Floating Shelves: Innovative Ideas for Bathroom Over-the-Toilet Storage and Kitchen Spice Racks
+    Updated: 2026-12-07T00:10:58Z
     Author: Havenwood
 
 ## Store Pages
