@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2024-10-21T15:48:20Z
 - Contact Email: info@dvjewelrydesigns.com
-- Updated At: 2026-11-30T00:37:42.821Z
+- Updated At: 2026-12-07T00:41:53.865Z
 
 ## Products
 
@@ -155,7 +155,7 @@
     Availability: Available
     Price: $245.00 USD
 - [Pear Moissanite Engagement Ring Set - 14k Gold Twig Design | DV Jewelry](https://dvjewelrydesigns.com/products/pear-shaped-moissanite-twig-solid-gold-wedding-ring-set): Stunning pear-shaped moissanite bridal set in 14k rose gold with hand-sculpted leaf accents. VVS1 D color, 1.25ct stone. Unique nature-inspired design. Free shipping.
-  Updated: 2026-11-24T19:53:02Z
+  Updated: 2026-12-03T05:36:15Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -471,7 +471,7 @@
     Availability: Available
     Price: $1,930.00 USD
 - [Moss Agate Pendant - Sterling Silver Twig Design | DV Jewelry](https://dvjewelrydesigns.com/products/moss-agate-pendant): Handmade nature-inspired jewelry featuring a genuine Moss Agate gemstone set in sterling silver twig design. Available in oxidized or polished finish.
-  Updated: 2026-11-24T19:53:01Z
+  Updated: 2026-12-02T03:07:51Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
@@ -484,7 +484,7 @@
     Availability: Available
     Price: $275.00 USD
 - [Moss Agate Gemstone Sterling Silver Leaf and Twig Necklace](https://dvjewelrydesigns.com/products/moss-agate-leaf-necklace): Hand-sculpted Moss Agate Leaf Pendant, genuine sterling silver. A beautiful bridesmaid gift for nature lovers. Carry nature close to your heart.
-  Updated: 2026-11-24T19:53:03Z
+  Updated: 2026-12-01T23:43:51Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
@@ -529,7 +529,7 @@
     Availability: Available
     Price: $530.00 USD
 - [Sterling Silver Leaf Twig Vine Stackable Rings Set](https://dvjewelrydesigns.com/products/stacking-rings): Hand sculpted silver leaf rings with a touch of nature. Oxidized finish adds depth. Available in polished/shiny upon request. Unique and creative jewelry.
-  Updated: 2026-11-24T19:53:02Z
+  Updated: 2026-12-05T20:20:12Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -594,7 +594,7 @@
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/sterling-silver-starfish-and-sea-coral-ring-290168.jpg?v=1741121954
   Price: $145.00 USD
 - [Gold Twig Ring Guard - 14k/18k Wedding Band | DV Jewelry](https://dvjewelrydesigns.com/products/twig-and-branch-ring-guard-in-solid-gold): Handmade nature-inspired 14k/18k gold Twig Ring Guard by DV Jewelry Designs. Made to order and fits most DV Ring Designs. Polished finish.
-  Updated: 2026-11-24T19:53:01Z
+  Updated: 2026-12-03T02:05:49Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -1177,7 +1177,7 @@
     Availability: Available
     Price: $2,350.00 USD
 - [Radiant Cut Moissanite | Bridal Set with Ring Guard Style](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set): Radiant Cut Moissanite bridal set featuring a 1.5ct radiant stone and branch-style ring guard. Includes GRA certificate, warranty card, ring box, and ring tote.
-  Updated: 2026-11-24T19:53:02Z
+  Updated: 2026-12-03T02:05:49Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1237,7 +1237,7 @@
     Availability: Available
     Price: $3,715.00 USD
 - [Pear Moissanite Ring - 14k Gold Engagement Ring | DV Jewelry](https://dvjewelrydesigns.com/products/pear-shaped-moissanite): Handmade nature inspired jewelry featuring a 1.5ct Pear Shape Moissanite Diamond set in Solid 14k Yellow Gold. Perfect for weddings and anniversaries.
-  Updated: 2026-11-24T19:53:01Z
+  Updated: 2026-12-03T04:13:35Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2192,7 +2192,7 @@
     Availability: Available
     Price: $225.00 USD
 - [Large Raw Diamond Engagement Ring in 14k Rose Gold](https://dvjewelrydesigns.com/products/floating-raw-diamond): Explore new possibilities with our floating diamond concept, cast-in-place in 14k solid rose gold for a unique one-of-a-kind piece.
-  Updated: 2026-08-31T23:14:01Z
+  Updated: 2026-12-01T23:29:39Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2480,7 +2480,7 @@
     Availability: Available
     Price: $575.00 USD
 - [Oval Moissanite Ring - 14k Gold Twig Engagement Ring | DV Jewelry](https://dvjewelrydesigns.com/products/oval-moissanite-diamond-twig-style-ring): Handmade Branch Style Moissanite Diamond Ring in 14k Yellow & White Gold. Conflict-free & sustainable with a radiant cut Moissanite gemstone.
-  Updated: 2026-08-31T23:14:03Z
+  Updated: 2026-12-03T01:48:59Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2636,7 +2636,7 @@
     Availability: Available
     Price: $1,800.00 USD
 - [Three Moissanite Ring Set - 14k Gold Bridal Set | DV Jewelry](https://dvjewelrydesigns.com/products/three-round-moissanite-twig-bridal-set): Beautiful Moissanite Diamond Ring in 14k Yellow & White Gold. Conflict-free & sustainable. Perfect for that special someone.
-  Updated: 2026-08-31T23:14:03Z
+  Updated: 2026-12-03T05:42:37Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2792,7 +2792,7 @@
     Availability: Available
     Price: $2,700.00 USD
 - [Moissanite Beach Ring - Starfish Coral 14k Gold | DV Jewelry](https://dvjewelrydesigns.com/products/round-moissanite-beach-ring): Handmade 14k gold beach-style ring with round moissanite, starfish & coral details. Conflict-free & sustainable. Perfect bridal or anniversary ring | DV Jewelry.
-  Updated: 2026-08-31T23:14:03Z
+  Updated: 2026-12-04T00:09:31Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2948,7 +2948,7 @@
     Availability: Available
     Price: $1,800.00 USD
 - [Three Stone Moissanite Ring - 14k Gold Leaf & Twig | DV Jewelry](https://dvjewelrydesigns.com/products/three-moissanite-leaf-twig-ring): Hand-sculpted 14k gold three-stone moissanite engagement ring with leaf & twig details. Conflict-free, nature-inspired bridal jewelry | DV Jewelry Designs.
-  Updated: 2026-08-31T23:14:04Z
+  Updated: 2026-12-03T04:48:51Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
