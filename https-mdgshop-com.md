@@ -6,7 +6,7 @@
 - Timezone: Europe/Bucharest
 - Created At: 2025-11-18T07:20:00Z
 - Contact Email: marginean.damian1989@gmail.com
-- Updated At: 2026-11-30T00:22:54.361Z
+- Updated At: 2026-12-07T00:28:53.209Z
 
 ## Products
 
@@ -2895,8 +2895,8 @@
   Updated: 2026-09-18T11:02:10Z
   Total Products: 52
 - [Personal Care](https://mdgshop.com/collections/personal-care)
-  Updated: 2026-09-18T11:02:10Z
-  Total Products: 20
+  Updated: 2026-12-01T15:59:23Z
+  Total Products: 19
 - [Outdoor Recreation](https://mdgshop.com/collections/outdoor-recreation)
   Updated: 2026-09-18T11:02:10Z
   Total Products: 23
