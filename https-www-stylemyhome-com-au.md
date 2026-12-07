@@ -8,7 +8,7 @@
 - Contact Email: hello@stylemyhome.com.au
 - Contact Phone: 1300016131
 - Address: Style My Home PTY LTD, 596 Willoughby Road, Willoughby New South Wales 2068, Australia
-- Updated At: 2026-11-29T01:23:22.808Z
+- Updated At: 2026-12-07T01:15:42.474Z
 
 ## Products
 
@@ -51,7 +51,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/Delivery.StyleMyHome_9db10014-5013-4322-bcc8-fb3f08f6b6be.jpg?v=1571438623
     Price: $15.00 AUD
 - [Abigail Plain Top Upholstered Storage Box](https://www.stylemyhome.com.au/products/abigail-plain-top-upholstered-storage-box): This gorgeous blanket box not only looks divine, but will be a storage asset in any bedroom. Handcrafted from a solid timber frame and finished in the finest oatmeal linen, it will comfortably store your additional bedding or belongings.
-  Updated: 2026-11-28T12:55:06Z
+  Updated: 2026-12-04T06:04:33Z
   Vendor: SMHFactory2
   Product Type: Bench
   Availability: Available
@@ -59,7 +59,7 @@
   - [Oatmeal / 160cm wide x 46cm deep x 42cm high](https://www.stylemyhome.com.au/products/abigail-plain-top-upholstered-storage-box?variant=47436910624920)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/hf_20260507_033057_d88c1372-9d08-4b8e-a522-a20633c3b573.png?v=1778125490
-    Price: $721.65 AUD
+    Price: $849.00 AUD
   - [Duck Egg Blue / 160cm wide x 46cm deep x 42cm high](https://www.stylemyhome.com.au/products/abigail-plain-top-upholstered-storage-box?variant=45765355471000)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/hf_20260507_005731_dce8eec8-2bf6-4e8d-b9f7-33b9c6dcc881.png?v=1778115661
@@ -69,21 +69,14 @@
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/hf_20260507_023750_32d0f906-5a11-4241-ae1c-0e119678bc87.png?v=1778121638
     Price: $849.00 AUD
   - [Stripe Navy Blue / 160cm wide x 46cm deep x 42cm high](https://www.stylemyhome.com.au/products/abigail-plain-top-upholstered-storage-box?variant=45765355536536)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/hf_20260414_075158_bef7195b-2a4d-49b7-964f-6c3576d58f17.png?v=1776154117
     Price: $849.00 AUD
   - [Stripe Duck Egg Blue / 160cm wide x 46cm deep x 42cm high](https://www.stylemyhome.com.au/products/abigail-plain-top-upholstered-storage-box?variant=47983862382744)
     Availability: Not Available
     Price: $849.00 AUD
-- [Fiddle Leaf Fig Plant 98cm](https://www.stylemyhome.com.au/products/fiddle-leaf-fig-plant-98cm): Description Delivery Fees Customer Feedback Artificial Fiddle-Leaf Fig with soil base Species: Fiddle Tree Colours: Green Fiddle Fig with Brown soil base and black pot Shipping: This product qualifies for decor shipping to metro areas only Measurements: Entire Plant: 98cm H, Pot: 17cm D x 13cm H Below outlines our flat rate shipping for major city metros. Should you require shipping outside of these areas, please contact us for a no obligation quotation. It's no problem at all...everyone deserves beautiful furnishings. Decor Shipping One Person Delivery (5-24kg) Two Person Delivery (25-150kgs) Sydney Metro $15 $99 $100 Canberra Metro $15 $99 $150 Melbourne Metro $15 $99 $150 Brisbane Metro $15 $99 $150 Adelaide Metro $20 $109 $150 Hobart Metro $20 $229 $229 Perth Metro $25 $229 $229 Darwin Metro $25 $229 $229
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: F21RS
-  Product Type: artificial plants
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/Screenshot_2017-07-02_10.46.10.png?v=1724907499
-  Price: $84.95 AUD
 - [Hugo Deluxe Bedhead](https://www.stylemyhome.com.au/products/hugo-deluxe-bedhead): Our Hugo bedhead is a very popular style bedhead with a plain non tufted front. This is a great choice to suit Hamptons Style bedrooms. This bedhead will become a beautiful focal point of your bedroom.
-  Updated: 2026-11-28T12:55:16Z
+  Updated: 2026-11-30T23:45:17Z
   Vendor: SMHFactory2
   Product Type: Plain Front
   Availability: Available
@@ -91,35 +84,28 @@
   - [Queen / White / Duck Egg Blue](https://www.stylemyhome.com.au/products/hugo-deluxe-bedhead?variant=47436910297240)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/27_218b4a58-e5ea-4913-aae9-4310276a4e2f.png?v=1745368065
-    Price: $934.15 AUD
+    Price: $1,099.00 AUD
   - [Queen / White / Oatmeal](https://www.stylemyhome.com.au/products/hugo-deluxe-bedhead?variant=42793089237144)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3925_7987363b-4b7e-4bd7-8e87-9ff111e271fb.jpg?v=1745368065
-    Price: $934.15 AUD
+    Price: $1,099.00 AUD
   - [King / White / Duck Egg Blue](https://www.stylemyhome.com.au/products/hugo-deluxe-bedhead?variant=47436910330008)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/27_218b4a58-e5ea-4913-aae9-4310276a4e2f.png?v=1745368065
     Price: $1,199.00 AUD
   - [King / White / Oatmeal](https://www.stylemyhome.com.au/products/hugo-deluxe-bedhead?variant=47436910362776)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3925_7987363b-4b7e-4bd7-8e87-9ff111e271fb.jpg?v=1745368065
-    Price: $1,019.15 AUD
-- [Hamptons Indigo Coral I Framed Print](https://www.stylemyhome.com.au/products/indigo-coral-i): Amazing Art Canvas ready to hang for Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: D21BS
-  Product Type: Framed Print
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/files/cor07_indigo_coral__32534.jpg?v=1709259810
-  Price: $1,125.00 AUD
+    Price: $1,199.00 AUD
 - [Hamptons Indigo Coral III Framed Print](https://www.stylemyhome.com.au/products/indigo-coral-iii): Amazing Art Canvas ready to hang for Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:06Z
+  Updated: 2026-12-06T10:32:38Z
   Vendor: D21BS
   Product Type: Framed Print
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/files/cor09_indigo_coral__88074.jpg?v=1709259609
   Price: $1,125.00 AUD
 - [Bobbin Linen And Oak Ottoman](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman): The bobbin (or Spindle) armchair originated in 17th century English design. Its no wonder that it is still a popular choice today. Firstly this is  to bring pattern or interest to any decor, particularly in rooms where the back of the armchair is visible. But above all the bobbin chair is extra comfortable with its down filled cushions.
-  Updated: 2026-11-28T12:55:07Z
+  Updated: 2026-12-02T03:56:02Z
   Vendor: SMHFactory2
   Product Type: Ottoman
   Availability: Available
@@ -127,21 +113,21 @@
   - [Satin White / Duck Egg Blue](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman?variant=47436910133400)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_9986.jpg?v=1680320859
-    Price: $594.15 AUD
+    Price: $699.00 AUD
   - [Satin White / Oatmeal](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman?variant=45765360025752)
     Availability: Available
-    Price: $594.15 AUD
+    Price: $699.00 AUD
   - [Satin White / Navy](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman?variant=45765360058520)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/DSC_5517_1d4c1fb9-b28d-4ec1-9d08-8373bd25a920.jpg?v=1793322370
-    Price: $594.15 AUD
+    Price: $699.00 AUD
   - [Satin White / Stripe Navy Blue](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman?variant=49210984923288)
-    Availability: Not Available
+    Availability: Available
     Price: $699.00 AUD
   - [Whitewash Oak / Duck Egg Blue](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman?variant=45765360091288)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/IMG_0938.jpg?v=1786584075
-    Price: $594.15 AUD
+    Price: $699.00 AUD
   - [Whitewash Oak / Oatmeal](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman?variant=45765360124056)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/DSC_4922.jpg?v=1789358152
@@ -152,67 +138,6 @@
   - [Whitewash Oak / Stripe Navy Blue](https://www.stylemyhome.com.au/products/bobbin-linen-and-oak-ottoman?variant=49210984956056)
     Availability: Available
     Price: $699.00 AUD
-- [Hamptons Style Glass Lamp](https://www.stylemyhome.com.au/products/hamptons-style-glass-lamp): Simple and elegant, these bedside base lamps are sure to bring a touch of Hamptons Style warmth to your home. Colours • White linen shade and silver base• Oatmeal linen shade with brass baseDesign Details• Glass design• Empire shaped, linen shade AssemblyRequires minor assembly attaching the shade to the base. Care InstructionsWipe with soft dry cloth only. Always avoid the use of harsh chemicals or abrasives as they may damage the finish.Dimensions 72cm Height x 26cm Depth x 36 Width Weight3-5 Kg
-  Updated: 2026-11-18T05:56:43Z
-  Vendor: S21NG
-  Product Type: Lamp
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3788.jpg?v=1738472287
-  - [Silver with White Shade](https://www.stylemyhome.com.au/products/hamptons-style-glass-lamp?variant=22232330627)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3794.jpg?v=1738472306
-    Price: $159.20 AUD
-  - [Brass with Oatmeal Shade](https://www.stylemyhome.com.au/products/hamptons-style-glass-lamp?variant=47436910100632)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3788.jpg?v=1738472287
-    Price: $159.20 AUD
-- [White Orchid Plant In Glass Bowl](https://www.stylemyhome.com.au/products/white-orchid-plant-in-glass-bowl): Amazing nautical decor perfect for Beach, Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: F21RS
-  Product Type: artificial plants
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/White_Orchid_in_Glass_Bowl.jpg?v=1571438633
-  Price: $349.00 AUD
-- [White Orchid Plant In Glass Urn](https://www.stylemyhome.com.au/products/white-orchid-plant-in-glass-urn): Amazing nautical decor perfect for Beach, Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:30Z
-  Vendor: F21RS
-  Product Type: artificial plants
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/5_f5305422-8ceb-404c-b3b7-46c4c42ad194.jpg?v=1571438633
-  - [Small](https://www.stylemyhome.com.au/products/white-orchid-plant-in-glass-urn?variant=24656546819)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/White_Orchid_in_Urn_Hamptons_Style.jpg?v=1571438633
-    Price: $119.00 AUD
-  - [Large](https://www.stylemyhome.com.au/products/white-orchid-plant-in-glass-urn?variant=24657140547)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/White_Orchid_in_Urn_Hamptons_Style_Med.jpg?v=1571438633
-    Price: $189.00 AUD
-  - [X Large](https://www.stylemyhome.com.au/products/white-orchid-plant-in-glass-urn?variant=24657140611)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/White_Orchid_in_Urn_Hamptons_Style_Large.jpg?v=1571438633
-    Price: $239.00 AUD
-  - [Wide](https://www.stylemyhome.com.au/products/white-orchid-plant-in-glass-urn?variant=24657140675)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/White_Orchid_in_Urn_Hamptons_Style.jpg?v=1571438633
-    Price: $239.00 AUD
-  - [Small Single](https://www.stylemyhome.com.au/products/white-orchid-plant-in-glass-urn?variant=47436910067864)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/Screen_Shot_2016-08-18_at_3.59.53_pm.png?v=1571438633
-    Price: $29.00 AUD
-- [Magnolia Blooms And Foliage In Glass Bowl](https://www.stylemyhome.com.au/products/magnolia-blooms-and-foliage-in-glass-bowl): Amazing nautical decor perfect for Beach, Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:30Z
-  Vendor: F21RS
-  Product Type: artificial plants
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/hastings_4.png?v=1571438633
-  - [Tall](https://www.stylemyhome.com.au/products/magnolia-blooms-and-foliage-in-glass-bowl?variant=12158506860611)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/White_Magnolia_in_Round_Bowl.jpg?v=1571438633
-    Price: $179.00 AUD
-  - [Round](https://www.stylemyhome.com.au/products/magnolia-blooms-and-foliage-in-glass-bowl?variant=47436909969560)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/White_Magnolia_in_Round_Bowl.jpg?v=1571438633
-    Price: $185.00 AUD
 - [Wood Paint Sample](https://www.stylemyhome.com.au/products/wood-paint-sample): Description Delivery Fees Customer Feedback Style My Home offers a wide range of furniture finishes for the Australian market. We believe that finishes should be mixed and matched and have determined a range of painted wood finishes that tone and also contrast. Our finishes represent the diverse range of Classical Australian Coastal Design including "Hamptons Style", "Coastal Contemporary", "Country", "Industrial", "Bohemian" and "British Empire". **Please note for the purposes of postage and cost, all samples are plywood in construction. They are then painted to represent the paint colour of the finish. Due to natural variations in the wood used in your furniture, the grain of the finish between the sample and your furniture may differ. Samples are provided and shipped at no charge. Please select which wood paint swatch you would like to review or select all. Size: 3cm x 3cm Wood Paint Finish Colour: Natural OakWeathered Grey OakBurnt OakWhitewash OakSatin WhiteSatin BlackRustic Black Shipping: This product qualifies for free shipping.
   Updated: 2026-11-18T05:56:09Z
   Vendor: Style My Home
@@ -242,140 +167,43 @@
   - [Reclaimed Wood](https://www.stylemyhome.com.au/products/wood-paint-sample?variant=29278209923)
     Availability: Available
     Price: $0.00 AUD
-- [Orchid Phalaenopsis White In Glass 30cm](https://www.stylemyhome.com.au/products/orchid-phalaenopsis-white-in-glass-30cm): Amazing nautical decor perfect for Beach, Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: F21RS
-  Product Type: artificial plants
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/orchid_in_glass.png?v=1571438635
-  Price: $39.00 AUD
 - [Petra Medium Console Table](https://www.stylemyhome.com.au/products/petra-medium-console-table): Make a great first impression with the Callum solid console , handcrafted from solid timber.
-  Updated: 2026-11-23T08:10:19Z
+  Updated: 2026-11-30T23:25:32Z
   Vendor: SMHFactory2
   Product Type: No Drawer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/files/DSC_0472_2696f1e5-89a1-48b1-a41b-01bc88abc961.jpg?v=1776043573
-  Price: $1,189.15 AUD
-- [Motif Inlay Trinket Box- Blue](https://www.stylemyhome.com.au/products/motif-inlay-trinket-box-blue): Gorgeous handcrafted trinket box with bone inlay detail Dimensions:Small (15cm x 10cm x6cm) Medium (25cm x 18cm x 10cm)Large (40cm x 24cm x 9cm)
-  Updated: 2026-11-18T05:56:05Z
-  Vendor: SMHPRAB
-  Product Type: Trinket Box
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_8379_80c1e4a1-cd8f-42d7-8b37-f9b7391054fb.jpg?v=1721962501
-  - [Small](https://www.stylemyhome.com.au/products/motif-inlay-trinket-box-blue?variant=35700225102)
-    Availability: Available
-    Price: $79.20 AUD
-  - [Medium](https://www.stylemyhome.com.au/products/motif-inlay-trinket-box-blue?variant=35700225166)
-    Availability: Available
-    Price: $149.00 AUD
-  - [Large](https://www.stylemyhome.com.au/products/motif-inlay-trinket-box-blue?variant=35700256270)
-    Availability: Available
-    Price: $229.00 AUD
-- [Bird Of Paradise Leaf Plant](https://www.stylemyhome.com.au/products/bird-of-paradise-leaf-plant): Bird of Paradise plant in pot. Approx. 120cm high.
-  Updated: 2026-11-18T05:56:07Z
-  Vendor: F21RS
-  Product Type: artificial plants
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/bird_of_paradise.png?v=1571438639
-  Price: $199.00 AUD
+  Price: $1,399.00 AUD
 - [Hydrangea Stems - Large](https://www.stylemyhome.com.au/products/hydrangea-stems-large): Beautiful hydrangea stems. Blue - 50cm Dark Blue - 53cm
-  Updated: 2026-11-18T05:56:39Z
+  Updated: 2026-11-30T23:25:34Z
   Vendor: F21RS
   Product Type: artificial plants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/hydrangea_0180.png?v=1571438639
   - [Blue](https://www.stylemyhome.com.au/products/hydrangea-stems-large?variant=47436909674648)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/hydrangea_0180.png?v=1571438639
     Price: $17.95 AUD
   - [Dark Blue](https://www.stylemyhome.com.au/products/hydrangea-stems-large?variant=47436909707416)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/hydrangea_6540DB.png?v=1571438639
     Price: $17.95 AUD
   - [Champagne](https://www.stylemyhome.com.au/products/hydrangea-stems-large?variant=47436909740184)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/Screenshot_2017-07-02_10.40.48.png?v=1571438639
     Price: $17.95 AUD
   - [Green](https://www.stylemyhome.com.au/products/hydrangea-stems-large?variant=47436909772952)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/Screenshot_2017-07-02_10.41.23.png?v=1571438639
     Price: $17.95 AUD
   - [Red](https://www.stylemyhome.com.au/products/hydrangea-stems-large?variant=2644029014040)
     Availability: Available
     Price: $17.95 AUD
   - [Purple](https://www.stylemyhome.com.au/products/hydrangea-stems-large?variant=47436909805720)
-    Availability: Available
+    Availability: Not Available
     Price: $17.95 AUD
-- [Exquisite Shell No 4 | Designer Boys Art](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-4): Amazing Art Canvas ready to hang for Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:30Z
-  Vendor: D21BS
-  Product Type: Framed Print
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/4_69f87148-f7f4-472e-b3da-8f7bcf3edeb8.png?v=1749878713
-  - [Coastal / Blue / Small](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-4?variant=36933287886)
-    Availability: Available
-    Price: $726.00 AUD
-  - [Coastal / Blue / Medium](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-4?variant=47436909543576)
-    Availability: Available
-    Price: $990.00 AUD
-  - [Coastal / Blue / Large](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-4?variant=47436909576344)
-    Availability: Available
-    Price: $1,254.00 AUD
-  - [Coastal / Blue / Extra Large](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-4?variant=47436909609112)
-    Availability: Available
-    Price: $1,749.00 AUD
-- [Exquisite Shell No 5 | Designer Boys Art](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-5): This Indigo Exquisite Shell No 5 is a true work of art, capturing the beauty of a watercolour shell in stunning hand painted detail.
-  Updated: 2026-11-18T05:56:44Z
-  Vendor: D21BS
-  Product Type: Exquisite Shell
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/5_bfbc98cc-d5d6-414b-b744-c7cea522ac43.png?v=1749878686
-  - [Coastal / Blue / Small](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-5?variant=36933526158)
-    Availability: Available
-    Price: $726.00 AUD
-  - [Coastal / Blue / Medium](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-5?variant=47436907708568)
-    Availability: Available
-    Price: $990.00 AUD
-  - [Coastal / Blue / Large](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-5?variant=47436907741336)
-    Availability: Available
-    Price: $1,254.00 AUD
-  - [Coastal / Blue / Extra Large](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-5?variant=47436907774104)
-    Availability: Available
-    Price: $1,749.00 AUD
-- [Coral Bookend Set- White](https://www.stylemyhome.com.au/products/coral-bookend-set-white): These faux coral bookends are the perfect beginning and end to any book collection! Colour• White Material• PolyresinDimensions• 16cm W x 12cm D x 19.5cm H If you have any questions please call our team on 1300 016 131 or email us at hello@stylemyhome.com.au
-  Updated: 2026-11-18T05:56:29Z
-  Vendor: SMHDecor1
-  Product Type: Bookend
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/6_33af554c-c321-4867-bde0-7127b4799522.png?v=1733302911
-  Price: $99.00 AUD
-- [Exquisite Shell No 3 | Designer Boys Art](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-3): Amazing Art Canvas ready to hang for Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:04Z
-  Vendor: D21BS
-  Product Type: Framed Print
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/3_5231f203-73d8-4b81-bbf8-230b6b9546a9.png?v=1749878663
-  - [Coastal / Blue / Small](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-3?variant=87986372632)
-    Availability: Available
-    Price: $726.00 AUD
-  - [Coastal / Blue / Medium](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-3?variant=87986405400)
-    Availability: Available
-    Price: $990.00 AUD
-  - [Coastal / Blue / Large](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-3?variant=87986438168)
-    Availability: Available
-    Price: $1,254.00 AUD
-  - [Coastal / Blue / Extra Large](https://www.stylemyhome.com.au/products/indigo-exquisite-shell-no-3?variant=87986470936)
-    Availability: Available
-    Price: $1,749.00 AUD
-- [Coral Motif No 1 | Designer Boys Art](https://www.stylemyhome.com.au/products/coral-motif-i-navy): Amazing Art Canvas ready to hang for Hamptons, Bahamas & Coastal Contemporary Style Homes.
-  Updated: 2026-11-18T05:56:23Z
-  Vendor: D21BS
-  Product Type: Framed Print
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/2_4dc9b935-43f7-4ff5-a061-21e59897f420.png?v=1749879155
-  Price: $1,529.00 AUD
 - [Madeline Linen Ottoman](https://www.stylemyhome.com.au/products/madeline-linen-ottoman): Description Customer Feedback Truly iconic design. This ottoman with matching arm chair features Scandinavian style with thick and luxurious linen upholstery.
-  Updated: 2026-11-26T22:11:20Z
+  Updated: 2026-11-30T23:25:39Z
   Vendor: SMHFactory2
   Product Type: Ottoman
   Availability: Available
@@ -383,131 +211,27 @@
   - [Duck Egg Blue](https://www.stylemyhome.com.au/products/madeline-linen-ottoman?variant=47436907610264)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/hf_20260205_001112_0367e0ef-2bb5-4e4e-a18a-e3550790fce2_1.jpg?v=1770251725
-    Price: $509.15 AUD
+    Price: $599.00 AUD
   - [Oatmeal](https://www.stylemyhome.com.au/products/madeline-linen-ottoman?variant=47436907643032)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/hf_20260205_001150_d2275cb4-3d7f-4fbb-9548-ba41878927d0.png?v=1770251725
-    Price: $509.15 AUD
+    Price: $599.00 AUD
   - [Navy](https://www.stylemyhome.com.au/products/madeline-linen-ottoman?variant=47436907675800)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/files/ADDISON__12_1.png?v=1749958268
-    Price: $509.15 AUD
+    Price: $599.00 AUD
   - [Stripe Navy Blue](https://www.stylemyhome.com.au/products/madeline-linen-ottoman?variant=42795036835992)
     Availability: Available
-    Price: $509.15 AUD
-- [Vintage Book](https://www.stylemyhome.com.au/products/vintage-book): Description Delivery Fees Customer Feedback Perfect for Coastal Bookshelves. Books are sold individually. Size: Varies Colour: ﻿Blue, Green or Brown Shipping: This product qualifies for decor shipping to metro areas only. There may be a small premium added to non-metro areas but we do our best to keep costs low. What our customers say about this product: Below outlines our flat rate shipping for major city metros. Should you require shipping outside of these areas, please contact us for a no obligation quotation. It's no problem at all...everyone deserves beautiful furnishings. Decor Shipping One Person Delivery (5-24kg) Two Person Delivery (5-150kgs) Sydney Metro $15 NA $99*Up to 4 items Canberra Metro $15 Quote Quote Melbourne Metro $15 Quote Quote Brisbane Metro $15 Quote Quote Adelaide Metro $20 Quote Quote Hobart Metro $20 Quote Quote Perth Metro $25 Quote Quote Darwin Metro $25 Quote Quote
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: Books
-  Product Type: Book
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/1_8cae83aa-efe1-4a49-9f33-f2929ec4ef88.png?v=1596512374
-  - [Blue](https://www.stylemyhome.com.au/products/vintage-book?variant=218451116056)
-    Availability: Available
-    Price: $15.00 AUD
-  - [Brown](https://www.stylemyhome.com.au/products/vintage-book?variant=218554597400)
-    Availability: Available
-    Price: $15.00 AUD
-  - [Green](https://www.stylemyhome.com.au/products/vintage-book?variant=218554630168)
-    Availability: Available
-    Price: $15.00 AUD
-- [Brass Turtles Small](https://www.stylemyhome.com.au/products/brass-turtles-small): Description Delivery Fees Customer Feedback Brass Turtle ornament. Perfect addition on a coffee table, joinery unit or desk. Size: length 10cm, 8.5cm wide Colours: Brass Shipping: This product qualifies for decor shipping to metro areas only What our customers say about this product: Below outlines our flat rate shipping for major city metros. Should you require shipping outside of these areas, please contact us for a no obligation quotation. It's no problem at all...everyone deserves beautiful furnishings. Decor Shipping One Person Delivery (5-24kg) Two Person Delivery (5-150kgs) Sydney Metro $15 NA $99 Canberra Metro $15 $99 $150 Melbourne Metro $15 $99 $150 Brisbane Metro $15 $99 $150 Adelaide Metro $20 $109 $150 Hobart Metro $20 $229 $229 Perth Metro $25 $229 $229 Darwin Metro $25 $229 $229
-  Updated: 2026-11-18T05:56:07Z
-  Vendor: C21AM
-  Product Type: Sculpture
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/1_efb52d30-e209-48e2-81b2-998e1222cb03.png?v=1571438645
-  Price: $29.00 AUD
-- [Paros Round Mantle Clock](https://www.stylemyhome.com.au/products/paros-round-mantle-clock): Nickel/Mango Wood Yacht
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: F21IR
-  Product Type: Clock
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/2_44bd69dc-cbab-4218-a103-61fce266c4b8.png?v=1571438646
-  Price: $69.00 AUD
+    Price: $599.00 AUD
 - [Round Column Clock With White Marble Base](https://www.stylemyhome.com.au/products/round-column-clock-with-white-marble-base): Nickel/Mango Wood Yacht
-  Updated: 2026-11-18T05:56:06Z
+  Updated: 2026-12-02T02:45:09Z
   Vendor: F21IR
   Product Type: Clock
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_8453.jpg?v=1664499423
   Price: $103.20 AUD
-- [Hampton Living Clock On Stand - Gold Or Silver](https://www.stylemyhome.com.au/products/hampton-living-clock-on-stand-gold-or-silver): Nickel/Mango Wood Yacht
-  Updated: 2026-11-18T05:56:27Z
-  Vendor: F21IR
-  Product Type: Clock
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/gold_white_clock.png?v=1571438646
-  - [Silver](https://www.stylemyhome.com.au/products/hampton-living-clock-on-stand-gold-or-silver?variant=12116732346435)
-    Availability: Available
-    Price: $75.00 AUD
-  - [Gold](https://www.stylemyhome.com.au/products/hampton-living-clock-on-stand-gold-or-silver?variant=47436906922136)
-    Availability: Available
-    Price: $75.00 AUD
-- [Silver Plated Bamboo Frame](https://www.stylemyhome.com.au/products/silver-plated-bamboo-frame): Nickel/Mango Wood Yacht
-  Updated: 2026-11-18T05:56:36Z
-  Vendor: F21IR
-  Product Type: Art & Decor
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/frame.png?v=1732517074
-  - [4 x 6](https://www.stylemyhome.com.au/products/silver-plated-bamboo-frame?variant=47436906365080)
-    Availability: Available
-    Price: $36.00 AUD
-  - [5 x 7](https://www.stylemyhome.com.au/products/silver-plated-bamboo-frame?variant=47436906397848)
-    Availability: Available
-    Price: $46.00 AUD
-  - [8 x 10](https://www.stylemyhome.com.au/products/silver-plated-bamboo-frame?variant=18234414039107)
-    Availability: Available
-    Price: $56.00 AUD
-- [Monet Stunning Violet Rug](https://www.stylemyhome.com.au/products/monet-stunning-violet-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. A statement of style, this collection features bold, contemporary designs. First hand-tufted, then carefully embossed by hand to enhance the design. Completely handcrafted, these rugs feature a easy care acrylic fiber to enhance your décor. FEATURES: Dense 6mm pile Modern design Hard wearing Easy to clean Soft Acrylic Pile Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-25T13:35:27Z
-  Vendor: Rug Culture
-  Product Type: Acrylic
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/CIT-562-VIOL.jpg?v=1571438662
-  - [160X110CM](https://www.stylemyhome.com.au/products/monet-stunning-violet-rug?variant=1166580219928)
-    Availability: Available
-    Price: $119.95 AUD
-  - [320X230CM](https://www.stylemyhome.com.au/products/monet-stunning-violet-rug?variant=1166580318232)
-    Availability: Available
-    Price: $469.00 AUD
-  - [220X150cm](https://www.stylemyhome.com.au/products/monet-stunning-violet-rug?variant=1166580252696)
-    Availability: Available
-    Price: $199.95 AUD
-  - [280X190CM](https://www.stylemyhome.com.au/products/monet-stunning-violet-rug?variant=1166580285464)
-    Availability: Available
-    Price: $329.00 AUD
-- [Hamptons Monet Modern Rug – Stylish & Soft](https://www.stylemyhome.com.au/products/monet-modern-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on.Please Note: This item cannot be delivered to a PO Box, only to a street address.A statement of style, this collection features bold, contemporary designs. First hand-tufted, then carefully embossed by hand to enhance the design. Completely handcrafted, these rugs feature a easy care acrylic fiber to enhance your décor. FEATURES: Dense 6mm pile Modern design Hard wearing Easy to clean Soft Acrylic Pile Please note:Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:07Z
-  Vendor: Rug Culture
-  Product Type: Acrylic
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/CIT-563-BLUE.jpg?v=1571438662
-  - [320X230CM](https://www.stylemyhome.com.au/products/monet-modern-rug?variant=1166589165592)
-    Availability: Available
-    Price: $469.00 AUD
-  - [220X150cm](https://www.stylemyhome.com.au/products/monet-modern-rug?variant=1166589100056)
-    Availability: Available
-    Price: $199.95 AUD
-  - [280X190CM](https://www.stylemyhome.com.au/products/monet-modern-rug?variant=1166589132824)
-    Availability: Available
-    Price: $329.00 AUD
-  - [160X110CM](https://www.stylemyhome.com.au/products/monet-modern-rug?variant=1166589067288)
-    Availability: Available
-    Price: $119.95 AUD
-- [Coastal Indoor Out door Rug Star Taupe White](https://www.stylemyhome.com.au/products/coastal-indoor-out-door-rug-star-taupe-white): Please Note: This item cannot be delivered to a PO Box, only to a street address. This versatile companion is waterproof and fully reversible for stylish fun indoors and out. The Coastal Collection has been UV treated to stay looking fresh under the Australian sun and features a soft, flexible and fully recycled PVC weave in new season colours. This ecofriendly rug is double sided for double the wear! Inverse colouring on back of rug means you get two colourways, making this rug twice as versatile for any indoor or outdoor setting. FEATURES: Reversible and Double-sided Color won't run Waterproof UV stable, won't fade in the sun Easy to clean, hose down and dry in the sun Made in India Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:03Z
-  Vendor: Rug Culture
-  Product Type: DISCONTINUED
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/COA-4-TAUPE.jpg?v=1571438663
-  - [220x150cm](https://www.stylemyhome.com.au/products/coastal-indoor-out-door-rug-star-taupe-white?variant=1166881882136)
-    Availability: Available
-    Price: $129.00 AUD
-  - [270x180cm](https://www.stylemyhome.com.au/products/coastal-indoor-out-door-rug-star-taupe-white?variant=1166881947672)
-    Availability: Available
-    Price: $159.00 AUD
 - [Total Grip For Carpet Floors](https://www.stylemyhome.com.au/products/total-grip-for-carpet-floors): TOTAL GRIP is a reversible rug pad that may be used over Carpet floors. It provides a firm base to your rug and keeps it from slipping. Great for high traffic areas and under heavy furniture. TOTAL GRIP can be cut with scissors to any size or shape for unlimited uses around the home. FEATURES: Can be cut with scissors to any size or shape Rubber Mesh will not discolour or damage your floor underneath Makes Vacuuming easier by holding rug in place Extends life of rug by preventing buckling Please note: Allow for a slight variation of colours depending on monitor settings Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:36:55Z
+  Updated: 2026-12-04T13:35:16Z
   Vendor: Rug Culture
   Product Type: Grip Underlay
   Availability: Available
@@ -531,13 +255,13 @@
     Availability: Available
     Price: $49.95 AUD
   - [140CMx70CM](https://www.stylemyhome.com.au/products/total-grip-for-carpet-floors?variant=39727374565528)
-    Availability: Available
+    Availability: Not Available
     Price: $34.95 AUD
   - [370CMx230CM](https://www.stylemyhome.com.au/products/total-grip-for-carpet-floors?variant=39727374762136)
     Availability: Available
     Price: $149.95 AUD
 - [Natural Fibre Weave Rectangle Rug](https://www.stylemyhome.com.au/products/natural-fibre-weave-rug-220x150cm): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on.Please Note: This item cannot be delivered to a PO Box, only to a street address.The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. FEATURES: Natural fibre rug Made in India Hard wearing pile Reversible/Double-Sided Material: Jute Construction: Handwoven Please note:Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-23T13:35:26Z
+  Updated: 2026-12-03T21:46:06Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
@@ -546,16 +270,16 @@
     Availability: Available
     Price: $349.00 AUD
   - [270CMX180CM / Natural](https://www.stylemyhome.com.au/products/natural-fibre-weave-rug-220x150cm?variant=1170728845336)
-    Availability: Available
+    Availability: Not Available
     Price: $449.00 AUD
 - [Round Jute Natural Rug Black](https://www.stylemyhome.com.au/products/round-jute-natural-rug-black): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. FEATURES: Natural fibre rug Made in India Hard wearing pile Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T13:35:41Z
+  Updated: 2026-12-04T22:37:02Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-POLO-BLA.jpg?v=1571438677
   - [120CMx120CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-black?variant=1170750373912)
-    Availability: Available
+    Availability: Not Available
     Price: $109.95 AUD
   - [240CMX240CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-black?variant=1170750472216)
     Availability: Available
@@ -564,181 +288,31 @@
     Availability: Available
     Price: $279.00 AUD
   - [150CMX150CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-black?variant=1170750406680)
-    Availability: Available
+    Availability: Not Available
     Price: $179.95 AUD
-- [Jute Natural Round Rug Bleached](https://www.stylemyhome.com.au/products/jute-natural-round-rug-bleached): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. FEATURES: Natural fibre rug Made in India Hard wearing pile Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-19T13:35:12Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/files/ATR-POLO-BLE_1.jpg?v=1759190364
-  - [120CMx120CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-bleached?variant=1170754863128)
-    Availability: Available
-    Price: $109.95 AUD
-  - [150CMx150CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-bleached?variant=1170754895896)
-    Availability: Available
-    Price: $179.95 AUD
-  - [200CMx200CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-bleached?variant=1170754928664)
-    Availability: Available
-    Price: $279.00 AUD
-  - [240CMx240CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-bleached?variant=1170754961432)
-    Availability: Available
-    Price: $399.00 AUD
-- [Jute Natural Round Rug Blue](https://www.stylemyhome.com.au/products/jute-natural-round-rug-blue): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. FEATURES: Natural fibre rug Made in India Hard wearing pile Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-26T13:34:41Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/files/ATR-POLO-BLU_1.jpg?v=1759191063
-  - [120CMx120CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-blue?variant=1170759745560)
-    Availability: Available
-    Price: $109.95 AUD
-  - [200CMx200CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-blue?variant=1170759909400)
-    Availability: Available
-    Price: $179.00 AUD
-  - [150CMx150CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-blue?variant=1170759811096)
-    Availability: Available
-    Price: $299.00 AUD
-  - [240CMx240CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-round-rug-blue?variant=1170759974936)
-    Availability: Available
-    Price: $419.00 AUD
-- [Round Jute Natural Rug Yellow](https://www.stylemyhome.com.au/products/round-jute-natural-rug-yellow): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. FEATURES: Natural fibre rug Made in India Hard wearing pile Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-POLO-YEL.jpg?v=1571438677
-  - [120x120cm](https://www.stylemyhome.com.au/products/round-jute-natural-rug-yellow?variant=1170802180120)
-    Availability: Available
-    Price: $109.95 AUD
-  - [150x150cm](https://www.stylemyhome.com.au/products/round-jute-natural-rug-yellow?variant=1170802245656)
-    Availability: Available
-    Price: $179.95 AUD
-  - [200x200cm](https://www.stylemyhome.com.au/products/round-jute-natural-rug-yellow?variant=1170802311192)
-    Availability: Available
-    Price: $279.00 AUD
-  - [240x240cm](https://www.stylemyhome.com.au/products/round-jute-natural-rug-yellow?variant=1170802376728)
-    Availability: Available
-    Price: $399.00 AUD
-- [Jute Natural Tessellate Round  Rug](https://www.stylemyhome.com.au/products/jute-natural-tessellate-round-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. Features: • Natural fibre rug • Made in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:36Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/files/ATR-TES-NATURAL_1.jpg?v=1759193472
-  - [200CMx200CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-tessellate-round-rug?variant=45765355110552)
-    Availability: Available
-    Price: $279.00 AUD
-  - [240CMx240CM / Natural](https://www.stylemyhome.com.au/products/jute-natural-tessellate-round-rug?variant=45765355143320)
-    Availability: Available
-    Price: $419.00 AUD
-- [Round Jute Natural Rug Sage](https://www.stylemyhome.com.au/products/round-jute-natural-rug-sage): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. Features: • Natural fibre rug • Made in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:09Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-POLO-SAGE.jpg?v=1571438683
-  - [120X120cm / Green](https://www.stylemyhome.com.au/products/round-jute-natural-rug-sage?variant=1172776878104)
-    Availability: Available
-    Price: $109.95 AUD
-  - [150X150cm / Green](https://www.stylemyhome.com.au/products/round-jute-natural-rug-sage?variant=1172776976408)
-    Availability: Available
-    Price: $179.95 AUD
-  - [200X200cm / Green](https://www.stylemyhome.com.au/products/round-jute-natural-rug-sage?variant=1172777009176)
-    Availability: Available
-    Price: $279.00 AUD
-  - [240X240cm / Green](https://www.stylemyhome.com.au/products/round-jute-natural-rug-sage?variant=1172777041944)
-    Availability: Available
-    Price: $399.00 AUD
-- [Round Jute Natural Rug Navy](https://www.stylemyhome.com.au/products/round-jute-natural-rug-navy): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. Features: • Natural fibre rug • Made in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:09Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-POLO-NAVY.jpg?v=1571438684
-  - [120x120cm](https://www.stylemyhome.com.au/products/round-jute-natural-rug-navy?variant=1172779466776)
-    Availability: Available
-    Price: $109.95 AUD
-  - [200X200CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-navy?variant=1172779532312)
-    Availability: Available
-    Price: $279.00 AUD
-  - [240X240CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-navy?variant=1172779565080)
-    Availability: Available
-    Price: $399.00 AUD
-  - [150X150CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-navy?variant=1172779499544)
-    Availability: Available
-    Price: $179.95 AUD
-- [Round Jute Natural Rug Charcoal](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The Collection of rugs are meticulously crafted by artisan rug makers of sustainably harvested jute, a fast-growing, renewable natural fibre. Hand-spun jute is braided, then woven to create a stunning contemporary rug for any look, whether it’s coastal chic or casual cool. This classic natural fibre rug is a must-have for an eco-friendly household. The handwoven rug creates a soft golden sheen that perfectly complements your contemporary decor. The strong fibres make this rug durable enough for high traffic areas. Features: • Natural fibre rug • Made in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:17Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-POLO-CHARCOAL.jpg?v=1571438684
-  - [150CMx150CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal?variant=1172789624856)
-    Availability: Available
-    Price: $179.95 AUD
-  - [270CMx180CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal?variant=1172789755928)
-    Availability: Available
-    Price: $339.00 AUD
-  - [220CMx150CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal?variant=1172789723160)
-    Availability: Available
-    Price: $229.00 AUD
-  - [200CMx200CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal?variant=1172789657624)
-    Availability: Available
-    Price: $279.00 AUD
-  - [320CMx230CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal?variant=1172789788696)
-    Availability: Available
-    Price: $489.00 AUD
-  - [240CMx240CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal?variant=1172789690392)
-    Availability: Available
-    Price: $399.00 AUD
-  - [120CMx120CM](https://www.stylemyhome.com.au/products/round-jute-natural-rug-charcoal?variant=47436902858904)
-    Availability: Available
-    Price: $109.95 AUD
-- [Chunky Natural Fiber Barker Silver Rug](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-silver-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection of contemporary hand crafted rugs are made by skilled artisans in India from the best quality natural jute. The natural fibres lend easy style and casual elegance to your setting, with an organic feel that exudes luxury. Features: • 100% Jute • Natural fibre rug • Hand Loomed in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:08Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-BKR-SIL.jpg?v=1571438684
-  - [220X150cm](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-silver-rug?variant=1172798701592)
-    Availability: Available
-    Price: $229.00 AUD
-  - [270X180cm](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-silver-rug?variant=1172798734360)
-    Availability: Available
-    Price: $339.00 AUD
-  - [300X80cm](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-silver-rug?variant=1172798767128)
-    Availability: Available
-    Price: $189.95 AUD
-  - [320X230cm](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-silver-rug?variant=1172798799896)
-    Availability: Available
-    Price: $489.00 AUD
-  - [400X80cm](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-silver-rug?variant=1172798832664)
-    Availability: Available
-    Price: $229.00 AUD
 - [Chunky Natural Fiber Barker Platinum Rug](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-platinum-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection of contemporary hand crafted rugs are made by skilled artisans in India from the best quality natural jute. The natural fibres lend easy style and casual elegance to your setting, with an organic feel that exudes luxury. Features: • 100% Jute • Natural fibre rug • Hand Loomed in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:10Z
+  Updated: 2026-11-30T23:25:42Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-BKR-PLA.jpg?v=1571438684
   - [220CMx150CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-platinum-rug?variant=1172802240536)
-    Availability: Available
+    Availability: Not Available
     Price: $229.00 AUD
   - [270CMx180CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-platinum-rug?variant=1172802273304)
-    Availability: Available
+    Availability: Not Available
     Price: $339.00 AUD
   - [300CMx80CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-platinum-rug?variant=1172802306072)
     Availability: Available
     Price: $189.95 AUD
   - [320CMx230CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-platinum-rug?variant=1172802338840)
-    Availability: Available
+    Availability: Not Available
     Price: $489.00 AUD
   - [400CMx80CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-platinum-rug?variant=1172802371608)
-    Availability: Available
+    Availability: Not Available
     Price: $229.00 AUD
 - [Chunky Natural Fiber Barker Navy Rectangle Rug](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-navy-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection of contemporary hand crafted rugs are made by skilled artisans in India from the best quality natural jute. The natural fibres lend easy style and casual elegance to your setting, with an organic feel that exudes luxury. Features: • 100% Jute • Natural fibre rug • Hand Loomed in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-25T07:31:54Z
+  Updated: 2026-12-02T13:35:21Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
@@ -753,7 +327,7 @@
     Availability: Available
     Price: $489.00 AUD
 - [Chunky Natural Fibre Barker Rectangle Rug](https://www.stylemyhome.com.au/products/chunky-natural-fibre-barker-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection of contemporary hand crafted rugs are made by skilled artisans in India from the best quality natural jute. The natural fibres lend easy style and casual elegance to your setting, with an organic feel that exudes luxury. Features: • 100% Jute • Natural fibre rug • Hand Loomed in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:49Z
+  Updated: 2026-12-04T13:35:52Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
@@ -762,34 +336,13 @@
     Availability: Available
     Price: $229.00 AUD
   - [270CMx180CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fibre-barker-rug?variant=1172827766808)
-    Availability: Available
+    Availability: Not Available
     Price: $339.00 AUD
   - [320CMx230CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fibre-barker-rug?variant=1172827832344)
-    Availability: Available
+    Availability: Not Available
     Price: $489.00 AUD
-- [Chunky Natural Fiber Barker Blue Rug](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-blue-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection of contemporary hand crafted rugs are made by skilled artisans in India from the best quality natural jute. The natural fibres lend easy style and casual elegance to your setting, with an organic feel that exudes luxury. Features: • 100% Jute • Natural fibre rug • Hand Loomed in India • Hard wearing pile • Reversible/Double-Sided Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:09Z
-  Vendor: Rug Culture
-  Product Type: Jute
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-BKR-BLU.jpg?v=1571438684
-  - [220CMx150CM / Blue](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-blue-rug?variant=1172841103384)
-    Availability: Available
-    Price: $179.00 AUD
-  - [270CMx180CM / Blue](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-blue-rug?variant=1172841136152)
-    Availability: Available
-    Price: $339.00 AUD
-  - [300CMx80CM / Blue](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-blue-rug?variant=1172841168920)
-    Availability: Available
-    Price: $139.00 AUD
-  - [320CMx230CM / Blue](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-blue-rug?variant=1172841201688)
-    Availability: Available
-    Price: $489.00 AUD
-  - [400CMx80CM / Blue](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-blue-rug?variant=1172841234456)
-    Availability: Available
-    Price: $229.00 AUD
 - [Chunky Natural Fiber Barker Bleach Rectangle Rug](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-bleach-rug): This collection of contemporary hand crafted rugs are made by skilled artisans in India from the best quality natural jute. The natural fibres lend easy style and casual elegance to your setting, with an organic feel that exudes luxury.
-  Updated: 2026-11-27T13:35:49Z
+  Updated: 2026-12-04T13:36:19Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
@@ -801,19 +354,19 @@
     Availability: Available
     Price: $339.00 AUD
   - [320CMx230CM / Natural](https://www.stylemyhome.com.au/products/chunky-natural-fiber-barker-bleach-rug?variant=1172846477336)
-    Availability: Available
+    Availability: Not Available
     Price: $499.00 AUD
 - [Miss Daisy Jute Round Rug](https://www.stylemyhome.com.au/products/miss-daisy-jute-round-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Featured is a masterful blend of simple yet captivating design that doesn’t stray from the winning formula of past success. PU Leather creates a rug that people will take notice of and become a topic of conversation due to the unique stylings inspired by the latest in modern design. FEATURES: * Jute * Flatweave * Hand Braided * Made in India Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-23T13:35:16Z
+  Updated: 2026-12-02T13:35:11Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-TUT-MULT.jpg?v=1571438684
   - [120CMx120CM / Natural](https://www.stylemyhome.com.au/products/miss-daisy-jute-round-rug?variant=1172947697688)
-    Availability: Available
+    Availability: Not Available
     Price: $109.95 AUD
   - [150CMx150CM / Natural](https://www.stylemyhome.com.au/products/miss-daisy-jute-round-rug?variant=1172947730456)
-    Availability: Available
+    Availability: Not Available
     Price: $179.95 AUD
   - [200CMx200CM / Natural](https://www.stylemyhome.com.au/products/miss-daisy-jute-round-rug?variant=1172947763224)
     Availability: Available
@@ -822,14 +375,14 @@
     Availability: Available
     Price: $419.00 AUD
 - [Diva Bleached Natural Round Rug](https://www.stylemyhome.com.au/products/diva-bleached-natural-round-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Featured is a masterful blend of simple yet captivating design that doesn’t stray from the winning formula of past success. Jute + Sari Silk creates a rug that people will take notice of and become a topic of conversation due to the unique stylings inspired by the latest in modern design. FEATURES: * Jute + Sari Silk * Flatweave * Hand Braided * Made in India Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:55Z
+  Updated: 2026-12-04T13:35:57Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-SHI-BLE.jpg?v=1571438684
   Price: $109.95 AUD
 - [Natural Daisy Jute Round Rug](https://www.stylemyhome.com.au/products/natural-daisy-jute-round-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Featured is a masterful blend of simple yet captivating design that doesn’t stray from the winning formula of past success. Jute creates a rug that people will take notice of and become a topic of conversation due to the unique stylings inspired by the latest in modern design. FEATURES: * Jute * Flatweave * Hand Braided * Made in India Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:51Z
+  Updated: 2026-12-04T13:35:53Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
@@ -838,7 +391,7 @@
     Availability: Available
     Price: $109.95 AUD
   - [150CMx150CM / Natural](https://www.stylemyhome.com.au/products/natural-daisy-jute-round-rug?variant=1172957462552)
-    Availability: Available
+    Availability: Not Available
     Price: $179.95 AUD
   - [200CMx200CM / Natural](https://www.stylemyhome.com.au/products/natural-daisy-jute-round-rug?variant=1172957495320)
     Availability: Available
@@ -847,13 +400,13 @@
     Availability: Available
     Price: $449.00 AUD
 - [Little Miss Daisy Jute Round Rug](https://www.stylemyhome.com.au/products/little-miss-daisy-jute-round-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Featured is a masterful blend of simple yet captivating design that doesn’t stray from the winning formula of past success. Jute creates a rug that people will take notice of and become a topic of conversation due to the unique stylings inspired by the latest in modern design. FEATURES: * Jute * Flatweave * Hand Braided * Made in India Please note: Allow for a slight variation of colours depending on monitor settings Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:34:52Z
+  Updated: 2026-12-04T13:34:52Z
   Vendor: Rug Culture
   Product Type: Jute
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ATR-FRU-MULT.jpg?v=1571438684
   - [200CMx200CM](https://www.stylemyhome.com.au/products/little-miss-daisy-jute-round-rug?variant=1172960509976)
-    Availability: Available
+    Availability: Not Available
     Price: $279.00 AUD
   - [240CMx240CM](https://www.stylemyhome.com.au/products/little-miss-daisy-jute-round-rug?variant=1172960575512)
     Availability: Available
@@ -865,7 +418,7 @@
     Availability: Available
     Price: $109.95 AUD
 - [Carlos Felted Wool Rug Black Natural](https://www.stylemyhome.com.au/products/carlos-felted-wool-rug-black-natural): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Hand-knotted in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! FEATURES: • 100% Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Double sided • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:09Z
+  Updated: 2026-12-01T13:35:35Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -880,7 +433,7 @@
     Availability: Available
     Price: $425.00 AUD
 - [Carlos Felted Wool Rug Brown Natural](https://www.stylemyhome.com.au/products/carlos-felted-wool-rug-brown-natural): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Hand-knotted in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! FEATURES: • 100% Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Double sided • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:41Z
+  Updated: 2026-12-04T13:36:03Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -892,10 +445,10 @@
     Availability: Available
     Price: $499.00 AUD
   - [320CMX230CM](https://www.stylemyhome.com.au/products/carlos-felted-wool-rug-brown-natural?variant=1173063139352)
-    Availability: Available
+    Availability: Not Available
     Price: $949.00 AUD
 - [Carlos Felted Wool Rectangle Rug Grey Natural](https://www.stylemyhome.com.au/products/carlos-felted-wool-rectangle-rug-grey-natural): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Hand-knotted in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! FEATURES: • 100% Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Double sided • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:54Z
+  Updated: 2026-12-04T13:35:56Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -913,7 +466,7 @@
     Availability: Available
     Price: $1,499.00 AUD
 - [Carlos Felted Wool Rectangle Rug White Natural](https://www.stylemyhome.com.au/products/carlos-felted-wool-rectangel-rug-white-natural): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Hand-knotted in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! FEATURES: • 100% Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Double sided • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T20:56:38Z
+  Updated: 2026-11-30T23:25:50Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -922,16 +475,16 @@
     Availability: Available
     Price: $425.00 AUD
   - [280CMx190CM / White](https://www.stylemyhome.com.au/products/carlos-felted-wool-rectangel-rug-white-natural?variant=47436902203544)
-    Availability: Available
+    Availability: Not Available
     Price: $629.00 AUD
   - [320CMx230CM / White](https://www.stylemyhome.com.au/products/carlos-felted-wool-rectangel-rug-white-natural?variant=47436902236312)
-    Availability: Available
+    Availability: Not Available
     Price: $860.00 AUD
   - [400CMx300CM / White](https://www.stylemyhome.com.au/products/carlos-felted-wool-rectangel-rug-white-natural?variant=19283249430595)
-    Availability: Available
+    Availability: Not Available
     Price: $1,299.00 AUD
 - [Helsinki Grey Flatweave Rug](https://www.stylemyhome.com.au/products/helsinki-grey-flatweave-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Handmade in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! Features: • Wool + Cotton • Scandinavian Design • Flat weave construction • Hand Made in India • Double sided • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:08Z
+  Updated: 2026-11-30T23:25:49Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -940,43 +493,28 @@
     Availability: Available
     Price: $199.95 AUD
   - [280X190CM](https://www.stylemyhome.com.au/products/helsinki-grey-flatweave-rug?variant=1173318172696)
-    Availability: Available
+    Availability: Not Available
     Price: $289.00 AUD
   - [320X230CM](https://www.stylemyhome.com.au/products/helsinki-grey-flatweave-rug?variant=1173318205464)
-    Availability: Available
+    Availability: Not Available
     Price: $429.00 AUD
-- [Madras Blue Flat Weave Rug](https://www.stylemyhome.com.au/products/madras-blue-flat-weave-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Handmade in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! Features: • 100% Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Double sided • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:26Z
-  Vendor: Rug Culture
-  Product Type: Wool
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/SKAN-310-BLU.jpg?v=1571438686
-  - [280X190CM](https://www.stylemyhome.com.au/products/madras-blue-flat-weave-rug?variant=1173343272984)
-    Availability: Available
-    Price: $379.00 AUD
-  - [320X230CM](https://www.stylemyhome.com.au/products/madras-blue-flat-weave-rug?variant=1173343305752)
-    Availability: Available
-    Price: $489.00 AUD
-  - [225X155CM](https://www.stylemyhome.com.au/products/madras-blue-flat-weave-rug?variant=1173343240216)
-    Availability: Available
-    Price: $249.00 AUD
 - [Madras Natural Flat Weave Rug](https://www.stylemyhome.com.au/products/madras-natural-flat-weave-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Handmade in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! Features: • 100% Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Double sided • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:16Z
+  Updated: 2026-12-03T13:35:31Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/SKAN-310-NAT.jpg?v=1571438686
   - [320X230CM](https://www.stylemyhome.com.au/products/madras-natural-flat-weave-rug?variant=1173358673944)
-    Availability: Available
+    Availability: Not Available
     Price: $489.00 AUD
   - [280X190CM](https://www.stylemyhome.com.au/products/madras-natural-flat-weave-rug?variant=1173358641176)
-    Availability: Available
+    Availability: Not Available
     Price: $379.00 AUD
   - [225X155CM](https://www.stylemyhome.com.au/products/madras-natural-flat-weave-rug?variant=1173358608408)
     Availability: Available
     Price: $249.00 AUD
 - [Hellena Braided Grey Felted Wool Rectangle Rug](https://www.stylemyhome.com.au/products/hellena-braided-grey-felted-wool-rectangle-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Handmade in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! Features: • Felted Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:07Z
+  Updated: 2026-12-04T22:06:03Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -985,10 +523,10 @@
     Availability: Available
     Price: $499.00 AUD
   - [320X230CM](https://www.stylemyhome.com.au/products/hellena-braided-grey-felted-wool-rectangle-rug?variant=1173382201368)
-    Availability: Available
+    Availability: Not Available
     Price: $990.00 AUD
 - [Hellena Braied Silver Felted Wool Rug](https://www.stylemyhome.com.au/products/hellena-braied-silver-felted-wool-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Handmade in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! Features: • Felted Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:07Z
+  Updated: 2026-11-30T23:25:51Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -1003,7 +541,7 @@
     Availability: Available
     Price: $990.00 AUD
 - [Hand Braied Silver Felted Wool Rug](https://www.stylemyhome.com.au/products/hand-braied-silver-felted-wool-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Handmade in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! Features: • Felted Wool • Scandinavian Design • Flat weave construction • Hand Made in India • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. ﻿ Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:09Z
+  Updated: 2026-11-30T23:25:53Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -1012,13 +550,13 @@
     Availability: Available
     Price: $429.00 AUD
   - [320X230CM](https://www.stylemyhome.com.au/products/hand-braied-silver-felted-wool-rug?variant=1173429583896)
-    Availability: Available
+    Availability: Not Available
     Price: $899.00 AUD
   - [280X190CM](https://www.stylemyhome.com.au/products/hand-braied-silver-felted-wool-rug?variant=1173429518360)
-    Availability: Available
+    Availability: Not Available
     Price: $589.00 AUD
 - [Hellena Braied Grey Wool Rug](https://www.stylemyhome.com.au/products/hellena-braied-grey-wool-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. The designer rug creates a first impression of lasting beauty inspired by the latest trends of scandinavian design. Not only are these stunning rugs beautifully constructed, they're designed to stay beautiful. Experience the exotic vibe of a nomadic lifestyle with these flat weave Kilims. Handmade in India, the Skandinavian Collection boasts a variety of modern designs in pastel tones and tribal patterns in earthy tones. Breathe new life into any space with these works of art! Features: • Felted Wool• Scandinavian Design• Flat weave construction• Hand Made in India• Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:07Z
+  Updated: 2026-11-30T23:25:58Z
   Vendor: Rug Culture
   Product Type: Wool
   Availability: Available
@@ -1033,28 +571,21 @@
     Availability: Available
     Price: $749.00 AUD
 - [Elisabeth Heritage Rug Navy](https://www.stylemyhome.com.au/products/elisabeth-heritage-rug-navy): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Calypso embodies creativity in predominantly blue faded and calming design, along with amazingly detailed peacock feathers that won’t fade over time thanks to heat set polypropylene power loomed construction. A welcome addition to the Rug Culture line up this year! Features: *Polypropylene Material *Charming whimsical design *Dense 9mm Pile Height *Non Shedding Pile *Made in Egypt Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-25T13:35:25Z
+  Updated: 2026-11-30T23:25:53Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/CAL-6105-NAV.jpg?v=1571438690
   Price: $199.95 AUD
-- [Elisabeth Heritage Rectangle Rug Bone](https://www.stylemyhome.com.au/products/elisabeth-heritage-rug-bone): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Calypso embodies creativity in predominantly blue faded and calming design, along with amazingly detailed peacock feathers that won’t fade over time thanks to heat set polypropylene power loomed construction. A welcome addition to the Rug Culture line up this year! Features: *Polypropylene Material *Charming whimsical design *Dense 9mm Pile Height *Non Shedding Pile *Made in Egypt Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: Rug Culture
-  Product Type: Polypropylene
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/CAL-6105-BON.jpg?v=1571438690
-  Price: $199.95 AUD
 - [Gloria Stunning Rectangle Rug Bone](https://www.stylemyhome.com.au/products/gloria-stunning-rug-bone): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Calypso embodies creativity in predominantly blue faded and calming design, along with amazingly detailed peacock feathers that won’t fade over time thanks to heat set polypropylene power loomed construction. A welcome addition to the Rug Culture line up this year! Features: *Material: Polypropylene*Pile Height: 9MM*Style: Transitional*Construction: Power Loomed*Made in Egypt Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-21T18:59:26Z
+  Updated: 2026-11-30T23:25:53Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/CAL-6104-BON.jpg?v=1571438690
   Price: $289.00 AUD
 - [Mist White Transitional Rectangle Rug](https://www.stylemyhome.com.au/products/mist-white-transitional-rug): Transform your home with a timeless rug. A fade-inspired, power loomed, and rich in style. A must-have for modern Australian homes.
-  Updated: 2026-11-27T13:35:57Z
+  Updated: 2026-12-04T13:36:24Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1063,7 +594,7 @@
     Availability: Available
     Price: $219.00 AUD
   - [290CMx200 / White](https://www.stylemyhome.com.au/products/mist-white-transitional-rug?variant=49262937833624)
-    Availability: Available
+    Availability: Not Available
     Price: $319.00 AUD
   - [330CMx240CM / White](https://www.stylemyhome.com.au/products/mist-white-transitional-rug?variant=1176100700184)
     Availability: Available
@@ -1075,7 +606,7 @@
     Availability: Available
     Price: $229.00 AUD
 - [Estella Charcoal Transitional Rug](https://www.stylemyhome.com.au/products/estella-charcoal-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:51Z
+  Updated: 2026-12-04T13:38:28Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1087,7 +618,7 @@
     Availability: Available
     Price: $249.00 AUD
   - [240x240cm](https://www.stylemyhome.com.au/products/estella-charcoal-transitional-rug?variant=47436901646488)
-    Availability: Available
+    Availability: Not Available
     Price: $379.00 AUD
   - [230x160cm](https://www.stylemyhome.com.au/products/estella-charcoal-transitional-rug?variant=47436901679256)
     Availability: Available
@@ -1108,46 +639,46 @@
     Availability: Available
     Price: $199.95 AUD
   - [500x80cm](https://www.stylemyhome.com.au/products/estella-charcoal-transitional-rug?variant=1176137531416)
-    Availability: Available
+    Availability: Not Available
     Price: $229.00 AUD
 - [Pidgeon Grey Transitional Rug](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 l 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:08Z
+  Updated: 2026-11-30T23:25:53Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-252-GREY.jpg?v=1571438694
   - [150x150cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165154840)
-    Availability: Available
+    Availability: Not Available
     Price: $139.00 AUD
   - [200x200cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165220376)
-    Availability: Available
+    Availability: Not Available
     Price: $249.00 AUD
   - [240x240cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165285912)
-    Availability: Available
+    Availability: Not Available
     Price: $379.00 AUD
   - [230x160cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165384216)
-    Availability: Available
+    Availability: Not Available
     Price: $219.00 AUD
   - [290x200cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165449752)
-    Availability: Available
+    Availability: Not Available
     Price: $319.00 AUD
   - [330x240cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165515288)
-    Availability: Available
+    Availability: Not Available
     Price: $429.00 AUD
   - [400x300cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165580824)
-    Availability: Available
+    Availability: Not Available
     Price: $749.00 AUD
   - [300x80cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165679128)
-    Availability: Available
+    Availability: Not Available
     Price: $149.00 AUD
   - [400x80cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165711896)
     Availability: Available
     Price: $199.00 AUD
   - [500x80cm](https://www.stylemyhome.com.au/products/pidgeon-grey-transitional-rug?variant=1176165744664)
-    Availability: Available
+    Availability: Not Available
     Price: $229.00 AUD
 - [Oasis Navy Transitional Rug](https://www.stylemyhome.com.au/products/oasis-navy-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not square. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:54Z
+  Updated: 2026-12-04T13:37:20Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1156,13 +687,13 @@
     Availability: Available
     Price: $139.00 AUD
   - [200CMx200CM / Navy](https://www.stylemyhome.com.au/products/oasis-navy-transitional-rug?variant=1176192352280)
-    Availability: Available
+    Availability: Not Available
     Price: $249.00 AUD
   - [240CMx240CM / Navy](https://www.stylemyhome.com.au/products/oasis-navy-transitional-rug?variant=1176192385048)
     Availability: Available
     Price: $379.00 AUD
   - [230CMx160CM / Navy](https://www.stylemyhome.com.au/products/oasis-navy-transitional-rug?variant=1176192417816)
-    Availability: Available
+    Availability: Not Available
     Price: $219.00 AUD
   - [290CMx200CM / Navy](https://www.stylemyhome.com.au/products/oasis-navy-transitional-rug?variant=1176192450584)
     Availability: Available
@@ -1180,10 +711,10 @@
     Availability: Available
     Price: $199.00 AUD
   - [500CMx80CM / Navy](https://www.stylemyhome.com.au/products/oasis-navy-transitional-rug?variant=1176192647192)
-    Availability: Available
+    Availability: Not Available
     Price: $229.00 AUD
 - [Shine Silver Transitional Rectangle Rug](https://www.stylemyhome.com.au/products/shine-silver-transitional-rug): Shine Silver rug features Turkish craftsmanship, ornate faded design & durable polypropylene. An elegant, cultural centerpiece for any space.
-  Updated: 2026-11-26T13:34:40Z
+  Updated: 2026-12-03T13:35:40Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1201,7 +732,7 @@
     Availability: Available
     Price: $749.00 AUD
 - [Muse Blue Transitional Rug](https://www.stylemyhome.com.au/products/muse-blue-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 l 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:21Z
+  Updated: 2026-12-04T13:36:24Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1237,7 +768,7 @@
     Availability: Available
     Price: $219.00 AUD
 - [Scape Charcoal Transitional Rug](https://www.stylemyhome.com.au/products/scape-charcoal-transitional-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile• Style: Transitional • Weave: Power-Loomed• Material: Polypropylene • Easy to clean• Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. 150CM x 150CM, 200CM x 200CM & 240CM x 240CM are round rugs. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:48:05Z
+  Updated: 2026-12-04T13:36:22Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1273,7 +804,7 @@
     Availability: Available
     Price: $229.00 AUD
 - [Contrast Navy Transitional Rectangle Rug](https://www.stylemyhome.com.au/products/contrast-navy-transitional-rug): Elegant fade-style rug blending modern & classic design. Durable, power loomed, 10mm pile. It is available in round, runner & rectangle shapes.
-  Updated: 2026-11-27T13:35:46Z
+  Updated: 2026-12-02T13:34:57Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1291,7 +822,7 @@
     Availability: Available
     Price: $749.00 AUD
 - [Glacier White Blue Transitional Rectangle Rug](https://www.stylemyhome.com.au/products/glacier-white-blue-transitional-rug): Glacier White Blue rug from Evoke blends luxe feel & modern design. Ornate center, soft blue tones. A perfect for stylish, serene interiors.
-  Updated: 2026-11-24T10:25:04Z
+  Updated: 2026-12-03T13:35:21Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1303,13 +834,13 @@
     Availability: Available
     Price: $429.00 AUD
 - [Horizon White Navy Transitional Rectangle  Rug](https://www.stylemyhome.com.au/products/horizon-white-navy-transitional-rug): Elegant fade-style rug blending modern & classic design. Durable, power loomed, 10mm pile. It is available in round, runner & rectangle shapes.
-  Updated: 2026-11-27T13:36:00Z
+  Updated: 2026-12-02T13:36:00Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-253-WNAV.jpg?v=1571438694
   - [230CMx160CM / Navy](https://www.stylemyhome.com.au/products/horizon-white-navy-transitional-rug?variant=1176313167896)
-    Availability: Available
+    Availability: Not Available
     Price: $219.00 AUD
   - [290CMx200CM / Navy](https://www.stylemyhome.com.au/products/horizon-white-navy-transitional-rug?variant=1176313200664)
     Availability: Available
@@ -1321,7 +852,7 @@
     Availability: Available
     Price: $749.00 AUD
 - [Frost Blue Transitional Rectangle Rug](https://www.stylemyhome.com.au/products/frost-blue-transitional-rug): Transform your home with a timeless rug. A fade-inspired, power loomed, and rich in style. A must-have for modern Australian homes.
-  Updated: 2026-11-26T13:34:46Z
+  Updated: 2026-12-04T13:35:52Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1336,10 +867,10 @@
     Availability: Available
     Price: $429.00 AUD
   - [400CMx300CM / Blue](https://www.stylemyhome.com.au/products/frost-blue-transitional-rug?variant=1176377983000)
-    Availability: Available
+    Availability: Not Available
     Price: $749.00 AUD
 - [Homage Grey Transitional Rug](https://www.stylemyhome.com.au/products/homage-grey-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-29T00:14:25Z
+  Updated: 2026-12-03T13:35:47Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1363,7 +894,7 @@
     Availability: Available
     Price: $219.00 AUD
 - [Remy Silver Transitional Rug](https://www.stylemyhome.com.au/products/remy-silver-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-23T16:16:28Z
+  Updated: 2026-11-30T23:25:57Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1375,68 +906,14 @@
     Availability: Available
     Price: $149.00 AUD
 - [Sydney  - Artist Navy Transitional Round Rug](https://www.stylemyhome.com.au/products/artist-navy-transitional-rug): Sydney excess stock - Please note, this rug is discontinued. Only 1 X 240x240CM Available IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile• Style: Transitional • Weave: Power-Loomed• Material: Polypropylene • Easy to clean• Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'. EVO-258-NAVY-300X80
-  Updated: 2026-11-18T05:56:05Z
+  Updated: 2026-11-30T23:25:51Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/files/EVO-258-NAVY-RU_8.jpg?v=1758663116
   Price: $279.00 AUD
-- [Whisper White Transitional Rectangle Rug](https://www.stylemyhome.com.au/products/whisper-white-transitional-rug): Embrace transitional style with this fade-inspired rug. A modern meets classic in a durable, Turkish-made design with versatile shapes and rich texture.
-  Updated: 2026-11-25T11:10:51Z
-  Vendor: Rug Culture
-  Product Type: Polypropylene
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-258-WHI.jpg?v=1758598349
-  - [230CMx160CM / Blue](https://www.stylemyhome.com.au/products/whisper-white-transitional-rug?variant=1176480481304)
-    Availability: Available
-    Price: $229.00 AUD
-  - [290CMx200CM / Blue](https://www.stylemyhome.com.au/products/whisper-white-transitional-rug?variant=1176480514072)
-    Availability: Available
-    Price: $349.00 AUD
-  - [330CMx240CM / Blue](https://www.stylemyhome.com.au/products/whisper-white-transitional-rug?variant=1176480546840)
-    Availability: Available
-    Price: $449.00 AUD
-  - [400CMx300CM / Blue](https://www.stylemyhome.com.au/products/whisper-white-transitional-rug?variant=1176480579608)
-    Availability: Available
-    Price: $799.00 AUD
-- [Simplicity Black Transitional Rug](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:06Z
-  Vendor: Rug Culture
-  Product Type: Polypropylene
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-260-BLA.jpg?v=1571438695
-  - [150x150cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527470616)
-    Availability: Available
-    Price: $139.95 AUD
-  - [200x200cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527503384)
-    Availability: Available
-    Price: $199.00 AUD
-  - [240x240cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527536152)
-    Availability: Available
-    Price: $379.00 AUD
-  - [230x160cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527568920)
-    Availability: Available
-    Price: $199.00 AUD
-  - [290x200cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527601688)
-    Availability: Available
-    Price: $299.00 AUD
-  - [330x240cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527634456)
-    Availability: Available
-    Price: $399.00 AUD
-  - [400x300cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527667224)
-    Availability: Available
-    Price: $799.00 AUD
-  - [300x80cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527732760)
-    Availability: Available
-    Price: $129.00 AUD
-  - [400x80cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527765528)
-    Availability: Available
-    Price: $199.95 AUD
-  - [500x80cm](https://www.stylemyhome.com.au/products/simplicity-black-transitional-rug?variant=1176527798296)
-    Availability: Available
-    Price: $229.00 AUD
 - [Slate White Transitional Rug](https://www.stylemyhome.com.au/products/slate-white-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not square. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-23T16:18:22Z
+  Updated: 2026-11-30T23:25:52Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1447,119 +924,8 @@
   - [400CMx80CM / White](https://www.stylemyhome.com.au/products/slate-white-transitional-rug?variant=1176540119064)
     Availability: Available
     Price: $199.95 AUD
-- [Stone Grey Transitional Rug](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:08Z
-  Vendor: Rug Culture
-  Product Type: Polypropylene
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-GREY.jpg?v=1571438695
-  - [150x150cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558338072)
-    Availability: Available
-    Price: $139.95 AUD
-  - [200x200cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558370840)
-    Availability: Available
-    Price: $249.00 AUD
-  - [240x240cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558403608)
-    Availability: Available
-    Price: $379.00 AUD
-  - [230x160cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558436376)
-    Availability: Available
-    Price: $229.00 AUD
-  - [290x200cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558469144)
-    Availability: Available
-    Price: $349.00 AUD
-  - [330x240cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558501912)
-    Availability: Available
-    Price: $399.00 AUD
-  - [400x300cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558534680)
-    Availability: Available
-    Price: $799.00 AUD
-  - [300x80cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558567448)
-    Availability: Available
-    Price: $149.95 AUD
-  - [400x80cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558600216)
-    Availability: Available
-    Price: $199.95 AUD
-  - [500x80cm](https://www.stylemyhome.com.au/products/stone-grey-transitional-rug?variant=1176558632984)
-    Availability: Available
-    Price: $229.00 AUD
-- [Release Blue Transitional Rug](https://www.stylemyhome.com.au/products/release-blue-transitional-rug): DISCONTINUED, Limited sizes available. PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not square. PLEASE NOTE: This rug is a ROYAL BLUE hue. To view the true colour match, please refer to the final pictures on our website listing. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for its ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-18T05:56:14Z
-  Vendor: Rug Culture
-  Product Type: Polypropylene
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-NAVY.jpg?v=1571438695
-  - [150CMx150CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575639576)
-    Availability: Available
-    Price: $139.00 AUD
-  - [200CMx200CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575672344)
-    Availability: Available
-    Price: $249.00 AUD
-  - [240CMx240CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575705112)
-    Availability: Available
-    Price: $379.00 AUD
-  - [230CMx160CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575737880)
-    Availability: Available
-    Price: $219.00 AUD
-  - [290CMx200CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575770648)
-    Availability: Available
-    Price: $319.00 AUD
-  - [330CMx240CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575803416)
-    Availability: Available
-    Price: $429.00 AUD
-  - [400CMx300CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575836184)
-    Availability: Available
-    Price: $749.00 AUD
-  - [300CMx80CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575868952)
-    Availability: Available
-    Price: $149.00 AUD
-  - [400CMx80CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575901720)
-    Availability: Available
-    Price: $199.00 AUD
-  - [500CMx80CM / Navy](https://www.stylemyhome.com.au/products/release-blue-transitional-rug?variant=1176575934488)
-    Availability: Available
-    Price: $229.00 AUD
-- [Silver Flower Transitional Rug](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not square. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-28T23:43:18Z
-  Vendor: Rug Culture
-  Product Type: Polypropylene
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-SIL.jpg?v=1571438695
-  - [150CMx150CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590123032)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-SIL-RO.jpg?v=1571438695
-    Price: $139.00 AUD
-  - [200CMx200CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590155800)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-SIL-RO.jpg?v=1571438695
-    Price: $249.00 AUD
-  - [240CMx240CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590188568)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-SIL-RO.jpg?v=1571438695
-    Price: $379.00 AUD
-  - [230CMx160CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590221336)
-    Availability: Available
-    Price: $219.00 AUD
-  - [290CMx200CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590254104)
-    Availability: Available
-    Price: $319.00 AUD
-  - [330CMx240CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590286872)
-    Availability: Available
-    Price: $429.00 AUD
-  - [400CMx300CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590319640)
-    Availability: Available
-    Price: $749.00 AUD
-  - [300CMx80CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590352408)
-    Availability: Available
-    Price: $149.00 AUD
-  - [400CMx80CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590385176)
-    Availability: Available
-    Price: $199.00 AUD
-  - [500CMx80CM / Silver](https://www.stylemyhome.com.au/products/silver-flower-transitional-rug?variant=1176590417944)
-    Availability: Available
-    Price: $229.00 AUD
 - [Winter White Transitional Rectangle  Rug](https://www.stylemyhome.com.au/products/winter-white-transitional-rug): Transform your home with a timeless rug. A fade-inspired, power loomed, and rich in style. A must-have for modern Australian homes.
-  Updated: 2026-11-29T00:14:25Z
+  Updated: 2026-12-03T13:36:00Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1569,7 +935,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-WHI.jpg?v=1571438695
     Price: $229.00 AUD
   - [290CMx200CM / Grey](https://www.stylemyhome.com.au/products/winter-white-transitional-rug?variant=1176605818904)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-WHI.jpg?v=1571438695
     Price: $349.00 AUD
   - [330CMx240CM / Grey](https://www.stylemyhome.com.au/products/winter-white-transitional-rug?variant=1176605884440)
@@ -1577,29 +943,11 @@
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-WHI.jpg?v=1571438695
     Price: $449.00 AUD
   - [400CMx300CM / Grey](https://www.stylemyhome.com.au/products/winter-white-transitional-rug?variant=1176605949976)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-261-WHI.jpg?v=1571438695
     Price: $799.00 AUD
-- [Duality Silver Transitional Rectangle Rug](https://www.stylemyhome.com.au/products/duality-silver-transitional-rug): Elegant fade-style rug blending modern & classic design. Durable, power loomed, 10mm pile. It is available in round, runner & rectangle shapes.Elevate your home with this luxury modern rug in grey, blue, white & silver. A versatile style that complements any interior from Hamptons to Coastal Style.
-  Updated: 2026-11-25T11:21:14Z
-  Vendor: Rug Culture
-  Product Type: Polypropylene
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-263-SIL.jpg?v=1758662559
-  - [230CMx160CM / Blue](https://www.stylemyhome.com.au/products/duality-silver-transitional-rug?variant=1176638324760)
-    Availability: Available
-    Price: $219.00 AUD
-  - [290CMx200CM / Blue](https://www.stylemyhome.com.au/products/duality-silver-transitional-rug?variant=1176638357528)
-    Availability: Available
-    Price: $319.00 AUD
-  - [330CMx240CM / Blue](https://www.stylemyhome.com.au/products/duality-silver-transitional-rug?variant=1176638390296)
-    Availability: Available
-    Price: $429.00 AUD
-  - [400CMx300CM / Blue](https://www.stylemyhome.com.au/products/duality-silver-transitional-rug?variant=1176638423064)
-    Availability: Available
-    Price: $749.00 AUD
 - [Diamond Grey Transitional Rug](https://www.stylemyhome.com.au/products/diamond-grey-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:17Z
+  Updated: 2026-12-04T13:36:29Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
@@ -1608,7 +956,7 @@
     Availability: Available
     Price: $139.95 AUD
   - [400X300CM](https://www.stylemyhome.com.au/products/diamond-grey-transitional-rug?variant=1176703369240)
-    Availability: Available
+    Availability: Not Available
     Price: $799.00 AUD
   - [330X240CM](https://www.stylemyhome.com.au/products/diamond-grey-transitional-rug?variant=1176703336472)
     Availability: Available
@@ -1629,20 +977,20 @@
     Availability: Available
     Price: $229.00 AUD
   - [290X200CM](https://www.stylemyhome.com.au/products/diamond-grey-transitional-rug?variant=1176703303704)
-    Availability: Available
+    Availability: Not Available
     Price: $349.00 AUD
   - [500X80CM](https://www.stylemyhome.com.au/products/diamond-grey-transitional-rug?variant=1176703467544)
     Availability: Available
     Price: $229.00 AUD
 - [Poppy Multi Transitional Rug](https://www.stylemyhome.com.au/products/poppy-multi-transitional-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-25T13:35:49Z
+  Updated: 2026-11-30T23:26:07Z
   Vendor: Rug Culture
   Product Type: Polypropylene
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/8401/products/EVO-266-MULT.jpg?v=1571438695
   Price: $799.00 AUD
 - [Black Cotton Rayon Rug](https://www.stylemyhome.com.au/products/black-cotton-rayon-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Comprised of 65% Rayon and 35% Cotton, luxury radiates from this collection and is quite simply the perfect solution for customers wanting softness and style in their space. Cotton fibre gives a soft, light feel underfoot and is a natural choice. Rayon is created from regenerated plant material that has the quality of pure silk and is anti-static. This material blend is comfortable and cool - a great choice for comfort in warm weather. A 9mm cut loop pile completes this rug and adds the benefit of texture to balance the exquisite softness of this collection. Features: • 65% Rayon and 35% Cotton • 9mm Pile Height • Stunning Modern Design • Hand Loomed • Made in India • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-27T13:35:49Z
+  Updated: 2026-12-06T09:59:59Z
   Vendor: Rug Culture
   Product Type: Cotton Rayon
   Availability: Available
@@ -1657,10 +1005,10 @@
     Availability: Available
     Price: $549.00 AUD
   - [400CMx300CM / Black](https://www.stylemyhome.com.au/products/black-cotton-rayon-rug?variant=42464046317720)
-    Availability: Available
+    Availability: Not Available
     Price: $970.00 AUD
 - [Indigo Cotton Rayon Rectangle Rug](https://www.stylemyhome.com.au/products/indigo-cotton-rayon-rectangle-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Comprised of 65% Rayon and 35% Cotton, luxury radiates from this collection and is quite simply the perfect solution for customers wanting softness and style in their space. Cotton fibre gives a soft, light feel underfoot and is a natural choice. Rayon is created from regenerated plant material that has the quality of pure silk and is anti-static. This material blend is comfortable and cool - a great choice for comfort in warm weather. A 9mm cut loop pile completes this rug and adds the benefit of texture to balance the exquisite softness of this collection. Features: • 65% Rayon and 35% Cotton • 9mm Pile Height • Stunning Modern Design • Hand Loomed • Made in India • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
-  Updated: 2026-11-26T13:34:37Z
+  Updated: 2026-12-04T13:35:15Z
   Vendor: Rug Culture
   Product Type: Cotton Rayon
   Availability: Available
@@ -1672,241 +1020,869 @@
     Availability: Available
     Price: $399.00 AUD
   - [320CMx230CM / Blue](https://www.stylemyhome.com.au/products/indigo-cotton-rayon-rectangle-rug?variant=47436900991128)
-    Availability: Available
+    Availability: Not Available
     Price: $519.00 AUD
   - [400CMx300CM / Blue](https://www.stylemyhome.com.au/products/indigo-cotton-rayon-rectangle-rug?variant=42464046940312)
     Availability: Available
     Price: $919.00 AUD
-[List Continued](https://www.stylemyhome.com.au/a/llms-agent/llms.txt?shop=stylemyhome.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMTgzMzgyODk2ODgsImxhc3RfdmFsdWUiOiIxMTgzMzgyODk2ODgifQ%3D%3D)
+- [Whisper Diamond Grey Rug](https://www.stylemyhome.com.au/products/whisper-diamond-grey-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Powerloomed for precision and durability, this rug is also tip sheared by hand to give a distressed finish that recreates the look of an authentic, vintage Persian rug that has been stonewashed and overdyed for a modern look - at a fraction of the cost! The distressed cotton fibre gives a light feel underfoot and is a natural addition. A low 6MM pile fits easily under doors and reduces any trip hazard - use a rug pad underneath for extra comfort and safety. This rug is also durable and easy care - a perfect choice for easy style in busy homes. Features: • 50% Polypropylene, 50% Cotton • Made in Turkey • 6mm Pile Height • Gorgeous Designs • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:05Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ETN-910-GRY.jpg?v=1646799327
+  - [230CMx160CM / Pink](https://www.stylemyhome.com.au/products/whisper-diamond-grey-rug?variant=1177216319512)
+    Availability: Not Available
+    Price: $229.00 AUD
+  - [290CMx200CM / Pink](https://www.stylemyhome.com.au/products/whisper-diamond-grey-rug?variant=1177216385048)
+    Availability: Not Available
+    Price: $349.00 AUD
+  - [300CMx80CM / Pink](https://www.stylemyhome.com.au/products/whisper-diamond-grey-rug?variant=1177216450584)
+    Availability: Not Available
+    Price: $149.95 AUD
+  - [330CMx240CM / Pink](https://www.stylemyhome.com.au/products/whisper-diamond-grey-rug?variant=1177216516120)
+    Availability: Not Available
+    Price: $449.00 AUD
+  - [400CMx300CM / Pink](https://www.stylemyhome.com.au/products/whisper-diamond-grey-rug?variant=1177216581656)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [400CMx80CM / Pink](https://www.stylemyhome.com.au/products/whisper-diamond-grey-rug?variant=1177216679960)
+    Availability: Available
+    Price: $199.95 AUD
+- [Whisper Washed Bone Rug](https://www.stylemyhome.com.au/products/whisper-washed-bone-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Powerloomed for precision and durability, this rug is also tip sheared by hand to give a distressed finish that recreates the look of an authentic, vintage Persian rug that has been stonewashed and overdyed for a modern look - at a fraction of the cost! The distressed cotton fibre gives a light feel underfoot and is a natural addition. A low 6MM pile fits easily under doors and reduces any trip hazard - use a rug pad underneath for extra comfort and safety. This rug is also durable and easy care - a perfect choice for easy style in busy homes. Features: • 50% Polypropylene, 50% Cotton • Made in Turkey • 6mm Pile Height • Gorgeous Designs • Easy to vacuum Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:14Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ETN-911-BON.jpg?v=1646799309
+  - [230X160cm](https://www.stylemyhome.com.au/products/whisper-washed-bone-rug?variant=47436900466840)
+    Availability: Available
+    Price: $229.00 AUD
+  - [290X200cm](https://www.stylemyhome.com.au/products/whisper-washed-bone-rug?variant=47436900499608)
+    Availability: Not Available
+    Price: $349.00 AUD
+  - [300X80cm](https://www.stylemyhome.com.au/products/whisper-washed-bone-rug?variant=47436900532376)
+    Availability: Not Available
+    Price: $149.95 AUD
+  - [330X240cm](https://www.stylemyhome.com.au/products/whisper-washed-bone-rug?variant=47436900565144)
+    Availability: Not Available
+    Price: $449.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/whisper-washed-bone-rug?variant=47436900597912)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [400X80cm](https://www.stylemyhome.com.au/products/whisper-washed-bone-rug?variant=1177229852696)
+    Availability: Not Available
+    Price: $199.95 AUD
+- [Limerick Stunning Designer Rectangle Rug Silver Blue](https://www.stylemyhome.com.au/products/limerick-stunning-designer-rug-silver-blue): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. An elegant portrayal of delicate patterns with a hint of classical charm. The all-new transitional designs showcase a soft abrash effect, silky smooth touch and on-trend colours unique to the Unitex range. Styled by our top performing brand ‘Rug Culture’, this collection is set to be one of our top sellers this coming year. FEATURES: * Heat Set Polypropylene * Charming whimsical design * Machine Made * Modern * Made in Egypt * 10mm pile height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:07Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ANA-251-SILVER.jpg?v=1758159693
+  - [400X300CM](https://www.stylemyhome.com.au/products/limerick-stunning-designer-rug-silver-blue?variant=1177265078296)
+    Availability: Available
+    Price: $1,590.00 AUD
+  - [230X160CM](https://www.stylemyhome.com.au/products/limerick-stunning-designer-rug-silver-blue?variant=1177264979992)
+    Availability: Available
+    Price: $489.00 AUD
+  - [330X240CM](https://www.stylemyhome.com.au/products/limerick-stunning-designer-rug-silver-blue?variant=1177265045528)
+    Availability: Available
+    Price: $1,090.00 AUD
+  - [290X200CM](https://www.stylemyhome.com.au/products/limerick-stunning-designer-rug-silver-blue?variant=1177265012760)
+    Availability: Available
+    Price: $799.00 AUD
+- [Sanremo Stunning Designer Rectangle Rug Ivory Blue](https://www.stylemyhome.com.au/products/sanremo-stunning-designer-rectangle-rug-ivory-blue): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. An elegant portrayal of delicate patterns with a hint of classical charm. The all-new transitional designs showcase a soft abrash effect, silky smooth touch and on-trend colours unique to the Unitex range. Styled by our top performing brand ‘Rug Culture’, this collection is set to be one of our top sellers this coming year. FEATURES: * Heat Set Polypropylene * Charming whimsical design * Machine Made * Modern * Made in Egypt * 10mm pile height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-04T22:06:00Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ANA-255-SAND.jpg?v=1646798314
+  - [230CMx160CM / Natural](https://www.stylemyhome.com.au/products/sanremo-stunning-designer-rectangle-rug-ivory-blue?variant=47436900434072)
+    Availability: Available
+    Price: $489.00 AUD
+  - [290CMx200CM / Natural](https://www.stylemyhome.com.au/products/sanremo-stunning-designer-rectangle-rug-ivory-blue?variant=45765353603224)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [330CMx240CM / Natural](https://www.stylemyhome.com.au/products/sanremo-stunning-designer-rectangle-rug-ivory-blue?variant=45765353635992)
+    Availability: Available
+    Price: $1,090.00 AUD
+  - [400CMx300CM / Natural](https://www.stylemyhome.com.au/products/sanremo-stunning-designer-rectangle-rug-ivory-blue?variant=45765353668760)
+    Availability: Not Available
+    Price: $1,590.00 AUD
+- [Wind Stunning Designer Rectangle Rug Blue](https://www.stylemyhome.com.au/products/wind-stunning-designer-rectangle-rug-blue): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. An elegant portrayal of delicate patterns with a hint of classical charm. The all-new transitional designs showcase a soft abrash effect, silky smooth touch and on-trend colours unique to the Unitex range. Styled by our top performing brand ‘Rug Culture’, this collection is set to be one of our top sellers this coming year. FEATURES: * Heat Set Polypropylene * Charming whimsical design * Machine Made * Modern * Made in Egypt * 10mm pile height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-03T13:35:08Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/ScreenShot2021-01-06at2.44.24pm.png?v=1609904739
+  - [230CMx160CM / Blue](https://www.stylemyhome.com.au/products/wind-stunning-designer-rectangle-rug-blue?variant=1177295388696)
+    Availability: Available
+    Price: $489.00 AUD
+  - [290CMx200CM / Blue](https://www.stylemyhome.com.au/products/wind-stunning-designer-rectangle-rug-blue?variant=1177295421464)
+    Availability: Available
+    Price: $799.00 AUD
+  - [330CMx240CM / Blue](https://www.stylemyhome.com.au/products/wind-stunning-designer-rectangle-rug-blue?variant=1177295454232)
+    Availability: Available
+    Price: $1,090.00 AUD
+  - [400CMx300CM / Blue](https://www.stylemyhome.com.au/products/wind-stunning-designer-rectangle-rug-blue?variant=1177295552536)
+    Availability: Available
+    Price: $1,590.00 AUD
+- [Mayfair Squares Bone Rug](https://www.stylemyhome.com.au/products/mayfair-squares-bone-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Mayfair brings with it the promise of captivating traditional design on a generous soft 11mm pile - featuring a range of sophisticated colours and patterning that bring charm to any space. Available in a huge amount of sizings including even runners, this range deserves both a close look and a loving home in which it can radiate its brilliant traditional style. Features: • Dense 11mm pile • Colours won’t run or fade • Classic traditional design • Easy to clean • Made in Egypt • Power Loomed Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-04T13:35:04Z
+  Vendor: Rug Culture
+  Product Type: Traditional
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/OXF-431-BON.jpg?v=1571438700
+  - [230X160cm](https://www.stylemyhome.com.au/products/mayfair-squares-bone-rug?variant=1177595412504)
+    Availability: Not Available
+    Price: $229.00 AUD
+  - [290X200cm](https://www.stylemyhome.com.au/products/mayfair-squares-bone-rug?variant=1177595445272)
+    Availability: Not Available
+    Price: $379.00 AUD
+  - [300X80cm](https://www.stylemyhome.com.au/products/mayfair-squares-bone-rug?variant=1177595478040)
+    Availability: Not Available
+    Price: $149.95 AUD
+  - [330X240cm](https://www.stylemyhome.com.au/products/mayfair-squares-bone-rug?variant=1177595510808)
+    Availability: Not Available
+    Price: $449.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/mayfair-squares-bone-rug?variant=1177595543576)
+    Availability: Available
+    Price: $799.00 AUD
+  - [400X80cm](https://www.stylemyhome.com.au/products/mayfair-squares-bone-rug?variant=1177595576344)
+    Availability: Not Available
+    Price: $199.95 AUD
+- [Mayfair Illusion Blue Rug](https://www.stylemyhome.com.au/products/mayfair-illusion-blue-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Mayfair brings with it the promise of captivating traditional design on a generous soft 11mm pile - featuring a range of sophisticated colours and patterning that bring charm to any space. Available in a huge amount of sizings including even runners, this range deserves both a close look and a loving home in which it can radiate its brilliant traditional style. Features: • Dense 11mm pile • Colours won’t run or fade • Classic traditional design • Easy to clean • Made in Egypt • Power Loomed Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:16Z
+  Vendor: Rug Culture
+  Product Type: Traditional
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/OXF-432-BLU.jpg?v=1571438700
+  - [230X160cm](https://www.stylemyhome.com.au/products/mayfair-illusion-blue-rug?variant=1177614909464)
+    Availability: Available
+    Price: $229.00 AUD
+  - [290X200cm](https://www.stylemyhome.com.au/products/mayfair-illusion-blue-rug?variant=1177614942232)
+    Availability: Available
+    Price: $379.00 AUD
+  - [300X80cm](https://www.stylemyhome.com.au/products/mayfair-illusion-blue-rug?variant=1177614975000)
+    Availability: Not Available
+    Price: $149.95 AUD
+  - [330X240cm](https://www.stylemyhome.com.au/products/mayfair-illusion-blue-rug?variant=1177615007768)
+    Availability: Not Available
+    Price: $449.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/mayfair-illusion-blue-rug?variant=1177615040536)
+    Availability: Available
+    Price: $799.00 AUD
+  - [400X80cm](https://www.stylemyhome.com.au/products/mayfair-illusion-blue-rug?variant=1177615073304)
+    Availability: Not Available
+    Price: $199.95 AUD
+- [Mayfair Tribe Bone Rug](https://www.stylemyhome.com.au/products/mayfair-tribe-bone-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Mayfair brings with it the promise of captivating traditional design on a generous soft 11mm pile - featuring a range of sophisticated colours and patterning that bring charm to any space. Available in a huge amount of sizings including even runners, this range deserves both a close look and a loving home in which it can radiate its brilliant traditional style. Features: • Dense 11mm pile • Colours won’t run or fade • Classic traditional design • Easy to clean • Made in Egypt • Power Loomed Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:19Z
+  Vendor: Rug Culture
+  Product Type: Traditional
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/OXF-433-BON.jpg?v=1571438700
+  - [230X160cm](https://www.stylemyhome.com.au/products/mayfair-tribe-bone-rug?variant=47436900106392)
+    Availability: Available
+    Price: $229.00 AUD
+  - [290X200cm](https://www.stylemyhome.com.au/products/mayfair-tribe-bone-rug?variant=47436900139160)
+    Availability: Not Available
+    Price: $379.00 AUD
+  - [300X80cm](https://www.stylemyhome.com.au/products/mayfair-tribe-bone-rug?variant=1177620021272)
+    Availability: Not Available
+    Price: $149.95 AUD
+  - [330X240cm](https://www.stylemyhome.com.au/products/mayfair-tribe-bone-rug?variant=1177620054040)
+    Availability: Not Available
+    Price: $449.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/mayfair-tribe-bone-rug?variant=1177620086808)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [400X80cm](https://www.stylemyhome.com.au/products/mayfair-tribe-bone-rug?variant=1177620119576)
+    Availability: Not Available
+    Price: $199.95 AUD
+- [Mayfair Edge Denim Rug](https://www.stylemyhome.com.au/products/mayfair-edge-denim-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. Mayfair brings with it the promise of captivating traditional design on a generous soft 11mm pile - featuring a range of sophisticated colours and patterning that bring charm to any space. Available in a huge amount of sizings including even runners, this range deserves both a close look and a loving home in which it can radiate its brilliant traditional style. Features: • Dense 11mm pile • Colours won’t run or fade • Classic traditional design • Easy to clean • Made in Egypt • Power Loomed Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:18Z
+  Vendor: Rug Culture
+  Product Type: Traditional
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/OXF-435-DEN.jpg?v=1571438700
+  - [230X160cm](https://www.stylemyhome.com.au/products/mayfair-edge-denim-rug?variant=1177638010904)
+    Availability: Available
+    Price: $229.00 AUD
+  - [290X200cm](https://www.stylemyhome.com.au/products/mayfair-edge-denim-rug?variant=1177638043672)
+    Availability: Available
+    Price: $379.00 AUD
+  - [300X80cm](https://www.stylemyhome.com.au/products/mayfair-edge-denim-rug?variant=1177638076440)
+    Availability: Not Available
+    Price: $149.95 AUD
+  - [330X240cm](https://www.stylemyhome.com.au/products/mayfair-edge-denim-rug?variant=1177638109208)
+    Availability: Available
+    Price: $449.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/mayfair-edge-denim-rug?variant=1177638141976)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [400X80cm](https://www.stylemyhome.com.au/products/mayfair-edge-denim-rug?variant=1177638207512)
+    Availability: Not Available
+    Price: $199.95 AUD
+- [Winter Wish White Modern Rug](https://www.stylemyhome.com.au/products/winter-wish-white-modern-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. A textural that brings an entirely new conceptual creation to the realm of viscose and wool. This softly toned range relies on wonderful patterning and texture to make its mark on our existing line up, and does so brilliantly. Hand tufted patterning on gorgeous backing creates a 'raised' effect that is the highlight of the Winter collection. Features: • Wool + Viscose • Made in India • 6mm Pile Height • Exclusive Hand Loomed Designs • Variable Textured Height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:18Z
+  Vendor: Rug Culture
+  Product Type: Wool
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/VIS-5050-WHI.jpg?v=1571438701
+  - [225X155cm](https://www.stylemyhome.com.au/products/winter-wish-white-modern-rug?variant=1177837240344)
+    Availability: Available
+    Price: $469.00 AUD
+  - [280X190cm](https://www.stylemyhome.com.au/products/winter-wish-white-modern-rug?variant=1177837305880)
+    Availability: Available
+    Price: $749.00 AUD
+  - [320X230cm](https://www.stylemyhome.com.au/products/winter-wish-white-modern-rug?variant=1177837371416)
+    Availability: Available
+    Price: $990.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/winter-wish-white-modern-rug?variant=1177837436952)
+    Availability: Available
+    Price: $1,590.00 AUD
+- [Winter Silver Styles Modern Rectangle Rug](https://www.stylemyhome.com.au/products/winter-silver-styles-modern-rectangle-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. A textural that brings an entirely new conceptual creation to the realm of viscose and wool. This softly toned range relies on wonderful patterning and texture to make its mark on our existing line up, and does so brilliantly. Hand tufted patterning on gorgeous backing creates a 'raised' effect that is the highlight of the Winter collection. Features: • Wool + Viscose • Made in India • 6mm Pile Height • Exclusive Hand Loomed Designs • Variable Textured Height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:16Z
+  Vendor: Rug Culture
+  Product Type: Wool
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/VIS-5051-SIL.jpg?v=1571438701
+  - [225CMx155CM / Silver](https://www.stylemyhome.com.au/products/winter-silver-styles-modern-rectangle-rug?variant=1177847267352)
+    Availability: Available
+    Price: $469.00 AUD
+  - [280CMx190CM / Silver](https://www.stylemyhome.com.au/products/winter-silver-styles-modern-rectangle-rug?variant=1177847300120)
+    Availability: Available
+    Price: $749.00 AUD
+  - [320CMx230CM / Silver](https://www.stylemyhome.com.au/products/winter-silver-styles-modern-rectangle-rug?variant=1177847332888)
+    Availability: Available
+    Price: $990.00 AUD
+  - [400CMx300CM / Silver](https://www.stylemyhome.com.au/products/winter-silver-styles-modern-rectangle-rug?variant=1177847365656)
+    Availability: Available
+    Price: $1,590.00 AUD
+- [Winter Pewter Prestige Modern Rug](https://www.stylemyhome.com.au/products/winter-pewter-prestige-modern-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. A textural that brings an entirely new conceptual creation to the realm of viscose and wool. This softly toned range relies on wonderful patterning and texture to make its mark on our existing line up, and does so brilliantly. Hand tufted patterning on gorgeous backing creates a 'raised' effect that is the highlight of the Winter collection. Features: • Wool + Viscose• Made in India• 6mm Pile Height• Exclusive Hand Loomed Designs• Variable Textured Height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:18Z
+  Vendor: Rug Culture
+  Product Type: Wool
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/VIS-5053-PEW.jpg?v=1571438701
+  - [225X155cm](https://www.stylemyhome.com.au/products/winter-pewter-prestige-modern-rug?variant=47436899975320)
+    Availability: Not Available
+    Price: $399.00 AUD
+  - [280X190cm](https://www.stylemyhome.com.au/products/winter-pewter-prestige-modern-rug?variant=47436900008088)
+    Availability: Not Available
+    Price: $589.00 AUD
+  - [320X230cm](https://www.stylemyhome.com.au/products/winter-pewter-prestige-modern-rug?variant=1177859260440)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/winter-pewter-prestige-modern-rug?variant=1177859293208)
+    Availability: Available
+    Price: $1,499.00 AUD
+- [Winter Silver Stream Modern Rug](https://www.stylemyhome.com.au/products/winter-silver-stream-modern-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. A textural that brings an entirely new conceptual creation to the realm of viscose and wool. This softly toned range relies on wonderful patterning and texture to make its mark on our existing line up, and does so brilliantly. Hand tufted patterning on gorgeous backing creates a 'raised' effect that is the highlight of the Winter collection. Features: • Wool + Viscose • Made in India • 6mm Pile Height • Exclusive Hand Loomed Designs • Variable Textured Height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:17Z
+  Vendor: Rug Culture
+  Product Type: Wool
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/VIS-5054-SIL.jpg?v=1571438701
+  - [225X155cm](https://www.stylemyhome.com.au/products/winter-silver-stream-modern-rug?variant=1177866698776)
+    Availability: Not Available
+    Price: $399.00 AUD
+  - [280X190cm](https://www.stylemyhome.com.au/products/winter-silver-stream-modern-rug?variant=1177866731544)
+    Availability: Not Available
+    Price: $589.00 AUD
+  - [320X230cm](https://www.stylemyhome.com.au/products/winter-silver-stream-modern-rug?variant=1177866764312)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/winter-silver-stream-modern-rug?variant=1177866829848)
+    Availability: Available
+    Price: $1,499.00 AUD
+- [Winter Grey Brush Modern Rectangle Rug](https://www.stylemyhome.com.au/products/winter-grey-brush-modern-rectangle-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. A textural that brings an entirely new conceptual creation to the realm of viscose and wool. This softly toned range relies on wonderful patterning and texture to make its mark on our existing line up, and does so brilliantly. Hand tufted patterning on gorgeous backing creates a 'raised' effect that is the highlight of the Winter collection. Features: • Wool + Viscose • Made in India • 6mm Pile Height • Exclusive Hand Loomed Designs • Variable Textured Height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:17Z
+  Vendor: Rug Culture
+  Product Type: Wool
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/VIS-5055-GRY.jpg?v=1571438701
+  - [225CMx155CM / Grey](https://www.stylemyhome.com.au/products/winter-grey-brush-modern-rectangle-rug?variant=1177870139416)
+    Availability: Available
+    Price: $469.00 AUD
+  - [280CMx190CM / Grey](https://www.stylemyhome.com.au/products/winter-grey-brush-modern-rectangle-rug?variant=1177870172184)
+    Availability: Available
+    Price: $749.00 AUD
+  - [320CMx230CM / Grey](https://www.stylemyhome.com.au/products/winter-grey-brush-modern-rectangle-rug?variant=1177870204952)
+    Availability: Available
+    Price: $990.00 AUD
+  - [400CMx300CM / Grey](https://www.stylemyhome.com.au/products/winter-grey-brush-modern-rectangle-rug?variant=1177870237720)
+    Availability: Available
+    Price: $1,590.00 AUD
+- [Winter Grey Pulse Modern Rug](https://www.stylemyhome.com.au/products/winter-grey-pulse-modern-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. A textural that brings an entirely new conceptual creation to the realm of viscose and wool. This softly toned range relies on wonderful patterning and texture to make its mark on our existing line up, and does so brilliantly. Hand tufted patterning on gorgeous backing creates a 'raised' effect that is the highlight of the Winter collection. Features: • Wool + Viscose • Made in India • 6mm Pile Height • Exclusive Hand Loomed Designs • Variable Textured Height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:13Z
+  Vendor: Rug Culture
+  Product Type: Wool
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/VIS-5057-GRY.jpg?v=1571438702
+  - [225X155cm](https://www.stylemyhome.com.au/products/winter-grey-pulse-modern-rug?variant=1177884885016)
+    Availability: Not Available
+    Price: $379.00 AUD
+  - [280X190cm](https://www.stylemyhome.com.au/products/winter-grey-pulse-modern-rug?variant=1177884917784)
+    Availability: Not Available
+    Price: $569.00 AUD
+  - [320X230cm](https://www.stylemyhome.com.au/products/winter-grey-pulse-modern-rug?variant=1177884983320)
+    Availability: Not Available
+    Price: $799.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/winter-grey-pulse-modern-rug?variant=1177885016088)
+    Availability: Available
+    Price: $1,499.00 AUD
+- [Milly Textured Woollen Rectangle Rug White Grey](https://www.stylemyhome.com.au/products/milly-textured-woollen-rectangle-rug-white-grey): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This is a collection of mid century themed rugs, masterfully woven by hand in India. Discover beautiful detail in each piece, such as viscose highlights and high/low pile textures used in selected designs. Features: • Wool + Viscose • Made in India • 10mm Pile Height • Exclusive Hand Woven Designs • Variable Textured Height Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-03T01:04:12Z
+  Vendor: Rug Culture
+  Product Type: Wool
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/STUD-326-WHI.jpg?v=1571438703
+  - [225CMx155CM / Grey](https://www.stylemyhome.com.au/products/milly-textured-woollen-rectangle-rug-white-grey?variant=1177996165144)
+    Availability: Available
+    Price: $489.00 AUD
+  - [280CMx190CM / Grey](https://www.stylemyhome.com.au/products/milly-textured-woollen-rectangle-rug-white-grey?variant=1177996263448)
+    Availability: Available
+    Price: $799.00 AUD
+  - [320CMx230CM / Grey](https://www.stylemyhome.com.au/products/milly-textured-woollen-rectangle-rug-white-grey?variant=1177996394520)
+    Availability: Available
+    Price: $1,090.00 AUD
+- [Zelda Silver Grey Round Rug](https://www.stylemyhome.com.au/products/zelda-silver-grey-round-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-11-30T23:26:27Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-351-SIL-RO.jpg?v=1646797797
+  - [150CMx150CM / Grey](https://www.stylemyhome.com.au/products/zelda-silver-grey-round-rug?variant=1178329874456)
+    Availability: Available
+    Price: $139.95 AUD
+  - [200CMx200CM / Grey](https://www.stylemyhome.com.au/products/zelda-silver-grey-round-rug?variant=1178329907224)
+    Availability: Available
+    Price: $249.00 AUD
+  - [240CMx240CM / Grey](https://www.stylemyhome.com.au/products/zelda-silver-grey-round-rug?variant=1178329939992)
+    Availability: Available
+    Price: $379.00 AUD
+- [Zelda Silver Grey Rectangle Rug](https://www.stylemyhome.com.au/products/zelda-silver-grey-rug): Elegant fade-style rug blending modern & classic design. Durable, power loomed, 10mm pile. It is available in round, runner & rectangle shapes.
+  Updated: 2026-12-03T13:36:35Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-351-SIL.jpg?v=1758658795
+  - [230CMx160CM / Silver](https://www.stylemyhome.com.au/products/zelda-silver-grey-rug?variant=1178339442712)
+    Availability: Available
+    Price: $229.00 AUD
+  - [290CMx200CM / Silver](https://www.stylemyhome.com.au/products/zelda-silver-grey-rug?variant=1178339606552)
+    Availability: Available
+    Price: $349.00 AUD
+  - [330CMx240CM / Silver](https://www.stylemyhome.com.au/products/zelda-silver-grey-rug?variant=1178339770392)
+    Availability: Available
+    Price: $449.00 AUD
+  - [400CMx300CM / Silver](https://www.stylemyhome.com.au/products/zelda-silver-grey-rug?variant=1178339934232)
+    Availability: Available
+    Price: $799.00 AUD
+- [Ashley Abstract Modern Silver Grey Rug](https://www.stylemyhome.com.au/products/ashley-abstract-modern-silver-grey-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-02T13:35:24Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-354-SIL.jpg?v=1758158672
+  - [290X200CM](https://www.stylemyhome.com.au/products/ashley-abstract-modern-silver-grey-rug?variant=1178375028760)
+    Availability: Available
+    Price: $349.00 AUD
+  - [230X160CM](https://www.stylemyhome.com.au/products/ashley-abstract-modern-silver-grey-rug?variant=1178374963224)
+    Availability: Available
+    Price: $229.00 AUD
+- [Gwyneth Stunning Transitional Navy Rectangle Rug](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-navy-rug): Timeless rug with modern, traditional, and fade elements. A fade-inspired, power loomed, and rich in style. A must-have for modern Australian homes.
+  Updated: 2026-12-01T13:35:38Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-358-NAV.jpg?v=1758600943
+  - [230CMx160CM / Navy](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-navy-rug?variant=1178418544664)
+    Availability: Available
+    Price: $219.00 AUD
+  - [290CMx200CM / Navy](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-navy-rug?variant=1178418577432)
+    Availability: Available
+    Price: $319.00 AUD
+  - [330CMx240CM / Navy](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-navy-rug?variant=1178418610200)
+    Availability: Available
+    Price: $429.00 AUD
+- [Gwyneth Stunning Transitional Silver Round Rug](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-round-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile• Style: Transitional • Weave: Power-Loomed• Material: Polypropylene • Easy to clean• Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-02T13:35:07Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-358-SIL-RO.jpg?v=1646797739
+  - [150CMx150CM / Silver](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-round-rug?variant=1178428047384)
+    Availability: Not Available
+    Price: $139.00 AUD
+  - [200CMx200CM / Silver](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-round-rug?variant=1178428080152)
+    Availability: Available
+    Price: $249.00 AUD
+  - [240CMx240CM / Silver](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-round-rug?variant=1178428112920)
+    Availability: Available
+    Price: $379.00 AUD
+- [Gwyneth Stunning Transitional Silver Rectangle Rug](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-rug): Elevate your home with this luxury modern rug in grey, blue, white & silver. A versatile style that complements any interior from Hamptons to Coastal Style.
+  Updated: 2026-12-04T13:37:19Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-358-SIL.jpg?v=1646797674
+  - [230CMx160CM / Silver](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-rug?variant=1178432274456)
+    Availability: Available
+    Price: $219.00 AUD
+  - [290CMx200CM / Silver](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-rug?variant=1178432339992)
+    Availability: Not Available
+    Price: $319.00 AUD
+  - [330CMx240CM / Silver](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-rug?variant=1178432438296)
+    Availability: Available
+    Price: $429.00 AUD
+  - [400CMx300CM / Silver](https://www.stylemyhome.com.au/products/gwyneth-stunning-transitional-silver-rug?variant=1178432569368)
+    Availability: Available
+    Price: $749.00 AUD
+- [Adani Modern Tribal Design Grey Round Rug](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-round-rug): PLEASE NOTE RUG SIZES: 150 x 150 I 200 x 200 I 240 x 240 are circular not squared. IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-04T21:56:38Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-359-GRY-RO.jpg?v=1758158567
+  - [150CMx150CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-round-rug?variant=1178437189656)
+    Availability: Available
+    Price: $139.95 AUD
+  - [200CMx200CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-round-rug?variant=1178437287960)
+    Availability: Available
+    Price: $249.00 AUD
+  - [240CMx240CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-round-rug?variant=1178437353496)
+    Availability: Available
+    Price: $379.00 AUD
+- [Adani Modern Tribal Design Grey Rug](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This collection, aptly named for it's ability to draw out a range of emotion from the viewer with a blend of modern and traditional that also takes from the trending 'fade' style we have started to see as of late. An amazing piece of design that effectively captures the latest Australian transitional trends. Long lasting, power loomed, made in Turkey and 10mm pile with an array of shapes and sizes - being available in rectangular, runner and even round ranges- this rug is timeless in more ways than one. Features: • Dense: 10mm pile • Style: Transitional • Weave: Power-Loomed • Material: Polypropylene • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-04T13:36:52Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/MIR-359-GRY.jpg?v=1646798344
+  - [230CMx160CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug?variant=47436899582104)
+    Availability: Available
+    Price: $229.00 AUD
+  - [290CMx200CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug?variant=47436899614872)
+    Availability: Available
+    Price: $349.00 AUD
+  - [330CMx240CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug?variant=47436899647640)
+    Availability: Available
+    Price: $449.00 AUD
+  - [400CMx300CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug?variant=47436899680408)
+    Availability: Available
+    Price: $799.00 AUD
+  - [300CMx80CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug?variant=47436899713176)
+    Availability: Available
+    Price: $149.95 AUD
+  - [400CMx80CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug?variant=1178448298008)
+    Availability: Available
+    Price: $199.95 AUD
+  - [500CMx80CM / Grey](https://www.stylemyhome.com.au/products/adani-modern-tribal-design-grey-rug?variant=1178448330776)
+    Availability: Not Available
+    Price: $229.00 AUD
+- [Casper Distressed Modern Blue Grey White Rectangle Rug](https://www.stylemyhome.com.au/products/casper-distressed-modern-rug-blue-grey-white): Elegant fade-style rug blending modern & classic design. Durable, power loomed, 10mm pile. It is available in round, runner & rectangle shapes.Elevate your home with this luxury modern rug in grey, blue, white & silver. A versatile style that complements any interior from Hamptons to Coastal Style.
+  Updated: 2026-12-04T13:36:21Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/KEN-1731-GRY.jpg?v=1758662034
+  - [290CMx200CM / Blue](https://www.stylemyhome.com.au/products/casper-distressed-modern-rug-blue-grey-white?variant=1178635993112)
+    Availability: Available
+    Price: $449.00 AUD
+  - [230CMx160CM / Blue](https://www.stylemyhome.com.au/products/casper-distressed-modern-rug-blue-grey-white?variant=1178635960344)
+    Availability: Available
+    Price: $279.00 AUD
+  - [330CMx240CM / Blue](https://www.stylemyhome.com.au/products/casper-distressed-modern-rug-blue-grey-white?variant=1178636025880)
+    Availability: Available
+    Price: $599.00 AUD
+  - [400CMx300CM / Blue](https://www.stylemyhome.com.au/products/casper-distressed-modern-rug-blue-grey-white?variant=1178636058648)
+    Availability: Available
+    Price: $999.00 AUD
+- [Farah Distressed Contemporary White Blue Grey Rectangle Rug](https://www.stylemyhome.com.au/products/farah-distressed-contemporary-rectangle-rug-white-blue-grey): Elevate your home with this luxury modern rug in grey, blue, white & silver. A versatile style that complements any interior from Hamptons to Coastal Style.
+  Updated: 2026-12-03T13:39:33Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/KEN-1732-WHI.jpg?v=1571438709
+  - [230CMx160CM / Grey](https://www.stylemyhome.com.au/products/farah-distressed-contemporary-rectangle-rug-white-blue-grey?variant=1178638811160)
+    Availability: Available
+    Price: $279.00 AUD
+  - [290CMx200CM / Grey](https://www.stylemyhome.com.au/products/farah-distressed-contemporary-rectangle-rug-white-blue-grey?variant=1178638876696)
+    Availability: Available
+    Price: $449.00 AUD
+  - [330CMx240CM / Grey](https://www.stylemyhome.com.au/products/farah-distressed-contemporary-rectangle-rug-white-blue-grey?variant=1178638909464)
+    Availability: Available
+    Price: $599.00 AUD
+  - [400CMx300CM / Grey](https://www.stylemyhome.com.au/products/farah-distressed-contemporary-rectangle-rug-white-blue-grey?variant=1178638942232)
+    Availability: Not Available
+    Price: $999.00 AUD
+- [Roxana Distressed Timeless Rug Blue Grey White](https://www.stylemyhome.com.au/products/roxana-distressed-timeless-rug-blue-grey-white): IMPORTANT TIP: We recommend that an anti-slip pad such as Supa Rug Grip is used underneath rugs to prevent slippage between the rug and the surface it is placed on. Please Note: This item cannot be delivered to a PO Box, only to a street address. This eye-catching collection of luxury modern rugs is sure to make a stylish statement in any room. Its shades of grey, chalk, light and dark blue, and silver makes it an ideal transitional piece that can easily be integrated into any existing decor. The soft plush pile consists of a high-low effect with matte and slightly luminous fibre which feels truly sumptuous under foot. This rug will surely be the talking point of any room. Features: • Dense 10mm pile height • Colours won’t run or fade • Non shed soft polypropylene and polyester fibre • Easy to clean • Made in Turkey Please note: Allow for a slight variation of colours depending on monitor settings. Click here for full 'Rug Terms and Conditions'.
+  Updated: 2026-12-04T13:36:12Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/KEN-1733-BLU.jpg?v=1571438709
+  - [230X160cm](https://www.stylemyhome.com.au/products/roxana-distressed-timeless-rug-blue-grey-white?variant=47436899451032)
+    Availability: Available
+    Price: $279.00 AUD
+  - [290X200cm](https://www.stylemyhome.com.au/products/roxana-distressed-timeless-rug-blue-grey-white?variant=45765354815640)
+    Availability: Available
+    Price: $449.00 AUD
+  - [330X240cm](https://www.stylemyhome.com.au/products/roxana-distressed-timeless-rug-blue-grey-white?variant=45765354848408)
+    Availability: Available
+    Price: $599.00 AUD
+  - [400X300cm](https://www.stylemyhome.com.au/products/roxana-distressed-timeless-rug-blue-grey-white?variant=45765354881176)
+    Availability: Available
+    Price: $1,090.00 AUD
+- [Yasmin Distressed Transitional White Blue Grey Rectangle Rug](https://www.stylemyhome.com.au/products/yasmin-distressed-transitional-white-blue-grey-rectangle-rug): Elevate any home with luxury modern rugs in grey, blue, and silver tones. A versatile, stylish pieces that blend seamlessly with any décor.
+  Updated: 2026-12-03T13:37:10Z
+  Vendor: Rug Culture
+  Product Type: Polypropylene
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/KEN-1734-WHI.jpg?v=1571438709
+  - [230CMx160CM / Blue](https://www.stylemyhome.com.au/products/yasmin-distressed-transitional-white-blue-grey-rectangle-rug?variant=47436899287192)
+    Availability: Available
+    Price: $279.00 AUD
+  - [290CMx200CM / Blue](https://www.stylemyhome.com.au/products/yasmin-distressed-transitional-white-blue-grey-rectangle-rug?variant=47436899319960)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/KEN-1734-WHI.jpg?v=1571438709
+    Price: $449.00 AUD
+  - [330CMx240CM / Blue](https://www.stylemyhome.com.au/products/yasmin-distressed-transitional-white-blue-grey-rectangle-rug?variant=47436899352728)
+    Availability: Available
+    Price: $599.00 AUD
+  - [300CMx80CM / Blue](https://www.stylemyhome.com.au/products/yasmin-distressed-transitional-white-blue-grey-rectangle-rug?variant=31270677282947)
+    Availability: Available
+    Price: $199.00 AUD
+  - [400CMx300CM / Blue](https://www.stylemyhome.com.au/products/yasmin-distressed-transitional-white-blue-grey-rectangle-rug?variant=47436899385496)
+    Availability: Available
+    Price: $999.00 AUD
+- [Regency Medium Curved Console Table](https://www.stylemyhome.com.au/products/regency-medium-curved-console-table): Crafted from solid birchwood, this curved console table is the perfect solution for wherever an occasional table is required, whether it is in the living area or bedroom. It is handmade to the highest standards.
+  Updated: 2026-12-02T06:00:58Z
+  Vendor: SMHFactory2
+  Product Type: Drawer
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_8563.jpg?v=1732055025
+  - [Satin White / 140cm wide x 40cm deep x 80cm high](https://www.stylemyhome.com.au/products/regency-medium-curved-console-table?variant=47436898992280)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_0636-2.jpg?v=1732055045
+    Price: $1,499.00 AUD
+  - [Whitewash Oak / 140cm wide x 40cm deep x 80cm high](https://www.stylemyhome.com.au/products/regency-medium-curved-console-table?variant=42455955734680)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_8563.jpg?v=1732055025
+    Price: $1,499.00 AUD
+- [Sienna Beaded Pendant Light | White Hamptons Chandelier](https://www.stylemyhome.com.au/products/sienna-bell-shaped-beaded-white-chandelier): Shop the Sienna beaded pendant light, a white Hamptons chandelier perfect for entryways, staircases and large spaces. Coastal elegance for Australian homes.
+  Updated: 2026-12-02T03:30:37Z
+  Vendor: SMHVais
+  Product Type: Pendant Light
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/files/hf_20260330_032520_5349cf9a-f50e-4969-bb3a-f1578614d151.png?v=1774841701
+  Price: $450.00 AUD
+- [Hydrangea Mix In Vase Cream Or Blue - 2 Sizes](https://www.stylemyhome.com.au/products/hydrangea-mix-in-vase-cream-or-blue-2-sizes): Amazing nautical decor perfect for Beach, Hamptons, Bahamas & Coastal Contemporary Style Homes.
+  Updated: 2026-11-30T23:26:36Z
+  Vendor: F21RS
+  Product Type: artificial plants
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/3_9233ad61-1d5d-4de1-9a05-b0fe71b00231.png?v=1571438727
+  - [26cm - Cream](https://www.stylemyhome.com.au/products/hydrangea-mix-in-vase-cream-or-blue-2-sizes?variant=47436898238616)
+    Availability: Not Available
+    Price: $119.00 AUD
+  - [36cm - Cream](https://www.stylemyhome.com.au/products/hydrangea-mix-in-vase-cream-or-blue-2-sizes?variant=12116750073923)
+    Availability: Available
+    Price: $199.00 AUD
+  - [26cm - Blue](https://www.stylemyhome.com.au/products/hydrangea-mix-in-vase-cream-or-blue-2-sizes?variant=47436898271384)
+    Availability: Not Available
+    Price: $119.00 AUD
+  - [36cm - Blue](https://www.stylemyhome.com.au/products/hydrangea-mix-in-vase-cream-or-blue-2-sizes?variant=47436898304152)
+    Availability: Not Available
+    Price: $269.00 AUD
+  - [40cm - Cream](https://www.stylemyhome.com.au/products/hydrangea-mix-in-vase-cream-or-blue-2-sizes?variant=47436898336920)
+    Availability: Not Available
+    Price: $219.00 AUD
+- [AMEX Surcharge 1.5%](https://www.stylemyhome.com.au/products/amex-surcharge-1-5)
+  Updated: 2026-11-18T05:56:05Z
+  Vendor: Style My Home
+  Product Type: 
+  Availability: Available
+  Price: $0.00 AUD
+- [Hydrangea Mix In Vase Blue - 40cm](https://www.stylemyhome.com.au/products/hydrangea-mix-in-vase-blue-40cm): Amazing nautical decor perfect for Beach, Hamptons, Bahamas & Coastal Contemporary Style Homes.
+  Updated: 2026-11-30T23:26:38Z
+  Vendor: F21RS
+  Product Type: artificial plants
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/gold_white_clock_1_676ce2fa-b380-45da-9301-2d322bef3bac.png?v=1571438729
+  Price: $199.00 AUD
+- [Portsea Oatmeal Luxury Cushion](https://www.stylemyhome.com.au/products/portsea-oatmeal-luxury-cushion): Made from a beautiful soft textured fabric that has been treated for water resistance so it can be used indoors but is designed specifically to meet the demands of the outdoors.
+  Updated: 2026-11-30T23:26:38Z
+  Vendor: Style My Home STL
+  Product Type: Cushion
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3987.jpg?v=1679356608
+  - [Square](https://www.stylemyhome.com.au/products/portsea-oatmeal-luxury-cushion?variant=47436897812632)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3987.jpg?v=1679356608
+    Price: $159.00 AUD
+  - [Lumbar](https://www.stylemyhome.com.au/products/portsea-oatmeal-luxury-cushion?variant=29497009143875)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/Copy_of_orchid_in_decorative_pot_27.png?v=1697071167
+    Price: $69.00 AUD
+- [Bohemian Blossom Linen Cushion](https://www.stylemyhome.com.au/products/bohemian-blossom-linen-cushion): Made from a beautiful soft textured fabric that has been treated for water resistance so it can be used indoors but is designed specifically to meet the demands of the outdoors.
+  Updated: 2026-11-30T23:26:42Z
+  Vendor: Style My Home STL
+  Product Type: Cushion
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3994.jpg?v=1732591707
+  - [Square](https://www.stylemyhome.com.au/products/bohemian-blossom-linen-cushion?variant=47436897779864)
+    Availability: Not Available
+    Price: $159.00 AUD
+  - [Lumbar](https://www.stylemyhome.com.au/products/bohemian-blossom-linen-cushion?variant=19538311512131)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0515/8401/products/DSC_3995.jpg?v=1732591734
+    Price: $79.00 AUD
+- [Champagne Cuvee De Prestige Bottle Or Ice Cooler](https://www.stylemyhome.com.au/products/champagne-cuvee-de-prestige-bottle-or-ice-cooler): Size: 23 cm X 19.5 cm Shipping: This product qualifies for decor shipping to metro areas only. There may be a small premium added to non-metro areas but we do our best to keep costs low.
+  Updated: 2026-11-30T23:26:37Z
+  Vendor: F21IR
+  Product Type: Kitchenware
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/Elenora_dining_table_by_Style_My_Home_Australia_5.png?v=1571438733
+  Price: $110.00 AUD
+- [Hydrangea In Glass White](https://www.stylemyhome.com.au/products/hydrangea-in-glass-white): Amazing nautical decor perfect for Beach, Hamptons, Bahamas & Coastal Contemporary Style Homes.
+  Updated: 2026-11-30T23:26:38Z
+  Vendor: F21LE
+  Product Type: artificial plants
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/8401/products/searles_2.png?v=1571438733
+  Price: $74.95 AUD
+[List Continued](https://www.stylemyhome.com.au/a/llms-agent/llms.txt?shop=stylemyhome.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDkzNjAwNjMyODk5LCJsYXN0X3ZhbHVlIjoiMTQ5MzYwMDYzMjg5OSJ9)
 
 ## Collections
 
 - [Frontpage](https://www.stylemyhome.com.au/collections/frontpage): Frontpage. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 688
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 693
 - [Hamptons Office Furniture](https://www.stylemyhome.com.au/collections/office): Create the perfect place to create and think with our classic and sturdy Hamptons-style desks. We offer a classic range in several sizes and finishes that will suit a wide range of office spaces and homes.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 16
 - [Hamptons Dining Furniture](https://www.stylemyhome.com.au/collections/hamptons-dining-room-furniture): Bring your dream Hamptons dining room to life with Style My Home. Shop elegant yet relaxed Hamptons dining furniture to wine, dine, and entertain in style.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 79
+  Updated: 2026-12-05T17:36:32Z
+  Total Products: 80
 - [Living](https://www.stylemyhome.com.au/collections/living-room-furniture): Create a timeless and sophisticated living space with our Hamptons Living Room Furniture Range. Explore and shop our curated selection of lounges, armchairs and coffee and side tables that add the perfect finishing touch.
-  Updated: 2026-11-28T06:13:06Z
-  Total Products: 179
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 184
 - [Hamptons Bedroom Furniture](https://www.stylemyhome.com.au/collections/hamptons-bedroom-furniture): Coastal Hamptons Bedroom: Transform your bedroom into a coastal oasis with our 100% linen bedheads and timeless furniture. Shop our range now!
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 106
 - [Hamptons Decor Accessories](https://www.stylemyhome.com.au/collections/hamptons-decor): Elevate your living space with the timeless charm of Hamptons Decor. Our curated collection invites you to transform your home into a haven of coastal elegance. Shop our collection of coastal Hamptons photo frames, rectangular and circular trays, linen bedding, mirrors, baskets and more!
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 552
 - [Hamptons Lighting](https://www.stylemyhome.com.au/collections/hamptons-lighting): Create a bright and welcoming ambience with Hamptons lighting. Whether you need a table lamp for your living room, study lamp for your desk or pendant lights in your kitchen, look no further.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 27
 - [Hamptons Bed Frames](https://www.stylemyhome.com.au/collections/beds): Shop our beautiful range of Hamptons bed frames, made from 100% linen. Our bedframe range focuses on classic and comfortable designs that will never date in soothing seascape colours, perfect for creating a calming oasis to rest.
-  Updated: 2026-11-23T12:00:34Z
+  Updated: 2026-12-05T03:02:29Z
   Total Products: 11
 - [Hamptons Bedside Tables](https://www.stylemyhome.com.au/collections/hamptons-bedside-tables): Hamptons Bedside Tables – Classic, Timeless & Versatile At Style My Home, our collection of Hamptons bedside tables brings together timeless style, thoughtful design, and everyday practicality. While we are renowned for our Hamptons-inspired aesthetic, our furniture is crafted with classic transitional features that make it equally at home in modern, farmhouse, and French provincial interiors. This versatility ensures that each piece will remain a stylish addition to your bedroom for years to come. We understand that every bedroom is different, which is why our bedside tables are available in a range of sizes and drawer configurations to suit your storage needs. From small bedsides for compact spaces through to larger designs with generous storage, each piece is thoughtfully proportioned and slightly taller than most retailers at 65–70cm — the perfect height for today’s higher ensembles and bedheads. Choose from two beautiful finishes: a crisp satin white in birch wood, easy to clean and effortlessly fresh, or a warm whitewashed American oak, adding depth and coastal charm. Whichever you prefer, our Hamptons bedside tables are designed with enduring elegance and functionality in mind, making them the perfect finishing touch for your bedroom. When selecting the perfect bedside tables for your space you will need to consider 4 factors: size, how much storage is required, material, style and finish. Read more about our tips to selecting the perfect bedside table on our blog here. What makes our bedside tables unique? Read about it here.
-  Updated: 2026-11-28T06:08:53Z
-  Total Products: 35
+  Updated: 2026-12-05T12:00:50Z
+  Total Products: 36
 - [Hamptons Bedroom Blanket Boxes](https://www.stylemyhome.com.au/collections/hamptons-bedroom-blanket-boxes): Shop 100% linen Hamptons blanket boxes for stylish bedroom storage. Visit our Sydney, Brisbane & Gold Coast showrooms or order online at Style My Home.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 6
+  Updated: 2026-11-30T21:55:09Z
+  Total Products: 5
 - [Hamptons Bedroom Storage](https://www.stylemyhome.com.au/collections/hamptons-bedroom-storage): Keep your bedroom organised and stylish with Hamptons bedroom storage solutions. Browse coastal-style bedroom storage solutions online and order today.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 15
+  Updated: 2026-12-04T12:01:17Z
+  Total Products: 14
 - [Hamptons Living Room Chairs](https://www.stylemyhome.com.au/collections/living-room-chairs): Discover circular coffee tables in oak, white, and silver finishes, available in a variety of styles to suit modern, coastal, traditional, or Hamptons-inspired homes. Shop today
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 11
 - [Indoor Rugs](https://www.stylemyhome.com.au/collections/indoor-rugs): Our beautiful Hamptons inspired rugs are available in a wide range of patterns, styles and sizes.They are affordable, durable, easy to clean which makes them a great option for busy families. Please note our rugs are ordered in and take approximately 1-2 weeks to arrive if in stock. They are not available for immediate collection from our stores.We have a beautiful selection of rugs on display in our showrooms however not all designs are available to view in our stores. Any rugs not in our stores are available to view online. Special Return Conditions when Ordering a RUG:Unfortunately we do not accept exchanges or returns for any of our rug range. Should the rug you have ordered not work in your space, we can offer a 85% refund and charge a 15% restocking fee. If you can drop off at our store, there will be no delivery charges. Should you need to send it back to our store, pick up will be $40 which will come from the balance of your order.Call our team if you have any questions. 1300 016 131
   Updated: 2026-06-03T17:06:05Z
   Total Products: 1
 - [Hamptons Wall Art](https://www.stylemyhome.com.au/collections/wall-art): Hamptons Wall Art: Add personality to your home with serene Hamptons-style canvases, showcasing seascapes, botanicals, florals, and nautical themes.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 334
 - [Hamptons Homewares](https://www.stylemyhome.com.au/collections/hamptons-homewares): Hamptons Homewares: Complete your home with stunning Hamptons decor! Choose from sculptures, ceramics, trays, bookends, cushions, and more.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 522
 - [Hamptons Outdoor Seating](https://www.stylemyhome.com.au/collections/outdoor-seating): Discover elegant and comfortable Hamptons outdoor seating solutions. Spruce up your verandah, pool, garden or sunroom with Hamptons outdoor chairs, tables and more.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-01T21:04:17Z
   Total Products: 29
 - [Hamptons Dining Tables](https://www.stylemyhome.com.au/collections/hamptons-dining-tables): Entertain in style with our handcrafted Hamptons dining tables, made from quality materials and sealed for stress-free, stain-free dining.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 13
 - [Hamptons Dining Chairs](https://www.stylemyhome.com.au/collections/hamptons-dining-chairs): Enhance your dining space with our Hamptons chairs – timeless, elegant, and durable. Select oak, linen, or white finishes for style and exceptional comfort.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 21
 - [Hamptons Entertainment Units](https://www.stylemyhome.com.au/collections/entertainment-units): Complete your coastal living room with a Hamptons style TV unit. Choose a Hamptons style entertainment unit in an oak or white finish. Shop now are large range of options today, even including full wall cabinets.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 14
 - [Hamptons Coffee Tables](https://www.stylemyhome.com.au/collections/living-room-coffee-tables): Elevate your living room with a beautiful coastal coffee table. Choose your favourite Hamptons style coffee table in your preferred finish and shape.
-  Updated: 2026-11-28T04:15:54Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 25
 - [Hamptons Living Room Side Tables](https://www.stylemyhome.com.au/collections/living-room-side-tables): Add the missing piece to your coastal-inspired interior puzzle with a Hamptons style side table that combines aesthetics with functionality. Shop the range now.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 26
 - [Hamptons Storage Solutions](https://www.stylemyhome.com.au/collections/hamptons-living-room-storage): Discover our range of Hamptons Living room storage solutions from cabinets to sideboards and everything in between. Shop quality made furniture from Style My Home.
-  Updated: 2026-11-28T04:43:55Z
-  Total Products: 58
+  Updated: 2026-12-05T03:35:34Z
+  Total Products: 63
 - [Hamptons Display Cabinets](https://www.stylemyhome.com.au/collections/display-cabinets): Elegance and functionality come together in our Hamptons style display cabinets. Elevate your space and showcase your most cherished items in style. Shop now.
-  Updated: 2026-11-26T07:34:20Z
+  Updated: 2026-12-01T01:37:07Z
   Total Products: 13
 - [Hamptons Armchairs & Occasional Chairs](https://www.stylemyhome.com.au/collections/hamptons-armchairs-occasional-chairs): Relax in style in one of our beautiful Hamptons armchairs, made from 100% linen. Our armchair range focuses on classic and comfortable designs that will never date in soothing seascape colours, perfect for creating a calming oasis.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 14
 - [Hamptons Office Chairs](https://www.stylemyhome.com.au/collections/office-chairs): Create an environment you want to work. Our Hamptons style office chairs are designed with comfort and style in mind. Discover our collection available in a variety of designs and finishes.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 9
 - [Hamptons Office Desks](https://www.stylemyhome.com.au/collections/hamptons-office-desks): Create a sophisticated, coastal-inspired study area with a Hamptons style desk from our collection. Pick among a beautiful array of designs, sizes and finishes. Shop now.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 10
 - [Hamptons Kitchen Stools](https://www.stylemyhome.com.au/collections/kitchen-stools): Discover Hamptons kitchen stools in linen, rattan, or leather. Classic, versatile designs for coastal, transitional, modern, and French provincial homes.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 10
 - [Hamptons Cushions](https://www.stylemyhome.com.au/collections/cushions): Luxury Hamptons Cushions: Complement your coastal bedroom or living room with our luxury Hamptons cushions, available for delivery Australia-wide.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 99
 - [Hamptons Decor Candles](https://www.stylemyhome.com.au/collections/candles): Candles & Diffusers. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-19T01:08:04Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 5
 - [Custom Framed Artwork](https://www.stylemyhome.com.au/collections/hamptons-artwork-framed): Designer Boys Framed Artwork Collection Elevate your home with our Designer Boys Framed Artwork collection – a curated range of premium, customisable, made-to-order artwork designed to bring personality to every space. From coastal wall art and Hamptons style artwork to abstract prints, landscape photography and classic still life pieces, this collection features a variety of subjects to suit timeless, family homes. Each piece is professionally framed and made to order, allowing you to select the size and frame finish that best complements your interior style. Whether you’re styling a living room, creating a calming bedroom retreat or refreshing a hallway, the Designer Boys framed wall art will be a hero piece of the room. Please note, as each piece is custom made to order, production and dispatch will take approximately 7–14 business days. As these artworks are created specifically for you, they are not eligible for refund or exchange.
-  Updated: 2026-11-21T12:00:27Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 211
 - [Hamptons Artwork](https://www.stylemyhome.com.au/collections/hamptons-artwork): Artwork - Canvas. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 396
 - [Hamptons Console Tables](https://www.stylemyhome.com.au/collections/hamptons-consoles): Shop console tables in timeless Hamptons style. Perfect for hallways and entryways, with elegant designs and practical storage. Australia-wide delivery.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 28
+  Updated: 2026-12-05T03:35:34Z
+  Total Products: 29
 - [Hamptons Tablewares](https://www.stylemyhome.com.au/collections/tableware): Complete your table setting with our range of luxurious Hamptons tableware products. Discover coasters, placemats, and other dining essentials at Style My Home.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-02T12:00:45Z
   Total Products: 11
 - [Clocks](https://www.stylemyhome.com.au/collections/clocks): Shop our stylish collection of clocks at Style My Home. Discover elegant designs for every room, from modern to classic, all crafted to elevate your home decor
-  Updated: 2026-11-19T05:02:35Z
+  Updated: 2026-12-03T01:05:04Z
   Total Products: 18
 - [Hamptons Mirrors](https://www.stylemyhome.com.au/collections/mirrors): A Hamptons style wall mirror can add a brighter, open feel to your home and make your space feel bigger. Shop our range of Hamptons mirrors now.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T03:29:36Z
   Total Products: 34
 - [Hamptons Decor Baskets](https://www.stylemyhome.com.au/collections/baskets): Staying organised has never looked so good - our wicker baskets will contain the clutter while adding a coastal touch to your decor. Buy Hamptons storage baskets.
-  Updated: 2026-11-13T12:00:34Z
+  Updated: 2026-12-02T02:45:23Z
   Total Products: 12
 - [Fabric Samples](https://www.stylemyhome.com.au/collections/fabric-samples): Explore our Fabric Samples collection at Style My Home. Order samples to find the perfect texture and color for your next home decor project, with no commitment required
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 3
 - [Hamptons Artificial Plants & Flowers](https://www.stylemyhome.com.au/collections/artificial-plants-flowers): Transform your living space with Hamptons artificial plants and flowers. Our quality, lifelike arrangements are the perfect alternative to real plants. Order now.
-  Updated: 2026-11-20T12:00:26Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 80
 - [Hamptons Indoor & Outdoor Rugs](https://www.stylemyhome.com.au/collections/indoor-outdoor-rugs): Shop Hamptons-inspired indoor & outdoor rugs in a range of styles & sizes. Durable, easy to clean & perfect for busy families. Flat $69 delivery Australia-wide.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-01T13:18:52Z
   Total Products: 23
 - [SMH Furniture](https://www.stylemyhome.com.au/collections/smh-furniture): SMH Furniture. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 350
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 354
 - [Plantation Hamptons](https://www.stylemyhome.com.au/collections/plantation-hamptons): Discover the Plantation Hamptons collection at Style My Home. Shop elegant, coastal-inspired furniture and decor to create a stylish and serene Hamptons look in your home
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 48
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 51
 - [Hamptons Bed Frames](https://www.stylemyhome.com.au/collections/bed-frame): Transform your bedroom into a sanctuary with a Hamptons style bed frame. Discover our 100% linen slipcover bedframes in a range of coastal inspired colours.
-  Updated: 2026-11-23T12:00:34Z
+  Updated: 2026-12-05T03:02:29Z
   Total Products: 11
 - [Hamptons Pendant Lights](https://www.stylemyhome.com.au/collections/pendant-lights): Discover our collection of Hamptons pendant lights. Create a light and airy ambience with beautiful Hamptons style pendants. Shop now.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 18
 - [Hamptons Outdoor Lights](https://www.stylemyhome.com.au/collections/outdoor-lights): Add a new dimension to the exterior with coastal outdoor lights that beautifully meld with the Hmapsonts aestheic design. Shop our Hamptons outdoor wall lights now.
-  Updated: 2026-11-10T21:24:27Z
+  Updated: 2026-12-02T02:45:25Z
   Total Products: 1
 - [Hamptons Table Lamps](https://www.stylemyhome.com.au/collections/table-lamps): Illuminate your space with Hamptons-style table lamps. Our selection of table lamps includes hand-painted ceramic, glass, marble or even timber coastal lamp designs. Browse our range today.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 57
 - [Hamptons Floor Lamps](https://www.stylemyhome.com.au/collections/floor-lamps): Create the perfect ambience with a Hamptons-style floor lamp that matches your home's aesthetic. Get a coastal floor lamp for a touch of sophisticated luxury.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 6
 - [Hamptons Bookends](https://www.stylemyhome.com.au/collections/bookends): Discover our collection of Hamptons-style bookends and add a touch of coastal elegance to your home decor. It also include our new book display mother of pearl unit. Explore an array of designs and order now at Style My Home.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 9
 - [Hamptons Bedheads](https://www.stylemyhome.com.au/collections/hamptons-bedheads): Shop our beautiful range of handcrafted Hamptons bedheads to give your bedroom the finishing touch for a luxury aesthetic. Our bedheads are only made from premium 100% linen and are heights for maximum impact. Order a coastal bedhead from our range for an added touch of effortless elegance.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-04T12:01:16Z
   Total Products: 15
 - [Hamptons Decor Sculptures](https://www.stylemyhome.com.au/collections/sculptures): From farmhouse statues to coastal statues, our collection includes meticulously crafted pieces that exude quaint charm and seaside elegance. Decorate now.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 74
 - [Indoor cushion](https://www.stylemyhome.com.au/collections/indoor-cushion)
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 40
 - [PRE ORDER ITEMS - Coming Soon](https://www.stylemyhome.com.au/collections/pre-order-items-coming-soon): Keep up to date with our newest products!You can pre-order any of these beautiful products and save and we will notify you as soon as it reaches our warehouse to be picked up or delivered. Please note that timeframes are current but delays may occur.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 142
 - [[Low stock products] Furniture Products](https://www.stylemyhome.com.au/collections/low-stock-products-all-products)
-  Updated: 2026-11-28T01:55:49Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 436
 - [Modern](https://www.stylemyhome.com.au/collections/modern): Shop the Modern collection at Style My Home. Explore sleek, contemporary furniture and decor pieces designed to bring a fresh, stylish touch to any space.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 195
+  Updated: 2026-12-05T03:03:45Z
+  Total Products: 193
 - [Hamptons Inspired Rugs](https://www.stylemyhome.com.au/collections/hamptons-inspired-rugs): Shop our affordable, durable and easy-to-clean Hamptons rugs Australia wide. Add a layer of style and warmth with Hamptons-style rugs in signature neutrals and shades of blue.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 280
+  Updated: 2026-12-05T03:03:55Z
+  Total Products: 278
 - [All SMH Products](https://www.stylemyhome.com.au/collections/all-smh-products): All SMH Products. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 2709
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 2715
 - [Hamptons Decor Photo Frames](https://www.stylemyhome.com.au/collections/photo-frames): Capture your memories in gorgeous Hamptons decor photo frames. Browse our unique range of silver and mother of pearl frames and take your pick. We'll deliver your Hamptons style photo frames Australia wide.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 28
 - [Artwork Framed](https://www.stylemyhome.com.au/collections/artwork-framed): Browse our curated collection of framed artwork at Style My Home. Find stunning pieces to elevate your walls with modern, classic, and timeless designs.
-  Updated: 2026-11-21T12:00:27Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 162
 - [Rugs for Kids](https://www.stylemyhome.com.au/collections/hamptons-inspired-rugs-for-kids): Our beautiful Hamptons inspired rugs are available in a wide range of patterns, styles and sizes. Please note our rugs are ordered in and take approximately 1-2 weeks to arrive if in stock.They are not available for immediate collection from our stores.Call our team if you have any questions. 1300 016 131
   Updated: 2026-11-23T16:18:23Z
   Total Products: 2
 - [New Canvas Artwork Collection](https://www.stylemyhome.com.au/collections/new-canvas-artwork-collection): New Canvas Artwork Collection. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 185
 - [Cabinets](https://www.stylemyhome.com.au/collections/hamptons-cabinets): Cabinets. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T02:54:06Z
-  Total Products: 15
+  Updated: 2026-12-03T01:55:42Z
+  Total Products: 17
 - [Hamptons Lounge Sofas](https://www.stylemyhome.com.au/collections/living-room-lounge-sofas): Relax in style in one of our beautiful Hamptons lounges, made from 100% linen. Our high quality lounge range focuses on classic and comfortable designs that will never date.
-  Updated: 2026-11-28T06:13:06Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 13
 - [Pots and Planters](https://www.stylemyhome.com.au/collections/pots-and-planters): Discover our Hamptons-inspired pots and planter boxes, crafted from lightweight, weatherproof materials like PVC, fibreclay, and fireclay. Perfect for coastal style gardens, alfresco areas, and welcoming entrances.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 16
 - [Temple and Ginger Jars](https://www.stylemyhome.com.au/collections/temple-and-ginger-jars)
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 79
 - [Hamptons Jute Rugs](https://www.stylemyhome.com.au/collections/jute-rugs): Our Hamptons jute rug collection is the perfect blend of natural fibres and timeless style. Hard-wearing and easy-to-clean - a great option for busy households.
-  Updated: 2026-11-19T05:02:29Z
+  Updated: 2026-12-02T02:41:10Z
   Total Products: 35
 - [](https://www.stylemyhome.com.au/collections/salesalesale): We are overstocked on some items or need to clear the last ones of other products to make room in our warehouse! 
 No subsidised interstate shipping to QLD. Contact o
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-03T01:05:04Z
   Total Products: 54
 - [ - EX FLOOR STOCK (BRISBANE STORE)](https://www.stylemyhome.com.au/collections/imperfect-floor-stock-brisbane): These items are available for pick up in Brisbane only.Delivery in Brisbane can be arranged for a fee.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 55
 - [Back In Stock](https://www.stylemyhome.com.au/collections/back-in-stock-1)
-  Updated: 2026-11-26T07:19:31Z
-  Total Products: 10
+  Updated: 2026-12-05T02:59:34Z
+  Total Products: 11
 - [50% OFF](https://www.stylemyhome.com.au/collections/50-off): PLEASE NOTE THAT MANY OF THESE  PRODUCTS ARE ONLY AVAILABLE TO VIEW ONLINE AT THESE  PRICES. STOCK IS EXTREMELY LIMITED AND HEAVILY DISCOUNTED. NO RETURNS. Transfer fees to Queensland are not subsidised. Please contact our Brisbane team on (07) 3666 0324 for a freight estimate from our Sydney warehouse to our Brisbane or Noosa store.Click here to view our  Terms and Conditions.
-  Updated: 2026-11-18T09:33:12Z
+  Updated: 2026-12-03T01:05:04Z
   Total Products: 3
 - [Plantation Range](https://www.stylemyhome.com.au/collections/plantation): Discover our exquisite range of high quality Hamptons furniture featuring the charming louvre door! This range features bedside tables, sideboards, entertainment units and buffet tables.
-  Updated: 2026-11-23T12:00:34Z
+  Updated: 2026-12-04T12:01:16Z
   Total Products: 6
 - [Hamptons Round Dining Tables](https://www.stylemyhome.com.au/collections/round-dining-tables): We love a round Hamptons dining table for smaller spaces, square shaped rooms, or even entrance ways. They exude effortless, coastal elegance and a perfect choices to enjoy conversation and meals. Shop our wide round dining tables made in resilient finishes.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 4
 - [Hamptons Rectangle Dining Tables](https://www.stylemyhome.com.au/collections/rectangle-dining-tables): Explore our exquisite range of Hamptons rectangular dining tables. Crafted from solid American Oak, our tables prioritize lifestyle, elegance, and durability.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 7
 - [Hamptons Study Lamps](https://www.stylemyhome.com.au/collections/study-lamp): Create a serene and productive atmosphere in your home office with our stylish study lamps. Browse an array of Hamptons table lamps and order your favourite one at Style My Home.
-  Updated: 2026-11-19T04:34:44Z
+  Updated: 2026-12-02T02:45:02Z
   Total Products: 2
 - [Seascape Handpainted Canvas Collection](https://www.stylemyhome.com.au/collections/oceanscapeartcollection): Hamptons wall art collection showcasing blues and whites of the ocean and sea.  Wall art is perfect for Hamptons, Nautical and Coastal Homes in Australia.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 101
 - [HAMPTONS RUGS](https://www.stylemyhome.com.au/collections/hamptons-rugs): Our beautiful Hamptons inspired rugs are available in a wide range of patterns, styles and sizes.They are affordable, durable, easy to clean which makes them a great option for busy families. Please note our rugs are ordered in and take approximately 1-2 weeks to arrive if in stock. They are not available for immediate collection from our stores.We have a beautiful selection of rugs on display in our showrooms however not all designs are available to view in our stores. Any rugs not in our stores are available to view online. Special Return Conditions when Ordering a RUG:Unfortunately we do not accept exchanges or returns for any of our rug range. Should the rug you have ordered not work in your space, we can offer a 85% refund and charge a 15% restocking fee. If you can drop off at our store, there will be no delivery charges. Should you need to send it back to our store, pick up will be $40 which will come from the balance of your order.Call our team if you have any questions. 1300 016 131
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-04T12:01:16Z
   Total Products: 108
 - [All Rugs](https://www.stylemyhome.com.au/collections/rugs): Shop rugs online in Australia. Affordable, durable & easy-to-clean Hamptons-inspired rugs in a wide range of styles, patterns and sizes. Flat $69 delivery.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 300
+  Updated: 2026-12-04T12:01:16Z
+  Total Products: 293
 - [Outdoor Cushions](https://www.stylemyhome.com.au/collections/outdoor-cushions): Shop outdoor cushions at Style My Home, soft coastal layers for sofa and bed. Free delivery across Australia & New Zealand. Browse the collection today.
   Updated: 2026-10-25T03:23:16Z
   Total Products: 0
@@ -1914,523 +1890,523 @@ No subsidised interstate shipping to QLD. Contact o
   Updated: 2025-07-07T20:34:36Z
   Total Products: 0
 - [South Beach Range](https://www.stylemyhome.com.au/collections/south-beach-collection): Our South Beach range is a customer favourite that has stood the test of time. The defining design element of this range is the signature cross detail on the sides—a subtle nod to the architectural details often seen in Hamptons-style homes and classic beach houses. With its clean and classic profile, this range is a safe choice for a wide range of homes. Customers love the practical storage it provides. Currently the range includes 2 consoles, a desk and a coffee table. Read more about our South Beach range here. https://www.stylemyhome.com.au/a/blog/south-beach-range-spotlight
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 7
 - [North Harbour Collection](https://www.stylemyhome.com.au/collections/north-harbour-collection): Explore the North Harbour Collection at Style My Home. Discover sophisticated, coastal-inspired furniture and decor that brings timeless elegance and serenity to your space
   Updated: 2025-07-18T12:37:18Z
   Total Products: 0
 - [Best Sellers & In Stock](https://www.stylemyhome.com.au/collections/best-sellers-in-stock): Shop our Best Sellers in Stock at Style My Home. Discover the most popular and in-demand furniture and decor, ready for quick delivery to elevate your space
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 54
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 57
 - [Hamptons Wool Rugs](https://www.stylemyhome.com.au/collections/wool-rugs): Shop wool rugs at Style My Home, natural texture underfoot to ground your space. Free delivery across Australia & New Zealand. Browse the collection today.
-  Updated: 2026-11-24T21:50:10Z
+  Updated: 2026-12-01T21:04:21Z
   Total Products: 24
 - [Hamptons Decor Trinket Boxes](https://www.stylemyhome.com.au/collections/trinket-boxes): Shop trinket boxes at Style My Home, a pretty home for jewellery and keepsakes. Free delivery across Australia & New Zealand. Browse the collection today.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 30
 - [Hamptons Styling Services](https://www.stylemyhome.com.au/collections/hamptons-styling-services): We offer a personalised in-house furniture selection and styling service. It is an easy stress-free experience with expert advice helping you create your dream Hamptons home from selecting furniture to rugs and everything in between.
   Updated: 2026-06-03T18:15:26Z
   Total Products: 5
 - [Hamptons Trays](https://www.stylemyhome.com.au/collections/trays): Our Hamptons-style tray designs are perfect for serving drinks in style or adding decor to your seaside-inspired home. Browse coastal trays and order now.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 54
 - [Top must have pieces for your Hamptons home!](https://www.stylemyhome.com.au/collections/best-sellers)
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 6
+  Updated: 2026-12-05T12:00:50Z
+  Total Products: 7
 - [instock](https://www.stylemyhome.com.au/collections/instock): instock. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 897
+  Updated: 2026-12-06T23:18:08Z
+  Total Products: 814
 - [Lamps - NEW](https://www.stylemyhome.com.au/collections/lamps-new): Lamps - NEW. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 54
 - [Full Outdoor Furniture](https://www.stylemyhome.com.au/collections/full-outdoor-furniture): Full Outdoor Furniture. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-24T21:46:14Z
+  Updated: 2026-12-01T21:04:27Z
   Total Products: 24
 - [Country Style Outdoor Furniture](https://www.stylemyhome.com.au/collections/hamptons-outdoor-furniture): Delivering Hamptons outdoor furniture Australia wide. Extend your living space with Hamptons-style outdoor furniture that's elegant, comfortable and durable.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 45
 - [Hamptons Ceramic Ginger Jars](https://www.stylemyhome.com.au/collections/handmade-ceramic-ginger-jars): Hamptons ceramic ginger jars are some of our most coveted pieces of decor that help complete coastal-inspired interiors. Explore the carefully curated handmade collection now.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 85
 - [Bamboo Nickel Mirrored Furniture](https://www.stylemyhome.com.au/collections/bamboo-nickel-mirrored-furniture): Our Bamboo metal furniture is a stunning choice with the beautiful nickel moulding and mirrored top.
-  Updated: 2026-11-25T06:15:15Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 5
 - [Hamptons Ceramic Handmade](https://www.stylemyhome.com.au/collections/ceramic-handmade): Discover the beauty of handmade ceramics with our Hamptons ceramic collection. Available in different shapes, sizes and designs. Browse and order at Style My Home.
-  Updated: 2026-11-19T05:02:21Z
+  Updated: 2026-12-03T01:05:04Z
   Total Products: 28
 - [Hamptons Ceramic Stools](https://www.stylemyhome.com.au/collections/handmade-ceramic-stools): Shop ceramic stools at Style My Home, relaxed coastal seating for your kitchen bench. Free delivery across Australia & New Zealand.
-  Updated: 2026-11-19T05:02:19Z
+  Updated: 2026-12-02T03:58:50Z
   Total Products: 10
 - [New Arrivals](https://www.stylemyhome.com.au/collections/new-arrivals): Decorate your home with Hamptons new arrivals! Brand new furniture and homewares.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 200
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 194
 - [SMH Ginger Jars and Stools](https://www.stylemyhome.com.au/collections/sagharbor-handmade-ginger-jars): A premium range of handmade and handpainted Hamptons inspired ginger jars and stools. Discover the difference in quality.
-  Updated: 2026-11-27T06:44:41Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 56
 - [Hand made and Hand Painted Ceramics](https://www.stylemyhome.com.au/collections/sagharbor-ceramics-1): Hand made and Hand Painted Ceramics. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 125
 - [Overstocked Items](https://www.stylemyhome.com.au/collections/overstocked-items): Shop Overstocked Items at Style My Home. Grab great deals on furniture and decor with exclusive discounts on excess stock. Limited quantities available—hurry before they’re gone!
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T03:35:34Z
   Total Products: 12
 - [Metal furniture ](https://www.stylemyhome.com.au/collections/metal-furniture-): Explore our Metal Furniture  at Style My Home. Find stylish and durable metal furniture at unbeatable prices. Upgrade your space with modern designs at a great !
-  Updated: 2026-11-25T06:15:15Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 7
 - [Seascape further reductions](https://www.stylemyhome.com.au/collections/seascape-further-reductions): Seascape further reductions. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-25T01:48:06Z
+  Updated: 2026-12-02T02:41:25Z
   Total Products: 15
 - [Styling Consults](https://www.stylemyhome.com.au/collections/styling-consults): Book a Styling Consult with Style My Home. Get expert advice and personalized design solutions to elevate your space, whether you're refreshing a room or planning a full redesign.
   Updated: 2026-06-03T20:30:45Z
   Total Products: 5
 - [Brass Ornaments](https://www.stylemyhome.com.au/collections/brass-ornament)
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-03T12:00:28Z
   Total Products: 9
 - [Hamptons Books](https://www.stylemyhome.com.au/collections/books): Complete your Hamptons-style home with our curated collection of coffee table books. Explore coastal-inspired books and order now.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-01T21:04:30Z
   Total Products: 37
 - [New Manhattan Rug Collection](https://www.stylemyhome.com.au/collections/new-manhattan-rug-collection): Shop the New Manhattan Rug Collection at Style My Home. Discover luxurious, contemporary rugs designed to add warmth and style to any room with unique patterns and high-quality materials.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T03:03:55Z
   Total Products: 24
 - [Buy a bedside table and get a table lamp half price](https://www.stylemyhome.com.au/collections/buy-a-selected-bedside-table-and-get-a-lamp-half-price): Shop our exclusive offer: Buy a selected bedside table and get a lamp at half price! Upgrade your bedroom with stylish furniture and lighting at unbeatable prices.
-  Updated: 2026-11-18T09:33:12Z
+  Updated: 2026-12-02T02:28:04Z
   Total Products: 4
 - [Hamptons Spend and Save](https://www.stylemyhome.com.au/collections/hamptons-spend-and-save): Enjoy exclusive savings with our Hamptons Spend and Save offer. Shop luxurious Hamptons-inspired furniture and decor, and save more when you spend on select items
   Updated: 2025-07-18T12:43:11Z
   Total Products: 0
 - [Indoor Furniture ](https://www.stylemyhome.com.au/collections/indoor-furniture-): Further discounts on selected indoor furniture pieces.
-  Updated: 2026-11-25T06:15:15Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 2
 - [Lockdown rug](https://www.stylemyhome.com.au/collections/lockdown-rug): Please read full LOCK DOWN  Terms and Conditions prior to ordering.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 412
+  Updated: 2026-12-05T03:03:55Z
+  Total Products: 410
 - [Outdoor ](https://www.stylemyhome.com.au/collections/outdoor-): Shop the Outdoor  at Style My Home. Find great deals on outdoor furniture, cushions, and decor to transform your patio or garden into a stylish retreat.
   Updated: 2026-10-25T03:10:01Z
   Total Products: 0
 - [Hamptons Rug Super Special](https://www.stylemyhome.com.au/collections/rug-super-special): Rug up with a further 15% OFF selected beautiful rug designs below.Rugs take approx. 2 weeks to arrive.  automatically applies at checkout. Ends Monday 3rd May 2021, 11:59pm.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-03T13:35:11Z
   Total Products: 21
 - [Hamptons Outdoor PVC Planter Boxes](https://www.stylemyhome.com.au/collections/pvc-planter-boxes): Elevate your outdoor living experience with our versatile Hamptons outdoor planter box. Whether you want to enhance your alfresco area, welcome guests at the front door, or add charm to your front garden or deck, this planter box is the perfect addition.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 4
 - [Hamptons Decor Vases](https://www.stylemyhome.com.au/collections/vases): A Hamptons style vase will look beautiful on any shelf, kitchen, bookcase or side table in your Hamptons-inspired home. Shop the collection now.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 18
 - [Wall Art and Mirrors](https://www.stylemyhome.com.au/collections/wall-art-and-mirrors): Wall Art and Mirrors. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-27T03:47:46Z
+  Updated: 2026-12-02T23:36:55Z
   Total Products: 59
 - [Hamptons Rayon Rugs](https://www.stylemyhome.com.au/collections/rayon-rugs): Our Hamptons rayon rug collection is crafted with the finest materials for a truly opulent feel. Order now and bring a sense of timeless style to your home.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T03:03:45Z
   Total Products: 15
 - [New Decor](https://www.stylemyhome.com.au/collections/new-decor): New Decor. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 38
 - [Hamptons Small Artwork](https://www.stylemyhome.com.au/collections/hamptons-decorative-canvas): Transform a smaller wall or shelf in your home with our stunning Hamptons small artwork collection. These pieces are not only affordable but also incredibly easy to hang, making redecorating a breeze.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-02T02:41:22Z
   Total Products: 28
 - [EOFY 15% OFF - IN STOCK DECOR](https://www.stylemyhome.com.au/collections/eofy-15-off-decor): 15% OFF IN STOCK DECOR • 15% OFF IN STOCK RUGS • 20% OFF SELECTED LAMPS 30% OFF SELECTED MIRRORS & ART CANVASES • 50% OFF SELECTED MIRRORS & ART CANVASES 15% OFF SELECTED FURNITURE • 20% OFF SELECTED FURNITURE • 30% OFF SELECTED FURNITURE 40% OFF SELECTED FURNITURE • 50% OFF SELECTED FURNITURE
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 273
 - [EOFY - 50% OFF SELECTED MIRRORS AND ART CANVASES](https://www.stylemyhome.com.au/collections/eofy-50-off-in-stock-mirrors-and-art-canvases): 15% OFF IN STOCK DECOR • 15% OFF IN STOCK RUGS • 20% OFF SELECTED LAMPS 30% OFF SELECTED MIRRORS & ART CANVASES • 50% OFF SELECTED MIRRORS & ART CANVASES 15% OFF SELECTED FURNITURE • 20% OFF SELECTED FURNITURE • 30% OFF SELECTED FURNITURE 40% OFF SELECTED FURNITURE • 50% OFF SELECTED FURNITURE
-  Updated: 2026-11-17T12:00:27Z
+  Updated: 2026-12-02T02:41:08Z
   Total Products: 8
 - [EOFY - 30% OFF SELECTED MIRRORS AND ART CANVASES](https://www.stylemyhome.com.au/collections/eofy-30-off-mirrors-and-art-canvases): 15% OFF IN STOCK DECOR • 15% OFF IN STOCK RUGS • 20% OFF SELECTED LAMPS 30% OFF SELECTED MIRRORS & ART CANVASES • 50% OFF SELECTED MIRRORS & ART CANVASES 15% OFF SELECTED FURNITURE • 20% OFF SELECTED FURNITURE • 30% OFF SELECTED FURNITURE 40% OFF SELECTED FURNITURE • 50% OFF SELECTED FURNITURE
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 24
 - [Last Chance Canvases](https://www.stylemyhome.com.au/collections/last-chance-canvases): Last of the bunch, buy now or never at an amazing ! Several canvases drastically reduced. Others are best sellers but we are making space on our warehouse racks for new stock! Discounts vary by item.
-  Updated: 2026-11-27T03:47:46Z
+  Updated: 2026-12-02T02:41:29Z
   Total Products: 17
 - [Hamptons Farmhouse Cushions](https://www.stylemyhome.com.au/collections/farmhouse-cushion): Discover the perfect blend of rustic charm and comfort with our Hamptons farmhouse cushion collection. Order now and enhance your living space with timeless beauty.
   Updated: 2026-04-30T09:24:30Z
   Total Products: 0
 - [Ottomans and Bench Seats](https://www.stylemyhome.com.au/collections/ottomans-and-bench-seats): Shop stylish ottomans and bench seats at Style My Home. Discover functional and chic seating solutions that add comfort and elegance to any room.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 24
 - [Carver Dining Chairs](https://www.stylemyhome.com.au/collections/carver-dining-chairs): Elevate your dining experience with our Hamptons Carver Dining chair. These dining chairs with arms offer the ultimate in comfort and style. Best known for their placement at the ends of rectangular dining tables or encircling a large round table, they bring an air of sophistication to your dining space.
-  Updated: 2026-06-03T21:48:19Z
+  Updated: 2026-12-01T01:36:59Z
   Total Products: 1
 - [Armchairs](https://www.stylemyhome.com.au/collections/armchairs)
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 13
 - [Outdoor Armchairs](https://www.stylemyhome.com.au/collections/outdoor-occasional-chairs): Shop outdoor armchairs perfect for patios, gardens and poolside spaces. Discover durable, stylish designs for relaxed outdoor living. Australia-wide delivery.
-  Updated: 2026-11-10T21:16:48Z
+  Updated: 2026-11-30T21:34:46Z
   Total Products: 4
 - [Hamptons Outdoor Side Tables](https://www.stylemyhome.com.au/collections/outdoor-side-tables): Discover our exquisite Hamptons outdoor side table collection. Add elegance to your outdoor space with our high-quality and stylish options. Order now at Style My Home.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-11-30T21:35:02Z
   Total Products: 5
 - [Hamptons Outdoor Coffee Tables](https://www.stylemyhome.com.au/collections/outdoor-coffee-tables): Shop our Hamptons outdoor coffee table collection for your patio or garden. Perfect for entertaining guests or enjoying a peaceful morning cup of coffee. Buy now.
-  Updated: 2026-11-11T12:00:21Z
+  Updated: 2026-12-01T12:01:02Z
   Total Products: 4
 - [Hamptons Round Coffee Tables](https://www.stylemyhome.com.au/collections/round-coffee-tables): Complete your living room with a beautifully designed Hamptons round coffee table. Shop our circular coastal coffee tables that create a sense of harmony and balance.
-  Updated: 2026-11-28T04:15:54Z
-  Total Products: 10
+  Updated: 2026-12-03T12:00:29Z
+  Total Products: 9
 - [Hamptons Rectangle Coffee Tables](https://www.stylemyhome.com.au/collections/rectangle-coffee-tables): Shop hamptons coffee tables at Style My Home, a relaxed, coastal centre for your living room. Free delivery across Australia & New Zealand.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 11
 - [ Mirrors](https://www.stylemyhome.com.au/collections/mirrors-1)
   Updated: 2026-10-21T20:28:27Z
   Total Products: 1
 - [Hamptons Small Bedside Tables](https://www.stylemyhome.com.au/collections/hamptons-small-bedside-tables): Shop small bedside tables at Style My Home, the perfect bedside companion for compact rooms. Free delivery across Australia & New Zealand.
-  Updated: 2026-11-28T06:08:53Z
-  Total Products: 12
+  Updated: 2026-12-05T12:00:50Z
+  Total Products: 10
 - [Hamptons Medium Bedside Tables](https://www.stylemyhome.com.au/collections/hamptons-medium-bedside-tables): Discover our carefully handpicked Coastal and Hamptons medium bedside tables that offer functional storage and elegance to perfectly complement your home. Shop now.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-04T12:01:16Z
   Total Products: 18
 - [Hamptons Large Bedside Tables](https://www.stylemyhome.com.au/collections/hamptons-large-bedside-tables): Complete your coastal bedroom with a meticulously crafted Hamptons large bedside tables. Order a Hamptons wide bedside table, perfect for adding storage and style.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 9
+  Updated: 2026-12-05T12:00:50Z
+  Total Products: 11
 - [15% OFF Selected Rug Designs](https://www.stylemyhome.com.au/collections/15-off-selected-rug-designs): Save 15% on selected rug designs at Style My Home. Shop beautiful, high-quality rugs that bring style and comfort to your space at an unbeatable price.
-  Updated: 2026-11-27T12:00:26Z
-  Total Products: 56
+  Updated: 2026-12-05T02:57:10Z
+  Total Products: 54
 - [End of Bed Stoage](https://www.stylemyhome.com.au/collections/end-of-bed-stoage): Shop Hamptons blanket boxes, the perfect end of bed storage solutions that embodies functionality and style. High Quality furniture made to last.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-05T03:02:07Z
   Total Products: 6
 - [Hamptons Bedroom Bench Seats](https://www.stylemyhome.com.au/collections/bedroom-bench-seats): Hamptons bedroom bench seats to use at the end of your bed or just about anywhere in the house. These versatile pieces come in several shapes and sizes and can provide the finishing touch or cosy place to sit on or put your feet up. Update your decor with a comfortable linen upholstered bench today.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-02T04:37:52Z
   Total Products: 10
 - [Hamptons Upholstered Bedheads](https://www.stylemyhome.com.au/collections/hamptons-upholstered-bedheads): Shop our beautiful range of handcrafted Hamptons bedheads to give your bedroom the finishing touch for a luxury aesthetic. Our bedheads are only made from premium 100% linen and are heights for maximum impact. Order a coastal bedhead from our range for an added touch of effortless elegance.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-04T12:01:16Z
   Total Products: 17
 - [Hamptons Wardrobes](https://www.stylemyhome.com.au/collections/hamptons-wardrobes): Our Hamptons wardrobes are a stunning, coastal-inspired storage solution, perfect for those who find beauty in simplicity. Discover our latest wardrobes online.
-  Updated: 2026-11-18T09:33:43Z
+  Updated: 2026-12-01T17:10:47Z
   Total Products: 1
 - [Hamptons Chest Of Drawers](https://www.stylemyhome.com.au/collections/hamptons-chest-of-drawers): Style My Home has a wide range of Hamptons chest of drawers to suit any traditional, coastal, and farmhouse-style home. Available in multiple finishes, sizes and styles. Shop now.
-  Updated: 2026-11-28T04:43:55Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 8
 - [Hamptons Upholstered Bed Frames](https://www.stylemyhome.com.au/collections/upholstered-bed-frames): Hamptons Upholstered Bed Frames for Effortless Elegance Our collection of Hamptons upholstered bed frames blends timeless design with luxurious comfort. These bed frames require assembly. Soft Textures, Classic Silhouettes Discover our Capri linen slipcover bed frames or our sophicated Luna curved bedframe. Comfort That Complements Your Style A well-made upholstered bed offers more than just beauty—it creates a soft, inviting place to unwind. An alternative to buying an ensumble base, it gives a clean look with a matching linen skirt. Tailored for Australian Homes Built with quality and comfort in mind, these upholstered bed frames Australia homeowners love are designed to elevate both traditional and contemporary bedrooms. Explore the Collection Browse our collection of Hamptons upholstered bed frames to find a piece that suits your space.
-  Updated: 2026-06-03T21:49:21Z
+  Updated: 2026-12-01T01:37:11Z
   Total Products: 4
 - [Square Coffee Tables](https://www.stylemyhome.com.au/collections/square-coffee-tables): Shop square coffee tables at Style My Home, a relaxed centre for your living room. Free delivery across Australia & New Zealand. Browse the collection today.
-  Updated: 2026-11-24T03:26:51Z
+  Updated: 2026-12-01T01:37:28Z
   Total Products: 2
 - [Hamptons Round Side Tables](https://www.stylemyhome.com.au/collections/round-side-tables): Add Hamptons charm to your living room with our collection of high quality round side tables. Find the perfect design at Style My Home and order today.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 19
 - [Hamptons Square Side Tables](https://www.stylemyhome.com.au/collections/square-side-tables): Shop square side tables at Style My Home, the perfect finishing touch beside sofa or bed. Free delivery across Australia & New Zealand.
-  Updated: 2026-11-19T05:02:10Z
+  Updated: 2026-12-01T21:04:25Z
   Total Products: 4
 - [Hamptons Console Tables](https://www.stylemyhome.com.au/collections/hamptons-console-tables)
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 34
+  Updated: 2026-12-05T03:35:34Z
+  Total Products: 35
 - [Hamptons Buffets](https://www.stylemyhome.com.au/collections/buffets): We have a wide range of classic Hamptons style buffets to suit your storage needs. Elevate your space with a beautiful Hamptons buffet. Shop now.
-  Updated: 2026-11-28T03:17:30Z
-  Total Products: 16
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 17
 - [Hamptons Sideboards](https://www.stylemyhome.com.au/collections/sideboards): A Hamptons style sideboard is a beautiful and practical storage solution that effortlessly complements coastal-inspired interiors. Order a Hamptons sideboard online.
   Updated: 2026-04-30T09:24:31Z
   Total Products: 0
 - [Hamptons Two Seater Lounges](https://www.stylemyhome.com.au/collections/two-seater-sofas): Relax in style in one of our beautiful Hamptons style lounges, made from 100% linen. Our lounge range focuses on classic and comfortable designs that will never date in soothing seascape colours, perfect for creating a calming oasis.. Whether your are after a more structured rolled arm lounge or the laid back look of a slipcover lounge, we have a style that will complement your home. We have 3 sizes in each range, a 3 seater, 2 seater and armchair.
-  Updated: 2026-11-28T06:13:06Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 6
 - [Hamptons Three Seater Lounge Sofas](https://www.stylemyhome.com.au/collections/three-seater-lounge-sofas): Make your living room even more inviting with a relaxed yet elegant Hamptons style 3 seater sofa. Shop linen three seater sofas inspired by coastal living.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 7
 - [Hamptons Small Entertainment Units](https://www.stylemyhome.com.au/collections/small-entertainment-units): Introduce sophistication to your Hamptons living room with our Hamptons small TV units. Browse an array of coastal TV units and refrsh your space. Shop now.
   Updated: 2024-11-18T00:25:47Z
   Total Products: 0
 - [Hamptons Full Wall Entertainment Units](https://www.stylemyhome.com.au/collections/full-wall-entertainment-units): Achieve the look of built-in cabinetry for a fraction of the cost with our Hamptons full wall entertainment unit. Browse an array of designs and order now at Style My Home.
-  Updated: 2026-11-26T07:33:00Z
+  Updated: 2026-11-30T23:40:09Z
   Total Products: 3
 - [Hamptons Large Entertainment Units](https://www.stylemyhome.com.au/collections/large-entertainment-units): Shop large entertainment units at Style My Home, a considered home for your media and storage. Free delivery across Australia & New Zealand.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 4
 - [Hamptons Bookcases](https://www.stylemyhome.com.au/collections/bookcases): Create a Hamptons style library to showcase your favourite reads. Discover beautiful coastal style bookcases that seamlessly blend aesthetics with functionality.
-  Updated: 2026-11-26T07:34:20Z
+  Updated: 2026-12-01T01:37:08Z
   Total Products: 11
 - [Hamptons Glass Display Cabinets](https://www.stylemyhome.com.au/collections/glass-display-cabinets): Discover the timeless elegance of our Hamptons coastal glass display cabinets. Available in multiple designs and sizes. Shop today.
-  Updated: 2026-11-28T02:54:06Z
+  Updated: 2026-12-05T02:59:34Z
   Total Products: 16
 - [Hamptons Ottomans](https://www.stylemyhome.com.au/collections/hamptons-ottomans-and-foot-rests): Our Hamptons ottomans comes in all shapes and sizes and are a functional piece for many areas in your home including your lounge room, bedroom, dressing table or walk in wardrobe. Shop linen coastal-inspired ottomans in a range of styles.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 15
 - [Hamptons Backless Kitchen Stools](https://www.stylemyhome.com.au/collections/backless-kitchen-stools): Kitchens are the heart of the home, our collection of Hamptons Kitchen Backless Stools are comfortable and stylish. Browse our range today!
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-11-30T21:30:47Z
   Total Products: 3
 - [Hamptons Kitchen Stools With Backs](https://www.stylemyhome.com.au/collections/kitchen-stools-with-backs): Our collection of Hamptons kitchen stools with backs are comfortable, stylish and the perfect addition when socialising indoors. Discover the range today
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-02T12:00:45Z
   Total Products: 6
 - [Hamptons Dining Chairs With Fabric Seats](https://www.stylemyhome.com.au/collections/dining-chairs-with-fabric-seat): Combine style and comfort seamlessly with our Hamptons dining chairs with our 100% linen seats. Explore our range of soothing colours and designs today.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 9
 - [Hamptons Dining Chairs With Rattan Seats](https://www.stylemyhome.com.au/collections/dining-chairs-with-rattan-seat): Elevate your dining space with family-friendly Hamptons chairs. Durable rattan seats are easy to clean, with white or oak frames for timeless style.
-  Updated: 2026-11-19T12:00:24Z
+  Updated: 2026-12-01T01:37:08Z
   Total Products: 2
 - [Silver or Gold Tray](https://www.stylemyhome.com.au/collections/silver-or-gold-tray)
-  Updated: 2026-11-10T21:24:43Z
+  Updated: 2026-12-02T02:45:41Z
   Total Products: 2
 - [Affordable Hamptons Flatpack Furniture](https://www.stylemyhome.com.au/collections/affordable-hamptons-flatpack-furniture): Get the Hamptons look for less! By popular request, we have designed a stunning yet affordable Hamptons range.
-  Updated: 2026-11-24T12:00:29Z
+  Updated: 2026-11-30T12:00:36Z
   Total Products: 2
 - [Spring Decor Collection](https://www.stylemyhome.com.au/collections/spring-decor-collection): Spring Decor Collection. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 203
 - [Warehouse-60% off](https://www.stylemyhome.com.au/collections/warehouse-60-off): Shop the Warehouse  at Style My Home and save up to 60% on selected furniture and decor. Don't miss out on incredible deals to transform your space!
   Updated: 2026-04-30T09:24:32Z
   Total Products: 0
 - [Gift Ideas Under $100](https://www.stylemyhome.com.au/collections/gift-ideas-under-100): Gift Ideas Under $100. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-27T12:00:28Z
-  Total Products: 167
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 150
 - [Gift ideas Under $200 - not in use](https://www.stylemyhome.com.au/collections/gift-ideas-under-200): Gift ideas Under $200. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 35
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 33
 - [Christmas Shopping](https://www.stylemyhome.com.au/collections/christmas-shopping): Christmas Shopping. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 308
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 264
 - [Hamptons vases or vessels](https://www.stylemyhome.com.au/collections/vessels): Vessels. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 18
 - [Black Friday Furniture ](https://www.stylemyhome.com.au/collections/black-friday-furniture)
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 108
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 109
 - [15% OFF Selected Cushions](https://www.stylemyhome.com.au/collections/15-off-selected-cushions): Enjoy 15% off selected cushions at Style My Home. Shop stylish and comfortable cushions to add color, texture, and personality to your home decor.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 30
 - [Gift Ideas Under $200](https://www.stylemyhome.com.au/collections/christmas-gifts-under-200): Gift Ideas Under $200. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 62
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 60
 - [Back to School 2022](https://www.stylemyhome.com.au/collections/back-to-school-2022)
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 12
 - [Handcrafted Marble Collection](https://www.stylemyhome.com.au/collections/handcrafted-marble-collection): Elevate your space with our handcrafted solid white marble decor collection, featuring bowls, bookends, sculptures, and vessels in stunning designs. Meticulously crafted in India, each piece is unique, showcasing the timeless elegance of marble. Embrace the natural variations that occur, adding to the individuality of your marble decor. Dive deeper into the beauty of marble with insights from our blog: https://www.stylemyhome.com.au/a/blog/the-beauty-of-marble
-  Updated: 2026-11-23T12:00:35Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 18
 - [Handcrafted Bone Inlay Collection](https://www.stylemyhome.com.au/collections/handcrafted-bone-inlay-collection): Shop the Handcrafted Bone Inlay Collection at Style My Home. Discover exquisite, artisanal pieces that bring elegance and timeless beauty to your home decor
-  Updated: 2026-11-19T05:02:21Z
+  Updated: 2026-12-05T03:29:36Z
   Total Products: 21
 - [Adirondack Outdoor Furniture](https://www.stylemyhome.com.au/collections/adirondack-outdoor): Shop Adirondack chairs and outdoor timber lounge chairs with wide arms and relaxed comfort. Perfect for decks, patios and poolside spaces Australia-wide.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-01T21:04:18Z
   Total Products: 9
 - [New Canvas Range](https://www.stylemyhome.com.au/collections/new-canvas-range): Our new canvases have landed! This features some of our best sellers and lots of beautiful new designs...
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 102
 - [Bedheads and Benches](https://www.stylemyhome.com.au/collections/bedheads-and-benches): Explore our collection of bedheads and benches at Style My Home. Find stylish, functional pieces to elevate your bedroom and add comfort to your space.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 25
 - [Hamptons Anti Slip Rug Underlays](https://www.stylemyhome.com.au/collections/rug-underlays): Prevent slips and falls with Hamptons rug underlays designed to keep your rugs in place and provide additional protection to your floors. Order now at Style My Home.
-  Updated: 2026-10-07T11:00:44Z
+  Updated: 2026-11-29T12:00:34Z
   Total Products: 2
 - [Burleigh Consoles - $200 OFF ](https://www.stylemyhome.com.au/collections/burleigh-consoles-200-off-): For a limited time we are taking $200 off our best  console design to make space in our warehouse.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-02T05:54:07Z
   Total Products: 1
 - [Hamptons Linen & Cotton Sheet Sets](https://www.stylemyhome.com.au/collections/sheet-set): Crafted with a blend of quality materials, our coastal bed sheets offer a soft and luxurious feel. Choose from a range of designs and neutral colours. Shop now.
-  Updated: 2026-11-18T09:33:55Z
+  Updated: 2026-12-02T02:45:02Z
   Total Products: 4
 - [Doona set](https://www.stylemyhome.com.au/collections/doona-set): Our Threads by Style my home doona sets are made from linen cotton and are on their way.
-  Updated: 2026-11-24T12:00:29Z
+  Updated: 2026-12-02T02:45:24Z
   Total Products: 6
 - [Hamptons Linen & Cotton Throws](https://www.stylemyhome.com.au/collections/hamptons-linen-cotton-throws): No coastal-inspired lounge room or bedroom is complete without a Hamptons throw. Snuggle up with a lightweight and soft Hamptons throw blanket. Shop now.
-  Updated: 2026-11-17T12:00:28Z
+  Updated: 2026-12-02T02:45:20Z
   Total Products: 4
 - [Hamptons Threads Cushions](https://www.stylemyhome.com.au/collections/threads-cushion): Transform your bed or sofa with a Hamptons Threads cushion display. Explore our exclusive collection featuring an array of colours, patterns, and sizes. Shop now.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 35
 - [Napkin](https://www.stylemyhome.com.au/collections/throws-1)
   Updated: 2024-11-12T11:32:17Z
   Total Products: 0
 - [Hamptons Linen Bedding](https://www.stylemyhome.com.au/collections/hamptons-bedding): Our range of Hamptons bedding are made from the perfect blend of cotton and linen, making for the ultimate sleeping experience year round. Explore our coastal bedding sets online and select your favourite.
-  Updated: 2026-11-24T12:00:29Z
+  Updated: 2026-12-02T02:45:24Z
   Total Products: 16
 - [Canvases Coming Soon](https://www.stylemyhome.com.au/collections/canvases-coming-soon): Our latest range of canvases are on their way! ETA is approx end of June.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 59
 - [EOFY  - Office](https://www.stylemyhome.com.au/collections/office-eofy-)
-  Updated: 2026-11-26T07:39:59Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 4
 - [30% off or more furniture](https://www.stylemyhome.com.au/collections/heavily-discounted)
-  Updated: 2026-11-25T02:45:29Z
+  Updated: 2026-12-01T01:37:11Z
   Total Products: 9
 - [Mother's day Edit](https://www.stylemyhome.com.au/collections/mothers-day-edit): Mother's day Edit. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-25T12:00:23Z
+  Updated: 2026-12-04T12:01:16Z
   Total Products: 24
 - [Mother's Day Edit](https://www.stylemyhome.com.au/collections/mothers-day-edit-2022): Mother's Day Edit. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 194
 - [Hamptons Velvet Cushions](https://www.stylemyhome.com.au/collections/velvet-cushion): Discover the epitome of comfort with our exquisite Hamptons velvet cushion collection. Available in an array of colours and sizes. Order now and elevate your decor.
-  Updated: 2026-11-24T12:00:29Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 12
 - [Hamptons Abstract Canvases](https://www.stylemyhome.com.au/collections/abstract-canvases): Shop abstract canvas wall art in timeless Hamptons style. Discover coastal tones, textured finishes and modern designs to elevate your home. Australia-wide delivery.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 48
 - [Hamptons Nautical Canvases](https://www.stylemyhome.com.au/collections/nautical-canvases): Looking to elevate your decor? Our Hamptons nautical canvases add a calming and refined touch to any room.  Order now and transform your space with coastal elegance.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 20
 - [Countryside Canvases](https://www.stylemyhome.com.au/collections/countryside-canvases): Add a rustic touch to your walls with our  Hamptons countryside canvases. Create a cosy and inviting atmosphere, inspired by the tranquillity of rural life. Order now.
-  Updated: 2026-11-23T12:00:34Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 20
 - [Hamptons Seascape Decorative Canvases](https://www.stylemyhome.com.au/collections/seascape-canvases): Infuse your space with coastal vibes and enjoy a touch of beachfront bliss with our Hamptons seascape canvases. Explore the collection now and take your pick.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-03T12:00:29Z
   Total Products: 49
 - [Hamptons Floral Canvases](https://www.stylemyhome.com.au/collections/floral-canvases): Shop floral canvas wall art in timeless Hamptons style. Discover hydrangeas, soft pastels and bold blooms to elevate your home. Australia-wide delivery.
-  Updated: 2026-11-25T01:48:07Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 30
 - [Sheet Set Collections](https://www.stylemyhome.com.au/collections/sheet-set-1): Sheet Set Collections. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-18T09:33:55Z
+  Updated: 2026-12-02T02:45:02Z
   Total Products: 4
 - [Hamptons Linen & Cotton Quilt Cover Sets](https://www.stylemyhome.com.au/collections/linen-cotton-quilt-cover-sets): Our range of Hamptons quilt covers are made from the perfect blend of cotton and linen, making for the ultimate sleeping experience year round.
-  Updated: 2026-11-24T12:00:29Z
+  Updated: 2026-12-02T02:45:24Z
   Total Products: 6
 - [Hamptons Small Console Tables](https://www.stylemyhome.com.au/collections/small-consoles): Shop small console tables perfect for narrow hallways and entryways. Discover stylish, space-saving designs with elegant finishes. Australia-wide delivery.
-  Updated: 2026-11-19T05:02:26Z
+  Updated: 2026-12-01T01:37:28Z
   Total Products: 5
 - [Our Favourite Pet Friendly Rugs](https://www.stylemyhome.com.au/collections/our-favourite-pet-friendly-rugs): Browse our favourite pet-friendly rugs at Style My Home. Discover durable, stylish rugs that are both comfortable and practical for homes with pets
-  Updated: 2026-11-27T12:00:26Z
-  Total Products: 50
+  Updated: 2026-12-05T02:57:10Z
+  Total Products: 48
 - [Seascape Decorative Canvas](https://www.stylemyhome.com.au/collections/seascape-decorative-canvas): Seascape Decorative Canvas. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-02T02:41:20Z
   Total Products: 17
 - [Countryside decorative canvases](https://www.stylemyhome.com.au/collections/countryside-decorative-canvases): Countryside decorative canvases. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-23T12:00:34Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 10
 - [Floral decorative canvase](https://www.stylemyhome.com.au/collections/floral-decorative-canvase): Floral decorative canvase. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-23T12:00:34Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 13
 - [Nautical decorative canvases](https://www.stylemyhome.com.au/collections/nautical-decorative-canvases): Nautical decorative canvases. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-02T02:41:20Z
   Total Products: 9
 - [Decor and tray ](https://www.stylemyhome.com.au/collections/decor-and-tray-): Decor . Selected lines only. We are making space before we move warehouse. Discounts vary by item.
-  Updated: 2026-11-25T12:00:23Z
+  Updated: 2026-12-03T12:00:28Z
   Total Products: 28
 - [50% off decor](https://www.stylemyhome.com.au/collections/50-off-decor): Save 50% on select decor items at Style My Home. Shop stylish furniture, accessories, and decor at incredible prices while stocks last!
-  Updated: 2026-11-27T00:11:46Z
+  Updated: 2026-12-03T12:00:28Z
   Total Products: 39
 - [EOFY Bedside](https://www.stylemyhome.com.au/collections/eofy-bedside): 15% off in stock bedsides
-  Updated: 2026-11-28T03:17:30Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 22
 - [EOFY Bedheads](https://www.stylemyhome.com.au/collections/eofy-bedheads): 15% off in stock bedheads
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-01T21:04:30Z
   Total Products: 9
 - [EOFY End of Bed & Bench Seats](https://www.stylemyhome.com.au/collections/eofy-end-of-bed-bench-seats): 15% off in stock ottomans
-  Updated: 2026-11-21T12:00:27Z
+  Updated: 2026-11-30T21:40:14Z
   Total Products: 4
 - [EOFY Occasional Chairs](https://www.stylemyhome.com.au/collections/eofy-occasional-chairs)
-  Updated: 2026-11-10T21:07:26Z
+  Updated: 2026-11-30T21:32:59Z
   Total Products: 1
 - [EOFY Dining Tables](https://www.stylemyhome.com.au/collections/eofy-dining-tables): 15% off in stock dining tables
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T17:36:32Z
   Total Products: 14
 - [EOFY Dining Chairs & Kitchen Stools](https://www.stylemyhome.com.au/collections/eofy-dining-chairs): 15% off in stock dining chairs
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-01T12:01:02Z
   Total Products: 7
 - [EOFY Furniture 30% OFF Items](https://www.stylemyhome.com.au/collections/eofy-furniture-30-off-items)
-  Updated: 2026-11-25T02:45:29Z
+  Updated: 2026-12-01T01:37:11Z
   Total Products: 9
 - [EOFY Linen](https://www.stylemyhome.com.au/collections/eofy-linen): EOFY Linen. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 35
 - [EOFY Lamp 30%](https://www.stylemyhome.com.au/collections/eofy-lamps): EOFY Lamps. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 31
 - [End of line decor](https://www.stylemyhome.com.au/collections/end-of-line-decor): End of Line Decor: Discover unique pieces in our End of Line Decor collection. Limited stock at discounted prices.​Style My Home
-  Updated: 2026-11-25T12:00:23Z
+  Updated: 2026-12-03T12:00:28Z
   Total Products: 27
 - [End of Line Trays](https://www.stylemyhome.com.au/collections/end-of-line-trays): Explore our End of Line Trays collection at Style My Home. Shop discounted, high-quality trays to elevate your home’s functionality and style.
   Updated: 2026-10-29T11:00:23Z
   Total Products: 1
 - [EOFY 15% OFF Furniture](https://www.stylemyhome.com.au/collections/eofy-15-off-furniture): EOFY 15% OFF Furniture. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 80
 - [EOFY Ginger Jars](https://www.stylemyhome.com.au/collections/eofy-gnger-jars)
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 28
 - [EOFY Rattan](https://www.stylemyhome.com.au/collections/eofy-tray): EOFY Rattan. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 56
 - [EOFY Decor](https://www.stylemyhome.com.au/collections/eofy-decor): EOFY Decor. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 161
 - [EOFY Buffet](https://www.stylemyhome.com.au/collections/eofy-buffet)
-  Updated: 2026-11-25T12:00:23Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 8
 - [EOFY Consoles](https://www.stylemyhome.com.au/collections/eofy-consoles)
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-11-30T21:33:59Z
   Total Products: 9
 - [EOFY Decorative](https://www.stylemyhome.com.au/collections/eofy-decorative): EOFY Decorative. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-24T12:00:29Z
+  Updated: 2026-11-30T12:00:36Z
   Total Products: 6
 - [EOFY Desk](https://www.stylemyhome.com.au/collections/eofy-desk)
-  Updated: 2026-11-19T05:02:19Z
+  Updated: 2026-12-01T01:37:22Z
   Total Products: 3
 - [Lamp 30% off](https://www.stylemyhome.com.au/collections/lamp-30-off): Lamp 30% off. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 31
 - [EOFY Ottomans](https://www.stylemyhome.com.au/collections/eofy-ottomans)
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-02T04:37:52Z
   Total Products: 8
 - [EOFY Lamp](https://www.stylemyhome.com.au/collections/eofy-lamp): EOFY Lamp. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 31
 - [EOFY Outdoor](https://www.stylemyhome.com.au/collections/eofy-outdoor)
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 9
 - [15% off Cushions](https://www.stylemyhome.com.au/collections/15-off-cushions): Enjoy 15% off select cushions at Style My Home. Add comfort and color to your living space with our wide selection of stylish cushions
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 123
 - [EOFY canvas 30%](https://www.stylemyhome.com.au/collections/eofy-canvas-30): EOFY canvas 30%. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-25T01:48:07Z
+  Updated: 2026-12-02T02:41:25Z
   Total Products: 15
 - [SMH ALL](https://www.stylemyhome.com.au/collections/smh-all): SMH ALL. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 2222
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 2226
 - [Hamptons Medium Console Tables](https://www.stylemyhome.com.au/collections/medium-consoles): Shop medium console tables in timeless Hamptons style. Ideal for hallways and entryways, offering the perfect balance of style and storage. Australia-wide delivery.
-  Updated: 2026-11-24T12:00:29Z
-  Total Products: 12
+  Updated: 2026-12-05T03:35:34Z
+  Total Products: 13
 - [Hamptons Large Console Tables](https://www.stylemyhome.com.au/collections/large-console): Blend coastal style and modern sophistication with our Hamptons large console tables. Explore our high quality range and shop today.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-01T21:04:32Z
   Total Products: 9
 - [Hamptons Medium Entertainment Units](https://www.stylemyhome.com.au/collections/medium-entertainment-unit): Create a gorgeous focal point in your living space with our beautifully crafted coastal TV units. Explore stunning Hamptons-style entertainment units and order now.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-01T01:37:11Z
   Total Products: 3
 - [Hamptons Framed Sea Fans](https://www.stylemyhome.com.au/collections/framed-sea-fan): Adorn your walls with our Hamptons framed sea fan collection. Discover unique and elegant sea fan art and elevate your interior. Order now at Style My Home.
-  Updated: 2026-11-21T12:00:27Z
+  Updated: 2026-12-04T12:01:17Z
   Total Products: 2
 - [Oasis Outdoor Range](https://www.stylemyhome.com.au/collections/oasis-outdoor-range)
-  Updated: 2026-11-21T12:00:27Z
+  Updated: 2026-12-01T12:01:02Z
   Total Products: 5
 - [Our top spring must have items....](https://www.stylemyhome.com.au/collections/our-top-spring-must-have-items): Spring is here! Most of us love it when Spring finally arrives as we embrace the thought of the warmer entertaining season ahead.. For many of us it is also a time to rejuvenate our homes and do a Spring Clean. Here are some some of our top tips to embrace the Spring season in your home. Read our blog here. https://www.stylemyhome.com.au/a/blog/top-spring-must-haves
-  Updated: 2026-11-27T12:00:26Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 34
 - [Hamptons Mother Of Pearl Trays](https://www.stylemyhome.com.au/collections/mother-of-pearl-trays): Add a touch style to your home with our gorgeous  handmade mother of pearl tray. Find the perfect design and colour for your home and order a mother of pearl tray now.
-  Updated: 2026-11-25T12:00:23Z
+  Updated: 2026-12-04T12:01:16Z
   Total Products: 16
 - [Hamptons Bone Trays](https://www.stylemyhome.com.au/collections/bone-tray): Adorn a table, mantel, or shelf with a beautifully handcrafted Hamptons bone tray from our collection. Explore now and take your pick. No two pieces are the same!
-  Updated: 2026-11-19T05:02:22Z
+  Updated: 2026-12-03T01:05:05Z
   Total Products: 8
 - [Hamptons Rattan Trays](https://www.stylemyhome.com.au/collections/rattan-tray): Serve refreshments in style or create a stunning centrepiece with our beautifully handcrafted rattan trays, available in a range of shapes, sizes, and colours. Shop now.
-  Updated: 2026-11-21T12:00:27Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 10
 - [Hamptons Marble Trays](https://www.stylemyhome.com.au/collections/marble-trays): Showcase your jewellery or enhance your coffee table or console with our Hamptons marble tray collection. Shop now and bring luxury and elegance to your interior.
-  Updated: 2026-11-18T09:33:36Z
+  Updated: 2026-12-02T02:44:43Z
   Total Products: 3
 - [Hamptons Silver Trays](https://www.stylemyhome.com.au/collections/silver-tray): Elevate your coffee table, console or bookcase decor with an elegant Hamptons silver tray. Choose from an array of stunning designs online at Style My Home.
-  Updated: 2026-11-27T12:00:28Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 7
 - [Rattan and Mother or Pearl Container](https://www.stylemyhome.com.au/collections/rattan-and-mother-or-pearl-container): We have a new container arriving October 2022.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 20
 - [Spring Essentials](https://www.stylemyhome.com.au/collections/spring-essentials): Spring Essentials. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 228
 - [Hamptons Large Artworks](https://www.stylemyhome.com.au/collections/large-canvases): Discover our range of large hand painted Hamptons Artwork that is affordable and easy to hang. Choose from a variety of designs, shapes and sizes to suit your space.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 72
 - [Regency Range](https://www.stylemyhome.com.au/collections/regency-collection): The Regency Range continues to be one of our most comprehensive collections, offering the coveted classic square moulding under the top profile. This is a classic and practical choice for every room, whether you're furnishing a bedroom, living space, or entryway, this range provides the perfect balance of beauty and function. Read more about what makes this range special in our blog https://www.stylemyhome.com.au/a/blog/regency-range-spotlight
-  Updated: 2026-11-28T04:43:55Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 21
 - [Elliot Range](https://www.stylemyhome.com.au/collections/elliot-collection): Decorate your home with quality Hamptons bedside tables. Our 'Elliot' bedside tables come in small, medium and large sizes and available in a range of finishes.
-  Updated: 2026-11-25T12:00:23Z
-  Total Products: 5
+  Updated: 2026-12-04T12:01:17Z
+  Total Products: 6
 - [Dining chair with fabric seats](https://www.stylemyhome.com.au/collections/dining-chair-with-fabric-seats): Dining chair with fabric seats. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-26T12:00:25Z
+  Updated: 2026-12-05T12:00:50Z
   Total Products: 9
 - [Gift Ideas under $50](https://www.stylemyhome.com.au/collections/gift-ideas-under-50): Gift Ideas under $50. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 68
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 45
 - [Gift Ideas under $150](https://www.stylemyhome.com.au/collections/gift-ideas-under-150): Ideas under $150. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
-  Total Products: 48
+  Updated: 2026-12-06T12:00:34Z
+  Total Products: 43
 - [Black Friday Lighting & Homewares- 20% off](https://www.stylemyhome.com.au/collections/black-friday-decor): Black Friday Homewares. Need help styling your home? Our Hamptons stylists offer services which include home visits or virtual consultations.
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 186
 - [Black Friday Bedroom](https://www.stylemyhome.com.au/collections/black-friday-bedroom)
-  Updated: 2026-11-28T12:00:31Z
+  Updated: 2026-12-06T12:00:34Z
   Total Products: 38
 
 ## Blogs
@@ -2617,7 +2593,7 @@ No subsidised interstate shipping to QLD. Contact o
 - [Shop The Look](https://www.stylemyhome.com.au/pages/shop-the-look)
   Updated: 2025-12-29T09:57:01Z
 - [Frequently Asked Questions](https://www.stylemyhome.com.au/pages/avada-faqs): .main-page-title.page-title { display: none !important; } .avada-loading { display: none; text-align: center; padding: 40px; font-size: 16px; color...
-  Updated: 2026-01-14T13:18:23Z
+  Updated: 2026-11-29T11:01:55Z
 - [Buy Now, Pay Later](https://www.stylemyhome.com.au/pages/buy-now-pay-later): Buy Now, Pay Later: Style Today, Pay Your Way At Style My Home, we believe you shouldn’t have to wait to create your dream sanctuary. Whether you a...
   Updated: 2026-02-16T14:13:04Z
 - [Brisbane Warehouse : Whats Left](https://www.stylemyhome.com.au/pages/brisbane-warehouse--whats-left)
