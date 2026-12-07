@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2019-11-25T17:04:18Z
 - Contact Email: support@wellingtonempire.com
-- Updated At: 2026-11-30T00:57:23.128Z
+- Updated At: 2026-12-07T01:09:17.310Z
 
 ## Products
 
@@ -1053,36 +1053,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S12509fce45c5402683f4f9b3c4eb5416Y.webp?v=1764256166
   Price: $257.95 USD
-- [60ml Mini Dessert Cups with Spoons – Reusable Square Tasting Bowls for Pudding, Yogurt, Appetizers & Party Desserts](https://www.wellingtonempire.com/products/60ml-dessert-bowl-with-spoon-set-square-mini-dessert-cups-disposable-supplies-reusable-accessories-for-tasting-pudding-yogurt): Elevate your dessert presentation with our 60ml Mini Dessert Bowl and Spoon Set, perfect for parties, events, tasting samples, and elegant dessert displays. These modern square cups are made from high-quality, food-grade material that is durable, reusable, and easy to clean. Ideal for serving pudding, yogurt, mousse, parfaits, jelly, snacks, appetizers, and mini treats, these small dessert cups add a professional touch to any occasion. Lightweight, stylish, and convenient, they are a must-have for caterers, bakeries, home entertainers, and dessert lovers. Whether you're hosting a birthday, wedding, baby shower, buffet, or tasting event, these mini dessert cups deliver a clean and polished presentation every time. SPECIFICATIONS Brand Name: MOJOYCE Hign-concerned Chemical: None Material: Plastic Origin: Mainland China
-  Updated: 2026-09-05T12:46:06Z
-  Vendor: Generic
-  Product Type: Mini Dessert Cups / Tasting Cups Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S4e9d0ebf0fe94e30b63004a81afa0c53q.webp?v=1764256167
-  - [spain](https://www.wellingtonempire.com/products/60ml-dessert-bowl-with-spoon-set-square-mini-dessert-cups-disposable-supplies-reusable-accessories-for-tasting-pudding-yogurt?variant=52045355811105)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S4e9d0ebf0fe94e30b63004a81afa0c53q.webp?v=1764256167
-    Price: $33.95 USD
-  - [france](https://www.wellingtonempire.com/products/60ml-dessert-bowl-with-spoon-set-square-mini-dessert-cups-disposable-supplies-reusable-accessories-for-tasting-pudding-yogurt?variant=52045355843873)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S4e9d0ebf0fe94e30b63004a81afa0c53q.webp?v=1764256167
-    Price: $38.95 USD
-  - [Australia](https://www.wellingtonempire.com/products/60ml-dessert-bowl-with-spoon-set-square-mini-dessert-cups-disposable-supplies-reusable-accessories-for-tasting-pudding-yogurt?variant=52045355876641)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S4e9d0ebf0fe94e30b63004a81afa0c53q.webp?v=1764256167
-    Price: $31.95 USD
-  - [United States](https://www.wellingtonempire.com/products/60ml-dessert-bowl-with-spoon-set-square-mini-dessert-cups-disposable-supplies-reusable-accessories-for-tasting-pudding-yogurt?variant=52045355909409)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S4e9d0ebf0fe94e30b63004a81afa0c53q.webp?v=1764256167
-    Price: $50.95 USD
-- [Professional 22-Piece Icing Set – Stainless Steel Nozzles & Cutters with Storage Box | Durable, Easy-Clean, Dishwasher-Safe Baking Decor Kit](https://www.wellingtonempire.com/products/professional-icing-set-22-pieces-includes-nozzles-cutters-storage-box-durable-stainless-steel-easy-clean-dishwasher-safe): Create beautiful cakes, cupcakes, cookies, and pastries with this Professional 22-Piece Icing Set, perfect for beginners and expert bakers alike. This complete decorating kit includes high-quality stainless steel nozzles, decorating cutters, and a convenient storage box to keep everything organized and ready for use. Designed for precision, durability, and ease of cleaning, this set helps you achieve stunning designs with minimal effort. The nozzles are made from food-grade stainless steel—rust-resistant, reusable, and dishwasher safe—ensuring long-lasting performance for all your baking projects. Whether you’re piping borders, writing messages, or creating floral decorations, this icing set provides endless creativity for home baking, celebrations, and professional cake decorating. • 22-Piece Complete Icing Set – Includes stainless steel nozzles, decorating cutters, and a storage box. • Premium Stainless Steel Tips – Durable, rust-proof, and ideal for precision cake and cupcake decorating. • Multi-Purpose Decorating Tools – Perfect for frosting cakes, piping borders, flowers, lettering, and detailed designs. • Easy to Clean – Dishwasher-safe stainless steel ensures quick and hassle-free cleanup. • Organized Storage Box – Keeps all nozzles and cutters neatly arranged and easy to access. • Perfect for Beginners & Professionals – Simple enough for novices, powerful enough for skilled decorators. • Food-Grade Materials – Safe, hygienic, and built for long-term baking use. • Endless Creative Possibilities – Great for cakes, cookies, pastries, cupcakes, biscuits, and celebration desserts. • Lightweight & Comfortable Use – Helps reduce hand fatigue during detailed frosting work. • Great Gift Idea – Perfect for bakers, cake decorators, and DIY baking enthusiasts. SPECIFICATIONS Brand Name: XMSJ Cookie Tools Type: Cookie Presses & Icing Sets Feature: Eco-Friendly High-concerned chemical: None Material: Stainless Steel Model Number: * Origin: Mainland China Type: Cookie Tools
-  Updated: 2026-09-05T09:58:54Z
-  Vendor: Generic
-  Product Type: Baking Decoration Set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/Sa6c1369e78a545b6b5d9243af93d3542Q.webp?v=1764256168
-  Price: $159.95 USD
-[List Continued](https://www.wellingtonempire.com/a/llms-agent/llms.txt?shop=wellington-sports.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDE5NDI2MTczNzc2MSwibGFzdF92YWx1ZSI6IjEwMTk0MjYxNzM3NzYxIn0%3D)
+[List Continued](https://www.wellingtonempire.com/a/llms-agent/llms.txt?shop=wellington-sports.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDE5NDI2MTQ3NTYxNywibGFzdF92YWx1ZSI6IjEwMTk0MjYxNDc1NjE3In0%3D)
 
 ## Collections
 
@@ -1656,6 +1627,42 @@
     Author: Wellington Empire
   - [Why Choosing the Right Cutting Board Matters More Than You Think](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/why-choosing-the-right-cutting-board-matters-more-than-you-think): Why Choosing the Right Cutting Board Matters More Than You Think
     Updated: 2026-11-30T00:47:19Z
+    Author: Wellington Empire
+  - [From Farmhouse to Futuristic: A Comparative Look at Kitchen Designs](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/from-farmhouse-to-futuristic-a-comparative-look-at-kitchen-designs): From Farmhouse to Futuristic: A Comparative Look at Kitchen Designs
+    Updated: 2026-12-01T00:42:40Z
+    Author: Wellington Empire
+  - [Exploring Cost-Effective Protein Sources for Your Meals](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/exploring-cost-effective-protein-sources-for-your-meals): Exploring Cost-Effective Protein Sources for Your Meals
+    Updated: 2026-12-02T00:09:23Z
+    Author: Wellington Empire
+  - [Top 10 Essential Tools Every Kitchen Needs for Beginners](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/top-10-essential-tools-every-kitchen-needs-for-beginners): Top 10 Essential Tools Every Kitchen Needs for Beginners
+    Updated: 2026-12-02T00:46:05Z
+    Author: Wellington Empire
+  - [Overcoming Common Kitchen Challenges with Budget-Friendly Solutions](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/overcoming-common-kitchen-challenges-with-budget-friendly-solutions): Overcoming Common Kitchen Challenges with Budget-Friendly Solutions
+    Updated: 2026-12-03T00:42:50Z
+    Author: Wellington Empire
+  - [Building an Easy and Nutritious Salad Bar Routine](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/building-an-easy-and-nutritious-salad-bar-routine): Building an Easy and Nutritious Salad Bar Routine
+    Updated: 2026-12-04T00:09:51Z
+    Author: Wellington Empire
+  - [A Comprehensive Guide to Understanding Spices in Cooking](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/a-comprehensive-guide-to-understanding-spices-in-cooking): A Comprehensive Guide to Understanding Spices in Cooking
+    Updated: 2026-12-04T00:48:46Z
+    Author: Wellington Empire
+  - [Exploring the World of Cheese: Types and Tasting Guides](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/exploring-the-world-of-cheese-types-and-tasting-guides): Exploring the World of Cheese: Types and Tasting Guides
+    Updated: 2026-12-05T00:07:31Z
+    Author: Wellington Empire
+  - [How to Organize Your Pantry for Maximum Efficiency](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/how-to-organize-your-pantry-for-maximum-efficiency): How to Organize Your Pantry for Maximum Efficiency
+    Updated: 2026-12-05T00:41:54Z
+    Author: Wellington Empire
+  - [Make the Most of Farmers Markets: A How-to Approach](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/make-the-most-of-farmers-markets-a-how-to-approach): Make the Most of Farmers Markets: A How-to Approach
+    Updated: 2026-12-06T00:09:05Z
+    Author: Wellington Empire
+  - [Answering Popular Queries on Kitchen Safety Practices](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/answering-popular-queries-on-kitchen-safety-practices): Answering Popular Queries on Kitchen Safety Practices
+    Updated: 2026-12-06T00:30:50Z
+    Author: Wellington Empire
+  - [Solving Common Cooking Mistakes: Tips and Tricks](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/solving-common-cooking-mistakes-tips-and-tricks): Solving Common Cooking Mistakes: Tips and Tricks
+    Updated: 2026-12-07T00:22:39Z
+    Author: Wellington Empire
+  - [A Checklist for Planning the Perfect Meal-Prep Routine](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/a-checklist-for-planning-the-perfect-meal-prep-routine): A Checklist for Planning the Perfect Meal-Prep Routine
+    Updated: 2026-12-07T00:45:47Z
     Author: Wellington Empire
 - [2026 Tips & Tricks](https://www.wellingtonempire.com/blogs/2026-tips-tricks)
   - [Top 10 Must-Have Kitchen Gadgets in 2026: Upgrade Your Cooking Game](https://www.wellingtonempire.com/blogs/2026-tips-tricks/top-10-must-have-kitchen-gadgets-in-2026-upgrade-your-cooking-game): <p>Upgrade your kitchen in 2026 with the top 10 must-have kitchen gadgets every home cook needs. From smart multi-function cookers to high-speed blenders, these innovative tools save time, improve meal prep, and make cooking more enjoyable. Discover trending gadgets that combine efficiency, versatility, and style while exploring our <a href="https://www.wellingtonempire.com/collections/kitchen-tools-gadgets" target="_blank" rel="noopener">Kitchen Tools &amp; Gadgets</a>, <a href="https://www.wellingtonempire.com/collections/prep-tools" target="_blank" rel="noopener">Prep Tools</a> and <a href="https://www.wellingtonempire.com/collections/storage-organisation">Storage &amp; Organisation</a> collections. Make your kitchen smarter and more functional in 2026!</p>
