@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-04T23:01:09Z
 - Contact Email: jeremymcanally@gmail.com
-- Updated At: 2026-11-30T00:23:41.114Z
+- Updated At: 2026-12-07T00:30:57.341Z
 
 ## Products
 
@@ -79,7 +79,7 @@
     Image: https://cdn.shopify.com/s/files/1/0730/8604/2200/files/all-over-print-womens-rash-guard-white-front-6a2242ad26161.png?v=1780630199
     Price: $50.00 USD
 - [Dancing Corpse Tee](https://sweatygambeson.com/products/dancing-corpse-tee): Pseudo-Hans Döbringer may have mocked flamboyant fencing instructors as Leichmeisters (a play on dance/corpse masters), but we all know the core of all fencing is to be fancy. This is the heaviest, boxiest tee we have, built to outlive its wearer (low bar, given the artwork).
-  Updated: 2026-11-28T08:33:55Z
+  Updated: 2026-12-06T20:52:46Z
   Vendor: The Sweaty Gambeson
   Product Type: 
   Availability: Available
@@ -1534,7 +1534,7 @@
     Availability: Available
     Price: $72.00 USD
 - [Longsword Jacquard Cardigan (Brown)](https://sweatygambeson.com/products/longsword-jacquard-cardigan-brown): For when you want to project both Mr. Rogers and Mr. Fiore, don this casually martial piece.
-  Updated: 2026-08-29T01:21:14Z
+  Updated: 2026-12-03T19:30:16Z
   Vendor: The Sweaty Gambeson
   Product Type: 
   Availability: Available
@@ -1866,7 +1866,7 @@
   Updated: 2026-11-19T12:20:16Z
   Total Products: 9
 - [Apparel](https://sweatygambeson.com/collections/apparel): HEMA-themed apparel rated for longsword and grocery run alike: heavyweight tees, four-way-stretch rash guards, hoodies, and jacquard knitwear. Made to order, shipped worldwide.
-  Updated: 2026-11-19T12:20:16Z
+  Updated: 2026-12-04T12:28:11Z
   Total Products: 32
 - [Stickers and Patches](https://sweatygambeson.com/collections/patches-and-stickers): Embroidered patches and weatherproof die-cut stickers with a HEMA bent. Iron-on, sew-on, or Velcro. The merit badges your fencing club would never sanction.
   Updated: 2026-11-19T12:20:16Z
