@@ -6,7 +6,7 @@
 - Timezone: Africa/Casablanca
 - Created At: 2026-06-20T20:18:48Z
 - Contact Email: gelnext1@gmail.com
-- Updated At: 2026-11-30T01:01:13.227Z
+- Updated At: 2026-12-07T01:07:23.002Z
 
 ## Products
 
@@ -2402,7 +2402,7 @@
     Availability: Available
     Price: 28 000,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup-3)
-  Updated: 2026-11-29T17:21:13Z
+  Updated: 2026-12-02T18:32:17Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2665,6 +2665,39 @@
   - [45](https://gelnext.click/products/new-balance-531?variant=52938212081946)
     Availability: Available
     Price: 12 000,00 FCFA XAF
+- [Air Jordan 1 Low x Travis Scott](https://gelnext.click/products/air-jordan-1-low-x-travis-scott)
+  Updated: 2026-12-02T21:45:12Z
+  Vendor: GelNext
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_14-10-2026_19325_www.nike.com.jpg?v=1791997527
+  - [37](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785420570)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [38](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785453338)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [39](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785486106)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [40](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785518874)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [41](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785551642)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [42](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785584410)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [43](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785617178)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [44](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785649946)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
+  - [45](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785682714)
+    Availability: Available
+    Price: 19 500,00 FCFA XAF
 
 ## Collections
 
@@ -2720,7 +2753,7 @@
   Updated: 2026-09-23T19:13:54Z
   Total Products: 4
 - [Air Jordan](https://gelnext.click/collections/jordan): - GelNext
-  Updated: 2026-11-26T12:23:53Z
+  Updated: 2026-12-02T21:45:03Z
   Total Products: 1
 
 ## Store Pages
