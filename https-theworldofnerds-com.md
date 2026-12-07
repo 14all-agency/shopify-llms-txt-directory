@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2023-11-06T10:53:38Z
 - Contact Email: theworldofnerdscustomer@gmail.com
-- Updated At: 2026-11-30T00:52:29.841Z
+- Updated At: 2026-12-07T00:55:18.822Z
 
 ## Products
 
@@ -158,21 +158,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/538_1.jpg?v=1771331746
   Price: ₹589.00 INR
 - [Gon Abyssyle Hunter X Hunter Acrylic - Premium Collectible Figure](https://theworldofnerds.com/products/gon-abystyle-hunter-x-hunter-acryl): Discover the Gon Abyssyle Hunter X Hunter Acrylic - a premium collectible figure perfect for fans and collectors. Elevate your collection with this stunning and detailed figure today!
-  Updated: 2026-02-27T05:23:21Z
+  Updated: 2026-12-01T19:37:04Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/539_1.jpg?v=1771331786
   Price: ₹589.00 INR
 - [KILLUA Acrylic Figure - Collectible ABYSTYLE Hunter X Hunter Artistry](https://theworldofnerds.com/products/killua-abystyle-hunter-x-hunter-acryl): Elevate your collection with the KILLUA Acrylic Figure from ABYSTYLE. This stunning Hunter X Hunter collectible captures KILLUA's spirit, perfect for fans and collectors alike!
-  Updated: 2026-02-27T05:23:27Z
+  Updated: 2026-12-03T22:20:02Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/540_1.jpg?v=1771331826
   Price: ₹589.00 INR
 - [HISAKA HUNTER X HUNTER ACRYL Stand - Ideal Collectible for Enthusiasts](https://theworldofnerds.com/products/hisaka-abystyle-hunter-x-hunter-acryl): Meta Description: Discover the HISAKA HUNTER X HUNTER ACRYL Stand, the perfect collectible for fans. Enhance your collection and showcase your love for the iconic series today!
-  Updated: 2026-02-27T05:23:46Z
+  Updated: 2026-12-03T22:20:04Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -221,7 +221,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03658.jpg?v=1771332098
   Price: ₹399.00 INR
 - [Power Bobblehead - Unique Collectible for Fans and Decor Lovers](https://theworldofnerds.com/products/power-bobble-head): Elevate your space with our unique Power Bobblehead! Perfect for collectors and gifts, this dynamic figure adds personality and flair. Get your Power Bobblehead today!
-  Updated: 2026-02-17T12:43:10Z
+  Updated: 2026-11-30T21:01:00Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -242,7 +242,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03672.jpg?v=1771332256
   Price: ₹399.00 INR
 - [GON FREECSS BOBBLEHEAD - Unique Collectible for Gamers and Fans](https://theworldofnerds.com/products/gon-freecss-bobblehead): Discover the GON FREECSS BOBBLEHEAD, a must-have collectible for fans! Elevate your collection with this unique, high-quality figure that captures the essence of Gon. Order yours today!
-  Updated: 2026-02-17T12:45:55Z
+  Updated: 2026-11-30T21:01:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -270,14 +270,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03666.jpg?v=1771332477
   Price: ₹399.00 INR
 - [Jerry Bobblehead - Fun Collectible Figure for Fans and Collectors](https://theworldofnerds.com/products/jerry-bobble): Elevate your collectibles with the Jerry Bobblehead! Perfect for fans and collectors, this unique item brings charm to any space. Order your Jerry Bobblehead today!
-  Updated: 2026-03-25T15:56:36Z
+  Updated: 2026-11-30T21:01:06Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03681.jpg?v=1771332531
   Price: ₹399.00 INR
 - [Sonic Bobblehead - Collectible Fun for Fans and Decor Enthusiasts](https://theworldofnerds.com/products/sonic-bobblehead): Elevate your collection with our Sonic Bobblehead! Perfect for Sonic fans, this dynamic figure adds charm to any space. Get your Sonic Bobblehead today and showcase your love for the iconic character!
-  Updated: 2026-02-20T02:08:09Z
+  Updated: 2026-11-30T21:01:07Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -312,7 +312,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03750.jpg?v=1771333563
   Price: ₹399.00 INR
 - [Killua Zoldyck Bobblehead - Perfect Collectible for Anime Fans](https://theworldofnerds.com/products/killua-zoldyck-bobblehead): Discover the captivating KILLUA ZOLDYCK BOBBLEHEAD! Perfect for collectors and fans, this unique figure brings the beloved character to life. Elevate your collection today!
-  Updated: 2026-02-17T13:07:37Z
+  Updated: 2026-11-30T21:01:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -340,14 +340,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03738.jpg?v=1771333776
   Price: ₹399.00 INR
 - [Sachin Tendulkar Bobblehead - Perfect Gift for Cricket Fans](https://theworldofnerds.com/products/sachin-tendulkar-bobblehead): Get your own Sachin Tendulkar bobblehead to celebrate the cricket legend! This collectible figure is perfect for fans and makes an excellent gift. Order yours today!
-  Updated: 2026-02-17T13:11:09Z
+  Updated: 2026-12-04T14:31:56Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03763.jpg?v=1771333828
   Price: ₹399.00 INR
 - [Tom Bobblehead - Fun Collectible Figure for Fans of All Ages](https://theworldofnerds.com/products/tom-bobblehead): Meta description: Discover the Tom Bobblehead, a fun collectible figure perfect for fans of all ages. Add this unique piece to your collection today and show your love for Tom!
-  Updated: 2026-03-25T15:56:36Z
+  Updated: 2026-11-30T21:01:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -361,14 +361,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03754.jpg?v=1771333935
   Price: ₹399.00 INR
 - [Super Mario Bobblehead - Collectible Figure for Gamers and Fans](https://theworldofnerds.com/products/super-mario-bobblehead): Meta Description: Discover the enchanting Super Mario Bobblehead, a must-have collectible figure for gamers and fans. Perfect for displaying your love for Mario and enhancing your collection!
-  Updated: 2026-05-09T03:29:00Z
+  Updated: 2026-11-30T21:01:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03734.jpg?v=1771333987
   Price: ₹399.00 INR
 - [Hot Wheels Ninja Turtles Party Wagon - Premium Collectible Vehicle](https://theworldofnerds.com/products/hot-wheels-premium-pop-culture-ninja-turtles-party-wagon): Discover the Hot Wheels Ninja Turtles Party Wagon, a must-have collectible vehicle from the Premium Pop Culture Edition. Perfect for fans and collectors alike!
-  Updated: 2026-02-17T13:14:34Z
+  Updated: 2026-12-02T17:50:34Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -417,77 +417,77 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitleddesign_1d685af1-e2d9-4417-a79d-b984efe94cda.jpg?v=1771334816
   Price: ₹2,799.00 INR
 - [Hot Wheels Rollin Solo - Exciting Solo Racing Adventure Toy Cars](https://theworldofnerds.com/products/hotwheels-rollin-solo): Experience the thrill of the **Hot Wheels Rollin Solo**! Perfect for collectors and young racers alike, this dynamic toy offers speed and excitement. Get yours now!
-  Updated: 2026-02-17T13:28:03Z
+  Updated: 2026-11-30T21:01:10Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_202057.jpg?v=1771334883
   Price: ₹349.00 INR
 - [Hot Wheels Rink Racer - Thrilling Adventure for Every Young Racer](https://theworldofnerds.com/products/hot-wheels-rink-racer): Rev up the fun with the HOT WHEELS RINK RACER! This thrilling toy offers speed and excitement for kids and collectors alike. Perfect for thrilling races, get yours today!
-  Updated: 2026-03-12T01:54:21Z
+  Updated: 2026-11-30T21:01:11Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_202136.jpg?v=1771334897
   Price: ₹249.00 INR
 - [Hot Wheels Mailed It! - Unleash the Thrill of Collecting Today!](https://theworldofnerds.com/products/hot-wheels-mailed-it): Experience the thrill of racing with Hot Wheels Mailed It! Perfect for collectors and young car enthusiasts. Grab yours today and unleash the excitement!
-  Updated: 2026-02-17T13:28:59Z
+  Updated: 2026-11-30T21:01:10Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_202417.jpg?v=1771334938
   Price: ₹249.00 INR
 - [Hot Wheels Speed Bump for Exciting Race Track Adventures and Fun](https://theworldofnerds.com/products/hot-wheels-speed-bump): Experience the thrill of racing with the Hot Wheels Speed Bump! Enhance your race track adventures and elevate excitement for all ages. Perfect for imaginative playtime!
-  Updated: 2026-08-06T04:47:25Z
+  Updated: 2026-11-30T21:01:11Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_202604.jpg?v=1771334967
   Price: ₹349.00 INR
 - [Hot Wheels Deora III Iconic Collectible with Custom Design and Detail](https://theworldofnerds.com/products/hot-wheels-deora-iii): Discover the thrill of collecting with the Hot Wheels Deora III. This iconic die-cast vehicle features stunning design and detail, making it a must-have for enthusiasts!
-  Updated: 2026-02-26T11:26:21Z
+  Updated: 2026-11-30T21:01:14Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_202751.jpg?v=1771334997
   Price: ₹349.00 INR
 - [Hot Wheels Mo-Stash: Perfect Storage Solution for Your Car Collection](https://theworldofnerds.com/products/hot-wheels-mo-stash): Rev up your collection with the Hot Wheels Mo-Stash! This stylish storage solution keeps your favorite cars organized and ready for action. Perfect for any serious collector!
-  Updated: 2026-02-17T13:30:12Z
+  Updated: 2026-11-30T21:01:15Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_202818.jpg?v=1771335012
   Price: ₹249.00 INR
 - [Hot Wheels Roll Cage - Ultimate Racing Adventure with HW Roll Cage](https://theworldofnerds.com/products/hot-wheels-hw-roll-cage): Experience thrilling races with the Hot Wheels Roll Cage! This ultimate racing adventure features unique designs and exciting layouts that keep kids engaged. Get yours today!
-  Updated: 2026-02-26T11:27:36Z
+  Updated: 2026-11-30T21:01:12Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_202919.jpg?v=1771335026
   Price: ₹349.00 INR
 - [Hot Wheels Tread Shredder - Ultimate Off-Road Adventure Vehicle Awaits](https://theworldofnerds.com/products/hot-wheels-tred-shredder): Discover the Hot Wheels Tread Shredder, the ultimate off-road adventure vehicle! Experience thrilling stunts and rugged terrain action with this must-have toy for young racers!
-  Updated: 2026-02-26T11:41:06Z
+  Updated: 2026-11-30T21:01:12Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_203004.jpg?v=1771335040
   Price: ₹349.00 INR
 - [Hot Wheels Quick Bite - Fast Action Toy Cars for Thrilling Races](https://theworldofnerds.com/products/hot-wheels-quick-bite): Rev up the excitement with the HOT WHEELS QUICK BITE! This thrilling set delivers high-speed racing action and fun for all ages. Get yours today and experience the adventure!
-  Updated: 2026-02-17T13:30:54Z
+  Updated: 2026-11-30T21:01:13Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_203211.jpg?v=1771335053
   Price: ₹249.00 INR
 - [Hot Wheels Total Disposal - Ultimate Collection for Enthusiasts](https://theworldofnerds.com/products/hot-wheels-total-disposal): Discover the excitement of Hot Wheels Total Disposal! Perfect for collectors and enthusiasts, this thrilling set delivers endless fun. Don't miss out—grab yours today!
-  Updated: 2026-08-15T12:06:35Z
+  Updated: 2026-11-30T21:01:14Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/20241007_203235.jpg?v=1771335067
   Price: ₹199.00 INR
 - [Hot Wheels Silverado EV RST - Premium Electric Pickup Model](https://theworldofnerds.com/products/hot-wheels-silverado-ev-rst): Discover the Hot Wheels Silverado EV RST, a must-have addition for collectors and car enthusiasts. Experience stunning design and incredible detail in every model. Shop now!
-  Updated: 2026-02-26T11:41:26Z
+  Updated: 2026-11-30T21:01:14Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -564,14 +564,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/518.jpg?v=1771335775
   Price: ₹149.00 INR
 - [Tom Inside Cake Keychain - Cute and Whimsical Accessory for All Ages](https://theworldofnerds.com/products/tom-inside-cake-keychain): Introducing the Tom Inside Cake Keychain! A delightful blend of charm and fun, this keychain is perfect for cake lovers. Grab yours today and add a sweet touch to your keys!
-  Updated: 2026-02-17T13:44:51Z
+  Updated: 2026-12-01T19:37:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/611.jpg?v=1771335847
   Price: ₹149.00 INR
 - [jerry cupcake keychain - Adorable Jerry Inside Cupcake Accessory](https://theworldofnerds.com/products/jerry-inside-cupcake-keychain): Unlock sweetness with our Jerry Cupcake Keychain! This adorable accessory is perfect for sweet lovers. Carry a touch of charm wherever you go with the jerry cupcake keychain today!
-  Updated: 2026-05-21T13:53:16Z
+  Updated: 2026-11-30T21:01:14Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -746,21 +746,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/417.jpg?v=1771337252
   Price: ₹149.00 INR
 - [TOY STORY GREEN ALIEN KEYCHAIN - Cute Alien Accessory for Fans](https://theworldofnerds.com/products/toy-story-green-alien-keychain): Unlock your love for Toy Story with our Toy Story Green Alien Keychain! This cute accessory is perfect for fans and adds a playful touch to your keys or bag. Grab yours today!
-  Updated: 2026-02-17T14:09:14Z
+  Updated: 2026-12-02T17:50:25Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/419.jpg?v=1771337310
   Price: ₹399.00 INR
 - [Toy Story Alien Buzz Lightyear Keychain – Collectible for Fans](https://theworldofnerds.com/products/toy-story-alien-as-buzz-lightyear-keychain): Discover the enchanting Toy Story Alien Buzz Lightyear Keychain! This adorable collectible is perfect for fans and makes a great addition to any keyring. Grab yours today!
-  Updated: 2026-02-17T14:09:57Z
+  Updated: 2026-12-02T17:50:16Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/420.jpg?v=1771337368
   Price: ₹399.00 INR
 - [TOY STORY ALIEN KEYCHAIN – Adorable Toy Story Collectible Keyring](https://theworldofnerds.com/products/toy-story-alien-keychain): Bring the magic of Toy Story with our Toy Story Alien Keychain! Perfect for fans, this adorable accessory keeps your keys safe and showcases your love for the beloved franchise.
-  Updated: 2026-02-17T14:11:02Z
+  Updated: 2026-12-02T17:50:46Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -774,14 +774,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/422.jpg?v=1729773074
   Price: ₹149.00 INR
 - [Doughnut Keychain - Jerry Inside Fun and Quirky Accessory for Everyone](https://theworldofnerds.com/products/jerry-inside-doughnut-keychain-1): Indulge in sweetness with the JERRY INSIDE DOUGHNUT KEYCHAIN. This adorable doughnut keychain is perfect for adding a fun touch to your keys or bag. Grab yours today!
-  Updated: 2026-05-21T13:53:16Z
+  Updated: 2026-11-30T21:01:15Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/609_c574812c-0a7c-414c-99e7-625e786a9b4d.jpg?v=1729860855
   Price: ₹149.00 INR
 - [Jerry Inside Cup Keychain - Cute Accessory for Daily Style & Gifts](https://theworldofnerds.com/products/jerry-inside-cup-keychain): Add a charming touch to your keys with our Jerry Inside Cup Keychain. This unique accessory is perfect for fans and collectors alike. Grab yours today and show off your style!
-  Updated: 2026-03-15T23:10:22Z
+  Updated: 2026-11-30T21:01:15Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -872,14 +872,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/632.jpg?v=1729863897
   Price: ₹149.00 INR
 - [Psyduck Pokeball Keychain - Must-Have Pokémon Accessory for Fans](https://theworldofnerds.com/products/psyduck-on-pokeball-keychain): Transform your style with the Psyduck Pokeball Keychain! A must-have accessory for Pokémon fans, this charming keychain combines fun and functionality. Perfect for everyday use!
-  Updated: 2026-05-07T07:35:26Z
+  Updated: 2026-11-30T21:01:15Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/633.jpg?v=1771338327
   Price: ₹149.00 INR
 - [Jerry Keychain - Unique & Stylish Accessory for Everyday Use Online](https://theworldofnerds.com/products/jerry-keychain): Discover the JERRY KEYCHAIN, a unique and stylish accessory for everyday use. Elevate your style while keeping your keys organized. Shop now for this must-have jerry keychain!
-  Updated: 2026-02-17T14:28:33Z
+  Updated: 2026-11-30T21:01:15Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -942,7 +942,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/643.jpg?v=1729955427
   Price: ₹149.00 INR
 - [piccolo keychain - Unique Design for Style and Functionality](https://theworldofnerds.com/products/piccolo-keychain): Discover the unique charm of our PICCOLO KEYCHAIN. Perfect for adding a stylish touch to your keys, this piccolo keychain is a must-have accessory. Shop now!
-  Updated: 2026-05-17T14:24:11Z
+  Updated: 2026-11-30T21:01:22Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -998,14 +998,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/651.jpg?v=1771339389
   Price: ₹149.00 INR
 - [Nami Keychain - Stylish Accessory for Every Fan and Collector](https://theworldofnerds.com/products/nami-keychain): Unlock your fandom with the Nami keychain! This stylish and functional accessory is perfect for every fan. Add a touch of adventure to your daily life today!
-  Updated: 2026-06-18T08:00:10Z
+  Updated: 2026-11-30T21:01:16Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/652_3.jpg?v=1771339449
   Price: ₹149.00 INR
 - [NAMI KEYCHAIN - Stylish Accessory for Fans of Adventure and Unity](https://theworldofnerds.com/products/nami-keychain-1): Elevate your accessories with our NAMI KEYCHAIN! Perfect for anime fans, this stylish keychain adds a touch of charm and personality to your everyday essentials. Grab yours now!
-  Updated: 2026-06-27T08:49:39Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1047,21 +1047,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/668.jpg?v=1771339776
   Price: ₹399.00 INR
 - [Pikachu Leaf Keychain - Cute Pokémon Accessory for Daily Use](https://theworldofnerds.com/products/pikachu-as-leaf-keychain): Elevate your style with our Pikachu Leaf Keychain! This adorable Pokémon accessory is perfect for everyday use, adding a touch of fun to your keys or bag. Get yours today!
-  Updated: 2026-02-17T14:50:48Z
+  Updated: 2026-12-01T19:37:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/669.jpg?v=1771339820
   Price: ₹399.00 INR
 - [Pikachu Keychain Hoodie - Blue and Grey Stylish Accessory for Fans](https://theworldofnerds.com/products/pikachu-in-blue-and-grey-hoody-keychain): Elevate your style with our Pikachu Keychain Hoodie in Blue and Grey. This cute and cozy hoodie features a trendy keychain design that's perfect for Pokémon fans. Get yours now!
-  Updated: 2026-02-17T14:51:32Z
+  Updated: 2026-12-01T19:37:09Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/670.jpg?v=1771339863
   Price: ₹399.00 INR
 - [Pikachu Keychain - Adorable Accessory for Pokémon Fans and Collectors](https://theworldofnerds.com/products/pikachu-keychain): Add a touch of fun to your collection with our Pikachu Keychain! This cute accessory is perfect for Pokémon fans who want to showcase their love for Pikachu every day.
-  Updated: 2026-02-17T14:52:16Z
+  Updated: 2026-12-01T19:37:07Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1096,14 +1096,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/675.jpg?v=1771340087
   Price: ₹249.00 INR
 - [Jigglypuff Keychain - Adorable Pokémon Accessory for Fans of All Ages](https://theworldofnerds.com/products/jigglypuff-keychain): Add a touch of charm to your collection with our Jigglypuff Keychain. This adorable Pokémon accessory is perfect for fans of all ages. Grab yours today and showcase your love for Jigglypuff!
-  Updated: 2026-02-17T14:55:57Z
+  Updated: 2026-12-01T19:37:10Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/676.jpg?v=1771340129
   Price: ₹249.00 INR
 - [Psyduck Keychain - Cute Pokémon Accessory for Fans and Collectors](https://theworldofnerds.com/products/psyduck-keychain): Meta description: Discover the adorable Psyduck Keychain, a must-have accessory for Pokémon fans! This cute and functional keychain is perfect for showing off your love for Psyduck.
-  Updated: 2026-02-17T14:56:39Z
+  Updated: 2026-12-01T19:37:09Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1166,56 +1166,56 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/697.jpg?v=1771340525
   Price: ₹249.00 INR
 - [JERRY SLEEPING KEYCHAIN - Adorable Accessory for Everyday Use](https://theworldofnerds.com/products/jerry-sleeping-keychain): Elevate your style with the Jerry Sleeping Keychain! This adorable and functional accessory is perfect for everyday use. Grab yours now and add a touch of charm to your keys!
-  Updated: 2026-02-17T15:03:19Z
+  Updated: 2026-12-02T17:55:34Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/698.jpg?v=1771340571
   Price: ₹299.00 INR
 - [JERRY NAPPING KEYCHAIN - Your Ideal Companion for Relaxing Moments](https://theworldofnerds.com/products/jerry-napping-keychain): Elevate your relaxation game with the Jerry Napping Keychain. This adorable companion is perfect for cozy moments and adds charm to your essentials. Enjoy comfort on the go!
-  Updated: 2026-02-17T15:03:59Z
+  Updated: 2026-12-02T17:50:59Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/699.jpg?v=1771340612
   Price: ₹299.00 INR
 - [TOM AND JERRY KEYCHAIN - Adorable Sleeping Keychain for Fans](https://theworldofnerds.com/products/tom-and-jerry-sleeping-keychain): Discover the adorable Tom and Jerry sleeping keychain! Perfect for fans, this charming accessory adds a playful touch to your collection. Grab your Tom and Jerry keychain today!
-  Updated: 2026-02-17T15:04:57Z
+  Updated: 2026-12-02T17:50:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/700.jpg?v=1771340654
   Price: ₹299.00 INR
 - [TOM DREAMING KEYCHAIN - Charming Accessory for Every Dreamer](https://theworldofnerds.com/products/tom-dreaming-keychain): Discover the TOM DREAMING KEYCHAIN, the perfect accessory for every dreamer. Elevate your style and carry your dreams wherever you go with this charming keychain!
-  Updated: 2026-02-17T15:05:40Z
+  Updated: 2026-12-02T17:50:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/701.jpg?v=1771340712
   Price: ₹299.00 INR
 - [Sleepwalking Keychain - TOM Essential Safety Keychain for Sleepwalkers](https://theworldofnerds.com/products/tom-sleepwalking-keychain): Ensure safety with the TOM Sleepwalking Keychain. This essential sleepwalking keychain is designed to alert others during episodes, providing peace of mind for you and your loved ones.
-  Updated: 2026-02-17T15:06:38Z
+  Updated: 2026-12-02T17:51:09Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/702.jpg?v=1771340755
   Price: ₹299.00 INR
 - [JERRY DREAMING KEYCHAIN - Unique Dreamer Accessory for Inspiration](https://theworldofnerds.com/products/jerry-dreaming-keychain): Unlock your dreams with the Jerry Dreaming Keychain! This unique accessory for dreamers adds a touch of inspiration to your keys or bag. Perfect for dreamers everywhere!
-  Updated: 2026-02-17T15:07:49Z
+  Updated: 2026-12-02T17:51:03Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/703.jpg?v=1771340813
   Price: ₹299.00 INR
 - [jerry teddy keychain - Adorable Keychain for All Ages and Occasions](https://theworldofnerds.com/products/jerry-teddy-keychain): Meta Description: Discover the adorable Jerry Teddy Keychain, perfect for all ages! This charming keychain adds a touch of cuteness to your keys and makes a great gift. Shop now!
-  Updated: 2026-02-17T15:08:45Z
+  Updated: 2026-12-02T17:50:57Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/704.jpg?v=1771340883
   Price: ₹299.00 INR
 - [Tom and Jerry Keychain - Adorable Sleeping Collectible Accessory](https://theworldofnerds.com/products/tom-and-jerry-keychain): Shop the adorable Tom and Jerry Sleeping Keychain, a delightful collectible accessory. Perfect for fans of the classic duo, this Tom and Jerry keychain adds charm to your collection!
-  Updated: 2026-02-17T15:09:43Z
+  Updated: 2026-12-02T17:53:30Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1271,7 +1271,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03815.jpg?v=1771341344
   Price: ₹399.00 INR
 - [TOMIOKA Q POSKET Figure - Collectible Anime Figurine for Fans](https://theworldofnerds.com/products/tomioka-q-posket-figure): Discover the TOMIOKA Q POSKET figure, a must-have collectible anime figurine for fans. Perfect for display or gifting, this exquisite figure captures the essence of your favorite character!
-  Updated: 2026-02-17T15:17:18Z
+  Updated: 2026-12-01T19:37:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1285,7 +1285,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03874.jpg?v=1771341452
   Price: ₹399.00 INR
 - [Cinderella Q Posket Doll - Enchanting Collectible Figurine for Fans](https://theworldofnerds.com/products/cinderella-q-posket-doll): Discover the enchanting Cinderella Q Posket doll, a must-have collectible figurine for fans and collectors alike. Bring magic to your collection today!
-  Updated: 2026-05-16T06:37:41Z
+  Updated: 2026-12-01T19:37:12Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1369,7 +1369,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03825.jpg?v=1771342103
   Price: ₹399.00 INR
 - [Wonder Women Q Posket - Collectible Figurine for Fans and Collectors](https://theworldofnerds.com/products/wonder-women-q-posket): Discover the WONDER WOMEN Q POSKET, a must-have collectible for fans! Perfectly crafted with stunning details, this figure will elevate your collection. Shop now!
-  Updated: 2026-02-17T15:30:06Z
+  Updated: 2026-12-01T19:37:20Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1397,7 +1397,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03870.jpg?v=1771342343
   Price: ₹399.00 INR
 - [Attack on Titan Levi Figure Q Posket Collectible | Premium Vinyl Art](https://theworldofnerds.com/products/attack-on-titan-levi-figure): Elevate your collection with the Attack on Titan Levi Figure Q Posket Collectible. Perfect for fans, this detailed piece captures Levi's essence. Get yours today!
-  Updated: 2026-04-10T05:17:26Z
+  Updated: 2026-11-30T21:01:16Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1453,21 +1453,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled.png?v=1771342901
   Price: ₹369.00 INR
 - [One Piece Pocket Watch - Unique Anime Collectible for Fans](https://theworldofnerds.com/products/one-piece-pocket-watch): Discover the ultimate One Piece Pocket Watch, a perfect blend of style and nostalgia. Unleash your adventure spirit with this unique collectible timepiece. Perfect for fans!
-  Updated: 2026-02-17T15:43:40Z
+  Updated: 2026-11-30T21:01:16Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled-2_542ab4f3-83bc-457b-b6cc-be9f6b7b6028.png?v=1771342977
   Price: ₹369.00 INR
 - [One Piece Pocket Watch - Unique Anime Timepiece for Fans](https://theworldofnerds.com/products/one-piece-pocket-watch-1): Discover the unique ONE PIECE POCKET WATCH – a must-have for fans! This stylish timepiece combines anime passion with vintage charm. Perfect for collectors and everyday use!
-  Updated: 2026-03-04T06:01:28Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_e86ecbcf-4330-43da-a3ff-0acdfed9b331.png?v=1771343034
   Price: ₹369.00 INR
 - [Doctor Strange Pocket Watch - Marvel-Inspired Timepiece for Fans](https://theworldofnerds.com/products/doctor-strange-pocket-watch): Unlock the magic of time with our Doctor Strange Pocket Watch. This beautifully crafted watch combines style and fandom, making it a must-have for any Marvel enthusiast.
-  Updated: 2026-02-17T15:45:41Z
+  Updated: 2026-12-02T17:50:49Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1488,21 +1488,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled-6.png?v=1771343215
   Price: ₹369.00 INR
 - [GOKU PHONE STAND - Ultimate Anime-Inspired Phone Holder for Fans](https://theworldofnerds.com/products/goku-phone-stand): Elevate your mobile experience with the Goku Phone Stand. Perfect for watching videos or video calls, this stylish and sturdy stand is a must-have for every Goku fan.
-  Updated: 2026-02-26T10:31:56Z
+  Updated: 2026-11-30T21:01:17Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03988.jpg?v=1771343273
   Price: ₹399.00 INR
 - [Attack on Titan Pocket Watch - Unique Collectible for Fans](https://theworldofnerds.com/products/attack-on-titan-pocket-watch): Discover the unique **Attack on Titan Pocket Watch**—a must-have for fans! Stylish, functional, and perfect for any anime enthusiast. Grab yours now and show your Titan spirit!
-  Updated: 2026-02-17T15:49:32Z
+  Updated: 2026-12-01T19:37:20Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled-2_45d5c55c-f484-4e9b-b048-e8795493f5e5.png?v=1771343331
   Price: ₹369.00 INR
 - [Gohan Phone Stand - Stylish and Adjustable Holder for Your Device](https://theworldofnerds.com/products/gohan-phone-stand): Discover the Gohan phone stand, the perfect accessory for hands-free convenience. Enjoy stability and style while viewing your device. Elevate your experience today!
-  Updated: 2026-02-17T15:50:14Z
+  Updated: 2026-11-30T21:01:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1516,7 +1516,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03998.jpg?v=1771343428
   Price: ₹399.00 INR
 - [MONCOLLE Meowth Collectible Pokémon Figure #48 - Perfect for Collector](https://theworldofnerds.com/products/moncolle-48-meowth): Discover the MONCOLLE Meowth Collectible Pokémon Figure #48! Perfect for collectors and fans alike, this adorable figure adds charm to any Pokémon collection. Get yours today!
-  Updated: 2026-02-17T15:51:41Z
+  Updated: 2026-12-02T18:20:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1530,14 +1530,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled-1_6b65ac7f-18f2-4c23-8aac-e888cc25cea4.png?v=1730703991
   Price: ₹399.00 INR
 - [Super Saiyan Goku Watch - Ultimate Collector's Phone Watch for Fans](https://theworldofnerds.com/products/super-saiyan-goku-watch): Unlock the power of the Super Saiyan Goku Watch - Ultimate Collector's Phone Watch. This stunning watch combines style and functionality for every Dragon Ball fan. Get yours now!
-  Updated: 2026-02-17T15:54:03Z
+  Updated: 2026-11-30T21:01:17Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC04008.jpg?v=1771343600
   Price: ₹399.00 INR
 - [Cell Phone Stand – Adjustable & Stylish Holder for All Phones](https://theworldofnerds.com/products/cell-phone-stand): Discover our premium cell phone stand, designed for convenience and style. Perfect for hands-free viewing and stability, enhance your mobile experience today!
-  Updated: 2026-02-26T12:42:51Z
+  Updated: 2026-12-02T17:50:44Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1551,14 +1551,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_d3bef2db-c11e-46fc-9b42-5b033e7d00c8.png?v=1771343711
   Price: ₹499.00 INR
 - [MONCOLLE Grookey - Collectible Figure #74 for Pokémon Collectors](https://theworldofnerds.com/products/moncolle-74-grookey): Discover the MONCOLLE Grookey collectible figure #74, perfect for any Pokémon fan. Add this adorable Grookey figure to your collection and bring the world of Pokémon to life!
-  Updated: 2026-02-17T15:56:39Z
+  Updated: 2026-12-03T22:20:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_fb02af06-5f15-4e78-b349-44fcd856ca13.png?v=1771343770
   Price: ₹499.00 INR
 - [MONCOLLE IWANKO #22 - Captivating Collectible from the MONCOLLE Series](https://theworldofnerds.com/products/moncolle-22-iwanko): Discover the MONCOLLE IWANKO #22, a captivating collectible from the renowned MONCOLLE Series. Perfect for collectors and fans alike! Grab yours today and complete your collection!
-  Updated: 2026-02-17T15:57:12Z
+  Updated: 2026-12-03T22:20:06Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1579,21 +1579,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_4_e2f49476-9b37-47e9-9be4-19bd72d34718.png?v=1771343933
   Price: ₹289.00 INR
 - [Mitsuri Kanroji Katana Pen - Stylish Writing Instrument for Fans](https://theworldofnerds.com/products/mitsuri-kanroji-katana-pen): Unleash your creativity with the Mitsuri Kanroji Katana Pen. This beautifully designed pen combines elegance and functionality, making it the perfect gift for anime fans and artists alike!
-  Updated: 2026-03-10T04:37:57Z
+  Updated: 2026-12-03T22:20:09Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_4_0c4fe11b-2235-41a1-b0c0-553cc2dbd734.png?v=1771344026
   Price: ₹289.00 INR
 - [Yoriichi Tsugikuni Katana Pen – Elegance Meets Functionality in Ink](https://theworldofnerds.com/products/yoriichi-tsugikuni-katana-pen): Elevate your writing with the Yoriichi Tsugikuni Katana Pen. This exquisite pen combines style and functionality, inspired by the legendary Yoriichi Tsugikuni. Write with precision today!
-  Updated: 2026-02-17T16:03:23Z
+  Updated: 2026-12-03T22:20:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_4_7f8af583-096d-4666-8f50-666b472e5fd7.png?v=1771344103
   Price: ₹289.00 INR
 - [Sanemi Shinazugawa Katana Pen - Elegant Anime-Inspired Writing Tool](https://theworldofnerds.com/products/sanemi-shinazugawa-katana-pen): Discover the SANEMI SHINAZUGAWA KATANA PEN, an elegant anime-inspired writing instrument. Perfect for collectors and fans, this pen brings your favorite character to life with every word.
-  Updated: 2026-02-17T16:04:50Z
+  Updated: 2026-12-03T22:20:09Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1607,7 +1607,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_5_5faee388-f858-42cf-9123-d9c816db2cd3.png?v=1771344317
   Price: ₹289.00 INR
 - [Muichiro Tokito Katana Pen - Elegant Design for Creative Writing](https://theworldofnerds.com/products/muichiro-tokito-katana-pen): Unleash your creativity with the Muichiro Tokito Katana Pen. This beautifully crafted pen combines elegance and precision, perfect for art and writing enthusiasts.
-  Updated: 2026-02-17T16:07:43Z
+  Updated: 2026-12-03T22:20:10Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1621,14 +1621,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_4_cbaff2c7-873d-4c20-8a32-d922fb5d0d95.png?v=1771344489
   Price: ₹289.00 INR
 - [Shinobu Kocho Katana Pen - Unique Anime Inspired Writing Tool](https://theworldofnerds.com/products/shinobu-kocho-katana-pen): Discover the exquisite Shinobu Kocho Katana Pen, inspired by the legendary character. Elevate your writing with its stunning design and superior craftsmanship. Order yours today!
-  Updated: 2026-02-17T16:11:05Z
+  Updated: 2026-12-03T22:20:11Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_6_7a1a58b1-1ed3-42a2-92e2-06c09414c81a.png?v=1771344575
   Price: ₹289.00 INR
 - [Obanai Iguro Katana Pen - Unique Design for Anime Fans and Collectors](https://theworldofnerds.com/products/obanai-iguro-katana-pen): Discover the OBANAI IGURO KATANA PEN, a stunning writing instrument inspired by the iconic anime. Perfect for collectors and fans alike, enhance your desk with this unique, stylish pen!
-  Updated: 2026-04-30T10:36:56Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1642,70 +1642,70 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_4_65a88a7b-d60b-4113-a437-a686c7f63650.png?v=1771344742
   Price: ₹289.00 INR
 - [Hot Wheels Hover Storm - Thrilling Hovercraft Racing Adventure](https://theworldofnerds.com/products/hot-wheels-hover-storm): Experience the thrill of the HOT WHEELS HOVER STORM! This innovative vehicle glides effortlessly over any surface, delivering unmatched speed and excitement. Get yours now!
-  Updated: 2026-02-17T16:15:00Z
+  Updated: 2026-11-30T21:01:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/938.jpg?v=1771344899
   Price: ₹249.00 INR
 - [Hot Wheels Birthday Party Burner for Ultimate Celebration Fun](https://theworldofnerds.com/products/hot-wheels-birthday-party): Get ready for the ultimate Hot Wheels birthday party! The Hot Wheels Birthday Burner elevates your celebration with thrilling decor and exciting activities for young racers.
-  Updated: 2026-03-09T09:37:08Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/939.jpg?v=1771344916
   Price: ₹199.00 INR
 - [Hot Wheels Dessert Drifter - Thrilling Fun for Car Enthusiasts](https://theworldofnerds.com/products/hot-wheels-dessert-drifter): Rev up the fun with the Hot Wheels Dessert Drifter! This vibrant toy car is perfect for thrilling races and imaginative play. Get yours today and sweeten your collection!
-  Updated: 2026-03-04T13:02:37Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/954.jpg?v=1771345139
   Price: ₹249.00 INR
 - [Hot Wheels 70 Dodge Charger - Classic Muscle Car Collectible Model](https://theworldofnerds.com/products/hot-wheells-70-dodge-charger): Meta description: Discover the Hot Wheels 70 Dodge Charger - a must-have classic muscle car collectible! Perfect for car enthusiasts and collectors alike. Get yours today!
-  Updated: 2026-03-11T10:31:47Z
+  Updated: 2026-11-30T21:01:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/943.jpg?v=1771345169
   Price: ₹349.00 INR
 - [HOT WHEELS 94 TOYOTA SUPRA - Iconic Die-Cast Collectible Model Car](https://theworldofnerds.com/products/hot-wheels-94-toyota-supra): Discover the iconic Hot Wheels 94 Toyota Supra! Perfect for collectors and racing enthusiasts, this detailed diecast model captures the spirit of speed and style. Add it to your collection today!
-  Updated: 2026-11-18T05:15:41Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/960.jpg?v=1771345183
   Price: ₹349.00 INR
 - [Hot Wheels Dune Daddy - Ultimate Off-Road Adventure Vehicle for Fun](https://theworldofnerds.com/products/hot-wheels-dune-daddy): Discover the Hot Wheels Dune Daddy, the ultimate off-road adventure vehicle! Perfect for thrilling races and rough terrains. Get ready for fun on the dunes today!
-  Updated: 2026-02-17T16:20:14Z
+  Updated: 2026-11-30T21:01:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/957.jpg?v=1771345214
   Price: ₹349.00 INR
 - [Hot Wheels Tesla Model S Plaid - High-Speed Die-Cast Collectible Toy](https://theworldofnerds.com/products/hot-wheels-tesla-model-s-plaid): Discover the HOT WHEELS TESLA MODEL S PLAID, a stunning die-cast replica that captures the essence of speed and innovation. Perfect for collectors and car enthusiasts alike!
-  Updated: 2026-04-11T17:38:41Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/959.jpg?v=1771345257
   Price: ₹349.00 INR
 - [Hot Wheels Custom 72 Chevy Luv - Unique Die-Cast Collectible Car](https://theworldofnerds.com/products/hot-wheels-custom-72-chevy-luv): Discover the HOT WHEELS CUSTOM 72 CHEVY LUV, a stunning collectible for car enthusiasts. Perfect for display or play, grab yours today and rev up your collection!
-  Updated: 2026-02-26T11:40:50Z
+  Updated: 2026-11-30T21:01:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/972.jpg?v=1771345332
   Price: ₹349.00 INR
 - [Hot Wheels Donut Drifter - Epic Drift Action for Kids and Collectors](https://theworldofnerds.com/products/hot-wheels-donut-drifter): Experience thrilling rides with the Hot Wheels Donut Drifter! Perfect for collectors and racing enthusiasts, this car promises endless fun and impressive stunts. Get yours today!
-  Updated: 2026-03-23T03:19:58Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/968.jpg?v=1771345361
   Price: ₹249.00 INR
 - [Hot Wheels Piranha Terror - Thrilling Die-Cast Car Adventure](https://theworldofnerds.com/products/hot-wheels-piranha-terror): Unleash the thrill with the Hot Wheels Piranha Terror! This exciting vehicle features fierce design and agility. Perfect for collectors and racing fans alike. Get yours today!
-  Updated: 2026-03-13T02:11:31Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1733,77 +1733,77 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_cd0e059b-97bf-4c7c-bfd4-59b72ae2733e.png?v=1771345577
   Price: ₹599.00 INR
 - [SOLIDO 1:43 Toyota GR Yaris - 1.6I Turbo AWD Model for Collectors](https://theworldofnerds.com/products/solido-toyota-gr-yaris-1-6i-turbo-261hp-awd): Discover the SOLIDO 1:43 Toyota GR Yaris, featuring a 1.6I Turbo engine with 261 HP and AWD. Perfect for collectors and enthusiasts alike—get yours today!
-  Updated: 2026-02-26T12:32:51Z
+  Updated: 2026-12-02T18:13:30Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_49946aa4-b63e-4646-899f-b52f63063b39.png?v=1771345604
   Price: ₹2,999.00 INR
 - [SOLIDO Shelby Mustang GT 500 - Collector's Edition Model Car 1:43Scale](https://theworldofnerds.com/products/solido-1-43-shelby-mustang-gt-500-fast-track): Discover the **SOLIDO Shelby Mustang GT 500 Fast Track White Model Car** – Collector's Edition 1:43 Scale. Perfect for collectors and muscle car enthusiasts alike! Order yours today!
-  Updated: 2026-02-26T12:33:17Z
+  Updated: 2026-12-02T17:50:25Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled-3_50d93b04-8658-4e2c-976a-dee9f81c8d3e.png?v=1731136614
   Price: ₹2,999.00 INR
 - [SOLIDO Shelby Mustang GT 500 1:43 Grey Fast Track Model - Collectible](https://theworldofnerds.com/products/solido-1-43-shelby-mustang-gt-5oo-fast-track-gray): Discover the SOLIDO Shelby Mustang GT 500 1:43 in sleek grey. This meticulously crafted model captures every detail of the iconic sports car, perfect for collectors and enthusiasts alike.
-  Updated: 2026-02-26T12:33:06Z
+  Updated: 2026-12-02T17:50:37Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_99e1f281-bdc2-4492-98ba-b0e2aca82dfb.png?v=1731136804
   Price: ₹2,999.00 INR
 - [SOLIDO Citroen CX 1988 GTI Turbo Model Car - 2.5i Turbo II Collectible](https://theworldofnerds.com/products/solido-1-43-citroen-cx-1988-gti-turbo-ii-2-5i): Discover the SOLIDO Citroen CX 1988 GTI Turbo model car, featuring intricate details and exceptional craftsmanship. Perfect for collectors and enthusiasts alike. Grab yours today!
-  Updated: 2026-02-26T12:33:32Z
+  Updated: 2026-12-02T17:58:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_4fead971-0915-460c-8e82-22c303c66da2.png?v=1731136968
   Price: ₹2,999.00 INR
 - [SOLIDO ALPINA B6 1:43 Diecast Model 3.5S 3430CCM 6CYL Collectible](https://theworldofnerds.com/products/solido-1-43-alpina-b6-3-5s-3430ccm-6cyl): Discover the SOLIDO ALPINA B6 1:43 diecast model, featuring a detailed 3.5S engine and 3430CCM 6CYL. Perfect for collectors and car enthusiasts alike! Grab yours today!
-  Updated: 2026-02-18T13:15:15Z
+  Updated: 2026-12-02T18:20:20Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_a6a3b0f3-3121-477e-9fc4-3c7ef2a663cb.png?v=1771345930
   Price: ₹2,999.00 INR
 - [SOLIDO Porsche 911-964 RS Model 1:43 Scale Diecast Car - Buy Now!](https://theworldofnerds.com/products/solido-1-43-porsche-911-964-rs): Explore the SOLIDO Porsche 911-964 RS model 1:43 scale diecast car, a must-have for collectors. Experience detailed craftsmanship and performance in a stunning replica. Order now!
-  Updated: 2026-02-18T13:14:40Z
+  Updated: 2026-12-02T18:20:20Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_1a054a04-9367-473d-a62a-793bf2b3721c.png?v=1771346044
   Price: ₹2,999.00 INR
 - [SOLIDO AUDI S8 1:43 Model Die-Cast Car - Collectible D3 5.2I-V10 Model](https://theworldofnerds.com/products/solido-1-43-audi-s8-d3-5-2i-v10): Discover the SOLIDO AUDI S8 1:43 model die-cast car, featuring a detailed D3 5.2I-V10 design. Perfect for collectors and Audi enthusiasts. Order yours today!
-  Updated: 2026-02-26T12:32:22Z
+  Updated: 2026-12-02T17:50:24Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_25879f52-7a41-41d5-902d-094da464f9ad.png?v=1771346145
   Price: ₹2,999.00 INR
 - [SOLIDO AUDI AVANT RS2 1995 - Stunning 1:43 Scale Model by Porsche](https://theworldofnerds.com/products/solido-1-43-audi-avant-rs2-1995-povered-by-porsche): Experience the charm of the SOLIDO AUDI AVANT RS2 1995, a stunning 1:43 scale model powered by Porsche. Perfect for collectors and enthusiasts alike. Add it to your collection today!
-  Updated: 2026-02-18T13:15:05Z
+  Updated: 2026-12-02T17:50:23Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_2e1344a9-1bbf-46bf-bcc9-e09ed5dbe2a0.png?v=1771346345
   Price: ₹2,999.00 INR
 - [SOLIDO BMW E39 M5 1:43 Diecast Model Car - 3003 5.0 V8 32V Collectible](https://theworldofnerds.com/products/solido-1-43-bmw-e39-m5-3003-5-0-v8-32v): Discover the SOLIDO BMW E39 M5 1:43 diecast model car, featuring a detailed 5.0 V8 engine. Perfect for collectors and BMW enthusiasts. Grab yours today!
-  Updated: 2026-09-30T15:27:41Z
+  Updated: 2026-12-02T17:51:04Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_028e0b03-6d3a-44ec-a271-96f877c98f17.png?v=1731137632
   Price: ₹2,999.00 INR
 - [SOLIDO Volvo 850 T-5R Model - 2.3I 20V TURBO Diecast Collectible](https://theworldofnerds.com/products/solido-1-43-volvo-850-t-5r-2-3i-20v-turbo): Discover the SOLIDO Volvo 850 T-5R model, a 1:18 scale diecast collectible. Perfect for car enthusiasts and collectors alike, this authentic piece showcases exquisite detail and craftsmanship.
-  Updated: 2026-02-18T13:15:31Z
+  Updated: 2026-12-02T18:20:22Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_64e2dc3b-e15f-4855-8d57-0e5d4b6f92a4.png?v=1731137734
   Price: ₹2,999.00 INR
 - [SOLIDO 1:43 ABTRS 6-R 2022 BASED ON RS 6 AVANT(C8)](https://theworldofnerds.com/products/solido-1-43-abtrs-6-r-2022-based-on-rs-6-avantc8): Explore the SOLIDO 1:43 ABTRS 6-R 2022, a stunning model based on the RS 6 Avant (C8). Perfect for collectors and enthusiasts alike. Order yours today for an unbeatable experience!
-  Updated: 2026-02-18T13:14:25Z
+  Updated: 2026-12-02T17:50:54Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1845,21 +1845,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untiled.png?v=1731329866
   Price: ₹4,699.00 INR
 - [Zoro Purple Enma Wooden Katana - Exquisite Collectible Replica Sword](https://theworldofnerds.com/products/zoro-purple-enma-katana): Discover the Zoro Purple Enma Wooden Katana - an exquisite collectible replica perfect for fans and collectors. Elevate your collection with this stunning, high-quality katana!
-  Updated: 2026-03-05T06:41:32Z
+  Updated: 2026-11-30T21:01:18Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_5_58afe5aa-cc18-461e-91e5-52e8a7c51c30.png?v=1771348611
   Price: ₹1,999.00 INR
 - [Luffy Nidai Kitetsu Wooden Katana - Premium Replica Sword](https://theworldofnerds.com/products/luffy-nidai-kitetsu-katana): Meta Description: Discover the Luffy Nidai Kitetsu Wooden Katana, a premium replica sword designed for collectors. Perfect for display or cosplay, this katana embodies style and craftsmanship.
-  Updated: 2026-02-17T17:18:00Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_90b09daa-35ab-4a32-a544-2ab9c1c90333.png?v=1771348680
   Price: ₹1,999.00 INR
 - [Zoro Black Enma Wooden Katana - Authentic Japanese Sword Replica](https://theworldofnerds.com/products/zoro-black-enma-katana): Discover the Zoro Black Enma Wooden Katana, an authentic Japanese sword replica that embodies elegance and strength. Perfect for collectors and fans alike!
-  Updated: 2026-02-17T17:19:47Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1915,7 +1915,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_2_03f503d8-ffff-4dde-84ff-250934670bdb.png?v=1771349118
   Price: ₹1,999.00 INR
 - [Kozuki Oden Wooden Katana - Authentic White Enma Samurai Sword Online](https://theworldofnerds.com/products/zoro-white-enma-katana): Explore the Kozuki Oden Wooden Katana, an authentic White Enma Samurai sword. Perfect for collectors and enthusiasts, this stunning replica embodies craftsmanship and tradition.
-  Updated: 2026-02-23T05:50:38Z
+  Updated: 2026-11-30T21:01:19Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1936,7 +1936,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_1_04bac191-bd54-4cd0-81f7-1fd701ff829e.png?v=1731333479
   Price: ₹1,999.00 INR
 - [Zoro Sandai Kitetu Wooden Katana - Collector's Masterpiece for Fans](https://theworldofnerds.com/products/soro-sandai-kitetsu-katana): Discover the Zoro Sandai Kitetu Wooden Katana, a collector's masterpiece that embodies craftsmanship and elegance. Perfect for display or cosplay, elevate your collection today!
-  Updated: 2026-03-05T05:55:46Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1950,7 +1950,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_1_-Photoroom_cd6e18e8-5f2e-4dde-95f4-70f2e41e6559.png?v=1771349668
   Price: ₹1,999.00 INR
 - [sasuke katana - Premium Replica for Collectors & Cosplayers | Buy Now](https://theworldofnerds.com/products/sasuke-katana): Experience the ultimate in craftsmanship with our SASUKE-KATANA, the premium Sasuke katana replica perfect for collectors and cosplayers. Elevate your collection today!
-  Updated: 2026-02-11T06:12:09Z
+  Updated: 2026-11-30T21:01:20Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1964,7 +1964,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untied_5_-Photoroom-Photoroom.png?v=1771349786
   Price: ₹1,999.00 INR
 - [Ichigo Kurosaki Katana - Wooden Collector's Item with Leather Pouch](https://theworldofnerds.com/products/ichigo-kurosaki-katana-with-leather-pouch): Discover the stunning Ichigo Kurosaki Katana, a premium wooden collector's item. Complete with a stylish leather pouch, this katana is perfect for fans and collectors alike!
-  Updated: 2026-02-17T17:38:17Z
+  Updated: 2026-12-01T19:37:12Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -2006,7 +2006,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_b65cf549-d0fd-4fb7-b5dd-4b7d426bf9c8.jpg?v=1771350270
   Price: ₹149.00 INR
 - [Minion Keychain - Fun and Cute Accessory for Fans and Collectors](https://theworldofnerds.com/products/tiny-tim-minion-keychain): Discover our adorable Minion Keychain! Perfect for fans of the beloved Minions, this fun accessory keeps your keys stylish and organized. Grab your minion keychain today!
-  Updated: 2026-11-16T17:54:55Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2027,14 +2027,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_2501756a-529e-4110-b3a3-eb5b50db4a92.jpg?v=1771350449
   Price: ₹149.00 INR
 - [MESSI FOOTBALL KEYCHAIN - Stylish Accessory for Football Fans](https://theworldofnerds.com/products/messi-football-keychain-1): Discover the ultimate Messi Football Keychain! Perfect for fans and collectors, this keychain celebrates Messi's legendary career. Grab yours today and show your support!
-  Updated: 2026-09-01T07:26:47Z
+  Updated: 2026-11-30T21:01:22Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_5ec6dbed-48e8-4fab-903b-4a88c9675e6d.jpg?v=1771350504
   Price: ₹149.00 INR
 - [Bubbles Powerpuff Girls Keychain - Cute Collectible Accessory for Fans](https://theworldofnerds.com/products/bubbles-the-powerpuff-girls-keychain): Elevate your accessory game with our Bubbles Powerpuff Girls keychain! This cute and collectible keychain is perfect for fans and makes a delightful addition to your collection.
-  Updated: 2026-02-17T17:50:03Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -2069,7 +2069,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_42319283-9079-4695-8444-215477705326.jpg?v=1771350798
   Price: ₹149.00 INR
 - [Charmander Keychain - Pokemon Charmeleon Keychain for Collectors](https://theworldofnerds.com/products/pokemon-charmeleon-keychain): Discover the Pokemon Charmeleon Keychain, a charming Charmander keychain perfect for collectors. Add this unique charm to your collection today and ignite your passion for Pokemon!
-  Updated: 2026-11-29T18:58:46Z
+  Updated: 2026-12-01T06:57:06Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2139,7 +2139,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_fc0c00e3-34e0-46a1-a61c-6ad0b5a703a2.jpg?v=1771351402
   Price: ₹149.00 INR
 - [Disney Stitch Keychain - Adorable Collectible for Disney Fans](https://theworldofnerds.com/products/disney-stitch-keychain-1): Add a touch of magic to your keys with our Disney Stitch Keychain! Perfect for fans of Lilo & Stitch, this charming accessory combines quality and fun. Grab yours today!
-  Updated: 2026-02-17T18:05:08Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2244,7 +2244,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_3b563b8e-a6e7-4268-9828-1db49917f3e9.jpg?v=1771352308
   Price: ₹149.00 INR
 - [Blossom Powerpuff Girls Keychain - Cute & Stylish Accessory for Fans](https://theworldofnerds.com/products/blossom-the-powerpuff-girls-keychain): Elevate your style with the Blossom Powerpuff Girls Keychain! This cute and stylish accessory is perfect for fans who want to showcase their love for Blossom. Grab yours today!
-  Updated: 2026-02-17T18:20:08Z
+  Updated: 2026-12-01T19:37:15Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2300,14 +2300,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_aa135d3b-74cd-4869-842c-6c6dcd156e0d.jpg?v=1771352796
   Price: ₹149.00 INR
 - [Minion Kevin Keychain - Fun and Adorable Accessory for Fans](https://theworldofnerds.com/products/minion-kevin-keychain): Get your hands on our adorable Minion Kevin Keychain! Perfect for fans of the Minions, this fun accessory adds a playful touch to your keys or bags. Shop now!
-  Updated: 2026-11-16T17:54:55Z
+  Updated: 2026-11-30T21:01:25Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_89e85936-44a3-4b76-aaea-b131e37064c0.jpg?v=1771352854
   Price: ₹149.00 INR
 - [Harry Potter Keychain - Harry Potter & Hermione Design Accessory](https://theworldofnerds.com/products/harry-patter-hermione-keychain): Unlock the magic with our Harry Potter keychain featuring Harry and Hermione! Perfect for fans, this charming accessory is a must-have to showcase your love for the wizarding world.
-  Updated: 2026-10-09T12:57:27Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2356,7 +2356,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/s1000rr-551_2048x2048_7588fd21-38cd-4e13-b7b8-b339fa43d76b.webp?v=1771353253
   Price: ₹795.00 INR
 - [Maisto Ducati 1098 S Model - 1:18 Scale Diecast Collectible Motorcycle](https://theworldofnerds.com/products/maisto-ducati-diecast-1098-s-scale-1-18): Discover the stunning Maisto Ducati 1098 S model in 1:18 scale. This precision diecast collectible captures every detail. Perfect for collectors and Ducati enthusiasts alike!
-  Updated: 2026-04-26T07:41:27Z
+  Updated: 2026-11-30T21:01:21Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2367,7 +2367,7 @@
 ## Collections
 
 - [Bobblehead Collectibles: Unique Figurines for Enthusiasts](https://theworldofnerds.com/collections/bobblehead-collectibles): Discover our exclusive bobblehead collectibles, featuring unique figurines that delight enthusiasts. Perfect for gifts or personal collections. Shop now and elevate your display!
-  Updated: 2026-11-01T12:10:02Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 41
 - [TOMICA](https://theworldofnerds.com/collections/tomica): Explore the world of Tomica diecast cars, where exceptional quality meets unmatched detail! Tomica has been a trusted name in miniature vehicles for decades, offering a wide range of cars, trucks, and vehicles from both real-world and fictional worlds. Each model is crafted with precision, featuring intricate designs, vibrant colors, and realistic features that make them perfect for collectors and enthusiasts. Whether you're a fan of classic cars, emergency vehicles, or unique transportation models, Tomica offers a collection that will add excitement and authenticity to your diecast car display.
   Updated: 2026-11-11T09:18:33Z
@@ -2388,10 +2388,10 @@
   Updated: 2026-02-02T07:56:55Z
   Total Products: 5
 - [MAJORETTE](https://theworldofnerds.com/collections/majorette): Explore the vibrant world of Majorette cars! Our high-quality die-cast vehicles feature realistic designs and durable construction, perfect for imaginative play and display. From sleek sports cars to essential emergency vehicles, Majorette offers a diverse collection that captivates automotive enthusiasts of all ages. Ideal for gifts or as a collectible, Majorette cars are sure to spark joy and creativity.
-  Updated: 2026-11-20T12:10:51Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 196
 - [KEYCHAINS](https://theworldofnerds.com/collections/keychains): Add a touch of personality to your keys with our vibrant character keychains! These keychains are made from high-quality, durable material and feature various adorable designs that cater to all ages. Our keychains are lightweight and available in multiple colors and styles, perfect for everyday use or as a charming gift. Explore our collection to find your favorite character and enjoy the perfect blend of functionality and fun. Whether you want to express your unique style or seek the ideal gift, shop now and elevate your key collection game.
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 277
 - [Q Poskets](https://theworldofnerds.com/collections/q-poskets): Bring your favorite characters to life with Q Poskets! These adorable, highly detailed figures capture the charm and personality of iconic anime and manga characters in a unique, stylized form. Known for their cute, wide-eyed expressions and vibrant colors, Q Poskets are perfect for collectors and fans alike. Each figure is carefully crafted with attention to detail, making them a must-have addition to any collection. Whether you're a fan of classic anime or the latest releases, Q Poskets are the perfect way to display your love for your favorite characters!
   Updated: 2026-11-11T12:10:51Z
@@ -2421,13 +2421,13 @@
   Updated: 2026-11-11T09:18:34Z
   Total Products: 27
 - [ALL KATANA](https://theworldofnerds.com/collections/all-katana): A katana toy is like holding a piece of samurai history in your hands! While it's not meant for real combat, these miniature swords are crafted with amazing detail to look just like the real thing. Made from materials like plastic or metal, they usually come with cool features like intricate designs on the hilt and faux blades that shine just like a real katana. Whether you’re into cosplay, love samurai culture, or just think they look awesome, katana toys let you connect with that history and bring a touch of elegance and coolness to your collection or playtime. Perfect for displaying or pretending you’re a legendary warrior!
-  Updated: 2026-09-20T11:10:03Z
+  Updated: 2026-12-06T12:12:33Z
   Total Products: 25
 - [NEON KATANA](https://theworldofnerds.com/collections/neon-katana): Illuminate your collection with our striking Neon Katanas! Combining the traditional elegance of the katana with vibrant, glowing neon colors, these swords are perfect for those who appreciate both art and style. Designed with LED lights that shine brightly in the dark, these neon katanas make an eye-catching display piece or a fun prop for cosplay and themed events. Whether you’re a collector, a fan of futuristic design, or looking for a unique addition to your decor, our neon katanas bring bold, dynamic energy to any space.
   Updated: 2026-04-24T11:17:46Z
   Total Products: 5
 - [WOODEN KATANA](https://theworldofnerds.com/collections/wooden-katana): Unleash the spirit of the samurai with our beautifully crafted Wooden Katanas. Each katana is meticulously made from high-quality wood, designed to resemble the iconic Japanese sword in both style and detail. Perfect for collectors, martial arts enthusiasts, or anyone looking to add a touch of traditional elegance to their space, these wooden katanas offer a safe and striking display piece. Whether you're training, decorating your home, or showcasing your love for Japanese culture, our wooden katanas bring timeless craftsmanship to life.
-  Updated: 2026-09-20T11:10:03Z
+  Updated: 2026-12-06T12:12:33Z
   Total Products: 24
 - [MAISTO BIKE SCALE 1:12](https://theworldofnerds.com/collections/diecast-bikes-2): Bring precision and craftsmanship to your collection with Maisto 1:12 Scale Bikes! Renowned for their attention to detail, these 1:12 scale models offer an impressive representation of iconic motorcycles in miniature form. Each diecast bike features intricate design elements, from realistic engine details to movable parts, capturing the essence of real-world motorcycles. Perfect for collectors and enthusiasts, these Maisto bikes are crafted with durable materials and vibrant finishes, making them ideal for display or as a thoughtful gift. Add a Maisto 1:12 scale bike to your collection and experience the thrill of motorcycling in miniature!
   Updated: 2026-11-11T09:18:34Z
@@ -2436,16 +2436,16 @@
   Updated: 2026-11-11T09:18:35Z
   Total Products: 3
 - [MAISTO DIECAST BIKE'S](https://theworldofnerds.com/collections/maisto-diecast-bikes): Discover the thrilling world of motorcycles with Maisto Diecast Bikes! These meticulously crafted models capture the essence of iconic bikes with incredible attention to detail. Whether you’re a fan of sportbikes, cruisers, or choppers, each Maisto diecast bike features realistic designs, from movable parts to intricate engine details, making them perfect for collectors and motorcycle enthusiasts alike. Built with durability and vibrant finishes, these bikes are ideal for display or as a unique gift. Add a Maisto diecast bike to your collection and bring the excitement of the open road into your home!
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 41
 - [SCALE 1:18](https://theworldofnerds.com/collections/scale-1-18): Gear up with Maisto 1:18 Scale Bikes, where precision and craftsmanship meet in stunning miniature form. These diecast models are designed with incredible attention to detail, from realistic engines to fully functional features like movable wheels and handlebars. Whether you're a motorcycle enthusiast, a collector, or a fan of high-quality miniatures, Maisto’s 1:18 scale bikes are perfect for displaying your passion for two-wheeled machines. With vibrant finishes and intricate designs, these bikes bring the thrill of motorcycling to your collection, making them an ideal addition to any fan’s display.
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 21
 - [ALL DIECAST CAR'S](https://theworldofnerds.com/collections/diecast-cars): A diecast car toy is a little masterpiece on wheels! Made from metal alloys, these toys are miniature versions of real cars, and they’re built to last. They come with super detailed features like realistic paint jobs, decals, and sometimes even movable parts like doors or wheels. Whether you’re into collecting or just love cars, diecast toys are great for both display and play. They come in different sizes, so you can choose one that fits perfectly on your shelf or in your hands. With their awesome craftsmanship, each car feels like a mini version of the real thing!
-  Updated: 2026-11-22T12:10:32Z
+  Updated: 2026-12-06T12:12:33Z
   Total Products: 647
 - [ANIME](https://theworldofnerds.com/collections/anime): Anime toys are like little pieces of your favorite shows that you can hold in your hands! Whether it’s a cool action figure, a cute plushie, or a stunning statue, these toys are made with awesome attention to detail, capturing the unique style and personality of beloved characters. They’re perfect for showing off your love for a certain anime or just adding a bit of fun to your space. Each one is made to bring a bit of that anime magic into the real world—whether you want to display them on a shelf, keep them close, or even take them on little adventures! If you’re a fan, these toys let you connect with the anime you love in a whole new way.
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 151
 - [MAISTO DIECAST CAR'S](https://theworldofnerds.com/collections/maisto): Get ready to rev up your collection with Maisto Diecast Cars! Known for their exceptional craftsmanship and attention to detail, Maisto diecast cars offer a perfect blend of realism and durability. From sleek sports cars to classic vintage models, each car is carefully crafted with realistic features, intricate designs, and vibrant finishes. Whether you’re a passionate car collector or simply a fan of fine models, Maisto cars are built to impress and are ideal for display, gifting, or adding to your collection. Start your Maisto journey today and experience the ultimate in diecast car excellence!
   Updated: 2026-10-30T12:21:06Z
@@ -2475,7 +2475,7 @@
   Updated: 2026-11-11T09:18:36Z
   Total Products: 24
 - [RMZ CITY](https://theworldofnerds.com/collections/rmz-city): Explore the world of detailed diecast models with RMZ City! Known for their exceptional quality and precision, RMZ City offers a wide range of miniature vehicles, from sleek sports cars to classic trucks and everyday vehicles. Each model is designed with intricate details, including realistic paint finishes, moving parts, and high-quality construction. Perfect for collectors, enthusiasts, or anyone who loves finely crafted vehicles, RMZ City brings the excitement of the automotive world to your shelves. Add a touch of realism and style to your collection with these impressive diecast models.
-  Updated: 2026-11-13T12:09:57Z
+  Updated: 2026-12-06T12:12:33Z
   Total Products: 77
 - [BANPRESTO](https://theworldofnerds.com/collections/bandpresto): Explore the world of Banpresto, a renowned brand known for its high-quality, collectible figures inspired by your favorite anime, video games, and pop culture icons. Whether you’re a passionate anime fan or a dedicated collector, Banpresto figures offer exceptional detail and craftsmanship that bring beloved characters to life. From stunning action figures to adorable chibi-style collectibles, each piece is designed to capture the essence of the characters you love. Add a touch of anime and gaming culture to your space with Banpresto's vibrant and dynamic figures that are perfect for display or gifting.
   Updated: 2026-11-05T12:10:04Z
@@ -2484,7 +2484,7 @@
   Updated: 2026-08-12T11:11:37Z
   Total Products: 38
 - [ALL ACTION FIGURES](https://theworldofnerds.com/collections/action-figures): Action figures are more than just toys—they’re a chance to bring your favorite characters to life. With their detailed designs, movable joints, and cool accessories, these figures let you recreate epic moments or imagine your own adventures. Whether it’s superheroes, villains, or characters from your favorite shows, each figure captures the essence of who they are, making them fun to play with or display. For kids, they’re a tool for creativity and storytelling, and for collectors, they’re a way to hold onto a piece of the worlds we love. Simply put, action figures make playtime and display a lot more exciting!
-  Updated: 2026-11-13T12:09:57Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 284
 - [RC](https://theworldofnerds.com/collections/rc): Remote control toys are an awesome way to have some fun and let your imagination run wild. Whether it’s racing cars, flying drones, or even controlling a little robot, these toys let you take charge of the action. They’re not just for kids—adults love them too! You can race around, do tricks, or just enjoy the thrill of controlling something with a simple push of a button. Plus, they’re a great way to practice coordination and problem-solving. With so many cool options out there, there’s a remote control toy for pretty much anyone and any interest.
   Updated: 2026-04-18T11:21:57Z
@@ -2493,22 +2493,22 @@
   Updated: 2025-08-12T11:12:51Z
   Total Products: 3
 - [ALL KEYCHAIN](https://theworldofnerds.com/collections/all-keychain): Unlock your style with our collection of unique and customizable keychains! Whether you’re looking for fun, quirky designs or sleek, minimalist accessories, we have keychains to suit every personality. Perfect for holding your keys, adding a touch of charm to your bags, or giving as thoughtful gifts, our keychains are as functional as they are fashionable. Browse through our wide selection and find the perfect keychain to express your style!
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 447
 - [CARTOON KEYCHAINS](https://theworldofnerds.com/collections/cartoon-keychains): Add some fun and personality to your keys with our vibrant collection of cartoon keychains! Featuring your favorite animated characters, these keychains are the perfect way to showcase your love for beloved cartoons. Made with high-quality materials and colorful designs, each keychain is a delightful accessory that will brighten up your day. Whether you're a fan of classic cartoons, modern favorites, or quirky characters, our collection has something for everyone. Ideal for gifting, collecting, or adding a playful touch to your everyday essentials, these cartoon keychains are sure to bring a smile wherever you go!
-  Updated: 2026-11-17T12:11:49Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 119
 - [DC & MARVEL KEYCHAINS](https://theworldofnerds.com/collections/dc-marvel-keychains): Show off your superhero pride with our epic collection of DC and Marvel keychains! Featuring your favorite characters from both iconic universes, these keychains are perfect for fans of all ages. Whether you're team Batman, Wonder Woman, Spider-Man, or Iron Man, our keychains bring your beloved heroes and villains to life in vibrant, durable designs. Made with high-quality materials, these keychains are not just functional, but a stylish way to express your fandom. Add a heroic touch to your everyday essentials or give the perfect gift to a fellow superhero enthusiast!
   Updated: 2026-11-14T12:10:11Z
   Total Products: 34
 - [ANIME KEYCHAIN](https://theworldofnerds.com/collections/anime-keychain): Show your love for anime with our exclusive collection of Anime Keychains! Featuring your favorite characters from popular anime series, these keychains are the perfect way to carry a piece of your fandom wherever you go. Made with vibrant colors and high-quality materials, each keychain is designed to showcase the iconic heroes, villains, and moments that make anime so unforgettable. Whether you’re looking to add some personality to your bag, keys, or accessories, our anime keychains are the perfect way to express your passion for the world of anime!
-  Updated: 2026-11-26T12:11:36Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 272
 - [SPORTS KEYCHAIN](https://theworldofnerds.com/collections/sports-keychain): Show off your love for sports with our collection of Sports Keychains! Whether you're a fan of football, basketball, soccer, or any other sport, these keychains are the perfect way to carry a symbol of your favorite game with you. Crafted with attention to detail and durable materials, each keychain features iconic sports equipment, team logos, or action-packed designs that will make a bold statement. Perfect for athletes, fans, or anyone who loves the thrill of the game, these sports keychains are a great addition to your everyday essentials or make an ideal gift for the sports enthusiast in your life.
   Updated: 2026-09-01T11:10:36Z
   Total Products: 7
 - [ALL DIECAST BIKES](https://theworldofnerds.com/collections/diecast-bikes): Rev up your collection with our detailed Diecast Bikes! These miniature replicas are crafted with precision and attention to detail, capturing the sleek design and power of iconic motorcycles. From classic cruisers to modern superbikes, each diecast bike is built to impress with high-quality materials and realistic features. Whether you're a motorcycle enthusiast or a collector, these diecast bikes are perfect for displaying your love for two-wheelers. Start your collection today and bring home the perfect addition to your garage or display shelf!
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 57
 - [ACCESSORIES](https://theworldofnerds.com/collections/accessories): Unleash your ninja spirit with our collection of Naruto Rings! Inspired by the iconic symbols and characters from the world of Naruto, these rings are the perfect way to showcase your love for the series. Crafted with intricate details, each ring represents elements from the Hidden Villages, clans, and powerful shinobi, making them a must-have for any true fan. Whether you’re looking for a symbol of the Sharingan, the Akatsuki cloud, or the Leaf Village, our Naruto rings combine style and fandom, letting you carry a piece of the ninja world wherever you go.
   Updated: 2026-11-22T12:10:32Z
@@ -2523,7 +2523,7 @@
   Updated: 2026-11-22T12:10:32Z
   Total Products: 213
 - [SHOP BY MERCHANDISE](https://theworldofnerds.com/collections/anime-action-figures): Explore our exclusive collection of nerd-inspired merchandise, carefully curated for fans of all things geeky! Whether you're into gaming, comics, anime, or pop culture, we have something special for you. Browse through categories like apparel, collectibles, accessories, and home decor to find the perfect addition to your collection. Level up your fandom with high-quality products designed for true enthusiasts. Start shopping now and bring your favorite worlds to life!
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 571
 - [MAISTO BIKE SCALE 1:6](https://theworldofnerds.com/collections/maisto-scale-1-6): Step up your collection with the impressive Maisto 1:6 Scale Bikes! Known for their exceptional attention to detail and craftsmanship, Maisto offers highly realistic, fully-functional diecast models that are perfect for motorcycle enthusiasts and collectors. With a scale of 1:6, these bikes are larger and packed with intricate features like movable parts, detailed engines, and authentic finishes. From sportbikes to choppers, Maisto’s 1:6 scale bikes are the ultimate way to showcase your love for motorcycles. Whether displayed on a shelf or added to your collection, these models are built to impress.
   Updated: 2026-11-11T09:18:36Z
@@ -2541,10 +2541,10 @@
   Updated: 2026-04-17T11:17:46Z
   Total Products: 74
 - [COLLECTABLES & FIGURES](https://theworldofnerds.com/collections/collectables-figures): "Expand your collection with our latest collectibles & figures! From highly detailed action figures and statues to limited-edition Funko Pop! collectibles, keychains, and more, we have something for every fan. Whether you're into anime, superheroes, gaming, or movie icons, these premium-quality pieces bring your favorite characters to life. Perfect for display, gifting, or adding to your ever-growing collection—grab yours before they’re gone!" 🎮🔥🧩
-  Updated: 2026-11-22T12:10:32Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 621
 - [ANIME & POP CULTURE](https://theworldofnerds.com/collections/anime-pop-culture): "Level up your collection with our latest anime and pop culture arrivals! From highly detailed action figures and adorable Funko Pop! collectibles to stylish keychains, posters, and apparel, we have everything a true fan needs. Whether you're looking to decorate your space, accessorize your style, or expand your collection with exclusive finds, these must-have items bring your favorite characters to life. Don't miss out—shop now and celebrate your fandom in the best way possible!" 🚀🔥
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-06T12:12:33Z
   Total Products: 433
 - [TOYS & EXPLORERS FAVOURITES](https://theworldofnerds.com/collections/toys-explorers-favourites): "Unleash the fun with our Toys & Explorers' Favorites collection! From action-packed figures and interactive playsets to educational toys and adventure-ready collectibles, there’s something for every young explorer and collector. Whether you're into superheroes, anime, fantasy worlds, or hands-on discovery, our carefully curated selection brings imagination to life. Perfect for kids and the young at heart—shop now and start your next adventure!" 🚀🎮✨
   Updated: 2026-08-12T11:11:37Z
@@ -2565,10 +2565,10 @@
   Updated: 2026-11-11T09:18:37Z
   Total Products: 9
 - [NARUTO](https://theworldofnerds.com/collections/naruto): Naruto Collection – Unleash Your Ninja Spirit! Step into the world of shinobi with our exclusive Naruto merchandise, featuring epic apparel, high-quality hoodies, t-shirts, accessories, collectible figurines, and iconic headbands inspired by the Hidden Leaf Village. Whether you're a die-hard fan of Naruto Uzumaki, Sasuke Uchiha, or the legendary Hokages, our collection lets you showcase your ninja pride in style. Train like a shinobi and represent your favorite anime with officially inspired Naruto gear. Shop now and awaken your inner ninja!
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 121
 - [DEMON SLAYER](https://theworldofnerds.com/collections/demon-slayer): Demon Slayer Collection – Embrace the way of the blade and immerse yourself in the world of Kimetsu no Yaiba with our exclusive Demon Slayer merchandise. Discover high-quality apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic Nichirin sword replicas. Whether you admire Tanjiro’s determination, Nezuko’s resilience, or the fierce Hashira warriors, our collection lets you showcase your love for the series in style. Gear up like a true demon slayer and bring the spirit of the anime to life. Shop now and join the fight against the demons.
-  Updated: 2026-11-13T12:09:57Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 61
 - [ONE PIECE](https://theworldofnerds.com/collections/one-piece): One Piece Collection – Set sail on an epic adventure with our exclusive One Piece merchandise inspired by the world of pirates and the Grand Line. Discover a treasure trove of apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic Straw Hat gear. Whether you admire Luffy’s unbreakable spirit, Zoro’s unmatched swordsmanship, or the bond of the Straw Hat crew, our collection lets you celebrate your love for the legendary anime in style. Join the journey, embrace the pirate life, and find your next treasure. Shop now and become a part of the One Piece world.
   Updated: 2026-11-13T12:09:57Z
@@ -2577,10 +2577,10 @@
   Updated: 2026-11-23T12:10:03Z
   Total Products: 112
 - [JUJUTSU KAISEN](https://theworldofnerds.com/collections/jujutsu-kaisen): Jujutsu Kaisen Collection – Step into the world of sorcery and cursed energy with our exclusive Jujutsu Kaisen merchandise. Explore a powerful selection of apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic items inspired by Gojo Satoru, Itadori Yuji, Megumi Fushiguro, and other legendary jujutsu sorcerers. Whether you’re drawn to intense battles, powerful domain expansions, or the dark and mysterious world of curses, our collection lets you showcase your love for the series in style. Shop now and embrace the power of Jujutsu Kaisen.
-  Updated: 2026-11-11T12:10:51Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 44
 - [POKEMON](https://theworldofnerds.com/collections/pokemon): Pokemon Collection – Catch ‘em all with our exclusive Pokemon merchandise, perfect for trainers of all ages. Explore a wide range of apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic items featuring Pikachu, Charizard, Eevee, and other beloved Pokemon. Whether you’re a longtime fan or just starting your journey, our collection brings the magic of the Pokemon world to life. Train, battle, and collect your favorites in style. Shop now and become the ultimate Pokemon Master.
-  Updated: 2026-11-13T12:09:57Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 63
 - [DEATH NOTE](https://theworldofnerds.com/collections/death-note): Death Note Collection – Enter the world of mystery and mind games with our exclusive Death Note merchandise. Discover a dark and stylish selection of apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic items inspired by Light Yagami, L, Ryuk, and the legendary Death Note itself. Whether you admire Light’s intellect, L’s detective skills, or the thrilling battle of wits, our collection lets you showcase your love for the series. Shop now and embrace the power of Death Note.
   Updated: 2026-11-04T12:10:35Z
@@ -2601,7 +2601,7 @@
   Updated: 2026-11-19T12:10:17Z
   Total Products: 49
 - [SHOP ALL BY MERCHANDISE](https://theworldofnerds.com/collections/shop-all-by-merchandise): New arrivals are here! Explore the latest action figures, Funko Pop! collectibles, keychains, and more—perfect for every fan and collector. Whether you're hunting for rare finds, adding to your collection, or looking for the perfect gift, our newest merchandise has something for everyone. Shop now and grab your favorites before they’re gone!" 🎉🔥
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 960
 - [MARVEL](https://theworldofnerds.com/collections/marvel): "Unleash the power of the Marvel Universe with our latest collection of action figures, Funko Pop! collectibles, keychains, and more! From legendary heroes like Spider-Man, Iron Man, Thor, and Captain America to iconic villains like Thanos and Loki, these high-quality collectibles bring the epic battles and stories of Marvel to life. Whether you're a die-hard fan or a passionate collector, now’s your chance to assemble your favorite characters and celebrate the legacy of Marvel. Shop now and bring the action home!" 🦸♂️⚡🔥
   Updated: 2026-11-04T12:10:35Z
@@ -2619,10 +2619,10 @@
   Updated: 2026-02-11T09:58:38Z
   Total Products: 1
 - [NEW ARRIVALS 📢](https://theworldofnerds.com/collections/new-arrivals-📢): New arrivals just dropped! Explore a fresh selection of high-quality die-cast cars and collectibles, perfect for expanding your collection or finding that one special piece. Whether you're a passionate collector or just starting out, our latest additions feature stunning details, unique designs, and limited-edition finds that you won’t want to miss. Grab yours now before they  out!" 🚗✨
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-06T12:12:33Z
   Total Products: 1128
 - [Light Boxes](https://theworldofnerds.com/collections/light-boxes)
-  Updated: 2026-02-12T12:06:28Z
+  Updated: 2026-11-30T12:13:13Z
   Total Products: 8
 - [SUPER MARIO](https://theworldofnerds.com/collections/super-mario)
   Updated: 2026-05-09T11:20:31Z
@@ -2634,7 +2634,7 @@
   Updated: 2026-08-02T11:10:10Z
   Total Products: 17
 - [⚡ ALL ANIME MERCHANDISE ⚔️🔥](https://theworldofnerds.com/collections/all-anime-merchandise)
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 412
 - [MATCHBOX](https://theworldofnerds.com/collections/matchbox)
   Updated: 2026-09-19T11:10:13Z
@@ -2649,7 +2649,7 @@
   Updated: 2026-04-20T05:09:29Z
   Total Products: 45
 - [Best ](https://theworldofnerds.com/collections/best-)
-  Updated: 2026-11-03T12:09:45Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 85
 - [Anime Ultimates](https://theworldofnerds.com/collections/anime-ultimates)
   Updated: 2026-10-25T11:12:24Z
@@ -2703,13 +2703,13 @@
   Updated: 2026-08-25T10:23:09Z
   Total Products: 4
 - [Maisto](https://theworldofnerds.com/collections/maisto-1): - The World Of Nerds
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 59
 - [Bburago](https://theworldofnerds.com/collections/bburago-1): - The World Of Nerds
   Updated: 2026-11-11T09:18:38Z
   Total Products: 67
 - [NARUTO d](https://theworldofnerds.com/collections/naruto-1): - The World Of Nerds
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 75
 - [JUJUTSU KAISEN ACTION FIGURES](https://theworldofnerds.com/collections/jujutsu-kaisen-action-figures): - The World Of Nerds
   Updated: 2026-11-05T12:10:04Z
@@ -2721,7 +2721,7 @@
   Updated: 2026-02-24T09:55:19Z
   Total Products: 2
 - [JUJUTSU KAISEN KEYCHAINS](https://theworldofnerds.com/collections/jujutsu-kaisen-keychains): - The World Of Nerds
-  Updated: 2026-11-11T12:10:51Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 10
 - [JUJUTSU KAISEN POSTERS](https://theworldofnerds.com/collections/jujutsu-kaisen-posters): - The World Of Nerds
   Updated: 2026-10-29T11:09:13Z
@@ -2730,7 +2730,7 @@
   Updated: 2026-03-26T13:12:21Z
   Total Products: 3
 - [DEMON SLAYER ACTION FIGURES](https://theworldofnerds.com/collections/demon-slayer-action-figures): - The World Of Nerds
-  Updated: 2026-11-13T12:09:57Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 16
 - [DEMON SLAYER PREMIUM STATUES](https://theworldofnerds.com/collections/demon-slayer-premium-statues): - The World Of Nerds
   Updated: 2026-02-24T10:34:08Z
@@ -2772,7 +2772,7 @@
   Updated: 2026-04-26T11:18:31Z
   Total Products: 2
 - [NARUTO KEYCHAINS](https://theworldofnerds.com/collections/naruto-keychains): - The World Of Nerds
-  Updated: 2026-11-25T12:12:07Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 36
 - [NARUTO LIGHTBOX](https://theworldofnerds.com/collections/naruto-lightbox): - The World Of Nerds
   Updated: 2026-02-25T11:51:15Z
@@ -2817,7 +2817,7 @@
   Updated: 2026-04-09T11:18:26Z
   Total Products: 9
 - [ONE PIECE KEYCHAINS](https://theworldofnerds.com/collections/one-piece-keychains): - The World Of Nerds
-  Updated: 2026-11-11T12:10:51Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 31
 - [ONE PIECE LIGHTBOX](https://theworldofnerds.com/collections/one-piece-lightbox): - The World Of Nerds
   Updated: 2026-04-17T06:51:00Z
@@ -2841,7 +2841,7 @@
   Updated: 2026-02-27T06:16:35Z
   Total Products: 1
 - [ACTION FIGURES ALL](https://theworldofnerds.com/collections/action-figures-1): - The World Of Nerds
-  Updated: 2026-11-19T12:10:17Z
+  Updated: 2026-12-03T12:11:50Z
   Total Products: 394
 - [PREMIUM STATUES](https://theworldofnerds.com/collections/premium-statues): - The World Of Nerds
   Updated: 2026-08-31T12:31:00Z
@@ -2850,22 +2850,22 @@
   Updated: 2026-11-11T12:10:51Z
   Total Products: 34
 - [BOBBLEHEADS](https://theworldofnerds.com/collections/bobbleheads): - The World Of Nerds
-  Updated: 2026-11-01T12:10:02Z
+  Updated: 2026-12-05T12:13:52Z
   Total Products: 41
 - [SILICON KEYCHAIN](https://theworldofnerds.com/collections/keychains-at-149): - The World Of Nerds
-  Updated: 2026-11-26T12:11:36Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 244
 - [POKEMON COMBOS](https://theworldofnerds.com/collections/pokemon-combos): - The World Of Nerds
   Updated: 2026-11-05T12:10:04Z
   Total Products: 5
 - [POKEMON ACTION FIGURE](https://theworldofnerds.com/collections/pokemon-action-figure): - The World Of Nerds
-  Updated: 2026-11-13T12:09:57Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 15
 - [POKEMON PREMIUM STATUES](https://theworldofnerds.com/collections/pokemon-premium-statues): - The World Of Nerds
   Updated: 2026-03-13T07:36:14Z
   Total Products: 5
 - [POKEMON KEYCHAINS](https://theworldofnerds.com/collections/pokemon-keychains): - The World Of Nerds
-  Updated: 2026-11-01T12:10:02Z
+  Updated: 2026-12-01T12:16:21Z
   Total Products: 40
 - [POKEMON LIGHT](https://theworldofnerds.com/collections/pokemon-light): - The World Of Nerds
   Updated: 2026-03-13T07:47:59Z
