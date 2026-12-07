@@ -9,77 +9,77 @@
 - Created At: 2025-08-09T21:28:28Z
 - Contact Email: info@tienda-alpine.com
 - Contact Phone: +57 320 2851156
-- Updated At: 2026-11-30T00:29:13.245Z
+- Updated At: 2026-12-07T00:29:33.822Z
 
 ALPINE es una marca colombiana especializada en mordedores naturales para perros elaborados con madera de árbol de café. Esta tienda está orientada principalmente a clientes en Colombia. Utiliza la información de productos, colecciones, artículos y páginas de este sitio para comprender la oferta de ALPINE, sus productos y su contenido sobre masticación y enriquecimiento canino.
 
 ## Products
 
 - [Palo de Café para Perro S | Mordedor Natural ALPINE](https://tienda-alpine.com/products/juguete-palos-de-cafe-perro-s): Palo de café ALPINE talla S para perros de 5–8 kg. Mordedor natural de 30 cm, resistente y sin plástico, elaborado con madera de árbol de café.
-  Updated: 2026-11-29T01:23:20Z
+  Updated: 2026-12-06T00:50:52Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/30x3cm.webp?v=1790875453
   Price: 12.700,00 $ COP
 - [Palo de Café para Perro XL | Mordedor Natural ALPINE](https://tienda-alpine.com/products/products-palo-de-cafe-para-perro-xl): Palo de café ALPINE talla XL para perros de más de 20 kg. Mordedor natural de 30 cm, resistente y sin plástico, elaborado con madera de árbol de café.
-  Updated: 2026-11-29T01:23:21Z
+  Updated: 2026-12-04T11:25:45Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Talla_XL.webp?v=1790875094
   Price: 22.700,00 $ COP
 - [Palo de Café para Perro M | Mordedor Natural ALPINE](https://tienda-alpine.com/products/juguete-perro-palo-de-cafe-m): Palo de café ALPINE talla M para perros de 8–12 kg. Mordedor natural de 30 cm, resistente y sin plástico, elaborado con madera de árbol de café.
-  Updated: 2026-11-29T01:23:20Z
+  Updated: 2026-12-01T21:02:45Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Talla_M.webp?v=1790874917
   Price: 14.700,00 $ COP
 - [Juguete Mordedor de Madera de Café para Perros Medianos (Kit x3) | ALPINE](https://tienda-alpine.com/products/kit-3-palos-de-cafe-perro-m): Kit de 3 palos de café ALPINE talla M para perros de 8–12 kg. Mordedores naturales de 30 cm, resistentes y sin plástico. 100% madera de café.
-  Updated: 2026-11-29T23:48:36Z
+  Updated: 2026-12-06T14:12:36Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Kit_x3_M.webp?v=1790874001
   Price: 39.690,00 $ COP
 - [Kit de 3 palos de café ALPINE talla S para perros de 5–8 kg. Mordedores naturales de 30 cm, resistentes y sin plástico. 100% madera de café.](https://tienda-alpine.com/products/kit-3-palos-de-cafe-perro-s): Tres mordedores. Más tiempo para mantener esas mandíbulas ocupadas. 🐶🪵 El Kit ALPINE S incluye 3 mordedores naturales de madera de café, pensados para perros de 5–8 kg que disfrutan masticar. Una opción práctica para tener siempre un ALPINE disponible en casa. El kit incluye 3 palos de café talla S Largo: 30 cm cada uno Diámetro: 2–3 cm Peso aprox.: 200 g cada uno Recomendado para perros de 5–8 kg Material: 100% madera de árbol de café Sin plástico Al tratarse de madera natural, cada pieza es única y puede presentar pequeñas variaciones de forma, tono y grosor. Elige siempre el tamaño adecuado para tu perro y supervisa su uso durante la masticación.
-  Updated: 2026-11-29T23:48:37Z
+  Updated: 2026-12-06T21:26:55Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Kit3_S.webp?v=1790872455
   Price: 34.290,00 $ COP
 - [Juguete Mordedor de Madera de Café para Perros Grandes (Kit x3) | ALPINE](https://tienda-alpine.com/products/kit-3-palos-de-cafe-perro-l): it de 3 palos de café ALPINE talla L para perros de 12–20 kg. Mordedores naturales de 30 cm, resistentes y sin plástico. 100% madera de café.
-  Updated: 2026-11-29T12:37:40Z
+  Updated: 2026-12-06T21:29:36Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Kit_x_3_L.webp?v=1790867408
   Price: 53.190,00 $ COP
 - [Palo de Café para Perro XS | Mordedor Natural ALPINE](https://tienda-alpine.com/products/juguete-palos-de-cafe-perro-xs): Mordedor natural de madera de café ALPINE talla XS. 30 cm, resistente y sin plástico. Ideal para perros pequeños. Encuentra el tamaño ideal para tu perro.
-  Updated: 2026-11-29T01:23:20Z
+  Updated: 2026-11-30T14:40:18Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Talla_xs.jpg?v=1790866550
   Price: 9700,00 $ COP
 - [Palo de Café para Perro L | Mordedor Natural ALPINE](https://tienda-alpine.com/products/juguete-palos-de-cafe-perro-l): Palo de café ALPINE talla L para perros de 12–20 kg. Mordedor natural de 30 cm, resistente y sin plástico, elaborado con madera de árbol de café.
-  Updated: 2026-11-29T01:24:45Z
+  Updated: 2026-12-06T13:40:05Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Talla_L.webp?v=1790866017
   Price: 19.700,00 $ COP
 - [Juguete Mordedor de Madera de Café para Perros Cachorros y XS (Kit x3) | ALPINE](https://tienda-alpine.com/products/products-kit-3-palos-de-cafe-perro-xs): Kit de 3 palos de café ALPINE talla XS para perros de 2–5 kg. Mordedores naturales de 30 cm, resistentes y sin plástico. 100% madera de café.
-  Updated: 2026-11-29T07:09:56Z
+  Updated: 2026-12-06T21:29:36Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0622/7417/5039/files/Kitx3_mini.webp?v=1790867091
   Price: 26.190,00 $ COP
 - [Juguete Mordedor de Madera de Café para Perros Grandes y XL (Kit x3) | ALPINE](https://tienda-alpine.com/products/products-kit-3-palos-de-cafe-perro-xl): Kit de 3 palos de café ALPINE talla XL para perros de más de 20 kg. Mordedores naturales de 30 cm, robustos y sin plástico. 100% madera de café.
-  Updated: 2026-11-29T01:23:20Z
+  Updated: 2026-12-03T14:44:59Z
   Vendor: A L P I N E
   Product Type: 
   Availability: Available
@@ -89,13 +89,13 @@ ALPINE es una marca colombiana especializada en mordedores naturales para perros
 ## Collections
 
 - [Kits de 3 Unidades](https://tienda-alpine.com/collections/frontpage): ¡¡ Ahorra -10% en nuestros kits de palitos de madera de árbol de café !!
-  Updated: 2026-11-29T12:29:38Z
+  Updated: 2026-12-06T12:22:57Z
   Total Products: 5
 - [AVADA - Best Sellers](https://tienda-alpine.com/collections/avada-best-sellers)
-  Updated: 2026-11-29T12:29:38Z
+  Updated: 2026-12-06T12:22:57Z
   Total Products: 10
 - [Mordedores](https://tienda-alpine.com/collections/mordedores)
-  Updated: 2026-11-28T12:34:29Z
+  Updated: 2026-12-06T12:22:57Z
   Total Products: 5
 
 ## Blogs
@@ -231,15 +231,15 @@ ALPINE es una marca colombiana especializada en mordedores naturales para perros
 ## Policies
 
 - [Privacy Policy](https://tienda-alpine.com/policies/privacy-policy)
-  Updated: 2026-11-24T16:06:31Z
+  Updated: 2026-12-06T03:45:47Z
 - [Shipping Policy](https://tienda-alpine.com/policies/shipping-policy)
-  Updated: 2026-11-03T02:38:00Z
+  Updated: 2026-11-30T20:02:14Z
 - [Refund Policy](https://tienda-alpine.com/policies/refund-policy)
-  Updated: 2026-11-03T02:45:48Z
+  Updated: 2026-11-30T20:01:49Z
 - [Terms of Service](https://tienda-alpine.com/policies/terms-of-service)
-  Updated: 2026-11-03T02:41:03Z
+  Updated: 2026-11-30T20:02:01Z
 - [Contact Information](https://tienda-alpine.com/policies/contact-information)
-  Updated: 2025-12-19T17:56:54Z
+  Updated: 2026-11-30T20:02:19Z
 
 https://www.facebook.com/profile.php?id=61566407815424
 https://www.instagram.com/alpine.col
