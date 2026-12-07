@@ -6,7 +6,7 @@
 - Timezone: Africa/Johannesburg
 - Created At: 2017-06-22T06:41:36Z
 - Contact Email: online@hgmw.co.za
-- Updated At: 2026-11-29T00:35:36.655Z
+- Updated At: 2026-12-07T00:34:09.388Z
 
 ## Products
 
@@ -55,8 +55,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1_a2f2f873-1a9c-4567-8ed9-ff1045f68fff.jpg?v=1790676169
   Price: R 40,000.00 ZAR
-- [Neumann TLM 102 Large Diaphragm Cardioid Microphone](https://www.harrygreenmusicworld.co.za/products/neumann-tlm-102-large-diaphragm-cardiod-microphone): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Neumann TLM 102 Large Diaphragm Cardioid Microphone Description The TLM 102 brings Neumann quality to even the smallest studio. Like its more expensive siblings, the TLM 102 combines technical excellence with a beautifully balanced sound for silky vocals, crisp guitars and powerful drums. With its cardioid pattern and an integrated pop screen the TLM 102 is a joy to use, even for novices. Features Compact microphone with genuine Neumann large diaphragm capsule Uniform cardioid pattern Transformerless circuitry for high SPLs without distortion Very low self-noise Gentle treble lift for silky highs Integrated pop screen Specifications Acoustical operating principle: Pressure gradient transducer Directional pattern: Cardioid Frequency range: 20 Hz – 20 kHz Sensitivity at 1 kHz into 1 kΩ: 11 mV/Pa Rated impedance: 50 Ω Rated load impedance: 1 kΩ Equivalent noise level, CCIR¹⁾: 21 dB Equivalent noise level, A-weighted¹⁾: 12 dB-A Maximum SPL for THD 0.5%²⁾: 144 dB Signal-to-noise ratio, CCIR (re. 94 dB SPL)¹⁾: 73 dB Signal-to-noise ratio, A-weighted (re. 94 dB SPL)¹⁾: 82 dB Maximum output voltage: 13 dBu Supply voltage (P48, IEC 61938): 48 V ± 4 V Current consumption (P48, IEC 61938): 3.5 mA Matching connector: XLR 3F Weight: approx. 210 g Diameter: 52 mm Length: 116 mm Dimensions 283 × 182 × 113 mm Weight 0.97 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-10-30T14:27:08Z
+- [Neumann TLM 102 Large Diaphragm Cardioid Microphone](https://www.harrygreenmusicworld.co.za/products/neumann-tlm-102-large-diaphragm-cardiod-microphone): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Neumann TLM 102 Large Diaphragm Cardioid Microphone Description The TLM 102 brings Neumann quality to even the smallest studio. Like its more expensive siblings, the TLM 102 combines technical excellence with a beautifully balanced sound for silky vocals, crisp guitars and powerful drums. With its cardioid pattern and an integrated pop screen the TLM 102 is a joy to use, even for novices. Features Compact microphone with genuine Neumann large diaphragm capsule Uniform cardioid pattern Transformerless circuitry for high SPLs without distortion Very low self-noise Gentle treble lift for silky highs Integrated pop screen Specifications Acoustical operating principle: Pressure gradient transducer Directional pattern: Cardioid Frequency range: 20 Hz – 20 kHz Sensitivity at 1 kHz into 1 kΩ: 11 mV/Pa Rated impedance: 50 Ω Rated load impedance: 1 kΩ Equivalent noise level, CCIR¹⁾: 21 dB Equivalent noise level, A-weighted¹⁾: 12 dB-A Maximum SPL for THD 0.5%²⁾: 144 dB Signal-to-noise ratio, CCIR (re. 94 dB SPL)¹⁾: 73 dB Signal-to-noise ratio, A-weighted (re. 94 dB SPL)¹⁾: 82 dB Maximum output voltage: 13 dBu Supply voltage (P48, IEC 61938): 48 V ± 4 V Current consumption (P48, IEC 61938): 3.5 mA Matching connector: XLR 3F Weight: approx. 210 g Diameter: 52 mm Length: 116 mm Dimensions 52 mm diameter × 116 mm length (microphone) Weight Approximately 210 g (microphone only) Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-01T00:36:30Z
   Vendor: Neumann
   Product Type: 
   Availability: Available
@@ -174,8 +174,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1_bdc6d7c9-c9e9-459b-9ccc-e4a89cce1688.jpg?v=1754898111
   Price: R 575.58 ZAR
-- [AKG C1000S Small-Diaphragm Condenser Mic](https://www.harrygreenmusicworld.co.za/products/akg-c1000s-high-performance-small-diaphragm-condenser-microphone): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Nicknamed "The Swiss Army Knife of Microphones," the AKG C1000S is a versatile, durable, and high-quality small-diaphragm condenser mic. Ideal for both studio and stage, it handles a wide range of applications — from vocals and instruments to field recording and video production. With battery operation capability, selectable polar patterns, EQ options, and rugged construction, the C1000S is a dependable tool for professionals and enthusiasts alike. Features Multipurpose VersatilityPerfect for studio recording, live sound, ENG/EFP (Electronic News Gathering / Electronic Field Production), and video shoots. Gold-Sputtered CapsuleDesigned for durability, the gold-sputtered capsule resists humidity, making it highly reliable in varied environments and weather conditions. Dual Power OptionsCan be powered via phantom power or two standard AA batteries, offering up to 120 hours of operation without external power — great for mobile and field use. Switchable Polar PatternsQuickly toggle between cardioid and hypercardioid pickup patterns, allowing better control over room sound and off-axis rejection. Built-In Tone Shaping ToolsEquipped with a bass-cut filter (80 Hz) to reduce low-frequency rumble and a -10 dB preattenuation pad for handling loud sound sources without distortion. Three Frequency Enhancement SettingsCustomize tonal clarity for speech or instruments by engaging one of the three internal frequency settings for a more tailored sound. Rugged and Portable DesignBuilt to withstand the demands of live performance and travel, while maintaining pristine audio fidelity. Specifications Audio Frequency Bandwidth50 Hz – 20,000 Hz Equivalent Noise Level21 dB-A Sensitivity6 mV/Pa Signal-to-Noise Ratio73 dB-A Preattenuation Pad-10 dB switchable Bass-Cut Filter80 Hz switchable Polar PatternsCardioid and Hypercardioid (switchable) Electrical Impedance200 Ohms Recommended Load Impedance2000 Ohms Power OptionsPhantom power or 2 x AA batteries (up to 120 hours of use) Dimensions 290 × 210 × 90 mm Weight 1 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-11-20T12:38:27Z
+- [AKG C1000S Small-Diaphragm Condenser Mic](https://www.harrygreenmusicworld.co.za/products/akg-c1000s-high-performance-small-diaphragm-condenser-microphone): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Nicknamed "The Swiss Army Knife of Microphones," the AKG C1000S is a versatile, durable, and high-quality small-diaphragm condenser mic. Ideal for both studio and stage, it handles a wide range of applications — from vocals and instruments to field recording and video production. With battery operation capability, selectable polar patterns, EQ options, and rugged construction, the C1000S is a dependable tool for professionals and enthusiasts alike. Features Multipurpose VersatilityPerfect for studio recording, live sound, ENG/EFP (Electronic News Gathering / Electronic Field Production), and video shoots. Gold-Sputtered CapsuleDesigned for durability, the gold-sputtered capsule resists humidity, making it highly reliable in varied environments and weather conditions. Dual Power OptionsCan be powered via phantom power or two standard AA batteries, offering up to 120 hours of operation without external power — great for mobile and field use. Switchable Polar PatternsUse the PPC1000 polar-pattern converter to change from cardioid to hypercardioid pickup, giving a tighter pickup pattern when required. Built-In Tone Shaping ToolsEquipped with a bass-cut filter (80 Hz) to reduce low-frequency rumble and a -10 dB preattenuation pad for handling loud sound sources without distortion. Three Frequency Enhancement SettingsCustomize tonal clarity for speech or instruments by engaging one of the three internal frequency settings for a more tailored sound. Rugged and Portable DesignBuilt to withstand the demands of live performance and travel, while maintaining pristine audio fidelity. Specifications Audio Frequency Bandwidth50 Hz – 20,000 Hz Equivalent Noise Level21 dB-A Sensitivity6 mV/Pa Signal-to-Noise Ratio73 dB-A Preattenuation Pad-10 dB switchable Bass-Cut Filter80 Hz switchable Polar PatternsCardioid; hypercardioid with the PPC1000 converter fitted Electrical Impedance200 Ohms Recommended Load Impedance2000 Ohms Power OptionsPhantom power or 2 x AA batteries (up to 120 hours of use) Dimensions 229 mm length × approximately 34 mm diameter (microphone) Weight 320 g net (microphone) Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-01T00:36:31Z
   Vendor: AKG
   Product Type: 
   Availability: Available
@@ -283,8 +283,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/jbdfs.webp?v=1755068195
   Price: R 9,635.00 ZAR
-- [Chauvet H1600 smoke machine with DMX Control and FCT remote](https://www.harrygreenmusicworld.co.za/products/chauvet-h1600-smoke-machine-with-dmx-control-and-fct-remote): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Chauvet DJ DMX3F5M is a professional-grade DMX adapter cable that allows seamless compatibility between lighting fixtures and controllers with different DMX connector types. Featuring a 5-pin male to 3-pin female configuration, this adapter is perfect for connecting newer DMX devices with legacy systems or mixed-connector environments. Built for reliability and flexibility, the DMX3F5M is an essential tool in any lighting technician’s kit. Whether you're setting up stage lighting, DJ rigs, or theatrical installations, this compact adapter helps ensure your DMX signal chain stays uninterrupted and adaptable. Features Converts 5-pin DMX male output to 3-pin DMX female input Enables compatibility between DMX lighting devices and controllers with differing connector formats Compact and lightweight for easy transport and integration Durable connectors for reliable, long-term use Ideal for DJ setups, stage lighting, theaters, and events A must-have for DMX cable management and troubleshooting Specifications Connector Type Input: 5-Pin DMX Male Output: 3-Pin DMX Female Electrical Signal Type: DMX512 No active electronics (passive adapter cable) Construction Cable Type: Flexible adapter cable Housing: Durable molded connectors Physical Dimensions Dimensions (L × W × H): 50 × 50 × 50 mm Weight: 0.2 kg Compatibility Works with all standard DMX512 equipment Ideal for connecting 3-pin DMX cables to 5-pin DMX devices (or vice versa) Fog Performance Output: 25,000 cfm Fluid Type: Water-based, residue-free Fluid Consumption: 120 ml/minute Tank Capacity: 0.63 gal (2.41 L) Heat-Up Time: 4 minutes Always Ready: Yes (fog on demand) Control Control Modes: Manual (with on-board button) DMX (1 channel) Wired timer remote (15 ft / 4.6 m included) Remote Connector: 1x Remote input socket DMX I/O: 1x 3-pin XLR input 1x 3-pin XLR output Power Input Voltage: 120 VAC, 60 Hz Power Consumption: 1580W Current Draw: 12.8 A @ 120V, 60 Hz Physical LED-Illuminated Tank: Yes Construction: Metal chassis Dimensions: 13.7 x 12.3 x 10 in (34.8 x 31.2 x 25.3 cm) Weight: 13.2 lb (6.0 kg) Compliance Certification: CE compliant Dimensions(Box) 50 × 50 × 50 mm Weight 0.2 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-10-27T12:25:40Z
+- [Chauvet H1600 smoke machine with DMX Control and FCT remote](https://www.harrygreenmusicworld.co.za/products/chauvet-h1600-smoke-machine-with-dmx-control-and-fct-remote): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Chauvet DJ Hurricane 1600 is a water-based fog machine with variable output control, one-channel DMX operation and an included FC-T wired timer remote. Always Ready technology provides fog on demand, while the illuminated fluid tank and low-fluid sensor help monitor operation and protect the pump. Fog output: 25,000 cfm Heat-up time: Approximately 4 minutes Tank capacity: 2.4 litres Fluid consumption: 120 ml/minute Control: Manual button, wired timer remote or 1-channel DMX DMX connection: 3-pin XLR Dimensions: 348 × 312 × 253 mm Machine weight: 6 kg Power consumption: 1,580 W Regional power versions: The manufacturer specifies separate fixed-voltage 120 V / 60 Hz and 230 V / 50 Hz models, not a universal-voltage supply. Confirm the supplied unit’s rating before connection. Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-01T01:26:23Z
   Vendor: Chauvet
   Product Type: 
   Availability: Available
@@ -304,8 +304,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/260xf.webp?v=1755083275
   Price: R 14,020.00 ZAR
-- [Samson QH4 – 4-Channel Headphone Amplifier](https://www.harrygreenmusicworld.co.za/products/samson-4-channel-mini-headphone-amp): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Samson QH4 is a professional-grade, high-performance headphone amplifier designed for studios, podcasts, and multimedia setups. It allows up to four users to monitor audio with independent control, crystal-clear sound, and powerful output — all without signal loss. Features 4-channel stereo headphone distribution amplifier Four independent ¼" stereo headphone outputs Individual volume controls for each channel Two balanced ¼" input connectors Stereo ⅛" (3.5mm) Aux input and output for daisy-chaining multiple units Master Mute and Mono switches for quick mix checks Ultra-low noise floor with wide dynamic range Rugged desktop design for studio and home use Specifications Inputs: 2 × ¼" balanced 1 × ⅛" unbalanced TRS (Aux input) Outputs: 4 × ¼" unbalanced stereo 1 × ⅛" unbalanced TRS (Aux output) Controls: Master Volume Master Mute Master Mono 4 × Channel Volume knobs Noise Floor: -114 dBu (22k BW unweighted) Maximum Output: 8.3 dBu @ 1% THD+N, 16Ω load Output Power: 282 mW per side / 564 mW per channel (32Ω load) Dynamic Range: 122 dB (22k BW) Frequency Response: 17 Hz – 47 kHz (-3 dB) Power: 15V DC adapter Ideal For Studio tracking and mixing Podcasting setups Group monitoring sessions Audio production and mastering environments Dimensions 150 × 250 × 60 mm Weight 0.8 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-10-31T07:10:06Z
+- [Samson QH4 – 4-Channel Headphone Amplifier](https://www.harrygreenmusicworld.co.za/products/samson-4-channel-mini-headphone-amp): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Samson QH4 is a professional-grade, high-performance headphone amplifier designed for studios, podcasts, and multimedia setups. It allows up to four users to monitor audio with independent control, crystal-clear sound, and powerful output — all without signal loss. Features 4-channel stereo headphone distribution amplifier Four independent ¼" stereo headphone outputs Individual volume controls for each channel Two balanced ¼" input connectors Stereo ⅛" (3.5mm) Aux input and output for daisy-chaining multiple units Master Mute and Mono switches for quick mix checks Ultra-low noise floor with wide dynamic range Rugged desktop design for studio and home use Specifications Inputs: 2 × ¼" balanced 1 × ⅛" unbalanced TRS (Aux input) Outputs: 4 × ¼" unbalanced stereo 1 × ⅛" unbalanced TRS (Aux output) Controls: Master Volume Master Mute Master Mono 4 × Channel Volume knobs Noise Floor: -114 dBu (22k BW unweighted) Maximum Output: 8.3 dBu @ 1% THD+N, 16Ω load Output Power: 282 mW per side / 564 mW per channel (32Ω load) Dynamic Range: 122 dB (22k BW) Frequency Response: 17 Hz – 47 kHz (-3 dB) Power: 15V DC adapter Ideal For Studio tracking and mixing Podcasting setups Group monitoring sessions Audio production and mastering environments Dimensions 124 × 124 × 40 mm (L × W × H) Weight 0.4 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-01T00:36:31Z
   Vendor: Samson
   Product Type: Headphone Amplifier
   Availability: Available
@@ -318,8 +318,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Concert_99_SE10_Earset.webp?v=1767860793
   Price: R 6,333.00 ZAR
-- [Samson Concert 88x HS5 Wireless Headset Microphone System](https://www.harrygreenmusicworld.co.za/products/samson-uhf-selectable-frequency-headset-mic-system-hs5-bd-k-48ch): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Samson Concert 88x HS5 Wireless Headset Microphone System delivers reliable, crystal-clear audio for performers, presenters, and fitness instructors who need freedom and precision. With true-diversity UHF technology, the system ensures a stable signal and interference-free performance up to 300 feet (90 meters). Engineered for demanding environments, the HS5 headset provides a secure, lightweight fit and natural, detailed vocal clarity—perfect for movement-heavy use. Designed for simplicity, the Concert 88x offers quick setup, up to 8 hours of battery life, and easy channel selection across 100 available frequencies, guaranteeing professional-grade results every time. Features HS5 unidirectional condenser headset microphone True-diversity UHF wireless system 100 selectable channels Operating range up to 90 meters (300 feet) Up to 8 hours of battery life Tone-key and auto-mute circuitry for signal stability Easy setup and channel scanning Protective carrying case included Specifications Frequency Response: 50 Hz – 15 kHz Signal-to-Noise Ratio: 90 dB Operating Frequency Range: 470 MHz – 534 MHz Microphone Type: Condenser headset (cardioid) Battery Life: Up to 8 hours Connectivity: UHF wireless Phantom Power: 48V Channels: 100 selectable Included Accessories: HS5 headset mic, receiver, transmitter, and case Dimensions Receiver: 195 × 125 × 40 mm Transmitter: 70 × 110 × 25 mm Weight Receiver: 0.5 kg Transmitter: 0.25 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-11-02T14:14:53Z
+- [Samson Concert 88x HS5 Wireless Headset Microphone System](https://www.harrygreenmusicworld.co.za/products/samson-uhf-selectable-frequency-headset-mic-system-hs5-bd-k-48ch): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Samson Concert 88x HS5 Wireless Headset Microphone System delivers reliable, crystal-clear audio for performers, presenters, and fitness instructors who need freedom and precision. With true-diversity UHF technology, the system ensures a stable signal and interference-free performance up to 300 feet (90 meters). Engineered for demanding environments, the HS5 headset provides a secure, lightweight fit and natural, detailed vocal clarity—perfect for movement-heavy use. Designed for simplicity, the Concert 88x offers quick setup, up to 8 hours of battery life, and easy channel selection across 100 available frequencies, guaranteeing professional-grade results every time. Features HS5 unidirectional condenser headset microphone True-diversity UHF wireless system 100 selectable channels Operating range up to 90 meters (300 feet) Up to 8 hours of battery life Tone-key and auto-mute circuitry for signal stability Easy setup and channel scanning Protective carrying case included Specifications Frequency Response: 50 Hz – 15 kHz Signal-to-Noise Ratio: 90 dB Operating Frequency Range: 470 MHz – 534 MHz Microphone Type: Condenser headset (cardioid) Battery Life: Up to 8 hours Connectivity: UHF wireless Power: Receiver: 15 V DC, 200 mA; beltpack transmitter: two AA batteries Channels: 100 selectable Included Accessories: HS5 headset mic, receiver, transmitter, and case Dimensions Receiver: 210 × 125 × 44 mm Transmitter: 96 × 62 × 18.5 mm Weight Receiver: 0.4 kg Transmitter: 0.093 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-01T01:26:29Z
   Vendor: Samson
   Product Type: Wireless Headset Microphone
   Availability: Available
@@ -360,15 +360,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/19833_1538739061.jpg?v=1760689773
   Price: R 650.00 ZAR
-- [Wharfedale Connect 1002FX 10ch USB Mixer with Digital FX](https://www.harrygreenmusicworld.co.za/products/wharfedale-connect-1002fx-usb-2xmono-4xstereo-ch-mixer): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Compact and versatile, the Connect 1002FX USB is ideal for small gigs, home studios, podcasts, or keyboard setups. It offers high-quality analog mixing, built-in digital effects, and a USB audio interface for easy recording and playback. Features 2 Mono Mic/Line Channels (XLR/Jack combo, with 48V phantom power) 4 Stereo Line Inputs (¼" jacks) Built-in USB Audio Interface (16-bit / 48 kHz, class-compliant) 56 Digital Effects (reverb, delay, chorus, etc.) 3-Band EQ on all channels Headphone Output with level control Compact & Lightweight (easy to carry, ~1.4 kg) Specifications Total Channels: 10 Mono Inputs: 2 × XLR/¼" combo jacks (with 48V phantom power) Stereo Inputs: 4 × stereo ¼" TRS jacks USB Interface: 16-bit / 48 kHz, class-compliant (plug-and-play) Built-in Effects: 56 DSP presets (reverb, delay, chorus, etc.) EQ: 3-band EQ on all channels Main Outputs: 2 × ¼" jacks Aux Sends: 1 (post-fader, for FX or monitor use) Headphone Output: Yes, with dedicated volume control Phantom Power: 48V (for condenser microphones) LED Meters: Master output level LEDs Signal-to-Noise Ratio: >78 dB Frequency Response: 20 Hz – 20 kHz (±2 dB) Power Supply: External adapter Chassis: Compact, rugged design with metal top plate Dimensions 293 × 83 × 52 mm Weight 1.4 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-11-20T13:26:39Z
+- [Wharfedale Connect 1002FX 10ch USB Mixer with Digital FX](https://www.harrygreenmusicworld.co.za/products/wharfedale-connect-1002fx-usb-2xmono-4xstereo-ch-mixer): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Compact and versatile, the Connect 1002FX USB is ideal for small gigs, home studios, podcasts, or keyboard setups. It offers high-quality analog mixing, built-in digital effects, and a USB audio interface for easy recording and playback. Features 2 Microphone Preamps with XLR inputs and phantom power 10 × 6.3 mm Line-Input Sockets for line-level sources Built-in USB Audio Interface (16-bit / 48 kHz, class-compliant) 56 Digital Effects (reverb, delay, chorus, etc.) 3-Band EQ on all channels Headphone Output with level control Compact & Lightweight (easy to carry, ~1.4 kg) Specifications Total Channels: 10 Microphone Inputs: 2 × XLR with phantom power Line Inputs: 10 × 6.3 mm jack USB Interface: 16-bit / 48 kHz, class-compliant (plug-and-play) Built-in Effects: 56 DSP presets (reverb, delay, chorus, etc.) EQ: 3-band EQ on the main channels Output Connections: 4 × 6.3 mm jack, including main and control-room outputs Aux Sends: 1 (post-fader, for FX or monitor use) Headphone Output: Yes, with dedicated volume control Phantom Power: 48V (for condenser microphones) LED Meters: Master output level LEDs Signal-to-Noise Ratio: >78 dB Frequency Response: 20 Hz – 20 kHz (±1 dB) Power Supply: External adapter Chassis: Compact, rugged design with metal top plate Dimensions 293.9 × 183.8 × 52.8 mm (W × D × H) Weight 1.37 kg net Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-01T00:36:30Z
   Vendor: Wharfedale
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Connect-1002FX-USB-4.webp?v=1755604604
   Price: R 2,899.00 ZAR
-- [Wharfedale CPD1600 - 2 x 650w Amplifier](https://www.harrygreenmusicworld.co.za/products/wharfedale-2u-amplifier-2-x-650w-40ohm): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. A rugged and efficient 2U rackmount amplifier delivering 2 x 620 watts RMS at 4 ohms. Perfect for demanding PA systems and fixed installations, it combines robust Class AB performance with smart thermal design, advanced protection circuitry, and easy maintenance to ensure long-term reliability. Features 2 x 620W RMS power output @ 4 Ohm 2 x 400W RMS power output @ 8 Ohm 1200W RMS output @ 8 Ohm in Bridged Mode Class AB amplifier design for smooth, warm output Stereo, Bridge, and Parallel operation modes Switchable limiter for speaker protection Full protection: thermal, overcurrent, DC, and short circuit Balanced XLR inputs with link outputs Speakon (NL4) and XLR speaker outputs Variable-speed fan with removable front grille for easy cleaning LED indicators for Power, Signal, Clip, and Protect Solid 2U steel chassis for reliable rackmount use Specifications Power Output (Stereo): 2 x 620W RMS @ 4 Ohm Power Output (Stereo): 2 x 400W RMS @ 8 Ohm Power Output (Bridged): 1200W RMS @ 8 Ohm Frequency Response: 20 Hz – 30 kHz Input Sensitivity: 0 dBu (0.775 Vrms) Input Impedance: 20 kΩ balanced Signal-to-Noise Ratio: > 100 dB Crosstalk: < -70 dB Distortion (1W): < 0.02% Slew Rate: > 40 V/μs Damping Factor: > 300 Dimensions 88 x 483 x 330 mm Weight 13 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-11-02T12:59:17Z
+- [Wharfedale CPD1600 - 2 x 650w Amplifier](https://www.harrygreenmusicworld.co.za/products/wharfedale-2u-amplifier-2-x-650w-40ohm): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. A rugged and efficient 2U rackmount amplifier delivering 2 x 620 watts RMS at 4 ohms. Perfect for demanding PA systems and fixed installations, it combines robust Class AB performance with smart thermal design, advanced protection circuitry, and easy maintenance to ensure long-term reliability. Features 2 x 620W RMS power output @ 4 Ohm 2 x 400W RMS power output @ 8 Ohm 1200W RMS output @ 8 Ohm in Bridged Mode Class AB amplifier design for smooth, warm output Stereo, Bridge, and Parallel operation modes Switchable limiter for speaker protection Full protection: thermal, overcurrent, DC, and short circuit Balanced XLR inputs with link outputs 2 speakON-compatible 4-pole speaker outputs, plus 2 XLR line-level link outputs Variable-speed fan with removable front grille for easy cleaning LED indicators for Power, Signal, Clip, and Protect Solid 2U steel chassis for reliable rackmount use Specifications Power Output (Stereo): 2 x 620W RMS @ 4 Ohm Power Output (Stereo): 2 x 400W RMS @ 8 Ohm Power Output (Bridged): 1200W RMS @ 8 Ohm Frequency Response: 20 Hz – 30 kHz Input Sensitivity: 0 dBu (0.775 Vrms) Input Impedance: 20 kΩ balanced Signal-to-Noise Ratio: > 100 dB Crosstalk: < -70 dB Distortion (1W): < 0.02% Slew Rate: > 40 V/μs Damping Factor: > 300 Dimensions 88 x 483 x 330 mm Weight 13.2 kg net Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-01T00:36:31Z
   Vendor: Wharfedale
   Product Type: 
   Availability: Available
@@ -395,6 +395,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/preview.jpg?v=1755856677
   Price: R 5,685.00 ZAR
+- [Wharfedale Pro Delta-X218B Dual 18" 1600W Passive Subwoofer](https://www.harrygreenmusicworld.co.za/products/wharfedale-dual-chamber-2-x-18-1600w-rms-4ohm-rhino-rock-finish): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Wharfedale Delta X218B is a high-performance dual 18-inch passive subwoofer designed for professional audio systems requiring deep, powerful bass with clarity and precision. Built with rugged 18mm birch plywood and finished in durable Rhino Rock paint, it delivers 1600W RMS power at 4 ohms, making it ideal for large venues, concerts, and touring rigs. Its dual-chamber design optimizes driver performance and airflow for exceptional low-frequency response. Features Dual 18" high-output low-frequency drivers with 4" voice coils 1600W RMS continuous power handling (3200W program, 6400W peak) 4 ohm impedance (parallel wiring) for versatile amplifier compatibility Frequency response from 30 Hz to 1.5 kHz with high SPL up to 138 dB Robust 18mm birch plywood enclosure with Rhino Rock textured finish Four ergonomic side handles for easy transport and setup Neutrik NL4 speakON connectors for reliable, professional connections Internal bracing and optimized crossover for minimal distortion and maximum output Suitable for use in touring, live sound reinforcement, and fixed installation Specifications Drivers: 2 × 18" low-frequency drivers Power Handling (RMS): 1600 Watts Power Handling (Program): 3200 Watts Power Handling (Peak): 6400 Watts Impedance: 4 Ohms (parallel wiring), 8 Ohms per driver (discrete) Frequency Response: 30 Hz – 1.5 kHz (±3 dB) Maximum SPL: 138 dB Sensitivity: 100 dB (2.83V/1m) Voice Coil Diameter: 4 inches (102 mm) Enclosure Material: 18 mm birch plywood Finish: Rhino Rock textured paint Input Connectors: 2 × Neutrik NL4 speakON Dimensions (HxWxD): 541 × 1041 × 650 mm (21.3" × 41" × 25.6") Weight: 78.9 kg (173.9 lbs) Handles: 4 ergonomic side handles Dimensions 541 × 1041 × 650 mm Weight 78.9 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-11-30T19:30:05Z
+  Vendor: Wharfedale
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/DELTA-X218B-01.webp?v=1755855814
+  Price: R 12,285.00 ZAR
 - [Wharfedale 3 Pack Microphone with Switch incl mic clip](https://www.harrygreenmusicworld.co.za/products/wharfedale-3-pack-microphone-with-switch-incl-mic-clip): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. A ready-to-go solution for live sound, rehearsals, or studio setups: this package includes three rugged dynamic microphones with built-in mute switches, mic clips, and a protective carry case—perfect for portability and professional use. Features 3-pack of dynamic microphones, ideal for vocals and instruments Comes in a durable tour-style carry case with foam padding Includes 3 mic clips for stand mounting Built-in on/off switch with silent operation during performance Supercardioid pickup pattern for excellent off-axis rejection Designed for high SPL environments with minimal distortion Solid cast-metal construction, steel mesh grille, and internal pop shield Versatile use: great for vocals, drums, guitar cabinets, and more Specifications Type: Dynamic Polar Pattern: Supercardioid Frequency Response: 50 Hz – 12 kHz (some sources up to 16 kHz) Sensitivity: –52 dB (0 dB = 1 V/Pa @ 1 kHz) Impedance: 600 ohms Maximum SPL: ≥135 dB Off-Axis Rejection (180°): >20 dB Connector: Gold-plated 3-pin XLR Switch: On/Off (silent switching) Body Material: Metal alloy Grille: Hardened steel mesh with internal pop filter Weight (per mic): ~300 g Finish: Matte black Dimensions 530 × 340 × 230 mm Weight 1.3 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
   Updated: 2026-11-02T14:14:35Z
   Vendor: Wharfedale
@@ -514,21 +521,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Titan-X-Tourbag-5.webp?v=1755247177
   Price: R 999.00 ZAR
-- [Wharfedale Pro T-SUB-AX18B - 18" Active Subwoofer](https://www.harrygreenmusicworld.co.za/products/wharfedale-900-w-continuous-1800-w-peak-18-active-subwoofer): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The T-SUB-AX18B is the largest and most powerful subwoofer in Wharfedale Pro’s T-SUB series. Designed for deep, punchy bass with reliability in mind, this 18″ active sub features a quad-layer 3.0″ voice coil, convection-cooled Class D amplification, and robust birch plywood construction. Ideal for mobile DJs, live sound setups, or permanent installations needing serious low-end support. Features 18″ quad-layer LF driver with 3.0″ voice coil 900W Continuous / 1800W Peak Class D power Adjustable low pass filter (80–200 Hz) Max SPL: 133 dB Built-in DSP protection (thermal, DC, short, limiter) Balanced XLR inputs & link outputs 0° / 180° polarity switch Convection-cooled – fanless, silent operation Tough-Tone black finish & steel grille 35 mm pole mount & integrated handles Front blue LED logo with rear power indicator Perfect match for Tourus, Typhon, and Titan series active tops Specifications System Type: Active 18″ Subwoofer LF Driver: 18″ quad-layer driver Voice Coil Size: 3.0″ Impedance: 4 Ω Amplifier Type: Class D Power Output: 900 W Continuous 1800 W Peak Frequency Response (±3 dB): 40 Hz – 200 Hz Frequency Range (±10 dB): 35 Hz – 250 Hz Max SPL (Peak @ 1 m): 133 dB Sensitivity (1W / 1m): 97 dB Crossover Frequency: LPF adjustable 80 Hz – 200 Hz Polarity Switch: 0° / 180° Cooling System: Convection cooled (fanless) Input Type: Balanced Input Connectors: 2 x XLR Input Impedance: 47 kΩ balanced Input Sensitivity: -10 dBu Max Input Level: 5 V Link Output Connectors: 2 x XLR Protection Circuits: Power-on mute Thermal shutdown (auto reset) Driver protection DC protection Short circuit protection Limiter with red LED indicator Enclosure Material: 15 mm birch plywood Finish: Tough-Tone black paint Grille: 1.5 mm steel Pole Mount: 35 mm socket Front LED Logo: Blue (illuminated) Rear Power Indicator: Green Dimensions (Unpacked): Height: 650 mm Width: 528 mm Depth: 638.8 mm Dimensions 740 x 730 x 620 mm Weight 44.5 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-11-02T12:48:03Z
-  Vendor: Wharfedale
-  Product Type: Speaker
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Wharfedale-T-Sub-AX18B-18-inch-SubwooderFR_600x_19bd37b3-01a5-4175-aeda-aca5fffb3788.webp?v=1755777413
-  Price: R 10,999.00 ZAR
-- [Wharfedale Tour Bag For Titan 15 Speaker - Black](https://www.harrygreenmusicworld.co.za/products/wharfedale-tour-bag-for-titan-15-speaker-black): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Wharfedale Tour Bag for Titan 15 is designed to protect your Titan 15 Active or Passive speaker during transport and setup—without compromising usability. Featuring removable front, rear, and side panels, plus a mesh screen for sound transparency, this bag offers all-weather protection while keeping your speaker accessible and performance-ready. Features Compatible with Titan 15 Active or Passive models Durable, road-ready design Removable front, rear, side, and pole mount panels Front panel unzips to reveal protective mesh, allowing full sound output Easy access to controls and handles without removing the bag Designed for gigging musicians, DJs, and rental setups Keeps your Titan speaker looking clean and new Specifications Model Compatibility: Titan 15 (Active or Passive) Material: Heavy-duty fabric with mesh front panel Access Panels: Removable front, rear, side, and pole mount sections Color: Black Brand: Wharfedale Pro Dimensions 800 × 500 × 150 mm Weight 1 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-11-02T14:37:22Z
-  Vendor: Wharfedale
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Wharfedale-Titan-15-Bag-1-2.webp?v=1755244428
-  Price: R 1,199.00 ZAR
-[List Continued](https://www.harrygreenmusicworld.co.za/a/llms-agent/llms.txt?shop=harrygreenmusicworld.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTQ1MzQxOTU2MzIyLCJsYXN0X3ZhbHVlIjoiODk0NTM0MTk1NjMyMiJ9)
+[List Continued](https://www.harrygreenmusicworld.co.za/a/llms-agent/llms.txt?shop=harrygreenmusicworld.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTQ1MzQxODU4MDE4LCJsYXN0X3ZhbHVlIjoiODk0NTM0MTg1ODAxOCJ9)
 
 ## Collections
 
@@ -542,79 +535,79 @@
   Updated: 2026-10-26T11:02:39Z
   Total Products: 1
 - [Pro Audio](https://www.harrygreenmusicworld.co.za/collections/pro-audio)
-  Updated: 2026-11-28T12:03:11Z
-  Total Products: 1137
+  Updated: 2026-12-04T11:26:46Z
+  Total Products: 1146
 - [Studio](https://www.harrygreenmusicworld.co.za/collections/studio)
-  Updated: 2026-11-27T12:02:08Z
-  Total Products: 705
+  Updated: 2026-12-04T11:30:20Z
+  Total Products: 704
 - [Headphones](https://www.harrygreenmusicworld.co.za/collections/headphones)
-  Updated: 2026-11-24T08:49:54Z
-  Total Products: 110
+  Updated: 2026-12-03T10:14:38Z
+  Total Products: 111
 - [Lighting & Stage Effects](https://www.harrygreenmusicworld.co.za/collections/lighting-stage-effects)
-  Updated: 2026-11-21T09:01:27Z
-  Total Products: 40
+  Updated: 2026-12-01T07:14:14Z
+  Total Products: 41
 - [Guitar](https://www.harrygreenmusicworld.co.za/collections/guitars)
-  Updated: 2026-11-26T12:03:10Z
-  Total Products: 1644
+  Updated: 2026-12-05T12:03:21Z
+  Total Products: 1624
 - [Keys](https://www.harrygreenmusicworld.co.za/collections/keys)
-  Updated: 2026-11-21T09:01:39Z
-  Total Products: 382
+  Updated: 2026-12-04T11:30:29Z
+  Total Products: 383
 - [Drums](https://www.harrygreenmusicworld.co.za/collections/drums)
-  Updated: 2026-11-27T07:00:01Z
-  Total Products: 825
+  Updated: 2026-12-04T11:13:50Z
+  Total Products: 821
 - [Orchestra](https://www.harrygreenmusicworld.co.za/collections/strings)
-  Updated: 2026-11-26T09:09:08Z
+  Updated: 2026-12-01T09:23:45Z
   Total Products: 215
 - [Drums Percussion](https://www.harrygreenmusicworld.co.za/collections/percussion)
-  Updated: 2026-11-18T12:02:03Z
+  Updated: 2026-12-03T12:02:46Z
   Total Products: 111
 - [Bags & Cases](https://www.harrygreenmusicworld.co.za/collections/bags-cases)
-  Updated: 2026-11-20T14:07:14Z
-  Total Products: 89
+  Updated: 2026-12-03T10:14:40Z
+  Total Products: 91
 - [Studio Interfaces](https://www.harrygreenmusicworld.co.za/collections/interfaces)
-  Updated: 2026-11-25T12:02:16Z
+  Updated: 2026-12-04T10:27:11Z
   Total Products: 40
 - [Studio Monitors](https://www.harrygreenmusicworld.co.za/collections/studio-monitors)
   Updated: 2026-11-20T14:07:15Z
   Total Products: 53
 - [Studio Microphones](https://www.harrygreenmusicworld.co.za/collections/studio-microphones)
-  Updated: 2026-11-27T12:02:08Z
+  Updated: 2026-12-04T10:27:12Z
   Total Products: 181
 - [Studio Mixers](https://www.harrygreenmusicworld.co.za/collections/studio-mixers)
-  Updated: 2026-11-25T12:02:16Z
-  Total Products: 96
+  Updated: 2026-12-04T11:26:46Z
+  Total Products: 95
 - [Studio Recording Gear](https://www.harrygreenmusicworld.co.za/collections/recording-gear)
-  Updated: 2026-11-20T14:07:21Z
+  Updated: 2026-12-04T10:27:11Z
   Total Products: 48
 - [Pro Audio - Microphones & Wireless Systems](https://www.harrygreenmusicworld.co.za/collections/live-microphones)
   Updated: 2026-11-28T12:03:11Z
   Total Products: 216
 - [Racks & Cases](https://www.harrygreenmusicworld.co.za/collections/racks-cases)
-  Updated: 2026-11-24T07:50:17Z
+  Updated: 2026-12-03T10:14:36Z
   Total Products: 61
 - [DJ](https://www.harrygreenmusicworld.co.za/collections/dj)
-  Updated: 2026-11-26T12:54:47Z
+  Updated: 2026-12-03T10:14:35Z
   Total Products: 94
 - [Brass & Wind](https://www.harrygreenmusicworld.co.za/collections/wind-brass)
-  Updated: 2026-11-26T09:09:08Z
+  Updated: 2026-12-05T12:03:21Z
   Total Products: 196
 - [Auctions](https://www.harrygreenmusicworld.co.za/collections/auction-today)
   Updated: 2026-08-28T08:31:09Z
   Total Products: 0
 - [Buy](https://www.harrygreenmusicworld.co.za/collections/browse)
-  Updated: 2026-11-28T12:24:00Z
-  Total Products: 5763
+  Updated: 2026-12-05T12:03:21Z
+  Total Products: 5723
 - [Stentor](https://www.harrygreenmusicworld.co.za/collections/stentor)
   Updated: 2026-08-25T07:30:17Z
   Total Products: 11
 - [Acoustic Guitar](https://www.harrygreenmusicworld.co.za/collections/acoustic)
-  Updated: 2026-11-19T10:23:43Z
+  Updated: 2026-12-05T12:03:21Z
   Total Products: 229
 - [Pro Audio Cables](https://www.harrygreenmusicworld.co.za/collections/pro-audio-cables)
-  Updated: 2026-11-25T12:02:16Z
+  Updated: 2026-12-03T10:14:32Z
   Total Products: 157
 - [Keys - MIDI Controllers](https://www.harrygreenmusicworld.co.za/collections/keys-midi)
-  Updated: 2026-11-12T10:13:14Z
+  Updated: 2026-12-04T11:30:29Z
   Total Products: 56
 - [DJ Controllers](https://www.harrygreenmusicworld.co.za/collections/dj-controllers)
   Updated: 2026-11-26T12:54:47Z
@@ -623,22 +616,22 @@
   Updated: 2026-11-25T12:02:16Z
   Total Products: 37
 - [Keys - Portable & Arranger Keyboards](https://www.harrygreenmusicworld.co.za/collections/keys-keyboards)
-  Updated: 2026-11-17T14:07:43Z
-  Total Products: 29
+  Updated: 2026-12-01T07:14:16Z
+  Total Products: 30
 - [Studio Accessories](https://www.harrygreenmusicworld.co.za/collections/accessories-studio)
-  Updated: 2026-11-24T08:50:08Z
+  Updated: 2026-12-03T10:14:39Z
   Total Products: 206
 - [DJ Players & Turntables](https://www.harrygreenmusicworld.co.za/collections/media-player)
   Updated: 2026-11-20T09:55:55Z
   Total Products: 8
 - [Drums Accessories](https://www.harrygreenmusicworld.co.za/collections/drums-accessories)
-  Updated: 2026-11-12T13:14:29Z
-  Total Products: 166
+  Updated: 2026-12-04T11:13:49Z
+  Total Products: 163
 - [Guitar Accessories](https://www.harrygreenmusicworld.co.za/collections/guitar-accessories)
-  Updated: 2026-11-24T11:33:46Z
-  Total Products: 282
+  Updated: 2026-12-04T11:26:46Z
+  Total Products: 278
 - [Bass Guitar](https://www.harrygreenmusicworld.co.za/collections/guitar-bass)
-  Updated: 2026-11-24T11:33:43Z
+  Updated: 2026-12-04T10:05:01Z
   Total Products: 132
 - [Electric Guitar](https://www.harrygreenmusicworld.co.za/collections/electric-guitar)
   Updated: 2026-11-21T08:42:56Z
@@ -650,10 +643,10 @@
   Updated: 2026-11-21T09:59:17Z
   Total Products: 81
 - [Keys - Keyboard Accessories](https://www.harrygreenmusicworld.co.za/collections/keys-accessories)
-  Updated: 2026-11-21T09:01:39Z
+  Updated: 2026-12-04T11:30:28Z
   Total Products: 110
 - [Violins](https://www.harrygreenmusicworld.co.za/collections/strings-violin)
-  Updated: 2026-11-25T12:02:16Z
+  Updated: 2026-12-01T09:23:45Z
   Total Products: 31
 - [Violas](https://www.harrygreenmusicworld.co.za/collections/strings-viola)
   Updated: 2026-11-19T14:39:07Z
@@ -668,8 +661,8 @@
   Updated: 2026-11-25T12:02:16Z
   Total Products: 85
 - [Pro Audio Accessories](https://www.harrygreenmusicworld.co.za/collections/pro-audio-accessories)
-  Updated: 2026-11-24T12:02:08Z
-  Total Products: 218
+  Updated: 2026-12-03T10:17:36Z
+  Total Products: 219
 - [Keys - Grand Pianos](https://www.harrygreenmusicworld.co.za/collections/keys-grand)
   Updated: 2026-11-20T09:01:57Z
   Total Products: 21
@@ -683,32 +676,32 @@
   Updated: 2026-11-20T09:01:57Z
   Total Products: 108
 - [Guitar Strings](https://www.harrygreenmusicworld.co.za/collections/guitar-strings)
-  Updated: 2026-11-21T08:43:00Z
-  Total Products: 246
+  Updated: 2026-12-04T11:14:15Z
+  Total Products: 231
 - [Drums Hardware](https://www.harrygreenmusicworld.co.za/collections/drums-hardware)
-  Updated: 2026-11-18T10:22:14Z
+  Updated: 2026-12-03T12:02:46Z
   Total Products: 133
 - [Pedals & Effects](https://www.harrygreenmusicworld.co.za/collections/pedals-effects)
-  Updated: 2026-11-24T11:56:30Z
+  Updated: 2026-12-04T12:04:18Z
   Total Products: 222
 - [Amps & Cabinets](https://www.harrygreenmusicworld.co.za/collections/amps-cabinets)
-  Updated: 2026-11-24T11:56:33Z
+  Updated: 2026-12-03T10:33:52Z
   Total Products: 54
 - [Guitar Cases & Bags](https://www.harrygreenmusicworld.co.za/collections/guitar-cases-bags)
-  Updated: 2026-11-26T12:03:10Z
-  Total Products: 94
+  Updated: 2026-12-04T11:13:48Z
+  Total Products: 95
 - [Drum Cymbals](https://www.harrygreenmusicworld.co.za/collections/drums-cymbals)
-  Updated: 2026-11-25T12:02:16Z
-  Total Products: 26
+  Updated: 2026-12-01T09:23:49Z
+  Total Products: 27
 - [Drum Heads](https://www.harrygreenmusicworld.co.za/collections/drums-heads)
-  Updated: 2026-11-12T09:39:12Z
-  Total Products: 169
+  Updated: 2026-12-04T11:13:46Z
+  Total Products: 167
 - [Drum Sticks](https://www.harrygreenmusicworld.co.za/collections/drums-sticks)
   Updated: 2026-11-02T09:44:53Z
   Total Products: 30
 - [Drum Parts](https://www.harrygreenmusicworld.co.za/collections/drums-parts)
-  Updated: 2026-11-02T09:45:06Z
-  Total Products: 39
+  Updated: 2026-12-04T11:13:50Z
+  Total Products: 38
 - [Pro Audio - Signal Processing & DI Boxes](https://www.harrygreenmusicworld.co.za/collections/pro-audio-signal-processing-di-boxes)
   Updated: 2026-11-24T07:42:00Z
   Total Products: 31
@@ -716,31 +709,31 @@
   Updated: 2026-11-24T08:49:54Z
   Total Products: 74
 - [Pro Audio - Mixers](https://www.harrygreenmusicworld.co.za/collections/pro-audio-mixers)
-  Updated: 2026-11-25T12:02:16Z
-  Total Products: 119
+  Updated: 2026-12-04T11:26:46Z
+  Total Products: 118
 - [Pro Audio - PA Speakers & Subwoofers](https://www.harrygreenmusicworld.co.za/collections/pro-audio-pa-speakers-subwoofers)
-  Updated: 2026-11-25T12:02:16Z
-  Total Products: 275
+  Updated: 2026-12-01T07:14:17Z
+  Total Products: 278
 - [Pro Audio - Power Amplifiers](https://www.harrygreenmusicworld.co.za/collections/pro-audio-power-amplifiers)
   Updated: 2026-11-24T08:06:10Z
   Total Products: 45
 - [Guitar Cables & Straps](https://www.harrygreenmusicworld.co.za/collections/guitar-cables-straps)
-  Updated: 2026-11-21T08:42:54Z
-  Total Products: 113
+  Updated: 2026-12-04T11:26:46Z
+  Total Products: 112
 - [Studio Headphones](https://www.harrygreenmusicworld.co.za/collections/studio-headphones)
   Updated: 2026-11-24T08:49:54Z
   Total Products: 56
 - [Studio MIDI Controllers & Production](https://www.harrygreenmusicworld.co.za/collections/studio-midi-controllers-production)
-  Updated: 2026-11-20T14:07:18Z
+  Updated: 2026-12-04T11:30:20Z
   Total Products: 39
 - [Keys - Synths, Sound Modules & Grooveboxes](https://www.harrygreenmusicworld.co.za/collections/keys-synths-sound-modules-grooveboxes)
-  Updated: 2026-11-17T14:07:39Z
+  Updated: 2026-12-04T11:30:23Z
   Total Products: 46
 - [Keys - Stage Pianos & Performance Keyboards](https://www.harrygreenmusicworld.co.za/collections/keys-stage-pianos-performance-keyboards)
   Updated: 2026-11-17T14:07:37Z
   Total Products: 28
 - [Guitar - Ukuleles](https://www.harrygreenmusicworld.co.za/collections/guitar-ukuleles)
-  Updated: 2026-11-20T06:52:53Z
+  Updated: 2026-12-03T12:02:46Z
   Total Products: 70
 - [Roland Specials](https://www.harrygreenmusicworld.co.za/collections/roland-specials)
   Updated: 2026-11-20T09:07:04Z
@@ -755,10 +748,10 @@
   Updated: 2026-11-20T09:55:56Z
   Total Products: 12
 - [Samplers & Performance Controllers](https://www.harrygreenmusicworld.co.za/collections/samplers-performance-controllers)
-  Updated: 2026-11-20T09:55:50Z
+  Updated: 2026-12-02T10:11:35Z
   Total Products: 6
 - [DJ Cases & Bags](https://www.harrygreenmusicworld.co.za/collections/dj-cases-bags)
-  Updated: 2026-11-20T09:56:04Z
+  Updated: 2026-12-03T10:14:35Z
   Total Products: 19
 - [DJ Accessories](https://www.harrygreenmusicworld.co.za/collections/dj-accessories)
   Updated: 2026-11-20T09:55:53Z
@@ -773,7 +766,7 @@
   Updated: 2026-11-20T14:31:24Z
   Total Products: 46
 - [Cyber Monday Special](https://www.harrygreenmusicworld.co.za/collections/cyber-monday-special)
-  Updated: 2026-11-28T12:18:51Z
+  Updated: 2026-12-01T07:53:20Z
   Total Products: 0
 
 ## Blogs
@@ -1012,6 +1005,15 @@
     Author: HGMW
   - [How-To Find an Affordable Beginner-Friendly Acoustic Guitar](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/how-to-find-an-affordable-beginner-friendly-acoustic-guitar): How-To Find an Affordable Beginner-Friendly Acoustic Guitar
     Updated: 2026-11-28T00:21:27Z
+    Author: HGMW
+  - [Common Problems Beginners Face with Acoustic Guitars and Their Solutions](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/common-problems-beginners-face-with-acoustic-guitars-and-their-solutions): Common Problems Beginners Face with Acoustic Guitars and Their Solutions
+    Updated: 2026-11-30T01:10:40Z
+    Author: HGMW
+  - [Affordable Acoustic Guitar Guide: Best Picks for Beginners](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/affordable-acoustic-guitar-guide-best-picks-for-beginners): Affordable Acoustic Guitar Guide: Best Picks for Beginners
+    Updated: 2026-12-02T01:21:54Z
+    Author: HGMW
+  - [Acoustic Guitar Tutorial for Beginners: Getting Started with Affordable Instruments](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/acoustic-guitar-tutorial-for-beginners-getting-started-with-affordable-instruments): Acoustic Guitar Tutorial for Beginners: Getting Started with Affordable Instruments
+    Updated: 2026-12-05T00:21:02Z
     Author: HGMW
 
 ## Store Pages
