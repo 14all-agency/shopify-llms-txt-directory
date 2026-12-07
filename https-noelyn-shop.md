@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-07T04:54:37Z
 - Contact Email: bonitaaidasl031023@gmail.com
-- Updated At: 2026-11-29T01:19:55.109Z
+- Updated At: 2026-12-07T00:19:17.799Z
 
 ## Products
 
@@ -3500,21 +3500,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/OC99004FBR.jpg?v=1792528151
     Price: $17.99 USD
-- [Loves to Bake Ornament - Custom Name | Noelyn](https://noelyn.shop/products/personalized-loves-to-bake-ornament): Loves to Bake ornament, personalized with a name. Add a name and order today.
-  Updated: 2026-10-21T15:03:02Z
-  Vendor: Noelyn
-  Product Type: Hobby Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/R19008_1.jpg?v=1792528152
-  Price: $17.99 USD
-- [Harry Potter Marauder's Map Ornament - Custom Name | Noelyn](https://noelyn.shop/products/personalized-harry-potter-marauders-map-ornament): Harry Potter Marauder's Map ornament, personalized with a name. Add a name and order today.
-  Updated: 2026-10-21T14:35:50Z
-  Vendor: Noelyn
-  Product Type: Character Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1014/9910/9669/files/HL223HCM0887_1.jpg?v=1792528154
-  Price: $19.99 USD
-[List Continued](https://noelyn.shop/a/llms-agent/llms.txt?shop=dcq1ew-u1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDcyNjEwNDc5MzM4MSwibGFzdF92YWx1ZSI6IjEwNzI2MTA0NzkzMzgxIn0%3D)
+[List Continued](https://noelyn.shop/a/llms-agent/llms.txt?shop=dcq1ew-u1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDcyNjEwNDY2MjMwOSwibGFzdF92YWx1ZSI6IjEwNzI2MTA0NjYyMzA5In0%3D)
 
 ## Collections
 
@@ -3546,7 +3532,7 @@
   Updated: 2026-10-21T15:09:42Z
   Total Products: 56
 - [Character Ornaments](https://noelyn.shop/collections/character-ornaments)
-  Updated: 2026-10-21T15:10:31Z
+  Updated: 2026-12-06T12:26:21Z
   Total Products: 38
 - [Occupation Ornaments](https://noelyn.shop/collections/occupation-ornaments)
   Updated: 2026-10-21T15:11:34Z
@@ -3588,13 +3574,13 @@
   Updated: 2026-10-21T15:21:57Z
   Total Products: 2
 - [Personalized Ornaments](https://noelyn.shop/collections/personalized-ornaments)
-  Updated: 2026-11-24T12:20:56Z
+  Updated: 2026-12-06T12:26:21Z
   Total Products: 939
 - [Best Sellers](https://noelyn.shop/collections/best-sellers)
   Updated: 2026-10-21T15:25:24Z
   Total Products: 111
 - [New Arrivals](https://noelyn.shop/collections/new-arrivals)
-  Updated: 2026-10-21T15:27:20Z
+  Updated: 2026-12-06T12:26:21Z
   Total Products: 76
 
 ## Blogs
@@ -3638,6 +3624,15 @@
     Author: Noelyn Shop
   - [Noelyn Personalized New Ride Photo Ornament: A Thoughtful Addition to Your Collection of Keepsake Christmas Ornaments with Year](https://noelyn.shop/blogs/news/noelyn-personalized-new-ride-photo-ornament-a-thoughtful-addition-to-your-collection-of-keepsake-christmas-ornaments-with-year): Noelyn Personalized New Ride Photo Ornament: A Thoughtful Addition to Your Collection of Keepsake Christmas Ornaments with Year
     Updated: 2026-11-25T11:03:59Z
+    Author: Noelyn Shop
+  - [Top Custom Christmas Ornaments with Family Names Featuring Noelyn's Personalized Gingerbread Family Ornament](https://noelyn.shop/blogs/news/top-custom-christmas-ornaments-with-family-names-featuring-noelyns-personalized-gingerbread-family-ornament): Top Custom Christmas Ornaments with Family Names Featuring Noelyn's Personalized Gingerbread Family Ornament
+    Updated: 2026-11-30T11:03:41Z
+    Author: Noelyn Shop
+  - [Unique Personalized Christmas Ornaments: The Perfect Noelyn Sleepy Doodle Dog Keepsake for Family and Grandparents This Year](https://noelyn.shop/blogs/news/unique-personalized-christmas-ornaments-the-perfect-noelyn-sleepy-doodle-dog-keepsake-for-family-and-grandparents-this-year): Unique Personalized Christmas Ornaments: The Perfect Noelyn Sleepy Doodle Dog Keepsake for Family and Grandparents This Year
+    Updated: 2026-12-01T11:02:52Z
+    Author: Noelyn Shop
+  - [Adding a Touch of Magic with Noelyn Personalized Bluey and Bingo Resin Ornament: The Best Custom Christmas Ornaments with Family Names](https://noelyn.shop/blogs/news/adding-a-touch-of-magic-with-noelyn-personalized-bluey-and-bingo-resin-ornament-the-best-custom-christmas-ornaments-with-family-names): Adding a Touch of Magic with Noelyn Personalized Bluey and Bingo Resin Ornament: The Best Custom Christmas Ornaments with Family Names
+    Updated: 2026-12-02T11:03:57Z
     Author: Noelyn Shop
 
 ## Store Pages
