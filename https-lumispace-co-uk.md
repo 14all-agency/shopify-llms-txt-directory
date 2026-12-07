@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-20T20:23:54Z
 - Contact Email: bozovichgoldina@gmail.com
-- Updated At: 2026-11-29T01:22:37.373Z
+- Updated At: 2026-12-07T00:16:43.632Z
 
 ## Products
 
@@ -475,6 +475,15 @@
     Author: Lumi Space™
   - [Luminous Ambience Unveiled Discovering the Luxury and Functionality of the Lumispace™ Luxe Rechargeable Cordless Table Lamp Featuring Touch Dimming Qi Wireless Charging and Versatile Appeal in Indoor and Outdoor Lighting](https://lumispace.co.uk/blogs/news/luminous-ambience-unveiled-discovering-the-luxury-and-functionality-of-the-lumispace™-luxe-rechargeable-cordless-table-lamp-featuring-touch-dimming-qi-wireless-charging-and-versatile-appeal-in-indoor-and-outdoor-lighting): Luminous Ambience Unveiled Discovering the Luxury and Functionality of the Lumispace™ Luxe Rechargeable Cordless Table Lamp Featuring Touch Dimming Qi Wireless Charging and Versatile Appeal in Indoor and Outdoor Lighting
     Updated: 2026-11-25T11:02:57Z
+    Author: Lumi Space™
+  - [Sofia Dome: Your Complete Guide to Portable Luxury Ambient Lighting with Cordless and Rechargeable Features.](https://lumispace.co.uk/blogs/news/sofia-dome-your-complete-guide-to-portable-luxury-ambient-lighting-with-cordless-and-rechargeable-features): Sofia Dome: Your Complete Guide to Portable Luxury Ambient Lighting with Cordless and Rechargeable Features.
+    Updated: 2026-11-30T11:02:31Z
+    Author: Lumi Space™
+  - [Illuminate with Class: Lumispace™ Jupiter V2 Cordless Rechargeable Table Lamp for Stylish Restaurants and Luxury Patios featuring Qi Wireless Charging and Touch Dimming](https://lumispace.co.uk/blogs/news/illuminate-with-class-lumispace™-jupiter-v2-cordless-rechargeable-table-lamp-for-stylish-restaurants-and-luxury-patios-featuring-qi-wireless-charging-and-touch-dimming): Illuminate with Class: Lumispace™ Jupiter V2 Cordless Rechargeable Table Lamp for Stylish Restaurants and Luxury Patios featuring Qi Wireless Charging and Touch Dimming
+    Updated: 2026-12-01T11:01:46Z
+    Author: Lumi Space™
+  - [Lumispace™ Swirl Glass: The Ultimate Cordless Rechargeable Table Lamp for Luxury Ambient Lighting and Hospitality Spaces](https://lumispace.co.uk/blogs/news/lumispace™-swirl-glass-the-ultimate-cordless-rechargeable-table-lamp-for-luxury-ambient-lighting-and-hospitality-spaces): Lumispace™ Swirl Glass: The Ultimate Cordless Rechargeable Table Lamp for Luxury Ambient Lighting and Hospitality Spaces
+    Updated: 2026-12-02T11:03:04Z
     Author: Lumi Space™
 
 ## Store Pages
