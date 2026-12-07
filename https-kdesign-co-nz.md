@@ -6,12 +6,12 @@
 - Timezone: Pacific/Auckland
 - Created At: 2024-10-07T20:11:51Z
 - Contact Email: k@kdesign.co.nz
-- Updated At: 2026-11-29T01:06:49.090Z
+- Updated At: 2026-12-07T00:54:35.277Z
 
 ## Products
 
 - [Paperweight Ornaments](https://kdesign.co.nz/products/paperweight-ornament): Six iconic New Zealand animals, each one ready to travel the world with you. Whether you're heading overseas or simply want a little piece of New Zealand to keep, these charming ornaments make a gift worth giving. Small enough to tuck into any corner of a suitcase (45mm x 30mm), each one comes in its own special presentation box. Made from solid zinc alloy. Designed in New Zealand.
-  Updated: 2026-11-14T03:27:17Z
+  Updated: 2026-12-01T05:28:50Z
   Vendor: My Store
   Product Type: Figurine
   Availability: Available
@@ -199,7 +199,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/WalletMakeup.png?v=1786585409
     Price: $14.78 NZD
 - [Apron Black Womens | Funny Kitchen Apron | K DESIGN](https://kdesign.co.nz/products/apron-black-womens): Fun and functional black cotton aprons for women. Perfect gift for kitchen lovers and BBQ fans. Proudly designed in New Zealand. Shop K DESIGN.
-  Updated: 2026-09-23T21:19:37Z
+  Updated: 2026-12-01T00:29:35Z
   Vendor: K DESIGN
   Product Type: Apron
   Availability: Available
@@ -225,7 +225,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/Apron_If_you_dont.png?v=1786588998
     Price: $30.43 NZD
 - [Apron Black Mens | Funny Kitchen Apron | K DESIGN](https://kdesign.co.nz/products/apron-black-mens): Fun and functional black cotton aprons for men. A great gift for kitchen lovers and BBQ fans. Larger fit, proudly designed in New Zealand. Shop K DESIGN.
-  Updated: 2026-10-26T23:33:10Z
+  Updated: 2026-12-01T00:29:33Z
   Vendor: K DESIGN
   Product Type: Apron
   Availability: Available
@@ -315,7 +315,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/CardWeare.png?v=1786594785
     Price: $21.74 NZD
 - [Cushion Covers](https://kdesign.co.nz/products/cushion-cover): The perfect take-home gift — our cushion covers are designed in New Zealand and crafted from 100% natural cotton with a bold black print. Flat packed and poly bagged for easy travel. 400mm x 400mm. Please note: cushion cover only, no inner included.
-  Updated: 2026-09-09T04:17:16Z
+  Updated: 2026-12-02T20:24:28Z
   Vendor: K DESIGN
   Product Type: Cusion Cover
   Availability: Available
@@ -538,7 +538,7 @@
 ## Collections
 
 - [Paperweights](https://kdesign.co.nz/collections/frontpage): Choose from six iconic New Zealand animals — the perfect little gift or keepsake. Compact at just 45 × 30mm, each piece weighs a substantial 75g and comes beautifully presented in its own gift box. Made from solid zinc alloy and designed in New Zealand.
-  Updated: 2026-11-14T12:20:16Z
+  Updated: 2026-12-02T12:24:36Z
   Total Products: 1
 - [Cotton Wallets & Coin Purses](https://kdesign.co.nz/collections/travel-wallets-coin-purses): Keep your documents handy in these stylish, 100% recycled cotton wallets and coin purses featuring a range of New Zealand designs.
   Updated: 2026-11-25T12:22:35Z
@@ -550,13 +550,13 @@
   Updated: 2026-10-31T11:19:25Z
   Total Products: 2
 - [Little Treasures](https://kdesign.co.nz/collections/little-treasures): Little treasures that travel well — the perfect reminder of your New Zealand journey.
-  Updated: 2026-11-14T12:20:16Z
+  Updated: 2026-12-02T12:24:36Z
   Total Products: 3
 - [Kitchen, Tableware & Things](https://kdesign.co.nz/collections/kitchen-tableware): From the kitchen to the table, our Kitchen & Tableware collection brings bold New Zealand design into your everyday. Featuring aprons, coasters, placemats, pot mats, shoe bags and oven mitts — practical pieces that make great gifts too.
   Updated: 2026-11-27T12:23:14Z
   Total Products: 15
 - [New Zealand](https://kdesign.co.nz/collections/new-zealand): Take home a little piece of New Zealand with these gorgeous New Zealand momentos.
-  Updated: 2026-11-27T12:23:14Z
+  Updated: 2026-12-02T12:24:36Z
   Total Products: 13
 
 ## Store Pages
