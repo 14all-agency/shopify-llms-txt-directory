@@ -43,7 +43,7 @@ The website includes an interactive jewelry builder that helps customers preview
 - Contact Email: emeloul@aol.com
 - Contact Phone: (800)709-9445
 - Address: Central Diamond Center, 818 South Central Expressway, Suite 1 Richardson, Texas 75080, USA
-- Updated At: 2026-11-30T00:33:01.601Z
+- Updated At: 2026-12-07T00:35:27.434Z
 
 # Mama’s Ring
 
@@ -103,13 +103,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T04:05:13Z
   Price: $59.00 USD
 - [Jun - Alexandrite, Lab Grown (+$29.95)](https://mamasring.com/products/jun-alexandrite-lab-grown-29-95)
-  Updated: 2026-09-01T04:05:13Z
+  Updated: 2026-12-01T00:47:18Z
   Price: $29.95 USD
 - [Jun - Alexandrite, Natural (+$250.00)](https://mamasring.com/products/jun-alexandrite-natural-250-00)
   Updated: 2026-09-01T04:05:12Z
   Price: $250.00 USD
 - [Jul - Ruby, Lab Grown (+$29.95)](https://mamasring.com/products/jul-ruby-lab-grown-29-95)
-  Updated: 2026-09-01T04:05:12Z
+  Updated: 2026-12-01T00:47:17Z
   Price: $29.95 USD
 - [Jul - Ruby, Natural (+$29.50)](https://mamasring.com/products/jul-ruby-natural-29-50)
   Updated: 2026-09-01T04:05:12Z
@@ -136,28 +136,28 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:15:42Z
   Price: $109.95 USD
 - [Dec - Zircon, Natural (+$29.50)](https://mamasring.com/products/dec-zircon-natural-29-50)
-  Updated: 2026-11-21T19:16:46Z
+  Updated: 2026-12-01T00:47:17Z
   Price: $29.50 USD
 - [Nov - Topaz, Natural (+$5.90)](https://mamasring.com/products/nov-topaz-natural-5-90)
-  Updated: 2026-09-01T04:05:08Z
+  Updated: 2026-11-30T18:42:16Z
   Price: $5.90 USD
 - [Oct - Pink Tourmaline, Natural (+$22.50)](https://mamasring.com/products/oct-pink-tourmaline-natural-22-50)
   Updated: 2026-09-01T04:05:08Z
   Price: $22.50 USD
 - [Aug - Peridot, Natural (+$8.50)](https://mamasring.com/products/aug-peridot-natural-8-50)
-  Updated: 2026-09-01T04:05:07Z
+  Updated: 2026-11-30T18:42:16Z
   Price: $8.50 USD
 - [Apr - Diamond, Natural (+$195.00)](https://mamasring.com/products/apr-diamond-natural-195-00)
   Updated: 2026-09-01T04:05:07Z
   Price: $195.00 USD
 - [Mar - Aquamarine, Natural (+$19.00)](https://mamasring.com/products/mar-aquamarine-natural-19-00)
-  Updated: 2026-11-21T19:16:56Z
+  Updated: 2026-11-30T18:42:15Z
   Price: $19.00 USD
 - [Feb - Amethyst, Natural (+$9.50)](https://mamasring.com/products/feb-amethyst-natural-9-50)
-  Updated: 2026-11-21T19:16:56Z
+  Updated: 2026-12-06T12:43:06Z
   Price: $9.50 USD
 - [Jan - Garnet, Natural (+$4.50)](https://mamasring.com/products/jan-garnet-natural-4-50)
-  Updated: 2026-09-01T04:05:06Z
+  Updated: 2026-11-30T18:42:18Z
   Price: $4.50 USD
 - [Apr - Diamond, Natural (+$150.00)](https://mamasring.com/products/apr-diamond-natural-150-00)
   Updated: 2026-09-01T04:05:06Z
@@ -169,7 +169,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:15:42Z
   Price: $139.95 USD
 - [Mothers Tree of Life Birthstone Necklace w/ 1-13 Simulated Gemstones & CZ Bezel in Silver, 10K, 14K Gold](https://mamasring.com/products/nana-jewels-tree-of-life-mothers-pendant-with-a-cz-bezel-1-13-stones-w-1mm-22-adj-box-chain-in-sterling-silver-solid-10k-or-14k-gold): Mother’s Tree of Life Birthstone Necklace with 1-13 simulated gemstones & CZ bezel. Available in Sterling Silver, 10K & 14K Gold. Perfect personalized family gift.
-  Updated: 2026-10-18T20:15:41Z
+  Updated: 2026-11-30T18:42:17Z
   Price: $139.95 USD
 - [Central Diamond Center Oval Cut  Lucita Mothers Rings w/ 1 to 7 Simulated Birthstones in Sterling Silver, 10K or 14K Gold](https://mamasring.com/products/nana-jewels-oval-cut-lucita-style-1-to-7-birthstones-mothers-birthstone-ring-in-sterling-silver-solid-10k-or-14k-gold): Oval Cut Lucita Mother’s Ring with 1-7 simulated birthstones. Available in Sterling Silver, 10K & 14K Gold. Customizable family gift for moms.
   Updated: 2026-10-18T20:15:47Z
@@ -187,13 +187,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T04:04:59Z
   Price: $19.95 USD
 - [Jul - Ruby, Natural (+$29.95)](https://mamasring.com/products/jul-ruby-natural-29-95)
-  Updated: 2026-09-01T04:04:59Z
+  Updated: 2026-11-30T18:42:17Z
   Price: $29.95 USD
 - [Jun - Alexandrite, Natural +$29.95](https://mamasring.com/products/jun-alexandrite-natural-29-95)
   Updated: 2026-09-01T04:04:58Z
   Price: $29.95 USD
 - [May - Emerald, Natural (+$29.95)](https://mamasring.com/products/may-emerald-natural-29-95)
-  Updated: 2026-09-01T04:04:58Z
+  Updated: 2026-11-30T18:42:16Z
   Price: $29.95 USD
 - [Apr - Diamond, Natural +$100.00](https://mamasring.com/products/apr-diamond-natural-100-00)
   Updated: 2026-09-01T04:04:58Z
@@ -202,7 +202,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-11-14T09:21:55Z
   Price: $79.95 USD
 - [Central Diamond Center Princess Cut  Lucita Mothers Rings w/ 1 to 7 Simulated Birthstones in Sterling Silver, 10K or 14K Gold](https://mamasring.com/products/nana-jewels-princess-cut-lucita-style-1-to-7-birthstones-mothers-birthstone-ring-in-sterling-silver-solid-10k-or-14k-gold): Custom Lucita Mother's Ring with 1–7 simulated birthstones. Sterling Silver or 10K/14K Gold. A perfect, meaningful gift for moms and grandmas.
-  Updated: 2026-10-18T20:15:47Z
+  Updated: 2026-12-04T21:19:47Z
   Price: $69.95 USD
 - [Mother’s Bar Ring with 1–6 Simulated Birthstones in Gold or Silver](https://mamasring.com/products/nana-jewels-straight-bar-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Elegant bar-style mother’s ring with up to 6 simulated birthstones in 925 silver, 10K, or 14K gold — a timeless family keepsake.
   Updated: 2026-10-18T20:15:46Z
@@ -640,7 +640,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-08T10:11:38Z
   Price: $24.95 USD
 - [14K Gold Post CZ Martini Stud Earrings | 1.0ct to 4.0ct Pure Brilliance](https://mamasring.com/products/nana-jewels-sterling-silver-round-martini-style-3-prongs-pure-brilliance-zirconia-stud-earrings-with-a-solid-14k-gold-post-1-50ctw-4-00ctw): Elegant 3 prong martini style stud earrings with Pure Brilliance CZ, 14K gold post & silver base.
-  Updated: 2026-10-26T21:46:42Z
+  Updated: 2026-12-02T22:28:27Z
   Price: $37.50 USD — $49.95 USD
 - [Princess Cut CZ Stud Earrings | 14K Gold Post | 1.50–4.00ctw Zirconia](https://mamasring.com/products/14k-gold-posts-sterling-silver-princess-cut-cz-stud-earrings-w-pure-brilliance-zirconia-1-50-4-00ctw): Shine with Pure Brilliance princess cut CZ studs, 14K gold posts & silver base. Available in 1.50–4.00ctw.
   Updated: 2026-10-26T13:24:37Z
@@ -806,16 +806,16 @@ The website includes interactive customization tools that allow customers to pre
 ## Collections
 
 - [Ring](https://mamasring.com/collections/ring)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 79
 - [Mothers Pendents](https://mamasring.com/collections/mothers-pendants)
   Updated: 2026-10-15T11:20:07Z
   Total Products: 6
 - [Fashion Pendents / Necklaces](https://mamasring.com/collections/fashion-pendants-necklaces)
-  Updated: 2026-10-28T06:11:04Z
+  Updated: 2026-12-01T12:20:03Z
   Total Products: 67
 - [Stud Earrings](https://mamasring.com/collections/stud-earrings2)
-  Updated: 2026-09-21T11:13:35Z
+  Updated: 2026-12-03T12:15:45Z
   Total Products: 16
 - [Fashion/Dancing Diamond Earrings](https://mamasring.com/collections/fashion-dancing-diamond-earrings)
   Updated: 2026-06-06T10:57:42Z
@@ -827,28 +827,28 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-06-06T10:57:49Z
   Total Products: 7
 - [All Products New](https://mamasring.com/collections/all-products-new)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 6009
 - [Necklace](https://mamasring.com/collections/necklace)
-  Updated: 2026-10-28T06:11:04Z
+  Updated: 2026-12-01T12:20:03Z
   Total Products: 67
 - [Pendent](https://mamasring.com/collections/pendent)
-  Updated: 2026-10-28T06:11:04Z
+  Updated: 2026-12-01T12:20:03Z
   Total Products: 69
 - [Engagement Rings](https://mamasring.com/collections/ring-1)
   Updated: 2026-09-01T03:19:37Z
   Total Products: 35
 - [Earring](https://mamasring.com/collections/earring)
-  Updated: 2026-09-21T11:13:35Z
+  Updated: 2026-12-03T12:15:45Z
   Total Products: 35
 - [Dancing Diamond Pendents](https://mamasring.com/collections/dancing-diamond-pendants)
   Updated: 2026-10-14T11:20:16Z
   Total Products: 20
 - [Rings](https://mamasring.com/collections/rings-1)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 79
 - [Earrings](https://mamasring.com/collections/earrings2)
-  Updated: 2026-09-21T11:13:35Z
+  Updated: 2026-12-03T12:15:45Z
   Total Products: 35
 - [Jewelry Sets](https://mamasring.com/collections/jewelry-sets)
   Updated: 2026-06-06T12:11:28Z
@@ -857,7 +857,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:09Z
   Total Products: 9
 - [Mother Birthstone Jewelry](https://mamasring.com/collections/mothers-jwelery)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 23
 - [Gemstone Jewelry](https://mamasring.com/collections/gemstone-jewelry)
   Updated: 2026-10-14T11:20:16Z
@@ -866,13 +866,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-14T11:20:16Z
   Total Products: 21
 - [Top Sellers](https://mamasring.com/collections/top--products)
-  Updated: 2026-09-21T11:13:35Z
+  Updated: 2026-12-03T12:15:45Z
   Total Products: 27
 - [Mothers Rings](https://mamasring.com/collections/mothers-rings)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 21
 - [Mothers Necklaces](https://mamasring.com/collections/mothers-necklaces)
-  Updated: 2026-10-15T11:20:07Z
+  Updated: 2026-12-01T12:20:03Z
   Total Products: 21
 - [Engagement Ring](https://mamasring.com/collections/engagement-ring)
   Updated: 2026-09-01T03:19:37Z
@@ -893,10 +893,10 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:04Z
   Total Products: 14
 - [Stud Earrings](https://mamasring.com/collections/stud-earrings)
-  Updated: 2026-11-21T12:14:10Z
+  Updated: 2026-12-03T12:15:45Z
   Total Products: 20
 - [Birthstone Stud Earrings](https://mamasring.com/collections/birthstone-stud-earrings)
-  Updated: 2026-06-19T10:41:04Z
+  Updated: 2026-12-04T14:31:15Z
   Total Products: 4
 - [Earring & Necklace Set](https://mamasring.com/collections/earring-necklace-set)
   Updated: 2026-09-01T03:20:44Z
@@ -914,7 +914,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:18Z
   Total Products: 5
 - [Earrings](https://mamasring.com/collections/earrings)
-  Updated: 2026-09-01T03:20:44Z
+  Updated: 2026-12-04T14:31:15Z
   Total Products: 14
 - [Necklace](https://mamasring.com/collections/necklace-1)
   Updated: 2026-10-28T06:11:04Z
@@ -923,22 +923,22 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-05-08T22:07:50Z
   Total Products: 1
 - [Mothers Day ](https://mamasring.com/collections/mothers-day-)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 451
 - [All Products](https://mamasring.com/collections/all-products)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 209
 - [No Returns](https://mamasring.com/collections/no-returns)
-  Updated: 2026-10-22T11:17:12Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 4174
 - [Personalized Family Jewelry](https://mamasring.com/collections/personalized-family-jewelry)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 20
 - [New Christmas ](https://mamasring.com/collections/new-christmas-)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 205
 - [Birthstone Products](https://mamasring.com/collections/birthstone-products)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 33
 - [Round Cut  Product Collection](https://mamasring.com/collections/round-stones-product-collection)
   Updated: 2026-09-01T03:19:37Z
@@ -959,19 +959,19 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-05-08T22:07:51Z
   Total Products: 2
 - [Stud Earring](https://mamasring.com/collections/stud-earrings-copy)
-  Updated: 2026-11-21T12:14:10Z
+  Updated: 2026-12-03T12:15:45Z
   Total Products: 18
 - [$10 Off  Collection](https://mamasring.com/collections/mothers-day--2026)
-  Updated: 2026-11-22T12:12:55Z
+  Updated: 2026-12-05T12:16:39Z
   Total Products: 63
 - [20% Off  Collection](https://mamasring.com/collections/20-off-collection)
   Updated: 2026-11-21T12:14:10Z
   Total Products: 10
 - [15% Off On Mother's Jewelry](https://mamasring.com/collections/mothers-day--1)
-  Updated: 2026-10-29T08:24:57Z
+  Updated: 2026-12-04T14:31:15Z
   Total Products: 20
 - [15% Off  Collection](https://mamasring.com/collections/20-off--collection-copy)
-  Updated: 2026-10-14T11:20:16Z
+  Updated: 2026-12-03T12:15:45Z
   Total Products: 47
 - [22150](https://mamasring.com/collections/22150)
   Updated: 2026-08-07T23:44:01Z
