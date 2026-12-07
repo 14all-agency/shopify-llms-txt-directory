@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2022-08-12T19:25:30Z
 - Contact Email: sales@metalfxoffroad.com
-- Updated At: 2026-11-29T01:00:33.440Z
+- Updated At: 2026-12-07T00:45:40.484Z
 
 ## Products
 
@@ -97,7 +97,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/10348.863_e11dc589-7300-4fb2-a599-ee4c20aa632b.jpg?v=1776193804
     Price: $30.00 USD
 - [Black Spline Drive Lug Nuts + Socket | Metal FX Offroad - Wheel Accessories](https://metalfxoffroad.com/products/spline-lug-nuts): Buy Black Spline Drive Lug Nuts + Socket, Wheel Accessories at Metal FX Offroad.
-  Updated: 2026-11-28T19:30:58Z
+  Updated: 2026-12-04T19:25:56Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -119,7 +119,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-4434.jpg?v=1763773267
     Price: $35.00 USD
 - [Delta Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut): Buy Delta Beadlock Gunmetal Contrast Cut Wheels from Metal FX Offroad. Best service. Free Shipping On a Set of Four.
-  Updated: 2026-11-27T06:46:16Z
+  Updated: 2026-12-02T08:00:13Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -127,21 +127,21 @@
   - [15x7 | +25mm/4.5+2.5 | 4x136/4x137 | 78303 (Can-Am / Honda)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut?variant=40561860804660)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78309-wheel-4lug-gunmetal-15x7-lay.jpg?v=1721776990
-    Price: $347.65 USD
+    Price: $409.00 USD
   - [15x10 | +0mm/5+5 | 4x136/4x137 | 78306 (Can-Am / Honda)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut?variant=40561860771892)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78312-wheel-4lug-gunmetal-15x10-lay.jpg?v=1721776990
-    Price: $356.15 USD
+    Price: $419.00 USD
   - [15x7 | +25mm/4.5+2.5 | 4x156 | 78309 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut?variant=40561860739124)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78309-wheel-4lug-gunmetal-15x7-lay.jpg?v=1721776990
-    Price: $347.65 USD
+    Price: $409.00 USD
   - [15x10 | +0mm/5+5 | 4x156 | 78312 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut?variant=40561860706356)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78312-wheel-4lug-gunmetal-15x10-lay.jpg?v=1721776990
-    Price: $356.15 USD
+    Price: $419.00 USD
 - [Delta Beadlock - Satin Black Contrast Cut | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut): Buy Delta Beadlock Satin Black Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-26T20:19:12Z
+  Updated: 2026-12-02T08:00:14Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -149,19 +149,19 @@
   - [15x7 | +25mm/4.5+2.5 | 4x136/4x137 | 78302 (Can-Am / Honda)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut?variant=40561881514036)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78302-wheel-4lug-matte-blackl-15x7-lay.jpg?v=1683658751
-    Price: $347.65 USD
+    Price: $409.00 USD
   - [15x10 | +0mm/5+5 | 4x136/4x137 | 78305 (Can-Am / Honda)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut?variant=40561881481268)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78305-wheel-4lug-matte-black-15x10-lay.jpg?v=1683658751
-    Price: $356.15 USD
+    Price: $419.00 USD
   - [15x7 | +25mm/4.5+2.5 | 4x156 | 78308 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut?variant=40561881448500)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78302-wheel-4lug-matte-blackl-15x7-lay.jpg?v=1683658751
-    Price: $347.65 USD
+    Price: $409.00 USD
   - [15x10 | +0mm/5+5 | 4x156 | 78311 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut?variant=40561881415732)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78305-wheel-4lug-matte-black-15x10-lay.jpg?v=1683658751
-    Price: $356.15 USD
+    Price: $419.00 USD
 - [Delta - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/delta-custom-beadlock-wheel): Buy Delta Forged 3-Piece Beadlock Custom Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
   Updated: 2026-07-17T22:47:18Z
   Vendor: METAL FX OFFROAD
@@ -211,7 +211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-hitman-truck-wheel-8lug-gloss-black-milled-20x9-lay.jpg?v=1734569663
     Price: $379.00 USD
 - [Rogue Truck - Satin Black | Metal FX Offroad - Truck Wheels](https://metalfxoffroad.com/products/rogue-truck-satin-black): Buy Rogue Truck Satin Black Truck Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-25T08:00:19Z
+  Updated: 2026-12-02T08:00:17Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -219,26 +219,26 @@
   - [17x8.5 | +0mm/4.75" BS | 5x127 (5x5) | 78401](https://metalfxoffroad.com/products/rogue-truck-satin-black?variant=40597039874100)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-rogue-truck-78402-wheel-6lug-gloss-black-17x8-5-lay.jpg?v=1683659929
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [17x8.5 | +0mm/4.75" BS | 6x135 | 78402](https://metalfxoffroad.com/products/rogue-truck-satin-black?variant=40597039906868)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-rogue-truck-78402-wheel-6lug-gloss-black-17x8-5-lay.jpg?v=1683659929
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [17x8.5 | +0mm/4.75" BS | 6x139.7 (6x5.5) | 78403](https://metalfxoffroad.com/products/rogue-truck-satin-black?variant=40597039939636)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-rogue-truck-78402-wheel-6lug-gloss-black-17x8-5-lay.jpg?v=1683659929
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [20x9 | -6mm/4.75" BS | 5x127 (5x5) | 78430](https://metalfxoffroad.com/products/rogue-truck-satin-black?variant=41096362786868)
     Availability: Available
-    Price: $322.15 USD
+    Price: $379.00 USD
   - [20x9 | -6mm/4.75" BS | 6x135 | 78431](https://metalfxoffroad.com/products/rogue-truck-satin-black?variant=41096362819636)
     Availability: Available
-    Price: $322.15 USD
+    Price: $379.00 USD
   - [20x9 | -6mm/4.75" BS | 6x139.7 (6x5.5) | 78432](https://metalfxoffroad.com/products/rogue-truck-satin-black?variant=41096362852404)
     Availability: Not Available
-    Price: $322.15 USD
+    Price: $379.00 USD
 - [Rogue Truck - Satin Black Contrast Cut | Metal FX Offroad - Truck Wheels](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut): Buy Rogue Truck Satin Black Contrast Cut Truck Wheels at Metal FX Offroad. Free Shipping On a Set of Four or 5.
-  Updated: 2026-11-25T08:00:19Z
+  Updated: 2026-12-02T08:00:18Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -246,26 +246,26 @@
   - [17x8.5 | +0mm/4.75" BS | 5x127 (5x5) | 78404](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut?variant=40597226979380)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-rogue-truck-78406-wheel-6lug-gloss-black-milled-17x8-5-lay.jpg?v=1683660073
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [17x8.5 | +0mm/4.75" BS | 6x135 | 78405](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut?variant=40597227012148)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-rogue-truck-78406-wheel-6lug-gloss-black-milled-17x8-5-lay.jpg?v=1683660073
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [17x8.5 | +0mm/4.75" BS | 6x139.7 (6x5.5) | 78406](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut?variant=40597227044916)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-rogue-truck-78406-wheel-6lug-gloss-black-milled-17x8-5-lay.jpg?v=1683660073
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [20x9 | -6mm/4.75" BS | 5x127 (5x5) | 78433](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut?variant=41096379990068)
     Availability: Available
-    Price: $339.15 USD
+    Price: $399.00 USD
   - [20x9 | -6mm/4.75" BS | 6x135 | 78434](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut?variant=41096380022836)
     Availability: Available
-    Price: $339.15 USD
+    Price: $399.00 USD
   - [20x9 | -6mm/4.75" BS | 6x139.7 (6x5.5) | 78435](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut?variant=41096380055604)
     Availability: Available
-    Price: $339.15 USD
+    Price: $399.00 USD
 - [Delta R Beadlock - Satin Black | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black): Buy Delta R Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-25T08:00:17Z
+  Updated: 2026-12-02T08:00:15Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -273,13 +273,13 @@
   - [15x7 | +38mm/5+2 | 5x4.5 | 78320 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black?variant=40600474058804)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-deltar-beadlock-wheel-5lug-gloss-black-15x7-lay.jpg?v=1683659184
-    Price: $373.15 USD
+    Price: $439.00 USD
   - [15x10 | +0mm/5+5 | 5x4.5 | 78321 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black?variant=40600527208500)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-deltar-beadlock-wheel-5lug-gloss-black-15x10-lay.jpg?v=1683659184
-    Price: $381.65 USD
+    Price: $449.00 USD
 - [Delta R Beadlock - Satin Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut): Buy Delta R Beadlock Satin Black Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-25T08:00:17Z
+  Updated: 2026-12-04T17:12:03Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -287,13 +287,13 @@
   - [15x7 | +38mm/5+2 | 5x4.5 | 78322 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut?variant=40600475926580)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-deltar-beadlock-wheel-5lug-gloss-black-milled-15x7-lay.jpg?v=1683659223
-    Price: $381.65 USD
+    Price: $449.00 USD
   - [15x10 | +0mm/5+5 | 5x4.5 | 78323 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut?variant=40600485691444)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-deltar-beadlock-wheel-5lug-gloss-black-milled-15x10-lay.jpg?v=1683659223
-    Price: $390.15 USD
+    Price: $459.00 USD
 - [Delta Beadlock - Satin Black | Metal FX Offroad - Wheels | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black): Buy Delta Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-27T15:52:16Z
+  Updated: 2026-12-02T08:00:17Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -301,19 +301,19 @@
   - [15x7 | +25mm/4.5+2.5 | 4x136/4x137 | 78301 (Can-Am / Honda)](https://metalfxoffroad.com/products/delta-beadlock-satin-black?variant=40785023303732)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-delta-II-wheel-4lug-matte-black-15x7-lay.jpg?v=1683658563
-    Price: $322.15 USD
+    Price: $379.00 USD
   - [15x10 | +0mm/5+5 | 4x136/4x137 | 78304 (Can-Am / Honda)](https://metalfxoffroad.com/products/delta-beadlock-satin-black?variant=40785023270964)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-wheel-4lug-matte-black-15x10-lay.jpg?v=1683658563
-    Price: $339.15 USD
+    Price: $399.00 USD
   - [15x7 | +25mm/4.5+2.5 | 4x156 | 78307 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/delta-beadlock-satin-black?variant=40785023238196)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-delta-II-wheel-4lug-matte-black-15x7-lay.jpg?v=1683658563
-    Price: $322.15 USD
+    Price: $379.00 USD
   - [15x10 | +0mm/5+5 | 4x156 | 78310 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/delta-beadlock-satin-black?variant=40785023205428)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-wheel-4lug-matte-black-15x10-lay.jpg?v=1683658563
-    Price: $339.15 USD
+    Price: $399.00 USD
 - [Mobster R - Forged 3-Piece - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/mobster-r-forged-3-piece-custom-beadlock-wheel): Buy Mobster R Forged 3-Piece Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
   Updated: 2026-07-17T22:47:40Z
   Vendor: METAL FX OFFROAD
@@ -448,20 +448,20 @@
     Availability: Available
     Price: $607.50 USD
 - [Rogue Truck - Bronze | Metal FX Offroad - Truck Wheels](https://metalfxoffroad.com/products/rogue-truck-bronze): Buy Rogue Truck Bronze Truck Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-25T08:00:19Z
+  Updated: 2026-12-02T08:00:18Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-rogue-truck-wheel-6lug-bronze-17x8.5.jpg?v=1693267193
   - [17x8.5 | +0mm/4.75" BS | 5x127 (5x5) | 78407](https://metalfxoffroad.com/products/rogue-truck-bronze?variant=41096380186676)
     Availability: Available
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [17x8.5 | +0mm/4.75" BS | 6x135 | 78408](https://metalfxoffroad.com/products/rogue-truck-bronze?variant=41096380219444)
     Availability: Available
-    Price: $254.15 USD
+    Price: $299.00 USD
   - [17x8.5 | +0mm/4.75" BS | 6x139.7 (6x5.5) | 78409](https://metalfxoffroad.com/products/rogue-truck-bronze?variant=41096380252212)
     Availability: Available
-    Price: $254.15 USD
+    Price: $299.00 USD
 - [17" Reaper R - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/17-reaper-r-forged-3-piece-beadlock-custom): Buy 17" Reaper R Forged 3-Piece Beadlock Custom Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
   Updated: 2026-07-17T22:47:52Z
   Vendor: METAL FX OFFROAD
@@ -697,295 +697,295 @@
     Availability: Available
     Price: $999.00 USD
 - [Delta R Beadlock | Satin Black + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4): Buy Delta R Beadlock Satin Black + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-11-25T08:00:21Z
+  Updated: 2026-12-02T08:00:18Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG_1257_922d4606-cfcd-4f96-be16-2fac8aed336f.jpg?v=1765217997
   - [5x114.3 / 32" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41471914836020)
     Availability: Available
-    Price: $3,185.64 USD
+    Price: $3,425.40 USD
   - [5x114.3 / 32" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41471914934324)
     Availability: Available
-    Price: $3,239.64 USD
+    Price: $3,479.40 USD
   - [5x114.3 / 32" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41471915032628)
     Availability: Available
-    Price: $3,401.64 USD
+    Price: $3,641.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=42706470174772)
     Availability: Available
-    Price: $3,491.64 USD
+    Price: $3,731.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=42706470207540)
     Availability: Available
-    Price: $3,599.64 USD
+    Price: $3,839.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=42706470305844)
     Availability: Available
-    Price: $3,671.64 USD
+    Price: $3,911.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=47844785193012)
     Availability: Available
-    Price: $3,779.64 USD
+    Price: $4,019.40 USD
 - [Delta R Beadlock | Satin Black Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta R Beadlock Satin Black Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-11-25T08:00:20Z
+  Updated: 2026-12-02T18:33:26Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG_1253_d39e18e6-32ff-4eb0-940c-fca62bff1fe7.jpg?v=1765217417
   - [5x114.3 / 32" | 15x7 (+38mm/5+2 ) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41471945244724)
     Availability: Available
-    Price: $3,216.24 USD
+    Price: $3,461.40 USD
   - [5x114.3 / 32" | 15x7 (+38mm/5+2 ) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41471945277492)
     Availability: Available
-    Price: $3,270.24 USD
+    Price: $3,515.40 USD
   - [5x114.3 / 32" | 15x7 (+38mm/5+2 ) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41471945310260)
     Availability: Available
-    Price: $3,432.24 USD
+    Price: $3,677.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2 ) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42706598756404)
     Availability: Available
-    Price: $3,522.24 USD
+    Price: $3,767.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2 ) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42706599608372)
     Availability: Available
-    Price: $3,630.24 USD
+    Price: $3,875.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2 ) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42706599837748)
     Availability: Available
-    Price: $3,702.24 USD
+    Price: $3,947.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2 ) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=47844784177204)
     Availability: Available
-    Price: $3,810.24 USD
+    Price: $4,055.40 USD
 - [Delta Beadlock | Satin Black + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4): Buy Delta Beadlock Satin Black + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-11-25T08:00:21Z
+  Updated: 2026-12-02T08:00:22Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG_0846_e1893491-b6d4-41af-ad23-02e27ddecba0.jpg?v=1701725038
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035192884)
     Availability: Available
-    Price: $2,963.34 USD
+    Price: $3,173.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035225652)
     Availability: Available
-    Price: $2,990.34 USD
+    Price: $3,200.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035258420)
     Availability: Available
-    Price: $3,017.34 USD
+    Price: $3,227.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035291188)
     Availability: Available
-    Price: $3,071.34 USD
+    Price: $3,281.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035323956)
     Availability: Available
-    Price: $3,233.34 USD
+    Price: $3,443.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044348980)
     Availability: Available
-    Price: $3,233.34 USD
+    Price: $3,443.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044447284)
     Availability: Available
-    Price: $3,260.34 USD
+    Price: $3,470.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044512820)
     Availability: Available
-    Price: $3,323.34 USD
+    Price: $3,533.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044545588)
     Availability: Available
-    Price: $3,431.34 USD
+    Price: $3,641.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044578356)
     Availability: Available
-    Price: $3,503.34 USD
+    Price: $3,713.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044643892)
     Availability: Available
-    Price: $3,611.34 USD
+    Price: $3,821.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 20 (375-440+hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044676660)
     Availability: Available
-    Price: $3,710.34 USD
+    Price: $3,920.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035618868)
     Availability: Available
-    Price: $2,963.34 USD
+    Price: $3,173.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035684404)
     Availability: Available
-    Price: $2,990.34 USD
+    Price: $3,200.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035717172)
     Availability: Available
-    Price: $3,017.34 USD
+    Price: $3,227.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035749940)
     Availability: Available
-    Price: $3,071.34 USD
+    Price: $3,281.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=41856035782708)
     Availability: Available
-    Price: $3,233.34 USD
+    Price: $3,443.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044709428)
     Availability: Available
-    Price: $3,233.34 USD
+    Price: $3,443.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044742196)
     Availability: Available
-    Price: $3,260.34 USD
+    Price: $3,470.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044807732)
     Availability: Available
-    Price: $3,323.34 USD
+    Price: $3,533.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044840500)
     Availability: Available
-    Price: $3,431.34 USD
+    Price: $3,641.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044873268)
     Availability: Available
-    Price: $3,503.34 USD
+    Price: $3,713.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044938804)
     Availability: Available
-    Price: $3,611.34 USD
+    Price: $3,821.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 20 (375-440+hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4?variant=44801044971572)
     Availability: Available
-    Price: $3,710.34 USD
+    Price: $3,920.40 USD
 - [Delta Beadlock | Satin Black Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta Beadlock Satin Black Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-11-25T08:00:22Z
+  Updated: 2026-12-02T08:00:21Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG_0847_68f3cfeb-6f7b-47af-9f6a-0b50fb3032e1.jpg?v=1701725132
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856066748468)
     Availability: Available
-    Price: $3,039.84 USD
+    Price: $3,263.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856066781236)
     Availability: Available
-    Price: $3,066.84 USD
+    Price: $3,290.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856066814004)
     Availability: Available
-    Price: $3,093.84 USD
+    Price: $3,317.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856066846772)
     Availability: Available
-    Price: $3,147.84 USD
+    Price: $3,371.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856066879540)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031327284)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031392820)
     Availability: Available
-    Price: $3,336.84 USD
+    Price: $3,560.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031458356)
     Availability: Available
-    Price: $3,399.84 USD
+    Price: $3,623.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031491124)
     Availability: Available
-    Price: $3,507.84 USD
+    Price: $3,731.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031523892)
     Availability: Available
-    Price: $3,579.84 USD
+    Price: $3,803.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031589428)
     Availability: Available
-    Price: $3,687.84 USD
+    Price: $3,911.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 20 (375-440+hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031622196)
     Availability: Available
-    Price: $3,786.84 USD
+    Price: $4,010.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856067141684)
     Availability: Available
-    Price: $3,039.84 USD
+    Price: $3,263.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856067174452)
     Availability: Available
-    Price: $3,066.84 USD
+    Price: $3,290.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856067207220)
     Availability: Available
-    Price: $3,093.84 USD
+    Price: $3,317.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856067239988)
     Availability: Available
-    Price: $3,147.84 USD
+    Price: $3,371.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41856067272756)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158031949876)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158032015412)
     Availability: Available
-    Price: $3,336.84 USD
+    Price: $3,560.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-240hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158032080948)
     Availability: Available
-    Price: $3,399.84 USD
+    Price: $3,623.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158032113716)
     Availability: Available
-    Price: $3,507.84 USD
+    Price: $3,731.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158032146484)
     Availability: Available
-    Price: $3,579.84 USD
+    Price: $3,803.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158032179252)
     Availability: Available
-    Price: $3,687.84 USD
+    Price: $3,911.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 20 (375-440+hp)](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=45158032212020)
     Availability: Available
-    Price: $3,786.84 USD
+    Price: $4,010.40 USD
 - [Delta Beadlock | Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta Beadlock Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4 Wheels + 4 Tires + Lugs) at Metal FX Offroad.
-  Updated: 2026-11-27T06:46:37Z
+  Updated: 2026-12-02T08:00:19Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG_1254_0161c156-c3c8-4378-96fe-496c946041c4.jpg?v=1701725150
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854779949108)
     Availability: Available
-    Price: $3,039.84 USD
+    Price: $3,263.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854779981876)
     Availability: Available
-    Price: $3,066.84 USD
+    Price: $3,290.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780014644)
     Availability: Available
-    Price: $3,093.84 USD
+    Price: $3,317.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780047412)
     Availability: Available
-    Price: $3,147.84 USD
+    Price: $3,371.40 USD
   - [4x136/4x137 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780080180)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564528180)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564560948)
     Availability: Available
-    Price: $3,336.84 USD
+    Price: $3,560.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564593716)
     Availability: Available
-    Price: $3,399.84 USD
+    Price: $3,623.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564659252)
     Availability: Available
-    Price: $3,507.84 USD
+    Price: $3,731.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564692020)
     Availability: Available
-    Price: $3,579.84 USD
+    Price: $3,803.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=44792024072244)
     Availability: Available
-    Price: $3,687.84 USD
+    Price: $3,911.40 USD
   - [4x136/4x137 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 20 (375-440+hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=44792024105012)
     Availability: Available
-    Price: $3,786.84 USD
+    Price: $4,010.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780342324)
     Availability: Available
-    Price: $3,039.84 USD
+    Price: $3,263.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780375092)
     Availability: Available
-    Price: $3,066.84 USD
+    Price: $3,290.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780407860)
     Availability: Available
-    Price: $3,093.84 USD
+    Price: $3,317.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780440628)
     Availability: Available
-    Price: $3,147.84 USD
+    Price: $3,371.40 USD
   - [4x156 / 32" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41854780473396)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 10 (150-190hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564724788)
     Availability: Available
-    Price: $3,309.84 USD
+    Price: $3,533.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 11 (175-215hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564757556)
     Availability: Available
-    Price: $3,336.84 USD
+    Price: $3,560.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564790324)
     Availability: Available
-    Price: $3,399.84 USD
+    Price: $3,623.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564888628)
     Availability: Available
-    Price: $3,507.84 USD
+    Price: $3,731.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42790564921396)
     Availability: Available
-    Price: $3,579.84 USD
+    Price: $3,803.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=44792024137780)
     Availability: Available
-    Price: $3,687.84 USD
+    Price: $3,911.40 USD
   - [4x156 / 35" | 15x7 (+25mm/4.5+2.5) Front / 15x10 (+0mm/5+5) Rear / 20 (375-440+hp)](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=44792024170548)
     Availability: Available
-    Price: $3,786.84 USD
+    Price: $4,010.40 USD
 - [Delta R Beadlock | Satin Black - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-utv-wheel-kit): Buy Delta R Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-25T08:00:20Z
+  Updated: 2026-12-02T08:00:19Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -993,25 +993,25 @@
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Sand/Dunes - 15x7 (+38mm/5+2) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-utv-wheel-kit?variant=41473715109940)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/9BA9A323-CD9E-46A8-B853-CDCFF55222DC.jpg?v=1712099197
-    Price: $1,544.60 USD
+    Price: $1,811.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Dirt/Rocks - 15x7 (+38mm/5+2) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-utv-wheel-kit?variant=41473715208244)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/AD3613A7-E2A9-4689-9946-41D0208401BB.jpg?v=1712099197
-    Price: $1,527.60 USD
+    Price: $1,791.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Dirt/Rocks - 15x7 (+38mm/5+2) / Set of 5](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-utv-wheel-kit?variant=41473715241012)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/AD3613A7-E2A9-4689-9946-41D0208401BB.jpg?v=1712099197
-    Price: $1,900.75 USD
+    Price: $2,230.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-utv-wheel-kit?variant=41473715273780)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/30EFEFB3-877B-4F5B-87A1-9FC41DB45B50.jpg?v=1712099196
-    Price: $1,561.60 USD
+    Price: $1,831.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-utv-wheel-kit?variant=41473715306548)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/30EFEFB3-877B-4F5B-87A1-9FC41DB45B50.jpg?v=1712099196
-    Price: $1,943.25 USD
+    Price: $2,280.00 USD
 - [Delta R Beadlock | Satin Black Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Delta R Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-25T08:00:21Z
+  Updated: 2026-12-04T17:12:20Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1019,23 +1019,23 @@
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Sand/Dunes - 15x7 (+38mm/5+2) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=41473850343476)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/DB79C8E9-952F-44F7-886A-8C8B677CEED5.jpg?v=1712099169
-    Price: $1,578.60 USD
+    Price: $1,851.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Dirt/Rocks - 15x7 (+38mm/5+2) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=41473850441780)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/569427D0-D594-4A83-BAEC-B7B98DFA3AFE.jpg?v=1712099170
-    Price: $1,561.60 USD
+    Price: $1,831.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Dirt/Rocks - 15x7 (+38mm/5+2) / Set of 5](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=41473850474548)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/569427D0-D594-4A83-BAEC-B7B98DFA3AFE.jpg?v=1712099170
-    Price: $1,943.25 USD
+    Price: $2,280.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=41473850507316)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/34BC092F-6BC3-4DC5-8F70-964601AD08E5.jpg?v=1712099170
-    Price: $1,595.60 USD
+    Price: $1,871.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=41473850540084)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/34BC092F-6BC3-4DC5-8F70-964601AD08E5.jpg?v=1712099170
-    Price: $1,985.75 USD
+    Price: $2,330.00 USD
 - [Hitman 6R - Forged Monoblock - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/hitman-6r-forged-monoblock-beadlock-custom): Buy Hitman 6R Forged Monoblock Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
   Updated: 2026-10-03T11:19:18Z
   Vendor: METAL FX OFFROAD
@@ -1049,7 +1049,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Delta Beadlock - Gunmetal Contrast Cut - UTV Wheel Kit | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit): Buy Delta Beadlock Gunmetal Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping on a set of 4 or 5. Best Service
-  Updated: 2026-11-27T06:46:35Z
+  Updated: 2026-12-02T08:00:17Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1057,65 +1057,65 @@
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906145296436)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/07EF4F2A-1FFA-4B25-91DB-9DD4E2F77E8C.jpg?v=1712097980
-    Price: $1,442.60 USD
+    Price: $1,691.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906279022644)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/BED3E8AB-1071-4E27-9667-09A0419E9717.jpg?v=1770168232
-    Price: $1,425.60 USD
+    Price: $1,671.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=42027708022836)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/BED3E8AB-1071-4E27-9667-09A0419E9717.jpg?v=1770168232
-    Price: $1,773.25 USD
+    Price: $2,080.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906279088180)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/17FB98F8-A70A-493C-98E1-17D5F7B1D958.jpg?v=1770168232
-    Price: $1,459.60 USD
+    Price: $1,711.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=42027708088372)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/17FB98F8-A70A-493C-98E1-17D5F7B1D958.jpg?v=1770168232
-    Price: $1,815.75 USD
+    Price: $2,130.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906145722420)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/07EF4F2A-1FFA-4B25-91DB-9DD4E2F77E8C.jpg?v=1712097980
-    Price: $1,442.60 USD
+    Price: $1,691.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906279153716)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/BED3E8AB-1071-4E27-9667-09A0419E9717.jpg?v=1770168232
-    Price: $1,425.60 USD
+    Price: $1,671.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=42027708153908)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/BED3E8AB-1071-4E27-9667-09A0419E9717.jpg?v=1770168232
-    Price: $1,773.25 USD
+    Price: $2,080.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906279252020)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/17FB98F8-A70A-493C-98E1-17D5F7B1D958.jpg?v=1770168232
-    Price: $1,459.60 USD
+    Price: $1,711.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=42027708219444)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/17FB98F8-A70A-493C-98E1-17D5F7B1D958.jpg?v=1770168232
-    Price: $1,815.75 USD
+    Price: $2,130.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906148507700)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/07EF4F2A-1FFA-4B25-91DB-9DD4E2F77E8C.jpg?v=1712097980
-    Price: $1,442.60 USD
+    Price: $1,691.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906279645236)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/BED3E8AB-1071-4E27-9667-09A0419E9717.jpg?v=1770168232
-    Price: $1,425.60 USD
+    Price: $1,671.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=42027708678196)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/BED3E8AB-1071-4E27-9667-09A0419E9717.jpg?v=1770168232
-    Price: $1,773.25 USD
+    Price: $2,080.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41906279743540)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/17FB98F8-A70A-493C-98E1-17D5F7B1D958.jpg?v=1770168232
-    Price: $1,459.60 USD
+    Price: $1,711.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=42027708743732)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/17FB98F8-A70A-493C-98E1-17D5F7B1D958.jpg?v=1770168232
-    Price: $1,815.75 USD
+    Price: $2,130.00 USD
 - [Delta R Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut): Buy Delta R Beadlock Gunmetal Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-28T15:05:36Z
+  Updated: 2026-12-05T16:40:35Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1123,13 +1123,13 @@
   - [15x7 | +38mm/5+2 | 5x4.5 | 78324 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut?variant=41958114558004)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/A48B9D6A-A5F6-405B-B5BF-A880E284DDD7.jpg?v=1705445242
-    Price: $381.65 USD
+    Price: $449.00 USD
   - [15x10 | +0mm/5+5 | 5x4.5 | 78325 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut?variant=41958114590772)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/04DA2B80-7D24-4972-876D-055803D5CD69.jpg?v=1705445242
-    Price: $390.15 USD
+    Price: $459.00 USD
 - [Delta R Beadlock | Gunmetal Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit): Buy Delta R Beadlock Gunmetal Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-28T15:05:51Z
+  Updated: 2026-12-05T16:40:56Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1137,60 +1137,60 @@
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Sand/Dunes - 15x7 (+38mm/5+2) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41969158488116)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/F38EEAFA-2D3F-4908-83AD-39D039F2EB45.jpg?v=1712098181
-    Price: $1,578.60 USD
+    Price: $1,851.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Dirt/Rocks - 15x7 (+38mm/5+2) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41969158520884)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/427DE840-6B34-41C6-AACC-A9D33C309722.jpg?v=1712098181
-    Price: $1,561.60 USD
+    Price: $1,831.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Dirt/Rocks - 15x7 (+38mm/5+2) / Set of 5](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41969158553652)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/427DE840-6B34-41C6-AACC-A9D33C309722.jpg?v=1712098181
-    Price: $1,943.25 USD
+    Price: $2,280.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41969158586420)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/4C2DE146-A820-46E1-92A9-D61C8A6C542E.jpg?v=1712098180
-    Price: $1,595.60 USD
+    Price: $1,871.00 USD
   - [5x4.5 (5x114.3) | Polaris 5-Lug / Segway Super Villain / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=41969158619188)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/4C2DE146-A820-46E1-92A9-D61C8A6C542E.jpg?v=1712098180
-    Price: $1,985.75 USD
+    Price: $2,330.00 USD
   - [5x4.5 (5x114.3) | Kawasaki Teryx H2 / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=47328473219124)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/4C2DE146-A820-46E1-92A9-D61C8A6C542E.jpg?v=1712098180
-    Price: $1,635.60 USD
+    Price: $1,911.00 USD
   - [5x4.5 (5x114.3) | Kawasaki Teryx H2 / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit?variant=47328473251892)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/4C2DE146-A820-46E1-92A9-D61C8A6C542E.jpg?v=1712098180
-    Price: $2,035.75 USD
+    Price: $2,380.00 USD
 - [Delta R Beadlock | Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta R Beadlock Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-11-28T15:05:57Z
+  Updated: 2026-12-02T08:00:23Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG_2809.jpg?v=1765216153
   - [5x114.3 / 32" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41994670833716)
     Availability: Available
-    Price: $3,216.24 USD
+    Price: $3,461.40 USD
   - [5x114.3 / 32" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41994670866484)
     Availability: Available
-    Price: $3,270.24 USD
+    Price: $3,515.40 USD
   - [5x114.3 / 32" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=41994670899252)
     Availability: Available
-    Price: $3,432.24 USD
+    Price: $3,677.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 12 (200-235hp)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42706305744948)
     Availability: Available
-    Price: $3,522.24 USD
+    Price: $3,767.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 14 (225-290hp)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42706305777716)
     Availability: Available
-    Price: $3,630.24 USD
+    Price: $3,875.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 16 (275-340hp)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=42706310987828)
     Availability: Available
-    Price: $3,702.24 USD
+    Price: $3,947.40 USD
   - [5x114.3 / 35" | 15x7 (+38mm/5+2) Front / 15x10 (+0mm/5+5) Rear / 18 (325-390hp)](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4?variant=47844783161396)
     Availability: Available
-    Price: $3,810.24 USD
+    Price: $4,055.40 USD
 - [Delta Beadlock | Satin Black Contrast Cut | UTV Wheel Kit - Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Delta Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Best Service. Free Shipping on a set of 4 or 5.
-  Updated: 2026-11-26T20:19:27Z
+  Updated: 2026-12-02T08:00:19Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1198,65 +1198,65 @@
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783258164)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/D8C7C64C-333F-486A-BDEF-A379F8D3D377.jpg?v=1712098021
-    Price: $1,442.60 USD
+    Price: $1,691.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783290932)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/0D3AE3B0-96A5-4CF5-8D76-DFE4F1307EAB.jpg?v=1712098021
-    Price: $1,425.60 USD
+    Price: $1,671.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783323700)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/0D3AE3B0-96A5-4CF5-8D76-DFE4F1307EAB.jpg?v=1712098021
-    Price: $1,773.25 USD
+    Price: $2,080.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783356468)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/97480A8B-D374-495A-8C09-514B9FB5F893.jpg?v=1712098020
-    Price: $1,459.60 USD
+    Price: $1,711.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783389236)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/97480A8B-D374-495A-8C09-514B9FB5F893.jpg?v=1712098020
-    Price: $1,815.75 USD
+    Price: $2,130.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783422004)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/D8C7C64C-333F-486A-BDEF-A379F8D3D377.jpg?v=1712098021
-    Price: $1,442.60 USD
+    Price: $1,691.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783454772)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/0D3AE3B0-96A5-4CF5-8D76-DFE4F1307EAB.jpg?v=1712098021
-    Price: $1,425.60 USD
+    Price: $1,671.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783487540)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/0D3AE3B0-96A5-4CF5-8D76-DFE4F1307EAB.jpg?v=1712098021
-    Price: $1,773.25 USD
+    Price: $2,080.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783520308)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/97480A8B-D374-495A-8C09-514B9FB5F893.jpg?v=1712098020
-    Price: $1,459.60 USD
+    Price: $1,711.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783553076)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/97480A8B-D374-495A-8C09-514B9FB5F893.jpg?v=1712098020
-    Price: $1,815.75 USD
+    Price: $2,130.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783913524)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/D8C7C64C-333F-486A-BDEF-A379F8D3D377.jpg?v=1712098021
-    Price: $1,442.60 USD
+    Price: $1,691.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783946292)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/0D3AE3B0-96A5-4CF5-8D76-DFE4F1307EAB.jpg?v=1712098021
-    Price: $1,425.60 USD
+    Price: $1,671.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027783979060)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/0D3AE3B0-96A5-4CF5-8D76-DFE4F1307EAB.jpg?v=1712098021
-    Price: $1,773.25 USD
+    Price: $2,080.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027784011828)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/97480A8B-D374-495A-8C09-514B9FB5F893.jpg?v=1712098020
-    Price: $1,459.60 USD
+    Price: $1,711.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit?variant=42027784044596)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/97480A8B-D374-495A-8C09-514B9FB5F893.jpg?v=1712098020
-    Price: $1,815.75 USD
+    Price: $2,130.00 USD
 - [Delta Beadlock - Satin Black - UTV Wheel Kit | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit): Buy Delta Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping on a set of 4 or 5.
-  Updated: 2026-11-27T15:50:34Z
+  Updated: 2026-12-02T08:00:20Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1264,65 +1264,65 @@
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934416948)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/79CF5DBA-A2E8-4876-9FEF-DC2024FEE4EF.jpg?v=1712098070
-    Price: $1,357.60 USD
+    Price: $1,591.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934449716)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/DA7B8E83-798B-4A1B-AC70-6C736A240854.jpg?v=1712098070
-    Price: $1,323.60 USD
+    Price: $1,551.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934482484)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/DA7B8E83-798B-4A1B-AC70-6C736A240854.jpg?v=1712098070
-    Price: $1,645.75 USD
+    Price: $1,930.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934515252)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/7CCBF0D2-0164-4931-9A64-654663C33023.jpg?v=1712098071
-    Price: $1,391.60 USD
+    Price: $1,631.00 USD
   - [4x136/4x137 | CanAm Maverick X3 / Honda Talon / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934548020)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/7CCBF0D2-0164-4931-9A64-654663C33023.jpg?v=1712098071
-    Price: $1,730.75 USD
+    Price: $2,030.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934580788)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/79CF5DBA-A2E8-4876-9FEF-DC2024FEE4EF.jpg?v=1712098070
-    Price: $1,357.60 USD
+    Price: $1,591.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934613556)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/DA7B8E83-798B-4A1B-AC70-6C736A240854.jpg?v=1712098070
-    Price: $1,323.60 USD
+    Price: $1,551.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934646324)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/DA7B8E83-798B-4A1B-AC70-6C736A240854.jpg?v=1712098070
-    Price: $1,645.75 USD
+    Price: $1,930.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934679092)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/7CCBF0D2-0164-4931-9A64-654663C33023.jpg?v=1712098071
-    Price: $1,391.60 USD
+    Price: $1,631.00 USD
   - [4x156 | Polaris RZR / Ranger / Speed UTV / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027934711860)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/7CCBF0D2-0164-4931-9A64-654663C33023.jpg?v=1712098071
-    Price: $1,730.75 USD
+    Price: $2,030.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Sand/Dunes - 15x7 (+25mm/4.5+2.5) / 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027935072308)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/79CF5DBA-A2E8-4876-9FEF-DC2024FEE4EF.jpg?v=1712098070
-    Price: $1,357.60 USD
+    Price: $1,591.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027935105076)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/DA7B8E83-798B-4A1B-AC70-6C736A240854.jpg?v=1712098070
-    Price: $1,323.60 USD
+    Price: $1,551.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Dirt/Rocks - 15x7 (+25mm/4.5+2.5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027935137844)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/DA7B8E83-798B-4A1B-AC70-6C736A240854.jpg?v=1712098070
-    Price: $1,645.75 USD
+    Price: $1,930.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 4](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027935170612)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/7CCBF0D2-0164-4931-9A64-654663C33023.jpg?v=1712098071
-    Price: $1,391.60 USD
+    Price: $1,631.00 USD
   - [4x156 | Kawasaki Teryx / Yamaha YXZ (2019+) / Aggressive Lip - 15x10 (+0mm/5+5) / Set of 5](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit?variant=42027935203380)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/7CCBF0D2-0164-4931-9A64-654663C33023.jpg?v=1712098071
-    Price: $1,730.75 USD
+    Price: $2,030.00 USD
 - [Aluminum Center Caps | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/aluminum-center-caps): Buy Aluminum Center Caps Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-11-26T15:46:55Z
+  Updated: 2026-12-01T22:00:10Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1376,7 +1376,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/10318Cap.368.jpg?v=1707087275
     Price: $95.00 USD
 - [Delta 6R Beadlock - Satin Black | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black): Buy Delta 6R Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-23T19:12:05Z
+  Updated: 2026-12-01T12:34:45Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1390,7 +1390,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Delta6R.1449.jpg?v=1727817977
     Price: $314.30 USD
 - [Delta 6R Beadlock - Satin Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black-contrast-cut): Buy Delta 6R Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-20T22:16:40Z
+  Updated: 2026-12-01T03:09:16Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1418,7 +1418,7 @@
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/23229B04-2177-4961-A4ED-BF744EAE8A57.jpg?v=1734294111
   Price: $321.30 USD
 - [Delta 6R Beadlock - Satin Black - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black-utv-wheel-kit): Buy Delta 6R Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-23T19:12:26Z
+  Updated: 2026-12-01T12:33:05Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1444,7 +1444,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-3785.jpg?v=1734295389
     Price: $1,606.50 USD
 - [Slayer Beadlock - Gloss Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/slayer-beadlock-gloss-black-contrast-cut): Buy Slayer Beadlock Gloss Black Contrast Cut UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-28T07:52:27Z
+  Updated: 2026-12-02T08:00:20Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -1452,21 +1452,21 @@
   - [15x8 | 0mm/4+4 | 4x136/4x137 | 98641 (Can-Am / Honda)](https://metalfxoffroad.com/products/slayer-beadlock-gloss-black-contrast-cut?variant=42370416443444)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x8Slayer2GlossBlackContrastCut.149.png?v=1766589538
-    Price: $381.65 USD
+    Price: $449.00 USD
   - [15x10 | 0mm/5+5 | 4x136/4x137 | 98643 (Can-Am / Honda)](https://metalfxoffroad.com/products/slayer-beadlock-gloss-black-contrast-cut?variant=42370416476212)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Slayer2GlossBlackContrastCut.144.png?v=1766589586
-    Price: $390.15 USD
+    Price: $459.00 USD
   - [15x8 | 0mm/4+4 | 4x156 | 98645 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/slayer-beadlock-gloss-black-contrast-cut?variant=42370416508980)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x8Slayer2GlossBlackContrastCut.149.png?v=1766589538
-    Price: $381.65 USD
+    Price: $449.00 USD
   - [15x10 | 0mm/5+5 | 4x156 | 98647 (Kawasaki / Polaris / Yamaha 2019+ / Speed)](https://metalfxoffroad.com/products/slayer-beadlock-gloss-black-contrast-cut?variant=42370416541748)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Slayer2GlossBlackContrastCut.144.png?v=1766589586
-    Price: $390.15 USD
+    Price: $459.00 USD
 - [Outlaw 6R Beadlock - Satin Black Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Outlaw 6R Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-11T22:47:31Z
+  Updated: 2026-11-30T19:59:41Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1478,7 +1478,7 @@
     Availability: Available
     Price: $1,641.50 USD
 - [Outlaw 6R Beadlock - Satin Black - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-beadlock-satin-black-utv-wheel-kit): Buy Outlaw 6R Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-20T22:16:45Z
+  Updated: 2026-11-30T19:59:42Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1490,7 +1490,7 @@
     Availability: Available
     Price: $1,606.50 USD
 - [Delta 6R Beadlock - Satin Black Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Delta 6R Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-20T22:17:42Z
+  Updated: 2026-12-01T03:09:37Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1516,7 +1516,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-3790.jpg?v=1734295810
     Price: $1,641.50 USD
 - [Slayer R Beadlock - Gloss Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/slayer-r-beadlock-gloss-black-contrast-cut): Buy Slayer R Beadlock Gloss Black Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-27T20:41:46Z
+  Updated: 2026-12-02T08:00:49Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1524,21 +1524,21 @@
   - [15x8 | +0mm/4+4 | 5x4.5 | 98661](https://metalfxoffroad.com/products/slayer-r-beadlock-gloss-black-contrast-cut?variant=42810956611636)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x8SlayerR2GlossBlackContrastCut.151.png?v=1778619880
-    Price: $381.65 USD
+    Price: $449.00 USD
   - [15x10 | +0mm/5+5 | 5x4.5 | 98671](https://metalfxoffroad.com/products/slayer-r-beadlock-gloss-black-contrast-cut?variant=42810956677172)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10SlayerR2GlossBlackContrastCut.128.png?v=1778619854
-    Price: $390.15 USD
+    Price: $459.00 USD
   - [17x8 | +0mm/4+4 | 5x4.5 | 98601](https://metalfxoffroad.com/products/slayer-r-beadlock-gloss-black-contrast-cut?variant=48310827384884)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/98601-17x8SlayerRGlossBlackContrastCut.1479.jpg?v=1781711633
-    Price: $466.65 USD
+    Price: $549.00 USD
   - [17x10 | +0mm/5+5 | 5x4.5 | 98611](https://metalfxoffroad.com/products/slayer-r-beadlock-gloss-black-contrast-cut?variant=48310827417652)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/98611-17x10SlayerRGlossBlackContrastCut.1476.jpg?v=1781711633
-    Price: $475.15 USD
+    Price: $559.00 USD
 - [Slayer R Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/slayer-r-beadlock-gunmetal-contrast-cut): Buy Slayer R Beadlock Gunmetal Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-11-25T08:00:21Z
+  Updated: 2026-12-02T08:00:21Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1546,11 +1546,11 @@
   - [15x8 | +0mm/4+4 | 5x4.5 | 98662 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/slayer-r-beadlock-gunmetal-contrast-cut?variant=42916504338484)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x8SlayerR2GunmetalContrastCut.154.png?v=1778619649
-    Price: $381.65 USD
+    Price: $449.00 USD
   - [15x10 | +0mm/5+5 | 5x4.5 | 98672 (Polaris 5-Lug / Segway Super Villain)](https://metalfxoffroad.com/products/slayer-r-beadlock-gunmetal-contrast-cut?variant=42916504371252)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10SlayerR2GunmetalContrastCut.132.png?v=1778619636
-    Price: $390.15 USD
+    Price: $459.00 USD
 - [Delta 6R Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-gunmetal-contrast-cut): Buy Delta 6R Beadlock Gunmetal Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
   Updated: 2026-11-27T03:01:46Z
   Vendor: METAL FX OFFROAD
@@ -1566,7 +1566,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Delta6R.1453.jpg?v=1727817931
     Price: $321.30 USD
 - [Delta 6R Beadlock - Gunmetal Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-gunmetal-contrast-cut-utv-wheel-kit): Buy Delta 6R Beadlock Gunmetal Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-27T03:02:06Z
+  Updated: 2026-11-30T19:59:43Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1599,7 +1599,7 @@
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x7OutlawRSatinBlackContrastCut.630_f23ef682-d2c5-4507-a074-0d990064ea97.jpg?v=1715978347
   Price: $314.30 USD
 - [Beadlock Hardware Kit | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/beadlock-hardware-kits): Buy Beadlock Hardware Kits for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-11-23T12:19:26Z
+  Updated: 2026-12-01T22:00:11Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1624,7 +1624,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/3pcBeadlockHardwareKit-Black.826.jpg?v=1717450403
     Price: $45.00 USD
 - [Center Cap Hardware Kit | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/cap-hardware-kits): Buy Center Cap Hardware Kits for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-11-05T12:23:30Z
+  Updated: 2026-12-01T16:42:26Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1660,7 +1660,7 @@
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/10621CenterHardwareKit.432.jpg?v=1744243646
   Price: $30.00 USD
 - [Beadlock Rings | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/beadlock-ring): Buy replacement Beadlock Rings for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-11-23T23:18:06Z
+  Updated: 2026-12-06T00:48:26Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -2642,13 +2642,13 @@
   Updated: 2026-07-08T20:35:41Z
   Total Products: 0
 - [4-Lug UTV Premium Cast](https://metalfxoffroad.com/collections/utv-premium-cast): Shop Best Selection Of 4-lug UTV Premium Cast At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-04T00:06:24Z
   Total Products: 36
 - [Assassin](https://metalfxoffroad.com/collections/assassin-wheels): Shop Best Selection Of Assassin At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:35:41Z
   Total Products: 4
 - [Delta Beadlock](https://metalfxoffroad.com/collections/delta-beadlock): Shop Best Selection Of Delta Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-02T12:10:16Z
   Total Products: 3
 - [Delta Non Beadlock](https://metalfxoffroad.com/collections/delta-non-beadlock): Shop Best Selection Of Delta Non Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:35:41Z
@@ -2657,10 +2657,10 @@
   Updated: 2026-07-08T20:35:41Z
   Total Products: 0
 - [UTV Tires](https://metalfxoffroad.com/collections/tires): Buy Metal FX Offroad’s UTV Tires for premium quality, durability, and service. For those who demand high-performance and great service.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-03T12:07:26Z
   Total Products: 34
 - [Accessories](https://metalfxoffroad.com/collections/accessories): Shop Plastic or Aluminum Center Caps, Beadlock Rings, Beadlock Ring Hardware Kits, Black Spline Drive Lug Nuts, and more!
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 18
 - [Apparel](https://metalfxoffroad.com/collections/apparel): Shop Best Selection Of Apparel At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:55:52Z
@@ -2675,17 +2675,17 @@
   Updated: 2026-11-03T12:07:49Z
   Total Products: 23
 - [Truck Premium Cast](https://metalfxoffroad.com/collections/truck-premium-cast): Shop Best Selection Of Truck Premium Cast At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:00:32Z
+  Updated: 2026-12-02T08:00:32Z
   Total Products: 12
 - [5-Lug UTV All](https://metalfxoffroad.com/collections/r-series): Shop Best Selection Of 5-lug UTV All At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-05T12:08:53Z
   Total Products: 77
 - [FORGED / 3-PIECE NON-BEADLOCK](https://metalfxoffroad.com/collections/forged-3-piece-non-beadlock): Shop Best Selection Of Forged / 3-piece Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:35:42Z
   Total Products: 2
 - [Normal](https://metalfxoffroad.com/collections/normal): Shop Best Selection Of Normal At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
-  Total Products: 205
+  Updated: 2026-12-06T12:09:23Z
+  Total Products: 290
 - [FORGED MONOBLOCK / BEADLOCK WHEELS](https://metalfxoffroad.com/collections/forged-1-piece-beadlock-wheels): Shop Best Selection Of Forged Monoblock / Beadlock Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-09T16:21:09Z
   Total Products: 6
@@ -2696,31 +2696,31 @@
   Updated: 2026-07-08T20:55:37Z
   Total Products: 7
 - [UTV Wheels](https://metalfxoffroad.com/collections/wheels): Metal FX Offroad UTV wheels provide the ultimate combination of  engineering, performance, and head-turning looks. Explore our extensive range of custom forged and cast UTV wheels.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-05T12:08:53Z
   Total Products: 122
 - [Best  Products](https://metalfxoffroad.com/collections/best--products): Shop Best  Products At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 408
 - [Newest Products](https://metalfxoffroad.com/collections/newest-products): Shop Best Selection Of Newest Products At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 408
 - [5-Lug UTV Wheels](https://metalfxoffroad.com/collections/5-lug-utv-wheels): Shop Best Selection Of 5-lug UTV Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-05T12:08:53Z
   Total Products: 57
 - [4-Lug UTV Wheels](https://metalfxoffroad.com/collections/4-lug-utv-wheels): Shop Best Selection Of 4-lug UTV Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-04T00:06:24Z
   Total Products: 47
 - [5-Lug UTV Forged Beadlock](https://metalfxoffroad.com/collections/5-lug-utv-forged-beadlock): Shop Best Selection Of 5-lug UTV Forged Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-11-03T12:07:49Z
   Total Products: 20
 - [5-Lug UTV Cast Beadlock](https://metalfxoffroad.com/collections/5-lug-utv-cast-beadlock): Shop Best Selection Of 5-lug UTV Cast Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 35
 - [4-Lug UTV Forged Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-forged-beadlock): Shop Best Selection Of 4-lug UTV Forged Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-09T16:21:05Z
   Total Products: 11
 - [4-Lug UTV Cast Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-cast-beadlock): Shop Best Selection Of 4-lug UTV Cast Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-04T00:06:24Z
   Total Products: 31
 - [4-Lug UTV Cast Non-Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-cast-non-beadlock): Shop Best Selection Of 4-lug UTV Cast Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:35:43Z
@@ -2729,7 +2729,7 @@
   Updated: 2026-07-08T20:35:43Z
   Total Products: 6
 - [Truck Cast](https://metalfxoffroad.com/collections/truck-cast): Shop Best Selection Of Truck Cast At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:00:32Z
+  Updated: 2026-12-02T08:00:32Z
   Total Products: 12
 - [4-Lug UTV Forged Non-Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-forged-non-beadlock): Shop Best Selection Of 4-lug UTV Forged Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:35:43Z
@@ -2756,34 +2756,34 @@
   Updated: 2026-10-09T11:07:12Z
   Total Products: 8
 - [5-Lug Wheel & Tire Kits](https://metalfxoffroad.com/collections/5-lug-wheel-tire-kits): Shop Best Selection Of 5-Lug Wheel & Tire Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-03T12:07:26Z
   Total Products: 28
 - [4-Lug Wheel & Tire Kits](https://metalfxoffroad.com/collections/4-lug-wheel-tire-kits): Shop Best Selection Of 4-Lug Wheel & Tire Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:01:15Z
+  Updated: 2026-12-04T00:06:27Z
   Total Products: 23
 - [Outlaw ](https://metalfxoffroad.com/collections/outlaw): Shop Best Selection Of Outlaw Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-10-30T11:06:15Z
   Total Products: 7
 - [UTV Cast 5-Lug Wheel Kits](https://metalfxoffroad.com/collections/utv-cast-5-lug-wheel-kits): Shop Best Selection Of UTV Cast 5-Lug Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:00:23Z
+  Updated: 2026-12-02T08:00:24Z
   Total Products: 9
 - [UTV Cast 4-Lug Wheel Kits - All](https://metalfxoffroad.com/collections/utv-cast-4-lug-wheel-kits): Shop Best Selection Of UTV Cast 4-Lug Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:00:22Z
+  Updated: 2026-12-02T08:00:22Z
   Total Products: 9
 - [Cast Truck Wheel Kits](https://metalfxoffroad.com/collections/cast-truck-wheel-kits): Shop Best Selection Of Cast Truck Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:00:22Z
+  Updated: 2026-12-02T08:00:23Z
   Total Products: 4
 - [UTV Sand Tires](https://metalfxoffroad.com/collections/sand-tires): Metal FX Offroad selection of Sand UTV tires offer an incredible driving experience and equip your UTV for every terrain challenge. Explore our expert-selected selection.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-03T12:07:26Z
   Total Products: 9
 - [5-Lug UTV Wheel & Tire Kits - Sand](https://metalfxoffroad.com/collections/5-lug-utv-wheel-tire-kits-sand): Shop Best Selection Of 5-Lug UTV Wheel & Tire Kits - Sand At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-03T12:07:26Z
   Total Products: 28
 - [5-Lug UTV Wheel & Tire Kits - Dirt](https://metalfxoffroad.com/collections/5-lug-utv-wheel-tire-kits-dirt): Shop Best Selection Of 5-Lug UTV Wheel & Tire Kits - Dirt At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:35:44Z
   Total Products: 0
 - [4-Lug UTV Wheel & Tire Kits - Sand](https://metalfxoffroad.com/collections/4-lug-utv-wheel-tire-kits-sand): Shop Best Selection Of 4-Lug UTV Wheel & Tire Kits - Sand At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:01:15Z
+  Updated: 2026-12-04T00:06:27Z
   Total Products: 23
 - [4-Lug UTV Wheel & Tire Kits - Dirt](https://metalfxoffroad.com/collections/4-lug-utv-wheel-tire-kits-dirt): Shop Best Selection Of 4-Lug UTV Wheel & Tire Kits - Dirt At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-07-08T20:35:45Z
@@ -2792,7 +2792,7 @@
   Updated: 2026-08-04T22:31:12Z
   Total Products: 8
 - [6-Lug UTV Cast Beadlock](https://metalfxoffroad.com/collections/6-lug-utv-cast-beadlock): Shop Best Selection Of 6-Lug UTV Cast Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-04T12:11:01Z
   Total Products: 31
 - [UTV Cast 6-Lug Wheel Kits](https://metalfxoffroad.com/collections/utv-cast-6-lug-wheel-kits): Shop Best Selection Of UTV Cast 6-Lug Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-10-17T11:09:34Z
@@ -2801,7 +2801,7 @@
   Updated: 2026-07-08T20:35:45Z
   Total Products: 3
 - [UTV Cast 4-Lug Wheel Kits - Beadlock](https://metalfxoffroad.com/collections/utv-cast-4-lug-wheel-kits-beadlock): Shop Best Selection Of UTV Cast 4-Lug Wheel Kits - Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-25T08:00:22Z
+  Updated: 2026-12-02T08:00:22Z
   Total Products: 6
 - [Cast UTV Wheels](https://metalfxoffroad.com/collections/cast-utv-wheels): Metal FX Offroad UTV wheels bring the looks and style you crave to make your outdoor sports fire. Push the limits of your UTV (Utility Task Vehicle) with the leader Metal FX Offroad. Our cast UTV wheels offer great looks, strong performance, and are budget friendly. Check out some info on why you should purchase our UTV Wheels: Strong and Durable Our UTV wheels are designed with a special locking mechanism that offers extra support to wheels, preventing them from getting off the rim during harsh driving conditions. Navigate vehicle bumpy roads, sail through snow, muddy, surface water and even sandy paths. Our bead locks promise a revolutionized off-roading experience and will last for a lifetime. Improved Traction Metal FX Offroad’s UTV wheels feature our signature locking mechanism that provides improved traction during off-roading, minimizing slippage. Riders also enjoy better steering control and enhanced safety. Better Stability Our cast UTV wheels support an authoritative drive, even with low tire pressure. Typically when off-roading, tire pressure drops significantly. Yet operating a UTV with bead locks prevents the rim from dislodging, and protects you and your passengers from any potential injury. Instant Upgrade with Cast UTV WheelsOur cast UTV wheels instantly add an aggressive, distinctive look to your vehicle - and they ship fast, typically reaching your front door in under a week. Choose your favorite design from our in-stock selection - or reach out to our awesome team of UTV enthusiasts for a custom set made to your specifications. Performance The way your UTV operates is the ultimate priority. It must navigate the terrains you’re riding according to your specific needs. Metal FX Offroad’s cast UTV wheels have been designed to perform well on whatever your terrain of choice may be - whether it’s smooth roads, or rocky, muddy paths in uncharted wilderness. Ride & HandlingOur UTV wheels ensure a great ride and handling.. If you’re more on-road than off-road, let our team know so we can make recommendations that will best suit your desired usage. Safety UTVs require careful handling for a safe ride. With our history making wheels dating back over 20 years, we’re always leveraging our history and engineering for greatness.
   Updated: 2026-07-08T20:35:45Z
@@ -2819,10 +2819,10 @@
   Updated: 2026-08-04T22:31:07Z
   Total Products: 12
 - [On  Cast UTV](https://metalfxoffroad.com/collections/on--cast-utv): Shop On  Cast UTV Wheels at Metal FX Offroad. Best Service. Free shipping on a set of 4.
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-04T12:11:01Z
   Total Products: 14
 - [Center Caps](https://metalfxoffroad.com/collections/center-caps): Shop Replacement Center Caps & Hardware Kits At Metal FX Offroad.
-  Updated: 2026-11-27T12:06:32Z
+  Updated: 2026-12-01T12:10:37Z
   Total Products: 8
 - [OBOR Tires](https://metalfxoffroad.com/collections/obor-tires): Shop Best Selection of OBOR Tires At Metal FX Offroad. Free Shipping On A Set Of Four.
   Updated: 2026-08-04T22:31:07Z
@@ -2840,11 +2840,11 @@
   Updated: 2026-07-08T20:55:36Z
   Total Products: 2
 - [BFCM2025](https://metalfxoffroad.com/collections/bfcm-10-off)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 91
 - [Military ](https://metalfxoffroad.com/collections/military-)
-  Updated: 2026-11-28T12:09:13Z
-  Total Products: 69
+  Updated: 2026-12-06T12:09:23Z
+  Total Products: 146
 - [Forged 3-Piece | All](https://metalfxoffroad.com/collections/forged-3-piece-all)
   Updated: 2026-11-03T12:07:49Z
   Total Products: 34
@@ -2876,7 +2876,7 @@
   Updated: 2026-07-08T20:35:47Z
   Total Products: 1
 - [Segway Super Villain - Cast](https://metalfxoffroad.com/collections/segway-super-villain-cast)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 24
 - [15" 4-Lug Forged 3-Piece Beadlock](https://metalfxoffroad.com/collections/15-forged-3-piece-beadlock-4-lug)
   Updated: 2026-07-08T20:55:37Z
@@ -2930,19 +2930,19 @@
   Updated: 2026-07-08T20:35:48Z
   Total Products: 2
 - [Hardware Kits](https://metalfxoffroad.com/collections/hardware-kits)
-  Updated: 2026-11-24T12:08:24Z
+  Updated: 2026-12-02T12:10:16Z
   Total Products: 3
 - [Beadlock Rings](https://metalfxoffroad.com/collections/beadlock-rings)
-  Updated: 2026-11-24T12:08:24Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 2
 - [Segway Super Villain - Cast Wheel Kits](https://metalfxoffroad.com/collections/segway-super-villain-cast-wheel-kits)
-  Updated: 2026-11-25T08:00:23Z
+  Updated: 2026-12-02T08:00:24Z
   Total Products: 3
 - [New Releases](https://metalfxoffroad.com/collections/new-releases)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-04T12:11:01Z
   Total Products: 14
 - [Kawasaki Teryx H2 - Cast](https://metalfxoffroad.com/collections/kawasaki-teryx-h2-cast)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-05T12:08:53Z
   Total Products: 24
 - [Kawasaki Teryx H2 - Forged](https://metalfxoffroad.com/collections/kawasaki-teryx-h2-forged)
   Updated: 2026-11-03T12:07:49Z
@@ -2951,46 +2951,46 @@
   Updated: 2026-08-17T19:02:01Z
   Total Products: 3
 - [Retail Cast UTV](https://metalfxoffroad.com/collections/retail-cast-utv)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 77
 - [Hitman ](https://metalfxoffroad.com/collections/hitman-)
   Updated: 2026-08-23T11:06:55Z
   Total Products: 14
 - [Non- Items](https://metalfxoffroad.com/collections/non--wheels)
-  Updated: 2026-11-28T12:09:13Z
-  Total Products: 205
+  Updated: 2026-12-06T12:09:23Z
+  Total Products: 290
 - [Delta Beadlock ](https://metalfxoffroad.com/collections/delta-beadlock-)
-  Updated: 2026-11-27T12:06:32Z
+  Updated: 2026-12-04T12:11:01Z
   Total Products: 4
 - [Forged Truck FXLock](https://metalfxoffroad.com/collections/forged-truck-fxlock)
   Updated: 2026-09-16T20:49:32Z
   Total Products: 28
 - [6-Lug UTV Wheel & Tire Kits - Sand](https://metalfxoffroad.com/collections/6-lug-utv-wheel-tire-kits-sand): Shop Best Selection Of 6-Lug UTV Wheel & Tire Kits - Sand At Metal FX Offroad.
-  Updated: 2026-11-26T12:07:24Z
+  Updated: 2026-12-02T12:10:16Z
   Total Products: 21
 - [BLACK WHEELS](https://metalfxoffroad.com/collections/black-wheels)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-05T12:08:53Z
   Total Products: 98
 - [CONTRAST CUT](https://metalfxoffroad.com/collections/contrast-cut)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 55
 - [BRONZE WHEELS](https://metalfxoffroad.com/collections/bronze-wheels)
-  Updated: 2026-11-25T08:00:39Z
+  Updated: 2026-12-02T08:00:40Z
   Total Products: 8
 - [MACHINED WHEELS](https://metalfxoffroad.com/collections/machined-wheels)
-  Updated: 2026-11-27T12:06:32Z
+  Updated: 2026-12-04T00:06:24Z
   Total Products: 10
 - [RAW & POLISHED](https://metalfxoffroad.com/collections/raw-polished)
-  Updated: 2026-11-27T12:06:32Z
+  Updated: 2026-12-04T12:11:01Z
   Total Products: 17
 - [Cast Dually](https://metalfxoffroad.com/collections/cast-dually)
   Updated: 2026-09-14T17:01:09Z
   Total Products: 2
 - [Non- Items - Wheels Only](https://metalfxoffroad.com/collections/non--items-wheels-only)
-  Updated: 2026-11-25T08:01:35Z
-  Total Products: 0
+  Updated: 2026-12-06T12:09:23Z
+  Total Products: 76
 - [BFCM  - Cast Wheels](https://metalfxoffroad.com/collections/bfcm--cast-wheels)
-  Updated: 2026-11-28T12:09:13Z
+  Updated: 2026-12-06T12:09:23Z
   Total Products: 71
 
 ## Blogs
