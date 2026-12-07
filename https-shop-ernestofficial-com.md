@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-21T15:47:11Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-29T00:20:42.820Z
+- Updated At: 2026-12-07T00:24:01.182Z
 
 ## Products
 
@@ -191,7 +191,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Rose Hoodie](https://shop.ernestofficial.com/products/rose-hoodie): Grey unisex hoodie Tattoo inspired graphics on the front over the pocket and sleeves 80/20 Cotton/Polyester
-  Updated: 2026-10-05T14:01:08Z
+  Updated: 2026-11-30T23:13:16Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -200,7 +200,7 @@
     Availability: Available
     Price: $65.00 USD
   - [M](https://shop.ernestofficial.com/products/rose-hoodie?variant=47152473932014)
-    Availability: Available
+    Availability: Not Available
     Price: $65.00 USD
   - [L](https://shop.ernestofficial.com/products/rose-hoodie?variant=47152473964782)
     Availability: Not Available
@@ -212,7 +212,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Ernest Portrait Tee](https://shop.ernestofficial.com/products/ernest-portrait-tee): Black unisex tee Portrait style photo on the front Legalize Country Music road shows on the back
-  Updated: 2026-11-16T17:22:59Z
+  Updated: 2026-12-03T21:14:06Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -233,7 +233,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Cadillac Flowers Tee](https://shop.ernestofficial.com/products/cadillac-flowers-tee): Black unisex tee Cadillac with roses graphic on the front 100% Cotton
-  Updated: 2026-11-23T18:39:20Z
+  Updated: 2026-12-01T16:10:51Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -400,30 +400,6 @@
   - [3X](https://shop.ernestofficial.com/products/would-if-i-could-tee?variant=47152612868334)
     Availability: Available
     Price: $35.00 USD
-- [Ernest for Mayor Tee](https://shop.ernestofficial.com/products/ernest-for-mayor-tee): Black unisex tee Ernest for Mayor graphic on the front Vintage pins inspired graphic on the back 100% Cotton
-  Updated: 2026-10-05T14:01:14Z
-  Vendor: ERNEST Official Store
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERN-FOR-MAYOR-TEE-AO_56609cc5-aab6-485b-ba9b-7e2c3421ff79.png?v=1770934841
-  - [S](https://shop.ernestofficial.com/products/ernest-for-mayor-tee?variant=47152615162094)
-    Availability: Available
-    Price: $35.00 USD
-  - [M](https://shop.ernestofficial.com/products/ernest-for-mayor-tee?variant=47152615194862)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [L](https://shop.ernestofficial.com/products/ernest-for-mayor-tee?variant=47152615227630)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [XL](https://shop.ernestofficial.com/products/ernest-for-mayor-tee?variant=47152615260398)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [2X](https://shop.ernestofficial.com/products/ernest-for-mayor-tee?variant=47152615293166)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [3X](https://shop.ernestofficial.com/products/ernest-for-mayor-tee?variant=47152615817454)
-    Availability: Not Available
-    Price: $35.00 USD
 - [Nashville Tracklist Tee](https://shop.ernestofficial.com/products/nashville-tracklist-tee): Black unisex tee Ernest photo graphic on the front Nashville, Tennessee album tracklist and graphic on the back 100% Cotton
   Updated: 2026-10-05T14:01:15Z
   Vendor: ERNEST Official Store
@@ -542,14 +518,14 @@
     Availability: Not Available
     Price: $45.00 USD
 - [Enamel Pin Set](https://shop.ernestofficial.com/products/enamel-pin-set): Set of two enamel pins
-  Updated: 2026-11-24T00:25:15Z
+  Updated: 2026-11-30T17:18:06Z
   Vendor: ERNEST Official Store
   Product Type: Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERN-PIN-SET-OF-2-AO_07f9c025-9f10-4b0b-a6fe-4e42d3bf056f.png?v=1762283373
   Price: $10.00 USD
 - [2026 Tour Photo Tee](https://shop.ernestofficial.com/products/2026-tour-photo-tee): Live From The South graphic on the front 2026 tour cities on the back Unisex tee in Black 100% Cotton
-  Updated: 2026-11-25T05:41:07Z
+  Updated: 2026-12-01T19:30:02Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -633,7 +609,7 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERNKOOZIE.png?v=1768249651
   Price: $5.00 USD
 - [Flower Shops Vinyl](https://shop.ernestofficial.com/products/flower-shops-vinyl): 11-track debut record FLOWER SHOPS, from Ernest Option of Coke bottle vinyl or clear vinyl
-  Updated: 2026-11-24T14:25:51Z
+  Updated: 2026-12-06T17:30:45Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
@@ -814,7 +790,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Oval Sticker](https://shop.ernestofficial.com/products/oval-sticker): Black oval sticker with red 'ERNEST' logo featuring an eagle and American flag
-  Updated: 2026-11-23T16:45:59Z
+  Updated: 2026-11-30T21:43:17Z
   Vendor: ERNEST Official Store
   Product Type: Sticker
   Availability: Available
@@ -828,7 +804,7 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Ernest-Hat-Second-Harvest.png?v=1773768267
   Price: $35.00 USD
 - [Brown Ernest Logo Hat](https://shop.ernestofficial.com/products/brown-logo-hat): Embroidered Ernest logo on the front of a brown hat
-  Updated: 2026-10-05T14:01:30Z
+  Updated: 2026-12-03T21:14:07Z
   Vendor: ERNEST Official Store
   Product Type: Hat
   Availability: Available
@@ -842,14 +818,14 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-CD.png?v=1773857892
   Price: $13.98 USD
 - [Deep Blue Vinyl](https://shop.ernestofficial.com/products/deep-blue-vinyl): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Gatefold jacket with inner sleeve Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-11-23T16:42:17Z
+  Updated: 2026-11-30T17:20:16Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-Vinyl_1b275325-9b0f-40bb-957e-9b5a2bbf4df0.png?v=1774626970
   Price: $39.98 USD
 - [Deep Blue Vinyl (Signed)](https://shop.ernestofficial.com/products/deep-blue-vinyl-signed): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Inner sleeve SIGNED by Ernest Gatefold jacket Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-11-24T14:25:51Z
+  Updated: 2026-12-04T18:00:26Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
@@ -883,31 +859,31 @@
 ## Collections
 
 - [Home page](https://shop.ernestofficial.com/collections/frontpage)
-  Updated: 2026-11-24T12:23:31Z
+  Updated: 2026-12-02T12:26:21Z
   Total Products: 12
 - [Apparel](https://shop.ernestofficial.com/collections/apparel)
-  Updated: 2026-11-25T12:23:44Z
+  Updated: 2026-12-04T12:42:05Z
   Total Products: 38
 - [Accessories](https://shop.ernestofficial.com/collections/accessories)
-  Updated: 2026-11-24T12:23:31Z
+  Updated: 2026-12-04T12:42:05Z
   Total Products: 12
 - [Hats](https://shop.ernestofficial.com/collections/hats)
-  Updated: 2026-11-24T12:23:31Z
+  Updated: 2026-12-04T12:42:05Z
   Total Products: 11
 - [Music](https://shop.ernestofficial.com/collections/music)
-  Updated: 2026-11-28T12:26:03Z
+  Updated: 2026-12-06T12:28:57Z
   Total Products: 7
 - [All](https://shop.ernestofficial.com/collections/all)
-  Updated: 2026-11-28T12:26:03Z
-  Total Products: 63
+  Updated: 2026-12-06T12:28:57Z
+  Total Products: 64
 - [Live From The South Tour](https://shop.ernestofficial.com/collections/live-from-the-south-tour)
-  Updated: 2026-11-25T12:23:44Z
+  Updated: 2026-12-02T12:26:21Z
   Total Products: 7
 - [Deep Blue](https://shop.ernestofficial.com/collections/deep-blue)
-  Updated: 2026-11-28T12:26:03Z
+  Updated: 2026-12-05T12:26:11Z
   Total Products: 8
 - [Summer ](https://shop.ernestofficial.com/collections/summer-)
-  Updated: 2026-11-25T12:23:44Z
+  Updated: 2026-12-04T12:42:05Z
   Total Products: 38
 
 ## Store Pages
