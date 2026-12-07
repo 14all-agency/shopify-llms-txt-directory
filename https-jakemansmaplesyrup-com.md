@@ -8,12 +8,12 @@
 - Contact Email: info@themaplestore.com
 - Contact Phone: (519) 539-1366
 - Address: 454414 Trillium Line Beachville Ontario N0J 1A0
-- Updated At: 2026-11-30T00:41:49.020Z
+- Updated At: 2026-12-07T00:42:01.419Z
 
 ## Products
 
 - [Maple Syrup Gift Bottle, Autumn Leaf Glass | Jakeman's](https://jakemansmaplesyrup.com/products/autumn-leaf-maple-syrup-100ml): Pure Grade A Ontario maple syrup in our signature maple leaf glass bottle, 50ml to 500ml. Family-made since 1876. Free shipping in Canada over $150.
-  Updated: 2026-11-29T18:43:27Z
+  Updated: 2026-12-06T23:10:46Z
   Vendor: Jakeman's Maple Syrup
   Product Type: Maple Syrup
   Availability: Available
@@ -21,21 +21,21 @@
   - [50 ml](https://jakemansmaplesyrup.com/products/autumn-leaf-maple-syrup-100ml?variant=17774803681339)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Syrup-Leaf-Bottle-50ml.jpg?v=1745403788
-    Price: $6.71 CAD
+    Price: $8.95 CAD
   - [100mL](https://jakemansmaplesyrup.com/products/autumn-leaf-maple-syrup-100ml?variant=224396746)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Syrup-Leaf-Bottle-100ml.jpg?v=1745403788
-    Price: $9.71 CAD
+    Price: $12.95 CAD
   - [250mL](https://jakemansmaplesyrup.com/products/autumn-leaf-maple-syrup-100ml?variant=224397010)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Syrup-Leaf-Bottle-250ml.jpg?v=1745403789
-    Price: $15.71 CAD
+    Price: $20.95 CAD
   - [500mL](https://jakemansmaplesyrup.com/products/autumn-leaf-maple-syrup-100ml?variant=67751461454013)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Syrup-Leaf-Bottle-500ml.jpg?v=1745403789
-    Price: $31.46 CAD
+    Price: $41.95 CAD
 - [Pure Maple Syrup Jug 100ml–1L, Grade A Ontario | Jakeman's](https://jakemansmaplesyrup.com/products/maple-syrup-in-recyclable-lithographed-jug-250ml): Pure Grade A Ontario maple syrup in recyclable plastic jugs, 100ml to 1L. No additives. Family-made since 1876. Free shipping in Canada over $150.
-  Updated: 2026-11-30T00:12:36Z
+  Updated: 2026-12-03T02:43:56Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Syrup
   Availability: Available
@@ -57,7 +57,7 @@
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/White-Maple-Syrup-Jug-1L.jpg?v=1745403785
     Price: $44.49 CAD
   - [3 x 100mL](https://jakemansmaplesyrup.com/products/maple-syrup-in-recyclable-lithographed-jug-250ml?variant=14903781097531)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maplesyrup-100ml-jug-3-pack.jpg?v=1745403787
     Price: $20.85 CAD
   - [5 x 100mL](https://jakemansmaplesyrup.com/products/maple-syrup-in-recyclable-lithographed-jug-250ml?variant=14903822876731)
@@ -65,7 +65,7 @@
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maplesyrup-100ml-jug-5-pack.jpg?v=1745403786
     Price: $34.75 CAD
 - [Maple Syrup Tin – Rustic Canadian Gift 100ml to 1L | Jakeman's](https://jakemansmaplesyrup.com/products/maple-syrup-tin-250ml): Pure Canadian maple syrup in a rustic collectible tin – 100ml, 250ml, 500ml or 1L. Grade A, perfect souvenir & winter gift. Free shipping over $150 CAD.
-  Updated: 2026-11-29T20:26:47Z
+  Updated: 2026-12-05T21:19:07Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Syrup
   Availability: Available
@@ -73,11 +73,11 @@
   - [100ml](https://jakemansmaplesyrup.com/products/maple-syrup-tin-250ml?variant=8969483333)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/files/17.png?v=1745403783
-    Price: $9.74 CAD
+    Price: $12.99 CAD
   - [250ml](https://jakemansmaplesyrup.com/products/maple-syrup-tin-250ml?variant=31107672703035)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/files/16.png?v=1745403783
-    Price: $14.24 CAD
+    Price: $18.99 CAD
   - [500ml](https://jakemansmaplesyrup.com/products/maple-syrup-tin-250ml?variant=224519764)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/files/14.png?v=1745403783
@@ -85,16 +85,16 @@
   - [1L](https://jakemansmaplesyrup.com/products/maple-syrup-tin-250ml?variant=224519872)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/files/15.png?v=1745403783
-    Price: $40.49 CAD
+    Price: $40.59 CAD
 - [Jakeman's Maple Tea – A Canadian Delight in Every Sip](https://jakemansmaplesyrup.com/products/maple-tea): Enjoy a soothing cup of Canadian maple tea, infused with natural flavors for a comforting and aromatic experience.
-  Updated: 2026-11-24T22:42:26Z
+  Updated: 2026-12-06T21:31:11Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Tea
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/18.png?v=1745403782
   Price: $12.99 CAD
 - ["Maple Coffee: Canadian Brew with a Sweet Twist | Jakeman's](https://jakemansmaplesyrup.com/products/maple-coffee-250g): Indulge in the rich aroma of maple syrup for coffee, blending the warmth of Canadian maple with smooth roasted beans.
-  Updated: 2026-11-28T15:00:02Z
+  Updated: 2026-12-06T21:31:16Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Coffee
   Availability: Available
@@ -102,25 +102,25 @@
   - [40g](https://jakemansmaplesyrup.com/products/maple-coffee-250g?variant=224607290)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maple-coffee-gold-bag.jpg?v=1745403780
-    Price: $3.61 CAD
+    Price: $4.25 CAD
   - [175g](https://jakemansmaplesyrup.com/products/maple-coffee-250g?variant=220092602)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/files/3_dba6aa4b-db30-4d78-9b7c-3ebaeebd70ca.png?v=1745403780
-    Price: $10.16 CAD
+    Price: $11.95 CAD
 - [Maple Cream Cookies 400g, Made in Canada | Jakeman's](https://jakemansmaplesyrup.com/products/maple-cookies): Classic maple leaf cream cookies made with pure Ontario maple syrup. A Canadian favourite for gifts and souvenirs. Free shipping in Canada over $150.
-  Updated: 2026-11-29T20:38:01Z
+  Updated: 2026-12-06T23:09:36Z
   Vendor: Jakeman's Maple Products
   Product Type: Sweets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maple-cream-cookies.jpg?v=1745403778
   Price: $10.25 CAD
 - [Gourmet Maple Popcorn (140g)](https://jakemansmaplesyrup.com/products/maple-popcorn): Discover the ultimate Canadian snack! Jakeman’s Gourmet Maple Popcorn is air-popped and coated in a rich, buttery maple glaze. No artificial flavors. Shop now!
-  Updated: 2026-11-29T17:32:27Z
+  Updated: 2026-12-05T21:19:02Z
   Vendor: Jakeman's Maple Products
   Product Type: Sweets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/5_d487b401-6321-4f00-9070-cad7fa655f13.png?v=1745403776
-  Price: $5.94 CAD
+  Price: $6.99 CAD
 - [Bulk Maple Hard Candy – Classic Canadian Sweetness](https://jakemansmaplesyrup.com/products/maple-flavoured-hard-candy-bulk-1): Savor the timeless taste of maple-flavoured hard candy, made with real maple syrup and available in a bulk bundle.
   Updated: 2026-10-15T10:02:49Z
   Vendor: Jakeman's Maple Products
@@ -136,7 +136,7 @@
   Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Toffee-Bulk.jpg?v=1745403775
   Price: $49.99 CAD
 - [Pure Canadian Maple Syrup – Grade A Ontario | Jakeman Since 1876](https://jakemansmaplesyrup.com/products/pure-maple-syrup): Award-winning Grade A Canadian maple syrup, 100% pure from Ontario family farms since 1876. Available in 250ml, 370ml & 500ml glass bottles. Free shipping over $100 CAD.
-  Updated: 2026-11-29T16:18:31Z
+  Updated: 2026-12-06T22:35:08Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Syrup
   Availability: Available
@@ -144,15 +144,15 @@
   - [250mL](https://jakemansmaplesyrup.com/products/pure-maple-syrup?variant=224512570)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Syrup-Kent-Glass-250ml.jpg?v=1745403773
-    Price: $9.74 CAD
+    Price: $12.99 CAD
   - [370ml](https://jakemansmaplesyrup.com/products/pure-maple-syrup?variant=39867230126269)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Syrup-Kent-Glass-370ml.jpg?v=1745403773
-    Price: $13.49 CAD
+    Price: $17.99 CAD
   - [500mL](https://jakemansmaplesyrup.com/products/pure-maple-syrup?variant=224512644)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Syrup-Kent-Glass-500ml.jpg?v=1745403773
-    Price: $16.49 CAD
+    Price: $21.99 CAD
 - [Bulk Granulated Maple Sugar – A Healthier Sweetener Alternative](https://jakemansmaplesyrup.com/products/granulated-maple-sugar-1kg-bulk): Stock up on granulated maple sugar, a naturally sweet and versatile alternative to refined sugar, made from pure maple syrup.
   Updated: 2026-10-15T10:02:48Z
   Vendor: Jakeman's Maple Products
@@ -161,7 +161,7 @@
   Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Granulated-Maple-Sugar-Bulk.jpg?v=1745403771
   Price: $69.99 CAD
 - [Maple Leaf Candy: Canadian Sweet Treat | Jakeman's](https://jakemansmaplesyrup.com/products/maple-leaf-candy-box-80g): Savor the rich flavor of authentic Canadian maple syrup with our Maple Leaf Candy Box 80g. A delightful gift or snack for maple lovers. Buy now and enjoy!
-  Updated: 2026-11-29T05:51:27Z
+  Updated: 2026-12-06T22:35:06Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Candy
   Availability: Available
@@ -169,13 +169,13 @@
   - [80g](https://jakemansmaplesyrup.com/products/maple-leaf-candy-box-80g?variant=2521598596)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Leaf-Hard-Candy-80gnew.jpg?v=1745403770
-    Price: $6.79 CAD
+    Price: $7.99 CAD
   - [160g](https://jakemansmaplesyrup.com/products/maple-leaf-candy-box-80g?variant=9968172229)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Leaf-Hard-Candy-160gnew.jpg?v=1745403770
-    Price: $11.55 CAD
+    Price: $13.59 CAD
 - [Maple Flavoured Toffee (100g Box)](https://jakemansmaplesyrup.com/products/maple-flavoured-toffee-box-100g): Indulge in Jakeman’s signature Maple Flavoured Toffee. This 100g box of soft, chewy toffee is infused with real maple flavor. The perfect Canadian souvenir or sweet gift.
-  Updated: 2026-11-28T22:14:56Z
+  Updated: 2026-12-06T21:31:15Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Candy
   Availability: Available
@@ -189,7 +189,7 @@
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Toffee-200g.jpg?v=1745403768
     Price: $11.59 CAD
 - [Maple Caramels – Soft Canadian Maple Candy 130g & 250g](https://jakemansmaplesyrup.com/products/maple-caramels): Soft, creamy maple caramels made with real Canadian maple syrup. Available in 130g and 250g gift boxes – the perfect sweet Canadian treat. Order online.
-  Updated: 2026-11-29T18:43:26Z
+  Updated: 2026-12-06T23:09:25Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Candy
   Availability: Available
@@ -197,20 +197,20 @@
   - [130g](https://jakemansmaplesyrup.com/products/maple-caramels?variant=12626761187387)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Caramel-Box-130gnew.jpg?v=1745403766
-    Price: $5.94 CAD
+    Price: $6.99 CAD
   - [250g](https://jakemansmaplesyrup.com/products/maple-caramels?variant=9968077701)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Caramel-Box-250gnew.jpg?v=1745403766
-    Price: $11.04 CAD
+    Price: $12.99 CAD
 - [Maple Infusions: Flavorful Twist on Syrup | Jakeman's](https://jakemansmaplesyrup.com/products/maple-infusions-four-flavors): Discover unique maple syrup infusions, blending rich Canadian maple with exciting flavors like cinnamon, vanilla, and more.
-  Updated: 2026-11-28T22:14:57Z
+  Updated: 2026-12-03T05:00:20Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Candy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maple-infusion-mints.jpg?v=1745403765
   Price: $19.00 CAD
 - ["Maple Leaf Sugar: Sweet Canadian Flavor | Jakeman's "](https://jakemansmaplesyrup.com/products/maple-leaf-sugar-candies): Experience the rich, natural sweetness of real maple syrup in convenient maple leaf sugar shapes. Perfect for gifts and tea!
-  Updated: 2026-11-28T23:46:47Z
+  Updated: 2026-12-06T23:13:47Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Sugar
   Availability: Available
@@ -218,13 +218,13 @@
   - [70g](https://jakemansmaplesyrup.com/products/maple-leaf-sugar-candies?variant=18506432282683)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/files/9_9bb67e47-9cf3-4166-a711-12f686b48e0f.png?v=1766999709
-    Price: $25.50 CAD
+    Price: $30.00 CAD
   - [35g](https://jakemansmaplesyrup.com/products/maple-leaf-sugar-candies?variant=8970411973)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/files/7_83108a4e-ca51-47c3-bc68-3063206f855f.png?v=1766999709
-    Price: $13.39 CAD
+    Price: $15.75 CAD
 - [Jakeman's Buttermilk Pancake Mix – Perfect for Maple Syrup](https://jakemansmaplesyrup.com/products/premium-buttermilk-pancake-mix-500g): Make fluffy pancakes that pair perfectly with pure maple syrup. Enjoy the ultimate breakfast experience!
-  Updated: 2026-11-29T17:32:30Z
+  Updated: 2026-12-06T23:09:27Z
   Vendor: Jakeman's Maple Products
   Product Type: Cooking & Baking
   Availability: Available
@@ -238,7 +238,7 @@
   Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-serenade-bottle-maple-syrup.jpg?v=1745403757
   Price: $25.00 CAD
 - [Organic Maple Syrup – BIO  Grade A Canada | Jakeman's](https://jakemansmaplesyrup.com/products/organic-maple-syrup):  organic Canadian maple syrup from Jakeman's – Grade A, 100% pure, no additives. Available in 250ml, 370ml & 500ml. Sustainably sourced from Ontario since 1876.
-  Updated: 2026-11-26T15:50:34Z
+  Updated: 2026-12-06T23:09:25Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Syrup
   Availability: Available
@@ -252,7 +252,7 @@
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Organic-Maple-Syrup-370ml.jpg?v=1745403756
     Price: $15.99 CAD
   - [500ml](https://jakemansmaplesyrup.com/products/organic-maple-syrup?variant=20750000324667)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Organic-Maple-Syrup-500ml.jpg?v=1745403756
     Price: $23.99 CAD
 - [Maple Caramels – Rich,Buttery, and Infused with Pure Maple Syrup](https://jakemansmaplesyrup.com/products/bulk-caramel-1kg-bag): Jakeman's maple flavoured caramels are soft, succulent and mouth-wateringly delicious. Made with only the finest ingredients including real, Canadian maple syrup, we won't be surprised if you decide to keep these to yourself! Ingredients maple syrup, glucose, sugar, vegetable oil shortening (hydrogenated soybean oil, modified palm oil, hydrogenated modified palm oil), modified milk ingredients, salt. May Contain: wheat
@@ -263,14 +263,14 @@
   Image: https://cdn.shopify.com/s/files/1/0163/0338/products/Maple-Caramel-Candy-Bulk.jpg?v=1745403753
   Price: $54.99 CAD
 - [Maple Leaf Sucker: Sweet Canadian Bite | Jakeman's](https://jakemansmaplesyrup.com/products/jakemans-maple-leaf-sucker-2-pack-x-6): Enjoy a deliciously sweet Canadian maple treat with our maple leaf-shaped suckers, made from real maple syrup.
-  Updated: 2026-11-27T07:09:53Z
+  Updated: 2026-12-06T23:13:46Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Candy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maple-leaf-suckers-two-pack.jpg?v=1745403748
-  Price: $30.60 CAD
+  Price: $36.00 CAD
 - [Pure Maple Syrup in Autumn Leaf Glass | Jakeman's](https://jakemansmaplesyrup.com/products/jakemans-crated-autumn-leaf-glass-collection): Experience the finest pure maple syrup Canada has to offer, elegantly bottled in a maple leaf glass.
-  Updated: 2026-11-28T06:24:45Z
+  Updated: 2026-12-04T21:50:50Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Syrup
   Availability: Available
@@ -278,15 +278,15 @@
   - [50ml](https://jakemansmaplesyrup.com/products/jakemans-crated-autumn-leaf-glass-collection?variant=38073830080701)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maple-syrup-crated-leaf-glass-50ml_WhiteBG.jpg?v=1745403746
-    Price: $8.96 CAD
+    Price: $11.95 CAD
   - [100ml](https://jakemansmaplesyrup.com/products/jakemans-crated-autumn-leaf-glass-collection?variant=38073830113469)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maple-syrup-crated-leaf-glass-100ml_WhiteBG.jpg?v=1745403747
-    Price: $11.96 CAD
+    Price: $15.95 CAD
   - [250ml](https://jakemansmaplesyrup.com/products/jakemans-crated-autumn-leaf-glass-collection?variant=38073830146237)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-maple-syrup-crated-leaf-glass-250ml_WhiteBG.jpg?v=1745403747
-    Price: $17.96 CAD
+    Price: $23.95 CAD
 - [Jakeman's Maple Cotton Candy](https://jakemansmaplesyrup.com/products/jakemans-maple-cotton-candy): Enjoy some of Jakeman's Maple Cotton Candy that is spun from 100% Pure Granulated Maple Sugar and Pure Cane Sugar resulting in a more delicious natural taste. Our Maple Cotton Candy is hand-packed and spun at our facility in Beachville Ontario. Ingredients Granulated Maple Sugar, Pure Cane Sugar
   Updated: 2026-11-28T18:05:57Z
   Vendor: Jakeman's Maple Products
@@ -313,7 +313,7 @@
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/G804-maple-syrup-wedding-favour.jpg?v=1745403743
     Price: $216.00 CAD
 - [Pure Maple Spread: Canadian Maple in a Jar | Jakeman's](https://jakemansmaplesyrup.com/products/jakemans-pure-maple-spread-glass-jars-135g-345g): Enjoy the rich taste of pure maple syrup in a creamy, spreadable form. Perfect for toast, desserts, and more!
-  Updated: 2026-11-24T22:38:36Z
+  Updated: 2026-12-05T09:39:36Z
   Vendor: Jakeman's Maple Syrup
   Product Type: maple spread
   Availability: Available
@@ -327,7 +327,7 @@
     Image: https://cdn.shopify.com/s/files/1/0163/0338/products/jakemans-345g-maple-spread.jpg?v=1745403739
     Price: $17.99 CAD
 - [Maple Creations Cookbook: Best Recipes | Jakeman's](https://jakemansmaplesyrup.com/products/mary-jakemans-maple-creations-cookbook): Learn how to cook with real maple syrup using Mary Jakeman’s signature recipes. A must-have for maple syrup recipes lovers!
-  Updated: 2026-11-28T22:14:57Z
+  Updated: 2026-12-02T15:21:58Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Cookbook
   Availability: Available
@@ -348,7 +348,7 @@
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/imgi_7_Basket_GM_740x_progressive_png.jpg?v=1791813460
   Price: $36.95 CAD
 - [Best Sellers Maple Gift Basket | Jakeman's](https://jakemansmaplesyrup.com/products/best-sellers-gift-basket): Enjoy our most-loved Canadian maple syrup and gourmet treats in one premium gift basket. A delicious maple syrup gift for any occasion!
-  Updated: 2026-11-25T02:48:57Z
+  Updated: 2026-12-02T15:22:00Z
   Vendor: Jakeman's Maple Products
   Product Type: Gift Baskets
   Availability: Available
@@ -369,7 +369,7 @@
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/imgi_8_Basket_Canadian_treats_740x.progressive_3cf56652-9212-4104-9fe5-eb63941c0b53.jpg?v=1791813150
   Price: $129.95 CAD
 - [Maple Breakfast Essentials](https://jakemansmaplesyrup.com/products/test): Elevate your mornings with our Maple Breakfast Essentials Bundle, a delightful duo that promises to make your breakfasts a true indulgence. This thoughtfully curated bundle brings together the rich and authentic flavors of Jakeman's Pure Maple Syrup - Plastic Jugs and the goodness of Jakeman's Premium Buttermilk Pancake Mix. 🥞 The Perfect Pairing: Pure Maple Syrup & Premium Pancake Mix Jakeman's Pure Maple Syrup - Plastic Jugs: Crafted with care, our maple syrup is a liquid gold that embodies the essence of nature's sweetness. Drizzle it generously over your pancakes for an exquisite flavor that takes your breakfast to new heights. Jakeman's Premium Buttermilk Pancake Mix: Experience the joy of fluffy and delicious pancakes with our premium mix. Made with the finest ingredients, it ensures every bite is a taste of comfort and satisfaction.
-  Updated: 2026-11-30T00:12:46Z
+  Updated: 2026-12-06T23:09:36Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
@@ -387,7 +387,7 @@
     Availability: Available
     Price: $49.95 CAD
   - [3 x 100mL](https://jakemansmaplesyrup.com/products/test?variant=43030468231357)
-    Availability: Available
+    Availability: Not Available
     Price: $26.25 CAD
   - [5 x 100mL](https://jakemansmaplesyrup.com/products/test?variant=43030468264125)
     Availability: Not Available
@@ -435,191 +435,198 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/GreyHat_cropped.jpg?v=1760963318
   Price: $14.95 CAD
-- [Just a Little Something: Maple Gift | Jakeman's](https://jakemansmaplesyrup.com/products/jakemans-maple-bliss-gift-basket): A charming selection of real maple syrup treats in a beautifully curated gift basket. A little taste of Canada in every bite!
-  Updated: 2026-10-15T10:02:35Z
+- [Special Christmas Edition 250ml Autumn Leaf Syrup](https://jakemansmaplesyrup.com/products/250ml-autumn-leaf-syrup): Our Special Christmas Edition 250ml Autumn Leaf Syrup is 100% pure maple syrup, crafted from authentic Canadian maple sap with no additives or artificial ingredients. This premium product delivers the genuine taste of maple in its most refined form, ideal for discerning palates who appreciate quality. Rich in natural minerals and antioxidants, pure maple syrup enhances both sweet and savory dishes. From traditional breakfast applications to gourmet cooking, this versatile syrup offers consistent flavor and superior quality. Experience the authentic essence of maple craftsmanship in every pour.
+  Updated: 2026-12-02T18:36:47Z
+  Vendor: Jakeman's Maple Syrup
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0163/0338/files/Jakemans250ml_leaf_HolidayCanadaBow_WEB.jpg?v=1762848859
+  Price: $18.95 CAD
+- [Maple Bliss Gift Basket, Maple Syrup & Treats](https://jakemansmaplesyrup.com/products/jakemans-maple-bliss-gift-basket): Autumn Leaf maple syrup with maple caramels, hard candies and lollipops in a ribbon-wrapped gift basket. Pure Ontario maple since 1876.
+  Updated: 2026-12-04T06:58:18Z
   Vendor: Jakeman's Maple Syrup
   Product Type: Gift Baskets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/imgi_13_Basket_MapleBliss_740x.progressive_6509696d-9a8e-43bd-bfdc-d033ee8c580f.jpg?v=1791813384
   Price: $45.95 CAD
 - [Jakeman’s Maple Beer Nuts](https://jakemansmaplesyrup.com/products/jakemans-maple-beer-nuts): Indulge in the perfect crunch with Jakeman’s Maple Beer Nuts. We take premium nuts and glaze them with our 100% Pure Granulated Maple Sugar, creating a rich, natural sweetness that balances a hint of salt. Ingredients 150 gram package-group with sweets
-  Updated: 2026-11-29T16:18:25Z
+  Updated: 2026-12-06T19:06:06Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Candy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/imgi_10_Jakemans_BeerNuts_740x.progressive_b0a54cbc-0549-464b-80f1-2eb9dc29e57e.jpg?v=1791813189
   Price: $8.50 CAD
 - [Jakeman’s Maple Peanut Brittle-Sweets](https://jakemansmaplesyrup.com/products/jakemans-peanut-brittle-sweets): Indulge in the perfect crunch with Jakeman’s Maple Peanut Brittle-Sweets. We take premium peanuts and glaze them with our 100% Pure Granulated Maple Sugar, creating a rich, natural sweetness that balances a hint of salt. Ingredients 150 gram package-group with sweets
-  Updated: 2026-11-28T20:30:27Z
+  Updated: 2026-12-03T05:00:18Z
   Vendor: Jakeman's Maple Products
   Product Type: Maple Candy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/imgi_11_Jakemans_Brittle_740x.progressive_93b4dd79-4ff0-4d03-8cb4-4b2bbffc0aa4.jpg?v=1791813300
   Price: $9.25 CAD
 - [Jakeman’s 150th Anniversary Maple Traditions Gift Box](https://jakemansmaplesyrup.com/products/jakeman-s-maple-traditions-gift-box): Experience the authentic, time-honored taste of Ontario’s finest maple! Crafted for true maple lovers, our Maple Traditions Gift Box brings together a cherished assortment of our sweetest handcrafted favorites. Rooted in over a century of Canadian syrup-making tradition, every item in this box celebrates 100% pure, rich, and natural maple flavor, made with care without any additives or preservatives. Whether you are treating yourself or sharing a warm, sweet gift with someone special, this gift set delivers a complete taste of Canada in every bite and drop. Inside this gift box, you'll discover: 250ml Pure Ontario Maple Syrup in a Rustic Tin: Our iconic, award-winning Grade A maple syrup packaged in a charming vintage-style tin. Perfect for pancakes, waffles, or baking. 400g Maple Cream Cookies: Sweet, golden cookies generously filled with smooth, velvety maple cream. 80g Maple Hard Candy: Long-lasting, classic hard candies crafted from real maple syrup for a quick, sweet treat on the go. 70g Maple Sugar Candy: Melt-in-your-mouth, leaf-shaped treats pure-whipped to delicious perfection. 30g Tin Maple Infusions Candy: Conveniently packaged in a reusable tin, these sweet infusions offer a subtle burst of maple goodness. Features & Details: Pure & Natural: Sourced from local Ontario sugar bushes with no preservatives or artificial ingredients. Perfect for Gifting: Thoughtfully packaged and ideal for holidays, hostesses, corporate gifts, or special occasions. Weight: 6 lbs (approx. 2.72 kg)
-  Updated: 2026-11-28T20:23:02Z
+  Updated: 2026-12-03T18:40:25Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/Jakeman_s_150th_Anniversary_Maple_Traditions_Gift_Box.jpg?v=1789636512
-  Price: $43.46 CAD
+  Price: $57.95 CAD
 - [Jakeman’s 150th Anniversary Maple Breakfast Gift Box](https://jakemansmaplesyrup.com/products/jakeman-s-150th-anniversary-maple-breakfast-gift-box): Celebrate 150 years of sweet Canadian heritage right at your breakfast table! In honor of a century and a half of 100% pure Ontario maple syrup tradition, we’ve wrapped our classic breakfast favorites in a special, personalized 150th Anniversary gift package. Crafted with the same dedication to quality that our family has upheld for generations, this commemorative set brings the warmth, aroma, and sweet taste of an authentic sugarbush morning straight to your home. Whether you're celebrating a special occasion or sending a heartfelt gift, this limited-edition box serves up a true taste of Canadian history. Inside this 150th Anniversary package, you'll discover: 370ml Pure Ontario Maple Syrup in a Signature Leo Glass Bottle: Our award-winning, 100% pure Grade A maple syrup, bottled in an elegant keepsake glass bottle. 500g Jakeman’s Buttermilk Pancake Mix: Light, fluffy, and delicious—the ultimate canvas for your pure maple syrup. 150g Pure Maple Sugar Shaker: Made from 100% pure maple, perfect for dusting over pancakes, oatmeal, french toast, or coffee. 40g Jakeman’s Maple Ground Coffee: Rich, aromatic ground coffee delicately infused with the sweet warmth of maple. 35g Pure Maple Sugar Candy: Melt-in-your-mouth, leaf-shaped treats pure-whipped to natural perfection. Features & Details: Commemorative Packaging: Beautifully presented in a personalized 150th Anniversary box celebrating 150 years of pure Ontario maple syrup. Pure & Handcrafted: Made with 100% natural maple goodness, free from artificial additives or preservatives. Weight: 6 lbs (approx. 2.72 kg)
-  Updated: 2026-11-28T23:00:46Z
+  Updated: 2026-12-01T08:02:44Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/imgi_11_Jakeman_s_150th_Anniversary_Maple_Breakfast_Gift_Box_740x.progressive_88ae2158-8044-44f0-9f8f-75fe33c0a9f5.jpg?v=1791813253
-  Price: $43.46 CAD
+  Price: $57.95 CAD
 - [Jakeman’s 150th Anniversary Maple Crunch & Sweet Sampler Gift Box](https://jakemansmaplesyrup.com/products/jakeman-s-150th-anniversary-maple-crunch-sweet-sampler-gift-box): Celebrate 150 years of pure Canadian sweetness with an irresistible crunch! In honor of a century and a half of 100% pure Ontario maple syrup tradition, we’ve packed our favorite handcrafted maple confections into a special, personalized 150th Anniversary gift package. Crafted with the same commitment to local quality that our family has cherished for generations, this commemorative sampler offers a fun, sweet, and crunchy celebration of authentic sugarbush heritage. Whether you're treating yourself, hosting a gathering, or sending a memorable gift, this limited-edition set delivers a golden taste of Canadian history in every bite. Inside this 150th Anniversary package, you'll discover: 3-Pack (50ml each) Pure Maple Syrup Glass Bottles: Perfectly sized mini glass bottles filled with our award-winning Grade A pure Ontario maple syrup. 150g Maple Peanut Brittle: Golden, crunchy, and buttery peanut brittle elevated with the rich flavor of 100% pure maple syrup. 140g Maple Popcorn: Crisp, fluffy popcorn coated in a rich, sweet glaze of pure maple syrup for the ultimate irresistible snack. 100g Maple Toffee: Chewy, buttery, and decadent—a classic maple sugarbush favorite that melts in your mouth. Features & Details: Commemorative Packaging: Thoughtfully presented in a personalized 150th Anniversary gift box celebrating 150 years of pure Ontario maple syrup. 100% Pure & Handcrafted: Made with natural maple goodness from local sugar bushes, free from artificial additives or preservatives. Weight: 6 lbs (approx. 2.72 kg)
-  Updated: 2026-11-28T20:30:26Z
+  Updated: 2026-12-01T08:11:53Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/imgi_12_Jakeman_s_150th_Anniversary_Maple_Crunch_Sweet_Sampler_Gift_Box_740x.progressive_80d8b93c-b29b-4d75-8760-304372fdbcc2.jpg?v=1791813345
-  Price: $35.21 CAD
+  Price: $46.95 CAD
 - [Jakeman’s 150th Anniversary Pure Canadian Maple Gift Box](https://jakemansmaplesyrup.com/products/jakeman-s-150th-anniversary-pure-canadian-maple-gift-box): Share in 150 years of rich Canadian tradition with our iconic maple favorites! Celebrating a century and a half of 100% pure Ontario maple syrup heritage, this special collection brings together some of our most beloved handcrafted confections, presented in a personalized 150th Anniversary gift package. Bottled and baked with the same time-honored dedication our family has carried for generations, every treat inside captures the cozy, authentic spirit of the Canadian sugarbush. Whether you're looking for a memorable keepsake gift, a sweet Canadian souvenir, or a special holiday treat, this limited-edition set delivers pure delight in every bite and pour. Inside this 150th Anniversary package, you'll discover: 100ml Pure Maple Syrup in an Autumn Leaf Glass Bottle: Our award-winning, 100% pure Grade A Ontario maple syrup showcased in a charming, collectible maple leaf glass bottle. 40g Maple Cream Cookies: Sweet, golden cookies generously filled with smooth, velvety maple cream, a true Canadian classic. 130g Maple Caramels: Rich, buttery caramels infused with pure maple syrup for a melt-in-your-mouth, sweet indulgence. 2-Pack Maple Suckers: Traditional leaf-shaped lollipop treats crafted from pure maple syrup, perfect for sweet tooths of all ages. Features & Details: Commemorative Packaging: Beautifully presented in a personalized 150th Anniversary box celebrating 150 years of pure Ontario maple syrup tradition. 100% Pure & Handcrafted: Sourced from local Ontario sugar bushes with no artificial flavors or preservatives. Weight: 6 lbs (approx. 2.72 kg)
-  Updated: 2026-11-29T20:37:52Z
+  Updated: 2026-12-06T01:52:01Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/Jakeman_s_150th_Anniversary_Pure_Canadian_Maple_Gift_Box_copy.jpg?v=1789636722
-  Price: $35.21 CAD
-- [Jakeman’s 370ml Pure Ontario Maple Syrup in Signature Leo Glass Bottle](https://jakemansmaplesyrup.com/products/jakeman-s-370ml-pure-ontario-maple-syrup-in-signature-leo-glass-bottle): Bring the authentic taste of the sugarbush home in our signature glass bottle! Crafted with care and over a century of family tradition, Jakeman’s 100% Pure Grade A Ontario Maple Syrup delivers a smooth, rich flavor that transforms any meal into a special occasion. Poured into our charming, heavy-bottomed "Leo" glass bottle, this syrup looks as good on your breakfast table as it tastes on your plate. Made with no additives, preservatives, or artificial ingredients, it's the pure, natural sweetness that families across Canada have trusted for generations. Why You'll Love It: 100% Pure & Natural: Sourced directly from local Ontario sugar bushes for an uncompromised, authentic maple taste. Signature Leo Glass Bottle: Elegant and keepsake-worthy, making it a beautiful addition to your dining table or a thoughtful host gift. Versatile Kitchen Essential: The perfect natural sweetener for pouring over hot pancakes, waffles, and French toast, or for glazing roasted vegetables and sweetening beverages. Features & Details: Volume: 370 ml (12.5 fl oz) Packaging: Signature Leo Glass Bottle Weight: 2 lbs (approx. 0.91 kg)
-  Updated: 2026-11-24T02:52:27Z
+  Price: $46.95 CAD
+- [Pure Maple Syrup 370ml, Leo Glass Bottle](https://jakemansmaplesyrup.com/products/jakeman-s-370ml-pure-ontario-maple-syrup-in-signature-leo-glass-bottle): Bring the authentic taste of the sugarbush home in our signature glass bottle! Crafted with care and over a century of family tradition, Jakeman’s 100% Pure Grade A Ontario Maple Syrup delivers a smooth, rich flavor that transforms any meal into a special occasion. Poured into our charming, heavy-bottomed "Leo" glass bottle, this syrup looks as good on your breakfast table as it tastes on your plate. Made with no additives, preservatives, or artificial ingredients, it's the pure, natural sweetness that families across Canada have trusted for generations. Why You'll Love It: 100% Pure & Natural: Sourced directly from local Ontario sugar bushes for an uncompromised, authentic maple taste. Signature Leo Glass Bottle: Elegant and keepsake-worthy, making it a beautiful addition to your dining table or a thoughtful host gift. Versatile Kitchen Essential: The perfect natural sweetener for pouring over hot pancakes, waffles, and French toast, or for glazing roasted vegetables and sweetening beverages. Features & Details: Volume: 370 ml (12.5 fl oz) Packaging: Signature Leo Glass Bottle Weight: 2 lbs (approx. 0.91 kg)
+  Updated: 2026-12-06T22:35:07Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/WEBSITE-IMAGE_-G208_Leo_370ml_d195d9ee-044b-4f37-b921-eea5c6bf6336.png?v=1787924543
-  Price: $17.95 CAD
+  Price: $14.36 CAD
 - [Jakeman’s 50ml Pure Ontario Maple Syrup Mini Leo Glass Bottle](https://jakemansmaplesyrup.com/products/jakeman-s-50ml-pure-ontario-maple-syrup-mini-leo-glass-bottle): Pure maple perfection in a charming mini keepsake bottle! Filled with our award-winning Grade A Ontario maple syrup, this pocket-sized 50ml "Leo" glass bottle delivers all the rich, smooth sweetness of our classic sugarbush tradition in a delightful mini form. Crafted with care without any additives or preservatives, it’s 100% natural, sweet Canadian goodness from our family to yours. Whether you're packing a personal treat, building a custom gift basket, or looking for the perfect Canadian takeaway, this sweet mini bottle is sized just right. Why You'll Love It: 100% Pure & Natural: Handcrafted from pure Ontario sap with no artificial ingredients, flavors, or preservatives. Charming Mini Keepsake: Features our signature heavy-bottomed "Leo" glass design in a miniature size that's great for display or travel. Versatile & Gift-Ready: The ideal size for wedding favors, party takeaways, gift basket accents, or stocking stuffers. Features & Details: Volume: 50 ml (1.7 fl oz) Packaging: Mini Leo Glass Bottle Weight: 0.5 lbs (approx. 0.23 kg)
-  Updated: 2026-11-28T22:14:57Z
+  Updated: 2026-12-05T20:57:45Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/WEBSITE-IMAGE_-G805_Leo_50ml_Front_09effcaf-5b27-488c-be7e-35f814a817a9.png?v=1787924667
   Price: $5.00 CAD
-- [Jakeman’s 50ml Pure Ontario Maple Syrup Mini Leo Glass Bottles (5-Pack)](https://jakemansmaplesyrup.com/products/jakeman-s-50ml-pure-ontario-maple-syrup-mini-leo-glass-bottles-5-pack): Share the golden taste of Canada with our sweet 5-pack of mini keepsake bottles! This convenient 5-pack features our classic 50ml "Leo" glass bottles, each filled with Jakeman’s award-winning Grade A pure Ontario maple syrup. Handcrafted with care from local sugar bushes, every drop delivers the rich, smooth, all-natural sweetness our family has produced for generations—completely free of additives, preservatives, or artificial flavors. Perfect for sharing, gifting, or keeping a quick touch of Canadian sweetness close at hand! Why You'll Love It: 100% Pure & Natural: Pure Grade A Ontario maple syrup made with zero preservatives or artificial ingredients. Convenient 5-Pack Set: Great value for sharing, setting out at family brunches, or dividing up as individual sweet treats. Ideal for Gifting & Events: Perfect for party favors, wedding takeaways, holiday stocking stuffers, or custom gift baskets. Features & Details: Contents: 5 mini glass bottles (50 ml / 1.7 fl oz each) Packaging: Signature Mini Leo Glass Bottles Weight: 2.5 lbs (approx. 1.13 kg)
-  Updated: 2026-11-24T21:12:43Z
+- [Mini Maple Syrup Bottles 50ml, 5-Pack](https://jakemansmaplesyrup.com/products/jakeman-s-50ml-pure-ontario-maple-syrup-mini-leo-glass-bottles-5-pack): Share the golden taste of Canada with our sweet 5-pack of mini keepsake bottles! This convenient 5-pack features our classic 50ml "Leo" glass bottles, each filled with Jakeman’s award-winning Grade A pure Ontario maple syrup. Handcrafted with care from local sugar bushes, every drop delivers the rich, smooth, all-natural sweetness our family has produced for generations—completely free of additives, preservatives, or artificial flavors. Perfect for sharing, gifting, or keeping a quick touch of Canadian sweetness close at hand! Why You'll Love It: 100% Pure & Natural: Pure Grade A Ontario maple syrup made with zero preservatives or artificial ingredients. Convenient 5-Pack Set: Great value for sharing, setting out at family brunches, or dividing up as individual sweet treats. Ideal for Gifting & Events: Perfect for party favors, wedding takeaways, holiday stocking stuffers, or custom gift baskets. Features & Details: Contents: 5 mini glass bottles (50 ml / 1.7 fl oz each) Packaging: Signature Mini Leo Glass Bottles Weight: 2.5 lbs (approx. 1.13 kg)
+  Updated: 2026-12-04T07:01:13Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/WEBSITE-IMAGE_-G805_Leo_5x50ml_Front_7aaecba2-e46f-4de3-8d2d-abeec51bc041.png?v=1787924867
   Price: $25.00 CAD
-- [Jakeman’s 50ml Pure Ontario Maple Syrup Wedding Favours – Bulk Case of 48](https://jakemansmaplesyrup.com/products/jakeman-s-50ml-pure-ontario-maple-syrup-wedding-favours-bulk-case-of-48): Sweeten your special day with a uniquely Canadian touch! Celebrate your love and thank your guests with the rich, authentic taste of Jakeman’s 100% Pure Grade A Ontario Maple Syrup. Crafted with care from local sugar bushes with zero additives, preservatives, or artificial ingredients, these charming mini "Leo" glass bottles offer a memorable, sweet keepsake that your friends and family will adore. Sold unlabelled in bulk cases of 48, these bottles give you complete creative freedom to customize your wedding favours. Add your own personalized thank-you tags, custom stickers, ribbons, or rustic twine to seamlessly match your wedding theme, colors, and decor! Why You'll Love Them for Your Event: 100% Pure & Natural: Award-winning, handcrafted Ontario maple syrup that delights guests of all ages. Blank Canvas for DIY Customization: Delivered unlabelled so you can easily affix your own monogram tags, date labels, or accent ribbons. Elegant Mini Keepsake: Features our signature heavy-bottomed "Leo" glass design in a compact, event-ready size. Bulk Convenience: Packaged in full cases of 48 to make wedding planning and favor assembly simple and stress-free. Features & Details: Quantity: Case of 48 bottles Volume per Bottle: 50 ml (1.7 fl oz) Packaging: Unlabelled Mini Leo Glass Bottles SKU: G805J Weight: 26 lbs (approx. 11.79 kg per case)
-  Updated: 2026-11-29T02:23:07Z
+- [Maple Syrup Wedding Favours 50ml, Case of 48](https://jakemansmaplesyrup.com/products/jakeman-s-50ml-pure-ontario-maple-syrup-wedding-favours-bulk-case-of-48): Sweeten your special day with a uniquely Canadian touch! Celebrate your love and thank your guests with the rich, authentic taste of Jakeman’s 100% Pure Grade A Ontario Maple Syrup. Crafted with care from local sugar bushes with zero additives, preservatives, or artificial ingredients, these charming mini "Leo" glass bottles offer a memorable, sweet keepsake that your friends and family will adore. Sold unlabelled in bulk cases of 48, these bottles give you complete creative freedom to customize your wedding favours. Add your own personalized thank-you tags, custom stickers, ribbons, or rustic twine to seamlessly match your wedding theme, colors, and decor! Why You'll Love Them for Your Event: 100% Pure & Natural: Award-winning, handcrafted Ontario maple syrup that delights guests of all ages. Blank Canvas for DIY Customization: Delivered unlabelled so you can easily affix your own monogram tags, date labels, or accent ribbons. Elegant Mini Keepsake: Features our signature heavy-bottomed "Leo" glass design in a compact, event-ready size. Bulk Convenience: Packaged in full cases of 48 to make wedding planning and favor assembly simple and stress-free. Features & Details: Quantity: Case of 48 bottles Volume per Bottle: 50 ml (1.7 fl oz) Packaging: Unlabelled Mini Leo Glass Bottles SKU: G805J Weight: 26 lbs (approx. 11.79 kg per case)
+  Updated: 2026-12-04T07:06:42Z
   Vendor: Jakeman's Maple Syrup
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0163/0338/files/WEBSITE-IMAGE_-G805_Leo_50ml_Unlabeled_2adbc90d-0c34-416c-8d89-4e541d5495a1.png?v=1787924981
   Price: $216.00 CAD
-- [Jakeman’s 454g Pure Ontario Maple Sugar Pouch](https://jakemansmaplesyrup.com/products/jakeman-s-454g-pure-ontario-maple-sugar-pouch): Experience 100% natural, sweet perfection in every sprinkle! Made entirely from our award-winning Grade A Ontario maple syrup, Jakeman’s Pure Maple Sugar offers a delicious, all-natural alternative to refined sugar. Handcrafted by carefully boiling down pure sap until it crystallizes into golden, sweet granules, this versatile pantry staple contains no additives, preservatives, or artificial ingredients—just pure Canadian sweetness from our family sugarbush to your kitchen. Whether you're baking homemade treats, sweetening your morning coffee, or topping warm breakfast dishes, a dash of pure maple sugar elevates every recipe. Why You'll Love It: 100% Pure & Unrefined: Made with 100% natural Ontario maple syrup, packed with authentic flavor and natural minerals. Versatile Kitchen Staple: Perfect for baking, dusting over pancakes and french toast, stirring into oatmeal, or substituting for refined brown or white sugar in your favorite recipes. Resealable Pouch: Keeps your maple sugar fresh, dry, and ready to use whenever sweet inspiration strikes.
-  Updated: 2026-11-28T20:30:16Z
+- [Holiday Gift Box](https://jakemansmaplesyrup.com/products/holiday-gift-box): Bring home the cozy spirit of the Canadian holidays with our Holiday Gift Box! This festive collection brings together some of our most-loved maple favourites, made with 100% pure Ontario maple syrup and the same time-honoured dedication our family has carried since 1876. Whether you're looking for a thoughtful holiday gift, a sweet treat for your own table, or a Canadian keepsake to share, this box delivers pure maple delight in every bite and pour. Limited-time holiday offer: enjoy 15% off until 21 Dec 2026. Inside the Holiday Gift Box, you'll discover: 500g Jakeman's Pancake Mix: Make weekend breakfasts something special with our easy-to-make mix, perfect for fluffy golden pancakes. 70g Box of Pure Maple Sugar: Delicate maple leaf sugar made entirely from pure Ontario maple syrup, a delicious all-natural alternative to refined sugar. 400g Box of Maple Cream Cookies: Sweet, golden cookies filled with smooth, velvety maple cream, a true Canadian classic. 250ml Autumn Leaf Glass Bottle, Special Holiday Edition: Our award-winning, 100% pure Grade A Ontario maple syrup in a charming, collectible maple leaf glass bottle. Features & Details: Holiday Edition: Includes the special holiday edition Autumn Leaf Glass bottle, available for a limited time. 100% Pure & Handcrafted: Sourced from local Ontario sugar bushes with no artificial flavours or preservatives. Weight: 6 lb (approx. 2.72 kg)
+  Updated: 2026-12-06T19:06:06Z
   Vendor: Jakeman's Maple Syrup
-  Product Type: 
+  Product Type: Gift Baskets
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0163/0338/files/WEBSITE-310_PureMapleSugar_72e12a2e-dc60-43bd-b25e-a46305d4be52.png?v=1787925076
-  Price: $20.95 CAD
+  Image: https://cdn.shopify.com/s/files/1/0163/0338/files/giftbox-Holiday_box.png?v=1796296944
+  Price: $49.26 CAD
 
 ## Collections
 
 - [Pure Maple Syrup Products](https://jakemansmaplesyrup.com/collections/maple-syrup): Shop 100% pure Ontario maple syrup in glass bottles, jugs and tins. Award-winning, family-made since 1876. Free shipping in Canada over $150.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 17
 - [Maple Popcorn, Cookies and Pancake Mix](https://jakemansmaplesyrup.com/collections/maple-popcorn): Maple Popcorn, Cookies, and Pancake Mix. Treat your taste buds to a symphony of flavors with our new mixed collection! Handcrafted with care, these Canadian treasures come in different forms including maple popcorn, cookies, pancake mix, even maple coffee with sugar!
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 10
 - [Complete Line of Maple Products](https://jakemansmaplesyrup.com/collections/complete-line-of-maple-products): Shop every Jakeman's maple product: pure maple syrup, maple candy, cookies, pancake mix, maple spread and gift baskets. Made in Ontario since 1876.
-  Updated: 2026-11-29T21:30:13Z
-  Total Products: 158
+  Updated: 2026-12-06T21:36:26Z
+  Total Products: 159
 - [Pure Organic Maple Syrup](https://jakemansmaplesyrup.com/collections/organic-maple-syrup): Our Organic Maple Syrup is a celebration of nature's bounty. Harvested from organic maple trees, it captures the true essence of maple in every drop. Whether drizzled over breakfast or used in your cooking, this syrup adds a touch of organic goodness to your meals.
-  Updated: 2026-10-22T11:00:17Z
+  Updated: 2026-12-05T12:00:12Z
   Total Products: 2
 - [Sweets](https://jakemansmaplesyrup.com/collections/sweets): Maple candy, maple leaf lollipops, caramels and toffee from Jakeman's. Great for stocking stuffers, parties and gifts. Free shipping in Canada over $150.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 13
 - [Gift Baskets](https://jakemansmaplesyrup.com/collections/gift-baskets): Handmade Canadian gift baskets with pure Ontario maple syrup, cookies and maple treats. Family-made since 1876. Free shipping in Canada over $150.
-  Updated: 2026-11-29T12:00:14Z
-  Total Products: 19
+  Updated: 2026-12-06T12:00:16Z
+  Total Products: 20
 - [](https://jakemansmaplesyrup.com/collections/): Shop our exclusive  collection and save on your favorite products at lower prices.
   Updated: 2026-07-10T13:12:10Z
   Total Products: 2
 - [Best Sellers](https://jakemansmaplesyrup.com/collections/best-sellers): Browse through our meticulously chosen assortment of maple's finest offerings, showcasing the cream of the crop in maple goodness. Take your pick from these beloved best-sellers and treat yourself to an exceptional culinary experience.
-  Updated: 2026-11-29T21:30:13Z
+  Updated: 2026-12-06T21:36:26Z
   Total Products: 138
 - [All Products](https://jakemansmaplesyrup.com/collections/all-products): From the syrupy amber nectar to delectable maple-infused delights, the complete range of artisanal maple products promises an enchanting journey through the world of this cherished sweetener. Dive into the essence of this beloved Canadian tradition.
-  Updated: 2026-11-29T21:30:13Z
+  Updated: 2026-12-06T21:36:26Z
   Total Products: 138
 - [Wedding Favors](https://jakemansmaplesyrup.com/collections/wedding-favors): Want to surprise your wedding guests with the best flavors? We have you covered! Choose pure maple syrup as your wedding favour!
   Updated: 2026-11-15T12:00:18Z
   Total Products: 1
 - [Quick Order](https://jakemansmaplesyrup.com/collections/quick-order): 🛒 Shop Jakeman's Maple Syrup Quick Order! 🍁 Easily order your favorite maple syrup products with just a few clicks. Fast, convenient, and delicious! 🚀
-  Updated: 2026-11-29T21:30:13Z
-  Total Products: 158
+  Updated: 2026-12-06T21:36:26Z
+  Total Products: 159
 - [B2B Products](https://jakemansmaplesyrup.com/collections/b2b-products): Explore Jakeman's B2B collection for wholesale maple syrup products. Ideal for retailers and businesses looking for premium Canadian maple syrup in bulk. Shop now!
   Updated: 2026-10-06T19:02:43Z
   Total Products: 70
 - [New! Shopify performance sharing is now turned on](https://jakemansmaplesyrup.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-29T21:30:13Z
-  Total Products: 158
+  Updated: 2026-12-06T21:36:26Z
+  Total Products: 159
 - [Breakfast & Cooking](https://jakemansmaplesyrup.com/collections/breakfast-cooking): Elevate your kitchen with premium buttermilk pancake mix and pure maple syrup. Perfect for Sunday brunch or adding a natural sweetness to your favorite recipes.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 6
 - [Maple Candies](https://jakemansmaplesyrup.com/collections/maple-candies): Indulle in Jakeman’s maple hard candies, caramels, and maple leaf suckers. Made with real Canadian maple syrup for a long-lasting, naturally sweet treat.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 12
 - [Coffee & Tea](https://jakemansmaplesyrup.com/collections/coffee-tea): Discover the aromatic blend of Jakeman’s maple-flavored coffee and specialty teas. Enjoy the smooth, rich taste of Ontario maple in every morning sip.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T21:36:26Z
   Total Products: 6
 - [Sweet Treats](https://jakemansmaplesyrup.com/collections/sweet-treats): Satisfy your sweet tooth with maple cream cookies, maple popcorn, and fudge. Explore Jakeman’s world-famous treats made with local Ontario maple syrup.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 9
 - [Pure Maple Products](https://jakemansmaplesyrup.com/collections/pure-maple-products): Shop our core collection of 100% pure Ontario maple syrup, maple butter, and granulated sugar. Authentic, award-winning Canadian quality since 1876.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 5
 - [Stocking Stuffers](https://jakemansmaplesyrup.com/collections/stocking-stuffers): Find the perfect small gifts with our maple stocking stuffers. From mini syrup bottles to maple lollipops, these treats bring big holiday smiles.
-  Updated: 2026-11-27T07:09:54Z
+  Updated: 2026-12-01T12:00:12Z
   Total Products: 5
 - [All Winter Tins](https://jakemansmaplesyrup.com/collections/all-winter-tins): Shop Jakeman’s collectible winter-themed tins filled with award-winning 100% pure Canadian maple syrup. The perfect nostalgic gift or holiday keepsake.
-  Updated: 2026-11-28T12:00:08Z
+  Updated: 2026-12-04T12:00:09Z
   Total Products: 2
 - [10% OFF Easter ](https://jakemansmaplesyrup.com/collections/easter)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-04T12:00:09Z
   Total Products: 5
 - [Spring ](https://jakemansmaplesyrup.com/collections/spring-)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 5
 - [Products NOT discounted](https://jakemansmaplesyrup.com/collections/products-not-discounted)
-  Updated: 2026-11-29T21:30:13Z
-  Total Products: 142
+  Updated: 2026-12-06T21:36:26Z
+  Total Products: 151
 - [Autumn ](https://jakemansmaplesyrup.com/collections/autumn-)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 5
 - [New Arrivals](https://jakemansmaplesyrup.com/collections/new-arrivals)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 9
 - [Halloween Maple Treats](https://jakemansmaplesyrup.com/collections/halloween-maple-treats)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 7
 - [Related](https://jakemansmaplesyrup.com/collections/related)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 3
 - [Under $30](https://jakemansmaplesyrup.com/collections/under-30)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T21:36:26Z
   Total Products: 52
 - [$30 - $60](https://jakemansmaplesyrup.com/collections/30-60)
-  Updated: 2026-11-29T21:30:13Z
-  Total Products: 34
+  Updated: 2026-12-06T12:00:16Z
+  Total Products: 35
 - [$60-$100](https://jakemansmaplesyrup.com/collections/60-100)
-  Updated: 2026-11-29T21:30:13Z
+  Updated: 2026-12-06T21:36:26Z
   Total Products: 34
 - [$150+ (free shipping)](https://jakemansmaplesyrup.com/collections/150-free-shipping)
-  Updated: 2026-11-27T01:31:43Z
+  Updated: 2026-11-30T12:00:11Z
   Total Products: 19
-- [150th Anniversary Collection](https://jakemansmaplesyrup.com/collections/150th-anniversary-collection)
-  Updated: 2026-11-29T12:00:14Z
+- [150th Anniversary Collection](https://jakemansmaplesyrup.com/collections/150th-anniversary-collection): Celebrate 150 years of Jakeman's with our anniversary gift boxes: maple treats, breakfast favourites and pure Ontario maple syrup since 1876.
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 4
 - [Black Friday Early Access](https://jakemansmaplesyrup.com/collections/black-friday-early-access)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-06T12:00:16Z
   Total Products: 8
 
 ## Blogs
@@ -670,8 +677,8 @@
   - [Pancake House lunch](https://jakemansmaplesyrup.com/blogs/the-maple-press/pancake-house-lunch)
     Updated: 2023-02-28T19:59:20Z
     Author: Jakeman's Maple Products
-  - [9 Health Benefits of Maple Syrup – Jakeman's Maple Syrup](https://jakemansmaplesyrup.com/blogs/the-maple-press/nutrition-the-9-health-benefits-of-maple-syrup): 9 Health Benefits of Maple Syrup – Jakeman's Maple Syrup
-    Updated: 2025-03-25T15:16:25Z
+  - [Is Maple Syrup Good for You? 9 Things to Know](https://jakemansmaplesyrup.com/blogs/the-maple-press/nutrition-the-9-health-benefits-of-maple-syrup): Is Maple Syrup Good for You? 9 Things to Know
+    Updated: 2026-12-03T13:22:14Z
     Author: Jakeman's Maple Products
   - [Canadian Maple Cream Cookies Journey | Jakeman's](https://jakemansmaplesyrup.com/blogs/the-maple-press/from-tree-to-treat-the-journey-of-canadian-maple-cream-cookies): Canadian Maple Cream Cookies Journey | Jakeman's
     Updated: 2025-05-07T12:23:40Z
@@ -1009,8 +1016,6 @@
   Updated: 2025-11-06T09:20:22Z
 - [Wholesale Inquiry](https://jakemansmaplesyrup.com/pages/wholesale): 
   Updated: 2026-11-20T13:10:00Z
-- [test](https://jakemansmaplesyrup.com/pages/test)
-  Updated: 2026-01-20T10:11:24Z
 - [Pancake House 1](https://jakemansmaplesyrup.com/pages/pancake-house-12): We’re proud to host the Sweaburg Lions Club Pancake House Fundraiser at the Jakeman’s Maple Syrup Maple Gift Shop for this sweet community traditio...
   Updated: 2026-02-26T10:48:49Z
 - [Pancake House 2](https://jakemansmaplesyrup.com/pages/pancake-house-2): Enjoy pancakes topped with pure maple syrup, plus family favourites like wagon rides, taffy on ice, local vendors, and more!Bring your friends, bri...
@@ -1025,10 +1030,8 @@
   Updated: 2026-06-12T13:06:55Z
 - [demo Corporate Event Gift Baskets](https://jakemansmaplesyrup.com/pages/demo-corporate-event-gift-baskets): Impress Your Guests with Jakeman’s Corporate Event Maple Gift Baskets Planning a corporate event, business gathering, or group celebration? Make it...
   Updated: 2026-09-23T09:18:58Z
-- [Gift Hub](https://jakemansmaplesyrup.com/pages/gift-hub)
-  Updated: 2026-10-22T09:17:25Z
-- [Black Friday 2026](https://jakemansmaplesyrup.com/pages/black-friday)
-  Updated: 2026-11-19T13:02:56Z
+- [Maple Gift Ideas: Baskets, Boxes & Gifts](https://jakemansmaplesyrup.com/pages/gift-hub): 
+  Updated: 2026-12-04T07:08:28Z
 
 ## Policies
 
