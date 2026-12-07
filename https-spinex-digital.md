@@ -6,14 +6,14 @@
 - Timezone: Europe/Warsaw
 - Created At: 2024-10-28T22:50:21Z
 - Contact Email: contact@spinex.digital
-- Updated At: 2026-11-29T00:25:41.084Z
+- Updated At: 2026-12-07T00:20:18.604Z
 
 SpineX is an educational platform specializing in personalized, fitness-based scoliosis training. The SpineX™ 3D Scoliosis Method combines unilateral strength training, 3D de-rotation principles, individualized assessment, and progressive exercise programming to help teenagers and adults manage scoliosis through evidence-informed, non-surgical exercise.
 
 ## Products
 
-- [Live Online Scoliosis Assessment: Teens, Adults & Parents](https://spinex.digital/products/surgery-avoidance-consultation): Live online movement and scoliosis assessment for teens, adults and parents. Fitness-based education and next-step direction. Not a  or a guarantee.
-  Updated: 2026-11-25T12:31:03Z
+- [SpineX Scoliosis Assessment | 45-Minute Online Session](https://spinex.digital/products/spinex-scoliosis-assessment): Book a 45-minute online scoliosis assessment with Kamil, founder of SpineX, for teens and adults. Review movement, muscle imbalances, and rib hump.
+  Updated: 2026-12-06T03:20:52Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
@@ -34,12 +34,12 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/ChatGPT_Image_Jul_20_2026_08_13_06_PM.png?v=1784571222
   Price: €38.00 EUR
 - [12-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method): Build strength and movement control with 12 weeks of personalized online scoliosis training, individual assessment, technique review and WhatsApp support.
-  Updated: 2026-11-26T05:28:03Z
+  Updated: 2026-12-06T10:16:18Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/X-ray_comparison_of_scoliosis_before_and_after.jpg?v=1784021441
-  Price: €1,244.00 EUR
+  Price: €3,000.00 EUR
 - [4-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method-4-week): Start four weeks of personalized online scoliosis training with an individual home assessment, exercise programming, technique review and WhatsApp support.
   Updated: 2026-11-26T05:28:03Z
   Vendor: SpineX
@@ -51,10 +51,10 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
 ## Collections
 
 - [Best ](https://spinex.digital/collections/best-)
-  Updated: 2026-11-20T11:25:34Z
+  Updated: 2026-12-05T15:20:49Z
   Total Products: 1
 - [Scoliosis](https://spinex.digital/collections/scoliosis): Explore SpineX personalized scoliosis programs and the Surgery-Avoidance Assessment, designed around individual spinal and muscular asymmetries.
-  Updated: 2026-11-20T12:24:03Z
+  Updated: 2026-12-06T10:16:20Z
   Total Products: 3
 - [Kyphosis](https://spinex.digital/collections/kyphosis): Explore SpineX kyphosis training programs and the Hunchback Blueprint for building upper-back strength, mobility and posture awareness.
   Updated: 2026-11-09T12:12:16Z
@@ -417,13 +417,49 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
     Updated: 2026-11-27T19:07:03Z
     Author: Kamil, founder of SpineX
     Tags:  posture, Postural kyphosis, Strength training, Upper-back mobility
+  - [Which Gym Machines Help With Tech Neck? | SpineX](https://spinex.digital/blogs/news/spinex-which-gym-machines-help-with-tech-neck): Which Gym Machines Help With Tech Neck? | SpineX
+    Updated: 2026-12-06T20:07:40Z
+    Author: Kamil, founder of SpineX
+    Tags: Gym equipment, Rounded posture, Tech neck, Upper-back strength
+  - [Does the Seated Row Machine Help With Posture? | SpineX](https://spinex.digital/blogs/news/spinex-does-the-seated-row-machine-help-with-posture): Does the Seated Row Machine Help With Posture? | SpineX
+    Updated: 2026-12-06T20:07:11Z
+    Author: Kamil, founder of SpineX
+    Tags: Kyphosis, Rounded upper-back posture, Seated row machine, Strength training
+  - [How Can I Fix Uneven Hips With Scoliosis? | SpineX](https://spinex.digital/blogs/news/spinex-how-can-i-fix-uneven-hips-with-scoliosis): How Can I Fix Uneven Hips With Scoliosis? | SpineX
+    Updated: 2026-12-06T20:06:41Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Online scoliosis assessment, Uneven hips, Unilateral strength training
+  - [Why Does One Hip Rise First When I Stand Back Up? | SpineX](https://spinex.digital/blogs/news/spinex-how-do-i-fix-uneven-hips-when-i-squat): Why Does One Hip Rise First When I Stand Back Up? | SpineX
+    Updated: 2026-12-06T20:05:56Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Hip asymmetry, Movement assessment, Strength training
+  - [Can Scoliosis Cause Uneven Glutes? | SpineX](https://spinex.digital/blogs/news/spinex-can-scoliosis-cause-uneven-glutes): Can Scoliosis Cause Uneven Glutes? | SpineX
+    Updated: 2026-12-03T10:35:58Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Glutes, Muscular imbalance, Unilateral strength training
+  - [Is the Lat Pulldown Good for Scoliosis? | SpineX](https://spinex.digital/blogs/news/spinex-is-the-lat-pulldown-good-for-scoliosis): Is the Lat Pulldown Good for Scoliosis? | SpineX
+    Updated: 2026-12-04T13:45:24Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Gym training, Unilateral strength training
+  - [Why Are My Lats Uneven? Back Shape, Scoliosis and Strength](https://spinex.digital/blogs/news/spinex-why-are-my-lats-uneven): Why Are My Lats Uneven? Back Shape, Scoliosis and Strength
+    Updated: 2026-12-06T20:05:25Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Muscular imbalance, Online assessment, Unilateral strength training
+  - [What’s the Best Exercise Machine for Scoliosis?](https://spinex.digital/blogs/news/spinex-what-s-the-best-exercise-machine-for-scoliosis): What’s the Best Exercise Machine for Scoliosis?
+    Updated: 2026-12-06T20:20:27Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Gym equipment, Online scoliosis assessment, Unilateral strength training
+  - [Can I Fix Scoliosis Naturally? What Adults Can Work On](https://spinex.digital/blogs/news/spinex-can-i-fix-scoliosis-naturally): Can I Fix Scoliosis Naturally? What Adults Can Work On
+    Updated: 2026-12-06T20:31:45Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Personalized training, Scoliosis assessment
 
 ## Store Pages
 
 - [Your Privacy Choices](https://spinex.digital/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-01-25T21:13:19Z
 - [Privacy Policy](https://spinex.digital/pages/privacy-policy): Last updated: November 10, 2026 This Privacy Policy explains how SpineX ("SpineX", "we", "us", or "our") collects, uses, stores, shares, and otherw...
-  Updated: 2026-11-10T20:35:20Z
+  Updated: 2026-12-03T18:31:45Z
 - [Terms and Conditions](https://spinex.digital/pages/terms-and-conditions): TERMS AND CONDITIONS These Terms and Conditions govern the purchase and use of assessments, personalized training programs, digital products, consu...
   Updated: 2026-10-04T15:40:29Z
 - [Return and Refund Policy](https://spinex.digital/pages/return-and-refund-policy): RETURN AND REFUND POLICY Last updated: October 4, 2026 At SpineX, we provide digital products, online consultations, assessments and individualized...
