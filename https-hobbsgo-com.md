@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-05-24T12:23:35Z
 - Contact Email: hobbsgoofficial@gmail.com
-- Updated At: 2026-11-30T00:54:48.593Z
+- Updated At: 2026-12-07T01:07:14.449Z
 
 ## Products
 
 - [Drools Chicken and Egg  Dog Dry Food | HobbsGo](https://hobbsgo.com/products/drools-chicken-and-egg--dog-food-400g): Shop Drools Chicken and Egg  Dog Dry Food at HobbsGo. Complete daily nutrition with quality protein. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-11-26T14:43:32Z
+  Updated: 2026-12-04T09:41:48Z
   Vendor: Drools
   Product Type: Dry Food
   Availability: Available
@@ -33,7 +33,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/drools-chicken-and-eggs--1_2kg_85c94f36-d763-4b79-b7d2-536a9610102e.jpg?v=1763957445
     Price: ₹247.00 INR
 - [Drools Chicken and Egg Puppy Dog Dry Food | HobbsGo](https://hobbsgo.com/products/drools-chicken-and-egg-puppy-dog-food): Buy Drools Chicken and Egg Puppy Dog Dry Food at HobbsGo. Balanced growth nutrition with DHA and calcium. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-11-27T06:32:32Z
+  Updated: 2026-12-05T10:14:56Z
   Vendor: Drools
   Product Type: Dry Food
   Availability: Available
@@ -113,7 +113,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Drools_Focus_Adult_Super_Premium_Dog_Dry_Food_1.2kg.jpg?v=1764743072
     Price: ₹571.50 INR
 - [Drools Real Chicken  Cat Dry Food | HobbsGo](https://hobbsgo.com/products/drools-real-chicken--cat-food): Shop Drools Real Chicken  Cat Dry Food at HobbsGo. High-protein daily meal for  cats. Fast delivery across Lucknow & India.
-  Updated: 2026-11-27T05:54:02Z
+  Updated: 2026-12-05T11:51:51Z
   Vendor: Drools
   Product Type: Dry Food
   Availability: Available
@@ -271,15 +271,11 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/purepet-chicken-and-veg-puppy-1kg_569f28b0-903d-4ae9-aa03-ca728aafed99.jpg?v=1763958816
     Price: ₹189.05 INR
 - [Royal Canin Maxi Starter Dog Dry Food | HobbsGo](https://hobbsgo.com/products/maxi-starter): Order Royal Canin Maxi Starter Dog Dry Food at HobbsGo. High-energy weaning food for pups and nursing mums. Fast delivery across Lucknow & India.
-  Updated: 2026-11-17T12:31:11Z
+  Updated: 2026-12-04T14:34:03Z
   Vendor: Royal Canin
   Product Type: Dog Food
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Maxi_Starterv220gm.jpg?v=1764061231
-  - [4kg](https://hobbsgo.com/products/maxi-starter?variant=50624946897186)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Maxi_Starter_4kg.jpg?v=1764061448
-    Price: ₹3,572.80 INR
   - [2.5kg](https://hobbsgo.com/products/maxi-starter?variant=50624946864418)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Maxi_Starter_2.5kg.jpg?v=1764061448
@@ -288,10 +284,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Maxi_Starter_1_kg.jpg?v=1764061448
     Price: ₹1,030.40 INR
-  - [15kg](https://hobbsgo.com/products/maxi-starter?variant=50624946929954)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Maxi_Starter_15kg.jpg?v=1764061448
-    Price: ₹11,395.00 INR
   - [220gm](https://hobbsgo.com/products/maxi-starter?variant=50624944570658)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Maxi_Starterv220gm.jpg?v=1764061231
@@ -411,7 +403,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Royal_Canin_Mini_Adult_800gm.webp?v=1764577977
     Price: ₹772.80 INR
 - [Royal Canin Kitten Dry Food | HobbsGo](https://hobbsgo.com/products/kitten-36): Order Royal Canin Kitten Dry Food at HobbsGo. Complete kitten formula with DHA for growth. Best price, delivery across India.
-  Updated: 2026-11-12T09:51:26Z
+  Updated: 2026-12-03T06:46:42Z
   Vendor: Royal Canin
   Product Type: Cat Food
   Availability: Available
@@ -484,7 +476,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Persian_30_2kg_db774d3e-8a20-4576-a3fb-a0956ea1060f.jpg?v=1764069062
     Price: ₹528.00 INR
 - [Royal Canin FIT-32 Cat Dry Food | HobbsGo](https://hobbsgo.com/products/fit-32): Order Royal Canin FIT-32 Cat Dry Food at HobbsGo. High-protein daily meal for  cats. Fast delivery across Lucknow & India.
-  Updated: 2026-10-12T07:35:33Z
+  Updated: 2026-12-05T10:07:19Z
   Vendor: Royal Canin
   Product Type: Cat Food
   Availability: Available
@@ -514,7 +506,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/FIT-32_400gm.jpg?v=1764069482
     Price: ₹361.00 INR
 - [Pedigree  Chicken & Vegetables Dog Dry Food | HobbsGo](https://hobbsgo.com/products/cv-20kg-po): Order Pedigree  Chicken & Vegetables Dog Dry Food at HobbsGo. Complete daily nutrition with quality protein. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-11-23T09:13:05Z
+  Updated: 2026-12-04T10:41:06Z
   Vendor: Pedigree
   Product Type: Dog Food
   Availability: Available
@@ -544,7 +536,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Pedigree_Adult_Chicken_Vegetables_1kg.png?v=1764573682
     Price: ₹269.00 INR
 - [Pedigree Puppy Chicken & Milk Dog Dry Food | HobbsGo](https://hobbsgo.com/products/pcm-2-8kg-po): Buy Pedigree Puppy Chicken & Milk Dog Dry Food at HobbsGo. Balanced growth nutrition with DHA and calcium. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-11-22T12:03:25Z
+  Updated: 2026-12-05T10:15:06Z
   Vendor: Pedigree
   Product Type: Dog Food
   Availability: Available
@@ -1550,7 +1542,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/whiskas-amazonia-ocean-fish-flavour-480g.jpg?v=1767433771
     Price: ₹212.00 INR
 - [Whiskas Kitten Dry Cat Food – Ocean Fish Flavour | HobbsGo](https://hobbsgo.com/products/whiskas-kitten-dry-cat-food-2-12-months-ocean-fish-flavour): Shop Whiskas Kitten Dry Cat Food (2-12 months) – Ocean Fish Flavour at HobbsGo. Complete kitten formula with DHA for growth.
-  Updated: 2026-10-12T07:36:04Z
+  Updated: 2026-12-05T14:03:07Z
   Vendor: Whiskas
   Product Type: Cat Food
   Availability: Available
@@ -1589,7 +1581,7 @@
     Availability: Available
     Price: ₹2,142.00 INR
 - [Whiskas – Chicken in Gravy (2-12 Months) 80g | HobbsGo](https://hobbsgo.com/products/whiskas-junior-wet-food-pouch-chicken-in-gravy-2-12-months-80g): Shop Whiskas Junior Wet Food Pouch - Chicken in Gravy (2-12 Months) 80g at HobbsGo. 100% balanced 85g pouches with high moisture.
-  Updated: 2026-11-23T06:54:01Z
+  Updated: 2026-12-05T14:03:06Z
   Vendor: Whiskas
   Product Type: Cat Food
   Availability: Available
@@ -2039,7 +2031,7 @@
     Availability: Available
     Price: ₹553.00 INR
 - [Optimum All In One Fish Food | HobbsGo](https://hobbsgo.com/products/optimum-all-in-one-fish-food): Shop Optimum All In One Fish Food at HobbsGo. Complete daily nutrition for aquarium fish. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-11-13T08:31:06Z
+  Updated: 2026-12-03T13:31:16Z
   Vendor: Optimum
   Product Type: Fish Food
   Availability: Available
@@ -2048,7 +2040,7 @@
     Availability: Available
     Price: ₹89.00 INR
   - [200g](https://hobbsgo.com/products/optimum-all-in-one-fish-food?variant=51643023196450)
-    Availability: Available
+    Availability: Not Available
     Price: ₹149.00 INR
 - [Padded Dog Harness & Leash Set with Soft Handle | HobbsGo](https://hobbsgo.com/products/premium-luxe-lease-harness-with-soft-handle): A padded harness and leash set with a cushioned handle for comfortable daily walks. Reinforced D-ring and secure buckle. Buy dog harness sets in India.
   Updated: 2026-10-12T07:38:36Z
@@ -2135,7 +2127,7 @@
     Availability: Available
     Price: ₹2,142.00 INR
 - [Electric Spray Massage Brush - Bath Tool | HobbsGo](https://hobbsgo.com/products/electric-spray-handle-massage-brush): Buy Electric Spray Massage Brush - Bath Tool at HobbsGo. Durable, comfortable design for everyday pet use. Best price, delivery across India.
-  Updated: 2026-10-12T07:36:10Z
+  Updated: 2026-12-03T15:06:51Z
   Vendor: HobbsGo
   Product Type: Accessories
   Availability: Available
@@ -2199,7 +2191,7 @@
     Availability: Available
     Price: ₹1,428.00 INR
 - [JerHigh Chicken & Real Fish Meat Jerky - 70 g | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-real-fish-meat-dog-treat-70g): Buy JerHigh Chicken & Real Fish Meat Jerky - 70 g at HobbsGo. Complete daily nutrition for aquarium fish. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-10-12T07:40:03Z
+  Updated: 2026-12-05T07:03:53Z
   Vendor: JerHigh
   Product Type: Dog Treats
   Availability: Available
@@ -2253,7 +2245,7 @@
     Availability: Available
     Price: ₹704.00 INR
 - [Whiskas  Wet Food Pouch Tuna - 80 g (1+ Year) | HobbsGo](https://hobbsgo.com/products/whiskas--wet-food-pouch-tuna-flavour-1-year-80g): Buy Whiskas  Wet Food Pouch Tuna - 80 g (1+ Year) at HobbsGo. 100% balanced 85g pouches with high moisture. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-11-02T14:10:05Z
+  Updated: 2026-12-03T10:05:26Z
   Vendor: Whiskas
   Product Type: Cat Food
   Availability: Available
@@ -2391,14 +2383,14 @@
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/s-l960.jpg?v=1778961953
   Price: ₹170.00 INR
 - [Hunter Training Stick for Puppies & Dogs - 26" | HobbsGo](https://hobbsgo.com/products/training-hunter-stick-for-puppies-and-dogs-26-inch): Order Hunter Training Stick for Puppies & Dogs - 26" at HobbsGo. Real meat bite-sized treats for training and reward. Fast delivery across Lucknow & India.
-  Updated: 2026-10-12T07:36:27Z
+  Updated: 2026-11-30T11:24:16Z
   Vendor: HobbsGo
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/51a-sGY-o3L._SL1500.jpg?v=1778961954
   Price: ₹128.00 INR
 - [Cat Litter Box with Dome & Scoop | HobbsGo](https://hobbsgo.com/products/cat-litter-box-cat-litter-tray-with-dome-and-scoop): Shop Cat Litter Box with Dome & Scoop at HobbsGo. Quick-clumping, low-dust natural clay litter. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-10-12T07:36:28Z
+  Updated: 2026-12-04T17:19:41Z
   Vendor: HobbsGo
   Product Type: Accessories
   Availability: Available
@@ -2482,7 +2474,7 @@
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/61ge68bFpxL._AC.jpg?v=1778961974
   Price: ₹391.00 INR
 - [Pedigree Tasty Jerky Chicken & Liver - 70 g | HobbsGo](https://hobbsgo.com/products/pedigree-chicken-liver-flavour-tasty-jerky-70g): Order Pedigree Tasty Jerky Chicken & Liver - 70 g at HobbsGo. Real chicken bite-sized treats for training and reward. Best price, delivery across India.
-  Updated: 2026-11-23T12:52:12Z
+  Updated: 2026-11-30T11:24:22Z
   Vendor: Pedigree
   Product Type: Dog Treats
   Availability: Available
@@ -2928,7 +2920,7 @@
 ## Collections
 
 - [Dog Dry Food](https://hobbsgo.com/collections/dog-dry-food): Fuel your dog’s journey at every stage. Shop Hobbsgo for nutrient-rich Starter kibble, growth-focused Puppy food, and balanced  dog food. Top quality brands for a healthy, happy pet. Shop now.
-  Updated: 2026-11-15T12:18:36Z
+  Updated: 2026-12-05T12:19:36Z
   Total Products: 71
 - [Dog Treats](https://hobbsgo.com/collections/dog-treats): Reward your pup with top-rated dog treats from Hobbsgo. Shop our curated range of Drools, Jerhigh, Purepet, and Pedigree. From training rewards to dental chews, find the best brands at great prices. Shop now!
   Updated: 2026-11-04T12:15:43Z
@@ -2937,19 +2929,19 @@
   Updated: 2026-09-15T21:12:03Z
   Total Products: 32
 - [Cat Dry Food](https://hobbsgo.com/collections/cat-dry-food): Shop specialized dry cat food at Hobbsgo. From growth-focused kitten kibble to tailored Persian cat formulas and balanced  diets, we have it all. Quality nutrition for every stage and breed.
-  Updated: 2026-11-12T12:17:46Z
+  Updated: 2026-12-02T12:18:38Z
   Total Products: 46
 - [Dog Wet Food](https://hobbsgo.com/collections/dog-wet-food): Treat your pup to a delicious meal with HobbsGo’s wet dog food collection. From savory chunks in gravy to smooth pâtés, find high-protein recipes for all breeds. Perfect as a topper or a full meal. Shop now!
   Updated: 2026-10-24T15:12:42Z
   Total Products: 10
 - [Cat Wet Food](https://hobbsgo.com/collections/cat-wet-food): Satisfy your cat's cravings with HobbsGo’s wet food collection. Shop hydrating gravies, tender chunks, and smooth pâtés packed with protein. Perfect for picky eaters and healthy hydration. Shop now!
-  Updated: 2026-10-08T10:21:29Z
+  Updated: 2026-12-02T12:18:38Z
   Total Products: 45
 - [Clothing](https://hobbsgo.com/collections/clothing): Keep the cold at bay with Hobbsgo’s winter clothing. Shop cozy hoodies and insulated jackets for cats and dogs. Stylish, comfortable, and winter-ready gear for your pets. Shop our curated collection now.
   Updated: 2026-11-15T12:18:36Z
   Total Products: 20
 - [Accessories](https://hobbsgo.com/collections/accessories): Upgrade your pet's lifestyle with Hobbsgo. Shop durable dog & cat toys, stylish harnesses, heavy-duty leashes, and professional grooming essentials. Quality gear for happy pets and easier walks. Shop now!
-  Updated: 2026-11-15T12:18:36Z
+  Updated: 2026-12-05T12:19:36Z
   Total Products: 313
 - [Grooming Products](https://hobbsgo.com/collections/grooming-products): Shop pet grooming essentials at HobbsGo: shampoos, conditioners, brushes, nail clippers and grooming kits for dogs and cats. Keep your pet clean and healthy.
   Updated: 2026-09-26T16:40:44Z
@@ -2973,10 +2965,10 @@
   Updated: 2026-11-04T12:15:43Z
   Total Products: 101
 - [10% off on Dog & Cat Food](https://hobbsgo.com/collections/10-off-on-dog-cat-food): Save 10% on premium nutrition for your pets. Shop our best- range of dry and wet food for dogs and cats. High-quality ingredients at prices you’ll love.
-  Updated: 2026-11-15T12:18:36Z
+  Updated: 2026-12-05T12:19:36Z
   Total Products: 171
 - [15% off on Dog & Cat Accessories](https://hobbsgo.com/collections/20-off-on-dog-cat-accessories): Level up your pet's style for less! Enjoy a flat 20%  on all pet accessories, including durable dog leashes & harnesses, beds, interactive cat toys, and designer bowls.
-  Updated: 2026-11-15T12:18:36Z
+  Updated: 2026-12-05T12:19:36Z
   Total Products: 312
 - [Fresh](https://hobbsgo.com/collections/fresh): Freshly cooked, preservative-free meals for dogs and cats from HobbsGo's Direct-to-Pet kitchen. Wholesome fresh food delivered daily in Lucknow.
   Updated: 2026-09-30T11:19:30Z
@@ -3111,7 +3103,7 @@
 ## Policies
 
 - [Privacy Policy](https://hobbsgo.com/policies/privacy-policy)
-  Updated: 2026-10-30T17:00:33Z
+  Updated: 2026-12-03T17:33:02Z
 - [Shipping Policy](https://hobbsgo.com/policies/shipping-policy)
   Updated: 2026-01-01T13:27:02Z
 - [Refund Policy](https://hobbsgo.com/policies/refund-policy)
