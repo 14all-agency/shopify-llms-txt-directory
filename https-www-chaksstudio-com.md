@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-05-02T16:18:26Z
 - Contact Email: info@chaksstudio.com
-- Updated At: 2026-11-30T00:20:21.626Z
+- Updated At: 2026-12-07T00:22:44.488Z
 
 ## Products
 
 - [Manchitra Black Kantha Shirt – Handcrafted Embroidered Shirt | CHAKS](https://www.chaksstudio.com/products/manchitra-black-shirt-mens): A classic black cotton shirt with intricate white color Kantha hand stitches. Crafted in Bengal, merging heritage craftsmanship with everyday ease.
-  Updated: 2026-11-02T06:32:18Z
+  Updated: 2026-12-02T08:24:51Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -77,7 +77,7 @@
     Availability: Available
     Price: ₹2,999.00 INR
 - [Noor White Kantha Shirt Men – Handmade | CHAKS](https://www.chaksstudio.com/products/noor-white-shirt-mens): Crisp white cotton-linen shirt with hand-stitched Kantha work. Handmade in Bengal, effortlessly minimal for work or evenings.
-  Updated: 2026-10-31T06:38:12Z
+  Updated: 2026-12-04T02:49:26Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -175,8 +175,8 @@
   - [5XL](https://www.chaksstudio.com/products/chhaya-black-shirt-women?variant=50074803470474)
     Availability: Available
     Price: ₹2,999.00 INR
-- [Noor White Kantha Shirt Women – Handmade | CHAKS](https://www.chaksstudio.com/products/noor-white-shirt-women): White cotton-linen shirt with subtle Kantha hand stitches. Handmade in Bengal — understated elegance for everyday wear.
-  Updated: 2026-11-27T15:54:05Z
+- [Handmade Kantha Embroidery White Shirt - Made in India Elegance](https://www.chaksstudio.com/products/noor-white-shirt-women): Discover the handmade NOOR White Shirt, featuring kantha embroidery and hand embroidery in timeless cotton-linen style, made in India.
+  Updated: 2026-12-02T17:33:28Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -242,7 +242,7 @@
     Availability: Available
     Price: ₹1,399.00 INR
 - [Nishaan Navy Kantha Shirt – Handmade | CHAKS](https://www.chaksstudio.com/products/nishaan-shirt): Deep navy cotton-linen shirt with intentional Kantha embroidery marks. Handcrafted in Bengal with a relaxed, minimal silhouette.
-  Updated: 2026-10-31T06:35:48Z
+  Updated: 2026-12-02T17:32:39Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -308,7 +308,7 @@
     Availability: Available
     Price: ₹4,500.00 INR
 - [MANIK - WOMEN'S KANTHA EMBROIDERED SHIRT](https://www.chaksstudio.com/products/manik-womens-kantha-embroidered-shirt): Introducing Manik - Women's, a handcrafted black cotton shirt featuring intricate Kantha embroidery inspired by the pomegranate. Delicate vines, blossoming buds and split-open fruits come together in vibrant shades of ruby red, olive green, orange and white, creating a striking contrast against the deep black fabric. Made by artisans in Bengal.
-  Updated: 2026-11-28T11:55:58Z
+  Updated: 2026-12-02T05:41:37Z
   Vendor: CHAKS
   Product Type: 
   Availability: Available
@@ -377,16 +377,16 @@
 ## Collections
 
 - [MENSWEAR](https://www.chaksstudio.com/collections/frontpage): Explore ‘Transit’ by CHAKS – handmade Kantha cotton shirts from Bengal. Inspired by migration, nostalgia, and timeless everyday craftsmanship.
-  Updated: 2026-11-06T12:19:19Z
+  Updated: 2026-12-03T12:25:56Z
   Total Products: 8
 - [WOMENSWEAR](https://www.chaksstudio.com/collections/womenswear): Discover ‘Transit’, CHAKS’ debut collection of hand-stitched Kantha cotton shirts. Handmade in Bengal, inspired by migration, nostalgia, and everyday craft.
-  Updated: 2026-11-19T06:42:30Z
+  Updated: 2026-12-02T05:33:23Z
   Total Products: 7
 - [AVADA - Best Sellers](https://www.chaksstudio.com/collections/avada-best-sellers)
-  Updated: 2026-11-19T06:42:30Z
+  Updated: 2026-12-03T12:25:56Z
   Total Products: 15
-- [REKHA SHIRT](https://www.chaksstudio.com/collections/rekha-shirt): Discover the allure of the Rekha Shirt—handmade elegance with stunning kantha stitch embroidery. Elevate your style with kantha embroidery artistry
-  Updated: 2026-10-31T06:44:05Z
+- [Handmade Kantha Embroidery Shirts for Men and Women](https://www.chaksstudio.com/collections/rekha-shirt): Discover the allure of the Rekha Shirt—handmade elegance with stunning kantha stitch embroidery. Elevate your style with kantha embroidery artistry
+  Updated: 2026-12-03T12:25:56Z
   Total Products: 8
 - [DALIM](https://www.chaksstudio.com/collections/dalim): Discover the Vibrancy of DALIMStep into the world of DALIM, where bold colors and dynamic designs invigorate your style and accentuate your unique identity. Each item in this carefully curated category breathes life into your wardrobe and home, transforming ordinary moments into extraordinary experiences infused with brilliance and character. Elevate Your Wardrobe: Experience a revolution in fashion as you explore DALIM's stunning selection of apparel and accessories. From eye-catching prints that make you the center of attention to versatile pieces that transition smoothly from day to night, DALIM empowers you to express yourself with confidence. Seamlessly blend creativity and comfort as you redefine what it means to make a statement. Enliven Your Living Space: Reimagine your home with DALIM's artistic accents and houseware. Infuse your surroundings with vibrant hues and eclectic designs that create spaces bursting with energy and warmth. Each piece, crafted with meticulous attention to detail, offers more than just aesthetic appeal—it enhances your environment and enriches daily life. Feel the Passion: Every product tells a story, crafted by passionate artisans dedicated to bringing innovation and joy into your life. With DALIM, embrace products that don't just serve functional purposes but also evoke strong emotions and reflect an appreciation for art and design. Crafted for individuals who dare to defy conventions and embrace their vibrant essence, DALIM isn't merely a collection; it's a lifestyle choice that speaks volumes about your taste and personality. Dive into a world where creativity meets practicality, and every purchase becomes an opportunity to bring more inspiration into your life.Ignite your style and surroundings with the vivid energy of DALIM. Explore our collection now, celebrate your individuality, and transform your everyday experiences into extraordinary adventures by shopping today!
   Updated: 2026-11-19T06:42:30Z
@@ -423,6 +423,14 @@
     Updated: 2026-11-28T03:30:01Z
     Author: CHAKS STUDIO
     Tags: Christmas gifts, embroidered shirts, thoughtful gifting, timeless style, women’s fashion
+  - [Christmas Gifts: CHAKS Shirts for Women Who Love Indian Craft](https://www.chaksstudio.com/blogs/news/premium-christmas-gifts-in-india-compare-chaks-shirts-for-women-who-love-indian-craft): Christmas Gifts: CHAKS Shirts for Women Who Love Indian Craft
+    Updated: 2026-12-03T06:30:04Z
+    Author: CHAKS STUDIO
+    Tags: CHAKS Shirts, Christmas Gifts in India, Indian Craftsmanship, Premium Fashion, Women's Shirts
+  - [Premium Christmas Gifts in India: Embroidered Shirts She’ll Love](https://www.chaksstudio.com/blogs/news/premium-christmas-gifts-in-india-a-buyer-s-guide-to-embroidered-shirts-for-her): Premium Christmas Gifts in India: Embroidered Shirts She’ll Love
+    Updated: 2026-12-02T05:47:47Z
+    Author: CHAKS STUDIO
+    Tags: Christmas gifts, embroidered shirts, India shopping, premium gifts, women’s fashion
 
 ## Store Pages
 
@@ -438,7 +446,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.chaksstudio.com/policies/privacy-policy)
-  Updated: 2026-10-30T11:04:37Z
+  Updated: 2026-12-05T08:05:55Z
 - [Shipping Policy](https://www.chaksstudio.com/policies/shipping-policy)
   Updated: 2025-07-29T06:52:09Z
 - [Refund Policy](https://www.chaksstudio.com/policies/refund-policy)
