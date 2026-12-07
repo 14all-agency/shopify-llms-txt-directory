@@ -6,68 +6,62 @@
 - Timezone: America/New_York
 - Created At: 2026-04-22T19:01:04Z
 - Contact Email: support@maxcgo.com
-- Updated At: 2026-11-30T00:48:33.206Z
+- Updated At: 2026-12-07T01:02:06.024Z
 
 MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore the Standard and Extra Large sizes for use at work, at home, in a wheelchair, and outdoors. For current product details, availability, and pricing, refer to the official MaxCgo website.
 
 
 ## Products
 
-- [Honeycomb TPE Seat Cushion – Standard | MaxCgo](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion): Make everyday sitting more comfortable with the MaxCgo honeycomb TPE seat cushion. Enjoy a breathable design for your office chair, car seat, or wheelchair.
-  Updated: 2026-11-18T08:01:44Z
+- [Honeycomb Wheelchair Cushion | MaxCgo TPE Seat Cushion](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion): Make long sits more comfortable with the MaxCgo honeycomb wheelchair cushion. Flexible TPE cells, open airflow, a tailbone cutout, and a washable non-slip cover.
+  Updated: 2026-12-06T21:48:49Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/IMG_3131_2_1.webp?v=1794932830
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/standard-tpe.png?v=1796584296
   - [1-Pack · $69](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion?variant=51561659859259)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/IMG_3452.webp?v=1794932822
     Price: $69.00 USD
   - [2-Pack · $110 Best Value 🔥 (20% Off)](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion?variant=51561664807227)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/IMG_3452.webp?v=1794932822
     Price: $110.00 USD
-- [Honeycomb TPE Gel Seat Cushion – Large | MaxCgo](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion-large): Make room for everyday comfort with the MaxCgo Large honeycomb TPE gel seat cushion. A breathable design brings comfort to workdays, drives, and downtime.
-  Updated: 2026-11-29T15:59:08Z
+- [Large TPE Gel Seat Cushion with Breathable Honeycomb Design](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion-large): Meet the large TPE gel seat cushion with a breathable honeycomb design, tailbone cutout and washable non-slip cover—made for comfort on long days at your desk or outdoors.
+  Updated: 2026-12-06T21:48:49Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/4A539C9D-1E41-4A0E-B389-F2AC387EAC4C.jpg?v=1794932828
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/large-tpe.png?v=1796583035
   - [1-Pack · $79](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion-large?variant=51561669787963)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/4A539C9D-1E41-4A0E-B389-F2AC387EAC4C.jpg?v=1794932828
     Price: $79.00 USD
   - [2-Pack · $126 – Best Value 🔥](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion-large?variant=51561669853499)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/4A539C9D-1E41-4A0E-B389-F2AC387EAC4C.jpg?v=1794932828
     Price: $126.00 USD
 - [TPE Gel Car Seat Cushion – Honeycomb Comfort | MaxCgo](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-car-seat-cushion): Make daily drives more comfortable with the MaxCgo TPE gel car seat cushion. Its breathable honeycomb design adds comfort to commutes and longer journeys.
-  Updated: 2026-11-29T15:58:32Z
+  Updated: 2026-12-06T19:10:06Z
   Vendor: MaxCgo
   Product Type: Car Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/IMG_3529.webp?v=1794932846
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/tpe_6b8d95c7-05fd-4cbb-9f6c-4946a8d1d18c.png?v=1796583972
   - [Daily (3CM) / Black](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-car-seat-cushion?variant=67664948592955)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/IMG_3529.webp?v=1794932846
     Price: $59.00 USD
   - [Extended (5CM) / Black](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-car-seat-cushion?variant=67664948625723)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/IMG_3529.webp?v=1794932846
     Price: $79.00 USD
 - [TPE Gel Motorcycle Seat Cushion | MaxCgo](https://www.maxcgo.com/products/maxcgo-tpe-motorcycle-seat-cushion): Make every ride more comfortable with the MaxCgo TPE gel motorcycle seat cushion. Bring extra comfort to daily commutes and weekend adventures.
-  Updated: 2026-11-29T19:52:57Z
+  Updated: 2026-12-06T21:48:02Z
   Vendor: MaxCgo
   Product Type: Motorcycle Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/DB025EA2-72A4-4BE6-BBC2-F88F616DA9EE.webp?v=1794932856
-  Price: $41.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/tpe_35138305-73cf-4a5b-a130-755c005efd95.png?v=1796584845
+  Price: $65.00 USD
 - [Breathable Seat Cushion – Purple Honeycomb | MaxCgo](https://www.maxcgo.com/products/maxcgo-purple-honeycomb-seat-cushion): Bring comfort to your daily routine with the MaxCgo breathable seat cushion. A purple honeycomb design makes desk time and downtime more inviting.
-  Updated: 2026-11-29T15:56:16Z
+  Updated: 2026-12-06T21:48:19Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/7BE42EEF-90EC-46D8-92F5-BDDC459D9EB7.webp?v=1794932858
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_b91da5aa-f110-4b23-a2e5-a17d8abf5e8e.png?v=1796582483
   - [1-Cushion · $79](https://www.maxcgo.com/products/maxcgo-purple-honeycomb-seat-cushion?variant=67690229137723)
     Availability: Available
     Price: $79.00 USD
@@ -75,67 +69,62 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $126.00 USD
 - [Extra-Thick Seat Cushion – Purple | MaxCgo](https://www.maxcgo.com/products/maxcgo-purple-honeycomb-seat-cushion-6cm): Make everyday sitting more inviting with the MaxCgo extra-thick seat cushion. Enjoy added cushioning for desk time, quiet evenings, and everything in between.
-  Updated: 2026-11-29T15:57:12Z
+  Updated: 2026-12-06T18:39:50Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/21FA211C-3997-42DB-A63E-BBB87CEEB59C_2.webp?v=1792122652
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_bc531ebb-66e9-4e3a-8558-c9f11529b10e.png?v=1796582016
   - [1-Cushion · $79](https://www.maxcgo.com/products/maxcgo-purple-honeycomb-seat-cushion-6cm?variant=67691111514427)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/1F2C7A0D-3E35-424D-A44E-ED8AD191AC7A.webp?v=1792122669
     Price: $79.00 USD
   - [2-Cushion · $126 Best Value 🔥](https://www.maxcgo.com/products/maxcgo-purple-honeycomb-seat-cushion-6cm?variant=67691111547195)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/1F2C7A0D-3E35-424D-A44E-ED8AD191AC7A.webp?v=1792122669
     Price: $126.00 USD
 - [Honeycomb TPE Seat Cushion – U-Shape Contoured | MaxCgo](https://www.maxcgo.com/products/maxcgo-contoured-honeycomb-tpe-seat-cushion): Settle into everyday comfort with the MaxCgo U-shape honeycomb TPE seat cushion. A contoured design makes workdays and downtime more comfortable.
-  Updated: 2026-11-29T16:01:14Z
+  Updated: 2026-12-06T19:37:24Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/72F5ABD6-1826-49DE-BF1A-9C7EA515A764_9.webp?v=1794932862
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/u-tpe.png?v=1796585523
   - [1 Cushion · $69](https://www.maxcgo.com/products/maxcgo-contoured-honeycomb-tpe-seat-cushion?variant=67693571408187)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/72F5ABD6-1826-49DE-BF1A-9C7EA515A764_9.webp?v=1794932862
     Price: $69.00 USD
   - [2 Cushion · $110 Best Value 🔥](https://www.maxcgo.com/products/maxcgo-contoured-honeycomb-tpe-seat-cushion?variant=67693571440955)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/72F5ABD6-1826-49DE-BF1A-9C7EA515A764_9.webp?v=1794932862
     Price: $110.00 USD
 - [Electric Foot Warmer Pad with LED Display | MaxCgo](https://www.maxcgo.com/products/electric-foot-warmer-pad): Make chilly days cozier with the MaxCgo electric foot warmer pad. Enjoy comforting warmth while you work or unwind, with an easy-to-read LED display.
-  Updated: 2026-11-19T23:06:55Z
+  Updated: 2026-12-06T18:26:44Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/maxcgo-foot-warmer-us-main-repair-20261029.png?v=1794932877
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_e0af540d-3c8a-444a-a445-95e5a23c3686.png?v=1796581535
   Price: $34.99 USD
 - [Electric Heating Pad with 10 Heat Settings | MaxCgo](https://www.maxcgo.com/products/electric-heating-pad): Settle into your comfort zone with the MaxCgo electric heating pad. Choose from 10 heat settings for welcoming warmth when it's time to unwind.
-  Updated: 2026-11-19T23:06:40Z
+  Updated: 2026-12-06T18:32:04Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_bba0b272-5f45-464c-8f35-912ce8b53787.png?v=1794932885
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/10.png?v=1796581870
   Price: $29.99 USD
 - [USB Heated Seat Cushion with Extra Padding | MaxCgo](https://www.maxcgo.com/products/usb-heated-seat-cushion): Make chilly seats more inviting with the MaxCgo USB heated seat cushion. Extra padding and comforting warmth bring a cozy touch to your sitting routine.
-  Updated: 2026-11-29T19:52:11Z
+  Updated: 2026-12-06T18:22:47Z
   Vendor: MaxCgo
   Product Type: Heated Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c423330f-a59f-431a-8a86-05594f46e10c.png?v=1794932896
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/usb_ff94ba7a-a1cf-4371-bfc3-c2438cb35ada.png?v=1796581299
   - [Gray](https://www.maxcgo.com/products/usb-heated-seat-cushion?variant=67852279939387)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c423330f-a59f-431a-8a86-05594f46e10c.png?v=1794932896
     Price: $41.99 USD
   - [Black](https://www.maxcgo.com/products/usb-heated-seat-cushion?variant=67852279972155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_ca5c366f-6762-42a8-805a-28755dccc1fd.png?v=1794932899
     Price: $41.99 USD
 - [Portable Heated Blanket: Zip-Up USB Heated Shawl Comfort](https://www.maxcgo.com/products/usb-heated-shawl): Experience hands-free comfort with our Zip-Up USB Heated Shawl. Stay cozy while you work with this innovative portable heated blanket!
-  Updated: 2026-11-29T19:48:58Z
+  Updated: 2026-12-07T00:32:05Z
   Vendor: MaxCgo
   Product Type: Heated Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/IMG_3790.jpg?v=1794932792
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8edc2508-3b21-407f-bf1b-e182ea827682.png?v=1796579660
   - [Classic Brown / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288164155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/classic-brown.png?v=1794932786
@@ -168,46 +157,39 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a9f12fd8-0ed5-41a2-a503-2242955cb375.png?v=1794932790
     Price: $84.99 USD
-- [20,000mAh Power Bank with Built-In Cables & Light | MaxCgo](https://www.maxcgo.com/products/ultra-slim-10-000mah-power-bank): Power your MaxCgo heated shawl or compatible phone with this beige 20,000mAh power bank, featuring built-in cables, a battery display and a handy light.
-  Updated: 2026-11-29T19:48:57Z
+- [20,000mAh Power Bank for USB Heated Shawl | MaxCgo](https://www.maxcgo.com/products/ultra-slim-10-000mah-power-bank): Stay powered with this beige 20,000mAh power bank for your MaxCgo USB heated shawl and compatible phones. Shawl and phone sold separately.
+  Updated: 2026-12-06T18:18:00Z
   Vendor: Maxcgo
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_dfdb9cf5-d783-4f09-a11d-d585615f5136.png?v=1794932786
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_46f6e557-c8b4-4df8-91b1-221d8b74ce14.png?v=1796548132
   Price: $25.00 USD
 - [Electric Heated Booties | MaxCgo](https://www.maxcgo.com/products/electric-heated-booties): Experience the ultimate comfort with MaxCgo electric heated booties. Stay warm and cozy during chilly moments at home with adjustable warmth and soft fabric.
-  Updated: 2026-11-29T19:52:15Z
+  Updated: 2026-12-06T18:29:36Z
   Vendor: MaxCgo
   Product Type: Heated Booties
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_de2a1ccc-347e-4cd9-8283-e4760110e831.png?v=1796581719
   - [Brown / EU 34~35](https://www.maxcgo.com/products/electric-heated-booties?variant=67906445738299)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
     Price: $82.99 USD
   - [Brown / EU 36~37](https://www.maxcgo.com/products/electric-heated-booties?variant=67906446623035)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
     Price: $82.99 USD
   - [Brown / EU 38~39](https://www.maxcgo.com/products/electric-heated-booties?variant=67906446754107)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
     Price: $82.99 USD
   - [Brown / EU 40~41](https://www.maxcgo.com/products/electric-heated-booties?variant=67906446885179)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
     Price: $82.99 USD
   - [Brown / EU 41~42](https://www.maxcgo.com/products/electric-heated-booties?variant=67906447016251)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
     Price: $82.99 USD
   - [Brown / EU 42~43](https://www.maxcgo.com/products/electric-heated-booties?variant=67906447147323)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
     Price: $82.99 USD
   - [Brown / Size (EU) — Choose One Size Up](https://www.maxcgo.com/products/electric-heated-booties?variant=67914371301691)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8b652e2e-84d4-4e14-ab4e-49cd90c0b2e3.png?v=1794932906
     Price: $82.99 USD
   - [Gray / EU 34~35](https://www.maxcgo.com/products/electric-heated-booties?variant=67906446524731)
     Availability: Available
@@ -265,18 +247,71 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_9acd289f-b870-4fef-b9af-e130fa426f05.png?v=1794932908
     Price: $82.99 USD
+- [Corduroy Reading Pillow with Arms & Headrest](https://www.maxcgo.com/products/corduroy-reading-pillow): Settle into reading or TV time with a MaxCgo ribbed reading pillow, featuring padded arms, a headrest, side pockets and a removable cover.
+  Updated: 2026-12-07T01:01:58Z
+  Vendor: MaxCgo
+  Product Type: Reading Pillows
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a6170723-4511-40a0-a22f-8aab8fea310b.png?v=1796605317
+  - [Pink](https://www.maxcgo.com/products/corduroy-reading-pillow?variant=68106193011003)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_50a578a4-d6f8-411d-b6bc-ea86b155e36e.png?v=1796511533
+    Price: $99.00 USD
+  - [Dark Gray](https://www.maxcgo.com/products/corduroy-reading-pillow?variant=68106505683259)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8ee72ef0-e39f-475e-951a-8ffacafdc1b7.png?v=1796511533
+    Price: $99.00 USD
+  - [Light Gray](https://www.maxcgo.com/products/corduroy-reading-pillow?variant=68106193043771)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_eb6cf388-8afd-41cc-9461-19e6af3a7989.png?v=1796511533
+    Price: $99.00 USD
+  - [Beige](https://www.maxcgo.com/products/corduroy-reading-pillow?variant=68106193076539)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_ca166628-f447-4285-b8db-389a250d814c.png?v=1796511529
+    Price: $99.00 USD
+- [Diamond Rolling Knife Sharpener – 15° & 20°](https://www.maxcgo.com/products/diamond-rolling-knife-sharpener): A Sharper Edge for Everyday Cooking Make knife care part of your kitchen routine with this diamond rolling knife sharpener. From preparing fresh vegetables to slicing ingredients for dinner, a well-maintained edge makes everyday prep more satisfying. The rolling design pairs a double-sided sharpening roller with a magnetic angle guide, helping you maintain a consistent angle without holding the blade freehand. Two Angles. A More Consistent Approach. Choose the guide’s 15° or 20° side to match your knife’s recommended sharpening angle. The magnetic holder supports the blade while you roll the sharpening disc along its edge. Sharpen, Then Refine Diamond sharpening surface: Works on the cutting edge during sharpening. Polishing surface: Use the opposite side for finer finishing and refining the edge. Magnetic angle guide: Offers 15° and 20° positions for controlled sharpening. Non-slip feet: Help keep the guide in position on a suitable work surface. Compact, manual design: Easy to keep nearby for routine knife care, with no power connection needed. Choose Your Finish Available in Brown and Black. Before You Begin Check your knife manufacturer’s sharpening guidance and choose the appropriate angle. Work on a stable surface, keep fingers clear of the cutting edge, and follow the product’s included instructions.
+  Updated: 2026-12-06T22:02:43Z
+  Vendor: http://detail.1688.com/offer/892587060481.html
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/maxcgo_b7ba51fd-5fd4-47fa-b44e-abe9d0d866c3.png?v=1796572261
+  - [Brown](https://www.maxcgo.com/products/diamond-rolling-knife-sharpener?variant=68112541417787)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/20.png?v=1796572740
+    Price: $24.99 USD
+  - [Black](https://www.maxcgo.com/products/diamond-rolling-knife-sharpener?variant=68112541548859)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d4147f5a-9838-4537-a46f-49f89e0fec16.png?v=1796573303
+    Price: $24.99 USD
+- [Foldable Laptop Sunshade & Carrying Case | MaxCgo](https://www.maxcgo.com/products/foldable-laptop-sunshade): Reduce screen glare with a foldable laptop sunshade that packs into a carrying case. Black Oxford cloth, with 12–14-inch and 16-inch size options.
+  Updated: 2026-12-06T22:03:00Z
+  Vendor: MaxCgo
+  Product Type: Laptop Sunshade
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_65cfbac9-d487-460b-ac5c-44eca6560c20.png?v=1796587552
+  - [Small Size（12-14 Inches）](https://www.maxcgo.com/products/foldable-laptop-sunshade?variant=68112541679931)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_65cfbac9-d487-460b-ac5c-44eca6560c20.png?v=1796587552
+    Price: $34.99 USD
+  - [Large Size（16 Inches）](https://www.maxcgo.com/products/foldable-laptop-sunshade?variant=68112544235835)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_65cfbac9-d487-460b-ac5c-44eca6560c20.png?v=1796587552
+    Price: $44.99 USD
 
 ## Collections
 
-- [Seating Comfort](https://www.maxcgo.com/collections/comfort): Shop the MaxCgo Comfort collection of honeycomb seat cushions for office chairs, home seating, wheelchairs, cars and motorcycles. Find your everyday comfort.
-  Updated: 2026-11-29T20:25:08Z
+- [Cool Comfort](https://www.maxcgo.com/collections/comfort): Shop the MaxCgo Comfort collection of honeycomb seat cushions for office chairs, home seating, wheelchairs, cars and motorcycles. Find your everyday comfort.
+  Updated: 2026-12-06T21:43:50Z
   Total Products: 8
-- [Heated Comfort](https://www.maxcgo.com/collections/massage-relaxation): Make time to unwind with MaxCgo's massage and relaxation range. Explore products designed to bring comfort to your everyday routine, with product-specific options for warmth, vibration, and adjustable support.Check each product page for features, fit, and operating instructions to choose the option that suits your needs.
-  Updated: 2026-11-29T20:25:08Z
-  Total Products: 4
+- [Heated Comfort](https://www.maxcgo.com/collections/massage-relaxation): Wrap yourself in warmth and make time to unwind. Discover cozy essentials thoughtfully designed for your moments of rest.
+  Updated: 2026-12-04T12:26:46Z
+  Total Products: 5
 - [All](https://www.maxcgo.com/collections/all)
-  Updated: 2026-11-29T19:52:58Z
-  Total Products: 14
+  Updated: 2026-12-06T21:43:50Z
+  Total Products: 20
+- [Kitchen Comfort](https://www.maxcgo.com/collections/kitchen-comfort): Thoughtful kitchen tools for easier prep and everyday cooking.
+  Updated: 2026-12-06T19:41:34Z
+  Total Products: 1
 
 ## Blogs
 
@@ -399,10 +434,19 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Updated: 2026-11-25T10:34:29Z
     Author: Maxcgo
   - [How to choose a better cushion?](https://www.maxcgo.com/blogs/maxcgo-blog/how-to-choose-a-better-cushion): How to choose a better cushion?
-    Updated: 2026-11-26T14:00:31Z
+    Updated: 2026-11-30T03:23:12Z
     Author: MaxCgo
   - [Selecting a Comfortable and Durable Seat Cushion for Outdoor Adventures](https://www.maxcgo.com/blogs/maxcgo-blog/selecting-a-comfortable-and-durable-seat-cushion-for-outdoor-adventures): Selecting a Comfortable and Durable Seat Cushion for Outdoor Adventures
-    Updated: 2026-11-28T14:00:37Z
+    Updated: 2026-11-30T03:23:13Z
+    Author: MaxCgo
+  - [TPE vs. TPR: Understanding Material Choices for Your Seat Cushion Needs](https://www.maxcgo.com/blogs/maxcgo-blog/tpe-vs-tpr-understanding-material-choices-for-your-seat-cushion-needs): TPE vs. TPR: Understanding Material Choices for Your Seat Cushion Needs
+    Updated: 2026-12-03T20:00:49Z
+    Author: MaxCgo
+  - [Exploring the Functionality of Breathable and Water-Resistant Seat Cushions](https://www.maxcgo.com/blogs/maxcgo-blog/exploring-the-functionality-of-breathable-and-water-resistant-seat-cushions): Exploring the Functionality of Breathable and Water-Resistant Seat Cushions
+    Updated: 2026-12-03T20:00:49Z
+    Author: MaxCgo
+  - [Choosing the Right Durable Honeycomb TPE Seat Cushion for Outdoor Use](https://www.maxcgo.com/blogs/maxcgo-blog/choosing-the-right-durable-honeycomb-tpe-seat-cushion-for-outdoor-use): Choosing the Right Durable Honeycomb TPE Seat Cushion for Outdoor Use
+    Updated: 2026-12-05T14:00:32Z
     Author: MaxCgo
 
 ## Store Pages
@@ -416,7 +460,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
 - [Fishing Seat Cushion for Long Days on the Water | MaxCgo](https://www.maxcgo.com/pages/fishing-seat-cushion): Stay Comfortable. Fish Longer. Long hours on a boat, dock, or bank can make a hard seat feel even harder. The MaxCgo honeycomb TPE seat cushion add...
   Updated: 2026-10-14T11:34:53Z
 - [About MaxCgo | Ergonomic Comfort & Everyday Wellbeing](https://www.maxcgo.com/pages/about-us-1): Everyday Comfort. Thoughtfully Chosen.Long hours at a desk. Time spent on the road. A quiet evening after a busy day. These everyday moments shape ...
-  Updated: 2026-11-23T04:19:45Z
+  Updated: 2026-12-06T16:48:15Z
 - [Honeycomb Seat Cushion FAQ | MaxCgo](https://www.maxcgo.com/pages/maxcgo-cushion-faq): Common Questions 1. What makes MaxCgo honeycomb cushions different? MaxCgo cushions feature an open honeycomb structure designed to provide flexibl...
   Updated: 2026-10-24T16:57:50Z
 - [HTML Sitemap](https://www.maxcgo.com/pages/html-sitemap): Products MaxCgo Honeycomb TPE Gel Seat Cushion — Standard MaxCgo Honeycomb TPE Gel Seat Cushion — Large Blogs MaxCgo Blog Blogs Posts Breathable Wh...
@@ -427,7 +471,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
 - [Privacy Policy](https://www.maxcgo.com/policies/privacy-policy)
   Updated: 2026-11-24T18:33:08Z
 - [Shipping Policy](https://www.maxcgo.com/policies/shipping-policy)
-  Updated: 2026-11-13T19:28:27Z
+  Updated: 2026-12-06T20:03:18Z
 - [Refund Policy](https://www.maxcgo.com/policies/refund-policy)
   Updated: 2026-05-07T10:11:25Z
 - [Terms of Service](https://www.maxcgo.com/policies/terms-of-service)
