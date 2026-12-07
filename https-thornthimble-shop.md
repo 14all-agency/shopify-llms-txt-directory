@@ -8,54 +8,54 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-14T09:12:11Z
 - Contact Email: ThornandThimble@proton.me
-- Updated At: 2026-11-29T00:55:21.014Z
+- Updated At: 2026-12-07T01:00:07.489Z
 
 ## Products
 
 - [Purple Moon Phase Journal Stickers | Thorn & Thimble](https://thornthimble.shop/products/purple-moon): Glossy purple moon phase sticker sheet with roses, stars and crystal artwork for journals, planners and scrapbooks. Designed for indoor use.
-  Updated: 2026-11-12T15:29:17Z
+  Updated: 2026-12-06T23:04:07Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/67A53A69-2058-4460-BB98-2CC86D9888EB.png?v=1791250340
   Price: $6.99 USD
 - [Voodoo Doll Journal Sticker Sheet | Thorn & Thimble](https://thornthimble.shop/products/voodoo-doll): Arrange one stitched doll and ten decorative pin stickers in a journal, planner or scrapbook. Glossy build-your-own spell sticker sheet for indoor use.
-  Updated: 2026-11-12T15:29:24Z
+  Updated: 2026-12-06T23:04:06Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/826E99D6-E95D-41DF-AFD6-DFD1E04DD9DE.png?v=1791351980
   Price: $6.99 USD
 - [Gingerbread Doll Planner Stickers | Thorn & Thimble](https://thornthimble.shop/products/gingerbread-voodoo-doll): Glossy gingerbread voodoo doll sticker sheet with separate illustrated pins for holiday journals, planners and kitchen witch crafts. Indoor use.
-  Updated: 2026-11-12T15:29:23Z
+  Updated: 2026-12-06T23:04:06Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-sticker-sheet-white-front-6a823ecd18304.jpg?v=1791250337
   Price: $6.99 USD
 - [Cauldron Spell Journal Sticker Sheet | Thorn & Thimble](https://thornthimble.shop/products/witch-cauldron): Build a witchy journal scene with a bubbling cauldron and separate botanical, crystal and potion bottle stickers. Glossy sticker sheet for indoor use.
-  Updated: 2026-11-12T15:29:28Z
+  Updated: 2026-12-06T23:04:05Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/AB25C4C0-5CFB-4632-B83C-B69AA06C0F66.png?v=1791250337
   Price: $6.99 USD
 - [Gothic Potion Journal Sticker Sheet | Thorn & Thimble](https://thornthimble.shop/products/spooky-potion): Arrange a gothic potion bottle, dark botanicals, bones and illustrated ingredients on journal or scrapbook pages. Glossy stickers for indoor use.
-  Updated: 2026-11-12T15:29:33Z
+  Updated: 2026-12-06T23:04:04Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/B3C90CA0-0B94-4C0D-9679-FA5179562996.png?v=1791250337
   Price: $6.99 USD
 - [Pink Potion Planner Sticker Sheet | Thorn & Thimble](https://thornthimble.shop/products/pretty-potion): Create a pink potion scene with separate botanical, crystal and fantasy ingredient stickers. Glossy witchy sticker sheet for indoor journals and planners.
-  Updated: 2026-11-12T15:29:20Z
+  Updated: 2026-12-06T23:04:04Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/79B7DDE5-99DB-42B2-ADEA-47865BCEA9F2_6bf04cf2-d5aa-40eb-88cf-e51895df01e6.png?v=1791250336
   Price: $6.99 USD
 - [Creepy Cute Haunted Doll Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/haunted-doll): Button-eyed haunted doll vinyl sticker in black and pink with roses and gothic details. Choose 3x3, 4x4 or 5.5x5.5 inches for journals and laptops.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:04:03Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -73,7 +73,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-halloween-6a8b604b2e698.jpg?v=1788348924
     Price: $3.99 USD
 - [Haunted Doll Gothic Horror Mug | Thorn & Thimble](https://thornthimble.shop/products/haunted-doll-mug): Haunted Doll Gothic Horror ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:03Z
+  Updated: 2026-12-06T23:04:03Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -87,7 +87,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a94f08688b69.jpg?v=1791250333
     Price: $11.99 USD
 - [Floral Ouija Board Gothic Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/ouija-board-s): Gothic Floral Ouija Board Occult vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:04:02Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -103,7 +103,7 @@
     Availability: Available
     Price: $3.99 USD
 - [Cursed Locket Gothic Victorian Mug | Thorn & Thimble](https://thornthimble.shop/products/cursed-locket-mug): Cursed Locket Gothic Victorian ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:04:01Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -117,7 +117,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a96abf2a3dda.jpg?v=1791252644
     Price: $11.99 USD
 - [Anatomical Heart and Sword Gothic Sticker | Thorn & Thimble](https://thornthimble.shop/products/sword-heart): Sword-Pierced Anatomical Heart Gothic vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:04:01Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -134,7 +134,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84551f3d875.jpg?v=1788349066
     Price: $3.99 USD
 - [Ram Skull Gothic Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/ram-skull-mug): Ram Skull Gothic Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:04:00Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -148,7 +148,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a97398acde47.jpg?v=1788349125
     Price: $11.99 USD
 - [Raven Skull Gothic Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/raven-skull-mug): Raven Skull Gothic Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:59Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -162,7 +162,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a97387b92a63.jpg?v=1788349163
     Price: $11.99 USD
 - [Mouse Skull Gothic Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/mouse-skull-mug): Mouse Skull Gothic Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:01Z
+  Updated: 2026-12-06T23:03:58Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -176,7 +176,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a973750ce782.jpg?v=1788349203
     Price: $11.99 USD
 - [Monarch Butterfly Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/monarch-butterfly-mug-with-color-inside): Monarch Butterfly Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:03:57Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -194,7 +194,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a96bbd1e79bb.jpg?v=1788349266
     Price: $11.99 USD
 - [Rosy Maple Moth Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/rosy-maple-moth-mug-with-color-inside): Rosy Maple Moth Botanical ceramic mug for coffee and tea. Choose 15 oz or 11 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:56Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -216,7 +216,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a9492c90772b.jpg?v=1788349335
     Price: $11.99 USD
 - [Blue Morpho Butterfly Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/blue-morpho-mug-with-color-inside): Blue Morpho Butterfly Botanical ceramic mug for coffee and tea. Choose 15 oz or 11 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:09Z
+  Updated: 2026-12-06T23:03:42Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -238,7 +238,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a95dbae0c117.jpg?v=1788349419
     Price: $11.99 USD
 - [Luna Moth Celestial Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/luna-moth-mug-with-color-inside): Luna Moth Celestial Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:41Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -256,7 +256,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a9357b3855d3.jpg?v=1788349501
     Price: $11.99 USD
 - [Death's-Head Hawkmoth Gothic Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/death-head-moth-bubble-free-stickers): Death’s-Head Hawkmoth Gothic Botanical vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:41Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -274,7 +274,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a8453ccea196.jpg?v=1788349511
     Price: $3.99 USD
 - [Atlas Moth Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/atlas-moth-bubble-free-stickers): Atlas Moth Celestial Botanical vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:40Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -292,7 +292,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84537e65019.jpg?v=1788349534
     Price: $3.99 USD
 - [Monarch Butterfly Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/monarch-butterfly-bubble-free-stickers): Monarch Butterfly Celestial Botanical vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:02Z
+  Updated: 2026-12-06T23:03:40Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -310,7 +310,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84532dae017.jpg?v=1788349556
     Price: $3.99 USD
 - [Rosy Maple Moth Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/rosy-maple-moth-bubble-free-stickers): Rosy Maple Moth Whimsical Botanical vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:39Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -328,7 +328,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84529a238e5.jpg?v=1788349579
     Price: $3.99 USD
 - [Luna Moth Celestial Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/luna-moth-bubble-free-stickers): Luna Moth Celestial Botanical vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:39Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -346,7 +346,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a845216e5a20.jpg?v=1788349602
     Price: $3.99 USD
 - [Blue Morpho Butterfly Botanical Sticker | Thorn & Thimble](https://thornthimble.shop/products/blue-morpho-bubble-free-stickers): Blue Morpho Butterfly Celestial Botanical vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:38Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -364,7 +364,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a8451546e88f.jpg?v=1788388810
     Price: $3.99 USD
 - [Pink Mushroom Cottagecore Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mushroom-1-bubble-free-stickers): Pink Mushroom Whimsical Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:37Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -382,14 +382,14 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83685dd1d0c.jpg?v=1788349648
     Price: $3.99 USD
 - [Pink Mushroom Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/eco-tote-bag): Carry books and market finds in a pink mushroom organic cotton tote, with whimsical fungi in an enchanted-woodland palette.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:03:37Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/230F0D71-0AFB-4D62-AEAE-AA2C816C5A54.png?v=1788175191
   Price: $20.99 USD
 - [Ink Cap Mushroom Gothic Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mushroom-2-bubble-free-stickers): Ink Cap Mushroom Gothic Botanical vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:36Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -407,14 +407,14 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a836d1e95aa1.jpg?v=1788349685
     Price: $3.99 USD
 - [Ink Cap Mushroom Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/mushroom-2-eco-tote-bag): Take dark botanical artwork along in an ink cap mushroom organic cotton tote for books, art supplies and everyday errands.
-  Updated: 2026-11-12T15:29:28Z
+  Updated: 2026-12-06T23:03:36Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D8E030FE-23AD-47DC-B3E4-E39EDC9D9BF4.png?v=1788131358
   Price: $20.99 USD
 - [Pink Mushroom Cottagecore Mug | Thorn & Thimble](https://thornthimble.shop/products/mushroom-1-mug-with-color-inside): Pink Mushroom Cottagecore ceramic mug for coffee and tea. Choose 15 oz or 11 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:03:35Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -436,7 +436,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a8e1cb672efb.jpg?v=1788349779
     Price: $11.99 USD
 - [Ink Cap Mushroom Gothic Cottagecore Mug | Thorn & Thimble](https://thornthimble.shop/products/mushroom-2-mug-with-color-inside): Ink Cap Mushroom Gothic Cottagecore ceramic mug for coffee and tea. Choose 15 oz or 11 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:04Z
+  Updated: 2026-12-06T23:03:34Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -458,7 +458,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a8e1c54c72d9.jpg?v=1788349884
     Price: $11.99 USD
 - [Fly Agaric Mushroom Cottagecore Mug | Thorn & Thimble](https://thornthimble.shop/products/mushroom-3-mug-with-color-inside): Fly Agaric Mushroom Cottagecore ceramic mug for coffee and tea. Choose 15 oz or 11 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:03:33Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -480,7 +480,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a8e1bfad9cff.jpg?v=1788349987
     Price: $11.99 USD
 - [Pumpkin Orange Mushroom Cottagecore Mug | Thorn & Thimble](https://thornthimble.shop/products/mushroom-5-mug-with-color-inside-1): Pumpkin Orange Mushroom Cottagecore ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:04Z
+  Updated: 2026-12-06T23:03:32Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -498,7 +498,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a8e1b8af1dc5.jpg?v=1788350091
     Price: $11.99 USD
 - [Moss Green Mushroom Cottagecore Mug | Thorn & Thimble](https://thornthimble.shop/products/mushroom-6-mug-with-color-inside): Moss Green Mushroom Cottagecore ceramic mug for coffee and tea. Choose 15 oz or 11 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:31Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -520,7 +520,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a8e1b234ecad.jpg?v=1788350175
     Price: $11.99 USD
 - [Purple Poison Mushroom Fantasy Mug | Thorn & Thimble](https://thornthimble.shop/products/mushroom-4-mug-with-color-inside-1): Purple Poison Mushroom Cottagecore ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:30Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -538,7 +538,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a8e1a9aad11b.jpg?v=1788350281
     Price: $11.99 USD
 - [Fly Agaric Mushroom Goblincore Sticker | Thorn & Thimble](https://thornthimble.shop/products/mushroom-3-bubble-free-stickers): Fly Agaric Mushroom Goblincore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:04Z
+  Updated: 2026-12-06T23:03:30Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -556,7 +556,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a837c0eaa9b6.jpg?v=1788388796
     Price: $3.99 USD
 - [Purple Poison Mushroom Fantasy Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mushroom-4-bubble-free-stickers): Purple Poison Mushroom Gothic Woodland vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:03:29Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -574,7 +574,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a837cadb1640.jpg?v=1788350333
     Price: $3.99 USD
 - [Pumpkin Orange Mushroom Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mushroom-5-bubble-free-stickers): Pumpkin Mushroom Whimsical Woodland vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:29Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -592,7 +592,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a837d58b759c.jpg?v=1788350357
     Price: $3.99 USD
 - [Moss Green Mushroom Woodland Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mushroom-6-bubble-free-stickers): Moss Green Mushroom Enchanted Woodland vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:02Z
+  Updated: 2026-12-06T23:03:28Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -610,35 +610,35 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a837e44a2385.jpg?v=1788350381
     Price: $3.99 USD
 - [Fly Agaric Mushroom Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/mushroom-3-eco-tote-bag): Carry woodland color with a fly agaric mushroom organic cotton tote, featuring red caps and white spots for a cottagecore market-day look.
-  Updated: 2026-11-12T15:29:22Z
+  Updated: 2026-12-06T23:03:28Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/59CC1881-A5A6-4F62-89A1-B76B339F98BF.png?v=1788175561
   Price: $20.99 USD
 - [Purple Mushroom Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/mushroom-4-eco-tote-bag): Add violet fungi and green accents to your errands with a purple poison mushroom organic cotton tote in a fantasy woodland design.
-  Updated: 2026-11-12T15:29:20Z
+  Updated: 2026-12-06T23:03:27Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3D593242-06AF-4F40-A7AD-FA3F25BE0222.png?v=1788175417
   Price: $20.99 USD
 - [Orange Mushroom Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/mushroom-5-eco-tote-bag): Bring autumn color to market trips with a pumpkin-orange mushroom organic cotton tote featuring whimsical woodland fungi.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:03:27Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/AE1466E9-CD7C-4799-AF04-C5C9D5F45B7D.png?v=1788175717
   Price: $20.99 USD
 - [Moss Green Mushroom Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/mushroom-6-eco-tote-bag): Carry your everyday finds in a moss-green mushroom organic cotton tote, with fungi artwork in an earthy woodland palette.
-  Updated: 2026-11-12T15:29:27Z
+  Updated: 2026-12-06T23:03:26Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/4C0C3E02-5EDC-4187-BB9E-A3E10B7C0902.png?v=1788175936
   Price: $20.99 USD
 - [Atlas Moth Celestial Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/atlas-moth-mug-with-color-inside): Atlas Moth Celestial Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:26Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -655,7 +655,7 @@
     Availability: Available
     Price: $11.99 USD
 - [Death's-Head Hawkmoth Gothic Mug | Thorn & Thimble](https://thornthimble.shop/products/death-head-moth-mug-with-color-inside): Death’s-Head Hawkmoth Gothic Botanical ceramic mug for coffee and tea. Choose 15 oz or 11 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:25Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -677,7 +677,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a93706d3480b.jpg?v=1788350598
     Price: $11.99 USD
 - [Belladonna Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/belladonna-bubble-free-stickers): Botanical Belladonna Poison Plant vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:24Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -695,7 +695,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a838de915006.jpg?v=1788350628
     Price: $3.99 USD
 - [Mandrake Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/bubble-free-stickers): Botanical Mandrake Poison Plant vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:24Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -713,7 +713,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a838ebf240dc.jpg?v=1788350653
     Price: $3.99 USD
 - [Mandrake Botanical Apothecary Mug | Thorn & Thimble](https://thornthimble.shop/products/mandrake-mug-with-color-inside): Mandrake Apothecary Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:05Z
+  Updated: 2026-12-06T23:03:23Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -727,7 +727,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a95fce80c560.jpg?v=1788350691
     Price: $11.99 USD
 - [Belladonna Botanical Apothecary Mug | Thorn & Thimble](https://thornthimble.shop/products/belladonna-mug-with-color-inside): Belladonna Apothecary Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:22Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -741,7 +741,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a91d7976041f.jpg?v=1788350755
     Price: $11.99 USD
 - [Foxglove Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/foxglove-bubble-free-stickers): Botanical Foxglove Poison Plant vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:02Z
+  Updated: 2026-12-06T23:03:22Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -759,7 +759,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a8391b9dffb9.jpg?v=1788350767
     Price: $3.99 USD
 - [Foxglove Botanical Apothecary Mug | Thorn & Thimble](https://thornthimble.shop/products/foxglove-mug-with-color-inside): Foxglove Apothecary Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:21Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -773,7 +773,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a91cd5f7b73e.jpg?v=1788350821
     Price: $11.99 USD
 - [Chamomile Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/chamomile-bubble-free-stickers): Botanical Chamomile Witchy Herb vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:09Z
+  Updated: 2026-12-06T23:03:21Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -791,7 +791,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83947562db3.jpg?v=1788350834
     Price: $3.99 USD
 - [Chamomile Botanical Apothecary Mug | Thorn & Thimble](https://thornthimble.shop/products/chamomile-mug-with-color-inside): Chamomile Apothecary Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:20Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -805,7 +805,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a91c6a835146.jpg?v=1788350891
     Price: $11.99 USD
 - [Lavender Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/lavender-bubble-free-stickers): Botanical Lavender Witchy Herb vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:19Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -823,7 +823,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83998063367.jpg?v=1788350901
     Price: $3.99 USD
 - [Lavender Botanical Apothecary Mug | Thorn & Thimble](https://thornthimble.shop/products/lavender-mug-with-color-inside): Lavender Apothecary Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:05Z
+  Updated: 2026-12-06T23:03:19Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -837,7 +837,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a9198802dcec.jpg?v=1788350958
     Price: $11.99 USD
 - [Rosemary Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/rosemary-bubble-free-stickers): Botanical Rosemary Witchy Herb vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:05Z
+  Updated: 2026-12-06T23:03:18Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -855,7 +855,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a839aa6c71a5.jpg?v=1788350970
     Price: $3.99 USD
 - [Rosemary Botanical Apothecary Mug | Thorn & Thimble](https://thornthimble.shop/products/rosemary-mug-with-color-inside): Rosemary Apothecary Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:09Z
+  Updated: 2026-12-06T23:03:18Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -869,49 +869,49 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a9192b785c5e.jpg?v=1788351009
     Price: $11.99 USD
 - [Belladonna Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/belladonna-eco-tote-bag): Take dark botanical artwork to the library with a belladonna organic cotton tote, featuring purple flowers, berries and apothecary details.
-  Updated: 2026-11-12T15:29:23Z
+  Updated: 2026-12-06T23:03:17Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a83aab259d14.png?v=1787500076
   Price: $20.99 USD
 - [Rosemary Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/rosemary-eco-tote-bag): Bring herbal artwork to market day with a rosemary organic cotton tote, featuring evergreen sprigs in a vintage botanical style.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:03:17Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a83ab3faa788.png?v=1787499983
   Price: $20.99 USD
 - [Lavender Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/lavender-eco-tote-bag): Carry purple botanical color with a lavender organic cotton tote, featuring flowering sprigs in a vintage apothecary-style design.
-  Updated: 2026-11-12T15:29:40Z
+  Updated: 2026-12-06T23:03:16Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a83abac46001.png?v=1788351066
   Price: $20.99 USD
 - [Chamomile Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/chamomile-eco-tote-bag): Take a tea-garden theme along with a chamomile organic cotton tote, featuring delicate white-and-gold flowers in a vintage herbal style.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:03:16Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a83ac1f1732e.png?v=1788351081
   Price: $20.99 USD
 - [Mandrake Apothecary Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/mandrake-eco-tote-bag): Carry folklore-inspired artwork with a mandrake organic cotton tote, featuring the legendary forked root in a vintage apothecary style.
-  Updated: 2026-11-12T15:29:24Z
+  Updated: 2026-12-06T23:03:15Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a83ac8fc7e24.png?v=1787499682
   Price: $20.99 USD
 - [Foxglove Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/foxglove-eco-tote-bag): Bring dark cottage-garden artwork to your errands with a foxglove organic cotton tote, featuring bell-shaped blooms and apothecary accents.
-  Updated: 2026-11-12T15:29:20Z
+  Updated: 2026-12-06T23:03:15Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a83ace1e00a7.png?v=1787499604
   Price: $20.99 USD
 - [Deer Skull Gothic Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/deer-skull-bubble-free-stickers): Botanical Deer Skull Gothic Boho vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:15Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -927,7 +927,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83b1c27cd36.jpg?v=1788351124
     Price: $3.99 USD
 - [Deer Skull Gothic Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/deer-skull-mug-with-color-inside): Deer Skull Gothic Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:14Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -941,14 +941,14 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a917daee61c4.jpg?v=1788351174
     Price: $11.99 USD
 - [Deer Skull Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/deer-skull-eco-tote-bag): Carry Gothic woodland artwork in a deer skull organic cotton tote, with dark florals, crystals and celestial accents.
-  Updated: 2026-11-12T15:29:17Z
+  Updated: 2026-12-06T23:03:14Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/IMG-0816.png?v=1788984577
   Price: $20.99 USD
 - [Jackalope Skull Gothic Botanical Sticker | Thorn & Thimble](https://thornthimble.shop/products/rabbit-skull-bubble-free-stickers): Botanical Jackalope Skull Gothic Boho vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:03Z
+  Updated: 2026-12-06T23:03:13Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -964,14 +964,14 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83b43916819.jpg?v=1788351202
     Price: $3.99 USD
 - [Jackalope Skull Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/rabbit-skull-eco-tote-bag): Take a folklore oddity along with a jackalope skull organic cotton tote, with a horned rabbit skull, dark florals and celestial details.
-  Updated: 2026-11-12T15:29:27Z
+  Updated: 2026-12-06T23:03:13Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/IMG-0817.png?v=1788984576
   Price: $20.99 USD
 - [Jackalope Skull Gothic Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/deer-skull-mug-with-color-inside-1): Jackalope Skull Gothic Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:12Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -985,7 +985,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a9176c162d38.jpg?v=1788351262
     Price: $11.99 USD
 - [Ram Skull Gothic Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/ram-skull-bubble-free-stickers): Botanical Ram Skull Gothic Boho vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:03:12Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1001,7 +1001,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83b7f0cf74f.jpg?v=1788351274
     Price: $3.99 USD
 - [Raven Skull Gothic Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/raven-skull-bubble-free-stickers): Botanical Raven Skull Gothic Boho vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:11Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1017,7 +1017,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83b87d47c60.jpg?v=1788388799
     Price: $3.99 USD
 - [Mouse Skull Gothic Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mouse-skull-bubble-free-stickers): Botanical Mouse Skull Cute Gothic vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:09Z
+  Updated: 2026-12-06T23:03:11Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1033,7 +1033,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83b8f0cc347.jpg?v=1788351297
     Price: $3.99 USD
 - [Horse Skull Gothic Botanical Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/horse-skull-bubble-free-stickers): Botanical Horse Skull Gothic Boho vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:04Z
+  Updated: 2026-12-06T23:03:10Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1049,14 +1049,14 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a83b9bda444f.jpg?v=1788351309
     Price: $3.99 USD
 - [Horse Skull Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/horse-skull-eco-tote-bag): Add a macabre equestrian accent to your errands with a horse skull organic cotton tote, framed by dark florals and celestial details.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:03:10Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/IMG-0819.png?v=1788984576
   Price: $20.99 USD
 - [Horse Skull Gothic Botanical Mug | Thorn & Thimble](https://thornthimble.shop/products/horse-skull-mug-with-color-inside): Horse Skull Gothic Botanical ceramic mug for coffee and tea. Choose 11 oz or 15 oz. Colored rim, interior and handle.
-  Updated: 2026-11-12T15:29:03Z
+  Updated: 2026-12-06T23:03:09Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -1070,77 +1070,77 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-black-15-oz-right-6a916e646dbc9.jpg?v=1788351370
     Price: $11.99 USD
 - [Ram Skull Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/ram-skull-eco-tote-bag): Carry dramatic horned-skull artwork with a ram skull organic cotton tote, with dark florals, crystals and celestial details.
-  Updated: 2026-11-12T15:29:30Z
+  Updated: 2026-12-06T23:03:09Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/IMG-0813.png?v=1788984576
   Price: $20.99 USD
 - [Raven Skull Botanical Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/eco-tote-bag-1): Take cabinet-of-curiosities artwork along in a raven skull organic cotton tote, with dark florals, crystals and celestial accents.
-  Updated: 2026-11-12T15:29:31Z
+  Updated: 2026-12-06T23:03:08Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/IMG-0818.png?v=1788984576
   Price: $20.99 USD
 - [Death's-Head Hawkmoth Gothic Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/death-head-moth-garden-flag): Death’s-Head Hawkmoth Gothic Botanical garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:27Z
+  Updated: 2026-12-06T23:03:08Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8320CBF8-CBBC-4D01-A317-5999E4D217A9.png?v=1787871979
   Price: $11.99 USD
 - [Foxglove Botanical Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/foxglove-garden-flag): Foxglove Apothecary Botanical garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:03:07Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/49C6DADE-B51B-4AE4-9828-58DB287D0E6C.png?v=1787871272
   Price: $11.99 USD
 - [Monarch Butterfly Botanical Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/monarch-butterfly-garden-flag): Monarch Butterfly Botanical garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:28Z
+  Updated: 2026-12-06T23:03:07Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/20AAE74B-0C8C-4051-830B-89CF94F5E71B.png?v=1787871072
   Price: $11.99 USD
 - [Mouse Skull Gothic Botanical Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/mouse-skull-garden-flag): Mouse Skull Gothic Botanical garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:23Z
+  Updated: 2026-12-06T23:03:06Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/EEE8B1AE-975C-4830-B5C7-86615156287B.png?v=1787869112
   Price: $11.99 USD
 - [Deer Skull Gothic Botanical Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/ram-skull-garden-flag): Deer Skull Gothic Botanical garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:20Z
+  Updated: 2026-12-06T23:03:06Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F3BAD7D0-7DF8-45E2-8450-0FAC9C856DBF.png?v=1787868891
   Price: $11.99 USD
 - [Ink Cap Mushroom Cottagecore Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/ink-cap-garden-flag): Ink Cap Mushroom Cottagecore garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:33Z
+  Updated: 2026-12-06T23:03:05Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1B94CD21-04B9-4F64-9431-7BCAF85F7666.png?v=1787868483
   Price: $11.99 USD
 - [Fly Agaric Mushroom Cottagecore Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/fly-agaric-garden-flag): Fly Agaric Mushroom Cottagecore garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:22Z
+  Updated: 2026-12-06T23:03:05Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/330A1C38-6360-4F3C-8838-49E3195A913F.png?v=1787870699
   Price: $11.99 USD
 - [Lavender Botanical Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/lavender-garden-flag): Lavender Apothecary Botanical garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:03:05Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/631A557E-4EAD-4F3F-866E-463ED8A33323.png?v=1787870007
   Price: $11.99 USD
 - [Frog Witch Candle Magic Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-candle-bubble-free-stickers): Frog Witch Candle Magic Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:03Z
+  Updated: 2026-12-06T23:03:04Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1158,7 +1158,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84a7579bd8e.jpg?v=1788351528
     Price: $3.99 USD
 - [Frog Witch Crafter Cottagecore Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-craft-bubble-free-stickers): Frog Witch Crafter Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:03:04Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1176,7 +1176,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84a80d5ec94.jpg?v=1788351555
     Price: $3.99 USD
 - [Frog Witch Tea Party Cottagecore Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-tea-bubble-free-stickers): Frog Witch Tea Party Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:09Z
+  Updated: 2026-12-06T23:03:03Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1194,7 +1194,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84a8b8769ac.jpg?v=1788351580
     Price: $3.99 USD
 - [Frog Witch with Staff Cottagecore Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-staff-bubble-free-stickers): Frog Witch with Staff Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:10Z
+  Updated: 2026-12-06T23:03:03Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1212,7 +1212,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84a989d6886.jpg?v=1788351606
     Price: $3.99 USD
 - [Pink Frog Witch Cottagecore Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-pink-bubble-free-stickers): Pink Frog Witch Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:03:02Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1230,7 +1230,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84aa4843c5b.jpg?v=1788351630
     Price: $3.99 USD
 - [Frog Witch Herbalist Cottagecore Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-herbs-bubble-free-stickers): Frog Witch Herbalist Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:03Z
+  Updated: 2026-12-06T23:03:01Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1248,7 +1248,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84aae27a533.jpg?v=1788351655
     Price: $3.99 USD
 - [Frog Witch Bubble Bath Cottagecore Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-bath-bubble-free-stickers): Frog Witch Bubble Bath Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:01Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1266,7 +1266,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84ab904da12.jpg?v=1788351679
     Price: $3.99 USD
 - [Frog Witch with Mushroom Goblincore Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-mushroom-bubble-free-stickers): Frog Witch with Mushroom Cute Goblincore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:03:00Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1284,7 +1284,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a862fe76ec40.jpg?v=1788351703
     Price: $3.99 USD
 - [Frog Witch with Cauldron Cottagecore Sticker | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-cauldron-bubble-free-stickers): Frog Witch with Cauldron Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:03:00Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1302,70 +1302,70 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a84ad252a607.jpg?v=1788351727
     Price: $3.99 USD
 - [Frog Witch Tea Party Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-tea-eco-tote-bag): Carry a woodland tea party in illustrated form with a frog witch organic cotton tote, surrounded by mushrooms and botanical details.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:02:59Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/0DDB856F-0DCA-4D3B-A85A-739237164280.png?v=1787942212
   Price: $20.99 USD
 - [Frog Witch Staff Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-staff-eco-tote-bag): Add a tiny woodland spellcaster to your errands with a frog witch organic cotton tote, featuring a magical staff and botanical details.
-  Updated: 2026-11-12T15:29:24Z
+  Updated: 2026-12-06T23:02:59Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/EBFE333A-BD3B-485D-865A-EA9FFFFCDFC2.png?v=1787938928
   Price: $20.99 USD
 - [Pink Frog Witch Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-pink-eco-tote-bag): Bring playful color to market day with a pink frog witch organic cotton tote, with mushrooms, botanicals and enchanted details.
-  Updated: 2026-11-12T15:29:23Z
+  Updated: 2026-12-06T23:02:58Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7F8685B7-BDF4-44CC-AB90-5362EA43144F.png?v=1787926978
   Price: $20.99 USD
 - [Frog Witch Herbalist Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-herbs-eco-tote-bag): Carry a tiny herbalist along in a frog witch organic cotton tote, featuring herbs, mushrooms and magical woodland details.
-  Updated: 2026-11-12T15:29:17Z
+  Updated: 2026-12-06T23:02:58Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/BF283035-3DC6-46F2-9C3D-520235E42DC8.png?v=1787925609
   Price: $20.99 USD
 - [Mushroom Frog Witch Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-mushroom-eco-tote-bag): Take woodland mischief along with a mushroom frog witch organic cotton tote, featuring fungi, botanicals and enchanted forest details.
-  Updated: 2026-11-12T15:29:28Z
+  Updated: 2026-12-06T23:02:57Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/5BD98217-B68C-42F8-A785-E4815CB31C45.png?v=1787918373
   Price: $20.99 USD
 - [Frog Witch Cauldron Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-cauldron-eco-tote-bag): Carry a bubbling woodland scene with a frog witch organic cotton tote, featuring a cauldron among mushrooms and botanicals.
-  Updated: 2026-11-12T15:29:37Z
+  Updated: 2026-12-06T23:02:57Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/0AA7B5DD-430D-437F-B4EB-B8FC42E4B5DE.png?v=1787916516
   Price: $20.99 USD
 - [Frog Witch with Candle Cottagecore Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-candle-garden-flag): Frog Witch with Candle Cottagecore garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:27Z
+  Updated: 2026-12-06T23:02:56Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A04E9CFF-44D3-488A-BD1E-B630197D0CD6.png?v=1787872648
   Price: $11.99 USD
 - [Frog Witch with Staff Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/frog-witch-staff-garden-flag): Frog Witch with Staff Cottagecore garden flag: 12 x 17 inches in 100% polyester with a pole hem. Flagpole not included.
-  Updated: 2026-11-12T15:29:22Z
+  Updated: 2026-12-06T23:02:56Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/52D86269-3A6D-4B2A-8436-4E740C324257.png?v=1787872392
   Price: $11.99 USD
 - [Chicken Witches Sticker Sheet | Thorn & Thimble](https://thornthimble.shop/products/chicken-witches-sticker-sheet): Cottagecore chicken witches in a glossy sticker sheet for journals, planners and laptops. A whimsical flock for smooth indoor surfaces.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:02:55Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/687F1FAC-ADED-4F8B-8CCF-020027EB0D96.png?v=1788123299
   Price: $6.99 USD
 - [Chicken Witch Baker Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-baker-bubble-free-stickers): Chicken Witch Baker vinyl sticker featuring a feathered kitchen witch baking enchanted treats. Three sizes for laptops, notebooks and cottagecore stationery.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:02:55Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1383,7 +1383,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a85c88185c24.jpg?v=1788351940
     Price: $3.99 USD
 - [Stargazing Chicken Witch Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-astronomy-bubble-free-stickers): Stargazing Chicken Witch vinyl sticker featuring a feathered stargazer studying the moon and stars. Three sizes for laptops, notebooks and journals.
-  Updated: 2026-11-12T15:29:05Z
+  Updated: 2026-12-06T23:02:54Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1401,7 +1401,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a85d78bd7026.jpg?v=1788351965
     Price: $3.99 USD
 - [Chicken Witch Tea Party Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-tea-bubble-free-stickers): Chicken Witch Tea Party vinyl sticker featuring a feathered witch enjoying a magical cup of tea. Three sizes for laptops, notebooks and cottagecore stationery.
-  Updated: 2026-11-12T15:29:10Z
+  Updated: 2026-12-06T23:02:54Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1419,7 +1419,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a85d84eaec96.jpg?v=1788351988
     Price: $3.99 USD
 - [Chicken Witch with Broom Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-broom-bubble-free-stickers): Chicken Witch with Broom vinyl sticker featuring a feathered spellcaster with her trusty broom. Three sizes for laptops, notebooks and cottagecore stationery.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:02:53Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1437,7 +1437,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a85d931432ce.jpg?v=1788388814
     Price: $3.99 USD
 - [Chicken Witch Magic Mirror Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-mirror-bubble-free-stickers): Chicken Witch Magic Mirror vinyl sticker featuring a feathered witch consulting her enchanted mirror. Three sizes for laptops, notebooks and journals.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:02:53Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1455,7 +1455,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a85fe50a929c.jpg?v=1788352037
     Price: $3.99 USD
 - [Bookish Chicken Witch Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-book-bubble-free-stickers): Bookish Chicken Witch vinyl sticker featuring a scholarly chicken witch absorbed in a book. Three sizes for laptops, notebooks and cottagecore stationery.
-  Updated: 2026-11-12T15:29:12Z
+  Updated: 2026-12-06T23:02:52Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1473,49 +1473,49 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a85fef1bbb2c.jpg?v=1788352062
     Price: $3.99 USD
 - [Rosy Maple Moth Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/maple-rosy-moth-eco-tote-bag): Add pink-and-yellow moth artwork to your daily carry with a rosy maple moth organic cotton tote and botanical details.
-  Updated: 2026-11-12T15:29:22Z
+  Updated: 2026-12-06T23:02:52Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a8841e95f483.png?v=1788352081
   Price: $20.99 USD
 - [Luna Moth Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/luna-moth-eco-tote-bag): Carry a night-garden design with a luna moth organic cotton tote, featuring the green moth with botanical and celestial details.
-  Updated: 2026-11-12T15:29:27Z
+  Updated: 2026-12-06T23:02:51Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a8842decec4b.png?v=1788352095
   Price: $20.99 USD
 - [Deaths Head Hawkmoth Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/death-head-hawk-moth-eco-tote-bag): Take Gothic natural-history artwork along with a death's-head hawkmoth organic cotton tote, featuring its skull-like marking and botanicals.
-  Updated: 2026-11-12T15:29:28Z
+  Updated: 2026-12-06T23:02:51Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a88434ad039a.png?v=1788352109
   Price: $20.99 USD
 - [Atlas Moth Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/atlas-moth-eco-tote-bag): Bring patterned-wing artwork to your errands with an atlas moth organic cotton tote, surrounded by botanical and celestial details.
-  Updated: 2026-11-12T15:29:21Z
+  Updated: 2026-12-06T23:02:50Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a88445d2b65f.png?v=1788352124
   Price: $20.99 USD
 - [Blue Morpho Butterfly Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/blue-morpho-butterfly-eco-tote-bag): Carry vivid blue butterfly artwork with a blue morpho organic cotton tote, with botanical and celestial details.
-  Updated: 2026-11-12T15:29:27Z
+  Updated: 2026-12-06T23:02:50Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a8844c246ae9.png?v=1788352139
   Price: $20.99 USD
 - [Monarch Butterfly Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/monarch-butterfly-eco-tote-bag): Bring orange-and-black butterfly artwork to everyday outings with a monarch organic cotton tote, with botanical and celestial accents.
-  Updated: 2026-11-12T15:29:20Z
+  Updated: 2026-12-06T23:02:49Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-black-front-6a88452159497.png?v=1788352153
   Price: $20.99 USD
 - [Gardening Chicken Witch Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-watering-can-bubble-free-stickers): Gardening Chicken Witch vinyl sticker featuring a magical hen tending plants with a watering can. Three sizes for laptops, notebooks and cottagecore stationery.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:02:49Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1531,7 +1531,7 @@
     Availability: Available
     Price: $3.99 USD
 - [Chicken Witch with Wand Sticker | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-wand-bubble-free-stickers): Chicken Witch with Wand vinyl sticker featuring a feathered spellcaster wielding her magical wand. Three sizes for laptops, notebooks and journals.
-  Updated: 2026-11-12T15:29:10Z
+  Updated: 2026-12-06T23:02:48Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1549,63 +1549,63 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a885f056decd.jpg?v=1788352197
     Price: $3.99 USD
 - [Chicken Witch Wand Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-wand-garden-flag): Chicken Witch Wand garden flag featuring a spellcasting hen among herbs, flowers and celestial details. 12 × 17-inch polyester flag; pole sold separately.
-  Updated: 2026-11-12T15:29:29Z
+  Updated: 2026-12-06T23:02:47Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DAEBB569-2624-4C19-BF91-A0C1DC0C1C53.png?v=1787870272
   Price: $11.99 USD
 - [Chicken Witch Watering Can Garden Flag | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-can-garden-flag): Chicken Witch Watering Can garden flag featuring a magical hen tending her enchanted garden. 12 × 17-inch polyester flag; pole sold separately.
-  Updated: 2026-11-12T15:29:24Z
+  Updated: 2026-12-06T23:02:47Z
   Vendor: Thorn & Thimble
   Product Type: Garden Flags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1FA5178E-D9AF-4B3F-BC23-896A54963714.png?v=1787871429
   Price: $11.99 USD
 - [Chicken Witch Baker Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-baker-eco-tote-bag): Add a kitchen-witch theme to market trips with a chicken witch baker organic cotton tote, featuring cozy baking and magical details.
-  Updated: 2026-11-12T15:29:20Z
+  Updated: 2026-12-06T23:02:47Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/289A993B-BC1A-4893-A209-21E6069AD97D.png?v=1788251744
   Price: $20.99 USD
 - [Stargazing Chicken Witch Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-astronomy-eco-tote-bag): Carry a curious stargazer along with a chicken witch organic cotton tote, featuring a hen, stars and botanical details.
-  Updated: 2026-11-12T15:29:25Z
+  Updated: 2026-12-06T23:02:46Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/eco-tote-bag-oyster-front-6a8865ef669df.png?v=1788352260
   Price: $20.99 USD
 - [Chicken Witch Broom Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-broom-eco-tote-bag): Bring farmyard witchcraft to your errands with a chicken witch organic cotton tote, featuring a broom, herbs, flowers and stars.
-  Updated: 2026-11-12T15:29:26Z
+  Updated: 2026-12-06T23:02:46Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/EF5A89F4-D6BA-4A7E-ADD0-BA006A1CA6BD.png?v=1788266495
   Price: $20.99 USD
 - [Chicken Witch Book Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-book-eco-tote-bag): Take a bookish hen to the library with a chicken witch organic cotton tote, surrounded by botanicals, stars and cozy magical details.
-  Updated: 2026-11-12T15:29:38Z
+  Updated: 2026-12-06T23:02:45Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/97375E65-B4D7-439D-9DF9-EEB824C834F9.png?v=1787629178
   Price: $20.99 USD
 - [Chicken Witch Gardening Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-watering-can-eco-tote-bag): Carry garden-day charm with a chicken witch organic cotton tote, featuring a watering can, herbs, flowers and stars.
-  Updated: 2026-11-12T15:29:16Z
+  Updated: 2026-12-06T23:02:45Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/66CB668E-ADD8-45B5-BF54-CB29CFE8853B.png?v=1787613954
   Price: $20.99 USD
 - [Chicken Witch Writer Organic Cotton Tote | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-writing-eco-tote-bag): Bring a scholarly hen along with a chicken witch writer organic cotton tote, with books, botanicals, stars and magical details.
-  Updated: 2026-11-12T15:29:20Z
+  Updated: 2026-12-06T23:02:44Z
   Vendor: Thorn & Thimble
   Product Type: Eco Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/C0FEFC4C-808A-47D0-901E-6CB11B94F6AF.png?v=1787609498
   Price: $20.99 USD
 - [Chicken Witch Baker Mug | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-baker-mug-with-color-inside): Chicken Witch Baker ceramic mug featuring a kitchen-minded hen surrounded by baking and magical details. Choose 11 oz or 15 oz for coffee or tea.
-  Updated: 2026-11-12T15:29:03Z
+  Updated: 2026-12-06T23:02:44Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -1619,7 +1619,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-red-11-oz-right-6a9166b338a25.jpg?v=1788352354
     Price: $10.99 USD
 - [Stargazing Chicken Witch Mug | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-astronomy-mug-with-color-inside): Stargazing Chicken Witch ceramic mug featuring a celestial-minded hen studying the night sky. Choose 11 oz or 15 oz for a cozy cottagecore coffee or tea break.
-  Updated: 2026-11-12T15:29:07Z
+  Updated: 2026-12-06T23:02:43Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -1633,7 +1633,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-red-15-oz-right-6a90de8bce951.jpg?v=1788352419
     Price: $11.99 USD
 - [Chicken Witch with Broom Mug | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-broom-mug-with-color-inside): Chicken Witch with Broom ceramic mug featuring a magical hen with a broom and enchanted farmyard details. Choose 11 oz or 15 oz for coffee or tea.
-  Updated: 2026-11-12T15:29:09Z
+  Updated: 2026-12-06T23:02:42Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -1647,7 +1647,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-red-15-oz-right-6a90d08823602.jpg?v=1788352465
     Price: $11.99 USD
 - [Bookish Chicken Witch Mug | Thorn & Thimble](https://thornthimble.shop/products/mug-with-color-inside): Bookish Chicken Witch ceramic mug featuring a scholarly hen reading among books and botanicals. Choose 11 oz or 15 oz for coffee or tea.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:02:42Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -1661,7 +1661,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-red-15-oz-right-6a90b0eae129b.jpg?v=1788352513
     Price: $11.99 USD
 - [Gardening Chicken Witch Mug | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-watering-can-mug-with-color-inside): Gardening Chicken Witch ceramic mug featuring a magical hen tending plants with a watering can. Choose 11 oz or 15 oz for coffee or tea.
-  Updated: 2026-11-12T15:29:09Z
+  Updated: 2026-12-06T23:02:41Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -1675,7 +1675,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-red-15-oz-right-6a9069ce8c3ef.jpg?v=1788352571
     Price: $11.99 USD
 - [Chicken Witch with Wand Mug | Thorn & Thimble](https://thornthimble.shop/products/chicken-witch-wand-mug-with-color-inside): Chicken Witch with Wand ceramic mug featuring a spellcasting hen with a wand and whimsical garden details. Choose 11 oz or 15 oz for coffee or tea.
-  Updated: 2026-11-12T15:29:08Z
+  Updated: 2026-12-06T23:02:40Z
   Vendor: Thorn & Thimble
   Product Type: Mugs
   Availability: Available
@@ -1689,7 +1689,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/white-ceramic-mug-with-color-inside-red-15-oz-right-6a944e2f5d4ce.jpg?v=1788352629
     Price: $11.99 USD
 - [Mouse Witch Bubble Bath Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mouse-witch-bath-bubble-free-stickers): Mouse Witch Bubble Bath Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:06Z
+  Updated: 2026-12-06T23:02:40Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1707,7 +1707,7 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a88a0770b6f4.jpg?v=1788352642
     Price: $3.99 USD
 - [Mouse Witch Baker Vinyl Sticker | Thorn & Thimble](https://thornthimble.shop/products/mouse-witch-baker-bubble-free-stickers): Mouse Witch Baker Cute Cottagecore vinyl sticker for journals, notebooks and laptops. Choose 3″×3″, 4″×4″ or 5.5″×5.5″.
-  Updated: 2026-11-12T15:29:03Z
+  Updated: 2026-12-06T23:02:39Z
   Vendor: Thorn & Thimble
   Product Type: Stickers
   Availability: Available
@@ -1725,255 +1725,255 @@
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a88a1192c1de.jpg?v=1788352666
     Price: $3.99 USD
 - [Sakura Flower Agate Bracelet – Growth & New Beginnings](https://thornthimble.shop/products/the-woman-you-re-becoming-sakura-flower-agate-bracelet): Sakura flower agate bracelet with blossom-like stone patterns, chosen for everyday crystal jewelry and intentions of growth and new beginnings.
-  Updated: 2026-11-28T23:33:46Z
+  Updated: 2026-12-06T23:06:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/98233AD1-3C23-4113-8ACF-FFEB89CE9A67.png?v=1790986604
-  Price: $19.99 USD
+  Price: $20.99 USD
 - [Chalcedony Leaf Charm Bracelet – Calm & Communication](https://thornthimble.shop/products/the-elegant-calming-bracelet): Chalcedony bracelet with a leaf charm, pairing natural stone jewelry with symbols of renewal, calm, and thoughtful communication.
-  Updated: 2026-11-28T09:48:29Z
+  Updated: 2026-12-06T23:02:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8117D173-5C44-45A1-B6E6-9FCCC56FE885.png?v=1790970016
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Lapis Lazuli Bracelet – Focus & Self-Expression](https://thornthimble.shop/products/the-blue-focus-bracelet): Lapis lazuli bracelet for everyday crystal jewelry, journaling, and intentions of focus, truth, and self-expression.
-  Updated: 2026-11-28T03:57:10Z
+  Updated: 2026-12-06T23:02:34Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8522696D-0A08-4517-BA29-5141AFA81DD9.png?v=1791028119
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Hematite, Black Obsidian & Tiger’s Eye Protection Bracelet](https://thornthimble.shop/products/the-triple-protection-bracelet): Hematite, black obsidian, and tiger’s eye bracelet combining three stones traditionally associated with grounding, courage, and protection.
-  Updated: 2026-11-29T00:25:47Z
+  Updated: 2026-12-07T00:51:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3691F506-C21A-463F-9E2F-F7D23F42E99B.png?v=1790986635
   - [Get 1](https://thornthimble.shop/products/the-triple-protection-bracelet?variant=46416832495713)
     Availability: Available
-    Price: $10.99 USD
+    Price: $8.99 USD
   - [Get 3 for $39](https://thornthimble.shop/products/the-triple-protection-bracelet?variant=46416832528481)
     Availability: Available
-    Price: $26.99 USD
+    Price: $27.99 USD
 - [7 Chakra Lotus Bracelet & Natural Crystal Stone Set](https://thornthimble.shop/products/7-chakra-bracelet-and-stones-set): Seven-chakra crystal set with a multicolored stone bracelet, lotus charm, and coordinating loose stones for meditation layouts and altar displays.
-  Updated: 2026-11-28T17:58:26Z
+  Updated: 2026-12-06T23:02:31Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7-chakra-bracelet-and-stones-set-7396970.jpg?v=1788352993
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Rose Quartz 3-Piece Crystal Set | Thorn & Thimble](https://thornthimble.shop/products/the-rose-quartz-healing-crystal-set): Three-piece rose quartz crystal set with a polished stone, Tree of Life charm bracelet and dowsing pendulum for coordinated wear, reflection and altar display.
-  Updated: 2026-11-29T00:02:57Z
+  Updated: 2026-12-07T00:23:36Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E0A46A7F-BC28-4448-8BBC-5130F149647E.png?v=1790970034
-  Price: $19.99 USD
+  Price: $20.99 USD
 - [Seven-Chakra Crystal Hanging Tassel | Thorn & Thimble](https://thornthimble.shop/products/the-7-chakra-healing-tassel): Seven large stones are secured in dark woven netting above a colorful cascade of polished crystal chips in this decorative chakra tassel.
-  Updated: 2026-11-26T00:09:46Z
+  Updated: 2026-12-06T23:29:05Z
   Vendor: Conscious Items
   Product Type: Decorative Tassels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F8C5E3A4-7864-4508-B2EB-B949683E96A3.png?v=1790986874
-  Price: $16.99 USD
-- [Rose Quartz Crystal Apples, Set of 2 | Thorn & Thimble](https://thornthimble.shop/products/rose-quartz-love-apples): This set includes two polished rose quartz apples finished with decorative silver-tone stems and sparkling leaves.
-  Updated: 2026-11-26T13:12:20Z
-  Vendor: Conscious Items
-  Product Type: Crystal Decor
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/165DC59E-B68B-4A92-8F9B-556FFA56AFE5.png?v=1791028139
-  Price: $15.99 USD
+  Price: $27.99 USD
 - [White Agate Butterfly Bracelet – Balance & Spiritual Growth](https://thornthimble.shop/products/the-spiritual-growth-bracelet): White agate bead bracelet with a butterfly charm, combining soft neutral color with symbols of transformation, balance, and personal growth.
-  Updated: 2026-11-28T08:49:26Z
+  Updated: 2026-12-06T23:02:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/38B2182F-F9EF-47F9-9F01-A72C9562DE8B.png?v=1790986883
-  Price: $29.45 USD
+  Price: $20.99 USD
 - [Rainbow Fluorite Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/the-cleansing-stone): Layered shades of purple, blue, teal, and green give this polished rainbow fluorite point its extraordinary color.
-  Updated: 2026-11-28T01:08:26Z
+  Updated: 2026-12-07T00:37:45Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/19C48D9A-F762-452B-93D6-DDCB262E676D.png?v=1790966021
-  Price: $11.99 USD
+  Price: $15.99 USD
 - [Tiger’s Eye Bracelet – Courage & Clear Decisions](https://thornthimble.shop/products/the-bracelet-of-resolve): Dyed multicolor tiger’s eye bead bracelet with shifting reflective bands, for crystal jewelry and intentions of courage and clear decisions.
-  Updated: 2026-11-28T18:58:23Z
+  Updated: 2026-12-07T00:30:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/9B732128-2EED-4C64-8CD0-7DE4C43EAF21.png?v=1790986897
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Seven-Chakra Crystal Tree with Agate Base | Thorn & Thimble](https://thornthimble.shop/products/limitless-possibilities-feng-shui-chakra-tree): Colorful gemstone leaves extend from flexible copper branches in this seven-chakra crystal tree, which stands on a natural agate base.
-  Updated: 2026-11-28T19:31:06Z
+  Updated: 2026-12-07T00:43:16Z
   Vendor: Conscious Items
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D2233EBE-4F59-4419-8357-FA54E0EB6BDA.png?v=1790986912
-  Price: $39.99 USD
-- [Malachite, Rose Pyroxene, Clear Quartz, Amber & Pearl Bracelet](https://thornthimble.shop/products/the-law-of-attraction-bracelet): Malachite, rose pyroxene, clear quartz, amber, and pearl bracelet in green, pink, golden, translucent, and pearly tones.
-  Updated: 2026-11-28T07:34:06Z
-  Vendor: Conscious Items
-  Product Type: Bracelets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-law-of-attraction-bracelet-9237872.jpg?v=1788353400
-  Price: $26.99 USD
+  Price: $41.99 USD
 - [Eight-Stone Natural Energy Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-natural-energy-lamp): A USB-powered lamp with eight loose crystals, including amethyst, rose quartz and black tourmaline, for a colorful altar or desk display.
-  Updated: 2026-11-28T18:08:46Z
+  Updated: 2026-12-07T00:01:26Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/22555293-EF2F-4BB3-8341-D98750488A1D.png?v=1790970044
-  Price: $26.99 USD
+  Price: $34.99 USD
 - [Amethyst, Aquamarine & Rose Quartz Pixiu Prosperity Bracelet](https://thornthimble.shop/products/the-prosperity-bracelet): Amethyst, aquamarine, and rose quartz bracelet with a temperature-responsive alloy Pixiu charm that shifts color as its temperature changes.
-  Updated: 2026-11-29T00:03:06Z
+  Updated: 2026-12-06T23:02:03Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/89CD2587-8DF6-4366-9E5A-EB812747123E.png?v=1791028166
-  Price: $12.99 USD
+  Price: $20.99 USD
+- [Citrine & Clear Quartz Crystal Tree Lamp | Thorn & Thimble](https://thornthimble.shop/products/golden-lamp-of-wealth-citrine-tree): A citrine crystal tree lamp with clear quartz at the base and a wooden stand with a Flower of Life-inspired emblem for warm ambient decor.
+  Updated: 2026-12-06T23:02:00Z
+  Vendor: Conscious Items
+  Product Type: Crystal Lamps
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/golden-lamp-of-wealth-citrine-tree-2647821.jpg?v=1788353555
+  Price: $34.99 USD
 - [Uruguayan Amethyst Heart Cluster | Thorn & Thimble](https://thornthimble.shop/products/uruguayan-amethyst-love-heart-cluster-aaa-premium-quality): The polished outline frames the raw crystal formation within, allowing both sides of the stone’s personality to shine.
-  Updated: 2026-11-27T16:06:26Z
+  Updated: 2026-12-07T00:49:56Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6D9A02B7-E6B2-4C27-857E-6228663C0A92.png?v=1790970056
-  Price: $12.99 USD
+  Price: $6.99 USD
 - [Blue Tiger’s Eye & Black Tourmaline Protection Bracelet](https://thornthimble.shop/products/stress-less-aura-protection-bracelet): Dyed blue tiger’s eye and natural black tourmaline bracelet with reflective blue flashes and contrasting dark stone texture.
-  Updated: 2026-11-28T18:58:32Z
+  Updated: 2026-12-06T23:01:55Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A9499EB0-7180-4723-8F93-E8CCB0F5ED5F.png?v=1790966043
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Citrine Halo Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/infinite-abundance-citrine-lamp-of-manifestation): A circular citrine halo lamp with raw crystal clusters and adjustable brightness, for golden accent lighting in an office or altar space.
-  Updated: 2026-11-28T00:45:37Z
+  Updated: 2026-12-06T23:01:53Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/infinite-abundance-citrine-lamp-of-manifestation-7659473.jpg?v=1788353803
-  Price: $39.99 USD
+  Price: $55.99 USD
 - [Amethyst & Citrine Decorative Crystal Tree | Thorn & Thimble](https://thornthimble.shop/products/supreme-abundance-tree-of-everlasting-fortune): Purple amethyst and golden citrine stones form the colorful branches of this decorative crystal tree.
-  Updated: 2026-11-28T18:29:46Z
+  Updated: 2026-12-07T00:43:25Z
   Vendor: Conscious Items
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E741DCE6-0059-4BCE-919D-488F0ACCD058.png?v=1790986939
-  Price: $39.99 USD
+  Price: $48.99 USD
 - [Eight-Stone Divine Feminine Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/wealth-goddess-the-divine-feminine-lamp): An eight-stone crystal lamp with turquoise, citrine, amethyst and other colorful stones for a divine feminine altar or decorative display.
-  Updated: 2026-11-27T16:06:29Z
+  Updated: 2026-12-06T23:01:51Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/wealth-goddess-the-divine-feminine-lamp-9265485.jpg?v=1788353868
-  Price: $32.99 USD
+  Price: $34.99 USD
 - [Eight-Stone Selenite Prosperity Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/money-magnet-lamp): A selenite lamp surrounded by pyrite, citrine and five more stones for a colorful prosperity-themed altar display or crystal grid.
-  Updated: 2026-11-28T07:50:06Z
+  Updated: 2026-12-06T23:01:50Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6079AAE6-F948-4781-B111-AA82C03F18F0.png?v=1790986943
-  Price: $26.99 USD
+  Price: $34.99 USD
 - [Black Onyx, Pink Opal & Amethyst Eye of Horus Bracelet](https://thornthimble.shop/products/i-am-strong-illuminating-bracelet-of-feminine-power): Adjustable black onyx, pink opal, and amethyst bracelet with an Eye of Horus charm decorated with stars and crescent moons.
-  Updated: 2026-11-26T00:24:56Z
+  Updated: 2026-12-06T23:01:46Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E52849D1-7CA0-4948-BDE5-35DD32B0E621.png?v=1790987863
-  Price: $19.99 USD
+  Price: $27.99 USD
 - [Amethyst Halo Crystal Protection Lamp | Thorn & Thimble](https://thornthimble.shop/products/i-am-at-peace-spiritual-protection-amethyst-lamp): An amethyst-point halo lamp with 30 adjustable light modes. Select one lamp or the two-lamp option for your decorative lighting setup.
-  Updated: 2026-11-29T00:47:56Z
+  Updated: 2026-12-07T00:49:35Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/i-am-at-peace-spiritual-protection-amethyst-lamp-6862602.webp?v=1790872564
   - [Get 1 - Save 50%](https://thornthimble.shop/products/i-am-at-peace-spiritual-protection-amethyst-lamp?variant=46416861528161)
     Availability: Available
-    Price: $32.99 USD
+    Price: $41.99 USD
   - [Get 2 - Save 55%](https://thornthimble.shop/products/i-am-at-peace-spiritual-protection-amethyst-lamp?variant=46416861560929)
     Availability: Available
-    Price: $58.99 USD
+    Price: $62.99 USD
+- [Citrine, Moonstone & Labradorite Hamsa 2-Piece Bracelet Set](https://thornthimble.shop/products/golden-hand-of-fortune-bracelets-of-wealth): Two-piece citrine, moonstone, and labradorite bracelet set with a gold-plated Hamsa charm and an adjustable labradorite bracelet.
+  Updated: 2026-12-06T23:01:44Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D2103721-CAB9-4541-87F0-77321872CD76.png?v=1790987885
+  Price: $34.99 USD
 - [Malachite & Black Onyx Hamsa Bracelet Set – Strength & Protection](https://thornthimble.shop/products/fortress-of-heart-mind-bracelet-set-for-mental-healing): Malachite and black onyx bracelet set with a Hamsa charm, pairing banded green stone and polished black beads.
-  Updated: 2026-11-28T02:54:27Z
+  Updated: 2026-12-06T23:01:43Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/0AF072B1-9681-47D7-9C4E-10A423DB4739.png?v=1790987892
-  Price: $32.99 USD
+  Price: $41.99 USD
 - [Malachite & Clear Quartz Crystal Tree Lamp | Thorn & Thimble](https://thornthimble.shop/products/malachite-anxiety-tree-lamp): A green malachite crystal tree lamp with clear quartz at its base, for nature-inspired ambient lighting on a desk or meditation shelf.
-  Updated: 2026-11-28T16:40:15Z
+  Updated: 2026-12-07T00:43:27Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/malachite-anxiety-tree-lamp-2876938.png?v=1790970074
-  Price: $32.99 USD
+  Price: $34.99 USD
 - [Aquamarine & Clear Quartz Crystal Tree Lamp | Thorn & Thimble](https://thornthimble.shop/products/guardian-angel-lamp-of-protection-aquamarine-tree): An aquamarine crystal tree with clear quartz at the base and a wooden stand, for blue gemstone accent lighting in a bedroom or meditation nook.
-  Updated: 2026-11-29T00:37:21Z
+  Updated: 2026-12-06T23:53:15Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D6E0AB41-1027-45B8-874B-2FDB7B4B8FA5.png?v=1790970082
-  Price: $32.99 USD
+  Price: $34.99 USD
 - [Shungite, Rose Quartz & Moonstone Bracelet – Grounding & Intuition](https://thornthimble.shop/products/digital-detox-shungite-super-charged-bracelet): Shungite, rose quartz, and moonstone bracelet with gold-plated copper accents, combining black, blush, and pearly stone tones.
-  Updated: 2026-11-28T16:35:13Z
+  Updated: 2026-12-06T23:01:38Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A10CB00F-932E-432F-B7DE-ACAF55768D56.png?v=1791028172
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Shungite & Howlite 2-Piece Bracelet Set – Calm & Grounding](https://thornthimble.shop/products/negativity-banisher-bracelet-set): Two-piece shungite and howlite bracelet set with deep black stone and white beads marked by gray veining.
-  Updated: 2026-11-28T16:35:25Z
+  Updated: 2026-12-06T23:01:36Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/negativity-banisher-bracelet-set-2850291.jpg?v=1788354274
-  Price: $19.99 USD
-- [Tiger's Eye Heart Crystal Hanging Tassel | Thorn & Thimble](https://thornthimble.shop/products/the-protection-tassel): Tiger’s Eye Heart Crystal Hanging Tassel – Protection for gemstone collections and personal display.
-  Updated: 2026-11-28T12:40:32Z
-  Vendor: Conscious Items
-  Product Type: Decorative Tassels
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1ADD75BC-1DF9-4A3E-8E02-E6577233E8B9.png?v=1790970091
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Clear Quartz Crystal Cleansing Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-healing-lamp): A clear quartz crystal lamp for ambient lighting on a nightstand, desk or altar. Natural inclusions and crystal formations vary between pieces.
-  Updated: 2026-11-29T00:35:57Z
+  Updated: 2026-12-07T00:49:16Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-healing-lamp-3460079.jpg?v=1788354333
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Tiger’s Eye & Black Onyx Bracelet – Focus & Success](https://thornthimble.shop/products/the-professional-success-bracelet): Golden tiger’s eye and black onyx bracelet with reflective banding and polished contrast, for everyday wear or crystal jewelry stacks.
-  Updated: 2026-11-29T00:28:47Z
+  Updated: 2026-12-07T00:23:57Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7F82501F-59DC-4347-9D56-9A2AC093F87D.png?v=1790970098
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Rainbow Hematite, Tourmaline & Amethyst 4-Piece Bracelet Set](https://thornthimble.shop/products/veil-of-protection-the-absolute-bracelet-set): Four-piece bracelet set with rainbow hematite, metallic hematite, black tourmaline, and amethyst for colorful crystal stacks.
-  Updated: 2026-11-28T00:29:51Z
+  Updated: 2026-12-07T00:23:27Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D5A2E08D-2789-49FF-A65A-6A16B7C849BF.png?v=1790970546
-  Price: $26.99 USD
+  Price: $34.99 USD
 - [Tiger’s Eye & Black Agate Bracelet – Stability & Protection](https://thornthimble.shop/products/the-tiger-s-eye-stability-bracelet): Dyed blue tiger’s eye and black agate bracelet with cool reflective detail and dark polished contrast.
-  Updated: 2026-11-28T12:34:15Z
+  Updated: 2026-12-06T23:01:29Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/04882F97-ED36-4493-8861-AFE634D4B7EB.png?v=1790970553
-  Price: $11.99 USD
+  Price: $15.99 USD
+- [Blue Apatite Bracelet – Focus & Manifestation](https://thornthimble.shop/products/the-brighter-future-bracelet): Blue apatite bead bracelet in varied teal, turquoise, and blue-green tones, for crystal jewelry and focused intention setting.
+  Updated: 2026-12-06T23:01:27Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/EAB46019-8C28-4187-AD96-3B4F55D91640.png?v=1790987915
+  Price: $20.99 USD
 - [Lapis Lazuli, Onyx & Hematite Protection Bracelet](https://thornthimble.shop/products/the-energy-shield-bracelet): Lapis lazuli, black onyx, and hematite bracelet with blue, black, and silver-gray beads for everyday wear and personal ritual.
-  Updated: 2026-11-28T00:48:52Z
+  Updated: 2026-12-06T23:48:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3734E1A1-7948-4699-8DA0-5B1CC84BB105.png?v=1790980623
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Obsidian or Clear Quartz Crystal Pyramid | Thorn & Thimble](https://thornthimble.shop/products/the-pyramids-of-power): Obsidian or Clear Quartz Crystal Pyramid for gemstone collections and personal display.
-  Updated: 2026-11-28T04:58:49Z
+  Updated: 2026-12-06T23:01:24Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
@@ -1981,494 +1981,508 @@
   - [Protection Pyramid](https://thornthimble.shop/products/the-pyramids-of-power?variant=46416887382113)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-pyramids-of-power-1783823.jpg?v=1788374149
-    Price: $19.99 USD
+    Price: $20.99 USD
   - [Healing Pyramid](https://thornthimble.shop/products/the-pyramids-of-power?variant=46416887414881)
     Availability: Not Available
-    Price: $19.99 USD
+    Price: $20.99 USD
 - [Eight-Stone Sacred Protection Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-sacred-protection-lamp): An eight-stone crystal lamp with a selenite point and a golden mandala engraved in the base, for a symbolic protection-themed altar display.
-  Updated: 2026-11-28T07:50:06Z
+  Updated: 2026-12-07T00:07:15Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-sacred-protection-lamp-7137914.png?v=1790966074
-  Price: $26.99 USD
-- [Amethyst, Rose Quartz, Aquamarine & Fluorite 4-Piece Bracelet Set](https://thornthimble.shop/products/soothing-anxiety-free-bracelet-pack-of-4): Four-piece amethyst, rose quartz, aquamarine, and fluorite bracelet set to stack together, pair, or wear individually.
-  Updated: 2026-11-27T21:42:57Z
-  Vendor: Conscious Items
-  Product Type: Bracelet Sets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3DA64174-9010-412D-866F-D76989D68966.png?v=1790966084
-  Price: $26.99 USD
+  Price: $34.99 USD
 - [Selenite Crystal Cleansing Lamp | Thorn & Thimble](https://thornthimble.shop/products/selenite-cleansing-lamp): A selenite crystal lamp for luminous bedside, altar or meditation decor. Select one lamp or two lamps using the quantity options.
-  Updated: 2026-11-28T04:27:17Z
+  Updated: 2026-12-06T23:01:20Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/selenite-cleansing-lamp-8721882.jpg?v=1788374274
   - [Get 1 - Save 30%](https://thornthimble.shop/products/selenite-cleansing-lamp?variant=46416903897185)
     Availability: Available
-    Price: $26.99 USD
+    Price: $34.99 USD
   - [Get 2 - Save 51%](https://thornthimble.shop/products/selenite-cleansing-lamp?variant=46416903929953)
     Availability: Available
-    Price: $45.99 USD
+    Price: $48.99 USD
 - [Clear Quartz & Pink Tourmaline Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/find-my-peace-quartz-tourmaline-lamp-of-blooming-tranquility): Clear quartz and pink tourmaline crystal lamp with 30 adjustable light settings for a softly colored desk, bedroom or meditation display.
-  Updated: 2026-11-29T00:35:08Z
+  Updated: 2026-12-06T23:01:16Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/find-my-peace-quartz-tourmaline-lamp-of-blooming-tranquility-8284769.jpg?v=1788374372
-  Price: $39.99 USD
+  Price: $41.99 USD
 - [Labradorite Owl Crystal Carving | Thorn & Thimble](https://thornthimble.shop/products/-of-wisdom-labradorite-owl-talisman): Add an owl-shaped labradorite carving to a reading nook, desk or altar with the  of Wisdom crystal talisman.
-  Updated: 2026-11-23T00:42:36Z
+  Updated: 2026-12-06T23:01:14Z
   Vendor: Conscious Items
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F57D9BA7-FFCC-4EC3-A924-86FDC213CB02.png?v=1790964893
-  Price: $12.99 USD
+  Price: $17.99 USD
 - [Rose Quartz Heart Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/love-magnet-rose-quartz-heart-lamp): A rose quartz heart-shaped crystal lamp with 30 adjustable light settings, for a bedroom, journaling corner or love-themed altar.
-  Updated: 2026-11-27T22:59:47Z
+  Updated: 2026-12-07T00:35:26Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/love-magnet-rose-quartz-heart-lamp-2654660.jpg?v=1788374472
-  Price: $45.99 USD
+  Price: $48.99 USD
 - [Amethyst & Aura Quartz Crystal Lamp Set | Thorn & Thimble](https://thornthimble.shop/products/protect-my-home-best-value): A two-lamp crystal set pairing amethyst with aura-coated clear quartz halo designs. Adjustable lighting for a coordinated display or separate rooms.
-  Updated: 2026-11-28T05:57:36Z
+  Updated: 2026-12-06T23:01:12Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/5A4F2EF0-16D0-4D68-A1B0-78550733D69B.png?v=1790961596
-  Price: $65.99 USD
+  Price: $69.99 USD
 - [Malachite & Black Onyx 2-Piece Bracelet Set – Balance & Strength](https://thornthimble.shop/products/the-anxiety-double-bracelet-set): Two-piece malachite and black onyx bracelet set with a small stainless-steel charm, for separate wear or a contrasting green-and-black stack.
-  Updated: 2026-11-27T23:18:06Z
+  Updated: 2026-12-06T23:01:10Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-anxiety-double-bracelet-set-9144320.png?v=1790980661
-  Price: $26.99 USD
+  Price: $34.99 USD
 - [Citrine & Selenite Good Luck Charm Bracelet](https://thornthimble.shop/products/quartet-of-luck-citrine-selenite-bracelet-of-serendipity): Citrine and selenite bracelet with a detailed good-luck charm and zircon accent, for crystal jewelry and personal intention setting.
-  Updated: 2026-11-28T00:09:16Z
+  Updated: 2026-12-06T23:01:06Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1324B59E-A658-4901-8F7A-F0456862BEF7.png?v=1790988907
-  Price: $22.99 USD
+  Price: $27.99 USD
 - [Aura Clear Quartz Halo Lamp | Thorn & Thimble](https://thornthimble.shop/products/rainbow-after-the-storm-clear-quartz-lamp-of-hope): A halo lamp with aura-coated clear quartz points and 30 adjustable light modes, for rainbow-colored accent lighting in a mystical room.
-  Updated: 2026-11-28T05:48:07Z
+  Updated: 2026-12-06T23:01:00Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/rainbow-after-the-storm-clear-quartz-lamp-of-hope-5353123.jpg?v=1788374720
-  Price: $39.99 USD
+  Price: $48.99 USD
 - [Moroccan Selenite Tower Lamp with Remote | Thorn & Thimble](https://thornthimble.shop/products/the-cleanse-all-selenite-lamp-2-pounds-of-healing-power): Light a reading nook or altar with a Moroccan selenite tower lamp, walnut-tone base and 30 remote-controlled light modes. Natural crystal variation.
-  Updated: 2026-11-29T00:54:36Z
+  Updated: 2026-12-07T00:43:36Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-cleanse-all-selenite-lamp-2-pounds-of-healing-power-5415623.jpg?v=1788374765
   - [Get 1 - Save 30%](https://thornthimble.shop/products/the-cleanse-all-selenite-lamp-2-pounds-of-healing-power?variant=48843056152673)
     Availability: Available
-    Price: $39.99 USD
+    Price: $48.99 USD
   - [Get 2 - Save 46%](https://thornthimble.shop/products/the-cleanse-all-selenite-lamp-2-pounds-of-healing-power?variant=46416927490145)
     Availability: Available
-    Price: $70.99 USD
+    Price: $74.99 USD
 - [Aura Clear Quartz Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/manifest-success-clear-quartz-lamp-of-achievement): A blue aura-coated clear quartz lamp with 30 light modes, remote control and timer, for a colorful desk or intention-setting space.
-  Updated: 2026-11-27T07:45:35Z
+  Updated: 2026-12-06T23:00:57Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/manifest-success-clear-quartz-lamp-of-achievement-7057864.jpg?v=1788374813
-  Price: $32.99 USD
+  Price: $48.99 USD
 - [Citrine & Amethyst 2-Piece Crystal Anklet Set | Thorn & Thimble](https://thornthimble.shop/products/destiny-maker-powerhouse-anklet-set): Rose-gold accent beads plated with 18K gold bring a warm metallic finish to the colorful collection.
-  Updated: 2026-11-28T14:08:06Z
+  Updated: 2026-12-06T23:00:56Z
   Vendor: Conscious Items
   Product Type: Anklets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/01C33D73-1E41-4DF4-9BC0-7046753B7FA6.png?v=1790988992
-  Price: $19.99 USD
+  Price: $27.99 USD
 - [Orca Agate Bracelet – Serenity & Self-Expression](https://thornthimble.shop/products/exotic-orca-agate-bracelet-of-deep-healing): Orca agate bracelet with individually patterned polished beads and ocean-inspired color, for everyday crystal jewelry and reflection.
-  Updated: 2026-11-29T00:06:27Z
+  Updated: 2026-12-07T00:43:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A747262A-F7B5-487F-815B-B7C38D2A6F2E.png?v=1790989001
-  Price: $12.99 USD
+  Price: $13.99 USD
 - [Amethyst Halo Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/portal-to-peace-amethyst-lamp-of-stress-relief): An amethyst halo lamp with remote control and 30 adjustable light modes, for ambient bedroom, meditation or reading-nook decor.
-  Updated: 2026-11-28T21:49:07Z
+  Updated: 2026-12-06T23:00:53Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/portal-to-peace-amethyst-lamp-of-stress-relief-9306264.jpg?v=1788374917
-  Price: $32.99 USD
+  Price: $48.99 USD
 - [Selenite Hamsa Hand Crystal Mood Lamp | Thorn & Thimble](https://thornthimble.shop/products/my-aura-spa-mood-lamp-of-rejuvenation): A selenite Hamsa hand mood lamp with 30 adjustable light modes, for symbolic hand-shaped altar decor or gentle bedside illumination.
-  Updated: 2026-11-28T07:50:16Z
+  Updated: 2026-12-06T23:00:52Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/C2D3A244-3D72-477F-ABEB-55C4056C9C3E.png?v=1790989010
-  Price: $32.99 USD
+  Price: $41.99 USD
+- [Black Tourmaline & Golden Obsidian Protection Bracelet](https://thornthimble.shop/products/the-energy-protection-bracelet): Black tourmaline and golden obsidian bracelet with contrasting stone textures and reflective detail, for everyday wear or personal ritual.
+  Updated: 2026-12-06T23:00:41Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-energy-protection-bracelet-2147070.png?v=1790989030
+  Price: $20.99 USD
 - [Zebra Jasper Bracelet – Balance & Grounding](https://thornthimble.shop/products/permission-to-pause-the-zebra-jasper-bracelet): Zebra jasper bracelet with contrasting natural markings, for earthy crystal jewelry and intentions of balance and grounding.
-  Updated: 2026-11-28T02:30:58Z
+  Updated: 2026-12-06T23:00:40Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/AE9623EA-6B62-4F6B-8507-C30305485E8B.png?v=1791028205
-  Price: $12.99 USD
+  Price: $17.99 USD
 - [Royal Blue Tiger’s Eye Bracelet – Focus & Confidence](https://thornthimble.shop/products/hawk-s-focus-royal-blue-tiger-s-eye-bracelet): Royal blue dyed tiger’s eye bracelet with reflective banding, for crystal jewelry and intentions of focus and confidence.
-  Updated: 2026-11-28T22:59:49Z
+  Updated: 2026-12-07T00:21:46Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/AA1E9864-258D-4B64-AEEC-42BA492EF7DD.png?v=1790989041
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Dalmatian Jasper & Black Obsidian Bracelet – Joy & Protection](https://thornthimble.shop/products/soul-reset-dalmatian-jasper-bracelet-of-healing): Dalmatian jasper, green malachite, and black obsidian bracelet combining speckled, banded, and polished stones.
-  Updated: 2026-11-28T23:20:06Z
+  Updated: 2026-12-07T00:06:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D24A06DF-E382-427A-B27F-9C79AC9CC115.png?v=1791028226
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Amethyst Halo Crystal Meditation Lamp | Thorn & Thimble](https://thornthimble.shop/products/stress-less-sleep-more-amethyst-healing-lamp): An amethyst halo lamp with 30 adjustable light modes and an included remote, for a meditation corner, nightstand or atmospheric display.
-  Updated: 2026-11-28T00:45:37Z
+  Updated: 2026-12-06T23:41:36Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/stress-less-sleep-more-amethyst-healing-lamp-conscious-items-2186037.jpg?v=1788375213
-  Price: $32.99 USD
+  Price: $41.99 USD
 - [Snowflake Obsidian Bracelet – Pattern Breaking & Self-Trust](https://thornthimble.shop/products/the-pattern-breaker-snowflake-obsidian-bracelet): Snowflake obsidian bracelet with individual stone patterns, for crystal jewelry and intentions of grounding, reflection, and self-trust.
-  Updated: 2026-11-26T16:39:56Z
+  Updated: 2026-12-06T23:00:33Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/CA0AEDEE-48EC-4B1B-9BD9-23DC6AF3688C.png?v=1790980679
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Rare Seraphinite Bracelet – Transformation & Renewal](https://thornthimble.shop/products/angel-energy-rare-seraphinite-bracelet-of-transformation): Seraphinite bracelet with natural wing-like patterns, for crystal jewelry collections and intentions of transformation and renewal.
-  Updated: 2026-11-28T22:59:46Z
+  Updated: 2026-12-06T23:20:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/CD1D03D9-8F9B-4106-A728-293FF5FB4524.png?v=1790989055
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Natural Blue Kyanite Bracelet – Truth & Self-Expression](https://thornthimble.shop/products/my-truth-my-power-rare-kyanite-bracelet): Natural blue kyanite bracelet featuring untreated stone, for crystal jewelry and intentions of honest communication and self-expression.
-  Updated: 2026-11-28T22:03:08Z
+  Updated: 2026-12-07T00:36:32Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/52997333-1113-483B-A992-BC7E03F975E4.png?v=1791028236
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Amethyst, Selenite & Rose Quartz Bracelet – Calm & Clarity](https://thornthimble.shop/products/trinity-bracelet-of-stress-resilience): Amethyst, selenite, and rose quartz bracelet in purple, white, and pink tones, for everyday crystal jewelry and quiet reflection.
-  Updated: 2026-11-28T21:45:37Z
+  Updated: 2026-12-06T23:00:29Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/trinity-bracelet-of-stress-resilience-7260658.jpg?v=1788375354
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Blue Tiger’s Eye, Obsidian & Quartz Protection Bracelet](https://thornthimble.shop/products/the-negativity-filter-bracelet): Dyed blue tiger’s eye, black obsidian, and clear quartz bracelet with deep blue and black beads and a bright quartz accent.
-  Updated: 2026-11-28T18:09:26Z
+  Updated: 2026-12-07T00:38:56Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7C2419F3-B2BA-497B-B1B1-AC7167CEE5D0.png?v=1790989064
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Hypersthene & Clear Quartz Bracelet – Intuition & Abundance](https://thornthimble.shop/products/the-hypersthene-millionaire-manifestation-bracelet): Hypersthene and clear quartz bracelet with a subtle silvery sheen, for crystal jewelry and intentions of discernment, intuition, and abundance.
-  Updated: 2026-11-29T00:28:36Z
+  Updated: 2026-12-07T00:36:56Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/B94EF0F7-12B2-40B7-B809-806D56CB62D1.png?v=1791028322
-  Price: $22.99 USD
+  Price: $27.99 USD
+- [River Agate Bracelet – Calm & Steady Energy](https://thornthimble.shop/products/calm-in-the-chaos-river-agate-bracelet): River agate bracelet with natural stone variations, for everyday crystal jewelry and intentions of calm, stability, and steady progress.
+  Updated: 2026-12-07T00:43:47Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/9EF400E4-DAF6-4BDC-9928-460149B9A995.png?v=1790980718
+  Price: $20.99 USD
 - [Carnelian & Orca Agate Bracelet – Confidence & Inner Strength](https://thornthimble.shop/products/feminine-force-carnelian-orca-agate-bracelet): Carnelian and orca agate bracelet combining warm orange stone and softly patterned blue-gray agate in a fire-and-water-inspired design.
-  Updated: 2026-11-28T20:11:03Z
+  Updated: 2026-12-06T23:00:24Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A51688F3-2F07-4D96-8D2C-0EF1E0E7E493.png?v=1790980731
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Citrine Crystal Point Bracelet – Prosperity & New Beginnings](https://thornthimble.shop/products/365-days-of-brilliance-citrine-bracelet): Citrine bracelet with a pointed centerpiece, for crystal jewelry and intentions of prosperity, confidence, and new beginnings.
-  Updated: 2026-11-28T19:42:52Z
+  Updated: 2026-12-06T23:23:06Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/365-days-of-brilliance-citrine-bracelet-5138249.jpg?v=1788375515
-  Price: $16.99 USD
+  Price: $20.99 USD
+- [Dalmatian Jasper Bracelet – Joy & Grounding](https://thornthimble.shop/products/emotional-detox-dalmatian-jasper-bracelet): Dalmatian jasper bracelet with playful natural spotting, for earthy crystal jewelry and intentions of joy and grounding.
+  Updated: 2026-12-06T23:00:21Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/32930DA3-E83F-4D3D-A70B-C59EC7A351EA.png?v=1790989073
+  Price: $17.99 USD
 - [Obsidian, Hematite, Tiger’s Eye & Citrine Protection Bracelet](https://thornthimble.shop/products/the-quadruple-protection-bracelet): Obsidian, hematite, tiger’s eye, and citrine bracelet combining dark polished beads with warm honey-and-gold accents.
-  Updated: 2026-11-29T00:28:37Z
+  Updated: 2026-12-07T00:43:05Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-quadruple-protection-bracelet-1328174.png?v=1790989089
-  Price: $12.99 USD
+  Price: $8.99 USD
 - [Amethyst, Selenite & Malachite Bracelet – Balance & Renewal](https://thornthimble.shop/products/the-triple-healing-bracelet): Amethyst, selenite, and malachite bracelet combining purple, white, and green stones, for crystal jewelry and intentions of balance and renewal.
-  Updated: 2026-11-27T22:40:06Z
+  Updated: 2026-12-06T23:00:19Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/79CAFE77-EE67-41D3-9487-F65BC3FAD92B.png?v=1790989428
-  Price: $16.99 USD
+  Price: $20.99 USD
 - [Clear Quartz, Moonstone & Citrine Bracelet – New Beginnings](https://thornthimble.shop/products/spark-hope-golden-bracelet-of-new-beginnings): Clear quartz, moonstone, and citrine bracelet in clear, pearly, and honey-colored tones, for crystal jewelry and fresh-start intentions.
-  Updated: 2026-11-27T19:07:36Z
+  Updated: 2026-12-06T23:00:17Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F6097611-6F12-40BD-9601-872A1A56F542.png?v=1790980754
-  Price: $16.99 USD
+  Price: $20.99 USD
 - [Black Obsidian & Raw Tourmaline Bracelet – Protection & Renewal](https://thornthimble.shop/products/habit-breaker-black-obsidian-tourmaline-bracelet): Black obsidian and raw black tourmaline bracelet combining polished and natural surfaces, for crystal jewelry and intentions of renewal.
-  Updated: 2026-11-28T08:19:43Z
+  Updated: 2026-12-07T00:50:24Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/habit-breaker-black-obsidian-tourmaline-bracelet-6761505.jpg?v=1788375722
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Citrine Crystal Geyser Lamp | Thorn & Thimble](https://thornthimble.shop/products/turn-my-life-to-gold-midas-citrine-lamp): A citrine crystal geyser lamp with 30 adjustable light modes, for golden accent lighting in a creative studio or prosperity-themed altar.
-  Updated: 2026-11-28T17:32:46Z
+  Updated: 2026-12-07T00:23:35Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/51A6EE6D-5382-470C-A600-BEEF17A5A1FB.png?v=1790980771
-  Price: $39.99 USD
+  Price: $48.99 USD
 - [Citrine Pi Yao Bracelet – Prosperity & Protection](https://thornthimble.shop/products/the-ultimate-wealth-bracelet): Citrine bracelet with a Pi Yao guardian figure, for crystal jewelry collections and intentions of prosperity and protection.
-  Updated: 2026-11-28T19:23:26Z
+  Updated: 2026-12-07T00:36:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7DD4C1F8-7061-420F-A9B5-B388D139719C.png?v=1790989461
-  Price: $19.99 USD
+  Price: $27.99 USD
 - [Galaxy Tiger’s Eye & Selenite Bracelet – Intention & Clarity](https://thornthimble.shop/products/cosmic-energy-amplifier-galaxy-tiger-s-eye-bracelet): Dyed Galaxy tiger’s eye and selenite bracelet with 14K gold-plated stainless-steel accents, combining vivid celestial color and pale stone.
-  Updated: 2026-11-28T02:05:52Z
+  Updated: 2026-12-07T00:15:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/cosmic-energy-amplifier-galaxy-tigers-eye-bracelet-4442951.jpg?v=1788375854
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Seven-Crystal Selenite Sanctuary Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-stress-shield-lamp-7-stones-of-healing): A selenite sanctuary lamp with seven complementary crystals, for a textured gemstone display on a bedside table or meditation shelf.
-  Updated: 2026-11-28T22:40:59Z
+  Updated: 2026-12-06T23:00:08Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/295741EF-9E89-46DC-B0BC-C3435A7448F7.png?v=1790964912
-  Price: $32.99 USD
+  Price: $34.99 USD
 - [Obsidian, Hematite & Tiger’s Eye Protection Bracelet](https://thornthimble.shop/products/the-triple-karma-shield-bracelet): Obsidian, hematite, and tiger’s eye bracelet for everyday crystal jewelry, layering, and intentions of grounding and protective boundaries.
-  Updated: 2026-11-28T23:51:46Z
+  Updated: 2026-12-06T23:00:06Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F4E8F529-9F71-4F1A-823E-D0EFF271981C.png?v=1790989482
-  Price: $12.99 USD
+  Price: $17.99 USD
 - [Amethyst, Apatite & Howlite Raw Crystal Trio | Thorn & Thimble](https://thornthimble.shop/products/the-anti-anxiety-trio): The three contrasting stones arrive in a satin storage pouch with an informational guide card for beginning a personal crystal practice.
-  Updated: 2026-11-28T22:12:56Z
+  Updated: 2026-12-07T00:12:32Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-anti-anxiety-trio-conscious-items-5229120.png?v=1790980796
-  Price: $5.99 USD
+  Price: $8.99 USD
 - [Blue Lace Agate, Howlite & Selenite Bracelet – Calm & Clarity](https://thornthimble.shop/products/the-empath-s-trio-daily-reset-bracelet): Blue lace agate, howlite, and selenite bracelet in a gentle palette, for everyday crystal jewelry and quiet reflection.
-  Updated: 2026-11-28T15:11:36Z
+  Updated: 2026-12-06T23:00:03Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/47FC2403-795C-4060-9960-44C15D280FBD.png?v=1790966133
-  Price: $19.99 USD
+  Price: $20.99 USD
 - [Arfvedsonite Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/this-is-your-breakthrough-rare-arfvedsonite-point): Arfvedsonite Crystal Point – Breakthrough for gemstone collections and personal display.
-  Updated: 2026-11-28T21:29:46Z
+  Updated: 2026-12-07T00:36:56Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/385FB726-B0C4-43F3-B9B1-EB1D4AF5A5F7.png?v=1790966145
-  Price: $11.99 USD
+  Price: $15.99 USD
 - [Obsidian, Tiger's Eye & Hematite Raw Stone Trio | Thorn & Thimble](https://thornthimble.shop/products/the-triple-protection-trio): Obsidian, Tiger’s Eye & Hematite Crystal Trio for gemstone collections and personal display.
-  Updated: 2026-11-28T23:46:27Z
+  Updated: 2026-12-07T00:01:22Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-triple-protection-trio-conscious-items-6306604.jpg?v=1788376191
-  Price: $5.99 USD
+  Price: $8.99 USD
 - [Citrine, Pyrite & Aventurine Raw Crystal Trio | Thorn & Thimble](https://thornthimble.shop/products/the-abundance-trio): The three natural stones arrive with a satin storage pouch and informational guide card.
-  Updated: 2026-11-28T17:48:52Z
+  Updated: 2026-12-07T00:23:36Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8B2A5802-9613-4749-BF23-5A23D87F3256.png?v=1790989498
-  Price: $5.99 USD
+  Price: $8.99 USD
 - [Hypersthene Teardrop Crystal Pendant Necklace | Thorn & Thimble](https://thornthimble.shop/products/the-hypersthene-millionaire-manifestation-pendant): Hypersthene Teardrop Crystal Pendant – Manifestation for gemstone collections and personal display.
-  Updated: 2026-11-29T00:39:13Z
+  Updated: 2026-12-06T23:14:45Z
   Vendor: Conscious Items
   Product Type: Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/CC33FE05-4958-4C09-8756-50D60FE5AF90.png?v=1790980810
-  Price: $19.99 USD
+  Price: $27.99 USD
 - [Orca Agate Protection Bracelet – Obsidian, Hematite & Tiger’s Eye](https://thornthimble.shop/products/orca-s-armor-the-triple-protection-healing-bracelet): Orca agate, obsidian, hematite, and tiger’s eye bracelet inspired by moonlit ocean colors, for crystal jewelry and grounding intentions.
-  Updated: 2026-11-27T17:41:05Z
+  Updated: 2026-12-07T00:37:45Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DBA7D193-83DC-41CD-9484-14BD7496D5F9.png?v=1790980835
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Pink Kunzite Bracelet – Compassion & Self-Love](https://thornthimble.shop/products/the-heart-reset-rare-pink-kunzite-bracelet): Pink kunzite bracelet with delicate color and a luminous polished finish, for crystal jewelry and intentions of compassion and self-love.
-  Updated: 2026-11-27T23:12:46Z
+  Updated: 2026-12-06T22:59:56Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/Copy_of_Product_Annotated_-_Badge_Remote_6f96d55a-ff05-4841-8199-f7dfccb53d5d.png?v=1790966152
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Seraphinite Crystal Pendant Necklace | Thorn & Thimble](https://thornthimble.shop/products/the-angel-by-my-side-rare-seraphinite-pendant): Seraphinite Crystal Pendant – Angel by My Side for gemstone collections and personal display.
-  Updated: 2026-11-28T21:29:06Z
+  Updated: 2026-12-07T00:30:56Z
   Vendor: Conscious Items
   Product Type: Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/017389A3-DC59-4238-8201-0675D62C3964.png?v=1791028336
   - [Classic 1 - 1.3 in (26 - 34 mm)](https://thornthimble.shop/products/the-angel-by-my-side-rare-seraphinite-pendant?variant=46416952131681)
     Availability: Available
-    Price: $19.99 USD
+    Price: $20.99 USD
   - [Statement 1.4 - 1.6 in (35 - 40 mm)](https://thornthimble.shop/products/the-angel-by-my-side-rare-seraphinite-pendant?variant=46416952164449)
     Availability: Available
-    Price: $26.99 USD
+    Price: $27.99 USD
 - [Malachite Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/this-changes-everything-malachite-phoenix-point): Malachite Crystal Point – Phoenix Transformation for gemstone collections and personal display.
-  Updated: 2026-11-28T08:19:46Z
+  Updated: 2026-12-06T22:59:54Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D9995B33-9B5C-4BCA-A4AA-D7669E07B989.png?v=1790980842
-  Price: $14.99 USD
+  Price: $17.99 USD
 - [Blue Amazonite Bracelet – Courage & Self-Expression](https://thornthimble.shop/products/empire-of-her-own-premium-blue-amazonite-bracelet): Blue amazonite bracelet with bold color and a smooth finish, for everyday crystal jewelry and intentions of courage and self-expression.
-  Updated: 2026-11-28T17:48:56Z
+  Updated: 2026-12-06T22:59:53Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DSC00115-e-w_1.jpg?v=1788376553
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Malachite Bracelet – Transformation & Balance](https://thornthimble.shop/products/the-anxiety-bracelet-6mm): Malachite bracelet with rich natural patterns, for crystal jewelry and intentions of transformation and balance. Keep dry.
-  Updated: 2026-11-28T19:00:55Z
+  Updated: 2026-12-07T00:23:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8C94BCF7-6077-4980-A340-0C5186D9FB53.png?v=1791024441
-  Price: $12.99 USD
+  Price: $13.99 USD
 - [Siberian Charoite Bracelet – Intuition & Self-Trust](https://thornthimble.shop/products/unshakeable-intuition-rare-siberian-charoite-bracelet): Siberian charoite bracelet with lavender, purple, and darker mineral detail, for crystal jewelry and intentions of intuition and self-trust.
-  Updated: 2026-11-29T00:25:36Z
+  Updated: 2026-12-06T22:59:51Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D37C2B8A-DAEA-4E66-9E93-CAB1B65EE5CA.png?v=1791024449
-  Price: $32.99 USD
+  Price: $34.99 USD
 - [Moroccan Selenite Twin-Tower Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/two-tower-selenite-lamp-deep-energy-cleanse-reset): A twin-tower Moroccan selenite lamp with 30 adjustable light modes and remote control, for symmetrical crystal accent lighting.
-  Updated: 2026-11-28T16:40:16Z
+  Updated: 2026-12-06T22:59:49Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/two-tower-selenite-lamp-deep-energy-cleanse-reset-conscious-items-7336795.jpg?v=1788376689
-  Price: $39.99 USD
+  Price: $41.99 USD
 - [Rainbow Tourmaline Bracelet – Grounding & Balance](https://thornthimble.shop/products/the-spiral-breaker-rainbow-tourmaline-bracelet): Rainbow tourmaline bracelet with varied stone colors and patterns, for everyday crystal jewelry and intentions of grounding and balance.
-  Updated: 2026-11-28T23:56:06Z
+  Updated: 2026-12-07T00:30:45Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6841F46F-D024-4C9F-BE10-ACC8B3518799.png?v=1791024459
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Galaxy Tiger’s Eye Bracelet – Focus & Purpose](https://thornthimble.shop/products/destiny-activator-all-galaxy-tiger-s-eye-bracelet-6mm): Dyed Galaxy tiger’s eye bracelet with vivid celestial colors and reflective detail, for crystal jewelry and intentions of focus and purpose.
-  Updated: 2026-11-28T21:29:06Z
+  Updated: 2026-12-07T00:40:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DF147564-E247-424C-AA82-6B311E2E03DE.png?v=1791028350
-  Price: $7.99 USD
+  Price: $13.99 USD
 - [K2 Stone Bracelet – Azurite in Granite](https://thornthimble.shop/products/rare-k2-stone-bracelet-of-spiritual-adventure-6mm): K2 stone bracelet featuring azurite in granite, with sky-blue color against naturally patterned stone.
-  Updated: 2026-11-28T21:29:12Z
+  Updated: 2026-12-06T22:59:45Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8C73D608-4985-42EF-8BF7-3CC0837ECC8D.png?v=1790966165
-  Price: $7.99 USD
+  Price: $13.99 USD
 - [Peruvian Pink Opal Bracelet – Love & Emotional Renewal](https://thornthimble.shop/products/repair-my-heart-the-peruvian-pink-opal-bracelet): Peruvian pink opal bracelet in gentle tones, for crystal jewelry and intentions of love, compassion, and emotional renewal.
-  Updated: 2026-11-28T20:12:03Z
+  Updated: 2026-12-07T00:10:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/5D3BF9F4-0604-4647-8384-301C1422A497.png?v=1791024466
-  Price: $16.99 USD
+  Price: $20.99 USD
 - [Ocean Jasper Bracelet – Calm & Emotional Balance](https://thornthimble.shop/products/quiet-my-mind-ocean-jasper-bracelet): Ocean jasper bracelet with individual natural color and markings, for crystal jewelry and intentions of calm and emotional balance.
-  Updated: 2026-11-28T00:26:17Z
+  Updated: 2026-12-06T22:59:43Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3F17405D-8389-4604-A199-1067C5745E7D.png?v=1791024474
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Black Moonstone Bracelet – Boundaries & New Beginnings](https://thornthimble.shop/products/the-empath-s-cord-cutter-black-moonstone-bracelet): Black moonstone bracelet with natural color, flash, and pattern variations, for crystal jewelry and intentions of boundaries and new beginnings.
-  Updated: 2026-11-29T00:03:07Z
+  Updated: 2026-12-07T00:37:46Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/25FA1EC7-319C-4214-857D-841A78828768.png?v=1790980852
-  Price: $26.99 USD
+  Price: $27.99 USD
 - [Snowflake Obsidian Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/spiritual-bodyguard-snowflake-obsidian-point): Snowflake Obsidian Crystal Point – Spiritual Bodyguard for gemstone collections and personal display.
-  Updated: 2026-11-28T08:19:46Z
+  Updated: 2026-12-07T00:23:35Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DSC09542-w_1.jpg?v=1788376950
-  Price: $11.99 USD
+  Price: $15.99 USD
 - [7A Grade Tiger’s Eye Bracelet – Focus & Prosperity](https://thornthimble.shop/products/built-to-win-7a-grade-tiger-s-eye-bracelet): 7A Grade tiger’s eye bracelet with natural reflective movement, for crystal jewelry and intentions of focus, confidence, and prosperity.
-  Updated: 2026-11-28T13:02:37Z
+  Updated: 2026-12-06T23:25:56Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1D7FBBD1-1BB0-48D3-A636-33F384B6CCCD.png?v=1790980866
-  Price: $14.99 USD
+  Price: $17.99 USD
 - [Gold or Silver Sheen Obsidian Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/the-upper-hand-gold-silver-sheen-obsidian-points): Gold or Silver Sheen Obsidian Crystal Point for gemstone collections and personal display.
-  Updated: 2026-11-28T00:33:27Z
+  Updated: 2026-12-07T00:23:26Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/B2B9917E-6526-4A93-9240-4F719F3E6F9A.png?v=1790964941
   - [Gold Sheen Obsidian](https://thornthimble.shop/products/the-upper-hand-gold-silver-sheen-obsidian-points?variant=46416956686433)
     Availability: Available
-    Price: $12.99 USD
+    Price: $15.99 USD
   - [Silver Sheen Obsidian](https://thornthimble.shop/products/the-upper-hand-gold-silver-sheen-obsidian-points?variant=46416956719201)
     Availability: Available
-    Price: $12.99 USD
+    Price: $15.99 USD
 - [Ice Quartz Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/limitless-manifestation-ice-quartz-point): Ice Quartz Crystal Point – Limitless Manifestation for gemstone collections and personal display.
-  Updated: 2026-11-28T07:41:36Z
+  Updated: 2026-12-07T00:23:35Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/902D25AD-875E-4040-BCBD-F9EF23047174.png?v=1790980874
-  Price: $11.99 USD
+  Price: $15.99 USD
 - [Golden Healer Quartz Bracelet – Transformation & Renewal](https://thornthimble.shop/products/the-master-reset-golden-healer-quartz-bracelet): Golden Healer quartz bracelet with natural colors and patterns, for crystal jewelry and intentions of transformation and renewal.
-  Updated: 2026-11-28T17:39:06Z
+  Updated: 2026-12-06T22:59:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E1E606EB-DC2E-4BEA-92DB-B1FC70CD857F.png?v=1790966193
-  Price: $19.99 USD
+  Price: $20.99 USD
 - [Chevron Amethyst Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/cycle-breaker-chevron-amethyst-point-of-transformation): Chevron Amethyst Crystal Point – Cycle Breaker for gemstone collections and personal display.
-  Updated: 2026-11-28T15:11:36Z
+  Updated: 2026-12-07T00:23:35Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8A9AF569-15A7-4FA8-91F5-AF89BB73F9CD.png?v=1790980887
-  Price: $11.99 USD
+  Price: $15.99 USD
 - [Mahogany Obsidian Bracelet – Grounding & Boundaries](https://thornthimble.shop/products/the-self-sabotage-breaker-mahogany-obsidian-bracelet): Mahogany obsidian bracelet with a polished, earthy appearance, for crystal jewelry and intentions of grounding and personal boundaries.
-  Updated: 2026-11-28T21:45:47Z
+  Updated: 2026-12-07T00:30:38Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/206F617C-6E31-46C7-BCA7-A435BBFA59B4.png?v=1791024482
-  Price: $19.99 USD
+  Price: $20.99 USD
 - [Howlite, Blue Lace Agate & Rose Quartz Nighttime Bracelet](https://thornthimble.shop/products/3am-thoughts-off-deep-sleep-trio-bracelet): One howlite, blue lace agate, and rose quartz bracelet in white, blue, and blush tones, for quiet journaling and evening reflection.
-  Updated: 2026-11-28T21:45:28Z
+  Updated: 2026-12-07T00:15:45Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/image_2_1.jpg?v=1788377265
-  Price: $16.99 USD
+  Price: $20.99 USD
 - [Pink Galaxy Tiger’s Eye & Selenite Bracelet – Focus & Intention](https://thornthimble.shop/products/shape-your-future-pink-galaxy-tiger-s-eye-bracelet): Pink Galaxy tiger’s eye and selenite bracelet for celestial crystal jewelry and intentions of focus and clarity; color and finish vary.
-  Updated: 2026-11-27T20:01:47Z
+  Updated: 2026-12-06T22:59:27Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E86E120B-018E-49BE-B976-694208C52321.png?v=1790980895
-  Price: $12.99 USD
+  Price: $20.99 USD
 - [Labradorite Reign Fringe Necklace | Thorn & Thimble](https://thornthimble.shop/products/labradorite-reign-necklace): A delicate Reign fringe necklace with gemstone and metal choices. Select labradorite or another listed stone in gold- or rhodium-plated silver.
-  Updated: 2026-11-12T15:29:11Z
+  Updated: 2026-12-06T22:59:25Z
   Vendor: PARKEN JEWELRY
   Product Type: Necklaces
   Availability: Available
@@ -2476,126 +2490,126 @@
   - [Labradorite / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470160993)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9181-Edited-Edited.png?v=1790871587
-    Price: $114.99 USD
+    Price: $91.99 USD
   - [Labradorite / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470193761)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9181-Edited-Edited.png?v=1790871587
-    Price: $114.99 USD
+    Price: $91.99 USD
   - [Pearl / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470226529)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9169-Edited.png?v=1790871536
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [Pearl / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470259297)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9169-Edited.png?v=1790871536
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [Multicolor Gemstone / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470292065)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9177_1_-Edited.png?v=1790871529
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [Multicolor Gemstone / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470324833)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9177_1_-Edited.png?v=1790871529
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [Amethyst / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470357601)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9182_2_-Edited.png?v=1790871521
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [Amethyst / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470390369)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9182_2_-Edited.png?v=1790871521
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [Black Spinel / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470423137)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9172-Edited-Edited.png?v=1790871511
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [Black Spinel / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470455905)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9172-Edited-Edited.png?v=1790871511
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [London Blue Quartz / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470488673)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9183_1_-Edited.png?v=1790871499
-    Price: $114.99 USD
+    Price: $121.99 USD
   - [London Blue Quartz / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470521441)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9183_1_-Edited.png?v=1790871499
-    Price: $114.99 USD
+    Price: $121.99 USD
 [List Continued](https://thornthimble.shop/a/llms-agent/llms.txt?shop=9kdmmm-yb.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjYxMzM4MTk4MTEzLCJsYXN0X3ZhbHVlIjoiNzY2MTMzODE5ODExMyJ9)
 
 ## Collections
 
 - [All Thorn & Thimble Products](https://thornthimble.shop/collections/full-catalog): Shop all Thorn & Thimble finds: witchy gifts, mystical décor, tarot, crystals, books, games, dice and curious oddities for magical souls.
-  Updated: 2026-11-29T00:32:56Z
+  Updated: 2026-12-06T23:02:39Z
   Total Products: 1886
 - [Garden Flags](https://thornthimble.shop/collections/flags): Shop witchy garden flags with mushrooms, skulls, celestial details and whimsical artwork. Add gothic charm to your porch, patio or garden with Thorn & Thimble.
-  Updated: 2026-11-09T09:26:40Z
+  Updated: 2026-12-06T09:26:23Z
   Total Products: 16
 - [Enchanted Frog Witches](https://thornthimble.shop/collections/frogs): Shop frog witch stickers, mugs and garden flags with mushrooms, potions and woodland charm. Discover whimsical cottagecore frog gifts at Thorn & Thimble.
-  Updated: 2026-11-09T09:26:42Z
+  Updated: 2026-12-06T09:26:26Z
   Total Products: 25
 - [Unique Mugs and Drinkware](https://thornthimble.shop/collections/mugs): Shop witchy and cottagecore mugs, enamel cups and gothic rocks glasses. Discover mushrooms, botanical designs and whimsical witches at Thorn & Thimble.
-  Updated: 2026-11-09T09:26:48Z
+  Updated: 2026-12-06T09:26:29Z
   Total Products: 45
 - [Whimsical Chicken Witches](https://thornthimble.shop/collections/chicken): Shop whimsical chicken witch mugs, vinyl stickers and tote bags. Discover cottagecore gifts featuring feathered bakers, gardeners, readers and stargazers.
-  Updated: 2026-11-09T09:26:55Z
+  Updated: 2026-12-06T09:26:31Z
   Total Products: 24
 - [Vinyl Stickers](https://thornthimble.shop/collections/stickers): Shop witchy vinyl stickers with cottagecore creatures, mushrooms, skulls and magical designs. Add personality to journals, laptops and more at Thorn & Thimble.
-  Updated: 2026-11-09T09:26:56Z
+  Updated: 2026-12-06T09:26:35Z
   Total Products: 74
 - [Eco-Friendly Tote Bags](https://thornthimble.shop/collections/eco-totes): Shop reusable witchy and cottagecore tote bags with mushrooms, botanical art, celestial moths and animal witches for books, groceries and everyday outings.
-  Updated: 2026-11-09T09:27:00Z
+  Updated: 2026-12-06T09:26:38Z
   Total Products: 42
 - [Adorable Mouse Witches](https://thornthimble.shop/collections/mouse-witches): Shop mouse witch stickers, mugs and garden flags filled with potions, mushrooms and cozy magic. Discover whimsical cottagecore gifts at Thorn & Thimble.
-  Updated: 2026-11-09T09:27:06Z
+  Updated: 2026-12-06T09:26:40Z
   Total Products: 23
 - [Spiritual Bracelets](https://thornthimble.shop/collections/bracelets): Shop crystal and gemstone bracelets featuring tiger’s eye, amethyst, quartz and more. Explore beaded styles and bracelet sets for meaningful everyday wear.
-  Updated: 2026-11-26T12:39:57Z
+  Updated: 2026-12-06T23:02:40Z
   Total Products: 106
 - [Labradorite Jewelry](https://thornthimble.shop/collections/labradorite): Shop labradorite necklaces, earrings and bracelets from Parken Jewelry. Explore halo pendants, drop earrings and layering sets with luminous gemstone color.
-  Updated: 2026-11-18T18:30:43Z
+  Updated: 2026-12-06T22:59:26Z
   Total Products: 28
 - [Sweet Little Spiders Collection](https://thornthimble.shop/collections/sweet-little-spiders): Shop cute spider vinyl stickers and sticker sheets in bright and pastel colors. Add a little spooky charm to journals, laptops and notebooks.
-  Updated: 2026-11-09T09:27:15Z
+  Updated: 2026-12-06T09:26:49Z
   Total Products: 10
 - [Handpicked Treasures](https://thornthimble.shop/collections/spotlight): Explore handpicked witchy gifts, mystical décor, gemstone jewelry and tabletop gaming finds. Discover a rotating selection of Thorn & Thimble favorites.
-  Updated: 2026-10-21T13:31:18Z
+  Updated: 2026-12-06T23:01:00Z
   Total Products: 16
 - [Divination](https://thornthimble.shop/collections/tarot): Explore tarot and oracle cards, pendulums, rune sets, crystal balls and other divination tools. Browse supplies for intuitive reading and spiritual practice.
   Updated: 2026-10-06T12:01:44Z
   Total Products: 0
 - [Fantasy & Cryptid Plush Toys](https://thornthimble.shop/collections/toys-plushies): Shop fantasy plush toys, cryptid plushies and geeky stuffed creatures for cuddling, collecting and unusual gifts. Discover soft oddities at Thorn & Thimble.
-  Updated: 2026-11-26T05:28:29Z
+  Updated: 2026-12-06T22:58:21Z
   Total Products: 213
 - [Cthulhu Collection](https://thornthimble.shop/collections/cthulhu): Shop Cthulhu games, RPG books, dice and accessories. Explore Call of Cthulhu, Death May Die and Lovecraftian gifts for cosmic horror fans and gamers.
-  Updated: 2026-11-26T12:39:56Z
+  Updated: 2026-12-06T22:57:39Z
   Total Products: 92
 - [Refillable Oil Candles](https://thornthimble.shop/collections/oil-candles): Shop scented refillable oil candles inspired by deities, zodiac signs and the elements. Explore individual candles and ritual gift sets at Thorn & Thimble.
-  Updated: 2026-10-31T08:27:01Z
+  Updated: 2026-12-06T22:48:32Z
   Total Products: 53
 - [Spiritual Crystals](https://thornthimble.shop/collections/crystals): Shop crystals and gemstones for altars, collecting, meditation and mystical décor. Discover colorful stones and meaningful crystal gifts at Thorn & Thimble.
-  Updated: 2026-11-20T14:24:53Z
+  Updated: 2026-12-06T23:02:31Z
   Total Products: 40
 - [Magical Fantasy Wands](https://thornthimble.shop/collections/magical_fantasy_wands): Shop decorative fantasy magic wands with Green Man, raven, serpent and celestial designs for cosplay, display and unusual gifts at Thorn & Thimble.
-  Updated: 2026-10-08T18:04:11Z
+  Updated: 2026-12-06T22:58:06Z
   Total Products: 24
 - [Affordable Gifts Under $20](https://thornthimble.shop/collections/under-20): Find witchy gifts under $20, from crystals and gemstone bracelets to stickers, books and RPG dice. Discover affordable little treasures at Thorn & Thimble.
-  Updated: 2026-11-28T07:05:10Z
-  Total Products: 1018
+  Updated: 2026-12-06T23:03:20Z
+  Total Products: 960
 - [Unique Gifts $20 - $50](https://thornthimble.shop/collections/gifts-20-50): Explore witchy gifts from $20 to under $50, including candles, spell kits, crystal lamps, games and décor. Find thoughtful gifts for magical souls.
-  Updated: 2026-11-29T00:32:56Z
-  Total Products: 1141
+  Updated: 2026-12-06T23:03:20Z
+  Total Products: 1198
 - [Discover Gifts $50 - $100](https://thornthimble.shop/collections/gifts-50-under-100): Discover witchy gifts from $50 to under $100, including gemstone jewelry, premium dice, statues and ritual finds for collectors, gamers and magical souls.
-  Updated: 2026-11-25T22:16:55Z
-  Total Products: 534
+  Updated: 2026-12-06T23:02:24Z
+  Total Products: 572
 - [Luxury Gifts Over $100](https://thornthimble.shop/collections/gifts-100): Explore witchy gifts $100 and up, including statement gemstone carvings, statues, jewelry and tabletop collectibles for memorable celebrations.
-  Updated: 2026-11-26T12:39:56Z
-  Total Products: 131
+  Updated: 2026-12-06T22:59:41Z
+  Total Products: 137
 - [Esoteric and Occult Books](https://thornthimble.shop/collections/esoteric-occult-books): Explore witchcraft, occult and spiritual books on tarot, astrology, crystals, mythology and more. Browse reading for curious minds and personal practice.
   Updated: 2026-10-06T03:38:48Z
   Total Products: 0
 - [Decorative Statues](https://thornthimble.shop/collections/statues): Shop goddess and pagan altar statues, mythological figures and gothic décor. Discover Hecate, Lilith, Nyx, Gaia and more from Dellamorte & Co.
-  Updated: 2026-11-27T13:21:42Z
+  Updated: 2026-12-06T22:45:19Z
   Total Products: 63
 - [Spell Ingredients](https://thornthimble.shop/collections/oddities-curiosities): Explore spell ingredients, ritual inks, bones, animal oddities and magical notions. Browse curious supplies for spellwork, crafting and personal rituals.
   Updated: 2026-10-21T13:31:17Z
@@ -2604,13 +2618,13 @@
   Updated: 2026-10-08T21:24:47Z
   Total Products: 0
 - [Incense](https://thornthimble.shop/collections/incense-smudge): Shop ritual incense, fragrant resins and incense burners for altars and everyday atmosphere. Explore herbal, floral and earthy scents at Thorn & Thimble.
-  Updated: 2026-11-28T01:42:59Z
+  Updated: 2026-12-06T22:55:58Z
   Total Products: 71
 - [Ritual Brooms](https://thornthimble.shop/collections/ritual-brooms-collection): Shop witch brooms, ritual besoms and cinnamon altar brooms for symbolic cleansing, seasonal rituals and witchy décor. Explore Thorn & Thimble.
-  Updated: 2026-11-11T22:42:08Z
+  Updated: 2026-12-06T22:39:09Z
   Total Products: 37
 - [Curated Bundles](https://thornthimble.shop/collections/curated-bundles): Shop curated gift bundles and witchy gift sets with complementary finds for rituals, hobbies and themed gifting. Explore magical pairings at Thorn & Thimble.
-  Updated: 2026-11-06T09:28:37Z
+  Updated: 2026-12-06T22:44:27Z
   Total Products: 24
 - [Altars](https://thornthimble.shop/collections/altars): Explore altar tables, cloths, chests, bells, athames and ritual brooms. Browse supplies for witchcraft, devotional spaces and personal rituals.
   Updated: 2026-10-12T21:08:34Z
@@ -2619,34 +2633,34 @@
   Updated: 2026-10-06T12:00:22Z
   Total Products: 0
 - [Cauldrons & Mortar & Pestles](https://thornthimble.shop/collections/cauldrons-mortar-pestles): Shop witchcraft cauldrons and mortar and pestle sets for preparing herbs, spell ingredients and altar displays. Find ritual tools at Thorn & Thimble.
-  Updated: 2026-11-19T16:34:49Z
+  Updated: 2026-12-06T22:32:58Z
   Total Products: 8
 - [Lamps](https://thornthimble.shop/collections/lamps): Shop crystal lamps featuring selenite, amethyst, quartz and more. Discover tower, halo, heart and gemstone tree designs for atmospheric lighting and décor.
-  Updated: 2026-11-29T00:32:56Z
+  Updated: 2026-12-06T23:02:05Z
   Total Products: 25
 - [Altar Chests & Boxes](https://thornthimble.shop/collections/altar-chests-boxes): Shop altar boxes and chests for storing crystals, herbs, tarot cards and ritual tools. Organize your sacred space with magical finds from Thorn & Thimble.
-  Updated: 2026-11-06T09:28:42Z
+  Updated: 2026-12-06T22:32:45Z
   Total Products: 11
 - [Altar Tables](https://thornthimble.shop/collections/altar-table): Shop small altar tables with pentagram and triple moon designs for crystals, ritual tools and sacred displays. Create your altar space with Thorn & Thimble.
-  Updated: 2026-11-06T09:28:43Z
+  Updated: 2026-12-06T22:33:00Z
   Total Products: 2
 - [Altar Cloths](https://thornthimble.shop/collections/altar-cloths): Shop altar cloths for witchcraft, tarot readings and sacred spaces. Explore pentagram, triple moon, Celtic and Tree of Life designs at Thorn & Thimble.
-  Updated: 2026-10-12T21:08:35Z
+  Updated: 2026-12-06T22:33:09Z
   Total Products: 6
 - [Bells](https://thornthimble.shop/collections/bells): Shop altar bells and brass ritual bells with triple moon, triquetra and Om designs. Bring sound to your witchcraft practice and sacred space at Thorn & Thimble.
-  Updated: 2026-11-18T19:34:20Z
+  Updated: 2026-12-06T22:38:16Z
   Total Products: 6
 - [Smudge & Cleansing](https://thornthimble.shop/collections/smudge-cleansing): Shop smudge sticks and herbal smoke cleansing bundles for ritual, meditation and aromatic atmosphere. Find your next ritual companion at Thorn & Thimble.
-  Updated: 2026-11-24T08:04:53Z
+  Updated: 2026-12-06T22:40:18Z
   Total Products: 19
 - [Smoke & Scent](https://thornthimble.shop/collections/smoke-scent): Explore incense, resins and smoke cleansing supplies for ritual, meditation and fragrance. Browse smudge bundles and burners for your sacred space.
   Updated: 2026-10-12T21:08:38Z
   Total Products: 0
 - [Singing Bowls](https://thornthimble.shop/collections/singing-bowls): Shop colorful chakra singing bowls for meditation, sound practice and mindful rituals. Bring resonant tones to your altar and sacred space at Thorn & Thimble.
-  Updated: 2026-10-12T21:08:39Z
+  Updated: 2026-12-06T22:33:08Z
   Total Products: 6
 - [Tuning Forks](https://thornthimble.shop/collections/tuning-forks): Shop chakra tuning forks for sound meditation, focused listening and mindful rituals. Explore sound tools for your personal practice at Thorn & Thimble.
-  Updated: 2026-10-12T21:08:39Z
+  Updated: 2026-12-06T22:32:51Z
   Total Products: 6
 - [Jewelry & Crystals](https://thornthimble.shop/collections/jewelry-crystals): Explore crystals, gemstone carvings, spiritual bracelets and labradorite jewelry. Discover colorful stones and meaningful designs for wearing and displaying.
   Updated: 2026-10-12T21:08:40Z
@@ -2655,25 +2669,25 @@
   Updated: 2026-10-12T21:08:41Z
   Total Products: 0
 - [Tarot & Oracle](https://thornthimble.shop/collections/tarot-decks): Shop tarot cards and oracle decks for readings, reflection and collecting. Discover witchy, fantasy and illustrated divination decks at Thorn & Thimble.
-  Updated: 2026-11-28T05:52:39Z
+  Updated: 2026-12-06T22:58:02Z
   Total Products: 111
 - [Pendulums](https://thornthimble.shop/collections/pendulums): Shop crystal and brass pendulums for dowsing, divination and intuitive practice. Explore gemstone styles, chakra pendulums and more at Thorn & Thimble.
-  Updated: 2026-11-06T09:28:57Z
+  Updated: 2026-12-06T23:02:32Z
   Total Products: 51
 - [Crystal Balls](https://thornthimble.shop/collections/crystal-balls): Shop crystal balls and gemstone spheres in quartz, amethyst, labradorite and more for scrying, meditation, altar displays and collecting at Thorn & Thimble.
-  Updated: 2026-11-06T09:28:58Z
+  Updated: 2026-12-06T22:36:11Z
   Total Products: 24
 - [Miscellaneous Divination](https://thornthimble.shop/collections/miscellaneous-divination): Shop dowsing rods, spirit boards, pendulum boards and divination tools for intuitive exploration. Discover unusual reading tools at Thorn & Thimble.
-  Updated: 2026-10-31T08:28:41Z
+  Updated: 2026-12-06T22:37:22Z
   Total Products: 9
 - [Gifts](https://thornthimble.shop/collections/gifts): Find witchy gifts, gamer gifts, crystals and mystical décor. Browse curated bundles, handpicked treasures and gift collections organized by price.
   Updated: 2026-10-12T21:08:46Z
   Total Products: 0
 - [Spell Jar](https://thornthimble.shop/collections/spell-jar): Explore spell jars and jar spell kits centered on protection, love, prosperity and seasonal rituals. Discover small jars, larger designs and themed sets.
-  Updated: 2026-11-06T09:29:02Z
+  Updated: 2026-12-06T22:44:26Z
   Total Products: 36
 - [Spell Kits](https://thornthimble.shop/collections/spell-kits): Gather the pieces without hunting them down one by one. Explore spell kits that bring together coordinated ritual supplies for specific intentions, practices, and magical workings.
-  Updated: 2026-11-14T22:18:18Z
+  Updated: 2026-12-06T22:42:02Z
   Total Products: 59
 - [Housewares & Mystical Décor](https://thornthimble.shop/collections/housewares): Explore witchy and cottagecore home décor, mugs, blankets, pillows, lamps and statues. Browse mystical housewares and gifts with unusual character.
   Updated: 2026-10-12T21:08:47Z
@@ -2685,116 +2699,116 @@
   Updated: 2026-10-12T21:08:49Z
   Total Products: 0
 - [Budget Dice](https://thornthimble.shop/collections/budget-dice): Shop affordable D&D dice sets and colorful polyhedral RPG dice for tabletop adventures. Build your dice hoard for less at Thorn & Thimble.
-  Updated: 2026-11-28T05:17:08Z
+  Updated: 2026-12-06T22:35:09Z
   Total Products: 70
 - [Premium Dice](https://thornthimble.shop/collections/premium-dice): Shop premium polyhedral D&D dice sets in gemstone, glass, metal and liquid-core styles. Discover collectible RPG dice for your next tabletop adventure.
-  Updated: 2026-11-09T17:39:38Z
+  Updated: 2026-12-06T22:50:49Z
   Total Products: 116
 - [Dice Accessories](https://thornthimble.shop/collections/dice-accessories): Shop dice bags, rolling trays, dice towers and storage cases for D&D and tabletop RPGs. Keep your polyhedral dice organized at Thorn & Thimble.
-  Updated: 2026-11-25T02:07:48Z
+  Updated: 2026-12-06T22:52:23Z
   Total Products: 20
 - [Catan](https://thornthimble.shop/collections/catan): Shop Catan board games, expansions, 5–6 player extensions, accessories and organizers. Explore strategy games and Catan favorites at Thorn & Thimble.
-  Updated: 2026-11-28T20:12:39Z
+  Updated: 2026-12-06T22:54:37Z
   Total Products: 79
 - [Fluxx](https://thornthimble.shop/collections/fluxx): Shop Fluxx card games, themed editions and expansions, from Pirate Fluxx to Marvel Fluxx and more. Find ever-changing game night fun at Thorn & Thimble.
-  Updated: 2026-10-31T08:28:55Z
+  Updated: 2026-12-06T22:55:34Z
   Total Products: 36
 - [Munchkin](https://thornthimble.shop/collections/munchkins): Shop Munchkin card games, expansions and themed editions, including Munchkin Warhammer, Scooby-Doo and more. Find tabletop game night favorites at Thorn & Thimble.
-  Updated: 2026-11-25T22:17:00Z
+  Updated: 2026-12-06T22:56:11Z
   Total Products: 79
 - [Miscellaneous Games](https://thornthimble.shop/collections/miscellaneous-games): Shop board games, card games, party games and strategy games for your next game night. Find unusual tabletop games and gamer gifts at Thorn & Thimble.
-  Updated: 2026-11-28T20:12:39Z
+  Updated: 2026-12-06T22:58:21Z
   Total Products: 636
 - [Ritual Inks](https://thornthimble.shop/collections/ritual-inks): Shop ritual inks for spell writing, petitions and sigils, including Dragon's Blood, Dove's Blood, Bat's Blood and black ink at Thorn & Thimble.
   Updated: 2026-10-21T03:24:44Z
   Total Products: 5
 - [Bones & Animal Oddities](https://thornthimble.shop/collections/bones-animal-curios): Shop animal bones, natural curiosities and oddities for witchcraft, altar displays, crafting and curiosity cabinets. Explore Thorn & Thimble.
-  Updated: 2026-11-20T23:35:59Z
+  Updated: 2026-12-06T22:45:52Z
   Total Products: 43
 - [Curios & Notions](https://thornthimble.shop/collections/curios-notions): Shop witchcraft supplies, bottles, pins and ritual notions for spellwork, crafting and altar practice. Explore the witch’s cabinet at Thorn & Thimble.
-  Updated: 2026-11-03T09:29:13Z
+  Updated: 2026-12-06T22:45:27Z
   Total Products: 27
 - [Witchcraft Books](https://thornthimble.shop/collections/witchcraft-books): Shop witchcraft books on spells, Wicca, green witchcraft and folk magic. Explore practical guides, magical traditions and witchcraft history.
-  Updated: 2026-11-28T03:03:49Z
-  Total Products: 61
+  Updated: 2026-12-06T09:48:49Z
+  Total Products: 63
 - [Celtic Spirituality Books](https://thornthimble.shop/collections/celtic-books): Explore Celtic spirituality books on wisdom, mythology, sacred traditions and connection to nature. Discover thoughtful spiritual reading at Thorn & Thimble.
-  Updated: 2026-11-28T23:03:09Z
+  Updated: 2026-12-06T09:48:49Z
   Total Products: 39
 - [Ancient Mysteries Books](https://thornthimble.shop/collections/ancient-mysteries-books): Explore ancient mysteries and esoteric books, including The Kybalion and The Books of Enoch. Browse spiritual texts, alternative ideas and hidden knowledge.
   Updated: 2026-11-03T09:29:17Z
   Total Products: 9
 - [Crystals Books](https://thornthimble.shop/collections/crystals-books): Explore crystal books and gemstone guides covering identification, symbolism and spiritual uses. Discover reference books for beginners and crystal lovers.
-  Updated: 2026-11-06T09:29:42Z
+  Updated: 2026-12-06T09:29:07Z
   Total Products: 4
 - [Divination Books](https://thornthimble.shop/collections/divination-books): Shop tarot and divination books on card meanings, spreads, symbolism and intuitive reading. Explore beginner guides and deeper studies for your practice.
-  Updated: 2026-11-27T23:11:58Z
-  Total Products: 60
+  Updated: 2026-12-06T09:29:09Z
+  Total Products: 61
 - [Astrology Books](https://thornthimble.shop/collections/astrology-books): Explore astrology books on birth charts, zodiac signs, planetary aspects and transits. Discover beginner guides, reference works and traditional techniques.
-  Updated: 2026-11-27T23:11:58Z
+  Updated: 2026-12-06T09:29:10Z
   Total Products: 15
 - [Angels & Spirit Guide Books](https://thornthimble.shop/collections/angels-books): Explore books on angels, spirit guides, spiritual connection and unseen helpers. Discover folklore, reference works and perspectives on personal guidance.
-  Updated: 2026-11-16T07:14:47Z
+  Updated: 2026-12-06T09:29:11Z
   Total Products: 9
 - [Magick Studies Books](https://thornthimble.shop/collections/magick-studies-books): Explore magick books on ritual, spellwork, chaos magic and magical theory. Discover practical guides and esoteric studies for a deeper reading practice.
-  Updated: 2026-11-26T03:03:19Z
-  Total Products: 73
+  Updated: 2026-12-06T09:48:49Z
+  Total Products: 75
 - [Occultism Books](https://thornthimble.shop/collections/occultism-books): Explore occult books on esoteric philosophy, sacred symbolism, grimoires and ritual traditions. Discover historical studies and practical perspectives.
-  Updated: 2026-11-18T07:06:34Z
+  Updated: 2026-12-06T09:29:14Z
   Total Products: 34
 - [Mysticism Books](https://thornthimble.shop/collections/mysticism-books): Explore mysticism books on spiritual philosophy, consciousness, mystical experience and inner transformation. Find your next read at Thorn & Thimble.
-  Updated: 2026-11-08T18:59:23Z
+  Updated: 2026-12-06T09:29:15Z
   Total Products: 19
 - [Dreams Books](https://thornthimble.shop/collections/dreams-books): Explore dream interpretation books on symbolism, dreamwork and the inner world. Discover psychological and spiritual perspectives for reflective reading.
-  Updated: 2026-11-06T09:29:57Z
+  Updated: 2026-12-06T09:29:17Z
   Total Products: 4
 - [Healing Books](https://thornthimble.shop/collections/healing-books): Explore spiritual healing and self-care books on mindfulness, grief, energy practices and personal wellbeing. Discover reflective reading across traditions.
-  Updated: 2026-11-24T04:24:24Z
+  Updated: 2026-12-06T09:29:18Z
   Total Products: 56
 - [Gaia & Earth Energies Books](https://thornthimble.shop/collections/gaia-books): Explore Earth spirituality and nature magic books on plant lore, natural symbolism and connection to the land. Discover reading inspired by Gaia and nature.
-  Updated: 2026-11-28T23:03:09Z
+  Updated: 2026-12-06T09:29:20Z
   Total Products: 7
 - [Goddess Worship Books](https://thornthimble.shop/collections/goddess-worship-books): Explore goddess worship books on mythology, devotion, sacred feminine traditions and pagan practice. Discover spiritual perspectives across cultures.
-  Updated: 2026-11-06T09:30:00Z
+  Updated: 2026-12-03T09:32:28Z
   Total Products: 7
 - [Candle Spells](https://thornthimble.shop/collections/candle-spells): Shop candle spells and ritual spell candles for protection, love, prosperity and cleansing intentions. Bring candle magic to your altar with Thorn & Thimble.
-  Updated: 2026-11-06T09:30:10Z
+  Updated: 2026-12-06T22:44:24Z
   Total Products: 105
 - [Sacred Oils, Washes & Waters](https://thornthimble.shop/collections/oils-washes-waters): Shop ritual oils, spiritual washes and waters, including Florida Water, for anointing, cleansing rituals and spellwork. Explore Thorn & Thimble.
-  Updated: 2026-11-26T04:16:28Z
+  Updated: 2026-12-06T22:44:22Z
   Total Products: 129
 - [Athames & Bolines](https://thornthimble.shop/collections/athames-bolines): Shop jade athames with owl, tiger and dragon designs for ritual symbolism, ceremonial practice and altar displays. Discover witchcraft tools at Thorn & Thimble.
-  Updated: 2026-11-06T09:30:13Z
+  Updated: 2026-12-06T22:33:12Z
   Total Products: 3
 - [Mystery & Blind Boxes](https://thornthimble.shop/collections/mystery-blind-boxes): Shop witchy mystery boxes, crystal carving blind boxes and crystal-and-oddities mystery bags. Discover surprise gifts for curious souls at Thorn & Thimble.
-  Updated: 2026-10-31T08:29:41Z
+  Updated: 2026-12-06T22:41:35Z
   Total Products: 7
 - [Mojo Bags](https://thornthimble.shop/collections/mojo-bag-spells): Shop mojo bag kits and ritual spell bags centered on luck, prosperity, peace and creativity. Explore intention-focused spiritual supplies at Thorn & Thimble.
-  Updated: 2026-11-06T09:30:23Z
+  Updated: 2026-12-06T22:29:43Z
   Total Products: 49
 - [Gemstone Carvings](https://thornthimble.shop/collections/gemstone-carvings): Shop gemstone and crystal carvings featuring Anubis, Bastet, lucky cats, ankhs and more. Discover carved stone gifts and altar décor at Thorn & Thimble.
-  Updated: 2026-11-21T19:08:18Z
+  Updated: 2026-12-06T23:01:15Z
   Total Products: 29
 - [Leather Journals](https://thornthimble.shop/collections/leather-journals): Shop leather journals for writing, dream records and your Book of Shadows. Discover dragon, moon, pentagram and Tree of Life designs at Thorn & Thimble.
-  Updated: 2026-11-25T12:46:00Z
+  Updated: 2026-12-06T22:32:17Z
   Total Products: 15
 - [Salts, Dirts & Ashes](https://thornthimble.shop/collections/salts-dirts-ashes): Shop ritual salts, graveyard dirt, ashes and curio vials for spellwork, altar use and folk magic. Stock your witch’s cabinet at Thorn & Thimble.
-  Updated: 2026-10-31T08:29:45Z
+  Updated: 2026-12-06T22:45:28Z
   Total Products: 9
 - [Dried Herbs & Flowers](https://thornthimble.shop/collections/dried-herbs-flowers): Shop dried herbs and flowers for witchcraft, spellwork, ritual and botanical crafts. Stock your witch’s cabinet with magical botanicals at Thorn & Thimble.
-  Updated: 2026-11-25T16:34:05Z
+  Updated: 2026-12-06T22:44:27Z
   Total Products: 35
 - [Futhark Rune Sets](https://thornthimble.shop/collections/futhark-rune-sets): Shop Futhark rune sets in amethyst, rose quartz, tiger’s eye and more for rune casting, divination and collecting. Discover gemstone runes at Thorn & Thimble.
-  Updated: 2026-10-12T21:09:08Z
+  Updated: 2026-12-06T22:37:19Z
   Total Products: 10
 - [Resins](https://thornthimble.shop/collections/resins): Shop incense resins including frankincense, myrrh, white copal, benzoin and dragon’s blood for ritual, meditation and aromatic atmosphere at Thorn & Thimble.
-  Updated: 2026-10-12T21:09:08Z
+  Updated: 2026-12-03T09:33:06Z
   Total Products: 5
 - [Dungeons & Dragons](https://thornthimble.shop/collections/dungeons-dragons): Explore Dungeons & Dragons board games and expansions for fantasy adventures. Discover tabletop gaming finds and gifts for D&D fans at Thorn & Thimble.
-  Updated: 2026-10-12T21:09:08Z
+  Updated: 2026-12-06T22:58:11Z
   Total Products: 1
 - [Recommended products (Seguno)](https://thornthimble.shop/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-11-29T00:33:31Z
-  Total Products: 1813
+  Updated: 2026-12-06T23:02:40Z
+  Total Products: 1814
 
 ## Blogs
 
@@ -2938,6 +2952,22 @@
     Updated: 2026-11-28T00:02:32Z
     Author: — Loretta, Human Dark Overlord
     Tags: custom dice, dice, enhance rpg gameplay, games, rpg, rpg accessories, tabletop games, unique dice designs
+  - [Exploring Cottagecore Witchcraft: Nature-Inspired Spell Ingredients](https://thornthimble.shop/blogs/news/exploring-cottagecore-witchcraft-nature-inspired-spell-ingredients): Exploring Cottagecore Witchcraft: Nature-Inspired Spell Ingredients
+    Updated: 2026-11-30T00:09:41Z
+    Author: — Loretta, Human Dark Overlord
+    Tags: cottagecore aesthetics, herbs, nature magic, nature-inspired witchcraft, spell ingredients, spells, witchcraft, witchy gifts
+  - [Enchanting Living Spaces: Deco Ideas for the Mystically Inclined](https://thornthimble.shop/blogs/news/enchanting-living-spaces-deco-ideas-for-the-mystically-inclined): Enchanting Living Spaces: Deco Ideas for the Mystically Inclined
+    Updated: 2026-12-02T00:11:25Z
+    Author: — Loretta, Human Dark Overlord
+    Tags: decor, enchanting living spaces, magical home ideas, mystical decor, spell ingredients, spells, witchcraft, witchy gifts
+  - [The Science Behind the Perfect Die: A Closer Look](https://thornthimble.shop/blogs/news/the-science-behind-the-perfect-die-a-closer-look): The Science Behind the Perfect Die: A Closer Look
+    Updated: 2026-12-05T00:01:55Z
+    Author: — Loretta, Human Dark Overlord
+    Tags: dice, games, gaming dice, how dice affect rpg, perfect die, role playing, rpg, science of dice
+  - [Uncovering the Roots of Herbal Magic: A Guide to Historical Practices](https://thornthimble.shop/blogs/news/uncovering-the-roots-of-herbal-magic-a-guide-to-historical-practices): Uncovering the Roots of Herbal Magic: A Guide to Historical Practices
+    Updated: 2026-12-07T00:08:51Z
+    Author: — Loretta, Human Dark Overlord
+    Tags: discovering herbal magic, herbal spells, herbs, historical herbal practices, magic, spell ingredients, witchcraft, witchy gifts
 
 ## Store Pages
 
