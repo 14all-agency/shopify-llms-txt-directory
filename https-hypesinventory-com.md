@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2025-04-16T15:55:12Z
 - Contact Email: admin@hypesinventory.com
-- Updated At: 2026-11-30T00:56:19.548Z
+- Updated At: 2026-12-07T00:59:07.830Z
 
 ## Products
 
@@ -247,7 +247,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159630348541.webp?v=1775784835
     Price: $13.99 USD
 - [Lip Liner Pencil – PHOFAY Waterproof Long-Lasting Lip Liner](https://hypesinventory.com/products/phofay-lip-liner-pencil-waterproof): Shop lip liner pencil by PHOFAY. Waterproof, long-lasting formula defines, shapes, and contours lips for smooth, precise, and fade-resistant wear.
-  Updated: 2026-11-27T12:13:55Z
+  Updated: 2026-12-04T14:16:16Z
   Vendor: Hypes Inventory
   Product Type: Lip Liner
   Availability: Available
@@ -331,7 +331,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-liquid-blush-pink-liquid-blush-phofay-mousse-lightweight-blush-35159685595389.webp?v=1775784972
     Price: $19.98 USD
 - [Cream and Powder Blush Duo | PHOFAY Buildable Glow](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo): Shop cream and powder blush duo by PHOFAY. Buildable cream and powder blush delivers a smooth, radiant glow with long-lasting, lightweight coverage in one compact.
-  Updated: 2026-11-29T20:16:07Z
+  Updated: 2026-12-06T22:24:50Z
   Vendor: Hypes Inventory
   Product Type: Blush Duo
   Availability: Available
@@ -1878,7 +1878,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-gloss-04-1pcs-lip-gloss-phofay-ultra-glossy-hydrating-lip-gloss-35533954187517.webp?v=1775785322
     Price: $19.15 USD
 - [Hydrating Makeup Primer | Long-Lasting Grip PHOFAY](https://hypesinventory.com/products/hydrating-makeup-primer): Shop hydrating makeup primer by PHOFAY. Lightweight formula grips makeup, smooths skin, and delivers a long-lasting flawless finish all day.
-  Updated: 2026-07-08T21:39:44Z
+  Updated: 2026-11-30T09:40:21Z
   Vendor: Hypes Inventory
   Product Type: Makeup Primer
   Availability: Available
@@ -2868,19 +2868,19 @@
   Updated: 2026-11-13T04:41:19Z
   Total Products: 11
 - [Bag Charms for Purses](https://hypesinventory.com/collections/bag-charms-for-purses): Shop bag charms for purses, keychains, and accessories. Cute, trendy, and gift-ready styles to elevate your bags and everyday look.
-  Updated: 2026-11-25T12:04:02Z
+  Updated: 2026-12-07T00:06:35Z
   Total Products: 29
 - [New Fashion Arrivals ✨](https://hypesinventory.com/collections/new-fashion-arrivals): Shop new fashion arrivals featuring trending women’s activewear, accessories, handbags, jewelry, and stylish everyday fashion.
-  Updated: 2026-11-17T12:38:06Z
+  Updated: 2026-12-04T10:22:45Z
   Total Products: 10
 - [Women’s Activewear Collection](https://hypesinventory.com/collections/womens-activewear): Shop the Women’s Activewear Collection for leggings, workout sets, gym clothing, and stylish activewear designed for comfort.
   Updated: 2026-11-24T09:12:10Z
   Total Products: 35
 - [The Bag Edit](https://hypesinventory.com/collections/bag-edit): Shop The Bag Edit for stylish everyday bags, totes, handbags, and crossbody styles made to elevate your outfits with ease.
-  Updated: 2026-11-28T20:38:55Z
+  Updated: 2026-12-05T11:33:41Z
   Total Products: 32
 - [Mothers Day Gifts](https://hypesinventory.com/collections/mothers-day-gifts): Shop mothers day gifts designed for style and everyday use. Discover elegant bags and thoughtful gift ideas perfect for moms.
-  Updated: 2026-11-28T20:38:55Z
+  Updated: 2026-12-05T11:33:41Z
   Total Products: 9
 
 ## Blogs
