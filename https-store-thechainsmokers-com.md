@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2019-03-07T18:46:46Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-29T01:32:42.688Z
+- Updated At: 2026-12-07T01:06:51.056Z
 
 ## Products
 
@@ -53,7 +53,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [The Chainsmokers Hoodie](https://store.thechainsmokers.com/products/the-chainsmokers-hoodie): Heavy Fleece Hooded Sweatshirt100% U.S. CottonMade in U.S.A.Los Angeles ApparelOversized fit
-  Updated: 2026-11-24T18:02:48Z
+  Updated: 2026-11-29T03:56:06Z
   Vendor: The Chainsmokers
   Product Type: Apparel
   Availability: Available
@@ -74,7 +74,7 @@
     Availability: Available
     Price: $65.00 USD
 - [Grid Tee](https://store.thechainsmokers.com/products/the-chainsmokers-grid-tee): UnisexMade in U.S.A.Los Angeles Apparel100% Cotton
-  Updated: 2026-11-29T01:27:30Z
+  Updated: 2026-12-06T05:48:31Z
   Vendor: The Chainsmokers
   Product Type: Apparel
   Availability: Available
@@ -95,7 +95,7 @@
     Availability: Available
     Price: $35.00 USD
 - [The Chainsmokers Grid Long Sleeve Tee](https://store.thechainsmokers.com/products/copy-of-the-chainsmokers-grid-long-sleeve-tee): UnisexMade in U.S.A.Los Angeles Apparel6.5oz100% Cotton
-  Updated: 2026-11-25T23:13:27Z
+  Updated: 2026-12-06T22:54:46Z
   Vendor: The Chainsmokers
   Product Type: Apparel
   Availability: Available
@@ -115,15 +115,43 @@
   - [2XL](https://store.thechainsmokers.com/products/copy-of-the-chainsmokers-grid-long-sleeve-tee?variant=39691082465342)
     Availability: Available
     Price: $55.00 USD
+- [Oval Tee](https://store.thechainsmokers.com/products/the-chainsmokers-oval-tee-white): UnisexMade in U.S.A.Los Angeles Apparel100% Cotton
+  Updated: 2026-12-02T05:09:52Z
+  Vendor: The Chainsmokers
+  Product Type: SHIRT
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/products/chainsmokers-oval-tee-white_The-Chainsmokers.png?v=1653600266
+  - [S](https://store.thechainsmokers.com/products/the-chainsmokers-oval-tee-white?variant=39718720340030)
+    Availability: Available
+    Price: $35.00 USD
+  - [M](https://store.thechainsmokers.com/products/the-chainsmokers-oval-tee-white?variant=39718720372798)
+    Availability: Available
+    Price: $35.00 USD
+  - [L](https://store.thechainsmokers.com/products/the-chainsmokers-oval-tee-white?variant=39718720405566)
+    Availability: Available
+    Price: $35.00 USD
+  - [XL](https://store.thechainsmokers.com/products/the-chainsmokers-oval-tee-white?variant=39718720438334)
+    Availability: Available
+    Price: $35.00 USD
+  - [2XL](https://store.thechainsmokers.com/products/the-chainsmokers-oval-tee-white?variant=39718720471102)
+    Availability: Available
+    Price: $35.00 USD
+- [TCS Tote Bag](https://store.thechainsmokers.com/products/the-chainsmokers-tcs-tote-bag): 100% Cotton canvas
+  Updated: 2026-12-02T05:10:57Z
+  Vendor: The Chainsmokers
+  Product Type: Tote Bag
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/products/tcs-black-canvas-tote-bag_The-Chainsmokers.png?v=1653601087
+  Price: $20.00 USD
 - [TCS Bucket Hat - Black](https://store.thechainsmokers.com/products/the-chainsmokers-tcs-bucket-hat-black): Select quantities of this item are signed and will be shipped at random. 100% Cotton twillUnstructured, 3 1/2" crown 2" brim One size fits most
-  Updated: 2026-11-24T18:02:47Z
+  Updated: 2026-12-01T22:27:56Z
   Vendor: The Chainsmokers
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/products/TCS-black-bucket-hat_The-Chainsmokers.png?v=1680744599
   Price: $35.00 USD
 - [TCS Bucket Hat - Tan](https://store.thechainsmokers.com/products/copy-of-the-chainsmokers-tcs-bucket-hat-cream): 100% Cotton twillUnstructured, 3 1/2" crown 2" brim One size fits most
-  Updated: 2026-11-24T18:02:47Z
+  Updated: 2026-12-04T22:32:24Z
   Vendor: The Chainsmokers
   Product Type: Hat
   Availability: Available
@@ -151,7 +179,7 @@
     Availability: Available
     Price: $35.00 USD
 - [So Far So Good Grid Long Sleeve - White](https://store.thechainsmokers.com/products/so-far-so-good-grid-long-sleeve): UnisexMade in U.S.A.Los Angeles Apparel100% Cotton
-  Updated: 2026-11-24T18:02:47Z
+  Updated: 2026-11-29T02:53:21Z
   Vendor: The Chainsmokers
   Product Type: Clothing
   Availability: Available
@@ -200,14 +228,14 @@
   Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/products/holographic-sticker-pack_The-Chainsmokers.png?v=1661185500
   Price: $15.00 USD
 - [Pin Set](https://store.thechainsmokers.com/products/the-chainsmokers-pin-set): The Chainsmokers Pins - Set of 2
-  Updated: 2026-11-25T12:16:52Z
+  Updated: 2026-12-04T23:25:13Z
   Vendor: The Chainsmokers
   Product Type: Pin Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/products/TC-pin-set_The-Chainsmokers.png?v=1653600586
   Price: $15.00 USD
 - [Rodeo Houston Hat](https://store.thechainsmokers.com/products/rodeo-houston-hat): Select quantities of this item are signed and will be shipped at random. Features embroidery on front, back and sides. Snapback closure.
-  Updated: 2026-11-25T12:16:51Z
+  Updated: 2026-12-04T23:03:20Z
   Vendor: The Chainsmokers
   Product Type: Hat
   Availability: Available
@@ -256,21 +284,21 @@
     Availability: Available
     Price: $35.00 USD
 - [The Party Never Ends Tote](https://store.thechainsmokers.com/products/the-party-never-ends-tote-bag): The Party Never Ends Tote Bag 100% Cotton canvas
-  Updated: 2026-11-24T18:02:46Z
+  Updated: 2026-12-04T22:20:43Z
   Vendor: The Chainsmokers
   Product Type: Tote Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/files/TOTEUSEME.png?v=1691002366
   Price: $20.00 USD
 - [Disposable Camera](https://store.thechainsmokers.com/products/the-party-never-ends-disposable-camera): The Party Never Ends Disposable Camera, available now!
-  Updated: 2026-11-25T03:50:45Z
+  Updated: 2026-12-04T23:02:11Z
   Vendor: The Chainsmokers
   Product Type: Camera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/files/TPNEDISPOSABLECAMERA.png?v=1690990367
   Price: $30.00 USD
 - [The Party Never Ends Long Sleeve](https://store.thechainsmokers.com/products/the-party-never-ends-long-sleeve-tee): The Party Never Ends - Black Long Sleeve Tee UnisexMade in U.S.A.100% Cotton Please note: some limited units may have tour dates on the back.
-  Updated: 2026-11-28T23:24:57Z
+  Updated: 2026-11-30T19:59:25Z
   Vendor: The Chainsmokers
   Product Type: SHIRT
   Availability: Available
@@ -312,7 +340,7 @@
     Availability: Available
     Price: $40.00 USD
 - [So Far So Good Tracklist Tee](https://store.thechainsmokers.com/products/so-far-so-good-tracklist-black-tee): UnisexMade in U.S.A.Los Angeles Apparel100% Cotton
-  Updated: 2026-11-25T06:30:02Z
+  Updated: 2026-11-29T02:55:37Z
   Vendor: The Chainsmokers
   Product Type: Clothing
   Availability: Available
@@ -339,6 +367,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/files/TCS_11.png?v=1722891638
   Price: $40.00 USD
+- [Texas Koozie](https://store.thechainsmokers.com/products/texas-koozie)
+  Updated: 2026-12-02T05:10:22Z
+  Vendor: The Chainsmokers
+  Product Type: Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/files/TCSTEXASKOOZIE-3.png?v=1762447861
+  Price: $2.50 USD
 - [Everyday Hat](https://store.thechainsmokers.com/products/everyday-hat): The Chainsmokers Everyday Hat in black. Mid Profile, durable plastic snap closure
   Updated: 2026-11-29T00:09:38Z
   Vendor: The Chainsmokers
@@ -347,7 +382,7 @@
   Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/files/TCSECHOHAT-2.png?v=1778253458
   Price: $35.00 USD
 - [Stamp Long Sleeve](https://store.thechainsmokers.com/products/stamp-long-sleeve): The Chainsmokers Stamp Long Sleeve in black with front and back print. 100% Cotton
-  Updated: 2026-11-29T01:29:11Z
+  Updated: 2026-12-06T14:25:26Z
   Vendor: The Chainsmokers
   Product Type: SHIRT
   Availability: Available
@@ -367,32 +402,32 @@
   - [XXL](https://store.thechainsmokers.com/products/stamp-long-sleeve?variant=52644387684641)
     Availability: Available
     Price: $60.00 USD
-- [Mystery Bag](https://store.thechainsmokers.com/products/mystery-bag): Contains 3 mystery items.
-  Updated: 2026-11-27T14:57:58Z
+- [Closer Anniversary White Comfort Colors Tee The Chainsmokers](https://store.thechainsmokers.com/products/closer-anniversary-tee): The Chainsmokers 10 Year Anniversary Closer Tee 100% cotton Comfort Colors tee in white with front print only. This item is a pre-order that will ship in early September.
+  Updated: 2026-12-01T17:14:22Z
   Vendor: The Chainsmokers Store
-  Product Type: 
+  Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/files/TCSMYSTERYBAG.gif?v=1795533694
-  - [S](https://store.thechainsmokers.com/products/mystery-bag?variant=54467080782113)
+  Image: https://cdn.shopify.com/s/files/1/0089/0762/0414/files/TCSCloserTeeBlue.png?v=1786120806
+  - [S](https://store.thechainsmokers.com/products/closer-anniversary-tee?variant=53204222902561)
     Availability: Available
-    Price: $35.00 USD
-  - [M](https://store.thechainsmokers.com/products/mystery-bag?variant=54467080814881)
-    Availability: Available
-    Price: $35.00 USD
-  - [L](https://store.thechainsmokers.com/products/mystery-bag?variant=54467080847649)
-    Availability: Available
-    Price: $35.00 USD
-  - [XL](https://store.thechainsmokers.com/products/mystery-bag?variant=54467080880417)
-    Availability: Available
-    Price: $35.00 USD
-  - [2XL](https://store.thechainsmokers.com/products/mystery-bag?variant=54467080913185)
-    Availability: Available
-    Price: $35.00 USD
+    Price: $40.00 USD
+  - [M](https://store.thechainsmokers.com/products/closer-anniversary-tee?variant=53204222935329)
+    Availability: Not Available
+    Price: $40.00 USD
+  - [L](https://store.thechainsmokers.com/products/closer-anniversary-tee?variant=53204222968097)
+    Availability: Not Available
+    Price: $40.00 USD
+  - [XL](https://store.thechainsmokers.com/products/closer-anniversary-tee?variant=53204223000865)
+    Availability: Not Available
+    Price: $40.00 USD
+  - [2XL](https://store.thechainsmokers.com/products/closer-anniversary-tee?variant=53204223033633)
+    Availability: Not Available
+    Price: $40.00 USD
 
 ## Collections
 
 - [Home page](https://store.thechainsmokers.com/collections/frontpage)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 62
 - [New & Featured](https://store.thechainsmokers.com/collections/new-featured)
   Updated: 2026-11-26T12:02:42Z
@@ -401,49 +436,49 @@
   Updated: 2026-11-26T12:02:42Z
   Total Products: 4
 - [APPAREL](https://store.thechainsmokers.com/collections/apparel)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 79
 - [ACCESSORIES](https://store.thechainsmokers.com/collections/accessories)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 33
 - [MUSIC](https://store.thechainsmokers.com/collections/music)
   Updated: 2026-07-08T21:52:47Z
   Total Products: 3
 - [Hats](https://store.thechainsmokers.com/collections/hats)
-  Updated: 2026-11-26T12:02:42Z
+  Updated: 2026-11-30T22:39:00Z
   Total Products: 19
 - [So Far So Good](https://store.thechainsmokers.com/collections/soearlysogood)
   Updated: 2026-11-25T12:02:00Z
   Total Products: 8
 - [](https://store.thechainsmokers.com/collections/salecollection)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 22
 - [All](https://store.thechainsmokers.com/collections/all)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 136
 - [The Party Never Ends](https://store.thechainsmokers.com/collections/the-party-never-ends)
-  Updated: 2026-11-26T12:02:42Z
+  Updated: 2026-12-01T12:02:57Z
   Total Products: 9
 - [Best Sellers](https://store.thechainsmokers.com/collections/best-sellers)
-  Updated: 2026-11-26T12:02:42Z
+  Updated: 2026-12-01T12:02:57Z
   Total Products: 8
 - [No Hard Feelings](https://store.thechainsmokers.com/collections/no-hard-feelings)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 7
 - [T-Shirts](https://store.thechainsmokers.com/collections/t-shirts)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 48
 - [Outerwear](https://store.thechainsmokers.com/collections/outerwear)
-  Updated: 2026-11-25T12:02:00Z
+  Updated: 2026-11-29T12:02:52Z
   Total Products: 17
 - [The Chainsmokers & Kim Petras](https://store.thechainsmokers.com/collections/the-chainsmokers-x-kim-petras)
   Updated: 2026-07-08T21:52:48Z
   Total Products: 2
 - [UPSELL](https://store.thechainsmokers.com/collections/upsell)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-02T12:04:48Z
   Total Products: 4
 - [Echo Collection](https://store.thechainsmokers.com/collections/echo-collection)
-  Updated: 2026-11-28T12:04:12Z
+  Updated: 2026-12-01T12:02:57Z
   Total Products: 3
 
 ## Store Pages
