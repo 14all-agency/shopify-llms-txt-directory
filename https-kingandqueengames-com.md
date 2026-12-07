@@ -8,7 +8,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-03-10T03:15:18Z
 - Contact Email: david@kingandqueengames.com
-- Updated At: 2026-11-29T00:56:56.941Z
+- Updated At: 2026-12-07T00:50:50.177Z
 
 King And Queen Games, llc
 
@@ -1680,8 +1680,8 @@ King And Queen Games, llc
   Updated: 2026-10-25T11:14:11Z
   Total Products: 19
 - [Lorcana Booster Boxes](https://kingandqueengames.com/collections/lorcana-booster-boxes): Everything You Need to Know About Lorcana Booster Boxes Lorcana Booster Boxes What Are Lorcana Booster Boxes? Lorcana Booster Boxes are a vital part of the  card game experience. They contain multiple booster packs, each filled with cards that players can use to build their decks. Because these boxes offer a wide variety of cards, they are perfect for collectors and players alike who want to enhance their gameplay. Additionally, each box can hold exclusive or rare cards that are hard to find elsewhere. Therefore, purchasing a Lorcana Booster Box is often an exciting adventure for card enthusiasts. Why Should You Buy Lorcana Booster Boxes? Buying Lorcana Booster Boxes is beneficial for several reasons. First, they provide a great value since you receive multiple booster packs at a lower price compared to buying them individually. However, the thrill of opening packs and discovering new cards adds to the overall enjoyment. Many players find that these boxes help them improve their strategies by providing access to diverse cards, making gameplay more competitive. So, whether you are a seasoned player or a newcomer, having a Lorcana Booster Box can elevate your card-playing experience. - King And Queen Games
-  Updated: 2026-08-01T05:23:01Z
-  Total Products: 6
+  Updated: 2026-12-05T03:35:56Z
+  Total Products: 7
 - [Accessories Products Dice Playmates Card Sleeves](https://kingandqueengames.com/collections/accessories-products): Accessories Products Dice Playmates Card Sleeves. Explore Online Accessories to Elevate Your StyleAccessories, Playmats, Card Sleeves, Dice, Ect.Quality and AffordabilityWhen shopping for online accessories, quality and affordability are crucial. Most online stores provide detailed product descriptions, including material and care instructions, which help in making informed decisions. Because of this transparency, you can buy trendy accessories without breaking the bank, ensuring you get the best value for your money. - King And Queen Games
   Updated: 2026-11-01T19:50:36Z
   Total Products: 22
@@ -1698,11 +1698,11 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:17:33Z
   Total Products: 4
 - [Smart Products Filter Index - Do not delete](https://kingandqueengames.com/collections/globofilter-best--products-index): - King And Queen Games
-  Updated: 2026-11-28T10:35:39Z
-  Total Products: 376
+  Updated: 2026-12-05T03:49:04Z
+  Total Products: 388
 - [Pokemon Singles](https://kingandqueengames.com/collections/single--cards): Buy Pokémon singles online at King And Queen Games. Shop rare holos, full arts, alt arts, and competitive staples from every set and expansion.
-  Updated: 2026-11-28T10:35:39Z
-  Total Products: 167
+  Updated: 2026-12-03T20:14:30Z
+  Total Products: 176
 - [Lorcana Singles](https://kingandqueengames.com/collections/japanese-lorcana-singles): Shop individual Lorcana  cards at King And Queen Games. Find rare and common singles to complete your Disney Lorcana TCG collection.
   Updated: 2026-10-27T04:29:01Z
   Total Products: 15
@@ -1710,8 +1710,8 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:22:37Z
   Total Products: 12
 - [Japanese Pokemon Booster Boxes](https://kingandqueengames.com/collections/japanese-pokemon-booster-boxes): Buy authentic Japanese Pokémon booster boxes at King And Queen Games. Exclusive cards, unique artwork & earlier releases than English sets.
-  Updated: 2026-08-01T05:27:07Z
-  Total Products: 23
+  Updated: 2026-12-05T03:48:20Z
+  Total Products: 25
 - [Best Sellers](https://kingandqueengames.com/collections/best-sellers): Best Sellers Discover our most popular products, chosen by collectors and players alike. Our Best Sellers Collection features the items customers come back for again and again—trusted favorites known for their quality, demand, and value. From highly sought-after sealed products to standout singles and limited releases, this collection highlights what’s trending right now. Whether you’re expanding your collection, chasing key pulls, or picking up a proven favorite, these top- items represent the best of what we offer. Shop with confidence knowing these products are customer-, consistently in demand, and ready to ship. - King And Queen Games
   Updated: 2026-11-23T07:52:30Z
   Total Products: 12
@@ -1722,14 +1722,14 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:19:15Z
   Total Products: 1
 - [New Arrivals ￼](https://kingandqueengames.com/collections/new-arrivals): Discover the latest  card game releases at King And Queen Games. Shop new Pokémon, MTG, Yu-Gi-Oh!, One Piece, and Lorcana products as they arrive.
-  Updated: 2026-11-23T07:52:30Z
-  Total Products: 25
+  Updated: 2026-12-05T03:48:20Z
+  Total Products: 37
 - [[XCloud Search app] All products](https://kingandqueengames.com/collections/cloud-search-all-products): This collection is used by the XCloud Search & Product Filter app (https://apps.shopify.com/cloudsearch) to query information about products in your store.Please do not edit or delete this collection (unless you've removed the app in which case you can safely delete it). - King And Queen Games
-  Updated: 2026-11-28T10:35:39Z
-  Total Products: 376
+  Updated: 2026-12-05T03:49:04Z
+  Total Products: 388
 - [Pokémon  Card Game Products](https://kingandqueengames.com/collections/all-pokemon-cards): Shop authentic Pokémon TCG products including booster boxes, elite trainer boxes, single cards, and sealed packs. Premium Japanese and English cards for collectors and players.
-  Updated: 2026-11-28T10:35:39Z
-  Total Products: 240
+  Updated: 2026-12-05T03:48:20Z
+  Total Products: 251
 - [Yu-Gi-OH Singles](https://kingandqueengames.com/collections/yu-gi-oh): Shop authentic Yu-Gi-Oh  cards and singles. Find rare cards, competitive staples, and collectible Yu-Gi-Oh TCG products at King And Queen Games.
   Updated: 2026-11-01T14:32:32Z
   Total Products: 32
@@ -1737,8 +1737,8 @@ King And Queen Games, llc
   Updated: 2026-08-01T05:20:01Z
   Total Products: 2
 - [All Products](https://kingandqueengames.com/collections/all-products): Your ultimate destination for  card games and collectibles. Explore the full King And Queen Games catalog — featuring Japanese and English Pokémon booster boxes, singles, Yu-Gi-Oh!, Dragon Ball Super, Disney Lorcana, One Piece, and accessories. Whether you're a collector or a player, everything you need is here.
-  Updated: 2026-11-28T10:35:39Z
-  Total Products: 316
+  Updated: 2026-12-05T03:49:04Z
+  Total Products: 328
 - [One-Piece Single Cards](https://kingandqueengames.com/collections/one-piece-single-cards): Shop One Piece single cards at King and Queen Games. Browse rare, holo, and playable singles from all One Piece Card Game sets — perfect for collectors and competitive players. Fast shipping and premium selection.
   Updated: 2026-10-29T03:12:43Z
   Total Products: 38
@@ -2050,6 +2050,15 @@ King And Queen Games, llc
     Author: King And Queen Games
   - [Navigating the Pokemon Card Market How Japanese and Chinese Booster Boxes Shape Collection Strategies](https://kingandqueengames.com/blogs/news/navigating-the-pokemon-card-market-how-japanese-and-chinese-booster-boxes-shape-collection-strategies): Navigating the Pokemon Card Market How Japanese and Chinese Booster Boxes Shape Collection Strategies
     Updated: 2026-11-27T00:10:15Z
+    Author: King And Queen Games
+  - [Discover the Popularity of Japanese Pokemon Booster Boxes in the USA and Chinese Pokemon Cards](https://kingandqueengames.com/blogs/news/discover-the-popularity-of-japanese-pokemon-booster-boxes-in-the-usa-and-chinese-pokemon-cards): Discover the Popularity of Japanese Pokemon Booster Boxes in the USA and Chinese Pokemon Cards
+    Updated: 2026-11-30T00:26:02Z
+    Author: King And Queen Games
+  - [How to Choose Between Japanese Pokemon Booster Boxes and Chinese Cards for Your Collection](https://kingandqueengames.com/blogs/news/how-to-choose-between-japanese-pokemon-booster-boxes-and-chinese-cards-for-your-collection): How to Choose Between Japanese Pokemon Booster Boxes and Chinese Cards for Your Collection
+    Updated: 2026-12-04T00:10:21Z
+    Author: King And Queen Games
+  - [A Persuasive Look at Japanese Pokemon Booster Boxes for US Collectors](https://kingandqueengames.com/blogs/news/a-persuasive-look-at-japanese-pokemon-booster-boxes-for-us-collectors): A Persuasive Look at Japanese Pokemon Booster Boxes for US Collectors
+    Updated: 2026-12-07T00:27:12Z
     Author: King And Queen Games
 
 ## Store Pages
