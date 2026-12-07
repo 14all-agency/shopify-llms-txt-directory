@@ -6,19 +6,19 @@
 - Timezone: Europe/London
 - Created At: 2026-06-11T12:06:01Z
 - Contact Email: noreply@cohorted.co.uk
-- Updated At: 2026-11-30T00:29:59.661Z
+- Updated At: 2026-12-07T00:30:25.862Z
 
 ## Products
 
 - [Mystery Beauty Box UK | £100+ Beauty & Skincare](https://mysterybeautyboxes.co.uk/products/mystery-beauty-box): Shop our Mystery Beauty Box UK packed with £100+ of skincare, makeup and beauty favourites. Premium surprises, authentic products and tracked UK delivery.
-  Updated: 2026-11-30T00:09:35Z
+  Updated: 2026-12-06T13:46:46Z
   Vendor: Mystery Beauty Boxes
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1053/9460/2321/files/Mystery_beauty_box_bundle.png?v=1787659008
   Price: £18.99 GBP
 - [MBB Best Mystery Beauty Box](https://mysterybeautyboxes.co.uk/products/the-luxe-mystery-beauty-box): Explore the excitement of beauty with our Mystery Beauty Box – a curated collection of premium cosmetics and skincare products. Each box promises a unique adventure, introducing you to a diverse range of high-quality beauty items. Perfect for enthusiasts and novices alike, discover new favourites and hidden gems in the world of beauty.
-  Updated: 2026-10-19T18:12:45Z
+  Updated: 2026-12-02T08:30:35Z
   Vendor: Mystery Beauty Boxes
   Product Type: 
   Availability: Available
@@ -52,7 +52,7 @@
   Updated: 2026-06-24T13:03:41Z
   Total Products: 1
 - [The Mystery Beauty Box](https://mysterybeautyboxes.co.uk/collections/mystery-beauty-boxes): Shop Mystery Beauty Boxes UK packed with skincare, makeup, haircare and premium beauty surprises. Discover authentic products, gifts and incredible value.
-  Updated: 2026-11-29T12:39:15Z
+  Updated: 2026-12-06T12:33:34Z
   Total Products: 2
 - [The Fragrance Box](https://mysterybeautyboxes.co.uk/collections/nail-polish): Rich colors that last, without any of the toxic ingredients typically found in nail polish. ♡
   Updated: 2026-06-24T13:03:42Z
@@ -360,6 +360,18 @@
     Updated: 2026-11-27T09:03:48Z
     Author: The MBB Team
     Tags: affordable beauty, affordable beauty box, beauty, beauty box gift, beauty gift, beauty subscription service, best mystery beauty box, birthday gift, christmas gift, gift, gift mystery beauty box, mystery, mystery beauty box, skincare box, surprise beauty box, surprise package, unique gift ideas, valentines gift
+  - [What is the Perfect Mystery Beauty Box for Valentine's Day?](https://mysterybeautyboxes.co.uk/blogs/news/what-is-the-perfect-mystery-beauty-box-for-valentines-day): What is the Perfect Mystery Beauty Box for Valentine's Day?
+    Updated: 2026-11-30T09:07:19Z
+    Author: The MBB Team
+    Tags: affordable beauty box, beauty, beauty box, beauty box gift, beauty gift, best mystery beauty box, best mystery boxes, birthday gift, christmas gift, gift ideas, gift mystery beauty box, luxury beauty gifts, mystery, mystery beauty box, self-care treats, surprise beauty box, valentine's day, valentines gift
+  - [How to Pick an Affordable Gift Mystery Beauty Box for a Birthday?](https://mysterybeautyboxes.co.uk/blogs/news/how-to-pick-an-affordable-gift-mystery-beauty-box-for-a-birthday): How to Pick an Affordable Gift Mystery Beauty Box for a Birthday?
+    Updated: 2026-12-02T09:04:36Z
+    Author: The MBB Team
+    Tags: affordable beauty, affordable beauty box, beauty, beauty box gift, beauty gift, beauty subscription boxes, best mystery beauty box, birthday gift, birthday gifts, budget-friendly beauty gifts, christmas gift, gift, gift mystery beauty box, mystery beauty box, mystery boxes, surprise beauty box, unique gift ideas, valentines gift
+  - [Are Surprise Beauty Boxes the Solution to Birthday Gift Dilemmas?](https://mysterybeautyboxes.co.uk/blogs/news/are-surprise-beauty-boxes-the-solution-to-birthday-gift-dilemmas): Are Surprise Beauty Boxes the Solution to Birthday Gift Dilemmas?
+    Updated: 2026-12-04T09:04:55Z
+    Author: The MBB Team
+    Tags: affordable beauty box, beauty, beauty box gift, beauty gift, beauty gifts, best mystery beauty box, birthday gift, birthday presents, christmas gift, gift ideas, gift mystery beauty box, mystery, mystery beauty box, subscription beauty box, surprise beauty box, surprise boxes, unique gift boxes, valentines gift
 - [News](https://mysterybeautyboxes.co.uk/blogs/news-1)
   - [The truth about self-care](https://mysterybeautyboxes.co.uk/blogs/news-1/the-truth-about-self-care)
     Updated: 2026-06-17T15:23:05Z
