@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-28T13:02:33Z
 - Contact Email: yasarrolande561@gmail.com
-- Updated At: 2026-11-29T01:44:29.364Z
+- Updated At: 2026-12-07T00:18:19.572Z
 
 ## Products
 
@@ -1573,6 +1573,15 @@
     Author: Mossaline
   - [Transform Cozy Cottage Decor with Mossaline™ Silicone Feeding Set and Charming Rustic Accents](https://mossaline.shop/blogs/news/transform-cozy-cottage-decor-with-mossaline™-silicone-feeding-set-and-charming-rustic-accents): Transform Cozy Cottage Decor with Mossaline™ Silicone Feeding Set and Charming Rustic Accents
     Updated: 2026-11-25T11:04:34Z
+    Author: Mossaline
+  - [Cozy Cottage Decor Ideas for an Enchanting Autumn with Mossaline Framed Halloween Ghosts Paintings](https://mossaline.shop/blogs/news/cozy-cottage-decor-ideas-for-an-enchanting-autumn-with-mossaline-framed-halloween-ghosts-paintings): Cozy Cottage Decor Ideas for an Enchanting Autumn with Mossaline Framed Halloween Ghosts Paintings
+    Updated: 2026-11-30T11:04:17Z
+    Author: Mossaline
+  - [Mossaline™ Terracotta Owl Set: Cozy Cottage Decor Ideas for Rustic Home Accents and Fall Mantel Styling](https://mossaline.shop/blogs/news/mossaline™-terracotta-owl-set-cozy-cottage-decor-ideas-for-rustic-home-accents-and-fall-mantel-styling): Mossaline™ Terracotta Owl Set: Cozy Cottage Decor Ideas for Rustic Home Accents and Fall Mantel Styling
+    Updated: 2026-12-01T11:03:26Z
+    Author: Mossaline
+  - [11 Cozy Cottagecore Home Decor Ideas Using Mossaline Forged Iron Ring Taper Candle Holders for Warm Minimalist and Rustic Touch This Fall](https://mossaline.shop/blogs/news/11-cozy-cottagecore-home-decor-ideas-using-mossaline-forged-iron-ring-taper-candle-holders-for-warm-minimalist-and-rustic-touch-this-fall): 11 Cozy Cottagecore Home Decor Ideas Using Mossaline Forged Iron Ring Taper Candle Holders for Warm Minimalist and Rustic Touch This Fall
+    Updated: 2026-12-02T11:04:34Z
     Author: Mossaline
 
 ## Store Pages
