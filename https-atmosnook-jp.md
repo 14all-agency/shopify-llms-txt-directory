@@ -6,24 +6,24 @@
 - Timezone: Asia/Tokyo
 - Created At: 2026-06-18T04:40:24Z
 - Contact Email: atmosnook@atmosnook.com
-- Updated At: 2026-11-29T03:44:27.156Z
+- Updated At: 2026-12-07T01:09:53.136Z
 
 ## Products
 
 - [スマートタグ一体型 車載充電器｜BOOMPODS TAG CAR CHARGER](https://atmosnook.jp/products/boompods-tag-car-charger): BOOMPODS TAG CAR CHARGERは、車内で使う充電器と、駐車位置を探すためのスマートタグを一体にしたアイテムです。シガーソケットに差し込んで使い、車内でスマートフォンなどを充電できます。 対応モデル 車の位置確認に使うスマートフォンに合わせて、iPhoneの「探す」を使う方はApple版、Google Find Hubを使う方はAndroid版をお選びください。 特長 内蔵バッテリーを備え、エンジン停止後もトラッカー機能を利用できます。 スマートフォンから車の位置を確認でき、広い駐車場での車探しをサポートします。 Apple版はUSB-AとUSB-Cの2ポートを搭載し、2台同時充電に対応します。 ※位置情報の更新は周囲の対応端末や通信環境により異なります。盗難防止を保証する製品ではありません。
-  Updated: 2026-11-29T03:43:20Z
+  Updated: 2026-12-07T00:47:46Z
   Vendor: AtmosNook
   Product Type: スマートタグ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/shopping_232d545b-d92f-465c-b16c-f8e9f382a79f.webp?v=1795919958
   - [Apple](https://atmosnook.jp/products/boompods-tag-car-charger?variant=53604964794552)
     Availability: Available
-    Price: ￥7,620.00 JPY
+    Price: ￥5,110.00 JPY
   - [Android](https://atmosnook.jp/products/boompods-tag-car-charger?variant=53604964827320)
     Availability: Available
-    Price: ￥7,620.00 JPY
+    Price: ￥5,110.00 JPY
 - [BOOMPODS TAG RECHARGEABLE](https://atmosnook.jp/products/boompods-tag-rechargeable): BOOMPODS TAG RECHARGEABLEは、Apple「探す」に対応した充電式スマートタグです。鍵・バッグ・スーツケースなどに取り付けておけば、iPhoneなどの「探す」アプリから持ち物の場所を確認できます。特長 Apple「探す」ネットワークに対応。Bluetoothの通信範囲外でも、周囲の対応するApple製デバイスを通じて探す手助けをします。 アプリからタグの音を鳴らせるため、身近な場所で見失った持ち物も探しやすくなります。 USB-Cで繰り返し充電可能。フル充電で約6か月使用できます。 IPX7の防水性能。重さ約8.7gの軽量設計です。 ※Apple「探す」に対応する端末が必要です。位置情報の更新は周囲の対応端末や通信環境により異なります。
-  Updated: 2026-11-29T03:06:30Z
+  Updated: 2026-12-05T11:05:46Z
   Vendor: AtmosNook
   Product Type: 
   Availability: Available
@@ -31,29 +31,29 @@
   - [ブラック](https://atmosnook.jp/products/boompods-tag-rechargeable?variant=53604961845432)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tag_main-28.jpg?v=1793763844
-    Price: ￥2,410.00 JPY
+    Price: ￥2,080.00 JPY
   - [ホワイト](https://atmosnook.jp/products/boompods-tag-rechargeable?variant=53604961878200)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tag_main-29.jpg?v=1793763843
-    Price: ￥2,410.00 JPY
+    Price: ￥2,080.00 JPY
   - [イエロー](https://atmosnook.jp/products/boompods-tag-rechargeable?variant=53604961910968)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tag_main-30.jpg?v=1793763843
-    Price: ￥2,410.00 JPY
+    Price: ￥2,080.00 JPY
   - [パープル](https://atmosnook.jp/products/boompods-tag-rechargeable?variant=53604961943736)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tag_main-32.jpg?v=1793763843
-    Price: ￥2,410.00 JPY
+    Price: ￥2,080.00 JPY
   - [ピンク](https://atmosnook.jp/products/boompods-tag-rechargeable?variant=53604961976504)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tag_main-31.jpg?v=1793763843
-    Price: ￥2,410.00 JPY
+    Price: ￥2,080.00 JPY
   - [ブルー](https://atmosnook.jp/products/boompods-tag-rechargeable?variant=53604962009272)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tag_main-33.jpg?v=1793763843
-    Price: ￥2,410.00 JPY
+    Price: ￥2,080.00 JPY
 - [ZERO](https://atmosnook.jp/products/zero): BOOMPODS ZEROは、重さ約36gの手のひらサイズに音楽を詰め込んだポータブルBluetoothスピーカーです。バッグやポーチに収まりやすく、部屋から屋外まで気軽に持ち歩けます。特長 30mmのスピーカーユニットと3W出力による、コンパクトながらクリアなサウンド。 IPX6の防水性能を備え、キッチンや浴室、屋外など水しぶきがかかる場所でも使えます。 フル充電で約5時間再生できます（音量70%時）。USB-C充電に加え、ワイヤレス充電にも対応します。 Bluetooth接続でハンズフリー通話にも対応します。 本体サイズは約40.5 × 40.5 × 39mm。小さく軽いので、好きな場所へ音楽を連れて行けます。※IPX6は完全防水ではありません。水中での使用は避けてください。再生時間は使用条件によって変わります。
-  Updated: 2026-11-29T03:06:30Z
+  Updated: 2026-12-04T06:41:43Z
   Vendor: AtmosNook
   Product Type: 
   Availability: Available
@@ -61,45 +61,45 @@
   - [ブラック](https://atmosnook.jp/products/zero?variant=53604979146936)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-01.jpg?v=1793763989
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [ホワイト](https://atmosnook.jp/products/zero?variant=53604979179704)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-02.jpg?v=1793763989
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [イエロー](https://atmosnook.jp/products/zero?variant=53604979212472)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-06.jpg?v=1793763988
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [ピンク](https://atmosnook.jp/products/zero?variant=53604979245240)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-11.jpg?v=1793763989
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [ブルー](https://atmosnook.jp/products/zero?variant=53604979278008)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-05.jpg?v=1793763989
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [オレンジ](https://atmosnook.jp/products/zero?variant=53604979310776)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-09.jpg?v=1793763988
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [ネイビーブルー](https://atmosnook.jp/products/zero?variant=53604979343544)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-12.jpg?v=1793763989
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [レッド](https://atmosnook.jp/products/zero?variant=53604979376312)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-03.jpg?v=1793763988
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [グリーン](https://atmosnook.jp/products/zero?variant=53604979409080)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-04.jpg?v=1793763989
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [ライム](https://atmosnook.jp/products/zero?variant=53604979441848)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/zero_main-10.jpg?v=1793763988
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
 - [ZERO #tide](https://atmosnook.jp/products/zero-tide): BOOMPODS ZERO #tideは、重さ約36gの手のひらサイズで音楽を楽しめるポータブルBluetoothスピーカーです。コンパクトな本体を、部屋でも外出先でも気軽に持ち歩けます。特長 30mmのスピーカーユニットと3W出力によるクリアなサウンド。 対応する2台をペアリングすれば、左右に音が広がるステレオ再生を楽しめます。 IPX6の防水性能を備え、キッチンや浴室、屋外など水しぶきがかかる場所でも使えます。 USB-C充電で約5時間再生できます（音量70%時）。 本体サイズは約40.5 × 40.5 × 39mm。お気に入りの色を選んで、好きな場所へ音楽を持ち出せます。※IPX6は完全防水ではありません。水中での使用は避けてください。再生時間は使用条件によって変わります。
-  Updated: 2026-11-29T03:06:30Z
+  Updated: 2026-11-30T00:47:20Z
   Vendor: AtmosNook
   Product Type: 
   Availability: Available
@@ -107,29 +107,29 @@
   - [tideblue](https://atmosnook.jp/products/zero-tide?variant=53604981604536)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tide_main-18.jpg?v=1793764603
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [シースプレイ](https://atmosnook.jp/products/zero-tide?variant=53604981637304)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tide_main-14.jpg?v=1793764603
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [whitesand](https://atmosnook.jp/products/zero-tide?variant=53604981670072)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tide_main-15.jpg?v=1793764603
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [aquamarine](https://atmosnook.jp/products/zero-tide?variant=53604981702840)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tide_main-17.jpg?v=1793764604
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [seaform](https://atmosnook.jp/products/zero-tide?variant=53604981735608)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tide_main-16.jpg?v=1793764603
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
   - [blackatlantic](https://atmosnook.jp/products/zero-tide?variant=53604981768376)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/tide_main-19.jpg?v=1793764604
-    Price: ￥3,110.00 JPY
+    Price: ￥2,610.00 JPY
 - [sound flare](https://atmosnook.jp/products/sound-flare): sound flareは、LEDライトを備えたコンパクトなBluetoothスピーカーです。専用アプリで光の色やLEDライトを調整でき、2台をつないだステレオサウンドにも対応しています。 製品仕様型番：BMP-1-012内蔵バッテリー：600mAh リチウムポリマーバッテリーサイズ：(D)5 × (W)5 × (H)4.8cm重量：約30g稼働時間目安：約5時間（70%出力）充電時間：約2.5時間充電端子：Type-C通信方式：Bluetooth 5.3アプリ互換性：iOS 14以上／Android 9.0以上同梱物：本体／充電ケーブル／取扱説明書付き保証書 カラー：ブラック、ホワイト、レッド、ブルー、イエロー、オレンジ、ライム、ピンク
-  Updated: 2026-11-29T03:06:31Z
+  Updated: 2026-12-04T06:41:48Z
   Vendor: AtmosNook
   Product Type: 
   Availability: Available
@@ -137,37 +137,44 @@
   - [ブラック](https://atmosnook.jp/products/sound-flare?variant=54008377442488)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-20.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
   - [ホワイト](https://atmosnook.jp/products/sound-flare?variant=54008377475256)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-21.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
   - [レッド](https://atmosnook.jp/products/sound-flare?variant=54008377508024)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-22.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
   - [ブルー](https://atmosnook.jp/products/sound-flare?variant=54008377540792)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-23.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
   - [イエロー](https://atmosnook.jp/products/sound-flare?variant=54008377573560)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-24.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
   - [オレンジ](https://atmosnook.jp/products/sound-flare?variant=54008377606328)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-25.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
   - [ライム](https://atmosnook.jp/products/sound-flare?variant=54008377639096)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-26.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
   - [ピンク](https://atmosnook.jp/products/sound-flare?variant=54008377671864)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/soundflare_main-27.jpg?v=1793764807
-    Price: ￥5,110.00 JPY
+    Price: ￥3,610.00 JPY
+- [Sportpods Vibe Swim](https://atmosnook.jp/products/sportpods-vibe-swim): 水泳と陸上で使い分ける、2つの再生モード プールではMP3モード。 事前にイヤホン本体へ保存した音楽を再生するので、水泳中にスマホを持ち込む必要はありません。 陸上ではBluetoothモード。 スマホとつなぎ、散歩や通勤でいつもの音楽や通話を楽しめます。耳をふさがないオープンイヤー設計で、Bluetoothではマルチポイント接続にも対応します。 製品仕様 項目 仕様 型番・カラー BMP-5-013-002／ホワイト サイズ 奥行4.7 × 幅12 × 高さ13.2 cm 重量 約29 g 防水等級 IPX8 使用可能な水深 最大2m 通信方式 Bluetooth 6.0 内蔵ストレージ 8 GB 対応音楽形式 WMA／FLAC／WAV／MP3 連続再生時間の目安 約10〜12時間（音量70%時） 充電時間 約2時間 充電ケーブル USB Type-C → マグネット端子 内蔵バッテリー 220 mAh リチウムポリマーバッテリー 同梱物 本体、充電ケーブル、取扱説明書付き保証書、耳栓 よくあるご質問 水泳中に音楽配信アプリの曲は聴けますか？ 水泳中は、本体に事前に保存した音楽ファイルをMP3モードで再生します。配信アプリ内のオフライン保存データは、そのまま本体へ移せません。MP3、WMA、FLAC、WAVの音楽ファイルをご用意ください。 本体に曲を入れるにはどうすればいいですか？ 対応する音楽ファイルを用意し、イヤホン本体の内蔵ストレージへ保存します。接続と転送の手順は、同梱の取扱説明書をご確認ください。 海や温水プールでも使えますか？ 通常のプールでの水泳に対応しています。海水や温水での利用をお考えの場合は、使用前にお問い合わせください。
+  Updated: 2026-12-06T10:11:06Z
+  Vendor: AtmosNook
+  Product Type: イヤホン
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/main_82207bc6-9c0f-4455-a922-1cec58af8c14.jpg?v=1793781278
+  Price: ￥9,020.00 JPY
 - [JETPOD Pro](https://atmosnook.jp/products/jetpod-pro): JETPOD Proは、コンパクトな充電式ハンディファンです。約100g、高さ85mmの本体で、風量は5段階（1・2・3・4・ターボ）に切り替えられます。長さを調整できるストラップを付属しています。 製品仕様型番：BMP-5-014内蔵バッテリー：2400mAh リチウムバッテリーサイズ：(D)43.5(29) × (W)25(23) × (H)85mm重量：約100g稼働時間目安：①約3時間15分／②約2時間10分／③約1時間45分／④約1時間25分／⑤約60分※満充電時の目安です。使用環境により異なります。風量切替：5段階（1・2・3・4・ターボ）充電時間：約3時間充電端子：Type-Cカラー：シルバー／ダークグレー／ブルー／パープル同梱物：本体／充電ケーブル／ストラップ／取扱説明書付き保証書
-  Updated: 2026-11-29T03:06:31Z
+  Updated: 2026-12-04T06:41:39Z
   Vendor: AtmosNook
   Product Type: 
   Availability: Available
@@ -177,7 +184,7 @@
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/ec_main-40.jpg?v=1793782561
     Price: ￥7,620.00 JPY
   - [パープル](https://atmosnook.jp/products/jetpod-pro?variant=54008378032312)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/ec_main-41.jpg?v=1793782561
     Price: ￥7,620.00 JPY
   - [シルバー](https://atmosnook.jp/products/jetpod-pro?variant=54008378065080)
@@ -189,7 +196,7 @@
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/ec_main-38.jpg?v=1793782561
     Price: ￥7,620.00 JPY
 - [BOOMPODS TAG UNIVERSAL](https://atmosnook.jp/products/boompods-tag-universal): BOOMPODS TAG UNIVERSALは、Apple「探す」とGoogle Find Hubに対応した充電式スマートタグです。持ち物や使い方に合わせて、キーホルダータイプ・カードタイプの2種類からお選びいただけます。 より詳しい製品情報はこちら 特長 iPhone・iPad・MacではApple「探す」、AndroidではGoogle Find Hubに対応します。 繰り返し使える充電式。ワイヤレス充電に対応し、フル充電で約5か月使用できます。 アプリからタグの音を鳴らして、身近な場所での探し物をサポートします。 IPX7の防水性能を備えています。 タイプを選ぶ キーホルダータイプ：鍵やバッグに付けやすいキーホルダー型です。 カードタイプ：財布や社員証などに適したカード型です。 ご購入前に「タイプ」でご希望の形状をご選択ください。 ※ご使用前に、選択した端末の「探す」またはFind Hubの対応状況をご確認ください。位置情報の更新は周囲の対応端末や通信環境により異なります。
-  Updated: 2026-11-29T03:06:31Z
+  Updated: 2026-12-04T15:06:13Z
   Vendor: AtmosNook
   Product Type: 
   Availability: Available
@@ -197,23 +204,36 @@
   - [キーホルダータイプ](https://atmosnook.jp/products/boompods-tag-universal?variant=54711331061944)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/universal_main-34.jpg?v=1793763629
-    Price: ￥4,110.00 JPY
+    Price: ￥3,190.00 JPY
   - [カードタイプ](https://atmosnook.jp/products/boompods-tag-universal?variant=54711343513784)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0965/0094/0984/files/universal_main-35.jpg?v=1793763709
-    Price: ￥4,110.00 JPY
+    Price: ￥3,190.00 JPY
 
 ## Collections
 
 - [すべての商品](https://atmosnook.jp/collections/frontpage)
-  Updated: 2026-11-29T03:40:58Z
-  Total Products: 8
+  Updated: 2026-12-06T12:17:01Z
+  Total Products: 9
 - [スピーカー](https://atmosnook.jp/collections/speaker)
-  Updated: 2026-11-29T03:06:30Z
+  Updated: 2026-11-30T00:47:22Z
   Total Products: 3
 - [スマートタグ](https://atmosnook.jp/collections/smart-tag)
-  Updated: 2026-11-29T03:06:30Z
-  Total Products: 4
+  Updated: 2026-12-06T12:17:01Z
+  Total Products: 5
+
+## Blogs
+
+- [AtmosNookマガジン｜暮らしを便利にするガジェットの選び方と使い方](https://atmosnook.jp/blogs/magazine): AtmosNook公式マガジン。スピーカーやイヤホン、車載アクセサリー、スマートタグなど、暮らしに役立つガジェットを紹介。製品ごとの違いや、使うシーンに合わせた選び方、購入後の使い方をわかりやすく解説します。
+  - [財布に入れるスマートタグの選び方｜Android・iPhone対応とカード型の確認ポイント](https://atmosnook.jp/blogs/magazine/2611126)
+    Updated: 2026-11-30T08:04:07Z
+    Author: 勇輝中町
+  - [スマートタグはどれを選ぶ？充電式・電池交換式・使い切りの違い](https://atmosnook.jp/blogs/magazine/2611127)
+    Updated: 2026-11-30T06:41:51Z
+    Author: 勇輝中町
+  - [車をどこに停めたかわからないときは？駐車位置の記録と車載スマートタグの使い分け](https://atmosnook.jp/blogs/magazine/261205)
+    Updated: 2026-12-05T12:21:04Z
+    Author: 勇輝中町
 
 ## Store Pages
 
