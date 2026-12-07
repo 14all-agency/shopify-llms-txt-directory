@@ -6,7 +6,7 @@
 - Timezone: Europe/Madrid
 - Created At: 2026-02-24T14:46:32Z
 - Contact Email: info@realtalklc.com
-- Updated At: 2026-11-29T00:28:17.303Z
+- Updated At: 2026-12-07T00:28:33.448Z
 
 ## Products
 
@@ -1969,7 +1969,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/midnight-minefield-manual-funny-unisex-cotton-t-shirtproduct-typereal-talkreal-talk8840347-9550variant-barcode-3100133.jpg?v=1784734479
     Price: €22.00 EUR
 - [Funny New Mum T-Shirt – From Shots to Swaddles | Baby Shower Gift | Real Talk](https://realtalklc.com/products/from-shots-to-swaddles-t-shirt): The perfect funny baby shower gift. This organic cotton new mum tee is honest, hilarious and totally relatable. Shop Real Talk.
-  Updated: 2026-08-29T04:50:09Z
+  Updated: 2026-12-04T01:34:14Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
