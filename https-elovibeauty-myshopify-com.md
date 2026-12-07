@@ -6,12 +6,12 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-10-20T14:13:27Z
 - Contact Email: gregorbiadmed@gmail.com
-- Updated At: 2026-11-30T00:56:09.359Z
+- Updated At: 2026-12-07T00:57:02.380Z
 
 ## Products
 
 - [Lash & Brow Serum with Biotin, 20 ml](https://elovibeauty.myshopify.com/products/eyelash-and-eyebrow-serum-with-biotin-20ml): Daily lash and brow serum with biotin and panthenol. A 20 ml tube with a precision brush for your lash and brow care routine.
-  Updated: 2026-11-29T12:12:26Z
+  Updated: 2026-12-04T01:08:56Z
   Vendor: Elovi
   Product Type: Lash & Brow Serum
   Availability: Available
@@ -36,7 +36,7 @@
 ## Collections
 
 - [Home page](https://elovibeauty.myshopify.com/collections/frontpage)
-  Updated: 2026-11-23T12:23:54Z
+  Updated: 2026-12-04T12:20:41Z
   Total Products: 1
 - [Moissanite jewellery](https://elovibeauty.myshopify.com/collections/moissanite-jewellery): Lab-created moissanite pendant and studs in 925 sterling silver, six-claw settings. More fire than diamond. Free tracked EU delivery over €59.
   Updated: 2026-11-18T21:23:12Z
