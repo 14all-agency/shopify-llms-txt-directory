@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-02-04T00:05:27Z
 - Contact Email: dlaboutiqueorders@gmail.com
-- Updated At: 2026-11-29T01:12:31.931Z
+- Updated At: 2026-12-07T01:08:43.966Z
 
 Welcome to D'LA BOUTIQUE 
 
@@ -892,7 +892,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $17.99 USD
 - [Flat Rectangle Silver Hoop Earring](https://dlaboutique.shop/products/flat-rectangle-silver-hoop-earring): Stainless Steel Geometric Hoop Earrings Polished Minimalist Star Heart Triangle Shape Fashion Jewelry
-  Updated: 2026-08-28T20:08:27Z
+  Updated: 2026-11-30T22:51:56Z
   Vendor: D'LA Boutique 
   Product Type: 
   Availability: Available
@@ -941,7 +941,7 @@ Welcome to D'LA BOUTIQUE
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/Charm_Bracelet_Stainless_Steel_Alloy_Pendant_Crystal_Glass_Beads_Butterfly_Heart_Flower_Adjustable_Jewelry_For_Women_Item_Style_C1-020_Purple_Color_Purple.webp?v=1788042865
   Price: $12.50 USD
 - [Charm Bracelet Stainless Steel Silver Shell](https://dlaboutique.shop/products/charm-bracelet-stainless-steel-silver-shell): Create lasting memories with this versatile charm bracelet. Crafted from durable stainless steel with a twisted cable design, it's the perfect canvas for personalization. Mix and match interchangeable charms featuring accented with enamel and rhinestone details. Whether you're building your own collection or gifting to someone special, this DIY bracelet lets you express your unique style. The secure clasp ensures your favorite charms stay put throughout the day.
-  Updated: 2026-08-30T02:00:17Z
+  Updated: 2026-11-30T22:51:57Z
   Vendor: D'LA Boutique
   Product Type: 
   Availability: Available
@@ -955,7 +955,7 @@ Welcome to D'LA BOUTIQUE
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/Charm_Bracelet_Stainless_Steel_Alloy_Pendant_Crystal_Glass_Beads_Butterfly_Heart_Flower_Adjustable_Jewelry_For_Women_Item_Style_C1-021_Pink_Color_Pink.webp?v=1788043086
   Price: $12.50 USD
 - [Charm Bracelet Stainless Steel Butterfly  Silver White](https://dlaboutique.shop/products/charm-bracelet-stainless-steel-butterfly-silver-copy): Create lasting memories with this versatile charm bracelet. Crafted from durable stainless steel with a twisted cable design, it's the perfect canvas for personalization. Mix and match interchangeable charms featuring accented with enamel and rhinestone details. Whether you're building your own collection or gifting to someone special, this DIY bracelet lets you express your unique style. The secure clasp ensures your favorite charms stay put throughout the day.
-  Updated: 2026-08-30T11:28:59Z
+  Updated: 2026-11-30T22:51:56Z
   Vendor: D'LA Boutique
   Product Type: 
   Availability: Available
@@ -969,7 +969,7 @@ Welcome to D'LA BOUTIQUE
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/Charm_Bracelet_Stainless_Steel_Twisted_Cable_DIY_Handmade_Enamel_Rhinestone_Heart_Star_Moon_Pendant_Jewelry_Women_Girls_Item_Style_Exquisite_Beaded_Style__B1091-4.webp?v=1788043277
   Price: $12.50 USD
 - [Stainless Steel Pendant Necklaces For Women 18K Gold Plated  Evil Eye](https://dlaboutique.shop/products/stainless-steel-pendant-necklaces-for-women-18k-gold-plated-evil-eye): Stainless Steel Evil Eye Pendant Necklace 18K Gold Plated
-  Updated: 2026-08-30T05:44:16Z
+  Updated: 2026-11-30T22:51:51Z
   Vendor: D'LA Boutique 
   Product Type: 
   Availability: Available
@@ -1183,7 +1183,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/60af55328168497983f75c0deddd16a3-Max-Origin.webp?v=1789507415
     Price: $59.66 USD
 - [Judy Blue Full Size High Waist Tummy Control Straight Jeans](https://dlaboutique.shop/products/judy-blue-full-size-high-waist-tummy-control-straight-jeans): High Waist Tummy Control Jeans are designed to flatter your figure and give you a sleek silhouette. They feature a high waistband that smooths and shapes your tummy area for a slimming effect. These jeans are perfect for creating a stylish and chic look while also providing comfortable support. The tummy control feature helps to accentuate your curves and enhance your overall appearance. These jeans are versatile and can be dressed up or down for various occasions. Say goodbye to muffin tops and hello to a more confident you with High Waist Tummy Control Jeans!Style #:88869 Features: Washed, Pocketed Stretch: Moderate stretch Material composition: 74% cotton, 11% polyester, 6% t400, 7% rayon, 2% lycra Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Inseam Rise 0/24 23 29 32 10 1/25 24 30 32 10 3/26 25 31 32 10.5 5/27 26 32 32 10.5 7/28 27 33 32 11 9/29 28 34 32 11 11/30 29 35 32 11 13/31 30 37 32 11.5 15/32 31 38 32 11.5 14W 31 40 32 11.5 16W 30 40 32 12 18W 32 42 32 12 20W 35 45 32 12.5 22W 37 47 32 13 24W 39 50 32 13.5
-  Updated: 2026-11-28T19:40:17Z
+  Updated: 2026-12-06T17:17:05Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1303,7 +1303,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/4ed98818506d4aad83d52cabb4540e54-Max-Origin.webp?v=1789507480
     Price: $68.34 USD
 - [Judy Blue Full Size Tummy Control Cut Raw Hem Straight Jeans](https://dlaboutique.shop/products/judy-blue-full-size-tummy-control-cut-raw-hem-straight-jeans): The Tummy Control Cut Raw Hem Straight jeans combine style and comfort effortlessly. Designed with a flattering high-waist and tummy control feature, they provide a smooth silhouette while enhancing your natural shape. The raw hem adds a trendy touch, making these jeans perfect for both casual and dressed-up looks. Pair them with a fitted top or an oversized sweater for versatile styling options. Made from soft, stretchy fabric, they offer all-day comfort without compromising on fashion. Elevate your wardrobe with these chic and functional straight jeans!Style #: 88848 Features: Washed, Pocketed Stretch: Moderate stretch Material composition:95% Cotton, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Inseam Rise 0/24 23 29 33 11 1/25 24 30 33 11 3/26 25 31 33 11 5/27 26 32 33 11.5 7/28 27 33 33 11.5 9/29 28 34 33 11.5 11/30 29 35 33 12 13/31 30 37 33 12 15/32 31 38 33 12 14W 31 40 33.5 12.5 16W 30 40 33.5 12.5 18W 32 42 33.5 12.5 20W 35 45 33.5 13 22W 37 47 33.5 13 24W 39 50 33.5 13
-  Updated: 2026-11-28T15:05:46Z
+  Updated: 2026-12-04T08:20:12Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1407,7 +1407,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
     Price: $67.76 USD
 - [Double Take Full Size Texture Round Neck Long Sleeve Top and Pants Set](https://dlaboutique.shop/products/double-take-full-size-texture-round-neck-long-sleeve-top-and-pants-set): Features: Basic style Number of pieces: Two-piece Stretch: Slightly stretchy Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Shoulder Bust Sleeve Length Bottom Length Waist Hip S 2/4 25 21.1 42.1 20.1 37.6 39.4 39.4 M 6/8 25.4 22.2 44.5 20.1 38 41.7 41.7 L 10/12 25.8 23.4 46.9 20.1 38.4 44.1 44.1 XL 14 26.2 24.6 49.2 20.1 38.8 46.5 46.5 1XL 16 26.6 25.4 50.8 20.1 39.2 48 49.2 2XL 18/20 27 27.4 54.7 20.1 39.6 52 53.1 3XL 22/24 27.4 29.3 58.7 20.1 40 55.9 57.1
-  Updated: 2026-11-24T15:05:45Z
+  Updated: 2026-12-01T15:05:35Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1713,7 +1713,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e6f5d49a76414525aa09948cf1a284f3-Max-Origin.webp?v=1789507641
     Price: $67.76 USD
 - [Judy Blue Full Size Mid Rise Slim Bootcut Tummy Control Release Hem Jeans Plus Size](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-slim-bootcut-tummy-control-release-hem-jeans-plus-size): These mid-rise slim bootcut jeans offer tummy control for a flattering fit. The release hem adds a trendy touch to your look. This style is versatile and can be dressed up or down. Enjoy the comfort and style these jeans provide. Upgrade your wardrobe with this modern and chic piece.Style#:881056 Features:Raw Hem,Pocketed Stretch:Slightly stretchy Material composition:81% Cotton, 16% Poly, 3% Spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Rise Inseam 0/24 24 31 9.8 32 1/25 25 32 9.8 32 3/26 26 33 9.8 32 5/27 27 34 9.8 32 7/28 28 35 10.5 32 9/29 29 36 10.5 32 11/30 30 37 10.5 32 13/31 31 38 10.5 32 15/32 32 39 10.5 32 14W 33 40 11 32 16W 34 41 11 32 18W 35 42 11 32 20W 36 43 11.5 32 22W 37 44 11.5 32 24W 38 45 11.5 32
-  Updated: 2026-10-18T13:28:14Z
+  Updated: 2026-12-01T22:11:56Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1759,7 +1759,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/5786b654-2087-4524-a079-fc921de2b317-Max-Origin.webp?v=1789507649
     Price: $72.40 USD
   - [MD / 16W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-slim-bootcut-tummy-control-release-hem-jeans-plus-size?variant=54085141889219)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/5786b654-2087-4524-a079-fc921de2b317-Max-Origin.webp?v=1789507649
     Price: $72.40 USD
   - [MD / 18W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-slim-bootcut-tummy-control-release-hem-jeans-plus-size?variant=54085141921987)
@@ -1836,24 +1836,6 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/429dffe7ec374d818e3c6f748e76473b-Max-Origin.webp?v=1789507711
     Price: $44.14 USD
-- [Zenana Scuba Collared Pullover & Center Seam Pants Set](https://dlaboutique.shop/products/zenana-scuba-collared-pullover-center-seam-pants-set): Smooth scuba fabric delivers sleek stretch and all-day comfort. Structured collared pullover creates a polished casual look. Center seam detailing on pants elevates tailored aesthetics. Coordinating two-piece set cuts down outfit prep time. Effortlessly styled for errands and casual outings. Features:Basic style Number of pieces:Two-piece Stretch:Slightly stretchy Material composition:90%POLYESTER, 6%RAYON, 4%SPANDEX Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Waist Top Length Bottom Length S 53.5 29 25.5 29.5 M 55.5 31 26 29.5 L 57.5 33 26.5 29.5
-  Updated: 2026-11-07T03:18:40Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bada4532-2962-4b2f-a63f-cc10dbe545f4-Max-Origin.webp?v=1789507719
-  - [BLUEINDIGO / S](https://dlaboutique.shop/products/zenana-scuba-collared-pullover-center-seam-pants-set?variant=54085142479043)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bada4532-2962-4b2f-a63f-cc10dbe545f4-Max-Origin.webp?v=1789507719
-    Price: $46.72 USD
-  - [BLUEINDIGO / M](https://dlaboutique.shop/products/zenana-scuba-collared-pullover-center-seam-pants-set?variant=54085142511811)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bada4532-2962-4b2f-a63f-cc10dbe545f4-Max-Origin.webp?v=1789507719
-    Price: $46.72 USD
-  - [BLUEINDIGO / L](https://dlaboutique.shop/products/zenana-scuba-collared-pullover-center-seam-pants-set?variant=54085142544579)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bada4532-2962-4b2f-a63f-cc10dbe545f4-Max-Origin.webp?v=1789507719
-    Price: $46.72 USD
 - [Zenana V-Neck Long Sleeve Ribbed Top and Shorts Set](https://dlaboutique.shop/products/zenana-v-neck-long-sleeve-ribbed-top-and-shorts-set): The V-Neck Long Sleeve Ribbed Top and Shorts Set is a stylish outfit ensemble comprising a v-neck long sleeve ribbed top paired with matching shorts. This coordinated set offers a trendy and comfortable look with its ribbed texture, making it perfect for a casual yet chic style statement. Features: Basic style, Ribbed Number of pieces: Two-piece Stretch: Slightly stretchy Material composition: 82% polyester, 15% rayon, 3% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements: S:Bust 34-36 in, Waist 26-28 in, HIP 36-38 inM:Bust 37-38 in, Waist 29-31 in, HIP 39-41 inL:Bust 39-40 in, Waist 32-33 in, HIP 42-43 in
   Updated: 2026-09-16T23:38:31Z
   Vendor: Trendsi
@@ -1891,13 +1873,13 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b826a771d5b54a1eb7bd85130b8fd316-Max-Origin.webp?v=1789512349
     Price: $42.22 USD
 - [Zenana Scuba 3/4 Sleeve Pullover & Pants Set](https://dlaboutique.shop/products/zenana-scuba-3-4-sleeve-pullover-pants-set): This matching two-piece set is crafted from smooth, soft scuba fabric with gentle stretch and a refined structured drape. The relaxed 3/4 sleeve pullover delivers lightweight comfort and effortless everyday layering, paired with coordinating pants for a streamlined, polished silhouette. Designed for unrestricted movement and all-day wear, this casual loungewear set offers seamless mix-and-match versatility, perfect for daily outings, relaxed weekends and effortless casual styling. Features:Basic style Number of pieces:Two-piece Stretch:Slightly stretchy Material composition:90%POLYESTER, 6%RAYON, 4%SPANDEX Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Waist Hip Top Length Inseam S 44 25 36-38 24 27.5 M 46 27 39-41 24.5 28 L 48 29 42-43 25 28.5
-  Updated: 2026-11-06T10:19:28Z
+  Updated: 2026-11-29T04:44:24Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e33d07aa-140f-4323-8862-f91da4700f2c-Max-Origin.webp?v=1789512359
   - [COCOA / S](https://dlaboutique.shop/products/zenana-scuba-3-4-sleeve-pullover-pants-set?variant=54085149524163)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e33d07aa-140f-4323-8862-f91da4700f2c-Max-Origin.webp?v=1789512359
     Price: $43.58 USD
   - [COCOA / M](https://dlaboutique.shop/products/zenana-scuba-3-4-sleeve-pullover-pants-set?variant=54085149556931)
@@ -1991,7 +1973,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/57361ed3-20cc-4235-99b5-5eaa50ea183d-Max-Origin.webp?v=1789515502
     Price: $68.92 USD
 - [Judy Blue Full Size Mid Rise Bootcut Jeans with Contrast Wash & Front Patch Pockets Plus Size](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size): These Mid Rise Bootcut Jeans feature a stylish contrast wash and front patch pockets for a modern twist on a classic style. The mid-rise design offers a flattering fit that sits comfortably at the waist. The bootcut silhouette adds a touch of retro flair while elongating the legs. The contrast wash detailing adds visual interest and makes these jeans stand out from the crowd. Elevate your denim collection with these fashionable and edgy jeans that are sure to turn heads.Style#:881053 Features:Buttoned,Pocketed Stretch:Slightly stretchy Material composition:81%Cotton 16%Polyester 3%Spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Rise Inseam 0/24 24 31 10 30 1/25 25 32 10 30 3/26 26 33 10 30 5/27 27 34 11 30 7/28 28 35 11 30 9/29 29 36 11 30 11/30 30 37 12 30 13/31 31 38 12 30 15/32 32 39 12 30 14W 33 40 12.5 31 16W 34 41 12.5 31 18W 35 42 12.5 31 20W 36 43 13 31 22W 37 44 13 31 24W 38 45 13 31
-  Updated: 2026-11-05T05:48:15Z
+  Updated: 2026-12-01T00:01:15Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2001,7 +1983,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
     Price: $66.60 USD
   - [MD / 1(25)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085152964803)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
     Price: $66.60 USD
   - [MD / 3(26)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085152997571)
@@ -2056,49 +2038,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
     Price: $71.24 USD
-- [Judy Blue Mid Rise Crop Wide Leg Jeans](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans): These mid-rise crop wide-leg jeans offer a trendy silhouette that is both flattering and fashion-forward. The mid-rise waist provides a comfortable fit that sits just right on the hips. The crop length adds a modern twist to the classic wide-leg style, perfect for showing off your favorite shoes. With a wide leg design, these jeans offer a relaxed and flowy feel for a stylish and casual look. Elevate your denim collection with these mid-rise crop wide-leg jeans that combine comfort and style effortlessly.Style#:881006 Features:Pocketed Stretch:Slightly stretchy Material composition:94% Cotton 5% Polyester 1% Spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Rise Inseam 0/24 24 31 9.8 24.5 1/25 25 32 9.8 24.5 3/26 26 33 9.8 24.5 5/27 27 34 10.8 24.5 7/28 28 35 10.8 24.5 9/29 29 36 10.8 24.5 11/30 30 37 11.8 24.5 13/31 31 38 11.8 24.5 15/32 32 39 11.8 24.5
-  Updated: 2026-10-18T13:28:13Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-  - [MD / 0(24)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153423555)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 1(25)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153456323)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 3(26)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153489091)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 5(27)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153521859)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 7(28)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153554627)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 9(29)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153587395)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 11(30)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153620163)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 13(31)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153652931)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-  - [MD / 15(32)](https://dlaboutique.shop/products/judy-blue-mid-rise-crop-wide-leg-jeans?variant=54085153685699)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b520ebfe6666455d9227ab727095796a-Max-Origin.webp?v=1789515521
-    Price: $64.28 USD
-[List Continued](https://dlaboutique.shop/a/llms-agent/llms.txt?shop=s1bc5y-za.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDk0Njk4NjY4ODcwNywibGFzdF92YWx1ZSI6IjE0OTQ2OTg2Njg4NzA3In0%3D)
+[List Continued](https://dlaboutique.shop/a/llms-agent/llms.txt?shop=s1bc5y-za.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDk0Njk4NjYyMzE3MSwibGFzdF92YWx1ZSI6IjE0OTQ2OTg2NjIzMTcxIn0%3D)
 
 ## Collections
 
@@ -2112,22 +2052,22 @@ Welcome to D'LA BOUTIQUE
   Updated: 2026-08-23T03:25:23Z
   Total Products: 7
 - [Jeans](https://dlaboutique.shop/collections/jeans): Find your perfect pair of women's jeans at D'LA Boutique. Casual, flattering denim styles for everyday wear. Shop our curated collection.
-  Updated: 2026-10-18T01:29:36Z
+  Updated: 2026-12-04T08:44:51Z
   Total Products: 10
 - [Tops](https://dlaboutique.shop/collections/tops): Shop women's tops at D'LA Boutique — casual blouses, tees, and going-out tops in fresh boutique styles. Easy, everyday looks you'll love.
-  Updated: 2026-10-21T03:16:25Z
+  Updated: 2026-12-05T08:00:52Z
   Total Products: 10
 - [Jackets & More](https://dlaboutique.shop/collections/jackets-more): Shop women's jackets, cardigans, and layering pieces at D'LA Boutique. Stylish, casual outerwear to complete any outfit.
   Updated: 2026-10-21T03:17:05Z
   Total Products: 15
 - [Accessories](https://dlaboutique.shop/collections/accessories): Complete your look with women's accessories from D'LA Boutique. Shop bags, jewelry, and finishing touches in boutique-curated styles.
-  Updated: 2026-09-11T11:12:42Z
+  Updated: 2026-12-02T12:12:20Z
   Total Products: 30
 - [New Arrivals](https://dlaboutique.shop/collections/new-arrivals): Shop the latest women's fashion at D'LA Boutique. New arrivals added regularly — dresses, tops, rompers, and more in fresh boutique styles.
-  Updated: 2026-09-18T11:11:05Z
+  Updated: 2026-12-02T12:12:20Z
   Total Products: 32
 - [All Products (ChatGPT-AI Product Description)](https://dlaboutique.shop/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-10-21T03:14:54Z
+  Updated: 2026-12-05T08:00:52Z
   Total Products: 153
 
 ## Blogs
@@ -2671,6 +2611,39 @@ Welcome to D'LA BOUTIQUE
     Updated: 2026-11-28T01:38:50Z
     Author: Editorial Team
     Tags: dolman top, dolman top with midi skirt, dolman top with pencil skirt, how to style a dolman top with skirts, how to tuck a loose top into a skirt
+  - [Lightweight Midi Dresses for Long Flights](https://dlaboutique.shop/blogs/news/lightweight-midi-dresses-for-long-flights): Lightweight Midi Dresses for Long Flights
+    Updated: 2026-11-29T01:39:31Z
+    Author: Editorial Team
+    Tags: breathable travel dress, comfortable dresses for flying, lightweight midi dresses, lightweight midi dresses for long flights, packable travel dress, wrinkle-free dress for travel
+  - [FAQs About Ethical Fashion You Need Answered](https://dlaboutique.shop/blogs/news/faqs-about-ethical-fashion-you-need-answered): FAQs About Ethical Fashion You Need Answered
+    Updated: 2026-11-30T00:08:26Z
+    Author: D'LA BOUTIQUE
+  - [Best Tops to Layer Under a Corduroy Shacket](https://dlaboutique.shop/blogs/news/best-tops-to-layer-under-a-corduroy-shacket): Best Tops to Layer Under a Corduroy Shacket
+    Updated: 2026-11-30T01:35:20Z
+    Author: Editorial Team
+    Tags: best lightweight tops for layering, best tops to layer under a corduroy shacket, corduroy shacket, how to layer with a shacket, shacket outfit ideas for fall, what to wear under a corduroy jacket
+  - [How Do You Style an Elevated Home Office Outfit?](https://dlaboutique.shop/blogs/news/home-office-outfits-how-do-you-style-an-elevated-home-office-outfit): How Do You Style an Elevated Home Office Outfit?
+    Updated: 2026-12-01T01:59:33Z
+    Author: Editorial Team
+    Tags: 3-3-3 rule for outfits, camera-ready work from home outfits, home office outfits, styling formulas for elevated home office outfits, work from home capsule wardrobe, work from home outfit ideas
+  - [How Fashion Subcultures Shape Modern Style](https://dlaboutique.shop/blogs/news/how-fashion-subcultures-shape-modern-style): How Fashion Subcultures Shape Modern Style
+    Updated: 2026-12-02T00:09:53Z
+    Author: D'LA BOUTIQUE
+  - [Best Tops to Wear With High Waisted Jeans](https://dlaboutique.shop/blogs/news/best-tops-to-wear-with-high-waisted-jeans): Best Tops to Wear With High Waisted Jeans
+    Updated: 2026-12-03T02:04:23Z
+    Author: Editorial Team
+    Tags: best tops to wear with high waisted jeans, crop tops for high waisted jeans, high waisted jeans, high waisted jeans outfit ideas, how to wear high waisted jeans with a tummy, what tops to wear with high waisted straight leg jeans
+  - [Plus Size Dresses for Special Occasions: A Guide](https://dlaboutique.shop/blogs/news/plus-size-dresses-for-special-occasions): Plus Size Dresses for Special Occasions: A Guide
+    Updated: 2026-12-05T02:01:35Z
+    Author: Editorial Team
+    Tags: best plus size dresses to hide stomach, glamorous elegant plus size evening gowns, most flattering cocktail dresses for plus size, plus size dresses, plus size dresses for special occasions, plus size dresses for wedding
+  - [Versatile Chelsea Boots for Everyday Outfits That Work](https://dlaboutique.shop/blogs/news/versatile-chelsea-boots-everyday-outfits): Versatile Chelsea Boots for Everyday Outfits That Work
+    Updated: 2026-12-06T01:37:38Z
+    Author: Editorial Team
+    Tags: chelsea boots, chelsea boots for all-day wear, how to wear chelsea boots for ladies, versatile chelsea boots for everyday outfits, what not to wear with chelsea boots, what to wear with chelsea boots
+  - [A Guide to Eco-Friendly Fabrics for the Fashion Conscious Consumer](https://dlaboutique.shop/blogs/news/a-guide-to-eco-friendly-fabrics-for-the-fashion-conscious-consumer): A Guide to Eco-Friendly Fabrics for the Fashion Conscious Consumer
+    Updated: 2026-12-07T00:07:45Z
+    Author: D'LA BOUTIQUE
 
 ## Store Pages
 
