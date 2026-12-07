@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2026-07-11T13:41:51Z
 - Contact Email: contacto@prosalud.me
-- Updated At: 2026-11-29T00:26:26.670Z
+- Updated At: 2026-12-07T00:29:48.412Z
 
 ## Products
 
@@ -1170,7 +1170,7 @@
   Updated: 2026-09-23T15:27:37Z
   Total Products: 12
 - [Equipo de Diagnóstico Médico](https://prosalud.me/collections/equipo-de-diagnostico-medico): Baumánometros, estetoscopios, otoscopios, oxímetros, termómetros, laringoscopios y audiómetros. Cómo armar el equipo de un consultorio. Factura CFDI 4.0.
-  Updated: 2026-11-17T19:51:07Z
+  Updated: 2026-12-04T12:15:15Z
   Total Products: 598
 - [Audiómetros](https://prosalud.me/collections/audiometros): Audiómetros clínicos y de diagnóstico para audiología y otorrinolaringología. Equipo preciso y envío a todo México. Cotiza en PROSALUD.
   Updated: 2026-11-14T15:15:57Z
@@ -1182,7 +1182,7 @@
   Updated: 2026-11-17T19:50:29Z
   Total Products: 153
 - [Baumánometros y Esfigmomanómetros](https://prosalud.me/collections/baumanometros-y-esfigmomanometros): Baumánometros aneroides de mano, pedestal y pared, y digitales de brazo, con brazaletes de todas las tallas. Welch Allyn, Riester, KaWe y Omron. CFDI.
-  Updated: 2026-11-14T15:17:05Z
+  Updated: 2026-12-04T12:15:15Z
   Total Products: 197
 - [Colposcopios](https://prosalud.me/collections/colposcopios): Colposcopios ópticos y digitales para diagnóstico ginecológico. Marcas confiables y envío a todo México. Cotiza en PROSALUD.
   Updated: 2026-11-17T19:50:26Z
@@ -1314,7 +1314,7 @@
   Updated: 2026-11-17T19:52:19Z
   Total Products: 545
 - [Monitoreo y Signos Vitales](https://prosalud.me/collections/monitoreo-y-signos-vitales): Monitores de signos vitales portátiles, de mesa y de traslado, con SpO₂, PANI, ECG y capnografía. Factura CFDI y envío a todo México.
-  Updated: 2026-11-17T19:52:21Z
+  Updated: 2026-12-04T12:15:15Z
   Total Products: 936
 - [Cuidado Respiratorio: Oxigenoterapia e Insumos](https://prosalud.me/collections/cuidado-respiratorio-oxigenoterapia-e-insumos): Cánulas nasales, mascarillas de oxígeno, circuitos para ventilador, nebulizadores, humidificación, succión cerrada y consolas de gases. Fisher & Paykel, Salter Labs, Ventlab, Ambu. CFDI.
   Updated: 2026-11-17T19:52:21Z
@@ -1335,10 +1335,10 @@
   Updated: 2026-11-17T19:52:23Z
   Total Products: 633
 - [Novedades](https://prosalud.me/collections/novedades): Descubre los nuevos ingresos y lanzamientos de equipo médico e insumos en PROSALUD. Registro COFEPRIS, garantía y factura CFDI. Envío a todo México.
-  Updated: 2026-11-26T01:52:57Z
+  Updated: 2026-12-04T12:15:15Z
   Total Products: 16219
 - [Welch Allyn](https://prosalud.me/collections/welch-allyn): Compra equipo Welch Allyn en México: diagnóstico clínico. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
-  Updated: 2026-11-17T19:51:48Z
+  Updated: 2026-12-04T12:15:15Z
   Total Products: 410
 - [Mindray](https://prosalud.me/collections/mindray): Compra equipo Mindray en México: monitoreo, ultrasonido y desfibrilación. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-11-17T19:53:02Z
@@ -1713,7 +1713,7 @@
 ## Policies
 
 - [Privacy Policy](https://prosalud.me/policies/privacy-policy)
-  Updated: 2026-10-31T20:36:59Z
+  Updated: 2026-12-02T12:58:44Z
 - [Shipping Policy](https://prosalud.me/policies/shipping-policy)
   Updated: 2026-11-18T00:43:42Z
 - [Refund Policy](https://prosalud.me/policies/refund-policy)
