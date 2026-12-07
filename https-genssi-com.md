@@ -6,12 +6,12 @@
 - Timezone: America/Tijuana
 - Created At: 2025-12-21T17:43:47Z
 - Contact Email: sales@genssi.com
-- Updated At: 2026-11-29T01:00:41.545Z
+- Updated At: 2026-12-07T01:03:05.935Z
 
 ## Products
 
 - [HID Kit Conversion X-treme Performance Xenon | GENSSI](https://genssi.com/products/hid-kit-conversion-x-treme-performance-xenon-ac-55w): Illuminate your drive with the 55W X-treme Series HID Conversion Kit! Get superior visibility and longer-lasting performance for safer nighttime journeys.
-  Updated: 2026-11-28T05:39:16Z
+  Updated: 2026-12-03T00:25:16Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -59,7 +59,7 @@
     Availability: Available
     Price: $69.95 USD
 - [HID Xenon Wire Relay Harness 9006 9005 H10 | GENSSI](https://genssi.com/products/hid-xenon-wire-relay-harness-9006-9005-h10-9145-9055-9012): Upgrade your ride with our premium relay harness for HID kits! Easy plug-and-play installation ensures bright, reliable lighting from your battery.
-  Updated: 2026-11-17T15:23:22Z
+  Updated: 2026-12-01T20:53:09Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -108,7 +108,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/9007-50W-RSTR__65371.1505160160.1280.1280.jpg?v=1769033825
   Price: $14.95 USD
 - [55W AC Slim HID Xenon Replacement Ballast, Weatherproof](https://genssi.com/products/55w-ac-hid-xenon-replacement-slim-ballast): 55W AC slim HID ballast that gives 20-30% more light than a standard 35W unit. Weatherproof housing for reliable xenon output in aftermarket HID kits.
-  Updated: 2026-11-28T05:43:12Z
+  Updated: 2026-11-30T21:53:23Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -129,7 +129,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/H11-50W-PLUGS_3__17171.1506525998.1280.1280.jpg?v=1766445784
   Price: $19.95 USD
 - [50W Load Resistor Packs for HID LED Wiring | GENSSI](https://genssi.com/products/50w-load-resistor-packs-for-hid-led-wiring-2-pack): Eliminate flickering and warning lights in your HID system! Our 50W resistors are the ultimate solution for BMW, Mercedes, Dodge & Chrysler vehicles.
-  Updated: 2026-11-17T15:23:32Z
+  Updated: 2026-12-01T20:53:10Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -157,7 +157,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7INBEZEL__82587.1506461662.1280.1280.jpg?v=1769033707
   Price: $34.95 USD
 - [Jeep Wrangler JL LED Headlight Bulb Conversion Kit, 2018+](https://genssi.com/products/led-headlight-conversion-kit-for-jeep-wrangler-jl-2018-up): G7 Elite LED headlight bulb conversion kit for the 2018+ Jeep Wrangler JL. Up to 8000 lumens of 6000-6500K white light from Philips chips; CANbus ready.
-  Updated: 2026-11-23T04:52:34Z
+  Updated: 2026-12-03T16:32:57Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: $89.95 USD
 - [5.75 Inch LED Chrome Projector Headlights Round | GENSSI](https://genssi.com/products/5-75-5-3-4-inch-led-chrome-projector-headlights-round-set): Upgrade your visibility with our powerful projector lens! Experience superior optics and durability with exceptional light output and water resistance.
-  Updated: 2026-11-17T15:23:38Z
+  Updated: 2026-12-01T05:55:35Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -265,18 +265,18 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/01__71707.1506368218.1280.1280.jpg?v=1769033826
   Price: $99.95 USD
 - [Jeep Wrangler JK Steel Rear Bumper 2007-2017, D-Rings & LEDs](https://genssi.com/products/rear-bumper-for-jeep-wrangler-jk-2007-2017-with-d-rings-and-led-reverse-lamps): Steel rear bumper for 2007-2017 Jeep Wrangler JK 2-door and Unlimited with welded D-ring mounts, a 2-inch receiver rated 5,000 lbs and two flush LED lamps.
-  Updated: 2026-11-24T05:50:51Z
+  Updated: 2026-12-01T21:25:02Z
   Vendor: GENSSI
   Product Type: Bumper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JK-XTL-BMPR_02__03084.1506381812.500.750.jpg?v=1769225440
   Price: $339.99 USD
 - [4-Inch LED Fog Lights w/ Red Halo, Jeep Wrangler JK, IP68](https://genssi.com/products/4-inch-led-red-halo-fog-lamp-lights-for-jeep-wrangler-jk): 4-inch LED fog lights with red halo rings for the Jeep Wrangler JK. Cool white beam that reflects well off road markings; IP68 sealed against weather.
-  Updated: 2026-11-23T04:53:02Z
+  Updated: 2026-12-01T06:06:12Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2x_4IN-LED-GRN-RED-BLU-v2_03__94041.1506444151.1280.1280.jpg?v=1769033647
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P13-4-inch-led-red-halo-fog-lamp-lights-for.jpg?v=1796061918
   Price: $69.95 USD
 - [LED Lighting, Wrangler 07-18 Pair Kit Set | GENSSI](https://genssi.com/products/halo-white-led-fog-lamps-for-wrangler-jk-2007-2017): Upgrade your JK Wrangler from 2007 to 2017 with our stunning Halo LED Fog Lights. Experience superior brightness, perfect fit, and style on the road!
   Updated: 2026-11-17T15:23:48Z
@@ -300,18 +300,18 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/GEN-4X6PRO-CHRM_3__98557.1506447933.1280.1280.jpg?v=1766446115
   Price: $249.99 USD
 - [Black LED Projector Lights, Fat Bob 08-16 | GENSSI](https://genssi.com/products/4-65-in-led-black-projector-headlight-harley-davidson-dyna-fat-bob-fxdf-2008-2016-black-2-pack): LED headlight for listed vehicles 08-16. sold as a pair Confirm options on the product page before install Confirm connector style on the page Check.
-  Updated: 2026-11-17T15:23:53Z
+  Updated: 2026-12-01T05:56:09Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/MainAmazon__08986.1506448497.1280.1280.jpg?v=1766446130
   Price: $199.95 USD
-- [5.75 In LED Projector Headlights Round DOT | GENSSI](https://genssi.com/products/5-75-5-3-4-in-led-projector-headlights-round-dot-v2-chrome-set): Upgrade your ride's visibility with GENSSI 5 3/4 LED Projector Headlamps. Superior brightness, DOT , and built to last. Illuminate the road ahead!
-  Updated: 2026-11-17T15:23:55Z
+- [5.75 In LED Projector Headlights Round DOT | GENSSI](https://genssi.com/products/5-75-5-3-4-in-led-projector-headlights-round-dot-v2-chrome-set): refresh your vehicle's visibility with GENSSI 5 3/4 LED Projector Headlamps. Superior brightness, DOT , and built to last. Illuminate the road ahead!
+  Updated: 2026-12-01T05:55:39Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/5HDLT-ULTRA-CHRM_052__56295.1506449249.1280.1280.jpg?v=1766446145
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P12-5-75-5-3-4-in-led-projector-headlights-r.jpg?v=1796061914
   Price: $127.95 USD
 - [GLADIATOR Grille for Wrangler JK, Wrangler 07-18 | GENSSI](https://genssi.com/products/gladiator-grille-for-wrangler-jk-2007-2017): Transform your Jeep Wrangler JK from 2007-2017 with the Gladiator Grille! Achieve an aggressive look and improved airflow. Stand out on every adventure!
   Updated: 2026-11-23T20:59:06Z
@@ -328,7 +328,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/srn-mh-82003_01_AMAZON__98341.1506383179.1280.1280.jpg?v=1769033825
   Price: $30.95 USD
 - [2-Channel Wireless On/Off 12V Controller, Waterproof](https://genssi.com/products/2-channel-wireless-on-off-12v-controller-waterproof): Waterproof 2-channel wireless on/off controller with two remotes, rated 5A (60W) per channel at 12V DC. Made for LED lights and other low-draw accessories.
-  Updated: 2026-11-27T19:35:25Z
+  Updated: 2026-12-05T20:32:36Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
@@ -342,7 +342,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/CRE-7x6-CHRM_toyota__54685.1506352669.1280.1280.jpg?v=1769033707
   Price: $129.95 USD
 - [Black LED w/ LED DRL Projectors Housing Pair | GENSSI](https://genssi.com/products/xpe-honeycomb-led-black-projector-headlights-w-drl-for-xj-and-yj): LED headlight for Wrangler. DRL Confirm options on the product page before install Confirm connector style on the page Sold as a matching left/right set.
-  Updated: 2026-11-17T16:34:20Z
+  Updated: 2026-11-29T19:37:22Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -363,7 +363,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/4x6-DEMON-HDLT_09__77835.1506381539.1280.1280.jpg?v=1769225865
   Price: $149.95 USD
 - [212-2 LED Bulb, 211-2 Festoon Dome & Map Light, 2-Pack](https://genssi.com/products/212-211-2-212-2-festoon-led-dome-map-interior-light-bulbs-2-pack): LED festoon bulbs for 212-2, 211-2 and 212 dome and map lights. Adjustable 39-44mm fit for most domestic trucks and SUVs with festoon sockets. 2-pack.
-  Updated: 2026-11-23T16:50:10Z
+  Updated: 2026-12-02T20:24:25Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -411,12 +411,12 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/31MM-6SMD-W_53__94718.1506377578.1280.1280.jpg?v=1769033647
   Price: $9.95 USD
-- [7x6 H6054 200mm LED Projector w/ Demon DRL | GENSSI](https://genssi.com/products/7x6-5x7-h6054-200mm-led-projector-w-demon-drl-headlights-black-set): Upgrade your ride with our GENSSI LED headlamps! Experience exceptional brightness and clarity with easy plug-and-play installation for select vehicles.
-  Updated: 2026-11-17T15:24:12Z
+- [7x6 H6054 200mm LED Projector w/ Demon DRL | GENSSI](https://genssi.com/products/7x6-5x7-h6054-200mm-led-projector-w-demon-drl-headlights-black-set): refresh your vehicle with our GENSSI LED headlamps! Experience exceptional brightness and clarity with easy plug-and-play installation for select vehicles.
+  Updated: 2026-12-03T23:28:09Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7x6-DEMON-HDLT_01__19356.1506376585.1280.1280.jpg?v=1769033765
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P11-7x6-5x7-h6054-200mm-led-projector-w-demo.jpg?v=1796061910
   Price: $119.95 USD
 - [5-Tone Emergency Siren with Handheld PA Mic, 12V Universal](https://genssi.com/products/police-siren-emergency-sound-5-tone-with-hand-held-pa): 5-tone emergency-style siren with a handheld PA microphone for cars and trucks. Compact universal install; for non-pro use, quieter than pro units.
   Updated: 2026-11-23T04:52:07Z
@@ -426,21 +426,21 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/5SND-PA-SIRN_7__06436.1506358589.1280.1280.jpg?v=1769033647
   Price: $39.95 USD
 - [ARES Monster Grille for Jeep Wrangler JK 2007-2018, Black](https://genssi.com/products/ares-monster-grille-for-wrangler-jk-2007-2018): ARES Monster six-slot grille with built-in eyelids for the 2007-2018 Jeep Wrangler JK. Matte black to keep or paint; mounts to the factory points.
-  Updated: 2026-11-23T04:51:28Z
+  Updated: 2026-12-02T19:07:22Z
   Vendor: GENSSI
   Product Type: Grille
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JK-215-GRL_03__01800.1530908721.1280.1280.jpg?v=1766514158
   Price: $159.95 USD
 - [VULCAN Black LED Tail Lights for Jeep Wrangler JK 2007-2018](https://genssi.com/products/vulcan-black-led-tail-lights-for-wrangler-jk-2007-2017): VULCAN black LED tail lights for the 2007-2018 Jeep Wrangler JK with round, CJ-inspired styling. Modern LED visibility in place of the blocky stock lamps.
-  Updated: 2026-11-23T04:51:35Z
+  Updated: 2026-12-01T05:56:10Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JK-RND-TAILIGHT__91767.1516649900.1280.1280.jpg?v=1766516157
   Price: $219.95 USD
 - [Exterior Part, Wrangler 07-18 Pair Kit Set | GENSSI](https://genssi.com/products/gotham-aluminum-inner-fender-liner-for-wrangler-jk-2007-2017): replacement headlight for Wrangler 07-18. Factory-style replacement as listed. Confirm options on the product page before install Review fitment on the.
-  Updated: 2026-11-17T15:24:18Z
+  Updated: 2026-12-01T21:25:03Z
   Vendor: GENSSI
   Product Type: Exterior Part
   Availability: Available
@@ -475,14 +475,14 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2x4IN-LED-BLUE__08246.1506444380.1280.1280.jpg?v=1769033826
   Price: $69.95 USD
 - [4-Inch LED Fog Lights w/ Green/Amber Halo, Jeep Wrangler JK](https://genssi.com/products/4-inch-led-green-halo-fog-lamp-lights-for-jeep-wrangler-jk): 4-inch LED fog lights with dual-color green and amber halo rings for the Jeep Wrangler JK. Cool white beam, IP68 sealed. Amber runs off two extra wires.
-  Updated: 2026-11-23T04:52:10Z
+  Updated: 2026-12-01T06:06:17Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2x_4IN-LED-GRN-RED-BLU-v2_00__91551.1506444562.1280.1280.jpg?v=1769033767
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P14-4-inch-led-green-halo-fog-lamp-lights-fo.jpg?v=1796061923
   Price: $69.95 USD
 - [Black LED Projector Lights, Fat Bob 08-16 | GENSSI](https://genssi.com/products/4-65-in-led-chrome-projector-headlight-harley-davidson-dyna-fat-bob-fxdf-2008-2016-black-2-pack): Upgrade your Harley Davidson Dyna Fat Bob with our stunning Projector LED headlamps. Brighten your ride with cool white, high-quality lighting today!
-  Updated: 2026-11-17T15:24:24Z
+  Updated: 2026-12-01T05:56:24Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -496,7 +496,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/RDGLID-HDLT-BLK_3__45871.1506452493.1280.1280.jpg?v=1766446591
   Price: $309.99 USD
 - [HID Xenon Performance Bulbs Lighting Premium | GENSSI](https://genssi.com/products/hid-xenon-performance-bulbs-2-pack): Upgrade your visibility with our HID replacement bulbs! Experience up to 500% more brightness and 2.5x longer life. Perfect fit, enhanced clarity!
-  Updated: 2026-11-28T05:51:47Z
+  Updated: 2026-12-03T00:26:11Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -663,21 +663,21 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/AMAZON__92316.1506531422.1280.1280.jpg?v=1769033587
   Price: $29.95 USD
 - [RGB LED Strip Amplifier Repeater, 3-Channel 12A, 12V DC](https://genssi.com/products/rgb-led-strip-amplifier-repeater): 3-channel RGB LED strip amplifier repeater for common anode strips, up to 12A at 12V DC. Boosts the signal so long strip runs keep even brightness.
-  Updated: 2026-11-23T04:51:32Z
+  Updated: 2026-12-05T16:43:57Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/RGB-AMP_04__69771.1506535751.1280.1280.jpg?v=1769033826
-  Price: $6.99 USD
+  Price: $19.95 USD
 - [Exterior Part, Wrangler 07-18 Pair Kit Set | GENSSI](https://genssi.com/products/front-aluminum-inner-fender-liners-for-wrangler-jk-2007-2017): Elevate your Jeep Wrangler JK with our Mesh Inner Fender Liners! Perfectly crafted for 2007-2018 models, blend style and protection effortlessly.
-  Updated: 2026-11-17T15:24:29Z
+  Updated: 2026-12-01T21:25:03Z
   Vendor: GENSSI
   Product Type: Exterior Part
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JK-LNR-02_02__93846.1526064226.1280.1280.jpg?v=1766514609
   Price: $129.99 USD
 - [Smoked LED Tail Lights, Wrangler 2007-2018 | GENSSI](https://genssi.com/products/xpe-smoked-led-tail-lights-for-wrangler-jk-2007-2018): Upgrade your Jeep JK Wrangler's look with XPE Series Smoked LED Taillight Assemblies! Brighter, longer-lasting, and safer. Illuminate your journey!
-  Updated: 2026-11-17T15:24:30Z
+  Updated: 2026-12-01T05:56:18Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -705,14 +705,14 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/J40BUMPER__89987.1581460781.1280.1280.jpg?v=1766514752
   Price: $399.95 USD
 - [Wire Harness Relay with Switch for Pair Kit | GENSSI](https://genssi.com/products/wire-harness-relay-with-switch-for-led-lighting): Power up your Jeep with our versatile Wiring Harness for LED light bars. Enjoy heat-shielded protection, easy connection, and ultimate brightness!
-  Updated: 2026-11-17T15:24:34Z
+  Updated: 2026-11-30T16:23:55Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/W01__69593.1513359932.1280.1280.jpg?v=1769033587
   Price: $24.95 USD
-- [Black LED Projector Lights, Wrangler 1996-2018 | GENSSI](https://genssi.com/products/halo-projector-black-led-headlights-for-wrangler-1996-2017): Transform your Jeep Wrangler with modern HALO LED headlights. Enjoy enhanced safety, a sleek look, and versatile lighting options for night drives.
-  Updated: 2026-11-25T03:00:52Z
+- [Black LED Projector Lights, Wrangler (1997-2018) | GENSSI](https://genssi.com/products/halo-projector-black-led-headlights-for-wrangler-1996-2017): Transform your Jeep Wrangler with modern HALO LED headlights. Enjoy enhanced safety, a sleek look, and versatile lighting options for night drives.
+  Updated: 2026-12-01T05:54:54Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -725,19 +725,19 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/MPR-HOOD_2__26382.1505960576.1280.1280.jpg?v=1769033765
   Price: $799.99 USD
-- [Chrome LED Projectors, Wrangler 1996-2018 | GENSSI](https://genssi.com/products/apollo-chrome-projector-led-headlights-for-wrangler-1996-2017): Elevate your Jeep Wrangler with our Apollo projector headlamps! Enjoy a stylish upgrade, enhanced safety, and brilliant lighting on every adventure.
-  Updated: 2026-11-17T15:24:37Z
+- [Chrome LED Projectors, Wrangler (1997-2018) | GENSSI](https://genssi.com/products/apollo-chrome-projector-led-headlights-for-wrangler-1996-2017): Elevate your Jeep Wrangler with our Apollo projector headlamps! Enjoy a stylish upgrade, enhanced safety, and brilliant lighting on every adventure.
+  Updated: 2026-12-01T05:54:50Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7_PRO_HEADLIGHTS__20471.1513359948.1280.1280.jpg?v=1769033706
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P05-apollo-chrome-projector-led-headlights-f.jpg?v=1796061882
   Price: $229.95 USD
-- [Black LED Projector Lights, Wrangler 1996-2018 | GENSSI](https://genssi.com/products/apollo-black-projector-led-headlights-for-wrangler-1996-2017): LED headlight for listed vehicles 1996-2018. Factory-style replacement as listed. Confirm options on the product page before install Check listing specs.
-  Updated: 2026-11-17T15:24:39Z
+- [Black LED Projector Lights, Wrangler (1997-2018) | GENSSI](https://genssi.com/products/apollo-black-projector-led-headlights-for-wrangler-1996-2017): LED headlight for listed vehicles 1997-2018. Factory-style replacement as listed. Confirm options on the product page before install Check listing specs.
+  Updated: 2026-12-01T05:54:52Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7_PRO_HEADLIGHTS__18473.1513359948.1280.1280.jpg?v=1769033586
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P06-apollo-black-projector-led-headlights-fo.jpg?v=1796061886
   Price: $229.95 USD
 - [7-Inch Honeycomb Array Chrome LED Headlights, Round Set](https://genssi.com/products/7-inch-honeycomb-array-chrome-led-headlights-set): 7-inch round honeycomb array LED headlights with chrome housings. Bright white low and high beam to replace 7-inch sealed beams on Jeeps and trucks.
   Updated: 2026-11-23T04:51:36Z
@@ -753,29 +753,29 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/3D-LIGHT-BAR_MAIN-SITE__09049.1506613801.1280.1280.jpg?v=1776805194
   Price: $299.99 USD
-- [HALO RGB Color Projector LED Headlights 1996-2018 | GENSSI](https://genssi.com/products/halo-rgb-color-projector-led-headlights-for-wrangler-1996-2017): Upgrade your Jeep Wrangler with our RGB LED Headlights! Modern design, added safety, and customizable colors via smartphone app. Brighten your rides today!
-  Updated: 2026-11-17T15:24:42Z
+- [HALO RGB Color Projector LED Headlights (1997-2018) | GENSSI](https://genssi.com/products/halo-rgb-color-projector-led-headlights-for-wrangler-1996-2017): Upgrade your Jeep Wrangler with our RGB LED Headlights! Modern design, added safety, and customizable colors via smartphone app. Brighten your rides today!
+  Updated: 2026-12-01T05:55:04Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2X7RGBLED2PIECES__75208.1522793118.1280.1280.jpg?v=1769033346
   Price: $249.95 USD
-- [Chrome LED Projectors, Wrangler 1996-2018 | GENSSI](https://genssi.com/products/halo-projector-chrome-led-headlights-for-wrangler-1996-2017): Elevate your Jeep Wrangler with our stunning HALO LED Chrome Headlights. Enhance safety, style, and visibility with bright modern lighting upgrades!
-  Updated: 2026-11-17T15:24:42Z
+- [Chrome LED Projectors, Wrangler (1997-2018) | GENSSI](https://genssi.com/products/halo-projector-chrome-led-headlights-for-wrangler-1996-2017): Elevate your Jeep Wrangler with our stunning HALO LED Chrome Headlights. Enhance safety, style, and visibility with bright modern lighting upgrades!
+  Updated: 2026-12-01T05:54:55Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2x-7LED-NOTEXT__35342.1528909415.1280.1280.jpg?v=1769033346
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P22-halo-projector-chrome-led-headlights-for.jpg?v=1796061961
   Price: $179.95 USD
-- [HALO RGB CHASE Projector LED Headlights 1996-2018 | GENSSI](https://genssi.com/products/halo-rgb-chase-projector-led-headlights-for-wrangler-1996-2017): LED headlight for listed vehicles 1996-2018. Factory-style replacement as listed. Confirm options on the product page before install Check listing specs.
-  Updated: 2026-11-17T15:24:45Z
+- [HALO RGB CHASE Projector LED Headlights (1997-2018) | GENSSI](https://genssi.com/products/halo-rgb-chase-projector-led-headlights-for-wrangler-1996-2017): LED headlight for listed vehicles 1997-2018. Factory-style replacement as listed. Confirm options on the product page before install Check listing specs.
+  Updated: 2026-12-01T05:54:59Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7LED-BLKv2_0501__83731.1513359652.1280.1280.jpg?v=1769033586
   Price: $199.95 USD
 - [LED Fog Lights Driving Lamp, Wrangler 07-17 | GENSSI](https://genssi.com/products/7-inch-halo-rgb-color-projector-led-headlights-fog-lights-kit-for-wrangler-jk-2007-2017): Upgrade your Jeep Wrangler with GENSSI's Smartphone Controlled 7" LED RGB Halo Headlights and Fog Lamps. Enhanced visibility and stylish design await!
-  Updated: 2026-11-17T15:24:46Z
+  Updated: 2026-12-01T05:56:16Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -803,7 +803,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/8X01__37245.1522277494.1280.1280.jpg?v=1769033466
   Price: $59.95 USD
 - [Black LED Tail Lights, Wrangler 2007-2018 | GENSSI](https://genssi.com/products/xpe-black-led-tail-lights-for-wrangler-jk-2007-2018): Upgrade your Jeep JK with our XPE Series Black Clear LED Taillight Assemblies. Experience modern style, enhanced brightness, and safety for years to come!
-  Updated: 2026-11-17T15:24:49Z
+  Updated: 2026-12-01T05:56:40Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -866,7 +866,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/GEN-RLY-DUO__94795.1506626790.1280.1280.jpg?v=1770074063
   Price: $42.95 USD
 - [5-Pin 40A Relay & Wire Harness Kit, 12V SPDT, 5-Pack](https://genssi.com/products/5-pin-40a-relay-and-wire-harness-spdt-12v-5-pack): Five 12V 40A 5-pin SPDT relays, each with a pre-wired socket harness. Use them to add lights, horns or accessories without overloading factory switches.
-  Updated: 2026-11-23T16:50:18Z
+  Updated: 2026-12-03T23:28:11Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
@@ -880,7 +880,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/AC-CORD__06573.1506973916.1280.1280.jpg?v=1766447229
   Price: $9.95 USD
 - [4-Pin 30A 12V SPST Micro Relay, Normally Open, 2-Pack](https://genssi.com/products/4-pin-30a-12v-spst-micro-relay-10-pack): Two 4-pin 12V micro relays, SPST normally open and rated 30A at 14VDC. They fit standard micro relay sockets for lights, horns and accessory circuits.
-  Updated: 2026-11-23T04:51:09Z
+  Updated: 2026-12-03T23:28:12Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
@@ -908,18 +908,18 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/75W-LED-BLK-v2__02__59784.1507061665.1280.1280.jpg?v=1769033466
   Price: $63.95 USD
 - [7 Inch Black Projector LED Motorcycle Headlight | GENSSI](https://genssi.com/products/7-inch-black-projector-led-motorcycle-headlight): Transform your ride with the ultimate 7" Round LED projector headlights. Unmatched brightness, efficiency & durability for your vehicle or motorcycle!
-  Updated: 2026-11-17T15:25:04Z
+  Updated: 2026-12-02T19:05:08Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/GEN-7IN-PRO-BLK_03__83349.1615830082.1280.1280.jpg?v=1769033346
   Price: $118.95 USD
-- [7-Inch Chrome Projector LED Motorcycle Headlight, CREE DRL](https://genssi.com/products/copy-of-7-inch-chrome-projector-led-motorcycle-headlight): 7-inch chrome LED projector motorcycle headlight with eight 10W CREE XM-L2 chips, 3000 lm low and 3800 lm high beam, DRL function and 9-36V DC input.
-  Updated: 2026-11-23T04:52:31Z
+- [7-Inch Chrome Projector LED Motorcycle Headlight, CREE DRL](https://genssi.com/products/7-inch-chrome-projector-led-motorcycle-headlight): 7-inch chrome LED projector motorcycle headlight with eight 10W CREE XM-L2 chips, 3000 lm low and 3800 lm high beam, DRL function and 9-36V DC input.
+  Updated: 2026-12-01T05:55:39Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/AD03__58515.1507063591.1280.1280.jpg?v=1766447324
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P08-7-inch-chrome-projector-led-motorcycle-h.jpg?v=1796061895
   Price: $118.95 USD
 - [LED Plug-and-Play Replacement Projector Lights | GENSSI](https://genssi.com/products/7-inch-halo-rgb-chasing-projector-led-motorcycle-headlight): Upgrade your motorcycle with our advanced LED headlight featuring Color Changing Halo, enhanced visibility, and remote control. Illuminate the road ahead!
   Updated: 2026-11-17T15:25:07Z
@@ -943,18 +943,18 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/W01__21429.1619132873.1280.1280.jpg?v=1769033287
   Price: $24.95 USD
 - [Quad Output LED Light Bar Wiring Harness w/ Relay & Switch](https://genssi.com/products/wire-harness-relay-quad-output-with-switch-for-led-lighting): LED light bar wiring harness with quad outputs for up to four bars (300W, 30A max). Includes a removable 40A relay and a round LED on/off switch.
-  Updated: 2026-11-25T22:55:17Z
+  Updated: 2026-11-30T21:53:26Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/W01_23__44744.1507065483.1280.1280.jpg?v=1769033286
   Price: $44.99 USD
 - [7 Inch Projector Black LED Headlights Set | GENSSI](https://genssi.com/products/7-inch-projector-black-led-headlights-set): Upgrade your ride with our powerful LED headlights! Exceptional beam clarity and waterproof design for a safer drive. Perfect fit for many vehicles!
-  Updated: 2026-11-17T15:25:13Z
+  Updated: 2026-12-03T23:28:13Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7HDLTPRO-BLK_2x__44547.1507067478.1280.1280.jpg?v=1769033287
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P23-7-inch-projector-black-led-headlights-se.jpg?v=1796061966
   Price: $129.95 USD
 - [7 Inch Projector Black LED Motorcycle Headlight | GENSSI](https://genssi.com/products/7-inch-projector-black-led-motorcycle-headlight): Upgrade your ride with our sleek LED headlights! Brighten your path with superior clarity and moisture-proof design. Perfect for many motorcycles.
   Updated: 2026-11-25T03:00:43Z
@@ -964,21 +964,21 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7HDLTPRO-BLK_002__26042.1507067692.1280.1280.jpg?v=1769033407
   Price: $64.95 USD
 - [7-Inch Projector Chrome LED Headlights Set, 1750/3550 lm](https://genssi.com/products/7-inch-projector-chrome-led-headlights-set): 7-inch round chrome LED projector headlights with 1750 lm low and 3550 lm high beam, 60W, on 10-24V DC. IP68 sealed lens; sold as a matched headlight set.
-  Updated: 2026-11-23T04:52:23Z
+  Updated: 2026-12-01T06:06:50Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/end__67568.1507072739.1280.1280.jpg?v=1769033348
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P24-7-inch-projector-chrome-led-headlights-s.jpg?v=1796061970
   Price: $129.95 USD
 - [7-Inch Projector Chrome LED Motorcycle Headlight, IP68](https://genssi.com/products/7-inch-projector-chrome-led-motorcycle-headlight): 7-inch chrome LED projector motorcycle headlight, 60W, with 1750 lm low and 3550 lm high beam. IP68 sealed polycarbonate lens; runs on 10-24V DC systems.
-  Updated: 2026-11-23T04:51:45Z
+  Updated: 2026-12-02T19:25:51Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/7HDLTPRO-CHROME__67402.1507072875.1280.1280.jpg?v=1769033286
   Price: $64.95 USD
 - [5.75-Inch LED Projector Motorcycle Headlight, Chrome, DOT V2](https://genssi.com/products/5-75-5-3-4-in-led-projector-motorcycle-headlight-round-dot-v2-chrome): 5.75-inch round chrome LED projector motorcycle headlight, V2, with 2800 lm low beam at 30W and 3780 lm high beam. DOT  for street riding use.
-  Updated: 2026-11-23T04:52:38Z
+  Updated: 2026-12-02T19:07:00Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1005,8 +1005,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/GEN-5IN-PRO-BLK_01712__81697.1507085537.1280.1280.jpg?v=1769033346
   Price: $149.95 USD
-- [5.75 Inch LED Chrome Projector Motorcycle Headlight | GENSSI](https://genssi.com/products/5-75-5-3-4-inch-led-chrome-projector-motorcycle-headlight-round): Upgrade your ride with our advanced projector lens! Experience enhanced clarity, powerful brightness, and durable waterproof design for safer night drives.
-  Updated: 2026-11-17T15:25:21Z
+- [5.75 Inch LED Chrome Projector Motorcycle Headlight | GENSSI](https://genssi.com/products/5-75-5-3-4-inch-led-chrome-projector-motorcycle-headlight-round): refresh your vehicle with our advanced projector lens! Experience enhanced clarity, powerful brightness, and durable waterproof design for safer night drives.
+  Updated: 2026-12-01T05:55:58Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1020,14 +1020,14 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/road__24580.1507087343.1280.1280.jpg?v=1769033287
   Price: $63.95 USD
 - [5.75 Inch LED Black Projector Headlights Round | GENSSI](https://genssi.com/products/5-75-5-3-4-inch-led-black-projector-headlights-round-set): Upgrade your ride with our high-performance projector lens! Experience improved light output, clarity, and durability with an IP68 water-resistant design.
-  Updated: 2026-11-17T15:25:24Z
+  Updated: 2026-12-03T23:28:13Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/5HDLT-BLK.-2pack__12336.1507087618.1280.1280.jpg?v=1769033466
   Price: $127.95 USD
 - [Light Bar Bracket 50 Inch Straight, Wrangler 07-18 | GENSSI](https://genssi.com/products/light-bar-bracket-50-inch-straight-with-pod-mounts-for-jeep-wrangler-jk-jku-2007-2018): replacement LED light for Wrangler 07-18. Factory-style replacement as listed. Confirm options on the product page before install Review fitment on the.
-  Updated: 2026-11-17T15:25:25Z
+  Updated: 2026-12-01T21:25:04Z
   Vendor: JP FEDERATION
   Product Type: Exterior Part
   Availability: Available
@@ -1258,11 +1258,11 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/12V-BTRY-HLDR_3__75860.1507322430.1280.1280.jpg?v=1769033586
   Price: $9.95 USD
 - [H6M 70023 LED Headlight Bulbs, 1100 lm Low Beam, 2-Pack](https://genssi.com/products/h6m-70023-100w-led-headlight-bulbs-2-pack): H6M 70023 LED headlight bulbs with 1100 lumens of 6000K cool white light. Single-function low beam on 12V DC, 100W chip rating. Sold as a 2-pack.
-  Updated: 2026-11-23T04:52:12Z
+  Updated: 2026-12-01T06:07:09Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/H6M-100W_22__34321.1507563377.1280.1280.jpg?v=1769033228
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P09-h6m-70023-100w-led-headlight-bulbs-2-pac.jpg?v=1796061900
   Price: $39.95 USD
 - [LED Strip RGB Controller IR 24 Pair Kit Set | GENSSI](https://genssi.com/products/led-strip-rgb-controller-ir-24-key-thin-remote): Transform your LED lighting experience with our compact 24-Key IR Remote Controller. Effortlessly adjust colors and brightness for the perfect ambiance!
   Updated: 2026-11-17T15:25:47Z
@@ -1293,21 +1293,21 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2xPSX26W-100W-W_02__17383.1507657337.1280.1280.jpg?v=1769033527
   Price: $39.95 USD
 - [9005 HB3 LED Headlight & DRL Bulbs, 6000K White, 2-Pack](https://genssi.com/products/9005-hb3-100w-led-headlight-drl-lamp-bulbs-2-pack): 9005 (HB3) LED headlight and DRL bulbs with crisp, cool white light, 100W chip rating. Brighter than stock halogen bulbs; sold as a 2-pack for both sides.
-  Updated: 2026-11-23T04:52:48Z
+  Updated: 2026-12-01T06:06:23Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/100W-CHIPS__05310.1507657706.1280.1280.jpg?v=1769033466
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P16-9005-hb3-100w-led-headlight-drl-lamp-bul.jpg?v=1796061932
   Price: $39.95 USD
 - [Kawasaki ATV LED Headlight Bulbs 92069-0019, 900 lm, 2-Pack](https://genssi.com/products/80w-led-for-kawasaki-atv-92069-0019-headlight-bulbs-2-pack): LED headlight bulbs replacing Kawasaki 92069-0019 on ATVs. 4 front CREE and 12 side LEDs, 900 lumens of 6000K white light, aluminum heatsink. 2-pack.
-  Updated: 2026-11-27T19:42:16Z
+  Updated: 2026-12-06T01:05:06Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/A-800W-W_Main__74728.1579981303.1280.1280.jpg?v=1769033466
   Price: $49.95 USD
 - [Polaris 4030059 LED Headlight Bulbs, Sportsman 97-10 Pair](https://genssi.com/products/80w-led-for-polaris-4030059-headlight-bulbs-2-pack): LED replacement for the Polaris 4030059 27W low beam bulb on 1997-2010 Sportsman ATVs. Low beam only; housing hole must be drilled to fit. Sold as a pair.
-  Updated: 2026-11-28T21:54:27Z
+  Updated: 2026-12-06T16:48:56Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1347,35 +1347,35 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/MainAmazon__61949.1517935140.1280.1280.jpg?v=1769033226
   Price: $24.95 USD
 - [7 Inch HALO Chasing RGB Color, Wrangler JK 07-17 | GENSSI](https://genssi.com/products/7-inch-halo-chasing-rgb-color-projector-led-headlights-fog-lights-kit-for-wrangler-jk-2007-2017): LED fog light for Wrangler JK 07-17. Factory-style replacement as listed. Confirm options on the product page before install Check listing specs.
-  Updated: 2026-11-17T15:26:00Z
+  Updated: 2026-12-01T05:56:18Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2X7RGBLEDCOMPARATIVE__98863.1517982097.1280.1280.jpg?v=1769033406
   Price: $379.95 USD
 - [5-Pin 30A/40A 12V Automotive Relay Set, Pack of 5 Relays](https://genssi.com/products/5-pin-automotive-30a-40a-relay-12v-pack-of-5): Five 12V 5-pin automotive relays rated 30A/40A for lights, horns, fans and other high-current gear. Protects factory switches and wiring from overload.
-  Updated: 2026-11-23T21:50:16Z
+  Updated: 2026-12-03T23:28:14Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/5x-5x-40AMP__92353.1641327994.1280.1280.jpg?v=1769033766
   Price: $19.95 USD
 - [Smoked LED Lighting, Wrangler 07-17 Pair Kit | GENSSI](https://genssi.com/products/led-sidemarker-smoked-lens-lights-for-jeep-wrangler-jk-2007-2017): Enhance your Jeep Wrangler JK/JKU with our bright amber LED side marker lights! Easy plug-and-play installation with waterproof, high-quality performance.
-  Updated: 2026-11-17T15:26:01Z
+  Updated: 2026-12-01T05:56:24Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JK-FN-BL-SMKD_01__83532.1520872588.1280.1280.jpg?v=1766448249
   Price: $24.95 USD
 - [Smoked LED Tail Lights, Wrangler 2007-2018 | GENSSI](https://genssi.com/products/3d-hologram-smoked-led-tail-lights-for-wrangler-jk-2007-2017): Upgrade your Jeep JK with our stylish 3D Hologram Smoked LED Taillight Assemblies. Enhance safety & longevity with brighter, faster lighting today!
-  Updated: 2026-11-17T15:26:03Z
+  Updated: 2026-12-01T05:56:21Z
   Vendor: JP FEDERATION
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JK-3D-TAILLIGHT_main__01883.1520294212.1280.1280.jpg?v=1766513980
   Price: $149.95 USD
 - [Xtreme LED Rock Lights 4 Piece Set Pair Kit | GENSSI](https://genssi.com/products/xtreme-led-rock-lights-4-piece-set): Illuminate your Jeep with our vibrant LED Rock Lights! Bright, durable, and expandable for endless customization. Perfect for fenders or interiors!
-  Updated: 2026-11-24T04:36:16Z
+  Updated: 2026-12-06T04:00:27Z
   Vendor: JP FEDERATION
   Product Type: Lighting
   Availability: Available
@@ -1446,11 +1446,11 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JF1603-13_011__34124.1522168475.1280.1280.jpg?v=1766514788
   Price: $449.95 USD
 - [BA20D H6 LED Headlight Bulbs, 1100 lm Low Beam, 2-Pack](https://genssi.com/products/ba20d-h6-100w-led-headlight-bulbs-2-pack): BA20D H6 LED headlight bulbs with 24 Samsung 2323 chips, 1100 lumens and 6000K white light. Single-mode low beam only, 12V DC, aluminum heatsink. 2-pack.
-  Updated: 2026-11-23T04:50:46Z
+  Updated: 2026-12-01T06:05:32Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/H6M-100W_22__90799.1528227747.1280.1280.jpg?v=1769033348
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P10-ba20d-h6-100w-led-headlight-bulbs-2-pack.jpg?v=1796061905
   Price: $39.95 USD
 - [LED Canceller Capacitor Modules CANBUS for | GENSSI](https://genssi.com/products/led-canceller-capacitor-modules-canbus-for-1156-h11-h9-h8-h11-h13-h16-9005-9006-9008): Enhance your vehicle's LED setup with our premium connectors! Say goodbye to flashing issues and error codes. Reliable, water-resistant, and sold in pairs!
   Updated: 2026-11-17T15:26:16Z
@@ -1530,7 +1530,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/GEN-4R-24W_01__26800.1531427489.1280.1280.jpg?v=1769032926
   Price: $49.95 USD
 - [LED w/ Bulbs Plug-and-Play Headlights, Wrangler 2018](https://genssi.com/products/led-headlight-conversion-kit-gx7-pro-for-jeep-wrangler-jl-2018-up): Upgrade your Jeep Wrangler JL (2018+) with GENSSI GX7 LED headlight kits for unmatched brightness and durability. Easy plug-and-play installation!
-  Updated: 2026-11-17T15:26:25Z
+  Updated: 2026-12-06T09:09:26Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1609,7 +1609,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/1156-80W-W_01__01695.1538435910.1280.1280.jpg?v=1775577458
   Price: $34.95 USD
 - [JF Steel Fender Delete Kit, Jeep Wrangler JK JKU 2007-2018](https://genssi.com/products/jf-steel-fender-delete-kit-for-wrangler-jk-2007-2018): JF steel fender delete kit for 2007-2018 Jeep Wrangler JK and JKU, 2- and 4-door. A flush look with room for big tires; the front bracket must be cut.
-  Updated: 2026-11-23T04:51:46Z
+  Updated: 2026-12-01T21:25:05Z
   Vendor: GENSSI
   Product Type: Exterior Part
   Availability: Available
@@ -1637,7 +1637,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/Tailgate-60_01__61710.1543527979.1280.1280.jpg?v=1769032926
   Price: $79.99 USD
 - [5202 2504 Power Wire for Fog Pair Kit Set | GENSSI](https://genssi.com/products/5202-2504-power-wire-for-fog-lamps-2-pack): replacement light for listed applications. sold as a pair/kit Confirm options on the product page before install Confirm connector style on the page.
-  Updated: 2026-11-17T15:26:37Z
+  Updated: 2026-12-01T20:53:16Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
@@ -1700,7 +1700,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/LED_ROCK_LIGHT_06__11126.1554402047.1280.1280.jpg?v=1769033046
   Price: $19.99 USD
 - [LED Wheel Lights Kit with Turn Signal and | GENSSI](https://genssi.com/products/led-wheel-lights-kit-with-turn-signal-and-red-brake-function): LED headlight for listed applications. Factory-style replacement as listed. Confirm options on the product page before install Review fitment on the.
-  Updated: 2026-11-17T16:35:06Z
+  Updated: 2026-12-01T05:55:42Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1782,14 +1782,14 @@
     Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/629_source_1591801955.jpg?v=1769033526
     Price: $99.95 USD
 - [LED Headlights OEM Style, Volvo VNM 200 1998-2014 | GENSSI](https://genssi.com/products/led-headlights-oem-style-for-volvo-vnm-200-300-1998-2014): Upgrade to our OEM-style LED headlights for unmatched night visibility! Enjoy lifetime performance with plug-and-play ease. Illuminate your drive today!
-  Updated: 2026-11-17T15:26:52Z
+  Updated: 2026-12-01T05:56:38Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/VNM-HEADLIGHTS__30514.1638239112.1280.1280.jpg?v=1769032926
   Price: $199.95 USD
 - [Steel Flat Top Fender Flares for Jeep Wrangler JL JLU 2018+](https://genssi.com/products/steel-flat-top-metal-fender-flares-for-wrangler-jl-jlu-2018): Steel flat top fender flares for the 2018+ Jeep Wrangler JL and JLU. Replace the plastic factory flares for more tire  and stronger protection.
-  Updated: 2026-11-23T04:52:37Z
+  Updated: 2026-12-02T19:04:59Z
   Vendor: JP FEDERATION
   Product Type: Exterior Part
   Availability: Available
@@ -1803,7 +1803,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/RM02-AMAZON__82737.1574799027.1280.1280.jpg?v=1769033106
   Price: $31.95 USD
 - [LED Conversion Kit Bulbs GX7 Pro, Peterbilt 08-19 | GENSSI](https://genssi.com/products/led-conversion-kit-bulbs-gx7-pro-compatible-with-peterbilt-330-325-335-340-348-384-386-387-truck-headlight-lamp-low-high): Upgrade your Peterbilt with the Pro GX7 LED Headlight bulb kit. Experience up to 3X better visibility and performance with a stunning 8000 Lumens output.
-  Updated: 2026-11-17T15:26:56Z
+  Updated: 2026-12-01T20:53:11Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1852,14 +1852,14 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JLU-FOG-HLO-BLK-01__40490.1577817310.1280.1280.jpg?v=1769033047
   Price: $119.95 USD
 - [Exterior Part, Wrangler 18-18 Pair Kit Set | GENSSI](https://genssi.com/products/tube-fenders-for-wrangler-jl-jlu-2018): Upgrade your Jeep Wrangler with durable Steel Tube Fenders! Enjoy superior , a rugged look, and rust-proof construction for lasting performance.
-  Updated: 2026-11-17T15:27:04Z
+  Updated: 2026-12-01T05:55:44Z
   Vendor: JP FEDERATION
   Product Type: Exterior Part
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JLU-TUBE-FRONT-REAR-07__05283.1593372762.1280.1280.jpg?v=1769033108
   Price: $499.95 USD
 - [Exterior Part, Wrangler 18-18 Pair Kit Set | GENSSI](https://genssi.com/products/front-aluminum-inner-fender-liners-for-wrangler-jl-jlu-jt-2018-up): Enhance your 2018-2021 Wrangler & Gladiator's look with our Mesh Inner Fender Liners. Perfect blend of style and protection awaits at GENSSI.com!
-  Updated: 2026-11-17T15:27:04Z
+  Updated: 2026-12-01T21:25:06Z
   Vendor: JP FEDERATION
   Product Type: Exterior Part
   Availability: Available
@@ -1873,7 +1873,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JLU-CRSHR-F-R-02__12017.1578438888.1280.1280.jpg?v=1769032987
   Price: $479.95 USD
 - [G2 Titan LED Headlight Conversion Kit Pair | GENSSI](https://genssi.com/products/g2-titan-led-headlight-conversion-kit-bulbs): Transform your night driving experience with the TITAN LED Conversion Kit. Up to 300% brighter, easier installation, and cool white illumination.
-  Updated: 2026-11-17T15:27:08Z
+  Updated: 2026-12-05T01:32:15Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1915,11 +1915,11 @@
     Availability: Not Available
     Price: $49.99 USD
 - [LED Pro Headlight Headlamp Pair for Kit Set | GENSSI](https://genssi.com/products/led-pro-headlight-headlamp-pair-for-international-4100-4200-4300-4400-8500-8600): LED headlight for listed vehicles. sold as a pair Confirm options on the product page before install Confirm connector style on the page Check listing.
-  Updated: 2026-11-17T15:27:11Z
+  Updated: 2026-12-01T06:06:02Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/G7-ELT-COMPARE-Brightness-halogen__70060.1579884055.1280.1280.jpg?v=1766449293
+  Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/P07-led-pro-headlight-headlamp-pair-for-inte.jpg?v=1796061891
   Price: $319.95 USD
 - [Oil Filter Plug Cover for Ram Pair Kit Set | GENSSI](https://genssi.com/products/oil-filter-plug-cover-for-ram-cummins-diesel-5-9l-6-7l): Enhance your Ram Cummins Diesel with our durable, powder-coated green Oil Filter Plug. Easy to use and made in the USA, perfect for seamless oil changes!
   Updated: 2026-11-17T15:27:10Z
@@ -1950,7 +1950,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/JLU-NRF-4DR-eBay__78565.1588179465.1280.1280.jpg?v=1769032926
   Price: $329.99 USD
 - [50-Inch 288W Slim Black Spot LED Light Bar, 6000K White](https://genssi.com/products/288w-50-inches-slim-black-projector-spot-led-light-bar): 50-inch slim 288W LED light bar with twelve 3W R3 projector LEDs in a spot beam and 6000K white light. Low-profile black housing, 1.75 x 3.25 inches.
-  Updated: 2026-11-23T04:51:03Z
+  Updated: 2026-12-02T19:05:38Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1964,7 +1964,7 @@
     Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/GEN-216W-B__47150.1593033176.500.750.jpg?v=1769033166
     Price: $99.99 USD
 - [Demon Eye HALO Projector Black, Wrangler JK 07-18 | GENSSI](https://genssi.com/products/demon-eye-halo-projector-black-led-headlights-and-fog-lights-for-wrangler-jk-2007-2018): Upgrade your ride with our Demon Series LED headlights & fog lights! Experience brilliant projection, stunning design, and remote-controlled halo effects.
-  Updated: 2026-11-17T15:27:17Z
+  Updated: 2026-12-01T05:56:21Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -1992,7 +1992,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/Gladiator-jlu-grl-05__91258.1599022898.1280.1280.jpg?v=1769032927
   Price: $159.95 USD
 - [Cyclone HALO LED Headlights for, Wrangler JL 18-23 | GENSSI](https://genssi.com/products/cyclone-halo-led-headlights-for-wrangler-jl-gladiator-2018-2023): Upgrade your Jeep with the Cyclone LED Headlights! Experience superior visibility and a rugged look for enhanced safety. Perfect for Wrangler JL/JLU 2018+!
-  Updated: 2026-11-17T20:48:56Z
+  Updated: 2026-12-01T05:56:25Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -2034,7 +2034,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/H11INPT__28556.1604003754.1280.1280.jpg?v=1769033106
   Price: $8.95 USD
 - [Honda 34901-HP5-601 LED Headlight Bulb, TRX350-500 MUV700](https://genssi.com/products/80w-led-for-honda-trx350-trx420-trx500-muv700-34901-hp5-601): 80W-rated LED headlight bulb replacing Honda 34901-HP5-601 on TRX350, TRX420 and TRX500 ATVs and the MUV700 Big Red. 6000K cool white, 12V DC output.
-  Updated: 2026-11-27T02:33:16Z
+  Updated: 2026-11-30T21:53:29Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -2111,14 +2111,14 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/AAMBER_LED_BARS_1__86528.1609986893.1280.1280.jpg?v=1769033046
   Price: $99.95 USD
 - [LED Headlights OEM Style for Volvo VNL 04-17 | GENSSI](https://genssi.com/products/led-headlights-oem-style-for-volvo-vnl-vnm-vnx-2004-2017-300-430-630-670-730-780): Illuminate your night drives with our GENSSI LED Headlights! Experience premium quality, sleek design, and effortless installation for enhanced visibility.
-  Updated: 2026-11-17T15:27:39Z
+  Updated: 2026-12-01T05:56:24Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/2004-2017__00616.1611777326.1280.1280.jpg?v=1769033406
   Price: $459.95 USD
 - [LED Headlights OEM Style for International 08-17 | GENSSI](https://genssi.com/products/led-headlights-oem-style-for-international-prostar-2008-2017): Upgrade your ride with GENSSI's LED Headlights! Experience brighter nights and lasting performance. Sleek design, easy fitment for 2008-2017 INTERNATIONAL.
-  Updated: 2026-11-17T15:27:40Z
+  Updated: 2026-12-01T05:56:27Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -2144,21 +2144,21 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/CHASE-TIRELED-LIGHT-RED-AZ__73519.1617120984.1280.1280.jpg?v=1769033108
   Price: $69.95 USD
 - [BMW 20-Pin to OBD2 16-Pin Adapter Cable, 1987-2002 Models](https://genssi.com/products/adapter-cable-for-bmw-20-pin-to-obd2-female-16-pin-1987-2002): Adapter cable that connects the BMW 20-pin round diagnostic port to a female OBD2 16-pin scanner plug on 1987-2002 BMW models. About 12 inches long.
-  Updated: 2026-11-23T04:50:48Z
+  Updated: 2026-12-03T23:28:16Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/BM-OBD2__37650.1627403564.1280.1280.jpg?v=1769033046
   Price: $19.95 USD
 - [Adapter Cable for GM 12PIN to, 82-95 Pair | GENSSI](https://genssi.com/products/adapter-cable-for-gm-12pin-to-obd2-16pin-aldl): Unlock your GM vehicle's diagnostic potential with our 12 Pin OBD1 to 16 Pin OBD2 Converter Cable. Compatible with models pre-1996 for accurate scanning.
-  Updated: 2026-11-17T15:27:46Z
+  Updated: 2026-12-03T23:28:18Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/GM-OBD2_4__77633.1627410577.1280.1280.jpg?v=1769033106
   Price: $19.95 USD
 - [Adapter Cable for Nissan Infiniti 14pin Pair | GENSSI](https://genssi.com/products/adapter-cable-for-nissan-infiniti-14pin-obd1-to-16pin-obd2): Easily connect your Nissan's 14-pin Consult port to a standard OBD2 scanner with our adapter. Unlock advanced diagnostics and enjoy seamless compatibility!
-  Updated: 2026-11-17T15:27:47Z
+  Updated: 2026-12-02T20:24:35Z
   Vendor: GENSSI
   Product Type: Electrical
   Availability: Available
@@ -2193,7 +2193,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/BA9S-5SMD-W__78782.1636519827.1280.1280.jpg?v=1769032925
   Price: $9.95 USD
 - [1993-1997 Chevy Camaro LED Headlights, H4351/H4352 Pair](https://genssi.com/products/h4351-h4352-led-sealed-beam-replacement-headlights-for-camaro-1993-1997-2-pack): LED sealed beam headlights for 1993-1997 Chevrolet Camaro, replacing H4351 and H4352. 30W triple projector, black housing; one pair, buy two for all four.
-  Updated: 2026-11-25T03:00:57Z
+  Updated: 2026-12-02T22:03:15Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -2242,7 +2242,7 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/M6-NUT_6__62071.1660242760.1280.1280.jpg?v=1769033106
   Price: $20.95 USD
 - [BMW E36 Coupe Left Door Seal 51711977727, Driver Side](https://genssi.com/products/left-door-seal-rubber-for-bmw-e36-coupe-2-door-2dr-51711977727-51712138957): Front left (driver) door seal for BMW E36 2-door coupe, replacing 51711977727 and 51712138957. Tighter-fitting black rubber; allow a short break-in.
-  Updated: 2026-11-23T04:51:04Z
+  Updated: 2026-12-03T17:33:17Z
   Vendor: GENSSI
   Product Type: Exterior Part
   Availability: Available
@@ -2263,14 +2263,14 @@
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/Main-2__09977.1666733097.1280.1280.jpg?v=1769033047
   Price: $54.95 USD
 - [Honda ATV LED Headlight Bulbs 34901-HR3-A21, 2-Pack](https://genssi.com/products/80w-led-for-honda-atv-92069-0019-34901-hr3-a21-headlight-bulbs-2-pack): LED headlight bulbs for Honda utility ATVs and scooters with the 3-prong bulb. Replaces OEM 34901-HR3-A21 and 92069-0019 with 6000K white light. 2-pack.
-  Updated: 2026-11-27T19:42:11Z
+  Updated: 2026-12-06T01:05:06Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0685/9348/3859/files/A-800W-W_Main__14857.1669846514.1280.1280.jpg?v=1769032926
   Price: $49.95 USD
 - [Western Star 5700XE LED Headlight Bulb Kit, GX7 Pro 2019-22](https://genssi.com/products/led-conversion-kit-bulbs-gx7-pro-compatible-with-western-star-5700xe-2019-2022): GX7 Pro LED headlight bulb kit for 2019-2022 Western Star 5700XE trucks with halogen headlamps. 6000K white light; compare your headlamp to our photos.
-  Updated: 2026-11-23T04:51:16Z
+  Updated: 2026-12-03T23:28:19Z
   Vendor: GENSSI
   Product Type: Lighting
   Availability: Available
@@ -2290,13 +2290,13 @@
   Updated: 2026-10-23T15:46:33Z
   Total Products: 0
 - [Tools](https://genssi.com/collections/tools): Shop tools and adapters: forklift towing receivers and hitch adapters, OBD1-to-OBD2 diagnostic adapter cables (GM, BMW, Nissan/Infiniti) and a welding gas…
-  Updated: 2026-10-30T11:17:22Z
+  Updated: 2026-12-03T12:21:15Z
   Total Products: 7
 - [HID Ballasts](https://genssi.com/collections/hid-kits-hid-ballasts): Replacement HID ballasts, igniters and controllers, including 35W and 55W slim ballasts and OEM-type units listed for specific Acura, Dodge, Ford, Honda and…
   Updated: 2026-11-17T12:24:49Z
   Total Products: 7
 - [LED Strips & Accent Lighting](https://genssi.com/collections/led-lighting-led-strips): LED strips, whip lights, wheel-light kits and RGB controllers for cars, trucks and Jeeps, plus Jeep-specific cargo and interior lighting kits.
-  Updated: 2026-10-24T17:19:32Z
+  Updated: 2026-12-05T16:43:21Z
   Total Products: 15
 - [HID Conversion Kits](https://genssi.com/collections/hid-conversion-kits): Complete HID xenon conversion kits: X-treme 55W AC, Bi-Xenon 55W hi/lo and X6 CANBUS 35W. Bulbs, ballasts and wiring for halogen sockets. Free shipping.
   Updated: 2026-10-24T17:19:38Z
@@ -2320,13 +2320,13 @@
   Updated: 2026-10-24T17:19:39Z
   Total Products: 10
 - [Remotes & Controllers](https://genssi.com/collections/remotes): Wireless on/off remotes and RGB controller modules for LED lighting (1, 2 and 4 channel).
-  Updated: 2026-10-24T17:19:33Z
+  Updated: 2026-11-29T12:20:18Z
   Total Products: 4
 - [4.65 Inch Round Headlights](https://genssi.com/collections/auto-parts-headlights-4-65-inch-round): 4.65 inch LED projector headlights listed for Harley-Davidson Dyna Fat Bob FXDF (2008-2016), in chrome and black.
-  Updated: 2026-10-24T17:19:34Z
+  Updated: 2026-11-30T17:56:04Z
   Total Products: 2
 - [LED Rock Lights & Wheel Lights](https://genssi.com/collections/led-lighting-automotive-lighting-led-rock-lights): LED rock lights in 4, 8 and 48-LED kits, Bluetooth color-flow sets, wheel light rings with turn and brake, whip lights, LED strips and extension wires.
-  Updated: 2026-10-24T17:19:39Z
+  Updated: 2026-11-29T12:20:18Z
   Total Products: 13
 - [LED Whips, Strips & Wheel Lights](https://genssi.com/collections/led-lighting-automotive-lighting-led-strips): RGB whip lights, wheel-light kits, rock lights and accent strips for vehicles.
   Updated: 2026-10-24T17:19:34Z
@@ -2338,13 +2338,13 @@
   Updated: 2026-10-24T17:19:34Z
   Total Products: 7
 - [LED Interior Bulbs](https://genssi.com/collections/led-lighting-automotive-lighting-led-bulbs-interior-bulbs): LED festoon and wedge bulbs for dome, map, visor and other interior lights (194/168/W5W/T10, 211-2, 212-2, 578, 6614F).
-  Updated: 2026-10-24T17:19:35Z
+  Updated: 2026-12-03T12:21:15Z
   Total Products: 9
 - [LED Strobe & Warning Lights](https://genssi.com/collections/exterior-led-lights-led-strobes): Amber and white LED strobe, beacon and visor warning lights.
   Updated: 2026-10-24T17:19:35Z
   Total Products: 7
 - [7 Inch Round Headlights](https://genssi.com/collections/auto-parts-headlights-7-inch-round): 7 inch round LED projector, honeycomb, halo and sealed-beam headlights for Jeep Wrangler JK, TJ, classic cars and motorcycles, plus JL mounting kits too.
-  Updated: 2026-11-09T12:14:18Z
+  Updated: 2026-11-30T17:56:11Z
   Total Products: 24
 - [Switches](https://genssi.com/collections/auto-parts-switches): Switch panels: an 8-gang RGB switch box relay kit and a 6-channel switch pod for Wrangler JK (2007-2017).
   Updated: 2026-10-24T17:19:35Z
@@ -2353,19 +2353,19 @@
   Updated: 2026-10-24T17:19:35Z
   Total Products: 6
 - [LED Exterior Bulbs](https://genssi.com/collections/led-lighting-automotive-lighting-led-bulbs-led-exterior-bulbs): LED replacement bulbs by size: 194, 1156, 1157, 3157, 7443, festoon, 9005, 9012, H10, 880 and D5S, plus 80W ATV headlight bulbs. Free shipping to the lower 48.
-  Updated: 2026-11-11T12:17:16Z
+  Updated: 2026-12-03T12:21:15Z
   Total Products: 34
 - [LED Light Bar Wiring](https://genssi.com/collections/led-lighting-automotive-lighting-led-light-bars-led-light-bar-harness): Relay harnesses with switches (single, dual and quad output) for wiring LED light bars.
-  Updated: 2026-11-04T12:16:18Z
+  Updated: 2026-12-01T12:24:18Z
   Total Products: 5
 - [Universal LED Light Bars](https://genssi.com/collections/led-lighting-automotive-lighting-led-light-bars-universal-led-light-bars): Universal LED light bars from 7 to 50 inches in spot, flood and combo beams, single and double row, plus cube pods and amber/white strobe bars. Free shipping.
   Updated: 2026-10-24T17:19:40Z
   Total Products: 15
 - [Vehicle-Specific Light Bars](https://genssi.com/collections/led-lighting-automotive-lighting-led-light-bars-vehicle-specific-led-light-bars): LED light bar kits with brackets and wiring for Jeep Wrangler JL, JK, TJ, YJ, Gladiator, Ford Super Duty and GMC Sierra / Chevy Silverado trucks as listed.
-  Updated: 2026-11-19T12:15:10Z
+  Updated: 2026-12-05T12:18:42Z
   Total Products: 11
 - [Jeep Accessories](https://genssi.com/collections/auto-parts-jeep-accessories): Jeep add-ons: A-pillar cube light brackets, a spare-tire LED lighting kit, fog light wiring connectors, a billet fuel door cap and light bar combo kits.
-  Updated: 2026-10-24T17:19:36Z
+  Updated: 2026-11-30T17:56:12Z
   Total Products: 8
 - [Light Bar Brackets](https://genssi.com/collections/led-lighting-automotive-lighting-led-light-bars-led-light-bar-brackets): Light bar and A-pillar pod brackets for Jeep Wrangler JK, JL/JLU and Gladiator JT.
   Updated: 2026-10-24T17:19:36Z
@@ -2380,31 +2380,31 @@
   Updated: 2026-10-24T17:19:37Z
   Total Products: 2
 - [Door Seals](https://genssi.com/collections/auto-parts-door): Left and right door seal rubbers for BMW E36 coupe (2-door), with OEM part numbers in each title.
-  Updated: 2026-11-18T12:18:21Z
+  Updated: 2026-12-04T12:31:18Z
   Total Products: 2
 - [Performance Wheels](https://genssi.com/collections/wheels): Performance wheels listed for Ferrari 360 and F430, Ferrari 458 Italia and 488 GTB, Acura NSX 1991-2005 and Mitsubishi EVO8 2003-2005, in 17 to 20 inch sizes.
   Updated: 2026-10-24T17:19:40Z
   Total Products: 5
 - [Automotive Lighting](https://genssi.com/collections/automotive-lighting): LED headlights, tail lights, fog lights, light bars, LED and HID bulbs and accent lights for cars, trucks, Jeeps and motorcycles. Free shipping to the lower 48.
-  Updated: 2026-11-29T00:53:52Z
-  Total Products: 2214
+  Updated: 2026-12-06T12:21:11Z
+  Total Products: 2276
 - [Headlights](https://genssi.com/collections/headlights): Shop headlight assemblies by year, make, and model. Halogen, LED, and projector pairs, plus sealed-beam replacements in 7 inch, 5.75 inch, 7x6, and 4x6 sizes.
-  Updated: 2026-11-28T19:13:00Z
-  Total Products: 1038
+  Updated: 2026-12-05T12:18:42Z
+  Total Products: 1067
 - [LED Headlight Conversion Kits](https://genssi.com/collections/led-conversion-kits): Plug-in LED headlight and fog bulb kits: G7 Elite, GX7 Pro, GX8 and kits listed for semi trucks, pickups, SUVs, ATVs and UTVs. Free shipping to the lower 48.
-  Updated: 2026-11-18T12:18:21Z
+  Updated: 2026-11-30T17:56:24Z
   Total Products: 48
 - [Jeep Parts & Accessories](https://genssi.com/collections/jeep-parts): Parts for Jeep Wrangler (YJ, TJ, JK, JL), Gladiator and Grand Cherokee: grilles, bumpers, fenders, hoods, running boards, lighting and air intakes.
-  Updated: 2026-11-28T22:12:13Z
+  Updated: 2026-12-05T12:18:42Z
   Total Products: 515
 - [Wiring & Electrical](https://genssi.com/collections/wiring-electrical): HID relay harnesses by bulb size, Bi-Xenon controllers, load resistors, light bar relays and harnesses, 12V relays and adapters. Free shipping to the lower 48.
-  Updated: 2026-11-20T21:00:46Z
-  Total Products: 54
+  Updated: 2026-12-03T12:21:15Z
+  Total Products: 56
 - [Featured Products](https://genssi.com/collections/-featured): Popular GENSSI picks, including the Camaro H4351/H4352 LED sealed beams, APOLLO XJ/YJ headlights, Ferrari 360/F430 wheels and the forklift towing receiver.
-  Updated: 2026-11-18T12:18:21Z
+  Updated: 2026-11-30T17:56:19Z
   Total Products: 7
 - [Jeep Grilles](https://genssi.com/collections/jeep-grilles): Replacement grilles and inserts for Jeep Wrangler JK (2007-2017), JL, TJ and Gladiator JT. Mesh, Vader, Shark, Warrior and LED styles. Free shipping, lower 48.
-  Updated: 2026-11-26T12:20:41Z
+  Updated: 2026-11-30T17:56:48Z
   Total Products: 71
 - [Jeep Air Intakes](https://genssi.com/collections/jeep-air-intakes): Cold air intakes and snorkels for Jeep Wrangler YJ, TJ, JK and JL, Gladiator, Cherokee, Grand Cherokee and Commander, listed by engine and year. Free shipping.
   Updated: 2026-10-27T11:17:14Z
@@ -2413,14 +2413,14 @@
   Updated: 2026-11-03T12:17:32Z
   Total Products: 21
 - [Jeep Fenders & Flares](https://genssi.com/collections/jeep-fenders): Steel fender flares, tube fenders, inner fender liners and a fender delete kit for Jeep Wrangler JK (2007-2017), JL, TJ, YJ and Gladiator JT. Free shipping.
-  Updated: 2026-10-24T03:57:13Z
+  Updated: 2026-11-30T17:56:46Z
   Total Products: 22
 - [Jeep Headlights](https://genssi.com/collections/jeep-headlights): LED and projector headlights for Jeep Wrangler JL, JK, TJ, YJ, Gladiator and Cherokee XJ. 9 inch, 7 inch round and 7x6 sizes. Free shipping to the lower 48.
-  Updated: 2026-11-18T16:16:14Z
+  Updated: 2026-12-04T12:31:18Z
   Total Products: 76
 - [Jeep Tail Lights](https://genssi.com/collections/jeep-tail-lights): LED and smoked tail lights for Jeep Wrangler JL, JK, TJ, YJ and CJ, Gladiator JT and Cherokee XJ, plus tail light guards. Free shipping to the lower 48.
-  Updated: 2026-11-28T22:12:13Z
-  Total Products: 70
+  Updated: 2026-11-30T17:57:27Z
+  Total Products: 69
 - [Jeep Hoods](https://genssi.com/collections/jeep-hoods): Replacement hoods for Jeep Wrangler JK (2007-2017), Wrangler JL and Gladiator JT (2018 and up) in AVENGER, MPR and AGGRESSOR styles. Free shipping, lower 48.
   Updated: 2026-10-24T00:39:34Z
   Total Products: 5
@@ -2428,20 +2428,20 @@
   Updated: 2026-11-18T12:18:21Z
   Total Products: 22
 - [Jeep Side Marker & Bumper Lights](https://genssi.com/collections/jeep-side-bumper-lights): Smoked, clear and LED side markers, corner lights and bumper signals for Jeep Wrangler YJ, TJ, JK and JL, Gladiator JT, Cherokee XJ and Grand Cherokee.
-  Updated: 2026-11-17T12:24:49Z
-  Total Products: 29
+  Updated: 2026-11-30T17:57:17Z
+  Total Products: 32
 - [Jeep LED Fog Lights](https://genssi.com/collections/jeep-fog-lights): LED and halo fog lights for Jeep Wrangler JK (2007-2017), JL Sport, Rubicon and Sahara, Gladiator JT and Grand Cherokee, plus headlight and fog light kits.
-  Updated: 2026-10-24T00:39:36Z
+  Updated: 2026-11-30T17:56:55Z
   Total Products: 20
 - [Tail Lights](https://genssi.com/collections/tail-lights): LED and smoked tail lights for Jeep Wrangler JL, JK, TJ, YJ, CJ and Gladiator JT, plus bumper reflector and spoiler lights. Free shipping to the lower 48.
-  Updated: 2026-11-29T00:26:52Z
-  Total Products: 586
+  Updated: 2026-12-03T12:21:15Z
+  Total Products: 600
 - [Fog Lights](https://genssi.com/collections/fog-lights): LED and halo fog lights for Jeep Wrangler JL, JK and Gladiator, rear bumper fog lights for Grand Cherokee WK2, and headlight-fog combos. Free US shipping.
-  Updated: 2026-11-29T00:53:52Z
-  Total Products: 113
+  Updated: 2026-12-02T12:26:07Z
+  Total Products: 126
 - [Side Marker & Bumper Lights](https://genssi.com/collections/side-marker-bumper-lights): LED and smoked side markers, corner lights, bumper turn signals and rear bumper lights for Jeep Wrangler JL, JK, TJ, YJ, Cherokee XJ and Grand Cherokee.
-  Updated: 2026-11-23T18:31:49Z
-  Total Products: 243
+  Updated: 2026-11-30T17:57:17Z
+  Total Products: 251
 - [Remote Starters](https://genssi.com/collections/remote-starters): Plug and play remote start kits for Jeep Wrangler JK, Grand Cherokee, Compass, Liberty and Patriot. Start with your factory key fob. Free shipping to lower 48.
   Updated: 2026-10-24T17:19:42Z
   Total Products: 5
@@ -2449,29 +2449,29 @@
   Updated: 2026-10-27T11:17:14Z
   Total Products: 23
 - [Off Road Accessories](https://genssi.com/collections/off-road-accessories): D-ring shackles, light bar brackets, A-pillar brackets, fog light brackets and 7 inch headlight mounting brackets for Jeep and off-road trucks. Free shipping.
-  Updated: 2026-10-24T17:19:43Z
+  Updated: 2026-11-30T17:56:44Z
   Total Products: 12
 - [Light Bars](https://genssi.com/collections/light-bars): LED light bars from 7 to 50 inches, plus vehicle kits for Jeep, Silverado, Sierra and Super Duty, brackets, A-pillar kits and relay harnesses. Free shipping.
-  Updated: 2026-11-19T12:15:10Z
+  Updated: 2026-12-05T12:18:42Z
   Total Products: 50
 - [HID/LED Ballasts](https://genssi.com/collections/hid-led-ballasts): Replacement HID ballasts, OEM xenon ballast modules, igniters, LED headlight driver and DRL modules. Free shipping to the lower 48.
-  Updated: 2026-11-26T12:20:41Z
+  Updated: 2026-12-06T12:21:11Z
   Total Products: 58
 - [Best Sellers](https://genssi.com/collections/best-sellers): Shop GENSSI best sellers: LED headlight bulbs and assemblies, sealed beam LEDs, HID bulbs and ballasts, fog lights, Jeep grilles and truck lighting parts.
-  Updated: 2026-11-29T00:53:52Z
-  Total Products: 2698
+  Updated: 2026-12-06T12:21:11Z
+  Total Products: 2760
 - [Tonneau Covers](https://genssi.com/collections/tonneau-covers): Shop GENSSI Tonneau Covers For Pickup Trucks In Soft Roll-Up And Hard Fold Styles By Bed Length.  Fitment For Silverado, Sierra, F-150, And Ram.
-  Updated: 2026-11-17T20:01:14Z
+  Updated: 2026-12-02T12:26:07Z
   Total Products: 141
 - [Featured Best Sellers](https://genssi.com/collections/-bestsellers): Shop curated GENSSI bestsellers including headlights, Jeep Wrangler JL lights, truck tail lights, and tonneau covers selected for fit and demand.
-  Updated: 2026-11-17T20:49:57Z
+  Updated: 2026-11-30T17:56:19Z
   Total Products: 12
 - [H11 LED & HID Bulbs](https://genssi.com/collections/h11-led-hid-bulbs): Shop H11 LED and HID headlight bulbs plus conversion kits. Fan-cooled and CANbus-ready options for cars, trucks, and Jeeps that use H11 bulb bases.
-  Updated: 2026-11-25T16:14:56Z
-  Total Products: 12
+  Updated: 2026-11-30T17:12:09Z
+  Total Products: 13
 - [Jeep Wrangler JL Lighting & Parts](https://genssi.com/collections/jeep-wrangler-jl-lighting): Shop Jeep Wrangler JL lighting and parts for 2018-up JL and JLU. Headlights, tails, fog lights, grilles, and armor matched to  JL fitment.
-  Updated: 2026-11-24T12:32:56Z
-  Total Products: 219
+  Updated: 2026-12-05T12:18:42Z
+  Total Products: 218
 - [Ram 2500 / 3500 HD Headlights & Tail Lights](https://genssi.com/collections/ram-2500-3500-hd-lighting): Shop Ram 2500 and 3500 HD headlights and tail lights for  years. Choose Halogen, Full LED, or LED-DRL housings built for factory fitment.
   Updated: 2026-11-17T20:50:01Z
   Total Products: 20
@@ -2928,7 +2928,7 @@
 ## Policies
 
 - [Privacy Policy](https://genssi.com/policies/privacy-policy)
-  Updated: 2026-10-30T19:56:53Z
+  Updated: 2026-12-04T16:12:31Z
 - [Shipping Policy](https://genssi.com/policies/shipping-policy)
   Updated: 2026-10-23T19:17:40Z
 - [Refund Policy](https://genssi.com/policies/refund-policy)
