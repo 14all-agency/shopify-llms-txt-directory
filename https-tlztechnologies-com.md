@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-10-11T13:50:08Z
 - Contact Email: sales@tlztechnologies.com
-- Updated At: 2026-11-29T00:33:40.717Z
+- Updated At: 2026-12-07T00:33:09.638Z
 
 ## Products
 
@@ -767,7 +767,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/49599434.jpg?v=1786028517
   Price: $165.38 USD
 - [Power Surge Protector 6-Outlet Power Strip Surge Suppressor](https://tlztechnologies.com/products/cables-to-go-c2g-6-outlet-power-strip-125v-15a-with-surge-suppressor-29300): Shop Power Surge Protector 6-Outlet Power Strip Surge Suppressor C2G 125V 15A. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:05:42Z
+  Updated: 2026-11-30T05:01:56Z
   Vendor: Cables to Go
   Product Type: Power Strip
   Availability: Available
@@ -1075,7 +1075,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/products/52602365.jpg?v=1697908385
   Price: $44.43 USD
 - [GTS Replacement Battery 7Ah 24V APCRBC123-GTS for APC BN1250](https://tlztechnologies.com/products/gts-replacement-battery-7ah-24v-apcrbc123-gts-for-apc-bn1250-back-ups-2-pack): Shop GTS Replacement Battery 7Ah 24V APCRBC123-GTS for APC BN1250 Back-UPS - 2 Pack. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-11-22T02:04:46Z
+  Updated: 2026-12-04T15:15:37Z
   Vendor: TLZ Technologies
   Product Type: Replacement Battery
   Availability: Available
@@ -1327,7 +1327,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/51616462.jpg?v=1786009389
   Price: $8.97 USD
 - [Verifone MX925 Signature Terminal Pen Holster Assembly](https://tlztechnologies.com/products/verifone-mx925-signature-terminal-pen-holster-assembly-vfn-sub17701401a-genuine): Verifone MX925 Signature Terminal Pen Holster Assembly VFN-SUB17701401A Genuine. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:06:51Z
+  Updated: 2026-12-03T22:52:16Z
   Vendor: Verifone
   Product Type: Holster Assembly
   Availability: Available
@@ -1480,13 +1480,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/56597171.jpg?v=1740408329
   Price: $98.65 USD
-- [Honeywell PX4i Barcode Printer Industrial Thermal Transfer](https://tlztechnologies.com/products/honeywell-px4i-barcode-printer-industrial-thermal-transfer-px4eu11000005120): Shop Honeywell PX4i Barcode Printer Industrial Thermal Transfer PX4EU11000005120. Check item condition and compatibility before ordering from TLZ Technologies.
-  Updated: 2026-11-27T07:21:41Z
-  Vendor: Honeywell
-  Product Type: Barcode Printer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/56760044.jpg?v=1791977915
-  Price: $1,700.28 USD
 - [ID Tech SmartPIN L100 Payment Terminal Point of  PIN](https://tlztechnologies.com/products/id-tech-smartpin-l100-payment-terminal-point-of--pin-entry-idpb-607400m): Shop ID Tech SmartPIN L100 Payment Terminal Point of  PIN Entry IDPB-607400M. Check item condition and compatibility before ordering from TLZ Technologies.
   Updated: 2026-11-14T14:07:10Z
   Vendor: ID Tech
@@ -1760,7 +1753,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/57189423.jpg?v=1746252108
   Price: $85.34 USD
-[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjY4MTE2NjUyMDgwLCJsYXN0X3ZhbHVlIjoiNzY2ODExNjY1MjA4MCJ9)
+- [Yealink UVC30 HD Video Conferencing Zoom Rooms Equipment Kit](https://tlztechnologies.com/products/yealink-uvc30-hd-video-conferencing-zoom-rooms-equipment-kit-cp960-uvc30-n8i5c): Shop Yealink UVC30 HD Video Conferencing Zoom Rooms Equipment Kit CP960-UVC30-N8I5C. See photos and check the listed condition and model number before ordering.
+  Updated: 2026-11-14T14:07:35Z
+  Vendor: Yealink
+  Product Type: Video Conferencing Equipment
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/57191702.jpg?v=1746428870
+  Price: $850.97 USD
+[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjY4NzcxMjU4NDE2LCJsYXN0X3ZhbHVlIjoiNzY2ODc3MTI1ODQxNiJ9)
 
 ## Collections
 
@@ -1774,8 +1774,8 @@
   Updated: 2026-11-14T13:58:32Z
   Total Products: 34
 - [Networking Equipment, Servers & Storage](https://tlztechnologies.com/collections/networking-equipment-servers-storage): Browse networking equipment, servers, storage, and replacement hardware at TLZ Technologies. Check model and part numbers to match your network or server setup.
-  Updated: 2026-11-28T05:24:49Z
-  Total Products: 151
+  Updated: 2026-12-01T14:37:23Z
+  Total Products: 152
 - [Business Phones & Video Conferencing](https://tlztechnologies.com/collections/business-phones-video-conferencing): Shop business phones, video conferencing hardware, and related accessories at TLZ Technologies. Compare model numbers to find equipment that fits your office.
   Updated: 2026-11-14T13:58:32Z
   Total Products: 13
@@ -1783,17 +1783,17 @@
   Updated: 2026-11-25T12:13:22Z
   Total Products: 18
 - [Super Saver Deals](https://tlztechnologies.com/collections/): Browse  business electronics and surplus equipment at TLZ Technologies. Check current prices, product condition, and model details before ordering.
-  Updated: 2026-11-27T12:13:59Z
+  Updated: 2026-12-05T12:15:36Z
   Total Products: 1143
 - [Security Systems](https://tlztechnologies.com/collections/security-systems): Browse security cameras, surveillance equipment, and related parts at TLZ Technologies. Compare model numbers and specifications for your installation.
   Updated: 2026-11-14T13:58:33Z
   Total Products: 9
 - [Best Sellers](https://tlztechnologies.com/collections/best-sellers): Explore best- business electronics at TLZ Technologies, including scanners, printers, and accessories. Compare model numbers and check current stock.
-  Updated: 2026-11-28T13:30:38Z
-  Total Products: 860
+  Updated: 2026-12-06T21:21:47Z
+  Total Products: 875
 - [Zebra Products](https://tlztechnologies.com/collections/zebra-technologies): Shop Zebra label printers, barcode scanners, mobile computers, and replacement parts at TLZ Technologies. Match each model and part number to your equipment.
-  Updated: 2026-11-28T13:30:11Z
-  Total Products: 1047
+  Updated: 2026-12-06T04:23:32Z
+  Total Products: 1075
 - [Security Systems (Copy)](https://tlztechnologies.com/collections/security-systems-copy): Browse security cameras, surveillance devices, and related equipment from TLZ Technologies. Check model numbers, condition, and included parts before buying.
   Updated: 2026-11-14T14:06:16Z
   Total Products: 9
@@ -2160,6 +2160,15 @@
     Author: Joe Muita
   - [Zebra Unlocks Doors to Superior Enterprise Technology](https://tlztechnologies.com/blogs/news/zebra-unlocks-doors-to-superior-enterprise-technology): Zebra Unlocks Doors to Superior Enterprise Technology
     Updated: 2026-11-27T00:41:31Z
+    Author: Joe Muita
+  - [Innovative Strategies for Enterprise Growth with Honeywell](https://tlztechnologies.com/blogs/news/innovative-strategies-for-enterprise-growth-with-honeywell): Innovative Strategies for Enterprise Growth with Honeywell
+    Updated: 2026-11-30T00:44:51Z
+    Author: Joe Muita
+  - [Elevate Enterprise Technology with Zebra Prowess.](https://tlztechnologies.com/blogs/news/elevate-enterprise-technology-with-zebra-prowess): Elevate Enterprise Technology with Zebra Prowess.
+    Updated: 2026-12-02T00:45:55Z
+    Author: Joe Muita
+  - [Zebra and Enterprise Hardware Solutions: Achieving Balance and Efficiency](https://tlztechnologies.com/blogs/news/zebra-and-enterprise-hardware-solutions-achieving-balance-and-efficiency): Zebra and Enterprise Hardware Solutions: Achieving Balance and Efficiency
+    Updated: 2026-12-04T00:43:52Z
     Author: Joe Muita
 
 ## Store Pages
