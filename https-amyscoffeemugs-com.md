@@ -8,14 +8,14 @@
 - Timezone: America/New_York
 - Created At: 2018-12-15T16:04:33Z
 - Contact Email: amy@amyscoffeemugs.com
-- Updated At: 2026-11-30T00:48:25.842Z
+- Updated At: 2026-12-07T00:58:33.589Z
 
 Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our collection includes artist-designed mugs, insulated tumbler cups, and travel mugs made to bring joy, warmth, and a personal touch to every sip.
 
 ## Products
 
 - [Cute Turquoise Elephant Pattern Mug | Adorable Mug for Elephant Lovers](https://amyscoffeemugs.com/products/cute-turquoise-elephant-pattern-mug): Discover the Cute Turquoise Elephant Pattern Mug! Adorable elephants on a turquoise background. Microwave and dishwasher safe. Perfect gift for elephant lovers.
-  Updated: 2026-11-20T12:42:21Z
+  Updated: 2026-12-05T13:57:09Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -36,14 +36,14 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-turquoise-elephant-pattern-travel-mug-at-amys-coffee-mugs-941481.jpg?v=1762525609
   Price: $29.95 USD
 - [Funny Cute Purple Owl Pattern Tumbler Cup | Owl Drinkware Gift](https://amyscoffeemugs.com/products/funny-cute-purple-owl-pattern-tumbler-cup): Brighten your day with the Funny Cute Purple Owl Pattern Tumbler Cup! Dishwasher-safe, stainless steel, double-walled, and a perfect purple gift for owl lovers.
-  Updated: 2026-11-20T12:42:21Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-purple-owl-pattern-tumbler-cup-at-amys-coffee-mugs-734857.jpg?v=1762525609
   Price: $31.95 USD
 - [Adorable Pink & Brown Owl Mug | Cute Owl Coffee Cup](https://amyscoffeemugs.com/products/adorable-pink-brown-owl-mug): Cute pink and brown owl coffee mug with a wide-eyed owl on a light blue background and pink and brown stripes. Ceramic gift for owl and animal lovers.
-  Updated: 2026-11-20T12:42:26Z
+  Updated: 2026-12-05T13:57:10Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -99,7 +99,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/red-and-black-personalized-buffalo-plaid-mug-at-amys-coffee-mugs-783645.jpg?v=1646500616
     Price: $21.95 USD
 - [Personalized Cute Elephant Bubbly Pink Mug | Custom Gift for Her](https://amyscoffeemugs.com/products/personalized-cute-elephant-bubbly-pink-mug): Personalized Cute Elephant Bubbly Pink Mug, with an adorable elephant design. Customizable with your name, microwave and dishwasher safe, perfect for gifts.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-12-05T13:57:11Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -113,21 +113,21 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-elephant-bubbly-pink-personalized-mug-at-amys-coffee-mugs-256757.jpg?v=1646501090
     Price: $21.95 USD
 - [Personalized Funny Cute Purple Owl Pattern Travel Mug | Owl Gifts](https://amyscoffeemugs.com/products/personalized-funny-cute-purple-owl-pattern-travel-mug): Personalized Purple Owl Pattern Travel Mug with spill-resistant lid, cup holder compatibility, and custom name. Perfect for owl lovers and gifts for her.
-  Updated: 2026-11-12T02:09:32Z
+  Updated: 2026-12-01T22:29:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Travel Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-funny-cute-purple-owl-pattern-travel-mug-at-amys-coffee-mugs-321654.jpg?v=1762525615
   Price: $31.95 USD
 - [Cute Happy Narwhal Pattern Tumbler Cup | Cute Animal Design Gift](https://amyscoffeemugs.com/products/cute-happy-narwhal-pattern-tumbler-cup): The Cute Happy Narwhal Pattern Tumbler Cup features blue narwhals and a gradient purple-blue background. Perfect for narwhal lovers and a thoughtful gift.
-  Updated: 2026-11-20T12:42:26Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-happy-narwhal-pattern-tumbler-cup-at-amys-coffee-mugs-103584.jpg?v=1759439077
   Price: $31.95 USD
 - [Owl Always Love You Mug | Cute Owl Valentine Coffee Cup](https://amyscoffeemugs.com/products/owl-always-love-you-cute-owl-mug): Cute owl coffee mug with “owl always love you” message and pink-brown owl artwork. A ceramic gift for owl lovers, couples, and anniversaries.
-  Updated: 2026-11-22T11:02:14Z
+  Updated: 2026-12-04T00:05:32Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -141,7 +141,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/owl-always-love-you-cute-owl-mug-at-amys-coffee-mugs-566022.jpg?v=1646360069
     Price: $19.95 USD
 - [Personalized Cute Elephant Bubbly Blue Mug | Custom Elephant Drinkware](https://amyscoffeemugs.com/products/personalized-cute-elephant-bubbly-blue-mug): The Personalized Cute Elephant Bubbly Blue Mug features a playful gray elephant and cheerful blue bubbly background. Personalized for a unique, thoughtful gift.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-12-05T13:57:11Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -155,7 +155,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-elephant-bubbly-blue-personalized-mug-at-amys-coffee-mugs-551712.jpg?v=1647025499
     Price: $21.95 USD
 - [Personalized Cute Elephant Bubbly Purple Mug | Elephant Gift for Her](https://amyscoffeemugs.com/products/personalized-cute-elephant-bubbly-purple-mug): Personalized Cute Elephant Bubbly Purple Mug with an elephant & custom name. Perfect gift for elephant lovers & purple drinkware fans. Ideal for any occasion.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-12-05T13:57:12Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -169,7 +169,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-elephant-bubbly-purple-personalized-mug-at-amys-coffee-mugs-744655.jpg?v=1647025473
     Price: $21.95 USD
 - [Personalized Cute Elephant Bubbly Green Mug | Custom Elephant Mug](https://amyscoffeemugs.com/products/personalized-cute-elephant-bubbly-green-mug): Personalized Cute Elephant Bubbly Green Mug. Adorable gray elephant with green bubbly background. Customize with your name. Dishwasher & microwave-safe.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-12-05T13:57:12Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -183,7 +183,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-elephant-bubbly-green-personalized-mug-at-amys-coffee-mugs-889435.jpg?v=1646723362
     Price: $21.95 USD
 - [Personalized Cute Elephant Bubbly Turquoise Mug | Dishwasher-Safe Gift](https://amyscoffeemugs.com/products/personalized-cute-elephant-bubbly-turquoise-mug): The Personalized Cute Elephant Bubbly Turquoise Mug is perfect for elephant lovers. Microwave & dishwasher safe. Great gift for her, for birthdays & holidays.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-12-05T13:57:14Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -197,35 +197,35 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-elephant-bubbly-turquoise-personalized-mug-at-amys-coffee-mugs-649042.jpg?v=1647025342
     Price: $21.95 USD
 - [Cute Blue Owl Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/funny-cute-blue-owl-pattern-tumbler-cup): Blue owl tumbler cup with a repeating wide-eyed bird pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:42:26Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-blue-owl-pattern-tumbler-cup-at-amys-coffee-mugs-876306.jpg?v=1762525620
   Price: $31.95 USD
 - [Cute Green Owl Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/funny-cute-green-owl-pattern-tumbler-cup): Green owl tumbler cup with a repeating wide-eyed bird pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:42:26Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-green-owl-pattern-tumbler-cup-at-amys-coffee-mugs-999325.jpg?v=1759439078
   Price: $31.95 USD
 - [Cute Pink Owl Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/funny-cute-pink-owl-pattern-tumbler-cup): Pink owl tumbler cup with a repeating wide-eyed bird pattern, 20 oz insulated stainless steel construction, and dishwasher-safe care.
-  Updated: 2026-11-20T12:42:26Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-pink-owl-pattern-tumbler-cup-at-amys-coffee-mugs-355861.jpg?v=1762525622
   Price: $31.95 USD
 - [Cute Turquoise Owl Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/funny-cute-turquoise-owl-pattern-tumbler-cup): Cute turquoise owl tumbler cup with a repeating owl pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:42:31Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-turquoise-owl-pattern-tumbler-cup-at-amys-coffee-mugs-968922.jpg?v=1762525622
   Price: $31.95 USD
 - [Cute Frog Plaid Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-frog-green-blue-plaid-tumbler-cup): Cute frog tumbler cup with green and blue plaid pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:42:31Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
@@ -274,7 +274,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-pink-gingham-mug-at-amys-coffee-mugs-726271.jpg?v=1646615503
     Price: $21.95 USD
 - [Personalized Purple Gingham Mug | Custom Drinkware Gift for Her](https://amyscoffeemugs.com/products/personalized-purple-gingham-mug): Personalized Purple Gingham Mug with a purple and white gingham pattern and custom name in purple script. Dishwasher & microwave-safe. Great gift for her.
-  Updated: 2026-11-24T20:55:26Z
+  Updated: 2026-12-06T13:02:31Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -288,7 +288,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-purple-gingham-mug-at-amys-coffee-mugs-276785.jpg?v=1646615178
     Price: $21.95 USD
 - [Personalized Red Gingham Mug | Custom Gingham Drinkware Gift](https://amyscoffeemugs.com/products/personalized-red-gingham-mug): Personalized Red Gingham Mug with custom name in red script. Perfect for gingham lovers, microwave and dishwasher-safe, great gift idea for any occasion.
-  Updated: 2026-11-12T01:51:55Z
+  Updated: 2026-12-03T21:47:04Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -407,7 +407,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/files/soccer-ball-and-goal-pattern-teal-mug-at-amys-coffee-mugs-684850.jpg?v=1708906406
     Price: $19.95 USD
 - [Cute Blue Elephant Pattern Mug | Adorable Mug for Elephant Lovers](https://amyscoffeemugs.com/products/cute-blue-elephant-pattern-mug): Adorable Cute Blue Elephant Pattern Mug with gray elephants and a soothing blue background. Microwave and dishwasher safe. Perfect gift for elephant lovers.
-  Updated: 2026-11-20T12:42:36Z
+  Updated: 2026-12-05T13:57:13Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -421,7 +421,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-blue-elephant-pattern-mug-at-amys-coffee-mugs-811721.jpg?v=1646796559
     Price: $19.95 USD
 - [Cute Green Elephant Pattern Mug | Dishwasher-Safe & Microwave-Safe](https://amyscoffeemugs.com/products/cute-green-elephant-pattern-mug): Add whimsy to your drinkware collection with the Cute Green Elephant Pattern Mug. Dishwasher-safe and microwave-safe. A perfect gift for elephant lovers!
-  Updated: 2026-11-20T12:42:36Z
+  Updated: 2026-12-05T13:57:13Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -435,7 +435,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-green-elephant-pattern-mug-at-amys-coffee-mugs-353061.jpg?v=1647031278
     Price: $19.95 USD
 - [Cute Pink Elephant Pattern Mug | Microwave & Dishwasher-Safe Gift](https://amyscoffeemugs.com/products/cute-pink-elephant-pattern-mug): Adorable Cute Pink Elephant Pattern Mug with elephants on a pink background. Microwave & dishwasher-safe. Great pink drinkware gift for elephant lovers & kids.
-  Updated: 2026-11-20T12:42:35Z
+  Updated: 2026-12-05T13:57:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -463,7 +463,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-purple-elephant-pattern-mug-at-amys-coffee-mugs-678504.jpg?v=1647031099
     Price: $19.95 USD
 - [Cute Blue Narwhal Bubble Pattern Mug | Fun Narwhal Drinkware](https://amyscoffeemugs.com/products/cute-blue-narwhal-bubble-pattern-mug): Cute Blue Narwhal Bubble Pattern Mug with whimsical design, perfect for narwhal lovers. Ceramic, dishwasher & microwave safe. Great gift for any occasion.
-  Updated: 2026-11-20T12:42:36Z
+  Updated: 2026-12-05T13:57:17Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -477,7 +477,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-blue-narwhal-bubble-pattern-mug-at-amys-coffee-mugs-535005.jpg?v=1647030879
     Price: $19.95 USD
 - [Cute Pink Narwhal Bubble Pattern Mug | Adorable Narwhal Drinkware Gift](https://amyscoffeemugs.com/products/cute-pink-narwhal-bubble-pattern-mug): Enjoy the Cute Pink Narwhal Bubble Pattern Mug! Adorable narwhals & bubbles on a pink background. Microwave & dishwasher safe. Perfect gift for narwhal lovers.
-  Updated: 2026-11-20T12:42:41Z
+  Updated: 2026-12-05T13:57:10Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -491,7 +491,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-pink-narwhal-bubble-pattern-mug-at-amys-coffee-mugs-662436.jpg?v=1647030618
     Price: $19.95 USD
 - [Cute Purple Narwhal Bubble Pattern Mug | Adorable Narwhal Drinkware](https://amyscoffeemugs.com/products/cute-purple-narwhal-bubble-pattern-mug): Discover the Cute Purple Narwhal Bubble Pattern Mug. Adorable narwhals and bubbles over purple. Dishwasher and microwave safe—perfect gift for narwhal lovers.
-  Updated: 2026-11-20T12:42:40Z
+  Updated: 2026-12-05T13:57:12Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -701,7 +701,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/rainbow-gingham-mug-at-amys-coffee-mugs-426129.jpg?v=1647031389
     Price: $19.95 USD
 - [Cute Penguin Heart Balloon Mug | Valentine’s Gift](https://amyscoffeemugs.com/products/cute-penguin-heart-balloon-mug): Ceramic mug with a cute penguin holding a heart balloon. A sweet Valentine’s Day gift for penguin and animal lovers. Dishwasher safe.
-  Updated: 2026-11-20T12:42:56Z
+  Updated: 2026-12-05T13:57:15Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -729,7 +729,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/green-gingham-travel-mug-at-amys-coffee-mugs-858186.jpg?v=1762525656
   Price: $29.95 USD
 - [Pink Gingham Travel Mug | 15 oz Insulated Stainless Steel](https://amyscoffeemugs.com/products/pink-gingham-travel-mug): Pink and white gingham travel mug with diagonal checks. This 15 oz insulated stainless steel mug makes a cute gift for fans of gingham and cottage style.
-  Updated: 2026-11-29T15:41:22Z
+  Updated: 2026-12-04T00:14:34Z
   Vendor: Amy's Coffee Mugs
   Product Type: Travel Mug
   Availability: Available
@@ -897,7 +897,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-yellow-polka-dot-mug-at-amys-coffee-mugs-436254.jpg?v=1647030973
     Price: $21.95 USD
 - [Funny Cute Blue Owl Pattern Mug | Owl Mug for Animal Lovers](https://amyscoffeemugs.com/products/funny-cute-blue-owl-pattern-mug): Bring whimsy to your morning with the Funny Cute Blue Owl Pattern Mug. Ceramic, microwave and dishwasher-safe, perfect for owl lovers, and a great gift.
-  Updated: 2026-11-20T12:43:06Z
+  Updated: 2026-12-05T13:57:11Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -911,7 +911,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-blue-owl-pattern-mug-at-amys-coffee-mugs-321844.jpg?v=1646525961
     Price: $19.95 USD
 - [Funny Cute Green Owl Pattern Mug | Perfect for Owl Lovers & Gifts](https://amyscoffeemugs.com/products/funny-cute-green-owl-pattern-mug): Brighten your day with our Funny Cute Green Owl Mug. Featuring whimsical green owls, it's microwave & dishwasher-safe, making it a perfect gift for owl lovers.
-  Updated: 2026-11-20T12:43:06Z
+  Updated: 2026-12-05T13:57:15Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -925,7 +925,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-green-owl-pattern-mug-at-amys-coffee-mugs-726127.jpg?v=1646722423
     Price: $19.95 USD
 - [Funny Cute Pink Owl Pattern Mug | Owl Mug for Owl Lovers | Gift Idea](https://amyscoffeemugs.com/products/funny-cute-pink-owl-pattern-mug): Add whimsy to your drinkware with the Funny Cute Pink Owl Pattern Mug. Featuring pink owls on a pink background. Microwave & dishwasher-safe. Fun gift for her.
-  Updated: 2026-11-20T12:43:10Z
+  Updated: 2026-12-05T13:57:14Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -939,7 +939,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-pink-owl-pattern-mug-at-amys-coffee-mugs-797498.jpg?v=1646767738
     Price: $19.95 USD
 - [Funny Cute Purple Owl Pattern Mug | Microwave & Dishwasher-Safe Gift](https://amyscoffeemugs.com/products/funny-cute-purple-owl-pattern-mug): Shop the Funny Cute Purple Owl Pattern Mug – a whimsical and practical gift for owl lovers. Dishwasher and microwave safe. Perfect purple mug for her or kids.
-  Updated: 2026-11-20T12:43:10Z
+  Updated: 2026-12-05T13:57:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -953,7 +953,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-purple-owl-pattern-mug-at-amys-coffee-mugs-819239.jpg?v=1646978869
     Price: $19.95 USD
 - [Funny Cute Turquoise Owl Pattern Mug | Perfect Gift for Owl Lovers](https://amyscoffeemugs.com/products/funny-cute-turquoise-owl-pattern-mug): Add fun to your day with our Funny Cute Turquoise Owl Pattern Mug. Dishwasher and microwave-safe, this whimsical mug makes a perfect gift for owl lovers.
-  Updated: 2026-11-20T12:43:10Z
+  Updated: 2026-12-05T13:57:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -967,7 +967,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-turquoise-owl-pattern-mug-at-amys-coffee-mugs-925503.jpg?v=1646767746
     Price: $19.95 USD
 - [Cute Blue Frog Pattern Mug | Fun Ceramic Drinkware for Frog Lovers](https://amyscoffeemugs.com/products/cute-blue-frog-pattern-mug): Add fun to your collection with our Cute Blue Frog Pattern Mug! Cheerful green frogs over blue, dishwasher-safe, perfect for frog lovers, and a great gift.
-  Updated: 2026-11-20T12:43:15Z
+  Updated: 2026-12-05T13:57:17Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1009,7 +1009,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-turquoise-frog-pattern-mug-at-amys-coffee-mugs-371612.jpg?v=1646767512
     Price: $19.95 USD
 - [Cute Green Frog Pattern Mug | Coffee Cup Gift](https://amyscoffeemugs.com/products/cute-green-frog-pattern-mug): Cute green frog coffee mug with smiling frogs in white circles over a playful green pattern. Dishwasher and microwave safe for everyday drinks.
-  Updated: 2026-11-20T12:43:21Z
+  Updated: 2026-12-05T13:57:13Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1023,7 +1023,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-green-frog-pattern-mug-at-amys-coffee-mugs-720646.jpg?v=1646409562
     Price: $19.95 USD
 - [Red & Green Watermelon Mug | Summer Fruit Coffee Cup](https://amyscoffeemugs.com/products/red-green-watermelon-mug): Red and green watermelon coffee mug with black seeds and a striped green rind design. A fun ceramic gift for watermelon lovers and summer kitchens.
-  Updated: 2026-11-28T10:04:00Z
+  Updated: 2026-12-06T22:45:06Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1065,7 +1065,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/blue-polka-dot-mug-at-amys-coffee-mugs-483710.jpg?v=1646525872
     Price: $19.95 USD
 - [Black Polka Dot Mug | Black & White Polka Dot Coffee Cup](https://amyscoffeemugs.com/products/black-polka-dot-mug): Black and white polka dot coffee mug with white dots on a black background. A ceramic cup for polka dot lovers, gifting, home, office, and daily use.
-  Updated: 2026-11-20T12:43:25Z
+  Updated: 2026-12-04T00:07:18Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1149,7 +1149,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/red-polka-dot-mug-at-amys-coffee-mugs-685002.jpg?v=1646409465
     Price: $19.95 USD
 - [Yellow Polka Dot Mug | Yellow & White Ceramic Coffee Cup](https://amyscoffeemugs.com/products/yellow-polka-dot-mug): Yellow and white polka dot coffee mug with a retro-inspired pattern. A cheerful ceramic gift for polka dot lovers and fans of yellow kitchen decor.
-  Updated: 2026-11-28T07:10:40Z
+  Updated: 2026-12-04T00:08:26Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1177,7 +1177,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/turquoise-polka-dot-mug-at-amys-coffee-mugs-720836.jpg?v=1646767596
     Price: $19.95 USD
 - [Happy Bee and Daisy Mug | Gift for Bee & Nature Lovers](https://amyscoffeemugs.com/products/happy-bee-daisy-pattern-mug): Add cheer to your mornings with our Happy Bee & Daisy Mug! Perfect for nature lovers & bee enthusiasts. Dishwasher & microwave safe. Great spring gift!
-  Updated: 2026-11-20T12:43:36Z
+  Updated: 2026-12-02T22:18:20Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1212,7 +1212,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-funny-cute-blue-owl-pattern-travel-mug-at-amys-coffee-mugs-703333.jpg?v=1762525692
   Price: $31.95 USD
 - [Adorable Light Blue Penguin Mug | Cute Penguin Design, Dishwasher-Safe](https://amyscoffeemugs.com/products/adorable-penguin-light-blue-mug): Enjoy the Adorable Light Blue Penguin Mug. Cute penguin design, dishwasher & microwave safe. Perfect gift for penguin lovers, kids, and animal enthusiasts.
-  Updated: 2026-11-20T12:43:36Z
+  Updated: 2026-12-05T13:57:09Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1226,7 +1226,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-light-blue-penguin-mug-at-amys-coffee-mugs-704785.jpg?v=1646979007
     Price: $19.95 USD
 - [Adorable Pink Penguin Mug | Cute Drinkware for Penguin Lovers](https://amyscoffeemugs.com/products/adorable-penguin-pink-mug): Shop the Adorable Pink Penguin Mug. A cute penguin design on both sides, microwave & dishwasher-safe, perfect for penguin lovers & as a thoughtful gift.
-  Updated: 2026-11-20T12:43:40Z
+  Updated: 2026-12-05T13:57:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1240,7 +1240,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-pink-penguin-mug-at-amys-coffee-mugs-151127.jpg?v=1646722495
     Price: $19.95 USD
 - [Adorable Turquoise Penguin Mug | Cute Drinkware for Penguin Lovers](https://amyscoffeemugs.com/products/adorable-penguin-turquoise-mug): Enjoy the Adorable Turquoise Penguin Mug, perfect for penguin lovers. Microwave and dishwasher-safe, this cute mug is a great gift for any occasion.
-  Updated: 2026-11-20T12:43:40Z
+  Updated: 2026-12-05T13:57:15Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1254,7 +1254,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-turquoise-penguin-mug-at-amys-coffee-mugs-182390.jpg?v=1646723121
     Price: $19.95 USD
 - [Adorable Purple Penguin Mug | Cute Penguin Drinkware for Gifts](https://amyscoffeemugs.com/products/adorable-penguin-purple-mug): Shop the Adorable Purple Penguin Mug, featuring a cute penguin design, it's durable, microwave-safe, and dishwasher-safe. Perfect gift for penguin lovers!
-  Updated: 2026-11-20T12:43:40Z
+  Updated: 2026-12-05T13:57:13Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1569,14 +1569,14 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-green-gingham-travel-mug-at-amys-coffee-mugs-796538.jpg?v=1762525718
   Price: $31.95 USD
 - [Personalized Pink Gingham Travel Mug | Custom Name Design](https://amyscoffeemugs.com/products/personalized-pink-gingham-travel-mug): Pink gingham travel mug personalized with your name in pink. Features a 15 oz insulated stainless steel body, flip lid, and cup-holder-friendly shape.
-  Updated: 2026-11-20T12:44:16Z
+  Updated: 2026-12-04T00:13:30Z
   Vendor: Amy's Coffee Mugs
   Product Type: Travel Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-pink-gingham-travel-mug-at-amys-coffee-mugs-228335.jpg?v=1759439086
   Price: $31.95 USD
 - [Personalized Purple Gingham Travel Mug | Custom Name Design](https://amyscoffeemugs.com/products/personalized-purple-gingham-travel-mug): Purple gingham travel mug personalized with your name in purple script. A 15 oz insulated stainless steel gift for purple lovers and gingham check fans.
-  Updated: 2026-11-22T12:36:18Z
+  Updated: 2026-12-04T00:10:17Z
   Vendor: Amy's Coffee Mugs
   Product Type: Travel Mug
   Availability: Available
@@ -1604,63 +1604,63 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-yellow-gingham-travel-mug-at-amys-coffee-mugs-178635.jpg?v=1762525722
   Price: $31.95 USD
 - [Personalized Rainbow Gingham Travel Mug | Colorful Gift for Her](https://amyscoffeemugs.com/products/personalized-rainbow-gingham-travel-mug): Personalized Rainbow Gingham Travel Mug with a rainbow pattern, name, and stainless steel. Keeps drinks hot, spill-resistant, and dishwasher-safe. Gift for her.
-  Updated: 2026-11-12T02:09:32Z
+  Updated: 2026-11-30T16:08:00Z
   Vendor: Amy's Coffee Mugs
   Product Type: Travel Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/personalized-rainbow-gingham-travel-mug-at-amys-coffee-mugs-259772.jpg?v=1762525724
   Price: $31.95 USD
 - [Blue Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/blue-gingham-tumbler-cup): Blue gingham tumbler cup with a classic diagonal check pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:16Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/blue-gingham-tumbler-cup-at-amys-coffee-mugs-386176.jpg?v=1762525724
   Price: $31.95 USD
 - [Green Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/green-gingham-tumbler-cup): Green gingham tumbler cup with a classic diagonal check pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:16Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/green-gingham-tumbler-cup-at-amys-coffee-mugs-739589.jpg?v=1759439087
   Price: $31.95 USD
 - [Pink Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/pink-gingham-tumbler-cup): Pink gingham tumbler cup with a classic diagonal check pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:17Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/pink-gingham-tumbler-cup-at-amys-coffee-mugs-700869.jpg?v=1759439088
   Price: $31.95 USD
 - [Purple Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/purple-gingham-tumbler-cup): Purple gingham tumbler cup with a classic diagonal check pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:19Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/purple-gingham-tumbler-cup-at-amys-coffee-mugs-655691.jpg?v=1762525726
   Price: $31.95 USD
 - [Red Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/red-gingham-tumbler-cup): Red gingham tumbler cup with a classic diagonal check pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:22Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/red-gingham-tumbler-cup-at-amys-coffee-mugs-128812.jpg?v=1762525727
   Price: $31.95 USD
 - [Turquoise Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/turquoise-gingham-tumbler-cup): Turquoise gingham tumbler cup with a classic diagonal check pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:22Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/turquoise-gingham-tumbler-cup-at-amys-coffee-mugs-745609.jpg?v=1762525727
   Price: $31.95 USD
 - [Yellow Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/yellow-gingham-tumbler-cup): Yellow gingham tumbler cup with a classic diagonal check pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:21Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/yellow-gingham-tumbler-cup-at-amys-coffee-mugs-513913.jpg?v=1762525729
   Price: $31.95 USD
 - [Rainbow Gingham Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/rainbow-gingham-tumbler-cup): Rainbow gingham tumbler cup with multicolor diagonal lines, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:22Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
@@ -1681,7 +1681,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/rustic-wood-pink-and-brown-owl-mug-at-amys-coffee-mugs-772813.jpg?v=1646978743
     Price: $19.95 USD
 - [Funny Cute Blue Owl Mug | Perfect Gift for Owl Lovers & Kids](https://amyscoffeemugs.com/products/funny-cute-blue-owl-mug): Brighten your day with the Funny Cute Blue Owl Mug. Playful owl design on both sides over a blue gradient background. Perfect gift for owl lovers and kids.
-  Updated: 2026-11-20T12:44:26Z
+  Updated: 2026-12-05T13:57:17Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1695,7 +1695,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-blue-owl-mug-at-amys-coffee-mugs-129290.jpg?v=1646722634
     Price: $19.95 USD
 - [Funny Cute Green Owl Mug | Owl Drinkware for Animal Lovers](https://amyscoffeemugs.com/products/funny-cute-green-owl-mug): Enjoy the Funny Cute Green Owl Mug with a charming green owl design. Perfect for owl lovers and as a fun gift. Microwave- and dishwasher-safe for easy use.
-  Updated: 2026-11-20T12:44:27Z
+  Updated: 2026-12-05T13:57:18Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1709,7 +1709,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-green-owl-mug-at-amys-coffee-mugs-910046.jpg?v=1646723617
     Price: $19.95 USD
 - [Funny Cute Pink Owl Mug | Perfect Gift for Owl Lovers](https://amyscoffeemugs.com/products/funny-cute-pink-owl-mug): Start your day with the Funny Cute Pink Owl Mug! Featuring a playful owl, gradient pink background, and microwave- and dishwasher-safe design. A perfect gift!
-  Updated: 2026-11-20T12:44:28Z
+  Updated: 2026-12-05T13:57:19Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1723,7 +1723,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/funny-cute-pink-owl-mug-at-amys-coffee-mugs-922961.jpg?v=1646767530
     Price: $19.95 USD
 - [Funny Cute Purple Owl Mug | Adorable Owl Design for Owl Lovers](https://amyscoffeemugs.com/products/funny-cute-purple-owl-mug): Enjoy the Funny Cute Purple Owl Mug with a charming design. Microwave and dishwasher safe, perfect for owl lovers and as a fun gift for her on any occasion.
-  Updated: 2026-11-20T12:44:32Z
+  Updated: 2026-12-06T14:31:07Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1807,14 +1807,14 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/white-seashell-pattern-purple-beach-mug-at-amys-coffee-mugs-287491.jpg?v=1646409373
     Price: $19.95 USD
 - [Black & Purple Plaid Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/alternative-black-purple-plaid-tumbler-cup): Black and purple plaid tumbler cup with bold diagonal lines, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:44:41Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/alternative-black-and-purple-plaid-tumbler-cup-at-amys-coffee-mugs-125560.jpg?v=1759439092
   Price: $31.95 USD
 - [Crabby without my Coffee - Cute Crab Mug | Funny Coffee Cup](https://amyscoffeemugs.com/products/crabby-without-my-coffee-cute-crab-mug): Funny crab coffee mug with a smiling red crab and the saying “Crabby without my coffee.” A ceramic gift for coffee lovers, beach lovers, and coworkers.
-  Updated: 2026-11-29T19:15:57Z
+  Updated: 2026-12-04T00:03:28Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1849,7 +1849,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/lucky-clover-pattern-teal-and-green-travel-mug-at-amys-coffee-mugs-750362.jpg?v=1762525744
   Price: $29.95 USD
 - [Lucky Clover Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/lucky-clover-pattern-teal-green-tumbler-cup): Teal and green clover tumbler cup with four-leaf clover pattern, dishwasher-safe care, and insulated stainless steel construction for daily drinks.
-  Updated: 2026-11-20T12:44:45Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
@@ -1870,7 +1870,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/rustic-purple-rabbit-mug-at-amys-coffee-mugs-769777.jpg?v=1646978770
     Price: $19.95 USD
 - [Happy Pink Pig on the Farm Mug | Cute Farm Animal Drinkware](https://amyscoffeemugs.com/products/happy-pink-pig-farm-pig-mug): Enjoy the Happy Pink Pig on the Farm Mug with a cheerful pink pig and farm background. Perfect for pig lovers, it’s microwave and dishwasher-safe. A great gift!
-  Updated: 2026-11-20T12:44:50Z
+  Updated: 2026-12-05T13:57:20Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1884,7 +1884,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/happy-pink-pig-on-the-farm-mug-at-amys-coffee-mugs-281878.jpg?v=1646722657
     Price: $19.95 USD
 - [Cute Cartoon Pink Pig Blue Mug | Fun Animal Mug for Pig-themed Gifts](https://amyscoffeemugs.com/products/cute-cartoon-pink-pig-blue-mug): Add whimsy to your collection with the Cute Cartoon Pink Pig Blue Mug. Adorable pig design, dishwasher and microwave safe. A perfect gift for animal lovers!
-  Updated: 2026-11-20T12:44:50Z
+  Updated: 2026-12-05T13:57:10Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1898,7 +1898,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cartoon-pink-and-blue-pattern-cute-pig-mug-at-amys-coffee-mugs-937882.jpg?v=1646922235
     Price: $19.95 USD
 - [Adorable Turquoise Frog Mug | Cute Drinkware for Frog Lovers](https://amyscoffeemugs.com/products/adorable-turquoise-frog-mug): Brighten your day with the Adorable Turquoise Frog Mug. Perfect for frog lovers, this cute and functional mug is dishwasher and microwave-safe. A great gift!
-  Updated: 2026-11-20T12:44:51Z
+  Updated: 2026-12-05T13:57:11Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1912,7 +1912,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-turquoise-frog-mug-at-amys-coffee-mugs-402629.jpg?v=1646767602
     Price: $19.95 USD
 - [Adorable Blue Frog Mug | Perfect for Frog Lovers, Dishwasher-Safe](https://amyscoffeemugs.com/products/adorable-blue-frog-mug): Enjoy our Adorable Blue Frog Mug, the perfect blue drinkware for frog lovers. Dishwasher & microwave safe. Great gift for birthdays, holidays, or just because.
-  Updated: 2026-11-20T12:44:50Z
+  Updated: 2026-12-05T13:57:12Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1926,7 +1926,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-blue-frog-mug-at-amys-coffee-mugs-624771.jpg?v=1646922328
     Price: $19.95 USD
 - [Adorable Purple Frog Mug | Cute Frog Drinkware, Ideal Gift](https://amyscoffeemugs.com/products/adorable-purple-frog-mug): Add whimsy to your day with the Adorable Purple Frog Mug. Featuring a cheerful frog on a purple background, it's a perfect gift for frog lovers and kids.
-  Updated: 2026-11-20T12:44:56Z
+  Updated: 2026-12-05T13:57:14Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1940,7 +1940,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-purple-frog-mug-at-amys-coffee-mugs-820159.jpg?v=1646922442
     Price: $19.95 USD
 - [Adorable Green Frog Mug | Fun, Practical Drinkware Gift](https://amyscoffeemugs.com/products/adorable-green-frog-mug): Brighten your day with the Adorable Green Frog Mug. Perfect for frog lovers, microwave & dishwasher-safe. It's a fun, cute, and practical gift for any occasion.
-  Updated: 2026-11-20T12:44:55Z
+  Updated: 2026-12-05T13:57:15Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1954,7 +1954,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-green-frog-mug-at-amys-coffee-mugs-200026.jpg?v=1646922422
     Price: $19.95 USD
 - [Cute Frog Green and Blue Plaid Mug | Frog Lover Drinkware](https://amyscoffeemugs.com/products/cute-frog-green-blue-plaid-mug): Shop the Cute Frog Green and Blue Plaid Mug! Featuring a smiling frog design, plaid pattern, and microwave & dishwasher safe. A perfect gift for frog lovers!
-  Updated: 2026-11-20T12:44:55Z
+  Updated: 2026-12-05T13:57:09Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1968,7 +1968,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-frog-green-and-blue-plaid-mug-at-amys-coffee-mugs-631537.jpg?v=1646525463
     Price: $19.95 USD
 - [Happy Pink Pig with Plaid Pattern Mug | Cute Farm Animal Drinkware](https://amyscoffeemugs.com/products/happy-pink-pig-plaid-pattern-mug): Enjoy the Happy Pink Pig with Plaid Pattern Mug. Perfect for pig lovers and fans of plaid, it's dishwasher & microwave-safe. A delightful gift for any occasion!
-  Updated: 2026-11-20T12:45:01Z
+  Updated: 2026-12-05T13:57:15Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -1996,7 +1996,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/space-planets-pattern-space-mug-at-amys-coffee-mugs-800025.jpg?v=1646525675
     Price: $19.95 USD
 - [Space Planets Pattern Tumbler Cup | Insulated, Durable, Cosmic Design](https://amyscoffeemugs.com/products/space-planets-pattern-tumbler-cup): Discover the Space Planets Pattern Tumbler Cup with a galaxy of planets and stars. Durable, insulated, dishwasher-safe, gift-ready—perfect for space lovers.
-  Updated: 2026-11-20T12:45:00Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
@@ -2129,7 +2129,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/files/personalized-white-seashell-pattern-purple-beach-mug-at-amys-coffee-mugs-254803.jpg?v=1745413860
     Price: $21.95 USD
 - [Cute Underwater Coffee Shark Mug | Gift for Shark Lovers](https://amyscoffeemugs.com/products/cute-underwater-coffee-shark-mug): Enjoy our Cute Underwater Coffee Shark Mug - perfect for coffee lovers & shark enthusiasts! Dishwasher & microwave safe. Fun shark gift for ocean fans!
-  Updated: 2026-11-20T12:45:01Z
+  Updated: 2026-12-06T12:29:36Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2157,14 +2157,14 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-underwater-shark-pattern-mug-at-amys-coffee-mugs-454804.jpg?v=1646501066
     Price: $19.95 USD
 - [Cute Underwater Shark Pattern Tumbler Cup](https://amyscoffeemugs.com/products/cute-underwater-shark-pattern-tumbler-cup): Cute gray sharks and bubbles on a light blue background add playful ocean style to this insulated stainless steel tumbler cup for hot or cold drinks.
-  Updated: 2026-11-20T12:45:06Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-underwater-shark-pattern-tumbler-cup-at-amys-coffee-mugs-381462.jpg?v=1762525767
   Price: $31.95 USD
 - [Adorable Blue Elephant Mug | Perfect for Animal Lovers and Gifts](https://amyscoffeemugs.com/products/adorable-blue-elephant-mug): Discover the Adorable Blue Elephant Mug. A charming, microwave-safe mug featuring a cute elephant design, perfect for animal lovers and as a thoughtful gift.
-  Updated: 2026-11-20T12:45:05Z
+  Updated: 2026-12-05T13:57:17Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2178,7 +2178,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-blue-elephant-mug-at-amys-coffee-mugs-455449.jpg?v=1646723127
     Price: $19.95 USD
 - [Adorable Light Blue Elephant Mug | Cute Animal Drinkware Gift](https://amyscoffeemugs.com/products/adorable-light-blue-elephant-mug): Light Blue Elephant Mug featuring a gray elephant on both sides over blue. Perfect for elephant lovers, dishwasher and microwave-safe, and a great gift.
-  Updated: 2026-11-20T12:45:06Z
+  Updated: 2026-12-05T13:57:12Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2192,7 +2192,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-light-blue-elephant-mug-at-amys-coffee-mugs-956152.jpg?v=1646922348
     Price: $19.95 USD
 - [Adorable Green Elephant Mug | Cute Animal Mug for Elephant Lovers](https://amyscoffeemugs.com/products/adorable-green-elephant-mug): The Adorable Green Elephant Mug features a cute gray elephant design against a green background. Perfect for elephant lovers, kids, or as a thoughtful gift.
-  Updated: 2026-11-20T12:45:07Z
+  Updated: 2026-12-05T13:57:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2206,7 +2206,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-green-elephant-mug-at-amys-coffee-mugs-899446.jpg?v=1646722575
     Price: $19.95 USD
 - [Adorable Pink Elephant Mug | Cute Mug for Animal Lovers](https://amyscoffeemugs.com/products/adorable-pink-elephant-mug): Adorable Pink Elephant Mug with a gray elephant on a pink background. Perfect for animal lovers, microwave and dishwasher safe, and a great gift for all ages.
-  Updated: 2026-11-20T12:45:10Z
+  Updated: 2026-12-05T13:57:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2220,7 +2220,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-pink-elephant-mug-at-amys-coffee-mugs-707224.jpg?v=1646722676
     Price: $19.95 USD
 - [Adorable Purple Elephant Mug | Cute Elephant Coffee Cup](https://amyscoffeemugs.com/products/adorable-purple-elephant-mug): Purple elephant coffee mug with a smiling gray elephant, rosy cheeks, and curled trunk in a white frame. A ceramic gift for elephant and purple lovers.
-  Updated: 2026-11-20T12:45:11Z
+  Updated: 2026-12-05T13:57:13Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2234,7 +2234,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/adorable-purple-elephant-mug-at-amys-coffee-mugs-407999.jpg?v=1646922286
     Price: $19.95 USD
 - [2 Peas in a Pod Mug | Best Friend & Couple Coffee Cup](https://amyscoffeemugs.com/products/2-peas-in-a-pod-mug): Two peas in a pod coffee mug with smiling green peas on a purple background. A ceramic gift for couples, best friends, siblings, and anniversaries.
-  Updated: 2026-11-29T06:16:56Z
+  Updated: 2026-12-04T00:05:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2255,14 +2255,14 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/red-and-green-watermelon-travel-mug-at-amys-coffee-mugs-182490.jpg?v=1762525774
   Price: $29.95 USD
 - [Blue Seashell Beach Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/white-seashell-pattern-blue-beach-tumbler-cup): Blue beach tumbler cup with white seashell and starfish pattern, dishwasher-safe care, and insulated stainless steel construction for daily drinks.
-  Updated: 2026-11-20T12:45:16Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/white-seashell-pattern-blue-beach-tumbler-cup-at-amys-coffee-mugs-568078.jpg?v=1759439110
   Price: $31.95 USD
 - [Purple Seashell Beach Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/white-seashell-pattern-purple-beach-tumbler-cup): Purple beach tumbler cup with white seashell and starfish pattern, insulated stainless steel construction, and dishwasher-safe care for everyday drinks.
-  Updated: 2026-11-20T12:45:16Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
@@ -2367,7 +2367,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/black-and-white-personalized-buffalo-plaid-mug-at-amys-coffee-mugs-863881.jpg?v=1646615488
     Price: $21.95 USD
 - [Personalized Soccer Mug | Blue Soccer Ball & Goal Coffee Cup](https://amyscoffeemugs.com/products/personalized-blue-soccer-ball-goal-mug): Personalized blue soccer coffee mug with a custom name, soccer balls, and goal nets on blue. A fun ceramic gift for players, coaches, and soccer fans.
-  Updated: 2026-11-20T12:45:27Z
+  Updated: 2026-12-04T00:05:16Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2486,7 +2486,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/black-and-white-houndstooth-mug-at-amys-coffee-mugs-823094.jpg?v=1646525884
     Price: $19.95 USD
 - [Personalized Colorful Locomotive - Train Mug | Custom Train Gift](https://amyscoffeemugs.com/products/colorful-locomotive-personalized-train-mug): Celebrate train lovers with the Personalized Colorful Locomotive - Train Mug! Custom name, colored trains, dishwasher and microwave safe. Perfect train gift!
-  Updated: 2026-11-12T01:51:54Z
+  Updated: 2026-12-05T13:57:17Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2521,7 +2521,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-purple-narwhal-bubble-pattern-travel-mug-at-amys-coffee-mugs-160286.jpg?v=1759439118
   Price: $29.95 USD
 - [Cute Happy Narwhal with Bubbles Mug | Adorable Animal Mug](https://amyscoffeemugs.com/products/cute-happy-narwhal-bubbles-mug): Brighten your day with the Cute Happy Narwhal with Bubbles Mug, with an adorable narwhal over blue & purple. Dishwasher-safe. A perfect gift for narwhal lovers!
-  Updated: 2026-11-20T12:45:36Z
+  Updated: 2026-12-05T13:57:18Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2535,7 +2535,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-happy-narwhal-with-bubbles-mug-at-amys-coffee-mugs-752905.jpg?v=1646526141
     Price: $19.95 USD
 - [Cute Gray Cat Blue Mug | Adorable Cat Lover Gift | Dishwasher-Safe](https://amyscoffeemugs.com/products/cute-gray-cat-blue-mug): Discover the Cute Gray Cat Blue Mug, a perfect gift for cat lovers! Adorable gray cat design on both sides over a blue background, microwave & dishwasher-safe.
-  Updated: 2026-11-20T12:45:36Z
+  Updated: 2026-12-05T13:57:12Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2549,7 +2549,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-gray-cat-blue-mug-at-amys-coffee-mugs-836917.jpg?v=1646922450
     Price: $19.95 USD
 - [Cute Gray Cat Purple Mug | Adorable Cat Drinkware for Cat Lovers](https://amyscoffeemugs.com/products/cute-gray-cat-purple-mug): Add joy to your day with the Cute Gray Cat Purple Mug, with a dark gray cat design, it’s microwave & dishwasher safe—perfect for cat lovers & a thoughtful gift.
-  Updated: 2026-11-20T12:45:35Z
+  Updated: 2026-12-05T13:57:09Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2563,7 +2563,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-gray-cat-purple-mug-at-amys-coffee-mugs-157207.jpg?v=1646882661
     Price: $19.95 USD
 - [Cute Gray Cat Fuchsia Pink Mug | Cat Lovers Drinkware | Perfect Gift](https://amyscoffeemugs.com/products/cute-gray-cat-fuchsia-pink-mug): Cute Gray Cat Fuchsia Pink Mug for cat lovers. Dishwasher- and microwave-safe, featuring a dark gray cat and pink background. Perfect gift for any occasion.
-  Updated: 2026-11-20T12:45:40Z
+  Updated: 2026-12-05T13:57:11Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2605,7 +2605,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-hedgehogs-holding-red-heart-mug-at-amys-coffee-mugs-466147.jpg?v=1646882616
     Price: $19.95 USD
 - [Cute Panda with Bamboo Mug | Perfect for Panda Lovers and Gifts](https://amyscoffeemugs.com/products/cute-panda-bamboo-mug): Enjoy the Cute Panda with Bamboo Mug with a charming panda design. Ceramic, dishwasher & microwave-safe, this adorable mug is the perfect panda-themed gift.
-  Updated: 2026-11-20T12:45:46Z
+  Updated: 2026-12-05T13:57:11Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2619,91 +2619,91 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-panda-with-bamboo-mug-at-amys-coffee-mugs-210392.jpg?v=1646526115
     Price: $19.95 USD
 - [Cute Blue Elephant Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-blue-elephant-pattern-tumbler-cup): Blue elephant tumbler cup with cheerful gray elephants, white circle pattern, insulated stainless steel construction, and dishwasher-safe care.
-  Updated: 2026-11-20T12:45:41Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-blue-elephant-pattern-tumbler-cup-at-amys-coffee-mugs-798032.jpg?v=1762525871
   Price: $31.95 USD
 - [Cute Green Elephant Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-green-elephant-pattern-tumbler-cup): Green elephant tumbler cup with cheerful gray elephants, white circle pattern, dishwasher-safe care, and insulated stainless steel construction.
-  Updated: 2026-11-20T12:45:46Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-green-elephant-pattern-tumbler-cup-at-amys-coffee-mugs-669305.jpg?v=1762525871
   Price: $31.95 USD
 - [Cute Pink Elephant Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-pink-elephant-pattern-tumbler-cup): Pink elephant tumbler cup with cheerful gray elephants, white circle pattern, dishwasher-safe care, and insulated stainless steel construction.
-  Updated: 2026-11-20T12:45:46Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-pink-elephant-pattern-tumbler-cup-at-amys-coffee-mugs-260187.jpg?v=1762525873
   Price: $31.95 USD
 - [Cute Purple Elephant Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-purple-elephant-pattern-tumbler-cup): Purple elephant tumbler cup with cheerful gray elephants, white circle pattern, insulated stainless steel construction, and dishwasher-safe care.
-  Updated: 2026-11-20T12:45:46Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-purple-elephant-pattern-tumbler-cup-at-amys-coffee-mugs-878747.jpg?v=1759439167
   Price: $31.95 USD
 - [Cute Turquoise Elephant Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-turquoise-elephant-pattern-tumbler-cup): Turquoise elephant tumbler cup with smiling gray elephants, white circle pattern, dishwasher-safe care, and insulated stainless steel construction.
-  Updated: 2026-11-20T12:45:46Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-turquoise-elephant-pattern-tumbler-cup-at-amys-coffee-mugs-537152.jpg?v=1759439167
   Price: $31.95 USD
 - [Cute Blue Frog Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-blue-frog-pattern-tumbler-cup): Blue frog tumbler cup with smiling green frogs, white circle pattern, insulated stainless steel construction, and dishwasher-safe care for everyday use.
-  Updated: 2026-11-20T12:45:51Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-blue-frog-pattern-tumbler-cup-at-amys-coffee-mugs-390302.jpg?v=1759439168
   Price: $31.95 USD
 - [Cute Purple Frog Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-purple-frog-pattern-tumbler-cup): Purple frog tumbler cup with smiling green frogs, white circle pattern, dishwasher-safe care, and insulated stainless steel construction for daily drinks.
-  Updated: 2026-11-20T12:45:51Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-purple-frog-pattern-tumbler-cup-at-amys-coffee-mugs-746224.jpg?v=1762525877
   Price: $31.95 USD
 - [Cute Turquoise Frog Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-turquoise-frog-pattern-tumbler-cup): Turquoise frog tumbler cup with smiling green frogs, playful circle pattern, dishwasher-safe care, and insulated stainless steel construction.
-  Updated: 2026-11-20T12:45:51Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-turquoise-frog-pattern-tumbler-cup-at-amys-coffee-mugs-124166.jpg?v=1762525877
   Price: $31.95 USD
 - [Cute Green Frog Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-green-frog-pattern-tumbler-cup): Cute green frog tumbler with smiling characters in white circles. A 20 oz insulated stainless steel cup and fun gift for frog lovers and collectors.
-  Updated: 2026-11-28T07:29:04Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-green-frog-pattern-tumbler-cup-at-amys-coffee-mugs-240659.jpg?v=1759439168
   Price: $31.95 USD
 - [Blue Narwhal Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-blue-narwhal-bubble-pattern-tumbler-cup): Blue narwhal tumbler cup with light blue narwhals, floating bubbles, dishwasher-safe care, and insulated stainless steel construction for daily drinks.
-  Updated: 2026-11-20T12:45:56Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-blue-narwhal-bubble-pattern-tumbler-cup-at-amys-coffee-mugs-613497.jpg?v=1759439170
   Price: $31.95 USD
 - [Pink Narwhal Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-pink-narwhal-bubble-pattern-tumbler-cup): Pink narwhal tumbler cup with light blue narwhals and bubble artwork, dishwasher-safe care, and insulated stainless steel construction for daily drinks.
-  Updated: 2026-11-20T12:45:56Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-pink-narwhal-bubble-pattern-tumbler-cup-at-amys-coffee-mugs-262076.jpg?v=1762525881
   Price: $31.95 USD
 - [Purple Narwhal Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-purple-narwhal-bubble-pattern-tumbler-cup): Purple narwhal tumbler cup with light blue narwhals and bubble pattern, plus dishwasher-safe insulated stainless steel construction for daily drinks.
-  Updated: 2026-11-20T12:45:56Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-purple-narwhal-bubble-pattern-tumbler-cup-at-amys-coffee-mugs-523431.jpg?v=1762525881
   Price: $31.95 USD
 - [Watermelon Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/red-green-watermelon-tumbler-cup): Red and green watermelon tumbler cup with black seed pattern, striped rind design, dishwasher-safe care, and insulated stainless steel construction.
-  Updated: 2026-11-20T12:45:56Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
@@ -2717,14 +2717,14 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/color-lovers-rainbow-flower-travel-mug-at-amys-coffee-mugs-382594.jpg?v=1759439170
   Price: $29.95 USD
 - [Cute Panda Tumbler Cup | 20 oz Stainless Steel](https://amyscoffeemugs.com/products/cute-panda-bamboo-tumbler-cup): Cute panda tumbler cup with bamboo and a scenic mountain background, plus insulated stainless steel construction and dishwasher-safe care.
-  Updated: 2026-11-20T12:45:56Z
+  Updated: 2026-12-04T00:13:24Z
   Vendor: Amy's Coffee Mugs
   Product Type: Insulated Tumbler Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/cute-panda-with-bamboo-tumbler-cup-at-amys-coffee-mugs-371076.jpg?v=1759439171
   Price: $31.95 USD
 - [Happy Pink Heart Purple Unicorn Mug | Whimsical Unicorn Drinkware](https://amyscoffeemugs.com/products/happy-pink-heart-purple-unicorn-mug): Add magic to your day with the Happy Pink Heart Purple Unicorn Mug. Featuring a whimsical unicorn design, this microwave & dishwasher-safe mug is a great gift.
-  Updated: 2026-11-20T12:45:58Z
+  Updated: 2026-12-05T13:57:13Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2738,7 +2738,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/happy-pink-heart-purple-unicorn-mug-at-amys-coffee-mugs-283548.jpg?v=1646882536
     Price: $19.95 USD
 - [Personalized Happy Pink Heart Purple Unicorn Mug | Cute Unicorn Gift](https://amyscoffeemugs.com/products/personalized-happy-pink-heart-purple-unicorn-mug): Personalized Happy Pink Heart Purple Unicorn Mug. Cheerful unicorn design with custom name. Perfect for unicorn lovers, birthdays, & holidays. Dishwasher safe.
-  Updated: 2026-11-12T01:51:54Z
+  Updated: 2026-12-05T13:57:12Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2780,7 +2780,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
     Image: https://cdn.shopify.com/s/files/1/0101/7495/5620/products/navy-blue-aqua-snowflake-pattern-winter-mug-at-amys-coffee-mugs-478925.jpg?v=1646500554
     Price: $19.95 USD
 - [Yellow School Bus Mug | School Bus Driver Coffee Cup](https://amyscoffeemugs.com/products/yellow-school-bus-mug): Yellow school bus coffee mug with detailed wraparound bus artwork on light blue. A ceramic gift for school bus drivers, appreciation, and back to school.
-  Updated: 2026-11-20T12:46:05Z
+  Updated: 2026-12-04T00:15:35Z
   Vendor: Amy's Coffee Mugs
   Product Type: Ceramic Coffee Mug
   Availability: Available
@@ -2798,70 +2798,70 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
 ## Collections
 
 - [All Mugs and Cups](https://amyscoffeemugs.com/collections/all-mugs-and-cups): Shop ceramic mugs plus insulated stainless travel mugs and tumblers in patterns, seasonal designs, animals, and personalization. Great gift ideas.
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-04T12:10:31Z
   Total Products: 1034
 - [Ceramic Coffee Mugs](https://amyscoffeemugs.com/collections/ceramic-coffee-mugs): Shop 11oz and 15oz ceramic coffee mugs with cute animals, patterns, seasonal designs, personalized options and more. Dishwasher and microwave safe.
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-04T12:10:31Z
   Total Products: 610
 - [Travel Mugs](https://amyscoffeemugs.com/collections/travel-mugs): Shop insulated stainless steel travel mugs with colorful, seasonal, and personalized designs. Spill-resistant lids and tapered shape for daily use.
-  Updated: 2026-11-23T12:03:43Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 155
 - [Insulated Tumbler Cups](https://amyscoffeemugs.com/collections/insulated-tumbler-cups): Shop insulated stainless steel tumbler cups with colorful patterns, seasonal themes, animals, personalized options, and more. Dishwasher safe.
   Updated: 2026-11-17T20:19:41Z
   Total Products: 269
 - [Animal](https://amyscoffeemugs.com/collections/animal): Animal mugs, travel mugs, and tumblers with sea turtles, sharks, crabs, snails, dragonflies, otters, and more. Great gift ideas for coffee and tea lovers.
-  Updated: 2026-11-23T12:03:43Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 270
 - [Purple](https://amyscoffeemugs.com/collections/purple): Shop purple mugs, travel mugs, and tumblers with hearts, gnomes, sports, patterns, personalization, and more. Great gifts for coffee lovers.
-  Updated: 2026-11-25T12:03:52Z
+  Updated: 2026-12-04T12:10:31Z
   Total Products: 182
 - [Teal and Turquoise](https://amyscoffeemugs.com/collections/teal-turquoise): Shop teal and turquoise mugs, travel mugs, and tumblers with patterns, hobby themes, seasonal designs, personalization, and more. Great gift ideas.
-  Updated: 2026-10-12T14:17:01Z
+  Updated: 2026-11-30T12:05:36Z
   Total Products: 119
 - [Pattern](https://amyscoffeemugs.com/collections/pattern): Shop patterned mugs, travel mugs, and tumblers with gingham, buffalo check, polka dots, flowers, seasonal designs, and more. Gift-ready drinkware.
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-04T12:10:31Z
   Total Products: 861
 - [Pink](https://amyscoffeemugs.com/collections/pink): Shop pink mugs, travel mugs, and tumbler cups with hearts, flowers, cute animals, patterns, personalization, and more. Great gifts for everyday use.
-  Updated: 2026-11-23T12:03:43Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 248
 - [Blue](https://amyscoffeemugs.com/collections/blue): Shop blue mugs, travel mugs, and tumbler cups with animals, patterns, seasonal designs, personalization, and more. Great gifts for coffee and tea.
-  Updated: 2026-11-20T12:03:29Z
+  Updated: 2026-11-30T12:05:36Z
   Total Products: 336
 - [Brown](https://amyscoffeemugs.com/collections/brown): Shop brown mugs, travel mugs, and tumblers with owls, flowers, plaid, seasonal designs, personalization, and more. Gift-ready drinkware.
-  Updated: 2026-11-23T12:03:43Z
+  Updated: 2026-11-30T12:05:36Z
   Total Products: 140
 - [Rainbow](https://amyscoffeemugs.com/collections/rainbow): Shop rainbow mugs, travel mugs, and tumblers with bright patterns, flowers, fun designs, and more. Great gifts for coffee and tea lovers.
-  Updated: 2026-09-05T14:06:23Z
+  Updated: 2026-12-01T12:07:28Z
   Total Products: 26
 - [Personalized](https://amyscoffeemugs.com/collections/personalized): Shop personalized mugs, travel mugs, and tumblers with your custom name. Great gift ideas for holidays, birthdays, and everyday use.
-  Updated: 2026-11-25T12:03:52Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 193
 - [Red](https://amyscoffeemugs.com/collections/red): Shop red mugs, travel mugs, and tumblers with seasonal designs, patterns, holidays, personalization, and more. Great drinkware gift for coffee and tea.
-  Updated: 2026-11-17T20:52:59Z
+  Updated: 2026-12-03T12:04:58Z
   Total Products: 178
 - [Black and White](https://amyscoffeemugs.com/collections/black-white): Shop black and white mugs, travel mugs, and tumblers with polka dots, buffalo plaid, zebra, cow, hearts, and more. Great drinkware gifts.
   Updated: 2026-09-03T21:25:09Z
   Total Products: 43
 - [Green](https://amyscoffeemugs.com/collections/green): Shop green mugs, travel mugs, and tumblers with clovers, polka dots, gingham, personalization, and more. Great for gifts and everyday coffee.
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-03T12:04:58Z
   Total Products: 264
 - [Yellow](https://amyscoffeemugs.com/collections/yellow): Shop yellow mugs, travel mugs, and tumblers with sunny patterns, flowers, seasonal designs, personalization, and more. Great gifts for coffee.
-  Updated: 2026-11-15T12:05:33Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 155
 - [Sports](https://amyscoffeemugs.com/collections/sports): Shop sports mugs, travel mugs, and tumblers for soccer, baseball, bowling, basketball, pickleball, and more. Great gift ideas for fans.
-  Updated: 2026-09-23T11:41:31Z
+  Updated: 2026-11-30T12:05:36Z
   Total Products: 97
 - [Orange](https://amyscoffeemugs.com/collections/orange): Shop orange mugs, travel mugs, and tumblers with gingham, buffalo plaid, polka dots, fall themes, personalization, and more. Gift-ready drinkware.
-  Updated: 2026-11-25T12:03:52Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 117
 - [Gray](https://amyscoffeemugs.com/collections/gray): Shop gray mugs, travel mugs, and tumblers with elephants, bees, sharks, buffalo plaid, personalization, and more. Great gifts for coffee.
-  Updated: 2026-11-29T21:40:00Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 162
 - [Buffalo Plaid](https://amyscoffeemugs.com/collections/buffalo-plaid): Shop buffalo plaid mugs, travel mugs, and tumblers in classic buffalo check patterns. Great for rustic kitchens, cabins, and gift giving.
   Updated: 2026-09-03T21:25:09Z
   Total Products: 72
 - [Gingham](https://amyscoffeemugs.com/collections/gingham): Shop gingham mugs, travel mugs, and tumblers in classic check patterns and colors. Great for gifts, coffee bars, and everyday use.
-  Updated: 2026-11-25T12:03:52Z
+  Updated: 2026-12-01T12:07:28Z
   Total Products: 123
 - [Elephant](https://amyscoffeemugs.com/collections/elephant): Shop elephant mugs, travel mugs, and tumblers with cute designs and colorful patterns. Great drinkware gifts for coffee and tea.
   Updated: 2026-09-05T13:33:03Z
@@ -2879,7 +2879,7 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Updated: 2026-11-13T12:04:18Z
   Total Products: 68
 - [Valentine's Day](https://amyscoffeemugs.com/collections/valentines-day): Shop Valentine’s Day mugs, travel mugs, and tumblers with heart patterns, cute designs, and more. Great gifts for friends and loved ones.
-  Updated: 2026-11-01T12:04:23Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 120
 - [St. Patrick's Day](https://amyscoffeemugs.com/collections/st-patricks-day): Shop St. Patrick’s Day mugs, travel mugs, and tumbler cups with shamrocks, clovers, and gnomes. Festive drinkware for gifts or everyday use.
   Updated: 2026-11-29T12:05:18Z
@@ -2894,37 +2894,37 @@ Welcome to Amy’s Coffee Mugs — where art meets your daily coffee ritual. Our
   Updated: 2026-11-25T12:03:52Z
   Total Products: 39
 - [Winter](https://amyscoffeemugs.com/collections/winter): Shop winter mugs, travel mugs, and tumbler cups with snowflakes, snowmen, winter trees, gnomes, and snowy scenes. Seasonal drinkware and winter gifts.
-  Updated: 2026-11-20T12:03:29Z
+  Updated: 2026-12-03T12:04:58Z
   Total Products: 60
 - [Gnome](https://amyscoffeemugs.com/collections/gnome): Gnome mugs and cups with cheerful holiday, hobby, and seasonal gnome artwork. Shop ceramic coffee mugs and insulated stainless-steel tumbler cups.
-  Updated: 2026-11-20T12:03:29Z
+  Updated: 2026-12-03T12:04:58Z
   Total Products: 64
 - [Hobby, Job, and Trade](https://amyscoffeemugs.com/collections/hobby-job-trade): Hobby and profession mugs and cups for teachers, crafters, contractors, bakers, musicians, and more. Shop mugs, travel mugs, and tumblers.
   Updated: 2026-09-25T11:07:40Z
   Total Products: 106
 - [Beach](https://amyscoffeemugs.com/collections/beach): Shop beach mugs, travel mugs, and tumblers with tropical designs, seashells, marine life, beach patterns, and more. Great gift ideas.
-  Updated: 2026-11-29T19:16:38Z
+  Updated: 2026-11-30T12:05:36Z
   Total Products: 66
 - [Halloween](https://amyscoffeemugs.com/collections/halloween): Shop Halloween mugs, travel mugs, and tumblers with ghosts, bats, pumpkins, skulls, gnomes, and more. Great gifts for the spooky season.
-  Updated: 2026-10-03T11:05:24Z
+  Updated: 2026-12-02T12:04:21Z
   Total Products: 37
 - [Christmas](https://amyscoffeemugs.com/collections/christmas): Christmas mugs and cups with Santa, snowmen, candy cane stripes, holiday lights, and festive gnome designs. Shop mugs, travel mugs, and tumblers.
-  Updated: 2026-09-03T21:11:41Z
+  Updated: 2026-12-03T12:04:58Z
   Total Products: 19
 - [Spring](https://amyscoffeemugs.com/collections/spring): Spring mugs and cups with daisies, bees, flowers, butterflies, and Easter themes. Shop ceramic mug, travel mug, and insulated tumbler cup gifts.
   Updated: 2026-11-13T12:04:18Z
   Total Products: 113
 - [Summer](https://amyscoffeemugs.com/collections/summer): Shop cheerful summer mugs, travel mugs & tumbler cups with flowers, summer fruit, beach themes, and summer colors. Find your favorite summer design today.
-  Updated: 2026-11-13T12:04:18Z
+  Updated: 2026-12-01T12:07:28Z
   Total Products: 215
 - [Seasonal](https://amyscoffeemugs.com/collections/seasonal): Shop seasonal mugs, travel mugs, and tumblers for every season with holiday themes, patterns, and more. Great gifts for coffee and tea.
-  Updated: 2026-11-25T12:03:52Z
+  Updated: 2026-12-03T12:04:58Z
   Total Products: 320
 - [4th of July](https://amyscoffeemugs.com/collections/4th-of-july): 4th of July mugs and cups with patriotic red, white, and blue designs for Independence Day and beyond. Shop mug, travel mug, and tumbler gifts.
   Updated: 2026-09-29T11:04:34Z
   Total Products: 15
 - [Soccer](https://amyscoffeemugs.com/collections/soccer): Soccer mugs and cups with soccer ball patterns and personalized name options. Shop ceramic coffee mugs and stainless-steel tumbler cups.
-  Updated: 2026-09-03T20:59:49Z
+  Updated: 2026-11-30T12:05:36Z
   Total Products: 57
 
 ## Blogs
