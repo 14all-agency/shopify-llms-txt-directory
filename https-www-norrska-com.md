@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2025-02-14T12:28:05Z
 - Contact Email: hello@norrska.com
-- Updated At: 2026-11-30T00:58:02.554Z
+- Updated At: 2026-12-07T01:01:41.410Z
 
 ## Products
 
 - [Halloween Witch Garland](https://www.norrska.com/products/halloween-witches-garland-indoor-halloween-decoration-51-inches-garland): This overly entertaining Halloween witches garland consists of five witches and one haunted house. This product comes as DIY garland.
-  Updated: 2026-11-24T17:19:35Z
+  Updated: 2026-12-02T20:45:29Z
   Vendor: Norrska
   Product Type: Halloween Decorations
   Availability: Available
@@ -67,28 +67,28 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/norrska-christmas-decorations-default-title-paper-christmas-decor-glass-house-model-christmas-village-51862170075482.jpg?v=1752687056
   Price: £90.00 GBP
 - [Halloween Witch Figurines, Witches' Sabbath](https://www.norrska.com/products/halloween-witch-figurines-witches-sabbath): These modern and stylish Halloween witches decors will be your favourite piece of Halloween decoration this year.
-  Updated: 2026-11-15T02:44:46Z
+  Updated: 2026-12-02T20:33:04Z
   Vendor: Norrska
   Product Type: Halloween Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/norrska-halloween-decorations-default-title-halloween-witch-decoration-halloween-party-decor-unique-witch-figurines-51862170435930.jpg?v=1752687051
   Price: £19.95 GBP
 - [Black Gothic Cathedral](https://www.norrska.com/products/gothic-halloween-cathedral-dark-and-spooky-decoration-1): Product dimensions: Max Height: 37cm // 10.6 InchesMax Length: 20.5cm // 8 InchesDepth: 30cm // 11.8 Inches The Gothic Cathedral Halloween decoration will add a truly gothic feel to your space and will amaze the audience with its fascinating details! The Gothic Halloween decor is inspired by Gothic cathedrals, and will be the apple of your eye among your Halloween decorations this year! It's truly gothic, dark and creepy! Made in the UK Designed by architects. Crafted with premium paper. Black trees and other decorations are not included in this product. Black trees sold separately. The Gothic cathedral is shipped disassembled and is very easy to install. Instructions are included in the product. Make sure you have a lot of fun while setting up the product. You can install the product with your children and share this excitement. You will need glue during the product's assembly. Solvent-based glues are recommended during the assembly.
-  Updated: 2026-11-24T17:19:25Z
+  Updated: 2026-12-01T22:28:13Z
   Vendor: Norrska
   Product Type: Halloween Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/norrska-halloween-decorations-default-title-gothic-halloween-cathedral-gothic-halloween-decoration-dark-and-spooky-decoration-51862171025754.jpg?v=1753959918
   Price: £52.50 GBP
 - [Ghosts and Cemetery Halloween Scene, Spooky Halloween Decor](https://www.norrska.com/products/ghosts-and-cemetery-halloween-decor-1): Approximate dimensions: Width: 55 cm ≈ 21.65″Height: 15 cm ≈ 5.91″ Get ready to bring unforgettable excitement to your Halloween party or home decor with our enchanting spooky ghosts and cemetery Halloween scene. Taking inspiration from the most majestic cemeteries worldwide, we have designed this spooky Halloween decor to immerse you in a truly spooky atmosphere! Made in the UK Designed by paper artists. Made with premium German papers. -The Halloween decoration set includes 7 unique ghosts, two cemetery sections with tombstones, and a small chapel. To set it up, you will need glue to secure the tombstones and assemble the chapel. However, the installation process is very simple, and the included instruction manual will guide you every step of the way. We design all of our products with great care and produce them specifically for each order in our small atelier in Salford, UK. The real human stories and history are our greatest sources of inspiration, and we integrate the trace of historical events into the design of all our products. We use premium quality papers with the hope that they will be used for many years, contributing to a sustainable future. We work with the best paper companies in the world to ensure this quality. Additionally, we personalise the papers ourselves to make them special for us. Therefore, the paper used in our products is specially produced for Norrska.
-  Updated: 2026-11-24T17:19:25Z
+  Updated: 2026-12-01T22:28:14Z
   Vendor: Norrska
   Product Type: Halloween Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/norrska-halloween-decorations-default-title-halloween-decoration-indoor-halloween-party-decoration-paper-ghosts-and-cemetery-51862171550042.jpg?v=1754691846
   Price: £32.00 GBP
 - [Nordic-Inspired Modern Wall Decoration, Scandi Wall Decor](https://www.norrska.com/products/modern-wall-decoration-scandi-home-decor): Enhance your space with Nordic wall decor! This Nordic-inspired modern paper village adds Scandi charm & minimalist style to any home. Easy to assemble & style!
-  Updated: 2026-11-24T06:29:03Z
+  Updated: 2026-11-30T16:23:40Z
   Vendor: Norrska
   Product Type: Nordic Decorations
   Availability: Available
@@ -141,7 +141,7 @@
     Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/norrska-christmas-decorations-set-01-set-02-all-white-christmas-village-51862175318362.jpg?v=1754691939
     Price: £150.00 GBP
 - [Celestial Christmas Garland – Sun, Moon & Stars Paper Decoration](https://www.norrska.com/products/paper-celestial-garland): Discover celestial garland decor featuring whimsical sun and moon ornaments. Perfect for Christmas or year-round vintage charm.
-  Updated: 2026-11-28T05:17:06Z
+  Updated: 2026-12-04T11:52:57Z
   Vendor: Norrska
   Product Type: Christmas Decorations
   Availability: Available
@@ -194,7 +194,7 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/1be9b587-il_fullxfull.7026602564_ltuq.jpg?v=1752710019
   Price: £150.00 GBP
 - [Christmas Paper Chain, 10 ft long, 3 meters](https://www.norrska.com/products/christmas-paper-chain): Celebrate Christmas with this beautiful paper chain featuring red and green colors. Made from textured paper in poppy red, apple green, and pine green, it will instantly brighten any corner of your home, making your space stand out! This paper chain is also perfect for Christmas party decor, creating eye-catching displays. Very simple to assemble: no glue required. Just connect the links using a pop-and-slot system, and you can take it apart whenever you wish. Contains 57 paper chains: 19 of each colour in this pack. Approx 3m/10ft long. Stylish packaging: The product comes in an attractively designed envelope, making it a proud gift! Made in England: Crafted in our Manchester atelier using high-quality textured art papers for top quality. Disclaimer: This product is not a toy and is intended for decoration only.
-  Updated: 2026-11-25T18:41:46Z
+  Updated: 2026-12-04T21:14:55Z
   Vendor: Norrska
   Product Type: Christmas Decorations
   Availability: Available
@@ -243,14 +243,14 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/XP3LBLK_low-res.jpg?v=1754495060
   Price: £38.50 GBP
 - [Modern Pedestal Bowl, Ash Black, Table Top Home Decor](https://www.norrska.com/products/modern-pedestal-bowl-ash-black-table-top-home-decor): Dimensions: W21 x H18 Handmade Danish design Made from 100% recycled paper and natural latex inside to make it waterproof Decorated with recycled sawdust from the local carpenter industry SEDEX  production Fair trade women project in Sri Lanka Sustainable production & sustainable material Modern Pedestal Bowl – Sculptural sustainability with creative freedomAdd a touch of personality and thoughtfulness to your interior with this beautiful pedestal bowl. Handcrafted from Zero Waste paper and delicately decorated with recycled sawdust from local carpenters in Sri Lanka – a design that offers an intriguing tactile surface and a unique, organic look. The bowl combines simple elegance with natural depth and is ideal for everything from floral arrangements and Christmas decorations to water displays with floating candles or other creative setups. The sculptural form elevates your styling and invites you to express your creativity. Each piece is crafted through OOhh’s fair trade women’s project, enabling women to work from home under respectful and fair working conditions. A beautiful statement in sustainable form – for those who value both aesthetics and responsibility. OOhh Collection goes the extra mile to ensure sustainable production and ethical working environments. With the WOOD’z series, OOhh proves that it’s possible to create beautiful, unique, and eco-friendly products without compromising on quality. And with a strong focus on ethics and social responsibility, this collection is a dream come true for anyone looking to elevate their interior in a conscious and mindful way. OOhh’s Zero Waste paper is produced entirely in-house – a technique we developed in 2018, transforming approximately 20,000 kg of our own paper waste each year, along with other locally collected paper waste, into new paper. The soft texture of the paper allows us to shape elegant, sculptural forms. Zero Waste paper is a shining example of future-forward, green innovation.
-  Updated: 2026-11-20T17:09:45Z
+  Updated: 2026-12-01T22:28:17Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/black-pedestal-bowl.jpg?v=1769615757
   Price: £29.75 GBP
 - [Pedestal Bowl, Caffe Brown, Earthy Home Decor](https://www.norrska.com/products/pedestal-bowl-caffe-brown-earthy-home-decor): Dimensions: W21 x H18 Handmade Danish design Made from 100% recycled paper and natural latex inside to make it waterproof Decorated with recycled sawdust from the local carpenter industry SEDEX  production Fair trade women project in Sri Lanka Sustainable production & sustainable material Modern Pedestal Bowl – Sculptural sustainability with creative freedomAdd a touch of personality and thoughtfulness to your interior with this beautiful pedestal bowl. Handcrafted from Zero Waste paper and delicately decorated with recycled sawdust from local carpenters in Sri Lanka – a design that offers an intriguing tactile surface and a unique, organic look. The bowl combines simple elegance with natural depth and is ideal for everything from floral arrangements and Christmas decorations to water displays with floating candles or other creative setups. The sculptural form elevates your styling and invites you to express your creativity. Each piece is crafted through OOhh’s fair trade women’s project, enabling women to work from home under respectful and fair working conditions. A beautiful statement in sustainable form – for those who value both aesthetics and responsibility. OOhh Collection goes the extra mile to ensure sustainable production and ethical working environments. With the WOOD’z series, OOhh proves that it’s possible to create beautiful, unique, and eco-friendly products without compromising on quality. And with a strong focus on ethics and social responsibility, this collection is a dream come true for anyone looking to elevate their interior in a conscious and mindful way. OOhh’s Zero Waste paper is produced entirely in-house – a technique we developed in 2018, transforming approximately 20,000 kg of our own paper waste each year, along with other locally collected paper waste, into new paper. The soft texture of the paper allows us to shape elegant, sculptural forms. Zero Waste paper is a shining example of future-forward, green innovation.
-  Updated: 2026-11-20T17:09:45Z
+  Updated: 2026-12-01T22:28:18Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
@@ -271,35 +271,35 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7070131258_ab1c.jpg?v=1769615339
   Price: £150.00 GBP
 - [Halloween Gothic Castle](https://www.norrska.com/products/halloween-gothic-castle-halloween-party-66719): Dimensions: Max Length: 38cm (15in) Max Height: 34cm (13.4in) Made in the UK Designed by architects. Crafted with premium paper. No glue needed. Foldable design. Get ready for an amazing Halloween experience with our latest design, the Halloween Gothic Castle. Not only for Halloween but all year round, it's an incredible piece for every gothic soul to enjoy throughout the year. This piece was designed to be a centrepiece of your Halloween party decoration, and just imagine your visitors' reaction when they see it! They will never forget that Halloween party!
-  Updated: 2026-11-02T21:20:28Z
+  Updated: 2026-12-02T20:33:08Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7091845672_mrg4.jpg?v=1759342012
   Price: £120.00 GBP
 - [Halloween Gothic Tower](https://www.norrska.com/products/halloween-gothic-tower-halloween-party-61865): Dimensions: Max Length: 27cm (10.6in) Max Height: 73cm (28.7in) Made in the UK Designed by architects. Crafted with premium paper. No glue needed. Foldable design. Get ready for an amazing Halloween experience with our latest design, the Halloween Gothic Tower. Not only for Halloween but all year round, it's an incredible piece for every gothic soul to enjoy throughout the year. This piece was designed to be a centrepiece of your Halloween party, and just imagine your visitors' reaction when they see it! They will never forget that Halloween party! Proudly designed by our architect team and made in our Manchester atelier using the world's finest papers. We only collaborate with trusted premium paper brands to ensure the best experience ever. This product comes disassembled and is very easy to assemble. We designed it to be foldable, so you can store it in its envelope and reuse it again.
-  Updated: 2026-11-02T21:20:22Z
+  Updated: 2026-12-02T20:33:09Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7139754695_3wpu.jpg?v=1754691237
   Price: £60.00 GBP
 - [Embossed Traces in the snow Christmas Card - Sleigh](https://www.norrska.com/products/embossed-traces-in-the-snow-christmas-card-sleigh): This exquisite embossed greeting card, crafted in Germany from high-quality cotton paper, features a detailed print and raised design, making it an elegant choice for Christmas greetings. DIN A6 (10,5 x 14,8 cm) 300 g/m² Envelope is included.
-  Updated: 2026-11-25T04:31:18Z
+  Updated: 2026-12-06T19:12:26Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/gmund_papeterie_winterkarte_spuren_im_schnee_schlitten_main_a915.jpg?v=1755727808
   Price: £5.00 GBP
 - [Ice Skating Christmas Card - Embossed](https://www.norrska.com/products/ice-skating-christmas-card-embossed): This exquisite embossed and ice skating print greeting card, crafted in Germany from high-quality cotton paper, features a detailed print and raised design, making it an elegant choice for Christmas greetings. The voluminous paper made of 100% cotton fiber is predestined for letterpress applications due to its texture. A wintry silhouette was imitated here with a filigree blind embossing. Combined with the rich offset print, the result is a beautiful motif that is not only visually pleasing, but also tactile. DIN A6 (10,5 x 14,8 cm) 300 g/m² Envelope is included.
-  Updated: 2026-11-25T04:31:18Z
+  Updated: 2026-12-06T19:12:30Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/gmund_papeterie_winterkarte_spuren_im_schnee_eislaufen_main_2269.jpg?v=1755729921
   Price: £5.00 GBP
 - [Winter card Traces in the snow - Sledging hill](https://www.norrska.com/products/winter-card-traces-in-the-snow-sledging-hill): This exquisite embossed and sledging hill print greeting card, crafted in Germany from high-quality cotton paper, features a detailed print and raised design, making it an elegant choice for Christmas greetings. The voluminous paper made of 100% cotton fibre is predestined for letterpress applications due to its texture. A wintry silhouette was imitated here with a filigree blind embossing. Combined with the rich offset print, the result is a beautiful motif that is not only visually pleasing but also tactile. DIN A6 (10,5 x 14,8 cm) 300 g/m² Envelope is included.
-  Updated: 2026-11-25T04:31:38Z
+  Updated: 2026-12-06T19:12:26Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
@@ -334,26 +334,12 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/gmund_papeterie_grusskarte_spuren_am_tegernsee_badesee_detail_2_a9af.jpg?v=1755731926
   Price: £5.00 GBP
 - [Colourful Tree Pattern Hand Stamped Gift Tags: Pack of Seven](https://www.norrska.com/products/colourful-tree-pattern-hand-stamped-gift-93836): Each tree pattern gift tag is hand stamped on beautiful colourful cardstock, making each one unique! They add a special touch to your gift wrapping. Crafted from premium textured cardstock of seven colours, these tags showcase high quality. This pack includes: - 7 tree stamped gift tags Each tag is: 7.4 cm x 10.5 cm - 2.91 x 4.13 inches
-  Updated: 2026-11-23T05:42:04Z
+  Updated: 2026-12-01T14:46:35Z
   Vendor: Norrska
   Product Type: Christmas Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7158759646_i9jn.jpg?v=1756821434
   Price: £10.00 GBP
-- [Hand Stamped Berry Gift Tags: Pack of Six, Christmas Gifting](https://www.norrska.com/products/hand-stamped-berry-gift-tags-pack-of-89180): Each berry patterned gift tag is hand stamped, making each one unique! They add a special touch to your gift wrapping. Crafted from premium textured cardstock, these tags showcase high quality. This pack includes: - 6 berry stamped gift tags Each tag is: 7.4 cm x 10.5 cm - 2.91 x 4.13 inches
-  Updated: 2026-11-23T05:42:10Z
-  Vendor: Norrska
-  Product Type: Christmas Decorations
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7158730810_l0nu.jpg?v=1756821485
-  Price: £8.00 GBP
-- [Hand Stamped Christmas Gift Tags: Pack of Six, Tree and Berry Design](https://www.norrska.com/products/hand-stamped-christmas-gift-tags-pack-of-64466): Each gift tag is hand stamped, making each one unique! They add a special touch to your gift wrapping. Crafted from premium textured cardstock, these tags showcase high quality. This pack includes: - 3 berry stamped gift tags - 3 tree stamped gift tags Each tag is: 7.4 cm x 10.5 cm - 2.91 x 4.13 inches
-  Updated: 2026-11-25T11:57:56Z
-  Vendor: Norrska
-  Product Type: Christmas Decorations
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7158565852_dosk.jpg?v=1756821491
-  Price: £8.00 GBP
 - [Handmade Star Ornament - 5in](https://www.norrska.com/products/christmas-star-ornament-nordic-holiday-18288): This gold Christmas star ornament is hand decorated, making each one truly one of a kind. Due to the hand-decorated nature, slight variations between items are to be expected. These minimalist ornaments are inspired by Nordic stars, bringing an authentic Hygge vibe to your holiday decor. Approx. diameters as follow:- 12.5cm - 5in
   Updated: 2026-11-21T12:59:47Z
   Vendor: Norrska
@@ -389,71 +375,64 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7167819056_pxd4.jpg?v=1761832631
   Price: £35.00 GBP
-- [Red Forest | Tabletop Decoration](https://www.norrska.com/products/red-christmas-tree-decor-tabletop-97154): A little woodland in an unexpected Christmas palette. This set of eight poppy red and bordeaux paper trees brings colour and a sense of play to your festive home. Arrange them among your Christmas village houses, gather them on a mantelpiece or let a small forest take over the dining table. Three different sizes give your scene depth, while the textured art paper adds a beautifully tactile finish. Carefully stored between seasons, they can become part of your Christmas traditions for years to come. Colours: Poppy red & BordeauxIncludes: 8 trees — 1 large, 3 medium and 4 small. Dimensions: Large: 16 × 11 cm / 6.30 × 4.33 in Medium: 11 × 8 cm / 4.33 × 3.15 in Small: 8 × 6 cm / 3.15 × 2.36 in
-  Updated: 2026-11-21T12:59:48Z
-  Vendor: Norrska
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7284826977_6qhw.jpg?v=1759017079
-  Price: £12.50 GBP
 - [Blue Forest | Tabletop Decoration](https://www.norrska.com/products/blue-christmas-tree-decor-tabletop-92456): A little woodland in an unexpected Christmas palette. This set of eight turquoise blue and indigo blue paper trees brings colour and a sense of play to your festive home. Arrange them among your Christmas village houses, gather them on a mantelpiece or let a small forest take over the dining table. Three different sizes give your scene depth, while the textured art paper adds a beautifully tactile finish. Carefully stored between seasons, they can become part of your Christmas traditions for years to come. Colours: Turquoise & IndigoIncludes: 8 trees — 1 large, 3 medium and 4 small. Dimensions: Large: 16 × 11 cm / 6.30 × 4.33 in Medium: 11 × 8 cm / 4.33 × 3.15 in Small: 8 × 6 cm / 3.15 × 2.36 in
-  Updated: 2026-11-24T21:01:06Z
+  Updated: 2026-12-04T21:15:06Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7284803223_8egp.jpg?v=1759017085
   Price: £12.50 GBP
 - [Pink Forest | Tabletop Decoration](https://www.norrska.com/products/pink-christmas-tree-decor-tabletop-95487): A little woodland in an unexpected Christmas palette. This set of eight pink and purple paper trees brings colour and a sense of play to your festive home. Arrange them among your Christmas village houses, gather them on a mantelpiece or let a small forest take over the dining table. Three different sizes give your scene depth, while the textured art paper adds a beautifully tactile finish. Carefully stored between seasons, they can become part of your Christmas traditions for years to come. Colours: Pink & PurpleIncludes: 8 trees — 1 large, 3 medium and 4 small. Dimensions: Large: 16 × 11 cm / 6.30 × 4.33 in Medium: 11 × 8 cm / 4.33 × 3.15 in Small: 8 × 6 cm / 3.15 × 2.36 in
-  Updated: 2026-11-21T12:59:48Z
+  Updated: 2026-11-30T23:54:55Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7236824994_okyp.jpg?v=1759017091
   Price: £12.50 GBP
 - [Winter Christmas Scene, Christmas Village Holiday Decor](https://www.norrska.com/products/winter-christmas-scene-christmas-village-92345): Bring Holiday Magic to Your Home Add charm to your holiday decor with this enchanting winter Christmas scene. Designed with delightful details, it features children playing in the snow, a crescent moon surrounded by clouds, and a cozy Christmas village. This whimsical decoration is sure to become one of your favorite holiday accents year after year. Set Includes 4 Pieces: Clouds and mountain scene Crescent moon Christmas tree on a car Christmas village scene Dimensions (W x H): Christmas village scene: 68 × 15 cm (26.8" × 5.9") Crescent: 8 cm diameter (3.1") Clouds and mountain scene: 41 × 9 cm (16.1" × 3.5") Christmas tree on car: 13 × 7 cm (5.1" × 2.8") Please Note: Due to paper availability, the texture may vary between laid or grained finishes.
-  Updated: 2026-11-25T18:44:44Z
+  Updated: 2026-12-04T20:11:56Z
   Vendor: Norrska
   Product Type: Christmas Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7284756713_7pvd.jpg?v=1759527596
   Price: £27.81 GBP
 - [Bag of 12 floating large pebble candles, Melon White](https://www.norrska.com/products/bag-of-12-floating-pebble-candles-melon-white): 5cm / 2 inch diameter Unique qualities of the Vance Kitira candles- Asthma and Allergy friendly candles-  clean candles - tested at SGS laboratory- Average sooting procent as low as 0,01%- Exceptionel long burn hours- Odorless and smokeless- Premium food grade paraffin - REACH - Hand poured- Through colored- Fine dyes from Germany- 100 % US cotton wicks from US- self-extingushing Vance Kitira Floating Candles – Handcrafted Elegance for Your Table SettingCreate a cozy and elegant atmosphere with beautiful floating candles from Vance Kitira. These candles are hand-poured using  food-grade paraffin, ensuring a clean and clear burn. The floating candles are designed to look like small pebbles – hence the name "pebbles." They float gracefully on water, spreading a warm, soft light – perfect for intimate moments and festive occasions. Decorate the water with flowers or other decorative items to create a truly beautiful experience, from romantic dinners to larger events. Features:• Handcrafted Quality: Each candle is carefully poured to ensure a consistent and beautiful finish.• Safe and Clean Burning: Made from  food-grade paraffin, burning cleanly without soot.• Versatile Use: Ideal for decoration in bowls, glasses, or water basins. Combine with flowers, stones, or other items for a personal and unique decoration. The candles can also be used standing on a flat surface or as an alternative to tealights in a glass without water. Delivered in Charming Gift Bags:The floating candles are delivered in beautiful, rustic bags with 12 candles, making them perfect as a gift or a decorative addition to your home. You can choose from 3 color variants: Melon White, Champagne/Taupe, and Sage/Ocean Mist.Are you aware that candles made from paraffin are cleaner than candles made from pure stearin?Vance Kitira Timber® Candles are poured from ‘premium food grade’ paraffin and produced with 100% cotton wicks. This is paraffin  for use in the food industry, fully refined and the cleanest paraffin on the market. A pure and clear paraffin which is completely cleansed for impurities and used in foods like cheese, chocolate and cake etc. The result is a incredible beautiful candle, with a unique warm glow.
-  Updated: 2026-11-20T15:32:31Z
+  Updated: 2026-11-30T23:06:10Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/floating-candle-3.jpg?v=1769616165
   Price: £26.00 GBP
 - [4 arm Candle Holder, Black](https://www.norrska.com/products/4-arm-candle-holder-black): D14xH23 cm Beautiful candleholder in timeless Danish design. Powder-coated. Made from strong recycled metal.
-  Updated: 2026-11-29T22:10:53Z
+  Updated: 2026-12-03T14:01:43Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/four-candle-holder-2.jpg?v=1769615807
   Price: £29.75 GBP
 - [Timber® Taper Candles, set of 2, Moss Green](https://www.norrska.com/products/timber®-taper-candles-set-of-2-moss-green): D2,25 x H31 cm - 0.9 x 12.2 inches Unique qualities of the Vance Kitira candles- Asthma and Allergy friendly candles-  clean candles - tested at SGS laboratory- Average sooting procent as low as 0,01%- Exceptionel long burn hours- Odorless and smokeless- Premium food grade paraffin - REACH - Hand poured- Through colored- Fine dyes from Germany- 100 % US cotton wicks from US- self-extingushing- Burn time: 16-18 hrs.Are you aware that candles made from paraffin are cleaner than candles made from pure stearin?Vance Kitira Timber® Candles are poured from ‘premium food grade’ paraffin and produced with 100% cotton wicks. This is paraffin  for use in the food industry, fully refined and the cleanest paraffin on the market. A pure and clear paraffin which is completely cleansed for impurities and used in foods like cheese, chocolate and cake etc. The result is a incredible beautiful candle, with a unique warm glow and exceptionel long burn hours.The Vance Kitira Timber® candles are tested and  at the SGS Laboratory in France. The test concludes that the candles are free from cancerous particles when burning. The candles are asthmatic and allergy friendly.As a great advantage of the fully refined wax which is cleansed for all impurities and oil residues we get the acknowledge long burn hours compared to bad quality candles where oil residue reduces the burn hours. We can only recommend you to use the Vance Kitira candles. These candles are much more than a candleTip: Let the candles burn to the edge the first time you light them. Trim the wick during use for better burning candles.
-  Updated: 2026-11-04T15:17:12Z
+  Updated: 2026-12-01T22:28:18Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/moss-taper-candle-1.jpg?v=1759240409
   Price: £9.00 GBP
 - [Timber® Taper Candles, set of 2, Melon White](https://www.norrska.com/products/timber®-taper-candles-set-of-2-melon-white): D2,25 x H31 cm - 0.9 x 12.2 inches Unique qualities of the Vance Kitira candles- Asthma and Allergy friendly candles-  clean candles - tested at SGS laboratory- Average sooting procent as low as 0,01%- Exceptionel long burn hours- Odorless and smokeless- Premium food grade paraffin - REACH - Hand poured- Through colored- Fine dyes from Germany- 100 % US cotton wicks from US- self-extingushing- Burn time: 16-18 hrs.Are you aware that candles made from paraffin are cleaner than candles made from pure stearin?Vance Kitira Timber® Candles are poured from ‘premium food grade’ paraffin and produced with 100% cotton wicks. This is paraffin  for use in the food industry, fully refined and the cleanest paraffin on the market. A pure and clear paraffin which is completely cleansed for impurities and used in foods like cheese, chocolate and cake etc. The result is a incredible beautiful candle, with a unique warm glow and exceptionel long burn hours.The Vance Kitira Timber® candles are tested and  at the SGS Laboratory in France. The test concludes that the candles are free from cancerous particles when burning. The candles are asthmatic and allergy friendly.As a great advantage of the fully refined wax which is cleansed for all impurities and oil residues we get the acknowledge long burn hours compared to bad quality candles where oil residue reduces the burn hours. We can only recommend you to use the Vance Kitira candles. These candles are much more than a candleTip: Let the candles burn to the edge the first time you light them. Trim the wick during use for better burning candles.
-  Updated: 2026-11-04T15:16:41Z
+  Updated: 2026-12-01T22:28:19Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/melon-white-taper-candle-1.jpg?v=1759240587
   Price: £9.00 GBP
 - [Timber® Taper Candles, set of 2, Wine](https://www.norrska.com/products/timber®-taper-candles-set-of-2-wine): D2,25 x H31 cm - 0.9 x 12.2 inches Unique qualities of the Vance Kitira candles- Asthma and Allergy friendly candles-  clean candles - tested at SGS laboratory- Average sooting procent as low as 0,01%- Exceptionel long burn hours- Odorless and smokeless- Premium food grade paraffin - REACH - Hand poured- Through colored- Fine dyes from Germany- 100 % US cotton wicks from US- self-extingushing- Burn time: 16-18 hrs.Are you aware that candles made from paraffin are cleaner than candles made from pure stearin?Vance Kitira Timber® Candles are poured from ‘premium food grade’ paraffin and produced with 100% cotton wicks. This is paraffin  for use in the food industry, fully refined and the cleanest paraffin on the market. A pure and clear paraffin which is completely cleansed for impurities and used in foods like cheese, chocolate and cake etc. The result is a incredible beautiful candle, with a unique warm glow and exceptionel long burn hours.The Vance Kitira Timber® candles are tested and  at the SGS Laboratory in France. The test concludes that the candles are free from cancerous particles when burning. The candles are asthmatic and allergy friendly.As a great advantage of the fully refined wax which is cleansed for all impurities and oil residues we get the acknowledge long burn hours compared to bad quality candles where oil residue reduces the burn hours. We can only recommend you to use the Vance Kitira candles. These candles are much more than a candleTip: Let the candles burn to the edge the first time you light them. Trim the wick during use for better burning candles.
-  Updated: 2026-11-04T15:15:32Z
+  Updated: 2026-12-01T22:28:23Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/wine-taper-candle-1.jpg?v=1759240825
   Price: £9.00 GBP
 - [Taper Candle Holder. Black](https://www.norrska.com/products/taper-candle-holder-black): D8.5 x H3 cm - 3.35-1.18in Beautiful candleholder in timeless Danish design. Powder-coated. Made from strong recycled metal.
-  Updated: 2026-11-20T17:09:46Z
+  Updated: 2026-12-01T22:28:25Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
@@ -467,21 +446,21 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.5930574749_k3zj-scaled.jpg?v=1761482970
   Price: £36.00 GBP
 - [Antarctica Travel Journal, Antarctica Travel Gift, Antarctica Map - FO Design](https://www.norrska.com/products/antarctica-travel-journal-antarctica-travel-gift-antarctica-map-1): This unique handcrafted Antarctica travel journal will be a great Antarctica travel gift for travellers. It can be used as a custom blank journal, personalized notebook or sketchbook. You can personalize your Antarctica map notebook with names or any custom texts. Handcrafted with care in our studio located in Salford, UK, all our travel journals are made using machinery assistance, ensuring quality and precision. We use quality and thick cardboard to make the notebooks more sturdy. Laser-cut personalised notebook covers are glued by hand on the blank page notebooks. You can also choose any colour you want from our colour chart. ► Details of the Antarctica Travel Journal: - A5 Size (5.82 x 8.26 in) / (14.8 x 21 cm) - 120 gsm smooth cream pages - 142 Pages - Plain Layout - Hard back cover - Free to personalise the notebook. Make a custom gift with the names, quotes, special notes or anything you'd like! You may see our other personalised travel journals & notebooks; https://www.fodesign.co/category/travel-journals/
-  Updated: 2026-11-14T15:57:25Z
+  Updated: 2026-12-05T01:54:32Z
   Vendor: FO Design
   Product Type: Travel Journals
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.5893207590_2hde-scaled.jpg?v=1761482974
   Price: £36.00 GBP
 - [Architecture Gift, Architects and Designers Sketchbook, Custom Designer Notebook - FO Design](https://www.norrska.com/products/architecture-gift-architects-and-designers-sketchbook): This sketchbook is specifically designed for architecture enthusiasts and it's a great option for a personal architect and designer sketchbook or an architecture gift. The VitraHaus building was built in Germany by the world-renowned architectural office Herzog & De Meuron. This master of architecture inspires many architects and designers. - Handmade in England - Premium quality materials - A5 Size (5.82 x 8.26 in) / (14.8 x 21 cm) - 120 gsm smooth cream pages - 142 Pages - Plain Layout - Hard back cover - Free to personalise the notebook You can personalise this designer sketchbook, which will inspire you and your loved ones, as you wish. You can customise it with names, quotations, special dates, etc. on the cover of the notebook so that you can create an even more meaningful gift for your loved one and yourself. It will be an unforgettable gift for designers and architects! This notebook is also an excellent gift choice for architecture students! Collect all your concept drawings, creative designs and ideas in your special design sketchbook. This notebook will be your assistant for all your inspiring ideas. 120 gsm cream pages will testify to the formation of your ideas and highlight the value of your drawings. The notebook is attached to the cover with thread stitch binding and glued binding. So your sketchbook is quite robust for storing your drawings. The notebook cover is produced from recycled 2 mm thickness hard kraftboard. Is there a building that you want to be on the cover of your notebook? You can order a custom order notebook and have the building you want drawn on the cover of your notebook! Please contact us before ordering a custom order: https://www.fodesign.co/category/custom-map-journals/
-  Updated: 2026-11-25T02:57:06Z
+  Updated: 2026-12-04T11:51:07Z
   Vendor: FO Design
   Product Type: Travel Journals
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.5920266553_ragq-scaled.jpg?v=1761482977
   Price: £36.00 GBP
 - [Australia Travel Journal, Australia Travel Gift, Australia Map Notebook - FO Design](https://www.norrska.com/products/australia-travel-journal-australia-travel-gift-australia-map-notebook): This handcrafted Australia travel journal will be a great Australia travel gift for your loved ones. It can be used as a custom blank journal, personalized notebook or sketchbook. You can personalize your Australia map notebook with names or any custom texts. Handcrafted with care in our studio located in Salford, UK, all our travel journals are made using machinery assistance, ensuring quality and precision. We use quality and thick cardboard to make the notebooks more sturdy. Laser-cut personalised notebook covers are glued by hand on the blank page notebooks. You can also choose any colour you want from our colour chart. ► Details of the Australia Travel Journal: - A5 Size (5.82 x 8.26 in) / (14.8 x 21 cm) - 120 gsm smooth cream pages - 142 Pages - Plain Layout - Hard back cover - Free to personalise the notebook. Make a custom gift with the names, quotes, special notes or anything you'd like! You may see our other personalised travel journals & notebooks; https://www.fodesign.co/category/travel-journals/
-  Updated: 2026-10-14T21:48:52Z
+  Updated: 2026-12-01T10:13:25Z
   Vendor: FO Design
   Product Type: Travel Journals
   Availability: Available
@@ -502,7 +481,7 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.5894883424_hfwe-scaled.jpg?v=1761482988
   Price: £36.00 GBP
 - [Ireland Travel Journal, Personalised Ireland Gift, Ireland Notebook - FO Design](https://www.norrska.com/products/ireland-travel-journal-personalised-ireland-gift-ireland-notebook): Experience the wonders of Ireland through the handmade Ireland travel journal, made especially for your adventures. Whether you're a curious explorer or just love jotting things down, this journal isn't just a present—it's your personal memory keeper. Each one is unique, just like your travels. It also serves as a fantastic personalised Ireland gift, a thoughtful gesture for your loved ones. - A5 Size (5.82 x 8.26 in) / (14.8 x 21 cm) - Ireland Map Front Cover - 120 gsm smooth cream pages - 142 Pages - Plain Layout - Hard back cover - Free to personalise the notebook. Make a custom gift with the names, quotes, special notes or anything you'd like! Made for You: We want it to be just right, so you can choose what you like. Use it Your Way: It’s not just for writing; it’s for drawing and keeping memories too. Handmade in England: We use premium stuff to make it, all handmade in our little studio in Manchester, UK. Careful Work: Every journal is put together with care, so it’s perfect for you. Your Ireland Travel Journal isn’t just a book—it’s a place for your thoughts, your drawings, and your adventures in the beautiful Irish landscape. It’s ready to go wherever you go. 🌍✈️📔
-  Updated: 2026-10-14T21:48:53Z
+  Updated: 2026-12-05T15:22:55Z
   Vendor: FO Design
   Product Type: Travel Journals
   Availability: Available
@@ -523,7 +502,7 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.5882506556_jcqo-scaled.jpg?v=1761482998
   Price: £36.00 GBP
 - [New Zealand Travel Journal, New Zealand Notebook, New Zealand Gift - FO Design](https://www.norrska.com/products/new-zealand-travel-journal-new-zealand-notebook-new-zealand-gift): Our handmade New Zealand travel journal is a perfect way to document your adventures, write down your thoughts, and keep track of your itinerary. Whether you're exploring the North Island or the South Island, this New Zealand notebook will help you capture the essence of your travel. All of our notebooks are produced by hand. We use quality and thick cardboard to make the notebooks more sturdy. Laser-cut personalised notebook covers are glued by hand on the blank page notebooks. You can also choose any colour you want from our colour chart. ► Details of the New Zealand map notebook: - A5 Size (5.82 x 8.26 in) / (14.8 x 21 cm) - 120 gsm smooth cream pages - 142 Pages - Plain Layout - Hard back cover - Free to personalise the notebook. Make a custom gift with the names, quotes, special notes or anything you'd like! You may see our other personalised travel journals & notebooks; https://www.fodesign.co/category/travel-journals/
-  Updated: 2026-10-14T21:48:53Z
+  Updated: 2026-12-05T11:40:05Z
   Vendor: FO Design
   Product Type: Travel Journals
   Availability: Available
@@ -578,13 +557,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/il_fullxfull.7502433809_baky.jpg?v=1773622371
   Price: £50.00 GBP
-- [Scandinavian Hanging Mobile for Kids Room, Moomin 2014](https://www.norrska.com/products/scandinavian-hanging-mobile-for-kids-room-moomin-2014): Bring a touch of Nordic charm to your home with the Scandinavian Moomin 2014 Hanging Mobile, designed by Tove Jansson & Ole Flensted. Inspired by the beloved Moomin universe, this decorative mobile is perfect for kids’ rooms, nurseries, and playful home spaces. The mobile features finely crafted Moomin characters suspended on a lightweight yet durable frame. It gently moves with air circulation, adding a cheerful and calming Nordic design element to any space. Perfect For: Scandinavian kids room decor Moomin nursery decoration Window or wall hanging Modern Nordic home accents Gifts for Moomin fans and collectors Product Details Design Year: 2014 Size: H55 cm x W50 cm Materials: Cardboard & Stainless Steel Style: Scandinavian / Nordic / Modern This designer hanging mobile combines timeless Scandinavian design with the playful charm of the Moomin characters - a perfect nursery or kids room decoration that delights both children and adults.
-  Updated: 2026-11-23T05:42:13Z
-  Vendor: Flensted
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/Moomin_20145.webp?v=1772213618
-  Price: £39.50 GBP
 - [The Sun Knight - Saint George Art Print](https://www.norrska.com/products/the-sun-knight-saint-george-art-print): The Sun Thieves Saint George and the Dying Light Inspired by medieval legend and solstice mythology, this artwork reimagines Saint George not only as a dragon slayer, but as a guardian of the sun itself. Drawing from the legendary tale recorded in the Golden Legend, where Saint George defeats a monstrous dragon to save a kingdom, this piece transforms the myth into a cosmic battle. Here, the dragon is no mere beast - it is a thief of light, rising during the longest night to devour the fading winter sun. As the world darkens on the solstice, Saint George’s lance pierces the chaos, preserving the fragile ember of daylight and ensuring its return. The imagery echoes ancient fears of endless night and the universal myth of light threatened by primordial beasts. This print represents defiance against darkness, the moment before the sun is lost, and the courage that brings it back. Framing Suggestions (Frames not included.) A4 print pairs beautifully with a 30 × 40 cm (11.8 × 15.7 in) frame using a mount/mat for a gallery-style presentation. A4 also works well in a classic 8 × 12 inch frame for a clean, minimal look. A3 print fits perfectly in a 30 × 40 cm frame without matting, or elevate it with a 40 × 50 cm (15.7 × 19.7 in) frame with a mount for dramatic wall presence. For a medieval-inspired aesthetic, consider: Matte black or dark walnut wood frames Antiqued gold frames for a cathedral feel Wide white mat borders to create a manuscript-style presentation
   Updated: 2026-10-14T21:48:56Z
   Vendor: Norrska
@@ -622,7 +594,7 @@
     Availability: Available
     Price: £25.00 GBP
 - [The Aqueduct - Architectural Vase - Black](https://www.norrska.com/products/the-aqueduct-architectural-vase-black): The Aqueduct Vase Series Inspired by Roman architecture, this new vase collection is designed to elevate dry flowers in an upright, sculptural form. Crafted from a blend of wood and natural pulp, each piece carries a subtle, beautiful wood fragrance that gently fills the room with a fresh, calming scent. Designed to bring an instant sense of architectural rhythm to any space. The Aqueduct collection brings more than just design to your space. Its architectural silhouette adds height and structure, creating a refined focal point on shelves, tables, or consoles. The natural material introduces warmth and organic texture, while the soft wood aroma enhances the atmosphere with a sense of serenity and connection to nature. Dimension in cm (LxHxD): 31x16x7cm Dimension in inches (LxHxD): 12.2x6.3x2.8in Material: Wood fibres mixed pulp. Material origin: Germany Made in England A Subtle Scent of Wood: Latest Development from the Industry. Fresh wood fibres: FSC® C006462  We are proud to introduce a material that offers beautiful tactility, rich textures, and the fresh scent of wood, resulting in a sturdy paper product with a long lifecycle. Made with a high proportion of fast-growing plant fibres and natural colours, it creates an intense tactile and visual experience that evokes a sense of nature and place. Delivered flat-packed for easy installation, this product uses our specially developed paper engineering, requiring no glue or additional adhesives.
-  Updated: 2026-11-25T04:31:20Z
+  Updated: 2026-11-30T14:27:19Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
@@ -849,14 +821,14 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/DSC05470_copy_low.jpg?v=1775929669
   Price: £50.00 GBP
 - [The Chatterbox, Limited Edition Linocut Print, 5x7in](https://www.norrska.com/products/the-chatterbox-limited-edition-linocut-print-5x7in): The Chatterbox She never stops talking—honestly! Once she gets going, she'll spin yarn after yarn, and, truth be told, she seems to know absolutely everything. She's the heart and soul of the neighbourhood, and you simply haven't got the heart to quieten her down. Besides, keeping up with her means you'll always be in the loop about everything happening on the street! Behind the Craft This limited-edition print has been designed with the mountboard as an integral part of the artwork. Half of the composition is printed on paper, while the laundry section is printed directly onto the mountboard, creating a distinctive layered effect. A hand-cut figure is carefully added to each print, bringing the scene to life and adding depth to the composition. This final detail transforms the artwork into a small visual story, inviting the viewer to imagine the everyday moments unfolding within the scene. Each print is signed by the artist and presented in a beautifully packaged box. Limited edition of 50 Print size: 5 × 7 in / 12.7 × 17.8 cm Frame: Off-white wooden frame included The frame is manufactured in the UK by our trusted partners. If you would prefer an alternative frame, please get in touch and we'll be happy to discuss the available options. 'O Panaro Collection O’ Panaro is a Mediterranean way of collecting groceries by lowering a basket from the window. Inspired by Neapolitan architecture, from the neighbourhoods of the Quartieri Spagnoli to the Centro Storico, where the culture of 'o panaro is a huge part of daily life. While no one knows exactly where the tradition started, it's thought to have roots in Roman times as a clever solution to multi-story apartment living. Put simply, by lowering a wicker basket on a rope from your balcony, you can grab your groceries or daily essentials without ever stepping foot outside. It’s incredibly practical, especially for the elderly or anyone with limited mobility.The 'o panaro (Neapolitan for a wicker basket) isn’t just found in Naples, though. You can spot this exact same basket lowering custom right across the Mediterranean—from Italy and Malta to Greece, Turkey, and all the way over to Egypt, especially in Cairo.
-  Updated: 2026-11-12T12:36:21Z
+  Updated: 2026-12-06T15:46:18Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/the_chatterbox.jpg?v=1784229733
   Price: £85.00 GBP
 - [Little Rascal, Limited Edition Linocut Print, 8x8in](https://www.norrska.com/products/little-rascal-limited-edition-linocut-print-8x8in): Little Rascal A little arm stretched far out of the window, desperate to join the buzzing street below. But a mother’s gentle grip is always one step ahead, anchoring her tiny adventurer safely inside. “Not just yet, my little rascal!” Behind the Craft This limited-edition print has been designed with the mountboard as an integral part of the artwork. A hand-cut figure is carefully added to each print, bringing the scene to life and adding depth to the composition. This final detail transforms the artwork into a small visual story, inviting the viewer to imagine the everyday moments unfolding within the scene. Each print is signed by the artist and presented in a beautifully packaged box. Limited edition of 50 Print size: 8 × 8 in / 20 × 20 cm Frame: Off-white wooden frame included The frame is manufactured in the UK by our trusted partners. If you would prefer an alternative frame, please get in touch and we'll be happy to discuss the available options. 'O Panaro Collection O’ Panaro is a Mediterranean way of collecting groceries by lowering a basket from the window. Inspired by Neapolitan architecture, from the neighbourhoods of the Quartieri Spagnoli to the Centro Storico, where the culture of 'o panaro is a huge part of daily life. While no one knows exactly where the tradition started, it's thought to have roots in Roman times as a clever solution to multi-story apartment living. Put simply, by lowering a wicker basket on a rope from your balcony, you can grab your groceries or daily essentials without ever stepping foot outside. It’s incredibly practical, especially for the elderly or anyone with limited mobility.The 'o panaro (Neapolitan for a wicker basket) isn’t just found in Naples, though. You can spot this exact same basket lowering custom right across the Mediterranean—from Italy and Malta to Greece, Turkey, and all the way over to Egypt, especially in Cairo.
-  Updated: 2026-11-21T03:58:45Z
+  Updated: 2026-12-01T03:35:06Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
@@ -898,7 +870,7 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/balconywhispers-low-01.jpg?v=1784238465
   Price: £320.00 GBP
 - [Drying in the Breeze - Limited Edition Paper Art](https://www.norrska.com/products/drying-in-the-breeze-limited-edition-paper-art): Drying in the Breeze Wherever is that lovely scent coming from? It’s completely drifted across the whole street! Architectural Inspiration This artwork serves as a love letter to classic Italian design, drawing rich inspiration from traditional Neapolitan architecture. Elegant modern ornamentation and beautifully detailed modern shutters frame the unfolding story, bringing Mediterranean charm to life. Behind the Craft This distinctive piece showcases Norrska’s signature expertise in transforming paper into intimate, storytelling dimensions of daily life. Every element is crafted using a blend of premium watercolor papers and exclusive custom-made sheets. The creation process is an exercise in patience and precision: Meticulous Hand-Assembly: Each scene is built layer by layer in a slow, intricate process. Hand-Cut Figures: Every human silhouette and architectural detail is individually cut and finished by hand. Architectural Depth: Bridging the gap between fine art and architectural modeling, this piece beautifully highlights the subtle, often unnoticed moments that make everyday life extraordinary. Display & Durability: To ensure lasting durability and structural integrity, the delicate paper layers are reinforced with a sturdy cardboard backing. The artwork is fully prepared for display and can be easily hung on your wall using nails or standard picture frames/hangers. Specifications Dimensions(Length x Height x Depth): 9.4 x 4.7 x 1.6 in / 24 x 12 x 4 cm Edition: Limited Edition of 20 Authentication: Hand-signed by the artist 'O Panaro Collection O’ Panaro is a Mediterranean way of collecting groceries by lowering a basket from the window. Inspired by Neapolitan architecture, from the neighbourhoods of the Quartieri Spagnoli to the Centro Storico, where the culture of 'o panaro is a huge part of daily life. While no one knows exactly where the tradition started, it's thought to have roots in Roman times as a clever solution to multi-story apartment living. Put simply, by lowering a wicker basket on a rope from your balcony, you can grab your groceries or daily essentials without ever stepping foot outside. It’s incredibly practical, especially for the elderly or anyone with limited mobility.The 'o panaro (Neapolitan for a wicker basket) isn’t just found in Naples, though. You can spot this exact same basket lowering custom right across the Mediterranean—from Italy and Malta to Greece, Turkey, and all the way over to Egypt, especially in Cairo.
-  Updated: 2026-11-29T13:56:45Z
+  Updated: 2026-12-02T11:19:06Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
@@ -974,13 +946,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/3low.jpg?v=1792795743
   Price: £390.00 GBP
-- [The Early Bird](https://www.norrska.com/products/the-early-bird): Always the first out of bed and ready to go, even on Christmas morning. They’re usually wondering what’s taking everyone else so long. Here’s to the early birds! Part of our Celestial Wonders collection, The Early Bird invites you to rediscover your inner child—or celebrate the one you’ve never lost touch with. Entirely handmade in limited numbers, it comes in a beautifully presented box, ready to give to the early bird in your life—or keep for yourself! Dimensions (W × H × D): 12 × 17.5 × 7 cm / 4.72 × 6.89 × 2.76 in
-  Updated: 2026-11-15T20:15:25Z
-  Vendor: Norrska
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/rooster1low.jpg?v=1793461451
-  Price: £85.00 GBP
 - [Crazy for Christmas](https://www.norrska.com/products/crazy-for-christmas): Every neighbourhood has one: someone who decorates every window, every corner, and still finds room for a few more lights. Just one more decoration, they say. Crazy for Christmas? Absolutely! Part of our Celestial Wonders collection, Crazy for Christmas invites you to rediscover your inner child—or celebrate the one you’ve never lost touch with. Entirely handmade in limited numbers, it comes in a beautifully presented box, ready to give to the early bird in your life—or keep for yourself! Design Year: 2026 Limited Edition of 30 Dimensions (W × H × D): 17 × 11 × 7 cm / 6.69 × 4.33 × 2.76 in
   Updated: 2026-11-15T20:17:06Z
   Vendor: Norrska
@@ -988,13 +953,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/crazy1low.jpg?v=1793462220
   Price: £75.00 GBP
-- [Mum Won't Believe This](https://www.norrska.com/products/mum-wont-believe-this): Am I seeing things? That’s Santa, climbing down a ladder from the clouds towards our chimney! I knew I was on the nice list! But Mum won’t believe this… Part of our Celestial Wonders collection, Mum Won't Believe This invites you to rediscover your inner child—or celebrate the one you’ve never lost touch with. Entirely handmade in limited numbers, it comes in a beautifully presented box, ready to give to the early bird in your life—or keep for yourself! Design Year: 2026 Limited Edition of 30 Dimensions (W × H × D): 9 × 28 × 7 cm / 3.54 × 11.02 × 2.76 in Height including Santa: approx. 55 cm / 21.65 in Santa and the ladder can be separated from the house by taking them out of the chimney.
-  Updated: 2026-11-15T20:15:57Z
-  Vendor: Norrska
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/santa1low.jpg?v=1793462610
-  Price: £115.00 GBP
 - [Countdown to Christmas](https://www.norrska.com/products/countdown-to-christmas): The countdown is on! Is it Christmas yet? Oh, it’s over already? Right, time to start again—only 364 days to go… Part of our Celestial Wonders collection, Countdown to Christmas invites you to rediscover your inner child—or celebrate the one you’ve never lost touch with. Entirely handmade in limited numbers, it comes in a beautifully presented box, ready to give to the early bird in your life—or keep for yourself! Design Year: 2026 Limited Edition of 30 Dimensions (W × H × D): 12 × 22 × 7 cm / 4.72 × 8.66 × 2.76 in Japanese quartz movement — battery included.
   Updated: 2026-11-15T20:16:15Z
   Vendor: Norrska
@@ -1017,14 +975,14 @@
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/drabardi_8_low.jpg?v=1793490505
   Price: £555.00 GBP
 - [Stars of an Undiscovered Universe | Tabletop Decorations](https://www.norrska.com/products/stars-of-an-undiscovered-universe-tabletop-decorations): These stars are not from our galaxy. They come from a quirky, undiscovered universe far, far away, where the laws of physics don’t apply and every star has its own unusual shape. Use these star cut-outs to decorate your mantel, Christmas tree or table, or in ways we haven’t even thought of. We’ll leave the rest to your imagination, so you can add a little magic to any space. Crafted from premium heavyweight paper with a beautiful shimmer. 4 × A4 sheets of star cut-outs in different sizes Stars can be joined together in different ways Simply punch a hole to use them as tree decorations Each pack easily fills a fireplace mantel
-  Updated: 2026-11-24T17:19:35Z
+  Updated: 2026-12-03T01:17:57Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0935/6561/6474/files/starslow5.jpg?v=1794005951
   Price: £24.00 GBP
 - [A Galaxy Far, Far Away | Set of 2 Lanterns](https://www.norrska.com/products/a-galaxy-far-far-away-set-of-2-lanterns): A galaxy far, far away. But still close enough to visit in your dreams. This set of two lanterns is designed to bring magic to your space with a beautiful glow. Each one is an art piece in its own right, even when unlit. Arrives pre-assembled and packed flat. No glue required. Lights are not included. Battery-operated or rechargeable puck lights are recommended. Crafted from premium, heavyweight, acid-free watercolour paper.
-  Updated: 2026-11-20T06:20:04Z
+  Updated: 2026-12-03T01:17:56Z
   Vendor: Norrska
   Product Type: 
   Availability: Available
@@ -1054,106 +1012,106 @@
 ## Collections
 
 - [Christmas Decorations](https://www.norrska.com/collections/christmas-decorations): Create the perfect holiday atmosphere with modern, unique Christmas decorations from Norrska. Our collection helps you easily bring warmth and style to your home, making this season unforgettable. Let us help you design a space that feels just right for you.
-  Updated: 2026-11-29T12:34:57Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 86
 - [Halloween Decorations](https://www.norrska.com/collections/halloween-decorations): Set the mood for a spooky season with Norrska’s unique Halloween decorations. Our collection makes it easy to transform your space into a haunted haven, blending style with fun. Let us help you create the perfect atmosphere for a memorable Halloween.
   Updated: 2026-11-25T12:33:17Z
   Total Products: 12
 - [Nordic Collection](https://www.norrska.com/collections/nordic-decorations): Transform your home with timeless style using Norrska’s Nordic decorations. Our collection brings simplicity, elegance, and warmth to your space, helping you create a cozy, modern atmosphere. Let us help you design a home that feels both inviting and unique.
-  Updated: 2026-11-20T12:30:41Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 12
 - [Christmas Specials](https://www.norrska.com/collections/best-sellers): Shop our best-sellers: unique, handmade decor loved by our customers. Thoughtfully designed, beautifully crafted.
-  Updated: 2026-11-29T12:34:57Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 39
 - [](https://www.norrska.com/collections/)
-  Updated: 2026-11-29T12:34:57Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 29
 - [Homeware](https://www.norrska.com/collections/homeware): Enhance your everyday spaces with simplicity and purpose. Our Homeware collection includes thoughtfully crafted paper trays, boxes, and organizers designed for modern, minimalist living. Each piece combines refined aesthetics with functional design, crafted from high-quality materials that are both lightweight and durable, and sustainably produced.
-  Updated: 2026-11-25T18:41:49Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 44
 - [Organisers & Storage Boxes](https://www.norrska.com/collections/organisers-storage-boxes): Keep your space tidy with our eco-friendly Organisers and Storage Boxes, crafted from durable, recyclable paper materials. Designed with a minimalist Nordic aesthetic, these stylish storage solutions are perfect for desks, shelves, and drawers in both home and office settings. Whether you're sorting stationery, documents, or small household items, our paper-based organisers combine form and function for clutter-free living. Made in England using sustainable practices, they're the ideal choice for conscious, modern living.
   Updated: 2026-10-14T21:48:34Z
   Total Products: 12
 - [Christmas Trees](https://www.norrska.com/collections/christmas-trees): Tabletop Christmas Tree Decorations: Festive Flair for Any Space Transform your home into a winter wonderland with our delightful collection of tabletop Christmas tree decorations. Perfect for adding festive cheer to smaller spaces, offices, dorm rooms, or as an extra touch of holiday magic in any room, these charming ornaments are designed to adorn your miniature tree with style.
-  Updated: 2026-11-25T12:33:17Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 15
 - [Christmas Villages](https://www.norrska.com/collections/christmas-villages): Crafting the World's Most Fascinating and Magical Christmas Villages Step into a world of enchanting holiday wonder with Norrska, where architectural precision meets festive imagination. Renowned for their exquisite handcrafted paper creations, Norrska brings a unique blend of Nordic design and global inspiration to your Christmas celebrations, creating decorations that are truly fascinating and magical.
-  Updated: 2026-11-29T12:34:57Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 34
 - [Christmas Ornaments](https://www.norrska.com/collections/christmas-ornaments): Bring a touch of artisanal charm and unique character to your holiday display with our exquisite paper mache ornaments. Our paper mache ornaments are more than just baubles; they are miniature works of art that add warmth and personality to any Christmas tree, garland, or festive arrangement. Eco-friendly and beautifully tactile, these ornaments are a testament to the beauty of handmade craftsmanship, promising to become cherished heirlooms for years to come.
-  Updated: 2026-11-27T17:17:02Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 23
 - [Vases & Bowls](https://www.norrska.com/collections/vases-bowls): Vases & Bowls: Elevate Your Every Day Curated by architects to elevate your space, with carefully chosen sustainable materials and craftsmanship. Explore our beautiful selection of vases and bowls, ideal for completing any room. Whether as elegant centrepieces or charming decorative accents, discover the perfect piece to display your favourite flowers or stand alone as a style statement. Find unique textures, colours, and shapes crafted to suit every interior.
-  Updated: 2026-11-20T17:09:46Z
+  Updated: 2026-12-01T12:46:48Z
   Total Products: 18
 - [Paper Chains](https://www.norrska.com/collections/paper-chains): Paper chain garlands are sustainable, endlessly versatile and perfect for wrapping trees, draping mantels, or brightening kids’ rooms with festive cheer.
-  Updated: 2026-11-25T18:41:49Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 5
 - [Greeting Cards](https://www.norrska.com/collections/christmas-cards-stationery)
-  Updated: 2026-11-25T12:33:17Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 19
 - [Candles & Candle Holders](https://www.norrska.com/collections/candles-candle-holders): Are you aware that candles made from paraffin are cleaner than candles made from pure stearin?Vance Kitira Timber® Candles are poured from ‘premium food grade’ paraffin and produced with 100% cotton wicks. This is paraffin  for use in the food industry, fully refined and the cleanest paraffin on the market. A pure and clear paraffin which is completely cleansed for impurities and used in foods like cheese, chocolate and cake etc. The result is a incredible beautiful candle, with a unique warm glow and exceptionel long burn hours.
-  Updated: 2026-11-20T17:09:47Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 6
 - [White Wonderland](https://www.norrska.com/collections/white-wonderland): Experience the breathtaking white elegance of Norrska's all-white Christmas collection. This exquisite lineup allows you to craft a stunningly pure white Christmas scene, featuring architect-designed Christmas villages that bring a touch of sophistication to your decor. Each village is meticulously crafted to showcase intricate details, creating a picturesque winter wonderland. Complement your display with our specially curated Christmas collection to enhance the serene beauty of a white holiday ambience.
-  Updated: 2026-11-29T12:34:57Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 22
 - [Red Christmas](https://www.norrska.com/collections/red-christmas): Explore our enchanting collection of cherry red Christmas villages that beautifully blend timeless tradition with contemporary design. Inspired by the classic essence of a red Christmas, each piece captures the warm, nostalgic spirit of the holiday season while incorporating modern aesthetics and craftsmanship. If you cherish the charm of traditional red decorations, this curated collection is perfect for you, offering a vibrant and festive twist to your holiday decor. Embrace the joy of the season with these stunning pieces that evoke cherished memories and bring a touch of elegance to your Christmas celebrations.
-  Updated: 2026-11-28T12:41:16Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 21
 - [Holly Jolly](https://www.norrska.com/collections/holly-jolly): Experience a Holly Jolly Christmas like never before! This specially curated collection is designed for those seeking the ultimate festive spirit. Packed with vibrant and playful items that evoke joy and inspiration, it captures the essence of youth and enthusiasm. Expect a delightful mix of quirky decorations, cheerful gifts, and uplifting holiday décor that will add a fun twist to your celebrations! Embrace the magic of the season with everything you need to create unforgettable holiday memories.
-  Updated: 2026-11-27T17:17:02Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 28
 - [Nordic Grey](https://www.norrska.com/collections/nordic-grey): Discover Norrska's enchanting classic Nordic Grey Christmas villages, where the beauty of winter comes to life. Each village showcases a harmonious blend of elegant white structures and soft grey accents, creating a tranquil and balanced aesthetic that captures the essence of Nordic design. As you wander through these charming landscapes, you'll be mesmerized by the intricate details of the architecture, the twinkling lights adorning the rooftops, and the gentle contrast between the pure snow and the muted tones of the buildings. Experience the magic of the season as you immerse yourself in this picturesque retreat, perfect for celebrating the festivities in style.
-  Updated: 2026-11-27T01:38:56Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 37
 - [Stationery](https://www.norrska.com/collections/stationery): Stationery items, notebooks, travel journals and cards.
-  Updated: 2026-11-25T12:33:17Z
+  Updated: 2026-12-06T12:26:19Z
   Total Products: 31
 - [Travel Journals](https://www.norrska.com/collections/travel-journals): Unique travel journals with beautifully cut map covers, personalised with your own text. A meaningful gift for anniversaries, honeymoons, weddings, graduations, or any travel lover.
-  Updated: 2026-11-25T12:33:17Z
+  Updated: 2026-12-06T12:26:19Z
   Total Products: 19
 - [Gifts](https://www.norrska.com/collections/gifts)
-  Updated: 2026-11-25T12:33:17Z
+  Updated: 2026-12-06T12:26:19Z
   Total Products: 31
 - [The Bloom Series](https://www.norrska.com/collections/spring-summer-2026): The Bloom Series features a botanical twist, ranging from wildflower patterns to heritage spring floral designs, alongside our signature architect-designed models. Crafted from premium watercolour paper, each house boasts delicate, floral-patterned roofs and our innovative no-glue assembly.
   Updated: 2026-11-05T12:29:14Z
   Total Products: 14
 - [Kids Room](https://www.norrska.com/collections/kids-room): Discover Norrska’s Kids Room Collection. Each piece is thoughtfully curated to inspire little dreamers and spark their imagination. Inspired by timeless tales, the collection brings colour, joy, and a touch of magic into their world.
-  Updated: 2026-11-04T15:54:34Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 8
 - [Architect's Sketchbook](https://www.norrska.com/collections/architects-sketchbook)
-  Updated: 2026-11-25T12:33:17Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 8
 - [Latest Designs](https://www.norrska.com/collections/latest-designs): Fresh from our studio - discover Norrska's newest architect-designed paper decorations. Each piece is handcrafted in England using premium sustainable materials, bringing contemporary Nordic charm to your home.
-  Updated: 2026-11-27T12:45:40Z
+  Updated: 2026-12-03T12:30:06Z
   Total Products: 41
 - [Architectural Forms](https://www.norrska.com/collections/architectural-forms): Designed by architects and crafted from the world's finest and most innovative papers, Norrska's collection offers a unique tactile experience unlike any other material. Discover a world where timeless craftsmanship, sustainability, and contemporary design come together.
-  Updated: 2026-11-27T12:45:40Z
+  Updated: 2026-12-02T12:31:57Z
   Total Products: 35
 - ['O Panaro](https://www.norrska.com/collections/o-panaro): Inspired by Neapolitan architecture, from the neighbourhoods of the Quartieri Spagnoli to the Centro Storico, where the culture of 'o panaro is a huge part of daily life. While no one knows exactly where the tradition started, it's thought to have roots in Roman times as a clever solution to multi-story apartment living. Put simply, by lowering a wicker basket on a rope from your balcony, you can grab your groceries or daily essentials without ever stepping foot outside. It’s incredibly practical, especially for the elderly or anyone with limited mobility.The 'o panaro (Neapolitan for a wicker basket) isn’t just found in Naples, though. You can spot this exact same basket lowering custom right across the Mediterranean—from Italy and Malta to Greece, Turkey, and all the way over to Egypt, especially in Cairo.
-  Updated: 2026-11-23T12:34:25Z
+  Updated: 2026-12-02T12:31:57Z
   Total Products: 9
 - [The Aqueduct](https://www.norrska.com/collections/the-aqueduct): The Aqueduct Vase Series Inspired by Roman architecture, this new vase collection is designed to elevate dry flowers in an upright, sculptural form. Crafted from a blend of wood and natural pulp, each piece carries a subtle, beautiful wood fragrance that gently fills the room with a fresh, calming scent.
-  Updated: 2026-11-07T22:20:27Z
+  Updated: 2026-12-01T12:46:48Z
   Total Products: 4
 - [Architecture Collection](https://www.norrska.com/collections/architecture-collection): Explore distinctive architectural designs inspired by iconic buildings, urban landscapes and modernist forms. Thoughtfully crafted pieces that bring architectural beauty into your home.
-  Updated: 2026-11-27T12:45:40Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 48
 - [New York, New York](https://www.norrska.com/collections/new-york-new-york): Inspired by New York’s iconic skyline after dark, the New York Lanterns are available in two distinct colourways, each capturing a different side of the city. Rooftop is built around deep navy and darker tones, with subtly shimmering papers that reflect the atmosphere of the city at night. Jazz Club takes a warmer direction, combining rich oranges and greens to evoke the intimate, inviting mood of New York’s jazz clubs and their late-night melodies. Two palettes, two different characters of New York.
   Updated: 2026-11-27T12:45:40Z
   Total Products: 8
 - [Celestial Wonders](https://www.norrska.com/collections/celestial-wonders): Discover a world of celestial-inspired decorations, where imaginative designs and intricate details bring a little magic to your home.
-  Updated: 2026-11-27T17:17:02Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 21
 - [Christmas Homeware](https://www.norrska.com/collections/christmas-homeware)
-  Updated: 2026-11-20T17:09:47Z
+  Updated: 2026-12-04T12:33:49Z
   Total Products: 8
 - [All Designs](https://www.norrska.com/collections/all): Explore all our designs, from architectural home décor and decorative lanterns to journals and unique paper creations. Discover something special for your home or as a thoughtful gift.
-  Updated: 2026-11-29T12:34:57Z
-  Total Products: 172
+  Updated: 2026-12-06T12:26:19Z
+  Total Products: 166
 - [Limited Time Offers](https://www.norrska.com/collections/limited-time-offers): Our only offers of the year. Discover selected Norrska designs at special prices, available for a short time and in limited quantities. If you’ve had your eye on a particular piece, this is the moment to make it yours. Our limited edition artworks are excluded from all offers and are never discounted.
-  Updated: 2026-11-29T12:34:57Z
+  Updated: 2026-12-05T12:27:36Z
   Total Products: 41
 
 ## Blogs
