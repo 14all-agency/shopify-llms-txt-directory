@@ -6,14 +6,14 @@
 - Timezone: America/New_York
 - Created At: 2025-09-11T10:54:23Z
 - Contact Email: neha.kwatra176@gmail.com
-- Updated At: 2026-11-30T00:24:31.775Z
+- Updated At: 2026-12-07T00:27:32.027Z
 
 IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our entire skincare range at Lazy Lizard Skincare. This limited-time  applies automatically at checkout.
 
 ## Products
 
 - [SPF 30 Brightening Lip Balm for Dark Lips | Lazy Lizard](https://lazylizardcare.com/products/luxe-lip-balm-5gm): Fade pigmentation and smoker's lips with our SPF 30 brightening lip balm. Locks in moisture, repairs UV damage, and restores natural lip color. Shop now!
-  Updated: 2026-11-22T21:36:31Z
+  Updated: 2026-12-01T11:57:36Z
   Vendor: LazyLizard-skincare
   Product Type: lip Balm
   Availability: Available
@@ -39,7 +39,7 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
     Availability: Available
     Price: ₹849.00 INR
 - [PDRN Boba Cream for Skin Repair Dark Spots & Anti Aging | Lazy Lizard](https://lazylizardcare.com/products/lazy-lizard-boba-cream-55gm): Fades dark spots, repairs skin barrier & gives 72-hr hydration. Korean PDRN Boba Cream with 10% Niacinamide, Vitamin C & Rice Ferment for glass-skin glow.
-  Updated: 2026-11-27T07:34:07Z
+  Updated: 2026-12-01T11:57:36Z
   Vendor: LazyLizard-skincare
   Product Type: Face cream
   Availability: Available
@@ -76,53 +76,53 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/IMG_1507.png?v=1794981245
   Price: ₹555.00 INR
 - [Lazy Lizard Loot Box – 10-in-1 Korean Skincare & Glow Gift Set](https://lazylizardcare.com/products/rakhi-glow-skincare-hamper): Get glass-skin glow inside & out with Lazy Lizard’s 10-in-1 Loot Box: Korean PDRN Toner, Serum & Boba Cream, Collagen Mask, Glutathione Fizz, Gua Sha & more.
-  Updated: 2026-11-17T19:31:10Z
+  Updated: 2026-11-30T18:22:12Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/IMG_8058.png?v=1794401168
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/loot_box_555a9efb-c6ce-490f-9d29-02946b95f909.png?v=1796019682
   Price: ₹2,999.00 INR
 - [Mess Less Glow More Hamper – 7-in-1 Korean Skincare & Gua Sha Set](https://lazylizardcare.com/products/glow-sculpt-hamper): Get effortless glass-skin glow with Lazy Lizard’s 7-piece hamper: PDRN Boba Cream, Twin Fusion Toner, Collagen Mask, SPF 30 Lip Balm, Acne Patches & Gua Sha.
-  Updated: 2026-11-17T07:47:20Z
+  Updated: 2026-12-03T07:31:58Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/mess_less_glow_more.png?v=1792332910
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Mess_Less_Glow_More_Hamper.png?v=1796019836
   Price: ₹1,899.00 INR
 - [Chill Mode On Gift Set – 6-in-1 Inside-Out Glow & Self-Care Kit](https://lazylizardcare.com/products/sip-glow-gift-set): Unwind & glow inside out with Lazy Lizard’s 6-piece Chill Mode On Gift Set: Liposomal Glutathione Fizz, Collagen Mask, SPF 30 Lip Balm, Acne Patches & Mug.
-  Updated: 2026-11-17T07:49:05Z
+  Updated: 2026-12-03T08:39:17Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/chill_mode_on_5eee819b-3fcd-480c-b0b4-5bf9a6d423ad.png?v=1792332914
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Chill_Mode_On_Gift_Set.png?v=1796020214
   Price: ₹1,249.00 INR
 - [Slay Without Delay Gift Hamper – 6-in-1 Sculpt & Glow Kit](https://lazylizardcare.com/products/boba-set-1): Sculpt, hydrate & glow with Lazy Lizard’s 6-piece Slay Without Delay Gift Hamper: Stainless Steel Gua Sha, Twin Fusion Toner, Collagen Mask, Lip Balm & more.
-  Updated: 2026-11-19T05:55:35Z
+  Updated: 2026-12-03T09:04:22Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Slay_Without_Delay_Gift_Hamper.png?v=1792332915
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Slay_Without_Delay_Gift_Hamper_d09946b7-b78a-4b3c-89a0-0e2676b50d67.png?v=1796021154
   Price: ₹1,349.00 INR
 - [Glowzilla Gift Hamper – 6-in-1 Korean Skincare & Gua Sha Set](https://lazylizardcare.com/products/pink-glow-gift-hamper): Get glass-skin glow with Lazy Lizard’s 6-piece Glowzilla Gift Hamper: PDRN Boba Cream, Twin Fusion Toner, Collagen Mask, SPF 30 Lip Balm, Gua Sha & Eye Mask.
-  Updated: 2026-11-17T07:55:15Z
+  Updated: 2026-12-03T09:51:49Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/glowzilla.png?v=1794401168
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Glowzilla_Gift_Hamper_3f055b40-651f-4108-a7b3-f54106a6d4c8.png?v=1796021256
   Price: ₹1,499.00 INR
 - [No Stress Just Impress Gift Hamper – 4-in-1 Barrier & Acne Kit](https://lazylizardcare.com/products/pretty-pimple-care-duo): Repair your barrier & calm breakouts with Lazy Lizard’s 4-piece hamper: PDRN Boba Cream, Hydrocolloid Acne Patches, Overnight Collagen Mask & Cotton Eye Mask.
-  Updated: 2026-11-17T07:58:00Z
+  Updated: 2026-12-03T08:08:05Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/No_Stress_Just_Impress_Gift_Hamper.png?v=1792332914
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/No_Stress_Just_Impress_Gift_Hamper_898a2474-a8ac-498d-b2b9-c37a81f1989f.png?v=1796022963
   Price: ₹1,099.00 INR
 - [No Drama Just Glow Hamper – 5-in-1 Glass Skin & Acne Gift Set](https://lazylizardcare.com/products/blush-glow-essentials-hamper): Get instant glass-skin glow with Lazy Lizard’s 5-piece No Drama Just Glow Hamper: Twin Fusion Toner, 36 Acne Patches, Sheet Mask, Silk Sleep Mask & Lip Balm.
-  Updated: 2026-11-17T08:06:51Z
+  Updated: 2026-12-03T07:16:39Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/No_Drama_Just_Glow_Hamper.png?v=1792332914
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/No_Drama_Just_Glow_Hamper_8f352390-1aed-4bda-bc1b-bf3b804e5db4.png?v=1796019415
   Price: ₹799.00 INR
 - [Minimalist Aesthetic Line Art Ceramic Coffee Mug – 350ml](https://lazylizardcare.com/products/minimalist-aesthetic-line-art-ceramic-coffee-mug-350ml): Elevate your daily coffee, matcha, or tea ritual with Lazy Lizard’s 350ml Minimalist Line Art Ceramic Mug. Microwave & dishwasher safe in 5 chic designs.
   Updated: 2026-11-17T08:08:40Z
@@ -151,14 +151,14 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
     Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Gemini_Generated_Image_v3gsbwv3gsbwv3gs.png?v=1788935646
     Price: ₹299.00 INR
 - [Hydrocolloid Acne Pimple Patches (36 Patches) | Lazy Lizard](https://lazylizardcare.com/products/hydrocolloid-acne-pimple-patches): Flatten active pimples overnight without scarring with Lazy Lizard’s 36 Ultra-Thin Hydrocolloid Acne Patches (8mm & 12mm). Waterproof & invisible under makeup.
-  Updated: 2026-11-17T08:10:15Z
+  Updated: 2026-12-04T13:26:12Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Acne_Pimple_patch.png?v=1788935646
   Price: ₹150.00 INR
 - [Overnight Bio-Collagen Real Deep Mask](https://lazylizardcare.com/products/bio-collagen-real-deep-mask): Transform tired, dull skin overnight with the Bio-Collagen Real Deep Mask. Formulated with oligo-hyaluronic acid, low-molecular collagen, and probiotic galactomyces, this hydrogel mask penetrates deeply to boost elasticity, refine enlarged pores, and restore an intense dewy glow while you sleep. 💧 Deep Hydration Oligo-Hyaluronic ✨ Firming & Lift Low-Molecular Collagen 🔬 Pore Minimizing Galactomyces Ferment 🌙 Overnight Care Turns Transparent Key Benefits Visible Ingredient Absorption: Mask gradually turns transparent as active serums absorb completely into the skin. High-Potency Active Complex: Infused with 50,000 ppm Galactomyces, 50,000 ppm Hyaluronic Acid solution, and 50,000 ppm Collagen. Barrier Strengthening: Restores moisture levels and improves skin texture and elasticity. How to Use After cleansing and toning, prepare skin with your regular serum or ampoule. Apply the bottom half of the mask first around the mouth, then align the top half over eyes and forehead. Leave on for 3–4 hours or overnight until the mask becomes completely transparent. Gently remove and pat remaining essence. Net Weight: 34g / 1.19 oz | Single Sheet Hydrogel Mask | Suitable for all skin types.
-  Updated: 2026-11-28T15:17:56Z
+  Updated: 2026-12-02T05:43:56Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
@@ -179,20 +179,20 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/IMG_1506.png?v=1794981247
   Price: ₹299.00 INR
 - [Glazed & Unfiltered Hamper – 6-in-1 Korean Glass-Skin Gift Box](https://lazylizardcare.com/products/serum): Get glass-skin glow with Lazy Lizard’s 6-piece Glazed & Unfiltered Hamper: PDRN Serum, Boba Cream, Sheet Mask, SPF 30 Lip Balm, Acne Patches & Cotton Eye Mask.
-  Updated: 2026-11-17T08:14:40Z
+  Updated: 2026-12-03T10:36:19Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Glazed_Unfiltered_hamper.png?v=1792332915
+  Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Glazed_Unfiltered_hamper_6a9031e7-a3a7-43c9-b251-427c86c20564.png?v=1796023061
   Price: ₹1,599.00 INR
 
 ## Collections
 
 - [Home page](https://lazylizardcare.com/collections/frontpage)
-  Updated: 2026-11-27T12:17:33Z
+  Updated: 2026-12-02T12:20:11Z
   Total Products: 2
 - [Skin Toner](https://lazylizardcare.com/collections/skin-toner)
-  Updated: 2026-11-17T07:27:33Z
+  Updated: 2026-12-02T12:20:11Z
   Total Products: 1
 - [Serum](https://lazylizardcare.com/collections/serum)
   Updated: 2026-11-27T12:17:33Z
@@ -201,10 +201,10 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
   Updated: 2026-10-07T11:19:46Z
   Total Products: 1
 - [Lip Balm](https://lazylizardcare.com/collections/lip-balm)
-  Updated: 2026-11-17T07:27:33Z
+  Updated: 2026-12-02T12:20:11Z
   Total Products: 1
 - [Lazy Lizard Products](https://lazylizardcare.com/collections/feature-product-01)
-  Updated: 2026-11-27T12:17:33Z
+  Updated: 2026-12-02T12:20:11Z
   Total Products: 7
 - [Feature Product -02](https://lazylizardcare.com/collections/feature-product-02)
   Updated: 2026-11-27T12:17:33Z
@@ -216,13 +216,13 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
   Updated: 2026-10-12T09:46:23Z
   Total Products: 1
 - [Skin Care Essentials](https://lazylizardcare.com/collections/skin-care-essentials)
-  Updated: 2026-11-29T12:22:08Z
+  Updated: 2026-12-05T12:23:48Z
   Total Products: 4
 - [Lazy Lizard Products + Skincare essentials](https://lazylizardcare.com/collections/lazy-lizard-products-skincare-essentials)
-  Updated: 2026-11-29T12:22:08Z
+  Updated: 2026-12-05T12:23:48Z
   Total Products: 8
 - [Most loved Collection](https://lazylizardcare.com/collections/most-loved-collection)
-  Updated: 2026-11-29T12:22:08Z
+  Updated: 2026-12-05T12:23:48Z
   Total Products: 10
 
 ## Blogs
@@ -493,6 +493,18 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
   - [Best pH-Balanced Facewash – Why Skin-Friendly Cleansing Matters](https://lazylizardcare.com/blogs/news/best-ph-balanced-facewash-why-skin-friendly-cleansing-matters)
     Updated: 2026-11-28T23:39:19Z
     Author: NESHVARYA CONSUMER(OPC) PRIVATE LIMITED
+  - [Best Facewash in India - Meet Lazy Lizard's Vegan PDRN Matcha & Ceramides Facewash](https://lazylizardcare.com/blogs/news/best-facewash-in-india-meet-lazy-lizards-vegan-pdrn-matcha-ceramides-facewash)
+    Updated: 2026-12-05T06:55:10Z
+    Author: NESHVARYA CONSUMER(OPC) PRIVATE LIMITED
+  - [Best Facewash for Daily Use - Why Your Everyday Cleanser Matters](https://lazylizardcare.com/blogs/news/best-facewash-for-daily-use-why-your-everyday-cleanser-matters)
+    Updated: 2026-12-05T07:06:46Z
+    Author: NESHVARYA CONSUMER(OPC) PRIVATE LIMITED
+  - [Best Facewash for Dry Skin – Why Hydration Starts with Cleansing](https://lazylizardcare.com/blogs/news/best-facewash-for-dry-skin-why-hydration-starts-with-cleansing)
+    Updated: 2026-12-05T07:22:06Z
+    Author: NESHVARYA CONSUMER(OPC) PRIVATE LIMITED
+  - [Best Facewash for Oily Skin - Cleanse Without Overdoing It](https://lazylizardcare.com/blogs/news/best-facewash-for-oily-skin-cleanse-without-overdoing-it)
+    Updated: 2026-12-05T07:26:25Z
+    Author: NESHVARYA CONSUMER(OPC) PRIVATE LIMITED
 - [Yoga](https://lazylizardcare.com/blogs/yoga)
   - [Solving Common Yoga Injuries and Perfecting Your Practice](https://lazylizardcare.com/blogs/yoga/solving-common-yoga-injuries-and-perfecting-your-practice): Solving Common Yoga Injuries and Perfecting Your Practice
     Updated: 2026-10-09T23:04:29Z
@@ -550,6 +562,9 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
     Author: Meenakshi Chaudhary
   - [How to Tackle Core Weakness and Build Stability with Yoga](https://lazylizardcare.com/blogs/yoga/how-to-tackle-core-weakness-and-build-stability-with-yoga): How to Tackle Core Weakness and Build Stability with Yoga
     Updated: 2026-11-26T21:00:08Z
+    Author: Meenakshi Chaudhary
+  - [Addressing Hip Mobility Challenges with Expert Yoga Poses](https://lazylizardcare.com/blogs/yoga/addressing-hip-mobility-challenges-with-expert-yoga-poses): Addressing Hip Mobility Challenges with Expert Yoga Poses
+    Updated: 2026-12-05T06:28:10Z
     Author: Meenakshi Chaudhary
 
 ## Store Pages
