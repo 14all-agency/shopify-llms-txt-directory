@@ -6,12 +6,12 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2022-06-03T13:54:40Z
 - Contact Email: hello@vaerupcycled.com
-- Updated At: 2026-11-30T00:24:10.766Z
+- Updated At: 2026-12-07T00:25:17.487Z
 
 ## Products
 
 - [Blue Phoenix Upcycled Sneakers - Buy online in the VAER webshop](https://vaerupcycled.com/products/blue-phoenix): Blue Sneakers made from repurposed jeans! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these shoes to be as sustainable as possible.
-  Updated: 2026-09-25T11:40:36Z
+  Updated: 2026-12-01T20:31:36Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: kr 950.00 DKK
 - [Black Phoenix Upcycled Sneakers | Recycled, Natural](https://vaerupcycled.com/products/black-phoenix): Vegan sneakers made in Portugal from upcycled jeans and tablecloths. Lightweight, comfortable and designed for everyday wear by VAER.
-  Updated: 2026-09-14T06:19:30Z
+  Updated: 2026-12-05T21:07:26Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -95,7 +95,7 @@
     Availability: Available
     Price: kr 950.00 DKK
 - [VAER gift cardVAER Gift Card | Upcycled Sneakers](https://vaerupcycled.com/products/vaer-gift-card): Give the gift of choice with a VAER gift card, redeemable online for upcycled sneakers made from repurposed materials.
-  Updated: 2026-09-14T06:19:31Z
+  Updated: 2026-12-01T20:31:30Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -134,7 +134,7 @@
     Availability: Available
     Price: kr 750.00 DKK
 - [Green/Black Phoenix Upcycled Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/green-black): Made in Portugal from discarded German Europcar uniforms! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-09-14T06:19:31Z
+  Updated: 2026-12-01T20:31:31Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -176,7 +176,7 @@
     Availability: Available
     Price: kr 950.00 DKK
 - [Green/White Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/green-white): Made in Portugal from discarded German Europcar uniforms! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-09-14T06:19:31Z
+  Updated: 2026-12-01T20:31:33Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -260,7 +260,7 @@
     Availability: Available
     Price: kr 75.00 DKK
 - [NEW: Sand Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/sand-phoenix): Made in Portugal from upcycled workwear! Embrace understated elegance with these vegan and circular sneakers, a harmonious blend of dusty tones and conscious craftsmanship. Made from durable materials that are primarily upcycled, recycled or natural - we have designed these shoes to be as sustainable as possible.
-  Updated: 2026-09-21T11:37:45Z
+  Updated: 2026-12-01T20:31:35Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -309,7 +309,7 @@
   Image: https://cdn.shopify.com/s/files/1/0645/4145/8647/files/01-DenimWhirlVAERUpcycledCap.png?v=1713795343
   Price: kr 350.00 DKK
 - [STARK Yellow Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/stark-yellow-phoenix): VAER x STARK sneakers made from repurposed workwear! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-10-16T14:42:11Z
+  Updated: 2026-12-01T20:31:40Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -351,7 +351,7 @@
     Availability: Not Available
     Price: kr 500.00 DKK
 - [STARK Orange Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/stark-orange-phoenix): Orange VAER x STARK sneakers from repurposed workwear! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-11-27T14:07:25Z
+  Updated: 2026-12-01T20:31:39Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -393,7 +393,7 @@
     Availability: Available
     Price: kr 500.00 DKK
 - [STARK Orange/Blue Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/stark-orange-blue-phoenix): Orange and Blue VAER x STARK sneakers made from upcycled workwear! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-11-13T16:10:30Z
+  Updated: 2026-12-01T20:31:39Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -438,7 +438,7 @@
     Availability: Available
     Price: kr 500.00 DKK
 - [STARK Blue/Orange Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/stark-blue-orange-phoenix): Made from repurposed STARK workwear! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-11-08T16:21:16Z
+  Updated: 2026-12-01T20:31:39Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -483,7 +483,7 @@
     Availability: Available
     Price: kr 500.00 DKK
 - [STARK Black Orange Phoenix Sneaker - Buy online in the VAER webshop](https://vaerupcycled.com/products/stark-black-orange-phoenix): Made from upcycled STARK workwear! Made from durable materials that are primarily upcycled, recycled or natural - we have designed these circular shoes to be as sustainable as possible.
-  Updated: 2026-11-27T00:00:26Z
+  Updated: 2026-12-01T20:31:38Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -573,10 +573,10 @@
 ## Collections
 
 - [Upcycled sneakers](https://vaerupcycled.com/collections/shop): Shop VAER’s upcycled and recycled sneakers, made from discarded jeans and workwear. Each pair is unique and made for everyday comfort.
-  Updated: 2026-11-28T12:13:33Z
+  Updated: 2026-12-06T12:08:57Z
   Total Products: 16
 - [Phoenix](https://vaerupcycled.com/collections/phoenix): Explore VAER’s Phoenix sneakers in distinctive colourways, with bold designs so that you stand out as a sustainability hero. Each sneaker is unique.
-  Updated: 2026-11-28T12:13:33Z
+  Updated: 2026-12-06T12:08:57Z
   Total Products: 13
 - [Gro](https://vaerupcycled.com/collections/gro): Gro sneakers made from upcycled textile waste and recycled materials.
   Updated: 2026-09-20T11:07:41Z
@@ -597,7 +597,7 @@
   Updated: 2026-11-28T12:13:33Z
   Total Products: 5
 - [All sneakers](https://vaerupcycled.com/collections/all-sneakers): Explore VAER’s upcycled and recycled sneakers, made from discarded jeans and workwear. Each pair is unique, comfortable and made for everyday wear.
-  Updated: 2026-11-28T12:13:33Z
+  Updated: 2026-12-06T12:08:57Z
   Total Products: 13
 
 ## Blogs
@@ -699,8 +699,6 @@
   Updated: 2024-05-08T14:01:26Z
 - [Upcycled products](https://vaerupcycled.com/pages/products)
   Updated: 2024-07-23T10:53:19Z
-- [Sublimation printing on upcycled textile roll](https://vaerupcycled.com/pages/sublimation-printing-on-upcycled-textile-roll)
-  Updated: 2024-07-31T13:48:02Z
 - [VAER x O Days](https://vaerupcycled.com/pages/vaer-x-o-days)
   Updated: 2025-04-03T08:28:42Z
 - [VAER x Folkekirkens Nødhjælp](https://vaerupcycled.com/pages/vaer-x-folkekirkens-nodhjaelp)
@@ -709,6 +707,10 @@
   Updated: 2026-09-23T09:05:46Z
 - [Custom collabs](https://vaerupcycled.com/pages/custom-collabs)
   Updated: 2026-10-26T14:25:03Z
+- [Track Your Order | VAER](https://vaerupcycled.com/pages/track-your-order): Your next chapter with VAER is on its way. Here’s how to follow your order, from our hands to yours.Check your order securelyView your ordersSign i...
+  Updated: 2026-12-04T06:41:12Z
+- [VAER x Your Brand - Custom Upcycled Textile Print](https://vaerupcycled.com/pages/upcycled-textile-print)
+  Updated: 2026-12-04T06:55:33Z
 
 ## Optional
 
