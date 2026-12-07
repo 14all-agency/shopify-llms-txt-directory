@@ -10,7 +10,7 @@
 - Contact Email: sales@silkplantscanada.com
 - Contact Phone: 18778147455
 - Address: 599 Clifton Road
-- Updated At: 2026-11-30T00:42:09.692Z
+- Updated At: 2026-12-07T00:42:56.218Z
 
 ## Products
 
@@ -50,7 +50,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/4-Foot-Artificial-Silk-Fig-Bush-on-Natural-Wood-with-Green-Leaves-Silk-Plants-Canada-1663707124.jpg?v=1764034520
   Price: $169.99 CAD
 - [34 Inch Artificial Silk Trailing Spider Plant | Canada](https://www.silkplantscanada.com/products/34-inch-artificial-silk-spider-plant-trailing-with-baby-spiders): Shop 34 inch Artificial Silk Spider Plant Trailing with Baby Spiders for realistic, maintenance-free greenery. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-27T14:17:28Z
+  Updated: 2026-12-02T00:14:30Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -113,7 +113,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/9-inch-Artificial-PVC-Cedar-Bonsai-in-Deco-Container-Silk-Plants-Canada-1659981131.jpg?v=1743712007
   Price: $49.99 CAD
 - [20 Inch UV-Rated Artificial Boxwood Privacy Panel | Canada](https://www.silkplantscanada.com/products/20-inch-boxwood-privacy-panel): Shop a 20-inch UV-rated artificial boxwood privacy panel for green walls, screens and backdrops. Available from Silk Plants Canada.
-  Updated: 2026-11-26T04:57:17Z
+  Updated: 2026-12-04T00:30:59Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -162,7 +162,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/5-Foot-Artificial-Silk-Camellia-Tree--Natural-Wood-Silk-Plants-Canada-1659218993.jpg?v=1765138311
   Price: $249.99 CAD
 - [6 Foot Artificial Silk Fig Topiary Tree – Green Leaves | Canada](https://www.silkplantscanada.com/products/6-foot-artificial-silk-fig-topiary-tree-made-on-wood-green-leaves): 6 foot artificial silk fig topiary with two-tone green leaves, custom made in Canada on natural wood and potted with natural moss. Maintenance-free.
-  Updated: 2026-11-26T19:17:26Z
+  Updated: 2026-12-03T21:45:51Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Trees
   Availability: Available
@@ -225,7 +225,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/5_Foot_Artificial_Silk_Dragon_Tree_Custom_Made_on_Natural_Wood.png?v=1792697835
   Price: $149.99 CAD
 - [6 ft Silk Dragon Tree on Natural Wood | Silk Plants Canada](https://www.silkplantscanada.com/products/6-foot-artificial-silk-dragon-tree-custom-made-on-natural-wood): A 6 ft artificial silk dragon tree custom made in Canada on natural wood. About 30–36 in wide, potted with natural moss. Ships by courier from Kelowna, BC.
-  Updated: 2026-11-20T22:32:57Z
+  Updated: 2026-12-02T20:20:37Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Trees
   Availability: Available
@@ -246,7 +246,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/6-Foot-Artificial-PVC-Cedar-Spiral-Topiary-for-Indoor-and-Outdoor-Silk-Plants-Canada-1687367307826.jpg?v=1721221829
   Price: $399.99 CAD
 - [6 Foot Artificial Silk Peach Tree Custom Made on Natural Wood | Canada](https://www.silkplantscanada.com/products/6-foot-artificial-silk-peach-tree-custom-made-on-natural-wood): 6 foot artificial silk peach tree with peach accents, custom made in Canada on natural wood. About 36 in wide, potted with natural moss. For home décor.
-  Updated: 2026-11-26T20:50:25Z
+  Updated: 2026-12-03T22:59:43Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Trees
   Availability: Available
@@ -267,7 +267,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/7-Foot--Artificial-Silk-Camellia-Tree--on-Natural-Wood-Silk-Plants-Canada-1659219232.jpg?v=1765208677
   Price: $449.99 CAD
 - [22 Inch Artificial Silk Rubber Plant with Real Touch Leaves | Canada](https://www.silkplantscanada.com/products/22-inch-artificial-silk-rubber-plant): Shop 22 Inch Artificial Silk Rubber Plant with Real Touch Leaves. Available in Canada from Silk Plants Canada for residential, office and commercial decorating.
-  Updated: 2026-11-27T18:35:31Z
+  Updated: 2026-12-02T00:42:31Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -323,7 +323,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/Half-Wall-Rattan-Basket-with-Metal-Frame-Accessory-Silk-Plants-Canada-1659716460.jpg?v=1741568812
   Price: $19.99 CAD
 - [7 ft Silk Maple Tree on Natural Wood | Silk Plants Canada](https://www.silkplantscanada.com/products/7-foot-artificial-silk-canadian-maple-tree-custom-made-on-natural-wood): A 7 ft artificial silk maple tree custom made in Canada on natural wood. About 42 in wide, potted with natural moss. Ships by courier from Kelowna, BC.
-  Updated: 2026-11-20T22:32:55Z
+  Updated: 2026-12-04T00:49:29Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Trees
   Availability: Available
@@ -351,7 +351,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/Artificial-PVC-Tillandansia-Plant-Silk-Plants-Canada-1663798582.jpg?v=1741497562
   Price: $89.99 CAD
 - [Artificial PVC Column Cactus Arrangement | Canada](https://www.silkplantscanada.com/products/artificial-pvc-column-cactus-arrangement): Shop Artificial PVC Column Cactus Arrangement for maintenance-free home, office and commercial décor. Available from Silk Plants Canada.
-  Updated: 2026-11-27T14:17:27Z
+  Updated: 2026-12-05T01:12:46Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -365,7 +365,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/5-Foot-Artificial-Silk-Silver-Birch-Tree-Custom-Made-on-Natural-Wood-Silk-Plants-Canada-1687367430828.jpg?v=1765180050
   Price: $249.99 CAD
 - [6 Foot Artificial Silk English Ivy Garland | Canada](https://www.silkplantscanada.com/products/6-foot-artificial-silk-english-ivy-garland): Shop 6 Foot Artificial Silk English Ivy Garland for realistic, maintenance-free greenery. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-27T14:15:52Z
+  Updated: 2026-12-04T00:48:41Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -407,14 +407,14 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/32-inch-Artificial--PVC-Zebra-Grass-Bush-for-Indoor-and-Outdoor-Silk-Plants-Canada-1663797497.jpg?v=1742188122
   Price: $19.99 CAD
 - [19 in Silk Philodendron in Rattan Container | Canada](https://www.silkplantscanada.com/products/19-inch-artificial-silk-philodendron-plant-in-rattan-container): 19 inch artificial silk philodendron with about 24 dark green leaves in a rattan container with metal rim, finished with natural moss. Silk Plants Canada.
-  Updated: 2026-11-26T19:12:00Z
+  Updated: 2026-12-02T21:08:50Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/Artificial-Silk-Philodendron-in-Rattan-Container-Silk-Plants-Canada-1663797468.jpg?v=1764788081
   Price: $49.99 CAD
 - [60 Inch Artificial PVC Pampas Grass | Canada](https://www.silkplantscanada.com/products/60-inch-artificial-pvc-pampus-grass-for-indoor-and-outdoor): Shop 60 Inch Artificial PVC Pampas Grass for maintenance-free home, office and commercial displays. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-22T04:25:26Z
+  Updated: 2026-12-03T23:34:07Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -435,7 +435,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/14--inch-Chocolate-Brown-Metal-Container-with-Stand-Silk-Plants-Canada-1663797356.jpg?v=1763993996
   Price: $49.99 CAD
 - [Artificial PVC Zebra Grass Arrangement in Metal Container | Canada](https://www.silkplantscanada.com/products/artificial-pvc-zebra-grass-arranged-in-metal-container): Shop Artificial PVC Zebra Grass Arrangement in Metal Container for maintenance-free home, office and commercial décor. Available from Silk Plants Canada.
-  Updated: 2026-11-27T14:17:26Z
+  Updated: 2026-12-06T14:33:04Z
   Vendor: Silk Plants Canada
   Product Type: Zebra Grass
   Availability: Available
@@ -456,7 +456,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/30-inch-Artificial-PVC-Water-Grass-Dark-Brown-for-Indoor-and-Outdoor-Silk-Plants-Canada-1663796840.jpg?v=1764034254
   Price: $11.99 CAD
 - [41 Inch Artificial PVC Snake Plant – 2 Plants in One Pot | Canada](https://www.silkplantscanada.com/products/41-inch-artificial-pvc-snake-plant-x-2-plant-per-pot): Shop 41 Inch Artificial PVC Snake Plant – 2 Plants in One Pot. Available in Canada from Silk Plants Canada for residential, office and commercial decorating.
-  Updated: 2026-11-20T22:32:55Z
+  Updated: 2026-12-03T22:59:54Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -505,14 +505,14 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/30-inch-Artificial-PVC-Water-Grass-Sage-for-Indoor-and-Outdoor-Silk-Plants-Canada-1663796104.jpg?v=1764034257
   Price: $11.99 CAD
 - [25 in Artificial Silk Sago Palm Bush | Silk Plants Canada](https://www.silkplantscanada.com/products/25-inch-artificial-silk-sago-palm-bush): A 25 in artificial silk sago palm bush with dark green leaves around a brown centre crown, about 32 in wide. Potted with natural moss.
-  Updated: 2026-11-27T11:04:36Z
+  Updated: 2026-12-05T00:48:58Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Palms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/25-inch-Artificial-Silk-Sago-Palm-Bush---Silk-Plants-Canada-Silk-Plants-Canada-1687367496205.jpg?v=1764809684
   Price: $29.99 CAD
 - [19 Inch Artificial Silk Finger Aralia Plant | Canada](https://www.silkplantscanada.com/products/19-inch-artificial-silk-finger-aralia-plant): Shop 19 inch Artificial Silk Finger Aralia Plant for Home or Office. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-17T17:52:01Z
+  Updated: 2026-12-02T00:16:27Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -603,21 +603,21 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/6-inch-Moss-Balls-Set-of-3-Balls-Silk-Plants-Canada-1663357658.jpg?v=1795281269
   Price: $9.99 CAD
 - [8 ft Silk Areca Palm with Metal Stand | Silk Plants Canada](https://www.silkplantscanada.com/products/8-foot-artificial-areca-palm-tree): An 8 ft artificial silk areca palm with a broad canopy about 48 in wide and a metal stand. Ships by courier in 2 boxes from Kelowna, BC.
-  Updated: 2026-11-22T04:51:37Z
+  Updated: 2026-12-03T05:21:56Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Palms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/8-Foot-Artificial-Silk-Areca-Palm-Tree-with-Metal-Plant-Stand-Silk-Plants-Canada-1658529409.jpg?v=1741843836
   Price: $349.99 CAD
 - [23 Inch Artificial PVC Mountain Fern | Canada](https://www.silkplantscanada.com/products/artificial-pvc-mountain-fern-pvc): Shop 23 Inch Artificial PVC Mountain Fern for maintenance-free residential, office and commercial decorating. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-17T17:52:04Z
+  Updated: 2026-12-02T22:04:05Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/Artificial-PVC-Mountain-Fern-PVC-Silk-Plants-Canada-1658526733.jpg?v=1764809590
   Price: $79.99 CAD
 - [40 Inch Artificial Onion Grass in Metal Container | Canada](https://www.silkplantscanada.com/products/artificial-pvc-onion-grass-arranged-in-a-decorative-metal-container): 40 inch artificial PVC onion grass arranged in a decorative metal container. A ready-to-display, maintenance-free accent. Silk Plants Canada.
-  Updated: 2026-11-27T14:17:25Z
+  Updated: 2026-12-06T12:16:48Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -631,14 +631,14 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/60-inch-Artificial-PVC-Dracaena-Plant-Silk-Plants-Canada-1658521217_59df8c5a-e110-49e2-9b13-b6de4119ccbe.jpg?v=1793830613
   Price: $99.99 CAD
 - [31 Inch Artificial Silk Sage Ivy | Canada](https://www.silkplantscanada.com/products/31-inch-artificial-silk-sage-ivy-medium-for-home-or-office): Shop 31 Inch Artificial Silk Sage Ivy for maintenance-free trailing greenery for home, office and protected outdoor décor. Available from Silk Plants Canada.
-  Updated: 2026-11-27T14:15:50Z
+  Updated: 2026-12-04T00:41:38Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/31-inch-Artificial-Silk-Sage-Ivy-Medium-Silk-Plants-Canada-1658506638.jpg?v=1741674676
   Price: $39.99 CAD
 - [6 ft Silk Birch Tree on Natural Wood | Silk Plants Canada](https://www.silkplantscanada.com/products/6-foot-artificial-silk-birch-tree-custom-made-on-natural-wood): A 6 ft artificial silk birch tree custom made in Canada on natural wood. About 18 by 36 in, potted with natural moss. Ships by courier from Kelowna, BC.
-  Updated: 2026-11-17T17:52:05Z
+  Updated: 2026-12-02T19:17:00Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Trees
   Availability: Available
@@ -722,7 +722,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/21-inch-Artificial-Plastic-Grass-Bush-Plant-Green-for-Indoor-Outdoor-Silk-Plants-Canada-1659042666.jpg?v=1764032888
   Price: $12.99 CAD
 - [20 Inch Artificial Silk Wisteria Branch – Lavender | Canada](https://www.silkplantscanada.com/products/20-inch-artificial-silk-wisteria-branch-x-5-blooming-stems-in-lavender): Shop a 20 Inch Artificial Silk Wisteria Branch with five blooming lavender stems for vases and arrangements from Silk Plants Canada.
-  Updated: 2026-11-27T14:16:23Z
+  Updated: 2026-12-02T20:13:31Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -743,7 +743,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/35-inch-Artificial-PVC-Peppermint-Leaf-Trailing-Bush-Vine-Silk-Plants-Canada-1658955285.jpg?v=1764034297
   Price: $20.00 CAD
 - [35 Inch Artificial PVC Asparagus Sprengeri Trailing Vine | Canada](https://www.silkplantscanada.com/products/artificial-pvc-asparagus-sprengerii-trailing-bush-vine): 35 inch artificial PVC asparagus sprengeri trailing vine with fine, flexible foliage. Supplied unpotted for planters, ledges and hanging displays.
-  Updated: 2026-11-26T19:17:27Z
+  Updated: 2026-12-05T15:59:14Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -764,7 +764,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/28-inch-Artificial-PVC-Monstera-or-Split-Leaf-Spray-Silk-Plants-Canada.jpg?v=1786227217
   Price: $9.99 CAD
 - [28 inch Artificial PVC Pinus or Plumosa Trailing Bush Vine | Canada](https://www.silkplantscanada.com/products/28-inch-artificial-pvc-pinus-or-plumosa-trailing-bush-vine): Shop 28 inch Artificial PVC Pinus or Plumosa Trailing Bush Vine for realistic, maintenance-free greenery. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-20T22:33:00Z
+  Updated: 2026-12-03T22:29:26Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -799,14 +799,14 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/20-inch-Artificial-PVC-Grass-Sage-Brown-for-Indoor-and-Outdoor-Silk-Plants-Canada-1658951580.jpg?v=1764809075
   Price: $14.99 CAD
 - [33 Inch Artificial Silk Philodendron Ivy for Home or Office | Canada](https://www.silkplantscanada.com/products/33-inch-artificial-silk-philodendron-ivy-for-home-or-office): Shop 33 Inch Artificial Silk Philodendron Ivy for Home or Office for realistic, maintenance-free greenery. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-27T14:16:22Z
+  Updated: 2026-12-03T21:32:09Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/33-Inch-Artificial-Silk-Philodendron-Ivy-Silk-Plants-Canada-1658950882.jpg?v=1764034280
   Price: $49.99 CAD
 - [Artificial Silk Philodendron Ivy Ledge Planter | Canada](https://www.silkplantscanada.com/products/56-inch-artificial-silk-philodendron-ivy-ledge-planter): Shop Artificial Silk Philodendron Ivy Ledge Planter for realistic, maintenance-free greenery. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-27T14:16:22Z
+  Updated: 2026-12-03T21:32:12Z
   Vendor: Silk Plants Canada
   Product Type: Philodendron Ivy
   Availability: Available
@@ -827,7 +827,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/10-inch-Mini-Banana-Cluster-Artificial-Fruit-Silk-Plants-Canada-1658949144.jpg?v=1658949145
   Price: $24.99 CAD
 - [25 Inch Artificial Silk Dracaena Cordyline Hawaiian Ti Bush | Canada](https://www.silkplantscanada.com/products/25-inch-artificial-silk-dracaena-cordyline-hawaiian-ti-bush): Shop 25 Inch Artificial Silk Dracaena Cordyline Hawaiian Ti Bush. Available in Canada from Silk Plants Canada for residential, office and commercial decorating.
-  Updated: 2026-11-27T10:50:12Z
+  Updated: 2026-12-02T20:23:17Z
   Vendor: Silk Plants Canada
   Product Type: Draceana Cordyline
   Availability: Available
@@ -848,14 +848,14 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/4-foot-Artificial-Silk-Phoenix-Palm-Tree-x-3ppp-for-Indoor-and-Outdoor-Silk-Plants-Canada-1659722797.jpg?v=1659722798
   Price: $219.99 CAD
 - [8 Foot Artificial Silk Birch Tree on Natural Wood | Canada](https://www.silkplantscanada.com/products/8-foot-artificial-silk-birch-tree-custom-made-on-natural-wood): 8 foot artificial silk birch tree custom made in Canada on natural wood, about 48 in wide. A tall statement tree for high ceilings, foyers and lobbies.
-  Updated: 2026-11-26T20:50:27Z
+  Updated: 2026-12-04T01:50:47Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/products/Copy-of-8-Foot-Artificial-Silk-Fig-Tree-on-Natural-Wood-with-Green-Leaves-Silk-Plants-Canada-1664817080.jpg?v=1664817082
   Price: $699.99 CAD
 - [22.5 Inch Artificial Silk Wandering Jew Ivy | Canada](https://www.silkplantscanada.com/products/22-5-inch-artificial-silk-wandering-jew-ivy): Shop 22.5 inch Artificial Silk Wandering Jew Ivy for Home or Office for realistic, maintenance-free greenery. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-27T14:16:21Z
+  Updated: 2026-12-04T03:07:22Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -869,7 +869,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/20-inch-Artificial-Silk-Boston-Fern-with-Tendrils-for-Home-or-Office-Silk-Plants-Canada-63254912.jpg?v=1764033577
   Price: $39.99 CAD
 - [28 Inch Artificial Mini Olive Tree with Olives | Canada](https://www.silkplantscanada.com/products/artificial-olive-tree-28-inch-mini-silk-black-green-olives): 28 inch artificial mini olive tree with black and green olives on a natural wood trunk. Made in Canada, potted in plaster with moss.
-  Updated: 2026-11-17T17:52:33Z
+  Updated: 2026-12-02T21:43:43Z
   Vendor: Silk Plants Canada
   Product Type: Olive tree Mini
   Availability: Available
@@ -883,7 +883,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/30_Artificial_Nasturtium_Vine_-_Orange_Silk_Trailing_Plant_for_Home_Office_D_cor_Orange.jpg?v=1790705218
   Price: $39.99 CAD
 - [24 Inch Artificial PVC Yucca Dragon Plant | Canada](https://www.silkplantscanada.com/products/artificial-yucca-plant-24-inch-pvc-dragon): 24 inch artificial PVC yucca, also called a dragon plant, with a bold architectural shape. Maintenance-free for homes, offices and outdoor spaces.
-  Updated: 2026-11-26T19:17:28Z
+  Updated: 2026-12-06T11:43:26Z
   Vendor: Silk Plants Canada
   Product Type: 24 inch Yucca Head PVC for Indoor and Outdoor
   Availability: Available
@@ -904,7 +904,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/18-inch-Artificial-Silk-Chinese-Fan-Palm-Silk-Plants-Canada-63203773.jpg?v=1764032561
   Price: $19.99 CAD
 - [45 Inch Artificial Silk Rubber Tree | Canada](https://www.silkplantscanada.com/products/45-inch-artificial-silk-rubber-tree): Shop the 45 Inch Artificial Silk Rubber Tree for maintenance-free home, office and commercial decorating. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-22T04:25:53Z
+  Updated: 2026-12-02T00:20:29Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -932,7 +932,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/20-inch-Autumn-Grass-Bush-x-8-Silk-Plants-Canada-63362072.jpg?v=1764903451
   Price: $8.99 CAD
 - [48 inch Artificial Silk Pothos Golden Ivy | Canada](https://www.silkplantscanada.com/products/48-inch-artificial-silk-pothos-golden-ivy): Shop 48 inch Artificial Silk Pothos Golden Ivy for realistic, maintenance-free greenery. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-27T14:15:48Z
+  Updated: 2026-12-02T19:47:05Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -953,7 +953,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/17-inch-Grass-Bush-with-Flowers-Lavender-PVC-Silk-Plants-Canada-65246864.jpg?v=1764809907
   Price: $6.99 CAD
 - [5 Foot Artificial Croton Plant | Canada](https://www.silkplantscanada.com/products/5ft-artificial-croton-plant): Shop the 5 Foot Artificial Croton Plant for maintenance-free home, office and commercial decorating. Available in Canada from Silk Plants Canada.
-  Updated: 2026-11-17T17:52:36Z
+  Updated: 2026-12-02T00:17:19Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Flora
   Availability: Available
@@ -1023,7 +1023,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/28-inch-Metal-Decorative-Floor-Vase-Silk-Plants-Canada-63302971.jpg?v=1764033915
   Price: $79.99 CAD
 - [Two-Tone Brown Metal Decorative Wall Planter | Canada](https://www.silkplantscanada.com/products/metal-decorative-wall-planter): Two-tone brown metal wall planter, about 14.8 in high with a 13.3 x 3 in opening. Fill with artificial ivies, ferns or flowers. Silk Plants Canada.
-  Updated: 2026-11-27T07:52:07Z
+  Updated: 2026-11-30T01:14:34Z
   Vendor: Silk Plants Canada
   Product Type: Accessories
   Availability: Available
@@ -1051,7 +1051,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/5-Foot-Artificial-Silk-Cyperus-Papyrus-Green-Silk-Plants-Canada-63305294.jpg?v=1764034473
   Price: $169.99 CAD
 - [19 Inch UV-Protected Artificial English Ivy | Canada](https://www.silkplantscanada.com/products/artificial-ivy-bush-19-uv-protected-green-cream): Shop 19 inch UV-protected artificial English ivy in green and cream. Not potted; ideal for shelves, planters and covered outdoor displays in Canada.
-  Updated: 2026-11-27T14:15:53Z
+  Updated: 2026-12-04T00:56:07Z
   Vendor: Silk Plants Canada
   Product Type: 19" UV Protected Ivy Bush Green Cream
   Availability: Available
@@ -1100,7 +1100,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/Artificial_Pothos_Trailing_Plant_20_Inch_UV_Protected_Silk_Vine.jpg?v=1786226860
   Price: $24.99 CAD
 - [80 in Silk Olive Tree on Natural Wood | Silk Plants Canada](https://www.silkplantscanada.com/products/artificial-olive-tree-80-inch-natural-wood): An 80 in artificial silk olive tree custom made in Canada on natural wood. About 32 in wide, potted with natural moss. Ships by courier from Kelowna, BC.
-  Updated: 2026-11-20T22:33:00Z
+  Updated: 2026-12-03T21:50:18Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Trees
   Availability: Available
@@ -1226,7 +1226,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/OPTIMIZE_BACKUP_PRODUCT_45_inch_Peperomia_Tree_on_Natural_Wood-3.jpg?v=1765135973
   Price: $99.99 CAD
 - [46 Inch Artificial Silk Smilax Tree on Natural Wood | Canada](https://www.silkplantscanada.com/products/46-artificial-silk-smilax-tree-green-burgundy-brown-leaves-custom-made): 46 inch artificial silk smilax tree with green, burgundy and brown leaves, custom made in Canada on natural wood. Potted with natural moss.
-  Updated: 2026-11-26T19:17:29Z
+  Updated: 2026-12-02T19:47:06Z
   Vendor: Silk Plants Canada
   Product Type: Artificial Silk Smilax Tree
   Availability: Available
@@ -1240,7 +1240,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/36_inch_Smilax_Two_Tone-2.jpg?v=1780088542
   Price: $94.99 CAD
 - [28 Inch Artificial Olive Tree in Copper Container | Canada](https://www.silkplantscanada.com/products/artificial-olive-tree-decorative-copper-container-28-inch): One-of-a-kind 28 inch artificial olive tree with black and green olives, made in Canada on a natural wood trunk and set in a hammered copper container.
-  Updated: 2026-11-27T14:17:23Z
+  Updated: 2026-12-03T23:06:18Z
   Vendor: Silk Plants Canada
   Product Type: 28" Silk Olive Tree on wood in a Decorative Metal Hammered Copper Container
   Availability: Available
@@ -1366,7 +1366,7 @@
   Image: https://cdn.shopify.com/s/files/1/0582/4207/2763/files/30_inch_Pittsburg_Mini_Leaf_Trailing_Ivy.jpg?v=1773090898
   Price: $27.99 CAD
 - [6 Foot Artificial Silk Camellia Tree Display Model | Canada](https://www.silkplantscanada.com/products/6-foot-artificial-silk-camellia-tree-display-model-natural-wood): 6 foot artificial silk camellia tree, our display model, custom made in Canada on natural wood by our in-house artisans. Maintenance-free greenery.
-  Updated: 2026-11-26T19:17:30Z
+  Updated: 2026-12-02T20:20:23Z
   Vendor: Silk Plants Canada
   Product Type: 6 Foot Artificial Silk Camellia Tree
   Availability: Available
@@ -1595,7 +1595,7 @@
   Updated: 2026-11-27T14:17:23Z
   Total Products: 64
 - [Artificial Ferns and Faux Ferns for Home or Office](https://www.silkplantscanada.com/collections/artificial-ferns-and-faux-ferns): Add soft, layered greenery with lifelike silk and PVC ferns from Silk Plants Canada. Find fern styles for shelves, tables and decorative plant groupings.
-  Updated: 2026-11-02T18:23:56Z
+  Updated: 2026-11-30T12:24:28Z
   Total Products: 15
 - [Artificial Silk Arrangements made with Quality Flowers & More](https://www.silkplantscanada.com/collections/artificial-silk-arrangements-made): Dress a dining table, console or reception counter with artificial floral and foliage arrangements from Silk Plants Canada. A thoughtful decorating gift.
   Updated: 2026-11-27T14:17:28Z
@@ -1610,22 +1610,22 @@
   Updated: 2026-11-02T20:01:29Z
   Total Products: 2
 - [Ultimate Search Bestseller Collection](https://www.silkplantscanada.com/collections/ultimate-search-bestseller-collection-do-not-delete): Our best- artificial plants, palms, custom silk trees, ferns, ivies and boxwood hedges. Shipped across Canada from Kelowna, BC, since 1979.
-  Updated: 2026-11-27T14:17:41Z
+  Updated: 2026-11-30T12:24:28Z
   Total Products: 714
 - [Best Sellers](https://www.silkplantscanada.com/collections/best-sellers): Best Sellers shop top-rated artificial plants, custom silk trees, hedges, flowers, ferns and ivies. Find customer favorites at Silk Plants Canada!
-  Updated: 2026-11-27T14:17:24Z
+  Updated: 2026-11-30T12:24:28Z
   Total Products: 22
 - [Last Chance: Limited Stock](https://www.silkplantscanada.com/collections/new-artificial-silk-product-arriving-from-silk-plants-canada): Limited-stock artificial plants, trees and decorative greenery from Silk Plants Canada. When these  out, they're gone. Shipped across Canada.
   Updated: 2026-11-27T14:17:41Z
   Total Products: 66
 - [Shop All: Artificial Plants, Trees & Greenery](https://www.silkplantscanada.com/collections/artificial-silk-trees-collection): Artificial Plants, Trees & Decorative Greenery in Canada Serving Canada since 1979. Explore artificial plants, trees, flowering greenery and decorating accessories from Silk Plants Canada. Find natural-looking greenery in a variety of sizes and styles for homes, offices, events and commercial spaces throughout Canada. Enjoy decorative plants and trees without watering, pruning or the sunlight requirements of living plants. Explore Our Artificial Greenery Collections Artificial plants and silk plants for tabletop accents, floor displays and complementary foliage. Artificial trees and silk trees, including custom-made options on natural wood. Artificial ivies and trailing greenery for cascading displays. Artificial flowering plants for decorative blooms and colour. Outdoor artificial plants and greenery, with placement suitability specified in individual listings. Our wider range also includes palms, ferns, grasses, bonsai, cactus, arrangements, boxwood and tree-making materials. Browse the current selection for available products. Custom-Made Trees on Natural Wood Many of our artificial trees are custom made in Canada on natural wood. Natural variations in the wood give these trees distinctive character for residential and commercial displays. Contact Silk Plants Canada to discuss a particular size, style or custom decorating project. Materials, Sizes & What Is Included Materials vary by product and may include artificial silk, PVC or a combination. Review each listing for foliage materials, dimensions and construction details. Check potting status and included containers before purchasing. Finished potted displays, unpotted stems, garlands, accessories and fabrication materials have different requirements. Indoor & Outdoor Placement Choose each product according to its recommended use. Outdoor suitability and UV information vary, so review the individual description before placing greenery outside. For products recommended for covered outdoor use, choose a sheltered location. Follow the specific placement and care guidance for products identified as outdoor-suitable or UV-rated. If placing outdoors, we recommend the use of SunGuard UV Protectant Spray (sold separately). Find Greenery for Your Decorating Project Combine different heights, foliage shapes and colours to create a display that suits your space. Check product dimensions and care guidance, and dust gently as needed. Explore Silk Plants Canada's artificial greenery and decorative accessories for residential and commercial decorating throughout Canada.
-  Updated: 2026-11-27T14:17:29Z
+  Updated: 2026-11-30T12:24:28Z
   Total Products: 534
 - [FACEBOOK](https://www.silkplantscanada.com/collections/facebook): Find all Silk Plants Canada artificial plants, trees, flowering plants, hedges & decor accessories on Facebook! Explore our full product range & get decor inspiration.
-  Updated: 2026-11-27T14:17:41Z
+  Updated: 2026-11-30T12:24:28Z
   Total Products: 731
 - [AVADA - Best Sellers](https://www.silkplantscanada.com/collections/avada-best-sellers)
-  Updated: 2026-11-27T14:17:41Z
+  Updated: 2026-11-30T12:24:28Z
   Total Products: 714
 - [All Product](https://www.silkplantscanada.com/collections/all-product)
   Updated: 2026-11-27T14:17:41Z
@@ -1643,7 +1643,7 @@
   Updated: 2026-11-27T14:16:27Z
   Total Products: 3
 - [Black Friday ](https://www.silkplantscanada.com/collections/black-friday-): Up to 50% off artificial plants, ivies, arrangements and more at Silk Plants Canada, until Cyber Monday, November 30, 2026. No code needed. All  items are final .
-  Updated: 2026-11-27T14:17:41Z
+  Updated: 2026-12-01T12:17:43Z
   Total Products: 89
 - [Artificial Olive Trees](https://www.silkplantscanada.com/collections/artificial-olive-trees): Artificial olive trees custom made in Kelowna, BC on natural wood, from 28 in tabletop trees to an 80 in floor tree. Custom sizes up to 8 ft.
   Updated: 2026-11-27T14:17:24Z
