@@ -83,310 +83,286 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-01-31T15:52:43Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-11-30T01:03:52.775Z
+- Updated At: 2026-12-07T01:11:19.606Z
 
 ## Products
 
 - [House of Blues Vegas 2024 Event T-Shirt](https://us.mporium.org/products/house-of-blues-vegas-2024-event-t-shirt): Morrissey Live in Las Vegas House of Blues Event T-Shirt with event dates on the back. 100% ringspun cotton. Unisex, semi-fitted t-shirt SIZE CHART(in inches): S M L XL XXL 3XL BODY LENGTH 28 29 1/4 30 1/4 31 1/4 32 1/4 33 1/2 CHEST WIDTH 18 20 22 24 26 28
-  Updated: 2026-11-25T15:42:02Z
+  Updated: 2026-12-04T19:54:05Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRISSEY_houseofblueseventtee_STACK_2048x2048_09b53911-2bcc-4a24-89b7-d2899b8e8728.webp?v=1738339151
   - [M](https://us.mporium.org/products/house-of-blues-vegas-2024-event-t-shirt?variant=51779315270004)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [L](https://us.mporium.org/products/house-of-blues-vegas-2024-event-t-shirt?variant=51779315302772)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [XL](https://us.mporium.org/products/house-of-blues-vegas-2024-event-t-shirt?variant=51779315335540)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [2XL](https://us.mporium.org/products/house-of-blues-vegas-2024-event-t-shirt?variant=51779315368308)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [3XL](https://us.mporium.org/products/house-of-blues-vegas-2024-event-t-shirt?variant=51779315401076)
     Availability: Not Available
     Price: $20.00 USD
 - [Yeh Yeh Yeh T-Shirt](https://us.mporium.org/products/yeh-yeh-yeh-t-shirt): Black Tee with "Yeh, Yeh, Yeh, Morrissey.." photo 100% ringspun cotton. Unisex, semi-fitted t-shirt SIZE CHART(in inches): S M L XL XXL 3XL BODY LENGTH 28 29 1/4 30 1/4 31 1/4 32 1/4 33 1/2 CHEST WIDTH 18 20 22 24 26 28
-  Updated: 2026-11-25T15:44:36Z
+  Updated: 2026-12-01T16:00:13Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRISSEY_yehtee_FRONT_2048x2048_66608cd6-278a-4dc4-beb5-d75539c68572.webp?v=1738339253
   - [S](https://us.mporium.org/products/yeh-yeh-yeh-t-shirt?variant=51991812505972)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [M](https://us.mporium.org/products/yeh-yeh-yeh-t-shirt?variant=51991812538740)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [L](https://us.mporium.org/products/yeh-yeh-yeh-t-shirt?variant=51779349086580)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [2XL](https://us.mporium.org/products/yeh-yeh-yeh-t-shirt?variant=51991812571508)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [3XL](https://us.mporium.org/products/yeh-yeh-yeh-t-shirt?variant=51991815848308)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $25.00 USD
 - [Beethoven Was Deaf T-Shirt - Brown](https://us.mporium.org/products/beethoven-was-deaf-album-art-t-shirt): Dark Chocolate T-Shirt with original "Beethoven Was Deaf" Album Art 100% cotton SIZE CHART(in inches): S M L XL XXL 3XL BODY LENGTH 28 29 1/4 30 1/4 31 1/4 32 1/4 33 1/2 CHEST WIDTH 18 20 22 24 26 28
-  Updated: 2026-11-24T02:05:15Z
+  Updated: 2026-12-01T16:00:13Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRISSEY_beethovenwasdeaforiginaltee_FRONT_2048x2048_440f373b-3848-41e6-9137-f6870307762a.webp?v=1738339324
   - [S](https://us.mporium.org/products/beethoven-was-deaf-album-art-t-shirt?variant=51779315761524)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/beethoven-was-deaf-album-art-t-shirt?variant=51779315794292)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/beethoven-was-deaf-album-art-t-shirt?variant=51779315827060)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/beethoven-was-deaf-album-art-t-shirt?variant=51779315859828)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/beethoven-was-deaf-album-art-t-shirt?variant=51779315892596)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Beethoven Was Deaf Reissue T-Shirt - White](https://us.mporium.org/products/beethoven-was-deaf-reissue-t-shirt): White T-Shirt with Beethoven Was Deaf Reissue Album Art • 100% Ring Spun Cotton• Unisex• Semi-Fitted SIZE CHART(in inches): S M L XL XXL 3XL BODY LENGTH 28 29 1/4 30 1/4 31 1/4 32 1/4 33 1/2 CHEST WIDTH 18 20 22 24 26 28
-  Updated: 2026-11-24T17:05:43Z
+  Updated: 2026-12-01T16:00:13Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRISSEY_beethovenwasdeafreissuetee_FRONT_2048x2048_84bc7a50-72c4-4cf8-8bf4-928e62b5651f.webp?v=1738339392
   - [S](https://us.mporium.org/products/beethoven-was-deaf-reissue-t-shirt?variant=51989363130740)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/beethoven-was-deaf-reissue-t-shirt?variant=51989363163508)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/beethoven-was-deaf-reissue-t-shirt?variant=51989363196276)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/beethoven-was-deaf-reissue-t-shirt?variant=53059655860596)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/beethoven-was-deaf-reissue-t-shirt?variant=51989363261812)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Beethoven T-Shirt](https://us.mporium.org/products/beethoven-t-shirt): Black 100% Cotton T-Shirt with Morrissey bold text and portrait of Beethoven with "Beethoven Was Deaf" text • 100% Ring Spun Cotton• Unisex• Semi-Fitted SIZE CHART(in inches): S M L XL XXL 3XL BODY LENGTH 28 29 1/4 30 1/4 31 1/4 32 1/4 33 1/2 CHEST WIDTH 18 20 22 24 26 28
-  Updated: 2026-11-25T15:42:48Z
+  Updated: 2026-12-01T16:00:16Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRISSEY_beethoventee_FRONT_2048x2048_5ecd5efa-e73d-4aa8-8d15-777fc76f191e.webp?v=1738339468
   - [S](https://us.mporium.org/products/beethoven-t-shirt?variant=51989368865140)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/beethoven-t-shirt?variant=51989368897908)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Singing Face T-Shirt - Black](https://us.mporium.org/products/singing-face-black-t-shirt): 100% ringspun cotton t-shirt SIZE CHART (inches) S M L XL 2XL 3XL BODY LENGTH 28 29 1/4 30 1/4 31 1/4 32 1/4 33 1/2 CHEST WIDTH 18 20 22 24 26 28
-  Updated: 2026-11-24T09:29:26Z
+  Updated: 2026-12-04T22:48:36Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MOZ_vegas2022part2merch-singingfacetee_2048x2048_8717c7bf-5f85-4716-9c25-eae90eba3271.webp?v=1738339542
   - [S](https://us.mporium.org/products/singing-face-black-t-shirt?variant=51989359165812)
     Availability: Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [M](https://us.mporium.org/products/singing-face-black-t-shirt?variant=51779361472884)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [L](https://us.mporium.org/products/singing-face-black-t-shirt?variant=51989359198580)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [XL](https://us.mporium.org/products/singing-face-black-t-shirt?variant=51989359231348)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [2XL](https://us.mporium.org/products/singing-face-black-t-shirt?variant=51779361505652)
     Availability: Available
-    Price: $20.00 USD
+    Price: $30.00 USD
 - [Meat is Murder Tee - Military Green](https://us.mporium.org/products/meat-is-murder-military-green-tee): Semi-Fitted Fabric: 100% Ring Spun Cotton
-  Updated: 2026-11-24T00:40:14Z
+  Updated: 2026-12-01T16:00:16Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRISSEY_MIM_TEE_2048x2048_b31ddf89-a11c-4568-9299-0f08a8186801.webp?v=1738339564
   - [S](https://us.mporium.org/products/meat-is-murder-military-green-tee?variant=51979196334452)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/meat-is-murder-military-green-tee?variant=51979196367220)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/meat-is-murder-military-green-tee?variant=51979196399988)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/meat-is-murder-military-green-tee?variant=51979196432756)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/meat-is-murder-military-green-tee?variant=51979196465524)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Kicking T-Shirt - Black](https://us.mporium.org/products/black-kicking-t-shirt): Morrissey Kick photo printed on 100% cotton T-Shirt
-  Updated: 2026-11-10T15:00:24Z
+  Updated: 2026-12-04T18:09:27Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRKickingTeeBlack.png?v=1743616641
   - [S](https://us.mporium.org/products/black-kicking-t-shirt?variant=51979194270068)
     Availability: Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [M](https://us.mporium.org/products/black-kicking-t-shirt?variant=51979194302836)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [L](https://us.mporium.org/products/black-kicking-t-shirt?variant=51979194335604)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $30.00 USD
 - [Pistol Tour Tee - Black](https://us.mporium.org/products/pistol-tour-tee-black): Morrissey Tour T-Shirt with event dates on the back. 100% cotton t-shirt
-  Updated: 2026-11-25T15:45:11Z
+  Updated: 2026-12-04T22:48:36Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRISSEYTOURCOMBINED.png?v=1738695324
   - [S](https://us.mporium.org/products/pistol-tour-tee-black?variant=51779321659764)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [L](https://us.mporium.org/products/pistol-tour-tee-black?variant=51779321725300)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [XL](https://us.mporium.org/products/pistol-tour-tee-black?variant=51779321758068)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $25.00 USD
   - [2XL](https://us.mporium.org/products/pistol-tour-tee-black?variant=51779321790836)
     Availability: Available
-    Price: $20.00 USD
+    Price: $25.00 USD
 - [Pretty Petty Thieves Ringer Tee - Black/White](https://us.mporium.org/products/pretty-petty-thieves-ringer-tee-black-white): 100% cotton ringer tee
-  Updated: 2026-11-24T03:49:43Z
+  Updated: 2026-12-01T16:00:16Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRPrettyPettyTee.png?v=1738697288
   - [M](https://us.mporium.org/products/pretty-petty-thieves-ringer-tee-black-white?variant=51779345908084)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/pretty-petty-thieves-ringer-tee-black-white?variant=51779345940852)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/pretty-petty-thieves-ringer-tee-black-white?variant=51779346006388)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Mystery Tee](https://us.mporium.org/products/mystery-tee): Snag a Morrissey mystery tee for a discounted price! Please note: if you buy more than one t-shirt of the same size, you could receive two of the same shirt! T-shirts are 100% cotton
-  Updated: 2026-11-29T05:39:57Z
+  Updated: 2026-12-05T18:22:47Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/Mystery_Tee_Black.png?v=1738703634
   - [S](https://us.mporium.org/products/mystery-tee?variant=52339338772852)
     Availability: Available
-    Price: $10.00 USD
+    Price: $15.00 USD
   - [M](https://us.mporium.org/products/mystery-tee?variant=51779383230836)
     Availability: Available
-    Price: $10.00 USD
+    Price: $15.00 USD
   - [L](https://us.mporium.org/products/mystery-tee?variant=51779383263604)
     Availability: Available
-    Price: $10.00 USD
+    Price: $15.00 USD
   - [XL](https://us.mporium.org/products/mystery-tee?variant=51779383296372)
     Availability: Available
-    Price: $10.00 USD
+    Price: $15.00 USD
   - [2XL](https://us.mporium.org/products/mystery-tee?variant=51779383329140)
     Availability: Available
-    Price: $10.00 USD
+    Price: $15.00 USD
 - [Unlovable Tee - Natural](https://us.mporium.org/products/unlovable-tee-natural): Morrissey t-shirt featuring a front and back print 100% cotton t-shirt in Natural
-  Updated: 2026-11-23T08:15:26Z
+  Updated: 2026-12-01T16:00:19Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_0001_unloveable-front_ddb50e8f-a1d4-45de-bc52-869fe5f14664.png?v=1738956871
   - [S](https://us.mporium.org/products/unlovable-tee-natural?variant=51784485962100)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/unlovable-tee-natural?variant=51784485994868)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/unlovable-tee-natural?variant=51784486027636)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/unlovable-tee-natural?variant=51784486060404)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/unlovable-tee-natural?variant=51784486093172)
     Availability: Available
-    Price: $20.00 USD
-- [Irish Blood Long Sleeve - Black](https://us.mporium.org/products/irish-blood-long-sleeve-black): Morrissey long sleeve t-shirt featuring a front and sleeve print 100% cotton t-shirt in Black
-  Updated: 2026-11-24T20:04:57Z
-  Vendor: Morrissey US
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRIrishBloodLS.png?v=1738956959
-  - [S](https://us.mporium.org/products/irish-blood-long-sleeve-black?variant=51784489795956)
-    Availability: Available
-    Price: $40.00 USD
-  - [M](https://us.mporium.org/products/irish-blood-long-sleeve-black?variant=51784489828724)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [L](https://us.mporium.org/products/irish-blood-long-sleeve-black?variant=51784489861492)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [XL](https://us.mporium.org/products/irish-blood-long-sleeve-black?variant=51784489894260)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [2XL](https://us.mporium.org/products/irish-blood-long-sleeve-black?variant=51784489927028)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [3XL](https://us.mporium.org/products/irish-blood-long-sleeve-black?variant=51784490123636)
-    Availability: Not Available
     Price: $40.00 USD
 - [Reach Out Tee - White](https://us.mporium.org/products/reach-out-tee-white): Morrissey t-shirt featuring a front print 100% cotton t-shirt in White
-  Updated: 2026-11-28T01:10:57Z
+  Updated: 2026-12-01T16:00:19Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/reach_white.png?v=1743112097
   - [S](https://us.mporium.org/products/reach-out-tee-white?variant=51989388165492)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/reach-out-tee-white?variant=51989388198260)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/reach-out-tee-white?variant=51989388231028)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/reach-out-tee-white?variant=51989388263796)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/reach-out-tee-white?variant=51989388296564)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [2022 Poster](https://us.mporium.org/products/2022-poster): 18x24" event poster
-  Updated: 2026-11-26T22:46:56Z
+  Updated: 2026-12-04T18:56:48Z
   Vendor: Morrissey US
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/2022_poster.png?v=1743008065
-  Price: $10.00 USD
+  Price: $15.00 USD
 - [Riot Fest Long Sleeve - Grey](https://us.mporium.org/products/riot-fest-long-sleeve-grey): Morrissey long sleeve t-shirt featuring a front print and a sleeve print 100% cotton t-shirt in Grey
-  Updated: 2026-11-27T18:22:46Z
+  Updated: 2026-12-05T18:22:46Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_RF_LS.png?v=1743801577
   - [S](https://us.mporium.org/products/riot-fest-long-sleeve-grey?variant=51991802380660)
     Availability: Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [M](https://us.mporium.org/products/riot-fest-long-sleeve-grey?variant=51991802413428)
     Availability: Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [L](https://us.mporium.org/products/riot-fest-long-sleeve-grey?variant=51991802446196)
     Availability: Available
-    Price: $20.00 USD
+    Price: $30.00 USD
   - [XL](https://us.mporium.org/products/riot-fest-long-sleeve-grey?variant=51991802478964)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $30.00 USD
 - [2025 Admat Tour Tee](https://us.mporium.org/products/2025-admat-tour-tee): 100% cotton t-shirt in Black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-24T19:10:01Z
+  Updated: 2026-12-01T16:00:19Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
@@ -394,51 +370,51 @@ your agent can transact everywhere.
   - [Spring 2025 Dates / S](https://us.mporium.org/products/2025-admat-tour-tee?variant=52092137931124)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/164590_1_301670_d.png?v=1746747619
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [Spring 2025 Dates / M](https://us.mporium.org/products/2025-admat-tour-tee?variant=52092137963892)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/164590_1_301670_d.png?v=1746747619
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [Spring 2025 Dates / L](https://us.mporium.org/products/2025-admat-tour-tee?variant=52092137996660)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/164590_1_301670_d.png?v=1746747619
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [Spring 2025 Dates / XL](https://us.mporium.org/products/2025-admat-tour-tee?variant=52092138029428)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/164590_1_301670_d.png?v=1746747619
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [Spring 2025 Dates / 2XL](https://us.mporium.org/products/2025-admat-tour-tee?variant=52092138062196)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/164590_1_301670_d.png?v=1746747619
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [Spring 2025 Dates / 3XL](https://us.mporium.org/products/2025-admat-tour-tee?variant=52092178039156)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/164590_1_301670_d.png?v=1746747619
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [All 2025 Dates / S](https://us.mporium.org/products/2025-admat-tour-tee?variant=53624057233780)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/165817_1_304444_d.png?v=1762290883
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [All 2025 Dates / M](https://us.mporium.org/products/2025-admat-tour-tee?variant=53624057266548)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/165817_1_304444_d.png?v=1762290883
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [All 2025 Dates / L](https://us.mporium.org/products/2025-admat-tour-tee?variant=53624057299316)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/165817_1_304444_d.png?v=1762290883
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [All 2025 Dates / XL](https://us.mporium.org/products/2025-admat-tour-tee?variant=53624057332084)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/165817_1_304444_d.png?v=1762290883
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [All 2025 Dates / 2XL](https://us.mporium.org/products/2025-admat-tour-tee?variant=53624057364852)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/165817_1_304444_d.png?v=1762290883
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [All 2025 Dates / 3XL](https://us.mporium.org/products/2025-admat-tour-tee?variant=53624057397620)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/165817_1_304444_d.png?v=1762290883
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Meat Is Murder XL Tee - Army Green](https://us.mporium.org/products/meat-is-murder-xl-tee-army-green): 100% cotton t-shirt in Army Green Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
   Updated: 2026-11-24T13:24:42Z
   Vendor: Morrissey US
@@ -464,61 +440,61 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
 - [Now Today Raglan - Black/White](https://us.mporium.org/products/now-today-raglan-black-white): 100% cotton raglan t-shirt in black/white
-  Updated: 2026-11-27T18:22:45Z
+  Updated: 2026-12-02T13:36:16Z
   Vendor: Morrissey US
   Product Type: Raglan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_Now_Today_Raglan_Front.png?v=1760561241
   - [S](https://us.mporium.org/products/now-today-raglan-black-white?variant=53514473898356)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.00 USD
   - [M](https://us.mporium.org/products/now-today-raglan-black-white?variant=53514460987764)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.00 USD
   - [L](https://us.mporium.org/products/now-today-raglan-black-white?variant=53514461020532)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.00 USD
   - [XL](https://us.mporium.org/products/now-today-raglan-black-white?variant=53514461053300)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.00 USD
 - [Ambitious Outsider Tee - White](https://us.mporium.org/products/ambitious-outsider-tee-white): 100% cotton t-shirt in white
-  Updated: 2026-11-24T15:30:16Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_Ambitious_Tee.png?v=1760561241
   - [L](https://us.mporium.org/products/ambitious-outsider-tee-white?variant=53517441270132)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/ambitious-outsider-tee-white?variant=53517441302900)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/ambitious-outsider-tee-white?variant=53517441761652)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Maurice Tee - Black](https://us.mporium.org/products/maurice-tee-black): 100% cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-23T04:12:00Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_0008_164592_1_301534_d.png?v=1762541627
   - [S](https://us.mporium.org/products/maurice-tee-black?variant=53637794693492)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/maurice-tee-black?variant=53767976059252)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/maurice-tee-black?variant=53767976092020)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/maurice-tee-black?variant=53767976124788)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/maurice-tee-black?variant=53767976157556)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Make-up is a Lie - Standard Blue LP](https://us.mporium.org/products/make-up-is-a-lie-blue-lp): Morrissey's 14th studio album, Make-up is a Lie, pressed on opaque blue vinyl. If you are shopping outside the US, please head to the UK/EU store to pre-order the album and merch. Track Listing You're Right, It's Time Make-up is a Lie Notre-Dame Amazona Headache Boulevard Zoom Zoom the Little Boy The Night Pop Dropped Kerching Kerching Lester Bangs Many Icebergs Ago The Monsters of Pig Alley Release Date: March 6, 2026
-  Updated: 2026-11-21T00:13:26Z
+  Updated: 2026-11-30T05:27:42Z
   Vendor: Morrissey US
   Product Type: Vinyl
   Availability: Available
@@ -539,115 +515,115 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_MUIAL_DD.png?v=1766429443
   Price: $9.98 USD
 - [Floral Tee - Black](https://us.mporium.org/products/floral-tee-black): 100% cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-25T15:29:06Z
+  Updated: 2026-12-04T05:37:16Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_0002_166607_1_306370_d.png?v=1766439554
   - [S](https://us.mporium.org/products/floral-tee-black?variant=53768041333108)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/floral-tee-black?variant=53768041365876)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/floral-tee-black?variant=53768041398644)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/floral-tee-black?variant=53768041431412)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/floral-tee-black?variant=53768041464180)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Tracklist Tee](https://us.mporium.org/products/tracklist-tee): 100% cotton t-shirt in dark blue If you are shopping outside the US, please head to the UK/EU store to pre-order the album and merch. Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-24T23:53:42Z
+  Updated: 2026-12-05T18:22:45Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_Tracklist_Tee_Front.png?v=1767987116
   - [S](https://us.mporium.org/products/tracklist-tee?variant=53809914675572)
-    Availability: Available
-    Price: $20.00 USD
+    Availability: Not Available
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/tracklist-tee?variant=53809914708340)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/tracklist-tee?variant=53809914741108)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/tracklist-tee?variant=53809914773876)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/tracklist-tee?variant=53809914806644)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Zoetrope Tee](https://us.mporium.org/products/zoetrope-tee): 100% cotton t-shirt in black If you are shopping outside the US, please head to the UK/EU store to pre-order the album and merch. Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-27T05:32:03Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_Zoe_Tee_Front.png?v=1767887377
   - [S](https://us.mporium.org/products/zoetrope-tee?variant=53809918411124)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/zoetrope-tee?variant=53809918443892)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/zoetrope-tee?variant=53809918476660)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/zoetrope-tee?variant=53809918509428)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/zoetrope-tee?variant=53809918542196)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Dollar Bill Tour Tee](https://us.mporium.org/products/dollar-bill-tour-tee): 100% cotton t-shirt in navy. Features a photo print on the front and tour dates on the back. Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 30
-  Updated: 2026-11-27T18:22:42Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_0003_165815_1_304442_d.png?v=1769636046
   - [S](https://us.mporium.org/products/dollar-bill-tour-tee?variant=53865830941044)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/dollar-bill-tour-tee?variant=53865830973812)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/dollar-bill-tour-tee?variant=53865831006580)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/dollar-bill-tour-tee?variant=53865831039348)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/dollar-bill-tour-tee?variant=53865831072116)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [3XL](https://us.mporium.org/products/dollar-bill-tour-tee?variant=53865831203188)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
 - [Cold Dead Hand Tee](https://us.mporium.org/products/cold-dead-hand-tee): 100% cotton t-shirt in black If you are shopping outside the US, please head to the UK/EU store to pre-order the album and merch. Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-24T10:05:14Z
+  Updated: 2026-12-01T16:00:20Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRColdDeadHandTee.png?v=1775746591
   - [S](https://us.mporium.org/products/cold-dead-hand-tee?variant=54329390793076)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/cold-dead-hand-tee?variant=54329390825844)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/cold-dead-hand-tee?variant=54329390858612)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/cold-dead-hand-tee?variant=54329390891380)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/cold-dead-hand-tee?variant=54329390924148)
-    Availability: Available
-    Price: $20.00 USD
+    Availability: Not Available
+    Price: $40.00 USD
 - [Live in Concert Tour Tee](https://us.mporium.org/products/live-in-concert-tour-tee): 100% cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-28T03:09:11Z
+  Updated: 2026-12-04T19:56:46Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
@@ -671,7 +647,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Many Icebergs Tee](https://us.mporium.org/products/many-icebergs-tee): 100% cotton t-shirt in navy Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-18T03:07:43Z
+  Updated: 2026-12-05T18:22:46Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
@@ -695,7 +671,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [The Queen Is Dead Tee](https://us.mporium.org/products/the-queen-is-dead-tee): 100% cotton t-shirt in forest green Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-26T07:36:30Z
+  Updated: 2026-12-06T20:57:06Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
@@ -719,7 +695,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Make-Up Is A Lie Combat Tee](https://us.mporium.org/products/make-up-is-a-lie-combat-tee): 90% ringspun cotton / 10% polyester t-shirt in sport grey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-09T19:58:36Z
+  Updated: 2026-12-03T01:36:06Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
@@ -743,128 +719,152 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [I Am England Tee](https://us.mporium.org/products/i-am-england-tee): 100% cotton t-shirt in white Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
-  Updated: 2026-11-27T19:12:20Z
+  Updated: 2026-12-04T00:03:07Z
   Vendor: Morrissey US
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRenglandtee.png?v=1785266415
   - [S](https://us.mporium.org/products/i-am-england-tee?variant=55041479704948)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [M](https://us.mporium.org/products/i-am-england-tee?variant=55041479737716)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [L](https://us.mporium.org/products/i-am-england-tee?variant=55041479770484)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [XL](https://us.mporium.org/products/i-am-england-tee?variant=55041479803252)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [2XL](https://us.mporium.org/products/i-am-england-tee?variant=55041479836020)
     Availability: Available
-    Price: $20.00 USD
+    Price: $40.00 USD
   - [3XL](https://us.mporium.org/products/i-am-england-tee?variant=55069083107700)
     Availability: Not Available
-    Price: $20.00 USD
-- [Logo Hat - Forest Green](https://us.mporium.org/products/logo-hat-forest-green): Embroidered, 100% cotton twill hat with a mesh backing in forest green
-  Updated: 2026-11-24T06:14:15Z
-  Vendor: Morrissey US
-  Product Type: Hat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRpinklogohat.png?v=1785266415
-  Price: $20.00 USD
+    Price: $40.00 USD
 - [Kerching Kerching / Isle of Dogs - Black 7" Vinyl](https://us.mporium.org/products/kerching-kerching-isle-of-dogs-black-7-vinyl): Kerching Kerching / Isle of Dogs A1 Kerching Kerching B1 Isle of Dogs Release Date: October 16, 2026
-  Updated: 2026-11-26T06:45:46Z
+  Updated: 2026-12-06T16:43:22Z
   Vendor: Morrissey US
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/603497800896_Morrissey_KerchingKerching_7inch.png?v=1787927152
   Price: $19.98 USD
 - [Zoom Zoom the Little Boy / Without Music the World Dies - Black 7" Vinyl](https://us.mporium.org/products/zoom-zoom-the-little-boy-without-music-the-world-dies-black-7-vinyl): Zoom Zoom the Little Boy / Without Music the World Dies A1 Zoom Zoom the Little Boy B1 Without Music the World Dies Release Date: October 16, 2026
-  Updated: 2026-11-26T06:45:46Z
+  Updated: 2026-12-06T16:43:35Z
   Vendor: Morrissey US
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/603497800902_Morrissey_ZoomZoom_7inch.png?v=1787927506
   Price: $19.98 USD
+- [Lester Bangs / Seasick, Yet Still Docked (acoustic) - Black 7" Vinyl](https://us.mporium.org/products/lester-bangs-black-7-vinyl): Please note: this is a pre-order item. Orders containing this vinyl will ship on or around January 29th, 2027. Lester Bangs / Seasick, Yet Still Docked (acoustic) Set to expand the footprint of his recent album Make-Up Is A Lie, his 14th solo album, legendary singer and songwriter Morrissey highlights another track from the album, “Lester Bangs,” accompanied by a new exclusive acoustic B-side, produced by Mich Ronson, with lyrics written by Morrissey and music by Alain Whyte, titled “Seasick, Yet Still Docked (acoustic).” The pairing is pressed as a 7” vinyl with a glue pocket jacket. A1 Lester Bangs B1 Seasick, Yet Still Docked (acoustic) Release Date: January 29, 2026
+  Updated: 2026-12-06T23:23:51Z
+  Vendor: Morrissey US
+  Product Type: Vinyl
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORR_Lester_Bangs_7in.png?v=1795039901
+  Price: $19.98 USD
+- [Lester Bangs Tee](https://us.mporium.org/products/lester-bangs-tee): Please note: this is a pre-order item and will ship on or around January 29th, 2027. 100% cotton t-shirt in cardinal Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 1/4 20 L 30 1/4 22 XL 31 1/4 24 2XL 32 1/2 26
+  Updated: 2026-12-06T15:49:35Z
+  Vendor: Morrissey US
+  Product Type: T-Shirt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0901/1688/2804/files/MORRLesterBangsTee.png?v=1796159673
+  - [S](https://us.mporium.org/products/lester-bangs-tee?variant=57148126560628)
+    Availability: Available
+    Price: $40.00 USD
+  - [M](https://us.mporium.org/products/lester-bangs-tee?variant=57148126593396)
+    Availability: Available
+    Price: $40.00 USD
+  - [L](https://us.mporium.org/products/lester-bangs-tee?variant=57148126626164)
+    Availability: Available
+    Price: $40.00 USD
+  - [XL](https://us.mporium.org/products/lester-bangs-tee?variant=57148126658932)
+    Availability: Available
+    Price: $40.00 USD
+  - [2XL](https://us.mporium.org/products/lester-bangs-tee?variant=57148126691700)
+    Availability: Available
+    Price: $40.00 USD
 
 ## Collections
 
 - [Home page](https://us.mporium.org/collections/frontpage)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 96
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 97
 - [T-Shirts](https://us.mporium.org/collections/t-shirts)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 55
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 56
 - [Sweatshirts](https://us.mporium.org/collections/sweatshirts)
-  Updated: 2026-11-25T15:40:38Z
+  Updated: 2026-12-01T16:01:14Z
   Total Products: 5
 - [Accessories](https://us.mporium.org/collections/accessories)
-  Updated: 2026-11-27T12:24:26Z
+  Updated: 2026-12-05T12:22:08Z
   Total Products: 25
 - [](https://us.mporium.org/collections/)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 60
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 29
 - [New](https://us.mporium.org/collections/new)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 59
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 60
 - [Apparel](https://us.mporium.org/collections/apparel)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 62
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 63
 - [Event Merch](https://us.mporium.org/collections/event-merch)
-  Updated: 2026-11-28T12:23:39Z
+  Updated: 2026-12-06T12:21:29Z
   Total Products: 26
 - [Music](https://us.mporium.org/collections/music)
-  Updated: 2026-11-26T12:24:31Z
+  Updated: 2026-12-06T12:21:29Z
   Total Products: 11
 - [North America 2025 Tour Merch](https://us.mporium.org/collections/north-america-2025-tour-merch)
-  Updated: 2026-11-25T12:23:57Z
+  Updated: 2026-12-01T16:01:13Z
   Total Products: 6
 - [Best Sellers](https://us.mporium.org/collections/best-sellers)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 101
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 103
 - [New Arrivals](https://us.mporium.org/collections/new-arrivals)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 101
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 103
 - [World Animal Day](https://us.mporium.org/collections/world-animal-day)
-  Updated: 2026-11-23T12:17:46Z
+  Updated: 2026-12-02T12:24:56Z
   Total Products: 3
 - [$10 & Under](https://us.mporium.org/collections/10)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 9
+  Updated: 2026-12-04T21:11:25Z
+  Total Products: 7
 - [$20](https://us.mporium.org/collections/20)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 38
+  Updated: 2026-12-05T12:22:08Z
+  Total Products: 10
 - [$40](https://us.mporium.org/collections/40)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 22
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 36
 - [$20.25](https://us.mporium.org/collections/20-25)
   Updated: 2026-04-28T19:14:16Z
   Total Products: 0
 - [Make-up Is A Lie](https://us.mporium.org/collections/make-up-is-a-lie)
-  Updated: 2026-11-27T12:24:26Z
-  Total Products: 17
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 18
 - [All](https://us.mporium.org/collections/all)
-  Updated: 2026-11-29T12:24:04Z
-  Total Products: 101
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 103
 - [2026 Tour Merch](https://us.mporium.org/collections/2026-tour-merch)
-  Updated: 2026-11-29T12:24:04Z
+  Updated: 2026-12-06T12:21:29Z
   Total Products: 21
 - [Make-up is a Lie Fan Packs](https://us.mporium.org/collections/make-up-is-a-lie-fan-packs)
   Updated: 2026-07-22T15:09:27Z
   Total Products: 3
 - [BOGO Tees](https://us.mporium.org/collections/bogo-tees)
-  Updated: 2026-11-29T12:24:04Z
+  Updated: 2026-12-06T12:21:29Z
   Total Products: 26
 - [Singles](https://us.mporium.org/collections/singles)
-  Updated: 2026-11-26T12:24:31Z
-  Total Products: 5
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 6
 - [$30 Tees](https://us.mporium.org/collections/30-tees)
-  Updated: 2026-11-10T15:01:04Z
-  Total Products: 3
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 7
 - [Dìa de los Muertos](https://us.mporium.org/collections/dia-de-los-muertos)
-  Updated: 2026-11-23T21:57:49Z
-  Total Products: 5
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 9
+- [Lester Bangs](https://us.mporium.org/collections/lester-bangs)
+  Updated: 2026-12-06T12:21:29Z
+  Total Products: 2
 
 ## Store Pages
 
