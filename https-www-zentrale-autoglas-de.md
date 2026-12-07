@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2023-12-08T07:33:19Z
 - Contact Email: post@zentrale-autoglas.de
-- Updated At: 2026-11-30T00:33:56.591Z
+- Updated At: 2026-12-07T00:38:34.200Z
 
 ## Collections
 
@@ -101,13 +101,13 @@
 ## Store Pages
 
 - [Wenn Busglas, dann vom Busglas-Profi](https://www.zentrale-autoglas.de/pages/busglas-busscheibe): 
-  Updated: 2026-08-20T12:56:51Z
+  Updated: 2026-12-04T11:33:26Z
 - [Autoglas-Reparatur PKW-Scheiben](https://www.zentrale-autoglas.de/pages/autoglas-reparatur-in-der-naehe): 
   Updated: 2026-08-20T12:58:49Z
 - [Keine Sorge bei Schäden im Oldtimer-Glas](https://www.zentrale-autoglas.de/pages/oldtimer-glas-autoscheiben-sonderanfertigung): 
   Updated: 2026-07-15T06:27:13Z
 - [Ihre beschädigte LKW-Scheibe professionell reparieren oder tauschen](https://www.zentrale-autoglas.de/pages/lkw-scheibe-lkw-glas): 
-  Updated: 2026-07-15T06:29:12Z
+  Updated: 2026-12-04T11:32:00Z
 - [Kabinenscheiben für Traktoren und andere Landmaschinen](https://www.zentrale-autoglas.de/pages/kabinenscheiben-traktoren-scheiben-nach-mass): 
   Updated: 2026-07-15T06:31:39Z
 - [Baumaschinenglas reparieren und austauschen](https://www.zentrale-autoglas.de/pages/baumaschinen-glas-bagger-scheiben): 
@@ -147,7 +147,7 @@
 - [Barrierefreiheits-Erklärung](https://www.zentrale-autoglas.de/pages/barrierefreiheits-erklaerung)
   Updated: 2026-02-18T15:04:29Z
 - [Kontakt](https://www.zentrale-autoglas.de/pages/kontakt): 
-  Updated: 2026-08-20T12:53:53Z
+  Updated: 2026-12-04T11:30:58Z
 
 # Agent Instructions
 
