@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-08-24T11:32:05Z
 - Contact Email: support@carteluxventures.com
-- Updated At: 2026-11-30T00:56:52.693Z
+- Updated At: 2026-12-07T01:05:04.782Z
 
 ## Products
 
@@ -18,19 +18,19 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image484.jpg?v=1795281523
   Price: $98.49 USD
 - [Stanley Quencher H2.0 FlowState 40 oz Tumbler - Black](https://carteluxventures.com/products/stanley-quencher-flowstate-40oz-tumbler-black): Stanley Quencher H2.0 Flow State 40oz Tumbler in Black — an insulated tumbler made to slot into the routine you already keep. Make it part of your day.
-  Updated: 2026-11-28T10:14:30Z
+  Updated: 2026-11-30T11:15:26Z
   Vendor: Stanley
   Product Type: Kitchen & Dining
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image452_42c12c03-29e1-457f-a6fc-9ed745e3c700.jpg?v=1790223521
-  Price: $56.54 USD
+  Price: $76.33 USD
 - [Stanley Black Chroma Quencher H2.0 40 oz Tumbler](https://carteluxventures.com/products/stanley-black-chroma-40oz-quencher-tumbler): Black meets iridescent trim on the Stanley Black Chroma Quencher H2.0 tumbler. The 40 oz cup is shown with a matching handle, black lid and reusable straw.
-  Updated: 2026-11-28T10:14:31Z
+  Updated: 2026-11-30T11:15:26Z
   Vendor: Stanley
   Product Type: Kitchen & Dining
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image454_e361c954-a5ae-4ef9-a64a-52c4a1a174ea.jpg?v=1795281522
-  Price: $82.89 USD
+  Price: $111.90 USD
 - [Stanley Wicked Elphaba Green 40 oz Tumbler for Hydration](https://carteluxventures.com/products/stanley-wicked-elphaba-green-flowstate-tumbler): Deep green, black and gold define the Stanley x Wicked Elphaba 40 oz tumbler, with vacuum-insulated stainless steel, a FlowState lid and reusable straw.
   Updated: 2026-11-28T10:14:32Z
   Vendor: Stanley
@@ -109,12 +109,12 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image606_506ce0ed-4f31-45e4-a4ff-a0998cb3a81e.jpg?v=1795281515
   Price: $117.94 USD
 - [Stanley Quencher H2.0 Halloween Web Glow 40 oz Tumbler](https://carteluxventures.com/products/rare-40oz-black-the-flowstate-quencher-h2-0-tumbler-ni): Black and lime-green accents give the Stanley Halloween Web Glow 40 oz Quencher a seasonal look, with insulation, a FlowState lid, straw and carry handle.
-  Updated: 2026-11-28T10:14:34Z
+  Updated: 2026-11-30T11:15:27Z
   Vendor: Stanley
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image461_6acd30e7-df3a-4785-96d1-0bd4157a862c.jpg?v=1795281514
-  Price: $75.09 USD
+  Price: $101.37 USD
 - [Stanley Black Chroma Quencher H2.0 FlowState 40 oz Tumbler](https://carteluxventures.com/products/rare-40oz-black-chroma-the-flowstate-quencher-h2-0-tumbler-ni): Iridescent accents lift the black finish of this Stanley Black Chroma 40 oz tumbler, with vacuum insulation, a FlowState three-position lid and reusable straw.
   Updated: 2026-11-28T10:14:35Z
   Vendor: Stanley
@@ -137,12 +137,12 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image527.jpg?v=1795281513
   Price: $98.44 USD
 - [Hello Kitty Purple Glitter FlowState 40 oz Tumbler](https://carteluxventures.com/products/hello-kitty-cup-flowstate-tumbler-40oz-purple-glitter-limited-edition): Hello Kitty faces cover a purple glitter finish on this 40 oz FlowState tumbler, complete with insulated construction, a carry handle, lid and reusable straw.
-  Updated: 2026-11-28T10:14:36Z
+  Updated: 2026-12-06T06:14:54Z
   Vendor: Sanrio
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image484.png?v=1795281512
-  Price: $73.09 USD
+  Price: $68.95 USD
 - [Stanley Purple Stars 40 oz Travel Tumbler with Handle](https://carteluxventures.com/products/purple-w-stars-tumbler-40oz): Colorful stars brighten this Stanley purple 40 oz travel tumbler, with an integrated handle, reusable straw and drink-through lid for everyday sipping.
   Updated: 2026-11-28T10:14:36Z
   Vendor: Stanley
@@ -157,13 +157,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image551_05719260-f48b-415b-8776-53a2614a580e.jpg?v=1795281510
   Price: $90.69 USD
-- [Wicked x Target Elphaba Quencher H2.0 Tumbler, 40 oz](https://carteluxventures.com/products/wicked-x-target-elphaba-40oz-h2-0-flowstate-quencher-tumbler): Wicked x Target Elphaba meets the 40 oz Quencher H2.0 tumbler, with stainless steel, vacuum insulation, a FlowState lid, straw and handle for daily drinks.
-  Updated: 2026-11-28T10:14:36Z
+- [Wicked x Target Elphaba FlowState 40oz Quencher H2.0 Tumbler](https://carteluxventures.com/products/wicked-x-target-elphaba-40oz-h2-0-flowstate-quencher-tumbler): Wicked x Target Elphaba meets the 40 oz Quencher H2.0 tumbler, with stainless steel, vacuum insulation, a FlowState lid, straw and handle for daily drinks.
+  Updated: 2026-11-30T11:15:25Z
   Vendor: Wicked x
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/vlr-us-564.jpg?v=1795280873
-  Price: $58.71 USD
+  Price: $79.26 USD
 - [Stanley Green Chroma Quencher H2.0 FlowState 40 oz Tumbler](https://carteluxventures.com/products/rare-40oz-green-chorma-the-flowstate-quencher-h2-0-tumbler-ni): Deep Chroma Green meets iridescent trim on this Stanley 40 oz Quencher, with vacuum insulation, a FlowState three-position lid, handle and reusable straw.
   Updated: 2026-11-28T10:14:37Z
   Vendor: Stanley
@@ -171,29 +171,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/image473.jpg?v=1795281510
   Price: $51.99 USD
-- [Jean Paul Gaultier La Belle Intense EDP for Women 3.4 oz](https://carteluxventures.com/products/la-belle-intense-by-jean-paul-gaultier-for-her-edp-3-3-3-4-oz): Green pear and jasmine meet tonka bean and vanilla in Jean Paul Gaultier La Belle Le Parfum, a warm, luscious 100 ml eau de parfum intense for women.
-  Updated: 2026-11-29T06:32:48Z
-  Vendor: JEAN PAUL GAULTIER
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_6f875cd2-5f55-436c-bf4f-50c75390b2e4.webp?v=1795281524
-  Price: $68.00 USD
-- [Jean Paul Gaultier La Belle Eau de Parfum for Women 100 ml](https://carteluxventures.com/products/jean-paul-gaultier-la-belle-perfume-for-women-3-4-oz-100ml-eau-de-parfum-spray): Fresh bergamot and juicy green pear blend into warm vanilla in Jean Paul Gaultier La Belle. Discover the women’s 100 ml eau de parfum natural spray.
-  Updated: 2026-11-29T06:32:49Z
-  Vendor: JEAN PAUL GAULTIER
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_eb464e69-83eb-4b92-b360-a39fe5bae79f.webp?v=1795281525
-  Price: $74.99 USD
-- [Jean Paul Gaultier Le Male Eau de Toilette Spray](https://carteluxventures.com/products/jean-paul-gaultier-men-s-eau-de-toilette-spray): Jean Paul Gaultier Le Male brings together cooling mint, aromatic lavender and warm vanilla. An amber aromatic men’s eau de toilette in a spray format.
-  Updated: 2026-11-28T10:14:38Z
+- [Jean Paul Gaultier Le Male Men's Eau de Toilette Spray](https://carteluxventures.com/products/jean-paul-gaultier-men-s-eau-de-toilette-spray): Jean Paul Gaultier Le Male brings together cooling mint, aromatic lavender and warm vanilla. An amber aromatic men’s eau de toilette in a spray format.
+  Updated: 2026-11-30T11:15:26Z
   Vendor: JEAN PAUL GAULTIER
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/gxp-9228_0a63fb28-5c0b-4d93-a4e2-7227772f9757.jpg?v=1795281525
   Price: $56.78 USD
-- [Jean Paul Gaultier Le Male Aviator Perfume](https://carteluxventures.com/products/jean-paul-gaultier-le-male-aviator): Fresh mint, green violet and woody notes shape Jean Paul Gaultier Le Male Aviator, an aromatic men’s fragrance with a crisp opening and woody foundation.
-  Updated: 2026-11-28T10:14:37Z
+- [Jean Paul Gaultier Le Male Aviator Men's Perfume](https://carteluxventures.com/products/jean-paul-gaultier-le-male-aviator): Fresh mint, green violet and woody notes shape Jean Paul Gaultier Le Male Aviator, an aromatic men’s fragrance with a crisp opening and woody foundation.
+  Updated: 2026-11-30T11:15:24Z
   Vendor: JEAN PAUL GAULTIER
   Product Type: Perfume
   Availability: Available
@@ -242,7 +228,7 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_49406104-20d1-4075-9e1b-1d567b8ca2a3.webp?v=1795281530
   Price: $66.00 USD
 - [Chanel Coco Eau de Parfum Spray for Women 3.4 oz](https://carteluxventures.com/products/coco-by-chanel-for-women-eau-de-parfum-spray-3-4-ounce): Rose and jasmine meet orange and spice in Chanel Coco Eau de Parfum, over patchouli, tonka bean, vanilla and sandalwood. A women’s 100 ml spray.
-  Updated: 2026-11-28T11:20:08Z
+  Updated: 2026-12-02T02:39:28Z
   Vendor: CHANEL
   Product Type: Perfume
   Availability: Available
@@ -276,13 +262,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B01LDAG2JS.01.LZZZZZZZ.jpg?v=1795281535
   Price: $91.00 USD
-- [Chanel Allure Homme Edition Blanche Eau de Parfum 3.4 oz](https://carteluxventures.com/products/chanel-allure-homme-edition-blanche-eau-de-parfum-spray-3-4oz): Lemon and bergamot brighten Chanel Allure Homme Édition Blanche, with sandalwood, cedar, Madagascar vanilla and vetiver. A men’s 100 ml EDP spray.
-  Updated: 2026-11-29T06:32:49Z
-  Vendor: CHANEL
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_93b11c7a-6254-442e-8b49-be256063aa9f.webp?v=1795281536
-  Price: $96.00 USD
 - [Chanel Gabrielle Essence Eau de Parfum Spray 3.4 oz](https://carteluxventures.com/products/gabrielle-essence-3-4-oz-eau-de-parfum-spray-by-chanel): Ylang-ylang, jasmine, orange blossom and tuberose meet creamy coconut and sandalwood in Chanel Gabrielle Essence. A radiant 3.4 oz eau de parfum spray.
   Updated: 2026-11-28T10:14:39Z
   Vendor: CHANEL
@@ -339,20 +318,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_3bd3077d-93ac-4fde-9fda-4d6b0a14c4f7.webp?v=1795281541
   Price: $91.00 USD
-- [DIPTYQUE Do Son Eau de Parfum Spray 2.5 oz](https://carteluxventures.com/products/diptyque-do-son-2-5-oz-women-s-eau-de-parfum-spray): Tuberose, orange blossom, jasmine and amberwood shape Diptyque Do Son eau de parfum, inspired by childhood summers in Vietnam. Listed in a 2.5 oz size.
-  Updated: 2026-11-28T10:14:36Z
-  Vendor: DIPTYQUE
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_d89dd914-58bc-43f1-b434-60c4e3451aeb.webp?v=1795281542
-  Price: $90.99 USD
-- [Diptyque Do Son Eau de Parfum 3.4 oz](https://carteluxventures.com/products/diptyque-do-son-3-4oz-100ml-women-s-eau-de-parfum): Tuberose, orange blossom and jasmine define Diptyque Do Son Eau de Parfum, with amberwood beneath its white flowers. Explore the listed 3.4 oz size.
-  Updated: 2026-11-28T10:14:31Z
-  Vendor: DIPTYQUE
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_6b2f5413-c49a-4a60-a7f4-7dad2e667274.webp?v=1795281543
-  Price: $103.99 USD
 - [BYREDO Mojave Ghost Eau de Parfum 100 ml](https://carteluxventures.com/products/byredo-mojave-ghost-3-4oz-100ml-eau-de-parfum): Ambrette and sapodilla meet magnolia and violet in Byredo Mojave Ghost, with sandalwood, cedar and ambergris. Explore the unisex 100 ml eau de parfum.
   Updated: 2026-11-28T10:14:32Z
   Vendor: BYREDO
@@ -514,13 +479,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_c4314722-c3c9-4978-90cd-23d172385a60.webp?v=1795281558
   Price: $76.00 USD
-- [Carolina Herrera Very Good Girl Glam Fragrance 2.7 oz](https://carteluxventures.com/products/good-girl-very-glam-by-carolina-herrera-2-7-oz-edp-perfume-for-women): Black cherry and bitter almond meet rose in Carolina Herrera Very Good Girl Glam, with Bourbon vanilla adding warmth. Explore the listed 2.7 oz fragrance.
-  Updated: 2026-11-28T17:22:57Z
-  Vendor: CAROLINA HERRERA
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_c405400b-f04d-4591-9e12-f636f5f5a6e1.webp?v=1795281559
-  Price: $76.00 USD
 - [CAROLINA HERRERA Good Girl Eau de Parfum 80ml](https://carteluxventures.com/products/carolina-herrera-good-girl-80ml-women-s-eau-de-parfum): Almond, coffee and bergamot introduce white florals in Carolina Herrera Good Girl, over tonka, cacao, vanilla, praline, sandalwood and musk. 80 ml EDP.
   Updated: 2026-11-28T13:56:37Z
   Vendor: CAROLINA HERRERA
@@ -564,82 +522,75 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/51v_WmdXiyL._SL1000___23797.1668681519.webp?v=1795281564
   Price: $62.00 USD
 - [Yves Saint Laurent Mon Paris Eau de Parfum 3 oz](https://carteluxventures.com/products/yves-saint-laurent-mon-paris-eau-de-parfum-spray-3-fluid-ounce): Strawberry, raspberry, bergamot and pear open YSL Mon Paris, followed by rose, peony and orange blossom over patchouli, white musk and vanilla. 90 ml.
-  Updated: 2026-11-28T10:14:37Z
+  Updated: 2026-12-01T10:05:48Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B01H2D7G72.01.LZZZZZZZ_f2a86042-9e87-4968-8c7a-36bc324a03ff.jpg?v=1795281564
-  Price: $111.00 USD
+  Price: $122.10 USD
 - [Yves Saint Laurent Black Opium Eau de Parfum 3 oz](https://carteluxventures.com/products/yves-saint-laurent-eau-de-parfum-spray-for-women-black-opium-3-ounc): Coffee, white flowers and vanilla create Yves Saint Laurent Black Opium’s signature, supported by cedar and patchouli. Discover the 3 oz eau de parfum spray.
-  Updated: 2026-11-28T10:14:37Z
+  Updated: 2026-12-01T10:09:31Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B00NBK5JHK.01.LZZZZZZZ_b6fe0595-7614-4094-a677-b282ec3c582b.jpg?v=1795281564
-  Price: $110.00 USD
-- [Armani Code Absolu Eau de Parfum for Men 110 ml](https://carteluxventures.com/products/armani-code-absolu-110-ml-men-s-eau-de-parfum): Green mandarin, a rum accord and warm vanilla give Armani Code Absolu its rich aromatic character, with tonka bean adding depth. A 110 ml eau de parfum.
-  Updated: 2026-11-28T10:14:38Z
-  Vendor: ARMANI
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/121941112110_1_976b3a6b-0d8f-4c64-a831-0390a552c219.jpg?v=1795281565
-  Price: $111.00 USD
+  Price: $121.00 USD
 - [Yves Saint Laurent Y L’Elixir Fragrance Spray 2 oz](https://carteluxventures.com/products/y-l-elixir-spray-2-0oz-by-yves-saint-laurent-for-men): Lavender, fresh geranium and oud give Yves Saint Laurent Y L’Elixir its woody-spicy character. Explore the aromatic contrast of this 2 oz fragrance spray.
-  Updated: 2026-11-28T13:56:36Z
+  Updated: 2026-12-01T10:05:48Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1200_88f9cf78-5743-4dd7-9bab-65db3ea4e7e3.jpg?v=1795281566
-  Price: $90.00 USD
+  Price: $99.00 USD
 - [Yves Saint Laurent Y Eau de Parfum 3.3 fl oz](https://carteluxventures.com/products/yves-saint-laurent-y-for-men-eau-de-parfum-multi-3-3-fl-oz): Fresh sage, geranium and warm woods define Yves Saint Laurent Y Eau de Parfum, lifted by bergamot, ginger and apple. Discover the men’s 3.3 fl oz eau de parfum.
-  Updated: 2026-11-28T10:14:38Z
+  Updated: 2026-12-01T10:05:49Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B00G1IKT2O.01.LZZZZZZZ.jpg?v=1795281567
-  Price: $90.00 USD
+  Price: $99.00 USD
 - [Yves Saint Laurent Y Le Parfum for Men 3.4 oz](https://carteluxventures.com/products/yves-saint-laurent-y-le-parfum-men-edp-spray-3-4-ounce): Fresh geranium and earthy patchouli shape the aromatic-woody character of Yves Saint Laurent Y Le Parfum. Explore this men’s fragrance in a 3.4 oz spray.
-  Updated: 2026-11-28T10:14:39Z
+  Updated: 2026-12-01T10:05:49Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B08XJTL86Z.01.LZZZZZZZ.jpg?v=1795281567
-  Price: $93.00 USD
+  Price: $102.30 USD
 - [Yves Saint Laurent Libre Le Parfum 3 oz](https://carteluxventures.com/products/yves-saint-laurent-libre-le-parfum-for-women-3-0-oz-90ml): Saffron, ginger and orange introduce lavender and orange blossom in Yves Saint Laurent Libre Le Parfum, over vanilla, honey and tonka bean. 3 oz fragrance.
-  Updated: 2026-11-28T13:56:37Z
+  Updated: 2026-12-01T10:05:50Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_cfd43734-8144-42db-8238-177480e85fc0.webp?v=1795281568
-  Price: $93.00 USD
+  Price: $102.30 USD
 - [YSL Libre Flowers & Flames Eau de Parfum 3 oz](https://carteluxventures.com/products/ysl-libre-flowers-and-flames-eau-de-parfum-spray-3-oz-90ml): Creamy coco-palm flower and desert lily enrich YSL Libre Flowers & Flames, with orange blossom, lavender and vanilla. A warm floral 90 ml EDP spray.
-  Updated: 2026-11-28T10:14:29Z
+  Updated: 2026-12-01T10:05:33Z
   Vendor: YSL
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_b7a1573a-7af9-4192-8678-a4b5a52b3e80.webp?v=1795281568
-  Price: $93.00 USD
+  Price: $102.30 USD
 - [Yves Saint Laurent Libre Eau de Parfum 3 oz](https://carteluxventures.com/products/ysl-libre-by-yves-saint-laurent-eau-de-parfum-spray-3-oz-90ml): French lavender and Moroccan orange blossom shape Yves Saint Laurent Libre Eau de Parfum. Vanilla and a musk accord warm this floral fragrance. 90 ml.
-  Updated: 2026-11-28T10:14:30Z
+  Updated: 2026-12-01T10:05:33Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_50b26cd9-1359-483f-a135-4be05e70c02c.webp?v=1795281569
-  Price: $93.00 USD
+  Price: $102.30 USD
 - [Yves Saint Laurent MYSLF Le Parfum Fragrance](https://carteluxventures.com/products/yves-saint-laurent-myslf-le-parfum-3-4): Black pepper opens YSL MYSLF Le Parfum before orange blossom, warm woods and bourbon vanilla unfold. Discover the men’s woody-floral fragrance.
-  Updated: 2026-11-28T10:14:31Z
+  Updated: 2026-12-01T10:05:50Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1200_a2f23b6b-3689-4abe-8e9e-83bccd2f1c14.jpg?v=1795281570
-  Price: $106.00 USD
+  Price: $116.60 USD
 - [Yves Saint Laurent MYSLF Eau de Parfum 3.3 oz](https://carteluxventures.com/products/ysl-myself-yves-saint-laurent-men-3-3-oz-100ml-eau-de-parfum-spray): YSL MYSLF Eau de Parfum blends bergamot, Tunisian orange blossom and warm woody notes with patchouli and Ambrofix. A men's fragrance in 3.3 fl oz.
-  Updated: 2026-11-28T10:14:31Z
+  Updated: 2026-12-01T10:05:34Z
   Vendor: YVES SAINT LAURENT
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_7d345bd6-ddc3-417e-8491-74b087bc9834.webp?v=1795281570
-  Price: $106.00 USD
+  Price: $116.60 USD
 - [Valentino Uomo Born in Roma Extradose Parfum 3.4 oz](https://carteluxventures.com/products/valentino-uomo-born-in-roma-extradose-parfum-men-3-4-oz): Spices, lavandin and vetiver define Valentino Uomo Born in Roma Extradose, with citrus and guaiac wood adding contrast. A 3.4 oz men’s fragrance.
   Updated: 2026-11-28T13:56:38Z
   Vendor: VALENTINO
@@ -725,33 +676,26 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_d2fafc4a-9449-41a6-bd80-571efcf0bb4b.webp?v=1795281579
   Price: $115.00 USD
 - [Creed Discovery Set Eau de Parfum | Explore 4 Iconic Scents](https://carteluxventures.com/products/creed-4-piece-30ml-set-suit-perfume): Creed Discovery Set with four 30ml eau de parfum bottles. A multi-fragrance introduction to Creed for exploring scents or choosing a perfume discovery gift.
-  Updated: 2026-11-28T10:14:34Z
+  Updated: 2026-12-05T20:16:48Z
   Vendor: CREED
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1200_58ff6acb-27af-40c5-a851-6a2513f10fb4.jpg?v=1795281580
-  Price: $100.95 USD
-- [Creed Centaurus Eau de Parfum 100 ml](https://carteluxventures.com/products/creed-centaurus-1760-100ml-3-3-fl-oz): Tobacco, pink pepper, cinnamon and cardamom define Creed Centaurus, with sandalwood, jasmine, heliotrope, patchouli, tonka and Bourbon vanilla. 100 ml.
-  Updated: 2026-11-28T10:14:34Z
-  Vendor: CREED
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_c961e153-7a7c-4ca2-a68b-6a8461495f22.webp?v=1795281579
-  Price: $111.00 USD
+  Price: $179.95 USD
 - [Creed Delphinus Woody Amber Perfume 100 ml](https://carteluxventures.com/products/delphinus-by-creed-3-3-fl-oz-100-ml): Incense, black and pink pepper, almond, heliotrope and orchid meet orris in Creed Delphinus, with patchouli, tonka and Bourbon vanilla. A 100 ml spray.
-  Updated: 2026-11-28T13:56:38Z
+  Updated: 2026-11-30T22:11:30Z
   Vendor: CREED
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_26511a53-9016-4345-b374-c538b3b533c0.webp?v=1795281581
-  Price: $111.00 USD
+  Price: $159.95 USD
 - [Creed Queen of Silk Women’s Fragrance 2.5 oz](https://carteluxventures.com/products/creed-queen-of-silk-2-5-oz-edp-parfum-perfume): Chinese osmanthus, tuberose and passionfruit lead Creed Queen of Silk into patchouli, cedar, agarwood, Madagascan vanilla and amber. A 2.5 oz fragrance.
-  Updated: 2026-11-28T10:14:34Z
+  Updated: 2026-11-30T22:11:31Z
   Vendor: CREED
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_d105a7f7-df35-496e-9438-07b1d6327b58.webp?v=1795281581
-  Price: $111.00 USD
+  Price: $159.95 USD
 - [Creed Aventus for Her Eau de Parfum 3.4 oz](https://carteluxventures.com/products/creed-aventus-for-her-3-4-oz-women-eau-de-parfum): Citrus brightness, Bulgarian rose and earthy patchouli shape Creed Aventus for Her Eau de Parfum. Discover this women’s floral-woody fragrance in 3.4 oz.
   Updated: 2026-11-28T11:20:12Z
   Vendor: CREED
@@ -1026,19 +970,19 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B0CLFQ55CM.01.LZZZZZZZ_162a5f88-26d6-45ef-afe5-6177b0257015.jpg?v=1795281606
   Price: $180.30 USD
 - [MFK Baccarat Rouge 540 Eau de Parfum 70 ml](https://carteluxventures.com/products/maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-spray-2-3-fl-oz): Jasmine and saffron meet ambergris accord and dry woods in Maison Francis Kurkdjian Baccarat Rouge 540, a woody ambery floral eau de parfum in 70 ml.
-  Updated: 2026-11-28T11:20:19Z
+  Updated: 2026-12-04T06:50:39Z
   Vendor: MAISON FRANCIS KURKDJIAN
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B01B7AP3RQ.01.LZZZZZZZ.jpg?v=1795281607
-  Price: $115.99 USD
+  Price: $194.95 USD
 - [Baccarat Rouge 540 Extrait de Parfum – MFK](https://carteluxventures.com/products/maison-francis-kurkdjian-baccarat-rouge-540-pure-perfume-2-3-fl-oz): Bitter almond and Grandiflorum jasmine meet mineral ambergris and ambery woods in MFK Baccarat Rouge 540 Extrait de Parfum. Explore the 70 ml fragrance.
-  Updated: 2026-11-28T11:20:20Z
+  Updated: 2026-12-04T06:50:39Z
   Vendor: MAISON FRANCIS KURKDJIAN
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B074V34X4C.01.LZZZZZZZ_2bde6010-cad1-4c17-94f3-013938764e01.jpg?v=1795281608
-  Price: $115.00 USD
+  Price: $194.95 USD
 - [Maison Francis Kurkdjian Baccarat Rouge 540 Eau de Parfum](https://carteluxventures.com/products/maison-francis-kurkdjian-eau-de-parfum): Baccarat Rouge 540 Eau de Parfum by Maison Francis Kurkdjian blends grandiflorum jasmine and saffron with mineral ambergris facets and freshly cut cedar.
   Updated: 2026-11-28T11:20:20Z
   Vendor: MAISON FRANCIS KURKDJIAN
@@ -1061,19 +1005,19 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/perfume-roja-parfums-scandal-pour-homme-edp-m-50-ml-1-prive-perfumes_3dbd626f-460c-4fe0-9cc9-9fe322e73818.jpg?v=1795281610
   Price: $150.99 USD
 - [Bond No. 9 Greenwich Village Eau de Parfum 100 ml](https://carteluxventures.com/products/bond-no-9-new-york-greenwich-village-unisex-eau-de-parfum): Cassis, lychee and mandarin brighten Bond No. 9 Greenwich Village before peony, waterlily, jasmine and a sweet woody base. Explore the 100 ml EDP spray.
-  Updated: 2026-11-28T10:14:30Z
+  Updated: 2026-12-03T20:59:04Z
   Vendor: BOND No. 9
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B07QXL9ZMB.01.LZZZZZZZ_4377c452-ff17-41cb-8486-3b8a6b294950.jpg?v=1795281610
-  Price: $116.00 USD
+  Price: $124.95 USD
 - [Bond No. 9 TriBeCa Unisex Eau de Parfum 100 ml](https://carteluxventures.com/products/bond-no-9-new-york-tribeca-unisex-eau-de-parfum): Cacao absolute and green hazelnut meet jasmine sambac, cedarwood, ambroxan, moss and caramel in Bond No. 9 TriBeCa, a 100 ml unisex eau de parfum spray.
-  Updated: 2026-11-28T10:14:30Z
+  Updated: 2026-12-03T20:59:06Z
   Vendor: BOND No. 9
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/B0D87JFSV3.01.LZZZZZZZ.jpg?v=1795281611
-  Price: $141.00 USD
+  Price: $149.00 USD
 - [Kilian Flower of Immortality Eau de Parfum 50 ml](https://carteluxventures.com/products/flower-of-immortality-by-kilian-1-7-oz): White peach and blackcurrant meet iris and rose in Kilian Flower of Immortality, settling into tonka bean. Discover the fruity-floral 50 ml EDP spray.
   Updated: 2026-11-28T11:20:21Z
   Vendor: Kilian
@@ -1095,13 +1039,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_deed4683-2aee-41d4-b017-c1c5c5f9766a.webp?v=1795281613
   Price: $116.95 USD
-- [Versace Eros Pour Femme Eau de Parfum 100 ml](https://carteluxventures.com/products/versace-eros-pour-femme-3-4oz-edp-spray-for-women): Sicilian lemon and pomegranate lead into jasmine, peony and warm woods in Versace Eros Pour Femme. Discover the women’s 100 ml eau de parfum spray.
-  Updated: 2026-11-28T11:20:23Z
-  Vendor: VERSACE
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1200_c7dbcd23-189b-4731-b2f4-38f1fabcaf0d.jpg?v=1795281614
-  Price: $76.99 USD
 - [Versace Eros Eau de Parfum for Men, 100 ml](https://carteluxventures.com/products/versace-eros-by-gianni-versace-3-4-oz-edp-cologne-for-men): Mint oil and candied apple lift Italian lemon and mandarin in Versace Eros eau de parfum. Discover its aromatic, woody character in a 100 ml men’s spray.
   Updated: 2026-11-28T11:20:23Z
   Vendor: VERSACE
@@ -1131,7 +1068,7 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/1127369_800x_8f565d21-bf92-4d1c-874c-5faa0673683a.jpg?v=1795281617
   Price: $181.00 USD
 - [Dior Sauvage Elixir Fragrance Spray 3.4 oz](https://carteluxventures.com/products/dior-sauvage-elixir-parfum-spray-for-men-3-4-oz): Grapefruit, cinnamon, nutmeg and cardamom meet Nyons lavender in Dior Sauvage Elixir, with sweet woods adding depth. Explore this spicy 3.4 oz fragrance spray.
-  Updated: 2026-11-28T11:20:25Z
+  Updated: 2026-12-03T12:26:33Z
   Vendor: DIOR
   Product Type: Perfume
   Availability: Available
@@ -1194,7 +1131,7 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_f5f1de0b-82a1-4f3d-ac2b-00c562411ca7.webp?v=1795281625
   Price: $86.95 USD
 - [Chanel Allure Eau de Parfum, 3.4 oz](https://carteluxventures.com/products/chanel-allure-3-4-oz-100ml-eau-de-parfum): Discover Chanel Allure Eau de Parfum 3.4 oz with floral amber notes. Experience the perfect blend of jasmine, rose, and vanilla in a luxurious perfume.
-  Updated: 2026-11-28T20:56:45Z
+  Updated: 2026-11-30T05:09:55Z
   Vendor: CHANEL
   Product Type: Perfume
   Availability: Available
@@ -1305,13 +1242,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/5924495EFB42-creed-silver-mountain-water-3-3-oz_dc07e96d-f5bf-4494-9bca-b46fe308ce37.jpg?v=1795281638
   Price: $165.00 USD
-- [Prada Luna Rossa Ocean Le Parfum, Men's 1.6 oz](https://carteluxventures.com/products/prada-prada-luna-rossa-ocean-eau-de-parfum-spray-1-6-oz): Lemon, saffron accord and smoky oakwood shape Prada Luna Rossa Ocean Le Parfum. Explore this men’s 1.6 oz spray with a warm ambery fougère character.
-  Updated: 2026-11-28T11:20:39Z
-  Vendor: PRADA
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/f6bb7272d765-prada-luna-rossa-ocean-edp-1-6-oz.webp?v=1795281639
-  Price: $96.84 USD
 - [Creed Aventus Eau de Parfum for Men, 4 oz Spray](https://carteluxventures.com/products/creed-cred-aventus-eau-de-parfum-spray-4-oz): Bergamot and pineapple give Creed Aventus Eau de Parfum its bright fruit character, with smoky birch and earthy patchouli underneath. A 4 oz men’s spray.
   Updated: 2026-11-28T11:20:40Z
   Vendor: CREED
@@ -1390,12 +1320,12 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/91A11056A59D.webp?v=1795281648
   Price: $150.00 USD
 - [Viktor & Rolf Spicebomb Extreme Eau de Parfum, 90 ml](https://carteluxventures.com/products/viktor-rolf-spicebomb-extreme-eau-de-parfum-spray-3-04-oz): Spicebomb Extreme by Viktor & Rolf is a warm, spicy and woody men’s eau de parfum. Explore the 90 ml / 3.04 fl oz spray for evenings and cooler weather.
-  Updated: 2026-11-28T11:20:08Z
+  Updated: 2026-12-01T09:03:16Z
   Vendor: VIKTOR & ROLF
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/788D12356D79.webp?v=1795281650
-  Price: $76.00 USD
+  Price: $83.60 USD
 - [Giorgio Armani My Way Ylang Eau de Parfum, 50 ml](https://carteluxventures.com/products/giorgio-armani-armani-my-way-eau-de-parfum-ylang-50ml): My Way Ylang by Giorgio Armani is a women’s eau de parfum with a luminous floral, tropical character, listed in a 50 ml / 1.7 fl oz size for fragrance wear.
   Updated: 2026-11-28T13:56:48Z
   Vendor: GIORGIO ARMANI
@@ -1438,20 +1368,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_c60a767d-232e-4875-b756-f04b970a068c.webp?v=1795281654
   Price: $49.99 USD
-- [Emma Digestive Supplement 60 Capsules](https://carteluxventures.com/products/emma-daily-digestive-gut-health-supplement-60-capsules-regularity-bloating-gas-support): Emma digestive supplement combines B vitamins, minerals and botanical ingredients, including berberine and resveratrol. The 60-capsule bottle holds 30 servings.
-  Updated: 2026-11-28T11:20:14Z
-  Vendor: Emma
-  Product Type: supplement
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/WhatsAppImage2026-09-17at10.58.44AM.jpg?v=1795281654
-  Price: $48.77 USD
-- [Lancôme La Vie Est Belle L’Elixir Fragrance for Women](https://carteluxventures.com/products/lancome-la-vie-est-belle-l-elixir-eau-de-parfum-for-women-luxury-fragrance): Raspberry, violet leaf and a warm cocoa-butter accord shape Lancôme La Vie Est Belle L’Elixir, a women’s fragrance with fruity, floral and gourmand facets.
-  Updated: 2026-11-28T11:20:14Z
-  Vendor: Lancôme
-  Product Type: Fragrance product
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/WhatsAppImage2026-09-16at7.18.19AM_23325248-6806-4134-aec6-3efb542e5781.jpg?v=1795281654
-  Price: $63.09 USD
 - [Carolina Herrera Bad Boy Eau de Toilette for Men 100 ml](https://carteluxventures.com/products/carolina-herrera-bad-boy-eau-de-toilette-100ml-3-4-oz-men-s-fragrance-new-sealed): Sage and vetiver balance warm cocoa and tonka bean in Carolina Herrera Bad Boy eau de toilette. Discover the men’s 100 ml spray in a lightning-bolt bottle.
   Updated: 2026-11-28T11:20:15Z
   Vendor: Carolina Herrera
@@ -1516,7 +1432,7 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_1a0b9ec2-363c-4069-9f2e-3ad21e7a3b33.webp?v=1793461224
   Price: $53.99 USD
 - [Bond No. 9 Bleecker Street Unisex Eau de Parfum 100 ml](https://carteluxventures.com/products/bond-no-9-bleecker-street-3-4o-z-100ml-edp-brand-new-box-we-ship-worldwide): Violet leaf and cassis meet cinnamon, oakmoss, patchouli, vanilla and caramel in Bond No. 9 Bleecker Street, a warm, spicy unisex eau de parfum, 100 ml.
-  Updated: 2026-11-28T11:20:17Z
+  Updated: 2026-11-30T11:46:30Z
   Vendor: Bond No. 9
   Product Type: Fragrance product
   Availability: Available
@@ -1621,12 +1537,12 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_d5e065dc-9541-4603-b6d1-6102ef76ac89.webp?v=1795281670
   Price: $39.49 USD
 - [Valentino Donna Born in Roma Intense Eau de Parfum 100 ml](https://carteluxventures.com/products/valentino-donna-born-in-roma-intense-eau-de-parfum-spray-para-mujer-3-4): Bourbon vanilla and amber frame a jasmine heart with benzoin in Valentino Donna Born in Roma Intense. Explore the women’s eau de parfum in 100 ml.
-  Updated: 2026-11-28T11:20:27Z
+  Updated: 2026-12-01T17:46:29Z
   Vendor: Valentino
   Product Type: Fragrance product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_ae75c0b1-f545-4881-8c5d-718d753f94ac.webp?v=1795281670
-  Price: $58.49 USD
+  Price: $87.74 USD
 - [Rabanne Million Gold for Her Refillable Fragrance 3 oz](https://carteluxventures.com/products/eau-de-parfum-3-fl-oz-rabanne-million-gold-for-her-refillable-long-lasting-women): Jasmine and ylang-ylang give Rabanne Million Gold for Her a white-floral character, with lavender and vanilla. A refillable women’s fragrance, 3 fl oz.
   Updated: 2026-11-28T11:20:27Z
   Vendor: Rabanne
@@ -1635,12 +1551,12 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_23c84aff-f760-42e3-96eb-9e320d607c4c.webp?v=1795281671
   Price: $64.24 USD
 - [Yves Saint Laurent MYSLF Eau de Parfum for Men 3.4 oz](https://carteluxventures.com/products/myself-by-yves-saint-laurent-cologne-for-men-edp-3-3-3-4-oz-new-in-box): Calabrian bergamot and Tunisian orange blossom meet patchouli and Ambrofix in YSL MYSLF. Explore the men’s eau de parfum in a 3.4 oz size.
-  Updated: 2026-11-28T11:20:26Z
+  Updated: 2026-12-01T10:05:34Z
   Vendor: Yves Saint Laurent
   Product Type: Fragrance product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_b0f2158f-e374-4a1e-879e-cb9abd327fa5.webp?v=1795281672
-  Price: $84.18 USD
+  Price: $92.60 USD
 - [Azzaro Forever Wanted Elixir Parfum for Men, 100 ml](https://carteluxventures.com/products/azzaro-forever-wanted-elixir-parfum-spray-3-3-oz-100-ml): Raspberry and citrus open Azzaro Forever Wanted Elixir before cardamom, lavender and a leather-woody finish. Discover the men’s 100 ml parfum spray.
   Updated: 2026-11-28T11:20:27Z
   Vendor: Azzaro
@@ -1718,7 +1634,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_effbe904-9a56-459f-a373-1b2a9caa2240.webp?v=1795281679
   Price: $47.19 USD
-[List Continued](https://carteluxventures.com/a/llms-agent/llms.txt?shop=se1k0j-1u.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMTI4MDA2NjM0NzM0NiwibGFzdF92YWx1ZSI6IjExMjgwMDY2MzQ3MzQ2In0%3D)
+- [Valentino Uomo Born in Roma Green Stravaganza EDT Spray](https://carteluxventures.com/products/valentino-uomo-born-in-roma-green-stravaganza-edt-spray-for-men-3-4-oz-100ml-brand-new-sealed70): Discover Valentino Uomo Born In Roma Green Stravaganza for men. This long-lasting EDT offers fresh, woody notes and is perfect for any occasion. Shop now!
+  Updated: 2026-11-28T11:20:33Z
+  Vendor: Veloura LLC
+  Product Type: perfum
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_69a43d92-371e-4739-97ac-d704758576b8.webp?v=1793461262
+  Price: $52.99 USD
+[List Continued](https://carteluxventures.com/a/llms-agent/llms.txt?shop=se1k0j-1u.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMTI4MDA2NjU3NjcyMiwibGFzdF92YWx1ZSI6IjExMjgwMDY2NTc2NzIyIn0%3D)
 
 ## Collections
 
@@ -1747,13 +1670,13 @@
   Updated: 2026-11-06T14:32:39Z
   Total Products: 0
 - [Kitchen & Home](https://carteluxventures.com/collections/kitchen-dining): Tools and tableware that earn their counter space.
-  Updated: 2026-11-28T08:21:02Z
+  Updated: 2026-11-30T11:15:28Z
   Total Products: 6
 - [Mushroom Coffee](https://carteluxventures.com/collections/mushroom-coffee): Mushroom coffee for steady focus without the jitters.
-  Updated: 2026-11-28T08:33:15Z
+  Updated: 2026-12-06T09:52:55Z
   Total Products: 2
 - [Matcha](https://carteluxventures.com/collections/matcha): Ceremonial and everyday matcha, selected for taste.
-  Updated: 2026-11-28T08:33:15Z
+  Updated: 2026-12-06T09:53:04Z
   Total Products: 1
 - [Skincare](https://carteluxventures.com/collections/skincare): Serums, moisturisers and treatments for skin that behaves.
   Updated: 2026-11-29T12:29:39Z
@@ -1771,35 +1694,35 @@
   Updated: 2026-11-06T14:32:39Z
   Total Products: 0
 - [Drinkware & Tumblers](https://carteluxventures.com/collections/drinkware-tumblers): Tumblers and drinkware built to keep up with the day.
-  Updated: 2026-11-28T08:32:32Z
+  Updated: 2026-12-06T06:14:55Z
   Total Products: 22
 - [Best Sellers](https://carteluxventures.com/collections/best-sellers)
   Updated: 2026-11-06T14:32:39Z
   Total Products: 0
 - [Stanley](https://carteluxventures.com/collections/stanley): The complete Stanley catalog — tumblers, bottles, mugs and everyday carry. From timeless classics to the colorways everyone wants.
-  Updated: 2026-11-28T08:21:07Z
+  Updated: 2026-12-06T06:14:55Z
   Total Products: 23
 - [Starbucks](https://carteluxventures.com/collections/starbucks): Starbucks collaborations and drinkware — including the coveted Starbucks x Stanley pieces.
-  Updated: 2026-11-28T08:30:05Z
+  Updated: 2026-12-06T20:13:38Z
   Total Products: 8
 - [Limited Edition](https://carteluxventures.com/collections/limited-edition): Rare, exclusive and collector-grade Stanley releases. When they're gone, they're gone.
-  Updated: 2026-11-28T16:26:33Z
+  Updated: 2026-12-06T20:13:38Z
   Total Products: 29
 - [Collaboration](https://carteluxventures.com/collections/collaboration): Stanley collaborations with Starbucks and other partners — the pieces collectors chase.
-  Updated: 2026-11-28T08:30:11Z
+  Updated: 2026-11-30T12:52:52Z
   Total Products: 8
 - [Men’s Fragrances](https://carteluxventures.com/collections/men-s-fragrances)
-  Updated: 2026-11-29T12:41:55Z
+  Updated: 2026-12-04T06:50:41Z
   Total Products: 106
 - [Women’s Fragrances](https://carteluxventures.com/collections/women-s-fragrances)
-  Updated: 2026-11-29T12:41:55Z
-  Total Products: 121
+  Updated: 2026-12-05T20:16:49Z
+  Total Products: 119
 - [Unisex Fragrances](https://carteluxventures.com/collections/unisex-fragrances)
-  Updated: 2026-11-29T11:22:29Z
-  Total Products: 47
+  Updated: 2026-12-05T20:16:50Z
+  Total Products: 46
 - [Vitamins & Supplements](https://carteluxventures.com/collections/vitamins-supplements)
-  Updated: 2026-11-28T08:22:20Z
-  Total Products: 13
+  Updated: 2026-12-03T20:00:37Z
+  Total Products: 12
 
 ## Blogs
 
