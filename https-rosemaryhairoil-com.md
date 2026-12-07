@@ -6,19 +6,19 @@
 - Timezone: Europe/London
 - Created At: 2025-06-05T12:03:54Z
 - Contact Email: customerservice@rosemaryhairoil.com
-- Updated At: 2026-11-30T00:28:48.877Z
+- Updated At: 2026-12-07T00:31:13.209Z
 
 ## Products
 
 - [Hair Honey Pro-Keratin Growth Shampoo (SLS-free)](https://rosemaryhairoil.com/products/hair-honey-pro-keratin-growth-shampoo): Nourish and strengthen dry hair with Hair Honey Pro-Keratin Growth Shampoo. Infused with honey, argan oil, and sweet almond oil, this SLS-free, natural formula hydrates, softens, and promotes healthy hair growth. Perfect for dry and damaged hair. Shop now!
-  Updated: 2026-11-29T21:40:05Z
+  Updated: 2026-12-06T19:43:03Z
   Vendor: Rosemary Hair Oil Co.
   Product Type: SHAMPOO
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/HairHoneyShampooShopifyProdutcs1024x1024px_1.png?v=1787845194
   Price: £17.99 GBP
 - [Award-Winning Rosemary Hair Oil | Best Hair Growth Oil 2026](https://rosemaryhairoil.com/products/rosemary-hair-oil-intense-growth-syrup): Shop Rosemary Hair Oil Intense Growth Syrup 100ml, named Best Hair Growth Oil by Marie Claire UK 2026. A scalp-first rosemary oil ritual for fuller-looking, healthier-feeling hair. Shop now.
-  Updated: 2026-11-28T22:44:16Z
+  Updated: 2026-12-03T08:49:46Z
   Vendor: Rosemary Hair Oil Co.
   Product Type: NATURAL HAIR OIL
   Availability: Available
@@ -39,14 +39,14 @@
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/V1-Castor-Camilla-100.jpg?v=1779282986
   Price: £32.99 GBP
 - [Hair Honey Pro-Keratin Growth Conditioner 200ml](https://rosemaryhairoil.com/products/hair-honey-pro-keratin-growth-conditioner): Deeply hydrate and strengthen dry, damaged hair with Hair Honey Pro-Keratin Conditioner. 96% natural, keratin-rich formula for growth and shine.
-  Updated: 2026-11-24T19:21:06Z
+  Updated: 2026-12-06T19:44:05Z
   Vendor: Rosemary Hair Oil Co.
   Product Type: CONDITIONER
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/Hair_Honey_Conditioner_Shopify_Products-1024x1024px_1.png?v=1787845935
   Price: £17.99 GBP
 - [Hair Rosé Hydrating Parfum – Long-Lasting Scent & Shine](https://rosemaryhairoil.com/products/hair-rose-hydrating-parfum): Refresh and hydrate your hair with Hair Rosé Hydrating Parfum. Infused with rose floral water, jojoba oil, and panthenol, this natural hair mist helps balance oil levels, nourish the scalp, and support hair growth. Perfect for oily hair types. Shop now!
-  Updated: 2026-11-19T13:35:33Z
+  Updated: 2026-11-30T17:50:57Z
   Vendor: Rosemary Hair Oil Co.
   Product Type: MIST
   Availability: Available
@@ -60,14 +60,14 @@
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/HairHalo_03.jpg?v=1766408265
   Price: £25.00 GBP
 - [Scalp Soothe Essential Brush Set | Eco-Friendly Hair Tools](https://rosemaryhairoil.com/products/scalp-soothe-essential-brush-set): Detangle, style & soothe your scalp with this 3-piece eco-friendly brush set. Includes a comb, detangling brush & silicone scalp massager. For all hair types.
-  Updated: 2026-11-28T22:44:16Z
+  Updated: 2026-12-01T22:39:36Z
   Vendor: Rosemary Hair Oil Co.
   Product Type: ACCESSORIES
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/Tools-set-02.jpg?v=1766408675
   Price: £25.00 GBP
 - [Rosemary VitaGrow Gummies Hair Supplement](https://rosemaryhairoil.com/products/rosemary-vitagrow-gummies-the-growth-boosting-supplement-for-your-hair): Boost your hair's natural growth with Rosemary VitaGrow Gummies. Packed with rosemary extract, biotin, and AnaGain® for stronger, fuller, and healthier hair. Vegan, sugar-free, and deliciously sweet!
-  Updated: 2026-11-20T16:01:57Z
+  Updated: 2026-11-30T17:50:51Z
   Vendor: Rosemary Hair Oil Co.
   Product Type: GUMMIES
   Availability: Available
@@ -95,49 +95,49 @@
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/Scalp_Soothe_Essential_Detangling_Brush_Shopify_Products_1024x1024px_1.png?v=1787328302
   Price: £10.00 GBP
 - [Scalp Care Kit - Complete Scalp System](https://rosemaryhairoil.com/products/hair-growth-starter-kit-save-23): Calm, Stimulate & Protect - Your 360° Scalp Therapy The Complete Scalp System pairs our nutrient-dense Castor & Camellia Root Renewal Hair Oil with a frizz-fighting silk bonnet and an invigorating Scalp Soothe Brush Set. Used together, they lift buildup, nourish follicles and shield strands overnight, laying the perfect foundation for a healthier scalp. Consistent scalp massage, targeted plant oils and friction-free sleep work in harmony to unlock your hair’s full growth potential—no sulfates, silicones or cruelty involved. What’s Inside This Set: Castor Camellia Root Renewal Hair Oil 100ml RHOCo. HairHalo | Pure Silk Bonnet Scalp Soothe Essential Brush Set Healthy Scalp, Healthy Hair
-  Updated: 2026-11-28T22:44:27Z
+  Updated: 2026-12-01T22:39:47Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/Complete_Scalp_System-Shopify_Products_1024x1024px_657eefec-dfb3-4928-a8aa-6847c3313171.jpg?v=1766408675
   Price: £82.99 GBP
 - [90‑Day Growth Power Pack | 3-Month Hair Growth Kit](https://rosemaryhairoil.com/products/90-day-growth-trio-system): Complete 90-day system with Rosemary Hair Growth oil, Keratin shampoo and conditioner + biotin VitaGrow gummies for visibly longer, stronger hair.
-  Updated: 2026-11-28T22:44:25Z
+  Updated: 2026-12-06T19:44:53Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/90_Day-Growth-Power-Pack-Shopify_Products_1024x1024px_1.jpg?v=1768560551
   Price: £136.95 GBP
 - [Hair Growth Kit - 90-Day Luxe Growth Vault](https://rosemaryhairoil.com/products/90-day-luxe-growth-vault): Your 12-Week Ritual for Fuller, Stronger Hair Unlock your healthiest hair in just three months with our complete, clinically-inspired growth system. Powered by plant-derived actives, salon-grade proteins and the sensorial luxury RHOCo. is known for, so you see real results without compromising on clean, cruelty-free standards. What’s Inside This Set: Rosemary Hair Oil Intense Growth Syrup 100ml - Award Winner for Best Hair Growth Oil Hair Honey Pro-Keratin Growth Shampoo 200ml Hair Honey Pro-Keratin Growth Conditioner 200ml Scalp Soothe Essential Massager RHOCo. HairHalo Pure Silk Bonnet x2 Rosemary VitaGrow x60 Gummies Hair Rosé Hydrating Parfum 200ml Grow with Confidence Thousands have already unlocked measurable length and density in just 90 days, now it’s your turn.
-  Updated: 2026-11-28T22:44:26Z
+  Updated: 2026-12-06T19:45:02Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/90_DayLuxeGrowthVault-ShopifyProdutcs1024x1024px_1.jpg?v=1768560486
   Price: £186.94 GBP
 - [Oil Night Long Set | Triple Overnight Hair Growth Oils](https://rosemaryhairoil.com/products/oil-night-long-set): While you sleep, our trio of clean, cruelty-free oils Rosemary, Castor & Camellia, and Argan & Almond works overtime to stimulate growth, repair bonds, and lock in lasting shine.
-  Updated: 2026-11-28T22:44:26Z
+  Updated: 2026-12-03T08:49:56Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/Oil-Night-Long-Shopify_Products_1024x1024px.jpg?v=1754312764
   Price: £100.97 GBP
 - [Hair & Scalp Care Kit - Strength & Length System](https://rosemaryhairoil.com/products/strength-length-system): Support healthy hair with the Strength & Length System. Includes a five-step bundle with rosemary & argan oils plus keratin-infused shampoo & conditioner, everything you need for visibly stronger, longer hair.
-  Updated: 2026-11-28T22:44:27Z
+  Updated: 2026-12-06T19:45:05Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/Strength_Length_System-Shopify_Products_1024x1024px.png?v=1754311477
   Price: £128.96 GBP
 - [Inside-Out Hair Growth Duo](https://rosemaryhairoil.com/products/inside-out-duo): Two-step system, Rosemary Hair Oil Intense Growth Syrup+ biotin-rich VitaGrow Rosemary gummies, for visibly thicker, longer hair in 8-12 weeks. Clean, vegan and dermatologically reviewed.
-  Updated: 2026-11-28T22:44:26Z
+  Updated: 2026-12-03T08:49:56Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/Inside-OutHairGrowthDuo-ShopifyProducts1024x1024px_1.jpg?v=1768560269
   Price: £67.98 GBP
 - [Hair Growth Starter Discovery Kit](https://rosemaryhairoil.com/products/starter-discovery-kit): Boost your hair growth with our Starter Hair Growth Discovery Kit, featuring Rosemary Hair Oil, Scalp Soothe Essential Massager , and Silk Hair Bonnet. Achieve healthier, thicker hair with this complete care routine.
-  Updated: 2026-11-28T22:44:26Z
+  Updated: 2026-12-03T08:49:55Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
@@ -151,7 +151,7 @@
   Image: https://cdn.shopify.com/s/files/1/0956/1790/9001/files/90_DayLuxeGrowthVault-ShopifyProdutcs1024x1024px.jpg?v=1771417256
   Price: £153.95 GBP
 - [Hair Honey Pro-Keratin Growth Shampoo & Conditioner Duo](https://rosemaryhairoil.com/products/hair-honey-pro-keratin-shampoo-conditioner-duo): Shop the Hair Honey Pro-Keratin Growth Shampoo & Conditioner Duo. A strengthening wash-day routine for softer, healthier and stronger-looking hair.
-  Updated: 2026-11-24T19:21:16Z
+  Updated: 2026-12-06T19:44:14Z
   Vendor: Rosemary Hair Oil Company
   Product Type: 
   Availability: Available
@@ -164,25 +164,25 @@
   Updated: 2026-08-07T12:29:43Z
   Total Products: 8
 - [New Arrivals](https://rosemaryhairoil.com/collections/new-arrivals): Shop the latest hair care arrivals. Discover new hair growth products, botanical formulas and premium essentials for healthier-looking hair.
-  Updated: 2026-11-25T12:31:56Z
+  Updated: 2026-12-01T12:42:38Z
   Total Products: 3
 - [Tools & Accessories](https://rosemaryhairoil.com/collections/hair-tools-accessories): Shop hair tools and accessories designed to protect hair, support scalp care and enhance your hair care routine. Discover scalp massagers, brushes and more.
-  Updated: 2026-11-29T12:31:11Z
+  Updated: 2026-12-02T12:37:22Z
   Total Products: 5
 - [Hair Growth Supplements](https://rosemaryhairoil.com/collections/hair-growth-supplements): Discover premium hair growth supplements formulated to support stronger, healthier-looking hair from within. Shop vegan hair growth gummies today!
-  Updated: 2026-11-21T12:27:26Z
+  Updated: 2026-12-01T12:42:38Z
   Total Products: 1
 - [Shampoos & Conditioners](https://rosemaryhairoil.com/collections/shampoos-conditioners): Discover sulphate-free shampoo and conditioner formulated to cleanse, nourish and strengthen hair while supporting a healthy scalp. Shop premium hair care today
-  Updated: 2026-11-25T12:31:56Z
+  Updated: 2026-12-01T12:42:38Z
   Total Products: 3
 - [Best Sellers](https://rosemaryhairoil.com/collections/best--hair-care): Shop our best- hair care products, including award-winning hair oils, shampoos, conditioners and hair growth essentials loved by thousands of customers.
-  Updated: 2026-11-29T12:31:11Z
+  Updated: 2026-12-03T12:31:31Z
   Total Products: 8
 - [Natural Hair Oils](https://rosemaryhairoil.com/collections/natural-hair-oils): Discover natural rosemary, castor and argan oils that nourish the scalp, strengthen hair and support healthier-looking growth.
-  Updated: 2026-11-29T12:31:11Z
+  Updated: 2026-12-03T12:31:31Z
   Total Products: 3
 - [All Hair Care Products](https://rosemaryhairoil.com/collections/all-hair-care-products): Discover premium hair and scalp care at Rosemary Hair Oil Co. Shop natural hair oils, shampoos, supplements and accessories for healthier-looking hair.
-  Updated: 2026-11-29T12:31:11Z
+  Updated: 2026-12-03T12:31:31Z
   Total Products: 21
 
 ## Blogs
