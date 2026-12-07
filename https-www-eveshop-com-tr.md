@@ -6,103 +6,89 @@
 - Timezone: Europe/Istanbul
 - Created At: 2025-05-12T14:52:41Z
 - Contact Email: info@eveshop.com.tr
-- Updated At: 2026-11-30T08:55:15.022Z
+- Updated At: 2026-12-07T09:03:40.282Z
 
 ## Products
 
 - [BREZILYA KERATIN SAÇ SERUMU 90 ML](https://www.eveshop.com.tr/products/brezilya-keratin-sac-serumu-90-ml-000000000001029739): "Elidor Brezilya Keratin Terapisi Bakım Kürü, saçlarını derinlemesine besleyen özel bir formülle senin için hazırlandı. İçerisinde bulunan Hidrolize Keratin, E Vitamini ve Marula Yağı, saçlarını mükemmel bir şekilde besleyerek pürüzsüz saçlara kavuşmanı sağlar. Bu zengin formül sayesinde saçlarının her bir teli, seni yansıtan sağlıklı ve güzel bir görünüm kazanır. En iyi sonuçlar için saçını Brezilya Keratin Terapisi Şampuanı ve Serum Bakım Kremi ile yıkayarak başla. Havlu ile kurulanmış nemli saçlarını eşit parçalara ayır. 2-3 pompa ürünü saç diplerinden kaçınarak uygula. Saçlarını eşit parçalara ayır ve her bir saç tutamının üzerinden 180 derece ısı ile 3-5 kez düzleştirici ile geç. Saçlarını tara ve iyice kurut. 7 gün boyunca ipeksi yumuşaklıkta parlak gözüken mükemmel düz ve pürüzsüz* saçlarının tadını çıkar. Yeni Elidor Brezilya Keratin Terapisi Serisi ile 4 adımda mükemmel düz* saçlara zahmetsizce nasıl ulaşabileceğini biliyor musun? Saçlarını Elidor Brezilya Keratin Terapisi Şampuanı ile yıkayarak başla, duruladıktan sonra Serum Bakım Kremi ile masaj yaparak canlandır. Duş sonrası Keratin Bakım Sütü ile saçını besle ve nemlendir, anında daha yumuşak ve parlak saçlara sahip ol. Son olarak Keratin Bakım Kürünü uyguladıktan sonra her bir saç tutamının üzerinden 180 derece ısı ile 3- 5 kez düzleştirici ile geç. 7 gün** boyunca mükemmel düz ve pürüzsüz saçlarının tadını çıkar. *ürün uygulanmamış saça kıyasla **4 yıkamaya kadar İçindekiler: Aqua, Cyclopentasiloxane, Amodimethicone, Stearamidopropyl Dimethylamine, Cetyl Alcohol, Caprylic/Capric Triglyceride, Polyquaternium-28, Cyclohexasiloxane, Phenoxyethanol, Polyquaternium Crosspolymer-3, Dimethicone, Glycerin, Paraffinum Liquidum, Parfum, Aspartic acid, Distearoylethyl Dimonium Chloride, Cetearyl Alcohol, Acrylamidopropyltrimonium Chloride/Acrylamide Copolymer, PVM/MA Copolymer, Sorbitan Oleate, PPG-1 Trideceth-6, Disodium EDTA, C11-13 Isoparaffin, Sodium Hydroxide, Caprylyl Glycol, PEG-4 Laurate, PEG-4 Dilaurate, PEG-15 Hydroxystearate, PEG-4, Iodopropynyl Butylcarbamate, Lecithin, Citric Acid, Sclerocarya Birrea Seed Oil, Hydrolyzed Keratin, Tocopheryl Acetate, Alpha-Isomethyl Ionone, Benzyl Alcohol, Benzyl Benzoate, Benzyl Salicylate, Citronellol, Geraniol, Hexyl Cinnamal, Hydroxycitronellal, Limonene, Linalool. Saçları derinlemesine besler ve onarır. Elektriklenmeyi etkili bir şekilde önlemeye yardımcı olur. Uzun süreli etkisiyle saçlara kalıcı bakım sağlar. Özel bir deneyim sunarak saçlarını besler. Saçlara parlaklık ve pürüzsüzlük kazandırır."""
-  Updated: 2026-11-29T05:07:47Z
+  Updated: 2026-12-07T05:09:07Z
   Vendor: ELİDOR
   Product Type: Eve Genel Hiyerarşi > SAÇ BAKIM ÜRÜNLERİ > SAÇ BAKIM ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1029739_1_LARGE_5e488a0f-5ad1-42ae-85bc-f9a328dcb64c.jpg?v=1759277417
   Price: ₺524,50 TRY
 - [Thermal Yüz Temizleme Jeli Hassas Kuru Ciltler 250 ml](https://www.eveshop.com.tr/products/thermal-yuz-temizleme-jeli-hassas-kuru-ciltler-250-ml-000000000001020246): Kuru ve hassas cilt tipleri için geliştirilmiş termal su ve özel bitkisel ekstraktlardan oluşmuş formülü ile cildi nazikçe temizler ve nemlendirir. İçeriğinde bulunan Chamomile ve Camellia özleri ile cildi yatıştırır. Salatalık, Limon özleri ve mineraller ile kırı şıklıkların önlenmesine yardımcı olur ve cildi besler. Paraben, alkol, koruyucu madde içermez.
-  Updated: 2026-11-29T05:06:57Z
+  Updated: 2026-12-07T05:07:41Z
   Vendor: CELENES
   Product Type: Eve Genel Hiyerarşi > CİLT BAKIM ÜRÜNLERİ > YÜZ BAKIM ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1020246_1_LARGE_e9da97d1-f608-48a2-8590-cb4ef3ef61b6.jpg?v=1779167541
   Price: ₺649,00 TRY
 - [Go Nuts with Coconut Kuru Şampuan 200 ml](https://www.eveshop.com.tr/products/go-nuts-with-coconut-kuru-sampuan-200-ml-000000000001015076): Saçlarınızı yeni yıkanmış gibi ferah ve temiz hissetmenizi sağlar.
-  Updated: 2026-11-29T05:06:37Z
+  Updated: 2026-12-07T05:07:16Z
   Vendor: URBAN CARE
   Product Type: Eve Genel Hiyerarşi > SAÇ BAKIM ÜRÜNLERİ > ŞAMPUAN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1015076_1_LARGE_d44f64c2-c1d0-4e2a-8050-15724578a1bf.jpg?v=1759277499
   Price: ₺520,00 TRY
 - [Ruj Glow Paradise 191 Nude Heaven](https://www.eveshop.com.tr/products/ruj-glow-paradise-191-nude-heaven-000000000001027286): "Renk ve bakım bir arada: Yeni Glow Paradise Balm-in-Lipstick Işıltı Veren Ruj Serisi! Paradise ailesinin en yeni üyesi Glow Paradis e Balm-in-Lipstick Işıltı Veren Ruj nar özüyle zenginleştirilmiş formülü ve balm dokusu ile dudaklarına renk verir, parlak bir bitiş ve dolgun bir görünüm sağlar. %98'e kadar doğal kaynaklı içerikler* 4 haftada** daha yumuşak ve pürüzsüz dudaklar 4 saat sonra %47 daha*** nemli dudaklar Parlak ve ışıltılı bitiş Sağlıklı, dolgun ve canlı görünen dudaklar Anında nemlendirir Dudaklarına bakım yapa r Pürüzsüz bir his yaratır Alerji testi yapılmıştır"
-  Updated: 2026-11-29T05:07:25Z
+  Updated: 2026-12-07T05:08:41Z
   Vendor: LOREAL PARIS MAKEUP
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > DUDAK ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1027286_1_LARGE_62ae01e7-0297-4c59-ba26-f64974b3df6e.jpg?v=1777007635
   Price: ₺1.014,50 TRY
 - [Maybelline Super Stay Teddy Tint Uzun Süre Kalıcı Likit Mat Tint 40- Petalcore](https://www.eveshop.com.tr/products/maybelline-super-stay-teddy-tint-uzun-sure-kalici-likit-mat-tint-40-petalcore-000000000001032226)
-  Updated: 2026-11-29T05:08:16Z
+  Updated: 2026-12-07T05:09:57Z
   Vendor: MAYBELLINE
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > DUDAK ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032226_1_LARGE_58e08ea9-52bf-4e5f-a702-cff80461393d.jpg?v=1758759631
   Price: ₺1.189,50 TRY
 - [Yüz ve Vücut Kremi Hyalüronik Asit 200 ml](https://www.eveshop.com.tr/products/yuz-ve-vucut-kremi-hyaluronik-asit-200-ml-000000000001026251): """Parfüm, paraben, sles ve sls içermez. Hyalüronik asitle cildi yoğun bir şekilde nemlendirir. Yaşlanma belirtilerine karşı korur. Pürüzsüz, yumuşak ve canlı bir görünüm kazandırır. Yüz ve vücut için uygundur. Kullanım şekli/uyarılar: Temiz cildinize sabah ve akşam masaj yaparak uygulayın. Haricen kullanılır. Gözle direkt temasından kaçınınız. Temas halinde bol suyla yıkayınız. Çocukların ulaşamayacağı bir yerde muhafaza ediniz. Ingredients: Aqua, glycerin, niacinamide, solidago virgaurea extract, butyrospermum parkii butter, panthenol, allantoin, sodium hyaluronate, caprylic/capric triglyceride, stearic acid, tocopherol acetate, ethylhexylglycerin, potassium cetyl phosphate, phenoxyethanol, sodium lactate, sodium pca, glycine, fructose, urea, ınositol, sodium benzoate, lactic acid, cetyl stearate, tridecyl salicylate, carbomer, dimethicone."""
-  Updated: 2026-11-28T20:27:05Z
+  Updated: 2026-12-07T05:08:28Z
   Vendor: MARUDERM
   Product Type: Eve Genel Hiyerarşi > CİLT BAKIM ÜRÜNLERİ > YÜZ BAKIM ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1026251_1_LARGE_9ab95329-cd6b-4ac1-a4aa-62ffac3dd012.jpg?v=1772817083
   Price: ₺839,00 TRY
-- [Vitamin E Kiss Catch Ruj](https://www.eveshop.com.tr/products/vitamin-e-kiss-catch-ruj-000000000001032521): Technic Ruj Vitamin E Kiss Catch: Dudaklarınıza Taze Bir DokunuşTechnic Ruj Vitamin E Kiss Catch, dudaklarınıza hem renk hem de bakım sunan bir ürün. Renkli kozmetik dünyasında adını duyuran Technic markasının bu özel ruju, günlük makyaj rutinlerinizin vazgeçilmezi olacak. Dudak ürünleri kategorisinde dikkat çeken bu ruj, kullanıcılara hem estetik hem de pratik çözümler sunuyor. Şimdi bu ürünün detaylarına daha yakından bakalım.Öne Çıkan Özellikler Vitamin E İle Zenginleştirilmiş Formül: Dudaklarınızı nemlendirir ve besler. Vitamin E, dudaklarda kuruluğu önler ve onları yumuşacık yapar. Uzun Süre Kalıcılık: Gün boyu tazeliğini koruyan renkler, sık sık tazeleme gereksinimi olmadan etkileyici bir görünüm sunar. İpeksi Doku: Uygulama sırasında kolayca kayar ve pürüzsüz bir görünüm sağlar. Yüksek Örtücülük: Tek seferde yoğun renk elde edilebilir, kat kat uygulama gerektirmez. Nötr Alt Ton: Çeşitli cilt tonlarıyla uyumludur, herkes için ideal bir seçimdir. Technic Rujun AvantajlarıTechnic Ruj Vitamin E Kiss Catch, sadece bir ruj değil, aynı zamanda bir bakım ürünüdür. Dudaklarınızı renklendirirken aynı zamanda besler ve korur. Bu çok yönlü ürün, kullanıcılarına birçok avantaj sunmaktadır: Özellik Faydası Bakımdan Ödün Vermeyen Estetik Dudaklarınızı güzelleştirirken besler ve korur. Gün Boyu Kalıcılık Uzun süre tazeleme gereksinimi olmadan etkileyici renk sağlar. Kolay Kullanım İpeksi yapısı sayesinde uygulaması kolaydır. Kullanım Önerileri Hazırlık: Dudaklarınıza peeling yaparak ölü deriden arındırın ve ardından bir dudak balsamı ile nemlendirin. Uygulama: Rujunuzu doğrudan dudaklarınıza uygulayın veya bir dudak fırçası kullanarak daha hassas bir uygulama yapın. Son Rötuş: Daha fazla kalıcılık için uygulama sonrası bir peçete ile fazlalığı alın ve tekrar uygulayın. Son SözTechnic Ruj Vitamin E Kiss Catch, dudaklarınıza hem renk hem de bakım sunarak, kendinizi her zaman güzel ve bakımlı hissetmenizi sağlar. Günlük kullanım için ideal olan bu ruj, makyaj çantanızda mutlaka yer almalı. Hem gündüz hem de gece makyajlarınızda kullanabileceğiniz bu ürün, etkileyici bir görünüm için iyi bir seçimdir. Renkli kozmetik dünyasında kendine özgü bir yer edinen Technic markası ile makyaj rutinleriniz artık daha keyifli ve pratik.
-  Updated: 2026-11-29T05:08:26Z
-  Vendor: TECHNIC
-  Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > DUDAK ÜRÜNLERİ
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032521_1_LARGE_ecb275cc-ca76-4ebf-84c4-328d26089a22.jpg?v=1759864264
-  Price: ₺192,50 TRY
 - [Razzleberry Likit Allık 10 ml](https://www.eveshop.com.tr/products/razzleberry-likit-allik-10-ml-000000000001027775): Make Up Academy Likit Allık Razzleberry 10 ml ile TanışınRenkli kozmetikler dünyasında, makyajın etkileyici görünümünü tamamlayan bir ürün olan likit allıklar, doğal ve taze bir görünüm elde etmek isteyenler için vazgeçilmezdir. Make Up Academy'nin sunduğu Likit Allık Razzleberry, cilt tonunuza uyum sağlayarak, yüzünüze canlılık katmak için tasarlanmıştır.Öne Çıkan Özellikler Ürün Yapısı: Razzleberry likit allık, hafif yapısı sayesinde cildinizde kolayca dağılır ve doğal bir bitiş sağlar. Bitiş Etkisi: Doğal ve aydınlık bir bitiş sunarak, cildinizin sağlıklı bir ışıltı kazanmasına yardımcı olur. Pigmentasyon: Yüksek pigmentasyonu sayesinde, az miktarda ürünle bile etkileyici bir görünüm elde edebilirsiniz. Kalıcılık Süresi: Gün boyu kalıcılığını korur, böylece makyajınızı tazeleme ihtiyacını minimuma indirir. Cilt Alt Tonu Uyumu: Razzleberry, her cilt alt tonuna uyum sağlayarak, doğal güzelliğinizi ön plana çıkarır. Kullanım ÖnerileriRazzleberry likit allığı uygularken, en iyi sonuçları elde etmek için aşağıdaki adımları takip edebilirsiniz: Temiz ve nemlendirilmiş cilt üzerine uygulayın. Üründen bir damla alarak, yanaklarınızın elmacık kemiklerine küçük noktalar halinde yerleştirin. Fırça veya sünger yardımıyla nazikçe dağıtarak doğal bir görünüm elde edin. İhtiyacınıza göre ürün miktarını artırarak yoğunluğunu ayarlayabilirsiniz. Kimler İçin Uygun?Make Up Academy Likit Allık Razzleberry, her yaş ve cilt tipine uygun olmasıyla geniş bir kullanıcı kitlesine hitap eder. Özellikle günlük makyajında doğal bir görünüm arayanlar için ideal bir seçimdir. Ayrıca, cilt alt tonuna uyum sağlama özelliği, farklı ten renklerine sahip kullanıcılar için de güzel bir deneyim sunar.Neden Razzleberry?Bu likit allık, yalnızca estetik bir görünüm sunmakla kalmaz, aynı zamanda cildinizi besleyen ve koruyan formülü ile de öne çıkar. Kullanıcılar, Razzleberry'nin: Özellik Faydası Hafif ve Akışkan Yapı Ciltte ağırlık yapmadan kolay uygulama sağlar. Doğal Bitiş Cildinize sağlıklı bir ışıltı katar. Yüksek Pigmentasyon Az miktarda ürünle bile yoğun renk verir. Uzun Süre Kalıcılık Gün boyu etkisini korur, sık tazeleme gerektirmez. Razzleberry, makyajınıza taze ve canlı bir dokunuş katarken, profesyonel sonuçlar elde etmek isteyen herkes için iyi bir seçimdir. Hem yeni başlayanlar hem de makyaj tutkunları için pratik ve etkili bir çözüm sunar.Make Up Academy'nin kaliteli formülü ile cilt üzerinde kapatılıcılık sağlarken, Razzleberry'nin büyüsünü keşfedin ve güzelliğinizi bir adım öteye taşıyın.
-  Updated: 2026-11-29T18:37:27Z
+  Updated: 2026-12-05T21:07:56Z
   Vendor: MAKE UP ACADEMY
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > YÜZ ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1027775_1_LARGE_5c89f4c3-f178-4715-b148-bb1611c77071.jpg?v=1759864323
   Price: ₺367,50 TRY
 - [Daylong Kissproof Likit Ruj 45](https://www.eveshop.com.tr/products/daylong-kissproof-likit-ruj-45-000000000001022754): "No-transfer özelliğiyle bulaşma yapmayan Pastel Daylong Mat Likit Ruj, 10 saate kadar kalıcıdır. Waterproof formülüyle suya, ısıya , tere ve neme dayanıklıdır. Esnek fırça aplikatörü sayesinde tek sürümde güçlü renk yoğunluğu verir. Kuruma yapmayan likit formül üyle gün boyu rahat kullanım sağlayan pürüzsüz ve hafif dokuya sahiptir. En trend renklerden oluşan Pastel Daylong Mat Likit Ruj s erisi yoğun mat bitişiyle daha dolgun görünen göz alıcı dudaklara kavuşmanızı sağlar. 2017 yılında Watsons Türkiye tarafından ""Yıl ın Ürünü"" ve ""Yılın En İyi Dudak Ürünü"" ödüllerini almıştır. Vegan, cruelty free, helal ve dermatolojik olarak test edilmiştir. Paraben ve gluten içermez. 7ml"
-  Updated: 2026-11-29T05:07:01Z
+  Updated: 2026-12-07T05:07:56Z
   Vendor: PASTEL
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > DUDAK ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1022754_1_LARGE_2a80b316-fa66-42ed-8fc4-fd9aed1f60a0.jpg?v=1758759780
   Price: ₺399,50 TRY
-- [Pashion Lipgloss 03 Topaz](https://www.eveshop.com.tr/products/pashion-lipgloss-03-topaz-000000000001032155): Beauty Girl Passion Lipgloss 03 Topaz: Dudaklarınıza Zarif Bir DokunuşGünlük makyaj rutininizi zenginleştirecek ve dudaklarınıza ışıltılı bir dokunuş katacak bir ürün arıyorsanız, Beauty Girl Passion Lipgloss 03 Topaz tam size göre. Bu dudak parlatıcısı, dudaklarınıza sadece renk değil, aynı zamanda etkili bir parlaklık ve dolgunluk etkisi de sunar. Göz alıcı 03 Topaz rengi, her cilt tonuna uyum sağlayarak doğal güzelliğinizi ön plana çıkarır.Öne Çıkan Özellikler Işıltılı Parlaklık: Işıltı tipiyle dikkat çeken bu parlatıcı, dudaklarınızı gün boyu parlatır ve canlı bir görünüm sağlar. Dolgunlaştırıcı Etki: Özel formülü sayesinde dudaklarınıza dolgun görünüm katarak daha çekici bir görünüm elde etmenizi sağlar. Nemlendirme Kapasitesi: Dudaklarınızı nemlendirir, böylece kuruluk ve çatlama sorunlarını ortadan kaldırır. Yapışkanlık: Hafif ve konforlu yapısı ile yapışkanlık bırakmaz, gün boyu rahatlıkla kullanabilirsiniz. Aplikatör Yapısı: Pratik aplikatörü ile kolayca uygulanır, istediğiniz miktarda ürünü kontrollü bir şekilde sürmenizi sağlar. Tekli ve Üst Üste Kullanım: Yoğun renk için tek başına kullanabilir ya da farklı rujlarla kombinleyerek katmanlı bir görünüm elde edebilirsiniz. Neden Beauty Girl Passion Lipgloss 03 Topaz?Beauty Girl Passion Lipgloss 03 Topaz, sadece bir dudak parlatıcısı olmanın ötesine geçerek, günlük makyajınızın vazgeçilmez bir parçası haline gelir. İş toplantılarından özel davetlere kadar her ortama uyum sağlayacak bu ürün ile her zaman göz alıcı ve bakımlı görünmenin keyfini çıkarabilirsiniz. İşte bu ürünü tercih etmeniz için birkaç neden daha: Özellik Faydası Ultra Hafif Formül Gün boyu konfor sağlarken, dudaklarınızda ağırlık yapmaz. Uzun Süre Kalıcılık Özel formülü sayesinde uzun süre etkisini korur, sık sık tazeleme gerektirmez. Çok Yönlü Kullanım Farklı makyaj stilleriyle uyumlu, çok yönlü bir kullanım sunar. Uygulama İpuçlarıBeauty Girl Passion Lipgloss 03 Topaz'ı en iyi şekilde kullanmak için önerilerimize göz atın: Dudaklarınızı önceden nemlendirerek pürüzsüz bir yüzey elde edin. Aplikatör yardımıyla, ortadan dışa doğru hareketlerle dudaklarınıza uygulayın. Daha yoğun bir görünüm için birkaç kat uygulayabilirsiniz. Farklı renklerle kombinleyerek özgün bir stil oluşturun. Beauty Girl Passion Lipgloss 03 Topaz ile dudaklarınızı şımartın ve her zaman göz alıcı görünün. Şık tasarımı ve üstün özellikleriyle bu parlatıcı, makyaj çantanızın vazgeçilmez bir parçası olacak.
-  Updated: 2026-11-30T00:41:29Z
-  Vendor: BEAUTY GIRL
-  Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > DUDAK ÜRÜNLERİ
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032155_1_LARGE_42b629d2-424b-4f83-89d9-06135f4b7f65.jpg?v=1759864259
-  Price: ₺230,00 TRY
 - [Tropical Paradise Jungle Kuru Şampuan 200 Ml](https://www.eveshop.com.tr/products/tropical-paradise-jungle-kuru-sampuan-200-ml-000000000001032367): "Tropik Meyve ve Çiçek Kokusu ile 1 dakikada saçlarınızı yeni yıkanmış gibi temiz, ferah ve dolgun hissetmeniz için geliştirilen URBAN Care kuru şampuan; hacim veren özel formülü ile yağlanmış, sönük saçlardaki fazla yağın giderilmesine yardımcı olur. Hoş kokusu ile 1 dakikada tazelenmiş, canlı ve dolgun saçlar sunar. UV filtresi içerir. Vegan içeriğe sahiptir. Hayvanlar üzerinde test edilmez. Bakım Önerisi: Saçların daha hacimli, temiz görünmesi için günün her saati uygulanabilir. Saçlara 20 cm uzaktan sprey edilir. "
-  Updated: 2026-11-29T05:08:21Z
+  Updated: 2026-12-07T05:10:02Z
   Vendor: URBAN CARE
   Product Type: Eve Genel Hiyerarşi > SAÇ BAKIM ÜRÜNLERİ > ŞAMPUAN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032367_1_LARGE_82a5d4ec-19e4-482e-b243-5dc6c8e9c7e4.jpg?v=1759277454
   Price: ₺520,00 TRY
 - [Edgy - Curved Brush Maskara](https://www.eveshop.com.tr/products/edgy-curved-brush-maskara-000000000001032531): W7 Edgy Maskara Curved Brush: Göz Alıcı Kirpikler İçin İ SeçimGöz makyajında etkileyici bir görünüm elde etmek isteyenler için W7 Edgy Maskara Curved Brush, özel formülü ve tasarımıyla dikkat çekiyor. Kirpiklerinizi dolgun görünüm sağlarken aynı zamanda belirginleştirerek, gün boyu kalıcı bir etki sunar. Bu maskara, gözlerinizin doğal güzelliğini ön plana çıkarmak için iyi bir yardımcıdır.Fırçanın Gücü: Kavisli TasarımW7 Edgy Maskara'nın en dikkat çekici özelliklerinden biri, kavisli fırça yapısıdır. Bu özel tasarım, her bir kirpiği ayrı ayrı kavrayarak kökten uca kadar eşit şekilde kaplar. Böylece göz alıcı bir hacim ve uzunluk sağlar. Fırçanın ince uçları, en küçük kirpiklere bile ulaşarak daha dolgun ve hacimli bir görünüm elde etmenizi sağlar.Öne Çıkan Özellikler Yoğun Siyah Pigment: Maskara, yoğun siyah pigmentleri sayesinde kirpiklerinize dramatik bir görünüm kazandırır. Gözlerinizin daha belirgin ve çekici görünmesini sağlar. Lifli Formül: Lifli yapısı, kirpiklerinizin daha dolgun ve uzun görünmesine yardımcı olur. Her bir kirpiğe ayrı ayrı nüfuz eden lifler, ekstra hacimli ve uzun görünüm sağlar. Topaklanma Karşıtlığı: Özel formülü sayesinde topaklanma yapmaz. Bu sayede kirpikleriniz pürüzsüz ve doğal bir görünüm kazanır. Suya Dayanıklılık: Waterproof özelliği ile gün boyu kalıcılığını korur. Yağmur, ter veya suya karşı dayanıklıdır, böylece makyajınız bozulmaz. Temizleme Kolaylığı: Suya dayanıklı olmasına rağmen, özel temizleyicilerle kolayca çıkarılabilir. Bu da günlük makyaj rutininizi daha pratik hale getirir. Neden W7 Edgy Maskara Tercih Etmelisiniz?W7 Edgy Maskara Curved Brush, sadece etkileyici özellikleriyle değil, aynı zamanda kullanıcı dostu olmasıyla da ön plana çıkıyor. İşte bu maskarayı tercih etmeniz için birkaç neden: Hızlı Uygulama: Kavisli fırça yapısı sayesinde hızlı ve kolay uygulama imkanı sunar. Günlük koşturmacada zaman kazanmanızı sağlar. Doğal ve Çarpıcı Görünüm: Kirpiklerinizi doğal bir şekilde belirginleştirirken, bakışlarınıza çarpıcı bir etki kazandırır. Her Ortama Uygun: Günlük kullanımda sade ve zarif, özel günlerde ise dramatik bir görünüm elde etmenizi sağlar. Çok yönlü kullanımı ile her ortamda etkileyici bir duruş sergilersiniz. Güvenilir Marka: W7 markası, kaliteli ve güvenilir kozmetik ürünleriyle tanınır. Bu maskara, markanın kalitesini ve güvenilirliğini bir kez daha kanıtlar nitelikte. ÖzetW7 Edgy Maskara Curved Brush, günlük makyaj rutininize katkı sunarken, gözlerinizi ön plana çıkarmak için tasarlanmış etkili bir üründür. Kavisli fırça yapısı, yoğun siyah pigmentleri ve lifli formülü ile kirpiklerinizi dolgun görünüm sağlar ve belirginleştirir. Suya dayanıklı yapısı ile gün boyu kalıcılığını korurken, kolay temizlenebilirliği sayesinde pratik bir kullanım sunar. Her koşulda etkileyici ve çarpıcı bakışlara sahip olmak isteyenler için ideal bir seçimdir.
-  Updated: 2026-11-29T05:08:26Z
+  Updated: 2026-12-07T05:10:03Z
   Vendor: W7
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > GÖZ ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032531_1_LARGE_8ce957bf-3e87-45cd-987e-ec3dc610a87d.jpg?v=1759914686
   Price: ₺399,00 TRY
 - [Mat Ruj Razzleberry](https://www.eveshop.com.tr/products/mat-ruj-razzleberry-000000000001027784): Make Up Academy MUA Mat Ruj Razzleberry: Dudaklarınıza Çarpıcı Bir DokunuşRenkli kozmetik dünyasında dudak ürünleri, makyajın en dikkat çekici unsurlarından biridir. Make Up Academy'nin özel olarak tasarladığı MUA Mat Ruj Razzleberry, dudaklarınızda hem çarpıcı hem de kalıcı bir etki yaratmak için ideal bir seçim. Bu ruj, yalnızca göz alıcı bir renk sunmakla kalmaz, aynı zamanda dudaklarınızın sağlıklı ve pürüzsüz görünmesine de yardımcı olur.Ürün Özellikleri Doku Türü: Kremsi ve hafif formülü sayesinde kolayca uygulanır, dudaklarınızı kurutmadan pürüzsüz bir bitiş sağlar. Formu: Mat yapı, dudaklarınıza modern ve sofistike bir görünüm kazandırır. Kalıcılık: Uzun süre kalıcı formülü ile gün boyunca tazeleme ihtiyacını minimize eder. Örtücülük: Yüksek örtücülük gücü ile tek seferde zengin bir renk sunar. Alt Ton: Razzleberry tonu, çeşitli cilt alt tonlarına uyum sağlayarak çok yönlü bir kullanım sunar. Neden MUA Mat Ruj Razzleberry Seçmelisiniz?Bu ruj, sadece renk olarak değil, aynı zamanda sunduğu faydalarla da makyaj çantanızın vazgeçilmezi olmaya aday: Çarpıcı Renk Seçenekleri: Razzleberry'nin renk tonu, her makyaj stiline uyum sağlar ve dudaklarınıza anında enerji katar. Besleyici İçerik: İçeriğindeki besleyici bileşenler sayesinde dudaklarınızı nemlendirir ve besler. Kolay Uygulama: Özel tasarlanmış aplikatörü sayesinde zahmetsizce uygulanır. Nasıl Kullanılır?En iyi sonuçlar için aşağıdaki adımları takip edebilirsiniz: Dudaklarınızı hazırlamak için hafif bir peeling uygulayın ve nemlendirici sürün. Ruju doğrudan dudaklarınıza uygulayın veya bir dudak fırçası ile daha hassas bir uygulama yapın. Daha yoğun bir renk için birden fazla kat uygulayın. Ürün İçeriği İçerik Faydası E Vitamini Dudakları nemlendirir ve besler. Jojoba Yağı Dudakların yumuşak ve pürüzsüz kalmasını sağlar. Doğal Pigmentler Yoğun ve kalıcı renk sunar. Make Up Academy MUA Mat Ruj Razzleberry ile dudaklarınızda kalıcı ve etkileyici bir renk elde edin. Bu ruj, sadece stilinizi tamamlamakla kalmaz, aynı zamanda kendinizi özel ve çekici hissetmenizi sağlar. Gün boyu süren kalıcılığı ve zengin pigmentleri ile her anınızı unutulmaz kılın.
-  Updated: 2026-11-29T05:07:27Z
+  Updated: 2026-12-07T05:08:44Z
   Vendor: MAKE UP ACADEMY
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > DUDAK ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1027784_1_LARGE_fe411049-9003-4179-ac1d-1fe706bb39de.jpg?v=1759914645
   Price: ₺322,00 TRY
 - [Saç Spreyi Keratin 250 ml](https://www.eveshop.com.tr/products/sac-spreyi-keratin-250-ml-000000000001028068): "Morfose Keratin Saç Spreyi, içeriğindeki keratin ile saçları güçlendirmeye destek olurken, saç stiliniz için güçlü tutuş sağlamaya yardımcı olur. Saçınızı ağırlaştırmadan uzun süre kalıcı şekillendirme sağlar. Çabuk kurur ve yapışkan bir his bırakmaz. Saç yüzeyinde kalıntı ve tortu bırakmaz. Tüm saç tipleri için kullanıma uygundur. Tutuş seviyesi 5’tir."
-  Updated: 2026-11-03T13:00:44Z
+  Updated: 2026-12-07T05:08:47Z
   Vendor: MORFOSE
   Product Type: Eve Genel Hiyerarşi > SAÇ BAKIM ÜRÜNLERİ > SAÇ ŞEKİLLENDİRİCİ
   Availability: Available
@@ -115,214 +101,235 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032132_1_LARGE_7d564d78-d41d-4601-bda4-47f1c87b06df.jpg?v=1758786221
   Price: ₺139,00 TRY
-- [Show by Pastel Eyeliner Kalemi 405](https://www.eveshop.com.tr/products/show-by-pastel-eyeliner-kalemi-405-000000000001022752): "Muhteşem bakışlar yaratmanın pratik yolu; Show Your Game Waterproof Jel Göz Kalemi! Jel yapısı sayesinde kolay uygulama imkanı suna n Show Your Game, waterproof özelliğiyle suya, neme ve tere dayanıklıdır. 16 saate kadar kalıcıdır, bulaşmaz. Kajal özelliği ile gö zün içine de uygulanabilirken otomatik kalem mekanizması sayesinde kalemtıraşa gerek kalmadan pratik kullanım rahatlığı sunar. Show Your Game Jel Göz Kalemleri ile renklerin enerjisini bakışlarına yansıt! Cruelty free, vegan, helal, dermatolojik ve oftalmolojik ol arak test edilmiştir. Paraben ve gluten içermez. 0.28 g"
-  Updated: 2026-11-29T05:07:01Z
-  Vendor: SHOW BY PASTEL
-  Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > GÖZ ÜRÜNLERİ
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1022752_1_LARGE_831a7607-54d5-4458-b613-a487d086da89.jpg?v=1759914669
-  Price: ₺299,00 TRY
 - [Lash Princess Hacim ve Kıvrım Veren Maskara](https://www.eveshop.com.tr/products/lash-princess-hacim-ve-kivrim-veren-maskara-000000000001025199): Kıvrımlı ve hacimli maskara, popüler maskara serisinin en son üyesidir ve benzersiz tasarımı ve akılda kalıcı pembe renk koduyla ger çek bir göz alıcıdır. Gerçek vurgu, fıstık şeklindeki fırçadır. Fıstık şekline benzer şekilde, fiber fırça ortada dar ve uçlarda dah a geniştir. Bu, gözün dış ve iç köşelerindeki kirpiklere ekstra doku sağlar ve daha dolgun görünmelerini sağlar - mükemmel bir kıvrı m ve harika bir hacim için.
-  Updated: 2026-11-28T14:40:37Z
+  Updated: 2026-12-04T08:42:18Z
   Vendor: ESSENCE
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > GÖZ ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1025199_1_LARGE_bcd751d1-c8c4-431e-8f08-a61e14e3f466.jpg?v=1758672676
   Price: ₺299,90 TRY
 - [Cep Aynası İstiridye Beyaz](https://www.eveshop.com.tr/products/cep-aynasi-istiridye-beyaz-000000000001030112): Beauty Girl İstiridye Modeli Beyaz Cep AynasıGünlük bakım rutininizi daha pratik ve şık hale getiren Beauty Girl Cep Aynası İstiridye Beyaz, kişisel bakım yardımcıları kategorisindeki en gözde ürünlerden biridir. Zarif ve işlevsel tasarımıyla dikkat çeken bu ayna, her kadının çantasında yer almayı hak ediyor. İstiridye şeklindeki tasarımı sayesinde hem estetik bir görünüm sunar hem de kullanım kolaylığı sağlar.Neden Beauty Girl Cep Aynasını Seçmelisiniz?Beauty Girl markası, kişisel bakım ürünlerinde hem kaliteyi hem de estetiği bir arada sunar. Beyaz İstiridye Cep Aynası, günlük yaşamda veya seyahat sırasında yanınızda taşıyabileceğiniz şık bir aksesuardır. İşte bu ürünü tercih etmeniz için birkaç neden: Şık Tasarım: İstiridye şekli ve beyaz rengi ile modern bir görünüm sunar. Taşınabilirlik: Kompakt boyutları sayesinde çantanızda kolayca taşıyabilirsiniz. Dayanıklı Malzeme: Kırılmalara karşı dayanıklı malzemeden üretilmiştir. Çift Taraflı Kullanım: Bir tarafı normal ayna diğer tarafı büyüteçli ayna ile farklı ihtiyaçlarınıza cevap verir. Ürün Özellikleri Özellik Açıklama Renk Beyaz Boyut Kompakt Şekil İstiridye Malzeme Dayanıklı plastik ve cam Beauty Girl Cep Aynasının AvantajlarıBeauty Girl Cep Aynası ile günlük bakımınızı her yerde kolayca yapabilirsiniz. İşte size sağladığı avantajlardan bazıları: Pratik Kullanım: Çift taraflı aynası ile dilediğiniz şekilde kullanabilirsiniz. Dayanıklılık: Kaliteli malzemesi sayesinde uzun süre ilk günkü gibi kullanabilirsiniz. Estetik Görünüm: İstiridye tasarımı, aynanızı çıkardığınız her an dikkat çekecek. Günlük hayatın koşuşturması içinde bile kendinize zaman ayırmak ve bakımınızı eksiksiz yapmak istiyorsanız Beauty Girl Cep Aynası tam size göre. Hem işlevselliği hem de estetik açıdan tatmin edici bu ürünü hemen satın alarak kişisel bakımınızı bir üst seviyeye taşıyabilirsiniz.
-  Updated: 2026-11-13T12:40:32Z
+  Updated: 2026-12-07T05:09:16Z
   Vendor: BEAUTY GIRL
   Product Type: Eve Genel Hiyerarşi > KİŞİSEL BAKIM YARDIMCILARI > BAKIM YARDIMCILARI
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1030112_1_LARGE_1cbf85c4-b894-4d74-bd6f-18296796e8c5.jpg?v=1764857324
   Price: ₺99,00 TRY
 - [Far Monochrome No:24 Let's Party](https://www.eveshop.com.tr/products/far-monochrome-no-24-lets-party-000000000001028795)
-  Updated: 2026-11-29T08:05:17Z
+  Updated: 2026-12-07T05:08:55Z
   Vendor: SHOW BY PASTEL
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > GÖZ ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1028795_1_LARGE_e9308f0c-9bec-4626-b9da-235a77ac58c5.jpg?v=1759914622
   Price: ₺285,00 TRY
 - [Men Duşta Tüy Dökücü Krem 150 ml](https://www.eveshop.com.tr/products/men-dusta-tuy-dokucu-krem-150-ml-000000000001019242): Veet Men Erkeklere Özel Duşta Tüy Dökücü Krem:
-  Updated: 2026-11-03T12:59:10Z
+  Updated: 2026-12-04T05:06:55Z
   Vendor: VEET
   Product Type: Eve Genel Hiyerarşi > ERKEK BAKIM ÜRÜNLERİ > TRAŞ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1019242_1_LARGE_fca2ea88-3d9b-4809-86fb-bf9150d503b0.jpg?v=1758759604
   Price: ₺694,00 TRY
 - [Pudra Ponponu Küçük](https://www.eveshop.com.tr/products/pudra-ponponu-kucuk-000000000001011090): Pudra Uygulama Ponponu Küçük Boy
-  Updated: 2026-11-29T08:01:58Z
+  Updated: 2026-12-01T23:15:05Z
   Vendor: LIONESSE
   Product Type: Eve Genel Hiyerarşi > KİŞİSEL BAKIM YARDIMCILARI > MAKYAJ YARDIMCILARI
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1011090_1_LARGE_8c48e6d9-3e00-4e30-a69a-c65fe3c1ad99.jpg?v=1775135619
   Price: ₺135,00 TRY
 - [Koruma Nemlendirme SPF50+ Güneş Spreyi 200 ml](https://www.eveshop.com.tr/products/koruma-nemlendirme-spf50-gunes-spreyi-200-ml-000000000001002838): Nıvea Sun Koruma & Nem Nemlendirici Güneş Spreyi Anında Uva / Uvb Koruması Sağlar. Suya Dayanıklıdır.
-  Updated: 2026-11-24T19:52:43Z
+  Updated: 2026-12-07T05:06:42Z
   Vendor: NIVEA SUN
   Product Type: Eve Genel Hiyerarşi > CİLT BAKIM ÜRÜNLERİ > GÜNEŞ ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1002838_1_LARGE_80f672c8-acd7-4858-8be2-45517276132f.jpg?v=1774487508
   Price: ₺1.316,00 TRY
 - [Sıvı Saç Kremi Full Hair Wonder 200 Ml](https://www.eveshop.com.tr/products/sivi-sac-kremi-full-hair-wonder-200-ml-000000000001032438): "Gliss Full Hair Wonder Dökülme Karşıtı Sıvı Saç Bakım Kremi, zayıf ve dökülmeye eğilimli saçlar için geliştirilmiş Kafein ve Peptit içeren formülü ile saç dökülmesini azaltarak* kolay taramaya yardımcı olur. • Anında kolay tarama sağlar. • Daha dolgun saçlar için saç boylarını güçlendirir. • Düzenli kullanımda koparak dökülmelere karşı Kullanmadan önce şişeyi iyice çalkalayın. Her yıkamadan sonra hafif nemli veya kuru saça uygulayın. Durulanmaz! Ürünün yere dökülmesi halinde kalıntılarını yerden temizleyin.Gözünüze püskürtmeyin. Güneş ışığından ve çok soğuktan koruyunuz! Dik durumda muhafaza edilmesi önerilir."
-  Updated: 2026-11-29T05:08:21Z
+  Updated: 2026-12-07T05:10:02Z
   Vendor: GLISS
   Product Type: Eve Genel Hiyerarşi > SAÇ BAKIM ÜRÜNLERİ > SAÇ BAKIM ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032438_1_LARGE_a0f9cb5b-e3ce-43f8-b7c8-28ab9f1beabf.jpg?v=1759277465
   Price: ₺319,00 TRY
 - [Keratin Argan Onarıcı Şampuan 300 Ml](https://www.eveshop.com.tr/products/keratin-argan-onarici-sampuan-300-ml-000000000001032004): Bioxcin Keratin & Argan Onarıcı Şampuan; yıpranmış, ışıltısını ve nemini kaybetmiş saçları içeriğindeki hidrolize keratin ve argan yağı ile besler, onarır ve nemlendirir. İçeriğindeki Patentli Biocomplex B11 saç dökülmesini engellemeye yardımcı olur.
-  Updated: 2026-11-29T05:08:16Z
+  Updated: 2026-12-07T02:16:16Z
   Vendor: BIOXCIN
   Product Type: Eve Genel Hiyerarşi > SAÇ BAKIM ÜRÜNLERİ > ŞAMPUAN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032004_1_LARGE_bccc1969-b9b9-4d63-bde9-248c7e77125a.jpg?v=1759277529
   Price: ₺506,00 TRY
 - [Show By Pastel Eyeshadow Set](https://www.eveshop.com.tr/products/show-by-pastel-eyeshadow-set-000000000001020438): "Tek palette mat ve sedefli 10 farklı renk barındıran Show Your Style Far Paletiyle iddianı bakışlarına taşı! Geniş renk skalasıyla makyaj çantalarının vazgeçilmezi olacak Show Your Style, 5 farklı far paletiyle kendine özgü stilini göster! Tek sürüşte yoğun örtücülük sağlar. İpeksi yapısıyla kolayca uygulanır. Cruelty free, vegan, helal ve dermatolojik olarak test edilmiştir. Paraben ve gluten içermez. 2 X 3.30 g 8 X 1.30 g"
-  Updated: 2026-11-29T05:06:56Z
+  Updated: 2026-12-07T05:07:41Z
   Vendor: SHOW BY PASTEL
   Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > GÖZ ÜRÜNLERİ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1020438_1_LARGE_e733a94e-f898-4080-ba56-5c8021cdf4ea.jpg?v=1759914674
   Price: ₺594,00 TRY
-[List Continued](https://www.eveshop.com.tr/a/llms-agent/llms.txt?shop=eveshopnew.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NjQ0MTIzMDAwOTcwLCJsYXN0X3ZhbHVlIjoiODY0NDEyMzAwMDk3MCJ9)
+- [Long Lasting Volume 24H 9ml](https://www.eveshop.com.tr/products/long-lasting-volume-24h-9ml-000000000001027255): Topaklanma yapmadan kirpikleri tek tek ayıran Show Your Look Maskara, volume etkisiyle kirpiklere ekstra hacim verir. 24 saat kalıcı etkisiyle gün boyu daha siyah ve kusursuz bakışlara sahip olmanızı sağlar. Özel silikon fırçası sayesinde kirpikleri kökten uca doldurarak panoramik fan etki sağlar. Water-resistant özelliğiyle sıcağa, neme ve suya dayanıklıdır. İçeriğindeki bitki özleriyle kirpiklere bakım yaparak besler. Vegan, cruelty free ve oftalmolojik onaylıdır. Paraben ve glüten içermez.
+  Updated: 2026-12-07T05:08:36Z
+  Vendor: SHOW BY PASTEL
+  Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > GÖZ ÜRÜNLERİ
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1027255_1_LARGE_9960e2c8-a7ff-4667-a258-08fcca832c68.jpg?v=1759914666
+  Price: ₺414,00 TRY
+- [Oje Jel 17 8ml](https://www.eveshop.com.tr/products/oje-jel-17-8ml-000000000001028341): "Güzelliği WOW performansıyla temizleyin! Jel renkli ojeler ile taviz vermeyin: Patentli, geniş ""çift dokunuşlu"" fırça sayesinde k olay uygulanır ve sadece 40 saniyede son derece hızlı kurur. Uzun ömürlü jel kaplama ve geniş renk yelpazesi, hiçbir şeyin arzu edil mesini gerektirmez. Vegan, temiz bir güzellik formülünde bulunan ve mikroplastik parçacıklar içermeyen, kısa bir içerik listesi! Jel tırnak renkli ojeleri de CO2 telafisi sayesinde iklim açısından nötrdür."
+  Updated: 2026-11-17T07:40:41Z
+  Vendor: ESSENCE
+  Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > TIRNAK ÜRÜNLERİ
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1028341_1_LARGE_a3ed6092-1c50-499a-88ce-f0ccb193cf38.jpg?v=1758672927
+  Price: ₺87,50 TRY
+- [Silky Touch Compact Pudra No:04](https://www.eveshop.com.tr/products/silky-touch-compact-pudra-no-04-000000000001021823): Her türlü cilt rengine uygun renk seçenekleri, ipeksi ve yumuşak dokusu ile kolayca uygulayabileceğiniz bir pudra. Cildinizde gün bo yu canlı ve kusursuz bir görünüm sağlar.
+  Updated: 2026-12-07T05:07:52Z
+  Vendor: GOLDEN ROSE
+  Product Type: Eve Genel Hiyerarşi > RENKLİ KOZMETİK > YÜZ ÜRÜNLERİ
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1021823_1_LARGE_15a7d274-e8f3-4a89-8a3a-b36e7bfb3a4f.jpg?v=1758759877
+  Price: ₺344,50 TRY
+- [SOLINGEN Manikür Seti 200](https://www.eveshop.com.tr/products/solingen-manikur-seti-200-000000000001032662)
+  Updated: 2026-12-07T05:10:07Z
+  Vendor: SOLINGEN
+  Product Type: Eve Genel Hiyerarşi > KİŞİSEL BAKIM YARDIMCILARI > BAKIM YARDIMCILARI
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0701/3852/7882/files/1032662_1_LARGE_17036a1b-198f-40f4-8c66-2ee5c51f0103.jpg?v=1775136270
+  Price: ₺1.343,00 TRY
+[List Continued](https://www.eveshop.com.tr/a/llms-agent/llms.txt?shop=eveshopnew.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NjQ0MTIzNDkyNDkwLCJsYXN0X3ZhbHVlIjoiODY0NDEyMzQ5MjQ5MCJ9)
 
 ## Collections
 
 - [Ev & Yaşam](https://www.eveshop.com.tr/collections/ev-yasam): Eveshop`ta evinizi güzelleştirecek ürünler! Konfor ve şıklık için hemen alışverişe başlayın, yaşam alanınızı yenileyin!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:03:47Z
   Total Products: 312
 - [Anne & Bebek](https://www.eveshop.com.tr/collections/anne-bebek): Anne ve bebek ürünleri Eve Shop’ta! Güvenli, kaliteli ve pratik ürünlerle her gün rahat ve keyifli.
-  Updated: 2026-11-30T08:03:21Z
+  Updated: 2026-12-07T08:03:48Z
   Total Products: 362
 - [Erkek Bakım](https://www.eveshop.com.tr/collections/erkek-bakim): Eveshop ile erkekler için en iyi kişisel bakım ürünleri! Bakımlı olmanın keyfini çıkarın ve hemen sipariş verin!
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-05T12:23:57Z
   Total Products: 262
 - [Kişisel Bakım](https://www.eveshop.com.tr/collections/kisisel-bakim): Eveshop`tan en iyi kişisel bakım ürünleri! Kendinize özel bakım rutininizi oluşturun ve Eveshop ile hemen sipariş verin!
-  Updated: 2026-11-30T08:04:30Z
-  Total Products: 2313
+  Updated: 2026-12-07T08:03:59Z
+  Total Products: 2315
 - [Saç Bakım](https://www.eveshop.com.tr/collections/sac-bakimi): Saçlarınıza Eveshop ile şımartın! Fırça, tarak ve aksesuarlarla saçlarınızı güzelleştirin. Hemen alışverişe başlayın!
-  Updated: 2026-11-30T08:05:13Z
-  Total Products: 3134
+  Updated: 2026-12-07T08:05:11Z
+  Total Products: 3139
 - [Cilt Bakım](https://www.eveshop.com.tr/collections/cilt-bakimi): Eveshop ile sağlıklı ve ışıltılı bir cilde sahip olun! En iyi cilt bakım ürünleri ve fiyatlarını keşfedin, hemen sipariş verin!
-  Updated: 2026-11-30T08:05:20Z
+  Updated: 2026-12-07T08:04:50Z
   Total Products: 3305
 - [Makyaj](https://www.eveshop.com.tr/collections/makyaj): Eveshop`ta kaliteli makyaj malzemelerini keşfedin! Hemen alışverişe başlayın ve güzelliğinizi ön plana çıkarın!
-  Updated: 2026-11-30T08:03:37Z
-  Total Products: 9471
+  Updated: 2026-12-07T08:04:54Z
+  Total Products: 9487
 - [Göz Makyajı](https://www.eveshop.com.tr/collections/goz-makyaji): Göz makyajı ürünleri ile gözlerinizi ön plana çıkarın! Rengarenk göz makyajı ürünlerini hemen incelemek ve eveshop güvencesiyle satın almak için tıklayın!
-  Updated: 2026-11-30T08:04:15Z
-  Total Products: 2229
+  Updated: 2026-12-07T08:04:18Z
+  Total Products: 2232
 - [Maskara](https://www.eveshop.com.tr/collections/maskara): Dolgun ve uzun kirpikler için en iyi maskaraları keşfedin. İndirimli fiyatlarla bugün alışverişe başlayın!
-  Updated: 2026-11-30T08:03:39Z
+  Updated: 2026-12-07T08:04:09Z
   Total Products: 424
 - [Göz Kalemi](https://www.eveshop.com.tr/collections/goz-kalemi): Akmayan beyaz ve renkli göz kalemleriyle göz makyajınızı tamamlayın. En iyi markalar, uygun fiyatlarla!
-  Updated: 2026-11-30T08:03:40Z
+  Updated: 2026-12-07T08:04:19Z
   Total Products: 402
 - [Kaş Maskarası](https://www.eveshop.com.tr/collections/kas-maskarasi): Belirgin ve düzgün kaşlar için kaş sabitleyici ve maskara çeşitlerini inceleyin. En iyi kaş maskara markalarıyla kalıcı sonuçlar için hemen alışverişe başlayın.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:04:10Z
   Total Products: 87
 - [Eyeliner](https://www.eveshop.com.tr/collections/eyeliner): Keskin ve belirgin çizgiler için jel, kalem eyeliner ve dipliner çeşitlerini keşfedin. Hemen alışverişe başlayın!
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 246
+  Updated: 2026-12-07T05:12:22Z
+  Total Products: 247
 - [Yüz Makyajı](https://www.eveshop.com.tr/collections/yuz-makyaji): Doğal, pürüzsüz ve kalıcı bir görünüm için en iyi yüz makyajı ürünlerini keşfedin. Cilt tipinize uygun fondöten, allık ve kapatıcılar Eveshop’ta!
-  Updated: 2026-11-30T08:03:42Z
-  Total Products: 1330
+  Updated: 2026-12-07T08:04:19Z
+  Total Products: 1332
 - [Fondöten](https://www.eveshop.com.tr/collections/fondoten): Cilt tipinize uygun fondöten modellerini keşfedin. Yüksek kapatıcılık, kalıcılık ve doğal bitiş sağlayan markalar Eveshop’ta sizi bekliyor!
-  Updated: 2026-11-30T08:03:42Z
+  Updated: 2026-12-07T08:04:12Z
   Total Products: 394
 - [Kapatıcı](https://www.eveshop.com.tr/collections/kapatici): Likit, stick ve color corrector kapatıcılar ile kusursuz bir görünüm elde edin. Göz altı ve leke kapatma için en iyi kapatıcı modelleri Eveshop’ta sizi bekliyor.
-  Updated: 2026-11-29T16:03:42Z
+  Updated: 2026-12-07T05:12:19Z
   Total Products: 219
 - [Pudra](https://www.eveshop.com.tr/collections/pudra): EveShop’ta en iyi pudra markaları ve çeşitlerini keşfedin. Cilt tipinize uygun makyaj pudrasını seçin, doğal görünüm için hemen deneyin!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T05:12:34Z
   Total Products: 165
 - [Allık](https://www.eveshop.com.tr/collections/allik): Eveshop’ta doğal ve kalıcı makyaj için en iyi allık çeşitlerini keşfedin. Cilt tipinize uygun allığı seçin, ışıltılı görünüm için hemen inceleyin.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:13Z
   Total Products: 307
 - [Makyaj Sabitleyici](https://www.eveshop.com.tr/collections/makyaj-sabitleyici): Makyaj sabitleyici sprey, pudra ve baz çeşitleriyle makyajınızı gün boyu koruyun. En iyi makyaj sabitleyici sprey ve pudra ürünlerini Eveshop'tan alın.
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-07T05:12:21Z
   Total Products: 21
 - [Makyaj Bazı](https://www.eveshop.com.tr/collections/makyaj-bazi): Cildinizi pürüzsüzleştiren ve makyajın kalıcılığını artıran en iyi makyaj bazı çeşitlerini EveShop’ta keşfedin. Gözenek gizleyen bazlar için hemen tıklayın.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 52
 - [Aydınlatıcı ( Highlighter )](https://www.eveshop.com.tr/collections/aydinlatici): Likit, stick ve toz highlighter seçenekleriyle cildinize en uygun aydınlatıcıyı bulun. Doğal parlaklık ve profesyonel sonuçlar için modelleri inceleyin.
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 126
+  Updated: 2026-12-07T05:12:18Z
+  Total Products: 128
 - [Kontür](https://www.eveshop.com.tr/collections/kontur): Kontür ve bronzer ürünlerini keşfedin. Stick kontür, kontür paleti, likit bronzer ve en popüler bronzer seçenekleriyle yüz hatlarını şekillendirin.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T05:12:18Z
   Total Products: 46
 - [Makyaj Aksesuarları](https://www.eveshop.com.tr/collections/makyaj-aksesuarlari): En kaliteli makyaj aksesuarları Eveshop'ta! Makyaj fırçası setleri, makyaj süngeri çeşitleri, kirpik kıvırıcılar ve makyaj çantaları keşfet. Hemen tıkla!
-  Updated: 2026-11-30T08:05:03Z
+  Updated: 2026-12-07T08:04:15Z
   Total Products: 968
 - [Makyaj Fırçası](https://www.eveshop.com.tr/collections/makyaj-fircasi): En iyi makyaj fırçası markaları, çeşitleri ve doğru temizleme yöntemleri Eveshop'ta! Yüz makyaj fırçası ve çift taraflı makyaj fırçası seçenekleri için tıklayın!
-  Updated: 2026-11-30T08:03:45Z
+  Updated: 2026-12-07T08:04:15Z
   Total Products: 419
 - [Makyaj Süngeri](https://www.eveshop.com.tr/collections/makyaj-sungeri): Makyaj süngeri seçimi, kullanımı ve temizliği hakkında her şey! En iyi makyaj süngeri markaları ve ipuçları Eveshop'ta. Hemen keşfet!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 155
 - [Makyaj Çantası](https://www.eveshop.com.tr/collections/makyaj-cantasi): Aradığınız makyaj çantası Eveshop'ta! Şeffaf makyaj çantası, seyahat makyaj çantası ve daha fazlası için hemen tıklayın, uygun fiyatlarla satın alın!
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 227
 - [Tırnak Bakım Ürünleri](https://www.eveshop.com.tr/collections/tirnak-bakim-urunleri): Tırnak bakımı ürünleri ve geniş oje renkleri ile şıklığınızı tamamlayın. Kaliteli markalar ve uygun fiyatlar Eveshop.com.tr'de!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:04:16Z
   Total Products: 131
 - [Oje](https://www.eveshop.com.tr/collections/oje): Eveshop'ta en sevilen oje markalarının birbirinden güzel oje modelleri sizi bekliyor! Flormar, Pastel, Golden Rose ve daha fazlası için tıkla!
-  Updated: 2026-11-30T08:03:47Z
-  Total Products: 1319
+  Updated: 2026-12-07T08:05:24Z
+  Total Products: 1327
 - [Tırnak Bakım](https://www.eveshop.com.tr/collections/tirnak-bakim): Sağlıklı ve bakımlı tırnaklar için ihtiyacınız olan tüm tırnak bakım ürünleri Eveshop'ta! Tırnak bakım seti seçenekleri ve en iyi markalar burada.
-  Updated: 2026-11-30T08:03:49Z
-  Total Products: 1572
+  Updated: 2026-12-07T08:04:50Z
+  Total Products: 1580
 - [Dudak Makyajı](https://www.eveshop.com.tr/collections/dudak-makyaji): En iyi dudak makyaj ürünleri, ruj, lip gloss, dudak kalemi ve dudak bakım ürünleriyle dudaklarınıza hacim, renk ve kalıcılık kazandıran seçenekleri keşfedin.
-  Updated: 2026-11-30T08:04:24Z
-  Total Products: 3066
+  Updated: 2026-12-07T08:04:30Z
+  Total Products: 3069
 - [Ruj](https://www.eveshop.com.tr/collections/ruj): Mat, likit, gloss ve nude ruj çeşitleri arasından tarzına uygun en iyi rujları keşfet. Günlük ve kalıcı ruj seçenekleri, popüler markalar ve trend renkler burada!
-  Updated: 2026-11-30T08:03:53Z
+  Updated: 2026-12-07T08:04:30Z
   Total Products: 1823
 - [Dudak Parlatıcısı](https://www.eveshop.com.tr/collections/dudak-parlaticisi): Eveshop'ta dudak parlatıcısı dünyasını keşfedin! Simli, renkli, şeffaf, nemlendirici... Aradığınız tüm dudak parlatıcısı çeşitleri ve en iyi markalar burada.
-  Updated: 2026-11-30T08:03:54Z
-  Total Products: 840
+  Updated: 2026-12-07T08:04:36Z
+  Total Products: 843
 - [Dudak Kalemi](https://www.eveshop.com.tr/collections/dudak-kalemi): Eveshop'ta aradığınız tüm dudak kalemi renkleri ve markaları bir arada! Emily, Flormar, Pastel ve daha fazlası için hemen tıklayın, avantajlı fiyatları kaçırmayın!
-  Updated: 2026-11-30T08:03:54Z
+  Updated: 2026-12-07T08:04:25Z
   Total Products: 403
 - [Takma Kirpik](https://www.eveshop.com.tr/collections/takma-kirpik): Eveshop'ta en iyi takma kirpik modellerini keşfedin! Mıknatıslı takma kirpiklerden günlük kullanıma uygun seçeneklere kadar her zevke hitap eden kirpikler.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 110
 - [Nemlendirici Yüz Spreyleri](https://www.eveshop.com.tr/collections/nemlendirici-yuz-spreyleri): Eve Shop’ta nemlendirici yüz spreyleri ile cildini anında ferahlat! Doğal ve uzun süre nem sağlayan spreylerle taze görünüm elde et.
-  Updated: 2026-11-17T12:18:11Z
+  Updated: 2026-12-04T05:11:28Z
   Total Products: 7
 - [Yüz Maskeleri](https://www.eveshop.com.tr/collections/yuz-maskeleri): Tertemiz bir cilde kavuşmanızı sağlayan yüz maskeleri eveshop`ta. Her cilt tipine uygun kağıt maske, kil maskeleri ve soyulabilir maskeler için tıklayın!
-  Updated: 2026-11-30T08:03:56Z
+  Updated: 2026-12-07T08:04:26Z
   Total Products: 397
 - [Dudak Bakımı](https://www.eveshop.com.tr/collections/dudak-bakimi): Eveshop'ta dudak bakım ürünleri! Dudak nemlendiricisi ve lip balm çeşitleriyle dudaklarınızı koruyun. Hemen tıklayın ve keşfedin!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:26Z
   Total Products: 130
 - [Makyaj Temizleme Ürünleri](https://www.eveshop.com.tr/collections/makyaj-temizleme-urunleri): Eve Shop makyaj temizleme ürünleri ile cildini nazikçe arındır! Makyaj, kir ve yağı kolayca temizle, taze ve sağlıklı bir cilt elde et.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:04:26Z
   Total Products: 152
 - [Tonikler](https://www.eveshop.com.tr/collections/tonikler): Eve Shop tonikleri ile cildini ferahlat ve dengele! Canlandırıcı, nemlendirici ve cilt tonunu eşitleyen tonikler seni bekliyor.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:04:27Z
   Total Products: 69
 - [Epilasyon](https://www.eveshop.com.tr/collections/epilasyon): Eve Shop epilasyon ürünleri ile cildini pürüzsüz hâle getir! Ağda, tüy dökücü ve bakım ürünleri ile kolay ve etkili epilasyon.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:34Z
   Total Products: 263
 - [Ağda & Bant](https://www.eveshop.com.tr/collections/agda-bant): Eve Shop ağda bantları ile tüylerden hızlıca kurtul! Pratik kullanım ve etkili sonuçlarla pürüzsüz bir cilt elde et.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:27Z
   Total Products: 161
 - [Kadın Tıraş Bıçağı](https://www.eveshop.com.tr/collections/kadin-tiras-bicagi): Eveshop'ta kadınlara özel tıraş bıçakları ve jilet çeşitleri! Pürüzsüz bir cilt için kadın tıraş ürünlerini hemen tıklayarak keşfedin!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 42
 - [Tüy Dökücü & Saratıcılar](https://www.eveshop.com.tr/collections/tuy-dokucu-sararticilar): Eveshop'ta tüy dökücü krem, sprey çeşitleri ve tüy sarartıcılar! Tüylerinizden kolayca ve güvenle kurtulun. Hemen tıklayarak keşfedin!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-03T12:26:21Z
   Total Products: 55
 - [Epilasyon Aksesuarları](https://www.eveshop.com.tr/collections/epilasyon-aksesuarlari): Eveshop'ta ağda bezleri ve ağda sonrası bakım yağı ürünleri! Epilasyon sürecinizi kolaylaştırın. Hemen tıklayarak keşfedin!
-  Updated: 2026-11-14T12:18:20Z
+  Updated: 2026-12-03T12:26:34Z
   Total Products: 5
 - [Güneş Ürünleri](https://www.eveshop.com.tr/collections/gunes-urunleri): Cildini güneşin zararlı etkilerinden koruyacak en iyi güneş ürünleri, bronzlaştırıcı yağlar ve SPF seçenekleri Eveshop’ta seni bekliyor!
-  Updated: 2026-11-30T08:03:58Z
+  Updated: 2026-12-07T08:04:37Z
   Total Products: 358
 - [Güneş Kremi & Losyonları](https://www.eveshop.com.tr/collections/gunes-kremi-losyonlari): Yaz boyu güvenli cilt koruması! Güneş kremi ve losyon seçenekleri Eve Shop’ta, cildini nemlendir ve UV ışınlarından koru.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 256
 - [Güneş Sonrası Bakım Ürünleri](https://www.eveshop.com.tr/collections/gunes-sonrasi-bakim-urunleri): Güneş sonrası cildini koru ve rahatlat! Eve Shop ürünleri ile nemlendirici ve ferahlatıcı bakım deneyimini keşfet.
   Updated: 2026-10-19T08:08:02Z
@@ -331,298 +338,298 @@
   Updated: 2026-10-20T11:20:29Z
   Total Products: 77
 - [Vücut Bakım](https://www.eveshop.com.tr/collections/vucut-bakim): Eveshop'ta vücut bakımı, el ve vücut bakım ürünleri! Cildinize özen gösterin ve en iyi markaların ürünleriyle bakım yapın. Hemen tıklayın!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:05:02Z
   Total Products: 242
 - [El & Vücut Kremleri](https://www.eveshop.com.tr/collections/el-vucut-kremleri): Eveshop'ta el ve vücut kremleri! Nemlendirici bakım ürünleriyle cildinizi koruyun ve yumuşak tutun. Hemen tıklayın ve keşfedin!
-  Updated: 2026-11-30T08:04:00Z
+  Updated: 2026-12-07T08:05:00Z
   Total Products: 361
 - [Vücut Losyonu](https://www.eveshop.com.tr/collections/vucut-losyonu): Eveshop'ta vücut losyonu ve nemlendiriciler! Vücudunuza özen gösterin ve en iyi markaların ürünleriyle nemlendirin. Hemen tıklayın!
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-07T00:04:30Z
   Total Products: 107
 - [Vücut Sıkılaştırıcı & Selülit Karşıtı Ürünler](https://www.eveshop.com.tr/collections/vucut-sikilastirici-selulit-karsiti-urunler): Eve Shop vücut sıkılaştırıcı ürünleri ile cildini şekillendir ve sıkılaştır! Losyon ve jel seçenekleri ile pürüzsüz bir görünüm elde et.
-  Updated: 2026-11-24T12:21:11Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 15
 - [Vücut Peelingi](https://www.eveshop.com.tr/collections/vucut-peelingi): Eveshop'ta vücut peelingi ürünleri! Cildinizi yenileyen ve canlandıran en iyi markaların ürünlerini hemen tıklayarak keşfedin!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 30
 - [Ayak Kremleri ve Maskeleri](https://www.eveshop.com.tr/collections/ayak-kremleri-ve-maskeleri): Eve Shop ayak kremi ve maskeleri ile ayaklarını şımart! Nemlendirici ve besleyici formüllerle yumuşak ve sağlıklı ayaklar.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:31Z
   Total Products: 41
 - [Ayak Tabanlık ve Koku Önleyici](https://www.eveshop.com.tr/collections/ayak-tabanlik-ve-koku-onleyici): Eve Shop ayak tabanlık ve koku önleyici ürünleri ile her adımda rahat ve ferah hisset! Uzun süreli konfor ve hijyen sağlar.
   Updated: 2026-10-19T08:08:05Z
   Total Products: 8
 - [Törpü & Ponza](https://www.eveshop.com.tr/collections/torpu-ponza): Tırnak ve ayak bakımında pratik çözümler! Törpü ve ponza taşları Eve Shop’ta seni bekliyor, yumuşak ve pürüzsüz sonuçlar sağla.
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-07T00:04:31Z
   Total Products: 91
 - [Saç Bakım Ürünleri](https://www.eveshop.com.tr/collections/sac-bakim-urunleri): Saç bakım ürünleri, saç bakım yağı ve saç maskeleriyle saçlarınıza en iyi bakımı uygulayın. Kaliteli markaların ürünlerini keşfedin ve alışverişe başlayın!
-  Updated: 2026-11-30T08:04:02Z
-  Total Products: 940
+  Updated: 2026-12-07T08:04:33Z
+  Total Products: 942
 - [Saç Bakım Krem & Köpükleri](https://www.eveshop.com.tr/collections/sac-bakim-kremi-kopukleri): Eve Shop saç kremi ve köpükleri ile saçlarını nemlendir, yumuşat ve hacim kazandır! Canlı ve sağlıklı saçlar için ideal ürünler.
-  Updated: 2026-11-30T00:03:48Z
+  Updated: 2026-12-07T00:04:32Z
   Total Products: 115
 - [Saç Bakım Yağları](https://www.eveshop.com.tr/collections/sac-bakim-yaglari): Saç tipinize özel en iyi saç bakım yağlarını karşılaştırın. Onarıcı, nemlendirici, doğal içerikli ve uygun fiyatlı ürünlerle bakımınızı güçlendirin.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:33Z
   Total Products: 69
 - [Saç Şekillendirici Krem ve Wax](https://www.eveshop.com.tr/collections/sac-sekillendirici-krem-wax): Eve Shop saç şekillendirici krem ve wax ile saçına kolayca şekil ver! Hacimli, parlak ve uzun süre kalıcı stil için ideal.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:04:33Z
   Total Products: 50
 - [Saç Kremi](https://www.eveshop.com.tr/collections/sac-kremi): Saç bakım kremi çeşitleriyle profesyonel saç bakımı sağlayın. Kaliteli ürünlerle saçlarınızın ihtiyacını karşılayın ve alışverişe başlayın!
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 620
+  Updated: 2026-12-06T12:26:15Z
+  Total Products: 621
 - [Saç Parfümü](https://www.eveshop.com.tr/collections/sac-parfumu): Canlı ve ferah saçlar! Saç parfümleri Eve Shop’ta, doğal ve uzun süre kalıcı kokular ile kendini özel hisset.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-03T12:26:18Z
   Total Products: 15
 - [Saç Serum & Tonikleri](https://www.eveshop.com.tr/collections/sac-serum-tonikleri): Saç serumu ve saç toniği ile saçlarınıza parlaklık ve güç kazandırın. Uygun fiyatlarla kaliteli ürünlerle alışverişe başlayın ve farkı hissedin!
-  Updated: 2026-11-29T12:27:29Z
-  Total Products: 97
+  Updated: 2026-12-07T00:04:33Z
+  Total Products: 98
 - [Saç Boyaları](https://www.eveshop.com.tr/collections/sac-boyalari): Canlı ve etkili renkler! Saç boyaları Eve Shop’ta, kolay kullanım ve profesyonel sonuçlar sunar.
-  Updated: 2026-11-30T08:04:04Z
-  Total Products: 730
+  Updated: 2026-12-07T08:04:35Z
+  Total Products: 732
 - [Yarı Kalıcı Saç Boyası](https://www.eveshop.com.tr/collections/yari-kalici-sac-boyasi): Yarı kalıcı saç boyası çeşitleri ile uzun süreli ve canlı renkler elde edin. Şimdi inceleyin ve en iyi fiyatlarla alışverişe başlayın!
-  Updated: 2026-11-10T12:17:28Z
+  Updated: 2026-12-03T12:26:31Z
   Total Products: 85
 - [Peroksit](https://www.eveshop.com.tr/collections/peroksit): Saç boyama sürecinde etkili ve güvenli peroksit çeşitleri. Oksidanlar ile mükemmel renkler elde edin. Hemen inceleyin ve satın alın!
-  Updated: 2026-11-16T12:18:02Z
+  Updated: 2026-12-03T12:26:39Z
   Total Products: 6
 - [Tüp Boyalar](https://www.eveshop.com.tr/collections/tup-boyalar): Tüp saç boyası ile mükemmel saç renkleri elde edin. Kaliteli markaların renk çeşitlerini keşfedin ve uygun fiyatlarla satın alın!
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-07T00:04:36Z
   Total Products: 54
 - [Set Boyalar](https://www.eveshop.com.tr/collections/set-boyalar): Saç boyası setleri ile evde kolayca saç boyama. Uygun fiyatlarla kaliteli markaların saç boyası setlerini keşfedin ve alışverişe başlayın!
-  Updated: 2026-11-30T08:04:05Z
-  Total Products: 384
+  Updated: 2026-12-07T08:04:36Z
+  Total Products: 385
 - [Yarı Set Boyalar](https://www.eveshop.com.tr/collections/yari-set-boyalar): Yarı set boya ile saçlarınıza kusursuz renkler katın. Farklı renk ve markaları hemen keşfedin ve uygun fiyatlarla satın alın!
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 123
+  Updated: 2026-12-07T00:04:49Z
+  Total Products: 124
 - [Saç Boyama Malzemeleri](https://www.eveshop.com.tr/collections/sac-boyama-malzemeleri): Saç boyası yardımcıları ile saçlarınıza istediğiniz renk ve canlılığı kazandırın. Kaliteli ürünlerle alışverişe başlayın ve farkı keşfedin!
-  Updated: 2026-11-16T12:18:02Z
+  Updated: 2026-12-03T12:26:23Z
   Total Products: 14
 - [Renk Açıcılar](https://www.eveshop.com.tr/collections/renk-acicilar): Renk açıcı sprey, jel ve krem çeşitleriyle saçlarınıza doğal ve canlı renkler katın. İnceleyin ve uygun fiyatlarla alışverişe başlayın!
-  Updated: 2026-11-23T12:19:12Z
+  Updated: 2026-12-07T08:04:36Z
   Total Products: 23
 - [Saç Köpüğü](https://www.eveshop.com.tr/collections/sac-kopugu): Saçınıza hacim ve şekil katan köpükler. Şekillendirici saç köpükleri ve en iyi markalar. Hemen alışverişe başlayın!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:04:38Z
   Total Products: 70
 - [Saç Jölesi](https://www.eveshop.com.tr/collections/sac-jolesi): Saçını dilediğin gibi şekillendir! Jöle seçenekleri Eve Shop’ta, doğal ve uzun süre kalıcı sonuçlar sağlar.
-  Updated: 2026-11-27T12:24:29Z
+  Updated: 2026-12-07T00:04:38Z
   Total Products: 44
 - [Şampuan](https://www.eveshop.com.tr/collections/sampuan): Saç dökülmesi ve kepek şampuanları ile sağlıklı saçlara kavuşun. Kaliteli şampuan markaları. Alışverişe başlayın ve en uygun fiyatları keşfedin!
-  Updated: 2026-11-30T08:04:07Z
-  Total Products: 886
+  Updated: 2026-12-07T08:05:01Z
+  Total Products: 887
 - [Erkek Şampuanı](https://www.eveshop.com.tr/collections/erkek-sampuani): Erkekler için özel şampuanlar ve saç bakım ürünleri. Sağlıklı ve güçlü saçlar için hemen alın! En iyi markalar ve uygun fiyatlarla keşfedin!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 39
 - [Kuru Şampuan](https://www.eveshop.com.tr/collections/kuru-sampuan): Pratik ve etkili kuru şampuanlar. Saçlarınıza tazelik ve hacim katın. Şimdi satın alın ve kaliteli markaların ürünlerini deneyin!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:39Z
   Total Products: 67
 - [Saç Aksesuarları](https://www.eveshop.com.tr/collections/sac-aksesuarlari): Saç aksesuarları, fırça ve tarak çeşitleri ile saçlarınızın bakımını ve şekillendirmesini kolaylaştırın. Hemen inceleyin ve alışverişe başlayın!
-  Updated: 2026-11-30T08:04:08Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 152
 - [Saç Fırçası ve Taraklar](https://www.eveshop.com.tr/collections/sac-fircasi-taraklar): Tarak, saç fırçası ve fön fırçası çeşitleri ile saçlarınızı kolayca şekillendirin ve bakımını sağlayın. Kaliteli ürünleri keşfedin ve alışverişe başlayın!
-  Updated: 2026-11-30T08:04:08Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 152
 - [Roll-On & Stick](https://www.eveshop.com.tr/collections/roll-on-stick): Terlemeye karşı etkili çözüm! Roll on stick seçenekleri Eve Shop’ta, ferah ve temiz hissetmeni sağlar.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:39Z
   Total Products: 280
 - [Kadın Roll-On & Stick](https://www.eveshop.com.tr/collections/kadin-roll-on-stick): Kadın roll-on deodorant çeşitleri ile gün boyu ferahlık ve konfor. Cilt dostu, kalıcı ve güvenilir ürünler Eveshop’ta seni bekliyor.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:51Z
   Total Products: 160
 - [Kadın Deodorant Sprey](https://www.eveshop.com.tr/collections/kadin-deodorant-sprey): Kadın sprey deodorant çeşitleriyle gün boyu tazelik seninle! Alkol içermeyen, kalıcı ve cilt dostu sprey deodorantları Eveshop’ta keşfet.
-  Updated: 2026-11-30T08:04:09Z
+  Updated: 2026-12-07T08:04:40Z
   Total Products: 295
 - [Erkek Roll-On & Stick](https://www.eveshop.com.tr/collections/erkek-roll-on-stick): Erkek deodorant roll-on çeşitleriyle gün boyu ferah ve güvenli kalın. Alkol içermeyen formüllerle cildinizi koruyun, ter kokusuna karşı etkili koruma sağlayın. Hemen keşfedin!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:40Z
   Total Products: 120
 - [Erkek Deodorant Sprey](https://www.eveshop.com.tr/collections/erkek-deodorant-sprey): Erkek deodorant sprey çeşitleriyle gün boyu ter kokusuna karşı etkili ve kalıcı koruma sağlayın. Alkol içermeyen, hassas cilt dostu formüller Eveshop'ta. Hemen keşfedin!
-  Updated: 2026-11-30T00:03:55Z
+  Updated: 2026-12-07T00:04:41Z
   Total Products: 209
 - [Parfüm & Deodorant](https://www.eveshop.com.tr/collections/parfum-deodorant): Eveshop`ta birbirinden güzel koku seçenekleri! Favori parfüm & deodorantlarınızı hemen keşfedin ve sipariş verin! ✨
-  Updated: 2026-11-30T08:04:12Z
-  Total Products: 1808
+  Updated: 2026-12-07T08:05:51Z
+  Total Products: 1811
 - [Kadın Parfüm](https://www.eveshop.com.tr/collections/kadin-parfum): Kadın parfüm çeşitleriyle güzelliğinizi tamamlayın. Uzun süre kalıcı ve hoş kokuları keşfedin ve alışverişe başlayın!
-  Updated: 2026-11-30T08:04:12Z
-  Total Products: 374
+  Updated: 2026-12-07T08:04:43Z
+  Total Products: 375
 - [Erkek Parfüm](https://www.eveshop.com.tr/collections/erkek-parfum): Erkek parfüm çeşitleriyle kendinize özgü bir stil yaratın. Etkileyici koku seçeneklerini keşfedin ve alışverişe başlayın!
-  Updated: 2026-11-27T12:24:41Z
-  Total Products: 234
+  Updated: 2026-12-05T12:24:00Z
+  Total Products: 236
 - [Parfüm Seti](https://www.eveshop.com.tr/collections/parfum-seti): Sevdikleriniz için şık parfüm setleri ve avantajlı fiyatlarla alışveriş yapın. Kaliteli markaların ürünlerini inceleyin!
-  Updated: 2026-11-27T05:56:03Z
+  Updated: 2026-12-07T08:04:44Z
   Total Products: 94
 - [Vücut Spreyi](https://www.eveshop.com.tr/collections/vucut-spreyi): Ferahlatıcı ve hoş kokulu vücut spreyi çeşitleriyle gün boyu tazelik hissedin. İnceleyin ve alışverişe başlayın!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 140
 - [Kolonya](https://www.eveshop.com.tr/collections/kolonya): Geleneksel Türk kolonyası çeşitleriyle ferahlığın keyfini çıkarın. En sevilen kolonya markalarını keşfedin ve alışverişe başlayın!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:04:44Z
   Total Products: 117
 - [Duş Jeli & Köpüğü](https://www.eveshop.com.tr/collections/dus-jeli-kopugu): Duş jelleri ve duş jeli markaları ile ferahlatıcı bir duş deneyimi yaşayın. En iyi markalar ve uygun fiyatlarla hemen alışverişe başlayın!
-  Updated: 2026-11-30T08:04:14Z
-  Total Products: 417
+  Updated: 2026-12-07T08:04:45Z
+  Total Products: 419
 - [Sıvı Sabun](https://www.eveshop.com.tr/collections/sivi-sabun): Eve Shop sıvı sabunları ile ellerini nazikçe temizle! Nemlendirici ve ferahlatıcı formüllerle gün boyu temiz ve yumuşak hisset.
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T16:04:28Z
   Total Products: 140
 - [Katı Sabun](https://www.eveshop.com.tr/collections/kati-sabun): Eve Shop katı sabunları ile ellerini ve vücudunu nazikçe temizle! Doğal ve nemlendirici formüllerle sağlıklı cilt.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:04:45Z
   Total Products: 122
 - [Ağız Bakım](https://www.eveshop.com.tr/collections/agiz-bakim): Eveshop ile sağlıklı gülüşler! Aradığınız her  Diş bakım ürünleri ve fiyatlarını keşfedin, gülüşünüzü parlatalım!
-  Updated: 2026-11-30T08:04:22Z
+  Updated: 2026-12-07T08:04:46Z
   Total Products: 736
 - [Ağız Bakım Suyu](https://www.eveshop.com.tr/collections/agiz-bakim-suyu): En iyi ağız bakım suları, gargara ve çalkalama suları Eveshop'ta! Ağız hijyeninizi korumak için en kaliteli markaların ürünlerini hemen keşfedin.
-  Updated: 2026-11-30T01:40:11Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 53
 - [Diş Fırçaları](https://www.eveshop.com.tr/collections/dis-fircalari): En iyi diş fırçaları, pilli ve elektrikli diş fırçaları çeşitleri Eveshop'ta! Diş temizliği için en kaliteli markaların diş fırçalarını hemen inceleyin.
-  Updated: 2026-11-30T01:40:10Z
+  Updated: 2026-12-07T00:04:47Z
   Total Products: 178
 - [Diş İpleri](https://www.eveshop.com.tr/collections/dis-ipleri): Etkili diş temizliği için kürdanlı ve diğer çeşit diş ipleri Eveshop'ta. En kaliteli markaların diş iplerini incelemek için hemen tıklayın!
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 19
 - [Diş Macunu](https://www.eveshop.com.tr/collections/dis-macunu): En iyi diş macunu markaları ve çeşitleriyle ağız bakımınızı tamamlayın. Sağlıklı ve güzel gülüşler için hemen alışverişe başlayın!
-  Updated: 2026-11-30T08:04:16Z
+  Updated: 2026-12-07T08:04:47Z
   Total Products: 406
 - [Ayna](https://www.eveshop.com.tr/collections/ayna): Masa üstü ayna ve makyaj ayna çeşitleriyle güzelliğinizi yansıtın. En iyi markalar ve uygun fiyatlarla alışverişe başlayın!
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 46
 - [Manikür & Pedikür Seti](https://www.eveshop.com.tr/collections/manikur-pedikur-seti): Manikür seti ve pedikür seti çeşitleriyle bakımlı eller ve ayaklar için alışverişe başlayın. En iyi markalar ve uygun fiyatlarla!
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-03T12:26:41Z
   Total Products: 53
 - [Aseton](https://www.eveshop.com.tr/collections/aseton): Aseton, kalem ve pompalı aseton çeşitleriyle oje temizliği artık daha kolay. En iyi markalar ve uygun fiyatlarla alışverişe başlayın!
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 44
 - [Şişe](https://www.eveshop.com.tr/collections/sise): Seyahat şişeleri ile tatile giderken de cilt bakım rutinlerinizi aksatmayın. Küçük, taşınabilir ve pratik şişeleri hamen keşfedin!
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-03T12:26:41Z
   Total Products: 12
 - [Pamuk](https://www.eveshop.com.tr/collections/pamuk): Makyaj temizleme pamuğu ve kulak temizleme çubuğuyla bakımınızı tamamlayın. En iyi markalar ve uygun fiyatlarla hemen alışverişe başlayın!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 19
 - [Burun Bandı](https://www.eveshop.com.tr/collections/burun-bandi): Burun bandı çeşitleriyle nefes almanızı kolaylaştırın. En iyi markalar ve uygun fiyatlarla hemen alışverişe başlayın!
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 10
 - [Yara Bandı](https://www.eveshop.com.tr/collections/yara-bandi): Hızlı iyileşme için topuk bandı ve yara bandı çeşitlerini keşfedin. En iyi markalar ve uygun fiyatlarla hemen alışverişe başlayın!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:49Z
   Total Products: 48
 - [Kaş Usturası](https://www.eveshop.com.tr/collections/kas-usturasi): Profesyonel kaş usturası çeşitleriyle kaşlarınıza şekil verin. En iyi markalar ve uygun fiyatlarla alışverişe başlayın!
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 20
 - [Hijyen Ürünleri](https://www.eveshop.com.tr/collections/hijyen-urunleri): Geniş hijyen ürünleri yelpazemizle kadın bakım ürünlerini keşfedin. En iyi markalar ve uygun fiyatlarla hemen alışverişe başlayın!
-  Updated: 2026-11-30T08:04:19Z
+  Updated: 2026-12-07T08:04:56Z
   Total Products: 354
 - [Günlük Ped](https://www.eveshop.com.tr/collections/gunluk-ped): Günlük Ped Çeşitleri ve Fiyatları | Eveshop
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:58Z
   Total Products: 89
 - [Hijyenik Ped](https://www.eveshop.com.tr/collections/hijyenik-ped): Güvende ve rahat hissetmenizi sağlayan hijyenik ped çeşitlerini keşfedin. Uygun fiyatlarla hemen alışverişe başlayın!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:50Z
   Total Products: 242
 - [Tampon](https://www.eveshop.com.tr/collections/tampon): Rahat ve güvende hissettiren tampon ped çeşitlerini keşfedin. En iyi markalar ve uygun fiyatlarla hemen alışverişe başlayın!
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-03T12:26:34Z
   Total Products: 23
 - [Tıraş](https://www.eveshop.com.tr/collections/tiras): Eveshop'ta tıraş ürünleri ve aksesuarları! Tıraşınızı kolaylaştıracak ürünler ve uygun fiyatlar için hemen tıklayın ve keşfedin!
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-05T12:23:57Z
   Total Products: 168
 - [Balsam](https://www.eveshop.com.tr/collections/balsam): Eve Shop tıraş sonrası balsamları ile cildini yatıştır ve nemlendir! Tahrişi önler, ferah ve yumuşak hissettirir.
-  Updated: 2026-11-19T12:21:21Z
+  Updated: 2026-12-03T12:26:29Z
   Total Products: 13
 - [Tek Kullanımlık Tıraş Bıçağı](https://www.eveshop.com.tr/collections/tek-kullanimlik-tiras-bicagi): Tek Kullanımlık Tıraş Bıçağı ürünlerine dair her şeyi Eveshop’da bulabilir, sizin için en uygun Tek Kullanımlık Tıraş Bıçağı ürünlerine göz atarak satın alabili
-  Updated: 2026-11-27T12:24:35Z
+  Updated: 2026-12-05T12:23:57Z
   Total Products: 43
 - [Tıraş Bıçağı Kartuşu](https://www.eveshop.com.tr/collections/tiras-bicagi-kartusu): Eve Shop tıraş bıçağı kartuşları ile her zaman keskin ve konforlu tıraş! Uzun ömürlü ve hassas formüllerle cildini koru.
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-03T12:26:23Z
   Total Products: 20
 - [Tıraş Losyonu](https://www.eveshop.com.tr/collections/tiras-losyonu): Eveshop'ta ferahlatıcı ve besleyici tıraş losyonları! Hemen tıklayın ve en iyi tıraş losyonu çeşitlerini keşfetmeye başlayın!
   Updated: 2026-10-19T08:08:26Z
   Total Products: 10
 - [Tıraş Kremi](https://www.eveshop.com.tr/collections/tiras-kremi): Eveshop'ta yumuşak ve konforlu tıraş için tıraş kremi çeşitleri! Hemen tıklayın ve en iyi tıraş kremi ürünlerini keşfetmeye başlayın!
-  Updated: 2026-10-30T11:19:08Z
+  Updated: 2026-12-04T12:34:44Z
   Total Products: 2
 - [Tıraş Köpüğü](https://www.eveshop.com.tr/collections/tiras-kopugu): Eveshop'ta rahat ve kolay tıraş için tıraş köpüğü çeşitleri! Hemen tıklayın ve en iyi tıraş köpüğü ürünlerini keşfetmeye başlayın!
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-03T12:26:16Z
   Total Products: 18
 - [Tıraş Kolonyası](https://www.eveshop.com.tr/collections/tiras-kolonyasi): Eveshop'ta ferahlatıcı ve canlandırıcı tıraş kolonyaları! Hemen tıklayın ve en iyi tıraş kolonyası çeşitlerini keşfetmeye başlayın!
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-03T12:26:34Z
   Total Products: 6
 - [Tıraş Jeli](https://www.eveshop.com.tr/collections/tiras-jeli): Eveshop'ta etkili ve yumuşak tıraş için tıraş jeli çeşitleri! Hemen tıklayın ve en iyi tıraş jeli ürünlerini keşfetmeye başlayın!
-  Updated: 2026-11-24T05:08:41Z
+  Updated: 2026-12-03T12:26:31Z
   Total Products: 19
 - [Tıraş Bıçağı Makinası](https://www.eveshop.com.tr/collections/tiras-bicagi-makinasi): Eve Shop tıraş bıçağı makineleri ile konforlu ve hassas tıraş! Dayanıklı ve kaliteli makinelerle pürüzsüz sonuçlar elde et.
-  Updated: 2026-11-26T05:06:41Z
+  Updated: 2026-12-02T12:26:43Z
   Total Products: 37
 - [Cinsel Sağlık](https://www.eveshop.com.tr/collections/cinsel-saglik): Eveshop'ta aile planlaması ve cinsel sağlık ürünleri! Sağlıklı bir cinsel yaşam için en iyi markaları hemen tıklayarak keşfedin!
-  Updated: 2026-11-27T08:05:05Z
+  Updated: 2026-12-03T12:26:01Z
   Total Products: 61
 - [Prezervatif & Kondom](https://www.eveshop.com.tr/collections/prezervatif-kondom): Eve Shop prezervatif ve kondom ürünleri ile güvenli ve rahat bir deneyim! Farklı modeller ve özelliklerle ihtiyaçlarına uygun seçim yap.
-  Updated: 2026-11-27T08:05:05Z
+  Updated: 2026-12-03T12:26:01Z
   Total Products: 47
 - [Erkek Saç Bakım](https://www.eveshop.com.tr/collections/erkek-sac-bakim): Eve Shop erkek saç bakım ürünleri ile saçlarını güçlendir ve besle! Şampuan, krem ve şekillendiricilerle sağlıklı ve bakımlı saçlar.
-  Updated: 2026-11-24T05:06:16Z
+  Updated: 2026-12-02T05:06:04Z
   Total Products: 8
 - [Erkek Saç Boyası](https://www.eveshop.com.tr/collections/erkek-sac-boyasi): Eve Shop erkek saç boyaları ile istediğin saç rengine kolayca ulaş! Kalıcı ve canlı renk seçenekleri ile saçını şımart.
-  Updated: 2026-11-24T05:06:16Z
+  Updated: 2026-12-02T05:06:04Z
   Total Products: 8
 - [Bebek Bakım](https://www.eveshop.com.tr/collections/bebek-bakim): Eveshop'ta bebek bakım ürünlerinde kalite ve uygun fiyatlar! Hemen tıklayın ve bebeğiniz için en iyi bakım ürünlerini keşfetmeye başlayın!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 273
 - [Bebek Kolonyası](https://www.eveshop.com.tr/collections/bebek-kolonyasi): Bebekler için güvenli ve ferah kolonya! Eve Shop seçenekleri ile gün boyu taze ve yumuşak hissettirir.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 27
 - [Bebek Temizleme Pamuğu](https://www.eveshop.com.tr/collections/bebek-temizleme-pamugu): Bebeğinizin cildine en uygun, kaliteli bebek temizleme pamukları burada. Hemen tıklayın ve ürün çeşitlerimizi keşfedin!
   Updated: 2026-11-28T12:27:49Z
   Total Products: 4
 - [Bebek Pudrası](https://www.eveshop.com.tr/collections/bebek-pudrasi): Bebek Pudrası ürünlerine dair her şeyi Eveshop’da bulabilir, sizin için en uygun Bebek Pudrası ürünlerine göz atarak satın alabilirsiniz.
-  Updated: 2026-11-22T12:19:11Z
+  Updated: 2026-12-03T12:26:16Z
   Total Products: 7
 - [Bebek Vazelin](https://www.eveshop.com.tr/collections/bebek-vazelin): Bebeğinizin cildine özel vazelin çeşitleri burada. Cildi koruyan ve nemlendiren vazelinler için hemen tıklayın!
-  Updated: 2026-11-24T12:21:18Z
+  Updated: 2026-12-02T12:26:43Z
   Total Products: 7
 - [Bebek Şampuanı](https://www.eveshop.com.tr/collections/bebek-sampuani): Bebek Şampuanı ürünlerine dair her şeyi Eveshop’da bulabilir, sizin için en uygun Bebek Şampuanı ürünlerine göz atarak satın alabilirsiniz.
-  Updated: 2026-11-26T12:25:44Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 71
 - [Bebek Sabunu](https://www.eveshop.com.tr/collections/bebek-sabunu): Bebek Sabunu ürünlerine dair her şeyi Eveshop’da bulabilir, sizin için en uygun Bebek Sabunu ürünlerine göz atarak satın alabilirsiniz.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 19
 - [Bebek Yağı](https://www.eveshop.com.tr/collections/bebek-yagi): Bebeğinizin cildine özel bebek yağı çeşitleri burada. Cildi koruyan ve nemlendiren bebek yağları için hemen tıklayın!
-  Updated: 2026-11-24T12:21:18Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 18
 - [Kolay Tarama Spreyi](https://www.eveshop.com.tr/collections/kolay-tarama-spreyi): Her saç tipine uygun Eve Shop Kolay Tarama Spreyi, gün boyu kolay tarama ve hızlı bakım sağlar.
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-03T12:26:29Z
   Total Products: 7
 - [Günlük Yaşam](https://www.eveshop.com.tr/collections/gunluk-yasam): Eveshop'ta günlük yaşamınızı kolaylaştıracak ürünler ve uygun fiyatlar! Hemen tıklayın ve günlük yaşam ürünlerini keşfetmeye başlayın!
-  Updated: 2026-11-11T12:16:53Z
-  Total Products: 62
+  Updated: 2026-12-06T12:26:10Z
+  Total Products: 63
 - [Giyim](https://www.eveshop.com.tr/collections/giyim): Modayı yakından takip eden giyim ürünleri ve uygun fiyatlar Eveshop'ta! Kadın, erkek ve çocuk giyiminde kaliteyi keşfetmek için hemen tıklayın!
-  Updated: 2026-11-11T12:16:53Z
-  Total Products: 61
+  Updated: 2026-12-06T12:26:10Z
+  Total Products: 62
 - [Gıda & İçecek](https://www.eveshop.com.tr/collections/gida-icecek): Eveshop'ta en lezzetli gıda ve içecek ürünleri, uygun fiyatlarla! Hemen tıklayın ve gıda & içecek ürünlerini keşfetmeye başlayın!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:56Z
   Total Products: 66
 - [Çikolata](https://www.eveshop.com.tr/collections/cikolata): En lezzetli çikolatalar bir tık uzağınızda. Farklı çikolata çeşitleri ve markalarını keşfetmek için hemen tıklayın!
   Updated: 2026-11-26T05:06:43Z
   Total Products: 11
 - [Sakız](https://www.eveshop.com.tr/collections/sakiz): Eveshop'ta en ferahlatıcı sakız çeşitleri ve uygun fiyatlar! Farklı markalar ve tatlarla hemen tıklayın ve sakız ürünlerini keşfetmeye başlayın!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-07T00:05:21Z
   Total Products: 29
 - [Şeker](https://www.eveshop.com.tr/collections/seker): Eveshop'ta en lezzetli şeker çeşitleri ve uygun fiyatlar! Farklı markalar ve tatlarla hemen tıklayın ve şeker ürünlerini keşfetmeye başlayın!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:57Z
   Total Products: 26
 - [MAYBELLINE](https://www.eveshop.com.tr/collections/maybelline): Maybelline New York maskara, fondöten, ruj ve en sevilen makyaj ürünleri uygun fiyatlarla Eve Shop’ta. Hemen keşfet, makyaj rutinine renk kat!
-  Updated: 2026-11-30T08:04:26Z
+  Updated: 2026-12-07T08:04:58Z
   Total Products: 735
 - [LOREAL PARIS MAKEUP](https://www.eveshop.com.tr/collections/loreal-paris-makeup)
-  Updated: 2026-11-30T08:04:27Z
+  Updated: 2026-12-07T08:04:58Z
   Total Products: 382
 - [TECHNIC](https://www.eveshop.com.tr/collections/technic)
-  Updated: 2026-11-29T16:04:26Z
+  Updated: 2026-12-07T00:04:59Z
   Total Products: 263
 - [GARNIER SKIN NATURALS](https://www.eveshop.com.tr/collections/garnier-skin-naturals)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 152
 - [URBAN CARE](https://www.eveshop.com.tr/collections/urban-care)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:04:59Z
   Total Products: 226
 - [4 NIO](https://www.eveshop.com.tr/collections/4-nio)
   Updated: 2026-10-19T16:08:34Z
   Total Products: 2
 - [ACTIVEX](https://www.eveshop.com.tr/collections/activex)
-  Updated: 2026-10-30T11:19:33Z
+  Updated: 2026-12-03T12:26:10Z
   Total Products: 16
 - [AGISS](https://www.eveshop.com.tr/collections/agiss)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-04T12:34:48Z
   Total Products: 20
 - [AKSU VİTAL](https://www.eveshop.com.tr/collections/aksu-vital)
   Updated: 2026-10-05T18:00:39Z
@@ -634,7 +641,7 @@
   Updated: 2026-10-19T08:08:35Z
   Total Products: 42
 - [ARKO](https://www.eveshop.com.tr/collections/arko)
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-07T00:05:01Z
   Total Products: 80
 - [ARKO SUN](https://www.eveshop.com.tr/collections/arko-sun)
   Updated: 2026-10-19T08:08:36Z
@@ -649,56 +656,56 @@
   Updated: 2026-10-19T08:08:36Z
   Total Products: 14
 - [AXE](https://www.eveshop.com.tr/collections/axe)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-04T12:34:47Z
   Total Products: 71
 - [BALMY](https://www.eveshop.com.tr/collections/balmy)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 43
 - [BANAT](https://www.eveshop.com.tr/collections/banat)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 34
 - [BEAUTY GIRL](https://www.eveshop.com.tr/collections/beauty-girl)
-  Updated: 2026-11-30T08:04:32Z
-  Total Products: 738
+  Updated: 2026-12-07T08:05:03Z
+  Total Products: 745
 - [BEAUTY HOUSE](https://www.eveshop.com.tr/collections/beauty-house)
-  Updated: 2026-11-30T08:04:32Z
-  Total Products: 805
+  Updated: 2026-12-07T08:07:21Z
+  Total Products: 806
 - [BELLİSİMA](https://www.eveshop.com.tr/collections/bellisima)
-  Updated: 2026-11-24T05:06:41Z
+  Updated: 2026-12-02T05:06:56Z
   Total Products: 2
 - [BEPANTHOL](https://www.eveshop.com.tr/collections/bepanthol)
-  Updated: 2026-11-20T05:06:21Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 36
 - [BIG BABOL](https://www.eveshop.com.tr/collections/big-babol)
-  Updated: 2026-10-30T11:19:30Z
+  Updated: 2026-12-07T00:05:04Z
   Total Products: 7
 - [BIO-OIL](https://www.eveshop.com.tr/collections/bio-oil)
   Updated: 2026-10-19T08:08:40Z
   Total Products: 6
 - [BİOBLAS](https://www.eveshop.com.tr/collections/bioblas)
-  Updated: 2026-11-30T00:04:19Z
+  Updated: 2026-12-07T00:05:05Z
   Total Products: 42
 - [BİODER](https://www.eveshop.com.tr/collections/bioder)
   Updated: 2026-10-05T18:00:40Z
   Total Products: 1
 - [BIOXCIN](https://www.eveshop.com.tr/collections/bioxcin)
-  Updated: 2026-11-29T16:04:32Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 12
 - [BLADE](https://www.eveshop.com.tr/collections/blade)
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-07T00:05:05Z
   Total Products: 33
 - [BLISTEX](https://www.eveshop.com.tr/collections/blistex)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:05:06Z
   Total Products: 15
 - [BREF POWER](https://www.eveshop.com.tr/collections/bref-power)
-  Updated: 2026-11-26T12:25:39Z
+  Updated: 2026-12-03T12:26:18Z
   Total Products: 10
 - [BURBERRY](https://www.eveshop.com.tr/collections/burberry)
   Updated: 2026-11-25T05:56:07Z
   Total Products: 7
 - [CALVIN KLEIN](https://www.eveshop.com.tr/collections/calvin-klein)
-  Updated: 2026-11-26T07:56:11Z
-  Total Products: 14
+  Updated: 2026-12-04T05:11:03Z
+  Total Products: 16
 - [CALYPSO](https://www.eveshop.com.tr/collections/calypso)
   Updated: 2026-10-19T08:08:42Z
   Total Products: 17
@@ -709,55 +716,55 @@
   Updated: 2026-10-19T08:09:05Z
   Total Products: 18
 - [CELENES](https://www.eveshop.com.tr/collections/celenes)
-  Updated: 2026-11-29T16:04:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 58
 - [CELENES SUN](https://www.eveshop.com.tr/collections/celenes-sun)
-  Updated: 2026-11-21T12:20:43Z
+  Updated: 2026-12-03T12:26:10Z
   Total Products: 13
 - [CHLOE](https://www.eveshop.com.tr/collections/chloe)
   Updated: 2026-11-25T08:05:13Z
   Total Products: 2
 - [CHUPA CHUPS](https://www.eveshop.com.tr/collections/chupa-chups)
-  Updated: 2026-11-19T12:21:21Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 4
 - [CİF](https://www.eveshop.com.tr/collections/cif)
   Updated: 2026-10-19T16:08:44Z
   Total Products: 3
 - [CIRE ASEPTINE](https://www.eveshop.com.tr/collections/cire-aseptine)
-  Updated: 2026-11-26T12:25:44Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 67
 - [CIRE ASEPTINE SUN](https://www.eveshop.com.tr/collections/cire-aseptine-sun)
   Updated: 2026-10-19T08:08:44Z
   Total Products: 28
 - [CLEAR](https://www.eveshop.com.tr/collections/clear)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 73
 - [CLOSEUP](https://www.eveshop.com.tr/collections/closeup)
   Updated: 2026-10-19T08:08:44Z
   Total Products: 8
 - [COLGATE](https://www.eveshop.com.tr/collections/colgate)
-  Updated: 2026-11-30T00:04:23Z
+  Updated: 2026-12-07T00:05:09Z
   Total Products: 185
 - [COLOR REBEL](https://www.eveshop.com.tr/collections/color-rebel)
   Updated: 2026-10-19T08:08:45Z
   Total Products: 6
 - [COOK](https://www.eveshop.com.tr/collections/cook)
-  Updated: 2026-11-19T12:21:21Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 16
 - [COTTON SOFT](https://www.eveshop.com.tr/collections/cotton-soft)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 11
 - [CUTECOS](https://www.eveshop.com.tr/collections/cutecos)
   Updated: 2026-11-18T12:18:48Z
   Total Products: 1
 - [DAILY PERFECTION](https://www.eveshop.com.tr/collections/daily-perfection)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:10Z
   Total Products: 77
 - [DALAN](https://www.eveshop.com.tr/collections/dalan)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:05:11Z
   Total Products: 66
 - [DALİN](https://www.eveshop.com.tr/collections/dalin)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 80
 - [DAVIDOFF](https://www.eveshop.com.tr/collections/davidoff)
   Updated: 2026-11-26T07:56:09Z
@@ -772,16 +779,16 @@
   Updated: 2026-11-18T12:18:47Z
   Total Products: 8
 - [DEOTAK](https://www.eveshop.com.tr/collections/deotak)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-07T00:05:13Z
   Total Products: 8
 - [DERMAL](https://www.eveshop.com.tr/collections/dermal)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 19
 - [DERMAPEEL](https://www.eveshop.com.tr/collections/dermapeel)
-  Updated: 2026-11-19T12:21:21Z
+  Updated: 2026-12-03T12:26:34Z
   Total Products: 10
 - [DERMOKİL](https://www.eveshop.com.tr/collections/dermokil)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T08:05:13Z
   Total Products: 114
 - [DETAN](https://www.eveshop.com.tr/collections/detan)
   Updated: 2026-10-25T11:19:54Z
@@ -790,148 +797,148 @@
   Updated: 2026-10-19T08:08:49Z
   Total Products: 115
 - [DK DENT](https://www.eveshop.com.tr/collections/dk-dent)
-  Updated: 2026-11-20T12:17:43Z
+  Updated: 2026-12-02T09:56:15Z
   Total Products: 14
 - [DOLCE](https://www.eveshop.com.tr/collections/dolce)
-  Updated: 2026-11-27T16:04:40Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 9
 - [DOMESTOS](https://www.eveshop.com.tr/collections/domestos)
-  Updated: 2026-11-27T12:24:42Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 5
 - [DONOWA](https://www.eveshop.com.tr/collections/donowa)
   Updated: 2026-11-06T12:19:31Z
   Total Products: 4
 - [DOVE](https://www.eveshop.com.tr/collections/dove)
-  Updated: 2026-11-30T08:04:42Z
+  Updated: 2026-12-07T08:05:15Z
   Total Products: 175
 - [DUREX](https://www.eveshop.com.tr/collections/durex)
-  Updated: 2026-11-24T12:21:11Z
+  Updated: 2026-12-02T05:08:53Z
   Total Products: 35
 - [DURU](https://www.eveshop.com.tr/collections/duru)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:16Z
   Total Products: 110
 - [ECOTOOLS](https://www.eveshop.com.tr/collections/ecotools)
   Updated: 2026-10-19T08:08:51Z
   Total Products: 26
 - [EDA TAŞPINAR](https://www.eveshop.com.tr/collections/eda-taspinar)
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-03T12:26:31Z
   Total Products: 50
 - [ELİDOR](https://www.eveshop.com.tr/collections/elidor)
-  Updated: 2026-11-30T00:04:29Z
-  Total Products: 188
+  Updated: 2026-12-07T00:05:17Z
+  Total Products: 191
 - [ELSEVE](https://www.eveshop.com.tr/collections/elseve)
-  Updated: 2026-11-30T00:04:30Z
+  Updated: 2026-12-07T00:05:17Z
   Total Products: 147
 - [EMOTION](https://www.eveshop.com.tr/collections/emotion)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 43
 - [ENGLISH HOME](https://www.eveshop.com.tr/collections/english-home)
   Updated: 2026-11-03T15:40:13Z
   Total Products: 29
 - [ESSENCE](https://www.eveshop.com.tr/collections/essence)
-  Updated: 2026-11-30T08:04:45Z
+  Updated: 2026-12-07T08:05:25Z
   Total Products: 1226
 - [EXCELLENCE](https://www.eveshop.com.tr/collections/excellence)
-  Updated: 2026-11-29T12:27:20Z
-  Total Products: 53
+  Updated: 2026-12-07T00:05:19Z
+  Total Products: 54
 - [EXTREM](https://www.eveshop.com.tr/collections/extrem)
-  Updated: 2026-11-15T12:21:47Z
+  Updated: 2026-12-04T12:34:47Z
   Total Products: 12
 - [FA](https://www.eveshop.com.tr/collections/fa)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-03T12:26:36Z
   Total Products: 61
 - [FAIRY](https://www.eveshop.com.tr/collections/fairy)
   Updated: 2026-10-19T08:08:55Z
   Total Products: 8
 - [FIRST CLASS](https://www.eveshop.com.tr/collections/first-class)
-  Updated: 2026-11-27T05:10:18Z
+  Updated: 2026-12-03T12:26:36Z
   Total Products: 3
 - [FLORMAR](https://www.eveshop.com.tr/collections/flormar)
-  Updated: 2026-11-30T08:04:47Z
-  Total Products: 895
+  Updated: 2026-12-07T08:05:28Z
+  Total Products: 904
 - [GARNIER](https://www.eveshop.com.tr/collections/garnier)
-  Updated: 2026-11-27T12:24:41Z
-  Total Products: 116
+  Updated: 2026-12-07T00:05:21Z
+  Total Products: 117
 - [GARNIER AMBRE SOLAIRE](https://www.eveshop.com.tr/collections/garnier-ambre-solaire)
   Updated: 2026-11-29T12:27:20Z
   Total Products: 58
 - [GEORGES MEZOTTİ](https://www.eveshop.com.tr/collections/georges-mezotti)
-  Updated: 2026-11-26T12:25:44Z
+  Updated: 2026-12-03T12:26:41Z
   Total Products: 12
 - [GESKE](https://www.eveshop.com.tr/collections/geske)
   Updated: 2026-10-19T08:09:04Z
   Total Products: 36
 - [GETWELL](https://www.eveshop.com.tr/collections/getwell)
-  Updated: 2026-11-28T12:27:36Z
+  Updated: 2026-12-07T00:05:22Z
   Total Products: 43
 - [GILLETTE](https://www.eveshop.com.tr/collections/gillette)
-  Updated: 2026-11-27T12:24:35Z
+  Updated: 2026-12-04T12:34:36Z
   Total Products: 111
 - [GLADE](https://www.eveshop.com.tr/collections/glade)
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 9
 - [GLISS](https://www.eveshop.com.tr/collections/gliss)
-  Updated: 2026-11-30T00:04:34Z
+  Updated: 2026-12-07T00:05:23Z
   Total Products: 158
 - [GLOBOX](https://www.eveshop.com.tr/collections/globox)
   Updated: 2026-10-19T08:08:58Z
   Total Products: 12
 - [GOLDEN ROSE](https://www.eveshop.com.tr/collections/golden-rose)
-  Updated: 2026-11-30T08:04:50Z
+  Updated: 2026-12-07T08:05:23Z
   Total Products: 857
 - [HAAY](https://www.eveshop.com.tr/collections/haay)
   Updated: 2026-10-19T16:09:00Z
   Total Products: 3
 - [HACI ŞAKİR](https://www.eveshop.com.tr/collections/haci-sakir)
-  Updated: 2026-11-15T12:21:40Z
+  Updated: 2026-12-03T12:26:34Z
   Total Products: 4
 - [HAWAIIAN TROPIC](https://www.eveshop.com.tr/collections/hawaiian-tropic)
   Updated: 2026-10-19T08:08:59Z
   Total Products: 10
 - [HEAD&SHOULDERS](https://www.eveshop.com.tr/collections/head-shoulders)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 85
 - [HER EVİN](https://www.eveshop.com.tr/collections/her-evin)
   Updated: 2026-10-19T08:09:00Z
   Total Products: 8
 - [HERBADERM](https://www.eveshop.com.tr/collections/herbaderm)
-  Updated: 2026-11-24T12:21:11Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 25
 - [HERBAL ESSENCES](https://www.eveshop.com.tr/collections/herbal-essences)
   Updated: 2026-10-19T08:09:00Z
   Total Products: 25
 - [HIMALAYA](https://www.eveshop.com.tr/collections/himalaya)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 61
 - [HOBBY](https://www.eveshop.com.tr/collections/hobby)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:26Z
   Total Products: 105
 - [INCIA](https://www.eveshop.com.tr/collections/incia)
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-04T12:34:40Z
   Total Products: 4
 - [JEUNESSE](https://www.eveshop.com.tr/collections/jeunesse)
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 24
 - [JOHN FRIEDA](https://www.eveshop.com.tr/collections/john-frieda)
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-07T00:05:27Z
   Total Products: 46
 - [JOHNSON'S](https://www.eveshop.com.tr/collections/johnsons)
   Updated: 2026-10-19T08:09:02Z
   Total Products: 9
 - [JOHNSONS BABY](https://www.eveshop.com.tr/collections/johnsons-baby)
-  Updated: 2026-11-24T12:21:18Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 60
 - [JOOP](https://www.eveshop.com.tr/collections/joop)
-  Updated: 2026-11-25T06:20:29Z
+  Updated: 2026-12-04T12:34:44Z
   Total Products: 1
 - [KALYON](https://www.eveshop.com.tr/collections/kalyon)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 38
 - [KARLINE](https://www.eveshop.com.tr/collections/karline)
   Updated: 2026-10-05T18:00:44Z
   Total Products: 3
 - [KELEBEK](https://www.eveshop.com.tr/collections/kelebek)
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 8
 - [KESECHI](https://www.eveshop.com.tr/collections/kesechi)
   Updated: 2026-11-11T12:16:56Z
@@ -940,67 +947,67 @@
   Updated: 2026-10-19T08:09:03Z
   Total Products: 9
 - [KOLESTON](https://www.eveshop.com.tr/collections/koleston)
-  Updated: 2026-11-27T12:24:42Z
+  Updated: 2026-12-07T00:05:42Z
   Total Products: 62
 - [KOLESTON INTENSE](https://www.eveshop.com.tr/collections/koleston-intense)
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 18
 - [KOLESTON NATURALS](https://www.eveshop.com.tr/collections/koleston-naturals)
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-05T12:23:57Z
   Total Products: 23
 - [KOLESTON TÜP](https://www.eveshop.com.tr/collections/koleston-tup)
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-07T00:05:29Z
   Total Products: 30
 - [KOTEX](https://www.eveshop.com.tr/collections/kotex)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:03Z
   Total Products: 72
 - [KRAUTERHOF](https://www.eveshop.com.tr/collections/krauterhof)
-  Updated: 2026-11-09T12:19:01Z
+  Updated: 2026-12-04T12:34:36Z
   Total Products: 11
 - [LA DİVA](https://www.eveshop.com.tr/collections/la-diva)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:08:24Z
   Total Products: 26
 - [LANCOME](https://www.eveshop.com.tr/collections/lancome)
   Updated: 2026-10-19T16:09:07Z
   Total Products: 2
 - [LAPİTAK](https://www.eveshop.com.tr/collections/lapitak)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:30Z
   Total Products: 8
 - [LE PETIT MARSEILLAIS](https://www.eveshop.com.tr/collections/le-petit-marseillais)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 58
 - [LETOILE](https://www.eveshop.com.tr/collections/letoile)
   Updated: 2026-10-19T16:09:07Z
   Total Products: 4
 - [LİNN YOUNG](https://www.eveshop.com.tr/collections/linn-young)
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-07T00:05:30Z
   Total Products: 34
 - [LIONESSE](https://www.eveshop.com.tr/collections/lionesse)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 136
 - [LİSTERİNE](https://www.eveshop.com.tr/collections/listerine)
-  Updated: 2026-11-18T12:18:44Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 21
 - [LOREAL PARIS](https://www.eveshop.com.tr/collections/loreal-paris)
-  Updated: 2026-11-30T08:04:58Z
+  Updated: 2026-12-07T08:05:31Z
   Total Products: 434
 - [LUSH LASH](https://www.eveshop.com.tr/collections/lush-lash)
   Updated: 2026-11-24T12:21:14Z
   Total Products: 16
 - [LUSS](https://www.eveshop.com.tr/collections/luss)
-  Updated: 2026-11-23T12:19:12Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 40
 - [MAGIC RETOUCH](https://www.eveshop.com.tr/collections/magic-retouch)
-  Updated: 2026-11-24T12:21:11Z
+  Updated: 2026-12-03T12:26:23Z
   Total Products: 14
 - [MAKE UP ACADEMY](https://www.eveshop.com.tr/collections/make-up-academy)
-  Updated: 2026-11-30T08:04:59Z
+  Updated: 2026-12-07T08:05:32Z
   Total Products: 352
 - [MARIE CLAIRE PARIS](https://www.eveshop.com.tr/collections/marie-claire-paris)
   Updated: 2026-10-19T08:09:10Z
   Total Products: 142
 - [MARUDERM](https://www.eveshop.com.tr/collections/maruderm)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 112
 - [MARUDERM SUN](https://www.eveshop.com.tr/collections/maruderm-sun)
   Updated: 2026-11-28T12:27:49Z
@@ -1009,34 +1016,34 @@
   Updated: 2026-10-19T08:09:11Z
   Total Products: 182
 - [MEN PERFECT](https://www.eveshop.com.tr/collections/men-perfect)
-  Updated: 2026-11-24T05:06:16Z
+  Updated: 2026-12-02T05:06:04Z
   Total Products: 4
 - [MENTOS](https://www.eveshop.com.tr/collections/mentos)
-  Updated: 2026-11-11T12:16:43Z
+  Updated: 2026-12-07T00:05:34Z
   Total Products: 15
 - [MİSS BEAUTY](https://www.eveshop.com.tr/collections/miss-beauty)
   Updated: 2026-10-19T08:09:11Z
   Total Products: 18
 - [MOLPED](https://www.eveshop.com.tr/collections/molped)
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 67
 - [MOOD](https://www.eveshop.com.tr/collections/mood)
   Updated: 2026-10-19T08:09:12Z
   Total Products: 14
 - [MORFOSE](https://www.eveshop.com.tr/collections/morfose)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:05:34Z
   Total Products: 89
 - [MOSCHINO](https://www.eveshop.com.tr/collections/moschino)
   Updated: 2026-10-05T18:00:46Z
   Total Products: 1
 - [MOV](https://www.eveshop.com.tr/collections/mov)
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 77
 - [MR MUSCLE](https://www.eveshop.com.tr/collections/mr-muscle)
   Updated: 2026-10-19T16:09:13Z
   Total Products: 4
 - [NASCITA](https://www.eveshop.com.tr/collections/nascita)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 408
 - [NATURWAY](https://www.eveshop.com.tr/collections/naturway)
   Updated: 2026-11-27T12:24:35Z
@@ -1045,85 +1052,85 @@
   Updated: 2026-10-05T18:00:46Z
   Total Products: 0
 - [NEUTROGENA](https://www.eveshop.com.tr/collections/neutrogena)
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-07T00:05:36Z
   Total Products: 143
 - [NIKE](https://www.eveshop.com.tr/collections/nike)
   Updated: 2026-10-19T08:09:14Z
   Total Products: 28
 - [NIVEA](https://www.eveshop.com.tr/collections/nivea)
-  Updated: 2026-11-30T08:05:03Z
+  Updated: 2026-12-07T08:05:37Z
   Total Products: 620
 - [NIVEA SUN](https://www.eveshop.com.tr/collections/nivea-sun)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-02T12:26:50Z
   Total Products: 34
 - [NOTE](https://www.eveshop.com.tr/collections/note)
-  Updated: 2026-11-30T08:05:04Z
+  Updated: 2026-12-07T08:05:38Z
   Total Products: 557
 - [OB](https://www.eveshop.com.tr/collections/ob)
   Updated: 2026-10-24T11:20:32Z
   Total Products: 9
 - [OGX](https://www.eveshop.com.tr/collections/ogx)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:05:38Z
   Total Products: 64
 - [OK](https://www.eveshop.com.tr/collections/ok)
-  Updated: 2026-11-27T08:05:48Z
+  Updated: 2026-12-03T12:26:01Z
   Total Products: 23
 - [OMERTA](https://www.eveshop.com.tr/collections/omerta)
-  Updated: 2026-11-27T12:24:29Z
+  Updated: 2026-12-07T00:05:39Z
   Total Products: 32
 - [OMO](https://www.eveshop.com.tr/collections/omo)
   Updated: 2026-10-19T16:09:17Z
   Total Products: 4
 - [ORAL-B](https://www.eveshop.com.tr/collections/oral-b)
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 108
 - [ORGANIX](https://www.eveshop.com.tr/collections/organix)
   Updated: 2026-11-21T12:20:38Z
   Total Products: 14
 - [ORIGINAL GOURMET](https://www.eveshop.com.tr/collections/original-gourmet)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-03T12:26:16Z
   Total Products: 13
 - [ORKID](https://www.eveshop.com.tr/collections/orkid)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:40Z
   Total Products: 113
 - [OVADA](https://www.eveshop.com.tr/collections/ovada)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-05T12:23:57Z
   Total Products: 9
 - [PALETTE DELUXE](https://www.eveshop.com.tr/collections/palette-deluxe)
-  Updated: 2026-11-23T12:19:08Z
+  Updated: 2026-12-07T00:05:40Z
   Total Products: 45
 - [PALETTE GÖZ ALICI RENKLER](https://www.eveshop.com.tr/collections/palette-goz-alici-renkler)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:40Z
   Total Products: 16
 - [PALETTE KALICI DOĞAL RENKLER](https://www.eveshop.com.tr/collections/palette-kalici-dogal-renkler)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-07T00:05:41Z
   Total Products: 27
 - [PALMOLIVE](https://www.eveshop.com.tr/collections/palmolive)
-  Updated: 2026-11-29T12:27:17Z
-  Total Products: 115
+  Updated: 2026-12-06T12:25:58Z
+  Total Products: 117
 - [PANTENE](https://www.eveshop.com.tr/collections/pantene)
-  Updated: 2026-11-30T00:04:52Z
+  Updated: 2026-12-07T00:05:41Z
   Total Products: 134
 - [PARODONTAX](https://www.eveshop.com.tr/collections/parodontax)
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-04T12:34:40Z
   Total Products: 25
 - [PASTA DEL CAPITANO](https://www.eveshop.com.tr/collections/pasta-del-capitano)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 26
 - [PASTEL](https://www.eveshop.com.tr/collections/pastel)
-  Updated: 2026-11-30T08:05:08Z
+  Updated: 2026-12-07T08:05:53Z
   Total Products: 528
 - [PEAU](https://www.eveshop.com.tr/collections/peau)
   Updated: 2026-10-19T08:09:20Z
   Total Products: 18
 - [PENTİ](https://www.eveshop.com.tr/collections/penti)
-  Updated: 2026-11-09T12:19:04Z
+  Updated: 2026-12-03T12:26:21Z
   Total Products: 29
 - [PERGE](https://www.eveshop.com.tr/collections/perge)
-  Updated: 2026-11-22T12:19:10Z
+  Updated: 2026-12-04T12:34:47Z
   Total Products: 51
 - [PERSONNA](https://www.eveshop.com.tr/collections/personna)
-  Updated: 2026-11-23T12:19:08Z
+  Updated: 2026-12-03T12:26:29Z
   Total Products: 3
 - [PERWOLL](https://www.eveshop.com.tr/collections/perwoll)
   Updated: 2026-10-19T08:09:21Z
@@ -1135,46 +1142,46 @@
   Updated: 2026-10-19T08:09:21Z
   Total Products: 28
 - [PRIVACY](https://www.eveshop.com.tr/collections/privacy)
-  Updated: 2026-11-27T05:10:18Z
+  Updated: 2026-12-03T12:26:39Z
   Total Products: 22
 - [PROMANİ](https://www.eveshop.com.tr/collections/promani)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:05:44Z
   Total Products: 91
 - [PURE WIPES](https://www.eveshop.com.tr/collections/pure-wipes)
-  Updated: 2026-11-23T12:19:16Z
+  Updated: 2026-12-02T12:26:54Z
   Total Products: 6
 - [REAL TECHNIQUES](https://www.eveshop.com.tr/collections/real-techniques)
   Updated: 2026-10-19T08:09:22Z
   Total Products: 77
 - [REAL TIME](https://www.eveshop.com.tr/collections/real-time)
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-03T05:06:15Z
   Total Products: 40
 - [REBUL](https://www.eveshop.com.tr/collections/rebul)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:05:45Z
   Total Products: 43
 - [REEBOK](https://www.eveshop.com.tr/collections/reebok)
   Updated: 2026-10-19T08:09:23Z
   Total Products: 22
 - [REMOVE](https://www.eveshop.com.tr/collections/remove)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-02T12:26:35Z
   Total Products: 43
 - [RESTOREX](https://www.eveshop.com.tr/collections/restorex)
   Updated: 2026-11-27T12:24:42Z
   Total Products: 14
 - [REVAROME](https://www.eveshop.com.tr/collections/revarome)
-  Updated: 2026-11-19T12:21:18Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 10
 - [REVOX](https://www.eveshop.com.tr/collections/revox)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-03T12:26:18Z
   Total Products: 15
 - [REVUELE](https://www.eveshop.com.tr/collections/revuele)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 116
 - [REXONA](https://www.eveshop.com.tr/collections/rexona)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:05:47Z
   Total Products: 120
 - [REXONA CLINICAL PROTECTION](https://www.eveshop.com.tr/collections/rexona-clinical-protection)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:47Z
   Total Products: 7
 - [RIMMEL](https://www.eveshop.com.tr/collections/rimmel)
   Updated: 2026-10-19T08:09:25Z
@@ -1183,100 +1190,100 @@
   Updated: 2026-10-19T08:09:26Z
   Total Products: 20
 - [ROCS](https://www.eveshop.com.tr/collections/rocs)
-  Updated: 2026-11-26T08:05:42Z
+  Updated: 2026-12-04T16:05:20Z
   Total Products: 32
 - [ROOT RETOUCHER](https://www.eveshop.com.tr/collections/root-retoucher)
-  Updated: 2026-11-25T12:22:55Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 6
 - [SAAHANA](https://www.eveshop.com.tr/collections/saahana)
   Updated: 2026-10-19T16:09:27Z
   Total Products: 2
 - [SCHWARZKOPF](https://www.eveshop.com.tr/collections/schwarzkopf)
-  Updated: 2026-11-24T12:21:14Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 18
 - [SEA COLOR](https://www.eveshop.com.tr/collections/sea-color)
-  Updated: 2026-11-22T12:19:10Z
+  Updated: 2026-12-07T08:05:49Z
   Total Products: 42
 - [SEBAMED](https://www.eveshop.com.tr/collections/sebamed)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 58
 - [SEBAMED SUN](https://www.eveshop.com.tr/collections/sebamed-sun)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 13
 - [SELİN](https://www.eveshop.com.tr/collections/selin)
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 34
 - [SELPAK](https://www.eveshop.com.tr/collections/selpak)
-  Updated: 2026-11-28T12:27:36Z
+  Updated: 2026-12-05T12:23:53Z
   Total Products: 10
 - [SENSODYNE](https://www.eveshop.com.tr/collections/sensodyne)
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 86
 - [SESU](https://www.eveshop.com.tr/collections/sesu)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:50Z
   Total Products: 72
 - [SHİFFA HOME](https://www.eveshop.com.tr/collections/shiffa-home)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-03T12:26:31Z
   Total Products: 34
 - [SHOW BY PASTEL](https://www.eveshop.com.tr/collections/show-by-pastel)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:05:50Z
   Total Products: 138
 - [SIGNAL](https://www.eveshop.com.tr/collections/signal)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:06:02Z
   Total Products: 76
 - [SİVENO](https://www.eveshop.com.tr/collections/siveno)
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 28
 - [SKINLITE](https://www.eveshop.com.tr/collections/skinlite)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 49
 - [SKINMASTER](https://www.eveshop.com.tr/collections/skinmaster)
   Updated: 2026-10-19T08:09:30Z
   Total Products: 15
 - [SLAZENGER](https://www.eveshop.com.tr/collections/slazenger)
-  Updated: 2026-11-27T12:24:35Z
+  Updated: 2026-12-03T12:26:18Z
   Total Products: 9
 - [SLEEPY](https://www.eveshop.com.tr/collections/sleepy)
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-07T00:05:52Z
   Total Products: 111
 - [SNOB](https://www.eveshop.com.tr/collections/snob)
-  Updated: 2026-11-24T05:06:57Z
+  Updated: 2026-12-02T12:26:39Z
   Total Products: 11
 - [SOLINGEN](https://www.eveshop.com.tr/collections/solingen)
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-04T12:34:40Z
   Total Products: 27
 - [SOLO](https://www.eveshop.com.tr/collections/solo)
-  Updated: 2026-11-17T12:18:11Z
+  Updated: 2026-12-03T12:26:29Z
   Total Products: 9
 - [SPACE](https://www.eveshop.com.tr/collections/space)
   Updated: 2026-10-19T16:09:32Z
   Total Products: 3
 - [STICK ON SPOTS](https://www.eveshop.com.tr/collections/stick-on-spots)
-  Updated: 2026-11-21T12:20:42Z
+  Updated: 2026-12-07T00:05:53Z
   Total Products: 4
 - [STOP EVER](https://www.eveshop.com.tr/collections/stop-ever)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:05:54Z
   Total Products: 25
 - [STREET LOOKS](https://www.eveshop.com.tr/collections/street-looks)
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-03T12:26:36Z
   Total Products: 23
 - [SUNFUI](https://www.eveshop.com.tr/collections/sunfui)
   Updated: 2026-10-19T08:09:32Z
   Total Products: 12
 - [SYOSS](https://www.eveshop.com.tr/collections/syoss)
-  Updated: 2026-10-28T11:18:41Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 45
 - [ŞIMARIK](https://www.eveshop.com.tr/collections/simarik)
-  Updated: 2026-11-26T12:25:44Z
+  Updated: 2026-12-07T00:05:54Z
   Total Products: 17
 - [TAFT](https://www.eveshop.com.tr/collections/taft)
-  Updated: 2026-11-26T08:05:48Z
+  Updated: 2026-12-04T16:05:26Z
   Total Products: 40
 - [TAMPAX](https://www.eveshop.com.tr/collections/tampax)
-  Updated: 2026-11-24T05:08:42Z
+  Updated: 2026-12-02T05:11:17Z
   Total Products: 7
 - [TEPE](https://www.eveshop.com.tr/collections/tepe)
-  Updated: 2026-11-26T08:05:48Z
+  Updated: 2026-12-03T12:26:13Z
   Total Products: 6
 - [TERESON](https://www.eveshop.com.tr/collections/tereson)
   Updated: 2026-11-24T05:07:34Z
@@ -1285,28 +1292,28 @@
   Updated: 2026-11-25T06:20:47Z
   Total Products: 6
 - [TRESAN](https://www.eveshop.com.tr/collections/tresan)
-  Updated: 2026-11-15T12:21:51Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 25
 - [TRIM](https://www.eveshop.com.tr/collections/trim)
-  Updated: 2026-11-24T12:21:11Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 23
 - [ULRIC de VARENS](https://www.eveshop.com.tr/collections/ulric-de-varens)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 63
 - [UNI](https://www.eveshop.com.tr/collections/uni)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 57
 - [VASELINE](https://www.eveshop.com.tr/collections/vaseline)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 35
 - [VEET](https://www.eveshop.com.tr/collections/veet)
-  Updated: 2026-11-27T12:24:26Z
+  Updated: 2026-12-03T12:26:16Z
   Total Products: 44
 - [VENUS/GILLETTE](https://www.eveshop.com.tr/collections/venus-gillette)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 35
 - [VEPA](https://www.eveshop.com.tr/collections/vepa)
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-03T12:26:23Z
   Total Products: 19
 - [VERSACE](https://www.eveshop.com.tr/collections/versace)
   Updated: 2026-11-27T05:56:00Z
@@ -1315,133 +1322,133 @@
   Updated: 2026-10-19T08:09:36Z
   Total Products: 9
 - [VİVET](https://www.eveshop.com.tr/collections/vivet)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-04T05:06:02Z
   Total Products: 26
 - [VIVIDENT](https://www.eveshop.com.tr/collections/vivident)
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-07T00:05:57Z
   Total Products: 15
 - [VULLY](https://www.eveshop.com.tr/collections/vully)
   Updated: 2026-10-19T08:09:37Z
   Total Products: 10
 - [W7](https://www.eveshop.com.tr/collections/w7)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 292
 - [WELLA](https://www.eveshop.com.tr/collections/wella)
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-03T12:26:39Z
   Total Products: 30
 - [WILKINSON](https://www.eveshop.com.tr/collections/wilkinson)
-  Updated: 2026-11-10T12:17:24Z
+  Updated: 2026-12-05T12:23:57Z
   Total Products: 10
 - [YOUR BEAUTY SOLUTION](https://www.eveshop.com.tr/collections/your-beauty-solution)
-  Updated: 2026-11-28T12:27:36Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 41
 - [YOUTH PASSPORT](https://www.eveshop.com.tr/collections/youth-passport)
   Updated: 2026-10-19T16:14:18Z
   Total Products: 3
 - [YUMOŞ](https://www.eveshop.com.tr/collections/yumos)
-  Updated: 2026-11-27T12:24:26Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 16
 - [YVES SAINT LAURENT](https://www.eveshop.com.tr/collections/yves-saint-laurent)
   Updated: 2026-10-05T18:00:32Z
   Total Products: 1
 - [ZIAJA](https://www.eveshop.com.tr/collections/ziaja)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T16:05:41Z
   Total Products: 26
 - [Göz Farı](https://www.eveshop.com.tr/collections/goz-fari): Eveshop`ta kaliteli ürünlerle göz makyajınızı tamamlayın! Hemen alışverişe başlayın ve güzelliğinizi ön plana çıkarın! ✨
-  Updated: 2026-11-30T08:05:26Z
-  Total Products: 777
+  Updated: 2026-12-07T08:06:02Z
+  Total Products: 779
 - [Kaş Kalemi & Kaş Farı](https://www.eveshop.com.tr/collections/kas-kalemi-kas-fari): Kaş kalemi ve kaş farı çeşitleriyle kaşlarınıza şekil verin. En iyi markalar, uygun fiyatlar ve suya dayanıklı formüller Eveshop’ta sizi bekliyor.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T05:12:17Z
   Total Products: 293
 - [Kaş Sabitleyici](https://www.eveshop.com.tr/collections/kas-sabitleyici): Kalıcı, suya dayanıklı ve doğal görünümlü kaş sabitleyici modelleriyle kusursuz bir ifade yaratın. En popüler markalar şimdi Eveshop’ta!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 40
 - [BB ve CC Kremler](https://www.eveshop.com.tr/collections/bb-ve-cc-kremler): BB krem ve CC krem farkları, kullanım önerileri ve en iyi marka seçeneklerini keşfedin. Cilt tipinize uygun BB ve CC kremi kolayca bulun.
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 18
 - [Kirpik Kıvırıcı](https://www.eveshop.com.tr/collections/kirpik-kivirici): Eveshop'ta Beauty Girl ve Promani kirpik kıvırıcılarla göz alıcı kirpiklere sahip olun! Kirpik kıvırıcı nasıl kullanılır, zararlı mı? Tüm sorularınızın yanıtı burada!
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 24
 - [Makyaj Düzenleyici](https://www.eveshop.com.tr/collections/makyaj-duzenleyici): : Fırçalar, rujlar ve tüm makyaj ürünleriniz için pratik depolama çözümü. Düzenli ve şık bir görünüm için ideal.
   Updated: 2026-10-19T08:09:41Z
   Total Products: 33
 - [Takma Tırnak & Aksesuarları](https://www.eveshop.com.tr/collections/takma-tirnak-aksesuarlari): Eve Shop’ta farklı renk, model ve boyutlarda takma tırnak çeşitleri seni bekliyor.Kolay uygulanır, uzun süre dayanır, tırnaklarına anında şıklık katar.
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 156
 - [Makas & Pensler](https://www.eveshop.com.tr/collections/makas-pensler): Eve Shop’ta el ve ayak bakımını kolaylaştıran makas ve pens çeşitleri seni bekliyor. Keskin, dayanıklı ve pratik kullanım için ideal manikür & pedikür ürünlerini hemen keşfet!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 58
 - [Yüz Temizleme & Jel Köpükleri](https://www.eveshop.com.tr/collections/yuz-temizleme-jel-kopukleri): Eve Shop yüz temizleme ürünleri ile cildini nazikçe arındır! Jel ve köpük formüller, makyaj kalıntılarını temizler ve ferah hissettirir.
-  Updated: 2026-11-29T16:05:26Z
+  Updated: 2026-12-07T00:06:03Z
   Total Products: 266
 - [Yüz Peeling Ürünleri](https://www.eveshop.com.tr/collections/yuz-peeling-urunleri): Ölü deri hücrelerinden arın, pürüzsüz ve canlı bir cilt için Eve Shop yüz peeling ürünlerini keşfet! Haftalık bakımını unutma.
-  Updated: 2026-11-30T00:05:12Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 44
 - [Yüz Temizleme Bantları](https://www.eveshop.com.tr/collections/yuz-temizleme-bantlari): Siyah nokta ve fazla yağı temizleyen yüz bantları Eve Shop’ta! Kolay kullanım ve etkili sonuçlarla cildini ferahlat.
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-07T08:06:04Z
   Total Products: 25
 - [Yüz Serumları (Cilt Serumu & Yağları)](https://www.eveshop.com.tr/collections/yuz-serumlari): Eve Shop yüz serumları ile cildini derinlemesine besle! Nemlendirici, aydınlatıcı ve onarıcı formüllerle sağlıklı bir cilt bakımı sağla.
-  Updated: 2026-11-30T00:05:13Z
+  Updated: 2026-12-07T00:06:03Z
   Total Products: 209
 - [Gece Kremleri](https://www.eveshop.com.tr/collections/gece-kremleri): Eve Shop gece kremleri ile cildini yatarken besle ve onar! Nemlendirici ve anti-aging formüllerle sabah taze ve canlı hisset.
-  Updated: 2026-11-28T12:27:36Z
+  Updated: 2026-12-07T00:06:04Z
   Total Products: 75
 - [Gündüz Kremleri](https://www.eveshop.com.tr/collections/gunduz-kremleri): Cildinizi gün boyu nemlendirin ve dış etkenlere karşı koruyun. Hafif dokusu ile hızlı emilen gündüz kremleri ile sağlıklı ve ışıltılı bir cilt!
-  Updated: 2026-11-30T08:05:30Z
+  Updated: 2026-12-07T08:06:05Z
   Total Products: 371
 - [Kaş ve Kirpik Bakımı](https://www.eveshop.com.tr/collections/kas-ve-kirpik-bakimi): Kaş ve kirpiklerinizi güçlendirin, dolgun ve sağlıklı bir görünüm kazanın. Serum ve maskara çeşitleri ile bakımlı kaş-kirpikler.
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 20
 - [Vücut Yağları](https://www.eveshop.com.tr/collections/vucut-yaglari): Cildinizi derinlemesine nemlendirin ve besleyin, yumuşak ve sağlıklı bir cilt görünümü elde edin.
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 90
 - [Yüz Güneş Kremleri](https://www.eveshop.com.tr/collections/yuz-gunes-kremleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 44
 - [El Maskeleri](https://www.eveshop.com.tr/collections/el-maskeleri): Elleriniz için yoğun nem ve bakım sağlayan maskelerle pürüzsüz ve yumuşak bir his yaşayın.
   Updated: 2026-11-06T12:19:34Z
   Total Products: 4
 - [Saç Maskesi](https://www.eveshop.com.tr/collections/sac-maskesi): Yıpranmış saçlarınızı onarın, nemlendirin ve parlak görünüm kazandırın.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:05Z
   Total Products: 174
 - [Beyaz Saç Kapatıcı Spreyler](https://www.eveshop.com.tr/collections/beyaz-sac-kapatici-spreyler): Beyaz saçları anında kapatın ve doğal, canlı bir saç rengi elde edin.
-  Updated: 2026-11-25T12:22:55Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 41
 - [Saç Spreyi](https://www.eveshop.com.tr/collections/sac-spreyi): Saçlarınızı uzun süre sabitleyin ve hacim kazandırarak dolgun bir görünüm sağlayın.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:06:07Z
   Total Products: 128
 - [Lif, Sünger & Keseler](https://www.eveshop.com.tr/collections/lif-sunger-keseler): Cildinizi nazikçe temizleyin ve canlandırın, duş keyfini maksimuma çıkarın.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 134
 - [Elektrikli Diş Fırçaları & Yedekleri](https://www.eveshop.com.tr/collections/elektrikli-dis-fircalari-yedekleri): Dişlerinizi etkili şekilde temizleyin, yedek başlıklarla uzun süreli kullanım sağlayın.
   Updated: 2026-10-19T08:09:46Z
   Total Products: 34
 - [Bebek & Çocuk Diş Bakımı](https://www.eveshop.com.tr/collections/bebek-cocuk-dis-bakimi): Miniklerin dişlerini sağlıklı tutun, güvenli ve etkili diş bakım ürünleri kullanın.
-  Updated: 2026-11-26T08:05:59Z
+  Updated: 2026-12-07T00:06:07Z
   Total Products: 46
 - [Cımbız](https://www.eveshop.com.tr/collections/cimbiz): Kaş ve tüy alımını hassas ve kolay bir şekilde yapın, profesyonel sonuçlar elde edin.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 65
 - [Et İtici](https://www.eveshop.com.tr/collections/et-itici): Manikür ve pedikür bakımınızı kolaylaştırın, tırnak etlerini güvenle itin.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 5
 - [Et Makası](https://www.eveshop.com.tr/collections/et-makasi): Tırnak etlerinizi güvenli ve hijyenik şekilde kesin, manikürünüzü tamamlayın.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 22
 - [Kalemtıraş](https://www.eveshop.com.tr/collections/kalemtiras): Göz ve dudak kalemlerinizi kolayca açın! Keskin ve kullanışlı kalem açıcılar ile makyajınız her zaman hazır. Eve ile pratik ve hijyenik kullanım.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:06:07Z
   Total Products: 14
 - [Bıyık Makası](https://www.eveshop.com.tr/collections/biyik-makasi): Bıyıklarınızı kolay ve hassas bir şekilde şekillendirin. Dayanıklı ve ergonomik bıyık makasları ile kusursuz ve düzenli bir görünüm elde edin.
-  Updated: 2026-11-21T12:20:38Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 3
 - [Kulak Çubuğu](https://www.eveshop.com.tr/collections/kulak-cubugu): Kulaklarınızı güvenle ve nazikçe temizleyin. Hijyenik ve pratik kulak çubukları ile günlük bakımınızı kolaylaştırın.
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-05T12:23:49Z
   Total Products: 4
 - [Kayganlaştırıcı & Jeller](https://www.eveshop.com.tr/collections/kayganlastirici-jeller): İhtiyacınıza uygun kayganlaştırıcı ve jeller ile konforlu ve güvenli bir deneyim yaşayın. Yumuşak dokusu ile rahat kullanım sağlayın.
-  Updated: 2026-11-26T12:25:43Z
+  Updated: 2026-12-02T05:10:44Z
   Total Products: 14
 - [Pişik Kremi](https://www.eveshop.com.tr/collections/pisik-kremi): Bebeğinizin cildini koruyun. En etkili pişik kremleri ve markalarını keşfetmek için hemen tıklayın!
-  Updated: 2026-11-10T12:17:30Z
+  Updated: 2026-12-04T05:09:54Z
   Total Products: 16
 - [Bebek Bezi](https://www.eveshop.com.tr/collections/bebek-bezi): Bebeğinizin konforu için yumuşak ve güvenli bebek bezleri. Sızdırmaz özelliğiyle gün boyu rahatlık sağlayan bebek bezlerini Eve Shop’tan hemen keşfedin!
   Updated: 2026-10-19T08:09:48Z
@@ -1450,7 +1457,7 @@
   Updated: 2026-10-19T08:09:48Z
   Total Products: 16
 - [Çamaşır Yumuşatıcı](https://www.eveshop.com.tr/collections/camasir-yumusatici): Giysilerinizi yumuşacık ve hoş kokulu hale getiren çamaşır yumuşatıcıları Eve Shop’tan hemen alın. Gün boyu ferahlık!
-  Updated: 2026-11-16T12:18:10Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 13
 - [Bulaşık Tableti](https://www.eveshop.com.tr/collections/bulasik-tableti): Bulaşıklarınızda mükemmel temizlik sağlayan bulaşık tabletlerini Eve Shop’ta keşfedin. Pratik ve etkili çözüm!
   Updated: 2026-10-19T16:09:50Z
@@ -1465,10 +1472,10 @@
   Updated: 2026-10-19T16:09:50Z
   Total Products: 2
 - [Gözlük Temizleme Mendili](https://www.eveshop.com.tr/collections/gozluk-temizleme-mendili): Gözlük ve ekranlarınızı çizmeden temizleyen mendilleri Eve Shop’tan alın. Her zaman net görüş!
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 4
 - [Islak Mendil & Havlu](https://www.eveshop.com.tr/collections/islak-mendil-havlu-eski): Elleriniz ve yüzünüz için hijyenik ıslak mendil ve havluları Eve Shop’ta keşfedin. Kolay ve pratik kullanım!
-  Updated: 2026-11-24T05:06:58Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 17
 - [Sinek Kovucu](https://www.eveshop.com.tr/collections/sinek-kovucu): Sineklerden korunmak için etkili ve güvenli sinek kovucuları Eve Shop’ta bulun. Rahat bir yaz keyfi!
   Updated: 2026-11-19T12:21:21Z
@@ -1477,10 +1484,10 @@
   Updated: 2026-10-05T18:00:34Z
   Total Products: 1
 - [Cilt Temizleme Ürünleri](https://www.eveshop.com.tr/collections/cilt-temizleme-urunleri): Cildinizi derinlemesine temizleyen ve ferahlatan ürünleri Eve Shop’tan hemen bulun. Sağlıklı ve canlı bir cilt!
-  Updated: 2026-11-30T08:05:36Z
+  Updated: 2026-12-07T08:06:12Z
   Total Products: 556
 - [Cilt Nemlendirici Ürünler](https://www.eveshop.com.tr/collections/cilt-nemlendirici-urunler): Cildinizi nemlendiren ve yumuşatan bakım ürünlerini Eve Shop’tan keşfedin. Gün boyu ferahlık ve bakım!
-  Updated: 2026-11-30T08:05:37Z
+  Updated: 2026-12-07T08:06:22Z
   Total Products: 1059
 - [ABC](https://www.eveshop.com.tr/collections/abc)
   Updated: 2026-10-19T08:09:52Z
@@ -1492,7 +1499,7 @@
   Updated: 2026-10-19T16:09:54Z
   Total Products: 3
 - [OTACI](https://www.eveshop.com.tr/collections/otaci)
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-07T00:06:12Z
   Total Products: 63
 - [NESTLE](https://www.eveshop.com.tr/collections/nestle)
   Updated: 2026-10-19T08:09:53Z
@@ -1510,70 +1517,70 @@
   Updated: 2026-10-05T18:00:35Z
   Total Products: 0
 - [PALETTE](https://www.eveshop.com.tr/collections/palette)
-  Updated: 2026-11-11T12:16:53Z
+  Updated: 2026-12-03T12:26:39Z
   Total Products: 31
 - [Manikür & Pedikür Malzemeleri](https://www.eveshop.com.tr/collections/manikur-pedikur-malzemeleri): Manikür seti ve pedikür seti çeşitleriyle bakımlı eller ve ayaklar için alışverişe başlayın. En iyi markalar ve uygun fiyatlarla!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:14Z
   Total Products: 202
 - [Göz Bakım](https://www.eveshop.com.tr/collections/goz-bakim): Eve Shop’un göz bakım ürünleriyle yorgunluk izlerini silin! Göz çevresi serumları, kremler ve maskelerle daha canlı ve genç bir görünüm elde edin.
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 20
 - [El & Ayak Bakımı](https://www.eveshop.com.tr/collections/el-ayak-bakimi): Elleriniz ve ayaklarınız için bakım ürünleri Eve Shop’ta! Kremler, maskeler ve bakım setleri ile sağlıklı ve yumuşak bir cilt deneyimi yaşayın.
-  Updated: 2026-11-30T08:05:40Z
+  Updated: 2026-12-07T08:06:16Z
   Total Products: 545
 - [Saç Şekillendiriciler](https://www.eveshop.com.tr/collections/sac-sekillendiriciler): Saçınıza dilediğiniz şekli verin! Eve Shop saç şekillendiriciler ile hacimli, parlak ve uzun süre kalıcı saç stilleri yaratın.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:06:17Z
   Total Products: 292
 - [Şampuanlar](https://www.eveshop.com.tr/collections/sampuanlar): Saç dökülmesi ve kepek şampuanları ile sağlıklı saçlara kavuşun. Kaliteli şampuan markaları. Alışverişe başlayın ve en uygun fiyatları keşfedin!
-  Updated: 2026-11-30T08:05:42Z
-  Total Products: 992
+  Updated: 2026-12-07T08:06:18Z
+  Total Products: 993
 - [Parfüm](https://www.eveshop.com.tr/collections/parfum): Eveshop’ta Ulric de Varens, Calvin Klein, Versace ve daha birçok ünlü markanın kadın ve erkek parfümleri sizi bekliyor. Kalıcı, orijinal ve cilt dostu parfümlerle tarzınızı tamamlayın. Hemen keşfedin!
-  Updated: 2026-11-30T08:05:42Z
-  Total Products: 842
+  Updated: 2026-12-07T08:06:19Z
+  Total Products: 845
 - [Deodorant](https://www.eveshop.com.tr/collections/deodorant): Erkek ve kadın deodorantları ile günlük yaşamda ferahlık sağlayın. Farklı formatlardaki deodorantları inceleyin ve alışverişe başlayın!
-  Updated: 2026-11-30T08:05:43Z
+  Updated: 2026-12-07T08:06:19Z
   Total Products: 504
 - [Banyo & Duş Ürünleri](https://www.eveshop.com.tr/collections/banyo-dus-urunleri): Eve Shop banyo ve duş ürünleriyle kendinizi şımartın! Duş jelleri, sabunlar ve köpüklerle ferah, temiz ve canlı bir cilt deneyimi yaşayın.
-  Updated: 2026-11-30T08:05:44Z
-  Total Products: 813
+  Updated: 2026-12-07T08:06:20Z
+  Total Products: 815
 - [Kişisel Bakım Yardımcıları](https://www.eveshop.com.tr/collections/kisisel-bakim-yardimcilari): Eve Shop kişisel bakım yardımcılarıyla günlük bakımınızı kolaylaştırın! Tıraş, tırnak ve cilt bakım araçlarıyla pratik ve hijyenik bir deneyim.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:18Z
   Total Products: 210
 - [İlk Yardım & Medikal Ürünler](https://www.eveshop.com.tr/collections/ilk-yardim-medikal-urunler): Eve Shop’un ilk yardım ve medikal ürünleri ile evde ve yolculukta hazır olun! Bandajlar, antiseptikler ve sağlık ürünleri tek tıkla ulaşılabilir.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:19Z
   Total Products: 58
 - [Deterjan](https://www.eveshop.com.tr/collections/deterjan): Eve Shop deterjan ürünleriyle temizlik artık kolay! Çamaşır ve bulaşık deterjanları ile hijyenik ve mis gibi bir ev deneyimi yaşayın.
-  Updated: 2026-11-16T12:18:10Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 45
 - [Islak Mendil & Havlular](https://www.eveshop.com.tr/collections/islak-mendil-havlular): Eve Shop islak mendil ve havlularla temizlik her yerde kolay! Cilt dostu, pratik ve hijyenik ürünlerle yanınızda taşıyın.
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 21
 - [Haşere İlaçları](https://www.eveshop.com.tr/collections/hasere-ilaclari): Eve Shop haşere ilaçlarıyla evinizi ve bahçenizi koruyun! Sivrisinek, böcek ve diğer haşerelere karşı etkili çözümler tek tıkla elinizde.
   Updated: 2026-11-19T12:21:21Z
   Total Products: 10
 - [Popüler Ürünler](https://www.eveshop.com.tr/collections/populer-urunler): Makyaj, cilt bakımı, saç bakımı ve parfümde en çok tercih edilen ürünleri keşfedin. Güvenilir markalar, özel fiyatlar ve hızlı kargo EveShop’ta.
-  Updated: 2026-11-30T00:05:28Z
+  Updated: 2026-12-07T08:06:22Z
   Total Products: 343
 - [Islak Havlu](https://www.eveshop.com.tr/collections/islak-havlu): Eve Shop’un ıslak havluları ile temizlik her zaman elinizin altında! Pratik, hijyenik ve taşınabilir ürünleri hemen keşfedin.
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 63
 - [Sadece Eve'de](https://www.eveshop.com.tr/collections/sadece-evede)
-  Updated: 2026-11-30T08:08:04Z
-  Total Products: 3068
+  Updated: 2026-12-07T08:09:11Z
+  Total Products: 3076
 - [Yeni Ürünler](https://www.eveshop.com.tr/collections/yeni-urunler)
-  Updated: 2026-11-29T16:18:16Z
-  Total Products: 121
+  Updated: 2026-12-07T01:56:48Z
+  Total Products: 136
 - [Çok Satan Ürünler](https://www.eveshop.com.tr/collections/cok-satan-urunler)
-  Updated: 2026-11-30T06:01:06Z
-  Total Products: 260
+  Updated: 2026-12-07T07:35:29Z
+  Total Products: 214
 - [Tüm Ürünler](https://www.eveshop.com.tr/collections/tum-urunler)
-  Updated: 2026-11-30T06:32:27Z
-  Total Products: 21350
+  Updated: 2026-12-07T05:12:34Z
+  Total Products: 21391
 - [Kasa Ürünleri](https://www.eveshop.com.tr/collections/kasa-urunleri)
   Updated: 2026-11-04T12:54:07Z
   Total Products: 0
 - [Okula Dönüş Favorileri](https://www.eveshop.com.tr/collections/okula-donus-favorileri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:06:38Z
   Total Products: 61
 - [Make Up Akademy - Technic Ürünler](https://www.eveshop.com.tr/collections/make-up-akademy-technic-urunler)
   Updated: 2026-10-05T18:00:36Z
@@ -1582,205 +1589,205 @@
   Updated: 2026-10-19T16:10:30Z
   Total Products: 4
 - [Flormar Maskara](https://www.eveshop.com.tr/collections/flormar-maskara)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:23Z
   Total Products: 32
 - [Flormar Pudra](https://www.eveshop.com.tr/collections/flormar-pudra)
-  Updated: 2026-11-12T12:20:45Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 16
 - [Flormar Dudak Kalemi](https://www.eveshop.com.tr/collections/flormar-dudak-kalemi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 50
 - [Flormar Göz Kalemi](https://www.eveshop.com.tr/collections/flormar-goz-kalemi)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:06:24Z
   Total Products: 66
 - [Flormar Ruj](https://www.eveshop.com.tr/collections/flormar-ruj)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 168
 - [Flormar Fondöten](https://www.eveshop.com.tr/collections/flormar-fondoten)
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-06T16:06:04Z
   Total Products: 49
 - [Golden Rose Pudra](https://www.eveshop.com.tr/collections/golden-rose-pudra)
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 11
 - [Golden Rose Makyaj Bazı](https://www.eveshop.com.tr/collections/golden-rose-makyaj-bazi)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 2
 - [Golden Rose Kapatıcı](https://www.eveshop.com.tr/collections/golden-rose-kapatici)
-  Updated: 2026-11-18T12:18:44Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 17
 - [Golden Rose Dudak Parlatıcı](https://www.eveshop.com.tr/collections/golden-rose-dudak-parlatici)
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 78
 - [Loreal Paris Makeup Maskaralar](https://www.eveshop.com.tr/collections/loreal-paris-makeup-maskaralar)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 36
 - [Loreal Paris Makeup Kapatıcılar](https://www.eveshop.com.tr/collections/loreal-paris-makeup-kapaticilar)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:06:25Z
   Total Products: 18
 - [Maybelline Pudra](https://www.eveshop.com.tr/collections/maybelline-pudra)
   Updated: 2026-10-22T11:20:08Z
   Total Products: 25
 - [Maybelline Lash Sensational Maskaralar](https://www.eveshop.com.tr/collections/maybelline-lash-sensational-maskaralar)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 10
 - [Maybelline Dudak Parlatıcı](https://www.eveshop.com.tr/collections/maybelline-dudak-parlatici)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 53
 - [Maybelline Superstay Vinyl Likit Rujlar](https://www.eveshop.com.tr/collections/maybelline-superstay-vinyl-likit-rujlar)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 13
 - [Makyaj 1](https://www.eveshop.com.tr/collections/makyaj-1)
-  Updated: 2026-11-30T08:05:57Z
+  Updated: 2026-12-07T08:09:18Z
   Total Products: 7031
 - [Makyaj 3](https://www.eveshop.com.tr/collections/makyaj-3)
-  Updated: 2026-11-30T08:05:58Z
+  Updated: 2026-12-07T08:10:39Z
   Total Products: 550
 - [Cilt Bakım 1](https://www.eveshop.com.tr/collections/cilt-bakim-1)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:33Z
   Total Products: 104
 - [Yüz Bakım Ürünlerinde İndirimler](https://www.eveshop.com.tr/collections/yuz-bakim-urunlerinde-indirimler)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 236
 - [Makyaj Kampanyası](https://www.eveshop.com.tr/collections/makyaj-kampanyasi)
-  Updated: 2026-11-30T08:06:00Z
+  Updated: 2026-12-07T08:07:45Z
   Total Products: 2520
 - [Yıldızlı Ürünler](https://www.eveshop.com.tr/collections/yildizli-urunler)
-  Updated: 2026-11-30T08:06:01Z
+  Updated: 2026-12-07T08:08:04Z
   Total Products: 1194
 - [Büyük İndirim](https://www.eveshop.com.tr/collections/buyuk-indirim)
-  Updated: 2026-11-30T08:06:01Z
+  Updated: 2026-12-07T08:06:52Z
   Total Products: 672
 - [Büyük Eve İndirimleri](https://www.eveshop.com.tr/collections/buyuk-eve-indirimleri)
-  Updated: 2026-11-30T08:06:02Z
+  Updated: 2026-12-07T08:08:00Z
   Total Products: 547
 - [Büyük Eve İndirimi](https://www.eveshop.com.tr/collections/buyuk-eve-indirimi)
-  Updated: 2026-11-30T08:06:02Z
+  Updated: 2026-12-07T08:06:39Z
   Total Products: 100
 - [Büyük Eve İndirimi 1](https://www.eveshop.com.tr/collections/buyuk-eve-i̇ndirimi-1)
-  Updated: 2026-11-30T08:06:03Z
+  Updated: 2026-12-07T08:06:41Z
   Total Products: 1237
 - [Yıldızlı Ürünlerde İndirim](https://www.eveshop.com.tr/collections/yildizli-urunlerde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 28
 - [Cilt Bakımın Yıldızlı Ürünleri](https://www.eveshop.com.tr/collections/cilt-bakimin-yildizli-urunleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 68
 - [Seçili Dudak Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/secili-dudak-urunlerinde-indirim)
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 46
 - [Golden Rose Markalı Ürünlerde İndirim](https://www.eveshop.com.tr/collections/golden-rose-markli-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:06:42Z
   Total Products: 106
 - [Roll-On İndirimi](https://www.eveshop.com.tr/collections/roll-on-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:06:42Z
   Total Products: 119
 - [Kişisel Bakımın Yıldızlı Ürünleri](https://www.eveshop.com.tr/collections/kisisel-bakimin-yildizli-urunleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:41Z
   Total Products: 88
 - [İndirimli Tüm Ürünler](https://www.eveshop.com.tr/collections/indirimli-tum-urunler)
-  Updated: 2026-11-30T08:06:06Z
+  Updated: 2026-12-07T08:08:04Z
   Total Products: 2095
 - [200 TL altı ürünler](https://www.eveshop.com.tr/collections/200-tl-alti-urunler)
-  Updated: 2026-11-30T08:06:11Z
+  Updated: 2026-12-07T08:07:25Z
   Total Products: 6852
 - [200TL ve Altı Makyaj Ürünleri](https://www.eveshop.com.tr/collections/200tl-ve-alti-makyaj-urunleri)
-  Updated: 2026-11-30T08:06:12Z
+  Updated: 2026-12-07T08:06:51Z
   Total Products: 1151
 - [Tüm Eve Özel Markaları Ürünlerde İndirim](https://www.eveshop.com.tr/collections/tum-eve-ozel-markali-urunlerde-indirim)
-  Updated: 2026-11-30T08:06:13Z
+  Updated: 2026-12-07T08:08:17Z
   Total Products: 808
 - [Göz Farı Ürünlerinde İndirimler](https://www.eveshop.com.tr/collections/goz-fari-urunlerinde-indirimler)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:06:50Z
   Total Products: 96
 - [Seçili Allık Ürünlerinde İndirimler](https://www.eveshop.com.tr/collections/allik-urunlerinde-indirimler)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:06:52Z
   Total Products: 135
 - [Kişisel Bakım Ürünlerinde Şok Fiyatlar](https://www.eveshop.com.tr/collections/kisisel-bakim-urunlerinde-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:06:50Z
   Total Products: 9
 - [Kişisel Bakım Ürünlerinde Büyük İndirim](https://www.eveshop.com.tr/collections/kisisel-bakim-urunlerinde-buyuk-i̇ndirim)
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 61
 - [Rexona-Dove-Axe Deodorant Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/rexona-dove-axe-deo-urunlerinde-indirim)
-  Updated: 2026-11-30T08:06:13Z
+  Updated: 2026-12-07T08:06:53Z
   Total Products: 135
 - [Sprey Deodorantlarda İndirim](https://www.eveshop.com.tr/collections/sprey-deodorantlarda-indirim)
-  Updated: 2026-11-30T08:06:14Z
+  Updated: 2026-12-07T08:06:53Z
   Total Products: 134
 - [Yıldızlı Ürünler İndirimi](https://www.eveshop.com.tr/collections/yildizli-urunler-i̇ndirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 153
 - [Kaçırılmayacak Fiyatlar](https://www.eveshop.com.tr/collections/kacirilmayacak-fiyatlar)
   Updated: 2026-10-05T18:01:05Z
   Total Products: 0
 - [Roll-on Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/roll-on-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:06:54Z
   Total Products: 107
 - [Şampuan ve Saç Kremlerinde İndirim](https://www.eveshop.com.tr/collections/sampuan-ve-sac-kremlerinde-indirim)
-  Updated: 2026-11-30T08:06:15Z
+  Updated: 2026-12-07T08:06:55Z
   Total Products: 1278
 - [Loreal ve Maybelline Maskalarında İndirim](https://www.eveshop.com.tr/collections/loreal-ve-maybelline-maskaralarinda-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:53Z
   Total Products: 56
 - [Miccelar İndirimi](https://www.eveshop.com.tr/collections/miccelar-indirimi)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:06:53Z
   Total Products: 30
 - [Eve'de Büyük Fırsat](https://www.eveshop.com.tr/collections/evede-buyuk-firsat)
-  Updated: 2026-11-30T08:06:30Z
+  Updated: 2026-12-07T08:07:33Z
   Total Products: 1773
 - [Büyük Eve Fırsatları](https://www.eveshop.com.tr/collections/buyuk-eve-firsatlari)
-  Updated: 2026-11-30T08:06:30Z
+  Updated: 2026-12-07T08:07:26Z
   Total Products: 1718
 - [Loreal ve Maybelline Dudak Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/loreal-ve-maybelline-dudak-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 189
 - [Tüm Parfüm ve Sticklerde İndirim](https://www.eveshop.com.tr/collections/tum-parfum-ve-sticklerde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:06:58Z
   Total Products: 204
 - [Maske Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/maske-urunlerinde-indirim)
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-04T12:34:44Z
   Total Products: 51
 - [Vücut Bakım Ürünlerinde İndirimler](https://www.eveshop.com.tr/collections/vucut-bakim-urunlerinde-indirimler)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:07:01Z
   Total Products: 234
 - [Yıldızlı Ürün İndirimleri](https://www.eveshop.com.tr/collections/yildizli-urun-indirimleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 150
 - [Yıldızlı Cilt Bakım Ürünleri](https://www.eveshop.com.tr/collections/yildizli-cilt-bakim-urunleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 84
 - [Pembe Cuma İndirimleri](https://www.eveshop.com.tr/collections/pembe-cuma-indirimleri)
-  Updated: 2026-11-30T08:07:22Z
+  Updated: 2026-12-07T08:07:56Z
   Total Products: 3601
 - [Nivea Sprey Deodorant Kampanyası](https://www.eveshop.com.tr/collections/nivea-sprey-deodorant-kampanyasi)
-  Updated: 2026-11-30T00:06:07Z
+  Updated: 2026-12-07T00:07:13Z
   Total Products: 50
 - [Palette-Schwarzkopf İndirimi](https://www.eveshop.com.tr/collections/palette-schwarzkopf-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:05Z
   Total Products: 102
 - [Sprey Deodorant Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/sprey-deodorant-urunlerinde-indirim)
-  Updated: 2026-11-30T08:06:25Z
+  Updated: 2026-12-07T08:07:18Z
   Total Products: 179
 - [Roll-On İndirimleri](https://www.eveshop.com.tr/collections/roll-on-indirimleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:07:06Z
   Total Products: 106
 - [Pembe Cuma Kampanyası](https://www.eveshop.com.tr/collections/pembe-cuma-kampanyasi)
-  Updated: 2026-11-30T08:06:35Z
+  Updated: 2026-12-07T08:08:26Z
   Total Products: 2078
 - [27-30 kasım kampanyası](https://www.eveshop.com.tr/collections/27-30-kasim-kampanyasi)
-  Updated: 2026-11-30T08:06:28Z
+  Updated: 2026-12-07T08:07:38Z
   Total Products: 1268
 - [28-30 kasım](https://www.eveshop.com.tr/collections/28-30-kasim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:07:10Z
   Total Products: 159
 - [Yılbaşı Makyajı](https://www.eveshop.com.tr/collections/yilbasi-makyaji)
-  Updated: 2026-11-30T08:06:59Z
+  Updated: 2026-12-07T08:07:12Z
   Total Products: 1803
 - [Seçili Pastel Ojelerde İndirim](https://www.eveshop.com.tr/collections/secili-pastel-ojelerde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 84
 - [Seçili Flormar Ojelerde İndirim](https://www.eveshop.com.tr/collections/secili-flormar-ojelerde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 120
 - [CLINOMYN](https://www.eveshop.com.tr/collections/clinomyn)
   Updated: 2026-11-27T12:24:38Z
@@ -1789,238 +1796,238 @@
   Updated: 2026-11-17T16:08:15Z
   Total Products: 2
 - [CLASY](https://www.eveshop.com.tr/collections/clasy)
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-03T12:26:10Z
   Total Products: 6
 - [PURE KOREAN](https://www.eveshop.com.tr/collections/pure-korean)
-  Updated: 2026-11-29T16:06:29Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 21
 - [OLD SPICE](https://www.eveshop.com.tr/collections/old-spice)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:10Z
   Total Products: 45
 - [THE FURTHER](https://www.eveshop.com.tr/collections/the-further)
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 6
 - [VICTORIA SECRET](https://www.eveshop.com.tr/collections/vi̇ctori̇a-secret)
   Updated: 2026-10-19T08:11:24Z
   Total Products: 7
 - [FOOT DOCTOR](https://www.eveshop.com.tr/collections/foot-doctor)
-  Updated: 2026-11-18T12:18:44Z
+  Updated: 2026-12-03T12:26:13Z
   Total Products: 20
 - [GÜLŞAH](https://www.eveshop.com.tr/collections/gulsah)
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 10
 - [EVELINE](https://www.eveshop.com.tr/collections/eveline)
   Updated: 2026-11-24T12:21:11Z
   Total Products: 10
 - [Yüz Bakım İndirimleri](https://www.eveshop.com.tr/collections/yuz-bakim-indirimleri)
-  Updated: 2026-11-30T08:06:33Z
+  Updated: 2026-12-07T08:07:15Z
   Total Products: 452
 - [Seçili Kategorilerde İndirim](https://www.eveshop.com.tr/collections/secili-kategorilerde-indirim)
-  Updated: 2026-11-30T08:06:42Z
+  Updated: 2026-12-07T08:07:16Z
   Total Products: 1656
 - [Rexona-Slazenger-Siveno Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/rexona-slazenger-siveno-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:07:16Z
   Total Products: 86
 - [Göz Makyajı Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/goz-makyaji-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:07:17Z
   Total Products: 209
 - [Maskara-Ruj-Dudak Parlatıcı Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/maskara-ruj-dudak-parlatici-urunlerinde-i̇ndirim)
-  Updated: 2026-11-30T08:09:50Z
+  Updated: 2026-12-07T08:07:30Z
   Total Products: 1071
 - [Palette Markalı Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/palette-markali-urunlerinde-i̇ndirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:26Z
   Total Products: 98
 - [Çok Satanlarda Şok Fiyatlar](https://www.eveshop.com.tr/collections/cok-satanlarda-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 83
 - [ürünler](https://www.eveshop.com.tr/collections/urunler)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 101
 - [Makyaj-Yüz Bakım-Şok Fiyatlar](https://www.eveshop.com.tr/collections/makyaj-yuz-bakim-sok-fiyatlar)
-  Updated: 2026-11-30T08:06:50Z
+  Updated: 2026-12-07T08:08:20Z
   Total Products: 2381
 - [Seçili Cilt Temizleyici Ürünlerinde İndirimler](https://www.eveshop.com.tr/collections/secili-cilt-temizleyici-urunlerinde-indirimler)
-  Updated: 2026-11-29T16:06:36Z
+  Updated: 2026-12-07T00:09:15Z
   Total Products: 50
 - [Vücut ve Dudak Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/vucut-ve-dudak-bakim-urunlerinde-indirim)
-  Updated: 2026-11-30T08:06:39Z
+  Updated: 2026-12-07T08:07:23Z
   Total Products: 565
 - [Cilt Bakım Ürünleri](https://www.eveshop.com.tr/collections/cilt-bakim-urunleri)
-  Updated: 2026-11-29T16:06:37Z
+  Updated: 2026-12-07T08:07:23Z
   Total Products: 323
 - [Vücut Bakım Ürünleri](https://www.eveshop.com.tr/collections/vucut-bakim-urunleri)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:07:34Z
   Total Products: 154
 - [Seçili Vücut Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/secili-vucut-bakim-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:07:23Z
   Total Products: 216
 - [Seçili Ağız Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/secili-agiz-bakim-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:09:42Z
   Total Products: 107
 - [Şampuan Ürünleri](https://www.eveshop.com.tr/collections/sampuan-urunleri)
-  Updated: 2026-11-30T00:06:22Z
+  Updated: 2026-12-07T08:07:24Z
   Total Products: 156
 - [Saçlar İçin Bakım](https://www.eveshop.com.tr/collections/saclar-icin-bakim)
-  Updated: 2026-11-30T00:06:23Z
+  Updated: 2026-12-07T00:07:20Z
   Total Products: 175
 - [Kotex Markalı Ürünlerde İndirim](https://www.eveshop.com.tr/collections/kotex-markali-urunlerde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:20Z
   Total Products: 67
 - [Yüz Bakım Kremlerinde İndirimler](https://www.eveshop.com.tr/collections/yuz-bakim-kremlerinde-indirimler)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:07:20Z
   Total Products: 99
 - [Technic Likit Allık & Aydınlatıcı](https://www.eveshop.com.tr/collections/technic-likit-allik-aydinlatici)
-  Updated: 2026-10-29T11:17:23Z
+  Updated: 2026-12-06T16:07:02Z
   Total Products: 3
 - [Yüz Bakım Ürünleri](https://www.eveshop.com.tr/collections/yuz-bakim-urunleri)
-  Updated: 2026-11-29T16:06:39Z
+  Updated: 2026-12-07T08:10:00Z
   Total Products: 322
 - [Nivea Markalı Deodorantlarda İndirim](https://www.eveshop.com.tr/collections/nivea-markali-deodorantlarda-indirim)
-  Updated: 2026-11-30T00:06:24Z
+  Updated: 2026-12-07T08:07:25Z
   Total Products: 102
 - [Seçili Maskelerde Şok Fiyatlar](https://www.eveshop.com.tr/collections/secili-maskelerde-sok-fiyatlar)
   Updated: 2026-11-24T12:21:18Z
   Total Products: 6
 - [Seçili Makyaj Ürünlerinde Şok Fiyatlar](https://www.eveshop.com.tr/collections/secili-makyaj-urunlerinde-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 8
 - [Vücut Bakım İndirimleri](https://www.eveshop.com.tr/collections/vucut-bakim-indirimler)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:08:03Z
   Total Products: 223
 - [Makyaj - Yüz Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/makyaj-yuz-bakim-urunlerinde-indirim)
-  Updated: 2026-11-30T08:06:44Z
+  Updated: 2026-12-07T08:07:28Z
   Total Products: 1692
 - [W7 - TECHNIC - MUA](https://www.eveshop.com.tr/collections/w7-technic-mua)
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 5
 - [Makyaj Ürünlerinde Şok Fiyatlar](https://www.eveshop.com.tr/collections/makyaj-urunlerinde-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:23Z
   Total Products: 50
 - [Yüz Temizleyici - Köpüklerde İndirim](https://www.eveshop.com.tr/collections/yuz-temizleyici-kopuklerde-indirim)
-  Updated: 2026-11-29T16:06:42Z
+  Updated: 2026-12-07T00:07:24Z
   Total Products: 166
 - [Şampuan İndirimleri](https://www.eveshop.com.tr/collections/sampuan-indirimleri)
-  Updated: 2026-11-30T00:06:26Z
+  Updated: 2026-12-07T08:07:28Z
   Total Products: 337
 - [Sevgililer Günü 💖](https://www.eveshop.com.tr/collections/sevgililer-gunu): Aşkınızı güzellikle taçlandırın! 14 Şubat'a özel makyaj, cilt bakım ürünleri ve en trend kozmetik hediyeleri Eveshop'ta sizi bekliyor.
-  Updated: 2026-11-30T08:06:45Z
+  Updated: 2026-12-07T08:07:28Z
   Total Products: 105
 - [27 Ocak Kupon (Hidden)](https://www.eveshop.com.tr/collections/27-ocak-kupon-hidden)
-  Updated: 2026-11-30T00:06:27Z
+  Updated: 2026-12-07T08:07:29Z
   Total Products: 96
 - [Mindsite Products (Gizli)](https://www.eveshop.com.tr/collections/mindsite-products-gizli)
-  Updated: 2026-11-30T08:07:39Z
+  Updated: 2026-12-07T08:07:55Z
   Total Products: 4364
 - [Parfüm ve Deodorant Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/parfum-deodorant-urunlerinde-indirim)
-  Updated: 2026-11-30T08:06:48Z
+  Updated: 2026-12-07T08:07:31Z
   Total Products: 497
 - [Maybelline Maskaralar](https://www.eveshop.com.tr/collections/maybelline-maskaralar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:28Z
   Total Products: 12
 - [MUA-TECHNIC-W7](https://www.eveshop.com.tr/collections/mua-technic-w7)
-  Updated: 2026-11-30T00:06:29Z
+  Updated: 2026-12-07T00:07:52Z
   Total Products: 266
 - [Maybelline İndirimi](https://www.eveshop.com.tr/collections/maybelline-indirimi)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:07:28Z
   Total Products: 106
 - [Loreal Paris Makeup İndirimi](https://www.eveshop.com.tr/collections/loreal-paris-makeup-indirimi)
-  Updated: 2026-11-29T16:06:46Z
+  Updated: 2026-12-07T08:07:32Z
   Total Products: 68
 - [Yüz Temizleme İndirimleri](https://www.eveshop.com.tr/collections/yuz-temizleme-indirimleri)
-  Updated: 2026-11-29T16:08:17Z
+  Updated: 2026-12-07T00:07:29Z
   Total Products: 130
 - [Flormar Dudak Ürünleri](https://www.eveshop.com.tr/collections/flormar-dudak-urunleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 61
 - [Palette İndirimleri](https://www.eveshop.com.tr/collections/palette-indirimleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:30Z
   Total Products: 89
 - [Göz ve Dudak Makyajı Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/goz-ve-dudak-makyaji-urunlerinde-indirim)
-  Updated: 2026-11-30T08:08:05Z
+  Updated: 2026-12-07T08:07:34Z
   Total Products: 617
 - [Technic - Mua - W7 İndirimleri](https://www.eveshop.com.tr/collections/technic-mua-w7-indirimleri)
-  Updated: 2026-11-30T00:06:31Z
+  Updated: 2026-12-07T00:07:31Z
   Total Products: 242
 - [Loreal - Maybelline Ürünlerinde Şok Fiyatlar](https://www.eveshop.com.tr/collections/loreal-maybelline-urunlerinde-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:07:45Z
   Total Products: 3
 - [Beauty Girl Dudak Kalemleri](https://www.eveshop.com.tr/collections/beauty-girl-dudak-kalemleri)
-  Updated: 2026-10-19T08:11:50Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 5
 - [Şok Fiyatlar](https://www.eveshop.com.tr/collections/sok-fiyatlar)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 62
 - [Gillette Markalı Ürünlerde Fiyatlar](https://www.eveshop.com.tr/collections/gillette-markali-urunlerde-fiyatlar)
-  Updated: 2026-11-27T12:24:35Z
+  Updated: 2026-12-04T12:34:36Z
   Total Products: 23
 - [Kadınlar Günü 🌸](https://www.eveshop.com.tr/collections/kadinlar-gunu)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 7
 - [Ojelerde 2.%70 İndirim](https://www.eveshop.com.tr/collections/ojelerde-2-70-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 304
 - [Tırnak Bakım Ürünlerinde Şok Fiyatlar](https://www.eveshop.com.tr/collections/tirnak-bakim-urunlerinde-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:07:35Z
   Total Products: 34
 - [Kadınlar Günü](https://www.eveshop.com.tr/collections/kadinlar-gunu-1)
   Updated: 2026-10-05T18:01:10Z
   Total Products: 0
 - [Seçili Loreal İndirimleri](https://www.eveshop.com.tr/collections/secili-loreal-indirimleri)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:07:32Z
   Total Products: 16
 - [Seçili Loreal Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/secili-loreal-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 22
 - [Seçili Şampuanlarda İndirim](https://www.eveshop.com.tr/collections/secili-sampuanlarda-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 12
 - [Seçili Saç Bakım İndirimleri](https://www.eveshop.com.tr/collections/secili-sac-bakim-indirimleri)
-  Updated: 2026-11-30T08:06:52Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 22
 - [Vücut Bakım İndirimleri](https://www.eveshop.com.tr/collections/vucut-bakim-indirimleri)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:07:47Z
   Total Products: 216
 - [Suya Dayanıklı (Waterproof) Maskara](https://www.eveshop.com.tr/collections/suya-dayanikli-waterproof-maskara): Suya dayanıklı maskara çeşitleriyle her koşulda etkileyici bakışlara sahip ol. Uzun süre kalıcı ve suya karşı dirençli maskaralar Eveshop'ta seni bekliyor!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 14
 - [Batiste](https://www.eveshop.com.tr/collections/batiste)
-  Updated: 2026-11-16T12:18:05Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 14
 - [Makyaj Temizleyicilerde İndirim](https://www.eveshop.com.tr/collections/makyaj-temizleyicilerde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:07:34Z
   Total Products: 35
 - [Tıraş Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/tiras-urunlerinde-indirim)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-05T12:23:57Z
   Total Products: 49
 - [Ekstra Siyah (Carbon Black) Maskara](https://www.eveshop.com.tr/collections/ekstra-siyah-carbon-black-maskara): Ekstra siyahlık sunan Carbon Black maskara koleksiyonunu keşfet ve bakışlarına derinlik kat. Eveshop'un özel ürünleri ile göz alıcı kirpiklere ulaş.
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-07T00:10:23Z
   Total Products: 9
 - [Siyah Maskara](https://www.eveshop.com.tr/collections/siyah-maskara): Göz alıcı kirpikler için en iyi siyah maskara çeşitlerini keşfet! Eveshop'ta uygun fiyatlarla kaliteyi yakala, tarzını tamamla.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:07:38Z
   Total Products: 81
 - [Uzunluk Veren Maskara](https://www.eveshop.com.tr/collections/uzunluk-veren-maskara): Eveshop'un uzunluk veren maskara koleksiyonuyla kirpiklerinde çarpıcı bir etki yarat. Etkileyici kirpikler için en iyi seçenekler burada!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 7
 - [Kirpik Uzatma Etkisi](https://www.eveshop.com.tr/collections/kirpik-uzatma-etkisi): Kirpik uzatma etkili maskaralarla dolgun ve uzun kirpiklere sahip ol! Eveshop’un özel maskara koleksiyonunu keşfet, bakışlarına derinlik kat.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 8
 - [Uzun Görünümlü Kirpikler](https://www.eveshop.com.tr/collections/uzun-gorunumlu-kirpikler-eski): Eveshop'ta uzun görünümlü kirpikler için ideal maskaraları keşfet! En iyi maskara seçenekleriyle bakışlarına derinlik kat, göz alıcı ol.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 10
 - [Kirpikleri Tek Tek Ayıran Maskara](https://www.eveshop.com.tr/collections/kirpikleri-tek-tek-ayiran-maskara): Kirpiklerini tek tek ayıran maskara çeşitlerini Eveshop farkıyla keşfet! Hacimli ve belirgin kirpikler için ihtiyacın olan her şey burada seni bekliyor.
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-07T00:07:35Z
   Total Products: 8
 - [Belirgin Kirpikler İçin](https://www.eveshop.com.tr/collections/belirgin-kirpikler-i̇cin-eski): Belirgin kirpikler için ideal maskaraları keşfet! Eveshop'un üstün kalitedeki maskara koleksiyonu ile göz alıcı kirpiklere sahip ol. Hemen incele!
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-07T08:07:39Z
   Total Products: 27
 - [Ayrık Görünen Kirpikler](https://www.eveshop.com.tr/collections/ayrik-gorunen-kirpikler-eski): Ayrık görünen kirpikler için en iyi maskara çeşitlerini keşfet, Eveshop'un geniş koleksiyonuyla çarpıcı bakışlara sahip ol!
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-07T08:07:39Z
   Total Products: 24
 - [Kıvırıcı Etkili (Curling)](https://www.eveshop.com.tr/collections/kivirici-etkili-curling): Eveshop'un kıvırıcı etkili maskaraları ile dolgun ve belirgin kirpiklere sahip ol. Mükemmel kıvrımlar için şimdi keşfet!
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 4
 - [Kıl Fırçalı Maskara](https://www.eveshop.com.tr/collections/kil-fircali-maskara): Eveshop'ta kıl fırçalı maskara çeşitlerini keşfet! Uzun ve hacimli kirpikler için ideal seçenekler seni bekliyor. Göz alıcı bakışlara sahip ol!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 6
 - [Siyah Göz Kalemi](https://www.eveshop.com.tr/collections/siyah-goz-kalemi): Eveshop'un siyah göz kalemi koleksiyonuyla etkileyici bakışlara kavuş! En iyi fiyatlarla kaliteli çeşitleri incele ve tarzını tamamla.
   Updated: 2026-11-28T12:27:46Z
@@ -2029,28 +2036,28 @@
   Updated: 2026-11-27T12:24:26Z
   Total Products: 3
 - [Suya Dayanıklı (Waterproof) Göz Kalemi](https://www.eveshop.com.tr/collections/suya-dayanikli-waterproof-goz-kalemi): Suya dayanıklı göz kalemi kategorisinde Eveshop'un geniş ürün yelpazesini keşfet. Göz makyajında kalıcılığı ve suya dayanıklılığı garantile!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 14
 - [Asansörlü Göz Kalemi](https://www.eveshop.com.tr/collections/asansorlu-goz-kalemi): Göz makyajında pratik ve şık bir çözüm mü arıyorsun? Eveshop'un asansörlü göz kalemi kategorisini keşfet! Uygun fiyatlarla kaliteli seçenekler burada seni bekliyor.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 6
 - [Akma Yapmayan Göz Kalemi](https://www.eveshop.com.tr/collections/akma-yapmayan-goz-kalemi-eski): Bulaşmayan ve uzun süre kalıcı akma yapmayan göz kalemi seçeneklerini keşfet. Eveshop ile göz makyajında profesyonel dokunuşlara ulaş.
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 9
 - [Kahverengi Göz Kalemi](https://www.eveshop.com.tr/collections/kahverengi-goz-kalemi): Kahverengi göz kalemi çeşitleri ile göz makyajını kusursuz tamamla. Eveshop'ta uygun fiyatlarla kaliteli seçenekler seni bekliyor. Şimdi keşfet!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 13
 - [Beyaz Göz Kalemi](https://www.eveshop.com.tr/collections/beyaz-goz-kalemi): Eveshop'ta birbirinden şık beyaz göz kalemi modellerini keşfet, gözlerine ışıltı kat. Uygun fiyatlar ve kaliteli ürünler burada seni bekliyor!
   Updated: 2026-10-19T16:12:12Z
   Total Products: 2
 - [Kajal Göz Kalemi](https://www.eveshop.com.tr/collections/kajal-goz-kalemi): Kajal Göz Kalemi kategorisinde en iyi seçenekleri keşfet. Göz makyajında mükemmel sonuçlar için Eveshop'un kaliteli ürünlerini hemen incele!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 40
 - [Jel Göz Kalemi](https://www.eveshop.com.tr/collections/jel-goz-kalemi): Eveshop'un Jel Göz Kalemi koleksiyonuyla bakışlarına derinlik kat. Uzun süre kalıcı, pürüzsüz uygulama ve çarpıcı renkler seni bekliyor. Keşfet!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 37
 - [Metalik Göz Kalemi](https://www.eveshop.com.tr/collections/metalik-goz-kalemi): Eveshop'un Metalik Göz Kalemi koleksiyonuyla bakışlarına ışıltı kat! Göz alıcı renk seçenekleriyle tarzını tamamla, kalıcı ve pürüzsüz bir uygulama deneyimle.
-  Updated: 2026-11-24T12:21:14Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 1
 - [Mavi Göz Kalemi](https://www.eveshop.com.tr/collections/mavi-goz-kalemi): Mavi göz kalemi çeşitleri ile göz makyajına canlılık kat! Eveshop'un zengin koleksiyonuyla stilini tamamla. Uygun fiyatlarla hemen keşfet!
   Updated: 2026-10-05T18:01:13Z
@@ -2065,7 +2072,7 @@
   Updated: 2026-10-05T18:01:13Z
   Total Products: 0
 - [Mat Göz Kalemi](https://www.eveshop.com.tr/collections/mat-goz-kalemi-eski): Eveshop Mat Göz Kalemi kategorisiyle çarpıcı göz makyajları yarat. Uzun süre kalıcı ve etkileyici sonuçlar için hemen keşfet!
-  Updated: 2026-11-09T12:18:55Z
+  Updated: 2026-12-05T12:23:49Z
   Total Products: 4
 - [Gri Göz Kalemi](https://www.eveshop.com.tr/collections/gri-goz-kalemi): Gri göz kalemi çeşitlerini keşfet ve tarzını öne çıkar. Eveshop'ta uygun fiyatlarla kaliteli ürünlere ulaş, göz makyajında fark yarat!
   Updated: 2026-10-05T18:01:13Z
@@ -2074,73 +2081,73 @@
   Updated: 2026-10-19T08:12:02Z
   Total Products: 5
 - [Göz İçine Sürülen Kalem](https://www.eveshop.com.tr/collections/goz-i̇cine-surulen-kalem-eski): Göz içine sürülen kalem çeşitlerini Eveshop'ta keşfet! Göz makyajında profesyonel dokunuşlar için ihtiyacın olan her şey burada. Şimdi incele ve tarzını tamamla!
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 24
 - [Buğulu Makyaj Kalemi](https://www.eveshop.com.tr/collections/bugulu-makyaj-kalemi): Buğulu makyaj kalemi koleksiyonunu Eveshop ile keşfet, göz makyajında profesyonel dokunuşlar yap. En iyi fiyatlarla göz alıcı görünümler seni bekliyor!
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 14
 - [Likit Allık](https://www.eveshop.com.tr/collections/likit-allik)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:07:43Z
   Total Products: 43
 - [Krem Allık](https://www.eveshop.com.tr/collections/krem-allik): Eveshop'ta yer alan geniş krem allık koleksiyonunu keşfet! Her cilt tonuna uygun, uzun süre kalıcı ve doğal görünümlü seçeneklerle makyajına renk kat!
-  Updated: 2026-11-27T12:24:42Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 14
 - [Toz Allık](https://www.eveshop.com.tr/collections/toz-allik): Eveshop'ta en kaliteli toz allık çeşitlerini keşfet! Doğal görünüm sağlayan renk seçenekleriyle cildine yeni bir ışıltı kat. Hemen incele!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 16
 - [Stick Allık](https://www.eveshop.com.tr/collections/stick-allik): Stick allık koleksiyonumuzla doğal ve ışıltılı bir görünüm elde et. Eveshop'un eşsiz ürünleriyle makyajında fark yarat, güzelliğini vurgula!
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 16
 - [Şeftali Tonu Allık](https://www.eveshop.com.tr/collections/seftali-tonu-allik): Şeftali tonlarında doğallık arayanlar için Eveshop'un allık koleksiyonunu keşfet! Cildine taze bir ışıltı kat, hemen göz at!
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 7
 - [Pembe Allık](https://www.eveshop.com.tr/collections/pembe-allik): Eveshop'un pembe allık koleksiyonu ile doğal güzelliğini vurgula. Cilt tonuna uygun pembe tonları keşfet, taze bir görünüm yakala!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 19
 - [Bronz Allık](https://www.eveshop.com.tr/collections/bronz-allik): Cildine doğal bir ışıltı katmak için Eveshop'un Bronz Allık koleksiyonunu keşfet. En iyi ürünlerle tarzını tamamla ve dikkatleri üzerine çek!
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 6
 - [Işıltılı Allık](https://www.eveshop.com.tr/collections/isiltili-allik): Işıltılı Allık koleksiyonumuzla cildine ışıltı kat! Eveshop'un benzersiz ürünleri ile güzelliğini ön plana çıkar ve ışılda. Alışverişe hemen başla!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T08:09:09Z
   Total Products: 12
 - [Mat Allık](https://www.eveshop.com.tr/collections/mat-allik): Eveshop'un mat allık koleksiyonu ile doğal ve kalıcı renklerin keyfini çıkar. Her makyaj stiline uygun seçeneklerle güzelliğini vurgula!
   Updated: 2026-11-09T12:18:55Z
   Total Products: 10
 - [Doğal Bitişli Allık](https://www.eveshop.com.tr/collections/dogal-bitisli-allik-eski): Doğal bitişli allık koleksiyonunu keşfet! Eveshop'un özel ürünleriyle cildine doğal bir ışıltı kat, güzelliğini ön plana çıkar.
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 27
 - [Soğuk Alt Tonlu Allık](https://www.eveshop.com.tr/collections/soguk-alt-tonlu-allik): Soğuk alt tonlu allık çeşitleriyle cildine doğal bir ışıltı kat. Eveshop'un kaliteli ürünleriyle tarzını yansıt, güzelliğini keşfet!
-  Updated: 2026-11-26T12:25:39Z
+  Updated: 2026-12-03T12:26:39Z
   Total Products: 11
 - [Kalıcı Allık](https://www.eveshop.com.tr/collections/kalici-allik): Eveshop'un kalıcı allık koleksiyonunu keşfet! Uzun süre kalıcı, doğal görünümlü allıklarla tarzını tamamla ve güzelliğini öne çıkar.
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 9
 - [Pigmentli Allık](https://www.eveshop.com.tr/collections/pigmentli-allik): Pigmentli allıklarla makyajında fark yarat! Eveshop'un yüksek kaliteli koleksiyonunu keşfet, tarzına renk kat. Şimdi incele ve favorini bul!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:07:56Z
   Total Products: 6
 - [Palet Allık](https://www.eveshop.com.tr/collections/palet-allik): Makyajında profesyonel dokunuşlar isteyenler için Palet Allık koleksiyonumuzu keşfet. Eveshop kalitesiyle cilde renk kat!
   Updated: 2026-11-09T12:18:55Z
   Total Products: 5
 - [Islak Görünümlü Allık](https://www.eveshop.com.tr/collections/islak-gorunumlu-allik): Islak görünümlü allık koleksiyonları Eveshop'ta seni bekliyor. Doğal bir ışıltı ve taze bir görünüm için hemen keşfet!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:07:42Z
   Total Products: 17
 - [Gül Kurusu Allık](https://www.eveshop.com.tr/collections/gul-kurusu-allik): Gül kurusu allıklarla doğal ve çarpıcı bir görünüm yakala! Eveshop'un geniş ürün yelpazesiyle tarzını vurgula, tenine ışıltı kat. Bu eşsiz renkleri keşfet!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 10
 - [Likit Eyeliner](https://www.eveshop.com.tr/collections/likit-eyeliner): Eveshop'ta likit eyeliner seçeneklerini keşfet! Uygun fiyatlarla kaliteli likit eyeliner çeşitleri seni bekliyor. Hemen alışverişe başla!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:43Z
   Total Products: 18
 - [Jel Eyeliner](https://www.eveshop.com.tr/collections/jel-eyeliner): Kalıcı ve etkileyici gözler için en iyi jel eyeliner çeşitlerini keşfet. Eveshop güvencesiyle göz makyajında fark yarat, tarzını konuştur!
   Updated: 2026-10-19T16:12:32Z
   Total Products: 2
 - [Keçe Uçlu Eyeliner](https://www.eveshop.com.tr/collections/kece-uclu-eyeliner): Göz alıcı bakışlar için Eveshop'un keçe uçlu eyeliner koleksiyonunu keşfet. Kalıcı, kolay uygulanan modeller ve cazip fiyatlar seni bekliyor!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-03T12:26:34Z
   Total Products: 4
 - [Dipliner](https://www.eveshop.com.tr/collections/dipliner): Göz makyajında mükemmelliği arayanlar için Eveshop'un Dipliner koleksiyonunu keşfet. Kalıcı ve etkileyici sonuçlar için hemen incele!
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-07T00:07:44Z
   Total Products: 8
 - [Suya Dayanıklı (Waterproof) Eyeliner](https://www.eveshop.com.tr/collections/suya-dayanikli-waterproof-eyeliner): Suya dayanıklı eyeliner koleksiyonumuzu keşfet! Göz makyajında kalıcılığı ve suya dirençli yapısıyla fark yarat. Eveshop kalitesiyle tarzını vurgula!
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-07T00:07:44Z
   Total Products: 6
 - [Mat Eyeliner](https://www.eveshop.com.tr/collections/mat-eyeliner): Kusursuz mat sonuçlar için Eveshop'un mat eyeliner koleksiyonunu keşfet. Yüksek kalitede ve uzun süre kalıcı mat eyeliner seçenekleri seni bekliyor!
   Updated: 2026-10-26T11:22:39Z
@@ -2149,7 +2156,7 @@
   Updated: 2026-11-28T12:27:49Z
   Total Products: 10
 - [Renkli Eyeliner](https://www.eveshop.com.tr/collections/renkli-eyeliner): Göz alıcı bakışlar için Eveshop'un renkli eyeliner koleksiyonunu keşfet! Kalıcı ve canlı renklerle makyajına fark kat, stilini yansıt.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 17
 - [Kahverengi Eyeliner](https://www.eveshop.com.tr/collections/kahverengi-eyeliner): Göz makyajında doğal ve şık bir dokunuş arayanlar için kahverengi eyeliner çeşitlerini ve cazip fiyatları Eveshop'ta keşfet.
   Updated: 2026-11-03T12:18:24Z
@@ -2161,28 +2168,28 @@
   Updated: 2026-10-19T16:12:20Z
   Total Products: 3
 - [Kalem Eyeliner](https://www.eveshop.com.tr/collections/kalem-eyeliner): Eveshop'un kalem eyeliner koleksiyonu ile göz makyajında fark yarat! Etkileyici ve kalıcı çizgilerle tarzını konuştur, güzelliğini ortaya çıkar.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:07:45Z
   Total Products: 14
 - [Akmayan Eyeliner](https://www.eveshop.com.tr/collections/akmayan-eyeliner-eski): Akmayan eyeliner koleksiyonuyla kalıcı ve etkileyici göz makyajını keşfet. Eveshop güvencesiyle akmayan eyeliner seçeneklerini hemen incele!
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-07T00:07:57Z
   Total Products: 7
 - [Kömür Siyahı Eyeliner](https://www.eveshop.com.tr/collections/komur-siyahi-eyeliner): Efsanevi kömür siyahı eyeliner seçenekleriyle gözlerinde büyüleyici bir etki yarat. Eveshop'un geniş koleksiyonunu keşfet ve tarzını yenile!
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-07T00:07:46Z
   Total Products: 11
 - [Tam Kapatıcı Fondöten](https://www.eveshop.com.tr/collections/tam-kapatici-fondoten): Mükemmel bir cilt görünümü için tam kapatıcı fondöten çeşitlerini keşfet! Eveshop'un geniş ürün yelpazesiyle pürüzsüz bir cilt seninle.
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-05T12:23:49Z
   Total Products: 13
 - [Mat Bitişli Fondöten](https://www.eveshop.com.tr/collections/mat-bitisli-fondoten): Mat bitişli fondötenlerle kusursuz bir görünüm elde et. Eveshop'ta cildine uygun çeşitleri keşfet, makyajında profesyonel dokunuşu hisset!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 11
 - [Işıltılı (Glow) Fondöten](https://www.eveshop.com.tr/collections/isiltili-glow-fondoten): Eveshop'ta cildine ışıltı katacak glow fondöten modellerini keşfet! En iyi fiyatlarla parlayan bir görünüm için doğru adres burası.
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 8
 - [Su Bazlı Fondöten](https://www.eveshop.com.tr/collections/su-bazli-fondoten): Su bazlı fondöten koleksiyonunu keşfet! Hafif dokusuyla cildini doğal gösterirken pürüzsüz bir görünüm sunar. Eveshop'ta seni bekliyor!
-  Updated: 2026-11-29T16:07:03Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 12
 - [Stick Fondöten](https://www.eveshop.com.tr/collections/stick-fondoten): Stick fondöten çeşitleriyle profesyonel makyajın keyfini çıkar. Eveshop'un uygun fiyatlı ve kaliteli ürünlerini keşfet, güzelliğine güzellik kat.
-  Updated: 2026-11-27T12:24:29Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 9
 - [Yağlı Ciltler İçin Fondöten](https://www.eveshop.com.tr/collections/yagli-ciltler-i̇cin-fondoten): Yağlı ciltler için en iyi fondöten seçeneklerini Eveshop'ta keşfet. Parlama kontrolü ve uzun süreli mat görünüm sağlayan ürünleri hemen incele!
   Updated: 2026-11-16T12:17:57Z
@@ -2191,13 +2198,13 @@
   Updated: 2026-10-19T16:12:22Z
   Total Products: 3
 - [Karma Ciltler İçin Fondöten](https://www.eveshop.com.tr/collections/karma-ciltler-i̇cin-fondoten): Karma ciltler için en iyi fondöten seçeneklerini Eveshop'ta keşfet! Cildine uygun fondöteni bul, pürüzsüz ve doğal bir görünüm elde et.
-  Updated: 2026-11-29T16:07:04Z
+  Updated: 2026-12-07T00:07:48Z
   Total Products: 17
 - [Günlük Fondöten](https://www.eveshop.com.tr/collections/gunluk-fondoten): Eveshop'un günlük fondöten çeşitleriyle doğal güzelliğini kalıcı kıl. Hafif formüllerle kusurları gizle, taze bir görünüm elde et. Keşfet!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 23
 - [Yüksek Faktörlü (SPF) Fondöten](https://www.eveshop.com.tr/collections/yuksek-faktorlu-spf-fondoten): Yüksek faktörlü SPF fondötenlerle cildini güneşin zararlarından korurken kusursuz bir görünüm elde et. Eveshop'un geniş ürün yelpazesini keşfet!
-  Updated: 2026-11-29T16:07:05Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 17
 - [Suya Dayanıklı Fondöten](https://www.eveshop.com.tr/collections/suya-dayanikli-fondoten): Suya dayanıklı fondöten koleksiyonunu keşfet! Eveshop'un kaliteli ürünleriyle gün boyu kalıcı ve kusursuz bir görünüm elde et. Şimdi incele!
   Updated: 2026-10-05T18:01:15Z
@@ -2206,13 +2213,13 @@
   Updated: 2026-11-22T12:19:10Z
   Total Products: 1
 - [Göz Altı Kapatıcısı](https://www.eveshop.com.tr/collections/goz-alti-kapaticisi): Göz altı kapatıcısı çeşitleri ve uygun fiyatlarla Eveshop'ta seni bekliyor! Kusursuz bir görünüm için en iyi kapatıcıları hemen keşfet.
-  Updated: 2026-11-29T16:07:05Z
+  Updated: 2026-12-07T00:07:49Z
   Total Products: 53
 - [Likit Kapatıcı](https://www.eveshop.com.tr/collections/likit-kapatici): Eveshop'un Likit Kapatıcı koleksiyonuyla cilt kusurlarını mükemmel kapat! En iyi ürünleri keşfet, eşsiz görünüme kavuş. Alışverişe başla!
-  Updated: 2026-11-29T16:07:05Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 13
 - [Stick Kapatıcı](https://www.eveshop.com.tr/collections/stick-kapatici): Stick kapatıcı ürünleri ile cildinde pürüzsüz bir görünüm yakala. Eveshop'ta en iyi fiyatlarla alışveriş yap, güzelliğini ortaya çıkar!
-  Updated: 2026-11-19T12:21:22Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 5
 - [Krem Kapatıcı](https://www.eveshop.com.tr/collections/krem-kapatici-1): Kusursuz bir cilt için krem kapatıcılarla tanış! Eveshop koleksiyonunda doğal görünüm sağlayan kapatıcılar seni bekliyor. Şimdi keşfet!
   Updated: 2026-10-05T18:01:15Z
@@ -2221,13 +2228,13 @@
   Updated: 2026-10-19T16:12:23Z
   Total Products: 2
 - [Mat Kapatıcı](https://www.eveshop.com.tr/collections/mat-kapatici): Cildinde pürüzsüz bir görünüm yakalamak isteyenler için mat kapatıcı koleksiyonumuzu keşfet. Kaliteli ürünler Eveshop'ta seni bekliyor!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 14
 - [Mat Kapatıcı](https://www.eveshop.com.tr/collections/mat-kapatici-1): Cildinde pürüzsüz bir görünüm yakalamak isteyenler için mat kapatıcı koleksiyonumuzu keşfet. Kaliteli ürünler Eveshop'ta seni bekliyor!
   Updated: 2026-10-05T18:01:15Z
   Total Products: 0
 - [Suya Dayanıklı Kapatıcı](https://www.eveshop.com.tr/collections/suya-dayanikli-kapatici): Suya dayanıklı kapatıcılarla her koşulda kusursuz görün! Eveshop'un geniş ürün yelpazesiyle suya dayanıklı kapatıcıları keşfet ve fark yarat.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:07:50Z
   Total Products: 13
 - [Sarı Alt Tonlu Kapatıcı](https://www.eveshop.com.tr/collections/sari-alt-tonlu-kapatici): Doğal ve kusursuz bir görünüm için sarı alt tonlu kapatıcıları keşfet. Eveshop'un kaliteli ürünleriyle cilt tonunu mükemmel bir şekilde dengele.
   Updated: 2026-10-05T18:01:15Z
@@ -2251,40 +2258,40 @@
   Updated: 2026-10-29T11:17:48Z
   Total Products: 2
 - [Kepek Karşıtı Şampuan](https://www.eveshop.com.tr/collections/kepek-karsiti-sampuan): Kepek karşıtı şampuan koleksiyonunu Eveshop'ta keşfet. En etkili ürünlerle kepek sorununa veda et ve sağlıklı saçlara merhaba de!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 18
 - [Dökülme Karşıtı Şampuan](https://www.eveshop.com.tr/collections/dokulme-karsiti-sampuan): Eveshop'un dökülme karşıtı şampuan koleksiyonu ile saçlarına güç kat! Saç dökülmesine etkili çözümler burada. Sağlıklı ve güçlü saçlar için hemen keşfet!
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 18
 - [Yağlı Saçlar İçin Şampuan](https://www.eveshop.com.tr/collections/yagli-saclar-i̇cin-sampuan): Yağlı saçlar için en iyi şampuanları keşfet! Eveshop'ta saçının ihtiyacına uygun, etkili ve doğal içerikli ürünleri hemen incele.
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 5
 - [Kuru ve Yıpranmış Saçlar İçin Şampuan](https://www.eveshop.com.tr/collections/kuru-ve-yipranmis-saclar-i̇cin-sampuan): Eveshop'ta kuru ve yıpranmış saçlar için en iyi şampuanları keşfet. Saçlarına ihtiyacı olan bakımı ver ve sağlıkla parlat!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:07:51Z
   Total Products: 19
 - [Mor Şampuan](https://www.eveshop.com.tr/collections/mor-sampuan): Mor şampuanların eşsiz dünyasını Eveshop'ta keşfet! Saçlarının ihtiyacı olan bakımı sağla, canlı ve parlak bir görünüm kazan. Şimdi incele!
   Updated: 2026-11-29T12:27:26Z
   Total Products: 4
 - [Keratinli Şampuan](https://www.eveshop.com.tr/collections/keratinli-sampuan): Keratinli Şampuan çeşitleri ve uygun fiyatlarla saçlarına ihtiyacı olan bakımı sağla. Eveshop'ta keratinle güçlenen saçlar seni bekliyor!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 17
 - [Hacim Veren Şampuan](https://www.eveshop.com.tr/collections/hacim-veren-sampuan): Daha dolgun ve hacimli saçlara kavuşmak için hacim veren şampuanları keşfet. Eveshop'un geniş ürün yelpazesiyle saçlarına canlılık kat!
-  Updated: 2026-11-27T12:24:38Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 7
 - [Uzama Etkili (At Kuyruğu) Şampuan](https://www.eveshop.com.tr/collections/uzama-etkili-at-kuyrugu-sampuan): Saç uzamasını hızlandıran etkili At Kuyruğu Şampuan çeşitleri Eveshop'ta seni bekliyor. Sağlıklı ve uzun saçlara kavuşmak için keşfet!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-03T12:26:18Z
   Total Products: 3
 - [Biotin Şampuan](https://www.eveshop.com.tr/collections/biotin-sampuan): Saçlarına canlılık ve güç kazandırmak isteyenler için Eveshop'un Biotin Şampuan koleksiyonunu incele. Sağlıklı ve dolgun saçlara sahip ol!
-  Updated: 2026-11-29T16:07:09Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 11
 - [Argan Yağlı Şampuan](https://www.eveshop.com.tr/collections/argan-yagli-sampuan): Argan yağıyla zenginleştirilmiş şampuan çeşitlerini keşfet! Eveshop'un etkili ve doğal formülleriyle saçlarına hak ettiği bakımı sağla. Şimdi incele!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:07:52Z
   Total Products: 6
 - [Kıvırcık Saçlar İçin Şampuan](https://www.eveshop.com.tr/collections/kivircik-saclar-i̇cin-sampuan): Kıvırcık saçlarına en iyi bakımı sağla! Eveshop’un geniş şampuan koleksiyonunu keşfet ve her yıkamada saçlarını canlandır. %100 memnuniyet garantisiyle hemen incele!
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-03T12:26:21Z
   Total Products: 3
 - [Mentollü Şampuan](https://www.eveshop.com.tr/collections/mentollu-sampuan): Ferahlık ve tazelik arayanlar için Eveshop'un mentollü şampuan koleksiyonunu keşfet. Saçlarına serinletici bir deneyim yaşat!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-05T12:23:53Z
   Total Products: 8
 - [Bebek Şampuanı](https://www.eveshop.com.tr/collections/bebek-sampuani-1): Eveshop'ta bebekler için özel olarak geliştirilmiş, hassas bakım sağlayan bebek şampuanlarını keşfet. En iyi ürünlerle güvenli temizlik!
   Updated: 2026-10-05T18:01:16Z
@@ -2293,43 +2300,43 @@
   Updated: 2026-10-05T18:01:16Z
   Total Products: 0
 - [Likit Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/likit-aydinlatici-highlighter)
-  Updated: 2026-11-27T12:24:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 10
 - [Toz Aydınlatıcı  (Highlighter)](https://www.eveshop.com.tr/collections/toz-aydinlatici-highlighter): Parlak ve doğal bir görünüm için Eveshop'un toz aydınlatıcı highlighter koleksiyonunu keşfet. Işıltını artır, güzelliğini ön plana çıkar!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 17
 - [Stick Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/stick-aydinlatici-highlighter): Stick aydınlatıcı highlighter çeşitleri ile cildine doğal bir ışıltı kat. Eveshop kalitesiyle en iyi ürünleri keşfet ve tarzını tamamla!
-  Updated: 2026-11-17T12:18:04Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 5
 - [Krem Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/krem-aydinlatici-highlighter): Krem Aydınlatıcı Highlighter ürünlerimizle cildine ışıltı kat. Işıldayan bir görünüm için Eveshop’un geniş koleksiyonunu keşfet!
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 6
 - [Palet Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/palet-aydinlatici-highlighter): Palet Aydınlatıcı Highlighter çeşitlerini Eveshop'ta keşfet! Yüzüne ışıltı katacak etkileyici ürünleri hemen incele ve tarzını parlat.
   Updated: 2026-11-17T12:17:57Z
   Total Products: 5
 - [Simli Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/simli-aydinlatici-highlighter): Simli Aydınlatıcı Highlighter koleksiyonunu keşfet ve makyajına ışıltı kat. Eveshop'un özel ürünleriyle parlamaya hazır ol. Harika bir görünüm seni bekliyor!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 5
 - [Doğal Işıltı Veren Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/dogal-isilti-veren-aydinlatici-highlighter-eski): Eveshop'un Doğal Işıltı Veren Aydınlatıcı Highlighter koleksiyonuyla cildine doğal bir parlaklık kazandır. Işıltını keşfet ve tarzını yenile!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T00:07:54Z
   Total Products: 17
 - [Altın Tonlu (Gold) Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/altin-tonlu-gold-aydinlatici-highlighter): Altın tonlu aydınlatıcı highlighter koleksiyonuyla cildine ışıltı kat! Eveshop'un özel ürünleriyle makyajında altın dokunuşları keşfet.
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 8
 - [Pembe Tonlu (Rose) Aydınlatıcı (Highlighter)](https://www.eveshop.com.tr/collections/pembe-tonlu-rose-aydinlatici-highlighter): Pembe tonlu aydınlatıcı highlighter koleksiyonumuzu keşfet; cilt tonunuza zarif bir ışıltı katın. Eveshop kalitesiyle öne çık! Hemen incele.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 8
 - [Mat Ruj](https://www.eveshop.com.tr/collections/mat-ruj): Mat ruj koleksiyonunu keşfet ve dudaklarına mat şıklığı getir. En iyi seçimlerle tarzını yansıt; Eveshop'un özel ürünlerini hemen incele!
-  Updated: 2026-11-30T00:06:54Z
+  Updated: 2026-12-07T00:07:55Z
   Total Products: 55
 - [Likit Mat Ruj](https://www.eveshop.com.tr/collections/likit-mat-ruj): Eveshop'un Likit Mat Ruj koleksiyonunu keşfet! Uzun süre kalıcı, yoğun renkler ve şıklığın yeni adı olan seçeneklerle tarzını tamamla.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 22
 - [Parlak Ruj (Glossy)](https://www.eveshop.com.tr/collections/parlak-ruj-glossy-eski): Parlak Ruj (Glossy) koleksiyonunu keşfet! Işıltılı ve çekici seçeneklerle tarzını tamamla. Eveshop güvencesiyle hemen incele!
-  Updated: 2026-11-29T16:07:12Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 86
 - [Nemlendirici Ruj](https://www.eveshop.com.tr/collections/nemlendirici-ruj): Eveshop'un nemlendirici ruj koleksiyonunu keşfet; dudaklarına hem renk hem de nem kazandır. Farkı hisset, tarzını tamamla!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:08:00Z
   Total Products: 28
 - [Kırmızı Ruj](https://www.eveshop.com.tr/collections/kirmizi-ruj): Eveshop'un Kırmızı Ruj Koleksiyonu ile tarzını yansıt. Çarpıcı ve kalıcı renk seçeneklerini keşfet, güzelliğini vurgula. Şimdi en iyisini seç!
   Updated: 2026-11-28T12:27:43Z
@@ -2338,37 +2345,37 @@
   Updated: 2026-10-05T18:01:17Z
   Total Products: 0
 - [Bordo Ruj](https://www.eveshop.com.tr/collections/bordo-ruj): Bordo ruj koleksiyonumuzla çarpıcı güzelliğini keşfet! Eveshop'un eşsiz ürünleriyle dudaklarında etkileyici bir görünüm yarat. Hemen incele!
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 8
 - [Pembe Ruj](https://www.eveshop.com.tr/collections/pembe-ruj): Eveshop'un pembe ruj koleksiyonuyla şıklığını renklendir! En popüler tonlarla tarzına zarif bir dokunuş kat ve güzelliğini öne çıkar. Keşfet!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 37
 - [Şeftali Tonlu Ruj](https://www.eveshop.com.tr/collections/seftali-tonlu-ruj): Şeftali tonlu rujların büyüleyici dünyasını keşfet! Eveshop ile en sevilen renkleri ve uygun fiyatları yakala, tarzını tamamla.
-  Updated: 2026-11-29T00:06:55Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 10
 - [Kalem Ruj](https://www.eveshop.com.tr/collections/kalem-ruj): Kalem rujlarla tarzını ortaya koy! Eveshop'ta geniş renk seçenekleri seni bekliyor. Şimdi keşfet ve makyajına yeni bir soluk kat!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 10
 - [Krem Ruj](https://www.eveshop.com.tr/collections/krem-ruj): Eveshop'un krem ruj koleksiyonu ile dudaklarına canlılık kat. En iyi seçimlerle tarzını yenile ve göz alıcı bir görünüm yakala. Keşfet!
   Updated: 2026-10-05T18:01:17Z
   Total Products: 0
 - [Dudak Tint (Lip Tint)](https://www.eveshop.com.tr/collections/dudak-tint-lip-tint): Eveshop'un Dudak Tint (Lip Tint) koleksiyonu ile dudaklarına doğal ve kalıcı renkler kat. Özel formüllerle dudaklarını şımart. Hemen keşfet!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T16:07:29Z
   Total Products: 32
 - [50 Faktör (SPF 50+) Güneş Kremi](https://www.eveshop.com.tr/collections/50-faktor-spf-50-gunes-kremi): Eveshop'un 50 Faktör (SPF 50+) Güneş Kremleri ile cildini güneşin zararlı etkilerinden koru. Yüksek koruma sunan ürünleri keşfet!
   Updated: 2026-11-29T12:27:20Z
   Total Products: 15
 - [Vücut Güneş Kremi](https://www.eveshop.com.tr/collections/vucut-gunes-kremi): Eveshop'un Vücut Güneş Kremleri koleksiyonuyla cildini zararlı UV ışınlarından koru. İhtiyacına uygun ürünleri hemen keşfet!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 91
 - [Leke Karşıtı Güneş Kremi](https://www.eveshop.com.tr/collections/leke-karsiti-gunes-kremi): Eveshop'un leke karşıtı güneş kremleriyle cildini korurken lekeleri azalt. Güneşin zararlı etkilerine karşı etkili koruma için hemen keşfet!
   Updated: 2026-11-24T12:21:18Z
   Total Products: 10
 - [Yağlı Ciltler İçin Güneş Kremi](https://www.eveshop.com.tr/collections/yagli-ciltler-i̇cin-gunes-kremi): Eveshop'un özel kategorisiyle yağlı ciltler için mükemmel güneş kremini keşfet. Parlamayı önler, mat bir görünüm sağlar ve cildini korur. Şimdi incele!
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-03T12:26:26Z
   Total Products: 5
 - [Su Bazlı Güneş Kremi](https://www.eveshop.com.tr/collections/su-bazli-gunes-kremi): Eveshop'un su bazlı güneş kremi koleksiyonunu keşfet; cildini ağırlaştırmadan koruma sağla. Hafif dokusu ile yazın keyfini çıkar!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 6
 - [Hassas Ciltler İçin Güneş Kremi](https://www.eveshop.com.tr/collections/hassas-ciltler-i̇cin-gunes-kremi): Eveshop'ta hassas ciltler için özel formüle edilmiş güneş kremlerini keşfet. Cildini güneşin zararlı etkilerinden korurken rahatlat. Şimdi incele!
   Updated: 2026-11-24T12:21:18Z
@@ -2377,124 +2384,124 @@
   Updated: 2026-10-05T18:01:17Z
   Total Products: 0
 - [Sprey Güneş Kremi](https://www.eveshop.com.tr/collections/sprey-gunes-kremi): Eveshop'un Sprey Güneş Kremleri koleksiyonunu keşfet! Pratik ve etkili koruma sağlayan ürünlerimizle güneşin tadını güvenle çıkar. Hemen incele!
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-02T12:26:50Z
   Total Products: 25
 - [Mineral Filtreli Güneş Kremi](https://www.eveshop.com.tr/collections/mineral-filtreli-gunes-kremi): Mineral filtreli güneş kremi kategorisinde, cildini zararlı UV ışınlarından koruyan etkili ürünleri uygun fiyatlarla keşfet. Güvenli alışveriş Eveshop'ta!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 7
 - [Vegan Yüz Maskesi](https://www.eveshop.com.tr/collections/vegan-yuz-maskesi): Eveshop'un Vegan Yüz Maskesi koleksiyonuyla cildine nazik ve doğaya dost bir bakım yap. Bitkisel içeriklerle zenginleştirilmiş maskeleri şimdi keşfet!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 11
 - [Bebek ve Çocuklar İçin Güneş Kremi](https://www.eveshop.com.tr/collections/bebek-ve-cocuklar-i̇cin-gunes-kremi): Eveshop ile bebek ve çocuklar için güvenli güneş kremlerini keşfet! Hassas ciltler için özel formüllerle en iyi korumayı sağla.
-  Updated: 2026-10-20T11:20:16Z
+  Updated: 2026-12-03T12:26:16Z
   Total Products: 18
 - [Bronzlaştırıcı Etkili Güneş Kremi](https://www.eveshop.com.tr/collections/bronzlastirici-etkili-gunes-kremi): Eveshop'un bronzlaştırıcı etkili güneş kremleriyle yazın bronz ve sağlıklı bir cilt elde et. Cildini güneşin zararlı etkilerinden korurken, doğal bir ışıltı kazan!
   Updated: 2026-10-19T08:12:44Z
   Total Products: 13
 - [Yaşlanma Karşıtı Güneş Kremi](https://www.eveshop.com.tr/collections/yaslanma-karsiti-gunes-kremi): Eveshop'un yaşlanma karşıtı güneş kremleriyle cildini koru ve genç kal! Güneşin zararlı etkilerine karşı etkili koruma için hemen keşfet.
-  Updated: 2026-11-21T12:20:43Z
+  Updated: 2026-12-03T12:26:10Z
   Total Products: 2
 - [Suya Dayanıklı Güneş Kremi](https://www.eveshop.com.tr/collections/suya-dayanikli-gunes-kremi): Suya dayanıklı güneş kremi koleksiyonunu keşfet; Eveshop'un etkili güneş koruma ürünleriyle yazın tadını çıkar. Güneşin zararlı etkilerine karşı güvende kal!
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-02T12:26:50Z
   Total Products: 27
 - [Ton Eşitleyici Güneş Kremi](https://www.eveshop.com.tr/collections/ton-esitleyici-gunes-kremi): Eveshop'un Ton Eşitleyici Güneş Kremleri ile cildini hem güneşten koru hem de ton eşitsizliklerini dengele. Sağlıklı ve pürüzsüz bir cilt için keşfet!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 5
 - [Losyon Güneş Kremi](https://www.eveshop.com.tr/collections/losyon-gunes-kremi): Eveshop'un Losyon Güneş Kremi koleksiyonunu keşfet! Cildini koruyan, nemlendiren etkili güneş kremleriyle yaz boyunca güvende kal. Hemen incele!
-  Updated: 2026-10-19T08:12:48Z
+  Updated: 2026-12-02T12:26:50Z
   Total Products: 13
 - [Krem Yüz Maskesi](https://www.eveshop.com.tr/collections/krem-yuz-maskesi): Eveshop'un krem yüz maskesi koleksiyonuyla cildine hak ettiği bakımı sağla. Etkili formüllerle yenilenmiş, pürüzsüz bir cilt seni bekliyor!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 12
 - [Vegan Güneş Kremi](https://www.eveshop.com.tr/collections/vegan-gunes-kremi): Eveshop'un Vegan Güneş Kremi koleksiyonunu keşfet! Hayvan dostu, çevreye duyarlı, cildine nazik formüllerle güvenle güneşin keyfini çıkar.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 18
 - [Kağıt Yüz Maskesi](https://www.eveshop.com.tr/collections/kagit-yuz-maskesi): Eveshop'un Kağıt Yüz Maskesi koleksiyonuyla cildine hak ettiği bakımı ver. En kaliteli kağıt yüz maskeleri kategorimizi keşfet ve cildine ışıltı kat!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 53
 - [Kil Yüz Maskesi](https://www.eveshop.com.tr/collections/kil-yuz-maskesi): Eveshop'un geniş ürün yelpazesiyle cildine uygun kil yüz maskesini seç, doğal güzelliğini ortaya çıkar. Sağlıklı ve parlak bir cilt için hemen keşfet!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 13
 - [Soyulabilen Yüz Maskesi](https://www.eveshop.com.tr/collections/soyulabilen-yuz-maskesi): Eveshop'un soyulabilen yüz maskesi koleksiyonuyla cildine tazelik ve canlılık kat. Yüz bakım rutinini yenile, etkili sonuçlar keşfet.
-  Updated: 2026-11-21T12:20:38Z
+  Updated: 2026-12-03T12:26:13Z
   Total Products: 6
 - [Siyah Nokta Temizleyici Yüz Maskesi](https://www.eveshop.com.tr/collections/siyah-nokta-temizleyici-yuz-maskesi): Eveshop'un Siyah Nokta Temizleyici Yüz Maskesi kategorisini keşfet. Siyah noktalara veda et ve pürüzsüz bir cilt deneyimi yaşa. Hemen incele!
-  Updated: 2026-11-17T12:18:04Z
+  Updated: 2026-12-04T12:34:48Z
   Total Products: 3
 - [Aloe Vera Özlü Yüz Maskesi](https://www.eveshop.com.tr/collections/aloe-vera-ozlu-yuz-maskesi): Aloe Vera Özlü Yüz Maskesi koleksiyonunu Eveshop'ta keşfet. Cildine doğal bir dokunuş yap, ferahlatıcı ve nemlendirici etkisiyle parlaklık kazan!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-03T12:26:13Z
   Total Products: 3
 - [Nemlendirici Yüz Maskesi](https://www.eveshop.com.tr/collections/nemlendirici-yuz-maskesi): Eveshop'un nemlendirici yüz maskesi koleksiyonunu keşfet, cildine ihtiyacı olan nemi kazandır. Sağlıklı ve canlı bir cilt için en iyi seçenekler burada.
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 13
 - [Gözenek Sıkılaştırıcı Yüz Maskesi](https://www.eveshop.com.tr/collections/gozenek-sikilastirici-yuz-maskesi): Eveshop'un Gözenek Sıkılaştırıcı Yüz Maskesi koleksiyonuyla cildine derinlemesine bakım yap, pürüzsüz ve sıkı bir görünüm elde et. Hemen keşfet!
   Updated: 2026-11-27T12:24:41Z
   Total Products: 2
 - [Sivilce Karşıtı Yüz Maskesi](https://www.eveshop.com.tr/collections/sivilce-karsiti-yuz-maskesi): Eveshop'un sivilce karşıtı yüz maskesi kategorisinde cildinle barış! Etkili formüllerle pürüzsüz bir cilt elde et ve akneleri kontrol altına al.
-  Updated: 2026-11-17T12:18:04Z
+  Updated: 2026-12-04T12:34:48Z
   Total Products: 2
 - [C Vitaminli Yüz Maskesi](https://www.eveshop.com.tr/collections/c-vitaminli-yuz-maskesi): Cildine ışıltı ve canlılık katmak için Eveshop'un C Vitaminli Yüz Maskesi koleksiyonunu keşfet. Doğal içeriklerle cildini yenile ve tazele!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 6
 - [Kolajenli Yüz Maskesi](https://www.eveshop.com.tr/collections/kolajenli-yuz-maskesi-eski): Eveshop'un Kolajenli Yüz Maskesi kategorisinde cildine ihtiyacı olan canlılığı ve gençliği kazandır. Kolajenle dolu maskeleri keşfet!
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-11-30T12:29:12Z
   Total Products: 4
 - [Hyaluronik Asitli Yüz Maskesi](https://www.eveshop.com.tr/collections/hyaluronik-asitli-yuz-maskesi): Hyaluronik Asitli Yüz Maskesi ile cildine derinlemesine nem kazandır. Eveshop’un geniş ürün yelpazesinde cildine uygun maskeyi hemen bul, genç ve canlı bir görünüm elde et.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 13
 - [Yaşlanma Karşıtı Yüz Maskesi](https://www.eveshop.com.tr/collections/yaslanma-karsiti-yuz-maskesi): Yaşlanma karşıtı yüz maskeleriyle cildine gençlik ışıltısı kat. Eveshop'un etkili ürünleriyle kırışıklıklara savaş aç, zamana meydan okuyan bir güzellik yakala!
   Updated: 2026-11-29T12:27:17Z
   Total Products: 8
 - [Leke Karşıtı Yüz Maskesi](https://www.eveshop.com.tr/collections/leke-karsiti-yuz-maskesi): Leke karşıtı yüz maskeleriyle cildine ışıltı kat! Eveshop'un etkili formülleriyle lekelerin görünümünü azalt, pürüzsüz bir cilt keşfet. Hemen göz at!
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 4
 - [Arındırıcı Yüz Maskesi](https://www.eveshop.com.tr/collections/arindirici-yuz-maskesi): Eveshop'un Arındırıcı Yüz Maskesi koleksiyonunu keşfet! Cildini derinlemesine temizle ve ferahlık kat. En iyi cilt bakım ürünleri burada seni bekliyor.
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 11
 - [Aydınlatıcı Yüz Maskesi](https://www.eveshop.com.tr/collections/aydinlatici-yuz-maskesi): Eveshop'un aydınlatıcı yüz maskesi koleksiyonuyla cildine ışıltı kat. En iyi bakım için doğru maskeyi keşfet ve güzellik rutinini tamamla.
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 7
 - [Altın Yüz Maskesi](https://www.eveshop.com.tr/collections/altin-yuz-maskesi): Eveshop'ta Altın Yüz Maskesi koleksiyonunu keşfet! Cilt bakımında lüksü yaşa, altının ışıltısıyla cildini şımart. Hemen alışverişe başla!
-  Updated: 2026-11-10T12:17:24Z
+  Updated: 2026-12-03T12:26:13Z
   Total Products: 3
 - [Gece (Uyku) Yüz Maskesi](https://www.eveshop.com.tr/collections/gece-uyku-yuz-maskesi): Eveshop'un gece uyku yüz maskesi koleksiyonuyla cildine gece boyu bakım yap. Rahat bir uyku sırasında güzelliğine güzellik kat! Keşfet.
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 4
 - [MIA KLINIKA](https://www.eveshop.com.tr/collections/mia-klinika): Mia Klinika cilt bakım ve serum ürünleri ile cildinize ihtiyaç duyduğu bakımı sunun. Nemlendirici, onarıcı ve besleyici bakım ürünlerini Eveshop’ta keşfedin.
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:05Z
   Total Products: 17
 - [DENTASAVE](https://www.eveshop.com.tr/collections/dentasave-1)
   Updated: 2026-11-18T12:18:47Z
   Total Products: 8
 - [SENSODYNE](https://www.eveshop.com.tr/collections/sensodyne-1)
-  Updated: 2026-11-28T12:27:46Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 86
 - [EYÜP SABRİ TUNCER](https://www.eveshop.com.tr/collections/eyup-sabri̇-tuncer)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-07T00:08:30Z
   Total Products: 34
 - [ARM&HAMMER](https://www.eveshop.com.tr/collections/arm-hammer)
-  Updated: 2026-11-16T12:18:10Z
+  Updated: 2026-12-03T12:26:29Z
   Total Products: 5
 - [DALİN](https://www.eveshop.com.tr/collections/dali̇n)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 80
 - [NESTLE](https://www.eveshop.com.tr/collections/nestle-1)
   Updated: 2026-10-19T08:12:29Z
   Total Products: 5
 - [SKINFOOD](https://www.eveshop.com.tr/collections/skinfood)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 9
 - [SHE VEC](https://www.eveshop.com.tr/collections/she-vec)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:08:07Z
   Total Products: 14
 - [JKOSMEC](https://www.eveshop.com.tr/collections/jkosmec)
-  Updated: 2026-11-27T12:24:38Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 10
 - [BURT'S BEES](https://www.eveshop.com.tr/collections/burts-bees)
   Updated: 2026-10-05T18:01:19Z
   Total Products: 0
 - [DOMESTOS](https://www.eveshop.com.tr/collections/domestos-1)
-  Updated: 2026-11-27T12:24:42Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 5
 - [PEROS](https://www.eveshop.com.tr/collections/peros-1)
   Updated: 2026-10-19T16:13:06Z
@@ -2503,37 +2510,37 @@
   Updated: 2026-10-25T11:19:54Z
   Total Products: 2
 - [ASHLEY JOY](https://www.eveshop.com.tr/collections/ashley-joy)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:08Z
   Total Products: 30
 - [PALETTE DELUXE](https://www.eveshop.com.tr/collections/palette-deluxe-1)
-  Updated: 2026-11-23T12:19:08Z
+  Updated: 2026-12-07T00:08:08Z
   Total Products: 45
 - [PALETTE KALICI DOĞAL](https://www.eveshop.com.tr/collections/palette-kalici-dogal)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-07T00:08:08Z
   Total Products: 27
 - [PALETTE GÖZ ALICI RENKLER](https://www.eveshop.com.tr/collections/palette-goz-alici-renkler-1)
   Updated: 2026-10-05T18:01:20Z
   Total Products: 0
 - [EGOS](https://www.eveshop.com.tr/collections/egos)
-  Updated: 2026-11-21T12:20:42Z
+  Updated: 2026-12-03T12:26:36Z
   Total Products: 16
 - [BATISTE](https://www.eveshop.com.tr/collections/bati̇ste)
-  Updated: 2026-11-16T12:18:05Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 14
 - [mua-w7-technic](https://www.eveshop.com.tr/collections/mua-w7-technic)
-  Updated: 2026-11-30T08:07:27Z
+  Updated: 2026-12-07T08:08:14Z
   Total Products: 411
 - [Morfose Şok Fiyatlar](https://www.eveshop.com.tr/collections/morfose-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:08:14Z
   Total Products: 7
 - [Tek Fiyatlar](https://www.eveshop.com.tr/collections/tek-fiyatlar)
-  Updated: 2026-11-30T00:07:07Z
+  Updated: 2026-12-07T08:08:14Z
   Total Products: 452
 - [Şaka Gibi Fiyatlar](https://www.eveshop.com.tr/collections/saka-gibi-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 70
 - [Şaka Gibi Fiyat](https://www.eveshop.com.tr/collections/saka-gibi-fiyat)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:10Z
   Total Products: 34
 - [Stick Güneş Kremi](https://www.eveshop.com.tr/collections/stick-gunes-kremi): Stick güneş kremi kategorisinde Eveshop'un sunduğu etkili koruma ve pratik kullanım sunan ürünleri keşfet. Cildini zararlı UV ışınlarından koru!
   Updated: 2026-11-29T12:27:20Z
@@ -2542,76 +2549,76 @@
   Updated: 2026-11-17T12:18:08Z
   Total Products: 2
 - [Seçili Makyaj İndirimi](https://www.eveshop.com.tr/collections/secili-makyaj-indirimi)
-  Updated: 2026-11-29T16:07:28Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 72
 - [Makyaj Rutinini Oluştur](https://www.eveshop.com.tr/collections/makyaj-rutinini-olustur): Cilt tipine ve tarzına en uygun ürünleri seçerek kendi makyaj rutinini adım adım oluştur. Sevdiğin kozmetik ürünlerini tek tıkla sepete ekle ve kolayca al!
   Updated: 2026-10-05T18:01:20Z
   Total Products: 0
 - [Seçili Cilt Bakım İndirimi](https://www.eveshop.com.tr/collections/secili-cilt-bakim-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T16:07:43Z
   Total Products: 166
 - [Seçili Cilt Bakım İndirimleri](https://www.eveshop.com.tr/collections/secili-cilt-bakim-indirimleri)
-  Updated: 2026-11-29T16:07:28Z
+  Updated: 2026-12-07T00:08:11Z
   Total Products: 55
 - [SİNOZ](https://www.eveshop.com.tr/collections/sinoz)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 16
 - [Technic Velvet Lip Kit Makyaj Seti](https://www.eveshop.com.tr/collections/technic-velvet-lip-kit-makyaj-seti)
   Updated: 2026-10-19T16:12:48Z
   Total Products: 2
 - [Dudak Bakımda Şok Fiyatlar](https://www.eveshop.com.tr/collections/dudak-bakimda-sok-fiyatlar)
-  Updated: 2026-11-27T05:07:57Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 9
 - [Rexona Deo Ürünleri](https://www.eveshop.com.tr/collections/rexona-deo-urunleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:08:17Z
   Total Products: 56
 - [Yeni](https://www.eveshop.com.tr/collections/yeni)
   Updated: 2026-10-05T18:01:21Z
   Total Products: 0
 - [Tüm İndirimler](https://www.eveshop.com.tr/collections/tum-indirimler)
-  Updated: 2026-11-30T08:07:30Z
+  Updated: 2026-12-07T08:09:19Z
   Total Products: 786
 - [İndirimli Ürünler](https://www.eveshop.com.tr/collections/indirimli-urunler)
-  Updated: 2026-11-30T08:07:45Z
+  Updated: 2026-12-07T08:08:30Z
   Total Products: 3917
 - [Makyaj Akseuarlarında İndirim](https://www.eveshop.com.tr/collections/makyaj-akseuarlarinda-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:09:47Z
   Total Products: 247
 - [Fondöten-Kapatıcı İndirimi](https://www.eveshop.com.tr/collections/fondoten-kapatici-indirimi)
-  Updated: 2026-11-29T16:07:43Z
+  Updated: 2026-12-07T00:08:44Z
   Total Products: 235
 - [Oje İndirimi](https://www.eveshop.com.tr/collections/oje-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T16:07:47Z
   Total Products: 370
 - [Seçili Ağız Bakım İndirimi](https://www.eveshop.com.tr/collections/secili-agiz-bakim-indirimi)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 17
 - [Vücut Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/vucut-bakim-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:08:21Z
   Total Products: 215
 - [Kulak Çubukları](https://www.eveshop.com.tr/collections/kulak-cubuklari)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-05T12:23:49Z
   Total Products: 2
 - [Your Beauty Solution Güneş Ürünleri](https://www.eveshop.com.tr/collections/your-beauty-solution-gunes-urunleri)
   Updated: 2026-10-05T18:01:06Z
   Total Products: 0
 - [Nivea Yüz Bakım Ürünleri](https://www.eveshop.com.tr/collections/nivea-yuz-bakim-urunleri)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:29Z
   Total Products: 199
 - [Yüz Temizleme Jellerinde İndirim](https://www.eveshop.com.tr/collections/yuz-temizleme-jellerinde-indirim)
-  Updated: 2026-11-29T16:07:33Z
+  Updated: 2026-12-07T00:09:32Z
   Total Products: 82
 - [Yüz Temizleme Köpüğü İndirimi](https://www.eveshop.com.tr/collections/yuz-temizleme-kopugu-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 14
 - [Tampon Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/tampon-urunlerinde-indirim)
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-03T12:26:34Z
   Total Products: 17
 - [Gliss Yeni Ürünler](https://www.eveshop.com.tr/collections/gliss-yeni-urunler)
-  Updated: 2026-11-30T00:07:14Z
+  Updated: 2026-12-03T12:26:39Z
   Total Products: 3
 - [Yüz Temizleme İndirimi](https://www.eveshop.com.tr/collections/yuz-temizleme-indirimi)
-  Updated: 2026-11-29T16:07:34Z
+  Updated: 2026-12-07T00:08:24Z
   Total Products: 164
 - [Kişisel Bakım İndirimi](https://www.eveshop.com.tr/collections/kisisel-bakim-indirimi)
   Updated: 2026-10-05T18:01:07Z
@@ -2623,70 +2630,64 @@
   Updated: 2026-10-05T18:01:08Z
   Total Products: 0
 - [Saç Boyalarında Özel Fiyatlar](https://www.eveshop.com.tr/collections/sac-boyalarinda-ozel-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:30Z
   Total Products: 171
 - [Kişisel Bakım Yardımcılarında İndirim](https://www.eveshop.com.tr/collections/kisisel-bakim-yardimcilarinda-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:19Z
   Total Products: 505
 - [Vücut Bakım İndirimi](https://www.eveshop.com.tr/collections/vucut-bakim-indirimi)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-07T08:08:24Z
   Total Products: 136
 - [Aksesuar & Tekstil](https://www.eveshop.com.tr/collections/aksesuar-tekstil)
-  Updated: 2026-11-30T08:07:36Z
-  Total Products: 659
-- [Saç Boyası Özel Fiyatlar](https://www.eveshop.com.tr/collections/sac-boyasi-ozel-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 171
+  Updated: 2026-12-07T08:08:24Z
+  Total Products: 671
 - [Küpe](https://www.eveshop.com.tr/collections/halhal)
-  Updated: 2026-10-05T18:01:09Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 1
 - [Halhal](https://www.eveshop.com.tr/collections/halhal-1)
-  Updated: 2026-10-30T11:19:12Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 6
 - [Vücut Kremleri ve Losyonları](https://www.eveshop.com.tr/collections/vucut-kremleri-ve-losyonlari)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-07T08:08:25Z
   Total Products: 136
 - [THE PUREST SOLUTIONS](https://www.eveshop.com.tr/collections/the-purest-solutions)
-  Updated: 2026-11-30T00:07:16Z
+  Updated: 2026-12-07T00:08:20Z
   Total Products: 33
 - [Tüm İndirimli Ürünler](https://www.eveshop.com.tr/collections/tum-indirimli-urunler)
-  Updated: 2026-11-30T08:07:38Z
+  Updated: 2026-12-07T08:08:26Z
   Total Products: 1174
 - [Göz Kalemlerinde 1 Alana 1 Bedava](https://www.eveshop.com.tr/collections/goz-kalemlerinde-1-alana-1-bedava)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:08:28Z
   Total Products: 152
 - [Kaş Kalemlerinde 1 Alana 1 Bedava](https://www.eveshop.com.tr/collections/kas-kalemlerinde-1-alana-1-bedava)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 89
-- [Parfümlerde İndirim](https://www.eveshop.com.tr/collections/parfumlerde-indirim)
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 148
 - [Saç Boyasında Özel Fiyatlar](https://www.eveshop.com.tr/collections/sac-boyasinda-ozel-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:22Z
   Total Products: 171
 - [Seçili Ürünlerde Şok Fiyatlar](https://www.eveshop.com.tr/collections/secili-urunlerde-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 9
 - [Beauty Girl Click Me](https://www.eveshop.com.tr/collections/beauty-girl-click-me)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 5
 - [SIMPLE](https://www.eveshop.com.tr/collections/simple)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 45
 - [LIRENE](https://www.eveshop.com.tr/collections/lirene)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 15
 - [Instagram Yıldızları](https://www.eveshop.com.tr/collections/instagram-yildizlari)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 12
 - [The Purest Solutions Markalı Yüz Bakımda İndirim](https://www.eveshop.com.tr/collections/the-purest-solutions-markali-yuz-bakimda-i̇ndirim)
-  Updated: 2026-11-30T00:07:19Z
+  Updated: 2026-12-07T00:08:23Z
   Total Products: 28
 - [Seçili Yüz Bakımda İndirim](https://www.eveshop.com.tr/collections/secili-yuz-bakimda-indirim)
   Updated: 2026-10-19T08:12:56Z
   Total Products: 6
 - [Makyaj Fırça ve Süngerlerinde İndirim](https://www.eveshop.com.tr/collections/makyaj-firca-ve-sungerlerinde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:23Z
   Total Products: 126
 - [Lirene BB ve CC Krem](https://www.eveshop.com.tr/collections/lirene-bb-ve-cc-krem)
   Updated: 2026-11-15T12:21:47Z
@@ -2701,19 +2702,19 @@
   Updated: 2026-11-18T12:18:47Z
   Total Products: 2
 - [Seçili Makyaj Ürünlerinde İndirim-1](https://www.eveshop.com.tr/collections/secili-makyaj-urunlerinde-indirim-1)
-  Updated: 2026-11-30T00:07:20Z
+  Updated: 2026-12-07T00:08:23Z
   Total Products: 49
 - [Seçili Yüz Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/secili-yuz-bakim-urunlerinde-indirim)
-  Updated: 2026-11-29T16:07:40Z
+  Updated: 2026-12-07T00:08:24Z
   Total Products: 27
 - [Sadece Evede](https://www.eveshop.com.tr/collections/sadece-evede-1)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 16
 - [Sadece Eve'de](https://www.eveshop.com.tr/collections/sadece-evede-2)
   Updated: 2026-10-05T18:01:11Z
   Total Products: 1
 - [Yüz Temizleme Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/yuz-temizleme-urunlerinde-indirim)
-  Updated: 2026-11-30T00:07:20Z
+  Updated: 2026-12-07T00:08:24Z
   Total Products: 167
 - [Lirene Markalı Güneş Ürünleri](https://www.eveshop.com.tr/collections/lirene-markali-gunes-urunleri)
   Updated: 2026-11-21T12:20:38Z
@@ -2725,247 +2726,220 @@
   Updated: 2026-10-05T18:01:11Z
   Total Products: 0
 - [Revuele Yüz Bakım Ürünleri](https://www.eveshop.com.tr/collections/revuele-yuz-bakim-urunleri)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 8
 - [Beauty Girl Fruity Party Duş Jeli ve Vücut Yağı](https://www.eveshop.com.tr/collections/beauty-girl-fruity-party-dus-jeli-ve-vucut-yagi)
   Updated: 2026-10-05T18:01:12Z
   Total Products: 0
 - [Seçili Cilt Bakımda İndirim-1](https://www.eveshop.com.tr/collections/secili-cilt-bakimda-indirim-1)
-  Updated: 2026-11-30T00:07:21Z
+  Updated: 2026-12-07T00:08:24Z
   Total Products: 22
 - [Vücut Losyonlarında İndirim](https://www.eveshop.com.tr/collections/vucut-losyonlarinda-indirim)
-  Updated: 2026-11-29T12:27:23Z
+  Updated: 2026-12-07T00:08:39Z
   Total Products: 29
 - [Beauty Girl Fruity Party Ürünleri](https://www.eveshop.com.tr/collections/beauty-girl-fruity-party-urunleri)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 16
 - [Fruity Party Duş Jelleri](https://www.eveshop.com.tr/collections/fruity-party-dus-jelleri)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 3
 - [Saç Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/sa-bak-m-r-nlerinde-indirim)
-  Updated: 2026-11-30T00:07:22Z
+  Updated: 2026-12-07T00:08:25Z
   Total Products: 344
 - [Fuirty Party-1](https://www.eveshop.com.tr/collections/fuirty-party-1)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-03T12:26:13Z
   Total Products: 5
 - [Şok Fiyatlı Ürünler](https://www.eveshop.com.tr/collections/sok-fiyatli-urunler)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 13
 - [Flormar Oje ve Tırnak Bakımda 3 Al 2 Öde](https://www.eveshop.com.tr/collections/flormar-oje-ve-tirnak-bakimda-3al-2-ode)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 198
 - [Eve Özel Markalı Güneş Ürünleri](https://www.eveshop.com.tr/collections/eve-ozel-markali-gunes-urunleri)
-  Updated: 2026-11-21T12:20:38Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 49
 - [Hijyenik Ped Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/hijyenik-ped-urunlerinde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:26Z
   Total Products: 96
 - [Saç Bakım ve Şampuan Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/sac-bakim-ve-sampuan-urunlerinde-indirim)
   Updated: 2026-10-05T18:01:11Z
   Total Products: 0
 - [Venüs Markalı Ürünlerde İndirim](https://www.eveshop.com.tr/collections/venus-markali-urunlerde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 22
 - [Seçili Makyajda İndirim](https://www.eveshop.com.tr/collections/secili-makyajda-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:08:39Z
   Total Products: 17
 - [Seçili Makyajda İndirim-1](https://www.eveshop.com.tr/collections/secili-makyajda-indirim-1)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:08:27Z
   Total Products: 91
 - [Seçili Cilt Bakımda İndirim](https://www.eveshop.com.tr/collections/secili-cilt-bakimda-indirim)
   Updated: 2026-10-05T18:01:12Z
   Total Products: 0
 - [Vücut Losyonları-Kremlerinde İndirim](https://www.eveshop.com.tr/collections/vucut-losyonlari-kremlerinde-indirim)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T08:08:32Z
   Total Products: 201
 - [Yüz Temizleyicilerde İndirim](https://www.eveshop.com.tr/collections/yuz-temizleyicilerde-indirim)
   Updated: 2026-10-05T18:01:12Z
   Total Products: 0
 - [Nemlendirici İndirimi](https://www.eveshop.com.tr/collections/nemlendirici-indirimi)
-  Updated: 2026-11-30T00:07:33Z
+  Updated: 2026-12-07T00:08:28Z
   Total Products: 275
 - [Güneş Bakımda İndirim](https://www.eveshop.com.tr/collections/gunes-bakimda-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 104
 - [Islak Havlularda Şok Fiyatlar](https://www.eveshop.com.tr/collections/islak-havlularda-sok-fiyatlar)
-  Updated: 2026-11-27T12:24:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 3
 - [PINKFLASH](https://www.eveshop.com.tr/collections/pink-flash): Pinkflash kozmetik koleksiyonunu EVE Shop'ta keşfedin. Far paleti, allık, eyeliner ve diğer makyaj ürünlerini tek yerde inceleyin!
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T05:12:34Z
   Total Products: 103
 - [Ruj İndirimi](https://www.eveshop.com.tr/collections/ruj-indirimi)
   Updated: 2026-10-05T18:01:13Z
   Total Products: 0
 - [Göz Farlarında İndirim](https://www.eveshop.com.tr/collections/goz-farlarinda-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:08:28Z
   Total Products: 79
-- [Saç Bakımda İndirim](https://www.eveshop.com.tr/collections/sac-bakimda-indirim)
-  Updated: 2026-11-30T00:07:25Z
-  Total Products: 388
 - [Dudak Kalemlerinde 1 Alana 1 Bedava](https://www.eveshop.com.tr/collections/dudak-kalemlerinde-1-alana-1-bedava)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T08:08:34Z
   Total Products: 167
 - [bb-cc](https://www.eveshop.com.tr/collections/bb-cc)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 36
 - [Oje ve Tırnak Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/oje-ve-tirnak-bakim-urunlerinde-indirim)
   Updated: 2026-10-05T18:01:14Z
   Total Products: 0
 - [Oje ve Tırnak Bakım İndirimi](https://www.eveshop.com.tr/collections/oje-ve-tirnak-bakim-indirimi)
-  Updated: 2026-11-30T08:07:46Z
+  Updated: 2026-12-07T08:08:34Z
   Total Products: 679
 - [Şampuanlarda İndirim](https://www.eveshop.com.tr/collections/sampuanlarda-indirim)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-07T00:08:30Z
   Total Products: 92
 - [ORANGE BEAUTY](https://www.eveshop.com.tr/collections/orange-beauty)
-  Updated: 2026-11-28T12:27:43Z
+  Updated: 2026-12-05T12:24:00Z
   Total Products: 12
 - [d](https://www.eveshop.com.tr/collections/d)
-  Updated: 2026-11-30T00:07:26Z
+  Updated: 2026-12-07T08:08:35Z
   Total Products: 269
 - [Güneş İndirimi](https://www.eveshop.com.tr/collections/gunes-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 106
 - [ARIUL](https://www.eveshop.com.tr/collections/ariul)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T16:08:01Z
   Total Products: 30
 - [Yüz Bakım Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/yuz-bakim-urunlerinde-indirim)
-  Updated: 2026-11-30T00:07:27Z
+  Updated: 2026-12-07T00:08:31Z
   Total Products: 363
 - [Kasa Kampanyası](https://www.eveshop.com.tr/collections/kasa-kampanyasi)
-  Updated: 2026-11-30T00:07:27Z
-  Total Products: 57
+  Updated: 2026-12-06T12:26:10Z
+  Total Products: 35
 - [Kalemlerde 1 Alana 1 Bedava](https://www.eveshop.com.tr/collections/kalemlerde-1-alana-1-bedava-1)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:31Z
   Total Products: 449
 - [Beauty House Ağız Bakım Ürünleri](https://www.eveshop.com.tr/collections/beauty-house-agiz-bakim-urunleri)
-  Updated: 2026-11-28T12:27:52Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 10
 - [Saç Boyası Şok Fiyatlar](https://www.eveshop.com.tr/collections/sac-boyasi-sok-fiyatlar)
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 79
-- [Vücut Kremi ve Losyonlarında İndirim](https://www.eveshop.com.tr/collections/vucut-kremi-ve-losyonlarinda-indirim)
-  Updated: 2026-11-29T12:27:32Z
-  Total Products: 160
 - [deneme](https://www.eveshop.com.tr/collections/deneme-1)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 59
 - [Oje ve Tırnak Bakımda 1 Alana 1 Bedava](https://www.eveshop.com.tr/collections/oje-ve-tirnak-bakimda-1-alana-1-bedava)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T08:08:37Z
   Total Products: 577
 - [Sonbahar Özel Fiyatlar](https://www.eveshop.com.tr/collections/sonbahar-ozel-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 104
 - [Beauty Girl Tırnak Bakım](https://www.eveshop.com.tr/collections/beauty-girl-tirnak-bakim)
-  Updated: 2026-11-23T12:19:08Z
+  Updated: 2026-12-02T12:26:35Z
   Total Products: 2
-- [Kapatıcılarda İndirim](https://www.eveshop.com.tr/collections/kapaticilarda-indirim)
-  Updated: 2026-11-29T16:07:48Z
-  Total Products: 75
 - [Farlarda İndirim](https://www.eveshop.com.tr/collections/farlarda-indirim)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-07T05:12:17Z
   Total Products: 44
 - [Tek Fiyat 99TL](https://www.eveshop.com.tr/collections/tek-fiyat-99tl)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-05T12:24:07Z
   Total Products: 6
 - [Tek Fiyat 249TL](https://www.eveshop.com.tr/collections/tek-fiyat-249tl)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 25
-- [Saç Şekillendiricilerde İndirim](https://www.eveshop.com.tr/collections/sac-sekillendiricilerde-indirim)
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 112
 - [3 Al 2 Öde](https://www.eveshop.com.tr/collections/3-al-2-ode-1)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 575
 - [Tek Fiyat 149TL](https://www.eveshop.com.tr/collections/tek-fiyat-149tl)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 12
 - [Tek Fiyat 199TL](https://www.eveshop.com.tr/collections/tek-fiyat-199tl)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 79
-- [Tek Fiyat 299TL](https://www.eveshop.com.tr/collections/tek-fiyat-299tl)
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 37
-- [Tek Fiyat 399TL](https://www.eveshop.com.tr/collections/tek-fiyat-399tl)
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 29
-- [Tek Fiyat 499TL](https://www.eveshop.com.tr/collections/tek-fiyat-499tl)
-  Updated: 2026-11-29T12:27:32Z
-  Total Products: 18
 - [Show By Pastel Yeni Ürün](https://www.eveshop.com.tr/collections/show-by-pastel-yeni-urun)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 10
-- [Seçili Bepanhtol Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/secili-bephantol-urunlerinde-indirim)
-  Updated: 2026-11-20T05:06:21Z
-  Total Products: 9
 - [kdv-0](https://www.eveshop.com.tr/collections/kdv-0)
   Updated: 2026-10-15T07:13:11Z
   Total Products: 4
 - [kdv-1](https://www.eveshop.com.tr/collections/kdv-1)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-05T12:24:03Z
   Total Products: 67
 - [kdv-10](https://www.eveshop.com.tr/collections/kdv-10)
-  Updated: 2026-11-30T01:40:11Z
-  Total Products: 825
+  Updated: 2026-12-06T12:26:15Z
+  Total Products: 836
 - [kdv-20](https://www.eveshop.com.tr/collections/kdv-20)
-  Updated: 2026-11-30T06:32:27Z
-  Total Products: 8081
+  Updated: 2026-12-07T05:12:34Z
+  Total Products: 8108
 - [LAKA](https://www.eveshop.com.tr/collections/laka): Laka makyaj ürünlerini EVE Shop'ta keşfedin. Tint, ruj, dudak kalemi ve diğer Laka ürünlerini inceleyin; aradığınız ürünü hemen satın alın!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 91
 - [Oje ve Tırnak Bakım Ürünlerinde 1 Alana 1 Bedava](https://www.eveshop.com.tr/collections/oje-ve-tirnak-bakim-urunlerinde-1-alana-bedava)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 593
-- [Özel Fiyatlar](https://www.eveshop.com.tr/collections/ozel-fiyatlar)
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 34
 - [Özel Fiyatlı Ürünler](https://www.eveshop.com.tr/collections/ozel-fiyatli-urunler)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 55
 - [Beauty Girl Yeni Oje Ürünleri](https://www.eveshop.com.tr/collections/beauty-girl-yeni-oje-urunleri)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 15
 - [Makyaj Kalemlerinde 1 Alana 1 Bedava](https://www.eveshop.com.tr/collections/makyaj-kalemlerinde-1-alana-1-bedava)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T05:12:17Z
   Total Products: 420
 - [Loreal Paris Nemlendirici Güneş Kremi](https://www.eveshop.com.tr/collections/loreal-paris-nemlendirici-gunes-kremi)
-  Updated: 2026-11-28T12:27:49Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 2
 - [K-Beauty Markaları](https://www.eveshop.com.tr/collections/k-beauty): Kore markalarının bakım ve makyaj ürünlerini keşfedin. Güzellik rutininize uygun farklı ürün seçeneklerini EVE Shop'ta inceleyin, favorinizi hemen bulun!
-  Updated: 2026-11-29T16:07:49Z
+  Updated: 2026-12-07T08:08:38Z
   Total Products: 274
 - [MEDIHEAL](https://www.eveshop.com.tr/collections/mediheal)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:10Z
   Total Products: 30
 - [Lirene - Revuele](https://www.eveshop.com.tr/collections/lirene-revuele)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 19
 - [Beauty Girl Koku Ürünleri](https://www.eveshop.com.tr/collections/beauty-girl-koku-urunleri)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 14
 - [UGG](https://www.eveshop.com.tr/collections/ugg)
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 4
 - [SKECHERS](https://www.eveshop.com.tr/collections/skechers)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 4
 - [Eve'de Daha Neler!](https://www.eveshop.com.tr/collections/evede-daha-neler)
-  Updated: 2026-11-29T12:27:26Z
-  Total Products: 9
+  Updated: 2026-12-06T12:26:14Z
+  Total Products: 20
 - [UGG-SKECHERS](https://www.eveshop.com.tr/collections/ugg-skechers)
-  Updated: 2026-11-29T12:27:26Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 8
 - [Beauty Girl Maskeler](https://www.eveshop.com.tr/collections/beauty-girl-maskeler)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:25:53Z
   Total Products: 14
 - [Beauty Girl Deodorantlar](https://www.eveshop.com.tr/collections/beauty-girl-deodorantlar)
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 6
 - [DR. ALTHEA](https://www.eveshop.com.tr/collections/dr-althea)
-  Updated: 2026-11-28T12:27:40Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 4
 - [MEDICUBE](https://www.eveshop.com.tr/collections/medicube)
-  Updated: 2026-11-29T12:27:17Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 6
 - [ARENCIA](https://www.eveshop.com.tr/collections/arencia)
   Updated: 2026-11-29T12:27:29Z
@@ -2974,106 +2948,103 @@
   Updated: 2026-11-02T12:59:59Z
   Total Products: 0
 - [Beauty Girl Parfümler](https://www.eveshop.com.tr/collections/beauty-girl-parfumler)
-  Updated: 2026-11-21T12:20:42Z
+  Updated: 2026-12-04T12:34:40Z
   Total Products: 5
 - [Kapatıcı İndirimi](https://www.eveshop.com.tr/collections/kapatici-indirimi)
-  Updated: 2026-11-29T16:07:49Z
+  Updated: 2026-12-07T00:08:33Z
   Total Products: 86
-- [Hijyenik Pedlerde İndirim](https://www.eveshop.com.tr/collections/hijyenik-pedlerde-indirim)
-  Updated: 2026-11-29T12:27:34Z
-  Total Products: 78
 - [Beauty Girl Ojelerde 3 Al 2 Öde](https://www.eveshop.com.tr/collections/beauty-girl-ojelerde-3-al-2-ode)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 15
 - [Beauty House Kolonyalar](https://www.eveshop.com.tr/collections/beauty-house-kolonyalar)
-  Updated: 2026-11-16T12:18:10Z
+  Updated: 2026-12-04T12:34:40Z
   Total Products: 7
 - [111 TL Kampanyası](https://www.eveshop.com.tr/collections/111-tl-kampanyasi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T05:12:22Z
   Total Products: 192
 - [Kasım'ın Kaçırılmayacak Fırsatları](https://www.eveshop.com.tr/collections/kasimin-kacirilmayacak-firsatlari)
-  Updated: 2026-11-30T08:07:55Z
+  Updated: 2026-12-07T08:09:19Z
   Total Products: 5079
 - [Kasım Kaçırılamayacak Fırsatları-1](https://www.eveshop.com.tr/collections/kasimin-kacirlamayacak-firsatlari-1)
-  Updated: 2026-11-30T08:08:08Z
+  Updated: 2026-12-07T08:09:08Z
   Total Products: 2109
 - [Kasım Kaçırılmayacak Fırsatlar-2](https://www.eveshop.com.tr/collections/kasim-kacirilmayacak-firsatlar-2)
-  Updated: 2026-11-30T08:07:58Z
+  Updated: 2026-12-07T08:08:46Z
   Total Products: 773
 - [Kasım Kaçırılmayacak Fırsatları-3](https://www.eveshop.com.tr/collections/kasim-kacirilmayacak-firsatlari-3)
-  Updated: 2026-11-30T08:07:58Z
+  Updated: 2026-12-07T08:08:47Z
   Total Products: 715
 - [Loreal İndirimi](https://www.eveshop.com.tr/collections/l-oreal-indirimi)
-  Updated: 2026-11-30T08:08:01Z
+  Updated: 2026-12-07T08:08:59Z
   Total Products: 2064
 - [Golden Rose İndirimi](https://www.eveshop.com.tr/collections/golden-rose-indirimi)
-  Updated: 2026-11-30T08:08:02Z
+  Updated: 2026-12-07T08:08:50Z
   Total Products: 860
 - [MARVIS](https://www.eveshop.com.tr/collections/marvis)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:26:02Z
   Total Products: 4
 - [FISSLER](https://www.eveshop.com.tr/collections/fissler)
   Updated: 2026-11-26T12:25:43Z
   Total Products: 1
 - [Black Friday İndirimleri](https://www.eveshop.com.tr/collections/black-friday-indirimleri): Black Friday 2026 indirimleri EVE Shop'ta!  Makyaj, cilt bakımı, saç bakımı, parfüm ve kişisel bakım ürünlerindeki Efsane Cuma fırsatlarını keşfedin.
-  Updated: 2026-11-30T08:08:03Z
+  Updated: 2026-12-07T08:09:05Z
   Total Products: 2660
 - [Kore Makyajı](https://www.eveshop.com.tr/collections/kore-makyaji): Günlük görünümünüze ışıltı katmak için Kore makyajı ürünlerine göz atın. Doğal tonlardan parlak bitişlere farklı seçenekleri EVE Shop'ta inceleyin!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 100
 - [Kore Cilt Bakımı](https://www.eveshop.com.tr/collections/kore-cilt-bakimi): Kore cilt bakımı ürünleriyle günlük bakım rutininizi tamamlayın. Serum, tonik, maske ve nemlendirici seçeneklerini EVE Shop'ta inceleyin, hemen keşfedin!
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 125
 - [Parfüm İndirimi](https://www.eveshop.com.tr/collections/parfum-indirimi)
-  Updated: 2026-11-27T12:24:41Z
+  Updated: 2026-12-03T12:26:31Z
   Total Products: 26
 - [Beauty Girl Şampuan Mendili](https://www.eveshop.com.tr/collections/beauty-girl-sampuan-mendili)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-04T12:34:48Z
   Total Products: 2
 - [ANYONG](https://www.eveshop.com.tr/collections/anyong)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-06T12:26:14Z
   Total Products: 20
 - [Saç Boyalarında İndirim](https://www.eveshop.com.tr/collections/sac-boyalarinda-indirim)
-  Updated: 2026-11-29T12:27:20Z
+  Updated: 2026-12-03T12:26:41Z
   Total Products: 39
 - [Flormar İndirimi](https://www.eveshop.com.tr/collections/flormar-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 149
 - [Lirene İndirimi](https://www.eveshop.com.tr/collections/lirene-indirimi)
-  Updated: 2026-11-25T12:22:59Z
+  Updated: 2026-12-06T12:26:06Z
   Total Products: 14
 - [Maruderm İndirimi](https://www.eveshop.com.tr/collections/maruderm-indirimi)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-06T12:26:15Z
   Total Products: 100
 - [Pinkflash İndirimi](https://www.eveshop.com.tr/collections/pinkflash-indirimi)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T05:12:34Z
   Total Products: 103
 - [Sinoz İndirimi](https://www.eveshop.com.tr/collections/sinoz-indirimi)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-03T12:26:05Z
   Total Products: 14
 - [Premium Parfümler](https://www.eveshop.com.tr/collections/premium-parfumler)
-  Updated: 2026-11-30T06:32:27Z
+  Updated: 2026-12-04T12:34:44Z
   Total Products: 29
 - [Makyaj İndirimi](https://www.eveshop.com.tr/collections/makyaj-indirimi)
-  Updated: 2026-11-30T08:08:04Z
+  Updated: 2026-12-07T08:08:53Z
   Total Products: 1979
 - [Yüz Bakım İndirimi](https://www.eveshop.com.tr/collections/yuz-bakim-indirimi)
-  Updated: 2026-11-30T08:08:15Z
+  Updated: 2026-12-07T08:08:53Z
   Total Products: 533
 - [Saç Bakım İndirimi](https://www.eveshop.com.tr/collections/sac-bakim-indirimi)
-  Updated: 2026-11-30T00:07:54Z
+  Updated: 2026-12-07T00:08:48Z
   Total Products: 349
 - [Şampuan İndirimi](https://www.eveshop.com.tr/collections/sampuan-indirimi)
-  Updated: 2026-11-30T00:07:44Z
+  Updated: 2026-12-07T08:08:54Z
   Total Products: 300
 - [Deodorant İndirimi](https://www.eveshop.com.tr/collections/deodorant-indirimi)
-  Updated: 2026-11-30T08:08:05Z
+  Updated: 2026-12-07T08:08:54Z
   Total Products: 296
 - [Golden Rose Markalı Kalemlerde İndirim](https://www.eveshop.com.tr/collections/golden-rose-markali-kalemlerde-indirim)
-  Updated: 2026-11-29T12:27:32Z
+  Updated: 2026-12-07T00:08:49Z
   Total Products: 69
 - [Flormar Markalı Kalemlerde İndirim](https://www.eveshop.com.tr/collections/flormar-markali-kalemlerde-indirim)
-  Updated: 2026-11-29T12:27:34Z
+  Updated: 2026-12-07T00:08:49Z
   Total Products: 87
 - [Oje ve Tırnak Bakımda İndirim](https://www.eveshop.com.tr/collections/oje-ve-tirnak-bakimda-indirim)
   Updated: 2026-11-26T11:16:06Z
@@ -3081,23 +3052,23 @@
 - [Makyaj Kalemlerinde İndirim](https://www.eveshop.com.tr/collections/makyaj-kalemlerinde-indirim)
   Updated: 2026-11-26T11:18:32Z
   Total Products: 0
-- [29-30 Kasım İndirimi](https://www.eveshop.com.tr/collections/29-30-kasim-indirimi)
-  Updated: 2026-11-30T08:08:07Z
+- [29 Kasım-1 Aralık İndirimi](https://www.eveshop.com.tr/collections/29-30-kasim-indirimi)
+  Updated: 2026-12-07T08:08:56Z
   Total Products: 2660
 - [Vasaline Özel Fiyatlar](https://www.eveshop.com.tr/collections/vasaline-ozel-fiyatlar)
-  Updated: 2026-11-26T12:44:58Z
+  Updated: 2026-12-05T12:23:49Z
   Total Products: 5
 - [Kore Ürünleri](https://www.eveshop.com.tr/collections/kore-urunleri)
-  Updated: 2026-11-29T12:27:29Z
+  Updated: 2026-12-06T12:25:58Z
   Total Products: 14
 - [ROCHAS](https://www.eveshop.com.tr/collections/jill-sandler)
   Updated: 2026-11-27T11:27:13Z
   Total Products: 1
 - [TOMMY HILFIGER](https://www.eveshop.com.tr/collections/tommy-hilfiger)
-  Updated: 2026-11-30T06:33:00Z
+  Updated: 2026-12-01T16:54:06Z
   Total Products: 2
 - [JOOP](https://www.eveshop.com.tr/collections/joop-1)
-  Updated: 2026-11-27T11:27:36Z
+  Updated: 2026-12-04T12:34:44Z
   Total Products: 1
 - [BRUT](https://www.eveshop.com.tr/collections/brut)
   Updated: 2026-11-27T11:32:56Z
@@ -3105,6 +3076,132 @@
 - [JILL SANDLER](https://www.eveshop.com.tr/collections/jill-sandler-1)
   Updated: 2026-11-27T11:34:53Z
   Total Products: 2
+- [1 Aralık İndirimi](https://www.eveshop.com.tr/collections/1-aralik-indirimi)
+  Updated: 2026-12-07T08:09:03Z
+  Total Products: 4961
+- [Kapatıcılarda İndirim](https://www.eveshop.com.tr/collections/kapaticilarda-indirim)
+  Updated: 2026-12-07T05:12:19Z
+  Total Products: 88
+- [Dudak Makyajında İndirim](https://www.eveshop.com.tr/collections/dudak-makyajinda-indirim)
+  Updated: 2026-12-07T05:12:22Z
+  Total Products: 483
+- [Allıklarda İndirim](https://www.eveshop.com.tr/collections/alliklarda-indirim)
+  Updated: 2026-12-07T05:12:24Z
+  Total Products: 136
+- [Vücut Kremi ve Losyonlarında İndirim](https://www.eveshop.com.tr/collections/vucut-kremi-ve-losyonlarinda-indirim)
+  Updated: 2026-12-07T08:08:58Z
+  Total Products: 132
+- [Dudak Bakım İndirimi](https://www.eveshop.com.tr/collections/dudak-bakim-indirimi)
+  Updated: 2026-12-06T12:26:14Z
+  Total Products: 37
+- [Hijyenik Pedlerde İndirim](https://www.eveshop.com.tr/collections/hijyenik-pedlerde-indirim)
+  Updated: 2026-12-07T00:08:52Z
+  Total Products: 91
+- [Özel Fiyatlar](https://www.eveshop.com.tr/collections/ozel-fiyatlar)
+  Updated: 2026-12-06T12:26:10Z
+  Total Products: 20
+- [2-3 Aralık İndirimi](https://www.eveshop.com.tr/collections/2-3-aralik-indirimi)
+  Updated: 2026-12-07T08:08:58Z
+  Total Products: 953
+- [Makyajda İndirim](https://www.eveshop.com.tr/collections/makyajda-indirim)
+  Updated: 2026-12-07T08:09:10Z
+  Total Products: 1834
+- [Cilt Bakımda İndirim](https://www.eveshop.com.tr/collections/cilt-bakimda-indirim)
+  Updated: 2026-12-07T08:08:59Z
+  Total Products: 758
+- [Saç Bakımda İndirim](https://www.eveshop.com.tr/collections/sac-bakimda-indirim)
+  Updated: 2026-12-07T08:08:59Z
+  Total Products: 728
+- [Şampuanda İndirim](https://www.eveshop.com.tr/collections/sampuanda-indirim)
+  Updated: 2026-12-06T12:26:14Z
+  Total Products: 122
+- [Ağız Bakımda İndirim](https://www.eveshop.com.tr/collections/agiz-bakimda-indirim)
+  Updated: 2026-12-05T12:23:53Z
+  Total Products: 6
+- [Deodorantlarda İndirim](https://www.eveshop.com.tr/collections/deodorantlarda-indirim)
+  Updated: 2026-12-07T08:09:00Z
+  Total Products: 231
+- [Parfümlerde İndirim](https://www.eveshop.com.tr/collections/parfumlerde-indirim)
+  Updated: 2026-12-07T08:09:00Z
+  Total Products: 97
+- [Kişisel Bakımda İndirim](https://www.eveshop.com.tr/collections/kisisel-bakimda-indirim)
+  Updated: 2026-12-07T08:09:00Z
+  Total Products: 237
+- [Sağlık- Hijyen İndirimleri](https://www.eveshop.com.tr/collections/saglik-hijyen-indirimleri)
+  Updated: 2026-12-01T12:09:40Z
+  Total Products: 0
+- [Saç Boyası İndirimi](https://www.eveshop.com.tr/collections/sac-boyasi-indirimi)
+  Updated: 2026-12-05T12:24:03Z
+  Total Products: 51
+- [Saç Boyalarında İndirimler](https://www.eveshop.com.tr/collections/sac-boyalarinda-indirimler)
+  Updated: 2026-12-06T12:26:10Z
+  Total Products: 204
+- [Epilasyon İndirimi](https://www.eveshop.com.tr/collections/epilasyon-indirimi)
+  Updated: 2026-12-07T00:08:55Z
+  Total Products: 102
+- [Tek Fiyat 89TL](https://www.eveshop.com.tr/collections/tek-fiyat-89tl)
+  Updated: 2026-12-07T05:12:30Z
+  Total Products: 46
+- [Tek Fiyat 299TL](https://www.eveshop.com.tr/collections/tek-fiyat-299tl)
+  Updated: 2026-12-06T12:26:14Z
+  Total Products: 9
+- [Tek Fiyat 399TL](https://www.eveshop.com.tr/collections/tek-fiyat-399tl)
+  Updated: 2026-12-06T12:25:58Z
+  Total Products: 15
+- [Tek Fiyat 499TL](https://www.eveshop.com.tr/collections/tek-fiyat-499tl)
+  Updated: 2026-12-06T12:26:14Z
+  Total Products: 12
+- [Flormar Kalemler 199TL](https://www.eveshop.com.tr/collections/flormar-kalemler-199tl)
+  Updated: 2026-12-06T12:26:15Z
+  Total Products: 100
+- [Pinkflash Tek Fiyat 89TL](https://www.eveshop.com.tr/collections/pinkflash-tek-fiyat-89tl)
+  Updated: 2026-12-07T05:12:30Z
+  Total Products: 33
+- [4-6 Aralık İndirimi](https://www.eveshop.com.tr/collections/4-6-aralik-indirimi)
+  Updated: 2026-12-07T05:12:34Z
+  Total Products: 2430
+- [Saç Şekillendiricilerde İndirim](https://www.eveshop.com.tr/collections/sac-sekillendiricilerde-indirim)
+  Updated: 2026-12-03T06:27:54Z
+  Total Products: 0
+- [Saç Boyası Özel Fiyatlar](https://www.eveshop.com.tr/collections/sac-boyasi-ozel-fiyatlar)
+  Updated: 2026-12-03T06:28:58Z
+  Total Products: 0
+- [7-10 Aralık İndirimi](https://www.eveshop.com.tr/collections/7-10-aralik-indirimi)
+  Updated: 2026-12-07T05:12:22Z
+  Total Products: 934
+- [Özel Fiyatlar-1](https://www.eveshop.com.tr/collections/ozel-fiyatlar-1)
+  Updated: 2026-12-03T06:38:38Z
+  Total Products: 0
+- [6 Aralık Online Özel İndirim](https://www.eveshop.com.tr/collections/6-aralik-online-ozel-indirim)
+  Updated: 2026-12-07T08:09:15Z
+  Total Products: 4158
+- [Seçili Bepanhtol Ürünlerinde İndirim](https://www.eveshop.com.tr/collections/secili-bepanhtol-urunlerinde-indirim)
+  Updated: 2026-12-05T12:24:07Z
+  Total Products: 9
+- [LONGCHAMP](https://www.eveshop.com.tr/collections/longchamp)
+  Updated: 2026-12-06T12:26:14Z
+  Total Products: 11
+- [Ev Bakımda İndirim](https://www.eveshop.com.tr/collections/ev-bakimda-indirim)
+  Updated: 2026-12-07T00:08:56Z
+  Total Products: 50
+- [Parfüm-Deodorant İndirimi](https://www.eveshop.com.tr/collections/parfum-deodorant-indirimi)
+  Updated: 2026-12-07T08:09:02Z
+  Total Products: 302
+- [Maybelline ve Loreal Paris Makyaj İndirimi](https://www.eveshop.com.tr/collections/maybelline-ve-loreal-paris-makyaj-indirimi)
+  Updated: 2026-12-07T09:02:46Z
+  Total Products: 1355
+- [Garnier ve Loreal Paris Cilt Bakım İndirimi](https://www.eveshop.com.tr/collections/garnier-ve-loreal-paris-cilt-bakim-indirimi)
+  Updated: 2026-12-07T09:03:01Z
+  Total Products: 363
+- [Excellence ve Garnier Boyalarda İndirim](https://www.eveshop.com.tr/collections/excellence-ve-garnier-boyalarda-indirim)
+  Updated: 2026-12-07T09:02:57Z
+  Total Products: 98
+- [Elseve İndirimi](https://www.eveshop.com.tr/collections/elseve-indirimi)
+  Updated: 2026-12-07T09:02:38Z
+  Total Products: 135
+- [Kargo Bedava - Loreal](https://www.eveshop.com.tr/collections/kargo-bedava-loreal)
+  Updated: 2026-12-07T06:20:48Z
+  Total Products: 0
 
 ## Blogs
 
@@ -3449,8 +3546,8 @@
   Updated: 2026-09-23T06:49:07Z
 - [PinkFlash Mağazalar](https://www.eveshop.com.tr/pages/pink-flash-stores)
   Updated: 2026-07-21T14:38:18Z
-- [EVE KART +’A ÖZEL](https://www.eveshop.com.tr/pages/eve-kart-artiya-ozel): 
-  Updated: 2026-10-15T06:51:23Z
+- [EVE KART +’A ÖZEL](https://www.eveshop.com.tr/pages/eve-kart-artiya-ozel): .eve-loyalty { --pink: #ec2d78; color: #34313a; max-width: 1180px; margin: 0 auto; padding: 28px; background: linear-gradient(135deg,#fff5f9,#fde8f...
+  Updated: 2026-11-30T10:13:47Z
 - [Kişisel Veri İhlali Hakkında Duyuru](https://www.eveshop.com.tr/pages/kisisel-veri-ihlali-hakkinda-duyuru): Değerli Müşterimiz, 15-18 Ağustos 2026 tarihlerinde Ticimax Bilişim Teknolojileri A.Ş. sistemlerinde yaşanan bilgi güvenliği olayı nedeniyle ad-soy...
   Updated: 2026-09-24T17:28:32Z
 - [Eve Müşterilerine Özel Hesap.com Üyelik Kampanyası](https://www.eveshop.com.tr/pages/eve-musterilerine-ozel-hesap-com-uyelik-kampanyasi): Hesap.com hediye çeki kullanım koşulları: Hediye çekleri sadece Eve mağazalarında kullanılabilir. Hediye çekini kullanmak için kasada; SMS ile gele...
