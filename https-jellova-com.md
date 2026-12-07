@@ -6,7 +6,7 @@
 - Timezone: Asia/Shanghai
 - Created At: 2026-04-09T01:33:29Z
 - Contact Email: support@jellova.com
-- Updated At: 2026-11-30T00:28:38.252Z
+- Updated At: 2026-12-07T00:32:08.924Z
 
 ## Products
 
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0766/0408/0317/files/Keychain_003.webp?v=1776678818
   Price: $16.99 USD
 - [Y2K Digital Pet Bag Charm – Cute Keychain No.4 | Jellova](https://jellova.com/products/keychain-004): Y2K-inspired multi-element bag charm featuring a nostalgic digital pet design. This edgy yet cute keychain blends sweet-cool aesthetics with niche subculture vibes—perfect for elevating your bag with a trendy, Miu-style statement.
-  Updated: 2026-09-24T02:51:39Z
+  Updated: 2026-12-04T21:14:16Z
   Vendor: JELLOVA
   Product Type: 
   Availability: Available
@@ -321,7 +321,7 @@
   Image: https://cdn.shopify.com/s/files/1/0766/0408/0317/files/StrawberryJellyShoulderBag_5.webp?v=1782877575
   Price: $68.00 USD
 - [Croc Jelly Firkin Bag TPU | The Original Jelly Firkin](https://jellova.com/products/croc-jelly-firkin-bag-tpu): Croc jelly firkin bag made from premium TPU with a translucent crocodile texture. A Y2K statement tote that’s lightweight, stylish, and easy to clean.
-  Updated: 2026-11-28T01:33:26Z
+  Updated: 2026-12-06T04:37:45Z
   Vendor: JELLOVA
   Product Type: Firkin Bag
   Availability: Available
@@ -374,7 +374,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Snow Leopard Jelly Firkin Bag – Clear Snow Leopard Print Tote | Jellova](https://jellova.com/products/snow-leopard-jelly-firkin-bag): Snow leopard jelly Firkin bag: a clear, embossed snow-leopard-print PVC tote in a Birkin-style shape. Vegan, water-resistant, Y2K. Med $138 · Large $168.
-  Updated: 2026-11-24T16:05:46Z
+  Updated: 2026-11-30T04:33:39Z
   Vendor: JELLOVA
   Product Type: Firkin Bag
   Availability: Available
@@ -410,21 +410,21 @@
     Availability: Available
     Price: $158.00 USD
 - [Mustard Yellow Leather Firkin Bag | Large Vintage Leather Bag](https://jellova.com/products/mustard-yellow-leather-firkin-bag): Shop our mustard yellow leather Firkin bag — a soft, slouchy top-handle tote with belt straps, turn-lock closure and antique brass hardware.
-  Updated: 2026-11-28T23:46:36Z
+  Updated: 2026-12-04T20:42:35Z
   Vendor: JELLOVA
   Product Type: Firkin Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0766/0408/0317/files/MustardYellowLeatherFirkinBag_1.png?v=1789120903
   Price: $158.00 USD
 - [Black Leather Firkin Bag | Large Vintage Leather Bag](https://jellova.com/products/black-leather-firkin-bag): Shop the Black Leather Firkin Bag by JELLOVA. Soft uncoated cowhide tote that fits a 16" laptop, 15.7 × 6.3 × 11.8". Worldwide shipping.
-  Updated: 2026-11-27T20:35:36Z
+  Updated: 2026-12-03T01:41:47Z
   Vendor: JELLOVA
   Product Type: Firkin Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0766/0408/0317/files/BlackLeatherjellyFirkinBag_1.png?v=1789447674
   Price: $158.00 USD
 - [Chestnut Brown Leather Firkin Bag | Laptop Tote | JELLOVA](https://jellova.com/products/chestnut-brown-leather-firkin-bag): Shop the Chestnut Brown Leather Firkin Bag by JELLOVA. Warm brown uncoated cowhide tote that fits a 16" laptop. 15.7 × 6.3 × 11.8". Worldwide shipping.
-  Updated: 2026-10-29T16:10:25Z
+  Updated: 2026-12-03T21:28:07Z
   Vendor: JELLOVA
   Product Type: Firkin Bag
   Availability: Available
@@ -446,7 +446,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Watermelon Red Jelly Firkin Bag – Large PVC Tote | JELLOVA](https://jellova.com/products/watermelon-red-jelly-firkin-bag-1): Shop the Watermelon Red Jelly Firkin Bag: a bold translucent 3mm PVC tote in a roomy 40 cm Large size. Water-resistant and structured. Ships worldwide.
-  Updated: 2026-11-27T21:49:07Z
+  Updated: 2026-12-04T10:40:49Z
   Vendor: JELLOVA
   Product Type: Firkin Bag
   Availability: Available
@@ -468,7 +468,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Jelly Shoulder Firkin Bag – Clear PVC, 7 Colors | JELLOVA](https://jellova.com/products/jelly-jpg-shoulder-firkin-2): Shop the Jelly Shoulder Firkin Bag: a translucent 3mm PVC shoulder bag in 7 candy colors. Water-resistant, structured and hands-free. Ships worldwide.
-  Updated: 2026-11-26T13:05:35Z
+  Updated: 2026-12-06T09:24:35Z
   Vendor: JELLOVA
   Product Type: JPG Shoulder Birkin
   Availability: Available
@@ -509,7 +509,7 @@
   Image: https://cdn.shopify.com/s/files/1/0766/0408/0317/files/MauveLeatherFirkinBag_4.png?v=1789717657
   Price: $158.00 USD
 - [Wineberry Red Leather Firkin Bag | Leather Tote | JELLOVA](https://jellova.com/products/burgundy-leather-firkin-bag): Shop the Wineberry Red Leather Firkin Bag by JELLOVA. Deep wine red uncoated cowhide with gold hardware, fits a 16" laptop. 15.7 × 6.3 × 11.8". Worldwide shipping.
-  Updated: 2026-11-25T03:16:16Z
+  Updated: 2026-12-04T21:14:17Z
   Vendor: JELLOVA
   Product Type: Firkin Bag
   Availability: Available
@@ -575,31 +575,31 @@
 ## Collections
 
 - [JELLOVA FIRKIN BAGS](https://jellova.com/collections/frontpage): Shop Jellova's jelly firkin bags – translucent Y2K jelly totes in candy colors, structured 3mm vegan PVC. Sizes S/M/L from $78. Worldwide shipping to Australia, US & UK.
-  Updated: 2026-11-29T12:23:10Z
+  Updated: 2026-12-06T12:22:49Z
   Total Products: 53
 - [ACCESSORIES](https://jellova.com/collections/accessories): Finish your look with Jellova accessories — jelly bag charms, keychains and add-ons for your jelly firkin bag. Y2K candy aesthetic, worldwide shipping from $78.
-  Updated: 2026-10-07T11:21:11Z
+  Updated: 2026-12-05T12:23:56Z
   Total Products: 5
 - [LIMITED SERIES](https://jellova.com/collections/limited-edition-floral-series): Jellova's Limited Floral Series — clear jelly shoulder firkin bags with pressed-floral detail. Medium, structured vegan PVC, $108. Limited stock, ships worldwide.
-  Updated: 2026-11-25T12:19:39Z
+  Updated: 2026-12-01T12:27:32Z
   Total Products: 10
 - [BEST SELLERS](https://jellova.com/collections/best-sellers): Jellova best sellers — our most-loved jelly firkin bags and jelly shoes in candy Y2K shades. Shop the top translucent totes from $78. Worldwide shipping.
-  Updated: 2026-11-28T12:20:25Z
+  Updated: 2026-12-06T12:22:49Z
   Total Products: 33
 - [JELLY SHOULDER BAGS](https://jellova.com/collections/jpg-jelly-shoulder-birkin): The Jelly JPG Shoulder Birkin — a clear Y2K jelly bag with a shoulder strap and structured silhouette. Vegan PVC, $88. Jellova's newest series, shipping worldwide.
-  Updated: 2026-11-27T12:19:07Z
+  Updated: 2026-12-06T12:22:49Z
   Total Products: 4
 - [JELLY SHOES](https://jellova.com/collections/jelly-shoes)
   Updated: 2026-10-30T11:16:57Z
   Total Products: 1
 - [JELLY FIRKIN BAGS](https://jellova.com/collections/jelly-bags): Jellova is the home of the original jelly firkin bag — clear Y2K candy totes, jelly shoes and bag charms. Vegan PVC, sizes S–L, worldwide shipping from $78.
-  Updated: 2026-11-29T12:23:10Z
+  Updated: 2026-12-06T12:22:49Z
   Total Products: 53
 - [JELLY SHOES](https://jellova.com/collections/jelly-shoes-1): Jellova jelly shoes — soft PVC kitten-heel thong sandals with a 2-inch lift and all-day comfort. Candy shades to match your jelly firkin bag. Ships worldwide.
   Updated: 2026-10-30T11:16:57Z
   Total Products: 1
 - [LEATHER FIRKIN BAGS](https://jellova.com/collections/leather-firkin-bags): Shop leather Firkin bags at Jellova — slouchy and structured top-handle totes in real leather, with belt straps, turn-lock closures and brass hardware.
-  Updated: 2026-11-28T12:20:25Z
+  Updated: 2026-12-05T12:23:56Z
   Total Products: 13
 
 ## Blogs
