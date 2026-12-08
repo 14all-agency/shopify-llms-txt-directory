@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-04-21T18:24:19Z
 - Contact Email: Jewelryluxeus@gmail.com
-- Updated At: 2026-12-01T00:28:20.376Z
+- Updated At: 2026-12-08T00:35:11.675Z
 
 ## Products
 
@@ -1273,8 +1273,8 @@
   - [Oval / Pack 5](https://jewelryluxeus.shop/products/a-piece-of-my-heart-memorial-personalized-memorial-garden-slate-hook-sympathy-gift-for-pet-owners-pet-lovers?variant=54971470807364)
     Availability: Available
     Price: $84.72 USD
-- [Home Is Where We Park It You And Me And The Dogs - Gift For Camping Lovers - Personalized Doormat Rug](https://jewelryluxeus.shop/products/home-is-where-we-park-it-you-and-me-and-the-dogs-gift-for-camping-lovers-personalized-doormat): Personalized Doormat is a great gift choice to your friend and family on any occasion: Christmas, Birthday, Valentine's Day, Father’s Day, Mother's Day, Anniversary or Graduation, etc.Message: "Home is where we park itYou & me and the dogs".Description: Rubber Base Doormat is made from luxurious plush velour and features a premium heat dye sublimation print for long-lasting color vibrancy. The underside is constructed from high-quality rubber for a non-slip grip and extra durability. Rugs arrive vacuumed sealed for protection during the shipping process – once opened rugs may take up to 24 hours to lay flat. We recommend a light vacuuming of the rug to assist in the settling process. Available in Size: M: 16 x 24 in L: 18 x 30 in Due to manual measurement, some difference is unavoidable. Please be tolerant!PERSONALIZATION: Please complete fields required to customize options (Name/Characteristics) and recheck carefully all the customized options. Text: Standard English excluding special characters, emojis to ensure the best looking. Characteristics: Pick one-by-one options that match your description.
-  Updated: 2026-11-13T15:39:23Z
+- [Home Is Where We Park It Doormat](https://jewelryluxeus.shop/products/home-is-where-we-park-it-you-and-me-and-the-dogs-gift-for-camping-lovers-personalized-doormat): Personalized doormat made from luxurious plush velour with a rubber base and a non-slip grip, by Inkedjoy. In sizes 16x24in and 18x30in.
+  Updated: 2026-12-07T06:06:46Z
   Vendor: Inkedjoy
   Product Type: 
   Availability: Available
@@ -1594,8 +1594,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/customzied_mockup_db17384b-0df1-4a81-82ba-9b7c17817d4c.jpg?v=1749312952
     Price: $46.54 USD
-- [Personalized Chef's cutting board](https://jewelryluxeus.shop/products/personalized-chefs-cutting-board): Introducing the newly crafted hardwood cutting boards made especially with the cooking enthusiast in mind. Perfect for any recipe, from grandma’s famous lasagna to some freshly baked cookies, this board has got you covered. The best part? You’re never running out of space! It comes in two sizes 15" x 7" and 11.5" x 5.5" for all your chopping needs. And it gets better - we guarantee you are receiving nothing but good ol’ American craftsmanship, since this cutting board is proudly made here in the USA from 100% American hardwood. Surprise your special someone with the perfect gift - or treat yourself to one! Put your mind at ease knowing that when it comes to prepping meals, nothing beats a trusty hardwood cutting board.
-  Updated: 2026-11-06T09:34:55Z
+- [Personalized Chef's cutting board](https://jewelryluxeus.shop/products/personalized-chefs-cutting-board): Hardwood cutting board made with the cooking enthusiast in mind. Available in two sizes, 15" x 7" and 11.5" x 5.5", from Maple or Walnut wood.
+  Updated: 2026-12-01T19:47:41Z
   Vendor: teelaunch
   Product Type: Kitchenware
   Availability: Available
@@ -1955,8 +1955,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/1a1679cbb0f1f3107cb7ed0c47c84448_03725b5a-d7fc-4e6d-87b5-30adb6027233.png?v=1750062602
     Price: $51.40 USD
-- [Glass Cutting Boards Kitchen – “The Best of Times Are Always Found When Family and Friends Gather Round”](https://jewelryluxeus.shop/products/glass-cutting-boards-kitchen): Make every meal prep special with our durable tempered glass cutting board, designed to brighten your kitchen and bring loved ones together. Featuring a smooth, non-porous surface, it’s easy to clean and perfect for chopping fruits, veggies, and more. Celebrate the joy of cooking and gathering with a kitchen essential that’s as stylish as it is functional. Indulge in sophistication with our premium Glass Cutting Boards Kitchen. Crafted from durable tempered glass, perfect for elegant food prep. This 8x11 in. clear glass cutting board features rubber feet for solid gripping for added safety. Wipe clean with a damp cloth and let it air dry. Shipped in a cardboard box. “Where Every Chop Creates Memories.” “Gather, Prep, and Celebrate Together.” “Cutting Boards Made for Family Moments.” “Cook, Share, and Savor the Best Times.” “The Heart of Your Kitchen Gatherings.”
-  Updated: 2026-11-06T09:35:00Z
+- [Glass Cutting Boards Kitchen](https://jewelryluxeus.shop/products/glass-cutting-boards-kitchen): Durable tempered glass cutting board featuring a smooth surface and rubber feet, from JewelryLuxeUS.store. In sizes 8x11 in and 11x15 in.
+  Updated: 2026-12-07T06:06:44Z
   Vendor: JewelryLuxeUS.store
   Product Type: 
   Availability: Available
@@ -2513,7 +2513,14 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/mockup-1751721423698.png?v=1751721530
     Price: $49.95 USD
-[List Continued](https://jewelryluxeus.shop/a/llms-agent/llms.txt?shop=tpr0h9-ns.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTE4NDMwNTY1MjAzNiwibGFzdF92YWx1ZSI6IjE1MTg0MzA1NjUyMDM2In0%3D)
+- [Personalized Wooden Photo Music Box Custom Heart Music Box Gift for Mother](https://jewelryluxeus.shop/products/personalized-wooden-photo-music-box-custom-heart-music-box-gift-for-mother-1): A Timeless Treasure, Uniquely YoursCreate a one-of-a-kind keepsake with our Digital Music Box, designed to play any audio file, from cherished voice recordings to hard-to-find tunes. Fusing exquisite wooden artistry with technology, this music box is a heartfelt and unforgettable gift for Mother's Day.Key Features: Play any audio file: Convert a special song, a beloved tune (e.g., Halo, One Piece), or a voice recording from a loved one **New** Record Your Voice: With a simple button press, gift a piece of your heart by recording sentimental messages or soothing lullabies, allowing your loved ones to hear them every time they open this enchanting box. Unique and meaningful: Our most customizable product, tailored to create a truly personal experience Built-In Long-Lasting Battery: Play up to an hour of uninterrupted music on a full charge. Simply connect your Harmonic Keepsake to the provided charging cable for 2 hours, and it's ready to resonate once more Portability & Versatility: Its compact design permits you to carry the magic of music and personalization wherever you go. Place it on a shelf or bedside table, or take it along for a comforting ambiance or a heartwarming surprise
+  Updated: 2026-11-22T18:58:57Z
+  Vendor: Inkedjoy
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/0bb4f4a3-bbba-41cc-b19d-b547872f082a-0_7e2fdb2d-0551-46cf-8a99-c6b4a3933d5f.jpg?v=1751877848
+  Price: $36.14 USD
+[List Continued](https://jewelryluxeus.shop/a/llms-agent/llms.txt?shop=tpr0h9-ns.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTE4NTk2MzI1NDA4NCwibGFzdF92YWx1ZSI6IjE1MTg1OTYzMjU0MDg0In0%3D)
 
 ## Collections
 
@@ -2521,17 +2528,17 @@
   Updated: 2026-11-10T06:51:07Z
   Total Products: 91
 - [Necklaces](https://jewelryluxeus.shop/collections/necklace): Shop personalized necklaces in sterling silver, gold, and rose gold. Memorial pendants, name necklaces, and custom engravings — meaningful jewelry for every moment.
-  Updated: 2026-11-27T12:31:12Z
+  Updated: 2026-12-06T09:34:28Z
   Total Products: 250
 - [Rings](https://jewelryluxeus.shop/collections/ring): Shop personalized and memorial rings in gold, silver, and platinum. Engravable bands, gemstone rings, and custom designs for every meaningful occasion.
-  Updated: 2026-11-06T09:34:39Z
+  Updated: 2026-12-06T09:34:30Z
   Total Products: 2
 - [Earrings](https://jewelryluxeus.shop/collections/earrings): Shop elegant earrings in sterling silver, gold, and platinum. Studs, hoops, and personalized memorial earrings for every style and occasion.
   Updated: 2026-11-22T18:57:11Z
   Total Products: 7
 - [Custom Gifts](https://jewelryluxeus.shop/collections/custom-gifts): Find the perfect personalized gift — engraved jewelry, memorial keepsakes, and custom pieces for birthdays, anniversaries, and remembrance. Ships ready to gift.
-  Updated: 2026-11-29T14:57:14Z
-  Total Products: 354
+  Updated: 2026-12-06T09:44:06Z
+  Total Products: 358
 - [Keychains](https://jewelryluxeus.shop/collections/keychains): Shop personalized engraved keychains — custom names, dates, and messages. Meaningful memorial keepsakes and unique gifts for every occasion.
   Updated: 2026-11-22T18:57:08Z
   Total Products: 17
@@ -2542,17 +2549,17 @@
   Updated: 2026-11-22T18:58:48Z
   Total Products: 10
 - [All Products](https://jewelryluxeus.shop/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront. - JewelryLuxeUS.Shop
-  Updated: 2026-11-29T15:22:22Z
-  Total Products: 1096
+  Updated: 2026-12-06T09:44:06Z
+  Total Products: 1105
 - [Candles](https://jewelryluxeus.shop/collections/candles): Shop hand-poured soy candles in calming and uplifting scents. Meaningful memorial gifts and luxury home accessories — perfect for gifting or personal comfort.
-  Updated: 2026-11-10T06:50:51Z
+  Updated: 2026-12-06T09:34:26Z
   Total Products: 29
 - [A Piece of Them, Always With You](https://jewelryluxeus.shop/collections/memorial-jewelry): Shop memorial jewelry and personalized remembrance keepsakes — engraved necklaces, rings, and gifts to honor a loved one. Meaningful pieces crafted with care.
   Updated: 2026-11-22T18:57:11Z
   Total Products: 166
 - [Christmas](https://jewelryluxeus.shop/collections/seasonal-and-holiday): Shop personalized Christmas gifts — custom jewelry, memorial keepsakes, and engraved pieces. Meaningful holiday gifts for the people you love most.
-  Updated: 2026-11-29T15:22:52Z
-  Total Products: 385
+  Updated: 2026-12-05T13:11:40Z
+  Total Products: 393
 - [Bracelets](https://jewelryluxeus.shop/collections/bracelets): Shop personalized bracelets in sterling silver, gold, and rose gold. Memorial charm bracelets, engraved bangles, and custom designs for every occasion.
   Updated: 2026-11-22T18:57:14Z
   Total Products: 9
@@ -2560,8 +2567,8 @@
   Updated: 2026-11-22T18:57:05Z
   Total Products: 2
 - [Plates](https://jewelryluxeus.shop/collections/jewelry-dish): Wedding Plates, Christmas plates, Anniversary Plates
-  Updated: 2026-11-29T15:22:52Z
-  Total Products: 107
+  Updated: 2026-12-06T09:44:06Z
+  Total Products: 108
 - [Wedding & Anniversary Gifts](https://jewelryluxeus.shop/collections/wedding-anniversary): Discover the epitome of elegance and timeless romance with our exclusive Wedding and Anniversary Collection. Meticulously curated to celebrate the most cherished milestones, this collection embodies sophistication and grace, offering a stunning array of pieces designed to commemorate love's most beautiful moments. Our Wedding Collection features an exquisite selection of bridal jewelry, including luminous diamond necklaces, delicately crafted earrings, and statement bracelets that perfectly complement the radiance of a bride's special day. Each piece is thoughtfully designed to capture the essence of true love, ensuring that every bride feels extraordinary as she walks down the aisle. Our collection also offers a range of elegant accessories for the groom, from classic cufflinks to sophisticated tie clips, each piece crafted to add a touch of refinement to his wedding attire. Celebrate enduring love with our Anniversary Collection, where every piece tells a story of commitment and devotion. From intricately designed rings symbolizing everlasting bonds to elegant pendants and bracelets that mark years of cherished memories, this collection is a testament to love that grows stronger with each passing year. Choose from an array of precious metals and gemstones, each expertly crafted to honor the unique journey of every couple. Whether you are planning a wedding or celebrating an anniversary, our collection offers timeless pieces that will be treasured for a lifetime. Embrace the beauty of love with our Wedding and Anniversary Collection, where every piece is a testament to the elegance and enduring nature of true romance. - JewelryLuxeUS.Shop
   Updated: 2026-11-22T18:57:05Z
   Total Products: 76
@@ -2575,20 +2582,20 @@
   Updated: 2026-11-24T11:20:01Z
   Total Products: 226
 - [Kitchen](https://jewelryluxeus.shop/collections/kitchen)
-  Updated: 2026-11-29T15:22:52Z
-  Total Products: 431
+  Updated: 2026-12-06T09:44:06Z
+  Total Products: 435
 - [Wall Art](https://jewelryluxeus.shop/collections/wall-art)
   Updated: 2026-11-10T06:49:53Z
   Total Products: 107
 - [Jewelry](https://jewelryluxeus.shop/collections/jewelry)
-  Updated: 2026-11-27T12:31:12Z
+  Updated: 2026-12-06T09:34:28Z
   Total Products: 291
 - [Napkins, Towels, Table Runners](https://jewelryluxeus.shop/collections/napkins)
   Updated: 2026-11-10T06:51:11Z
   Total Products: 90
 - [Seasonal & Holidays](https://jewelryluxeus.shop/collections/seasonal-holidays)
-  Updated: 2026-11-29T15:22:52Z
-  Total Products: 458
+  Updated: 2026-12-05T13:11:40Z
+  Total Products: 466
 - [Ornaments](https://jewelryluxeus.shop/collections/ornaments)
   Updated: 2026-11-13T09:45:22Z
   Total Products: 47
@@ -2597,6 +2604,9 @@
   Total Products: 29
 - [Laundry Baskets](https://jewelryluxeus.shop/collections/laundry-baskets)
   Updated: 2026-11-10T06:52:23Z
+  Total Products: 5
+- [Digital Prints](https://jewelryluxeus.shop/collections/editable-digital-prints): Explore editable digital prints to customize for your creative projects. Find designs to make your own, with editing and printing details on each product.
+  Updated: 2026-12-05T13:11:40Z
   Total Products: 5
 
 ## Blogs
@@ -2642,7 +2652,7 @@
 ## Policies
 
 - [Privacy Policy](https://jewelryluxeus.shop/policies/privacy-policy)
-  Updated: 2026-10-31T19:24:14Z
+  Updated: 2026-12-03T09:01:15Z
 - [Shipping Policy](https://jewelryluxeus.shop/policies/shipping-policy)
   Updated: 2026-08-21T15:10:05Z
 - [Refund Policy](https://jewelryluxeus.shop/policies/refund-policy)
