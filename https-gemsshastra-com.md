@@ -16,7 +16,7 @@ We place strong emphasis on authenticity, quality, transparency, and appropriate
 - Contact Email: gems.shastra@gmail.com
 - Contact Phone: +91 9315335479
 - Address: East patel nagar, Delhi, 110008
-- Updated At: 2026-12-01T01:12:42.273Z
+- Updated At: 2026-12-08T01:18:28.859Z
 
 ## Products
 
