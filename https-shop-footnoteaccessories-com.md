@@ -12,7 +12,7 @@ The storefront is available at two mirrored domains: footnoteaccessories.co (pri
 - Timezone: America/New_York
 - Created At: 2025-01-03T03:41:48Z
 - Contact Email: Service@futuragear.com
-- Updated At: 2026-12-01T00:39:15.334Z
+- Updated At: 2026-12-08T00:45:14.245Z
 
 ## Collections
 
@@ -26,7 +26,7 @@ The storefront is available at two mirrored domains: footnoteaccessories.co (pri
   Updated: 2026-10-08T14:07:30Z
   Total Products: 1
 - [Accessories for Your Phone](https://shop.footnoteaccessories.com/collections/gadgets): Discover the best phone accessories to protect, personalize, and improve your smartphone experience. Explore cases, chargers, and more.
-  Updated: 2026-10-08T14:07:54Z
+  Updated: 2026-12-05T17:37:45Z
   Total Products: 6
 - [Cool Gadgets from Our Partners](https://shop.footnoteaccessories.com/collections/cool-gadgets-from-our-partners): Explore the coolest gadgets from our partners offering innovative, fun, and practical devices to enhance your daily life.
   Updated: 2026-08-29T01:27:38Z
@@ -35,7 +35,7 @@ The storefront is available at two mirrored domains: footnoteaccessories.co (pri
   Updated: 2026-10-08T14:07:37Z
   Total Products: 1
 - [Artisan 3-in-1 Wireless Charger](https://shop.footnoteaccessories.com/collections/artisan-3-in-1-wireless-charger): Discover the Artisan wireless charger with 3-in-1 functionality for seamless, fast charging of your devices in one elegant station.
-  Updated: 2026-10-08T14:07:54Z
+  Updated: 2026-12-05T17:37:45Z
   Total Products: 3
 - [Wallets, Card Holders by ROUGHCLOUD](https://shop.footnoteaccessories.com/collections/wallets-card-holders-by-roughcloud): Discover premium wallets by ROUGHCLOUD. Stylish, durable wallets and card holders designed for everyday use. Shop quality wallets now.
   Updated: 2026-10-08T14:07:35Z
@@ -44,7 +44,7 @@ The storefront is available at two mirrored domains: footnoteaccessories.co (pri
   Updated: 2026-07-24T14:56:13Z
   Total Products: 0
 - [New! Shopify performance sharing is now turned on](https://shop.footnoteaccessories.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature  - Footnote Accessories Co.
-  Updated: 2026-10-08T14:55:51Z
+  Updated: 2026-12-05T17:37:45Z
   Total Products: 16
 
 ## Blogs
