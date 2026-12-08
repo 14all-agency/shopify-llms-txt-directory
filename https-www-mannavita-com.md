@@ -6,33 +6,33 @@
 - Timezone: Europe/Budapest
 - Created At: 2025-01-01T16:12:33Z
 - Contact Email: mannavita@mannavita.com
-- Updated At: 2026-12-01T00:21:10.347Z
+- Updated At: 2026-12-08T00:27:07.621Z
 
 ## Products
 
 - [Mannavita Multi collagen powder • Unflavored • 450g](https://www.mannavita.com/products/multi-collagen-unflavored): Mannavita Multi Collagen Powder combines the strength of 5 types of collagen. It contains Type I, II, III, V, and X collagen. • It includes all important types of collagen in a hydrolyzed form, in proportions that our body can best utilize. • It ensures a daily intake of 15 grams (a large dose) of collagen. • Mix 1 serving with liquid using the scoop attached to the product, twice daily. 1 scoop contains 7.5 grams of collagen.
-  Updated: 2026-11-30T16:17:22Z
+  Updated: 2026-12-07T21:17:22Z
   Vendor: First available: May 2019
   Product Type: Collagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/multi-collagen-1500-4.jpg?v=1754654249
   Price: €43.70 EUR
 - [IMUNEX algae complex • with 5 algae • 180 capsules](https://www.mannavita.com/products/imunex-algae-complex): The Imunex Algae Complex combines the power of 5 algae. It contains Spirulina, Chlorella, L. coralloides, H. pluvialis, and Kelp. It is a superfood rich in vitamins, minerals, and polyphenols. • With the daily dose, you can consume 9 mg of astaxanthin derived from a volcanic environment. • If you are consuming an algae supplement for the first time, gradually increase the recommended daily dose weekly. • With Imunex algae, you can always face tomorrow in excellent shape.
-  Updated: 2026-11-21T08:10:34Z
+  Updated: 2026-12-07T14:30:27Z
   Vendor: First available: September 2009
   Product Type: Algae
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/imunex-algae-complex-1500-2.jpg?v=1754654269
   Price: €38.70 EUR
 - [Mannavita fresh pure royal jelly • 2.2% 10-HDA • 100g](https://www.mannavita.com/products/royal-jelly-pure-22-10hda-100): Mannavita Royal Jelly contains 2.2% 10-HDA, which is considered a high concentration. Royal jelly contains over 250 biologically active components. Fresh pure royal jelly is a true superfood. • Recommended daily intake: 0.5-2 grams in the morning on an empty stomach, approximately every 24 hours. Maximum daily dose: 4-5 grams. • Royal jelly is exclusively the food of the queen bee in the hive and one of the most complex and nourishing substances in nature.
-  Updated: 2026-11-30T04:38:26Z
+  Updated: 2026-12-06T18:30:28Z
   Vendor: First available: December 2010
   Product Type: Royal Jelly
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/mannavita-royal-jelly-22-100.jpg?v=1754654296
   Price: €41.70 EUR
 - [ElektronyK+ electrolyte powder with 1000 mg potassium • 322g](https://www.mannavita.com/products/elektronyk-electrolyte-powder-322g): ElektronyK+ provides a daily intake of 1000 mg potassium from potassium citrate. It ensures a high dose intake of essential trace minerals: zinc, iodine, copper, selenium, chromium, and manganese. • Mix one scoop with 2-3 dl of water or orange juice and drink it. • If you haven’t consumed high doses of elektrolytes and trace minerals drink powders before, we recommend drinking it slowly over 15-20 minutes for the first few times.
-  Updated: 2026-11-21T08:10:35Z
+  Updated: 2026-12-03T16:57:17Z
   Vendor: First available: February 2019
   Product Type: Potassium
   Availability: Available
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/elektronyk-piros-402g.jpg?v=1795522457
   Price: €38.70 EUR
 - [CARDIO Balance blood pressure complex • 120 capsules](https://www.mannavita.com/products/cardio-balance): Cardio Balance is an herbal complex containing 6 natural ingredients. • Its active ingredients are hibiscus flower extract, olive leaf extract, garlic extract, the amino acid arginine, nattokinase enzyme, and shilajit extract. • For maximal results, take 2 capsules in the morning and 2 capsules in the afternoon, 30 minutes before meals or 2 hours after meals. • For preventive purposes: 1-2 capsules daily, 30 minutes before meals or 2 hours after meals.
-  Updated: 2026-11-27T17:43:37Z
+  Updated: 2026-12-06T10:58:02Z
   Vendor: First available: February 2024
   Product Type: Hibiscus
   Availability: Available
@@ -74,7 +74,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/colonum-capsules-1500.jpg?v=1754656884
   Price: €31.70 EUR
 - [Hyalura 600 mg hyaluronic acid + collagen capsules • 60 pcs.](https://www.mannavita.com/products/hyalura-hyaluronic-acid-complex): With Hyalura, you can effectively replenish Hyaluronic acid. • Take 2 capsules daily, during meals. • The absorption of hyaluronic acid is supported by the collagen, vitamin C, zinc, and biotin it contains. • Due to external environmental factors and aging, our Hyaluronic acid reserves drastically decrease over time. • Hyaluronic acid is responsible for maintaining the moisture and health of the hair, eyes, lips and gums.
-  Updated: 2026-10-31T09:31:37Z
+  Updated: 2026-12-02T11:05:32Z
   Vendor: First available: April 2022
   Product Type: Hyaluronic acid
   Availability: Available
@@ -95,7 +95,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/mega-krill-oil-1500_0aaa412c-c6ce-4ed3-a8aa-add05b939352.jpg?v=1754656957
   Price: €28.70 EUR
 - [Mannavita fresh pure royal jelly • 2.2% 10-HDA • 40g](https://www.mannavita.com/products/royal-jelly-pure-22-10hda-40): Mannavita's fresh, pure royal jelly has already helped more than 100,000 people since 2010. • One of royal jelly’s unique characteristics is its rapid and efficient absorption. If held in the mouth for 1-2 minutes before swallowing, its active ingredients are directly absorbed into the bloodstream. • Recommended daily intake: 0.5-2 grams in the morning on an empty stomach, approximately every 24 hours. Royal jelly contains over 250 biologically active ingredients.
-  Updated: 2026-11-20T14:39:06Z
+  Updated: 2026-12-06T17:48:16Z
   Vendor: First available: December 2010
   Product Type: Royal Jelly
   Availability: Available
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/mannavita-royal-jelly-22-225-2.jpg?v=1754657015
   Price: €73.21 EUR
 - [Mannavita Premium Royal jelly • 2.5% 10-HDA • 100g](https://www.mannavita.com/products/royal-jelly-pure-25-10hda-100): Mannavita Premium royal jelly contains 2.5% 10-HDA content. It is in the same state as the bees created it in the hive. • Its effects are noticeable from the first use, with no need for weeks of waiting. • Fresh royal jelly contains over 250 biologically active components, all in bioactive forms, making them more easily absorbed by the body compared to synthetic supplements. • Recommended daily intake: 0.5-2 grams in the morning. Keep refrigerated at 0-5°C.
-  Updated: 2026-11-27T15:24:23Z
+  Updated: 2026-12-07T14:30:22Z
   Vendor: First available: December 2012
   Product Type: Royal Jelly
   Availability: Available
@@ -123,28 +123,28 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/mannavita-royal-jelly-25-40.jpg?v=1754657092
   Price: €28.71 EUR
 - [Mannavita Blueberry 100% pure pressed juice • 500 ml](https://www.mannavita.com/products/blueberry-juice): The Mannavita 100% Blueberry juice is a direct juice made from Vaccinium myrtillus berries growing on the edges of forests. • Drink 30 ml daily. • Blueberries are both sweet and delicious while being low in calories and packed with micronutrients and antioxidants. • The product can be consumed continuously without interruptions. • The daily dose can be increased to as much as 100 ml per day. It is excellent for vision impairment and eye problems.
-  Updated: 2026-11-29T00:11:06Z
+  Updated: 2026-12-06T18:46:17Z
   Vendor: First available: March 2012
   Product Type: Blueberry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/blueberry-juice-1200.jpg?v=1757494071
   Price: €17.21 EUR
 - [Mannavita Aronia berry 100% pure pressed juice • 1000 ml](https://www.mannavita.com/products/aronia-berry-juice): Mannavita 100% black Aronia berry juice is made from black chokeberry berries (Aronia melanocarpa) grown in Europe, using a gentle processing method. • Regular consumption of aronia juice can be highly beneficial to the human body due to its uniquely high antioxidant, vitamin, and mineral content. Aronia is one of the fruits with the highest levels of polyphenols, anthocyanins, and flavonoids. • Drink 2 x 30 ml daily, alone or mixed with other beverages.
-  Updated: 2026-11-30T20:43:26Z
+  Updated: 2026-12-05T21:40:42Z
   Vendor: First available: March 2012
   Product Type: Aronia
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/aronia-1200.jpg?v=1757530089
   Price: €19.21 EUR
 - [Mannavita Pomegranate 100% pure pressed juice • 1000 ml](https://www.mannavita.com/products/pomegranate-pure-juice): Mannavita Pomegranate Juice is rich in polyphenols, trace elements and vitamins. Drink 2 x 30 ml per day, either on its own or mixed with other drinks. You can increase the daily intake to up to 200 ml per day. • Pomegranate is rightly classified as a superfood: it contains a very high proportion of essential substances that are crucial for the body's healthy functioning. • Mannavita Pomegranate juice is made from pomegranates grown in Turkey.
-  Updated: 2026-11-30T20:43:25Z
+  Updated: 2026-12-05T21:40:46Z
   Vendor: First available: June 2012
   Product Type: Pomegranate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/pomegranate-1200.jpg?v=1757530077
   Price: €14.71 EUR
 - [Mannavita Goji berry 100% pure pressed juice • 500 ml](https://www.mannavita.com/products/goji-berry-juice): Mannavita goji berry juice is made from goji berries grown in Ningxia, using a gentle process to preserve its active ingredients. • Drink 30 ml per day, either on its own or mixed with other drinks. • Goji is loaded with vitamin C, contain more carotenoids than any other food, and provide 21 minerals along with an exceptional amount of fiber. • Goji berries are unique among fruits because they have the highest protein concentration of any fruit.
-  Updated: 2026-11-27T19:40:28Z
+  Updated: 2026-12-06T17:09:26Z
   Vendor: First available: March 2012
   Product Type: Goji berry
   Availability: Available
@@ -179,7 +179,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/mangosteen-1200.jpg?v=1757523610
   Price: €20.71 EUR
 - [Mannavita Noni 100% pure pressed juice • 500 ml](https://www.mannavita.com/products/noni-juice): Mannavita Noni fruit juice is a complex blend of active ingredients. • Drink 30 ml of it daily, alone or mixed with other drink. • It is made from noni fruit grown in the volcanic environment of the Samoan Islands, using a gentle processing method. • Ingredients: 100% noni juice (Morinda citrifolia). • It contains no added substances, only the pressed juice of the noni fruit. • Mannavita Noni juice can be consumed continuously without interruptions.
-  Updated: 2026-11-30T17:10:32Z
+  Updated: 2026-12-06T17:09:27Z
   Vendor: First available: October 2012
   Product Type: Noni
   Availability: Available
@@ -193,18 +193,11 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/graviola-1200.jpg?v=1757494096
   Price: €18.71 EUR
 - [Mannavita Spirulina 500 mg tablets • 180 pcs.](https://www.mannavita.com/products/spirulina-tablets): Spirulina is recommended for all age groups. Just 1 gram of spirulina contains approximately as many micronutrients as 1 kilogram of vegetables. • If you’re not eating enough vegetables, spirulina algae can help fill this gap in your diet. • Mannavita spirulina tablets are made using a gentle process, ensuring maximum nutritional benefits. • Take 2 tablets daily during the first 7 days, then increase the dose to 3-4 tablets daily in the following week.
-  Updated: 2026-11-19T14:12:19Z
+  Updated: 2026-12-02T11:11:10Z
   Vendor: First available: February 2012
   Product Type: Spirulina
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/spirulina-algae-1500.jpg?v=1754657452
-  Price: €16.71 EUR
-- [Mannavita Chlorella 500 mg tablets • 180 pcs.](https://www.mannavita.com/products/chlorella-tablets): Mannavita Chlorella tablets are made from chlorella cultivated in contamination-free aquaculture environments and processed with care to preserve their nutrient content. • Take 2 tablets daily during the first 7 days, then increase the dose to 3-4 tablets daily in the following week. • Just a few chlorella tablets provide the equivalent nutrients of 1 kilogram of vegetables. • Is rich in protein, vitamins, enzymes, chlorophyll and many microelements. Is one of nature’s most powerful superfoods.
-  Updated: 2026-11-19T14:12:20Z
-  Vendor: First available: December 2012
-  Product Type: Chlorella
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/chlorella-algae.jpg?v=1754657479
   Price: €16.71 EUR
 - [GINK-Q10 • Q10 Coenzyme + Ginkgo Biloba complex • 60 capsules](https://www.mannavita.com/products/gink-q10): Gink-Q10 is a high-dose, well-absorbed Q10 coenzyme and ginkgo biloba complex, enhanced with shilajit and PQQ. • Q10 coenzyme is a compound with strong antioxidant properties. • Its most important role is to act as a catalyst, ensuring that nutrients provide energy to the body’s cells for proper function. • Take 1 or 2 capsules daily, during meals or before bedtime. See what problems Gink-Q10 is recommended for.
   Updated: 2026-11-23T11:23:06Z
@@ -214,7 +207,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/gink-q10-1500-2.jpg?v=1754657505
   Price: €26.71 EUR
 - [Multi Biotic probiotic • 20 billion bacteria from 8 strains • 30 capsules](https://www.mannavita.com/products/multi-biotic-probiotic): The daily dose of Multi Biotic contains 20 billion live cultures from 8 bacterial strains. With its daily intake, you can replenish a high dose of beneficial bacteria. • Regular use provides a strong probiotic effect on the digestive system. • 90% of probiotics are destroyed by stomach acid. Multi Biotic contains gastric acid and bile acid-resistant capsules, meaning all bacteria inside remain intact until they reach the colon, where they can exert their beneficial effects.
-  Updated: 2026-11-22T06:05:14Z
+  Updated: 2026-12-06T17:09:27Z
   Vendor: First available: February 2024
   Product Type: Probiotics
   Availability: Available
@@ -256,21 +249,21 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/acv-capsules-1500.jpg?v=1754657664
   Price: €25.71 EUR
 - [Mannavita unfiltered Apple Cider Vinegar with double Fermentation • 500 ml](https://www.mannavita.com/products/unfiltered-apple-cider-vinegar): Naturally made apple cider vinegar with double fermentation. Does not contain any added substances. Mix 1 tablespoon (10 ml) of apple cider vinegar in a glass of water 1-3 times a day and drink before meals. It is GMO-free and unfiltered. • Mannavita Apple cider vinegar can be consumed continuously without interruptions. • Apple cider vinegar plays an important role in supporting digestion, as it stimulates stomach acid production.
-  Updated: 2026-11-21T12:51:16Z
+  Updated: 2026-12-02T00:57:02Z
   Vendor: First available: February 2021
   Product Type: Apple Cider Vinegar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/apple-cider-vinegar-1500.jpg?v=1754657679
   Price: €5.71 EUR
 - [KURKUNEX turmeric extract complex • 90 capsules](https://www.mannavita.com/products/kurkunex-turmeric-complex): The daily dose of Kurkunex, contains 600 mg of Turmeric + 450 mg of Curcumin (95% extract). • Take 1 capsule 3 times a day with fatty foods. The product can be taken continuously, without interruptions. • To enhance the absorption and effects of turmeric, we have added black pepper extract, ginger extract, cayenne pepper extract, as well as zinc and vitamin B6.
-  Updated: 2026-11-21T12:51:15Z
+  Updated: 2026-12-06T17:09:27Z
   Vendor: First available: December 2019
   Product Type: Curcumin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/kurkunex-1500.jpg?v=1754657698
   Price: €33.71 EUR
 - [FEMNOX Royal Jelly + Inositol + Folic Acid + B12 complex • 90 capsules](https://www.mannavita.com/products/femnox-royal-jelly-capsules): Femnox contains high concentrations of royal jelly, inositol, folic acid, and natural vitamin B12. • Its main ingredient is Royal jelly, witch is a natural substance produced by worker bees to nourish the queen bee, making it one of the most nutrient-rich bee products. • It contains a unique combination of proteins, vitamins, fatty acids, and bioactive compounds, including 10-HDA, which plays a vital role in hormonal regulation. • Take 3 capsules per day, 15 minutes before meals.
-  Updated: 2026-11-29T13:29:48Z
+  Updated: 2026-12-04T16:02:36Z
   Vendor: First available: September 2023
   Product Type: Royal Jelly
   Availability: Available
@@ -284,14 +277,14 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/manna-d-1500.jpg?v=1754657721
   Price: €17.21 EUR
 - [Mannavita raw Hawthorn bee pollen • 150g](https://www.mannavita.com/products/hawthorn-raw-bee-pollen): Mannavita raw hawthorn bee pollen is produced by bees working in Transylvania and Bulgaria. • It is not exposed to any chemicals or heat. It remains in the same state as when the bees collected it from the flowers. • Take 10-20 grams per day - 1-2 tablespoons -, independently of meals. It is ideally to consume it 1 hour after a meal. • Bee pollen can be consumed mixed with honey. This can be a good solution for those who find its taste less pleasant.
-  Updated: 2026-11-30T04:38:25Z
+  Updated: 2026-12-07T16:47:04Z
   Vendor: First available: June 2013
   Product Type: Bee Pollen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/hawthorn-1500.jpg?v=1754657740
   Price: €17.21 EUR
 - [Mannavita raw Multifloral bee pollen • 150g](https://www.mannavita.com/products/multifloral-raw-bee-pollen): Take 10-20 grams per day - 1-2 tablespoons - from Mannavita Multifloral bee pollen, independently of meals. • It is best to consume it 1 hour after a meal. • Raw bee pollen is a true bio multivitamin, as it contains almost all the nutrients our body needs for optimal functioning. • The vitamins, minerals, proteins, and enzymes it contains are present in a uniquely concentrated form and are easily absorbed by the body.
-  Updated: 2026-11-19T14:12:20Z
+  Updated: 2026-12-02T00:57:02Z
   Vendor: First available: June 2013
   Product Type: Bee Pollen
   Availability: Available
@@ -396,26 +389,12 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/melora-mgo100-250g.jpg?v=1754658096
   Price: €28.71 EUR
 - [Melora Manuka Honey 100+ MGO™ UMF 5 • 500 g](https://www.mannavita.com/products/melora-manuka-honey-umf5-500g): Melora Manuka honey is produced and packaged by local farmers and family communities in New Zealand in a sustainable way. • The family-run company works closely with local beekeepers, who care for and protect the valuable Mānuka trees. • Recommended uses: Directly with a spoon, straight from the jar - Added to lemon lemonade - Mixed into yogurt or oatmeal - As a sauce, paired with savory dishes - Applied externally, directly to wounds.
-  Updated: 2026-11-22T06:05:19Z
+  Updated: 2026-12-04T05:38:16Z
   Vendor: First available: August 2022
   Product Type: Manuka Honey
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/melora-mgo100-500g.jpg?v=1754658115
   Price: €46.71 EUR
-- [Melora Manuka Honey 300+ MGO™ UMF 10 • 250 g](https://www.mannavita.com/products/melora-manuka-honey-umf10-250g): Melora Manuka honey is produced and packaged by local farmers and family communities in New Zealand in a sustainable way. In addition to the well-known MGO certification, it also has UMF certification. • Manuka honey is an excellent natural sugar substitute for everyday use. • The history of Manuka honey dates back to New Zealand’s first settlers, the indigenous Māori people. The Māori referred to this remarkable plant as taonga, meaning treasure.
-  Updated: 2026-11-26T15:55:52Z
-  Vendor: First available: August 2022
-  Product Type: Manuka Honey
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/melora-mgo300-250g.jpg?v=1754658133
-  Price: €47.21 EUR
-- [Melora Manuka Honey 525+ MGO™ UMF 15 • 250 g](https://www.mannavita.com/products/melora-manuka-honey-umf15-250g): Melora Manuka honey is a family-run company, that works closely with local beekeepers, who care for and protect the valuable Mānuka trees. • Recommended uses: Directly with a spoon, straight from the jar - Added to lemon lemonade - Mixed into yogurt or oatmeal - As a sauce, paired with savory dishes - Applied externally, directly to wounds. • Manuka honey is an excellent natural sugar substitute for everyday use.
-  Updated: 2026-11-22T06:05:19Z
-  Vendor: First available: August 2022
-  Product Type: Manuka Honey
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/melora-mgo525-250g.jpg?v=1754658177
-  Price: €65.71 EUR
 - [Melora Manuka Honey 525+ MGO™ UMF 15 • 500 g](https://www.mannavita.com/products/melora-manuka-honey-umf15-500g): Melora Manuka honey is a family-run company, that works closely with local beekeepers, who care for and protect the valuable Mānuka trees. • Recommended uses: Directly with a spoon, straight from the jar - Added to lemon lemonade - Mixed into yogurt or oatmeal - As a sauce, paired with savory dishes - Applied externally, directly to wounds. • Manuka honey is an excellent natural sugar substitute for everyday use.
   Updated: 2026-11-22T06:05:19Z
   Vendor: First available: August 2022
@@ -423,13 +402,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/melora-mgo525-500g.jpg?v=1754658197
   Price: €104.71 EUR
-- [Melora Manuka Honey 850+ MGO™ UMF 20 • 250 g](https://www.mannavita.com/products/melora-manuka-honey-umf20-250g): Melora Manuka honey is produced and packaged by local farmers and family communities in New Zealand, a remote, untouched paradise island, home to a diverse range of exotic and native plant species. • Melora carefully selects only the finest plant-growing regions for Manuka honey production. • The family-run company works closely with local beekeepers, who care for and protect the valuable Mānuka trees. • In addition to the well-known MGO certification, it also has UMF certification.
-  Updated: 2026-11-22T06:05:20Z
-  Vendor: First available: August 2022
-  Product Type: Manuka Honey
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/melora-mgo850-250g.jpg?v=1754658238
-  Price: €127.21 EUR
 - [Mannavita Lip Balm with Hyaluronic Acid • Deep-nourishing • PEACH](https://www.mannavita.com/products/lip-balm-hyaluronic-acid-peach): Deep-nourishing Lip Balm with Hyaluronic acid, peach flavor, and natural ingredients. Helps and protects against lip dryness while nourishing and providing softness. • For long-term protection, it nourishes the lips with vitamins and antioxidants.  • Its main ingredients: Olive Oil, Macadamia Nut Oil, Cocoa, Ozokerite, Carnauba palm wax, Candelilla wax, Tree peony extract, Hyaluronic Acid, Vitamin E.
   Updated: 2026-11-24T06:20:59Z
   Vendor: First available: September 2024
@@ -466,14 +438,14 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/varicorex-1500.jpg?v=1754658366
   Price: €28.71 EUR
 - [MANNAFLEX spray • 100 ml](https://www.mannavita.com/products/mannaflex-healing-spray): Mannaflex helps reduce stiffness and pain in legs, arms and back. • Its main ingredients are Horse chestnut, Chamomile, Turmeric, Camphor, Menthol, Rosemary, Ginger, Thyme, Horseradish and Eucalyptus. • Mannaflex Healing spray is absorbed much faster and more effectively through the skin than traditional creams and balms. • Spray 3 times a day on the affected area and let it absorb. You may gently spread it with your fingers on the skin to promote even faster absorption.
-  Updated: 2026-11-22T06:05:18Z
+  Updated: 2026-12-03T09:58:56Z
   Vendor: First available: May 2019
   Product Type: Medicinal herbs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/mannaflex-1500.jpg?v=1754658387
   Price: €28.71 EUR
 - [Mannavita Propolis Cream with Herbs • 300 ml](https://www.mannavita.com/products/propolis-cream-with-herbs): Mannavita Propolis Cream combines the power of propolis with comfrey, horse chestnut, and various other medicinal herbs. • The nurturing effects of these herbs are paired with the regenerative properties of this special beekeeping product. • Directions: Dry the affected skin area, then apply the cream twice daily. Massage it well into the skin. • Mannavita Propolis Cream is easy to apply, absorbs into the skin within two to three minutes, and has a natural scent.
-  Updated: 2026-11-29T13:29:48Z
+  Updated: 2026-12-07T06:59:16Z
   Vendor: First available: October 2018
   Product Type: Propolis
   Availability: Available
@@ -501,14 +473,14 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/bee-bread-1500.jpg?v=1750776363
   Price: €36.71 EUR
 - [Mannavita Grapefruit Seed extract drops • 100 ml](https://www.mannavita.com/products/grapefruit-seed-extract-drops): Grapefruit seed extract is extremely rich in bioactive compounds, such as bioflavonoids, vitamin C, and phenolic and terpene components. • Take 3 x 15 drops daily, diluated in water. • Externally: mix 15-20 drops of Mannavita Grapefruit seed extract into 1 liter of lukewarm water. Soak the feet for 15-20 minutes, 1–2 times daily. See how else you can apply.
-  Updated: 2026-11-22T06:05:20Z
+  Updated: 2026-12-05T21:40:46Z
   Vendor: First available: May 2018
   Product Type: Grapefruit seeds
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/grapefruit-seeds-1500.jpg?v=1750776367
   Price: €16.71 EUR
 - [APIRAX Bee Venom Cream • 100 ml](https://www.mannavita.com/products/apirax-bee-venom-cream): Bee venom, also known as apitoxin, is an excellent agent against pain, inflammation, and muscle tension. It is suitable for the external relief of symptoms associated with joint, nerve, and muscle pain.
-  Updated: 2026-11-30T10:02:03Z
+  Updated: 2026-12-07T06:59:16Z
   Vendor: First available: February 2020
   Product Type: Bee venom
   Availability: Available
@@ -536,7 +508,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/wallnut-oil.jpg?v=1750776384
   Price: €14.71 EUR
 - [Mannavita cold-pressed Black Cumin seed oil • 100 ml](https://www.mannavita.com/products/cold-pressed-black-cumin-seed-oil): The black cumin oil primarily has immune-boosting, anti-inflammatory, and antioxidant properties. It may help relieve allergy symptoms, support the digestive system, respiratory tract, and skin.
-  Updated: 2026-11-23T05:33:12Z
+  Updated: 2026-12-06T17:09:27Z
   Vendor: First available: April 2020
   Product Type: Black cumin
   Availability: Available
@@ -578,19 +550,12 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/milk-thsitle-seed-oil.jpg?v=1750260765
   Price: €16.71 EUR
 - [Mannavita Hungarian cold-pressed Grapeseed oil • 250 ml](https://www.mannavita.com/products/cold-pressed-grapeseed-oil): Grape seed oil can offer significant support to our body in the prevention of cardiovascular diseases, as it enhances the elasticity of blood vessels, reduces inflammation in the vessels, and decreases the oxidation of LDL cholesterol. Grape seed oil is a powerful antioxidant, anti-inflammatory, and circulation-boosting food.
-  Updated: 2026-11-22T06:05:20Z
+  Updated: 2026-12-02T06:39:05Z
   Vendor: First available: November 2018
   Product Type: Grapeseed
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/grapeseed-oil.jpg?v=1750263437
   Price: €13.71 EUR
-- [Mannavita Hungarian cold-pressed Pumpkin seed oil • 250 ml](https://www.mannavita.com/products/cold-pressed-pumpkin-seed-oil): Mannavita pumpkin seed oil is a valuable, dark green oil made by cold pressing pumpkin seeds. Pumpkin seed oil is an excellent source of essential fatty acids – omega-6 and omega-9 – phytosterols, selenium, zinc, vitamin E, and carotenoids.
-  Updated: 2026-11-24T06:21:45Z
-  Vendor: First available: November 2018
-  Product Type: Pumpkin seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/pumpkin-seed-oil.jpg?v=1750263952
-  Price: €15.71 EUR
 - [Mannavita MAGNESIUM Bisglycinate fully reacted • 120 pcs](https://www.mannavita.com/products/magnesium-bisglycinate-120): Magnesium bisglycinate is excellent for relieving a wide range of symptoms caused by magnesium deficiency. It can be used for muscle and nerve problems, calming, stress relief, better sleep, and to combat weakness and fatigue.
   Updated: 2026-11-28T01:21:23Z
   Vendor: First available: July 2025
@@ -599,7 +564,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/full_magnezium-biszglicinat-1200.jpg?v=1763146101
   Price: €17.21 EUR
 - [Manuka honey Lozenges with Blackcurrant • 15 pcs.](https://www.mannavita.com/products/manuka-honey-lozenges-blackcurrant-15): Manuka honey naturally hydrates, which may help moisten the throat and relieve irritation or dryness. The viscosity and smoothness of the honey coat the throat, providing temporary relief from pain and irritation.
-  Updated: 2026-11-23T05:33:20Z
+  Updated: 2026-12-04T05:38:16Z
   Vendor: First available: November 2019
   Product Type: Manuka Honey
   Availability: Available
@@ -634,7 +599,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/taragui-elaborada-main-1200x1200.jpg?v=1751357248
   Price: €8.71 EUR
 - [Taragüi yerba mate tea • ENERGIA • 500 g](https://www.mannavita.com/products/taragui-yerba-mate-tea-energia-500g): The mate tea enhances mental alertness and concentration, supports digestion, and mildly suppresses appetite, making it excellent for weight-loss diets. Discover its flavor, its strength.
-  Updated: 2026-11-24T06:21:19Z
+  Updated: 2026-12-02T11:11:20Z
   Vendor: First available: August 2017
   Product Type: Yerba mate
   Availability: Available
@@ -850,8 +815,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/mananita-main-1200x1200.jpg?v=1751033589
   Price: €8.71 EUR
+- [PROSTAX prostate complex • 60 capsules](https://www.mannavita.com/products/prostax-prostate-complex): Men can provide significant support to their hormonal system with regular use of Prostax. It may deliver excellent results in cases of prostatitis, prostate enlargement, low testosterone levels, urinary issues, and even hair loss.
+  Updated: 2026-12-06T10:58:07Z
+  Vendor: First available: July 2025
+  Product Type: Saw palmetto
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/prostax-capsule-1200.jpg?v=1773042892
+  Price: €29.71 EUR
 - [ENDOQIN manpower forte • 90 capsules](https://www.mannavita.com/products/endoqin-manpower-forte): Regular use of Endoqin sustainably increases nitric oxide levels in men's bodies, stimulates testosterone production in the testes, improves blood flow around the genitals, boosts libido, and may trigger a stronger, more sustained erection response.
-  Updated: 2026-11-30T17:00:17Z
+  Updated: 2026-12-07T22:14:46Z
   Vendor: First available: July 2025
   Product Type: L-Arginine
   Availability: Available
@@ -963,7 +935,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/huminiqum-syrup.jpg?v=1750950140
   Price: €24.71 EUR
 - [Huminiqum capsule • 120 pcs](https://www.mannavita.com/products/huminiqum-capsule): Humic acid is a natural, high-molecular-weight organic compound formed by the decomposition of plant-based materials. Humic acid is capable of chelating electrolytes and trace minerals, holding them in a stable form.
-  Updated: 2026-11-27T18:49:06Z
+  Updated: 2026-12-05T21:40:41Z
   Vendor: First available: July 2010
   Product Type: Humic acid
   Availability: Available
@@ -1019,7 +991,7 @@
   Image: https://cdn.shopify.com/s/files/1/0910/8520/9945/files/cocoa-honey-1200x1200.jpg?v=1754663890
   Price: €9.71 EUR
 - [Comvita Olive leaf extract liquid • 500 ml](https://www.mannavita.com/products/comvita-olive-leaf-extract-juice-500-ml): Comvita Olive Leaf Liquid is made from freshly picked olive leaves. It contains natural oleuropein and hydroxytyrosol, the key plant compounds of olive leaf. Olive leaf extract has immune-strengthening and cardiovascular-supporting effects.
-  Updated: 2026-10-18T21:25:55Z
+  Updated: 2026-12-06T17:09:26Z
   Vendor: First available: October 2015
   Product Type: Olive leaf
   Availability: Available
@@ -1086,22 +1058,22 @@
 ## Collections
 
 - [Home page](https://www.mannavita.com/collections/frontpage)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 24
 - [Royal Jelly](https://www.mannavita.com/collections/royal-jelly)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 8
 - [Bee pollen, Bee bread](https://www.mannavita.com/collections/bee-pollen-bee-bread)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 8
 - [Manuka Honey](https://www.mannavita.com/collections/manuka-honey)
-  Updated: 2026-11-27T12:30:27Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 23
 - [Algae, Wheatgrass, Greens](https://www.mannavita.com/collections/algae-wheatgrass-greens)
-  Updated: 2026-11-26T12:29:15Z
+  Updated: 2026-12-04T12:27:01Z
   Total Products: 5
 - [Collagen, Hyaluronic acid](https://www.mannavita.com/collections/collagen-hyaluronic-acid)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 3
 - [Green Lipped Mussel](https://www.mannavita.com/collections/green-lipped-mussel)
   Updated: 2026-11-06T12:20:48Z
@@ -1110,85 +1082,85 @@
   Updated: 2026-11-08T12:17:37Z
   Total Products: 4
 - [Therapeutic Fruit Juices](https://www.mannavita.com/collections/therapeutic-fruit-juices)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 10
 - [Colloids](https://www.mannavita.com/collections/colloids)
   Updated: 2026-11-19T12:22:45Z
   Total Products: 3
 - [Cold-Pressed Oils](https://www.mannavita.com/collections/cold-pressed-oils)
-  Updated: 2026-11-13T12:21:19Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 10
 - [Syrups](https://www.mannavita.com/collections/syrups)
   Updated: 2026-11-15T12:19:17Z
   Total Products: 3
 - [Herbal Supplements](https://www.mannavita.com/collections/herbal-supplements)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 14
 - [Dietary Fibers, Psyllium](https://www.mannavita.com/collections/dietary-fibers-psyllium)
   Updated: 2026-11-27T12:30:27Z
   Total Products: 3
 - [Yerba Maté](https://www.mannavita.com/collections/yerba-mate-en)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-02T12:22:47Z
   Total Products: 39
 - [Plant Powders, Seeds](https://www.mannavita.com/collections/powders-ground-products)
   Updated: 2026-11-26T12:29:15Z
   Total Products: 12
 - [Ointments, Creams, Balm](https://www.mannavita.com/collections/ointments-creams-balm)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 10
 - [Vitamins, Micronutrients](https://www.mannavita.com/collections/vitamins-micronutrients)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 13
 - [Electrolytes, Minerals](https://www.mannavita.com/collections/elektrolytes-minerals)
-  Updated: 2026-11-28T12:32:37Z
+  Updated: 2026-12-06T12:19:51Z
   Total Products: 10
 - [ACV, Digestive Enzymes](https://www.mannavita.com/collections/acv-digestive-enzymes)
-  Updated: 2026-11-27T12:30:27Z
+  Updated: 2026-12-02T12:22:47Z
   Total Products: 3
 - [Herbal teas, Herb Mixes](https://www.mannavita.com/collections/herbal-teas)
   Updated: 2026-11-16T11:23:01Z
   Total Products: 10
 - [Flavonoids, Polyphenols](https://www.mannavita.com/collections/flavonoids-polyphenols)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 15
 - [Colostrum](https://www.mannavita.com/collections/colostrum)
   Updated: 2026-11-18T12:22:24Z
   Total Products: 1
 - [Products of the Month](https://www.mannavita.com/collections/products-of-the-month)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 10
 - [Home page 2](https://www.mannavita.com/collections/home-page-2)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 24
 - [Home page 3](https://www.mannavita.com/collections/home-page-3)
-  Updated: 2026-11-24T12:25:40Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 19
 - [Home page 4](https://www.mannavita.com/collections/home-page-4)
-  Updated: 2026-11-27T12:30:27Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 27
 - [Best Sellers](https://www.mannavita.com/collections/best-sellers): Royal jelly, Cardio Balance, Multi Collagen, Imunex, ElektronyK+, Arthro4, Krill oil, Colonum, Hyalura, Ashwarax, Aronia, blue berry and pomegranate juice, Manuka honey.
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 27
 - [Honeys](https://www.mannavita.com/collections/honeys)
-  Updated: 2026-11-04T12:21:39Z
+  Updated: 2026-12-01T12:36:18Z
   Total Products: 8
 - [Bee Products](https://www.mannavita.com/collections/bee-products)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 45
 - [Collagen, Algae, Krill, Omega-3](https://www.mannavita.com/collections/collagen-algae-krill-omega-3)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 14
 - [Juices, Colloids, Oils, Syrups](https://www.mannavita.com/collections/juices-colloids-oils-syrups)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 13
 - [Vitamins, Minerals, Polyphenols](https://www.mannavita.com/collections/vitamins-minerals-polyphenols)
-  Updated: 2026-11-28T12:32:37Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [Natural Supplements](https://www.mannavita.com/collections/supplements)
-  Updated: 2026-11-28T12:32:37Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 21
 - [Herbs, Yerba mate, Creams](https://www.mannavita.com/collections/herbs-yerba-mate-creams)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 8
 - [AVADA Email Marketing - Best Sellers](https://www.mannavita.com/collections/avada-email-marketing-best-sellers)
   Updated: 2026-07-31T12:05:18Z
@@ -1197,130 +1169,130 @@
   Updated: 2026-07-31T12:05:18Z
   Total Products: 2
 - [Cardiovascular Health](https://www.mannavita.com/collections/cardiovascular-system): High Blood pressure • Against LDL cholesterol oxidation • After a stroke
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Autoimmune Disease](https://www.mannavita.com/collections/autoimmune-disease)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 18
 - [Bladder Health](https://www.mannavita.com/collections/bladder-health)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 10
 - [Bone Health, Bone strength](https://www.mannavita.com/collections/bone-health-bone-strength)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [Brain Health](https://www.mannavita.com/collections/brain-health)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [Colon Function Improvement](https://www.mannavita.com/collections/colon-function-improvement)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Common Cold, Flu](https://www.mannavita.com/collections/common-cold-flu)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Conception, Getting pregnant](https://www.mannavita.com/collections/conception-getting-pregnant)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 11
 - [Cancer, Under Chemotherapy](https://www.mannavita.com/collections/cancer-under-chemotherapy)
-  Updated: 2026-11-29T12:22:53Z
+  Updated: 2026-12-06T12:19:51Z
   Total Products: 12
 - [Detoxification](https://www.mannavita.com/collections/detoxification)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Digestive tract Infection](https://www.mannavita.com/collections/digestive-tract-infection)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-06T12:19:51Z
   Total Products: 16
 - [Ekcema, Psoriasis](https://www.mannavita.com/collections/ekcema-psoriasis)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 18
 - [Energy, Fatigue](https://www.mannavita.com/collections/energy-fatigue)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 19
 - [Eyes, Vision](https://www.mannavita.com/collections/eyes-vision)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 11
 - [Galbladder and Bile](https://www.mannavita.com/collections/galbladder-and-bile)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Hair and Nails Health](https://www.mannavita.com/collections/hair-and-nails-health)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 13
 - [High Blood Pressure](https://www.mannavita.com/collections/high-blood-pressure)
-  Updated: 2026-11-28T12:32:37Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Hormone Balance](https://www.mannavita.com/collections/hormone-balance)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 18
 - [Immune strength](https://www.mannavita.com/collections/immune-strength)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [Inflammation reduction](https://www.mannavita.com/collections/inflammation-reduction)
-  Updated: 2026-11-24T12:25:40Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 18
 - [Insulin resistance: reduction](https://www.mannavita.com/collections/insulin-resistance-reduction)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 18
 - [Joints, Cartilage, Arthritis](https://www.mannavita.com/collections/joints-cartilage-arthritis)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Kidney condition improvement](https://www.mannavita.com/collections/kidney-condition-improvement)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-06T12:19:51Z
   Total Products: 10
 - [Leaky Gut, Microbiome](https://www.mannavita.com/collections/leaky-gut-microbiome)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 18
 - [Liver Health, Fatty Liver](https://www.mannavita.com/collections/liver-health-fatty-liver)
-  Updated: 2026-11-28T12:32:37Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 18
 - [Memory, Atention, Focus](https://www.mannavita.com/collections/memory-atention-focus)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Men's Health](https://www.mannavita.com/collections/mens-health)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [Menopause](https://www.mannavita.com/collections/menopause)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [Mood, Depression](https://www.mannavita.com/collections/mood-depression)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 11
 - [Nerve Health](https://www.mannavita.com/collections/nerve-health)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Nutritional Deficiencies](https://www.mannavita.com/collections/nutritional-deficiencies)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 15
 - [Potency Enhancers](https://www.mannavita.com/collections/potency-enhancers)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 11
 - [Reflux, Heartburn](https://www.mannavita.com/collections/reflux-heartburn)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Skin Care, Skin Health](https://www.mannavita.com/collections/skin-care-skin-health)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [Stomach Balance](https://www.mannavita.com/collections/stomach-balance)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Stress, Anxiety and Sleep](https://www.mannavita.com/collections/stress-anxiety-and-sleep)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Thyroid Balance](https://www.mannavita.com/collections/thyroid-balance)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 12
 - [Vessels, Veins, Circulation](https://www.mannavita.com/collections/veins-blood-circulation)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 16
 - [Weight Loss, Fat Burning](https://www.mannavita.com/collections/weight-loss-fat-burning)
-  Updated: 2026-11-27T12:30:27Z
+  Updated: 2026-12-06T12:19:51Z
   Total Products: 16
 - [Women's Health](https://www.mannavita.com/collections/womens-health)
-  Updated: 2026-11-30T12:31:11Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 17
 - [AVADA - Best Sellers](https://www.mannavita.com/collections/avada-best-sellers)
   Updated: 2026-07-31T12:05:18Z
   Total Products: 2
 - [Home page 5](https://www.mannavita.com/collections/home-page-5)
-  Updated: 2026-11-28T12:32:37Z
+  Updated: 2026-12-07T12:32:39Z
   Total Products: 25
 
 ## Blogs
