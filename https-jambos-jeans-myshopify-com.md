@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-07-25T03:25:11Z
 - Contact Email: mitchell@14all.agency
-- Updated At: 2026-12-01T00:29:16.536Z
+- Updated At: 2026-12-08T00:39:01.442Z
 
 ## Collections
 
