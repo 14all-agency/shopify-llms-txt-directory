@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-02T13:28:30Z
 - Contact Email: officialrovano@gmail.com
-- Updated At: 2026-12-01T00:30:36.411Z
+- Updated At: 2026-12-08T00:32:12.321Z
 
 ## Products
 
@@ -3189,7 +3189,7 @@
 ## Policies
 
 - [Privacy Policy](https://rovanoleather.com/policies/privacy-policy)
-  Updated: 2026-10-31T12:56:25Z
+  Updated: 2026-12-03T12:23:10Z
 - [Shipping Policy](https://rovanoleather.com/policies/shipping-policy)
   Updated: 2026-08-07T22:19:16Z
 - [Refund Policy](https://rovanoleather.com/policies/refund-policy)
