@@ -6,7 +6,7 @@
 - Timezone: Asia/Tokyo
 - Created At: 2022-09-30T02:43:56Z
 - Contact Email: help@drplus-usa.com
-- Updated At: 2026-12-01T00:39:50.900Z
+- Updated At: 2026-12-08T00:42:13.662Z
 
 ## Products
 
@@ -289,6 +289,9 @@
     Author: Dr.Plus Formula
   - [カムカムパウダーとは？選び方と毎日の取り入れ方をやさしく解説](https://drplus-japan.com/blogs/ブログ/カムカムパウダーの効能と得られる嬉しい変化)
     Updated: 2026-11-25T23:49:40Z
+    Author: Dr.Plus Formula
+  - [ジュース用粉末の選び方と使い方｜カムカムパウダーをダマなくおいしく楽しむコツ](https://drplus-japan.com/blogs/ブログ/ジュース用粉末の選び方と飲み方-成分で失敗しない)
+    Updated: 2026-12-05T00:00:04Z
     Author: Dr.Plus Formula
 
 ## Store Pages
