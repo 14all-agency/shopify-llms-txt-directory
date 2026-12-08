@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-07-28T20:31:13Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-01T01:04:24.405Z
+- Updated At: 2026-12-08T01:04:58.277Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RM_MAS_AMOR_HAT-3.png?v=1771514293
   Price: $30.00 USD
 - [Angle Logo Tee](https://rickymartin.merchmadeeasy.com/products/sinfonico-tee): Ricky Martin Angle Logo Tee in black with front print only.
-  Updated: 2026-11-27T03:37:55Z
+  Updated: 2026-12-05T01:03:31Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
@@ -39,14 +39,14 @@
     Availability: Available
     Price: $30.00 USD
 - [Photo Book](https://rickymartin.merchmadeeasy.com/products/photo-book)
-  Updated: 2026-11-27T22:05:06Z
+  Updated: 2026-12-05T08:05:56Z
   Vendor: Ricky Martin Merch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RMPHOTOBOOK-3.png?v=1772644663
   Price: $30.00 USD
 - [Sinfónico Hoodie](https://rickymartin.merchmadeeasy.com/products/sinfonico-hoodie): Ricky Martin Sinfónico Hoodie in black with front and back print.
-  Updated: 2026-11-29T15:24:46Z
+  Updated: 2026-12-05T08:05:56Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
@@ -64,14 +64,14 @@
     Availability: Available
     Price: $60.00 USD
 - [Play Mug](https://rickymartin.merchmadeeasy.com/products/play-mug)
-  Updated: 2026-11-27T03:21:15Z
+  Updated: 2026-12-05T01:03:39Z
   Vendor: Ricky Martin Merch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RMPLAYMUG.png?v=1771452034
   Price: $20.00 USD
 - [Chess Tee](https://rickymartin.merchmadeeasy.com/products/chess-tee): Ricky Martin Chess Tee in white with front print only.
-  Updated: 2026-11-28T01:06:27Z
+  Updated: 2026-12-02T19:44:06Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
@@ -92,7 +92,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Livin' La Vida Crop Hoodie](https://rickymartin.merchmadeeasy.com/products/livin-la-vida-crop-hoodie): Livin' La Vida Crop Hoodie in white with front print only.
-  Updated: 2026-11-29T15:24:46Z
+  Updated: 2026-12-02T19:39:40Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
@@ -110,7 +110,7 @@
     Availability: Available
     Price: $60.00 USD
 - [Photo Long Sleeve Tee](https://rickymartin.merchmadeeasy.com/products/photo-long-sleeve-tee): Ricky Martin Photo Long Sleeve in black. Front print only.
-  Updated: 2026-11-28T01:06:30Z
+  Updated: 2026-12-02T19:39:26Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
@@ -125,7 +125,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Más Amor Hoodie](https://rickymartin.merchmadeeasy.com/products/mas-amor-hoodie-copy): Ricky Martin Más Amor Hoodie in black with front embroidery.
-  Updated: 2026-11-30T18:18:21Z
+  Updated: 2026-12-02T19:39:41Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
@@ -149,16 +149,16 @@
 ## Collections
 
 - [Home page](https://rickymartin.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-11-30T12:19:43Z
+  Updated: 2026-12-05T12:19:18Z
   Total Products: 13
 - [Apparel](https://rickymartin.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-11-30T12:19:43Z
+  Updated: 2026-12-05T12:19:18Z
   Total Products: 7
 - [Accessories](https://rickymartin.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-29T12:20:51Z
+  Updated: 2026-12-05T12:19:18Z
   Total Products: 4
 - [All](https://rickymartin.merchmadeeasy.com/collections/all)
-  Updated: 2026-11-30T12:19:43Z
+  Updated: 2026-12-05T12:19:18Z
   Total Products: 10
 
 ## Store Pages
