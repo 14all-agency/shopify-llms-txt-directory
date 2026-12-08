@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-20T23:19:34Z
 - Contact Email: noreply@texasnutra.com
-- Updated At: 2026-11-30T01:02:50.508Z
+- Updated At: 2026-12-08T01:04:25.159Z
 
 # Texas Nutra
 
@@ -21,7 +21,7 @@ Customers can shop individual products, build personalized wellness bundles, or 
 ## Products
 
 - [Urinary Wellness Plus 1350 mg | Texas Nutra](https://texasnutra.com/products/urinary-wellness-plus-1350-mg-urinary-tract-bladder-wellness-support): Texas Nutra Urinary Wellness Plus combines 1,000 mg D-mannose with cranberry, hibiscus and dandelion extracts per serving. 60 veggie capsules, 30-day supply.
-  Updated: 2026-11-29T13:52:18Z
+  Updated: 2026-12-03T11:32:56Z
   Vendor: Texas Nutra
   Product Type: 
   Availability: Available
@@ -182,7 +182,7 @@ Customers can shop individual products, build personalized wellness bundles, or 
   Image: https://cdn.shopify.com/s/files/1/0937/5275/4477/files/TEXAS_NUTRA_OMEGA_3_56654-814_a0e5aabe-7719-4341-97fc-b03034724f58.png?v=1793583224
   Price: $19.95 USD
 - [Pure Saffron Extract 88.5 mg for Mood | Texas Nutra](https://texasnutra.com/products/texas-nutra-saffron-extract-88-5-mg): Texas Nutra Pure Saffron Extract provides 88.5 mg per capsule to support positive mood, relaxation and emotional wellness. Explore ingredients and daily use.
-  Updated: 2026-11-29T13:52:23Z
+  Updated: 2026-11-30T12:22:46Z
   Vendor: Texas Nutra
   Product Type: 
   Availability: Available
@@ -304,25 +304,25 @@ Customers can shop individual products, build personalized wellness bundles, or 
 ## Collections
 
 - [Men’s Performance & Power](https://texasnutra.com/collections/men-s-performance-power): Shop men's wellness supplements for everyday vitality, prostate health, mobility and active living. Explore Texas Nutra formulas and bundles.
-  Updated: 2026-11-29T13:52:17Z
+  Updated: 2026-12-04T12:24:01Z
   Total Products: 10
 - [Focus, Mood & Sleep](https://texasnutra.com/collections/mind-mood): Explore supplements for restful sleep, relaxation, mood and everyday focus. Compare ingredients and find your wellness routine at Texas Nutra.
-  Updated: 2026-11-29T13:52:18Z
+  Updated: 2026-12-01T12:19:01Z
   Total Products: 10
 - [Daily Essentials & Vitality](https://texasnutra.com/collections/daily-essentials-vitality): Discover daily vitamins and supplements for everyday nutrition, energy metabolism and wellness. Build your own routine with Texas Nutra.
-  Updated: 2026-11-29T13:52:18Z
+  Updated: 2026-12-01T12:19:01Z
   Total Products: 20
 - [Women’s Wellness & Beauty](https://texasnutra.com/collections/women-s-wellness-beauty): Explore women's wellness supplements for beauty, daily balance, hair, skin and nails. Shop individual products or build your Texas Nutra routine.
-  Updated: 2026-11-29T13:52:18Z
+  Updated: 2026-12-04T12:24:01Z
   Total Products: 15
 - [Targeted Wellness](https://texasnutra.com/collections/targeted-care): Shop targeted supplements for joint mobility, digestive wellness, circulation and more. Discover Texas Nutra formulas for everyday support.
-  Updated: 2026-11-29T13:52:18Z
+  Updated: 2026-12-04T12:24:01Z
   Total Products: 18
 - [Shop All Supplements](https://texasnutra.com/collections/best-sellers): Shop Texas Nutra vitamins, minerals and specialty supplements. Compare formulas, explore wellness routines and save with customizable bundles.
-  Updated: 2026-11-29T13:52:18Z
+  Updated: 2026-12-04T12:24:01Z
   Total Products: 25
 - [New! Shopify performance sharing is now turned on](https://texasnutra.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-29T14:04:13Z
+  Updated: 2026-12-04T12:24:01Z
   Total Products: 58
 
 ## Blogs
@@ -368,6 +368,14 @@ Customers can shop individual products, build personalized wellness bundles, or 
     Updated: 2026-11-27T15:00:01Z
     Author: Texas Nutra
     Tags: Active Lifestyle, Bone Wellness, Everyday Nutrition, Healthy Aging, Magnesium, Mobility, Strength Training, Texas Wellness
+  - [Staying Energized During the Holidays](https://texasnutra.com/blogs/news/holiday-energy-wellness-healthy-habits): Staying Energized During the Holidays
+    Updated: 2026-12-01T15:00:03Z
+    Author: Texas Nutra
+    Tags: Active Lifestyle, Everyday Energy, Healthy Habits, Holiday Wellness, Nutrition, Sleep Wellness, Stress Management, Texas Lifestyle, Texas Nutra Wellness Journal
+  - [7 Everyday Habits for Healthy Circulation](https://texasnutra.com/blogs/news/beetroot-circulation-active-living-wellness): 7 Everyday Habits for Healthy Circulation
+    Updated: 2026-12-04T15:00:03Z
+    Author: Texas Nutra
+    Tags: Active Living, Beetroot, Everyday Wellness, Healthy Aging, Healthy Circulation, Healthy Habits, Nutrition, Texas Lifestyle, Texas Nutra Wellness Journal
 
 ## Store Pages
 
