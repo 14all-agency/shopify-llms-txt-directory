@@ -6,10 +6,17 @@
 - Timezone: Europe/Paris
 - Created At: 2025-04-21T12:46:29Z
 - Contact Email: annienellcreations@gmail.com
-- Updated At: 2026-11-30T00:33:44.212Z
+- Updated At: 2026-12-08T00:37:29.302Z
 
 ## Products
 
+- [Gommage visage Avril bio exfoliant doux et nourrissant](https://www.nellcreations.com/products/gommage-visage-bio-avril): Le gommage visage certifié bio Avril contient de la poudre de riz et de noyau d'abricot. Ce soin exfolie et affine le grain des peaux sensibles et mixtes.
+  Updated: 2026-12-03T09:54:55Z
+  Vendor: Nellcréations
+  Product Type: gommage visage
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gommage-visage-avril-tube-vert-menthe-550.webp?v=1780330806
+  Price: 8,00 € EUR
 - [Gel nettoyant visage Avril bio cosmétique peau douce](https://www.nellcreations.com/products/gel-nettoyant-visage-100ml-certifie-bio): Ce gel nettoyant visage Avril certifié bio élimine les impuretés de l'épiderme. Sa formule pour peaux sèches ou grasses contient un parfum naturel d'agrumes.
   Updated: 2026-11-26T17:23:55Z
   Vendor: Nellcréations
@@ -17,13 +24,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gel-nettoyant-visage-avril-tube-bleu-clair-897.webp?v=1780330815
   Price: 5,00 € EUR
-- [Soin bio Avril contour yeux lèvres zones fragiles](https://www.nellcreations.com/products/soin-contour-des-yeux-et-levres): Ce soin bio Avril hydrate les zones fragiles du visage. Sa formule naturelle traite la peau délicate du contour des yeux et des lèvres avec douceur et précision.
-  Updated: 2026-11-24T14:47:49Z
-  Vendor: Nellcréations
-  Product Type: contour des yeux et lèvres
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/soin-contour-des-yeux-et-levres-avril-tube-souple-couleur-lavande-pale-899.webp?v=1780330841
-  Price: 9,00 € EUR
 - [Crème jour et nuit Avril bio hydratation visage](https://www.nellcreations.com/products/creme-jour-et-nuit-50-ml-certifiee-bio): La crème jour et nuit certifiée bio Avril contient de l'aloe vera et du beurre de karité. Ce soin hydrate les peaux normales, sèches, grasses, mixtes ou matures.
   Updated: 2026-11-26T17:27:17Z
   Vendor: Nellcréations
@@ -66,6 +66,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gommage-corporel-avril-corps-tube-couleur-603.webp?v=1780330954
   Price: 9,00 € EUR
+- [Base teint matifiante Avril bio lisse pores visage](https://www.nellcreations.com/products/base-de-teint-matifiante-30-ml-certifiee-bio): La base de teint matifiante Avril certifiée bio lisse la peau et réduit les pores. Sa formule non grasse unifie le teint et prépare le visage au maquillage.
+  Updated: 2026-12-03T10:09:45Z
+  Vendor: Nellcréations
+  Product Type: Base de teint matifiante
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/base-de-teint-matifiante-avril-tube-beige-damorce-visage-889.webp?v=1780331029
+  Price: 11,00 € EUR
 - [Taille crayon double Avril avec réservoir et curette](https://www.nellcreations.com/products/taille-crayon-double-avec-recuperateur-et-lamelle-nettoyante): Ce taille-crayon double Avril possède deux orifices de diamètres distincts pour crayons yeux et lèvres. Le réservoir et la lame intégrée facilitent l'entretien.
   Updated: 2026-10-14T09:29:12Z
   Vendor: Nellcréations
@@ -74,54 +81,54 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/taille-crayon-double-avec-recuperateur-et-lame-nettoyante-avril-825.webp?v=1780331095
   Price: 2,00 € EUR
 - [ perte de poids Epycure détox minceur naturelle](https://www.nellcreations.com/products/-perte-de-poids-1-mois): Cette  Epycure favorise l'élimination des toxines et des excès d'eau. Les gélules réduisent les fringales de sucre et stimulent les dépenses énergétiques.
-  Updated: 2026-11-24T14:44:23Z
+  Updated: 2026-12-02T15:14:10Z
   Vendor: Nellcréations
   Product Type: Complément alimentaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/-perte-de-poids-epycure-complement-alimentaire-pochette-elegante-776.webp?v=1780331106
-  Price: 16,20 € EUR
+  Price: 27,00 € EUR
 - [Gummies anti ballonnements Epycure digestion légère](https://www.nellcreations.com/products/gummies-anti-ballonnements): Ces gummies Epycure sont des compléments alimentaires pour le rééquilibrage de la flore intestinale. Ils réduisent les gaz et facilitent la digestion après un repas.
-  Updated: 2026-11-24T14:44:24Z
+  Updated: 2026-12-02T15:14:11Z
   Vendor: Nellcréations
   Product Type: Complément alimentaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gummies-anti-ballonnements-epycure-complement-alimentaire-pochon-vert-270.webp?v=1780331116
-  Price: 15,00 € EUR
+  Price: 25,00 € EUR
 - [Gel raffermissant corps prêle lierre tonifiant](https://www.nellcreations.com/products/gel-raffermissant): Ce gel raffermissant Nellcréations contient des extraits de prêle, de lierre et du collagène marin. Ses actifs favorisent l'élasticité, la souplesse et le tonus.
-  Updated: 2026-10-14T09:32:17Z
+  Updated: 2026-12-02T15:14:11Z
   Vendor: Nellcréations
   Product Type: Soin corps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gel-raffermissant-nellcreations-soin-corps-flacon-blanc-contours-835.webp?v=1780331124
-  Price: 21,60 € EUR
+  Price: 36,00 € EUR
 - [Gel amincissant thermo actif raffermissant corps](https://www.nellcreations.com/products/gel-thermo-amincissant-nellcreations): Ce gel thermo amincissant contient de la caféine et du lierre. Ses actifs chauffants favorisent la lipolyse et le raffermissement pour une peau lisse et tonifiée.
-  Updated: 2026-10-18T22:43:25Z
+  Updated: 2026-12-02T15:14:11Z
   Vendor: Nellcréations
   Product Type: Soin corps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gel-thermo-amincissant-nellcreations-soin-corps-bouteille-cylindrique-450.webp?v=1780331137
-  Price: 21,00 € EUR
+  Price: 35,00 € EUR
 - [Bouquet parfumé nuage de coton diffuseur fleur](https://www.nellcreations.com/products/bouquet-parfume-nuage-de-coton): Ce diffuseur de parfum Nellcréations imprègne des tiges de rotin pour libérer une senteur de fleur de coton. Ce flacon assure une diffusion constante et durable.
-  Updated: 2026-10-31T11:38:26Z
+  Updated: 2026-12-03T09:15:07Z
   Vendor: Nellcréations
   Product Type: Diffuseur de parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/bouquet-parfume-nuage-de-coton-nellcreations-diffuseur-parfum-498.webp?v=1780331155
   Price: 24,00 € EUR
 - [Parfum ambiance nuage coton pour maison douce](https://www.nellcreations.com/products/parfum-dambiance-nuage-de-coton): Ce parfum d ambiance Nellcréations à la fleur de coton diffuse une senteur légère dans la maison. Ce vaporisateur crée une atmosphère par simple pulvérisation.
-  Updated: 2026-11-19T20:58:41Z
+  Updated: 2026-12-04T15:35:55Z
   Vendor: Nellcréations
   Product Type: Parfum d'ambiance
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/parfum-dambiance-nuage-de-coton-nellcreations-flacon-verre-346.webp?v=1780331163
   Price: 15,00 € EUR
 - [Draineur minceur thé pêche élimination naturelle](https://www.nellcreations.com/products/draineur-elimination-arome-the-peche): Ce draineur aux dix extraits de plantes et arôme thé pêche favorise l'élimination de l'eau. Le thé de java et le fenouil soutiennent les fonctions urinaires.
-  Updated: 2026-10-27T10:07:58Z
+  Updated: 2026-12-02T15:14:11Z
   Vendor: Nellcréations
   Product Type: Complément alimentaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/draineur-elimination-arome-the-peche-nellcreations-complement-792.webp?v=1780331172
-  Price: 23,40 € EUR
+  Price: 39,00 € EUR
 - [Boucles d'oreilles Pétale de Rosée en résine fleurie](https://www.nellcreations.com/products/boucles-doreilles-petales-rose-nellcreations): Ces boucles d'oreilles botaniques présentent des pétales de fleurs naturelles sous résine. La monture en acier inoxydable mesure 2 cm. Ce bijou résiste à l'eau.
   Updated: 2026-07-21T22:32:42Z
   Vendor: Nellcréations
@@ -136,13 +143,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/bougie-parfumee-nuage-de-coton-nellcreations-soja-blanche-cremeuse-108.webp?v=1780331215
   Price: 33,00 € EUR
-- [Collier Rosa Rouge en fleur naturelle et résine](https://www.nellcreations.com/products/collier-rosa-rouge): Ce collier Rosa Rouge contient une fleur naturelle séchée sous résine. Le médaillon et la chaîne de 50 cm sont en acier inoxydable antiallergique et résistant.
-  Updated: 2026-07-21T22:33:16Z
-  Vendor: Nellcréations
-  Product Type: Bijoux
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/collier-rosa-rouge-nellcreations-bijoux-pendentif-circulaire-cadre-410.webp?v=1780330621
-  Price: 19,00 € EUR
 - [Collier Rosa Cristal Bijou Botanique Fleur Résine](https://www.nellcreations.com/products/collier-rosa-cristal): Le collier Rosa Cristal présente une fleur naturelle séchée sous résine UV avec des strass roses. Ce bijou botanique fait main appartient à la marque Nellcréations.
   Updated: 2026-07-21T22:33:30Z
   Vendor: Nellcréations
@@ -157,20 +157,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/collier-rosa-rouge-eclat-nellcreations-bijoux-delicat-chaine-argentee-879.webp?v=1780330638
   Price: 19,00 € EUR
-- [Collier Jardin Éternel Bleu avec fleurs naturelles](https://www.nellcreations.com/products/collier-fleurs-bleues): Ce médaillon en acier inoxydable contient des fleurs bleues naturelles séchées sous résine. Le bijou fait main possède une chaîne de 50 cm résistante à l'eau.
-  Updated: 2026-07-21T22:33:59Z
-  Vendor: Nellcréations
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/collier-jardin-eternel-bleu-nellcreations-delicat-chaine-dargent-419.webp?v=1780330645
-  Price: 19,00 € EUR
-- [Boucles oreilles Jardin Éternel Bleu fleurs résine](https://www.nellcreations.com/products/boucles-doreilles-jardin-eternel-bleu-nellcreations): Ces boucles d oreilles botaniques Jardin Éternel Bleu présentent des pétales de fleurs naturelles sous résine. Les montures en acier inoxydable mesurent 2 cm.
-  Updated: 2026-07-21T22:34:07Z
-  Vendor: Nellcréations
-  Product Type: Bijoux
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/boucles-doreilles-jardin-eternel-bleu-nellcreations-bijoux-873.webp?v=1780330654
-  Price: 16,00 € EUR
 - [Boucles oreilles Poussière fée fleurs sous résine](https://www.nellcreations.com/products/boucles-doreilles-poussiere-de-fee-nellcreations): Ces boucles d oreilles botaniques contiennent des pétales de fleurs naturelles sous résine. Les montures en acier inoxydable mesurent 2 cm de diamètre.fr
   Updated: 2026-07-21T22:34:33Z
   Vendor: Nellcréations
@@ -179,14 +165,14 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/boucles-doreilles-poussiere-de-fee-nellcreations-doreilles-resine-778.webp?v=1780330689
   Price: 16,00 € EUR
 - [Pack Minceur aux trois soins cosmétiques raffermissants](https://www.nellcreations.com/products/pack-minceur): Le Pack Minceur Nellcréations contient trois soins ciblés. Le gel raffermissant tonifie la peau. Le thermo amincissant brûle les graisses. Le draineur évacue l'eau.
-  Updated: 2026-10-27T10:08:08Z
+  Updated: 2026-12-02T15:11:57Z
   Vendor: Nellcréations
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/pack-minceur-nellcreations-trois-flacons-plastique-blancs-etiquettes-454.webp?v=1780331253
   Price: 60,50 € EUR
 - [Bien vivre les changements – Le guide bien-être féminin](https://www.nellcreations.com/products/bien-vivre-les-changements-le-guide-bien-etre-feminin): Bien vivre les changements Le guide bien-être pour mieux comprendre et accompagner les changements hormonaux chez la femme. Parce que chaque femme traverse des changements au cours de sa vie, j'ai souhaité créer ce guide pour t'apporter des informations, des conseils et des idées simples pour mieux vivre cette période. Tu y trouveras des explications pour mieux comprendre ton corps, des conseils pour prendre soin de toi, des exercices de bien-être, des idées de repas équilibrés ainsi qu'un carnet personnel pour t'accompagner au quotidien. Format numérique : PDF téléchargeable. Annie – Nellcréations
-  Updated: 2026-11-12T22:40:51Z
+  Updated: 2026-12-02T11:23:26Z
   Vendor: Nellcréations
   Product Type: 
   Availability: Available
@@ -196,28 +182,28 @@
 ## Collections
 
 - [Compléments alimentaires - Naturels - Epycure](https://www.nellcreations.com/collections/minceur): Nellcréations propose la gamme Epycure avec des compléments alimentaires naturels comme les gummies anti ballonnements et les cures perte de poids pour la santé.
-  Updated: 2026-11-24T14:44:25Z
+  Updated: 2026-12-02T15:14:12Z
   Total Products: 2
 - [Avril cosmétiques](https://www.nellcreations.com/collections/soin-visage-avril): Nellcréations propose la gamme Avril cosmétiques incluant des soins du visage, du corps et du maquillage bio comme la BB crème, le sérum lissant ou le gommage.
-  Updated: 2026-11-26T17:24:59Z
+  Updated: 2026-12-03T12:24:09Z
   Total Products: 16
 - [Nellcréations - Gamme ambiance](https://www.nellcreations.com/collections/nellcreations-gamme-ambiance): La collection ambiance Nellcréations propose des bouquets parfumés, bougies et parfums pour la maison au parfum nuage de coton pour créer une atmosphère douce.
   Updated: 2026-11-01T12:21:59Z
   Total Products: 3
 - [Nellcréations - Gamme minceur et corps](https://www.nellcreations.com/collections/nellcreations-gamme-minceur-et-corps): La collection Nellcréations propose un draineur au thé pêche, un lait à la fleur de coton, des gels amincissants et un pack minceur pour le soin du corps complet.
-  Updated: 2026-11-05T20:44:22Z
+  Updated: 2026-12-02T15:14:12Z
   Total Products: 6
 - [Bijoux](https://www.nellcreations.com/collections/nouveaute-chez-nellcreations): Nellcréations propose une collection de bijoux artisanaux incluant des colliers et boucles d’oreilles aux thèmes floraux comme Rosa Rouge ou Jardin Éternel Bleu.
-  Updated: 2026-07-21T22:13:35Z
-  Total Products: 7
+  Updated: 2026-12-02T15:33:55Z
+  Total Products: 4
 - [Nellcréations](https://www.nellcreations.com/collections/nellcreations): Nellcréations propose une gamme de soins incluant lait hydratant, gels amincissants et packs minceur ainsi que des bougies et parfums d'ambiance au nuage de coton.
-  Updated: 2026-11-05T20:44:22Z
+  Updated: 2026-12-02T15:14:12Z
   Total Products: 8
 - [Meilleurs ventes](https://www.nellcreations.com/collections/meilleurs-ventes): La collection Meilleurs ventes de Nellcréations propose des soins Avril comme le gel nettoyant et des produits exclusifs tels que le draineur ou le gel fermeté.
-  Updated: 2026-11-19T12:22:33Z
-  Total Products: 10
+  Updated: 2026-12-02T15:33:55Z
+  Total Products: 13
 - [New! Shopify performance sharing is now turned on](https://www.nellcreations.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-26T17:24:59Z
+  Updated: 2026-12-03T12:24:09Z
   Total Products: 40
 
 ## Blogs
