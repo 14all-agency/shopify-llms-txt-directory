@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2019-01-08T19:10:02Z
 - Contact Email: nt_wholesale@verizon.net
-- Updated At: 2026-12-01T00:49:14.737Z
+- Updated At: 2026-12-08T01:04:44.738Z
 
 # NT Souvenirs & Gifts — Washington, DC Souvenir Store
 
@@ -263,7 +263,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/28-56.jpg?v=1705007236
   Price: $2.00 USD
 - [Plastic Keychain Washington DC Monuments App in iPad, 3.5"](https://ntsouvenirs.com/products/washington-dc-monuments-app-in-ipad-plastic-keychain): Washington DC Monuments App in iPad Plastic Keychain
-  Updated: 2026-11-30T15:15:21Z
+  Updated: 2026-12-01T04:44:16Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Plastic Keychain
   Availability: Available
@@ -882,7 +882,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/PIN30-61.1.png?v=1789328648
   Price: $5.99 USD
 - [Virginia is for Lovers Lapel Pin](https://ntsouvenirs.com/products/virginia-is-for-lovers-lapel-pin): Celebrate the charm of the Commonwealth with this Virginia is for Lovers Lapel Pin. Designed in the shape of Virginia, the pin features the iconic “Virginia is for Lovers” message with a bright red heart, bold black background, and polished gold-tone details. Its compact design makes it easy to wear on jackets, shirts, hats, bags, or lanyards. Perfect for tourists, residents, collectors, and gift shoppers, this lapel pin is a memorable Virginia souvenir and a stylish way to show love for the state. Size: 1 x 1.5 inWeight: 0.018 lb
-  Updated: 2026-11-29T14:52:48Z
+  Updated: 2026-12-01T04:44:03Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Lapel Pins
   Availability: Available
@@ -2143,7 +2143,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:47Z
   Total Products: 10
 - [Beanies](https://ntsouvenirs.com/collections/beanie): Shop Washington, D.C. beanies and winter hats featuring patriotic designs, American flags, Great Seal embroidery, DC monograms, pom-poms, and cold-weather styles. Warm, comfortable, and easy to wear, they’re perfect for winter travel, sightseeing, gifts, and everyday use.
-  Updated: 2026-11-28T19:53:47Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 5
 - [Statues](https://ntsouvenirs.com/collections/statue): Explore Washington, D.C. statues and decorative collectibles featuring iconic landmarks, patriotic symbols, cherry blossoms, eagles, flags, and memorable scenes from the nation’s capital. Perfect for display, gifting, and collecting.
   Updated: 2026-11-28T19:53:48Z
@@ -2152,13 +2152,13 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:48Z
   Total Products: 6
 - [Plates](https://ntsouvenirs.com/collections/plates): Shop Washington, D.C. decorative plates featuring iconic landmarks, cherry blossoms, patriotic designs, presidential themes, and classic capital scenes. Perfect for display, collecting, gifts, and memorable keepsakes from the nation’s capital.
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 37
 - [Picture Frames](https://ntsouvenirs.com/collections/picture-frames): Shop Washington, D.C. picture frames featuring iconic landmarks, patriotic designs, eagles, flags, cherry blossoms, and classic capital scenes. Perfect for displaying vacation photos, family memories, gifts, and keepsakes from the nation’s capital.
   Updated: 2026-11-28T19:53:48Z
   Total Products: 19
 - [Coffee Mugs](https://ntsouvenirs.com/collections/coffee-mug): Shop Washington, D.C. coffee mugs featuring iconic landmarks, patriotic designs, cherry blossoms, presidential themes, military styles, and classic capital souvenirs. Perfect for coffee, tea, gifts, office use, or everyday keepsakes.
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 29
 - [Shot Glasses](https://ntsouvenirs.com/collections/shot-glasses)
   Updated: 2026-11-28T19:53:48Z
@@ -2167,16 +2167,16 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:48Z
   Total Products: 13
 - [Keychains](https://ntsouvenirs.com/collections/keychains)
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 46
 - [Metal Keychains](https://ntsouvenirs.com/collections/metal-keychains): Shop Washington, D.C. metal keychains featuring iconic landmarks, patriotic designs, cherry blossoms, military themes, and classic capital souvenirs. Durable, collectible, and perfect for keys, bags, gifts, or everyday keepsakes.
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 33
 - [Plastic Keychains](https://ntsouvenirs.com/collections/plastic-keychains)
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 8
 - [Lapel Pins](https://ntsouvenirs.com/collections/lapel-pins): Shop Washington, D.C. lapel pins featuring iconic landmarks, patriotic designs, military themes, cherry blossoms, and classic capital souvenirs. Perfect for collectors, gifts, jackets, bags, and everyday keepsakes.
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 17
 - [Magnets](https://ntsouvenirs.com/collections/magnets): Shop Washington, D.C. magnets featuring iconic landmarks, cherry blossoms, patriotic designs, eagles, flags, monuments, and classic capital souvenirs. Perfect for refrigerators, offices, gifts, collections, and memorable keepsakes from the nation’s capital.
   Updated: 2026-11-28T19:53:48Z
@@ -2194,7 +2194,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:48Z
   Total Products: 12
 - [Cherry Blossom Collection](https://ntsouvenirs.com/collections/cherry-blossom-collection): Celebrate Washington, D.C.’s iconic cherry blossom season with souvenirs featuring pink blossoms, famous landmarks, and colorful capital scenes. Explore magnets, mugs, plates, snow globes, décor, gifts, and collectibles inspired by springtime in Washington, D.C.
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 74
 - [Apparel](https://ntsouvenirs.com/collections/sweatshirt)
   Updated: 2026-11-29T12:08:10Z
@@ -2212,22 +2212,22 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:48Z
   Total Products: 1
 - [Tumblers / Car mugs](https://ntsouvenirs.com/collections/tumblers-car-mugs): Shop Washington, D.C. tumblers and travel mugs featuring iconic landmarks, patriotic designs, cherry blossoms, presidential themes, and classic capital souvenirs. Perfect for commuting, travel, gifts, and everyday drinks.
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 11
 - [Replicas](https://ntsouvenirs.com/collections/replicas): Shop detailed Washington, D.C. landmark replicas featuring the U.S. Capitol, White House, Lincoln Memorial, Jefferson Memorial, Washington Monument, Pentagon, Iwo Jima Memorial, and more. Perfect for collectors, gifts, office décor, and memorable keepsakes from the nation’s capital.
   Updated: 2026-11-28T19:53:49Z
   Total Products: 10
 - [Snow globes](https://ntsouvenirs.com/collections/snow-globes): Shop Washington, D.C. snow globes featuring iconic landmarks, cherry blossoms, patriotic designs, the White House, U.S. Capitol, Washington Monument, and more. Perfect for collectors, gifts, holiday displays, and memorable keepsakes from the nation’s capital.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 19
 - [Crystals](https://ntsouvenirs.com/collections/crystals): Shop Washington, D.C. crystal collectibles featuring iconic landmarks, monuments, patriotic scenes, and detailed 3D designs. Elegant and gift-ready, these crystal keepsakes are perfect for desks, offices, display cabinets, collectors, and memorable souvenirs from the nation’s capital.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 26
 - [Shoulder Bags](https://ntsouvenirs.com/collections/tote-bags): Shop Washington, D.C. shoulder bags featuring cherry blossoms, patriotic designs, American flags, iconic landmarks, and classic “I Love DC” styles. Practical, reusable, and gift-ready, they’re perfect for shopping, travel, sightseeing, everyday use, and memorable keepsakes from the nation’s capital.
   Updated: 2026-11-28T19:53:49Z
   Total Products: 7
 - [Bells](https://ntsouvenirs.com/collections/bells): Shop Washington, D.C. souvenir bells featuring iconic landmarks, patriotic designs, presidential seals, cherry blossoms, and detailed capital scenes. Perfect for collectors, display, gifts, and memorable keepsakes from the nation’s capital.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T20:03:39Z
   Total Products: 14
 - [Visors](https://ntsouvenirs.com/collections/visors): Shop Washington, D.C. visors featuring patriotic embroidery, USA themes, iconic DC designs, and classic souvenir styles. Lightweight and comfortable, they’re perfect for sightseeing, outdoor activities, travel, golf, and everyday wear.
   Updated: 2026-11-28T19:53:49Z
@@ -2245,34 +2245,34 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-29T12:08:10Z
   Total Products: 14
 - [Patriot Collection](https://ntsouvenirs.com/collections/patriot-collection): Celebrate American pride with Washington, D.C. souvenirs featuring USA flags, bald eagles, patriotic colors, iconic landmarks, and classic red, white, and blue designs. Perfect for gifts, travel keepsakes, patriotic events, and everyday displays.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 53
 - [Apparel](https://ntsouvenirs.com/collections/apparel): Shop Washington, D.C. apparel featuring patriotic graphics, iconic landmarks, presidential themes, DC designs, and classic souvenir styles. Explore T-shirts, sweatshirts, hoodies, hats, caps, and more for sightseeing, travel, gifts, and everyday wear.
-  Updated: 2026-11-29T12:08:10Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 77
 - [Drinkware](https://ntsouvenirs.com/collections/drinkware): Shop Washington, D.C. drinkware featuring iconic landmarks, presidential seals, cherry blossoms, patriotic designs, and classic capital souvenirs. Explore mugs, tumblers, travel cups, and shot glasses that are perfect for gifts, collections, travel memories, and everyday use.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 39
 - [White House Collection](https://ntsouvenirs.com/collections/white-house): Shop White House souvenirs and collectibles featuring one of Washington, D.C.’s most iconic landmarks. Explore plates, magnets, mugs, replicas, ornaments, and other keepsakes perfect for gifts, display, and remembering a visit to the nation’s capital.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T20:03:39Z
   Total Products: 52
 - [The Capitol Collection](https://ntsouvenirs.com/collections/the-capitol): Shop U.S. Capitol souvenirs and collectibles featuring one of Washington, D.C.’s most recognizable landmarks. Explore replicas, magnets, mugs, plates, apparel, ornaments, and other keepsakes perfect for gifts, display, and memories of the nation’s capital.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 46
 - [All Keepsakes](https://ntsouvenirs.com/collections/all-keepsakes): Explore our complete collection of Washington, D.C. keepsakes featuring iconic landmarks, patriotic designs, cherry blossoms, presidential themes, and classic capital souvenirs. Shop keychains, magnets, plates, figurines, coins, ornaments, snow globes, picture frames, lapel pins, and more for gifts, collections, and lasting memories of Washington, D.C.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T20:03:39Z
   Total Products: 259
 - [Best Sellers](https://ntsouvenirs.com/collections/best-sellers)
   Updated: 2026-11-28T19:53:49Z
   Total Products: 25
 - [Holiday Gifts Under $15](https://ntsouvenirs.com/collections/dc-gifts-under-15): Shop holiday gifts under $15! Discover Washington DC Christmas ornaments, snow globes, stocking stuffers and affordable keepsakes for everyone.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 220
 - [DC Holiday Gifts & Keepsakes](https://ntsouvenirs.com/collections/dc-holiday-gifts-keepsakes): Celebrate the holiday season with a little piece of Washington, D.C.! Discover festive souvenirs, collectible snow globes, cozy winter accessories, ornaments, and thoughtful gifts inspired by the nation's capital. Whether you're shopping for family, friends, or yourself, find memorable DC keepsakes to make the season special.
-  Updated: 2026-11-28T19:53:49Z
+  Updated: 2026-12-01T12:11:12Z
   Total Products: 55
 - [New! Shopify performance sharing is now turned on](https://ntsouvenirs.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-29T12:08:10Z
+  Updated: 2026-12-01T20:03:39Z
   Total Products: 542
 
 ## Blogs
