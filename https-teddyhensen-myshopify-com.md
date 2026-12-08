@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2024-09-27T16:41:54Z
 - Contact Email: james.findlater@shopify.com
-- Updated At: 2026-11-30T00:30:46.177Z
+- Updated At: 2026-12-08T00:28:31.169Z
 
 ## Products
 
