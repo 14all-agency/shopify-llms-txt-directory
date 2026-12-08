@@ -6,19 +6,19 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2014-08-30T11:01:31Z
 - Contact Email: mail@lawadesign.dk
-- Updated At: 2026-11-30T00:28:04.600Z
+- Updated At: 2026-12-08T00:31:46.070Z
 
 ## Products
 
 - [Arc Pendant - White - LAWA DESIGN](https://lawadesign.dk/products/arc-white): Arc Pendant by LAWA DESIGN
-  Updated: 2026-11-22T23:00:10Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Ceiling Light Fixtures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_WHITE_Lightgreybg_02_lowres.jpg?v=1714044658
-  Price: kr 1,399.00 DKK
+  Price: kr 1,999.00 DKK
 - [Delta Clock Oak](https://lawadesign.dk/products/delta-oak): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-29T22:12:51Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Wall Clocks
   Availability: Available
@@ -26,20 +26,20 @@
   - [Black hands](https://lawadesign.dk/products/delta-oak?variant=1261896235)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/products/wall-clocks-delta-clock-oak-6.jpg?v=1714248699
-    Price: kr 719.00 DKK
+    Price: kr 899.00 DKK
   - [White hands](https://lawadesign.dk/products/delta-oak?variant=1261899051)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/products/wall-clocks-delta-clock-oak-7.jpg?v=1708884768
-    Price: kr 719.00 DKK
+    Price: kr 899.00 DKK
 - [Delta Clock White](https://lawadesign.dk/products/delta-white): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-27T20:11:28Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Wall Clocks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTA_WHITE_LIGHTGREYBG_lowres_33edffc0-239c-4480-8a3e-a4332cc1dd3c.jpg?v=1713978661
-  Price: kr 719.00 DKK
+  Price: kr 899.00 DKK
 - [Arc Pendant - Plywood - LAWA DESIGN](https://lawadesign.dk/products/arc-plywood): Arc Pendant by LAWA DESIGN
-  Updated: 2026-11-22T23:00:10Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Ceiling Light Fixtures
   Availability: Available
@@ -47,49 +47,49 @@
   - [Black cable](https://lawadesign.dk/products/arc-plywood?variant=37304017617054)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_PLYWOOD_LIGHTGREYBG_blackcord_lowres.jpg?v=1713971943
-    Price: kr 1,819.00 DKK
+    Price: kr 2,599.00 DKK
   - [White cable](https://lawadesign.dk/products/arc-plywood?variant=37304017649822)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_PLYWOOD_LIGHTGREYBG_whitecord_lowres.jpg?v=1713971943
-    Price: kr 1,819.00 DKK
+    Price: kr 2,599.00 DKK
 - [Arc Pendant Black Plywood](https://lawadesign.dk/products/arc-black): Arc Pendant by LAWA DESIGN
-  Updated: 2026-11-22T23:00:10Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Ceiling Light Fixtures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_BLACK_lightgreybg_02_lowres_d9cb89bd-83ab-4992-bd08-9fd452c23409.jpg?v=1714043472
-  Price: kr 1,819.00 DKK
+  Price: kr 2,599.00 DKK
 - [Delta Clock Black Oak](https://lawadesign.dk/products/delta-black): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-27T04:25:30Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Wall Clocks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTA_CLOCK_BLACK_OAK_LIGHT_GREY_BG_lowres.jpg?v=1789562458
-  Price: kr 719.00 DKK
+  Price: kr 899.00 DKK
 - [Twist Shelf](https://lawadesign.dk/products/twist-shelf): 2-in-1 wooden shelf and magnetic board.
 Two functions united by a simple twist, turning them into a sculptural object.
-  Updated: 2026-11-28T05:47:51Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/frontal_kitchen_square_lightgrey.jpg?v=1713968942
-  Price: kr 1,639.00 DKK
-- [Delta Stand Black](https://lawadesign.dk/products/delta-stand): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-27T16:03:35Z
+  Price: kr 2,049.00 DKK
+- [Delta Stand Black](https://lawadesign.dk/products/delta-stand): Delta Stand Black – lets you place Delta Clock on a shelf, desk or other surface. Matte black, grip stickers included.
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_black_SQUARE_04_light_lowres.jpg?v=1713993199
-  Price: kr 181.00 DKK
-- [Delta Stand White](https://lawadesign.dk/products/delta-stand-white): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-22T23:00:12Z
+  Price: kr 259.00 DKK
+- [Delta Stand White](https://lawadesign.dk/products/delta-stand-white): Delta Stand White – lets you place Delta Clock on a shelf, desk or other surface. Matte white, grip stickers included.
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_white_SQUARE_04_light_lowres.jpg?v=1713993129
-  Price: kr 181.00 DKK
+  Price: kr 259.00 DKK
 - [Delta Clock Smoked Oak](https://lawadesign.dk/products/delta-clock-smoked-oak): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-28T06:11:46Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Wall Clocks
   Availability: Available
@@ -97,41 +97,41 @@ Two functions united by a simple twist, turning them into a sculptural object.
   - [Black hands](https://lawadesign.dk/products/delta-clock-smoked-oak?variant=42545351360759)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTACLOCKS_LIGHTGREYBG_SMOKED_BLHANDS_lowres.jpg?v=1713981955
-    Price: kr 719.00 DKK
+    Price: kr 899.00 DKK
   - [White hands](https://lawadesign.dk/products/delta-clock-smoked-oak?variant=42545351393527)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTACLOCKS_LIGHTGREYBG_SMOKED_WHHANDS_lowres.jpg?v=1713981955
-    Price: kr 719.00 DKK
+    Price: kr 899.00 DKK
 - [Stack Organizer Set](https://lawadesign.dk/products/stack-organiser-set): Description Stack is a collection of modular desk organizers that can be combined and stacked in different ways. A flexible storage solution for multiple purposes. Stack Organizer Set contains the following five elements: 1 x Stack Organizer - Small1 x Stack Organizer - Medium1 x Stack Organizer - Large1 x Stack Lid1 x Stack Tray Materials and size Set size 27 cm (width) x 9 cm (depth) x 12 cm (height) Material Beech wood (untreated) Set weight 0.6 kg The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.Leftover wood from the production is compressed and recycled into other products, such as wood fuel bricks.
-  Updated: 2026-11-29T16:20:06Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/SET_01_FRONTAL_1B_LIGHTGREY_CROPPED_lowres.jpg?v=1714046243
-  Price: kr 419.00 DKK
+  Price: kr 699.00 DKK
 - [Stack Organizer - Small](https://lawadesign.dk/products/stack-organiser-small): Description Stack is a collection of modular desk organizers that can be combined and stacked in different ways. A flexible storage solution for multiple purposes. The small organizer is ideal for storing objects such as cables, flash drives, earbuds, bracelets, jewelry, etc. It can also contain small stationery items such as erasers or pencil sharpeners - making it a great addition to the larger organizers when you want to seperate items of different sizes.Please note that the above price only includes 1 x Stack Organizer - Small. If you wish to purchase multiple sizes or a set, you can see the full collection of organizers here. Materials and size Size Ø9 cm, height 3.8 cm Material Beech wood (untreated) Weight 75 g The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.Leftover wood from the production is compressed and recycled into other products, such as wood fuel bricks.
-  Updated: 2026-11-22T23:00:13Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/S_FRONTAL_1B_GREY_CROPPED_light_lowres.jpg?v=1714047042
-  Price: kr 65.00 DKK
+  Price: kr 109.00 DKK
 - [Stack Organizer - Medium](https://lawadesign.dk/products/stack-organiser-medium): Description Stack is a collection of modular desk organizers that can be combined and stacked in different ways. A flexible storage solution for multiple purposes. The medium organizer is ideal for storing objects such as make up accessories, crayons, small scissors, wrist watches, etc. Please note that the above price only includes 1 x Stack Organizer - Medium. If you wish to purchase multiple sizes or a set, you can see the full collection of organizers here. Materials and size Size Ø9 cm, height 7.4 cm Material Beech wood (untreated) Weight 100 g The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.Leftover wood from the production is compressed and recycled into other products, such as wood fuel bricks.
-  Updated: 2026-11-22T23:00:13Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/M_FRONTAL_2B_LIGHTGREY_CROPPED_lowres.jpg?v=1714055986
-  Price: kr 95.00 DKK
+  Price: kr 159.00 DKK
 - [Stack Organizer - Large](https://lawadesign.dk/products/stack-organizer-large): Description Stack is a collection of modular desk organizers that can be combined and stacked in different ways. A flexible storage solution for multiple purposes. The large organizer is ideal for storing objects such as pencils, brushes, rulers, scissors, etc. Please note that the above price only includes 1 x Stack Organizer - Large. If you wish to purchase multiple sizes or a set, you can see the full collection of organizers here. Materials and size Size Ø9 cm, height 11 cm Material Beech wood (untreated) Weight 150 g The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.Leftover wood from the production is compressed and recycled into other products, such as wood fuel bricks.
-  Updated: 2026-11-22T23:00:14Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/L_FRONTAL_1B_LIGHTGREY_CROPPED_lowres.jpg?v=1714056589
-  Price: kr 155.00 DKK
+  Price: kr 259.00 DKK
 - [Stack Lid](https://lawadesign.dk/products/stack-lid): Description Stack is a collection of modular desk organizers that can be combined and stacked in different ways. A flexible storage solution for multiple purposes. The lid is compatible with any of the 3 organizers. Select the "smooth" option for a cleaner look or "edge" to store small objects such as rings, earrings, paper clips, etc.Please note that the above price only includes 1 x Stack Lid. If you wish to purchase multiple sizes or a set, you can see the full collection of organizers here. Materials and size Size Ø9 cm Material Beech wood (untreated) Weight 90 g The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.Leftover wood from the production is compressed and recycled into other products, such as wood fuel bricks.
-  Updated: 2026-11-22T23:00:14Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
@@ -139,105 +139,105 @@ Two functions united by a simple twist, turning them into a sculptural object.
   - [Edge](https://lawadesign.dk/products/stack-lid?variant=42662351831287)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/XS_CLOSEUP_02_light_lowres.jpg?v=1714057251
-    Price: kr 35.00 DKK
+    Price: kr 59.00 DKK
   - [Smooth](https://lawadesign.dk/products/stack-lid?variant=42662351864055)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/XS_CLOSEUP_01_light_lowres.jpg?v=1714057251
-    Price: kr 35.00 DKK
+    Price: kr 59.00 DKK
 - [Stack Tray](https://lawadesign.dk/products/stack-tray): Description Stack is a collection of modular desk organizers that can be combined and stacked in different ways. A flexible storage solution for multiple purposes. The tray is compatible with all 3 organizers as well as the lid. It can also be used on its own to store objects such as jewelry, necklaces, small accessories, etc.Please note that the above price only includes 1 x Stack Tray. If you wish to purchase multiple sizes or a set, you can see the full collection of organizers here. Materials and size Size 27x9x1.4 cm Material Beech wood (untreated) Weight 160 g The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.Leftover wood from the production is compressed and recycled into other products, such as wood fuel bricks.
-  Updated: 2026-11-22T23:00:14Z
+  Updated: 2026-12-02T14:17:55Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TRAY_FRONTAL_1B_LIGHTGREY_lowres.jpg?v=1714057582
-  Price: kr 95.00 DKK
+  Price: kr 159.00 DKK
 - [Twist Shelf Smoked Oak](https://lawadesign.dk/products/twist-shelf-smoked-oak): 2-in-1 wooden shelf and magnetic board.
 Two functions united by a simple twist, turning them into a sculptural object.
-  Updated: 2026-11-22T23:00:09Z
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TS_SM_frontal_kitchen_square_lightgreybg_lowres_15bee999-07a4-464d-8862-a98929282e02.jpg?v=1713981571
-  Price: kr 1,639.00 DKK
+  Price: kr 2,049.00 DKK
 - [Twist Shelf Black](https://lawadesign.dk/products/twist-shelf-black-1): Description 2-in-1 shelf and magnetic board in black oiled oak.Two functions united by a simple twist. Ideal for kitchens with the magnetic board serving as a knife strip and the shelf as storage for spices. Also applicable in other settings, like in entrance halls, as a magnetic key holder and storage space for accessories. How will you use yours? The shelf comes in 3 colours: Natural oak, smoked oak, and black oiled oak. Materials and size Size 70x6x6 cm Material Black Oiled Oak Weight 0.6 kg The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.
-  Updated: 2026-11-27T10:59:17Z
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TS_SM_frontal_kitchen_square_lightgreybg_lowres.jpg?v=1713981133
-  Price: kr 1,639.00 DKK
+  Price: kr 2,049.00 DKK
 - [Squiggle Organiser](https://lawadesign.dk/products/squiggle-organizer): Description Inspired by the curvy lines of a doodle, the Squiggle Organiser twists and turns from top to bottom. Bent from a single piece of premium grade plywood, its four compartments allow you to store and separate items of different sizes. Squiggle not only serves a practical purpose, but also aspires to spark joy and encourage creativity with its playful geometry. The top is made of birch plywood while the base is made of solid beech wood. Both are FSC  and locally harvested in Europe. Materials and size Size 16 cm (width) x 15 cm (depth) x 12 cm (height) Material Top: Birch plywood (untreated)Base: Solid beech wood (untreated) Weight 0.2 kg The wood and plywood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.
-  Updated: 2026-11-29T22:12:56Z
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/AXO01_PENCILS_LIGHTGREYBG_lowres.jpg?v=1713969528
-  Price: kr 349.00 DKK
-- [Spira Bowl Black](https://lawadesign.dk/products/spira-bowl-black): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-29T22:12:46Z
+  Price: kr 499.00 DKK
+- [Spira Bowl Black](https://lawadesign.dk/products/spira-bowl-black): Spira Bowl Black – a black oiled oak bowl by LAWA DESIGN whose spiralling compartments keep jewellery and small accessories apart. Ø 16 cm.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Bowl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/MASTER_JEWELRY_light_lowres.jpg?v=1713982698
-  Price: kr 349.00 DKK
-- [Movement for Delta Clock](https://lawadesign.dk/products/movement-for-delta-clock): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-27T17:32:46Z
+  Price: kr 499.00 DKK
+- [Movement for Delta Clock](https://lawadesign.dk/products/movement-for-delta-clock): Replacement movement for Delta Clock by LAWA DESIGN. Silent clock movement with double-sided stickers for mounting.
+  Updated: 2026-12-03T15:33:03Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/UTS_MOVEMENT_01_FRONT_819f9207-6360-4a27-9121-b4ae5d4868bf.jpg?v=1742990971
   Price: kr 99.00 DKK
-- [Hands for Delta Clock - Black](https://lawadesign.dk/products/hands-for-delta-clock): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-27T07:23:58Z
+- [Hands for Delta Clock - Black](https://lawadesign.dk/products/hands-for-delta-clock): Replacement hands for Delta Clock by LAWA DESIGN in matte black. Hour hand 8 cm, minute hand 10.5 cm.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTA_CLOCK_HANDS_01_BLACK.jpg?v=1743008993
   Price: kr 39.00 DKK
-- [Hands for Delta Clock - White](https://lawadesign.dk/products/hands-for-delta-clock-black-copy): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-28T06:11:53Z
+- [Hands for Delta Clock - White](https://lawadesign.dk/products/hands-for-delta-clock-black-copy): Replacement hands for Delta Clock by LAWA DESIGN in matte white. Hour hand 8 cm, minute hand 10.5 cm.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTA_CLOCK_HANDS_01_WHITE.jpg?v=1743008992
   Price: kr 39.00 DKK
-- [Magnetic logo for Twist Shelf](https://lawadesign.dk/products/magnetic-logo-for-twist-shelf): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-24T14:48:49Z
+- [Magnetic logo for Twist Shelf](https://lawadesign.dk/products/magnetic-logo-for-twist-shelf): Black magnetic logo for Twist Shelf by LAWA DESIGN. 5 x 1.3 cm.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TWIST_SHELF_LOGO_01.jpg?v=1743012184
   Price: kr 39.00 DKK
-- [Mounting ring for Arc Pendant - White](https://lawadesign.dk/products/mounting-ring-for-arc-pendant-white): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-09-29T06:42:37Z
+- [Mounting ring for Arc Pendant - White](https://lawadesign.dk/products/mounting-ring-for-arc-pendant-white): White mounting ring for Arc Pendant by LAWA DESIGN. Ø 8.5 cm, matches lamps with white cables.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_PENDANT_RING_01_WHITE.jpg?v=1743073107
   Price: kr 39.00 DKK
-- [Mounting ring for Arc Pendant - Black](https://lawadesign.dk/products/mounting-ring-for-arc-pendant-black): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-09-17T05:21:39Z
+- [Mounting ring for Arc Pendant - Black](https://lawadesign.dk/products/mounting-ring-for-arc-pendant-black): Black mounting ring for Arc Pendant by LAWA DESIGN. Ø 8.5 cm, matches lamps with black cables.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_PENDANT_RING_01_BLACK.jpg?v=1743074595
   Price: kr 39.00 DKK
-- [Cable for Arc Pendant - Black](https://lawadesign.dk/products/cable-for-arc-pendant-black): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-09-17T05:25:11Z
+- [Cable for Arc Pendant - Black](https://lawadesign.dk/products/cable-for-arc-pendant-black): Black fabric cable for Arc Pendant by LAWA DESIGN. 2.5 m with ceiling rose, screws and installation guide. Mounting ring sold separately.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARCPENDANTCABLE_BLACK_01.jpg?v=1743088670
   Price: kr 129.00 DKK
-- [Cable for Arc Pendant - White](https://lawadesign.dk/products/cable-for-arc-pendant-white): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-09-29T06:42:36Z
+- [Cable for Arc Pendant - White](https://lawadesign.dk/products/cable-for-arc-pendant-white): White fabric cable for Arc Pendant by LAWA DESIGN. 2.5 m with ceiling rose, screws and installation guide. Mounting ring sold separately.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARCPENDANTCABLE_WHITE_01.jpg?v=1743099323
   Price: kr 129.00 DKK
 - [Gradient Watch Black | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-black): Gradient Watch Black – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, Miyota quartz, 5 ATM.
-  Updated: 2026-11-29T18:14:58Z
+  Updated: 2026-12-07T20:13:23Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -245,13 +245,13 @@ Two functions united by a simple twist, turning them into a sculptural object.
   - [Leather strap](https://lawadesign.dk/products/gradient-watch-black?variant=51783075299668)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_BLACK_1010_LEATHER_SQUARE_01_lowres_4dbad25c-2005-4212-a609-4a0f7b62f502.jpg?v=1747167086
-    Price: kr 1,199.00 DKK
+    Price: kr 1,499.00 DKK
   - [Mesh band](https://lawadesign.dk/products/gradient-watch-black?variant=51783075332436)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_BLACK_1010_MESH_SQUARE_01_lowres.jpg?v=1751035658
-    Price: kr 1,199.00 DKK
+    Price: kr 1,499.00 DKK
 - [Gradient Watch Navy Blue | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-navy-blue): Gradient Watch Navy Blue – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-11-29T20:22:38Z
+  Updated: 2026-12-07T17:47:23Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -259,55 +259,55 @@ Two functions united by a simple twist, turning them into a sculptural object.
   - [Mesh band](https://lawadesign.dk/products/gradient-watch-navy-blue?variant=51851908219220)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_NAVY_MESH_CROP_01_lowres.jpg?v=1750864303
-    Price: kr 1,199.00 DKK
+    Price: kr 1,499.00 DKK
   - [Leather strap](https://lawadesign.dk/products/gradient-watch-navy-blue?variant=51851908186452)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_NAVY_LEATHER_CROP_01_lowres.jpg?v=1751110885
-    Price: kr 1,199.00 DKK
+    Price: kr 1,499.00 DKK
 - [Gradient Watch Silver | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-silver): Gradient Watch Silver – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-11-29T19:57:39Z
+  Updated: 2026-12-02T22:53:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_SILVER_1010_SQUARE_01_lowres.jpg?v=1747167362
-  Price: kr 1,199.00 DKK
+  Price: kr 1,499.00 DKK
 - [Gradient Watch Gold | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-gold): Gradient Watch Gold – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, Miyota quartz, 5 ATM.
-  Updated: 2026-11-29T12:15:51Z
+  Updated: 2026-12-06T19:28:03Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_GOLD_1010_SQUARE_01_lowres.jpg?v=1747168050
-  Price: kr 1,199.00 DKK
+  Price: kr 1,499.00 DKK
 - [Gradient Watch Rose Gold | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-rose-gold): Gradient Watch Rose Gold – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-11-26T13:35:29Z
+  Updated: 2026-12-04T21:11:07Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_ROSE_GOLD_1010_SQUARE_01_lowres.jpg?v=1747168265
-  Price: kr 1,199.00 DKK
-- [Leather Strap Black](https://lawadesign.dk/products/leather-strap-black): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-24T11:31:28Z
+  Price: kr 1,499.00 DKK
+- [Leather Strap Black](https://lawadesign.dk/products/leather-strap-black): Black genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_02_BLACK_leather_lowres.jpg?v=1748771702
-  Price: kr 239.00 DKK
-- [Leather Strap Navy Blue](https://lawadesign.dk/products/leather-strap-navy-blue): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-29T08:11:26Z
+  Price: kr 299.00 DKK
+- [Leather Strap Navy Blue](https://lawadesign.dk/products/leather-strap-navy-blue): Navy blue genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_NAVY_leather_lowres_86fe558c-39f7-481e-87c3-5b2cd049168f.jpg?v=1748773208
-  Price: kr 239.00 DKK
-- [Leather Strap Grey](https://lawadesign.dk/products/leather-strap-grey): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-25T14:31:07Z
+  Price: kr 299.00 DKK
+- [Leather Strap Grey](https://lawadesign.dk/products/leather-strap-grey): Grey genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_GREY_lowres.jpg?v=1748773088
-  Price: kr 239.00 DKK
-- [Leather Strap White](https://lawadesign.dk/products/leather-strap-white): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-28T10:12:39Z
+  Price: kr 299.00 DKK
+- [Leather Strap White](https://lawadesign.dk/products/leather-strap-white): White genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -315,62 +315,62 @@ Two functions united by a simple twist, turning them into a sculptural object.
   - [Gold buckle](https://lawadesign.dk/products/leather-strap-white?variant=51856119824724)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_WHITE_GB_lowres.jpg?v=1749214960
-    Price: kr 239.00 DKK
+    Price: kr 299.00 DKK
   - [Silver buckle](https://lawadesign.dk/products/leather-strap-white?variant=51856119857492)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_WHITE_SB_lowres.jpg?v=1749214960
-    Price: kr 239.00 DKK
-- [Leather Strap Beige](https://lawadesign.dk/products/leather-strap-beige): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-22T23:00:05Z
+    Price: kr 299.00 DKK
+- [Leather Strap Beige](https://lawadesign.dk/products/leather-strap-beige): Beige genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_BEIGE_lowres.jpg?v=1749215689
-  Price: kr 239.00 DKK
-- [Mesh Band Black](https://lawadesign.dk/products/mesh-band-black): Black mesh band for Gradient Watch.
-  Updated: 2026-11-28T21:44:06Z
+  Price: kr 299.00 DKK
+- [Mesh Band Black](https://lawadesign.dk/products/mesh-band-black): Black mesh band for Gradient Watch by LAWA DESIGN. Matte 316L stainless steel, 18 mm wide.
+  Updated: 2026-12-06T15:16:42Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_02_BLACK_mesh_lowres.jpg?v=1748113650
-  Price: kr 239.00 DKK
-- [Mesh Band Navy Blue](https://lawadesign.dk/products/mesh-band-navy-blue): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-22T23:00:05Z
+  Price: kr 299.00 DKK
+- [Mesh Band Navy Blue](https://lawadesign.dk/products/mesh-band-navy-blue): Navy blue mesh band for Gradient Watch by LAWA DESIGN. Matte 316L stainless steel, 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_NAVY_mesh_lowres.jpg?v=1748509324
-  Price: kr 239.00 DKK
-- [Mesh Band Silver](https://lawadesign.dk/products/mesh-band-silver): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-22T23:00:06Z
+  Price: kr 299.00 DKK
+- [Mesh Band Silver](https://lawadesign.dk/products/mesh-band-silver): Silver mesh band for Gradient Watch by LAWA DESIGN. Brushed 316L stainless steel, 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_SILVER_lowres_49707085-6ffe-4b5e-9926-d8ec37712df0.jpg?v=1748771178
-  Price: kr 239.00 DKK
-- [Mesh Band Gold](https://lawadesign.dk/products/mesh-band-gold): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-22T23:00:06Z
+  Price: kr 299.00 DKK
+- [Mesh Band Gold](https://lawadesign.dk/products/mesh-band-gold): Gold mesh band for Gradient Watch by LAWA DESIGN. Brushed 316L stainless steel, 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_GOLD_lowres_b4656ad5-7153-422a-842b-967367e15268.jpg?v=1749216217
-  Price: kr 239.00 DKK
-- [Mesh Band Rose Gold](https://lawadesign.dk/products/mesh-band-rose-gold): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-22T23:00:06Z
+  Price: kr 299.00 DKK
+- [Mesh Band Rose Gold](https://lawadesign.dk/products/mesh-band-rose-gold): Rose gold mesh band for Gradient Watch by LAWA DESIGN. Brushed 316L stainless steel, 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_ROSE_GOLD_lowres_33a3d4f2-ff98-4fd1-b435-5ddd5ec972fc.jpg?v=1749216455
-  Price: kr 239.00 DKK
-- [Mounting steel tube for Twist Shelf](https://lawadesign.dk/products/mounting-steel-tube-for-twist-shelf): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-07-11T00:03:10Z
+  Price: kr 299.00 DKK
+- [Mounting steel tube for Twist Shelf](https://lawadesign.dk/products/mounting-steel-tube-for-twist-shelf): Stainless steel mounting tube for Twist Shelf by LAWA DESIGN. Screw included.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TWISTSHELFTUBE_01_MASTER.png?v=1781273926
   Price: kr 39.00 DKK
 - [Gradient Watch Pine Green | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-pine-green): Gradient Watch Pine Green – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-11-29T16:38:04Z
+  Updated: 2026-12-07T13:27:33Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -383,57 +383,57 @@ Two functions united by a simple twist, turning them into a sculptural object.
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_GREEN_LEATHER_CROP_01_lowres.jpg?v=1791802561
     Price: kr 1,349.00 DKK
-- [Mesh Band Pine Green](https://lawadesign.dk/products/mesh-band-pine-green): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-11-22T23:00:07Z
+- [Mesh Band Pine Green](https://lawadesign.dk/products/mesh-band-pine-green): Pine green mesh band for Gradient Watch by LAWA DESIGN. Matte 316L stainless steel, 18 mm wide.
+  Updated: 2026-12-02T14:18:45Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/PINE_GREEN_MESH_BAND_01B.jpg?v=1795016425
-  Price: kr 239.00 DKK
+  Price: kr 299.00 DKK
 
 ## Collections
 
 - [Clocks](https://lawadesign.dk/collections/wall-clocks)
-  Updated: 2026-11-28T12:00:22Z
+  Updated: 2026-12-01T12:00:22Z
   Total Products: 5
 - [Lamps](https://lawadesign.dk/collections/lamps)
-  Updated: 2026-11-22T23:00:11Z
+  Updated: 2026-11-30T23:00:56Z
   Total Products: 3
 - [Shelves](https://lawadesign.dk/collections/shelves)
-  Updated: 2026-11-27T12:01:03Z
+  Updated: 2026-11-30T23:00:55Z
   Total Products: 3
 - [Accessories](https://lawadesign.dk/collections/accessories)
-  Updated: 2026-11-28T12:00:21Z
+  Updated: 2026-11-30T23:00:58Z
   Total Products: 4
 - [All products](https://lawadesign.dk/collections/all)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-07T12:00:22Z
   Total Products: 45
 - [Desk Organisers](https://lawadesign.dk/collections/desk-organizers)
-  Updated: 2026-11-28T12:00:21Z
+  Updated: 2026-11-30T23:01:00Z
   Total Products: 10
 - [Outlet](https://lawadesign.dk/collections/outlet): Welcome to our Sample Store! On this page you can find discounted prototype items that are not in our regular collection. Sample items work completely fine and come in standard packaging. All Delta Clock models come with either black or white hands. Please contact us if you have any questions!
-  Updated: 2026-06-03T20:40:50Z
-  Total Products: 2
+  Updated: 2026-12-02T14:07:12Z
+  Total Products: 0
 - [Sample Store](https://lawadesign.dk/collections/sample-store): On this page you can find discounted prototype items that are not in our regular collection. Sample items work completely fine and come in standard packaging. All Delta Clock models come with either black or white hands. Please contact us if you have any questions!
-  Updated: 2026-06-03T20:41:23Z
-  Total Products: 3
+  Updated: 2026-12-02T14:07:12Z
+  Total Products: 1
 - [Watches](https://lawadesign.dk/collections/watches): Read time in colour, not numbers. Gradient Watch tells time with two overlapping gradients. A minimalist watch designed by architects. 38 mm, unisex.
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-07T12:00:22Z
   Total Products: 8
 - [Stack Organizer](https://lawadesign.dk/collections/stack-organizer)
-  Updated: 2026-11-22T23:00:15Z
+  Updated: 2026-11-30T23:01:00Z
   Total Products: 6
 - [Disable  codes](https://lawadesign.dk/collections/disable--codes)
-  Updated: 2026-11-28T12:00:21Z
-  Total Products: 12
+  Updated: 2026-12-07T12:00:22Z
+  Total Products: 51
 - [Spare parts](https://lawadesign.dk/collections/spare-parts)
-  Updated: 2026-11-28T12:00:21Z
+  Updated: 2026-12-04T12:00:19Z
   Total Products: 9
-- [All products](https://lawadesign.dk/collections/all-products): For filtering on collections page.
-  Updated: 2026-11-29T12:00:14Z
+- [All products](https://lawadesign.dk/collections/all-products): Shop all LAWA products – Gradient Watch, Delta Clock, Twist Shelf and more.
+  Updated: 2026-12-07T12:00:22Z
   Total Products: 46
 - [Straps](https://lawadesign.dk/collections/straps)
-  Updated: 2026-11-29T12:00:14Z
+  Updated: 2026-12-07T12:00:22Z
   Total Products: 12
 
 ## Blogs
@@ -544,10 +544,10 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2022-07-07T10:04:00Z
 - [Find a store near you](https://lawadesign.dk/pages/find-a-store-near-you): Are you interested in becoming our retailer? Read more! Australia Aura Objects 99 Magill Rd Stepney, South Australia www.auraobjects.com Cube and C...
   Updated: 2023-01-30T17:25:10Z
-- [Linktree](https://lawadesign.dk/pages/linktree): Join the waitlist for Gradient Watch Pine Green Shop About us Newsletter: Get -10% on your first order Find retailers Become our retailer Contact us
-  Updated: 2026-10-12T13:11:35Z
-- [Become our retailer](https://lawadesign.dk/pages/become-our-retailer): If you are interested in becoming one of our retailers, contact us by e-mail or see our collection here: For Europe and Northern America: For Asia ...
-  Updated: 2024-09-17T14:46:45Z
+- [Linktree](https://lawadesign.dk/pages/linktree): Shop About us Newsletter: Get -10% on your first order Find retailers Become our retailer Contact us
+  Updated: 2026-12-02T14:03:29Z
+- [Become our retailer](https://lawadesign.dk/pages/become-our-retailer): If you are interested in becoming one of our retailers, contact us by e-mail or see our collection here: For Europe and North America:
+  Updated: 2026-12-01T13:58:20Z
 - [Newsletter](https://lawadesign.dk/pages/newsletter): @import url("https://assets.mlcdn.com/fonts.css?version=1693313"); /* LOADER */ .ml-form-embedSubmitLoad { display: inline-block; width: 20px; heig...
   Updated: 2023-09-14T08:25:06Z
 - [FAQ](https://lawadesign.dk/pages/faq): Below is a list of frequently asked questions. If you did not find an answer you were looking for, contact us on mail@lawadesign.dk! • General Do y...
@@ -564,8 +564,6 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2026-01-28T15:29:57Z
 - [Gradient Watch Waitlist](https://lawadesign.dk/pages/gradient-watch-waitlist)
   Updated: 2024-10-30T17:32:17Z
-- [Black Friday  – Up to 40% Off Danish Design | LAWA DESIGN](https://lawadesign.dk/pages/black-friday): Welcome to our biggest  of the year. Get up to 40% off our collection of functional art pieces – watches, wall clocks, shelves, lamps and organ...
-  Updated: 2026-11-05T22:49:48Z
 - [GDPR Privacy Requests](https://lawadesign.dk/pages/gdpr-privacy-requests): #form-gdpr-access-data-request, #form-gdpr-correct-info-request, #form-gdpr-delete-data-request { display: none; } #gdpr_page button { background-c...
   Updated: 2026-06-08T09:11:13Z
 - [US Privacy Requests](https://lawadesign.dk/pages/us-privacy-requests): #form-us-access-data-request, #form-us-correct-info-request, #form-us-delete-data-request { display: none; } #us_page button { background-color: tr...
@@ -578,8 +576,6 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2026-06-17T20:26:36Z
 - [Imprint](https://lawadesign.dk/pages/imprint): LAWA DESIGN I/SSamsøgade 7, 4 th2100 CopenhagenDenmarkCVR DK35345965 mail@lawadesign.dk(+45) 31 22 33 45Owners: Ewa Bryzek, Allen Shakir
   Updated: 2026-07-27T13:31:56Z
-- [Gradient Watch Collection](https://lawadesign.dk/pages/gradient-watch-collection)
-  Updated: 2026-07-27T14:34:06Z
 - [Gradient Watch Pine Green Sign-up](https://lawadesign.dk/pages/gradient-watch-pine-green-sign-up)
   Updated: 2026-10-08T18:35:39Z
 - [FAQ – Gradient Watch](https://lawadesign.dk/pages/faq-gradient-watch): How do you read the time on Gradient Watch? Gradient Watch shows the time with two overlapping gradients – one for the hours and one for the minute...
