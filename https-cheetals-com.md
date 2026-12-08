@@ -6,7 +6,7 @@
 - Timezone: America/Halifax
 - Created At: 2023-03-08T15:01:41Z
 - Contact Email: info@cheetals.com
-- Updated At: 2026-12-01T01:15:34.566Z
+- Updated At: 2026-12-08T01:15:45.479Z
 
 ## Products
 
@@ -169,6 +169,14 @@
     Updated: 2026-11-26T12:01:06Z
     Author: CHEETALS
     Tags: first time home buyers, first-time home buyers guide, home buyer due-diligence, home buying, housing market faqs, income, , passive income, passive investing, property market, real estate
+  - [Why Conducting Comprehensive Due Diligence Generates Confidence in First-Time Home Buying](https://cheetals.com/blogs/news/why-conducting-comprehensive-due-diligence-generates-confidence-in-first-time-home-buying): Why Conducting Comprehensive Due Diligence Generates Confidence in First-Time Home Buying
+    Updated: 2026-12-01T12:00:45Z
+    Author: CHEETALS
+    Tags: confidence in real estate investments, due diligence, first time home buyers, first-time home buyers guide, home buyer due-diligence, home buying, income, investing, passive income, real estate
+  - [Passive Income Generation: Understanding the Real Estate Landscape](https://cheetals.com/blogs/news/passive-income-generation-understanding-the-real-estate-landscape): Passive Income Generation: Understanding the Real Estate Landscape
+    Updated: 2026-12-03T12:01:03Z
+    Author: CHEETALS
+    Tags: build wealth through real estate, first time home buyers, home buyer due-diligence, income,  properties, money, passive income, real estate, real estate opportunities, rental income
 
 ## Store Pages
 
