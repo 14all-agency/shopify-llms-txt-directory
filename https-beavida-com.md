@@ -6,7 +6,7 @@
 - Timezone: Europe/Madrid
 - Created At: 2025-09-02T12:59:54Z
 - Contact Email: hello@beavida.com
-- Updated At: 2026-12-01T00:32:48.920Z
+- Updated At: 2026-12-08T00:44:13.688Z
 
 Welcome to Beavida
 
@@ -341,6 +341,10 @@ We encourage responsible use of this information, ensuring that any outputs gene
     Updated: 2026-11-03T14:00:04Z
     Author: Larissa Bauml
     Tags: Menstruation
+  - [Why Tea Tastes Different 🫖 The Science of Brewing](https://beavida.com/blogs/news/why-tea-tastes-different): Why Tea Tastes Different 🫖 The Science of Brewing
+    Updated: 2026-12-06T07:00:03Z
+    Author: Larissa Bauml
+    Tags: Tea
   - [Beavida-Tee-Gewinnspiel Oktober 2026: 5 Tees zu gewinnen](https://beavida.com/blogs/news/beavida-oktober-2026-gewinnspiel): Beavida-Tee-Gewinnspiel Oktober 2026: 5 Tees zu gewinnen
     Updated: 2026-10-16T09:19:50Z
     Author: Larissa Bauml
