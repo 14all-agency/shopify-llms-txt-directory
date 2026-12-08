@@ -6,12 +6,12 @@
 - Timezone: Australia/Melbourne
 - Created At: 2021-12-14T01:29:47Z
 - Contact Email: support@andatech.com.au
-- Updated At: 2026-12-01T00:25:51.736Z
+- Updated At: 2026-12-08T00:35:23.421Z
 
 ## Products
 
 - [Ionmax ION610 6L Desiccant Dehumidifier - Ionmax Australia](https://ionmax.com.au/products/ionmax-ion610-6l-dehumidifier): Remove up to 6L of moisture per day with the ION610 desiccant dehumidifier. Automatic louvre. 1.8L water tank. Continuous drainage option. 2 years warranty
-  Updated: 2026-11-30T06:36:21Z
+  Updated: 2026-12-08T00:12:16Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
@@ -39,35 +39,35 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion90-filter.jpg?v=1639462095
   Price: $19.00 AUD
 - [HEPA 3-in-1 replacement filter for Ionmax ION430](https://ionmax.com.au/products/ion430-hepa-filter): Buy HEPA 3-in-1 replacement filter for your Ionmax ION430 air purifier! Enjoy cleaner air and enhanced performance. Order yours today for a healthier home.
-  Updated: 2026-11-27T08:01:36Z
+  Updated: 2026-12-02T04:28:31Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion430-filter-set.jpg?v=1639462116
   Price: $69.00 AUD
 - [HEPA 3-in-1 replacement filter for Ionmax Selah](https://ionmax.com.au/products/selah-hepa-filter): Replacement filter for Ionmax Selah available now! Keep your air clean and fresh by changing your HEPA 3-in-1 filter every 6 months. Shop today!
-  Updated: 2026-11-29T01:07:36Z
+  Updated: 2026-12-03T21:40:54Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion360-filter.jpg?v=1639462127
   Price: $45.00 AUD
 - [Ionmax Vienne 10L Desiccant Dehumidifier - Ionmax Australia](https://ionmax.com.au/products/ionmax-vienne-10l-dehumidifier): Remove 10L moisture daily with Ionmax Vienne desiccant dehumidifier. Ideal for the Australian climate. CHOICE recommended & Sensitive Choice .
-  Updated: 2026-11-30T07:37:26Z
+  Updated: 2026-12-07T02:01:56Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ionmax-vienne-ion630-desiccant-dehumidifier-choice.webp?v=1773636610
   Price: $549.00 AUD
 - [Ionmax Breeze Plus Antiviral Smart Air Purifier - Ionmax Austrakia](https://ionmax.com.au/products/ionmax-breeze-plus-antiviral-air-purifier): Stay safe indoors with Ionmax Breeze Plus antiviral HEPA air purifier with mobile app. Proven to reduce viral infectivity by 99.97%. 2+2 years warranty.
-  Updated: 2026-11-24T22:27:26Z
+  Updated: 2026-12-02T07:55:26Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_Breeze_Plus_UV_HEPA_air_purifier_with_mobile_app.jpg?v=1770622302
   Price: $399.00 AUD
 - [Antiviral HEPA 3-in-1 replacement filter for Ionmax Breeze series](https://ionmax.com.au/products/breeze-antiviral-hepa-filter): Buy replacement filters for Ionmax Breeze and Breeze Plus! Ensure optimal air quality by changing your antiviral HEPA filter every 12 months. Buy now.
-  Updated: 2026-11-30T23:13:59Z
+  Updated: 2026-12-08T00:00:02Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
@@ -158,14 +158,14 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion330-filter-set.jpg?v=1646018076
   Price: $37.00 AUD
 - [Replacement 3-in-1 Filter for Ionmax ION390 air purifier](https://ionmax.com.au/products/ion390-filter): Buy replacement 3-in-1 filter for your Ionmax ION390. Enhance your air quality & enjoy cleaner, fresher air in your home today! Buy now direct from Ionmax.
-  Updated: 2026-11-25T08:38:09Z
+  Updated: 2026-12-04T01:23:07Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/products/ion390-3in1-filter.jpg?v=1646018770
   Price: $27.00 AUD
 - [Replacement filter for Ionmax ION610](https://ionmax.com.au/products/ion610-filter): Compatible with Ionmax ION610 desiccant dehumidifiers.
-  Updated: 2026-11-29T07:55:11Z
+  Updated: 2026-12-01T23:26:18Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
@@ -214,7 +214,7 @@
     Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Ionmax_-Aire-X-Air-Purifier-2-Years-Extended-Warranty.webp?v=1685674361
     Price: $219.00 AUD
 - [Antibacterial HEPA 3-in-1 replacement filter for Ionmax+ Aire (For ION900PRO)](https://ionmax.com.au/products/aire-hepa-filter): Replacement filters for Ionmax Aire. Enhance air purifier performance with a set of 2 antibacterial HEPA filters, designed for yearly replacement. Buy now.
-  Updated: 2026-11-30T00:12:46Z
+  Updated: 2026-12-05T20:40:06Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
@@ -256,7 +256,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ion390-uv-lamp_138f496a-a138-482e-98f0-a44ed8163aa5.jpg?v=1697166563
   Price: $20.00 AUD
 - [Ionmax Breeze Plus Air Purifier Filter Bundle - Ionmax Australia](https://ionmax.com.au/products/ionmax-breeze-plus-filter-bundle): Breathe cleaner air with the Ionmax Breeze Plus HEPA filter bundle! Enjoy 99.97% effectiveness against viruses & added savings with free filters. Shop now.
-  Updated: 2026-11-22T06:26:55Z
+  Updated: 2026-12-02T07:55:26Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
@@ -284,14 +284,14 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/ionmaxq10airqualitymonitor.webp?v=1724283824
   Price: $149.00 AUD
 - [Carbon HEPA filter for Ionmax Vienne](https://ionmax.com.au/products/vienne-carbon-hepa-filter): Remove odours & harmful particles with the deodorising Carbon HEPA filter for the Ionmax Vienne dehumidifier. Order yours today for a healthier home.
-  Updated: 2026-11-30T07:37:26Z
+  Updated: 2026-12-02T22:36:27Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/carbon_hepa_filter_for_ionmax_vienne_dehumidifier.webp?v=1773636610
   Price: $39.00 AUD
 - [Ionmax+ ED12 12L Smart Industrial Dehumidifier Air Purifier](https://ionmax.com.au/products/ionmax-ed12-12l-industrial-dehumidifier): Industrial desiccant dehumidifier and air purifier in one, with up to 12L/day of heavy moisture removal. HEPA filter available. Control with a mobile app.
-  Updated: 2026-11-28T03:26:46Z
+  Updated: 2026-12-06T20:01:16Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
@@ -305,7 +305,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/HEPA_H11_filter_for_Ionmax_ED12_dehumidifier.jpg?v=1748915990
   Price: $79.00 AUD
 - [2 years extended warranty for Ionmax+ ED12](https://ionmax.com.au/products/extended-warranty-ed12): Buy an additional 2 years of warranty for your Ionmax+ ED12 industrial desiccant dehumidifiers. Service centre based in Melbourne, Victoria.
-  Updated: 2025-10-22T19:29:36Z
+  Updated: 2026-12-06T20:01:26Z
   Vendor: Ionmax
   Product Type: Warranty
   Availability: Available
@@ -326,7 +326,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/IonmaxVentaDehumidifierION615_1.webp?v=1773636745
   Price: $499.00 AUD
 - [Ionmax Lavish Smart Antibacterial HEPA Air Purifier](https://ionmax.com.au/products/ionmax-lavish-air-purifier): Breathe cleaner air with the Ionmax Lavish Smart Antibacterial HEPA Air Purifier. Sleek and app-enabled, it removes allergens, odours, and particles in rooms up to 138m². Shop now.
-  Updated: 2026-10-29T02:16:45Z
+  Updated: 2026-12-07T22:11:53Z
   Vendor: Ionmax
   Product Type: Air Purifier
   Availability: Available
@@ -389,7 +389,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/LavishION350_1.jpg?v=1762906539
   Price: $79.00 AUD
 - [Antibacterial HEPA replacement filter for Ionmax Lavish Plus](https://ionmax.com.au/products/lavish-plus-hepa-filter): Replacement filter for Ionmax Lavish Plus. Enhance air purifier performance with an antibacterial HEPA filter, designed for yearly replacement. Buy now.
-  Updated: 2026-11-25T14:23:41Z
+  Updated: 2026-12-04T22:22:54Z
   Vendor: Ionmax
   Product Type: Air Purifier Accessories
   Availability: Available
@@ -410,7 +410,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/VentaION615Filter.jpg?v=1773636745
   Price: $45.00 AUD
 - [HEPA filter for Ionmax Leone Pro ION626 Dehumidifier](https://ionmax.com.au/products/leone-pro-hepa-filter): Transform your Ionmax Leone Pro dehumidifier into a full air purifier with the optional HEPA filter. Remove dust, allergens, and odours for cleaner, healthier indoor air. Order yours today for a healthier home.
-  Updated: 2026-11-30T01:28:23Z
+  Updated: 2026-12-01T06:28:17Z
   Vendor: Ionmax
   Product Type: Dehumidifier Accessories
   Availability: Available
@@ -459,7 +459,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Vienne_ION630_2_Filter.jpg?v=1773636610
   Price: $588.00 AUD
 - [Ionmax Leone Pro ION626 Compressor Dehumidifier Filter Bundle](https://ionmax.com.au/products/ionmax-leone-pro-ion626-filter-bundle): Remove up to 25L of moisture daily with the Ionmax Leone Pro dehumidifier and HEPA air purifier bundle. Compact, efficient and Wi-Fi enabled for easy control.
-  Updated: 2026-11-25T07:53:09Z
+  Updated: 2026-12-06T23:30:46Z
   Vendor: Ionmax
   Product Type: Dehumidifier
   Availability: Available
@@ -473,7 +473,7 @@
   Image: https://cdn.shopify.com/s/files/1/0559/3658/1764/files/Rhine_Pro_2_Filter.jpg?v=1773636275
   Price: $698.00 AUD
 - [IONMAX Lavish + Q10 Bundle | Air Purifier Australia](https://ionmax.com.au/products/ionmax-lavish-q10-bundle): Improve your indoor air quality with the IONMAX Lavish + Q10 Bundle. Get smart HEPA air purification and real-time air quality monitoring in one bundle.
-  Updated: 2026-11-29T05:41:06Z
+  Updated: 2026-12-07T22:12:07Z
   Vendor: Ionmax
   Product Type: 
   Availability: Available
@@ -483,99 +483,99 @@
 ## Collections
 
 - [Replacement filters & accessories](https://ionmax.com.au/collections/filters-and-accessories): Shop HEPA filters, replacement filters and accessories for IONMAX air purifiers in Australia. Find genuine filters and accessories to maintain optimal air purification performance.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-06T12:15:59Z
   Total Products: 31
 - [Smart Products Filter Index - Do not delete](https://ionmax.com.au/collections/globofilter-best--products-index)
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 101
 - [Dehumidifiers](https://ionmax.com.au/collections/dehumidifiers): Buy IONMAX dehumidifiers online in Australia. Prevent mould, dry laundry faster, and improve air quality with desiccant and compressor models.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 17
 - [Humidifiers](https://ionmax.com.au/collections/humidifiers): Buy ultrasonic humidifiers from IONMAX Australia. Reduce dry air discomfort and create a healthier indoor environment for your home.
   Updated: 2026-09-27T17:06:31Z
   Total Products: 3
 - [Air Purifiers](https://ionmax.com.au/collections/air-purifiers): Shop the best air purifiers in Australia with HEPA filtration. Explore IONMAX air purifiers designed to help reduce dust, allergens and airborne particles.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-03T12:12:49Z
   Total Products: 19
 - [Heaters](https://ionmax.com.au/collections/heaters): Get cosy and stay warm during the winter season with Ionmax far infrared heaters. 2 years warranty, extendable. Free shipping for orders over $500.
   Updated: 2026-08-10T11:09:59Z
   Total Products: 1
 - [Extended Warranty](https://ionmax.com.au/collections/extended-warranty): Buy 2 years extended warranty for your Ionmax dehumidifier, air purifier, heater or humidifier to extend your warranty to a total of 4 years! Covered in Australia.
-  Updated: 2026-11-11T11:14:04Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 24
 - [Winter Wellness](https://ionmax.com.au/collections/): Shop the IONMAX  and save on premium dehumidifiers, air purifiers, heaters, humidifiers, and accessories. Limited-time offers with Australia-wide delivery.
   Updated: 2026-11-30T12:11:31Z
   Total Products: 5
 - [Air Purifiers (Filterable)](https://ionmax.com.au/collections/air-purifiers-filterable)
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-03T12:12:49Z
   Total Products: 17
 - [Air ](https://ionmax.com.au/collections/air-)
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 38
 - [View all Ionmax products](https://ionmax.com.au/collections/all): Buy air quality  appliances from CHOICE recommended and Sensitive Choice  dehumidifiers to UV HEPA air purifiers for your home or office.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 53
 - [Desiccant Dehumidifiers](https://ionmax.com.au/collections/desiccant-dehumidifiers): Shop IONMAX desiccant dehumidifiers in Australia. Reduce moisture, condensation and mould with efficient humidity control for cold and warm climates.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 9
 - [Compressor Dehumidifiers](https://ionmax.com.au/collections/compressor-dehumidifiers): Shop Ionmax compressor dehumidifiers in Australia. Remove excess moisture, prevent mould, and dry laundry faster with energy-efficient models.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 4
 - [Filter Subscription Plans](https://ionmax.com.au/collections/filter-subscription-plans): Get 10 to 15% off replacement filters via subscription. Choose your preferred delivery frequency. Subscribe to an air purifier filter management plan now.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-06T12:15:59Z
   Total Products: 14
 - [CHOICE Recommended & Sensitive Choice  dehumidifiers & air purifiers](https://ionmax.com.au/collections/sensitive-choice-dehumidifiers-air-purifiers): Shop CHOICE Recommended & Sensitive Choice  air purifiers & dehumidifiers to reduce allergies, asthma triggers, mould & improve indoor air quality.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 9
 - [Air Purifier Bundles](https://ionmax.com.au/collections/air-purifiers-bundles): Explore Ionmax Air Purifier Value Bundles for cleaner air and more savings!
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-03T12:12:49Z
   Total Products: 8
 - [24/7 Industrial Dehumidifiers](https://ionmax.com.au/collections/industrial-dehumidifiers): Shop high performance industrial & commercial dehumidifiers in Australia. Remove up to 19L of moisture & prevent mould 24/7. 2 years warranty. Shop now!
-  Updated: 2026-11-29T12:11:51Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 3
 - [Ionmax EOFY ](https://ionmax.com.au/collections/eofy): Up to 20% off Ionmax air purifiers and dehumidifiers this EOFY. Breathe cleaner air and control indoor humidity for less. Shop our biggest  of the year!
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 8
 - [Afterpay Day](https://ionmax.com.au/collections/afterpay-day)
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 15
 - [HEPA Air Purifiers](https://ionmax.com.au/collections/hepa-air-purifiers): Shop HEPA air purifiers and 3-in-1 replacement filters at IONMAX Australia. Discover advanced air purification solutions for cleaner, fresher indoor air.
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-03T12:12:49Z
   Total Products: 7
 - [Other air quality essentials](https://ionmax.com.au/collections/other-air-quality-essentials)
   Updated: 2026-09-23T00:16:44Z
   Total Products: 4
 - [Dehumidifier Bundles](https://ionmax.com.au/collections/dehumidifier-bundles): Explore Ionmax Dehumidifier Value Bundles for cleaner air and more savings!
-  Updated: 2026-11-26T12:11:07Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 4
 - [Filter Bundles](https://ionmax.com.au/collections/filter-bundles): For Black Friday Use
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-07T12:11:08Z
   Total Products: 9
 - [Black Friday Filters](https://ionmax.com.au/collections/black-friday-filters)
-  Updated: 2026-11-30T12:11:31Z
+  Updated: 2026-12-05T12:13:45Z
   Total Products: 18
 
 ## Blogs
 
 - [Resources](https://ionmax.com.au/blogs/resources): Everything you need to know on indoor air quality management in Australia to maintain a healthy indoor environment to live in for you and your loved ones.
-  - [How desiccant dehumidifiers work](https://ionmax.com.au/blogs/resources/how-desiccant-dehumidifiers-work): Desiccant dehumidifiers are known to perform well even in cold climates. Here's how they dehumidify the air and self-regenerate, requiring no maintenance.
-    Updated: 2023-06-28T04:51:33Z
+  - [How desiccant dehumidifiers work in cold rooms | Ionmax](https://ionmax.com.au/blogs/resources/how-desiccant-dehumidifiers-work): How desiccant dehumidifiers work in cold rooms | Ionmax
+    Updated: 2026-12-05T01:24:05Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [How compressor dehumidifiers work](https://ionmax.com.au/blogs/resources/how-compressor-dehumidifiers-work): Compressor dehumidifiers are the legacy dehumidifiers that have been used since the 1960s. Here's how they dehumidify the air through condensation.
     Updated: 2023-06-28T04:51:24Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Desiccant or compressor dehumidifier?](https://ionmax.com.au/blogs/resources/desiccant-or-compressor-dehumidifier): Even though desiccant and compressor dehumidifiers have similar functions, they work best in different indoor environments due to their unique mechanisms.
-    Updated: 2024-03-12T03:20:56Z
+  - [Desiccant or compressor dehumidifier? Guide | Ionmax](https://ionmax.com.au/blogs/resources/desiccant-or-compressor-dehumidifier): Desiccant or compressor dehumidifier? Guide | Ionmax
+    Updated: 2026-12-05T01:19:38Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [How to reduce indoor humidity without a dehumidifier](https://ionmax.com.au/blogs/resources/reduce-humidity-without-dehumidifier): While dehumidifiers are a foolproof solution to high indoor humidity levels, sometimes a quick and temporary solution is needed if you are unable to get one.
-    Updated: 2024-09-20T00:03:53Z
+  - [Reduce indoor humidity without a dehumidifier | Ionmax](https://ionmax.com.au/blogs/resources/reduce-humidity-without-dehumidifier): Reduce indoor humidity without a dehumidifier | Ionmax
+    Updated: 2026-12-05T01:28:06Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [7 signs it is time to get a dehumidifier](https://ionmax.com.au/blogs/resources/signs-to-get-dehumidifier): Dehumidifiers serve as a foolproof preventive measure against issues caused by high humidity in your homes, such as furnishing damage and health issue
-    Updated: 2025-02-24T02:55:11Z
+  - [7 signs you need a dehumidifier in your home | Ionmax](https://ionmax.com.au/blogs/resources/signs-to-get-dehumidifier): 7 signs you need a dehumidifier in your home | Ionmax
+    Updated: 2026-12-05T01:27:54Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [The beginner's guide to choosing your best dehumidifier](https://ionmax.com.au/blogs/resources/choose-suitable-dehumidifier): With so many dehumidifiers to choose from in the Australian market, it’s essential that buyers consider several major criteria before making a purchase.
@@ -606,12 +606,12 @@
     Updated: 2024-09-23T02:49:08Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Beginner's guide to choosing the right air purifier](https://ionmax.com.au/blogs/resources/how-to-choose-an-air-purifier): As the specifications of different air purifiers can vary greatly, several considerations should be made before deciding on a suitable air purifier for your needs.
-    Updated: 2024-09-23T02:19:42Z
+  - [How to choose an air purifier: a beginner's guide | Ionmax](https://ionmax.com.au/blogs/resources/how-to-choose-an-air-purifier): How to choose an air purifier: a beginner's guide | Ionmax
+    Updated: 2026-12-05T00:56:01Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How to get rid of mould](https://ionmax.com.au/blogs/resources/how-to-get-rid-of-mould): Mould can cause serious health problems, hence it's important to remove it from your home as soon as possible. Learn how a dehumidifier can help with mould removal in your home.
-    Updated: 2024-09-23T02:21:10Z
+  - [How to get rid of mould and stop it coming back | Ionmax](https://ionmax.com.au/blogs/resources/how-to-get-rid-of-mould): How to get rid of mould and stop it coming back | Ionmax
+    Updated: 2026-12-05T00:51:07Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [How to prevent mould after flood or heavy rain](https://ionmax.com.au/blogs/resources/prevent-mould-flood-heavy-rain): How to prevent mould after flood or heavy rain
@@ -622,12 +622,12 @@
     Updated: 2024-09-23T02:34:06Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How to dry your wet carpet using a dehumidifier](https://ionmax.com.au/blogs/resources/dry-wet-carpet-water-damage-using-dehumidifier): How to dry your wet carpet using a dehumidifier
-    Updated: 2024-09-23T02:13:25Z
+  - [How to dry wet carpet after flood or water damage | Ionmax](https://ionmax.com.au/blogs/resources/dry-wet-carpet-water-damage-using-dehumidifier): How to dry wet carpet after flood or water damage | Ionmax
+    Updated: 2026-12-04T22:20:27Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Common household cleaners linked to indoor air pollution](https://ionmax.com.au/blogs/resources/household-cleaners-indoor-air-pollution): Researchers have found a strong link between common household cleaners and indoor air pollution, which may be putting our health in danger.
-    Updated: 2025-12-08T05:38:46Z
+  - [Household cleaners and indoor air pollution | Ionmax](https://ionmax.com.au/blogs/resources/household-cleaners-indoor-air-pollution): Household cleaners and indoor air pollution | Ionmax
+    Updated: 2026-12-05T01:20:45Z
     Author: Ionmax Australia
     Tags: Air purification
   - [6 Cleaning Tips for Asthma and Allergy Sufferers](https://ionmax.com.au/blogs/resources/cleaning-tips-allergy-asthma): 6 Cleaning Tips for Asthma and Allergy Sufferers
@@ -638,36 +638,36 @@
     Updated: 2023-02-15T00:16:46Z
     Author: Ionmax Australia
     Tags: Humidification
-  - [How to maintain good indoor air quality when you have pets](https://ionmax.com.au/blogs/resources/indoor-air-quality-pets): How to maintain good indoor air quality when you have pets
-    Updated: 2024-09-23T02:36:41Z
+  - [Indoor air quality with pets: a practical guide | Ionmax](https://ionmax.com.au/blogs/resources/indoor-air-quality-pets): Indoor air quality with pets: a practical guide | Ionmax
+    Updated: 2026-12-05T00:50:14Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Air Purifier FAQs - Frequently Asked Questions](https://ionmax.com.au/blogs/resources/air-purifier-faqs): Air Purifier FAQs - Frequently Asked Questions
     Updated: 2026-11-20T13:20:36Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How to get rid of cigarette smoke smell indoors](https://ionmax.com.au/blogs/resources/how-to-get-rid-of-cigarette-smoke-odour-indoors): <span>The smell of cigarette smoke is difficult to remove indoors because it can stick to surfaces and furniture. However, it’s not impossible. We’ll share with you how to remove the smell of cigarette smoke from your home and leave it smelling clean (and healthy) again.</span>
-    Updated: 2024-02-27T07:24:54Z
+  - [How to get rid of cigarette smoke smell indoors | Ionmax](https://ionmax.com.au/blogs/resources/how-to-get-rid-of-cigarette-smoke-odour-indoors): How to get rid of cigarette smoke smell indoors | Ionmax
+    Updated: 2026-12-05T00:55:32Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Humidity an important factor for perfect wine storage](https://ionmax.com.au/blogs/resources/humidity-wine-storage): <span>If you’ve invested in premium wine sealed under cork that isn’t for the “drink now” shelf, there are some important factors to consider to ensure the wine is stored in optimum conditions.</span>
     Updated: 2024-09-23T01:28:02Z
     Author: Ionmax Australia
     Tags: Dehumidification, Humidification
-  - [What to consider when buying a humidifier](https://ionmax.com.au/blogs/resources/buy-humidifier): <span>A humidifier helps to relieve the drying effects of cold air, ease symptoms of flu and other respiratory illnesses, and provide a more comfortable indoor living environment.</span>
-    Updated: 2024-09-23T02:08:29Z
+  - [What to consider when buying a humidifier | Ionmax](https://ionmax.com.au/blogs/resources/buy-humidifier): What to consider when buying a humidifier | Ionmax
+    Updated: 2026-12-05T00:57:36Z
     Author: Ionmax Australia
     Tags: Humidification
-  - [Air purifiers for hay fever: Stay safe this allergy season](https://ionmax.com.au/blogs/resources/air-purifiers-for-hay-fever): Air purifiers for hay fever: Stay safe this allergy season
-    Updated: 2023-09-12T03:53:40Z
+  - [Air purifiers for hay fever and pollen allergies | Ionmax](https://ionmax.com.au/blogs/resources/air-purifiers-for-hay-fever): Air purifiers for hay fever and pollen allergies | Ionmax
+    Updated: 2026-12-05T00:53:12Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How dry air affects our health and home](https://ionmax.com.au/blogs/resources/dry-air): How dry air affects our health and home
-    Updated: 2024-09-19T06:33:51Z
+  - [How dry air affects your health and your home | Ionmax](https://ionmax.com.au/blogs/resources/dry-air): How dry air affects your health and your home | Ionmax
+    Updated: 2026-12-05T01:08:11Z
     Author: Ionmax Australia
     Tags: Humidification
-  - [Household air pollution: The unknown dangers](https://ionmax.com.au/blogs/resources/household-air-pollution): Prolonged exposure to household air pollution leads to serious health issues and even death. Learn more about the unknown dangers of household air pollution.
-    Updated: 2024-09-23T00:41:53Z
+  - [Household air pollution: sources and health risks | Ionmax](https://ionmax.com.au/blogs/resources/household-air-pollution): Household air pollution: sources and health risks | Ionmax
+    Updated: 2026-12-05T00:27:21Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Thunderstorm Asthma: What it is and how to treat it](https://ionmax.com.au/blogs/resources/thunderstorm-asthma): <span>A phenomenon called ‘thunderstorm asthma’ caused a huge spike in calls to ambulances and hospitals recently, but what is it and how can we prevent it?</span>
@@ -718,8 +718,8 @@
     Updated: 2023-02-15T00:14:16Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Dehumidifier vs Humidity Meter: Which is more accurate?](https://ionmax.com.au/blogs/resources/dehumidifier-vs-humidity-meter): <span>This post aims to explain why your dehumidifier and your humidity meter are reading the humidity in the same room differently and disagreeing with each other.</span>
-    Updated: 2024-09-23T01:23:04Z
+  - [Dehumidifier vs humidity meter: which is accurate? | Ionmax](https://ionmax.com.au/blogs/resources/dehumidifier-vs-humidity-meter): Dehumidifier vs humidity meter: which is accurate? | Ionmax
+    Updated: 2026-12-05T00:48:07Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [Differences between COVID-19 and allergies](https://ionmax.com.au/blogs/resources/differences-between-covid-19-and-allergies): With the rise of COVID cases in Australia, one may mistaken allergy symptoms as that of the coronavirus. Ionmax discusses the difference between the two and when to get help.
@@ -729,8 +729,8 @@
     Updated: 2024-09-23T02:42:42Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Managing seasonal humidity levels at home](https://ionmax.com.au/blogs/resources/managing-seasonal-humidity-levels-at-home)
-    Updated: 2024-09-24T03:14:55Z
+  - [Managing seasonal humidity levels at home | Ionmax](https://ionmax.com.au/blogs/resources/managing-seasonal-humidity-levels-at-home): Managing seasonal humidity levels at home | Ionmax
+    Updated: 2026-12-05T01:28:29Z
     Author: Ionmax Australia
     Tags: Dehumidification, Humidification
   - [Mould: All about mould, what it is & how to remove it](https://ionmax.com.au/blogs/resources/mould): Mould: All about mould, what it is & how to remove it
@@ -748,8 +748,8 @@
     Updated: 2024-09-23T00:23:27Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Getting rid of dust mites and other allergens](https://ionmax.com.au/blogs/resources/getting-rid-of-dust-mites): <span data--index="0" class="notion-enable-hover">Poor <a href="https://ionmax.com.au/blogs/resources/indoor-air-quality-health" target="_blank" title="Indoor air quality" rel="noopener noreferrer">indoor air quality</a> caused by a lack of ventilation and unregulated humidity levels can lead to the growth of dust mites and other pests.</span>
-    Updated: 2025-01-09T06:32:28Z
+  - [Dust mites: how to get rid of them at home | Ionmax](https://ionmax.com.au/blogs/resources/getting-rid-of-dust-mites): Dust mites: how to get rid of them at home | Ionmax
+    Updated: 2026-12-05T00:48:23Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [How to control humidity levels in your home](https://ionmax.com.au/blogs/resources/how-to-control-humidity-levels): <span data--index="0" class="notion-enable-hover">Controlling relative humidity (RH) levels in your home is essential for creating an environment with healthy indoor air quality.</span>
@@ -767,16 +767,16 @@
   - [A guide to desiccant dehumidifiers](https://ionmax.com.au/blogs/resources/all-you-need-to-know-about-desiccant-dehumidifiers): <span data--index="0" class="notion-enable-hover">Desiccant dehumidifiers are a popular dehumidifier type in Australian climates for their many benefits and efficiency in regulating humidity levels. Here are some things you should know about desiccant dehumidifiers before getting one for your home.</span>
     Updated: 2023-06-28T04:52:47Z
     Author: Ionmax Australia
-  - [The best desiccant dehumidifiers rated by customers in 2025](https://ionmax.com.au/blogs/resources/the-best-desiccant-dehumidifiers-as-rated-by-customers): <span data--index="0" class="notion-enable-hover">Ionmax has a wide range of desiccant dehumidifiers, but which unit is best for you? We’ve compiled some of the most highly-rated desiccant dehumidifiers to help you decide which unit best suits your needs.</span>
-    Updated: 2025-08-18T01:23:53Z
+  - [Which desiccant dehumidifier suits your space? | Ionmax](https://ionmax.com.au/blogs/resources/the-best-desiccant-dehumidifiers-as-rated-by-customers): Which desiccant dehumidifier suits your space? | Ionmax
+    Updated: 2026-12-05T00:56:55Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [The role of humidity in home maintenance](https://ionmax.com.au/blogs/resources/humidity-and-your-home): <span data--index="0" class="notion-enable-hover">Having too little or too much humidity in your home can cause a plethora of problems. In this blog post, we’ll discuss the importance of ideal humidity levels and the best practices you can follow.</span>
     Updated: 2024-09-23T02:32:48Z
     Author: Ionmax Australia
     Tags: Dehumidification, Humidification
-  - [How dehumidifiers can improve your hydroponic growing system](https://ionmax.com.au/blogs/resources/dehumidifiers-and-hydroponic-growing): <span>Among the most important variable in growing plants indoors is having the right humidity level. Ionmax dehumidifiers are able to regulate humidity levels all year round, ensuring a healthier hydroponic growing system.</span>
-    Updated: 2026-11-20T13:33:31Z
+  - [Dehumidifiers for hydroponic grow rooms guide | Ionmax](https://ionmax.com.au/blogs/resources/dehumidifiers-and-hydroponic-growing): Dehumidifiers for hydroponic grow rooms guide | Ionmax
+    Updated: 2026-12-05T01:16:08Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [The benefits of air purifiers for asthma symptoms](https://ionmax.com.au/blogs/resources/air-purifiers-for-asthma): <span data--index="0" class="notion-enable-hover">Living with asthma can prove to be a challenge, but having an air purifier can help ease asthma symptoms by removing asthma triggers from the air, including dust, pollen and smoke particles.</span>
@@ -816,8 +816,8 @@
   - [PM10: Understanding the impact of particulate matter](https://ionmax.com.au/blogs/resources/pm10): PM10 or particulate matter 10 refers to microscopic particles that measure 10 microns and under that float around the air that can cause adverse health effects if inhaled.
     Updated: 2023-06-28T06:07:37Z
     Author: Ionmax Australia
-  - [Improve indoor air quality: Why you need an air purifier](https://ionmax.com.au/blogs/resources/why-you-need-an-air-purifier): <span data--index="0" class="notion-enable-hover">The significance of air purifiers will continue to be realised by Australians in 2023, and with outdoor pollution levels on the rise, their importance could increase in the months to come.</span>
-    Updated: 2024-09-20T00:25:14Z
+  - [Why use an air purifier at home in Australia | Ionmax](https://ionmax.com.au/blogs/resources/why-you-need-an-air-purifier): Why use an air purifier at home in Australia | Ionmax
+    Updated: 2026-12-05T00:49:40Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Tips for a healthy kitchen environment](https://ionmax.com.au/blogs/resources/tips-for-a-healthy-kitchen-environment): With all that goes on in the kitchen, the environment could end up messy and lead to poor indoor air quality. If unchecked, it could affect the air quality of your entire home. Ionmax has prepared some tips to help you better the environment of your kitchen and breathe easier all year round.
@@ -836,24 +836,24 @@
     Updated: 2024-07-31T00:30:26Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How to reduce humidity at home during winter?](https://ionmax.com.au/blogs/resources/how-to-reduce-humidity-at-home-during-winter): <span style="font-weight: 400;" data-mce-fragment="1" data-mce-style="font-weight: 400;">Despite humidity levels generally dropping during winter, indoor relative humidity levels can be on the rise. Using dehumidifiers can help regulate humidity levels and create a healthier indoor environment.</span>
-    Updated: 2024-09-23T00:10:56Z
+  - [Reduce humidity at home in winter: causes and fixes | Ionmax](https://ionmax.com.au/blogs/resources/how-to-reduce-humidity-at-home-during-winter): Reduce humidity at home in winter: causes and fixes | Ionmax
+    Updated: 2026-12-05T01:20:20Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Air purifiers vs dehumidifiers: Uses and differences](https://ionmax.com.au/blogs/resources/air-purifiers-vs-dehumidifiers): Air purifiers and dehumidifiers are common household tools that can be seen in many Australian homes. In this blog post, we explain the differences between dehumidifiers and air purifiers, some similarities, what they’re used for and which one you need for your home.
-    Updated: 2024-09-23T00:16:33Z
+  - [Air purifiers vs dehumidifiers: key differences | Ionmax](https://ionmax.com.au/blogs/resources/air-purifiers-vs-dehumidifiers): Air purifiers vs dehumidifiers: key differences | Ionmax
+    Updated: 2026-12-05T01:16:55Z
     Author: Ionmax Australia
     Tags: Air purification, Dehumidification
   - [Pollen: The main cause of spring fever and other allergies](https://ionmax.com.au/blogs/resources/pollen-causes-allergy-symptoms): During springtime, billions of tiny particles called pollen are released into the air from all sorts of plants, including trees, flowers and even grass. Exposure to pollen is known to cause allergy symptoms that we commonly refer to as hay fever, spring fever or pollen fever.
     Updated: 2023-09-05T03:24:09Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Is it good to sleep with a humidifier?](https://ionmax.com.au/blogs/resources/is-it-good-to-sleep-with-a-humidifier): <a title="Ionmax humidifiers for sleep" href="https://ionmax.com.au/collections/humidifiers" target="_blank">Humidifiers</a> pose a plethora of benefits to households suffering from low humidity issues and for those suffering from dry sinuses, cracked lips, and other effects of dry indoor air. Here, we discuss whether there are benefits to using humidifiers for sleeping.
-    Updated: 2024-09-23T00:28:06Z
+  - [Is it safe and good to sleep with a humidifier? | Ionmax](https://ionmax.com.au/blogs/resources/is-it-good-to-sleep-with-a-humidifier): Is it safe and good to sleep with a humidifier? | Ionmax
+    Updated: 2026-12-05T01:23:03Z
     Author: Ionmax Australia
     Tags: Humidification
-  - [What causes high indoor humidity levels?](https://ionmax.com.au/blogs/resources/what-causes-high-indoor-humidity-levels): High humidity levels indoors can lead to a host of moisture problems, most notably mould, mildew, pest cultivation, and other issues. Dehumidifiers are effective at managing indoor humidity levels to avoid moisture issues.
-    Updated: 2023-10-11T00:42:47Z
+  - [What causes high indoor humidity in a home? | Ionmax](https://ionmax.com.au/blogs/resources/what-causes-high-indoor-humidity-levels): What causes high indoor humidity in a home? | Ionmax
+    Updated: 2026-12-06T22:31:48Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [Smart air purifiers for homes](https://ionmax.com.au/blogs/resources/smart-air-purifiers-for-homes): Selected Ionmax air purifiers are equipped with artificial intelligence technology to help make your indoor air quality healthier and safer for your loved ones.
@@ -880,21 +880,17 @@
     Updated: 2024-09-23T02:10:04Z
     Author: Ionmax Australia
     Tags: Humidification
-  - [How to increase humidity without a humidifier?](https://ionmax.com.au/blogs/resources/how-to-increase-humidity-without-a-humidifier): Humidifiers are famous for improving ambient relative humidity levels to be more comfortable with a single push of a button. However, if a humidifier is unavailable to you, here are a few ways you can increase humidity levels without using a humidifier.
-    Updated: 2024-09-23T00:38:04Z
+  - [How to increase humidity without a humidifier | Ionmax](https://ionmax.com.au/blogs/resources/how-to-increase-humidity-without-a-humidifier): How to increase humidity without a humidifier | Ionmax
+    Updated: 2026-12-05T01:23:24Z
     Author: Ionmax Australia
-  - [Which is the best humidifier for winter?](https://ionmax.com.au/blogs/resources/which-is-the-best-humidifier-for-winter): Warm mist humidifiers are preferred during winter as they produce a warm sensation that could create a more soothing warmth during the colder months.
-    Updated: 2024-09-23T03:10:25Z
+  - [Which humidifier suits winter? Warm or cool mist | Ionmax](https://ionmax.com.au/blogs/resources/which-is-the-best-humidifier-for-winter): Which humidifier suits winter? Warm or cool mist | Ionmax
+    Updated: 2026-12-05T01:25:51Z
     Author: Ionmax Australia
     Tags: Humidification
   - [How to check indoor air quality in your home](https://ionmax.com.au/blogs/resources/how-to-check-indoor-air-quality-in-your-home): As <a href="https://ionmax.com.au/blogs/resources/air-purifiers-for-bushfires">bushfires</a>, <a href="https://ionmax.com.au/blogs/resources/pollen-causes-allergy-symptoms">pollen</a>, and dust storms tend to be an annual occurrence in Australia, checking your indoor air quality is essential to ensure you and your loved ones breathe cleaner air all year round.
     Updated: 2023-12-06T07:22:46Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [NDIS: How to buy Ionmax products as an NDIS Participant?](https://ionmax.com.au/blogs/resources/ndis-how-to-buy-ionmax-products-as-an-ndis-participant): Since November 2023, Ionmax has been a registered NDIS provider, allowing participants of the national funding scheme to purchase ventilation products while enjoying NDIS benefits.
-    Updated: 2024-09-23T01:13:46Z
-    Author: Ionmax Australia
-    Tags: Air purification, Dehumidification, Heating, Humidification
   - [Building tolerance against pet dander and pet allergies](https://ionmax.com.au/blogs/resources/tolerance-against-pet-allergies): 1 in 5 Australians report having pet allergies, but as Australians are known for our love of animals, we tend to soldier through the minor setback to love our furry friends.
     Updated: 2026-11-20T13:32:43Z
     Author: Ionmax Australia
@@ -902,8 +898,8 @@
   - [The best compressor dehumidifiers for the Australian climate](https://ionmax.com.au/blogs/resources/the-best-compressor-dehumidifiers-for-the-australian-climate): In the market for a compressor dehumidifier? We’ve highlighted Ionmax’s best compressor dehumidifiers for the Australian climate, to help improve indoor air quality all year round.
     Updated: 2025-01-09T06:29:49Z
     Author: Ionmax Australia
-  - [Best industrial dehumidifiers for moisture removal in 2024](https://ionmax.com.au/blogs/resources/best-industrial-dehumidifiers-2024): Best industrial dehumidifiers for moisture removal in 2024
-    Updated: 2024-02-15T06:55:02Z
+  - [Choosing a commercial dehumidifier for large spaces | Ionmax](https://ionmax.com.au/blogs/resources/best-industrial-dehumidifiers-2024): Choosing a commercial dehumidifier for large spaces | Ionmax
+    Updated: 2026-12-05T01:16:38Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [Air pollution in Australia causes 3,200 deaths annually](https://ionmax.com.au/blogs/resources/air-pollution-in-australia): Air pollution is the world’s most deadly cause of preventable disease and premature death, causing more than 3,200 deaths a year in Australia and billions of dollars in losses.
@@ -943,36 +939,36 @@
     Updated: 2026-11-20T13:23:36Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [What is zeolite in dehumidifiers?](https://ionmax.com.au/blogs/resources/what-is-zeolite-in-dehumidifiers): Ionmax desiccant dehumidifiers use zeolite desiccants for their self-regenerating properties and effectiveness even at low temperatures—ideal for moisture removal all year long.
-    Updated: 2024-10-25T07:08:15Z
+  - [What is zeolite in dehumidifiers and how it works | Ionmax](https://ionmax.com.au/blogs/resources/what-is-zeolite-in-dehumidifiers): What is zeolite in dehumidifiers and how it works | Ionmax
+    Updated: 2026-12-05T01:26:01Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Do air purifiers remove  smoke?](https://ionmax.com.au/blogs/resources/do-air-purifiers-remove--smoke): Discover how filtration technologies, like HEPA filters and activated carbon, can tackle smoke particles and odours. While Ionmax is committed to providing clean air solutions, we do not condone the use of  due to its health risks.
-    Updated: 2024-11-26T23:28:48Z
+  - [Do air purifiers remove  smoke? Guide | Ionmax](https://ionmax.com.au/blogs/resources/do-air-purifiers-remove--smoke): Do air purifiers remove  smoke? Guide | Ionmax
+    Updated: 2026-12-05T01:05:35Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Prepare for bushfire season: Protect your home’s air quality](https://ionmax.com.au/blogs/resources/prepare-for-bushfire-season-protect-your-home-s-air-quality): During the summer months, hot temperatures paired with hot dry winds can burn vegetation, forests, and grasslands. Windy conditions then spread the flames and smoke into urban areas, potentially penetrating homes.
-    Updated: 2025-02-05T23:21:53Z
+  - [Bushfire season: protect your home's indoor air | Ionmax](https://ionmax.com.au/blogs/resources/prepare-for-bushfire-season-protect-your-home-s-air-quality): Bushfire season: protect your home's indoor air | Ionmax
+    Updated: 2026-12-05T01:06:32Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Combatting summer allergies: Grass and  pollen explained](https://ionmax.com.au/blogs/resources/combatting-summer-allergies-grass-and--pollen-explained): Understanding the cause of your summer allergies can help you make better, more informed lifestyle choices to help you combat the summer sniffles!
     Updated: 2025-01-14T05:11:27Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How Ionmax dehumidifiers remove musty smells](https://ionmax.com.au/blogs/resources/how-dehumidifiers-remove-musty-smells): Ionmax desiccant dehumidifiers are powered by zeolite, a material that has the distinct ability to help remove musty smells from homes.
-    Updated: 2025-01-20T05:21:07Z
+  - [How dehumidifiers help remove musty smells | Ionmax](https://ionmax.com.au/blogs/resources/how-dehumidifiers-remove-musty-smells): How dehumidifiers help remove musty smells | Ionmax
+    Updated: 2026-12-05T01:24:17Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [World Cancer Day Australia: Understanding airborne carcinogens](https://ionmax.com.au/blogs/resources/world-cancer-day-australia)
     Updated: 2025-01-27T12:38:24Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Common pollutants causing summer allergies in your home](https://ionmax.com.au/blogs/resources/pollutants-causing-summer-allergies): Learn and understand how to remove common pollutants in your home that are causing summer allergies and improve indoor air quality at home.
-    Updated: 2026-11-20T13:22:47Z
+  - [Summer indoor allergy triggers and how to cut them | Ionmax](https://ionmax.com.au/blogs/resources/pollutants-causing-summer-allergies): Summer indoor allergy triggers and how to cut them | Ionmax
+    Updated: 2026-12-05T01:28:16Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [The Air Quality Quiz: How clean is the air in your home?](https://ionmax.com.au/blogs/resources/the-air-quality-quiz): Answer these simple questions to better understand how clean the air in your home is and what you can do to solve common household air quality problems!
-    Updated: 2025-02-07T00:44:53Z
+  - [Air quality quiz: is your home air clean? | Ionmax](https://ionmax.com.au/blogs/resources/the-air-quality-quiz): Air quality quiz: is your home air clean? | Ionmax
+    Updated: 2026-12-05T01:20:08Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Valentine’s special: How air quality affects your heart ❤️](https://ionmax.com.au/blogs/resources/how-air-quality-affects-your-heart): Discover how poor air quality affects your heart and learn some easy steps to create a healthier environment this Valentine’s Day. Love your heart, love your air!
@@ -983,48 +979,48 @@
     Updated: 2025-02-09T20:00:07Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Signs you need an air purifier in your Australian home](https://ionmax.com.au/blogs/resources/signs-you-need-an-air-purifier-in-australia): <p>If you're experiencing any of these symptoms in your home, it could be time you consider getting an air purifier</p>
-    Updated: 2025-02-16T19:30:02Z
+  - [Signs you need an air purifier in Australia | Ionmax](https://ionmax.com.au/blogs/resources/signs-you-need-an-air-purifier-in-australia): Signs you need an air purifier in Australia | Ionmax
+    Updated: 2026-12-05T00:57:16Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Queensland flood spotlight: Mould removal tips](https://ionmax.com.au/blogs/resources/queensland-flood-mould-removal-tips): Severe flooding in North Queensland has left many homes vulnerable to mould growth. Learn essential steps to remove mould safely and prevent regrowth.
     Updated: 2025-02-10T03:30:04Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [How Ionmax helps reduce mould in a Melbourne home](https://ionmax.com.au/blogs/resources/reduce-mould-in-a-melbourne-home): Combat mould in your Melbourne home with Ionmax dehumidifiers and air purifiers. Reduce moisture, trap mould spores, and improve indoor air quality today!
-    Updated: 2025-02-23T17:30:02Z
+  - [Reducing mould in a Melbourne home: practical steps | Ionmax](https://ionmax.com.au/blogs/resources/reduce-mould-in-a-melbourne-home): Reducing mould in a Melbourne home: practical steps | Ionmax
+    Updated: 2026-12-05T00:54:37Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Do dehumidifiers get rid of mosquitoes?](https://ionmax.com.au/blogs/resources/do-dehumidifiers-get-rid-of-mosquitoes): Mosquitoes thrive in humid conditions, making Australian homes a prime target. Find out whether dehumidifiers can help reduce mosquito activity indoors and what other steps you can take to keep your space mosquito-free.
-    Updated: 2025-03-10T22:24:09Z
+  - [Do dehumidifiers get rid of mosquitoes? Facts | Ionmax](https://ionmax.com.au/blogs/resources/do-dehumidifiers-get-rid-of-mosquitoes): Do dehumidifiers get rid of mosquitoes? Facts | Ionmax
+    Updated: 2026-12-05T01:27:36Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [How a humidifier improves health, sleep, and home comfort](https://ionmax.com.au/blogs/resources/how-a-humidifier-improves-health): A humidifier keeps your home comfortable year-round by adding moisture to dry air, preventing skin irritation, allergies, and damage to furniture.
     Updated: 2025-03-04T20:00:04Z
     Author: Ionmax Australia
     Tags: Humidification
-  - [Why incorporate better air quality in your self-care routine](https://ionmax.com.au/blogs/resources/better-air-quality-in-your-self-care-routine): Self-care isn’t just about skincare—it’s about creating a healthier space. Learn how better air quality can improve your skin, sleep, and overall wellness.
-    Updated: 2025-03-05T20:30:02Z
+  - [Better indoor air as part of your self-care routine | Ionmax](https://ionmax.com.au/blogs/resources/better-air-quality-in-your-self-care-routine): Better indoor air as part of your self-care routine | Ionmax
+    Updated: 2026-12-04T15:48:22Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Cyclone Alfred: Preparedness and recovery after the storm](https://ionmax.com.au/blogs/resources/cyclone-storm-preparedness-and-recovery): With the threat of Cyclone Alfred looming, now is the time to prepare. Learn how to secure your home, prevent flood damage, and restore air quality post-storm.
     Updated: 2025-03-04T23:36:46Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [How air quality, humidity, & temperature affect your sleep](https://ionmax.com.au/blogs/resources/how-air-humidity-temperature-affect-sleep): Struggling with sleep? Your air quality, humidity, and temperature might be to blame. Discover how to create the perfect sleep environment for restful nights.
-    Updated: 2025-03-09T20:00:11Z
+  - [Air quality, humidity and temperature for sleep | Ionmax](https://ionmax.com.au/blogs/resources/how-air-humidity-temperature-affect-sleep): Air quality, humidity and temperature for sleep | Ionmax
+    Updated: 2026-12-05T01:28:51Z
     Author: Ionmax Australia
     Tags: Air purification
   - [World Sleep Day: The link between air quality and snoring](https://ionmax.com.au/blogs/resources/world-sleep-day-air-quality-and-snoring): With World Sleep Day approaching, it's time to rethink your sleep environment. Learn how air quality, humidity, and allergens affect snoring—and how to fix it.
     Updated: 2025-03-09T22:23:10Z
     Author: Ionmax Australia
     Tags: Air purification, Dehumidification, Humidification
-  - [Are scented products polluting your home like car exhaust?](https://ionmax.com.au/blogs/resources/scented-products-polluting-your-home): <p>Your favourite scented cleaners and candles might be polluting your home. Learn how they release harmful nanoparticles and what you can do to help without giving them up.</p>
-    Updated: 2025-03-16T20:00:09Z
+  - [Are scented products polluting your home air? | Ionmax](https://ionmax.com.au/blogs/resources/scented-products-polluting-your-home): Are scented products polluting your home air? | Ionmax
+    Updated: 2026-12-05T01:03:17Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [What does a dehumidifier do?](https://ionmax.com.au/blogs/resources/what-does-a-dehumidifier-do): A dehumidifier helps control indoor humidity by removing excess moisture from the air, preventing mould growth, musty smells, and dust mites. Discover how dehumidifiers work, their benefits, and how to choose the right one for your home.
-    Updated: 2025-03-17T20:00:06Z
+  - [What does a dehumidifier do? How it works | Ionmax](https://ionmax.com.au/blogs/resources/what-does-a-dehumidifier-do): What does a dehumidifier do? How it works | Ionmax
+    Updated: 2026-12-05T01:26:22Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [FIR heaters vs. oil heaters: Which is the better choice?](https://ionmax.com.au/blogs/resources/fir-heaters-vs-oil-heaters): Choosing between an FIR heater and an oil heater? FIR heaters provide instant, energy-efficient heat, while oil heaters slowly warm the air. Find out which one suits your needs and why the Ionmax Ray FIR heater is a top choice for Australian homes.
@@ -1035,91 +1031,91 @@
     Updated: 2025-03-23T20:00:06Z
     Author: Ionmax Australia
     Tags: Humidification
-  - [How to stop mould in your wardrobe from ruining your clothes](https://ionmax.com.au/blogs/resources/how-to-stop-mould-in-your-wardrobe): Mould in wardrobes can ruin your clothes and trigger allergies — but it’s preventable. Discover how Ionmax dehumidifiers help keep your wardrobe dry, fresh, and mould-free.
-    Updated: 2025-03-30T19:00:01Z
+  - [How to stop mould growing in your wardrobe | Ionmax](https://ionmax.com.au/blogs/resources/how-to-stop-mould-in-your-wardrobe): How to stop mould growing in your wardrobe | Ionmax
+    Updated: 2026-12-05T01:23:17Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [How a dehumidifier stops condensation on windows](https://ionmax.com.au/blogs/resources/how-dehumidifiers-stop-condensation-on-windows): Condensation isn’t just annoying—it can cause mould and damage your home. Discover how an Ionmax dehumidifier stops window condensation by controlling humidity, plus the best models for Aussie homes.
-    Updated: 2025-04-01T20:30:01Z
+  - [Stop window condensation with a dehumidifier | Ionmax](https://ionmax.com.au/blogs/resources/how-dehumidifiers-stop-condensation-on-windows): Stop window condensation with a dehumidifier | Ionmax
+    Updated: 2026-12-05T01:16:32Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [A parent’s guide to clean air: Air purifiers for babies](https://ionmax.com.au/blogs/resources/the-best-air-purifiers-for-baby-rooms): A parent’s guide to clean air: Air purifiers for babies
-    Updated: 2025-04-06T21:00:01Z
+  - [Best air purifier for a baby's room: parent guide | Ionmax](https://ionmax.com.au/blogs/resources/the-best-air-purifiers-for-baby-rooms): Best air purifier for a baby's room: parent guide | Ionmax
+    Updated: 2026-12-05T00:59:29Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [The best air purifiers for home offices in Australia](https://ionmax.com.au/blogs/resources/best-air-purifiers-for-home-offices): Discover how the right air purifier can improve your comfort, boost productivity, and keep your home office fresh and focused all day long.
-    Updated: 2025-04-08T21:00:03Z
+  - [Air purifiers for a home office in Australia | Ionmax](https://ionmax.com.au/blogs/resources/best-air-purifiers-for-home-offices): Air purifiers for a home office in Australia | Ionmax
+    Updated: 2026-12-05T00:58:12Z
     Author: Ionmax Australia
-  - [Can air purifiers remove litter box smells? Yes — here’s how](https://ionmax.com.au/blogs/resources/can-air-purifiers-remove-litter-box-smells): Litter box smells are a familiar struggle for cat owners — but they don’t have to linger. Discover how air purifiers with activated carbon filters can help you breathe easier and keep your home fresh.
-    Updated: 2025-04-13T21:00:01Z
+  - [Can air purifiers remove litter box smells? | Ionmax](https://ionmax.com.au/blogs/resources/can-air-purifiers-remove-litter-box-smells): Can air purifiers remove litter box smells? | Ionmax
+    Updated: 2026-12-05T01:16:20Z
     Author: Andatech Marketing
-  - [How to get rid of cat fur in the air: Clean air tips](https://ionmax.com.au/blogs/resources/how-to-get-rid-of-cat-fur-in-the-air): Living with cats means living with fur — but it doesn’t have to take over your air. From grooming tips to air purifiers, here’s how to keep the fluff under control.
-    Updated: 2025-04-15T21:00:04Z
+  - [How to reduce cat fur and dander in the air | Ionmax](https://ionmax.com.au/blogs/resources/how-to-get-rid-of-cat-fur-in-the-air): How to reduce cat fur and dander in the air | Ionmax
+    Updated: 2026-12-05T01:11:52Z
     Author: Ionmax Australia
     Tags: Air purification
   - [The hidden health risks after flooding: Protecting your home](https://ionmax.com.au/blogs/resources/hidden-health-risks-after-flooding): From mould and airborne bacteria to serious respiratory issues, learn how to protect your home and family with practical post-flood solutions — including the role of Ionmax dehumidifiers and air purifiers in recovery.
     Updated: 2025-04-21T00:12:01Z
     Author: Ionmax Australia
-  - [What is an activated carbon filter and how does it work?](https://ionmax.com.au/blogs/resources/what-is-an-activated-carbon-filter): Activated carbon filters are powerful tools for removing odours, smoke, and chemicals from indoor air. Learn how they work and which Ionmax purifier suits your space best.
-    Updated: 2025-04-22T21:30:02Z
+  - [What is an activated carbon filter and how it works | Ionmax](https://ionmax.com.au/blogs/resources/what-is-an-activated-carbon-filter): What is an activated carbon filter and how it works | Ionmax
+    Updated: 2026-12-05T01:09:10Z
     Author: Ionmax Australia
     Tags: Air purification
   - [FIR Heating: The healthiest way to heat up your home](https://ionmax.com.au/blogs/resources/the-healthiest-way-to-heat-your-home)
     Updated: 2025-04-27T21:30:01Z
     Author: Ionmax Australia
     Tags: Heating
-  - [What’s polluting the air in your home?](https://ionmax.com.au/blogs/resources/whats-polluting-the-air-in-your-home): <p>From mould spores to scented candles and combustion gases, everyday items could be silently impacting your health. Here’s what’s really polluting the air in your Australian home—and what you can do about it.</p>
-    Updated: 2025-04-30T00:28:02Z
+  - [What's polluting the air in your home? Sources | Ionmax](https://ionmax.com.au/blogs/resources/whats-polluting-the-air-in-your-home): What's polluting the air in your home? Sources | Ionmax
+    Updated: 2026-12-05T01:20:14Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How poor air affects your dog’s skin and breathing](https://ionmax.com.au/blogs/resources/how-poor-air-affects-your-dog): Humidity can have a bigger impact on your dog’s health than you might think. From breathing issues to overheating, learn how to create a more comfortable, healthier environment for your furry friend — and why a dehumidifier could make all the difference.
-    Updated: 2025-05-11T21:00:02Z
+  - [How indoor air and humidity affect your dog | Ionmax](https://ionmax.com.au/blogs/resources/how-poor-air-affects-your-dog): How indoor air and humidity affect your dog | Ionmax
+    Updated: 2026-12-05T01:20:33Z
     Author: Ionmax Australia
     Tags: Air purification, Dehumidification
-  - [Protect your boat: How humidity wrecks interiors and engines](https://ionmax.com.au/blogs/resources/how-humidity-wrecks-boat-interiors-and-engines): Moisture might be invisible, but its damage to boats is anything but. Discover why high humidity is a silent threat for marina operators and boat owners — and how the Ionmax+ ED12 industrial dehumidifier offers powerful protection against mould, corrosion, and costly repairs.
-    Updated: 2025-05-04T22:00:07Z
+  - [Protect your boat from humidity damage and mould | Ionmax](https://ionmax.com.au/blogs/resources/how-humidity-wrecks-boat-interiors-and-engines): Protect your boat from humidity damage and mould | Ionmax
+    Updated: 2026-12-05T01:15:49Z
     Author: Andatech Marketing
-  - [How dehumidifiers kill dust mites over time](https://ionmax.com.au/blogs/resources/how-dehumidifiers-kill-dust-mites): Dust mites love humidity — but you don't have to live with them. Learn how dehumidifiers help reduce dust mite populations naturally, improving your indoor air quality and overall health.
-    Updated: 2025-05-06T20:00:05Z
+  - [Dust mites and humidity: can a dehumidifier help? | Ionmax](https://ionmax.com.au/blogs/resources/how-dehumidifiers-kill-dust-mites): Dust mites and humidity: can a dehumidifier help? | Ionmax
+    Updated: 2026-12-05T01:06:46Z
     Author: Ionmax Australia
-  - [High humidity risks: Is your workplace mould-safe?](https://ionmax.com.au/blogs/resources/is-your-workplace-mould-safe): High humidity risks: Is your workplace mould-safe?
-    Updated: 2025-05-13T21:00:04Z
+  - [Workplace mould and humidity: how to prevent it | Ionmax](https://ionmax.com.au/blogs/resources/is-your-workplace-mould-safe): Workplace mould and humidity: how to prevent it | Ionmax
+    Updated: 2026-12-05T01:11:14Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Warm up without the landlord: Winter solutions for renters](https://ionmax.com.au/blogs/resources/winter-solutions-for-renters): Renting a cold, drafty home this winter? You don’t need a renovation (or your landlord’s approval) to stay warm. Discover renter-friendly heating tips — including how the Ionmax Ray FIR Heater can make a big difference in comfort without blowing your budget.
-    Updated: 2025-05-20T07:48:12Z
+  - [Winter warmth for renters, no landlord needed | Ionmax](https://ionmax.com.au/blogs/resources/winter-solutions-for-renters): Winter warmth for renters, no landlord needed | Ionmax
+    Updated: 2026-12-04T15:49:07Z
     Author: Ionmax Australia
     Tags: Heating
-  - [The bathroom mould cycle: Why winter makes it worse](https://ionmax.com.au/blogs/resources/why-winter-makes-bathroom-mould-worse): Mould loves winter — especially in bathrooms. Cold air, steamy showers, and poor ventilation create the perfect storm for hidden moisture and black spots on your ceiling. Learn why winter makes bathroom mould worse and how desiccant dehumidifiers like the Ionmax range can help stop it in its tracks.
-    Updated: 2025-05-21T03:04:38Z
+  - [Why winter makes bathroom mould worse and what helps | Ionmax](https://ionmax.com.au/blogs/resources/why-winter-makes-bathroom-mould-worse): Why winter makes bathroom mould worse and what helps | Ionmax
+    Updated: 2026-12-04T13:49:18Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [What size dehumidifier do I need? A guide for Aussie homes](https://ionmax.com.au/blogs/resources/what-size-dehumidifier-do-i-need): Not sure which dehumidifier suits your home? Our room-by-room guide helps you choose the right size and model — whether you're drying laundry, tackling mould, or warming up a cold space. Find out which Ionmax unit fits your space and needs.
-    Updated: 2025-05-27T23:43:29Z
+  - [What size dehumidifier do I need? Room guide | Ionmax](https://ionmax.com.au/blogs/resources/what-size-dehumidifier-do-i-need): What size dehumidifier do I need? Room guide | Ionmax
+    Updated: 2026-12-05T01:06:21Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Signs your air purifier isn’t working properly](https://ionmax.com.au/blogs/resources/signs-your-air-purifier-isnt-working-properly): Signs your air purifier isn’t working properly
-    Updated: 2025-05-29T00:00:06Z
+  - [Signs your air purifier isn't working properly | Ionmax](https://ionmax.com.au/blogs/resources/signs-your-air-purifier-isnt-working-properly): Signs your air purifier isn't working properly | Ionmax
+    Updated: 2026-12-05T01:26:31Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Why indoor air quality gets worse in winter](https://ionmax.com.au/blogs/resources/why-indoor-air-quality-gets-worse-in-winter): Why indoor air quality gets worse in winter
-    Updated: 2025-06-03T02:19:50Z
+  - [Why indoor air quality gets worse in winter | Ionmax](https://ionmax.com.au/blogs/resources/why-indoor-air-quality-gets-worse-in-winter): Why indoor air quality gets worse in winter | Ionmax
+    Updated: 2026-12-04T20:30:10Z
     Author: Ionmax Australia
     Tags: Air purification, Dehumidification, Heating
-  - [Signs your home has dry air – and how to fix it](https://ionmax.com.au/blogs/resources/signs-your-home-has-dry-air): Dry indoor air can leave you with cracked skin, irritated sinuses, and even damaged furniture. Learn how to spot the signs and fix it — with smart solutions like humidifiers and FIR heating.
-    Updated: 2025-06-10T05:56:31Z
+  - [Signs your home has dry air and how to fix it | Ionmax](https://ionmax.com.au/blogs/resources/signs-your-home-has-dry-air): Signs your home has dry air and how to fix it | Ionmax
+    Updated: 2026-12-04T15:49:31Z
     Author: Ionmax Australia
     Tags: Humidification
   - [Humidity control in museums, libraries and archives](https://ionmax.com.au/blogs/resources/humidity-control-in-museums-libraries-and-archives): Humidity control in museums, libraries and archives
     Updated: 2025-07-30T01:38:47Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [A cleaner workout: How air quality shapes your gym](https://ionmax.com.au/blogs/resources/a-cleaner-workout-how-air-quality-shapes-your-gym): Poor ventilation in gyms can lead to high levels of CO₂, airborne germs, and musty odours that affect performance and wellbeing. Here's how better airflow and air purification can create a healthier workout space.
-    Updated: 2025-06-14T01:11:54Z
+  - [How air quality shapes the gym experience | Ionmax](https://ionmax.com.au/blogs/resources/a-cleaner-workout-how-air-quality-shapes-your-gym): How air quality shapes the gym experience | Ionmax
+    Updated: 2026-12-04T23:03:09Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Getting the most out of your air purifier: Best practices](https://ionmax.com.au/blogs/resources/air-purifier-best-practices): From placement tips to filter maintenance, this guide covers the best air purifier practices for Australian homes. Breathe cleaner, healthier air all year round with Ionmax.
-    Updated: 2025-06-18T23:46:56Z
+  - [How to get the most from your air purifier | Ionmax](https://ionmax.com.au/blogs/resources/air-purifier-best-practices): How to get the most from your air purifier | Ionmax
+    Updated: 2026-12-04T20:37:37Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Preventing dry skin indoors this winter](https://ionmax.com.au/blogs/resources/preventing-dry-skin-indoors-this-winter): Dry, itchy skin in winter? It could be your home’s air. Learn how low indoor humidity affects your skin and what you can do to fix it — from humidifiers to smarter heating and air quality monitoring.
@@ -1130,8 +1126,8 @@
     Updated: 2025-06-23T07:25:22Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [Australia’s clean air champions — but how clean is the air where you live?](https://ionmax.com.au/blogs/resources/australia-clean-air-champions): Australia’s outdoor air might rank among the world’s cleanest, but indoor spaces—like homes and schools—can tell a different story. Here’s why indoor air quality still counts.
-    Updated: 2025-06-25T04:19:27Z
+  - [Clean outdoor air, but how clean is indoor air? | Ionmax](https://ionmax.com.au/blogs/resources/australia-clean-air-champions): Clean outdoor air, but how clean is indoor air? | Ionmax
+    Updated: 2026-12-05T01:19:56Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Ionmax Air Purifier & Dehumidifier cleaning guide](https://ionmax.com.au/blogs/resources/ionmax-air-purifier-dehumidifier-cleaning-guide): Keep your Ionmax air purifier or dehumidifier working at its best with this simple cleaning guide. Learn how to vacuum filters, empty tanks, and replace filters for fresher air year-round.
@@ -1151,8 +1147,8 @@
     Updated: 2025-09-11T00:32:04Z
     Author: Ionmax Australia
     Tags: Dehumidification, Humidification
-  - [A seasonal guide to managing allergies year round](https://ionmax.com.au/blogs/resources/a-seasonal-guide-to-managing-allergies-year-round): Allergies can strike in any season in Australia. Discover seasonal triggers and how to manage allergies year-round with Ionmax air quality solutions.
-    Updated: 2025-09-19T00:13:57Z
+  - [Managing allergies year round in Australia | Ionmax](https://ionmax.com.au/blogs/resources/a-seasonal-guide-to-managing-allergies-year-round): Managing allergies year round in Australia | Ionmax
+    Updated: 2026-12-05T01:17:08Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Spring Allergy Survival Guide: Air Purifiers That Work](https://ionmax.com.au/blogs/resources/spring-allergy-survival-guide): Spring Allergy Survival Guide: Air Purifiers That Work
@@ -1163,35 +1159,35 @@
     Updated: 2025-09-22T02:19:38Z
     Author: Ionmax Australia
     Tags: Dehumidification, Humidification
-  - [A guide to choosing the perfect Ionmax appliance](https://ionmax.com.au/blogs/resources/which-air-solution-is-right-for-you): A guide to choosing the perfect Ionmax appliance
-    Updated: 2025-10-09T01:56:15Z
+  - [Which Ionmax appliance suits your home? Guide | Ionmax](https://ionmax.com.au/blogs/resources/which-air-solution-is-right-for-you): Which Ionmax appliance suits your home? Guide | Ionmax
+    Updated: 2026-12-05T01:15:20Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [How to Prevent Mould & Condensation with Dehumidifiers | Ionmax](https://ionmax.com.au/blogs/resources/how-dehumidifiers-protect-your-homes-health): How to Prevent Mould & Condensation with Dehumidifiers | Ionmax
-    Updated: 2025-10-28T05:33:38Z
+  - [How a dehumidifier prevents mould and condensation | Ionmax](https://ionmax.com.au/blogs/resources/how-dehumidifiers-protect-your-homes-health): How a dehumidifier prevents mould and condensation | Ionmax
+    Updated: 2026-12-05T01:12:09Z
     Author: Ionmax Australia
     Tags: Dehumidification
-  - [Air purifiers for open plan spaces: Big rooms, big air flow](https://ionmax.com.au/blogs/resources/air-purifiers-for-open-plan-spaces): This guide shows how to size a purifier using CADR and coverage area, measure your space correctly, and place units for even results—plus quick model examples for small, large and high-ceiling homes
-    Updated: 2025-11-07T06:57:49Z
+  - [Air purifier for open-plan spaces: sizing guide | Ionmax](https://ionmax.com.au/blogs/resources/air-purifiers-for-open-plan-spaces): Air purifier for open-plan spaces: sizing guide | Ionmax
+    Updated: 2026-12-05T01:15:05Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [The ultimate 1-2 punch to stop mould spores & clean the air](https://ionmax.com.au/blogs/resources/the-ultimate-1-2-punch-to-stop-mould-spores): <p>Learn how Ionmax's 2-in-1 dehumidifier and -Grade H13 HEPA filtration work together to eliminate moisture (the root cause) and capture 99.97% of the airborne mould spores that trigger asthma and allergies.</p>
-    Updated: 2025-11-13T03:09:51Z
+  - [Dehumidifier and air purifier for mould spores | Ionmax](https://ionmax.com.au/blogs/resources/the-ultimate-1-2-punch-to-stop-mould-spores): Dehumidifier and air purifier for mould spores | Ionmax
+    Updated: 2026-12-05T00:47:49Z
     Author: Ionmax Australia
     Tags: Air purification, Dehumidification
-  - [Why dehumidifiers are key to post-cleaning carpet safety](https://ionmax.com.au/blogs/resources/why-dehumidifiers-are-key-to-post-cleaning-carpet-safety): After professional carpet cleaning, moisture often remains trapped deep in the padding. This creates a risk for mould growth within 48 hours. Discover why your Ionmax Dehumidifier is the essential final step to guarantee a hygienic and damage-free finish for your home.
-    Updated: 2025-11-13T03:04:52Z
+  - [Dehumidifiers and carpet drying after cleaning | Ionmax](https://ionmax.com.au/blogs/resources/why-dehumidifiers-are-key-to-post-cleaning-carpet-safety): Dehumidifiers and carpet drying after cleaning | Ionmax
+    Updated: 2026-12-05T01:20:04Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [How your furry friend is triggering summer allergies](https://ionmax.com.au/blogs/resources/how-your-furry-friend-is-triggering-summer-allergies): Find out why vacuuming isn't enough, and how using a dual-action Ionmax unit with HEPA H13 filtration and humidity control effectively removes airborne pet allergens in your home.
     Updated: 2025-11-25T01:14:23Z
     Author: Ionmax Australia
-  - [How summer heat worsens indoor air quality](https://ionmax.com.au/blogs/resources/how-summer-heat-worsens-indoor-air-quality): How summer heat worsens indoor air quality
-    Updated: 2025-12-05T00:23:04Z
+  - [How summer heat affects indoor air quality | Ionmax](https://ionmax.com.au/blogs/resources/how-summer-heat-worsens-indoor-air-quality): How summer heat affects indoor air quality | Ionmax
+    Updated: 2026-12-04T13:51:30Z
     Author: Ionmax Australia
     Tags: Air purification, Dehumidification
-  - [Why 40–50% is the healthiest relative humidity zone](https://ionmax.com.au/blogs/resources/the-science-of-relative-humidity-why-40-50-is-the-healthiest-zone): Why 40–50% is the healthiest relative humidity zone
-    Updated: 2025-12-10T07:18:48Z
+  - [Healthy indoor humidity: what the research says | Ionmax](https://ionmax.com.au/blogs/resources/the-science-of-relative-humidity-why-40-50-is-the-healthiest-zone): Healthy indoor humidity: what the research says | Ionmax
+    Updated: 2026-12-05T00:27:48Z
     Author: Ionmax Australia
     Tags: Dehumidification, Humidification
   - [Mould remediation explained: When is it necessary?](https://ionmax.com.au/blogs/resources/mould-remediation-explained-when-is-it-necessary): Learn when professional remediation is necessary, when prevention is enough, and how Australian homes can reduce mould risk through better moisture and humidity control.
@@ -1200,18 +1196,18 @@
   - [Healthy home habits for a fresh start in the New Year](https://ionmax.com.au/blogs/resources/healthy-home-habits-for-a-fresh-start-2026): Start the new year with a healthier home. Discover simple habits to improve indoor air quality, reduce allergens, manage humidity, and create spaces that support rest, recovery, and wellbeing.
     Updated: 2025-12-22T01:49:47Z
     Author: Andatech Marketing
-  - [Can a dehumidifier purify the air? Breaking down the myths](https://ionmax.com.au/blogs/resources/can-a-dehumidifier-purify-the-air): Many wonder if a dehumidifier can double as an air purifier. Learn what each device does and how Ionmax appliances can help you maintain the healthiest air at home.
-    Updated: 2025-12-23T06:14:49Z
+  - [Can a dehumidifier purify the air? The facts | Ionmax](https://ionmax.com.au/blogs/resources/can-a-dehumidifier-purify-the-air): Can a dehumidifier purify the air? The facts | Ionmax
+    Updated: 2026-12-05T01:24:28Z
     Author: Ionmax Australia
-  - [Summer special: Humidity tips for coastal homes](https://ionmax.com.au/blogs/resources/humidity-tips-for-coastal-homes): Discover humidity and mould prevention tips, ventilation advice, and how Ionmax dehumidifiers and 2-in-1 air purifier + dehumidifiers can protect your indoor air quality.
-    Updated: 2025-12-29T06:36:53Z
+  - [Humidity tips for coastal homes in Australia | Ionmax](https://ionmax.com.au/blogs/resources/humidity-tips-for-coastal-homes): Humidity tips for coastal homes in Australia | Ionmax
+    Updated: 2026-12-04T20:38:03Z
     Author: Ionmax Australia
-  - [Why headaches can feel worse at home during summer](https://ionmax.com.au/blogs/resources/why-headaches-and-fatigue-feel-worse-during-summer): Why headaches can feel worse at home during summer
-    Updated: 2026-01-08T23:42:25Z
+  - [Why headaches and fatigue can feel worse in summer | Ionmax](https://ionmax.com.au/blogs/resources/why-headaches-and-fatigue-feel-worse-during-summer): Why headaches and fatigue can feel worse in summer | Ionmax
+    Updated: 2026-12-05T01:24:42Z
     Author: Ionmax Australia
     Tags: Air purification, Dehumidification
-  - [The no-nonsense guide to air purifiers in 2026](https://ionmax.com.au/blogs/resources/the-no-nonsense-guide-to-air-purifiers-in-2026): Looking for the best air purifier in Australia for 2026? This no-nonsense guide explains what to look for, common mistakes to avoid, and how to choose the right air purifier for your home.
-    Updated: 2026-01-15T03:06:03Z
+  - [No-nonsense guide to choosing an air purifier | Ionmax](https://ionmax.com.au/blogs/resources/the-no-nonsense-guide-to-air-purifiers-in-2026): No-nonsense guide to choosing an air purifier | Ionmax
+    Updated: 2026-12-05T01:22:54Z
     Author: Ionmax Australia
     Tags: Air purification
   - [Air purifiers for the elderly: Cleaner air for the elderly](https://ionmax.com.au/blogs/resources/why-clean-air-matters-more-as-we-get-older): Air purifiers for the elderly: Cleaner air for the elderly
@@ -1221,18 +1217,18 @@
     Updated: 2026-02-17T22:59:29Z
     Author: Andatech Marketing
     Tags: Air purification, allergies, asthma, clean air, Dehumidification
-  - [Does outdoor AQI really reflect your indoor air?](https://ionmax.com.au/blogs/resources/does-outdoor-aqi-really-reflect-your-indoor-air): Does outdoor AQI really reflect your indoor air?
-    Updated: 2026-02-25T02:04:20Z
+  - [Does outdoor AQI reflect your indoor air? | Ionmax](https://ionmax.com.au/blogs/resources/does-outdoor-aqi-really-reflect-your-indoor-air): Does outdoor AQI reflect your indoor air? | Ionmax
+    Updated: 2026-12-05T01:12:23Z
     Author: Ionmax Australia
     Tags: Air purification
-  - [5 Essential Ways Dehumidifiers Defense Against Rainy Seasons](https://ionmax.com.au/blogs/resources/5-essential-ways-dehumidifiers-defense-against-rainy-seasons): <p>Stop mold and dampness this wet season. Discover 5 reasons why a dehumidifier is essential for your health and home protection during high humidity. Read more.</p>
-    Updated: 2026-03-03T22:09:51Z
+  - [How a dehumidifier helps in rainy weather | Ionmax](https://ionmax.com.au/blogs/resources/5-essential-ways-dehumidifiers-defense-against-rainy-seasons): How a dehumidifier helps in rainy weather | Ionmax
+    Updated: 2026-12-05T00:59:00Z
     Author: Ionmax Australia
-  - [Autumn: The sneaky mould season](https://ionmax.com.au/blogs/resources/autumn-the-sneaky-mould-season): Autumn: The sneaky mould season
-    Updated: 2026-03-04T00:32:37Z
+  - [Why autumn is the mould season in your home | Ionmax](https://ionmax.com.au/blogs/resources/autumn-the-sneaky-mould-season): Why autumn is the mould season in your home | Ionmax
+    Updated: 2026-12-05T01:19:48Z
     Author: Ionmax Australia
-  - [Why your windows are crying this autumn](https://ionmax.com.au/blogs/resources/why-your-windows-are-crying): Waking up to wet windows this March? Learn why condensation 'cries' on your glass during the Australian Autumn and how a dehumidifier can stop mould and damp at the source. Protect your home with Ionmax.
-    Updated: 2026-03-17T06:18:48Z
+  - [Why windows get wet in autumn and how to fix it | Ionmax](https://ionmax.com.au/blogs/resources/why-your-windows-are-crying): Why windows get wet in autumn and how to fix it | Ionmax
+    Updated: 2026-12-05T01:02:51Z
     Author: Ionmax Australia
     Tags: Dehumidification
   - [5 Ways the Changing Seasons Impact the Air You Breathe](https://ionmax.com.au/blogs/resources/the-seasonal-shift-5-ways-the-changing-seasons-impact-the-air-you-breathe): <div class="container">
@@ -1243,8 +1239,8 @@
     Updated: 2026-03-25T03:52:25Z
     Author: Andatech Marketing
     Tags: Air purification, allergies, asthma, clean air
-  - [Why a Dehumidifier is Your Home’s Secret  This Winter](https://ionmax.com.au/blogs/resources/why-a-dehumidifier-is-your-home-s-secret--this-winter): <p>Stop winter mold and dampness with a dehumidifier. Protect your health, dry laundry faster, and lower heating costs by maintaining the perfect indoor humidity.</p>
-    Updated: 2026-04-01T01:04:17Z
+  - [How a dehumidifier helps your home in winter | Ionmax](https://ionmax.com.au/blogs/resources/why-a-dehumidifier-is-your-home-s-secret--this-winter): How a dehumidifier helps your home in winter | Ionmax
+    Updated: 2026-12-05T00:47:34Z
     Author: Andatech Marketing
     Tags: Air purification, Dehumidification, winter
   - [Comparing Air Quality Across Australia’s Capital Cities](https://ionmax.com.au/blogs/resources/comparing-air-quality-across-australia-s-capital-cities)
@@ -1269,8 +1265,8 @@
     Updated: 2026-05-12T01:29:25Z
     Author: Andatech Marketing
     Tags: Air purification, australian air quality, Dehumidification
-  - [How Poor Air Quality Affects Our Pets](https://ionmax.com.au/blogs/resources/how-poor-air-quality-affects-our-pets): <p>Protect your pets from poor indoor air quality! Learn how floor-level dust and VOCs affect animals, and how Ionmax HEPA purifiers safeguard their health.</p>
-    Updated: 2026-05-25T01:28:43Z
+  - [How poor air quality affects pets, and what to do | Ionmax](https://ionmax.com.au/blogs/resources/how-poor-air-quality-affects-our-pets): How poor air quality affects pets, and what to do | Ionmax
+    Updated: 2026-12-05T01:00:25Z
     Author: Andatech Marketing
     Tags: Air purification, indoor air quality, Pet health
   - [The Clean Air Classroom: Why Air Purifiers Are Essential for Schools](https://ionmax.com.au/blogs/resources/the-clean-air-classroom-why-air-purifiers-are-essential-for-schools)
@@ -1300,42 +1296,40 @@
     Updated: 2026-07-08T01:10:50Z
     Author: Andatech Marketing
     Tags: Heating, indoor air quality, winter
-  - [Breathing Easy When the Rain Pours: Why Your Home Needs an Air Purifier This Rainy Season](https://ionmax.com.au/blogs/resources/breathing-easy-when-the-rain-pours-why-your-home-needs-an-air-purifier-this-rainy-season): <p>Beat the wet season damp! Discover why air purifiers are a rainy day essential and how Ionmax 2-in-1 systems eliminate mold spores and musty odors.</p>
-    Updated: 2026-07-15T03:21:20Z
+  - [Air purifiers in the rainy season: what they do | Ionmax](https://ionmax.com.au/blogs/resources/breathing-easy-when-the-rain-pours-why-your-home-needs-an-air-purifier-this-rainy-season): Air purifiers in the rainy season: what they do | Ionmax
+    Updated: 2026-12-05T01:12:37Z
     Author: Andatech Marketing
     Tags: Air purification, australian air quality, indoor air quality
-  - [The Secret to Indoor Drying: How Dehumidifiers Fast-Track Laundry Day](https://ionmax.com.au/blogs/resources/the-secret-to-indoor-drying-how-dehumidifiers-fast-track-laundry-day): <p>Learn how dehumidifiers fast-track laundry day by constantly extracting moisture, circulating dry air, and preventing indoor mold and condensation.</p>
-    Updated: 2026-07-22T02:51:02Z
+  - [How a dehumidifier helps dry clothes indoors | Ionmax](https://ionmax.com.au/blogs/resources/the-secret-to-indoor-drying-how-dehumidifiers-fast-track-laundry-day): How a dehumidifier helps dry clothes indoors | Ionmax
+    Updated: 2026-12-05T01:26:09Z
     Author: Andatech Marketing
     Tags: Clothes drying, Dehumidification, Dehumidifier laundry
-  - [How High Indoor Humidity Threatens Your Home's Foundation (And How to Fix It)](https://ionmax.com.au/blogs/resources/how-high-indoor-humidity-threatens-your-homes-foundation-and-how-to-fix-it): <div class="markdown markdown-main-panel enable-luminous-fast-follows enable-updated-hr-color md-content stronger tutor-markdown-rendering" id="model-response-message-contentr_66dddc40f2126600" dir="ltr">
-<p>High indoor humidity rots timber beams and cracks concrete foundations. Control subfloor moisture with Ionmax dehumidifiers to protect your home's structure.</p>
-</div>
-    Updated: 2026-07-29T01:44:59Z
+  - [How high humidity can damage your home's structure | Ionmax](https://ionmax.com.au/blogs/resources/how-high-indoor-humidity-threatens-your-homes-foundation-and-how-to-fix-it): How high humidity can damage your home's structure | Ionmax
+    Updated: 2026-12-05T01:02:09Z
     Author: Andatech Marketing
     Tags: Dehumidification, indoor air quality, mould prevention
-  - [Why Does Your Home Feel Damp Every Winter?](https://ionmax.com.au/blogs/resources/why-does-your-home-feel-damp-every-winter): <p>Struggling with wet windows, mould, and laundry that won't dry? Discover what causes winter dampness in Australian homes and how to remove indoor moisture fast.</p>
-    Updated: 2026-07-31T06:34:46Z
+  - [Why does your home feel damp every winter? | Ionmax](https://ionmax.com.au/blogs/resources/why-does-your-home-feel-damp-every-winter): Why does your home feel damp every winter? | Ionmax
+    Updated: 2026-12-05T01:24:58Z
     Author: Andatech Marketing
     Tags: Dehumidification, indoor air quality, mould prevention, winter
   - [Desiccant vs Compressor: Why Technology Matters When Buying a Winter Dehumidifier](https://ionmax.com.au/blogs/resources/desiccant-vs-compressor-why-technology-matters-when-buying-a-winter-dehumidifier): <p><strong>Comparing desiccant vs compressor dehumidifiers for winter. Learn which technology performs best in cold Australian homes, prevents mould, and dries laundry faster.</strong></p>
     Updated: 2026-08-03T04:16:58Z
     Author: Andatech Marketing
     Tags: Dehumidification, mould prevention, winter
-  - [The Cold, Damp Truth: Why Melbourne Homes Suffer in Winter (and How to Fix It)](https://ionmax.com.au/blogs/resources/the-cold-damp-truth-why-melbourne-homes-suffer-in-winter-and-how-to-fix-it): <p>Melbourne winters create the perfect storm for indoor dampness, crying windows, and toxic mould. Discover why your heater isn't fixing the problem and how the Ionmax Venta desiccant dehumidifier provides total protection.</p>
-    Updated: 2026-08-05T02:03:21Z
+  - [Why Melbourne homes get damp in winter, and the fix | Ionmax](https://ionmax.com.au/blogs/resources/the-cold-damp-truth-why-melbourne-homes-suffer-in-winter-and-how-to-fix-it): Why Melbourne homes get damp in winter, and the fix | Ionmax
+    Updated: 2026-12-05T00:55:48Z
     Author: Andatech Marketing
     Tags: Dehumidification, Melbourne Dehumidifier, Melbourne Weather
-  - [Beyond Summer: Why Queensland Humidity Doesn’t End in Winter](https://ionmax.com.au/blogs/resources/beyond-summer-why-queensland-humidity-doesn-t-end-in-winter): <p>Brisbane's winter humidity stays high, causing condensation and mould in sealed homes. Keep your air healthy with an Ionmax compressor dehumidifier.</p>
-    Updated: 2026-08-12T02:51:15Z
+  - [Why Queensland homes stay humid in winter | Ionmax](https://ionmax.com.au/blogs/resources/beyond-summer-why-queensland-humidity-doesn-t-end-in-winter): Why Queensland homes stay humid in winter | Ionmax
+    Updated: 2026-12-05T01:06:04Z
     Author: Andatech Marketing
     Tags: Brisbane Weather, Dehumidification, Queensland Weather, Tropical Climates
-  - [Ionmax ION610 Review: The Ultimate Compact Dehumidifier](https://ionmax.com.au/blogs/resources/why-the-ionmax-ion610-is-the-ultimate-compact-dehumidifier): Ionmax ION610 Review: The Ultimate Compact Dehumidifier
-    Updated: 2026-08-25T16:28:36Z
+  - [ION610 desiccant dehumidifier for small rooms | Ionmax](https://ionmax.com.au/blogs/resources/why-the-ionmax-ion610-is-the-ultimate-compact-dehumidifier): ION610 desiccant dehumidifier for small rooms | Ionmax
+    Updated: 2026-12-05T01:19:56Z
     Author: Andatech Marketing
     Tags: Dehumidification, mould prevention, Sensitive Choice
-  - [The Ultimate Moisture Fix: Why the Ionmax Vienne Desiccant Dehumidifier is Worth It](https://ionmax.com.au/blogs/resources/the-ultimate-moisture-fix-why-the-ionmax-vienne-desiccant-dehumidifier-is-worth-it): <p>Dealing with damp rooms, mould, and cold wet windows? Discover why the Ionmax Vienne 10L Desiccant Dehumidifier is the ultimate solution for Australian homes.</p>
-    Updated: 2026-08-18T03:09:17Z
+  - [Ionmax Vienne desiccant dehumidifier explained | Ionmax](https://ionmax.com.au/blogs/resources/the-ultimate-moisture-fix-why-the-ionmax-vienne-desiccant-dehumidifier-is-worth-it): Ionmax Vienne desiccant dehumidifier explained | Ionmax
+    Updated: 2026-12-05T01:10:14Z
     Author: Andatech Marketing
     Tags: Dehumidification, mould prevention, Sensitive Choice
   - [The Secret to Deep Sleep: How an Air Purifier Transforms Your Sleep Quality](https://ionmax.com.au/blogs/resources/the-secret-to-deep-sleep-how-an-air-purifier-transforms-your-sleep-quality): <div class="markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color stronger tutor-markdown-rendering" id="model-response-message-contentr_42192e00eb06759a" dir="ltr">
@@ -1359,9 +1353,6 @@
     Author: Ionmax Australia
   - [Ionmax introduces its new air purifier calculator](https://ionmax.com.au/blogs/press-releases/ionmax-introduces-its-new-air-purifier-calculator): Ionmax’s air purifier calculator allows users to find out how many air purifiers they<br>need for their space, taking into consideration their preferred product, space<br>dimensions and international guidelines for cleaner air.
     Updated: 2025-02-06T00:35:07Z
-    Author: Ionmax Australia
-  - [Ionmax is now registered NDIS provider](https://ionmax.com.au/blogs/press-releases/ionmax-is-a-registered-ndis-provider): Ionmax is now registered NDIS provider
-    Updated: 2024-02-02T00:16:26Z
     Author: Ionmax Australia
   - [Ionmax’s Desiccant Dehumidifier Range Wins Coveted 2024 ProductReview.com.au Award](https://ionmax.com.au/blogs/press-releases/ionmax-dehumidifiers-win-2024-productreview-award): <span data-mce-fragment="1">Learn about Ionmax's win at the ProductReview.com.au awards and get insight from the Andatech team on what this award means to them and what lies ahead for Ionmax.</span>
     Updated: 2025-02-06T00:35:07Z
@@ -1527,8 +1518,6 @@
   Updated: 2023-06-22T01:21:29Z
 - [Become a Distributor or Retailer for Ionmax](https://ionmax.com.au/pages/become-a-distributor): Interested in reselling or distributing Ionmax air quality products through your business? Connect with our team today to express your interest and...
   Updated: 2023-06-22T01:19:42Z
-- [Ionmax is an NDIS Registered Provider](https://ionmax.com.au/pages/ndis-registered-provider): The National Disability Insurance Scheme (NDIS) is the new way of providing support for people with disability, their families and carers in Austra...
-  Updated: 2024-09-23T00:45:16Z
 - [A dry home is a comfortable home](https://ionmax.com.au/pages/a-dry-home-is-a-comfortable-home)
   Updated: 2024-10-10T02:10:40Z
 - [Indoor Air Quality Solutions for Homes & Offices](https://ionmax.com.au/pages/ionmax-air-quality-solutions): Discover versatile air  solutions for homes, offices, and commercial spaces. From reducing allergens to preventing mould, Ionmax appliance...
@@ -1565,6 +1554,8 @@
   Updated: 2026-08-18T08:22:01Z
 - [Black Friday : Up to 30% Off Air Purifiers | Ionmax](https://ionmax.com.au/pages/black-friday): 
   Updated: 2026-11-06T02:03:37Z
+- [Christmas and Boxing Day ](https://ionmax.com.au/pages/christmas-boxing-day-2026): Save up to 30% on Ionmax air purifiers, dehumidifiers and humidifiers. Christmas  7 to 20 December, Boxing Day  26 to 31 December 2026.
+  Updated: 2026-12-01T23:43:07Z
 
 ## Policies
 
