@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-09T00:13:32Z
 - Contact Email: pdfdepository.shopify@gmail.com
-- Updated At: 2026-12-01T00:25:14.003Z
+- Updated At: 2026-12-08T00:33:34.969Z
 
 ## Products
 
@@ -543,6 +543,18 @@
     Updated: 2026-11-30T00:51:26Z
     Author: PDF Depository
     Tags: budgeting, budgeting & finance, effective budgeting strategies, family budgeting, finance, financial prosperity for families, money, parenting & family, personal finance, relationships, self-help tips, well-being, what are career growth strategies, what is the difference between health an
+  - [Competitive Advantage: Aligning Personal Well-being with Career Strategies.](https://www.pdfdepository.com/blogs/news/competitive-advantage-aligning-personal-well-being-with-career-strategies): Competitive Advantage: Aligning Personal Well-being with Career Strategies.
+    Updated: 2026-12-02T01:02:31Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, career development, emotional health management, financial well-being tips, money, parenting & family, personal finance, relationships, self-help, well-being strategies, wellness, what are career growth strategies, what is the difference between health an
+  - [Budgeting for Healthy Relationships and Family Well-being](https://www.pdfdepository.com/blogs/news/budgeting-for-healthy-relationships-and-family-well-being): Budgeting for Healthy Relationships and Family Well-being
+    Updated: 2026-12-04T00:51:05Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, budgeting strategies for families, family budget, finances, healthy relationships, money, parenting & family, relationship well-being, relationships, self-help financial planning, wellness, what are career growth strategies, what is the difference between health an
+  - [Money Matters: Strategies for Balancing Career Growth and Relationships](https://www.pdfdepository.com/blogs/news/money-matters-strategies-for-balancing-career-growth-and-relationships): Money Matters: Strategies for Balancing Career Growth and Relationships
+    Updated: 2026-12-07T01:01:27Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, financial planning, growth, money, parenting & family, personal finance tips, relationship advice, relationships, self-help strategies, wellness, what are career growth strategies, what is the difference between health an, work-life balance techniques
 
 ## Store Pages
 
