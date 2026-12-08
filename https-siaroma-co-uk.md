@@ -5,7 +5,7 @@
 - Currency: GBP
 - Timezone: Europe/London
 - Created At: 2025-10-20T17:54:38Z
-- Updated At: 2026-12-01T00:43:34.908Z
+- Updated At: 2026-12-08T00:52:28.158Z
 
 ## Products
 
@@ -125,24 +125,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-3569.png?v=1785766232
   Price: £4.00 GBP
-- [3D Vintage Bear with Cub candle](https://siaroma.co.uk/products/3d-vintage-bear-with-cub-candle): This 3D Vintage Bear with Cub candle is a beautiful addition to any space. Crafted with intricate details, this decorative candle adds a touch of elegance and warmth. Choose from a variety of scents and colours to personalise your experience. Weighing in at approximately 300g, this candle provides long-lasting enjoyment. Candle Safety Information: This candle is intended primarily for decorative purposes. If you choose to burn it, always place it on a stable, heat-resistant surface to prevent heat damage or wax spills. Never leave a lit candle unattended, and keep it away from flammable materials, children, and pets. Trim the wick to 5 mm before lighting for a cleaner, safer burn, and extinguish the candle when approximately 1 cm of wax remains. Disclaimer - Our fragrances are no way affiliated with the designer fragrances. Our diffusers are inspired by, and simply smell similar.
-  Updated: 2026-11-29T22:29:40Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7270_961dcb6f-f251-40dd-b3a4-b7199b601e13.png?v=1776104171
-  - [White / Opulence](https://siaroma.co.uk/products/3d-vintage-bear-with-cub-candle?variant=55937654194508)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7270_961dcb6f-f251-40dd-b3a4-b7199b601e13.png?v=1776104171
-    Price: £15.00 GBP
-  - [Hot pink / Opulence](https://siaroma.co.uk/products/3d-vintage-bear-with-cub-candle?variant=55937654260044)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7271_87e6b262-8655-4d1f-9071-aaaee7c382fe.png?v=1776104282
-    Price: £15.00 GBP
-  - [Sky Blue / Drumstick Lolly](https://siaroma.co.uk/products/3d-vintage-bear-with-cub-candle?variant=57272250302796)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7269_8e03ef56-60a9-46d9-ab7d-dfe627174c68.png?v=1776104317
-    Price: £15.00 GBP
 - [Bubble cube candle](https://siaroma.co.uk/products/bubble-cube-candle): Enhance any room's ambiance with our Bubble Cube Candle! Made with approximately 160g of high-quality wax, this decorative candle comes in a variety of colors and scents to suit your personal style. Relax and enjoy the gentle glow and soothing aromas. Perfect for creating a cozy atmosphere or as a unique gift. Candle Safety Information: This candle is intended primarily for decorative purposes. If you choose to burn it, always place it on a stable, heat-resistant surface to prevent heat damage or wax spills. Never leave a lit candle unattended, and keep it away from flammable materials, children, and pets. Trim the wick to 5 mm before lighting for a cleaner, safer burn, and extinguish the candle when approximately 1 cm of wax remains. Disclaimer - Our fragrances are no way affiliated with the designer fragrances. Our diffusers are inspired by, and simply smell similar.
   Updated: 2026-11-29T22:29:40Z
   Vendor: Si Aroma
@@ -158,7 +140,7 @@
     Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7451_676b9681-f24e-4da4-83fe-ac2a66cfbfc7.png?v=1776439763
     Price: £8.00 GBP
 - [Drumstick Lolly wax melt pot](https://siaroma.co.uk/products/drumstick-lolly-wax-melt-pot): The Drumstick Lolly wax melt pot contains 50g of wax designed to evoke memories of childhood with its candy-sweet fragrance. The scent profile features juicy raspberry and smooth creamy milk, layered with vanilla-cream undertones, creating a warm, sugary aroma. Ideal for enthusiasts of fruity gourmand fragrances, this product offers an inviting and playful ambiance suitable for any space.
-  Updated: 2026-11-29T22:29:40Z
+  Updated: 2026-12-06T14:30:16Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -235,7 +217,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_b7cb4259-b05e-471d-9d09-f6b244f4007e.jpg?v=1778167227
   Price: £3.75 GBP
 - [Butt lift & Raspberries wax melt pot](https://siaroma.co.uk/products/butt-lift-raspberries-wax-melt-pot): Experience the Butt Lift & Raspberries wax melt pot, containing 50g of premium wax. This product emits a vibrant fragrance profile, featuring juicy raspberries and sweet berry notes complemented by subtle candy undertones and soft musk. Ideal for creating an uplifting atmosphere, it enhances sensory experiences with its balanced aroma.
-  Updated: 2026-11-29T22:29:40Z
+  Updated: 2026-12-03T20:24:16Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -263,7 +245,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_3e8ab892-fceb-4127-941a-bc0680ebb3aa.jpg?v=1778170981
   Price: £3.75 GBP
 - [Soft Musk wax melt pot](https://siaroma.co.uk/products/soft-musk-wax-melt-pot): The Soft Musk wax melt pot contains 50g of wax, delivering a refined fragrance characterized by clean, powdery musk. This blend includes subtle floral and warm undertones, contributing to a soothing aroma that enhances everyday environments, providing a calming and elegant atmosphere.
-  Updated: 2026-11-29T22:29:41Z
+  Updated: 2026-12-03T20:24:13Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -531,74 +513,6 @@
   - [Sauvage (aftershave inspired)](https://siaroma.co.uk/products/mini-heart-shaped-wax-melts-choose-your-scent-natural-soy-wax?variant=58283735843148)
     Availability: Available
     Price: £2.49 GBP
-- [Wax Melt Mixed Shapes | 50g–55g Bags](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags): Add a touch of magic and beautiful fragrance to your home with our gorgeous shaped wax melts. Each bag contains between 50g and 55g of high-quality, long-lasting wax, made with care and filled with wonderful details to delight you. Please note: shapes and colours are random — every bag is unique, a lovely surprise, and beautifully different every time you order! Available in a wide range of wonderful scents – simply select your favourite from the options listed! Whether you love fresh, fruity, sweet, floral, or warm cosy fragrances, there is a perfect scent for every mood and every room in your home. Product details:• Shapes & colours: Random mix – every pack is unique• Weight: 50g–55g per bag• Scent: Multiple options to choose from• Made with natural, safe ingredients• 100% cruelty‑free – absolutely no animal testing ever• Long‑lasting beautiful fragrance Why you’ll love it:✨ Every bag is a special surprise with different shapes and colours✨ Kind to you and kind to animals – ethical and safe✨ Lovely strong scent that fills your home beautifully✨ Perfect for making any space feel cosy and welcoming How to use:Simply place 1–2 pieces into your standard wax burner or warmer. Enjoy the beautiful aroma filling your home for hours. Ideal for treating yourself, or as a thoughtful little gift for friends and family.
-  Updated: 2026-11-07T21:49:45Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_5b183bf9-53dc-433e-b10c-a4f68793eace.jpg?v=1785158932
-  - [Sour Patches](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=57679015182668)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_c385a76c-6cd7-4bf2-af78-ff8f35e9c665.jpg?v=1785165098
-    Price: £4.00 GBP
-  - [Pomegranate Noir](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=57750809018700)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_5fb2c3c0-7432-43cf-aecf-8f99004dce08.jpg?v=1785159419
-    Price: £4.00 GBP
-  - [New Books](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=57869515325772)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_1a4352df-0dae-49d2-8fcf-f77c669cc87e.jpg?v=1785165216
-    Price: £4.00 GBP
-  - [Tropical  Twist](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=57930654613836)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_f24643db-263a-476f-8f72-654417c7426d.jpg?v=1785165644
-    Price: £4.00 GBP
-  - [Orange blossoms & Coastal Cypress](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58130079514956)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_89169864-031a-4eec-b2a4-38a546e5f07e.jpg?v=1785165455
-    Price: £4.00 GBP
-  - [Citronella](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58215281688908)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_cae2f34b-529f-4056-ac33-ef0052891a70.jpg?v=1785165504
-    Price: £4.00 GBP
-  - [Almond Liquor](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58220744180044)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_5b183bf9-53dc-433e-b10c-a4f68793eace.jpg?v=1785158932
-    Price: £4.00 GBP
-  - [Sauvage (aftershave inspired)](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58237087809868)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_000452f8-a7d1-446f-940d-f8319a5239c4.jpg?v=1785239653
-    Price: £4.00 GBP
-  - [Cherry Slush](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58264112267596)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_3381f58f-9cc4-4a9c-a43c-0e67a1d58af7.jpg?v=1785498082
-    Price: £4.00 GBP
-  - [Sunshine](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58283171119436)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_b7391b9a-82b0-417c-9c26-0784bffbd98a.jpg?v=1785759567
-    Price: £4.00 GBP
-  - [Bikini Season](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58283711955276)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_9edb7f56-a9a3-4b46-a77e-574268c788c0.jpg?v=1785762389
-    Price: £4.00 GBP
-  - [Cherry Vanilla](https://siaroma.co.uk/products/wax-melt-mixed-shapes-50g-55g-bags?variant=58493647389004)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_a3849683-d093-4eec-8337-0a01b8c75122.jpg?v=1787251013
-    Price: £4.00 GBP
-- [Teal & Magenta Highland Cow Tray – Handmade Luxury](https://siaroma.co.uk/products/teal-magenta-highland-cow-tray-handmade-luxury): Meet your new favourite home piece! 💚 This stunning oval tray is lovingly hand‑poured from 100% cruelty‑free & vegan epoxy resin – kind to animals, beautiful for you ✨ Featuring a striking shimmering teal base with rich magenta/pink glitter swirls that catch the light and sparkle from every angle. Adorned with our adorable fluffy Highland Cow design, complete with sunflowers, butterflies and sweet floral details – perfect mix of country charm and bold, luxury sparkle 🐮🌻🦋 Perfect for:✅ Displaying candles & wax melts✅ Jewellery & trinkets✅ Bathroom or dressing table decor✅ Gorgeous gift for any home Every piece is one‑of‑a‑kind, glossy, strong, and handmade right here in the UK 🇬🇧Size: 178mm × 94mm – ideal size for every space ✨ PLEASE NOTE:This is a handmade piece. Colours might look slightly different in real life as it is hard to show their true beauty in pictures. Shape might have tiny slight imperfections — but that only makes it even more unique and truly one‑of‑a‑kind, just for you ✨ Kind to animals, made with love. ❤️
-  Updated: 2026-11-29T22:29:40Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_eddcff97-0d79-4ac0-9f47-96e854df3149.jpg?v=1780474731
-  Price: £14.99 GBP
-- [Purple Glitter Highland Cow Tray – Handmade Luxury](https://siaroma.co.uk/products/purple-glitter-highland-cow-tray-handmade-luxury): Meet your new favourite home piece! 💜 This stunning oval tray is lovingly hand‑poured from 100% cruelty‑free & vegan epoxy resin – kind to animals, beautiful for you ✨ Featuring a rich, sparkling purple base packed with fine glitter that catches the light and shimmers from every angle. Adorned with our adorable fluffy Highland Cow design, complete with bright sunflowers, delicate butterflies and sweet floral details – the perfect mix of sweet country charm and bold, luxury sparkle 🐮🌻🦋 Perfect for:✅ Displaying candles & wax melts✅ Jewellery, rings & trinkets✅ Bathroom or dressing table decor✅ Gorgeous gift for any home or animal lover Every piece is one‑of‑a‑kind, glossy, strong, and handmade right here in the UK 🇬🇧Size: 178mm × 94mm – ideal compact size for every space ✨ PLEASE NOTE:This is a handmade piece. Colours might look slightly different in real life as it is hard to show their true depth and sparkle in pictures. Shape may have tiny, slight imperfections — but that only makes it even more unique and truly one‑of‑a‑kind, made just for you ✨ Kind to animals, made with love. ❤️
-  Updated: 2026-11-29T22:29:40Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_52bbfa83-b434-4d70-9107-2e6d925f470d.jpg?v=1780525701
-  Price: £14.99 GBP
 - [Large Beautiful Unicorn Wax Melt](https://siaroma.co.uk/products/large-beautiful-unicorn-wax-melt): Size: 14.7cm × 10.5cm A stunning, large‑sized unicorn head wax melt, beautifully detailed with flowing mane and sweet closed‑eye design — every piece is completely unique, hand‑poured with premium soy wax, richly coloured, and dusted with sparkling glitter for a magical finish. No two are exactly alike, making each one a little work of art. Perfect for filling any room with long‑lasting, powerful fragrance — simply place on your burner and enjoy. Vegan friendly, cruelty‑free, and lovingly handmade right here in the UK. ✨ Choose your favourite design & scent ✅ How to use:Do NOT use the whole piece at once! Simply break off a small chunk or piece and place it onto the top of your wax burner or electric warmer. Light an unscented tealight underneath or switch on your warmer — the wax will melt gently, releasing a rich, long‑lasting fragrance that fills your room. When the scent fades, allow the wax to cool and harden fully before removing or adding a fresh piece. Vegan friendly, cruelty‑free, and lovingly handmade right here in the UK.
   Updated: 2026-11-29T22:29:40Z
   Vendor: Si Aroma
@@ -613,27 +527,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_d4ea3df2-7dea-4dcd-928c-bca37096f5c8.jpg?v=1785074790
     Price: £8.00 GBP
-- [Si Aroma December Unlimited Magic Goodie Box](https://siaroma.co.uk/products/wax-melt-selection-box-9-assorted-scents): December Magic Box Make this Christmas truly magical with the Si Aroma December Unlimited – December Magic Box, an exclusive festive collection created for those who love beautiful fragrances, thoughtful details and a little extra luxury. This special collection brings together our signature crystal candle, an indulgent selection of festive and favourite wax melt fragrances, beautifully shaped Christmas wax melts and our exclusive Little Magic Spray. Every item has been carefully selected to create a wonderful Christmas fragrance experience. What’s inside your December Magic Box? Crystal Candle Collection * Ice Queen – Embrace Your Inner Power: A beautiful luxury crystal candle in our elegant Ice Queen fragrance, presented in a white gift box (approximately 150g of wax). Festive Wax Melt Collection * Ghost of Christmas: Christmas-inspired shaped wax melts (approximately 100g).* Honey Elixir: Wax melt snap bar (approximately 50g).* Mango & Mixed Berry Squash: Wax melt snap bar (approximately 50g).* Bedtime Baby – Moon Face: Beautiful moon-shaped wax melt (approximately 55g).* Caramelised Pecans: Large peony flower-shaped wax melt (approximately 65g). Beautifully Presented Snowflake Collection Presented together in a lovely white gift box finished with a ribbon: * Clementine & Prosecco: Two snowflake-shaped wax melts (approximately 45g).* Blueberry Frosting: Two snowflake-shaped wax melts (approximately 53g). Christmas Stocking Filler Collection Six individual fragrance packs, each containing four little decorative wax melt shapes: * Candy Cane – approximately 46g.* Life Is Good – approximately 32g.* She – perfume-inspired fragrance (approximately 45g).* Ladylike – perfume-inspired fragrance (approximately 50g).* Victory – masculine aftershave-inspired fragrance, inspired by Invictus (approximately 44g).* Jack Frost – a refreshing festive Christmas fragrance (approximately 45g). A Little Extra Magic * Hey Mickey – Little Magic Spray: Our exclusive 10ml car and room fragrance spray. A Christmas Gift to Remember All these beautiful treats are brought together in a stunning large red gift box with handles and an oversized red bow, creating a gorgeous presentation from the moment it arrives. Whether you’re treating yourself or surprising someone special, this collection is designed to make Christmas feel a little more luxurious. A truly special Si Aroma Christmas collection, filled with fragrance, festive charm and plenty of little surprises. Strictly limited availability. Once they’re gone, they’re gone!
-  Updated: 2026-11-30T22:33:06Z
-  Vendor: Si Aroma
-  Product Type: Wax melts
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/2C95C8D1-2490-4F93-B2AF-974835F5C0B0.png?v=1796059272
-  Price: £50.00 GBP
-- [Wax Melt Sample Boxes 31pcs](https://siaroma.co.uk/products/wax-melt-sample-boxes): Choose your quantity and enjoy hours of wonderful fragrance! Each box is a delightful surprise — filled with a beautiful mix of random scents, fun shapes, and lovely colours, so you get to discover new favourites every time. Perfect for trying a wide variety of aromas, mixing and matching, or treating yourself to a fresh scent whenever you like. Long-lasting, beautifully made, and full of variety — great for any room in your home. 📦 Choose your quantity🕯️ Hours of lovely fragrance🎁 Random mix: scents, shapes & colours💖 Handmade with care
-  Updated: 2026-11-29T22:29:40Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_9f0e273d-82c9-47e1-b75c-554ceb1dfeb6.jpg?v=1781036650
-  Price: £20.00 GBP
-- [Teal & Gold White Horse Tray – Handmade Luxury](https://siaroma.co.uk/products/floral-butterfly-oval-resin-tray): Meet your new favourite home piece! 💚 This stunning oval tray is lovingly hand‑poured from 100% cruelty‑free & vegan epoxy resin – kind to animals, beautiful for you ✨ Featuring a dreamy shimmering teal base filled with real gold leaf flakes that catch the light beautifully, and our breathtaking White Horse design, set amongst delicate wildflowers – pure elegance with a luxurious sparkle 🐎🌿 Perfect for:✅ Displaying candles & wax melts✅ Jewellery & trinkets✅ Bathroom or dressing table decor✅ Gorgeous gift for any home or horse lover Every piece is one‑of‑a‑kind, glossy, strong, and handmade right here in the UK 🇬🇧Size: 178mm × 94mm – ideal size for every space ✨ PLEASE NOTE:This is a handmade piece.Colours might look slightly different in real life as it is hard to show their true beauty in pictures. Shape might have tiny slight imperfections — but that only makes it even more unique and truly one‑of‑a‑kind, just for you ✨ Kind to animals, made with love. 🥰 ⚠️ Safety Information• Heat resistant up to approx 80°C — not suitable for open flames or extremely hot cookware• Always use as a protective base• Keep out of reach of small children and pets• Do not place in dishwashers, microwaves or ovens• Avoid prolonged direct sunlight to prevent slight fading over time 🧼 Care & Cleaning• Wipe gently with a soft, damp cloth and mild soapy water• Dry immediately with a lint‑free cloth to preserve the glossy shine• Avoid abrasive sponges, bleach or harsh chemicals• Let any spills cool and harden before gently removing
-  Updated: 2026-11-29T22:29:41Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_a7f260c4-2b0a-401d-802e-e75c52dc27fc.jpg?v=1781600755
-  Price: £14.99 GBP
 - [✨ Mystery Wax Melt Bundle Box](https://siaroma.co.uk/products/✨-mystery-wax-melt-bundle-box): Choose your value from the options listed 🎁 Each box is filled with a wonderful surprise selection of various shapes and snap bar wax melts — all hand‑poured with care. It’s the perfect fun way to shop if you can’t decide which scent to pick! Discover brand new favourites and enjoy a lovely variety of popular, long‑lasting fragrances — there’s something wonderful waiting inside. 💚 Important note:If you have any allergies or scents you prefer to avoid, please leave a little note for us at checkout and we’ll do our best to tailor your box just for you. 100% Vegan & Cruelty‑Free | Handmade in the UK 🇬🇧
   Updated: 2026-10-19T06:31:56Z
   Vendor: Si Aroma
@@ -754,7 +647,7 @@
     Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_3969d28b-6fc9-4bec-9938-599ca38672cb.jpg?v=1785238216
     Price: £5.00 GBP
 - [Sloth shape wax melts (Discontinued)](https://siaroma.co.uk/products/cute-sloth-wax-melts): Each melt weighs approximately 25g. Colours and designs are sent at random — every one is a lovely surprise! Choose your favourite fragrance from the options available. Add a lovely relaxed touch to your home with these adorable sloth wax melts. Each one is completely handmade, finished with pretty glitter details, and makes a charming little decorative piece as well as releasing a beautiful fragrance. Made from premium natural soy wax, they are vegan and cruelty‑free, giving a gentle yet long‑lasting scent throw. Why you’ll love them:• Sweet, unique sloth design• Vegan and cruelty‑free• Hand poured with care• Perfect size for a steady, even fragrance
-  Updated: 2026-11-26T00:10:10Z
+  Updated: 2026-12-01T16:04:35Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -781,7 +674,7 @@
     Availability: Available
     Price: £1.00 GBP
   - [Butt lift & Sea Salt](https://siaroma.co.uk/products/cute-sloth-wax-melts?variant=58353998954828)
-    Availability: Available
+    Availability: Not Available
     Price: £1.00 GBP
   - [Bucks Fizz](https://siaroma.co.uk/products/cute-sloth-wax-melts?variant=58361137135948)
     Availability: Available
@@ -977,7 +870,7 @@
     Availability: Available
     Price: £3.00 GBP
 - [Castle Shape Wax Melts](https://siaroma.co.uk/products/castle-shape-wax-melts): Each approximately 30g Why you’ll love themBeautifully detailed magical castle designs, packed full of shimmering glitter and made with our high‑quality, long‑lasting cruelty‑free wax. Perfect for adding a touch of fairy‑tale charm to your home, or as a lovely little gift for someone special. Every piece is carefully hand‑poured right here in the UK. Choose your favourite scentPick from all our wonderful fragrance options to match your mood, space or season – whether you love sweet, fresh, floral or warm scents, there’s something for everyone! How to useSimply place your chosen melt into your wax burner or electric warmer. It releases a beautiful, even scent that fills your room for hours, and you can adjust how strong it is by adding more or less as you like. Details• Approx 30g per castle melt• Hand‑poured & cruelty‑free• Available in all your favourite Si Aroma scents ✨
-  Updated: 2026-11-25T11:17:53Z
+  Updated: 2026-12-01T16:04:35Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1062,13 +955,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_8c70c506-90a7-4e24-b24f-10778e940849.jpg?v=1785074548
   Price: £3.75 GBP
-- [Key Lime Pie Freakshake Wax Melt Pot](https://siaroma.co.uk/products/key-lime-pie-freakshake-wax-melt-pot): Contains 50g of a mouth‑watering fragrance that perfectly balances zesty freshness and creamy indulgence. Blending bright, tangy key lime and crisp lemon zest with velvety vanilla milkshake, sweet whipped cream, and a hint of buttery pie crust, this scent is enhanced by a sugary sweet finish that captures the fun of an extra‑special treat. It delivers a lively, refreshing yet rich aroma that fills your home with the joyful, summery feeling of a delicious dessert, creating a bright and welcoming atmosphere in any space ✨
-  Updated: 2026-08-28T12:46:43Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-2352.png?v=1785091814
-  Price: £3.75 GBP
 - [Foam Bath Wax Melt Pot](https://siaroma.co.uk/products/foam-bath-wax-melt-pot): A fresh, sparkling spa day in every melt! 🫧 🌸 Scent NotesTop: Zesty lemon, crisp lime, bright green appleHeart: Soft sea salt, delicate jasmine, airy lilyBase: Clean musk, gentle vanilla, smooth white wood 🤍 What it smells likeJust like stepping into a warm, bubbly bath filled with fresh, bright fragrance – clean, light and wonderfully calming! You’ll get that crisp blend of sun‑ripened citrus, soft floral notes and a gentle creamy finish that feels so refreshing and pure. It’s like wrapping your home in a soft, sparkling freshness – uplifting, soothing and beautifully comforting ✨ 📦 Product Details• Weight: 50g• Cruelty‑free & vegan friendly• Hand‑poured right here in the UK 🇬🇧• Long‑lasting scent to fill your space with that lovely fresh feeling ✨
   Updated: 2026-10-19T06:32:03Z
   Vendor: Si Aroma
@@ -1119,7 +1005,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_a6804300-74bb-4ddb-91b9-841bc8318aaa.jpg?v=1785414198
   Price: £3.75 GBP
 - [Bikini Season wax melt pot](https://siaroma.co.uk/products/bikini-season-wax-melt-pot): Contains 50g of a vibrant, sun‑soaked fragrance that instantly wraps your home in the warmth of golden beaches and lazy summer afternoons. Bright, juicy top notes burst with fresh citrus and tropical fruits, melting into creamy coconut and soft floral sweetness, before settling into a smooth, comforting base. It feels like stepping into a perfect summer day – light, energising, and full of holiday joy ✨ 🌸 Scent NotesTop: Zesty lemon, bright sweet orange, ripe mango, tangy limeHeart: Juicy pineapple, creamy coconut water, delicate frangipani blossomBase: Warm vanilla bean, sun‑drenched sandalwood, soft clean musk ✨ What it smells likeLike a refreshing tropical cocktail served on a sunlit shore – bright, fruity and perfectly balanced, with a hint of creamy sweetness that feels warm and inviting. It captures that light, happy feeling of summer adventures, making every room feel bright, fresh and full of sunshine 🌞 📦 Product Details• Weight: 50g• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧• Long‑lasting scent to bring summer vibes all year round ✨
-  Updated: 2026-08-12T16:46:36Z
+  Updated: 2026-12-03T20:24:17Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1161,7 +1047,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_1b581ea6-cd11-4a1a-9e91-9c149dbf6c38.jpg?v=1785500922
   Price: £3.75 GBP
 - [Marshmallow & Sweet Strawberry wax melt pot](https://siaroma.co.uk/products/marshmallow-sweet-strawberry-wax-melt-pot): Hand‑poured with love right here in the UK, cruelty‑free and vegan friendly, for a long‑lasting, dreamy fragrance ✨ 🌸 Scent NotesTop: Juicy ripe strawberry, sun‑kissed red berry, bright sugary sparkleHeart: Fluffy vanilla marshmallow, sweet cream, soft strawberry jamBase: Warm vanilla bean, melted sugar, gentle white musk ✨ What it smells likeJust like a bowl of fresh strawberries topped with clouds of fluffy melted marshmallow – bursting with ripe, fruity sweetness, wrapped in creamy, sugary warmth. It’s soft, indulgent and utterly comforting, filling your home with the nostalgic joy of your favourite sweet treat ✨ 📦 Details• Weight: 50g• Cruelty‑free & vegan• Hand‑poured in the UK 🇬🇧• Long‑lasting scent throw
-  Updated: 2026-08-17T09:04:35Z
+  Updated: 2026-12-06T14:30:21Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1175,41 +1061,20 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_725116fa-9af5-479e-a6aa-66140a038b47.jpg?v=1785618802
   Price: £3.75 GBP
 - [Finest Cashmire wax melt pot](https://siaroma.co.uk/products/finest-cashmire-wax-melt-pot): Hand‑poured with love right here in the UK, cruelty‑free and vegan friendly, wrapping your home in soft, long‑lasting luxury ✨ 🌸 Scent NotesTop: Soft white bergamot, delicate violet leaf, hint of juicy pearHeart: Silky jasmine, creamy rose, velvety suede, warm amberBase: Rich cashmere wood, soft vanilla bean, gentle musk, smooth sandalwood ✨ What it smells likeLike wrapping yourself in the softest, most luxurious cashmere shawl – warm, gentle and deeply comforting. It opens with light, delicate florals, then settles into a smooth, rich base of fine woods and creamy warmth, creating an atmosphere of quiet elegance and cozy relaxation. Soft, sophisticated and utterly timeless ✨ 📦 Details• Weight: 50g• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧• Long‑lasting, gentle scent throw
-  Updated: 2026-08-12T16:46:35Z
+  Updated: 2026-12-04T21:52:02Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_ad682f61-ef14-4017-8c73-4e98dc932f3d.jpg?v=1785619021
   Price: £3.75 GBP
-- [See No Evil Elephant Candle](https://siaroma.co.uk/products/see-no-evil-elephant-candle): Approx weight: 125g Meet our sweet See No Evil Elephant Candle – a charming, hand‑poured piece full of gentle personality. This adorable design features the little elephant tucking one tiny paw over its eye, with beautifully detailed wrinkled skin, soft floppy ears, and a delicate trunk that captures every lovely detail. Hand‑crafted from premium cruelty‑free wax, it weighs approximately 125g – perfect for displaying as a whimsical decor piece or enjoying as a slow‑burning candle. Grey - Unscented Pink - Light Sweet Scented Details• Approx 125g premium wax• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧• Available in your choice of colours
-  Updated: 2026-08-04T19:15:42Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_b0793ff1-3f4f-4785-b23f-fbeda0cfc9c1.jpg?v=1785781156
-  - [Gray](https://siaroma.co.uk/products/see-no-evil-elephant-candle?variant=58286281589068)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_b0793ff1-3f4f-4785-b23f-fbeda0cfc9c1.jpg?v=1785781156
-    Price: £10.00 GBP
-  - [Pink](https://siaroma.co.uk/products/see-no-evil-elephant-candle?variant=58286281621836)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-2912.png?v=1785781691
-    Price: £10.00 GBP
-- [Hear No Evil Elephant Candle](https://siaroma.co.uk/products/hear-no-evil-elephant-candle): Approx weight: 125g Say hello to our lovable Hear No Evil Elephant Candle – a heartwarming design that brings gentle charm to any space. This sweet little elephant rests its large ears gently over its face, with fine detailing on its skin, ears, and curled trunk that makes it feel wonderfully lifelike. Hand‑poured with care right here in the UK, each piece weighs approximately 125g – substantial enough to hold all its intricate features, and perfect for both display and burning. ✨ Customise yoursSelect your preferred colour and choose any scent from our full range, so you can match it to your home or gift it as something truly special. Details• Approx 125g premium wax• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧
-  Updated: 2026-08-04T19:15:41Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_956bf2d6-b2f4-4097-9e53-6c5c0715011b.jpg?v=1785784765
-  Price: £10.00 GBP
 - [Koala Shape Wax Melts](https://siaroma.co.uk/products/koala-shape-wax-melts): Each adorable koala wax melt weighs approximately 30–35g, hand‑poured with premium cruelty‑free vegan wax for a beautiful, long‑lasting scent throw. ✨ How to use:Simply place your koala wax melt onto your burner for lovely, long‑lasting fragrance. Please make sure your burner is big enough – our advice is to break it gently in two if needed! Every piece is unique, handmade right here in the UK 🇬🇧. Choose your favourite scent from the available options to suit your space perfectly! 💚
-  Updated: 2026-11-25T10:57:10Z
+  Updated: 2026-12-01T16:04:27Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_094c681f-0469-4f1c-b17b-32fc6211e48b.jpg?v=1785953856
   - [Butt lift & Sea Salt](https://siaroma.co.uk/products/koala-shape-wax-melts?variant=58354023170380)
-    Availability: Available
+    Availability: Not Available
     Price: £3.00 GBP
   - [One World](https://siaroma.co.uk/products/koala-shape-wax-melts?variant=58912183157068)
     Availability: Available
@@ -1222,7 +1087,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_d2dcb7b6-cc06-4376-9b65-5e318faa09a8.jpg?v=1786179760
   Price: £3.75 GBP
 - [31st October Wax melt pot](https://siaroma.co.uk/products/31st-october-wax-melt-pot): 31st October Wax Melt Pot – 50g 🎃 What it smells likeWarm, spiced and wonderfully atmospheric — like walking through a crisp autumn evening, with hints of sweet treats and woody warmth. It feels just like the magic of Halloween night, cosy and full of charm ✨ Scent Notes• Top: Zesty orange peel, sweet berry, spiced apple• Heart: Warm cinnamon, nutmeg, clove, roasted chestnut• Base: Smouldering amber, soft vanilla, dark musk ✅ Cruelty‑free & vegan friendly✅ Hand‑poured in the UK 🇬🇧✅ Long‑lasting scent throw
-  Updated: 2026-11-07T14:48:45Z
+  Updated: 2026-12-03T20:24:21Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1270,15 +1135,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_851835b5-809d-4198-a104-2c0acf1f9975.jpg?v=1786367449
   Price: £3.75 GBP
-- [Marshmallow & Blueberry Frosting wax melt pot](https://siaroma.co.uk/products/marshmallow-blueberry-frosting-wax-melt-pot): 🫐 Marshmallow & Blueberry Frosting Wax Melt Pot – 50g What it smells likePure, dreamy indulgence! Sweet, plump blueberries swirled into fluffy, cloud-like marshmallow cream and topped with buttery vanilla frosting — warm, sugary and wonderfully comforting. It smells just like a fresh-baked blueberry treat with a soft, pillowy sweetness that wraps your home in cosy, delicious warmth ✨ Scent Notes• Top: Juicy blueberry, sweet raspberry, zesty citrus hint• Heart: Fluffy marshmallow cream, creamy vanilla, buttery frosting• Base: Whipped sugar, warm vanilla bean, soft musk
-  Updated: 2026-11-08T00:16:45Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_e46cfd3d-0bae-4fdd-949f-db9738eeeab6.jpg?v=1786387298
-  Price: £3.75 GBP
 - [Butt Lift & Sea Salt wax melt pot](https://siaroma.co.uk/products/butt-lift-sea-salt-wax-melt-pot): 🌊 Butt Lift & Sea Salt Wax Melt Pot – 50g What it smells likeA sun‑kissed escape by the sea! Fresh, breezy ocean air meets sweet tropical warmth — like walking along a sun‑drenched shoreline where crisp sea salt mingles with juicy fruits and soft, blooming florals. Bright, uplifting and beautifully serene — it wraps your home in carefree, summery freshness that feels like a permanent holiday ✨ 🌸 Scent Notes • Top: Fresh sea breeze, crisp apple, zesty lemon, creamy coconut, ripe peach • Heart: Jasmine, freesia, heliotrope, rose, lily, orchid • Base: Sweet vanilla, sugar, soft musk, tonka bean, cedarwood, sandalwood 📦 Product Details • Weight: 50g • Cruelty‑free & vegan friendly • Hand‑poured in the UK 🇬🇧 • Long‑lasting scent performance
-  Updated: 2026-08-15T08:24:12Z
+  Updated: 2026-12-01T16:04:33Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1320,7 +1178,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_c0a420c4-78ca-4556-b13e-8043f662f067.jpg?v=1786480640
   Price: £3.75 GBP
 - [Toffee Nut Roulade Wax Melt Pot](https://siaroma.co.uk/products/toffee-nut-roulade-wax-melt-pot): ✨ What it smells like Warm, buttery and utterly indulgent — just like a freshly baked treat straight from the oven! Rich golden toffee melts into creamy caramel, swirled with toasted hazelnuts and sweet roasted almonds. A soft, fluffy vanilla sponge sweetness wraps around everything, finishing with a hint of warm brown sugar and smooth cream. It feels cosy, comforting and wonderfully nostalgic — like a perfect dessert in fragrance form, filling your home with the warmth of home baking ✨ 🌸 Scent Notes • Top: Golden toffee, buttery caramel, sweet brown sugar • Heart: Toasted hazelnut, roasted almond, creamy vanilla sponge • Base: Sweet cream, warm vanilla bean, soft caramel undertones 📦 Product Details • Weight: 50g • Cruelty‑free & vegan friendly • Hand‑poured in the UK 🇬🇧 • Long‑lasting warm & sweet fragrance
-  Updated: 2026-11-25T10:57:01Z
+  Updated: 2026-12-01T16:04:30Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1355,7 +1213,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_2cf8f648-0579-4b22-8623-919d798fa96f.jpg?v=1786482209
   Price: £3.75 GBP
 - [Manhattan Wax Melt Pot](https://siaroma.co.uk/products/manhattan-wax-melt-pot): ✨ What it smells like Rich, indulgent and perfectly balanced — just like a luxurious fruit cake or the classic cocktail it’s named after! Juicy red berries and sweet dark cherries burst open, layered with velvety vanilla sponge, warm caramel and a hint of spiced richness. It feels decadent, warm and deeply comforting — like a slice of homemade celebration cake, with just the right touch of fruity sweetness to keep it bright and inviting ✨ 🌸 Scent Notes • Top: Ripe cherry, wild blackberry, sweet redcurrant • Heart: Vanilla sponge, buttery caramel, soft almond • Base: Warm brown sugar, subtle spice, creamy musk 📦 Product Details • Weight: 50g • Cruelty‑free & vegan friendly • Hand‑poured in the UK 🇬🇧 • Long‑lasting warm & fruity fragrance
-  Updated: 2026-11-30T22:33:01Z
+  Updated: 2026-12-06T14:30:16Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1412,13 +1270,13 @@
     Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_eb281423-656a-4ed3-b6a7-fddc6ff212a4.jpg?v=1787252603
     Price: £6.00 GBP
 - [Smart Suit Teddy Wax Melts](https://siaroma.co.uk/products/smart-suit-teddy-wax-melts): Meet our charming, smartly dressed teddies! Each one is beautifully hand‑poured with incredible detail — complete with a dapper little hat, neat bow tie and textured fur, full of warmth and personality. Perfect for gifting or adding a sweet touch to your home 🤍 📦 Product Details • Each melt weighs approx 20g • Colours are picked at random for a lovely surprise ✨ • Cruelty‑free & vegan friendly wax • Hand‑poured in the UK 🇬🇧 • Choose your favourite fragrance from the available options
-  Updated: 2026-11-16T18:43:41Z
+  Updated: 2026-12-01T16:04:26Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_a7f26472-7f0d-4bc8-935e-ab5f58bdb3a5.jpg?v=1786563269
   - [Baby Powder](https://siaroma.co.uk/products/smart-suit-teddy-wax-melts?variant=58382911865164)
-    Availability: Available
+    Availability: Not Available
     Price: £2.00 GBP
   - [Candy Cane](https://siaroma.co.uk/products/smart-suit-teddy-wax-melts?variant=58382911897932)
     Availability: Available
@@ -1594,13 +1452,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_d932ee94-3213-4b6b-af66-d1e12fab0c0f.jpg?v=1787498039
   Price: £3.75 GBP
-- [Very Cherry wax melt pot](https://siaroma.co.uk/products/very-cherry-wax-melt-pot): What it smells like Deep, rich and intensely fruity — this is bold, sun‑ripened black cherry at its absolute best. Plump, juicy and bursting with sweet, syrupy richness, with that signature dark, velvety depth that makes it so satisfying. It’s strong, long‑lasting and wonderfully indulgent, filling every corner of your room with pure cherry goodness ✨ Scent Notes • Top: Juicy black cherry, wild cherry, bright berry zest • Heart: Sweet cherry liqueur, ripe damson plum, soft almond • Base: Creamy vanilla, caramelised sugar, gentle musk 📦 Product Details• Weight: 50g• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧• Long‑lasting scent throw
-  Updated: 2026-11-26T13:33:43Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_8117f0c4-0823-491b-80ec-c50f686b0fbb.jpg?v=1787499748
-  Price: £3.75 GBP
 - [Diamonds (perfume inspired) wax melt pot](https://siaroma.co.uk/products/diamonds-perfume-inspired-wax-melt-pot): What it smells like A luxurious, sparkling and beautifully elegant perfume‑inspired blend, crafted to feel like pure radiance. Bright, airy top notes open with delicate freshness, wrapping around soft, creamy florals and warm, smooth base tones. It is sophisticated, timeless, and wonderfully refined — with a gentler, milder scent throw that fills your space with subtle, lasting luxury without being overpowering ✨ Scent Notes • Top: Sparkling bergamot, crisp pear, white peach, zesty orange blossom • Heart: Delicate jasmine, soft freesia, rose petal, creamy peony • Base: Smooth amber, white musk, soft sandalwood, subtle vanilla 📦 Product Details• Weight: 50g• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧• Gentle, milder scent throw — perfect for quieter spaces or those who prefer softer fragrance
   Updated: 2026-08-24T13:10:36Z
   Vendor: Si Aroma
@@ -1623,7 +1474,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_7fc38986-f3d2-4562-811f-a350d80fa4a9.jpg?v=1787510654
   Price: £3.75 GBP
 - [Raspberry & Sandalwood wax melt pot](https://siaroma.co.uk/products/raspberry-sandalwood-wax-melt-pot): 🍓 Raspberry & Sandalwood wax melt pot 50g What it smells likeA beautiful balance of bright fruity sweetness and warm, earthy comfort. Juicy, sun‑ripened raspberries burst with fresh, tangy sweetness at first, then settle into the soft, creamy richness of smooth sandalwood. It feels vibrant yet grounding — lively and inviting, with a gentle, lasting warmth that makes it perfect for any time of year ✨ Scent Notes • Top: Juicy wild raspberry, red currant, crisp pear • Heart: Rose petal, violet leaf, soft vanilla • Base: Creamy sandalwood, amber, gentle musk
-  Updated: 2026-11-26T13:33:46Z
+  Updated: 2026-12-06T14:30:21Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1702,7 +1553,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-5107.png?v=1788280004
   Price: £22.00 GBP
 - [Pixie Dust wax melt pot](https://siaroma.co.uk/products/pixie-dust-wax-melt-pot): What it smells like A sweet, playful fragrance that feels like stepping into a magical world sprinkled with fairy dust! Juicy fruity notes mingle with delicious candy-like sweetness, creating a bright and uplifting scent. Soft vanilla adds a creamy warmth, while sparkling citrus brings a fresh finishing touch. It’s fun, feminine, sweet and wonderfully indulgent — a little burst of magic for your home ✨ Scent Notes • Top: Sugared citrus, juicy pear, sweet fruity notes • Heart: Ripe plum, luscious cherry, playful candy accords • Base: Creamy vanilla, soft musk, sugary sweetness 📦 Product Details • Weight: 50g • Natural soy wax 🌱 • Cruelty-free & vegan 🐰🌿 • Hand-poured in the UK 🇬🇧 • Long-lasting scent throw ✨
-  Updated: 2026-11-26T13:33:45Z
+  Updated: 2026-12-06T14:30:16Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1723,19 +1574,12 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-5124.png?v=1788294285
   Price: £3.75 GBP
 - [Autumn Woods wax melt pot](https://siaroma.co.uk/products/autumn-woods-wax-melt-pot): What it smells like A beautifully warm and inviting autumn fragrance that captures the feeling of wandering through a crisp orchard on a golden fall afternoon. It opens with sweet, juicy orchard fruits and a bright sparkle of citrus, creating a fresh and uplifting beginning. As it develops, rich pumpkin brings a warm, burnished sweetness reminiscent of cosy afternoons and pumpkin-patch adventures. Soft white florals add a delicate elegance, while a whisper of smoky black tea gives the fragrance a deeper, slightly mysterious character. The result is a wonderfully cosy, fruity and sophisticated autumn scent with a beautiful balance of freshness, warmth and depth. Scent Notes Top: Sweet Orchard Fruits, Sparkling Citrus Heart: Rich Pumpkin, White Flowers Base: Smoky Black Tea 📦 Product Details• Weight: 50g• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧• Long‑lasting scent throw
-  Updated: 2026-11-26T13:33:42Z
+  Updated: 2026-12-06T14:30:26Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-5125.png?v=1788294861
   Price: £3.75 GBP
-- [Wax Melt Advent Calendar 25 days till Christmas](https://siaroma.co.uk/products/si-aroma-advent-calendar): 25 Days · 25 Different Scents · A Little Christmas Surprise Every Day Make the countdown to Christmas even more special with the Si Aroma Advent Calendar — a beautifully presented collection of 25 individually scented wax melts, with a different fragrance waiting behind every door. From sweet and creamy treats to fruity favourites, refreshing citrus, warm and comforting blends, beautiful florals and festive Christmas fragrances, there’s a wonderful variety to discover throughout December. But there’s a little secret… We’ve kept the exact fragrances hidden so that every day brings a new surprise. Open a door, discover your melt and let the fragrance fill your home while you count down to Christmas. ✨ Each melt has been made to make your December feel a little more special — whether you’re enjoying a quiet evening at home, getting cosy by the Christmas tree or simply treating yourself to a beautiful fragrance. 🎁 What’s Inside? 25 different wax melts 330 g total wax melt weight A carefully chosen variety of fragrances Festive, fruity, sweet, fresh and comforting scents A new fragrance surprise behind every door Perfect for enjoying throughout December or gifting to someone special ✨ A Little More Than an Advent Calendar… It’s 25 little moments of fragrance, relaxation and Christmas joy, leading all the way to Christmas Day. Will you be able to resist opening tomorrow’s door? 🎄 ❤️ From Si Aroma 25 days. 25 scents. 25 little moments of Christmas magic. Wishing you a wonderfully scented Christmas from Si Aroma. ❤️
-  Updated: 2026-11-23T15:05:26Z
-  Vendor: Si Aroma
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-8158.png?v=1792445172
-  Price: £25.00 GBP
 - [🐿️ Squirrel Stack Wax Melts – Approx 80g | Refresh Watermelon Bliss](https://siaroma.co.uk/products/🐿️-squirrel-stack-wax-melts-approx-80g-refresh-watermelon-bliss): Top Notes: Fresh Watermelon, Cucumber Middle Notes: Juicy Melon, Fresh Green Notes Base Notes: Soft Musk, Sweetness Scent Description: A refreshing and juicy fragrance combining ripe watermelon with crisp cucumber and fresh green notes. A light, clean and subtly sweet scent that creates a refreshing summer atmosphere. 📦 Product Details• Weight: Approx 80g — generously sized for long‑lasting enjoyment• Charming detailed squirrel design, holding an acorn• Break into smaller pieces to use exactly how much you need• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧
   Updated: 2026-11-10T15:44:57Z
   Vendor: Si Aroma
@@ -1744,7 +1588,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-5221.png?v=1788436848
   Price: £6.99 GBP
 - [Aromatic Freesia wax melt pot](https://siaroma.co.uk/products/aromatic-freesia-wax-melt-pot): Scent Notes: Top Notes: Fresh citrus, green notes, and a subtle fruity accord. Middle Notes: Freesia, jasmine, lily, and delicate floral notes. Base Notes: Soft musk, light woods, and a gentle powdery finish. What It Smells Like: A fresh, airy floral fragrance centred around delicate freesia. It combines crisp green and lightly fruity notes with a soft bouquet of white florals, settling into a clean, subtle musky base. The overall fragrance is fresh, elegant, light, and distinctly floral without being overly sweet or heavy. 📦 Product Details• Weight: 50g• Cruelty‑free & vegan friendly• Hand‑poured in the UK 🇬🇧• Long‑lasting scent throw
-  Updated: 2026-11-26T13:33:41Z
+  Updated: 2026-12-06T14:30:16Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1765,7 +1609,7 @@
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/FullSizeRender_163d1788-b916-4363-979f-e368b8fe1960.jpg?v=1788466207
   Price: £6.99 GBP
 - [Euphoria Woman (Perfume inspired) wax melt pot](https://siaroma.co.uk/products/euphoria-woman-perfume-inspired-wax-melt-pot): Contains 50g of a captivating, sensual fragrance that fills your home with an air of feminine elegance and irresistible allure. It opens with bright bergamot, zesty lemon, juicy water fruits and sparkling grapefruit, before blooming into a delicate floral heart of lotus blossom, white jasmine, dewy rose and fresh muguet. As the fragrance settles, rich patchouli, warm amber, soft musk and creamy vanilla create a beautifully sensual finish, wrapping your home in a warm, luxurious embrace ✨ 🌸 Scent Notes Top: Bright bergamot, zesty lemon, juicy water fruits, sparkling grapefruit Heart: Delicate lotus blossom, white jasmine, dewy rose, fresh muguet Base: Rich patchouli, warm amber, soft musk, creamy vanilla ✨ What it smells like Like stepping into a world of mystery, elegance and feminine confidence – juicy fruits sparkle through soft exotic florals, while warm amber, creamy vanilla and gentle musk create a rich, seductive finish. It’s fruity, floral, warm and beautifully sensual, making every room feel effortlessly luxurious and inviting ✨ 📦 Product Details • Weight: 50g • Cruelty-free & vegan friendly • Hand-poured in the UK 🇬🇧 • Long-lasting fragrance to fill your space with a sensual, luxurious aroma ✨
-  Updated: 2026-11-26T13:33:48Z
+  Updated: 2026-12-06T14:30:16Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1870,7 +1714,7 @@
     Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/F824BBAE-D31A-4138-9B99-6C00A240BE02.png?v=1793394580
     Price: £2.00 GBP
 - [Tangerine & Lychee wax melt pot](https://siaroma.co.uk/products/tangerine-lychee-wax-melt-pot): What it smells like A luscious burst of sun-ripened fruits, bursting with juicy, vibrant sweetness. The fragrance opens with sparkling mandarin, mango and nectarine, creating a bright and irresistible fruity aroma. As it melts, a delicious heart of lychee, peach and jasmine unfolds, bringing a soft floral sweetness to the blend. The fragrance settles into a vibrant trail of raspberry and goji berry, leaving your home smelling beautifully fruity, fresh and uplifting. ✨ Scent Notes • Top: Mandarin • Mango • Nectarine • Heart: Lychee • Peach • Jasmine • Base: Raspberry • Goji Berry 📦 Product Details • Weight: 50g • Cruelty-free & vegan friendly • Hand-poured in the UK 🇬🇧 • Long-lasting scent throw
-  Updated: 2026-11-26T13:33:47Z
+  Updated: 2026-12-06T14:30:16Z
   Vendor: Si Aroma
   Product Type: 
   Availability: Available
@@ -1904,7 +1748,203 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6584.png?v=1790022866
   Price: £3.75 GBP
-[List Continued](https://siaroma.co.uk/a/llms-agent/llms.txt?shop=qpbn1v-1h.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjEyOTYzNDI3MTU2NCwibGFzdF92YWx1ZSI6IjE2MTI5NjM0MjcxNTY0In0%3D)
+- [Victory wax melt pot](https://siaroma.co.uk/products/victory-wax-melt-pot): Bold • Masculine • Fresh • Powerful Step into Victory, a bold and sophisticated fragrance inspired by the iconic Paco Rabanne Invictus fragrance. Fresh, energetic and unmistakably masculine, this scent is perfect for creating a powerful and luxurious atmosphere throughout your home. It opens with fresh aromatic notes and a touch of spice, developing into a rich heart of smooth woods and warm amber. A soft base of vanilla and musk adds warmth and depth, leaving a clean, sensual and long-lasting fragrance. A confident scent with a fresh, sporty edge and a warm, masculine finish — Victory is made for those who love a fragrance with presence. Fragrance Notes: 🌿 Top: Fresh Aromatic Spice 🪵 Heart: Smooth Woods & Warm Amber 🤍 Base: Soft Vanilla & Gentle Musk 50g Wax Melt Pot Inspired by Paco Rabanne Invictus. Not affiliated with or  by the brand.
+  Updated: 2026-11-07T14:48:41Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6585.png?v=1790023154
+  Price: £3.75 GBP
+- [Lunar Embrace – Celestial Face Wax Melt](https://siaroma.co.uk/products/lunar-embrace-celestial-face-wax-melt): A beautiful celestial-inspired wax melt featuring an enchanting moon-face design, finished in a rich burgundy tone with shimmering metallic gold detailing. Each piece has a beautifully sculpted face with closed eyes and a peaceful expression, creating an elegant decorative look even before it melts. Once warmed, it releases a gorgeous fragrance throughout your home, while the intricate moon design slowly transforms into melted scented wax. ✨🌙 Perfect for adding a touch of mystery, elegance and celestial charm to your home, and a lovely little treat for yourself or a unique gift for someone special. Product Details: 🌿 Natural soy wax ✨ Highly scented 🐰 Cruelty-free 🌱 Vegan-friendly ⚖️ Approx. 32–35g each 🌙 Celestial moon-face design Please note: Each wax melt is handmade, so the colour, gold detailing and finish may vary slightly from the photographs, making every piece beautifully unique. Wax Melt Safety: Always use with a suitable wax melt burner and an unscented tealight or compatible electric burner. Never leave a burning candle or wax warmer unattended.
+  Updated: 2026-09-29T13:26:10Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6598.png?v=1790071168
+  - [One World/1](https://siaroma.co.uk/products/lunar-embrace-celestial-face-wax-melt?variant=58912162349388)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6598.png?v=1790071168
+    Price: £3.00 GBP
+  - [Just here for the boos/1](https://siaroma.co.uk/products/lunar-embrace-celestial-face-wax-melt?variant=58980806918476)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6942.png?v=1790687302
+    Price: £3.00 GBP
+  - [Don’t Worry Be Happy/1](https://siaroma.co.uk/products/lunar-embrace-celestial-face-wax-melt?variant=58980963221836)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6943.png?v=1790688346
+    Price: £3.00 GBP
+- [Aussie Glow wax melt pot](https://siaroma.co.uk/products/aussie-wax-melt-pot): Aussie Glow – Wax Melt Pot | 50g What it smells like: Aussie Glow is a fresh, juicy fruity fragrance with a vibrant tropical character. It opens with crisp melon, pear and apple, followed by a juicy pineapple heart. As it settles, raspberry, creamy peach and soft musk create a smooth, fruity finish. Fragrance Notes: Top Notes: Green accords, Pear, Melon Heart Notes: Apple, Pineapple Base Notes: Strawberry, Raspberry, Musk, Creamy Peach Scent Profile: Fruity · Fresh · Juicy · Tropical · Creamy 50g Wax Melt Pot
+  Updated: 2026-09-23T03:29:50Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6612.png?v=1790074259
+  Price: £3.75 GBP
+- [Secret Charm wax melt pot](https://siaroma.co.uk/products/secret-charm-wax-melt-pot): Secret Charm – Wax Melt Pot | 50g What it smells like: Secret Charm is a fresh, delicate and feminine fragrance with the soft scent of pink petals blended with warm, radiant solar musk. It has a clean, floral character with a smooth, softly musky finish — elegant without being overly sweet. Fragrance Notes: Heart Notes: Pink Petals Base Notes: Solar Musk Scent Profile: Fresh · Floral · Soft · Feminine · Musky 50g Wax Melt Pot
+  Updated: 2026-09-22T22:55:46Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6613.png?v=1790074674
+  Price: £3.75 GBP
+- [Christmas Wax Melt shape Twin Packs](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs): Bring more joy to your home this Christmas with our Christmas Wax Melt Twin Packs, featuring fun and festive shapes designed to add a little extra magic to the season. Choose your preferred scent and design from the options available and create your own festive combination. With a variety of seasonal designs to choose from, these twin packs make a lovely addition to your home or a thoughtful little Christmas gift. Product Details Each twin pack contains approximately 50–60g of scented wax Choose your preferred scent and design from the available options Perfect for adding a festive fragrance to your home Ideal as a Christmas treat or gift Please Note As each wax melt is handmade, every piece is unique. Due to the handmade nature of the product, the color, finish and small details may vary slightly from the photographs.
+  Updated: 2026-12-02T21:52:35Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6866.png?v=1790591945
+  - [Winter Wonderland 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58969336840524)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6866.png?v=1790591945
+    Price: £4.00 GBP
+  - [Winter Wonderland 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58969336873292)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6865.png?v=1790591961
+    Price: £4.00 GBP
+  - [Winter Wonderland 3](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58969336906060)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6867.png?v=1790591980
+    Price: £4.00 GBP
+  - [Holy Jolly Christmas 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58969566609740)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6871.png?v=1790593760
+    Price: £4.00 GBP
+  - [Holy Jolly Christmas 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58969566642508)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6873.png?v=1790593777
+    Price: £4.00 GBP
+  - [Sticky Toffee 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58970475856204)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6880.png?v=1790603818
+    Price: £4.00 GBP
+  - [Sticky Toffee 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58970475888972)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6881.png?v=1790603837
+    Price: £4.00 GBP
+  - [Don’t Worry Be Happy 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58981172576588)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6945.png?v=1790689827
+    Price: £4.00 GBP
+  - [Don’t Worry Be Happy 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58981172609356)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6944.png?v=1790689846
+    Price: £4.00 GBP
+  - [Don’t Worry Be Happy 3](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=58981172642124)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6944_a587382c-d70e-4d79-b598-35af9b2fdb26.png?v=1790689863
+    Price: £4.00 GBP
+  - [Caramel Milkshake 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59004628468044)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6975_99e070cc-d348-4172-bc0d-175d96e5327b.png?v=1790770052
+    Price: £4.00 GBP
+  - [Caramel Milkshake 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59004628500812)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-6974.png?v=1790770069
+    Price: £4.00 GBP
+  - [Skittle type 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59127010328908)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7579.png?v=1791539283
+    Price: £4.00 GBP
+  - [Skittle Type 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59127010361676)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7580.png?v=1791539301
+    Price: £4.00 GBP
+  - [Victory 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59129628492108)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7615.png?v=1791551645
+    Price: £4.00 GBP
+  - [Victory 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59129628524876)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7614.png?v=1791551662
+    Price: £4.00 GBP
+  - [Cherry Milkshake 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59129687408972)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7621.png?v=1791552374
+    Price: £4.00 GBP
+  - [Recharging Caffeine & Cedar 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59870279795020)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/8675BF9B-0EE0-4FE8-B143-F32D9435D482.png?v=1794313725
+    Price: £4.00 GBP
+  - [Refresh Watermelon Bliss 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59870346805580)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/EA189F01-B48C-4257-B607-3714EA142490.png?v=1794314112
+    Price: £4.00 GBP
+  - [Lady Like 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59870693654860)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/A4764955-2358-498F-9D4A-6BD6E52CC9D7.png?v=1794317022
+    Price: £4.00 GBP
+  - [Jingle Bells 1](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59871673123148)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/7C159508-A15C-471B-A291-EE68926C76D9.png?v=1794319317
+    Price: £4.00 GBP
+  - [Jingle Bells 2](https://siaroma.co.uk/products/christmas-wax-melt-shape-twin-packs?variant=59871673155916)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/A28EA33F-98E8-407E-A1B8-D92D35E292F8.png?v=1794319334
+    Price: £4.00 GBP
+- [Fresh & Clean wax melt Collection](https://siaroma.co.uk/products/mini-fresh-clean-collection): A gorgeous selection of 8 mini wax melt bars, each weighing approximately 20g, bringing together fresh, clean, floral, fruity and comforting fragrances. Perfect for discovering new favourites or creating your own little scent collection. 🤍 ✨ Crystal Clean — Fresh citrus, cool marine and green notes, with delicate freesia, water lily, jasmine and rose, resting on soft musk and precious woods. 🍑 Lavish Stoppables — Juicy apple and peach meet sweet florals such as jasmine and rose, finished with creamy vanilla, white musk and soft woods. 💜 Floral Lavender — A soft, fresh lavender fragrance with delicate floral and herbal nuances, creating a beautifully clean and soothing aroma. 🧼 Daily Refresh & Detox — A crisp, refreshing and wonderfully clean fragrance designed to give your space that fresh, just-cleaned feeling. 🌿 The New Age Ritual — A fresh, aromatic and calming fragrance with a clean, uplifting character, perfect for creating a peaceful atmosphere. 🍋 Citrus Bliss & Frankincense — Bright lemon and lemongrass open the fragrance, followed by warm frankincense, with amber, vanilla and cedarwood creating a soft, comforting base. 🌊 Aromatic Cool Water — A fresh aquatic-aromatic blend of sea water, lavender, mint and green notes, with jasmine, neroli and sandalwood leading into cedar, musk and amber. 🤍 Caring Freshness — A beautifully fresh laundry aroma with creamy almond milk and golden Manuka honey for a soft, comforting finish. 8 mini bars • Approx. 20g each • Approx. 160g total
+  Updated: 2026-10-28T21:04:26Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7144.png?v=1790855774
+  Price: £5.99 GBP
+- [Crystal Clean Luxury Candle & Reed Diffuser Gift Set](https://siaroma.co.uk/products/crystal-clean-luxury-candle-reed-diffuser-gift-set): Treat someone special — or yourself — to the luxurious Crystal Clean Gift Set, beautifully presented in an elegant black gift box. This sophisticated set combines a 30cl natural soy wax candle with a 100ml reed diffuser, both featuring our fresh and beautifully clean Crystal Clean fragrance. The hand-poured natural soy wax candle creates a warm and inviting atmosphere while filling your home with the same beautifully fresh fragrance. The matching 100ml reed diffuser provides continuous fragrance throughout your space without the need for a flame. The set also includes 8 reed sticks, allowing you to enjoy and adjust the fragrance intensity to suit your space. Beautifully arranged in a premium presentation box, this makes a stunning gift for birthdays, Christmas, anniversaries, housewarmings or simply as a luxurious treat for yourself. What’s Included: 1 × 30cl Natural Soy Wax Candle 1 × 100ml Reed Diffuser 8 × Reed Sticks Luxury Presentation Gift Box Crystal Clean fragrance throughout the set
+  Updated: 2026-11-29T22:29:40Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7239.png?v=1790965789
+  Price: £49.99 GBP
+- [Holly Jolly Christmas Wax Melt Shape Tub 100g](https://siaroma.co.uk/products/holly-jolly-christmas-wax-melt-shape-tub-100g): Bring a little extra Christmas cheer into your home with our Holly Jolly Christmas Wax Melt Shape Tub. Each tub is filled with a fun mix of festive wax melt shapes, colours and designs, making every pot a little different. Holly Jolly is a joyful, festive fragrance with a sweet and uplifting Christmas character, creating a warm and cheerful atmosphere throughout your home. Scent Notes: Top: Fresh, fruity and uplifting notes Heart: Sweet festive florals and warming Christmas accords Base: Soft, comforting and slightly sweet notes Each tub contains approximately 100g of wax melts. Simply snap off your favourite shapes, pop them into your wax melt burner and let the gorgeous festive fragrance fill your home. Handmade with natural soy wax | Vegan friendly | Cruelty-free
+  Updated: 2026-10-10T00:00:11Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7365.png?v=1791216890
+  Price: £6.99 GBP
+- [Aromatic Honeysuckle Mixed Shape Wax Melt Tub 100g](https://siaroma.co.uk/products/aromatic-honeysuckle-mixed-shape-wax-melt-tub-100g): Enjoy a beautifully scented tub filled with a delightful mix of decorative wax melt shapes, all fragranced with our Aromatic Honeysuckle scent. Each tub contains an assortment of mixed shapes, making every pot a little different and perfect for filling your home with a fresh, elegant floral fragrance. What Does It Smell Like? Aromatic Honeysuckle is a soft, uplifting floral fragrance with a refreshing citrus opening and delicate tea leaf notes. Sweet honeysuckle and rich jasmine bloom beautifully through the heart, followed by a gentle touch of honey. Smooth woods and soft musk create a warm, comforting finish. Scent Notes Top Notes: Juicy Citrus, Tea Leaves, Honeysuckle Heart Notes: Jasmine, Sweet Honey Base Notes: Smooth Woods, Soft Musk Product Details • Mixed decorative wax melt shapes • Approximately 100g of wax per tub • Hand-poured in the UK • Vegan friendly & cruelty-free • Long-lasting fragrance Simply pop your favourite shapes into your wax warmer and enjoy the beautiful aroma of blooming honeysuckle throughout your home.
+  Updated: 2026-11-25T10:57:01Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7367.png?v=1791217683
+  Price: £6.99 GBP
+- [Cherry Milkshake Mixed Shape Wax Melt Tub 100g](https://siaroma.co.uk/products/cherry-milkshake-mixed-wax-melt-shape-tub-100g): What It Smells Like A deliciously sweet and creamy cherry fragrance, reminiscent of a classic cherry milkshake. Juicy cherry notes blend beautifully with a smooth, creamy sweetness, creating a fun, indulgent scent that fills your home with a mouth-watering fruity aroma. Scent Notes Top Notes: Juicy Cherry Heart Notes: Sweet Cream, Cherry Base Notes: Vanilla, Soft Sugar Description Treat yourself to a tub full of beautifully mixed wax melt shapes, all scented in our irresistible Cherry Milkshake fragrance. Each shape is designed to add a touch of fun to your wax melt collection while filling your home with a deliciously sweet cherry aroma. Each tub contains approximately 100g of wax and includes a selection of mixed shapes. Simply choose your favourite shapes, pop them into your wax melt burner and enjoy the gorgeous fragrance as it fills your home. Perfect for anyone who loves sweet, fruity and creamy fragrances.
+  Updated: 2026-11-18T06:01:46Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7369.png?v=1791225761
+  Price: £6.99 GBP
+- [20cl Rhubarb & Custard Soy Wax Candle](https://siaroma.co.uk/products/20cl-rhubarb-custard-soy-wax-candle): What It Smells Like A nostalgic, sweet and creamy fragrance inspired by the classic British dessert. Tart, juicy rhubarb blends beautifully with smooth, rich custard, creating a delicious balance between fruity freshness and comforting sweetness. Scent Notes Top Notes: Fresh, tangy rhubarb Heart Notes: Sweet, creamy custard Base Notes: Soft vanilla and warm gourmand sweetness Product Details Size: 20cl Wax: Natural soy wax Vegan-friendly Cruelty-free Hand-poured with care Long-lasting fragrance A beautifully comforting scent for creating a warm, cosy atmosphere in your home — perfect for anyone who loves the timeless combination of rhubarb and creamy custard.
+  Updated: 2026-11-25T09:36:20Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7370.png?v=1791227201
+  Price: £12.00 GBP
+- [Skittle Type Star Wax Melts – 80g](https://siaroma.co.uk/products/skittle-type-star-wax-melts-80g): What It Smells Like A vibrant burst of sweet, fruity goodness with a deliciously sugary twist. Juicy berries and ripe fruits blend beautifully with zesty citrus notes, creating a bright, playful fragrance reminiscent of colourful fruity sweets. Finished with a smooth, sugary sweetness and a hint of creamy vanilla, this mouth-watering scent is perfect for filling your home with a fun and uplifting aroma. Scent Notes Top Notes: Zesty Lime, Orange, Tangerine Heart Notes: Juicy Strawberry, Cherry, Grape, Peach Base Notes: Sweet Raspberry, Sugary Candy, Vanilla Description Treat yourself to our vibrant Skittle Type Wax Melts, featuring six beautifully shaped star melts in a delightful selection of soft pastel shades. Bursting with a deliciously sweet and fruity fragrance, these wax melts are perfect for adding a playful touch to your home fragrance collection. Each clear clamshell contains approximately 80g of wax, with six star-shaped melts ready to use. Simply remove a star, place it into your wax melt burner and enjoy the gorgeous fragrance as it fills your home with a mouth-watering blend of fruity sweetness and sugary notes. Perfect for anyone who loves fun, fruity and sweet-shop-inspired fragrances.
+  Updated: 2026-10-09T23:20:11Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7581.png?v=1791539858
+  Price: £5.99 GBP
+- [Vanilla & Tobacco Star Wax Melts – 80g](https://siaroma.co.uk/products/vanilla-tobacco-star-wax-melts-80g): Bring warmth and sophistication into your home with our Vanilla & Tobacco Star Wax Melts from Si Aroma. Beautifully shaped into stars, these wax melts combine an elegant appearance with a rich, comforting fragrance, perfect for creating a cosy and inviting atmosphere. What Does It Smell Like? Vanilla & Tobacco is a warm, indulgent fragrance that blends creamy sweetness with rich, smoky sophistication. Smooth vanilla brings a soft, comforting sweetness, while tobacco adds depth with its warm, slightly earthy and woody character. Together, they create a beautifully balanced scent that feels luxurious, cosy and effortlessly elegant. Fragrance Notes Vanilla: Creamy, sweet and comforting. Tobacco: Warm, rich and subtly smoky. Woody notes: Deep, earthy and sophisticated. Product Details Approx. 80g of scented wax melts. Decorative star-shaped design. Rich, warm and comforting fragrance. Handmade with care by Si Aroma. Suitable for use with a compatible wax melt burner. Simply break off a suitable amount and place it in your wax melt burner to enjoy the fragrance throughout your home. Always follow your burner’s instructions. A wonderful choice for cosy evenings, relaxing moments or anyone who loves warm, sweet and sophisticated home fragrances.
+  Updated: 2026-12-01T16:04:32Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7611.png?v=1791549355
+  Price: £5.99 GBP
+- [Marshmallow & Californian Cherry Star Wax Melts – 80g](https://siaroma.co.uk/products/marshmallow-californian-cherry-star-wax-melts-80g): Add a touch of sweetness to your home with our Marshmallow & Californian Cherry Star Wax Melts from Si Aroma. Featuring a beautiful star-shaped design, these wax melts combine a deliciously fruity fragrance with soft, creamy sweetness, creating a warm and inviting atmosphere. What Does It Smell Like? Imagine juicy, ripe cherries blended with fluffy, sweet marshmallows. The fragrance opens with a delicious burst of fruity cherry, followed by a soft, creamy sweetness that adds a comforting, almost dessert-like touch. The result is a playful yet indulgent scent that is perfect for anyone who loves sweet, fruity fragrances. Fragrance Notes Top Notes: Juicy Californian cherry and sweet fruity accords. Heart Notes: Ripe cherry, soft fruitiness and sugary sweetness. Base Notes: Creamy marshmallow and smooth, comforting sweetness. Product Details Approx. 80g of scented wax. Beautiful star-shaped wax melts. Sweet, fruity and creamy fragrance. Handmade with care by Si Aroma. Ideal for everyday fragrance or a thoughtful gift.
+  Updated: 2026-10-12T19:15:19Z
+  Vendor: Si Aroma
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0989/5726/3180/files/IMG-7612.png?v=1791550452
+  Price: £5.99 GBP
+[List Continued](https://siaroma.co.uk/a/llms-agent/llms.txt?shop=qpbn1v-1h.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjE3NzQ5MjA2NjYzNiwibGFzdF92YWx1ZSI6IjE2MTc3NDkyMDY2NjM2In0%3D)
 
 ## Collections
 
@@ -1912,38 +1952,38 @@
   Updated: 2026-06-18T19:23:07Z
   Total Products: 0
 - [Candles](https://siaroma.co.uk/collections/candles): Shop premium scented candles handcrafted for a clean, luxurious burn. Perfect for gifting or treating yourself. Free UK delivery available.
-  Updated: 2026-11-29T17:12:47Z
-  Total Products: 58
+  Updated: 2026-12-02T15:03:50Z
+  Total Products: 57
 - [Wax Melts](https://siaroma.co.uk/collections/wax-melts): Discover our premium wax melts in rich, spa-inspired fragrances. Long-lasting scent throw for your home. Shop the full range at Si Aroma.
-  Updated: 2026-11-30T00:32:14Z
-  Total Products: 163
+  Updated: 2026-12-07T12:31:55Z
+  Total Products: 142
 - [Car Fresheners](https://siaroma.co.uk/collections/reed-diffusers): Elevate your drive with our luxury car fresheners. Long-lasting, spa-quality fragrances for your vehicle. Shop the collection at Si Aroma.
-  Updated: 2026-11-17T12:26:57Z
-  Total Products: 5
+  Updated: 2026-12-07T10:43:29Z
+  Total Products: 12
 - [Gifts & Bundles](https://siaroma.co.uk/collections/gift-sets): Beautifully curated home fragrance gift sets — candles, wax melts & diffusers. Perfect for birthdays, celebrations & occasions. Shop Si Aroma.
-  Updated: 2026-11-30T18:58:45Z
-  Total Products: 22
+  Updated: 2026-12-07T21:35:48Z
+  Total Products: 19
 - [Wax Melt & Oil Burners](https://siaroma.co.uk/collections/accessories-decor): Shop our range of wax burners, melt liners and home fragrance accessories. Stylish, functional and perfect alongside your Si Aroma wax melts.
-  Updated: 2026-11-30T12:44:03Z
-  Total Products: 25
+  Updated: 2026-12-07T13:18:23Z
+  Total Products: 19
 - [Decorative Candles](https://siaroma.co.uk/collections/decorative-candles): Discover beautifully crafted decorative candles that double as home décor. Elegant scents, stunning designs — shop Si Aroma's decorative range.
-  Updated: 2026-11-25T09:44:20Z
-  Total Products: 20
+  Updated: 2026-12-02T15:05:07Z
+  Total Products: 19
 - [Home & Car Fragrances](https://siaroma.co.uk/collections/reed-diffusers-1): Fill your home with beautiful, long-lasting fragrance. Shop our luxury reed diffusers and home scent collection. Delivered across the UK & EU.
-  Updated: 2026-11-25T14:45:40Z
-  Total Products: 24
+  Updated: 2026-12-07T10:43:29Z
+  Total Products: 30
 - [Little Messages Collection - Custom Products](https://siaroma.co.uk/collections/little-messages-collection): Share a sentiment with our Little Messages collection — thoughtful candles and gifts with heartfelt messages. Perfect for every occasion.
   Updated: 2026-09-14T16:02:46Z
   Total Products: 0
 - [Seasonal Collection](https://siaroma.co.uk/collections/seasonal-collection): Explore our seasonal scented candles, wax melts and diffusers. Limited-edition fragrances inspired by every season. Shop now at Si Aroma UK.
-  Updated: 2026-11-30T18:58:45Z
-  Total Products: 118
+  Updated: 2026-12-07T21:35:48Z
+  Total Products: 107
 - [Wax Melt Shapes](https://siaroma.co.uk/collections/wax-melt-shapes)
-  Updated: 2026-11-29T15:45:37Z
-  Total Products: 119
+  Updated: 2026-12-07T21:35:48Z
+  Total Products: 113
 - [ eligible](https://siaroma.co.uk/collections/-eligible)
-  Updated: 2026-11-30T17:27:26Z
-  Total Products: 428
+  Updated: 2026-12-07T21:35:48Z
+  Total Products: 396
 
 ## Blogs
 
