@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-22T16:28:59Z
 - Contact Email: ArtDog@ArtDogs.co
-- Updated At: 2026-12-01T01:21:15.397Z
+- Updated At: 2026-12-08T01:31:19.971Z
 
 ## Products
 
@@ -2839,7 +2839,7 @@
   Updated: 2026-11-30T05:41:36Z
   Total Products: 146
 - [Unisex Clothing](https://artdogs.net/collections/unisex-clothing): Shop unique unisex clothing at ArtDogs. Explore artistic T-shirts, hoodies, and creative apparel featuring original artwork, distinctive prints, and comfortable styles.
-  Updated: 2026-11-30T05:43:51Z
+  Updated: 2026-12-07T12:14:25Z
   Total Products: 243
 - [Accessories](https://artdogs.net/collections/accessories): Shop ArtDogs women’s fashion accessories featuring stylish, unique designs. Discover scarves, apparel, and everyday essentials crafted for comfort and style.
   Updated: 2026-11-28T04:45:39Z
@@ -2863,7 +2863,7 @@
   Updated: 2026-11-28T04:45:52Z
   Total Products: 25
 - [Men's Activewear](https://artdogs.net/collections/men-activewear): Shop men's activewear at ArtDogs. Discover unique workout clothing and artistic sportswear featuring original artwork, creative prints, and comfortable styles for everyday movement.
-  Updated: 2026-11-30T05:50:27Z
+  Updated: 2026-12-07T12:14:25Z
   Total Products: 24
 - [Lounge wear](https://artdogs.net/collections/lounge-wear): Shop women’s lounge pants designed for comfort and style. Explore soft, breathable loungewear perfect for relaxing, casual wear, and everyday comfort.
   Updated: 2026-11-28T04:45:34Z
@@ -2905,7 +2905,7 @@
   Updated: 2026-11-30T05:58:54Z
   Total Products: 6
 - [Hoodies](https://artdogs.net/collections/hoodies): Shop artistic hoodies at ArtDogs. Discover unique printed hoodies and stylish sweatshirts featuring original artwork, creative designs, and comfortable fits.
-  Updated: 2026-11-30T05:43:10Z
+  Updated: 2026-12-07T12:14:25Z
   Total Products: 4
 - [Hazmat Suits](https://artdogs.net/collections/hazmat-suits): Explore unique hazmat suits at ArtDogs. Discover artistic protective coveralls featuring creative prints, original artwork, and distinctive designs for standout style.
   Updated: 2026-11-30T05:46:10Z
@@ -2917,7 +2917,7 @@
   Updated: 2026-11-23T21:51:33Z
   Total Products: 6
 - [Men](https://artdogs.net/collections/men): Shop men's clothing at ArtDogs. Explore artistic T-shirts, hoodies, jackets, sweaters, and unique apparel featuring original artwork and creative prints.
-  Updated: 2026-11-30T06:05:55Z
+  Updated: 2026-12-07T12:14:25Z
   Total Products: 146
 - [Women](https://artdogs.net/collections/women): Shop women's artistic clothing at ArtDogs. Discover unique dresses, tops, jackets, kimonos, and wearable art featuring creative designs and distinctive styles.
   Updated: 2026-11-30T05:38:33Z
