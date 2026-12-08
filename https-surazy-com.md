@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-07-05T10:38:43Z
 - Contact Email: hdmans@yahoo.com
-- Updated At: 2026-11-30T01:12:02.035Z
+- Updated At: 2026-12-08T01:10:26.277Z
 
 ## Products
 
@@ -1609,7 +1609,7 @@
     Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/Hf79fe98284a0463db0c66899d8c52d8a2.jpg?v=1696885988
     Price: $46.97 USD
 - [Buy Gold-Plated Tungsten Men's Ring | Durable & Stylish - SURAZY](https://surazy.com/products/vnox-100-tungsten-men-ring-wedding-male-jewelry-gold-color-8mm-width-dropshipping): Elevate your style with our Gold-Plated Tungsten Men's Ring. Crafted for enduring durability and timeless elegance. Buy now on SURAZY!
-  Updated: 2026-07-10T13:38:50Z
+  Updated: 2026-12-03T04:27:16Z
   Vendor: SURAZY
   Product Type: JEWELLERY
   Availability: Available
@@ -1639,7 +1639,7 @@
     Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/HTB1JkvuPVXXXXa_XpXXq6xXFXXX2.webp?v=1696885988
     Price: $39.95 USD
 - [Buy 100% Black Titanium Carbide Ring | Sleek & Durable - SURAZY](https://surazy.com/products/vnox-brand-100-titanium-carbide-ring-freemasonry-masonic-black-men-ring-free-mason): Elevate your style with our Black Titanium Carbide Ring. Crafted for durability and modern elegance. Buy now on SURAZY!
-  Updated: 2026-07-10T13:38:51Z
+  Updated: 2026-12-03T04:21:49Z
   Vendor: SURAZY
   Product Type: JEWELLERY
   Availability: Available
@@ -2236,14 +2236,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/1ca3e8f9-fed9-4ba2-8a05-b5c1d6dbe49d.jpg?v=1698012775
   Price: $53.30 USD
-- [Stylish Pendant Stainless Steel Bracelet](https://surazy.com/products/stylish-pendant-stainless-steel-bracelet): Elevate your style with our Stylish Pendant Stainless Steel Bracelet, a perfect blend of modern design and durability. Crafted from high-quality stainless steel, this bracelet features a chic pendant that adds a touch of sophistication to any outfit. Whether you're dressing up for a special occasion or adding a unique flair to your everyday look, this bracelet is the perfect accessory for those who appreciate both fashion and quality. Upgrade your accessory game with our must-have Stainless Steel Bracelet today! Material: Titanium Steel  Process: Electroplating Shape: Geometric Type Color: Steel, Gold, Rose Gold Packaging List: Bracelet X 1PCS
-  Updated: 2026-07-27T10:12:22Z
-  Vendor: SURAZY
-  Product Type: JEWELLERY
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/d5fa61f1-787a-46c8-806d-8665d50087da.jpg?v=1698012885
-  Price: $18.75 USD
-[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4Nzg0OTUwMjY0MTEyLCJsYXN0X3ZhbHVlIjoiODc4NDk1MDI2NDExMiJ9)
+[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4Nzg0OTQ5NDEyMTQ0LCJsYXN0X3ZhbHVlIjoiODc4NDk0OTQxMjE0NCJ9)
 
 ## Collections
 
@@ -2254,10 +2247,10 @@
   Updated: 2026-11-16T01:40:30Z
   Total Products: 218
 - [Clothing](https://surazy.com/collections/clothing)
-  Updated: 2026-11-28T12:13:38Z
+  Updated: 2026-12-04T08:50:52Z
   Total Products: 444
 - [Shoes](https://surazy.com/collections/shoes)
-  Updated: 2026-07-10T15:21:32Z
+  Updated: 2026-12-04T08:41:27Z
   Total Products: 150
 - [Gadgets](https://surazy.com/collections/gadgets)
   Updated: 2026-07-10T15:22:32Z
@@ -2266,7 +2259,7 @@
   Updated: 2026-07-10T15:22:32Z
   Total Products: 46
 - [Dresses](https://surazy.com/collections/dresses)
-  Updated: 2026-07-10T15:22:28Z
+  Updated: 2026-12-04T08:50:52Z
   Total Products: 155
 - [Coats & Jackets](https://surazy.com/collections/coats-jackets)
   Updated: 2026-11-28T12:13:38Z
@@ -2281,7 +2274,7 @@
   Updated: 2026-07-10T15:22:29Z
   Total Products: 82
 - [Women's Clothing](https://surazy.com/collections/womens-clothing)
-  Updated: 2026-07-27T12:09:55Z
+  Updated: 2026-12-05T08:00:15Z
   Total Products: 265
 - [Hobbies & Creative Arts](https://surazy.com/collections/hobbies-creative-arts)
   Updated: 2026-07-10T15:18:21Z
@@ -2290,7 +2283,7 @@
   Updated: 2026-07-10T15:21:16Z
   Total Products: 5
 - [Clothing Accessories](https://surazy.com/collections/clothing-accessories)
-  Updated: 2026-07-10T15:22:31Z
+  Updated: 2026-12-04T08:50:30Z
   Total Products: 155
 - [Lighting](https://surazy.com/collections/lighting)
   Updated: 2026-07-10T15:21:30Z
@@ -2353,7 +2346,7 @@
   Updated: 2026-07-10T15:20:22Z
   Total Products: 1
 - [Apparel & Accessories](https://surazy.com/collections/apparel-accessories)
-  Updated: 2026-11-28T12:13:38Z
+  Updated: 2026-12-04T08:50:52Z
   Total Products: 113
 - [Electronics](https://surazy.com/collections/electronics)
   Updated: 2026-07-10T15:21:28Z
@@ -2374,13 +2367,13 @@
   Updated: 2026-07-10T13:12:06Z
   Total Products: 1
 - [Household Appliances](https://surazy.com/collections/household-appliances)
-  Updated: 2026-07-10T15:22:37Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 31
 - [Office Furniture](https://surazy.com/collections/office-furniture)
   Updated: 2026-07-10T15:21:21Z
   Total Products: 5
 - [Kitchen & Dining](https://surazy.com/collections/kitchen-dining)
-  Updated: 2026-07-10T15:22:39Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 12
 - [Household Appliance Accessories](https://surazy.com/collections/household-appliance-accessories)
   Updated: 2026-07-10T15:21:31Z
@@ -2611,10 +2604,10 @@
   Updated: 2026-07-10T15:22:06Z
   Total Products: 6
 - [Jumpsuit](https://surazy.com/collections/jumpsuit)
-  Updated: 2026-07-10T15:22:04Z
+  Updated: 2026-12-04T08:48:31Z
   Total Products: 7
 - [Denim](https://surazy.com/collections/denim)
-  Updated: 2026-07-10T15:22:01Z
+  Updated: 2026-12-04T08:50:52Z
   Total Products: 19
 - [Blazer](https://surazy.com/collections/blazer)
   Updated: 2026-07-10T15:22:01Z
@@ -2701,19 +2694,19 @@
   Updated: 2026-07-10T15:21:40Z
   Total Products: 1
 - [Blazer Dress](https://surazy.com/collections/blazer-dress)
-  Updated: 2026-07-10T15:21:38Z
+  Updated: 2026-12-04T08:50:32Z
   Total Products: 1
 - [Boots](https://surazy.com/collections/boots)
-  Updated: 2026-07-10T15:21:35Z
+  Updated: 2026-12-04T08:41:27Z
   Total Products: 9
 - [Women's Shoes](https://surazy.com/collections/womens-shoes)
-  Updated: 2026-07-10T15:21:35Z
+  Updated: 2026-12-04T08:41:27Z
   Total Products: 8
 - [Ankle Boots](https://surazy.com/collections/ankle-boots)
-  Updated: 2026-07-10T15:21:35Z
+  Updated: 2026-12-04T08:41:27Z
   Total Products: 4
 - [Women's Boots](https://surazy.com/collections/womens-boots)
-  Updated: 2026-07-10T15:21:32Z
+  Updated: 2026-12-04T08:41:27Z
   Total Products: 2
 - [Shoe Cabinet](https://surazy.com/collections/shoe-cabinet)
   Updated: 2026-07-10T15:21:21Z
@@ -2827,7 +2820,7 @@
   Updated: 2026-07-10T15:21:11Z
   Total Products: 6
 - [Kitchen Appliances](https://surazy.com/collections/kitchen-appliances)
-  Updated: 2026-07-10T15:22:39Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 11
 - [Coffee Machine](https://surazy.com/collections/coffee-machine)
   Updated: 2026-07-10T15:21:07Z
@@ -2896,19 +2889,19 @@
   Updated: 2026-07-10T15:22:38Z
   Total Products: 1
 - [Lunch Box](https://surazy.com/collections/lunch-box)
-  Updated: 2026-07-10T15:22:37Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 1
 - [Electric Lunch Box](https://surazy.com/collections/electric-lunch-box)
-  Updated: 2026-07-10T15:22:37Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 1
 - [Fruit Container](https://surazy.com/collections/fruit-container)
-  Updated: 2026-07-10T15:22:37Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 1
 - [Food Container](https://surazy.com/collections/food-container)
-  Updated: 2026-07-10T15:22:37Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 1
 - [Food Warmers](https://surazy.com/collections/food-warmers)
-  Updated: 2026-07-10T15:22:37Z
+  Updated: 2026-12-06T12:16:14Z
   Total Products: 1
 - [Digital Bathroom Scale](https://surazy.com/collections/digital-bathroom-scale)
   Updated: 2026-07-10T15:22:36Z
@@ -3078,6 +3071,15 @@
     Author: Surazy.com
   - [How to Optimize Your Spring Wardrobe with an Umgee Button Down Charmeuse Romper](https://surazy.com/blogs/news/how-to-optimize-your-spring-wardrobe-with-an-umgee-button-down-charmeuse-romper): How to Optimize Your Spring Wardrobe with an Umgee Button Down Charmeuse Romper
     Updated: 2026-11-30T00:49:22Z
+    Author: Surazy.com
+  - [How to Incorporate Buckle Mid-Heel Trendy Shoes into Your Everyday Wardrobe](https://surazy.com/blogs/news/how-to-incorporate-buckle-mid-heel-trendy-shoes-into-your-everyday-wardrobe): How to Incorporate Buckle Mid-Heel Trendy Shoes into Your Everyday Wardrobe
+    Updated: 2026-12-02T00:45:50Z
+    Author: Surazy.com
+  - [The Allure of Geometric Triangle Stud Earrings with Gold Accent in Modern Fashion](https://surazy.com/blogs/news/the-allure-of-geometric-triangle-stud-earrings-with-gold-accent-in-modern-fashion): The Allure of Geometric Triangle Stud Earrings with Gold Accent in Modern Fashion
+    Updated: 2026-12-05T00:07:27Z
+    Author: Surazy.com
+  - [How to Choose the Perfect 3pcs Halterneck Swimsuit Set for Your Body Type](https://surazy.com/blogs/news/how-to-choose-the-perfect-3pcs-halterneck-swimsuit-set-for-your-body-type): How to Choose the Perfect 3pcs Halterneck Swimsuit Set for Your Body Type
+    Updated: 2026-12-07T00:49:49Z
     Author: Surazy.com
 
 ## Store Pages
