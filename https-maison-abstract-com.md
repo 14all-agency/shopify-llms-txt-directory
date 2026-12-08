@@ -10,7 +10,7 @@ The platform allows customers to browse different artist collections, explore fr
 - Timezone: Europe/London
 - Created At: 2025-10-25T13:47:11Z
 - Contact Email: info@maison-abstract.com
-- Updated At: 2026-11-30T00:41:44.965Z
+- Updated At: 2026-12-08T00:41:29.489Z
 
 ## Products
 
