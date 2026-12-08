@@ -6,7 +6,7 @@
 - Timezone: Europe/Vienna
 - Created At: 2025-03-06T08:40:55Z
 - Contact Email: info@myprintpix.hu
-- Updated At: 2026-11-30T01:01:32.114Z
+- Updated At: 2026-12-08T01:02:50.430Z
 
 ## Products
 
@@ -1617,7 +1617,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/687625d4a2371_d6778915-68c2-4638-92d9-e2e76fb617f8.webp?v=1773837113
     Price: 9990,00 Ft HUF
 - [Travel - személyre szabott ajándékok pároknak](https://giftforus.hu/products/travel-szemelyre-szabott-ajandekok-paroknak): Egy pillanat a tengerparton, egy mosoly a hegyek között – most egyetlen képen megőrizve. 🧳📸 Az Utazásaink egy személyre szabható, stílusos fotókollázs, amely a nyaralás vagy utazás legjobb pillanatát örökíti meg. A kedvenc fotó(k) mellett automatikusan megjelenik a megadott helyszín a térképen, a poszter pedig egy hangulathoz illő választható háttérrel válik igazán egyedivé. 🏖️ Mit adhatsz meg hozzá? A legjobb saját utazós fotódat, amit a kollázs középpontjába helyezünk A helyszín megadásával (pl. Róma, Balaton, Párizs) automatikusan megjelenik a város vagy ország neve a poszteren Választhatsz többféle háttérdesign közül – tengerparti, hegyvidéki, városi, naplementés vagy térképes hangulatban Kérhetsz hozzá egyedi szöveget vagy idézetet, ami még személyesebbé teszi az emléket 🎁 Ajándéknak tökéletes: Közös utazás után párodnak vagy barátaidnak Évfordulóra, születésnapra emlékként Vagy saját emlékbe, hogy mindig eszedbe jusson az a tökéletes nap 🕒 1 munkanapos gyártás – gyors, precíz kivitelezés📸 Saját fotóval és automatikusan megjelenő helyszínnévvel🎨 Választható háttér témák szerint – teljesen személyre szabható📞 Kiemelt ügyfélszolgálat – segítünk, ha elakadnál✅ 100% elégedettségi garancia Mert egy jó utazás elmúlik, de az emléke örökre velünk marad.Készíts belőle egy képet, amit minden nap újra átélhetsz!
-  Updated: 2026-11-10T18:27:01Z
+  Updated: 2026-11-30T15:15:57Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -2650,28 +2650,28 @@
   Updated: 2026-11-23T12:45:48Z
   Total Products: 23
 - [Párok](https://giftforus.hu/collections/parok)
-  Updated: 2026-11-28T12:57:40Z
+  Updated: 2026-12-01T13:04:48Z
   Total Products: 35
 - [Gyermekeknek](https://giftforus.hu/collections/gyermekeknek)
   Updated: 2026-11-28T12:57:40Z
   Total Products: 16
 - [Barátoknak](https://giftforus.hu/collections/baratoknak)
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-12-01T13:04:48Z
   Total Products: 12
 - [Esküvő](https://giftforus.hu/collections/eskuvo)
   Updated: 2026-09-18T11:38:40Z
   Total Products: 9
 - [Nyaralás](https://giftforus.hu/collections/nyaralas)
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-12-01T13:04:48Z
   Total Products: 4
 - [Újdonságok](https://giftforus.hu/collections/ujdonsagok)
-  Updated: 2026-11-28T12:57:40Z
+  Updated: 2026-12-01T13:04:48Z
   Total Products: 23
 - [Szezonális](https://giftforus.hu/collections/szezonalis)
-  Updated: 2026-11-28T12:57:40Z
+  Updated: 2026-12-01T13:04:48Z
   Total Products: 8
 - [Képek - fotókollázsok](https://giftforus.hu/collections/kepek-fotokollazsok): Alkoss egyedi fotókollázsokat a család minden tagja számára.
-  Updated: 2026-11-29T12:46:38Z
+  Updated: 2026-12-01T13:04:48Z
   Total Products: 54
 - [Anyák napja](https://giftforus.hu/collections/anyak-napja): Egyedi, megszemélyesített ajándékok Anyák napjára.
   Updated: 2026-10-11T11:36:23Z
@@ -2683,7 +2683,7 @@
   Updated: 2026-11-29T12:46:38Z
   Total Products: 16
 - [Születésnap](https://giftforus.hu/collections/szuletesnapi-ajandekotletek)
-  Updated: 2026-10-25T11:32:09Z
+  Updated: 2026-12-01T13:04:48Z
   Total Products: 17
 - [Vászonképek](https://giftforus.hu/collections/vaszonkepek)
   Updated: 2026-09-23T11:38:35Z
@@ -2692,7 +2692,7 @@
   Updated: 2026-11-29T12:46:38Z
   Total Products: 9
 - [Karácsony](https://giftforus.hu/collections/karacsony): Egyedi fényképes ajándékötletek karácsonyra a család minden tagja számára
-  Updated: 2026-11-23T12:45:48Z
+  Updated: 2026-11-30T12:57:17Z
   Total Products: 7
 
 ## Blogs
