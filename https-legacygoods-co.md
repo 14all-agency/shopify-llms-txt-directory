@@ -6,14 +6,14 @@
 - Timezone: America/New_York
 - Created At: 2023-08-30T23:56:20Z
 - Contact Email: hello@legacygoods.co
-- Updated At: 2026-11-30T00:26:43.084Z
+- Updated At: 2026-12-08T00:30:44.219Z
 
 Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Vallières-Lagacé, a self-taught leathercrafter and security engineer. Every product is 100% handmade in Florida, USA — no mass production. Leather comes exclusively from two of the last remaining vegetable-tanning tanneries in the United States, Wickett & Craig and Horween, using natural bark-tannin methods that take months rather than the chrome-tanning process used by most modern leather goods. Hardware is selected for durability over cost. The product range includes belts, wallets, accessories, pet supplies (including dog collars), personalized/custom leather goods, and custom bulk orders for corporate gifts. The brand name comes from the founder's surname, Lagacé, which English speakers often pronounce as "Legacy" — a deliberate nod to the brand's focus on durable, heirloom-quality pieces meant to last.
 
 ## Products
 
 - [Dog Leash](https://legacygoods.co/products/dog-leash): Our Legacy Goods dog leash is made from 100% top grain vegetable tanned leather. Perfect for large dogs, it features quality hardware and double rivets.
-  Updated: 2026-11-26T22:34:26Z
+  Updated: 2026-12-07T01:36:16Z
   Vendor: Legacy Goods Co.
   Product Type: Leashes
   Availability: Available
@@ -84,7 +84,7 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
   Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/field-notes-leather-cover-with-pen.jpg?v=1697157706
   Price: $61.00 USD
 - [Dog Collar (1-inch)](https://legacygoods.co/products/dog-collar-1-inch-black): Get the best collar for your furry friend! Handmade from premium vegetable tanned leather, this 1-inch wide dog collar is perfect for medium to large dogs.
-  Updated: 2026-11-26T22:34:31Z
+  Updated: 2026-12-07T01:36:15Z
   Vendor: Legacy Goods Co.
   Product Type: Dog Collars
   Availability: Available
@@ -817,22 +817,22 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
 ## Collections
 
 - [Home page](https://legacygoods.co/collections/frontpage)
-  Updated: 2026-11-24T12:11:33Z
+  Updated: 2026-12-07T12:12:27Z
   Total Products: 7
 - [Wallets](https://legacygoods.co/collections/wallets): Explore durable, slim minimalist wallets crafted from US-sourced leather. Simplify your life with our compact, stylish card holders. Perfect for everyday use.
   Updated: 2026-09-01T11:11:00Z
   Total Products: 5
 - [Pet Supplies](https://legacygoods.co/collections/pet-supplies): Shop luxury leather dog collars, leashes & accessories at Legacy Goods. Our handcrafted collars & leashes contour to your dog's neck for superior comfort.
-  Updated: 2026-11-24T12:11:33Z
+  Updated: 2026-12-07T12:12:27Z
   Total Products: 7
 - [Accessories](https://legacygoods.co/collections/accessories): Explore premium leather goods like our vegetable tanned Leather Tray, durable Camera Strap, and Field Notes Notebook Cover. Shop now for quality and style.
   Updated: 2026-11-11T12:10:43Z
   Total Products: 9
 - [Launch Collection](https://legacygoods.co/collections/launch-collection): Our launch collection contains our first batch of incredible products that were all designed in-house, and crafted on demand right here in Québec, Canada.
-  Updated: 2026-11-24T12:11:33Z
+  Updated: 2026-12-07T12:12:27Z
   Total Products: 16
 - [All Products](https://legacygoods.co/collections/all-products): We are crafting numerous exceptional products, and since you've arrived here, allow us to introduce you to all of our great products with unique designs!
-  Updated: 2026-11-24T12:11:33Z
+  Updated: 2026-12-07T12:12:27Z
   Total Products: 25
 - [Belts](https://legacygoods.co/collections/belts): Discover Timeless Elegance with Our Premium Leather Collection Welcome to our exclusive collection of premium leather accessories, where timeless style meets unparalleled craftsmanship. Explore our meticulously crafted products and elevate your everyday ensemble. Black Matte Timeless Belt Elevate your style with the Black Matte Timeless Belt, featuring a sleek matte black buckle and crafted from 10-12oz English Bridle leather from Wickett & Craig tannery. This belt offers robust durability and timeless appeal. Designed with nickel sensitivities in mind, the PVD-coated buckle is nickel-free, and the brass contains less than 1% nickel. Customizable in length, it's perfect for any occasion. The Timeless Belt Embrace timeless style with the Timeless Belt, made from the same premium leather. Available in three rich colors and two width sizes, this belt offers a personalized fit for both casual and formal attire. Our Brass and Antique Brass buckles are ideal for those with nickel sensitivities. The Party Keychain Elevate your everyday carry with the Party Keychain, made from high-quality leather in Black, Medium Brown, and Dark Brown. Featuring a solid iron snap lever and built-in bottle opener, this keychain is both functional and stylish. Lightweight and easy to carry, it’s a thoughtful gift for any occasion. Upgrade your accessory game with our premium leather collection. Order your Timeless Belt and Party Keychain today!
   Updated: 2026-11-23T12:09:51Z
