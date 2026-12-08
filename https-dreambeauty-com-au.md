@@ -6,7 +6,7 @@
 - Timezone: Australia/Sydney
 - Created At: 2025-01-06T07:45:28Z
 - Contact Email: info@dreambeauty.com.au
-- Updated At: 2026-11-30T00:27:26.194Z
+- Updated At: 2026-12-08T00:25:24.502Z
 
 ## Products
 
@@ -914,7 +914,7 @@
   Image: https://cdn.shopify.com/s/files/1/0736/5269/9387/files/NaturalLookIceBlondeConditioner1L.webp?v=1775879795
   Price: $30.90 AUD
 - [CPR Curly Solution Quad Pack - Enhance Your Curls Today!](https://dreambeauty.com.au/products/cpr-curly-solution-quad-pack): Discover the CPR Curly Solution Quad Pack for defined and healthy curls. Achieve beautiful, frizz-free hair with our comprehensive curly hair care system.
-  Updated: 2026-10-18T19:39:16Z
+  Updated: 2026-12-01T12:26:55Z
   Vendor: CPR
   Product Type: Quad Pack
   Availability: Available
@@ -1684,7 +1684,7 @@
   Updated: 2026-04-10T22:36:29Z
   Total Products: 1
 - [New Arrivals](https://dreambeauty.com.au/collections/new-arrivals): Discover our new arrivals in hair, beauty, and skincare products at amazing discounts! Shop now for premium formulas that nourish and enhance your natural glow. - Dream Beauty
-  Updated: 2026-11-12T12:20:04Z
+  Updated: 2026-12-02T12:23:59Z
   Total Products: 509
 - [Skin Care](https://dreambeauty.com.au/collections/skin-care): Discover premium skincare products for healthy, glowing skin. Hydrating cleansers, rejuvenating serums, and moisturizers to enhance your skincare routine. - Dream Beauty
   Updated: 2026-06-04T01:42:08Z
@@ -1705,7 +1705,7 @@
   Updated: 2026-06-04T01:43:44Z
   Total Products: 12
 - [Shampoo](https://dreambeauty.com.au/collections/shampoo): Discover the perfect shampoo for healthy, shiny hair! Shop a wide range of nourishing formulas with up to 50% off. Get yours today! - Dream Beauty
-  Updated: 2026-11-12T12:20:04Z
+  Updated: 2026-12-02T12:23:59Z
   Total Products: 107
 - [Conditioner](https://dreambeauty.com.au/collections/conditioner): Shop premium conditioners for soft, nourished hair. Formulas for all hair types to hydrate, detangle, and enhance shine. Buy now for smooth, healthy hair every day! - Dream Beauty
   Updated: 2026-11-12T12:20:04Z
@@ -1777,13 +1777,13 @@
   Updated: 2026-06-04T01:43:48Z
   Total Products: 5
 - [LUNAR NEW YEAR OFFERS | Upto 50% off](https://dreambeauty.com.au/collections/lunar-new-year-offers-upto-50-off): Shine this Lunar New Year with top-tier hair care! Dream Beauty offers up to 50% off luxury shampoos, conditioners, and styling products. Limited time only - Dream Beauty
-  Updated: 2026-11-12T12:20:04Z
+  Updated: 2026-12-02T12:23:59Z
   Total Products: 491
 - [Moroccanoil](https://dreambeauty.com.au/collections/moroccanoil): - Dream Beauty
   Updated: 2026-06-04T01:44:24Z
   Total Products: 51
 - [CPR](https://dreambeauty.com.au/collections/cpr): Shop CPR hair products in Australia. Repair, strengthen, and nourish damaged hair with CPR shampoos, conditioners, and treatments. Perfect for all hair types! - Dream Beauty
-  Updated: 2026-09-06T11:24:30Z
+  Updated: 2026-12-02T12:23:59Z
   Total Products: 24
 - [Moroccanoil](https://dreambeauty.com.au/collections/moroccanoil-1): - Dream Beauty
   Updated: 2026-06-04T01:44:44Z
@@ -1795,7 +1795,7 @@
   Updated: 2026-07-21T11:24:41Z
   Total Products: 14
 - [L'Oreal](https://dreambeauty.com.au/collections/loreal): - Dream Beauty
-  Updated: 2026-11-12T12:20:04Z
+  Updated: 2026-12-02T12:23:59Z
   Total Products: 82
 - [Keune](https://dreambeauty.com.au/collections/keune): - Dream Beauty
   Updated: 2026-06-04T01:48:54Z
@@ -1849,13 +1849,13 @@
   Updated: 2026-06-04T02:54:53Z
   Total Products: 35
 - [Trending Now](https://dreambeauty.com.au/collections/trending-now): - Dream Beauty
-  Updated: 2026-11-12T12:20:04Z
+  Updated: 2026-12-02T12:23:59Z
   Total Products: 484
 - [ ](https://dreambeauty.com.au/collections/-): - Dream Beauty
   Updated: 2026-07-20T11:22:17Z
   Total Products: 24
 - [Valentine's Day ](https://dreambeauty.com.au/collections/valentines-day-): - Dream Beauty
-  Updated: 2026-11-12T12:20:04Z
+  Updated: 2026-12-02T12:23:59Z
   Total Products: 491
 
 ## Blogs
