@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-10-15T18:04:26Z
 - Contact Email: nitin.sharma1171998@gmail.com
-- Updated At: 2026-12-01T01:04:11.239Z
+- Updated At: 2026-12-08T01:16:25.493Z
 
 ## Products
 
@@ -102,7 +102,7 @@
   Image: https://cdn.shopify.com/s/files/1/0811/1000/8030/files/fileflora-creating-with-claude-original-ebook-cover_6aeb6ca1-d16d-40a2-8d7f-54f82c89341b.png?v=1792326756
   Price: ₹249.00 INR
 - [870+ Flutter Mobile App Source Code Bundle | Fileflora](https://fileflora.com/products/870-flutter-mobile-app-source-code-bundle): Explore 870+ Flutter mobile app source projects, UI concepts and a PDF catalogue across 44 categories. Built for developers, students and app creators.
-  Updated: 2026-11-17T06:36:12Z
+  Updated: 2026-12-02T11:13:27Z
   Vendor: Fileflora
   Product Type: Digital Source Code Bundle
   Availability: Available
@@ -128,7 +128,7 @@
     Availability: Available
     Price: ₹149.00 INR
 - [100,000+ Digital Product Ideas 2026–2027 | FileFlora](https://fileflora.com/products/100000-digital-product-ideas-2026-2027): Discover 100,000+ Digital Product Ideas 2026–2027. Explore PDF idea guides, niche examples and creative bonuses, including Lightroom presets and sample stock photos.
-  Updated: 2026-11-22T03:28:15Z
+  Updated: 2026-12-07T15:43:51Z
   Vendor: FileFlora
   Product Type: Digital Product Ideas & Guides
   Availability: Available
@@ -166,7 +166,7 @@
   Updated: 2026-10-20T18:05:24Z
   Total Products: 1
 - [All Products](https://fileflora.com/collections/all-products): Shop all Fileflora digital products: Canva designs, AI prompts, MP4 video clips, n8n workflow templates, printable worksheets and eBooks.
-  Updated: 2026-11-25T12:26:45Z
+  Updated: 2026-12-03T12:29:32Z
   Total Products: 21
 - [Education](https://fileflora.com/collections/education)
   Updated: 2026-11-14T10:14:19Z
@@ -236,6 +236,15 @@
   - [How Effective AI Video Prompts Enhance Campaigns](https://fileflora.com/blogs/guides/how-effective-ai-video-prompts-enhance-campaigns): How Effective AI Video Prompts Enhance Campaigns
     Updated: 2026-11-30T00:40:54Z
     Author: Fileflora Editorial Team
+  - [Best Practices for Reusable Social Media Post Templates](https://fileflora.com/blogs/guides/best-practices-for-reusable-social-media-post-templates): Best Practices for Reusable Social Media Post Templates
+    Updated: 2026-12-02T00:28:12Z
+    Author: Fileflora Editorial Team
+  - [Step-by-Step Video Editing With AI Tools for Creators](https://fileflora.com/blogs/guides/step-by-step-video-editing-with-ai-tools-for-creators): Step-by-Step Video Editing With AI Tools for Creators
+    Updated: 2026-12-04T00:25:20Z
+    Author: Fileflora Editorial Team
+  - [AI Image Prompts: Boost Your Creativity Today](https://fileflora.com/blogs/guides/ai-image-prompts-boost-your-creativity-today): AI Image Prompts: Boost Your Creativity Today
+    Updated: 2026-12-07T00:40:40Z
+    Author: Fileflora Editorial Team
 
 ## Store Pages
 
@@ -245,6 +254,14 @@
   Updated: 2026-10-16T19:51:23Z
 - [kp account](https://fileflora.com/pages/kp-account)
   Updated: 2026-11-14T19:49:30Z
+- [Privacy Policy](https://fileflora.com/pages/privacy-policy)
+  Updated: 2026-12-02T12:46:08Z
+- [Terms & Conditions](https://fileflora.com/pages/terms-conditions)
+  Updated: 2026-12-02T12:46:08Z
+- [FAQ's](https://fileflora.com/pages/faqs)
+  Updated: 2026-12-02T12:46:08Z
+- [Refund Policy](https://fileflora.com/pages/refund-policy)
+  Updated: 2026-12-02T12:46:08Z
 
 ## Policies
 
