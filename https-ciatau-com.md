@@ -6,16 +6,16 @@
 - Timezone: Europe/Vilnius
 - Created At: 2024-10-31T17:49:19Z
 - Contact Email: hello@ciatau.com
-- Updated At: 2026-11-30T00:36:30.594Z
+- Updated At: 2026-12-08T00:40:22.685Z
 
 ## Products
 
 - [Beige Silk Scarf with Gold Pendant | 100% Silk | CIATAU](https://ciatau.com/products/large-beige-silk-scarf): Beige 100% silk scarf (90x90cm / 35x35in) with an original Baltic motif and gold-plated pendant. Hand-hemmed, gift-ready packaging.
-  Updated: 2026-10-18T18:19:55Z
+  Updated: 2026-12-07T04:37:16Z
   Vendor: CIATAU
   Product Type: Silk Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Large_Beige_Silk_Scarf_Folded_CIATAU.jpg?v=1784721435
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/ciatau-large-beige-hero.jpg?v=1796575026
   Price: €80.00 EUR
 - [Blue Baltic Folk Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/blue-folk-pattern-silk-ribbon-scarf): Blue Baltic folk motif on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem, gift-ready.
   Updated: 2026-09-03T09:56:20Z
@@ -39,18 +39,18 @@
   Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Pink_Watercolor_Ribbon_Scarf_CIATAU.jpg?v=1784725416
   Price: €35.00 EUR
 - [Royal Blue Silk Scarf with Gold Pendant | 100% Silk | CIATAU](https://ciatau.com/products/large-royal-blue-silk-scarf): Royal Blue 100% silk scarf (90x90cm / 35x35in) with an original Baltic motif and gold-plated pendant. Hand-hemmed, gift-ready packaging.
-  Updated: 2026-10-18T18:14:27Z
+  Updated: 2026-12-07T04:37:17Z
   Vendor: CIATAU
   Product Type: Silk Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Large_Royal_Blue_Silk_Scarf_Folded_CIATAU.jpg?v=1784721754
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/ciatau-large-royal-blue-hero.jpg?v=1796575026
   Price: €80.00 EUR
 - [Pink Silk Scarf with Gold Pendant | 100% Silk | CIATAU](https://ciatau.com/products/large-pink-silk-scarf): Pink 100% silk scarf (90x90cm / 35x35in) with an original Baltic motif and gold-plated pendant. Hand-hemmed, gift-ready packaging.
-  Updated: 2026-09-03T22:01:12Z
+  Updated: 2026-12-07T04:37:16Z
   Vendor: CIATAU
   Product Type: Silk Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Large_Pink_Silk_Scarf_Folded_CIATAU.jpg?v=1733248959
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/ciatau-large-pink-hero.jpg?v=1796575026
   Price: €80.00 EUR
 - [Blue Watercolor Silk Ribbon, Hand-Hemmed 100% Silk | CIATAU](https://ciatau.com/products/blue-watercolor-design-silk-ribbon-scarf): Blue hand-painted watercolor design on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem.
   Updated: 2026-10-18T18:14:30Z
