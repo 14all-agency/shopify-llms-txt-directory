@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-24T09:21:49Z
 - Contact Email: qianrossie1125@gmail.com
-- Updated At: 2026-12-01T00:35:31.608Z
+- Updated At: 2026-12-08T00:39:21.383Z
 
 PKMSHINY is a premium online platform dedicated to Pokemon  and collecting. We offer a secure, reliable, and elite selection of high-quality items and exclusive Pokemon-inspired collectibles for trainers worldwide. Whether you are looking for rare shiny designs or essential gear, we connect the global community with the best tools to elevate your journey.
 
@@ -2096,6 +2096,15 @@ PKMSHINY is a premium online platform dedicated to Pokemon  and collecting. We o
     Author: Chen
   - [Blaziken Unleashed Maximizing Competitive Builds and Impactful Strategies in Scarlet & Violet](https://www.pkmshiny.com/blogs/news/blaziken-unleashed-maximizing-competitive-builds-and-impactful-strategies-in-scarlet-violet): Blaziken Unleashed Maximizing Competitive Builds and Impactful Strategies in Scarlet & Violet
     Updated: 2026-11-30T12:05:51Z
+    Author: Chen
+  - [Maximize Morpeko's Dynamic Duo Mode in Scarlet & Violet: Top-Tier VGC Builds and Strategies](https://www.pkmshiny.com/blogs/news/maximize-morpekos-dynamic-duo-mode-in-scarlet-violet-top-tier-vgc-builds-and-strategies): Maximize Morpeko's Dynamic Duo Mode in Scarlet & Violet: Top-Tier VGC Builds and Strategies
+    Updated: 2026-12-03T12:00:50Z
+    Author: Chen
+  - [Revitalizing Kricketot for Competitive Play: Optimize Scarlet & Violet Strategies with Top-Tier Builds](https://www.pkmshiny.com/blogs/news/revitalizing-kricketot-for-competitive-play-optimize-scarlet-violet-strategies-with-top-tier-builds): Revitalizing Kricketot for Competitive Play: Optimize Scarlet & Violet Strategies with Top-Tier Builds
+    Updated: 2026-12-06T12:01:08Z
+    Author: Chen
+  - [Amoonguss' Game-Changing Role in Scarlet and Violet Explore Top Legal VGC Builds and Strategies](https://www.pkmshiny.com/blogs/news/amoonguss-game-changing-role-in-scarlet-and-violet-explore-top-legal-vgc-builds-and-strategies): Amoonguss' Game-Changing Role in Scarlet and Violet Explore Top Legal VGC Builds and Strategies
+    Updated: 2026-12-07T12:05:28Z
     Author: Chen
 
 ## Store Pages
