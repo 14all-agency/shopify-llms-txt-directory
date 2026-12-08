@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-01-04T18:48:03Z
 - Contact Email: kunwarjadaorganics@gmail.com
-- Updated At: 2026-12-01T00:23:07.570Z
+- Updated At: 2026-12-08T00:28:18.441Z
 
 # Kodand Honey
 
@@ -597,6 +597,14 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Updated: 2026-11-25T12:02:27Z
     Author: Kodand Honey Team
     Tags: benefits, buying guide for honey, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, jamun honey uses, kodand honey, natural honey, natural sweetener, pure honey, raw honey
+  - [Easy Summer Recipes with Authentic Indian Jamun Honey](https://iamkodand.in/blogs/news/easy-summer-recipes-with-authentic-indian-jamun-honey): Easy Summer Recipes with Authentic Indian Jamun Honey
+    Updated: 2026-12-01T12:00:30Z
+    Author: Kodand Honey Team
+    Tags: culinary uses of jamun honey, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, kodand honey, natural honey, nutrition facts, pure honey, raw honey, recipes, summer treats
+  - [Jamun Honey in Your Routine: A Guide to Better Wellness](https://iamkodand.in/blogs/news/jamun-honey-in-your-routine-a-guide-to-better-wellness): Jamun Honey in Your Routine: A Guide to Better Wellness
+    Updated: 2026-12-02T12:02:38Z
+    Author: Kodand Honey Team
+    Tags: benefits of jamun honey, health benefits, honey, honey benefits, immune booster, indian honey, jamun, jamun honey, jamun honey uses, kodand honey, natural honey, natural remedy, pure honey, raw honey, wellness
 - [Benefits of Raw Honey – Why KODAND Raw Honey is a Daily Superfood](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood)
   - [Honey: Your Complete Guide to Pure, Raw & Natural Honey](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood/honey-the-ultimate-guide-to-pure-raw-natural-honey-benefits-uses-buying-guide): Honey: Your Complete Guide to Pure, Raw & Natural Honey
     Updated: 2026-08-19T11:23:29Z
