@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-07-21T05:22:02Z
 - Contact Email: ascorenutra@gmail.com
-- Updated At: 2026-11-30T00:26:07.247Z
+- Updated At: 2026-12-08T00:23:16.383Z
 
 ## Products
 
@@ -171,6 +171,9 @@
     Author: Manan Mehta
   - [Ayurveda and Modern : How They Work Together](https://allovedaai.com/blogs/alloveda-ai/ayurveda-and-modern-): Ayurveda and Modern : How They Work Together
     Updated: 2026-11-25T06:58:44Z
+    Author: Manan Mehta
+  - [Curcumin Benefits: How It Supports Inflammation Balance](https://allovedaai.com/blogs/alloveda-ai/curcumin-inflammation-benefits): Curcumin Benefits: How It Supports Inflammation Balance
+    Updated: 2026-11-30T13:48:43Z
     Author: Manan Mehta
 
 ## Store Pages
