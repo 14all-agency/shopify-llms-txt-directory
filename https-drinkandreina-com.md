@@ -6,32 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-01-30T21:19:15Z
 - Contact Email: info@drinkandreina.com
-- Updated At: 2026-12-01T00:35:05.970Z
-
-## Products
-
-- [Andreina Tuscan Red  <0.5% ABV | Premium Non-Alcoholic Wine from Cortona](https://drinkandreina.com/products/tuscan-red-non-alcoholic-wine): Experience authentic Tuscan winemaking without alcohol. Andreina Syrah from Cortona preserves 99% of wine aromas. 15 calories, <0.5% ABV. Perfect for gatherings. Ships to 43 states.
-  Updated: 2026-11-24T20:07:46Z
-  Vendor: Andreina
-  Product Type: Non-Alcoholic Wine
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0691/1714/9263/files/Andreina_white_background.jpg?v=1775146660
-  - [1 Bottle](https://drinkandreina.com/products/tuscan-red-non-alcoholic-wine?variant=46333524541519)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0691/1714/9263/files/Andreina_white_background.jpg?v=1775146660
-    Price: $29.99 USD
-  - [3 Bottles](https://drinkandreina.com/products/tuscan-red-non-alcoholic-wine?variant=46333524574287)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0691/1714/9263/files/Andreina_white_background.jpg?v=1775146660
-    Price: $89.97 USD
-  - [6 Bottles (Half Case) • Save 5%](https://drinkandreina.com/products/tuscan-red-non-alcoholic-wine?variant=46333524607055)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0691/1714/9263/files/Andreina_white_background.jpg?v=1775146660
-    Price: $170.94 USD
-  - [12 Bottles (Full Case) • Save 10%](https://drinkandreina.com/products/tuscan-red-non-alcoholic-wine?variant=46333524639823)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0691/1714/9263/files/Andreina_white_background.jpg?v=1775146660
-    Price: $323.89 USD
+- Updated At: 2026-12-08T00:41:02.786Z
 
 ## Collections
 
