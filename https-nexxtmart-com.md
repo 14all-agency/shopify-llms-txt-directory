@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-01-06T14:57:49Z
 - Contact Email: nexxtmartllc@gmail.com
-- Updated At: 2026-12-01T00:47:03.949Z
+- Updated At: 2026-12-08T00:50:58.745Z
 
 ## Products
 
@@ -496,7 +496,7 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/glucose-D.png?v=1758922791
   Price: $11.99 USD
 - [Hollandia Yoghurt 1L, Plain, Strawberry & Vanilla | Nexxtmart](https://nexxtmart.com/products/hollandia-yoghurt): Buy Hollandia drinking yoghurt 1 litre in plain, strawberry or vanilla. Best cold, with chin chin. Shipped across the United States.
-  Updated: 2026-11-07T05:01:31Z
+  Updated: 2026-12-07T23:05:24Z
   Vendor: Hollandia
   Product Type: 
   Availability: Available
