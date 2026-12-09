@@ -8,7 +8,7 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2022-04-02T11:58:25Z
 - Contact Email: order@kingsday1967.com
-- Updated At: 2026-12-01T00:32:02.343Z
+- Updated At: 2026-12-09T00:30:26.104Z
 
 Kingsday 1967 is het premium Koningsdag kledingmerk van Nederland, opgericht in 2022. Wij ontwerpen exclusieve, eigen oranje streetwear voor Koningsdag (27 april) en voor het Nederlands elftal: T-shirts, hoodies, sweaters, longsleeves, bucket hats en accessoires. Geen standaard oranje feestkleding, maar unieke designs zoals Prins Pils, Prestige, Lion en Nassau.
 Goed om te weten:
@@ -21,7 +21,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
 ## Products
 
 - [Lion Shirt - Premium Shirt voor Koningsdag](https://kingsday1967.com/products/lion-shirt): Scoor deze exclusieve Lion oranje shirt voor Koningsdag. Gemaakt van premium biologisch katoen, perfect voor festivals, de vrijmibo of gewoon een stijlvolle oranje look. Uniek design voor de echte koning. Verkrijgbaar in oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-10-16T14:38:21Z
+  Updated: 2026-12-02T17:52:40Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -111,7 +111,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
     Price: € 34,95 EUR
 - [Lion Hoodie - Hoodie voor Koningsdag in Premium Kwaliteit](https://kingsday1967.com/products/lion-hoodie): Vier Koningsdag in stijl met onze Lion oranje hoodie. Premium kwaliteit, zachte stof en een opvallend design. Ideaal voor feestjes, koude ochtenden of om op te vallen tijdens Koningsnacht. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-08-07T16:55:26Z
+  Updated: 2026-12-03T22:21:42Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
@@ -201,7 +201,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
     Price: € 48,95 EUR
 - [Kings' Shirt - Shirt voor Koningsdag](https://kingsday1967.com/products/kings-shirt): Draag het Kings' Crewneck oranje shirt als een baas. Premium kwaliteit en uniek design voor Koningsdag. Perfect voor festivals, straatfeesten of chillen in stijl met vrienden. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-11-25T17:48:38Z
+  Updated: 2026-12-02T17:52:59Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -471,7 +471,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/8bacc055e9e91c5841908cacc1c183affdc63a2e-_1.png?v=1686841051
     Price: € 29,95 EUR
 - [Nassau Shirt - Premium Shirt voor Koningsdag](https://kingsday1967.com/products/nassau-shirt): Het Nassau oranje shirt is jouw moderne klassieker voor Koningsdag. Gemaakt van 100% biologisch katoen met een comfortabele fit en koninklijk design. Premium Koningsdag shirt in oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-11-25T17:48:38Z
+  Updated: 2026-12-02T17:58:58Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -561,7 +561,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/88c4678a8bf63b19c9abdbcb96545cbc27fc690e-_1.png?v=1686840941
     Price: € 34,95 EUR
 - [Nassau Hoodie - Warme Hoodie voor Koningsdag](https://kingsday1967.com/products/nassau-hoodie): De Nassau oranje hoodie is jouw go-to voor Koningsdag. Zacht van binnen, stijlvol van buiten. Perfect voor buitenfeestjes of chillen in stijl. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-11-25T17:48:38Z
+  Updated: 2026-12-03T22:21:44Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
@@ -741,7 +741,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a8a954e177106be5cdaafd8f340be1186cae2393-_3.png?v=1686840994
     Price: € 29,95 EUR
 - [Willem the II Shirt - Koninklijk Shirt voor Koningsdag](https://kingsday1967.com/products/willem-ii-shirt): Geschiedenis gemixt met oranje. Dit Willem the I shirt is stijlvol, uniek en perfect voor Koningsdag. Premium kwaliteit voor de moderne royalist. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-10-16T14:38:21Z
+  Updated: 2026-12-02T17:53:29Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -1011,7 +1011,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9cbc5884751ecf11eed57a28227c58127e4a839e.png?v=1740416195
     Price: € 34,95 EUR
 - [Orange Hearts Hoodie - Koningsdag Hoodie | Kingsday 1967](https://kingsday1967.com/products/orange-hearts-hoodie): Deze Orange Hearts oranje hoodie is jouw stijlvolle keuze voor Koningsdag. Zacht, warm en perfect voor het voorjaar. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-11-25T17:48:38Z
+  Updated: 2026-12-03T22:21:46Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
@@ -1101,7 +1101,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/181f26036b112229250ea93f9ab43bc7e55bf5fc.png?v=1711193298
     Price: € 48,95 EUR
 - [Signature T-Shirt - Clean Koningsdag Look | Kingsday 1967](https://kingsday1967.com/products/signature-shirt): Less is more. Het Signature oranje shirt is clean, comfortabel en premium. Voor wie stijlvol wil zijn zonder schreeuwerige prints. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-11-25T17:48:38Z
+  Updated: 2026-12-02T18:00:52Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -1821,7 +1821,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7d2f737d00dff435442c416fba582a5cc49f49c4.png?v=1741897468
     Price: € 39,95 EUR
 - [Butterfly Shirt - Festival en Koningsdag Look | Kingsday 1967](https://kingsday1967.com/products/butterfly-shirt): Deze Butterfly oranje shirt is vrolijk, kleurrijk en gemaakt van premium katoen. Perfect voor een speelse Koningsdag vol plezier. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-08-07T16:55:27Z
+  Updated: 2026-12-03T22:21:46Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -1925,7 +1925,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
   Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/Amalia_zonnebril_zijkant.png?v=1774975859
   Price: € 19,95 EUR
 - [King of Hearts T-Shirt - Koningsdag Shirt | Kingsday 1967](https://kingsday1967.com/products/king-of-hearts-shirt): King of Hearts T-Shirt - uniek Koningsdag design met speelkaart-king in oranje gradient. Premium shirt. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-10-16T14:38:21Z
+  Updated: 2026-12-02T17:53:12Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -2015,7 +2015,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
     Price: € 34,95 EUR
 - [Toeter des Vaderlands - Grappig Koningsdag Shirt | Kingsday 1967](https://kingsday1967.com/products/toeter-des-vaderlands-shirt): De Toeter des Vaderlands - het grappigste Koningsdag shirt van 2027. Koninklijk design met humor. Drie kleuren. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-10-16T14:38:21Z
+  Updated: 2026-12-02T17:53:07Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -2195,7 +2195,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
     Price: € 49,95 EUR
 - [King of Hearts Koningsdag Trui - Sweater | Kingsday 1967](https://kingsday1967.com/products/king-of-hearts-sweater): De King of Hearts Sweater - uniek Koningsdag design met speelkaart-king in oranje gradient. Premium sweater. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-11-29T20:00:24Z
+  Updated: 2026-12-01T19:39:19Z
   Vendor: Kingsday 1967
   Product Type: Sweater
   Availability: Available
@@ -2553,7 +2553,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/Kingsday_Original_1967_Longsleeve_Back_v2.png?v=1775051039
     Price: € 42,95 EUR
 - [Prins Pils Koningsdag Longsleeve | Kingsday 1967](https://kingsday1967.com/products/prins-pils-longsleeve): Prins Pils Longsleeve voor Koningsdag - het iconische design in zwart en wit met oranje opdruk. 100% biologisch katoen, 180 g/m², dikke stof. Gratis verzending.
-  Updated: 2026-11-30T20:02:38Z
+  Updated: 2026-12-08T20:23:09Z
   Vendor: Kingsday 1967
   Product Type: Longsleeve
   Availability: Available
@@ -2619,7 +2619,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dbc05e4f0ba44f4f6ab5533ba45cd407f0d59b26.png?v=1775908477
     Price: € 42,95 EUR
 - [Prestige Koningsdag Longsleeve - Vintage | Kingsday 1967](https://kingsday1967.com/products/prestige-longsleeve): Prestige Longsleeve kopen voor Koningsdag? Premium vintage streetwear in zwart en wit met oranje opdruk. 100% biologisch katoen, 180 g/m². Gratis verzending.
-  Updated: 2026-11-30T20:02:38Z
+  Updated: 2026-12-08T20:23:09Z
   Vendor: Kingsday 1967
   Product Type: Longsleeve
   Availability: Available
@@ -2665,7 +2665,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/94c0982dbfd6c9595ed837cc1fb8fdfe74e25ebc.png?v=1775314063
     Price: € 42,95 EUR
 - [Anti Royal Royal Club Koningsdag Longsleeve | Kingsday 1967](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve): Anti Royal Royal Club Longsleeve voor Koningsdag. Oranje, wit of zwart, 190 g/m² katoen, maten S t/m 2XL. Premium stof. Gratis verzending via PostNL.
-  Updated: 2026-11-30T20:02:38Z
+  Updated: 2026-12-08T20:23:09Z
   Vendor: Kingsday 1967
   Product Type: Longsleeve
   Availability: Available
