@@ -6,14 +6,14 @@
 - Timezone: Etc/UTC
 - Created At: 2024-01-21T18:30:06Z
 - Contact Email: comfyballs@comfyballs.is
-- Updated At: 2026-12-01T00:47:53.996Z
+- Updated At: 2026-12-09T00:45:06.142Z
 
 Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfyballs. Við bjóðum hágæða nærbuxur fyrir karla og konur með einstakri PackageFront® tækni sem tryggir stuðning, góða öndun og þægindi. Öll efni eru Oeko-Tex vottuð og saumar eru flatir (flatlock) til að koma í veg fyrir núning. Stærðir frá S til XXXL.
 
 ## Products
 
 - [Navy Tangerine Cotton - þægilegar nærbuxur | Comfyballs](https://comfyballs.is/products/navy-tangerine-cotton-1): Navy Tangerine Cotton eru mjúkar boxer-nærbuxur úr 92% bómull og 8% Lycra®. PackageFront® minnkar núning og veitir þægindi í daglegri notkun.
-  Updated: 2026-11-30T23:49:46Z
+  Updated: 2026-12-08T21:13:36Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -67,7 +67,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/10-06_front-2-900x900.jpg?v=1739459157
     Price: kr 3,890.00 ISK
 - [Ghost Black Cotton - mjúkar herranærbuxur | Comfyballs](https://comfyballs.is/products/ghost-black-cotton): Ghost Black Cotton eru mjúkar boxer-nærbuxur fyrir karla úr 92% bómull og 8% Lycra®. PackageFront® dregur úr núningi. Veldu Regular eða Long.
-  Updated: 2026-11-30T22:21:38Z
+  Updated: 2026-12-08T19:59:05Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -121,7 +121,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/10-07_front-1200x1200_1.jpg?v=1790102895
     Price: kr 3,890.00 ISK
 - [Charcoal Vintage Red Comfycel - mjúkar nærbuxur | Comfyballs](https://comfyballs.is/products/charcoal-vintage-red-comfycel): Charcoal Vintage Red Comfycel eru sérstaklega mjúkar boxer-nærbuxur úr bómull, lyocell og Lycra®. PackageFront® veitir stuðning og dregur úr núningi.
-  Updated: 2026-11-30T23:50:33Z
+  Updated: 2026-12-08T21:13:37Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -229,7 +229,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/90-44_front-1200x1200-1-900x900.jpg?v=1739459125
     Price: kr 3,990.00 ISK
 - [Pitch Black Performance - íþróttanærbuxur | Comfyballs](https://comfyballs.is/products/pitch-black-performance): Pitch Black Performance eru léttar og fljótþornandi íþróttanærbuxur fyrir karla. PackageFront® veitir stuðning og þægindi við æfingar og daglega notkun.
-  Updated: 2026-11-30T17:52:08Z
+  Updated: 2026-12-08T11:21:06Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -283,7 +283,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/40-08_om_front-1200x1200-1-900x900.jpg?v=1739459110
     Price: kr 4,190.00 ISK
 - [Navy Racing Red Performance - íþróttanærbuxur | Comfyballs](https://comfyballs.is/products/navy-racing-red-performance): Navy Racing Red Performance eru léttar og fljótþornandi boxer-nærbuxur fyrir karla sem hreyfa sig. Með PackageFront® fyrir stuðning og þægindi.
-  Updated: 2026-11-30T23:30:39Z
+  Updated: 2026-12-08T21:55:46Z
   Vendor: Comfyballs
   Product Type: 
   Availability: Available
@@ -337,7 +337,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/40-19_om_front-1200x1200-1-900x900.jpg?v=1739459078
     Price: kr 4,190.00 ISK
 - [Charcoal Viper Performance - íþróttanærbuxur | Comfyballs](https://comfyballs.is/products/charcoal-viper-performance): Charcoal Viper Performance eru mjúkar, léttar og fljótþornandi boxer-nærbuxur fyrir æfingar. Með PackageFront® fyrir stuðning og minni núning.
-  Updated: 2026-11-30T23:15:31Z
+  Updated: 2026-12-08T12:13:36Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -359,7 +359,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/41-26_om_front-900x900.jpg?v=1768738857
     Price: kr 4,190.00 ISK
   - [Long / 2XL](https://comfyballs.is/products/charcoal-viper-performance?variant=41560539431005)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/41-26_om_front-900x900.jpg?v=1768738857
     Price: kr 4,190.00 ISK
   - [Long / 3XL](https://comfyballs.is/products/charcoal-viper-performance?variant=41560539463773)
@@ -371,7 +371,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/40-26_om_front-1200x1200-1-900x900.jpg?v=1768738164
     Price: kr 4,190.00 ISK
   - [Regular / M](https://comfyballs.is/products/charcoal-viper-performance?variant=41560539529309)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/40-26_om_front-1200x1200-1-900x900.jpg?v=1768738164
     Price: kr 4,190.00 ISK
   - [Regular / L](https://comfyballs.is/products/charcoal-viper-performance?variant=41560539562077)
@@ -391,7 +391,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/40-26_om_front-1200x1200-1-900x900.jpg?v=1768738164
     Price: kr 4,190.00 ISK
 - [Spruce Green Cotton - mjúkar nærbuxur | Comfyballs](https://comfyballs.is/products/spruce-green-cotton): Spruce Green Cotton eru þægilegar boxer-nærbuxur úr 92% bómull og 8% Lycra®. Með PackageFront® sem veitir stuðning og dregur úr núningi.
-  Updated: 2026-11-30T20:46:51Z
+  Updated: 2026-12-01T20:11:22Z
   Vendor: Comfyballs
   Product Type: 
   Availability: Available
@@ -445,7 +445,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/10-73_front-2-950x950.jpg?v=1739459030
     Price: kr 2,723.00 ISK
 - [Blue Comfycel - einstaklega mjúkar nærbuxur | Comfyballs](https://comfyballs.is/products/blue-comfycel): Blue Comfycel eru mjúkar boxer-nærbuxur með blöndu af bómull, Tencel® og Lycra®. PackageFront® styður vel og dregur úr núningi við daglega notkun.
-  Updated: 2026-11-30T23:42:59Z
+  Updated: 2026-12-08T16:07:26Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -479,7 +479,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/90-X40frontjpg-950x950.jpg?v=1739459014
     Price: kr 3,990.00 ISK
   - [Regular / M](https://comfyballs.is/products/blue-comfycel?variant=41601701314653)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/90-X40frontjpg-950x950.jpg?v=1739459014
     Price: kr 3,990.00 ISK
   - [Regular / L](https://comfyballs.is/products/blue-comfycel?variant=41601701347421)
@@ -499,7 +499,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/90-X40frontjpg-950x950.jpg?v=1739459014
     Price: kr 3,990.00 ISK
 - [Comfy Ghost Black Hipster Performance](https://comfyballs.is/products/comfy-ghost-black-hipster-performance): Klassískar svartar, ghost black logo Performance -- Nærföt fyrir hámarks árangur! Performance henta einstaklega vel fyrir allar íþróttir og hreyfingu eða sem hversdags nærbuxur. Mjög mjúkar, léttar og þola erfiðustu æfingar, efnið þornar mjög fljótt, halda raka frá húðinni. Innhalda ekki Polygiene eða önnur aukaefni. 91% polyamide, 9% Lycra® Hipster nærbuxur með flottri hönnun og ótrúleg þægindi í fyrirrúmi, þessar nærbuxur eru gerðar í samráði við óskir kvenna. Hipster er grunnflík með nútímalegu sniði, flottri hönnun sem er einnig mjög hagnýt. Eiginleikar Breitt og teygjanlegt mittisband (35 mm) Nærbuxurnar sitja um mjöðmina Ósýnileg mjaðma teygja Þrýstast ekki upp og skerast ekki í húðina Sérsniðnir flatir saumar Loftslagshlutlausar Frí póstsending ef pantað er fyrir 6.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum 84% polyester, 16% Lycra®. sku 73-10
-  Updated: 2026-11-26T03:23:56Z
+  Updated: 2026-12-01T14:02:58Z
   Vendor: Comfyballs
   Product Type: 
   Availability: Available
@@ -523,7 +523,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 3,390.00 ISK
 - [Black Hipster Comfycel](https://comfyballs.is/products/black-hipster-comfycel): Hipster nærbuxur með flottri hönnun og ótrúleg þægindi í fyrirrúmi, þessar nærbuxur eru gerðar í samráði við óskir kvenna. Hipster er grunnflík með nútímalegu sniði, flottri hönnun sem er einnig mjög hagnýt. Comfycel® -- Extra mjúkar og umhverfisvænar ! Okkar eigið einstaka efni Combed cotton - Combed Cotton er langtrefjuð bómull sem er mýkri og sterkari en hefðbundin bómull, í bland við nýjust kynslóðar Tencel® og Lycra® Einstaklega mjúkt og mjög endingargott. Náttúrulegur raki er fluttur frá húðinni fyrir aukin þægindi. Comfycell dregur meira í sig heldur venjulegur bómull. Eiginleikar Breitt og teygjanlegt mittisband (35 mm) Nærbuxurnar sitja um mjöðmina Ósýnileg mjaðma teygja Þrýstast ekki upp og skerast ekki í húðina Sérsniðnir flatir saumar Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum 47% Cotton / 47% Lyocell / 6% Elastane sku 38-13
-  Updated: 2026-11-30T20:16:59Z
+  Updated: 2026-12-07T11:51:02Z
   Vendor: Comfyballs
   Product Type: hipster nærbuxur
   Availability: Available
@@ -589,7 +589,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 2,790.00 ISK
 - [Black String Comfycel](https://comfyballs.is/products/black-string-comfycel): Elegant nærbuxur, miðlungsháar í mittið með ósýnilegum saum Comfycel® -- Extra mjúkar og umhverfisvænar ! Okkar eigið einstaka efni Combed cotton - Combed Cotton er langtrefjuð bómull sem er mýkri og sterkari en hefðbundin bómull, í bland við nýjust kynslóð Tencel® og Lycra® Einstaklega mjúkt og mjög endingargott. Náttúrulegur raki er fluttur frá húðinni fyrir aukin þægindi. Comfycell dregur meira í sig heldur venjulegur bómull. Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum 47% Cotton / 47% Lyocell / 6% Elastane® sku 39-13
-  Updated: 2026-11-30T15:23:25Z
+  Updated: 2026-12-08T21:13:39Z
   Vendor: Comfyballs
   Product Type: 
   Availability: Available
@@ -631,7 +631,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 1,990.00 ISK
 - [Comfy Black Top Comfycel](https://comfyballs.is/products/comfy-black-top-comfycel-1): Comfy toppur, stillanlegur hlýrar. 35mm teygja. Fullkominn toppur fyrir hversdags notkun Comfycel® -- Extra mjúkt og umhverfisvænt ! Okkar eigið einstaka efni Combed cotton - Combed Cotton er langtrefjuð bómull sem er mýkri og sterkari en hefðbundin bómull, í bland við nýjust kynslóðar Tencel® og Lycra® Einstaklega mjúkt og mjög endingargott. Náttúrulegur raki er fluttur frá húðinni fyrir aukin þægindi. Comfycell dregur meira í sig heldur venjulegur bómull. Loftslagshlutlaus Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum 47% Cotton / 47% Lyocell / 6% Elastane® sku 36-13
-  Updated: 2026-11-30T20:17:01Z
+  Updated: 2026-12-06T23:48:32Z
   Vendor: Comfyballs
   Product Type: toppur
   Availability: Available
@@ -673,7 +673,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 3,790.00 ISK
 - [Svartur bolur Comfycel](https://comfyballs.is/products/svartur-bolur-comfycel): Comfyballs stuttermabolur – hámarks þægindi og stílhreint útlit Við hjá Comfyballs vitum að þægindi skipta máli. Vegna mikillar eftirspurnar bjóðum við nú upp á tengdar vörur eins og stuttermaboli, sokka, jogging buxur, peysur og sundbuxur, oft í takmörkuðu magni. Þessar vörur eru framleiddar úr okkar hágæða Comfycel® efni sem tryggir mýkt, öndun og endingu. Af hverju að velja Comfyballs stuttermabol? Mjúkt og létt efni – einstaklega þægilegt að vera í allan daginn, um helmingi mýkra efni en bómull. Klassískt snið með hringhálsmáli – passar við allt, frá hversdagsfatnaði til íþrótta Stílhreint útlit – virkar sem lykilflík eða sem þægilegt innsta lag, auðvelt að dressa upp með t.d. jakka. Þetta er stuttermabolurinn sem þú nærð alltaf í, hvort sem er í vinnu, frístund eða bara heima að slaka á. Hann er bæði endingargóður og stílhreinn, og hentar vel allt árið um kring. Þægilegt snið, ótrúlega mjúkt efni sem andar. Módelið á myndinni er 185cm og notar L stærð. Fríar póstsendingar yfir 6.000 Loftslagshlutlaus
-  Updated: 2026-11-30T22:16:26Z
+  Updated: 2026-12-06T15:47:07Z
   Vendor: Comfyballs
   Product Type: 
   Availability: Available
@@ -697,7 +697,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 3,990.00 ISK
 - [Sweater Black](https://comfyballs.is/products/sweater-black): Modelið er 189cm og er í stærð Large Peysan er gerð úr mjög mjúku efni og er ótrúlega þægileg, teygja er í hálsmáli og ermum. Flat lock saumur og andar mjög vel. Klassískt snið Frí póstsending yfir 8.000 Loftslagshlutlaus sku 18-31
-  Updated: 2026-11-23T03:23:00Z
+  Updated: 2026-12-06T15:46:06Z
   Vendor: Comfyballs
   Product Type: 
   Availability: Available
@@ -721,7 +721,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 8,490.00 ISK
 - [Comfyballs Fyrir þá sem elska Cotton (6 stk) Long](https://comfyballs.is/products/comfyballs-fyrir-tha-sem-elska-cotton-6-stk-long): Þessi pakki er fyrir þá sem elska bómullar boxera ! Þessi pakki inniheldur Long útgáfuna sem er síðari en Regular Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Þá verður þú að prófa Cotton boxerana frá Comfyballs, hversdags boxerar framleiddir úr mýkstu bómullunni okkar. Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Einnig tilvalin gjöf Pakkinn inniheldur - 6 Boxer nærbuxur 3 stk Ghost Black Cotton 3 stk Navy Tangerine Cotton Cotton92% cotton, 8%Lycra LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúkt og heldur sér á sínum stað
-  Updated: 2026-11-30T23:50:02Z
+  Updated: 2026-12-08T21:13:49Z
   Vendor: Comfyballs
   Product Type: tilboð
   Availability: Available
@@ -835,7 +835,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 17,505.00 ISK
 - [COMFYBALLS FYRIR ÞÁ SEM ELSKA COTTON (6 STK) Regular](https://comfyballs.is/products/comfyballs-fyrir-tha-sem-elska-cotton-6-stk-regular): Þessi pakki er fyrir þá sem elska bómullar boxera ! Þessi pakki inniheldur Regular útgáfuna sem er styttri en Long Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Þá verður þú að prófa Cotton boxerana frá Comfyballs, hversdags boxerar framleiddir úr mýkstu bómullunni okkar. Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Einnig tilvalin gjöf Pakkinn inniheldur - 6 Boxer nærbuxur 3 Navy Tangerine Cotton 3 Ghost Black Cotton Cotton:92% cotton, 8%Lycra LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúkt og heldur sér á sínum stað
-  Updated: 2026-11-30T23:16:03Z
+  Updated: 2026-12-08T19:59:21Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -970,7 +970,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 3,190.00 ISK
 - [Comfy Black Top Comfycel + Black Hipster Comfycel Tilboð](https://comfyballs.is/products/comfy-black-top-comfycel-black-hipster-comfycel-tilbod): Tilboð á Black Top Comfycel og Black Hipster Comfycel Comfy Toppur Stillanlegur hlýrar. 35mm teygja. Fullkominn toppur fyrir hversdags notkun Comfycel® -- Extra mjúkt og umhverfisvænt ! Okkar eigið einstaka efni Einstaklega mjúkt og mjög endingargott. Náttúrulegur raki er fluttur frá húðinni fyrir aukin þægindi. Comfycell dregur meira í sig heldur venjulegur bómull. Comfy Hipster nærbuxur Hipster nærbuxur með flottri hönnun og ótrúleg þægindi í fyrirrúmi, þessar nærbuxur eru gerðar í samráði við óskir kvenna. Hipster er grunnflík með nútímalegu sniði, flottri hönnun sem er einnig mjög hagnýt. Comfycel® -- Extra mjúkar og umhverfisvænar ! Okkar eigið einstaka efni Eiginleikar Breitt og teygjanlegt mittisband (35 mm) Nærbuxurnar sitja um mjöðmina Ósýnileg mjaðma teygja Þrýstast ekki upp og skerast ekki í húðina Sérsniðnir flatir saumar Loftslagshlutlausar Frí póstsending ef pantað er fyrir 6.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum
-  Updated: 2026-11-30T21:26:18Z
+  Updated: 2026-12-07T11:51:17Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1132,7 +1132,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 5,310.00 ISK
 - [White Comfycel](https://comfyballs.is/products/white-comfycel): Comfycel® -- Extra mjúkar og umhverfisvænar ! Okkar eigið einstaka efni Combed cotton - Combed Cotton er langtrefjuð bómull sem er mýkri og sterkari en hefðbundin bómull, í bland við nýjust kynslóðar Tencel® og Lycra® Einstaklega mjúkt og mjög endingargott. Náttúrulegur raki er fluttur frá húðinni fyrir aukin þægindi. Comfycell dregur meira í sig heldur venjulegur bómull. Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira Eiginleikar PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúkt og heldur sér á sínum stað
-  Updated: 2026-11-30T15:36:39Z
+  Updated: 2026-12-07T13:38:09Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1186,7 +1186,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/90-43_front-1200x1200-1-1200x1200.jpg?v=1745424856
     Price: kr 3,990.00 ISK
 - [Ghost Black Cotton Brief (2 stk í pakka)](https://comfyballs.is/products/ghost-black-cotton-brief-2-stk-i-pakka): 2 stykki brief nærbuxur í pakka Cotton -- Hinar fullkomnu hversdags nærbuxur! Ótrúlega þægilegar Brief nærbuxur ! Brief nærbuxurnar eru líka með byltingarkenndu Packagefront® hönnunni Packagefront leiðir búnaðinn okkar áfram og í burtu frá lærunum. Þessar skara framúr öllum öðrum vörumerkjum og tegundum brief nærbuxna. Fullkomar nærbuxur fyrir þá sem vilja styttri nærbuxur. Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Bómullartrefjarnar eru greiddar í gegn áður en þær eru spunnar í þráð, þannig að stuttu trefjarnar og önnur óhreinindi eru fjarlægð. Þetta gerir efnið einstaklega mjúkt en eykur jafnframt endingu þess. Þægilegt mittisband -- Ofurmjúkt og heldur sér á sínum stað LoftslagshlutlausarFrí póstsending ef pantað er fyrir 6.000 eða meira
-  Updated: 2026-11-28T18:28:06Z
+  Updated: 2026-12-02T21:37:56Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1210,7 +1210,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 4,790.00 ISK
 - [Ghost Black Performance Brief (2 stk í pakka)](https://comfyballs.is/products/ghost-black-performance-brief-2-stk-i-pakka): 2 stykki brief Performance nærbuxur í pakka Performance henta einstaklega vel fyrir allar íþróttir og hreyfingu eða bara dags daglega. Mjúkar, léttar og þola erfiðustu æfingar. Ótrúlega þægilegar Brief nærbuxur ! Brief nærbuxurnar eru líka með byltingarkenndu Packagefront® hönnunni Packagefront leiðir búnaðinn okkar áfram og í burtu frá lærunum. Þessar skara framúr öllum öðrum vörumerkjum og tegundum brief nærbuxna. Fullkomar nærbuxur fyrir þá sem vilja styttri nærbuxur. Eiginleikar Sérhannaðar fyrir íþróttir og hreyfingu PackageFront® Þorna mjög fljótt og mjög endingargóðar 84% polyester, 16% Lycra® Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Bómullartrefjarnar eru greiddar í gegn áður en þær eru spunnar í þráð, þannig að stuttu trefjarnar og önnur óhreinindi eru fjarlægð. Þetta gerir efnið einstaklega mjúkt en eykur jafnframt endingu þess. Þægilegt mittisband -- Ofurmjúk og heldur sér á sínum stað
-  Updated: 2026-11-27T13:50:15Z
+  Updated: 2026-12-05T14:41:26Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1234,7 +1234,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 4,790.00 ISK
 - [Leopard Cotton](https://comfyballs.is/products/leopard-cotton): Cotton -- Hinar fullkomnu hversdags nærbuxur! Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúk og heldur sér á sínum stað sku 11-X41
-  Updated: 2026-11-30T15:26:36Z
+  Updated: 2026-12-07T21:41:24Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1318,7 +1318,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 2,390.00 ISK
 - [Hvítur bolur Comfycel](https://comfyballs.is/products/hvitur-bolur-comfycel): Comfyballs stuttermabolur – hámarks þægindi og stílhreint útlit Við hjá Comfyballs vitum að þægindi skipta máli. Vegna mikillar eftirspurnar bjóðum við nú upp á tengdar vörur eins og stuttermaboli, sokka, jogging buxur, peysur og sundbuxur, oft í takmörkuðu magni. Þessar vörur eru framleiddar úr okkar hágæða Comfycel® efni sem tryggir mýkt, öndun og endingu. Af hverju að velja Comfyballs stuttermabol? Mjúkt og létt efni – einstaklega þægilegt að vera í allan daginn, um helmingi mýkra efni en bómull. Klassískt snið með hringhálsmáli – passar við allt, frá hversdagsfatnaði til íþrótta Stílhreint útlit – virkar sem lykilflík eða sem þægilegt innsta lag, auðvelt að dressa upp með t.d. jakka. Þetta er stuttermabolurinn sem þú nærð alltaf í, hvort sem er í vinnu, frístund eða bara heima að slaka á. Hann er bæði endingargóður og stílhreinn, og hentar vel allt árið um kring. Þægilegt snið, ótrúlega mjúkt efni sem andar. Módelið á myndinni er 185cm og notar L stærð. Fríar póstsendingar yfir 8.000 Loftslagshlutlaus
-  Updated: 2026-11-06T18:50:54Z
+  Updated: 2026-12-06T15:34:56Z
   Vendor: Comfyballs
   Product Type: 
   Availability: Available
@@ -1342,7 +1342,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 3,990.00 ISK
 - [Ghost Black Cotton Chilly - extra síðar nærbuxur | Comfyballs](https://comfyballs.is/products/long-ghost-black-cotton-chilly-extra-sidar): Ghost Black Cotton Chilly eru extra síðar bómullarnærbuxur fyrir karla með 23 cm innsaum. Þægilegt snið og PackageFront® fyrir stuðning.
-  Updated: 2026-11-21T10:33:49Z
+  Updated: 2026-12-06T11:19:25Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1351,7 +1351,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 3,890.00 ISK
   - [M / Longer](https://comfyballs.is/products/long-ghost-black-cotton-chilly-extra-sidar?variant=42861087031389)
-    Availability: Available
+    Availability: Not Available
     Price: kr 3,890.00 ISK
   - [L / Longer](https://comfyballs.is/products/long-ghost-black-cotton-chilly-extra-sidar?variant=42861087064157)
     Availability: Available
@@ -1420,7 +1420,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 1,190.00 ISK
 - [Christmas Jingle Cotton](https://comfyballs.is/products/christmas-cotton): Komdu þér í jólaskapið með Jingleballs jóla útgáfunni af Comfyballs, höfum það extra þægilegt um jólin með Comfyballs. Cotton -- Hinar fullkomnu hversdags nærbuxur! Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúk og heldur sér á sínum stað
-  Updated: 2026-11-30T23:50:23Z
+  Updated: 2026-12-08T21:55:08Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1462,7 +1462,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/10-X45.jpg?v=1739458476
     Price: kr 3,890.00 ISK
   - [Regular / XL](https://comfyballs.is/products/christmas-cotton?variant=42900783530077)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/10-X45.jpg?v=1739458476
     Price: kr 3,890.00 ISK
   - [Regular / 2XL](https://comfyballs.is/products/christmas-cotton?variant=42900783562845)
@@ -1474,7 +1474,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/10-X45.jpg?v=1739458476
     Price: kr 3,890.00 ISK
 - [Christmas Jingle String - G strengur - Cotton](https://comfyballs.is/products/christmas-string-g-strengur): Jóla G-strengur Comfy Komdu þér í jólaskapið með jóla útgáfunni frá Comfy, höfum það extra þægilegt um jólin með Comfy. Paraðu þessar við jóla toppinn frá Comfy og að sjálfsögðu tekurðu jóla boxerinn fyrir manninn svo að allir séu í stíl. Ofurmjúkt og létt efni með óaðfinnanlegum saumum. Comfy eru fullkomin nærföt fyrir hvert tækifæri, þessar verða þínar uppáhalds. Flottur G strengur með meðalháu mitti. Strengurinn er með fallegri og hagnýtri hönnun með "Ósýnilegum" saumum. Mjög þægilegar að innan og og stílhrein hönnun að utan. Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum
-  Updated: 2026-11-30T16:47:37Z
+  Updated: 2026-12-08T21:54:57Z
   Vendor: Comfy
   Product Type: nærbuxur
   Availability: Available
@@ -1495,7 +1495,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 2,290.00 ISK
 - [Christmas Jingle Top Cotton](https://comfyballs.is/products/christmas-top-cotton): Komdu þér í jólaskapið með jóla útgáfunni frá Comfy, höfum það extra þægilegt um jólin með Comfy. Paraðu þennann við jóla g-strenginn frá Comfy og að sjálfsögðu tekurðu jóla boxerinn fyrir manninn svo að allir séu í stíl. Ofurmjúkt og létt efni með óaðfinnanlegum saumum. Comfy eru fullkomin nærföt fyrir hvert tækifæri, þessar verða þínar uppáhalds. Þægilegur toppur, stillanlegar axlarólar, 34mm teygjanlegt band. Fullkomið fyrir hversdagsklæðnað sem og fyrir sérstök tilefni. Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum
-  Updated: 2026-11-27T22:50:46Z
+  Updated: 2026-12-08T21:55:05Z
   Vendor: Comfy
   Product Type: toppur
   Availability: Available
@@ -1513,7 +1513,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 3,790.00 ISK
   - [XL](https://comfyballs.is/products/christmas-top-cotton?variant=42900851851357)
-    Availability: Available
+    Availability: Not Available
     Price: kr 3,790.00 ISK
 - [Black Cheetah String Cotton](https://comfyballs.is/products/black-cheetah-string-cotton): Paraðu þessar við Black Panther toppinn frá Comfy og að sjálfsögðu tekurðu Black Panther boxerinn fyrir manninn svo að allir séu í stíl. Ofurmjúkt og létt efni með óaðfinnanlegum saumum. Comfy eru fullkomin nærföt fyrir hvert tækifæri, þessar verða þínar uppáhalds. Flottur G strengur með meðalháu mitti. Strengurinn er með fallegri og hagnýtri hönnun með "Ósýnilegum" saumum. Mjög þægilegar að innan og og stílhrein hönnun að utan. Loftslagshlutlausar Frí póstsending ef pantað er fyrir 6.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum
   Updated: 2026-11-24T04:08:47Z
@@ -1558,7 +1558,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 3,790.00 ISK
 - [Jólapakki karlar Long Sídd](https://comfyballs.is/products/jolapakki-karlar-long-sidd): Komdu þér í jólaskapið með Jingleballs jóla útgáfunni af Comfyballs, höfum það extra þægilegt um jólin með Comfyballs. Tilboðið inniheldur 2 Comfyballs nærbuxur 1X Charcoal Vintage Red Comfycel Long sídd 1X Christmas Cotton Jólanærbuxur (Jingleballs) Long sídd Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® LoftslagshlutlausarFrí póstsending ef pantað er fyrir 6.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúk og heldur sér á sínum stað
-  Updated: 2026-11-30T23:50:46Z
+  Updated: 2026-12-08T21:55:36Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1672,7 +1672,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 6,698.00 ISK
 - [Jólapakki Karlar Regular Sídd](https://comfyballs.is/products/jolapakki-karlar-regular-sidd): Komdu þér í jólaskapið með Jingleballs jóla útgáfunni af Comfyballs, höfum það extra þægilegt um jólin með Comfyballs. Tilboðið inniheldur 2 Comfyballs nærbuxur 1X Charcoal Vintage Red Comfycel Regular sídd 1X Christmas Cotton Jólanærbuxur (Jingleballs) Regular sídd Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® LoftslagshlutlausarFrí póstsending ef pantað er fyrir 6.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúk og heldur sér á sínum stað
-  Updated: 2026-11-30T23:15:49Z
+  Updated: 2026-12-08T17:56:28Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1687,7 +1687,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 6,698.00 ISK
   - [S / XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910602854493)
-    Availability: Available
+    Availability: Not Available
     Price: kr 6,698.00 ISK
   - [S / 2XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910602887261)
     Availability: Available
@@ -1705,7 +1705,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 6,698.00 ISK
   - [M / XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603051101)
-    Availability: Available
+    Availability: Not Available
     Price: kr 6,698.00 ISK
   - [M / 2XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603083869)
     Availability: Available
@@ -1723,7 +1723,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 6,698.00 ISK
   - [L / XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603247709)
-    Availability: Available
+    Availability: Not Available
     Price: kr 6,698.00 ISK
   - [L / 2XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603280477)
     Availability: Available
@@ -1741,7 +1741,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 6,698.00 ISK
   - [XL / XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603444317)
-    Availability: Available
+    Availability: Not Available
     Price: kr 6,698.00 ISK
   - [XL / 2XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603477085)
     Availability: Available
@@ -1759,7 +1759,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 6,698.00 ISK
   - [2XL / XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603640925)
-    Availability: Available
+    Availability: Not Available
     Price: kr 6,698.00 ISK
   - [2XL / 2XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603673693)
     Availability: Available
@@ -1777,7 +1777,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 6,698.00 ISK
   - [3XL / XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603837533)
-    Availability: Available
+    Availability: Not Available
     Price: kr 6,698.00 ISK
   - [3XL / 2XL](https://comfyballs.is/products/jolapakki-karlar-regular-sidd?variant=42910603870301)
     Availability: Available
@@ -1786,7 +1786,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 6,698.00 ISK
 - [Christmas Jingle Toppur og G-Strengur tilboð](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod): Komdu þér í jólaskapið með jóla útgáfunni frá Comfy, höfum það extra þægilegt um jólin með Comfy. Að sjálfsögðu tekurðu jóla boxerinn fyrir manninn svo að allir séu í stíl. Tilboðið inniheldur jóla Topp og G-streng 1X Christmas Top Cotton 1X Christmas String Toppur: Ofurmjúkt og létt efni með óaðfinnanlegum saumum. Comfy eru fullkomin nærföt fyrir hvert tækifæri, þessar verða þínar uppáhalds. Þægilegur toppur, stillanlegar axlarólar, 34mm teygjanlegt band. Fullkomið fyrir hversdagsklæðnað sem og fyrir sérstök tilefni. G-Strengur: Ofurmjúkt og létt efni með óaðfinnanlegum saumum. Flottur G strengur með meðalháu mitti. Strengurinn er með fallegri og hagnýtri hönnun með "Ósýnilegum" saumum. Mjög þægilegar að innan og og stílhrein hönnun að utan. Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum
-  Updated: 2026-11-30T16:47:50Z
+  Updated: 2026-12-08T21:55:21Z
   Vendor: Comfy
   Product Type: nærbuxur
   Availability: Available
@@ -1804,7 +1804,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 5,168.00 ISK
   - [XS / XL](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910706630749)
-    Availability: Available
+    Availability: Not Available
     Price: kr 5,168.00 ISK
   - [S / XS](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910706663517)
     Availability: Available
@@ -1819,7 +1819,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 5,168.00 ISK
   - [S / XL](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910706794589)
-    Availability: Available
+    Availability: Not Available
     Price: kr 5,168.00 ISK
   - [M / XS](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910706827357)
     Availability: Available
@@ -1834,7 +1834,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 5,168.00 ISK
   - [M / XL](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910706958429)
-    Availability: Available
+    Availability: Not Available
     Price: kr 5,168.00 ISK
   - [L / XS](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910706991197)
     Availability: Available
@@ -1849,7 +1849,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 5,168.00 ISK
   - [L / XL](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910707122269)
-    Availability: Available
+    Availability: Not Available
     Price: kr 5,168.00 ISK
   - [XL / XS](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910707155037)
     Availability: Available
@@ -1864,10 +1864,10 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 5,168.00 ISK
   - [XL / XL](https://comfyballs.is/products/jola-toppur-og-g-strengur-tilbod?variant=42910707286109)
-    Availability: Available
+    Availability: Not Available
     Price: kr 5,168.00 ISK
 - [Comfy Sokkar Active Blue](https://comfyballs.is/products/comfy-sokkar-active-blue): Sportleg hönnun með Frotte sóla sem gefur auka þykkt undir fótinn án þess að vera of þykkir til að passa í flesta skó og án þess að þrengja að. Þessir sokkar henta mjög vel fyrir fólk sem stunda hreyfingu eða íþróttir Sokkarnir fara uppað miðjum kálfanum. Þeir eru hannaðir til að styðja vel við og henta betur í íþróttir frekar en venjulegir sokkar. Þú finnur innsaumaða sveigjanlega teygju sem fer um miðfótinn (metatarsus) og þykkari teygjanlegri hluta við hælbeinið. Þetta gefur þér aukinn stuðning og meiri þægindi. Þykkari, sveigjanlegri og þægilegri en sambærilegir sokkar. Þessir sokkar geta hjálpað til við að koma í veg fyrir blöðrur veita auka þrýsting sem getur haft jákvæð áhrif á blóðrásina. 80% Bómull, 18% Pólýester og 2% Elastine Sokkarnir okkar eru ótrúlega þægilegir og fullkomnir fyrir vinnu, skrifstofuna eða leik. Styrktur hæll tryggir langlífann sokk. Þessir sokkar þorna fljótt og eru mjög vandaðir, þeir halda þér vel við hvað sem þú ert að gera ! LoftslagshlutlausirFrí póstsending ef pantað er fyrir 8.000 eða meira
-  Updated: 2026-11-30T17:51:58Z
+  Updated: 2026-12-07T11:39:16Z
   Vendor: Comfyballs
   Product Type: sokkar
   Availability: Available
@@ -1879,10 +1879,10 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 1,190.00 ISK
   - [44-46](https://comfyballs.is/products/comfy-sokkar-active-blue?variant=42951779745885)
-    Availability: Available
+    Availability: Not Available
     Price: kr 1,190.00 ISK
 - [Active Blue Sokkar tilboð (3 stk)](https://comfyballs.is/products/active-blue-sokkar-tilbod-3-stk): Tilboðið inniheldur 3 stk Comfy Sokkar Active Blue 3X Comfy Sokkar Active Blue Sportleg hönnun með Frotte sóla sem gefur auka þykkt undir fótinn án þess að vera of þykkir til að passa í flesta skó og án þess að þrengja að. Þessir sokkar henta mjög vel fyrir fólk sem stunda hreyfingu eða íþróttir Sokkarnir fara uppað miðjum kálfanum. Þeir eru hannaðir til að styðja vel við og henta betur í íþróttir frekar en venjulegir sokkar. Þú finnur innsaumaða sveigjanlega teygju sem fer um miðfótinn (metatarsus) og þykkari teygjanlegri hluta við hælbeinið. Þetta gefur þér aukinn stuðning og meiri þægindi. Þykkari, sveigjanlegri og þægilegri en sambærilegir sokkar. Þessir sokkar geta hjálpað til við að koma í veg fyrir blöðrur veita auka þrýsting sem getur haft jákvæð áhrif á blóðrásina. 80% Bómull, 18% Pólýester og 2% Elastine Sokkarnir okkar eru ótrúlega þægilegir og fullkomnir fyrir vinnu, skrifstofuna eða leik. Styrktur hæll tryggir langlífann sokk. Þessir sokkar þorna fljótt og eru mjög vandaðir, þeir halda þér vel við hvað sem þú ert að gera ! LoftslagshlutlausirFrí póstsending ef pantað er fyrir 8.000 eða meira
-  Updated: 2026-11-30T17:52:06Z
+  Updated: 2026-12-07T11:39:25Z
   Vendor: Comfyballs.is
   Product Type: sokkar
   Availability: Available
@@ -1897,7 +1897,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 2,856.00 ISK
 - [Ghost Black Cotton Raised Waist - hærra mitti | Comfyballs](https://comfyballs.is/products/long-ghost-black-cotton-raised-waist-haerri-i-mittid): Ghost Black Cotton Raised Waist eru mjúkar bómullarnærbuxur með hærra mitti og PackageFront® sem styður og dregur úr núningi.
-  Updated: 2026-11-27T16:31:07Z
+  Updated: 2026-12-07T14:40:48Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1945,7 +1945,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 3,890.00 ISK
 - [Comfyballs Love](https://comfyballs.is/products/comfyballs-valentines-25): Komdu þér í rómantíska gírinn með Comfyballs Love boxernærbuxum okkar! Hannaðar fyrir hámarks þægindi og rómantík. Cotton -- Hinar fullkomnu hversdags nærbuxur! Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúk og heldur sér á sínum stað
-  Updated: 2026-11-23T19:35:07Z
+  Updated: 2026-12-08T11:29:56Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -1999,7 +1999,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/Comfyballsvalentinusargjoffyrirhannthaegilegarnaerbuxur.jpg?v=1739458178
     Price: kr 2,723.00 ISK
 - [Comfy Love Top Cotton](https://comfyballs.is/products/comfy-valentines-25-top-cotton): Komdu þér í rómantíska gírinn með Comfy Love Top! Hannaður fyrir hámarks þægindi og rómantík, fullkominn fyrir sérstök tilefni. Paraðu þennan við Comfy Love strenginn frá Comfy og að sjálfsögðu tekurðu Comfyballs Love boxerinn fyrir manninn svo allir séu í stíl. Ofurmjúkt og létt efni með óaðfinnanlegum saumum. Comfy eru fullkomin nærföt fyrir hvert tækifæri, þessi verða þínar uppáhalds. Þægilegur toppur, stillanlegar axlarólar, 35mm teygjanlegt band. Fullkomið fyrir hversdagsklæðnað sem og fyrir sérstök tilefni. Loftslagshlutlaus Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkur og þægilegur, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. 92 % Cotton / 8% Lycra® Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum
-  Updated: 2026-11-20T10:57:19Z
+  Updated: 2026-12-05T16:03:37Z
   Vendor: Comfy
   Product Type: toppur
   Availability: Available
@@ -2020,7 +2020,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 2,653.00 ISK
 - [Comfy Love String Cotton](https://comfyballs.is/products/comfy-valentines-25-string-cotton): Komdu þér í rómantíska gírinn með Comfy Love String! Hannaður fyrir hámarks þægindi og rómantík, fullkominn fyrir sérstök tilefni. Ofurmjúkt og létt efni með óaðfinnanlegum saumum. Comfy eru fullkomin nærföt fyrir hvert tækifæri, þessar verða þínar uppáhalds. Flottur G strengur með meðalháu mitti. Strengurinn er með fallegri og hagnýtri hönnun með "Ósýnilegum" saumum. Mjög þægilegar að innan og og stílhrein hönnun að utan. Loftslagshlutlausar Frí póstsending ef pantað er fyrir 8.000 eða meira Aðeins er notað hágæða efni fyrir hámarks þægindi og endingu. Ótrúlega mjúkar og þægilegar, Lycra® er í öllum okkar efnisblöndum ásamt alvöru Flat-Lock saumum. Allar Comfy vörur eru hannaðar fyrir hámarks þægindi og hreyfifrelsi. Öll nærfötin eru Oeko-Tex vottuð, að auki loftslagshlutlaus í samvinnu með ClimatePartner GmbH, sem þýðir að búið er að reikna út heildarlosun koltvísýrings þar til varan er komin í hendur viðskiptavina og erum nú að jafna hann með þáttöku í tveimur kolefnisjöfnunarverkefnum
-  Updated: 2026-11-20T10:57:19Z
+  Updated: 2026-12-07T17:59:57Z
   Vendor: Comfyballs
   Product Type: g strengur
   Availability: Available
@@ -2098,7 +2098,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 1,190.00 ISK
 - [White Comfycel bolur + 2 stk Comfycel White nærbuxur](https://comfyballs.is/products/white-comfycel-bolur-2-stk-comfycel-white-naerbuxur): Pakkatilboð á 2 stk White Comfycel nærbuxum og 1 stk Hvítur bolur Comfycel 25% Afsláttur Bæði nærbuxurnar og bolurinn eru framleidd úr okkar eigin einstaka efni, Comfycel® Einstaklega mjúkt og þægilegt efni. LoftslagshlutlaustFrí póstsending ef pantað er fyrir 8.000 eða meira
-  Updated: 2026-11-30T15:37:02Z
+  Updated: 2026-12-07T13:38:18Z
   Vendor: Comfyballs.is
   Product Type: nærbuxur og bolur tilboð
   Availability: Available
@@ -2254,7 +2254,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Not Available
     Price: kr 8,977.00 ISK
 - [Ocean Blue Performance Superlight - léttar nærbuxur | Comfyballs](https://comfyballs.is/products/ocean-blue-performance-sl-superlight): Ocean Blue Performance Superlight eru sérstaklega léttar íþróttanærbuxur úr mesh-efni. Henta við hreyfingu og æfingar.
-  Updated: 2026-11-25T13:09:12Z
+  Updated: 2026-12-08T14:11:56Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -2362,7 +2362,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/comfyballsnaerbuxur_plasmaredlitur_superlight_thaegilegarnaerbuxur_ithrottanaerbuxur_keppnisnaerbuxur_regularsiddnaerbuxur.jpg?v=1746264729
     Price: kr 4,190.00 ISK
 - [Navy Stripe Cotton](https://comfyballs.is/products/navy-stripe-cotton): Cotton -- Hinar fullkomnu hversdags nærbuxur! Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúkt og heldur sér á sínum stað Umhverfisvæn framleiðsla Allar Comfyballs nærbuxur eru Oeko-Tex vottaðar, sem tryggir að engin skaðleg efni séu notuð í framleiðslunni.Að auki eru allar Comfyballs nærbuxur kolefnishlutlausar í samstarfi við ClimatePartner GmbH. Við höfum reiknað út alla kolefnislosun sem verður til frá upphafi framleiðsluferlisins og þar til varan berst til viðskiptavinarins. Þessa losun jöfnum við síðan út með þátttöku í tveimur umhverfisverkefnum sem miða að kolefnisjöfnun.
-  Updated: 2026-11-28T18:10:13Z
+  Updated: 2026-12-07T15:26:35Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -2416,7 +2416,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/comfyballsnaerbuxur_navyblaarmedhvitumrondum_thaegilegarnaerbuxurfyrirkarla_naerbuxurkarlar_regularsidd_vorumynd.jpg?v=1749142287
     Price: kr 2,723.00 ISK
 - [Pitch Black Sundbuxur](https://comfyballs.is/products/pitch-black-sundbuxur): Flottar sundbuxur frá Comfyballs, framleiddar úr efni sem hentar vel í sund og þorna mjög fljótt. Efnið er mjúkt og mjög létt. Sundbuxurnar eru með klassísku sniði sem er hannað með sund í huga. Í mittinu er reim sem auðvelt er að stilla eftir eigin þörfum, á annarri hliðinni er renndur vasi - fullkominn fyrir ýmsa smáhluti, síma, kort, lykla og fleira. Að innanverðu eru sundbuxurnar með innra nærbuxnasniði með PackageFront® tækninni - sem heldur öllu á sínum stað og lyftir búnaðinum frá lærunum. Þetta kemur í veg fyrir óþarfa hitamyndun og veitir aukin þægindi. Sundbuxurnar henta vel fyrir sund, ströndina eða bara á röltinu á Spáni. Flestir karlmenn geta notað 2 stærðir, t.d. ef þú notar stærðina Large í nærbuxum og íþróttabuxum þá er Large stærðin meira aðþrengdara snið og XLarge meira lausara snið. Ef þú ert á milli stærða þá mælum við með að taka stærri stærðina. Hægt er að koma og máta sundbuxurnar í verslun Daría, 1.hæð í Verslunarmiðstöðinni Fjörður Hafnarfirði. Helstu eiginleikar: Sundbuxur Klassískt og þægilegt snið Teygja í mitti með stillanlegri reim Rennilásvasi á vinstri hlið, opinn vasi á hægri hlið og opinn rassvasi Miðlungs sídd Innra stuttbuxnasnið með PackageFront® tækni 100% pólýester LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira
-  Updated: 2026-11-30T15:49:16Z
+  Updated: 2026-12-08T20:35:06Z
   Vendor: Comfyballs
   Product Type: sundbuxur
   Availability: Available
@@ -2426,7 +2426,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/Comfyballssundbuxur_svartarmedrennilasavasa.jpg?v=1746362004
     Price: kr 7,990.00 ISK
   - [M](https://comfyballs.is/products/pitch-black-sundbuxur?variant=43365752963165)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/Comfyballssundbuxur_svartarmedrennilasavasa.jpg?v=1746362004
     Price: kr 7,990.00 ISK
   - [L](https://comfyballs.is/products/pitch-black-sundbuxur?variant=43365752995933)
@@ -2476,7 +2476,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/Comfyballssundbuxur_blaarmedbleikumflamengofuglum_thaegilegarsundbuxurmedrenndumvasa_vorumyndadframan.jpg?v=1746363331
     Price: kr 7,990.00 ISK
 - [Marina Sundbuxur](https://comfyballs.is/products/marina-sundbuxur): Flottar sundbuxur frá Comfyballs, framleiddar úr efni sem hentar vel í sund og þorna mjög fljótt. Efnið er mjúkt og mjög létt. Sundbuxurnar eru með klassísku sniði sem er hannað með sund í huga. Í mittinu er reim sem auðvelt er að stilla eftir eigin þörfum, á annarri hliðinni er renndur vasi - fullkominn fyrir ýmsa smáhluti, síma, kort, lykla og fleira. Að innanverðu eru sundbuxurnar með innra nærbuxnasniði með PackageFront® tækninni - sem heldur öllu á sínum stað og lyftir búnaðinum frá lærunum. Þetta kemur í veg fyrir óþarfa hitamyndun og veitir aukin þægindi. Sundbuxurnar henta vel fyrir sund, ströndina eða bara á röltinu á Spáni. Flestir karlmenn geta notað 2 stærðir, t.d. ef þú notar stærðina Large í nærbuxum og íþróttabuxum þá er Large stærðin meira aðþrengdara snið og XLarge meira lausara snið. Ef þú ert á milli stærða þá mælum við með að taka stærri stærðina. Hægt er að koma og máta sundbuxurnar í verslun Daría, 1.hæð í Verslunarmiðstöðinni Fjörður Hafnarfirði. Helstu eiginleikar: Sundbuxur Klassískt og þægilegt snið Teygja í mitti með stillanlegri reim Rennilásvasi á vinstri hlið, opinn vasi á hægri hlið og opinn rassvasi Miðlungs sídd Innra stuttbuxnasnið með PackageFront® tækni 100% pólýester LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira
-  Updated: 2026-11-23T03:23:06Z
+  Updated: 2026-12-08T21:03:37Z
   Vendor: Comfyballs
   Product Type: sundbuxur
   Availability: Available
@@ -2506,7 +2506,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/Comfyballssundbuxur_marina_sundbuxurmedrennilasavasa_rennilasavasa_vorumyndadframan.jpg?v=1746364273
     Price: kr 7,990.00 ISK
 - [Pitch Black Sundbuxur + Ghost Black Cotton Nærbuxur - Tilboð](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod): Pakkatilboð á 1 stk Pitch Black Sundbuxum og 1 stk Ghost Black Cotton nærbuxum. 20% Afsláttur Sundbuxurnar: Flottar sundbuxur frá Comfyballs, framleiddar úr efni sem hentar vel í sund og þorna mjög fljótt. Efnið er mjúkt og mjög létt. Sundbuxurnar eru með klassísku sniði sem er hannað með sund í huga. Í mittinu er reim sem auðvelt er að stilla eftir eigin þörfum, á annarri hliðinni er renndur vasi - fullkominn fyrir ýmsa smáhluti, síma, kort, lykla og fleira. Að innanverðu eru sundbuxurnar með innra nærbuxnasniði með PackageFront® tækninni - sem heldur öllu á sínum stað og lyftir búnaðinum frá lærunum. Þetta kemur í veg fyrir óþarfa hitamyndun og veitir aukin þægindi. Sundbuxurnar henta vel fyrir sund, ströndina eða bara á röltinu á Spáni. Flestir karlmenn geta notað 2 stærðir, t.d. ef þú notar stærðina Large í nærbuxum og íþróttabuxum þá er Large stærðin meira aðþrengdara snið og XLarge meira lausara snið. Ef þú ert á milli stærða þá mælum við með að taka stærri stærðina. Hægt er að koma og máta sundbuxurnar í verslun Daría, 1.hæð í Verslunarmiðstöðinni Fjörður Hafnarfirði. Helstu eiginleikar: Sundbuxur Klassískt og þægilegt snið Teygja í mitti með stillanlegri reim Rennilásvasi á vinstri hlið, opinn vasi á hægri hlið og opinn rassvasi Miðlungs sídd Innra stuttbuxnasnið með PackageFront® tækni 100% pólýester Nærbuxurnar: Cotton -- Hinar fullkomnu hversdags nærbuxur! Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira
-  Updated: 2026-11-30T22:21:46Z
+  Updated: 2026-12-08T20:35:14Z
   Vendor: Comfyballs
   Product Type: Sundbuxur og nærbuxur tilboð
   Availability: Available
@@ -2548,40 +2548,40 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 9,504.00 ISK
   - [M / Long / S](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207412829)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Long / M](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207445597)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Long / L](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207478365)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Long / XL](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207511133)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Long / 2XL](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207543901)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Long / 3XL](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207576669)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Regular / S](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207609437)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Regular / M](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207642205)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Regular / L](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207674973)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Regular / XL](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207707741)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Regular / 2XL](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207740509)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [M / Regular / 3XL](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207773277)
-    Availability: Available
+    Availability: Not Available
     Price: kr 9,504.00 ISK
   - [L / Long / S](https://comfyballs.is/products/pitch-black-sundbuxur-ghost-black-cotton-naerbuxur-tilbod?variant=43389207806045)
     Availability: Available
@@ -2662,7 +2662,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Availability: Available
     Price: kr 9,504.00 ISK
 - [White Comfycel Bolur + Marina Sundbuxur - Tilboð](https://comfyballs.is/products/white-comfycel-bolur-marina-sundbuxur-tilbod): Pakkatilboð á 1stk White Comfycel bol og 1stk Marina sundbuxum 20% Afsláttur Sundbuxurnar: Flottar sundbuxur frá Comfyballs, framleiddar úr efni sem hentar vel í sund og þorna mjög fljótt. Efnið er mjúkt og mjög létt. Sundbuxurnar eru með klassísku sniði sem er hannað með sund í huga. Í mittinu er reim sem auðvelt er að stilla eftir eigin þörfum, á annarri hliðinni er renndur vasi - fullkominn fyrir ýmsa smáhluti, síma, kort, lykla og fleira. Að innanverðu eru sundbuxurnar með innra nærbuxnasniði með PackageFront® tækninni - sem heldur öllu á sínum stað og lyftir búnaðinum frá lærunum. Þetta kemur í veg fyrir óþarfa hitamyndun og veitir aukin þægindi. Sundbuxurnar henta vel fyrir sund, ströndina eða bara á röltinu á Spáni. Flestir karlmenn geta notað 2 stærðir, t.d. ef þú notar stærðina Large í nærbuxum og íþróttabuxum þá er Large stærðin meira aðþrengdara snið og XLarge meira lausara snið. Ef þú ert á milli stærða þá mælum við með að taka stærri stærðina. Hægt er að koma og máta sundbuxurnar í verslun Daría, 1.hæð í Verslunarmiðstöðinni Fjörður Hafnarfirði. Helstu eiginleikar: Sundbuxur Klassískt og þægilegt snið Teygja í mitti með stillanlegri reim Rennilásvasi á vinstri hlið, opinn vasi á hægri hlið og opinn rassvasi Miðlungs sídd Innra stuttbuxnasnið með PackageFront® tækni 100% pólýester Bolurinn Þessi stuttermabolur er framleiddur úr okkar eigin efni, Comfycel®. Fullkomin hversdags flík sem þú getur t.d. bæði notað sem innra lag eða dressað þig upp með jakka yfir. Módelið á myndinni er 186 cm og notar stærð Medium. Þægilegt snið, ótrúlega mjúkt efni sem andar. Fríar póstsendingar yfir 8.000Loftslagshlutlaus
-  Updated: 2026-11-20T11:02:50Z
+  Updated: 2026-12-08T21:03:50Z
   Vendor: Comfyballs
   Product Type: tilboð
   Availability: Available
@@ -2830,7 +2830,7 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
     Image: https://cdn.shopify.com/s/files/1/0617/2478/6781/files/dokkblaar_ithrottanaerbuxur_performance_naerbuxur_comfyballs_naerbuxur_fyrir_karla_regular_sidd.jpg?v=1761483245
     Price: kr 4,190.00 ISK
 - [Navy No-Show Cotton](https://comfyballs.is/products/navy-no-show-cotton): Fyrir þá sem vilja fljúga undir radar, Navy blue nærbuxur án logo. Cotton -- Hinar fullkomnu hversdags nærbuxur! Cotton er vinsælasta týpan hjá okkur og ekki að ástæðulausu; Comfyballs boxerar eru einstaklega mjúkir, anda vel, lyfta búnaðinum frá lærunum og hafa góða endingu. Þessir boxerar halda þér gangandi á hverjum degi. Við viljum benda á að síddin Long er vinsælli heldur en Regular, Regular hentar vel fyrir þá sem vilja hafa nærbuxurnar aðeins styttri en venjulega nærbuxur. Sjá leiðbeiningar Eiginleikar Hversdags nærbuxur og einnig fyrir allskonar hreyfingu PackageFront® 40mm micropolyester mittisband Mjúkar og einnig mjög sterkar 92% cotton, 8% Lycra® LoftslagshlutlausarFrí póstsending ef pantað er fyrir 8.000 eða meira Lesa meira um Comfyballs PackageFront® -- er lykillinn að einstökum þægindum - heldur búnaðinum þínum á réttum stað og lyftir frá innanverðum lærum. Kemur í veg fyrir óþarfa núning og veitir aukin þægindi. Speedcut -- Allar Comfyballs nærbuxur eru frekar lágar í mittið og örlítið lægri að framan en að aftan, gert fyrir hámarks þægindi og hreyfifrelsi. Ofurmjúk efni -- Aðeins er notað hágæða efni í framleiðslu á Comfyballs, extra mjúkt með Flat-Lock saumum og hámarks öndun. Þægilegt mittisband -- Ofurmjúkt og heldur sér á sínum stað
-  Updated: 2026-11-30T17:22:29Z
+  Updated: 2026-12-08T17:56:28Z
   Vendor: Comfyballs
   Product Type: nærbuxur
   Availability: Available
@@ -2945,79 +2945,79 @@ Comfyballs Ísland - Opinber íslensk netverslun norska nærbuxnamerkisins Comfy
   Updated: 2026-10-21T16:21:53Z
   Total Products: 0
 - [cotton nærbuxur](https://comfyballs.is/collections/cotton-naerbuxur): Mjúkar bómullarnærbuxur fyrir karla frá Comfyballs. Cotton-boxerar með PackageFront® sem dregur úr núningi. Veldu liti, stærðir og síddir.
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 15
 - [Vinsælustu vörurnar](https://comfyballs.is/collections/vinsaelustu-vorurnar): Skoðaðu vinsælustu vörurnar frá Comfyballs. Nærbuxur fyrir karla og nærföt fyrir konur í fjölbreyttum litum og sniðum. Finndu þínar uppáhalds
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 48
 - [COMFYCEL® Nærbuxur](https://comfyballs.is/collections/comfycel-naerbuxur): Skoðaðu Comfycel® boxer-nærbuxur frá Comfyballs. Mjúkt efni með bómull, Tencel® og Lycra®, þægilegt snið og PackageFront®-stuðningur.
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 10
 - [Performance, íþróttanærbuxur](https://comfyballs.is/collections/performance-ithrottanaerbuxur): Léttar og fljótþornandi Performance boxer-nærbuxur fyrir æfingar, hlaup og hreyfingu. PackageFront® veitir stuðning og dregur úr núningi.
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 9
 - [Brief nærbuxur](https://comfyballs.is/collections/brief-naerbuxur): Comfyballs brief nærbuxur fyrir karla. Styttri en boxerar, með háu sniði í fótaopum og PackageFront® tækni sem kemur í veg fyrir núning. Fáanlegar í Cotton og Performance. Frí sending yfir 8.000 kr.
-  Updated: 2026-11-29T12:13:17Z
+  Updated: 2026-12-06T12:11:53Z
   Total Products: 2
 - [Tilboð](https://comfyballs.is/collections/tilbod): Nýttu þér tilboð á Comfyballs nærbuxum og nærfötum. Allt að 30% afsláttur af úrvali pakkatilboða. Hágæða þægindi á góðu verði - verslaðu núna með fríu flutningsgjaldi.
   Updated: 2026-11-23T20:04:42Z
   Total Products: 44
 - [Hipster nærbuxur](https://comfyballs.is/collections/hipster-naerbuxur): Hipster nærbuxur Hipsters eru blanda af tveimur undirfatastílum, bikini og boxer, mjög þægileg snið. Bæði til í Comfycel og Performance útgáfu
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 8
 - [Konur nærföt](https://comfyballs.is/collections/konur-naerfot): Konu nærbuxur frá Comfyballs: þægindi án málamiðlana. Verslaðu toppa og nærbuxur í samstæðum settum. Frí sending yfir 6.000 kr
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 37
 - [String, g strengir](https://comfyballs.is/collections/string-g-strengir): Þægilegir g-strengir fyrir konur frá Comfy. Fáanlegt í Cotton, Comfycel® og Performance efnum. Mjúkir, fallegir og hannaðir fyrir dagleg þægindi. Frí sending yfir 8.000 kr.
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 10
 - [Saumlausar nærbuxur](https://comfyballs.is/collections/saumlausar-naerbuxur): Saumlausar nærbuxur Efnið Þornar mjög fljótt, er mjög mjúkt og ótrúlega létt. Saumlaust er nánast ósýnilegt undir fötum og þrengja hvergi að
   Updated: 2026-11-22T12:12:18Z
   Total Products: 2
 - [Toppar](https://comfyballs.is/collections/toppar): Comfy toppar Þægilegir hversdags toppar
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 7
 - [Comfy fatnaður menn](https://comfyballs.is/collections/comfy-fatnadur-menn): ComfyWear hversdagsfatnaður fyrir karla. Bolir, buxur, sokkar og fleira frá Comfyballs. Þægileg og óformleg kósý föt sem henta bæði heima og úti. Frí sending yfir 8.000 kr
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 21
 - [Karlar nærföt](https://comfyballs.is/collections/karlar-naerfot): Skoðaðu úrval Comfyballs nærbuxna fyrir karla. Cotton, Performance og Comfycel í boði. Einstök PackageFront® tækni fyrir hámarks þægindi. Fríar póstsendingar yfir 8.000 kr.
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 137
 - [Konur tilboð](https://comfyballs.is/collections/konur-tilbod): Skoðaðu tilboð á Comfy nærfötum fyrir konur. Toppar, hipster nærbuxur og G-strengir í pökkum á hagstæðu verði. Finndu þitt uppáhaldssett.
   Updated: 2026-11-23T19:56:24Z
   Total Products: 10
 - [Nýjasta nýtt](https://comfyballs.is/collections/nyjasta-nytt): Nýjar vörur frá Comfyballs: þægilegar nærbuxur og fatnaður fyrir daginn og æfingar. Skoðaðu nýjustu vörurnar. Frí sending yfir 8.000 kr
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 62
 - [gjafabréf](https://comfyballs.is/collections/gjafabref)
   Updated: 2026-10-21T16:21:52Z
   Total Products: 1
 - [Jólavörur](https://comfyballs.is/collections/jolavorur): Jólanærbuxur, toppar og sokkar frá Comfyballs
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 16
 - [Valentínusardagur 25](https://comfyballs.is/collections/valentinusardagur-25): Limited edition Valentínusarlínan frá Comfyballs og Comfy er tilvalin Valentínusargjöf. Gefðu þægilegustu gjöfina í ár !
-  Updated: 2026-11-24T12:12:20Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 16
 - [Outlet - Útsala](https://comfyballs.is/collections/outlet-utsala): Hér færðu þægilegustu nærbuxur í heimi á ótrúlegu verði ! Rýmum fyrir nýjum vörum
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 5
 - [Superlight nærbuxur](https://comfyballs.is/collections/superlight-naerbuxur): Léttustu nærbuxurnar okkar, örtrefja Mesh efni með teygju í 4 áttir, vegur um 135 grömm á hvern fermetra.
-  Updated: 2026-11-15T12:13:49Z
+  Updated: 2026-12-05T12:11:27Z
   Total Products: 2
 - [Sundbuxur](https://comfyballs.is/collections/sundbuxur): Comfyballs sundbuxur - stílhreinar, þægilegar og hannaðar fyrir karla Sundbuxur með PackageFront® tækni, sem veitir aukin þægindi og stuðning þar sem það skiptir mestu máli. Hvort sem þú ert að slaka á við sundlaugina, njóta sólarinnar á ströndinni eða rölta um í bænum á heitum sumardegi – þá finnur þú réttu sundbuxurnar hjá okkur.
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-06T12:11:53Z
   Total Products: 6
 - [Fatnaður Konur](https://comfyballs.is/collections/fatnadur-konur)
   Updated: 2026-10-29T11:13:28Z
   Total Products: 1
 - [Smart Products Filter Index - Do not delete](https://comfyballs.is/collections/smart-products-filter-index-do-not-delete)
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 181
 - [Outlet](https://comfyballs.is/collections/outlet): Skoðaðu Comfyballs outlet útsöluna. Hágæða nærbuxur og nærföt á lækkuðu verði. Takmarkað úrval, þannig að vertu fljót/ur að tryggja þér þína stærð
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-08T12:12:04Z
   Total Products: 13
 - [páskar](https://comfyballs.is/collections/paskar)
-  Updated: 2026-11-30T12:17:12Z
+  Updated: 2026-12-05T12:11:27Z
   Total Products: 5
 
 ## Blogs
