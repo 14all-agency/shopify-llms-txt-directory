@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T15:57:18Z
 - Contact Email: kimberlydwain0@gmail.com
-- Updated At: 2026-12-02T01:19:27.044Z
+- Updated At: 2026-12-09T01:29:42.012Z
 
 ## Products
 
@@ -3176,213 +3176,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_800210db-0edb-46f4-bd31-23178c553027.webp?v=1795059070
     Price: $2,013.99 USD
-- [Upholstered Bed with Pillow Headboard - Plush | Ardelune](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard): Ardelune upholstered bed with pillow headboard: plush pillow headboard. 100% linen or cotton linen blend. Made in the USA. Shop now with free US shipping.
-  Updated: 2026-11-19T19:11:09Z
-  Vendor: Ardelune
-  Product Type: Beds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Drift_Bed_Flax.jpg?v=1795059073
-  - [Twin / Oat](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758167918)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_a2ca7733-7ba0-4bba-9bd4-08ec41acb1f9.webp?v=1795059073
-    Price: $1,829.99 USD
-  - [Twin / Pebble](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758200686)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_01985a27-04bb-4c7a-a791-d01b3d2088a8.webp?v=1795059073
-    Price: $1,829.99 USD
-  - [Twin / Cloud](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758233454)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_35d33506-889f-435d-8c55-af06e0a90261.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Twin / Bark](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758266222)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_e5e61f82-7df8-48f4-b62e-73ceaf5c61f2.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Twin / Dune](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758298990)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_09f6ff66-3d40-4cd0-9fa5-668fa1c53613.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Twin / Bone](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758331758)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_ed3a7057-be47-42b8-849c-aeff7a5a8b58.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Twin / Dried Sage](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758364526)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_0f28f40b-0388-4baf-a8f0-16d7f3de5931.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Twin / Parchment](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758397294)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_1dcc8619-8790-4ccc-8976-eec5326e717c.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Twin / Natural](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758430062)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_939e40ea-05e4-43ff-85ac-97c7bbebfeaa.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Twin / Pewter](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758462830)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_bdb11c3b-c16c-4359-9c22-956dad9f2751.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Twin / Steel](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758495598)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_f41f5713-532d-436b-93f0-67400f9bbd7e.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Twin / Pumice](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758528366)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_17d901e0-176f-47eb-9f65-6015fdab137d.webp?v=1795059073
-    Price: $2,147.99 USD
-  - [Twin / Mushroom](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758561134)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_6c9ce47e-818a-4359-8c9e-d64cd6cf5e3f.webp?v=1795059073
-    Price: $2,147.99 USD
-  - [Twin / Dusty Mauve](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758593902)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_40a77906-2886-4b0d-afb1-8684db1e0b44.webp?v=1795059073
-    Price: $2,147.99 USD
-  - [Twin / Eucalyptus](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758626670)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_94c21e71-742f-439d-933e-108e0427352b.webp?v=1795059073
-    Price: $2,147.99 USD
-  - [Twin / Wave](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758659438)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_496ad2e9-ade4-483c-a35b-8a2400fcd63d.webp?v=1795059073
-    Price: $2,147.99 USD
-  - [Full / Oat](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758692206)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_a2ca7733-7ba0-4bba-9bd4-08ec41acb1f9.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Full / Pebble](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758724974)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_01985a27-04bb-4c7a-a791-d01b3d2088a8.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Full / Cloud](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758757742)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_35d33506-889f-435d-8c55-af06e0a90261.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Full / Bark](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758790510)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_e5e61f82-7df8-48f4-b62e-73ceaf5c61f2.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Full / Dune](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758823278)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_09f6ff66-3d40-4cd0-9fa5-668fa1c53613.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Full / Bone](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758856046)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_ed3a7057-be47-42b8-849c-aeff7a5a8b58.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Full / Dried Sage](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758888814)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_0f28f40b-0388-4baf-a8f0-16d7f3de5931.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Full / Parchment](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758921582)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_1dcc8619-8790-4ccc-8976-eec5326e717c.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Full / Natural](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758954350)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_939e40ea-05e4-43ff-85ac-97c7bbebfeaa.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Full / Pewter](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436758987118)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_bdb11c3b-c16c-4359-9c22-956dad9f2751.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Full / Steel](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759019886)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_f41f5713-532d-436b-93f0-67400f9bbd7e.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Full / Pumice](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759052654)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_17d901e0-176f-47eb-9f65-6015fdab137d.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Full / Mushroom](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759085422)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_6c9ce47e-818a-4359-8c9e-d64cd6cf5e3f.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Full / Dusty Mauve](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759118190)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_40a77906-2886-4b0d-afb1-8684db1e0b44.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Full / Eucalyptus](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759150958)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_94c21e71-742f-439d-933e-108e0427352b.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Full / Wave](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759183726)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_496ad2e9-ade4-483c-a35b-8a2400fcd63d.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Queen / Oat](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759216494)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_a2ca7733-7ba0-4bba-9bd4-08ec41acb1f9.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Queen / Pebble](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759249262)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_01985a27-04bb-4c7a-a791-d01b3d2088a8.webp?v=1795059073
-    Price: $1,956.99 USD
-  - [Queen / Cloud](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759282030)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_35d33506-889f-435d-8c55-af06e0a90261.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Queen / Bark](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759314798)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_e5e61f82-7df8-48f4-b62e-73ceaf5c61f2.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Queen / Dune](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759347566)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_09f6ff66-3d40-4cd0-9fa5-668fa1c53613.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Queen / Bone](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759380334)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_ed3a7057-be47-42b8-849c-aeff7a5a8b58.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Queen / Dried Sage](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759413102)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_0f28f40b-0388-4baf-a8f0-16d7f3de5931.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Queen / Parchment](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759445870)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_1dcc8619-8790-4ccc-8976-eec5326e717c.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [Queen / Natural](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759478638)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_939e40ea-05e4-43ff-85ac-97c7bbebfeaa.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Queen / Pewter](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759511406)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_bdb11c3b-c16c-4359-9c22-956dad9f2751.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Queen / Steel](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759544174)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_f41f5713-532d-436b-93f0-67400f9bbd7e.webp?v=1795059073
-    Price: $2,084.99 USD
-  - [Queen / Pumice](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759576942)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_17d901e0-176f-47eb-9f65-6015fdab137d.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Queen / Mushroom](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759609710)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_6c9ce47e-818a-4359-8c9e-d64cd6cf5e3f.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Queen / Dusty Mauve](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759642478)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_40a77906-2886-4b0d-afb1-8684db1e0b44.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Queen / Eucalyptus](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759675246)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_94c21e71-742f-439d-933e-108e0427352b.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [Queen / Wave](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759708014)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_496ad2e9-ade4-483c-a35b-8a2400fcd63d.webp?v=1795059073
-    Price: $2,275.99 USD
-  - [King / Oat](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759740782)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_a2ca7733-7ba0-4bba-9bd4-08ec41acb1f9.webp?v=1795059073
-    Price: $2,211.99 USD
-  - [King / Pebble](https://ardelune.co.uk/products/upholstered-bed-with-pillow-headboard?variant=68436759773550)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_01985a27-04bb-4c7a-a791-d01b3d2088a8.webp?v=1795059073
-    Price: $2,211.99 USD
-[List Continued](https://ardelune.co.uk/a/llms-agent/llms.txt?shop=fprv3d-4r.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTc5NDAwMTMxNDE1OCwibGFzdF92YWx1ZSI6IjE1Nzk0MDAxMzE0MTU4In0%3D)
+[List Continued](https://ardelune.co.uk/a/llms-agent/llms.txt?shop=fprv3d-4r.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTc5NDAwMTI4MTM5MCwibGFzdF92YWx1ZSI6IjE1Nzk0MDAxMjgxMzkwIn0%3D)
 
 ## Collections
 
@@ -3428,6 +3222,15 @@
     Author: Ardelune
   - [Discover the Art of Blending Solid Wood Furniture with Ardelune Sculptural Acacia Side Table Stool and Stylish Handmade Rugs and Natural Home Decor](https://ardelune.co.uk/blogs/news/discover-the-art-of-blending-solid-wood-furniture-with-ardelune-sculptural-acacia-side-table-stool-and-stylish-handmade-rugs-and-natural-home-decor): Discover the Art of Blending Solid Wood Furniture with Ardelune Sculptural Acacia Side Table Stool and Stylish Handmade Rugs and Natural Home Decor
     Updated: 2026-12-01T11:04:20Z
+    Author: Ardelune
+  - [The Timeless Appeal of Ardelune Clay Vintage Style Hand Knotted Accent Rug and Its Harmony with Handmade Rugs and Solid Wood Furniture](https://ardelune.co.uk/blogs/news/the-timeless-appeal-of-ardelune-clay-vintage-style-hand-knotted-accent-rug-and-its-harmony-with-handmade-rugs-and-solid-wood-furniture): The Timeless Appeal of Ardelune Clay Vintage Style Hand Knotted Accent Rug and Its Harmony with Handmade Rugs and Solid Wood Furniture
+    Updated: 2026-12-02T11:05:40Z
+    Author: Ardelune
+  - [Designing a Cozy Sanctuary with the Ardelune Linden Upholstered Sofa and Handmade Rugs and Natural Home Decor](https://ardelune.co.uk/blogs/news/designing-a-cozy-sanctuary-with-the-ardelune-linden-upholstered-sofa-and-handmade-rugs-and-natural-home-decor): Designing a Cozy Sanctuary with the Ardelune Linden Upholstered Sofa and Handmade Rugs and Natural Home Decor
+    Updated: 2026-12-07T11:04:39Z
+    Author: Ardelune
+  - [Exploring the Sophistication of Ardelune Geometric Hand Knotted Wool Pillow in Aegean with a Cohesive Blend of Handmade Rugs and Natural Home Decor](https://ardelune.co.uk/blogs/news/exploring-the-sophistication-of-ardelune-geometric-hand-knotted-wool-pillow-in-aegean-with-a-cohesive-blend-of-handmade-rugs-and-natural-home-decor): Exploring the Sophistication of Ardelune Geometric Hand Knotted Wool Pillow in Aegean with a Cohesive Blend of Handmade Rugs and Natural Home Decor
+    Updated: 2026-12-08T11:03:36Z
     Author: Ardelune
 
 ## Store Pages
