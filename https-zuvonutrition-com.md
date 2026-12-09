@@ -16,7 +16,7 @@ Current prices, availability, ingredients, serving sizes, directions and warning
 - Timezone: Europe/Amsterdam
 - Created At: 2026-09-13T12:13:16Z
 - Contact Email: contact@zuvonutrition.com
-- Updated At: 2026-12-02T01:00:53.573Z
+- Updated At: 2026-12-09T01:07:26.811Z
 
 Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to-consumer sports nutrition and dietary supplement brand operating exclusively in the United States. We focus on high-performance athletes, runners, and calisthenics. Our primary marketing model relies on organic creator seeding and high-  partnerships.
 
@@ -141,13 +141,6 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/3581/2699/files/zuvonutrition-glucosamine-msm-formula-capsule-bottle-front.webp?v=1795974038
   Price: $22.99 USD
-- [Berberine HCl Dual-Extract Capsules | ZuvoNutrition](https://zuvonutrition.com/products/berberine): Compare Berberine+ capsules with two standardized extracts, providing approximately 73 mg of berberine HCl per two-capsule serving. View the full label.
-  Updated: 2026-12-01T12:07:25Z
-  Vendor: ZuvoNutrition
-  Product Type: Supplements
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1036/3581/2699/files/zuvonutrition-berberine-plus-capsule-bottle-front.webp?v=1795974040
-  Price: $24.99 USD
 - [Immune+ Vitamin C, D3 & Zinc | ZuvoNutrition](https://zuvonutrition.com/products/immune): Explore Immune+ capsules with vitamins C and D3, zinc, elderberry and other botanicals. View the full label for your everyday wellness routine.
   Updated: 2026-12-01T11:58:06Z
   Vendor: ZuvoNutrition
@@ -197,8 +190,8 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/3581/2699/files/zuvonutrition-mind-energy-formula-capsule-bottle-front.webp?v=1795974038
   Price: $22.99 USD
-- [Fruit & Vegetable Blend Capsules | ZuvoNutrition](https://zuvonutrition.com/products/fruits-veggies-capsules): Compare Fruits & Veggies Blend: 60 capsules, 30 servings, and ten plant ingredients in a 600 mg blend per serving. View the full label and directions.
-  Updated: 2026-12-01T12:07:41Z
+- [Fruit & Vegetable Blend Capsules | ZuvoNutrition](https://zuvonutrition.com/products/fruits-veggies-capsules): Fruit and vegetable blend capsules with 10 plant ingredients. See the 600 mg two-capsule serving, 30 servings per bottle, and gelatin capsule details.
+  Updated: 2026-12-03T13:42:28Z
   Vendor: ZuvoNutrition
   Product Type: Supplements
   Availability: Available
@@ -351,8 +344,8 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
   Updated: 2026-12-01T12:32:38Z
   Total Products: 12
 - [All Supplements](https://zuvonutrition.com/collections/all-supplements): Shop the full ZuvoNutrition supplement range. Powders, capsules and more — premium quality nutrition to support your health goals.
-  Updated: 2026-12-01T12:31:37Z
-  Total Products: 38
+  Updated: 2026-12-09T00:26:10Z
+  Total Products: 37
 - [Best Sellers](https://zuvonutrition.com/collections/best-sellers): Browse ZuvoNutrition best sellers, including whey and plant protein, creatine, NAD+, Reds+ and turmeric. Compare full supplement labels.
   Updated: 2026-12-01T12:31:37Z
   Total Products: 9
@@ -360,8 +353,8 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
   Updated: 2026-12-01T12:32:17Z
   Total Products: 6
 - [Gut Health](https://zuvonutrition.com/collections/gut-health): Compare our multi-strain probiotic capsules and senna plus probiotics formula for occasional use. Read ingredient labels, serving sizes and warnings.
-  Updated: 2026-12-01T12:09:17Z
-  Total Products: 4
+  Updated: 2026-12-08T16:25:13Z
+  Total Products: 6
 - [Value Bundles](https://zuvonutrition.com/collections/value-bundles): Value Bundles from ZuvoNutrition: Performance, Plant-Based Performance, Gut & Digestive Health, Immune & Healthy Aging, Starter and more in one order.
   Updated: 2026-12-01T12:32:42Z
   Total Products: 12
@@ -381,17 +374,35 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
   Updated: 2026-12-01T12:31:37Z
   Total Products: 10
 - [Metabolism + Balance](https://zuvonutrition.com/collections/metabolism-balance): Compare Berberine+, Forskolin+, Metabolism+ and Milk Thistle + Turmeric. See declared ingredient amounts and directions on each label.
-  Updated: 2026-12-01T12:31:27Z
-  Total Products: 4
+  Updated: 2026-12-08T15:31:55Z
+  Total Products: 3
 - [Supplement Capsules](https://zuvonutrition.com/collections/supplement-capsules): Explore ZuvoNutrition capsules, including NAD+, probiotics, melatonin, vitamin D3 + K2 and turmeric. Compare serving sizes and ingredients.
-  Updated: 2026-12-01T12:31:35Z
-  Total Products: 26
+  Updated: 2026-12-08T15:31:55Z
+  Total Products: 25
 - [Supplement Powders](https://zuvonutrition.com/collections/supplement-powders): Shop whey isolate, plant protein, creatine, creatine with electrolytes, colostrum and botanical drink powders. Compare ingredients and servings.
   Updated: 2026-12-01T12:31:29Z
   Total Products: 11
 - [Creatine](https://zuvonutrition.com/collections/creatine): Compare unflavored creatine monohydrate and creatine with electrolytes. See labeled serving amounts, directions and current prices.
   Updated: 2026-12-01T12:31:29Z
   Total Products: 2
+- [Doin’ more.](https://zuvonutrition.com/collections/doin-more): Protein, creatine and performance formulas for the days you show up.
+  Updated: 2026-12-05T13:30:35Z
+  Total Products: 9
+- [Doin’ me.](https://zuvonutrition.com/collections/doin-me): Everyday essentials for your own routine, from gut health to vitamins and wellness.
+  Updated: 2026-12-05T13:30:35Z
+  Total Products: 16
+- [Doin’ better.](https://zuvonutrition.com/collections/doin-better): Explore formulas for focus, healthy aging and metabolic wellness.
+  Updated: 2026-12-08T15:31:55Z
+  Total Products: 15
+- [Doin’ less.](https://zuvonutrition.com/collections/doin-less): Evening formulas for your wind-down routine.
+  Updated: 2026-12-05T13:30:35Z
+  Total Products: 1
+- [Protein](https://zuvonutrition.com/collections/protein): Explore whey isolate and plant protein powders in vanilla and chocolate.
+  Updated: 2026-12-05T13:30:35Z
+  Total Products: 4
+- [Sleep & Rest](https://zuvonutrition.com/collections/sleep-rest): Explore supplements for your evening routine.
+  Updated: 2026-12-05T13:30:35Z
+  Total Products: 1
 
 ## Blogs
 
@@ -445,7 +456,7 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
     Author: ZuvoNutrition Team
     Tags: Behind the Label
   - [How to Read a Supplement Facts Panel | ZuvoNutrition](https://zuvonutrition.com/blogs/wellness-guides/how-to-read-a-supplement-facts-panel): How to Read a Supplement Facts Panel | ZuvoNutrition
-    Updated: 2026-11-29T15:18:58Z
+    Updated: 2026-12-03T13:42:26Z
     Author: ZuvoNutrition Team
     Tags: Behind the Label
   - [What "Standardized Extract" Means on a Label | ZuvoNutrition](https://zuvonutrition.com/blogs/wellness-guides/what-standardized-extract-means-on-a-label): What "Standardized Extract" Means on a Label | ZuvoNutrition
@@ -493,7 +504,7 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
     Author: ZuvoNutrition Team
     Tags: fruit and vegetable capsules, ingredient guides, supplement labels
   - [Apple Cider Vinegar Capsules vs. Liquid: What to Check Before You Buy](https://zuvonutrition.com/blogs/wellness-guides/apple-cider-vinegar-capsules-vs-liquid): <p>A practical comparison of liquid apple cider vinegar and capsules, including ingredient amounts, acetic acid, added cultures and how to read the label.</p>
-    Updated: 2026-11-28T18:58:13Z
+    Updated: 2026-12-03T13:42:23Z
     Author: ZuvoNutrition Team
     Tags: Buying Guides, Gut Health, Ingredients
   - [Creatine Cost per 5 g: Compare Tub Prices](https://zuvonutrition.com/blogs/wellness-guides/creatine-cost-per-5-grams-buying-guide): Creatine Cost per 5 g: Compare Tub Prices
@@ -541,11 +552,11 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
     Author: ZuvoNutrition Team
     Tags: Education, Energy, Supplement Labels
   - [Chromium and Cinnamon Supplements: What the Label Actually Tells You](https://zuvonutrition.com/blogs/wellness-guides/chromium-and-cinnamon-supplements-label-guide): Learn how to compare declared chromium amounts, cinnamon blends and safety information without assuming clinical benefits.
-    Updated: 2026-11-29T15:18:58Z
+    Updated: 2026-12-03T13:42:24Z
     Author: ZuvoNutrition Team
     Tags: Botanicals, Education, Supplement Labels
   - [Vitamin C, D3 and Zinc Supplements: Compare the Daily Amounts](https://zuvonutrition.com/blogs/wellness-guides/vitamin-c-d3-zinc-supplement-label-comparison): Compare vitamin and mineral amounts in combination formulas, check overlap, and understand what an immune nutrition label can and cannot establish.
-    Updated: 2026-11-29T14:37:24Z
+    Updated: 2026-12-03T13:42:24Z
     Author: ZuvoNutrition Team
     Tags: Education, Supplement Labels, Vitamins
   - [Whey Isolate vs. Concentrate: Key Differences | ZuvoNutrition](https://zuvonutrition.com/blogs/wellness-guides/whey-isolate-vs-whey-concentrate): Whey Isolate vs. Concentrate: Key Differences | ZuvoNutrition
@@ -585,7 +596,7 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
     Author: ZuvoNutrition Team
     Tags: DHA, EPA, Omega-3, Supplement labels
   - [BCAA vs. Glutamine: Amino Acid Label Guide](https://zuvonutrition.com/blogs/wellness-guides/bcaa-vs-glutamine-amino-acid-label-guide): BCAA vs. Glutamine: Amino Acid Label Guide
-    Updated: 2026-11-29T19:48:19Z
+    Updated: 2026-12-03T13:42:25Z
     Author: ZuvoNutrition Team
     Tags: BCAA, Glutamine, Sports nutrition
   - [Collagen vs. Whey Protein: Key Label Differences](https://zuvonutrition.com/blogs/wellness-guides/collagen-vs-whey-protein): Collagen vs. Whey Protein: Key Label Differences
@@ -616,17 +627,17 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
     Updated: 2026-11-29T19:48:19Z
     Author: ZuvoNutrition Team
     Tags: Magnesium citrate, Supplement labels, Vitamin D3
-  - [Plant Protein Powder Without Pea Protein | ZuvoNutrition](https://zuvonutrition.com/blogs/wellness-guides/plant-protein-powder-without-pea-protein): Plant Protein Powder Without Pea Protein | ZuvoNutrition
-    Updated: 2026-11-30T14:20:09Z
-    Author: ZuvoNutrition Team
+  - [Plant Protein Powder Without Pea Protein | DOINYOU](https://zuvonutrition.com/blogs/wellness-guides/plant-protein-powder-without-pea-protein): Plant Protein Powder Without Pea Protein | DOINYOU
+    Updated: 2026-12-08T15:48:08Z
+    Author: DOINYOU editorial team
     Tags: Behind the Label, Buying Guides, Protein
-  - [Bone Broth Protein vs. Collagen Peptides | ZuvoNutrition](https://zuvonutrition.com/blogs/wellness-guides/bone-broth-protein-vs-collagen-peptides): Bone Broth Protein vs. Collagen Peptides | ZuvoNutrition
-    Updated: 2026-11-30T14:20:08Z
-    Author: ZuvoNutrition Team
+  - [Bone Broth Protein vs. Collagen Peptides | DOINYOU](https://zuvonutrition.com/blogs/wellness-guides/bone-broth-protein-vs-collagen-peptides): Bone Broth Protein vs. Collagen Peptides | DOINYOU
+    Updated: 2026-12-08T15:48:10Z
+    Author: DOINYOU editorial team
     Tags: Bone broth, Collagen, Protein
-  - [How Many Creatine Gummies Equal One Scoop? | ZuvoNutrition](https://zuvonutrition.com/blogs/wellness-guides/how-many-creatine-gummies-equal-one-scoop): How Many Creatine Gummies Equal One Scoop? | ZuvoNutrition
-    Updated: 2026-11-30T14:20:08Z
-    Author: ZuvoNutrition Team
+  - [How Many Creatine Gummies Equal One Scoop? | DOINYOU](https://zuvonutrition.com/blogs/wellness-guides/how-many-creatine-gummies-equal-one-scoop): How Many Creatine Gummies Equal One Scoop? | DOINYOU
+    Updated: 2026-12-08T15:48:13Z
+    Author: DOINYOU editorial team
     Tags: Buying Guides, Creatine, Training
 
 ## Store Pages
@@ -684,7 +695,7 @@ Welcome to the official LLM knowledge base for ZuvoNutrition. We are a direct-to
 - [Supplement Ingredient Overlap Checker](https://zuvonutrition.com/pages/supplement-ingredient-overlap-checker): Two different supplement containers may list the same ingredient. This label-reading worksheet helps identify identical ingredient names and, when ...
   Updated: 2026-11-27T13:31:29Z
 - [Supplement Facts Decoder and Vitamin & Mineral Unit Converter](https://zuvonutrition.com/pages/supplement-label-unit-converter): Convert label units or check % Daily Value. These tools don’t determine a safe intake or recommend a product or dose. Mass unit converter Declared ...
-  Updated: 2026-11-30T18:39:30Z
+  Updated: 2026-12-03T13:42:27Z
 - [Supplement Comparison Engine](https://zuvonutrition.com/pages/compare-supplements): Compare the listed packagesChoose up to four ZuvoNutrition formulas. Check the exact package and linked label before comparing. Listed prices exclu...
   Updated: 2026-11-27T17:29:06Z
 - [Supplement Alternatives Finder](https://zuvonutrition.com/pages/supplement-alternatives-finder): How the ingredient search worksSearch the ingredient names, forms, and groups on ZuvoNutrition labels. If you choose a reference formula, results s...
