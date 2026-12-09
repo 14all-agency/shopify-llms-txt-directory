@@ -6,7 +6,7 @@
 - Timezone: Pacific/Pago_Pago
 - Created At: 2026-10-16T11:33:08Z
 - Contact Email: kathrynfig1392@outlook.com
-- Updated At: 2026-12-02T01:21:37.331Z
+- Updated At: 2026-12-09T01:39:36.211Z
 
 ## Products
 
@@ -23,40 +23,39 @@
     Availability: Available
     Price: $19.99 USD
 - [Cat Litter Trapping Mat – Anti-Tracking Litter Catcher for a Cleaner Home](https://tailkindco.com/products/cat-litter-trapping-mat): Keep Litter Where It Belongs A cleaner space starts right outside the litter box. The PSUQ Cat Litter Trapping Mat is designed to help catch loose litter as your cat steps out of the litter box. It provides a dedicated surface around your cat's litter area, helping reduce scattered litter and making everyday cleanup easier. With a practical design for daily use, it helps keep the area around your litter box looking tidier while giving your cat a convenient place to step. Designed for Everyday Litter Control Helps Catch Loose Litter Designed to collect litter that may stick to your cat's paws and fall as they leave the litter box. Helps Reduce Litter Tracking Creates a designated area to help minimize the spread of loose litter around your home. A Cleaner Litter Box AreaHelps keep scattered litter more contained, making the surrounding floor easier to maintain. Practical Everyday Use Place it in front of or around your cat's litter box as part of your regular cleaning routine. Product Details Product Type: Cat Litter Trapping Mat Category: Cat Cleaning Accessories Main Purpose: Litter Tracking Control Suitable For: Cats and Cat Litter Areas A Little Less Mess, A Little More Comfort Make litter box cleanup easier and keep your cat's everyday space looking neat with a practical litter-trapping mat.
-  Updated: 2026-11-26T06:27:48Z
+  Updated: 2026-12-07T08:39:02Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/28d015d04471e7934f7dba76e9997f9d.jpg?v=1795442771
-  Price: $59.99 USD
+  Price: $29.80 USD
 - [Center Console Dog Seat for Small Dogs | tailkindco](https://tailkindco.com/products/tailkindco-console-dog-seat): Discover the tailkindco center-console dog seat for small dogs. A compact car seat with a removable cushion, gingham liner, side pocket and adjustable attachment straps.
-  Updated: 2026-12-02T01:18:27Z
+  Updated: 2026-12-07T15:29:07Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/03_7a7d8e85-972a-4ed5-a2af-406edf9b3449.webp?v=1795442774
   - [Black](https://tailkindco.com/products/tailkindco-console-dog-seat?variant=68358442778773)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/01_15e1aaa8-eecc-42c7-b327-1870673b7317.webp?v=1795442773
-    Price: $39.99 USD
+    Price: $36.80 USD
   - [Gray](https://tailkindco.com/products/tailkindco-console-dog-seat?variant=68358442811541)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/02_5f7caab6-59b9-4032-b090-22b4cb1d8efd.webp?v=1795442773
-    Price: $39.99 USD
-- [Foldable Cozy Pet Tent Bed](https://tailkindco.com/products/foldable-pet-tent-bed): Their Own Little Hideaway Give your small pet a cozy place that feels like their own. The Foldable Pet Tent Bed pairs a sheltered dome shape with an easy-to-enter arched doorway and a padded resting spot—ready for quiet moments in your home. A Cozy Corner, Just for Them If your pet gravitates toward tucked-away spots, this little tent offers an inviting place to curl up. The front opening lets them step in and out freely, while the raised sides create a more sheltered resting space. Sheltered, with Room to Breathe The tent’s curved shape creates a snug nook. A rear mesh panel adds ventilation, so the inside does not feel completely closed in. A Soft Spot to Settle In The matching padded floor gives small pets a comfortable place to rest, lounge, and watch the room from their own corner. A Simple Setup for Their Space The lightweight tent uses curved support rods to hold its dome shape. Place it on a flat, dry indoor surface where your pet already likes to relax. Choose Their Color Pick Green Warm or Orange Warm. Both options are the same M size, recommended for pets up to 5.5 lb (2.5 kg). Please check your pet’s body length and preferred sleeping position before ordering. Product Details Style: Foldable dome-style pet tent bed Available size: M only Recommended pet weight: Up to 5.5 lb (2.5 kg) Available colors: Green Warm and Orange Warm Design: Arched entrance, padded resting floor, rear mesh panel, curved support rods Suggested placement: Flat, dry indoor surface Frequently Asked Questions Will it fit my cat? This listing offers size M for pets up to 5.5 lb. Please compare the tent with your pet’s length and how much room they like when curled up; weight alone cannot guarantee fit. Which colors can I choose? Green Warm and Orange Warm are the two available options. Is the tent completely enclosed? No. It has an open arched doorway and a rear mesh panel. Make a little room for their favorite new spot. Choose Green Warm or Orange Warm and give your small pet a cozy corner of their own.
-  Updated: 2026-11-26T06:26:58Z
+    Price: $36.80 USD
+- [Foldable Cozy Pet Tent Bed](https://tailkindco.com/products/cat-tent-bed): Their Own Little Hideaway Give your small pet a cozy place that feels like their own. The Foldable Pet Tent Bed pairs a sheltered dome shape with an easy-to-enter arched doorway and a padded resting spot—ready for quiet moments in your home. A Cozy Corner, Just for Them If your pet gravitates toward tucked-away spots, this little tent offers an inviting place to curl up. The front opening lets them step in and out freely, while the raised sides create a more sheltered resting space. Sheltered, with Room to Breathe The tent’s curved shape creates a snug nook. A rear mesh panel adds ventilation, so the inside does not feel completely closed in. A Soft Spot to Settle In The matching padded floor gives small pets a comfortable place to rest, lounge, and watch the room from their own corner. A Simple Setup for Their Space The lightweight tent uses curved support rods to hold its dome shape. Place it on a flat, dry indoor surface where your pet already likes to relax. Choose Their Color Pick Green Warm or Orange Warm. Both options are the same M size, recommended for pets up to 5.5 lb (2.5 kg). Please check your pet’s body length and preferred sleeping position before ordering. Product Details Style: Foldable dome-style pet tent bed Available size: M only Recommended pet weight: Up to 5.5 lb (2.5 kg) Available colors: Green Warm and Orange Warm Design: Arched entrance, padded resting floor, rear mesh panel, curved support rods Suggested placement: Flat, dry indoor surface Frequently Asked Questions Will it fit my cat? This listing offers size M for pets up to 5.5 lb. Please compare the tent with your pet’s length and how much room they like when curled up; weight alone cannot guarantee fit. Which colors can I choose? Green Warm and Orange Warm are the two available options. Is the tent completely enclosed? No. It has an open arched doorway and a rear mesh panel. Make a little room for their favorite new spot. Choose Green Warm or Orange Warm and give your small pet a cozy corner of their own.
+  Updated: 2026-12-07T08:44:15Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LOGO_7.jpg?v=1795442775
-  - [Green Warm / M  (UP to 5.5 lbs)](https://tailkindco.com/products/foldable-pet-tent-bed?variant=68358444482709)
+  - [Green Warm / M  (UP to 5.5 lbs)](https://tailkindco.com/products/cat-tent-bed?variant=68358444482709)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LOGO_1.jpg?v=1795442775
-    Price: $69.99 USD
-  - [Orange Warm / M  (UP to 5.5 lbs)](https://tailkindco.com/products/foldable-pet-tent-bed?variant=68358444515477)
+    Price: $29.80 USD
+  - [Orange Warm / M  (UP to 5.5 lbs)](https://tailkindco.com/products/cat-tent-bed?variant=68358444515477)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LOGO_2.jpg?v=1795442775
-    Price: $69.99 USD
+    Price: $29.80 USD
 - [No-Spill Pet Water Bowl](https://tailkindco.com/products/floating-pet-water-bowl): A Cleaner Way for Pets to Drink Make everyday hydration a little less messy. The PSUQ Floating Pet Water Bowl is designed to help reduce splashing and water spills during everyday drinking. Its floating drinking plate helps control the amount of water available at the surface, allowing cats and dogs to drink at a more controlled pace. With its raised bowl design and practical structure, it provides a convenient drinking space while helping keep the surrounding floor cleaner. Designed for Everyday Hydration Floating Drinking Plate The floating plate helps regulate water movement at the surface, making drinking more controlled and helping reduce splashing. Anti-Splash Design Designed to help minimize water splashes and spills around your pet's drinking area. Helps Keep Your Pet's Mouth Drier The controlled drinking surface may help reduce excessive water contact around your pet's mouth while drinking. Raised Bowl Structure The elevated bowl design provides a dedicated drinking space for everyday use. Suitable for Cats & Dogs A practical hydration accessory for households with cats and dogs. Four Color Options Choose from four colors to complement your home and your pet's everyday essentials: Pink Blue Gray White Product Details Product Type: Floating Pet Water Bowl Design: Floating Drinking Plate Available Colors: Pink, Blue, Gray, White Suitable For: Cats and Dogs Usage: Everyday Pet Drinking A Little Less Splash, A Cleaner Drinking Area Make your pet's daily drinking routine more convenient with a thoughtfully designed floating water bowl.
   Updated: 2026-11-26T06:26:51Z
   Vendor: tailkindco
@@ -102,46 +101,46 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/01-main-ad-en.jpg?v=1795442781
   Price: $19.99 USD
-- [Portable Plush Cat Cave Bed – Cozy Semi-Enclosed Pet Hideaway](https://tailkindco.com/products/portable-plush-cat-cave-bed-cozy-semi-enclosed-pet-hideaway): A Little Hideaway. A Softer Day. Give your pet a cozy corner of their own with the Portable Pet Cave Bed—a covered, plush-lined retreat for curling up at home. Does Your Pet Always Find the Most Sheltered Spot? Curling up beneath your blankets. Turning a quiet corner into their favorite nap spot. Choosing a snug nook over an open cushion. If your pet enjoys tucked-away spaces, a covered bed gives them a dedicated place to settle without borrowing yours. Meet Their New Favorite Nook This portable pet cave bed combines a soft fabric dome with a plush-lined interior and a generous open entrance. Your pet can curl up inside while still keeping an eye on the room. Softness Around Every Curl The fluffy lining and padded resting area create a cozy nest for everyday naps. Green and Red feature cream-colored lining, while Grey has a dark lining with a mixed gray-and-black fluffy rim. A Cozy Corner That Moves With Your Routine Use the fabric top handle to move the empty bed from the living room to a quiet bedroom corner. Set it down on a stable indoor surface and let your pet explore at their own pace. The handle is for moving the empty bed. This is a resting bed, not a pet carrier. Make It Their Own Shape: Gently reshape the bed after unpacking and fluff the lining. Place: Choose a quiet, dry indoor spot on a stable floor. Introduce: Let your pet sniff and explore without forcing them inside. Maintain: Remove loose fur regularly. Follow the attached care label before washing.
-  Updated: 2026-11-26T06:28:03Z
+- [Portable Plush Cat Cave Bed – Cozy Semi-Enclosed Pet Hideaway](https://tailkindco.com/products/dog-bed): A Little Hideaway. A Softer Day. Give your pet a cozy corner of their own with the Portable Pet Cave Bed—a covered, plush-lined retreat for curling up at home. Does Your Pet Always Find the Most Sheltered Spot? Curling up beneath your blankets. Turning a quiet corner into their favorite nap spot. Choosing a snug nook over an open cushion. If your pet enjoys tucked-away spaces, a covered bed gives them a dedicated place to settle without borrowing yours. Meet Their New Favorite Nook This portable pet cave bed combines a soft fabric dome with a plush-lined interior and a generous open entrance. Your pet can curl up inside while still keeping an eye on the room. Softness Around Every Curl The fluffy lining and padded resting area create a cozy nest for everyday naps. Green and Red feature cream-colored lining, while Grey has a dark lining with a mixed gray-and-black fluffy rim. A Cozy Corner That Moves With Your Routine Use the fabric top handle to move the empty bed from the living room to a quiet bedroom corner. Set it down on a stable indoor surface and let your pet explore at their own pace. The handle is for moving the empty bed. This is a resting bed, not a pet carrier. Make It Their Own Shape: Gently reshape the bed after unpacking and fluff the lining. Place: Choose a quiet, dry indoor spot on a stable floor. Introduce: Let your pet sniff and explore without forcing them inside. Maintain: Remove loose fur regularly. Follow the attached care label before washing.
+  Updated: 2026-12-07T08:43:20Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/01-bpt-portable-pet-cave-hero_170f31c2-579d-4652-b654-4d6ce7363637.jpg?v=1795442783
-  - [M · 15.7x11.8 in / green](https://tailkindco.com/products/portable-plush-cat-cave-bed-cozy-semi-enclosed-pet-hideaway?variant=68358448742549)
+  - [M · 15.7x11.8 in / green](https://tailkindco.com/products/dog-bed?variant=68358448742549)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/05-bpt-portable-pet-cave-green.jpg?v=1795442783
-    Price: $59.99 USD
-  - [M · 15.7x11.8 in / grey](https://tailkindco.com/products/portable-plush-cat-cave-bed-cozy-semi-enclosed-pet-hideaway?variant=68358448775317)
+    Price: $29.80 USD
+  - [M · 15.7x11.8 in / grey](https://tailkindco.com/products/dog-bed?variant=68358448775317)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/06-bpt-portable-pet-cave-gray.jpg?v=1795442783
-    Price: $59.99 USD
-  - [L · 17.7x15.7 in / green](https://tailkindco.com/products/portable-plush-cat-cave-bed-cozy-semi-enclosed-pet-hideaway?variant=68358448808085)
+    Price: $29.80 USD
+  - [L · 17.7x15.7 in / green](https://tailkindco.com/products/dog-bed?variant=68358448808085)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/05-bpt-portable-pet-cave-green.jpg?v=1795442783
-    Price: $69.99 USD
-  - [L · 17.7x15.7 in / grey](https://tailkindco.com/products/portable-plush-cat-cave-bed-cozy-semi-enclosed-pet-hideaway?variant=68358448840853)
+    Price: $39.80 USD
+  - [L · 17.7x15.7 in / grey](https://tailkindco.com/products/dog-bed?variant=68358448840853)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/06-bpt-portable-pet-cave-gray.jpg?v=1795442783
-    Price: $69.99 USD
-- [Sisal Cat Sofa Scratching Bed](https://tailkindco.com/products/kolant-sisal-sofa-bed): A Refined Space for Scratching, Lounging & Relaxing Give your cat a dedicated space that feels just as considered as the rest of your home. Designed with a soft, rounded silhouette and a warm neutral finish, this elevated cat lounge combines a comfortable resting area with a textured central surface for everyday scratching. Its gently raised plush sides create a cozy, enclosed feel, while the low-profile legs lift the design slightly above the floor. More than just a scratching accessory, its understated appearance makes it a natural addition to thoughtfully styled living spaces. Designed with Comfort & Style in Mind Soft, Rounded Bolster SidesThe generously raised perimeter creates a cozy lounging space where cats can curl up, stretch out, and relax. Textured Central SurfaceThe woven-texture center provides a distinct surface for cats to explore and scratch as part of their daily routine. Elevated Base DesignShort, sturdy-looking support legs give the lounge a raised profile and a more furniture-inspired appearance. Warm, Neutral AestheticThe soft beige finish and simple oval shape complement a variety of home interiors without drawing unnecessary attention. A Dedicated Space for Your CatA thoughtfully designed place for everyday lounging, resting, and scratching. Product Details Product Type: Elevated Cat Scratcher Lounge Shape: Oval Color: Beige Design: Raised Plush Bolster with Textured Center Base: Elevated Leg Design Price: $299.99 A comfortable corner of their own, designed to look at home in yours.
-  Updated: 2026-11-26T07:01:32Z
+    Price: $39.80 USD
+- [Sisal Cat Sofa Scratching Bed](https://tailkindco.com/products/cat-scratcher-sofa-bed): A Refined Space for Scratching, Lounging & Relaxing Give your cat a dedicated space that feels just as considered as the rest of your home. Designed with a soft, rounded silhouette and a warm neutral finish, this elevated cat lounge combines a comfortable resting area with a textured central surface for everyday scratching. Its gently raised plush sides create a cozy, enclosed feel, while the low-profile legs lift the design slightly above the floor. More than just a scratching accessory, its understated appearance makes it a natural addition to thoughtfully styled living spaces. Designed with Comfort & Style in Mind Soft, Rounded Bolster SidesThe generously raised perimeter creates a cozy lounging space where cats can curl up, stretch out, and relax. Textured Central SurfaceThe woven-texture center provides a distinct surface for cats to explore and scratch as part of their daily routine. Elevated Base DesignShort, sturdy-looking support legs give the lounge a raised profile and a more furniture-inspired appearance. Warm, Neutral AestheticThe soft beige finish and simple oval shape complement a variety of home interiors without drawing unnecessary attention. A Dedicated Space for Your CatA thoughtfully designed place for everyday lounging, resting, and scratching. Product Details Product Type: Elevated Cat Scratcher Lounge Shape: Oval Color: Beige Design: Raised Plush Bolster with Textured Center Base: Elevated Leg Design Price: $299.99 A comfortable corner of their own, designed to look at home in yours.
+  Updated: 2026-12-07T08:44:33Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/O1CN01wsLxk41UpHRo08JsU__2215188272566-0-cib_jpg.webp?v=1795442784
-  - [Beige](https://tailkindco.com/products/kolant-sisal-sofa-bed?variant=68358449037461)
+  - [Beige](https://tailkindco.com/products/cat-scratcher-sofa-bed?variant=68358449037461)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/4d90e438a7618c3a9271635a2bec16b1.jpg?v=1795442784
-    Price: $299.99 USD
-  - [grey](https://tailkindco.com/products/kolant-sisal-sofa-bed?variant=68358449070229)
+    Price: $49.80 USD
+  - [grey](https://tailkindco.com/products/cat-scratcher-sofa-bed?variant=68358449070229)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/tailkindco-sisal-grey-clean.png?v=1795676460
-    Price: $299.99 USD
-  - [green](https://tailkindco.com/products/kolant-sisal-sofa-bed?variant=68358449102997)
+    Price: $49.80 USD
+  - [green](https://tailkindco.com/products/cat-scratcher-sofa-bed?variant=68358449102997)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/c3e72cc2414bf2f950dc3cfbfcd6c04f.jpg?v=1795442784
-    Price: $299.99 USD
+    Price: $49.80 USD
 - [3.8L Gravity Pet Water Dispenser | tailkindco](https://tailkindco.com/products/3-8l-gravity-pet-water-dispenser): Shop the tailkindco 3.8L gravity pet water dispenser in three colors. A no-electricity, easy-to-clean waterer for cats and small, medium or large dogs.
   Updated: 2026-12-01T17:34:31Z
   Vendor: tailkindco
@@ -540,15 +539,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/wan25ai-image-edit-671c2733787b4ee9b49f18fc784db632-1.jpg?v=1795442795
     Price: $29.99 USD
-- [Peek-a-Paw](https://tailkindco.com/products/wooden-whack-a-mole-cat-toy): A wooden whack-a-mole game with plush mice. Press a paw-shaped lever to make a mouse pop up, then let your pet try under supervision. Choose Medium (5 holes) or Large (8 holes). Manual play. No batteries required.
-  Updated: 2026-11-25T20:04:58Z
+- [Peek-a-Paw](https://tailkindco.com/products/cat-toys): A wooden whack-a-mole game with plush mice. Press a paw-shaped lever to make a mouse pop up, then let your pet try under supervision. Choose Medium (5 holes) or Large (8 holes). Manual play. No batteries required.
+  Updated: 2026-12-07T08:42:27Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ag_mole_01.jpg?v=1795594136
-  Price: $39.00 USD
+  Price: $49.80 USD
 - [Adjustable Dog Ear Muffs S–L | tailkindco](https://tailkindco.com/products/adjustable-dog-ear-muffs): Shop tailkindco adjustable dog ear muffs in Blue, Gray or Orange, sizes S–L. Soft neoprene construction, breathable coverage and thickened noise-reducing padding.
-  Updated: 2026-11-26T06:28:08Z
+  Updated: 2026-12-02T08:17:28Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
@@ -590,7 +589,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/5ae190b019a240d57de72e040bd12313.jpg?v=1795594729
     Price: $19.99 USD
 - [Christmas Dog Toy 3-Piece Set | tailkindco](https://tailkindco.com/products/christmas-dog-toy-3-piece-set): Shop the tailkindco Christmas dog toy 3-piece set in Santa or Snowman styles. Each set includes a plush toy, tennis ball and knotted chew rope.
-  Updated: 2026-11-29T01:49:21Z
+  Updated: 2026-12-02T08:17:28Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
@@ -604,7 +603,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8e81ace457c6e8661e2b1ad6f1960eca.jpg?v=1795597024
     Price: $19.99 USD
 - [Pet Birthday Hat & Bib Set | tailkindco](https://tailkindco.com/products/pet-birthday-hat-bib-set): Celebrate your cat or dog with the tailkindco A07D birthday set, including a matching cone hat and bib. Available in eight coordinated colors.
-  Updated: 2026-11-29T01:48:32Z
+  Updated: 2026-12-02T08:17:28Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
@@ -635,7 +634,7 @@
     Availability: Available
     Price: $9.99 USD
 - [Six-Light Dog Stomp Ball | Interactive Disc & Bounce Toy](https://tailkindco.com/products/six-light-shape-shifting-dog-stomp-ball): Give your dog a new kind of bounce. This six-light interactive toy switches from a wide disc into a bouncing ball, creating a fresh target to chase and investigate. Available in five colors from tailkindco.
-  Updated: 2026-11-29T01:47:52Z
+  Updated: 2026-12-02T08:17:28Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
@@ -660,12 +659,144 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ee91150a6edc172cd7cb34f00ac6ea9c.png?v=1795873667
     Price: $19.99 USD
+- [Soft Console Pet Bed for Small Dogs & Cats | Tailkindco](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats): Give your small dog or cat a soft, cushioned spot on compatible car center consoles. Choose from five colors and two sizes at Tailkindco.
+  Updated: 2026-12-03T06:09:37Z
+  Vendor: tailkindco
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f69edc1c51f9e6dfd4a304c54e036956.png?v=1796218767
+  - [Black Stripe / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664752277)
+    Availability: Available
+    Price: $49.99 USD
+  - [Champagne / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664785045)
+    Availability: Available
+    Price: $49.99 USD
+  - [Washed Blue / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664817813)
+    Availability: Available
+    Price: $49.99 USD
+  - [Light Gray / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664850581)
+    Availability: Available
+    Price: $39.99 USD
+  - [Coffee / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664883349)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6233bbc3687679fe20a76026a8ad365b.png?v=1796218839
+    Price: $39.99 USD
+  - [Black Stripe / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664916117)
+    Availability: Available
+    Price: $49.99 USD
+  - [Champagne / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664948885)
+    Availability: Available
+    Price: $49.99 USD
+  - [Washed Blue / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664981653)
+    Availability: Available
+    Price: $49.99 USD
+  - [Light Gray / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472665014421)
+    Availability: Available
+    Price: $39.99 USD
+  - [Coffee / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472665047189)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6233bbc3687679fe20a76026a8ad365b.png?v=1796218839
+    Price: $39.99 USD
+- [Muscle Arm Pet Costume & Funny Photo Prop | Tailkindco](https://tailkindco.com/products/muscle-arm-pet-costume): Give your pet a funny photo-ready look with this lightweight 3D-printed muscle arm prop. Choose Power Fist or Pointing Hand in three colors and two sizes.
+  Updated: 2026-12-04T06:57:25Z
+  Vendor: tailkindco
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/10f9697411983622f95979b78f28d530.png?v=1796278009
+  - [S / Black](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492882968725)
+    Availability: Available
+    Price: $19.80 USD
+  - [S / White](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883001493)
+    Availability: Available
+    Price: $19.80 USD
+  - [S / Beige](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883034261)
+    Availability: Available
+    Price: $19.80 USD
+  - [L / Black](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883067029)
+    Availability: Available
+    Price: $19.80 USD
+  - [L / White](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883099797)
+    Availability: Available
+    Price: $19.80 USD
+  - [L / Beige](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883132565)
+    Availability: Available
+    Price: $19.80 USD
+- [Automatic Wall-Mounted Cat Teaser \| Tailkindco](https://tailkindco.com/products/automatic-wall-mounted-cat-teaser): A hands-free cat teaser that mounts on walls and doors and whips a retractable rope on its own. Two speeds, foldable, rechargeable.
+  Updated: 2026-12-04T06:57:24Z
+  Vendor: tailkindco
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ea96767543f6a44754e04c8f64ddb1b2.png?v=1796280305
+  Price: $25.99 USD
+- [Santa Riding Dog Costume \| Holiday Outfit \| Tailkindco](https://tailkindco.com/products/dog-christmas-outfit): A plush Santa riding your dog's back — one-piece Christmas costume with red cape, faux fur trim, and rope rein. Fits small dogs under 10 kg.
+  Updated: 2026-12-09T01:11:19Z
+  Vendor: tailkindco
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/c3cb56091bb6458aafa29e6570a32dde.png?v=1796375884
+  - [S](https://tailkindco.com/products/dog-christmas-outfit?variant=68552572633237)
+    Availability: Available
+    Price: $9.80 USD
+  - [M](https://tailkindco.com/products/dog-christmas-outfit?variant=68552572666005)
+    Availability: Available
+    Price: $9.80 USD
+  - [L](https://tailkindco.com/products/dog-christmas-outfit?variant=68552572698773)
+    Availability: Available
+    Price: $9.80 USD
+  - [XL](https://tailkindco.com/products/dog-christmas-outfit?variant=68552572731541)
+    Availability: Available
+    Price: $9.80 USD
+- [Neck-Worn Cat Teaser Collar · Spring Feather Wand \| Tailkindco](https://tailkindco.com/products/neck-worn-cat-teaser-collar): Adjustable rubber collar with a spring-steel feather wand. Worn on your cat's neck or your wrist for supervised play. Fits 6–12 cm neck, four colors.
+  Updated: 2026-12-08T13:43:35Z
+  Vendor: tailkindco
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f4af18e66185c1a069a3d61033c33200.png?v=1796735307
+  - [Black](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658111637)
+    Availability: Available
+    Price: $9.90 USD
+  - [Blue](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658144405)
+    Availability: Available
+    Price: $9.90 USD
+  - [Pink](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658177173)
+    Availability: Available
+    Price: $9.90 USD
+  - [Green](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658209941)
+    Availability: Available
+    Price: $9.90 USD
 
 ## Collections
 
 - [Home page](https://tailkindco.com/collections/frontpage)
   Updated: 2026-11-23T14:01:26Z
   Total Products: 1
+- [Best Sellers](https://tailkindco.com/collections/best-sellers): Discover Tailkindco Best Sellers, including customer-favorite walking gear, travel accessories, feeding essentials and interactive toys for dogs.
+  Updated: 2026-12-08T12:17:30Z
+  Total Products: 7
+- [Play & Enrichment](https://tailkindco.com/collections/play-enrichment)
+  Updated: 2026-12-07T08:41:18Z
+  Total Products: 4
+- [Walk & Explore](https://tailkindco.com/collections/walk-explore)
+  Updated: 2026-12-08T12:17:30Z
+  Total Products: 3
+- [Food & Water](https://tailkindco.com/collections/food-water)
+  Updated: 2026-12-03T07:53:55Z
+  Total Products: 3
+- [Rest & Recharge](https://tailkindco.com/collections/rest-recharge)
+  Updated: 2026-12-07T08:40:58Z
+  Total Products: 4
+- [Cat Toys](https://tailkindco.com/collections/cat-toys)
+  Updated: 2026-12-07T08:41:18Z
+  Total Products: 2
+- [Dog Toys](https://tailkindco.com/collections/dog-toys)
+  Updated: 2026-12-03T08:07:02Z
+  Total Products: 2
+- [Shop Cats](https://tailkindco.com/collections/shop-cats)
+  Updated: 2026-12-07T08:41:18Z
+  Total Products: 17
+- [Shop Dogs](https://tailkindco.com/collections/shop-dogs)
+  Updated: 2026-12-08T12:17:30Z
+  Total Products: 17
 
 ## Store Pages
 
