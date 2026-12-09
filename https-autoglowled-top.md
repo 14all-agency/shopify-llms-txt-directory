@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-21T02:25:02Z
 - Contact Email: support@autoglowled.top
-- Updated At: 2026-12-02T01:17:37.049Z
+- Updated At: 2026-12-09T01:19:34.655Z
 
 ## Products
 
@@ -1869,19 +1869,19 @@
 ## Collections
 
 - [Car interior lights](https://autoglowled.top/collections/car-interior-lights): AutoGlowLED car interior LED light kits for dome, map and footwell bulbs. CANBUS-ready options, 6000K white and color choices, fitment for 135+ vehicles.
-  Updated: 2026-11-28T12:12:34Z
+  Updated: 2026-12-05T12:11:23Z
   Total Products: 4689
 - [Ford](https://autoglowled.top/collections/ford): AutoGlowLED Ford LED interior light kits for F-150, Focus, Fiesta, Escape, Explorer and more. CANBUS-compatible, plug-and-play bulbs in white or color options.
   Updated: 2026-11-28T12:12:34Z
   Total Products: 343
 - [LED Interior Light Kit](https://autoglowled.top/collections/led-interior-light-kit): AutoGlowLED LED Interior Light Kits fit Chevy Colorado, Hyundai Kona, Kia Seltos, Mitsubishi Eclipse Cross, and VW CC with plug-and-play CANBUS options.
-  Updated: 2026-11-28T12:12:34Z
+  Updated: 2026-12-07T12:08:40Z
   Total Products: 5724
 - [Mercedes-Benz](https://autoglowled.top/collections/mercedes-benz): AutoGlowLED Mercedes-Benz LED interior light kits fit A-Class W169, C-Class W202-W205, S-Class W220, CLK, CLS, GLA, GLK, Viano W639 and more.
   Updated: 2026-11-23T11:06:19Z
   Total Products: 113
 - [AutoGlowLED](https://autoglowled.top/collections/autoglowled): AutoGlowLED interior LED kits for Nissan Sentra, BMW E30, Ford Fiesta MK7, and more. CANBUS-ready dome, map, and trunk bulbs in multiple colors.
-  Updated: 2026-11-28T12:12:34Z
+  Updated: 2026-12-07T12:08:40Z
   Total Products: 6324
 - [Acura](https://autoglowled.top/collections/acura): Shop AutoGlowLED Acura LED interior light kits for MDX, RDX, TSX, RSX, TL, ILX, and RL. Plug-and-play 6000K or 3000K bulbs with CANBUS-ready options.
   Updated: 2026-10-15T06:25:52Z
@@ -1893,7 +1893,7 @@
   Updated: 2026-10-15T06:27:49Z
   Total Products: 102
 - [Honda](https://autoglowled.top/collections/honda): Shop AutoGlowLED Honda LED interior light kits for Civic, Accord, CR-V, CR-Z and more. Plug-and-play T10 and festoon bulbs, CANBUS options, 5,000K–6,500K.
-  Updated: 2026-10-15T06:27:51Z
+  Updated: 2026-12-05T12:11:23Z
   Total Products: 434
 - [Nissan](https://autoglowled.top/collections/nissan): AutoGlowLED Nissan LED interior light kits replace factory bulbs with CANBUS-compatible 6000K or warm white LEDs for Altima, Sentra, Rogue, and more.
   Updated: 2026-11-23T11:05:55Z
@@ -1935,7 +1935,7 @@
   Updated: 2026-10-15T06:27:40Z
   Total Products: 171
 - [Toyota](https://autoglowled.top/collections/toyota): Shop AutoGlowLED Toyota LED interior light kits with dome, map, and trunk bulbs. CANBUS-ready options and 6000K white. Check fitment by model and year.
-  Updated: 2026-11-23T11:05:53Z
+  Updated: 2026-12-07T12:08:40Z
   Total Products: 859
 - [Fiat](https://autoglowled.top/collections/fiat): Shop 27 AutoGlowLED Fiat LED interior light kits for 500, Panda, Punto, Tipo, Doblo and Abarth. CANBUS-ready, cool white, warm white, color-changing options.
   Updated: 2026-11-23T11:06:20Z
@@ -1968,7 +1968,7 @@
   Updated: 2026-10-15T06:26:24Z
   Total Products: 28
 - [Mini](https://autoglowled.top/collections/mini): AutoGlowLED Mini LED interior light kits with festoon, T10 and BA9s bulbs, CANBUS-ready options and 6000K white or color choices. Check fitment by model.
-  Updated: 2026-10-15T06:26:19Z
+  Updated: 2026-12-02T12:10:32Z
   Total Products: 108
 - [Mazda](https://autoglowled.top/collections/mazda): Shop AutoGlowLED Mazda LED interior light kits. Plug-and-play dome, map, door, trunk, and plate bulbs in 6000K white with CANBUS-ready options.
   Updated: 2026-10-15T06:27:31Z
@@ -3026,7 +3026,7 @@
 ## Policies
 
 - [Privacy Policy](https://autoglowled.top/policies/privacy-policy)
-  Updated: 2026-07-24T01:20:49Z
+  Updated: 2026-12-07T06:23:11Z
 - [Shipping Policy](https://autoglowled.top/policies/shipping-policy)
   Updated: 2026-08-14T06:43:19Z
 - [Refund Policy](https://autoglowled.top/policies/refund-policy)
