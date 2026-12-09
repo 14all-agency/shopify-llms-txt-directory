@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-09-21T15:52:49Z
 - Contact Email: acevedosimone4@gmail.com
-- Updated At: 2026-12-02T01:00:32.181Z
+- Updated At: 2026-12-09T01:29:18.705Z
 
 ## Products
 
@@ -3487,6 +3487,15 @@
     Author: Rennory
   - [Transforming Your Living Space: How Rennory Glass Vintage Inspired Apothecary Canister Complements Warm Minimalist Decor and heirloom quality furniture](https://rennory.shop/blogs/news/transforming-your-living-space-how-rennory-glass-vintage-inspired-apothecary-canister-complements-warm-minimalist-decor-and-heirloom-quality-furniture): Transforming Your Living Space: How Rennory Glass Vintage Inspired Apothecary Canister Complements Warm Minimalist Decor and heirloom quality furniture
     Updated: 2026-12-01T11:04:10Z
+    Author: Rennory
+  - [Rennory Lucille Berry Sky Wool Area Rug: Timeless Home Styling with Natural Wood Furniture and Vintage Inspired Accents](https://rennory.shop/blogs/news/rennory-lucille-berry-sky-wool-area-rug-timeless-home-styling-with-natural-wood-furniture-and-vintage-inspired-accents): Rennory Lucille Berry Sky Wool Area Rug: Timeless Home Styling with Natural Wood Furniture and Vintage Inspired Accents
+    Updated: 2026-12-02T11:05:20Z
+    Author: Rennory
+  - [Embrace Timeless Home Styling with Rennory Cross Scalloped Stitch Deck the Halls Tea Towel and Natural Wood Furniture](https://rennory.shop/blogs/news/embrace-timeless-home-styling-with-rennory-cross-scalloped-stitch-deck-the-halls-tea-towel-and-natural-wood-furniture): Embrace Timeless Home Styling with Rennory Cross Scalloped Stitch Deck the Halls Tea Towel and Natural Wood Furniture
+    Updated: 2026-12-07T11:04:26Z
+    Author: Rennory
+  - [Creating Warm Minimalist Decor: A Guide to Styling Your Rennory Beckett Antique Style Carved Wood Honey Jar with Vintage Inspired Furniture and Natural Wood Accents](https://rennory.shop/blogs/news/creating-warm-minimalist-decor-a-guide-to-styling-your-rennory-beckett-antique-style-carved-wood-honey-jar-with-vintage-inspired-furniture-and-natural-wood-accents): Creating Warm Minimalist Decor: A Guide to Styling Your Rennory Beckett Antique Style Carved Wood Honey Jar with Vintage Inspired Furniture and Natural Wood Accents
+    Updated: 2026-12-08T11:03:22Z
     Author: Rennory
 
 ## Store Pages
