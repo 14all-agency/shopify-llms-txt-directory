@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-11-05T15:02:40Z
 - Contact Email: info@buydigitalsignage.co.uk
-- Updated At: 2026-12-02T01:19:00.665Z
+- Updated At: 2026-12-09T01:26:42.691Z
 
 ## Products
 
@@ -23,7 +23,7 @@
     Availability: Available
     Price: £240.00 GBP
 - [Digital Menu Screens DM32D](https://www.buydigitalsignage.co.uk/products/network-digital-menu-boards): Buy DM32D Digital Menu Screen. Update menus instantly, showcase promotions, and enhance customer engagement for UK hospitality businesses.
-  Updated: 2026-10-27T15:18:13Z
+  Updated: 2026-12-04T01:25:43Z
   Vendor: Add Vision
   Product Type: 
   Availability: Available
@@ -195,7 +195,7 @@
   Image: https://cdn.shopify.com/s/files/1/0988/1393/5962/files/PPCNETUHD-E-WhiteBackgroundImage_1.jpg?v=1769234462
   Price: £390.00 GBP
 - [Legamaster Discover 3 Digital Menu Screens | BuyDigitalSignage UK](https://www.buydigitalsignage.co.uk/products/legamaster-discover-3-professional-display): Upgrade your corporate or classroom presentations with the Legamaster DISCOVER professional display range, available in sizes from 43" to 98". Cost-effective, high-quality performance.
-  Updated: 2026-10-27T15:18:15Z
+  Updated: 2026-12-04T01:25:44Z
   Vendor: Add Vision
   Product Type: 
   Availability: Available
@@ -332,10 +332,10 @@
   Updated: 2026-11-23T09:40:00Z
   Total Products: 4
 - [Digital Menu Screens](https://www.buydigitalsignage.co.uk/collections/digital-menu-screens): Digital Menu Screens Enhance your hospitality experience with Digital Menu Screen Solutions. Explore our range of bright, easy-to-update screens designed to showcase menus, promotions, and specials with clarity and style. Built for performance and reliability, our digital menu screens deliver vivid visuals, flexible content management, and seamless operation for restaurants, cafés, takeaways, and bars. From single-screen setups to multi-screen networks, find the perfect solution to improve order accuracy, upsell effectively, and create a modern, professional look. Experience convenience, efficiency, and engaging customer experiences
-  Updated: 2026-10-27T15:18:13Z
+  Updated: 2026-12-04T01:52:00Z
   Total Products: 3
 - [All](https://www.buydigitalsignage.co.uk/collections/all): ALL PRODUCTS Supplying reliable, commercial-grade digital signage designed for businesses where visibility, performance, and ease of use matter. All displays are selected for long-term commercial use. Shop the range below.
-  Updated: 2026-11-23T09:40:00Z
+  Updated: 2026-12-04T01:52:00Z
   Total Products: 19
 - [Digital Signage Services](https://www.buydigitalsignage.co.uk/collections/digital-signage-services): Digital signage services delivering high-impact displays, cloud-based content management, and bespoke solutions for businesses across the UK.
   Updated: 2026-10-27T15:18:13Z
