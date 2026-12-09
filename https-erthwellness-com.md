@@ -6,117 +6,82 @@
 - Timezone: America/Los_Angeles
 - Created At: 2018-06-05T22:49:14Z
 - Contact Email: support@erthwellness.com
-- Updated At: 2026-12-02T01:10:24.976Z
+- Updated At: 2026-12-09T01:16:04.981Z
 
 ## Products
 
 - [Water Soluble CBD Oil Review](https://erthwellness.com/products/water-soluble-cbd-tincture-1000mg): Experience fast-acting water soluble CBD with nanoemulsion technology for enhanced absorption, bioavailability, and daily wellness support.
-  Updated: 2026-12-01T23:01:58Z
+  Updated: 2026-12-08T18:01:47Z
   Vendor: Erth Wellness
   Product Type: THC Free Tincture
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/products/water-soluble-cbd-tincture-unflavored-thc-free-1000mg-262410.jpg?v=1706638857
   Price: $29.99 USD
 - [Buy CBD Face Serum Online | Quality CBD Skin Care Products](https://erthwellness.com/products/cbd-face-serum): Keep your skin toned & hydrated with Erth Hemp’s CBD face serum. Our serum is formulated with a unique blend of tonifying ingredients to brighten complexion.
-  Updated: 2026-12-01T23:36:25Z
+  Updated: 2026-12-08T01:21:42Z
   Vendor: Erth Wellness
   Product Type: Topical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Face_Serum_500mg.jpg?v=1759961518
   Price: $29.99 USD
 - [CBD Massage Oil | Hemp Infused Pain Relief Oil](https://erthwellness.com/products/cbd-massage-oil): Luxurious CBD Massage Oil: 1500mg Hemp-Derived CBD. Smooth, Long-Lasting, & Non-Greasy. Perfect for Spas or Home.
-  Updated: 2026-12-02T00:20:18Z
+  Updated: 2026-12-08T01:22:11Z
   Vendor: Erth Wellness
   Product Type: Topical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/products/cbd-massage-oil-spa-original-1500-mg-thc-free-755698.jpg?v=1705374757
   Price: $29.99 USD
 - [Arthridiol - Topical Stick - 3000mg CBD | For on-the-go Relief](https://erthwellness.com/products/arthridiol-maximum-strength-cbd-stick): Arthridiol Topical Stick: 3000mg of CBD for On-the-Go Pain Relief. Relieves Muscle & Joint Pain, Soreness, and Inflammation.
-  Updated: 2026-12-02T01:05:29Z
+  Updated: 2026-12-07T21:34:49Z
   Vendor: Arthridiol
   Product Type: Topical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/700x700painreliefstickCBD.jpg?v=1754499193
   Price: $39.99 USD
 - [Arthridiol 3000mg CBD infused Muscle Gel](https://erthwellness.com/products/arthridiol-maximum-strength-muscle-joint-relief-gel): Arthridiol CBD Muscle Gel feature 3000mg of CBD paired with essential oils, 10% Menthol, and Capsaicin for Icy & Hot Relief.
-  Updated: 2026-12-02T00:28:15Z
+  Updated: 2026-12-07T20:13:35Z
   Vendor: Arthridiol
   Product Type: Topical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Arthridial2025MuscleGel.png?v=1754499318
   Price: $39.99 USD
 - [Arthridiol Topical Cream – 3000mg CBD | Targeted Muscle & Joint Relief](https://erthwellness.com/products/maximum-strength-cbd-cream-for-joins): Experience fast-absorbing relief with Arthridiol Topical Cream. Infused with 3000mg CBD, OptiMSM™, Arnica, and essential oils for targeted muscle and joint support.
-  Updated: 2026-12-01T23:39:45Z
+  Updated: 2026-12-09T00:01:55Z
   Vendor: Arthridiol
   Product Type: Topical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Arthridiol2025JointCream.png?v=1754499781
   Price: $39.99 USD
 - [Arthridiol 3000mg Massage Oil with Argan, Arnica and CBD](https://erthwellness.com/products/arthridiol-cbd-massage-oil): Arthridiol CBD Massage Oil with pure Argan Oil has a silky, lightweight texture that sinks into your skin with deep hydration.
-  Updated: 2026-12-01T17:03:05Z
+  Updated: 2026-12-07T06:30:56Z
   Vendor: Arthridiol
   Product Type: Topical
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Arthridiol2025MassageOil.png?v=1737756741
   Price: $39.99 USD
-- [Delta-8 1000mg Tincture - Two Hawk Extracts](https://erthwellness.com/products/delta-8-tincture): Delta-8 1000mg Premium Tinctures from Two Hawk Extracts: Shop Now! Appetite Stimulation, Pain Reduction, & Euphoria.
-  Updated: 2026-12-02T00:35:37Z
+- [Dreamcatcher Delta-8 + CBN Tincture | Erth Wellness](https://erthwellness.com/products/delta-8-cbg-tincture): Are you suffering from inflammation for a long time? Buy Delta 8 THC with CBG tincture from CBD online store, Erth Hemp & get rid of chronic pain quickly!
+  Updated: 2026-12-08T22:18:16Z
   Vendor: Native Extracts
-  Product Type: Delta-8 THC Tincture
+  Product Type: Delta-8 THC + CBG Tincture
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Storyteller_Tincture_Photo_0208af5a-23a5-4ccd-927a-9fc860697e43.jpg?v=1721239333
-  Price: $29.99 USD
-- [Two Hawk - Dreamcatcher - Delta 8 THC with CBN Tincture](https://erthwellness.com/products/delta-8-cbn-tincture): Are you suffering from sleep disorders? Try our Dreamcatcher, a combination of Delta 8 THC and CBN both.
-  Updated: 2026-12-02T00:41:15Z
-  Vendor: Native Extracts
-  Product Type: Delta-8 THC + CBN Tincture
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Dreamcatcher_tincture_photo_dd2c8311-3239-4804-811d-73567afe04ab.jpg?v=1721239314
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Warrior_Tincture_Photo_8960007e-e5f1-4ab8-92c8-2da98e80561d.jpg?v=1721239356
   Price: $29.99 USD
 - ["Storyteller" - 1000mg Delta-8 THC - Pineapple](https://erthwellness.com/products/50mg-delta-8-gummies): Gather 'round, seekers of wisdom, and embrace the magic of Native Extracts "Storyteller" Gummies. Each sacred gummy, infused with 50mg of potent Delta-8 THC, is crafted to elevate your mind and spirit. With the sweet essence of pineapple, these enchanted morsels make your journey both delightful and refreshing.
-  Updated: 2026-12-02T00:59:56Z
+  Updated: 2026-12-09T01:02:28Z
   Vendor: Native Extracts
   Product Type: Delta-8 Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Storyteller_Image.jpg?v=1719600215
-  - [1 Pouch (20 pcs)](https://erthwellness.com/products/50mg-delta-8-gummies?variant=41844079165510)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/storytellerpouch.jpg?v=1718417294
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/50mg-delta-8-gummies?variant=41844079198278)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/storytellermaster.jpg?v=1718417295
-    Price: $209.99 USD
-- [Delta-8 Gummies for Sleep - Vegan Gummies](https://erthwellness.com/products/delta-8-with-cbn-sleep-gummies): Our delta 8 gummies for sleep are infused with 20mg of Hemp Derived Delta-8 and a dose of 5mg CBN, perfect for bedtime bliss.
-  Updated: 2026-12-02T01:03:45Z
-  Vendor: Native Extracts
-  Product Type: Delta-8 Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Dreamcatcher_Image.jpg?v=1719600105
-  - [1 Pouch (20 pcs)](https://erthwellness.com/products/delta-8-with-cbn-sleep-gummies?variant=41844088569926)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Dreamcatcher_Pouch.jpg?v=1718328041
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/delta-8-with-cbn-sleep-gummies?variant=41844088602694)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Dreamcatcher_Master.jpg?v=1718328041
-    Price: $209.99 USD
+  Price: $29.99 USD
 - ["Warrior" - 800mg Delta-8 THC + 200mg CBG - Mango (Recover)](https://erthwellness.com/products/cbg-gummies): Our "Warrior" Vegan Gummies are infused with 40mg of Hemp Derived Delta-8 and a dose of 10mg CBG, great for much needed rest and recovery.
-  Updated: 2026-12-02T00:58:36Z
+  Updated: 2026-12-08T20:18:56Z
   Vendor: Native Extracts
   Product Type: Delta-8 Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Warrior_Image.jpg?v=1719600241
-  - [1 Pouch (20 pcs)](https://erthwellness.com/products/cbg-gummies?variant=41844119994438)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/warriorpouch.jpg?v=1719600248
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/cbg-gummies?variant=41844120027206)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/warriorMaster.jpg?v=1719600248
-    Price: $209.99 USD
+  Price: $29.99 USD
 - [Full Spectrum CBD + THC Droplets](https://erthwellness.com/products/full-spectrum-cannabinoid-tinctures): Experience the full benefits of CBD with our Full Spectrum THC droplets from Erth Wellness. Lab tested for quality and purity. Try it today!
-  Updated: 2026-12-02T01:10:16Z
+  Updated: 2026-12-08T01:02:31Z
   Vendor: Erth Wellness
   Product Type: CBD + THC Tincture
   Availability: Available
@@ -134,7 +99,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/products/full-spectrum-cbd-thc-drops-265328.jpg?v=1706638784
     Price: $49.99 USD
   - [3000mg / Unflavored](https://erthwellness.com/products/full-spectrum-cannabinoid-tinctures?variant=39945928081478)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/products/full-spectrum-cbd-thc-drops-352972.jpg?v=1706638784
     Price: $49.99 USD
   - [6000mg / Passion Fruit](https://erthwellness.com/products/full-spectrum-cannabinoid-tinctures?variant=40915293700166)
@@ -146,7 +111,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/drops_relief_unflW.png?v=1706638784
     Price: $79.99 USD
 - [Broad Spectrum THC Free Hemp Oil](https://erthwellness.com/products/broad-spectrum-thc-free-cbd-drops): Discover the benefits of our carefully crafted blend of premium-quality CBD, CBG and CBN in our broad spectrum THC free* hemp oil.
-  Updated: 2026-12-01T23:22:16Z
+  Updated: 2026-12-08T22:46:48Z
   Vendor: Erth Wellness
   Product Type: THC Free Tincture
   Availability: Available
@@ -168,14 +133,14 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/products/broad-spectrum-thc-free-cbd-drops-658644.jpg?v=1686888670
     Price: $49.99 USD
 - [Water Soluble CBD Sleep Aid | Erth Wellness](https://erthwellness.com/products/water-soluble-cbd-sleep-aid): Do you want to fall asleep fast and wake up feeling refreshed? Try this water soluble CBD sleep aid with melatonin and get instant results.
-  Updated: 2026-12-02T01:05:27Z
+  Updated: 2026-12-08T21:48:57Z
   Vendor: Erth Wellness
   Product Type: THC Free Tincture
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/products/water-soluble-cbd-cbn-sleep-aid-drops-547611.jpg?v=1706638847
   Price: $39.99 USD
 - [THC Gummies - Vegan - Tutti Frutti - 300mg](https://erthwellness.com/products/thc-gummies-vegan-tutti-frutti-10mg-ea): THC Gummies - Vegan - Tutti Frutti - 300mg: Enjoy the sweet taste with a potent 300mg THC kick. Made with all-natural ingredients and lab tested for purity.
-  Updated: 2026-12-02T01:03:45Z
+  Updated: 2026-12-09T00:02:16Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
@@ -185,11 +150,11 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_RELAX-10mg-THC-Gummies-_-Tutti-Frutti-_300mg__Can-on-Limes_2026-08-22_1x_a7982bdf-2369-4e99-9e04-683e23113a70.jpg?v=1787442539
     Price: $34.99 USD
   - [6 Pack Box](https://erthwellness.com/products/thc-gummies-vegan-tutti-frutti-10mg-ea?variant=42190561017926)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/relax_mastercase_open.jpg?v=1771534520
     Price: $239.99 USD
 - [Full Spectrum CBD Gummies | Erth Wellness](https://erthwellness.com/products/full-spectrum-gummies-vegan-strawberry-kiwi-750mg): Shop vegan Full Spectrum CBD Gummies with 1500mg CBD to support relaxation, recovery, sleep, and everyday wellness from Erth Wellness.
-  Updated: 2026-12-02T01:06:33Z
+  Updated: 2026-12-09T00:01:46Z
   Vendor: Erth Wellness
   Product Type: CBD + THC Gummies
   Availability: Available
@@ -203,7 +168,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/relief_mastercase_open.jpg?v=1727723171
     Price: $239.99 USD
 - [THC-Free CBD Gummies | Erth Wellness](https://erthwellness.com/products/thc-free-gummies-vegan-orange-1500mg): THC Free CBD Gummies: Enjoy the Benefits of CBD without the High. Our Vegan, Juicy Orange Gummies are 1500mg of CBD per jar.
-  Updated: 2026-12-02T01:06:37Z
+  Updated: 2026-12-09T00:41:33Z
   Vendor: Erth Wellness
   Product Type: THC Free Gummies
   Availability: Available
@@ -217,7 +182,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/stress_master_case_open.jpg?v=1771533913
     Price: $239.99 USD
 - [CBN Gummies for Sleep - 600mg](https://erthwellness.com/products/cbn-gummies-600mg): Sleep+ Gummies combine CBN, a microdose of melatonin, and premium ingredients to help you relax and wake feeling refreshed.
-  Updated: 2026-12-02T01:09:46Z
+  Updated: 2026-12-09T00:00:56Z
   Vendor: Erth Wellness
   Product Type: CBN Gummies
   Availability: Available
@@ -231,35 +196,35 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/sleep_gummies_master_open.jpg?v=1771538148
     Price: $239.99 USD
 - [CBN Gummies for Sleep - Vegan - Sleepy Blackberry - 40mg](https://erthwellness.com/products/cbn-gummies-for-sleep-vegan-sleepy-blackberry-40mg): Get a better night sleep with our vegan CBN Gummies in our Sleepy Blackberry flavor!
-  Updated: 2026-12-01T23:33:51Z
+  Updated: 2026-12-09T00:41:43Z
   Vendor: Erth Wellness
   Product Type: THC Free Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/SLEEPGummiesPouch.jpg?v=1760114054
   Price: $2.99 USD
 - [Full Spectrum RELIEF Gummies - Strawberry Kiwi - 100mg CBD + 5mg THC (SAMPLE PACK)](https://erthwellness.com/products/full-spectrum-relief-gummies-strawberry-kiwi-100mg-cbd-5mg-thc-sample-size): Full Spectrum CBD Gummies: Experience the Benefits of CBD with Our Vegan, Full-Spectrum. 50mg of CBD to Help You Relax, Relieve Pain and Improve Sleep.
-  Updated: 2026-12-01T23:33:47Z
+  Updated: 2026-12-08T02:53:13Z
   Vendor: Erth Wellness
   Product Type: CBD + THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_Full-Spectrum-RELIEF-Gummies-Strawberry-Kiwi-100mg-CBD-_-5mg-THC-_Sample-Size__Can-on-Limes_2026-08-22_1x_21222e0a-1fb6-4e7a-a79e-df94d393d68e.jpg?v=1787441018
   Price: $2.99 USD
 - [THC Free CBD Gummies - Vegan - Juicy Orange - 50mg](https://erthwellness.com/products/thc-free-cbd-gummies-vegan-juicy-orange-50mg): THC Free CBD Gummies: Get the Benefits of CBD Without the High. Our Vegan, Juicy Orange Gummies Are 50mg Each and Made With Organic Ingredients.
-  Updated: 2026-12-02T01:05:27Z
+  Updated: 2026-12-09T00:41:36Z
   Vendor: Erth Wellness
   Product Type: THC Free Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Free-STRESS-Gummies-Juicy-Orange-100mg-_Sample-Size__Can-on-Limes_2026-08-22_1x_f4a8639f-a078-4d7f-af78-93ed28d1b9e7.jpg?v=1787441365
   Price: $2.99 USD
 - [THC Gummies - Vegan - Tutti Frutti - 20mg](https://erthwellness.com/products/thc-gummies-vegan-tutti-frutti-20mg): THC Gummies - Vegan - Tutti Frutti - 20mg: Enjoy the Sweet Taste of Tutti Frutti with a Gentle 20mg THC Kick. Lab-Tested, and Made with Premium Ingredients.
-  Updated: 2026-12-02T00:26:55Z
+  Updated: 2026-12-08T19:04:16Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_RELAX-10mg-THC-Gummies-Tutti-Frutti-20mg-_Sample-Size__Can-on-Limes_2026-08-22_1x_1acbad4f-35a6-479d-91bc-33035248c6f2.jpg?v=1787440088
   Price: $2.99 USD
 - [CBD Oil for Dogs | Erth Wellness](https://erthwellness.com/products/cbd-for-dogs): Keep your furry friends happy with our full spectrum CBD pet drops, proven to help reduce pain, stress, and anxiety. Get bacon flavored CBD Oil for Dogs!
-  Updated: 2026-12-02T01:04:26Z
+  Updated: 2026-12-09T00:09:56Z
   Vendor: Daily Pet Co.
   Product Type: Pet Tinctures
   Availability: Available
@@ -277,14 +242,14 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/900mg_CBD_Pet_Drops_for_Dogs.jpg?v=1776454150
     Price: $29.99 USD
 - [CBD Pet Drops for Cats](https://erthwellness.com/products/cbd-pet-drops-for-cats): Enhance your cat’s overall well-being with CBD pet drops for cats, formulated with Wild Alaskan salmon oil and natural bacon flavor that cats love.
-  Updated: 2026-12-02T01:03:05Z
+  Updated: 2026-12-08T17:33:04Z
   Vendor: Daily Pet Co.
   Product Type: Pet Tinctures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/products/cbd-pet-drops-for-cats-salmon-flavored-300mg-178750.jpg?v=1692305949
   Price: $19.99 USD
 - [Blue Raspberry Mushroom Gummies | Erth Wellness](https://erthwellness.com/products/desert-stardust-mushroom-gummies): Let your taste buds take you on a trip through the stars with Road Trip's Blue Raspberry Magic Mushroom Gummies. Experience an enchanting journey now!
-  Updated: 2026-12-02T01:09:15Z
+  Updated: 2026-12-09T01:02:44Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -306,7 +271,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/blue_raspberry_30pk.jpg?v=1771541188
     Price: $299.99 USD
 - [Sour Apple CBD Vape Juice](https://erthwellness.com/products/cbd-vape-juice-green-apple): Refresh your taste buds with our sour apple flavored THC-free CBD vape juice. Crafted with premium, organic hemp plants for a pure experience.
-  Updated: 2026-12-02T00:26:16Z
+  Updated: 2026-12-07T21:40:07Z
   Vendor: Erth Wellness
   Product Type: Vape
   Availability: Available
@@ -319,7 +284,7 @@
     Availability: Available
     Price: $119.99 USD
 - [Watermelon CBD Vape Juice 1000mg](https://erthwellness.com/products/cbd-vape-juice-juicy-watermelon): Try our delicious watermelon flavored CBD Vape Juice and enjoy the therapeutic benefits of THC-Free CBD. Shop with Erth Wellness for quality products.
-  Updated: 2026-12-02T00:26:16Z
+  Updated: 2026-12-07T21:40:07Z
   Vendor: Erth Wellness
   Product Type: Vape
   Availability: Available
@@ -332,7 +297,7 @@
     Availability: Available
     Price: $119.99 USD
 - [Blue Raspberry CBD Vape Juice](https://erthwellness.com/products/cbd-vape-juice-blue-raspberry): Enjoy the delicious taste of raspberry CBD vape juice, our premium thc-free cbd vape juice.. Elevate your vaping experience and get all the benefits in one hit.
-  Updated: 2026-12-02T00:26:16Z
+  Updated: 2026-12-07T21:40:08Z
   Vendor: Erth Wellness
   Product Type: Vape
   Availability: Available
@@ -345,7 +310,7 @@
     Availability: Available
     Price: $119.99 USD
 - [Grape Candy CBD Vape Juice 1000mg](https://erthwellness.com/products/cbd-vape-juice-grape-candy): Elevate your vaping experience with the tempting taste of our Grape Candy Flavored THC-Free CBD Vape Juice. This premium vape juice is meticulously crafted.
-  Updated: 2026-12-02T00:26:16Z
+  Updated: 2026-12-07T21:40:08Z
   Vendor: Erth Wellness
   Product Type: Vape
   Availability: Available
@@ -358,7 +323,7 @@
     Availability: Available
     Price: $119.99 USD
 - [Mint CBD Vape Juice 1000mg](https://erthwellness.com/products/cbd-vape-juice-mint): Discover the perfect fusion of nature's goodness and the cool, revitalizing allure of Wintermint in every draw. Shop today!
-  Updated: 2026-12-02T00:59:58Z
+  Updated: 2026-12-07T21:40:08Z
   Vendor: Erth Wellness
   Product Type: Vape
   Availability: Available
@@ -371,7 +336,7 @@
     Availability: Available
     Price: $119.99 USD
 - [Road Trip Strawberry Mushroom Gummies](https://erthwellness.com/products/mushroom-gummies-strawberry): Embark on an enchanting journey under the celestial wonders with Road Trips Desert Stardust strawberry mushroom gummies.
-  Updated: 2026-12-02T00:34:45Z
+  Updated: 2026-12-08T23:50:15Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -393,7 +358,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/strawberry_30pk.jpg?v=1733528425
     Price: $299.99 USD
 - [Pineapple Mushroom Gummies](https://erthwellness.com/products/mushroom-gummies-pineapple): Experience an enchanting journey with our signature pineapple mushroom gummies. A delightful blend of sweet and sour, try it today!
-  Updated: 2026-12-02T01:09:00Z
+  Updated: 2026-12-09T01:02:44Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -422,21 +387,21 @@
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/4x6popuptent.jpg?v=1698084847
   Price: $0.00 USD
 - [Road Trip Sold Here Sticker](https://erthwellness.com/products/road-trip-sold-here-sticker): 6 x 9
-  Updated: 2026-11-06T01:04:12Z
+  Updated: 2026-12-08T17:38:37Z
   Vendor: Road Trip Mushroom Co.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Screenshot_2026-02-13_142016.png?v=1771021279
   Price: $0.00 USD
 - [Water Soluble CBD 1000mg | Erth Wellness](https://erthwellness.com/products/water-soluble-cbd-tincture-unflavored-thc-free): Our Fast-Acting, Full-Spectrum RECOVER Drops feature our Nanoemulsified Water-Soluble CBD, CBG, and THC.
-  Updated: 2026-12-01T21:02:36Z
+  Updated: 2026-12-07T21:39:59Z
   Vendor: Erth Wellness
   Product Type: THC Free Tincture
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/drops_nano_recoverW.png?v=1702088331
   Price: $34.99 USD
 - [3000mg CBD + CBG Recover Drops | Erth Wellness](https://erthwellness.com/products/full-spectrum-high-potency-3000mg-cbd-3000mg-cbg-recover-drops): Recover Drops deliver 6000mg+ cannabinoids with high-potency CBD and CBG to support muscle recovery, balance, and everyday wellness.
-  Updated: 2026-12-01T23:47:48Z
+  Updated: 2026-12-07T21:40:09Z
   Vendor: Erth Wellness
   Product Type: CBD + CBG
   Availability: Available
@@ -450,7 +415,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/drops_unflavW.png?v=1702090091
     Price: $99.99 USD
 - [Buy Full Spectrum CBD + THC Drops | Erth](https://erthwellness.com/products/metabolism-slim-drops-1000mg-thcv-1000mg-cbd-drops): Looking to buy the best Full Spectrum CBD Oil online? Erth offers you all the benefits of hemp plants through our broad-spectrum CBD oil. Check out now!
-  Updated: 2026-12-01T21:02:25Z
+  Updated: 2026-12-07T23:01:39Z
   Vendor: Erth Wellness
   Product Type: THCV + CBD
   Availability: Available
@@ -464,7 +429,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/THCVDropsUnflavored_a4719922-168b-468f-9101-d0b9eb0d7afc.png?v=1702330622
     Price: $49.99 USD
 - [Road Trips Pineapple Mushroom Gummies](https://erthwellness.com/products/desert-stardust-mushroom-gummies-green-apple): Experience an enchanting journey with our signature green apple mushroom gummies. A delightful blend of sweet and sour, try it today!
-  Updated: 2026-12-02T00:40:05Z
+  Updated: 2026-12-09T01:02:40Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -486,7 +451,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/green_apple_30pk.jpg?v=1771541416
     Price: $299.99 USD
 - [Road Trip Microdosed Mushroom Gummies - Orange](https://erthwellness.com/products/microdosed-mushroom-gummies): Experience microdosed mushroom gummies crafted for focus, balance, and everyday wellness. Shop premium formulas from Erth Wellness. (Erth Wellness)
-  Updated: 2026-12-02T01:03:46Z
+  Updated: 2026-12-08T23:50:25Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Microdose Mushroom Gummies
   Availability: Available
@@ -500,7 +465,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Road_Trip_Microdose_Gummies_Orange.jpg?v=1772213502
     Price: $209.99 USD
 - [Blue Dream Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/thc-gummies-blue-dream): Experience Blue Dream Δ9 THC gummies with 10mg THC, blue raspberry flavor, live resin terpenes, and creative, uplifting effects.
-  Updated: 2026-12-02T01:04:56Z
+  Updated: 2026-12-08T23:02:40Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
@@ -513,36 +478,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/blue_dream_master_open.jpg?v=1728495861
     Price: $239.99 USD
-- [Watermelon Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/thc-gummies-watermelon-og-strain-specific-indica-300mg): Enjoy Watermelon OG Δ9 THC gummies with 10mg THC, live resin terpenes, and indica-inspired effects. Third-party lab tested by Erth Wellness.
-  Updated: 2026-12-02T01:09:35Z
-  Vendor: Erth Wellness
-  Product Type: THC Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Watermelon-_Euphoric__Can-on-Limes_2026-08-18_1x_1.jpg?v=1787092471
-  - [1 Pouch (30 pcs)](https://erthwellness.com/products/thc-gummies-watermelon-og-strain-specific-indica-300mg?variant=42190564294726)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Watermelon-_Euphoric__Can-on-Limes_2026-08-18_1x_1.jpg?v=1787092471
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/thc-gummies-watermelon-og-strain-specific-indica-300mg?variant=42190564327494)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/watermelon_zkittles_master_open_6db9a255-d350-453b-9630-ecfe416b5a54.jpg?v=1769818113
-    Price: $239.99 USD
-- [Green Crack Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/thc-gummies-green-crack): Sample Green Crack Δ9 THC gummies with tropical fruit flavor, live resin terpenes, and energetic, focus-enhancing strain-inspired effects.
-  Updated: 2026-12-02T01:09:46Z
-  Vendor: Erth Wellness
-  Product Type: THC Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Green-Crack-_Energized__Can-on-Limes_2026-08-18_1x_f3cae9a5-5373-4844-832c-120ccf98fcf0.jpg?v=1787091262
-  - [1 Pouch (30 pcs)](https://erthwellness.com/products/thc-gummies-green-crack?variant=42227867385926)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Green-Crack-_Energized__Can-on-Limes_2026-08-18_1x_f3cae9a5-5373-4844-832c-120ccf98fcf0.jpg?v=1787091262
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/thc-gummies-green-crack?variant=42227867418694)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/green_crack_master_open.jpg?v=1728598634
-    Price: $239.99 USD
 - [Pineapple Express Gummies Sativa 300mg](https://erthwellness.com/products/thc-gummies-pineapple-express-strain-specific-sativa-300mg): Explore Erth Wellness' Pineapple Express Gummies, crafted with potent 10mg of THC per gummy for sativa effects. Enjoy relaxation with each bite.
-  Updated: 2026-12-02T01:06:56Z
+  Updated: 2026-12-09T01:02:34Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
@@ -555,8 +492,22 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/pineapple_express_master_open.jpg?v=1727723561
     Price: $239.99 USD
+- [Strawberry Haze THC Gummies](https://erthwellness.com/products/strawberry-haze-thc-gummies): Enjoy Strawberry Haze Δ9 THC gummies with strain-inspired effects, delicious flavor, and premium hemp-derived ingredients from Erth Wellness. (Erth Wellness)
+  Updated: 2026-12-09T00:37:59Z
+  Vendor: Erth Wellness
+  Product Type: THC Gummies
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/strawberry_haze.jpg?v=1787111619
+  - [1 Pouch (30 pcs)](https://erthwellness.com/products/strawberry-haze-thc-gummies?variant=42227866075206)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/strawberry_haze.jpg?v=1787111619
+    Price: $34.99 USD
+  - [6 Pack Box](https://erthwellness.com/products/strawberry-haze-thc-gummies?variant=42227866107974)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/strawberry_haze_master_open.jpg?v=1728599004
+    Price: $239.99 USD
 - [Granddaddy Purple Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/thc-gummies-granddaddy-purple-live-resin-indica-300mg): Shop Granddaddy Purple Δ9 THC live resin gummies with indica-inspired effects and premium ingredients from Erth Wellness. (Erth Wellness)
-  Updated: 2026-12-02T01:06:38Z
+  Updated: 2026-12-09T01:02:32Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
@@ -570,7 +521,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/granddaddy_purple_master_open_f922f26e-35e1-4266-912f-59deebe27991.jpg?v=1727722283
     Price: $239.99 USD
 - [Gorilla Glue Live Resin Gummies | Erth Wellness](https://erthwellness.com/products/thc-gummies-gorilla-glue-4-live-resin-hybrid-300mg): Enjoy the potent and tasty Gorilla Glue #4 gummies from Erth Wellness. Each gummy has 10mg of Δ9 THC for a consistent and enjoyable experience.
-  Updated: 2026-12-02T01:08:56Z
+  Updated: 2026-12-09T01:07:18Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
@@ -583,106 +534,50 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/gorilla_glue_master_open.jpg?v=1727478157
     Price: $239.99 USD
-- [Jack Herer Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/thc-gummies-jack-herer-live-resin-sativa-300mg): Experience Jack Herer Δ9 THC gummies with 10mg THC, live resin terpenes, and sativa-inspired effects. Third-party lab tested for quality.
-  Updated: 2026-12-02T01:09:35Z
-  Vendor: Erth Wellness
-  Product Type: THC Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Jack-Herer-_Creative__Can-on-Limes_2026-08-18_1x_bef0fff4-e24f-4df9-a955-5aa4e4344f2a.jpg?v=1787109794
-  - [1 Pouch (30 pcs)](https://erthwellness.com/products/thc-gummies-jack-herer-live-resin-sativa-300mg?variant=42185680060486)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Jack-Herer-_Creative__Can-on-Limes_2026-08-18_1x_bef0fff4-e24f-4df9-a955-5aa4e4344f2a.jpg?v=1787109794
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/thc-gummies-jack-herer-live-resin-sativa-300mg?variant=42185680093254)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/jack_herer_master_open.jpg?v=1727478613
-    Price: $239.99 USD
-- [Sleep+ CBN + THC Gummies | Erth Wellness](https://erthwellness.com/products/sleep-gummies-cbn-thc-live-resin-750mg): Introducing our Sleep+ Gummies – the perfect blend of 20mg CBN, 5mg THC, 1.5mg melatonin, and Live Resin Terpenes
-  Updated: 2026-12-02T01:07:56Z
-  Vendor: Erth Wellness
-  Product Type: CBN Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CBN_THC_SLEEP_Gummies_Front_b9d061b9-0a98-4db9-86ec-7e82dc3888f9.jpg?v=1771538428
-  - [1 Pouch (30 pcs)](https://erthwellness.com/products/sleep-gummies-cbn-thc-live-resin-750mg?variant=42190578548806)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CBN_THC_SLEEP_Gummies_Front_b9d061b9-0a98-4db9-86ec-7e82dc3888f9.jpg?v=1771538428
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/sleep-gummies-cbn-thc-live-resin-750mg?variant=42190578581574)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/sleep_mastercase_open.jpg?v=1771538428
-    Price: $239.99 USD
 - [Sleep+ CBN + THC Gummies Sample | Erth Wellness](https://erthwellness.com/products/cbn-thc-gummies-for-sleep): Sleep+ Gummies combine CBN, THC, melatonin, and live resin terpenes to promote deep relaxation, restful sleep, and overnight recovery.
-  Updated: 2026-12-02T00:52:35Z
+  Updated: 2026-12-08T19:04:17Z
   Vendor: Erth Wellness
   Product Type: CBN + THC
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/SLEEP_Gummies_Pouch_01036b24-22c6-4c16-9fb7-711b0e159019.jpg?v=1760130429
   Price: $2.99 USD
 - [Road Trip Vintage Hotel Key Style Keychain](https://erthwellness.com/products/road-trip-vintage-hotel-key-style-keychain)
-  Updated: 2026-11-24T17:59:41Z
+  Updated: 2026-12-08T17:51:45Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Key Chain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/KeyChainback.jpg?v=1707092765
   Price: $1.99 USD
-- [CBD Calming Chews Sample | Erth Wellness](https://erthwellness.com/products/calming-chews-10mg-cbd-5mg-cbn-sample): Crafted for pets facing anxiety and stress, these calming treats offer safe, effective relief with natural ingredients like CBD, CBN, and soothing herbs.
-  Updated: 2026-12-01T22:02:35Z
-  Vendor: Daily Pet Co.
-  Product Type: Calming Chews
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/5pcs_samples_size_CALMING_CLEAR.png?v=1755710460
-  Price: $7.50 USD
 - [Blue Dream - THC Gummies](https://erthwellness.com/products/blue-dream-thc-gummies): Try Blue Dream strain-specific THC gummies with live resin terpenes for creative energy, focus, and delicious blue raspberry flavor.
-  Updated: 2026-12-02T01:08:55Z
+  Updated: 2026-12-08T19:04:14Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Blue-Dream-_Creative_-Sample-Pack_Can-on-Limes_2026-08-18_1x_7dd5a05e-9712-47b1-84bb-09ed9bba784e.jpg?v=1787113819
   Price: $2.99 USD
-- [Gorilla Glue Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/9-thc-gummies-gorilla-glue-4-live-resin-hybrid-20mg-sample-size): Try Gorilla Glue #4 sample gummies with 10mg Δ9 THC, live resin terpenes, and relaxing hybrid-inspired effects. Third-party lab tested.
-  Updated: 2026-12-02T01:09:21Z
-  Vendor: Erth Wellness
-  Product Type: THC Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Gorilla-Glue-_4-_Blissful_-Sample-Pack_Can-on-Limes_2026-08-18_1x_87dd89db-2cad-4c1b-b78e-c4ef28c75839.jpg?v=1787113670
-  Price: $2.99 USD
 - [Green Crack THC Gummies](https://erthwellness.com/products/green-crack-thc-gummis): Sample our award-winning Green Crack strain-specific gummies, each with 10mg of THC for a potent, dispensary-strength experience. With tropical fruit flavor and terpenes like Myrcene, β-Caryophyllene, and β-Pinene, these gummies provide energetic, focused, and talkative effects. Lab-tested for quality and consistency.
-  Updated: 2026-12-02T01:09:18Z
+  Updated: 2026-12-08T19:04:18Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-18_1x_4.jpg?v=1787115353
   Price: $2.99 USD
 - [THC Gummies – Jack Herer (Creative) - SAMPLE PACK](https://erthwellness.com/products/δ9-thc-gummies-jack-herer-live-resin-sativa-20mg-sample-size): SAMPLE SIZE: Strain: Jack Herer (Sativa) - Introducing our latest strain-specific gummies, featuring a potent 10mg of Δ9 THC per gummy for dispensary strength and enjoyment.
-  Updated: 2026-12-02T01:08:55Z
+  Updated: 2026-12-09T01:00:48Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Jack-Herer-_Creative_-Sample-Pack_Can-on-Limes_2026-08-18_1x_8d401818-c0ef-406f-bbf0-1deddf82f4de.jpg?v=1787114724
   Price: $2.99 USD
-- [Pineapple Express Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/9-thc-gummies-pineapple-express-strain-specific-sativa-20mg-sample-size): Discover Northern Lights Δ9 THC gummies with 10mg THC, live resin terpenes, and soothing indica-inspired effects. Lab tested for quality.
-  Updated: 2026-12-02T01:08:55Z
-  Vendor: Erth Wellness
-  Product Type: THC Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Pineapple-Express-_Uplifting_-Sample-Size_Can-on-Limes_2026-08-18_1x_e08cd69b-1c90-465d-bc22-75ac4c02e979.jpg?v=1787115837
-  Price: $2.99 USD
 - [Strawberry Haze Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/strawberry-flavored-thc-gummies): Sample Strawberry Haze Δ9 THC gummies with 10mg THC, strawberry flavor, and energizing strain-inspired effects. Lab tested for purity.
-  Updated: 2026-12-02T01:09:26Z
+  Updated: 2026-12-08T19:04:16Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Strawberry-Haze-_Focus_-Sample-Pack_Can-on-Limes_2026-08-18_1x_4b3b84c3-2545-47e6-8833-5bb284e750b0.jpg?v=1787115198
   Price: $2.99 USD
-- [Watermelon Δ9 THC Gummies (20mg) | Erth Wellness](https://erthwellness.com/products/9-thc-gummies-watermelon-og-strain-specific-indica-20mg-sample-size): Try Watermelon OG sample Δ9 THC gummies with 10mg THC, live resin terpenes, and relaxing indica-inspired effects from Erth Wellness.
-  Updated: 2026-12-02T00:59:17Z
-  Vendor: Erth Wellness
-  Product Type: THC Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-18_1x_3.jpg?v=1787113547
-  Price: $2.99 USD
 - [Granddaddy Purple Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/9-thc-gummies-granddaddy-purple-live-resin-indica-20mg-sample-sizes): Try Granddaddy Purple Δ9 THC sample gummies with 10mg THC, live resin terpenes, relaxing indica-inspired effects, and third-party lab testing.
-  Updated: 2026-12-02T00:59:16Z
+  Updated: 2026-12-08T19:04:18Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
@@ -723,7 +618,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Screenshot_2026-02-04_160800.png?v=1770250106
     Price: $0.00 USD
 - [On The Road To Nowhere - T-Shirt](https://erthwellness.com/products/on-the-road-to-nowhere-t-shirt): Embark on a whimsical journey with our 'On the Road to Nowhere' t-shirt. Crafted from 30 singles ring spun combed fabric, this shirt offers unparalleled softness and comfort. Its sleek, regular fit with a slight shoulder drop creates a flattering silhouette, elegantly accentuating your arms. Perfect for those who cherish both style and comfort, this shirt is a delightful addition to any wardrobe, blending imaginative design with luxurious quality. Male Sizes
-  Updated: 2026-12-01T03:04:02Z
+  Updated: 2026-12-08T17:51:57Z
   Vendor: Road Trip Mushroom Co.
   Product Type: T-shirt
   Availability: Available
@@ -747,35 +642,35 @@
     Availability: Available
     Price: $20.00 USD
 - ["Dreamcatcher" - 80mg Delta-8 THC + 20mg CBN Gummies - Blue Raspberry - (SAMPLE PACK)](https://erthwellness.com/products/dreamcatcher-80mg-delta-8-20mg-cbn-gummies-blue-raspberry-sample-size): Introducing Native Extracts "Dreamcatcher" Vegan Gummies: your ultimate solution for restful sleep. Each gummy contains 40mg of Delta-8 THC and 10mg of CBN, expertly formulated to promote relaxation and ensure a deep, restful slumber.
-  Updated: 2026-12-01T23:11:26Z
+  Updated: 2026-12-08T22:45:26Z
   Vendor: Native Extracts
   Product Type: Delta-8 Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/2pcpouchwithfruit.jpg?v=1718818818
   Price: $3.50 USD
 - ["Warrior" - 80mg Delta-8 THC + 20mg CBG Gummies - Mango - (SAMPLE PACK)](https://erthwellness.com/products/warrior-80mg-delta-8-20mg-cbg-gummies): Behold the sacred gift of Native Extracts "Warrior" Vegan Gummies, crafted with the wisdom of the ancients for your journey of renewal. Each enchanted gummy, infused with 40mg of Delta-8 THC and 10mg of CBG, is a testament to the harmonious blend of nature's finest elements, guiding you towards healing and balance.
-  Updated: 2026-12-02T01:08:46Z
+  Updated: 2026-12-08T22:45:27Z
   Vendor: Native Extracts
   Product Type: Delta-8 Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/WarriorPouchSample.jpg?v=1718823660
   Price: $3.50 USD
 - ["Storyteller" - 100mg Delta-8 Gummies - Pineapple (SAMPLE PACK)](https://erthwellness.com/products/storyteller-100mg-delta-8-pineapple-sample-size): Gather 'round, seekers of wisdom, and embrace the magic of Native Extracts "Storyteller" Gummies. Each sacred gummy, infused with 50mg of potent Delta-8 THC, is crafted to elevate your mind and spirit. With the sweet essence of pineapple, these enchanted morsels make your journey both delightful and refreshing.
-  Updated: 2026-12-02T01:09:20Z
+  Updated: 2026-12-08T22:45:33Z
   Vendor: Native Extracts
   Product Type: Delta-8 Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Delta8Samplewithfruit.jpg?v=1718823958
   Price: $3.50 USD
 - [Insulated Shipping Kit + Cold Pack](https://erthwellness.com/products/insulated-shipping-kit-cold-pack): Protect gummies and chocolates with our insulated shipping kit featuring a foam container, cold pack, and shipping box to reduce melting.
-  Updated: 2026-12-02T01:07:31Z
+  Updated: 2026-12-08T10:36:46Z
   Vendor: Erth Wellness
   Product Type: warranty
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Small_Insulated_Shipping_Kit.png?v=1785434253
   Price: $9.99 USD
 - [Thank You for Tripping With us - T-Shirt](https://erthwellness.com/products/thank-you-for-tripping-with-us-t-shirt): Introducing our exclusive 'Thank You for Tripping With us' shirt, designed to elevate both style and conversation. Crafted from luxurious 30 singles ring spun combed fabric, this t-shirt offers unparalleled softness and comfort. With a sleek, regular body fit and a slight shoulder drop for a slimming effect, it effortlessly accentuates your arms while making a bold statement. Perfect for those who appreciate fine craftsmanship and a bit of playful humor, this shirt is a must-have for every enthusiast of the extraordinary. Male Sizes
-  Updated: 2026-12-01T03:03:48Z
+  Updated: 2026-12-08T17:38:37Z
   Vendor: Road Trip Mushroom Co.
   Product Type: T-shirt
   Availability: Available
@@ -799,7 +694,7 @@
     Availability: Available
     Price: $20.00 USD
 - [Road Trip Microdosed Gummies - Pink Lemonade](https://erthwellness.com/products/road-trip-microdosed-gummies-functional-mushrooms-pink-lemonade): Enjoy Road Trip microdosed functional mushroom gummies in Pink Lemonade. Crafted for balance, focus, and daily wellness by Erth Wellness. (Erth Wellness)
-  Updated: 2026-12-01T22:47:53Z
+  Updated: 2026-12-08T23:50:16Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Microdose Mushroom Gummies
   Availability: Available
@@ -813,7 +708,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Road_Trip_Microdose_Gummies_Pink_Lemonade.jpg?v=1772213455
     Price: $209.94 USD
 - [Northern Lights Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/δ9-thc-gummies-northern-lights-live-resin-indica-300mg): Discover Northern Lights Δ9 THC live resin gummies with indica-inspired relaxation and premium quality from Erth Wellness. (Erth Wellness)
-  Updated: 2026-12-02T01:04:57Z
+  Updated: 2026-12-09T00:37:19Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
@@ -826,36 +721,22 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/northern_lights_master_open.jpg?v=1727726847
     Price: $239.99 USD
-- [Wedding Cake Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/δ9-thc-gummies-wedding-cake-live-resin-hybrid-300mg): Enjoy Wedding Cake Δ9 THC live resin gummies with balanced hybrid effects and premium ingredients from Erth Wellness. (Erth Wellness)
-  Updated: 2026-12-02T01:07:26Z
-  Vendor: Erth Wellness
-  Product Type: THC Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/wedding_cake.jpg?v=1787110425
-  - [1 Pouch (30 pcs)](https://erthwellness.com/products/δ9-thc-gummies-wedding-cake-live-resin-hybrid-300mg?variant=42190627078214)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/wedding_cake.jpg?v=1787110425
-    Price: $34.99 USD
-  - [6 Pack Box](https://erthwellness.com/products/δ9-thc-gummies-wedding-cake-live-resin-hybrid-300mg?variant=42190627110982)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/wedding_cake_master_open.jpg?v=1727727359
-    Price: $239.99 USD
 - [Northern Lights Δ9 THC Gummies (20mg) | Erth Wellness](https://erthwellness.com/products/δ9-thc-gummies-northern-lights-live-resin-indica-20mg-sample-size): Shop strain-specific Δ9 THC gummies with 10mg THC per gummy, live resin terpenes, premium hemp ingredients, and third-party lab-tested quality.
-  Updated: 2026-12-02T00:59:13Z
+  Updated: 2026-12-08T19:04:14Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Gummies-_-Northern-Lights-_Relaxed_-Sample-Pack_Can-on-Limes_2026-08-18_1x_e67b4875-efd7-4fdd-a1d2-05ede0fcae87.jpg?v=1787115955
   Price: $2.99 USD
 - [Wedding Cake Δ9 THC Gummies | Erth Wellness](https://erthwellness.com/products/δ9-thc-gummies-northern-lights-live-resin-indica-20mg-sample-size-copy): Sample Granddaddy Purple Δ9 THC gummies with 10mg THC, premium live resin terpenes, and calming indica-inspired effects.
-  Updated: 2026-12-02T01:08:56Z
+  Updated: 2026-12-08T19:04:13Z
   Vendor: Erth Wellness
   Product Type: THC Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-18_1x_2.jpg?v=1787112546
   Price: $2.99 USD
 - [THC-Free CBG Gummies | Erth Wellness](https://erthwellness.com/products/cbg-cbd-gummies-for-recovery): Support recovery with THC-free Recover Gummies featuring 25mg CBD and 25mg CBG per serving to promote relaxation and everyday wellness.
-  Updated: 2026-12-02T01:09:45Z
+  Updated: 2026-12-09T00:41:31Z
   Vendor: Erth Wellness
   Product Type: THC Free Gummies
   Availability: Available
@@ -869,14 +750,14 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/recover_mastercase_open.jpg?v=1771534691
     Price: $239.99 USD
 - [THC Free RECOVER Gummies - Vegan - Strawberry Mango - 50mg](https://erthwellness.com/products/thc-free-recover-gummies-vegan-strawberry-mango-50mg-sample-size-copy): Introducing our "Recover" Gummies, crafted to support your wellness with 25mg of CBD and 25mg of CBG per gummy. CBD offers calming, anti-inflammatory benefits, while CBG enhances recovery by promoting focus and reducing discomfort.
-  Updated: 2026-12-01T23:33:08Z
+  Updated: 2026-12-09T00:41:38Z
   Vendor: Erth Wellness
   Product Type: THC Free Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Photoshoot_THC-Free-Recover-Gummies-_-CBD-_-CBG-Strawberry-Mango-_50mg-Sample-Pack__Can-on-Limes_2026-08-22_1x_da2d3a44-1e59-460a-8e93-3cc5691d4355.jpg?v=1787442166
   Price: $2.99 USD
 - [HAVE A NICE TRIP™ - Pullover Hoodie Sweater](https://erthwellness.com/products/have-a-nice-trip™-pullover-hoodie-sweater): Our "Have a Nice Trip" Pullover hoodie is your new daily essential. 3d Oversized Puff Print Design Premium Midweight 8.5oz./280gm 3-end fleece 80% Ring Spun Cotton cotton / 20% polyester Pre-laundered fabric to reduce shrinking Boxy fit with drop shoulder No drawcord Double layer 1-piece hood Blindstitch sewing on all seams for an understated simplified design 350gm 1x1 ribbing at cuff and waistband
-  Updated: 2026-12-02T00:28:11Z
+  Updated: 2026-12-04T21:35:55Z
   Vendor: Road Trip Mushroom Co.
   Product Type: 
   Availability: Available
@@ -1002,7 +883,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Violet_Blush_Hoodie.jpg?v=1771355225
     Price: $40.00 USD
 - [Desert Stardust Gummies Sample | Erth Wellness](https://erthwellness.com/products/desert-stardust-mushroom-gummies-2-pack-sample-size): Take Desert Stardust mushroom gummies anywhere with this convenient 2-piece pouch, crafted for focus, balance, and everyday wellness.
-  Updated: 2026-12-02T01:08:46Z
+  Updated: 2026-12-09T00:41:38Z
   Vendor: Road Trip Mushroom Co.
   Product Type: 
   Availability: Available
@@ -1036,7 +917,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Rocket_Pop_2-Pack_0681bced-2424-45ed-837d-03ccc1c1a984.jpg?v=1740330377
     Price: $9.99 USD
   - [Cotton Candy](https://erthwellness.com/products/desert-stardust-mushroom-gummies-2-pack-sample-size?variant=42543425224774)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Cotton_Candy_2-Packs_347151f9-4ab3-40ff-b77e-7c3ff72e6d62.jpg?v=1740330417
     Price: $9.99 USD
 - [Road Trip Catalog](https://erthwellness.com/products/road-trip-catalog)
@@ -1047,7 +928,7 @@
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/RoadTripCatalogFrontIMAGE-01.jpg?v=1736195754
   Price: $0.00 USD
 - [Road Trip Mushroom Gummies - Rocket Pop](https://erthwellness.com/products/desert-stardust-mushroom-gummies-rocket-pop): Blast off with Rocket Pop Road Trip Mushroom Gummies! A bold, nostalgic mix of cherry, lime, and blue raspberry flavors to fuel your next adventure.
-  Updated: 2026-12-02T01:09:15Z
+  Updated: 2026-12-08T23:50:15Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -1069,7 +950,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Rocket_Pop_30pk_e56c8aa9-50c1-4aaa-993d-c77796a4436f.jpg?v=1771541370
     Price: $299.99 USD
 - [Road Trip Mushroom Gummies - Watermelon](https://erthwellness.com/products/desert-stardust-mushroom-gummies-watermelon): Enjoy the refreshing taste of Watermelon Road Trip Mushroom Gummies. A juicy, delicious way to enhance your journey and explore with ease!
-  Updated: 2026-12-02T00:36:36Z
+  Updated: 2026-12-08T23:50:15Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -1091,7 +972,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/watermelon30pk.jpg?v=1772213277
     Price: $299.99 USD
 - [Road Trip Mushroom Gummies - Sunset Punch](https://erthwellness.com/products/desert-stardust-mushroom-gummies-sunset-punch): Experience Sunset Punch Road Trip Gummies—crafted for a smooth, flavorful journey. Enjoy our perfect blend of taste and function in every bite.
-  Updated: 2026-12-02T00:41:06Z
+  Updated: 2026-12-09T00:02:06Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -1113,7 +994,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Sunset_Punch_30pk_8060cf14-306c-4ccc-af0a-9b54e6505c9b.jpg?v=1771541150
     Price: $299.99 USD
 - [Road Trip Mushroom Gummies - Cotton Candy](https://erthwellness.com/products/desert-stardust-mushroom-gummies-cotton-candy): Indulge in the sweet, nostalgic taste of Cotton Candy Road Trip Mushroom Gummies. A fun and flavorful way to elevate your journey, anytime, anywhere!
-  Updated: 2026-12-02T00:07:50Z
+  Updated: 2026-12-08T23:50:15Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -1135,7 +1016,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Cotton_Candy_30pk.jpg?v=1771541311
     Price: $299.99 USD
 - [Road Trip Milk Chocolate Bar | Erth Wellness](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-milk-chocolate): Experience our premium mushroom chocolate bar, crafted for a smooth, immersive journey. Perfect for microdosing or deep exploration.
-  Updated: 2026-12-02T01:00:26Z
+  Updated: 2026-12-08T20:26:18Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Chocolate
   Availability: Available
@@ -1145,25 +1026,11 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/MilkChocolateBar.jpg?v=1740525070
     Price: $29.99 USD
   - [8pc Chocolate Bar x 10 (BOX)](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-milk-chocolate?variant=42549742043206)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/MilkChocolateMaster.jpg?v=1745342935
     Price: $349.99 USD
-- [Road Trip Strawberry Crunch Bar | Erth Wellness](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-strawberry-crunch): Indulge in our Strawberry Crunch mushroom chocolate bar—rich, creamy, and packed with a satisfying crunch for a deliciously immersive experience.
-  Updated: 2026-12-02T00:01:51Z
-  Vendor: Road Trip Mushroom Co.
-  Product Type: Mushroom Chocolate
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/StrawberryCreamChocolateBar.jpg?v=1740525573
-  - [8pc Strawberry Crunch](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-strawberry-crunch?variant=42549782609990)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/StrawberryCreamChocolateBar.jpg?v=1740525573
-    Price: $29.99 USD
-  - [8pc Strawberry Crunch x 10 (BOX)](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-strawberry-crunch?variant=42549782642758)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/StrawberryMaster.jpg?v=1745342907
-    Price: $349.99 USD
 - [Road Trip Dark Chocolate Orange | Erth Wellness](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-dark-chocolate-orange): Indulge in our Dark Chocolate Orange mushroom bar—rich cocoa meets zesty citrus for a smooth, uplifting journey. Perfect for microdosing or deep exploration!
-  Updated: 2026-12-02T00:41:15Z
+  Updated: 2026-12-08T23:50:16Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Chocolate
   Availability: Available
@@ -1173,25 +1040,11 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DarkChocolatOrange.jpg?v=1740525728
     Price: $29.99 USD
   - [8pc Chocolate Bar x 10 (BOX)](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-dark-chocolate-orange?variant=42549793652806)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DarkChocolateMaster.jpg?v=1740525768
     Price: $349.99 USD
-- [Road Trip Cookies & Cream Bar | Erth Wellness](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-cookies-cream): Indulge in our Cookies & Cream Mushroom Chocolate Bar—rich, creamy, and crafted for a smooth, immersive journey. Perfect for microdosing or exploring!
-  Updated: 2026-12-01T19:34:36Z
-  Vendor: Road Trip Mushroom Co.
-  Product Type: Mushroom Chocolate
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CookiesandCreamBar.jpg?v=1740526015
-  - [8pc Chocolate Bar](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-cookies-cream?variant=42549807251526)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CookiesandCreamBar.jpg?v=1740526015
-    Price: $29.99 USD
-  - [8pc Chocolate Bar x 10 (BOX)](https://erthwellness.com/products/desert-stardust-mushroom-chocolate-bar-cookies-cream?variant=42549807284294)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CookiesandCreamMaster.jpg?v=1745342881
-    Price: $349.99 USD
 - [Tangie Dream Δ9 THC Chocolate | Erth Wellness](https://erthwellness.com/products/thc-chocolate-bar-tangie-dream-100mg): Enjoy dispensary-strength THC chocolate bars with 10mg THC per square. Infused with strain-specific terpenes for tailored effects. Lab-tested quality.
-  Updated: 2026-12-01T23:17:56Z
+  Updated: 2026-12-07T21:14:02Z
   Vendor: Erth Wellness
   Product Type: THC Chocolate
   Availability: Available
@@ -1204,36 +1057,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/TangieDreamMasterOPEN.jpg?v=1745343441
     Price: $149.99 USD
-- [Δ9 THC Chocolate Bar – Durban Haze (Sativa) | Live Resin | Milk Chocolate (100mg)](https://erthwellness.com/products/thc-chocolate-bar-durban-haze-100mg): Enjoy dispensary-strength LIVE RESIN chocolate bars with 10mg THC per square. Infused with strain-specific terpenes for tailored effects. Lab-tested quality.
-  Updated: 2026-12-01T23:59:47Z
-  Vendor: Erth Wellness
-  Product Type: THC Chocolate
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DurbanHazeMilkChocolateBar.jpg?v=1740601554
-  - [1 x Chocolate Bar (10 pcs)](https://erthwellness.com/products/thc-chocolate-bar-durban-haze-100mg?variant=42552877842502)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DurbanHazeMilkChocolateBar.jpg?v=1740601554
-    Price: $14.99 USD
-  - [10 x Chocolate Bars (Box)](https://erthwellness.com/products/thc-chocolate-bar-durban-haze-100mg?variant=42552877875270)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DurbanHazeMasterOPEN.jpg?v=1740601554
-    Price: $149.99 USD
-- [Granddaddy Purple Δ9 THC Chocolate | Erth Wellness](https://erthwellness.com/products/δ9-thc-chocolate-bar-granddaddy-purple-100mg): Try the Granddaddy Purple Δ9 THC chocolate bar with live resin, crafted for rich flavor and premium quality at Erth Wellness. (Erth Wellness)
-  Updated: 2026-12-02T00:41:47Z
-  Vendor: Erth Wellness
-  Product Type: THC Chocolate
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GranddaddyPurpleDarkChocolateBar.jpg?v=1740601841
-  - [1 x Chocolate Bar (10 pcs)](https://erthwellness.com/products/δ9-thc-chocolate-bar-granddaddy-purple-100mg?variant=42552887345222)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GranddaddyPurpleDarkChocolateBar.jpg?v=1740601841
-    Price: $14.99 USD
-  - [10 x Chocolate Bars (Box)](https://erthwellness.com/products/δ9-thc-chocolate-bar-granddaddy-purple-100mg?variant=42552887377990)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GranddaddyPurpleMasterOPEN.jpg?v=1744388194
-    Price: $149.99 USD
 - [Δ9 THC Chocolate Bar – Cereal Milk (Hybrid) | Strain Specific | Cereal Bar Flavor (100 mg)](https://erthwellness.com/products/thc-chocolate-bar-cereal-milk-100mg): Enjoy dispensary-strength THC chocolate bars with 10mg THC per square. Infused with strain-specific terpenes for tailored effects. Lab-tested quality.
-  Updated: 2026-12-02T01:00:25Z
+  Updated: 2026-12-07T21:39:05Z
   Vendor: Erth Wellness
   Product Type: THC Chocolate
   Availability: Available
@@ -1243,11 +1068,11 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CerealMilkTHCChocolateBar.jpg?v=1740602829
     Price: $14.99 USD
   - [10 x Chocolate Bars (Box)](https://erthwellness.com/products/thc-chocolate-bar-cereal-milk-100mg?variant=42552915230790)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CerealMilkMasterOPEN.jpg?v=1745343536
     Price: $149.99 USD
 - [Δ9 THC Chocolate Bar – Girl Scout Cookies (Indica) | Strain Specific | Chocolate Mint (100mg)](https://erthwellness.com/products/thc-chocolate-bar-girl-scout-cookies-100mg): Enjoy dispensary-strength THC chocolate bars with 10mg THC per square. Infused with strain-specific terpenes for tailored effects. Lab-tested quality.
-  Updated: 2026-12-02T00:39:25Z
+  Updated: 2026-12-07T21:40:23Z
   Vendor: Erth Wellness
   Product Type: THC Chocolate
   Availability: Available
@@ -1261,7 +1086,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GirlScoutCookiesMasterOPEN.jpg?v=1740605270
     Price: $149.99 USD
 - [Wedding Cake Δ9 THC Chocolate | Erth Wellness](https://erthwellness.com/products/thc-chocolate-bar-wedding-cake-100mg): Indulge in the Wedding Cake Δ9 THC chocolate bar with live resin for a smooth, flavorful experience. Shop premium edibles at Erth Wellness. (Erth Wellness)
-  Updated: 2026-12-02T01:07:23Z
+  Updated: 2026-12-07T21:39:05Z
   Vendor: Erth Wellness
   Product Type: THC Chocolate
   Availability: Available
@@ -1288,43 +1113,36 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Insignia_Fridge_Erth.jpg?v=1760379678
     Price: $399.99 USD
-- [WHOLESALE Insulated Shipping Kit + Cold Pack](https://erthwellness.com/products/wholesale-insulated-shipping-kit-cold-pack): Don't Let Heat Ruin Your Order Give your products the protection they deserve. Our Wholesale Insulated Shipping Kit helps shield temperature-sensitive items from excessive heat during transit, reducing the risk of melting or heat damage.Each kit includes: Heavy-duty shipping box Insulated foam cooler Cold pack Recommended for wholesale orders containing gummies, chocolates, beverages, and other products that may be affected by elevated temperatures.While no shipping method can guarantee a specific temperature throughout transit, this kit provides added insulation to help keep your products cooler for longer.
-  Updated: 2026-12-01T17:03:04Z
-  Vendor: Erth Wellness
-  Product Type: warranty
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Insulate_shipping_kit_130b44f7-cddf-4b02-85f2-44403376df90.png?v=1785438324
-  Price: $24.99 USD
 - [Road Trip Skate Board Deck](https://erthwellness.com/products/road-trip-skate-board-deck): 8.25 x 32 inches long 7-Ply 100% FSC Maple, the best wood for making skateboards, period.
-  Updated: 2026-11-06T01:04:12Z
+  Updated: 2026-12-08T17:38:36Z
   Vendor: Road Trip Mushroom Co.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/new-board-2.png?v=1789081037
   Price: $39.99 USD
 - [Lion's Mane Mushroom Gummies | Erth Wellness](https://erthwellness.com/products/lions-mane-gummies): Support focus, memory, and cognitive wellness with Lion's Mane Gummies made from premium fruiting body extract by Erth Wellness.
-  Updated: 2026-12-02T00:05:45Z
+  Updated: 2026-12-08T23:58:15Z
   Vendor: Erth Wellness
   Product Type: Lion's Mane Gummies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/New-amazon-main.png?v=1777306391
   Price: $24.99 USD
 - [Daily Pet Co. - Calming Chews for Dogs](https://erthwellness.com/products/calming-soft-chews-for-dogs): Our daily Calming Chews offer safe, effective relief for pets dealing with stress or anxiety—thoughtfully crafted to promote relaxation and emotional well-being.
-  Updated: 2026-12-01T23:40:16Z
+  Updated: 2026-12-07T21:38:16Z
   Vendor: Daily Pet Co.
   Product Type: Calming Chews
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/CalmingChewGroupCLEAR.png?v=1754434168
   Price: $29.99 USD
 - [Allergy-Immune Soft Chews for Dogs](https://erthwellness.com/products/allergy-immune-soft-chews-for-dogs): upports dogs with seasonal allergies using Quercetin, Colostrum & Bromelain. Promotes healthy skin, immune function & normal histamine levels.
-  Updated: 2026-12-01T16:12:25Z
+  Updated: 2026-12-08T18:01:56Z
   Vendor: Daily Pet Co.
   Product Type: Allergy-Immune
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Allergy_Immune_Group_CLEAR.png?v=1754436197
   Price: $29.99 USD
 - [Skin & Coat Soft Chews for Dogs](https://erthwellness.com/products/skin-coat-soft-chews-for-dogs): Support skin hydration and a shiny coat with Omega-3s, Biotin, and Colostrum. Gentle, daily care for dogs with dry, sensitive, or seasonal skin issues.
-  Updated: 2026-11-22T15:41:15Z
+  Updated: 2026-12-06T03:42:46Z
   Vendor: Daily Pet Co.
   Product Type: Skin & Coat
   Availability: Available
@@ -1338,7 +1156,7 @@
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/erthdisplay5.3_1_008ac850-b808-4320-b4d2-cefbb94be658.png?v=1754690218
   Price: $140.00 USD
 - [Happy Caps® x Road Trip - MICRODOSED Gummies + Functional Mushrooms - Tropic Punch](https://erthwellness.com/products/road-trip-x-happy-caps®-microdosed-gummies-functional-mushrooms-citrus-sunrise-copy): Happy Caps x Road Trip Passion Fruit Flavored, Microdosed Gummies with Desert Stardust & 5 functional mushrooms for focus, stress, gut, & immune support.
-  Updated: 2026-12-02T00:26:56Z
+  Updated: 2026-12-08T23:50:15Z
   Vendor: Happy Caps
   Product Type: Microdose Mushroom Gummies
   Availability: Available
@@ -1352,7 +1170,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/TropicPunchMaster.jpg?v=1759343424
     Price: $349.99 USD
 - [Happy Caps Microdosed Gummies | Erth Wellness](https://erthwellness.com/products/happy-caps®-x-road-trip-microdosed-gummies-functional-mushrooms-passion-fruit): Enjoy Happy Caps x Road Trip microdosed mushroom gummies with functional mushrooms to support focus, mood, stress relief, and daily wellness.
-  Updated: 2026-12-01T23:25:55Z
+  Updated: 2026-12-08T23:50:15Z
   Vendor: Happy Caps
   Product Type: Microdose Mushroom Gummies
   Availability: Available
@@ -1365,106 +1183,29 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/PassionFruitMaster.jpg?v=1759343656
     Price: $349.99 USD
-- [Happy Caps® x Road Trip - MICRODOSED Gummies + Functional Mushrooms - Berry Blast](https://erthwellness.com/products/happy-caps®-x-road-trip-microdosed-gummies-functional-mushrooms-berry-blast): Happy Caps x Road Trip Mushroom Gummies: Microdosed with Desert Stardust. Boosts focus, stress relief, gut health, immunity with Lion’s Mane, Reishi, & more!
-  Updated: 2026-12-02T01:03:46Z
-  Vendor: Happy Caps
-  Product Type: Microdose Mushroom Gummies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/BerryBlastFront.jpg?v=1759344375
-  - [1 Pouch (14 pcs)](https://erthwellness.com/products/happy-caps®-x-road-trip-microdosed-gummies-functional-mushrooms-berry-blast?variant=43869563617350)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/BerryBlastFront.jpg?v=1759344375
-    Price: $29.99 USD
-  - [10 Pack Box](https://erthwellness.com/products/happy-caps®-x-road-trip-microdosed-gummies-functional-mushrooms-berry-blast?variant=43869563650118)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/BerryBlastMasterPack.jpg?v=1759344144
-    Price: $349.99 USD
 - [Sleep Sample Bundle – Rest Easy Variety Pack](https://erthwellness.com/products/sleep-sample-bundle-rest-easy-variety-pack): Discover your ideal sleep formula with the Sleep Sample Bundle featuring premium cannabinoid gummies designed to support restful nights.
-  Updated: 2026-12-02T00:59:21Z
+  Updated: 2026-12-09T00:43:33Z
   Vendor: Erth Wellness
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-19_1x_76792b1a-f0a4-45ed-a528-b740424b1b69.jpg?v=1787180009
   Price: $14.95 USD
 - [Stress-Free CBD Sample Bundle | Erth Wellness](https://erthwellness.com/products/stress-free-sample-bundle-calm-recover-unwind-1): Try the Stress-Free Sample Bundle featuring premium CBD and THC wellness gummies formulated to help ease stress and promote relaxation.
-  Updated: 2026-12-02T01:05:39Z
+  Updated: 2026-12-09T00:41:51Z
   Vendor: Erth Wellness
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-19_1x_1.jpg?v=1787181936
   Price: $11.96 USD
-- [Sativa Sample Bundle | Erth Wellness](https://erthwellness.com/products/sativa-sample-bundle-uplift-energize-collection-1): Explore the Sativa Sample Bundle with strain-specific Δ9 THC gummies crafted to promote uplifting, energetic, and creative experiences.
-  Updated: 2026-12-02T01:09:33Z
+- [High Potency Sample Bundle – Native Extracts Collection](https://erthwellness.com/products/high-potency-sample-bundle-native-extracts-collection): Unleash the strength of our most powerful gummies with the High Potency Sample Bundle, featuring four of our top-performing Native Extracts formulas. Each sample pouch includes 2 high-potency gummies, crafted for experienced users who want to explore intense, full-spectrum effects. Perfect for sampling a range of cannabinoid blends designed for energy, focus, creativity, or deep relaxation—all third-party lab tested for purity and consistency. Bundle Includes: “Dreamcatcher” – 80mg Delta-8 : 20mg CBN (Blue Raspberry)A calming nighttime blend that melts away tension and promotes restful sleep. “Skywalker” – 100mg HHC (Peach)Potent and euphoric with a strong, uplifting high and long-lasting clarity. “Storyteller” – 100mg Delta-8 (Pineapple)Bright, creative, and perfectly balanced for social or daytime use. “Warrior” – 80mg Delta-8 : 20mg CBG (Mango)A focused, energizing blend that enhances mood and mental drive. Discover what true potency feels like—four powerful blends, eight total gummies, one bold experience. PROP 65 WARNING: Consuming this product during pregnancy exposes your child to delta-9-THC, which can affect your child's behavior and learning ability. For more information, go to www.P65Warnings.ca.gov/
+  Updated: 2026-12-08T22:46:49Z
   Vendor: Erth Wellness
   Product Type: Bundle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-22_1x_34f92969-4b2a-46c1-8890-bea351c2193b.jpg?v=1787437871
-  Price: $11.96 USD
-- [Hybrid THC Sample Bundle – Balanced Bliss Collection](https://erthwellness.com/products/hybrid-sample-bundle-balanced-bliss-collection-1): Enjoy the Hybrid Sample Bundle featuring strain-specific Δ9 THC gummies for balanced relaxation, focus, and premium hemp-derived effects.
-  Updated: 2026-12-02T01:09:35Z
-  Vendor: Erth Wellness
-  Product Type: Bundle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-22_1x_1.jpg?v=1787439591
-  Price: $8.97 USD
-- [Indica THC Sample Bundle – Deep Relaxation Trio](https://erthwellness.com/products/indica-sample-bundle-deep-relaxation-trio-1): Unwind with the Indica Sample Bundle featuring strain-specific Δ9 THC gummies enhanced with live resin terpenes for evening relaxation.
-  Updated: 2026-12-02T00:59:26Z
-  Vendor: Erth Wellness
-  Product Type: Bundle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-18_1x_10.jpg?v=1787119918
-  Price: $8.97 USD
-- [Best Sellers Bundle | Erth Wellness](https://erthwellness.com/products/top-5-best-sellers-bundle-customer-favorites-collection): Explore Erth Wellness best sellers with a sample bundle of premium THC and wellness gummies, crafted for quality, purity, and consistency.
-  Updated: 2026-12-02T01:09:35Z
-  Vendor: Erth Wellness
-  Product Type: Bundle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Erth-Wellness_Edit_2026-08-18_1x_8.jpg?v=1787118803
-  Price: $14.95 USD
-- [FVKD Exotics THC-A Rosin Disposable – 3.5g](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g): Experience premium FVKD Exotics THCA Rosin Disposables with rich flavor, high potency, and pure rosin crafted for an exceptional vape.
-  Updated: 2026-12-02T01:08:47Z
-  Vendor: FVKD Exotics
-  Product Type: Disposable
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Alaskan_Thunder_LIVE_ROSIN.jpg?v=1761000941
-  - [Alaskan Thunder (Sativa)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43917046513734)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/fvkd-thca-rosin-alaskan-thunder-fvkd-case-device_jpg.webp?v=1760665293
-    Price: $34.99 USD
-  - [Fruit Punch (Sativa)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43917046546502)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Fruit_Punch_Live_Rosin.jpg?v=1761000954
-    Price: $34.99 USD
-  - [Hawaiian Dream (Sativa)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43917046579270)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Hawaiian_Dream_Live_Rosin.jpg?v=1761000966
-    Price: $34.99 USD
-  - [Pineapple Fruz (Sativa)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43931090911302)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Pineapple_Fruz_Live_Rosin.jpg?v=1761000977
-    Price: $34.99 USD
-  - [Grape Soda (Hybrid)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43931090944070)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Grape_Soda_Live_Rosin.webp?v=1770230673
-    Price: $34.99 USD
-  - [Space Cake (Hybrid](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43931090976838)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Space_Cake_Live_Rosin.webp?v=1770230826
-    Price: $34.99 USD
-  - [Mango Kush (Hybrid)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43931091009606)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Mango_Kush_Live_Rosin.webp?v=1770230710
-    Price: $34.99 USD
-  - [Cherry Blossom (Indica)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43931091042374)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Cherry_Blossom_Live_Rosin.jpg?v=1761001028
-    Price: $34.99 USD
-  - [Monster Cookies (Indica)](https://erthwellness.com/products/fvkd-exotics-thc-a-rosin-disposable-3-5g?variant=43931091075142)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Monster_Cookies_Live_Rosin.jpg?v=1761001042
-    Price: $34.99 USD
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/SampleBundle_7498b1e8-fb35-45bf-8b95-43a03faa4bc9.jpg?v=1759949056
+  Price: $14.00 USD
 - [FVKD Minis THC-A Rosin Disposable – 1.5g](https://erthwellness.com/products/fvkd-minis-thc-a-rosin-disposable-1-5g): Discover FVKD Minis THCA Rosin Disposables featuring premium live rosin, rich terpene flavor, and smooth performance in a compact design.
-  Updated: 2026-12-02T00:33:50Z
+  Updated: 2026-12-08T14:18:31Z
   Vendor: FVKD Exotics
   Product Type: Disposable
   Availability: Available
@@ -1474,7 +1215,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/fvkd-minis-berry-zkittlez-1pk-angled-both_jpg.webp?v=1760668575
     Price: $19.99 USD
   - [Gelonade Vape (Sativa)](https://erthwellness.com/products/fvkd-minis-thc-a-rosin-disposable-1-5g?variant=43917242007622)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/fvkd-minis-gelonade-1pk-angled-both_jpg.webp?v=1760668575
     Price: $19.99 USD
   - [Gluetopia (Hybrid)](https://erthwellness.com/products/fvkd-minis-thc-a-rosin-disposable-1-5g?variant=43917242040390)
@@ -1512,13 +1253,13 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/fvkd-minis-blackberry-moonrocks-1pk-angled-both_jpg.webp?v=1760668575
     Price: $19.99 USD
 - [FVKD THC-A Sugar Disposable – 3.5g](https://erthwellness.com/products/fvkd-thc-a-sugar-disposable-3-5g): Discover the FVKD THCA Sugar Disposable with 3.5g of premium THCA blend for smooth flavor, lasting performance, and powerful effects.
-  Updated: 2026-12-02T01:07:46Z
+  Updated: 2026-12-08T18:02:07Z
   Vendor: FVKD Exotics
   Product Type: Disposable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Dubai_Diesel_Sugar.jpg?v=1760998773
   - [White Gummy (Hybrid)](https://erthwellness.com/products/fvkd-thc-a-sugar-disposable-3-5g?variant=43918996865094)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/White_Gummy_SUGAR.jpg?v=1760998946
     Price: $34.99 USD
   - [Blue Dream (Hybrid)](https://erthwellness.com/products/fvkd-thc-a-sugar-disposable-3-5g?variant=43918996897862)
@@ -1538,43 +1279,43 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Strawberry_Cough_SUGAR.jpg?v=1760998837
     Price: $34.99 USD
   - [Dubai Diesel (Sativa)](https://erthwellness.com/products/fvkd-thc-a-sugar-disposable-3-5g?variant=43930988249158)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Dubai_Diesel_Sugar.jpg?v=1760998773
     Price: $34.99 USD
 - [DIME THC-Free Wellness Pen | Erth Wellness](https://erthwellness.com/products/dime-hemp-wellness-all-in-one-2g-pen-cbd-cbg-cbn-thc-free): Discover the DIME 2g Hemp Wellness Pen with CBD, CBG, and CBN, featuring natural terpenes and adjustable heat settings for smooth vaping.
-  Updated: 2026-12-02T00:27:05Z
+  Updated: 2026-12-09T00:00:41Z
   Vendor: Dime Hemp
   Product Type: Disposable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Honeydew_Dime_Hemp_Pen_17391f03-652b-42b7-bf11-f346be5289e1.jpg?v=1764636933
   - [Honeydew](https://erthwellness.com/products/dime-hemp-wellness-all-in-one-2g-pen-cbd-cbg-cbn-thc-free?variant=44221915037766)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Honeydew_Dime_Hemp_Pen_17391f03-652b-42b7-bf11-f346be5289e1.jpg?v=1764636933
-    Price: $29.99 USD
+    Price: $15.00 USD
   - [Sweet Mint](https://erthwellness.com/products/dime-hemp-wellness-all-in-one-2g-pen-cbd-cbg-cbn-thc-free?variant=44221915070534)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Sweet_Mint_Dime_Hemp_Pen.jpg?v=1764636202
-    Price: $29.99 USD
+    Price: $15.00 USD
   - [Lemon Pound Cake](https://erthwellness.com/products/dime-hemp-wellness-all-in-one-2g-pen-cbd-cbg-cbn-thc-free?variant=44221915103302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/LemonPoundCake.jpg?v=1764636933
-    Price: $29.99 USD
+    Price: $15.00 USD
 - [Loud THC-A Creme SWITCH Disposable – 3.5g](https://erthwellness.com/products/loud-thc-a-creme-switch-disposable-3-5g): Enjoy the LOUD THCA Crème Switch Disposable with dual-chamber technology, rich THCA crème, bold flavors, and smooth, premium vaping.
-  Updated: 2026-12-02T01:08:46Z
+  Updated: 2026-12-09T00:06:05Z
   Vendor: Loud
   Product Type: Disposable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-creme-3.5g-disposable-grapefruit-purple-push-pop.jpg?v=1764793785
   - [Grapefruit (Sativa) x Purple Push Pop (Indica)](https://erthwellness.com/products/loud-thc-a-creme-switch-disposable-3-5g?variant=44231898071110)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-creme-3.5g-disposable-grapefruit-purple-push-pop.jpg?v=1764793785
     Price: $34.99 USD
   - [Hawaiian Punch (Sativa) x Creme Brulee (Indica)](https://erthwellness.com/products/loud-thc-a-creme-switch-disposable-3-5g?variant=44231898103878)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-creme-3.5g-disposable-hawaiian-punch-creme-brulee.jpg?v=1764793799
     Price: $34.99 USD
   - [Citrus Punch (Sativa) x Blueberry Kush (Indica)](https://erthwellness.com/products/loud-thc-a-creme-switch-disposable-3-5g?variant=44231898136646)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-creme-3.5g-disposable-citrus-punch-blueberry-kush.jpg?v=1764793812
     Price: $34.99 USD
   - [Sweet Jesus (Sativa) x Diablo (Indica)](https://erthwellness.com/products/loud-thc-a-creme-switch-disposable-3-5g?variant=44231898169414)
@@ -1582,7 +1323,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-creme-3.5g-disposable-sweet-jesus-diablo.jpg?v=1764793822
     Price: $34.99 USD
   - [Pancake (Sativa) x Pop Rocks (Indica)](https://erthwellness.com/products/loud-thc-a-creme-switch-disposable-3-5g?variant=44231898202182)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-creme-3.5g-disposable-pancake-pop-rocks.jpg?v=1764793851
     Price: $34.99 USD
   - [Blueberry Blast (Sativa) x Lucky (Indica)](https://erthwellness.com/products/loud-thc-a-creme-switch-disposable-3-5g?variant=44231898234950)
@@ -1590,25 +1331,25 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-creme-3.5g-disposable-blueberry-blast-lucky.jpg?v=1764793861
     Price: $34.99 USD
 - [Loud THC-A Crumble SWITCH Disposable – 3.5g](https://erthwellness.com/products/loud-thc-a-crumble-switch-disposable-3-5g): Enjoy the LOUD THCA Crumble Switch Disposable with dual chambers, premium THCA crumble, bold flavors, and smooth, powerful vaping sessions.
-  Updated: 2026-12-02T01:10:10Z
+  Updated: 2026-12-08T23:43:41Z
   Vendor: Loud
   Product Type: Disposable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-crumble-3.5g-disposable-tropicana-cookies-cherry-cheescake_1.jpg?v=1764794295
   - [Tropicana Cookies (Sativa) x Cherry Cheesecake (Indica)](https://erthwellness.com/products/loud-thc-a-crumble-switch-disposable-3-5g?variant=44231924940870)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-crumble-3.5g-disposable-tropicana-cookies-cherry-cheescake_1.jpg?v=1764794295
     Price: $34.99 USD
   - [Honey Hiker (Sativa) x Cherry Kush (Indica)](https://erthwellness.com/products/loud-thc-a-crumble-switch-disposable-3-5g?variant=44231924973638)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-crumble-3.5g-disposable-cherry-kush-honey-hiker.jpg?v=1764794308
     Price: $34.99 USD
   - [Ice Cream Cake (Sativa) x Peach Vibes (Indica)](https://erthwellness.com/products/loud-thc-a-crumble-switch-disposable-3-5g?variant=44231925006406)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-crumble-3.5g-disposable-ice-cream-cake-peach-vibes.jpg?v=1764794321
     Price: $34.99 USD
   - [Omg (Sativa) x Slushy Dream (Indica)](https://erthwellness.com/products/loud-thc-a-crumble-switch-disposable-3-5g?variant=44231925039174)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-crumble-3.5g-disposable-omg-slushy-dream.jpg?v=1764794333
     Price: $34.99 USD
   - [Pink Acai (Sativa) x Brownie Kush (Indica)](https://erthwellness.com/products/loud-thc-a-crumble-switch-disposable-3-5g?variant=44231925071942)
@@ -1616,121 +1357,18 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-crumble-3.5g-disposable-pink-acai-brownie-scout.jpg?v=1764794361
     Price: $34.99 USD
   - [Tangerine Dream (Sativa) x Bubble Gum Gelato (Indica)](https://erthwellness.com/products/loud-thc-a-crumble-switch-disposable-3-5g?variant=44231925104710)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/loud-thca-crumble-3.5g-disposable-tangerine-dream-bubblegum-gelato.jpg?v=1764794371
     Price: $34.99 USD
-- [Loud Diamond Infused Hash Holez |  THCA Pre-Rolls](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls): Elevate every session with LOUD Diamond Infused Hash Holez featuring premium THCA flower, infused diamonds, and rich, smooth flavor.
-  Updated: 2026-12-02T01:05:27Z
-  Vendor: Loud
-  Product Type: Pre-Rolls
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Candy_Land.jpg?v=1764798074
-  - [Single / Candy Land – Sativa](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232002666566)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Candy_Land.jpg?v=1764798074
-    Price: $8.99 USD
-  - [Single / Green Crack – Sativa](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232002699334)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Green_Crack.jpg?v=1764798087
-    Price: $8.99 USD
-  - [Single / Ice Cream Cake – Sativa](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232002732102)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Ice_Cream_Cake.jpg?v=1764798098
-    Price: $8.99 USD
-  - [Single / Guava Burst – Sativa](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232002764870)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Guava_Burst.jpg?v=1764798108
-    Price: $8.99 USD
-  - [Single / Crunch Berries – Hybrid](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232002797638)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Crunch_Berries_73c74b53-ea8b-4bd9-b1b7-023586efd9b3.jpg?v=1766183697
-    Price: $8.99 USD
-  - [Single / Pop Tarts – Hybrid](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232002830406)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Pop_Tarts.jpg?v=1764798130
-    Price: $8.99 USD
-  - [Single / Watermelon Kush – Hybrid](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232092418118)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Watermelon_Kush.jpg?v=1764798142
-    Price: $8.99 USD
-  - [Single / Frozen Grapes – Indica](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232092450886)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Frozen_Grapes.jpg?v=1764798157
-    Price: $8.99 USD
-  - [Single / Girl Scout Cookies – Indica](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232092483654)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Girl_Scout_Cookies.jpg?v=1764798166
-    Price: $8.99 USD
-  - [Single / Blueberry Pancakes – Hybrid](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232092516422)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Blueberry_Pankes_c54440a9-b3f6-4abd-86e6-40d608f68983.jpg?v=1764798201
-    Price: $8.99 USD
-  - [Single / Tropical Popsicle – Indica](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44232092549190)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Tropical_Popsicle.jpg?v=1764798354
-    Price: $8.99 USD
-  - [Single / Cherry Pie - Indica](https://erthwellness.com/products/loud-diamond-infused-hash-holez-thca-pre-rolls?variant=44364950634566)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Cherry_Pie.jpg?v=1766183727
-    Price: $8.99 USD
-- [Royal Queen Seeds – Amnesia Haze Feminized Seeds (Sativa) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-amnesia-haze-feminized-seeds-sativa): Amnesia Haze is a 90s coffeeshop legend and one of the most celebrated sativa-dominant strains in the world. Bred from the original Amnesia Haze genetics, these feminized photoperiod seeds from Royal Queen Seeds deliver the classic “Ami” experience—long-lasting, powerful effects and a bright, citrusy haze flavor that old-school heads and modern connoisseurs both love. These seeds grow into medium–tall plants indoors (around 3–5 feet) and can stretch up to 6–7 feet outdoors in the right climate. Amnesia Haze performs best in warm, long-summer environments or protected greenhouses, rewarding patient growers with very generous yields. Indoors, she can produce around 21–23 oz/m²; outdoors, up to 23–25 oz per plant when conditions are on point. With THC levels up to about 22% and a 70% sativa / 30% indica profile, Amnesia Haze delivers an energetic, mind-bending high that gradually settles into a deep physical relaxation. Expect a layered flavor profile of citrus, earth, herbs and subtle pepper that’s unmistakably “haze”. This is a potent, long-lasting strain—ideal for experienced consumers who appreciate classic European coffeeshop genetics. Strain Highlights Type: Feminized, photoperiod Genetics: Original Amnesia Haze Profile: 70% Sativa / 30% Indica THC: ≈22% | CBD: Medium Effects: Powerful, long-lasting, mentally uplifting with a relaxing body finish Flavours: Citrus, earthy, herbal, peppery Indoor height: 3–5 ft | Outdoor height: 6–7 ft Flowering time: 10–11 weeks (late October harvest outdoors) Yield indoor: 21–23 oz/m² Yield outdoor: 23–25 oz/plant Best climate: Warm, long summers / protected greenhouse Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-11-28T19:44:06Z
-  Vendor: Royal Queen Seeds
-  Product Type: Feminized Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/amnesia-haze.jpg?v=1765234469
-  Price: $34.50 USD
-- [Royal Queen Seeds – White Widow Feminized Seeds (50/50 Hybrid Classic) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-amnesia-haze-feminized-seeds-sativa-copy): White Widow is one of the most famous  strains on the planet—a true Dutch coffeeshop legend from the 1990s that’s still a staple today. Royal Queen Seeds’ take on this icon uses White Widow S1 genetics to deliver a perfectly balanced 50% indica / 50% sativa photoperiod hybrid with reliable growth and a clean, uplifting high. These feminized seeds grow into compact, manageable plants indoors (about 2–3 ft), and up to 5–6 ft outdoors. White Widow performs well in a range of climates, including cooler northern European conditions, as long as she gets plenty of light. Indoors she typically yields 16–19 oz/m² under a 600W light; outdoors, expect around 19–21 oz per plant when grown in good soil and full sun. Flowering takes roughly 8–10 weeks, and plants respond very well to training. You can run her as a single big cola, but topping, LST, SOG, or ScrOG will usually give you a more even canopy and more bud sites. This makes White Widow a friendly choice for both first-time growers and more advanced cultivators running dialed-in setups. With around 19% THC and a terpene profile rich in myrcene, pinene, and caryophyllene, White Widow delivers a strong, head-focused effect that feels bright, motivating, and slightly psychedelic, with a relaxing body undertone. Flavours lean earthy, peppery, and pine-fresh, with a hint of citrus on the exhale—great in joints, vapes, or savoury edibles. Strain Highlights Type: Feminized, photoperiod Genetics: White Widow S1 Profile: 50% Sativa / 50% Indica THC: ≈19% | CBD: Low Effects: Powerful, uplifting head high with a relaxing body stone Flavours: Earthy, pepper, pine with subtle citrus Indoor height: 2–3 ft | Outdoor height: 5–6 ft Flowering time: 8–10 weeks | Harvest: Early October (outdoor) Yield indoor: 16–19 oz/m² | Yield outdoor: 19–21 oz/plant Best climate: Long summers; handles cooler northern climates with good light Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-11-30T04:03:36Z
-  Vendor: Royal Queen Seeds
-  Product Type: Feminized Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/white-widow.jpg?v=1765241547
-  Price: $25.50 USD
-- [Royal Queen Seeds – Sour Diesel Feminized Seeds (California Sativa Classic) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-sour-diesel-feminized-seeds-california-sativa-classic): Sour Diesel is a legendary West Coast sativa that’s earned cult status for its sharp aroma, energising high, and dependable performance in the grow room. Royal Queen Seeds’ feminized Sour Diesel combines Original Diesel x (Northern Light x Shiva x Hawaiian) to deliver a 70% sativa / 30% indica profile with that unmistakable “sour fuel” nose and a long-lasting, clear-headed effect. Bred from classic Californian genetics, Sour Diesel thrives indoors across the globe and outdoors in warm, long-summer climates similar to California or Spain. Indoors, plants typically reach 3–5 ft with some stretch during early flower and finish in about 10–11 weeks. Expect 17–18 oz/m² when dialed in, with resinous, aromatic buds that reek of citrus, sour funk, and fuel. Outdoors, in full sun and favourable weather, Sour Diesel plants can stretch to 5–7 ft and yield around 19–21 oz per plant by late October. She appreciates plenty of light, good airflow, and solid nutrition—ideal for growers who don’t mind giving their plants a bit of extra time in flower in exchange for classic top-shelf sativa buds. With around 19% THC and low CBD, Sour Diesel delivers a clear, uplifting, and physically relaxing effect. The high leans cerebral and energetic, making it a great choice for daytime use, creative projects, and social sessions. Terpene-wise, expect a pungent mix of citrus, sour, fruity, herbal, and peppery notes—true “full Diesel power” in both flavour and aroma. Strain Highlights Type: Feminized, photoperiod Genetics: Original Diesel x (Northern Light x Shiva x Hawaiian) Profile: 70% Sativa / 30% Indica THC: ≈19% | CBD: Low Effects: Clear, uplifting, mentally active with a gentle physical relaxation Flavours: Citrus, sour, fruity, herbal, pepper, classic diesel pungency Indoor height: 3–5 ft | Outdoor height: 5–7 ft Flowering time: 10–11 weeks | Harvest: Late October (outdoor) Yield indoor: 17–18 oz/m² | Yield outdoor: 19–21 oz/plant Best climate: Long summers; thrives in warm, sunny environments Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-12-01T21:35:46Z
-  Vendor: Royal Queen Seeds
-  Product Type: Feminized Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/sour-diesel.jpg?v=1765315718
-  Price: $29.50 USD
-- [Royal Queen Seeds – Blue Cheese Feminized Seeds (Cheese x Blueberry Hybrid) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-blue-cheese-feminized-seeds-cheese-x-blueberry-hybrid): Blue Cheese is a flavorful indica-leaning hybrid created by crossing Original Cheese x Oregon Blueberry Blend, then backcrossing to Cheese to lock in that iconic funk. The result is a 60% indica / 40% sativa strain with dense, trichome-heavy buds and a rich, dessert-meets-dank terpene profile that Cheese and Blueberry fans both love. These feminized, photoperiod seeds typically finish flowering in 8–9 weeks (60–65 days). Indoors, Blue Cheese plants usually reach 3–5 ft, while outdoors they can stretch to 5–7 ft, finishing around late September. The structure is compact and productive, making her ideal for Sea of Green (SOG), hydroponics, or traditional soil grows. With a bit of skill and decent conditions, growers can expect 18–19 oz/m² indoors and roughly 18–19 oz per plant outdoors. She does have a slightly higher leaf-to-flower ratio, so trimming takes a bit more effort—but the payoff is hard, frosty, aromatic buds that more than justify the extra time at the table. Flavour-wise, Blue Cheese is exactly what you’d hope for from her name and lineage: the sweet, fruity notes of Blueberry layered over the earthy, musky, funky Cheese base. THC levels sit around 19% with medium CBD, delivering a clear yet stony, physically relaxing effect that’s great for evening relaxation without completely switching off your mind. Strain Highlights Type: Feminized, photoperiod Genetics: Original Cheese x Oregon Blueberry Blend Profile: 60% Indica / 40% Sativa THC: ≈19% | CBD: Medium Effects: Clear but stony, physically relaxing, classic indica-leaning chill Flavours: Candy-sweet, fruity blueberry with earthy, musky Cheese funk Indoor height: 3–5 ft | Outdoor height: 5–7 ft Flowering time: 8–9 weeks | Harvest: Late September (outdoor) Yield indoor: 18–19 oz/m² | Yield outdoor: 18–19 oz/plant Best climate: Short summers; shines in SOG, hydro, or well-fed soil setups Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-11-27T22:51:56Z
-  Vendor: Royal Queen Seeds
-  Product Type: Feminized Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/blue-cheese.jpg?v=1765316126
-  Price: $27.50 USD
-- [Royal Queen Seeds – Cookies Gelato Feminized Seeds (Ultra-High THC Dessert Hybrid) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-cookies-gelato-feminized-seeds-ultra-high-thc-dessert-hybrid): Cookies Gelato is a heavy-hitting dessert hybrid bred from two modern legends: Girl Scout Cookies x Gelato 33. Designed for experienced smokers with high tolerance, this feminized, photoperiod strain delivers outrageous potency, rich sweet flavours, and impressive yields—all wrapped in dense, resin-dripping buds. Visually, Cookies Gelato looks as strong as it smokes. Bulbous, shimmering flowers are coated in a thick blanket of trichomes, pumping out a staggering 28% THC. One or two hits are often enough, even for seasoned users. The effect is fast and intense: a powerful, balanced hybrid high that hits both mind and body. Expect a euphoric, almost psychedelic headspace—creative, philosophical, and deeply stoned—with a smooth, calming body relaxation underneath. Flavour-wise, Cookies Gelato leans fully into its dessert lineage. The terpene profile blends sugary, fruity, citrus, earthy, and minty notes into an aromatic cloud that’s as indulgent as it sounds. If you love sweet, “cookie-and-cream” style strains, this one belongs on your must-grow list. In the grow room, Cookies Gelato is as productive as she is potent. Indoors, plants typically reach 3–4 ft and reward growers with 19–21 oz/m² after 8–9 weeks of flowering. Outdoors, in short-summer or temperate climates, expect 5–6 ft plants and roughly 21–23 oz per plant, ready to harvest by mid-October. Simple training techniques like LST can help open the canopy, boost light penetration, and push yields to their full potential. Strain Highlights Type: Feminized, photoperiod Genetics: Girl Scout Cookies x Gelato 33 Profile: 50% Sativa / 50% Indica THC: ≈28% | CBD: Low Effects: Extremely potent, balanced high; euphoric, mentally expansive, physically relaxing Flavours: Sweet dessert vibes with citrus, earthy, fruity, and mint notes Indoor height: 3–4 ft | Outdoor height: 5–6 ft Flowering time: 8–9 weeks | Harvest: Mid-October (outdoor) Yield indoor: 19–21 oz/m² | Yield outdoor: 21–23 oz/plant Best climate: Short summers; thrives in well-managed indoor setups and sunny outdoor spots Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-12-02T00:32:58Z
-  Vendor: Royal Queen Seeds
-  Product Type: Feminized Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/cookies-gelato.jpg?v=1765316220
-  Price: $39.00 USD
-- [Royal Queen Seeds – HulkBerry Feminized Seeds (OG Kush x Strawberry Diesel) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-hulkberry-feminized-seeds-og-kush-x-strawberry-diesel): HulkBerry is Royal Queen Seeds’ take on Colorado’s legendary headstash, built from a powerhouse cross of OG Kush x Strawberry Diesel. Inspired by the famous Bruce Banner #3 cut, this 65% sativa / 35% indica strain delivers explosive potency, loud fuel-and-citrus terps, and a long, soaring high that serious smokers will appreciate. Originally a top-shelf favourite in Colorado dispensaries, HulkBerry is all about high-octane resin. THC levels can reach around 27%, and buds come out thick, frosty, and sticky, with classic OG structure and a bright berry twist. Expect chunky Kush-style colas that stretch and swell in flower, backed by a terpene profile blending citrus, diesel, herbal, and pepper notes for a big, mouth-coating flavour. RQS’ HulkBerry leans heavily toward the Bruce Banner #3 pheno—OG looks, subtle strawberry tones, and huge power—but other keeper phenos can pop up too, including more balanced and Strawberry Diesel-leaning expressions. Growers who like to hunt and keep mothers may want to hang onto more than one. In the grow room, HulkBerry is a strong choice for SOG or ScrOG. Indoors, plants reach about 3–5 ft and yield roughly 14–16 oz/m², finishing after 9–11 weeks of flowering. Outdoors, in short-summer or temperate climates, expect 5–7 ft plants and around 23–25 oz per plant, usually ready by late September. On the effects side, HulkBerry hits fast and keeps climbing. A few pulls deliver a clear, uplifting, intensely cerebral high that feels like lighting a fuse—perfect for creative work, social sessions, or daytime use if your tolerance is solid. The body stays relatively light while your mind takes a long, happy trip. Strain Highlights Type: Feminized, photoperiod Genetics: OG Kush x Strawberry Diesel Profile: 65% Sativa / 35% Indica THC: ≈27% | CBD: Low Effects: Clear, uplifting, powerful head high with a light body feel Flavours: Citrus, diesel/fuel, herbal, pepper, with subtle berry notes Indoor height: 3–5 ft | Outdoor height: 5–7 ft Flowering time: 9–11 weeks | Harvest: Late September (outdoor) Yield indoor: 14–16 oz/m² | Yield outdoor: 23–25 oz/plant Best climate: Short summers; ideal for SOG/ScrOG and dialed-in indoor grows Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-12-02T01:00:47Z
-  Vendor: Royal Queen Seeds
-  Product Type: Feminized Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/hulkberry.jpg?v=1765317077
-  Price: $37.00 USD
 - [Royal Queen Seeds – HulkBerry Auto Feminized Seeds (High-Power Bruce Banner Auto) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-hulkberry-auto-feminized-seeds-high-power-bruce-banner-auto): HulkBerry Auto is Royal Queen Seeds’ amped-up autoflower take on the legendary Bruce Banner #3 line. Built from HulkBerry x Diesel Auto (originally Ghost OG x Strawberry Diesel with added autoflower genetics), this 65% sativa / 30% indica / 5% ruderalis strain delivers real photoperiod-level power in a compact, fast, and beginner-friendly auto. Don’t let the size fool you—HulkBerry Auto’s frosty, compact buds can pump out up to 21% THC, easily satisfying seasoned smokers. The effect is clear, uplifting, and energising: a wave of euphoria, sharper focus, and creative drive that makes it an excellent daytime strain. Pair it with a morning coffee, use it for music, movies, gaming, or creative work—this one is built for “on” time, not couchlock. Flavour-wise, HulkBerry Auto leans into a bold, modern profile. Expect a citrus–diesel base with layers of fruity strawberry, spice, earth, and a hint of wood. High levels of limonene, linalool, and myrcene give it a bright, pungent nose and a smooth, flavourful smoke or vape. As a true autoflower, HulkBerry Auto is easy to grow and fast to finish. Indoors, plants typically reach 3–4 ft and yield about 16–19 oz/m², finishing in 6–7 weeks of flower and roughly 8–9 weeks from sprout. Outdoors, in long-summer or warm climates, plants stay similarly compact at 3–4 ft and produce around 3–5 oz per plant, making them great for stealthy balcony or garden grows. With a simple feeding schedule, good light, and basic care, beginners can pull impressive quality and potency from these seeds—no light-cycle changes, no complicated training required. Strain Highlights Type: Autoflowering, feminized Genetics: HulkBerry x Diesel Auto Profile: 65% Sativa / 30% Indica / 5% Ruderalis THC: ≈21% | CBD: Low Effects: Clear, uplifting, energetic, creative; ideal for daytime use Flavours: Citrus, diesel, fruity with notes of strawberry, spice, earth, and wood Indoor height: 3–4 ft | Outdoor height: 3–4 ft Flowering time: 6–7 weeks Total cycle: ~8–9 weeks from sprout Yield indoor: 16–19 oz/m² | Yield outdoor: 3–5 oz/plant Best climate: Long summers; great indoors or in sunny, discreet outdoor spots Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-12-01T17:35:42Z
+  Updated: 2026-12-07T21:12:38Z
   Vendor: Royal Queen Seeds
   Product Type: Autoflower Seeds
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/hulkberry-automatic.jpg?v=1765319306
   Price: $34.50 USD
-- [Royal Queen Seeds – Blue Cheese Auto Feminized Seeds (Cheese x Blueberry Auto) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-blue-cheese-auto-feminized-seeds-cheese-x-blueberry-auto): Blue Cheese Auto brings the iconic Cheese x Blueberry combo into a compact, fast, and stealth-friendly autoflower. Bred from Blueberry x Cheese x Ruderalis, this 40% indica / 35% sativa / 25% ruderalis hybrid pairs funky cheese terps with sweet fruit, manageable potency, and small plants that finish quickly. On the nose and palate, Blue Cheese Auto is all about contrast and balance. Expect pungent skunk and cheese right up front, followed by softer notes of fruit, pepper, and earthiness that round out the smoke. With around 16% THC and low CBD, the high is clear, uplifting, and functional—ideal for daytime sessions, social hangs, or creative work where you still want to stay switched on. In the grow room or garden, Blue Cheese Auto is designed to be easy and versatile. Indoors, plants typically stay 1–2 ft tall, making them perfect for micro-grows, small tents, and stealth setups. Outdoors, they usually reach 2–4 ft and benefit from basic protection from heavy rain to avoid mold. You can keep them extra small with light LST, or let them stretch a bit for maximum yield. The full cycle runs about 10–11 weeks from sprout, with 6–7 weeks of flowering. Indoors, expect around 11–13 oz/m²; outdoors, roughly 2–4 oz per plant in good conditions. As they finish, colas can take on a striking purple tint, adding serious bag appeal to the classic cheesy funk. If you want a Cheese-flavoured auto that’s small, fast, and daytime-friendly, Blue Cheese Auto is an excellent fit. Strain Highlights Type: Autoflowering, feminized Genetics: Blueberry x Cheese x Ruderalis Profile: 40% Indica / 35% Sativa / 25% Ruderalis THC: ≈16% | CBD: Low Effects: Clear, uplifting, functional; relaxed but not couch-locked Flavours: Cheese, earthy, fruity, with a peppery edge Indoor height: 1–2 ft | Outdoor height: 2–4 ft Flowering time: 6–7 weeks Total cycle: ~10–11 weeks from sprout Yield indoor: 11–13 oz/m² | Yield outdoor: 2–4 oz/plant Best climate: Long summers; great for stealth indoor and discreet outdoor grows Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-12-01T15:25:37Z
-  Vendor: Royal Queen Seeds
-  Product Type: Autoflower Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/blue-cheese-automatic.jpg?v=1765320092
-  Price: $27.50 USD
-- [FVKD THC-P Hash Holes (GA/FL)](https://erthwellness.com/products/fvkd-thc-p-hash-holes-ga-fl): THC-P + D8 Hash Holez Maximum Potency. Elevated Experience. Built for the Bold. Step into a new tier of intensity with FVKD THC-P Hash Holes—crafted for those who want more than just a smoke. Each pre-roll features premium, slow-burning hemp flower packed around a potent THC-P infused hash core, delivering a rich, layered experience from first light to final pull. Designed for connoisseurs, the “hash hole” center melts evenly as you burn, creating a smooth, terpene-rich draw with amplified effects that build steadily and hit deeper. THC-P, known for its heightened potency compared to traditional cannabinoids, takes this experience to another level—perfect for seasoned users seeking a stronger, longer-lasting ride. Whether you’re unwinding at night or elevating the moment, FVKD Hash Holes deliver bold flavor, dense clouds, and unmatched intensity in every session. Key Features: THC-P Infused Core – Enhanced potency for a deeper, longer-lasting effect Hash Hole Design – Slow-burning with a rich, even melt and smooth airflow Premium Hemp Flower – Hand-selected for quality, flavor, and consistency High Terpene Profile – Robust aroma and full-spectrum taste Ready-to-Enjoy – No prep, no grind—just light and elevate Perfect For:Experienced users looking for next-level potency, rich flavor, and a premium, full-bodied smoking experience.
-  Updated: 2026-11-10T11:14:10Z
+- [FVKD THC-P Hash Holes](https://erthwellness.com/products/fvkd-thc-p-hash-holes-ga-fl): THC-P + D8 Hash Holez Maximum Potency. Elevated Experience. Built for the Bold. Step into a new tier of intensity with FVKD THC-P Hash Holes—crafted for those who want more than just a smoke. Each pre-roll features premium, slow-burning hemp flower packed around a potent THC-P infused hash core, delivering a rich, layered experience from first light to final pull. Designed for connoisseurs, the “hash hole” center melts evenly as you burn, creating a smooth, terpene-rich draw with amplified effects that build steadily and hit deeper. THC-P, known for its heightened potency compared to traditional cannabinoids, takes this experience to another level—perfect for seasoned users seeking a stronger, longer-lasting ride. Whether you’re unwinding at night or elevating the moment, FVKD Hash Holes deliver bold flavor, dense clouds, and unmatched intensity in every session. Key Features: THC-P Infused Core – Enhanced potency for a deeper, longer-lasting effect Hash Hole Design – Slow-burning with a rich, even melt and smooth airflow Premium Hemp Flower – Hand-selected for quality, flavor, and consistency High Terpene Profile – Robust aroma and full-spectrum taste Ready-to-Enjoy – No prep, no grind—just light and elevate Perfect For:Experienced users looking for next-level potency, rich flavor, and a premium, full-bodied smoking experience.
+  Updated: 2026-12-08T08:54:26Z
   Vendor: FVKD Exotics
   Product Type: Pre-Rolls
   Availability: Available
@@ -1759,60 +1397,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDNakedHolezPreRollSourDiesel1pkFrontJoint.png?v=1769631996
     Price: $15.99 USD
-- [FVKD Premium THC-A Badder Disposables 3.5G](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g): Experience FVKD Premium 3.5g Disposables with rich terpene flavor, premium hemp cannabinoids, and smooth, consistent performance.
-  Updated: 2026-12-02T01:06:57Z
-  Vendor: FVKD Exotics
-  Product Type: Disposable
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Apple-Fritter-1pk-Angled-Both.jpg?v=1770151420
-  - [Apple Fritter (Hybrid)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561195925574)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Apple-Fritter-1pk-Angled-Both.jpg?v=1770151420
-    Price: $39.99 USD
-  - [Girl Scout Cookies (Sativa)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561195958342)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Girl-Scout-Cookies-1pk-Angled-Both.jpg?v=1770151439
-    Price: $39.99 USD
-  - [Godfather OG (Indica)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561195991110)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Godfather-OG-1pk-Angled-Both.jpg?v=1770151452
-    Price: $39.99 USD
-  - [Gods Gift (Indica)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196023878)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Gods-Gift-1pk-Angled-Both.jpg?v=1770151472
-    Price: $39.99 USD
-  - [Gorilla Glue (Hybrid)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196056646)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Gorilla-Glue-1pk-Angled-Both.jpg?v=1770151506
-    Price: $39.99 USD
-  - [Guava Gushers (Sativa)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196089414)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Guava-Gushers-1pk-Angled-Both.jpg?v=1770151523
-    Price: $39.99 USD
-  - [Hella Jelly (Hybrid)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196122182)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Hella-Jelly-1pk-Angled-Both.jpg?v=1770151543
-    Price: $39.99 USD
-  - [Ice Cream Cake (Indica)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196154950)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Ice-Cream-Cake-1pk-Angled-Both.jpg?v=1770151563
-    Price: $39.99 USD
-  - [Jet Fuel Gelato (Sativa)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196187718)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Jet-Fuel-Gelato-1pk-Angled-Both_970db99d-7c5f-4de5-866e-0fabcf522d3a.jpg?v=1770151601
-    Price: $39.99 USD
-  - [Northern Lights (Indica)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196220486)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Northern-Lights-1pk.-Angled-Both.jpg?v=1770151622
-    Price: $39.99 USD
-  - [Sour Diesel (Hybrid)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196253254)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Sour-Diesel-1pk-Angled-Both.jpg?v=1770151686
-    Price: $39.99 USD
-  - [Sunset Sherbert (Sativa)](https://erthwellness.com/products/fvkd-premium-thc-a-disposables-3-5g?variant=44561196286022)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKD-Premium-Disposable-Sunset-Sherbet-1pk-Angled-Both_d22080b4-b412-462c-94f2-65f18f2a3b33.jpg?v=1770151718
-    Price: $39.99 USD
 - [Tripping Hazard Sticker - 8" x 6"](https://erthwellness.com/products/tripping-hazard-sticker-8-x-6)
   Updated: 2026-11-06T00:27:15Z
   Vendor: Erth Wellness
@@ -1827,22 +1411,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Screenshot2026-03-06at4.14.27PM.png?v=1772842529
   Price: $24.99 USD
-- [Royal Queen Seeds – Dynamite Diesel Feminized Seeds (Sour Diesel x Skywalker OG Indica-Dominant) – 3 Seeds](https://erthwellness.com/products/dynamite-diesel-seeds-tyson-2-0-x-royal-queen-seeds): Dynamite Diesel is a hard-hitting, indica-leaning hybrid created from two legendary parents: Sour Diesel x Skywalker OG. Built for potency and terpene lovers, this strain delivers up to 22% THC and a bold flavour profile that mixes earthy, citrus, pepper, pine, and fruity notes into a loud, classic “gas” experience. Royal Queen Seeds teamed up with Tyson 2.0 to bring this champion-grade genetic to seed form—expect big energy, big flavour, and big results. On the effects side, Dynamite Diesel comes out swinging. The experience typically starts with a deep body calm that can feel mellow and heavy, followed by a clear-headed, uplifting wave that keeps the mind engaged and creative. It’s a strong option for unwinding after a long day, kicking back with music or movies, or settling into a relaxed, late-evening vibe—just take it slow if you’re sensitive to higher THC levels. Flavour is a major highlight here. The terpene profile leans diesel-forward and earthy, backed by bright citrus, peppery spice, and a piney finish with a subtle fruitiness underneath. It’s the kind of strain that smells “loud” and tastes just as bold in joints, vapes, or concentrates. In the grow room or garden, Dynamite Diesel shows excellent vigour and a manageable structure with plenty of productive bud sites. Indoors, plants typically reach 3–5 ft (100–150cm) and can produce up to 18–19 oz/m² (up to ~550g/m²) after 9–10 weeks of flowering. Outdoors, given enough sun and a longer season, plants can stretch to 5–7 ft (up to ~200cm) and yield up to 22–24 oz per plant (up to ~675g/plant), with harvests usually landing in October. This strain performs best in long-summer climates, but also thrives indoors with consistent conditions. Strain Highlights Type: Photoperiod, feminizedGenetics: Sour Diesel x Skywalker OGProfile: 65% Indica / 35% SativaTHC: Up to 22% | CBD: LowEffects: Calming, physically relaxing, sleepy, uplifting, clear and creativeFlavours: Citrus, earthy, fruity, pepper, pineIndoor height: 3–5 ft (100–150cm)Outdoor height: 5–7 ft (up to ~200cm)Flowering time: 9–10 weeksHarvest month (outdoor): OctoberYield indoor: 18–19 oz/m² (up to ~550g/m²)Yield outdoor: 22–24 oz/plant (up to ~675g/plant)Best climate: Long summers Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-12-02T00:33:33Z
+- [Royal Queen Seeds – Banana Brawler Feminized Seeds (Gelatti x Blue Power | Tyson 2.0 Collab) – 3 Seeds](https://erthwellness.com/products/banana-brawler-feminized-seeds): Banana Brawler is a heavyweight hybrid built for bold banana flavour, big potency, and brawny performance. Created from Gelatti x Blue Power and developed through the Royal Queen Seeds x Tyson 2.0 collaboration, this photoperiod cultivar pulls from elite US genetic families—Gelato, Biscotti, and Blue Power—to deliver up to 24% THC, standout terps, and strong, productive plants. On the effects side, Banana Brawler comes out fast with a bright, uplifting head high that leans happy, creative, and social. Expect a wave of euphoria, laughter, and mental energy that makes it a great daytime strain for creative work, music, getting outside, or just leveling up your mood—while still keeping the experience smooth and enjoyable despite the high THC. Flavour is the main event. Banana Brawler leads with ripe banana sweetness backed by earthy depth, peppery spice, and a piney edge that keeps each hit crisp and complex. The terp profile is often associated with a blend of caryophyllene, limonene, and linalool, giving it that sweet-tropical top note with a spicy, aromatic finish that carries well in joints, vapes, and concentrates. In the grow room or garden, Banana Brawler earns its name with vigorous growth, sturdy branches, and dense bud development. Indoors, plants typically reach 100–130 cm (about 3.3–4.3 ft) and can yield 16–19 oz/m², finishing in 55–65 days (about 8–10 weeks) of flowering. Outdoors, she performs especially well in short-summer climates, stretching to about 5–6 ft and producing 19–21 oz per plant, with harvests landing in early October under good conditions. Strain Highlights Type: Photoperiod, feminizedGenetics: Gelatti x Blue PowerProfile: 50% Indica / 50% SativaTHC: Up to 24% | CBD: LowEffects: Creative, euphoric, uplifting, laughterFlavours: Banana, earthy, pepper, pineIndoor height: 100–130 cm (3.3–4.3 ft)Outdoor height: 5–6 ftFlowering time: 55–65 days (8–10 weeks)Harvest month (outdoor): Early OctoberYield indoor: 16–19 oz/m²Yield outdoor: 19–21 oz/plantBest climate: Short summers Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
+  Updated: 2026-12-07T21:12:46Z
   Vendor: Royal Queen Seeds
   Product Type: Autoflower Seeds
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/dynamite-diesel.webp?v=1774467926
-  Price: $32.50 USD
-- [Royal Queen Seeds – AMG Feminized Seeds (Sativa) - 3 Seeds](https://erthwellness.com/products/royal-queen-seeds-amg-feminized-seeds-sativa-3-seeds): AMG (Amnesia Mac Ganja) combines two legendary sativa lines—Amnesia and Mexican Haze—into a powerhouse strain known for its award-winning pedigree and intense cerebral effects. With an 80% sativa / 20% indica profile, AMG delivers a strong, mind-forward experience that has earned multiple cup wins and long-standing popularity in Dutch coffeeshops. The AMG strain features a high THC level of up to 22%, making it better suited for experienced consumers. Expect a fast-hitting, euphoric head high that brings mental clarity, elevated mood, and a deeply immersive, almost weightless feeling. While the body effects remain light and relaxing, the primary focus stays on the mind—making this a great choice for unwinding after a long day rather than daytime productivity. In terms of flavour, AMG leans classic and refined. It delivers a blend of citrus and earthy notes, layered with subtle hints of spice and herbal tea. The profile is more traditional and complex, appealing to those who prefer old-school terpene character over sweeter, modern strains. AMG seeds are best suited for growers with a bit of patience, as the slightly longer flowering time pays off in both potency and yield. Indoors, plants typically reach 3–4 ft (90–120cm), while outdoor plants can stretch up to 5–7 ft (150–210cm). With a flowering time of 65–70 days and an outdoor harvest around October, AMG performs best in environments with long, warm summers. Under optimal conditions, yields can reach 16–19 oz/m² indoors and 19–21 oz per plant outdoors. She’s relatively easy to grow and doesn’t require overly complex feeding or environmental control, making her accessible despite her premium genetics. If you’re looking for a potent, sativa-dominant strain with proven genetics, strong mental effects, and classic flavour, AMG is a top-tier option. Strain Highlights Type: Photoperiod, feminizedGenetics: Amnesia x Mexican HazeProfile: 80% Sativa / 20% IndicaTHC: Up to 22% | CBD: Low Effects: Euphoric, mentally clear, uplifting with a light relaxing body feel; best suited for evening useFlavours: Citrus, earthy, with subtle spice and herbal notes Indoor height: 3–4 ft (90–120cm)Outdoor height: 5–7 ft (150–210cm) Flowering time: 65–70 daysHarvest: October Yield indoor: 16–19 oz/m² | Yield outdoor: 19–21 oz/plant Best climate: Long summers; thrives in warm outdoor environments and controlled indoor setups Legal notice:  seeds are sold as  souvenirs/collectibles. Always check and follow your local laws before germinating or cultivating.
-  Updated: 2026-11-30T18:49:23Z
-  Vendor: Royal Queen Seeds
-  Product Type: Feminized Seeds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/amg-amnesia-mac-ganja_1.webp?v=1775234616
-  Price: $39.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/banana-brawler.webp?v=1774468153
+  Price: $29.50 USD
 - [Shelf Talker 8.5" x 11" Folded](https://erthwellness.com/products/shelf-talker-8-5-x-11-folded)
-  Updated: 2026-11-13T23:19:47Z
+  Updated: 2026-12-08T17:38:36Z
   Vendor: Erth Wellness
   Product Type: 
   Availability: Available
@@ -1862,7 +1439,7 @@
   Availability: Available
   Price: $0.00 USD
 - [Road Trip Black Cherry Gummies | Erth Wellness](https://erthwellness.com/products/motel-magic-mushroom-gummies-black-cherry): Try Motel Magic Black Cherry mushroom gummies with Desert Stardust and functional ingredients crafted to support mood, focus, and relaxation.
-  Updated: 2026-12-02T00:07:07Z
+  Updated: 2026-12-09T01:00:49Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -1876,7 +1453,7 @@
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Motel_Magic_Master_black_Cherry.jpg?v=1779128157
     Price: $349.99 USD
 - [Road Trip Juicy Peach Gummies | Erth Wellness](https://erthwellness.com/products/motel-magic-mushroom-gummies-juicy-peach): Experience Motel Magic Juicy Peach mushroom gummies with Desert Stardust and functional mushrooms for balance, focus, and relaxation.
-  Updated: 2026-12-02T00:34:56Z
+  Updated: 2026-12-09T00:09:56Z
   Vendor: Road Trip Mushroom Co.
   Product Type: Mushroom Gummies
   Availability: Available
@@ -1889,36 +1466,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Motel_Magic_Master_Peach.jpg?v=1779128133
     Price: $349.99 USD
-- [FVKD x LOUD Live Rosin Disposable | Erth Wellness](https://erthwellness.com/products/fvkd-x-loud-cold-pressed-live-rosin-disposable-2-5g): Experience the FVKD x LOUD 2.5G Live Rosin Disposable with solventless extraction, ceramic coil, USB-C charging, and premium flavor.
-  Updated: 2026-12-02T01:10:17Z
-  Vendor: Loud
-  Product Type: Disposable
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDxLoudDisposableCherryRuntzHybrid1pkAngleDevice.png?v=1779400852
-  - [Cherry Runtz (Hybrid)](https://erthwellness.com/products/fvkd-x-loud-cold-pressed-live-rosin-disposable-2-5g?variant=45074008309830)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDxLoudDisposableCherryRuntzHybrid1pkAngleDevice.png?v=1779400852
-    Price: $34.99 USD
-  - [Blueberry Blast (Sativa)](https://erthwellness.com/products/fvkd-x-loud-cold-pressed-live-rosin-disposable-2-5g?variant=45074008342598)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDxLoudDisposableBlueberryBlastSativa1pkAngleDevice.png?v=1779400852
-    Price: $34.99 USD
-  - [Coastal Kush (Indica)](https://erthwellness.com/products/fvkd-x-loud-cold-pressed-live-rosin-disposable-2-5g?variant=45074008375366)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDxLoudDisposableCoastalKushIndica1pkAngleDevice.png?v=1779400852
-    Price: $34.99 USD
-  - [Pineapple OG (Sativa)](https://erthwellness.com/products/fvkd-x-loud-cold-pressed-live-rosin-disposable-2-5g?variant=45074008408134)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDxLoudDisposablePineappleOGSativa1pkAngleDevice.png?v=1779400855
-    Price: $34.99 USD
-  - [Purple Pakistani Haze (Indica)](https://erthwellness.com/products/fvkd-x-loud-cold-pressed-live-rosin-disposable-2-5g?variant=45074008440902)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDxLoudDisposablePurplePakistaniHazeIndica1pkAngleDevice.png?v=1779400852
-    Price: $34.99 USD
-  - [Strawberry Banana (Hybrid)](https://erthwellness.com/products/fvkd-x-loud-cold-pressed-live-rosin-disposable-2-5g?variant=45074008473670)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/FVKDxLoudDisposableStrawberryBananaHybrid1pkAngleDevice.png?v=1779400852
-    Price: $34.99 USD
 - [Thanks For Tripping With Us Hat - Happy Caps x Road Trip](https://erthwellness.com/products/thanks-for-tripping-with-us-hat-happy-caps-x-road-trip): Foam Front, Trucker Hat with Puff Printed "Thank You For Tripping With Us" Limited Edition Happy Caps x Road Trip Hat
   Updated: 2026-11-23T17:19:25Z
   Vendor: Erth Wellness
@@ -1927,7 +1474,7 @@
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/ThankYouforTrippingWithUsBlackHat.png?v=1786474376
   Price: $30.00 USD
 - [FVKD Green Lotus Disposables 1.5G (NEW)](https://erthwellness.com/products/fvkd-greenlotus-1-5g-disposables): FVKD Green Lotus Disposable Collection Discover the FVKD Green Lotus collection - crafted for those who appreciate a smooth, elevated experience. Each 1.5-gram disposable delivers a rich, flavorful draw designed to ease you into a state of calm euphoria and relaxation, session after session. Contains no cannabinoids, kratom, mushrooms, kava, or 7-OH. Explore the Flavors: Berry Bomb - A juicy burst of mixed berries hits first, sweet and tart in equal measure, with a smooth, cooling finish that lingers on the exhale. Bubble Gum - Nostalgic and sugary-sweet, this flavor brings the classic taste of bubble gum straight to your palate - playful, smooth, and satisfying with every puff. Cherry Crush - Bold and luscious ripe cherry flavor takes center stage, balanced with a touch of natural sweetness for a rich, fruit-forward experience. Citrus Shock - A zesty, invigorating blend of citrus notes delivers a bright, tangy wake-up call to the senses - crisp, refreshing, and energizing. Grape Pop - Deep, sweet grape flavor with a fizzy, candy-like edge - smooth on the inhale and satisfyingly sweet all the way through. Melon Rush - An intense, layered flavor profile built for those who want more - bold, complex, and designed to deliver maximum satisfaction in every draw. How to Use Press the button 5 times to turn on Press 3 times to pre-heat the device Hold the button and inhale for a stronger hit Inhale naturally (without pressing the button) for a smoother, lighter draw Press the button 3 times to turn off
-  Updated: 2026-12-02T00:33:08Z
+  Updated: 2026-12-09T00:47:57Z
   Vendor: FVKD Exotics
   Product Type: Disposable
   Availability: Available
@@ -2040,15 +1587,330 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Epithalon_10mg_single_front_CL.png?v=1788223156
   Price: $29.99 USD
-[List Continued](https://erthwellness.com/a/llms-agent/llms.txt?shop=erth-cbd.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NTI3Nzg3MjI5MjU0LCJsYXN0X3ZhbHVlIjoiODUyNzc4NzIyOTI1NCJ9)
+- [JCGHK](https://erthwellness.com/products/jcghk)
+  Updated: 2026-11-12T18:17:55Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GHKCu_50mg_single_front_CL.png?v=1788223298
+  - [50mg](https://erthwellness.com/products/jcghk?variant=46477559464006)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GHKCu_50mg_single_front_CL.png?v=1788223298
+    Price: $29.99 USD
+  - [100MG](https://erthwellness.com/products/jcghk?variant=46477559496774)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GHKCu_100mg_single_front_CL.png?v=1788223325
+    Price: $49.99 USD
+- [JCBTG](https://erthwellness.com/products/jcbtg)
+  Updated: 2026-11-24T17:04:20Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GHK_TB_BPC_70mg_single_front_CL.png?v=1788223401
+  Price: $99.99 USD
+- [JCTIR](https://erthwellness.com/products/jctir)
+  Updated: 2026-11-24T17:04:15Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GLP2T_15mg_single_front_CL.png?v=1788223678
+  - [15mg](https://erthwellness.com/products/jctir?variant=46477563297862)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GLP2T_15mg_single_front_CL.png?v=1788223678
+    Price: $39.99 USD
+  - [30mg](https://erthwellness.com/products/jctir?variant=46477571293254)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GLP2T_30mg_single_front_CL.png?v=1788223698
+    Price: $59.99 USD
+  - [60mg](https://erthwellness.com/products/jctir?variant=46477571326022)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/glp-2t_60_single_frontCL.png?v=1788224082
+    Price: $99.99 USD
+- [JCRET](https://erthwellness.com/products/jcret)
+  Updated: 2026-11-17T20:36:46Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GLP3R_10mg_single_front_CL.png?v=1788224307
+  - [10mg](https://erthwellness.com/products/jcret?variant=46477582172230)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GLP3R_10mg_single_front_CL.png?v=1788224307
+    Price: $59.99 USD
+  - [20mg](https://erthwellness.com/products/jcret?variant=46477582204998)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GLP3R_20mg_single_front_CL.png?v=1788224396
+    Price: $99.99 USD
+  - [40mg](https://erthwellness.com/products/jcret?variant=46477582237766)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/glp-3R_40_single_frontCL.png?v=1788224375
+    Price: $149.99 USD
+- [JCGON](https://erthwellness.com/products/jcgon2)
+  Updated: 2026-11-06T00:26:25Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Gonadorelin_2mg_single_front_CL.png?v=1788224571
+  Price: $29.99 USD
+- [JCIGF](https://erthwellness.com/products/jcigf)
+  Updated: 2026-11-06T00:26:25Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/IGF1LR3_1mg_single_front_CL.png?v=1788224699
+  Price: $99.99 USD
+- [JCIPA](https://erthwellness.com/products/jcipa)
+  Updated: 2026-11-06T00:26:26Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Ipamorelin_5mg_single_front_CL.png?v=1788224788
+  - [5mg](https://erthwellness.com/products/jcipa?variant=46477587251270)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Ipamorelin_5mg_single_front_CL.png?v=1788224788
+    Price: $29.99 USD
+  - [10mg](https://erthwellness.com/products/jcipa?variant=46477587284038)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Ipamorelin_10mg_single_front_CL.png?v=1788224834
+    Price: $49.99 USD
+- [JCKISS](https://erthwellness.com/products/jckiss)
+  Updated: 2026-11-06T00:26:26Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Kissipeptin_5mg_single_front_CL.png?v=1788237432
+  Price: $34.99 USD
+- [JCBTGK](https://erthwellness.com/products/jcbtgk)
+  Updated: 2026-11-17T20:36:37Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/GHK_TB_BPC_KPV_80mg_single_front_CL.png?v=1788237604
+  Price: $119.99 USD
+- [JCKPV](https://erthwellness.com/products/jckpv)
+  Updated: 2026-11-06T00:26:26Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/KPV_10mg_single_front_CL.png?v=1788237718
+  Price: $39.99 USD
+- [JCLL37](https://erthwellness.com/products/jcll37)
+  Updated: 2026-11-06T00:26:22Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/LL37_5mg_single_front_CL.png?v=1788237836
+  Price: $49.99 USD
+- [JCMGF](https://erthwellness.com/products/jcmgf)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/MGF_2mg_single_front_CL.png?v=1788237944
+  Price: $49.99 USD
+- [JCMT1](https://erthwellness.com/products/jcmt1)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/MT1_10mg_single_front_CL.png?v=1788238194
+  Price: $29.99 USD
+- [JCMT2](https://erthwellness.com/products/jcmt2)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/MT2_10mg_single_front_CL.png?v=1788238293
+  Price: $29.99 USD
+- [JCNAD](https://erthwellness.com/products/jcnad)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/10ml_front_NAD1000_cl.png?v=1788238676
+  - [100mg](https://erthwellness.com/products/jcnad?variant=46478657552454)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/10ml_front_NAD100_cl_abfc91ca-2979-4a7c-8123-8f097a5f8711.png?v=1788238744
+    Price: $29.99 USD
+  - [500mg](https://erthwellness.com/products/jcnad?variant=46478658011206)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/10ml_front_NAD500_cl.png?v=1788238704
+    Price: $49.99 USD
+  - [1000mg](https://erthwellness.com/products/jcnad?variant=46478658043974)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/10ml_front_NAD1000_cl.png?v=1788238676
+    Price: $69.99 USD
+- [JCOXY](https://erthwellness.com/products/jcoxy)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Oxytocin_single_front_CL.png?v=1788238869
+  Price: $39.99 USD
+- [JCPMGF](https://erthwellness.com/products/jcpmgf)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/PEGMGF_2mg_single_front_CL.png?v=1788239010
+  Price: $49.99 USD
+- [JCSEL](https://erthwellness.com/products/jcsel)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Selank_10mg_single_front_CL.png?v=1788239206
+  Price: $34.99 USD
+- [JCSEM](https://erthwellness.com/products/jcsem10)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Semax_10mg_single_front_CL.png?v=1788239305
+  Price: $39.99 USD
+- [JCSER](https://erthwellness.com/products/jcser)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Sermorelin_10mg_single_front_CL.png?v=1788239422
+  Price: $59.99 USD
+- [JCSS31](https://erthwellness.com/products/jcss31)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/SS31_10mg_single_front_CL.png?v=1788239537
+  Price: $49.99 USD
+- [JCTESA](https://erthwellness.com/products/jctesa)
+  Updated: 2026-11-17T20:36:46Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Tesamorelin_5mg_single_front_CL.png?v=1788239641
+  - [5mg](https://erthwellness.com/products/jctesa?variant=46478689828934)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Tesamorelin_5mg_single_front_CL.png?v=1788239641
+    Price: $49.99 USD
+  - [10mg](https://erthwellness.com/products/jctesa?variant=46478689861702)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Tesamorelin_10mg_single_front_CL.png?v=1788239671
+    Price: $79.99 USD
+- [JCTHY](https://erthwellness.com/products/jcthy)
+  Updated: 2026-11-06T00:26:51Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Thymalin_10mg_single_front_CL.png?v=1788239761
+  Price: $59.99 USD
+- [JCVIP](https://erthwellness.com/products/jcvip)
+  Updated: 2026-11-06T00:26:50Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/VIP_10mg_single_front_CL.png?v=1788239848
+  Price: $59.99 USD
+- [JCBTB](https://erthwellness.com/products/jcbtb)
+  Updated: 2026-11-12T18:17:56Z
+  Vendor: Just Compounds
+  Product Type: Compounds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/BPC_TB_10mg_single_front_CL.png?v=1788239956
+  - [10mg](https://erthwellness.com/products/jcbtb?variant=46478691467334)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/BPC_TB_10mg_single_front_CL.png?v=1788239956
+    Price: $59.99 USD
+  - [20mg](https://erthwellness.com/products/jcbtb?variant=46478691500102)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/BPC_TB_20mg_single_front_CL.png?v=1788240005
+    Price: $99.99 USD
+- [Waggums Calming Soft Gummies for Dogs](https://erthwellness.com/products/waggums-calming-soft-gummies-for-dogs): Soft gummies for calm and balanced behavior. Made with bone broth and crafted in an easy-to-chew gummy format, Waggums® Calming Gummies help promote relaxation and balanced behavior in dogs of all ages. These delicious peanut butter flavored gummies provide daily support for stressful situations, helping dogs stay calm, comfortable, and content without sacrificing taste. Promotes calmness Supports normal behavior Soothes and comforts Peanut butter flavor dogs love Easy-to-chew soft gummy texture Made with bone broth For use in dogs only. Helps support relaxation, calm behavior, and a normal response to environmental stress, such as travel, changes in routine, or unfamiliar surroundings.Active Ingredients per Gummy (6 g) L-Tryptophan: 50 mg Ashwagandha Extract: 50 mg Passion Flower Extract: 25 mg Magnesium Oxide: 10 mg Thiamine Mononitrate: 5 mg Inactive Ingredients: Tapioca Syrup, Water, Beef Bone Broth, Pectin, Inulin, Peanut Butter Flavor.Directions for UseAdminister according to the weight chart below or as directed by your veterinarian. Size Weight Daily Amount Small 5–25 lbs 1 gummy Medium 26–50 lbs 2 gummies Large 51–75 lbs 3 gummies X-Large 76+ lbs 4 gummies Cautions: If animal's condition worsens or does not improve, stop product administration and consult your veterinarian. Safe use in pregnant animals or animals intended for breeding has not been proven.Warnings: Not for human consumption. Keep out of the reach of children and animals. In case of accidental overdose, contact a health professional immediately.Storage and Handling: Store in a cool, dry place. Keep container tightly closed.60 soft gummies (6 g each). Net wt 12.7 oz (360 g). Made in USA with globally sourced ingredients.
+  Updated: 2026-12-06T17:58:16Z
+  Vendor: Daily Pet Co.
+  Product Type: Soft Gummy
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/waggums-calming-group-v4.webp?v=1792792791
+  Price: $24.99 USD
+- [Waggums Digestive Health Soft Gummies for Dogs](https://erthwellness.com/products/waggums-digestive-health-soft-gummies-for-dogs): Complete gut health supplement for dogs. Made with nourishing bone broth and crafted into an easy-to-chew gummy, Waggums® Digestive Health Gummies help support a healthy digestive tract and digestive comfort in dogs of all ages. Formulated with digestive enzymes, psyllium husk, pumpkin seed, flaxseed, apple fiber, papaya extract, and bone broth, these delicious pumpkin-flavored gummies help support beneficial intestinal bacteria, healthy digestion, and normal stool quality. Supports digestive comfort Promotes a healthy gut microbiome Helps maintain healthy stool quality Made with bone broth Easy-to-chew soft gummy texture Supports healthy digestion For use in dogs only. Supports healthy digestion, digestive comfort, beneficial intestinal bacteria, nutrient digestion, and healthy stool quality in dogs.Active Ingredients per Gummy (6 g) Psyllium Husk: 38 mg Pumpkin Seed Powder: 18 mg Flaxseed Powder: 30 mg Safflower Powder: 30 mg Apple Fiber Powder: 25 mg Papaya Extract (4:1): 18 mg Pancreatin 4X (Protease, Amylase & Lipase): 5 mg Inactive Ingredients: Water, Tapioca Syrup, Beef Bone Broth, Chicory Root Fiber (Inulin), Pectin, Natural Pumpkin Flavor, Citric Acid, Sodium Citrate, Potassium Sorbate.Directions for UseAdminister according to the weight chart below or as directed by your veterinarian. Size Weight Daily Amount Small 5–25 lbs 1 gummy Medium 26–50 lbs 2 gummies Large 51–75 lbs 3 gummies X-Large 76+ lbs 4 gummies Cautions: If animal's condition worsens or does not improve, stop product administration and consult your veterinarian. Safe use in pregnant animals or animals intended for breeding has not been proven. Absorption of  taken simultaneously may be delayed. Caution should be used in animals with hemolytic anemia and clotting disorders.Warnings: Not for human consumption. Keep out of the reach of children and animals. In case of accidental overdose, contact a health professional immediately.Storage and Handling: Store in a cool, dry place. Keep container tightly closed.60 soft gummies (6 g each). Net wt 12.7 oz (360 g). Made in USA with globally sourced ingredients.
+  Updated: 2026-12-05T14:48:57Z
+  Vendor: Daily Pet Co.
+  Product Type: Soft Gummy
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/waggums-digestive-group-v4.webp?v=1792792793
+  Price: $24.99 USD
+- [Waggums Hip & Joint Soft Gummies for Dogs](https://erthwellness.com/products/waggums-hip-joint-soft-gummies-for-dogs): Waggums® Hip & Joint Gummies are formulated to help support mobility, flexibility, and joint comfort. Made with bone broth and a soft gummy texture dogs love, these daily supplements help maintain healthy movement, support connective tissue, and promote an active lifestyle for dogs at every stage of life. Helps ease joint stiffness Maintains mobility Supports connective tissue Made with bone broth Delicious chicken flavor Easy-to-chew soft gummy texture For use in dogs only. Helps support normal joint function, mobility, flexibility, cartilage health, connective tissue health, and joint lubrication in healthy dogs.Active Ingredients per Gummy (6 g) Glucosamine Sulfate: 200 mg Methylsulfonylmethane (MSM): 130 mg Chondroitin Sulfate: 120 mg Boswellia serrata Extract: 50 mg Chicken Collagen: 30 mg Turmeric Extract, 95% Curcuminoids: 30 mg Hyaluronic Acid: 25 mg Devil's Claw Root Extract: 20 mg Ginger Root Extract: 15 mg Bromelain: 10 mg Inactive Ingredients: Tapioca Syrup, Water, Beef Bone Broth, Pectin, Inulin.Directions for UseAdminister according to the weight chart below or as directed by your veterinarian. Size Weight Daily Amount Small 5–25 lbs 1 gummy Medium 26–50 lbs 2 gummies Large 51–75 lbs 3 gummies X-Large 76+ lbs 4 gummies Cautions: If animal's condition worsens or does not improve, stop product administration and consult your veterinarian. Safe use in pregnant animals or animals intended for breeding has not been proven. May be a GI irritant. Do not use in high doses with anticoagulant  or patients with stomach ulcers.Warnings: Not for human consumption. Keep out of the reach of children and animals. In case of accidental overdose, contact a health professional immediately.Storage and Handling: Store in a cool, dry place. Keep container tightly closed.60 soft gummies (6 g each). Net wt 12.7 oz (360 g). Made in USA with globally sourced ingredients.
+  Updated: 2026-12-07T21:21:48Z
+  Vendor: Daily Pet Co.
+  Product Type: Soft Gummy
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/waggums-hip-joint-group-v4.webp?v=1792792797
+  Price: $24.99 USD
+- [Waggums Multivitamin Soft Gummies for Dogs](https://erthwellness.com/products/waggums-multivitamin-soft-gummies-for-dogs): Support everyday health with Waggums® Multivitamin Gummies. Made with bone broth and formulated to complement your dog's daily wellness routine, these soft and flavorful gummies help support immune function, healthy energy levels, and overall vitality. The easy-to-chew texture makes them a convenient daily addition for dogs of all sizes. Supports daily wellness Immune system support Promotes healthy energy Made with bone broth Savory beef liver flavor Easy-to-chew soft gummy texture Ingredients: Tapioca Syrup, Water, Beef Bone Broth, Pectin, Fish Oil Powder, Inulin, Ascorbic Acid, Vitamin E Supplement, Niacin Supplement, Manganese Gluconate, Thiamine Mononitrate, Pantothenic Acid, Riboflavin, Vitamin B12 Supplement, Pyridoxine Hydrochloride, Folic Acid, Biotin, Citric Acid, Beef Liver Flavor.Pet Nutrition Facts (per gummy, 6 g)Calories per gummy: 18 (calculated value). Manganese (min): 500 mcg Vitamin E (min): 10 IU Thiamine (min): 2 mg Riboflavin (min): 1 mg Pantothenic acid (min): 2 mg Niacin (min): 5 mg Pyridoxine (min): 0.5 mg Folic Acid (min): 100 mcg Vitamin B12 (min): 10 mcg Biotin (min): 50 mcg Vitamin C (min): 50 mg This product is intended for intermittent or supplemental feeding only.Feeding DirectionsAdminister according to the weight chart below or as directed by your veterinarian. Size Weight Daily Amount Small 5–25 lbs 1 gummy Medium 26–50 lbs 2 gummies Large 51–75 lbs 3 gummies X-Large 76+ lbs 4 gummies Handling & Storage: Store in a cool, dry place. Reseal pouch after each use.60 soft gummies (6 g each). Net wt 12.7 oz (360 g). Made in USA with globally sourced ingredients.
+  Updated: 2026-12-02T20:57:26Z
+  Vendor: Daily Pet Co.
+  Product Type: Soft Gummy
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/waggums-multivitamin-group-v4.webp?v=1792792798
+  Price: $24.99 USD
+- [Waggums Skin & Coat Soft Gummies for Dogs](https://erthwellness.com/products/waggums-skin-coat-soft-gummies-for-dogs): Support healthy skin and a beautiful coat with Waggums® Skin & Coat Gummies. Made with bone broth and crafted in a soft, easy-to-chew gummy format, these tasty salmon flavored supplements help nourish the skin, promote coat shine, and support dogs with sensitive skin. Supports skin health Promotes a shiny coat Helps support sensitive skin Made with bone broth Salmon flavor dogs love Easy-to-chew soft gummy texture Ingredients: Tapioca Syrup, Water, Beef Bone Broth, Pectin, Fish Oil Powder, Inulin, Salmon Flavor, Ascorbic Acid, Vitamin E Supplement, Niacin Supplement, Thiamine Mononitrate, Pantothenic Acid, Riboflavin, Citric Acid.Pet Nutrition Facts (per gummy, 6 g)Calories per gummy: 18 (calculated value). Eicosapentaenoic Acid (EPA) (min): 4 mg Docosahexaenoic Acid (DHA) (min): 2 mg Vitamin E (min): 10 IU Thiamine (min): 2 mg Riboflavin (min): 1 mg Pantothenic Acid (min): 2 mg Niacin (min): 5 mg Vitamin C (min): 50 mg This product is intended for intermittent or supplemental feeding only.Feeding DirectionsAdminister according to the weight chart below or as directed by your veterinarian. Size Weight Daily Amount Small 5–25 lbs 1 gummy Medium 26–50 lbs 2 gummies Large 51–75 lbs 3 gummies X-Large 76+ lbs 4 gummies Handling & Storage: Store in a cool, dry place. Reseal pouch after each use.60 soft gummies (6 g each). Net wt 12.7 oz (360 g). Made in USA with globally sourced ingredients.
+  Updated: 2026-12-05T14:48:46Z
+  Vendor: Daily Pet Co.
+  Product Type: Soft Gummy
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/waggums-skin-coat-group-v4.webp?v=1792792798
+  Price: $24.99 USD
+- [DĀLY - Energy + Electrolyte Drink - 12pk](https://erthwellness.com/products/daly-energy-electrolyte-paraxanthine-drink): DĀLY brings together smooth, focused energy, meaningful electrolyte support, and functional ingredients in one refreshing 12 oz can. Powered by 200mg of enfinity® Paraxanthine, DĀLY is designed for sustained energy and focus with a smoother feel than the traditional energy-drink experience. Each can delivers 210mg of sodium, 230mg of potassium, and 40mg of magnesium to support everyday hydration, alongside a functional blend of N-Acetyl-L-Tyrosine, Panax Ginseng, L-Theanine, Saffron, and B vitamins to support focus, performance, and daily energy. Why DĀLY 200mg enfinity® Paraxanthine 500mg N-Acetyl-L-Tyrosine 200mg Panax Ginseng Extract 150mg L-Theanine 210mg Sodium 230mg Potassium 40mg Magnesium Saffron Extract Vitamin B3 + B6 Only 5 Calories Aminos + Botanicals Clean, Focused Energy Electrolyte Support Energy. Hydration. Focus. DĀLY is built for people who want more from their energy drink. Paraxanthine-powered energy, essential electrolytes, amino acids, botanicals, and B vitamins come together in one modern functional beverage designed to help you stay sharp, hydrated, and ready for whatever comes next. 12 fl oz (355 mL) per can.
+  Updated: 2026-12-08T22:03:28Z
+  Vendor: DĀLY
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/LL-Shot-09.jpg?v=1793915915
+  - [Orange](https://erthwellness.com/products/daly-energy-electrolyte-paraxanthine-drink?variant=50947265560646)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Orange-TikTok_142e3551-550b-4641-92d3-0df7ff0bf84e.jpg?v=1793916348
+    Price: $36.00 USD
+  - [Pineapple](https://erthwellness.com/products/daly-energy-electrolyte-paraxanthine-drink?variant=50947265593414)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Pineapple-TikTok.jpg?v=1793916365
+    Price: $36.00 USD
+  - [Wild Cherry](https://erthwellness.com/products/daly-energy-electrolyte-paraxanthine-drink?variant=50947265626182)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Wild-Cherry-TikTok.jpg?v=1793916387
+    Price: $36.00 USD
+  - [Lemon Lime](https://erthwellness.com/products/daly-energy-electrolyte-paraxanthine-drink?variant=50947265658950)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/Lemon-Lime-TikTok.jpg?v=1793915920
+    Price: $36.00 USD
+  - [Variety Pack](https://erthwellness.com/products/daly-energy-electrolyte-paraxanthine-drink?variant=50947265691718)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DALY_Energy_Drink_Fruit_Collection.png?v=1793916411
+    Price: $36.00 USD
+  - [Sample 4-Pack](https://erthwellness.com/products/daly-energy-electrolyte-paraxanthine-drink?variant=51335892435014)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DALY_Energy_Can_Collection_Square.png?v=1795565103
+    Price: $14.00 USD
+- [DĀLY - Energy + Electrolyte Drink - (SAMPLE 4-PACK)](https://erthwellness.com/products/daly-energy-electrolyte-drink-12pk-sample-pack): Four Flavors. A Different Kind of Energy. Discover what makes DĀLY different with our 4 Can Sample Pack, featuring all four refreshing flavors in full size 12 oz cans. Powered by 200 mg of enfinity® Paraxanthine instead of caffeine, DĀLY brings together smooth, focused energy, 480 mg of electrolytes, amino acids, botanicals, and B vitamins in one incredibly refreshing beverage. Zero sugar. Zero caffeine. Only 5 calories. Try All Four Flavors Wild Cherry Pineapple Orange Lemon Lime Find your favorite flavor and experience a different kind of energy for yourself. What's Inside Every Can ENERGY + FOCUS 200 mg enfinity® Paraxanthine 500 mg N-Acetyl-L-Tyrosine 150 mg L-Theanine HYDRATION | 480 mg Total Electrolytes 210 mg Sodium 230 mg Potassium 40 mg Magnesium BOTANICALS + VITAMINS 200 mg Panax Ginseng Extract 5 mg Saffron Extract 16 mg Niacin (Vitamin B3) 1.7 mg Vitamin B6 More Than an Energy Drink. DĀLY was created for people who expect more from their energy. Whether you're working, training, traveling, or simply making the most of your day, DĀLY brings energy, hydration, and focus together without compromising on taste. Better Energy. Better Hydration. Better Days. Expect More. Contains four full size 12 fl oz (355 mL) cans, one of each flavor.
+  Updated: 2026-12-08T00:28:55Z
+  Vendor: DĀLY
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/DALY_Energy_Can_Collection_Square.png?v=1795565103
+  Price: $14.00 USD
+- [5 Functional Mushroom Blend Gummies - 60ct](https://erthwellness.com/products/5-functional-mushroom-blend-gummies): Feel Good. Think Clear. Live Happy. Happy Caps Functional Mushroom Gummies combine five powerful functional mushrooms in one delicious daily gummy. Formulated to support mental clarity, relaxation, gut health, immunity, and natural stamina, Happy Caps makes it easy to bring more balance to your everyday life. Each jar contains 60 gummies (30 servings), providing a full month's supply of functional mushroom support. Five Powerful Functional Mushrooms Lion’s Mane: Supports focus, memory, and mental clarity. Reishi: Promotes relaxation and a healthy stress response. Cordyceps: Supports natural energy, endurance, and stamina. Chaga: Supports immune health and antioxidant protection. Turkey Tail: Supports digestive health and immune function. Why Happy Caps? Supports mental clarity and focus Promotes calm and emotional balance Supports gut health and immunity Promotes natural energy and stamina Made with natural fruit flavors Vegan and non-GMO Gluten free, dairy free, and nut free No artificial sweeteners or synthetic dyes Third-party tested for purity and quality 60 gummies per jar 30 servings per container Suggested Use Take 1–2 gummies daily with food. For best results, make Happy Caps part of your daily wellness routine. Serving Size: 2 GummiesServings Per Container: 30Total Gummies: 60 Quality You Can Trust Every batch is third-party tested for purity and quality, including screening for over 70 pesticides, four heavy metals, and 16 microbial contaminants. Five Functional Mushrooms. One Daily Habit. A Happier You.
+  Updated: 2026-12-09T00:39:24Z
+  Vendor: Happy Caps
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0104/8497/3626/files/happy-caps-bottle-rendering-white2_6cc86c64-4a6a-48bd-bcfc-78a981ec987f.webp?v=1796776301
+  Price: $34.99 USD
+[List Continued](https://erthwellness.com/a/llms-agent/llms.txt?shop=erth-cbd.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDQwMjA5NTcyNjY2MiwibGFzdF92YWx1ZSI6IjEwNDAyMDk1NzI2NjYyIn0%3D)
 
 ## Collections
 
 - [Home page](https://erthwellness.com/collections/frontpage): Shop Erth Wellness for lab-tested CBD, THC & mushroom gummies, chocolates, tinctures & more. Trusted by 350,000+ customers. Free shipping $50+.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 25
 - [Nano-Emulsified Water Soluble CBD](https://erthwellness.com/collections/water-soluble-cbd): Discover water-soluble CBD oil products. Our flagship CBD is versatile and fast-acting for your wellness routine. Shop now.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 3
 - [All Products](https://erthwellness.com/collections/all-products)
   Updated: 2026-08-18T15:49:41Z
@@ -2057,7 +1919,7 @@
   Updated: 2026-08-18T15:49:41Z
   Total Products: 0
 - [Sample Size Products](https://erthwellness.com/collections/cbd-oil-samples): Try free CBD and THC samples from Erth Wellness, including gummies, tinctures, pet CBD, and Delta-9 products before purchasing full-size options.
-  Updated: 2026-12-02T01:10:01Z
+  Updated: 2026-12-08T21:30:33Z
   Total Products: 33
 - [Hemp CBD Flower](https://erthwellness.com/collections/hemp-flower): Erth Hemp offers award winning Hemp CBD flower which is grown on our outdoor farm in California. Check out our website for info.
   Updated: 2026-08-18T15:49:42Z
@@ -2066,7 +1928,7 @@
   Updated: 2026-08-18T15:49:42Z
   Total Products: 0
 - [CBN for Sleep - Turn to Erth Wellness and Sleep More Soundly Every Night!](https://erthwellness.com/collections/cbd-for-sleep): Discover the natural sleep solution you've been searching for with our expertly crafted CBD cartridge for sleep. Give it a try today and wake up refreshed!
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T17:25:18Z
   Total Products: 10
 - [Get your Daily Serving of CBD with Our Convenient CBD Capsules!](https://erthwellness.com/collections/cbd-capsules): Get precise CBD dosing with Erth Wellness CBD capsules. Our easy-to-swallow capsules contain a blend of natural herbs and amino acids. Shop online today!
   Updated: 2026-08-18T15:49:42Z
@@ -2078,19 +1940,19 @@
   Updated: 2026-08-18T15:49:42Z
   Total Products: 0
 - [Enjoy the Relieving Effects of Our Affordable Delta-8 Tincture](https://erthwellness.com/collections/delta-8-tincture): Experience the benefits of delta-8 THC with our premium tinctures! Made from high-quality delta-8 THC, our expertly crafted tinctures offer a potent and effective experience. With various dosages and flavors to choose from, find the perfect tincture to fit your needs. Try our delta-8 tinctures today and discover the benefits of this exciting cannabinoid!
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 3
 - [Bundles](https://erthwellness.com/collections/best-sellers)
-  Updated: 2026-11-30T21:21:12Z
+  Updated: 2026-12-08T21:30:33Z
   Total Products: 7
 - [Delta-8 Softgels](https://erthwellness.com/collections/delta-8-softgels): Our Storyteller Delta-8 is now available in a consistent and convenient dose of 25mg per softgel.
   Updated: 2026-08-18T15:49:42Z
   Total Products: 0
 - [Discover the Blissful Experience of Our Delta-8 Gummies](https://erthwellness.com/collections/delta-8-gummies): Discover the benefits of our potent Delta-8 gummies! Crafted to deliver a calming sensation, these gummies are perfect for unwinding or boosting creativity. Order now for a delightful experience.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 3
 - [Delta 9 Gummies](https://erthwellness.com/collections/delta-9-gummies-farm-bill-compliant): Shop Erth Wellness Delta 9 gummies.Lab-tested, hemp-derived, and crafted for a smooth, reliable experience. Discover edibles made with quality you can trust.
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 11
 - [Premium HHC Gummies at Erth Wellness](https://erthwellness.com/collections/hhc-gummies): Buy our HHC gummies made of HHC extract in delicious vegan fruit-flavored gummies.
   Updated: 2026-09-30T05:10:08Z
@@ -2099,7 +1961,7 @@
   Updated: 2026-08-18T15:49:42Z
   Total Products: 0
 - [CBD Tincture](https://erthwellness.com/collections/all-tinctures): Shop premium CBD tincture at Erth Wellness.Full-spectrum hemp extract oil crafted for fast absorption and daily wellness support. Order online today.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 11
 - [Buy THC-O Disposable Vape Pen Online | Erth](https://erthwellness.com/collections/hhc-disposables): Get your THC-O Vape pen at Erth Wellness online. We also offer other THC-O product like THC-O gummies. | Buy now!
   Updated: 2026-08-18T15:49:42Z
@@ -2111,100 +1973,100 @@
   Updated: 2026-08-18T15:49:42Z
   Total Products: 0
 - [All Rechargeable Vape Pens](https://erthwellness.com/collections/all-vape-pens)
-  Updated: 2026-12-02T00:30:01Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 13
 - [CBD Vape Juice](https://erthwellness.com/collections/cbd-vape-juice): Discover THC-free CBD vape juice in delicious flavors, crafted for a smooth vaping experience with premium hemp-derived CBD from Erth Wellness.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-07T21:40:10Z
   Total Products: 5
 - [THC-O Cartrdiges](https://erthwellness.com/collections/thc-o-cartrdiges)
   Updated: 2026-08-18T15:49:42Z
   Total Products: 0
 - [All Disposables](https://erthwellness.com/collections/all-disposables): Explore our full lineup of premium disposable vapes. This collection features FVKD Exotics THC-A Rosin, Liquid Diamonds, Diamond Sauce, Sugar 3.5g disposables, compact 1.5g Minis, Loud SWITCH THC-A disposables, plus the THC-free DIME All-In-One 2g wellness pen with CBD, CBG, and CBN. Whether you’re looking for dab-style potency or a smooth non-intoxicating option, every device is pre-filled, pre-charged, and ready to puff—no refills or maintenance required. Just grab your favorite strain or formula and enjoy a clean, convenient experience from first draw to last.
-  Updated: 2026-12-02T00:30:01Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 14
 - [THC-O Carts](https://erthwellness.com/collections/thc-o-carts)
   Updated: 2026-08-18T15:49:43Z
   Total Products: 0
 - [Sleep Gummies](https://erthwellness.com/collections/gummies-for-sleep): Fall asleep faster and wake up refreshed with Erth Wellness Sleep Gummies. Made with natural ingredients to support restful, restorative sleep every night.
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T17:25:18Z
   Total Products: 8
 - [Full Spectrum Gummies](https://erthwellness.com/collections/full-spectrum-cbd-gummies): Level up your wellness game with our Full-Spectrum CBD + THC gummies. These powerhouse edibles combine the best of both worlds, blending full-spectrum hemp oil with a balanced dose of Delta-9 THC. Perfectly crafted for those seeking comprehensive relief and a harmonious, gentle high, our gummies are your go-to for on-the-go wellness, discreet enjoyment, and long-lasting benefits.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 1
 - [THC Free Gummies](https://erthwellness.com/collections/thc-free-gummies): Enjoy THC-free hemp gummies made with premium cannabinoids to support relaxation, stress relief, and everyday wellness without THC.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 3
 - [CBD Gummies for Pain Relief](https://erthwellness.com/collections/cbd-for-relief): Shop premium CBD gummies for pain relief at Erth Wellness. Fast-acting, lab-tested formulas crafted to ease discomfort naturally. Order today.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 14
 - [CBD for Stress](https://erthwellness.com/collections/cbd-for-stress): Erth Wellness CBD for stress relief: Try our natural, effective CBD products to reduce anxiousness, promote relaxation, and improve your overall well-being.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T21:30:33Z
   Total Products: 7
 - [for Recreational Use](https://erthwellness.com/collections/recreational-use): Indulge in a safe and satisfying recreational experience with our premium Delta-8 or Delta-9 THC products. Enjoy euphoric and relaxing effects today.
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 56
 - [Enhance Creativity](https://erthwellness.com/collections/cbd-for-creativity): Boost creativity and focus with premium CBD products designed to promote calm, clarity, and everyday wellness from Erth Wellness.
-  Updated: 2026-12-02T00:10:02Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 12
 - [Topicals](https://erthwellness.com/collections/topicals): Topicals: Soothe sore muscles, relieve pain, and improve skin health with our natural, organic CBD topicals. Shop our collection today!
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 6
 - [THC Free (CBD Isolate & Broad Spectrum)](https://erthwellness.com/collections/thc-free-cbd-isolate-broad-spectrum)
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 4
 - [Full Spectrum CBD](https://erthwellness.com/collections/full-spectrum-cbd): Full Spectrum CBD: Shop our premium collection of full spectrum CBD products. Experience the entourage effect with our quality CBD oils, capsules, and gummies.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 4
 - [Delta-9 (Compliant)](https://erthwellness.com/collections/delta-9-compliant)
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 17
 - [CBN](https://erthwellness.com/collections/cbn)
-  Updated: 2026-12-02T00:00:03Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 4
 - [Arthridiol](https://erthwellness.com/collections/arthridiol): Extra Strength CBD Topicals for Pain Relief. Ease Muscle & Joint Pain & Reduce Inflammation: Arthridiol
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 4
 - [CBD Gummies](https://erthwellness.com/collections/cbd-gummies): Shop premium CBD gummies from Erth Wellness. Lab-tested, natural ingredients for stress relief, better sleep & daily wellness. Order online today!
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T21:30:33Z
   Total Products: 23
 - [Tinctures by Erth Wellness](https://erthwellness.com/collections/tinctures-erth-wellness): Erth Wellness Tinctures: Premium CBD tinctures for your health and wellness. Shop our selection today and find the perfect tincture for your needs.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 7
 - [Topicals by Erth Welness](https://erthwellness.com/collections/topicals-erth-welness): Erth Wellness Topicals: Soothe sore muscles, relieve pain, and improve your overall wellness with our natural, plant-based topicals. Shop our selection today!
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 3
 - [Capsules by Erth Wellness](https://erthwellness.com/collections/capsules-erth-wellness)
   Updated: 2026-08-18T15:49:43Z
   Total Products: 0
 - [Gummies by Native Extracts](https://erthwellness.com/collections/gummies-native-extracts): Native Extracts' premium Delta-8-THC gummies deliver targeted benefits for an exceptional experience. Choose Storyteller (50mg Delta-8) to blast-off, Dreamcatcher (40mg Delta-8 + 10mg CBN) for sleep, or Warrior (40mg Delta-8 + 10mg CBG) for powerful, restful, or recovery support.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 3
 - [Mushroom Gummies & Chocolates](https://erthwellness.com/collections/road-trip-mushroom-co): Pack your bags for an adventure with Road Trip Mushroom Gummies! These tasty gummies contain premium Amanita Muscaria mushrooms.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 24
 - [Road Trip Amanita Mushroom Gummies](https://erthwellness.com/collections/road-trip-amanita-mushroom-gummies): Introducing the "Hottest" legal psychedelic from Road Trip Mushroom Co. - Amanita Muscaria Mushroom Gummies! Featuring 3500mg (yes you read that correctly) per gummy, making these the absolute strongest Amanita Muscaraia Gummies on the market! Our Amanita Mushroom Gummies were thoroughly crafted to provide a euphoric, psychedelic experience like nothing you've ever experienced! Available in our mouth-watering Blue Raspberry flavor, each pouch contains 4 Road Trip Amanita Muscaria Mushroom Gummies. Looking for an enjoyable alternative to psilocybin? Try our Road Trip Amanita Muscaria Mushroom Gummies and enjoy your trip! Disclaimer: This product is a legal psychedelic that contains absolutely no psilocybin. Consult your doctor before purchasing and use responsibly.
   Updated: 2026-08-18T15:49:43Z
   Total Products: 0
 - [Erth Wellness](https://erthwellness.com/collections/erth-wellness): Shop premium CBD gummies, tinctures, topicals, and wellness products made with quality hemp extracts and trusted ingredients from Erth Wellness.
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 38
 - [All Gummies](https://erthwellness.com/collections/all-gummies): Shop Erth Wellness gummies — THC, Delta-8, CBD & mushroom blends in every flavor. Lab-tested, Farm Bill-compliant, and fast free shipping over $50.
-  Updated: 2026-12-02T01:00:02Z
-  Total Products: 37
+  Updated: 2026-12-09T00:39:47Z
+  Total Products: 38
 - [CBD Gummies for Sleep](https://erthwellness.com/collections/cbd-gummies-for-sleep): Discover CBD sleep gummies by Erth Wellness.A natural way to wind down at night. Lab-tested, high-quality CBD gummies for sleep support.
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T17:25:18Z
   Total Products: 7
 - [Best CBD Topicals](https://erthwellness.com/collections/best-cbd-topicals): Our selection of high-quality CBD creams, balms, and oils can help relieve pain, inflammation, and skin conditions. Erth Wellness
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 7
 - [CBD Gummies](https://erthwellness.com/collections/cbd-gummies-1): Erth Wellness CBD Gummies: Premium CBD gummies made with natural ingredients. Experience the benefits of CBD & find your relief Today!
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 3
 - [Sample](https://erthwellness.com/collections/sample): sample
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 4
 - [Erth Wellness - Disposables](https://erthwellness.com/collections/erth-wellness-disposables): Premium CBD, CBG, THCV, & CBN Disposable Vape Pens. Find Your Perfect Disposable Today!
-  Updated: 2026-12-02T00:10:02Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 1
 - [Erth Wellness Cartridges](https://erthwellness.com/collections/erth-wellness-cartridges)
   Updated: 2026-08-18T15:49:44Z
@@ -2216,7 +2078,7 @@
   Updated: 2026-08-18T15:49:44Z
   Total Products: 0
 - [All products available in online store](https://erthwellness.com/collections/all-products-available-in-online-store)
-  Updated: 2026-12-02T01:10:01Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 107
 - [CBD Vape Pens](https://erthwellness.com/collections/cbd-pens): Achieve your best self with our mission-focused cannabinoid vape pens. Sleep Well, Stay Focused, Recover Strong, Curb your appetite and relieve stress. Elevate your life today! Grab your self the best cbd disposable vape pens around.
   Updated: 2026-08-18T15:49:44Z
@@ -2225,31 +2087,31 @@
   Updated: 2026-08-18T15:49:44Z
   Total Products: 0
 - [CBD for Pets](https://erthwellness.com/collections/cbd-for-pets): Support your pet's wellness with Full Spectrum CBD Pet Drops made with hemp extract, salmon oil, and natural bacon flavor from Erth Wellness.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 10
 - [Daily Pet Co.](https://erthwellness.com/collections/daily-pet-co): Get the highest quality CBD for pets from award-winning brand, Daily Pet Co. All products are tested for safety and with clear marked dosage guides.
-  Updated: 2026-12-01T20:06:38Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 15
 - [Gummy Mushrooms Gummies](https://erthwellness.com/collections/mushroom-gummies): Shop premium mushroom gummies from Erth Wellness. Our gummy mushrooms blend functional fungi with great taste for daily wellness support. Order now.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 30
 - [Mushroom Gummies](https://erthwellness.com/collections/magic-mushroom-gummies): Discover the best legal mushroom gummies of 2024. Our Amanita Muscaria gummies offer potent blends and delicious flavors, ideal for microdosing.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 15
 - [Amanita Mushroom Gummies](https://erthwellness.com/collections/amanita-mushroom-gummies): Explore reviews from happy customers of our Amanita Mushroom Gummies! Available in three delicious flavors for microdosing or full-trip experiences.
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 12
 - [Desert Stardust Gummies](https://erthwellness.com/collections/desert-stardust-gummies): Discover our legal mushroom gummies in Blue Raspberry, Pineapple, Green Apple and Strawberry flavors. Get yours today from Erth Wellness!
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 10
 - [Full Spectrum Tinctures](https://erthwellness.com/collections/full-spectrum-tinctures): Shop full spectrum CBD + THC tinctures from Erth Wellness. Fast-acting drops for relaxation, relief & balance. Lab tested for purity.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 3
 - [For Dogs](https://erthwellness.com/collections/for-dogs)
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 9
 - [Erth Wellness Gummies](https://erthwellness.com/collections/erth-wellness-gummies)
-  Updated: 2026-08-21T17:03:00Z
+  Updated: 2026-12-08T21:30:33Z
   Total Products: 6
 - [Shaka Sweets](https://erthwellness.com/collections/shaka-sweets): Discover Shaka Sweet gummies, a high-potency THC and mushroom blend in THCP, THCV, HHC, Delta-8, and THC blends.
   Updated: 2026-08-18T20:52:48Z
@@ -2258,101 +2120,104 @@
   Updated: 2026-08-18T20:52:48Z
   Total Products: 0
 - [Native Extracts - Gummies](https://erthwellness.com/collections/native-extracts-gummies): Shop Native Extracts Delta-8 gummies for focus, sleep & recovery. Third-party lab tested, Farm Bill-compliant, crafted in the USA. Try today.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 4
 - [Native Extracts - Tinctures](https://erthwellness.com/collections/native-extracts-delta8-tinctures): Shop Native Extracts Delta-8 tinctures with targeted cannabinoid blends for relaxation, recovery, or sleep support from Erth Wellness.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 3
 - [Native Extracts](https://erthwellness.com/collections/native-extracts): Native Extracts focuses on affordable, high-potency alternative cannabinoid blends.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 6
 - [Marketing Items](https://erthwellness.com/collections/marketing-items)
   Updated: 2026-08-18T15:49:45Z
   Total Products: 0
 - [Erth Wellness Best Sellers](https://erthwellness.com/collections/all-products-except-sample-sizes): Browse Erth Wellness's full-size CBD, THC & mushroom lineup — gummies, tinctures, chocolates & more. Lab-tested, Farm Bill-compliant. Free shipping $50+
-  Updated: 2026-12-02T01:00:02Z
-  Total Products: 209
+  Updated: 2026-12-09T00:39:25Z
+  Total Products: 210
 - [All](https://erthwellness.com/collections/all): Explore Erth Wellness's full catalog of CBD, THC & mushroom gummies, chocolates, tinctures & more. Lab-tested, Farm Bill-compliant, made in the USA.
-  Updated: 2026-12-02T01:00:02Z
-  Total Products: 225
+  Updated: 2026-12-09T00:39:25Z
+  Total Products: 226
 - [THC Chocolate Bar](https://erthwellness.com/collections/erth-wellness-thc-chocolate-bars): Shop Erth Wellness THC chocolate bars — rich, potent, lab-tested treats for a smooth, flavorful experience. Farm Bill-compliant. Shop now.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 6
 - [All Chocolates](https://erthwellness.com/collections/all-chocolates): Indulge in Erth Wellness THC & mushroom chocolate bars. Rich, lab-tested treats crafted for relaxation, focus, or a feel-good lift. Shop now.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 11
 - [Mushroom Chocolates](https://erthwellness.com/collections/mushroom-chocolates): Enjoy Road Trip Mushroom Chocolate Bars made with premium chocolate and functional mushrooms for mindful enjoyment and everyday wellness.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 5
 - [THC Gummies](https://erthwellness.com/collections/thc-gummies): Shop premium THC gummies at Erth Wellness. Lab-tested, potent edibles crafted for consistent effects. Fast shipping and discreet packaging. Order today.
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T17:12:20Z
   Total Products: 14
 - [Gummies for Sleep](https://erthwellness.com/collections/gummies-for-sleep-1): Wind down naturally with Erth Wellness Sleep+ Gummies, featuring calming cannabinoids like CBD and CBN to support deep, restful sleep without next-day grogginess.
-  Updated: 2026-12-02T00:00:03Z
+  Updated: 2026-12-08T17:25:18Z
   Total Products: 3
 - [Lions Mane Mushroom Gummies](https://erthwellness.com/collections/lions-mane-mushroom-gummies): Boost focus, clarity, and cognitive health with Erth Wellness Lion’s Mane Gummies—made with high-potency fruiting body extract for real nootropic benefits.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 1
 - [Functional Gummies](https://erthwellness.com/collections/functional-gummies): Explore Erth Wellness Functional Gummies—expertly crafted blends designed to support stress relief, restful sleep, recovery, and daily balance. Clean ingredients, real results.
-  Updated: 2026-12-02T00:00:03Z
+  Updated: 2026-12-08T21:30:33Z
   Total Products: 8
 - [Happy Caps](https://erthwellness.com/collections/happy-caps-mushroom-gummies): Explore Happy Caps Functional Mushroom & Adaptogenic Gummies made with Lion’s Mane, Reishi & Cordyceps for focus, balance & daily well-being.
-  Updated: 2026-12-01T12:14:09Z
-  Total Products: 3
+  Updated: 2026-12-09T00:39:25Z
+  Total Products: 4
 - [FVKD Exotics Company](https://erthwellness.com/collections/fvkd): Explore FVKD Exotics premium THCA vapes, Live Rosin, and Diamond Sauce Disposables—crafted for smooth flavor, extreme potency, and clean performance.
-  Updated: 2026-12-02T00:10:02Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 12
 - [Disposables](https://erthwellness.com/collections/fvkd-thca-disposables): Shop FVKD Disposables—THCA, Live Rosin & Diamond Sauce vapes crafted for pure flavor, smooth vapor, and extreme potency in every hit.
-  Updated: 2026-12-02T00:30:01Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 10
 - [Pre-Rolls](https://erthwellness.com/collections/fvkd-thca-pre-rolls): Premium THCA pre-rolls infused with diamonds and hash for smooth, powerful flavor and performance.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-07T21:40:29Z
   Total Products: 6
 - [Relief and Recovery Gummies](https://erthwellness.com/collections/relief-and-recovery-gummies): Ease tension and bounce back faster with Erth Wellness Relief & Recovery gummies. Lab-tested cannabinoid blends for everyday aches and stress.
-  Updated: 2026-12-02T00:00:03Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 6
 - [Tinctures for Sleep](https://erthwellness.com/collections/tinctures-for-sleep): Struggling to sleep? Shop Erth Wellness sleep tinctures with CBN & THC to help you fall asleep faster and stay asleep longer. Lab tested.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:42Z
   Total Products: 2
 - [CBD Drops for Pets](https://erthwellness.com/collections/cbd-drops-for-pets): Help your pet relax and recover with Erth Wellness CBD drops. Vet-friendly, lab-tested formulas made for dogs and cats of every size.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 2
 - [THC Free Tinctures](https://erthwellness.com/collections/thc-free-tinctures): Prefer THC-free? Shop Erth Wellness broad spectrum tinctures for relief and calm without the high. Lab tested, Farm Bill-compliant.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 4
 - [All Tinctures](https://erthwellness.com/collections/all-tinctures-1)
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 10
 - [All Topicals](https://erthwellness.com/collections/all-topicals): Discover Erth Wellness CBD topicals for targeted relief — balms, creams & roll-ons. Third-party lab tested for purity, potency & peace of mind.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 6
 - [Road Trip - All Products](https://erthwellness.com/collections/road-trip-all-products): Discover the full Road Trip lineup — microdosed gummies and functional mushroom blends for focus, mood & a gentle daily uplift. THC-free
-  Updated: 2026-12-01T12:14:10Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 24
 - [All Pre-Rolls](https://erthwellness.com/collections/all-pre-rolls)
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-07T21:40:29Z
   Total Products: 4
 - [Royal Queen Seeds](https://erthwellness.com/collections/royal-queen-seeds): Shop Royal Queen Seeds genetics, feminized and autoflower options plus the new iGrowCan grow kits. Premium seeds for collectors and home growers.
-  Updated: 2026-12-01T12:14:09Z
+  Updated: 2026-12-07T21:12:47Z
   Total Products: 40
 - [LOUD THCA Disposables and Pre-Rolls](https://erthwellness.com/collections/loud-thca-disposables-and-pre-rolls): Shop LOUD THCA products: Switch Device, 3.5g disposables, and 2g diamond-infused Hash Holez pre-rolls. Ceramic coil, pre-heat, lab-tested COAs.
-  Updated: 2026-12-02T00:30:01Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 5
-- [All Disposable and Pre-Rolls](https://erthwellness.com/collections/all-disposable-and-pre-rolls): Shop all disposables and pre rolls featuring FVKD and LOUD, plus the Dime THC Free Device. Easy picks, fast reorders, and COAs where available.
-  Updated: 2026-12-02T00:30:01Z
+- [All Disposables](https://erthwellness.com/collections/all-disposable-and-pre-rolls): Shop all disposables and pre rolls featuring FVKD and LOUD, plus the Dime THC Free Device. Easy picks, fast reorders, and COAs where available.
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 21
 - [Wholesale Items](https://erthwellness.com/collections/wholesale-items)
   Updated: 2026-08-18T20:52:48Z
   Total Products: 0
 - [All Beverages](https://erthwellness.com/collections/all-beverages): Sip into wellness with Erth Wellness THC & CBD beverages. Refreshing, lab-tested drinks for relaxation, focus, or social moments. Shop today.
-  Updated: 2026-11-11T01:05:35Z
+  Updated: 2026-12-07T21:12:48Z
   Total Products: 4
 - [Cbn Gummies](https://erthwellness.com/collections/cbn-gummies): Fall asleep naturally with Erth Wellness THC-free CBN gummies. Non-habit forming, lab-tested sleep support without the high. Shop now.
-  Updated: 2026-12-02T00:00:03Z
+  Updated: 2026-12-08T12:10:43Z
   Total Products: 6
 - [All THC Products](https://erthwellness.com/collections/all-thc-products): Stock up now and save 40% off with code STOCKUP40 Apply code at checkout
-  Updated: 2026-12-02T01:00:02Z
+  Updated: 2026-12-08T21:30:23Z
   Total Products: 37
+- [DĀLY](https://erthwellness.com/collections/daly)
+  Updated: 2026-12-08T12:10:43Z
+  Total Products: 2
 
 ## Blogs
 
@@ -2999,7 +2864,7 @@
 ## Policies
 
 - [Privacy Policy](https://erthwellness.com/policies/privacy-policy)
-  Updated: 2026-10-29T16:41:41Z
+  Updated: 2026-12-08T19:10:48Z
 - [Shipping Policy](https://erthwellness.com/policies/shipping-policy)
   Updated: 2021-07-07T16:12:35Z
 - [Refund Policy](https://erthwellness.com/policies/refund-policy)
