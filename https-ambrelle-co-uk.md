@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T16:15:17Z
 - Contact Email: mullenedelman@gmail.com
-- Updated At: 2026-12-02T01:20:17.969Z
+- Updated At: 2026-12-09T01:30:42.966Z
 
 ## Products
 
@@ -3376,21 +3376,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/VORN-I-2W-2200K-E26-T_11.jpg?v=1795070749
   Price: $11.99 USD
-- [Hallax Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/hallax-brass-wall-sconce): Brass wall sconce in aged brass finish for hallways and bedrooms. Shop the Hallax Brass Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:45:58Z
-  Vendor: Ambrelle
-  Product Type: Wall Sconces
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_3_DiningRoom_V2_0978_Lifestyle.jpg?v=1795070751
-  Price: $37.99 USD
-- [Ashdol Glass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/ashdol-glass-wall-sconce): Glass wall sconce in white finish for hallways and bedrooms. Shop the Ashdol Glass Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:45:58Z
-  Vendor: Ambrelle
-  Product Type: Wall Sconces
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_6_Credenza-Chair-Vignette_942_Site-crop_2_Lifestyle_efca9fa8-b176-4a4e-9e7f-4fc0a79ee9dd.jpg?v=1795070753
-  Price: $37.99 USD
-[List Continued](https://ambrelle.co.uk/a/llms-agent/llms.txt?shop=bv7fev-r8.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyOTk3Mzc0Mzg4OSwibGFzdF92YWx1ZSI6IjE1NTI5OTczNzQzODg5In0%3D)
+[List Continued](https://ambrelle.co.uk/a/llms-agent/llms.txt?shop=bv7fev-r8.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyOTk3MzQ4MTc0NSwibGFzdF92YWx1ZSI6IjE1NTI5OTczNDgxNzQ1In0%3D)
 
 ## Collections
 
@@ -3472,6 +3458,15 @@
     Author: Ambrelle
   - [Enhance Your Dining Experience: How High to Hang the Ambrelle Yartal Pendant Light with a Comprehensive Chandelier Size Guide for Bedrooms](https://ambrelle.co.uk/blogs/news/enhance-your-dining-experience-how-high-to-hang-the-ambrelle-yartal-pendant-light-with-a-comprehensive-chandelier-size-guide-for-bedrooms): Enhance Your Dining Experience: How High to Hang the Ambrelle Yartal Pendant Light with a Comprehensive Chandelier Size Guide for Bedrooms
     Updated: 2026-12-01T10:01:54Z
+    Author: Ambrelle
+  - [Illuminate Your Home: Understanding Chandelier Size Guides and Hanging Heights for the Ambrelle Fernette Brass and Glass Chandelier](https://ambrelle.co.uk/blogs/news/illuminate-your-home-understanding-chandelier-size-guides-and-hanging-heights-for-the-ambrelle-fernette-brass-and-glass-chandelier): Illuminate Your Home: Understanding Chandelier Size Guides and Hanging Heights for the Ambrelle Fernette Brass and Glass Chandelier
+    Updated: 2026-12-02T10:02:48Z
+    Author: Ambrelle
+  - [Discover the Ambrelle Praane Jute Sculptural Table Lamp and Master Your Chandelier Size Guide for Dining Room Elegance With Tips on Pendant Light Hanging Heights](https://ambrelle.co.uk/blogs/news/discover-the-ambrelle-praane-jute-sculptural-table-lamp-and-master-your-chandelier-size-guide-for-dining-room-elegance-with-tips-on-pendant-light-hanging-heights): Discover the Ambrelle Praane Jute Sculptural Table Lamp and Master Your Chandelier Size Guide for Dining Room Elegance With Tips on Pendant Light Hanging Heights
+    Updated: 2026-12-07T10:00:29Z
+    Author: Ambrelle
+  - [Transform Your Dining Room Lighting with Ambrelle Neritte: Chandelier Size Guide and Perfect Pendant Heights](https://ambrelle.co.uk/blogs/news/transform-your-dining-room-lighting-with-ambrelle-neritte-chandelier-size-guide-and-perfect-pendant-heights): Transform Your Dining Room Lighting with Ambrelle Neritte: Chandelier Size Guide and Perfect Pendant Heights
+    Updated: 2026-12-08T10:02:01Z
     Author: Ambrelle
 
 ## Store Pages
