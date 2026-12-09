@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-09-08T17:39:28Z
 - Contact Email: thedailybetterment@zohomail.com
-- Updated At: 2026-12-02T01:14:34.610Z
+- Updated At: 2026-12-09T01:14:44.411Z
 
 ## Products
 
@@ -231,6 +231,15 @@
     Author: The Daily Betterment
   - [Frequently Asked Questions About Self Help Books You Can Read for Free](https://thedailybetterment.com/blogs/the-daily-read/frequently-asked-questions-about-self-help-books-you-can-read-for-free): Frequently Asked Questions About Self Help Books You Can Read for Free
     Updated: 2026-12-01T07:01:02Z
+    Author: The Daily Betterment
+  - [Understanding the Benefits of Mindset Books for Beginners Available as PDFs](https://thedailybetterment.com/blogs/the-daily-read/understanding-the-benefits-of-mindset-books-for-beginners-available-as-pdfs): Understanding the Benefits of Mindset Books for Beginners Available as PDFs
+    Updated: 2026-12-03T07:00:48Z
+    Author: The Daily Betterment
+  - [Self Help Books to Read Online for Free: A New Era in Personal Development](https://thedailybetterment.com/blogs/the-daily-read/self-help-books-to-read-online-for-free-a-new-era-in-personal-development): Self Help Books to Read Online for Free: A New Era in Personal Development
+    Updated: 2026-12-06T07:00:23Z
+    Author: The Daily Betterment
+  - [Discover Top Self Help PDFs for Beginners to Enhance Your Mindset Journey](https://thedailybetterment.com/blogs/the-daily-read/discover-top-self-help-pdfs-for-beginners-to-enhance-your-mindset-journey): Discover Top Self Help PDFs for Beginners to Enhance Your Mindset Journey
+    Updated: 2026-12-08T07:01:05Z
     Author: The Daily Betterment
 
 ## Store Pages
