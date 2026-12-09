@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2020-09-28T02:47:04Z
 - Contact Email: info@blessedhex.com
-- Updated At: 2026-12-02T00:53:50.122Z
+- Updated At: 2026-12-09T01:13:02.465Z
 
 # Blessèd Hex Candle Company
 
@@ -80,7 +80,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Banish — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/banish): A clean, woody blend of pinon pine, white sage, and oak moss for banishing bad juju (or just bad smells). Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-29T17:18:35Z
+  Updated: 2026-12-08T21:20:10Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -200,7 +200,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Juno — Luxury Mythology Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/juno): A juicy, sharp citrus scent of ruby red grapefruit, yuzu, and lemon inspired by the queen of the Roman gods. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-29T17:19:11Z
+  Updated: 2026-12-08T21:20:11Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
