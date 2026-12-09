@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-09-08T14:30:33Z
 - Contact Email: info@splasharts.in
-- Updated At: 2026-12-01T00:22:22.861Z
+- Updated At: 2026-12-09T00:21:48.904Z
 
 ## Products
 
@@ -263,12 +263,12 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/leaf-ganesha-wooden-effect-nameplate-925.webp?v=1785303598
   Price: ₹2,199.00 INR
 - [Ganesha Wooden Effect Nameplate Spiritual Door Decor](https://splasharts.in/products/ganesha-wooden-effect-nameplate-copy): The Ganesha Wooden Effect Nameplate features premium MDF marine wood construction. This entrance accessory provides durability and a wood appearance for homes.
-  Updated: 2026-11-18T06:03:47Z
+  Updated: 2026-12-08T13:59:11Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/ganesha-wooden-effect-nameplate-606.webp?v=1779700423
-  Price: ₹2,099.00 INR
+  Price: ₹2,499.00 INR
 - [Lotus Nameplate Elegant Floral Entrance Decor](https://splasharts.in/products/lotus-nameplate): The SplashArts Lotus Nameplate features MDF marine wood construction and Vastu principles. This door plate provides durability plus symbols of purity and harmony.
   Updated: 2026-10-23T07:01:02Z
   Vendor: splasharts
@@ -284,12 +284,12 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/peacock-nameplate-593.webp?v=1779700473
   Price: ₹3,899.00 INR
 - [Divine Ganesha Nameplate for Home Entrance Decor](https://splasharts.in/products/divine-ganesha-nameplate): The Divine Ganesha Nameplate features MDF marine wood construction for durability. This entrance accessory displays spiritual symbols to represent enlightenment.
-  Updated: 2026-10-23T07:01:02Z
+  Updated: 2026-12-08T13:59:43Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/divine-ganesha-nameplate-984.webp?v=1779700545
-  Price: ₹1,999.00 INR
+  Price: ₹2,199.00 INR
 - [Tree of Life Nameplate for Home Entrance Decor](https://splasharts.in/products/tree-of-life-nameplate): The Tree of Life Nameplate features MDF marine wood construction for home entrances. This Vastu item symbolizes harmony and prosperity with a durable finish.
   Updated: 2026-10-23T07:01:02Z
   Vendor: splasharts
@@ -312,19 +312,19 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/d44c204ae51df5e4ed3564b4fa9238c5.png?v=1790847835
   Price: ₹2,599.00 INR
 - [Love in the Air Nameplate for Elegant Office Doors](https://splasharts.in/products/love-in-the-air-nameplate): The Love in the Air Nameplate features premium canvas board construction for home entrances and interiors. This product provides door identification and decor.
-  Updated: 2026-10-23T07:01:02Z
+  Updated: 2026-12-08T10:12:53Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/love-in-the-air-nameplate-468.webp?v=1779700750
-  Price: ₹2,499.00 INR
+  Price: ₹2,599.00 INR
 - [Love Birds Nameplate for Office Door Decor SplashArts](https://splasharts.in/products/love-birds-nameplate): The Love Birds Nameplate features a canvas board measuring 17.3cm by 53cm. This customized door sign includes a bird motif and weighs little for easy installation.
-  Updated: 2026-10-23T07:01:03Z
+  Updated: 2026-12-08T10:12:53Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/love-birds-nameplate-749.webp?v=1779700878
-  Price: ₹2,499.00 INR
+  Price: ₹2,599.00 INR
 - [Tree Branch Nameplate Personalized Nature Door Decor](https://splasharts.in/products/tree-branch-nameplate): The Tree Branch Nameplate features 8mm MDF Marine Wood for durability. This personalized door decor identifies homes using nature themes and rustic attributes.
   Updated: 2026-10-23T07:01:02Z
   Vendor: splasharts
@@ -433,11 +433,11 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/divine-ganesha-blessing-nameplate-592.webp?v=1779701354
   Price: ₹2,699.00 INR
 - [Handcrafted Wooden Bark Nameplate for Office Doors](https://splasharts.in/products/wooden-bark-nameplate): The Handcrafted Wooden Bark Nameplate features MDF Marine Wood and a hut design. This nameplate displays family names and house numbers on home entrance doors.
-  Updated: 2026-11-18T06:42:32Z
+  Updated: 2026-12-08T22:20:12Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/handcrafted-wooden-bark-nameplate-859.webp?v=1783924997
+  Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/5f28b05d-c23d-4329-910a-1bcfc193ea58.webp?v=1796725185
   Price: ₹2,399.00 INR
 - [Live Product Options Dimension Crop dynamic custom tool](https://splasharts.in/products/live-product-options-dimension-crop): Enhance your shopping experience with Live Product Options Dimension Crop for customizable and dynamic product selections.
   Updated: 2026-07-10T12:12:45Z
@@ -455,26 +455,26 @@
     Availability: Available
     Price: ₹200.00 INR
 - [Sweet Home Nameplate Decorative Door Decor Welcome Sign](https://splasharts.in/products/sweet-home-nameplate): Elevate your home's charm with our customizable Sweet Home Nameplate, a perfect symbol of love and togetherness.
-  Updated: 2026-10-23T07:01:03Z
+  Updated: 2026-12-08T10:12:54Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/sweet-home-nameplate-667.webp?v=1779701458
-  Price: ₹2,299.00 INR
+  Price: ₹2,399.00 INR
 - [Blossom Nameplate Elegant Floral Office Door Decor](https://splasharts.in/products/blossom-nameplate): Enhance your home with the Blossom Nameplate, featuring customizable love birds design, perfect for celebrating love and togetherness.
-  Updated: 2026-10-23T07:01:03Z
+  Updated: 2026-12-08T10:12:54Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/blossom-nameplate-867.webp?v=1779701497
-  Price: ₹1,999.00 INR
+  Price: ₹2,099.00 INR
 - [Royal Charm Nameplate Elegant Office Door Decor](https://splasharts.in/products/royal-charm): Discover the Moonshine Love Nameplate, a romantic canvas piece perfect for celebrating love with customizable designs.
-  Updated: 2026-10-23T07:01:01Z
+  Updated: 2026-12-08T10:12:55Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/royal-charm-nameplate-981.webp?v=1779701561
-  Price: ₹1,999.00 INR
+  Price: ₹2,099.00 INR
 - [Sunflower Blossom Nameplate Premium Wood Office Decor](https://splasharts.in/products/sunflower-blossom-nameplate): Brighten your home with our customizable Sunflower Blossom Nameplate, perfect for adding a cheerful touch to any space.
   Updated: 2026-10-23T07:01:01Z
   Vendor: splasharts
@@ -966,68 +966,68 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/frosty-flotilla-yacht-painting-hand-painted-seascape-artwork-luxury-665.webp?v=1779702726
   Price: ₹2,999.00 INR
 - [Bird on Branch Nameplate | Personalized Wooden Name Plate for Home](https://splasharts.in/products/bird-on-branch-nameplate): Add a touch of nature to your home with the Bird on Branch Nameplate. A personalized wooden name plate featuring a charming bird design, handcrafted to create a warm and elegant entrance décor.
-  Updated: 2026-11-12T06:54:10Z
+  Updated: 2026-12-08T10:12:55Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/bird-on-branch-nameplate-personalized-wooden-name-plate-for-home-640.webp?v=1779702735
-  Price: ₹1,899.00 INR
+  Price: ₹1,999.00 INR
 - [Divine Grace Cross Nameplate | Personalized Wooden Name Plate for Home](https://splasharts.in/products/divine-grace-cross-nameplate): Bring faith and elegance to your home with the Divine Grace Cross Nameplate. A personalized wooden name plate featuring a beautiful cross design, handcrafted to add a spiritual and graceful touch to your entrance.
-  Updated: 2026-10-23T07:01:56Z
+  Updated: 2026-12-08T10:12:55Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/divine-grace-cross-nameplate-personalized-wooden-name-plate-977.webp?v=1779702797
-  Price: ₹1,599.00 INR
+  Price: ₹1,699.00 INR
 - [Personalized Om Wooden Nameplate for Home Entrance](https://splasharts.in/products/om-nameplate-personalized): Enhance your home entrance with the Om Nameplate – a personalized wooden name plate featuring a sacred Om symbol. Handcrafted design perfect for adding peace, positivity, and elegance to your home décor.
-  Updated: 2026-10-23T07:01:57Z
+  Updated: 2026-12-08T10:12:55Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/om-nameplate-personalized-wooden-name-plate-for-home-entrance-414.webp?v=1779702829
-  Price: ₹1,899.00 INR
+  Price: ₹1,999.00 INR
 - [Cozy Hut Nameplate | Personalized Wooden Name Plate for Home Entrance](https://splasharts.in/products/cozy-hut-nameplate): Shop Cozy Hut Nameplate – a personalized wooden name plate for home entrance. Handcrafted with premium finish, perfect for adding a warm, cozy and stylish touch to your front door décor.
-  Updated: 2026-10-23T07:01:59Z
+  Updated: 2026-12-08T10:12:56Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/cozy-hut-nameplate-personalized-wooden-name-plate-for-home-entrance-283.webp?v=1779702859
-  Price: ₹1,599.00 INR
+  Price: ₹1,699.00 INR
 - [Nanak’s Grace Nameplate | Personalized Wooden Name Plate for Home](https://splasharts.in/products/nanak-s-grace-nameplate): Bring blessings and elegance to your home with the Nanak’s Grace Nameplate. A handcrafted personalized wooden name plate inspired by Sikh spirituality, perfect for a peaceful and divine entrance.
-  Updated: 2026-10-23T07:01:59Z
+  Updated: 2026-12-08T10:12:56Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/nanaks-grace-nameplate-handcrafted-personalized-wooden-name-plate-736.webp?v=1779702891
-  Price: ₹1,899.00 INR
+  Price: ₹1,999.00 INR
 - [Love Nest Wooden Nameplate Handcrafted Heart Decor](https://splasharts.in/products/love-nest-nameplate): Buy Love Nest Nameplate online. Personalized couple name plate for home entrance, perfect for newlyweds, housewarming gifts, and romantic home décor.
-  Updated: 2026-10-23T07:01:56Z
+  Updated: 2026-12-08T10:12:56Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/love-nest-nameplate-handcrafted-personalized-wooden-name-plate-154.webp?v=1779702920
-  Price: ₹1,899.00 INR
+  Price: ₹1,999.00 INR
 - [Royale Luxe Handcrafted Personalized Wooden Home Sign](https://splasharts.in/products/royale-luxe-nameplate-handcrafted-personalized): Royale Luxe Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-10-23T07:01:56Z
+  Updated: 2026-12-08T10:12:57Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/royale-luxe-nameplate-handcrafted-personalized-wooden-for-home-984.webp?v=1779703007
-  Price: ₹2,299.00 INR
+  Price: ₹2,399.00 INR
 - [Elegance Edge Nameplate | Handcrafted Personalized Nameplate for Home](https://splasharts.in/products/elegance-edge-nameplate): Add a personal touch to your entrance with this handcrafted wooden nameplate. Customizable with your name, perfect for home décor, gifting, and housewarming. Durable, stylish, and easy to install.
-  Updated: 2026-10-23T07:01:56Z
+  Updated: 2026-12-08T10:12:57Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/elegance-edge-nameplate-handcrafted-personalized-wooden-for-home-563.webp?v=1779703031
-  Price: ₹1,999.00 INR
+  Price: ₹2,099.00 INR
 - [Welcome Home Nameplate  | Handcrafted Personalized Nameplate for Home](https://splasharts.in/products/welcome-home-nameplate): Add a personal touch to your entrance with this handcrafted wooden nameplate. Customizable with your name, perfect for home decor, gifting, and housewarming. Durable, stylish, and easy to install.
-  Updated: 2026-10-23T07:01:57Z
+  Updated: 2026-12-08T10:12:57Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/welcome-home-nameplate-handcrafted-personalized-wooden-for-entrance-993.webp?v=1779703072
-  Price: ₹1,999.00 INR
+  Price: ₹2,099.00 INR
 - [Cinderella Theme Photo Frame DIY Kit | Paint Your Own Princess Frame](https://splasharts.in/products/cinderella-theme-photo-frame-diy-kit): Create magical memories with the Cinderella Theme Photo Frame DIY Kit, a perfect craft activity and return gift for kids' birthday parties!
   Updated: 2026-07-10T12:12:54Z
   Vendor: splashdiy
@@ -1050,7 +1050,7 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/minecraft-photo-frame-diy-kit-for-kids-paint-your-own-pixel-splash-541.webp?v=1779703153
   Price: ₹599.00 INR
 - [3 Layer Rainbow Photo Frame Fridge Magnet DIY Kit for Kids](https://splasharts.in/products/rainbow-photo-frame-fridge-magnet-diy-kit): 3 layer rainbow photo frame fridge magnet DIY kit for kids. Paint your own colorful magnet, perfect for birthday return gifts, party favors & creative fun.
-  Updated: 2026-11-27T02:37:25Z
+  Updated: 2026-12-04T05:07:56Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
@@ -1756,7 +1756,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/holi-fridge-magnet-diy-kit-for-kids-paint-your-own-festival-craft-277.jpg?v=1779697892
     Price: ₹599.00 INR
 - [Theme Personalised Fridge Magnet DIY Kit |Paint Your Own Magnet](https://splasharts.in/products/name-fridge-magnet-diy-kit): Personalized fridge magnet in themes like Unicorn, Spiderman, Roblox, Peppa Pig, Minion, Teddy, Mermaid, Fairy, Ronaldo & Rumi. Perfect birthday return gift.
-  Updated: 2026-11-27T12:25:56Z
+  Updated: 2026-12-08T19:06:19Z
   Vendor: SplashArts
   Product Type: returngift, nameboard, fridge magnet
   Availability: Available
@@ -2157,7 +2157,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Personalised Name Tag Keychain DIY Kit | Custom Keychain Craft](https://splasharts.in/products/name-tag-keychain-magnet-diy-kit): Personalised name tag keychain DIY kit for kids with paints & brush. Fun custom craft for return gifts, creative activity & unique gifting.
-  Updated: 2026-10-21T10:55:51Z
+  Updated: 2026-12-06T15:13:41Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -2621,12 +2621,12 @@
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/diy-transport-clock-kit-for-kids-paint-your-own-wooden-splash-471.png?v=1783664502
   Price: ₹799.00 INR
 - [DIY Mandala Clock Kit  | Paint Your Own Wooden Clock](https://splasharts.in/products/diy-mandala-clock-kit-paint-your-own-wooden-clock-splash-diy-by-splash-arts): Create, paint and assemble your own Mandala wall clock. Includes paints, brushes, clock machine and kundan for decoration. Fun and decorative activity
-  Updated: 2026-09-04T04:03:26Z
+  Updated: 2026-12-03T06:20:39Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/diy-mandala-clock-kit-paint-your-own-wooden-splash-by-arts-386.png?v=1783664523
-  Price: ₹799.00 INR
+  Price: ₹899.00 INR
 - [Butterfly Rainbow Nameboard DIY Kit for Kids | Personalized Paint Your Own Kit](https://splasharts.in/products/butterfly-rainbow-nameboard-diy-kit-for-kids-personalized-paint-your-own-name-board-birthday-return-gift-i-splash-diy-by-splash-arts): Rainbow Nameboard DIY Kit for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts, creative play, and kids room decor.
   Updated: 2026-09-30T12:17:06Z
   Vendor: SplashArts
@@ -2643,7 +2643,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Kpop Demon Hunter Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/nameboard-diy-kit-for-kids-personalized-paint-your-own-name-board): Kpop Demon Hunter Nameplate DIY Kit for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts.
-  Updated: 2026-11-29T19:02:27Z
+  Updated: 2026-12-07T05:56:56Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2756,65 +2756,65 @@
     Availability: Available
     Price: ₹2,799.00 INR
 - [Classic Lotus Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/classic-lotus-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance): Classic Lotus Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-11-01T18:35:35Z
+  Updated: 2026-12-08T13:58:27Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/classic-lotus-nameplate-i-handcrafted-personalized-wooden-for-home-159.webp?v=1783664589
   - [12 inch](https://splasharts.in/products/classic-lotus-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48480771244189)
     Availability: Available
-    Price: ₹2,199.00 INR
+    Price: ₹2,299.00 INR
   - [15 inch](https://splasharts.in/products/classic-lotus-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48480771276957)
     Availability: Available
-    Price: ₹2,499.00 INR
+    Price: ₹2,599.00 INR
 - [Lotus Pond Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/lotus-pond-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-1): Lotus Pond Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-10-23T07:02:00Z
+  Updated: 2026-12-08T13:52:56Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/lotus-pond-nameplate-i-handcrafted-personalized-wooden-for-home-354.webp?v=1783664605
   - [12 inch](https://splasharts.in/products/lotus-pond-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-1?variant=48481179205789)
     Availability: Available
-    Price: ₹2,199.00 INR
+    Price: ₹2,299.00 INR
   - [15 inch](https://splasharts.in/products/lotus-pond-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-1?variant=48481179238557)
     Availability: Available
-    Price: ₹2,599.00 INR
+    Price: ₹2,699.00 INR
 - [Tulip Elegance  Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/classic-lotus-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance): Tulip Elegance Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-11-14T17:45:45Z
+  Updated: 2026-12-08T13:51:49Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/tulips-elegance-nameplate-i-handcrafted-personalized-wooden-for-home-155.webp?v=1783664627
   - [12 inch](https://splasharts.in/products/classic-lotus-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48484557521053)
     Availability: Available
-    Price: ₹2,199.00 INR
+    Price: ₹2,399.00 INR
   - [15 inch](https://splasharts.in/products/classic-lotus-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48484557553821)
     Availability: Available
-    Price: ₹2,599.00 INR
+    Price: ₹2,799.00 INR
 - [Blooming Roses Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/blooming-roses-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance): Blooming Roses Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-11-24T12:26:25Z
+  Updated: 2026-12-08T13:53:49Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/blooming-roses-nameplate-i-handcrafted-personalized-wooden-for-home-504.webp?v=1783664644
   - [12 inch](https://splasharts.in/products/blooming-roses-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48484744495261)
     Availability: Available
-    Price: ₹2,199.00 INR
+    Price: ₹2,399.00 INR
   - [15 inch](https://splasharts.in/products/blooming-roses-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48484744528029)
     Availability: Available
-    Price: ₹2,599.00 INR
+    Price: ₹2,799.00 INR
 - [Berry Floral Nameplate | Personalized Wooden Nameplate](https://splasharts.in/products/berry-floral-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-copy-copy): Personalize your home entrance with the handcrafted Berry Floral wooden nameplate. Add your family name, surname or flat number. A thoughtful housewarming gift.
-  Updated: 2026-11-22T14:14:47Z
+  Updated: 2026-12-08T14:00:11Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/berry-floral-nameplate-i-handcrafted-personalized-wooden-for-home-676.webp?v=1783664660
   - [13 inch](https://splasharts.in/products/berry-floral-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-copy-copy?variant=48486136152221)
     Availability: Available
-    Price: ₹2,199.00 INR
+    Price: ₹2,299.00 INR
   - [15 inch](https://splasharts.in/products/berry-floral-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-copy-copy?variant=48486136184989)
     Availability: Available
-    Price: ₹2,599.00 INR
+    Price: ₹2,699.00 INR
 - [My Sweet Home Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/my-sweet-home-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy): My Sweet Home Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
   Updated: 2026-10-23T07:01:57Z
   Vendor: splasharts
@@ -2829,17 +2829,17 @@
   Availability: Available
   Price: ₹0.00 INR
 - [Tulip Elegance  Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/tulips-elegance-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance): Tulip Elegance Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-11-30T17:15:47Z
+  Updated: 2026-12-08T22:37:10Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsApp_Image_2026-08-10_at_4.27.55_PM.webp?v=1786359674
+  Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/4e9dd39d-9c58-4bba-adf5-95a164124dd9.webp?v=1796726212
   - [12 inch](https://splasharts.in/products/tulips-elegance-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48783644950685)
     Availability: Available
-    Price: ₹2,399.00 INR
+    Price: ₹2,499.00 INR
   - [15 inch](https://splasharts.in/products/tulips-elegance-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=48783644983453)
     Availability: Available
-    Price: ₹2,699.00 INR
+    Price: ₹2,799.00 INR
 - [Kids Nameboard DIY Kit in box packing | Personalized Paint Your Own Kit](https://splasharts.in/products/personalized-kids-nameboard-diy-kit-box-packing-paint-your-own-name-board-birthday-return-gifts): Kids Nameplate DIY Kit in box packing for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts.
   Updated: 2026-11-27T12:38:45Z
   Vendor: SplashArts
@@ -2937,7 +2937,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/4671ab40-ca57-4b23-a7e1-33c895735a9f.webp?v=1789193814
     Price: ₹250.00 INR
 - [Alphabet Nameboard DIY Kit for Kids | Paint Your Own Name](https://splasharts.in/products/alphabet-nameboard-diy-kit): Paint-your-own wooden alphabet nameboard with your child's initial and name. Paints, brush and pen included. A perfect birthday return gift.
-  Updated: 2026-11-21T11:59:56Z
+  Updated: 2026-12-06T14:05:21Z
   Vendor: SplashArts
   Product Type: returngift, nameboard, fridge magnet
   Availability: Available
@@ -3007,7 +3007,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsApp_Image_2026-09-24_at_3.30.43_PM.webp?v=1790244113
     Price: ₹260.00 INR
 - [Elegance of Lotus  Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance): Tulip Elegance Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-11-21T15:04:25Z
+  Updated: 2026-12-08T13:56:37Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -3015,27 +3015,27 @@
   - [Beige / 12 inch](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=67621011259505)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/elegance_of_lotus.jpg?v=1791291516
-    Price: ₹2,399.00 INR
+    Price: ₹2,499.00 INR
   - [Beige / 15 inch](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=67621011357809)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/elegance_of_lotus.jpg?v=1791291516
-    Price: ₹2,799.00 INR
+    Price: ₹2,899.00 INR
   - [Black / 12 inch](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=67621011292273)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsAppImage2026-10-06at6.15.07PM.jpg?v=1791291361
-    Price: ₹2,399.00 INR
+    Price: ₹2,499.00 INR
   - [Black / 15 inch](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=67621011390577)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsAppImage2026-10-06at6.15.07PM.jpg?v=1791291361
-    Price: ₹2,799.00 INR
+    Price: ₹2,899.00 INR
   - [Turquoise / 12 inch](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=67621011325041)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/Elegance_of_Lotus_550a669d-9373-4e90-8df2-3bc35bd9af72.jpg?v=1791291632
-    Price: ₹2,399.00 INR
+    Price: ₹2,499.00 INR
   - [Turquoise / 15 inch](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance?variant=67621011423345)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/Elegance_of_Lotus_550a669d-9373-4e90-8df2-3bc35bd9af72.jpg?v=1791291632
-    Price: ₹2,799.00 INR
+    Price: ₹2,899.00 INR
 - [Wooden Panel with Ganesha Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/wooden-panel-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy): Wooden Panel with Ganesha Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
   Updated: 2026-11-21T11:12:47Z
   Vendor: splasharts
@@ -3175,7 +3175,7 @@
   Updated: 2026-08-11T11:10:42Z
   Total Products: 12
 - [Fridge Magnets and Key Chain DIY Kit](https://splasharts.in/collections/fridge-magnets): SplashArts offers Splash DIY kits for fridge magnets and keychains. The collection includes animal themes, nameboards, tote painting, coasters, and photo frames.
-  Updated: 2026-11-28T12:33:00Z
+  Updated: 2026-12-07T12:23:05Z
   Total Products: 39
 - [Bookmarks Making DIY Kit](https://splasharts.in/collections/bookmarks): SplashArts offers the Butterfly Bookmark DIY Kit featuring paintable wooden bookmarks. This Splash DIY collection includes creative art and craft activities for kids.
   Updated: 2026-07-28T09:39:13Z
@@ -3184,19 +3184,19 @@
   Updated: 2026-07-28T09:39:13Z
   Total Products: 3
 - [Kids Nameboard DIY kit](https://splasharts.in/collections/diy-kids-nameboard): SplashArts offers personalized SPLASH DIY nameboard kits for kids featuring themes like Aeroplane and Aqua World alongside tote painting and fridge magnet sets.
-  Updated: 2026-11-30T12:22:26Z
+  Updated: 2026-12-07T12:23:05Z
   Total Products: 24
 - [NAMEPLATES](https://splasharts.in/collections/house-nameplates): SplashArts offers handcrafted personalized wooden nameplates for home entrances including the Royale Luxe, Elegance Edge, Love Nest, and Nanaks Grace collections.
-  Updated: 2026-11-25T12:18:43Z
-  Total Products: 61
+  Updated: 2026-12-08T14:01:16Z
+  Total Products: 67
 - [DIY KIT](https://splasharts.in/collections/diy-kits): SplashArts offers Splash DIY kits for fridge magnets, nameboards, tote painting, coasters, and bookmarks. This collection features themed and festival gift sets.
-  Updated: 2026-11-30T12:22:26Z
-  Total Products: 96
+  Updated: 2026-12-07T12:23:05Z
+  Total Products: 97
 - [Tote Painting DIY Kit](https://splasharts.in/collections/block-painting-diy-kit): SplashArts offers a diverse collection of Tote Painting DIY Kits and themed sets including Squid Game designs, Bird and Bee block painting, and fridge magnets.
   Updated: 2026-10-09T07:01:22Z
   Total Products: 9
 - [Photo Frame DIY kit](https://splasharts.in/collections/photo-frame-diy-kit): SplashArts offers Splash DIY photo frame kits for kids featuring unicorn and space themes along with fridge magnets, keychains, and tote painting craft sets.
-  Updated: 2026-11-27T12:21:11Z
+  Updated: 2026-12-04T12:27:19Z
   Total Products: 10
 - [PAINTINGS](https://splasharts.in/collections/paintings-1): SplashArts offers original textured paintings including urban skylines, seascapes, cosmic abstracts, waves, butterflies, birds, florals, and golden sail artworks.
   Updated: 2026-07-28T09:39:13Z
@@ -3208,17 +3208,20 @@
   Updated: 2026-09-09T06:10:22Z
   Total Products: 19
 - [Best Sellers DIY](https://splasharts.in/collections/best-sellers-diy): SplashArts offers best  DIY kits including fridge magnets, nameboards, tote painting, coasters, and festive rangoli designs from the Splash DIY brand.
-  Updated: 2026-11-30T12:22:26Z
+  Updated: 2026-12-07T12:23:05Z
   Total Products: 18
 - [Clock DIY Kit](https://splasharts.in/collections/clock)
-  Updated: 2026-11-17T12:14:45Z
+  Updated: 2026-12-03T06:20:40Z
   Total Products: 5
 - [Rakhi DIY Kit](https://splasharts.in/collections/rakhi-diy-kits): Shop Rakhi DIY Kits for kids with rakhis, sketch pens, paints, diya craft & festive essentials. Fun, creative Raksha Bandhan activity by SplashArts.
   Updated: 2026-09-09T05:49:55Z
   Total Products: 6
 - [Return Gifts](https://splasharts.in/collections/return-gifts)
-  Updated: 2026-11-30T12:22:26Z
-  Total Products: 12
+  Updated: 2026-12-07T12:23:05Z
+  Total Products: 11
+- [Christmas Collection](https://splasharts.in/collections/christmas-collection)
+  Updated: 2026-12-07T12:23:05Z
+  Total Products: 6
 
 ## Blogs
 
