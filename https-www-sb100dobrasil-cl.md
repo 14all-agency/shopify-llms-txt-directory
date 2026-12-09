@@ -6,7 +6,7 @@
 - Timezone: America/Santiago
 - Created At: 2025-09-10T20:41:23Z
 - Contact Email: soporte@sb100dobrasil.cl
-- Updated At: 2026-12-02T00:38:48.456Z
+- Updated At: 2026-12-09T00:41:15.622Z
 
 ## Products
 
@@ -18,26 +18,26 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC006_padronizada-42863229993251.jpg?v=1792687445
   Price: 79.990,00 $ CLP
 - [Acondicionador Matizador Rubio Ceniza Gota Dourada](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-rubio-ceniza-3d-300-ml): Obten un cabello rubio ceniza perfecto, luminoso y libre de tonos amarillentos. Cuida y manten tu colocarion como recien salida del salon. Envío a todo Chile.
-  Updated: 2026-12-01T20:37:36Z
+  Updated: 2026-12-07T19:17:28Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07777_padronizada-42727520698659.jpg?v=1792687445
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Rizo Perfecto Argán y Queratina - Activador de Rizos](https://www.sb100dobrasil.cl/products/crema-de-peinar-mi-activador-de-rizos-perfectos-argan-y-queratina-1-kg): Activa y define tus rizos con argán y queratina. Aporta fuerza, hidratación y un rizo marcado, suave y con brillo que dura todo el día. Envíos a todo Chile
-  Updated: 2026-11-29T10:37:26Z
+  Updated: 2026-12-07T19:17:29Z
   Vendor: Gota Dorada
   Product Type: Activador de Rizos
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07861_padronizada-42727352992035.jpg?v=1792687445
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Crema de Peinar Queratina y Colágeno 1kg Gota Dorada](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-queratina-vegetal-y-colageno-1-kg): Define y fortalece tus rizos. Hidrata, suaviza y aporta brillo natural con queratina vegetal y colágeno. ¡Rizos sin frizz desde la primera aplicación!
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:29Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07932_padronizada-42727099433251.jpg?v=1792687445
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Máscara Vegano Amazonía 1 kg - SIC](https://www.sb100dobrasil.cl/products/mascara-vegano-amazonia-1-kg): Repara, nutre e hidrata en profundidad con activos amazónicos. Mascarilla vegana de 1 kg que devuelve suavidad y brillo al cabello seco. Envíos a todo Chile
   Updated: 2026-12-01T20:37:48Z
   Vendor: SIC
@@ -46,47 +46,47 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC008_padronizada-42863229632803.jpg?v=1792687445
   Price: 38.390,00 $ CLP
 - [Acondicionador Fortalecedor Cabello Rizado 430 ml](https://www.sb100dobrasil.cl/products/acondicionador-fortalecedor-para-cabello-rizado-430-ml): Nutre y fortalece los rizos después del lavado. Hidratación intensa que reduce el quiebre y deja el cabello rizado suave, fuerte y definido. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T22:02:06Z
   Vendor: Gota Dorada
   Product Type: Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/06338_padronizada-42727092683043.jpg?v=1792687439
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Mascarilla Fortalecedora para Cabello Rizado 1 kg](https://www.sb100dobrasil.cl/products/mascarilla-fortalecedora-cabello-rizado-1-kg): Hidratación profunda y rizos más fuertes de raíz a puntas. Mascarilla de 1 kg que reduce el quiebre y deja el cabello rizado suave y sano. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T22:02:08Z
   Vendor: Gota Dorada
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/06341_padronizada-43606382182691.jpg?v=1792687438
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Acondicionador Matizador 3D Marsala 120 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-marsala-120-ml): Intensifica y mantiene el tono marsala de tu cabello teñido. Color vibrante, brillo intenso e hidratación con pantenol en cada aplicación. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:30Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07774_padronizada-43151461679395.png?v=1792687438
-  Price: 4190,00 $ CLP
+  Price: 6990,00 $ CLP
 - [Acondicionador Matizador 3D Super Black Gota Dourada](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-super-black-120-ml): Manten una coloracion negra perfecta con el acondicionador matizador brasileño de Gota Dourada. Elaborado con pigmentos negros y pantenol. Envío a todo Chile.
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:31Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07770_padronizada-43151501754659.png?v=1792687438
-  Price: 4190,00 $ CLP
+  Price: 6990,00 $ CLP
 - [Acondicionador Matizador 3D Rojo Intenso 120 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-rojo-intenso-120-ml): Intensifica el rojo y mantiene el color vibrante por más tiempo. Pigmentos rojos y pantenol que hidratan y aportan brillo en cada lavado. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:31Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07772_padronizada-43152034595107.png?v=1792687438
-  Price: 4190,00 $ CLP
+  Price: 6990,00 $ CLP
 - [Crema de Peinar Aguacate, Argán y Coco 1 kg](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-aguacate-argan-y-coco-1-kg): Rizos definidos, nutridos y sin frizz con aguacate, argán y coco. Crema de peinar que hidrata en profundidad y aporta brillo duradero. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:31Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07856_padronizada-42727358038307.jpg?v=1792687438
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Máscara Intensiva Free Damage - SIC](https://www.sb100dobrasil.cl/products/mascara-intensiva-free-damage): Repara el daño profundo, nutre y fortalece la fibra capilar. Ideal para cabello debilitado por calor o químicos que necesita recuperarse. Envíos a todo Chile
   Updated: 2026-12-01T20:37:41Z
   Vendor: SIC
@@ -102,17 +102,17 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC016_padronizada-43647164711203.jpg?v=1792687438
   Price: 33.590,00 $ CLP
 - [Pack Liso Prolongado Radiante - Gota Dorada](https://www.sb100dobrasil.cl/products/pack-liso-radiante): Mantén tu cabello liso, suave, brillante y sin frizz por más tiempo. Rutina fortalecedora completa para liso natural o con alisado. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:32Z
   Vendor: Gota Dorada
   Product Type: Kit Rutina Capilar Completa
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KIT-GD006_padronizada-42727485931811.jpg?v=1792687426
-  Price: 30.580,00 $ CLP
+  Price: 45.860,00 $ CLP
 - [Mascara Botox Matizador SIC Cosmeticos](https://www.sb100dobrasil.cl/products/botox-matizador): Matiza, hidrata y repara el cabello rubio o con mechas. Neutraliza tonos amarillos y deja un rubio luminoso, suave y con brillo intenso. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:45Z
+  Updated: 2026-12-02T12:13:36Z
   Vendor: SIC
   Product Type: Mascara Botox Matizador
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC004_padronizada-42863525986595.png?v=1792687426
   Price: 33.590,00 $ CLP
 - [Cauterizador Toque de Seda 1L - SIC](https://www.sb100dobrasil.cl/products/cauterizador-toque-de-seda-1l): Cauterización profesional que sella la cutícula y devuelve elasticidad al cabello dañado. Cabello más fuerte, liso y con brillo de seda. Envíos a todo Chile
@@ -123,40 +123,40 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC013_padronizada-42863229829411.jpg?v=1792687426
   Price: 79.990,00 $ CLP
 - [Acondicionador Matizador 3D Rubio Ceniza 120 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-rubio-ceniza-120-ml): Neutraliza tonos amarillos y mantiene el rubio ceniza frío. Pigmentos ceniza y pantenol que hidratan y suavizan desde el primer lavado. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:32Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07775_padronizada-43606396731683.jpg?v=1792687426
-  Price: 4190,00 $ CLP
+  Price: 6990,00 $ CLP
 - [Meu Cacho Perfeito Aloe – Crema de Peinar 1kg](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-aloe-oil-1-kg): Define e hidrata tus rizos con aloe vera. Crema de peinar que controla el frizz, aporta brillo saludable y deja un rizo suave y ligero. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:32Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07858_padronizada-43606383264035.jpg?v=1792687426
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Crema de Peinar Coco y D-Pantenol 1 kg – Gota Dorada](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-coco-y-d-pantenol-1-kg): Nutre y define rizos con aceite de coco y D-pantenol. Crema de peinar de cuidado intensivo que controla el frizz y aporta brillo y suavidad. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:49Z
+  Updated: 2026-12-07T19:17:33Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07859_padronizada-42727367573795.jpg?v=1792687426
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Crema de peinar Rizos Perfectos Coco Macadamia 1 kg](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-aceite-de-coco-y-macadamia-1-kg): Rizos Perfectos Coco y Macadamia: crema de peinar 1kg que hidrata, define y da brillo a tus rizos. Nutrición profunda y control del frizz. ¡Rizos impecables!
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:33Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07860_padronizada-43718339658019.jpg?v=1792687415
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Crema de Peinar Vitamina E y Quinoa 1 kg](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-vitamina-e-y-quinoa-1-kg): Protege y nutre tus rizos con vitamina E y quinoa. Mantiene la definición, controla el frizz y deja un cabello rizado suave y brillante. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:34Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07933_padronizada-42727104086307.jpg?v=1792687415
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Shampoo Home Care Tecnology 3000 250 ml - SIC](https://www.sb100dobrasil.cl/products/shampoo-home-care-tecnology-3000-250-ml): Limpieza y cuidado para cabello tratado químicamente. Mantiene los resultados del alisado y deja el cabello suave, liso y con brillo. Envíos a todo Chile
   Updated: 2026-12-01T20:37:42Z
   Vendor: SIC
@@ -214,117 +214,117 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC009_padronizada-42863229698339.jpg?v=1792687405
   Price: 25.590,00 $ CLP
 - [Acondicionador Matizador 3D Grafito 300 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-grafito-300-ml): Neutraliza tonos cálidos y realza el gris o negro platinado. Con pigmentos grises y pantenol que hidratan y dejan el cabello brillante. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:34Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07720_padronizada-43606385525027.jpg?v=1792687405
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Champú Fortalecedor para Cabello Rizado 430 ml](https://www.sb100dobrasil.cl/products/champu-fortalecedor-para-cabello-rizado-430-ml): Limpieza suave que fortalece los rizos de raíz a puntas. Reduce el quiebre, mantiene la hidratación y deja el cabello rizado más resistente. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:42Z
+  Updated: 2026-12-07T22:02:08Z
   Vendor: Gota Dorada
   Product Type: Shampoo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/06337_padronizada-42727539573027.jpg?v=1792687405
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Crema sin Enjuague Fortalecedor Rizos 320 ml](https://www.sb100dobrasil.cl/products/crema-de-peinar-sin-enjuague-fortalecedor-para-cabello-rizado-320-ml): Define, fortalece y controla el frizz en un solo paso. Crema sin enjuague que hidrata y protege los rizos durante todo el día sin apelmazar. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:45Z
+  Updated: 2026-12-07T19:17:35Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/06340_padronizada-42727237681443.jpg?v=1792687405
-  Price: 6590,00 $ CLP
+  Price: 10.990,00 $ CLP
 - [Aceite Finalizador Fortalecedor Rizos 60 ml](https://www.sb100dobrasil.cl/products/aceite-de-acabado-fortalecedor-para-cabello-rizado-60-ml): Aceite finalizador que nutre, sella y controla los rizos sin apelmazar. Aporta fuerza, brillo y definición duradera a tu cabello rizado. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:36Z
+  Updated: 2026-12-07T19:17:35Z
   Vendor: Gota Dorada
   Product Type: Aceite Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07758_padronizada-43606380249379.jpg?v=1792687405
-  Price: 6590,00 $ CLP
+  Price: 10.990,00 $ CLP
 - [Mascarilla Fortalecedora Cabello Liso 1 kg](https://www.sb100dobrasil.cl/products/mascarilla-fortalecedora-capilar-para-cabello-liso-1-kg): Hidratación profunda y reparación intensiva para cabello liso debilitado. Fortalece de raíz a puntas y devuelve suavidad y brillo natural. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:42Z
+  Updated: 2026-12-07T19:17:35Z
   Vendor: Gota Dorada
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/05219_padronizada-42727267500323.jpg?v=1792687405
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Champú Fortalecedor Capilar para Cabello Liso 430 ml](https://www.sb100dobrasil.cl/products/champu-fortalecedor-capilar-para-cabello-liso-430-ml): Protege el cabello liso del daño por calor, combate el frizz y aporta fuerza. Limpieza suave para un cabello más resistente y brillante. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:41Z
+  Updated: 2026-12-07T19:17:36Z
   Vendor: Gota Dorada
   Product Type: Shampoo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/05216_padronizada-42727543669027.jpg?v=1792687405
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Acondicionador Fortalecedor Cabello Liso 430ml](https://www.sb100dobrasil.cl/products/acondicionador-fortalecedor-capilar-para-cabello-liso-430-ml): Nutre y desenreda el cabello liso dejándolo más fuerte, resistente y brillante. Protege del calor y combate el frizz con movimiento natural. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:48Z
+  Updated: 2026-12-07T19:17:36Z
   Vendor: Gota Dorada
   Product Type: Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/05217_padronizada-42727073644835.jpg?v=1792687392
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Crema Sin Enjuague Fortalecedor Cabello Liso 320 ml](https://www.sb100dobrasil.cl/products/crema-de-peinar-sin-enjuague-fortalecedor-para-cabello-liso-320-ml): Tratamiento sin enjuague con biotina, pantenol y proteínas vegetales. Fortalece el cabello liso, lo protege y lo deja suave y sin frizz. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:48Z
+  Updated: 2026-12-07T19:17:37Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/05487_padronizada-42727114998051.jpg?v=1792687391
-  Price: 6590,00 $ CLP
+  Price: 10.990,00 $ CLP
 - [Acondicionador Matizador 3D Platinado 120 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-platinado-120-ml): Neutraliza tonos amarillos y deja un rubio platinado frío y luminoso. Con pigmentos violetas y pantenol que hidratan y suavizan el cabello. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:37Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07771_padronizada-43606393389347.jpg?v=1792687391
-  Price: 4190,00 $ CLP
+  Price: 6990,00 $ CLP
 - [Acondicionador Matizador 3D Grafito 120 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-grafito-120-ml): Realza tonos grises y neutraliza reflejos cálidos no deseados. Con pigmentos grises y pantenol para un cabello suave, hidratado y brillante. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:48Z
+  Updated: 2026-12-07T19:17:37Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07773_padronizada-43606394732835.jpg?v=1792687391
-  Price: 4190,00 $ CLP
+  Price: 6990,00 $ CLP
 - [Crema de Peinar Aguacate, Aloe y Coco 1 kg](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-aguacate-aloe-vera-y-coco-1-kg): Rizos definidos y con movimiento gracias al aguacate, aloe y coco. Crema de peinar que nutre, hidrata y combate el frizz y la resequedad. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:38Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07855_padronizada-42727476691235.jpg?v=1792687391
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Meu Cacho Perfeito Argán - Crema de Peinar 1 kg](https://www.sb100dobrasil.cl/products/crema-de-peinar-mis-rizos-perfectos-argan-1-kg): Rizos definidos, hidratados y con brillo intenso gracias al aceite de argán. Crema de peinar de 1 kg que controla el frizz todo el día. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:38Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07857_padronizada-42727363739939.jpg?v=1792687391
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Acondicionador Matizador 3D Platinado 300 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-platinado-300-ml): Mantiene el rubio platinado frío y sin tonos amarillentos. Pigmentos 3D y pantenol que hidratan, suavizan y aportan un brillo luminoso. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:45Z
+  Updated: 2026-12-07T19:17:39Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07718_padronizada-42727343259939.jpg?v=1792687391
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Acondicionador Matizador 3D Rojo Intenso 300 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-rojo-intenso-300-ml): Rojo intenso, brillante y con color duradero. Acondicionador matizador con pigmentos rojos y pantenol que hidrata en cada aplicación. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:38Z
+  Updated: 2026-12-07T19:17:39Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07719_padronizada-42727554515235.jpg?v=1792687379
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Acondicionador Matizador 3D Super Black 300 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-super-black-300-ml): Negro intenso y brillante por más tiempo. Con pigmentos negros y pantenol que neutralizan tonos indeseados e hidratan en profundidad. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:39Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07717_padronizada-42727348273443.jpg?v=1792687379
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Acondicionador Matizador 3D Marsala 300 ml](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-marsala-300-ml): Color marsala intenso, brillante y uniforme. Con pigmentos marsala y pantenol que neutralizan tonos indeseados e hidratan el cabello. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-07T19:17:40Z
   Vendor: Gota Dorada
   Product Type: Acondicionador Matizador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07721_padronizada-42727332774179.jpg?v=1792687379
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [SIC Botox Vegano Reductor de Volumen y Frizz](https://www.sb100dobrasil.cl/products/botox-vegano-sic-cosmeticos): Tratamiento vegano de alineación que reduce volumen y frizz. Cabello más liso, suave y brillante con acabado profesional de SIC Cosméticos. Envíos a todo Chile
   Updated: 2026-12-01T20:37:46Z
   Vendor: SIC
@@ -333,98 +333,98 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC005_padronizada-43720976597283.jpg?v=1792687379
   Price: 55.990,00 $ CLP
 - [Acondicionador Fortalecedor Tratado Químico 430 ml](https://www.sb100dobrasil.cl/products/acondicionador-fortalecimiento-para-cabellos-tratados-quimicamente-430ml): Hidratación intensa con queratina para cabello teñido, alisado o con química. Fortalece, desenreda y devuelve suavidad y brillo al cabello. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:43Z
+  Updated: 2026-12-07T19:17:40Z
   Vendor: Gota Dorada
   Product Type: Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/00996_padronizada-42727075610915.jpg?v=1792687379
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Shampoo Fortalecedor Cabello Tratado Químico 430 ml](https://www.sb100dobrasil.cl/products/champu-para-cabello-tratado-quimicamente-gota-dourada-430-ml): Recarga de queratina que restaura y fortalece el cabello con química. Limpia con suavidad y deja el cabello teñido o alisado más resistente. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:45Z
+  Updated: 2026-12-07T19:17:41Z
   Vendor: Gota Dorada
   Product Type: Shampoo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/00723_padronizada-42727532921123.jpg?v=1792687379
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Máscara Fortalecimiento Cabello Tratado Químico 1 kg](https://www.sb100dobrasil.cl/products/mascara-fortalecimiento-quimicamente-tratados-gota-dorada-1-kg): Reparación intensiva para cabello dañado por alisados, tintes o decoloración. Devuelve fuerza, suavidad y brillo a la fibra debilitada. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:48Z
+  Updated: 2026-12-07T19:17:41Z
   Vendor: Gota Dorada
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/03939_padronizada-43606380544291.jpg?v=1792687379
-  Price: 8390,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Crema sin Enjuague Cabello Tratado Químico 320 ml](https://www.sb100dobrasil.cl/products/crema-sin-enjuague-para-cabello-tratado-quimicamente-320-ml): Hidratación prolongada con arginina, vitamina C y aceite de coco. Protege y fortalece el cabello teñido o alisado sin necesidad de enjuague. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:49Z
+  Updated: 2026-12-07T19:17:42Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/05488_padronizada-42727526334755.jpg?v=1792687379
-  Price: 6590,00 $ CLP
+  Price: 10.990,00 $ CLP
 - [Kit Fortalecimiento Cabello Tratado Químico](https://www.sb100dobrasil.cl/products/kit-fortalecimiento-tratados-quimicamente-gota-dourada): Rutina completa para cabello alisado, teñido o decolorado. Restaura, fortalece y devuelve la suavidad y el brillo al cabello con química. Envíos a todo Chile
-  Updated: 2026-11-28T15:02:36Z
+  Updated: 2026-12-07T19:17:42Z
   Vendor: Gota Dorada
   Product Type: Kit Rutina Capilar Completa
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KIT-GD007_padronizada-42727492976931.jpg?v=1792687367
-  Price: 30.580,00 $ CLP
+  Price: 45.860,00 $ CLP
 - [Shampoo Acondicionador Hombre 2 en 1 Biotina 430 ml](https://www.sb100dobrasil.cl/products/champu-acondicionador-homem-biotina-430-ml): Shampoo y acondicionador en un solo paso para hombres, con biotina. Limpia, fortalece y suaviza el cabello de forma práctica y rápida. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:48Z
+  Updated: 2026-12-07T19:17:42Z
   Vendor: Gota Dorada
   Product Type: Shampoo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07883_padronizada-42727535411491.jpg?v=1792687367
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Tonico Fortalecimento Homem Biotina - 100ml](https://www.sb100dobrasil.cl/products/tonico-homem-biotina-100-ml): Tónico masculino con biotina que fortalece la raíz del cabello y la barba. Ayuda a reducir la caída y aporta una sensación refrescante. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:41Z
+  Updated: 2026-12-07T19:17:43Z
   Vendor: Gota Dorada
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07882_padronizada-42727241122083.jpg?v=1792687367
-  Price: 5990,00 $ CLP
+  Price: 9990,00 $ CLP
 - [Gelatina Uva Gota Dourada 500 gr - Gota Dorada](https://www.sb100dobrasil.cl/products/gelatina-de-uva): Definición ligera y protección para tus rizos con aroma a uva. Gelatina que fija sin apelmazar y deja el cabello suave y con brillo. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:42Z
+  Updated: 2026-12-07T19:17:43Z
   Vendor: Gota Dorada
   Product Type: Gel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07965_padronizada-42727214285091.jpg?v=1792687367
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Gelatina Kids Tutti - Frutti 500ml - Gota Dorada](https://www.sb100dobrasil.cl/products/gelatina-kids-tuttu-frutti-500ml): Gelatina infantil con aroma tutti frutti que define los rizos de los niños con suavidad. Fijación ligera, brillo y cero efecto rígido. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:43Z
   Vendor: Gota Dorada
   Product Type: Gel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07961_padronizada-42727199506723.jpg?v=1792687367
-  Price: 7790,00 $ CLP
+  Price: 12.990,00 $ CLP
 - [Crema de peinar Sin enjuague Hialuronico 120 ml](https://www.sb100dobrasil.cl/products/crema-de-peinar-sin-enjuague-hialuronico-320-ml): Hidratación intensa con ácido hialurónico, sin enjuague y sin apelmazar. Deja el cabello suave, desenredado y con brillo saludable. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:48Z
+  Updated: 2026-12-07T19:17:44Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07900_padronizada-42727108051235.jpg?v=1792687367
-  Price: 5390,00 $ CLP
+  Price: 8990,00 $ CLP
 - [Kit Rizos Perfectos Aloe Vera 300 ml – Gota Dorada](https://www.sb100dobrasil.cl/products/kit-champu-mis-rizos-perfecto-aloe-oil-300-ml): Shampoo y acondicionador con aloe vera que fortalecen, hidratan y restauran el cabello rizado de raíz a puntas para rizos suaves y sanos. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:45Z
+  Updated: 2026-12-05T16:58:16Z
   Vendor: Gota Dorada
   Product Type: Kit Shampoo y Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KIT-GD020_padronizada.jpg?v=1787886381
   Price: 9590,00 $ CLP
 - [Kit Rizos Perfectos Coco y Macadamia 300 ml](https://www.sb100dobrasil.cl/products/kit-champu-mis-rizos-perfecto-aceite-de-macadamia-300-ml): Limpia, nutre y revitaliza el cabello rizado con coco y macadamia. Combate el frizz y fortalece la fibra para rizos más sanos y brillantes. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:41Z
+  Updated: 2026-12-05T16:58:17Z
   Vendor: Gota Dorada
   Product Type: Kit Shampoo y Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07974_padronizada-42727252328739.jpg?v=1792687367
   Price: 9590,00 $ CLP
 - [Kit Rizos Perfectos Argán y Queratina 300 ml](https://www.sb100dobrasil.cl/products/kit-champu-mis-rizos-perfecto-argan-y-queratina-300-ml): Shampoo y acondicionador con argán y queratina que limpian, nutren y reparan. Ideal para rizos secos o con química que necesitan fuerza. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-05T16:58:16Z
   Vendor: Gota Dorada
   Product Type: Kit Shampoo y Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/07968_padronizada-42727262421283.jpg?v=1792687367
   Price: 9590,00 $ CLP
 - [Kit club niño rizos 980 ml - Gota Dorada](https://www.sb100dobrasil.cl/products/kit-champu-club-nino-rizos): Kit infantil para rizos con karité, vitamina E y caléndula. Limpia, hidrata y define el cabello rizado de los niños de forma suave. Envíos a todo Chile
-  Updated: 2026-11-27T00:12:21Z
+  Updated: 2026-12-03T16:21:00Z
   Vendor: Gota Dorada
   Product Type: Kit Rutina Capilar Completa
   Availability: Available
@@ -662,63 +662,56 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KN-13_padronizada-42513876025635.jpg?v=1792687279
   Price: 9590,00 $ CLP
 - [Ricino y manteca de murumuru – Aceite Capilar 100 ml](https://www.sb100dobrasil.cl/products/aceite-de-ricino-y-manteca-de-murumuru): Nutrición profunda y reparación con ricino y manteca de murumuru. Aceite que fortalece y revitaliza el cabello seco, débil o dañado. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:25Z
+  Updated: 2026-12-07T19:17:20Z
   Vendor: Corpo Dourado
   Product Type: Aceite Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-02_padronizada-42519559438627.jpg?v=1792687279
-  Price: 6390,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Argán Siliconado – Aceite Capilar - Corpo Dourado](https://www.sb100dobrasil.cl/products/aceite-de-argan-siliconado): Nutre, protege y suaviza todo tipo de cabello. Aceite de argán siliconado que aporta hidratación, brillo espejo y control del frizz. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:25Z
+  Updated: 2026-12-07T19:17:20Z
   Vendor: Corpo Dourado
   Product Type: Aceite Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-04_padronizada-42522979565859.jpg?v=1792687279
-  Price: 6390,00 $ CLP
-- [Babosa Aloe y manteca de Karite – Aceite Capilar](https://www.sb100dobrasil.cl/products/aceite-capilar-babosa-y-keratina): Hidratación y nutrición con aloe vera y manteca de karité. Aceite capilar que revitaliza el cabello seco y lo deja suave y brillante. Envíos a todo Chile
-  Updated: 2026-11-27T16:31:36Z
-  Vendor: Corpo Dourado
-  Product Type: Aceite Capilar
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-05_padronizada-42866166006051.png?v=1792687279
-  Price: 6390,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Kit Morango (Fresa) Shampoo y Acondicionador](https://www.sb100dobrasil.cl/products/kit-morango-fresa): Shampoo y acondicionador con extracto de fresa que limpian, hidratan y revitalizan. Cabello suave, nutrido y con un delicioso aroma frutal. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:26Z
+  Updated: 2026-12-07T19:17:21Z
   Vendor: Corpo Dourado
   Product Type: Kit Shampoo y Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-34_padronizada-42524161278243.jpg?v=1792687279
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Kit Aloe Caprichoso Shampoo y Acondicionador](https://www.sb100dobrasil.cl/products/kit-capilar-aloe-caprichoso): Aloe vera y manteca de karité para una hidratación intensa. Shampoo y acondicionador que reparan y dejan el cabello suave y revitalizado. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:26Z
+  Updated: 2026-12-07T19:17:21Z
   Vendor: Corpo Dourado
   Product Type: Kit Shampoo y Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-17_padronizada-42524007694627.jpg?v=1792687267
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Morango (Fresa) 1 kg – Mascarilla Capilar 2 en 1](https://www.sb100dobrasil.cl/products/potao-morango): Mascarilla y crema de peinar 2 en 1 con extracto de fresa. Hidrata, fortalece y aporta brillo y suavidad con un delicioso aroma frutal. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:26Z
+  Updated: 2026-12-07T19:17:22Z
   Vendor: Corpo Dourado
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-30_padronizada-42524153348387.jpg?v=1792687267
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Rosa Mosqueta 1 kg – Mascarilla Capilar 2 en 1](https://www.sb100dobrasil.cl/products/potado-rosa-mosqueta): Mascarilla y crema de peinar 2 en 1 con rosa mosqueta. Repara, hidrata y devuelve el brillo natural al cabello opaco, seco o dañado. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:27Z
+  Updated: 2026-12-07T19:17:22Z
   Vendor: Corpo Dourado
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-18_padronizada-42524019327267.jpg?v=1792687267
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Aceite de Coco 1 kg – Mascarilla Capilar](https://www.sb100dobrasil.cl/products/potao-coco): Crema 2 en 1 con aceite de coco y oliva: úsala como mascarilla o crema de peinar. Nutre, hidrata y suaviza todo tipo de cabello a diario. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:27Z
+  Updated: 2026-12-07T19:17:22Z
   Vendor: Corpo Dourado
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-19_padronizada-42524013003043.jpg?v=1792687266
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Cepillo Flexible Desenredante - Cabello Rizado](https://www.sb100dobrasil.cl/products/cepillo-pelo-rizado-regulable): Desenreda sin dolor gracias a sus cerdas redondas y espaciadas. Ligero y flexible, masajea el cuero cabelludo y cuida la forma del rizo. Envíos a todo Chile
-  Updated: 2026-11-27T00:13:26Z
+  Updated: 2026-12-05T16:58:16Z
   Vendor: Oi Tudo Bem
   Product Type: Cepillo de pelo
   Availability: Available
@@ -740,19 +733,19 @@
     Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/OI-002-VER_padronizada-42525701472547.jpg?v=1792687266
     Price: 6390,00 $ CLP
 - [Melancia (Sandía) 1 kg – Mascarilla Capilar 2 en 1](https://www.sb100dobrasil.cl/products/mascara-melancia-sandia): Hidratación ligera y frescura con extracto de sandía. Úsala como mascarilla o crema de peinar sin enjuague para el cuidado diario. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:27Z
+  Updated: 2026-12-07T19:17:23Z
   Vendor: Corpo Dourado
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-24_padronizada-42524015493411.jpg?v=1792687254
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Mascarilla Capilar Pistache Supremo 1 kg](https://www.sb100dobrasil.cl/products/corpo-dourado-mascara-pistache-supremo-1kg): Con mantequilla de pistacho y aceite de linaza: nutre en profundidad, controla el frizz y deja el cabello suave. Úsala como 2 en 1. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:27Z
+  Updated: 2026-12-07T19:17:23Z
   Vendor: Corpo Dourado
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-26_padronizada-42524023718179.jpg?v=1792687254
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Blancos y Grisáceos – Acondicionador - Lola](https://www.sb100dobrasil.cl/products/acondicionados-blanco-grisaceos): Hidratación, brillo y cuidado para cabellos blancos y grises. Textura ligera que ilumina el cabello y lo deja suave y fácil de peinar. Envíos a todo Chile
   Updated: 2026-11-27T00:12:31Z
   Vendor: Lola
@@ -768,7 +761,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO002_padronizada-42524177695011.jpg?v=1792687254
   Price: 8790,00 $ CLP
 - [Be(m)dita Ghee – Reconstrucción Shampoo 250 ml](https://www.sb100dobrasil.cl/products/shampoo-reconstruccion-bemdita-ghee): Limpia y reconstruye el cabello débil o quebradizo con papaya y keratina vegetal. Restaura la fibra y aporta fuerza, brillo y resistencia. Envíos a todo Chile
-  Updated: 2026-11-27T00:12:33Z
+  Updated: 2026-12-04T03:34:26Z
   Vendor: Lola
   Product Type: Shampoo
   Availability: Available
@@ -782,10 +775,10 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO023_padronizada-42524679700771.jpg?v=1792687225
   Price: 8790,00 $ CLP
 - [Daños Voraces – Finalizador Leave-In 200 ml - Lola](https://www.sb100dobrasil.cl/products/finalizador-leave-in-danos-voraces): Finalizador que sella la cutícula, protege del calor y aporta brillo. Con complejo probiótico para cabello dañado por procesos químicos. Envíos a todo Chile
-  Updated: 2026-11-27T00:12:33Z
+  Updated: 2026-12-08T20:37:09Z
   Vendor: Lola
   Product Type: Leave-in Capilar
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO024_padronizada-42524665250083.jpg?v=1792687225
   Price: 10.390,00 $ CLP
 - [Daños Voraces - Máscara Reparadora Intensiva - Lola](https://www.sb100dobrasil.cl/products/mascara-reparadora-intensiva-danos-voraces): Reparación y suavidad para cabello extremadamente dañado. Mascarilla con complejo probiótico que mejora la fibra tras procesos químicos. Envíos a todo Chile
@@ -803,12 +796,12 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO026_padronizada-42524856254755.jpg?v=1792687225
   Price: 8790,00 $ CLP
 - [Toda Poderosa – Gel de Cabello 300 ml](https://www.sb100dobrasil.cl/products/gel-toda-poderosa-300-ml): Fijación flexible con aloe vera y D-pantenol. Define, controla el frizz y da estructura al peinado sin dejar el cabello rígido ni opaco. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:25Z
+  Updated: 2026-12-07T19:17:23Z
   Vendor: Corpo Dourado
   Product Type: Gel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-28_padronizada-42547988791587.jpg?v=1792687215
-  Price: 11.190,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Ela e Carioca – Acondicionador 500 ml - Lola](https://www.sb100dobrasil.cl/products/ela-e-carioca-acondicionador-nutritivo-500-g): Acondicionador nutritivo que mejora la suavidad, el brillo y la manejabilidad. Facilita el peinado diario de todo tipo de cabello. Envíos a todo Chile
   Updated: 2026-12-01T20:36:26Z
   Vendor: Lola
@@ -817,7 +810,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO030_padronizada-42525012689187.jpg?v=1792687215
   Price: 13.590,00 $ CLP
 - [Ela e Carioca – Proteína 500 ml - Lola](https://www.sb100dobrasil.cl/products/ela-e-carioca-proteina-500-g): Complejo proteico que repone proteínas y mejora la resistencia del cabello quebradizo o dañado. Ideal tras químicos, calor o decoloración. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-06T13:23:29Z
   Vendor: Lola
   Product Type: Proteína Capilar
   Availability: Available
@@ -831,10 +824,10 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO033_padronizada-42525242982691.jpg?v=1792687215
   Price: 13.590,00 $ CLP
 - [Ela e Carioca Crema de Peinar 4ABC – 480 g - Lola](https://www.sb100dobrasil.cl/products/ela-e-carioca-crema-de-peinar-4abc-480-g): Definición, volumen y control para rizos cerrados tipo 4ABC. Modela la curvatura y desenreda con una textura ligera que no engrasa. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-03T15:20:18Z
   Vendor: Lola
   Product Type: Crema de Peinar
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO035_padronizada-42547820134691.jpg?v=1792687215
   Price: 13.590,00 $ CLP
 - [Plot Twist Mousse de Guayaba – 150 ml - Lola](https://www.sb100dobrasil.cl/products/plot-twist-mousse-de-guayaba): Mousse de guayaba que define, da volumen y fija ondas y rizos. Resalta la curvatura y mantiene la humedad sin resecar ni endurecer. Envíos a todo Chile
@@ -859,7 +852,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO056_padronizada-42547777700131.jpg?v=1792687194
   Price: 8790,00 $ CLP
 - [Cepillo Viral - Rizos y alisado - Oi Tudo Bem](https://www.sb100dobrasil.cl/products/cepillo-para-rizos-y-alisado): Logra una definición de rizos perfecta. Mango en punta para separar mechones y borde curvo que marca el rizo con facilidad y sin frizz. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:23Z
+  Updated: 2026-12-08T08:01:57Z
   Vendor: Oi Tudo Bem
   Product Type: Cepillo de pelo
   Availability: Available
@@ -877,7 +870,7 @@
     Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/OI-001-MOR_padronizada-42838530752803.png?v=1792687194
     Price: 7190,00 $ CLP
   - [Negro](https://www.sb100dobrasil.cl/products/cepillo-para-rizos-y-alisado?variant=54968465424675)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/OI-001-NEG_padronizada-42739849036067.jpg?v=1792687194
     Price: 7190,00 $ CLP
   - [Verde](https://www.sb100dobrasil.cl/products/cepillo-para-rizos-y-alisado?variant=54968465457443)
@@ -896,21 +889,21 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/LO058_padronizada-42547770589475.jpg?v=1792687184
   Price: 10.390,00 $ CLP
 - [Club niños Crema de peinar Sin Enjuague Rizos 300 ml](https://www.sb100dobrasil.cl/products/kit-club-nino-rizos-crema-peinar): Rizos infantiles definidos y suaves todo el día. Karité y vitamina E que aportan brillo, controlan el frizz y facilitan el peinado. Envíos a todo Chile
-  Updated: 2026-11-29T22:43:16Z
+  Updated: 2026-12-06T12:10:57Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/7877_padronizada-42857247310115.png?v=1792687174
   Price: 5390,00 $ CLP
 - [Club Niño Crema de Peinar Suavidad 300 ml](https://www.sb100dobrasil.cl/products/club-nino-crema-de-peinar-sin-enjuague-suavidad-300-ml): Crema de peinar infantil con karité y vitamina E. Hidrata, protege y deja el cabello de los niños suave y fácil de peinar, sin enjuague. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:42Z
+  Updated: 2026-12-03T23:41:52Z
   Vendor: Gota Dorada
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/7873_padronizada-42857227616547.png?v=1792687174
   Price: 5390,00 $ CLP
 - [Difusor para secador de pelo - Oi Tudo Bem](https://www.sb100dobrasil.cl/products/difusor-para-secador-de-pelo): Distribuye el calor y el aire de forma uniforme para proteger el cabello. Reduce el frizz, define rizos y acorta el tiempo de secado. Envíos a todo Chile
-  Updated: 2026-11-27T00:13:27Z
+  Updated: 2026-12-02T02:11:40Z
   Vendor: Oi Tudo Bem
   Product Type: Difusor para Secador de Pelo
   Availability: Available
@@ -969,7 +962,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/OI-011_padronizada-42695547224355.jpg?v=1792687162
   Price: 3990,00 $ CLP
 - [Cepillo redondo con cojin de Aire - Oi Tudo Bem](https://www.sb100dobrasil.cl/products/cepillo-redondo-con-cojin-de-aire): Cepillo redondo con cojín de aire que desenreda con suavidad y reduce el quiebre. Ideal para peinar y dar forma al cabello sin tirones. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-05T03:43:20Z
   Vendor: Oi Tudo Bem
   Product Type: Cepillo de pelo
   Availability: Available
@@ -1012,14 +1005,14 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/10194652922147-Oi-Tudo-Bem-42739647152419.jpg?v=1780869167
   Price: 3190,00 $ CLP
 - [Cauterizador Toque de Seda 500ml - SIC](https://www.sb100dobrasil.cl/products/cauterizador-toque-de-seda-500ml): Cauterización profesional que sella la cutícula e hidrata en profundidad. Devuelve elasticidad, fuerza y brillo al cabello dañado. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-05T17:48:05Z
   Vendor: SIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SIC015_padronizada-42895995371811.png?v=1792687111
   Price: 43.190,00 $ CLP
 - [Semi Definitiva TECHNOLOGY 3000 250ml - SIC](https://www.sb100dobrasil.cl/products/semi-definitiva-technology-3000-250ml): Alisado semi definitivo en formato de 250 ml. Con manteca de murumuru y aceite de grosella que hidratan y protegen mientras alisan. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-06T17:15:12Z
   Vendor: SIC
   Product Type: 
   Availability: Available
@@ -1033,19 +1026,19 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KN-07_padronizada-42846237917475.jpg?v=1792687111
   Price: 14.390,00 $ CLP
 - [Toda Poderosa – Gel de Cabello 500 ml](https://www.sb100dobrasil.cl/products/toda-poderosa-gel-500-ml): Fijación flexible con aloe vera y D-pantenol en formato de 500 ml. Define, controla el frizz y estructura el peinado sin dejarlo rígido. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T19:17:24Z
   Vendor: Corpo Dourado
   Product Type: Gel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-29_padronizada-42856616558883.png?v=1792687102
-  Price: 11.190,00 $ CLP
+  Price: 13.990,00 $ CLP
 - [Aloe Caprichoso 1 kg – Mascarilla Capilar](https://www.sb100dobrasil.cl/products/aloe-caprichoso-mascarilla-capilar-1kg): Aloe vera y manteca de karité para hidratar intensamente y reparar el cabello. Mascarilla que devuelve suavidad y vitalidad al cabello. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:28Z
+  Updated: 2026-12-07T19:17:24Z
   Vendor: Corpo Dourado
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-27_padronizada-43718267273507.jpg?v=1792687102
-  Price: 11.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [Acondicionador Matizador 3D Cobre 120 ml Gota Dorada](https://www.sb100dobrasil.cl/products/acondicionador-matizador-3d-cobre-120-ml): Intensifica tonos cobrizos y rojizos para un color vivo y uniforme. Aporta brillo y nutrición al cabello cobrizo en cada aplicación. Envíos a todo Chile
   Updated: 2026-12-01T20:37:49Z
   Vendor: Gota Dorada
@@ -1131,7 +1124,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SKAC-029796_padronizada-43721061237027.jpg?v=1792687088
   Price: 10.390,00 $ CLP
 - [Skala Mascara Mango – 1000 g](https://www.sb100dobrasil.cl/products/skala-mascara-mango-1000-g): Hidratación profunda, control de frizz y suavidad con mango. Mascarilla de 1 kg ideal para cabello seco o encrespado que necesita vida. Envíos a todo Chile
-  Updated: 2026-11-27T00:14:22Z
+  Updated: 2026-12-07T05:02:15Z
   Vendor: Skala
   Product Type: Mascarilla Capilar
   Availability: Available
@@ -1355,10 +1348,10 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SLSS-95109_padronizada.jpg?v=1787886662
   Price: 11.990,00 $ CLP
 - [Gel Día Después Amo Cachos 420 g – Griffus](https://www.sb100dobrasil.cl/products/griffus-gel-dia-despues-amo-cachos-420-g): Revitaliza tus rizos al día siguiente del lavado y elimina el frizz. Gelatina vegana, sin sulfatos, parabenos ni siliconas, con coco. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:36Z
+  Updated: 2026-12-02T15:09:31Z
   Vendor: Griffus
   Product Type: Gel
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/PAEX0141_padronizada.jpg?v=1787886479
   Price: 13.590,00 $ CLP
 - [Gelatina Modeladora Amo Cachos 420 g – Griffus](https://www.sb100dobrasil.cl/products/griffus-gelatina-modeladora-amo-cachos-420-g): Rizos definidos y sin frizz por más tiempo, con protección térmica. Gelatina vegana libre de sulfatos, parabenos y siliconas, con coco. Envíos a todo Chile
@@ -1411,7 +1404,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/PAEX0293_padronizada.jpg?v=1786501935
   Price: 13.590,00 $ CLP
 - [Gelatina Activadora 420 g – Griffus](https://www.sb100dobrasil.cl/products/griffus-gelatina-activadora-420-g): Moldea, hidrata y define rizos 2A a 4C sin efecto acartonado. Con colágeno vegetal, linaza y chía para una fijación prolongada y brillante. Envíos a todo Chile
-  Updated: 2026-11-27T00:12:27Z
+  Updated: 2026-12-02T15:01:30Z
   Vendor: Griffus
   Product Type: Gel
   Availability: Available
@@ -1425,7 +1418,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KIT-GD020_padronizada.png?v=1787886361
   Price: 17.990,00 $ CLP
 - [Kit Rizos Perfectos Macadamia y Coco – Gota Dorada](https://www.sb100dobrasil.cl/products/kit-rizos-perfectos-macadamia-coco-shampoo-acondicionador-y-crema-de-peinar): Tres productos con coco y macadamia que limpian, nutren y revitalizan el rizo. Combaten el frizz y fortalecen para rizos suaves y sanos. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-05T15:32:06Z
   Vendor: Gota Dorada
   Product Type: Kit Rutina Capilar Completa
   Availability: Available
@@ -1439,14 +1432,14 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KIT-GD019_padronizada.png?v=1787886622
   Price: 17.990,00 $ CLP
 - [Widi Care Juba Acondicionador Hidronutritivo 500 ml](https://www.sb100dobrasil.cl/products/juba-acondicionador-hidronutritivo-500-ml): Hidrata y nutre en un paso cabellos ondulados, rizados, crespos y afro. Con aceite de linaza dorada para suavidad, brillo y fácil desenredo. Envíos a todo Chile
-  Updated: 2026-12-01T21:37:27Z
+  Updated: 2026-12-06T21:54:16Z
   Vendor: Widi Care
   Product Type: Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/2012_padronizada-46233492586787.jpg?v=1792687063
   Price: 17.590,00 $ CLP
 - [Widi Care Juba Shampoo Higienizante 500 ml](https://www.sb100dobrasil.cl/products/juba-shampoo-higienizante-500-ml): Limpia sin resecar ni enredar ondas, rizos y crespos. Con aceite de linaza dorada y extracto de avellana, fórmula vegana compatible Low Poo. Envíos a todo Chile
-  Updated: 2026-12-01T21:37:25Z
+  Updated: 2026-12-08T13:56:35Z
   Vendor: Widi Care
   Product Type: Shampoo
   Availability: Available
@@ -1460,56 +1453,56 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/1435_padronizada-46233495503139.jpg?v=1792687063
   Price: 21.990,00 $ CLP
 - [Widi Care Juba Crema para Peinar Rizos 500 ml](https://www.sb100dobrasil.cl/products/juba-crema-para-peinar-modeladora-de-rizos-500-ml): ✨ Widi Care Encaracolando a Juba (Nombre Original Brasil) Crema para Peinar – 500 ml 🌟 Rizos definidos, hidratados y suaves con movimiento natural. Crema para peinar modeladora desarrollada especialmente para cabellos rizados con curvaturas 3A, 3B y 3C. Su fórmula ayuda a definir y modelar los rizos mientras aporta hidratación, nutrición y suavidad a la fibra capilar. 🧬 Ingredientes clave🧈 Manteca de murumuru orgánica: Aporta hidratación y ayuda a restaurar y reparar la fibra capilar.🌿 Aceite de linaza dorada: Rico en Omega 3 y 6, ayuda a acondicionar y aportar brillo.🌰 Extracto de avellana: Acción emoliente que ayuda a mantener el cabello suave y manejable.🥥 Aceite de coco: Aporta hidratación y suavidad a los rizos. ✨ Beneficios🌀 Define y modela los rizos.💧 Hidrata y nutre la fibra capilar.✨ Ayuda a mantener los rizos suaves y manejables.💎 Aporta brillo satinado.🔥 Ofrece protección térmica para el uso de secador con difusor.🌿 Ayuda a mantener el movimiento natural del cabello. 🧼 Cómo se usa1️⃣ Con el cabello limpio y húmedo, dividir en mechones.2️⃣ Aplicar una cantidad suficiente de crema y distribuir uniformemente.3️⃣ Separar los mechones con los dedos para favorecer la definición.4️⃣ Apretar suavemente el cabello de puntas hacia la raíz para activar los rizos.5️⃣ Dejar secar naturalmente o utilizar un difusor. 💇 Tipo de cabello recomendado✔ Cabello rizado✔ Curvatura 3A✔ Curvatura 3B✔ Curvatura 3C✔ Cabello que necesita hidratación y definición 🌱 Fórmula🌿 Vegana🐰 Libre de crueldad animal🌱 Con ingredientes de origen vegetal Ideal para quienes buscan rizos definidos, hidratados, nutridos y con movimiento natural.
-  Updated: 2026-12-01T23:23:05Z
+  Updated: 2026-12-02T12:56:57Z
   Vendor: Widi Care
   Product Type: Crema de Peinar
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/827_padronizada-46252893667619.jpg?v=1792687063
   Price: 21.990,00 $ CLP
 - [Widi Care Juba Mousse Crespo Crespísimo 200 ml](https://www.sb100dobrasil.cl/products/juba-mousse-crespo-crespisimo-200-ml): Crespos definidos hasta por 48 horas. Con colágeno vegetal, avellana y baobá, nutre el cabello seco, controla el frizz y protege del calor. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-06T21:14:27Z
   Vendor: Widi Care
   Product Type: Mousse Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/3255_padronizada-46233497141539.jpg?v=1792687063
   Price: 15.990,00 $ CLP
 - [Widi Care Juba Mascarilla Hidronutritiva 500 g](https://www.sb100dobrasil.cl/products/juba-mascarilla-hidronutritiva-acondicionante-500-g): Hidratación y nutrición intensiva para rizos y crespos. Con manteca de murumuru y aceite de coco: menos frizz, fácil desenredo y más brillo. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:47Z
+  Updated: 2026-12-06T21:54:16Z
   Vendor: Widi Care
   Product Type: Mascarilla Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/1695_padronizada-46253477658915.jpg?v=1792687063
   Price: 17.590,00 $ CLP
 - [Widi Care Juba Gelatina Selladora 300 g](https://www.sb100dobrasil.cl/products/juba-gelatina-selladora-300-g): Rizos definidos hasta 72 horas, con brillo y sin efecto acartonado. Con linaza dorada y coco, controla el frizz y protege del calor. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-08T13:56:35Z
   Vendor: Widi Care
   Product Type: Gel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/1237_padronizada-46233511690531.jpg?v=1792687063
   Price: 14.390,00 $ CLP
 - [Widi Care Juba Mousse Creador de Rizos 180 ml](https://www.sb100dobrasil.cl/products/juba-mousse-creador-de-rizos-180-ml): Define y modela ondas, rizos y cabello afro sin apelmazar. Con linaza dorada y manteca de murumuru, controla el frizz y protege del calor. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-06T10:45:18Z
   Vendor: Widi Care
   Product Type: Mousse Capilar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/841_padronizada-46233510936867.jpg?v=1792687051
   Price: 15.990,00 $ CLP
 - [Widi Care PhytoManga Shampoo Reparador 300 ml](https://www.sb100dobrasil.cl/products/phytomanga-shampoo-reparador-300-ml): Limpieza suave que nutre y repara el cabello seco, teñido o dañado. Con manteca de mango y pitanga, vegano y sin sulfatos ni siliconas. Envíos a todo Chile
-  Updated: 2026-12-01T23:23:05Z
+  Updated: 2026-12-07T03:01:07Z
   Vendor: Widi Care
   Product Type: Shampoo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/322_padronizada-46233504612643.jpg?v=1792687051
   Price: 11.590,00 $ CLP
 - [Widi Care PhytoManga Acondicionador Nutritivo 300 ml](https://www.sb100dobrasil.cl/products/phytomanga-acondicionador-ultra-nutritivo-300-ml): Nutre, repara y sella las cutículas con manteca de mango y pitanga. Menos frizz y más brillo, sin sulfatos ni siliconas y apto Co-Wash. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:41Z
+  Updated: 2026-12-07T03:01:08Z
   Vendor: Widi Care
   Product Type: Acondicionador
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/339_padronizada-46233509789987.jpg?v=1792687051
   Price: 11.590,00 $ CLP
 - [Widi Care PhytoManga Finalizador Nutritivo 300 ml](https://www.sb100dobrasil.cl/products/phytomanga-finalizador-multifuncional-super-nutritivo-300-ml): Úsalo sin enjuague o como pre-shampoo. Con manteca de mango y pitanga, nutre el cabello seco o teñido, sella cutículas y protege del calor. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T11:39:58Z
   Vendor: Widi Care
   Product Type: Finalizador Capilar
   Availability: Available
@@ -1523,75 +1516,75 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/1893_padronizada-46233508151587.jpg?v=1792687036
   Price: 12.390,00 $ CLP
 - [Widi Care Juba Gelatina Súper Definición 300 g](https://www.sb100dobrasil.cl/products/juba-gelatina-estilizadora-super-definicion-300-g): Definición y fijación hasta 72 horas para ondas, rizos y crespos. Con ácido hialurónico y linaza: controla el frizz sin resecar el cabello. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:36Z
+  Updated: 2026-12-02T11:36:46Z
   Vendor: Widi Care
   Product Type: Gel
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/4177_padronizada-46233501303075.jpg?v=1792687036
   Price: 14.390,00 $ CLP
 - [Dermachem Agua Micelar 10 en 1 Ácido Hialurónico](https://www.sb100dobrasil.cl/products/agua-micelar-con-acido-hialuronico-250-ml): Limpia, desmaquilla e hidrata tu rostro en un solo paso. Con ácido hialurónico y D-Pantenol, libre de aceites y apta para piel sensible. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:28Z
+  Updated: 2026-12-07T19:17:24Z
   Vendor: Dermachem
   Product Type: Agua Micelar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/DM-01BotelladeAguaMicelarDermaChem.png?v=1794352790
-  Price: 7190,00 $ CLP
+  Price: 8990,00 $ CLP
 - [Dermachem Espuma Cremosa de Limpieza Uso Diario](https://www.sb100dobrasil.cl/products/espuma-cremosa-de-limpieza-uso-diario-240-ml): Limpia el rostro a fondo sin resecar. Con aloe vera, glicerina y provitamina B5, ideal para piel normal, seca o sensible, día y noche. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:29Z
+  Updated: 2026-12-07T19:17:25Z
   Vendor: Dermachem
   Product Type: Limpiador Facial
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/EnvaseDermaChemconreflejoylogomagenta.png?v=1794354889
-  Price: 8790,00 $ CLP
+  Price: 10.990,00 $ CLP
 - [Dermachem Espuma Cremosa Exfoliante Uso Diario](https://www.sb100dobrasil.cl/products/espuma-cremosa-exfoliante-de-uso-diario-240-ml): Limpia y exfolia suavemente el rostro con micropartículas de arroz, aloe vera y provitamina B5. Piel más lisa e hidratada, sin resecar. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:29Z
+  Updated: 2026-12-07T19:17:25Z
   Vendor: Dermachem
   Product Type: Exfoliante Facial
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/EsfolianteCremosoDermaChem.png?v=1794355101
-  Price: 8790,00 $ CLP
+  Price: 10.990,00 $ CLP
 - [Dermachem Jabón Desmaquillante Make Out 3 en 1](https://www.sb100dobrasil.cl/products/jabon-desmaquillante-make-out-100-ml): Quita el maquillaje, limpia e hidrata en un paso. Sin aceites, con argán y aloe vera, pH equilibrado y probado dermatológicamente. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:29Z
+  Updated: 2026-12-07T19:17:26Z
   Vendor: Dermachem
   Product Type: Desmaquillante
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/dermachem_make_out_1080x1080_e34ba861-5552-4573-9990-7eb649c0c531.png?v=1794355333
-  Price: 7190,00 $ CLP
+  Price: 8990,00 $ CLP
 - [Dermachem Sérum Bioretinol 0,2% Antiedad 30 ml](https://www.sb100dobrasil.cl/products/serum-bioretinol-30-ml): Alternativa vegetal y suave al retinol: con bioretinol y niacinamida reduce arrugas, mejora la firmeza y da luminosidad a la piel. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:29Z
+  Updated: 2026-12-07T19:17:26Z
   Vendor: Dermachem
   Product Type: Sérum Facial
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SerumBioretinolDermaChem.png?v=1794353780
-  Price: 7990,00 $ CLP
+  Price: 9990,00 $ CLP
 - [Dermachem Sérum Efecto Secante para Acné 30 ml](https://www.sb100dobrasil.cl/products/serum-efecto-secante-30-ml): Seca granos y controla la grasa con niacinamida, ácido salicílico y glicólico. Reduce poros y puntos negros en piel mixta o grasa. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:30Z
+  Updated: 2026-12-07T19:17:26Z
   Vendor: Dermachem
   Product Type: Sérum Facial
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SerumEfeitoSecativoDermaChem.png?v=1794353620
-  Price: 7990,00 $ CLP
+  Price: 9990,00 $ CLP
 - [Dermachem Sérum Péptidos Efecto Lifting 30 ml](https://www.sb100dobrasil.cl/products/serum-peptidos-30-ml): Efecto tensor para rostro y contorno de ojos: 2% de péptidos naturales y algas marinas mejoran firmeza, ojeras y líneas de expresión. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:30Z
+  Updated: 2026-12-07T19:17:27Z
   Vendor: Dermachem
   Product Type: Sérum Facial
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/dermachem_peptideos_1080x1080_2f5c7f7b-81e3-475f-934b-c39c14cfe4c9.png?v=1794354575
-  Price: 7990,00 $ CLP
+  Price: 9990,00 $ CLP
 - [Dermachem Sérum Aclarante Antimanchas 30 ml](https://www.sb100dobrasil.cl/products/serum-aclarante-30-ml): Atenúa manchas y marcas de acné y unifica el tono con 5% de niacinamida, ácido mandélico y hialurónico. Piel más luminosa y suave. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:30Z
+  Updated: 2026-12-07T19:17:28Z
   Vendor: Dermachem
   Product Type: Sérum Facial
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/dermachem_serum_clareador_1080x1080_a19eb2f7-949c-40c8-81a2-fc4103342a5a.png?v=1794353101
-  Price: 7990,00 $ CLP
+  Price: 9990,00 $ CLP
 - [Dermachem Sérum Ácido Hialurónico 1,5% 30 ml](https://www.sb100dobrasil.cl/products/serum-hyaluronico-1-5-30-ml): Hidratación intensa y duradera con 1,5% de ácido hialurónico y niacinamida. Suaviza líneas por deshidratación y da luminosidad al rostro. Envíos a todo Chile
-  Updated: 2026-11-27T00:11:30Z
+  Updated: 2026-12-07T19:17:28Z
   Vendor: Dermachem
   Product Type: Sérum Facial
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/SerumHyaluronicDermaChem1_5.png?v=1794352866
-  Price: 7990,00 $ CLP
+  Price: 9990,00 $ CLP
 - [Corpo Dourado Fluido Reconstructor Spray 120 ml](https://www.sb100dobrasil.cl/products/fluido-reconstructor-capilar-en-spray-120-ml): Spray reconstructor con ácido láctico, aminoácidos y aceites vegetales. Repara, sella y protege el cabello dañado por químicos o calor. Envíos a todo Chile
   Updated: 2026-12-01T20:37:45Z
   Vendor: Corpo Dourado
@@ -1614,68 +1607,12 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-45_Gelatina_Activadora_Uva_1080x1080_a3b0f412-c42e-4cfe-b3cf-21e1cbf82704.webp?v=1795741711
   Price: 9590,00 $ CLP
 - [Corpo Dourado Crema Segura Cachos 1 kg](https://www.sb100dobrasil.cl/products/crema-para-peinar-segura-cachos-cabeleira-brasileira-1-kg): Crema modeladora con cacao y cereza para ondas y rizos. Fijación extrema, definición duradera y control del frizz. Vegana y sin sulfatos. Envíos a todo Chile
-  Updated: 2026-11-30T03:54:13Z
+  Updated: 2026-12-04T01:51:28Z
   Vendor: Corpo Dourado
   Product Type: Crema de Peinar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-49_Crema_Para_Peinar_Segura_Cachos_1080x1080_79290a05-2cd1-4bef-992d-74096d07ee73.webp?v=1795741638
   Price: 13.590,00 $ CLP
-- [Corpo Dourado Crema Cachos Profissionais 1 kg](https://www.sb100dobrasil.cl/products/crema-para-peinar-cachos-profissionais-cabeleira-brasileira-1-kg): Crema modeladora con argán, karité, macadamia y coco. Definición intensa y nutrición para rizos y crespos con fitagem o con dedoliss. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:25Z
-  Vendor: Corpo Dourado
-  Product Type: Crema de Peinar
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-50_Crema_Para_Peinar_Cachos_Profissionais_1080x1080_b4327407-5340-4547-bc84-e2665962542d.webp?v=1795741456
-  Price: 13.590,00 $ CLP
-- [Corpo Dourado Crema Volumão da Musa 1 kg](https://www.sb100dobrasil.cl/products/crema-para-peinar-volumao-da-musa-cabeleira-brasileira-1-kg): Crema modeladora con manteca de mango y aceite de coco que da volumen, definición y movimiento a ondas y rizos. Ideal para cabello fino. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:26Z
-  Vendor: Corpo Dourado
-  Product Type: Crema de Peinar
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-51_Crema_Para_Peinar_Volumao_da_Musa_1080x1080_05b6327e-7447-4620-8827-e1f840d3ac9a.webp?v=1795741296
-  Price: 13.590,00 $ CLP
-- [Corpo Dourado Shampoo Segura Cachos 500 ml](https://www.sb100dobrasil.cl/products/shampoo-segura-cachos-cabeleira-brasileira-500-ml): Shampoo con cacao y cereza que limpia sin resecar, controla el frizz y prepara ondas y rizos para la definición. Vegano y sin sulfatos. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:26Z
-  Vendor: Corpo Dourado
-  Product Type: Shampoo
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-52_Shampoo_Segura_Cachos_1080x1080_a5abd049-b595-44b6-9e6d-35ca6f887dc5.webp?v=1795741138
-  Price: 10.390,00 $ CLP
-- [Corpo Dourado Shampoo Cachos Profissionais 500 ml](https://www.sb100dobrasil.cl/products/shampoo-cachos-profissionais-cabeleira-brasileira-500-ml): Shampoo con karité, argán, macadamia y coco que limpia suave, nutre y facilita el desenredo de ondas y rizos. Ideal para uso frecuente. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:26Z
-  Vendor: Corpo Dourado
-  Product Type: Shampoo
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-53_Shampoo_Cachos_Profissionais_1080x1080_ae1ba067-8cf6-42dd-b5ed-487cea57d625.webp?v=1795740964
-  Price: 10.390,00 $ CLP
-- [Corpo Dourado Shampoo Volumão da Musa 500 ml](https://www.sb100dobrasil.cl/products/shampoo-volumao-da-musa-cabeleira-brasileira-500-ml): Shampoo que limpia sin apelmazar y aporta volumen, ligereza y brillo a ondas y rizos. Es el primer paso de la línea Volumão da Musa. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:30Z
-  Vendor: Corpo Dourado
-  Product Type: Shampoo
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-54_Shampoo_Volumao_da_Musa_1080x1080_1.webp?v=1795740846
-  Price: 10.390,00 $ CLP
-- [Corpo Dourado Acondicionador Segura Cachos 250 ml](https://www.sb100dobrasil.cl/products/acondicionador-segura-cachos-cabeleira-brasileira-250-ml): Acondicionador con karité, coco, macadamia y girasol que hidrata, desenreda y controla el frizz de ondas y rizos sin apelmazarlos. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:26Z
-  Vendor: Corpo Dourado
-  Product Type: Acondicionador
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-55_Acondicionador_Segura_Cachos_1080x1080_ba5cdf08-9123-4804-98c4-deaa2e8f8c3e.webp?v=1795740707
-  Price: 7990,00 $ CLP
-- [Acondicionador Cachos Profissionais 250 ml](https://www.sb100dobrasil.cl/products/acondicionador-cachos-profissionais-cabeleira-brasileira-250-ml): Acondicionador con manteca de mango y aceite de coco que hidrata, desenreda y alinea ondas y rizos, aportando suavidad y mucho brillo. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:27Z
-  Vendor: Corpo Dourado
-  Product Type: Acondicionador
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-56_Acondicionador_Cachos_Profissionais_1080x1080_1c9f826f-3a64-40d4-ae35-aa30ca5f18df.webp?v=1795740609
-  Price: 7990,00 $ CLP
-- [Corpo Dourado Acondicionador Volumão da Musa 250 ml](https://www.sb100dobrasil.cl/products/acondicionador-volumao-da-musa-cabeleira-brasileira-250-ml): Acondicionador con mango, karité y coco que desenreda y aporta suavidad, brillo y volumen a ondas y rizos sin perder su definición. Envíos a todo Chile
-  Updated: 2026-12-01T20:36:25Z
-  Vendor: Corpo Dourado
-  Product Type: Acondicionador
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-57_Acondicionador_Volumao_da_Musa_1080x1080_30e646fb-5089-4806-bacf-8939d6fd5320.webp?v=1795740180
-  Price: 7990,00 $ CLP
 - [Corpo Dourado Aceite Capilar Segura Cachos 50 ml](https://www.sb100dobrasil.cl/products/aceite-capilar-iluminador-segura-cachos-cabeleira-brasileira-50-ml): Aceite iluminador con argán, macadamia, coco y karité. Define rizos, controla el frizz, sella puntas y aporta efecto glow sin peso. Envíos a todo Chile
   Updated: 2026-12-01T20:37:45Z
   Vendor: Corpo Dourado
@@ -1691,7 +1628,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/CD-59_Volumao_da_Musa_1080x1080_bf2645ab-c46b-4d51-bdc4-49c0b76ee000.webp?v=1795739924
   Price: 8790,00 $ CLP
 - [Corpo Dourado Aceite Cachos Profissionais 50 ml](https://www.sb100dobrasil.cl/products/aceite-capilar-iluminador-cachos-profissionais-cabeleira-brasileira-50-ml): Aceite iluminador con argán, karité, macadamia y coco. Brillo glow, menos frizz y protección térmica para rizos y crespos definidos. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:45Z
+  Updated: 2026-12-06T21:54:07Z
   Vendor: Corpo Dourado
   Product Type: Aceite Capilar
   Availability: Available
@@ -1747,7 +1684,7 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/TarroNazcaOrigemRosaVibrante.png?v=1795723952
   Price: 6390,00 $ CLP
 - [Nazca Origem Cachos Controlados Crema 1 kg](https://www.sb100dobrasil.cl/products/crema-de-hidratacion-origem-cachos-controlados-1-kg): Crema de hidratación para rizos con mezcla de aceites vegetales. Nutre, define y controla el frizz y el volumen en solo 3 minutos de acción. Envíos a todo Chile
-  Updated: 2026-12-01T20:37:46Z
+  Updated: 2026-12-07T12:51:57Z
   Vendor: Nazca
   Product Type: Mascarilla Capilar
   Availability: Available
@@ -1775,14 +1712,14 @@
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/Tarro_Nazca_Origem_Cachos_Turquesa.png?v=1795733194
   Price: 6390,00 $ CLP
 - [Nazca Origem Activador de Rizos Intensos 500 ml](https://www.sb100dobrasil.cl/products/activador-de-rizos-origem-cachos-intensos-500-ml): Activador de rizos con Wave Max, Wave Control y aceite de coco. Define hasta los rizos más difíciles con volumen, ligereza y brillo. Envíos a todo Chile
-  Updated: 2026-11-29T22:29:25Z
+  Updated: 2026-12-05T16:58:15Z
   Vendor: Nazca
   Product Type: Activador de Rizos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/NAZ-25_Cachos_Intensos_1080x1080_e5b328e1-c5f2-4b1a-b459-6b5d9124cc04.webp?v=1795734803
   Price: 8790,00 $ CLP
 - [Nazca Origem Activador de Rizos Marcantes 500 ml](https://www.sb100dobrasil.cl/products/activador-de-rizos-origem-cachos-marcantes-500-ml): Activador sin enjuague con queratina, Wave Max y Wave Control. Definición intensa, movimiento natural y volumen sin efecto mojado. Envíos a todo Chile
-  Updated: 2026-11-27T00:13:25Z
+  Updated: 2026-12-06T21:14:27Z
   Vendor: Nazca
   Product Type: Activador de Rizos
   Availability: Available
@@ -1795,104 +1732,111 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/NAZ-28_Manutencao_Intensiva_1080x1080_aba7fe09-b127-429f-8729-eebe0ffe7254.webp?v=1795734930
   Price: 8790,00 $ CLP
-[List Continued](https://www.sb100dobrasil.cl/a/llms-agent/llms.txt?shop=qu960b-8u.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDQ2NTA0Mzc3NTc3OSwibGFzdF92YWx1ZSI6IjEwNDY1MDQzNzc1Nzc5In0%3D)
+- [Kit Juba Navideño](https://www.sb100dobrasil.cl/products/kit-juba-navideno): El kit incluye: Shampoo Higienizando a Juba - Widi Care Acondicionador Acondicionado a Juba - Widi Care Cepillo Viral Rizos y Alisados Negros Empaque Navideño SB 100% do Brasil 💇 Tipo de cabello recomendado✔ Cabello ondulado✔ Cabello rizado✔ Cabello crespo✔ Cabello afro✔ Curvaturas 2A a 4C Conoce los productos del kit ✨ Widi Care Higienizando a Juba Shampoo (Nombre Original Brasil) – 500 ml🌟 Limpieza eficaz sin resecar ni enredar los rizos.Shampoo desarrollado especialmente para limpiar y cuidar cabellos con textura. Su fórmula ayuda a eliminar las impurezas del cuero cabelludo mientras mantiene la hidratación y suavidad de la fibra capilar, facilitando el desenredo y ayudando a prevenir la rotura. ✨ Widi Care Condicionando a Juba Condicionador Hidro-Nutritivo (Nombre Original Brasil) – 500 ml🌟 Hidratación y nutrición para cabellos con textura.Acondicionador desarrollado especialmente para cuidar cabellos ondulados, rizados, crespos y afro. Su acción hidro-nutritiva ayuda a mantener la hidratación y nutrición de la fibra capilar, aportando suavidad, brillo y facilitando el desenredo. ✨ Cepillo Definidor de Rizos con Ranuras Laterales🌟 Rizos más definidos, uniformes y con movimiento natural.Cepillo para definir rizos diseñado con ranuras laterales que ayudan a separar y agrupar los mechones durante el peinado. Su estructura permite modelar ondas y rizos de manera práctica, favoreciendo una definición más uniforme y ayudando a reducir el frizz cuando se utiliza sobre el cabello húmedo con crema para peinar o activador de rizos.
+  Updated: 2026-12-08T13:56:37Z
+  Vendor: SB100DOBRASIL
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0954/8811/4979/files/KIT-WIDI-JUBA-ESSENCIAL.png?v=1796674644
+  Price: 36.190,00 $ CLP
+[List Continued](https://www.sb100dobrasil.cl/a/llms-agent/llms.txt?shop=qu960b-8u.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDQ5NTM4MzYzNDIxMSwibGFzdF92YWx1ZSI6IjEwNDk1MzgzNjM0MjExIn0%3D)
 
 ## Collections
 
 - [Línea Profesional](https://www.sb100dobrasil.cl/collections/sic)
-  Updated: 2026-11-28T12:23:03Z
+  Updated: 2026-12-07T12:24:13Z
   Total Products: 18
 - [Crema de Peinar](https://www.sb100dobrasil.cl/collections/crema-de-peinar-1): Definición y Suavidad Extrema. Consigue una melena perfecta con nuestras cremas de peinar de alta gama. Hidratación profunda y desenredo fácil con la calidad del hair care brasileño original ¡Resultados de salón en casa!
-  Updated: 2026-12-01T20:38:24Z
-  Total Products: 31
+  Updated: 2026-12-07T19:17:45Z
+  Total Products: 30
 - [Mascarilla Capilar](https://www.sb100dobrasil.cl/collections/mascaras)
-  Updated: 2026-12-01T21:37:22Z
+  Updated: 2026-12-08T12:25:52Z
   Total Products: 45
 - [Post Alisado](https://www.sb100dobrasil.cl/collections/post-alisado)
   Updated: 2026-11-27T00:14:14Z
   Total Products: 3
 - [Gota Dourada](https://www.sb100dobrasil.cl/collections/gotissima): Productos capilares brasileños para fortalecer el cabello, apoyar su crecimiento y dejarlo más saludable, brillante y resistente desde la raíz.
-  Updated: 2026-12-01T20:38:19Z
-  Total Products: 57
+  Updated: 2026-12-08T12:25:52Z
+  Total Products: 55
 - [Cabello Rizado](https://www.sb100dobrasil.cl/collections/cabello-rizado)
-  Updated: 2026-12-01T21:37:22Z
-  Total Products: 136
+  Updated: 2026-12-08T12:25:52Z
+  Total Products: 135
 - [Cabellos Quimicamente Tratados](https://www.sb100dobrasil.cl/collections/cabellos-quimicamente-tratados)
-  Updated: 2026-12-01T21:37:22Z
+  Updated: 2026-12-08T12:25:52Z
   Total Products: 13
 - [Línea Hombre](https://www.sb100dobrasil.cl/collections/linea-hombre): Descubre cuidado capilar masculino con productos brasileños diseñados para hidratar, fortalecer y mantener el cabello limpio, suave y saludable
-  Updated: 2026-11-27T00:12:23Z
+  Updated: 2026-12-07T19:17:44Z
   Total Products: 4
 - [Cabello Liso](https://www.sb100dobrasil.cl/collections/pack-liso-escova): Linea Escova de Gota Dourada que incluye shampoo, acondicionador, mascarilla y crema sin enjuague con fórmula profesional. Ideal para mantener el alisado, controlar el frizz y devolver el brillo desde la primera aplicación.
-  Updated: 2026-11-28T12:23:03Z
+  Updated: 2026-12-07T19:17:38Z
   Total Products: 26
 - [Aceite Capilar](https://www.sb100dobrasil.cl/collections/aceites): Descubre el secreto del brillo brasileño con nuestra selección de aceites capilares de calidad premium. Nutrición profunda, control del frizz y suavidad extrema con lo mejor del hair care de Brasil.¡Dale a tu cabello el cuidado profesional que merece!
-  Updated: 2026-11-30T12:24:06Z
+  Updated: 2026-12-08T02:57:55Z
   Total Products: 15
 - [Lola From Rio](https://www.sb100dobrasil.cl/collections/lola-from-rio): Productos capilares 100% brasileños, veganos y libres de crueldad para cuidar tu cabello con fórmulas conscientes, modernas y efectivas.
-  Updated: 2026-12-01T20:38:21Z
-  Total Products: 15
+  Updated: 2026-12-08T20:37:51Z
+  Total Products: 13
 - [Skala](https://www.sb100dobrasil.cl/collections/skala): Productos capilares brasileños 100% veganos, con 0% ingredientes de origen animal, para hidratar, nutrir y cuidar todo tipo de cabello.
-  Updated: 2026-12-01T20:37:10Z
+  Updated: 2026-12-07T12:24:13Z
   Total Products: 20
 - [Corpo Dourado](https://www.sb100dobrasil.cl/collections/corpo-dourado): Corpo Dourado ofrece cuidado capilar brasileño con fórmulas pensadas para hidratar, nutrir y dejar el cabello visiblemente más suave y brillante.
-  Updated: 2026-12-01T20:37:11Z
+  Updated: 2026-12-07T19:17:25Z
   Total Products: 19
 - [KNUT](https://www.sb100dobrasil.cl/collections/knut-hair-care): Tratamientos Capilares Brasileños profesionales, eficaces y dinámicos.
 KNUT esta enfocado en el cuidado capilar con eficiencia, integridad y flexibilidad.
-  Updated: 2026-12-01T12:24:13Z
+  Updated: 2026-12-02T18:20:23Z
   Total Products: 12
 - [Oi Tudo Bem](https://www.sb100dobrasil.cl/collections/oi-tudo-bem): Los mejores accesorios brasileños para completar tu rutina de cuidado capilar: Cepillos, Gorro de seda o toalla, Difusores y mucho mas. Envios a todo Chile
-  Updated: 2026-11-30T12:24:06Z
+  Updated: 2026-12-06T12:22:33Z
   Total Products: 8
 - [Sic Professional Cosmetics](https://www.sb100dobrasil.cl/collections/sic-professional-cosmetics): Cosméticos profesionales brasileños para cuidado capilar, con excelencia, ética y sostenibilidad para lograr resultados visibles y confiables. 
 Envios a Todo Chile.
-  Updated: 2026-12-01T20:38:18Z
-  Total Products: 15
+  Updated: 2026-12-07T12:24:13Z
+  Total Products: 14
 - [Matizadores](https://www.sb100dobrasil.cl/collections/matizadores)
-  Updated: 2026-11-27T00:13:38Z
+  Updated: 2026-12-08T12:25:52Z
   Total Products: 15
 - [Shampoo y Acondicionador](https://www.sb100dobrasil.cl/collections/shampoo-y-acondicionador)
-  Updated: 2026-12-01T20:37:11Z
+  Updated: 2026-12-08T12:25:52Z
   Total Products: 57
 - [Packs / Kits](https://www.sb100dobrasil.cl/collections/packs-kit): Conoce todos los packs y kits de productos capilares brasileños de SB 100% Do Brasil. Compra el pack o kit y ahorra dinero!
-  Updated: 2026-12-01T20:37:01Z
-  Total Products: 14
+  Updated: 2026-12-07T20:21:13Z
+  Total Products: 15
 - [Linea Infantil](https://www.sb100dobrasil.cl/collections/linea-infantil): Linea de productos capilares brasileños creados para el cuidado y necesidades de los niños.Todo tipo de cabello. aportando brillo, suavidad y definicion.
-  Updated: 2026-12-01T12:24:13Z
+  Updated: 2026-12-07T19:17:45Z
   Total Products: 12
 - [Griffus Cosmetics](https://www.sb100dobrasil.cl/collections/griffus-cosmetics-chile): Productos capilares brasileños para cabello rizado, ondulado, afro. Cuidado capilar Innovador, accesible y libre de crueldad animal. Envios a todo Chile.
-  Updated: 2026-12-01T12:24:13Z
-  Total Products: 9
+  Updated: 2026-12-02T15:10:16Z
+  Total Products: 8
 - [Salon Line](https://www.sb100dobrasil.cl/collections/salon-line-chile): Productos capilares brasileños para cabello rizado, ondulado, afro y liso. Cremas, mascarillas, activadores y más. Envios a todo Chile.
   Updated: 2026-12-01T20:37:02Z
   Total Products: 20
 - [Ofertas](https://www.sb100dobrasil.cl/collections/descuento-10-cyber): Productos con descuentos exclusivos, packs con rebajas y mucho mas. envíos a todo chile.
-  Updated: 2026-12-01T21:37:22Z
-  Total Products: 271
+  Updated: 2026-12-08T12:25:52Z
+  Total Products: 211
 - [Widi Care](https://www.sb100dobrasil.cl/collections/widi-care): Compra Widi Care Chile: productos capilares brasileños para rizadas, onduladas y afro. Encuentra Juba, PhytoManga, cremas para peinar, mascarillas y tratamientos capilares. Envíos a todo Chile.
-  Updated: 2026-12-01T12:24:13Z
-  Total Products: 15
+  Updated: 2026-12-08T12:25:52Z
+  Total Products: 13
 - [Cabello Ondulado](https://www.sb100dobrasil.cl/collections/ondulado): productos capilares para el cuidado de cabello ondulado. cuida tus ondas con lo mejor de brasil. envios a todo chile.
-  Updated: 2026-12-01T21:37:19Z
-  Total Products: 81
+  Updated: 2026-12-08T05:34:37Z
+  Total Products: 79
 - [Cabello Crespo](https://www.sb100dobrasil.cl/collections/cabello-crespo)
-  Updated: 2026-12-01T12:24:13Z
+  Updated: 2026-12-08T02:57:29Z
   Total Products: 13
 - [Cabello Afro](https://www.sb100dobrasil.cl/collections/cabello-afro)
-  Updated: 2026-12-01T21:37:22Z
+  Updated: 2026-12-07T12:24:13Z
   Total Products: 12
 - [Todo Tipo de Cabello](https://www.sb100dobrasil.cl/collections/todo-tipo-de-cabello)
-  Updated: 2026-12-01T21:37:22Z
+  Updated: 2026-12-08T02:57:55Z
   Total Products: 155
 - [Dermachem](https://www.sb100dobrasil.cl/collections/dermachem): Productos de skincare brasileña para el cuidado de la piel facial. envios a todo chile.
-  Updated: 2026-11-27T00:11:32Z
+  Updated: 2026-12-07T19:17:29Z
   Total Products: 9
 - [Skin Care Brasileña](https://www.sb100dobrasil.cl/collections/skin-care-brasilena)
-  Updated: 2026-11-27T00:11:32Z
+  Updated: 2026-12-07T19:17:29Z
   Total Products: 9
 - [Nazca](https://www.sb100dobrasil.cl/collections/nazca)
-  Updated: 2026-12-01T12:24:13Z
+  Updated: 2026-12-08T12:25:52Z
   Total Products: 14
 
 ## Policies
