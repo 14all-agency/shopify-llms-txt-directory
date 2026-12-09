@@ -6,465 +6,348 @@
 - Timezone: Asia/Hebron
 - Created At: 2025-04-25T12:04:35Z
 - Contact Email: palmosaic@gmail.com
-- Updated At: 2026-12-01T01:09:01.903Z
+- Updated At: 2026-12-09T00:48:41.254Z
 
 ## Products
 
-- [God Bless Our Home Mosaic Ceramic Wooden Gifts | Pal-Mosaic](https://palmosaic.com/products/ceramic-wooden-gifts-mosaic-art): Handcrafted Palestinian ceramic and stone mosaic plaque with stand by Maher and suaad. Free worldwide shipping on orders over $200.
-  Updated: 2026-12-01T00:40:34Z
+- [God Bless Our Home Ceramic & Mosaic Plaque | Pal-Mosaic](https://palmosaic.com/products/ceramic-wooden-gifts-mosaic-art): Hand-painted Hebron ceramic tile reading 'God Bless Our Home' in a hand-cut stone mosaic and foldable wood stand. Authentic Palestinian gift.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and earthenware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/decorative_mosaic_and_earthenware_plaque_with_floral_design_and_God_Bless_Our_Home3.jpg?v=1755862148
   Price: $200.00 USD
-- [Eternal Olive Jerusalem Tatreez Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-eternal-olive-jerusalem-mosaic-tatreez): Celebrate Palestinian roots with The Eternal Olive. Hand-cut Jerusalem stone mosaic fused with traditional tatreez embroidery in a handcrafted wood frame.
-  Updated: 2026-12-01T00:40:34Z
+- [Olive Tree Jerusalem Tatreez & Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-eternal-olive-jerusalem-mosaic-tatreez): Hand-stitched Palestinian olive tree, wheat stalks, and 'JERUSALEM' Tatreez framed in natural stone mosaic by Maher and suaad. Free shipping.
+  Updated: 2026-12-08T11:39:32Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handmade_Jerusalem_mosaic_embroidery_with_tree_design3.jpg?v=1755861565
   Price: $220.00 USD
-- [Jerusalem Gates of Stone Ceramic Mosaic | Pal-Mosaic](https://palmosaic.com/products/jerusalem-gates-of-stone-ceramic-mosaic): Authentic Palestinian ceramic tile art depicting Old Jerusalem, framed with hand-cut mosaic stones and warm finished wood. A meaningful cultural gift.
-  Updated: 2026-12-01T00:40:33Z
+- [Old Jerusalem Hebron Ceramic Mosaic Wall Art | Pal-Mosaic](https://palmosaic.com/products/jerusalem-gates-of-stone-ceramic-mosaic): Hand-painted Khalili ceramic tile depicting Old Jerusalem framed with colorful hand-cut stone mosaic and wood by Maher and suaad in Hebron.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and earthenware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/mosaic_and_earthenware_plaque_featuring_traditional_Palestinian_artwork7.jpg?v=1755861396
   Price: $90.00 USD
-- [Jerusalem Limestone Whisper Mosaic | Pal-Mosaic](https://palmosaic.com/products/jerusalem-limestone-whisper-tatreez): Genuine Jerusalem limestone tesserae framing delicate traditional Palestinian cross-stitch. An earthy, tactile heritage artwork crafted by Maher & Suad.
-  Updated: 2026-12-01T00:40:33Z
+- [Jerusalem Limestone Mosaic & Coin Tatreez | Pal-Mosaic](https://palmosaic.com/products/jerusalem-limestone-whisper-tatreez): Hand-cut Jerusalem limestone mosaic framing golden 'Palestine' Tatreez on black fabric with two authentic coins by Maher and suaad.
+  Updated: 2026-12-08T11:39:32Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Palestine_embroidery_framed_by_natural_Jerusalem_limestone_decor_mosaic_2.jpg?v=1755861265
   Price: $85.00 USD
-- [Olive Sentinel Handala on Olive Wood | Pal-Mosaic](https://palmosaic.com/products/the-olive-sentinel-handala-olive-wood): Handala icon handcrafted from natural stone mosaic set upon aged Palestinian olive wood. A masterwork of resilience and heritage handmade by Pal-Mosaic.
-  Updated: 2026-12-01T00:40:33Z
+- [Handala Stone Mosaic on Aged Olive Wood | Pal-Mosaic](https://palmosaic.com/products/the-olive-sentinel-handala-olive-wood): Hand-cut natural Palestinian stone mosaic of Handala mounted on genuine aged Palestinian olive wood by Maher in Hebron. Free worldwide shipping.
+  Updated: 2026-12-08T11:39:33Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handala-mosaic-decor-full-front-mosaic-wood-frame1.jpg?v=1755861147
   Price: $380.00 USD
-- [Native Banner Palestine Flag Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-native-banner-palestine-flag-mosaic): The national flag of Palestine sculpted from genuine hand-cut natural stone mosaic tiles in a handcrafted wooden frame. Timeless patriotic artwork.
-  Updated: 2026-12-01T00:40:32Z
+- [Palestine Flag Stone Mosaic Wall Art | Pal-Mosaic](https://palmosaic.com/products/the-native-banner-palestine-flag-mosaic): Hand-cut natural stone mosaic of Palestine in flag colors by Maher at Pal-Mosaic. Ready-to-hang wall art crafted in Hebron. Ships worldwide.
+  Updated: 2026-12-08T11:39:31Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Palestine_flag_mosaic_art.jpg?v=1755860930
   Price: $100.00 USD
-- [Tatreez Blossom Floral Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-tatreez-blossom-mosaic-frame): The signature Palestinian floral cross-stitch in vivid crimson and green threads, framed by textured natural stones in solid dark wood.
-  Updated: 2026-12-01T00:40:32Z
+- [Classic Crimson Floral Tatreez Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-tatreez-blossom-mosaic-frame): Classic crimson and green Palestinian floral cross-stitch framed by hand-cut natural stone mosaic and dark wood by Maher and suaad in Hebron.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/square_wall_art_with_Palestinian_flower_embroidery_art6.jpg?v=1755860745
   Price: $90.00 USD
-- [Nocturne of Bethlehem Tatreez Mosaic | Pal-Mosaic](https://palmosaic.com/products/nocturne-of-bethlehem-tatreez-mosaic): An intricate heirloom piece marrying sacred Palestinian star embroidery with hand-hewn natural stone mosaic tiles in rich natural wood framing.
-  Updated: 2026-12-01T00:40:31Z
+- [Red & White Geometric Bethlehem Tatreez Art | Pal-Mosaic](https://palmosaic.com/products/nocturne-of-bethlehem-tatreez-mosaic): Bold red-and-white geometric Bethlehem Tatreez star framed in earthy natural stone mosaic and classic wood for wall or desk by Maher and suaad.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: Handmade Mosaic & Tatreez Wall Art
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handcrafted_cultural_gifts_with_embroidery_featuring_a_geometric_pattern2.jpg?v=1755860480
   Price: $90.00 USD
-- [Welcoming Threshold Classic Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-welcoming-threshold-classic-mosaic): Traditional "Ahlan Wa Sahlan" welcome wall decor handcrafted with Palestinian tatreez cross-stitch and native limestone mosaic. A warm housewarming gift.
-  Updated: 2026-12-01T00:40:31Z
+- [Classic Ahlan Wa Sahlan Welcome Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/the-welcoming-threshold-classic-mosaic): Classic neutral 'Ahlan Wa Sahlan' welcome mosaic with golden Tatreez on black fabric and alternating limestone tiles by Maher and suaad.
+  Updated: 2026-12-08T11:39:31Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/welcome_home_mosaic_wall_decor_with_black_and_gold_embroidery_9.jpg?v=1755860339
   Price: $120.00 USD
-- [The Jerusalem Relic | Mosaic Plaque with Stand — Pal-Mosaic](https://palmosaic.com/products/the-jerusalem-relic-standing-mosaic-plaque): Authentic Palestinian earthenware and hand-cut stone mosaic depicting Jerusalem, mounted on an elegant wooden desktop stand. Handcrafted by Pal-Mosaic.
-  Updated: 2026-11-30T12:33:31Z
+- [Jerusalem Ceramic & Mosaic Desk Plaque Stand | Pal-Mosaic](https://palmosaic.com/products/the-jerusalem-relic-standing-mosaic-plaque): Hand-painted Hebron ceramic tile of Jerusalem framed in natural stone mosaic inside a foldable wooden desktop stand by Maher. Free shipping.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and earthenware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handmade_Jerusalem_mosaic_gift_featuring_colorful_earthenware5.jpg?v=1755860282
   Price: $200.00 USD
-- [The Heritage Weave | Mosaic & Tatreez Wall Art — Pal-Mosaic](https://palmosaic.com/products/the-heritage-weave-mosaic-tatreez): Intricate geometric tatreez needlework encased in handcrafted Palestinian natural stone mosaic. A striking blend of texture, heritage, and timeless art.
-  Updated: 2026-11-30T12:33:29Z
+- [Palestine Flag Stone Mosaic Desk Plaque Stand | Pal-Mosaic](https://palmosaic.com/products/the-horizon-colors-palestine-flag-standing-mosaic): Standing desktop Palestine flag mosaic crafted from hand-cut natural stones in a foldable wooden box and base by Maher. Free worldwide shipping.
+  Updated: 2026-12-08T11:39:35Z
+  Vendor: Pal-Mosaic
+  Product Type: mosaic
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handmade_Palestine_flag_decor_mosaic_with_wooden_frame0.jpg?v=1796042011
+  Price: $200.00 USD
+- [Palestinian Coin & Tatreez Mosaic Wall Art | Pal-Mosaic](https://palmosaic.com/products/the-heritage-weave-mosaic-tatreez): Geometric Palestinian Tatreez centered with an authentic coin and framed in hand-cut natural stone mosaic & brown wood by Maher and suaad.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handmade-palestinian-mosaic-decor-wooden-frame-colorful-stone-inlay8.jpg?v=1755796351
   Price: $100.00 USD
-- [Bethlehem Crescent Tatreez Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-bethlehem-crescent-mosaic-frame): A larger format showcasing Bethlehem's celestial cross-stitch pattern surrounded by textured native limestone tesserae and hand-finished dark wood.
-  Updated: 2026-12-01T00:40:35Z
+- [Bethlehem Crescent Tatreez Yellow Wood Frame | Pal-Mosaic](https://palmosaic.com/products/the-bethlehem-crescent-mosaic-frame): Vibrant Bethlehem celestial Tatreez cross-stitch surrounded by native Palestinian stone mosaic in a bright yellow wooden frame by Maher and suaad.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/cultural-palestinian-decor-yellow-framed-mosaic-wall-artn.jpg?v=1755796294
   Price: $90.00 USD
-- [Moon of Bethlehem Tatreez & Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-moon-of-bethlehem-mosaic-tatreez): The iconic Moon of Bethlehem (Qamar Beit Lahm) star motif hand-embroidered and framed with natural Palestinian stone mosaic. Authentic cultural gift.
-  Updated: 2026-12-01T00:40:28Z
+- [Moon of Bethlehem Tatreez & Stone Plaque | Pal-Mosaic](https://palmosaic.com/products/the-moon-of-bethlehem-mosaic-tatreez): Compact Qamar Beit Lahm (Moon of Bethlehem) star Tatreez plaque framed with hand-cut natural Palestinian stone mosaic by Maher and suaad.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/palestinian-mosaic-art-square-wooden-frame-multicolor-pattern1.jpg?v=1755796201
   Price: $50.00 USD
-- [The Heritage Mint | Coin & Mosaic with Stand — Pal-Mosaic](https://palmosaic.com/products/the-heritage-mint-standing-coin-mosaic): Rare vintage coins fused with Palestinian tatreez and natural stone mosaic on a solid wooden desktop stand. A unique heritage heirloom by Pal-Mosaic.
-  Updated: 2026-11-30T12:33:28Z
+- [Antique Palestinian Coin Mosaic with Stand | Pal-Mosaic](https://palmosaic.com/products/the-heritage-mint-standing-coin-mosaic): Vintage Palestinian coin stitched in Tatreez with hand-cut stone mosaic in a foldable wooden desktop stand by Maher and suaad. Free shipping.
+  Updated: 2026-12-08T11:39:32Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/traditional-palestinian-art-gift-decorative-wooden-stand0.jpg?v=1755859818
   Price: $200.00 USD
-- [Che Guevara Handcrafted Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-rebels-gaze-che-guevara-mosaic): The iconic portrait of Che Guevara meticulously handcrafted with contrast natural stone mosaic tiles on solid wood. A striking revolutionary artwork.
-  Updated: 2026-12-01T00:31:42Z
+- [Che Guevara Handmade Stone Mosaic Portrait | Pal-Mosaic](https://palmosaic.com/products/the-rebels-gaze-che-guevara-mosaic): Hand-cut natural stone mosaic portrait of Che Guevara by Maher in Hebron. Crafted over a week from contrasting stones. One-of-a-kind wall art.
+  Updated: 2026-12-08T11:39:31Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handmade-che-guevara-mosaic-black-face-gold-background2.jpg?v=1796042009
   Price: $120.00 USD
-- [Unbroken Stance Handala Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-unbroken-stance-handala-mosaic): Handcrafted Palestinian stone mosaic depicting Handala. Hand-cut native stones framed in solid wood to embody the resilience and soul of Palestine.
-  Updated: 2026-12-01T00:40:27Z
+- [Handala Natural Stone Mosaic in Wood Frame | Pal-Mosaic](https://palmosaic.com/products/the-unbroken-stance-handala-mosaic): Hand-cut natural Palestinian stone mosaic of Handala framed in solid natural wood by Maher in Hebron. Free worldwide shipping on this piece.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handmade-palestinian-handala-mosaic-yellow-black-wood-frame8.jpg?v=1755794505
   Price: $200.00 USD
-- [Echoes of Return Handala Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/echoes-of-return-handala-mosaic): The iconic Handala character brought to life with hand-cut natural Palestinian stones. A profound symbol of justice, patience, and enduring heritage.
-  Updated: 2026-12-01T00:40:28Z
+- [Echoes of Return Handala Stone Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/echoes-of-return-handala-mosaic): Full hand-cut natural Palestinian stone mosaic portrait of Handala crafted over a week by Maher in Hebron. Free worldwide shipping.
+  Updated: 2026-12-08T11:39:31Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handala-mosaic-art-child-holding-gun-yellow-black-stone0.jpg?v=1755794441
   Price: $230.00 USD
-- [On This Land Tatreez & Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/on-this-land-mosaic-tatreez-art): Inspired by Mahmoud Darwish's iconic verse. Handcrafted natural stone mosaic paired with exquisite red Palestinian tatreez embroidery in a dark wood frame.
-  Updated: 2026-12-01T00:40:26Z
+- [On This Land Red Tatreez & Stone Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/on-this-land-mosaic-tatreez-art): Handmade wall art featuring Mahmoud Darwish's 'On this earth' quote in red Palestinian Tatreez framed in natural stone mosaic by Maher and suaad.
+  Updated: 2026-12-08T11:39:31Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handmade-palestinian-mosaic-art-arabic-calligraphy-wooden-frame.webp?v=1755792497
   Price: $150.00 USD
-- [Mahmoud Darwish Stone Mosaic Portrait | Pal-Mosaic](https://palmosaic.com/products/the-poets-stone-mahmoud-darwish-mosaic): Portrait of Palestinian national poet Mahmoud Darwish, meticulously handcrafted in natural stone mosaic tiles. A literary and cultural masterpiece.
-  Updated: 2026-12-01T00:40:26Z
+- [Mahmoud Darwish Black & White Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-poets-stone-mahmoud-darwish-mosaic): Hand-cut black and ivory natural stone mosaic portrait of Palestinian poet Mahmoud Darwish by Maher in Hebron. Authentic handmade art.
+  Updated: 2026-12-08T11:39:33Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/mahmoud-darwish-mosaic-art-black-white-portrait-ston.jpg?v=1755794363
   Price: $100.00 USD
-- [The Earth Blossom |  Tatreez & Stone Mosaic — Pal-Mosaic](https://palmosaic.com/products/the-earth-blossom-tatreez-mosaic-frame): Warm terracotta and bronze floral Tatreez embroidery framed in natural stone mosaic by Maher and suaad. Free shipping on orders over $200.
-  Updated: 2026-12-01T00:40:25Z
+- [Terracotta & Bronze Floral Tatreez Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-earth-blossom-tatreez-mosaic-frame): Warm terracotta and bronze floral Palestinian Tatreez cross-stitch surrounded by hand-cut natural stone mosaic in wood frame by Maher and suaad.
+  Updated: 2026-12-08T11:39:31Z
   Vendor: Pal-Mosaic
   Product Type: Handmade Mosaic & Tatreez Wall Art
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/handcrafted_mosaic_and_Palestinian_flower_embroidery5.jpg?v=1755860745
   Price: $90.00 USD
-- [Olive Blossom Tatreez & Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-olive-blossom-tatreez-mosaic-frame): Earthy brown and olive green hand-stitched Palestinian floral tatreez surrounded by hand-cut natural stone mosaic tiles in an elegant wooden frame.
-  Updated: 2026-12-01T00:40:25Z
+- [Olive Green & Brown Floral Tatreez Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-olive-blossom-tatreez-mosaic-frame): Earthy olive-green and brown floral Palestinian Tatreez framed in hand-cut natural stone mosaic and classic wood by Maher and suaad in Hebron.
+  Updated: 2026-12-08T11:39:32Z
   Vendor: Pal-Mosaic
   Product Type: Handmade Mosaic & Tatreez Wall Art
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Palestinian_flower_embroidery_art_in_mosaic_5.jpg?v=1755860745
   Price: $90.00 USD
-- [Welcoming Threshold Crimson Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-welcoming-threshold-crimson-mosaic): Greet guests with authentic Arab hospitality. Crimson hand-embroidered "Ahlan Wa Sahlan" framed by natural Palestinian stone mosaic and solid wood.
-  Updated: 2026-12-01T00:40:25Z
+- [Crimson Ahlan Wa Sahlan Mosaic Welcome Sign | Pal-Mosaic](https://palmosaic.com/products/the-welcoming-threshold-crimson-mosaic): Handmade Crimson 'Ahlan Wa Sahlan' mosaic welcome sign with Palestinian Tatreez and alternating stone tesserae in wood frame by Maher and suaad.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
-  Product Type: mosaic and embroidery
+  Product Type: Handmade Mosaic & Tatreez Wall Art
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/welcome_home_mosaic_wall_decor_with_embroidery_and_stone8.jpg?v=1755860366
   Price: $120.00 USD
-- [Gaza Tide of Resilience Tatreez Mosaic | Pal-Mosaic](https://palmosaic.com/products/gaza-tide-of-resilience-mosaic-tatreez): A tribute to courage and roots. Hand-cut Palestinian natural stone mosaic framing intricate traditional embroidery of Gaza. Handmade with heart and stone
-  Updated: 2026-12-01T00:31:42Z
+- [Gaza Golden Tatreez & Stone Mosaic Wall Art | Pal-Mosaic](https://palmosaic.com/products/gaza-tide-of-resilience-mosaic-tatreez): Handmade Gaza wall art pairing golden Tatreez cross-stitch on black fabric with a hand-cut natural stone mosaic border by Maher and suaad.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Untitleddesign_46.jpg?v=1757786199
   Price: $75.00 USD
-- [Haifa Coastal Whisper Tatreez & Mosaic | Pal-Mosaic](https://palmosaic.com/products/haifa-coastal-whisper-mosaic-tatreez): Honor the bride of the sea with handcrafted natural Palestinian stone mosaic and red tatreez cross-stitch spelling Haifa. Authentic handmade wall decor.
-  Updated: 2026-12-01T00:31:42Z
+- [Haifa Palestinian Tatreez & Stone Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/haifa-coastal-whisper-mosaic-tatreez): Handmade Haifa wall art pairing hand-stitched Palestinian Tatreez embroidery with natural stone mosaic by Maher & suaad in Hebron.
+  Updated: 2026-12-08T11:39:31Z
   Vendor: Pal-Mosaic
   Product Type: mosaic and embroidery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Untitleddesign_49.jpg?v=1796042005
   Price: $75.00 USD
-- [The Clay Ridge Stone Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/the-clay-ridge-wall-art): Bring Palestinian heritage into your home with "The Clay Ridge". A unique, handmade mosaic artwork featuring an authentic ancient clay fragment.
-  Updated: 2026-12-01T00:31:41Z
+- [The Clay Ridge 1-of-1 Ancient Pottery Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-clay-ridge-wall-art): 1-of-1 handmade wall art uniting an authentic reclaimed ancient Palestinian clay fragment with hand-cut native stones in wood frame. Free shipping.
+  Updated: 2026-12-08T11:39:33Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Photoroom.jpg?v=1796042005
   Price: $390.00 USD
-- [The Palestinian Carved Rose Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/the-palestinian-carved-rose): Handcrafted natural stone mosaic wall art with a carved floral motif by Maher and suaad. Free worldwide shipping on orders over $200.
-  Updated: 2026-12-01T00:31:41Z
+- [Hand-Carved Palestinian Stone Rose Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-palestinian-carved-rose): Hand-carved natural Palestinian stone rose surrounded by earth-toned tesserae and a seamless handcrafted mosaic border by Maher and suaad.
+  Updated: 2026-12-08T11:39:34Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/IMG_9640.jpg?v=1796042004
   Price: $160.00 USD
-- [Tatreez Blossom Red & Green Mosaic | Pal-Mosaic](https://palmosaic.com/products/the-tatreez-blossom-red-green-edition): Handcrafted Palestinian Tatreez embroidery and natural stone mosaic wall art in a dark wood frame by Maher and suaad. Free shipping over $200.
-  Updated: 2026-12-01T00:40:21Z
+- [Red & Green Tatreez Star Mosaic on White Aida | Pal-Mosaic](https://palmosaic.com/products/the-tatreez-blossom-red-green-edition): Hand-stitched crimson, black, and emerald Palestinian floral star Tatreez on white Aida with stone mosaic & dark wood frame by Maher and suaad.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/IMG_0315.jpg?v=1795249937
   Price: $85.00 USD
-- [Golden Meadow Yellow Floral Tatreez & Stone | Pal-Mosaic](https://palmosaic.com/products/the-golden-meadow-tatreez-mosaic-frame): Radiant yellow and earthy cross-stitch floral motifs embraced by native Palestinian stone mosaics. A warm, artisanal centerpiece for any living space.
-  Updated: 2026-11-30T12:31:36Z
+- [Yellow Floral Tatreez & Stone Mosaic Frame | Pal-Mosaic](https://palmosaic.com/products/the-golden-meadow-tatreez-mosaic-frame): 17.5x17.5 cm yellow, crimson, and black floral Tatreez on white Aida framed in natural stone mosaic & yellow wood by Maher and suaad.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
   Product Type: Handmade Mosaic & Tatreez Wall Art
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Tatreez_wall_art5.jpg?v=1794648097
   Price: $85.00 USD
-- [Earth & Stone 3D Clay & Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/earth-and-stone-living-heritage-hebron-pottery-3d-stone-mosaic-wall-sculpture-18x18cm): One-of-a-kind 18x18 cm 3D wall sculpture uniting reclaimed historic Hebron clay pottery and hand-cut natural Palestinian stone mosaic by Maher & Suad.
-  Updated: 2026-12-01T00:40:21Z
+- [Frameless 3D Hebron Clay & Stone Mosaic 18x18 | Pal-Mosaic](https://palmosaic.com/products/earth-and-stone-living-heritage-hebron-pottery-3d-stone-mosaic-wall-sculpture-18x18cm): Frameless 18x18 cm 3D wall sculpture combining a reclaimed Hebron clay shard with mosaic-wrapped natural stone by Maher and suaad. Free shipping.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Hebron_clay_pottery_and_natural_Palestinian.jpg?v=1795600550
   Price: $360.00 USD
-- [Earth & Stone 3D Hebron Clay Mosaic | Pal-Mosaic](https://palmosaic.com/products/earth-and-stone-living-heritage-hebron-pottery-handle-3d-mosaic-wall-sculpture-20x20cm): One-of-a-kind 20x20 cm 3D wall sculpture combining reclaimed Hebron clay and natural stone mosaic by Maher and suaad. Free shipping over $200.
-  Updated: 2026-12-01T00:40:19Z
+- [3D Hebron Pottery Handle Stone Mosaic 20x20 | Pal-Mosaic](https://palmosaic.com/products/earth-and-stone-living-heritage-hebron-pottery-handle-3d-mosaic-wall-sculpture-20x20cm): One-of-a-kind 20x20 cm 3D wall sculpture pairing a reclaimed Hebron clay jar handle with natural stone mosaic in wood frame. Free shipping.
+  Updated: 2026-12-08T11:39:36Z
   Vendor: Pal-Mosaic
   Product Type: mosaic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Hebron_clay_pottery_jar.jpg?v=1795686508
   Price: $320.00 USD
-- [On This Earth Tatreez & Stone Mosaic | Pal-Mosaic](https://palmosaic.com/products/on-this-earth-mahmoud-darwish-arabic-calligraphy-tatreez-stone-mosaic-wall-art-18x18cm): Handcrafted 18x18 cm Palestinian Tatreez calligraphy and natural stone mosaic wall art by Maher and suaad. Free worldwide shipping over $200.
-  Updated: 2026-12-01T00:40:21Z
+- [Kufic Calligraphy Tatreez & Stone Mosaic 18x18 | Pal-Mosaic](https://palmosaic.com/products/on-this-earth-mahmoud-darwish-arabic-calligraphy-tatreez-stone-mosaic-wall-art-18x18cm): 18x18 cm square Kufic Arabic calligraphy Tatreez of Mahmoud Darwish's verse framed in natural stone mosaic & walnut wood by Maher and suaad.
+  Updated: 2026-12-08T11:39:35Z
   Vendor: Pal-Mosaic
   Product Type: Handmade Mosaic & Tatreez Wall Art
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Tatreez_Kufic.jpg?v=1795950677
   Price: $110.00 USD
+- [We Have on This Earth – Tatreez & Stone Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/we-have-on-this-earth-mahmoud-darwish-tatreez-natural-stone-mosaic-white-frame-25x15cm): One-of-a-kind 25x15 cm handmade Palestinian Tatreez embroidery & natural stone mosaic wall art in a white wood frame by Maher & Suaad in Hebron.
+  Updated: 2026-12-08T11:39:35Z
+  Vendor: Pal-Mosaic
+  Product Type: Handmade Mosaic & Tatreez Wall Art
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Earth_Palestinian_Tatreez_embroidery_and_natural_stone_mosaic_wall_art.jpg?v=1796381626
+  Price: $70.00 USD
+- [Earth & Stone Interlocked Ancient Pottery & Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/earth-and-stone-living-heritage-interlocked-ancient-pottery-handles-stone-mosaic-18x18cm): One-of-a-kind 18x18 cm 3D wall sculpture uniting two interlocked ancient clay pottery handles (5 cm relief) and concentric Palestinian stone mosaic by Maher & Suaad.
+  Updated: 2026-12-08T11:39:36Z
+  Vendor: Pal-Mosaic
+  Product Type: mosaic
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/pottery_jar_handles.jpg?v=1796582208
+  Price: $310.00 USD
+- [Palestinian Tatreez & Stone Mosaic Wall Key Holder | Pal-Mosaic](https://palmosaic.com/products/palestinian-tatreez-natural-stone-mosaic-wall-key-holder-brass-hooks-34x18cm): Handmade 34x18 cm wall key holder uniting copper-on-black Palestinian Tatreez, split-face natural stone mosaic, and brass hooks by Maher & Suaad in Hebron.
+  Updated: 2026-12-08T11:39:35Z
+  Vendor: Pal-Mosaic
+  Product Type: Handmade Mosaic & Tatreez Wall Art
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Handmade_34x18_cm_frameless_Palestinian_Tatreez_embroidery.jpg?v=1796587214
+  Price: $130.00 USD
+- [Earth & Stone 3D Hebron Pottery & Diamond Mosaic Art | Pal-Mosaic](https://palmosaic.com/products/earth-and-stone-living-heritage-diamond-mosaic-hebron-pottery-handle-wall-sculpture-20x20cm): One-of-a-kind 20x20 cm 3D wall sculpture uniting a reclaimed historic Hebron clay jar handle (4 cm relief) and diamond natural stone mosaic by Maher & Suaad.
+  Updated: 2026-12-08T11:39:36Z
+  Vendor: Pal-Mosaic
+  Product Type: mosaic
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/One-of-a-kind_20x20_cm_3D_reclaimed_Hebron_clay.jpg?v=1796584182
+  Price: $350.00 USD
+- [Palestinian Coin Tatreez & Mosaic Wall Art | Pal-Mosaic](https://palmosaic.com/products/the-golden-legacy-coin-tatreez-mosaic): Handmade Palestinian wall art blending a Palestine coin, golden Tatreez embroidery and natural stone mosaic in a black frame by Maher and Suad.
+  Updated: 2026-12-08T11:39:36Z
+  Vendor: Pal-Mosaic
+  Product Type: Handmade Mosaic & Tatreez Wall Art
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0884/8405/3176/files/Handmade_Palestinian_Tatreez_and_natural_stone_mosaic_wall.png?v=1796674520
+  Price: $90.00 USD
 
 ## Collections
 
-- [Handmade Palestinian Mosaic](https://palmosaic.com/collections/handmade-palestinian-mosaics): Explore Pal-Mosaic's collection of handmade Palestinian mosaics, showcasing intricate designs and rich cultural heritage for unique decor.
-  Updated: 2026-11-29T11:28:42Z
-  Total Products: 12
-- [Handmade Mosaic & Tatreez](https://palmosaic.com/collections/cultural-embroidery-gifts-pal-mosaic): Discover cultural embroidery gifts at Pal-Mosaic, featuring unique handmade Palestinian mosaic and embroidery art that celebrates heritage.
-  Updated: 2026-11-29T11:28:14Z
-  Total Products: 17
-- [Handmade Palestinian Sculptures](https://palmosaic.com/collections/handmade-palestinian-sculptures): Discover handmade Palestinian sculptures at Pal-Mosaic. Exquisite stone pieces blending tradition and artistry for unique decor.
-  Updated: 2026-11-29T11:29:29Z
-  Total Products: 0
-- [AVADA - Best Sellers](https://palmosaic.com/collections/avada-best-sellers)
-  Updated: 2026-11-29T11:24:54Z
-  Total Products: 32
-- [Handmade Mosaics & Ceramic](https://palmosaic.com/collections/ceramic-unique-ceramic-decor-gifts): Pal-Mosaic offers unique ceramic decor gifts featuring Palestinian handmade Hebron ceramics that celebrate culture and artistry.
-  Updated: 2026-11-27T12:14:37Z
+- [handmade-palestinian-mosaics](https://palmosaic.com/collections/handmade-palestinian-mosaics): Explore authentic handmade Palestinian stone mosaic art by Maher & suaad. Palestine flag mosaics, Handala, Mahmoud Darwish portraits & olive wood pieces.
+  Updated: 2026-12-07T18:34:33Z
+  Total Products: 15
+- [Handmade Mosaic & Tatreez](https://palmosaic.com/collections/cultural-embroidery-gifts-pal-mosaic): Discover hand-stitched Palestinian Tatreez embroidery framed in natural stone mosaic by Maher & suaad. Meaningful cultural wall art & gifts.
+  Updated: 2026-12-07T20:13:18Z
+  Total Products: 20
+- [Handcrafted Palestinian natural stone sculptures and relief wall art collection by Pal-Mosaic](https://palmosaic.com/collections/handmade-palestinian-sculptures): One-of-a-kind 3D wall sculptures combining reclaimed historic Hebron clay pottery with natural stone mosaic by Maher & suaad. Free shipping over $200.
+  Updated: 2026-12-08T13:19:34Z
   Total Products: 3
-- [Handmade Limestone Mosaics](https://palmosaic.com/collections/handmade-limestone-mosaics-pal-mosaic): Discover Pal-Mosaic's handmade limestone mosaics from Jerusalem limestone, blending Palestinian heritage with stunning art for unique decor.
-  Updated: 2026-08-26T07:23:34Z
-  Total Products: 1
+- [AVADA - Best Sellers](https://palmosaic.com/collections/avada-best-sellers)
+  Updated: 2026-12-07T20:13:18Z
+  Total Products: 38
+- [Handmade Mosaics & Ceramic](https://palmosaic.com/collections/ceramic-unique-ceramic-decor-gifts): Shop handmade Hebron ceramic & natural stone mosaic plaques by Maher & suaad. Authentic Palestinian home decor & cultural gifts. Free shipping over $200.
+  Updated: 2026-12-07T18:33:42Z
+  Total Products: 3
+- [handmade-limestone-mosaics-pal-mosaic](https://palmosaic.com/collections/handmade-limestone-mosaics-pal-mosaic): Hand-cut Jerusalem limestone mosaic wall art crafted in Hebron by Maher & suaad. Authentic Palestinian natural stone decor and heritage gifts.
+  Updated: 2026-12-07T18:34:31Z
+  Total Products: 2
 - [AVADA Email Marketing - Newest Products](https://palmosaic.com/collections/avada-email-marketing-newest-products)
-  Updated: 2026-11-29T11:24:54Z
-  Total Products: 31
+  Updated: 2026-12-07T20:13:18Z
+  Total Products: 38
 - [AVADA Email Marketing - Best Sellers](https://palmosaic.com/collections/avada-email-marketing-best-sellers)
-  Updated: 2026-11-29T11:24:54Z
-  Total Products: 31
+  Updated: 2026-12-07T20:13:18Z
+  Total Products: 38
 - [all](https://palmosaic.com/collections/all)
-  Updated: 2026-11-29T12:01:37Z
-  Total Products: 32
+  Updated: 2026-12-07T20:13:18Z
+  Total Products: 38
 - [[Shipping] 200$](https://palmosaic.com/collections/shipping-135111868600)
-  Updated: 2026-11-27T12:14:37Z
+  Updated: 2026-12-07T18:34:18Z
   Total Products: 27
 - [[Shipping] General profile](https://palmosaic.com/collections/shipping-124684828856)
-  Updated: 2026-11-29T11:25:25Z
-  Total Products: 5
+  Updated: 2026-12-07T20:13:59Z
+  Total Products: 10
 
 ## Blogs
 
 - [OUR BLOG](https://palmosaic.com/blogs/our-blog)
-  - [Earthenware vs Handmade Mosaic & Embroidery in Palestinian Culture | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/palestinian-handmade-mosaics-vs-embroidery): Earthenware vs Handmade Mosaic & Embroidery in Palestinian Culture | Pal-Mosaic
-    Updated: 2025-06-17T07:16:42Z
-    Author: Pal-Mosaic
-  - [Exploring Handmade Mosaic Decor: Palestinian Mosaics Artis |Pal-Mosaic](https://palmosaic.com/blogs/our-blog/handmade-mosaic-decor-palestinian-art): Exploring Handmade Mosaic Decor: Palestinian Mosaics Artis |Pal-Mosaic
-    Updated: 2025-06-17T07:18:12Z
-    Author: Tapita
   - [The History of Palestinian Crafts: Mosaic & Embroidery | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/history-of-palestinian-crafts-mosaic-embroidery): The History of Palestinian Crafts: Mosaic & Embroidery | Pal-Mosaic
-    Updated: 2025-06-17T07:19:29Z
+    Updated: 2026-12-04T19:57:02Z
     Author: Pal-Mosaic
-  - [Palestinian Mosaic Art Tutorial: Master Ceramic Mosaic Art| Pal-Mosaic](https://palmosaic.com/blogs/our-blog/palestinian-mosaic-art-tutorial): Palestinian Mosaic Art Tutorial: Master Ceramic Mosaic Art| Pal-Mosaic
-    Updated: 2025-06-17T07:20:23Z
+    Tags: ancient mosaic art
+  - [10 Best Handmade Palestinian Mosaics & Wall Art | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/10-best-handmade-palestinian-mosaics): 10 Best Handmade Palestinian Mosaics & Wall Art | Pal-Mosaic
+    Updated: 2026-12-04T19:59:19Z
     Author: Pal-Mosaic
-  - [Explore the Handmade Palestinian Mosaics History | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/handmade-palestinian-mosaics-history-guide): Explore the Handmade Palestinian Mosaics History | Pal-Mosaic
-    Updated: 2025-06-17T07:21:20Z
-    Author: Pal-Mosaic
-  - [The Art of Handmade Palestinian Mosaics: Unique Gift Ideas | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/handmade-palestinian-mosaics-gift-ideas): The Art of Handmade Palestinian Mosaics: Unique Gift Ideas | Pal-Mosaic
-    Updated: 2025-06-17T11:20:53Z
-    Author: Pal-Mosaic
-    Tags: cultural gifts from Palestine, handmade Palestinian mosaics, Palestinian gift ideas for home, Palestinian mosaic decor, traditional Palestinian art, unique Palestinian mosaic gift ideas
-  - [10 Stunning Handmade Palestinian Mosaics You Need to See | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/10-best-handmade-palestinian-mosaics): 10 Stunning Handmade Palestinian Mosaics You Need to See | Pal-Mosaic
-    Updated: 2025-06-19T11:23:00Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, embroidery, handcraft mosaic, handicrafts, handmade, handmade mosaics, jerusalem limestone, mosaic, palestine, palestinian culture, palestinian mosaic shop, stone recycle for mosaic, stunning mosaic pieces, traditional art, unique mosaic designs
-  - [History and Significance of Palestinian Mosaics | Unique Palestinian Mosaic Gift Ideas](https://palmosaic.com/blogs/our-blog/history-and-significance-of-palestinian-mosaics-unique-palestinian-mosaic-gift-ideas): History and Significance of Palestinian Mosaics | Unique Palestinian Mosaic Gift Ideas
-    Updated: 2025-06-19T11:28:04Z
-    Author: Pal-Mosaic
-    Tags: Cultural gifts from Palestine, Handmade Palestinian mosaics, Palestinian gifts, Palestinian mosaic patterns, Traditional Palestinian art, Unique Palestinian Mosaic Gift Ideas
-  - [The Artistic Intersection Between Mosaic and Embroidery in Palestinian Culture](https://palmosaic.com/blogs/our-blog/the-artistic-intersection-between-mosaic-and-embroidery-in-palestinian-culture): The Artistic Intersection Between Mosaic and Embroidery in Palestinian Culture
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, artistic expression, arts in palestine, ceramic, culture, embroidery, embroidery and mosaic synthesis, handcraft mosaic, handmade, jerusalem limestone, mosaic, palestine, palestinian art, palestinian mosaic shop, palestinian mosaic techniques, stone recycle for mosaic, traditional crafts
-  - [From Limestone to Masterpiece: A Journey Through Mosaic Art in Palestine](https://palmosaic.com/blogs/our-blog/from-limestone-to-masterpiece-a-journey-through-mosaic-art-in-palestine): From Limestone to Masterpiece: A Journey Through Mosaic Art in Palestine
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, historical site, jerusalem limestone, mosaic, mosaic art, palestine, palestinian mosaic shop, palestinian mosaic techniques, stone recycle for mosaic, traditional craftsmanship
-  - [Understanding Jerusalem Limestone's Unique Role in Palestinian Mosaic Arts](https://palmosaic.com/blogs/our-blog/understanding-jerusalem-limestones-unique-role-in-palestinian-mosaic-arts): Understanding Jerusalem Limestone's Unique Role in Palestinian Mosaic Arts
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, artistic tradition, arts in palestine, ceramic, embroidery, handcraft mosaic, handmade, heritage mosaics, history of palestinian mosaics, jerusalem, jerusalem limestone, limestone art, mosaic, mosaic techniques in palestine, palestine, palestinian culture, palestinian mosaic shop, stone recycle for mosaic
-  - [Exploring the Varied Techniques of Handcraft Mosaic in Palestine](https://palmosaic.com/blogs/our-blog/exploring-the-varied-techniques-of-handcraft-mosaic-in-palestine): Exploring the Varied Techniques of Handcraft Mosaic in Palestine
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handcraft mosaics in palestine, handmade, handmade mosaic, jerusalem limestone, mosaic, palestine, palestinian mosaic shop, palestinian mosaic techniques, stone recycle for mosaic, traditional crafts
-  - [Preserving Heritage: How Palestinian Shops Continue Traditional Mosaic Methods](https://palmosaic.com/blogs/our-blog/preserving-heritage-how-palestinian-shops-continue-traditional-mosaic-methods): Preserving Heritage: How Palestinian Shops Continue Traditional Mosaic Methods
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, artisans in palestine, arts in palestine, ceramic, crafts, embroidery, handcraft mosaic, handmade, heritage, jerusalem limestone, mosaic, mosaic craftsmanship in palestine, palestine, palestinian culture, palestinian mosaic shop, preserving traditions, stone recycle for mosaic, traditional mosaics
-  - [The Evolution of Mosaic Art in Palestine: Past Present and Future](https://palmosaic.com/blogs/our-blog/the-evolution-of-mosaic-art-in-palestine-past-present-and-future): The Evolution of Mosaic Art in Palestine: Past Present and Future
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: ancient mosaics, art, art in hebron, arts in palestine, ceramic, culture, embroidery, evolution of mosaic art, future of palestinian mosaics, handcraft mosaic, handmade, jerusalem limestone, mosaic, mosaic techniques, palestine, palestinian history, palestinian mosaic shop, stone recycle for mosaic
-  - [10 Must-Visit Palestinian Mosaic Shops for Art Lovers in Hebron](https://palmosaic.com/blogs/our-blog/10-must-visit-palestinian-mosaic-shops-for-art-lovers-in-hebron): 10 Must-Visit Palestinian Mosaic Shops for Art Lovers in Hebron
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, art shops, artisan workshops, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, hebron, jerusalem limestone, mosaic, palestine, palestinian crafts, palestinian mosaic shop, stone recycle for mosaic, traditional mosaics
-  - [Palestinian Mosaics: Crafting Beauty and Traditions with Jerusalem Limestone](https://palmosaic.com/blogs/our-blog/palestinian-mosaics-crafting-beauty-and-traditions-with-jerusalem-limestone): Palestinian Mosaics: Crafting Beauty and Traditions with Jerusalem Limestone
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: ancient mosaic techniques, art in hebron, arts in palestine, ceramic, craftsmanship, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem art, jerusalem limestone, mosaic, mosaic artistry in palestine, palestine, palestinian mosaic shop, stone recycle for mosaic, traditional mosaics
-  - [Exploring Handcraft Mosaic Techniques in Palestine's Embroidery and Ceramic Art](https://palmosaic.com/blogs/our-blog/exploring-handcraft-mosaic-techniques-in-palestines-embroidery-and-ceramic-art): Exploring Handcraft Mosaic Techniques in Palestine's Embroidery and Ceramic Art
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, ceramic mosaics, embroidery, embroidery art, handcraft mosaic, handcraft techniques, handmade, jerusalem limestone, mosaic, palestine, palestinian mosaic culture, palestinian mosaic shop, stone recycle for mosaic, traditional mosaic techniques
-  - [How to Create Your Own Mosaic Art Inspired by Palestinian Techniques](https://palmosaic.com/blogs/our-blog/how-to-create-your-own-mosaic-art-inspired-by-palestinian-techniques): How to Create Your Own Mosaic Art Inspired by Palestinian Techniques
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, create mosaic designs, diy mosaic art, embroidery, handcraft mosaic, handmade, inspired by palestinian mosaics, jerusalem limestone, mosaic, mosaic techniques, palestine, palestinian culture, palestinian mosaic shop, stone recycle for mosaic
-  - [Why Recycled Stone is Transforming Palestine’s Mosaic Industry](https://palmosaic.com/blogs/our-blog/why-recycled-stone-is-transforming-palestine-s-mosaic-industry): Why Recycled Stone is Transforming Palestine’s Mosaic Industry
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, cultural heritage, eco-friendly design initiatives, embroidery, handcraft mosaic, handmade, jerusalem limestone, mosaic, palestine, palestinian mosaic shop, palestinian mosaics history, recycling, stone industry, stone recycle for mosaic, sustainable art
-  - [Discover the Cultural Significance of Mosaic and Embroidery in Palestine](https://palmosaic.com/blogs/our-blog/discover-the-cultural-significance-of-mosaic-and-embroidery-in-palestine): Discover the Cultural Significance of Mosaic and Embroidery in Palestine
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: art history, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem limestone, mosaic, palestine, palestinian mosaic shop, palestinian mosaic techniques, significance of mosaics in palestine, stone recycle for mosaic, traditional crafts
-  - [Palestinian Mosaic Art: Reviving Ancient Techniques with Modern Aesthetics](https://palmosaic.com/blogs/our-blog/palestinian-mosaic-art-reviving-ancient-techniques-with-modern-aesthetics): Palestinian Mosaic Art: Reviving Ancient Techniques with Modern Aesthetics
-    Updated: 2026-10-03T07:34:47Z
-    Author: Pal-Mosaic
-    Tags: ancient techniques, art, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem limestone, modern aesthetics, mosaic, palestine, palestinian mosaic art, palestinian mosaic shop, stone recycle for mosaic, traditional craft revival
-  - [Understanding the Materials: Jerusalem Limestone in Palestinian Mosaic](https://palmosaic.com/blogs/our-blog/understanding-the-materials-jerusalem-limestone-in-palestinian-mosaic): Understanding the Materials: Jerusalem Limestone in Palestinian Mosaic
-    Updated: 2026-10-03T07:34:47Z
+    Tags: mosaic
+  - [Jerusalem Limestone in Palestinian Mosaic Art | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/understanding-the-materials-jerusalem-limestone-in-palestinian-mosaic): Jerusalem Limestone in Palestinian Mosaic Art | Pal-Mosaic
+    Updated: 2026-12-04T20:12:54Z
     Author: Pal-Mosaic
     Tags: art in hebron, arts in palestine, ceramic, embroidery, handcraft mosaic, handmade, historical architecture, intricate designs, jerusalem art, jerusalem limestone, limestone, mosaic, palestine, palestinian mosaic shop, palestinian mosaics, stone recycle for mosaic, traditional craftsmanship
-  - [From Ceramics to Stones: The Diverse Mediums in Palestinian Mosaics](https://palmosaic.com/blogs/our-blog/from-ceramics-to-stones-the-diverse-mediums-in-palestinian-mosaics): From Ceramics to Stones: The Diverse Mediums in Palestinian Mosaics
-    Updated: 2026-10-03T07:34:46Z
-    Author: Pal-Mosaic
-    Tags: ancient mosaics, art in hebron, arts in palestine, ceramic, ceramics, diverse mediums in palestinian mosaics, embroidery, handcraft mosaic, handmade, history of mosaics in palestine, jerusalem limestone, mosaic, palestine, palestinian art, palestinian mosaic shop, stone mosaics, stone recycle for mosaic
-  - [Steps to Integrate Palestinian Mosaic Art into Modern Interior Designs](https://palmosaic.com/blogs/our-blog/steps-to-integrate-palestinian-mosaic-art-into-modern-interior-designs): Steps to Integrate Palestinian Mosaic Art into Modern Interior Designs
-    Updated: 2026-10-03T07:34:46Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, integrating mosaic art, interior design, jerusalem limestone, modern decor, mosaic, palestine, palestinian craftsmanship, palestinian mosaic shop, stone recycle for mosaic
-  - [Discover the Magic of Stone Recycling in Handmade Palestinian Mosaics](https://palmosaic.com/blogs/our-blog/discover-the-magic-of-stone-recycling-in-handmade-palestinian-mosaics): Discover the Magic of Stone Recycling in Handmade Palestinian Mosaics
-    Updated: 2026-10-03T07:34:46Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, embroidery, handcraft mosaic, handmade, handmade mosaics, jerusalem limestone, mosaic, palestine, palestinian crafts, palestinian mosaic shop, stone recycle for mosaic, stone recycling, sustainable art in palestine, traditional mosaic techniques
-  - [Unveiling the Artistry of Embroidery Fusion in Palestinian Handmade Mosaics](https://palmosaic.com/blogs/our-blog/unveiling-the-artistry-of-embroidery-fusion-in-palestinian-handmade-mosaics): Unveiling the Artistry of Embroidery Fusion in Palestinian Handmade Mosaics
-    Updated: 2026-10-03T07:34:46Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, craft techniques, cultural heritage mosaics, embroidery, handcraft mosaic, handmade, handmade mosaics, jerusalem limestone, mosaic, palestine, palestinian art, palestinian mosaic shop, stone recycle for mosaic, traditional mosaic designs
-  - [Why Hebron Is the Heart of Mosaic Art and Handmade Craftsmanship in Palestine](https://palmosaic.com/blogs/our-blog/why-hebron-is-the-heart-of-mosaic-art-and-handmade-craftsmanship-in-palestine): Why Hebron Is the Heart of Mosaic Art and Handmade Craftsmanship in Palestine
-    Updated: 2026-10-03T07:34:46Z
-    Author: Pal-Mosaic
-    Tags: art heritage, art in hebron, arts in palestine, ceramic, craftsmanship in hebron, cultural identity, embroidery, handcraft mosaic, handmade, handmade crafts, hebron, jerusalem limestone, mosaic, mosaic art in palestine, palestine, palestinian mosaic shop, stone recycle for mosaic
-  - [Mastering Mosaic: A Deep Dive into Palestinian Ceramic and Limestone Creations](https://palmosaic.com/blogs/our-blog/mastering-mosaic-a-deep-dive-into-palestinian-ceramic-and-limestone-creations): Mastering Mosaic: A Deep Dive into Palestinian Ceramic and Limestone Creations
-    Updated: 2026-10-03T07:34:46Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, embroidery, handcraft mosaic, handmade, history of palestinian ceramics, jerusalem limestone, limestone crafts, mosaic, mosaic techniques, palestine, palestinian art, palestinian mosaic shop, stone recycle for mosaic, traditional mosaics in palestine
-  - [How the Palestinian Mosaic Shop Tradition Lives On Through Handmade Art](https://palmosaic.com/blogs/our-blog/how-the-palestinian-mosaic-shop-tradition-lives-on-through-handmade-art): How the Palestinian Mosaic Shop Tradition Lives On Through Handmade Art
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, handmade art, jerusalem limestone, mosaic, palestine, palestinian mosaic, palestinian mosaic shop, preserving mosaic heritage, stone recycle for mosaic, traditional crafts in palestine
-  - [The Role of Jerusalem Limestone in the Ever-Evolving Craft of Palestinian Mosaics](https://palmosaic.com/blogs/our-blog/the-role-of-jerusalem-limestone-in-the-ever-evolving-craft-of-palestinian-mosaics): The Role of Jerusalem Limestone in the Ever-Evolving Craft of Palestinian Mosaics
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: ancient mosaics, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, history of mosaics, jerusalem limestone, mosaic, palestine, palestinian art, palestinian mosaic shop, stone recycle for mosaic, traditional mosaic techniques
-  - [From Stone to Stunning Art: Key Techniques in Palestinian Handcraft Mosaics](https://palmosaic.com/blogs/our-blog/from-stone-to-stunning-art-key-techniques-in-palestinian-handcraft-mosaics): From Stone to Stunning Art: Key Techniques in Palestinian Handcraft Mosaics
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: ancient techniques, art in hebron, arts in palestine, artwork, ceramic, creating mosaics in palestine, embroidery, handcraft mosaic, handcraft mosaics, handmade, history of palestinian mosaics, jerusalem limestone, mosaic, palestine, palestinian art, palestinian mosaic shop, stone recycle for mosaic
-  - [Exploring the Diverse World of Art and Handcraft Mosaics in Palestine](https://palmosaic.com/blogs/our-blog/exploring-the-diverse-world-of-art-and-handcraft-mosaics-in-palestine): Exploring the Diverse World of Art and Handcraft Mosaics in Palestine
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, cultural mosaics, embroidery, handcraft mosaic, handcraft mosaics, handmade, history of mosaics in palestine, jerusalem limestone, mosaic, palestine, palestinian art, palestinian mosaic shop, stone recycle for mosaic, traditional palestinian art techniques
-  - [Creating Beauty with Tools: Insights into Palestinian Mosaic and Embroidery Arts](https://palmosaic.com/blogs/our-blog/creating-beauty-with-tools-insights-into-palestinian-mosaic-and-embroidery-arts): Creating Beauty with Tools: Insights into Palestinian Mosaic and Embroidery Arts
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, handmade palestinian textiles, history of mosaic art, jerusalem limestone, mosaic, palestine, palestinian art, palestinian mosaic shop, stone recycle for mosaic, traditional crafts
-  - [Embracing Tradition: A Journey into the Heart of Palestinian Mosaic and Stonework](https://palmosaic.com/blogs/our-blog/embracing-tradition-a-journey-into-the-heart-of-palestinian-mosaic-and-stonework): Embracing Tradition: A Journey into the Heart of Palestinian Mosaic and Stonework
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, art techniques, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem limestone, journey into palestinian craftsmanship, mosaic, palestine, palestinian mosaic art, palestinian mosaic shop, stone recycle for mosaic, stonework, traditional crafts
-  - [Recycling Stones for Mosaic Projects: A Practice Revitalizing Handmade Art in Palestine](https://palmosaic.com/blogs/our-blog/recycling-stones-for-mosaic-projects-a-practice-revitalizing-handmade-art-in-palestine): Recycling Stones for Mosaic Projects: A Practice Revitalizing Handmade Art in Palestine
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, embroidery, handcraft mosaic, handmade, handmade art, jerusalem limestone, mosaic, mosaic projects, palestine, palestinian mosaic shop, recycling stones, stone recycle for mosaic, stones, sustainable art practices in palestine, traditional palestinian mosaics
-  - [Navigating the Art Scene in Palestine: Where Mosaic Meets Embroidery](https://palmosaic.com/blogs/our-blog/navigating-the-art-scene-in-palestine-where-mosaic-meets-embroidery): Navigating the Art Scene in Palestine: Where Mosaic Meets Embroidery
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, art scene, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem limestone, mosaic, navigating palestine art, palestine, palestinian mosaic art, palestinian mosaic shop, stone recycle for mosaic, traditional crafts
-  - [Jerusalem Limestone and Beyond: The Essential Checklist for Creating Palestinian Mosaics](https://palmosaic.com/blogs/our-blog/jerusalem-limestone-and-beyond-the-essential-checklist-for-creating-palestinian-mosaics): Jerusalem Limestone and Beyond: The Essential Checklist for Creating Palestinian Mosaics
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, embroidery, handcraft mosaic, handmade, historical mosaics, how to create mosaics, jerusalem limestone, jerusalem mosaics, mosaic, mosaic techniques for beginners, palestine, palestinian culture, palestinian mosaic shop, stone recycle for mosaic
-  - [Why Handcraft Mosaics are the Heart of Palestinian Artistic Culture](https://palmosaic.com/blogs/our-blog/why-handcraft-mosaics-are-the-heart-of-palestinian-artistic-culture): Why Handcraft Mosaics are the Heart of Palestinian Artistic Culture
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, cultural heritage, culture, embroidery, handcraft mosaic, handcrafted mosaics, handmade, jerusalem limestone, mosaic, mosaic craftsmanship in palestine, palestine, palestinian mosaic shop, palestinian mosaics, stone recycle for mosaic, traditional palestinian art
-  - [Understanding the Craft: How Handmade Mosaics Incorporate ceramics in Palestine](https://palmosaic.com/blogs/our-blog/understanding-the-craft-how-handmade-mosaics-incorporate-ceramics-in-palestine): Understanding the Craft: How Handmade Mosaics Incorporate ceramics in Palestine
-    Updated: 2026-10-03T07:34:03Z
+  - [Hebron Ceramics & Stone Mosaic Art in Palestine | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/understanding-the-craft-how-handmade-mosaics-incorporate-ceramics-in-palestine): Hebron Ceramics & Stone Mosaic Art in Palestine | Pal-Mosaic
+    Updated: 2026-12-04T20:12:16Z
     Author: Pal-Mosaic
     Tags: art in hebron, arts in palestine, ceramic, ceramics, embroidery, handcraft mosaic, handmade, handmade mosaics, historical mosaics in palestine, jerusalem limestone, mosaic, mosaic art techniques, palestine, palestinian art, palestinian mosaic shop, stone recycle for mosaic, traditional crafts
-  - [Fine Art in Hebron: How Mosaic Masters Use Stone Recycle for Unique Creations](https://palmosaic.com/blogs/our-blog/fine-art-in-hebron-how-mosaic-masters-use-stone-recycle-for-unique-creations): Fine Art in Hebron: How Mosaic Masters Use Stone Recycle for Unique Creations
-    Updated: 2026-10-03T07:34:03Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, embroidery, handcraft mosaic, handmade, hebron, jerusalem limestone, mosaic, palestine, palestinian crafts, palestinian mosaic shop, stone recycle for mosaic, stone recycling, sustainable design techniques, traditional mosaic art, unique creations
-  - [Palestinian Mosaic Shop Treasures: Exploring Ceramic Craftmanship](https://palmosaic.com/blogs/our-blog/palestinian-mosaic-shop-treasures-exploring-ceramic-craftmanship): Palestinian Mosaic Shop Treasures: Exploring Ceramic Craftmanship
-    Updated: 2026-10-03T07:34:02Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, artistry, arts in palestine, ceramic, ceramic tiles, ceramics, embroidery, exploring ceramic craftsmanship, handcraft mosaic, handmade, jerusalem limestone, mosaic, palestine, palestinian crafts, palestinian heritage mosaics, palestinian mosaic shop, stone recycle for mosaic, traditional mosaic
-  - [Your Guide to Combining Art in Hebron: The Intersection of Embroidery and Mosaic](https://palmosaic.com/blogs/our-blog/your-guide-to-combining-art-in-hebron-the-intersection-of-embroidery-and-mosaic): Your Guide to Combining Art in Hebron: The Intersection of Embroidery and Mosaic
-    Updated: 2026-10-03T07:33:36Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, combining art and culture, cultural heritage, embroidery, handcraft mosaic, handmade, hebron, jerusalem limestone, mosaic, mosaic art in palestine, palestine, palestinian crafts, palestinian mosaic shop, stone recycle for mosaic, traditional embroidery
-  - [Palestinian Mosaic Art: A Journey from Recycled Stone to Masterpieces](https://palmosaic.com/blogs/our-blog/palestinian-mosaic-art-a-journey-from-recycled-stone-to-masterpieces): Palestinian Mosaic Art: A Journey from Recycled Stone to Masterpieces
-    Updated: 2026-10-03T07:33:00Z
+  - [Recycled Stone Mosaic Art in Palestine | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/palestinian-mosaic-art-a-journey-from-recycled-stone-to-masterpieces): Recycled Stone Mosaic Art in Palestine | Pal-Mosaic
+    Updated: 2026-12-04T20:04:59Z
     Author: Pal-Mosaic
     Tags: art, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem limestone, journey of craftsmanship, mosaic, palestine, palestinian mosaic art, palestinian mosaic shop, recycled mosaics, stone art, stone recycle for mosaic
-  - [Trends in Arts in Palestine: The Rise of Handmade Mosaic Using Jerusalem Limestone](https://palmosaic.com/blogs/our-blog/trends-in-arts-in-palestine-the-rise-of-handmade-mosaic-using-jerusalem-limestone): Trends in Arts in Palestine: The Rise of Handmade Mosaic Using Jerusalem Limestone
-    Updated: 2026-10-03T07:34:02Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, art trends, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem limestone, mosaic, palestine, palestinian mosaic art, palestinian mosaic shop, stone recycle for mosaic, traditional mosaic techniques
-  - [Handmade Marvels: The Rich Tradition of Palestinian Mosaic Art](https://palmosaic.com/blogs/our-blog/handmade-marvels-the-rich-tradition-of-palestinian-mosaic-art): Handmade Marvels: The Rich Tradition of Palestinian Mosaic Art
-    Updated: 2026-10-03T07:34:02Z
-    Author: Pal-Mosaic
-    Tags: art, art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, handmade crafts, history of mosaics in palestine, jerusalem limestone, mosaic, mosaic art, palestine, palestinian mosaic shop, palestinian mosaic techniques, stone recycle for mosaic
-  - [Exploring the Role of Jerusalem Limestone in Hebron's Mosaic Artistry](https://palmosaic.com/blogs/our-blog/exploring-the-role-of-jerusalem-limestone-in-hebrons-mosaic-artistry): Exploring the Role of Jerusalem Limestone in Hebron's Mosaic Artistry
-    Updated: 2026-10-03T07:34:02Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, hebron art, jerusalem, jerusalem limestone, jerusalem limestone in mosaics, limestone, mosaic, mosaic artistry in palestine, palestine, palestinian mosaic shop, palestinian mosaics, stone recycle for mosaic
-  - [How Palestinian Mosaic Shops Lead the Revolution in Stone Recycle Techniques](https://palmosaic.com/blogs/our-blog/how-palestinian-mosaic-shops-lead-the-revolution-in-stone-recycle-techniques): How Palestinian Mosaic Shops Lead the Revolution in Stone Recycle Techniques
-    Updated: 2026-10-03T07:34:02Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, arts in palestine, ceramic, cultural heritage, embroidery, handcraft mosaic, handmade, jerusalem limestone, mosaic, mosaic shops, palestine, palestinian craftsmanship, palestinian mosaic shop, recycling, stone recycle for mosaic, stone techniques, sustainable art
-  - [Artistic Journeys: The Intersection of Embroidery and Mosaic Craft in Palestine](https://palmosaic.com/blogs/our-blog/artistic-journeys-the-intersection-of-embroidery-and-mosaic-craft-in-palestine): Artistic Journeys: The Intersection of Embroidery and Mosaic Craft in Palestine
-    Updated: 2026-10-03T07:34:02Z
-    Author: Pal-Mosaic
-    Tags: art in hebron, artistic heritage, arts in palestine, ceramic, cultural expressions, embroidery, embroidery and mosaic techniques, handcraft mosaic, handmade, jerusalem limestone, mosaic, palestine, palestinian mosaic art, palestinian mosaic shop, stone recycle for mosaic, traditional crafts
+  - [What Is Palestinian Tatreez? Heritage & Craft | Pal-Mosaic](https://palmosaic.com/blogs/our-blog/what-is-palestinian-tatreez-traditional-embroidery-heritage)
+    Updated: 2026-12-04T20:05:51Z
+    Author: hatem sh
+  - [Meaningful Palestinian Housewarming & Wedding Gifts: Handmade Mosaic & Tatreez Guide](https://palmosaic.com/blogs/our-blog/meaningful-palestinian-housewarming-wedding-gifts-handmade-mosaic-tatreez-guide)
+    Updated: 2026-12-05T17:42:49Z
+    Author: hatem sh
 
 ## Store Pages
 
-- [Contact Pal-Mosaic Customer Service for Handmade Palestinian Mosaics | Pal-Mosaic](https://palmosaic.com/pages/contact-pal-mosaic-customer-service): 
-  Updated: 2025-06-17T08:15:44Z
-- [Fast Delivery Cultural Gifts & Shipping Info | Pal-Mosaic](https://palmosaic.com/pages/fast-delivery-cultural-gifts): Shipping & Delivery At Pal-Mosaic, every mosaic and Tatreez embroidery piece is handcrafted by Maher and suaad in Palestine with care and attention...
-  Updated: 2026-11-30T12:14:14Z
-- [Pal-Mosaic Returns Policy - Easy Refunds & Returns Guide | Pal-Mosaic](https://palmosaic.com/pages/pal-mosaic-returns-policy): Return and Refund Policy At PalMosaic, we take great pride in the quality of our handcrafted pieces. If you are not entirely satisfied with your pu...
-  Updated: 2026-07-09T14:08:37Z
+- [Contact Pal-Mosaic Customer Service for Handmade Palestinian Mosaics | Pal-Mosaic](https://palmosaic.com/pages/contact-pal-mosaic-customer-service): .pm-contact-wrap { max-width: 1080px; margin: 0 auto; padding: 20px 18px 50px; color: #2b2625; font-family: -apple-system, BlinkMacSystemFont, "Seg...
+  Updated: 2026-12-05T19:48:43Z
+- [Fast Delivery Cultural Gifts & Shipping Info | Pal-Mosaic](https://palmosaic.com/pages/fast-delivery-cultural-gifts): .pm-ship-wrap { max-width: 1080px; margin: 0 auto; padding: 20px 18px 60px; color: #2b2625; font-family: -apple-system, BlinkMacSystemFont, "Segoe ...
+  Updated: 2026-12-08T11:39:47Z
+- [Pal-Mosaic Returns Policy - Easy Refunds & Returns Guide | Pal-Mosaic](https://palmosaic.com/pages/pal-mosaic-returns-policy): .pm-policy-wrap { max-width: 1080px; margin: 0 auto; padding: 20px 18px 60px; color: #2b2625; font-family: -apple-system, BlinkMacSystemFont, "Sego...
+  Updated: 2026-12-07T17:23:19Z
 - [Palestinian Mosaic FAQ: Handmade Mosaic Questions Answered | Pal-Mosaic](https://palmosaic.com/pages/palestinian-mosaic-faqs): 
   Updated: 2025-06-17T11:05:19Z
-- [About Us | Handmade Palestinian Mosaics & Artistry | Pal-Mosaic](https://palmosaic.com/pages/handmade-palestinian-mosaics-about): 
-  Updated: 2025-06-17T11:07:06Z
+- [About Us | Handmade Palestinian Mosaics & Artistry | Pal-Mosaic](https://palmosaic.com/pages/handmade-palestinian-mosaics-about): .pm-about-wrap { max-width: 1120px; margin: 0 auto; padding: 20px 18px 60px; color: #2b2625; font-family: Georgia, "Times New Roman", serif; line-h...
+  Updated: 2026-12-05T19:26:01Z
 - [Pal-Mosaic Usage Terms & Conditions | Terms of Service | Pal-Mosaic](https://palmosaic.com/pages/pal-mosaic-usage-terms): 
   Updated: 2025-06-17T11:08:01Z
 - [Pal-Mosaic Privacy Policy: Your Data Protection Guarantee | Pal-Mosaic](https://palmosaic.com/pages/pal-mosaic-privacy-policy-info): 
@@ -483,13 +366,17 @@
   Updated: 2025-06-17T11:12:37Z
 - [CCPA Compliance for Online Stores - Privacy Policy | Pal-Mosaic](https://palmosaic.com/pages/ccpa-compliance-for-online-store): 
   Updated: 2025-06-17T11:13:02Z
+- [Custom Artwork & Corporate Gifts | Pal-Mosaic](https://palmosaic.com/pages/custom-corporate-gifts): Your idea, shaped by hand.  bespoke Palestinian art from our family workshop in Hebron, from family names and embroidered phrases to natu...
+  Updated: 2026-12-08T18:56:58Z
 
 ## Policies
 
 - [Privacy Policy](https://palmosaic.com/policies/privacy-policy)
-  Updated: 2026-10-30T08:00:03Z
+  Updated: 2026-12-07T13:10:13Z
+- [Shipping Policy](https://palmosaic.com/policies/shipping-policy)
+  Updated: 2026-12-07T17:42:54Z
 - [Refund Policy](https://palmosaic.com/policies/refund-policy)
-  Updated: 2026-07-09T14:03:34Z
+  Updated: 2026-12-07T17:22:48Z
 - [Terms of Service](https://palmosaic.com/policies/terms-of-service)
   Updated: 2025-06-10T18:39:08Z
 - [Contact Information](https://palmosaic.com/policies/contact-information)
