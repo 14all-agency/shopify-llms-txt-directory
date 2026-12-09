@@ -6,7 +6,7 @@
 - Timezone: America/Toronto
 - Created At: 2025-04-09T17:48:31Z
 - Contact Email: info@klydescreatives.com
-- Updated At: 2026-12-01T00:25:43.073Z
+- Updated At: 2026-12-09T00:24:09.589Z
 
 ## Products
 
@@ -37,7 +37,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/981de1eca77e436abbc2966ee134b4bc_017949cf-5f31-4d1c-9f95-41cc8d2ff280.png?v=1746546340
     Price: $60.00 CAD
 - [Reclaim Your Mind Tote Bag](https://www.klydescreatives.com/products/reclaim-your-mind-tote): Bold. Conscious. Every day power. The Reclaim Your Mind Tote carries your essentials, and your message. For thinkers, dreamers, and doers.
-  Updated: 2026-08-29T04:32:12Z
+  Updated: 2026-12-01T21:42:47Z
   Vendor: Klyde's Creatives
   Product Type: Print Material
   Availability: Available
