@@ -5,7 +5,7 @@
 - Currency: USD
 - Timezone: America/New_York
 - Created At: 2023-01-10T17:18:42Z
-- Updated At: 2026-12-01T00:29:34.202Z
+- Updated At: 2026-12-09T00:22:54.653Z
 
 ## Products
 
@@ -2722,33 +2722,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/208e5be5232149959fd08acad553560f.png?v=1785609123
     Price: $40.00 USD
-- [Unisex Vintage Washed Barrel Leg Sweatpants](https://dumbhealthy.com/products/unisex-vintage-washed-barrel-leg-sweatpants): 100% Cotton. Barrel fit. Built for the long haul.The Unisex Vintage Washed Barrel Leg Sweatpants are made from thick, pure 100% cotton (10.6 oz/yd²) with a vintage wash finish that gives them serious character right out of the bag. Wide through the leg, relaxed through the seat — this is the sweatpant that actually fits the way you want it to. 100% cotton, 10.6 oz/yd² — heavyweight, warm, and durable Vintage wash finish for a lived-in, one-of-a-kind look Barrel leg silhouette — wide and relaxed from hip to hem Elastic waistband with drawstring for a dialed-in fit Pleated front with side pockets Unisex sizing S–2XL Machine wash cold (gentle cycle); tumble dry low Pure cotton. Real comfort. Wear it like you mean it.
-  Updated: 2026-08-24T13:30:11Z
-  Vendor: ODMPOD
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/8bd9cd7237334774b7da244ad621ce26.png?v=1785609768
-  - [Black / S](https://dumbhealthy.com/products/unisex-vintage-washed-barrel-leg-sweatpants?variant=55404874334499)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/8bd9cd7237334774b7da244ad621ce26.png?v=1785609768
-    Price: $30.00 USD
-  - [Black / M](https://dumbhealthy.com/products/unisex-vintage-washed-barrel-leg-sweatpants?variant=55404874367267)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/8bd9cd7237334774b7da244ad621ce26.png?v=1785609768
-    Price: $30.00 USD
-  - [Black / L](https://dumbhealthy.com/products/unisex-vintage-washed-barrel-leg-sweatpants?variant=55404874400035)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/8bd9cd7237334774b7da244ad621ce26.png?v=1785609768
-    Price: $30.00 USD
-  - [Black / XL](https://dumbhealthy.com/products/unisex-vintage-washed-barrel-leg-sweatpants?variant=55404874432803)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/8bd9cd7237334774b7da244ad621ce26.png?v=1785609768
-    Price: $30.00 USD
-  - [Black / 2XL](https://dumbhealthy.com/products/unisex-vintage-washed-barrel-leg-sweatpants?variant=55404874465571)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/8bd9cd7237334774b7da244ad621ce26.png?v=1785609768
-    Price: $30.00 USD
-[List Continued](https://dumbhealthy.com/a/llms-agent/llms.txt?shop=dumb-healthy.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDMxMjYxMzQ5NTA3NSwibGFzdF92YWx1ZSI6IjEwMzEyNjEzNDk1MDc1In0%3D)
+[List Continued](https://dumbhealthy.com/a/llms-agent/llms.txt?shop=dumb-healthy.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDMxMjYxMjExODgxOSwibGFzdF92YWx1ZSI6IjEwMzEyNjEyMTE4ODE5In0%3D)
 
 ## Collections
 
@@ -3128,6 +3102,15 @@
     Author: A.
   - [Elderberry Wonders: Aiding Gut Health and Non-Toxic Home Living](https://dumbhealthy.com/blogs/news/elderberry-wonders-aiding-gut-health-and-non-toxic-home-living): Elderberry Wonders: Aiding Gut Health and Non-Toxic Home Living
     Updated: 2026-11-28T07:01:14Z
+    Author: A.
+  - [Mushroom Supplements: Natural Paths to Sleep and Inflammation Support](https://dumbhealthy.com/blogs/news/mushroom-supplements-natural-paths-to-sleep-and-inflammation-support): Mushroom Supplements: Natural Paths to Sleep and Inflammation Support
+    Updated: 2026-12-03T07:00:23Z
+    Author: A.
+  - [Develop Healthy Habits with Beetroot and Magnesium for Optimal Liver Support](https://dumbhealthy.com/blogs/news/develop-healthy-habits-with-beetroot-and-magnesium-for-optimal-liver-support): Develop Healthy Habits with Beetroot and Magnesium for Optimal Liver Support
+    Updated: 2026-12-04T07:02:39Z
+    Author: A.
+  - [Master Non-Toxic Living with Detoxifying Superfoods for Gut and Sleep Health](https://dumbhealthy.com/blogs/news/master-non-toxic-living-with-detoxifying-superfoods-for-gut-and-sleep-health): Master Non-Toxic Living with Detoxifying Superfoods for Gut and Sleep Health
+    Updated: 2026-12-05T07:01:16Z
     Author: A.
 
 ## Store Pages
