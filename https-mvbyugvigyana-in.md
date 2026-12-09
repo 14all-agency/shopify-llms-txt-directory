@@ -6,47 +6,47 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-01-20T18:12:09Z
 - Contact Email: yugvigyana@gmail.com
-- Updated At: 2026-12-01T00:40:01.491Z
+- Updated At: 2026-12-09T00:38:02.612Z
 
 ## Products
 
-- [Comforter 300 GSM Microfiber, Dark Brown & Off-White](https://mvbyugvigyana.in/products/microfiber-300-gsm-solid-double-bed-reversible-ac-comforter-blanket-for-winter-quilt-duvets-84-x-93): Buy MVB Microfiber 300 GSM Reversible Comforter – Dark Brown & Off-White, 84x93 inch double bed. Hypoallergenic, box-quilted, machine washable. Made in India.
-  Updated: 2026-11-19T15:19:45Z
+- [Comforter 300 GSM Reversible, Dark Brown & Off-White](https://mvbyugvigyana.in/products/microfiber-300-gsm-solid-double-bed-reversible-ac-comforter-blanket-for-winter-quilt-duvets-84-x-93): Buy MVB Microfiber 300 GSM Reversible Comforter – Dark Brown & Off-White, 84x93 inch double bed. Hypoallergenic, box-quilted, machine washable. Made in India.
+  Updated: 2026-12-02T14:42:47Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF021-01_8a30c3ae-9d42-4061-9e0a-b1e7c433a9bc.jpg?v=1770975702
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Microfiber, Navy Blue & Lemon Green](https://mvbyugvigyana.in/products/reversible-microfiber-ac-blanket-for-double-bed-300-gsm-warm-quilt-navy-blue-lemon-green): Buy MVB Reversible Microfiber Comforter 300 GSM – Navy Blue & Lemon Green, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
-  Updated: 2026-11-19T15:19:46Z
+- [Comforter 300 GSM Reversible, Navy Blue & Lemon Green](https://mvbyugvigyana.in/products/reversible-microfiber-ac-blanket-for-double-bed-300-gsm-warm-quilt-navy-blue-lemon-green): Buy MVB Reversible Microfiber Comforter 300 GSM – Navy Blue & Lemon Green, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
+  Updated: 2026-12-02T14:42:48Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/01.png?v=1770822118
   Price: ₹2,999.00 INR
-- [AC Comforter 300 GSM Microfiber, Maroon & Grey](https://mvbyugvigyana.in/products/microfiber-300-gsm-solid-double-bed-reversible-ac-comforter): Buy MVB Microfiber 300 GSM Reversible AC Comforter – Maroon & Grey, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
-  Updated: 2026-11-19T15:19:46Z
+- [AC Comforter 300 GSM Reversible, Maroon & Grey](https://mvbyugvigyana.in/products/microfiber-300-gsm-solid-double-bed-reversible-ac-comforter): Buy MVB Microfiber 300 GSM Reversible AC Comforter – Maroon & Grey, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
+  Updated: 2026-12-02T14:42:49Z
   Vendor: MVB YUGVIGYANA
   Product Type: Febric
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF025-01.jpg?v=1770818868
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Microfiber, Sky Blue & Lemon Green](https://mvbyugvigyana.in/products/soft-microfiber-reversible-blanket-cozy-ac-comforter-for-double-beds): Buy MVB Soft Microfiber Reversible Comforter 300 GSM – Sky Blue & Lemon Green, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
-  Updated: 2026-11-19T15:19:50Z
+- [Comforter 300 GSM Reversible, Sky Blue & Lemon Green](https://mvbyugvigyana.in/products/soft-microfiber-reversible-blanket-cozy-ac-comforter-for-double-beds): Buy MVB Soft Microfiber Reversible Comforter 300 GSM – Sky Blue & Lemon Green, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
+  Updated: 2026-12-02T14:42:48Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/01.jpg?v=1770821348
   Price: ₹2,999.00 INR
-- [AC Comforter 300 GSM Microfiber, Black & Grey](https://mvbyugvigyana.in/products/microfiber-300-gsm-solid-double-bed-reversible-ac-comforter-1): Buy MVB Microfiber 300 GSM Reversible AC Comforter – Black & Grey, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
-  Updated: 2026-11-19T15:19:47Z
+- [AC Comforter 300 GSM Reversible, Black & Grey](https://mvbyugvigyana.in/products/microfiber-300-gsm-solid-double-bed-reversible-ac-comforter-1): Buy MVB Microfiber 300 GSM Reversible AC Comforter – Black & Grey, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
+  Updated: 2026-12-02T14:42:52Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF024-01.jpg?v=1770820821
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Microfiber, Navy Blue & Red](https://mvbyugvigyana.in/products/reversible-microfiber-winter-quilt-ac-comforter-for-double-beds): Buy MVB Reversible Microfiber Winter Quilt 300 GSM – Navy Blue & Red, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
-  Updated: 2026-11-19T15:19:47Z
+- [Comforter 300 GSM Reversible, Navy Blue & Red](https://mvbyugvigyana.in/products/reversible-microfiber-winter-quilt-ac-comforter-for-double-beds): Buy MVB Reversible Microfiber Winter Quilt 300 GSM – Navy Blue & Red, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
+  Updated: 2026-12-02T14:42:58Z
   Vendor: MVB YUGVIGYANA
   Product Type: Febric
   Availability: Available
@@ -59,57 +59,57 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF027-01.jpg?v=1770817474
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Reversible Microfiber, Double Bed](https://mvbyugvigyana.in/products/warm-and-soft-microfiber-comforter-300-gsm-reversible-ac-blanket-for-double-beds): Buy MVB Reversible Microfiber Comforter 300 GSM – dual-color, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
-  Updated: 2026-11-19T15:19:51Z
+- [Comforter 300 GSM Reversible Microfiber, Double Bed 84x93](https://mvbyugvigyana.in/products/warm-and-soft-microfiber-comforter-300-gsm-reversible-ac-blanket-for-double-beds): Buy MVB Reversible Microfiber Comforter 300 GSM – dual-color, 84x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
+  Updated: 2026-12-02T14:42:56Z
   Vendor: MVB YUGVIGYANA
   Product Type: Febric
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF028-01.jpg?v=1770824591
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Reversible Microfiber, Lemon Green](https://mvbyugvigyana.in/products/lightweight-microfiber-300-gsm-reversible-comforter): Buy MVB Lightweight Microfiber 300 GSM Reversible Comforter – Lemon Green, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
-  Updated: 2026-11-19T15:19:51Z
+- [Comforter 300 GSM Reversible, Lemon Green, 89x93 Inch](https://mvbyugvigyana.in/products/lightweight-microfiber-300-gsm-reversible-comforter): Buy MVB Lightweight Microfiber 300 GSM Reversible Comforter – Lemon Green, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
+  Updated: 2026-12-02T14:42:55Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF030-01.jpg?v=1770818441
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Reversible Microfiber, Aqua Green](https://mvbyugvigyana.in/products/double-bed-microfiber-comforter-300-gsm-reversible-duvet-for-winter-ac-rooms): Buy MVB Double Bed Microfiber Comforter 300 GSM – Aqua Green reversible duvet. Hypoallergenic, machine washable. Perfect for winter & AC rooms. Made in India.
-  Updated: 2026-11-19T15:19:48Z
+- [Comforter 300 GSM Reversible, Aqua Green, Double Bed](https://mvbyugvigyana.in/products/double-bed-microfiber-comforter-300-gsm-reversible-duvet-for-winter-ac-rooms): Buy MVB Double Bed Microfiber Comforter 300 GSM – Aqua Green reversible duvet. Hypoallergenic, machine washable. Perfect for winter & AC rooms. Made in India.
+  Updated: 2026-12-02T14:42:59Z
   Vendor: MVB YUGVIGYANA
   Product Type: Febric
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF031-01.jpg?v=1770815806
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Reversible Microfiber, Light Grey](https://mvbyugvigyana.in/products/soft-microfiber-300-gsm-reversible-comforter-double-bed-quilt-with-dual-colors): Buy MVB Soft Microfiber 300 GSM Reversible Comforter – Light Grey dual color, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
-  Updated: 2026-11-19T15:19:57Z
+- [Comforter 300 GSM Reversible, Light Grey, 89x93 Inch](https://mvbyugvigyana.in/products/soft-microfiber-300-gsm-reversible-comforter-double-bed-quilt-with-dual-colors): Buy MVB Soft Microfiber 300 GSM Reversible Comforter – Light Grey dual color, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
+  Updated: 2026-12-02T14:42:54Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabric
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF032-01.jpg?v=1770823930
   Price: ₹2,999.00 INR
-- [All-Season Comforter 300 GSM Microfiber, Aqua Green](https://mvbyugvigyana.in/products/all-season-microfiber-comforter-300-gsm-double-bed-reversible-ac-quilt): Buy MVB All-Season Microfiber Comforter 300 GSM – Aqua Green reversible, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
-  Updated: 2026-11-19T15:19:48Z
+- [Comforter 300 GSM Reversible, Aqua Green, 89x93 Inch](https://mvbyugvigyana.in/products/all-season-microfiber-comforter-300-gsm-double-bed-reversible-ac-quilt): Buy MVB All-Season Microfiber Comforter 300 GSM – Aqua Green reversible, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC & winters.
+  Updated: 2026-12-02T14:42:50Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabric
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF033-01.jpg?v=1770578305
   Price: ₹2,999.00 INR
-- [Comforter 300 GSM Reversible Microfiber, Teal Blue](https://mvbyugvigyana.in/products/double-bed-microfiber-comforter-300-gsm): Buy MVB Double Bed Microfiber Comforter 300 GSM – Teal Blue reversible, 89x93 inch. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
-  Updated: 2026-11-19T15:19:54Z
+- [Comforter 300 GSM Reversible, Teal Blue, 89x93 Inch](https://mvbyugvigyana.in/products/double-bed-microfiber-comforter-300-gsm): Buy MVB Double Bed Microfiber Comforter 300 GSM – Teal Blue reversible, 89x93 inch. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
+  Updated: 2026-12-02T14:42:53Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabric
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF034-01.jpg?v=1770823017
   Price: ₹2,999.00 INR
-- [Soft Microfiber Comforter 300 GSM Reversible | Double Bed | MVB](https://mvbyugvigyana.in/products/warm-and-soft-microfiber-comforter-300-gsm-reversible-ac-blanket): Buy MVB Soft Microfiber 300 GSM Reversible Comforter – Purple, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
-  Updated: 2026-08-29T00:50:48Z
+- [Comforter 300 GSM Reversible Microfiber, Double Bed 89x93](https://mvbyugvigyana.in/products/warm-and-soft-microfiber-comforter-300-gsm-reversible-ac-blanket): Buy MVB Soft Microfiber 300 GSM Reversible Comforter – Purple, 89x93 inch double bed. Hypoallergenic, machine washable. Perfect for AC rooms & winters.
+  Updated: 2026-12-02T14:42:57Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabric
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CF035-01.jpg?v=1770577109
   Price: ₹2,999.00 INR
-- [Eco Friendly Pure Cotton Single Bedsheet 240 TC | 4 Colors | MVB](https://mvbyugvigyana.in/products/eco-friendly-pure-cotton-single-bedsheet): Buy MVB Eco Friendly Pure Cotton Single Bedsheet - 240 TC, Blue, Sea Green, Peach, Green. 1 bedsheet + 1 pillow cover. Natural, breathable & machine washable.
-  Updated: 2026-08-29T00:50:49Z
+- [Single Bedsheet 240 TC Cotton, Eco Friendly, 2 Piece](https://mvbyugvigyana.in/products/eco-friendly-pure-cotton-single-bedsheet): Buy MVB Eco Friendly Pure Cotton Single Bedsheet - 240 TC, Blue, Sea Green, Peach, Green. 1 bedsheet + 1 pillow cover. Natural, breathable & machine washable.
+  Updated: 2026-12-02T14:43:00Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -130,8 +130,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB674_1.jpg?v=1770828875
     Price: ₹799.00 INR
-- [Ethnic Pure Cotton Single Bedsheet 240 TC | 4 Colors | MVB](https://mvbyugvigyana.in/products/ethnic-pure-cotton-single-bedsheet): Buy MVB Ethnic Pure Cotton Single Bedsheet – 240 TC, Yellow, Green, Pink, Blue. Traditional ethnic design. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
-  Updated: 2026-08-29T00:50:49Z
+- [Single Bedsheet 240 TC Cotton with Pillow Cover, Ethnic](https://mvbyugvigyana.in/products/ethnic-pure-cotton-single-bedsheet): Buy MVB Ethnic Pure Cotton Single Bedsheet – 240 TC, Yellow, Green, Pink, Blue. Traditional ethnic design. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
+  Updated: 2026-12-02T14:42:50Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -152,8 +152,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB678_1.jpg?v=1771500793
     Price: ₹959.00 INR
-- [Pure Cotton Single Bedsheet 240 TC | 4 Colors | MVB Fabrics](https://mvbyugvigyana.in/products/pure-cotton-single-bedsheet): Buy MVB Pure Cotton Single Bedsheet – 240 TC, Green, Sea Green, Blue, Peach. 1 bedsheet + 1 pillow cover. Breathable, soft & machine washable. Made in India.
-  Updated: 2026-08-29T00:50:49Z
+- [Single Bedsheet 240 TC Pure Cotton with Pillow Cover](https://mvbyugvigyana.in/products/pure-cotton-single-bedsheet): Buy MVB Pure Cotton Single Bedsheet – 240 TC, Green, Sea Green, Blue, Peach. 1 bedsheet + 1 pillow cover. Breathable, soft & machine washable. Made in India.
+  Updated: 2026-12-02T14:42:58Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -174,8 +174,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB682_1.jpg?v=1770825837
     Price: ₹799.00 INR
-- [Cotton Single Bedsheet 240 TC, Traditional Floral](https://mvbyugvigyana.in/products/traditional-floral-pure-cotton-single-bedsheet): Buy MVB Traditional Floral Pure Cotton Single Bedsheet – 240 TC, Pink, Grey, Green, Blue. 1 bedsheet + 1 pillow cover. Soft, breathable & machine washable.
-  Updated: 2026-11-19T15:19:53Z
+- [Single Bedsheet 240 TC Cotton, Traditional Floral, 2 Piece](https://mvbyugvigyana.in/products/traditional-floral-pure-cotton-single-bedsheet): Buy MVB Traditional Floral Pure Cotton Single Bedsheet – 240 TC, Pink, Grey, Green, Blue. 1 bedsheet + 1 pillow cover. Soft, breathable & machine washable.
+  Updated: 2026-12-02T14:43:04Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -196,8 +196,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB686_1.jpg?v=1771347457
     Price: ₹799.00 INR
-- [Pure Comfort Cotton Single Bedsheet 240 TC | 3 Colors | MVB](https://mvbyugvigyana.in/products/pure-comfort-cotton-single-bedsheet): Buy MVB Pure Comfort Cotton Single Bedsheet – 240 TC, White-Pink, White-Blue, White-Red. 1 bedsheet + 1 pillow cover. Soft, breathable & machine washable.
-  Updated: 2026-08-29T00:50:50Z
+- [Single Bedsheet 240 TC Cotton, Pure Comfort, 2 Piece](https://mvbyugvigyana.in/products/pure-comfort-cotton-single-bedsheet): Buy MVB Pure Comfort Cotton Single Bedsheet – 240 TC, White-Pink, White-Blue, White-Red. 1 bedsheet + 1 pillow cover. Soft, breathable & machine washable.
+  Updated: 2026-12-02T14:43:00Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -214,8 +214,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB703.jpg?v=1770623983
     Price: ₹799.00 INR
-- [Premium Cotton Single Bedsheet 240 TC | 3 Colors | MVB](https://mvbyugvigyana.in/products/premium-cotton-bedsheet): Buy MVB Premium Cotton Single Bedsheet – 240 TC, White-Grey, White-Green, White-Brown. 1 bedsheet + 1 pillow cover. Soft, breathable & machine washable.
-  Updated: 2026-08-29T00:50:50Z
+- [Single Bedsheet 240 TC Cotton with Pillow Cover, 3 Colors](https://mvbyugvigyana.in/products/premium-cotton-bedsheet): Buy MVB Premium Cotton Single Bedsheet – 240 TC, White-Grey, White-Green, White-Brown. 1 bedsheet + 1 pillow cover. Soft, breathable & machine washable.
+  Updated: 2026-12-02T14:42:51Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -232,8 +232,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB706.jpg?v=1771346709
     Price: ₹799.00 INR
-- [Elegance Touch Cotton Single Bedsheet 240 TC | 3 Colors | MVB](https://mvbyugvigyana.in/products/elegance-touch-cotton-bedsheet): Buy MVB Elegance Touch Cotton Single Bedsheet – 240 TC, White-Green, White-Blue, White-Red. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
-  Updated: 2026-08-29T00:50:50Z
+- [Single Bedsheet 240 TC Cotton, Elegance Touch, 2 Piece](https://mvbyugvigyana.in/products/elegance-touch-cotton-bedsheet): Buy MVB Elegance Touch Cotton Single Bedsheet – 240 TC, White-Green, White-Blue, White-Red. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
+  Updated: 2026-12-02T14:42:56Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -250,8 +250,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB709.jpg?v=1771499588
     Price: ₹799.00 INR
-- [Cotton Single Bedsheet 240 TC, Royal Soft](https://mvbyugvigyana.in/products/royal-soft-premium-cotton-bedsheet): Buy MVB Royal Soft Premium Cotton Single Bedsheet – 240 TC, White-Orange, White-Red, White-Green. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
-  Updated: 2026-11-19T15:19:52Z
+- [Single Bedsheet 240 TC Cotton, Royal Soft, 2 Piece](https://mvbyugvigyana.in/products/royal-soft-premium-cotton-bedsheet): Buy MVB Royal Soft Premium Cotton Single Bedsheet – 240 TC, White-Orange, White-Red, White-Green. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
+  Updated: 2026-12-02T14:43:01Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -268,8 +268,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB712.jpg?v=1771344568
     Price: ₹799.00 INR
-- [Hand Block Cotton Single Bedsheet 240 TC | 3 Colors | MVB](https://mvbyugvigyana.in/products/hand-block-premium-cotton-single-bedsheet): Buy MVB Hand Block Premium Cotton Single Bedsheet – 240 TC, White-Yellow, White-Orange, White-Pink. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
-  Updated: 2026-08-29T00:50:51Z
+- [Single Bedsheet 240 TC Cotton, Hand Block, 2 Piece](https://mvbyugvigyana.in/products/hand-block-premium-cotton-single-bedsheet): Buy MVB Hand Block Premium Cotton Single Bedsheet – 240 TC, White-Yellow, White-Orange, White-Pink. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
+  Updated: 2026-12-02T14:43:02Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -286,8 +286,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB715.jpg?v=1771343545
     Price: ₹799.00 INR
-- [Soft Premium Cotton Single Bedsheet 240 TC | 2 Colors | MVB](https://mvbyugvigyana.in/products/soft-premium-cotton-single-bedsheet): Buy MVB Soft Premium Cotton Single Bedsheet – 240 TC, White-Red & White-Brown, 152x228 cm. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
-  Updated: 2026-08-29T00:50:51Z
+- [Single Bedsheet 240 TC Cotton with Pillow Cover, 2 Colors](https://mvbyugvigyana.in/products/soft-premium-cotton-single-bedsheet): Buy MVB Soft Premium Cotton Single Bedsheet – 240 TC, White-Red & White-Brown, 152x228 cm. 1 bedsheet + 1 pillow cover. Breathable & machine washable.
+  Updated: 2026-12-02T14:43:05Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -300,8 +300,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB717.jpg?v=1771339461
     Price: ₹799.00 INR
-- [Classic White Cotton Single Bedsheet 240 TC | 3 Colors | MVB](https://mvbyugvigyana.in/products/classic-white-cotton-bedsheet): Buy MVB Classic White Cotton Single Bedsheet – 240 TC, 3 color options, 152x228 cm. Set of 1 bedsheet + 1 pillow cover. Breathable & machine washable.
-  Updated: 2026-10-19T09:23:14Z
+- [Single Bedsheet 240 TC Cotton, Classic White, 2 Piece](https://mvbyugvigyana.in/products/classic-white-cotton-bedsheet): Buy MVB Classic White Cotton Single Bedsheet – 240 TC, 3 color options, 152x228 cm. Set of 1 bedsheet + 1 pillow cover. Breathable & machine washable.
+  Updated: 2026-12-02T14:43:03Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -318,8 +318,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB720.jpg?v=1770577988
     Price: ₹799.00 INR
-- [Soft White Luxe Cotton Single Bedsheet 240 TC | 1+1 Set | MVB](https://mvbyugvigyana.in/products/soft-white-luxe-cotton-bedsheet): Buy MVB Soft White Luxe Cotton Single Bedsheet – 240 TC, colorfast, 152x228 cm. Set of 1 bedsheet + 1 pillow cover. Breathable & machine washable. Made in India.
-  Updated: 2026-08-29T00:50:51Z
+- [Single Bedsheet 240 TC Cotton, Soft White Luxe, 2 Piece](https://mvbyugvigyana.in/products/soft-white-luxe-cotton-bedsheet): Buy MVB Soft White Luxe Cotton Single Bedsheet – 240 TC, colorfast, 152x228 cm. Set of 1 bedsheet + 1 pillow cover. Breathable & machine washable. Made in India.
+  Updated: 2026-12-02T14:43:03Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -3025,20 +3025,20 @@
 - [Home page](https://mvbyugvigyana.in/collections/frontpage)
   Updated: 2026-05-26T19:35:54Z
   Total Products: 0
-- [MVB Fabrics](https://mvbyugvigyana.in/collections/mvb-febrics): Discover authentic hand block printed curtains and premium Indian fabrics. 100% cotton, traditional Jaipuri designs, handcrafted by master artisans. Shop luxury home textiles.
-  Updated: 2026-09-02T16:06:03Z
+- [MVB Fabrics](https://mvbyugvigyana.in/collections/mvb-febrics): Explore MVB YUGVIGYANA cotton fabrics, hand block prints, curtains and home textiles online. For shoppers in Delhi NCR and across India.
+  Updated: 2026-12-02T14:43:08Z
   Total Products: 247
-- [MVB Handicrafts](https://mvbyugvigyana.in/collections/mvb-handicrafts): Shop handmade handicrafts & home decor items online. Unique Indian craftsmanship for your home. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:06:21Z
+- [MVB Handicrafts](https://mvbyugvigyana.in/collections/mvb-handicrafts): Explore handmade Indian home decor and handicrafts at MVB YUGVIGYANA. Browse pieces for your home and gifting in Delhi NCR and across India.
+  Updated: 2026-12-02T14:43:08Z
   Total Products: 17
-- [MVB Aroma Bliss](https://mvbyugvigyana.in/collections/aroma-bliss): Shop premium attars, essential oils, scented candles & incense online. Natural aromas for your home. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:03:18Z
+- [MVB Aroma Bliss](https://mvbyugvigyana.in/collections/aroma-bliss): Discover MVB YUGVIGYANA attars, essential oils, scented candles and incense. Explore fragrances online from Delhi NCR and across India.
+  Updated: 2026-12-02T14:43:08Z
   Total Products: 14
 - [Digital Goods VAT Tax](https://mvbyugvigyana.in/collections/digital-goods-vat-tax)
   Updated: 2026-01-28T15:54:30Z
   Total Products: 0
-- [Pure Cotton Dream Bedsheets](https://mvbyugvigyana.in/collections/pure-cotton-dream-bedsheets): Shop 100% pure cotton dream bedsheets online. Soft, breathable & machine washable. GST invoice included, easy 7-day returns.
-  Updated: 2026-10-24T13:51:23Z
+- [Pure Cotton Dream Bedsheets](https://mvbyugvigyana.in/collections/pure-cotton-dream-bedsheets): Explore MVB YUGVIGYANA pure cotton bedsheets in multiple sizes. Browse bedding online from Delhi NCR and across India.
+  Updated: 2026-12-02T14:43:08Z
   Total Products: 0
 - [Ethnic Curtains](https://mvbyugvigyana.in/collections/ethnic-curtains): Shop beautiful ethnic curtains online for your living room & bedroom. Traditional Indian prints in quality fabrics. GST invoice included, pan-India delivery.
   Updated: 2026-10-24T14:06:52Z
@@ -3082,8 +3082,8 @@
 - [Incense & Holders](https://mvbyugvigyana.in/collections/incense-holders): Shop premium incense sticks, dhoop & incense holders online for pooja, meditation & home fragrance. GST invoice included, pan-India delivery.
   Updated: 2026-10-24T14:04:07Z
   Total Products: 14
-- [Attar Chemical-Free Fragrances](https://mvbyugvigyana.in/collections/attar-chemical-free-fragrances): Shop pure chemical-free attars online. Long-lasting, alcohol-free roll-on Natural fragrances. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:03:52Z
+- [Attar Chemical-Free Fragrances](https://mvbyugvigyana.in/collections/attar-chemical-free-fragrances): Explore MVB YUGVIGYANA attars and roll-on perfumes online. Browse fragrances and enquire with your PIN code in Delhi NCR or elsewhere in India.
+  Updated: 2026-12-02T14:43:08Z
   Total Products: 10
 - [Premium Velvet Double Bed Blanket](https://mvbyugvigyana.in/collections/premium-velvet-double-bed-blanket): Shop premium velvet double bed blankets at MVB Yugvigyana. Ultra-soft, warm & luxurious. Perfect for winters & gifting. Pan India delivery!
   Updated: 2026-08-02T13:02:15Z
@@ -3118,11 +3118,11 @@
 - [Dried Fruits](https://mvbyugvigyana.in/collections/mvb-dried-fruits): Explore MVB YUGVIGYANA Dried Fruits for snacks, breakfast bowls, baking and desserts. Contact us for bulk pack sizes and pricing.
   Updated: 2026-10-26T14:55:32Z
   Total Products: 32
-- [Dry Fruits & Nuts](https://mvbyugvigyana.in/collections/mvb-dry-fruits-and-nuts): Shop premium dry fruits & nuts online at MVB YUGVIGYANA. Crunchy almonds, cashews, raisins, dates & seeds at best prices. GST invoice & easy 7-day returns.
-  Updated: 2026-10-26T14:55:32Z
+- [Dry Fruits & Nuts](https://mvbyugvigyana.in/collections/mvb-dry-fruits-and-nuts): Explore MVB YUGVIGYANA dry fruits, nuts and seeds. Shopping from Delhi NCR or elsewhere in India? Contact us for retail packs and bulk enquiries.
+  Updated: 2026-12-02T14:43:08Z
   Total Products: 51
-- [Premium Indian Whole Spices](https://mvbyugvigyana.in/collections/indian-whole-spices): Shop premium Indian whole spices & masalas online at MVB YUGVIGYANA. Rich aroma, authentic flavor, best prices. GST invoice included, easy 7-day returns.
-  Updated: 2026-10-24T13:46:43Z
+- [Premium Indian Whole Spices](https://mvbyugvigyana.in/collections/indian-whole-spices): Explore Indian whole spices for everyday cooking, biryanis and spice blends at MVB YUGVIGYANA. For shoppers in Delhi NCR and across India.
+  Updated: 2026-12-02T14:43:08Z
   Total Products: 21
 - [Agriculture Products](https://mvbyugvigyana.in/collections/agriculture-products): Explore agriculture products from MVB YUGVIGYANA. Browse product specifications and pack sizes for your farming needs. Contact us for bulk enquiries.
   Updated: 2026-10-09T15:34:22Z
