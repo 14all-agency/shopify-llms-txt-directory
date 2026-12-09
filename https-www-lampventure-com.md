@@ -10,7 +10,7 @@
 - Contact Email: support@lampventure.com
 - Contact Phone: +1 (628) 777-7471
 - Address: 1875 Mission St ste 103, San Francisco, California 94103, United States
-- Updated At: 2026-12-01T01:13:33.835Z
+- Updated At: 2026-12-09T00:51:54.493Z
 
 ## Products
 
@@ -55,7 +55,7 @@ Ideal for dining rooms, grand foyers, or luxurious living spaces, this chandelie
 - [Nordic Minimalist Pendant Light – Adjustable Aluminium Bedside Lamp](https://www.lampventure.com/products/wittenberg-nordic-bedside-pendant): Elevate your living space with the Wittenberg Nordic Bedside Chandelier, a masterpiece of minimalist design that infuses both sophistication and personality into any room. Perfect for urban professionals and trendsetters, this sleek, adjustable copper pendant light creates an effortlessly chic and modern atmosphere, making you feel confident and stylish in your home.
 
 Designed to be cozy and warm, this fixture is a perfect lighting solution for the winter season, bringing a soft glow that warms up your living space effortlessly. Its adjustable lines also make it versatile, complementing any design style from industrial to contemporary.
-  Updated: 2026-11-01T08:17:10Z
+  Updated: 2026-12-08T22:38:56Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Pendant Lights
   Availability: Available
@@ -143,7 +143,7 @@ Customizable for Your Space with adjustable height features, the Borgund lamp fi
 - [Hemp Rope Pendant Light – 1.6 to 19.6 ft Handmade Rustic Chandelier](https://www.lampventure.com/products/rostock-hemp-rope-chandelier): Add a rustic yet stylish flair to your space with this American country retro hemp rope chandelier. Designed for those who appreciate a blend of creativity and vintage charm, this unique piece makes a bold statement while providing warm, ambient lighting perfect for any modern home.
 
 This chandelier is the perfect piece to elevate your interior with a touch of rustic charm and a dash of creativity. Whether in a cozy corner or a lively gathering space, it sets the mood with a warm, inviting glow.
-  Updated: 2026-11-10T15:45:30Z
+  Updated: 2026-12-08T19:36:07Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Pendant Lights
   Availability: Available
@@ -371,7 +371,7 @@ Ideal for creating a chic, sophisticated atmosphere, this ceiling lamp offers li
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/3_0f5553c4-3eb5-47e5-87e8-ed31bbd2c651.png?v=1763500620
     Price: $279.00 USD
 - [Outdoor Linear LED Wall Light – IP65 Waterproof 11" to 94" Sizes](https://www.lampventure.com/products/led-outdoor-wall-light-modern-waterproof-ip65-villa-porch-garden-patio-exterio-wall-lamp-rainproof-in-front-of-garage-door-lamp): IP65 waterproof outdoor linear LED wall light in 11"–94" sizes. Sleek modern design for porches, gardens, patios & building facades. Durable all-weather performance.
-  Updated: 2026-11-03T14:22:04Z
+  Updated: 2026-12-08T14:14:57Z
   Vendor: LampVenture
   Product Type: Lighting > Wall Lights
   Availability: Available
@@ -551,7 +551,7 @@ Ideal for creating a chic, sophisticated atmosphere, this ceiling lamp offers li
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/11_d5fc5657-c781-4189-a0b7-a6320cf525f0.png?v=1763214914
     Price: $119.00 USD
 - [Round LED Flush Mount Ceiling Light with Remote – Dimmable Modern](https://www.lampventure.com/products/macaron-round-luxe-ceiling-light): Elegant round LED flush mount ceiling light with remote control & adjustable brightness. Energy-efficient modern design for living rooms, bedrooms & dining areas.
-  Updated: 2026-11-25T06:34:46Z
+  Updated: 2026-12-05T07:03:16Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Flush Mount Ceiling Lights
   Availability: Available
@@ -890,7 +890,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/19_b3b03192-592d-4b44-a984-c5009cefebe1.png?v=1762732021
     Price: $89.00 USD
 - [Scandinavian Wooden Ceiling Lamp – 9-15" Nordic Round Flush Light](https://www.lampventure.com/products/hollenzollern-nordic-glow-round-scandinavian-wooden-ceiling-lamp): Premium solid wood Nordic round ceiling lamp in 9" or 15". Minimalist Scandinavian design for living rooms, dining areas & bedrooms. Cozy natural wood ambiance.
-  Updated: 2026-11-25T02:10:04Z
+  Updated: 2026-12-01T19:30:21Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Flush Mount Ceiling Lights
   Availability: Available
@@ -912,7 +912,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/7_c7c2f5d0-9a63-402e-bc7d-01cef293bb22.png?v=1762724625
     Price: $149.90 USD
 - [LED Bathroom Mirror Wall Lamp – 15" & 19" Waterproof IP44 Cabinet Light](https://www.lampventure.com/products/eisfeld-modern-led-waterproof-bathroom-cabinet-mirror-wall-lamp): IP44 waterproof LED bathroom mirror wall lamp in 15" or 19". Bright energy-efficient light for moisture-rich bathrooms, vanity areas & cabinet mirrors.
-  Updated: 2026-11-12T13:00:25Z
+  Updated: 2026-12-06T13:00:41Z
   Vendor: LampVenture
   Product Type: Lighting > Wall Lights
   Availability: Available
@@ -1014,7 +1014,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/101810.jpg?v=1730447356
     Price: $149.90 USD
 - [Minimalist Square Wall Lamp – Modern LED Indoor Wall Light 3 Colors](https://www.lampventure.com/products/hinterberg-modern-square-wall-lamp): Sleek 5" square minimalist wall lamp in black, white & green. Energy-efficient LED for bedrooms, living rooms & hallways. Contemporary style, easy wall mount.
-  Updated: 2026-11-01T08:16:58Z
+  Updated: 2026-12-08T22:39:06Z
   Vendor: LampVenture
   Product Type: Lighting > Wall Lights
   Availability: Available
@@ -1115,8 +1115,8 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/13_d5df78d3-72b9-4584-8eba-fd56eda4babf.png?v=1762617296
     Price: $46.00 USD
-- [Wireless Adhesive Wall Spotlight – 360° No-Drill USB Rechargeable Light](https://www.lampventure.com/products/alberheim-rechargeable-360-wireless-wall-lamp): No-drill adhesive wireless USB wall light with 360° rotation & remote control. Up to 10-hour battery life. Cordless accent light for any room — no wiring needed.
-  Updated: 2026-11-30T21:15:50Z
+- [Battery Operated Wall Sconce – Rechargeable, Stick-On, Remote](https://www.lampventure.com/products/alberheim-rechargeable-360-wireless-wall-lamp): Rechargeable battery operated wall sconce with remote. Sticks on, no drilling or wiring; the head turns 360°. Up to 10 hours a charge. Black, white or wood.
+  Updated: 2026-12-05T17:45:30Z
   Vendor: LampVenture
   Product Type: Lighting > Wall Lights
   Availability: Available
@@ -1124,17 +1124,17 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
   - [Black](https://www.lampventure.com/products/alberheim-rechargeable-360-wireless-wall-lamp?variant=41441934180465)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/106501.jfif.jpg?v=1771119414
-    Price: $49.00 USD
+    Price: $59.00 USD
   - [White](https://www.lampventure.com/products/alberheim-rechargeable-360-wireless-wall-lamp?variant=41441934213233)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/28_f536f9d2-d830-4e09-9159-603479fb1443.png?v=1771119414
-    Price: $49.00 USD
+    Price: $39.00 USD
   - [Wood](https://www.lampventure.com/products/alberheim-rechargeable-360-wireless-wall-lamp?variant=42702093779057)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/26_67ae39cf-e0b5-4fa8-a25c-c5b93df6b8ef.png?v=1771119414
     Price: $59.00 USD
 - [Glass Ceiling Flush Light – 11.8" Modern LED Elegant Ceiling Fixture](https://www.lampventure.com/products/ravensburg-elegant-glass-ceiling-light-fixture): Elegant 11.8" glass flush mount ceiling light with energy-efficient LED. Timeless modern design for living rooms, dining areas & bedrooms. Bright long-lasting illumination.
-  Updated: 2026-11-19T16:54:32Z
+  Updated: 2026-12-08T13:00:28Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Flush Mount Ceiling Lights
   Availability: Available
@@ -1284,7 +1284,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/3_81fa2861-3b03-4a88-8d18-466c96117959.png?v=1771166150
     Price: $128.00 USD
 - [Solar Christmas Net LED Lights – Outdoor Curtain String Light](https://www.lampventure.com/products/christmas-net-led-light): Solar-powered Christmas LED net curtain lights for indoor & outdoor use. Easy install, sparkling even glow — perfect for gardens, rooflines, trees & holiday decor.
-  Updated: 2026-11-30T22:15:20Z
+  Updated: 2026-12-07T13:00:40Z
   Vendor: LampVenture
   Product Type: Christmas Decorations > Christmas Lights
   Availability: Available
@@ -1452,7 +1452,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/pixelcut-export_4_a56595fd-f411-480a-8e66-0e854c639088.jpg?v=1730670519
     Price: $34.90 USD
 - [3 Ft LED Christmas Tree with Artificial Snow – Pre-Lit Xmas Tree](https://www.lampventure.com/products/christmas-table-tree-led-lit): Compact 3ft pre-lit LED Christmas tree with artificial snow for warm festive ambiance. Perfect for desks, tabletops, small spaces & indoor holiday decor. No maintenance.
-  Updated: 2026-11-01T08:17:09Z
+  Updated: 2026-12-02T13:00:38Z
   Vendor: LampVenture
   Product Type: Christmas Decorations > Christmas Trees
   Availability: Available
@@ -1630,7 +1630,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/pixelcut-export_1_d12e0e74-5501-4eb8-8cb4-9d92ab02e09d.jpg?v=1762287458
     Price: $489.00 USD
 - [Cute Squishy Night Light – Fun Novelty Bedside Lamp Gift](https://www.lampventure.com/products/capybara-night-light): Soft, squeezable LED night light that's equal parts cute and comforting. A unique gift for anyone who needs a little light and a lot of fun. Ships fast.
-  Updated: 2026-11-06T13:00:24Z
+  Updated: 2026-12-08T22:38:56Z
   Vendor: LampVenture
   Product Type: Lighting > Night Lights & Ambient Lighting
   Availability: Available
@@ -1656,7 +1656,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/3_2.png?v=1731614234
     Price: $60.00 USD
 - [Magnetic Christmas Car Light Bulbs – 20 Reflective Holiday Decorations](https://www.lampventure.com/products/reflective-magnetic-bulbs): Decorate your car with 20 reflective magnetic Christmas light bulb ornaments. Easy to attach, weather-resistant, and instantly festive for the holiday season.
-  Updated: 2026-12-01T00:15:17Z
+  Updated: 2026-12-08T05:35:47Z
   Vendor: LampVenture
   Product Type: Christmas Decorations > Christmas Ornaments
   Availability: Available
@@ -1685,14 +1685,14 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/11_60aa5d9d-929a-4fe3-a65b-88115455548c.jpg?v=1760972287
     Price: $169.90 USD
 - [E27 Ceiling Fan with LED Light & Remote – Dimmable Flush Mount](https://www.lampventure.com/products/varn-modern-compact-ceiling-fan-with-dimmable-light-remote): Modern E27 socket ceiling fan with dimmable LED, 3 speeds & remote control. Flush mount design ideal for low ceilings in bedrooms, living rooms & dining areas.
-  Updated: 2026-11-26T03:08:46Z
+  Updated: 2026-12-04T20:15:20Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Fans
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/varn2.png?v=1771103787
   Price: $39.00 USD
 - [E27 LED Ceiling Fan with Remote – Dimmable 3-Speed Modern Light](https://www.lampventure.com/products/zella-modern-led-ceiling-fan-light-with-remote): Modern 2-in-1 E27 ceiling fan and LED light with remote. 3 wind speeds (330–400 rpm), adjustable color temp 3000K–6500K, memory function. Ideal for low ceilings.
-  Updated: 2026-11-29T19:07:14Z
+  Updated: 2026-12-07T13:00:40Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Fans
   Availability: Available
@@ -1735,7 +1735,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
   Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/16_37bef49b-6d09-49f9-94a6-c28f95e95652.jpg?v=1760613788
   Price: $269.98 USD
 - [Scandinavian LED Chandelier – Modern Minimalist Gold Ceiling Light](https://www.lampventure.com/products/bremen-scandinavian-minimalist-led-chandelier-ceiling-light): Sleek Scandinavian minimalist LED chandelier with a bold cross design and warm golden finish. Modern ceiling light for living rooms, bedrooms & dining areas.
-  Updated: 2026-11-30T21:14:40Z
+  Updated: 2026-12-06T13:00:39Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Chandeliers
   Availability: Available
@@ -1781,7 +1781,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/Gemini_Generated_Image_mtv3p6mtv3p6mtv3.png?v=1770678615
     Price: $89.90 USD
 - [Retro Industrial Ceiling Light – Minimalist Metal Cage Fixture](https://www.lampventure.com/products/velden-retro-ceiling-light-minimalist-industrial-fixture): Geometric metal cage retro ceiling light in matte black or gold. Open-frame industrial design creates warm, inviting ambiance for bedrooms, kitchens & hallways. Bulb not included.
-  Updated: 2026-11-01T08:17:16Z
+  Updated: 2026-12-07T02:23:05Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Flush Mount Ceiling Lights
   Availability: Available
@@ -1795,7 +1795,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/22_578b5ebb-2296-4fbd-8a9a-0f99a291bed0.png?v=1770677097
     Price: $28.90 USD
 - [Modern Sputnik Chandelier – Semi Flush Mid-Century Ceiling Light](https://www.lampventure.com/products/skara-retro-inspired-semi-flush-chandelier-modern-sputnik-ceiling-fixture): Mid-century inspired Sputnik semi-flush chandelier with radiating metal arms. Modern ceiling light fixture for living rooms, bedrooms, kitchens & entryways.
-  Updated: 2026-11-29T19:07:11Z
+  Updated: 2026-12-05T07:04:35Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Chandeliers
   Availability: Available
@@ -1825,7 +1825,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/21_428458ce-6106-43f7-8034-aa8e0e9aafd1.png?v=1771178248
     Price: $89.90 USD
 - [Vintage Industrial Chandelier – 35" Retro Loft E14 Black & Gold](https://www.lampventure.com/products/niva-retro-loft-vintage-american-style-e14-ceiling-chandelier-light-black-gold-modern-industrial-fixture): 35" retro loft chandelier in black and gold with exposed bulb design & adjustable chain. E14 compatible. Vintage industrial style for living rooms, dining & entryways.
-  Updated: 2026-11-30T21:14:36Z
+  Updated: 2026-12-05T07:03:11Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Chandeliers
   Availability: Available
@@ -1855,7 +1855,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/2_805cc748-306f-4cdd-bb0c-00843e8e664a.jpg?v=1762566647
     Price: $386.00 USD
 - [Kids Pendant Light – Climbing Man Children's Room E27 Ceiling Lamp](https://www.lampventure.com/products/elberg-vintage-iron-climbing-man-pendant-light-artistic-e27-ceiling-lamp): Playful climbing man pendant light for kids bedrooms, nurseries & playrooms. Iron figure climber scales the cord above the bed. E27 compatible — choose your bulb.
-  Updated: 2026-11-01T08:17:17Z
+  Updated: 2026-12-08T13:00:28Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Pendant Lights
   Availability: Available
@@ -1866,97 +1866,97 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
 ## Collections
 
 - [Simprosys Google Feed](https://www.lampventure.com/collections/simprosys)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 189
 - [Bedroom Lights](https://www.lampventure.com/collections/bedroom-lights)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 168
 - [Outside Lights](https://www.lampventure.com/collections/outside-lights)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-02T15:17:27Z
   Total Products: 33
 - [Cafe Lights](https://www.lampventure.com/collections/cafe-lights)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 180
 - [Farmhouse Lights](https://www.lampventure.com/collections/farmhouse-lights)
-  Updated: 2026-11-27T12:16:29Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 74
 - [Flushed Lights](https://www.lampventure.com/collections/fixed-style-1)
-  Updated: 2026-11-25T12:14:10Z
+  Updated: 2026-12-05T12:15:22Z
   Total Products: 78
 - [Signature Picks](https://www.lampventure.com/collections/flagships)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 58
 - [Living Room Lights](https://www.lampventure.com/collections/living-room-lights)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 173
 - [Bulky Lights](https://www.lampventure.com/collections/bulky-style-1)
   Updated: 2026-10-31T20:17:15Z
   Total Products: 13
 - [Kitchen Lights](https://www.lampventure.com/collections/kitchen-lights)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 134
 - [Round Lights](https://www.lampventure.com/collections/round-style-1)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-07T12:18:05Z
   Total Products: 78
 - [Long Lights](https://www.lampventure.com/collections/long-lights)
-  Updated: 2026-11-04T12:11:54Z
+  Updated: 2026-12-06T12:15:18Z
   Total Products: 14
 - [Home Lights](https://www.lampventure.com/collections/home-lights)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 187
 - [Other Lights](https://www.lampventure.com/collections/other-lights)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 188
 - [Bathroom Lights](https://www.lampventure.com/collections/bathroom-lights)
-  Updated: 2026-11-25T12:14:10Z
+  Updated: 2026-12-05T12:15:22Z
   Total Products: 53
 - [LED](https://www.lampventure.com/collections/led): Lighting fixtures with LED lights built-in
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-06T12:15:18Z
   Total Products: 151
 - [Best to buy multiple](https://www.lampventure.com/collections/best-to-buy-multiple)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 149
 - [Wall Lights](https://www.lampventure.com/collections/wall-lights)
   Updated: 2026-11-20T12:12:37Z
   Total Products: 57
 - [Ceiling Lights](https://www.lampventure.com/collections/ceiling-lights)
-  Updated: 2026-11-25T12:14:10Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 110
 - [Christmas](https://www.lampventure.com/collections/christmas)
-  Updated: 2026-11-27T12:16:29Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 9
 - [Neon Signs](https://www.lampventure.com/collections/neon-signs)
   Updated: 2026-10-10T21:00:20Z
   Total Products: 5
 - [Ceiling Fan Lights](https://www.lampventure.com/collections/ceiling-fan-lights): Stylish ceiling fan lights that combine cooling comfort with elegant illumination - perfect for any modern home interior
-  Updated: 2026-11-24T12:15:51Z
+  Updated: 2026-12-07T12:18:05Z
   Total Products: 5
 - [Google Feed](https://www.lampventure.com/collections/google-feed)
-  Updated: 2026-11-29T12:17:42Z
-  Total Products: 69
+  Updated: 2026-12-08T12:22:40Z
+  Total Products: 75
 - [Low cost](https://www.lampventure.com/collections/low-cost)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-07T12:18:05Z
   Total Products: 23
 - [Medium cost](https://www.lampventure.com/collections/medium-cost)
-  Updated: 2026-11-25T12:14:10Z
+  Updated: 2026-12-06T12:15:18Z
   Total Products: 18
 - [High cost](https://www.lampventure.com/collections/high-cost)
   Updated: 2026-11-04T12:11:54Z
   Total Products: 6
 - [Black Friday](https://www.lampventure.com/collections/black-friday)
-  Updated: 2026-11-29T12:17:42Z
-  Total Products: 192
+  Updated: 2026-12-08T12:22:40Z
+  Total Products: 199
 - [Low Cost Test](https://www.lampventure.com/collections/low-cost-test)
-  Updated: 2026-11-29T12:17:42Z
+  Updated: 2026-12-08T12:22:40Z
   Total Products: 8
 - [Medium Cost Test](https://www.lampventure.com/collections/medium-cost-test)
   Updated: 2026-11-11T12:11:25Z
   Total Products: 4
 - [High Cost Test](https://www.lampventure.com/collections/high-cost-test)
-  Updated: 2026-10-31T20:17:18Z
+  Updated: 2026-12-05T12:15:22Z
   Total Products: 4
 - [Table Lamps](https://www.lampventure.com/collections/table-lamps)
-  Updated: 2026-11-28T12:26:54Z
+  Updated: 2026-12-01T12:20:23Z
   Total Products: 10
 
 ## Blogs
@@ -2651,13 +2651,29 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Updated: 2026-11-30T00:31:31Z
     Author: Gabriel Harvey
     Tags: ceiling, ceiling fan, home improvement, innovative ceiling fans, led, light fixture, remote, stylish living space
+  - [Achieving Serenity and Style with the Lund 5 LED Aluminum Wall Lamp](https://www.lampventure.com/blogs/news/achieving-serenity-and-style-with-the-lund-5-led-aluminum-wall-lamp): Achieving Serenity and Style with the Lund 5 LED Aluminum Wall Lamp
+    Updated: 2026-12-02T00:31:44Z
+    Author: Gabriel Harvey
+    Tags: achieving tranquility with lamps, aluminum fixtures, lamp, led lighting, modern home lighting ideas, serenity, style, wall lighting
+  - [Discover the Versatility of Zell Waterproof Outdoor Linear LED Wall Lights](https://www.lampventure.com/blogs/news/discover-the-versatility-of-zell-waterproof-outdoor-linear-led-wall-lights): Discover the Versatility of Zell Waterproof Outdoor Linear LED Wall Lights
+    Updated: 2026-12-04T00:29:55Z
+    Author: Gabriel Harvey
+    Tags: energy-efficient wall lights, led, linear led, outdoor lights, versatile outdoor fixtures, wall lighting, waterproof, zell
+  - [Rustic Elegance: Transform Your Space with the Tegern Wagon Wheel Chandelier](https://www.lampventure.com/blogs/news/rustic-elegance-transform-your-space-with-the-tegern-wagon-wheel-chandelier): Rustic Elegance: Transform Your Space with the Tegern Wagon Wheel Chandelier
+    Updated: 2026-12-07T00:40:57Z
+    Author: Gabriel Harvey
+    Tags: chandelier, elegance, farmhouse style chandeliers, home decor, interior design, lighting fixture, rustic, unique lighting ideas
+  - [Enhance Rustic Charm at Home with Tegern Wagon Wheel Chandelier](https://www.lampventure.com/blogs/news/enhance-rustic-charm-at-home-with-tegern-wagon-wheel-chandelier): Enhance Rustic Charm at Home with Tegern Wagon Wheel Chandelier
+    Updated: 2026-12-09T00:30:58Z
+    Author: Gabriel Harvey
+    Tags: chandelier, charm, enhance outdoor space, home decor, living room designs, pendant lighting, rustic, wagon wheel
 
 ## Store Pages
 
 - [Customer Service – Contact LampVenture About Your Order](https://www.lampventure.com/pages/contact)
   Updated: 2026-10-09T15:19:04Z
 - [Data Sharing Opt-Out – Your Privacy Choices](https://www.lampventure.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
-  Updated: 2026-10-09T15:19:27Z
+  Updated: 2026-12-02T17:51:41Z
 - [Frequently Asked Questions About Our Lamps and Lighting](https://www.lampventure.com/pages/faq)
   Updated: 2026-10-09T15:19:28Z
 - [Lighting Store – About LampVenture, Started in 2023](https://www.lampventure.com/pages/about-us): The Story Founded in 2023, Lampventure started with a simple goal: to provide durable and beautifully designed lighting fixtures for every home. Wh...
@@ -2674,7 +2690,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
 - [Shipping Policy](https://www.lampventure.com/policies/shipping-policy)
   Updated: 2026-04-02T15:45:34Z
 - [Refund Policy](https://www.lampventure.com/policies/refund-policy)
-  Updated: 2026-04-02T15:45:01Z
+  Updated: 2026-12-02T16:46:29Z
 - [Terms of Service](https://www.lampventure.com/policies/terms-of-service)
   Updated: 2024-10-03T14:58:44Z
 - [Contact Information](https://www.lampventure.com/policies/contact-information)
