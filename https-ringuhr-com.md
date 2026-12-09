@@ -16,7 +16,7 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
 - Created At: 2025-05-06T13:37:57Z
 - Contact Email: contact@ringuhr.com
 - Address: Königstraße 27, 70173 Stuttgart, Germany
-- Updated At: 2026-12-02T00:37:51.911Z
+- Updated At: 2026-12-09T00:38:35.496Z
 
 ## Collections
 
@@ -55,11 +55,17 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
   - [Edelstahlring mit Uhr: Vorteile, Pflege und Kaufhilfe](https://ringuhr.com/blogs/journal/edelstahlring-mit-uhr-warum-edelstahl-fuer-ringuhren-beliebt-ist): Edelstahlring mit Uhr: Vorteile, Pflege und Kaufhilfe
     Updated: 2026-11-11T08:28:36Z
     Author: Siegfried Heinrich Huber
-  - [Ringgroesse messen: Anleitung und Tabelle fuer Ringuhren](https://ringuhr.com/blogs/journal/ringgroesse-messen-so-finden-sie-die-richtige-groesse-fuer-eine-ringuhr): Ringgroesse messen: Anleitung und Tabelle fuer Ringuhren
-    Updated: 2026-12-01T00:00:26Z
+  - [Ringgröße messen: Anleitung und Tabelle fuer Ringuhren](https://ringuhr.com/blogs/journal/ringgroesse-messen-so-finden-sie-die-richtige-groesse-fuer-eine-ringuhr): Ringgröße messen: Anleitung und Tabelle fuer Ringuhren
+    Updated: 2026-12-02T11:17:53Z
     Author: Siegfried Heinrich Huber
   - [Ringuhr Herren: Stilvolle Modelle gezielt auswaehlen](https://ringuhr.com/blogs/journal/ringuhr-herren-welche-modelle-wirken-stilvoll-statt-verspielt): Ringuhr Herren: Stilvolle Modelle gezielt auswaehlen
-    Updated: 2026-12-02T00:00:27Z
+    Updated: 2026-12-02T11:05:37Z
+    Author: Siegfried Heinrich Huber
+  - [Uhr als Ring: Fuer wen ist eine Ringuhr wirklich geeignet?](https://ringuhr.com/blogs/journal/uhr-als-ring-fuer-wen-eignet-sich-dieses-accessoire-wirklich): Uhr als Ring: Fuer wen ist eine Ringuhr wirklich geeignet?
+    Updated: 2026-12-03T00:00:27Z
+    Author: Siegfried Heinrich Huber
+  - [Ringuhr für Herren: Stil, Passform und Kombinationen](https://ringuhr.com/blogs/journal/kann-man-als-mann-eine-ringuhr-tragen-stilratgeber-fr-herren): Ringuhr für Herren: Stil, Passform und Kombinationen
+    Updated: 2026-12-07T00:00:23Z
     Author: Siegfried Heinrich Huber
 
 ## Store Pages
@@ -96,7 +102,7 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
 ## Policies
 
 - [Privacy Policy](https://ringuhr.com/policies/privacy-policy)
-  Updated: 2026-11-01T01:50:00Z
+  Updated: 2026-12-03T17:39:40Z
 - [Shipping Policy](https://ringuhr.com/policies/shipping-policy)
   Updated: 2025-07-01T11:28:32Z
 - [Refund Policy](https://ringuhr.com/policies/refund-policy)
