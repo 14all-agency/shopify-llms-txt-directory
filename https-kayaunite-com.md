@@ -6,19 +6,19 @@
 - Timezone: America/Santiago
 - Created At: 2018-09-20T10:45:07Z
 - Contact Email: contacto@kayaunite.com
-- Updated At: 2026-12-01T00:37:36.774Z
+- Updated At: 2026-12-09T00:34:53.588Z
 
 ## Products
 
 - [Cordon Algodón Anteojos Morado - Kaya Unite](https://kayaunite.com/products/cordon-algodon-anteojos-morado): Clásico Strap de Kaya! Especiales para tus lentes favoritos, bajo el sello de #KayaUnite. Tamaño único.
-  Updated: 2026-11-24T17:21:51Z
+  Updated: 2026-12-07T19:24:56Z
   Vendor: Kaya Unite
   Product Type: Straps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/next1.jpg?v=1583522055
   Price: 3490,00 $ CLP
 - [0](https://kayaunite.com/products/hoodie-iso-camo): 0
-  Updated: 2026-11-30T00:49:17Z
+  Updated: 2026-12-07T19:24:57Z
   Vendor: Kaya Unite
   Product Type: Polerón
   Availability: Available
@@ -42,7 +42,7 @@
     Availability: Available
     Price: 17.490,00 $ CLP
 - [0](https://kayaunite.com/products/hoodie-lion-patch): 0
-  Updated: 2026-12-01T00:17:39Z
+  Updated: 2026-12-07T19:24:57Z
   Vendor: Kaya Unite
   Product Type: Polerón
   Availability: Available
@@ -65,32 +65,8 @@
   - [NEGRO / XXL](https://kayaunite.com/products/hoodie-lion-patch?variant=31179233558601)
     Availability: Not Available
     Price: 17.490,00 $ CLP
-- [0](https://kayaunite.com/products/tshirt-m-l-born-long-white): 0
-  Updated: 2026-11-30T22:16:25Z
-  Vendor: Kaya Unite
-  Product Type: Polera
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/DSC4672.jpg?v=1594651773
-  - [BLANCO / XS](https://kayaunite.com/products/tshirt-m-l-born-long-white?variant=31293843636297)
-    Availability: Available
-    Price: 9990,00 $ CLP
-  - [BLANCO / S](https://kayaunite.com/products/tshirt-m-l-born-long-white?variant=31293843669065)
-    Availability: Not Available
-    Price: 9990,00 $ CLP
-  - [BLANCO / M](https://kayaunite.com/products/tshirt-m-l-born-long-white?variant=31293843734601)
-    Availability: Not Available
-    Price: 9990,00 $ CLP
-  - [BLANCO / L](https://kayaunite.com/products/tshirt-m-l-born-long-white?variant=31293843767369)
-    Availability: Not Available
-    Price: 9990,00 $ CLP
-  - [BLANCO / XL](https://kayaunite.com/products/tshirt-m-l-born-long-white?variant=31293843800137)
-    Availability: Not Available
-    Price: 9990,00 $ CLP
-  - [BLANCO / XXL](https://kayaunite.com/products/tshirt-m-l-born-long-white?variant=31293843832905)
-    Availability: Available
-    Price: 9990,00 $ CLP
 - [0](https://kayaunite.com/products/hoodie-classic-black-2-0): 0
-  Updated: 2026-11-30T22:32:59Z
+  Updated: 2026-12-07T19:24:57Z
   Vendor: Kaya Unite
   Product Type: Polerón
   Availability: Available
@@ -104,7 +80,7 @@
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_b0e99b54-7081-42c6-b24e-eeda8aa4ecb3.jpg?v=1594651067
     Price: 24.990,00 $ CLP
   - [NEGRO / M](https://kayaunite.com/products/hoodie-classic-black-2-0?variant=31306204676169)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_b0e99b54-7081-42c6-b24e-eeda8aa4ecb3.jpg?v=1594651067
     Price: 24.990,00 $ CLP
   - [NEGRO / L](https://kayaunite.com/products/hoodie-classic-black-2-0?variant=31306204708937)
@@ -120,7 +96,7 @@
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_b0e99b54-7081-42c6-b24e-eeda8aa4ecb3.jpg?v=1594651067
     Price: 24.990,00 $ CLP
 - [0](https://kayaunite.com/products/hoodie-classic-blue-2-0): 0
-  Updated: 2026-11-30T03:44:07Z
+  Updated: 2026-12-07T19:24:57Z
   Vendor: Kaya Unite
   Product Type: Chiporro
   Availability: Available
@@ -130,15 +106,15 @@
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_ebb86a88-753d-48f2-ab7c-09b0cde7a51b.jpg?v=1594651057
     Price: 24.990,00 $ CLP
   - [AZUL / S](https://kayaunite.com/products/hoodie-classic-blue-2-0?variant=31306219356233)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_ebb86a88-753d-48f2-ab7c-09b0cde7a51b.jpg?v=1594651057
     Price: 24.990,00 $ CLP
   - [AZUL / M](https://kayaunite.com/products/hoodie-classic-blue-2-0?variant=31306219389001)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_ebb86a88-753d-48f2-ab7c-09b0cde7a51b.jpg?v=1594651057
     Price: 24.990,00 $ CLP
   - [AZUL / L](https://kayaunite.com/products/hoodie-classic-blue-2-0?variant=31306219421769)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_ebb86a88-753d-48f2-ab7c-09b0cde7a51b.jpg?v=1594651057
     Price: 24.990,00 $ CLP
   - [AZUL / XL](https://kayaunite.com/products/hoodie-classic-blue-2-0?variant=31306219454537)
@@ -149,32 +125,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_ebb86a88-753d-48f2-ab7c-09b0cde7a51b.jpg?v=1594651057
     Price: 24.990,00 $ CLP
-- [0](https://kayaunite.com/products/shirt-insulated-grey): 0
-  Updated: 2026-11-30T17:34:14Z
-  Vendor: Kaya Unite
-  Product Type: Chaqueta
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_46cec92d-4feb-41b7-a794-a97b4994fb61.jpg?v=1584476764
-  - [GRIS / XS](https://kayaunite.com/products/shirt-insulated-grey?variant=31306229710921)
-    Availability: Not Available
-    Price: 24.990,00 $ CLP
-  - [GRIS / S](https://kayaunite.com/products/shirt-insulated-grey?variant=31306229743689)
-    Availability: Not Available
-    Price: 24.990,00 $ CLP
-  - [GRIS / M](https://kayaunite.com/products/shirt-insulated-grey?variant=31306229776457)
-    Availability: Available
-    Price: 24.990,00 $ CLP
-  - [GRIS / L](https://kayaunite.com/products/shirt-insulated-grey?variant=31306229809225)
-    Availability: Not Available
-    Price: 24.990,00 $ CLP
-  - [GRIS / XL](https://kayaunite.com/products/shirt-insulated-grey?variant=31306229841993)
-    Availability: Not Available
-    Price: 24.990,00 $ CLP
-  - [GRIS / XXL](https://kayaunite.com/products/shirt-insulated-grey?variant=31306229874761)
-    Availability: Not Available
-    Price: 24.990,00 $ CLP
 - [0](https://kayaunite.com/products/hoodie-surazo-reverse-black): 0
-  Updated: 2026-11-28T11:12:56Z
+  Updated: 2026-12-07T19:24:58Z
   Vendor: Kaya Unite
   Product Type: Chaqueta
   Availability: Available
@@ -198,7 +150,7 @@
     Availability: Not Available
     Price: 29.990,00 $ CLP
 - [0](https://kayaunite.com/products/hoodie-surazo-reverse-brown): 0
-  Updated: 2026-11-28T11:12:57Z
+  Updated: 2026-12-07T19:24:58Z
   Vendor: Kaya Unite
   Product Type: Chaqueta
   Availability: Available
@@ -222,126 +174,56 @@
     Availability: Not Available
     Price: 29.990,00 $ CLP
 - [CAPS SHAKA](https://kayaunite.com/products/cap-shaka): Shaka&Peace Nuevo diseño para esta colección, cap curvo, con malla y correa ajustable. Tamaño único.
-  Updated: 2026-11-30T22:25:01Z
+  Updated: 2026-12-07T19:24:58Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/formato_0005_Capa127.jpg?v=1594651870
-  Price: 12.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [CAPS RASTA BLACK](https://kayaunite.com/products/caps-rasta-black): Rasta Vibes! nuevo diseño, esta vez un cap curvo, con malla y correa ajustable. Tamaño único.
-  Updated: 2026-11-30T22:25:01Z
+  Updated: 2026-12-07T19:24:59Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/formato_0003_Capa152.jpg?v=1594651861
-  Price: 12.990,00 $ CLP
+  Price: 10.490,00 $ CLP
 - [CAPS STAMPED BLACK ALL](https://kayaunite.com/products/caps-earth-black-green): Nuevo diseño, inspirados en los colores otoñales. Con malla y correa ajustable, este podría pasar a ser tu nuevo favorito Kaya!
-  Updated: 2026-11-30T22:25:01Z
+  Updated: 2026-12-07T19:24:59Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/03_7c13a13e-85ad-46d4-a306-81b646bb1490.jpg?v=1594651845
-  Price: 12.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [CAPS LOGO NAVY](https://kayaunite.com/products/caps-logo-navy): Un nuevo cap de diseño favorito por nuestros #KayaLovers, esta vez de color azul, con correa ajustable. Talla única.
-  Updated: 2026-11-30T22:25:01Z
+  Updated: 2026-12-07T19:24:59Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/04_3ffd4224-faa6-4c01-86e9-9f4ac54d196a.jpg?v=1594651828
-  Price: 12.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [CAPS EARTH BLACK/GREEN](https://kayaunite.com/products/caps-earth-black-green-1): Otro de la nueva colección, un cap con malla inspirado en el verde que te quiero verde! Nuestro logo bordado de colores verde y amarillo. Con malla y correa ajustable, tamaño único.
-  Updated: 2026-11-30T22:25:01Z
+  Updated: 2026-12-07T19:24:59Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/formato_0000_Capa176.jpg?v=1594651803
-  Price: 12.990,00 $ CLP
-- [Gorro Bucket Algodón Camo - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-camo): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-29T00:10:47Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/03_32f516cf-240f-42a2-bb2a-a12c56530038.jpg?v=1608090418
-  Price: 10.990,00 $ CLP
+  Price: 10.490,00 $ CLP
 - [Bucket Classic Black S/M](https://kayaunite.com/products/bucket-classic-black-s-m-m21s): Bucket Kaya! ☀️ Este nuevo gorro #Unisex es nuestra última creación, ala corta, de nuestra línea clásica y con tratamiento en tela que le da un toque envejecido. 🔥 Hay dos tallas disponibles de este nuevo #Bucket S/M y L/XL Composición: 100% algodón
-  Updated: 2026-11-30T22:25:00Z
+  Updated: 2026-12-07T19:25:00Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/03_aa8282e1-ee09-4514-bd6d-60ecd40aa001.jpg?v=1608091622
-  Price: 10.990,00 $ CLP
+  Price: 11.890,00 $ CLP
 - [Bucket Classic Olive S/M](https://kayaunite.com/products/bucket-classic-olive-s-m-m21s): Bucket Kaya! ☀️ Lo prometido es deuda, llegaron nuevos diseños de Bucket que tanto esperabas...😏 Este nuevo bucket #Unisex es nuestra última creación, ala corta, de nuestra línea clásica y disponible en 3 colores: Celeste, Rosado, Crema, Verde Oliva y Naranjo. 🔥 Hay dos tallas disponibles de este nuevo #Bucket S/M y L/XL Composición: 100% algodón
-  Updated: 2026-11-30T22:25:02Z
+  Updated: 2026-12-07T19:25:01Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/03_9757d986-5961-4656-ab9b-3d43d4de6917.jpg?v=1608091176
-  Price: 10.990,00 $ CLP
-- [Gorro Bucket Algodón Classic - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-classic): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:01Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/03_ee7cbb78-a0b2-4f35-abfb-c398150f5fe9.jpg?v=1608089846
-  Price: 10.990,00 $ CLP
-- [Bucket Classic Rose S/M](https://kayaunite.com/products/bucket-classic-rose-s-m-m21s): Bucket Kaya! ☀️ Lo prometido es deuda, llegaron nuevos diseños de Bucket que tanto esperabas...😏 Este nuevo bucket #Unisex es nuestra última creación, ala corta, de nuestra línea clásica y disponible en 3 colores: Celeste, Rosado, Crema, Verde Oliva y Naranjo. 🔥 Hay dos tallas disponibles de este nuevo #Bucket S/M y L/XL Composición: 100% algodón
-  Updated: 2026-11-30T22:25:00Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/03_c00bfb6c-6f1d-4083-a910-5de0a2ee2820.jpg?v=1608089096
-  Price: 10.990,00 $ CLP
-- [Bucket Jungle Plum S/M](https://kayaunite.com/products/bucket-jungle-plum-s-m-m21s): Bucket Kaya! ☀️ Este nuevo bucket #Unisex es nuestra última creación, parte nuestra línea #FullPrint, inspirado en los viajes a las bosques tupidos del sur. 🔥 Hay dos tallas disponibles de este nuevo #Bucket S/M y L/XL Composición: 100% algodón
-  Updated: 2026-11-28T23:26:18Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/03_d7463562-91aa-40dd-a840-792074135a26.jpg?v=1608089480
-  Price: 12.990,00 $ CLP
-- [Traje de Baño Boardshort Nylon Sprout Hombre Azul - Kaya Unite](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-sprout-hombre-azul): Compra tu Boardshort sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple y rápido.
-  Updated: 2026-11-30T22:25:00Z
-  Vendor: Kaya Unite
-  Product Type: Traje de Baño
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/02_86f31359-5414-4939-98c6-bb4915441565.jpg?v=1610390029
-  - [Azul / S](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-sprout-hombre-azul?variant=31889247109193)
-    Availability: Available
-    Price: 11.996,00 $ CLP
-  - [Azul / M](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-sprout-hombre-azul?variant=31889247076425)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-  - [Azul / L](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-sprout-hombre-azul?variant=31889247043657)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-  - [Azul / XL](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-sprout-hombre-azul?variant=31889247141961)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-- [0](https://kayaunite.com/products/shirt-cotton-shirt-bordo-m21w): 0
-  Updated: 2026-11-29T23:27:57Z
-  Vendor: Kaya Unite
-  Product Type: Camisa
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_estudio_26-5-2021_1170.jpg?v=1623261262
-  - [Burdeo / XS](https://kayaunite.com/products/shirt-cotton-shirt-bordo-m21w?variant=39296679706697)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Burdeo / S](https://kayaunite.com/products/shirt-cotton-shirt-bordo-m21w?variant=39296679641161)
-    Availability: Available
-    Price: 17.490,00 $ CLP
-  - [Burdeo / M](https://kayaunite.com/products/shirt-cotton-shirt-bordo-m21w?variant=39296679608393)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Burdeo / L](https://kayaunite.com/products/shirt-cotton-shirt-bordo-m21w?variant=39296679575625)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Burdeo / XL](https://kayaunite.com/products/shirt-cotton-shirt-bordo-m21w?variant=39296679673929)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Burdeo / XXL](https://kayaunite.com/products/shirt-cotton-shirt-bordo-m21w?variant=39296679739465)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
+  Price: 11.890,00 $ CLP
 - [0](https://kayaunite.com/products/sherpa-full-zipp-brown-catechu-wood-m21w): 0
-  Updated: 2026-11-28T11:19:06Z
+  Updated: 2026-12-07T19:25:02Z
   Vendor: Kaya Unite
   Product Type: Chiporro
   Availability: Available
@@ -356,7 +238,7 @@
     Availability: Not Available
     Price: 29.990,00 $ CLP
   - [Cafe / L](https://kayaunite.com/products/sherpa-full-zipp-brown-catechu-wood-m21w?variant=39327818874953)
-    Availability: Available
+    Availability: Not Available
     Price: 29.990,00 $ CLP
   - [Cafe / XL](https://kayaunite.com/products/sherpa-full-zipp-brown-catechu-wood-m21w?variant=39327818973257)
     Availability: Available
@@ -365,7 +247,7 @@
     Availability: Not Available
     Price: 29.990,00 $ CLP
 - [0](https://kayaunite.com/products/sherpa-half-zipp-graphite-m21w): 0
-  Updated: 2026-11-28T11:19:06Z
+  Updated: 2026-12-07T19:25:03Z
   Vendor: Kaya Unite
   Product Type: Chiporro
   Availability: Available
@@ -380,7 +262,7 @@
     Availability: Not Available
     Price: 29.990,00 $ CLP
   - [Gris / L](https://kayaunite.com/products/sherpa-half-zipp-graphite-m21w?variant=39327819268169)
-    Availability: Available
+    Availability: Not Available
     Price: 29.990,00 $ CLP
   - [Gris / XL](https://kayaunite.com/products/sherpa-half-zipp-graphite-m21w?variant=39327819366473)
     Availability: Not Available
@@ -389,14 +271,14 @@
     Availability: Not Available
     Price: 29.990,00 $ CLP
 - [Bolsa Reutilizable 10 L Algodón - Kaya Unite](https://kayaunite.com/products/bolsa-reutilizable-10-l-algodon): EARTH IS CALLING! 🌎 En nuestro camino por la sustentabilidad y ayudar a nuestro planeta. Decimos #CHAOBOLSAS. En todas nuestras tiendas reemplazamos nuestras bolsas por estas joyitas reutilizables 100% algodón natural confeccionada en tela vegetal , cosida y libre de polímeros, las cuales podrás adquirir a costo o precio de fabricación. CARACTERÍSTICAS: Composición: 100% algodón natural. Cosida, libre de adhesivos o pegamento. Estampado por serigrafía en ambos lados. Reutilizables Biodegradables. Medidas: 39cm x 39cm x 19 cm de fuelle o base CONOCE MÁS DE NUESTRO PLAN DE ACCIÓN AQUÍ
-  Updated: 2026-11-28T11:12:57Z
+  Updated: 2026-12-07T19:25:03Z
   Vendor: Kaya Unite
   Product Type: Camisa
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/BOLSA_FRONTAL.jpg?v=1632409117
   Price: 11.990,00 $ CLP
 - [Polera Corcovado Beige - Kaya Unite](https://kayaunite.com/products/polera-corcovado-beige): Polera Kaya Unite, inspirada en Volcán Corcovado, ubicado en la Región de Los Lagos, considerado como uno de los últimos rincones puros de nuestros planeta. Kaya Unite le rinde homenaje como recordatorio de la majestuosidad y belleza de nuestra tierra y la importancia de su cuidado.
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:03Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -420,103 +302,79 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Calcetín Ofqui Blue - Kaya Unite](https://kayaunite.com/products/calcetin-ofqui-blue): Ofqui, ubicado en Aysen y sus imponentes bloques de hielo que cubren la Laguna de San Rafael, son la inspiración de estos calcetín orgánico Kaya Unite.
-  Updated: 2026-11-30T22:16:17Z
+  Updated: 2026-12-07T19:25:05Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_15-11-2021_-1004_f3a78ee1-d58c-4b45-b992-5b2c6f112b08.jpg?v=1640034140
-  Price: 5490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Algodón High Hombre Mostaza - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-algodon-high-hombre-mostaza): ¡Kaya Unite con envío gratis por pedidos sobre $59.990! Combina y arma tus packs de Calcetines de Diseño y nosotros pagamos el despacho.
-  Updated: 2026-11-30T22:16:15Z
+  Updated: 2026-12-07T19:25:05Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_15-11-2021_-984_da85694d-1397-48cf-89d4-29456ccf52d2.jpg?v=1639496859
-  Price: 5490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Algodón Hommies Hombre Azul - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-algodon-hommies-hombre-azul): ¡Kaya Unite con envío gratis por pedidos sobre $59.990! Combina y arma tus packs de Calcetines de Diseño y nosotros pagamos el despacho.
-  Updated: 2026-11-30T22:16:16Z
+  Updated: 2026-12-07T19:25:05Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_15-11-2021_-991_9a2a8cf3-62e3-498b-8720-183200433144.jpg?v=1639497011
-  Price: 5490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Algodón Roots Hombre Negro - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-algodon-roots-hombre-negro): ¡Kaya Unite con envío gratis por pedidos sobre $59.990! Combina y arma tus packs de Calcetines de Diseño y nosotros pagamos el despacho.
-  Updated: 2026-11-30T22:16:16Z
+  Updated: 2026-12-07T19:25:05Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_15-11-2021_-984.jpg?v=1639496586
-  Price: 5490,00 $ CLP
-- [Short Nylon Híbrido Multiuso Hombre Camel - Kaya Unite](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camel): No importa dónde estés, tus Shorts de Lino llegan a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T22:25:03Z
-  Vendor: Kaya Unite
-  Product Type: Short
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_15-11-2021_-870.jpg?v=1641432340
-  - [Camel / XS](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camel?variant=39540633469001)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Camel / S](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camel?variant=39540633403465)
-    Availability: Available
-    Price: 17.490,00 $ CLP
-  - [Camel / M](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camel?variant=39540633370697)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Camel / L](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camel?variant=39540633337929)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Camel / XL](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camel?variant=39540633436233)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
-  - [Camel / XXL](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camel?variant=39540633501769)
-    Availability: Not Available
-    Price: 17.490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Short Nylon Híbrido Multiuso Hombre Camo - Kaya Unite](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camo): No importa dónde estés, tus Shorts de Lino llegan a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T22:25:03Z
+  Updated: 2026-12-08T18:36:45Z
   Vendor: Kaya Unite
   Product Type: Short
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_16-11-2021_-964.jpg?v=1641430805
   - [Verde / XS](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camo?variant=39540633862217)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Verde / S](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camo?variant=39540633796681)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Verde / M](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camo?variant=39540633763913)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Verde / L](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camo?variant=39540633731145)
-    Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Availability: Available
+    Price: 17.490,00 $ CLP
   - [Verde / XL](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camo?variant=39540633829449)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Verde / XXL](https://kayaunite.com/products/short-nylon-hibrido-multiuso-hombre-camo?variant=39540633894985)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
 - [Manta Nylon Picnic Indian Teal - Kaya Unite](https://kayaunite.com/products/manta-nylon-picnic-indian-teal): Como Empresa B, garantizamos un impacto positivo en cada Manta. Estilo y calidez consciente para tu hogar.
-  Updated: 2026-11-28T11:19:21Z
+  Updated: 2026-12-07T19:25:06Z
   Vendor: Kaya Unite
   Product Type: Manta
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_15-11-2021_-1015.jpg?v=1644437509
   Price: 29.990,00 $ CLP
 - [Manta Nylon Picnic Indian Café - Kaya Unite](https://kayaunite.com/products/manta-nylon-picnic-indian-cafe): Como Empresa B, garantizamos un impacto positivo en cada Manta. Estilo y calidez consciente para tu hogar.
-  Updated: 2026-11-29T23:46:32Z
+  Updated: 2026-12-07T19:25:06Z
   Vendor: Kaya Unite
   Product Type: Manta
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_15-11-2021_-1014.jpg?v=1729007958
   Price: 29.990,00 $ CLP
 - [Boxer Algodón  Hombre Azul - Kaya Unite](https://kayaunite.com/products/boxer-algodon--hombre-azul): BORN TO CHILL✌️ 🍃 Llegó a Kaya Unite, el verdadero compañero de relajo! Corte Holgado y cómodo para los días Chill en casa, playa, montaña y hasta en ocasiones especiales🔥. Relajados y livianos para una día a día más libre. TALLA: Nuestro modelo mide 1,86 y usa talla L. EL calce es relajado, compra tu talla de siempre, si tienes duda puedes usar nuestro Recomendador de tallas CARACTERÍSTICAS: Composición: 100% algodón. para evitar alergias y mantener respirabilidad. Calce relajado. Elastico en cintura Sin botones para mayor comodidad.
-  Updated: 2026-11-29T00:23:43Z
+  Updated: 2026-12-07T19:25:07Z
   Vendor: Kaya Unite
   Product Type: Boxer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_16-11-2021_-904.jpg?v=1645029775
   - [Celeste / S](https://kayaunite.com/products/boxer-algodon--hombre-azul?variant=39642959741001)
-    Availability: Available
+    Availability: Not Available
     Price: 8990,00 $ CLP
   - [Celeste / M](https://kayaunite.com/products/boxer-algodon--hombre-azul?variant=39642959708233)
     Availability: Available
@@ -528,102 +386,55 @@
     Availability: Available
     Price: 8990,00 $ CLP
 - [Alpargata Algodón Easy Rider Negro - Kaya Unite](https://kayaunite.com/products/alpargata-algodon-easy-rider-negro): Si la talla de tus Alpargatas no es la correcta, no te preocupes: tienes 90 días para cambios garantizados en Kaya Unite.
-  Updated: 2026-11-28T11:19:22Z
+  Updated: 2026-12-07T19:25:07Z
   Vendor: Kaya Unite
   Product Type: Alpargatas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_18-2-2022_-0147.jpg?v=1699633563
   - [Negro / 39 / Equivale 37](https://kayaunite.com/products/alpargata-algodon-easy-rider-negro?variant=39643046903881)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Negro / 40 / Equivale 38](https://kayaunite.com/products/alpargata-algodon-easy-rider-negro?variant=39643046936649)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Negro / 41 / Equivale 39](https://kayaunite.com/products/alpargata-algodon-easy-rider-negro?variant=39643046969417)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Negro / 42 / Equivale 40](https://kayaunite.com/products/alpargata-algodon-easy-rider-negro?variant=39643047002185)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Negro / 43 / Equivale 42](https://kayaunite.com/products/alpargata-algodon-easy-rider-negro?variant=39643047034953)
     Availability: Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Negro / 44 / Equivale 43](https://kayaunite.com/products/alpargata-algodon-easy-rider-negro?variant=39643047067721)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
 - [Alpargata Algodón Easy Rider Gris - Kaya Unite](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris): Si la talla de tus Alpargatas no es la correcta, no te preocupes: tienes 90 días para cambios garantizados en Kaya Unite.
-  Updated: 2026-11-28T11:19:19Z
+  Updated: 2026-12-08T18:13:52Z
   Vendor: Kaya Unite
   Product Type: Alpargatas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_18-2-2022_-0159.jpg?v=1699633506
   - [Gris / 39 / Equivale 37](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris?variant=39643047100489)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Gris / 40 / Equivale 38](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris?variant=39643047133257)
     Availability: Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Gris / 41 / Equivale 39](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris?variant=39643047166025)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Gris / 42 / Equivale 40](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris?variant=39643047198793)
     Availability: Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
+  - [Gris / 42 / Equivale 40](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris?variant=39643047198793)
+    Availability: Not Available
+    Price: 24.990,00 $ CLP
   - [Gris / 43 / Equivale 41](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris?variant=39643047231561)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 24.990,00 $ CLP
   - [Gris / 44 / Equivale 42](https://kayaunite.com/products/alpargata-algodon-easy-rider-gris?variant=39643047264329)
     Availability: Not Available
-    Price: 14.990,00 $ CLP
-- [T-Shirt Loop Black - Kaya Unite](https://kayaunite.com/products/t-shirt-loop-black): 0
-  Updated: 2026-11-30T22:25:03Z
-  Vendor: Kaya Unite
-  Product Type: Polera
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_3-2-2022_-1049.jpg?v=1647975306
-  - [NEGRO / XS](https://kayaunite.com/products/t-shirt-loop-black?variant=39654423593033)
-    Availability: Not Available
-    Price: 12.990,00 $ CLP
-  - [NEGRO / S](https://kayaunite.com/products/t-shirt-loop-black?variant=39654423527497)
-    Availability: Available
-    Price: 12.990,00 $ CLP
-  - [NEGRO / M](https://kayaunite.com/products/t-shirt-loop-black?variant=39654423494729)
-    Availability: Available
-    Price: 12.990,00 $ CLP
-  - [NEGRO / L](https://kayaunite.com/products/t-shirt-loop-black?variant=39654423461961)
-    Availability: Available
-    Price: 12.990,00 $ CLP
-  - [NEGRO / XL](https://kayaunite.com/products/t-shirt-loop-black?variant=39654423560265)
-    Availability: Available
-    Price: 12.990,00 $ CLP
-  - [NEGRO / XXL](https://kayaunite.com/products/t-shirt-loop-black?variant=39654423625801)
-    Availability: Not Available
-    Price: 12.990,00 $ CLP
-- [Polerón Con Cierre Algodón Blank Hombre Camel - Kaya Unite](https://kayaunite.com/products/poleron-con-cierre-algodon-blank-hombre-camel): No importa dónde estés, tu Polerón con Cierre llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-24T22:47:32Z
-  Vendor: Kaya Unite
-  Product Type: Polerón
-  Availability: Available
-  - [L](https://kayaunite.com/products/poleron-con-cierre-algodon-blank-hombre-camel?variant=39719851065417)
-    Availability: Not Available
-    Price: 17.990,00 $ CLP
-  - [M](https://kayaunite.com/products/poleron-con-cierre-algodon-blank-hombre-camel?variant=39719851098185)
-    Availability: Available
-    Price: 17.990,00 $ CLP
-  - [S](https://kayaunite.com/products/poleron-con-cierre-algodon-blank-hombre-camel?variant=39719851130953)
-    Availability: Not Available
-    Price: 17.990,00 $ CLP
-  - [XL](https://kayaunite.com/products/poleron-con-cierre-algodon-blank-hombre-camel?variant=39719851163721)
-    Availability: Not Available
-    Price: 17.990,00 $ CLP
-  - [XS](https://kayaunite.com/products/poleron-con-cierre-algodon-blank-hombre-camel?variant=39719851196489)
-    Availability: Not Available
-    Price: 17.990,00 $ CLP
-  - [XXL](https://kayaunite.com/products/poleron-con-cierre-algodon-blank-hombre-camel?variant=39719851229257)
-    Availability: Not Available
-    Price: 17.990,00 $ CLP
+    Price: 24.990,00 $ CLP
 - [Polerón Crewneck Groovy Coral - Kaya Unite](https://kayaunite.com/products/poleron-crewneck-groovy-coral): Hemos creado este polerón Kaya Unite de corte clásico, cuello redondo y calce relajado. Estampado en la espalda y estampado frontal a altura del pecho. Este clásico jersey de cuello redondo viene con su propio bolsillo secreto, para que puedas esconder tu esencias de ojos indiscretas.
-  Updated: 2026-11-30T19:43:37Z
+  Updated: 2026-12-07T19:25:09Z
   Vendor: Kaya Unite
   Product Type: Polerón
   Availability: Available
@@ -647,7 +458,7 @@
     Availability: Not Available
     Price: 19.990,00 $ CLP
 - [Polerón Crewneck Groovy Verde - Kaya Unite](https://kayaunite.com/products/poleron-crewneck-groovy-verde): Hemos creado este polerón Kaya Unite de corte clásico, cuello redondo y calce relajado. Estampado en la espalda y estampado frontal a altura del pecho.Este clásico jersey de cuello redondo viene con su propio bolsillo secreto, para que puedas esconder tu esencias de ojos indiscretas.
-  Updated: 2026-11-28T11:12:56Z
+  Updated: 2026-12-07T19:25:09Z
   Vendor: Kaya Unite
   Product Type: Polerón
   Availability: Available
@@ -656,7 +467,7 @@
     Availability: Not Available
     Price: 19.990,00 $ CLP
   - [Oliva / S](https://kayaunite.com/products/poleron-crewneck-groovy-verde?variant=39719853457481)
-    Availability: Available
+    Availability: Not Available
     Price: 19.990,00 $ CLP
   - [Oliva / M](https://kayaunite.com/products/poleron-crewneck-groovy-verde?variant=39719853424713)
     Availability: Available
@@ -668,10 +479,10 @@
     Availability: Available
     Price: 19.990,00 $ CLP
   - [Oliva / XXL](https://kayaunite.com/products/poleron-crewneck-groovy-verde?variant=39719853555785)
-    Availability: Available
+    Availability: Not Available
     Price: 19.990,00 $ CLP
 - [Polerón Crewneck Groovy Celeste - Kaya Unite](https://kayaunite.com/products/poleron-crewneck-groovy-celeste): Hemos creado este polerón de corte clásico, cuello redondo y calce relajado. Estampado en la espalda y estampado frontal a altura del pecho. Este clásico jersey de cuello redondo viene con su propio bolsillo secreto, para que puedas esconder tu esencias de ojos indiscretas.
-  Updated: 2026-11-30T01:00:16Z
+  Updated: 2026-12-07T19:25:09Z
   Vendor: Kaya Unite
   Product Type: Polerón
   Availability: Available
@@ -689,37 +500,13 @@
     Availability: Available
     Price: 19.990,00 $ CLP
   - [Celeste / XL](https://kayaunite.com/products/poleron-crewneck-groovy-celeste?variant=39719853686857)
-    Availability: Available
+    Availability: Not Available
     Price: 19.990,00 $ CLP
   - [Celeste / XXL](https://kayaunite.com/products/poleron-crewneck-groovy-celeste?variant=39719853752393)
-    Availability: Available
+    Availability: Not Available
     Price: 19.990,00 $ CLP
-- [Polerón Crewneck Lines Tie Burdeo - Kaya Unite](https://kayaunite.com/products/poleron-crewneck-lines-tie-burdeo): Poleron Tie Dye Kaya Unite de corte clásico, cuello redondo y calce relajado. Estampado en la espalda y estampado frontal a altura del pecho. Este clásico jersey de cuello redondo viene con su propio bolsillo secreto, para que puedas esconder tu esencias de ojos indiscretas.
-  Updated: 2026-11-29T01:10:47Z
-  Vendor: Kaya Unite
-  Product Type: Polerón
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_3-2-2022_-1117.jpg?v=1646752895
-  - [Burdeo / XS](https://kayaunite.com/products/poleron-crewneck-lines-tie-burdeo?variant=39719854506057)
-    Availability: Not Available
-    Price: 15.996,00 $ CLP
-  - [Burdeo / S](https://kayaunite.com/products/poleron-crewneck-lines-tie-burdeo?variant=39719854440521)
-    Availability: Available
-    Price: 15.996,00 $ CLP
-  - [Burdeo / M](https://kayaunite.com/products/poleron-crewneck-lines-tie-burdeo?variant=39719854407753)
-    Availability: Not Available
-    Price: 15.996,00 $ CLP
-  - [Burdeo / L](https://kayaunite.com/products/poleron-crewneck-lines-tie-burdeo?variant=39719854374985)
-    Availability: Not Available
-    Price: 15.996,00 $ CLP
-  - [Burdeo / XL](https://kayaunite.com/products/poleron-crewneck-lines-tie-burdeo?variant=39719854473289)
-    Availability: Not Available
-    Price: 15.996,00 $ CLP
-  - [Burdeo / XXL](https://kayaunite.com/products/poleron-crewneck-lines-tie-burdeo?variant=39719854538825)
-    Availability: Not Available
-    Price: 15.996,00 $ CLP
 - [Buzo Algodón Hombre Negro - Kaya Unite](https://kayaunite.com/products/buzo-algodon-hombre-negro): ¡Viste Kaya Unite con envío gratis! Compra tu Buzo y por pedidos sobre $59.990, nosotros pagamos el despacho.
-  Updated: 2026-11-30T13:14:07Z
+  Updated: 2026-12-07T19:25:10Z
   Vendor: Kaya Unite
   Product Type: Buzo
   Availability: Available
@@ -742,32 +529,8 @@
   - [Negro / XXL](https://kayaunite.com/products/buzo-algodon-hombre-negro?variant=39719855915081)
     Availability: Not Available
     Price: 13.990,00 $ CLP
-- [Chaqueta Surazo Puff Burdeo - Kaya United](https://kayaunite.com/products/chaqueta-surazo-puff-burdeo): Regresa reinventada nuestra chaqueta insulada Surazo PUFF Kaya Unite. Este se reinventa con un diseño más casual y holgado para acompañarte en las tardes citadinas o la ida a playa. Cómoda, apañadora y resistente. Su tela de posee una membrana que impide el paso del viento y tecnología DWR.
-  Updated: 2026-11-28T11:12:56Z
-  Vendor: Kaya Unite
-  Product Type: Chaqueta
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_8-3-2022_-0417.jpg?v=1651537805
-  - [Morado / XS](https://kayaunite.com/products/chaqueta-surazo-puff-burdeo?variant=39789628588105)
-    Availability: Not Available
-    Price: 39.990,00 $ CLP
-  - [Morado / S](https://kayaunite.com/products/chaqueta-surazo-puff-burdeo?variant=39789628522569)
-    Availability: Not Available
-    Price: 39.990,00 $ CLP
-  - [Morado / M](https://kayaunite.com/products/chaqueta-surazo-puff-burdeo?variant=39789628489801)
-    Availability: Not Available
-    Price: 39.990,00 $ CLP
-  - [Morado / L](https://kayaunite.com/products/chaqueta-surazo-puff-burdeo?variant=39789628457033)
-    Availability: Not Available
-    Price: 39.990,00 $ CLP
-  - [Morado / XL](https://kayaunite.com/products/chaqueta-surazo-puff-burdeo?variant=39789628555337)
-    Availability: Available
-    Price: 39.990,00 $ CLP
-  - [Morado / XXL](https://kayaunite.com/products/chaqueta-surazo-puff-burdeo?variant=39789628620873)
-    Availability: Not Available
-    Price: 39.990,00 $ CLP
 - [Buzo Jogger Nylon Hombre Camo - Kaya Unite](https://kayaunite.com/products/buzo-jogger-nylon-hombre-camo): ¡Viste Kaya Unite con envío gratis! Compra tu Buzo y por pedidos sobre $59.990, nosotros pagamos el despacho.
-  Updated: 2026-11-28T11:12:56Z
+  Updated: 2026-12-07T19:25:11Z
   Vendor: Kaya Unite
   Product Type: Pantalones
   Availability: Available
@@ -791,7 +554,7 @@
     Availability: Not Available
     Price: 15.990,00 $ CLP
 - [Pants Daily Bordo - Kaya Unite](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-burdeo): Llega el nuestro Pant Daily Kaya Unite, diseño inspirado en pantalones casuales al estilo denim. Este compita te acompañara sin dudarlo desde la sala de tu casa, al parque o a la oficina.&nbsp; Pieza infaltable de tu colección, con esta completarás tu tenida con el mejor Kaya Stylah en todo momento y ocasión.
-  Updated: 2026-11-28T23:30:02Z
+  Updated: 2026-12-07T19:25:11Z
   Vendor: Kaya Unite
   Product Type: Pantalones
   Availability: Available
@@ -809,49 +572,49 @@
     Availability: Not Available
     Price: 22.490,00 $ CLP
 - [Calcetines Largos Diseño Algodón 420 Hombre Beige - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-algodon-420-hombre-beige): ¡Kaya Unite con envío gratis por pedidos sobre $59.990! Combina y arma tus packs de Calcetines de Diseño y nosotros pagamos el despacho.
-  Updated: 2026-11-30T22:16:16Z
+  Updated: 2026-12-07T19:25:12Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_julio_0041_DSC_4292.jpg?v=1660665332
-  Price: 5490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Bamboo Hombre Negro - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-bamboo-hombre-negro): Viste con propósito desde los pies. Como Empresa B, garantizamos impacto positivo en cada par de Calcetines de Bamboo.
-  Updated: 2026-11-30T22:16:16Z
+  Updated: 2026-12-07T19:25:25Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_julio_0033_DSC_4308.jpg?v=1676222236
-  Price: 5490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Bamboo Hombre Ladrillo - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-bamboo-hombre-ladrillo): Viste con propósito desde los pies. Como Empresa B, garantizamos impacto positivo en cada par de Calcetines de Bamboo.
-  Updated: 2026-11-30T22:16:16Z
+  Updated: 2026-12-07T19:25:25Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_julio_0024_DSC_4317.jpg?v=1676221842
-  Price: 6490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Bamboo Rasta Negro - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-bamboo-rasta-hombre-negro): Viste con propósito desde los pies. Como Empresa B, garantizamos impacto positivo en cada par de Calcetines de Bamboo.
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:26Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Kaya_ecommerce_julio_0001_DSC_4346.jpg?v=1689956557
-  Price: 5490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Bamboo Hombre Azul - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-bamboo-hombre-azul): Viste con propósito desde los pies. Como Empresa B, garantizamos impacto positivo en cada par de Calcetines de Bamboo.
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:26Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_julio_0035_DSC_4306.jpg?v=1676222597
-  Price: 5490,00 $ CLP
+  Price: 7990,00 $ CLP
 - [Calcetines Largos Diseño Algodón Verde - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-algodon-hombre-verde): ¡Kaya Unite con envío gratis por pedidos sobre $59.990! Combina y arma tus packs de Calcetines de Diseño y nosotros pagamos el despacho.
-  Updated: 2026-11-24T17:22:42Z
+  Updated: 2026-12-07T19:25:12Z
   Vendor: Kaya Unite
   Product Type: Calcetines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/Kaya_ecommerce_julio_0040_DSC_4296.jpg?v=1660669917
   Price: 7990,00 $ CLP
 - [Polerón Con Cierre Algodón Logo Hombre Crema - Kaya Unite](https://kayaunite.com/products/poleron-con-cierre-algodon-logo-hombre-crema): No importa dónde estés, tu Polerón con Cierre llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T17:24:48Z
+  Updated: 2026-12-08T22:30:37Z
   Vendor: Kaya Unite
   Product Type: Polerón
   Availability: Available
@@ -875,7 +638,7 @@
     Availability: Available
     Price: 22.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Aloe Hombre Sand - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-aloe-hombre-sand): Disfruta el confort de la Camisa Dull Diseño. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-28T11:19:09Z
+  Updated: 2026-12-07T19:25:13Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
@@ -899,31 +662,31 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Drip Hombre Lilac - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-lilac): Disfruta el confort de la Camisa Dull Diseño. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-29T18:11:20Z
+  Updated: 2026-12-07T19:25:13Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/400M23S14LIL-2.jpg?v=1697232690
   - [Morado / XS](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-lilac?variant=40182362800201)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Morado / S](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-lilac?variant=40182362734665)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Morado / M](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-lilac?variant=40182362701897)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Morado / L](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-lilac?variant=40182362669129)
-    Availability: Available
-    Price: 19.990,00 $ CLP
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
   - [Morado / XL](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-lilac?variant=40182362767433)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Morado / XXL](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-lilac?variant=40182362832969)
-    Availability: Available
-    Price: 19.990,00 $ CLP
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Drip Hombre Peach - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-drip-hombre-peach): Disfruta el confort de la Camisa Dull Diseño. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-28T11:19:11Z
+  Updated: 2026-12-07T19:25:13Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
@@ -947,79 +710,31 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Hazy Hombre Orange - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-hazy-hombre-orange): Contáctanos y recibe atención personalizada sobre tu Camisa Manga Corta. Resolvemos tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-29T19:49:11Z
+  Updated: 2026-12-08T22:03:36Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/400M23S21ORT-2.jpg?v=1697232835
   - [Naranjo / XS](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-hazy-hombre-orange?variant=40182363684937)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Naranjo / S](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-hazy-hombre-orange?variant=40182363619401)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Naranjo / M](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-hazy-hombre-orange?variant=40182363586633)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Naranjo / L](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-hazy-hombre-orange?variant=40182363553865)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Naranjo / XL](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-hazy-hombre-orange?variant=40182363652169)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Naranjo / XXL](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-hazy-hombre-orange?variant=40182363717705)
     Availability: Available
-    Price: 19.990,00 $ CLP
-- [Guayabera Moody Cream - Kaya Unite](https://kayaunite.com/products/guayabera-moody-cream): Guayabera full stamp de calce relajado y con toda la frescura y comodidad que mereces. Con el mejor estilo Kaya, te invitamos a unirte en la búsqueda por el balance en nuestra vida y con la naturaleza.
-  Updated: 2026-11-28T11:19:22Z
-  Vendor: Kaya Unite
-  Product Type: Guayabera
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_2900.jpg?v=1661981402
-  - [Crema / XS](https://kayaunite.com/products/guayabera-moody-cream?variant=40182364176457)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Crema / S](https://kayaunite.com/products/guayabera-moody-cream?variant=40182364110921)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Crema / M](https://kayaunite.com/products/guayabera-moody-cream?variant=40182364078153)
-    Availability: Available
-    Price: 14.796,00 $ CLP
-  - [Crema / L](https://kayaunite.com/products/guayabera-moody-cream?variant=40182364045385)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Crema / XL](https://kayaunite.com/products/guayabera-moody-cream?variant=40182364143689)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Crema / XXL](https://kayaunite.com/products/guayabera-moody-cream?variant=40182364209225)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-- [Guayabera Moody Negra - Kaya Unite](https://kayaunite.com/products/guayabera-moody-negra): Guayabera full stamp de calce relajado y con toda la frescura y comodidad que mereces. Con el mejor estilo Kaya, te invitamos a unirte en la búsqueda por el balance en nuestra vida y con la naturaleza.
-  Updated: 2026-11-28T11:19:21Z
-  Vendor: Kaya Unite
-  Product Type: Guayabera
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_2898.jpg?v=1663796378
-  - [Negro / XS](https://kayaunite.com/products/guayabera-moody-negra?variant=40182364373065)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Negro / S](https://kayaunite.com/products/guayabera-moody-negra?variant=40182364307529)
-    Availability: Available
-    Price: 14.796,00 $ CLP
-  - [Negro / M](https://kayaunite.com/products/guayabera-moody-negra?variant=40182364274761)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Negro / L](https://kayaunite.com/products/guayabera-moody-negra?variant=40182364241993)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Negro / XL](https://kayaunite.com/products/guayabera-moody-negra?variant=40182364340297)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
-  - [Negro / XXL](https://kayaunite.com/products/guayabera-moody-negra?variant=40182364405833)
-    Availability: Not Available
-    Price: 14.796,00 $ CLP
+    Price: 18.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Moody Hombre Navy - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-moody-hombre-navy): Contáctanos y recibe atención personalizada sobre tu Camisa Manga Corta. Resolvemos tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-28T11:19:06Z
+  Updated: 2026-12-07T19:25:14Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
@@ -1043,7 +758,7 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
 - [Guayabera Traveler Gris - Kaya Unite](https://kayaunite.com/products/guayabera-traveler-gris): Guayabera full stamp de calce relajado y con toda la frescura y comodidad que mereces. Con el mejor estilo Kaya, te invitamos a unirte en la búsqueda por el balance en nuestra vida y con la naturaleza.
-  Updated: 2026-11-28T11:19:11Z
+  Updated: 2026-12-07T19:25:14Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
@@ -1067,7 +782,7 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
 - [Camisa Clásica Manga Corta Algodón Solid Hombre Crema - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-solid-hombre-crema): No importa dónde estés, tu Camisa Clásica llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-24T17:22:42Z
+  Updated: 2026-12-07T19:25:14Z
   Vendor: Kaya Unite
   Product Type: Camisa
   Availability: Available
@@ -1091,7 +806,7 @@
     Availability: Available
     Price: 18.490,00 $ CLP
 - [Camisa Clásica Manga Corta Algodón Solid Hombre Verde - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-solid-hombre-verde): No importa dónde estés, tu Camisa Clásica llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-28T11:12:57Z
+  Updated: 2026-12-07T19:25:15Z
   Vendor: Kaya Unite
   Product Type: Camisa
   Availability: Available
@@ -1115,7 +830,7 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
 - [Camisa Clásica Manga Larga Algodón Solid Hombre Navy - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-solid-hombre-navy): Si la talla de tu Camisa Manga Larga no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-11-28T11:12:58Z
+  Updated: 2026-12-07T19:25:15Z
   Vendor: Kaya Unite
   Product Type: Camisa
   Availability: Available
@@ -1139,13 +854,13 @@
     Availability: Available
     Price: 18.490,00 $ CLP
 - [Camisa Clásica Manga Corta Viscosa Solid Hombre Azul Oscuro - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-corta-viscosa-solid-hombre-azul-oscuro): ¿Vives en Santiago? Recibe tu Camisa de Viscosa en 24 horas hábiles dentro de la RM. Entrega rápida para que no esperes más.
-  Updated: 2026-11-28T11:12:56Z
+  Updated: 2026-12-07T19:25:15Z
   Vendor: Kaya Unite
   Product Type: Camisa
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/400M23S10DBU_3.jpg?v=1724693838
   - [Azul / XS](https://kayaunite.com/products/camisa-clasica-manga-corta-viscosa-solid-hombre-azul-oscuro?variant=40182368927817)
-    Availability: Available
+    Availability: Not Available
     Price: 18.490,00 $ CLP
   - [Azul / S](https://kayaunite.com/products/camisa-clasica-manga-corta-viscosa-solid-hombre-azul-oscuro?variant=40182368862281)
     Availability: Not Available
@@ -1163,7 +878,7 @@
     Availability: Available
     Price: 18.490,00 $ CLP
 - [Polera Diseño Algodón Vibes Hombre Negra - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-vibes-hombre-negra): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:25:05Z
+  Updated: 2026-12-07T19:25:16Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1187,7 +902,7 @@
     Availability: Available
     Price: 12.990,00 $ CLP
 - [Polera Diseño Algodón Chill Hombre Burdeo - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-burdeo): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:25:05Z
+  Updated: 2026-12-07T19:25:16Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1211,31 +926,31 @@
     Availability: Not Available
     Price: 12.990,00 $ CLP
 - [Polera Diseño Algodón Chill Hombre Verde - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-verde): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:25:05Z
+  Updated: 2026-12-07T19:25:16Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_2191.jpg?v=1662074285
   - [Verde / XS](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-verde?variant=40182373810249)
     Availability: Not Available
-    Price: 10.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Verde / S](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-verde?variant=40182373744713)
     Availability: Available
-    Price: 10.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Verde / M](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-verde?variant=40182373711945)
     Availability: Available
-    Price: 10.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Verde / L](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-verde?variant=40182373679177)
     Availability: Not Available
-    Price: 10.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Verde / XL](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-verde?variant=40182373777481)
     Availability: Not Available
-    Price: 10.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Verde / XXL](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-verde?variant=40182373843017)
     Availability: Not Available
-    Price: 10.990,00 $ CLP
+    Price: 9990,00 $ CLP
 - [Polera Clásica Algodón Classy Hombre Taupe - Kaya Unite](https://kayaunite.com/products/polera-clasica-algodon-classy-hombre-taupe): ¡Viste Kaya Unite con envío gratis! Compra tu Polera Clásica de hombre y por pedidos sobre $59.990, nosotros pagamos el despacho.
-  Updated: 2026-11-30T22:16:22Z
+  Updated: 2026-12-07T19:25:16Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1250,7 +965,7 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
   - [Burdeo / L](https://kayaunite.com/products/polera-clasica-algodon-classy-hombre-taupe?variant=40182381576265)
-    Availability: Not Available
+    Availability: Available
     Price: 9990,00 $ CLP
   - [Burdeo / XL](https://kayaunite.com/products/polera-clasica-algodon-classy-hombre-taupe?variant=40182381674569)
     Availability: Not Available
@@ -1259,7 +974,7 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Polera Manga Larga Clásica Algodón Daily Hombre Crema - Kaya Unite](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-crema): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:06Z
+  Updated: 2026-12-07T19:25:17Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1283,7 +998,7 @@
     Availability: Available
     Price: 12.990,00 $ CLP
 - [Polera Diseño Algodón Chill Hombre Crema - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-crema): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:16:16Z
+  Updated: 2026-12-07T19:25:17Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1301,13 +1016,13 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
   - [Crema / XL](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-crema?variant=40182382559305)
-    Availability: Available
+    Availability: Not Available
     Price: 9990,00 $ CLP
   - [Crema / XXL](https://kayaunite.com/products/polera-diseno-algodon-chill-hombre-crema?variant=40182382624841)
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Polera Surf Crema - Kaya Unite](https://kayaunite.com/products/polera-surf-crema): Esta polera de clásico corte Kaya Unite, elaborada en 100% Algodón y con nuestro especial tratamiento Antipeeling, para no formar motitas, es una de las clásicas que pasarán a ser de tus favoritas, no te la querrás quitar de encima!
-  Updated: 2026-11-30T22:16:22Z
+  Updated: 2026-12-07T19:25:17Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1331,31 +1046,31 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Polera Diseño Algodón Jazz Hombre Negra - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-jazz-hombre-negra): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:16:22Z
+  Updated: 2026-12-07T19:25:18Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/IMG_3157.jpg?v=1704719245
   - [Negro / XS](https://kayaunite.com/products/polera-diseno-algodon-jazz-hombre-negra?variant=40182386360393)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / S](https://kayaunite.com/products/polera-diseno-algodon-jazz-hombre-negra?variant=40182386294857)
     Availability: Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / M](https://kayaunite.com/products/polera-diseno-algodon-jazz-hombre-negra?variant=40182386262089)
     Availability: Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / L](https://kayaunite.com/products/polera-diseno-algodon-jazz-hombre-negra?variant=40182386229321)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / XL](https://kayaunite.com/products/polera-diseno-algodon-jazz-hombre-negra?variant=40182386327625)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / XXL](https://kayaunite.com/products/polera-diseno-algodon-jazz-hombre-negra?variant=40182386393161)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
 - [Polera Diseño Algodón Prix Hombre Lila - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-prix-hombre-lila): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:17Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1379,7 +1094,7 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Polera Diseño Algodón Flavor Hombre Rosa Claro - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-flavor-hombre-rosa-claro): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:18Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1402,32 +1117,8 @@
   - [Rosado / XXL](https://kayaunite.com/products/polera-diseno-algodon-flavor-hombre-rosa-claro?variant=40182388359241)
     Availability: Not Available
     Price: 9990,00 $ CLP
-- [Polera Diseño Orgánica Bamboo Corcovado Hombre Beige - Kaya Unite](https://kayaunite.com/products/polera-diseno-organica-bamboo-corcovado-hombre-beige): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:25:06Z
-  Vendor: Kaya Unite
-  Product Type: Polera
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/100M23S57BEI_02-2.jpg?v=1697134901
-  - [Beige / XS](https://kayaunite.com/products/polera-diseno-organica-bamboo-corcovado-hombre-beige?variant=40182391275593)
-    Availability: Not Available
-    Price: 11.990,00 $ CLP
-  - [Beige / S](https://kayaunite.com/products/polera-diseno-organica-bamboo-corcovado-hombre-beige?variant=40182391210057)
-    Availability: Not Available
-    Price: 11.990,00 $ CLP
-  - [Beige / M](https://kayaunite.com/products/polera-diseno-organica-bamboo-corcovado-hombre-beige?variant=40182391177289)
-    Availability: Not Available
-    Price: 11.990,00 $ CLP
-  - [Beige / L](https://kayaunite.com/products/polera-diseno-organica-bamboo-corcovado-hombre-beige?variant=40182391144521)
-    Availability: Not Available
-    Price: 11.990,00 $ CLP
-  - [Beige / XL](https://kayaunite.com/products/polera-diseno-organica-bamboo-corcovado-hombre-beige?variant=40182391242825)
-    Availability: Not Available
-    Price: 11.990,00 $ CLP
-  - [Beige / XXL](https://kayaunite.com/products/polera-diseno-organica-bamboo-corcovado-hombre-beige?variant=40182391308361)
-    Availability: Available
-    Price: 11.990,00 $ CLP
 - [Polera 419 Rosada - Kaya Unite](https://kayaunite.com/products/polera-419-rosada): Esta polera de clásico corte Kaya Unite, elaborada en 100% Algodón y con nuestro especial tratamiento Antipeeling, para no formar motitas, es una de las clásicas que pasarán a ser de tus favoritas, no te la querrás quitar de encima!
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:18Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1451,7 +1142,7 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Polera Diseño Algodón Prix Hombre Tangarine - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-prix-hombre-tangarine): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-08T02:18:16Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1475,7 +1166,7 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Polera Diseño Algodón Flavor Hombre Blanca - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-flavor-hombre-blanca): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:16:22Z
+  Updated: 2026-12-07T19:25:19Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1499,7 +1190,7 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
 - [Traje de Baño Boardshort Nylon Solid Hombre Navy - Kaya Unite](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-solid-hombre-navy): Compra tu Boardshort sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple y rápido.
-  Updated: 2026-11-30T22:25:06Z
+  Updated: 2026-12-07T19:25:19Z
   Vendor: Kaya Unite
   Product Type: Traje de Baño
   Availability: Available
@@ -1523,55 +1214,31 @@
     Availability: Available
     Price: 17.490,00 $ CLP
 - [Traje de Baño Boardshort Aqua Negro - Kaya Unite](https://kayaunite.com/products/boardshort-aqua-negro): Traje de Baño #Boardshort diseño clásico, cómodo y relajado elaborado de en tejido 4 way strech, para brindarte comodidad al mas puro estilo Kaya Unite. Relajado compañero que te apañará sin duda a los mejores viajes de esta temporada.
-  Updated: 2026-11-30T22:25:07Z
+  Updated: 2026-12-08T20:35:50Z
   Vendor: Kaya Unite
   Product Type: Traje de Baño
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_2653.jpg?v=1664315639
   - [Negro / XS](https://kayaunite.com/products/boardshort-aqua-negro?variant=40271292563529)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / S](https://kayaunite.com/products/boardshort-aqua-negro?variant=40271292497993)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / M](https://kayaunite.com/products/boardshort-aqua-negro?variant=40271292465225)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / L](https://kayaunite.com/products/boardshort-aqua-negro?variant=40271292432457)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / XL](https://kayaunite.com/products/boardshort-aqua-negro?variant=40271292530761)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / XXL](https://kayaunite.com/products/boardshort-aqua-negro?variant=40271292596297)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
-- [Traje de Baño Volley Aloe - Kaya Unite](https://kayaunite.com/products/traje-de-bano-volley-aloe): Traje de Baño #Volley clásico,  cómodo y relajado traje de baño elaborado de Algodón y Nylon, para brindarte comodidad y velocidad en su secado  al mejor estilo Kaya Unite.
-  Updated: 2026-11-30T22:33:00Z
-  Vendor: Kaya Unite
-  Product Type: Traje de Baño
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_2400.jpg?v=1664376273
-  - [Negro / XS](https://kayaunite.com/products/traje-de-bano-volley-aloe?variant=40271294070857)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Negro / S](https://kayaunite.com/products/traje-de-bano-volley-aloe?variant=40271294005321)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Negro / M](https://kayaunite.com/products/traje-de-bano-volley-aloe?variant=40271293972553)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Negro / L](https://kayaunite.com/products/traje-de-bano-volley-aloe?variant=40271293939785)
-    Availability: Available
-    Price: 14.990,00 $ CLP
-  - [Negro / XL](https://kayaunite.com/products/traje-de-bano-volley-aloe?variant=40271294038089)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Negro / XXL](https://kayaunite.com/products/traje-de-bano-volley-aloe?variant=40271294103625)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
+    Price: 17.490,00 $ CLP
 - [Traje de Baño Volley Morro Rosado - Kaya Unite](https://kayaunite.com/products/traje-de-bano-volley-morro-rosado): Traje de Baño #Volley clásico,  cómodo y relajado traje de baño elaborado de Algodón y Nylon, para brindarte comodidad y velocidad en su secado  al mejor estilo Kaya Unite.
-  Updated: 2026-11-30T22:25:09Z
+  Updated: 2026-12-07T19:25:20Z
   Vendor: Kaya Unite
   Product Type: Traje de Baño
   Availability: Available
@@ -1580,22 +1247,22 @@
     Availability: Not Available
     Price: 14.990,00 $ CLP
   - [Rosado / S](https://kayaunite.com/products/traje-de-bano-volley-morro-rosado?variant=40271304982601)
-    Availability: Available
+    Availability: Not Available
     Price: 14.990,00 $ CLP
   - [Rosado / M](https://kayaunite.com/products/traje-de-bano-volley-morro-rosado?variant=40271304949833)
     Availability: Available
     Price: 14.990,00 $ CLP
   - [Rosado / L](https://kayaunite.com/products/traje-de-bano-volley-morro-rosado?variant=40271304917065)
-    Availability: Available
+    Availability: Not Available
     Price: 14.990,00 $ CLP
   - [Rosado / XL](https://kayaunite.com/products/traje-de-bano-volley-morro-rosado?variant=40271305015369)
-    Availability: Available
+    Availability: Not Available
     Price: 14.990,00 $ CLP
   - [Rosado / XXL](https://kayaunite.com/products/traje-de-bano-volley-morro-rosado?variant=40271305080905)
     Availability: Available
     Price: 14.990,00 $ CLP
 - [Traje de Baño Short Volley Nylon Morro Hombre Azul - Kaya Unite](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-morro-hombre-azul): ¡Viste tu Short Volley con envío gratis! Por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo para el agua sin costos extra.
-  Updated: 2026-12-01T00:06:29Z
+  Updated: 2026-12-08T18:36:42Z
   Vendor: Kaya Unite
   Product Type: Traje de Baño
   Availability: Available
@@ -1607,10 +1274,10 @@
     Availability: Not Available
     Price: 14.990,00 $ CLP
   - [Azul / M](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-morro-hombre-azul?variant=40271305572425)
-    Availability: Available
+    Availability: Not Available
     Price: 14.990,00 $ CLP
   - [Azul / L](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-morro-hombre-azul?variant=40271305539657)
-    Availability: Not Available
+    Availability: Available
     Price: 14.990,00 $ CLP
   - [Azul / XL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-morro-hombre-azul?variant=40271305637961)
     Availability: Not Available
@@ -1618,180 +1285,132 @@
   - [Azul / XXL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-morro-hombre-azul?variant=40271305703497)
     Availability: Not Available
     Price: 14.990,00 $ CLP
-- [Traje de Baño Short Volley Nylon Solid Hombre Morado - Kaya Unite](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-solid-hombre-morado): ¡Viste tu Short Volley con envío gratis! Por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo para el agua sin costos extra.
-  Updated: 2026-12-01T00:06:27Z
-  Vendor: Kaya Unite
-  Product Type: Traje de Baño
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_2755.jpg?v=1664319576
-  - [Lila / XS](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-solid-hombre-morado?variant=40271310061641)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / S](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-solid-hombre-morado?variant=40271309996105)
-    Availability: Available
-    Price: 14.990,00 $ CLP
-  - [Lila / M](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-solid-hombre-morado?variant=40271309963337)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / L](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-solid-hombre-morado?variant=40271309930569)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / XL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-solid-hombre-morado?variant=40271310028873)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / XXL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-solid-hombre-morado?variant=40271310094409)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
 - [Short Clásico Algodón Chino Aloe Hombre Negro - Kaya Unite](https://kayaunite.com/products/short-clasico-algodon-chino-aloe-hombre-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Short. Tú decides cómo y cuándo tener tu outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:09Z
+  Updated: 2026-12-07T19:25:22Z
   Vendor: Kaya Unite
   Product Type: Short
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_2450.jpg?v=1666367651
   - [Negro / XS](https://kayaunite.com/products/short-clasico-algodon-chino-aloe-hombre-negro?variant=40318704484425)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / S](https://kayaunite.com/products/short-clasico-algodon-chino-aloe-hombre-negro?variant=40318704418889)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / M](https://kayaunite.com/products/short-clasico-algodon-chino-aloe-hombre-negro?variant=40318704386121)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / L](https://kayaunite.com/products/short-clasico-algodon-chino-aloe-hombre-negro?variant=40318704353353)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / XL](https://kayaunite.com/products/short-clasico-algodon-chino-aloe-hombre-negro?variant=40318704451657)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
   - [Negro / XXL](https://kayaunite.com/products/short-clasico-algodon-chino-aloe-hombre-negro?variant=40318704517193)
     Availability: Not Available
-    Price: 19.990,00 $ CLP
+    Price: 17.490,00 $ CLP
 - [Alteojos Policarbonato Vision Negro - Kaya Unite](https://kayaunite.com/products/alteojos-policarbonato-vision-negro): LLEGÓ, LLEGÓ! 😎 El partner de aventuras que estabas esperando. Nuevos lentes oscuros Kaya Unite. Listos para apañarte en todas y complementar todo tu look. Casual, playero o sport. Montura resistente y liviana, te olvidaras que los llevas puestos. Ideales para quienes disfrutan del deporte al aire libre. Gracias a sus lentes de policarbonato elaborados con protección UV400. CARACTERISTICAS: - Incluye caja imantada con diseño Kaya Unite, para guardarlos cómodamente. - Bolsa elaborada en microfibra para su protección y limpieza. Se recomiendan lavar solo con agua y jabón. - Montura elaborada en TR90. Material termoplástico resistente y liviano. - Composición Montura: 85% Nylón. - Lentes elaborados en policarbonato. - Filtro UV400. Protección 99 a 100% de rayos UVA, UVB y UVC.
-  Updated: 2026-11-24T17:22:43Z
+  Updated: 2026-12-07T19:25:23Z
   Vendor: Kaya Unite
   Product Type: Anteojos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3183copia.jpg?v=1668793979
   Price: 13.990,00 $ CLP
 - [Cap Ocean Classic Navy - Kaya Unite](https://kayaunite.com/products/cap-ocean-classic-navy): Cap clásico snapback Kaya Unite. Esta joyita viene a apañarte en todas y a protegerte del sol con todo el stylah.
-  Updated: 2026-11-26T11:24:28Z
+  Updated: 2026-12-07T19:25:24Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3465.jpg?v=1671398390
   Price: 17.990,00 $ CLP
 - [Gorro Jockey Algodón Classic Bird Azul - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-classic-bird-azul): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-29T14:43:15Z
+  Updated: 2026-12-07T19:25:24Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3462.jpg?v=1671397058
   Price: 16.990,00 $ CLP
 - [Gorro Jockey Algodón Classic Chilling Azul - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-classic-chilling-azul): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-26T11:24:08Z
+  Updated: 2026-12-07T19:25:24Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3453.jpg?v=1671397225
   Price: 16.990,00 $ CLP
 - [Polera Sin Mangas Algodón Classic Hombre Blanca - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-classic-hombre-blanca): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:23Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3101.jpg?v=1671570501
   - [Blanco / XS](https://kayaunite.com/products/polera-sin-mangas-algodon-classic-hombre-blanca?variant=40416719994953)
     Availability: Not Available
-    Price: 8490,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Blanco / S](https://kayaunite.com/products/polera-sin-mangas-algodon-classic-hombre-blanca?variant=40416719929417)
     Availability: Available
-    Price: 8490,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Blanco / M](https://kayaunite.com/products/polera-sin-mangas-algodon-classic-hombre-blanca?variant=40416719896649)
     Availability: Not Available
-    Price: 8490,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Blanco / L](https://kayaunite.com/products/polera-sin-mangas-algodon-classic-hombre-blanca?variant=40416719863881)
     Availability: Not Available
-    Price: 8490,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Blanco / XL](https://kayaunite.com/products/polera-sin-mangas-algodon-classic-hombre-blanca?variant=40416719962185)
     Availability: Not Available
-    Price: 8490,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Blanco / XXL](https://kayaunite.com/products/polera-sin-mangas-algodon-classic-hombre-blanca?variant=40416720027721)
-    Availability: Available
-    Price: 8490,00 $ CLP
+    Availability: Not Available
+    Price: 9990,00 $ CLP
 - [Gorro Bucket Algodón Palms Negro - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-palms-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T17:29:09Z
+  Updated: 2026-12-07T19:25:24Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3142.jpg?v=1673966329
   - [Negro / S/M](https://kayaunite.com/products/gorro-bucket-algodon-palms-negro?variant=40440868798537)
     Availability: Available
-    Price: 12.990,00 $ CLP
+    Price: 19.190,00 $ CLP
   - [Negro / L/XL](https://kayaunite.com/products/gorro-bucket-algodon-palms-negro?variant=40440868765769)
     Availability: Not Available
-    Price: 12.990,00 $ CLP
+    Price: 19.190,00 $ CLP
 - [Gorro Bucket Algodón Morro Azul - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-morro-azul): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-28T11:19:16Z
+  Updated: 2026-12-08T13:51:41Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3136.jpg?v=1673966666
   - [Azul / S/M](https://kayaunite.com/products/gorro-bucket-algodon-morro-azul?variant=40440869847113)
     Availability: Available
-    Price: 12.990,00 $ CLP
+    Price: 19.190,00 $ CLP
   - [Azul / L/XL](https://kayaunite.com/products/gorro-bucket-algodon-morro-azul?variant=40440869814345)
-    Availability: Available
-    Price: 12.990,00 $ CLP
+    Availability: Not Available
+    Price: 19.190,00 $ CLP
 - [Gorro Bucket Algodón Fauna Oliva - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-fauna-oliva): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-28T11:19:16Z
+  Updated: 2026-12-07T19:25:24Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3145.jpg?v=1673966867
   - [Oliva / S/M](https://kayaunite.com/products/gorro-bucket-algodon-fauna-oliva?variant=40440869912649)
     Availability: Available
-    Price: 12.990,00 $ CLP
+    Price: 19.190,00 $ CLP
   - [Oliva / L/XL](https://kayaunite.com/products/gorro-bucket-algodon-fauna-oliva?variant=40440869879881)
     Availability: Not Available
-    Price: 12.990,00 $ CLP
-- [Gorro Bucket Algodón Logo Classics Beige - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-beige): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-28T11:19:16Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3139.jpg?v=1673965694
-  - [Beige / S/M](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-beige?variant=40440870043721)
-    Availability: Available
-    Price: 12.990,00 $ CLP
-  - [Beige / L/XL](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-beige?variant=40440870010953)
-    Availability: Not Available
-    Price: 12.990,00 $ CLP
-- [Gorro Bucket Algodón Logo Classics Oliva - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-oliva): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-28T11:19:16Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3148.jpg?v=1673964995
-  - [Oliva / S/M](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-oliva?variant=40440870305865)
-    Availability: Available
-    Price: 12.990,00 $ CLP
-  - [Oliva / L/XL](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-oliva?variant=40440870273097)
-    Availability: Not Available
-    Price: 12.990,00 $ CLP
+    Price: 19.190,00 $ CLP
 - [Gorro Bucket Algodón Logo Classics Aqua - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-aqua): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T23:37:28Z
+  Updated: 2026-12-07T19:25:25Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/products/IMG_3127.jpg?v=1673966120
   - [Celeste / S/M](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-aqua?variant=40440870469705)
     Availability: Available
-    Price: 12.990,00 $ CLP
+    Price: 15.990,00 $ CLP
   - [Celeste / L/XL](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-aqua?variant=40440870436937)
     Availability: Not Available
-    Price: 12.990,00 $ CLP
+    Price: 15.990,00 $ CLP
 - [Gorro Bucket Algodón Logo Classics Rosa - Kaya Unite](https://kayaunite.com/products/gorro-bucket-algodon-logo-classics-rosa): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-24T17:22:43Z
+  Updated: 2026-12-07T19:25:25Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
@@ -1803,21 +1422,21 @@
     Availability: Available
     Price: 15.990,00 $ CLP
 - [Mochila 3 Lt Algodón Chill Crudo - Kaya Unite](https://kayaunite.com/products/mochila-3-lt-algodon-chill-crudo): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Mochila Kaya Unite. Tú decides cómo y cuándo tenerla. ¡Cómprala ya!
-  Updated: 2026-11-24T17:22:44Z
+  Updated: 2026-12-07T19:25:26Z
   Vendor: Kaya Unite
   Product Type: Bolso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/mochila1.jpg?v=1700492249
   Price: 5590,00 $ CLP
 - [Mochila 3 Lt Algodón Olas Crudo - Kaya Unite](https://kayaunite.com/products/mochila-3-lt-algodon-olas-crudo): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Mochila Kaya Unite. Tú decides cómo y cuándo tenerla. ¡Cómprala ya!
-  Updated: 2026-11-22T18:52:20Z
+  Updated: 2026-12-07T19:25:26Z
   Vendor: Kaya Unite
   Product Type: Bolso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/mochila2.jpg?v=1700492265
   Price: 4190,00 $ CLP
 - [Polera Clásica Algodón Daily Hombre Blanca - Kaya Unite](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-blanca): ¡Viste Kaya Unite con envío gratis! Compra tu Polera Clásica de hombre y por pedidos sobre $59.990, nosotros pagamos el despacho.
-  Updated: 2026-11-30T22:16:25Z
+  Updated: 2026-12-07T19:25:27Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1840,32 +1459,8 @@
   - [Blanco / XXL](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-blanca?variant=40623875784777)
     Availability: Available
     Price: 9990,00 $ CLP
-- [Polera Sin Mangas Algodón Aqua Hombre Blanca - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-aqua-hombre-blanca): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:16:26Z
-  Vendor: Kaya Unite
-  Product Type: Polera
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/200M24S02WHI_2.jpg?v=1701880289
-  - [Blanco / XS](https://kayaunite.com/products/polera-sin-mangas-algodon-aqua-hombre-blanca?variant=40623907143753)
-    Availability: Not Available
-    Price: 8990,00 $ CLP
-  - [Blanco / S](https://kayaunite.com/products/polera-sin-mangas-algodon-aqua-hombre-blanca?variant=40623907078217)
-    Availability: Not Available
-    Price: 8990,00 $ CLP
-  - [Blanco / M](https://kayaunite.com/products/polera-sin-mangas-algodon-aqua-hombre-blanca?variant=40623907045449)
-    Availability: Not Available
-    Price: 8990,00 $ CLP
-  - [Blanco / L](https://kayaunite.com/products/polera-sin-mangas-algodon-aqua-hombre-blanca?variant=40623907012681)
-    Availability: Not Available
-    Price: 8990,00 $ CLP
-  - [Blanco / XL](https://kayaunite.com/products/polera-sin-mangas-algodon-aqua-hombre-blanca?variant=40623907110985)
-    Availability: Not Available
-    Price: 8990,00 $ CLP
-  - [Blanco / XXL](https://kayaunite.com/products/polera-sin-mangas-algodon-aqua-hombre-blanca?variant=40623907176521)
-    Availability: Available
-    Price: 8990,00 $ CLP
 - [Polera Sin Mangas Algodón Logo Hombre Pink - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-logo-hombre-pink): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:32:02Z
+  Updated: 2026-12-08T06:46:19Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -1889,7 +1484,7 @@
     Availability: Available
     Price: 12.990,00 $ CLP
 - [Pantalón Desmontable Recto Nylon Hiker Hombre Navy - Kaya Unite](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-navy): Si la talla de tu Pantalón no es la correcta, no te preocupes: tienes 90 días para cambios garantizados en Kaya Unite.
-  Updated: 2026-11-28T23:30:02Z
+  Updated: 2026-12-07T19:25:27Z
   Vendor: Kaya Unite
   Product Type: Pantalones
   Availability: Available
@@ -1913,7 +1508,7 @@
     Availability: Not Available
     Price: 19.990,00 $ CLP
 - [Traje de Baño Short Volley Nylon Hazy Hombre Naranjo - Kaya Unite](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-hazy-hombre-naranjo): ¡Viste tu Short Volley con envío gratis! Por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo para el agua sin costos extra.
-  Updated: 2026-11-30T22:25:11Z
+  Updated: 2026-12-07T19:25:28Z
   Vendor: Kaya Unite
   Product Type: Traje de Baño
   Availability: Available
@@ -1925,7 +1520,7 @@
     Availability: Available
     Price: 14.990,00 $ CLP
   - [Rosado / M](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-hazy-hombre-naranjo?variant=40642530639945)
-    Availability: Available
+    Availability: Not Available
     Price: 14.990,00 $ CLP
   - [Rosado / L](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-hazy-hombre-naranjo?variant=40642530607177)
     Availability: Not Available
@@ -1937,7 +1532,7 @@
     Availability: Not Available
     Price: 14.990,00 $ CLP
 - [Traje de Baño Volley Aqua Azul - Kaya Unite](https://kayaunite.com/products/traje-de-bano-volley-aqua-azul): Traje de Baño #Volley clásico,  cómodo y relajado traje de baño elaborado de Algodón y Nylon, para brindarte comodidad y velocidad en su secado  al mejor estilo Kaya Unite.
-  Updated: 2026-11-30T22:25:10Z
+  Updated: 2026-12-07T19:25:28Z
   Vendor: Kaya Unite
   Product Type: Traje de Baño
   Availability: Available
@@ -1960,38 +1555,14 @@
   - [Azul / XXL](https://kayaunite.com/products/traje-de-bano-volley-aqua-azul?variant=40642539552841)
     Availability: Not Available
     Price: 14.990,00 $ CLP
-- [Traje de Baño Short Volley Nylon Beats Hombre Morado - Kaya Unite](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-beats-hombre-morado): ¡Viste tu Short Volley con envío gratis! Por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo para el agua sin costos extra.
-  Updated: 2026-11-30T22:25:11Z
-  Vendor: Kaya Unite
-  Product Type: Traje de Baño
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/603M24S07PUR.jpg?v=1700171961
-  - [Morado / XS](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-beats-hombre-morado?variant=40711432077385)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Morado / S](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-beats-hombre-morado?variant=40711432011849)
-    Availability: Available
-    Price: 14.990,00 $ CLP
-  - [Morado / M](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-beats-hombre-morado?variant=40711431979081)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Morado / L](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-beats-hombre-morado?variant=40711431946313)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Morado / XL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-beats-hombre-morado?variant=40711432044617)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Morado / XXL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-beats-hombre-morado?variant=40711432110153)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
 - [Guayabera Garden Negra - Kaya Unite](https://kayaunite.com/products/guayabera-garden-negro): Guayabera full stamp de calce relajado y con toda la frescura y comodidad que mereces. Con el mejor estilo Kaya, te invitamos a unirte en la búsqueda por el balance en nuestra vida y con la naturaleza.
-  Updated: 2026-11-28T11:19:11Z
+  Updated: 2026-12-07T19:25:29Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/400M24S06BLA_f6849cff-2142-4944-9fc5-ff42ddcbf895.jpg?v=1700150705
   - [Negro / XS](https://kayaunite.com/products/guayabera-garden-negro?variant=40711464976457)
-    Availability: Available
+    Availability: Not Available
     Price: 18.490,00 $ CLP
   - [Negro / S](https://kayaunite.com/products/guayabera-garden-negro?variant=40711464910921)
     Availability: Available
@@ -2009,7 +1580,7 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Bloom Hombre Pink - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-bloom-hombre-pink): Disfruta el confort de la Camisa Dull Diseño. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-28T11:19:06Z
+  Updated: 2026-12-07T19:25:29Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
@@ -2033,7 +1604,7 @@
     Availability: Available
     Price: 18.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Jungle Hombre Peach - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-jungle-hombre-peach): Contáctanos y recibe atención personalizada sobre tu Camisa Manga Corta. Resolvemos tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-29T13:14:36Z
+  Updated: 2026-12-07T19:25:30Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
@@ -2042,7 +1613,7 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
   - [Naranjo / S](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-jungle-hombre-peach?variant=40711466582089)
-    Availability: Available
+    Availability: Not Available
     Price: 18.490,00 $ CLP
   - [Naranjo / M](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-jungle-hombre-peach?variant=40711466516553)
     Availability: Not Available
@@ -2057,31 +1628,31 @@
     Availability: Available
     Price: 18.490,00 $ CLP
 - [Camisa Diseño Manga Corta Rayón Slowlife Hombre Ocre - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-slowlife-hombre-ocre): Contáctanos y recibe atención personalizada sobre tu Camisa Manga Corta. Resolvemos tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T13:22:50Z
+  Updated: 2026-12-07T19:25:30Z
   Vendor: Kaya Unite
   Product Type: Guayabera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/400M24S10OCR.jpg?v=1700150188
   - [Ocre / XS](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-slowlife-hombre-ocre?variant=40711472644169)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Ocre / S](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-slowlife-hombre-ocre?variant=40711472578633)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Ocre / M](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-slowlife-hombre-ocre?variant=40711472545865)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Ocre / L](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-slowlife-hombre-ocre?variant=40711472513097)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Ocre / XL](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-slowlife-hombre-ocre?variant=40711472611401)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
   - [Ocre / XXL](https://kayaunite.com/products/camisa-diseno-manga-corta-rayon-slowlife-hombre-ocre?variant=40711472676937)
     Availability: Available
-    Price: 19.990,00 $ CLP
+    Price: 18.490,00 $ CLP
 - [Camisa Clásica Manga Corta Lino Solid Hombre Ginger - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-corta-lino-solid-hombre-ginger): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en tu Camisa con Lino. ¡Súmate al cambio con Kaya Unite!
-  Updated: 2026-11-28T11:12:57Z
+  Updated: 2026-12-08T06:02:10Z
   Vendor: Kaya Unite
   Product Type: Camisa
   Availability: Available
@@ -2090,7 +1661,7 @@
     Availability: Available
     Price: 22.490,00 $ CLP
   - [Naranjo / S](https://kayaunite.com/products/camisa-clasica-manga-corta-lino-solid-hombre-ginger?variant=40711477854281)
-    Availability: Available
+    Availability: Not Available
     Price: 22.490,00 $ CLP
   - [Naranjo / M](https://kayaunite.com/products/camisa-clasica-manga-corta-lino-solid-hombre-ginger?variant=40711477821513)
     Availability: Not Available
@@ -2105,7 +1676,7 @@
     Availability: Not Available
     Price: 22.490,00 $ CLP
 - [Traje de Baño Boardshort Nylon Solid Hombre Sand - Kaya Unite](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-solid-hombre-sand): Compra tu Boardshort sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple y rápido.
-  Updated: 2026-11-30T22:25:12Z
+  Updated: 2026-12-09T00:20:51Z
   Vendor: Kaya Unite
   Product Type: Traje de Baño
   Availability: Available
@@ -2126,10 +1697,34 @@
     Availability: Available
     Price: 17.490,00 $ CLP
   - [Arena / XXL](https://kayaunite.com/products/traje-de-bano-boardshort-nylon-solid-hombre-sand?variant=40711486570569)
-    Availability: Available
+    Availability: Not Available
     Price: 17.490,00 $ CLP
+- [Short Lino Solid Hombre Gris - Kaya Unite](https://kayaunite.com/products/short-lino-solid-hombre-gris): No importa dónde estés, tus Shorts de Lino llegan a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
+  Updated: 2026-12-08T06:08:35Z
+  Vendor: Kaya Unite
+  Product Type: Short
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/604M24S10GST.jpg?v=1700081389
+  - [Gris / XS](https://kayaunite.com/products/short-lino-solid-hombre-gris?variant=40711488340041)
+    Availability: Not Available
+    Price: 22.490,00 $ CLP
+  - [Gris / S](https://kayaunite.com/products/short-lino-solid-hombre-gris?variant=40711488274505)
+    Availability: Not Available
+    Price: 22.490,00 $ CLP
+  - [Gris / M](https://kayaunite.com/products/short-lino-solid-hombre-gris?variant=40711488241737)
+    Availability: Not Available
+    Price: 22.490,00 $ CLP
+  - [Gris / L](https://kayaunite.com/products/short-lino-solid-hombre-gris?variant=40711488208969)
+    Availability: Not Available
+    Price: 22.490,00 $ CLP
+  - [Gris / XL](https://kayaunite.com/products/short-lino-solid-hombre-gris?variant=40711488307273)
+    Availability: Available
+    Price: 22.490,00 $ CLP
+  - [Gris / XXL](https://kayaunite.com/products/short-lino-solid-hombre-gris?variant=40711488372809)
+    Availability: Not Available
+    Price: 22.490,00 $ CLP
 - [Camisa Clásica Manga Corta Algodón Solid Hombre Lila - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-solid-hombre-lila): No importa dónde estés, tu Camisa Clásica llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-28T11:12:57Z
+  Updated: 2026-12-07T19:25:31Z
   Vendor: Kaya Unite
   Product Type: Camisa
   Availability: Available
@@ -2153,7 +1748,7 @@
     Availability: Not Available
     Price: 18.490,00 $ CLP
 - [Short Nylon Híbrido Multiuso Solid Hombre Sand - Kaya Unite](https://kayaunite.com/products/short-nylon-hibrido-multiuso-solid-hombre-sand): ¡Viste Kaya Unite con envío gratis! Compra tus Shorts y por pedidos sobre $59.990, nosotros pagamos el despacho.
-  Updated: 2026-11-28T18:00:54Z
+  Updated: 2026-12-07T19:25:32Z
   Vendor: Kaya Unite
   Product Type: Short
   Availability: Available
@@ -2165,7 +1760,7 @@
     Availability: Available
     Price: 19.990,00 $ CLP
   - [Ocre / M](https://kayaunite.com/products/short-nylon-hibrido-multiuso-solid-hombre-sand?variant=40717436518473)
-    Availability: Not Available
+    Availability: Available
     Price: 19.990,00 $ CLP
   - [Ocre / L](https://kayaunite.com/products/short-nylon-hibrido-multiuso-solid-hombre-sand?variant=40717436485705)
     Availability: Not Available
@@ -2174,10 +1769,10 @@
     Availability: Not Available
     Price: 19.990,00 $ CLP
   - [Ocre / XXL](https://kayaunite.com/products/short-nylon-hibrido-multiuso-solid-hombre-sand?variant=40717436649545)
-    Availability: Not Available
+    Availability: Available
     Price: 19.990,00 $ CLP
 - [Pantalón Recto Nylon Rockers Heavy Hombre Sand - Kaya Unite](https://kayaunite.com/products/pantalon-recto-nylon-rockers-heavy-hombre-sand): Si la talla de tu Pantalón no es la correcta, no te preocupes: tienes 90 días para cambios garantizados en Kaya Unite.
-  Updated: 2026-11-28T23:29:59Z
+  Updated: 2026-12-07T19:25:32Z
   Vendor: Kaya Unite
   Product Type: Pantalones
   Availability: Available
@@ -2200,56 +1795,32 @@
   - [Arena / 48 / XXL](https://kayaunite.com/products/pantalon-recto-nylon-rockers-heavy-hombre-sand?variant=40717437894729)
     Availability: Not Available
     Price: 24.990,00 $ CLP
-- [Traje de Baño Short Volley Nylon Drip Hombre Lila - Kaya Unite](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-drip-hombre-lila): ¡Viste tu Short Volley con envío gratis! Por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo para el agua sin costos extra.
-  Updated: 2026-11-30T22:25:12Z
-  Vendor: Kaya Unite
-  Product Type: Traje de Baño
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/IMG_2423.jpg?v=1704728719
-  - [Lila / XS](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-drip-hombre-lila?variant=40745631088713)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / S](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-drip-hombre-lila?variant=40745631023177)
-    Availability: Available
-    Price: 14.990,00 $ CLP
-  - [Lila / M](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-drip-hombre-lila?variant=40745630990409)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / L](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-drip-hombre-lila?variant=40745630957641)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / XL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-drip-hombre-lila?variant=40745631055945)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
-  - [Lila / XXL](https://kayaunite.com/products/traje-de-bano-short-volley-nylon-drip-hombre-lila?variant=40745631121481)
-    Availability: Not Available
-    Price: 14.990,00 $ CLP
 - [Polera Sin Mangas Algodón Fun Hombre Negra - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-fun-hombre-negra): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:16:23Z
+  Updated: 2026-12-07T19:25:32Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/KAYAUNITEVERANO230388-173alta.jpg?v=1701804785
   - [Negro / XS](https://kayaunite.com/products/polera-sin-mangas-algodon-fun-hombre-negra?variant=40745642852425)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / S](https://kayaunite.com/products/polera-sin-mangas-algodon-fun-hombre-negra?variant=40745642786889)
     Availability: Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / M](https://kayaunite.com/products/polera-sin-mangas-algodon-fun-hombre-negra?variant=40745642754121)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / L](https://kayaunite.com/products/polera-sin-mangas-algodon-fun-hombre-negra?variant=40745642721353)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / XL](https://kayaunite.com/products/polera-sin-mangas-algodon-fun-hombre-negra?variant=40745642819657)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Negro / XXL](https://kayaunite.com/products/polera-sin-mangas-algodon-fun-hombre-negra?variant=40745642885193)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
 - [Polera Sin Mangas Algodón Mini Groovy Hombre Blanca - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-mini-groovy-hombre-blanca): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-07T19:25:32Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -2273,7 +1844,7 @@
     Availability: Available
     Price: 12.990,00 $ CLP
 - [Polera Sin Mangas Algodón Groovy Hombre Pink - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-groovy-hombre-pink): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:13Z
+  Updated: 2026-12-07T19:25:32Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -2297,7 +1868,7 @@
     Availability: Available
     Price: 12.990,00 $ CLP
 - [Polera Sin Mangas Algodón Groovy Hombre Lila - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-groovy-hombre-lila): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:13Z
+  Updated: 2026-12-07T19:25:33Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -2321,31 +1892,31 @@
     Availability: Available
     Price: 12.990,00 $ CLP
 - [Polera Sin Mangas Algodón Trippy Hombre Rosa - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-trippy-hombre-rosa): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:16:16Z
+  Updated: 2026-12-07T19:25:33Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/KAYAUNITEVERANO230394-177alta.jpg?v=1701805125
   - [Rosado / XS](https://kayaunite.com/products/polera-sin-mangas-algodon-trippy-hombre-rosa?variant=40745660481609)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Rosado / S](https://kayaunite.com/products/polera-sin-mangas-algodon-trippy-hombre-rosa?variant=40745660416073)
     Availability: Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Rosado / M](https://kayaunite.com/products/polera-sin-mangas-algodon-trippy-hombre-rosa?variant=40745660383305)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Rosado / L](https://kayaunite.com/products/polera-sin-mangas-algodon-trippy-hombre-rosa?variant=40745660350537)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Rosado / XL](https://kayaunite.com/products/polera-sin-mangas-algodon-trippy-hombre-rosa?variant=40745660448841)
     Availability: Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Rosado / XXL](https://kayaunite.com/products/polera-sin-mangas-algodon-trippy-hombre-rosa?variant=40745660514377)
     Availability: Not Available
-    Price: 8990,00 $ CLP
+    Price: 9990,00 $ CLP
 - [Polera Sin Mangas Algodón Outline Hombre Verde - Kaya Unite](https://kayaunite.com/products/polera-sin-mangas-algodon-outline-hombre-verde): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:13Z
+  Updated: 2026-12-07T19:25:33Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -2369,143 +1940,129 @@
     Availability: Available
     Price: 12.990,00 $ CLP
 - [Neceser Nylon Solid Lila - Kaya Unite](https://kayaunite.com/products/neceser-nylon-solid-lila): ¡Viste Kaya Unite con envío gratis! Compra tu Neceser y por pedidos sobre $59.990, nosotros pagamos el despacho.
-  Updated: 2026-11-28T11:19:21Z
+  Updated: 2026-12-08T11:03:29Z
   Vendor: Kaya Unite
   Product Type: Neceser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/705m24s13lil.jpg?v=1767811731
   Price: 15.990,00 $ CLP
 - [Mochila Nomade Rasta 23L Negro - Kaya Unite](https://kayaunite.com/products/mochila-nomade-rasta-23l-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Mochila Kaya Unite. Tú decides cómo y cuándo tenerla. ¡Cómprala ya!
-  Updated: 2026-11-30T20:38:36Z
+  Updated: 2026-12-07T19:25:34Z
   Vendor: Kaya Unite
   Product Type: Mochilas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/705m24s01bra.jpg?v=1732728659
-  Price: 39.990,00 $ CLP
+  Price: 47.990,00 $ CLP
 - [Mochila Nomade Puya 23L Verde - Kaya Unite](https://kayaunite.com/products/mochila-nomade-puya-23l-verde): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Mochila Kaya Unite. Tú decides cómo y cuándo tenerla. ¡Cómprala ya!
-  Updated: 2026-11-30T08:23:28Z
+  Updated: 2026-12-08T20:03:46Z
   Vendor: Kaya Unite
   Product Type: Mochilas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/705m24s02gre.jpg?v=1732728793
-  Price: 39.990,00 $ CLP
+  Price: 47.990,00 $ CLP
 - [Mochila Roll Solid 19L Azul - Kaya Unite](https://kayaunite.com/products/mochila-roll-solid-19l-azul): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Mochila Kaya Unite. Tú decides cómo y cuándo tenerla. ¡Cómprala ya!
-  Updated: 2026-11-24T17:23:04Z
+  Updated: 2026-12-07T19:25:34Z
   Vendor: Kaya Unite
   Product Type: Mochilas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/705m24s04blu.jpg?v=1732728914
   Price: 31.990,00 $ CLP
 - [Gorro Jockey Nylon Jockey Dry Bone - Kaya Unite](https://kayaunite.com/products/gorro-jockey-nylon-jockey-dry-bone): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-07T19:25:34Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w01bon.jpg?v=1732733928
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Nylon Jockey Dry Teal - Kaya Unite](https://kayaunite.com/products/gorro-jockey-nylon-jockey-dry-teal): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:15Z
+  Updated: 2026-12-07T19:25:34Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w02tel_3.jpg?v=1732734035
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Nylon Jockey Dry Negro - Kaya Unite](https://kayaunite.com/products/gorro-jockey-nylon-jockey-dry-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:16Z
+  Updated: 2026-12-07T19:25:35Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w03bla.jpg?v=1732734728
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Algodón Trucker Lechuza Carbón - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-lechuza-carbon): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:16Z
+  Updated: 2026-12-08T15:22:17Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w04cha.jpg?v=1732734840
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Algodón Trucker Buho Bone - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-buho-bone): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-07T19:25:35Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w05bon.jpg?v=1732734938
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Algodón Trucker Logo Negro - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-logo-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-07T19:25:35Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w07bla.jpg?v=1732735112
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Algodón Trucker Logo Camel - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-logo-camel): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-08T15:00:31Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w08cam.jpg?v=1732735183
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Algodón Trucker 7 Tazas Negro - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-7-tazas-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-07T19:25:36Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w09bla.jpg?v=1732735276
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Gorro Jockey Algodón Trucker Aysen Camel - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-aysen-camel): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-07T19:25:36Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w10cam.jpg?v=1732735364
-  Price: 14.990,00 $ CLP
-- [Gorro Jockey Algodón Trucker San Rafael Teal - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-san-rafael-teal): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:15Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w12tel.jpg?v=1732735701
-  Price: 14.990,00 $ CLP
-- [Gorro Jockey Algodón Trucker Earth Negro - Kaya Unite](https://kayaunite.com/products/gorro-jockey-algodon-trucker-earth-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:25:15Z
-  Vendor: Kaya Unite
-  Product Type: Gorros
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w14bla.jpg?v=1732735817
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Cap New Classic Fishin Camel - Kaya Unite](https://kayaunite.com/products/cap-new-classic-fishin-camel): Cap Five Panel con visera curva elaborado en 100% Algodón.
-  Updated: 2026-11-30T22:25:15Z
+  Updated: 2026-12-07T19:25:37Z
   Vendor: Kaya Unite
   Product Type: Gorros
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501m24w18cam.jpg?v=1732736057
-  Price: 14.990,00 $ CLP
+  Price: 19.990,00 $ CLP
 - [Polera Manga Larga Diseño Algodón Orgánico Simpson Hombre Navy - Kaya Unite](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-simpson-hombre-navy): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada Polera Oversize. ¡Súmate al cambio con Kaya Unite!
-  Updated: 2026-11-30T22:25:16Z
+  Updated: 2026-12-07T19:25:37Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/100M24W01DNV_1242.jpg?v=1711317727
   - [Navy / XS](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-simpson-hombre-navy?variant=40943520907337)
     Availability: Not Available
-    Price: 11.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Navy / S](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-simpson-hombre-navy?variant=40943520841801)
     Availability: Not Available
-    Price: 11.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Navy / M](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-simpson-hombre-navy?variant=40943520809033)
     Availability: Not Available
-    Price: 11.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Navy / L](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-simpson-hombre-navy?variant=40943520776265)
     Availability: Not Available
-    Price: 11.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Navy / XL](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-simpson-hombre-navy?variant=40943520874569)
     Availability: Not Available
-    Price: 11.990,00 $ CLP
+    Price: 9990,00 $ CLP
   - [Navy / XXL](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-simpson-hombre-navy?variant=40943520940105)
     Availability: Available
-    Price: 11.990,00 $ CLP
+    Price: 9990,00 $ CLP
 - [Polera Manga Larga Diseño Algodón Orgánico Huemul Hombre Azul - Kaya Unite](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-huemul-hombre-azul): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada Polera Oversize. ¡Súmate al cambio con Kaya Unite!
-  Updated: 2026-11-25T16:44:55Z
+  Updated: 2026-12-07T19:25:37Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -2528,32 +2085,8 @@
   - [Celeste / XXL](https://kayaunite.com/products/polera-manga-larga-diseno-algodon-organico-huemul-hombre-azul?variant=40943521529929)
     Availability: Available
     Price: 9990,00 $ CLP
-- [Primera Capa Pampa Negra - Kaya Unite](https://kayaunite.com/products/primera-capa-pampa-negra): 0
-  Updated: 2026-11-28T11:19:21Z
-  Vendor: Kaya Unite
-  Product Type: Primera Capa
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/100M24W09BLA_0548_1.jpg?v=1712878446
-  - [Negro / XS](https://kayaunite.com/products/primera-capa-pampa-negra?variant=41089927446601)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-  - [Negro / S](https://kayaunite.com/products/primera-capa-pampa-negra?variant=41089927381065)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-  - [Negro / M](https://kayaunite.com/products/primera-capa-pampa-negra?variant=41089927348297)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-  - [Negro / L](https://kayaunite.com/products/primera-capa-pampa-negra?variant=41089927315529)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-  - [Negro / XL](https://kayaunite.com/products/primera-capa-pampa-negra?variant=41089927413833)
-    Availability: Not Available
-    Price: 11.996,00 $ CLP
-  - [Negro / XXL](https://kayaunite.com/products/primera-capa-pampa-negra?variant=41089927479369)
-    Availability: Available
-    Price: 11.996,00 $ CLP
 - [Parka Yagan Solid Hombre Navy - Kaya Unite](https://kayaunite.com/products/parka-yagan-solid-hombre-navy): Llévate tu Parka favorita y paga hasta en 6 cuotas precio contado. Estilo y protección técnica al alcance de todos en Kaya Unite.
-  Updated: 2026-11-24T22:54:09Z
+  Updated: 2026-12-07T19:25:38Z
   Vendor: Kaya Unite
   Product Type: Parka
   Availability: Available
@@ -2577,7 +2110,7 @@
     Availability: Not Available
     Price: 29.990,00 $ CLP
 - [Parka Yagan Solid Hombre Mostaza - Kaya Unite](https://kayaunite.com/products/parka-yagan-solid-hombre-mostaza): Llévate tu Parka favorita y paga hasta en 6 cuotas precio contado. Estilo y protección técnica al alcance de todos en Kaya Unite.
-  Updated: 2026-11-28T11:13:02Z
+  Updated: 2026-12-07T19:25:38Z
   Vendor: Kaya Unite
   Product Type: Parka
   Availability: Available
@@ -2601,7 +2134,7 @@
     Availability: Available
     Price: 29.990,00 $ CLP
 - [Parka Yagan Solid Hombre Gris - Kaya Unite](https://kayaunite.com/products/parka-yagan-solid-hombre-gris): Llévate tu Parka favorita y paga hasta en 6 cuotas precio contado. Estilo y protección técnica al alcance de todos en Kaya Unite.
-  Updated: 2026-11-28T11:13:02Z
+  Updated: 2026-12-07T19:25:38Z
   Vendor: Kaya Unite
   Product Type: Parka
   Availability: Available
@@ -2625,13 +2158,13 @@
     Availability: Available
     Price: 29.990,00 $ CLP
 - [Chiporro Con Cierre Hood Carpintero Hombre Acero - Kaya Unite](https://kayaunite.com/products/chiporro-con-cierre-hood-carpintero-hombre-acero): Llévate tu Chiporro con Cierre y paga hasta en 6 cuotas precio contado. Abrigo consciente al alcance de todos en Kaya Unite.
-  Updated: 2026-11-28T11:19:06Z
+  Updated: 2026-12-08T06:05:03Z
   Vendor: Kaya Unite
   Product Type: Chiporro
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/303M24W07ACE_cd6e4a38-c988-4382-9807-9688f23e459b.jpg?v=1727462201
   - [Gris / XS](https://kayaunite.com/products/chiporro-con-cierre-hood-carpintero-hombre-acero?variant=41226139729993)
-    Availability: Available
+    Availability: Not Available
     Price: 29.990,00 $ CLP
   - [Gris / S](https://kayaunite.com/products/chiporro-con-cierre-hood-carpintero-hombre-acero?variant=41226139664457)
     Availability: Available
@@ -2648,32 +2181,8 @@
   - [Gris / XXL](https://kayaunite.com/products/chiporro-con-cierre-hood-carpintero-hombre-acero?variant=41226139762761)
     Availability: Not Available
     Price: 29.990,00 $ CLP
-- [Chiporro Con Cierre Hood Andes Hombre Beige - Kaya Unite](https://kayaunite.com/products/chiporro-con-cierre-hood-andes-hombre-beige): Llévate tu Chiporro con Cierre y paga hasta en 6 cuotas precio contado. Abrigo consciente al alcance de todos en Kaya Unite.
-  Updated: 2026-11-28T11:19:21Z
-  Vendor: Kaya Unite
-  Product Type: Chiporro
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/303M24W08BEI.jpg?v=1727462375
-  - [Crema / Arena / XS](https://kayaunite.com/products/chiporro-con-cierre-hood-andes-hombre-beige?variant=41226139926601)
-    Availability: Not Available
-    Price: 23.996,00 $ CLP
-  - [Crema / Arena / S](https://kayaunite.com/products/chiporro-con-cierre-hood-andes-hombre-beige?variant=41226139861065)
-    Availability: Not Available
-    Price: 23.996,00 $ CLP
-  - [Crema / Arena / M](https://kayaunite.com/products/chiporro-con-cierre-hood-andes-hombre-beige?variant=41226139828297)
-    Availability: Not Available
-    Price: 23.996,00 $ CLP
-  - [Crema / Arena / L](https://kayaunite.com/products/chiporro-con-cierre-hood-andes-hombre-beige?variant=41226139795529)
-    Availability: Not Available
-    Price: 23.996,00 $ CLP
-  - [Crema / Arena / XL](https://kayaunite.com/products/chiporro-con-cierre-hood-andes-hombre-beige?variant=41226139893833)
-    Availability: Not Available
-    Price: 23.996,00 $ CLP
-  - [Crema / Arena / XXL](https://kayaunite.com/products/chiporro-con-cierre-hood-andes-hombre-beige?variant=41226139959369)
-    Availability: Available
-    Price: 23.996,00 $ CLP
 - [Polera Clásica Algodón Daily Hombre Negra - Kaya Unite](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-negra-1): ¡Viste Kaya Unite con envío gratis! Compra tu Polera Clásica de hombre y por pedidos sobre $59.990, nosotros pagamos el despacho.
-  Updated: 2026-12-01T00:11:44Z
+  Updated: 2026-12-07T19:25:39Z
   Vendor: Kaya Unite
   Product Type: Polera
   Availability: Available
@@ -2694,110 +2203,597 @@
     Availability: Not Available
     Price: 9990,00 $ CLP
   - [Blanco / XXL](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-negra-1?variant=41317808308297)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+- [Polera Clásica Algodón Daily Hombre Verde Claro - Kaya Unite](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-verde-claro): ¡Viste Kaya Unite con envío gratis! Compra tu Polera Clásica de hombre y por pedidos sobre $59.990, nosotros pagamos el despacho.
+  Updated: 2026-12-07T19:25:39Z
+  Vendor: Kaya Unite
+  Product Type: Polera
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/100M24W12SFG_1388.jpg?v=1715114696
+  - [Verde / XS](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-verde-claro?variant=41317808865353)
     Availability: Available
     Price: 9990,00 $ CLP
-[List Continued](https://kayaunite.com/a/llms-agent/llms.txt?shop=kaya-unite.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3MTY2MjUyNTgwOTM3LCJsYXN0X3ZhbHVlIjoiNzE2NjI1MjU4MDkzNyJ9)
+  - [Verde / S](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-verde-claro?variant=41317808799817)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Verde / M](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-verde-claro?variant=41317808767049)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Verde / L](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-verde-claro?variant=41317808734281)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Verde / XL](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-verde-claro?variant=41317808832585)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Verde / XXL](https://kayaunite.com/products/polera-clasica-algodon-daily-hombre-verde-claro?variant=41317808898121)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+- [Polera Manga Larga Clásica Algodón Daily Hombre Negra - Kaya Unite](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-negra-1): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Polera Manga Larga. Tú decides cómo y cuándo tener tu nuevo outfit. ¡Cómpralo ya!
+  Updated: 2026-12-07T19:25:40Z
+  Vendor: Kaya Unite
+  Product Type: Polera
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/100M24W05BLA_1180.jpg?v=1715114492
+  - [Negro / XS](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-negra-1?variant=41317811454025)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Negro / S](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-negra-1?variant=41317811388489)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Negro / M](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-negra-1?variant=41317811355721)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Negro / L](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-negra-1?variant=41317811322953)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Negro / XL](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-negra-1?variant=41317811421257)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Negro / XXL](https://kayaunite.com/products/polera-manga-larga-clasica-algodon-daily-hombre-negra-1?variant=41317811486793)
+    Availability: Available
+    Price: 9990,00 $ CLP
+- [Chiporro Con Cierre Hood Café Hombre Café - Kaya Unite](https://kayaunite.com/products/chiporro-con-cierre-hood-cafe-hombre-cafe): Llévate tu Chiporro con Cierre y paga hasta en 6 cuotas precio contado. Abrigo consciente al alcance de todos en Kaya Unite.
+  Updated: 2026-12-07T19:25:41Z
+  Vendor: Kaya Unite
+  Product Type: Chiporro
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/303M24W07BRO2.jpg?v=1727462261
+  - [Café / XS](https://kayaunite.com/products/chiporro-con-cierre-hood-cafe-hombre-cafe?variant=41496426020937)
+    Availability: Not Available
+    Price: 29.990,00 $ CLP
+  - [Café / S](https://kayaunite.com/products/chiporro-con-cierre-hood-cafe-hombre-cafe?variant=41496425955401)
+    Availability: Available
+    Price: 29.990,00 $ CLP
+  - [Café / M](https://kayaunite.com/products/chiporro-con-cierre-hood-cafe-hombre-cafe?variant=41496425922633)
+    Availability: Available
+    Price: 29.990,00 $ CLP
+  - [Café / L](https://kayaunite.com/products/chiporro-con-cierre-hood-cafe-hombre-cafe?variant=41496425889865)
+    Availability: Not Available
+    Price: 29.990,00 $ CLP
+  - [Café / XL](https://kayaunite.com/products/chiporro-con-cierre-hood-cafe-hombre-cafe?variant=41496425988169)
+    Availability: Not Available
+    Price: 29.990,00 $ CLP
+  - [Café / XXL](https://kayaunite.com/products/chiporro-con-cierre-hood-cafe-hombre-cafe?variant=41496426053705)
+    Availability: Available
+    Price: 29.990,00 $ CLP
+- [Pantalón Slim Algodón Daily Hombre Negro - Kaya Unite](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-negro-1): Kaya Unite: Pantalones Slim para hombre. Disfruta envío gratis desde $59.990, cambios fáciles desde casa y despacho a todo Chile.
+  Updated: 2026-12-07T19:25:41Z
+  Vendor: Kaya Unite
+  Product Type: Pantalones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/601M24W04BLA.jpg?v=1718050715
+  - [Negro / 40 / S](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-negro-1?variant=41507732848713)
+    Availability: Available
+    Price: 17.990,00 $ CLP
+  - [Negro / 42 / M](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-negro-1?variant=41507732881481)
+    Availability: Not Available
+    Price: 17.990,00 $ CLP
+  - [Negro / 44 / L](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-negro-1?variant=41507732914249)
+    Availability: Not Available
+    Price: 17.990,00 $ CLP
+  - [Negro / 46 / XL](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-negro-1?variant=41507732947017)
+    Availability: Available
+    Price: 17.990,00 $ CLP
+- [Pantalón Slim Algodón Daily Hombre Camel - Kaya Unite](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-camel): Kaya Unite: Pantalones Slim para hombre. Disfruta envío gratis desde $59.990, cambios fáciles desde casa y despacho a todo Chile.
+  Updated: 2026-12-07T19:25:41Z
+  Vendor: Kaya Unite
+  Product Type: Pantalones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/501M24W06CAM1_1.jpg?v=1718050779
+  - [Camel / 40 / S](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-camel?variant=41507732979785)
+    Availability: Available
+    Price: 17.990,00 $ CLP
+  - [Camel / 42 / M](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-camel?variant=41507733012553)
+    Availability: Not Available
+    Price: 17.990,00 $ CLP
+  - [Camel / 44 / L](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-camel?variant=41507733045321)
+    Availability: Not Available
+    Price: 17.990,00 $ CLP
+  - [Camel / 46 / XL](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-camel?variant=41507733078089)
+    Availability: Available
+    Price: 17.990,00 $ CLP
+- [Pantalón Slim Algodón Daily Hombre Navy - Kaya Unite](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-navy-1): Kaya Unite: Pantalones Slim para hombre. Disfruta envío gratis desde $59.990, cambios fáciles desde casa y despacho a todo Chile.
+  Updated: 2026-12-07T19:25:41Z
+  Vendor: Kaya Unite
+  Product Type: Pantalones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/601M24W05LNV1.jpg?v=1718050579
+  - [Celeste / 40 / S](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-navy-1?variant=41507733274697)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Celeste / 42 / M](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-navy-1?variant=41507733307465)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Celeste / 44 / L](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-navy-1?variant=41507733340233)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Celeste / 46 / XL](https://kayaunite.com/products/pantalon-slim-algodon-daily-hombre-navy-1?variant=41507733373001)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+- [Parka Aysen Autoempacable Hombre Negra - Kaya Unite](https://kayaunite.com/products/parka-aysen-autoempacable-hombre-negra): Llévate tu Parka favorita y paga hasta en 6 cuotas precio contado. Estilo y protección técnica al alcance de todos en Kaya Unite.
+  Updated: 2026-12-07T19:25:41Z
+  Vendor: Kaya Unite
+  Product Type: Parka
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/305M24W15BLA.jpg?v=1718052258
+  - [Negro / XS](https://kayaunite.com/products/parka-aysen-autoempacable-hombre-negra?variant=41507733536841)
+    Availability: Available
+    Price: 49.990,00 $ CLP
+  - [Negro / S](https://kayaunite.com/products/parka-aysen-autoempacable-hombre-negra?variant=41507733471305)
+    Availability: Available
+    Price: 49.990,00 $ CLP
+  - [Negro / M](https://kayaunite.com/products/parka-aysen-autoempacable-hombre-negra?variant=41507733438537)
+    Availability: Not Available
+    Price: 49.990,00 $ CLP
+  - [Negro / L](https://kayaunite.com/products/parka-aysen-autoempacable-hombre-negra?variant=41507733405769)
+    Availability: Not Available
+    Price: 49.990,00 $ CLP
+  - [Negro / XL](https://kayaunite.com/products/parka-aysen-autoempacable-hombre-negra?variant=41507733504073)
+    Availability: Not Available
+    Price: 49.990,00 $ CLP
+  - [Negro / XXL](https://kayaunite.com/products/parka-aysen-autoempacable-hombre-negra?variant=41507733569609)
+    Availability: Not Available
+    Price: 49.990,00 $ CLP
+- [Polerón Cuello Redondo Algodón Daily Hombre Gris - Kaya Unite](https://kayaunite.com/products/poleron-cuello-redondo-algodon-daily-hombre-gris): ¿Vives en Santiago? Recibe tu Polerón Cuello Redondo en 24 horas hábiles dentro de la RM. Entrega rápida para que no esperes ni un minuto más.
+  Updated: 2026-12-08T06:05:04Z
+  Vendor: Kaya Unite
+  Product Type: Polerón
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/302M24W02DKG.jpg?v=1718310294
+  - [Gris / XS](https://kayaunite.com/products/poleron-cuello-redondo-algodon-daily-hombre-gris?variant=41518189674569)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Gris / S](https://kayaunite.com/products/poleron-cuello-redondo-algodon-daily-hombre-gris?variant=41518189609033)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Gris / M](https://kayaunite.com/products/poleron-cuello-redondo-algodon-daily-hombre-gris?variant=41518189576265)
+    Availability: Not Available
+    Price: 19.990,00 $ CLP
+  - [Gris / L](https://kayaunite.com/products/poleron-cuello-redondo-algodon-daily-hombre-gris?variant=41518189543497)
+    Availability: Not Available
+    Price: 19.990,00 $ CLP
+  - [Gris / XL](https://kayaunite.com/products/poleron-cuello-redondo-algodon-daily-hombre-gris?variant=41518189641801)
+    Availability: Not Available
+    Price: 19.990,00 $ CLP
+  - [Gris / XXL](https://kayaunite.com/products/poleron-cuello-redondo-algodon-daily-hombre-gris?variant=41518189707337)
+    Availability: Not Available
+    Price: 19.990,00 $ CLP
+- [Chaqueta Desmontable Volcano 3 en 1 Hombre Negra - Kaya Unite](https://kayaunite.com/products/chaqueta-desmontable-volcano-3-en-1-hombre-negra-1): Llévate tu Chaqueta y paga hasta en 6 cuotas precio contado. Estilo duradero y consciente al alcance de todos.
+  Updated: 2026-12-07T19:25:42Z
+  Vendor: Kaya Unite
+  Product Type: Chaqueta
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/305M24W13BLA.jpg?v=1718651321
+  - [XS / Negro](https://kayaunite.com/products/chaqueta-desmontable-volcano-3-en-1-hombre-negra-1?variant=41528485118025)
+    Availability: Not Available
+    Price: 74.990,00 $ CLP
+  - [S / Negro](https://kayaunite.com/products/chaqueta-desmontable-volcano-3-en-1-hombre-negra-1?variant=41528485052489)
+    Availability: Available
+    Price: 74.990,00 $ CLP
+  - [M / Negro](https://kayaunite.com/products/chaqueta-desmontable-volcano-3-en-1-hombre-negra-1?variant=41528485019721)
+    Availability: Not Available
+    Price: 74.990,00 $ CLP
+  - [L / Negro](https://kayaunite.com/products/chaqueta-desmontable-volcano-3-en-1-hombre-negra-1?variant=41528484986953)
+    Availability: Not Available
+    Price: 74.990,00 $ CLP
+  - [XL / Negro](https://kayaunite.com/products/chaqueta-desmontable-volcano-3-en-1-hombre-negra-1?variant=41528485085257)
+    Availability: Not Available
+    Price: 74.990,00 $ CLP
+  - [XXL / Negro](https://kayaunite.com/products/chaqueta-desmontable-volcano-3-en-1-hombre-negra-1?variant=41528485150793)
+    Availability: Not Available
+    Price: 74.990,00 $ CLP
+- [Calcetines Largos Diseño Algodón No Bad Negro - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-algodon-no-bad-hombre-negro): ¡Kaya Unite con envío gratis por pedidos sobre $59.990! Combina y arma tus packs de Calcetines de Diseño y nosotros pagamos el despacho.
+  Updated: 2026-12-07T19:25:42Z
+  Vendor: Kaya Unite
+  Product Type: Calcetines
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/704M24W02BLA1.jpg?v=1730924862
+  Price: 7990,00 $ CLP
+- [Calcetines Largos Diseño Bamboo Unite Hombre Burdeo - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-bamboo-unite-hombre-burdeo): Viste con propósito desde los pies. Como Empresa B, garantizamos impacto positivo en cada par de Calcetines de Bamboo.
+  Updated: 2026-12-07T19:25:43Z
+  Vendor: Kaya Unite
+  Product Type: Calcetines
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/704M24W02BOR1.jpg?v=1730924826
+  Price: 7990,00 $ CLP
+- [Calcetines Largos Diseño Bamboo Earth Navy - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-bamboo-earth-hombre-navy): Viste con propósito desde los pies. Como Empresa B, garantizamos impacto positivo en cada par de Calcetines de Bamboo.
+  Updated: 2026-12-07T19:25:43Z
+  Vendor: Kaya Unite
+  Product Type: Calcetines
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/704M24W05NAV2.jpg?v=1730924590
+  Price: 7990,00 $ CLP
+- [Calcetines Largos Diseño Bamboo More Turquesa - Kaya Unite](https://kayaunite.com/products/calcetines-largos-diseno-bamboo-more-hombre-turquesa): Viste con propósito desde los pies. Como Empresa B, garantizamos impacto positivo en cada par de Calcetines de Bamboo.
+  Updated: 2026-12-08T20:48:25Z
+  Vendor: Kaya Unite
+  Product Type: Calcetines
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/704M24W07TUQ.jpg?v=1730924751
+  Price: 7990,00 $ CLP
+- [Gorro Beanie San Pedro Negro - Kaya Unite](https://kayaunite.com/products/gorro-beanie-san-pedro-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
+  Updated: 2026-12-07T19:25:44Z
+  Vendor: Kaya Unite
+  Product Type: Gorros
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/500M24W04BLA.jpg?v=1740404291
+  Price: 9990,00 $ CLP
+- [Gorro Beanie Buho Gris - Kaya Unite](https://kayaunite.com/products/gorro-beanie-buho-gris): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
+  Updated: 2026-12-07T19:25:44Z
+  Vendor: Kaya Unite
+  Product Type: Gorros
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/500M24W04LTG8.jpg?v=1740404331
+  Price: 9990,00 $ CLP
+- [Gorro Beanie San Rafael Negro - Kaya Unite](https://kayaunite.com/products/gorro-beanie-san-rafael-negro): ¿Lo quieres ahora? Elige despacho express o retira en tienda tu Jockey. Tú decides cómo y cuándo tener tu accesorio Kaya Unite. ¡Cómpralo ya!
+  Updated: 2026-12-07T19:25:44Z
+  Vendor: Kaya Unite
+  Product Type: Gorros
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/500M24W03BLA.jpg?v=1740404376
+  Price: 9990,00 $ CLP
+- [Camisa Clásica Manga Corta Algodón Hombre Grey - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-grey): Contáctanos y recibe atención personalizada sobre tu Camisa Manga Corta. Resolvemos tus dudas sobre tallas, materiales y despachos.
+  Updated: 2026-12-07T19:25:45Z
+  Vendor: Kaya Unite
+  Product Type: Camisa
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Eco__0008_Kaya-12-8-2024_-3695.jpg?v=1725033287
+  - [Gris / XS](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-grey?variant=41647805169737)
+    Availability: Available
+    Price: 14.790,00 $ CLP
+  - [Gris / S](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-grey?variant=41647805104201)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Gris / M](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-grey?variant=41647805071433)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Gris / L](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-grey?variant=41647805038665)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Gris / XL](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-grey?variant=41647805136969)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Gris / XXL](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-grey?variant=41647805202505)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+- [Camisa de Algodón Misty Azul - Kaya Unite](https://kayaunite.com/products/camisa-algodon-misty-azul): Nuevas camisas 100% Algodón! Cómodas y Frescas. Llegan para apañarte en toda ocasión este verano. Paseo de playa, tarde de cine, cena con la familia o junta con amigos, esta nueva integrante de la familia sin duda llega para quedarse.
+  Updated: 2026-12-07T19:25:45Z
+  Vendor: Kaya Unite
+  Product Type: Camisa
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Ecom__0109_Kaya-12-8-2024_-0381.jpg?v=1725033546
+  - [Azul / XS](https://kayaunite.com/products/camisa-algodon-misty-azul?variant=41647810314313)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+  - [Azul / S](https://kayaunite.com/products/camisa-algodon-misty-azul?variant=41647810248777)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+  - [Azul / M](https://kayaunite.com/products/camisa-algodon-misty-azul?variant=41647810216009)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+  - [Azul / L](https://kayaunite.com/products/camisa-algodon-misty-azul?variant=41647810183241)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+  - [Azul / XL](https://kayaunite.com/products/camisa-algodon-misty-azul?variant=41647810281545)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Azul / XXL](https://kayaunite.com/products/camisa-algodon-misty-azul?variant=41647810379849)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+- [Camisa Diseño Manga Corta Algodón Line Hombre Teal - Kaya Unite](https://kayaunite.com/products/camisa-diseno-manga-corta-algodon-line-hombre-teal): Disfruta el confort de la Camisa Dull Diseño. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
+  Updated: 2026-12-07T19:25:46Z
+  Vendor: Kaya Unite
+  Product Type: Camisa
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Ecom__0110_Kaya-12-8-2024_-0338.jpg?v=1725033593
+  - [Teal / XS](https://kayaunite.com/products/camisa-diseno-manga-corta-algodon-line-hombre-teal?variant=41647810641993)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Teal / S](https://kayaunite.com/products/camisa-diseno-manga-corta-algodon-line-hombre-teal?variant=41647810576457)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+  - [Teal / M](https://kayaunite.com/products/camisa-diseno-manga-corta-algodon-line-hombre-teal?variant=41647810543689)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Teal / L](https://kayaunite.com/products/camisa-diseno-manga-corta-algodon-line-hombre-teal?variant=41647810510921)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Teal / XL](https://kayaunite.com/products/camisa-diseno-manga-corta-algodon-line-hombre-teal?variant=41647810609225)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Teal / XXL](https://kayaunite.com/products/camisa-diseno-manga-corta-algodon-line-hombre-teal?variant=41647810674761)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+- [Camisa Clásica Manga Larga Algodón Hombre Sand - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-sand): Si la talla de tu Camisa Manga Larga no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
+  Updated: 2026-12-07T19:25:46Z
+  Vendor: Kaya Unite
+  Product Type: Camisa
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Eco__0020_Kaya-12-8-2024_-3540.jpg?v=1725033732
+  - [Crema / Arena / XS](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-sand?variant=41647811199049)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Crema / Arena / S](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-sand?variant=41647811133513)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Crema / Arena / M](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-sand?variant=41647811100745)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Crema / Arena / L](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-sand?variant=41647811067977)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Crema / Arena / XL](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-sand?variant=41647811166281)
+    Availability: Available
+    Price: 14.790,00 $ CLP
+  - [Crema / Arena / XXL](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-sand?variant=41647811231817)
+    Availability: Available
+    Price: 14.790,00 $ CLP
+- [Camisa Clásica Manga Larga Algodón Hombre Navy - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-navy): Si la talla de tu Camisa Manga Larga no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
+  Updated: 2026-12-08T06:05:02Z
+  Vendor: Kaya Unite
+  Product Type: Camisa
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Eco__0003_Kaya-12-8-2024_-3745.jpg?v=1725033687
+  - [Navy / XS](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-navy?variant=41647811657801)
+    Availability: Available
+    Price: 14.790,00 $ CLP
+  - [Navy / S](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-navy?variant=41647811592265)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Navy / M](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-navy?variant=41647811559497)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Navy / L](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-navy?variant=41647811526729)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Navy / XL](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-navy?variant=41647811625033)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+  - [Navy / XXL](https://kayaunite.com/products/camisa-clasica-manga-larga-algodon-hombre-navy?variant=41647811690569)
+    Availability: Not Available
+    Price: 14.790,00 $ CLP
+- [Camisa Clásica Manga Corta Algodón Hombre Black - Kaya Unite](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-black): Contáctanos y recibe atención personalizada sobre tu Camisa Manga Corta. Resolvemos tus dudas sobre tallas, materiales y despachos.
+  Updated: 2026-12-07T19:25:46Z
+  Vendor: Kaya Unite
+  Product Type: Camisa
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Eco__0004_Kaya-12-8-2024_-3731.jpg?v=1725033240
+  - [Negro / XS](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-black?variant=41647814049865)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+  - [Negro / S](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-black?variant=41647813984329)
+    Availability: Available
+    Price: 18.490,00 $ CLP
+  - [Negro / M](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-black?variant=41647813951561)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Negro / L](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-black?variant=41647813918793)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Negro / XL](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-black?variant=41647814017097)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+  - [Negro / XXL](https://kayaunite.com/products/camisa-clasica-manga-corta-algodon-hombre-black?variant=41647814082633)
+    Availability: Not Available
+    Price: 18.490,00 $ CLP
+- [Polar Medio Cierre Hood Hombre Black - Kaya Unite](https://kayaunite.com/products/polar-medio-cierre-hood-hombre-black): No importa dónde estés, tu Polar Medio Cierre llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
+  Updated: 2026-12-07T19:25:47Z
+  Vendor: Kaya Unite
+  Product Type: Polar
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/TSHIRT_FLEECE_BLACK_1_0062_Eco__0043_Kaya-12-8-2024_-3158.jpg?v=1738863771
+  - [Negro / XS](https://kayaunite.com/products/polar-medio-cierre-hood-hombre-black?variant=41664539820105)
+    Availability: Not Available
+    Price: 24.990,00 $ CLP
+  - [Negro / S](https://kayaunite.com/products/polar-medio-cierre-hood-hombre-black?variant=41664539754569)
+    Availability: Not Available
+    Price: 24.990,00 $ CLP
+  - [Negro / M](https://kayaunite.com/products/polar-medio-cierre-hood-hombre-black?variant=41664539721801)
+    Availability: Not Available
+    Price: 24.990,00 $ CLP
+  - [Negro / L](https://kayaunite.com/products/polar-medio-cierre-hood-hombre-black?variant=41664539689033)
+    Availability: Available
+    Price: 24.990,00 $ CLP
+  - [Negro / XL](https://kayaunite.com/products/polar-medio-cierre-hood-hombre-black?variant=41664539787337)
+    Availability: Not Available
+    Price: 24.990,00 $ CLP
+  - [Negro / XXL](https://kayaunite.com/products/polar-medio-cierre-hood-hombre-black?variant=41664539852873)
+    Availability: Not Available
+    Price: 24.990,00 $ CLP
+- [Pantalón Desmontable Recto Nylon Hiker Hombre Negro - Kaya Unite](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-negro): Si la talla de tu Pantalón no es la correcta, no te preocupes: tienes 90 días para cambios garantizados en Kaya Unite.
+  Updated: 2026-12-07T19:25:47Z
+  Vendor: Kaya Unite
+  Product Type: Pantalones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Eco__0063_Kaya-12-8-2024_-2925_f9bdf61d-4a35-4fa1-985d-dd337791b2b7.jpg?v=1726146256
+  - [Black / 38 / XS](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-negro?variant=41664540016713)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Black / 40 / S](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-negro?variant=41664539951177)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Black / 42 / M](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-negro?variant=41664539918409)
+    Availability: Not Available
+    Price: 19.990,00 $ CLP
+  - [Black / 44 / L](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-negro?variant=41664539885641)
+    Availability: Not Available
+    Price: 19.990,00 $ CLP
+  - [Black / 46 / XL](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-negro?variant=41664539983945)
+    Availability: Available
+    Price: 19.990,00 $ CLP
+  - [Black / 48 / XXL](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-negro?variant=41664540049481)
+    Availability: Not Available
+    Price: 19.990,00 $ CLP
+- [Pantalón Desmontable Recto Nylon Hiker Hombre Sand - Kaya Unite](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-sand): Si la talla de tu Pantalón no es la correcta, no te preocupes: tienes 90 días para cambios garantizados en Kaya Unite.
+  Updated: 2026-12-08T06:03:10Z
+  Vendor: Kaya Unite
+  Product Type: Pantalones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Eco__0068_Kaya-12-8-2024_-2894_837560e3-70f4-48c7-a840-7ead8d1d3ddb.jpg?v=1726146463
+  - [Beige / 38 / XS](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-sand?variant=41664540213321)
+    Availability: Available
+    Price: 17.490,00 $ CLP
+  - [Beige / 40 / S](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-sand?variant=41664540147785)
+    Availability: Available
+    Price: 17.490,00 $ CLP
+  - [Beige / 42 / M](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-sand?variant=41664540115017)
+    Availability: Not Available
+    Price: 17.490,00 $ CLP
+  - [Beige / 44 / L](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-sand?variant=41664540082249)
+    Availability: Available
+    Price: 17.490,00 $ CLP
+  - [Beige / 46 / XL](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-sand?variant=41664540180553)
+    Availability: Available
+    Price: 17.490,00 $ CLP
+  - [Beige / 48 / XXL](https://kayaunite.com/products/pantalon-desmontable-recto-nylon-hiker-hombre-sand?variant=41664540246089)
+    Availability: Available
+    Price: 17.490,00 $ CLP
+- [Polera Diseño Algodón Bone Hombre Blanca - Kaya Unite](https://kayaunite.com/products/polera-diseno-algodon-bone-hombre-blanca): Kaya Unite: Moda para Hombre. Disfruta envío gratis desde $59.990 en tu Polera con Diseño, cambios fáciles y despacho a todo Chile.
+  Updated: 2026-12-07T19:25:47Z
+  Vendor: Kaya Unite
+  Product Type: Polera
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0048/0162/6185/files/Ecom__0063_Kaya-12-8-2024_-1196.jpg?v=1726147339
+  - [Blanco / XS](https://kayaunite.com/products/polera-diseno-algodon-bone-hombre-blanca?variant=41678507311177)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Blanco / S](https://kayaunite.com/products/polera-diseno-algodon-bone-hombre-blanca?variant=41678507245641)
+    Availability: Available
+    Price: 9990,00 $ CLP
+  - [Blanco / M](https://kayaunite.com/products/polera-diseno-algodon-bone-hombre-blanca?variant=41678507212873)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Blanco / L](https://kayaunite.com/products/polera-diseno-algodon-bone-hombre-blanca?variant=41678507180105)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Blanco / XL](https://kayaunite.com/products/polera-diseno-algodon-bone-hombre-blanca?variant=41678507278409)
+    Availability: Not Available
+    Price: 9990,00 $ CLP
+  - [Blanco / XXL](https://kayaunite.com/products/polera-diseno-algodon-bone-hombre-blanca?variant=41678507343945)
+    Availability: Available
+    Price: 9990,00 $ CLP
+[List Continued](https://kayaunite.com/a/llms-agent/llms.txt?shop=kaya-unite.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3MzEyMTcyNjc5MjQxLCJsYXN0X3ZhbHVlIjoiNzMxMjE3MjY3OTI0MSJ9)
 
 ## Collections
 
 - [Hombre](https://kayaunite.com/collections/hombre): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T22:27:19Z
-  Total Products: 281
+  Updated: 2026-12-08T12:51:01Z
+  Total Products: 284
 - [Polar](https://kayaunite.com/collections/polar): ¡Viste Kaya Unite con envío gratis! Compra tus favoritos y por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo sin costos extra.
-  Updated: 2026-11-30T22:26:20Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 201
 - [Camisas](https://kayaunite.com/collections/camisas): Las camisas de hombre de Kaya Unite vienen en diversas calidades y materiales como: algodón, viscosa, lino y mezclas de calidad. Manga corta y larga, fits regular y tallas XXS a XXL desde $36.990.
-  Updated: 2026-11-30T12:06:10Z
-  Total Products: 57
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 52
 - [Poleras](https://kayaunite.com/collections/poleras): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 553
 - [Accesorios](https://kayaunite.com/collections/accesorios): Calidad garantizada en cada prenda. Si tu producto presenta fallas, realizamos el cambio por garantía sin costo para ti. Tu confianza es nuestra prioridad.
-  Updated: 2026-11-30T22:26:22Z
+  Updated: 2026-12-08T17:02:34Z
   Total Products: 395
 - [Calcetines](https://kayaunite.com/collections/calcetines): Kaya Unite: Moda para Hombre, Mujer y Niños. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:26:22Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 242
 - [Coolers y Mochilas](https://kayaunite.com/collections/coolers-mochilas): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 29
 - [Chaquetas](https://kayaunite.com/collections/chaquetas): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T22:26:20Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 158
 - [Chiporros](https://kayaunite.com/collections/chiporros): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-11-30T12:06:05Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 66
 - [Polerones](https://kayaunite.com/collections/polerones): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-12-01T00:05:49Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 270
 - [Kaya Deals](https://kayaunite.com/collections/kaya-deals): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
   Updated: 2026-10-08T11:58:12Z
   Total Products: 0
 - [Buzos](https://kayaunite.com/collections/buzos): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-05T12:05:26Z
   Total Products: 29
 - [Gorro Bucket](https://kayaunite.com/collections/gorro-bucket): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
-  Updated: 2026-11-30T22:25:02Z
+  Updated: 2026-12-05T12:05:32Z
   Total Products: 9
 - [Más Vendidos](https://kayaunite.com/collections/los-mas-vendidos)
-  Updated: 2026-11-30T22:25:58Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 13
 - [Kaya Style](https://kayaunite.com/collections/all): Todo el style de Kaya Unite. Poleras, polerones, polar y chiporros, chaquetas, buzos y más asociado a un estilo de vida con cultura positiva ligado a los deportes al aire libre, cuidado de la naturaleza y la música de raíces africanas.
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 1535
 - [Selección Especial](https://kayaunite.com/collections/seleccion-especial): ¡Viste Kaya Unite con envío gratis! Compra tus favoritos y por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo sin costos extra.
-  Updated: 2026-11-30T22:27:19Z
-  Total Products: 1273
+  Updated: 2026-12-08T12:51:01Z
+  Total Products: 495
 - [SinDescuento](https://kayaunite.com/collections/sindescuento)
-  Updated: 2026-11-30T12:05:59Z
+  Updated: 2026-12-02T10:18:23Z
   Total Products: 90
 - [Colección  420](https://kayaunite.com/collections/coleccion-especial-420): ¿Lo quieres ahora? Elige despacho express o retira en tienda sin costo. Tú decides cómo y cuándo tener tu nuevo outfit Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-12-01T00:05:49Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 154
 - [Pantalones](https://kayaunite.com/collections/pantalones): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 113
 - [Nature to City](https://kayaunite.com/collections/nature-city): Calidad garantizada en cada prenda. Si tu producto presenta fallas, realizamos el cambio por garantía sin costo para ti. Tu confianza es nuestra prioridad.
-  Updated: 2026-11-30T22:26:20Z
-  Total Products: 93
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 92
 - [Lo Nuevo](https://kayaunite.com/collections/nuevo): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-11-30T22:27:19Z
-  Total Products: 268
+  Updated: 2026-12-08T12:51:01Z
+  Total Products: 270
 - [Kaya Classics](https://kayaunite.com/collections/kaya-classics): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 368
 - [Arma tu tenida](https://kayaunite.com/collections/arma-tu-tenida): MIX & MATCH - Elige, mezcla y combina tu tenida preferida
-  Updated: 2026-11-30T22:25:10Z
+  Updated: 2026-12-08T12:04:59Z
   Total Products: 17
 - [Bananos y Necesers](https://kayaunite.com/collections/bananos-necesers): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T22:26:07Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 15
 - [Parkas](https://kayaunite.com/collections/parkas): ¡Viste Kaya Unite con envío gratis! Compra tus favoritos y por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo sin costos extra.
-  Updated: 2026-11-30T22:26:20Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 158
 - [Alpargatas y Sandalias](https://kayaunite.com/collections/alpargatas-sandalias): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-29T12:05:28Z
+  Updated: 2026-12-02T10:21:53Z
   Total Products: 10
 - [Vasos y Botellas](https://kayaunite.com/collections/vasos-botellas): ¿Lo quieres ahora? Elige despacho express o retira en tienda sin costo. Tú decides cómo y cuándo tener tu nuevo outfit Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T12:06:08Z
-  Total Products: 15
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 17
 - [Black Friday](https://kayaunite.com/collections/black-friday): Poleras, polerones, shorts, trajes de baño, camisas,  pantalones, accesorios, polar, chaquetas, chalecos y mucho más hasta 50%Off. Atento a nuestras promociones Flash.
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 865
 - [Road Trippin](https://kayaunite.com/collections/road-trippin): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
-  Updated: 2026-11-30T22:25:16Z
+  Updated: 2026-12-08T17:02:34Z
   Total Products: 144
 - [Shorts Mujer](https://kayaunite.com/collections/shorts-mujer): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 9
 - [Trajes de Baño](https://kayaunite.com/collections/trajes-bano): Los trajes de baño de hombre de Kaya Unite vienen en corto tipo volley y boardshort largo hasta la rodilla. En colores sólidos y versiones con print, tallas XXS a XXL.
-  Updated: 2026-11-30T23:11:12Z
+  Updated: 2026-12-08T12:51:01Z
   Total Products: 154
 - [Guayaberas](https://kayaunite.com/collections/guayaberas): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 47
 - [Gorros Jockey](https://kayaunite.com/collections/gorros-jockey): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-11-30T22:26:06Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 62
 - [Safaris y Buckets](https://kayaunite.com/collections/safaris-buckets): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
   Updated: 2026-10-23T14:59:42Z
@@ -2806,160 +2802,160 @@
   Updated: 2026-11-09T14:38:38Z
   Total Products: 1
 - [Exclusivos 420](https://kayaunite.com/collections/exclusivos-420)
-  Updated: 2026-11-29T12:05:28Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 5
 - [La Previa](https://kayaunite.com/collections/la-previa)
-  Updated: 2026-11-30T22:25:08Z
+  Updated: 2026-12-05T12:05:32Z
   Total Products: 20
 - [Mujer](https://kayaunite.com/collections/mujer): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-11-30T22:26:13Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 124
-- [Regala Diseño](https://kayaunite.com/collections/regala-diseno): Regala Diseño al niño que llevas dentro
-  Updated: 2026-11-30T22:25:17Z
-  Total Products: 61
+- [Guía de Regalos de Navidad](https://kayaunite.com/collections/guia-regalos-navidad): Regalos de Navidad: poleras con diseño de algodón orgánico, polerones, jockeys y calcetines. Ideas para papá, pareja y amigo secreto.
+  Updated: 2026-12-08T12:51:01Z
+  Total Products: 600
 - [Destacados](https://kayaunite.com/collections/destacados)
-  Updated: 2026-11-30T22:25:14Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 23
 - [Listen - Para l@s player@s](https://kayaunite.com/collections/listen-para-los-playeros)
-  Updated: 2026-11-30T22:25:35Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 75
 - [Create - Para l@s Urban@s](https://kayaunite.com/collections/create-para-los-urbanos)
-  Updated: 2026-11-30T22:50:07Z
+  Updated: 2026-12-08T12:05:02Z
   Total Products: 44
 - [Protect - Para l@s Outdoor](https://kayaunite.com/collections/protect-para-los-outdoor)
-  Updated: 2026-11-30T22:25:26Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 53
 - [Amigo Secreto](https://kayaunite.com/collections/amigo-secreto)
-  Updated: 2026-11-30T22:25:34Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 86
 - [2 Chinos x $49990](https://kayaunite.com/collections/2-chinos-x-49990)
-  Updated: 2026-11-30T22:25:34Z
+  Updated: 2026-12-02T07:37:12Z
   Total Products: 4
 - [Flash Poleron $29.990](https://kayaunite.com/collections/flash-poleron-29990): SÓLO POR HOY! Queda como rey con este super regalo. Polerones $29.990 *Solo productos identificados "⚡FLASH "
-  Updated: 2026-11-30T12:06:08Z
+  Updated: 2026-12-08T12:05:02Z
   Total Products: 13
 - [Flash Shorts $29.990](https://kayaunite.com/collections/flash-shorts-29990): SÓLO POR HORAS! Queda como rey con este super regalo. Shorts $29.990 *Solo productos identificados "⚡PROMO FLASH "
-  Updated: 2026-11-30T22:25:33Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 9
 - [Flash Navidad](https://kayaunite.com/collections/flash-navidad)
-  Updated: 2026-11-30T22:25:26Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 18
 - [Que no te falte!](https://kayaunite.com/collections/que-no-te-falte)
-  Updated: 2026-11-30T22:25:39Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 29
 - [Catalogo Classics](https://kayaunite.com/collections/catalogo-classics)
-  Updated: 2026-11-30T22:25:39Z
+  Updated: 2026-12-08T12:05:02Z
   Total Products: 45
 - [Chalecos Hombre](https://kayaunite.com/collections/chalecos): Los chalecos de hombre de Kaya Unite están tejidos en algodón 100%. Fit regular y holgado, en 6 tallas desde XS a XXL. Estilo urbano para el año completo.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-07T12:05:10Z
   Total Products: 4
 - [Gorro Beanies](https://kayaunite.com/collections/gorro-beanies): ¿Lo quieres ahora? Elige despacho express o retira en tienda sin costo. Tú decides cómo y cuándo tener tu nuevo outfit Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T19:31:18Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 36
 - [Stock Cero](https://kayaunite.com/collections/stock-cero): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 345
 - [Fuera de Flash](https://kayaunite.com/collections/promo-flash)
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 1012
 - [CHILL DEALS](https://kayaunite.com/collections/chill-deals): Descuentos de invierno
-  Updated: 2026-11-30T22:25:39Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 86
 - [Después del Ruido](https://kayaunite.com/collections/despues-ruido): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
-  Updated: 2026-11-30T22:25:42Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 17
 - [Sintonía Estéreo](https://kayaunite.com/collections/sintonia-estereo): Calidad garantizada en cada prenda. Si tu producto presenta fallas, realizamos el cambio por garantía sin costo para ti. Tu confianza es nuestra prioridad.
-  Updated: 2026-11-30T22:25:43Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 22
 - [El Ritmo](https://kayaunite.com/collections/ritmo): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T22:25:41Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 23
 - [Fibras Nobles](https://kayaunite.com/collections/fibras-nobles): Kaya Unite: Moda para Hombre, Mujer y Niños. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:25:41Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 55
 - [Vestidos y Faldas](https://kayaunite.com/collections/vestidos-faldas): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 12
 - [Jardineras](https://kayaunite.com/collections/jardineras): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-11-30T12:06:05Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 6
 - [Blusas y Poleras](https://kayaunite.com/collections/blusas-poleras): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T22:26:13Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 28
 - [Calcetines 3 x 14.990](https://kayaunite.com/collections/pack-calcetines): ¡Viste Kaya Unite con envío gratis! Compra tus favoritos y por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo sin costos extra.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 237
 - [Calcetines 4x$19.990](https://kayaunite.com/collections/calcetines-4x-19-990): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-11-30T12:06:10Z
-  Total Products: 197
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 194
 - [Bolsos y Mochilas](https://kayaunite.com/collections/bolsos-mochilas): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 25
 - [Billeteras](https://kayaunite.com/collections/billeteras): ¿Lo quieres ahora? Elige despacho express o retira en tienda sin costo. Tú decides cómo y cuándo tener tu nuevo outfit Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T12:06:05Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 8
 - [Jockeys 2x$29.990](https://kayaunite.com/collections/jockeys-2x-29-990): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
   Updated: 2026-07-09T15:24:47Z
   Total Products: 0
 - [Packs Regalables Calcetines](https://kayaunite.com/collections/packs-regalables-calcetines): Cómodos y Frescos.
-  Updated: 2026-11-30T22:25:59Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 7
 - [Promo $9.990](https://kayaunite.com/collections/promo-9990): Agrega x $9.990 cualquiera de estos productos a tu compra de $29.990 o más.
-  Updated: 2026-11-30T22:25:59Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 7
 - [Kaya Kids](https://kayaunite.com/collections/kaya-kids): Para los pequeños de la casa
-  Updated: 2026-11-30T22:26:24Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 50
 - [Trajes de Baño Niños](https://kayaunite.com/collections/trajes-de-bano-ninos)
-  Updated: 2026-11-30T22:26:07Z
+  Updated: 2026-12-08T12:05:02Z
   Total Products: 5
 - [Summer ](https://kayaunite.com/collections/summer-): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-12-01T00:36:53Z
-  Total Products: 1606
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 1281
 - [Kaya Kids (Copy)](https://kayaunite.com/collections/kaya-kids-copy): Para los pequeños de la casa
-  Updated: 2026-11-30T22:26:07Z
+  Updated: 2026-12-08T12:05:02Z
   Total Products: 2
 - [Avance Otoño](https://kayaunite.com/collections/avance-otono): Kaya Unite: Moda para Hombre, Mujer y Niños. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-12-01T00:05:49Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 215
 - [Trajes de Baño Boardshorts](https://kayaunite.com/collections/trajes-bano-boardshorts): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-11-30T22:25:40Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 25
 - [Trajes de Baño Shorts Volley](https://kayaunite.com/collections/trajes-bano-shorts-volley): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T23:11:12Z
+  Updated: 2026-12-08T12:51:01Z
   Total Products: 92
 - [Camisas Viscosa](https://kayaunite.com/collections/camisas-viscosa): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 11
 - [Polar y Chiporros Hombre](https://kayaunite.com/collections/polar-chiporro-hombre): Los polar de hombre de Kaya Unite son abrigos ligeros y suaves ideales como segunda capa o capa intermedia en versión cierre completo o medio cierre. Con y sin print, tallas XXS a XXL, desde $49.990
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 16
 - [Shorts](https://kayaunite.com/collections/shorts): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-11-30T22:26:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 84
 - [Pantalones Hombre](https://kayaunite.com/collections/pantalones-hombre): Los pantalones de hombre de Kaya Unite van desde el Slim, al Baggy, con estilos clásicos o funcionales como: desmontable o cargo. Elaborados en distintas calidades como el algodón con spandex o nylon para los más técnicos. Tallas 38 a 46, desde $44.990.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 30
 - [Chaquetas Hombre](https://kayaunite.com/collections/chaquetas-hombre): Las chaquetas de hombre de Kaya Unite van desde el modelo más clásico estilo bomber a impermeables y cortavientos, ideales para el outdoor. Les puedes encontrar en 5 estilos distintos, tallas XS a XXL, desde $ 59.990.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 30
 - [Polerones Hombre](https://kayaunite.com/collections/polerones-hombre): Los polerones de hombre de Kaya Unite vienen en tela de 420grs, mezcla algodón-poliéster. Hoodies, Con cierre, Medio Cierre y crewnecks con estilo urbano. Tallas XXS a XXL.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 47
 - [Poleras Hombre](https://kayaunite.com/collections/poleras-hombre): Las poleras de hombre de Kaya Unite son 100% algodón, en fit regular y oversize. Elige desde básicos minimalistas hasta diseños con prints exclusivos. 7 tallas, desde $19.990
-  Updated: 2026-11-30T22:27:19Z
-  Total Products: 98
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 100
 - [Polar Mujer](https://kayaunite.com/collections/polar-mujer): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T12:06:05Z
+  Updated: 2026-12-08T12:04:59Z
   Total Products: 5
 - [Chiporros Mujer](https://kayaunite.com/collections/chiporros-mujer): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T12:06:05Z
+  Updated: 2026-12-08T12:04:59Z
   Total Products: 3
 - [Faldas](https://kayaunite.com/collections/faldas): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 6
 - [Faldas Corta](https://kayaunite.com/collections/faldas-corta): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 4
 - [Faldas Larga](https://kayaunite.com/collections/faldas-larga): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
   Updated: 2026-07-03T18:10:17Z
@@ -2968,278 +2964,275 @@
   Updated: 2026-07-03T18:10:16Z
   Total Products: 0
 - [Chalecos Tejidos](https://kayaunite.com/collections/tejidos): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 12
 - [Vestidos](https://kayaunite.com/collections/vestidos): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T10:55:05Z
+  Updated: 2026-12-02T10:24:20Z
   Total Products: 2
 - [Vestidos Cortos](https://kayaunite.com/collections/vestidos-cortos): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
-  Updated: 2026-11-30T12:05:56Z
+  Updated: 2026-12-07T12:05:15Z
   Total Products: 2
 - [Vestidos Largos](https://kayaunite.com/collections/vestidos-largos): Calidad garantizada en cada prenda. Si tu producto presenta fallas, realizamos el cambio por garantía sin costo para ti. Tu confianza es nuestra prioridad.
-  Updated: 2026-11-30T12:05:59Z
+  Updated: 2026-12-07T12:05:12Z
   Total Products: 2
 - [Blusa](https://kayaunite.com/collections/blusa): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T12:06:03Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 3
 - [Polerones Mujer](https://kayaunite.com/collections/polerones-mujer): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 14
 - [Shorts Hombre](https://kayaunite.com/collections/shorts-hombre): Los shorts de hombre de Kaya Unite cubren desde el baño hasta la calle. Estilos distintos, tallas XXS a XXL. Denim, lino, híbrido y más.
-  Updated: 2026-11-30T22:25:49Z
+  Updated: 2026-12-08T12:51:01Z
   Total Products: 62
 - [Pantalones Mujer](https://kayaunite.com/collections/pantalones-mujer): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 20
 - [Chaquetas Mujer](https://kayaunite.com/collections/chaquetas-mujer): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-11-30T12:06:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 15
 - [Poleras Mujer](https://kayaunite.com/collections/poleras-mujer): ¿Lo quieres ahora? Elige despacho express o retira en tienda sin costo. Tú decides cómo y cuándo tener tu nuevo outfit Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:26:13Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 25
 - [Calcetines Largos](https://kayaunite.com/collections/calcetines-largos): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T22:25:59Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 86
 - [Calcetines Lana](https://kayaunite.com/collections/calcetines-lana): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-11-30T12:06:01Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 4
 - [Calcetines Cortos](https://kayaunite.com/collections/calcetines-cortos): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-11-30T12:06:08Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 6
 - [Calcetines Clásicos](https://kayaunite.com/collections/calcetines-clasicos): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-11-30T22:25:59Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 26
 - [Calcetines Bamboo](https://kayaunite.com/collections/calcetines-bamboo): ¡Viste Kaya Unite con envío gratis! Compra tus favoritos y por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo sin costos extra.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 34
 - [Calcetines Diseño](https://kayaunite.com/collections/calcetines-diseno): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 61
 - [Calcetines packs](https://kayaunite.com/collections/calcetines-packs): ¿Lo quieres ahora? Elige despacho express o retira en tienda sin costo. Tú decides cómo y cuándo tener tu nuevo outfit Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:26:22Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 10
 - [Bolsos Travel](https://kayaunite.com/collections/bolsos-travel): Calidad garantizada en cada prenda. Si tu producto presenta fallas, realizamos el cambio por garantía sin costo para ti. Tu confianza es nuestra prioridad.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-02T12:07:30Z
   Total Products: 4
 - [Bolsos & Mochila](https://kayaunite.com/collections/bolsos-mochila): ¿Vives en Santiago? Recibe tus productos en 24 horas hábiles dentro de la RM. Estilo de entrega rápida para que no esperes ni un minuto más.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 15
 - [Bananos](https://kayaunite.com/collections/bananos): Kaya Unite: Moda para Hombre, Mujer y Niños. Disfruta envío gratis desde $59.990, cambios fáciles y despacho a todo Chile.
-  Updated: 2026-11-30T22:26:07Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 11
 - [Necesers](https://kayaunite.com/collections/necesers): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 2
 - [Manta](https://kayaunite.com/collections/manta): Contáctanos y recibe atención personalizada para resolver todas tus dudas sobre tallas, materiales y despachos.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:04:59Z
   Total Products: 3
 - [Cinturones](https://kayaunite.com/collections/cinturones): Si la talla no es la correcta, no te preocupes: tienes 90 días para cambios garantizados.
-  Updated: 2026-11-30T22:26:19Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 3
 - [Gorro Safari](https://kayaunite.com/collections/gorro-safari): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-11-30T13:55:48Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 12
 - [Alpargatas](https://kayaunite.com/collections/alpargatas): ¡Viste Kaya Unite con envío gratis! Compra tus favoritos y por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo sin costos extra.
-  Updated: 2026-11-29T12:05:28Z
+  Updated: 2026-12-02T10:18:40Z
   Total Products: 3
 - [Cuello Polar](https://kayaunite.com/collections/cuello-polar): No importa dónde estés, el Kaya Unite llega a tu puerta. Despachos a todo Chile con la seguridad y rapidez que buscas.
-  Updated: 2026-08-19T13:47:35Z
+  Updated: 2026-12-08T09:06:40Z
   Total Products: 1
 - [Gorros](https://kayaunite.com/collections/gorros): ¿Lo quieres ahora? Elige despacho express o retira en tienda sin costo. Tú decides cómo y cuándo tener tu nuevo outfit Kaya Unite. ¡Cómpralo ya!
-  Updated: 2026-11-30T22:26:06Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 144
 - [Summer 26](https://kayaunite.com/collections/summer-26): Compra sin miedo en Kaya Unite. Si no te queda, cambia desde la comodidad de tu casa. Proceso simple, rápido y pensado en tu total satisfacción.
-  Updated: 2026-11-30T22:25:48Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 114
 - [Poleras Venta Bodega](https://kayaunite.com/collections/poleras-venta-bodega)
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 429
 - [Polerones Venta Bodega](https://kayaunite.com/collections/polerones-venta-bodega)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 208
 - [Pantalones Venta Bodega](https://kayaunite.com/collections/pantalones-venta-bodega)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 73
 - [Polar Venta Bodega](https://kayaunite.com/collections/polar-venta-bodega)
-  Updated: 2026-11-30T17:34:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 178
 - [Parkas Venta Bodega](https://kayaunite.com/collections/parkas-venta-bodega)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 16
 - [Chaquetas Venta Bodega](https://kayaunite.com/collections/chaquetas-venta-bodega)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 105
 - [Trajes de Baño Venta Bodega](https://kayaunite.com/collections/trajes-de-bano-venta-bodega)
-  Updated: 2026-11-30T23:11:12Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 130
 - [Chalecos Venta Bodega](https://kayaunite.com/collections/chalecos-venta-bodega)
-  Updated: 2026-11-30T19:47:08Z
+  Updated: 2026-12-07T12:05:15Z
   Total Products: 9
 - [Shorts Venta Bodega](https://kayaunite.com/collections/shorts-venta-bodega)
-  Updated: 2026-11-30T22:26:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 61
 - [Vestidos Venta Bodega](https://kayaunite.com/collections/vestidos-venta-bodega)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 8
 - [Jardineras Venta Bodega](https://kayaunite.com/collections/jardineras-venta-bodega)
-  Updated: 2026-11-30T12:06:05Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 4
 - [Calcetines Venta de Bodega](https://kayaunite.com/collections/calcetines-venta-de-bodega)
-  Updated: 2026-11-30T22:25:59Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 5
 - [](https://kayaunite.com/collections/): Hasta 50% OFF en el producto que buscas. Chaquetas, paras, chalecos, polerones, poleras y mucho más
-  Updated: 2026-12-01T00:36:13Z
-  Total Products: 750
+  Updated: 2026-12-08T22:57:35Z
+  Total Products: 396
 - [Tops Mujer](https://kayaunite.com/collections/tops-mujer): Encuentra lo mejor en tops para mujer. Arma tu tenida y paga hasta en 6 cuotas precio contado. Polerones con estilo al alcance de todos en Kaya Unite.
-  Updated: 2026-11-30T22:26:13Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 55
 - [Tops Hombre](https://kayaunite.com/collections/tops-hombre): Encuentra lo mejor en tops para hombre. Arma tu tenida y paga hasta en 6 cuotas precio contado. Polerones y Chaquetas con estilo al alcance de todos en Kaya Unite.
-  Updated: 2026-11-30T22:27:19Z
-  Total Products: 199
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 201
 - [Bottoms Hombre](https://kayaunite.com/collections/bottoms-hombre): Arma tu tenida y paga hasta en 6 cuotas precio contado. Pantalones, Buzos y shorts con estilo al alcance de todos en Kaya Unite.
-  Updated: 2026-11-30T22:25:49Z
+  Updated: 2026-12-08T12:51:01Z
   Total Products: 91
 - [Bottoms Mujer](https://kayaunite.com/collections/bottoms-mujer): Arma tu tenida y paga hasta en 6 cuotas precio contado. Faldas, Pantalones y Shorts con estilo al alcance de todos en Kaya Unite.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 19
 - [Nueva Colección 2x34.990](https://kayaunite.com/collections/nueva-coleccion-2x34-990)
-  Updated: 2026-11-30T22:27:19Z
-  Total Products: 316
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 410
 - [Nueva Colección 2x39.990](https://kayaunite.com/collections/nueva-coleccion-2x39-990)
   Updated: 2026-11-28T23:31:30Z
   Total Products: 4
 - [Parkas Hombre](https://kayaunite.com/collections/parkas-hombre): Las parkas de hombre de Kaya Unite van de la ciudad a la montaña. 4 modelos con relleno y algunas con atributos diferenciadores como: repelencia al agua, capucha o la capacidad de autoempacarse.desde $59.990 hasta $179.990.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 14
 - [Despacho Express](https://kayaunite.com/collections/despacho-express)
-  Updated: 2026-12-01T00:07:00Z
-  Total Products: 1063
+  Updated: 2026-12-08T20:27:41Z
+  Total Products: 958
 - [Outlet](https://kayaunite.com/collections/outlet-kaya): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 1254
 - [Best Sellers](https://kayaunite.com/collections/best-sellers)
-  Updated: 2026-11-30T22:26:24Z
-  Total Products: 69
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 75
 - [Ventas](https://kayaunite.com/collections/nuevoventa): Viste con propósito. Como Empresa B, garantizamos un impacto positivo en cada prenda. ¡Súmate al cambio!
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T17:02:34Z
   Total Products: 2888
 - [Kaya Aliados](https://kayaunite.com/collections/kaya-aliados)
-  Updated: 2026-12-01T00:36:53Z
-  Total Products: 1546
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 1241
 - [Outlet Unidades](https://kayaunite.com/collections/outlet-unidades): Llévate tus favoritos y paga hasta en 6 cuotas precio contado. Estilo al alcance de todos.
-  Updated: 2026-12-01T00:36:53Z
-  Total Products: 2374
+  Updated: 2026-12-08T17:19:47Z
+  Total Products: 2410
 - [Básicos](https://kayaunite.com/collections/basicos)
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 568
 - [OFICINA](https://kayaunite.com/collections/oficina)
-  Updated: 2026-11-30T19:47:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 75
 - [Anorak](https://kayaunite.com/collections/anorak)
-  Updated: 2026-11-30T12:05:59Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 7
 - [Kaya Flash](https://kayaunite.com/collections/flash-kaya): Precios Increíbles. Solo por pocas Horas...
-  Updated: 2026-12-01T00:36:53Z
-  Total Products: 451
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 22
 - [Ultimas Horas](https://kayaunite.com/collections/ultimas-horas)
-  Updated: 2026-12-01T00:05:49Z
+  Updated: 2026-12-08T17:02:34Z
   Total Products: 1636
 - [Billeteras y Cinturones](https://kayaunite.com/collections/billeteras-y-cinturones)
-  Updated: 2026-11-30T22:26:19Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 16
 - [Chalecos y Polerones Mujer](https://kayaunite.com/collections/chalecos-y-polerones-mujer): ¡Viste Kaya Unite con envío gratis! Compra tus favoritos y por pedidos sobre $59.990, nosotros pagamos el despacho. Estilo sin costos extra.
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 19
 - [Top 5 - Hombre](https://kayaunite.com/collections/top-5): Estos son los más vendidos de la semana
-  Updated: 2026-11-30T22:26:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 12
 - [Dia del niño](https://kayaunite.com/collections/dia-del-nino): Compra tu Chaqueta, polar o chaleco y lleva una de niño x $9.990
-  Updated: 2026-11-30T22:26:21Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 33
 - [IMPERMEABLES](https://kayaunite.com/collections/impermeables)
-  Updated: 2026-11-30T22:26:20Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 5
 - [Top 5 - Mujer](https://kayaunite.com/collections/top-5-mujer): Estos son los más vendidos de la semana
-  Updated: 2026-11-30T12:06:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 12
 - [Top 5 - Accesorios](https://kayaunite.com/collections/top-5-accesorios): Estos son los más vendidos de la semana
-  Updated: 2026-11-30T22:26:19Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 12
 - [Gondwana](https://kayaunite.com/collections/gondwana): Este sábado Kaya va a estar dentro del Estadio Bicentenario, con nuestro espacio, merch oficial y una selección de productos Kaya. 5 de septiembreEstadio Bicentenario de La FloridaGondwana & Quique Neira
-  Updated: 2026-11-30T22:26:15Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 27
 - [Kaya Style (Copia)](https://kayaunite.com/collections/kaya-style): Todo el style de Kaya Unite. Poleras, polerones, polar y chiporros, chaquetas, buzos y más asociado a un estilo de vida con cultura positiva ligado a los deportes al aire libre, cuidado de la naturaleza y la música de raíces africanas.
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 1801
 - [Chaquetas - CyberKaya](https://kayaunite.com/collections/chaquetas-cyberkaya)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 21
 - [Polar y Chiporros - CyberKaya](https://kayaunite.com/collections/polar-chiporros-cyberkaya)
-  Updated: 2026-11-30T22:26:20Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 69
 - [Polerones y Chalecos - CyberKaya](https://kayaunite.com/collections/polerones-chalecos-cyberkaya)
-  Updated: 2026-12-01T00:05:49Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 131
 - [Pantalones - CyberKaya](https://kayaunite.com/collections/poleras-cyberkaya-copia)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 42
 - [Shorts y Trajes de Baño - CyberKaya](https://kayaunite.com/collections/shorts-trajes-bano-cyberkaya)
-  Updated: 2026-11-30T23:11:12Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 114
 - [Rooted in Chile](https://kayaunite.com/collections/rooted-chile): Chile nos inspira. Colección inspirada en la naturaleza, paisajes y parques de Chile.
-  Updated: 2026-11-30T22:26:23Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 19
 - [Yuju](https://kayaunite.com/collections/yuju)
-  Updated: 2026-11-30T22:26:24Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 65
 - [Ultimas Unidades](https://kayaunite.com/collections/ultimas-unidades)
-  Updated: 2026-12-01T00:36:53Z
-  Total Products: 2413
+  Updated: 2026-12-08T21:30:52Z
+  Total Products: 2443
 - [Bikinis y Trajes de Baño Mujer](https://kayaunite.com/collections/bikinis-trajes-de-bano-mujer)
-  Updated: 2026-11-30T12:06:05Z
+  Updated: 2026-12-08T12:05:05Z
   Total Products: 5
-- [Black Friday Hombre](https://kayaunite.com/collections/black-friday-hombre)
-  Updated: 2026-12-01T00:36:53Z
-  Total Products: 595
-- [Black Friday Mujer](https://kayaunite.com/collections/black-friday-mujer)
-  Updated: 2026-12-01T00:05:49Z
-  Total Products: 118
-- [Black Friday Niños](https://kayaunite.com/collections/black-friday-ninos)
-  Updated: 2026-11-30T22:26:24Z
-  Total Products: 28
-- [Black Friday Accesorios](https://kayaunite.com/collections/black-friday-accesorios)
-  Updated: 2026-11-30T22:26:22Z
-  Total Products: 206
 - [Flash Polerones](https://kayaunite.com/collections/flash-polerones)
-  Updated: 2026-11-30T12:06:10Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 21
 - [Flash Chaquetas](https://kayaunite.com/collections/flash-chaquetas)
-  Updated: 2026-11-30T17:34:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 76
 - [Camisas Flash](https://kayaunite.com/collections/camisas-flash)
-  Updated: 2026-11-30T17:34:08Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 36
 - [10x10 Poleras](https://kayaunite.com/collections/10x10-poleras)
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 247
 - [10x10 Jockeys y Accesorios](https://kayaunite.com/collections/10x10-jockeys-y-accesorios)
-  Updated: 2026-11-30T22:26:22Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 266
 - [10x10 Niños](https://kayaunite.com/collections/10x10-ninos)
-  Updated: 2026-11-30T22:26:24Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 38
 - [10x10 Shorts y Trajes de Bano](https://kayaunite.com/collections/10x10-shorts-y-trajes-de-bano)
-  Updated: 2026-11-30T23:11:12Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 76
 - [Todos 10x10](https://kayaunite.com/collections/todos-10x10)
-  Updated: 2026-12-01T00:36:53Z
+  Updated: 2026-12-08T12:05:07Z
   Total Products: 607
-- [Black Friday Best Sellers](https://kayaunite.com/collections/black-friday-best-sellers)
-  Updated: 2026-11-30T22:26:22Z
-  Total Products: 20
 - [Tarro Para Regalos](https://kayaunite.com/collections/tarro-para-regalos)
-  Updated: 2026-11-30T12:05:56Z
+  Updated: 2026-12-08T12:04:59Z
   Total Products: 2
+- [Pack 2 x 29.990](https://kayaunite.com/collections/2x29990)
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 113
+- [Camisas 2x$59.990](https://kayaunite.com/collections/camisas-2x-59-990)
+  Updated: 2026-12-08T12:05:07Z
+  Total Products: 11
+- [Lleva por $9.990](https://kayaunite.com/collections/lleva-por-9-990)
+  Updated: 2026-12-08T12:05:05Z
+  Total Products: 7
+- [BCH Stores](https://kayaunite.com/collections/bch-stores)
+  Updated: 2026-12-08T17:02:34Z
+  Total Products: 441
 
 ## Blogs
 
@@ -3515,7 +3508,7 @@
 - [Quienes somos](https://kayaunite.com/pages/about-us): Kaya Unite es una marca de ropa que promueve una cultura positiva, ligado a la música de raíces africanas y deportes al aire libre. Visión Ser una ...
   Updated: 2026-07-23T05:38:15Z
 - [Terminos y condiciones](https://kayaunite.com/pages/terminos-condiciones): ASPECTOS GENERALES Este documento regula los términos y condiciones bajo los cuales Usted tiene derecho a acceder y usar los servicios del sitio we...
-  Updated: 2026-02-03T21:21:32Z
+  Updated: 2026-12-07T14:57:56Z
 - [Guía de tallas](https://kayaunite.com/pages/guia-tallas): Encuentra la guía oficial en la ficha de cada producto. Si buscas una colección anterior o últimas unidades, consulta nuestro repositorio aquí.
   Updated: 2026-02-04T19:28:01Z
 - [google5b25fe5394937207.html](https://kayaunite.com/pages/google5b25fe5394937207-html): google-site-verification: google5b25fe5394937207.html
