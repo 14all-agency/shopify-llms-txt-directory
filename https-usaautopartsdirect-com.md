@@ -6,7 +6,7 @@
 - Timezone: Pacific/Auckland
 - Created At: 2026-09-05T01:22:31Z
 - Contact Email: usaautopartsdirect@gmail.com
-- Updated At: 2026-12-01T01:11:50.351Z
+- Updated At: 2026-12-09T01:08:01.168Z
 
 ## Products
 
@@ -1227,14 +1227,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_4ff23f89-49b8-4037-9f6a-8a57549b2c17.webp?v=1788996750
   Price: $500.00 USD
-- [2004 Buick Rainier 4.2L 5.3L OEM EFI Fuel Pump MU1837](https://usaautopartsdirect.com/products/oem-efi-fuel-pump-for-buick-rainier-42l-53l-2004-mu1837-188500164316): 2004 Buick Rainier 4.2L 5.3L OEM EFI Fuel Pump MU1837. Supplied product details follow. Specifications and fitment Includes: - OEM EFI Fuel Pump Fits Models: - Buick Rainier Model Years: - 2004 Submodels: - Common trims include CXL, CXL Plus, and CXS - Chassis code: GMT360 - Body style: SUV Engine Options: - 4.2L I6 (engine code: LL8) - 5.3L V8 (engine code: LM7) Description: This OEM EFI Fuel Pump is designed specifically for the 2004 Buick Rainier, ensuring optimal performance and reliability. It delivers the necessary fuel pressure for your engine, contributing to efficient operation and fuel economy. Features: - Direct replacement for factory fuel pump - Ensures proper fuel delivery for 4.2L and 5.3L engines - High-quality construction for durability - Easy installation with no modifications required - Meets or exceeds OEM specifications Part Number: MU1837
-  Updated: 2026-11-24T10:30:37Z
-  Vendor: Usa Autoparts Direct
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_ebe888fc-2786-4403-9a4d-886a3bc01ee1.webp?v=1788996750
-  Price: $420.00 USD
-[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0OTM3Njg4LCJsYXN0X3ZhbHVlIjoiODk3MzMzNDkzNzY4OCJ9)
+[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0OTA0OTIwLCJsYXN0X3ZhbHVlIjoiODk3MzMzNDkwNDkyMCJ9)
 
 ## Collections
 
@@ -1242,8 +1235,8 @@
   Updated: 2026-10-02T02:32:46Z
   Total Products: 0
 - [master](https://usaautopartsdirect.com/collections/master)
-  Updated: 2026-11-30T22:25:16Z
-  Total Products: 1859776
+  Updated: 2026-12-08T12:25:35Z
+  Total Products: 1859775
 
 ## Blogs
 
@@ -1387,6 +1380,15 @@
     Author: USA Auto Parts Direct
   - [How to Efficiently Source Truck Parts without Compromising on Quality](https://usaautopartsdirect.com/blogs/news/how-to-efficiently-source-truck-parts-without-compromising-on-quality): How to Efficiently Source Truck Parts without Compromising on Quality
     Updated: 2026-11-30T01:05:19Z
+    Author: USA Auto Parts Direct
+  - [Educating Yourself on Auto Accessories: Elevate Your Performance with Aftermarket Options](https://usaautopartsdirect.com/blogs/news/educating-yourself-on-auto-accessories-elevate-your-performance-with-aftermarket-options): Educating Yourself on Auto Accessories: Elevate Your Performance with Aftermarket Options
+    Updated: 2026-12-04T00:04:38Z
+    Author: USA Auto Parts Direct
+  - [Vehicle Replacement Parts Checklist: What Every Car Owner Should Have On Hand](https://usaautopartsdirect.com/blogs/news/vehicle-replacement-parts-checklist-what-every-car-owner-should-have-on-hand): Vehicle Replacement Parts Checklist: What Every Car Owner Should Have On Hand
+    Updated: 2026-12-06T00:06:32Z
+    Author: USA Auto Parts Direct
+  - [The Insider's Guide to Auto Accessories: Understanding the Categories of Auto Parts](https://usaautopartsdirect.com/blogs/news/the-insiders-guide-to-auto-accessories-understanding-the-categories-of-auto-parts): The Insider's Guide to Auto Accessories: Understanding the Categories of Auto Parts
+    Updated: 2026-12-07T01:05:03Z
     Author: USA Auto Parts Direct
 
 ## Store Pages
