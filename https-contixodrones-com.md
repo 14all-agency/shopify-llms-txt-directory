@@ -9,68 +9,68 @@
 - Created At: 2025-07-28T21:38:02Z
 - Contact Email: contact@contixogroup.com
 - Address: 13947 Central Ave, Chino, CA 91710
-- Updated At: 2026-12-01T00:52:13.033Z
+- Updated At: 2026-12-09T00:53:38.550Z
 
 ## Products
 
 - [Contixo F30 Gaia](https://contixodrones.com/products/contixo-f30-gps-4k-drone-with-uhd-camera-brushless-motor-follow-me-2-batteries-carrying-case-foldable-fpv-quadcopter-for-kids-adults): The Contixo F30 Gaia is a foldable GPS drone with a 4K camera, designed for beginners and seasoned flyers alike. Weighing under 250g, it needs no FAA registration, and brushless motors deliver quiet, efficient power. GPS + GLONASS, Follow Me, Tap Fly, and Waypoint Navigation make cinematic shots easy, and two included batteries provide up to 32 minutes of total flight time. Key Features 4K UHD Camera: Clear, high-resolution aerial photos and 1080P video. GPS + GLONASS: Dual satellite positioning for accurate, reliable flight outdoors. Follow Me & Waypoints: Hands-free tracking and route planning with a built-in map. Intelligent Return Home: Returns automatically on low battery or lost connection. Brushless Motors: Quieter, longer-lasting, and more powerful than brushed motors. Two Batteries Included: Up to 32 minutes of total flight time, 16 minutes per battery. Long Range & Wind Resistant: Up to 3,600 feet of control range and stable flight in winds up to level 7. What's in the Box 1 x F30 Drone 1 x Remote Control 2 x Batteries 1 x Carrying Case
-  Updated: 2026-11-30T19:10:43Z
+  Updated: 2026-12-03T14:39:47Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/YWJzOi8vc3RvcmVpbWFnZXMvY29udGl4by83NmYyMGNiYzQxMWJhYmY0ODVhNjUzZTg0ODQ5ZWUzN2U4NjVlM2MyLmpwZWc.jpg?v=1757367599
   Price: $229.99 USD
 - [Contixo F23 Helio](https://contixodrones.com/products/contixo-f23-pro-drone): The Contixo F23 Helio is a GPS camera drone with a built-in 4.5" screen remote, so you can watch the live feed without a smartphone. GPS and optical flow keep it stable while Follow Me, circle flight, and waypoint routes help you capture smooth footage up to 600 feet away. Two included batteries deliver up to 46 minutes of total flight time. Key Features 4.5" Screen Remote: View live video, flight path, and telemetry right on the controller. GPS Smart Flight: Follow Me, Waypoint Flight, Orbit Mode, and Return to Home. Up to 46 Minutes of Flight: Two 7.4V 1600mAh batteries, each delivering up to 23 minutes. 720P HD Camera: 60° field of view with a lens adjustable from −90° to 0°. 5GHz FPV Transmission: Smooth live video up to 600 feet away. No FAA Registration: Weighs just 8.3 oz, under the FAA registration threshold. Complete Travel Kit: Includes a 16GB memory card, spare propellers, landing pad, and travel case. What's in the Box 1 x F23 Drone 1 x Remote Control with 4.5" Screen 2 x Rechargeable Batteries 1 x 16GB Memory Card 1 x Spare Propeller Set 1 x Landing Pad 1 x Micro-USB Cable 1 x Carrying Case
-  Updated: 2026-12-01T00:39:07Z
+  Updated: 2026-12-09T00:30:57Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F23-New_Main.jpg?v=1793996185
   Price: $149.99 USD
 - [Contixo F29 Altura Max](https://contixodrones.com/products/f29-altura-max): The Contixo F29 Altura Max is a foldable 4K drone with a 3-axis gimbal and a 5" HD touchscreen remote, built for cinematic footage without a smartphone. GPS positioning, optical flow, and automatic return home keep every flight stable and safe. Two included batteries deliver up to 46 minutes of total flight time. Key Features 4K UHD Camera: 3840×2160 photos and video with a 105° field of view and 70° adjustable angle. 3-Axis Gimbal: Smooth, shake-free footage with vertical, panoramic, and time-lapse modes. 5" HD Touchscreen Remote: Live video, flight data, and route planning right on the controller. Intelligent Flight Modes: GPS Follow, Orbit, Waypoints, Spiral, Far Fly, and Skyrocket. Long Range: Control range up to 3,000 m with up to 2,000 m of image transmission. Up to 46 Minutes of Flight: Two batteries, each providing up to 23 minutes. Under 249g: No FAA registration needed for recreational flying. What's in the Box 1 x F29 Drone 1 x Screen Remote Control 2 x Batteries 8 x Propeller Blades 1 x USB Cable 1 x Landing Pad 1 x Carrying Case 1 x 32GB SD Card 1 x User Manual
-  Updated: 2026-11-30T17:00:16Z
+  Updated: 2026-12-09T00:50:46Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F29-Image-03.jpg?v=1758838832
   Price: $499.99 USD
 - [Contixo F33 Vortex](https://contixodrones.com/products/contixo-f33-vortex): The Contixo F33 Vortex is a professional GPS drone for adults, with a 4K camera on a 2-axis gimbal and a 5.5" touchscreen remote. Brushless motors deliver up to 42 minutes of flight per battery, and front-side laser obstacle avoidance adds confidence on every flight. At 615g, FAA registration is required. Key Features 4K UHD Camera: 3840×2160 photos and 4K/30fps video with a 100° lens and 80° adjustable angle. 2-Axis Gimbal + EIS: Stabilized, shake-free footage with panoramic and time-lapse modes. 5.5" Touchscreen Remote: Live view and easy control right on the controller. Advanced Flight Modes: Follow Me, Orbit, Spiral, Far Fly, Skyrocket, Fixed Speed Cruise, and GPS Return Home. Obstacle Avoidance: Front-side laser sensing plus GPS and optical flow for precise hovering. Long Range: Digital real-time transmission up to 4 miles. Up to 42-Minute Flights: Efficient brushless motors keep you in the air longer. What's in the Box 1 x F33 Drone 1 x Screen Remote Control 1 x Battery 8 x Propeller Blades 1 x USB Cable 1 x Carrying Case 1 x 32GB SD Card 1 x User Manual
-  Updated: 2026-11-23T19:37:20Z
+  Updated: 2026-12-08T11:54:57Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F33-Image-04.jpg?v=1758839278
   Price: $799.99 USD
 - [Contixo F28 Stratus Max](https://contixodrones.com/products/f28-premium-2-axis-gimbal-drone): The Contixo F28 Stratus Max adds a 2-axis gimbal with electronic image stabilization to a compact 4K GPS drone. A 110° wide-angle lens captures sweeping landscapes, and GPS features like Follow Me, Waypoint, and Auto Return make smooth, cinematic footage easy. Up to 23 minutes of flight time and a 3,280-foot control range let you explore farther. Key Features 4K UHD Camera: 3840×2160 resolution with a 110° wide-angle lens and 70° adjustable angle. 2-Axis Gimbal + EIS: Reduces shake and vibration for steady, clear video. Follow Me & Waypoint: GPS tracking follows your moves or flies a route you tap on your phone. Real-Time FPV & Selfie Mode: Live video to your smartphone and easy aerial selfies. GPS Auto Return: Returns to the starting point when needed. Long Flight & Range: Up to 23 minutes per battery and up to 3,280 feet of control range. What's in the Box 1 x F28 Premium Drone 1 x Transmitter 1 x Battery (Installed) 1 x Landing Pad 8 x Replacement Blades
-  Updated: 2026-11-30T09:36:25Z
+  Updated: 2026-12-08T20:42:46Z
   Vendor: Contixo Drones
   Product Type: Drone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/81YAmziJmbL._AC_SL1500.jpg?v=1757367606
   Price: $279.99 USD
 - [Contixo F16 Ziro Mini Drone - Brushless Motors, Foldable, FAA-Exempt, Portable](https://contixodrones.com/products/contixo-f16-ziro): Fly smarter with the Contixo F16 Ziro Mini Drone! Features brushless motors, foldable design, FAA-exempt lightweight build, and smart flight modes for dynamic flying.
-  Updated: 2026-12-01T00:44:47Z
+  Updated: 2026-12-09T00:52:55Z
   Vendor: Contixo Drones
   Product Type: Drone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F16-ProHero.png?v=1757367608
   Price: $49.99 USD
 - [Contixo F21 Pro Drone - FAA-Exempt, Brushless Motors, FPV Screen, HD](https://contixodrones.com/products/f21-pro): Fly smarter with the Contixo F21 Pro Drone! Features brushless motors, 720p HD adjustable camera, FPV screen, foldable design, and advanced obstacle avoidance.
-  Updated: 2026-12-01T00:47:05Z
+  Updated: 2026-12-09T00:50:36Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F21-ProHero.png?v=1757367611
   Price: $74.99 USD
 - [Replacement Battery for F28 Stratus and F28 Stratus Max (2024+ Model)](https://contixodrones.com/products/contixo-replacement-drone-battery-2000mah-for-f28-f28pro-old-version): Keep your Contixo F28 Stratus and F28 Stratus Max in the air longer. This genuine Contixo replacement battery delivers the same power as the one that came in the box, so you can swap packs, recharge, and get back to flying without cutting your session short.This 2000mAh pack is for 2024 and newer F28 models. Own an original 2023 F28 or F28 Pro? Choose the 1500mAh 2023 battery instead.Features Genuine Contixo Power: Built to the original F28 Stratus and F28 Stratus Max specification for a secure fit and reliable, consistent output. More Time Flying: Each charge adds approximately 23 to 25 minutes of flight time, so a spare pack can double your time in the air. Built-In Protection: Integrated safety circuitry guards against overcharge, over-discharge, and short circuits for safe, dependable use. Rechargeable: Lightweight lithium polymer cells can be recharged hundreds of times. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. Specifications Battery Type: Lithium Polymer (Li-Po), rechargeable Voltage: 7.4V Capacity: 2000mAh Flight Time: Approximately 23 to 25 minutes What's Included1x Contixo F28 Stratus (2024+) Replacement BatteryCompatibility: Fits the 2024 and newer Contixo F28 Stratus and F28 Stratus Max. Not compatible with the 2023 F28 or F28 Pro.
-  Updated: 2026-11-29T19:26:07Z
+  Updated: 2026-12-08T14:18:07Z
   Vendor: Contixo Drones
   Product Type: Batteries
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F28_D7_R1_i2.jpg?v=1757367616
   Price: $39.99 USD
 - [Propeller Blade Protector Kit for F19 Arvo](https://contixodrones.com/products/contixo-f19-drone-extra-spare-replacement-blades-propeller-kit): About this item Package includes: 2 propellers (1 'A' & 1 'B' Blade) 4 Propeller Guards High Quality ABS Material Compatible Model: Contixo F19 Brush motor (Old Model) Color: Black About this item Package includes: 4 Propellers (2x A-SIDE & 2x B-SIDE Blades) 4 Propeller Guards 1 Screwdriver 1 Micro USB Charging Cable High Quality ABS Material: Won't crack or tear under pressure Compatible Model: Contixo F19 Arvo (Designed for Pre-2024 Edition with Brushed Motors) Color: Black This item can be used as Replacement when the Original Propellers get Damaged. NOTE: Please refer to the owner's manual when installing A-SIDE and B-SIDE propellers.
-  Updated: 2026-10-07T13:49:54Z
+  Updated: 2026-12-05T04:30:27Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
@@ -91,7 +91,7 @@
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F19_Replacement_Propellers.png?v=1757367622
   Price: $14.99 USD
 - [Replacement Battery for F28 and F28 Pro (2023 Model)](https://contixodrones.com/products/contixo-replacement-drone-battery-2000mah-for-f28-f28pro): Keep your Contixo F28 and F28 Pro (2023 model) in the air longer. This genuine Contixo replacement battery delivers the same power as the one that came in the box, so you can swap packs, recharge, and get back to flying without cutting your session short.This 1500mAh pack is for the original 2023 F28 and F28 Pro. If you own a 2024 or newer F28 Stratus or F28 Stratus Max, choose the 2000mAh F28 battery instead.Features Genuine Contixo Power: Built to the original F28 and F28 Pro (2023 model) specification for a secure fit and reliable, consistent output. More Time Flying: Each charge adds approximately 25 minutes of flight time, so a spare pack can double your time in the air. Built-In Protection: Integrated safety circuitry guards against overcharge, over-discharge, and short circuits for safe, dependable use. Rechargeable: Lightweight lithium polymer cells can be recharged hundreds of times. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. Specifications Battery Type: Lithium Polymer (Li-Po), rechargeable Voltage: 7.4V Capacity: 1500mAh Flight Time: Approximately 25 minutes What's Included1x Contixo F28 (2023) Replacement BatteryCompatibility: Fits the 2023 Contixo F28 and F28 Pro only. Not compatible with 2024 and newer F28 Stratus or F28 Stratus Max models.
-  Updated: 2026-11-28T00:38:14Z
+  Updated: 2026-12-05T14:15:17Z
   Vendor: Contixo Drones
   Product Type: Batteries
   Availability: Available
@@ -106,13 +106,13 @@
   Price: $59.99 USD
 - [Contixo TD2 Butterfly Kids Drone - LED Lights, 360-](https://contixodrones.com/products/contixo-td2-butterfly-drone-with-led-light-effects): Soar to new heights with the Contixo TD2 Butterfly Kids Drone! Easy to fly, 360- stunts, and 
  LED lights are perfect for fun and learn
-  Updated: 2026-11-30T23:12:36Z
+  Updated: 2026-12-09T00:50:36Z
   Vendor: Contixo Drones
   Product Type: Drone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/TD2-Vari-3_copy.jpg?v=1757367634
   - [Blue](https://contixodrones.com/products/contixo-td2-butterfly-drone-with-led-light-effects?variant=49053565518070)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/1-1B.jpg?v=1757367634
     Price: $99.99 USD
   - [Pink](https://contixodrones.com/products/contixo-td2-butterfly-drone-with-led-light-effects?variant=49053565550838)
@@ -120,7 +120,7 @@
     Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/1P.jpg?v=1757367634
     Price: $99.99 USD
 - [Contixo TD1 Dragonfly](https://contixodrones.com/products/contixo-td1-dragonfly): The Contixo TD1 Dragonfly is a light-up stunt drone made for kids and beginners. One-button takeoff, landing, and altitude hold keep flights simple, while 360° rotations and flips add the excitement. Bright LED strips light up night flights, and two rechargeable batteries extend play time up to 16 minutes. Key Features 360° Stunts: Rotations and flips at the press of a button. LED Light Effects: Bright LED strips light up the drone for night flying. Easy to Fly: One-button takeoff and landing, altitude hold, and headless mode. Speed Switch: 2.4GHz anti-interference remote with adjustable speed for multiple players at once. Two Batteries: Up to 16 minutes of total flight time. Protected Propellers: A round guard surrounds the propellers for safer play. Pocket Size: Measures just 6.7 x 6.7 x 1.6 inches. What's in the Box 1 x TD1 Drone 1 x Remote Control 2 x Batteries 2 x Spare Propellers 1 x Charging Cable 1 x Mini Screwdriver
-  Updated: 2026-12-01T00:38:58Z
+  Updated: 2026-12-09T00:50:36Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
@@ -133,43 +133,50 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/1_5a1f0500-af9a-4fae-bb58-3aab49838a82.jpg?v=1757367636
     Price: $37.99 USD
+- [Contixo F28 Stratus](https://contixodrones.com/products/contixo-f28-stratus): The Contixo F28 Stratus is a compact GPS drone with a 2K camera in a sub-250g foldable frame. GPS and intelligent flight modes like Follow Me, Waypoint, Orbit, and Selfie Mode handle the hard work, while panoramic and time-lapse modes expand your creative options. It is FAA registration-exempt for recreational use. Key Features 2K Camera with Gimbal: 2048×1152 photos with an 85° lens and gimbal-stabilized tilt from −90° to 0°. GPS Smart Flight: Follow Me, Waypoint, Orbit, and Selfie Mode. 5GHz Live Video: Stable, low-latency FPV up to 1,000 feet through the Contixo F28 app. 1,700-Foot Control Range: 2.4GHz controller for confident range in open areas. Extended Flight Time: 7.4V 2000mAh battery and 1503 brushless motors for long sessions. Creative Modes: Panoramic capture, time-lapse, and one-key scenic flight paths. Sub-250g Foldable Design: Weighs 247g, so no FAA registration is needed for recreational use. What's in the Box 1 x F28 Stratus Drone 1 x Remote Control 1 x Intelligent Flight Battery 1 x Type-C Charging Cable
+  Updated: 2026-12-08T22:46:06Z
+  Vendor: Contixo Drones
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F28-2_copy.jpg?v=1757367639
+  Price: $159.99 USD
 - [Contixo F19 Arvo](https://contixodrones.com/products/contixo-f19-arvo): The Contixo F19 Arvo is a compact, foldable camera drone that makes it easy for beginners to get airborne right out of the box. Its built-in WiFi camera records 1080P Full HD photos and video, and auto-hovering keeps it steady so you can focus on the shot. Two included 1800mAh batteries keep the fun going longer. Key Features Full HD WiFi Camera: Captures 1920×1080 photos and video with a 90° field of view. Auto-Hover Stability: Altitude hold keeps the drone locked in position for smooth, controlled flights. Two Batteries Included: Two 1800mAh Li-Po batteries for back-to-back flight sessions. 2.4GHz Remote Control: Responsive control up to 80 meters in open conditions. Live FPV via Free App: Stream real-time video through the WiFi UAV app on iOS or Android. Foldable & Lightweight: Weighs just 143g and folds to 5.59 x 2.91 x 2.04 inches for easy carrying.
-  Updated: 2026-12-01T00:50:18Z
+  Updated: 2026-12-09T00:52:56Z
   Vendor: Contixo Drones
   Product Type: Drone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F19_Hero_copy.jpg?v=1757367642
   Price: $59.99 USD
 - [Replacement Remote Controller for F30 Gaia](https://contixodrones.com/products/contixo-f30-drone-spare-transmitter-remote-controller-high-range-drone-transmitter-contixo-f30-remote): Lost, broken, or worn-out controller? This genuine Contixo replacement remote is made for the F30 Gaia, so you can get back to flying with the same controls and feel as the original.Features Original Contixo Controller: Same layout and functions as the remote included with the F30 Gaia, so there is nothing new to learn. Reliable Connection: Pairs with your drone for responsive, dependable control. Familiar One-Key Controls: Takeoff, landing, and flight functions work just like the original remote. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. Specifications Control Range: Up to 1000m (approx. 3,280 ft) in open conditionsWhat's Included1x Contixo F30 Gaia Replacement Remote ControllerCompatibility: Designed for the Contixo F30 Gaia drone only. Pair the remote with your drone following the instructions in your owner's manual.
-  Updated: 2026-10-08T09:54:38Z
+  Updated: 2026-12-05T18:34:45Z
   Vendor: Contixo Drones
   Product Type: Remote Controllers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F30F31-main_b0648f5d-20b7-4c72-9b96-4be2e0f7215d.png?v=1757367648
   Price: $34.99 USD
 - [Replacement Remote Controller for F24 Zoro](https://contixodrones.com/products/contixo-f24-drone-spare-transmitter-remote-controller-high-range-drone-transmitter-contixo-f24-remote): Lost, broken, or worn-out controller? This genuine Contixo replacement remote is made for the F24 Zoro, so you can get back to flying with the same controls and feel as the original.Features Original Contixo Controller: Same layout and functions as the remote included with the F24 Zoro, so there is nothing new to learn. Reliable Connection: Pairs with your drone for responsive, dependable control. Familiar One-Key Controls: Takeoff, landing, and flight functions work just like the original remote. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. What's Included1x Contixo F24 Zoro Replacement Remote ControllerCompatibility: Designed for the Contixo F24 Zoro drone. Pair the remote with your drone following the instructions in your owner's manual.
-  Updated: 2026-10-08T09:54:39Z
+  Updated: 2026-12-03T02:30:40Z
   Vendor: Contixo Drones
   Product Type: Remote Controllers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F22F24-main1_7ecb5b77-d262-47a5-b35d-8972bfbe9cd4.png?v=1757367650
   Price: $39.99 USD
 - [Replacement Remote Controller for F22 Avis](https://contixodrones.com/products/contixo-f22-drone-spare-transmitter-remote-controller-high-range-drone-transmitter-contixo-f22-remote): Lost, broken, or worn-out controller? This genuine Contixo replacement remote is made for the F22 Avis, so you can get back to flying with the same controls and feel as the original.Features Original Contixo Controller: Same layout and functions as the remote included with the F22 Avis, so there is nothing new to learn. Reliable Connection: Pairs with your drone for responsive, dependable control. Familiar One-Key Controls: Takeoff, landing, and flight functions work just like the original remote. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. Specifications Frequency: 2.4GHz Battery: Built-in rechargeable, approx. 60-minute charge via Micro USB What's Included1x Contixo F22 Avis Replacement Remote ControllerCompatibility: Designed for the Contixo F22 Avis drone only. Pair the remote with your drone following the instructions in your owner's manual.
-  Updated: 2026-10-28T23:08:20Z
+  Updated: 2026-12-03T01:44:24Z
   Vendor: Contixo Drones
   Product Type: Remote Controllers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F22F24-main1.png?v=1757367652
   Price: $29.99 USD
 - [Replacement Remote Controller for F35 Hermes](https://contixodrones.com/products/contixo-f35-drone-spare-transmitter-remote-controller-high-range-drone-transmitter-contixo-f35-remote): Lost, broken, or worn-out controller? This genuine Contixo replacement remote is made for the F35 Hermes, so you can get back to flying with the same controls and feel as the original.Features Original Contixo Controller: Same layout and functions as the remote included with the F35 Hermes, so there is nothing new to learn. Reliable Connection: Pairs with your drone for responsive, dependable control. Familiar One-Key Controls: Takeoff, landing, and flight functions work just like the original remote. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. What's Included1x Contixo F35 Hermes Replacement Remote ControllerCompatibility: Designed for the Contixo F35 Hermes drone only. Pair the remote with your drone following the instructions in your owner's manual.
-  Updated: 2026-11-27T22:50:08Z
+  Updated: 2026-12-05T17:09:03Z
   Vendor: Contixo Drones
   Product Type: Remote Controllers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F35-main_ba709237-2e73-4f22-aa01-6f2bd6a5bb1f.jpg?v=1757367655
   Price: $39.99 USD
 - [Replacement Remote Controller for F16 Ziro](https://contixodrones.com/products/contixo-f16-drone-spare-transmitter-remote-controller-high-range-drone-transmitter-contixo-f16-remote-1): Lost, broken, or worn-out controller? This genuine Contixo replacement remote is made for the F16 Ziro, so you can get back to flying with the same controls and feel as the original.It features the built-in 2.4-inch FPV screen, so you can watch a live view from your drone without a phone.Features Original Contixo Controller: Same layout and functions as the remote included with the F16 Ziro, so there is nothing new to learn. Reliable Connection: Pairs with your drone for responsive, dependable control. Familiar One-Key Controls: Takeoff, landing, and flight functions work just like the original remote. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. Specifications Display: 2.4-inch FPV screen Control Range: Up to 80m (approx. 260 ft) What's Included1x Contixo F16 Ziro Replacement Remote ControllerCompatibility: Designed for the Contixo F16 Ziro drone only. Pair the remote with your drone following the instructions in your owner's manual.
-  Updated: 2026-10-08T09:54:38Z
+  Updated: 2026-12-03T01:12:12Z
   Vendor: Contixo Drones
   Product Type: Remote Controllers
   Availability: Available
@@ -233,14 +240,14 @@
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/p-d-img-F30B1.jpg?v=1757367675
   Price: $69.99 USD
 - [Replacement Battery for F31 Eros](https://contixodrones.com/products/contixo-f31-drone-for-kids-adults-wifi-4k-uhd-camera-and-gps-single-battery): Keep your Contixo F31 Eros in the air longer. This genuine Contixo replacement battery delivers the same power as the one that came in the box, so you can swap packs, recharge, and get back to flying without cutting your session short.Features Genuine Contixo Power: Built to the original F31 Eros specification for a secure fit and reliable, consistent output. More Time Flying: Each charge adds approximately 25 minutes of flight time, so a spare pack can double your time in the air. Built-In Protection: Integrated safety circuitry guards against overcharge, over-discharge, and short circuits for safe, dependable use. Rechargeable: Lightweight lithium polymer cells can be recharged hundreds of times. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. Specifications Battery Type: Lithium Polymer (Li-Po), rechargeable Voltage: 7.7V Capacity: 1820mAh Flight Time: Approximately 25 minutes Charging Time: Approx. 150 minutes What's Included1x Contixo F31 Eros Replacement BatteryCompatibility: Designed for the Contixo F31 Eros drone.
-  Updated: 2026-11-30T08:01:16Z
+  Updated: 2026-12-03T12:03:26Z
   Vendor: Contixo Drones
   Product Type: Batteries
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/p-d-img-F31B1.jpg?v=1757367677
   Price: $34.99 USD
 - [Replacement Battery for F22 Avis](https://contixodrones.com/products/extra-spare-backup-replacement-li-po-battery-for-contixo-f22-quadcopter-drone-1-pack): Keep your Contixo F22 Avis in the air longer. This genuine Contixo replacement battery delivers the same power as the one that came in the box, so you can swap packs, recharge, and get back to flying without cutting your session short.Features Genuine Contixo Power: Built to the original F22 Avis specification for a secure fit and reliable, consistent output. More Time Flying: Each charge adds up to 18 minutes of flight time, so a spare pack can double your time in the air. Built-In Protection: Integrated safety circuitry guards against overcharge, over-discharge, and short circuits for safe, dependable use. Rechargeable: Lightweight lithium polymer cells can be recharged hundreds of times. Worry-Free Support: Backed by a one-year manufacturer warranty plus US-based customer service and technical support. Specifications Battery Type: Lithium Polymer (Li-Po), rechargeable Voltage: 7.4V Capacity: 1200mAh Flight Time: Up to 18 minutes What's Included1x Contixo F22 Avis Replacement BatteryCompatibility: Designed for the Contixo F22 Avis drone only.
-  Updated: 2026-11-27T20:48:40Z
+  Updated: 2026-12-06T17:16:26Z
   Vendor: Contixo Drones
   Product Type: Batteries
   Availability: Available
@@ -268,7 +275,7 @@
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/71M8Kxi97SL._AC_SL1500.jpg?v=1772826206
   Price: $59.99 USD
 - [Replacement Propeller Kit for F33 Vortex](https://contixodrones.com/products/replacement-propeller-kit-for-f33-vortex): Get back in the air fast after a hard landing or a run-in with a tree. This genuine Contixo propeller kit is made for the F33 Vortex, so the blades fit cleanly and keep your drone flying smooth, stable, and balanced.Features Exact Fit: Matched to the F33 Vortex motor shafts and arm design for secure, wobble-free installation. Durable ABS Construction: High-quality ABS plastic resists cracking and tearing under flight stress. Restores Performance: Fresh, balanced blades reduce vibration for steadier hovering and smoother video. Quick Swap: Keep a spare set in your case so a damaged blade never ends the flying day. Specifications Material: ABS plastic Color: Black with yellow tips Installation: Install with the yellow tips facing up. What's Included4 propellersCompatibility: Designed for the Contixo F33 Vortex drone only.
-  Updated: 2026-11-30T17:21:45Z
+  Updated: 2026-12-08T23:17:42Z
   Vendor: Contixo Drones
   Product Type: Propellers
   Availability: Available
@@ -282,7 +289,7 @@
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F29-Image-10.jpg?v=1772041591
   Price: $19.99 USD
 - [Contixo F15 Astro](https://contixodrones.com/products/contixo-f15-astro): The Contixo F15 Astro is built for young pilots and first-time fliers, with a 2.4" screen remote that shows live video without a smartphone. One-key takeoff, altitude hold, and headless mode keep every flight steady, while RGB LED lights and 3D flips make it fun to fly day or night. Two included batteries deliver up to 12 minutes of total flight time. Key Features 720P HD Camera: Captures 1280×720 photos and video at 30fps with a 60° wide-angle lens and a lens angle adjustable from −90° to 90°. 2.4" Screen Remote: Live FPV video appears right on the controller, so there is no phone or app to set up. Beginner-Friendly Controls: One-key takeoff and landing, altitude hold, and headless mode help new pilots stay in control. Smart Flight Modes: Gesture selfie, trajectory flight, and gravity sensing add creative ways to fly. Reliable 2.4GHz Signal: Control range up to 350 feet with FPV video up to 150 feet. Two Rechargeable Batteries: Two 580mAh batteries provide up to 12 minutes of combined flight time. Flips, Lights & Safety: One-button 3D flips, RGB LED lighting, and an emergency stop button for quick motor cutoff.
-  Updated: 2026-11-29T06:44:56Z
+  Updated: 2026-12-03T05:44:30Z
   Vendor: Contixo Drones
   Product Type: 
   Availability: Available
@@ -299,51 +306,51 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F15-Pink-Image-01.jpg?v=1775068867
     Price: $54.99 USD
+- [Contixo F27 Halo](https://contixodrones.com/products/contixo-f27-halo): The Contixo F27 Halo is a foldable, light-up drone built for beginners and young fliers who want a step-up experience without the learning curve. Its 4.3" screen remote shows live video with no smartphone required, and optical flow positioning with altitude hold keeps it steady. Two included batteries provide up to 18 minutes of total flight time. Key Features 720P HD Camera: 1280×720 video at 30fps with a 60° lens and 90° adjustable tilt. 4.3" Screen Remote: Live FPV viewing right out of the box, no app needed. Optical Flow & Altitude Hold: Dual stabilization keeps the drone hovering precisely. Flips & LED Lights: One-button 360° flips and multi-color LED modes for day and night flying. Smart Flight Modes: Gesture control, trajectory flight, and headless mode. Two Rechargeable Batteries: Two 1300mAh batteries for up to 18 minutes of combined flight. Built-In Propeller Guards: Integrated guards add safety for new pilots. What's in the Box 1 x F27 Halo Drone 1 x Remote Control with 4.3" Screen 2 x 1300mAh Rechargeable Batteries
+  Updated: 2026-12-09T00:28:37Z
+  Vendor: Contixo Drones
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F27-Image-01.jpg?v=1775070528
+  Price: $129.99 USD
 - [Replacement Propeller Set for TD1](https://contixodrones.com/products/td1-propeller-set): Get back in the air fast after a hard landing or a run-in with a tree. This genuine Contixo propeller kit is made for the TD1 Dragonfly, so the blades fit cleanly and keep your drone flying smooth, stable, and balanced.Features Exact Fit: Matched to the TD1 Dragonfly motor shafts and arm design for secure, wobble-free installation. Durable ABS Construction: High-quality ABS plastic resists cracking and tearing under flight stress. Restores Performance: Fresh, balanced blades reduce vibration for steadier hovering and smoother video. Quick Swap: Keep a spare set in your case so a damaged blade never ends the flying day. Specifications Material: ABS plastic Installation: Follow your owner's manual to match each blade to the correct motor. What's Included4 propellersCompatibility: Designed for the Contixo TD1 Dragonfly drone.
-  Updated: 2026-11-13T02:11:14Z
+  Updated: 2026-12-05T17:06:29Z
   Vendor: Contixo Drones
   Product Type: Propellers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/TD1Propellerset.png?v=1775631849
   Price: $9.99 USD
 - [Replacement Propeller Set for F21 Pro](https://contixodrones.com/products/replacement-propeller-set-for-f21-pro): Get back in the air fast after a hard landing or a run-in with a tree. This genuine Contixo propeller kit is made for the F21 Lumo Pro, so the blades fit cleanly and keep your drone flying smooth, stable, and balanced.Features Exact Fit: Matched to the F21 Lumo Pro motor shafts and arm design for secure, wobble-free installation. Durable ABS Construction: High-quality ABS plastic resists cracking and tearing under flight stress. Restores Performance: Fresh, balanced blades reduce vibration for steadier hovering and smoother video. Quick Swap: Keep a spare set in your case so a damaged blade never ends the flying day. Specifications Material: ABS plastic Installation: Follow your owner's manual to match each blade to the correct motor. What's Included4 propellersCompatibility: Designed for the Contixo F21 Lumo Pro drone.
-  Updated: 2026-11-29T06:48:49Z
+  Updated: 2026-12-06T16:47:42Z
   Vendor: Contixo Drones
   Product Type: Propellers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F21-Propropellerset.jpg?v=1775632052
   Price: $14.99 USD
 - [Replacement Propeller Set for F28](https://contixodrones.com/products/replacement-propeller-set-for-f28): Get back in the air fast after a hard landing or a run-in with a tree. This genuine Contixo propeller kit is made for the F28 Stratus, so the blades fit cleanly and keep your drone flying smooth, stable, and balanced.Features Exact Fit: Matched to the F28 Stratus motor shafts and arm design for secure, wobble-free installation. Durable ABS Construction: High-quality ABS plastic resists cracking and tearing under flight stress. Restores Performance: Fresh, balanced blades reduce vibration for steadier hovering and smoother video. Quick Swap: Keep a spare set in your case so a damaged blade never ends the flying day. Specifications Material: ABS plastic Installation: Follow your owner's manual to match each blade to the correct motor. What's Included4 propellersCompatibility: Designed for the Contixo F28 Stratus drone.
-  Updated: 2026-11-29T01:30:42Z
+  Updated: 2026-12-05T23:45:46Z
   Vendor: Contixo Drones
   Product Type: Propellers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F28PropellerSet.jpg?v=1775632460
   Price: $14.99 USD
-- [Contixo F26 Volant](https://contixodrones.com/products/f26-volant): The Contixo F26 Volant is made for first flights that feel easy and fun. A 4.3" screen remote shows live video with no phone needed, while brushless motors and optical flow keep it hovering smoothly. Four-sided infrared sensing helps detect nearby obstacles so new pilots can explore with confidence. Key Features 4.3" Screen Remote: Real-time FPV right on the controller, so you can pick it up and fly. Brushless Motors: Smooth, steady power paired with optical flow stabilization. Obstacle Sensing: Four-sided infrared sensors help detect nearby obstacles. 480P Camera: Record your flights with live FPV transmission up to 240 feet. Dual-Battery System: 2000mAh drone battery plus a 1200mAh controller battery. One-Key Controls: Takeoff, landing, return, and emergency stop at the press of a button. What's in the Box 1 x F26 Drone 1 x Remote Controller with 4.3" Screen 2 x Batteries 1 x 16GB SD Card 1 x Transport Case 1 x Type-C Data Cable 4 x Propeller Guards 8 x Propeller Blades
-  Updated: 2026-12-01T00:39:31Z
-  Vendor: Contixo Drones
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0763/2506/0854/files/F26-MI-Image-01.jpg?v=1790009159
-  Price: $89.99 USD
 
 ## Collections
 
 - [Accessories](https://contixodrones.com/collections/accessories)
-  Updated: 2026-11-30T12:30:48Z
+  Updated: 2026-12-08T12:27:26Z
   Total Products: 31
 - [Pro Series](https://contixodrones.com/collections/pro-series)
   Updated: 2026-11-27T16:29:46Z
   Total Products: 10
 - [Core Series](https://contixodrones.com/collections/core-series)
-  Updated: 2026-11-30T12:30:48Z
+  Updated: 2026-12-08T12:27:26Z
   Total Products: 12
 - [Batteries](https://contixodrones.com/collections/batteries)
-  Updated: 2026-11-30T12:30:48Z
+  Updated: 2026-12-07T12:25:52Z
   Total Products: 13
 - [Propellers](https://contixodrones.com/collections/propellers)
-  Updated: 2026-11-30T12:30:48Z
+  Updated: 2026-12-08T12:27:26Z
   Total Products: 11
 - [Remote Controllers](https://contixodrones.com/collections/remote-controllers)
   Updated: 2026-11-28T12:29:39Z
@@ -352,7 +359,7 @@
   Updated: 2026-11-23T12:23:18Z
   Total Products: 1
 - [On ](https://contixodrones.com/collections/on-)
-  Updated: 2026-11-30T12:30:48Z
+  Updated: 2026-12-08T12:27:26Z
   Total Products: 20
 
 ## Blogs
