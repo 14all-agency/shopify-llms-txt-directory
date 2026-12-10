@@ -8,63 +8,91 @@
 - Timezone: America/New_York
 - Created At: 2025-10-02T05:11:23Z
 - Contact Email: support@hugsgifts.com
-- Updated At: 2026-12-03T01:18:54.127Z
+- Updated At: 2026-12-10T01:37:32.141Z
 
 ## Products
 
 - [Tissue Box Holder Reclining Santa Holiday Décor](https://hugsgifts.com/products/tissue-box-holder-reclining-santa-holiday-decor): Holiday Décor Doesn't Have to Be So SeriousDispense tissues with a cheeky holiday accent — reclining Santa design, tissues dispense from the rear, combines seasonal décor and everyday tissue accessWhy This Festive Tissue Holder Is Perfect for You ✔ A cheeky twist on Santa: The familiar red outfit, Santa hat and exaggerated reclining pose add a playful touch to seasonal displays without requiring an elaborate setup. ✔ Tissues become part of the punchline: Tissues dispense from Santa’s rear, turning ordinary tissue access into a humorous detail. The holder combines everyday use with holiday décor. ✔ A humorous gift for exchanges: Its cheeky design offers an unexpected option for Secret Santa or White Elephant exchanges, especially for someone who enjoys a playful joke. Specifications Product type: Tissue box holder Design: Reclining Santa figure Tissue dispensing location: Rear Package quantity: 1
-  Updated: 2026-12-01T13:35:00Z
+  Updated: 2026-12-04T12:58:56Z
   Vendor: Holiday Hugs Gift Shop | Gifts For All Occasions
   Product Type: Christmas Family Matching Pajamas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/Matinhome-Tissue-Box-Holder-Reclining-Santa-Holiday-D-cor-1.webp?v=1794068791
   Price: $29.99 USD
 - [Cordless Ionic Hair Straightening Brush](https://hugsgifts.com/products/cordless-mini-hair-straightening-brush): Discover the Cordless Ionic Hair Straightening Brush for effortless anti-frizz styling anywhere. Enjoy smooth strands on the go. Buy yours today.
-  Updated: 2026-11-30T19:10:10Z
+  Updated: 2026-12-08T13:33:24Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: Portable Hair Straightening Brush
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/f17eb77d-0a22-4b10-81c0-37bc8859573c.webp?v=1796019254
+  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/f17eb77d-0a22-4b10-81c0-37bc8859573c.webp?v=1796693598
   Price: $99.99 USD
-- [Ergonomic Neck Massager Pillow](https://hugsgifts.com/products/3-in-1-neck-massager-pillow-with-heat): Discover instant relief with the Ergonomic Neck Massager Pillow. Melt away desk tension with heat and memory foam. Shop now for a 30-day money-back guarantee.
-  Updated: 2026-11-30T19:59:03Z
+- [Titanium Smart Health Ring](https://hugsgifts.com/products/titanium-smart-health-ring): Discover the Titanium Smart Health Ring for effortless wellness tracking. Monitor heart rate, sleep, and stress in a lightweight design. Shop yours today.
+  Updated: 2026-12-10T01:30:15Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/1796021519006-o9ohunis92p.webp?v=1796021921
-  Price: $89.99 USD
-- [Travel Makeup Bag With LED Mirror](https://hugsgifts.com/products/travel-makeup-bag-with-led-mirror): Transform hotel rooms into a personal vanity studio using the Travel Makeup Bag With LED Mirror. Enjoy natural lighting and secure organization. Buy yours today.
-  Updated: 2026-12-02T22:30:09Z
-  Vendor: Holiday Hugs Gift Shop
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/pagepilot-product-image-1796066757547-23bfd58f-3023-4098-a7a9-7a82f8b48632.jpg?v=1796066803
-  - [Pink](https://hugsgifts.com/products/travel-makeup-bag-with-led-mirror?variant=68113330143309)
+  - [Black_7](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113325981773)
     Availability: Not Available
-    Price: $69.99 USD
-  - [Blue](https://hugsgifts.com/products/travel-makeup-bag-with-led-mirror?variant=68113330176077)
+    Price: $59.99 USD
+  - [Black_8](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326014541)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [Black_9](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326047309)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [Black_10](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326080077)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [RoseGold_7](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326112845)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [RoseGold_8](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326145613)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [RoseGold_9](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326178381)
     Availability: Available
-    Price: $69.99 USD
-- [Freestanding Bucket Towel Warmer - Gray](https://hugsgifts.com/products/bucket-towel-warmer): Transform your daily routine with the Freestanding Bucket Towel Warmer for consistent warmth and spa-like comfort.
-  Updated: 2026-12-02T22:57:26Z
+    Price: $59.99 USD
+  - [RoseGold_10](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326211149)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [Silver_7](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326243917)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [Silver_8](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326276685)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [Silver_9](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326309453)
+    Availability: Not Available
+    Price: $59.99 USD
+  - [Silver_10](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326342221)
+    Availability: Not Available
+    Price: $59.99 USD
+- [Ergonomic Neck Massager Pillow](https://hugsgifts.com/products/3-in-1-neck-massager-pillow-with-heat): Discover instant relief with the Ergonomic Neck Massager Pillow. Melt away desk tension with heat and memory foam. Shop now for a 30-day money-back guarantee.
+  Updated: 2026-12-08T13:16:21Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/pagepilot-product-image-1796015458860-ef556c3c-1057-45a2-af10-5f172c9d6932.jpg?v=1796018655
+  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/1796021519006-o9ohunis92p.webp?v=1796694023
+  Price: $89.99 USD
+- [Freestanding Bucket Towel Warmer - Grey](https://hugsgifts.com/products/bucket-towel-warmer): Transform your daily routine with the Freestanding Bucket Towel Warmer for consistent warmth and spa-like comfort. Order yours today with our risk-free trial.
+  Updated: 2026-12-09T23:06:15Z
+  Vendor: Holiday Hugs Gift Shop
+  Product Type: 
+  Availability: Available
   Price: $99.99 USD
 - [Red Light Therapy Face Mask and Neck Care Set](https://hugsgifts.com/products/red-light-therapy-face-mask): Discover the Red Light Therapy Face Mask and Neck Care Set. Bring spa results home for a vibrant complexion. Shop our risk-free trial today.
-  Updated: 2026-12-02T17:54:19Z
+  Updated: 2026-12-08T13:21:28Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 7-Color LED Face & Neck Mask
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/library-F36C474D-3250-4948-9E56-2FD787465BF1-L0-001.png?v=1796190627
+  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/pagepilot-product-image-1796017375878-2a8104db-0b12-476f-a8e9-210fbea0be3e.jpg?v=1796692883
   Price: $119.99 USD
-- [Heated Massage Reclining Stadium Seat](https://hugsgifts.com/products/heated-massage-reclining-stadium-seat): Discover the Heated Massage Reclining Stadium Seat for soothing warmth and comfort on cold bleachers. Shop now.
-  Updated: 2026-12-02T23:51:35Z
+- [Heated Massage Reclining Stadium Seat](https://hugsgifts.com/products/heated-massage-reclining-stadium-seat): Discover the Heated Massage Reclining Stadium Seat for soothing warmth and comfort on cold bleachers. Enjoy game day with a 30-day trial. Shop now.
+  Updated: 2026-12-08T13:18:53Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/1796019732200-zqjb3ybuuuf.webp?v=1796020113
+  Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/pagepilot-product-image-1796019746265-dc659ae9-00ef-48d2-b259-f2b6b373682c_f83c6c7e-9099-49b5-9121-a9e373f66dbc.jpg?v=1796692728
   Price: $129.99 USD
 
 ## Collections
@@ -76,10 +104,10 @@
   Updated: 2026-11-30T03:34:15Z
   Total Products: 1
 - [Best seller](https://hugsgifts.com/collections/best-seller)
-  Updated: 2026-12-02T12:15:56Z
+  Updated: 2026-12-08T01:31:41Z
   Total Products: 12
 - [New Arrivals](https://hugsgifts.com/collections/new-arrivals)
-  Updated: 2026-11-30T22:41:07Z
+  Updated: 2026-12-08T01:31:41Z
   Total Products: 7
 - [Mini Pocket Printers](https://hugsgifts.com/collections/mini-pocket-printers): Shop portable, inkless mini pocket printers and complete sticker printer bundles. Print custom stickers, notes, and photos straight from your phone via Bluetooth—no ink or toner required.
   Updated: 2026-11-26T22:23:02Z
@@ -119,6 +147,18 @@
     Updated: 2026-12-01T12:01:31Z
     Author: Holiday Hugs Gift Store
     Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Holiday Season Gift Ideas for Every Budget](https://hugsgifts.com/blogs/news/holiday-season-gift-ideas-for-every-budget): Holiday Season Gift Ideas for Every Budget
+    Updated: 2026-12-04T12:01:06Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [How to Choose Perfect Christmas Gifts for Kids](https://hugsgifts.com/blogs/news/how-to-choose-perfect-christmas-gifts-for-kids): How to Choose Perfect Christmas Gifts for Kids
+    Updated: 2026-12-05T12:01:11Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Inspiring Gift Ideas for Personalizing AI Printer Creations](https://hugsgifts.com/blogs/news/inspiring-gift-ideas-for-personalizing-ai-printer-creations): Inspiring Gift Ideas for Personalizing AI Printer Creations
+    Updated: 2026-12-08T12:01:55Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
 
 ## Store Pages
 
@@ -132,7 +172,7 @@
 ## Policies
 
 - [Privacy Policy](https://hugsgifts.com/policies/privacy-policy)
-  Updated: 2026-10-30T17:11:36Z
+  Updated: 2026-12-09T06:53:27Z
 - [Shipping Policy](https://hugsgifts.com/policies/shipping-policy)
   Updated: 2026-11-02T14:20:18Z
 - [Refund Policy](https://hugsgifts.com/policies/refund-policy)
