@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:24:20Z
 - Contact Email: youngwilliambrandon15041992@gmail.com
-- Updated At: 2026-12-03T01:48:41.973Z
+- Updated At: 2026-12-10T01:53:09.247Z
 
 ## Products
 
@@ -3448,14 +3448,7 @@
   - [Strawberry Fields Slate / King](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-slate?variant=44332463751255)
     Availability: Available
     Price: $75.60 USD
-- [FernPaperCo™ Embroidered Pillow Cover - Garden Party](https://fernpaperco.shop/products/embroidered-pillow-cover-garden-party): Shop the authentic FernPaperCo™ Embroidered Pillow Cover - Garden Party. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:52:08Z
-  Vendor: FernPaperCo™
-  Product Type: Home Decor > Throw Pillows
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/pil192-01.jpg?v=1790156244
-  Price: $125.10 USD
-[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0OTQyODA3LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDk0MjgwNyJ9)
+[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0OTEwMDM5LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDkxMDAzOSJ9)
 
 ## Collections
 
@@ -3559,6 +3552,15 @@
   - [Create the Perfect Floral Lifestyle with FernPaperCo™ Garden Party Wallpaper Mural Black and Thoughtful Stationery Gifts: Featuring Botanical Rugs Botanical Stationery and Vintage Floral Wallpaper](https://fernpaperco.shop/blogs/news/create-the-perfect-floral-lifestyle-with-fernpaperco™-garden-party-wallpaper-mural-black-and-thoughtful-stationery-gifts-featuring-botanical-rugs-botanical-stationery-and-vintage-floral-wallpaper): Create the Perfect Floral Lifestyle with FernPaperCo™ Garden Party Wallpaper Mural Black and Thoughtful Stationery Gifts: Featuring Botanical Rugs Botanical Stationery and Vintage Floral Wallpaper
     Updated: 2026-12-02T11:02:20Z
     Author: Fern Paper Co
+  - [Revitalize Your Space with FernPaperCo Herb Garden Wallpaper: A Journey Through Botanical Stationery and Cozy Home Decor](https://fernpaperco.shop/blogs/news/revitalize-your-space-with-fernpaperco-herb-garden-wallpaper-a-journey-through-botanical-stationery-and-cozy-home-decor): Revitalize Your Space with FernPaperCo Herb Garden Wallpaper: A Journey Through Botanical Stationery and Cozy Home Decor
+    Updated: 2026-12-07T11:01:47Z
+    Author: Fern Paper Co
+  - [Elevate Your Cozy Home with FernPaperCo™ Embroidered Lumbar Pillow Cover – Helena Featuring Botanical Stationery and Elegant Floral Lifestyle Gifts](https://fernpaperco.shop/blogs/news/elevate-your-cozy-home-with-fernpaperco™-embroidered-lumbar-pillow-cover-helena-featuring-botanical-stationery-and-elegant-floral-lifestyle-gifts): Elevate Your Cozy Home with FernPaperCo™ Embroidered Lumbar Pillow Cover – Helena Featuring Botanical Stationery and Elegant Floral Lifestyle Gifts
+    Updated: 2026-12-08T11:00:51Z
+    Author: Fern Paper Co
+  - [Immerse in Floral Splendor: FernPaperCo™ Percale Sheet Set - Garden Party Blue and Its Role in Your Cozy Home Decor Ventures](https://fernpaperco.shop/blogs/news/immerse-in-floral-splendor-fernpaperco™-percale-sheet-set-garden-party-blue-and-its-role-in-your-cozy-home-decor-ventures): Immerse in Floral Splendor: FernPaperCo™ Percale Sheet Set - Garden Party Blue and Its Role in Your Cozy Home Decor Ventures
+    Updated: 2026-12-09T11:02:34Z
+    Author: Fern Paper Co
 
 ## Store Pages
 
@@ -3572,7 +3574,7 @@
 ## Policies
 
 - [Privacy Policy](https://fernpaperco.shop/policies/privacy-policy)
-  Updated: 2026-10-30T19:25:07Z
+  Updated: 2026-12-09T09:08:32Z
 - [Shipping Policy](https://fernpaperco.shop/policies/shipping-policy)
   Updated: 2026-11-14T07:45:28Z
 - [Refund Policy](https://fernpaperco.shop/policies/refund-policy)
