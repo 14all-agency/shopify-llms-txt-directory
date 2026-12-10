@@ -6,14 +6,14 @@
 - Timezone: Australia/Brisbane
 - Created At: 2026-08-16T12:41:22Z
 - Contact Email: alexmichaelrichards1995@gmail.com
-- Updated At: 2026-12-02T01:11:22.413Z
+- Updated At: 2026-12-10T01:47:34.044Z
 
 Richo Systems is an Australian digital products company specialising in AI workflow automation tools for small and medium businesses. Our product range includes structured AI workflow templates, QA and review toolkits, operations bundles, and pilot programs designed to help business operators implement reliable, auditable AI systems at scale. All products are digital downloads, built for practical deployment without requiring deep technical expertise.
 
 ## Products
 
-- [AI Workflow Assessment for Small Business | RICHO](https://httpsrichosystems.com/products/r-i-c-h-o-ai-operations-pilot-workflow-assessment-onboarding): Assess one business workflow for automation opportunities, risks and practical next steps. Human-reviewed assessment and local software demo. A$199.
-  Updated: 2026-12-01T11:43:47Z
+- [AI Workflow Assessment for Australian Small Businesses](https://httpsrichosystems.com/products/r-i-c-h-o-ai-operations-pilot-workflow-assessment-onboarding): Identify automation opportunities, workflow risks and practical next steps with a human-reviewed assessment and local software demo. A$199.
+  Updated: 2026-12-02T12:50:16Z
   Vendor: R.I.C.H.O. Systems
   Product Type: Pilot Service
   Availability: Available
@@ -73,15 +73,15 @@ Richo Systems is an Australian digital products company specialising in AI workf
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/richo-phone-miner-android.png?v=1795854102
   Price: $5.00 AUD
-- [Crew Quoting & Shift Docket Software Australia | RICHO](https://httpsrichosystems.com/products/crew-quote-shift-docket-kit): Create crew quotes, record shift hours and prepare customer dockets with Fieldwork Kit. Offline browser toolkit for Australian contractors. A$39.
-  Updated: 2026-12-01T11:43:47Z
+- [Contractor Quotes & Shift Docket Software Australia | RICHO](https://httpsrichosystems.com/products/crew-quote-shift-docket-kit): Create crew quotes, record shift hours and prepare customer dockets with RICHO Fieldwork Kit. Offline browser toolkit for Australian contractors. A$39.
+  Updated: 2026-12-02T12:50:15Z
   Vendor: Richo Systems
   Product Type: Digital software
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/RICHO-Fieldwork-Cover.png?v=1795869963
   Price: $39.00 AUD
-- [Before & After Photo Reports for Cleaners | PhotoProof](https://httpsrichosystems.com/products/photoproof): Create branded PDF photo reports for bond cleaning and detailing jobs. Offline desktop software with crew workflows and sample reports. A$9 per copy.
-  Updated: 2026-12-01T11:43:47Z
+- [Bond Cleaning Photo Report Software | PhotoProof](https://httpsrichosystems.com/products/photoproof): Create before-and-after PDF photo reports for cleaning and detailing jobs. Offline desktop software with crew workflows and sample reports. A$9 per copy.
+  Updated: 2026-12-02T12:50:16Z
   Vendor: Richo Systems
   Product Type: Digital software
   Availability: Available
@@ -253,7 +253,7 @@ Richo Systems is an Australian digital products company specialising in AI workf
 ## Policies
 
 - [Privacy Policy](https://httpsrichosystems.com/policies/privacy-policy)
-  Updated: 2026-10-31T03:08:54Z
+  Updated: 2026-12-09T14:08:25Z
 - [Refund Policy](https://httpsrichosystems.com/policies/refund-policy)
   Updated: 2026-08-16T17:42:44Z
 - [Terms of Service](https://httpsrichosystems.com/policies/terms-of-service)
