@@ -6,7 +6,7 @@
 - Timezone: Australia/Melbourne
 - Created At: 2026-06-28T06:45:04Z
 - Contact Email: support@digicollex.com
-- Updated At: 2026-12-02T01:50:32.130Z
+- Updated At: 2026-12-10T01:51:02.124Z
 
 ## Products
 
@@ -450,25 +450,25 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_19_2026_03_21_04_PM_1.png?v=1789795328
     Price: $39.99 USD
 - [Ergonomic Cervical Memory Foam Pillow](https://naylora.store/products/hot--slow-rebound-memory-pillow): Product information: Product dimensions: 60*40*12 cm Manufacturing process: Foaming process Material: Memory foam Filler: Polyurethane Packing list: Pillow*1 Product Image:
-  Updated: 2026-11-30T10:34:35Z
-  Vendor: Digi Collex
+  Updated: 2026-12-03T23:43:55Z
+  Vendor: NAYLORA
   Product Type: neck pillow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_12_03_55_PM.png?v=1790478165
-  - [Mesh Black And White / 60X40X12cm](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750501147)
+  - [Mesh Black And White](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750501147)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_01_50_11_PM.png?v=1790481045
     Price: $34.99 USD
-  - [Mesh Gray And White / 60X40X12cm](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750533915)
+  - [Mesh Gray And White](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750533915)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_01_54_53_PM.png?v=1790481309
     Price: $34.99 USD
-  - [White Mesh Fabric / 60X40X12cm](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750632219)
+  - [White Mesh Fabric](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750632219)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_02_01_15_PM.png?v=1790481695
     Price: $34.99 USD
 - [Reliva™ Easy-Zip Compression Socks](https://naylora.store/products/mens-and-womens-sports-zipper-elastic-socks): Product information: Pattern: solid color Color: gray, skin color, black, copper skin color, Copper Black, butterfly, stripes Length of socks: Middle calf Size: S/M,L/XL,XXL Thickness: medium Fabric name: Nylon Yarn Main fabric composition: Nylon Inventory Type: entire transaction Function: breathable, shaping, sweat absorption, anti-friction Suitable season: summer, winter, spring, autumn Style: Sports Craft: Jacquard Packing list: Socks*1(Pair) Product Image: Actual Product Photo
-  Updated: 2026-11-30T10:34:35Z
+  Updated: 2026-12-08T06:29:27Z
   Vendor: naylora
   Product Type: zip socks
   Availability: Available
@@ -580,7 +580,7 @@
     Availability: Available
     Price: $98.99 USD
 - [Travora™ 4-in-1 Travel Toiletry Dispenser](https://naylora.store/products/4-in-1-travel-dispenser-portable-travel-bottles-leak-proof-leakproof-travel-container-for-perfume-shampoo-conditioner-lotion): Overview: 1. [4-in-1 Travel Set] This innovative 4-in-1 travel dispenser offers travel convenience. Its compact design cleverly houses four independent refillable bottles, perfectly suited for your cleanser, shower gel, lotion, and makeup remover, making your travel grooming routine easy and convenient. 2. Leak-proof design: The bottle features a safety screw cap and a foldable pump head, providing double-seal protection to effectively prevent leaks and accidental spills. Travel with peace of mind; your toiletries are safely stored and won't soil your luggage. 3. This tranquil green travel dispenser is made from select premium plastic for durability. Measuring approximately 16.5 cm (6.5 inches) high and 5.5 cm (2.2 inches) wide, it's easy to carry and ideal for travel. 4. Easy filling, moderate capacity. Each individual inner bottle holds 30 ml, meeting the carry-on liquid capacity limits of most airlines. The wide opening and easy disassembly design allow you to quickly and easily refill your bottles without any hassle. 5. Compact and portable, with included label stickers. This travel travel bottle features a stylish and compact design, taking up minimal space in your suitcase or handbag. It's the perfect companion for business trips, vacations, camping, or fitness. Each set also includes a label sticker for easy identification of the contents of each bottle. Product information: Specifications: Green (English sticker), Gray (English sticker), Green and Gray (English sticker) Material: Plastic Capacity: 600 Packing list: Dispensing Bottle*1/*2 Product Image:
-  Updated: 2026-11-30T14:55:07Z
+  Updated: 2026-12-09T08:46:58Z
   Vendor: Digi Collex
   Product Type: 1 Hair Growth Cap
   Availability: Available
@@ -682,15 +682,44 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/227b5b14-0d87-4862-ad58-4dfcbc357f13.jpg?v=1795511941
     Price: $89.40 USD
+- [Bluetooth Induction Speaker](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light): Product information: Color:027 Black, 027 White Style:Universal Packing list: Cellphone Bracket x1pc Product Image: Actual Product Photo
+  Updated: 2026-12-07T08:50:06Z
+  Vendor: NAYLORA
+  Product Type: INDUCTION SPEAKER
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Screenshot_2026-12-04_083646.png?v=1796334817
+  - [Black / Round](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652826395)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/3095ff6f-65b1-42ea-b0f3-d1a67706807f.jpg?v=1796334170
+    Price: $29.66 USD
+  - [Black / Square](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652859163)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/fb72e6ed-625e-44df-9c24-29a12f0046e2.jpg?v=1796334170
+    Price: $29.66 USD
+  - [White / Round](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652891931)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/5d6f0e29-743f-42c6-9aa5-0f6ae5c13970.jpg?v=1796334170
+    Price: $29.66 USD
+  - [White / Square](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652924699)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/873e6f45-cd16-4baf-ac34-e8cde39ccd2f.jpg?v=1796334170
+    Price: $29.66 USD
+- [Screen Cleaner Set](https://naylora.store/products/screen-cleaner-set): Overview: 1.【All In 1 Multifunctional Screen Cleaner】 Fingerprint-proof Screen Cleaner is a protective shell with a flat surface and a built-in microfiber wipe and internal bottle into one slim and portable item. The microfiber body is washable and a clear cover for the spray is included to keep it clean. Item including a protective shell + microfiber wipe + internal bottle. (Contains cleaning fluid) 2.【Integrated Spray And Wipe Design】Handy all-in-one spray bottle of screen cleaner with a built-in wiping surface on the bottle. Easy to use, just a spray or two cleans your phone screen and leaves it without smudges and fingerprints. The solution seems like it will last for at least a few months. For keeping the screen smudge-free it works! Much better than just wiping with a cloth alone. 3.【Easy To Use And Pocket-sized】 Portable and convenient. Measuring only 3.5 inches. These screen cleaners are exactly what we needed for my tablets and my phone. This small screen cleaning solution can be stored anywhere for quick use - in your purse, the car, a backpack, and easily do a quick touch-up while on the go - the possibilities are endless! 4.【Safe On All Screens】Works on all electronics including all Phones, and TVs of all kinds such as LED, LCD, OLED, etc. Monitors, Laptops, Computers, Tablets, Pads, e-Readers, Car Displays, and more. Product Information: Material: Microfiber flannel + environmentally friendly cleaning fluid Capacity: 10ML Size: 9CM*2.7CM Number of sprays: 200 times Applicable equipment: Notebooks, general purpose, mobile phones, computers, digital cameras Type: Cleaning kit Kit type: All-round cleaning kit Ingredients: Surfactant, etc. Packing list: Screen cleaner*1 Product Image:
+  Updated: 2026-12-10T00:20:42Z
+  Vendor: NAYLORA
+  Product Type: MIST SPRAY
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/45737c0a-4da2-4e73-88ef-c6c1c8f7de57.jpg?v=1796854209
+  Price: $13.00 USD
 
 ## Collections
 
 - [Home page](https://naylora.store/collections/frontpage)
-  Updated: 2026-12-01T12:29:28Z
+  Updated: 2026-12-09T12:26:02Z
   Total Products: 16
 - [Quality Products](https://naylora.store/collections/quality-products)
-  Updated: 2026-12-01T12:29:28Z
-  Total Products: 7
+  Updated: 2026-12-09T12:26:02Z
+  Total Products: 8
 - [Must Buy](https://naylora.store/collections/must-buy): Key Features ✅ Warm Fleece Lining – Soft 230G fleece keeps you warm and comfortable in cold weather. ✅ High-Waist Support – Stretchy, tummy-control waistband for a secure and flattering fit. ✅ Comfortable & Flexible – 4-way stretch fabric moves with you without slipping. ✅ Stylish Winter Essential – Pairs perfectly with dresses, skirts, shorts, boots, or jeans. ✅ Perfect for Any Occasion – Great for work, travel, shopping, outdoor activities, and everyday wear. ✅ Lightweight Warmth – Keeps your legs cozy without adding bulk.
   Updated: 2026-08-10T23:49:52Z
   Total Products: 0
@@ -725,7 +754,7 @@
   Updated: 2026-10-14T07:56:59Z
   Total Products: 0
 - [Trending Now](https://naylora.store/collections/best-seller)
-  Updated: 2026-11-26T00:35:16Z
+  Updated: 2026-12-03T21:45:55Z
   Total Products: 23
 - [SwiftChop™ Vegetable Chopper](https://naylora.store/collections/swiftchop™-vegetable-chopper)
   Updated: 2026-08-14T11:29:29Z
