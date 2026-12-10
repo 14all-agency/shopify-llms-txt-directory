@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2018-07-05T20:37:18Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-02T01:46:54.506Z
+- Updated At: 2026-12-10T01:34:28.007Z
 
 ## Products
 
@@ -94,8 +94,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/products/wild-tales-photo-fringe-blanket_Graham-Nash.png?v=1652904192
   Price: $75.00 USD
-- [2018 Light Grey Tour Tee](https://grahamnash.merchmadeeasy.com/products/2018-tour-t-shirt): Graham Nash | On the Road 2018 Made of 100% cotton Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-10-16T16:09:16Z
+- [2018 Light Grey Tour Tee](https://grahamnash.merchmadeeasy.com/products/2018-tour-t-shirt): Graham Nash | On the Road 2018 Made of 100% cotton
+  Updated: 2026-12-08T09:29:48Z
   Vendor: Graham Nash
   Product Type: T-Shirt
   Availability: Available
@@ -125,15 +125,29 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/GNMedia_2.png?v=1716568597
   Price: $30.00 USD
+- [Hand-signed Our House Lyric Manuscript](https://grahamnash.merchmadeeasy.com/products/our-house-lyric-manuscript): Limited edition archival pigment print Written in 1969 and released in 1970 on 'Deja Vu' by CSNY. Each print is hand signed in pencil. Dimensions: 8"x10" PLEASE NOTE: Number, signature, and image may vary between individual units
+  Updated: 2026-12-09T18:19:00Z
+  Vendor: Graham Nash
+  Product Type: Manuscript
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/Graham_Nash_Our_House_Lyrics_-_NEW.png?v=1733766382
+  Price: $100.00 USD
+- [Hand-signed Teach Your Children Lyric Manuscript](https://grahamnash.merchmadeeasy.com/products/teach-your-children-manuscript): Limited edition archival pigment print Written in 1969 and released in 1970 on 'Deja Vu' by CSNY. Each print is hand signed in pencil. Dimensions: 8"x10"
+  Updated: 2026-12-04T23:07:21Z
+  Vendor: Graham Nash
+  Product Type: Manuscript
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/teachyourchildrenlyrics.png?v=1698680156
+  Price: $100.00 USD
 - [Hand-signed Marrakesh Express Lyric Manuscript](https://grahamnash.merchmadeeasy.com/products/marrakesh-express-lyric-manuscript): Limited edition archival pigment print Written and released in 1969 on 'Crosby, Stills & Nash' by CSN. Each print is hand signed in pencil. Dimensions: 8" x 10"
-  Updated: 2026-12-01T16:48:07Z
+  Updated: 2026-12-09T18:19:11Z
   Vendor: Graham Nash
   Product Type: Manuscript
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/marrakeshlyrics.png?v=1698680544
   Price: $100.00 USD
-- [Teach Your Children Navy Tee](https://grahamnash.merchmadeeasy.com/products/teach-your-children-t-shirt-1): Navy t-shirt with "Teach Your Children" in handwritten script on the front and the lyrics in a spiral on the back. Made of 100% airlume combed and ring-spun cotton Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-30T17:40:26Z
+- [Teach Your Children Navy Tee](https://grahamnash.merchmadeeasy.com/products/teach-your-children-t-shirt-1): Navy t-shirt with "Teach Your Children" in handwritten script on the front and the lyrics in a spiral on the back. Made of 100% airlume combed and ring-spun cotton
+  Updated: 2026-12-08T09:29:48Z
   Vendor: Graham Nash
   Product Type: T-Shirt
   Availability: Available
@@ -170,8 +184,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/products/off-the-record-book_Graham-Nash.png?v=1652906994
   Price: $95.00 USD
-- [2019 Red Tour Tee](https://grahamnash.merchmadeeasy.com/products/2019-tour-tee): Graham Nash | On the Road 2019 Made of 100% cotton Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-27T04:39:02Z
+- [2019 Red Tour Tee](https://grahamnash.merchmadeeasy.com/products/2019-tour-tee): Graham Nash | On the Road 2019 Made of 100% cotton
+  Updated: 2026-12-08T09:29:48Z
   Vendor: Graham Nash
   Product Type: T-Shirt
   Availability: Available
@@ -194,8 +208,8 @@ your agent can transact everywhere.
   - [3XL](https://grahamnash.merchmadeeasy.com/products/2019-tour-tee?variant=31020788416570)
     Availability: Available
     Price: $25.00 USD
-- [2020 Maroon Tour Tee](https://grahamnash.merchmadeeasy.com/products/graham-nash-2020-tour-tee): Graham Nash Tour 2020 Made of 100% ringspun cottonColor: Oxblood Black Bella + Canvas Unisex Jersey Tee Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-27T04:39:11Z
+- [2020 Maroon Tour Tee](https://grahamnash.merchmadeeasy.com/products/graham-nash-2020-tour-tee): Graham Nash Tour 2020 Made of 100% ringspun cottonColor: Oxblood Black Bella + Canvas Unisex Jersey Tee
+  Updated: 2026-12-08T09:29:50Z
   Vendor: Graham Nash
   Product Type: T-Shirt
   Availability: Available
@@ -249,8 +263,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/GNMedia_7.png?v=1716569063
   Price: $15.00 USD
-- [2022 Maroon Tour Tee](https://grahamnash.merchmadeeasy.com/products/2022-tour-tee): Graham Nash Tour 2022 Made of 100% airlume combed and ringspun cottonColor: Oxblood Black Unisex Sizing Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-10-05T21:18:23Z
+- [2022 Maroon Tour Tee](https://grahamnash.merchmadeeasy.com/products/2022-tour-tee): Graham Nash Tour 2022 Made of 100% airlume combed and ringspun cottonColor: Oxblood Black Unisex Sizing
+  Updated: 2026-12-08T09:29:48Z
   Vendor: Graham Nash
   Product Type: T-Shirt
   Availability: Available
@@ -280,8 +294,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/products/GNNowPackShotVinyl_e5bdfecf-f074-457c-9be0-a372b152ec31.png?v=1680722059
   Price: $28.00 USD
-- [2023 Navy Tour Tee](https://grahamnash.merchmadeeasy.com/products/2023-tour-tee): Graham Nash Tour 2023 | Sixty Years of Songs & Stories List of cities and dates printed in green on back Made of 100% ringspun cottonUnisex Sizing Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-10-16T16:09:16Z
+- [2023 Navy Tour Tee](https://grahamnash.merchmadeeasy.com/products/2023-tour-tee): Graham Nash Tour 2023 | Sixty Years of Songs & Stories List of cities and dates printed in green on back Made of 100% ringspun cottonUnisex Sizing
+  Updated: 2026-12-08T09:29:47Z
   Vendor: Graham Nash
   Product Type: T-Shirt
   Availability: Available
@@ -308,7 +322,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $25.00 USD
 - [Signed 2022 Tour Poster](https://grahamnash.merchmadeeasy.com/products/2023-tour-poster-signed): Signed 2022 Tour Poster Dimensions: 11" x 15"
-  Updated: 2026-12-01T16:48:11Z
+  Updated: 2026-12-02T04:22:05Z
   Vendor: Graham Nash
   Product Type: Poster
   Availability: Available
@@ -335,32 +349,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/GNposters2023.png?v=1702394553
   Price: $30.00 USD
-- [Our House Pine Tee](https://grahamnash.merchmadeeasy.com/products/our-house-pine-tee): Heather pine t-shirt with "Our House" and Graham Nash's name in handwritten script on the front and handwritten lyrics featured on the back. Made of 100% airlume combed and ring-spun cotton Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-11-30T17:40:26Z
-  Vendor: Graham Nash
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/GNOurHouseFront.png?v=1715022208
-  - [S](https://grahamnash.merchmadeeasy.com/products/our-house-pine-tee?variant=40459309088826)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [M](https://grahamnash.merchmadeeasy.com/products/our-house-pine-tee?variant=40459309121594)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [L](https://grahamnash.merchmadeeasy.com/products/our-house-pine-tee?variant=40459309154362)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [XL](https://grahamnash.merchmadeeasy.com/products/our-house-pine-tee?variant=40459309187130)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [2XL](https://grahamnash.merchmadeeasy.com/products/our-house-pine-tee?variant=40459309219898)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [3XL](https://grahamnash.merchmadeeasy.com/products/our-house-pine-tee?variant=40459309252666)
-    Availability: Available
-    Price: $30.00 USD
-- [2024 Navy Tour Tee](https://grahamnash.merchmadeeasy.com/products/2024-tour-tee): 100% combed cotton t-shirt in Indigo Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-10-05T21:17:23Z
+- [2024 Navy Tour Tee](https://grahamnash.merchmadeeasy.com/products/2024-tour-tee): 100% combed cotton t-shirt in Indigo
+  Updated: 2026-12-08T09:29:49Z
   Vendor: Graham Nash
   Product Type: T-Shirt
   Availability: Available
@@ -384,7 +374,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [2024 Tour Zip Hoodie](https://grahamnash.merchmadeeasy.com/products/2024-tour-zip-hoodie): Black Zip Hoodie
-  Updated: 2026-12-01T16:48:12Z
+  Updated: 2026-12-07T21:29:39Z
   Vendor: Graham Nash
   Product Type: Zip Hoodie
   Availability: Available
@@ -408,7 +398,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $50.00 USD
 - [SIGNED 2022 Tour Bundle](https://grahamnash.merchmadeeasy.com/products/2022-tour-bundle-2): Includes: (1) 2022 Tour Tee + (1) SIGNED 2022 Tour Poster
-  Updated: 2026-12-01T16:48:12Z
+  Updated: 2026-12-02T04:22:18Z
   Vendor: Graham Nash
   Product Type: Bundle
   Availability: Available
@@ -458,8 +448,8 @@ your agent can transact everywhere.
   - [3XL](https://grahamnash.merchmadeeasy.com/products/2023-tour-bundle?variant=40743212744762)
     Availability: Available
     Price: $40.00 USD
-- [2025 Tour Tee](https://grahamnash.merchmadeeasy.com/products/2025-tour-tee): 100% combed cotton t-shirt in Indigo Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24
-  Updated: 2026-11-19T14:11:02Z
+- [2025 Tour Tee](https://grahamnash.merchmadeeasy.com/products/2025-tour-tee): 100% combed cotton t-shirt in Indigo
+  Updated: 2026-12-08T09:29:53Z
   Vendor: Graham Nash
   Product Type: Apparel
   Availability: Available
@@ -476,8 +466,8 @@ your agent can transact everywhere.
   - [XL](https://grahamnash.merchmadeeasy.com/products/2025-tour-tee?variant=40829880008762)
     Availability: Not Available
     Price: $35.00 USD
-- [Change the World Tee](https://grahamnash.merchmadeeasy.com/products/change-the-world-tee): 100% airlume combed and ringspun cotton t-shirt in cool blue Size Guide Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-18T17:00:15Z
+- [Change the World Tee](https://grahamnash.merchmadeeasy.com/products/change-the-world-tee): 100% airlume combed and ringspun cotton t-shirt in cool blue
+  Updated: 2026-12-08T09:30:03Z
   Vendor: Graham Nash
   Product Type: Apparel
   Availability: Available
@@ -507,8 +497,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0141/5223/7114/files/GN_Signed_2025_Poster.png?v=1758298184
   Price: $50.00 USD
-- [2026 Tour Tee](https://grahamnash.merchmadeeasy.com/products/2026-tour-tee): 100% combed cotton t-shirt in midnight navy Size Guide Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-11-27T01:38:21Z
+- [2026 Tour Tee](https://grahamnash.merchmadeeasy.com/products/2026-tour-tee): 100% combed cotton t-shirt in midnight navy
+  Updated: 2026-12-08T09:29:46Z
   Vendor: Graham Nash
   Product Type: Apparel
   Availability: Available
@@ -539,28 +529,28 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://grahamnash.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 39
 - [Apparel](https://grahamnash.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-01T16:48:13Z
+  Updated: 2026-12-08T12:15:02Z
   Total Products: 12
 - [Accessories](https://grahamnash.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-02T12:14:06Z
   Total Products: 14
 - [Music](https://grahamnash.merchmadeeasy.com/collections/music)
   Updated: 2026-12-01T16:48:11Z
   Total Products: 17
 - [Lyric Manuscripts](https://grahamnash.merchmadeeasy.com/collections/signed-manuscripts)
-  Updated: 2026-12-01T16:48:08Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 4
 - [Photos](https://grahamnash.merchmadeeasy.com/collections/photos)
   Updated: 2026-12-01T16:48:08Z
   Total Products: 10
 - [All Products](https://grahamnash.merchmadeeasy.com/collections/all-products)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 62
 - [Featured](https://grahamnash.merchmadeeasy.com/collections/featured)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 62
 - [Digital Albums](https://grahamnash.merchmadeeasy.com/collections/digital-albums)
   Updated: 2026-07-08T20:26:33Z
@@ -569,28 +559,28 @@ your agent can transact everywhere.
   Updated: 2026-07-08T20:26:33Z
   Total Products: 0
 - [All](https://grahamnash.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 62
 - [$15 ](https://grahamnash.merchmadeeasy.com/collections/15-)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 62
 - [All Accessories](https://grahamnash.merchmadeeasy.com/collections/accessories-1)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-02T12:14:06Z
   Total Products: 20
 - [Hats](https://grahamnash.merchmadeeasy.com/collections/hats)
   Updated: 2026-10-06T15:41:53Z
   Total Products: 1
 - [Posters](https://grahamnash.merchmadeeasy.com/collections/posters)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-02T12:14:06Z
   Total Products: 8
 - [Tour Collection](https://grahamnash.merchmadeeasy.com/collections/tour-tees)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-05T12:14:09Z
   Total Products: 18
 - [Best Sellers](https://grahamnash.merchmadeeasy.com/collections/avada-best-sellers)
-  Updated: 2026-12-01T16:48:16Z
-  Total Products: 37
+  Updated: 2026-12-09T12:13:31Z
+  Total Products: 36
 - [SIGNED COLLECTION](https://grahamnash.merchmadeeasy.com/collections/signed-photos-and-lyric-manuscript)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 16
 - [Tour Bundles](https://grahamnash.merchmadeeasy.com/collections/tour-bundles)
   Updated: 2026-12-01T16:48:14Z
@@ -602,7 +592,7 @@ your agent can transact everywhere.
   Updated: 2026-12-01T16:48:59Z
   Total Products: 12
 - [New Arrivals](https://grahamnash.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-01T16:48:16Z
+  Updated: 2026-12-09T12:13:31Z
   Total Products: 62
 - [2025 Tour Merch](https://grahamnash.merchmadeeasy.com/collections/2025-tour-merch)
   Updated: 2026-12-01T16:48:16Z
@@ -617,7 +607,7 @@ your agent can transact everywhere.
   Updated: 2026-11-27T12:15:05Z
   Total Products: 2
 - [T-Shirts](https://grahamnash.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-12-01T12:18:05Z
+  Updated: 2026-12-08T12:15:02Z
   Total Products: 11
 
 ## Store Pages
