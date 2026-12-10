@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-01-10T16:02:05Z
 - Contact Email: Contact@lloydysworld.co.uk
-- Updated At: 2026-12-02T00:40:20.684Z
+- Updated At: 2026-12-10T00:37:26.520Z
 
 ## Products
 
@@ -1864,6 +1864,18 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
     Updated: 2026-11-29T11:01:04Z
     Author: lloydysworld CIC
     Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Day One Support: Tackling Housing Needs with Preloved Clothing Assistance](https://www.lloydysworld.com/blogs/news/day-one-support-tackling-housing-needs-with-preloved-clothing-assistance): Day One Support: Tackling Housing Needs with Preloved Clothing Assistance
+    Updated: 2026-12-04T11:00:57Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Prison Release Aid: Reuse and Practical Support for Safe Settlements](https://www.lloydysworld.com/blogs/news/prison-release-aid-reuse-and-practical-support-for-safe-settlements): Prison Release Aid: Reuse and Practical Support for Safe Settlements
+    Updated: 2026-12-05T11:03:35Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Resettlement Essentials: Supporting Stability with Preloved Clothing Parcels](https://www.lloydysworld.com/blogs/news/resettlement-essentials-supporting-stability-with-preloved-clothing-parcels): Resettlement Essentials: Supporting Stability with Preloved Clothing Parcels
+    Updated: 2026-12-06T11:00:49Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
 
 ## Store Pages
 
@@ -1931,7 +1943,7 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
 ## Policies
 
 - [Privacy Policy](https://www.lloydysworld.com/policies/privacy-policy)
-  Updated: 2026-11-03T14:01:39Z
+  Updated: 2026-12-09T18:23:21Z
 - [Shipping Policy](https://www.lloydysworld.com/policies/shipping-policy)
   Updated: 2026-01-19T12:14:46Z
 - [Refund Policy](https://www.lloydysworld.com/policies/refund-policy)
