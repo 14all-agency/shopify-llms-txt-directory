@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-11-10T20:51:38Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-02T01:30:00.429Z
+- Updated At: 2026-12-10T00:16:10.820Z
 
 ## Products
 
@@ -130,19 +130,19 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [all at once hoodie](https://www.devongabriella.com/products/all-at-once-hoodie): 80% cotton, 20% recycled polyester hoodie in blue mist featuring "all at once" design printed on the front
-  Updated: 2026-11-25T15:11:47Z
+  Updated: 2026-12-07T23:24:15Z
   Vendor: Devon Gabriella
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1009/5345/6959/files/DGABAllAtOnceHoodie.png?v=1794591377
   - [S](https://www.devongabriella.com/products/all-at-once-hoodie?variant=68085477900607)
-    Availability: Available
+    Availability: Not Available
     Price: $65.00 USD
   - [M](https://www.devongabriella.com/products/all-at-once-hoodie?variant=68085477933375)
-    Availability: Available
+    Availability: Not Available
     Price: $65.00 USD
   - [L](https://www.devongabriella.com/products/all-at-once-hoodie?variant=68085477966143)
-    Availability: Available
+    Availability: Not Available
     Price: $65.00 USD
   - [XL](https://www.devongabriella.com/products/all-at-once-hoodie?variant=68085477998911)
     Availability: Available
@@ -161,16 +161,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://www.devongabriella.com/collections/frontpage)
-  Updated: 2026-11-16T21:06:05Z
+  Updated: 2026-12-08T12:31:51Z
   Total Products: 4
 - [Apparel](https://www.devongabriella.com/collections/apparel)
-  Updated: 2026-11-16T21:18:19Z
+  Updated: 2026-12-08T12:31:51Z
   Total Products: 3
 - [Accessories](https://www.devongabriella.com/collections/accessories)
   Updated: 2026-11-16T21:18:35Z
   Total Products: 1
 - [All](https://www.devongabriella.com/collections/all)
-  Updated: 2026-11-16T21:18:55Z
+  Updated: 2026-12-08T12:31:51Z
   Total Products: 4
 
 ## Store Pages
