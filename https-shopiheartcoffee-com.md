@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-11-03T20:31:49Z
 - Contact Email: sapientcapitalventures@gmail.com
-- Updated At: 2026-12-02T23:58:30.297Z
+- Updated At: 2026-12-10T00:16:48.020Z
 
 ## Products
 
@@ -362,7 +362,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Caramel](https://shopiheartcoffee.com/products/caramel): Roast: Medium The all natural sweet buttery caramel flavor on this medium roasted coffee is fantastic alone or as the base for your blended drinks. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *All Natural Flavoring
-  Updated: 2026-11-28T15:11:54Z
+  Updated: 2026-12-09T13:55:37Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2463,7 +2463,7 @@
 ## Policies
 
 - [Privacy Policy](https://shopiheartcoffee.com/policies/privacy-policy)
-  Updated: 2026-11-03T20:31:56Z
+  Updated: 2026-12-09T22:40:17Z
 
 ## Optional
 
