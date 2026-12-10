@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-11-23T12:48:24Z
 - Contact Email: waykodudesert@gmail.com
-- Updated At: 2026-12-02T10:08:47.961Z
+- Updated At: 2026-12-10T00:16:17.954Z
 
 ## Products
 
@@ -26,10 +26,10 @@
   - [beige](https://dragonix-store.fr/products/katana-depliable-imprime-en-3d?variant=60023232004444)
     Availability: Available
     Price: 22,00 € EUR
-- [Dragon Articulé Imprimé en 3D – Figurine dragon articulé| DRAGONIX CORP](https://dragonix-store.fr/products/dragon-articule-3d): Découvrez notre dragon articulé imprimé en 3D. Figurine flexible et détaillée, idéale comme objet de décoration ou jouet anti-stress. Commandez le vôtre !
-  Updated: 2026-11-30T05:21:04Z
+- [Dragon articulé imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/dragon-articule-3d): Découvrez un dragon articulé imprimé en 3D, disponible en plusieurs coloris. Une figurine originale pour décorer un bureau ou compléter une collection.
+  Updated: 2026-12-02T22:15:57Z
   Vendor: Dragonix Store
-  Product Type: 
+  Product Type: Figurine 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009753.jpg?v=1795972851
   - [Rouge](https://dragonix-store.fr/products/dragon-articule-3d?variant=60023205888348)
@@ -155,10 +155,10 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/unisex-premium-pullover-hoodie-white-front-6b0598b89009c.png?v=1795528907
     Price: 44,00 € EUR
-- [Support téléphone sous écran PC | Dragonix Store](https://dragonix-store.fr/products/support-telephone-sous-ecran): Optimisez votre bureau avec ce support téléphone sous écran imprimé en 3D. Fixation rapide par vis sans perçage, passage de câble intégré. Livraison rapide.
-  Updated: 2026-11-28T21:50:11Z
+- [Support téléphone sous écran PC imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/support-telephone-sous-ecran): Libérez de la place sur votre bureau avec ce support de téléphone sous écran, imprimé en 3D. Compatible avec la plupart des smartphones et utilisable en portrait ou paysage.
+  Updated: 2026-12-02T22:15:58Z
   Vendor: Dragonix Store 
-  Product Type: 
+  Product Type: Accessoire de bureau
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009715.jpg?v=1795859358
   - [Noir](https://dragonix-store.fr/products/support-telephone-sous-ecran?variant=60084827390300)
@@ -177,10 +177,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009722.jpg?v=1795860781
     Price: 15,99 € EUR
-- [Porte-clés Personnalisé Bubble | Dragonix Store](https://dragonix-store.fr/products/porte-cles-personnalise-bubble): Porte-clés personnalisé style bubble à relief 3D courbé à 5,00 € chez Dragonix Store. Crée un modèle unique avec ton prénom ou ton texte pour clés ou sac !
-  Updated: 2026-11-29T00:08:38Z
+- [Porte-clés prénom personnalisé effet Bubble 3D | Dragonix Store](https://dragonix-store.fr/products/porte-cles-personnalise-bubble): Créez un porte-clés personnalisé avec un prénom ou un mot en relief effet Bubble. Plusieurs coloris disponibles, imprimé en 3D.
+  Updated: 2026-12-02T22:15:58Z
   Vendor: Dragonix Store 
-  Product Type: 
+  Product Type: Porte-clés personnalisé
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009725.png?v=1795867672
   - [Rose](https://dragonix-store.fr/products/porte-cles-personnalise-bubble?variant=60086443180380)
@@ -201,17 +201,17 @@
   - [Beige](https://dragonix-store.fr/products/porte-cles-personnalise-bubble?variant=60086443344220)
     Availability: Available
     Price: 5,00 € EUR
-- [Porte-clés personnalisé avec nom/mot à cliquet](https://dragonix-store.fr/products/porte-cles-personnalisable-avec-nom-mot-a-cliquet): Porte-clés à tuile à cliquetis personnalisable. Affichez le nom ou le mot de votre choix, parce que vos clés méritent aussi d'avoir du style. The Porte-clés personnalisé
-  Updated: 2026-11-29T21:42:48Z
+- [Porte-clés personnalisé à lettres et clics | Dragonix Store](https://dragonix-store.fr/products/porte-cles-personnalisable-avec-nom-mot-a-cliquet): Composez un porte-clés personnalisé avec des lettres et des couleurs au choix. Une petite création originale à accrocher à vos clés ou à votre sac.
+  Updated: 2026-12-02T22:15:57Z
   Vendor: Dragonix Store 
-  Product Type: 
+  Product Type: Porte-clés personnalisé
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009728.jpg?v=1795869827
   Price: 13,99 € EUR
-- [Dragon Serpent – Figurine articulée 3D | Dragonix Store](https://dragonix-store.fr/products/dragon-serpent): Découvre Dragon Serpent sur Dragonix Store, création imprimée en 3D articulée et détaillée. Commande dès maintenant à 16,99 €.
-  Updated: 2026-11-30T05:32:35Z
+- [Dragon Serpent – figurine articulée imprimée en 3D | Dragonix Store](https://dragonix-store.fr/products/dragon-serpent): Découvrez le Dragon Serpent, une figurine imprimée en 3D au design sinueux et détaillé. Disponible en plusieurs coloris pour décorer un bureau ou une étagère.
+  Updated: 2026-12-02T22:15:58Z
   Vendor: Dragonix Store 
-  Product Type: 
+  Product Type: Figurine 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009755.jpg?v=1795973089
   - [Bleu](https://dragonix-store.fr/products/dragon-serpent?variant=60099403284828)
@@ -229,43 +229,31 @@
   - [Beige](https://dragonix-store.fr/products/dragon-serpent?variant=60099403415900)
     Availability: Available
     Price: 16,99 € EUR
-- [Cœur Suspendu Impression 3D – Déco & Idée Cadeau | Dragonix Store](https://dragonix-store.fr/products/coeur-flottant): Découvre Cœur Suspendu, une pièce déco imprimée en 3D avec un cœur flottant au centre de fines lamelles. Idée cadeau originale fabriquée sur commande sur Dragonix Store.
-  Updated: 2026-12-01T00:55:06Z
+- [Cœur flottant imprimé en 3D – décoration | Dragonix Store](https://dragonix-store.fr/products/coeur-flottant): Une décoration imprimée en 3D avec un cœur rouge au centre d'une structure ajourée. Vérifiez la disponibilité avant commande.
+  Updated: 2026-12-02T22:16:01Z
   Vendor: Dragonix Store
-  Product Type: cadeau
+  Product Type: Décoration 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/coeur_flottant_2.webp?v=1796067214
   Price: 32,99 € EUR
-- [Bougeoir design lumineux](https://dragonix-store.fr/products/bougeoir-design-lumineux): Apportez une touche chaleureuse à votre décoration avec ce porte-bougie au design ajouré. Sa teinte dorée et sa silhouette arrondie mettent en valeur la lumière pour créer une ambiance douce et accueillante.Un bel accent décoratif à poser sur une table, une console ou une étagère.
-  Updated: 2026-11-30T23:46:26Z
+- [Bougeoir design décoratif imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/bougeoir-design-lumineux): Découvrez un bougeoir design ajouré imprimé en 3D, pensé pour une décoration chaleureuse avec une bougie LED adaptée.
+  Updated: 2026-12-02T22:16:00Z
   Vendor: Dragonix Store
-  Product Type: decoration
+  Product Type: Décoration 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/cbc250c2e1a9b955.webp?v=1796066912
   Price: 14,99 € EUR
-- [Vase Ondulé Moderne 3D – Déco Fleurs Séchées | Dragonix Store](https://dragonix-store.fr/products/vase-ondule-moderne-3d): Découvre le Vase Ondulé Moderne 3D sur Dragonix Store. Un vase design imprimé en 3D à la commande, idéal en déco intérieure ou pour fleurs séchées.
-
-vase ondulé impression 3d
-
-vase moderne 3d fleurs séchées
-
-décoration intérieure impression 3d
-
-vase design 3d dragonix store
-
-objet déco 3d
-  Updated: 2026-12-01T00:43:37Z
+- [Vase ondulé moderne imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/vase-ondule-moderne-3d): Vase décoratif ondulé imprimé en 3D, d'environ 18 cm. Convient à la décoration intérieure et aux fleurs séchées uniquement, pas à l'eau.
+  Updated: 2026-12-02T22:16:01Z
   Vendor: Dragonix Store 
-  Product Type: 
+  Product Type: Décoration 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/vase_1.webp?v=1796070339
   Price: 19,99 € EUR
-- [Tête de Dragon Murale 3D – Déco Murale | Dragonix Store](https://dragonix-store.fr/products/tete-dragon-murale): Découvre la Tête de Dragon Murale 3D sur Dragonix Store. Une décoration murale imprimée en 3D à la commande, idéale pour un mur, un bureau ou un cadeau.
-
-tête de dragon murale impression 3d, décoration murale dragon 3d, sculpture murale 3d, déco gaming dragon 3d, dragonix store
-  Updated: 2026-12-01T00:11:45Z
+- [Tête de dragon murale imprimée en 3D | Dragonix Store](https://dragonix-store.fr/products/tete-dragon-murale): Décoration murale en forme de tête de dragon, imprimée en 3D. Une pièce originale pour un bureau, une chambre ou un espace gaming.
+  Updated: 2026-12-02T22:16:02Z
   Vendor: Dragonix Store 
-  Product Type: 
+  Product Type: Décoration murale 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/2025-05-17_a2b76c3069b5d_bf0f33ce-72cb-4dee-b77e-91e430d482b9.webp?v=1796070703
   Price: 24,99 € EUR
@@ -273,20 +261,29 @@ tête de dragon murale impression 3d, décoration murale dragon 3d, sculpture mu
 ## Collections
 
 - [Page d’accueil](https://dragonix-store.fr/collections/frontpage)
-  Updated: 2026-11-28T10:25:59Z
-  Total Products: 0
+  Updated: 2026-12-02T10:16:23Z
+  Total Products: 5
 - [Exemples de produits Autre](https://dragonix-store.fr/collections/other-example-products)
   Updated: 2026-11-28T10:25:59Z
   Total Products: 1
 - [Dessins](https://dragonix-store.fr/collections/dessins): Découvre mes dessins et trouve la création qui te ressemble.
   Updated: 2026-11-30T15:44:54Z
   Total Products: 0
-- [articulé](https://dragonix-store.fr/collections/articule): objet articulé
-  Updated: 2026-11-28T20:51:50Z
-  Total Products: 1
-- [Cadeaux personnalisés](https://dragonix-store.fr/collections/cadeaux-personnalises)
-  Updated: 2026-11-29T20:50:17Z
+- [Figurines articulées](https://dragonix-store.fr/collections/articule): Retrouvez les figurines articulées imprimées en 3D de Dragonix Store : des créations originales à manipuler et à exposer.
+  Updated: 2026-12-02T10:16:31Z
   Total Products: 2
+- [Cadeaux personnalisés](https://dragonix-store.fr/collections/cadeaux-personnalises)
+  Updated: 2026-12-02T10:15:52Z
+  Total Products: 2
+- [Accessoires tech](https://dragonix-store.fr/collections/accessoires-tech): Des accessoires pratiques imprimés en 3D pour améliorer et organiser votre espace de bureau et votre setup.
+  Updated: 2026-12-02T10:16:34Z
+  Total Products: 1
+- [Figurines 3D](https://dragonix-store.fr/collections/figurines-3d): Découvrez les figurines et créations imprimées en 3D de Dragonix Store, pensées pour décorer votre espace ou offrir un cadeau original.
+  Updated: 2026-12-02T10:16:36Z
+  Total Products: 2
+- [Décorations 3D](https://dragonix-store.fr/collections/decorations-3d): Une sélection d'objets décoratifs imprimés en 3D pour personnaliser votre intérieur.
+  Updated: 2026-12-02T10:16:38Z
+  Total Products: 4
 
 ## Blogs
 
@@ -294,6 +291,27 @@ tête de dragon murale impression 3d, décoration murale dragon 3d, sculpture mu
   - [9 Accessoires de geek pour une décoration ultime](https://dragonix-store.fr/blogs/actualites/10-accessoires-imprimes-en-3d-pour-une-decoration-geek-ultime): 9 Accessoires de geek pour une décoration ultime
     Updated: 2026-11-27T22:22:34Z
     Author: Dragonix
+  - [L'impression 3D sur mesure pour des idées cadeau originale en haute technologie](https://dragonix-store.fr/blogs/actualites/limpression-3d-sur-mesure-pour-des-idees-cadeau-originale-en-haute-technologie): L'impression 3D sur mesure pour des idées cadeau originale en haute technologie
+    Updated: 2026-12-02T18:33:05Z
+    Author: Dragonix
+  - [Comment créer des accessoires imprimés en 3D et personnaliser votre espace geek](https://dragonix-store.fr/blogs/actualites/comment-creer-des-accessoires-imprimes-en-3d-et-personnaliser-votre-espace-geek): Comment créer des accessoires imprimés en 3D et personnaliser votre espace geek
+    Updated: 2026-12-02T18:46:25Z
+    Author: Dragonix
+    Tags: Atelier, Bambu Lab X1 Carbon, Fabrication 3D, Impression 3D, PETG, PLA, Prototype, TPU
+  - [Designs exclusifs imprimés en 3D pour une décoration geek unique](https://dragonix-store.fr/blogs/actualites/designs-exclusifs-imprimes-en-3d-pour-une-decoration-geek-unique): Designs exclusifs imprimés en 3D pour une décoration geek unique
+    Updated: 2026-12-02T18:46:04Z
+    Author: Dragonix
+    Tags: Atelier, Bambu Lab X1 Carbon, Fabrication 3D, Impression 3D, PETG, PLA, Prototype, TPU
+- [Impression 3D](https://dragonix-store.fr/blogs/impression-3d)
+  - [De l'idée au prototype : comment je conçois et j'imprime mes pièces sur X1 Carbon](https://dragonix-store.fr/blogs/impression-3d/x1-carbon): <p>De la sélection du matériau (PLA, PETG, TPU) aux réglages avant impression : découvre comment chaque pièce est préparée sur Bambu Lab X1 Carbon.</p>
+<p> </p>
+    Updated: 2026-12-02T18:42:54Z
+    Author: Ma boutique Admin
+    Tags: Atelier, Bambu Lab X1 Carbon, Fabrication 3D, Impression 3D, PETG, PLA, Prototype, TPU
+  - [Du pixel au réel : les coulisses de mes créations et nouveaux projets](https://dragonix-store.fr/blogs/impression-3d/du-pixel-au-reel): <p>Plonge dans les coulisses du studio : de l'esquisse numérique à la fabrication finale, voici comment naissent les nouveautés et projets sur mesure.<br></p>
+    Updated: 2026-12-02T18:45:35Z
+    Author: Ma boutique Admin
+    Tags: Atelier, Bambu Lab X1 Carbon, Fabrication 3D, Impression 3D, PETG, PLA, Prototype, TPU
 
 ## Store Pages
 
@@ -307,7 +325,7 @@ tête de dragon murale impression 3d, décoration murale dragon 3d, sculpture mu
 ## Policies
 
 - [Privacy Policy](https://dragonix-store.fr/policies/privacy-policy)
-  Updated: 2026-11-23T12:48:28Z
+  Updated: 2026-12-06T15:45:50Z
 - [Shipping Policy](https://dragonix-store.fr/policies/shipping-policy)
   Updated: 2026-11-24T00:44:29Z
 - [Refund Policy](https://dragonix-store.fr/policies/refund-policy)
