@@ -9,37 +9,47 @@
 - Created At: 2026-08-12T15:20:27Z
 - Contact Email: info@nuvelia-nutrition.de
 - Contact Phone: +4991669965182
-- Updated At: 2026-12-02T01:00:41.936Z
+- Updated At: 2026-12-10T01:22:55.792Z
 
 ## Products
 
 - [GenussSache Daily](https://nuvelia-nutrition.de/products/genusssache-daily): Enzyme hoher Aktivität, kombiniert mit Rutin. Für alle, die bewusst leben, ohne ihr Leben um ihre Ernährung herum zu planen. Eine kleine Routine, die sich in deinen Alltag einfügt, statt ihn zu bestimmen.
-  Updated: 2026-11-23T10:56:21Z
+  Updated: 2026-12-06T10:09:36Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/Genuss_Sache_Daily.webp?v=1791814078
   Price: 64,95 € EUR
 - [GenussSache Moments](https://nuvelia-nutrition.de/products/genusssache-moments): Für die Momente, in denen der Bauch nach dem Essen spannt und der Hosenknopf aufgehen möchte, oder in denen du schon ahnst, dass es gleich so weit ist. Pizzaabend, Geschäftsessen oder im Urlaub: Moments kommt einfach mit und passt vor, zu oder nach dem Essen. Mit Niacin, das zur Erhaltung normaler Schleimhäute beiträgt, wie beispielsweise der Darmschleimhaut. Besonderer Hinweis: Wegen des Gehaltes an Myrrhe ist dieses Produkt für schwangere Frauen nicht geeignet.
-  Updated: 2026-11-23T10:58:37Z
+  Updated: 2026-12-06T10:09:36Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/Genuss_Sache_Moments.webp?v=1791814031
   Price: 74,95 € EUR
 - [GenussSache Duo](https://nuvelia-nutrition.de/products/genusssache-duo): Genuss Sache Duo: Daily für jeden Tag, Moments für besondere Anlässe. Transparent deklariert, glutenfrei, im Set 10% günstiger.
-  Updated: 2026-11-23T10:58:51Z
+  Updated: 2026-12-09T13:13:33Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/GenussSache_Duo_d314b88f-63c1-4b61-bd18-b8897aa6001d.webp?v=1791899521
   Price: 125,90 € EUR
+- [Nuvelia® Genuss Guide](https://nuvelia-nutrition.de/products/nuvelia-genuss-guide): Jahrelang war mein Bauch nach fast jeder Mahlzeit aufgebläht. Blähbauch, Völlegefühl, Abende, an denen ich mitten im Essen nach Hause gehen musste. Ich habe unzählige Ärzte besucht, alles Mögliche weggelassen und trotzdem lange keine Antwort gefunden. In diesem Guide erzähle ich dir meine ganz persönliche Geschichte. Du erfährst meine Alltagstipps, worauf du beim Einkaufen achten kannst, liest interessante Fakten und Mythen und kannst dir mit meiner Hilfe neue Routinen aufbauen. Wenn du dich in meiner Geschichte wiedererkennst, ist dieser Guide für dich. Du bist nicht allein. Katharina, Gründerin von Nuvelia®
+  Updated: 2026-12-05T01:13:47Z
+  Vendor: Nuvelia® Nutrition UG
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/01-cover.webp?v=1795469436
+  Price: 14,99 € EUR
 
 ## Collections
 
 - [GenussSache](https://nuvelia-nutrition.de/collections/genusssache): Hier findest du alle GenussSache-Produkte von Nuvelia® Nutrition.
-  Updated: 2026-11-08T12:24:50Z
+  Updated: 2026-12-06T12:33:41Z
   Total Products: 3
+- [Guides & E-Books](https://nuvelia-nutrition.de/collections/guides): Entdecke die digitalen Guides von Nuvelia® rund um Ernährung und Wohlbefinden. Wertvolles Wissen und praktische Tipps für mehr Genuss im Alltag.
+  Updated: 2026-12-05T12:33:53Z
+  Total Products: 1
 
 ## Blogs
 
@@ -71,6 +81,10 @@
     Updated: 2026-11-20T09:16:51Z
     Author: Katharina Geyer
     Tags: Wissen
+  - [Glutenunverträglichkeit: Formen, Anzeichen & Diagnose](https://nuvelia-nutrition.de/blogs/neuigkeiten/glutenunvertraeglichkeit): Glutenunverträglichkeit: Formen, Anzeichen & Diagnose
+    Updated: 2026-12-03T10:19:08Z
+    Author: Katharina Geyer
+    Tags: Wissen
 
 ## Store Pages
 
@@ -90,6 +104,8 @@
   Updated: 2026-10-28T08:34:45Z
 - [Vertrag widerrufen | Nuvelia](https://nuvelia-nutrition.de/pages/vertrag-widerrufen): 
   Updated: 2026-10-28T08:37:46Z
+- [Blähbauch nach dem Essen? Katharinas Story | Nuvelia®](https://nuvelia-nutrition.de/pages/blaehbauch-nach-dem-essen): 
+  Updated: 2026-12-03T14:07:47Z
 
 ## Policies
 
