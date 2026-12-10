@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-10-19T22:36:24Z
 - Contact Email: contact@toorealent.com
-- Updated At: 2026-12-02T01:31:21.263Z
+- Updated At: 2026-12-10T00:15:58.327Z
 
 ## Products
 
@@ -2980,7 +2980,7 @@
 ## Policies
 
 - [Privacy Policy](https://toorealrealm.com/policies/privacy-policy)
-  Updated: 2026-10-31T17:39:45Z
+  Updated: 2026-12-09T21:46:13Z
 - [Shipping Policy](https://toorealrealm.com/policies/shipping-policy)
   Updated: 2026-11-05T20:11:06Z
 - [Refund Policy](https://toorealrealm.com/policies/refund-policy)
