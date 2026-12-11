@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2026-03-30T17:33:45Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-03T01:41:50.886Z
+- Updated At: 2026-12-11T01:20:09.370Z
 
 ## Products
 
 - [Mahal Kita Bandana](https://jokoy.merchmadeeasy.com/products/mahal-kita-bandana): Jo Koy Mahal Kita Bandanas available in 8 colors!
-  Updated: 2026-12-01T14:36:06Z
+  Updated: 2026-12-10T14:30:44Z
   Vendor: Jo Koy Official Store
   Product Type: Accessories
   Availability: Available
@@ -33,7 +33,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKMKBANDANA-2.png?v=1775831887
     Price: $6.00 USD
   - [Purple](https://jokoy.merchmadeeasy.com/products/mahal-kita-bandana?variant=45021362421896)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKMKBANDANA-5.png?v=1775831887
     Price: $6.00 USD
   - [Burgundy](https://jokoy.merchmadeeasy.com/products/mahal-kita-bandana?variant=45021362454664)
@@ -49,7 +49,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKMKBANDANA-3.png?v=1775831887
     Price: $6.00 USD
 - [Mahal Kita Hat](https://jokoy.merchmadeeasy.com/products/mahal-kita-hat): Jo Koy Mahal Kita Trucker Admiral Hat available in 4 colors! Snapback closure / One size fits most
-  Updated: 2026-12-03T01:26:37Z
+  Updated: 2026-12-11T00:15:07Z
   Vendor: Jo Koy Official Store
   Product Type: Accessories
   Availability: Available
@@ -79,7 +79,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKMK_TRUCKER_HAT_RED.png?v=1783009688
     Price: $30.00 USD
 - [Just Being Koy Tour Hoodie](https://jokoy.merchmadeeasy.com/products/just-being-koy-tour-hoodie): Just Being Koy 2026 Tour Hoodie in black with front and back print.
-  Updated: 2026-12-01T14:36:15Z
+  Updated: 2026-12-10T23:02:16Z
   Vendor: Jo Koy Official Store
   Product Type: Apparel
   Availability: Available
@@ -127,7 +127,7 @@
     Availability: Available
     Price: $60.00 USD
 - [Memory Lane Tee](https://jokoy.merchmadeeasy.com/products/just-being-koy-tour-tee): Just Being Koy Tour Tee in black with front and back print.
-  Updated: 2026-12-01T14:36:09Z
+  Updated: 2026-12-07T18:46:56Z
   Vendor: Jo Koy Official Store
   Product Type: Apparel
   Availability: Available
@@ -175,7 +175,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Raptor Tee](https://jokoy.merchmadeeasy.com/products/raptor-tee): Jo Koy Raptor Tee from the Toronto stop of the Just Being Koy Tour. White tee with front print only.
-  Updated: 2026-12-01T14:36:10Z
+  Updated: 2026-12-07T19:08:46Z
   Vendor: Jo Koy Official Store
   Product Type: Apparel
   Availability: Available
@@ -223,14 +223,14 @@
     Availability: Available
     Price: $30.00 USD
 - [Jo Koy Funko Pop!](https://jokoy.merchmadeeasy.com/products/jo-koy-funko-pop): Jo Koy World Arena Tour Funko Pop! Vinyl figure is approximately 4.3 in (10.9 cm) tall.
-  Updated: 2026-12-01T14:36:11Z
+  Updated: 2026-12-10T13:11:56Z
   Vendor: Jo Koy Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKFUNKOPOP.png?v=1775835489
   Price: $25.00 USD
 - [Jo Koy Barong Funko Pop! (SIGNED)](https://jokoy.merchmadeeasy.com/products/jo-koy-funko-pop-signed): Jo Koy in Phillipine Barong Funko Pop! SIGNED by the man himself! Vinyl figure is approximately 4.3 in (10.9 cm) tall.
-  Updated: 2026-12-01T14:36:12Z
+  Updated: 2026-12-10T22:40:58Z
   Vendor: Jo Koy Official Store
   Product Type: Accessories
   Availability: Available
@@ -244,7 +244,7 @@
   Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JK_FUNKO_POP_-3.png?v=1775836806
   Price: $25.00 USD
 - [Mahal Kita Hoodie](https://jokoy.merchmadeeasy.com/products/mahal-kita-hoodie-ao): Jo Koy's Best Seller Mahal Kita Hoodie in black with front and back print.
-  Updated: 2026-12-02T18:55:45Z
+  Updated: 2026-12-10T04:55:52Z
   Vendor: Jo Koy Official Store
   Product Type: Apparel
   Availability: Available
@@ -316,7 +316,7 @@
     Availability: Available
     Price: $30.00 USD
 - [JK Beanie](https://jokoy.merchmadeeasy.com/products/jk-beanie-white): Jo Koy Logo Beanies available in 3 different colors!
-  Updated: 2026-12-01T14:36:16Z
+  Updated: 2026-12-07T16:49:15Z
   Vendor: Jo Koy Official Store
   Product Type: Accessories
   Availability: Available
@@ -334,7 +334,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKBEANIEWHITE-2.png?v=1783010239
     Price: $20.00 USD
 - [Mahal Kita Beanie](https://jokoy.merchmadeeasy.com/products/mahal-kita-beanie): Jo Koy Mahal Kita Beanie available in black and white.
-  Updated: 2026-12-02T14:26:21Z
+  Updated: 2026-12-11T00:56:36Z
   Vendor: Jo Koy Official Store
   Product Type: Accessories
   Availability: Available
@@ -348,7 +348,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKMKBEANIEWHITE.png?v=1783010460
     Price: $20.00 USD
 - [Pin Sets](https://jokoy.merchmadeeasy.com/products/pin-sets): Jo Koy Pin Sets!
-  Updated: 2026-12-01T14:36:17Z
+  Updated: 2026-12-07T17:24:25Z
   Vendor: Jo Koy Official Store
   Product Type: Accessories
   Availability: Available
@@ -361,41 +361,72 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JK_2_PIN_SET.png?v=1783010887
     Price: $10.00 USD
+- [Mahal Kita Tee](https://jokoy.merchmadeeasy.com/products/mahal-kita-tee): Mahal Kita Tee in natural with front and back print. 100% Cotton
+  Updated: 2026-12-10T15:06:28Z
+  Vendor: Jo Koy Official Store
+  Product Type: Apparel
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKMAHALKITATEE-2.png?v=1786471811
+  - [S](https://jokoy.merchmadeeasy.com/products/mahal-kita-tee?variant=46349608419464)
+    Availability: Available
+    Price: $30.00 USD
+  - [M](https://jokoy.merchmadeeasy.com/products/mahal-kita-tee?variant=46349608452232)
+    Availability: Available
+    Price: $30.00 USD
+  - [L](https://jokoy.merchmadeeasy.com/products/mahal-kita-tee?variant=46349608485000)
+    Availability: Available
+    Price: $30.00 USD
+  - [XL](https://jokoy.merchmadeeasy.com/products/mahal-kita-tee?variant=46349608517768)
+    Availability: Available
+    Price: $30.00 USD
+  - [2XL](https://jokoy.merchmadeeasy.com/products/mahal-kita-tee?variant=46349608550536)
+    Availability: Available
+    Price: $30.00 USD
+  - [3XL](https://jokoy.merchmadeeasy.com/products/mahal-kita-tee?variant=46349608583304)
+    Availability: Not Available
+    Price: $30.00 USD
+- [Mahal Kita Tote](https://jokoy.merchmadeeasy.com/products/mahal-kita-tote): Mahal Kita Jumbo Tote in natural with print on one side. 15x10in
+  Updated: 2026-12-10T14:30:42Z
+  Vendor: Jo Koy Official Store
+  Product Type: Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0729/0886/5672/files/JKMAHALKITATOTE.png?v=1786472157
+  Price: $20.00 USD
 
 ## Collections
 
 - [Home page](https://jokoy.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-02T12:18:22Z
+  Updated: 2026-12-10T12:17:09Z
   Total Products: 23
 - [Apparel](https://jokoy.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-01T14:36:19Z
+  Updated: 2026-12-10T12:17:09Z
   Total Products: 14
 - [Accessories](https://jokoy.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-02T12:18:22Z
+  Updated: 2026-12-10T12:17:09Z
   Total Products: 9
 - [Hats](https://jokoy.merchmadeeasy.com/collections/hats)
-  Updated: 2026-12-02T12:18:22Z
+  Updated: 2026-12-08T12:18:33Z
   Total Products: 1
 - [Music](https://jokoy.merchmadeeasy.com/collections/music)
   Updated: 2026-07-08T21:41:26Z
   Total Products: 0
 - [All](https://jokoy.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-02T20:29:06Z
-  Total Products: 19
+  Updated: 2026-12-10T12:17:09Z
+  Total Products: 20
 - [Funko Pop! Collection](https://jokoy.merchmadeeasy.com/collections/funko-pop-collection)
-  Updated: 2026-12-01T14:36:13Z
+  Updated: 2026-12-08T12:18:33Z
   Total Products: 3
 - [Tour Collection](https://jokoy.merchmadeeasy.com/collections/tour-collection)
-  Updated: 2026-12-01T14:36:19Z
+  Updated: 2026-12-10T12:17:09Z
   Total Products: 14
 - [BOGO TEES](https://jokoy.merchmadeeasy.com/collections/bogo-tees)
-  Updated: 2026-12-01T14:36:15Z
+  Updated: 2026-12-08T12:18:33Z
   Total Products: 6
 - [STOCKING STUFFERS](https://jokoy.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-12-01T14:36:18Z
+  Updated: 2026-12-10T12:17:09Z
   Total Products: 4
 - [EG All Products - DO NOT EDIT](https://jokoy.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-02T12:18:22Z
+  Updated: 2026-12-10T12:17:09Z
   Total Products: 23
 
 ## Store Pages
