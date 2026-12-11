@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2025-09-08T08:53:04Z
 - Contact Email: charline@makeyourown.fr
-- Updated At: 2026-12-04T00:38:57.898Z
+- Updated At: 2026-12-11T00:42:35.032Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0941/6586/0736/files/patron-square.jpg?v=1769840425
   Price: 30,00 € EUR
 - [Prise en main de la machine à coudre ou de la surjeteuse](https://laboutique.makeyourown.fr/products/cours-prise-en-main-de-la-machine-a-coudre-ou-de-la-surjeteuse): Comprendre le fonctionnement d'une machine à coudre ou d'une surjeteuse est le point de départ pour exprimer votre créativité. Apprenez les bases pour régler et utiliser la machine à coudre ou la surjeteuse. Grand débutant Durée 1h30 Pas de fournitures nécessaires En journée du mardi au vendredi et le samedi sur demande MYO Café Couture à Neuville-sur-Saône Ce cours est proposé toute l’année. Merci de me contacter après votre achat pour fixer la date de votre cours.
-  Updated: 2026-11-05T06:24:27Z
+  Updated: 2026-12-10T13:24:17Z
   Vendor: MYO COUTURE | La boutique
   Product Type: 
   Availability: Available
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0941/6586/0736/files/sac_banane_BB85_01.jpg?v=1771419804
   Price: 110,00 € EUR
 - [Cape de bain](https://laboutique.makeyourown.fr/products/atelier-naissance-cape-de-bain): Pour soi ou pour offrir, l'atelier cape de bain accessible aux débutant(e)s vous est décliné en trois modèles différents : à définir ensemble. Les informations relatives aux dimensions du/des tissus à apporter vous seront communiquées lors de la réservation. Débutant Durée 3h Fournitures non comprises En journée du mardi au vendredi et le samedi sur demande MYO Café Couture à Neuville-sur-Saône Cet atelier est proposé toute l’année. Pour fixer la date de votre atelier, merci de me contacter après votre réservation.
-  Updated: 2026-08-29T05:49:38Z
+  Updated: 2026-12-05T21:37:56Z
   Vendor: MYO COUTURE | La boutique
   Product Type: 
   Availability: Available
@@ -144,7 +144,7 @@
   Image: https://cdn.shopify.com/s/files/1/0941/6586/0736/files/bouillotte_cherry_01.jpg?v=1771419062
   Price: 40,00 € EUR
 - [Couture libre adultes](https://laboutique.makeyourown.fr/products/couture-libre-carte-dheures): Que vous souhaitiez avancer sur un projet existant, expérimenter de nouvelles techniques ou simplement prendre un moment pour vous, la Couture Libre vous offre toute la liberté pour organiser vos séances comme il vous convient. Vous pouvez venir coudre à votre rythme au Café Couture à et réaliser vos projets personnels dans un espace convivial et équipé. Les tarifs sont dégressifs en fonction du nombre d’heures choisies : • Intéressé•e : 3h / 42€• Enthousiatse : 6h / 78€• Adepte : 12h / 144€ • Passionné•e : 21h / 230€• Addict : 30h / 315€ Chaque carte est valable un an En journée du mardi au vendredi et le samedi sur demande MYO Café Couture à Neuville-sur-Saône Merci de me contacter après votre réservation pour fixer la date de votre première séance Découvrez le Café Couture
-  Updated: 2026-11-18T12:59:29Z
+  Updated: 2026-12-10T13:24:14Z
   Vendor: MYO COUTURE | La boutique
   Product Type: Service
   Availability: Available
@@ -256,7 +256,7 @@
     Availability: Available
     Price: 25,00 € EUR
 - [stage noël couture 8 - 16 ans matin du 21 au 24 décembre 2026](https://laboutique.makeyourown.fr/products/stage-couture-8-16-ans-noel-matin): Stage de Noël couture lundi 21 décembre matin. Au programme : votre enfant réalisera la botte du père Noël personnalisée (strass flex etc.). Pour les 8 – 16 ans MYO Café Couture à Neuville-sur-Saône Du lundi 21 au vendredi 24 décembre Le matin de 9h à 12h 6 places Fournitures comprises. Désistement et annulation.Toute annulation effectuée moins de quinze jours avant l’activité ou durant l’activité ne donne lieu à aucune forme de remboursement.
-  Updated: 2026-11-23T21:07:07Z
+  Updated: 2026-12-06T13:52:26Z
   Vendor: MYO COUTURE | La Boutique
   Product Type: 
   Availability: Available
@@ -277,21 +277,21 @@
   Image: https://cdn.shopify.com/s/files/1/0941/6586/0736/files/cosycolo.png?v=1779456270
   Price: 25,00 € EUR
 - [Couture libre enfants et ados 8 - 16 ans le mercredi | 12h](https://laboutique.makeyourown.fr/products/couture-libre-enfants-et-adolescents-8-16-ans): Une activité à la carte le mercredi et durant les vacances scolaires pour enfants et adolescents de 8 à 16 ans : 12h de couture libre réparties en 4 séances de 3h à utiliser selon ses envies.
-  Updated: 2026-11-30T08:41:45Z
+  Updated: 2026-12-09T08:37:16Z
   Vendor: MYO COUTURE | La Boutique
   Product Type: Service
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0941/6586/0736/files/couture-libre-enfant2.png?v=1787662606
   Price: 99,00 € EUR
 - [Atelier Cozy Coloriage samedi 5 décembre à 14h](https://laboutique.makeyourown.fr/products/atelier-cozy-coloriage-samedi-5-decembre-a-14h): Atelier du samedi 5 décembre de 14h à 17h. Le cozy coloriage est une tendance de loisirs créatifs centrée sur des illustrations simples, douces et réconfortantes. On y retrouve des scènes du quotidien, des animaux ou des univers chaleureux, pensés pour créer une ambiance apaisante. Cette activité ne vise pas la performance artistique, mais le plaisir de colorier et de ralentir. Elle s’inscrit dans une logique de pause mentale, où l’on se concentre sur un geste simple et répétitif, loin des écrans et du stress quotidien. Le résultat compte moins que le moment en lui-même : c’est une activité accessible, sans niveau requis, qui permet de se détendre, se recentrer et profiter d’un instant calme. Au programme : • Explication des bases (roue des couleurs, choix de la palette, les effets) • Entraînement et exercices sur feuille test • Choix du coloriage et mise en pratiqueAucun niveau requis, ambiance cozy, un instant de détente à partager. Enfants et adultes MYO Café Couture à Neuville-sur-Saône Sur réservation du mardi au samedi 3h 4 places restantes
-  Updated: 2026-11-28T22:39:26Z
+  Updated: 2026-12-05T08:49:45Z
   Vendor: MYO COUTURE | La Boutique
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0941/6586/0736/files/cosycoloriage5decembre.png?v=1795167586
   Price: 25,00 € EUR
 - [stage noël couture 8 - 16 ans après-midi du 21 au 24 décembre 2026](https://laboutique.makeyourown.fr/products/stage-nouvel-an-8-16-ans): Stage du nouvel an Noël couture et coloriage du lundi 28 au mercredi 30 décembre le matin. Au programme : Un programme surprise sera proposé à votre enfant. Pour les 8 – 16 ans MYO Café Couture à Neuville-sur-Saône Du lundi 21 au vendredi 24 octobre L'après-midi de 9h à 12h 6 places Fournitures comprises. Désistement et annulation.Toute annulation effectuée moins de quinze jours avant l’activité ou durant l’activité ne donne lieu à aucune forme de remboursement.
-  Updated: 2026-11-28T18:39:16Z
+  Updated: 2026-12-09T08:37:15Z
   Vendor: MYO COUTURE | La Boutique
   Product Type: 
   Availability: Available
@@ -333,19 +333,19 @@
   Updated: 2026-12-03T12:48:11Z
   Total Products: 8
 - [couture libre](https://laboutique.makeyourown.fr/collections/carte-en-acces-libre): La Couture Libre vous permet de venir coudre à votre rythme au Café Couture à et de travailler sur vos projets personnels dans un espace convivial et équipé. Choisissez une carte d’heures : les tarifs sont dégressifs en fonction du nombre d’heures choisies.Réservez un créneau du mardi au vendredi, le matin (9h‑12h) ou l’après-midi (14h‑17h), et le samedi sur demande.Chaque carte est valable un an. Que vous souhaitiez avancer sur un projet existant, expérimenter de nouvelles techniques ou simplement prendre un moment pour vous, la Couture Libre vous offre toute la liberté pour organiser vos séances comme il vous convient.
-  Updated: 2026-11-19T12:42:24Z
+  Updated: 2026-12-07T12:50:52Z
   Total Products: 1
 - [ateliers de couture enfants](https://laboutique.makeyourown.fr/collections/ateliers-de-couture-enfants): Les ateliers enfants du Café Couture sont pensés pour éveiller la créativité de votre enfant tout en lui faisant découvrir les bases de la couture. Chaque session est centrée sur un projet amusant et concret, que votre enfant pourra terminer et emporter. Adaptés aux différents âges et niveaux, ces ateliers permettent à votre enfant de progresser à son rythme, avec un accompagnement bienveillant et ludique. Des ateliers spéciaux sont proposés selon les saisons et les fêtes pour varier les projets et surprendre votre enfant. Découvrez le Café Couture
   Updated: 2026-10-27T12:04:01Z
   Total Products: 6
 - [ateliers de couture naissance](https://laboutique.makeyourown.fr/collections/ateliers-de-couture-naissance): Les ateliers de couture naissance permettent à chacun de créer un cadeau unique pour bébé, qu’on soit parent, ami, grand-parent ou cousin. Parce qu’il est souvent difficile de trouver un cadeau qui sorte vraiment de l’ordinaire, ces ateliers offrent la possibilité de fabriquer soi-même des indispensables uniques. Découvrez le Café Couture
-  Updated: 2026-09-23T11:46:17Z
+  Updated: 2026-12-06T12:41:47Z
   Total Products: 2
 - [stages vacances scolaires](https://laboutique.makeyourown.fr/collections/stages-vacances-scolaires): Les vacances scolaires sont un temps précieux pour le développement personnel des enfants. Au delà du loisir créatif, la couture développe la concentration, la précision, la coordination, mais surtout la confiance. Je vous propose des stages créatifs sur une semaine en demie journée. En petit groupe de 6 maximum, votre enfant entre dans un véritable atelier de création. Il ne s’agit pas simplement de coudre. Il s’agit d’apprendre à suivre un projet, à manipuler des outils, à faire preuve de patience, à transformer une idée en une pièce confectionnée et rapportée fièrement à la maison.
-  Updated: 2026-11-27T19:52:53Z
+  Updated: 2026-12-09T12:53:45Z
   Total Products: 8
 - [Sélection du moment](https://laboutique.makeyourown.fr/collections/selection-du-moment)
-  Updated: 2026-12-02T12:58:03Z
+  Updated: 2026-12-09T12:53:45Z
   Total Products: 11
 
 ## Blogs
