@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-04-23T15:00:02Z
 - Contact Email: grownature211@gmail.com
-- Updated At: 2026-12-04T01:05:10.651Z
+- Updated At: 2026-12-11T01:29:14.321Z
 
 ## Products
 
 - [Grow Nature Hair Care Oil – Reduce Hair Fall India](https://grownatureofficial.com/products/grow-nature-hair-care-oil): Grow Nature Hair Care Oil helps reduce hair fall, support new growth & strengthen roots. 100% natural formula. Shop now with free shipping across India.
-  Updated: 2026-12-03T14:45:06Z
+  Updated: 2026-12-11T00:42:56Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -23,7 +23,7 @@
     Availability: Available
     Price: ₹555.00 INR
 - [Anti Dandruff Oil – Soothe Scalp & Remove Dandruff](https://grownatureofficial.com/products/grow-nature-anti-dandruff-oil): Say goodbye to dandruff with Grow Nature Anti Dandruff Oil. Relieves itching, soothes scalp irritation & supports a clean, healthy scalp. Order online.
-  Updated: 2026-12-02T19:19:00Z
+  Updated: 2026-12-11T00:29:36Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Available
     Price: ₹475.00 INR
 - [Herbal Shampoo – pH Balanced Natural Shampoo India](https://grownatureofficial.com/products/grow-nature-herbal-shampoo): Grow Nature Herbal Shampoo gently cleanses without drying. pH 5.5 balanced, suitable for daily use. Leaves hair soft & manageable. Free shipping India.
-  Updated: 2026-12-02T19:19:47Z
+  Updated: 2026-12-11T00:33:06Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: ₹390.00 INR
 - [Fairness Oil – Natural Skin Brightening Oil India](https://grownatureofficial.com/products/glow-care-fairness-oil): Glow & Care Fairness Oil nourishes skin, reduces tanning & improves brightness naturally. Get smoother, even-toned skin with regular use. Shop in India.
-  Updated: 2026-12-03T23:41:04Z
+  Updated: 2026-12-04T03:57:05Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -59,7 +59,7 @@
     Availability: Available
     Price: ₹540.00 INR
 - [Anti-Dandruff Combo – Oil & Shampoo for Scalp Care](https://grownatureofficial.com/products/anti-dandruff-oil-herbal-shampoo-combo): Control dandruff & keep your scalp clean with this Anti-Dandruff Oil + Herbal Shampoo Combo by Grow Nature. Best value combo. Free shipping in India.
-  Updated: 2026-12-02T19:19:47Z
+  Updated: 2026-12-11T00:17:07Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -71,7 +71,7 @@
     Availability: Available
     Price: ₹865.00 INR
 - [Hair Care Combo – Oil & Shampoo for Hair Fall Control](https://grownatureofficial.com/products/hair-care-oil-herbal-shampoo-combo): Reduce hair fall & support new growth with Grow Nature's Hair Care Oil + Herbal Shampoo Combo. Complete hair care routine. Free shipping across India.
-  Updated: 2026-12-03T23:41:07Z
+  Updated: 2026-12-10T03:08:51Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: ₹945.00 INR
 - [3-in-1 Hair Care Combo – Oil, Anti-Dandruff & Shampoo](https://grownatureofficial.com/products/hair-care-oil-herbal-shampoo-combo-copy): Grow Nature's 3-in-1 Combo fights dandruff, hair fall & scalp issues in one routine. Hair Oil + Anti-Dandruff Oil + Shampoo. Best value. Shop India.
-  Updated: 2026-12-02T19:19:47Z
+  Updated: 2026-12-04T02:54:08Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -102,7 +102,7 @@
   Image: https://cdn.shopify.com/s/files/1/0710/4993/6979/files/BEARD_CARE_OIL_50mL_1.jpg?v=1777705661
   Price: ₹380.00 INR
 - [Herbal Face Wash – Brighten Skin & Control Acne India](https://grownatureofficial.com/products/clear-glow-herbal-face-wash): Clear & Glow Herbal Face Wash removes tan, controls acne & brightens skin gently. No over-drying formula. Fresh, clean skin every day. Shop in India.
-  Updated: 2026-12-03T23:41:06Z
+  Updated: 2026-12-11T00:17:06Z
   Vendor: Grow nature
   Product Type: 
   Availability: Available
@@ -143,22 +143,22 @@
 ## Collections
 
 - [All Products](https://grownatureofficial.com/collections/products): Shop all 100% natural hair care oils, herbal shampoos, skin care combos & more by Grow Nature. Free shipping across India. Order now.
-  Updated: 2026-12-03T12:22:06Z
+  Updated: 2026-12-10T12:20:46Z
   Total Products: 12
 - [Haircare](https://grownatureofficial.com/collections/haircare): Shop Grow Nature's herbal hair care range – hair oils, shampoos & more. 100% natural, free shipping across India. Reduce hair fall & nourish your scalp.
-  Updated: 2026-12-03T12:22:06Z
+  Updated: 2026-12-10T12:20:46Z
   Total Products: 4
 - [Skin care](https://grownatureofficial.com/collections/skin-care): Discover Grow Nature's natural skin care range – fairness oils, face wash & combos. Reduce tan, control acne & glow naturally. Free shipping in India.
-  Updated: 2026-11-21T12:20:21Z
+  Updated: 2026-12-04T12:32:07Z
   Total Products: 4
 - [Combo Products](https://grownatureofficial.com/collections/combo-products): Shop Grow Nature's best value combo packs for hair & skin care. Natural ingredients, free shipping across India. Save more with our bundled sets.
-  Updated: 2026-11-27T12:19:00Z
+  Updated: 2026-12-09T12:20:54Z
   Total Products: 4
 - [Skincare combo](https://grownatureofficial.com/collections/skincare-combo): Get glowing skin with Grow Nature's herbal skincare combos. Fairness oil, face wash & more. 100% natural, free shipping in India. Best value bundles.
   Updated: 2026-07-24T10:34:04Z
   Total Products: 2
 - [Hair care Combo](https://grownatureofficial.com/collections/hair-care-combo): Shop Grow Nature's hair care combo packs – hair oil & herbal shampoo bundles for hair fall control. Best value, free shipping across India.
-  Updated: 2026-11-29T12:21:19Z
+  Updated: 2026-12-10T12:20:46Z
   Total Products: 4
 
 ## Blogs
@@ -218,7 +218,7 @@
 ## Policies
 
 - [Privacy Policy](https://grownatureofficial.com/policies/privacy-policy)
-  Updated: 2026-10-31T04:58:41Z
+  Updated: 2026-12-09T13:42:32Z
 - [Refund Policy](https://grownatureofficial.com/policies/refund-policy)
   Updated: 2026-05-26T06:03:49Z
 - [Terms of Service](https://grownatureofficial.com/policies/terms-of-service)
