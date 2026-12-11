@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-09-01T05:30:25Z
 - Contact Email: david@dreamanddestroy.com
-- Updated At: 2026-12-04T00:58:20.820Z
+- Updated At: 2026-12-11T01:08:14.885Z
 
 ## Products
 
@@ -45,13 +45,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Margiela_pants.jpg?v=1795838398
   Price: $650.00 USD
-- [HERVE LEGER Metallic Bandage Dress](https://dreamanddestroy.com/products/herve-leger-bandage-bodycon-mini-bondage-metallic-dress-m): HERVE LEGER SILVER BANDAGE DRESS IN A SIZE MEDIUM.
-  Updated: 2026-11-28T14:55:42Z
-  Vendor: Herve Leger
-  Product Type: WOMEN
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/HERVE_LEGER_BANDAGE_DRESS.jpg?v=1791502991
-  Price: $495.00 USD
 - [ADER ERROR 2020 Runway Cropped Sweater](https://dreamanddestroy.com/products/ader-error-2020-runway-cropped-sweater): Shop the ADER ERROR 2020 Runway Cropped Sweater, an avant-garde piece in pristine condition, perfect for a stylish fall/winter look.
   Updated: 2026-11-28T14:27:13Z
   Vendor: ADER ERROR
@@ -262,8 +255,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/COMME_DES_GARCONS_GEORGE_COX_CREEPERS.jpg?v=1790300291
   Price: $700.00 USD
-- [Share Gabriela Hearst Gunnersbury Cashmere Midi Cardigan Sweater Size S](https://dreamanddestroy.com/products/gabriela-hearst-gunnersbury-cashmere-midi-cardigan-sweater-s): Gabriela Hearst Gunnersbury midi cardigan in soft heather gray. Made from a cashmere and silk blend, it features an open front, hip pockets, and a mix of knit textures throughout. Best fits a size Small. Original retail price was $2,460. The interior care tag is missing. Remnants of the tag are visible in the last photo. Approximate Measurements Across shoulder area — 18" Across chest — 21" Length — 36" Shoulder and chest measurements are approximate due to the open front and lack of defined shoulder seams. ColorThe cardigan for  is heather gray, as shown in the item photos. The ivory stock photo shows the design and fit.
-  Updated: 2026-11-28T14:41:55Z
+- [Gabriela Hearst Gunnersbury Cashmere Midi Cardigan Sweater Size S](https://dreamanddestroy.com/products/gabriela-hearst-gunnersbury-cashmere-midi-cardigan-sweater-s): Gabriela Hearst Gunnersbury midi cardigan in soft heather gray. Made from a cashmere and silk blend, it features an open front, hip pockets, and a mix of knit textures throughout. Best fits a size Small. Original retail price was $2,460. The interior care tag is missing. Remnants of the tag are visible in the last photo. Approximate Measurements Across shoulder area — 18" Across chest — 21" Length — 36" Shoulder and chest measurements are approximate due to the open front and lack of defined shoulder seams. ColorThe cardigan for  is heather gray, as shown in the item photos. The ivory stock photo shows the design and fit.
+  Updated: 2026-12-04T19:07:12Z
   Vendor: GABRIELA HEARST
   Product Type: WOMEN
   Availability: Available
@@ -290,17 +283,17 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/ENZA_COSTA_WIDE_LEG_PANTS.jpg?v=1790986787
   Price: $250.00 USD
-- [Share McQ Alexander McQueen Swallow Bird Embroidered Crewneck Sweater Size Small](https://dreamanddestroy.com/products/alexander-mcqueen-mcq-swallow-embroidered-crewneck-sweater): McQ Alexander McQueen crewneck sweater featuring embroidered Swallow Birds of Prey artwork. Tagged size Small and in pristine condition with no visible flaws. Approximate flat measurements Measurement Inches Shoulder to shoulder 20″ Chest, pit to pit 19″ Length 22.5″
-  Updated: 2026-11-28T14:37:37Z
+- [McQ Alexander McQueen Swallow Bird Embroidered Crewneck Sweater Size Small](https://dreamanddestroy.com/products/alexander-mcqueen-mcq-swallow-embroidered-crewneck-sweater): McQ Alexander McQueen crewneck sweater featuring embroidered Swallow Birds of Prey artwork. Tagged size Small and in pristine condition with no visible flaws. Approximate flat measurements Measurement Inches Shoulder to shoulder 20″ Chest, pit to pit 19″ Length 22.5″
+  Updated: 2026-12-04T19:06:58Z
   Vendor: Alexander McQueen
   Product Type: WOMEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/alexander_mcqueen_crewneck.jpg?v=1790988521
   Price: $200.00 USD
 - [Barbara I Gongini Black Linen Deconstructed Asymmetric Avant Garde Jacket 38 M](https://dreamanddestroy.com/products/barbara-i-gongini-black-linen-avant-garde-jacket-38-m): Barbara I Gongini solid black linen jacket from the Fall/Winter 2016 collection, shown at Copenhagen Fashion Week. The deconstructed patchwork panels are joined with matte black buttons. One sleeve attaches with buttons and leaves an opening at the underarm, while the other is a dolman sleeve. A curved chest pocket and a long button-attached panel finish the asymmetrical hem. Size & FitMarked size 38. Best fits a U.S. Small or Medium, with an oversized fit on a Small that works well for layering. Approximate Measurements (inches) Shoulder — 30" Chest — 29" Length at longest point — 52" The jacket is solid black. Some listing photos were brightened to show the construction and button details.
-  Updated: 2026-11-28T14:36:39Z
+  Updated: 2026-12-09T17:27:03Z
   Vendor: BARBARA I GONGINI
-  Product Type: WOMEN
+  Product Type: MEN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/BARBARA_I_GONGINI_JACKET.jpg?v=1791502139
   Price: $1,200.00 USD
@@ -311,8 +304,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/St._John_blouse.jpg?v=1791673846
   Price: $250.00 USD
-- [Share Shirin Guild Black Tiered Tuxedo Jacket Asymmetric Hem Avant Garde Blazer](https://dreamanddestroy.com/products/shirin-guild-tiered-tuxedo-button-closure-jacket-large): Shirin Guild tuxedo-style jacket in an acetate and viscose blend, tagged size Large. Cut for a relaxed fit with sharp lapels, long sleeves, and a button-front closure. The high-low hem falls longer at the back, where it features tiered detailing and a slit. Fully lined and in excellent condition. Approximate flat measurements Measurement Inches Shoulder to shoulder 18″ Chest, pit to pit 23″ Waist area 22″ Front length 23″ Back length 26″
-  Updated: 2026-11-28T14:34:34Z
+- [Shirin Guild Black Tiered Tuxedo Jacket Asymmetric Hem Avant Garde Blazer](https://dreamanddestroy.com/products/shirin-guild-tiered-tuxedo-button-closure-jacket-large): Shirin Guild tuxedo-style jacket in an acetate and viscose blend, tagged size Large. Cut for a relaxed fit with sharp lapels, long sleeves, and a button-front closure. The high-low hem falls longer at the back, where it features tiered detailing and a slit. Fully lined and in excellent condition. Approximate flat measurements Measurement Inches Shoulder to shoulder 18″ Chest, pit to pit 23″ Waist area 22″ Front length 23″ Back length 26″
+  Updated: 2026-12-04T19:06:48Z
   Vendor: Shirin Guild
   Product Type: WOMEN
   Availability: Available
@@ -353,7 +346,49 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/needles_hd_deconstructed_sweatpants.jpg?v=1791772410
   Price: $500.00 USD
-[List Continued](https://dreamanddestroy.com/a/llms-agent/llms.txt?shop=dream-and-destroy.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDk1MDA0MTE1NzgyNywibGFzdF92YWx1ZSI6IjE0OTUwMDQxMTU3ODI3In0%3D)
+- [Helmut Lang Cocoon Baggy Tapered Leg black Denim Jeans Size 34](https://dreamanddestroy.com/products/helmut-lang-cocoon-baggy-tapered-leg-black-denim-jeans-size-34): Helmut Lang Cocoon jeans, tagged size 34. The baggy cocoon leg tapers to a cropped. Darts at the inner knees and backs of the calves shape the leg. Finished with a button closure, zip fly, and leather patch at the back.Purchased from Saks Fifth Avenue In pristine condition. Approximate measurements in inches Measurement Inches Waist, laid flat 18″ Front rise 13″ Inseam 24.5″ Thigh, laid flat 16″ Leg opening, laid flat 9.5″
+  Updated: 2026-12-10T06:25:45Z
+  Vendor: Helmut Lang
+  Product Type: MEN
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/helmut_lang_pants.jpg?v=1796789091
+  Price: $350.00 USD
+- [Helmut Lang Cocoon Baggy Tapered Leg Denim Jeans Size 33](https://dreamanddestroy.com/products/helmut-lang-cocoon-baggy-tapered-leg-denim-jeans-size-33): Helmut Lang Cocoon jeans, tagged size 33. The baggy cocoon leg tapers to a cropped. Darts at the inner knees and backs of the calves shape the leg. Finished with a button closure, zip fly, and leather patch at the back.Purchased from Farfetch and never worn, tags removed. In pristine condition. Approximate measurements in inches Measurement Inches Waist, laid flat 17″ Front rise 12″ Inseam 25″ Thigh, laid flat 15″ Leg opening, laid flat 10″
+  Updated: 2026-12-10T07:53:31Z
+  Vendor: Helmut Lang
+  Product Type: MEN
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/helmut_lang_jeans.jpg?v=1796788846
+  Price: $350.00 USD
+- [HELMUT LANG COCOON RAW HEM TAPERED BAGGY JEANS 34](https://dreamanddestroy.com/products/helmut-lang-cocoon-raw-hem-tapered-baggy-jeans-34): Helmut Lang Cocoon jeans, tagged size 34. The baggy cocoon leg tapers to a cropped, raw-cut hem. Darts at the inner knees and backs of the calves shape the leg. Finished with a button closure, zip fly, and leather patch at the back. Purchased from Farfetch and worn once. In pristine condition. Approximate measurements in inches Measurement Inches Waist, laid flat 17″ Front rise 12″ Inseam 29″ Thigh, laid flat 14″ Leg opening, laid flat 9.5″
+  Updated: 2026-12-10T12:04:02Z
+  Vendor: Helmut Lang
+  Product Type: MEN
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/helmut_lang_denim.jpg?v=1796789186
+  Price: $350.00 USD
+- [ADER ERROR Yellow Chunky Knit Patch Cardigan Sweater XL](https://dreamanddestroy.com/products/ader-error-yellow-chunky-knit-patch-cardigan-sweater-xl): ADER ERROR yellow chunky knit cardigan sweater in a size XL. Featuring a bold yellow colorway, oversized silhouette, dropped shoulders, elbow patch detailing and front pockets.A statement designer knitwear piece showcasing the South Korean fashion label’s signature exaggerated proportions and contemporary streetwear aesthetic. Perfect for relaxed, oversized layering.Measurements (approximately, laid flat):-Shoulder: 27"-Chest: 27" (54" circumference)-Hem: 27"-Length: 30"Please refer to the measurements for your desired fit.Style: Korean Designer, K-Fashion, Avant-Garde, Oversized Streetwear, Contemporary Designer Knitwear.
+  Updated: 2026-12-10T12:09:32Z
+  Vendor: adererror
+  Product Type: MEN
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/ader_error_cardigan.jpg?v=1796789507
+  Price: $650.00 USD
+- [Vintage Roland Nivelais Silk Snow Leopard Print Dress & Jacket Set Mink Collar](https://dreamanddestroy.com/products/vintage-roland-nivelais-silk-snow-leopard-print-dress-jacket-set-mink-collar): Vintage Roland Nivelais two-piece silk set in a snow leopard print, marked size Small. The matching jacket has a removable blonde mink collar and a two-button front closure with fabric-covered buttons. One front button is missing.The dress features a boned bodice, a back hem slit, and a back zipper with a hook-and-eye closure.MeasurementDressJacketShoulder—14Chest1516Waist area13.514Hip area17—Hem width1717Length2421.5
+  Updated: 2026-12-10T10:03:20Z
+  Vendor: Roland Nivelais
+  Product Type: WOMEN
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/Roland_Nivelais_suit.jpg?v=1796790077
+  Price: $700.00 USD
+- [MM6 Maison Martin Margiela Red Asymmetrical Jersey Dress new](https://dreamanddestroy.com/products/mm6-maison-martin-margiela-red-asymmetrical-jersey-dress-new): MARGIELA MM6 ASYMMETRICAL STRETCH JERSEY SIDE TIE CINCH MIDI DRESS IN A MARKED SIZE SMALL. THE DRESS FEATURES AN ASYMMETRICAL NECKLINE, SIDE TIES FOR CINCHING, ASYMMETRICAL HEM IN A BRIGHT RED FABRIC. NO VISIBLE ISSUES THAT I CAN SEE. NEW WITH TAGS.MEASUREMENTS ARE APPROXIMATE DUE TO THE CUT AND DESIGN: SHOULDER AREA: 16 X CHEST AREA: 19 X LENGTH: 37
+  Updated: 2026-12-10T10:26:36Z
+  Vendor: Maison Margiela
+  Product Type: WOMEN
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0474/0707/1389/files/margiela_dress.jpg?v=1796790556
+  Price: $300.00 USD
+[List Continued](https://dreamanddestroy.com/a/llms-agent/llms.txt?shop=dream-and-destroy.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDk1NzgwNzY2NTM0NywibGFzdF92YWx1ZSI6IjE0OTU3ODA3NjY1MzQ3In0%3D)
 
 ## Collections
 
@@ -364,11 +399,11 @@
   Updated: 2026-11-28T02:54:12Z
   Total Products: 21
 - [Men](https://dreamanddestroy.com/collections/men): High End Luxury Clothing For Men.
-  Updated: 2026-11-28T02:57:31Z
-  Total Products: 31
+  Updated: 2026-12-09T04:25:48Z
+  Total Products: 36
 - [Women](https://dreamanddestroy.com/collections/women): High End Luxury Items for Women.
-  Updated: 2026-11-28T03:03:58Z
-  Total Products: 92
+  Updated: 2026-12-09T04:31:22Z
+  Total Products: 93
 - [Shoes](https://dreamanddestroy.com/collections/shoes): A Collection of Men and Women's shoes
   Updated: 2026-11-28T02:42:49Z
   Total Products: 14
@@ -382,7 +417,7 @@
 ## Store Pages
 
 - [Biography for David Garcia and Jovan Townsend](https://dreamanddestroy.com/pages/biography-for-david-garcia-and-jovan-townsend): DAVID GARCIA CREATOR · DESIGNER · SCREEN PRINTER A 2005 graduate of the renowned Fashion Institute of Design & Merchandising (FIDM) in Los Angeles,...
-  Updated: 2026-11-29T03:06:29Z
+  Updated: 2026-12-09T04:43:48Z
 - [CONTACT INFORMATION- GET A HOLD OF US](https://dreamanddestroy.com/pages/contact-information-get-a-hold-of-us): CONTACT INFORMATION- GET A HOLD OF US. WE HAVE ENABLED THE MUCH QUICKER CHAT FEATURE, PLEASE EXPECT A RESPONSE WITHIN 60 MINUTES OF SENDING IN A RE...
   Updated: 2026-04-02T02:23:22Z
 
