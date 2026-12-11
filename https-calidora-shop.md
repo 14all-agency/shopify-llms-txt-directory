@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-28T08:45:38Z
 - Contact Email: lutebuther339@gmail.com
-- Updated At: 2026-12-03T01:48:17.532Z
+- Updated At: 2026-12-11T01:22:23.394Z
 
 ## Products
 
@@ -3419,10 +3419,10 @@
   Updated: 2026-10-17T03:52:57Z
   Total Products: 177
 - [Wall Decor](https://calidora.shop/collections/wall-decor)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-04T12:39:02Z
   Total Products: 286
 - [Lighting](https://calidora.shop/collections/lighting)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-12-10T12:24:36Z
   Total Products: 126
 - [Florals + Vases](https://calidora.shop/collections/florals-vases)
   Updated: 2026-11-30T12:28:21Z
@@ -3431,10 +3431,10 @@
   Updated: 2026-11-30T12:28:21Z
   Total Products: 49
 - [Holiday](https://calidora.shop/collections/holiday)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-06T12:30:07Z
   Total Products: 137
 - [Living Room](https://calidora.shop/collections/living-room)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-06T12:30:07Z
   Total Products: 896
 - [Dining Room](https://calidora.shop/collections/dining-room)
   Updated: 2026-11-30T12:28:21Z
@@ -3527,6 +3527,15 @@
   - [How Calidora™ French White Stoneware Coaster Set Enhances Modern Vintage Home Decor for Timeless Living Room Styling and Cozy Bedroom Aesthetic](https://calidora.shop/blogs/news/how-calidora™-french-white-stoneware-coaster-set-enhances-modern-vintage-home-decor-for-timeless-living-room-styling-and-cozy-bedroom-aesthetic): How Calidora™ French White Stoneware Coaster Set Enhances Modern Vintage Home Decor for Timeless Living Room Styling and Cozy Bedroom Aesthetic
     Updated: 2026-12-02T11:02:32Z
     Author: Calidora
+  - [Integrating the Calidora™ Lattice Two-Tone Wood Trivet into Your Modern Vintage Home Decor for Timeless Living Room and Cozy Bedroom Styles](https://calidora.shop/blogs/news/integrating-the-calidora™-lattice-two-tone-wood-trivet-into-your-modern-vintage-home-decor-for-timeless-living-room-and-cozy-bedroom-styles): Integrating the Calidora™ Lattice Two-Tone Wood Trivet into Your Modern Vintage Home Decor for Timeless Living Room and Cozy Bedroom Styles
+    Updated: 2026-12-07T11:01:58Z
+    Author: Calidora
+  - [Introducing Calidora™ French White Stoneware Coaster Set: A Timeless Touch for Modern Vintage Living Room Decor with Curated Furniture and Luxury Area Rugs](https://calidora.shop/blogs/news/introducing-calidora™-french-white-stoneware-coaster-set-a-timeless-touch-for-modern-vintage-living-room-decor-with-curated-furniture-and-luxury-area-rugs): Introducing Calidora™ French White Stoneware Coaster Set: A Timeless Touch for Modern Vintage Living Room Decor with Curated Furniture and Luxury Area Rugs
+    Updated: 2026-12-08T11:01:03Z
+    Author: Calidora
+  - [Elevate Your Modern Living Room Decor with Timeless Home Styling Ideas Using the Calidora™ Aura Edge Natural Runner](https://calidora.shop/blogs/news/elevate-your-modern-living-room-decor-with-timeless-home-styling-ideas-using-the-calidora™-aura-edge-natural-runner): Elevate Your Modern Living Room Decor with Timeless Home Styling Ideas Using the Calidora™ Aura Edge Natural Runner
+    Updated: 2026-12-09T11:02:46Z
+    Author: Calidora
 
 ## Store Pages
 
@@ -3540,7 +3549,7 @@
 ## Policies
 
 - [Privacy Policy](https://calidora.shop/policies/privacy-policy)
-  Updated: 2026-11-01T00:32:20Z
+  Updated: 2026-12-09T22:04:02Z
 - [Shipping Policy](https://calidora.shop/policies/shipping-policy)
   Updated: 2026-11-12T17:44:05Z
 - [Refund Policy](https://calidora.shop/policies/refund-policy)
