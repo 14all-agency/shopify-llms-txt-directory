@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-09-04T16:30:11Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-04T00:55:58.746Z
+- Updated At: 2026-12-11T01:01:46.047Z
 
 ## Products
 
 - [The 90s Called - Signed CD](https://maeestes.merchmadeeasy.com/products/the-90s-called-signed-cd): SIGNED CD OF MAE ESTES' THE 90S CALLED ALBUM The 90s Called She's Not The Cheatin' Kind Moon Over Georgia (ft. Shenandoah) You Can Feel Bad The Fool Do Ya
-  Updated: 2026-12-01T16:40:39Z
+  Updated: 2026-12-09T16:37:07Z
   Vendor: Mae Estes
   Product Type: CD
   Availability: Available
@@ -120,7 +120,7 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://maeestes.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-02T12:26:51Z
+  Updated: 2026-12-10T12:24:57Z
   Total Products: 1
 - [Apparel](https://maeestes.merchmadeeasy.com/collections/apparel)
   Updated: 2026-12-01T12:29:24Z
@@ -132,10 +132,10 @@ your agent can transact everywhere.
   Updated: 2026-11-26T12:24:39Z
   Total Products: 1
 - [Music](https://maeestes.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-02T12:26:51Z
+  Updated: 2026-12-10T12:24:57Z
   Total Products: 1
 - [All](https://maeestes.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-02T12:26:51Z
+  Updated: 2026-12-10T12:24:57Z
   Total Products: 3
 - [Merch](https://maeestes.merchmadeeasy.com/collections/merch)
   Updated: 2026-12-01T12:29:24Z
