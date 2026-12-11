@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-27T00:19:29Z
 - Contact Email: ramirezmelissaqkwnb2382@gmail.com
-- Updated At: 2026-12-04T01:34:32.175Z
+- Updated At: 2026-12-11T01:37:11.207Z
 
 ## Products
 
@@ -2024,10 +2024,10 @@
   Updated: 2026-10-03T12:47:32Z
   Total Products: 1
 - [Christmas Trees](https://avelune.art/collections/christmas-trees)
-  Updated: 2026-12-02T12:24:50Z
+  Updated: 2026-12-07T12:22:50Z
   Total Products: 72
 - [Ornaments & Tree Trimmings](https://avelune.art/collections/ornaments-tree-trimmings)
-  Updated: 2026-11-20T12:20:19Z
+  Updated: 2026-12-08T12:23:53Z
   Total Products: 94
 - [Lights & Glow](https://avelune.art/collections/lights-glow)
   Updated: 2026-11-17T12:21:22Z
@@ -2039,10 +2039,10 @@
   Updated: 2026-11-30T12:27:08Z
   Total Products: 77
 - [Outdoor](https://avelune.art/collections/outdoor)
-  Updated: 2026-11-19T12:20:58Z
+  Updated: 2026-12-08T12:23:53Z
   Total Products: 131
 - [Best Sellers](https://avelune.art/collections/best-sellers)
-  Updated: 2026-12-02T12:24:50Z
+  Updated: 2026-12-07T12:22:50Z
   Total Products: 46
 
 ## Blogs
@@ -2135,6 +2135,15 @@
   - [Avelune™ Standing Mrs. Claus: The Perfect Addition for Your Holiday Decor With Pre-Lit Xmas Trees and Shatterproof Ornaments](https://avelune.art/blogs/news/avelune™-standing-mrs-claus-the-perfect-addition-for-your-holiday-decor-with-pre-lit-xmas-trees-and-shatterproof-ornaments): Avelune™ Standing Mrs. Claus: The Perfect Addition for Your Holiday Decor With Pre-Lit Xmas Trees and Shatterproof Ornaments
     Updated: 2026-12-02T01:03:09Z
     Author: Avelune
+  - [Create Magic with Avelune™ Christmas Magic Trail Wall Light: The Ultimate Guide to Perfecting Holiday Decor with Pre-Lit Christmas Trees and Shatterproof Ornaments](https://avelune.art/blogs/news/create-magic-with-avelune™-christmas-magic-trail-wall-light-the-ultimate-guide-to-perfecting-holiday-decor-with-pre-lit-christmas-trees-and-shatterproof-ornaments): Create Magic with Avelune™ Christmas Magic Trail Wall Light: The Ultimate Guide to Perfecting Holiday Decor with Pre-Lit Christmas Trees and Shatterproof Ornaments
+    Updated: 2026-12-07T00:11:25Z
+    Author: Avelune
+  - [10 Ways Avelune™ Lighted Candy Canes Enhance Your Holiday Decor with Flocked Christmas Trees and More](https://avelune.art/blogs/news/10-ways-avelune™-lighted-candy-canes-enhance-your-holiday-decor-with-flocked-christmas-trees-and-more): 10 Ways Avelune™ Lighted Candy Canes Enhance Your Holiday Decor with Flocked Christmas Trees and More
+    Updated: 2026-12-08T00:22:14Z
+    Author: Avelune
+  - [Avelune™ Christmas Decorative Tree: Elevate Holiday Decor with this Pre-Lit and Realistic Pine Centerpiece for Festive Home Accents](https://avelune.art/blogs/news/avelune™-christmas-decorative-tree-elevate-holiday-decor-with-this-pre-lit-and-realistic-pine-centerpiece-for-festive-home-accents): Avelune™ Christmas Decorative Tree: Elevate Holiday Decor with this Pre-Lit and Realistic Pine Centerpiece for Festive Home Accents
+    Updated: 2026-12-09T00:51:12Z
+    Author: Avelune
 
 ## Store Pages
 
@@ -2148,7 +2157,7 @@
 ## Policies
 
 - [Privacy Policy](https://avelune.art/policies/privacy-policy)
-  Updated: 2026-11-01T06:15:21Z
+  Updated: 2026-12-10T04:14:01Z
 - [Shipping Policy](https://avelune.art/policies/shipping-policy)
   Updated: 2026-09-26T17:44:50Z
 - [Refund Policy](https://avelune.art/policies/refund-policy)
