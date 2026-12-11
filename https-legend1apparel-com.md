@@ -6,12 +6,12 @@
 - Timezone: America/Phoenix
 - Created At: 2026-06-21T13:13:20Z
 - Contact Email: legend1apparel@gmail.com
-- Updated At: 2026-12-04T12:54:42.605Z
+- Updated At: 2026-12-11T12:55:51.707Z
 
 ## Products
 
 - [1966 Ford Mustang Graphic Tee | Legend 1 Apparel](https://legend1apparel.com/products/1966-ford-mustang-graphic-tee): Shop the iconic 1966 Ford Mustang Hardtop graphic tee. Bold retro American muscle car design on a premium tee. Perfect for classic car fans.
-  Updated: 2026-10-30T22:05:57Z
+  Updated: 2026-12-10T02:47:58Z
   Vendor: Legend 1 Apparel
   Product Type: 
   Availability: Available
@@ -1811,7 +1811,7 @@
     Availability: Available
     Price: $24.00 USD
 - [1956 Chevy Bel Air T-Shirt | Legend 1 Apparel](https://legend1apparel.com/products/1956-chevy-bel-air-muscle-tee): Get this premium 1956 Chevy Bel Air T-Shirt featuring a bold vintage graphic. A high-quality tribute to a classic American muscle car from Legend 1 Apparel.
-  Updated: 2026-11-15T02:38:36Z
+  Updated: 2026-12-09T15:49:47Z
   Vendor: Legend 1 Apparel
   Product Type: 
   Availability: Available
@@ -2111,7 +2111,7 @@
     Availability: Available
     Price: $24.00 USD
 - [1956 Chevy Truck T-Shirt | Legend 1 Apparel](https://legend1apparel.com/products/1956-chevy-truck-t-shirt): Shop this 1956 Chevy Truck T-Shirt featuring a bold American muscle design. A premium retro graphic tee for classic truck fans from Legend 1 Apparel.
-  Updated: 2026-10-30T21:43:37Z
+  Updated: 2026-12-11T04:29:56Z
   Vendor: Legend 1 Apparel
   Product Type: 
   Availability: Available
@@ -4515,25 +4515,25 @@
 ## Collections
 
 - [Home page](https://legend1apparel.com/collections/frontpage)
-  Updated: 2026-12-04T12:33:25Z
+  Updated: 2026-12-11T12:31:16Z
   Total Products: 419
 - [Route 66 Centennial T-Shirt](https://legend1apparel.com/collections/route-66-centennial-t-shirt): Route 66 Centennial T-Shirt. Featuring Different Classic cars or Trucks on Route 66 100 Year anniversary. All watermarks will be removed on the final print on shirt.
-  Updated: 2026-12-02T12:26:20Z
+  Updated: 2026-12-10T12:28:58Z
   Total Products: 90
 - [American Muscle T-shirt](https://legend1apparel.com/collections/american-muscle-t-shirt): American Muscle T-shirt, Featuring Classic cars or Trucks. All watermarks will be removed from final print on shirt
-  Updated: 2026-12-04T12:33:25Z
+  Updated: 2026-12-11T12:31:16Z
   Total Products: 83
 - [Bowtie Nation T-shirt](https://legend1apparel.com/collections/bowtie-nation-t-shirt): Shop the Bowtie Nation T-shirt collection at Legend 1 Apparel.
-  Updated: 2026-12-03T12:31:01Z
+  Updated: 2026-12-08T12:26:58Z
   Total Products: 62
 - [American Classic T-shirt](https://legend1apparel.com/collections/american-classic-t-shirt): Shop American Classic graphic tees with bold retro Americana designs. Premium quality t-shirts for car and vintage culture enthusiasts.
-  Updated: 2026-12-04T12:33:25Z
+  Updated: 2026-12-10T12:28:58Z
   Total Products: 86
 - [Route 66 America's Heartland](https://legend1apparel.com/collections/route-66-americas-heartland): Shop Route 66 America's Heartland graphic tees. Bold Americana designs inspired by the iconic highway and classic roadside culture.
-  Updated: 2026-11-29T12:29:05Z
+  Updated: 2026-12-11T12:31:16Z
   Total Products: 84
 - [Your Car Custom T-shirt](https://legend1apparel.com/collections/your-car-custom-t-shirt)
-  Updated: 2026-11-28T12:27:51Z
+  Updated: 2026-12-07T12:23:11Z
   Total Products: 16
 
 ## Store Pages
@@ -4546,7 +4546,7 @@
 ## Policies
 
 - [Privacy Policy](https://legend1apparel.com/policies/privacy-policy)
-  Updated: 2026-10-31T22:18:20Z
+  Updated: 2026-12-09T20:12:33Z
 - [Shipping Policy](https://legend1apparel.com/policies/shipping-policy)
   Updated: 2026-08-07T12:19:48Z
 - [Refund Policy](https://legend1apparel.com/policies/refund-policy)
