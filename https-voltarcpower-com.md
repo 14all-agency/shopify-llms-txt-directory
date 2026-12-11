@@ -6,7 +6,7 @@
 - Timezone: America/Toronto
 - Created At: 2025-09-19T13:59:29Z
 - Contact Email: contact@voltarcpower.com
-- Updated At: 2026-12-03T00:19:26.422Z
+- Updated At: 2026-12-11T00:20:39.058Z
 
 ## Products
 
@@ -2383,6 +2383,10 @@
   - [One Engine, Two Ratings: Why the Number on a Generator Label Isn't the Whole Story](https://voltarcpower.com/blogs/news/one-engine-two-ratings-why-the-number-on-a-generator-label-isnt-the-whole-story)
     Updated: 2026-11-30T15:18:13Z
     Author: Amit Singh
+  - [Industrial Generator Selection: Capacity, Fuel & Performance](https://voltarcpower.com/blogs/news/beyond-backup-power-choosing-an-industrial-generator-that-fits-your-operation): Industrial Generator Selection: Capacity, Fuel & Performance
+    Updated: 2026-12-04T15:18:13Z
+    Author: Amit Singh
+    Tags: Generator, Industrial Generator
 
 ## Store Pages
 
@@ -2406,7 +2410,7 @@
 ## Policies
 
 - [Privacy Policy](https://voltarcpower.com/policies/privacy-policy)
-  Updated: 2026-10-31T00:28:24Z
+  Updated: 2026-12-09T08:12:33Z
 
 ## Optional
 
