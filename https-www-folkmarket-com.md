@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-04-23T07:14:05Z
 - Contact Email: info@folkmarket.com
-- Updated At: 2026-12-03T01:33:40.673Z
+- Updated At: 2026-12-11T01:15:35.454Z
 
 ## Products
 
@@ -399,7 +399,7 @@
     Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/H810fc9c53b4747e687709111530c694bx.webp?v=1704134661
     Price: $70.00 USD
 - [32 Watermelon Tourmaline Pendants Deals | Silver Sterling 925](https://www.folkmarket.com/products/32-watermelon-tourmaline-pendants-deals-silver-sterling-925): Watermelon Tourmaline Sterling Silver Pendants Total Pieces: 32 Stone: Genuine Watermelon Tourmaline Metal: 925 Sterling Silver Shape: Polished Watermelon Slice Design Colors: Vibrant Watermelon Hues Cut: Lightly Polished for Natural Appeal : Untreated, Natural Beauty Perfect for adding a splash of color to your jewelry collection, these unique pendants are crafted to showcase the charm of watermelon tourmaline in a classic silver setting.
-  Updated: 2026-10-28T23:34:11Z
+  Updated: 2026-12-03T21:41:07Z
   Vendor: Folkmarket
   Product Type: Crystal Pendants
   Availability: Available
@@ -883,7 +883,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/afghani_earrings.jpg?v=1752676175
   Price: $35.00 USD
 - [Buy Natural Kunzite Crystal Pendant Online](https://www.folkmarket.com/products/beautiful-afghan-kunzite-pendants-in-925-silver-the-mountains-natural-pink): Beautiful Kunzite Sterling Silver Crystal Pendant: The Mountains' Natural Pink BeautyLearn about the captivating allure of Kunzite Sterling Silver Crystal Pendant, a gemstone prized for its uncommon beauty, healing powers, and delicate hue. Eighty pieces of raw and semi-polished Kunzite pendants, each individually handcrafted and set in 925 sterling silver, are part of this rare collection. These pendants, which are sourced from Afghanistan's magnificent mountains 🌦🇫, have both spiritual and aesthetic value. Product SpecificationsKunzite, a natural gemstone Color: Shades of light to deep pink Finish: Each piece is unique and ranges from raw to semi-polished. Premium 925 Sterling Silver mounting There are 80 pendants in total. Afghanistan is the origin Why Opt for Kunzite?More than just a stunning gemstone, kunzite is referred regarded as the stone of emotion because it is believed to open the heart chakra and promote emotional healing, compassion, and serenity. Each pendant's beautiful pink hues vary slightly, reflecting each stone's inherent uniqueness. These pendants are a great addition to any collection, regardless of whether you're a jewelry store, gemstone collector, or just someone who values the allure of handcrafted items. Highlights: Every pendant is hand-picked for excellence and individuality. Ready to wear or , set in real 925 silver Perfect for jewelry designers, crystal healers, and gift shops Adaptable — ideal for leather cords, beads, and chains ethically obtained from the gemstone-rich areas of Afghanistan Perfect For Healing crystal lovers Spiritual and bohemian jewelry designs Retailers and large purchasers Personalised jewelry projects Bring a piece of Afghanistan’s rich diamond heritage into your hands. These Kunzite pendants are a magnificent combination of nature and artistry; they are not only valuable in look but also strong in energy.
-  Updated: 2026-10-28T23:34:07Z
+  Updated: 2026-12-03T21:41:09Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
@@ -918,7 +918,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Lapis_Lazuli_Afghani_Necklace.jpg?v=1753189501
   Price: $50.00 USD
 - [5 Afghani Tribal Necklaces  | Wholesale Vintage Jewellery| Bohemian Necklaces](https://www.folkmarket.com/products/afghan-vintage-coral-necklacedeal): This  includes red color 5 Afghani tribal necklaces  which gives you the beauty of handmade creativity. The necklaces are made of German silver set with red vivid synthetic stones. You are getting  in this bulk  of 5 necklaces. Key Features Jewelry Type: Handmade Necklace/Choker Style: Vintage | Tribal (Every time, use different words such as vintage, boho, gypsy, bohemian, etc.) Total Pieces: 5 Color: red Size: Open back is open. stretchable | Adjustable Metal: German Silver Origin: Afghanistan What are benefits to buying jewelry in Wholesale ? Wholesale buying gives you chance to resell the jewelry at good price. You can save the cost of the jewelry and add handsome profit in it. Who Can Wear It? This vintage Afghan coral necklace is suitable for anyone who are lovers of artistic, tribal and culturally jewelry. It’s ideal for:- • Women who prefer bohemian, tribal, or ethnic styles • Fashion lovers looking for a statement piece • Cultural performers or dancers • Collectors of handmade or ethnic jewelry. The necklaces are suitable for both casual and festive look. 🔥 WHOLESALE PRICING AVAILABLE Order 20+ necklaces and save with our special wholesale rates! Contact for Wholesale Rates
-  Updated: 2026-10-28T23:34:13Z
+  Updated: 2026-12-03T21:41:08Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1082,7 +1082,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/calcite_for_sale.png?v=1755675663
   Price: $215.00 USD
 - [50 Green Serpentine Crystal Pendants | 925 Sterling Silver Healing Stones](https://www.folkmarket.com/products/50-pieces-of-green-serpentine): Natural green serpentine crystal pendants in 925 sterling silver. Set of 50 untreated healing stones from Pakistan. Perfect for collectors and meditation.
-  Updated: 2026-10-28T23:34:07Z
+  Updated: 2026-12-03T21:41:18Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
@@ -1124,7 +1124,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/lapis_lazuli_crystal.png?v=1755839278
   Price: $60.00 USD
 - [3 Carats Natural White Topaz | Loose Cut Cushion Gemstone - Folkmarket](https://www.folkmarket.com/products/3-carats-natural-white-topaz): Premium 3.6 carat natural white topaz in cushion cut. Eye clean clarity, untreated Brazilian gemstone. Perfect for engagement rings, pendants & jewelry making.
-  Updated: 2026-10-28T23:34:08Z
+  Updated: 2026-12-03T21:41:11Z
   Vendor: Folkmarket.com
   Product Type: Loose Single Stones
   Availability: Available
@@ -1544,7 +1544,7 @@
   Updated: 2026-11-22T23:12:25Z
   Total Products: 14
 - [Amethyst](https://www.folkmarket.com/collections/amethyst-crystals): Shop natural amethyst crystals, loose gemstones, and handmade jewelry at Folkmarket. Ethically sourced. Wholesale deals available. Order today.
-  Updated: 2026-11-22T23:14:40Z
+  Updated: 2026-12-07T10:51:47Z
   Total Products: 12
 - [Herkimer Diamond Quartz Double Terminated](https://www.folkmarket.com/collections/herkimer-diamond-quartz-crystals)
   Updated: 2026-11-22T23:12:25Z
@@ -1580,14 +1580,14 @@
   Updated: 2026-07-09T16:48:31Z
   Total Products: 0
 - [New Arrivals Crafts](https://www.folkmarket.com/collections/new-arrivals): Latest Crystals Deals, vintage jewelry, handicrafts,
-  Updated: 2026-11-27T22:03:24Z
-  Total Products: 192
+  Updated: 2026-12-10T07:12:07Z
+  Total Products: 194
 - [All Type Jewelry](https://www.folkmarket.com/collections/unique-handmade-jewelry): Shop raw crystal pendants, Afghan Kuchi jewelry, Rose Quartz, Amethyst & gemstone necklaces. Artisan-crafted, wholesale-friendly. Free global shipping available.
-  Updated: 2026-11-22T23:16:46Z
+  Updated: 2026-12-10T07:12:07Z
   Total Products: 179
 - [Sales Deals on Crystal and Crafts](https://www.folkmarket.com/collections/sales-deals-with-folkmarket): Shop authentic crystals, vintage jewelry, artisan crafts, home decor & more on . Premium quality at special prices. Limited stock available.
-  Updated: 2026-12-02T19:26:57Z
-  Total Products: 93
+  Updated: 2026-12-09T21:32:42Z
+  Total Products: 92
 - [Polished Crystals - Loose Gems](https://www.folkmarket.com/collections/polished-crystals): Explore high-quality loose gemstones online at Folkmarket Crystal Store. Buy loose gemstones for jewelry or collection — emeralds, rubies, sapphires, peridots, tourmalines, amethysts, and more. Trusted worldwide for loose gemstones for  and gemstones and crystals near me.
   Updated: 2026-10-28T12:01:45Z
   Total Products: 17
@@ -1595,13 +1595,13 @@
   Updated: 2026-07-09T20:07:46Z
   Total Products: 1
 - [Under $500](https://www.folkmarket.com/collections/under-500)
-  Updated: 2026-12-02T09:26:46Z
+  Updated: 2026-12-10T07:12:07Z
   Total Products: 403
 - [Under $300USD](https://www.folkmarket.com/collections/deals-under-300-usd)
-  Updated: 2026-11-27T22:03:24Z
+  Updated: 2026-12-10T07:12:07Z
   Total Products: 362
 - [Deals $100 USD Crystals | Jewelry | Crafts](https://www.folkmarket.com/collections/folkmarket-craft-sales-under-100-usd): Discover crystals, vintage jewelry, handicrafts, packaging supplies, handbags & home decor under $100. Premium artisan products at affordable prices.
-  Updated: 2026-11-27T22:03:24Z
+  Updated: 2026-12-10T07:12:07Z
   Total Products: 198
 - [Turquoise Crystals](https://www.folkmarket.com/collections/turquoise-crystals): Shop natural turquoise crystals, loose stones & jewelry at Folkmarket. Ethically sourced, bohemian-luxury pieces for collectors & healers.
   Updated: 2026-08-24T20:10:44Z
@@ -1610,13 +1610,13 @@
   Updated: 2026-11-22T23:14:40Z
   Total Products: 127
 - [Start Up Crafts Materials](https://www.folkmarket.com/collections/deals-for-beginners): Start Up Material for New Businesses
-  Updated: 2026-12-02T09:26:46Z
+  Updated: 2026-12-10T07:12:07Z
   Total Products: 368
 - [Afghan Vintage Rings](https://www.folkmarket.com/collections/afghan-kuchi-tribal-rings): Shop Afghan Kuchi vintage rings in single pieces & wholesale sets. Handmade in Peshawar with turquoise, coral & lapis lazuli. Buy now at Folkmarket.
   Updated: 2026-07-09T23:44:08Z
   Total Products: 18
 - [Handmade Handbags, Purses & Wallets](https://www.folkmarket.com/collections/handmade-handbags-purses-wallets): Shop handmade handbags: genuine leather, vintage-style, Kuchi tribal, Sindhi mirror work, totes & custom bags. Handcrafted, shipped from the USA
-  Updated: 2026-11-25T06:42:31Z
+  Updated: 2026-12-08T12:59:31Z
   Total Products: 96
 - [Bracelets](https://www.folkmarket.com/collections/handmade-bracelets): Shop handmade Afghan Kuchi bracelets in tribal, boho & vintage styles. Single pieces & wholesale deals from $25. Secure checkout. Shop Folkmarket.
   Updated: 2026-07-09T20:09:12Z
@@ -1628,7 +1628,7 @@
   Updated: 2026-08-06T21:46:40Z
   Total Products: 35
 - [Crystal Crafts](https://www.folkmarket.com/collections/handmade-crystals-crafts): Shop crystal crafts at Folkmarket — gemstone pendants, Himalayan salt lamps, raw crystal rings & bulk deals. Ethically sourced. Shop now.
-  Updated: 2026-11-22T23:16:46Z
+  Updated: 2026-12-10T07:12:07Z
   Total Products: 102
 - [Jewelry Boxes](https://www.folkmarket.com/collections/jewelry-boxes-for-)
   Updated: 2026-08-06T21:50:06Z
@@ -1715,8 +1715,8 @@
   Updated: 2026-11-25T06:42:31Z
   Total Products: 108
 - [Handmade Leather Handbags & Wallets](https://www.folkmarket.com/collections/handmade-leather-bags): Shop handmade leather bags, Italian suede handbags, boho bags, totes &amp; purses at Folkmarket. Artisan-crafted, ethically sourced, shipped worldwide.
-  Updated: 2026-11-25T06:42:31Z
-  Total Products: 33
+  Updated: 2026-12-08T12:44:22Z
+  Total Products: 34
 - [Jasper](https://www.folkmarket.com/collections/jasper-stones): Shop natural Jasper crystals, sterling silver pendants & wholesale gemstone sets. Ethically sourced, artisan-crafted. Order now at Folkmarket.
   Updated: 2026-11-22T23:15:38Z
   Total Products: 3
@@ -1983,7 +1983,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.folkmarket.com/policies/privacy-policy)
-  Updated: 2026-10-29T17:27:11Z
+  Updated: 2026-12-08T19:55:55Z
 - [Shipping Policy](https://www.folkmarket.com/policies/shipping-policy)
   Updated: 2026-10-10T18:09:51Z
 - [Refund Policy](https://www.folkmarket.com/policies/refund-policy)
