@@ -6,7 +6,7 @@
 - Timezone: Europe/Warsaw
 - Created At: 2026-07-25T12:17:20Z
 - Contact Email: rzannywieslaw@interia.pl
-- Updated At: 2026-12-04T01:02:38.547Z
+- Updated At: 2026-12-11T01:31:14.413Z
 
 ## Products
 
@@ -39,12 +39,12 @@
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_8805.png?v=1791188876
   Price: 2900,00 zł PLN
 - [Bieżnia ArtSport 22 km/h – Nachylenie 22% | DL Fitness](https://dlfitness.pl/products/bieznia-artsport-22-km-h-22-nachylenia-skladana-do-domu): Bieżnia ArtSport 22 km/h z automatycznym nachyleniem do 22%. Składana konstrukcja do domu, szeroki pas biegowy i komfortowy trening. Sprawdź ofertę!
-  Updated: 2026-11-27T22:04:20Z
+  Updated: 2026-12-07T12:04:26Z
   Vendor: ArtSport
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_8779.jpg?v=1791190015
-  Price: 2700,00 zł PLN
+  Price: 2800,00 zł PLN
 - [Orbitrek FINNLO Ellypsis E3000 używany | DL Fitness](https://dlfitness.pl/products/orbitrek-finnlo-e3000): Używany orbitrek FINNLO Ellypsis E3000 za 1500 zł. Podświetlany wyświetlacz i czujniki pulsu. Odbiór w Wolsztynie, możliwy dowóz. Sprawdź!
   Updated: 2026-11-19T09:54:46Z
   Vendor: DL
@@ -87,20 +87,34 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9192.png?v=1795774148
   Price: 800,00 zł PLN
+- [INTEY Zestaw do Treningu Oporowego z Taśmami i Gumami Fitness – Taśmy Zawieszeniowe + 4 Mini Bandy](https://dlfitness.pl/products/ntey-zestaw-do-treningu-oporowego-tasmy-i-gumy): Zestaw treningowy INTEY: regulowane taśmy zawieszeniowe z karabińczykami, 4 gumy oporowe mini band oraz woreczek. Trenuj całe ciało w domu i w podróży!
+  Updated: 2026-12-09T18:25:32Z
+  Vendor: DL
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9532.webp?v=1796839685
+  Price: 120,00 zł PLN
+- [Profesjonalna brama treningowa Power Rack z wyciągiem i drążkiem do podciągania](https://dlfitness.pl/products/power-rack-brama-treningowa): Nowa brama treningowa Power Rack z wyciągiem górnym i dolnym oraz drążkiem do podciągania. Solidna konstrukcja, idealna do domowej siłowni.  Fabrycznie nowy, w kartonie.
+  Updated: 2026-12-09T18:33:26Z
+  Vendor: DL
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9500.jpg?v=1796840077
+  Price: 1700,00 zł PLN
 
 ## Collections
 
 - [Strona główna](https://dlfitness.pl/collections/frontpage)
-  Updated: 2026-11-30T23:57:27Z
-  Total Products: 9
+  Updated: 2026-12-09T18:11:42Z
+  Total Products: 10
 - [DL Model I](https://dlfitness.pl/collections/dl-model-i)
   Updated: 2026-08-30T21:35:39Z
   Total Products: 0
 - [NOWE](https://dlfitness.pl/collections/nowe)
-  Updated: 2026-09-15T05:49:38Z
-  Total Products: 1
+  Updated: 2026-12-09T18:19:18Z
+  Total Products: 2
 - [Używane](https://dlfitness.pl/collections/uzywane)
-  Updated: 2026-11-30T23:57:27Z
+  Updated: 2026-12-07T12:04:27Z
   Total Products: 10
 - [Bieżnie do mieszkania](https://dlfitness.pl/collections/bieznie-do-mieszkania): Bieżnie elektryczne do mieszkania – kompaktowe i składane modele do chodzenia i treningu w domu. Sprawdź dostępne bieżnie w DL Fitness.
   Updated: 2026-11-30T23:57:27Z
@@ -109,11 +123,17 @@
   Updated: 2026-11-30T23:57:27Z
   Total Products: 6
 - [Bieżnie premium](https://dlfitness.pl/collections/bieznie-premium): Bieżnie premium i profesjonalne do intensywnego treningu. Sprawdź zaawansowane modele AsVIVA i wybierz bieżnię dopasowaną do swoich potrzeb.
-  Updated: 2026-11-27T10:04:15Z
+  Updated: 2026-12-07T12:04:27Z
   Total Products: 3
 - [Orbitreki](https://dlfitness.pl/collections/orbitreki-do-domu): Odkryj orbitreki do domu w DL Fitness! Nowe i używane modele w atrakcyjnych cenach. Popraw kondycję i trenuj całe ciało. Odbiór w Wolsztynie, możliwy dowóz.
   Updated: 2026-11-23T10:08:00Z
   Total Products: 2
+- [Zestawy treningowe](https://dlfitness.pl/collections/zestawy-treningowe)
+  Updated: 2026-12-09T18:11:42Z
+  Total Products: 1
+- [Klatki treningowe i bramy siłowe.](https://dlfitness.pl/collections/klatki-treningowe-i-bramy-silowe)
+  Updated: 2026-12-09T18:19:18Z
+  Total Products: 1
 
 ## Blogs
 
@@ -186,6 +206,18 @@
     Updated: 2026-12-02T10:40:30Z
     Author: DL Fitness
     Tags: asviva t18, bieżnia, bieżnia do mieszkania, bieżnia domowa, fitness, jak wybrać bieżnię, najlepiej oceniane maszyny, zdrowie
+  - [Bieżnia do mieszkania DL Model I: jaką wybrać?](https://dlfitness.pl/blogs/aktualnosci/bieznia-do-mieszkania-dl-model-i-jaka-wybrac): Bieżnia do mieszkania DL Model I: jaką wybrać?
+    Updated: 2026-12-04T09:01:44Z
+    Author: DL Fitness
+    Tags: bieżnia, bieżnia do mieszkania, bieżnia elektryczna porady, domowa bieżnia, fitness, najlepsza bieżnia do domu, trening, wybór bieżni
+  - [Bieżnia elektryczna do mieszkania TR70i - czy warto](https://dlfitness.pl/blogs/aktualnosci/bieznia-elektryczna-do-mieszkania-tr70i-czy-warto): Bieżnia elektryczna do mieszkania TR70i - czy warto
+    Updated: 2026-12-07T10:40:29Z
+    Author: DL Fitness
+    Tags: bieżnia, bieżnia do mieszkania, bieżnia elektryczna, czy warto kupić, opinie bieżni, recenzje tr70i, trening, zdrowie
+  - [Bieżnia elektryczna do mieszkania: ArtSport 22 kmh](https://dlfitness.pl/blogs/aktualnosci/bieznia-elektryczna-do-mieszkania-artsport-22-kmh): Bieżnia elektryczna do mieszkania: ArtSport 22 kmh
+    Updated: 2026-12-09T18:23:32Z
+    Author: DL Fitness
+    Tags: artsport 22 km/h, bieganie w mieszkaniu, bieżnia, bieżnia elektryczna, opinie o bieżniach, sport, trening, wybór bieżni do mieszkania
 
 ## Store Pages
 
@@ -195,7 +227,7 @@
 ## Policies
 
 - [Privacy Policy](https://dlfitness.pl/policies/privacy-policy)
-  Updated: 2026-11-05T09:26:09Z
+  Updated: 2026-12-10T06:32:20Z
 - [Refund Policy](https://dlfitness.pl/policies/refund-policy)
   Updated: 2026-08-27T10:33:32Z
 - [Terms of Service](https://dlfitness.pl/policies/terms-of-service)
