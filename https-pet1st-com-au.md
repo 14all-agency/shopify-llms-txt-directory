@@ -6,12 +6,12 @@
 - Timezone: Australia/Adelaide
 - Created At: 2026-03-15T04:06:41Z
 - Contact Email: info@pet1st.com.au
-- Updated At: 2026-12-03T03:53:27.790Z
+- Updated At: 2026-12-11T00:21:35.479Z
 
 ## Products
 
 - [Hawaiian Pet Shirt – Tropical Polyester Shirt for Dogs & Cats | Pet1st](https://pet1st.com.au/products/hawaiian-pet-clothes): Shop our tropical polyester Hawaiian pet shirt for dogs & cats. Features a lightweight breathable print & machine washable fabric. Free AU shipping!
-  Updated: 2026-11-10T21:36:25Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -89,7 +89,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/806585115682.jpg?v=1774868150
     Price: $31.41 AUD
 - [Dog Raincoat – Leaf Print Waterproof Coat for Small Dogs | Pet1st](https://pet1st.com.au/products/raincoat-small-dogs-dog-clothes): Shop our leaf-print dog raincoat. Features a waterproof outer layer, adjustable fit, and soft lining. Lightweight design for small dogs. Free AU shipping!
-  Updated: 2026-11-10T21:32:20Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -131,7 +131,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1612679202588_fd0d37bc-fcb6-44aa-b6d3-47f81a61bea7.jpg?v=1774944456
     Price: $36.71 AUD
 - [Dog Chew Ball – Rubber & Plastic 9cm Toy | Pet1st](https://pet1st.com.au/products/dog-chew-toys): Shop our durable 9cm dog chew ball. Features an open geometric structure, textured surface & optional audio bell. 4 colours. Free AU shipping!
-  Updated: 2026-11-11T23:50:58Z
+  Updated: 2026-12-09T11:35:00Z
   Vendor: pet1st
   Product Type: pet care dog supplirs pet toys
   Availability: Available
@@ -169,7 +169,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/a03f5534-a512-4794-b963-2d587bac1a0d.jpg?v=1794397566
     Price: $14.98 AUD
 - [Silicone Folding Dog Bowls – Collapsible Food & Water Bowls | Pet1st](https://pet1st.com.au/products/folding-dog-bowls): Shop our silicone folding dog bowls. Features a lightweight collapsible travel design, safe food-grade material & 2 clean colours. Free AU shipping!
-  Updated: 2026-11-10T21:26:25Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care dog supplies pet bowls
   Availability: Available
@@ -183,14 +183,14 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/111135383939.png?v=1775366950
     Price: $30.11 AUD
 - [Lightweight Throwing Dog Toy – EVA Fetch Design | Pet1st](https://pet1st.com.au/products/throwing-dog-toys): Brighten outdoor fetch with our lightweight EVA dog throwing toy. Features soft, safe foam construction & highly visible yellow colour. Free AU shipping!
-  Updated: 2026-11-10T21:24:08Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care dog supplirs pet toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1618379438714.jpg?v=1775369891
   Price: $29.80 AUD
 - [Dog Tug Toy – TPR Triangle Rope Toy Design | Pet1st](https://pet1st.com.au/products/foam-tpr-triangle-tug-of-war-dog-toy): Shop our durable TPR triangle dog tug toy. Features a textured foam-filled rubber ring, tough cotton rope & 8 colours for all sizes. Free AU shipping!
-  Updated: 2026-11-23T05:06:24Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care dog supplirs pet toys
   Availability: Available
@@ -228,7 +228,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/d0649364-e27e-4cc5-83c2-d390d3b35ad3.jpg?v=1775372087
     Price: $29.18 AUD
 - [Electric Cat Toy for Indoor Cats | USB Rechargeable | Pet1st](https://pet1st.com.au/products/interactive-cat-toys): Keep indoor cats active with our interactive electric cat toy. Features automatic movement, teaser play, dual spring balls & USB power. Free AU shipping!
-  Updated: 2026-11-10T21:20:15Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care dog supplirs pet toys
   Availability: Available
@@ -246,7 +246,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/6d53f986-6fb1-4e5c-93b3-d97d5de18f4f.jpg?v=1775384828
     Price: $53.71 AUD
 - [Pet Blanket – Soft Fleece Sleeping Pad for Dogs & Cats | Pet1st](https://pet1st.com.au/products/dog-and-cat-bed-blanket): Protect your furniture with our plush fleece pet blanket. Features a soft textured finish, lightweight travel layout & 3 flat sizes. Free AU shipping!
-  Updated: 2026-11-10T21:15:56Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies pet bed
   Availability: Available
@@ -320,7 +320,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/53ffa7df-9913-49cc-b4fe-7d7fcc033e34.jpg?v=1775437886
     Price: $38.41 AUD
 - [LED Dog Flying Disc – Rechargeable Light-Up Toy | Pet1st](https://pet1st.com.au/products/led-rechargeable-dog-toy-disc): Brighten evening fetch with our rechargeable LED dog flying disc. Durable soft rubber build, 6 glow colours & USB power. Shop with free AU shipping!
-  Updated: 2026-11-29T11:06:23Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies > pet toys
   Availability: Available
@@ -350,14 +350,14 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/7248b589-b9b7-4fe6-b551-16538e5b3fff.jpg?v=1775438749
     Price: $37.52 AUD
 - [Dog Leash – Grey & Yellow Polyester Lead 120cm | Pet1st](https://pet1st.com.au/products/dog-leash-in-grey): Shop our grey and yellow polyester dog leash. Features smooth anti-friction edges, a tough metal swivel clasp, and a comfy grip loop. Free AU shipping!
-  Updated: 2026-11-10T20:28:28Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies collar lead harnes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1004420056639.jpg?v=1775440510
   Price: $32.85 AUD
 - [Cat Collar with Bell – Adjustable Nylon Design | Pet1st](https://pet1st.com.au/products/cat-collar-with-bell): Shop our adjustable nylon cat collar with a locating bell. Features smooth anti-friction edges and a quick-release buckle. Free AU shipping!
-  Updated: 2026-11-10T20:26:07Z
+  Updated: 2026-12-06T05:34:35Z
   Vendor: pet1st
   Product Type: pet care pet supplies collar lead harnes
   Availability: Available
@@ -395,7 +395,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1623145819768.jpg?v=1775441744
     Price: $24.30 AUD
 - [Nylon Dog Collar – Adjustable Quick‑Release Design | Pet1st](https://pet1st.com.au/products/dog-collar-in-nylon): Shop our adjustable nylon dog collar. Features smooth anti-chafe edges, a quick-release buckle, and a tough metal D-ring. Free AU shipping!
-  Updated: 2026-11-24T01:08:57Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies collar lead harnes
   Availability: Available
@@ -497,7 +497,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/838511806837.jpg?v=1775443426
     Price: $24.90 AUD
 - [Dog Bed with Removable Washable Cover | Pet1st](https://pet1st.com.au/products/removable-dog-bed-covers): Relax your pup with our premium removable cover dog bed. Features a plush surface, cushioned bolster edges & chic gradient colours. Free AU shipping!
-  Updated: 2026-11-10T20:16:28Z
+  Updated: 2026-12-06T05:34:35Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies > Dog Beds
   Availability: Available
@@ -575,7 +575,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/bc3c0ee9-3e6c-4bc1-b992-108bd5fb27e1.jpg?v=1775448306
     Price: $89.42 AUD
 - [Stainless Steel Twin Dog Bowls Non-Slip Feeding Set | Pet1st](https://pet1st.com.au/products/dog-bowls-stainless-steel-twin): Feed your pet neatly with our double stainless steel dog bowls. Features two removable metal dishes, non-slip base & easy-clean layout. Free AU shipping!
-  Updated: 2026-11-10T20:14:10Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care dog supplies pet bowls
   Availability: Available
@@ -593,7 +593,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1192545484216.jpg?v=1775451755
     Price: $36.50 AUD
 - [Adjustable Nylon Dog Slip Lead No-Tangle Leash | Pet1st](https://pet1st.com.au/products/p-chain-slip-lead): Walk safely with our nylon dog slip lead. Features an adjustable safety leather stopper, no-tangle braided rope & comfy handle. Free AU shipping!
-  Updated: 2026-11-10T20:00:05Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies collar lead harnes
   Availability: Available
@@ -659,7 +659,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1610022617929.jpg?v=1775453643
     Price: $36.45 AUD
 - [Reflective Soft-Mesh Dog Harness & Leash Set | Pet1st](https://pet1st.com.au/products/dog-cat-harness-and-leash-set): Walk safely with our reflective soft-mesh dog harness & leash set. Features an adjustable anti-choke vest, quick-release buckles & matching lead. Free AU shipping!
-  Updated: 2026-11-10T19:58:57Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies collar lead harnes
   Availability: Available
@@ -761,7 +761,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/742ad09d-135e-4883-826d-b260301abb9e.jpg?v=1775455882
     Price: $37.55 AUD
 - [Breathable Mesh Dog Harness Adjustable Fit | Pet1st](https://pet1st.com.au/products/breathable-adjustable-dog-harness): Keep your pup cool with our breathable mesh dog harness. Features an adjustable padded vest, secure metal hardware & quick-release buckles. Free AU shipping!
-  Updated: 2026-11-10T19:56:57Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies collar lead harnes
   Availability: Available
@@ -847,7 +847,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/3a47ff79-648e-47c9-bef9-41e3c40f5743.jpg?v=1775457747
     Price: $37.91 AUD
 - [No-Pull Dog Harness Adjustable Padded Vest | Pet1st](https://pet1st.com.au/products/no-pull-dog-harness): Control walks comfortably with our no-pull dog harness. Features an adjustable padded vest, secure quick-release buckles & top handle. Free AU shipping!
-  Updated: 2026-11-10T19:57:06Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies collar lead harnes
   Availability: Available
@@ -933,7 +933,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/bbdc52b8-3f07-4e06-8a66-d87f7ce2b653.jpg?v=1775458676
     Price: $44.36 AUD
 - [Dog Life Jacket – Reflective Safety Vest with Handle | pet1st](https://pet1st.com.au/products/reflective-dog-life-jacket): Keep your dog safe in the water with our reflective pet life jacket. Features high-buoyancy foam, adjustable straps & top rescue handle. Free AU shipping!
-  Updated: 2026-11-10T15:31:39Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies life jacket
   Availability: Available
@@ -987,7 +987,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1612775248129.jpg?v=1775462924
     Price: $55.28 AUD
 - [Stainless Steel Non-Slip Pet Bowls for Dogs & Cats | Pet1st](https://pet1st.com.au/products/stainless-steel-dog-bowls): Feed your pet safely with our non-slip stainless steel dog bowls. Features a durable metal build, anti-skid rubber base & easy-clean finish. Free AU shipping!
-  Updated: 2026-11-16T21:27:56Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care dog supplies pet bowls
   Availability: Available
@@ -1056,8 +1056,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/e466da1d-a5f4-4c41-9827-0a300e3fe061.png?v=1775464437
     Price: $39.86 AUD
-- [Memory Foam Dog Bed Water-Resistant Mattress | Pet1st](https://pet1st.com.au/products/memory-foam-dog-bed): Support your pup with our memory foam dog bed. Features an orthopaedic mattress core, waterproof lining & removable washable cover. Free AU shipping!
-  Updated: 2026-11-10T19:51:51Z
+- [Memory Foam Dog Bed Water-Resistant Mattress | Pet1st](https://pet1st.com.au/products/memory-foam-dog-bed): Support your pup with our memory foam dog bed. Features an orthopedic mattress core, waterproof lining & removable washable cover. Free AU shipping!
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies > Dog Beds
   Availability: Available
@@ -1127,7 +1127,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/92f97a05-654f-4d91-acfa-99dd44661d85.jpg?v=1775471634
     Price: $109.44 AUD
 - [Soft Fleece Pet Cushion Cosy Bed for Dogs & Cats | Pet1st](https://pet1st.com.au/products/soft-fleece-pet-cushion): Pamper your pet with our soft fleece pet cushion bed. Features a padded round design, raised bolster edges & cute polka-dot shell. Free AU shipping!
-  Updated: 2026-11-10T19:49:59Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies > Dog Beds
   Availability: Available
@@ -1149,7 +1149,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/727563069670.jpg?v=1775549922
     Price: $37.58 AUD
 - [Plaid Pet Shirt Cotton Button-Up for Dogs & Cats | Pet1st](https://pet1st.com.au/products/plaid-dog-shirt): Dress your pup in style with our cotton plaid pet shirt. Features a classic button-up front, breathable fabric & comfy fit. Free AU shipping!
-  Updated: 2026-11-10T19:48:43Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet clothes pet supplies
   Availability: Available
@@ -1215,7 +1215,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/3960908788326.jpg?v=1775551802
     Price: $29.51 AUD
 - [Folding Pet Stroller Mesh Windows & Canopy | Pet1st](https://pet1st.com.au/products/folding-pet-stroller-mesh-canopy): Stroll safely with our folding lightweight pet stroller. Features an adjustable canopy hood, breathable mesh windows & cup holders. Free AU shipping!
-  Updated: 2026-11-11T01:09:13Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1241,7 +1241,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/8d12b97c-0163-4ec9-8186-6ced4f65b293.jpg?v=1777110026
     Price: $154.31 AUD
 - [Mesh Window Pet Carrier Backpack for Small Dogs & Cats | Pet1st](https://pet1st.com.au/products/dog-carrier-backpack-mesh-window): Travel hands-free with our mesh window pet carrier backpack. Made with durable fabric, adjustable shoulder straps & secure zippers. Free AU shipping!
-  Updated: 2026-11-10T19:44:57Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1279,7 +1279,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/55a941ef-8f30-4b98-b54f-a45b8e9575ae.jpg?v=1777110376
     Price: $55.04 AUD
 - [Dual-Cabin Two-Compartment Pet Stroller | Pet1st](https://pet1st.com.au/products/two-compartment-pet-stroller): Dual‑cabin pet stroller with mesh windows, folding frame and lightweight metal construction. Suitable for small dogs and cats. Available in Black or Pink.
-  Updated: 2026-11-10T19:43:55Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1293,7 +1293,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/2f0ead4b-45f8-48e1-a8d9-3a5caf0bc3e2_fine.jpg?v=1777110584
     Price: $232.03 AUD
 - [Faux Rabbit Fur Pet Floor Mat Soft Padded Bed | Pet1st](https://pet1st.com.au/products/faux-rabbit-fur-pet-floor-mat): Pamper your pup with our faux rabbit fur pet floor mat. Features a soft grid-pattern padded interior, durable stitched edges & versatile uses. Free AU shipping!
-  Updated: 2026-11-10T19:42:05Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1347,7 +1347,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/ee7a0e29-b551-446a-b7b5-f4c3b8400f8e.jpg?v=1777111342
     Price: $61.95 AUD
 - [Foldable Soft-Sided Pet Carrier Handbag Bag | Pet1st](https://pet1st.com.au/products/foldable-pet-carrier-bag-soft-sided): Travel easily with our foldable soft-sided pet carrier handbag. Made with durable Oxford cloth, breathable mesh panels & cosy lining. Free AU shipping!
-  Updated: 2026-11-10T19:34:48Z
+  Updated: 2026-12-06T05:34:37Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1385,7 +1385,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/28ec81ae-0fdb-4ec4-adb0-6f045707eef5.jpg?v=1777111863
     Price: $65.79 AUD
 - [Pet Bicycle Carrier Handlebar Basket for Dogs & Cats | Pet1st](https://pet1st.com.au/products/pet-bicycle-carrier-handlebar-basket): Ride safely with our pet bike carrier. Features a removable handlebar basket, durable Oxford fabric, safety harness hook & reflective strips. Free AU shipping!
-  Updated: 2026-11-10T19:18:00Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1407,7 +1407,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1688956253811.jpg?v=1777112025
     Price: $72.30 AUD
 - [Soft-Sided Canvas Pet Carrier Bag with Safety Zippers | Pet1st](https://pet1st.com.au/products/pet-carrier-bag-soft-sided): Shop our soft-sided canvas pet carrier. Travel bag features heavy-duty safety zippers, adjustable peek-out opening & cute prints. Free AU shipping!
-  Updated: 2026-11-10T19:12:37Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1437,7 +1437,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/131d573a-937b-4852-bde7-4c43bcbe8a51.jpg?v=1777112309
     Price: $48.57 AUD
 - [Soft-Sided Pet Car Carrier - Waterproof Travel Seat Bed | Pet1st](https://pet1st.com.au/products/soft-sided-pet-car-carrier): Secure your pup with our soft-sided pet car carrier. Made with waterproof Dika fabric, plush PP cotton filling, & removable cushion. Free AU shipping!
-  Updated: 2026-11-10T19:10:34Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1455,7 +1455,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/f9cd9927-c6b3-4669-894c-06f88aec8a46.jpg?v=1777112910
     Price: $94.21 AUD
 - [Collapsible Soft-Sided Dog & Cat Carrier - Travel Bag | Pet1st](https://pet1st.com.au/products/soft-sided-pet-carrier-collapsible): Premium soft-sided collapsible pet carrier. Lightweight travel bag with breathable mesh windows, padded strap & flat-fold storage. Free AU shipping!
-  Updated: 2026-11-10T19:09:32Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1473,7 +1473,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/b440fc3b-39a6-4c05-98ac-8ec146a68577.jpg?v=1781953267
     Price: $65.49 AUD
 - [Reflective Airbag Dog Life Jacket - High-Buoyancy Safety Vest | Pet1st](https://pet1st.com.au/products/pet-reflective-airbag-life-jacket): Protect your pup with our reflective airbag dog life jacket. Features customizable inflation panels, high-vis fluorescent yellow fabric, & quick-dry nylon. Free AU shipping!
-  Updated: 2026-11-10T15:28:49Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1491,7 +1491,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/1457882135920.jpg?v=1783232327
     Price: $56.99 AUD
 - [Classic Sport Dog Life Jacket - High-Buoyancy Safety Vest | Pet1st](https://pet1st.com.au/products/pet-life-jacket): Protect your dog with our lightweight classic sport pet life jacket. Made with quick-dry polyester fabric and a secure top rescue handle. Free AU shipping!
-  Updated: 2026-11-10T15:22:54Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: Pet Care > Dog Supplies
   Availability: Available
@@ -1569,7 +1569,7 @@
     Image: https://cdn.shopify.com/s/files/1/0705/1870/2182/files/8e976dec-ca96-415f-ab90-aad08ed20f96.jpg?v=1783233130
     Price: $99.99 AUD
 - [Shark Fin Dog Life Vest - High-Buoyancy Pet Life Jacket | Pet1st](https://pet1st.com.au/products/dog-life-vest-summer-shark-pet-life-jacket): Keep your pet safe with our shark fin dog life vest. Features premium flotation foam, rugged top rescue handle, and secure adjustable straps. Free AU shipping!
-  Updated: 2026-11-10T15:21:12Z
+  Updated: 2026-12-06T05:34:36Z
   Vendor: pet1st
   Product Type: pet care pet supplies life jacket
   Availability: Available
