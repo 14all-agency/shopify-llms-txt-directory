@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-02-28T21:05:02Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-03T01:43:31.417Z
+- Updated At: 2026-12-11T01:01:15.815Z
 
 ## Products
 
 - [Signature Logo Sticker Stickers Laufey](https://store.laufeymusic.com/products/laufey-logo-sticker): Signature Logo Sticker Stickers Laufey 3 inch wide, die-cut sticker
-  Updated: 2026-12-03T01:41:27Z
+  Updated: 2026-12-10T23:12:08Z
   Vendor: Laufey
   Product Type: Stickers
   Availability: Available
@@ -114,7 +114,7 @@ your agent can transact everywhere.
     Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/Laufey-Sticker_0002_160103_4_303368_d.png?v=1751920164
     Price: $3.00 USD
 - [Embroidered Signature Tee - Red Thread Apparel Laufey](https://store.laufeymusic.com/products/laufey-embroidered-signature-tee): Embroidered Signature Tee - Red Thread Apparel Laufey I wish you love ❤️ 100% cotton Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-02T16:29:50Z
+  Updated: 2026-12-10T21:27:36Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -137,32 +137,8 @@ your agent can transact everywhere.
   - [3X-Large](https://store.laufeymusic.com/products/laufey-embroidered-signature-tee?variant=44304667476205)
     Availability: Available
     Price: $40.00 USD
-- [Embroidered Signature Tee - Navy Thread T-Shirt Laufey](https://store.laufeymusic.com/products/embroidered-signature-tee-navy-thread): Embroidered Signature Tee - Navy Thread T-Shirt Laufey I've loved you from the start 💙 100% cotton ﻿Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-01T16:01:12Z
-  Vendor: Laufey
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/products/embroidered-signature-tee-navy-threadlaufey-white-embsignavy-tee-s-752377.png?v=1699467861
-  - [Small](https://store.laufeymusic.com/products/embroidered-signature-tee-navy-thread?variant=44242711019757)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [Medium](https://store.laufeymusic.com/products/embroidered-signature-tee-navy-thread?variant=44242711052525)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [Large](https://store.laufeymusic.com/products/embroidered-signature-tee-navy-thread?variant=44242711085293)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [X-Large](https://store.laufeymusic.com/products/embroidered-signature-tee-navy-thread?variant=44242711118061)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [2X-Large](https://store.laufeymusic.com/products/embroidered-signature-tee-navy-thread?variant=44242711150829)
-    Availability: Available
-    Price: $35.00 USD
-  - [3X-Large](https://store.laufeymusic.com/products/embroidered-signature-tee-navy-thread?variant=44242711216365)
-    Availability: Not Available
-    Price: $35.00 USD
 - [Bewitched Tour Tank Tank Laufey](https://store.laufeymusic.com/products/bewitched-tour-tank): Bewitched Tour Tank Tank Laufey Let me float ✨☁️ 52% Airlume combed and ring-spun cotton, 48% polyester Size Chart Size Body Length (in) Chest Width (in) S 19 14 M 19 1/2 14 3/4 L 20 1/4 15 3/4 XL 21 1/4 16 3/4 2XL 22 17 3/4
-  Updated: 2026-12-01T16:00:39Z
+  Updated: 2026-12-10T21:27:42Z
   Vendor: Laufey
   Product Type: Tank
   Availability: Available
@@ -183,7 +159,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Bewitched Laufey Logo Tee T-Shirt Laufey](https://store.laufeymusic.com/products/bewitched-laufey-logo-tee): Bewitched Laufey Logo Tee T-Shirt Laufey I'm moving up into a cloud ✨☁️ 100% cotton Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-01T16:00:36Z
+  Updated: 2026-12-10T21:27:43Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -204,42 +180,49 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Bewitched Tour Tote Tote Laufey](https://store.laufeymusic.com/products/bewitched-tour-tote): Bewitched Tour Tote Tote Laufey Lost in your wonderland, I hope I'm never found ✨☁️ 100% cotton
-  Updated: 2026-12-01T16:00:40Z
+  Updated: 2026-12-10T21:54:20Z
   Vendor: Laufey
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY-Tour_0001_159940_1_290820_d.png?v=1700688771
   Price: $20.00 USD
 - [Bewitching Thoughts Pocket Notebook Stationery Laufey](https://store.laufeymusic.com/products/bewitching-thoughts-pocket-notebook): Bewitching Thoughts Pocket Notebook Stationery Laufey Spiral-bound pocket-sized notebook
-  Updated: 2026-12-02T04:40:28Z
+  Updated: 2026-12-10T21:27:44Z
   Vendor: Laufey
   Product Type: Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY-Tour_0000_159968_1_290874_d.png?v=1700689729
   Price: $5.00 USD
 - [Valentine Cards (Set of 5) Stationery Laufey](https://store.laufeymusic.com/products/valentine-cards-set-of-5): Valentine Cards (Set of 5) Stationery Laufey Honestly, I can't believe I get to call you mine ❤️ Set of five 4.25 x 5.5" single-sided greeting cards and five 4.375 x 5.75" envelopes
-  Updated: 2026-12-01T16:02:23Z
+  Updated: 2026-12-10T21:27:45Z
   Vendor: Laufey
   Product Type: Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LaufeyValentineCardSet_f147e991-137c-4f35-a609-6db98d76c44e.png?v=1706822188
   Price: $25.00 USD
 - [The Goddess Tour Tote Tote Laufey](https://store.laufeymusic.com/products/goddess-tour-tote): The Goddess Tour Tote Tote Laufey 100% cotton canvas jumbo tote; measures 15 x 20 x 5"
-  Updated: 2026-12-01T16:02:13Z
+  Updated: 2026-12-10T21:27:48Z
   Vendor: Laufey
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUGTTote.png?v=1712595431
   Price: $35.00 USD
 - [Everything I Know About Love - CD CD Laufey](https://store.laufeymusic.com/products/everything-i-know-about-love-cd): Everything I Know About Love - CD CD Laufey Laufey's debut album, Everything I Know About Love. Pressed for the first time on CD. Record Label: Laufey under exclusive license to AWAL Recordings America, Inc.Format + Color: CD Tracklist: FragileBeautiful StrangerValentineAbove The Chinese RestaurantD ...
-  Updated: 2026-12-02T23:43:26Z
+  Updated: 2026-12-11T00:30:57Z
   Vendor: Laufey
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LaufeyEIKALCD.png?v=1713821183
   Price: $15.00 USD
+- [Bewitched: The Goddess Edition - Navy 2LP Vinyl Laufey](https://store.laufeymusic.com/products/bewitched-the-goddess-edition-navy-double-lp-r): Bewitched: The Goddess Edition - Navy 2LP Vinyl Laufey 2-disc expanded package featuring dark blue vinyl, an updated booklet, and a custom board game. Composer, singer, producer, and multi-instrumentalist Laufey continues her story with Bewitched: The Goddess Edition, an expanded version of her 2023 ...
+  Updated: 2026-12-10T21:27:49Z
+  Vendor: Laufey
+  Product Type: Vinyl
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LaufeyGoddessVinylUpdate.png?v=1714065805
+  Price: $40.00 USD
 - [Academia Sweatpants Sweatpants Laufey Book Club](https://store.laufeymusic.com/products/academia-sweatpants): Academia Sweatpants Sweatpants Laufey Book Club “A person is, among all else, a material thing, easily torn and not easily mended.” - Ian McEwan Super heavyweight straight leg sweatpants, 98% cotton / 2% Polyester. Pre-washed for a no-shrink fit. Made in Los Angeles. Laufey is 5'4 and is wearing siz ...
-  Updated: 2026-12-01T16:00:27Z
+  Updated: 2026-12-10T21:27:50Z
   Vendor: Laufey Book Club
   Product Type: Sweatpants
   Availability: Available
@@ -260,42 +243,42 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $80.00 USD
 - [Crest Tote Tote Laufey Book Club](https://store.laufeymusic.com/products/crest-tote): Crest Tote Tote Laufey Book Club “The only way to learn is to live.” - Matt Haig 100% cotton jumbo tote (to hold many, many books)
-  Updated: 2026-12-01T21:38:16Z
+  Updated: 2026-12-11T00:22:26Z
   Vendor: Laufey Book Club
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY_New_Crest_Tote.png?v=1766168678
   Price: $25.00 USD
 - [Book Club Embroidered Hat Hat Laufey Book Club](https://store.laufeymusic.com/products/book-club-embroidered-hat): Book Club Embroidered Hat Hat Laufey Book Club “No matter what you do you've got to try to do it well. Otherwise, it's unbearable.” - Elaine Dundy 100% cotton, bio-washed classic dad hat
-  Updated: 2026-12-01T16:00:51Z
+  Updated: 2026-12-10T21:27:51Z
   Vendor: Laufey Book Club
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_0003_160705_1_292383_d.png?v=1766168631
   Price: $30.00 USD
 - [Book Club Bookmark Bookmark Laufey Book Club](https://store.laufeymusic.com/products/book-club-bookmark): Book Club Bookmark Bookmark Laufey Book Club “Live! Live the wonderful life that is in you! Let nothing be lost upon you. Be always searching for new sensations. Be afraid of nothing.” - Oscar Wilde Felt bookmark with tassel, 1.5" x 7"
-  Updated: 2026-12-02T08:06:46Z
+  Updated: 2026-12-10T22:38:08Z
   Vendor: Laufey Book Club
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_0002_161514_1_294530_d.png?v=1766168606
   Price: $5.00 USD
 - [Crest Patch Patch Laufey Book Club](https://store.laufeymusic.com/products/crest-patch): Crest Patch Patch Laufey Book Club “I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life.” - F. Scott Fitzgerald Woven patch, 3.5" x 3.5"
-  Updated: 2026-12-01T16:01:02Z
+  Updated: 2026-12-10T21:27:52Z
   Vendor: Laufey Book Club
   Product Type: Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_0007_161567_1_294658_blog_709654_1_cc215bf4-78b3-42c0-8167-7e296043bee7.png?v=1766168583
   Price: $8.00 USD
 - [Vocal Rest Hat Hat Laufey](https://store.laufeymusic.com/products/vocal-rest-hat): Vocal Rest Hat Hat Laufey 100% cotton bio-washed chino twill dad hat
-  Updated: 2026-12-02T23:52:16Z
+  Updated: 2026-12-10T21:27:52Z
   Vendor: Laufey
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUVocalRestNavyFront.png?v=1717184390
   Price: $35.00 USD
 - [Bewitched Tour Logo Baby Tee T-Shirt Laufey](https://store.laufeymusic.com/products/bewitched-tour-logo-baby-tee): Bewitched Tour Logo Baby Tee T-Shirt Laufey Let me float ✨☁️ 100% cotton Size Chart Size Body Length (in) Chest Width (in) S 20 1/4 17 1/4 M 21 1/4 18 1/4 L 22 1/4 19 1/4 XL 23 1/4 20 1/4
-  Updated: 2026-12-02T22:28:46Z
+  Updated: 2026-12-10T21:27:53Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -316,7 +299,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $30.00 USD
 - [Bewitched Tour Logo Tee T-Shirt Laufey](https://store.laufeymusic.com/products/bewitched-tour-logo-tee): Bewitched Tour Logo Tee T-Shirt Laufey I'll stay here forever and a day ✨☁️ 100% cotton Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-01T20:18:37Z
+  Updated: 2026-12-10T21:27:53Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -340,14 +323,14 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $30.00 USD
 - [Bewitched: The Goddess Edition Coffee Table Set Vinyl Laufey](https://store.laufeymusic.com/products/bewitched-the-goddess-edition-super-deluxe-box-set): Bewitched: The Goddess Edition Coffee Table Set Vinyl Laufey Celebrate A Very Laufey Day and the 1-year anniversary of Laufey’s GRAMMY® award winning album Bewitched with the Bewitched: The Goddess Edition Coffee Table Set, available for a limited time only. The Coffee Table Set includes all 18 song ...
-  Updated: 2026-12-02T13:54:55Z
+  Updated: 2026-12-10T21:27:54Z
   Vendor: Laufey
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/BewitchedBoxSet-ProductShot-SQ-Transparent_1.png?v=1725925504
   Price: $149.00 USD
 - [Silver Lining Hoodie Laufey Apparel](https://store.laufeymusic.com/products/silver-lining-hoodie): The silver lining's I'll be there with you 🩶 70/30 combed ring-spun US cotton/recycled polyester hoodie in Brown. Art by Elena Gatti @fiorenza_art
-  Updated: 2026-12-02T20:21:06Z
+  Updated: 2026-12-10T23:59:37Z
   Vendor: Laufey
   Product Type: Hoodie
   Availability: Available
@@ -356,7 +339,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $85.00 USD
   - [Medium](https://store.laufeymusic.com/products/silver-lining-hoodie?variant=47916964282605)
-    Availability: Available
+    Availability: Not Available
     Price: $85.00 USD
   - [Large](https://store.laufeymusic.com/products/silver-lining-hoodie?variant=47916964315373)
     Availability: Available
@@ -371,7 +354,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $85.00 USD
 - [Favorite Rapper Tee T-Shirt Laufey](https://store.laufeymusic.com/products/favorite-rapper-tee): The truth is that's just tough, tough luck! 🍀100% ringspun cotton garment-dyed t-shirt in blue jean. Pre-shrunk for a lived-in feel.
-  Updated: 2026-12-03T00:58:34Z
+  Updated: 2026-12-10T21:42:19Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -380,13 +363,13 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
   - [Medium](https://store.laufeymusic.com/products/favorite-rapper-tee?variant=48069784731885)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [Large](https://store.laufeymusic.com/products/favorite-rapper-tee?variant=48069784764653)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [X-Large](https://store.laufeymusic.com/products/favorite-rapper-tee?variant=48069784797421)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [2X-Large](https://store.laufeymusic.com/products/favorite-rapper-tee?variant=48069784830189)
     Availability: Available
@@ -395,42 +378,42 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Dress Rehearsal Tote Laufey](https://store.laufeymusic.com/products/dress-rehearsal-tote): Get ready for the show ⌛️100% cotton tote bag
-  Updated: 2026-12-02T06:52:38Z
+  Updated: 2026-12-10T21:28:00Z
   Vendor: Laufey
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY_Dress_Rehearsal_Tote.png?v=1747151938
   Price: $35.00 USD
 - [A Matter of Time - Timeless Blue Vinyl Laufey](https://store.laufeymusic.com/products/a-matter-of-time-standard-vinyl): Laufey's third album, A Matter of Time, is a beautiful masterpiece of introspection about the anguish that comes with life and love. This 1 LP pressed on stunning Timeless Blue vinyl includes a 12" circular lyrics insert, note from Laufey, seven inch, and photo sleeve.
-  Updated: 2026-12-02T23:54:06Z
+  Updated: 2026-12-11T00:25:06Z
   Vendor: Laufey
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY_Standard_Vinyl.png?v=1767736675
   Price: $35.00 USD
 - [A Matter of Time - Digital Download Laufey](https://store.laufeymusic.com/products/a-matter-of-time-digital-download): Laufey's third album, A Matter of Time, is a beautiful masterpiece of introspection about the anguish that comes with life and love.
-  Updated: 2026-12-01T16:08:17Z
+  Updated: 2026-12-10T21:28:01Z
   Vendor: Laufey
   Product Type: Digital Download
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY_AMOT_Download.png?v=1746810777
   Price: $10.00 USD
 - [A Matter of Time Songbook Sheet Music Laufey](https://store.laufeymusic.com/products/a-matter-of-time-songbook): 14 piano and voice arrangements from Laufey's newest album "A Matter of Time." 8.5" x 11" bound booklet
-  Updated: 2026-12-02T18:01:09Z
+  Updated: 2026-12-11T00:15:26Z
   Vendor: Laufey
   Product Type: Book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/AMOT_Songbook_Edit_Front.png?v=1755204516
   Price: $35.00 USD
 - [A Matter of Time - Digital Download Laufey](https://store.laufeymusic.com/products/a-matter-of-time-instrumental-edition-digital-download): Laufey's third album, A Matter of Time, is a beautiful masterpiece of introspection about the anguish that comes with life and love.
-  Updated: 2026-11-30T17:31:12Z
+  Updated: 2026-12-10T21:28:05Z
   Vendor: Laufey
   Product Type: Digital Download
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY_AMOT_Download_Instru_e2bbfcbf-9de9-466d-9f81-dcb33bc3261d.png?v=1756224378
   Price: $10.00 USD
 - [Laufeycore Skirt Laufey](https://store.laufeymusic.com/products/laufeycore-skirt): 100% polyester skirt in black with built-in shorts.
-  Updated: 2026-12-01T16:01:33Z
+  Updated: 2026-12-10T21:28:05Z
   Vendor: Laufey
   Product Type: Skirt
   Availability: Available
@@ -448,10 +431,10 @@ your agent can transact everywhere.
     Availability: Available
     Price: $60.00 USD
   - [2X-Large](https://store.laufeymusic.com/products/laufeycore-skirt?variant=48601496453357)
-    Availability: Available
+    Availability: Not Available
     Price: $60.00 USD
 - [Christmas Magic Baby Tee T-Shirt Laufey](https://store.laufeymusic.com/products/christmas-magic-baby-tee): Christmas magic is here at home 🎀 100% combed cotton baby rib t-shirt in seashell pink;&nbsp;stretches up to 2 times its original size
-  Updated: 2026-12-02T12:42:57Z
+  Updated: 2026-12-10T21:28:10Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -472,7 +455,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Snow Globe Baby Tee T-Shirt Laufey](https://store.laufeymusic.com/products/snow-globe-baby-tee): When the snow starts falling ❄️ 100% combed cotton baby rib t-shirt in creme;stretches up to 2 times its original size
-  Updated: 2026-12-01T16:02:02Z
+  Updated: 2026-12-10T21:28:10Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -493,7 +476,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Laufeycore Cardigan Sweater Laufey](https://store.laufeymusic.com/products/laufeycore-cardigan): When it turns December, you must remember 🎁 Bespoke premium acrylic cardigan, with embroidered L design. Features a slightly cropped fit and ultra-soft material
-  Updated: 2026-12-01T16:01:31Z
+  Updated: 2026-12-10T21:28:10Z
   Vendor: Laufey
   Product Type: Cardigan
   Availability: Available
@@ -517,21 +500,21 @@ your agent can transact everywhere.
     Availability: Available
     Price: $90.00 USD
 - [Santa Claus is Coming to Town - 7" Vinyl Laufey](https://store.laufeymusic.com/products/santa-claus-is-coming-to-town-7-vinyl): Already got your Expandable Boxset last year? The Santa Claus Is Coming To Town Edition is also available as a standalone offering! The Santa Claus Is Comin' To Town Edition — 7" Snow Globe Glitter colored vinylSide A: Santa Claus Is Comin' To TownSide B: Santa Baby
-  Updated: 2026-12-02T22:22:40Z
+  Updated: 2026-12-10T21:28:11Z
   Vendor: Laufey
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Santa_Claus_Vinyl.png?v=1794242958
   Price: $17.00 USD
 - [Christmas Magic - 7" Vinyl Laufey](https://store.laufeymusic.com/products/christmas-magic-7-vinyl): Laufey brings her original holiday song "Christmas Magic" to vinyl with this limited edition 7 inch disc features "Christmas Magic" on side A and an etching on side B. Release Date: December 20, 2024
-  Updated: 2026-12-03T00:10:47Z
+  Updated: 2026-12-10T21:28:11Z
   Vendor: Laufey
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_CM_Vinyl.png?v=1794242956
   Price: $16.00 USD
 - [Laufeycore Cardigan + Skirt Bundle](https://store.laufeymusic.com/products/cardigan-skirt-bundle): Cardigan Bespoke premium acrylic, nylon, and polyester cardigan, with embroidered L design. Features a slightly cropped fit and ultra-soft material Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 19 1/4 19 1/4 23 1/4 M 20 20 23 3/4 L 20 3/4 20 3/4 24 1/4 XL 21 1/2 21 1/2 24 1/2 2XL 22 1/4 22 1/4 25 3XL 23 1/4 23 1/4 25 1/4 Skirt This skirt is custom-designed by Laufey herself. With thoughtfully designed hook fastenings, custom sizing, built-in shorts, and special pleating, this skirt is Laufeycore at its finest ❤️ 100% polyester mini skirt in black. Size Chart Size Half Waist (in) Half Hip (in) Length (in) S 13 1/2 17 1/2 14 M 14 1/2 18 1/2 14 1/2 L 15 1/2 19 1/2 14 3/4 XL 16 1/2 20 1/2 15 1/4 2XL 17 1/2 21 1/2 15 1/2
-  Updated: 2026-12-01T16:01:32Z
+  Updated: 2026-12-10T21:28:11Z
   Vendor: Laufey
   Product Type: Bundle
   Availability: Available
@@ -579,7 +562,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $140.00 USD
   - [Large / 2X-Large](https://store.laufeymusic.com/products/cardigan-skirt-bundle?variant=48935462076653)
-    Availability: Available
+    Availability: Not Available
     Price: $140.00 USD
   - [X-Large / Small](https://store.laufeymusic.com/products/cardigan-skirt-bundle?variant=48935462109421)
     Availability: Not Available
@@ -594,7 +577,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $140.00 USD
   - [X-Large / 2X-Large](https://store.laufeymusic.com/products/cardigan-skirt-bundle?variant=48935462240493)
-    Availability: Available
+    Availability: Not Available
     Price: $140.00 USD
   - [2X-Large / Small](https://store.laufeymusic.com/products/cardigan-skirt-bundle?variant=48935462273261)
     Availability: Not Available
@@ -609,7 +592,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $140.00 USD
   - [2X-Large / 2X-Large](https://store.laufeymusic.com/products/cardigan-skirt-bundle?variant=48935462404333)
-    Availability: Available
+    Availability: Not Available
     Price: $140.00 USD
   - [3X-Large / Small](https://store.laufeymusic.com/products/cardigan-skirt-bundle?variant=48935462437101)
     Availability: Not Available
@@ -624,10 +607,10 @@ your agent can transact everywhere.
     Availability: Available
     Price: $140.00 USD
   - [3X-Large / 2X-Large](https://store.laufeymusic.com/products/cardigan-skirt-bundle?variant=48935462568173)
-    Availability: Available
+    Availability: Not Available
     Price: $140.00 USD
 - [Embroidered Signature Tee - Berry T-Shirt Laufey](https://store.laufeymusic.com/products/embroidered-signature-tee-berry): I wish you love 💙 100% ringspun heavyweight cotton, Comfort Colors t-shirt; garment-dyed and pre-shrunk for a lived-in feel Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-02T03:21:16Z
+  Updated: 2026-12-10T21:28:12Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -642,7 +625,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
   - [X-Large](https://store.laufeymusic.com/products/embroidered-signature-tee-berry?variant=48992118407405)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [2X-Large](https://store.laufeymusic.com/products/embroidered-signature-tee-berry?variant=48992118440173)
     Availability: Not Available
@@ -651,7 +634,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Embroidered Signature Tee - Light Blue T-Shirt Laufey](https://store.laufeymusic.com/products/embroidered-signature-tee-lt-blue): I wish you love 💙 100% ringspun heavyweight cotton, Comfort Colors t-shirt; garment-dyed and pre-shrunk for a lived-in feel Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-03T01:40:55Z
+  Updated: 2026-12-10T23:31:06Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -675,14 +658,14 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Embroidered Signature Tote Bag Laufey](https://store.laufeymusic.com/products/embroidered-signature-tote): I wish you love ❤️ 100% cotton canvas, heavyweight tote with reinforced should straps in natural
-  Updated: 2026-12-01T19:44:47Z
+  Updated: 2026-12-10T21:28:13Z
   Vendor: Laufey
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_0016_164978_1_302529_d.png?v=1762543858
   Price: $35.00 USD
 - [The Laufey Foundation Zip Hoodie Sweatshirt Laufey](https://store.laufeymusic.com/products/the-laufey-foundation-zip-hoodie): Net artist proceeds from all The Laufey Foundation merch items will benefit The Laufey Foundation. 70% combed ringspun cotton, 30% recycled polyester zip hoodie in sea blue
-  Updated: 2026-12-03T00:47:37Z
+  Updated: 2026-12-10T21:28:13Z
   Vendor: The Laufey Foundation
   Product Type: Zip Hoodie
   Availability: Available
@@ -706,7 +689,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $90.00 USD
 - [The Laufey Foundation Tee T-Shirt Laufey](https://store.laufeymusic.com/products/the-laufey-foundation-tee): Net artist proceeds from all The Laufey Foundation merch items will benefit The Laufey Foundation. 100% ringspun heavyweight cotton, Comfort Colors t-shirt in red; garment-dyed and pre-shrunk for a lived-in feel
-  Updated: 2026-12-02T02:38:17Z
+  Updated: 2026-12-10T21:28:13Z
   Vendor: The Laufey Foundation
   Product Type: T-Shirt
   Availability: Available
@@ -730,7 +713,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [The Laufey Foundation Youth Tee T-Shirt Laufey](https://store.laufeymusic.com/products/the-laufey-foundation-youth-tee): Net artist proceeds from all The Laufey Foundation merch items will benefit The Laufey Foundation. 100% ringspun heavyweight cotton, Comfort Colors youth t-shirt in denim blue; garment-dyed and pre-shrunk for a lived-in feel
-  Updated: 2026-12-02T14:34:34Z
+  Updated: 2026-12-10T21:28:14Z
   Vendor: The Laufey Foundation
   Product Type: T-Shirt
   Availability: Available
@@ -748,21 +731,21 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [The Laufey Foundation Pin Accessory Laufey](https://store.laufeymusic.com/products/the-laufey-foundation-pin): Net artist proceeds from all The Laufey Foundation merch items will benefit The Laufey Foundation. Metal pin on card backing
-  Updated: 2026-12-02T18:22:43Z
+  Updated: 2026-12-10T21:28:14Z
   Vendor: The Laufey Foundation
   Product Type: Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/TLF_0005_165337_1_303359_blog_761977_18.png?v=1759951548
   Price: $10.00 USD
 - [The Laufey Foundation Sticker Sheet Laufey](https://store.laufeymusic.com/products/the-laufey-foundation-sticker-sheet): Net artist proceeds from all The Laufey Foundation merch items will benefit The Laufey Foundation. Sticker sheet featuring four TLF stickers
-  Updated: 2026-12-02T05:20:51Z
+  Updated: 2026-12-10T21:28:15Z
   Vendor: The Laufey Foundation
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/TLF_0014_165485_1_303666_d.png?v=1759951548
   Price: $8.00 USD
 - [Academia Sweatpants Sweatpants Laufey Book Club](https://store.laufeymusic.com/products/academia-sweatpants-navy): Academia Sweatpants Sweatpants Laufey Book Club “A person is, among all else, a material thing, easily torn and not easily mended.” - Ian McEwan Super heavyweight straight leg sweatpants, 98% cotton / 2% Polyester. Pre-washed for a no-shrink fit. Made in Los Angeles. Laufey is 5'4 and is wearing siz ...
-  Updated: 2026-12-02T05:23:48Z
+  Updated: 2026-12-10T21:28:15Z
   Vendor: Laufey Book Club
   Product Type: Sweatpants
   Availability: Available
@@ -783,7 +766,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $95.00 USD
 - [Academia Hoodie Hoodie Laufey Book Club](https://store.laufeymusic.com/products/academia-hoodie-navy): Academia Hoodie Hoodie Laufey Book Club “You pierce my soul. I am half agony, half hope...I have loved none but you.” - Jane Austen Super heavyweight fleece hoodie, 98% cotton / 2% Polyester. Pre-washed for a no-shrink fit. Made in Los Angeles. Laufey is 5'4 and is wearing size large. Size Chart Siz ...
-  Updated: 2026-12-03T01:24:47Z
+  Updated: 2026-12-10T23:54:08Z
   Vendor: Laufey Book Club
   Product Type: Hoodie
   Availability: Available
@@ -804,70 +787,70 @@ your agent can transact everywhere.
     Availability: Available
     Price: $95.00 USD
 - [Book Club Embroidered Hat Hat Laufey Book Club](https://store.laufeymusic.com/products/book-club-embroidered-hat-maroon): Book Club Embroidered Hat Hat Laufey Book Club “No matter what you do you've got to try to do it well. Otherwise, it's unbearable.” - Elaine Dundy 100% cotton, bio-washed classic dad hat
-  Updated: 2026-12-02T12:30:15Z
+  Updated: 2026-12-10T21:28:15Z
   Vendor: Laufey Book Club
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_Maroon_Hat.png?v=1766168511
   Price: $30.00 USD
 - [Book Club Bookmark Bookmark Laufey Book Club](https://store.laufeymusic.com/products/book-club-bookmark-navy): Book Club Bookmark Bookmark Laufey Book Club “Live! Live the wonderful life that is in you! Let nothing be lost upon you. Be always searching for new sensations. Be afraid of nothing.” - Oscar Wilde Felt bookmark with tassel, 1.5" x 7"
-  Updated: 2026-12-03T01:01:47Z
+  Updated: 2026-12-10T21:28:16Z
   Vendor: Laufey Book Club
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_0011_166366_1_305853_d-_1.png?v=1766168480
   Price: $5.00 USD
 - [Book Club Bookmark Bookmark Laufey Book Club](https://store.laufeymusic.com/products/book-club-bookmark-green): Book Club Bookmark Bookmark Laufey Book Club “Live! Live the wonderful life that is in you! Let nothing be lost upon you. Be always searching for new sensations. Be afraid of nothing.” - Oscar Wilde Felt bookmark with tassel, 1.5" x 7"
-  Updated: 2026-12-02T15:38:57Z
+  Updated: 2026-12-10T21:28:16Z
   Vendor: Laufey Book Club
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_0013_166365_1_305852_d-_1.png?v=1766168458
   Price: $5.00 USD
 - [Strawberry Ice Mold Drinkware Laufey](https://store.laufeymusic.com/products/strawberry-ice-mold): You make me melt 🧊 Silicone ice tray with 6 strawberry-shaped ice molds
-  Updated: 2026-12-03T00:11:05Z
+  Updated: 2026-12-10T21:28:17Z
   Vendor: Laufey
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Strawberry_Ice_Mold_edit.png?v=1769208445
   Price: $25.00 USD
 - [Straw Toppers (Set of 2)](https://store.laufeymusic.com/products/straw-toppers-set-of-2): I've lost all control of my heartbeat now ❤️ Silicone straw toppers with heart and strawberry designs. Fits best on 10mm straws.
-  Updated: 2026-11-23T03:25:43Z
+  Updated: 2026-12-10T21:28:17Z
   Vendor: Laufey
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Straw_Topper_Bundle_2.png?v=1769207465
   Price: $15.00 USD
 - [Strawberry Socks Accessory Laufey](https://store.laufeymusic.com/products/strawberry-socks): Love to keep you warm ❤️ Jacquard knit socks in cream with strawberry design
-  Updated: 2026-12-03T00:11:06Z
+  Updated: 2026-12-10T21:28:18Z
   Vendor: Laufey
   Product Type: Socks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Strawberry_Socks.png?v=1768589156
   Price: $25.00 USD
 - [Strawberry Matcha Heart-Shaped Vinyl Laufey](https://store.laufeymusic.com/products/strawberry-matcha-heart-shaped-vinyl): The Valentine Heart-Shaped vinyl is now available for pre-order in a new colorway, Strawberry Matcha, and now features "Lover Girl". This pressing includes "Valentine" on SIDE A, with "Lover Girl" making it's heart-vinyl debut on SIDE B. Each pressing features a pink and green pattern and an exclusive Laufey photo card
-  Updated: 2026-12-02T23:31:00Z
+  Updated: 2026-12-11T00:48:27Z
   Vendor: Laufey
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Strawberry_Matcha_Vinyl.png?v=1768596326
   Price: $30.00 USD
 - [A Matter of Time: The Final Hour - Watercolor 2LP Vinyl Laufey Music](https://store.laufeymusic.com/products/a-matter-of-time-the-final-hour-watercolor-vinyl): A Matter of Time: The Final Hour contains four new songs. This 19-track deluxe album is an introspection about learning to live with one’s anxieties. This standard variant contains 2 LPs pressed on dreamy Watercolor vinyl and includes a trifold die-cut sleeve and 16-page booklet.
-  Updated: 2026-12-02T23:52:16Z
+  Updated: 2026-12-10T21:28:19Z
   Vendor: Laufey
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_TFH_Standard_Vinyl.png?v=1771450676
   Price: $45.00 USD
 - [A Matter of Time: The Final Hour - Webstore Exclusive Dreamsicle 2LP Vinyl Laufey Music](https://store.laufeymusic.com/products/a-matter-of-time-the-final-hour-webstore-exclusive-dreamsicle-vinyl): A Matter of Time: The Final Hour contains four new songs. This 19-track deluxe album is an introspection about learning to live with one’s anxieties. This D2C exclusive variant contains 2 LPs pressed on Dreamsicle colored vinyl and includes a trifold die-cut sleeve and 16-page booklet.
-  Updated: 2026-12-02T23:22:28Z
+  Updated: 2026-12-11T00:38:16Z
   Vendor: Laufey
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_TFH_Exclusive.png?v=1773956195
   Price: $45.00 USD
 - [LAU FEY Baby Tee T-Shirt Laufey](https://store.laufeymusic.com/products/lau-fey-baby-tee): Baby, with you that's just how I get... 100% combed cotton baby rib t-shirt in crème;&nbsp;stretches up to 2 times its original size
-  Updated: 2026-12-01T16:01:27Z
+  Updated: 2026-12-10T21:28:20Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -888,35 +871,35 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [A Matter of Time: The Final Hour - Digital Download Laufey](https://store.laufeymusic.com/products/a-matter-of-time-the-final-hour-digital-download): Laufey’s deluxe album, A Matter of Time: The Final Hour, is the closing chapter of her beautiful, critically acclaimed, and GRAMMY® Award-winning third album, A Matter of Time. With four new songs, this 19-track deluxe album is an introspection about learning to live with one’s anxieties.
-  Updated: 2026-12-01T01:16:00Z
+  Updated: 2026-12-10T21:28:21Z
   Vendor: Laufey
   Product Type: Digital Download
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_TFH_DD.png?v=1771986552
   Price: $12.00 USD
 - [A Matter of Time: The Final Hour (Instrumental Edition) - Digital Download Laufey](https://store.laufeymusic.com/products/a-matter-of-time-the-final-hour-instrumental-edition-digital-download): Laufey's third album, A Matter of Time, is a beautiful masterpiece of introspection about the anguish that comes with life and love.
-  Updated: 2026-11-24T05:59:35Z
+  Updated: 2026-12-10T21:28:22Z
   Vendor: Laufey
   Product Type: Digital Download
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_TFH_Instr_DD.png?v=1774981468
   Price: $12.00 USD
 - [Madwoman Hat Laufey](https://store.laufeymusic.com/products/madwoman-hat): I remember how together we're so handsome. 100% cotton distressed dad hat in sage green
-  Updated: 2026-12-01T16:01:40Z
+  Updated: 2026-12-10T21:28:23Z
   Vendor: Laufey
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/Laufey_Madwoman_Pink.png?v=1776177857
   Price: $35.00 USD
 - [The Final Hour Hat Laufey](https://store.laufeymusic.com/products/the-final-hour-hat): Now we've reached the final hour. 100% chino twill distressed dad hat in dark olive green
-  Updated: 2026-12-02T00:27:37Z
+  Updated: 2026-12-10T21:28:24Z
   Vendor: Laufey
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEY_TFH_Hat_Edit.png?v=1776180057
   Price: $40.00 USD
 - [Mythological Tee T-Shirt Laufey](https://store.laufeymusic.com/products/in-treble-tee): Purely mythological...🐟 100% ringspun heavyweight cotton, Comfort Colors t-shirt in ice blue; garment-dyed and pre-shrunk for a lived-in feel
-  Updated: 2026-12-02T23:39:22Z
+  Updated: 2026-12-10T21:28:24Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -925,7 +908,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $30.00 USD
   - [Medium](https://store.laufeymusic.com/products/in-treble-tee?variant=49835915837677)
-    Availability: Available
+    Availability: Not Available
     Price: $30.00 USD
   - [Large](https://store.laufeymusic.com/products/in-treble-tee?variant=49835915870445)
     Availability: Not Available
@@ -937,7 +920,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $30.00 USD
 - [A Matter of Time Hoodie Laufey Apparel](https://store.laufeymusic.com/products/collegiate-hoodie): It's just a matter of time ⏳ 70% cotton, 30% polyester fleece hoodie in Black
-  Updated: 2026-12-02T08:21:57Z
+  Updated: 2026-12-10T21:58:00Z
   Vendor: Laufey
   Product Type: Hoodie
   Availability: Available
@@ -958,7 +941,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $85.00 USD
 - [Book Club Embroidered Tee Ash T-Shirt Laufey Book Club](https://store.laufeymusic.com/products/book-club-embroidered-tee-ash): Heavyweight embroidered t-shirt, 100% cotton in ash grey.
-  Updated: 2026-12-01T16:00:52Z
+  Updated: 2026-12-10T21:28:27Z
   Vendor: Laufey Book Club
   Product Type: T-Shirt
   Availability: Available
@@ -982,7 +965,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Appliqué Baby Tee T-Shirt Laufey Book Club](https://store.laufeymusic.com/products/laufey-applique-tee): “Beauty is terror. Whatever we call beautiful, we quiver before it.” - Donna Tartt Heavyweight embroidered t-shirt, 100% cotton. Laufey is 5'4 and is wearing size medium. Size Chart Size Body Length (in) C ...
-  Updated: 2026-12-01T16:00:28Z
+  Updated: 2026-12-10T21:28:27Z
   Vendor: Laufey Book Club
   Product Type: T-Shirt
   Availability: Available
@@ -1006,35 +989,35 @@ your agent can transact everywhere.
     Availability: Available
     Price: $50.00 USD
 - [Book Club Embroidered Hat Cobalt Laufey Book Club](https://store.laufeymusic.com/products/book-club-embroidered-hat-cobalt): "No matter what you do you've got to try to do it well. Otherwise, it's unbearable.” - Elaine Dundy 100% cotton, bio-washed classic dad hat
-  Updated: 2026-12-02T08:06:48Z
+  Updated: 2026-12-10T21:28:27Z
   Vendor: Laufey Book Club
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_Hat_Cobalt.png?v=1784235330
   Price: $35.00 USD
 - [Engraved Bookmark Laufey Book Club](https://store.laufeymusic.com/products/silver-bookmark): “Live! Live the wonderful life that is in you! Let nothing be lost upon you. Be always searching for new sensations. Be afraid of nothing.” - Oscar Wilde Felt bookmark with tassel, 1.5" x 7"
-  Updated: 2026-12-02T23:14:23Z
+  Updated: 2026-12-10T21:28:27Z
   Vendor: Laufey Book Club
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_Metal_Bookmarker.png?v=1784235330
   Price: $20.00 USD
 - [Wax Seal Sticker Laufey Book Club](https://store.laufeymusic.com/products/wax-seal-sticker): Wax seal sticker with adhesive backing in green, 1 inch wide
-  Updated: 2026-12-02T16:00:49Z
+  Updated: 2026-12-10T21:28:28Z
   Vendor: Laufey Book Club
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_Wax_Sticker.png?v=1784235330
   Price: $5.00 USD
 - [Madwoman Book Tote Laufey Book Club Merch](https://store.laufeymusic.com/products/madwoman-book-tote): Madwoman Book Tote Laufey Book Club 100% cotton twill tote in natural
-  Updated: 2026-12-02T15:00:07Z
+  Updated: 2026-12-10T21:28:28Z
   Vendor: Laufey Book Club
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAUFEYMadwomanTote1.png?v=1790262603
   Price: $40.00 USD
 - [Bear Ringer Baby Tee T-Shirt Laufey Merch](https://store.laufeymusic.com/products/bear-ringer-baby-tee): It's that time of year, when the world falls in love ⭐️ Listen to A Very Laufey Holiday now! 🎶 100% cotton cropped baby tee with raglan sleeves in white/baby pink. Made in LA and featuring a holiday bear design
-  Updated: 2026-12-02T23:19:06Z
+  Updated: 2026-12-10T21:28:29Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -1043,7 +1026,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $30.00 USD
   - [Medium](https://store.laufeymusic.com/products/bear-ringer-baby-tee?variant=67799649222893)
-    Availability: Available
+    Availability: Not Available
     Price: $30.00 USD
   - [Large](https://store.laufeymusic.com/products/bear-ringer-baby-tee?variant=67799649255661)
     Availability: Available
@@ -1052,7 +1035,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Christmas Magic Tee T-Shirt Laufey Merch](https://store.laufeymusic.com/products/christmas-magic-tee): It's a wondrous thing to behold 🎄 Listen to A Very Laufey Holiday now! 🎶 100% ringspun heavyweight cotton, Comfort Colors t-shirt in chili; garment-dyed and pre-shrunk for a lived-in feel
-  Updated: 2026-12-03T00:37:55Z
+  Updated: 2026-12-10T21:28:29Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
@@ -1061,10 +1044,10 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
   - [Medium](https://store.laufeymusic.com/products/christmas-magic-tee?variant=67799698571501)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [Large](https://store.laufeymusic.com/products/christmas-magic-tee?variant=67799698604269)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [X-Large](https://store.laufeymusic.com/products/christmas-magic-tee?variant=67799698637037)
     Availability: Available
@@ -1076,7 +1059,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Christmas Magic Hoodie Hoodie Laufey Merch](https://store.laufeymusic.com/products/christmas-magic-hoodie): Let me tell you, 'bout Christmas magic 🪄 Listen to A Very Laufey Holiday now! 🎶 Premium 70% combed ring-spun US cotton, 30% recycled polyester hooded sweatshirt in brown, featuring a Christmas Magic design on the front.
-  Updated: 2026-12-02T16:19:11Z
+  Updated: 2026-12-10T21:54:52Z
   Vendor: Laufey
   Product Type: Hoodie
   Availability: Available
@@ -1099,8 +1082,8 @@ your agent can transact everywhere.
   - [3X-Large](https://store.laufeymusic.com/products/christmas-magic-hoodie?variant=67799810441453)
     Availability: Not Available
     Price: $75.00 USD
-- [Dreamer Pajama and Sleep Mask Set Laufey Merch](https://store.laufeymusic.com/products/dreamer-pajama-set): Please note: this is a pre-order item and will ship separately from the rest of your order. This item is expected to ship in mid-December and is not  to arrive in time for the holidays. Got my love to keep me warm 🩷 Listen to A Very Laufey Holiday now! 🎶 Laufey and Junia are 5'5 and are wearing size medium. 100% cotton custom Laufey Dreamer pajama set, including a button-down top with left breast pocket, button-fly pants with a drawstring closure and pockets, and a padded sleep mask. Features embroidered design on each piece.
-  Updated: 2026-12-03T01:05:26Z
+- [Dreamer Pajama and Sleep Mask Set Laufey Merch](https://store.laufeymusic.com/products/dreamer-pajama-set): Pajamas are now shipping! Got my love to keep me warm 🩷 Listen to A Very Laufey Holiday now! 🎶 Laufey and Junia are 5'5 and are wearing size medium. 100% cotton custom Laufey Dreamer pajama set, including a button-down top with left breast pocket, button-fly pants with a drawstring closure and pockets, and a padded sleep mask. Features embroidered design on each piece.
+  Updated: 2026-12-10T21:28:30Z
   Vendor: Laufey
   Product Type: Pajamas
   Availability: Available
@@ -1127,73 +1110,66 @@ your agent can transact everywhere.
     Availability: Available
     Price: $150.00 USD
 - [Gingerbread Socks Accessory Laufey](https://store.laufeymusic.com/products/gingerbread-socks): May your days be merry and bright 💫 Listen to A Very Laufey Holiday now! 🎶 Knit socks in cream with embroidered gingerbread design
-  Updated: 2026-12-03T00:37:56Z
+  Updated: 2026-12-10T21:28:30Z
   Vendor: Laufey
   Product Type: Socks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Gingerbread_Socks_1.png?v=1793759540
   Price: $25.00 USD
 - [Very Laufey Paper Chains  Accessory Laufey Merch](https://store.laufeymusic.com/products/very-laufey-paper-chains): DIY paper chain kit to create the perfect holiday garland or for any occasion year round!
-  Updated: 2026-11-30T22:36:42Z
+  Updated: 2026-12-10T21:28:30Z
   Vendor: Laufey
   Product Type: Crafts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Paper_Chains_Kit_1.png?v=1793759546
   Price: $25.00 USD
 - [Holiday Bunny Hat Laufey Merch](https://store.laufeymusic.com/products/holiday-bunny-hat): 100% cotton twill dad hat in forest green
-  Updated: 2026-12-02T17:54:16Z
+  Updated: 2026-12-11T00:22:27Z
   Vendor: Laufey
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Bunny_Hat_1_edit.png?v=1793827463
   Price: $35.00 USD
-- [Holiday Bunny Beanie Hat Laufey Merch](https://store.laufeymusic.com/products/holiday-bunny-beanie): 100% acrylic knit 8" beanie
-  Updated: 2026-12-03T00:10:41Z
-  Vendor: Laufey
-  Product Type: Hat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Bunny_Beanie_1.png?v=1793742738
-  Price: $30.00 USD
 - [Holiday Bunny Mug Drinkware Laufey Merch](https://store.laufeymusic.com/products/holiday-bunny-mug): 11oz ceramic mug with wraparound bunny design. Hand wash recommended.
-  Updated: 2026-12-03T00:22:42Z
+  Updated: 2026-12-10T23:28:16Z
   Vendor: Laufey
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Bunny_Mug_2.png?v=1793742738
   Price: $20.00 USD
 - [Quilted Gingham Coasters (Set of 4) Drinkware Laufey Merch](https://store.laufeymusic.com/products/quilted-gingham-coasters-set-of-4): Set of 4 fabric quilted coasters in green gingham
-  Updated: 2026-12-02T16:00:48Z
+  Updated: 2026-12-10T21:28:31Z
   Vendor: Laufey
   Product Type: Coasters
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Coasters_1.png?v=1793742737
   Price: $35.00 USD
 - [Glow-in-the-Dark Star Tee T-Shirt Laufey Merch](https://store.laufeymusic.com/products/glow-in-the-dark-star-tee): 100% ringspun heavyweight cotton, Comfort Colors t-shirt in blue spruce; garment-dyed and pre-shrunk for a lived-in feel. Features the classic Laufey logo design with glow-in-the dark stars
-  Updated: 2026-12-03T01:40:29Z
+  Updated: 2026-12-10T22:06:16Z
   Vendor: Laufey
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Glow_Star_Tee.png?v=1793742733
   - [Small](https://store.laufeymusic.com/products/glow-in-the-dark-star-tee?variant=67801685786861)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [Medium](https://store.laufeymusic.com/products/glow-in-the-dark-star-tee?variant=67801685819629)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [Large](https://store.laufeymusic.com/products/glow-in-the-dark-star-tee?variant=67801685852397)
     Availability: Not Available
     Price: $40.00 USD
   - [X-Large](https://store.laufeymusic.com/products/glow-in-the-dark-star-tee?variant=67801685885165)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [2X-Large](https://store.laufeymusic.com/products/glow-in-the-dark-star-tee?variant=67801685917933)
     Availability: Available
     Price: $40.00 USD
   - [3X-Large](https://store.laufeymusic.com/products/glow-in-the-dark-star-tee?variant=67801685950701)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
 - [Thermal Logo Crewneck](https://store.laufeymusic.com/products/thermal-logo-crewneck): Cupid Tee in Navy
-  Updated: 2026-12-02T15:14:27Z
+  Updated: 2026-12-11T00:30:57Z
   Vendor: Laufey
   Product Type: Crewneck
   Availability: Available
@@ -1217,14 +1193,14 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $60.00 USD
 - [Crave Tote Bag Accessory Laufey](https://store.laufeymusic.com/products/blah-blah-blah-deluxe-tote): Crave more sound... 100% cotton tote bag in olive green
-  Updated: 2026-12-02T23:16:43Z
+  Updated: 2026-12-11T00:25:41Z
   Vendor: Laufey
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LAU_Blah_Deluxe_Tote.png?v=1793742740
   Price: $35.00 USD
-- [Dreamer Pajama and Sleep Mask Set Laufey Merch](https://store.laufeymusic.com/products/dreamer-pajama-and-sleep-mask-set-green): Please note: this is a pre-order item and will ship separately from the rest of your order. This item is expected to ship in mid-December and is not  to arrive in time for the holidays. Got my love to keep me warm 💚 Listen to A Very Laufey Holiday now! 🎶 Laufey and Junia are 5'5 and are wearing size medium. 100% cotton custom Laufey Dreamer pajama set, including a button-down top with left breast pocket, button-fly pants with a drawstring closure and pockets, and a padded sleep mask. Features embroidered design on each piece.
-  Updated: 2026-12-02T15:51:46Z
+- [Dreamer Pajama and Sleep Mask Set Laufey Merch](https://store.laufeymusic.com/products/dreamer-pajama-and-sleep-mask-set-green): Pajamas are now shipping! Got my love to keep me warm 💚 Listen to A Very Laufey Holiday now! 🎶 Laufey and Junia are 5'5 and are wearing size medium. 100% cotton custom Laufey Dreamer pajama set, including a button-down top with left breast pocket, button-fly pants with a drawstring closure and pockets, and a padded sleep mask. Features embroidered design on each piece.
+  Updated: 2026-12-11T00:11:55Z
   Vendor: Laufey
   Product Type: Pajamas
   Availability: Available
@@ -1248,230 +1224,237 @@ your agent can transact everywhere.
     Availability: Available
     Price: $150.00 USD
   - [3X-Large](https://store.laufeymusic.com/products/dreamer-pajama-and-sleep-mask-set-green?variant=68188492955885)
-    Availability: Available
+    Availability: Not Available
     Price: $150.00 USD
 - [Crest Collab Tote Laufey Book Club](https://store.laufeymusic.com/products/crest-collab-tote-watchung-booksellers): Crest Collab Tote Tote Laufey Book Club “The only way to learn is to live.” - Matt Haig 100% cotton jumbo tote (to hold many, many books)
-  Updated: 2026-11-27T13:25:02Z
+  Updated: 2026-12-10T21:28:33Z
   Vendor: Laufey Book Club
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/LBC_Watchung_Tote.png?v=1795547909
   Price: $30.00 USD
+- [Bunny Mug + Quilted Coaster Set](https://store.laufeymusic.com/products/bunny-mug-quilted-coaster-set): Mug: 11oz ceramic mug with wraparound bunny design. Hand wash recommended. Made in Thailand. Final . Coasters: Set of 4 fabric quilted coasters in green gingham
+  Updated: 2026-12-10T23:28:26Z
+  Vendor: Laufey
+  Product Type: Bundle
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0631/0664/6253/files/Mug_Bundle_Polaroid.png?v=1796400096
+  Price: $50.00 USD
 
 ## Collections
 
 - [All](https://store.laufeymusic.com/collections/all)
-  Updated: 2026-12-02T23:05:03Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 350
 - [Digital Albums](https://store.laufeymusic.com/collections/digital-albums)
-  Updated: 2026-07-08T20:36:03Z
+  Updated: 2026-12-10T21:05:38Z
   Total Products: 0
 - [Digital Tracks](https://store.laufeymusic.com/collections/digital-tracks)
-  Updated: 2026-07-08T20:36:03Z
+  Updated: 2026-12-10T21:05:38Z
   Total Products: 0
 - [Spotify Fans First](https://store.laufeymusic.com/collections/spotify-fans-first)
-  Updated: 2026-09-25T12:06:09Z
+  Updated: 2026-12-10T21:27:35Z
   Total Products: 1
 - [Everything I Know About Love Tour Merch](https://store.laufeymusic.com/collections/tour-merch): Merch Collection from Laufey's Everything I Know About Love Tour
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:27:37Z
   Total Products: 10
 - [Apparel](https://store.laufeymusic.com/collections/apparel)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 113
 - [Accessories](https://store.laufeymusic.com/collections/accessories): Discover unique accessories for Laufey fans! From elegant swan pins to signature bows, these stylish items showcase your love for Laufey's music. Our collection features high-quality pieces that complement any outfit while celebrating your favorite artist. Express your fandom with these exclusive accessories.
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 84
 - [Music](https://store.laufeymusic.com/collections/music): Discover premium vinyl records from Laufey's musical collection. From the orange "Bewitched" standard vinyl to the exclusive silver nugget edition, these high-quality pressings deliver exceptional sound clarity. Expand your vinyl collection with limited edition releases and special box sets that showcase Laufey's unique jazz-influenced sound.
-  Updated: 2026-12-02T23:05:03Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 63
 - [New - May 2023](https://store.laufeymusic.com/collections/live-laugh-laufey)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:27:39Z
   Total Products: 5
 - [Home Page](https://store.laufeymusic.com/collections/home-page)
-  Updated: 2026-12-02T23:05:03Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 231
 - [Typical Of Me](https://store.laufeymusic.com/collections/typical-of-me)
-  Updated: 2026-11-27T16:49:24Z
+  Updated: 2026-12-10T21:05:38Z
   Total Products: 4
 - [Bewitched Album](https://store.laufeymusic.com/collections/albums)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:28:05Z
   Total Products: 17
 - [Bewitched Merch](https://store.laufeymusic.com/collections/bewitched)
-  Updated: 2026-11-19T21:01:10Z
+  Updated: 2026-12-10T21:27:41Z
   Total Products: 7
 - [Everything I Know About Love](https://store.laufeymusic.com/collections/everything-i-know-about-love)
-  Updated: 2026-12-02T23:05:03Z
+  Updated: 2026-12-10T21:28:05Z
   Total Products: 12
 - [Signature](https://store.laufeymusic.com/collections/signature)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:27:55Z
   Total Products: 20
 - [Bewitched Tour](https://store.laufeymusic.com/collections/bewitched-tour)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:27:55Z
   Total Products: 14
 - [Spooky Collection](https://store.laufeymusic.com/collections/spooky-collection)
-  Updated: 2026-11-24T12:12:23Z
+  Updated: 2026-12-10T21:05:39Z
   Total Products: 4
 - [Holiday](https://store.laufeymusic.com/collections/holiday)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 37
 - [Best Sellers](https://store.laufeymusic.com/collections/best-sellers)
-  Updated: 2026-12-02T23:05:03Z
-  Total Products: 319
+  Updated: 2026-12-10T21:49:27Z
+  Total Products: 320
 - [The Lauver Collection](https://store.laufeymusic.com/collections/the-valentine-collection)
-  Updated: 2026-12-02T23:05:03Z
+  Updated: 2026-12-10T21:27:46Z
   Total Products: 13
 - [Book Club Apparel](https://store.laufeymusic.com/collections/book-club-apparel)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:28:16Z
   Total Products: 9
 - [Book Club Accessories](https://store.laufeymusic.com/collections/book-club-accessories)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 25
 - [All Book Club Items](https://store.laufeymusic.com/collections/all-book-club-items): Discover exclusive Laufey Book Club accessories that celebrate your love of literature. From embroidered hats and totes to bookmarks and patches, these thoughtfully designed items showcase your bookish passion. Perfect for displaying your literary pride while connecting with fellow readers in Laufey's community.
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 34
 - [Bewitched: The Goddess Edition](https://store.laufeymusic.com/collections/bewitched-the-goddess-edition)
-  Updated: 2026-12-01T12:14:39Z
+  Updated: 2026-12-10T21:27:47Z
   Total Products: 5
 - [The Goddess Edition Merch](https://store.laufeymusic.com/collections/the-goddess-collection)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:28:05Z
   Total Products: 12
 - [A Matter of Time Apparel](https://store.laufeymusic.com/collections/the-goddess-tour-apparel)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:28:07Z
   Total Products: 9
 - [A Matter of Time Tour Collection](https://store.laufeymusic.com/collections/the-goddess-tour-collection)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:28:10Z
   Total Products: 26
 - [A Matter of Time Accessories](https://store.laufeymusic.com/collections/the-goddess-tour-accessories)
-  Updated: 2026-12-02T13:05:29Z
+  Updated: 2026-12-10T21:28:10Z
   Total Products: 16
 - [A Matter of Time Media](https://store.laufeymusic.com/collections/the-goddess-tour-media)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:28:02Z
   Total Products: 6
 - [Apparel](https://store.laufeymusic.com/collections/laufey-apparel)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 113
 - [Accessories](https://store.laufeymusic.com/collections/laufey-accessories)
-  Updated: 2026-12-02T13:05:32Z
-  Total Products: 107
+  Updated: 2026-12-10T21:49:27Z
+  Total Products: 108
 - [All Laufey Merch](https://store.laufeymusic.com/collections/all-laufey-merch)
-  Updated: 2026-12-02T23:05:03Z
-  Total Products: 326
+  Updated: 2026-12-10T21:49:27Z
+  Total Products: 327
 - [All The Goddess Edition](https://store.laufeymusic.com/collections/all-the-goddess-edition)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:27:50Z
   Total Products: 13
 - [More For You](https://store.laufeymusic.com/collections/more-for-you)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:28:06Z
   Total Products: 28
 - [Laufeyland](https://store.laufeymusic.com/collections/laufeyland): Discover exclusive Laufey merchandise that celebrates the artist's unique style. From comfortable apparel to must-have accessories, find official items that showcase your love for Laufey's music. Express your fandom with high-quality products designed for true fans. Shop now and join the Laufeyland community!
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:28:03Z
   Total Products: 9
 - [All Tour Merch](https://store.laufeymusic.com/collections/all-tour-merch)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:28:17Z
   Total Products: 52
 - [all but music](https://store.laufeymusic.com/collections/all-but-music)
-  Updated: 2026-12-02T13:05:32Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 256
 - [The Stormy Edition](https://store.laufeymusic.com/collections/the-stormy-edition)
-  Updated: 2026-11-24T12:12:23Z
+  Updated: 2026-12-10T21:05:40Z
   Total Products: 7
 - [A Very Laufey Holiday](https://store.laufeymusic.com/collections/a-very-laufey-holiday)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 37
 - [Sample ](https://store.laufeymusic.com/collections/sample-)
-  Updated: 2026-12-02T23:05:03Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 139
 - [Silver Lining](https://store.laufeymusic.com/collections/silver-lining)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:05:41Z
   Total Products: 3
 - [A Very Laufey Birthday](https://store.laufeymusic.com/collections/a-very-laufey-birthday)
-  Updated: 2026-12-02T13:05:33Z
-  Total Products: 32
+  Updated: 2026-12-10T21:28:24Z
+  Total Products: 33
 - [A Matter of Time Merch](https://store.laufeymusic.com/collections/a-matter-of-time-merch)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:05Z
   Total Products: 13
 - [A Matter of Time Music](https://store.laufeymusic.com/collections/a-matter-of-time-music)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:05Z
   Total Products: 15
 - [A Matter of Time: The Final Hour Fan Packs](https://store.laufeymusic.com/collections/a-matter-of-time-fan-packs)
-  Updated: 2026-10-23T16:55:21Z
+  Updated: 2026-12-10T21:05:41Z
   Total Products: 2
 - [A Matter of Time](https://store.laufeymusic.com/collections/a-matter-of-time)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:05Z
   Total Products: 35
 - [New Arrivals](https://store.laufeymusic.com/collections/new-arrivals)
-  Updated: 2026-12-02T23:05:03Z
-  Total Products: 376
+  Updated: 2026-12-10T21:49:27Z
+  Total Products: 377
 - [A Very Laufey Day](https://store.laufeymusic.com/collections/a-very-laufey-day)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 14
 - [Songbook Series](https://store.laufeymusic.com/collections/songbook-series)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:05Z
   Total Products: 4
 - [Tour Ensemble](https://store.laufeymusic.com/collections/tour-ensemble)
-  Updated: 2026-12-02T13:05:29Z
+  Updated: 2026-12-10T21:05:41Z
   Total Products: 4
 - [Laufey KS](https://store.laufeymusic.com/collections/laufey-ks)
-  Updated: 2026-12-02T13:05:29Z
+  Updated: 2026-12-10T21:05:41Z
   Total Products: 3
 - [City Posters](https://store.laufeymusic.com/collections/city-posters)
-  Updated: 2026-12-02T13:05:29Z
+  Updated: 2026-12-10T21:28:10Z
   Total Products: 7
 - [Holiday Bundle](https://store.laufeymusic.com/collections/holiday-bundle)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:05:42Z
   Total Products: 3
 - [Stocking Stuffers](https://store.laufeymusic.com/collections/stocking-stuffers)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:09Z
   Total Products: 16
 - [AMOT Tour Tees](https://store.laufeymusic.com/collections/amot-tour-tees)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:07Z
   Total Products: 7
 - [The Laufey Foundation Merch](https://store.laufeymusic.com/collections/the-laufey-foundation-merch)
-  Updated: 2026-12-02T15:24:52Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 9
 - [The Laufey Foundation Apparel](https://store.laufeymusic.com/collections/the-laufey-foundation-apparel)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:05:42Z
   Total Products: 3
 - [The Laufey Foundation Accessories](https://store.laufeymusic.com/collections/the-laufey-foundation-apparel-copy)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:05:42Z
   Total Products: 5
 - [Strawberry Matcha](https://store.laufeymusic.com/collections/strawberry-matcha)
-  Updated: 2026-12-02T23:05:03Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 13
 - [A Matter of Time: The Final Hour](https://store.laufeymusic.com/collections/a-matter-of-time-the-final-hour)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 21
 - [Madwoman](https://store.laufeymusic.com/collections/madwoman)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 8
 - [Fortnite x Laufey](https://store.laufeymusic.com/collections/fortnite-x-laufey)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:24Z
   Total Products: 3
 - [$15 & Below](https://store.laufeymusic.com/collections/15-below)
-  Updated: 2026-12-02T15:24:52Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 77
 - [$25 Tees](https://store.laufeymusic.com/collections/25-tees)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:28:24Z
   Total Products: 17
 - [](https://store.laufeymusic.com/collections/): Discounted merch items on the Laufey store.
-  Updated: 2026-12-02T13:05:33Z
-  Total Products: 32
+  Updated: 2026-12-10T21:28:24Z
+  Total Products: 33
 - [Merch Best Sellers](https://store.laufeymusic.com/collections/merch-best-sellers)
-  Updated: 2026-12-02T22:40:02Z
-  Total Products: 100
+  Updated: 2026-12-10T23:12:48Z
+  Total Products: 104
 - [New LBC Merch](https://store.laufeymusic.com/collections/new-lbc-merch)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:05:43Z
   Total Products: 6
 - [AVLH 2026](https://store.laufeymusic.com/collections/avlh-2026)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 14
 - [Holiday Tees](https://store.laufeymusic.com/collections/holiday-tees)
-  Updated: 2026-12-02T13:05:33Z
+  Updated: 2026-12-10T21:05:43Z
   Total Products: 3
 - [EG All Products - DO NOT EDIT](https://store.laufeymusic.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-02T23:05:03Z
-  Total Products: 381
+  Updated: 2026-12-10T21:49:27Z
+  Total Products: 382
 - [Reimagined Favorites](https://store.laufeymusic.com/collections/reimagined-favorites)
-  Updated: 2026-12-02T12:13:28Z
+  Updated: 2026-12-10T21:49:27Z
   Total Products: 5
 
 ## Store Pages
