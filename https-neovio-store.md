@@ -6,7 +6,7 @@
 - Timezone: Europe/Warsaw
 - Created At: 2026-10-14T22:38:07Z
 - Contact Email: motivationsbreaks@gmail.com
-- Updated At: 2026-12-03T00:19:46.208Z
+- Updated At: 2026-12-11T00:19:04.499Z
 
 ## Products
 
@@ -121,7 +121,7 @@
 ## Policies
 
 - [Privacy Policy](https://neovio.store/policies/privacy-policy)
-  Updated: 2026-10-30T16:47:59Z
+  Updated: 2026-12-09T08:11:03Z
 
 ## Optional
 
