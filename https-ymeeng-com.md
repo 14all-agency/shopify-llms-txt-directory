@@ -3,10 +3,10 @@
 - Domain: https://ymeeng.com
 - Locale: en
 - Currency: CNY
-- Timezone: America/Los_Angeles
+- Timezone: Asia/Shanghai
 - Created At: 2026-11-04T13:46:48Z
 - Contact Email: 261111286@qq.com
-- Updated At: 2026-12-03T01:52:01.937Z
+- Updated At: 2026-12-11T01:38:52.030Z
 
 ## Products
 
@@ -39,7 +39,7 @@
   Image: https://cdn.shopify.com/s/files/1/1064/8793/9355/files/IE-004-01.jpg?v=1794148500
   Price: ¥0.00 CNY
 - [Pegboard Retail Display Rack with Hooks | YANGMING](https://ymeeng.com/products/pegboard-retail-display-rack-with-hooks): Pegboard retail display rack with hooks and two shelves for flexible merchandising. Select a listed bay length and height and request a YANGMING quote.
-  Updated: 2026-11-18T22:49:30Z
+  Updated: 2026-12-04T04:05:02Z
   Vendor: Industrial Equipment
   Product Type: Retail Display Rack
   Availability: Available
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/1064/8793/9355/files/IE-010-01.jpg?v=1794148792
   Price: ¥0.00 CNY
 - [Pegboard Supermarket Display Shelving | YANGMING](https://ymeeng.com/products/pegboard-supermarket-display-shelving): Pegboard supermarket display shelving combines steel shelves with a display back panel in single- or double-sided layouts. Confirm bay dimensions with YANGMING.
-  Updated: 2026-11-18T22:50:10Z
+  Updated: 2026-12-05T04:28:54Z
   Vendor: Industrial Equipment
   Product Type: Retail Display Rack
   Availability: Available
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/1064/8793/9355/files/IE-014-01.jpg?v=1794148891
   Price: ¥0.00 CNY
 - [Modular Retail Gondola Shelving Run | YANGMING](https://ymeeng.com/products/modular-retail-gondola-shelving-run): Modular retail gondola shelving supports long single- or double-sided runs in multiple lengths and heights. Send your aisle plan to confirm the layout.
-  Updated: 2026-12-02T18:00:40Z
+  Updated: 2026-12-06T00:49:17Z
   Vendor: Industrial Equipment
   Product Type: Retail Shelving
   Availability: Available
@@ -360,10 +360,10 @@
   Updated: 2026-11-16T13:12:48Z
   Total Products: 50
 - [Supermarket & Retail Shelving](https://ymeeng.com/collections/supermarket-retail-shelving): Metal supermarket and retail shelving for grocery, convenience, pharmacy and specialty stores. Share aisle layout, bay size and finish to request a quote.
-  Updated: 2026-12-02T18:04:28Z
+  Updated: 2026-12-05T12:48:59Z
   Total Products: 12
 - [Retail Display Racks & Fixtures](https://ymeeng.com/collections/retail-display-racks-fixtures): Shop metal display racks for pegboard, hooks, baskets, checkout and crossbar merchandising. Share fixture dimensions for a YANGMING project quote.
-  Updated: 2026-11-18T08:23:51Z
+  Updated: 2026-12-03T16:05:09Z
   Total Products: 12
 - [Mobile Display Racks](https://ymeeng.com/collections/mobile-display-racks): Mobile retail display racks for snacks, beverages and flexible store layouts. Share footprint, shelf tiers and products to display to request a quote.
   Updated: 2026-11-18T08:23:51Z
@@ -392,24 +392,29 @@
     Updated: 2026-12-02T18:01:47Z
     Author: Nanyang Yangming Metal Products Co., Ltd.
     Tags: freight, import costs, shelving, warehouse shelving
+  - [China Gondola Shelving Buying Guide | YANGMING](https://ymeeng.com/blogs/新闻/china-gondola-shelving-buying-guide): China Gondola Shelving Buying Guide | YANGMING
+    Updated: 2026-12-05T12:49:23Z
+    Author: Nanyang Yangming Metal Products Co., Ltd.
 
 ## Store Pages
 
 - [Contact YANGMING](https://ymeeng.com/pages/contact): For product enquiries, include your product type, approximate quantity and destination country. Our team will review the details and follow up. Com...
   Updated: 2026-11-17T03:40:28Z
+- [您的隐私选项](https://ymeeng.com/pages/data-sharing-opt-out): 正如我们的隐私政策中所述，我们通过您与我们和我们网站的互动收集个人信息，包括使用 Cookie 和类似技术。我们还可能与第三方（包括广告合作伙伴）共享这些个人信息。我们这样做是为了在其他网站上展示更符合您兴趣的广告，以及出于我们隐私政策中概述的其他原因。 根据美国某些州的隐私法，基于您在不同网...
+  Updated: 2026-12-04T13:06:04Z
 - [OEM Metal Display Cabinets | YANGMING](https://ymeeng.com/pages/oem-custom-manufacturing): YANGMING offers OEM metal product manufacturing for warehouse racking and industrial shelving, supermarket shelving, stainless steel work tables, m...
-  Updated: 2026-12-02T18:01:18Z
+  Updated: 2026-12-04T17:56:17Z
 - [Small-Batch Wholesale](https://ymeeng.com/pages/wholesale): YANGMING accepts small-batch wholesale enquiries starting from 10 sets across our metal shelving and display-equipment range. The exact configurati...
   Updated: 2026-11-18T17:18:09Z
 - [Global Agent & Distributor Partnerships | YANGMING](https://ymeeng.com/pages/distributor-partners): YANGMING is seeking agents, distributors and project partners worldwide for our warehouse racking and supermarket shelving ranges. We welcome busin...
   Updated: 2026-11-18T17:18:09Z
 - [About YANGMING | Metal Shelving Manufacturer](https://ymeeng.com/pages/about-yangming): YANGMING is the English brand used by Nanyang Yangming Metal Products Co., Ltd., a metal products company based in Nanyang, Henan, China. We serve ...
-  Updated: 2026-11-17T03:40:28Z
+  Updated: 2026-12-04T16:52:42Z
 
 ## Policies
 
 - [Privacy Policy](https://ymeeng.com/policies/privacy-policy)
-  Updated: 2026-11-30T10:05:26Z
+  Updated: 2026-12-10T08:25:58Z
 
 ## Optional
 
