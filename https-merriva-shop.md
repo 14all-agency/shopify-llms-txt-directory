@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:25:43Z
 - Contact Email: gomezroseronald20012001@gmail.com
-- Updated At: 2026-12-03T01:43:52.191Z
+- Updated At: 2026-12-11T01:43:55.225Z
 
 ## Products
 
@@ -2071,21 +2071,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Irish-Hanging-Christmas-Tree-Ornaments-Velvet-Decoration-Set-4pcs-Gold-Thread-Celtic-Interlacing-Christmas-Luxurious-Collection_25e894c9-1a4d-4dd4-922c-ed110c59d199.85d6e026979f5d2050.jpg?v=1790357658
   Price: $77.61 USD
-- [Merriva™ Iron Snowflake Hanger, Decorative Hanging Ball](https://merriva.shop/products/iron-snowflake-hanger-decorative-hanging-ball-christmas-tree-ornaments-for-holiday-party-decorations-set-of-6-6-1x1-8x6-3): Shop the Iron Snowflake Hanger, Decorative Hanging Ball Chr by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:15Z
-  Vendor: Merriva™
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Iron-Snowflake-Hanger-Decorative-Hanging-Ball-Christmas-Tree-Ornaments-for-Holiday-Party-Decorations-Set-of-6-6-1-x1-8-x6-3_029e609b-5853-4fcd-8602-d39d3b98b7b9.e4045942e45e3439b063d2.jpg?v=1790357659
-  Price: $52.55 USD
-- [Merriva™ Italy Figural Scenery Ball Polish Glass](https://merriva.shop/products/italy-figural-scenery-ball-polish-glass-christmas-ornament-decoration-poland): Shop the Italy Figural Scenery Ball Polish Glass Christmas by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:15Z
-  Vendor: Merriva™
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Italy-Figural-Scenery-Ball-Polish-Glass-Christmas-Ornament-Decoration-Poland_995d0ea4-91e6-4e7b-9b6f-c1b3c2880cad.d98847ebb5985421643888b9a41a74fc.jpg?v=1790357661
-  Price: $69.95 USD
-[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjI1ODU3MiwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MjU4NTcyIn0%3D)
+[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjE2MDI2OCwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MTYwMjY4In0%3D)
 
 ## Collections
 
@@ -2207,6 +2193,15 @@
   - [How Merriva™ Lighted Blow Mold Dachshund Elevates Your Holiday Home Decor with Realistic Artificial Christmas Trees and Outdoor Holiday Lights](https://merriva.shop/blogs/news/how-merriva™-lighted-blow-mold-dachshund-elevates-your-holiday-home-decor-with-realistic-artificial-christmas-trees-and-outdoor-holiday-lights): How Merriva™ Lighted Blow Mold Dachshund Elevates Your Holiday Home Decor with Realistic Artificial Christmas Trees and Outdoor Holiday Lights
     Updated: 2026-12-02T11:03:13Z
     Author: Merriva
+  - [Create a Cozy Outdoor Wonderland with Merriva 24-inch Blow Mold Tree and Waterproof Christmas String Lights](https://merriva.shop/blogs/news/create-a-cozy-outdoor-wonderland-with-merriva-24-inch-blow-mold-tree-and-waterproof-christmas-string-lights): Create a Cozy Outdoor Wonderland with Merriva 24-inch Blow Mold Tree and Waterproof Christmas String Lights
+    Updated: 2026-12-07T11:02:27Z
+    Author: Merriva
+  - [Enhance Your Christmas Decorations with Merriva™ Shatterproof Ornaments: Perfect for Realistic Artificial Christmas Trees and Waterproof Outdoor Holiday Lights](https://merriva.shop/blogs/news/enhance-your-christmas-decorations-with-merriva™-shatterproof-ornaments-perfect-for-realistic-artificial-christmas-trees-and-waterproof-outdoor-holiday-lights): Enhance Your Christmas Decorations with Merriva™ Shatterproof Ornaments: Perfect for Realistic Artificial Christmas Trees and Waterproof Outdoor Holiday Lights
+    Updated: 2026-12-08T11:01:34Z
+    Author: Merriva
+  - [Master the Art of Holiday Decor with the DIY LED Nutcracker: A Unique Highlight Among Pre Lit Christmas Trees and Outdoor Holiday Lights](https://merriva.shop/blogs/news/master-the-art-of-holiday-decor-with-the-diy-led-nutcracker-a-unique-highlight-among-pre-lit-christmas-trees-and-outdoor-holiday-lights): Master the Art of Holiday Decor with the DIY LED Nutcracker: A Unique Highlight Among Pre Lit Christmas Trees and Outdoor Holiday Lights
+    Updated: 2026-12-09T11:03:18Z
+    Author: Merriva
 
 ## Store Pages
 
@@ -2220,7 +2215,7 @@
 ## Policies
 
 - [Privacy Policy](https://merriva.shop/policies/privacy-policy)
-  Updated: 2026-10-29T20:39:06Z
+  Updated: 2026-12-09T17:16:17Z
 - [Shipping Policy](https://merriva.shop/policies/shipping-policy)
   Updated: 2026-11-12T09:58:54Z
 - [Refund Policy](https://merriva.shop/policies/refund-policy)
