@@ -6,7 +6,7 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2026-09-09T03:23:48Z
 - Contact Email: Huziyi05@outlook.com
-- Updated At: 2026-12-03T00:59:05.542Z
+- Updated At: 2026-12-11T00:59:54.422Z
 
 ## Products
 
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_1_3e4e4801-c06e-4d21-89a9-cfc5e19b46d0.jpg?v=1795509524
   Price: $19.99 USD
 - [Punch Needle Alphabet Letter Bag Charm Kit | HONGYI](https://hongyistore.shop/products/diy-punch-needle-letter-charm-kit-makes-26-alphabet-keychains-bag-charms-beginner-punch-needle-craft-all-inclusive): 【Key  Points】 All 26 Letters A–Z — Green A, blue B, pink C, purple D, orange E, yellow F, and so on through Z. Every letter gets its own bright macaron color. Make a full alphabet set or pick your initials. Personalized Bag Charm — Each letter comes with a silver lobster clasp and keyring. Clip your initials onto your tote, backpack, purse, or keys for an instant personal touch. Perfect Gift Idea — Spell names, couple initials, bestie matching letters, team gifts, teacher appreciation, birthday surprises. Handmade initial charms mean way more than store-bought. Beginner-Friendly — Pre-printed letter outline on each fabric piece, plus an illustrated instruction booklet with a QR code for video tutorials. Simple letter shapes are ideal for first-time punch needle makers. Everything Included — Punch needle tool, embroidery hoop, multi-color yarn, pre-printed fabric, backing cloth, 26 sets of keychain hardware, and instructions. Open the box and start crafting. Premium Blend Yarn — 60% cotton + 40% polyester. Plush, fluffy loops create puffy, stuffed-looking letters that feel soft and squishy in your hand. 【What's In The Box】 表格 🔧 Tool 🧶 Material 🔑 Accessory Punch needle tool Pre-printed letter fabric Lobster clasp + keyring Embroidery hoop Multi-color yarn set Backing cloth Threader Printed color guide Instruction booklet (with video QR) 【You'll Need At Home】 ✂️ Scissors ✏️ A pencil 🔫 Fabric glue or hot glue gun 【Pain Points Solved】 Want a personalized bag charm → Make your own initial letters Looking for meaningful gifts → Spell names, couple initials, bestie sets Tired of buying supplies separately → One complete kit with everything Worried you're not crafty enough → Pre-printed simple letter shapes + video tutorials 【Materials & Craft】 Yarn: 60% Cotton + 40% Polyester blend, plush and soft Fabric: Pre-printed letter outline cloth Tools: Punch needle + embroidery hoop Hardware: Silver lobster clasp + keyring All the letters are 7.5cm tall. 【Target Audience】 Punch needle beginners People who love personalized accessories Gift shoppers (couples, besties, teachers, birthdays) Etsy / small business sellers looking for a trending product Students who want to customize bags and backpacks
-  Updated: 2026-11-24T20:36:30Z
+  Updated: 2026-12-05T16:14:52Z
   Vendor: HONGYI
   Product Type: 
   Availability: Available
@@ -300,7 +300,7 @@
   Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/4f17c287-04d1-4175-a55e-cf023ed092f9.jpg?v=1791994774
   Price: $29.90 USD
 - [Cute Strawberry Punch Needle Coaster Kit | HONGYI](https://hongyistore.shop/products/cute-strawberry-punch-needle-coaster-kawaii-fruit-embroidery-cup-mat-with-soft-plush-texture-handmade-mug-coaster-for-coffee-table-decor-sweet-home-decor-gift-for-women-teens-and-adults): 【Key  Points】 Adorable Strawberry Shape — A plump red strawberry with a green leafy top and tiny cream seed dots. Looks like a real strawberry plucked from the garden. Cute Kitchen & Desk Decor — Rest your coffee mug on a fuzzy strawberry every morning. It's playful, photogenic, and brings a fresh pop of color to your space. Beginner-Friendly — Pre-printed strawberry outline on monk's cloth, plus an illustrated instruction booklet with a color guide. Simple shapes and few colors, ideal for first-time punch needle makers. Everything Included — Wooden-handle punch needle, embroidery hoop, multi-color yarn set, pre-printed fabric, backing cloth, and instructions. Open the box and start crafting. Premium Blend Yarn — 60% cotton + 40% polyester. Plush, soft loops create a fluffy, velvety texture that feels cozy under your mug. Practical & Fun — The finished coaster protects your table from hot mugs and condensation rings while making every coffee break feel a little sweeter. 【What's In The Box】 表格 🔧 Tool 🧶 Material 📄 Accessory Wooden-handle punch needle Pre-printed monk's cloth Illustrated instruction booklet (color guide) Embroidery hoop Multi-color yarn set (on bobbins) — — Backing cloth / felt — 【You'll Need At Home】 ✂️ Scissors ✏️ A pencil 🔫 Fabric glue or hot glue gun 【Pain Points Solved】 Want a cute, unique coaster → Make your own fuzzy strawberry version Looking for an easy first punch needle project → Simple shape, few colors, fast to finish Tired of plain boring coasters → Food-themed art for your kitchen or desk Need a sweet gift for a fruit or food lover → Handmade strawberry coaster 【Materials & Craft】 Yarn: 60% Cotton + 40% Polyester blend, plush and soft Fabric: Pre-printed monk's cloth (strawberry outline) Tools: Wooden-handle punch needle + embroidery hoop 【Target Audience】 Punch needle beginners Fruit / strawberry lovers People wanting cute, food-themed kitchen or desk decor Crafters looking for a quick, satisfying small project Gift shoppers looking for a sweet, unique present
-  Updated: 2026-11-21T20:49:36Z
+  Updated: 2026-12-05T16:14:28Z
   Vendor: HONGYI
   Product Type: 
   Availability: Available
@@ -328,7 +328,7 @@
   Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_1_bd458755-23fe-401e-8d2e-b7fa8d8a423f.jpg?v=1795407640
   Price: $25.90 USD
 - [DIY Punch Needle Refrigerator Magnet Kit | HONGYI](https://hongyistore.shop/products/punch-needle-refrigerator-magnets-cute-handmade-style-car-bow-rainbow-cat-and-monstera-leaf-magnetic-decorations-colorful-tufted-yarn-fridge-magnets-for-kitchen-home-decor-cute-gifts-for-craft-lovers): DIY Punch Needle Kit – Cute Shaped Refrigerator Magnet Craft Set for Beginners Bring creativity and charm to your kitchen with this DIY Punch Needle Refrigerator Magnet Kit! Featuring a variety of adorable shapes, including a car, bow, rainbow, cat, and monstera leaf, this craft kit lets you create colorful, textured decorations with a unique handmade look. Perfect for beginners, DIY enthusiasts, and craft lovers, it offers a fun and rewarding way to explore punch needle embroidery. Multiple Cute Designs: Create charming refrigerator magnets inspired by playful everyday objects, cute animals, colorful rainbows, and botanical elements. The variety of shapes and colors makes it easy to add personality to your refrigerator, magnetic board, or other suitable magnetic surfaces. Beginner-Friendly DIY Craft: Discover the fun of punch needle embroidery with an engaging hands-on project. This kit is suitable for beginners who want to learn a new craft, practice their creative skills, and enjoy a relaxing activity at home. Complete Craft Kit: Includes the essential accessories needed for the project, making it convenient to get started without purchasing additional basic crafting supplies separately. Please refer to the product images and package contents for the exact items included. Cotton-Polyester Yarn Blend: The yarn is made from 60% cotton and 40% polyester, providing a versatile material for creating colorful designs with a soft, raised, tufted texture and a cozy handmade appearance. Fun Home Decor and Handmade Gifts: Display your finished creations on refrigerators, magnetic boards, or other compatible metal surfaces. These cute DIY decorations also make thoughtful handmade gifts for birthdays, holidays, craft lovers, friends, and family. Product Details: Product Type: DIY Punch Needle Craft Kit Design Style: Multiple Cute Shapes Craft Technique: Punch Needle Embroidery Yarn Composition: 60% Cotton, 40% Polyester Skill Level: Beginner-Friendly Intended Use: DIY Crafts, Refrigerator Magnets, Kitchen Decor, Handmade Gifts Enjoy the satisfaction of making your own colorful punch needle decorations with this creative DIY craft kit. Whether you're trying punch needle embroidery for the first time or looking for a fun handmade project, this set is a delightful way to turn yarn into charming everyday decor!
-  Updated: 2026-11-22T15:07:06Z
+  Updated: 2026-12-05T16:12:49Z
   Vendor: HONGYI
   Product Type: 
   Availability: Available
@@ -354,7 +354,7 @@
     Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/11_d56fde00-996a-40f6-908c-b7bb845474af.png?v=1792596942
     Price: $24.90 USD
 - [DIY Punch Needle Cat Butt Coaster Kit for Beginners | HONGYI](https://hongyistore.shop/products/punch-needle-cat-butt-coasters-cute-cat-paw-shaped-yarn-mug-rugs-handmade-style-tufted-drink-coasters-for-coffee-cups-and-tea-mugs-kawaii-cat-lover-gifts-fun-home-and-desk-decor): DIY Punch Needle Kit – Cute Cat Butt Coaster Craft Set for Beginners Add a touch of feline charm to your coffee breaks with this DIY Punch Needle Kit! Featuring adorable cat-inspired coaster designs with cute paw details, this creative craft set lets you make unique, textured coasters with a playful handmade look. Perfect for cat lovers, beginners, and DIY enthusiasts, it combines creative fun with charming home accessories. Cute Cat-Inspired Designs: Create adorable cat butt-shaped coasters featuring rounded silhouettes and sweet paw-print details. The playful designs and colorful yarn textures bring personality to your coffee table, desk, or craft space, making them especially appealing to cat lovers. Beginner-Friendly Punch Needle Craft: Explore the fun of punch needle embroidery with an engaging hands-on project. Whether you're new to needle crafts or already enjoy DIY activities, this kit offers an enjoyable way to practice your skills, express your creativity, and make something special with your own hands. Complete DIY Craft Kit: Includes the essential accessories needed for the project, making it convenient to begin crafting without purchasing additional basic supplies separately. Please refer to the product images and package contents for the exact items included. Soft Textured Cotton-Polyester Yarn: The yarn is made from 60% cotton and 40% polyester, creating a distinctive raised, tufted texture for your finished punch needle designs. The colorful yarn gives each coaster a cozy, handmade appearance. Functional and Decorative Coasters: Use your finished creations as decorative mats for mugs and cups on coffee tables, desks, or bedside tables. Their playful cat-inspired designs also make thoughtful handmade gifts for birthdays, holidays, housewarmings, and cat lovers. Product Details: Product Type: DIY Punch Needle Coaster Kit Design: Cat Butt and Paw-Inspired Shapes Craft Technique: Punch Needle Embroidery Yarn Composition: 60% Cotton, 40% Polyester Skill Level: Beginner-Friendly Intended Use: DIY Crafts, Decorative Coasters, Handmade Gifts Enjoy a relaxing crafting experience and create adorable cat-inspired coasters with this beginner-friendly punch needle kit. It is a fun choice for anyone who loves cats, creative hobbies, and unique handmade home decor!
-  Updated: 2026-11-21T09:29:56Z
+  Updated: 2026-12-05T16:12:28Z
   Vendor: HONGYI
   Product Type: 
   Availability: Available
@@ -510,11 +510,11 @@
   Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_1_56044e5a-9b1c-4b30-8051-a13ebfb92293.jpg?v=1795541490
   Price: $31.80 USD
 - [DIY Punch Needle Coaster Kit, Cute Gray Cat Embroidery Set for Beginners with Video Tutorial](https://hongyistore.shop/products/diy-punch-needle-coaster-kit-cute-gray-cat-embroidery-set-for-beginners-with-video-tutorial): DIY Punch Needle Kit – Cute Cat Shaped Coaster Embroidery Craft Kit for Beginners Adorable Cat Design: Create a charming handmade coaster with this cute cat-shaped punch needle kit. Featuring a sweet gray kitten face with adorable ears, expressive eyes, and a lovely little nose, this playful design is perfect for cat lovers and adds a cozy touch to your home. Beginner-Friendly Craft Kit: Whether you are new to punch needle embroidery or an experienced DIY enthusiast, this craft kit offers a fun and relaxing creative experience. Follow the included pattern and instructions to gradually create your own adorable handmade cat coaster. Complete DIY Supplies: This all-in-one punch needle kit includes the essential accessories needed to start your crafting project. No need to purchase additional basic supplies, making it a convenient choice for beginners and craft lovers. Soft Yarn Material: The yarn is made of 60% cotton and 40% polyester, creating a soft, fluffy, and textured finish. The punch needle technique gives the finished cat coaster a beautiful raised surface and a cozy handmade appearance. Practical & Creative Gift Idea: Once completed, this cute cat-shaped coaster can be used to place coffee cups, tea mugs, and other beverages while adding a playful decorative touch to your desk, coffee table, or workspace. It also makes a thoughtful handmade gift for cat lovers, friends, family, and DIY craft enthusiasts on birthdays and holidays.
-  Updated: 2026-11-25T08:59:06Z
+  Updated: 2026-12-03T23:10:09Z
   Vendor: HONGYI
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_7.jpg?v=1795595907
+  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_46af306c-5262-4dc4-875e-899c99b11aaf.jpg?v=1795595907
   Price: $19.90 USD
 - [DIY Punch Needle Keychain Kit, 3 Pack Heart Bag Charms Craft Set for Beginners](https://hongyistore.shop/products/diy-punch-needle-keychain-kit-3-pack-heart-bag-charms-craft-set-for-beginners): DIY Punch Needle Kit – Heart Shaped Bag Charm Embroidery Craft Kit for Beginners Cute Heart Design: Create your own adorable heart-shaped bag charm with this DIY punch needle embroidery kit. The lovely heart design adds a sweet and personalized touch to backpacks, handbags, purses, keychains, and other everyday accessories. Make a unique handmade decoration that reflects your personal style. Beginner-Friendly Craft Experience: Perfect for beginners, craft lovers, and DIY enthusiasts, this punch needle kit offers a fun and relaxing way to explore needle embroidery. Follow the included pattern and instructions to gradually create your own beautiful heart-shaped accessory while enjoying a rewarding handmade experience. Complete DIY Craft Supplies: This all-in-one punch needle kit includes the essential accessories needed to complete your crafting project. No need to purchase additional basic supplies, making it convenient for beginners and experienced embroidery enthusiasts alike. Soft and Textured Yarn: The yarn is made of 60% cotton and 40% polyester, providing a soft texture and a beautiful fluffy finish. The punch needle technique creates a raised, dimensional surface that gives your finished heart bag charm a cozy handmade appearance. Personalized Accessories & Gift Idea: Once completed, your handmade heart charm can be attached to backpacks, handbags, purses, or keys as a cute decorative accessory. It also makes a thoughtful handmade gift for friends, family, craft enthusiasts, and anyone who loves personalized accessories. Perfect for birthdays, holidays, and creative DIY activities.
   Updated: 2026-11-29T15:50:12Z
@@ -524,11 +524,11 @@
   Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_2_cb4350e3-4b94-4fd4-9285-e983671fb8bc.jpg?v=1795966948
   Price: $30.99 USD
 - [DIY Punch Needle Coaster Kit, Cute Cherry Embroidery Craft Set for Beginners](https://hongyistore.shop/products/diy-punch-needle-coaster-kit-cute-cherry-embroidery-craft-set-for-beginners): DIY Punch Needle Kit – 2 Cherry Pattern Punch Needle Coaster Designs, Complete Beginner Embroidery Craft Kit, Cute DIY Yarn Art Set for Adults, Creative Handmade Home Decor Gift Product Description 🍒 Cute Cherry Design: Create adorable handmade coasters with this charming cherry-themed punch needle kit! Featuring two individual cherry designs in lovely blue and pink color combinations, these cute patterns add a playful and colorful touch to your coffee table, desk, or home decor. 🧶 Complete All-in-One Kit: Everything you need to get started is included in one convenient package. No need to purchase additional basic supplies separately. Enjoy a complete DIY crafting experience from start to finish. ✨ Beginner-Friendly Craft Project: Designed for beginners and craft enthusiasts, this punch needle embroidery kit makes it easy to explore the fun of yarn crafting. Follow the pattern and practice your punch needle technique while creating your own textured handmade coasters. 🌿 Soft and Textured Yarn: The included yarn is made of 60% cotton and 40% polyester, creating a lovely textured finish with a cozy, plush appearance. The colorful yarn brings the cherry patterns to life and makes each finished coaster a charming handmade creation. 🎁 Creative Gift Idea: A delightful DIY craft activity for adults, teens, and embroidery lovers. Perfect for birthdays, Christmas, holidays, or anyone who enjoys handmade projects and creative hobbies. The finished cherry coasters also make cute decorative accents for your home. Package Contents: Complete punch needle coaster DIY kit with the necessary crafting accessories. Two individual cherry pattern design options are available. Please refer to the selected product variant for the exact package contents.
-  Updated: 2026-11-29T15:59:16Z
+  Updated: 2026-12-05T16:10:23Z
   Vendor: HONGYI
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/def0a3c3-7458-4fe3-9c8c-c20ff1184b62.jpg?v=1795967729
+  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/b637ff42-05c5-484e-aef8-3f4a86d6a692.jpg?v=1795967529
   - [Blue](https://hongyistore.shop/products/diy-punch-needle-coaster-kit-cute-cherry-embroidery-craft-set-for-beginners?variant=68224676102446)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/def0a3c3-7458-4fe3-9c8c-c20ff1184b62.jpg?v=1795967729
@@ -537,12 +537,26 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/37400fef-7cf5-45f3-bf83-ba161bed6944.jpg?v=1795967741
     Price: $19.90 USD
+- [DIY Punch Needle Coaster Kit, Valentine's Day Heart Hug Embroidery Set for Beginners](https://hongyistore.shop/products/diy-punch-needle-coaster-kit-valentines-day-heart-hug-embroidery-set-for-beginners): Product Description DIY Punch Needle Coaster Kit – Heart Hug Design Craft Set Create something special with this adorable Heart Hug Punch Needle Coaster Kit! Featuring a sweet hugging hearts design in vibrant red and pink colors, this DIY embroidery kit lets you turn colorful yarn into a charming handmade coaster. Perfect for beginners, craft lovers, and anyone who enjoys relaxing creative activities. Complete Punch Needle Kit – Everything Included This all-in-one punch needle kit comes with the essential accessories needed to start your DIY project. No need to purchase additional tools or supplies separately. Simply follow the instructions and enjoy the fun of creating your own textured heart-shaped coaster. Beginner-Friendly Crafting Experience Designed for beginners and experienced craft enthusiasts alike, this punch needle embroidery kit offers an enjoyable and approachable way to explore needle punching. Follow the pattern and create your own lovely handmade piece while developing your crafting skills. Soft and Colorful Yarn The included yarn is made of 60% cotton and 40% polyester, offering a comfortable crafting experience with beautiful colors and a fluffy, textured finish. The red and pink heart hug pattern adds a sweet and cozy touch to your finished coaster. Creative Gift for Craft Lovers This heart-themed punch needle kit makes a thoughtful gift for birthdays, Valentine's Day, Christmas, Mother's Day, or other special occasions. It is a fun DIY activity for adults, teens, friends, and family members who love handmade crafts. Make It, Enjoy It, Display It! Enjoy the satisfaction of creating your own handmade heart hug coaster. Use your finished project as a cute drink coaster or a decorative handmade accent for your home, desk, or coffee table.
+  Updated: 2026-12-03T11:15:56Z
+  Vendor: HONGYI
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_1_ee2710b1-74d9-43dd-9b3c-4be75a9a2bf7.jpg?v=1796296398
+  Price: $19.90 USD
+- [DIY Punch Needle Wall Hanging Kit, Valentine's Day Heart Embroidery Craft Set for Beginners](https://hongyistore.shop/products/diy-punch-needle-wall-hanging-kit-valentines-day-heart-embroidery-craft-set-for-beginners): Product Description DIY Punch Needle Kit – Pink Heart Wall Hanging Embroidery Craft Set Create a beautiful piece of handmade art with this charming Pink Heart Punch Needle Kit! Featuring a vibrant pink heart surrounded by a lovely sunburst pattern, this DIY embroidery kit combines soft colors and a cozy textured finish to create an eye-catching wall decoration. Enjoy the satisfaction of making your own unique home decor with this fun and relaxing needle punch craft project. Complete All-Inclusive Punch Needle Kit Everything you need to start your punch needle project is included in one convenient kit. It comes with the essential crafting accessories, yarn, and pre-printed fabric, so there is no need to purchase additional supplies separately. Unpack your kit and enjoy your creative journey. Beginner-Friendly DIY Craft Project Whether you are new to punch needle embroidery or an experienced craft enthusiast, this kit offers an enjoyable creative experience. The pre-printed pattern helps guide your stitching, making it easier to follow the heart and sunburst design while developing your needle punching skills. Soft and Colorful Yarn The included yarn is made of 60% cotton and 40% polyester, creating a lovely textured finish with a soft, fluffy appearance. The combination of pink and cream colors gives the finished wall art a warm, sweet, and modern aesthetic. Charming Home Wall Decoration Once completed, your handmade punch needle artwork can be displayed in your bedroom, living room, craft room, dorm room, or creative workspace. The heart and sunburst design adds a cozy decorative touch to your home and makes a lovely accent for Valentine's Day or everyday decor. Thoughtful Gift for Craft Lovers This DIY punch needle embroidery kit makes a thoughtful gift for birthdays, Valentine's Day, Christmas, Mother's Day, or other special occasions. Perfect for adults, teens, beginners, and anyone who enjoys embroidery, needlework, and creative handmade projects. Create Your Own Handmade Masterpiece! Enjoy a relaxing crafting activity, explore your creativity, and turn colorful yarn into a beautiful piece of heart-themed wall art. Make it yourself or share the fun of DIY crafting with family and friends!
+  Updated: 2026-12-06T16:40:56Z
+  Vendor: HONGYI
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/unnamed_1_d9eabb1f-9418-4e18-a217-42a659864c68.jpg?v=1796574299
+  Price: $31.80 USD
 
 ## Collections
 
 - [DIY coaster](https://hongyistore.shop/collections/杯垫): Each coaster is stitched by hand, one stitch at a time, using soft cotton thread. There is no machinery, no mass production—only the slow, delightful rhythm of craftsmanship felt right at your fingertips.
-  Updated: 2026-11-14T07:34:17Z
-  Total Products: 15
+  Updated: 2026-12-06T16:30:38Z
+  Total Products: 18
 - [DIY gift](https://hongyistore.shop/collections/diy套件): Wide range of styles to choose from
   Updated: 2026-11-05T11:21:18Z
   Total Products: 3
@@ -559,8 +573,8 @@
   Updated: 2026-11-14T07:33:01Z
   Total Products: 1
 - [DIY Wall paintings](https://hongyistore.shop/collections/diy-wall-paintings)
-  Updated: 2026-11-24T17:33:49Z
-  Total Products: 5
+  Updated: 2026-12-06T16:30:10Z
+  Total Products: 6
 - [DIY Refrigerator sticker](https://hongyistore.shop/collections/diy-refrigerator-sticker)
   Updated: 2026-11-23T12:16:38Z
   Total Products: 1
@@ -628,6 +642,15 @@
   - [Creating Personalized Style with a Novice-Friendly Punch Needle Kit for Letter Bag Pendants](https://hongyistore.shop/blogs/新闻/creating-personalized-style-with-a-novice-friendly-punch-needle-kit-for-letter-bag-pendants): Creating Personalized Style with a Novice-Friendly Punch Needle Kit for Letter Bag Pendants
     Updated: 2026-12-02T08:01:54Z
     Author: HONGYI
+  - [Craft Adorable Decor with a Punch Needle Kit Featuring a Kawaii Cat Design for Every Room](https://hongyistore.shop/blogs/新闻/craft-adorable-decor-with-a-punch-needle-kit-featuring-a-kawaii-cat-design-for-every-room): Craft Adorable Decor with a Punch Needle Kit Featuring a Kawaii Cat Design for Every Room
+    Updated: 2026-12-05T08:00:34Z
+    Author: HONGYI
+  - [How to Create Trendy Coasters with a Beginner-Friendly Punch Needle Kit](https://hongyistore.shop/blogs/新闻/how-to-create-trendy-coasters-with-a-beginner-friendly-punch-needle-kit): How to Create Trendy Coasters with a Beginner-Friendly Punch Needle Kit
+    Updated: 2026-12-07T08:01:27Z
+    Author: HONGYI
+  - [Punch Needle Kit Fun](https://hongyistore.shop/blogs/新闻/punch-needle-kit-fun): Punch Needle Kit Fun
+    Updated: 2026-12-09T08:01:54Z
+    Author: HONGYI
 
 ## Store Pages
 
@@ -637,7 +660,7 @@
 ## Policies
 
 - [Privacy Policy](https://hongyistore.shop/policies/privacy-policy)
-  Updated: 2026-10-30T10:09:39Z
+  Updated: 2026-12-09T15:20:45Z
 - [Shipping Policy](https://hongyistore.shop/policies/shipping-policy)
   Updated: 2026-10-23T04:10:36Z
 - [Refund Policy](https://hongyistore.shop/policies/refund-policy)
