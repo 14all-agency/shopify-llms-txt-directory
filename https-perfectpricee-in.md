@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-09-02T17:03:29Z
 - Contact Email: info@perfectpricee.in
-- Updated At: 2026-12-03T01:32:23.916Z
+- Updated At: 2026-12-11T00:56:52.792Z
 
 ## Products
 
@@ -1768,7 +1768,7 @@
 ## Policies
 
 - [Privacy Policy](https://perfectpricee.in/policies/privacy-policy)
-  Updated: 2026-10-31T02:29:31Z
+  Updated: 2026-12-09T17:15:57Z
 - [Shipping Policy](https://perfectpricee.in/policies/shipping-policy)
   Updated: 2026-09-24T18:09:50Z
 - [Refund Policy](https://perfectpricee.in/policies/refund-policy)
