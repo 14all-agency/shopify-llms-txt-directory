@@ -9,7 +9,7 @@
 - Created At: 2025-09-09T10:58:51Z
 - Contact Email: sales@qldecor.com
 - Contact Phone: +48572008079
-- Updated At: 2026-12-04T01:14:19.692Z
+- Updated At: 2026-12-11T01:18:58.706Z
 
 ## Products
 
@@ -49,7 +49,7 @@
   Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/4888727211.jpg?v=1767348849
   Price: 384,00 zł PLN
 - [Rovere Antico – front WoodSense ciemny dąb | QLdecor](https://qldecor.shop/products/rovere-antico): Front ROVERE ANTICO WS090074LTekstura inspirowana ciemnym drewnem dębowym. Intensywny, wyraźny rysunek usłojenia podkreśla charakter frontu. Struktura drewna, uwypuklona ciemnobrązowymi przebarwieniami, jest dobrze widoczna i wyczuwalna pod dłonią. Precyzja odwzorowania sprawia, że front sprawdza się w projektach mebli wysokiej jakości.Dane techniczne:Powierzchnia: drewnopodobna, łudząco przypominająca fornirKolor: Ciemny brązGrubość płyty: 18 mmGrubość powłoki melaminowej: 0,18 mmMelamina o gramaturze: 90-110 g/m²UWAGA: KOLORY WIDOCZNE NA ZDJĘCIACH MOGĄ NIEZNACZNIE RÓŻNIĆ SIĘ OD RZECZYWISTYCH KOLORÓW PRODUKTUInformacje dotyczące oferty: Oferta dotyczy wyłącznie frontu o powierzchni 1 m². Potrzebujesz innego rozmiaru? Wykonujemy również fronty na wymiar, dopasowane do mebli na zamówienie. Napisz do nas na adres design@qldecor.com – przygotujemy indywidualną ofertę specjalnie dla Ciebie. Cena obejmuje pakowanie i oklejanie. Nasze fronty są dwustronne i oklejone z każdej strony.
-  Updated: 2026-11-18T03:27:31Z
+  Updated: 2026-12-04T01:14:31Z
   Vendor: QLdecor
   Product Type: WoodSense
   Availability: Available
@@ -77,14 +77,14 @@
   Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/4888413163.jpg?v=1767348849
   Price: 355,00 zł PLN
 - [Olio Dorato – front WoodSense kremowy buk | QLdecor](https://qldecor.shop/products/olio-dorato): Front OLIO DORATO WS0073Z1MTekstura inspirowana drewnem bukowym. Na powierzchni bardzo dobrze widoczne, naturalne usłojenie, a delikatna struktura drewna jest widoczna i wyczuwalna pod dłonią. Precyzja odwzorowania sprawia, że front sprawdza się w projektach mebli wysokiej jakości.Dane techniczne:Powierzchnia: drewnopodobna, łudząco przypominająca fornirKolor: Kremowy brązGrubość płyty: 18 mmGrubość powłoki melaminowej: 0,18 mmMelamina o gramaturze: 90-110 g/m²UWAGA: KOLORY WIDOCZNE NA ZDJĘCIACH MOGĄ NIEZNACZNIE RÓŻNIĆ SIĘ OD RZECZYWISTYCH KOLORÓW PRODUKTUInformacje dotyczące oferty: Oferta dotyczy wyłącznie frontu o powierzchni 1 m². Potrzebujesz innego rozmiaru? Wykonujemy również fronty na wymiar, dopasowane do mebli na zamówienie. Napisz do nas na adres design@qldecor.com – przygotujemy indywidualną ofertę specjalnie dla Ciebie. Cena obejmuje pakowanie i oklejanie. Nasze fronty są dwustronne i oklejone z każdej strony.
-  Updated: 2026-11-18T02:54:30Z
+  Updated: 2026-12-04T01:14:37Z
   Vendor: QLdecor
   Product Type: WoodSense
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/4888641833.jpg?v=1767348849
   Price: 355,00 zł PLN
 - [Tartufo – front WoodSense szarobrązowy dąb | QLdecor](https://qldecor.shop/products/tartufo): Front TARTUFO Brąz WS0068Z3MTekstura inspirowana naturalnym drewnem dębu. Intensywny, wyraźny rysunek usłojenia podkreśla charakter frontu. Struktura drewna, uwypuklona brązowymi przebarwieniami, jest dobrze widoczna i wyczuwalna pod dłonią. Precyzja odwzorowania sprawia, że front sprawdza się w projektach mebli wysokiej jakości.Dane techniczne:Powierzchnia: drewnopodobna, łudząco przypominająca fornirKolor: Szary brązGrubość płyty: 18 mmGrubość powłoki melaminowej: 0,18 mmMelamina o gramaturze: 90-110 g/m²UWAGA: KOLORY WIDOCZNE NA ZDJĘCIACH MOGĄ NIEZNACZNIE RÓŻNIĆ SIĘ OD RZECZYWISTYCH KOLORÓW PRODUKTUInformacje dotyczące oferty: Oferta dotyczy wyłącznie frontu o powierzchni 1 m². Potrzebujesz innego rozmiaru? Wykonujemy również fronty na wymiar, dopasowane do mebli na zamówienie. Napisz do nas na adres design@qldecor.com – przygotujemy indywidualną ofertę specjalnie dla Ciebie. Cena obejmuje pakowanie i oklejanie. Nasze fronty są dwustronne i oklejone z każdej strony.
-  Updated: 2026-11-18T03:27:29Z
+  Updated: 2026-12-04T01:14:34Z
   Vendor: QLdecor
   Product Type: WoodSense
   Availability: Available
@@ -112,7 +112,7 @@
   Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/4888712502.jpg?v=1767348849
   Price: 355,00 zł PLN
 - [Stella – front WoodSense bielone drewno | QLdecor](https://qldecor.shop/products/stella): Front biały STELLA WS004801MTekstura inspirowana postarzanym, bielonym drewnem. Na powierzchni widoczne jest szare usłojenie, a prosta struktura drewna jest widoczna i wyczuwalna pod dłonią. Precyzja odwzorowania sprawia, że front sprawdza się w projektach mebli najwyższej jakości.Dane techniczne:Powierzchnia: drewnopodobna, łudząco przypominająca fornirKolor: BiałyGrubość płyty: 18 mmGrubość powłoki melaminowej: 0,18 mmMelamina o gramaturze: 90-110 g/m²UWAGA: KOLORY WIDOCZNE NA ZDJĘCIACH MOGĄ NIEZNACZNIE RÓŻNIĆ SIĘ OD RZECZYWISTYCH KOLORÓW PRODUKTUInformacje dotyczące oferty: Oferta dotyczy wyłącznie frontu o powierzchni 1 m². Potrzebujesz innego rozmiaru? Wykonujemy również fronty na wymiar, dopasowane do mebli na zamówienie. Napisz do nas na adres design@qldecor.com – przygotujemy indywidualną ofertę specjalnie dla Ciebie. Cena obejmuje pakowanie i oklejanie. Nasze fronty są dwustronne i oklejone z każdej strony.
-  Updated: 2026-11-18T03:27:59Z
+  Updated: 2026-12-04T01:14:35Z
   Vendor: QLdecor
   Product Type: WoodSense
   Availability: Available
@@ -140,7 +140,7 @@
   Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/4888481696.jpg?v=1767348849
   Price: 355,00 zł PLN
 - [Rovere – front WoodSense naturalny dąb | QLdecor](https://qldecor.shop/products/rovere): Front ROVERE Brąz WS0021Z3MTekstura inspirowana naturalnym drewnem dębowym. Intensywny, wyraźny rysunek usłojenia podkreśla charakter frontu. Struktura drewna, uwypuklona brązowymi przebarwieniami, jest dobrze widoczna i wyczuwalna pod dłonią. Precyzja odwzorowania sprawia, że front idealnie nadaje się do projektów mebli najwyższej jakości.Dane techniczne:Powierzchnia: drewnopodobna, łudząco przypominająca fornirKolor: BrązGrubość płyty: 18 mmGrubość powłoki melaminowej: 0,18 mmMelamina o gramaturze: 90-110 g/m²UWAGA: KOLORY WIDOCZNE NA ZDJĘCIACH MOGĄ NIEZNACZNIE RÓŻNIĆ SIĘ OD RZECZYWISTYCH KOLORÓW PRODUKTUInformacje dotyczące oferty: Oferta dotyczy wyłącznie frontu o powierzchni 1 m². Potrzebujesz innego rozmiaru? Wykonujemy również fronty na wymiar, dopasowane do mebli na zamówienie. Napisz do nas na adres design@qldecor.com – przygotujemy indywidualną ofertę specjalnie dla Ciebie. Cena obejmuje pakowanie i oklejanie. Nasze fronty są dwustronne i oklejone z każdej strony.
-  Updated: 2026-11-18T03:27:59Z
+  Updated: 2026-12-04T01:14:39Z
   Vendor: QLdecor
   Product Type: WoodSense
   Availability: Available
@@ -154,7 +154,7 @@
   Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/4888722334.jpg?v=1767348849
   Price: 355,00 zł PLN
 - [Velluto – front WoodSense szara tkanina | QLdecor](https://qldecor.shop/products/velluto): Front VELLUTO Materiał WS000502MPłyta pokryta powłoką inspirowaną strukturą tkaniny, o drobnej fakturze, w kolorze szarym. Wysoka jakość materiału zapewnia trwałość i elegancki wygląd, odpowiedni dla ekskluzywnych projektów.Dane techniczne:Powierzchnia: o fakturze tkaninyKolor: Szary materiałGrubość płyty: 18 mmGrubość powłoki melaminowej: 0,18 mmMelamina o gramaturze: 90-110 g/m²UWAGA: KOLORY WIDOCZNE NA ZDJĘCIACH MOGĄ NIEZNACZNIE RÓŻNIĆ SIĘ OD RZECZYWISTYCH KOLORÓW PRODUKTUInformacje dotyczące oferty: Oferta dotyczy wyłącznie frontu o powierzchni 1 m². Potrzebujesz innego rozmiaru? Wykonujemy również fronty na wymiar, dopasowane do mebli na zamówienie. Napisz do nas na adres design@qldecor.com – przygotujemy indywidualną ofertę specjalnie dla Ciebie. Cena obejmuje pakowanie i oklejanie. Nasze fronty są dwustronne i oklejone z każdej strony.
-  Updated: 2026-11-18T02:54:28Z
+  Updated: 2026-12-04T01:14:38Z
   Vendor: QLdecor
   Product Type: WoodSense
   Availability: Available
@@ -657,7 +657,7 @@
     Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/Zloty_uchwyt-01_1ceb4fc2-a111-45b5-983f-16f7e31e2850.png?v=1766129755
     Price: 22,00 zł PLN
 - [OR-020 – aluminiowy uchwyt meblowy T-bar | QLdecor](https://qldecor.shop/products/uchwyt-or-020): Uchwyt meblowy OR-020 w kształcie litery T z dekoracyjną fakturą. Dostępny w 5 długościach, aluminium wysokiej jakości. QLdecor.
-  Updated: 2026-11-14T09:41:37Z
+  Updated: 2026-12-04T01:14:38Z
   Vendor: QLdecor
   Product Type: Handles
   Availability: Available
@@ -761,7 +761,7 @@
     Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/harsh2-scaled.webp?v=1776094360
     Price: 8441,69 zł PLN
 - [Próbnik frontów meblowych QLdecor](https://qldecor.shop/products/probnik-frontow-meblowych): Zamów próbki materiałów QLdecor i sprawdź kolor oraz strukturę płyt przed zakupem. Próbniki ColorPro i MetaLux w formie listków już za 3 zł.
-  Updated: 2026-12-02T20:49:52Z
+  Updated: 2026-12-04T01:14:39Z
   Vendor: QLdecor
   Product Type: Sampler
   Availability: Available
