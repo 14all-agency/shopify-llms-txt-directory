@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-05T05:49:24Z
 - Contact Email: dominickgherardi259@gmail.com
-- Updated At: 2026-12-03T01:33:27.375Z
+- Updated At: 2026-12-11T01:36:15.327Z
 
 ## Products
 
@@ -3806,7 +3806,7 @@
 ## Policies
 
 - [Privacy Policy](https://womenmart.store/policies/privacy-policy)
-  Updated: 2026-10-31T02:24:50Z
+  Updated: 2026-12-09T03:28:29Z
 - [Shipping Policy](https://womenmart.store/policies/shipping-policy)
   Updated: 2026-10-31T05:53:24Z
 - [Refund Policy](https://womenmart.store/policies/refund-policy)
