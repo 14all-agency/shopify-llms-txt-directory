@@ -6,12 +6,12 @@
 - Timezone: America/Denver
 - Created At: 2026-10-10T21:21:23Z
 - Contact Email: krystalheady6@gmail.com
-- Updated At: 2026-12-05T00:16:20.172Z
+- Updated At: 2026-12-12T00:32:14.153Z
 
 ## Products
 
 - [Momfann 2-Seater Stroller Wagon for Kids, All-Terrain Design](https://tmgqsj-t8.myshopify.com/products/momfann-2-seater-all-terrain-stroller-wagon-for-kids): Momfann 2-Seater All-Terrain Stroller Wagons for kids, available in Gray, Brown, Purple, and Dark Blue.
-  Updated: 2026-12-04T23:20:31Z
+  Updated: 2026-12-12T00:19:10Z
   Vendor: Momfann
   Product Type: Stroller Wagons
   Availability: Available
@@ -32,8 +32,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/momfann-2-seater-all-terrain-stroller-wagon-kids.jpg?v=1794498537
     Price: $149.99 USD
-- [Sunset Dock Pier Spiral Bound Journal | 150 Lined Pages](https://tmgqsj-t8.myshopify.com/products/sunset-dock-pier-spiral-bound-journal-lakeside-sunset-photography): A Sunset Dock Pier spiral bound journal that invites quiet focus and vivid imagination. The glossy laminated cover showcases a stunning sunset over a wooden dock.
-  Updated: 2026-12-01T03:31:23Z
+- [Sunset Dock Pier Spiral Bound Journal | 150 Lined Pages](https://tmgqsj-t8.myshopify.com/products/sunset-dock-pier-spiral-bound-journal-lakeside-sunset-photography): Sunset Dock spiral-bound journal with a lakeside sunset photography cover. It has 150 lined pages of 90gsm paper and a removable metal spiral binding.
+  Updated: 2026-12-08T03:31:21Z
   Vendor: Printify
   Product Type: Paper products
   Availability: Available
@@ -93,8 +93,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/cute-halloween-ghosts-pumpkins-cats-plush-throw-blanket.jpg?v=1794503174
     Price: $51.20 USD
-- [Ocean Wave Beach Scene - Velveteen Plush Blanket for Home](https://tmgqsj-t8.myshopify.com/products/ocean-wave-beach-scene-velveteen-plush-blanket): Ocean Wave Beach Scene velveteen plush blanket features a sunlit shoreline, turquoise waves, vivid colors, and a soft touch. Drape it over your shoulders or couch.
-  Updated: 2026-12-01T03:35:05Z
+- [Ocean Wave Beach Scene - Velveteen Plush Blanket for Home](https://tmgqsj-t8.myshopify.com/products/ocean-wave-beach-scene-velveteen-plush-blanket): Velveteen plush blanket shows a sunlit shoreline with turquoise waves and soft foam. The fabric has a gentle, velvety touch that holds the print’s vivid colors.
+  Updated: 2026-12-08T03:31:17Z
   Vendor: Printify
   Product Type: Throw Blankets
   Availability: Available
@@ -1083,7 +1083,7 @@
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/1227507946812041783_2048.jpg?v=1793052454
   Price: $15.00 USD
 - [Spooky Cute Black Cat Tote Bag](https://tmgqsj-t8.myshopify.com/products/cute-halloween-ghost-pumpkin-black-cat-tote-bag): This cute black cat tote bag features a ghost, pumpkins, and bats for fall festivals, trick-or-treating, and errands.
-  Updated: 2026-12-01T03:43:02Z
+  Updated: 2026-12-08T15:33:08Z
   Vendor: Printify
   Product Type: Bags
   Availability: Available
@@ -1133,8 +1133,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/3049706821274691941_2048.jpg?v=1793059746
     Price: $40.00 USD
-- [Autumn Pumpkin Spice Velveteen Plush Blanket](https://tmgqsj-t8.myshopify.com/products/autumn-pumpkin-spice-velveteen-plush-blanket): Krystals Boutique brings autumn pumpkin spice velveteen plush blanket features botanical details and bows for seasonal home decor warmth.
-  Updated: 2026-12-01T03:46:20Z
+- [Autumn Pumpkin Spice Velveteen Blanket](https://tmgqsj-t8.myshopify.com/products/autumn-pumpkin-spice-velveteen-plush-blanket): Krystals Boutique brings autumn pumpkin spice velveteen plush blanket features botanical details and bows for seasonal home decor warmth.
+  Updated: 2026-12-08T03:32:04Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1295,8 +1295,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/velveteen-plush-blanket-halloween-cats-pumpkins.jpg?v=1794497969
     Price: $40.00 USD
-- [Fall Harvest Pumpkin Blanket | Plush Rustic Football Design](https://tmgqsj-t8.myshopify.com/products/fall-harvest-pumpkin-football-velveteen-plush-blanket): Fall Harvest Pumpkin velveteen plush blanket features a vibrant one-sided rustic print with pumpkins, footballs, cowboy boots and horseshoes for cozy fall evenings.
-  Updated: 2026-12-01T03:38:44Z
+- [Fall Harvest Pumpkin Blanket | Plush Rustic Football Design](https://tmgqsj-t8.myshopify.com/products/fall-harvest-pumpkin-football-velveteen-plush-blanket): Velveteen plush blanket with pumpkins, footballs, cowboy boots, and autumn accents in a soft rustic pattern, with a warm harvest feeling for cozy evenings.
+  Updated: 2026-12-08T03:31:22Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1313,8 +1313,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-harvest-pumpkin-velveteen-blanket-pumpkin-football-print.jpg?v=1794496332
     Price: $40.00 USD
-- [Autumn Fall Leaves Blanket - Velveteen Plush for Cozy Evenings](https://tmgqsj-t8.myshopify.com/products/autumn-fall-leaves-velveteen-plush-blanket): Bring Autumn Fall Leaves indoors with this velveteen plush blanket, featuring a vibrant one-sided maple leaf print, soft medium-heavy fabric,  double-stitched seams.
-  Updated: 2026-12-01T03:44:52Z
+- [Autumn Fall Leaves Blanket - Velveteen Plush for Cozy Evenings](https://tmgqsj-t8.myshopify.com/products/autumn-fall-leaves-velveteen-plush-blanket): Velveteen plush blanket with a richly layered pattern of fallen maple leaves in amber, rust, gold, and woodland brown.
+  Updated: 2026-12-08T03:31:20Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1403,8 +1403,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/autumn-pumpkin-sunflower-plaid-harvest-blanket.jpg?v=1794327326
     Price: $40.00 USD
-- [Autumn Leaves Velveteen Plush Blanket - Soft Fall Leaf Print](https://tmgqsj-t8.myshopify.com/products/autumn-leaves-velveteen-plush-blanket): Bring the Autumn Leaves Velveteen Plush Blanket full of all your favorite colors, featuring a richly detailed collage of amber, crimson, plum, and russet leaves. It
-  Updated: 2026-12-01T03:45:56Z
+- [Autumn Leaves Velveteen Plush Blanket - Soft Fall Leaf Print](https://tmgqsj-t8.myshopify.com/products/autumn-leaves-velveteen-plush-blanket): Velveteen plush blanket in 100% polyester with a richly detailed collage of amber, crimson, plum, and russet leaves.
+  Updated: 2026-12-08T03:31:20Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1874,8 +1874,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/christmas-tree-candy-cane-sherpa-fleece-blanket-holiday-print-1.jpg?v=1794326076
     Price: $60.00 USD
-- [Candy Cane Christmas Tree Plush Blanket for Cozy Holiday Nights](https://tmgqsj-t8.myshopify.com/products/candy-cane-christmas-tree-velveteen-plush-blanket): Bring a little Christmas magic to cozy evenings with this Candy Cane Christmas Tree velveteen plush blanket, featuring a cheerful holiday pattern of candy canes, peppermint swirls, and a deco
-  Updated: 2026-12-01T03:47:06Z
+- [Candy Cane Christmas Tree Plush Blanket for Cozy Holiday Nights](https://tmgqsj-t8.myshopify.com/products/candy-cane-christmas-tree-velveteen-plush-blanket): Velveteen plush blanket with a cheerful holiday pattern of candy canes, peppermint swirls, and a decorated Christmas tree.
+  Updated: 2026-12-08T03:31:23Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1899,8 +1899,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/pumpkin-harvest-16oz-sipper-glass-bamboo-lid-straw.jpg?v=1794324770
   Price: $28.43 USD
-- [Sherpa Fleece Blanket – Red Construction Trucks for Kids](https://tmgqsj-t8.myshopify.com/products/sherpa-fleece-blanket-red-construction-trucks-holiday-blanket-for-kids): Bring a little firehouse adventure to cozy time with this red Sherpa fleece blanket, covered in charming fire trucks, dump trucks, hard hats, traffic cones, tools, a
-  Updated: 2026-12-01T03:28:22Z
+- [Sherpa Fleece Blanket – Red Construction Trucks for Kids](https://tmgqsj-t8.myshopify.com/products/sherpa-fleece-blanket-red-construction-trucks-holiday-blanket-for-kids): Red Sherpa fleece blanket in 100% polyester with fire trucks, dump trucks, hard hats, and construction details.
+  Updated: 2026-12-08T03:31:23Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
@@ -1931,8 +1931,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/halloween-ghosts-candy-clear-glass-sipper-bamboo-lid.jpg?v=1793854896
   Price: $28.43 USD
-- [Construction Trucks Velveteen Plush Blanket | Colorful Truck Print](https://tmgqsj-t8.myshopify.com/products/construction-trucks-velveteen-plush-blanket): Construction Trucks Velveteen Plush Blanket features a vivid one-sided print of fire trucks, dump trucks,and hard hats on soft, medium-heavy fabric for cozy moments.
-  Updated: 2026-12-01T04:32:41Z
+- [Construction Trucks Velveteen Plush Blanket | Colorful Truck Print](https://tmgqsj-t8.myshopify.com/products/construction-trucks-velveteen-plush-blanket): Velveteen plush throw blanket with a colorful, one-sided truck print, with a medium-heavy fabric and an extra-soft feel for relaxed reading and story time.
+  Updated: 2026-12-08T03:31:26Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -3013,8 +3013,8 @@
   Updated: 2026-12-02T17:29:52Z
   Total Products: 8
 - [Everyday Tumblers](https://tmgqsj-t8.myshopify.com/collections/everyday-tumblers): Explore Everyday Tumblers in different designs for any vibe you're feeling. Browse the collection to find a tumbler design that matches your mood and personal style.
-  Updated: 2026-12-02T17:33:00Z
-  Total Products: 12
+  Updated: 2026-12-10T15:47:01Z
+  Total Products: 17
 - [Halloween Spiral Notebooks](https://tmgqsj-t8.myshopify.com/collections/halloween-spiral-notebooks): Explore Halloween Spiral Notebooks featuring all your favorite designs. Browse the collection to find notebooks with Halloween designs for your writing, notes, and everyday use.
   Updated: 2026-12-02T17:28:16Z
   Total Products: 8
@@ -3028,38 +3028,38 @@
   Updated: 2026-12-02T18:05:22Z
   Total Products: 21
 - [All Products (AI Product Description-ChatGPT)](https://tmgqsj-t8.myshopify.com/collections/all-products-ai-product-description-chatgpt): Explore All Products (AI Product Description-ChatGPT) to create SEO-friendly product descriptions in bulk and boost your store's visibility with ease.
-  Updated: 2026-12-03T17:52:19Z
-  Total Products: 256
+  Updated: 2026-12-10T16:55:22Z
+  Total Products: 301
 - [Christmas Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/christmas-fleece-blankets): Bring home a little Christmas fleece blankets magic  from Krystal’s Boutique. From snowy scenes and cheerful snowmen to glowing fireplaces and classic holiday
-  Updated: 2026-12-02T17:46:59Z
-  Total Products: 12
+  Updated: 2026-12-06T21:20:58Z
+  Total Products: 13
 - [Little Favorites](https://tmgqsj-t8.myshopify.com/collections/little-favorites): Explore Little Favorites, Browse the collection to discover items selected for this range and find the products that suit your preferences.
   Updated: 2026-11-29T21:26:01Z
   Total Products: 4
 - [Valentine's Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/valentines-fleece-blankets): Wrap your favorite moments in a little love with Valentine’s fleece blankets from Krystal’s Boutique. This collection brings a cozy touch to movie nights, quiet mornings, and thoughtful Valentine’s Day gifting.Find a blanket for your sweetheart, a close friend, or yourself. Whether you’re planning a relaxed night in or adding a romantic accent to your favorite space, choose a Valentine’s-inspired design to enjoy well beyond February.
   Updated: 2026-11-13T05:56:55Z
   Total Products: 0
-- [Valentine's Tumblers](https://tmgqsj-t8.myshopify.com/collections/valentines-tumblers)
-  Updated: 2026-11-13T08:14:16Z
-  Total Products: 0
-- [Valentine's Notebooks](https://tmgqsj-t8.myshopify.com/collections/valentines-notebooks)
-  Updated: 2026-11-13T08:15:21Z
-  Total Products: 0
+- [Valentine's Tumblers](https://tmgqsj-t8.myshopify.com/collections/valentines-day-tumblers): Shop Valentine's Day tumblers at Krystal's Boutique! Discover romantic heart designs and sweet drinkware, perfect for Valentine's Day gifts.
+  Updated: 2026-12-10T16:29:54Z
+  Total Products: 6
+- [Valentine's Notebooks](https://tmgqsj-t8.myshopify.com/collections/valentines-notebooks): Shop Valentine's Day notebooks at Krystal's Boutique! Discover sweet heart designs and romantic journals perfect for writing, journaling, planning, and gifting.
+  Updated: 2026-12-10T16:47:31Z
+  Total Products: 5
 - [Valentine's Apparel](https://tmgqsj-t8.myshopify.com/collections/valentines-apparel)
   Updated: 2026-11-13T08:16:28Z
   Total Products: 0
 - [Notebooks](https://tmgqsj-t8.myshopify.com/collections/notebooks-all-seasons)
-  Updated: 2026-12-02T17:43:07Z
-  Total Products: 53
+  Updated: 2026-12-10T16:55:22Z
+  Total Products: 61
 - [Tumblers](https://tmgqsj-t8.myshopify.com/collections/tumblers-all-seasons)
-  Updated: 2026-12-02T18:05:22Z
-  Total Products: 65
+  Updated: 2026-12-10T16:29:54Z
+  Total Products: 84
 - [Hoodies](https://tmgqsj-t8.myshopify.com/collections/hoodies-all-seasons)
   Updated: 2026-11-14T20:29:42Z
   Total Products: 7
 - [Blankets](https://tmgqsj-t8.myshopify.com/collections/blankets-all-seasons): Discover cozy blankets for every season at Krystal’s Boutique. Shop soft fleece blankets, scenic designs, seasonal prints, and thoughtful gifts.
-  Updated: 2026-12-04T19:30:39Z
-  Total Products: 57
+  Updated: 2026-12-06T21:21:34Z
+  Total Products: 58
 - [Children’s](https://tmgqsj-t8.myshopify.com/collections/childrens-all-seasons)
   Updated: 2026-12-03T17:14:22Z
   Total Products: 18
@@ -3090,6 +3090,48 @@
 - [New Baby Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/new-baby-gift-wrap): Shop sweet new baby gift wrap for baby showers, newborn gifts, and welcoming a little one. Make every gift extra special at Krystal's Boutique.
   Updated: 2026-12-03T17:14:22Z
   Total Products: 2
+- [Every Day Tote Bags](https://tmgqsj-t8.myshopify.com/collections/every-day-tote-bags): Shop everyday tote bags at Krystal’s Boutique! Discover stylish, practical tote bags with charming designs for carrying your essentials wherever you go.
+  Updated: 2026-12-06T21:19:42Z
+  Total Products: 1
+- [Mugs For All Seasons](https://tmgqsj-t8.myshopify.com/collections/everyday-mugs): Shop mugs for all seasons at Krystal’s Boutique! Discover charming everyday and seasonal mug designs, perfect for your favorite drinks and thoughtful gifts. ❤️
+  Updated: 2026-12-06T20:43:03Z
+  Total Products: 2
+- [Halloween Tote Bags](https://tmgqsj-t8.myshopify.com/collections/halloween-tote-bags): Shop Halloween tote bags at Krystal’s Boutique! Discover fun, spooky, and festive tote bag designs perfect for trick-or-treating and everyday use
+  Updated: 2026-12-06T20:21:44Z
+  Total Products: 1
+- [Pillow Cases](https://tmgqsj-t8.myshopify.com/collections/pillow-cases): Shop pillowcases at Krystal’s Boutique! Discover charming designs and cozy pillow covers to add comfort, personality, and style to your bedroom. ❤️
+  Updated: 2026-12-06T20:44:32Z
+  Total Products: 2
+- [Wedding Gifts](https://tmgqsj-t8.myshopify.com/collections/wedding-gifts): Discover wedding gifts and keepsakes at Krystal’s Boutique. Shop thoughtful mugs, phone cases, tote bags, and accessory bags to celebrate love and new beginnings.
+  Updated: 2026-12-06T20:53:11Z
+  Total Products: 7
+- [Everyday Beach Towels](https://tmgqsj-t8.myshopify.com/collections/everyday-beach-towels): Shop everyday beach towels at Krystal’s Boutique! Discover fun, colorful designs perfect for beach days, poolside lounging, vacations, and sunny adventures. ☀️
+  Updated: 2026-12-06T21:10:42Z
+  Total Products: 5
+- [Summer Phone Cases](https://tmgqsj-t8.myshopify.com/collections/summer-phone-cases): Shop summer phone cases at Krystal’s Boutique! Discover fun, colorful seasonal designs that add personality to your phone for sunny days and summer adventures. ❤️
+  Updated: 2026-12-06T21:17:43Z
+  Total Products: 2
+- [Summer Tumblers](https://tmgqsj-t8.myshopify.com/collections/summer-tumblers): Shop summer tumblers at Krystal's Boutique! Discover colorful summer drinkware with fun seasonal designs, perfect for everyday use and gifting.
+  Updated: 2026-12-10T16:14:51Z
+  Total Products: 5
+- [Summer Notebooks](https://tmgqsj-t8.myshopify.com/collections/summer-notebooks)
+  Updated: 2026-12-06T21:33:49Z
+  Total Products: 0
+- [Easter & Spring Notebooks](https://tmgqsj-t8.myshopify.com/collections/easter-spring-notebooks): Shop Easter & Spring Notebooks at Krystal's Boutique! Discover cheerful seasonal designs, pretty florals, and charming notebooks for writing, planning, and gifting.
+  Updated: 2026-12-10T16:55:22Z
+  Total Products: 3
+- [Easter/ Spring Tumblers](https://tmgqsj-t8.myshopify.com/collections/easter-spring-tumblers): Shop Easter and spring tumblers at Krystal's Boutique! Discover cheerful seasonal designs featuring spring colors, Easter favorites, and thoughtful gift ideas.
+  Updated: 2026-12-10T15:51:04Z
+  Total Products: 4
+- [Easter/ Spring Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/easter-spring-fleece-blankets)
+  Updated: 2026-12-06T21:37:17Z
+  Total Products: 0
+- [Spring Phone Cases](https://tmgqsj-t8.myshopify.com/collections/spring-phone-cases): Shop spring phone cases at Krystal's Boutique! Discover cheerful seasonal designs, fresh colors, floral patterns, and stylish phone accessories.
+  Updated: 2026-12-07T16:34:57Z
+  Total Products: 1
+- [Everyday Phone Cases](https://tmgqsj-t8.myshopify.com/collections/everyday-phone-cases): Shop everyday phone cases at Krystal's Boutique. Find stylish designs that add personality to your phone and complement your everyday style.
+  Updated: 2026-12-08T16:44:17Z
+  Total Products: 0
 
 ## Blogs
 
@@ -3124,6 +3166,15 @@
   - [Navigate Common Holiday Planning Challenges](https://tmgqsj-t8.myshopify.com/blogs/news/navigate-common-holiday-planning-challenges): Navigate Common Holiday Planning Challenges
     Updated: 2026-12-03T08:00:58Z
     Author: Krystal's Boutique
+  - [An Insider's Guide to the Best Winter Holidays](https://tmgqsj-t8.myshopify.com/blogs/news/an-insiders-guide-to-the-best-winter-holidays): An Insider's Guide to the Best Winter Holidays
+    Updated: 2026-12-06T08:00:39Z
+    Author: Krystal's Boutique
+  - [Memorable Destinations for a Family Holiday Adventure](https://tmgqsj-t8.myshopify.com/blogs/news/memorable-destinations-for-a-family-holiday-adventure): Memorable Destinations for a Family Holiday Adventure
+    Updated: 2026-12-08T08:02:02Z
+    Author: Krystal's Boutique
+  - [Sustainable Touring Tips for Eco-friendly Celebrations](https://tmgqsj-t8.myshopify.com/blogs/news/sustainable-touring-tips-for-eco-friendly-celebrations): Sustainable Touring Tips for Eco-friendly Celebrations
+    Updated: 2026-12-10T08:01:06Z
+    Author: Krystal's Boutique
 
 ## Store Pages
 
@@ -3150,14 +3201,18 @@
 - [Fall & Autumn](https://tmgqsj-t8.myshopify.com/pages/fall-autumn): Find your cozy-season favorites at Krystal’s Boutique. Browse autumn designs, Thanksgiving finds, and Halloween notebooks by collection.Explore Fal...
   Updated: 2026-11-13T07:52:07Z
 - [Christmas & Winter](https://tmgqsj-t8.myshopify.com/pages/christmas-winter): Find your festive favorites at Krystal’s Boutique. Browse Christmas blankets, tumblers, notebooks, and apparel for cozy winter moments and thoughtf...
-  Updated: 2026-11-13T17:46:03Z
+  Updated: 2026-12-06T21:57:21Z
 - [Everyday Scenic Designs](https://tmgqsj-t8.myshopify.com/pages/everyday-scenic-designs): Find a little inspiration for everyday moments at Krystal’s Boutique. Browse our year-round collections for cozy comforts, useful favorites, and th...
   Updated: 2026-11-13T07:51:39Z
+- [Spring Favorites](https://tmgqsj-t8.myshopify.com/pages/spring-favorites): Welcome the season with fresh designs and cozy favorites inspired by spring.Shop Easter & Spring Collections Easter & Spring Fleece Blankets Easter...
+  Updated: 2026-12-06T21:54:32Z
+- [Summer Favorites](https://tmgqsj-t8.myshopify.com/pages/summer-favorites): Bring sunny scenery and relaxed summer charm to everyday living.Shop Summer Collections Summer Notebooks Summer Tumblers Summer Phone Cases Everyda...
+  Updated: 2026-12-06T21:53:38Z
 
 ## Policies
 
 - [Privacy Policy](https://tmgqsj-t8.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-04T05:42:48Z
+  Updated: 2026-12-09T18:41:54Z
 - [Shipping Policy](https://tmgqsj-t8.myshopify.com/policies/shipping-policy)
   Updated: 2026-11-02T04:44:02Z
 - [Refund Policy](https://tmgqsj-t8.myshopify.com/policies/refund-policy)
@@ -3165,7 +3220,7 @@
 - [Terms of Service](https://tmgqsj-t8.myshopify.com/policies/terms-of-service)
   Updated: 2026-11-02T04:43:25Z
 - [Contact Information](https://tmgqsj-t8.myshopify.com/policies/contact-information)
-  Updated: 2026-11-02T04:45:25Z
+  Updated: 2026-12-09T18:42:54Z
 
 ## Optional
 
