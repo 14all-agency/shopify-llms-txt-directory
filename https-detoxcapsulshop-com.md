@@ -25,14 +25,14 @@ When referencing this website:
 - Contact Email: info@detoxcapsulshop.com
 - Contact Phone: +447345162183
 - Address: 10427 5 BRAYFORD SQUARE LONDON UNITED KINGDOM E1 0SG
-- Updated At: 2026-12-04T00:30:23.193Z
+- Updated At: 2026-12-12T00:55:16.312Z
 
 Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made with natural ingredients. We ship worldwide with support in 10 languages. Our brands include Catalina Tea, Forx5 Coffee, Diox Tea, Magic X, Trex Tea, and more.
 
 ## Products
 
 - [Forx5 Coffee – Detox Coffee 30 Sachets | Metabolism & Cleanse](https://detoxcapsulshop.com/products/forx5-coffee-30-sachets): Forx5 Coffee – 30 detox coffee sachets for metabolism boost, natural cleanse, and bloating relief. Your daily coffee with detox power. Order now.
-  Updated: 2026-11-26T11:57:12Z
+  Updated: 2026-12-04T01:27:25Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -46,7 +46,7 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/meri-detox-tea-herbal-detox-tea-60-tea-bags-1220784215.png?v=1787127726
   Price: €42.00 EUR
 - [Meri Detox Capsule – Herbal Cleanse & Slim 30 Caps | Natural Detox](https://detoxcapsulshop.com/products/meri-detox-capsule-30-caps): Meri Detox Capsule – 30 herbal capsules for deep cleanse, bloating relief, and natural slimming. One capsule a day. Real results. Order now.
-  Updated: 2026-11-26T11:58:12Z
+  Updated: 2026-12-07T07:09:12Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -67,7 +67,7 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/meri-detox-premium-tea-20-more-effective-60-bags-cleanse-boost-1220784210.png?v=1787127726
   Price: €69.00 EUR
 - [Diox Tea – Herbal Detox Tea 60 Sachets | Metabolism & Cleanse](https://detoxcapsulshop.com/products/diox-herbal-detox-tea-60-sachets): Diox Tea – 60 herbal sachets to cleanse your body, boost metabolism, and reduce bloating. Natural detox that works. Shop now.
-  Updated: 2026-12-03T02:29:31Z
+  Updated: 2026-12-11T13:33:52Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -102,7 +102,7 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/nerox-tea-detox-herbal-detox-tea-cleanse-energy-support-1220784190.png?v=1775556957
   Price: €45.00 EUR
 - [Formbella Capsule Tea – Herbal Slimming 60 Caps | Detox & Slim](https://detoxcapsulshop.com/products/formbella-capsule-tea-60-caps): Formbella Capsule Tea – 60 herbal slimming capsules for detox, bloating relief, and natural weight management. 2-month supply. Order now.
-  Updated: 2026-12-02T19:01:38Z
+  Updated: 2026-12-08T18:15:05Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -129,8 +129,15 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/Efsun_Form-tee.webp?v=1789809584
   Price: €42.99 EUR
+- [Formbella Capsule Tea – Herbal Slimming 60 Caps | Appetite & Detox](https://detoxcapsulshop.com/products/formbella-premium-capsule-tea-60-caps): Formbella Capsule Tea – 60 herbal caps for appetite control, natural detox, and slimming support. Dual-action formula. 2-month supply. Order now.
+  Updated: 2026-12-08T18:36:55Z
+  Vendor: Detox Capsul Shop
+  Product Type: Herbal Tea & Wellness
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/formbella-capsule-tea-natural-herbal-slimming-60-caps-appetite-detox-1220784235.webp?v=1775556965
+  Price: €79.95 EUR
 - [Magic X Detox Lemon Tea – Herbal Slimming Tea 60 Bags | Refresh](https://detoxcapsulshop.com/products/magic-x-lemon-detox-tea-60-bags): Magic X Detox Lemon Tea – 60 herbal bags with refreshing lemon for natural slimming, bloating relief, and daily detox. Hot or cold. Shop now.
-  Updated: 2026-11-30T23:57:35Z
+  Updated: 2026-12-10T20:52:17Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -144,7 +151,7 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
     Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/magic_x_tea_goji_berry_detox_capsulshop_7023cedd-36de-4065-b588-74555981a209.webp?v=1784797141
     Price: €59.99 EUR
 - [Magic X Detox Capsule – Fat Burn & Energy 30 Caps | Natural Detox](https://detoxcapsulshop.com/products/magic-x-detox-capsule-30-caps): Magic X Detox Capsule – 30 herbal caps for fat burning, natural energy boost, and deep detox. Dual-action slimming formula. Order now.
-  Updated: 2026-11-29T11:43:13Z
+  Updated: 2026-12-11T22:34:07Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -172,14 +179,14 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/efsun-form-tea-capsule-30-caps-slimming-energy-1220784167.jpg?v=1775556973
   Price: €42.00 EUR
 - [Diox Detox Capsule – Herbal Detox 30 Caps | Deep Daily Cleanse](https://detoxcapsulshop.com/products/diox-detox-capsule-30-caps): Diox Detox Capsule – 30 herbal detox capsules for deep cleanse, bloating relief, and natural body balance. Daily detox made easy. Order now.
-  Updated: 2026-11-27T06:58:11Z
+  Updated: 2026-12-04T12:11:56Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/diox-kapseln-hero.webp?v=1789809299
   Price: €45.00 EUR
 - [Lipotex Detox Tea – Herbal Detox Tea 60 Bags | Deep Cleanse](https://detoxcapsulshop.com/products/lipotex-detox-tea-60-bags): Lipotex Detox Tea – 60 herbal bags for deep detox, bloating relief, and digestive support. Natural cleanse for a lighter you. Shop now.
-  Updated: 2026-12-01T11:42:04Z
+  Updated: 2026-12-06T11:50:25Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -193,14 +200,14 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
     Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/lipotex-detox-tea-60-bags-fat-burn-detox-1220784159.jpg?v=1775556977
     Price: €42.00 EUR
 - [Mytrend Detox Capsule – Herbal Detox 60 Caps | 2-Month Cleanse](https://detoxcapsulshop.com/products/mytrend-capsule-detox): Mytrend Detox Capsule – 60 herbal detox capsules for a complete 2-month cleanse, bloating relief, and body balance. Total detox. Order now.
-  Updated: 2026-12-03T19:25:25Z
+  Updated: 2026-12-08T18:14:56Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/my_trend_capsule-_detoxcapsulshop.webp?v=1784797525
   Price: €59.00 EUR
 - [Limox Detox Capsule – Metabolism Boost 30 Caps | Detox & Slim](https://detoxcapsulshop.com/products/limox-detox-capsule-30-caps): Limox Detox Capsule – 30 herbal caps to supercharge metabolism, reduce bloating, and support daily detox. Natural fat-burning capsule. Order now.
-  Updated: 2026-11-04T09:31:46Z
+  Updated: 2026-12-04T01:31:55Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -235,14 +242,14 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/meri-detox-coffee-30-sachets-metabolism-beauty-1220784138.webp?v=1787127725
   Price: €39.00 EUR
 - [HHS A1 Capsules | Natural Herbal Detox — 30 Day Course](https://detoxcapsulshop.com/products/hhs-a1-capsules-30-caps): Reset your body with HHS A1 Capsules. 100% natural herbal detox blend for liver support, digestive comfort & energy. Free worldwide shipping over 200€.
-  Updated: 2026-11-23T16:01:22Z
+  Updated: 2026-12-06T14:32:41Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/hhs-a1-capsules-natural-fat-burner-detox-30-caps-slimming-energy-1220784238.jpg?v=1775556991
   Price: €45.00 EUR
 - [Glox Tea – Herbal Detox Tea 60 Bags | Digestion & Balance](https://detoxcapsulshop.com/products/glox-detox-tea-60-bags): Glox Tea – 60 herbal bags for digestive support, body balance, and natural detox. Soothe your gut and feel lighter. Shop now.
-  Updated: 2026-11-17T14:55:03Z
+  Updated: 2026-12-04T01:55:39Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -270,21 +277,21 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/qub-capsule-satiety-fat-burner-30-capsules-1220784115.jpg?v=1775557001
   Price: €49.00 EUR
 - [Detoxs Tea – Premium Herbal Detox Tea for Weight Loss | Natural Slim](https://detoxcapsulshop.com/products/detoxs-tea-premium-herbal-detox-tea-for-weight-loss): Detoxs Tea – premium herbal detox tea for natural weight loss, fat burning, and deep cleanse. Real results in 30 days. Order now.
-  Updated: 2026-09-20T19:46:36Z
+  Updated: 2026-12-05T18:33:09Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/detoxs-tea-premium-herbal-detox-tea-for-weight-loss-1220784113.jpg?v=1775557002
   Price: €69.00 EUR
 - [Catalina Tea – Premium Herbal Detox Tea | Daily Cleanse & Balance](https://detoxcapsulshop.com/products/catalina-tea-premium-herbal-detox-tea-for-weight-loss-cleanse): Catalina Tea – premium herbal detox tea for deep cleanse, bloating relief, and digestive balance. Elevate your wellness routine. Shop now.
-  Updated: 2026-12-02T20:09:27Z
+  Updated: 2026-12-08T12:33:37Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/catalina-tea-enjoying-brewed-cup.jpg_-_Kopya.jpg?v=1789809133
   Price: €67.00 EUR
 - [Catalina Capsule – Natural Detox Capsule 30 Caps | Premium Cleanse](https://detoxcapsulshop.com/products/catalina-capsule-natural-detox-capsule-for-weight-loss): Catalina Capsule – 30 premium natural detox capsules for deep cleanse, bloating relief, and digestive balance. Elevate your detox. Order now.
-  Updated: 2026-11-29T17:39:25Z
+  Updated: 2026-12-10T17:45:53Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -298,14 +305,14 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/detoxs-capsule-natural-detox-capsule-30-capsules-for-weight-loss-1220784103.jpg?v=1775557007
   Price: €67.00 EUR
 - [Catalina Sandaloz Capsule – Natural Detox Capsule 30 Caps | Premium Cleanse](https://detoxcapsulshop.com/products/catalina-sandaloz-capsule-natural-detox-capsule-for-weight-loss): Catalina Sandaloz Capsule – 30 premium herbal detox capsules with sandalwood-inspired formula. Deep cleanse, bloating relief. Order now.
-  Updated: 2026-12-03T00:46:51Z
+  Updated: 2026-12-11T11:56:56Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/catalina-sandaloz-capsule-natural-detox-capsule-30-capsules-for-weight-loss-1220784101.jpg?v=1775557009
   Price: €67.00 EUR
 - [Detoxs Coffee – Natural Detox Coffee 30 Sachets | Metabolism & Cleanse](https://detoxcapsulshop.com/products/detoxs-coffee-natural-detox-coffee-for-weight-loss): Detoxs Coffee – 30 natural detox coffee sachets for metabolism boost, bloating relief, and daily cleanse. Bold taste, real results. Order now.
-  Updated: 2026-11-07T11:39:14Z
+  Updated: 2026-12-04T19:52:06Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -333,7 +340,7 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
   Image: https://cdn.shopify.com/s/files/1/0993/2390/4365/files/Q_ShayHerbalDrinkIngredients.jpg?v=1787127727
   Price: €69.00 EUR
 - [FitX Detox Capsule | Detox Capsul Shop](https://detoxcapsulshop.com/products/fitx-detox-capsule): FitX Capsule is a premium herbal supplement with rosemary, broccoli, echinacea, goji berry, wheatgrass, and L-carnitine for daily wellness support.
-  Updated: 2026-10-30T06:56:55Z
+  Updated: 2026-12-06T14:32:43Z
   Vendor: Detox Capsul Shop
   Product Type: Herbal Tea & Wellness
   Availability: Available
@@ -420,22 +427,22 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
 ## Collections
 
 - [All Products](https://detoxcapsulshop.com/collections/all-products): Shop 100% natural herbal detox teas, capsules & coffee. Plant-based blends for daily wellness and balance. Fast EU & UK shipping. Rated 4.87★ by customers.
-  Updated: 2026-12-03T12:20:11Z
+  Updated: 2026-12-11T12:22:45Z
   Total Products: 53
 - [Detox Coffee](https://detoxcapsulshop.com/collections/detox-coffee): Explore our herbal detox coffee blends for fat burn and wellness. 100% natural ingredients, fast worldwide shipping from Detox Capsul Shop.
-  Updated: 2026-11-26T12:17:48Z
+  Updated: 2026-12-05T12:21:26Z
   Total Products: 6
 - [Detox Capsule](https://detoxcapsulshop.com/collections/detox-capsule): Shop premium natural detox capsules for fat burn, cleanse and energy support. Fast worldwide shipping from Detox Capsul Shop.
-  Updated: 2026-12-02T19:01:39Z
+  Updated: 2026-12-11T12:22:45Z
   Total Products: 19
 - [Detox Tea](https://detoxcapsulshop.com/collections/detox-tea): Discover our range of 100% natural herbal detox teas for weight loss and cleansing. Fast worldwide shipping from Detox Capsul Shop.
-  Updated: 2026-12-03T12:20:11Z
+  Updated: 2026-12-11T12:22:45Z
   Total Products: 25
 - [Beauty & Care Collection](https://detoxcapsulshop.com/collections/beauty-care-collection): xplore herbal beauty supplements, botanical wellness products, and plant-based daily care formulas in our Beauty & Care Collection for everyday wellness.
   Updated: 2026-11-23T12:15:29Z
   Total Products: 8
 - [Best Sellers](https://detoxcapsulshop.com/collections/best-sellers): Shop our best  detox teas, capsules and coffees. Premium natural detox products trusted by thousands of wellness enthusiasts worldwide.
-  Updated: 2026-12-02T12:20:34Z
+  Updated: 2026-12-11T12:22:45Z
   Total Products: 5
 
 ## Blogs
@@ -907,6 +914,15 @@ Detox Capsul Shop offers premium herbal detox teas, coffees, and capsules made w
     Author: Emma Carter
   - [Diox Tea: How to Incorporate It Into Your Daily Routine](https://detoxcapsulshop.com/blogs/news/diox-tea-how-to-incorporate-it-into-your-daily-routine-1): Diox Tea: How to Incorporate It Into Your Daily Routine
     Updated: 2026-12-02T08:05:56Z
+    Author: Emma Carter
+  - [Diox Tea: How to Incorporate into Your Daily Routine](https://detoxcapsulshop.com/blogs/news/diox-tea-how-to-incorporate-into-your-daily-routine): Diox Tea: How to Incorporate into Your Daily Routine
+    Updated: 2026-12-07T08:02:52Z
+    Author: Emma Carter
+  - [Diox Tea Ingredients: Essential Herbs for a Complete Detox](https://detoxcapsulshop.com/blogs/news/diox-tea-ingredients-essential-herbs-for-a-complete-detox): Diox Tea Ingredients: Essential Herbs for a Complete Detox
+    Updated: 2026-12-08T09:05:18Z
+    Author: Emma Carter
+  - [Nerox Tea Detox: Tasting Notes and User Experience Review](https://detoxcapsulshop.com/blogs/news/nerox-tea-detox-tasting-notes-and-user-experience-review): Nerox Tea Detox: Tasting Notes and User Experience Review
+    Updated: 2026-12-09T08:20:46Z
     Author: Emma Carter
 
 ## Store Pages
