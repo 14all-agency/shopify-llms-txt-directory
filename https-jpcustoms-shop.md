@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-07-23T20:15:53Z
 - Contact Email: jpcustoms.store@gmail.com
-- Updated At: 2026-12-05T00:48:56.837Z
+- Updated At: 2026-12-12T00:57:19.753Z
 
 JP Customs offers premium automotive parts, exterior upgrades, interior accessories, and lighting solutions for car enthusiasts in the UK and internationally at a lower price point than most automotive online stores. Specializing in show-quality finishes and durable engineering, we provide professional-grade automotive upgrades with fast UK delivery and worldwide shipping.
 
@@ -111,7 +111,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/lrgscale17546-90ASC4-Scorpion-Car-Exhaus-Upgrade-Kit-90mm-Carbon-Ascari-All-Makes-and-Models-1498-0.jpg?v=1757275185
     Price: £510.00 GBP
 - [Magnetic Numberplate Kit SWIFTMAG Removable License](https://jpcustoms.shop/products/swiftmag-magnetic-removable-numberplate-kit): SWIFTMAG magnetic numberplate kit - install or remove in seconds. No screws, no tape, no damage. Strong magnets ensure secure, reliable fitting.
-  Updated: 2026-12-01T19:47:41Z
+  Updated: 2026-12-09T13:37:08Z
   Vendor: Diversion Automotive
   Product Type: Numberplate Holder
   Availability: Available
@@ -1486,7 +1486,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £174.99 GBP
 - [Invisible Number Plate Holder | PlexiClick Frameless Clip UK](https://jpcustoms.shop/products/plexiclick®-invisible-number-plate-holder-clip): Invisible number plate holder with frameless PlexiClick clips. No drilling, quick install, easy removal for shows. UK plates only. Weather-resistant design.
-  Updated: 2026-12-04T14:08:07Z
+  Updated: 2026-12-10T11:59:31Z
   Vendor: Car Enhancements UK
   Product Type: Number Plate Holder
   Availability: Available
@@ -1703,7 +1703,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £70.00 GBP
 - [Electronic Essential Oil Diffuser - AIRED. PRO1 Black Car](https://jpcustoms.shop/products/pro1-in-car-home-mini-luxury-electronic-rechargeable-essential-oils-diffuser-by-aired-black): Premium electronic essential oil diffuser by AIRED. Machined aluminium body, USB-C rechargeable, whisper-quiet diffusion. Perfect for cars & home. PRO1 Black.
-  Updated: 2026-10-16T16:45:26Z
+  Updated: 2026-12-05T13:38:04Z
   Vendor: AIRED.
   Product Type: Electronic Diffuser
   Availability: Available
@@ -1738,7 +1738,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPTImageJan2_2026_03_06_26PM.png?v=1771367695
   Price: £8.00 GBP
 - [AIRED Invictus Car Diffuser Oil 10ml | Fresh Marine & Citrus Scent](https://jpcustoms.shop/products/aired-invictus-scented-essential-oil-aromatherapy-oil-10ml): AIRED Invictus diffuser oil 10ml. Fresh marine, citrus and light wood scent. Compatible with AIRED diffuser units and most diffuser systems. Dispatched in 1–2 days.
-  Updated: 2026-08-29T04:24:57Z
+  Updated: 2026-12-05T13:38:07Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
@@ -1766,7 +1766,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_03_09_35_PM.png?v=1771367695
   Price: £8.00 GBP
 - [AIRED. Cherry Diffuser Oil 10ml | Aromatherapy | JP Customs](https://jpcustoms.shop/products/aired-cherry-scented-essential-oil-aromatherapy-oil-10ml): AIRED. Cherry aromatherapy diffuser oil — 100% natural, sweet & fruity scent. Perfect for cars, home & caravans. Uplifting cherry fragrance in a 10ml bottle.
-  Updated: 2026-08-29T04:24:59Z
+  Updated: 2026-12-05T13:38:06Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
@@ -1933,7 +1933,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/83A66F53-34B4-44D2-B522-033CE7EE2804.jpg?v=1776798787
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Ocean Drift 10ml](https://jpcustoms.shop/products/aired-ocean-drift-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Ocean Drift 10ml blend for a fresh, aquatic fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:10Z
+  Updated: 2026-12-05T13:38:11Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
@@ -2085,7 +2085,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £38.00 GBP
 - [501 LED Interior Bulb T10 W5W | Ultra Bright Ambient Light | 5 Colours | Car Enhancements UK](https://jpcustoms.shop/products/britevue-501-interior-led-bulb-ultra-bright-ambient-light-t10-w5w): Upgrade your interior with the CEUK 501 T10 W5W LED bulb. Plug-and-play, 500k+ hour lifespan, 5 colours. Fits dome, map, footwell & glove box lights.
-  Updated: 2026-11-25T13:35:33Z
+  Updated: 2026-12-05T23:21:01Z
   Vendor: Car Enhancements UK
   Product Type: 
   Availability: Available
@@ -2520,6 +2520,18 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Tags: automotive products, car accessories, car care, car mods
   - [Discover Automotive Products Shaping the Future of Car Care](https://jpcustoms.shop/blogs/product-insights/discover-automotive-products-shaping-the-future-of-car-care): Discover Automotive Products Shaping the Future of Car Care
     Updated: 2026-12-04T18:02:34Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [How to Install Car Accessories for Convenience and Style](https://jpcustoms.shop/blogs/product-insights/how-to-install-car-accessories-for-convenience-and-style): How to Install Car Accessories for Convenience and Style
+    Updated: 2026-12-09T18:00:27Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [Maintain Your Ride with Trending Automotive Products](https://jpcustoms.shop/blogs/product-insights/maintain-your-ride-with-trending-automotive-products): Maintain Your Ride with Trending Automotive Products
+    Updated: 2026-12-10T18:02:35Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [Demystifying Car Mods: Solutions for Common Car Challenges](https://jpcustoms.shop/blogs/product-insights/demystifying-car-mods-solutions-for-common-car-challenges): Demystifying Car Mods: Solutions for Common Car Challenges
+    Updated: 2026-12-11T18:02:24Z
     Author: Jamie, JP Customs
     Tags: automotive products, car accessories, car care, car mods
 
