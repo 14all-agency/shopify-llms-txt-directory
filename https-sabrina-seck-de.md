@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2025-10-16T17:13:43Z
 - Contact Email: exklusive-art@gmx.de
-- Updated At: 2026-12-05T01:24:02.428Z
+- Updated At: 2026-12-12T01:31:31.858Z
 
 ## Products
 
@@ -1277,6 +1277,97 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/loveispink_1_-klein.jpg?v=1796033482
   Price: 4.500,00 € EUR
+- [behind the gaze - ausdrucksstarkes Frauenporträt in moderner Malerei](https://sabrina-seck.de/products/behind-the-gaze-ausdrucksstarkes-frauenportrat-in-moderner-malerei): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 100 cm x 70 cm "behind the gaze" ist ein ausdrucksstarkes Frauenporträt, das moderne, figurative Malerei mit abstrakt-expressionistischen Elementen verbindet. Intensive blaue Augen, warme Orangetöne und dynamische Pinselstriche schaffen ein spannungsvolles Zusammenspiel auss Sinnlichkeit, Stärke und Verletzlichkeit. Das zeitgenössiche Gemälde lädt dazu ein, hinter den Blick zu schauen und die verborgene Gefühlswelt jeseits der sichtbaren Schönheit zu entdecken. Was die Augen zeigen, ist nur ein Bruchteil dessen, was die Seele verbirgt.
+  Updated: 2026-12-06T15:43:35Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/behindthegaze_1_-klein.jpg?v=1796571426
+  Price: 3.500,00 € EUR
+- [sound of silence - farbenfrohes, expressives Frauenporträt in moderner Malerei](https://sabrina-seck.de/products/sound-of-silence-farbenfrohes-expressives-frauenportrat-in-moderner-malerei): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm "sound of silence" vereint ausdrucksstarke Porträtmalerei mit abstrakt-expressionistischen Elementen. Leuchtende Pink-, Türkis-, Orange- und Gelbtöne treffen auf intensive Augen in unterschiedlichen Farben und dynamische Pinselstriche. Das zeitgenössische Gemälde schafft einen faszinierenden Kontrast zwischen farblicher Lebendigkeit und innerer Stille. Ein Kunstwerk voller emotionaler Tiefe, Individualität und Ausdruckskraft, das zeigt, wie laut Stille sein kann, wenn Gefühle keine Worte brauchen.
+  Updated: 2026-12-06T16:03:45Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/soundofsilence_1_-klein.jpg?v=1796572604
+  Price: 3.900,00 € EUR
+- [blue sky - ausdrucksstarkes Frauenporträt zwischen Freiheit und innerer Stärke](https://sabrina-seck.de/products/blue-sky-ausdrucksstarkes-frauenportrat-zwischen-freiheit-und-innerer-starke): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm "blue sky" ist ein ausdrucksstarkes Frauenporträt, das emotionale Tiefe, innere Stärke und die Sehnsucht nach Freiheit vereint. Intensive blaue Farbtöne treffen auf warme, leuchtende Farbnuancen und symbolisieren das Zusammenspiel von Ruhe und Leidenschaft, Verletzlichkeit und Selbstbewusstsein. Der faszinierende Blick lädt dazu ein, hinter die Fassade zu schauen und die Vielschichtigkeit der menschlichen Seele zu entdecken. Die Verbindung aus figurativer und abstrakter Malerei macht dieses zeitgenössische Kunstwerk zu einem emotionalen Statement voller Ausdruckskraft und Individualität.
+  Updated: 2026-12-06T18:32:35Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/bluesky_1_-klein.jpg?v=1796581421
+  Price: 3.200,00 € EUR
+- [I do what I do - expressives Frauenporträt voller Selbstbewusstsein und Individualität](https://sabrina-seck.de/products/i-do-what-i-do-expressives-frauenportrat-voller-selbstbewusstsein-und-individualitat): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm "I do what I do" ist ein kraftvolles Statement für Selbstbestimmung, Unabhängigkeit und den Mut, sich selbst treu zu bleiben. Der intensive Blick der Frau vermittelt Entschlossenheit, innere Stärke und eine Persönlichkeit, die sich nicht durch gesellschaftliche Erwartungen definieren lässt. Leuchtende Rot- und Orangetöne, strahlend grüne Augen und dynamische Farbkontraste unterstreichen die emotionale Ausdruckskraft des Werkes. Die Verbindung aus figurativer und abstrakter Malerei schafft ein zeitgenössisches Kunstwerk, das nicht nur durch seine Farbintensität fasziniert, sondern auch eine tiefere Botschaft vermittelt: die Freiheit, authentisch zu leben, ohne sich dafür rechtfertigen zu müssen.
+  Updated: 2026-12-06T18:49:00Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/IdowhatIdo_1_-klein.jpg?v=1796582494
+  Price: 3.200,00 € EUR
+- [Hydra Evolution VIII- farbenfrohe, abstrakte Porträtmalerei aus der einzigartigen Hydra-Serie](https://sabrina-seck.de/products/hydra-evolution-viii-farbenfrohe-abstrakte-portratmalerei-aus-der-einzigartigen-hydra-serie): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 100 cm x 70 cm Dieses ausdrucksstarke Frauenporträt vereint zeitgenössische Porträtmalerei mit abstrakter Kunst und emotionaler Tiefe. Fließende, organische Formen in Rosa, Violett, Türkis und warmen Pastelltönen verschmelzen mit den Gesichtszügen der Frau zu einer harmonischen, beinahe surrealen Komposition. Der intensive Blick und die vielschichtige Farbgestaltung stehen sinnbildlich für die Komplexität der menschlichen Seele, persönliche Entwicklung und die Schönheit der Individualität. Die ineinander fließenden Formen spiegeln eine innere Welt wider, in der Gedanken, Gefühle und Träume keine festen Grenzen haben. Das Kunstwerk lädt dazu ein, über das Sichtbare hinauszublicken und Schönheit nicht als äußere Vollkommenheit, sondern als Ausdruck der eigenen Persönlichkeit zu verstehen.
+  Updated: 2026-12-07T07:09:04Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/HydraevolutionVIII_1_-klein.jpg?v=1796583652
+  Price: 3.500,00 € EUR
+- [Hydra 03 - abstrakt-expressive Frauenporträts aus der einzigartigen Hydra-Kunstserie](https://sabrina-seck.de/products/hydra-03-abstrakt-expressive-frauenportrats-aus-der-einzigartigen-hydra-kunstserie): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm "Hydra 03" ist ein faszinierendes WErk der einzigartigen Hydra-Serie, das moderne Porträtmalerei, abstrakte Kunst und tiefgründige Symbolik miteinander verbindet. Drei ausdruckstarke Frauengesichter verschmelzen durch organische Formen, filigrane Linien und intensive Blau-, Pink- und Violetttöne zu einer harmonischen Gesamtheit. Die unterschiedlichen Blickrichtungen symbolisieren die Vielschichtigkeit der menschlichen Persönlichkeit, verschiedene Perspektiven und die Suche nach der eigenen Identität. Jedes Gesicht kann als Ausdruck einer anderen emotionalen Facette verstanden werden, während ihre Verschmelzung für Verbundenheit und innere Einheit steht und nicht zu ändern ist. Dieses zeitgenössische Kunstwerk lädt dazu ein, die eigene Vielschichtigkeit zu entdecken und scheinbare Gegensätze als Teil eines größeren Ganzen zu begreifen. Die unverwechselbare Formensprache der Hydra-Serie macht das Werk zu einem besonderem Blickfang mit emotionaler und symbolischer Tiefe.
+  Updated: 2026-12-06T19:34:06Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Hydra03_1_-klein.jpg?v=1796585064
+  Price: 4.200,00 € EUR
+- [Hydra 02 - ausdrucksstarke Frauenporträts zwischen abstrakter Malerei und emotionaler Tiefe](https://sabrina-seck.de/products/hydra-02-ausdrucksstarke-frauenportrats-zwischen-abstrakter-malerei-und-emotionaler-tiefe): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 65 cm x 150 cm "Hydra 02" vereint expressive Porträtmalerei mit abstrakter, zeitgenössischer Kunst. Zwei ausdrucksstarke Frauengesichter verschmelzen mit dynamischen Formen, fließenden Linien und facettenreichen Farbstrukturen. Leuchtende Blau- und Türkistöne treffen auf warmes Orange, Gold und intensive Farbkontraste, die dem großformatig wirkenden Querformat eine besondere Lebendigkeit verleihen. Während das eine Gesicht mit geschlossenen Augen Ruhe und Hingabe ausstrahlt, vermittelt das andere Präsenz, Stärke und Selbstbewusstsein. Dieses Zusammenspiel symbolisiert die Vielschichtigkeit der menschlichen Persönlichkeit, die Verbindung zwischen innerer und äußerer Wahrnehmung sowie das Gleichgewicht zwischen Verletzlichkeit und innerer Kraft. Als Teil der unverwechselbaren Kunstserie "Hydra" verbindet dieses Werk figurative und abstrakte Malerei zu einer eigenständigen Bildsprache. Ein charakterstarkes Kunstwerk für Liebhaber moderner Kunst, emotionaler Frauenporträts und außergewöhnlicher Wandgestaltung.
+  Updated: 2026-12-07T10:36:46Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Hydra02_1_-klein.jpg?v=1796637761
+  Price: 5.500,00 € EUR
+- [Hydra Evolution VI - farbenfrohes Frauenporträt zwischen innere Stärke und Transformation](https://sabrina-seck.de/products/hydra-evolution-vi-farbenfrohes-frauenportrat-zwischen-innere-starke-und-transformation): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 90 cm x 90 cm "Hydra Evolution VI" vereint expressive Porträtmalerei mit abstrakter, zeitgenössischer Kunst. Ein ausdrucksstarkes Frauengesicht verschmilzt mit organischen Formen und einer intensiven Farbkomposition aus Türkis, Blau, Grün, Gelb und leuchtenden Rottönen. Fließende Strukturen und dynamische Farbkontraste verleihen dem Kunstwerk Lebendigkeit, Tiefe und emotionale Ausdruckskraft. Der nach oben gerichtete Blick symbolisiert Zuversicht, Selbstbestimmung und innere Stärke. Die Verschmelzung von Gesicht und abstrakten Elementen steht für die Vielschichtigkeit der menschlichen Persönlichkeit, persönliche Weiterentwicklung und die Freiheit, sich immer wieder neu zu erschaffen. Als Teil der charakteristischen Hydra-Serie von Sabrina Seck verbindet dieses Werk figurative Malerei mit abstrakter Formensprache und einer tiefgründigen emotionalen Botschaft. Ein ausdrucksstarkes Kunstwerk für Liebhaber moderner, farbenfroher und bedeutungsvoller Kunst.
+  Updated: 2026-12-07T20:32:42Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/HydraEvolutionVI_1_-klein.jpg?v=1796674796
+  Price: 3.900,00 € EUR
+- [Hydra Evolution VII - ausdrucksstarkes Frauenporträt zwischen Farbe, Emotion und Transformation](https://sabrina-seck.de/products/hydra-evolution-vii-ausdrucksstarkes-frauenportrat-zwischen-farbe-emotion-und-transformation): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 120 cm x 70 cm Was passiert, wenn Farbe nicht mehr nur die Oberfläche gestaltet, sondern selbst zur Persönlichkeit wird? "Hydra Evolution VII" vereint expressive Porträtkunst mit abstrakter Formensprache. Ein faszinierendes Frauengesicht erhebt sich aus einem Zusammenspiel von intensivem Blau, leuchtendem Organge, kräftigem Pink und warmen Gelbtönen. Organische Farbflächen und fließende Konturen lassen die Grenzen zwischen Mensch und Umgebung verschwinden. Der leicht erhobene Kopf vermittelt Selbstbewusstein, Unabhängigkeit und eine beinahe unantastbare Präsenz. Das Werk erzählt von der Freiheit, sich immer wieder neu zu erschaffen, ohne dabei seine eigene Identität zu verlieren. Als Teil der charakteristischen Hydra-Serie von Sabrina Seck verbindet dieses zeitgenössische Kunstwerk emotionale Tiefe mit außergewöhnlicher Farbdynamik. Ein ausdrucksstarkes Statement für Liebhaber moderner, abstrakter und figurativer Kunst.
+  Updated: 2026-12-08T18:56:01Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/HydraEvolutionVII_1_-klein.jpg?v=1796755580
+  Price: 4.200,00 € EUR
+- [Hydra XXVI - ausdrucksstarke Frauenporträts in abstrakter Farbenvielfalt - moderne Kunst](https://sabrina-seck.de/products/hydra-xxvi-ausdrucksstarke-frauenportrats-in-abstrakter-farbenvielfalt-moderne-kunst): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm "Hydra XXVI" von Sabrina Seck vereint drei ausdrucksstarke Frauengesichter zu einer faszinierenden Symbiose aus Emotion, Identität und farblicher Dynamik. Leuchtende Blau- und Türkistöne treffen auf intensive Nuancen von Pink, Orange, Gelb und Grün. Organisch fließende Strukturen verbinden die einzelnen Porträts miteinander und lassen die Grenzen zwischen Figur und Abstraktion verschwimmen. Die unterschiedlichen Blickrichtungen symbolisieren die Vielschichtigkeit der menschlichen Persönlichkeit - zwischen innerer Ruhe, Selbstbewusstsein und emotionaler Tiefe. Als Teil der charakteristischen Hydra-serie verbindet das Werk moderne Porträtkunst mit surrealistischen und abstrakten Elementen. Mit seinem außergewöhnlichen Farbenspiel und seiner expressiven Bildsprache ist "Hydra XXVI" ein besonderes Statement für moderne Wohnräume, exklusive Interior-Design-Konzepte und Sammler zeitgenössischer Kunst.
+  Updated: 2026-12-08T19:15:10Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/HydraXXVI_1_-klein.jpg?v=1796756871
+  Price: 4.200,00 € EUR
+- [always be yourself - ausdrucksstarkes Frauenporträt voller Farbe und Individualität](https://sabrina-seck.de/products/always-be-yourself-ausdrucksstarkes-frauenportrat-voller-farbe-und-individualitat): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 70 cm x 100 cm "Always be yourself" von Sabrina Seck ist ein ausdrucksstarkes, zeitgenössisches Gemälde, das die Schönheit der Individualität und die Kraft der Selbstakzeptanz in den Mittelpunkt stellt. Ein intensiver Blick, markante Gesichtszüge und leuchtende Farbkontraste aus Pink, Türkis, Orange, Gelb und Blau verleihen dem Frauenporträt eine außergewöhnliche Präsenz. Abstrakte Farbflächen, dynamische Linien und bewusst unregemäßige Farbverläufe verbinden expressive Porträtmalerei mit modernen Pop-Art-Elementen. Das Werk vermittelt eine zeitlose Botschaft: Wahre Schönheit entsteht nicht durch Anpassung, sondern durch den Mut, authentisch zu bleiben. Es steht für Selbstbestimmung, innere Stärke und die Freitheit, sich selbst treu zu sein. Ein charakterstarkes Kunstwerk für moderne Wohnräume, anspruchsvolle Interior-Design-Konzepte und Kunstliebhaber, die ausdrucksstarke Gesichtsmalerei mit tiefgründiger Bedeutung suchen.
+  Updated: 2026-12-08T19:35:25Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/alwaysbeyourself_1_-klein.jpg?v=1796757676
+  Price: 3.200,00 € EUR
+- [don't be careful - ausdrucksstarkes Frauenporträt in moderner, abstrakter Malerei](https://sabrina-seck.de/products/dont-be-careful-ausdrucksstarkes-frauenportrat-in-moderner-abstrakter-malerei): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm "Don't be careful" ist ein ausdrucksstarkes Kunstwerk der Künstlerin Sabrina Seck, das moderne Porträtmalerei mit abstraktem Expressionismus verbindet. Intensive Türkis- und Blautöne treffen auf leuchtendes Pink, Orange und Gelb. Dynamische Pinselstriche, kontrastreiche Farbflächen und fließende Farbakzente verleihen dem weiblichen Gesicht eine außergewöhnliche Lebendigkeit. Besonders die faszinierenden Augen ziehen den Betrachter unmittelbar in ihren Bann. Das Werk steht für Selbstbestimmung, Mut und die Freiheit, sich von gesellschaftlichen Erwartungen zu lösen. Der intensive Blick vermittelt eine Mischung aus innerer Stärke, Verletztlichkeit und unerschütterlichem Selbstbewusstsein. "Don't be careful" lässt sich als Einladung verstehen, das Leben nicht von Ängsten bestimmen zu lassen, sondern die eigene Persönlichkeit kompromisslos zum Ausdruck zu bringen. Mit seinem Format von 80 x 80 cm ist dieses zeitgenössiche Frauenporträt ein charakterstarker Blickfang für moderne Wohnräume, stilvolle Geschäftsräume und anspruchsvolle Kunstsammlungen.
+  Updated: 2026-12-10T12:09:45Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/dontbecareful_1_-klein.jpg?v=1796904263
+  Price: 3.200,00 € EUR
+- [Hydra 01 - Zwischen Farbrausch und innerer Ruhe - zeitgenössische Kunst](https://sabrina-seck.de/products/hydra-01-zwischen-farbrausch-und-innerer-ruhe-zeitgenossische-kunst): Hydra 01 von Sabrina Seck - ein farbenfrohes, abstraktes Frauenporträt voller Ausdruckskraft, emotionaler Tiefe und faszinierender organischer Strukturen.
+  Updated: 2026-12-11T20:44:25Z
+  Vendor: Sabrina Seck
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Hydra01_1_-klein.jpg?v=1797021228
+  Price: 4.200,00 € EUR
 
 ## Collections
 
@@ -1296,11 +1387,11 @@
   Updated: 2026-10-03T10:06:58Z
   Total Products: 15
 - [Faces](https://sabrina-seck.de/collections/faces-1)
-  Updated: 2026-11-24T16:21:57Z
-  Total Products: 47
+  Updated: 2026-12-10T12:09:39Z
+  Total Products: 53
 - [Hydra](https://sabrina-seck.de/collections/hydra-1)
-  Updated: 2026-11-02T12:52:29Z
-  Total Products: 28
+  Updated: 2026-12-11T20:44:19Z
+  Total Products: 35
 - [Figürlich](https://sabrina-seck.de/collections/figurlich-1)
   Updated: 2026-10-03T10:06:58Z
   Total Products: 24
@@ -1340,6 +1431,9 @@
 - [Hydra Tiere](https://sabrina-seck.de/collections/hydra-tiere)
   Updated: 2026-11-26T17:48:21Z
   Total Products: 6
+- [expressionistisch](https://sabrina-seck.de/collections/expressionistisch)
+  Updated: 2026-12-06T18:48:07Z
+  Total Products: 0
 
 ## Store Pages
 
@@ -1377,7 +1471,7 @@
 ## Policies
 
 - [Privacy Policy](https://sabrina-seck.de/policies/privacy-policy)
-  Updated: 2026-11-27T09:19:08Z
+  Updated: 2026-12-09T15:23:51Z
 - [Shipping Policy](https://sabrina-seck.de/policies/shipping-policy)
   Updated: 2026-08-17T11:27:11Z
 - [Refund Policy](https://sabrina-seck.de/policies/refund-policy)
