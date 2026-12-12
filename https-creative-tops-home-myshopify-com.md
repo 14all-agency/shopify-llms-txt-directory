@@ -7,16 +7,16 @@
 - Created At: 2026-09-02T13:56:49Z
 - Contact Email: info@creativetopsinc.com
 - Contact Phone: 888-702-8281
-- Updated At: 2026-12-05T01:01:23.828Z
+- Updated At: 2026-12-12T01:15:40.712Z
 
 ## Products
 
 - [Tiseco Togo Double-Sided Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/togo-double-sided-placemat-rectangular): Tiseco Togo rectangular placemats in faux leather, double sided, 13 x 18 in, set of 4. Waterproof and wipe clean. Designed in Belgium. Eight colours.
-  Updated: 2026-11-06T01:46:12Z
+  Updated: 2026-12-10T08:59:51Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0435_CAMEL.png?v=1790185829
+  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0435_INDIANTAN_9_1add57d5-50c4-4f95-ab36-74cfdc1411eb.jpg?v=1790185823
   - [Black](https://creative-tops-home.myshopify.com/products/togo-double-sided-placemat-rectangular?variant=50134915678450)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0435BLACK.jpg?v=1790185828
@@ -88,11 +88,11 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0436CARAMEL.jpg?v=1790185819
     Price: $72.00 USD
 - [Tiseco Arbin Woven Vegan Leather Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/arbin-woven-vegan-leather-placemat-rectangular): Tiseco Arbin textured vegan leather placemats with a woven grain, 13 x 18 in, set of 4. Waterproof and wipe clean. Designed in Belgium. Four colours.
-  Updated: 2026-11-06T01:46:12Z
+  Updated: 2026-12-10T08:59:31Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0590_DARKGREY_2.jpg?v=1790185788
+  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0590_LEATHERBROWN_2.jpg?v=1789480125
   - [Black](https://creative-tops-home.myshopify.com/products/arbin-woven-vegan-leather-placemat-rectangular?variant=50134916825330)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0590_BLACK.jpg?v=1790185788
@@ -110,11 +110,11 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0590_TAUPE.jpg?v=1790185789
     Price: $72.00 USD
 - [Tiseco Purus Antibacterial Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/purus-microban-antibacterial-placemat-rectangular): Tiseco Purus rectangular placemats with Microban antibacterial protection, 13 x 18 in, set of 4. Phthalate free, made for family tables. Designed in Belgium.
-  Updated: 2026-11-13T07:52:10Z
+  Updated: 2026-12-10T08:59:46Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0625SAND_9-Edit.png?v=1790185764
+  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0625SAND4.jpg?v=1794556329
   - [Cappucino](https://creative-tops-home.myshopify.com/products/purus-microban-antibacterial-placemat-rectangular?variant=50134917087474)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0623_CAPPUCIN0.jpg?v=1790185761
@@ -296,11 +296,11 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0633TERRACOTTA.jpg?v=1790185439
     Price: $6.00 USD
 - [Tiseco Velmar Quilted Cotton Apron](https://creative-tops-home.myshopify.com/products/velmar-quilted-apron): Tiseco Velmar diamond-quilted apron in 80% cotton velour rib, 27.5 x 33.5 in, with adjustable neck strap and front pocket. Designed in Belgium. Three colours.
-  Updated: 2026-11-06T01:46:36Z
+  Updated: 2026-12-10T09:17:45Z
   Vendor: Tiseco
   Product Type: Aprons
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/9677BEIGE.jpg?v=1790185420
+  Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/9677_9690_9691_9687_9688_BEIGE.jpg?v=1796850882
   - [Beige](https://creative-tops-home.myshopify.com/products/velmar-quilted-apron?variant=50134937534706)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/9677BEIGE.jpg?v=1790185420
