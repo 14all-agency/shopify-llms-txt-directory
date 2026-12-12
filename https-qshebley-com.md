@@ -9,42 +9,42 @@
 - Created At: 2014-06-06T22:31:25Z
 - Contact Email: info@shopqbyqs.com
 - Contact Phone: 18883188144
-- Updated At: 2026-12-05T01:00:22.579Z
+- Updated At: 2026-12-12T01:01:51.625Z
 
 Que Shebley is an independent artisan brand specializing in handcrafted footwear. We provide a human-connected alternative to mass-market luxury, offering superior craftsmanship and a unique rationale for Millennial and Gen X shoppers who value quality over brand names. Our heritage is rooted in Lebanese craftsmanship, moving to the beat of our own drum to provide truly unique dress shoes and boots.
 
 ## Products
 
 - [Chalky W Balmoral Boots for Men Dress Styles](https://qshebley.com/products/the-chalky-w-boots): Chalky W Balmoral Boots showcase a sophisticated design with closed channel lacing, offering timeless elegance for formal occasions and a polished appearance.
-  Updated: 2026-09-23T15:24:39Z
+  Updated: 2026-12-10T10:49:23Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/chalky-w-balmoral-boots-men-dress-brown-leather-lace-up-216.webp?v=1760104322
   Price: $650.00 USD
 - [Juliano Chukka Men Dress Boots for Stylish Elegance](https://qshebley.com/products/juliano-chukka): Juliano Chukka offers a stylish blend of comfort and versatility in handmade dress boots, featuring camel lux suede and brown calf leather for a confident look.
-  Updated: 2026-09-23T15:24:38Z
+  Updated: 2026-12-10T10:46:52Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/juliano-chukka-men-dress-boots-two-toned-suede-leather-512.webp?v=1760104396
   Price: $450.00 USD
 - [Dealer Oxford Dress Shoe  Save on Stylish Footwear](https://qshebley.com/products/dealer-oxford-shoe): Dealer Oxford Dress Shoe features a timeless design with closed lacing and elegant details, ideal for any occasion while showcasing minor imperfections.
-  Updated: 2026-10-19T07:11:46Z
+  Updated: 2026-12-10T10:39:53Z
   Vendor: Que Shebley
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/dealer-oxford-dress-shoe-sample-eu-43-us-10--two-tone-leather-228.webp?v=1741883541
   Price: $224.97 USD
 - [Elegance Wholecut Sample  Now Available Online](https://qshebley.com/products/touched-by-elegance-dress-shoe): Touched by Elegance Wholecut sample features a sleek design with closed channel lacing, crafted from a single cut of leather for ultimate sophistication.
-  Updated: 2026-09-23T15:24:38Z
+  Updated: 2026-12-10T10:45:29Z
   Vendor: Que Shebley
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/touched-by-elegance-wholecut-sample-eu-43-us-10--pair-brown-986.webp?v=1741883556
   Price: $224.97 USD
 - [Alexander Loafers in Black Painted Calf Herringbone](https://qshebley.com/products/alexander-loafers): Alexander Loafers offer timeless style and comfort, crafted with Herringbone Sartorial and Black Painted Calf leather for a sophisticated look.
-  Updated: 2026-09-23T15:24:38Z
+  Updated: 2026-12-10T10:44:45Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -58,7 +58,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/ceaser-single-monk-men-dress-shoes-brown-crocodile-patterned-strap-796.webp?v=1760104508
   Price: $450.00 USD
 - [Gandhi Patina Double Monk Shoes for Elegant Style](https://qshebley.com/products/gandhi-patina-double-monk-shoes): Gandhi Patina Double Monk Shoes showcase an elegant design with brown flannel and crust patina leather, combining modern style with classic sophistication.
-  Updated: 2026-09-23T15:24:37Z
+  Updated: 2026-12-10T10:47:55Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -79,112 +79,112 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/abraham-double-monk-patina-shoes-men-dress-brown-leather-strap-780.webp?v=1760106763
   Price: $550.00 USD
 - [Azzedine Oxford Shoes for Men Dress Shoes](https://qshebley.com/products/azzedine-oxford-shoes): Azzedine Oxford Shoes feature a classic closed lacing style, crafted from tan calf leather with a brown leather sole, perfect for any occasion.
-  Updated: 2026-09-23T15:24:37Z
+  Updated: 2026-12-10T10:33:42Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/azzedine-oxford-shoes-men-dress-brown-tweed-951.webp?v=1760106861
   Price: $450.00 USD
 - [Pierre Military Brogue Boots for Timeless Style](https://qshebley.com/products/pierre-military-brogue-boots): Pierre Military Brogue Boots blend rugged durability with refined style, featuring a brogue pattern, tweed sartorial, and dark brown calf leather for a classic look.
-  Updated: 2026-09-23T15:24:36Z
+  Updated: 2026-12-10T10:34:35Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/pierre-military-brogue-boots-men-dress-brown-leather-tweed-327.webp?v=1760106952
   Price: $450.00 USD
 - [Bowie High Top Sneakers in Painted Calf Leather](https://qshebley.com/products/bowie-high-top-sneakers): Bowie High Top Sneakers feature a classic high-top design crafted from painted calf leather, offering style and comfort for casual wear with a chic cupsole.
-  Updated: 2026-09-23T15:24:36Z
+  Updated: 2026-12-10T10:43:58Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/bowie-high-top-sneakers-men-casual-shoes-two-tone-leather-high-top-748.webp?v=1760107140
   Price: $350.00 USD
 - [Jackson Chukka Boots for Men Dress Style](https://qshebley.com/products/jackson-chukka-boots): Jackson Chukka boots feature dark brown lux suede and beige calf leather, offering comfort and versatility for a stylish yet casual look.
-  Updated: 2026-09-23T15:24:36Z
+  Updated: 2026-12-10T10:42:15Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/jackson-chukka-boots-men-dress-brown-suede-343.webp?v=1760107440
   Price: $450.00 USD
 - [Testino Derby Shoes for Elegant Men's Attire](https://qshebley.com/products/testino): Testino Derby shoes feature a classic open lacing design in dark brown calf leather, offering versatility for both casual and formal attire.
-  Updated: 2026-09-23T15:24:36Z
+  Updated: 2026-12-10T10:44:01Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/testino-derby-shoes-men-dress-brown-leather-white-733.webp?v=1760107638
   Price: $450.00 USD
 - [Bourdin Full Brogue Shoes for Elegant Dress Style](https://qshebley.com/products/bourdin-full-brogue-shoes): Bourdin Full Brogue Shoes are classic dress shoes featuring a distinctive brogue pattern, crafted from dark brown calf leather for timeless elegance and style.
-  Updated: 2026-10-19T07:06:26Z
+  Updated: 2026-12-10T10:50:36Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/bourdin-full-brogue-shoes-men-dress-brown-leather-wingtip-778.webp?v=1741883791
   Price: $450.00 USD
 - [Avidon Loafers for Comfortable Stylish Footwear](https://qshebley.com/products/avidon-loafers): Avidon Loafers feature a classic design with a rounded toe, crafted from cognac box calf and beige calf leather for exceptional comfort and style. Shipping may vary.
-  Updated: 2026-10-19T07:06:31Z
+  Updated: 2026-12-10T10:48:55Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/avidon-loafers-men-dress-shoes-tweed-tassel-127.webp?v=1760111399
   Price: $450.00 USD
 - [Rudi Longwing Blucher in Brown Lux Suede](https://qshebley.com/products/rudi): Rudi Longwing Blucher offers a unique blend of style and sophistication with medium and dark brown Lux suede, perfect for formal occasions and office wear.
-  Updated: 2026-10-19T07:06:26Z
+  Updated: 2026-12-10T10:51:26Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/rudi-longwing-blucher-men-casual-shoes-two-tone-leather-wingtip-183.webp?v=1760111600
   Price: $450.00 USD
 - [Bardot Belgian Sneaker in Calf Leather for Men](https://qshebley.com/products/bardot-belgian-sneaker): The Bardot Belgian Sneaker combines the elegance of a Belgian loafer with the comfort of a sneaker, featuring brown calf leather and a durable cupsole.
-  Updated: 2026-09-23T15:24:35Z
+  Updated: 2026-12-10T10:45:57Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/bardot-belgian-sneaker-men-casual-shoes-beige-tassel-loafers-white-856.webp?v=1760112060
   Price: $350.00 USD
 - [Lloyd Wholecut Patina Shoes for Elegant Men](https://qshebley.com/products/lloyd-wholecut-patina-shoes): Lloyd Wholecut Patina shoes feature a sleek design in Cognac Crust Patina brown calf leather, offering elegance and sophistication for formal occasions.
-  Updated: 2026-10-19T07:06:31Z
+  Updated: 2026-12-10T10:34:46Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/lloyd-wholecut-patina-shoes-men-dress-brown-leather-150.webp?v=1760112205
   Price: $550.00 USD
 - [Dilya Double Monk Patina Men Dress Shoes Online](https://qshebley.com/products/dilya-double-monk-patina): Dilya Double Monk Patina features two straps, cognac Marble patina, and brown calf leather, offering a modern twist on classic elegance in men's fashion.
-  Updated: 2026-09-23T15:24:34Z
+  Updated: 2026-12-10T10:45:43Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/dilya-double-monk-patina-men-dress-shoes-brown-leather-strap-659.webp?v=1760112276
   Price: $550.00 USD
 - [Jabrann Single Monk Shoes in Medium Brown Color](https://qshebley.com/products/jabrann-single-monk): Jabrann Single Monk features a stylish single strap design in med brown lux suede and navy calf leather, offering comfort and modern sophistication for men.
-  Updated: 2026-09-23T15:24:34Z
+  Updated: 2026-12-10T10:40:16Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/jabrann-single-monk-men-dress-shoes-brown-leather-strap-598.webp?v=1760112372
   Price: $450.00 USD
 - [Shakspear Single Monk Stylish Men's Dress Shoes](https://qshebley.com/products/shakspear-single-monk): Shakspear Single Monk features a sleek design with khaki lux suede and navy painted calf, offering comfort and style for any occasion. Perfect for modern men.
-  Updated: 2026-09-23T15:24:34Z
+  Updated: 2026-12-10T10:44:43Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/shakspear-single-monk-men-dress-shoes-two-tone-strap-719.webp?v=1760112438
   Price: $450.00 USD
 - [Eisen Military Brogue Boots for Men Dress Style](https://qshebley.com/products/eisen-military-boots): Eisen Military Brogue Boots feature a striking brogue pattern and sturdy construction, blending ruggedness with refinement for every man's wardrobe.
-  Updated: 2026-09-23T15:24:34Z
+  Updated: 2026-12-10T10:38:14Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/eisen-military-brogue-boots-men-dress-brown-leather-tweed-wingtip-614.webp?v=1760112491
   Price: $450.00 USD
 - [Textured Hampton Belt Perfect for Any Occasion](https://qshebley.com/products/textured-hampton-belt): The Textured Hampton Belt features timeless stitching and hardware, crafted from medium brown calf and black nubuck for a sleek, minimal look.
-  Updated: 2026-09-23T15:24:33Z
+  Updated: 2026-12-10T10:36:30Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/textured-hampton-belt-belts-brown-woven-leather-silver-258.webp?v=1760112747
   Price: $225.00 USD
 - [Marsille Belt in Lux Suede for Distinctive Style](https://qshebley.com/products/marsille-belt): The Marsille Belt features lux suede in grey and khaki, designed to elevate any outfit with its bold style and unique craftsmanship. Perfect for standout looks.
-  Updated: 2026-09-23T15:24:33Z
+  Updated: 2026-12-10T10:33:14Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
@@ -198,7 +198,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/duran-croc-hampton-belt-belts-black-crocodile-patterned-leather-silver-966.webp?v=1760146259
   Price: $225.00 USD
 - [Hagen Single Monk Lux Suede Golf Shoes for Men](https://qshebley.com/products/single-monk-gulf-shoes): Hagen Single Monk Golf Shoes feature medium brown lux suede and navy lux suede, offering comfort and style with a distinctive single strap design.
-  Updated: 2026-10-19T07:06:32Z
+  Updated: 2026-12-10T10:42:09Z
   Vendor: Que Shebley
   Product Type: Men Gulf Shoes
   Availability: Available
@@ -212,14 +212,14 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/vardon-oxford-golf-shoes-men-two-tone-brown-leather-814.webp?v=1760198221
   Price: $475.00 USD
 - [FB Full Brogue Golf Shoes for Stylish Performance](https://qshebley.com/products/full-brogue-pebble-grain-shoes): FB Full Brogue Golf Shoes feature a handmade design with slight imperfections, providing unique style and comfort for golfers. Color variations may occur.
-  Updated: 2026-09-23T15:24:32Z
+  Updated: 2026-12-10T10:50:17Z
   Vendor: Que Shebley
   Product Type: Men Golf Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/fb-full-brogue-golf-shoes-men-tricolored-leather-914.webp?v=1760198183
   Price: $475.00 USD
 - [XO Double Monk Patina Stylish Men's Dress Shoes](https://qshebley.com/products/xo-double-monk): XO Double Monk Patina offers a modern twist with grey and cognac crust patina on brown calf leather, featuring a classic elegance and slightly square toe design.
-  Updated: 2026-10-19T07:06:32Z
+  Updated: 2026-12-10T10:51:24Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -233,49 +233,49 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/wt-full-brogue-patina-men-dress-shoes-two-tone-leather-wingtip-641.webp?v=1760146687
   Price: $550.00 USD
 - [NY Full Brogue Patina Dress Shoes for Men](https://qshebley.com/products/ny-full-brogue): NY Full Brogue Patina dress shoes feature a classic wingtip design in dark brown painted calf and cognac crust patina, ideal for any sophisticated wardrobe.
-  Updated: 2026-09-23T15:24:32Z
+  Updated: 2026-12-10T10:44:47Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/ny-full-brogue-patina-men-dress-shoes-two-toned-brown-leather-wingtip-253.webp?v=1760146785
   Price: $550.00 USD
 - [T Hardy Derby Shoes for Elegant Men’s Fashion](https://qshebley.com/products/t-hardy-derby-shoes): T Hardy Derby Shoes offer a timeless design with an open lacing system, crafted from cognac crust patina brown calf leather, suitable for both casual and formal occasions.
-  Updated: 2026-09-23T15:24:31Z
+  Updated: 2026-12-10T10:34:58Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/t-hardy-derby-shoes-men-dress-brown-leather-923.webp?v=1760146845
   Price: $550.00 USD
 - [J Milton Longwing Blucher Casual Shoes for Men](https://qshebley.com/products/j-milton-longwing-blucher): The J Milton Longwing Blucher features a unique design with brogue detailing, making it suitable for both formal occasions and office wear. Available in various colors.
-  Updated: 2026-09-23T15:24:31Z
+  Updated: 2026-12-10T10:40:59Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/j-milton-longwing-blucher-men-casual-shoes-black-gray-patent-leather-744.webp?v=1760146892
   Price: $450.00 USD
 - [Mina Sartorial Single Monk Dress Shoes for Men](https://qshebley.com/products/sartorial-single-monk): Mina Sartorial single monk features a sleek design with black painted calf leather and a comfortable fit, making it a stylish staple in men's dress shoes.
-  Updated: 2026-09-23T15:24:31Z
+  Updated: 2026-12-10T10:41:13Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mina-sartorial-single-monk-men-dress-shoes-pair-black-leather-tweed-569.webp?v=1760146945
   Price: $450.00 USD
 - [JT Chelsea Patina Boots for Elegant Men's Style](https://qshebley.com/products/jt-chelsea-patina-boots): JT Chelsea Patina Boots offer a timeless blend of style and versatility, crafted from grey crust and black calf leather for a polished look in any setting.
-  Updated: 2026-09-23T15:24:31Z
+  Updated: 2026-12-10T10:44:40Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/jt-chelsea-patina-boots-men-dress-pair-black-leather-117.webp?v=1760147066
   Price: $650.00 USD
 - [Ineffable Double Monk Shoes for Men in Stylish Design](https://qshebley.com/products/ineffable-double-monk): Ineffable Double Monk shoes feature two stylish straps, combining modern elegance with traditional craftsmanship in flannel dark grey and black calf leather.
-  Updated: 2026-09-23T15:24:30Z
+  Updated: 2026-12-10T10:52:24Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/ineffable-double-monk-men-dress-shoes-pair-mens-strap-562.webp?v=1760147303
   Price: $450.00 USD
 - [LH Double Monk Shoes in Elegant Monk Patina Finish](https://qshebley.com/products/lh-double-monk): LH Double Monk shoes feature a sleek design with a denim crust patina or black calf leather, offering a modern twist on classic elegance for stylish men.
-  Updated: 2026-09-23T15:24:30Z
+  Updated: 2026-12-10T10:33:18Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -289,42 +289,42 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/gent-double-monk-men-dress-shoes-pair-mens-strap-509.webp?v=1760147582
   Price: $450.00 USD
 - [Emperor Chelsea Suede Boot for Elegant Style](https://qshebley.com/products/emperor-chelsea-suede-boot): Emperor Chelsea Suede Boot offers timeless elegance with dark brown lux suede and brown leather sole. A versatile choice for both formal and casual styles.
-  Updated: 2026-09-23T15:24:30Z
+  Updated: 2026-12-10T10:42:15Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/emperor-chelsea-suede-boot-men-dress-boots-two-tone-leather-908.webp?v=1760147681
   Price: $450.00 USD
 - [GI Double Monk Patina Dress Shoes for Men](https://qshebley.com/products/gi-double-monk-patina): GI Double Monk Patina offers a modern twist on classic elegance with its brown camo patina, leather sole, and stylish double monk strap design.
-  Updated: 2026-09-23T15:24:30Z
+  Updated: 2026-12-10T10:47:41Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/gi-double-monk-patina-men-dress-shoes-camo-patterned-leather-strap-218.webp?v=1760147766
   Price: $550.00 USD
 - [Elegant GO Jodpur Boots for Men Dress Collection](https://qshebley.com/products/go-jodpur-boots): GO Jodpur Boots feature an equestrian-inspired design with a strap-and-buckle fastener, crafted from sand lux suede, exemplifying classic men’s shoemaking.
-  Updated: 2026-10-19T07:06:31Z
+  Updated: 2026-12-10T10:33:39Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/go-jodpur-boots-men-dress-beige-leather-ankle-765.webp?v=1760147821
   Price: $450.00 USD
 - [Marlene Ladies Derby Wingtip Dress Shoes for Women](https://qshebley.com/products/marlene-derby-wingtip): Marlene Ladies Derby Wingtip features a unique long wingtip design in dark brown lux suede, perfect for formal occasions and office wear with classic elegance.
-  Updated: 2026-09-23T15:24:29Z
+  Updated: 2026-12-10T10:42:51Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/marlene-ladies-derby-wingtip-women-dress-shoes-brown-leather-suede-510.webp?v=1760148042
   Price: $450.00 USD
 - [GEO Jodhpur Patina Boots for Elegant Men's Dress Style](https://qshebley.com/products/geo-jodhpur-boots): GEO Jodhpur Patina Boots feature an equestrian-inspired design with a strap-and-buckle fastener and a stylish cognac crust patina, epitomizing classic men’s footwear.
-  Updated: 2026-09-23T15:24:29Z
+  Updated: 2026-12-10T10:39:54Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/geo-jodhpur-patina-boots-men-dress-brown-leather-monk-strap-394.webp?v=1760148250
   Price: $650.00 USD
 - [Testino 2 Derby Patina Casual Shoes for Men](https://qshebley.com/products/testino-2-derby): Testino 2 Derby Patina offers a timeless style with an open lacing system, crafted in denim crust and cognac crust patina, perfect for casual and formal wear.
-  Updated: 2026-09-23T15:24:29Z
+  Updated: 2026-12-10T10:40:38Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -338,28 +338,28 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mary-woman-double-monk-women-dress-shoes-brown-leather-strap-124.webp?v=1760149348
   Price: $450.00 USD
 - [Maryet Kiltie Unisex Monk Strap in Painted Calf](https://qshebley.com/products/mary-kilie-unisex-monk-strap): Maryet Kiltie Unisex Monk Strap features a blend of brogue details and fringes on the upper, crafted from painted calf for contemporary elegance.
-  Updated: 2026-09-23T15:24:28Z
+  Updated: 2026-12-10T10:49:55Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/maryet-kiltie-unisex-monk-strap-women-dress-shoes-pair-leather-180.webp?v=1760149464
   Price: $450.00 USD
 - [Elizabeth Ladies Brogue Boots for Elegant Style](https://qshebley.com/products/elizabeth-borgue-boots): Elizabeth Ladies Brogue Boots feature a classic silhouette with a beautiful brogue pattern, crafted from grey lux suede and calf leather for a refined yet rugged look.
-  Updated: 2026-09-23T15:24:28Z
+  Updated: 2026-12-10T10:49:58Z
   Vendor: Que Shebley
   Product Type: women dress boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/elizabeth-ladies-brogue-boots-women-dress-gray-leather-wingtip-328.webp?v=1760149607
   Price: $450.00 USD
 - [Thomas Jodhpur Boots for Elegant Men's Style](https://qshebley.com/products/thomas-jodhpur-boots): Thomas Jodhpur Boots offer an equestrian-inspired design with a strap-and-buckle fastener, representing a classic in men's footwear craftsmanship.
-  Updated: 2026-09-23T15:24:28Z
+  Updated: 2026-12-10T10:50:42Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/thomas-jodhpur-boots-men-dress-burgundy-suede-ankle-680.webp?v=1760149666
   Price: $450.00 USD
 - [Herodotus Jodhpur Boots for Men - Stylish Dress Footwear](https://qshebley.com/products/herodotus-jodhpur-boots): Herodotus Jodhpur Boots feature a classic equestrian design with a strap-and-buckle fastener, blending style and tradition for the modern man.
-  Updated: 2026-09-23T15:24:27Z
+  Updated: 2026-12-10T10:52:26Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
@@ -373,14 +373,14 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/david-monti-chukkas-men-dress-boots-two-tone-leather-chukka-575.webp?v=1760149790
   Price: $450.00 USD
 - [Royalty Jodhpur Boots for Men Dress Style](https://qshebley.com/products/royalty-jodhpur-boots): Royalty Jodhpur Boots feature an elegant strap-and-buckle design, inspired by traditional equestrian footwear, combining style and comfort for the modern man.
-  Updated: 2026-09-23T15:24:27Z
+  Updated: 2026-12-10T10:49:38Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/royalty-jodhpur-boots-men-dress-pair-beige-ankle-157.webp?v=1760150056
   Price: $450.00 USD
 - [Commando 2 Chelsea Patina Boots for Men Casual Style](https://qshebley.com/products/commando-2-chelsea-patina-boots): Commando 2 Chelsea Patina Boots offer a polished look with grey camo patina and black calf leather, blending elegance with versatility for any occasion.
-  Updated: 2026-09-23T15:24:27Z
+  Updated: 2026-12-10T10:48:53Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -394,182 +394,182 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/tima-double-monk-men-dress-shoes-pair-brown-leather-942.webp?v=1760150296
   Price: $450.00 USD
 - [Gina Women Double Monk Stylish Dress Shoes Online](https://qshebley.com/products/gina-women-double-monk): Gina Women Double Monk shoes feature two elegant straps, combining modern style with classic charm. Crafted from cognac polished calf and tan leather for sophistication.
-  Updated: 2026-09-23T15:24:26Z
+  Updated: 2026-12-10T10:37:09Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/gina-women-double-monk-dress-shoes-tan-tweed-strap-379.webp?v=1760150367
   Price: $450.00 USD
 - [Z Ladies Military Brogue Boot for Stylish Comfort](https://qshebley.com/products/z-women-military-brogue): Z Ladies Military Brogue combines a beautiful brogue pattern with a classic silhouette, offering a rugged yet refined look in every wardrobe.
-  Updated: 2026-09-23T15:24:26Z
+  Updated: 2026-12-10T10:36:48Z
   Vendor: Que Shebley
   Product Type: women dress boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/z-ladies-military-brogue-women-dress-boots-brown-leather-tweed-wingtip-298.webp?v=1760150428
   Price: $450.00 USD
 - [Capone Patina Balmoral Boots for Men Dress Style](https://qshebley.com/products/al-capone-patina-balmoral-boots): Al Capone Patina Balmoral Boots feature a luxurious dark brown suede with a classic silhouette, exemplifying sophistication and timeless European style.
-  Updated: 2026-10-19T07:06:32Z
+  Updated: 2026-12-10T10:51:07Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/al-capone-patina-balmoral-boots-men-dress-brown-leather-black-suede-690.webp?v=1760150491
   Price: $650.00 USD
 - [Boss Belgian Patina Sneaker for Men Casual Style](https://qshebley.com/products/boss-belgian-patina-sneaker): Boss Belgian Patina sneaker features classic Belgian loafer design with comfortable cupsole, crafted in cognac crust patina brown calf leather for timeless style.
-  Updated: 2026-09-23T15:24:26Z
+  Updated: 2026-12-10T10:36:22Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/boss-belgian-patina-sneaker-men-casual-shoes-brown-leather-slip-103.webp?v=1760150606
   Price: $475.00 USD
 - [Julieta Woman Double Monk Stylish Dress Shoes](https://qshebley.com/products/julieta-woman-double-monk): Julieta Woman Double Monk features two elegant straps and a modern design, crafted from navy calf and orange leather with a striking turquoise sole.
-  Updated: 2026-09-23T15:24:25Z
+  Updated: 2026-12-10T10:47:58Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/julieta-woman-double-monk-women-dress-shoes-blue-leather-strap-375.webp?v=1760150660
   Price: $450.00 USD
 - [Mizarble Wellington Slip On Men's Dress Shoes](https://qshebley.com/products/mizarble-wellington-slip-on): Mizarble Wellington slip on shoes combine elegance and comfort with a classic design. Crafted from brown velvet and calf leather, they offer a sophisticated look.
-  Updated: 2026-09-23T15:24:25Z
+  Updated: 2026-12-10T10:43:02Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mizarble-wellington-slip-on-men-dress-shoes-brown-suede-loafers-438.webp?v=1760150723
   Price: $425.00 USD
 - [Mizrable II Wellington Slip On Available Now](https://qshebley.com/products/mizrable-ii-wellington-slip-on): Explore Mizrable II Wellington slip-on shoes at Que Shebley. Sophisticated tan suede loafers with skull design, embodying luxury bespoke artistry for men.
-  Updated: 2026-09-01T03:22:17Z
+  Updated: 2026-12-10T10:43:48Z
   Vendor: Que Shebley
   Product Type: wholesale
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mizrable-ii-wellington-slip-on-wholesale-tan-suede-loafers-skull-587.webp?v=1760150890
   Price: $425.00 USD
 - [Sinere Full Brogue Shoes Adding to Your Cart](https://qshebley.com/products/sinere-full-brogue): Sinere Full Brogue shoes feature a classic wingtip design with a brogue pattern, available in navy lux suede and beige calf leather for timeless style.
-  Updated: 2026-09-23T15:24:25Z
+  Updated: 2026-12-10T10:39:44Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/sinere-full-brogue-men-casual-shoes-navy-blue-leather-suede-wingtip-225.webp?v=1760151602
   Price: $450.00 USD
 - [Azuna Double Monk Casual Shoes for Men](https://qshebley.com/products/azuna-double-monk): Azuna Double Monk features two elegant straps, cognac painted calf leather, and a rounded toe, offering a modern twist on classic men's fashion.
-  Updated: 2026-10-19T07:06:31Z
+  Updated: 2026-12-10T10:34:47Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/azuna-double-monk-men-casual-shoes-brown-leather-strap-629.webp?v=1760151639
   Price: $450.00 USD
 - [Toka Patina Chukkas for Stylish Men's Dress Boots](https://qshebley.com/products/toka-patina-chukkas): Toka Patina Chukkas feature unique height and comfort, blending denim crust patina and navy calf leather, perfect for versatile men's dress footwear.
-  Updated: 2026-09-23T15:24:25Z
+  Updated: 2026-12-10T10:43:37Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/toka-patina-chukkas-men-dress-boots-blue-leather-chukka-113.webp?v=1760151677
   Price: $550.00 USD
 - [Susan Kiltie Unisex Monk Strap Shoes for Women](https://qshebley.com/products/susan-kiltie-unisex-monk-strap): Susan Kiltie unisex Monk Strap features a stylish blend of brogue and kiltie design, offering unique flair in a contemporary dress shoe for women.
-  Updated: 2026-09-23T15:24:24Z
+  Updated: 2026-12-10T10:47:48Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/susan-kiltie-unisex-monk-strap-women-dress-shoes-pair-blue-suede-785.webp?v=1760151748
   Price: $450.00 USD
 - [Gina Kiltie Unisex Monk Strap Dress Shoes](https://qshebley.com/products/gina-kilie-unisex-monk-strap): Gina Kiltie unisex Monk Strap features a stylish blend of brogue details and classic dress monk straps, ideal for contemporary footwear choices.
-  Updated: 2026-09-23T15:24:24Z
+  Updated: 2026-12-10T10:50:01Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/gina-kiltie-unisex-monk-strap-women-dress-shoes-burgundy-leather-182.webp?v=1760151789
   Price: $450.00 USD
 - [Pete Patina Longwing Blucher Men Dress Shoes Online](https://qshebley.com/products/pete-patina-longwing-blucher): Pete Patina Longwing Blucher features a unique brogue design with grey crust patina and red painted calf, making it ideal for formal and office wear.
-  Updated: 2026-09-23T15:24:24Z
+  Updated: 2026-12-10T10:43:24Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/pete-patina-longwing-blucher-men-dress-shoes-pair-blue-leather-wingtip-768.webp?v=1760152093
   Price: $550.00 USD
 - [Battle Patina Chukkas Handmade Men's Dress Boots](https://qshebley.com/products/battle-patina-chukkas): Battle Patina Chukkas are handcrafted men's dress boots, showcasing unique color variations and natural imperfections for a distinctive look and style.
-  Updated: 2026-09-23T15:24:24Z
+  Updated: 2026-12-10T10:41:14Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/battle-patina-chukkas-men-dress-boots-camouflage-leather-chukka-122.webp?v=1760152271
   Price: $550.00 USD
 - [Star Chelsea Suede Boot for Stylish Men’s Footwear](https://qshebley.com/products/star-chelsea-suede-boot): Star Chelsea Suede Boot offers timeless elegance with its navy lux suede and red calf leather. A versatile choice for both formal and casual attire.
-  Updated: 2026-09-23T15:24:23Z
+  Updated: 2026-12-10T10:48:32Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/star-chelsea-suede-boot-men-dress-boots-pair-black-960.webp?v=1760152313
   Price: $450.00 USD
 - [Drew Octavian Boots for Sophisticated Style](https://qshebley.com/products/drew-octavian-boots): Drew Octavian Boots combine the elegance of monk dress shoes with boot durability, featuring a double buckle design and side zip fastening for versatility.
-  Updated: 2026-09-23T15:24:23Z
+  Updated: 2026-12-10T10:38:15Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/drew-octavian-boots-men-dress-black-leather-suede-monk-strap-840.webp?v=1760152384
   Price: $450.00 USD
 - [Johndow Double Monk Casual Shoes for Men](https://qshebley.com/products/johndow-double-monk): Johndow Double Monk shoes feature an elegant design with sand lux suede and beige calf leather, offering a modern twist on classic men’s fashion.
-  Updated: 2026-10-19T07:06:35Z
+  Updated: 2026-12-10T10:41:28Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/johndow-double-monk-men-casual-shoes-beige-strap-579.webp?v=1741885497
   Price: $450.00 USD
 - [Robins Loafers for Comfort and Style in Dress Shoes](https://qshebley.com/products/robins-loafers): Robins Loafers offer a blend of comfort and style, featuring a rounded toe design, premium materials, and versatile appeal for both office and weekend wear.
-  Updated: 2026-09-23T15:24:23Z
+  Updated: 2026-12-10T10:50:57Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/robins-loafers-men-dress-shoes-beige-leather-horsebit-252.webp?v=1741490822
   Price: $450.00 USD
 - [Mena Loafers for Stylish Comfort in Men's Dress Shoes](https://qshebley.com/products/mena-loafers): Mena Loafers offer a blend of comfort and style with their sand lux suede and cognac painted calf design, perfect for both the office and weekend outings.
-  Updated: 2026-09-23T15:24:22Z
+  Updated: 2026-12-10T10:48:00Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mena-loafers-men-dress-shoes-beige-suede-tassel-618.webp?v=1760196958
   Price: $450.00 USD
 - [Timo Camo Patina Loafers for Stylish Men’s Dress Shoes](https://qshebley.com/products/timo-camo-patina-loafers): Timo Camo Patina Loafers feature a blend of burgundy and black full grain leather, offering comfort and style for both casual and professional settings.
-  Updated: 2026-09-23T15:24:22Z
+  Updated: 2026-12-10T10:51:13Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/timo-camo-patina-loafers-men-dress-shoes-red-camouflage-tassel-997.webp?v=1741885619
   Price: $550.00 USD
 - [Nationals Golf Shoes for Men - Premium Quality Fit](https://qshebley.com/products/nationals-golf-shoes): Nationals Golf Shoes feature a modern double monk design with premium leather, combining elegance and style for the discerning golfer. Perfect for any occasion.
-  Updated: 2026-09-23T15:23:44Z
+  Updated: 2026-12-10T10:44:48Z
   Vendor: Que Shebley
   Product Type: Men Golf Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/nationals-golf-shoes-men-two-buckle-plaid-766.webp?v=1760198075
   Price: $475.00 USD
 - [Lee Belgian Slipper for Men Dress Shoes Online](https://qshebley.com/products/lee-belgian-sneaker): Lee Belgian Slipper combines elegance and comfort with its structured design, seamless stitching, and premium materials, ideal for an elevated casual style.
-  Updated: 2026-09-23T15:23:44Z
+  Updated: 2026-12-10T10:35:36Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/lee-belgian-slipper-men-dress-shoes-blue-tassel-loafers-855.webp?v=1741885670
   Price: $350.00 USD
 - [Jimmy Octavian Patina Boots for Men Dress Style](https://qshebley.com/products/jimmy-octavian-boots): Jimmy Octavian Patina Boots combine the elegance of a monk dress shoe with boot durability, featuring double buckle and side zip for effortless style transitions.
-  Updated: 2026-09-23T15:23:44Z
+  Updated: 2026-12-10T10:45:26Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/jimmy-octavian-patina-boots-men-dress-pair-leather-monk-strap-229.webp?v=1741885703
   Price: $650.00 USD
 - [Utah Patina Chelsea Boots for Distinguished Style](https://qshebley.com/products/utah-patina-chelsea-boots): Utah Patina Chelsea Boots offer a timeless design with cognac and burgundy crust patina leather, ideal for both formal and casual attire.
-  Updated: 2026-09-23T15:23:44Z
+  Updated: 2026-12-10T10:50:40Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/utah-patina-chelsea-boots-men-dress-burgundy-leather-967.webp?v=1741885789
   Price: $650.00 USD
 - [Tito Drake Slipon Dress Shoes for Men](https://qshebley.com/products/tito-drake-slipon): Tito Drake Slipon features a classic low-profile design in wine suede and black calf leather, offering stylish comfort without laces or straps. Ideal for casual wear.
-  Updated: 2026-09-23T15:23:43Z
+  Updated: 2026-12-10T10:39:45Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/tito-drake-slipon-men-dress-shoes-burgundy-velvet-loafers-embroidery-171.webp?v=1741885818
   Price: $425.00 USD
 - [Empire Single Monk Patina Stylish Men's Dress Shoes](https://qshebley.com/products/empire-single-monk-patina): Empire Single Monk Patina features a stylish single strap design in navy calf leather, perfect for making a sophisticated statement in men's dress shoes.
-  Updated: 2026-10-19T07:06:35Z
+  Updated: 2026-12-10T10:34:59Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -648,7 +648,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
     Availability: Available
     Price: $1,025.00 USD
 - [Hero Double Monk Casual Shoes for Men](https://qshebley.com/products/hero-double-monk): Hero Double Monk offers a modern take on classic footwear, featuring two straps and elegant design in premium materials for a stylish addition to men’s fashion.
-  Updated: 2026-09-23T15:23:43Z
+  Updated: 2026-12-10T10:45:52Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -662,7 +662,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/rosa-kiltie-unisex-monk-strap-women-dress-shoes-two-toned-leather-355.webp?v=1741886029
   Price: $450.00 USD
 - [Juliet Kiltie Womens Patina Monk Dress Shoes](https://qshebley.com/products/juliet-kiltie-womens-patina-monk-strap): Juliet Kiltie Womens Patina Monk features brown kid suede and calf leather, with a commando sole, handcrafted to provide unique style and comfort.
-  Updated: 2026-09-23T15:23:42Z
+  Updated: 2026-12-10T10:38:52Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
@@ -683,21 +683,21 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/luther-octavian-boots-men-dress-black-leather-suede-ankle-901.webp?v=1741886157
   Price: $450.00 USD
 - [Manny High Top Sneakers in Painted Calf Leather](https://qshebley.com/products/manny-high-top-sneakers): Manny High Top Sneakers feature a classic silhouette with a youthful twist, crafted from painted calf leather and set on a white cupsole for casual elegance.
-  Updated: 2026-09-23T15:23:42Z
+  Updated: 2026-12-10T10:47:42Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/manny-high-top-sneakers-men-casual-shoes-brown-leather-high-top-785.webp?v=1741886209
   Price: $350.00 USD
 - [Evander Trainer Sneaker for Men Casual Style](https://qshebley.com/products/evander-trainer-sneaker): The Evander Trainer Sneaker features a sleek design with a cupsole, combining comfort and style for everyday wear. Crafted from premium materials for durability.
-  Updated: 2026-09-23T15:23:41Z
+  Updated: 2026-12-10T10:40:48Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/evander-trainer-sneaker-men-casual-shoes-pair-white-leather-sneakers-201.webp?v=1741886257
   Price: $350.00 USD
 - [Vegas Patina High Top Sneakers for Men Casual Wear](https://qshebley.com/products/vegas-high-top-sneakers): Vegas Patina high top sneakers feature a classic design with brown calf leather and a white rubber cupsole, ideal for casual wear and stylish comfort.
-  Updated: 2026-09-23T15:23:41Z
+  Updated: 2026-12-10T10:42:47Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -711,91 +711,91 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/tommy-windowpane-chelsea-boot-men-dress-boots-plaid-697.webp?v=1741491360
   Price: $450.00 USD
 - [Mira Ladies Brogue Shoes for Elegant Dress Styles](https://qshebley.com/products/ladies-full-brogue): Mira Ladies Full Brogue Shoes feature a classic wingtip design with brogue detailing, crafted from navy calf leather for elegance and durability in dress shoes.
-  Updated: 2026-09-23T15:23:41Z
+  Updated: 2026-12-10T10:35:18Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mira-ladies-full-brogue-shoes-women-dress-blue-leather-plaid-449.webp?v=1741886322
   Price: $550.00 USD
 - [Julio Venice Belt for Trainer Sneakers and Style](https://qshebley.com/products/julio-venice-belt): The Julio Venice Belt offers a unique blend of style and craftsmanship, perfect for pairing with trainer sneakers. Handmade with minor natural imperfections.
-  Updated: 2026-10-19T07:06:35Z
+  Updated: 2026-12-10T10:44:50Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/julio-venice-belt-belts-brown-leather-houndstooth-433.webp?v=1759256928
   Price: $250.00 USD
 - [Dtown Marseille Belt Handmade Accessories for You](https://qshebley.com/products/dtown-marseille-belt): The Dtown Marseille Belt features handmade craftsmanship, unique color variations, and natural imperfections, offering a distinctive accessory for any wardrobe.
-  Updated: 2026-10-19T07:06:36Z
+  Updated: 2026-12-10T10:47:47Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/dtown-marseille-belt-belts-brown-white-leather-gold-836.webp?v=1759257152
   Price: $250.00 USD
 - [Romeo Venice Belt Elegant Design for Luxury Style](https://qshebley.com/products/romeo-venice-belt): The Romeo Venice Belt features customizable options with dual channels, available in leather or contrasting materials, elevating your style with fine quality.
-  Updated: 2026-09-23T15:23:40Z
+  Updated: 2026-12-10T10:35:15Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/romeo-venice-belt-belts-blue-leather-plaid-957.webp?v=1741886416
   Price: $250.00 USD
 - [Caine Balmoral Patina Boots for Elegant Style](https://qshebley.com/products/caine-balmoral-boots): Caine Balmoral Patina Boots offer a sophisticated blend of vintage European style and modern elegance, featuring closed channel lacing and rich brown calf leather.
-  Updated: 2026-10-19T07:06:35Z
+  Updated: 2026-12-10T10:50:51Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/caine-balmoral-patina-boots-men-dress-brown-leather-tweed-lace-up-508.webp?v=1741886438
   Price: $650.00 USD
 - [Dillinger Whole Cut Patina Men’s Dress Shoes](https://qshebley.com/products/dillinger-whole-cut-patina): Dillinger Whole Cut Patina features a sleek design crafted from a single leather cut, showcasing denim and cognac crust patina for an elegant, formal appearance.
-  Updated: 2026-09-23T15:23:39Z
+  Updated: 2026-12-10T10:33:00Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/dillinger-whole-cut-patina-men-dress-shoes-pair-brown-leather-748.webp?v=1741886484
   Price: $550.00 USD
 - [Spartacus Whole Cut Patina Men Dress Shoes Online](https://qshebley.com/products/spartacus-whole-cut-patina): Spartacus Whole Cut Patina shoes feature a sleek design crafted from a single cut of leather, offering elegance and sophistication for formal occasions.
-  Updated: 2026-09-23T15:23:39Z
+  Updated: 2026-12-10T10:33:53Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/spartacus-whole-cut-patina-men-dress-shoes-camouflage-patterned-214.webp?v=1741886518
   Price: $550.00 USD
 - [Roselli Whole Cut Patina Luxury Dress Shoes](https://qshebley.com/products/roselli-whole-cut-patina): Roselli Whole Cut Patina shoes are crafted from a single cut of leather, featuring a sleek design with closed channel lacing and a luxurious cognac crust patina finish.
-  Updated: 2026-09-23T15:23:39Z
+  Updated: 2026-12-10T10:42:35Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/roselli-whole-cut-patina-men-dress-shoes-brown-leather-wingtip-260.webp?v=1741886542
   Price: $550.00 USD
 - [Mario Whole Cut Patina Dress Shoes for Men](https://qshebley.com/products/mario-whole-cut-patina): Mario Whole Cut Patina offers a sleek, formal design made from a single cut of leather, featuring closed channel lacing and a rounded toe for classic elegance.
-  Updated: 2026-09-23T15:23:39Z
+  Updated: 2026-12-10T10:33:31Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mario-whole-cut-patina-men-dress-shoes-brown-leather-127.webp?v=1741886588
   Price: $550.00 USD
 - [Cheung Patina Hampton Handmade Belt for Everyday Use](https://qshebley.com/products/cheung-patina-hampton-belt): The Cheung Patina Hampton Belt offers a unique handmade design with natural color variations, ensuring each piece is distinct and elegantly crafted.
-  Updated: 2026-09-23T15:23:39Z
+  Updated: 2026-12-10T10:41:41Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/cheung-patina-hampton-belt-belts-brown-leather-gold-buckle-795.webp?v=1759257359
   Price: $350.00 USD
 - [Vito Patina Hampton Classic Belt for Any Occasion](https://qshebley.com/products/vito-patina-hampton-belt): Vito Patina Hampton Belt offers a timeless design with sleek stitching and khaki crust patina, perfect for any occasion and handmade for unique charm.
-  Updated: 2026-09-23T15:23:38Z
+  Updated: 2026-12-10T10:36:02Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/vito-patina-hampton-belt-belts-olive-green-leather-silver-896.webp?v=1741886684
   Price: $350.00 USD
 - [Corallo Hampton Patina Belt for Elegant Style](https://qshebley.com/products/corallo-hampton-patina-belt): Corallo Hampton Patina Belt features handcrafted elegance, unique color variations, and a perfect complement to Patina Chelsea Boots for refined style.
-  Updated: 2026-09-23T15:23:38Z
+  Updated: 2026-12-10T10:39:43Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/corallo-hampton-patina-belt-belts-brown-leather-gold-buckle-892.webp?v=1759267321
   Price: $325.00 USD
 - [Oobama Whole Cut Patina Shoes for Men](https://qshebley.com/products/oobama-whole-cut-patina): Oobama Whole Cut Patina shoes embody elegance with their sleek design, crafted from a single cut of leather, featuring closed channel lacing and limited stitching.
-  Updated: 2026-09-23T15:23:38Z
+  Updated: 2026-12-10T10:45:27Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -809,84 +809,84 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/glimco-double-monk-men-dress-shoes-mens-plaid-crocodile-strap-328.webp?v=1741886746
   Price: $450.00 USD
 - [Shapiro Saddle Golf Shoes for Stylish Performance](https://qshebley.com/products/shapiro-golf-shoes): Shapiro Saddle Golf shoes feature a stylish two-tone design with premium leather, offering versatility for both casual and formal occasions in comfortable footwear.
-  Updated: 2026-09-23T15:23:37Z
+  Updated: 2026-12-10T10:43:02Z
   Vendor: Que Shebley
   Product Type: Men Golf Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/shapiro-saddle-golf-shoes-men-tartan-leather-319.webp?v=1741886766
   Price: $475.00 USD
 - [Benz Single Monk Shoes in Painted Calf Leather](https://qshebley.com/products/benz-single-monk-patina): Benz Single Monk shoes feature a single strap and buckle design, crafted from high-quality painted calf leather, blending comfort with sophisticated style.
-  Updated: 2026-09-23T15:23:37Z
+  Updated: 2026-12-10T10:41:46Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/benz-single-monk-men-dress-shoes-blue-plaid-strap-949.webp?v=1741886851
   Price: $450.00 USD
 - [Amuso Wellington Slip On Dress Shoes for Men](https://qshebley.com/products/amuso-wellington-slip-on): Amuso Wellington slip on features a low-profile design in black patent leather and red calf leather, offering comfort with a classic aesthetic for formal occasions.
-  Updated: 2026-09-23T15:23:37Z
+  Updated: 2026-12-10T10:42:16Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/amuso-wellington-slip-on-men-dress-shoes-pair-shiny-black-tassel-719.webp?v=1741886871
   Price: $425.00 USD
 - [Master Windowpane Loafers for Elegant Footwear Choices](https://qshebley.com/products/master-windowpane-loafers): Master Windowpane Loafers combine classic style with exceptional comfort, featuring tartan sartorial designs and quality materials for versatile wear.
-  Updated: 2026-09-23T15:23:37Z
+  Updated: 2026-12-10T10:50:53Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/master-windowpane-loafers-men-dress-shoes-plaid-patterned-mens-566.webp?v=1741886923
   Price: $450.00 USD
 - [Chhota Saddle Patina Shoes for Timeless Style](https://qshebley.com/products/chhota-patina-saddle-shoes): Chhota Saddle Patina shoes blend cognac and brown crust patina leather, offering a classic two-tone style perfect for both casual and formal occasions.
-  Updated: 2026-09-23T15:23:37Z
+  Updated: 2026-12-10T10:35:19Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/chhota-saddle-patina-shoes-men-dress-brown-leather-256.webp?v=1741886948
   Price: $550.00 USD
 - [Lincoln Military Brogue Boots for Men Dress Style](https://qshebley.com/products/lincoln-military-boots): Lincoln Military Brogue Boots feature a unique brogue pattern, brown calf leather, and a commando sole, combining rugged durability with refined style.
-  Updated: 2026-09-23T15:23:36Z
+  Updated: 2026-12-10T10:49:38Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/lincoln-military-brogue-boots-men-dress-burgundy-leather-wingtip-630.webp?v=1741887038
   Price: $650.00 USD
 - [Ronaldo Jodhpur Boots for Elegant Men’s Style](https://qshebley.com/products/ronaldo-jodhpur-boots): Ronaldo Jodhpur Boots feature an equestrian-inspired design with a strap-and-buckle fastener, blending classic style with luxury craftsmanship for men.
-  Updated: 2026-09-23T15:23:36Z
+  Updated: 2026-12-10T10:34:25Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/ronaldo-jodhpur-boots-men-dress-two-toned-leather-ankle-buckle-734.webp?v=1741887083
   Price: $450.00 USD
 - [Miltiades Longwing Blucher Men's Casual Shoes](https://qshebley.com/products/miltiades-longwing-blucher): Miltiades Longwing Blucher features a unique Long Wingtip design, blending classic style with versatility for formal occasions and office wear. Available in various materials.
-  Updated: 2026-09-23T15:23:36Z
+  Updated: 2026-12-10T10:49:33Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/miltiades-longwing-blucher-men-casual-shoes-black-leather-plaid-dress-443.webp?v=1741887134
   Price: $450.00 USD
 - [Roger Trainer Sneaker for Men Casual Style](https://qshebley.com/products/roger-trainer-sneaker): Roger Trainer Sneaker offers a sleek, comfortable design with a classic cupsole. Ideal for daily wear, it pairs effortlessly with casual outfits.
-  Updated: 2026-09-23T15:23:36Z
+  Updated: 2026-12-10T10:33:07Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/roger-trainer-sneaker-men-casual-shoes-gray-brown-leather-sneakers-567.webp?v=1741887279
   Price: $350.00 USD
 - [Owens Full Brogue Patina Leather Dress Shoes](https://qshebley.com/products/owens-full-brogue-patina): Owens Full Brogue Patina offers meticulously crafted leather dress shoes featuring an elegant brogue patina design, ideal for formal occasions.
-  Updated: 2026-09-23T15:23:35Z
+  Updated: 2026-12-10T10:44:09Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/owens-full-brogue-patina-men-dress-shoes-pair-leather-120.webp?v=1741887344
   Price: $550.00 USD
 - [Griffith Patina Derby Shoes for Elegant Men’s Wear](https://qshebley.com/products/griffith-patina-derby-shoes): Griffith Patina Derby shoes offer a timeless design with an open lacing system, featuring grey crust and burgundy camo patina, suitable for any occasion.
-  Updated: 2026-09-23T15:23:35Z
+  Updated: 2026-12-10T10:47:34Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/griffith-patina-derby-shoes-men-dress-pair-black-leather-835.webp?v=1741887376
   Price: $550.00 USD
 - [Haile Jodhpur Patina Boots for Elegant Style](https://qshebley.com/products/haile-jodhpur-patina-boots): Haile Jodhpur Patina Boots feature an equestrian-inspired design, complete with a strap-and-buckle fastener, offering timeless elegance for discerning gentlemen.
-  Updated: 2026-09-23T15:23:35Z
+  Updated: 2026-12-10T10:50:22Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
@@ -900,35 +900,35 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/asafa-belgian-monk-slipper-men-dress-shoes-pair-black-leather-strap-302.webp?v=1741887445
   Price: $350.00 USD
 - [Mo Ladies Captoe Boots Brown Leather Leopard Print](https://qshebley.com/products/mo-ladies-captoe-boots): Mo Ladies Captoe boots feature a unique blend of brown leather and leopard print. Stylish captoe boots perfect for adding flair to any wardrobe.
-  Updated: 2026-09-23T15:23:34Z
+  Updated: 2026-12-10T10:40:14Z
   Vendor: Que Shebley
   Product Type: women dress boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/mo-ladies-captoe-boots-women-dress-brown-leather-leopard-print-719.webp?v=1741887480
   Price: $450.00 USD
 - [Sergei High Top Blue Brown Trainer Sneakers](https://qshebley.com/products/sergei-high-top-sneakers): Sergei High Top Sneakers feature a sleek blue and brown design, offering style and comfort for those seeking a versatile trainer sneaker option.
-  Updated: 2026-09-23T15:23:34Z
+  Updated: 2026-12-10T10:44:16Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/sergei-high-top-sneakers-men-casual-shoes-blue-brown-high-top-487.webp?v=1741887518
   Price: $350.00 USD
 - [Vicenzo Sider Patina Sneaker Brown Leather Shoes](https://qshebley.com/products/vicenzo-top-sider-patina-sneaker): Vicenzo Top Sider Patina Sneaker features brown leather and white soles, offering a blend of style and durability for a sophisticated casual look.
-  Updated: 2026-09-23T15:23:34Z
+  Updated: 2026-12-10T10:33:54Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/vicenzo-top-sider-patina-sneaker-men-casual-shoes-brown-leather-342.webp?v=1741887562
   Price: $550.00 USD
 - [Georgia Rose Ladies Slipon for Elegant Comfort](https://qshebley.com/products/georgia-rose-ladies-slipon): Georgia Rose Ladies Slipon features a classic shape with a low profile, crafted from black suede and tweed for a stylish, comfortable look. Handmade quality ensures uniqueness.
-  Updated: 2026-09-23T15:23:34Z
+  Updated: 2026-12-10T10:42:06Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/georgia-rose-ladies-slipon-women-dress-shoes-tweed-loafer-gold-429.webp?v=1741887602
   Price: $350.00 USD
 - [Eleanor Unisex Brogue Shoes in Painted Calf Leather](https://qshebley.com/products/eleanor-unisex-full-brogue-shoes): Eleanor Unisex Full Brogue shoes feature a classic wingtip design with a brogue pattern. Made from painted calf, they are essential for any dress shoe collection.
-  Updated: 2026-09-23T15:23:34Z
+  Updated: 2026-12-10T10:33:11Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
@@ -942,28 +942,28 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/weekend-longwing-blucher-men-dress-shoes-brown-leather-tweed-413.webp?v=1741887744
   Price: $450.00 USD
 - [Cyprian Trainer Patina Sneaker Two-Tone Leather](https://qshebley.com/products/cyprian-trainer-patina-sneaker): Cyprian Trainer Patina Sneaker features two-tone leather and white soles, offering a stylish blend of classic design and modern comfort.
-  Updated: 2026-09-23T15:23:33Z
+  Updated: 2026-12-10T10:34:14Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/cyprian-trainer-patina-sneaker-men-casual-shoes-two-tone-leather-241.webp?v=1741887785
   Price: $475.00 USD
 - [Theodora Chelsea Boots Red Black Camouflage](https://qshebley.com/products/theodora-chelsea-boots): Theodora Chelsea Boots feature a striking red and black camouflage design, blending style and comfort for a standout addition to any footwear collection.
-  Updated: 2026-09-23T15:23:33Z
+  Updated: 2026-12-10T10:52:18Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/theodora-chelsea-boots-men-dress-red-camouflage-435.webp?v=1741887825
   Price: $650.00 USD
 - [Usainit Trainer Sneaker Blue Suede Sneakers](https://qshebley.com/products/usain-trainer-sneaker): Usainit Trainer Sneaker offers a stylish look with premium blue suede material, providing comfort and durability for daily wear.
-  Updated: 2026-09-23T15:23:33Z
+  Updated: 2026-12-10T10:36:54Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/usainit-trainer-sneaker-men-casual-shoes-blue-suede-sneakers-943.webp?v=1741887867
   Price: $350.00 USD
 - [Battani Double Monk Strap Shoes Houndstooth](https://qshebley.com/products/battani-double-monk): Battani Double Monk shoes feature a black and white houndstooth design, offering a distinguished style and classic elegance for any formal occasion.
-  Updated: 2026-09-23T15:23:32Z
+  Updated: 2026-12-10T10:44:17Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -977,21 +977,21 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/bobby-full-brogue-golf-shoes-men-pair-crocodile-patterned-361.webp?v=1741887998
   Price: $475.00 USD
 - [Hogan Oxford Golf Shoes for Comfortable Play](https://qshebley.com/products/hogan-oxford-golf-shoes): Hogan Oxford Golf shoes offer handmade quality with subtle variations in color and design, enhancing comfort and style for every golfer on the course.
-  Updated: 2026-09-23T15:23:32Z
+  Updated: 2026-12-10T10:48:11Z
   Vendor: Que Shebley
   Product Type: Men Golf Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/hogan-oxford-golf-shoes-men-black-leather-plaid-473.webp?v=1760197916
   Price: $475.00 USD
 - [Chuck Jodhpur Boots Brown Leather Gray Wool](https://qshebley.com/products/chuck-jodhpur-boots): Chuck Jodhpur Boots, crafted from brown leather and gray wool, offer a stylish and durable option for ankle boots, combining classic design with versatility.
-  Updated: 2026-09-23T15:23:32Z
+  Updated: 2026-12-10T10:48:08Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/chuck-jodhpur-boots-men-dress-brown-leather-gray-wool-ankle-656.webp?v=1741888034
   Price: $450.00 USD
 - [Q1 Patina Double Monk Camouflage Shoes](https://qshebley.com/products/q1-patina-double-monk): Q1 Patina Double Monk shoes feature a striking white and camouflage design, offering a unique blend of style and craftsmanship with a distinct patina finish.
-  Updated: 2026-09-23T15:23:32Z
+  Updated: 2026-12-10T10:50:09Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -1012,35 +1012,35 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/salvador-golf-shoes-men-two-tone-544.webp?v=1741888173
   Price: $475.00 USD
 - [Belem Patina Derby - Classic Men's Dress Shoes](https://qshebley.com/products/belem-patina-derby): Belem Patina Derby features an open lacing system and classic design in brown and cognac crust patina, crafted from fine brown calf leather for versatile elegance.
-  Updated: 2026-09-23T15:23:31Z
+  Updated: 2026-12-10T10:50:03Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/belem-patina-derby-men-dress-shoes-brown-leather-637.webp?v=1741888214
   Price: $550.00 USD
 - [Parks Audrey Slipper with Butterfly Embroidery](https://qshebley.com/products/parks-audrey-slipper): Parks Audrey Slipper features elegant beige loafers with intricate butterfly embroidery, offering a blend of sophistication and style for any wardrobe.
-  Updated: 2026-09-23T15:23:31Z
+  Updated: 2026-12-10T10:44:24Z
   Vendor: Que Shebley
   Product Type: women dress shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/parks-audrey-slipper-women-dress-shoes-beige-loafers-butterfly-246.webp?v=1741888253
   Price: $350.00 USD
 - [Vegas Patina Belgian Slipper for Men Casual Shoes](https://qshebley.com/products/vegas-patina-belgian-slipper): Vegas Patina Belgian Slippers feature a classic design with contrasting double monk straps, crafted from rich brown and burgundy calf leather for formal occasions.
-  Updated: 2026-09-23T15:23:30Z
+  Updated: 2026-12-10T10:47:18Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/vegas-patina-belgian-slipper-men-casual-shoes-burgundy-leather-loafers-580.webp?v=1741888319
   Price: $450.00 USD
 - [Abril Trainer Patina Burgundy Leather Sneakers](https://qshebley.com/products/abril-trainer-patina-sneaker): Abril Trainer Patina Sneaker features burgundy leather with a refined crust patina finish, offering stylish comfort and timeless elegance in every step.
-  Updated: 2026-09-23T15:23:30Z
+  Updated: 2026-12-10T10:36:53Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/abril-trainer-patina-sneaker-men-casual-shoes-burgundy-leather-989.webp?v=1741888358
   Price: $475.00 USD
 - [Victoria Ladies Military Brogue Stylish Dress Boots](https://qshebley.com/products/victoria-ladies-military-brogue): Victoria Ladies Military Brogue boots feature a brogue pattern and classic silhouette, blending ruggedness with refinement in luxurious brown calf leather.
-  Updated: 2026-09-23T15:23:30Z
+  Updated: 2026-12-10T10:48:25Z
   Vendor: Que Shebley
   Product Type: women dress boots
   Availability: Available
@@ -1061,28 +1061,28 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/cruz-wellington-slipon-men-dress-shoes-tartan-plaid-tassel-loafers-437.webp?v=1741888570
   Price: $425.00 USD
 - [Fernan Slip On Sneaker White Trainer Sneakers](https://qshebley.com/products/fernan-slip-on-sneaker): Fernan Slip On Sneakers offer sleek, white comfort and style perfect for casual outings, combining the convenience of slip-on design with a modern aesthetic.
-  Updated: 2026-09-23T15:23:29Z
+  Updated: 2026-12-10T10:44:21Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/fernan-slip-on-sneaker-men-casual-shoes-pair-white-slip-on-sneakers-334.webp?v=1741888611
   Price: $350.00 USD
 - [Vega High Top Sneakers Black](https://qshebley.com/products/vega-high-top-sneakers): Vega High Top Sneakers offer a sleek design in versatile black. Experience comfort and style with these premium high-top sneakers.
-  Updated: 2026-09-23T15:23:29Z
+  Updated: 2026-12-10T10:48:35Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/vega-high-top-sneakers-men-casual-shoes-black-high-top-410.webp?v=1741888662
   Price: $350.00 USD
 - [Aja Single Monk Shoes for Elegant Men's Dressing](https://qshebley.com/products/aja-single-monk-shoes): Aja Single Monk Shoes feature a stylish design with a single strap and buckle, made from premium materials like white box calf and navy kid suede for comfort.
-  Updated: 2026-09-23T15:23:29Z
+  Updated: 2026-12-10T10:46:30Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/aja-single-monk-shoes-men-dress-two-tone-strap-327.webp?v=1741888703
   Price: $450.00 USD
 - [Sancho Trainer Patina Sneaker for Casual Style](https://qshebley.com/products/sancho-trainer-patina-sneaker): Sancho Trainer Patina Sneaker offers a sleek silhouette and comfortable design in grey crust patina and navy calf leather, ideal for casual everyday wear.
-  Updated: 2026-09-23T15:23:28Z
+  Updated: 2026-12-10T10:43:43Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -1096,21 +1096,21 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/belen-high-top-sneakers-men-casual-shoes-blue-leopard-print-high-top-536.webp?v=1741888780
   Price: $350.00 USD
 - [Tapies Balmoral Boots with Goodyear Welting Quality](https://qshebley.com/products/tapies-balmoral-boots): Tapies Balmoral Boots offer a sophisticated design inspired by vintage European styles, featuring closed channel lacing and Goodyear welting for durability.
-  Updated: 2026-09-23T15:23:28Z
+  Updated: 2026-12-10T10:44:08Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/tapies-balmoral-boots-men-dress-tartan-tweed-lace-up-167.webp?v=1741888825
   Price: $450.00 USD
 - [Anza Venice Belt Navy and White Striped Leather](https://qshebley.com/products/anza-venice-belt): The Anza Venice Belt features a navy and white striped design crafted in leather, perfect for pairing with trainer sneakers for a stylish, contemporary look.
-  Updated: 2026-09-23T15:23:28Z
+  Updated: 2026-12-10T10:49:58Z
   Vendor: Que Shebley
   Product Type: belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/anza-venice-belt-belts-navy-white-striped-leather-443.webp?v=1741888867
   Price: $250.00 USD
 - [Leonidas Patina Wholecut Black Leather Dress Shoe](https://qshebley.com/products/leonidas-patina-wholecut): The Leonidas Patina Wholecut is a black leather dress shoe featuring a sleek, seamless design that exemplifies elegance and sophistication for formal occasions.
-  Updated: 2026-09-23T15:23:28Z
+  Updated: 2026-12-10T10:37:05Z
   Vendor: Que Shebley
   Product Type: Men Shoes Limited Edition
   Availability: Available
@@ -1266,35 +1266,35 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
     Availability: Available
     Price: $650.00 USD
 - [Seleucid Longwing Blucher Casual Shoes for Men](https://qshebley.com/products/seleucid-longwing-blucher): Seleucid Longwing Blucher offers a unique long wingtip design, blending classic brogue style with versatility for formal occasions and office wear.
-  Updated: 2026-09-23T15:23:27Z
+  Updated: 2026-12-10T10:47:36Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/seleucid-longwing-blucher-men-casual-shoes-black-leather-plaid-wingtip-596.webp?v=1741888966
   Price: $450.00 USD
 - [Antigo Belgian Sneaker Stylish Men Casual Shoes](https://qshebley.com/products/antigo-belgian-sneaker): Antigo Belgian Sneaker blends the elegance of a Belgian loafer with sneaker comfort, featuring luxurious materials and a stylish cupsole for casual wear.
-  Updated: 2026-09-23T15:23:27Z
+  Updated: 2026-12-10T10:47:05Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/antigo-belgian-sneaker-men-casual-shoes-two-tone-tassel-loafers-986.webp?v=1741889018
   Price: $350.00 USD
 - [Sheikh 2 Wellington Slip On Black Velvet Loafers](https://qshebley.com/products/sheikh-2-wellington-slip-on): Sheikh 2 Wellington Slip On in black velvet features an elegant embroidered design, combining style and comfort in a luxurious longwing blucher silhouette.
-  Updated: 2026-09-23T15:23:27Z
+  Updated: 2026-12-10T10:40:02Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/sheikh-2-wellington-slip-on-men-dress-shoes-black-velvet-loafers-601.webp?v=1741493342
   Price: $425.00 USD
 - [Greco Jodhpur Patina Boots for Elegant Men's Dress Wear](https://qshebley.com/products/greco-jodhpur-patina-boots): Greco Jodhpur Patina Boots offer an equestrian-inspired design with a strap-and-buckle fastener, blending classic style and modern craftsmanship for men.
-  Updated: 2026-09-23T15:23:27Z
+  Updated: 2026-12-10T10:40:10Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/greco-jodhpur-patina-boots-men-dress-pair-black-leather-ankle-454.webp?v=1741889053
   Price: $660.00 USD
 - [Darius Saddle Golf Shoes for Men Handmade Quality](https://qshebley.com/products/darius-golf-shoes): Darius Saddle Golf Shoes offer handmade quality with unique color variations. Enjoy comfort and style on the course, with minor imperfections adding to their charm.
-  Updated: 2026-09-23T15:23:26Z
+  Updated: 2026-12-10T10:42:21Z
   Vendor: Que Shebley
   Product Type: Men Golf Shoes
   Availability: Available
@@ -1308,49 +1308,49 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/tennes-chukkas-men-dress-boots-black-leather-chukka-red-735.webp?v=1741889115
   Price: $450.00 USD
 - [Achilles Loafers Brown Suede Tassel Footwear](https://qshebley.com/products/achilles-loafers): Achilles Loafers offer elegance with brown suede and tassel details, providing a sophisticated addition to any wardrobe with timeless style.
-  Updated: 2026-09-23T15:23:26Z
+  Updated: 2026-12-10T10:35:23Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/achilles-loafers-men-dress-shoes-brown-suede-tassel-306.webp?v=1741889168
   Price: $450.00 USD
 - [Icarus Loafers Burgundy Leather Tassel Footwear](https://qshebley.com/products/icarus-loafers): Icarus Loafers offer refined elegance with burgundy leather and tassel detailing, perfect for a sophisticated touch to any ensemble.
-  Updated: 2026-09-23T15:23:26Z
+  Updated: 2026-12-10T10:42:36Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/icarus-loafers-men-dress-shoes-burgundy-leather-tassel-501.webp?v=1741889209
   Price: $450.00 USD
 - [Andrios Wholecut Shoes Brown Leather Dress Shoes](https://qshebley.com/products/andrios-whole-cut-shoes): Andrios Wholecut Shoes present exquisite brown leather wingtip design, blending elegance and craftsmanship for a distinguished dress shoe experience.
-  Updated: 2026-09-23T15:23:25Z
+  Updated: 2026-12-10T10:50:55Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/andrios-wholecut-shoes-men-dress-brown-leather-wingtip-837.webp?v=1741889262
   Price: $450.00 USD
 - [JackD Longwing Blucher Men Dress Shoes for Elegance](https://qshebley.com/products/jackd-longwing-blucher): JackD Longwing Blucher offers a unique Full Brogue design, crafted from navy and tan calf leather, suitable for formal occasions and office wear.
-  Updated: 2026-09-23T15:23:25Z
+  Updated: 2026-12-10T10:44:38Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/jackd-longwing-blucher-men-dress-shoes-blue-leather-brogue-532.webp?v=1741889302
   Price: $450.00 USD
 - [Ramses Double Monk Patina Men's Dress Shoes](https://qshebley.com/products/ramses-double-monk-patina): The Ramses Double Monk Patina showcases two stylish straps and a unique patina finish, perfect for a modern take on classic men's footwear.
-  Updated: 2026-09-23T15:23:25Z
+  Updated: 2026-12-10T10:35:36Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/ramses-double-monk-patina-men-dress-shoes-black-leather-strap-831.webp?v=1741889345
   Price: $550.00 USD
 - [Tesla Wholecut Patina Men's Dress Shoes for ](https://qshebley.com/products/tesla-whole-cut-patina): Tesla Wholecut Patina offers an elegant design in men's dress shoes, featuring closed channel lacing and premium leather for a sophisticated look.
-  Updated: 2026-10-19T07:06:41Z
+  Updated: 2026-12-10T10:34:09Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/tesla-wholecut-patina-men-dress-shoes-brown-leather-419.webp?v=1741889392
   Price: $550.00 USD
 - [Tzu Loafers Burgundy Leather Penny Shoes](https://qshebley.com/products/tzu-loafers): Tzu Loafers offer a refined look with their burgundy leather design and pebble grain texture, perfect for enhancing any sophisticated wardrobe.
-  Updated: 2026-09-23T15:23:24Z
+  Updated: 2026-12-10T10:51:35Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -1364,7 +1364,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/q-lux-leather-care-kit-shoe-brushes-polish-311.webp?v=1741889479
   Price: $125.00 USD
 - [Shoe Tree  Lux for Perfect Fit and Maintenance](https://qshebley.com/products/shoe-tree-lux): Shoe Tree Lux , crafted from high-quality cedar wood, absorbs moisture while providing an aromatic scent, ensuring your footwear maintains its shape and freshness.
-  Updated: 2026-10-28T14:43:48Z
+  Updated: 2026-12-10T10:36:40Z
   Vendor: Que Shebley
   Product Type: shoe tree
   Availability: Available
@@ -1410,35 +1410,35 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/alto-loafers-men-dress-shoes-brown-leather-penny-532.webp?v=1741889504
   Price: $450.00 USD
 - [Silwauski Loafers Burgundy Black Leather Tassel](https://qshebley.com/products/silwauski-loafers): Silwauski Loafers offer elegance with burgundy and black painted calf leather tassels, ideal for a classy look. Perfect for both casual and formal occasions.
-  Updated: 2026-09-23T15:23:24Z
+  Updated: 2026-12-10T10:39:57Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/silwauski-loafers-men-dress-shoes-burgundy-black-leather-tassel-552.webp?v=1741889552
   Price: $450.00 USD
 - [Tonny Belgian Sneaker in Premium Calf Leather](https://qshebley.com/products/tonny-belgian-sneaker): Tonny Belgian Sneaker combines the elegance of a Belgian loafer with casual comfort, crafted from calf leather and featuring a durable cupsole for all-day wear.
-  Updated: 2026-09-23T15:23:23Z
+  Updated: 2026-12-10T10:41:10Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/tonny-belgian-sneaker-men-casual-shoes-beige-tassel-loafer-sneakers-892.webp?v=1741889593
   Price: $350.00 USD
 - [Balti Double Monk Patina Elegant Men's Dress Shoes](https://qshebley.com/products/balti-double-monk): Balti Double Monk shoes showcase a modern twist on classic elegance, featuring grey luxe suede, navy painted calf, and a traditional rounded toe for sophistication.
-  Updated: 2026-09-23T15:23:23Z
+  Updated: 2026-12-10T10:37:40Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/balti-double-monk-men-dress-shoes-blue-gray-strap-921.webp?v=1741889631
   Price: $450.00 USD
 - [Hudson Single Monk Patina Premium Men's Dress Shoes](https://qshebley.com/products/hudson-single-monk-patina): Hudson Single Monk Patina offers a stylish black calf leather design with a comfortable single strap. Ideal for elevating any formal attire.
-  Updated: 2026-09-23T15:23:23Z
+  Updated: 2026-12-10T10:50:47Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/hudson-single-monk-patina-men-dress-shoes-blue-leather-tweed-strap-367.webp?v=1741889648
   Price: $550.00 USD
 - [Harvey Double Monk Patina Men's Dress Shoes](https://qshebley.com/products/harvey-double-monk): Harvey Double Monk Patina features a modern design with grey and brown crust patina, crafted from premium leather for an elegant touch in men's fashion.
-  Updated: 2026-09-23T15:23:23Z
+  Updated: 2026-12-10T10:44:54Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -1452,7 +1452,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/dirk-full-brogue-shoes-men-dress-brown-leather-wingtip-914.webp?v=1741889704
   Price: $450.00 USD
 - [Dre Patina Loafers Elegant Leather Footwear](https://qshebley.com/products/dre-loafers): Dre Patina Loafers offer timeless style with their premium leather construction. Perfect for elevating any outfit with a sophisticated touch.
-  Updated: 2026-09-23T15:23:22Z
+  Updated: 2026-12-10T10:47:16Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -1526,7 +1526,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-08-12T23:02:13Z
   Total Products: 44
 - [New Releases](https://qshebley.com/collections/new-releases): Explore our New Releases collection featuring luxury bespoke shoes for men, including Jorgo Double Monk Shoes and Gall Chelsea Boots. Enjoy exclusive styles and rush shipping.
-  Updated: 2026-11-30T04:56:59Z
+  Updated: 2026-12-07T06:06:37Z
   Total Products: 13
 - [The Culture Collection](https://qshebley.com/collections/the-culture-collection): The Culture Collection offers limited-edition, award-winning patina wholecut shoes, including Script 2, Quswa 2, Egyptian, and Lapis designs, starting at $625.
   Updated: 2026-08-12T23:05:38Z
@@ -1649,7 +1649,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-07-22T02:18:38Z
   Total Products: 9
 - [Shop All Collection](https://qshebley.com/collections/shop-all-collection): The Shop All Collection offers premium leather items like Q Lux Leather Care Kit, Anza Venice Belt, and 1955 Loafers with free shipping on $500+ orders.
-  Updated: 2026-10-02T11:00:20Z
+  Updated: 2026-12-08T12:00:49Z
   Total Products: 865
 - [Event Collection](https://qshebley.com/collections/event-collection)
   Updated: 2026-07-26T02:00:42Z
@@ -1673,7 +1673,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-07-22T02:18:39Z
   Total Products: 24
 - [Golf Collection](https://qshebley.com/collections/golf-collection): Discover the Golf Collection at Que Shebley, where brogue and blucher golf shoes define luxury bespoke shoes for men seeking timeless artistry and prestige.
-  Updated: 2026-10-02T11:00:20Z
+  Updated: 2026-12-08T12:00:49Z
   Total Products: 33
 - [Penny Loafers](https://qshebley.com/collections/penny-loafers): Discover Shebley Penny Loafers, luxury bespoke shoes for men that unite artisanal heritage with modern precision and hand-painted patina mastery.
   Updated: 2026-07-22T02:18:39Z
@@ -1688,13 +1688,13 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-07-22T02:18:39Z
   Total Products: 6
 - [New! Shopify performance sharing is now turned on](https://qshebley.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-11-27T20:15:23Z
-  Total Products: 2880
+  Updated: 2026-12-08T12:00:49Z
+  Total Products: 2884
 - [Spring/Summer 2026](https://qshebley.com/collections/spring-summer-2026): Discover Que Shebley Spring Summer 2026, a refined fusion of artistry and comfort showcasing luxury bespoke shoes for men and hand-painted patina styles.
   Updated: 2026-07-22T02:18:39Z
   Total Products: 41
 - [Wholesale](https://qshebley.com/collections/wholesale)
-  Updated: 2026-10-02T11:00:20Z
+  Updated: 2026-12-08T12:00:49Z
   Total Products: 991
 - [Q Couture](https://qshebley.com/collections/q-couture): Q Couture holds our occasion-ready heels — pieces built for evenings that ask for more than quiet elegance. Every silhouette in the collection takes its name from Al-Andalus, the centuries when Arab and Iberian art shared the same rooftops — the pointed arches of Córdoba, the bow and strap born of Sevilla's flamenco tradition. It's a lineage that echoes our own: a house shaped by a father's eye for fine leather across the Middle East, now speaking in a new register — sculptural, considered, unmistakably Que Shebley.
   Updated: 2026-08-12T02:56:54Z
@@ -2822,7 +2822,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
 ## Policies
 
 - [Privacy Policy](https://qshebley.com/policies/privacy-policy)
-  Updated: 2026-10-29T17:25:03Z
+  Updated: 2026-12-08T19:55:02Z
 - [Shipping Policy](https://qshebley.com/policies/shipping-policy)
   Updated: 2026-03-22T16:28:54Z
 - [Refund Policy](https://qshebley.com/policies/refund-policy)
