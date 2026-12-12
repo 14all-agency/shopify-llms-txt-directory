@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2025-10-06T06:09:06Z
 - Contact Email: CONTACT@WALNUTCREEKPET.COM
-- Updated At: 2026-12-05T01:00:44.182Z
+- Updated At: 2026-12-12T01:26:52.584Z
 
 ## Products
 
 - [Freeze Dried Lamb Liver | Walnut Creek Supply](https://walnutcreeksupply.com/products/freeze-dried-lamb-liver): Single-ingredient freeze dried liver dog treat — raw nutrition intact, intense flavor dogs work hard for. No fillers, no artificial additives. Ships from the US.
-  Updated: 2026-11-30T22:11:17Z
+  Updated: 2026-12-10T21:35:15Z
   Vendor: The Pet Gourmet®
   Product Type: Consumer
   Availability: Available
@@ -25,7 +25,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/FreezeDriedLambLiver_092_jpg.png?v=1769965602
     Price: $37.99 USD
 - [Freeze Dried Chicken Breast | Walnut Creek Supply](https://walnutcreeksupply.com/products/freeze-dried-chicken-breast): Single-ingredient freeze dried chicken dog treat — pure protein, bioavailable nutrition, zero additives. High-value training reward or meal topper. Ships fast.
-  Updated: 2026-11-30T22:12:07Z
+  Updated: 2026-12-10T21:35:45Z
   Vendor: The Pet Gourmet®
   Product Type: Consumer
   Availability: Available
@@ -37,21 +37,21 @@
     Availability: Available
     Price: $37.99 USD
 - [PetHub QR Pet ID Wallet & Keychain Card – Emergenc | Walnut](https://walnutcreeksupply.com/products/pethub-qr-pet-id-wallet-keychain-card-emergency-backup-for-your-pet): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size and life stage.
-  Updated: 2026-11-22T19:39:06Z
+  Updated: 2026-12-12T00:12:06Z
   Vendor: PetHub
   Product Type: Digital Pet ID Tag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/walletcard.png?v=1770895792
   Price: $9.95 USD
 - [Organic Salmon Dog Food | Human-Grade Meal | Walnut Creek](https://walnutcreeksupply.com/products/sensational-salmon-case-includes-24-8oz-meals): Human-grade organic salmon dog food with probiotics, glucosamine, and omega-3s. No fillers, no artificial additives. Real nutrition in every serving.
-  Updated: 2026-12-01T17:40:47Z
+  Updated: 2026-12-07T08:02:08Z
   Vendor: Din Din 4 Dogs
   Product Type: Dog Food
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/ABF596AD-E709-48FF-8F0D-3330476DA1BD_2813087d-b7de-4999-9f11-e50db9a627c8.png?v=1770137317
   Price: $142.32 USD
 - [Turkey Chips for Dogs | All-Natural Single-Ingredi | Walnut](https://walnutcreeksupply.com/products/turkey-chips-for-dogs-all-natural-single-ingredient-healthy-dog-treats): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size and life stage.
-  Updated: 2026-12-04T21:49:27Z
+  Updated: 2026-12-11T21:24:55Z
   Vendor: Farm To Pet
   Product Type: Chip
   Availability: Available
@@ -64,15 +64,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Farm_to_Pet_Premium_Dog_Treats_Turkey_Chips_12oz_Front.png?v=1769965536
     Price: $32.95 USD
-- [Texas Copepod Zooplankton  - 6 Bottle Bundle | Walnut Creek](https://walnutcreeksupply.com/products/texas-copepod-zooplankton-6-bottle-bundle): Aquarium supply hand-selected for quality and effectiveness. Natural-first fishkeeping for freshwater, planted, and reef enthusiasts. Ships from the US.
-  Updated: 2026-12-03T18:53:27Z
-  Vendor: Pod Your Reef
-  Product Type: Zooplankton
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/TexasBundle-3.png?v=1769561399
-  Price: $110.00 USD
 - [INKBIRD Thermostat Controller Bracket | Walnut Creek Supply](https://walnutcreeksupply.com/products/inkbird-thermostat-controller-bracket): Aquarium supply hand-selected for quality and effectiveness. Natural-first fishkeeping for freshwater, planted, and reef enthusiasts. Ships from the US.
-  Updated: 2026-12-01T09:09:51Z
+  Updated: 2026-12-11T07:24:13Z
   Vendor: Printed Reef
   Product Type: Bracket
   Availability: Available
@@ -147,7 +140,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/InkBirdMountOrangeitemsonly.png?v=1771055254
     Price: $38.99 USD
 - [Tunze Osmolator 5017 ATO Controller Bracket | Walnut Creek S](https://walnutcreeksupply.com/products/tunze-osmolator-5017-ato-controller-bracket): Aquarium supply hand-selected for quality and effectiveness. Natural-first fishkeeping for freshwater, planted, and reef enthusiasts. Ships from the US.
-  Updated: 2026-12-01T23:28:27Z
+  Updated: 2026-12-11T07:24:15Z
   Vendor: Printed Reef
   Product Type: Bracket
   Availability: Available
@@ -177,7 +170,7 @@
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/44EF3144-FDDF-40C4-9D31-E5F1C19E5E59_31bbbad2-4f87-4f08-9bc5-92d47d6e4be2.png?v=1771456861
   Price: $139.32 USD
 - [Silicone Slow Feeder | Walnut Creek Supply](https://walnutcreeksupply.com/products/silicone-slow-feeder): Dog feeding accessory hand-selected for enrichment and healthy eating habits — slow feeders, lick mats, and quality bowls for every dog.
-  Updated: 2026-12-02T17:11:30Z
+  Updated: 2026-12-05T22:04:26Z
   Vendor: Din Din 4 Dogs
   Product Type: Pet accessories
   Availability: Available
@@ -205,14 +198,14 @@
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/OvenBakedKibbleSamples.png?v=1780430344
   Price: $2.99 USD
 - [Chicken Treats Dog Treats, 5 Ounce Bag, Single Ing | Walnut](https://walnutcreeksupply.com/products/chicken-treats-dog-treats-5-ounce-bag-single-ingredient-high-protein): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size and life stage.
-  Updated: 2026-12-04T04:53:57Z
+  Updated: 2026-12-11T20:31:26Z
   Vendor: Din Din 4 Dogs
   Product Type: Dog Food
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Din-Din-4-Dogs_Edit_2026-07-20_1x_3.png?v=1784596656
   Price: $14.98 USD
 - [Media Basket for Sump | Walnut Creek Supply](https://walnutcreeksupply.com/products/media-basket-for-sump): Aquarium supply hand-selected for quality and effectiveness. Natural-first fishkeeping for freshwater, planted, and reef enthusiasts. Ships from the US.
-  Updated: 2026-11-28T18:34:36Z
+  Updated: 2026-12-11T07:47:07Z
   Vendor: Printed Reef
   Product Type: Animals & Pet Supplies
   Availability: Available
@@ -378,7 +371,7 @@
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/167AE80A-6AB3-4817-810B-58679F580EFA_d1024379-7d0c-4716-822e-3d21a2951b79.png?v=1771368366
   Price: $139.32 USD
 - [Coral Box DCA 6000 Controller Bracket | Walnut Creek Supply](https://walnutcreeksupply.com/products/coral-box-dca-6000-controller-bracket): Reef and coral aquarium supply hand-selected for serious marine hobbyists — chemistry, nutrition, and equipment for thriving reef ecosystems.
-  Updated: 2026-11-21T01:46:37Z
+  Updated: 2026-12-11T07:24:56Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -412,7 +405,7 @@
     Availability: Available
     Price: $19.95 USD
 - [Mr. Peanut's Washable Reusable Pee Pads - Set of 3 | Walnut](https://walnutcreeksupply.com/products/mr-peanuts-washable-reusable-pee-pads-set-of-3-thermal-waterproof-and-leakproof-pet-carrier-comfort-mat-available-in-2-sizes): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size and life stage.
-  Updated: 2026-11-28T22:19:16Z
+  Updated: 2026-12-05T01:52:47Z
   Vendor: Mr. Peanut's Pet Carriers
   Product Type: Pet Bed Accessories
   Availability: Available
@@ -426,7 +419,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/IMG_3550.jpg?v=1769561402
     Price: $21.99 USD
 - [Coral Plug Rock Holders - Set of 10 | Walnut Creek Supply](https://walnutcreeksupply.com/products/coral-plug-rock-holders-set-of-10): Reef and coral aquarium supply hand-selected for serious marine hobbyists — chemistry, nutrition, and equipment for thriving reef ecosystems.
-  Updated: 2026-12-02T01:13:21Z
+  Updated: 2026-12-12T00:42:25Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -468,14 +461,14 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Orange-Rock-Stand.png?v=1770992322
     Price: $9.99 USD
 - [Medium Split Elk Antler Dog Chew | Walnut Creek Supply](https://walnutcreeksupply.com/products/medium-split-elk-antler-dog-chew): Natural dog treat hand-selected for clean ingredients — single-protein options, no artificial additives, ideal for training and daily enrichment.
-  Updated: 2026-11-29T15:59:05Z
+  Updated: 2026-12-09T18:50:06Z
   Vendor: The Pet Gourmet®
   Product Type: Consumer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Elk_Antler_Split_d21c8456-7fe5-489b-9f3e-a1c7f06eab18.png?v=1780433522
   Price: $16.49 USD
 - [100% Pork Dog Treats, 5 Ounce Bag, Single Ingredie | Walnut](https://walnutcreeksupply.com/products/100-pork-dog-treats-5-ounce-bag-single-ingredient-high-protein): Natural dog treat hand-selected for clean ingredients. Ideal for training and daily enrichment.
-  Updated: 2026-11-21T01:46:51Z
+  Updated: 2026-12-10T03:19:47Z
   Vendor: Din Din 4 Dogs
   Product Type: Treat
   Availability: Available
@@ -489,28 +482,28 @@
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/ABF596AD-E709-48FF-8F0D-3330476DA1BD_0972aaa6-c89a-4c80-ab2a-808a49a80a29.png?v=1771456861
   Price: $152.62 USD
 - [Pumpkin Chew 8 Pack | Walnut Creek Supply](https://walnutcreeksupply.com/products/pumpkin-chew-8-pack): Natural dog treat hand-selected for clean ingredients — single-protein options, no artificial additives, ideal for training and daily enrichment.
-  Updated: 2026-12-04T06:02:16Z
+  Updated: 2026-12-11T22:06:47Z
   Vendor: The Pet Gourmet®
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Pumpkin_and_Honey_Chews_8_pack.png?v=1780432176
   Price: $10.99 USD
 - [NEW SHAPE ! Calming Health Support Dog Chew -12 oz | Walnut](https://walnutcreeksupply.com/products/new-shape-calming-health-support-dog-chew-12-oz): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size and life stage.
-  Updated: 2026-12-04T16:12:39Z
+  Updated: 2026-12-07T13:50:48Z
   Vendor: The Pet Gourmet®
   Product Type: Consumer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/CalmingTreats.png?v=1780433306
   Price: $13.99 USD
 - [Bristle Worm Trap | Walnut Creek Supply](https://walnutcreeksupply.com/products/bristle-worm-trap): Aquarium supply hand-selected for quality and effectiveness. Natural-first fishkeeping for freshwater, planted, and reef enthusiasts. Ships from the US.
-  Updated: 2026-12-03T18:29:43Z
+  Updated: 2026-12-11T23:37:17Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/I2A4898-Enhanced-NR-Edit.png?v=1770154823
   Price: $19.99 USD
 - [Puppy Packs 'n Snacks Dog Treat Starter Pack | Sin | Walnut](https://walnutcreeksupply.com/products/puppy-packs-n-snacks-dog-treat-starter-pack-single-ingredient-training-treats): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size and life stage.
-  Updated: 2026-12-03T01:24:06Z
+  Updated: 2026-12-10T08:39:21Z
   Vendor: Farm To Pet
   Product Type: Bundle
   Availability: Available
@@ -532,7 +525,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Farm_to_Pet_Fish_Snack_Packs_for_Dogs_Fish_Treat_Puppy_Packs_N_Snacks_Dog_Treat_Starter_Pack_Front.png?v=1769965503
     Price: $22.95 USD
 - [Adaptive Reef Toggle Box Bracket | Walnut Creek Supply](https://walnutcreeksupply.com/products/adaptive-reef-toggle-box-bracket): Reef and coral aquarium supply hand-selected for serious marine hobbyists — chemistry, nutrition, and equipment for thriving reef ecosystems.
-  Updated: 2026-11-30T16:29:06Z
+  Updated: 2026-12-11T07:25:33Z
   Vendor: Printed Reef
   Product Type: Fish Supplies
   Availability: Available
@@ -561,14 +554,14 @@
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/28DC3705-E2AA-4572-81D8-B50058C761B6_c8f44a91-45cf-40c1-9257-7dad95938b6a.png?v=1771368683
   Price: $149.62 USD
 - [Large Beef Chew 2lb bag | Walnut Creek Supply](https://walnutcreeksupply.com/products/large-beef-chew-2lb-bag): Natural dog treat hand-selected for clean ingredients — single-protein options, no artificial additives, ideal for training and daily enrichment.
-  Updated: 2026-12-01T04:29:51Z
+  Updated: 2026-12-10T02:42:27Z
   Vendor: The Pet Gourmet®
   Product Type: Consumer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Beef_Chew_for_Dogs.png?v=1780430088
   Price: $24.99 USD
 - [Printed Reef Bottle Opener — merch | Walnut Creek Supply](https://walnutcreeksupply.com/products/printed-reef-bottle-opener): Introducing the Printed Reef Bottle Opener – Customizable for Your Style! A blend of innovation and personalization, this 3D-printed bottle opener is...
-  Updated: 2026-11-21T01:47:01Z
+  Updated: 2026-12-11T07:25:34Z
   Vendor: Printed Reef
   Product Type: merch
   Availability: Available
@@ -608,14 +601,14 @@
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/UPDATED_Shopify_Product_Images_5.png?v=1771461379
   Price: $19.95 USD
 - [Starter Bundle - 4 Bottle of Pods + Phytoplankton](https://walnutcreeksupply.com/products/starter-bundle-4-bottle-of-pods-phytoplankton): Are you stuck in the same old fish tank rut? Feeling like your aquatic world is more "meh" than magnificent? Well, hold onto your fins because I've got something that's gonna blow your underwater mind – the Pod Your Reef Ultimate Transformation Bundle! This set includes Tisbe Biminiensis Copepods (2 bottle) Apocyclops panamensis Reef Copepods (2 bottles) Nannochloropsis phytoplankton (1 bottle) 🌟 Copepods Galore – Double Trouble, Double Fun! 🌟 Picture this: not one, not two, but FOUR bottles of copepods. That's right, the dynamic duo of Tisbe Biminiensis Copepods and Apocyclops panamensis Reef Copepods are teaming up to rock your reef tank like never before. These little powerhouses aren't just your ordinary fish food – they're the secret sauce that turns your aquarium into a reefin' paradise! 🌱 Phytoplankton Power - It's a Game Changer! 🌱 But wait, we're not stopping there! Brace yourself for a one-two punch of awesomeness with Nannochloropsis phytoplankton. This stuff is like a buffet for your corals and fish, giving 'em a feast they won't forget. Watch as your reef transforms into a thriving wonderland, bursting with life and color! Apocyclops panamensis "Apo" copepods are an excellent species to seed a refugium or new reef tank. This copepod is a medium-sized copepod that is easier to see than our tisbe pod but not as large as our Tigriopus californicus "Tig" copepods, affording them the opportunity to reproduce faster than they could fall to predation. Tisbe Biminiensis Copepods: This species of copepods has several life stages, including the egg, nauplius, copepodid, and  stages. They are small in size, ranging from 0.2 to 0.8mm at each stage, and they feed primarily on algae and other small organic particles in the water column. Nannochloropsis phytoplankton, though minuscule in size, packs a colossal punch when it comes to nourishing your reef tank. These microscopic powerhouses are rich in essential nutrients, delivering a diverse nutritional profile that caters to the unique needs of your underwater ecosystem. With cell sizes that perfectly match the appetites of your corals and filter-feeding invertebrates, Nannochloropsis becomes a living buffet, fueling growth, color vibrancy, and overall vitality. By introducing this remarkable phytoplankton into your reef tank, you're opening the door to a thriving and balanced aquatic paradise, where every drop of water pulses with the energy of life. 💡 Why Grab the Transformation Bundle? 💡 ✅ No More Guesswork: Say goodbye to confusing product choices – we've handpicked the ultimate bundle for reef tank success! ✅ Life Explosion: Witness the incredible synergy of copepods and phytoplankton as they create a dance of life right before your eyes. ✅ Set It and Forget It: Sick of endless maintenance? Get ready for a self-sustaining tank that practically takes care of itself. ✅ Free Shipping: Dive into convenience with complimentary shipping on this game-changing bundle – transforming your reef tank has never been easier! 🚚🌊
-  Updated: 2026-12-03T18:53:30Z
+  Updated: 2026-12-09T22:18:53Z
   Vendor: Pod Your Reef
   Product Type: Zooplankton
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Bundle-TheStartUp.png?v=1769561405
   Price: $115.00 USD
 - [BRS Space Saver Jug Stand | Walnut Creek Supply](https://walnutcreeksupply.com/products/brs-space-saver-jug-stand): Maximize your reef tank setup with the BRS Space Saver Jug Stand by Printed Reef – the ideal solution for keeping your jugs neat, stable, and easily...
-  Updated: 2026-11-21T01:47:11Z
+  Updated: 2026-12-11T07:24:14Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -638,28 +631,28 @@
     Availability: Available
     Price: $14.99 USD
 - [Rotifers | Walnut Creek Supply](https://walnutcreeksupply.com/products/rotifers): Aquarium supply hand-selected for quality and effectiveness. Natural-first fishkeeping for freshwater, planted, and reef enthusiasts. Ships from the US.
-  Updated: 2026-12-04T12:04:39Z
+  Updated: 2026-12-09T12:04:55Z
   Vendor: Pod Your Reef
   Product Type: Zooplankton
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/RotifiersSingleBottle_d8b44f8d-02c4-4eda-b7d7-9d76a76fe977.png?v=1770034108
   Price: $15.00 USD
 - [Eco-Friendly Poop Bags - 6 Refill Rolls | Walnut Creek Suppl](https://walnutcreeksupply.com/products/eco-friendly-poop-bags-6-refill-rolls): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size, breed, and life stage.
-  Updated: 2026-11-21T15:59:26Z
+  Updated: 2026-12-08T19:05:57Z
   Vendor: The Pet Gourmet®
   Product Type: Consumer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/PoopBags_040_jpg.png?v=1769561409
   Price: $6.99 USD
 - [Nannochloropsis Phytoplankton Culture](https://walnutcreeksupply.com/products/nannochloropsis-phytoplankton-culture): Nannochloropsis is a very important species of phytoplankton, as it has a high protein content and lipid composition which essential for the health of your reef. Phytoplankton is the foundation of the food chain for marine life. Package size: 16 oz Cell size: 2.73 ± 0.13 μm Max Density: 4.7 g∙L-1 100% Aquacultured Diet Advantage: Long fatty acid chain, including eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA). Omega-3 (ω-3) fatty acids are essential components of marine species health. Reef Advantage: Live microalgae culture, provides a natural source of food for corals, clams, filter feeders, copepods, and other zooplankton.
-  Updated: 2026-12-03T18:53:15Z
+  Updated: 2026-12-09T22:18:55Z
   Vendor: Pod Your Reef
   Product Type: Phytoplankton
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/GreenPhytoSingleBottle.png?v=1769561407
   Price: $15.00 USD
 - [Coral Feeder Cage | Walnut Creek Supply](https://walnutcreeksupply.com/products/coral-feeder-cage): Premium fish food hand-selected for nutritional quality — species-appropriate protein ratios, natural ingredients, no artificial colors.
-  Updated: 2026-12-02T18:35:57Z
+  Updated: 2026-12-11T07:25:35Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -687,7 +680,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/BLACK-7X5.png?v=1770992305
     Price: $49.99 USD
 - [Innovative Marine Filter Basket | Walnut Creek Supply](https://walnutcreeksupply.com/products/innovative-marine-filter-basket): Aquarium filter hand-selected for reliable performance and capacity. Clean oxygenated water is the foundation of a healthy aquarium.
-  Updated: 2026-11-21T01:47:25Z
+  Updated: 2026-12-11T07:24:57Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -709,14 +702,14 @@
     Availability: Available
     Price: $24.99 USD
 - [Treat Topper Turkey Dog Food Topper | Healthy Meal | Walnut](https://walnutcreeksupply.com/products/treat-topper-turkey-dog-food-topper-healthy-meal-supplement-for-dogs): Poultry health supplement hand-selected for flock wellness — electrolytes, probiotics, and vitamins for productive and resilient birds.
-  Updated: 2026-12-04T06:08:06Z
+  Updated: 2026-12-11T15:55:38Z
   Vendor: Farm To Pet
   Product Type: Topper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Farm_to_Pet_Lean_Turkey_Topper_Turkey_Dog_Food_Treat_Toppers_Front_0a6f7dd6-6a46-4f78-87a3-a38518919b3c.png?v=1769991672
   Price: $15.95 USD
 - [Printed Reef Coral Coasters Set | Walnut Creek Supply](https://walnutcreeksupply.com/products/printed-reef-coral-coasters-set): Reef and coral supply hand-selected for serious marine hobbyists — chemistry, nutrition, and equipment for thriving reef ecosystems.
-  Updated: 2026-11-21T01:47:26Z
+  Updated: 2026-12-11T07:24:57Z
   Vendor: Printed Reef
   Product Type: merch
   Availability: Available
@@ -740,7 +733,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/ORANGE-COASTER-SET-no-coke.png?v=1769964354
     Price: $19.99 USD
 - [EcoTech Marine Radion XR30 Light Shade | Walnut Creek Supply](https://walnutcreeksupply.com/products/ecotech-marine-radion-xr30-light-shade): Aquarium lighting hand-selected for spectrum and reliability. Supports plant growth, enhances fish color, promotes natural day cycles.
-  Updated: 2026-11-28T19:58:46Z
+  Updated: 2026-12-11T22:11:27Z
   Vendor: Printed Reef
   Product Type: Animals & Pet Supplies
   Availability: Available
@@ -754,7 +747,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/XR30-Wide-Angle-2_e65f5c23-3dfe-4b0b-8ff2-5ae35e5cbcb2.png?v=1769963343
     Price: $67.99 USD
 - [EcoTech Marine Radion XR30 Power Supply Holder | Walnut Cree](https://walnutcreeksupply.com/products/ecotech-marine-radion-xr30-power-supply-holder): Aquarium lighting hand-selected for spectrum and reliability. Full-spectrum output for plant growth, fish color, and natural day-night cycles.
-  Updated: 2026-12-01T06:12:25Z
+  Updated: 2026-12-11T07:37:05Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -812,7 +805,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/XR30-TRIPLE-ORANGE.png?v=1769884743
     Price: $43.99 USD
 - [Puppy Love Dog Treat Duo | Poultry Chip Variety Pa | Walnut](https://walnutcreeksupply.com/products/puppy-love-dog-treat-duo-poultry-chip-variety-pack): Natural dog treat hand-selected for clean ingredients — single-protein options, no artificial additives. Ideal for training and daily enrichment.
-  Updated: 2026-12-04T15:41:10Z
+  Updated: 2026-12-11T15:38:56Z
   Vendor: Farm To Pet
   Product Type: Chip
   Availability: Available
@@ -826,7 +819,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Farm_to_Pet_Valentine_Puppy_Love_Dog_Treats_Poultry_Treat_Variety_Pack_4_bags_4oz_Combo_Front.png?v=1769965532
     Price: $44.95 USD
 - [AquaIllumination Hydra 32 HD Power Supply Holder | Walnut Cr](https://walnutcreeksupply.com/products/aquaillumination-hydra-32-hd-power-supply-holder): Aquarium lighting hand-selected for spectrum and reliability. Full-spectrum output for plant growth, fish color, and natural day-night cycles.
-  Updated: 2026-11-23T20:42:57Z
+  Updated: 2026-12-11T07:27:22Z
   Vendor: Printed Reef
   Product Type: power supply holder
   Availability: Available
@@ -892,14 +885,14 @@
     Availability: Available
     Price: $34.99 USD
 - [Mr. Peanut's 2 Pak HanD 259 Silicone Pins Pet Groo | Walnut](https://walnutcreeksupply.com/products/mr-peanuts-2-pak-hand-259-silicone-pins-pet-grooming-gloves): Cat grooming tool hand-selected for effective stress-low coat care. Reduces shedding, prevents mats, supports skin and coat health.
-  Updated: 2026-11-30T18:26:19Z
+  Updated: 2026-12-05T18:14:41Z
   Vendor: Mr. Peanut's Pet Carriers
   Product Type: Grooming Aids
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/pixlr_20171209213326604_20180111014737990_20180324131512793_20180328074548762_20180401074813712_20180407060101082.jpg?v=1769561417
   Price: $12.99 USD
 - [Snack Pack Dog Treat Sampler | Walnut Creek Supply](https://walnutcreeksupply.com/products/snack-pack-dog-treat-sampler): Natural dog treat hand-selected for clean ingredients — single-protein options, no artificial additives, ideal for training and daily enrichment.
-  Updated: 2026-12-05T00:10:06Z
+  Updated: 2026-12-12T00:26:37Z
   Vendor: Farm To Pet
   Product Type: Snack Pack
   Availability: Available
@@ -913,7 +906,7 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/Farm_to_Pet_Heart_Healthy_Dog_Treats_Snack_Pack_Dog_Treat_Sampler_24_pack.png?v=1769970741
     Price: $36.95 USD
 - [Di Resin Packing Set - 3 Sizes! | Walnut Creek Supply](https://walnutcreeksupply.com/products/di-resin-packing-set-3-sizes): Aquarium supply hand-selected for quality and effectiveness. Natural-first fishkeeping for freshwater, planted, and reef enthusiasts.
-  Updated: 2026-12-04T17:42:06Z
+  Updated: 2026-12-11T18:07:45Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -951,7 +944,7 @@
     Availability: Available
     Price: $32.99 USD
 - [Kessil A360X/XE Light Shade | Walnut Creek Supply](https://walnutcreeksupply.com/products/kessil-a360x-xe-light-shade): Aquarium lighting hand-selected for spectrum and reliability. Supports plant growth, enhances fish color, promotes natural day cycles.
-  Updated: 2026-12-03T20:01:48Z
+  Updated: 2026-12-11T17:53:27Z
   Vendor: Printed Reef
   Product Type: 
   Availability: Available
@@ -976,6 +969,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/0I2A2848.png?v=1769963253
     Price: $34.99 USD
+- [Tetraselmis chui Phytoplankton | Walnut Creek Supply](https://walnutcreeksupply.com/products/tetraselmis-chui-phytoplankton): Get ready to add some serious health and color to your marine ornamental livestock with Tetraselmis chui Phytoplankton! This microalgae can handle a...
+  Updated: 2026-12-08T04:20:11Z
+  Vendor: Pod Your Reef
+  Product Type: Phytoplankton
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/TetraselmisPhytoplanktonFinal.png?v=1769561420
+  Price: $20.00 USD
 - [Chow Down Chicken - case includes 24, 8oz meals | Walnut Cre](https://walnutcreeksupply.com/products/chow-down-chicken-case-includes-24-8oz-meals): Premium dog food hand-selected for nutritional quality — real protein sources, natural ingredients, species-appropriate formulas. No artificial fillers.
   Updated: 2026-12-01T17:40:36Z
   Vendor: Din Din 4 Dogs
@@ -1006,18 +1006,18 @@
     Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/aquascaper_pixel.png?v=1796202039
     Price: $99.00 USD
 - [Mr. Peanut's Gold Series Standard Size Airline Com | Walnut](https://walnutcreeksupply.com/products/mr-peanuts-gold-series-standard-size-airline-compliant-expandable-pet-carrier-v3-0): Cat supply hand-selected for quality and safety. Natural-first products for cats at every life stage — from kittens to senior companions.
-  Updated: 2026-12-04T02:31:46Z
+  Updated: 2026-12-11T21:10:31Z
   Vendor: Mr. Peanut's Pet Carriers
   Product Type: Pet Carrier
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/0612319592902508bdd639a6be18edc6_jpg.png?v=1787534730
+  Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/0612319592902508bdd639a6be18edc6_jpg.jpg?v=1796527314
   - [Platinum Gray](https://walnutcreeksupply.com/products/mr-peanuts-gold-series-standard-size-airline-compliant-expandable-pet-carrier-v3-0?variant=46097026089131)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/0612319592902508bdd639a6be18edc6_jpg.png?v=1787534730
+    Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/0612319592902508bdd639a6be18edc6_jpg.jpg?v=1796527314
     Price: $154.00 USD
   - [Black](https://walnutcreeksupply.com/products/mr-peanuts-gold-series-standard-size-airline-compliant-expandable-pet-carrier-v3-0?variant=47430493241515)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/cd69b3676a55d44cf15befbe5111abcc_jpg.png?v=1787534729
+    Image: https://cdn.shopify.com/s/files/1/0729/0142/7371/files/cd69b3676a55d44cf15befbe5111abcc_jpg.jpg?v=1796527287
     Price: $154.00 USD
 - [Sensational Salmon - Sampler 8 Pack | Walnut Creek Supply](https://walnutcreeksupply.com/products/sensational-salmon-sampler-8-pack): Dog supply hand-selected for quality and safety. Natural-first, family-tested products for dogs of every size, breed, and life stage.
   Updated: 2026-11-24T00:06:26Z
@@ -1031,259 +1031,259 @@
 ## Collections
 
 - [Dogs!](https://walnutcreeksupply.com/collections/we-love-dogs): Explore our Dogs collection for all essential items including Bones, Balls, Bowls, Collars, Leashes, Kennels, and exclusive offers to keep your dog happy and healthy
-  Updated: 2026-12-04T21:48:16Z
-  Total Products: 9201
+  Updated: 2026-12-12T01:09:37Z
+  Total Products: 9206
 - [Aquatics](https://walnutcreeksupply.com/collections/we-love-aquatics): Your aquarium should be a living work of art — and we've got the supplies to make it happen! Our aquarium supplies and fish supplies collection covers...
-  Updated: 2026-12-05T00:04:08Z
+  Updated: 2026-12-12T01:03:19Z
   Total Products: 792
 - [Cats!](https://walnutcreeksupply.com/collections/we-love-cats): Discover the best cat supplies at We Love Cats, your ultimate destination for toys, treats, beds, and accessories to keep your feline friends happy and healthy.
-  Updated: 2026-12-05T00:51:39Z
+  Updated: 2026-12-12T01:08:58Z
   Total Products: 5547
 - [Critters!](https://walnutcreeksupply.com/collections/critters): Shop small animal supplies for rabbits, guinea pigs, hamsters, gerbils, rats and chinchillas — bedding, hay, enclosures, toys and treats.
-  Updated: 2026-12-04T22:48:10Z
-  Total Products: 1182
+  Updated: 2026-12-12T01:00:19Z
+  Total Products: 1278
 - [Reptiles & Amphibians](https://walnutcreeksupply.com/collections/reptiles-amphibians): Discover top-quality Reptiles & Amphibians supplies including terrariums, lights, feeders, and décor. Create a thriving habitat for your cold-blooded friends today!
-  Updated: 2026-12-05T00:36:14Z
-  Total Products: 3293
+  Updated: 2026-12-11T23:50:56Z
+  Total Products: 3300
 - [Birds](https://walnutcreeksupply.com/collections/we-love-birds): Welcome to We Love Birds – Your Feathered Friends’ Favorite Spot!From cheerful parakeets to majestic macaws, charming finches to talkative cockatiels…even canaries too! – we’ve got everything your avian companions need to soar happily. Explore a curated range of cages, perches, toys, nutritious feeds, and care essentials designed for birds of all sizes. Whether you’re setting up a new aviary, upgrading enrichment with swings and foraging toys, or looking for tips on creating a safe and stimulating environment, our bird-loving team is here to help you keep those feathers fluttering in style.
-  Updated: 2026-12-05T00:00:58Z
-  Total Products: 955
+  Updated: 2026-12-11T07:53:23Z
+  Total Products: 958
 - [Dog Beds](https://walnutcreeksupply.com/collections/dog-beds): Shop dog beds from supportive orthopedic mats to plush bolster sofas. Sizes for puppies to giant breeds, washable covers. 10% of every order aids shelters.
-  Updated: 2026-12-04T05:22:09Z
-  Total Products: 143
+  Updated: 2026-12-11T23:45:28Z
+  Total Products: 144
 - [Cat Bedding and Caves](https://walnutcreeksupply.com/collections/cat-bedding-and-caves): Cat Bedding and Caves galore! Open cat beds, Enclosed Cat Bed, or something a bit more all inclusive like a cat house, we have all the necessities and more!
-  Updated: 2026-12-04T09:34:14Z
+  Updated: 2026-12-12T00:44:49Z
   Total Products: 130
 - [Cat food](https://walnutcreeksupply.com/collections/cat-food): Shop cat food — wet, dry, raw and freeze-dried recipes high in protein and taurine. Clean-label nutrition for obligate carnivores.
-  Updated: 2026-12-05T00:41:44Z
-  Total Products: 1891
+  Updated: 2026-12-12T01:09:29Z
+  Total Products: 1927
 - [Dog Food](https://walnutcreeksupply.com/collections/dog-food): Shop dog food across wet, dry, raw and freeze-dried recipes — single and limited-ingredient options. No mystery meat, no cheap filler.
-  Updated: 2026-12-05T00:22:07Z
-  Total Products: 5345
+  Updated: 2026-12-12T00:55:09Z
+  Total Products: 5370
 - [Critter Food Treats & Feed](https://walnutcreeksupply.com/collections/critter-food-treats-feed): Delicious Wholesome &amp; Healthy Critter Food &amp; Feed, and Delectible Treats made with Real ingredients you can see! Immunity, Joint, and fur coat support suppli
-  Updated: 2026-12-04T22:47:48Z
-  Total Products: 849
+  Updated: 2026-12-12T00:43:39Z
+  Total Products: 892
 - [Critter Bedding and Accessories](https://walnutcreeksupply.com/collections/critter-bedding-and-accessories): Comfy & Cozy! We carry Beds and Fun Accessory items for Ferret, Guinea Pig, Hampster, Gerbil, Mouse, Rabbit, Rat, Chinchilla and more! Check it out!
-  Updated: 2026-12-04T12:03:42Z
-  Total Products: 77
+  Updated: 2026-12-12T00:01:47Z
+  Total Products: 95
 - [Reptile and Amphibian Enclosures](https://walnutcreeksupply.com/collections/reptile-and-amphibian-habitats): Shop reptile and amphibian habitats — terrariums, enclosures, screen tops and background decor for geckos, snakes, frogs and turtles.
-  Updated: 2026-12-04T10:56:43Z
+  Updated: 2026-12-10T02:41:03Z
   Total Products: 94
 - [Bird Cages, Enclosures & Accessories](https://walnutcreeksupply.com/collections/bird-cages-enclosures-accessories): Give your birds a world that feels natural, safe, and endlessly interesting. Our Bird Accessories – Chews & Perches collection is hand-selected to support healthy feet, strong beaks, and happy, engaged minds for parrots, parakeets, finches, cockatiels, and more. From natural wood perches and resting spots to chews, toys, and foraging feeders, every item is chosen with your bird’s comfort and enrichment in mind. You’ll find: Bird rests & perches that support proper foot health and natural gripping Chews & toys to satisfy natural chewing instincts and prevent boredom Feeders & treat holders that encourage foraging and active feeding behavior Bird enclosures & cage accessories to create a safe, stimulating home Custom accessories and add-ons to personalize your setup as your flock grows As a family-owned business in Lancaster County, PA, Walnut Creek Pets focuses on wholesome, bird-safe materials and practical designs that make daily care easier. Whether you’re building a new aviary or upgrading a single cage, our Bird Accessories – Chews & Perches collection helps you create a space where your birds can rest, play, explore, and thrive.
   Updated: 2026-12-04T05:28:54Z
   Total Products: 40
 - [Bird Food, Treats & Supplements](https://walnutcreeksupply.com/collections/bird-food-treats-supplements): Shop bird food, treats and supplements — seed blends, pellets, cuttlebone and calcium for parrots, finches and canaries. Clean-label nutrition.
-  Updated: 2026-12-04T11:53:33Z
+  Updated: 2026-12-10T11:15:38Z
   Total Products: 403
 - [Reptile & Amphibian Food](https://walnutcreeksupply.com/collections/reptile-and-amphibian-food): Shop reptile and amphibian food — live feeder insects, freeze-dried diets, pellets and calcium supplements for geckos, snakes and frogs.
-  Updated: 2026-12-04T23:02:23Z
+  Updated: 2026-12-11T23:27:19Z
   Total Products: 396
 - [Dog Toys](https://walnutcreeksupply.com/collections/dog-toys): Explore our collection of Dog Toys designed to keep your Best Friend entertained with natural chews, throwing toys, puzzle toys, and treat holders. Shop now for quality fun!
-  Updated: 2026-12-05T00:09:17Z
-  Total Products: 6243
+  Updated: 2026-12-12T01:09:37Z
+  Total Products: 6298
 - [Cat Toys](https://walnutcreeksupply.com/collections/cat-toys): Top-quality Cat Toys including mouse toys, scratching pads, and string toys. Perfect for keeping your feline friends entertained and happy. Explore our collection!
-  Updated: 2026-12-03T15:15:37Z
-  Total Products: 37
+  Updated: 2026-12-09T05:50:52Z
+  Total Products: 35
 - [Critter Toys and Accessories](https://walnutcreeksupply.com/collections/critter-toys-and-accessories): Critter toys - All the wheels tubes, string things watering bottles and nipples, Hammocks, Balls, Ball pits, Fun Zones, Maze supplies, and playgrounds all the goods!
-  Updated: 2026-12-04T18:11:57Z
-  Total Products: 693
+  Updated: 2026-12-12T01:00:19Z
+  Total Products: 713
 - [Reptile and Amphibian Accessories](https://walnutcreeksupply.com/collections/reptile-and-amphibian-toys): Shop reptile and amphibian enrichment — toys, hides, climbing decor and accessories for frogs, turtles, geckos and lizards. Keeps reptiles active.
-  Updated: 2026-12-05T00:36:40Z
-  Total Products: 292
+  Updated: 2026-12-11T22:40:26Z
+  Total Products: 307
 - [Cat Scratching Posts and Towers](https://walnutcreeksupply.com/collections/cat-scratching-posts-and-towers): All kinds of scratching posts, climbing towers, scratching pads, playhouses, and hides. Give your Cat the kind of personal space for fun and rest that...
-  Updated: 2026-12-04T06:42:02Z
+  Updated: 2026-12-09T22:03:48Z
   Total Products: 61
 - [Dog Harness, Collar & Tag](https://walnutcreeksupply.com/collections/dog-harness-collar-tag): Shop dog harnesses, collars, leashes and ID tags — no-pull designs, padded fits and durable hardware for every size of dog.
-  Updated: 2026-12-04T22:57:27Z
-  Total Products: 1245
+  Updated: 2026-12-11T21:51:58Z
+  Total Products: 1246
 - [Aquarium Filters, Pumps & Media](https://walnutcreeksupply.com/collections/aquarium-filters-pumps-media): Keep Your Aquarium Crystal Clear & Thriving Discover our premium selection of aquarium filters, pumps, and media—engineered to create a clean, healthy, and vibrant aquatic environment. Whether you're maintaining a freshwater tank or a complex reef system, our products deliver powerful performance and reliable water circulation to support fish, plants, and corals alike. Filters: From sponge to canister, our filtration systems remove debris, toxins, and impurities for pristine water clarity. Pumps: Ensure optimal flow and oxygenation with energy-efficient pumps designed for quiet operation and long-lasting durability. Media: Customize your filtration with biological, chemical, and mechanical media that target specific water quality needs. Perfect for hobbyists and professionals, our range is trusted by aquarists who demand quality and results. Shop now and elevate your underwater world with equipment that works as hard as you do.
-  Updated: 2026-12-04T12:07:33Z
+  Updated: 2026-12-12T00:00:58Z
   Total Products: 251
 - [Aquarium Decorations and Accessories](https://walnutcreeksupply.com/collections/aquarium-decorations-and-accessories): Transform Your Tank into an Underwater Masterpiece Bring your aquarium to life with our curated collection of decorations and accessories—designed to enhance both the beauty and functionality of your aquatic setup. From natural-looking driftwood and vibrant artificial plants to whimsical ornaments and essential accessories, we have everything you need to create a stunning underwater world. Decorations: Choose from realistic rock formations, themed ornaments, and colorful backgrounds that add depth and personality to your tank. Accessories: Explore tools and enhancements like thermometers, feeding rings, breeding boxes, and cleaning kits that make aquarium care effortless. Safe & Non-Toxic: All items are crafted with fish-safe materials to ensure the health and happiness of your aquatic pets. Perfect for freshwater, saltwater, and nano tanks, our selection helps you express your style while supporting a thriving aquatic ecosystem. Dive in and discover the perfect finishing touches for your aquarium today! Glow-in-the-Dark Aquarium Decorations that Look Natural like Coral, or sea anemone are Fish-Safe, and multi color, make great gifts for the aquarium enthusiast in your family!
-  Updated: 2026-12-04T23:44:58Z
+  Updated: 2026-12-12T01:03:19Z
   Total Products: 163
 - [Cat Collar, Leash, Harness](https://walnutcreeksupply.com/collections/cat-collar-leash-harness): Discover the perfect Cat Collar for your feline, including petite, big sizes, and fun colors like camo! Shop now for all your cat's harness and leash needs.
-  Updated: 2026-12-04T05:09:57Z
+  Updated: 2026-12-10T10:43:38Z
   Total Products: 47
 - [Aquarium Chems, Conditioners, Cultures](https://walnutcreeksupply.com/collections/aquarium-chems-bacters-cultures): Maintaining a vibrant aquatic environment requires a comprehensive approach to water quality and inhabitant health. Our curated selection of products offers a complete care spectrum designed to support a thriving ecosystem. By utilizing these specialized solutions, you can effectively manage balance and clarity within your living display. Each formulation is crafted to provide gentle yet powerful assistance for your delicate underwater inhabitants. We invite you to explore these premium options to ensure your environment remains both pristine and welcoming.
-  Updated: 2026-12-04T22:35:22Z
+  Updated: 2026-12-12T00:44:53Z
   Total Products: 264
 - [Aquarium Live Plants & More](https://walnutcreeksupply.com/collections/live-aquarium-plants): Shop live aquarium plants, substrate and planted-tank supplies. Real plants absorb nitrate, add oxygen and give fish natural cover. Ships USA-wide.
-  Updated: 2026-12-04T21:08:15Z
+  Updated: 2026-12-11T21:59:43Z
   Total Products: 186
 - [Dog Clothing & Costumes!](https://walnutcreeksupply.com/collections/dog-clothing-costumes): Explore our Dog Clothing & Costumes collection featuring adorable hoodies, vests, cat suits, bowties, bandanas, and neck ties to dress up your pet in style.
-  Updated: 2026-12-03T05:59:10Z
+  Updated: 2026-12-10T03:51:04Z
   Total Products: 476
 - [Cat Clothing & Costumes](https://walnutcreeksupply.com/collections/cat-clothing-costumes): Discover the ultimate pet fashion collection featuring trendy dog hoodies, cute cat suits, and accessories. Dress your pet to impress with our stylish and comfortable options.
-  Updated: 2026-12-03T06:49:16Z
+  Updated: 2026-12-09T10:05:39Z
   Total Products: 70
 - [Healthy & Paleo Pet!](https://walnutcreeksupply.com/collections/healthy-paleo-pet): Discover Healthy & Paleo Pet products with all-natural foods, treats, and chews for vibrant, healthy pets. Shop now for high-quality, safe, and grain-free options!
-  Updated: 2026-12-04T23:33:58Z
+  Updated: 2026-12-11T22:41:10Z
   Total Products: 666
 - [Food for Aquatics](https://walnutcreeksupply.com/collections/food-for-aquatics): Shop aquarium fish food — flakes, pellets, freeze-dried and frozen feeds for tropical, cichlid and marine fish. Clean nutrition, shipped USA-wide.
-  Updated: 2026-12-04T21:11:19Z
+  Updated: 2026-12-10T07:22:49Z
   Total Products: 171
 - [Critter Enclosures](https://walnutcreeksupply.com/collections/critter-enclosures): All the supplies you need to fit out the ultimate pad for your little buddy! wether your goals are to get teh basics, or setup a playground with mazes and all, we've
-  Updated: 2026-12-04T21:17:25Z
-  Total Products: 45
+  Updated: 2026-12-10T05:59:42Z
+  Total Products: 47
 - [Dog Supplements](https://walnutcreeksupply.com/collections/dog-supplements): Discover premium dog supplements for immunity, joints, and coat health. Delicious treats and natural feeds made with real ingredients for your dog's well-being.
   Updated: 2026-12-04T17:36:48Z
   Total Products: 312
 - [Cat Supplements](https://walnutcreeksupply.com/collections/cat-supplements): Shop cat supplements and  vet diets — vitamins, omega-3, probiotics and joint support for every life stage. Clean-label, USA-shipped.
-  Updated: 2026-12-05T00:04:08Z
+  Updated: 2026-12-12T00:04:09Z
   Total Products: 404
 - [Reptile and Amphibian Terrarium Supplies & Accessories](https://walnutcreeksupply.com/collections/reptile-and-amphibian-enclosures-copy): Top-quality Reptile & Amphibian Habitats supplies and accessories to create safe, enriching environments. Perfect for reptiles, amphibians, and exotic pets alike.
-  Updated: 2026-12-05T00:36:14Z
-  Total Products: 627
+  Updated: 2026-12-11T23:37:30Z
+  Total Products: 628
 - [Live Fish & More](https://walnutcreeksupply.com/collections/live-fish-more): Buy live aquarium fish shipped safely to your door — freshwater and saltwater species, insured arrival, USA only. Family-owned, from our family to yours.
-  Updated: 2026-12-04T00:49:15Z
+  Updated: 2026-12-10T16:30:31Z
   Total Products: 310
 - [Christmas for Dogs](https://walnutcreeksupply.com/collections/christmas-for-dogs): Discover the best Christmas for Dogs with our festive collection of holiday sweaters, toys, stockings, and organic treats. Create joyful holiday memories with your pet.
   Updated: 2026-12-04T18:08:38Z
   Total Products: 41
 - [Christmas for Cats](https://walnutcreeksupply.com/collections/christmas-for-cats): Discover the best Christmas for Cats collection with cozy, safe toys, holiday accessories, and festive goodies designed to delight your feline friends this season.
-  Updated: 2026-12-04T22:27:18Z
-  Total Products: 563
+  Updated: 2026-12-11T22:51:39Z
+  Total Products: 564
 - [Christmas for Critters](https://walnutcreeksupply.com/collections/christmas-for-critters): Welcome to Walnut Creek Pets – Christmas Fun for Small Critters & Pocket Pets! Make the holidays special for your guinea pigs, hamsters, gerbils,...
   Updated: 2026-10-08T21:21:04Z
   Total Products: 0
 - [Aquatic Christmas](https://walnutcreeksupply.com/collections/aquatic-christmas): Welcome to Walnut Creek Pets – Christmas Cheer for Fishkeepers & Aquatic Friends! Bring the holiday spirit to your tanks with our Christmas-themed...
-  Updated: 2026-12-04T21:11:19Z
+  Updated: 2026-12-11T21:59:43Z
   Total Products: 641
 - [Christmas for Reptiles & Amphibians](https://walnutcreeksupply.com/collections/christmas-for-reptiles-amphibians): Welcome to We Love Herps – Your Habitat Hub for Reptiles & Amphibians! From slithery snakes to curious geckos, majestic turtles to vibrant frogs…even...
-  Updated: 2026-12-04T23:08:57Z
+  Updated: 2026-12-11T23:27:19Z
   Total Products: 1024
 - [Bird Accessories – Chews & Perches](https://walnutcreeksupply.com/collections/bird-accessories-chews-perches): Discover top-quality Bird Accessories – Chews & Perches to support your bird’s health, enrichment, and Joy. Hand-selected for parrots, finches, cockatiels, & more.
-  Updated: 2026-12-04T19:30:10Z
+  Updated: 2026-12-11T07:28:46Z
   Total Products: 163
 - [Christmas For Birds](https://walnutcreeksupply.com/collections/christmas-for-birds): Discover festive bird care essentials at We Love Birds. Shop cages, toys, feeds, and accessories to keep your birds happy and healthy this Christmas season.
-  Updated: 2026-12-04T11:53:33Z
+  Updated: 2026-12-10T11:05:07Z
   Total Products: 408
 - [Live Feed Delivered!](https://walnutcreeksupply.com/collections/live-feed-delivered): Give your pets the most natural diet possible with our Live Feed collection—carefully selected plankton, aquatic invertebrates, and terrestrial feeders like crickets, grasshoppers, Dubia roaches, worms, and more. At Walnut Creek Pets, we believe live feed isn’t just food—it’s superior nutrition and behavioral fulfillment in one. Live prey helps: Support optimal growth and vibrant health with fresh, species-appropriate nutrition Satisfy natural hunting and predatory instincts, reducing stress and boredom Encourage natural behaviors like stalking, chasing, and foraging for a richer, more engaging life From plankton and aquatic microfauna for fish and amphibians to insects and roaches for reptiles, birds, and small mammals, every option is chosen to be safe, high-quality, and appropriate for your pet’s needs. As a USA-based, family-owned store, our goal is simple:Give your Best Friend the Best Life—with live feeds that nourish their body, challenge their mind, and honor who they are by nature.
-  Updated: 2026-12-04T21:11:57Z
+  Updated: 2026-12-09T12:05:35Z
   Total Products: 29
 - [Dog Treats](https://walnutcreeksupply.com/collections/dog-treats): Treats should be a joy — not a compromise. Our natural dog treats collection is stocked with wholesome, clean-ingredient rewards your dog will...
-  Updated: 2026-12-04T18:45:17Z
+  Updated: 2026-12-11T22:41:50Z
   Total Products: 2072
 - [Dog Essentials](https://walnutcreeksupply.com/collections/dog-essentials): Shop dog supplies and daily essentials — beds, bowls, toys, leashes and grooming gear. Family-owned, Lancaster County, 10% to no-kill shelters.
-  Updated: 2026-12-05T00:22:40Z
-  Total Products: 12007
+  Updated: 2026-12-12T01:16:06Z
+  Total Products: 12312
 - [Dry Dog Food](https://walnutcreeksupply.com/collections/dry-dog-food): Shop wholesome dry dog food with limited, single-ingredient recipes. Clean-label kibble and freeze-dried options — no mystery meat, no cheap filler.
-  Updated: 2026-12-05T00:22:07Z
-  Total Products: 2383
+  Updated: 2026-12-12T00:04:14Z
+  Total Products: 2411
 - [Dog Wet Food](https://walnutcreeksupply.com/collections/dog-wet-food): Wholesome Dog Wet Food! made with single and limited ingredients. Clean, simple recipes crafted to support your dog’s health, happiness, and give them the best life!
-  Updated: 2026-12-04T21:04:32Z
-  Total Products: 905
+  Updated: 2026-12-12T00:40:17Z
+  Total Products: 920
 - [Horses!](https://walnutcreeksupply.com/collections/horses): Shop horse supplies — equine feed, supplements, grooming and handcrafted tack from Lancaster County, PA. Everything for everyday horse care.
-  Updated: 2026-12-05T00:14:13Z
-  Total Products: 3018
+  Updated: 2026-12-12T00:49:25Z
+  Total Products: 3086
 - [Pet Snails](https://walnutcreeksupply.com/collections/garden-snails): Shop pet snail supplies — land snail habitats, calcium for shell growth, substrate and food. A quiet, easy first pet for kids. Family-owned, USA.
-  Updated: 2026-12-04T21:08:15Z
+  Updated: 2026-12-11T21:59:43Z
   Total Products: 147
 - [Reef Supplies](https://walnutcreeksupply.com/collections/reef-tank-supplies): Discover top-quality reef tank supplies, including mounts, frag racks, plugs, fixing solutions, nutrients, and live feed. Enhance your reef with our expert supplies.
-  Updated: 2026-12-03T18:53:03Z
+  Updated: 2026-12-09T12:04:54Z
   Total Products: 100
 - [Wild Birds & Large Flocks](https://walnutcreeksupply.com/collections/wild-birds): Shop wild bird feed, feeders, suet and bird houses — bulk seed blends for large flocks and backyard songbirds. Family-owned, USA-shipped.
-  Updated: 2026-12-04T11:53:33Z
+  Updated: 2026-12-11T04:57:15Z
   Total Products: 481
 - [Home page - Our Top  Pet Gifts, Tis Season!](https://walnutcreeksupply.com/collections/frontpage-smart): Discover top  pet gifts perfect for this season at Walnut Creek Pets LLC. Shop our carefully curated selection of quality pet gifts to delight your furry friends.
-  Updated: 2026-12-05T00:52:04Z
-  Total Products: 24617
+  Updated: 2026-12-12T01:23:31Z
+  Total Products: 25219
 - [Hermit Crabs](https://walnutcreeksupply.com/collections/hermit-crabs): Shop hermit crab tanks, habitat kits, substrate, shells and food. Everything for a humid, healthy crabitat — family-owned and shipped from the USA.
-  Updated: 2026-12-04T16:12:58Z
+  Updated: 2026-12-10T12:37:25Z
   Total Products: 114
 - [Home page - Our Top  Items!](https://walnutcreeksupply.com/collections/frontpage): Shop Walnut Creek Pets LLC for top  pet gifts that ensure your furry friends' happiness and health. Find premium gifts perfect for the season and every occasion.
-  Updated: 2026-12-05T00:52:04Z
-  Total Products: 25267
+  Updated: 2026-12-12T01:23:31Z
+  Total Products: 25942
 - [Everything in-stock](https://walnutcreeksupply.com/collections/everything-in-stock): Browse every pet and homestead product currently in stock and ready to ship — thousands of items from a family-owned American shop.
-  Updated: 2026-12-05T00:52:04Z
-  Total Products: 80793
+  Updated: 2026-12-12T01:23:31Z
+  Total Products: 81522
 - [Pet Adventure Gear!](https://walnutcreeksupply.com/collections/pet-adventure-gear): Explore our Pet Adventure Gear collection for healthy, active days with your pet. Find portable water bottles, collapsible feed bowls, harnesses, and essentials for outdoor fun.
-  Updated: 2026-12-04T07:43:38Z
+  Updated: 2026-12-11T15:13:22Z
   Total Products: 341
 - [Trail Treats: Clean Fuel, No Junk](https://walnutcreeksupply.com/collections/trail-treats-clean-fuel-no-junk): Discover Trail Treats, the perfect clean fuel for your dog's outdoor adventure. High-protein, single-ingredient treats with no fillers or synthetic additives.
-  Updated: 2026-12-03T16:24:23Z
+  Updated: 2026-12-06T16:06:38Z
   Total Products: 37
 - [New Arrivals!](https://walnutcreeksupply.com/collections/new-arrivals): See what's new at Walnut Creek Supply — the latest pet, homestead and garden arrivals. Family-owned, and 10% of every order aids shelters.
-  Updated: 2026-12-05T00:52:04Z
-  Total Products: 23849
+  Updated: 2026-12-12T01:23:31Z
+  Total Products: 24451
 - [Greenhouses, Aviaries, Conservatories,](https://walnutcreeksupply.com/collections/gardening-greenhouses-aviaries-conservatories-and-other-habitats): Discover the best gardening tools, supplies, and design ideas for greenhouses, aviaries, and conservatories. Elevate your gardening projects with expert guidance and premium products.
   Updated: 2026-12-01T19:49:39Z
   Total Products: 66
 - [Gardening tools and supplies](https://walnutcreeksupply.com/collections/gardening-tools-and-supplies): Discover top gardening tools and supplies designed for durability and precision. Perfect for all sizes, cultivate with confidence using our exceptional products.
-  Updated: 2026-12-02T17:09:46Z
+  Updated: 2026-12-07T07:00:19Z
   Total Products: 133
 - [Gardening - Seeds, Bulbs and Plants](https://walnutcreeksupply.com/collections/gardening-seeds-bulbs-plants): Explore gardening - Seeds, Bulbs and Plants featuring premium seeds, bulbs, and plants. Perfect for gardeners of all levels for a thriving, vibrant garden space.
-  Updated: 2026-12-05T00:58:08Z
-  Total Products: 124738
+  Updated: 2026-12-11T23:51:37Z
+  Total Products: 124726
 - [Gardening Supplements, Nutrients, and Treatments](https://walnutcreeksupply.com/collections/gardening-supplements-nutrients-and-treatments): Feed, protect, and optimize your garden with our curated selection of premium supplements, nutrients, fertilizer and treatments. Formulated for results
-  Updated: 2026-12-03T14:51:20Z
+  Updated: 2026-12-11T18:24:22Z
   Total Products: 16
 - [Pet Supplies](https://walnutcreeksupply.com/collections/pet-supplies): Discover top-quality Pet Supplies for dogs, cats, and more. Shop our collection for the best Pet Supplies to keep your pets happy, healthy, and comfortable.
-  Updated: 2026-12-03T18:30:24Z
+  Updated: 2026-12-11T18:00:14Z
   Total Products: 272
 - [All Birds](https://walnutcreeksupply.com/collections/all-birds): Discover premium bird supplies including cages, perches, bird food, toys, and accessories for all bird types. Shop Walnut Creek Pets for everything your bird needs.
-  Updated: 2026-12-05T00:00:58Z
+  Updated: 2026-12-11T07:53:23Z
   Total Products: 882
 - [All Horse](https://walnutcreeksupply.com/collections/all-horse): Explore our All Horse collection for high-quality horse products. Find everything you need for your horse, from accessories to care essentials in one place.
-  Updated: 2026-12-05T00:14:13Z
-  Total Products: 3048
+  Updated: 2026-12-12T00:49:31Z
+  Total Products: 3114
 - [All Cat](https://walnutcreeksupply.com/collections/all-cat): Discover the All Cat collection for feline lovers. Shop the best selection of All Cat products, accessories, and essentials for your beloved pets today.
-  Updated: 2026-12-05T00:51:39Z
-  Total Products: 4944
+  Updated: 2026-12-12T01:08:58Z
+  Total Products: 4959
 - [All Dog](https://walnutcreeksupply.com/collections/all-dog): Discover the All Dog collection featuring high-quality products for all dog breeds and sizes. Shop now for the best pet accessories, food, and care essentials.
-  Updated: 2026-12-05T00:22:07Z
-  Total Products: 22678
+  Updated: 2026-12-12T01:23:06Z
+  Total Products: 22815
 - [All Fish](https://walnutcreeksupply.com/collections/all-fish): Shop premium aquarium supplies, fish food, tanks, and aquatic accessories for freshwater and saltwater fish. Everything your fish needs at Walnut Creek Pets.
-  Updated: 2026-12-05T00:04:08Z
+  Updated: 2026-12-12T01:03:19Z
   Total Products: 1383
 - [All Reptile](https://walnutcreeksupply.com/collections/all-reptile): Discover the best All Reptile collection, featuring diverse reptile products for enthusiasts. Shop now to find quality reptiles, accessories, and care supplies.
-  Updated: 2026-12-05T00:36:14Z
+  Updated: 2026-12-11T23:27:19Z
   Total Products: 1717
 - [All Small Animal](https://walnutcreeksupply.com/collections/all-small-animal): Explore our All Small Animal collection for premium products tailored for your small pets. Find everything you need to keep your All Small Animal companions happy and healthy.
-  Updated: 2026-12-04T22:47:48Z
-  Total Products: 2534
+  Updated: 2026-12-12T01:00:19Z
+  Total Products: 2585
 - [Tack and Riding Gear](https://walnutcreeksupply.com/collections/horses-copy): Discover top-quality Horse Supplies including feed, grooming, treatments, and handcrafted tack from Lancaster County PA. Perfect for all your equestrian needs!
-  Updated: 2026-12-05T00:14:13Z
-  Total Products: 2786
+  Updated: 2026-12-12T00:49:25Z
+  Total Products: 2858
 - [Poultry Birds](https://walnutcreeksupply.com/collections/poultry-birds): Carefully Selected Live Hatching Eggs — Shipped with Care Bring new life to your flock with our premium hatching eggs, sourced from healthy, well-managed flocks of quail, chickens, ducks, and more. Each egg is hand-selected for fertility, shell integrity, and breed quality — giving you the best possible hatch rates right from the start. Our eggs are packed with precision using industry-best cushioning and temperature-conscious materials, ensuring they arrive safely and ready for your incubator. Whether you're a backyard hobbyist or an experienced breeder, you'll find breeds suited to every goal — from prolific layers and meat birds to rare and heritage varieties. Hatch something extraordinary.
-  Updated: 2026-12-02T16:34:23Z
+  Updated: 2026-12-05T07:41:17Z
   Total Products: 46
 - [Poultry Bird Feeders Waterers and other supplies](https://walnutcreeksupply.com/collections/poultry-bird-feeders-waterers-and-other-supplies): Keep your flock fed, watered, and thriving. Explore our curated selection of poultry feeders, waterers, and essential supplies designed for chickens, ducks, geese, and more. From gravity-fed waterers to hanging feeders and coop accessories, everything you need to maintain a healthy, happy flock — all in one place.
-  Updated: 2026-12-01T06:00:33Z
+  Updated: 2026-12-11T08:39:48Z
   Total Products: 70
 - [Freeze Dried Dog Treats](https://walnutcreeksupply.com/collections/freeze-dried-dog-treats): One ingredient. Zero compromises. Our freeze dried dog treats collection is the purest form of reward you can give your dog — real meat, organs, and...
   Updated: 2026-12-04T05:20:44Z
   Total Products: 51
 - [Homestead Supplies](https://walnutcreeksupply.com/collections/homestead-supplies): Shop self-sufficient homestead supplies including poultry feeders, waterers, live birds, and coop accessories. Everything your backyard flock needs.
-  Updated: 2026-12-02T16:34:23Z
+  Updated: 2026-12-11T08:39:48Z
   Total Products: 322
 - [Organic Dog Supplements](https://walnutcreeksupply.com/collections/organic-dog-supplements): Shop organic dog supplements — natural joint, skin, digestive and immune support. Clean-label, additive-free formulas from a family-owned shop.
-  Updated: 2026-12-05T00:04:08Z
-  Total Products: 1273
+  Updated: 2026-12-12T00:04:14Z
+  Total Products: 1281
 - [Freeze Dried Cat Food](https://walnutcreeksupply.com/collections/freeze-dried-cat-food): Shop freeze dried cat food made from single-ingredient, additive-free raw protein. High-protein, taurine-rich nutrition for obligate carnivores.
-  Updated: 2026-12-04T16:22:08Z
-  Total Products: 344
+  Updated: 2026-12-11T20:23:59Z
+  Total Products: 352
 - [Survival Gear Kits](https://walnutcreeksupply.com/collections/survival-gear-kits)
-  Updated: 2026-12-05T00:11:00Z
+  Updated: 2026-12-11T05:19:28Z
   Total Products: 124
 - [Backyard Chicken Supplies](https://walnutcreeksupply.com/collections/backyard-chicken-supplies): Shop backyard chicken supplies — layer feed, grit, coop bedding, feeders and waterers. Everything a thriving home flock needs for fresh eggs daily.
-  Updated: 2026-12-02T22:13:58Z
+  Updated: 2026-12-11T08:39:48Z
   Total Products: 82
 - [Quail Supplies](https://walnutcreeksupply.com/collections/quail-supplies): Quail are one of the most productive, space-efficient livestock animals a homesteader can keep. We carry the feed, waterers, housing accessories, and health supplements that coturnix and bobwhite quail operations need — from starter crumbles for hatchlings through high-protein layer feed for peak egg production. Everything hand-selected for the quality a family homestead demands.
-  Updated: 2026-11-22T15:09:39Z
-  Total Products: 34
+  Updated: 2026-12-05T07:41:17Z
+  Total Products: 35
 - [Duck Supplies](https://walnutcreeksupply.com/collections/duck-supplies): Shop duck supplies for backyard flocks — feed, waterers and care essentials. Curated picks from a family-owned Lancaster County shop.
   Updated: 2026-12-01T06:00:33Z
   Total Products: 5
 - [Goat Feed & Livestock](https://walnutcreeksupply.com/collections/goat-feed): Shop natural goat feed, loose minerals and browse supplements for dairy and meat goats. Clean-label livestock nutrition shipped across the USA.
-  Updated: 2026-12-04T15:17:53Z
+  Updated: 2026-12-11T17:59:29Z
   Total Products: 70
 - [Horse Hay & Forage](https://walnutcreeksupply.com/collections/horse-hay-and-forage): Forage is the foundation of equine nutrition — and the quality of what your horses eat every day matters more than any supplement or grain addition. We...
   Updated: 2026-10-08T21:22:20Z
   Total Products: 0
 - [Heirloom Seeds](https://walnutcreeksupply.com/collections/heirloom-seeds): Shop heirloom seeds — open-pollinated, non-GMO vegetable, herb and flower varieties you can save and regrow season after season. Grow your own food.
-  Updated: 2026-12-04T23:06:17Z
+  Updated: 2026-12-08T08:54:57Z
   Total Products: 19077
 - [Composting Supplies](https://walnutcreeksupply.com/collections/composting-supplies): Healthy soil starts with organic matter — and composting is the most direct way to build it from what your kitchen and garden already produce. We carry composting bins for every scale, accelerators that speed breakdown, worm castings for finished amendment, and the tools that make the process efficient and odor-free. From countertop bokashi systems to backyard three-bin setups.
   Updated: 2026-12-02T15:32:39Z
@@ -1298,68 +1298,68 @@
   Updated: 2026-12-02T15:32:39Z
   Total Products: 32
 - [Aquarium Plants](https://walnutcreeksupply.com/collections/aquarium-plants): Plants are not decorations — they are a functional part of a healthy aquarium. Live aquarium plants absorb nitrate, produce oxygen, provide natural cover that reduces fish stress, and outcompete algae for the nutrients that would otherwise feed an outbreak. Whether you are building a lush planted tank, adding natural cover to a community setup, or starting a simple low-maintenance aquascape, we carry the species that work in real aquariums — not just in photos.
-  Updated: 2026-11-26T01:22:34Z
+  Updated: 2026-12-06T21:07:37Z
   Total Products: 68
 - [Betta Fish Tanks & Supplies](https://walnutcreeksupply.com/collections/betta-fish-tank): Shop betta fish tanks, heaters, filters and starter kits sized right for one betta. Skip the bowl — give him a warm, filtered 5-gallon home.
-  Updated: 2026-12-04T16:06:44Z
-  Total Products: 55
+  Updated: 2026-12-11T23:03:53Z
+  Total Products: 56
 - [Freshwater Aquarium Fish Supplies](https://walnutcreeksupply.com/collections/freshwater-aquarium-fish): Buy live freshwater aquarium fish — tetras, guppies, barbs, plecos and more, shipped with insured live arrival. USA only, family-owned.
-  Updated: 2026-12-04T08:00:18Z
+  Updated: 2026-12-12T01:03:19Z
   Total Products: 414
 - [Axolotl Supplies & Care](https://walnutcreeksupply.com/collections/axolotl-supplies): Shop axolotl supplies — cold-water filtration, sand substrate, hides and sinking food. Everything for a healthy 60-68°F axolotl tank.
-  Updated: 2026-12-04T21:13:51Z
+  Updated: 2026-12-10T04:59:51Z
   Total Products: 33
 - [Cichlid Fish Supplies](https://walnutcreeksupply.com/collections/cichlid-fish): Buy live cichlids — African, South American and dwarf species shipped safely to your door. Insured live arrival, USA only. Family-owned.
-  Updated: 2026-11-30T01:55:59Z
+  Updated: 2026-12-09T13:26:43Z
   Total Products: 57
 - [Freshwater Shrimp Supplies](https://walnutcreeksupply.com/collections/freshwater-shrimp): Freshwater shrimp have become one of the most popular specialties in the aquarium hobby — visually striking, endlessly interesting, and excellent algae cleaners. Whether you are keeping beginner-friendly cherry shrimp or pushing into the demanding world of crystal reds and Taiwan bees, we carry the species-appropriate food, mineral supplements, and tank essentials that healthy shrimp colonies need.
-  Updated: 2026-12-03T07:04:13Z
+  Updated: 2026-12-05T04:50:19Z
   Total Products: 30
 - [Aquascape Kits & Hardscape](https://walnutcreeksupply.com/collections/aquascape-kits): Shop aquascape kits — planted tank starter sets, aquascaping tools and tongs. Build a natural, living underwater landscape from scratch.
-  Updated: 2026-12-04T01:34:29Z
+  Updated: 2026-12-10T11:26:32Z
   Total Products: 183
 - [Pond Fish & Koi Supplies](https://walnutcreeksupply.com/collections/pond-fish-koi): A well-managed koi pond or backyard water garden is one of the most rewarding outdoor projects a family can undertake — and one of the most easily undermined by inadequate filtration or water management. We carry koi and pond fish food, pond filtration equipment, beneficial bacteria, water treatments, and health care essentials selected for ponds of all sizes, from small garden features to serious koi collections.
-  Updated: 2026-12-04T05:29:32Z
+  Updated: 2026-12-06T23:30:42Z
   Total Products: 115
 - [Nano Aquarium Supplies](https://walnutcreeksupply.com/collections/nano-aquarium): Shop nano aquariums — small desktop tanks and starter kits for shrimp, bettas and planted setups. Big impact from a small footprint.
   Updated: 2026-12-04T05:27:28Z
   Total Products: 2
 - [Aquarium Filters & Filtration](https://walnutcreeksupply.com/collections/aquarium-filters): Filtration is the single most important piece of equipment in any aquarium. A properly sized, reliable filter processes ammonia and nitrite through the nitrogen cycle, keeps water clear and oxygenated, and provides the stable environment fish and invertebrates need to thrive. We carry hang-on-back filters, canister filters, sponge filters, and the filter media that goes inside them — selected for reliability, capacity, and the specific demands of freshwater, planted, and reef systems.
-  Updated: 2026-12-04T12:08:41Z
-  Total Products: 163
+  Updated: 2026-12-12T00:01:34Z
+  Total Products: 173
 - [Aquarium Lighting](https://walnutcreeksupply.com/collections/aquarium-lighting): Shop aquarium lighting — LED fixtures for planted, freshwater and reef tanks. The right spectrum for healthy plants and vivid fish colour.
-  Updated: 2026-12-04T21:32:07Z
+  Updated: 2026-12-11T18:00:44Z
   Total Products: 94
 - [Aquarium Substrate](https://walnutcreeksupply.com/collections/aquarium-substrate): Shop aquarium substrate — gravel, sand and nutrient-rich planted tank soil. Build a healthy base for live plants, shrimp and bottom-dwellers.
-  Updated: 2026-12-04T05:28:29Z
+  Updated: 2026-12-10T11:26:32Z
   Total Products: 42
 - [Lancaster County Goods](https://walnutcreeksupply.com/collections/lancaster-county-goods)
-  Updated: 2026-12-04T03:06:58Z
+  Updated: 2026-12-11T17:49:10Z
   Total Products: 188
 - [Halloween for pets 10% off!](https://walnutcreeksupply.com/collections/halloween-for-pets): Everything you need to celebrate the spookiest season with your pets. From festive costumes and Halloween-themed toys to seasonal treats and holiday décor, our All Halloween Goods collection brings the fun of the season to every pet in the house. Whether you're dressing up your dog, entertaining your cat, or decking out your small animal's habitat, find it all here — curated for pet owners who love to celebrate in style.
-  Updated: 2026-12-04T09:49:35Z
-  Total Products: 259
+  Updated: 2026-12-08T16:27:51Z
+  Total Products: 258
 - [Halloween Pet Costumes](https://walnutcreeksupply.com/collections/halloween-pet-costumes): Trick or treat? How about TREAT! 🎃 Shop our spook-tacular Halloween costume collection for dogs, cats, rabbits, guinea pigs, hamsters, and more. Deals so good, it's spooky — plus enjoy automatic 10% off at checkout for all pet parents!
-  Updated: 2026-11-25T04:32:52Z
+  Updated: 2026-12-09T07:35:52Z
   Total Products: 179
 - [Mobility & Joint Support Supplements](https://walnutcreeksupply.com/collections/mobility-joint-support): Natural joint & mobility supplements for dogs, cats, horses & more. Shop glucosamine, chondroitin & hip support — Walnut Creek Supply.
-  Updated: 2026-12-04T13:40:53Z
+  Updated: 2026-12-12T00:00:58Z
   Total Products: 328
 - [Digestive Health & Probiotic Supplements](https://walnutcreeksupply.com/collections/digestive-health-supplements): Natural probiotics, digestive enzymes & gut health supplements for dogs, cats & all pets. Organic-first formulas at Walnut Creek Supply.
-  Updated: 2026-12-05T00:04:09Z
-  Total Products: 415
+  Updated: 2026-12-12T00:04:10Z
+  Total Products: 418
 - [Skin & Coat Health Supplements](https://walnutcreeksupply.com/collections/skin-coat-supplements): Omega-3 fish oils, biotin & skin health supplements for dogs, cats & horses. Natural coat support at Walnut Creek Supply.
-  Updated: 2026-12-04T16:21:09Z
+  Updated: 2026-12-11T16:21:13Z
   Total Products: 443
 - [Calming & Stress Relief Supplements](https://walnutcreeksupply.com/collections/calming-stress-relief): Natural calming chews, anxiety supplements & stress relief for dogs, cats & all pets. L-theanine & chamomile formulas at Walnut Creek Supply.
-  Updated: 2026-12-04T08:22:17Z
+  Updated: 2026-12-12T00:04:09Z
   Total Products: 392
 - [Immune Support & Wellness Supplements](https://walnutcreeksupply.com/collections/immune-support-supplements): Natural immune boosters, antioxidants & multivitamins for dogs, cats & all pets. Organic wellness supplements at Walnut Creek Supply.
-  Updated: 2026-12-04T20:56:43Z
+  Updated: 2026-12-12T00:04:10Z
   Total Products: 758
 - [Senior Pet Support & Care](https://walnutcreeksupply.com/collections/senior-pet-support): Supplements & care products for aging dogs, cats, horses & small animals. Cognitive, joint & digestive support at Walnut Creek Supply.
-  Updated: 2026-12-04T16:21:18Z
-  Total Products: 680
+  Updated: 2026-12-12T00:54:37Z
+  Total Products: 682
 - [Hen Houses, Coops & Poultry Housing](https://walnutcreeksupply.com/collections/hen-houses-coops-poultry-housing): Whether you keep a backyard flock of egg-laying hens, a quail colony, a few friendly ducks, or a mixed homestead bird yard — your feathered family...
   Updated: 2026-12-01T14:22:52Z
   Total Products: 73
@@ -1367,76 +1367,76 @@
   Updated: 2026-10-08T21:21:01Z
   Total Products: 0
 - [Reptiles & Amphibians](https://walnutcreeksupply.com/collections/reptiles-amphibians-1): Welcome to We Love Herps – Your Habitat Hub for Reptiles & Amphibians! From slithery snakes to curious geckos, majestic turtles to vibrant frogs…even...
-  Updated: 2026-12-05T00:36:40Z
-  Total Products: 962
+  Updated: 2026-12-11T23:27:19Z
+  Total Products: 1010
 - [Birds](https://walnutcreeksupply.com/collections/birds): Welcome to We Love Birds – Your Feathered Friends’ Favorite Spot! From cheerful parakeets to majestic macaws, charming finches to talkative...
-  Updated: 2026-12-05T00:01:35Z
-  Total Products: 391
+  Updated: 2026-12-11T07:53:54Z
+  Total Products: 420
 - [Dog Beds](https://walnutcreeksupply.com/collections/dog-beds-1): The most cozy Dog has the sweetest bed!, everything from basic pads to luxurious sofas access enhancements, we are happy to help you chose the right...
-  Updated: 2026-12-04T13:00:10Z
+  Updated: 2026-12-11T23:45:09Z
   Total Products: 404
 - [Cat food](https://walnutcreeksupply.com/collections/cat-food-1): Delicious and Wholesome Cat food, and Delectible Treats made with Real ingredients you can see! Immunity, Joint, and fur coat support suppliments,...
-  Updated: 2026-12-04T22:50:20Z
-  Total Products: 530
+  Updated: 2026-12-11T22:52:21Z
+  Total Products: 515
 - [Dog Food](https://walnutcreeksupply.com/collections/dog-food-1): Delicious and Wholesome Dog food, Delectible Treats, and Natural Organic Feeds and Treats made with Real ingredients you can see! Immunity, Joint, and...
-  Updated: 2026-12-05T00:22:40Z
-  Total Products: 3505
+  Updated: 2026-12-12T00:55:34Z
+  Total Products: 3589
 - [Reptile and Amphibian Enclosures](https://walnutcreeksupply.com/collections/reptile-and-amphibian-enclosures): 🦎 Welcome to the Wild Side: Reptile & Amphibian Habitats and Accessories 🌿 Whether you're housing a curious crested gecko, a chill bearded dragon, or a...
-  Updated: 2026-12-04T10:56:43Z
+  Updated: 2026-12-10T02:41:03Z
   Total Products: 94
 - [Bird Cages, Enclosures & Accessories](https://walnutcreeksupply.com/collections/bird-cages-enclosures-accessories-1): Give your birds a world that feels natural, safe, and endlessly interesting. Our Bird Accessories – Chews & Perches collection is hand-selected to...
   Updated: 2026-12-04T05:28:54Z
   Total Products: 40
 - [Reptile & Amphibian Food](https://walnutcreeksupply.com/collections/reptile-amphibian-food): Reptile & Amphibian Nutrition Collection Our curated range of reptile and amphibian food products is designed to meet the unique dietary needs of your...
-  Updated: 2026-12-04T23:02:23Z
+  Updated: 2026-12-11T23:27:19Z
   Total Products: 370
 - [Bird Food, Bird Treats, Bird Suppliments](https://walnutcreeksupply.com/collections/bird-food-bird-treats-bird-suppliments-1): All the seed and feed your beloved bird could need! We've covered the basics but what were most proud of is some of the exceptional products made with...
   Updated: 2026-12-01T17:52:42Z
   Total Products: 29
 - [Dog Toys](https://walnutcreeksupply.com/collections/dog-toys-1): All the toys and chews your Best Friend Craves, keep them interested for ours with responsibly sourced toys that change through use! Check out our all...
-  Updated: 2026-12-04T20:39:53Z
-  Total Products: 1839
+  Updated: 2026-12-12T01:09:37Z
+  Total Products: 1842
 - [Critter Toys and Accessories](https://walnutcreeksupply.com/collections/critter-toys-and-accessories-1): All the wheels tubes, string things watering bottles and nipples, Hammocks, Balls, Ballpits, Fun Zones, and of course....Maze building supplies, and...
-  Updated: 2026-12-04T18:11:57Z
+  Updated: 2026-12-12T01:00:19Z
   Total Products: 379
 - [Dog Harness, Collar & Tag](https://walnutcreeksupply.com/collections/dog-harness-collar-tag-1): Wether for identification, or going on walks together, collars, leashes & tags are an important part of owning a Dog! we have many different kinds,...
-  Updated: 2026-12-04T22:57:27Z
+  Updated: 2026-12-11T21:51:58Z
   Total Products: 657
 - [Cat Collar, Leash, Harness](https://walnutcreeksupply.com/collections/cat-collar-leash-harness-1): All the necessities to Collar your cat! petite sizes, big sizes, pretty colors, crazy colors, and more i think theres even a Camo Cat Collar in our...
-  Updated: 2026-12-04T22:57:27Z
+  Updated: 2026-12-11T21:51:58Z
   Total Products: 400
 - [Aquarium Filters, Pumps & Media](https://walnutcreeksupply.com/collections/aquarium-filters-pumps-media-1): Keep Your Aquarium Crystal Clear & Thriving Discover our premium selection of aquarium filters, pumps, and media —engineered to create a clean,...
-  Updated: 2026-12-04T12:07:33Z
+  Updated: 2026-12-12T00:00:58Z
   Total Products: 240
 - [Aquarium Decorations and Accessories](https://walnutcreeksupply.com/collections/aquarium-decorations-and-accessories-1): Transform Your Tank into an Underwater Masterpiece Bring your aquarium to life with our curated collection of decorations and accessories —designed to...
-  Updated: 2026-12-04T23:45:25Z
-  Total Products: 83
+  Updated: 2026-12-12T01:03:46Z
+  Total Products: 96
 - [Aquarium Chems, Conditioners, Cultures](https://walnutcreeksupply.com/collections/aquarium-chems-conditioners-cultures): Water chemistry is the invisible foundation of every healthy aquarium. Dechlorinators that neutralize tap water, bottled beneficial bacteria that seed...
-  Updated: 2026-12-04T16:06:18Z
+  Updated: 2026-12-12T00:44:53Z
   Total Products: 149
 - [Dog Clothing & Costumes!](https://walnutcreeksupply.com/collections/dog-clothing-costumes-1): Dog Hoodies and parkas, cute vests too, and we have Cat suits too! Bowties, Scruffs & Bandanas Galore! we even have these cute neck ties you have to...
-  Updated: 2026-12-03T09:45:54Z
-  Total Products: 663
+  Updated: 2026-12-11T03:48:16Z
+  Total Products: 661
 - [Cat Clothing & Costumes](https://walnutcreeksupply.com/collections/cat-clothing-costumes-1): Dress to Impress – Pet Fashion That’s Pawsitively Perfect Welcome to the ultimate destination for dog hoodies , cat suits , and everything in between!...
-  Updated: 2026-12-03T05:59:10Z
+  Updated: 2026-12-11T03:48:16Z
   Total Products: 250
 - [Critter Enclosures](https://walnutcreeksupply.com/collections/critter-enclosures-1): All the supplies you need to fit out the ultimate pad for your little buddy! wether your goals are to get teh basics, or setup a playground with mazes...
   Updated: 2026-10-08T21:21:19Z
   Total Products: 0
 - [Food for Aquatics](https://walnutcreeksupply.com/collections/food-for-aquatics-1): Nourishment for Every Fin & Shell – Premium Aquatic Nutrition Give your fish and aquatic pets the diet they deserve with our high-quality fish food and...
-  Updated: 2026-12-04T21:11:57Z
+  Updated: 2026-12-10T07:22:49Z
   Total Products: 126
 - [Cat Suppliments](https://walnutcreeksupply.com/collections/cat-suppliments): Delicious and Wholesome Cat suppliments, and Delectible Treats made with Real ingredients you can see! Immunity, Joint, and fur coat support...
   Updated: 2026-10-08T21:20:58Z
   Total Products: 0
 - [Reptile and Amphibian Terrarium Supplies & Accessories](https://walnutcreeksupply.com/collections/reptile-and-amphibian-terrarium-supplies-accessories): 🦎 Welcome to the Wild Side: Reptile & Amphibian Habitats and Accessories 🌿 Whether you're housing a curious crested gecko, a chill bearded dragon, or a...
-  Updated: 2026-12-04T10:56:43Z
+  Updated: 2026-12-10T09:28:12Z
   Total Products: 235
 - [Healthy & Paleo Pet!](https://walnutcreeksupply.com/collections/healthy-paleo-pet-1): Pet Health the Natural Way – Wholesome Nutrition for Happy Pets Give your beloved pets the real — healthy, natural, and wholesome nutrition they...
-  Updated: 2026-11-10T22:07:18Z
+  Updated: 2026-12-10T18:37:19Z
   Total Products: 5
 - [Live Fish & More](https://walnutcreeksupply.com/collections/live-fish-more-1): Welcome to Walnut Creek Pets – Your Trusted Source for Live Freshwater & Saltwater Fish! Dive into a thriving world of aquatic life with our carefully...
-  Updated: 2026-12-04T00:49:15Z
+  Updated: 2026-12-10T16:30:31Z
   Total Products: 304
 - [Bird Accessories – Chews & Perches](https://walnutcreeksupply.com/collections/bird-accessories-chews-perches-1): Give your birds a world that feels natural, safe, and endlessly interesting. Our Bird Accessories – Chews & Perches collection is hand-selected to...
   Updated: 2026-10-08T21:20:39Z
@@ -1448,40 +1448,40 @@
   Updated: 2026-10-08T21:21:39Z
   Total Products: 0
 - [Pet Snails](https://walnutcreeksupply.com/collections/pet-snails): all the supplies for everyones favorite starter pet, the Garden Snail! The pet born of mindfulness and patience! They are slow and harmless, require...
-  Updated: 2026-12-04T21:08:15Z
+  Updated: 2026-12-11T21:59:43Z
   Total Products: 147
 - [Wild Birds! - Large Flocks Too!](https://walnutcreeksupply.com/collections/wild-birds-large-flocks-too): Wild Birds are a critical part of our ecosystem! Providing homes, nesting material, feeders, baths and more keeps your property beautiful and reduces...
-  Updated: 2026-12-05T00:00:58Z
+  Updated: 2026-12-12T01:00:19Z
   Total Products: 1112
 - [Trail Treats: Clean Fuel, No Junk](https://walnutcreeksupply.com/collections/trail-treats-clean-fuel-no-junk-1): Fuel your dog's next adventure with our curated selection of high-protein, single-ingredient treats. No fillers, no synthetic additives—just pure energy for the trail.
-  Updated: 2026-12-01T05:45:02Z
-  Total Products: 12
+  Updated: 2026-12-06T16:07:19Z
+  Total Products: 11
 - [Gardening tools and supplies](https://walnutcreeksupply.com/collections/gardening-tools-and-supplies-1): Premium Gardening Tools & Supplies Cultivate your garden with confidence using our curated selection of high-quality gardening tools and supplies....
-  Updated: 2026-12-02T17:09:47Z
+  Updated: 2026-12-07T07:00:19Z
   Total Products: 133
 - [Greenhouses, Aviaries, Conservatories,](https://walnutcreeksupply.com/collections/greenhouses-aviaries-conservatories): Season extension changes what's possible in your garden. A greenhouse, cold frame, or high tunnel can push your first and last harvest dates by weeks —...
   Updated: 2026-12-01T19:49:39Z
   Total Products: 66
 - [Pet Supplies](https://walnutcreeksupply.com/collections/pet-supplies-1): Shop Pet Supplies at Walnut Creek Supply — family-owned pet and homestead supplies. Organic, natural, curated products. Free shipping on orders over $49.
-  Updated: 2026-12-05T00:52:04Z
-  Total Products: 25287
+  Updated: 2026-12-12T01:23:32Z
+  Total Products: 25959
 - [All Horse](https://walnutcreeksupply.com/collections/all-horse-1): Everything your horse needs — from daily nutrition to seasonal health care — hand-selected by our family against the same standard we apply to every...
-  Updated: 2026-12-04T05:20:49Z
+  Updated: 2026-12-11T09:46:55Z
   Total Products: 178
 - [All Fish](https://walnutcreeksupply.com/collections/all-fish-1): From freshwater favorites to saltwater showstoppers, our aquatic collection has everything you need to build and maintain a thriving tank. Shop premium...
-  Updated: 2026-12-05T00:36:14Z
+  Updated: 2026-12-12T01:03:19Z
   Total Products: 2146
 - [Tack and Riding Gear](https://walnutcreeksupply.com/collections/tack-and-riding-gear): Equestrian essentials, feed, grroming, treatments and supplements, and exceptional tack thats hand crafted by generational craftsman in Lancaster...
-  Updated: 2026-12-01T15:53:47Z
+  Updated: 2026-12-11T20:18:58Z
   Total Products: 170
 - [All Small Animal](https://walnutcreeksupply.com/collections/all-small-animal-1): Shop All Small Animal at Walnut Creek Supply — family-owned pet and homestead supplies. Organic, natural, curated products. Free shipping on orders...
-  Updated: 2026-12-04T22:47:48Z
-  Total Products: 2010
+  Updated: 2026-12-12T01:00:19Z
+  Total Products: 2021
 - [Poultry Birds](https://walnutcreeksupply.com/collections/poultry-birds-1): Carefully Selected Live Hatching Eggs — Shipped with Care Bring new life to your flock with our premium hatching eggs, sourced from healthy,...
   Updated: 2026-10-08T21:22:44Z
   Total Products: 0
 - [Poultry Bird Feeders Waterers and other supplies](https://walnutcreeksupply.com/collections/poultry-bird-feeders-waterers-and-other-supplies-1): Keep your flock fed, watered, and thriving. Explore our curated selection of poultry feeders, waterers, and essential supplies designed for chickens,...
-  Updated: 2026-12-05T00:14:13Z
+  Updated: 2026-12-11T22:14:19Z
   Total Products: 1057
 - [Homestead Supplies](https://walnutcreeksupply.com/collections/homestead-supplies-1): Everything You Need to Run a Self-Sufficient Homestead Whether you're raising backyard chickens, tending a flock of ducks, or building out a full-scale...
   Updated: 2026-12-01T04:55:03Z
@@ -1490,8 +1490,8 @@
   Updated: 2026-10-08T21:22:31Z
   Total Products: 0
 - [Freeze Dried Cat Food](https://walnutcreeksupply.com/collections/freeze-dried-cat-food-1): Shop Freeze Dried Cat Food at Walnut Creek Supply — family-owned pet and homestead supplies. Organic, natural, curated products. Free shipping on...
-  Updated: 2026-12-03T21:50:02Z
-  Total Products: 16
+  Updated: 2026-12-09T17:44:45Z
+  Total Products: 17
 - [Survival Gear Kits](https://walnutcreeksupply.com/collections/survival-gear-kits-1): Shop Survival Gear Kits at Walnut Creek Supply — family-owned pet and homestead supplies. Organic, natural, curated products. Free shipping on orders...
   Updated: 2026-10-08T21:23:01Z
   Total Products: 0
@@ -1520,8 +1520,8 @@
   Updated: 2026-10-08T21:20:21Z
   Total Products: 0
 - [Betta Fish Tanks & Supplies](https://walnutcreeksupply.com/collections/betta-fish-tanks-supplies): Bettas are one of the most mishoused fish in the hobby — sold with bowls and called low-maintenance, when they actually need a heated, filtered tank of...
-  Updated: 2026-10-08T21:20:37Z
-  Total Products: 8
+  Updated: 2026-12-10T16:31:02Z
+  Total Products: 7
 - [Freshwater Aquarium Fish Supplies](https://walnutcreeksupply.com/collections/freshwater-aquarium-fish-supplies): Freshwater fishkeeping is the most accessible entry point in the aquarium hobby — and also where the most problems happen when the basics are rushed....
   Updated: 2026-10-08T21:21:54Z
   Total Products: 0
@@ -1541,7 +1541,7 @@
   Updated: 2026-10-08T21:20:11Z
   Total Products: 0
 - [Aquascape Kits & Hardscape](https://walnutcreeksupply.com/collections/aquascape-kits-hardscape): Aquascaping is the art of designing a living, planted aquarium with the same intention you would bring to landscaping a garden. The right combination...
-  Updated: 2026-12-04T18:17:31Z
+  Updated: 2026-12-12T01:03:19Z
   Total Products: 1861
 - [Nano Aquarium Supplies](https://walnutcreeksupply.com/collections/nano-aquarium-supplies): Nano aquariums — tanks under 10 gallons — are challenging in ways that beginners often underestimate: smaller water volume means parameters fluctuate...
   Updated: 2026-10-30T00:09:29Z
@@ -1553,10 +1553,10 @@
   Updated: 2026-10-08T21:22:07Z
   Total Products: 0
 - [Lancaster County Goods](https://walnutcreeksupply.com/collections/lancaster-county-goods-1): Shop Lancaster County Goods at Walnut Creek Supply — family-owned pet and homestead supplies. Organic, natural, curated products. Free shipping on...
-  Updated: 2026-12-03T00:45:43Z
-  Total Products: 61
+  Updated: 2026-12-11T17:49:03Z
+  Total Products: 31
 - [Aquarium Substrate](https://walnutcreeksupply.com/collections/aquarium-substrate-1): Substrate is more than the bottom of your tank — it is the foundation of your filtration, the home for your plant roots, and the living environment for...
-  Updated: 2026-12-04T08:22:15Z
+  Updated: 2026-12-12T01:03:19Z
   Total Products: 1131
 - [Halloween Pet Costumes](https://walnutcreeksupply.com/collections/halloween-pet-costumes-1): Trick or treat? How about TREAT! 🎃 Shop our spook-tacular Halloween costume collection for dogs, cats, rabbits, guinea pigs, hamsters, and more. Deals...
   Updated: 2026-10-08T21:22:09Z
@@ -1574,23 +1574,23 @@
   Updated: 2026-12-01T17:55:28Z
   Total Products: 297
 - [Beds, borders & container annuals (Seeds)](https://walnutcreeksupply.com/collections/beds-borders-and-container-annuals-seeds)
-  Updated: 2026-12-04T01:06:17Z
-  Total Products: 2394
+  Updated: 2026-12-11T17:11:39Z
+  Total Products: 2393
 - [Coneflowers, rudbeckia, daisies & asters (Seeds)](https://walnutcreeksupply.com/collections/coneflowers-rudbeckia-daisies-and-asters-seeds)
-  Updated: 2026-12-03T02:29:40Z
+  Updated: 2026-12-08T08:50:33Z
   Total Products: 1224
 - [Spires & cottage-garden perennials (Seeds)](https://walnutcreeksupply.com/collections/spires-and-cottage-garden-perennials-seeds)
-  Updated: 2026-12-05T00:58:08Z
-  Total Products: 1861
+  Updated: 2026-12-08T23:20:57Z
+  Total Products: 1862
 - [Sunflowers (Seeds)](https://walnutcreeksupply.com/collections/sunflowers-seeds)
-  Updated: 2026-12-04T10:14:04Z
-  Total Products: 669
+  Updated: 2026-12-09T17:45:25Z
+  Total Products: 668
 - [Sweet peas & climbing annuals (Seeds)](https://walnutcreeksupply.com/collections/sweet-peas-and-climbing-annuals-seeds)
-  Updated: 2026-12-01T08:13:33Z
+  Updated: 2026-12-06T21:32:50Z
   Total Products: 775
 - [Wildflower, native & pollinator mixes (Seeds)](https://walnutcreeksupply.com/collections/wildflower-native-and-pollinator-mixes-seeds)
-  Updated: 2026-12-01T17:52:40Z
-  Total Products: 925
+  Updated: 2026-12-08T08:57:58Z
+  Total Products: 924
 - [Zinnias, cosmos & marigolds (Seeds)](https://walnutcreeksupply.com/collections/zinnias-cosmos-and-marigolds-seeds)
   Updated: 2026-12-04T10:14:10Z
   Total Products: 1146
@@ -1598,34 +1598,34 @@
   Updated: 2026-12-02T08:10:18Z
   Total Products: 698
 - [Strawberries & berries (Seeds)](https://walnutcreeksupply.com/collections/strawberries-and-berries-seeds)
-  Updated: 2026-12-03T20:58:33Z
+  Updated: 2026-12-06T07:23:40Z
   Total Products: 473
 - [Tree fruit & nut seeds](https://walnutcreeksupply.com/collections/tree-fruit-and-nut-seeds)
-  Updated: 2026-12-03T05:47:16Z
-  Total Products: 849
+  Updated: 2026-12-11T09:22:00Z
+  Total Products: 848
 - [Tropical & subtropical fruit (Seeds)](https://walnutcreeksupply.com/collections/tropical-and-subtropical-fruit-seeds)
-  Updated: 2026-12-01T08:36:28Z
-  Total Products: 768
+  Updated: 2026-12-05T09:05:41Z
+  Total Products: 767
 - [Basil (Seeds)](https://walnutcreeksupply.com/collections/basil-seeds)
-  Updated: 2026-12-04T20:59:59Z
+  Updated: 2026-12-08T04:16:54Z
   Total Products: 308
 - [Cilantro, parsley, dill & leafy herbs (Seeds)](https://walnutcreeksupply.com/collections/cilantro-parsley-dill-and-leafy-herbs-seeds)
   Updated: 2026-12-01T08:13:34Z
   Total Products: 431
 - [Mediterranean & woody herbs (Seeds)](https://walnutcreeksupply.com/collections/mediterranean-and-woody-herbs-seeds)
-  Updated: 2026-12-04T08:36:01Z
-  Total Products: 416
+  Updated: 2026-12-10T06:10:03Z
+  Total Products: 417
 - [Mint family, tea & medicinal herbs (Seeds)](https://walnutcreeksupply.com/collections/mint-family-tea-and-medicinal-herbs-seeds)
-  Updated: 2026-12-01T08:06:59Z
+  Updated: 2026-12-10T06:09:59Z
   Total Products: 671
 - [Houseplant & tropical foliage seeds](https://walnutcreeksupply.com/collections/houseplant-and-tropical-foliage-seeds)
-  Updated: 2026-11-26T04:51:28Z
+  Updated: 2026-12-08T05:09:37Z
   Total Products: 470
 - [Succulents, cacti & carnivorous (Seeds)](https://walnutcreeksupply.com/collections/succulents-cacti-and-carnivorous-seeds)
-  Updated: 2026-12-01T08:40:13Z
+  Updated: 2026-12-10T02:04:38Z
   Total Products: 327
 - [Seed collections, vaults & gift sets](https://walnutcreeksupply.com/collections/seed-collections-vaults-and-gift-sets)
-  Updated: 2026-12-04T23:06:17Z
+  Updated: 2026-12-08T04:17:05Z
   Total Products: 233
 - [Sprouting seeds & microgreens](https://walnutcreeksupply.com/collections/sprouting-seeds-and-microgreens)
   Updated: 2026-11-30T04:41:53Z
@@ -1640,14 +1640,14 @@
   Updated: 2026-11-26T04:52:20Z
   Total Products: 487
 - [Shade & ornamental trees (Seeds)](https://walnutcreeksupply.com/collections/shade-and-ornamental-trees-seeds)
-  Updated: 2026-12-01T19:55:48Z
+  Updated: 2026-12-08T08:52:21Z
   Total Products: 582
 - [Shrubs & hedges (Seeds)](https://walnutcreeksupply.com/collections/shrubs-and-hedges-seeds)
-  Updated: 2026-12-01T08:01:16Z
+  Updated: 2026-12-08T08:03:09Z
   Total Products: 855
 - [Vines & climbers (Seeds)](https://walnutcreeksupply.com/collections/vines-and-climbers-seeds)
-  Updated: 2026-12-01T08:01:17Z
-  Total Products: 191
+  Updated: 2026-12-06T23:48:27Z
+  Total Products: 190
 - [Beans, peas & legumes (Seeds)](https://walnutcreeksupply.com/collections/beans-peas-and-legumes-seeds)
   Updated: 2026-12-04T11:16:36Z
   Total Products: 690
@@ -1658,7 +1658,7 @@
   Updated: 2026-12-01T08:03:45Z
   Total Products: 285
 - [Cucumbers (Seeds)](https://walnutcreeksupply.com/collections/cucumbers-seeds)
-  Updated: 2026-12-01T08:55:24Z
+  Updated: 2026-12-08T04:59:16Z
   Total Products: 533
 - [Eggplant, okra & other fruiting veg (Seeds)](https://walnutcreeksupply.com/collections/eggplant-okra-and-other-fruiting-veg-seeds)
   Updated: 2026-12-01T08:01:40Z
@@ -1667,22 +1667,22 @@
   Updated: 2026-12-04T20:39:09Z
   Total Products: 752
 - [Onions, garlic & leeks (Seeds)](https://walnutcreeksupply.com/collections/onions-garlic-and-leeks-seeds)
-  Updated: 2026-12-01T08:06:59Z
+  Updated: 2026-12-08T04:54:48Z
   Total Products: 443
 - [Peppers (Seeds)](https://walnutcreeksupply.com/collections/peppers-seeds)
-  Updated: 2026-12-01T08:13:34Z
+  Updated: 2026-12-07T06:38:22Z
   Total Products: 1308
 - [Root vegetables (Seeds)](https://walnutcreeksupply.com/collections/root-vegetables-seeds)
   Updated: 2026-12-01T08:10:27Z
   Total Products: 1120
 - [Spinach, chard & other greens (Seeds)](https://walnutcreeksupply.com/collections/spinach-chard-and-other-greens-seeds)
-  Updated: 2026-12-04T13:17:15Z
+  Updated: 2026-12-10T02:54:54Z
   Total Products: 618
 - [Squash, pumpkins & gourds (Seeds)](https://walnutcreeksupply.com/collections/squash-pumpkins-and-gourds-seeds)
-  Updated: 2026-12-04T07:41:14Z
+  Updated: 2026-12-07T01:05:26Z
   Total Products: 1354
 - [Sweet corn & popcorn (Seeds)](https://walnutcreeksupply.com/collections/sweet-corn-and-popcorn-seeds)
-  Updated: 2026-12-04T23:43:43Z
+  Updated: 2026-12-11T05:11:03Z
   Total Products: 402
 - [Asparagus, rhubarb, horseradish & berry crowns (Bulbs)](https://walnutcreeksupply.com/collections/asparagus-rhubarb-horseradish-and-berry-crowns)
   Updated: 2026-11-26T04:51:38Z
@@ -1721,49 +1721,49 @@
   Updated: 2026-11-26T04:46:29Z
   Total Products: 577
 - [Anthurium, syngonium & other aroids](https://walnutcreeksupply.com/collections/anthurium-syngonium-and-other-aroids)
-  Updated: 2026-12-04T20:55:07Z
-  Total Products: 928
+  Updated: 2026-12-09T23:54:59Z
+  Total Products: 926
 - [Monstera, rhaphidophora & pothos](https://walnutcreeksupply.com/collections/monstera-rhaphidophora-and-pothos)
-  Updated: 2026-12-03T16:01:19Z
+  Updated: 2026-12-08T08:15:11Z
   Total Products: 809
 - [Philodendron](https://walnutcreeksupply.com/collections/philodendron)
-  Updated: 2026-12-04T17:52:13Z
+  Updated: 2026-12-10T16:52:58Z
   Total Products: 651
 - [Begonias & peperomia](https://walnutcreeksupply.com/collections/begonias-and-peperomia)
-  Updated: 2026-12-04T05:52:57Z
-  Total Products: 428
+  Updated: 2026-12-10T21:50:38Z
+  Total Products: 429
 - [Orchids & bromeliads](https://walnutcreeksupply.com/collections/orchids-and-bromeliads)
-  Updated: 2026-12-03T15:53:11Z
-  Total Products: 513
+  Updated: 2026-12-09T23:54:40Z
+  Total Products: 514
 - [Calathea, maranta & ctenanthe](https://walnutcreeksupply.com/collections/calathea-maranta-and-ctenanthe)
-  Updated: 2026-12-04T05:54:17Z
-  Total Products: 225
+  Updated: 2026-12-10T16:54:28Z
+  Total Products: 224
 - [Ferns & mosses](https://walnutcreeksupply.com/collections/ferns-and-mosses)
-  Updated: 2026-12-03T15:06:04Z
-  Total Products: 247
+  Updated: 2026-12-10T21:50:24Z
+  Total Products: 250
 - [Ficus & rubber plants](https://walnutcreeksupply.com/collections/ficus-and-rubber-plants)
-  Updated: 2026-12-01T14:56:43Z
+  Updated: 2026-12-09T23:54:49Z
   Total Products: 152
 - [Palms, dracaena, yucca & other indoor trees](https://walnutcreeksupply.com/collections/palms-dracaena-yucca-and-other-indoor-trees)
-  Updated: 2026-12-04T07:26:55Z
-  Total Products: 643
+  Updated: 2026-12-11T09:14:19Z
+  Total Products: 644
 - [Hoya](https://walnutcreeksupply.com/collections/hoya)
-  Updated: 2026-12-03T16:01:09Z
-  Total Products: 548
+  Updated: 2026-12-11T14:01:38Z
+  Total Products: 547
 - [Tradescantia, ivy & trailing foliage](https://walnutcreeksupply.com/collections/tradescantia-ivy-and-trailing-foliage)
-  Updated: 2026-12-04T23:51:23Z
+  Updated: 2026-12-09T23:48:35Z
   Total Products: 1142
 - [Columnar, barrel & epiphytic cacti](https://walnutcreeksupply.com/collections/columnar-barrel-and-epiphytic-cacti)
-  Updated: 2026-12-01T09:13:25Z
-  Total Products: 2441
+  Updated: 2026-12-10T02:17:47Z
+  Total Products: 2440
 - [Crassula, jade, kalanchoe & sedum](https://walnutcreeksupply.com/collections/crassula-jade-kalanchoe-and-sedum)
-  Updated: 2026-12-03T15:53:59Z
+  Updated: 2026-12-08T08:11:56Z
   Total Products: 2143
 - [Echeveria, aeonium & rosette succulents](https://walnutcreeksupply.com/collections/echeveria-aeonium-and-rosette-succulents)
   Updated: 2026-11-26T00:46:31Z
   Total Products: 618
 - [Haworthia, aloe, gasteria & agave](https://walnutcreeksupply.com/collections/haworthia-aloe-gasteria-and-agave)
-  Updated: 2026-12-04T06:48:58Z
+  Updated: 2026-12-11T03:02:22Z
   Total Products: 457
 - [Daylilies & lilies](https://walnutcreeksupply.com/collections/daylilies-and-lilies)
   Updated: 2026-11-26T04:51:10Z
@@ -2755,7 +2755,7 @@
 - [About Us - Walnut Creek Pets | Family-Owned Animal & Wildlife Experts](https://walnutcreeksupply.com/pages/about-us): Welcome To Walnut Creek Pets LLC! we're a Family owned Company, Real People with a passion for Animals Nature, & Wildlife. Our Pets are our family,...
   Updated: 2026-02-26T05:31:25Z
 - [Terms of Service Policies | Walnut Creek Pets LLC Online Store](https://walnutcreeksupply.com/pages/policies): Terms of Service OVERVIEW Welcome to Walnut Creek Pets LLC! The terms “we”, “us” and “our” refer to Walnut Creek Pets LLC. Walnut Creek Pets LLC op...
-  Updated: 2026-02-10T17:29:18Z
+  Updated: 2026-12-07T19:38:21Z
 - [Walnut Creek Pets FAQ - Trusted Organic Pet Supplies & Fast Shipping](https://walnutcreeksupply.com/pages/faq): Frequently Asked Questions: Discover answers to common questions about Walnut Creek Pets—your trusted, family-owned source for organic pet supplies...
   Updated: 2026-02-10T17:28:27Z
 - [New Shelter Entry Form](https://walnutcreeksupply.com/pages/new-shelter-entry-form): Sign up! Your Shelter will be added to our Shelter Donation options at checkout! Tell Us Your Bundle Requests too! It's our mission to help our cus...
@@ -2791,11 +2791,11 @@
 - [BLDUC Guides & Resources | Walnut Creek Supply](https://walnutcreeksupply.com/pages/blduc-guides): 
   Updated: 2026-11-26T07:32:30Z
 - [Our Promise | BLDUC Design & Consulting Services](https://walnutcreeksupply.com/pages/blduc-our-promise): No pressure. No countdown clocks. Just honest help. Building or renovating a home is one of the biggest decisions a family ever makes. It should no...
-  Updated: 2026-11-26T07:32:30Z
+  Updated: 2026-12-10T22:50:16Z
 - [How We Work: Two Phases, Clear Fees | BLDUC](https://walnutcreeksupply.com/pages/blduc-how-we-work): A clear path, and you choose each step Most families have never done this before, and nobody should have to guess what comes next. Here is exactly ...
-  Updated: 2026-11-26T07:32:30Z
+  Updated: 2026-12-10T22:50:15Z
 - [Owner's Rep vs Contractor vs Design-Build Explained](https://walnutcreeksupply.com/pages/blduc-owners-rep-explained): Three ways to get a home built. Each one is right for someone. When you set out to build or renovate, you will hear three terms: owner's representa...
-  Updated: 2026-11-26T07:32:30Z
+  Updated: 2026-12-10T22:50:15Z
 - [Liberty Build Journal: Our Family's Self-Sufficient Build](https://walnutcreeksupply.com/pages/blduc-liberty-build-journal): Our family is stepping off the hamster wheel, and you are welcome to watch Liberty is our family's own build. It is not a client job and it is not ...
   Updated: 2026-11-26T07:32:30Z
 - [Stock Plan Finder (Under Construction)](https://walnutcreeksupply.com/pages/blduc-plan-finder)
@@ -2804,11 +2804,13 @@
   Updated: 2026-11-26T08:40:16Z
 - [Field Guide to the Garden](https://walnutcreeksupply.com/pages/field-guide)
   Updated: 2026-11-26T09:49:59Z
+- [BLDUC Design & Consulting | Walnut Creek Supply](https://walnutcreeksupply.com/pages/blduc): BLDUC Design & Consulting is a design and owner's-representative practice for families who want practical, self-sufficient, multigenerational homes.
+  Updated: 2026-12-10T22:44:41Z
 
 ## Policies
 
 - [Privacy Policy](https://walnutcreeksupply.com/policies/privacy-policy)
-  Updated: 2026-10-29T13:48:39Z
+  Updated: 2026-12-09T07:16:30Z
 - [Shipping Policy](https://walnutcreeksupply.com/policies/shipping-policy)
   Updated: 2026-09-24T22:33:04Z
 - [Refund Policy](https://walnutcreeksupply.com/policies/refund-policy)
