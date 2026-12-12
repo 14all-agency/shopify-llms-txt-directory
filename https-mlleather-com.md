@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-10-07T08:08:26Z
 - Contact Email: wych200@outlook.com
-- Updated At: 2026-12-05T01:03:06.964Z
+- Updated At: 2026-12-12T01:13:55.932Z
 
 ## Products
 
@@ -47,7 +47,7 @@
     Author: MINGLUN
     Tags: buyer guide, Canton Fair, leather handbag sourcing, OEM/ODM, private label
   - [Guangzhou Leather Handbag Manufacturer | MINGLUN Partners](https://mlleather.com/blogs/buyer-guides/guangzhou-leather-handbag-manufacturer-global-partners): Guangzhou Leather Handbag Manufacturer | MINGLUN Partners
-    Updated: 2026-11-21T10:14:18Z
+    Updated: 2026-12-10T15:31:19Z
     Author: MINGLUN
     Tags: Manufacturing Partnerships, Private Label, Wholesale Sourcing
   - [Designing Your First Handbag with AI? A Single Clasp Can Delay the Whole Run](https://mlleather.com/blogs/buyer-guides/designing-first-handbag-ai-clasp-hardware-moq): <p>A practical guide to custom handbag hardware for new brands: clasp samples, tooling, plating minimums and planning a first production run.</p>
@@ -55,7 +55,7 @@
     Author: MINGLUN Leather, Guangzhou
     Tags: custom handbag hardware, handbag development, MOQ, private label handbags
   - [Custom Leather Handbags for  Companies and E-Commerce Sellers](https://mlleather.com/blogs/buyer-guides/custom-leather-handbags--companies-ecommerce-sellers): <p>MINGLUN works with  companies, brands and cross-border sellers on custom leather handbags, sampling and small-batch private-label production. Learn about customisation options, minimum quantities and factory visits in Guangzhou.</p>
-    Updated: 2026-11-27T07:18:46Z
+    Updated: 2026-12-10T15:31:19Z
     Author: MINGLUN Leather, Guangzhou
     Tags: cross-border e-commerce, Guangzhou, handbag OEM, leather handbag manufacturer, private label handbags
 
@@ -82,14 +82,14 @@
 - [Materials & Craftsmanship](https://mlleather.com/pages/materials-and-craftsmanship): A clear material and construction brief makes a leather accessories project easier to review. Use the points below to describe the intended product...
   Updated: 2026-10-09T06:03:18Z
 - [Leather Bag Manufacturer in China](https://mlleather.com/pages/our-factory): body:has(.factory-story) #MainContent .shopify-section > .section .section-content-wrapper > .text-block:has(> h1) { display: none !important; } .f...
-  Updated: 2026-10-18T05:25:33Z
-- [Small-Batch Private-Label Leather Bag Manufacturing | MINGLUN](https://mlleather.com/pages/request-a-quote): Contact Us on WhatsApp WhatsApp: +1 380 218 8498 Chat on WhatsApp ↗ Share your product reference, quantity per style and customisation requirements...
-  Updated: 2026-11-23T12:58:55Z
+  Updated: 2026-12-10T15:18:20Z
+- [Small-Batch Private-Label Leather Bag Manufacturing | MINGLUN](https://mlleather.com/pages/request-a-quote): Contact Us on WhatsApp WhatsApp: +86 185 8887 4515 Chat on WhatsApp ↗ Share your product reference, quantity per style and customisation requiremen...
+  Updated: 2026-12-10T15:18:20Z
 
 ## Policies
 
 - [Privacy Policy](https://mlleather.com/policies/privacy-policy)
-  Updated: 2026-11-23T13:21:01Z
+  Updated: 2026-12-09T21:28:28Z
 
 ## Optional
 
