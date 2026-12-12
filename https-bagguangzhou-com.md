@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-10-24T11:06:52Z
 - Contact Email: 261111286@qq.com
-- Updated At: 2026-12-05T01:31:42.059Z
+- Updated At: 2026-12-12T01:36:30.568Z
 
 ## Products
 
@@ -25,21 +25,21 @@
   Image: https://cdn.shopify.com/s/files/1/0796/5933/5783/files/yellow-leather-flap-handbag-with-top-handle-05-front-view-carried-by-the-handle.jpg?v=1795616811
   Price: ¥0.00 CNY
 - [Slim Leather Zip Pouch with Contrast Pull – Custom Made | YKN Leather](https://bagguangzhou.com/products/slim-leather-zip-pouch-with-contrast-pull): Custom leather zip pouch in your preferred size and material, with your personal logo. Ask YKN for an individual private  quote.
-  Updated: 2026-11-30T12:27:20Z
+  Updated: 2026-12-10T21:18:04Z
   Vendor: YKN Leather
   Product Type: Leather Zip Pouch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0796/5933/5783/files/slim-leather-zip-pouch-with-contrast-pull-01-black-pouch-with-contrasting-yellow-zip-pull.jpg?v=1795616811
   Price: ¥0.00 CNY
 - [Hand-Tooled Vegetable-Tanned Leather Handbag – Custom Made | YKN Leather](https://bagguangzhou.com/products/hand-tooled-vegetable-tanned-leather-handbag): Custom hand tooled leather handbag in your preferred size and material, with your personal logo. Ask YKN for an individual private  quote.
-  Updated: 2026-11-30T12:27:21Z
+  Updated: 2026-12-10T21:25:21Z
   Vendor: YKN Leather
   Product Type: Hand Tooled Leather Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0796/5933/5783/files/hand-tooled-vegetable-tanned-leather-handbag-01-front-view-with-decorated-flap.jpg?v=1795616811
   Price: ¥0.00 CNY
 - [Round Vegetable-Tanned Leather Bucket Bag – Custom Made | YKN Leather](https://bagguangzhou.com/products/round-vegetable-tanned-leather-bucket-bag): Custom leather bucket bag in your preferred size and material, with your personal logo. Ask YKN for an individual private  quote.
-  Updated: 2026-11-30T12:27:21Z
+  Updated: 2026-12-10T21:36:07Z
   Vendor: YKN Leather
   Product Type: Leather Bucket Bag
   Availability: Available
@@ -102,7 +102,7 @@
   Image: https://cdn.shopify.com/s/files/1/0796/5933/5783/files/structured-leather-shoulder-bag-with-curved-flap-01-front-flap-and-clasp.jpg?v=1795616811
   Price: ¥0.00 CNY
 - [Custom Vertical Vegetable-Tanned Leather Crossbody Bag | YKN Leather](https://bagguangzhou.com/products/vertical-vegetable-tanned-leather-crossbody-bag): Custom leather crossbody bag in your preferred size and material, with your personal logo. Ask YKN for an individual private  quote.
-  Updated: 2026-11-30T12:27:22Z
+  Updated: 2026-12-10T21:21:23Z
   Vendor: YKN Leather
   Product Type: Leather Crossbody Bag
   Availability: Available
@@ -358,8 +358,8 @@
 ## Blogs
 
 - [Customisation Guides](https://bagguangzhou.com/blogs/customisation-guides)
-  - [How to Design Your Own Leather Bag with AI](https://bagguangzhou.com/blogs/customisation-guides/how-to-design-your-own-leather-bag-with-ai): Learn how to brief a bespoke leather bag using AI concept images and real leather swatches, then confirm the materials, size and details with YKN.
-    Updated: 2026-12-02T15:29:05Z
+  - [How to Design a Custom Leather Bag with AI | YKN Leather](https://bagguangzhou.com/blogs/customisation-guides/how-to-design-your-own-leather-bag-with-ai): How to Design a Custom Leather Bag with AI | YKN Leather
+    Updated: 2026-12-05T09:10:11Z
     Author: YKN Leather
 
 ## Store Pages
@@ -368,8 +368,8 @@
   Updated: 2026-11-26T04:49:09Z
 - [About YKN Leather](https://bagguangzhou.com/pages/about-us): YKN Leather | Guangzhou Yikenan Leather Goods Co., Ltd. Based in Guangzhou, China, we bring 13 years of genuine leather handbag production experien...
   Updated: 2026-11-26T06:25:11Z
-- [A handbag made around the way you carry it](https://bagguangzhou.com/pages/private-bespoke): Tell us what you carry, how you like to wear your bag and what you wish were different about the bags you already own. A sketch, a reference photo ...
-  Updated: 2026-11-28T12:40:24Z
+- [Custom Leather Bag Made for You | YKN Leather](https://bagguangzhou.com/pages/private-bespoke): Tell us what you carry, how you like to wear your bag and what you wish were different about the bags you already own. A sketch, a reference photo ...
+  Updated: 2026-12-05T09:10:11Z
 - [OEM & Private Label Leather Handbags](https://bagguangzhou.com/pages/private-label-oem): To request an OEM quote, send a photo, drawing or sample, your preferred materials and dimensions, and your estimated quantity. We confirm minimum ...
   Updated: 2026-11-28T12:40:24Z
 - [From Leather Panels to a Finished Crossbody Bag](https://bagguangzhou.com/pages/vegetable-tanned-crossbody-making-story): A natural vegetable-tanned leather crossbody, shown from prepared leather components to the finished sample. These photographs document one YKN sty...
