@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2020-01-07T22:02:26Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-05T01:28:30.131Z
+- Updated At: 2026-12-12T01:35:59.797Z
 
 ## Products
 
 - [Liability Cropped Hoodie](https://shop.carlypearce.com/products/liability-cropped-hoodie): Cream colored cropped hoodie 80% Cotton, 20% Polyester SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 18 1/4 21 3/4 M 19 1/4 22 3/4 L 20 1/4 23 3/4 XL 21 1/4 23 3/4 2XL 22 1/4 24 3/4
-  Updated: 2026-12-01T06:00:18Z
+  Updated: 2026-12-11T14:11:57Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Apparel
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Give Yourself Some Grace Cropped Tee](https://shop.carlypearce.com/products/i-hope-youre-happy-now-cropped-tee): "Give Yourself Some Grace" - front chest Logo - back neck Black Modest Crop 65% Polyester, 35% Viscose
-  Updated: 2026-12-01T06:00:18Z
+  Updated: 2026-12-10T23:26:49Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Apparel
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: $20.00 USD
 - [Vintage Photo Tee](https://shop.carlypearce.com/products/black-photo-tee): Carly Pearce vintage style photo tee 100% Airlume combed and ring spun cotton
-  Updated: 2026-12-01T06:00:19Z
+  Updated: 2026-12-10T23:26:48Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Apparel
   Availability: Available
@@ -74,7 +74,7 @@
     Availability: Not Available
     Price: $15.00 USD
 - [29: Written In Stone - CD](https://shop.carlypearce.com/products/29-written-in-stone-cd-pre-order): 29: Written in Stone by Carly Pearce available on CD
-  Updated: 2026-12-01T18:54:23Z
+  Updated: 2026-12-10T21:39:31Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: CD
   Availability: Available
@@ -82,7 +82,7 @@
   Price: $12.98 USD
 - [Roses Hide Thorns Tee](https://shop.carlypearce.com/products/29-rose-tee): White t-shirt with red rose and the lyrics "Roses hide thorns & devils hide horns' on the back Vintage white tee
 Unisex
-  Updated: 2026-12-01T06:00:20Z
+  Updated: 2026-12-10T23:26:54Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -103,7 +103,7 @@ Unisex
     Availability: Not Available
     Price: $30.00 USD
 - [29 Tour Tee](https://shop.carlypearce.com/products/29-tour-tee): Carly Pearce photo tee with tour dates on the back 100% Cotton Unisex
-  Updated: 2026-12-01T06:00:21Z
+  Updated: 2026-12-10T23:26:50Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Apparel
   Availability: Available
@@ -127,14 +127,14 @@ Unisex
     Availability: Available
     Price: $10.00 USD
 - [29 Dad Hat](https://shop.carlypearce.com/products/29-dad-hat): 29 black dad hat with '29' embroidered on the front & Carly Pearce's logo embroidered above the adjustable strap.
-  Updated: 2026-12-01T06:00:22Z
+  Updated: 2026-12-10T21:39:34Z
   Vendor: Carly Pearce
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/products/29-embroidered-black-dad-hat-front_Carly-Pearce.png?v=1655400568
   Price: $25.00 USD
 - [Heart-Break Isn't Sexy Tee](https://shop.carlypearce.com/products/heart-break-isnt-sexy-tee): A deep heather unisex tee with "heart-break isn't sexy" screen printed on the front in orchid colored ink. Carly Pearce logo printed on the back neck. size chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-01T06:00:22Z
+  Updated: 2026-12-10T23:26:52Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Apparel
   Availability: Available
@@ -155,14 +155,14 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Carly Pearce Star Poster](https://shop.carlypearce.com/products/11x17-poster): Vintage inspired photo and typeface on the front 11x17 Official Poster Unsigned
-  Updated: 2026-11-26T02:17:25Z
+  Updated: 2026-12-10T21:39:35Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/products/carly-pearce-poster_Carly-Pearce.png?v=1655400469
   Price: $5.00 USD
 - [Here + Now Tour Tee](https://shop.carlypearce.com/products/here-now-tour-tee): 2022 Here + Now tour tee with cities listed on the back. Unisex 100% Cotton
-  Updated: 2026-12-01T06:00:23Z
+  Updated: 2026-12-10T23:26:53Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -186,7 +186,7 @@ Unisex
     Availability: Not Available
     Price: $10.00 USD
 - [What He Didn't Do Tank](https://shop.carlypearce.com/products/what-he-didnt-do-tank): "What He Didn't Do" ladies tank top in charcoal.
-  Updated: 2026-12-01T06:00:23Z
+  Updated: 2026-12-10T21:39:36Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -207,21 +207,21 @@ Unisex
     Availability: Not Available
     Price: $10.00 USD
 - [Wine Tote Bag | Official Carly Pearce Merch Store](https://shop.carlypearce.com/products/wine-tote-bag): Canvas wine tote bag! Perfect for summer or gifting Fits one wine bottle
-  Updated: 2026-12-01T06:00:24Z
+  Updated: 2026-12-10T21:39:37Z
   Vendor: Carly Pearce
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/products/winetote.png?v=1667831760
   Price: $30.00 USD
 - [29: Written In Stone (Live From Music City) - CD](https://shop.carlypearce.com/products/29-written-in-stone-live-in-music-city-cd): CD of Carly Pearce's album 29: Written In Stone Live From Music City Track Listing: Diamondback (Live From Music City) What He Didn’t Do (Live From Music City) Easy Going (Live From Music City) Dear Miss Loretta (Live From Music City) Next Girl (Live From Music City) Should’ve Known Better (Live From Music City) 29 (Live From Music City) Never Wanted To Be That Girl (Live From Music City) – Carly Pearce and Ashley McBryde Your Drinkin’, My Problem (Live From Music City) Liability (Live From Music City) Messy (Live From Music City) Show Me Around (Live From Music City) Day One (Live From Music City) All The Whiskey In The World (Live From Music City) Mean It This Time (Live From Music City) Truth Be Told (Live From Music City) – Carly Pearce and Matthew West Every Little Thing (Live From Music City) Hide The Wine (Live From Music City) I Hope You’re Happy Now (Live From Music City) – Carly Pearce and Lee Brice
-  Updated: 2026-12-01T06:00:25Z
+  Updated: 2026-12-10T21:39:37Z
   Vendor: Carly Pearce
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/products/CYP_WEB_29WIS_LiveFromMusicCity_ProductMockup_CD_2023.01.12_FNL.png?v=1675281499
   Price: $12.98 USD
 - [2023 Live On Tour Tee](https://shop.carlypearce.com/products/black-photo-tour-tee-2023): This vintage black tee is an officially item of the 2023 Carly Pearce Live on Tour. It features the dates and cities for the shows that take will take place on Carly's tour this year. This black unisex tee is made from a durable, 100% cotton fabric that is soft & pre-shrunk.
-  Updated: 2026-12-02T01:45:18Z
+  Updated: 2026-12-10T21:39:38Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -245,7 +245,7 @@ Unisex
     Availability: Available
     Price: $25.00 USD
 - [Cowgirl Tee](https://shop.carlypearce.com/products/natural-cowgirl-tee): Cowgirl tee in a natural color! 100% Cotton / Front and back print
-  Updated: 2026-12-01T06:00:25Z
+  Updated: 2026-12-10T21:39:39Z
   Vendor: Carly Pearce
   Product Type: Accessories
   Availability: Available
@@ -266,14 +266,14 @@ Unisex
     Availability: Not Available
     Price: $25.00 USD
 - [29: Written in Stone | Live From Music City Poster](https://shop.carlypearce.com/products/29-written-in-stone-live-in-music-city-poster): 29: Written in Stone | Live From Music City Poster Size: 18"x24" Limited edition poster
-  Updated: 2026-12-01T06:00:26Z
+  Updated: 2026-12-10T21:39:39Z
   Vendor: Carly Pearce
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/products/cp.png?v=1680272743
   Price: $10.00 USD
 - [Country Music Tour Tee](https://shop.carlypearce.com/products/cmmmdi-tour-tee): Country Music Made Me Do It chest hit on the front 2023 Tour dates on the back 100% Cotton Unisex
-  Updated: 2026-12-04T22:18:51Z
+  Updated: 2026-12-10T23:26:53Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -294,7 +294,7 @@ Unisex
     Availability: Not Available
     Price: $35.00 USD
 - [CMMMDI Tour Hoodie](https://shop.carlypearce.com/products/cmmmdi-tour-hoodie): Country Music Made Me Do It Tour Hoodie in Navy 100% Cotton Front and back print
-  Updated: 2026-12-01T06:00:28Z
+  Updated: 2026-12-10T21:39:41Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -315,42 +315,42 @@ Unisex
     Availability: Available
     Price: $30.00 USD
 - [2023 North American Tour Poster](https://shop.carlypearce.com/products/cmmmdi-poster): 2023 North America tour poster 11 x 17
-  Updated: 2026-12-02T00:27:36Z
+  Updated: 2026-12-10T21:39:42Z
   Vendor: Carly Pearce
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/poster_14cc030d-c75d-4c44-8b7e-ba5a8e9357a1.png?v=1696517744
   Price: $5.00 USD
 - [Hummingbird - CD](https://shop.carlypearce.com/products/hummingbird-cd): Tracklist: Country Music Made Me Do It Truck On Fire Still Blue Head Over Heels We Don't Fight Anymore Rock Paper Scissors Oklahoma My Place Things I Don't Chase Woman to Woman Fault Line Pretty Please Trust Issues Hummingbird
-  Updated: 2026-11-30T20:32:27Z
+  Updated: 2026-12-10T21:39:43Z
   Vendor: Carly Pearce
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP-HUMMINGBIRD-CD.png?v=1709300095
   Price: $12.98 USD
 - [hummingbird - exclusive ruby vinyl](https://shop.carlypearce.com/products/hummingbird-translucent-ruby-exclusive-lp): Double Vinyl LP in translucent ruby color Tracklist: Country Music Made Me Do It Truck On Fire Still Blue Head Over Heels We Don't Fight Anymore Rock Paper Scissors Oklahoma My Place Things I Don't Chase Woman to Woman Fault Line Pretty Please Trust Issues Hummingbird
-  Updated: 2026-12-01T18:55:29Z
+  Updated: 2026-12-11T15:50:21Z
   Vendor: Carly Pearce
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP-RUBY-VINYL-STAND-ALONE.png?v=1720647020
   Price: $29.98 USD
 - [hummingbird - exclusive foil poster [signed]](https://shop.carlypearce.com/products/hummingbird-exclusive-foil-poster-signed): SIGNED BY CARLY Shop the limited edition hummingbird exclusive foil poster. This commemorative poster features multiple layers of both gold and iridescent foil. These are hand numbered and signed. Due to the intricate detail of the printing, no two posters are alike. Hand-numbered / 250 available 11 x 17 in
-  Updated: 2026-12-01T06:00:29Z
+  Updated: 2026-12-10T21:39:46Z
   Vendor: Carly Pearce
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/output-onlinegiftools_5.gif?v=1722464413
   Price: $40.00 USD
 - [liar liar sticker](https://shop.carlypearce.com/products/liar-liar-sticker): Liar Liar sticker! approx 2 x 3 in
-  Updated: 2026-11-30T20:32:31Z
+  Updated: 2026-12-10T21:39:46Z
   Vendor: Carly Pearce
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP-LIAR-LIAR-STICKER.png?v=1722514745
   Price: $5.00 USD
 - [Here We Go Again Tee](https://shop.carlypearce.com/products/here-we-go-again-tee): Here We Go Again Tee with front and back print! 100% Cotton
-  Updated: 2026-12-01T06:00:30Z
+  Updated: 2026-12-10T23:26:52Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -374,7 +374,7 @@ Unisex
     Availability: Not Available
     Price: $25.00 USD
 - [Cowboys & Whiskey Tee](https://shop.carlypearce.com/products/cowboys-whiskey-tee): Cowboys & Whiskey Tee with front and back print! 100% Cotton
-  Updated: 2026-12-02T19:37:22Z
+  Updated: 2026-12-10T21:39:49Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -395,7 +395,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Country Music Hoodie](https://shop.carlypearce.com/products/cmmmdi-hoodie-1): Country Music Made Me Do It Unisex Hoodie in grey
-  Updated: 2026-11-30T22:51:27Z
+  Updated: 2026-12-10T23:26:50Z
   Vendor: Carly Pearce
   Product Type: Outerwear
   Availability: Available
@@ -410,42 +410,42 @@ Unisex
     Availability: Available
     Price: $45.00 USD
 - [Country Music Hat](https://shop.carlypearce.com/products/country-music-hat): Country Music Made Me Do It design Puff print on the front Black/Natural hat with adjustable sizing 65% polyester, 35% cotton blend
-  Updated: 2026-11-30T20:32:30Z
+  Updated: 2026-12-10T21:39:52Z
   Vendor: Carly Pearce
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CPHAT.png?v=1747172100
   Price: $35.00 USD
 - [Knoxville Event Poster (Signed)](https://shop.carlypearce.com/products/knoxville-poster-signed): Official Poster from the Knoxville show in 2023 Signed by Carly 11x17" *There may be slight indentations from travel
-  Updated: 2026-11-27T14:34:41Z
+  Updated: 2026-12-10T23:26:56Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/760288181-knoxville-poster-signed.png?v=1752780504
   Price: $20.00 USD
 - [Oklahoma City Event Poster](https://shop.carlypearce.com/products/oklahoma-city-event-poster-signed): Official Poster from the Oklahoma City show in 2023 11x17" *There may be slight indentations from travel
-  Updated: 2026-12-01T06:00:31Z
+  Updated: 2026-12-10T23:26:55Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/OKLAHOMECITYPOSTER.png?v=1750707829
   Price: $10.00 USD
 - [Cincinnati Event Poster](https://shop.carlypearce.com/products/cincinnati-event-poster-signed): Official Poster from the Cincinnati show in 2023 11x17" *There may be slight indentations from travel
-  Updated: 2026-12-01T06:00:32Z
+  Updated: 2026-12-10T23:26:54Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CINCINNATIPOSTER.png?v=1750707864
   Price: $10.00 USD
 - [Louisville Event Poster (Signed)](https://shop.carlypearce.com/products/louisville-event-poster-signed): Official Poster from the Louisville show in 2023 Signed by Carly 11x17" *There may be slight indentations from travel
-  Updated: 2026-12-02T00:27:40Z
+  Updated: 2026-12-10T23:26:55Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/760288189-louisville-poster-signed.png?v=1752780492
   Price: $20.00 USD
 - [Hummingbird Hoodie](https://shop.carlypearce.com/products/hummingbird-hoodie-1): Hummingbird graphic on the front and sleeve Unisex Hoodie in black
-  Updated: 2026-12-01T06:00:32Z
+  Updated: 2026-12-10T21:39:55Z
   Vendor: Carly Pearce
   Product Type: Outerwear
   Availability: Available
@@ -466,28 +466,28 @@ Unisex
     Availability: Available
     Price: $50.00 USD
 - [Carly Pearce Self Titled CD](https://shop.carlypearce.com/products/carly-pearce-self-titled-cd)
-  Updated: 2026-11-30T20:32:37Z
+  Updated: 2026-12-10T21:39:56Z
   Vendor: Carly Pearce Shop
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CPCD_67428f14-bbac-48ca-b735-61a7d2a581d3.png?v=1768342154
   Price: $9.98 USD
 - [Tour Poster 2023](https://shop.carlypearce.com/products/tour-poster-2023): Official 2023 Tour Poster 11x17 inch matte poster Limited quantities available
-  Updated: 2026-12-01T06:00:33Z
+  Updated: 2026-12-10T23:26:56Z
   Vendor: Carly Pearce
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CPPoster.png?v=1768344132
   Price: $10.00 USD
 - [Country Music Sticker Sheet](https://shop.carlypearce.com/products/cmmmdi-sticker-sheet): Country Music Made Me Do It Sticker Sheet Contains 4 stickers
-  Updated: 2026-11-30T20:32:38Z
+  Updated: 2026-12-10T21:39:56Z
   Vendor: Carly Pearce
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP-STicker.png?v=1771365006
   Price: $12.00 USD
 - [2026 Live On Tour Tee](https://shop.carlypearce.com/products/2026-live-on-tour-tee): Carly Pearce typeface on the front chest 2026 tour dates and photo of Carly on the back 100% Cotton tee in Black Unisex
-  Updated: 2026-12-01T06:00:33Z
+  Updated: 2026-12-10T21:39:57Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -508,7 +508,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Country Music Crewneck](https://shop.carlypearce.com/products/country-music-crewneck): Country Music Crewneck in Forest Green 50/50 cotton/polyester Front and back print Size Chart Size Body Length (in) Chest Width (Laid Flat) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-11-24T02:50:57Z
+  Updated: 2026-12-10T21:39:57Z
   Vendor: Carly Pearce
   Product Type: Crewneck
   Availability: Available
@@ -529,7 +529,7 @@ Unisex
     Availability: Available
     Price: $60.00 USD
 - [Floral Photo Tee](https://shop.carlypearce.com/products/floral-photo-tee): Carly Pearce photo on the front chest framed by flowers 100% Cotton tee in Sand Unisex
-  Updated: 2026-12-04T22:19:02Z
+  Updated: 2026-12-10T21:39:58Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -550,7 +550,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Choose Love Tee](https://shop.carlypearce.com/products/choose-love-tee): Choose Love on the front chest Carly Pearce on the sleeve 100% Cotton tee in muted green Unisex
-  Updated: 2026-12-01T06:00:34Z
+  Updated: 2026-12-10T23:26:58Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -571,35 +571,35 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Country Music Koozie - Green](https://shop.carlypearce.com/products/country-music-koozie-green): Country Music Made Me Do It graphic on one side Carly Pearce graphic on the other side Green koozie for 12 oz can
-  Updated: 2026-11-25T01:17:58Z
+  Updated: 2026-12-11T15:50:26Z
   Vendor: Carly Pearce
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/Mockup_0001s_0003_167420_1_308147_d.png?v=1775682384
   Price: $5.00 USD
 - [Honest Woman CD + Signed Art Card](https://shop.carlypearce.com/products/honest-woman-cd-signed): Art card SIGNED by Carly, limited quantity available Carly's latest album, Honest Woman, on CD sometimes finding yourself means finding your way back home. for me, it meant coming home...to my truth, my story, and the woman i am at my core.these songs tell that story. they hold pieces of my heart, where i come from, and the journey that brought me here. i’m so proud of this album and i can’t wait to share it with you. - love, Carly Tracklist Dream Come True Church Girl She Don’t You Can Have Him How Long WWJD Same Circus Happy For Myself If I Don’t Leave I’m Gonna Stay (Carly Pearce & Riley Green) I Don’t Have The Heart He Don’t Like My Dogs Leave My Heart Alone Who’s Lying Here (Carly Pearce & Dan Tyminski) Daisy What If You Loved Me (Carly Pearce, Molly Tuttle, Dan Tyminski) Why God Why Me
-  Updated: 2026-12-02T02:32:21Z
+  Updated: 2026-12-10T21:39:59Z
   Vendor: Carly Pearce
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/HONESTWOMANSIGNEDARTCARD_04d0e837-e3fe-405a-8960-e77d04e37cb7_EDIT.png?v=1785939919
   Price: $19.98 USD
-- [Columbus Event Poster](https://shop.carlypearce.com/products/columbus-event-poster): Official Poster from the Columbus show in 2023 Signed by Carly 11x17" *There may be slight indentations from travel
-  Updated: 2026-11-25T15:13:16Z
+- [Columbus Event Poster](https://shop.carlypearce.com/products/columbus-event-poster): Official Poster from the Columbus show in 2023 11x17" *There may be slight indentations from travel
+  Updated: 2026-12-10T23:26:55Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/760288169-columbus-poster-signed.png?v=1752780499
-  Price: $20.00 USD
+  Price: $10.00 USD
 - [Honest Woman Vinyl - Signed](https://shop.carlypearce.com/products/honest-woman-vinyl-signed): Cover SIGNED by Carly, limited quantity available Pre-order Carly's latest album, Honest Woman, on this special edition white vinyl
-  Updated: 2026-12-04T20:50:36Z
+  Updated: 2026-12-11T15:50:36Z
   Vendor: Carly Pearce
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CPVinylSigned_dc60b304-26bd-435d-b28c-a68b2654356c.png?v=1786387007
   Price: $39.98 USD
 - [Banjo Photo Tee](https://shop.carlypearce.com/products/banjo-photo-tee): Carly Pearce logo on the front chest Honest Woman graphic on the back with a photo of Carly and her banjo Short sleeve tee in Dark Brown 100% cotton
-  Updated: 2026-12-04T22:17:52Z
+  Updated: 2026-12-10T21:40:00Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -620,7 +620,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Honest Crewneck](https://shop.carlypearce.com/products/honest-crewneck): HONEST screenprinted on the front with Carly Pearce logo on the sleeve Unisex sweatshirt in Sand 80/20 cotton/polyester
-  Updated: 2026-11-25T17:37:36Z
+  Updated: 2026-12-11T18:53:46Z
   Vendor: Carly Pearce
   Product Type: Sweatshirt
   Availability: Available
@@ -641,28 +641,28 @@ Unisex
     Availability: Available
     Price: $60.00 USD
 - [If I Don't Leave Koozie](https://shop.carlypearce.com/products/if-i-dont-leave-koozie): If I don't leave, I'm gonna stay Beige koozie with lyrics on one side and Carly Pearce on the other
-  Updated: 2026-11-30T02:00:16Z
+  Updated: 2026-12-11T15:50:21Z
   Vendor: Carly Pearce
   Product Type: Koozie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP_0004_Cream-Koozie.png?v=1787880320
   Price: $5.00 USD
 - [Happy For Myself Sticker](https://shop.carlypearce.com/products/happy-for-myself-sticker): happy for myself 4x1in sticker
-  Updated: 2026-11-30T14:23:56Z
+  Updated: 2026-12-11T15:50:31Z
   Vendor: Carly Pearce
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP_0006_Happy-For-Myself-Sticker.png?v=1787880158
   Price: $5.00 USD
 - [Circus Sticker](https://shop.carlypearce.com/products/circus-sticker): same circus, different clown 3x3in sticker
-  Updated: 2026-11-27T04:38:57Z
+  Updated: 2026-12-10T21:40:02Z
   Vendor: Carly Pearce
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP_0005_Circus-Sticker.png?v=1787880023
   Price: $5.00 USD
 - [Daisy Tour Tee](https://shop.carlypearce.com/products/daisy-tour-tee): Photo of Carly with daisies on the front Honest Woman Live On Tour cities on the back Short sleeve tee in Black Unisex
-  Updated: 2026-12-01T06:00:35Z
+  Updated: 2026-12-10T21:40:02Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -683,7 +683,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Country Music Tee](https://shop.carlypearce.com/products/country-music-tee): Country Music Made Me Do It text on the front Short sleeve tee in Black Unisex
-  Updated: 2026-12-01T06:00:35Z
+  Updated: 2026-12-10T21:40:03Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -704,7 +704,7 @@ Unisex
     Availability: Not Available
     Price: $35.00 USD
 - [Polaroid](https://shop.carlypearce.com/products/polaroid): only 27 available one-of-a-kind polaroid of Carly
-  Updated: 2026-12-01T02:52:57Z
+  Updated: 2026-12-11T18:53:51Z
   Vendor: Carly Pearce
   Product Type: Polaroid
   Availability: Available
@@ -714,85 +714,85 @@ Unisex
 ## Collections
 
 - [apparel](https://shop.carlypearce.com/collections/apparel)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-10T21:03:03Z
   Total Products: 46
 - [accessories](https://shop.carlypearce.com/collections/accessories)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-10T21:03:03Z
   Total Products: 23
 - [music](https://shop.carlypearce.com/collections/music)
-  Updated: 2026-12-04T12:07:57Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 21
 - [BEST SELLERS](https://shop.carlypearce.com/collections/hummingbird-collection)
-  Updated: 2026-12-04T12:07:57Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 21
 - [CP ARCHIVES](https://shop.carlypearce.com/collections/cp-archives)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-10T21:03:04Z
   Total Products: 24
 - [Hummingbird Collection](https://shop.carlypearce.com/collections/hummingbird-tour-collection)
-  Updated: 2026-12-01T12:03:31Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 22
 - [Valentine's Free Gift](https://shop.carlypearce.com/collections/valentines-free-gift)
-  Updated: 2026-12-01T06:00:25Z
+  Updated: 2026-12-10T21:03:04Z
   Total Products: 7
 - [Classics](https://shop.carlypearce.com/collections/classics)
-  Updated: 2026-12-04T12:07:57Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 11
 - [All](https://shop.carlypearce.com/collections/all)
-  Updated: 2026-12-04T20:56:18Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 60
 - [](https://shop.carlypearce.com/collections/)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-10T21:03:04Z
   Total Products: 49
 - [New Arrivals](https://shop.carlypearce.com/collections/new-arrivals)
-  Updated: 2026-12-04T12:07:57Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 19
 - [Under $10](https://shop.carlypearce.com/collections/under-10)
-  Updated: 2026-12-04T20:56:18Z
+  Updated: 2026-12-10T21:03:04Z
   Total Products: 14
 - [EasyGift All Products](https://shop.carlypearce.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-04T20:56:18Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 140
 - [Country Music Made Me Do It](https://shop.carlypearce.com/collections/country-music-made-me-do-it)
-  Updated: 2026-12-01T12:03:31Z
+  Updated: 2026-12-10T21:03:04Z
   Total Products: 13
 - [Signed From the Archives](https://shop.carlypearce.com/collections/posters)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-10T21:03:05Z
   Total Products: 13
 - [$5 and Under](https://shop.carlypearce.com/collections/5-and-under)
-  Updated: 2026-12-04T20:56:18Z
+  Updated: 2026-12-10T21:03:05Z
   Total Products: 23
 - [National Vinyl Day](https://shop.carlypearce.com/collections/national-vinyl-day)
-  Updated: 2026-12-01T06:00:30Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 5
 - [Black Friday: 10 and Under](https://shop.carlypearce.com/collections/black-friday-10-and-under)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-10T21:03:05Z
   Total Products: 26
 - [Black Friday: $20](https://shop.carlypearce.com/collections/black-friday-20)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 11
 - [Black Friday: 30 & Above](https://shop.carlypearce.com/collections/black-friday-30-and-above)
-  Updated: 2026-12-04T12:07:57Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 54
 - [Sticker ](https://shop.carlypearce.com/collections/sticker-)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 44
 - [Live on Tour](https://shop.carlypearce.com/collections/live-on-tour)
-  Updated: 2026-12-01T12:03:31Z
+  Updated: 2026-12-10T21:03:05Z
   Total Products: 12
 - [Members Only](https://shop.carlypearce.com/collections/memcp32586)
-  Updated: 2026-09-01T18:21:47Z
+  Updated: 2026-12-10T21:03:05Z
   Total Products: 0
 - [Honest Woman](https://shop.carlypearce.com/collections/honest-woman)
-  Updated: 2026-12-04T12:07:57Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 11
 - [Honest Woman Live on Tour](https://shop.carlypearce.com/collections/honest-woman-live-on-tour)
-  Updated: 2026-12-04T12:07:57Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 11
 - [Stocking Stuffers](https://shop.carlypearce.com/collections/stocking-stuffers)
-  Updated: 2026-12-04T20:56:18Z
-  Total Products: 48
+  Updated: 2026-12-10T21:03:06Z
+  Total Products: 49
 - [Black Friday ](https://shop.carlypearce.com/collections/black-friday-)
-  Updated: 2026-12-02T12:03:54Z
+  Updated: 2026-12-11T12:06:51Z
   Total Products: 31
 
 ## Blogs
