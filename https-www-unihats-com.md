@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-17T05:39:00Z
 - Contact Email: bonillacross00@gmail.com
-- Updated At: 2026-12-05T00:19:54.507Z
+- Updated At: 2026-12-12T00:37:43.647Z
 
 ## Products
 
@@ -3301,29 +3301,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0715/8330/1750/files/beanie-760-9-1.jpg?v=1793441159
     Price: $5.99 USD
-- [Camouflage Work Cap - Flex Fit Cotton Hat | Uhatsco](https://www.unihats.com/products/camouflage-work-cap-flex-fit-cotton-stitched-panel-crown): Camouflage work cap in soft cotton with a flex fit, short brim and stitched panel crown. Shop now with free US shipping.
-  Updated: 2026-11-04T17:18:20Z
-  Vendor: Uhatsco
-  Product Type: Baseball Caps
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0715/8330/1750/files/beanie-688-1-1.jpg?v=1793441160
-  - [Dark Grey / Medium](https://www.unihats.com/products/camouflage-work-cap-flex-fit-cotton-stitched-panel-crown?variant=49215606849654)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0715/8330/1750/files/beanie-688-1-1.jpg?v=1793441160
-    Price: $5.99 USD
-  - [Olive Green / Medium](https://www.unihats.com/products/camouflage-work-cap-flex-fit-cotton-stitched-panel-crown?variant=49215606882422)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0715/8330/1750/files/beanie-688-2-1.jpg?v=1793441160
-    Price: $5.99 USD
-  - [Grey / Medium](https://www.unihats.com/products/camouflage-work-cap-flex-fit-cotton-stitched-panel-crown?variant=49215606915190)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0715/8330/1750/files/beanie-688-3-1.jpg?v=1793441160
-    Price: $5.99 USD
-  - [Red / Medium](https://www.unihats.com/products/camouflage-work-cap-flex-fit-cotton-stitched-panel-crown?variant=49215606947958)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0715/8330/1750/files/beanie-688-4-1.jpg?v=1793441160
-    Price: $5.99 USD
-[List Continued](https://www.unihats.com/a/llms-agent/llms.txt?shop=ctmmtm-dm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MDk2MzA4MjYwOTgyLCJsYXN0X3ZhbHVlIjoiOTA5NjMwODI2MDk4MiJ9)
+[List Continued](https://www.unihats.com/a/llms-agent/llms.txt?shop=ctmmtm-dm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MDk2MzA4MjI4MjE0LCJsYXN0X3ZhbHVlIjoiOTA5NjMwODIyODIxNCJ9)
 
 ## Collections
 
@@ -3406,6 +3384,15 @@
   - [Adding Timeless Flair to Your Roadtrip Ensemble with Uhatsco's Albatross Embroidered Trucker Hat Starry Night Patch Vintage Trucker Hats and More](https://www.unihats.com/blogs/news/adding-timeless-flair-to-your-roadtrip-ensemble-with-uhatscos-albatross-embroidered-trucker-hat-starry-night-patch-vintage-trucker-hats-and-more): Adding Timeless Flair to Your Roadtrip Ensemble with Uhatsco's Albatross Embroidered Trucker Hat Starry Night Patch Vintage Trucker Hats and More
     Updated: 2026-12-02T11:04:20Z
     Author: Uhatsco
+  - [Elevate Your Roadtrip Style with Uhatsco's Cotton Jersey Newsboy Cap Featuring Vintage Trucker Hats and Retro Baseball Cap Influences](https://www.unihats.com/blogs/news/elevate-your-roadtrip-style-with-uhatscos-cotton-jersey-newsboy-cap-featuring-vintage-trucker-hats-and-retro-baseball-cap-influences): Elevate Your Roadtrip Style with Uhatsco's Cotton Jersey Newsboy Cap Featuring Vintage Trucker Hats and Retro Baseball Cap Influences
+    Updated: 2026-12-07T11:03:33Z
+    Author: Uhatsco
+  - [Unearth the Vintage Charm: Styling Uhatsco's Washed Corduroy Newsboy Cap with Retro Baseball Caps and Trucker Hat Flairs](https://www.unihats.com/blogs/news/unearth-the-vintage-charm-styling-uhatscos-washed-corduroy-newsboy-cap-with-retro-baseball-caps-and-trucker-hat-flairs): Unearth the Vintage Charm: Styling Uhatsco's Washed Corduroy Newsboy Cap with Retro Baseball Caps and Trucker Hat Flairs
+    Updated: 2026-12-08T11:02:32Z
+    Author: Uhatsco
+  - [Embrace Retro Roadtrip Vibes with Uhatsco's Ribbed Knit Beanie as the Perfect Complement to Vintage Trucker and Retro Baseball Caps](https://www.unihats.com/blogs/news/embrace-retro-roadtrip-vibes-with-uhatscos-ribbed-knit-beanie-as-the-perfect-complement-to-vintage-trucker-and-retro-baseball-caps): Embrace Retro Roadtrip Vibes with Uhatsco's Ribbed Knit Beanie as the Perfect Complement to Vintage Trucker and Retro Baseball Caps
+    Updated: 2026-12-09T11:04:10Z
+    Author: Uhatsco
 
 ## Store Pages
 
@@ -3419,7 +3406,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.unihats.com/policies/privacy-policy)
-  Updated: 2026-10-31T10:09:57Z
+  Updated: 2026-12-09T04:03:41Z
 - [Shipping Policy](https://www.unihats.com/policies/shipping-policy)
   Updated: 2026-10-31T10:27:20Z
 - [Refund Policy](https://www.unihats.com/policies/refund-policy)
