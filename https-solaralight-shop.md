@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-28T09:17:14Z
 - Contact Email: aztekbhn@gmail.com
-- Updated At: 2026-12-05T01:24:44.747Z
+- Updated At: 2026-12-12T01:39:10.377Z
 
 ## Products
 
@@ -271,6 +271,15 @@
   - [Solara™ Galaxy Nebula Star Projector: The Ultimate Blend of Ambient Lighting for Bedroom and Aesthetic Room Decor Featuring Innovative Kinetic Sand Art Lamp and Desk Setup Aesthetic](https://solaralight.shop/blogs/news/solara™-galaxy-nebula-star-projector-the-ultimate-blend-of-ambient-lighting-for-bedroom-and-aesthetic-room-decor-featuring-innovative-kinetic-sand-art-lamp-and-desk-setup-aesthetic): Solara™ Galaxy Nebula Star Projector: The Ultimate Blend of Ambient Lighting for Bedroom and Aesthetic Room Decor Featuring Innovative Kinetic Sand Art Lamp and Desk Setup Aesthetic
     Updated: 2026-12-02T11:02:42Z
     Author: Solara™
+  - [Illuminate Your Bedroom with Solara™ 3D Dragon Night Light: A Fusion of Ambient Lighting and Aesthetic Room Decor Effortlessly Enhancing Your Desk Setup with Infinity Cube Lamps and Relaxing Bedroom Lights](https://solaralight.shop/blogs/news/illuminate-your-bedroom-with-solara™-3d-dragon-night-light-a-fusion-of-ambient-lighting-and-aesthetic-room-decor-effortlessly-enhancing-your-desk-setup-with-infinity-cube-lamps-and-relaxing-bedroom-lights): Illuminate Your Bedroom with Solara™ 3D Dragon Night Light: A Fusion of Ambient Lighting and Aesthetic Room Decor Effortlessly Enhancing Your Desk Setup with Infinity Cube Lamps and Relaxing Bedroom Lights
+    Updated: 2026-12-07T11:02:08Z
+    Author: Solara™
+  - [Illuminate Your Space: How the Solara™ Lumea Cordless Touch Table Lamp Enhances Ambient Lighting for Bedroom and more](https://solaralight.shop/blogs/news/illuminate-your-space-how-the-solara™-lumea-cordless-touch-table-lamp-enhances-ambient-lighting-for-bedroom-and-more): Illuminate Your Space: How the Solara™ Lumea Cordless Touch Table Lamp Enhances Ambient Lighting for Bedroom and more
+    Updated: 2026-12-08T11:01:15Z
+    Author: Solara™
+  - [Elevate Your Bedroom's Ambiance with Solara™ 3D Dragon Night Light: A Journey Through Modern Desk Setup Aesthetics and Unique Home Decor Gifts Featuring Galaxy Star Projector and More](https://solaralight.shop/blogs/news/elevate-your-bedrooms-ambiance-with-solara™-3d-dragon-night-light-a-journey-through-modern-desk-setup-aesthetics-and-unique-home-decor-gifts-featuring-galaxy-star-projector-and-more): Elevate Your Bedroom's Ambiance with Solara™ 3D Dragon Night Light: A Journey Through Modern Desk Setup Aesthetics and Unique Home Decor Gifts Featuring Galaxy Star Projector and More
+    Updated: 2026-12-09T11:02:57Z
+    Author: Solara™
 
 ## Store Pages
 
@@ -284,7 +293,7 @@
 ## Policies
 
 - [Privacy Policy](https://solaralight.shop/policies/privacy-policy)
-  Updated: 2026-10-31T22:09:57Z
+  Updated: 2026-12-09T20:26:08Z
 - [Shipping Policy](https://solaralight.shop/policies/shipping-policy)
   Updated: 2026-11-12T17:34:35Z
 - [Refund Policy](https://solaralight.shop/policies/refund-policy)
