@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-10-03T21:41:59Z
 - Contact Email: contact@greenwich-emporium.com
-- Updated At: 2026-12-05T01:10:22.764Z
+- Updated At: 2026-12-12T01:26:59.884Z
 
 ## Products
 
@@ -299,7 +299,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/416aa73642764105a58af0be41e8e8a8-Max-Origin.webp?v=1794484646
     Price: $80.78 USD
 - [Boho Chic Lace Halter Neck Fringe Mini Dress with Intricate Crochet Detailing](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing): Features:Lace,Fringe Stretch:Slightly stretchy Body:Lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust XS 31.9 33.5 S 32.9 35.4 M 33.5 37.4 L 34.1 39.4 XL 34.6 41.3 2XL 35.2 43.3
-  Updated: 2026-12-02T20:20:16Z
+  Updated: 2026-12-11T04:19:17Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -515,7 +515,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b3011156d4814305aa0801a10b15fc44-Max-Origin.webp?v=1794484862
     Price: $70.45 USD
 - [Leopard Print V-Neck Maxi Dress](https://bohohum.shop/products/leopard-print-v-neck-maxi-dress): Features:Twisted Stretch:Slightly stretchy Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust S 54.3 38.6 M 54.7 40.2 L 55.1 42.5 XL 55.5 44.9 XXL 55.9 47.2
-  Updated: 2026-12-02T14:06:37Z
+  Updated: 2026-12-06T21:49:05Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -709,7 +709,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/284bd8d9-9bc1-4784-9ccd-4ee81793577e-Max-Origin.webp?v=1794485993
     Price: $83.47 USD
 - [Button Down Cape Coat with Belted Waist](https://bohohum.shop/products/button-down-cape-coat-with-belted-waist): Features:Tied,Belted,Buttoned Thickness:Normal Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 24.8 39.4 23.6 M 25.2 40.9 24 L 25.6 43.3 24.4 XL 26 45.7 24.8 2XL 26.4 48 25.2
-  Updated: 2026-12-02T14:06:32Z
+  Updated: 2026-12-09T12:44:46Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2080,6 +2080,306 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5f0c6d53-7b77-4dcf-812f-71d912608fd8-Max-Origin.webp?v=1795439196
     Price: $30.66 USD
+- [Umgee Solid Tiered Midi Dress](https://bohohum.shop/products/umgee-solid-tiered-midi-dress): Clean solid hue offers effortless minimalist elegance, while layered tiered construction lends soft flowing movement with every step. The modest midi length balances casual comfort and subtle sophistication, made from smooth lightweight fabric suitable for all-day wear. It easily matches sandals, sneakers or layered jackets to adapt to daily outings and casual events. Features:Basic style,Frill,Tiered,Ruched,Ruffled Stretch:No stretch Body:Not lined Material composition:90% Viscose 10% Nylon Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Waist Hip S 35-36 27-28 35-37 M 37-38 29-30 38-39 L 39-40 31-32 40-41
+  Updated: 2026-12-10T22:26:13Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7c79063a-f41d-41d1-9b77-b3f11c6bb127-Max-Origin.webp?v=1796935017
+  - [JADE / S](https://bohohum.shop/products/umgee-solid-tiered-midi-dress?variant=47043074261127)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7c79063a-f41d-41d1-9b77-b3f11c6bb127-Max-Origin.webp?v=1796935017
+    Price: $60.10 USD
+  - [JADE / M](https://bohohum.shop/products/umgee-solid-tiered-midi-dress?variant=47043074293895)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7c79063a-f41d-41d1-9b77-b3f11c6bb127-Max-Origin.webp?v=1796935017
+    Price: $60.10 USD
+  - [JADE / L](https://bohohum.shop/products/umgee-solid-tiered-midi-dress?variant=47043074326663)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7c79063a-f41d-41d1-9b77-b3f11c6bb127-Max-Origin.webp?v=1796935017
+    Price: $60.10 USD
+- [Cable-Knit Batwing Sleeve Sweater](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater): Features:Basic style Stretch:Slightly stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length Sleeve Length S 45.7 23.6 12.6 M 47.2 24 12.8 L 49.6 24.4 13 XL 52 24.8 13.2
+  Updated: 2026-12-10T22:30:07Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/472945845bdea53bfe881a2c1ee2064d-d3346733-v3-Max-Origin.webp?v=1796935332
+  - [Ash / S](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093364871)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/472945845bdea53bfe881a2c1ee2064d-d3346733-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Ash / M](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093397639)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/472945845bdea53bfe881a2c1ee2064d-d3346733-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Ash / L](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093430407)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/472945845bdea53bfe881a2c1ee2064d-d3346733-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Ash / XL](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093463175)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/472945845bdea53bfe881a2c1ee2064d-d3346733-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Green / S](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093495943)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d74879778b680c61b496e2d91ed7d714-378d0c50-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Green / M](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093528711)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d74879778b680c61b496e2d91ed7d714-378d0c50-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Green / L](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093561479)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d74879778b680c61b496e2d91ed7d714-378d0c50-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Green / XL](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093594247)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d74879778b680c61b496e2d91ed7d714-378d0c50-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Crimson / S](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093627015)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/c834d715b713d12266cfed4c5521ce54-dd28381f-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Crimson / M](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093659783)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/c834d715b713d12266cfed4c5521ce54-dd28381f-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Crimson / L](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093692551)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/c834d715b713d12266cfed4c5521ce54-dd28381f-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Crimson / XL](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093725319)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/c834d715b713d12266cfed4c5521ce54-dd28381f-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Brown / S](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093758087)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cea5da2ca64eb4d1ea54790046ae3fdd-dd07fe0e-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Brown / M](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093790855)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cea5da2ca64eb4d1ea54790046ae3fdd-dd07fe0e-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Brown / L](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093823623)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cea5da2ca64eb4d1ea54790046ae3fdd-dd07fe0e-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Brown / XL](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093856391)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cea5da2ca64eb4d1ea54790046ae3fdd-dd07fe0e-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Dark Green / S](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093889159)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b5d6110b88b9f51dcf07b976d17bbe52-14797a58-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Dark Green / M](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093921927)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b5d6110b88b9f51dcf07b976d17bbe52-14797a58-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Dark Green / L](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093954695)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b5d6110b88b9f51dcf07b976d17bbe52-14797a58-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+  - [Dark Green / XL](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater?variant=47043093987463)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b5d6110b88b9f51dcf07b976d17bbe52-14797a58-v3-Max-Origin.webp?v=1796935332
+    Price: $40.92 USD
+- [Full Size Fuzzy V-Neck Button-Side Sweater Dress Plus Size](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size): Features:Slit,Decorative Button Fit type:Relaxed fit Includes:Accessories not included Stretch:Slightly stretchy Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Shoulder Sleeve Length S 36.2 15.4 24.8 M 38.2 15.9 25.2 L 44.1 16.5 25.6 XL 46.1 17.1 26 2XL 47.2 17.7 26.4 3XL 49.2 18.3 26.8
+  Updated: 2026-12-10T22:30:01Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0abc19ad3c3d364bdcd1ca6361dc3824-4f323d4b-v3-erase-Max-Origin.webp?v=1796935363
+  - [White / S](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097002119)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0abc19ad3c3d364bdcd1ca6361dc3824-4f323d4b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [White / M](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097034887)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0abc19ad3c3d364bdcd1ca6361dc3824-4f323d4b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [White / L](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097067655)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0abc19ad3c3d364bdcd1ca6361dc3824-4f323d4b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [White / XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097100423)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0abc19ad3c3d364bdcd1ca6361dc3824-4f323d4b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [White / 2XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097133191)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0abc19ad3c3d364bdcd1ca6361dc3824-4f323d4b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [White / 3XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097165959)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0abc19ad3c3d364bdcd1ca6361dc3824-4f323d4b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Black / S](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097198727)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8792645cd435dc15fdc150706d113787-4a09099b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Black / M](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097231495)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8792645cd435dc15fdc150706d113787-4a09099b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Black / L](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097264263)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8792645cd435dc15fdc150706d113787-4a09099b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Black / XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097297031)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8792645cd435dc15fdc150706d113787-4a09099b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Black / 2XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097329799)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8792645cd435dc15fdc150706d113787-4a09099b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Black / 3XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097362567)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8792645cd435dc15fdc150706d113787-4a09099b-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Pink / S](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097395335)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Pink / M](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097428103)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Pink / L](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097460871)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Pink / XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097493639)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Pink / 2XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097526407)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+  - [Pink / 3XL](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size?variant=47043097559175)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
+    Price: $52.52 USD
+- [V-Neck Leopard Print Sweater](https://bohohum.shop/products/v-neck-leopard-print-sweater): Features:Asymmetrical,Ribbed,Oversized Fit type:Oversized Stretch:Slightly stretchy Material composition:100% acrylic Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length S 44.1 26.8 M 45.7 27.2 L 48 27.6 XL 50.4 28
+  Updated: 2026-12-10T22:22:03Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc94456e3f5dff5a6e4065588c6b6ec9-v3-gen-Max-Origin.webp?v=1796935431
+  - [White / S](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043101786247)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc94456e3f5dff5a6e4065588c6b6ec9-v3-gen-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [White / M](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043101819015)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc94456e3f5dff5a6e4065588c6b6ec9-v3-gen-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [White / L](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043101851783)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc94456e3f5dff5a6e4065588c6b6ec9-v3-gen-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [White / XL](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043101884551)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc94456e3f5dff5a6e4065588c6b6ec9-v3-gen-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Apricot / S](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043101917319)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/38ed6f28-a1c9-4db9-bbdb-f5d6d45e1586-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Apricot / M](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043101950087)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/38ed6f28-a1c9-4db9-bbdb-f5d6d45e1586-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Apricot / L](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043101982855)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/38ed6f28-a1c9-4db9-bbdb-f5d6d45e1586-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Apricot / XL](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102015623)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/38ed6f28-a1c9-4db9-bbdb-f5d6d45e1586-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Light Blue / S](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102048391)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/451bbeabde84fe3d09d65150b76e98eb-e900d59f-v3-erase-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Light Blue / M](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102081159)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/451bbeabde84fe3d09d65150b76e98eb-e900d59f-v3-erase-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Light Blue / L](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102113927)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/451bbeabde84fe3d09d65150b76e98eb-e900d59f-v3-erase-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Light Blue / XL](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102146695)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/451bbeabde84fe3d09d65150b76e98eb-e900d59f-v3-erase-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Purple / S](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102179463)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ccf60ab0-e23c-4ff6-bcae-47dc8ff4d7b8-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Purple / M](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102212231)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ccf60ab0-e23c-4ff6-bcae-47dc8ff4d7b8-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Purple / L](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102244999)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ccf60ab0-e23c-4ff6-bcae-47dc8ff4d7b8-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Purple / XL](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102277767)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ccf60ab0-e23c-4ff6-bcae-47dc8ff4d7b8-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Khaki / S](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102310535)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e334131c-81f0-45cf-a990-0df32f4ef14e-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Khaki / M](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102343303)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e334131c-81f0-45cf-a990-0df32f4ef14e-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Khaki / L](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102376071)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e334131c-81f0-45cf-a990-0df32f4ef14e-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Khaki / XL](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102408839)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e334131c-81f0-45cf-a990-0df32f4ef14e-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Dark Gray / S](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102441607)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3d686af9-9a27-47bd-9022-688816e6a19c-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Dark Gray / M](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102474375)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3d686af9-9a27-47bd-9022-688816e6a19c-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Dark Gray / L](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102507143)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3d686af9-9a27-47bd-9022-688816e6a19c-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Dark Gray / XL](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102539911)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3d686af9-9a27-47bd-9022-688816e6a19c-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Pink / S](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102572679)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5c83a7c1-5233-46f1-b2a6-252487e0a2dd-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Pink / M](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102605447)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5c83a7c1-5233-46f1-b2a6-252487e0a2dd-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Pink / L](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102638215)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5c83a7c1-5233-46f1-b2a6-252487e0a2dd-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
+  - [Pink / XL](https://bohohum.shop/products/v-neck-leopard-print-sweater?variant=47043102670983)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5c83a7c1-5233-46f1-b2a6-252487e0a2dd-Max-Origin.webp?v=1796935431
+    Price: $44.50 USD
 
 ## Collections
 
@@ -2087,14 +2387,14 @@
   Updated: 2026-12-02T14:06:35Z
   Total Products: 6
 - [Sweaters](https://bohohum.shop/collections/sweaters)
-  Updated: 2026-12-02T14:06:29Z
-  Total Products: 3
+  Updated: 2026-12-10T20:42:44Z
+  Total Products: 4
 - [Tops](https://bohohum.shop/collections/tops)
   Updated: 2026-12-02T14:06:28Z
   Total Products: 5
 - [Dresses](https://bohohum.shop/collections/dresses)
-  Updated: 2026-12-04T08:29:52Z
-  Total Products: 14
+  Updated: 2026-12-10T20:43:53Z
+  Total Products: 17
 - [Jumpsuits & Rompers](https://bohohum.shop/collections/jumpsuits-rompers)
   Updated: 2026-12-02T14:06:25Z
   Total Products: 10
