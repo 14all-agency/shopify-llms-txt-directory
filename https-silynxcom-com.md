@@ -9,7 +9,7 @@
 - Created At: 2026-04-06T10:15:38Z
 - Contact Email: info@silynxcom.com
 - Contact Phone: +1 571-748-7152
-- Updated At: 2026-12-05T00:42:16.218Z
+- Updated At: 2026-12-12T01:01:24.940Z
 
 ## Products
 
@@ -949,6 +949,10 @@
     Tags: investor-relations, press-release
   - [Press Release: Silynxcom Announces Exploration of Strategic Alternatives to Maximize Shareholder Value](https://silynxcom.com/blogs/press-releases/silynxcom-announces-exploration-of-strategic-alternatives-to-maximize-shareholder-value): Press Release: Silynxcom Announces Exploration of Strategic Alternatives to Maximize Shareholder Value
     Updated: 2026-12-02T00:53:14Z
+    Author: Silynx Communications
+    Tags: investor-relations, press-release
+  - [Press Release: Silynxcom Receives Follow-On Order from Asian Military Customer Following Previous $3 Million Order](https://silynxcom.com/blogs/press-releases/silynxcom-receives-follow-on-order-from-asian-military-customer-following-previous-3-million-order): Press Release: Silynxcom Receives Follow-On Order from Asian Military Customer Following Previous $3 Million Order
+    Updated: 2026-12-07T18:07:41Z
     Author: Silynx Communications
     Tags: investor-relations, press-release
 
