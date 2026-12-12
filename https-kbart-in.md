@@ -6,19 +6,19 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-05-23T06:41:23Z
 - Contact Email: info.kbart@gmail.com
-- Updated At: 2026-12-05T00:50:26.589Z
+- Updated At: 2026-12-12T01:15:29.470Z
 
 ## Products
 
 - [Turquoise Blue Horse Wall Decor - Handcrafted Rustic 16-Inch Hanging](https://kbart.in/products/turquoise-blue-horse-wall-decor): Enhance your home with the KB ART Turquoise Blue Horse Wall Decor. This 16-inch distressed wooden piece features a golden touch, offering a unique rustic vibe for any space.
-  Updated: 2026-11-14T13:21:26Z
+  Updated: 2026-12-11T05:19:35Z
   Vendor: KB ART
   Product Type: Wooden Handcrafted Handpianted Horse Head
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0945/9748/0731/files/Artistic_handcrafted_horse_wall_sculpture.jpg?v=1758721487
   Price: ₹1,400.00 INR
 - [Rustic Wooden Horse Wall Decor - Handcrafted Vintage 16-Inch Art Piece](https://kbart.in/products/rustic-wooden-horse-wall-decor): Enhance your space with our KB ART Rustic Wooden Horse Wall Decor. This 16-inch orange distressed horse head features a golden touch, perfect for vintage-style Indian home decor.
-  Updated: 2026-11-30T17:38:15Z
+  Updated: 2026-12-11T05:12:59Z
   Vendor: KB ART
   Product Type: Wooden Handcrafted Handpianted Horse Head
   Availability: Available
@@ -32,21 +32,21 @@
   Image: https://cdn.shopify.com/s/files/1/0945/9748/0731/files/Handpainted_wooden_wall_mirror.png?v=1758721665
   Price: ₹1,400.00 INR
 - [Jodhpuri Handpainted Wooden Wall Mirror | Unique Boho Home Décor](https://kbart.in/products/jodhpuri-handpainted-wooden-wall-mirror): Enhance your home décor with the KB ART Jodhpuri handpainted wooden wall mirror. Featuring a stunning Pichwai cow & lady design, this 9.5x19 inch arch jharokha piece adds a boho touch.
-  Updated: 2026-10-29T05:36:22Z
+  Updated: 2026-12-11T05:12:59Z
   Vendor: KB ART
   Product Type: Wooden Handpainted Pattachitra Jharokha Mirror
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0945/9748/0731/files/Wooden_Handpainted_Mirror_9209d236-3583-449c-8de8-e677d7f1f399.png?v=1758721710
   Price: ₹1,400.00 INR
 - [Handpainted Wooden Wall Mirror - KB ART Yellow Arch Jharokha Decor](https://kbart.in/products/kb-art-multicolor-handpainted-wooden-wall-mirror-9-5x19-inch-traditional-misri-art-arch-mirror-jharokha-boho-decor-frame): Elevate your decor with the KB ART Handpainted Wooden Wall Mirror. This 9.5x19 inch mirror features vibrant yellow with white Amboz embroidery, perfect for traditional boho style.
-  Updated: 2026-10-29T05:36:22Z
+  Updated: 2026-12-11T05:51:38Z
   Vendor: KB ART
   Product Type: Wooden Handpainted Pattachitra Jharokha Mirror
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0945/9748/0731/files/Wooden_Handpainted_Pichwai_Mirror.png?v=1758721760
   Price: ₹1,400.00 INR
 - [Pichwai Wall Decor - KB ART Handpainted 12x12 Inch Rajasthani Lady](https://kbart.in/products/pichwai-wall-decor): Elevate your home with our KB ART Handpainted 12x12 Inch Round Pichwai Wall Decor. Featuring a traditional Rajasthani lady, this charming piece adds elegance to any space.
-  Updated: 2026-10-29T05:36:23Z
+  Updated: 2026-12-11T04:48:24Z
   Vendor: KB ART
   Product Type: Wooden Handpainted Pichwai WallPlates
   Availability: Available
