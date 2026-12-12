@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-12-27T15:49:36Z
 - Contact Email: Bigpawmastiffs@gmail.com
-- Updated At: 2026-12-04T01:31:14.334Z
+- Updated At: 2026-12-12T01:47:06.467Z
 
 ## Products
 
@@ -564,7 +564,7 @@
     Availability: Available
     Price: $39.00 USD
 - [Personalized English Mastiff Sweatshirt & T Shirt - Big Paw Mastiffs](https://bigpawmastiffs.com/products/mastiff-ears-custom-sweatshirt): Shop personalized English Mastiff sweatshirts and T-shirts featuring custom dog names. A unique gift for Mastiff moms, dads and giant dog lovers!
-  Updated: 2026-11-17T04:16:32Z
+  Updated: 2026-12-06T13:39:36Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -660,7 +660,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Mastiff Hello Fall  T Shirt / Sweatshirt](https://bigpawmastiffs.com/products/mastiff-hello-fall-sweatshirt): Sand will be Gildan Stay warm and cozy this fall with the Hello Fall Design. Crafted from high-quality materials, its comfortably soft design and classic fit make it an ideal choice for outdoor adventures or a day of errands. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-12-03T13:54:59Z
+  Updated: 2026-12-11T14:12:46Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3900,23 +3900,23 @@
   Updated: 2026-09-13T17:42:27Z
   Total Products: 2
 - [Best  Mastiff Designs](https://bigpawmastiffs.com/collections/featured): Shop English Mastiff shirts, Mastiff Mom sweatshirts and unique dog lover apparel. Find exclusive designs at Big Paw Mastiffs.
-  Updated: 2026-12-03T15:57:33Z
-  Total Products: 65
+  Updated: 2026-12-09T12:10:15Z
+  Total Products: 67
 - [All Things Mastiff](https://bigpawmastiffs.com/collections/mastiff): Shop English Mastiff shirts, sweatshirts, custom apparel and unique gifts at Big Paw Mastiffs. Fun designs for Mastiff moms, dads and giant dog lovers!
-  Updated: 2026-12-03T12:13:22Z
+  Updated: 2026-12-09T12:10:15Z
   Total Products: 102
 - [Halloween / Fall](https://bigpawmastiffs.com/collections/halloween): Everything is made to order with an approximate turn around time of 5 to 12 days. Thanks for supporting my small business.
-  Updated: 2026-12-03T15:51:04Z
+  Updated: 2026-12-09T12:10:15Z
   Total Products: 56
 - [Team Spirit](https://bigpawmastiffs.com/collections/team-spirit): Want another Team or Design? Just send me a message! Everything is made to order with an approximate turn around time of 5 to 10 days. Thanks for supporting my small business.
   Updated: 2026-12-03T12:13:22Z
   Total Products: 60
 - [DOG LOVER](https://bigpawmastiffs.com/collections/dog-lover): Everything is made to order with an approximate turn around time of 5 to 9 days. Thanks for supporting my small business.
-  Updated: 2026-11-05T22:16:01Z
-  Total Products: 9
+  Updated: 2026-12-04T22:02:56Z
+  Total Products: 10
 - [Christmas](https://bigpawmastiffs.com/collections/christmas): 🎄🐾 Christmas is looking BIG this year! ❤️ Festive designs, cozy vibes, and a whole lot of Mastiff love! From funny oversized-dog humor to adorable Christmas favorites, our holiday collection was made for the ones who believe Christmas is better with big paws, extra drool, and a whole lot of love. 🎅🐶 Everything is made to order with an approximate turn around time of 5 to 8 days. Thanks for supporting my small business.
-  Updated: 2026-12-03T15:50:03Z
-  Total Products: 40
+  Updated: 2026-12-09T12:10:15Z
+  Total Products: 44
 
 ## Blogs
 
