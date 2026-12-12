@@ -6,7 +6,7 @@
 - Timezone: Europe/Helsinki
 - Created At: 2024-04-30T05:49:45Z
 - Contact Email: myynti@omillaanshop.fi
-- Updated At: 2026-12-04T01:41:08.654Z
+- Updated At: 2026-12-12T01:16:00.311Z
 
 ## Products
 
@@ -148,7 +148,7 @@
     Availability: Available
     Price: 300,00 € EUR
 - [Kortit](https://omillaanshop.fi/products/kortit-painettu)
-  Updated: 2026-12-01T14:58:46Z
+  Updated: 2026-12-08T10:35:46Z
   Vendor: Omillaan Osk Shop
   Product Type: 
   Availability: Available
@@ -236,7 +236,7 @@
   Availability: Available
   Price: 20,00 € EUR
 - [Keraamiikka (yleiskategoria)](https://omillaanshop.fi/products/keraaminen-koriste-leivonnaiset-ja-tahdet)
-  Updated: 2026-12-02T10:37:37Z
+  Updated: 2026-12-04T09:34:06Z
   Vendor: Omillaan Osk Shop
   Product Type: 
   Availability: Available
@@ -307,7 +307,7 @@
   Availability: Available
   Price: 4,00 € EUR
 - [Kaulakoru, rintaneula](https://omillaanshop.fi/products/kaulakoru-rintaneula)
-  Updated: 2026-03-18T10:52:28Z
+  Updated: 2026-12-11T10:57:46Z
   Vendor: Omillaan Osk Shop
   Product Type: 
   Availability: Available
@@ -386,7 +386,7 @@
     Availability: Available
     Price: 100,00 € EUR
 - [Kissat t-paita](https://omillaanshop.fi/products/kissat-t-paita): Design: kissakuvat Kia Tamminen, logo Vilho Koski The 100% cotton unisex classic tee will help you land a more structured look. It sits nicely, maintains sharp lines around the edges, and goes perfectly with layered streetwear outfits. Plus, it's extra trendy now! • 100% cotton• Sport Grey is 90% cotton, 10% polyester• Ash Grey is 99% cotton, 1% polyester• Heather colors are 50% cotton, 50% polyester• Fabric weight: 5.0–5.3 oz/yd² (170-180 g/m²) • Open-end yarn• Tubular fabric• Taped neck and shoulders• Double seam at sleeves and bottom hem• Blank product sourced from Honduras, Nicaragua, Haiti, Dominican Republic, Bangladesh, MexicoDisclaimers: • Due to the fabric properties, the White color variant may appear off-white rather than bright white.• Dark color speckles throughout the fabric are expected for the color Natural.This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!Age restrictions: For adultsEU Warranty: 2 yearsOther compliance information: Meets the flammability, lead, cadmium, phthalates and formaldehyde level requirements.In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krsTampere 33100Finland. Size guide LENGTH (inches) WIDTH (inches) SLEEVE LENGTH (inches) S 28 18 15 ⅝ M 29 20 17 L 30 22 18 ½ XL 31 24 20 2XL 32 26 21 ½ 3XL 33 28 22 ¾ 4XL 34 30 24 ¼ 5XL 35 32 25 ¼ LENGTH (cm) WIDTH (cm) SLEEVE LENGTH (cm) S 71.1 45.7 39.7 M 73.7 50.8 43.2 L 76.2 55.9 47 XL 78.7 61 50.8 2XL 81.3 66 54.6 3XL 83.8 71.1 58 4XL 86.4 76.2 61.5 5XL 89 81.3 64.3
-  Updated: 2026-11-26T12:38:55Z
+  Updated: 2026-12-11T12:38:37Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -424,7 +424,7 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-sand-front-6aeaeb27974c0.jpg?v=1793780537
     Price: 40,00 € EUR
 - [Aivottomat pipo](https://omillaanshop.fi/products/aivottomat-pipo): A snug, form-fitting beanie. It's not only a great head-warming piece but a staple accessory in anyone's wardrobe. • 100% Turbo Acrylic • 12″ (30 cm) in length • Hypoallergenic • Unisex style • Hand washable • Blank product sourced from Vietnam, Bangladesh or the Republic of Korea This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions! Age restrictions: For adults EU Warranty: 2 years Other compliance information: Meets the lead, cadmium, phthalates and bisphenols level requirements. In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krs Tampere 33100 Finland .
-  Updated: 2026-11-26T12:38:55Z
+  Updated: 2026-12-04T11:52:06Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -434,7 +434,7 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/cuffed-beanie-black-front-6aeaeeba30222.jpg?v=1793781447
     Price: 35,00 € EUR
   - [Brown](https://omillaanshop.fi/products/aivottomat-pipo?variant=54631095075163)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/cuffed-beanie-brown-front-6aeaeeba30cff.jpg?v=1793781447
     Price: 35,00 € EUR
   - [Navy](https://omillaanshop.fi/products/aivottomat-pipo?variant=54631095107931)
@@ -600,34 +600,34 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/eco-tote-bag-oyster-front-6af1ab12b1ad3.jpg?v=1794222879
     Price: 30,00 € EUR
 - [Aivottomat T-paita](https://omillaanshop.fi/products/aivottomat-t-paita): The 100% cotton unisex classic tee will help you land a more structured look. It sits nicely, maintains sharp lines around the edges, and goes perfectly with layered streetwear outfits. Plus, it's extra trendy now! • 100% cotton • Sport Grey is 90% cotton, 10% polyester • Ash Grey is 99% cotton, 1% polyester • Heather colors are 50% cotton, 50% polyester • Fabric weight: 5.0–5.3 oz/yd² (170-180 g/m²) • Open-end yarn • Tubular fabric • Taped neck and shoulders • Double seam at sleeves and bottom hem • Blank product sourced from Honduras, Nicaragua, Haiti, Dominican Republic, Bangladesh, Mexico Disclaimers: • Due to the fabric properties, the White color variant may appear off-white rather than bright white. • Dark color speckles throughout the fabric are expected for the color Natural. This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions! • Traceability: - Knitting—Honduras, the Dominican Republic - Dyeing—Honduras, the Dominican Republic - Manufacturing—Nicaragua, Honduras, Haiti, El Salvador, or the Dominican Republic • Contains 0% recycled polyester • Contains 0% dangerous substances Age restrictions: For adults EU Warranty: 2 years Other compliance information: Meets the flammability, lead, cadmium, phthalates and formaldehyde level requirements. In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krs Tampere 33100 Finland .Size guide LENGTH (inches) WIDTH (inches) SLEEVE LENGTH (inches) S 28 18 15 ⅝ M 29 20 17 L 30 22 18 ½ XL 31 24 20 2XL 32 26 21 ½ 3XL 33 28 22 ¾ LENGTH (cm) WIDTH (cm) SLEEVE LENGTH (cm) S 71.1 45.7 39.7 M 73.7 50.8 43.2 L 76.2 55.9 47 XL 78.7 61 50.8 2XL 81.3 66 54.6 3XL 83.8 71.1 58
-  Updated: 2026-11-30T20:07:39Z
+  Updated: 2026-12-04T18:54:02Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
+  Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6b12637a48f62.jpg?v=1796367234
   - [S](https://omillaanshop.fi/products/aivottomat-t-paita?variant=55030175990107)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
+    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6b12637a48f62.jpg?v=1796367234
     Price: 40,00 € EUR
   - [M](https://omillaanshop.fi/products/aivottomat-t-paita?variant=55030176022875)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
+    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6b12637a48f62.jpg?v=1796367234
     Price: 40,00 € EUR
   - [L](https://omillaanshop.fi/products/aivottomat-t-paita?variant=55030176055643)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
+    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6b12637a48f62.jpg?v=1796367234
     Price: 40,00 € EUR
   - [XL](https://omillaanshop.fi/products/aivottomat-t-paita?variant=55030176088411)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
+    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6b12637a48f62.jpg?v=1796367234
     Price: 40,00 € EUR
   - [2XL](https://omillaanshop.fi/products/aivottomat-t-paita?variant=55030176121179)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
+    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6b12637a48f62.jpg?v=1796367234
     Price: 40,00 € EUR
   - [3XL](https://omillaanshop.fi/products/aivottomat-t-paita?variant=55030176153947)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
+    Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6b12637a48f62.jpg?v=1796367234
     Price: 40,00 € EUR
 - [Point of  Aivottomat T-paita](https://omillaanshop.fi/products/aivottomat-t-paita-kopio): The 100% cotton unisex classic tee will help you land a more structured look. It sits nicely, maintains sharp lines around the edges, and goes perfectly with layered streetwear outfits. Plus, it's extra trendy now! • 100% cotton • Sport Grey is 90% cotton, 10% polyester • Ash Grey is 99% cotton, 1% polyester • Heather colors are 50% cotton, 50% polyester • Fabric weight: 5.0–5.3 oz/yd² (170-180 g/m²) • Open-end yarn • Tubular fabric • Taped neck and shoulders • Double seam at sleeves and bottom hem • Blank product sourced from Honduras, Nicaragua, Haiti, Dominican Republic, Bangladesh, Mexico Disclaimers: • Due to the fabric properties, the White color variant may appear off-white rather than bright white. • Dark color speckles throughout the fabric are expected for the color Natural. This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions! • Traceability: - Knitting—Honduras, the Dominican Republic - Dyeing—Honduras, the Dominican Republic - Manufacturing—Nicaragua, Honduras, Haiti, El Salvador, or the Dominican Republic • Contains 0% recycled polyester • Contains 0% dangerous substances Age restrictions: For adults EU Warranty: 2 years Other compliance information: Meets the flammability, lead, cadmium, phthalates and formaldehyde level requirements. In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krs Tampere 33100 Finland .Size guide LENGTH (inches) WIDTH (inches) SLEEVE LENGTH (inches) S 28 18 15 ⅝ M 29 20 17 L 30 22 18 ½ XL 31 24 20 2XL 32 26 21 ½ 3XL 33 28 22 ¾ LENGTH (cm) WIDTH (cm) SLEEVE LENGTH (cm) S 71.1 45.7 39.7 M 73.7 50.8 43.2 L 76.2 55.9 47 XL 78.7 61 50.8 2XL 81.3 66 54.6 3XL 83.8 71.1 58
   Updated: 2026-12-01T14:07:07Z
@@ -660,7 +660,7 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
     Price: 40,00 € EUR
 - [(Point of ) Aivottomat pipo](https://omillaanshop.fi/products/aivottomat-pipo-point-of-): A snug, form-fitting beanie. It's not only a great head-warming piece but a staple accessory in anyone's wardrobe. • 100% Turbo Acrylic • 12″ (30 cm) in length • Hypoallergenic • Unisex style • Hand washable • Blank product sourced from Vietnam, Bangladesh or the Republic of Korea This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions! Age restrictions: For adults EU Warranty: 2 years Other compliance information: Meets the lead, cadmium, phthalates and bisphenols level requirements. In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krs Tampere 33100 Finland .
-  Updated: 2026-12-01T12:53:02Z
+  Updated: 2026-12-10T10:10:40Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -711,7 +711,7 @@
   Availability: Available
   Price: 5,00 € EUR
 - [Kalenteri](https://omillaanshop.fi/products/kalenteri)
-  Updated: 2026-12-01T14:16:44Z
+  Updated: 2026-12-10T08:14:40Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -740,22 +740,22 @@
   Updated: 2025-01-13T19:04:53Z
   Total Products: 0
 - [Taideteokset](https://omillaanshop.fi/collections/taideteokset)
-  Updated: 2026-12-02T12:20:56Z
-  Total Products: 6
+  Updated: 2026-12-04T12:31:17Z
+  Total Products: 5
 - [Taidetuotteet](https://omillaanshop.fi/collections/taidetuotteet)
-  Updated: 2026-12-02T12:20:56Z
-  Total Products: 20
+  Updated: 2026-12-10T12:20:44Z
+  Total Products: 21
 - [Kirja](https://omillaanshop.fi/collections/kirja)
   Updated: 2026-12-02T12:20:56Z
   Total Products: 3
 - [Catalog](https://omillaanshop.fi/collections/all)
-  Updated: 2026-12-02T12:20:56Z
+  Updated: 2026-12-11T12:28:40Z
   Total Products: 55
 - [Omillaan osuuskunnan tuotteet](https://omillaanshop.fi/collections/omillaan-osuuskunnan-tuotteet)
   Updated: 2026-12-01T12:28:07Z
   Total Products: 3
 - [Aivottomat tuotteet](https://omillaanshop.fi/collections/aivottomat-tuotteet): Aivottomat tuotteet tukevat Tamperelaisen punkbändin toimintaa soittimien ja treenikämppän rahoituksessa.
-  Updated: 2026-12-02T12:20:56Z
+  Updated: 2026-12-10T12:20:44Z
   Total Products: 15
 - [Digital Goods VAT Tax](https://omillaanshop.fi/collections/digital-goods-vat-tax)
   Updated: 2025-01-13T19:04:53Z
@@ -806,7 +806,7 @@
 ## Policies
 
 - [Privacy Policy](https://omillaanshop.fi/policies/privacy-policy)
-  Updated: 2026-11-23T09:38:42Z
+  Updated: 2026-12-08T19:32:22Z
 - [Shipping Policy](https://omillaanshop.fi/policies/shipping-policy)
   Updated: 2026-11-04T10:12:23Z
 - [Refund Policy](https://omillaanshop.fi/policies/refund-policy)
