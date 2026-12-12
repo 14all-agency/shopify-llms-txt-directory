@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2025-04-23T15:52:29Z
 - Contact Email: stefano@panamaroute.com
-- Updated At: 2026-12-04T00:58:03.640Z
+- Updated At: 2026-12-12T01:31:47.124Z
 
 ## Products
 
@@ -1011,7 +1011,7 @@
     Availability: Not Available
     Price: 86,00 € EUR
 - [DUKE latte](https://panamaroute.com/products/duke-latte-1): T-shirt manica lunga
-  Updated: 2026-09-14T15:41:23Z
+  Updated: 2026-12-10T20:59:05Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1035,7 +1035,7 @@
     Availability: Not Available
     Price: 75,00 € EUR
 - [DUKE charcoal](https://panamaroute.com/products/duke-charcoal-1): T-shirt manica lunga
-  Updated: 2026-09-14T15:41:23Z
+  Updated: 2026-12-10T20:59:06Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1053,13 +1053,13 @@
     Availability: Available
     Price: 75,00 € EUR
   - [XL](https://panamaroute.com/products/duke-charcoal-1?variant=58670014628104)
-    Availability: Available
+    Availability: Not Available
     Price: 75,00 € EUR
   - [XXL](https://panamaroute.com/products/duke-charcoal-1?variant=58670014660872)
     Availability: Available
     Price: 75,00 € EUR
 - [DUKE blu](https://panamaroute.com/products/duke-blu-copia): T-shirt manica lunga
-  Updated: 2026-09-14T15:41:24Z
+  Updated: 2026-12-10T20:59:15Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1077,7 +1077,7 @@
     Availability: Available
     Price: 75,00 € EUR
   - [XL](https://panamaroute.com/products/duke-blu-copia?variant=58670047363336)
-    Availability: Available
+    Availability: Not Available
     Price: 75,00 € EUR
   - [XXL](https://panamaroute.com/products/duke-blu-copia?variant=58670047396104)
     Availability: Available
@@ -1898,6 +1898,30 @@
   - [XXL](https://panamaroute.com/products/etienne-26-latte-copia?variant=59176835875080)
     Availability: Not Available
     Price: 159,00 € EUR
+- [TOMMY 02 Tabacco](https://panamaroute.com/products/tommy-02-tabacco): Bomber con bottoni
+  Updated: 2026-12-11T22:35:20Z
+  Vendor: Panama Route
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/TOMMY02tabaccoBottoninuovi.jpg?v=1797028188
+  - [XS](https://panamaroute.com/products/tommy-02-tabacco?variant=59899221246216)
+    Availability: Not Available
+    Price: 335,00 € EUR
+  - [S](https://panamaroute.com/products/tommy-02-tabacco?variant=59899221278984)
+    Availability: Available
+    Price: 335,00 € EUR
+  - [M](https://panamaroute.com/products/tommy-02-tabacco?variant=59899221311752)
+    Availability: Available
+    Price: 335,00 € EUR
+  - [L](https://panamaroute.com/products/tommy-02-tabacco?variant=59899221344520)
+    Availability: Available
+    Price: 335,00 € EUR
+  - [XL](https://panamaroute.com/products/tommy-02-tabacco?variant=59899221377288)
+    Availability: Available
+    Price: 335,00 € EUR
+  - [XXL](https://panamaroute.com/products/tommy-02-tabacco?variant=59899221410056)
+    Availability: Not Available
+    Price: 335,00 € EUR
 
 ## Collections
 
@@ -1929,14 +1953,14 @@
   Updated: 2026-07-18T08:57:00Z
   Total Products: 17
 - [Shop](https://panamaroute.com/collections/shop)
-  Updated: 2026-11-21T12:30:02Z
-  Total Products: 115
+  Updated: 2026-12-11T22:35:14Z
+  Total Products: 116
 - [SS 26](https://panamaroute.com/collections/spring-summer-26)
-  Updated: 2026-10-16T11:30:50Z
+  Updated: 2026-12-11T12:44:54Z
   Total Products: 55
 - [FW26/27](https://panamaroute.com/collections/fw26-27)
-  Updated: 2026-11-21T12:30:02Z
-  Total Products: 23
+  Updated: 2026-12-11T22:35:14Z
+  Total Products: 24
 
 ## Store Pages
 
@@ -1954,7 +1978,7 @@
 ## Policies
 
 - [Privacy Policy](https://panamaroute.com/policies/privacy-policy)
-  Updated: 2026-11-26T14:33:10Z
+  Updated: 2026-12-09T07:17:21Z
 - [Shipping Policy](https://panamaroute.com/policies/shipping-policy)
   Updated: 2026-11-05T04:44:36Z
 - [Refund Policy](https://panamaroute.com/policies/refund-policy)
