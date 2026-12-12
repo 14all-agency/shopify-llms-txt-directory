@@ -6,30 +6,19 @@
 - Timezone: America/New_York
 - Created At: 2021-12-14T17:53:45Z
 - Contact Email: info@rugbranch.com
-- Updated At: 2026-12-05T00:52:07.118Z
+- Updated At: 2026-12-12T01:02:58.467Z
 
 ## Products
 
 - [Elaris Abstract Contemporary Beige and Blue Indoor Rug | Rug Branch](https://www.rugbranch.com/products/elaris-abstract-beige-indoor-rug-and-runner): Elaris is a beige and blue abstract runner that suits a hallway, kitchen or entryway. Free shipping on orders over $50, and easy returns within 30 days.
-  Updated: 2026-11-29T14:03:15Z
+  Updated: 2026-12-07T21:52:35Z
   Vendor: Rug Branch
   Product Type: Area Rugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/products/Amalfi-Collection-Modern-Abstract-Area-Rug-Runner-Beige_5-247102.jpg?v=1741927097
-  - [10' x 13'](https://www.rugbranch.com/products/elaris-abstract-beige-indoor-rug-and-runner?variant=40976955015191)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/products/Amalfi-Collection-Modern-Abstract-Area-Rug-Runner-Beige_5-247102.jpg?v=1741927097
-    Price: $889.29 CAD
-  - [2' x 2'](https://www.rugbranch.com/products/elaris-abstract-beige-indoor-rug-and-runner?variant=42114370174999)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/VI1571BG_area_1.jpg?v=1768889389
-    Price: $44.39 CAD
-  - [2' x 3'](https://www.rugbranch.com/products/elaris-abstract-beige-indoor-rug-and-runner?variant=42114370306071)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/VI1571BG_area_1.jpg?v=1768889389
-    Price: $52.19 CAD
+  Price: $578.04 CAD
 - [Zola Abstract Wave Contemporary Beige and Blue Indoor Rug | Rug Branch](https://www.rugbranch.com/products/zola-abstract-wave-contemporary-beige-indoor-rug-and-runner): Zola is a beige and blue abstract runner that suits a hallway, kitchen or entryway. Free shipping on orders over $50, and easy returns within 30 days.
-  Updated: 2026-12-04T14:56:54Z
+  Updated: 2026-12-08T00:05:07Z
   Vendor: Rug Branch
   Product Type: Area Rugs
   Availability: Available
@@ -55,7 +44,7 @@
     Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2917ML_10.png?v=1791480829
     Price: $38.49 CAD
 - [Ziya Abstract Contemporary Yellow and Blue Rug](https://www.rugbranch.com/products/ziya-distressed-contemporary-yellow-indoor-rug-and-runner): Shop the Ziya abstract contemporary rug in yellow and blue. Check the actual size shown under Size before you order.
-  Updated: 2026-12-04T14:56:49Z
+  Updated: 2026-12-11T22:26:11Z
   Vendor: Rug Branch
   Product Type: Area Rugs
   Availability: Available
@@ -73,7 +62,7 @@
     Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2916ML_9.png?v=1791480498
     Price: $85.86 CAD
   - [5' x 8'](https://www.rugbranch.com/products/ziya-distressed-contemporary-yellow-indoor-rug-and-runner?variant=40976819716119)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2916ML_2_d8650a2f-3dda-4da0-a679-8e1befac3c02.png?v=1794293015
     Price: $167.74 CAD
   - [2' x 5'](https://www.rugbranch.com/products/ziya-distressed-contemporary-yellow-indoor-rug-and-runner?variant=40976953638935)
@@ -161,7 +150,7 @@
     Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2916ML_10.png?v=1791480498
     Price: $57.59 CAD
 - [Zora Abstract Contemporary Purple and Orange Indoor Rug | Rug Branch](https://www.rugbranch.com/products/zora-abstract-purple-indoor-rug-and-runner): Zora is a purple and orange abstract runner that suits a hallway, kitchen or entryway. Free shipping on orders over $50, and easy returns within 30 days.
-  Updated: 2026-12-04T14:56:24Z
+  Updated: 2026-12-10T23:16:11Z
   Vendor: Rug Branch
   Product Type: Area Rugs
   Availability: Available
@@ -206,43 +195,21 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2915ML_2.png?v=1791480657
     Price: $459.99 CAD
-- [Solana Boho Contemporary Pink and Blue Indoor Rug | Rug Branch](https://www.rugbranch.com/products/solana-boho-pink-and-blue-indoor-rug-and-runner): Solana is a pink and blue boho runner that suits a hallway, kitchen or entryway. Free shipping on orders over $50, and easy returns within 30 days.
-  Updated: 2026-12-04T14:57:13Z
-  Vendor: Rug Branch
-  Product Type: Area Rugs
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2914ML_1.jpg?v=1791480289
-  - [2' x 4'](https://www.rugbranch.com/products/solana-boho-pink-and-blue-indoor-rug-and-runner?variant=39911456735255)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2914ML_10.png?v=1791480291
-    Price: $41.39 CAD
-  - [2' x 10'](https://www.rugbranch.com/products/solana-boho-pink-and-blue-indoor-rug-and-runner?variant=40543128256535)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2914ML_9.png?v=1791480292
-    Price: $78.49 CAD
-  - [2' x 5'](https://www.rugbranch.com/products/solana-boho-pink-and-blue-indoor-rug-and-runner?variant=40543129829399)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2914ML_10.png?v=1791480291
-    Price: $44.69 CAD
-  - [2' x 8'](https://www.rugbranch.com/products/solana-boho-pink-and-blue-indoor-rug-and-runner?variant=40543130615831)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0556/4324/2519/files/SP2914ML_9.png?v=1791480292
-    Price: $68.69 CAD
-[List Continued](https://www.rugbranch.com/a/llms-agent/llms.txt?shop=rug-branch-retail.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2NjQyMjAwOTAzNzAzLCJsYXN0X3ZhbHVlIjoiNjY0MjIwMDkwMzcwMyJ9)
+[List Continued](https://www.rugbranch.com/a/llms-agent/llms.txt?shop=rug-branch-retail.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2NjQyMjAwODM4MTY3LCJsYXN0X3ZhbHVlIjoiNjY0MjIwMDgzODE2NyJ9)
 
 ## Collections
 
 - [All Rugs](https://www.rugbranch.com/collections/all-rugs): Shop area rugs for Canada and the US in sizes from small mats to 9x12 and larger. Contemporary, geometric, traditional, kids and runner rugs.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 1838
+  Updated: 2026-12-11T21:44:31Z
+  Total Products: 1841
 - [Vogue Collection](https://www.rugbranch.com/collections/vogue-collection): The Vogue collection: indoor area rugs, in grey, beige, blue and red. Check the actual size shown under Size on each rug.
-  Updated: 2026-12-03T05:18:45Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 16
 - [Silvia Collection](https://www.rugbranch.com/collections/silvia-collection): The Silvia collection: indoor area rugs in abstract and contemporary designs, in grey, beige and blue. Sizes include 2x10, 2x13, 2x15, 2x20 and 2x8.
   Updated: 2026-11-27T12:15:33Z
   Total Products: 5
 - [Havana Collection](https://www.rugbranch.com/collections/havana-collection): The Havana collection: indoor area rugs in contemporary, abstract and mosaic designs, in blue, grey, brown and beige. Sizes include 2x3, 2x8, 4x6 and 8x10.
-  Updated: 2026-12-03T05:19:21Z
+  Updated: 2026-12-07T21:51:12Z
   Total Products: 13
 - [Nova Collection](https://www.rugbranch.com/collections/nova-collection): The Nova collection: indoor area rugs in contemporary, geometric and abstract designs, in grey, blue, black and red. Sizes include 4x6, 5x7, 6x9 and 8x10.
   Updated: 2026-11-06T23:50:04Z
@@ -251,10 +218,10 @@
   Updated: 2026-11-24T15:02:18Z
   Total Products: 6
 - [Majestic Collection](https://www.rugbranch.com/collections/majestic-collection): Shop the Majestic collection of Persian medallion area rugs in cream, beige and black, in elegant, timeless designs.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 20
 - [Capri Collection](https://www.rugbranch.com/collections/capri-collection): The Capri collection: indoor area rugs in contemporary, abstract and geometric designs, in grey, red and beige. Sizes include 6x9.
-  Updated: 2026-11-26T13:34:00Z
+  Updated: 2026-12-07T21:51:10Z
   Total Products: 7
 - [Sardini Collection](https://www.rugbranch.com/collections/sardini-collection): The Sardini collection: indoor area rugs in contemporary, abstract and geometric designs, in grey, red, beige and brown. Sizes include 4x6 and 6x9.
   Updated: 2026-11-26T13:34:00Z
@@ -278,46 +245,46 @@
   Updated: 2026-11-26T13:34:00Z
   Total Products: 15
 - [Montage Collection](https://www.rugbranch.com/collections/montage-collection): Shop the Montage collection of indoor area rugs and runners in abstract and geometric contemporary designs. Check the size shown on each rug before you order.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-08T12:14:49Z
   Total Products: 21
 - [Vista Collection](https://www.rugbranch.com/collections/vista-collection): The Vista collection: indoor area rugs in contemporary, boho and abstract designs, in beige, rust, blue and grey. Sizes include 3x5 and 5x8.
   Updated: 2026-12-02T01:33:07Z
   Total Products: 12
 - [Amalfi Collection](https://www.rugbranch.com/collections/amalfi-collection): The Amalfi collection: indoor area rugs in abstract and contemporary designs, in beige and blue. Sizes include 10x13, 2x10, 2x12, 2x13 and 2x15.
-  Updated: 2026-11-26T13:34:00Z
+  Updated: 2026-12-07T21:52:37Z
   Total Products: 5
 - [Non-Slip Rug Pads](https://www.rugbranch.com/collections/rug-pad): Shop non slip rug pads for area rugs and runners in Canada. Choose a Premium or Supreme PVC pad in sizes from 2x4 to 9x12 to keep your rug in place.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 2
 - [Emir Collection](https://www.rugbranch.com/collections/emir-collection): The Emir collection: Persian floral and abstract area rugs in blue, gold and brown. Check the actual size shown under Size on each rug.
-  Updated: 2026-12-03T05:19:19Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 11
 - [Transitional Rugs](https://www.rugbranch.com/collections/transitional-rugs): Shop transitional rugs that blend traditional patterns with modern colours and simpler lines, for rooms that mix classic and contemporary furniture.
-  Updated: 2026-12-03T05:19:21Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 38
 - [Traditional Rugs](https://www.rugbranch.com/collections/traditional-rugs): Traditional area rugs in Persian medallion, Oriental and Bokhara designs, in red, beige, black, green and cream. Runners to large room sizes.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 333
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 336
 - [Contemporary Rugs](https://www.rugbranch.com/collections/contemporary-rugs): Contemporary area rugs in abstract, geometric and tonal designs, in blue, grey, beige and more. Runners to 8x11 room sizes, in polypropylene and polyester.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 266
 - [Shaggy and Plush Rugs](https://www.rugbranch.com/collections/shaggy-rugs): Shag and plush area rugs in white, beige, grey and brown. Polyester in sizes from 3x5 to 8x11 for bedrooms and living rooms.
-  Updated: 2026-11-21T05:18:58Z
+  Updated: 2026-12-08T12:14:49Z
   Total Products: 18
 - [Outdoor Rugs](https://www.rugbranch.com/collections/outdoor-rugs): Rugs for a patio, porch or sunroom, in geometric, striped and bordered designs. Some are made for outdoor use, so check each product page.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 181
 - [Geometric Rugs](https://www.rugbranch.com/collections/geometric-rugs): Geometric area rugs with checkered, striped, chevron and mosaic patterns, in sizes from 2x3 to 9x12. Choose your size on each product page.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T21:44:31Z
   Total Products: 403
 - [Bohemian Rugs](https://www.rugbranch.com/collections/bohemian-rugs): Shop bohemian and boho area rugs with layered patterns and relaxed colours for living rooms, bedrooms and entryways.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 90
 - [Best Sellers](https://www.rugbranch.com/collections/best-sellers): Browse the best  rugs customers buy most often, in modern, traditional and transitional designs for every room.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 1750
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 64
 - [Type: Runner Rugs](https://www.rugbranch.com/collections/runner-rugs): Runner rugs for hallways, kitchens and entryways, plus rug pads. Check the actual length shown under Size on each rug.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 4
 - [Melo Collection](https://www.rugbranch.com/collections/melo-collection): The Melo collection: indoor area rugs in contemporary, abstract and geometric designs, in beige, brown, blue and grey. Sizes include 5x8 and 9x12.
   Updated: 2026-12-03T05:19:17Z
@@ -329,41 +296,41 @@
   Updated: 2026-12-03T05:19:21Z
   Total Products: 15
 - [Mats](https://www.rugbranch.com/collections/doormats): Doormats and small rugs for a front door, a kitchen sink or a bathroom. Check the actual size shown under Size on each rug.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 140
 - [Rug Runners](https://www.rugbranch.com/collections/rug-runners): Shop runner rugs in Canada for hallways, kitchens and entryways, in lengths from 2x3 to 2x20 and matching room sizes. Choose your width and length.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 244
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 204
 - [3'x5' Rugs](https://www.rugbranch.com/collections/3x5-area-rugs): Shop 3x5 rugs for an entryway, a bathroom, a desk area or the front of a sink. Check the actual size before you order.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 116
 - [4'x6' Rugs](https://www.rugbranch.com/collections/4x6-area-rug): Shop 4x6 rugs for a bedside, a reading nook, an entryway or a small room, in many styles. Check the actual size before you order.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 656
 - [5'x7' Rugs](https://www.rugbranch.com/collections/5x7-rugs): Shop 5x7 area rugs and 5x8 rugs for bedrooms, small living rooms and home offices, in contemporary, traditional and boho designs from Rug Branch.
-  Updated: 2026-12-04T14:01:51Z
+  Updated: 2026-12-11T21:44:31Z
   Total Products: 1291
 - [6'x9' Rugs](https://www.rugbranch.com/collections/6x9-area-rug): Shop 6x9 rugs for bedrooms, small living rooms and dining areas, in contemporary, traditional and boho designs. Check the actual size first.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 896
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 898
 - [8'x11' Rugs](https://www.rugbranch.com/collections/8x11-rugs): Shop 8x11 area rugs in contemporary, geometric, modern and traditional designs, in beige, grey, cream and blue. Polypropylene and polyester.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 315
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 313
 - [Large Area Rugs](https://www.rugbranch.com/collections/9x12-area-rug-larger): Shop large area rugs in 9x12, 10x13, 10x14 and bigger for living rooms, open plan spaces and dining rooms. Check the actual size before you order.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 971
+  Updated: 2026-12-11T21:44:31Z
+  Total Products: 972
 - [Hand-Tufted Rugs](https://www.rugbranch.com/collections/hand-tufted): Shop hand tufted rugs in checkered, tonal and abstract designs, in 5x8 and 8x11 sizes.
-  Updated: 2026-12-03T05:19:17Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 9
 - [Machine Washable Rugs](https://www.rugbranch.com/collections/machine-washable-rugs): Shop machine washable area rugs in Canada in traditional, vintage floral and abstract designs, in stock in 5x8. Wash at home following the care label.
-  Updated: 2026-12-03T05:19:19Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 11
 - [Farmhouse Rugs](https://www.rugbranch.com/collections/farmhouse-rugs): Shop farmhouse rugs in neutral cream, grey and brown with a relaxed vintage style look, for rustic and country style rooms.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 141
 - [Persian Rugs](https://www.rugbranch.com/collections/persian-rugs): Shop Persian style rugs with medallion patterns in cream, beige, blue and red for living rooms, dining rooms and entryways.
-  Updated: 2026-10-21T03:49:44Z
-  Total Products: 61
+  Updated: 2026-12-08T20:11:15Z
+  Total Products: 63
 - [Moroccan Rugs](https://www.rugbranch.com/collections/moroccan-rugs): Shop Moroccan style rugs with trellis, diamond and lattice patterns in cream, beige and grey for modern and relaxed rooms.
   Updated: 2026-12-03T12:22:31Z
   Total Products: 18
@@ -371,50 +338,50 @@
   Updated: 2026-10-20T04:39:53Z
   Total Products: 0
 - [Kids Rugs](https://www.rugbranch.com/collections/kids-rugs): Kids rugs and play rugs for playrooms, nurseries and bedrooms, in sizes from small 2x4 rugs to 8x11 room sizes, in polyester and polypropylene.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 78
 - [Abstract Rugs](https://www.rugbranch.com/collections/abstract-rugs): Shop abstract area rugs with shapes, lines and artistic patterns in neutral and bold colours for modern living rooms, bedrooms and offices.
-  Updated: 2026-12-04T14:01:51Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 444
 - [Solid Coloured Rugs](https://www.rugbranch.com/collections/plain-rugs): Shop solid colour and tonal area rugs that suit any decor style, in a range of colours and sizes.
-  Updated: 2026-12-02T01:33:08Z
+  Updated: 2026-12-08T12:14:49Z
   Total Products: 366
 - [Coastal Rugs](https://www.rugbranch.com/collections/coastal-rugs): Shop coastal area rugs in light blue, grey and white with a relaxed, beach inspired look, in various styles and sizes.
-  Updated: 2026-12-03T05:18:48Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 30
 - [Modern Rugs](https://www.rugbranch.com/collections/modern-rugs): Discover modern rugs with bold patterns, clean lines and contemporary designs for living rooms, bedrooms and modern spaces.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 616
 - [Floral Rugs](https://www.rugbranch.com/collections/floral-rugs): Shop floral area rugs in traditional and modern patterns, from large bold blooms to small quiet florals, for living rooms and bedrooms.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 110
+  Updated: 2026-12-07T19:09:51Z
+  Total Products: 111
 - [Vintage Rugs](https://www.rugbranch.com/collections/vintage-rugs): Shop vintage style area rugs with classic oriental and traditional patterns in muted colours, in various sizes.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-11T09:39:31Z
   Total Products: 264
 - [Yellow / Orange Rugs](https://www.rugbranch.com/collections/yellow-orange-rugs): Shop yellow and orange area rugs in modern, boho and traditional designs. Add a warm, bold colour to a living room, dining room or kids room.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 257
 - [Red / Burgundy Rugs](https://www.rugbranch.com/collections/red-burgundy-rugs): Shop red and burgundy area rugs in traditional, vintage style and modern designs, in several sizes, for living rooms, dining rooms and entryways.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 223
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 224
 - [Multi-Coloured Rugs](https://www.rugbranch.com/collections/multi-colored-rugs): Shop multi colored and colorful area rugs in boho, modern and eclectic patterns. Check the actual size shown under Size on each rug.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-07T21:51:15Z
   Total Products: 77
 - [Pink / Purple Rugs](https://www.rugbranch.com/collections/pink-purple-rugs): Shop pink and purple area rugs for kids rooms, bedrooms and modern living rooms, in plain, patterned and kids designs.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-09T12:17:13Z
   Total Products: 217
 - [Beige / Taupe Rugs](https://www.rugbranch.com/collections/beige-and-taupe): Explore beige and taupe rugs in neutral tones for modern and classic spaces, in styles that suit every room in your home.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 821
 - [Blue / Navy Rugs](https://www.rugbranch.com/collections/blue-navy-rugs): Blue and navy area rugs in geometric, floral, mosaic and medallion designs. Runner lengths to large room sizes, mostly polypropylene.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 630
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 631
 - [Grey Rugs](https://www.rugbranch.com/collections/grey-rugs): Shop grey area rugs in contemporary, minimalist and industrial styles, in several sizes and patterns, for living rooms and bedrooms.
-  Updated: 2026-12-04T14:01:51Z
+  Updated: 2026-12-11T21:44:31Z
   Total Products: 952
 - [Green Rugs](https://www.rugbranch.com/collections/green-rugs): Green area rugs in modern, abstract and botanical designs, from 3x5 accent rugs to 8x11 room sizes and rounds, in polypropylene and polyester.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 195
+  Updated: 2026-12-10T12:14:36Z
+  Total Products: 196
 - [Rug Runners on ](https://www.rugbranch.com/collections/rug-runners-on-): Rug Runners on 
   Updated: 2026-10-20T04:39:54Z
   Total Products: 0
@@ -422,31 +389,31 @@
   Updated: 2026-10-20T04:39:54Z
   Total Products: 0
 - [Large Table Rugs (8 seats)](https://www.rugbranch.com/collections/large-table-8-seats): For a dining table that seats eight, choose a 9x12 or larger so the chairs stay on the rug when pulled out. Check the actual size before you order.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 998
+  Updated: 2026-12-11T21:44:31Z
+  Total Products: 999
 - [Medium Table Rugs (6 seats)](https://www.rugbranch.com/collections/medium-table-6-seats): For a dining table that seats six, an 8x10 keeps the chairs on the rug when pulled out. Check the actual size before you order.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 1334
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 1335
 - [Small Table Rugs (4 seats)](https://www.rugbranch.com/collections/small-table-4-seats): For a dining table that seats four, a 6x9 keeps the chairs on the rug when pulled out. Check the actual size before you order.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 896
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 898
 - [King Bed Rugs](https://www.rugbranch.com/collections/king-bed): Shop rugs for a king bed: a 9x12 is the usual size, and an 8x10 fits a smaller room. Check the actual size before you order.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 998
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 999
 - [Queen Bed Rugs](https://www.rugbranch.com/collections/queen-bed): Shop rugs for a queen bed: an 8x10 is the usual size, and a 6x9 works under the lower two thirds of the bed. Check the actual size before you order.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 1334
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 1335
 - [Full Bed Rugs](https://www.rugbranch.com/collections/full-bed-rugs): Shop rugs for a full bed: a 6x9 is the usual size, and a 5x8 fits a small room. Check the actual size before you order.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 896
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 898
 - [Twin Bed Rugs](https://www.rugbranch.com/collections/twin-bed-rugs): Shop rugs for a twin bed: a 5x8 is the usual size, and a 4x6 works beside the bed. Check the actual size before you order.
-  Updated: 2026-12-04T14:01:51Z
+  Updated: 2026-12-11T21:44:32Z
   Total Products: 1291
 - [New Arrivals](https://www.rugbranch.com/collections/new-arrivals): Browse the newest rugs, from modern designs to timeless classics, for every room in your home.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 6
 - [Shop By Style](https://www.rugbranch.com/collections/shop-by-style): Browse area rugs by style: modern, contemporary, traditional, bohemian, farmhouse, floral, geometric and more. Pick the look that suits your room.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 497
 - [Alfombra Collection](https://www.rugbranch.com/collections/alfombra): The Alfombra collection: indoor area rugs, in beige, grey and cream. Check the actual size shown under Size on each rug.
   Updated: 2026-11-30T12:17:40Z
@@ -455,7 +422,7 @@
   Updated: 2026-11-06T23:47:23Z
   Total Products: 5
 - [Astra Collection](https://www.rugbranch.com/collections/astra): The Astra collection: indoor area rugs, in beige, cream and grey. Check the actual size shown under Size on each rug.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-09T12:17:13Z
   Total Products: 14
 - [Atlas Collection](https://www.rugbranch.com/collections/atlas): The Atlas collection: indoor area rugs in medallion, traditional and abstract designs, in grey, beige, ivory and brown. Sizes include 8x11, 4x6 and 5x8.
   Updated: 2026-12-01T20:54:01Z
@@ -467,13 +434,13 @@
   Updated: 2026-12-01T20:54:01Z
   Total Products: 17
 - [Casa Collection](https://www.rugbranch.com/collections/casa): The Casa collection: indoor area rugs in modern, boho and contemporary designs, in cream, beige and grey. Sizes include 2x8 and 4x6.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 11
 - [Domus Collection](https://www.rugbranch.com/collections/domus-collection): The Domus collection: indoor area rugs in modern, abstract and striped designs, in cream, black and green. Sizes include 4x6, 5x8 and 8x11.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 9
 - [Eclipse Collection](https://www.rugbranch.com/collections/eclipse-collection): The Eclipse collection: indoor area rugs, in beige, brown, cream and black. Sizes include 4x6, 5x8, 6x9 and 8x11.
-  Updated: 2026-12-03T05:19:21Z
+  Updated: 2026-12-07T21:51:15Z
   Total Products: 16
 - [Jute Rugs](https://www.rugbranch.com/collections/jute-rugs): Explore Rug Branch's natural jute rug collection. Featuring braided, woven, and patterned designs, our eco-friendly rugs add texture and warmth to any room. Shop now for free shipping across North America!
   Updated: 2026-10-21T01:45:49Z
@@ -482,10 +449,10 @@
   Updated: 2026-11-06T23:54:07Z
   Total Products: 6
 - [Kids Soft Steps Playtime Collection](https://www.rugbranch.com/collections/kids-soft-steps-playtime-collection): Kids area rugs with rainbow, road map and castle themes for bedrooms, nurseries and playrooms. Check the actual size shown under Size on each rug.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 69
 - [Maise Collection](https://www.rugbranch.com/collections/maise-collection): The Maise collection: indoor area rugs, in beige, cream, brown and blue. Sizes include 2x10, 2x8, 4x6 and 8x10.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 12
 - [Maison Collection](https://www.rugbranch.com/collections/maison-collection): The Maison collection: indoor area rugs in contemporary and geometric designs, in beige, cream and grey. Sizes include 6x9 and 8x11.
   Updated: 2026-11-06T23:55:09Z
@@ -497,142 +464,142 @@
   Updated: 2026-12-01T20:54:02Z
   Total Products: 21
 - [Premium Rug Pad](https://www.rugbranch.com/collections/premium-rug-pad): A non slip rug pad that keeps a rug flat and in place. Compare the sizes on the product page with your rug.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 1
 - [Supreme Rug Pad](https://www.rugbranch.com/collections/supreme-rug-pad): A non slip rug pad that keeps a rug flat and in place. Compare the sizes on the product page with your rug.
   Updated: 2026-10-21T03:49:45Z
   Total Products: 1
-- [Cyber Week Deals](https://www.rugbranch.com/collections/deals-of-the-week): Shop Cyber Week deals: a selection of area rugs and runners at reduced prices, until December 6. Rugs marked Final  can't be returned.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 44
+- [Holiday Deals](https://www.rugbranch.com/collections/deals-of-the-week): Shop holiday deals: a selection of rugs and runners at reduced prices. Rugs marked Final  can't be returned.
+  Updated: 2026-12-10T12:14:36Z
+  Total Products: 51
 - [Best  Products](https://www.rugbranch.com/collections/best--products)
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 2136
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 2139
 - [Newest Products](https://www.rugbranch.com/collections/newest-products)
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 2136
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 2139
 - [Earthy & Natural Tones](https://www.rugbranch.com/collections/earthy-and-natural-tone-rugs): Shop natural tone rugs in beige, tan, brown and olive, with earthy textures and neutral tones. Add warmth to a living room or bedroom.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 158
 - [Minimalist Rugs](https://www.rugbranch.com/collections/minimalist-rugs): Shop minimalist rugs with understated patterns and a calm colour palette for a clean, cohesive look in a living room, bedroom or office.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 42
 - [Mid-Century Modern Rugs](https://www.rugbranch.com/collections/mid-century-modern-rugs): Shop mid century modern rugs with bold geometric patterns and warm colours such as mustard, rust and olive, for rooms with wood furniture.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-05T12:18:00Z
   Total Products: 41
 - [Animal Print Rugs](https://www.rugbranch.com/collections/animal-print-rugs): Shop animal print area rugs in bold patterns for living rooms, bedrooms and entryways. Check the actual size before you order.
-  Updated: 2026-12-03T05:19:18Z
+  Updated: 2026-12-08T12:14:49Z
   Total Products: 7
 - [Rustic Rugs](https://www.rugbranch.com/collections/rustic-rugs): Shop rustic area rugs in earthy colours such as rust, brown, cream and olive, for cabins, farmhouse rooms and rooms with wood and stone.
-  Updated: 2026-12-02T12:19:35Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 35
 - [Round Rugs](https://www.rugbranch.com/collections/round-rugs): Shop round rugs in 5 ft and 8 ft sizes for entryways, bedrooms, reading corners and round dining tables. Check the actual size before you order.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 14
-- [Handmade Rugs](https://www.rugbranch.com/collections/one-of-a-kind): Shop handmade, one of a kind rugs at Rug Branch, including a handmade kilim with multicolour stripes. Check the product page for its size and details.
-  Updated: 2026-11-08T00:44:10Z
-  Total Products: 61
+- [Handmade Rugs](https://www.rugbranch.com/collections/one-of-a-kind): Shop handmade, one of a kind rugs at Rug Branch: hand-knotted Kashan and Choobi designs in wool and silk, plus a striped kilim. Sizes 6' x 9' to 9' x 12'.
+  Updated: 2026-12-09T21:43:57Z
+  Total Products: 64
 - [Living Room Tables](https://www.rugbranch.com/collections/living-room-tables): Living Room Tables
   Updated: 2026-10-20T04:39:57Z
   Total Products: 0
 - [Regular (not on )](https://www.rugbranch.com/collections/regular-not-on-)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 146
 - [Shop By Size](https://www.rugbranch.com/collections/shop-area-rugs-by-size): Shop area rugs by size, from small 2x3 accent rugs to 9x12, extra large and round sizes. Find the size that fits your room.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 683
 - [Shop by Colour](https://www.rugbranch.com/collections/shop-by-color): Shop area rugs by colour: beige, grey, blue, green, red, yellow, orange, pink and multi colored. Find the rug that suits your room.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 698
 - [Shop By Room](https://www.rugbranch.com/collections/shop-by-room): Shop area rugs by room: living room, kitchen, nursery, playroom and entryway. Find the right rug for your layout and furniture.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 634
 - [White & Cream Rugs](https://www.rugbranch.com/collections/ivory-cream-rugs): Shop ivory and cream area rugs in neutral tones for modern, classic and boho rooms, in various sizes and patterns.
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 1093
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 1096
 - [Black Rugs](https://www.rugbranch.com/collections/black-rugs): Shop black area rugs in modern, contemporary and minimalist designs, in several sizes. Add contrast to a living room, entryway or office.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 303
+  Updated: 2026-12-11T09:39:31Z
+  Total Products: 304
 - [Rust / Terracotta Rugs](https://www.rugbranch.com/collections/rust-terracotta-rugs): Terracotta and rust area rugs in warm, earthy tones for boho, southwestern and modern rooms, in sizes from 3x5 to 8x11.
-  Updated: 2026-12-02T12:19:35Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 36
 - [Hogar](https://www.rugbranch.com/collections/hogar): The Hogar collection: indoor area rugs, in beige, grey, brown and cream. Check the actual size shown under Size on each rug.
   Updated: 2026-11-30T12:17:40Z
   Total Products: 9
 - [All Products](https://www.rugbranch.com/collections/all-products)
-  Updated: 2026-12-04T14:01:51Z
-  Total Products: 2136
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 2139
 - [Modern Abstract Rugs](https://www.rugbranch.com/collections/modern-abstract-rugs): Shop modern abstract rugs with artistic patterns, neutral tones and contemporary designs for a living room, bedroom or condo.
-  Updated: 2026-12-04T14:01:51Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 781
 - [Moroccan and Boho Rugs](https://www.rugbranch.com/collections/moroccan-and-boho-rugs): Shop Moroccan and boho rugs with Berber inspired patterns and neutral tones. Create a relaxed, stylish look in any room.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 106
 - [Traditional and Vintage Style Rugs](https://www.rugbranch.com/collections/traditional-vintage-and-distressed-rugs): Shop traditional and vintage style rugs with Persian inspired patterns and muted tones. Add warmth and character to a living room, dining room or bedroom.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 335
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 338
 - [2' x 6' Runner Rugs](https://www.rugbranch.com/collections/2x6-runner-rugs): Shop 2x6 runner rugs for a short hallway, a galley kitchen or a bedside. Check the actual size shown under Size on each rug.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 134
 - [2' x 7' Runner Rugs](https://www.rugbranch.com/collections/2x7-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 32
 - [2' x 8' Runner Rugs](https://www.rugbranch.com/collections/2x8-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 257
 - [2' x 9' Runner Rugs](https://www.rugbranch.com/collections/2x9-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 22
 - [2' x 10' Runner Rugs](https://www.rugbranch.com/collections/2x10-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 77
 - [2' x 11' Runner Rugs](https://www.rugbranch.com/collections/2x11-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 22
 - [2' x 12' Runner Rugs](https://www.rugbranch.com/collections/2x12-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 27
 - [2' x 13' Runner Rugs](https://www.rugbranch.com/collections/2x13-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 55
 - [2' x 14' Runner Rugs](https://www.rugbranch.com/collections/2x14-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 20
 - [Discounted Items](https://www.rugbranch.com/collections/discounted-items)
-  Updated: 2026-12-04T14:01:52Z
-  Total Products: 2110
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 2113
 - [2' x 15' Runner Rugs](https://www.rugbranch.com/collections/2x5-runner-rugs)
-  Updated: 2026-12-04T14:01:52Z
+  Updated: 2026-12-11T21:44:32Z
   Total Products: 282
 - [2' x 16' Runner Rugs](https://www.rugbranch.com/collections/2x16-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 29
 - [2' x 17' Runner Rugs](https://www.rugbranch.com/collections/2x17-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 17
 - [2' x 18' Runner Rugs](https://www.rugbranch.com/collections/2x18-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 50
 - [2' x 19' Runner Rugs](https://www.rugbranch.com/collections/2x19-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 18
 - [2' x 20' Runner Rugs](https://www.rugbranch.com/collections/2x20-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 51
 - [2' x 25' Runner Rugs](https://www.rugbranch.com/collections/2x25-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 15
 - [2' x 30' Runner Rugs](https://www.rugbranch.com/collections/2x30-runner-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 14
 - [Rug Branch x Maya Hand Tufted Collection](https://www.rugbranch.com/collections/maya-collection): Designed in house and hand tufted in India by our skilled artisans, this collection blends premium materials with exceptional craftsmanship and a soft, luxurious feel. Quantities are limited and once sold out, restocking is not . Secure yours before it is gone.
-  Updated: 2026-12-03T05:19:17Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 9
 - [New Arrivals (Copy)](https://www.rugbranch.com/collections/new-arrivals-copy): Browse the newest rugs at Rug Branch featuring modern designs and timeless classics. Find fresh styles and premium quality rugs for every room in your home.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-09T21:49:29Z
   Total Products: 225
 - [New Arrivals (Copy)](https://www.rugbranch.com/collections/new-arrivals-copy-1): Browse the newest rugs at Rug Branch featuring modern designs and timeless classics. Find fresh styles and premium quality rugs for every room in your home.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-09T21:49:29Z
   Total Products: 225
 - [Sheet Sets](https://www.rugbranch.com/collections/bedsheets): Shop sheet sets in cotton and French linen, in twin to king sizes. Check the product page for the material and the colours.
   Updated: 2026-11-13T17:08:28Z
@@ -656,7 +623,7 @@
   Updated: 2026-12-04T12:36:44Z
   Total Products: 156
 - [Stair Treads](https://www.rugbranch.com/collections/stair-treads)
-  Updated: 2026-12-01T23:48:41Z
+  Updated: 2026-12-10T21:30:08Z
   Total Products: 126
 - [Exclusively Pre-Order](https://www.rugbranch.com/collections/exclusively-pre-order)
   Updated: 2026-11-17T16:50:52Z
@@ -665,101 +632,104 @@
   Updated: 2026-11-17T16:50:52Z
   Total Products: 0
 - [ Eligible: Full Price Items (hidden)](https://www.rugbranch.com/collections/-eligible-full-price-items-hidden)
-  Updated: 2026-12-04T14:01:52Z
-  Total Products: 1948
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 1944
 - [8'x10' Rugs](https://www.rugbranch.com/collections/8x10-rugs): Shop 8x10 area rugs in contemporary, geometric, abstract and traditional designs, in cream, beige, grey and blue. Polyester and polypropylene.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-06T12:16:41Z
   Total Products: 56
-- [Nursery Rugs](https://www.rugbranch.com/collections/nursery-rugs): Shop nursery rugs in calm cream, pink and pastel rainbow designs with stars, daisies and safari animals. Sized for cribs, rocking chairs and play areas.
-  Updated: 2026-12-04T12:36:44Z
+- [Nursery Rugs](https://www.rugbranch.com/collections/nursery-rugs): Shop nursery rugs in Canada: calm cream, pink and pastel designs with rainbows, stars, daisies and safari animals, sized for the crib, rocker and play area.
+  Updated: 2026-12-10T07:07:55Z
   Total Products: 16
 - [Playroom Rugs](https://www.rugbranch.com/collections/playroom-rugs): Shop playroom rugs for kids and toddlers in rainbow, unicorn, airplane, safari and road map designs. Large and small sizes for floor play.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 21
 - [Girls' Rugs](https://www.rugbranch.com/collections/girls-rugs): Shop girls' rugs in pink, cream and purple, with rainbows, unicorns and daisies. Bedroom and playroom rugs in sizes from small to large.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-09T12:17:13Z
   Total Products: 7
 - [Boys' Rugs](https://www.rugbranch.com/collections/boys-rugs): Shop boys' rugs with airplanes, cars and trucks, road maps and blue rainbow designs. Bedroom and playroom rugs in sizes from small to large.
-  Updated: 2026-12-03T12:22:31Z
+  Updated: 2026-12-10T12:14:36Z
   Total Products: 6
 - [Rainbow Rugs for Kids](https://www.rugbranch.com/collections/rainbow-kids-rugs): Shop rainbow rugs for kids in pink, blue, navy and white, from arch rainbows to modern stripes. Bedroom and playroom sizes.
-  Updated: 2026-12-02T12:19:35Z
+  Updated: 2026-12-09T12:17:13Z
   Total Products: 7
 - [Pre-Teen Rugs](https://www.rugbranch.com/collections/pre-teen-rugs): Shop pre-teen rugs for tween bedrooms: modern rainbows, stripes, ombre and light florals in pink, purple, blue and cream.
-  Updated: 2026-12-02T12:19:35Z
+  Updated: 2026-12-07T12:15:06Z
   Total Products: 10
 - [Teen Room Rugs](https://www.rugbranch.com/collections/teen-room-rugs): Shop teen room rugs: checkered, mid-century, ombre, boho and purple abstract designs for bedrooms and dorms, in sizes from 4x6 to 8x11.
-  Updated: 2026-12-03T05:19:21Z
+  Updated: 2026-12-08T12:14:49Z
   Total Products: 17
 - [Fall Decor & Halloween Rugs](https://www.rugbranch.com/collections/fall-decor-halloween-rugs): Shop fall decor and Halloween rugs in rust, orange, gold, burgundy, deep green and black. Warm autumn colours for living rooms, bedrooms and entryways.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 64
 - [Christmas Rugs](https://www.rugbranch.com/collections/christmas-rugs): Shop Christmas rugs in Canada: red, deep green, gold, cream and plaid area rugs plus snow white plush rugs for living rooms, dining rooms and entryways.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 36
 - [Living Room Rugs](https://www.rugbranch.com/collections/living-room-rugs): Shop living room rugs in 5x8 and larger sizes: contemporary, geometric, traditional and boho designs in cream, beige, grey, blue and more.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 339
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 344
 - [Kitchen Rugs](https://www.rugbranch.com/collections/kitchen-rugs): Kitchen rugs and kitchen runner rugs in Canada, from 2x3 mats and 2x8 runners up to 4x6, 5x8 and 8x11 for an eat in kitchen. Patterned and tonal designs.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 88
 - [Toddler Rugs](https://www.rugbranch.com/collections/toddler-rugs): Shop toddler rugs with rainbows, stars, daisies, stripes and friendly animals. Simple play rugs in gentle colours for toddler bedrooms and playrooms.
-  Updated: 2026-12-02T12:19:35Z
+  Updated: 2026-12-09T12:17:13Z
   Total Products: 15
 - [Full price items (no deals)](https://www.rugbranch.com/collections/full-price-items-no-deals)
-  Updated: 2026-12-04T14:01:52Z
-  Total Products: 2092
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 2088
 - [Entryway Rugs](https://www.rugbranch.com/collections/entryway-rugs): Shop entryway rugs in 2x3, 3x5 and runner sizes for a front door, foyer or hallway, in patterns and tones that suit a busy entrance.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 120
 - [2x3 Rugs](https://www.rugbranch.com/collections/2x3-rugs): Shop 2x3 rugs, the small size for a front door, a kitchen sink, a bathroom or a bedside, in patterns and colours that suit a busy spot.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 21
 - [5x8 Rugs](https://www.rugbranch.com/collections/5x8-rugs): Shop 5x8 rugs for bedrooms, offices, small living rooms and dining nooks, in contemporary, traditional, geometric and boho designs.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 320
 - [7x10 Rugs](https://www.rugbranch.com/collections/7x10-rugs): Shop 7x10 rugs, a mid large size between 6x9 and 8x10, for living rooms, dining rooms and bedrooms in contemporary, traditional and boho designs.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 54
 - [Extra Large Rugs](https://www.rugbranch.com/collections/extra-large-rugs): Shop extra large rugs in 10x13, 10x14 and 12x18 for great rooms, open plan spaces and big dining rooms. Check the actual size before you order.
-  Updated: 2026-12-04T14:01:52Z
+  Updated: 2026-12-11T21:44:32Z
   Total Products: 736
 - [Loved by Your Pets](https://www.rugbranch.com/collections/loved-by-your-pets): Real photos from customers who share their rugs at home with their pets. Browse the designs and check the actual size before you order.
-  Updated: 2026-12-03T05:19:21Z
+  Updated: 2026-12-07T21:51:12Z
   Total Products: 12
 - [Bedroom Rugs](https://www.rugbranch.com/collections/bedroom-rugs): Shop bedroom rugs in 5x8, 6x9, 8x10 and larger sizes for twin, full, queen and king beds, in calm neutrals, patterns and bold colours.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 421
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 425
 - [Dining Room Rugs](https://www.rugbranch.com/collections/dining-room-rugs): Shop dining room rugs in 6x9, 8x10, 9x12 and larger sizes. Find a size that keeps the chairs on the rug, in patterns and colours that hide everyday marks.
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 380
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 384
 - [Rugs excluding deals](https://www.rugbranch.com/collections/rugs-excluding-deals)
-  Updated: 2026-12-04T14:01:52Z
-  Total Products: 1712
+  Updated: 2026-12-11T21:44:32Z
+  Total Products: 1708
 - [Bed Pillows](https://www.rugbranch.com/collections/bed-pillows)
   Updated: 2026-11-13T17:08:21Z
   Total Products: 11
 - [Holiday Gift Ideas](https://www.rugbranch.com/collections/holiday-gift-ideas): Shop holiday gift ideas from Rug Branch: area rugs in styles and colours for every home. Find a rug they will enjoy all year.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 15
 - [Hidden from All Rugs](https://www.rugbranch.com/collections/hidden-from-all-rugs)
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 3
 - [On ](https://www.rugbranch.com/collections/on-)
-  Updated: 2026-12-04T12:36:44Z
-  Total Products: 44
+  Updated: 2026-12-10T12:14:36Z
+  Total Products: 51
 - [Wool Rugs](https://www.rugbranch.com/collections/wool-rugs): Shop wool rugs from Rug Branch: pure wool area rugs and wool blends made with viscose, cotton, jute or pet yarn. Available to US shoppers today.
-  Updated: 2026-12-02T21:35:31Z
-  Total Products: 284
+  Updated: 2026-12-11T09:39:31Z
+  Total Products: 287
 - [Checkered Rugs](https://www.rugbranch.com/collections/checkered-rugs): Shop checkered rugs in Canada: black and white checkerboard, blue, pink and plaid designs. Area rugs and runners for living rooms, bedrooms and kids rooms.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 22
 - [Turkish Rugs](https://www.rugbranch.com/collections/turkish-rugs): Shop Turkish rugs at Rug Branch: area rugs made in Turkey in Persian, geometric and abstract designs, from runners to room sizes.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 353
 - [Stair Runners](https://www.rugbranch.com/collections/stair-runners): Long runner rugs in 10 to 20 foot lengths that work as stair runners and for landings and long hallways. Shop stair runner rugs online in Canada and the USA.
-  Updated: 2026-12-04T12:36:44Z
+  Updated: 2026-12-11T12:17:23Z
   Total Products: 498
+- [Hallway Rugs](https://www.rugbranch.com/collections/hallway-rugs): Shop hallway rugs and long hallway runners 8 ft and longer in designer patterns. Every rug is inspected before it ships. Free shipping over $50.
+  Updated: 2026-12-11T12:17:23Z
+  Total Products: 132
 
 ## Blogs
 
@@ -891,16 +861,16 @@
     Updated: 2026-11-06T05:19:47Z
     Author: Hameem Nayyer
   - [Playroom Area Rugs: Washable and Non-Slip | Rug Branch](https://www.rugbranch.com/blogs/rugs/area-rugs-for-playroom): Playroom Area Rugs: Washable and Non-Slip | Rug Branch
-    Updated: 2026-11-06T04:51:41Z
+    Updated: 2026-12-09T20:36:58Z
     Author: Hameem Nayyer
   - [How to Style Area Rugs for Every Season | Rug Branch](https://www.rugbranch.com/blogs/rugs/area-rugs-for-seasonal-decor): How to Style Area Rugs for Every Season | Rug Branch
     Updated: 2026-09-09T18:51:21Z
     Author: Hameem Nayyer
   - [Farmhouse Area Rugs: Jute, Plaid, Wool & Vintage Style](https://www.rugbranch.com/blogs/rugs/area-rugs-for-farmhouse-style): Farmhouse Area Rugs: Jute, Plaid, Wool & Vintage Style
-    Updated: 2026-10-27T18:00:03Z
+    Updated: 2026-12-06T23:14:04Z
     Author: Hameem Nayyer
   - [Pet-Friendly Area Rugs: Durable, Stain-Resistant, Washable](https://www.rugbranch.com/blogs/rugs/area-rugs-for-pet-friendly-homes): Pet-Friendly Area Rugs: Durable, Stain-Resistant, Washable
-    Updated: 2026-11-21T02:29:27Z
+    Updated: 2026-12-07T23:29:01Z
     Author: Hameem Nayyer
   - [Area Rugs for Stairs: Runners, Safety & Installation](https://www.rugbranch.com/blogs/rugs/area-rugs-for-stairs): Area Rugs for Stairs: Runners, Safety & Installation
     Updated: 2026-09-09T18:51:17Z
@@ -933,7 +903,7 @@
     Updated: 2026-10-05T16:00:04Z
     Author: Hameem Nayyer
   - [Area Rugs for Children and Pets: What to Look For](https://www.rugbranch.com/blogs/rugs/non-toxic-area-rugs-safe-for-children-and-pets): Area Rugs for Children and Pets: What to Look For
-    Updated: 2026-10-16T17:36:15Z
+    Updated: 2026-12-09T20:36:59Z
     Author: Hameem Nayyer
   - [Best Runner Rugs for Narrow Hallways | Rug Branch](https://www.rugbranch.com/blogs/rugs/best-runner-rugs-for-narrow-hallways): Best Runner Rugs for Narrow Hallways | Rug Branch
     Updated: 2026-11-06T05:21:17Z
@@ -975,7 +945,7 @@
     Updated: 2026-11-29T23:13:13Z
     Author: Hameem Nayyer
   - [Dining Room Area Rugs | Styles & Placement Tips | Rug Branch](https://www.rugbranch.com/blogs/rugs/area-rugs-for-dining-room): Dining Room Area Rugs | Styles & Placement Tips | Rug Branch
-    Updated: 2026-11-06T05:21:25Z
+    Updated: 2026-12-06T00:37:52Z
     Author: Hameem Nayyer
   - [Area Rugs for Under Coffee Table | Rug Branch](https://www.rugbranch.com/blogs/rugs/area-rugs-for-under-coffee-table): Area Rugs for Under Coffee Table | Rug Branch
     Updated: 2026-10-02T16:26:30Z
@@ -994,7 +964,7 @@
     Updated: 2026-11-06T04:52:38Z
     Author: Waise Sahel
   - [Affordable Area Rugs, Washable & OEKO-TEX | Rug Branch](https://www.rugbranch.com/blogs/rugs/discover-stylish-affordable-area-rugs-at-rug-branch): Affordable Area Rugs, Washable & OEKO-TEX | Rug Branch
-    Updated: 2026-10-13T20:01:22Z
+    Updated: 2026-12-06T00:41:47Z
     Author: Rug Branch
   - [Area Rugs with Moroccan Patterns | Rug Branch](https://www.rugbranch.com/blogs/rugs/area-rugs-with-moroccan-patterns): Area Rugs with Moroccan Patterns | Rug Branch
     Updated: 2026-11-06T04:52:45Z
@@ -1003,10 +973,10 @@
     Updated: 2026-11-06T05:21:33Z
     Author: Hameem Nayyer
   - [Montessori Rugs for Kids: Learning Through Play | Rug Branch](https://www.rugbranch.com/blogs/rugs/montessori-rugs-for-kids-inspire-learning-play-rug-branch): Montessori Rugs for Kids: Learning Through Play | Rug Branch
-    Updated: 2026-10-16T17:36:56Z
+    Updated: 2026-12-10T23:12:03Z
     Author: Waise Sahel
   - [Montessori Rugs for Toddlers: Safe & Washable | Rug Branch](https://www.rugbranch.com/blogs/rugs/montessori-rugs-for-toddlers-inspire-early-learning-rug-branch): Montessori Rugs for Toddlers: Safe & Washable | Rug Branch
-    Updated: 2026-10-16T17:36:53Z
+    Updated: 2026-12-09T20:36:59Z
     Author: Waise Sahel
   - [Colorful Outdoor Rugs for Garden: Fade-Resistant Picks](https://www.rugbranch.com/blogs/rugs/colorful-outdoor-rugs-for-garden): Colorful Outdoor Rugs for Garden: Fade-Resistant Picks
     Updated: 2026-10-13T14:00:16Z
@@ -1030,7 +1000,7 @@
     Updated: 2026-10-15T20:00:03Z
     Author: Hameem Nayyer
   - [Timeless Area Rugs for Every Space | Rug Branch](https://www.rugbranch.com/blogs/rugs/are-area-rugs-still-in-style): Timeless Area Rugs for Every Space | Rug Branch
-    Updated: 2026-10-01T19:26:25Z
+    Updated: 2026-12-07T11:49:07Z
     Author: Hameem Nayyer
   - [Best Outdoor Rugs for Balcony Spaces | Rug Branch](https://www.rugbranch.com/blogs/rugs/outdoor-rugs-for-balcony): Best Outdoor Rugs for Balcony Spaces | Rug Branch
     Updated: 2026-10-05T15:00:10Z
@@ -1059,7 +1029,7 @@
     Author: Shopify API
     Tags: alberta rugs, area rugs calgary, buy rugs calgary, calgary rugs
   - [Rug Branch vs Wayfair Canada: Honest Rug Comparison 2026](https://www.rugbranch.com/blogs/rugs/rug-branch-vs-wayfair-canada): Rug Branch vs Wayfair Canada: Honest Rug Comparison 2026
-    Updated: 2026-11-26T23:13:06Z
+    Updated: 2026-12-10T17:17:38Z
     Author: Shopify API
     Tags: area rugs canada, comparison, online rug shopping, rug branch, wayfair
   - [Area Rugs Toronto: Size & Style Guide | Rug Branch](https://www.rugbranch.com/blogs/rugs/area-rugs-toronto): Area Rugs Toronto: Size & Style Guide | Rug Branch
@@ -1071,7 +1041,7 @@
     Author: Shopify API
     Tags: area rugs canada, buy rugs online, free shipping rugs canada
   - [Rug Branch vs Rugs USA: Shipping and Returns in Canada](https://www.rugbranch.com/blogs/rugs/rug-branch-vs-rugs-usa): Rug Branch vs Rugs USA: Shipping and Returns in Canada
-    Updated: 2026-11-17T20:26:26Z
+    Updated: 2026-12-07T17:18:42Z
     Author: Shopify API
     Tags: area rugs canada, comparison, rug branch, rug shopping alternative, rugs usa
   - [Large Area Rugs Canada: 8x10, 9x12 & 10x14 Sizing Guide](https://www.rugbranch.com/blogs/rugs/large-area-rugs-canada-complete-guide): Large Area Rugs Canada: 8x10, 9x12 & 10x14 Sizing Guide
@@ -1087,7 +1057,7 @@
     Author: Shopify API
     Tags: affordable rugs canada, budget rugs canada, cheap area rugs canada
   - [Best Wayfair Alternatives for Rugs in Canada (2026)](https://www.rugbranch.com/blogs/rugs/best-wayfair-alternatives-rugs-canada): Best Wayfair Alternatives for Rugs in Canada (2026)
-    Updated: 2026-11-25T23:12:50Z
+    Updated: 2026-12-10T17:17:38Z
     Author: Shopify API
     Tags: area rugs canada, canadian rug retailers, online rug stores, rug shopping, wayfair alternatives
   - [Rug Branch vs Amazon Rugs: Specialty vs Marketplace (2026)](https://www.rugbranch.com/blogs/rugs/rug-branch-vs-amazon-rugs): Rug Branch vs Amazon Rugs: Specialty vs Marketplace (2026)
@@ -1095,7 +1065,7 @@
     Author: Shopify API
     Tags: amazon rugs, area rugs, comparison, online rug shopping, rug branch, specialty vs marketplace
   - [5 Best Online Rug Stores in Canada (Honest Review 2026)](https://www.rugbranch.com/blogs/rugs/best-online-rug-stores-canada): 5 Best Online Rug Stores in Canada (Honest Review 2026)
-    Updated: 2026-11-24T19:04:51Z
+    Updated: 2026-12-11T14:57:14Z
     Author: Shopify API
     Tags: area rugs canada, best rug stores, canadian retailers, online rug shopping canada, rug store comparison
   - [Best Area Rug for Bedroom: Size, Style and Material](https://www.rugbranch.com/blogs/rugs/best-area-rug-for-bedroom): Best Area Rug for Bedroom: Size, Style and Material
@@ -1135,7 +1105,7 @@
     Author: Shopify API
     Tags: area rugs canada, buying guide, canadian home decor, wool rug care, wool rugs canada
   - [How Big Is an 8x10 Rug? Size in Inches, Feet & CM](https://www.rugbranch.com/blogs/rugs/8x10-area-rug): How Big Is an 8x10 Rug? Size in Inches, Feet & CM
-    Updated: 2026-11-24T19:20:15Z
+    Updated: 2026-12-08T23:13:21Z
     Author: Shopify API
     Tags: 8x10 rug, area rugs, buying guide, living room rug, rug sizing
   - [How to Measure for an Area Rug: Room-by-Room Guide](https://www.rugbranch.com/blogs/rugs/how-to-measure-for-an-area-rug): How to Measure for an Area Rug: Room-by-Room Guide
@@ -1191,11 +1161,11 @@
     Author: Shopify API
     Tags: apartment rugs, area rugs new york, area rugs usa, home decor, NYC rugs
   - [Area Rugs Free Shipping USA — Complete Buying Guide](https://www.rugbranch.com/blogs/rugs/area-rugs-free-shipping-usa-complete-buying-guide): Area Rugs Free Shipping USA — Complete Buying Guide
-    Updated: 2026-11-06T05:17:56Z
+    Updated: 2026-12-10T17:17:39Z
     Author: Shopify API
     Tags: area rugs usa, best area rugs, buying guide, free shipping usa, online rug shopping
   - [Pet-Friendly Rugs Canada: Complete Buyer's Guide](https://www.rugbranch.com/blogs/rugs/pet-friendly-rugs-canada-complete-guide): Pet-Friendly Rugs Canada: Complete Buyer's Guide
-    Updated: 2026-11-06T04:59:31Z
+    Updated: 2026-12-08T23:13:22Z
     Author: Shopify API
     Tags: buying guide, canada rugs, dog friendly rugs, pet friendly rugs, stain resistant rugs
   - [Best Area Rugs Under $200: Buying Guide](https://www.rugbranch.com/blogs/rugs/best-area-rugs-under-200-complete-buying-guide): Best Area Rugs Under $200: Buying Guide
@@ -1223,7 +1193,7 @@
     Author: Shopify API
     Tags: how to, non-slip rug, rug care, rug pad, rug safety
   - [Best Area Rug for Dining Room | Complete Buying Guide](https://www.rugbranch.com/blogs/rugs/best-area-rug-for-dining-room): Best Area Rug for Dining Room | Complete Buying Guide
-    Updated: 2026-11-06T04:59:55Z
+    Updated: 2026-12-06T00:37:52Z
     Author: Shopify API
     Tags: area rug size guide, dining room decor, dining room rug, rug buying guide, stain resistant rugs
   - [Area Rug for Open Floor Plan | Complete Guide](https://www.rugbranch.com/blogs/rugs/area-rug-for-open-floor-plan): Area Rug for Open Floor Plan | Complete Guide
@@ -1251,7 +1221,7 @@
     Author: Shopify API
     Tags: jute rugs, natural fiber rugs, seagrass rugs, sisal rugs, wool rugs
   - [Area Rugs Edmonton: Complete Guide for Edmonton Homeowners](https://www.rugbranch.com/blogs/rugs/area-rugs-edmonton): Area Rugs Edmonton: Complete Guide for Edmonton Homeowners
-    Updated: 2026-11-17T01:28:22Z
+    Updated: 2026-12-10T17:17:38Z
     Author: Shopify API
     Tags: area rugs alberta, area rugs edmonton, buy rugs online canada, edmonton home decor, rugs canada
   - [Area Rug Trends 2026: What's Hot Right Now](https://www.rugbranch.com/blogs/rugs/area-rug-trends-2025-2026): Area Rug Trends 2026: What's Hot Right Now
@@ -1307,7 +1277,7 @@
     Author: Shopify API
     Tags: area rugs montreal, canada, quebec, rugs montreal, where to buy rugs montreal
   - [Area Rugs Phoenix, AZ | Free Shipping | Rug Branch](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-phoenix-az): Area Rugs Phoenix, AZ | Free Shipping | Rug Branch
-    Updated: 2026-10-01T19:25:48Z
+    Updated: 2026-12-11T14:58:15Z
     Author: Shopify API
     Tags: area rugs phoenix, arizona, rugs phoenix, usa, where to buy rugs phoenix
   - [Nylon Rug Durability: The High-Traffic Area Rug Guide](https://www.rugbranch.com/blogs/rugs/nylon-rug-durability-complete-guide): Nylon Rug Durability: The High-Traffic Area Rug Guide
@@ -1343,7 +1313,7 @@
     Author: Shopify API
     Tags: alberta, area rugs calgary, canada, rugs calgary, where to buy rugs calgary
   - [Winnipeg Area Rugs: Buyer's Guide 2026](https://www.rugbranch.com/blogs/rugs/area-rugs-winnipeg-complete-buyers-guide-2026): Winnipeg Area Rugs: Buyer's Guide 2026
-    Updated: 2026-11-24T23:12:19Z
+    Updated: 2026-12-11T14:57:15Z
     Author: Shopify API
     Tags: area rugs winnipeg, canada rugs, manitoba rugs, rugs winnipeg, winnipeg rugs
   - [Area Rugs in Texas: The Complete 2026 Buyer's Guide](https://www.rugbranch.com/blogs/rugs/area-rugs-texas-complete-buyers-guide-2026): Area Rugs in Texas: The Complete 2026 Buyer's Guide
@@ -1379,7 +1349,7 @@
     Author: Shopify API
     Tags: art deco home decor, art deco rugs, bold pattern rugs, geometric rugs, vintage rugs
   - [Outdoor Rugs for a Covered Porch: 2026 Guide](https://www.rugbranch.com/blogs/rugs/outdoor-rugs-for-covered-porch-2026-guide): Outdoor Rugs for a Covered Porch: 2026 Guide
-    Updated: 2026-11-24T23:12:19Z
+    Updated: 2026-12-08T17:22:28Z
     Author: Shopify API
     Tags: covered porch rugs, outdoor area rugs, outdoor rugs, patio rugs, porch decor
   - [Jacksonville Area Rugs | Free Shipping | Rug Branch 2026](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-jacksonville-fl): Jacksonville Area Rugs | Free Shipping | Rug Branch 2026
@@ -1395,7 +1365,7 @@
     Author: Shopify API
     Tags: fade-resistant rugs, outdoor living, outdoor patio rugs, patio rugs 2026, summer outdoor rugs
   - [Best Rugs for Mother's Day Home Gift 2026 | Rug Branch](https://www.rugbranch.com/blogs/rugs/best-rugs-for-mother-day-home-gift): Best Rugs for Mother's Day Home Gift 2026 | Rug Branch
-    Updated: 2026-11-06T05:49:17Z
+    Updated: 2026-12-06T23:14:05Z
     Author: Shopify API
     Tags: area rug gift ideas, home gifts 2026, housewarming rug gift, mothers day rug gift, rugs as gifts
   - [Columbus Ohio Area Rugs | Free Shipping | Rug Branch 2026](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-columbus-oh): Columbus Ohio Area Rugs | Free Shipping | Rug Branch 2026
@@ -1423,7 +1393,7 @@
     Author: Shopify API
     Tags: area rugs san francisco, ca, rugs san francisco, usa, where to buy rugs san francisco
   - [Area Rug for Home Gym: Choose the Right Flooring](https://www.rugbranch.com/blogs/rugs/area-rug-for-home-gym-complete-guide): Area Rug for Home Gym: Choose the Right Flooring
-    Updated: 2026-11-06T05:13:28Z
+    Updated: 2026-12-11T14:57:14Z
     Author: Shopify API
     Tags: area rug for home gym, gym flooring, home gym rug, home gym setup, workout room rug
   - [How to Anchor an Outdoor Rug on a Deck or Patio](https://www.rugbranch.com/blogs/rugs/how-to-anchor-outdoor-rug-on-deck-patio): How to Anchor an Outdoor Rug on a Deck or Patio
@@ -1575,7 +1545,7 @@
     Author: Shopify API
     Tags: area rug style tips, interior design rugs, mix patterns with rugs, rug layering, rug pattern guide
   - [Area Rugs in Hamilton, Ontario: 2026 Guide | Rug Branch](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-hamilton-on): Area Rugs in Hamilton, Ontario: 2026 Guide | Rug Branch
-    Updated: 2026-11-06T05:03:34Z
+    Updated: 2026-12-07T11:49:06Z
     Author: Shopify API
     Tags: area rugs hamilton, canada, ontario, rugs hamilton, where to buy rugs hamilton
   - [Area Rugs in Surrey, BC | Free Shipping | Rug Branch 2026](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-surrey-bc): Area Rugs in Surrey, BC | Free Shipping | Rug Branch 2026
@@ -1595,7 +1565,7 @@
     Author: Shopify API
     Tags: area rugs albuquerque, nm, rugs albuquerque, usa, where to buy rugs albuquerque
   - [Quebec City Area Rugs | Free Shipping | Rug Branch 2026](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-quebec-city-qc): Quebec City Area Rugs | Free Shipping | Rug Branch 2026
-    Updated: 2026-11-17T01:28:05Z
+    Updated: 2026-12-07T11:49:06Z
     Author: Shopify API
     Tags: area rugs quebec city, canada, qc, rugs quebec city, where to buy rugs quebec city
   - [Geometric Area Rugs: Complete 2026 Style & Buying Guide](https://www.rugbranch.com/blogs/rugs/geometric-area-rugs-2026-complete-style-guide): Geometric Area Rugs: Complete 2026 Style & Buying Guide
@@ -1771,7 +1741,7 @@
     Author: Shopify API
     Tags: area rugs orlando, florida, rugs orlando, usa, where to buy rugs orlando
   - [Cottage & Cabin Rug Ideas for Canadian Retreats](https://www.rugbranch.com/blogs/rugs/cottage-cabin-rug-ideas-canada): Cottage & Cabin Rug Ideas for Canadian Retreats
-    Updated: 2026-11-06T05:05:44Z
+    Updated: 2026-12-08T23:13:22Z
     Author: Shopify API
     Tags: cabin rugs, canada, cottage rugs, rug ideas canada, rustic rugs
   - [Best Area Rugs for Vacation Rental Homes](https://www.rugbranch.com/blogs/rugs/area-rugs-for-vacation-rental-homes): Best Area Rugs for Vacation Rental Homes
@@ -1971,7 +1941,7 @@
     Author: Shopify API
     Tags: area rugs glendale, arizona, rugs glendale, usa, where to buy rugs glendale
   - [Laundry Room Rugs: Complete Buying Guide | Rug Branch](https://www.rugbranch.com/blogs/rugs/laundry-room-rugs-complete-guide): Laundry Room Rugs: Complete Buying Guide | Rug Branch
-    Updated: 2026-11-21T09:39:14Z
+    Updated: 2026-12-11T14:57:14Z
     Author: Shopify API
     Tags: buying guide, easy clean rugs, laundry room rugs, runner rugs, washable rugs
   - [Home Theater Rugs: Sound & Style Guide | Rug Branch](https://www.rugbranch.com/blogs/rugs/home-theater-rugs-buying-guide): Home Theater Rugs: Sound & Style Guide | Rug Branch
@@ -2403,7 +2373,7 @@
     Author: Shopify API
     Tags: buying guide, dhurrie rugs, flatweave rugs, rug branch, rug materials
   - [Kids Forest Rug: Woodland Picks & Buying Tips](https://www.rugbranch.com/blogs/rugs/kids-forest-rug): Kids Forest Rug: Woodland Picks & Buying Tips
-    Updated: 2026-10-07T14:16:32Z
+    Updated: 2026-12-09T20:36:59Z
     Author: Shopify API
     Tags: forest nursery, kids room, kids rugs, nursery rug, woodland decor
   - [Best Soft, Durable Family Room Rugs](https://www.rugbranch.com/blogs/rugs/soft-durable-family-room-rugs): Best Soft, Durable Family Room Rugs
@@ -2459,7 +2429,7 @@
     Author: Shopify API
     Tags: living room decor, rug color ideas, rug pairing, style decor, white sofa
   - [Standard Rug Sizes: Area Rug Size Chart in Feet and CM](https://www.rugbranch.com/blogs/rugs/standard-carpet-sizes): Standard Rug Sizes: Area Rug Size Chart in Feet and CM
-    Updated: 2026-11-24T14:46:26Z
+    Updated: 2026-12-08T23:13:22Z
     Author: Shopify API
     Tags: area rugs, carpet sizes, rug sizes, size guide
   - [Holiday Area Rugs: Styling Guide for the Season](https://www.rugbranch.com/blogs/rugs/holiday-area-rugs-styling-guide): Holiday Area Rugs: Styling Guide for the Season
@@ -2663,7 +2633,7 @@
     Author: Shopify API
     Tags: area rugs, bedroom rugs, rug runners, rug sizing, runner placement
   - [Kids Room Rug Size by Age: Nursery to Tween](https://www.rugbranch.com/blogs/rugs/kids-room-rug-size-by-age): Kids Room Rug Size by Age: Nursery to Tween
-    Updated: 2026-10-26T16:00:02Z
+    Updated: 2026-12-09T20:36:58Z
     Author: Shopify API
     Tags: kids room, kids rugs, nursery rugs, playroom rugs, rug size guide
   - [Rug Color for a Green Sofa: Best Pairings](https://www.rugbranch.com/blogs/rugs/rug-color-for-a-green-sofa): Rug Color for a Green Sofa: Best Pairings
@@ -2845,6 +2815,34 @@
     Updated: 2026-12-04T17:18:19Z
     Author: Shopify API
     Tags: bedroom rugs, boys rugs, kids rugs, rug size guide
+  - [Where to Buy Area Rugs in Victoria, BC (2026 Guide)](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-victoria-bc): Where to Buy Area Rugs in Victoria, BC (2026 Guide)
+    Updated: 2026-12-05T21:34:12Z
+    Author: Shopify API
+    Tags: area rugs victoria, bc, canada, rugs victoria, where to buy rugs victoria
+  - [Where to Buy Area Rugs in Kelowna, BC (2026 Guide)](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-kelowna-bc): Where to Buy Area Rugs in Kelowna, BC (2026 Guide)
+    Updated: 2026-12-06T17:17:54Z
+    Author: Shopify API
+    Tags: area rugs kelowna, bc, canada, okanagan, rugs kelowna, where to buy rugs kelowna
+  - [Where to Buy Area Rugs in Barrie, ON (2026 Guide)](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-barrie-on): Where to Buy Area Rugs in Barrie, ON (2026 Guide)
+    Updated: 2026-12-07T17:17:21Z
+    Author: Shopify API
+    Tags: area rugs barrie, canada, ontario, rugs barrie, simcoe county, where to buy rugs barrie
+  - [Where to Buy Area Rugs in Moncton, NB (2026 Guide)](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-moncton-nb): Where to Buy Area Rugs in Moncton, NB (2026 Guide)
+    Updated: 2026-12-08T17:20:03Z
+    Author: Shopify API
+    Tags: area rugs moncton, atlantic canada, canada, new brunswick, rugs moncton, where to buy rugs moncton
+  - [Where to Buy Area Rugs in Kingston, ON (2026 Guide)](https://www.rugbranch.com/blogs/rugs/where-to-buy-rugs-kingston-on): Where to Buy Area Rugs in Kingston, ON (2026 Guide)
+    Updated: 2026-12-09T17:14:22Z
+    Author: Shopify API
+    Tags: area rugs kingston, canada, eastern ontario, ontario, rugs kingston, where to buy rugs kingston
+  - [Safari Nursery Rug Ideas for a Calm Jungle Room](https://www.rugbranch.com/blogs/rugs/safari-nursery-rug-ideas): Safari Nursery Rug Ideas for a Calm Jungle Room
+    Updated: 2026-12-10T17:16:46Z
+    Author: Shopify API
+    Tags: animal rug, jungle nursery, kids rugs, nursery rugs, safari nursery rug
+  - [Kids Road Rug Guide: Choosing a Road Map Play Rug](https://www.rugbranch.com/blogs/rugs/kids-road-rug-guide): Kids Road Rug Guide: Choosing a Road Map Play Rug
+    Updated: 2026-12-11T17:17:01Z
+    Author: Shopify API
+    Tags: kids road rug, kids rugs, play rug, playroom rugs, road map rug
 - [Marketing](https://www.rugbranch.com/blogs/marketing)
   - [How to Choose the Best Contemporary Rug for a Minimalist Living Room: A Definitive Guide](https://www.rugbranch.com/blogs/marketing/how-to-choose-the-best-contemporary-rug-for-a-minimalist-living-room-a-definitive-guide): Your minimalist living room is a testament to thoughtful design, a haven of peace where every element serves a purpose. Yet, even in such a refined sp...
     Updated: 2026-11-06T04:55:19Z
@@ -3081,6 +3079,8 @@
   Updated: 2026-10-19T14:32:08Z
 - [How We're Different: Actual Rug Sizes | Rug Branch](https://www.rugbranch.com/pages/how-were-different): 
   Updated: 2026-10-19T16:27:16Z
+- [12 Days of Rugs](https://www.rugbranch.com/pages/12-days-of-rugs)
+  Updated: 2026-12-06T19:55:13Z
 
 ## Policies
 
