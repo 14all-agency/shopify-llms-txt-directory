@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-09-16T11:40:41Z
 - Contact Email: office.margal24@gmail.com
-- Updated At: 2026-12-06T01:03:56.245Z
+- Updated At: 2026-12-13T01:29:11.644Z
 
 ## Collections
 
@@ -116,6 +116,14 @@
     Updated: 2026-12-04T09:02:00Z
     Author: Galmar Jawellery
     Tags: care, diy jewelry care tips, jewellery, jewelry, jewelry maintenance, longevity tips, professional cleaning services, protective storage, ring, rings
+  - [Innovative Ways to Preserve Your Rings and Jewellery Collection](https://www.galmar-jewellery.com/blogs/news/innovative-ways-to-preserve-your-rings-and-jewellery-collection): Innovative Ways to Preserve Your Rings and Jewellery Collection
+    Updated: 2026-12-10T09:00:28Z
+    Author: Galmar Jawellery
+    Tags: care, collection care, how to preserve jewelry, jewellery, jewelry, jewelry preservation, ring, ring maintenance, rings, tips for jewelry storage
+  - [The Perfect Routine for Maintaining Your Rings and Other Jewelry](https://www.galmar-jewellery.com/blogs/news/the-perfect-routine-for-maintaining-your-rings-and-other-jewelry): The Perfect Routine for Maintaining Your Rings and Other Jewelry
+    Updated: 2026-12-11T09:01:22Z
+    Author: Galmar Jawellery
+    Tags: best jewelry cleaning tips, clean jewelry, how to maintain rings, jewellery, jewelry, jewelry maintenance, proper storage, ring, ring care, rings
 
 ## Store Pages
 
@@ -127,7 +135,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.galmar-jewellery.com/policies/privacy-policy)
-  Updated: 2026-11-06T23:11:25Z
+  Updated: 2026-12-10T11:45:56Z
 - [Shipping Policy](https://www.galmar-jewellery.com/policies/shipping-policy)
   Updated: 2026-09-17T15:40:48Z
 - [Refund Policy](https://www.galmar-jewellery.com/policies/refund-policy)
