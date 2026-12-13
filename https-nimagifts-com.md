@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2023-12-18T03:39:41Z
 - Contact Email: info@nimagifts.com
-- Updated At: 2026-12-06T00:37:25.798Z
+- Updated At: 2026-12-13T00:42:56.722Z
 
 NIMA Gifts is an Atlanta-based, mother-daughter gift studio creating personalized gift boxes for weddings and special occasions.
 
@@ -1264,6 +1264,14 @@ Give the gift of love, thoughtfulness, and beauty with our handmade and personal
     Updated: 2026-12-04T14:00:06Z
     Author: Marina Shlomov
     Tags: bridal shower, bridal shower etiquette, bridal shower gifts, who hosts the bridal shower, who pays for the bridal shower
+  - [December Birthday Gift Ideas That Don't Feel Like Christmas](https://nimagifts.com/blogs/nima-gifts-blog/december-birthday-gift-ideas): December Birthday Gift Ideas That Don't Feel Like Christmas
+    Updated: 2026-12-08T14:00:04Z
+    Author: NIMA Gifts
+    Tags: birthday gift for her, december birth flower, december birthday gift ideas, december birthstone, personalized birthday gifts
+  - [Christmas Engagement Gift Ideas for the Bride-to-Be](https://nimagifts.com/blogs/nima-gifts-blog/christmas-engagement-gift-ideas): Christmas Engagement Gift Ideas for the Bride-to-Be
+    Updated: 2026-12-11T14:00:04Z
+    Author: NIMA Gifts
+    Tags: bride to be gifts, christmas engagement gift, engagement gift for bride, engagement gift ideas, holiday engagement
 
 ## Store Pages
 
