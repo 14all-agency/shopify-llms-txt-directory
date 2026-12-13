@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-10-06T14:11:41Z
 - Contact Email: enquiries@rentpromise.co.uk
-- Updated At: 2026-12-06T00:59:56.365Z
+- Updated At: 2026-12-13T01:24:38.208Z
 
 ## Collections
 
@@ -331,6 +331,18 @@
     Updated: 2026-12-04T09:05:37Z
     Author: RentPromise Team
     Tags:  rent,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off property management, housing, housing association lease , housing association leases, no void social housing , property, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living, supported living , supported living   r
+  - [Fully Managed Social Housing Investments: Peace of Mind for UK Investors](https://rentpromise.co.uk/blogs/news/fully-managed-social-housing-investments-peace-of-mind-for-uk-investors): Fully Managed Social Housing Investments: Peace of Mind for UK Investors
+    Updated: 2026-12-07T09:07:35Z
+    Author: RentPromise Team
+    Tags:  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off leasing solutions, housing, housing association lease , investments, no void social housing , property management, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living , supported living   r, supported living properties, uk landlord services
+  - [Maximising Passive Property Income with  Rent Schemes UK](https://rentpromise.co.uk/blogs/news/maximising-passive-property-income-with--rent-schemes-uk): Maximising Passive Property Income with  Rent Schemes UK
+    Updated: 2026-12-09T09:06:32Z
+    Author: RentPromise Team
+    Tags:  rent,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, housing, housing association lease , management, no void social housing , passive income strategies, property  solutions, rent, social housing  uk, social housing  with guarantee, social housing lease , social housing leases, specialist supported housing , supported living, supported living , supported living   r
+  - [Supported Living :  Rent Models for Landlords](https://rentpromise.co.uk/blogs/news/supported-living---rent-models-for-landlords): Supported Living :  Rent Models for Landlords
+    Updated: 2026-12-11T09:05:10Z
+    Author: RentPromise Team
+    Tags:  rent,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off property management for landlo, housing, housing association lease , , no void social housing , property management solutions, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living, supported living , supported living   r
 
 ## Store Pages
 
@@ -422,7 +434,7 @@
 ## Policies
 
 - [Privacy Policy](https://rentpromise.co.uk/policies/privacy-policy)
-  Updated: 2026-12-03T17:41:09Z
+  Updated: 2026-12-09T11:56:53Z
 - [Terms of Service](https://rentpromise.co.uk/policies/terms-of-service)
   Updated: 2026-03-31T15:40:01Z
 - [Contact Information](https://rentpromise.co.uk/policies/contact-information)
