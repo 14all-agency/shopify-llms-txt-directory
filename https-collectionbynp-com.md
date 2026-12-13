@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-02-12T02:53:18Z
 - Contact Email: info@collectionbynp.com
-- Updated At: 2026-12-06T00:53:18.634Z
+- Updated At: 2026-12-13T01:02:22.283Z
 
 ## Products
 
@@ -105,35 +105,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/AriaSide2.jpg?v=1777989791
     Price: $225.00 USD
-- [Discover the Dex Beanie | Percacciolo Collection](https://collectionbynp.com/products/dex-beanie): Discover the Dex Beanie from Percacciolo Collection.
-  Updated: 2026-11-02T16:20:26Z
-  Vendor: PERCACCIOLO COLLECTION
-  Product Type: Beanies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/DEXHEROIMAGE.jpg?v=1777981196
-  - [Beige](https://collectionbynp.com/products/dex-beanie?variant=44269522223338)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/DEXBEIGE_92d904b1-975b-4887-b39c-f2849f162192.jpg?v=1777981202
-    Price: $32.00 USD
-  - [Neon Green](https://collectionbynp.com/products/dex-beanie?variant=44269522321642)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/DEXgreenbackview.jpg?v=1777981198
-    Price: $32.00 USD
-  - [Black](https://collectionbynp.com/products/dex-beanie?variant=44269522256106)
-    Availability: Not Available
-    Price: $32.00 USD
-  - [Hot Pink](https://collectionbynp.com/products/dex-beanie?variant=44269522288874)
-    Availability: Not Available
-    Price: $32.00 USD
-  - [Red](https://collectionbynp.com/products/dex-beanie?variant=44283677573354)
-    Availability: Not Available
-    Price: $32.00 USD
-  - [Grey](https://collectionbynp.com/products/dex-beanie?variant=44285712629994)
-    Availability: Not Available
-    Price: $32.00 USD
-  - [White](https://collectionbynp.com/products/dex-beanie?variant=44285712761066)
-    Availability: Not Available
-    Price: $32.00 USD
 - [Discover the Billie Beanie | Percacciolo Collection](https://collectionbynp.com/products/billie-beanie): Discover the Billie Beanie from Percacciolo Collection.
   Updated: 2026-10-18T00:28:46Z
   Vendor: PERCACCIOLO COLLECTION
@@ -232,7 +203,7 @@
     Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/IvoryEmory1_e4297ae0-69d5-42f0-8a35-0133269ffad7.jpg?v=1777981338
     Price: $85.00 USD
 - [Discover the Blanket Cape | Percacciolo Collection](https://collectionbynp.com/products/blanket-cape): Discover the Blanket Cape from Percacciolo Collection.
-  Updated: 2026-12-05T19:57:56Z
+  Updated: 2026-12-12T13:53:01Z
   Vendor: PERCACCIOLO COLLECTION
   Product Type: Cape
   Availability: Available
@@ -273,7 +244,7 @@
     Availability: Available
     Price: $60.00 USD
 - [Discover the Makeup Bag | Percacciolo Collection](https://collectionbynp.com/products/makeup-bag): Discover the Makeup Bag from Percacciolo Collection.
-  Updated: 2026-12-05T19:41:56Z
+  Updated: 2026-12-12T19:06:56Z
   Vendor: PERCACCIOLO COLLECTION
   Product Type: Handbags
   Availability: Available
@@ -281,7 +252,7 @@
   - [Set](https://collectionbynp.com/products/makeup-bag?variant=45647892185322)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/StarryNightCombo.jpg?v=1792159608
-    Price: $38.00 USD
+    Price: $35.00 USD
   - [Large](https://collectionbynp.com/products/makeup-bag?variant=44799248007402)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/StarryNightBig1.jpg?v=1792159608
@@ -291,7 +262,7 @@
     Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/StarryNightSmall1.jpg?v=1792159608
     Price: $18.00 USD
 - [Discover the Astra Bag | Percacciolo Collection](https://collectionbynp.com/products/astra-bag): Discover the Astra Bag from Percacciolo Collection.
-  Updated: 2026-12-05T19:39:25Z
+  Updated: 2026-12-12T01:51:36Z
   Vendor: Percacciolo Collection
   Product Type: Handbags
   Availability: Available
@@ -468,7 +439,7 @@
   Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/Sabina1.jpg?v=1779995598
   Price: $20.00 USD
 - [Adele Earrings – Oversized Gold Tone Dangle Hoop Earrings with Pink Bead | Percacciolo Collection](https://collectionbynp.com/products/adele-earrings): Make a statement with the Adele Earrings. Oversized gold tone hoops with a neutral pink bead center. Lightweight, nickel-free, and handmade in the USA.
-  Updated: 2026-10-16T22:32:06Z
+  Updated: 2026-12-06T19:32:16Z
   Vendor: Percacciolo Collection
   Product Type: Earrings
   Availability: Available
@@ -564,21 +535,21 @@
   Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/Moonspell1.jpg?v=1792157884
   Price: $20.00 USD
 - [Envelope Clutch](https://collectionbynp.com/products/envelope-clutch): Add a distinctive finishing touch to your outfit with this beautifully handcrafted envelope clutch. The classic envelope silhouette gives the clutch a timeless shape, while the combination of textured jacquard fabric, delicate lace, and soft fringe adds a distinctive bohemian inspired charm. The base fabric of this handbag is soft, not stiff, in an orange/white jacquard weave. Every clutch is individually handmade, fully lined with a pocket. Whether you're dressing up for a special occasion or adding an unexpected detail to your everyday style, this clutch is designed to make an impression. Thoughtful details make all the difference. Handmade from jacquard fabric: Beautiful soft, textured outer fabric. Hand stitched embellishments: White fringe pompoms and a floral lace accent add character and dimension. Fully lined interior: A finished interior for a polished look. Interior pocket: A convenient place for small essentials. Magnetic closure: Helps keep your belongings securely inside while allowing easy access. Envelope silhouette: A classic shape with a distinctive, decorative twist. Dimensions: 13.25" x 7.5" A versatile accessory Pair it with a dress for a wedding or special event, style it with a relaxed bohemian outfit, or carry it as an accent piece when you want your accessories to do the talking. Please note: As each clutch is handmade, slight variations in the fabric pattern and decorative details may occur, adding to the individuality of each piece. Only 4 units made. Handmade in Beacon, NY. Cotton/Poly blend, spot clean.
-  Updated: 2026-12-05T19:00:15Z
+  Updated: 2026-12-12T01:49:21Z
   Vendor: Percacciolo Collection
   Product Type: Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/EnvelopeClutch1.jpg?v=1792178902
   Price: $70.00 USD
 - [Lace Bandana](https://collectionbynp.com/products/lace-bandana): Add a little dark romance for your everyday look with the Lace Bandana. Featuring delicate, embroidered floral details this bandana is an easy way to add a touch of gothic charm and personality to any outfit. A soft, elastic lace band is sewn to the top of the bandana for an easy tie at the back of the head. Creating a durable and comfortable fit. Wear it with your hair down, tousled up, pig tails; this design looks great with any hairstyle. Available in color Black. Made in USA out of Nylon,Cotton and Elastane. Care: Hand wash delicate lace in cool water with mild detergent, then air dry it flat without wringing
-  Updated: 2026-12-05T18:59:45Z
+  Updated: 2026-12-12T19:27:06Z
   Vendor: Percacciolo Collection
   Product Type: Headbands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/LaceBandana4.jpg?v=1794941629
   Price: $34.00 USD
 - [Evil Eye Earring](https://collectionbynp.com/products/evil-eye-earring): Designed for the alternative soul, these earrings combine sleek surgical stainless steel hoops with a dangling evil eye and spike layered charm. Whether you're channeling witchy vibes or your everyday dark aesthetic, these earrings are made to stand out. In a silver tone and black evil eye options. Why You'll Love Them: Surgical Stainless steel hoop earrings Evil Eye dangling charm Silver spike stacked detail Silver stainless steel circular charms for texture Hoop design makes them plug friendly Perfect for goth, punk, emo, metal, and alternative aesthetics Whether you're heading to a gig, dressing up your everyday outfit, or adding another piece to your spooky jewelry collection, these coffin hoops bring just the right amount of dark energy.
-  Updated: 2026-12-05T18:59:15Z
+  Updated: 2026-12-12T01:48:37Z
   Vendor: Percacciolo Collection
   Product Type: Earrings
   Availability: Available
@@ -592,7 +563,7 @@
     Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/EvilEyeBlack1.jpg?v=1796084173
     Price: $26.00 USD
 - [Concho Necklace](https://collectionbynp.com/products/concho-necklace): Add a little boho charm to your outfit with the Concho Necklace. Repurposed from a Concho belt and repurposed beads. Made with new stainless steel choker necklace bar. Each piece is unique, beads may slightly vary in each necklace. A LITTLE MORE MEANING I believe beautiful materials deserve more than one life. Throughout my collections, I look for opportunities to reuse and repurpose beads, chains, fabrics, and more. Transforming overlooked pieces into something new.
-  Updated: 2026-12-05T20:11:18Z
+  Updated: 2026-12-12T01:48:06Z
   Vendor: Percacciolo Collection
   Product Type: Necklaces
   Availability: Available
@@ -614,14 +585,14 @@
   Updated: 2026-05-06T19:58:00Z
   Total Products: 4
 - [Head Pieces](https://collectionbynp.com/collections/headbands): Discover the latest Headbands from Percacciolo Collection.
-  Updated: 2026-11-21T12:05:42Z
+  Updated: 2026-12-07T12:07:06Z
   Total Products: 4
 - [Robes](https://collectionbynp.com/collections/robes): Discover the latest Robes from Percacciolo Collection.
   Updated: 2026-09-02T11:08:10Z
   Total Products: 3
 - [All Products](https://collectionbynp.com/collections/all-products): Discover the latest All Products from Percacciolo Collection.
-  Updated: 2026-12-05T20:08:49Z
-  Total Products: 56
+  Updated: 2026-12-07T12:07:06Z
+  Total Products: 55
 - [Bridal](https://collectionbynp.com/collections/bridal): Discover the latest Bridal from Percacciolo Collection.
   Updated: 2026-12-05T02:52:29Z
   Total Products: 25
@@ -632,10 +603,10 @@
   Updated: 2026-10-18T11:10:04Z
   Total Products: 2
 - [Jewelry](https://collectionbynp.com/collections/jewelry): Discover the latest Jewelry from Percacciolo Collection.
-  Updated: 2026-12-05T20:08:49Z
+  Updated: 2026-12-07T12:07:06Z
   Total Products: 23
 - [Darkwear Accessories](https://collectionbynp.com/collections/darkwear-accessories): Discover the latest Darkwear Accessories from Percacciolo Collection.
-  Updated: 2026-12-05T20:08:49Z
+  Updated: 2026-12-07T12:07:06Z
   Total Products: 46
 - [Desert Veil Collection](https://collectionbynp.com/collections/desert-veil-collection): Discover the latest Desert Veil Collection from Percacciolo Collection.
   Updated: 2026-09-10T18:45:51Z
