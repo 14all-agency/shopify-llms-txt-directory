@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-05-06T11:58:58Z
 - Contact Email: imrangulzar1110@gmail.com
-- Updated At: 2026-12-06T01:03:43.335Z
+- Updated At: 2026-12-13T01:13:14.545Z
 
 ## Products
 
@@ -1137,13 +1137,6 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/carving_lapis_rough.jpg?v=1770142052
   Price: $220.00 USD
-- [233 Gram Rough Lapis Lazuli with Golden Pyrite](https://www.gemstoneinsider.com/products/233-gram-rough-lapis-lazuli-with-golden-pyrite): This 233-gram rough Lapis Lazuli features a beautiful Rich blue colour with natural golden Pyrite inclusions. The stone has an opaque clarity and is completely natural and untreated, preserving its authentic character. Ideal for collectors and crystal enthusiasts, it is also a meaningful September birthstone with unique natural appeal. Q1: Is this Lapis Lazuli natural or treated? Yes, this Lapis Lazuli is 100% natural and untreated. No dyes, heat, or chemical treatments have been applied, so the stone retains its original colour and natural characteristics. Q2: What gives this Lapis Lazuli its golden sparkle? The golden shimmer comes from natural Pyrite inclusions. High-quality Lapis Lazuli often contains evenly distributed golden Pyrite, which enhances the stone’s beauty and value. Q3: Are white spots or veins in Lapis Lazuli a defect? No, white areas are usually calcite, which is a natural component of Lapis Lazuli. While premium pieces have minimal calcite, its presence does not mean the stone is fake or low quality. Q4: What does “opaque clarity” mean for this stone? Opaque clarity means the stone does not allow light to pass through, which is normal and expected for natural rough Lapis Lazuli. Q5: How can I judge the quality of rough Lapis Lazuli online? Look for a strong, attractive blue colour, visible natural golden Pyrite flecks, solid weight, and confirmation that the stone is untreated. Clear photos and accurate weight details also help indicate quality. Q6: Is Afghan (Sar-e-Sang) Lapis Lazuli better than other origins? Lapis Lazuli from Afghanistan, Chile, and Russia is beautiful in its own way, but Afghan Sar-e-Sang Lapis is especially famous worldwide for its richer colour, better clarity, and striking golden Pyrite inclusions. Q7: Is this stone suitable for jewellery making? Yes, this rough Lapis Lazuli can be cut and polished for jewellery or used as a specimen for collections, carving, or crystal work. Q8: Why is the price reasonable despite the good quality? Even though this stone has excellent colour, natural golden Pyrite, and no , Lapis Lazuli is generally more affordable than many precious and other semi-precious stones, offering great value for its quality. Q9: Is this a good birthstone gift for September? Yes, Lapis Lazuli is traditionally associated with September and makes a meaningful and symbolic gift for birthdays or special occasions. Q10: Will the colour fade over time? No, since this stone is natural and untreated, its colour will remain stable with normal care and proper storage.
-  Updated: 2026-07-08T21:20:31Z
-  Vendor: Gemstone Insider
-  Product Type: Lapidary Rough
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Persian_lapis_rough.jpg?v=1770303929
-  Price: $260.00 USD
 [List Continued](https://www.gemstoneinsider.com/a/llms-agent/llms.txt?shop=c53a5f-00.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDQxODg1MDU2MjM1OSwibGFzdF92YWx1ZSI6IjEwNDE4ODUwNTYyMzU5In0%3D)
 
 ## Collections
@@ -1158,7 +1151,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Updated: 2026-10-25T05:13:12Z
   Total Products: 95
 - [Lapidary Rough For Cabbing / Tumbling](https://www.gemstoneinsider.com/collections/shop-rough-gemstones-crystals): Shop premium rough gemstones for cabochon cutting & lapidary work. Cabs grade, facet rough & raw crystals. Turquoise, jasper, agate & more. Perfect for gem cutting!
-  Updated: 2026-07-08T21:23:32Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 16
 - [Crystals Healing Pendants](https://www.gemstoneinsider.com/collections/crystals-healing-pendants-bulk): Shop authentic crystals healing pendants & natural stone pendant necklaces. Powerful healing crystal jewelry for chakra balancing & energy healing. Free shipping!
   Updated: 2026-07-08T20:28:45Z
@@ -1182,7 +1175,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Updated: 2026-10-25T05:13:12Z
   Total Products: 89
 - [New Arrival Stones](https://www.gemstoneinsider.com/collections/latest-gemstone-deals): Shop the latest natural gemstones, healing crystals & rare minerals. New arrivals include amethyst, citrine, tourmaline & more. Authentic, ethically sourced gems for collectors & jewellery makers.
-  Updated: 2026-10-25T05:14:05Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 208
 - [Emeralds](https://www.gemstoneinsider.com/collections/emeralds-gemstones): Discover stunning natural emerald gemstones at Gemstone Insider. Browse our curated collection of  emeralds in various cuts and sizes. Shop authentic emeralds today.
   Updated: 2026-09-25T11:26:47Z
@@ -1218,7 +1211,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Updated: 2026-07-08T21:22:45Z
   Total Products: 1
 - [Lapis Lazuli](https://www.gemstoneinsider.com/collections/lapis-lazuli): Shop authentic lapis lazuli gemstones & jewelry. Premium Afghan lapis, natural blue stones, handcrafted rings, pendants & beads.  genuine. Free shipping available.
-  Updated: 2026-07-08T21:23:32Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 6
 - [Ruby](https://www.gemstoneinsider.com/collections/ruby): Shop  natural ruby gemstones. Premium loose rubies in various cuts & sizes. Ethically sourced, professionally graded. Perfect for collectors & custom jewellery.
   Updated: 2026-07-08T21:23:45Z
@@ -1266,7 +1259,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Updated: 2026-10-11T17:41:38Z
   Total Products: 64
 - [Blue Gemstone](https://www.gemstoneinsider.com/collections/blue-gemstone): Shop authentic blue gemstones including sapphires, aquamarines, tanzanites & blue topaz. Premium quality natural stones with certification. Free shipping available.
-  Updated: 2026-10-11T17:41:38Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 47
 - [Brucite](https://www.gemstoneinsider.com/collections/natural-brucite-gemstones-rare-healing-crystals-stones): Shop authentic natural Brucite gemstones and rare healing crystals. Premium quality, ethically sourced Brucite stones for collectors and crystal enthusiasts. Free shipping available.
   Updated: 2026-07-08T20:28:48Z
@@ -1290,16 +1283,16 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Updated: 2026-07-08T21:23:41Z
   Total Products: 25
 - [All Type Rough Gemstones - Facet Grade- Lapidary - Crystals](https://www.gemstoneinsider.com/collections/all-rough-gems): Browse our complete all rough gemstones collection. Comprehensive catalog of uncut gems for faceting, cabbing & lapidary. Every rough stone variety in one place!
-  Updated: 2026-10-25T05:14:05Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 142
 - [Wholesale Rough Gemstones](https://www.gemstoneinsider.com/collections/wholesale-rough-gemstones): Buy wholesale rough gemstones in bulk or small lots. Premium uncut gems for jewelers, lapidaries & collectors. Competitive pricing on natural rough stones.
-  Updated: 2026-10-25T05:12:41Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 141
 - [Wholesale Loose Gemstones](https://www.gemstoneinsider.com/collections/wholesale-loose-gemstones): Buy wholesale loose gemstones in bulk quantities. Trade pricing on faceted gems for jewelers, retailers & resellers. Volume discounts on  natural stones.
   Updated: 2026-10-08T13:33:27Z
   Total Products: 35
 - [Start Up Gems Business Deals - Beginners' Parcels](https://www.gemstoneinsider.com/collections/start-up-gems-business-deals-beginners-parcels): Start your gemstone journey with beginner-friendly parcels, rough stones and faceted gems. Explore lots for cutting practice or your first inventory.
-  Updated: 2026-10-25T05:13:12Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 108
 
 ## Blogs
@@ -1378,7 +1371,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
 ## Policies
 
 - [Privacy Policy](https://www.gemstoneinsider.com/policies/privacy-policy)
-  Updated: 2026-10-29T16:47:36Z
+  Updated: 2026-12-08T19:14:04Z
 - [Shipping Policy](https://www.gemstoneinsider.com/policies/shipping-policy)
   Updated: 2025-11-05T18:19:43Z
 - [Refund Policy](https://www.gemstoneinsider.com/policies/refund-policy)
