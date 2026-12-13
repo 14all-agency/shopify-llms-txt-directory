@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-26T10:06:58Z
 - Contact Email: larolyn.young@gmail.com
-- Updated At: 2026-12-06T00:28:06.747Z
+- Updated At: 2026-12-13T00:33:15.152Z
 
 ## Collections
 
@@ -251,6 +251,15 @@
   - [Best Practices in Risk Management for Membership Groups](https://membershipintegrity.org/blogs/news/best-practices-in-risk-management-for-membership-groups): Best Practices in Risk Management for Membership Groups
     Updated: 2026-12-06T00:09:46Z
     Author: Membership Integrity
+  - [Improving Integrity with Membership Screening](https://membershipintegrity.org/blogs/news/improving-integrity-with-membership-screening): Improving Integrity with Membership Screening
+    Updated: 2026-12-08T16:11:09Z
+    Author: Membership Integrity
+  - [Streamlining Member Onboarding for Fraternal Organizations](https://membershipintegrity.org/blogs/news/streamlining-member-onboarding-for-fraternal-organizations): Streamlining Member Onboarding for Fraternal Organizations
+    Updated: 2026-12-10T14:13:09Z
+    Author: Membership Integrity
+  - [Essential Tips for Background Checks Nonprofits Need](https://membershipintegrity.org/blogs/news/essential-tips-for-background-checks-nonprofits-need): Essential Tips for Background Checks Nonprofits Need
+    Updated: 2026-12-13T00:09:05Z
+    Author: Membership Integrity
 
 ## Store Pages
 
@@ -354,7 +363,7 @@
 ## Policies
 
 - [Privacy Policy](https://membershipintegrity.org/policies/privacy-policy)
-  Updated: 2026-10-31T20:51:33Z
+  Updated: 2026-12-10T01:27:13Z
 
 ## Optional
 
