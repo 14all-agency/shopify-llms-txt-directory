@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-18T14:51:11Z
 - Contact Email: thedailygrindhouse2026@gmail.com
-- Updated At: 2026-12-06T00:25:40.043Z
+- Updated At: 2026-12-13T00:29:54.819Z
 
 ## Products
 
@@ -3354,7 +3354,7 @@
     Image: https://cdn.shopify.com/s/files/1/0825/3574/3730/files/unisex-garment-dyed-heavyweight-t-shirt-bay-front-2-69eb96a04f018.jpg?v=1785328594
     Price: $31.00 USD
 - [Men’s Box Tee - The Daily Grindhouse](https://thedailygrindhouse.com/products/men-s-box-tee): Want a tee with a flattering fit and sturdy construction? Look no further. Men’s boxy tee is the best choice for relaxed streetwear looks and layering. With a
-  Updated: 2026-12-02T09:11:28Z
+  Updated: 2026-12-07T15:29:11Z
   Vendor: The Daily Grindhouse
   Product Type: T-SHIRT
   Availability: Available
@@ -3456,7 +3456,7 @@
     Image: https://cdn.shopify.com/s/files/1/0825/3574/3730/files/mens-box-tee-vintage-white-front-69eb96ad3b0ff.jpg?v=1785328643
     Price: $30.00 USD
   - [Vintage White / XL](https://thedailygrindhouse.com/products/men-s-box-tee?variant=49110483370226)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0825/3574/3730/files/mens-box-tee-vintage-white-front-69eb96ad3b0ff.jpg?v=1785328643
     Price: $30.00 USD
   - [Vintage White / 2XL](https://thedailygrindhouse.com/products/men-s-box-tee?variant=49110483402994)
@@ -4106,7 +4106,7 @@
 ## Policies
 
 - [Privacy Policy](https://thedailygrindhouse.com/policies/privacy-policy)
-  Updated: 2026-10-31T20:15:13Z
+  Updated: 2026-12-09T21:17:36Z
 - [Shipping Policy](https://thedailygrindhouse.com/policies/shipping-policy)
   Updated: 2026-07-08T00:37:28Z
 - [Refund Policy](https://thedailygrindhouse.com/policies/refund-policy)
