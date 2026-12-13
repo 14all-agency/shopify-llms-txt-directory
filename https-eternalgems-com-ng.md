@@ -6,7 +6,7 @@
 - Timezone: Africa/Algiers
 - Created At: 2018-10-08T16:46:06Z
 - Contact Email: Helpdesk.eternalgems@gmail.com
-- Updated At: 2026-12-05T01:35:01.615Z
+- Updated At: 2026-12-13T00:15:55.242Z
 
 ## Products
 
@@ -1513,60 +1513,7 @@
   - [12](https://eternalgems.com.ng/products/new-21?variant=43685081350233)
     Availability: Available
     Price: ₦50,000.00 NGN
-- [The Sterling Titanium Wedding Band | Brushed Silver Comfort Fit Ring](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy): Discover The Sterling Titanium Wedding Band featuring a satin-brushed finish, polished groove detailing, comfort-fit interior, complimentary engraving, luxury gift box, 7-day size exchange, and a one-year warranty.
-  Updated: 2026-08-28T18:05:12Z
-  Vendor: Eternal Gems
-  Product Type: 
-  Availability: Available
-  - [6](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy?variant=43685089542233)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [7](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy?variant=43685089575001)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [8](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy?variant=43685089607769)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [9](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy?variant=43685089640537)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [10](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy?variant=43685089673305)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [11](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy?variant=43685089706073)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [12](https://eternalgems.com.ng/products/titanelite-silver-titanium-wedding-band-copy?variant=43685089738841)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-- [The Monarch Crest Titanium Wedding Band | 18K Gold-Tone Braided Wedding Ring](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy): Discover The Monarch Crest Titanium Wedding Band featuring an 18K gold-tone finish, braided centre channel, brushed exterior, comfort-fit interior, complimentary engraving, luxury gift box, 7-day size exchange, and a one-year warranty.
-  Updated: 2026-08-28T18:05:12Z
-  Vendor: Eternal Gems
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0059/0505/5833/files/IMG_4784_d52b0faa-9db8-486e-8a06-fb1a2849490d.jpg?v=1784754683
-  - [6](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115002969)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [7](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115035737)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [8](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115068505)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [9](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115101273)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [10](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115134041)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [11](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115166809)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [12](https://eternalgems.com.ng/products/atlas-silver-titanium-matte-wedding-band-copy?variant=43685115199577)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-[List Continued](https://eternalgems.com.ng/a/llms-agent/llms.txt?shop=eternalgems.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MjgxOTI5ODEwMDA5LCJsYXN0X3ZhbHVlIjoiODI4MTkyOTgxMDAwOSJ9)
+[List Continued](https://eternalgems.com.ng/a/llms-agent/llms.txt?shop=eternalgems.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MjgxOTI2MjM4Mjk3LCJsYXN0X3ZhbHVlIjoiODI4MTkyNjIzODI5NyJ9)
 
 ## Collections
 
@@ -3726,6 +3673,27 @@ Shop engagement rings, proposal rings, and wedding rings at our stores in Lagos,
     Author: Eternal Gems
   - [Exploring 18k Gold Engagement Rings: Are They the Right Fit for Your Memorable Proposal?](https://eternalgems.com.ng/blogs/know-your-rings/exploring-18k-gold-engagement-rings-are-they-the-right-fit-for-your-memorable-proposal): Exploring 18k Gold Engagement Rings: Are They the Right Fit for Your Memorable Proposal?
     Updated: 2026-12-05T00:47:48Z
+    Author: Eternal Gems
+  - [Everything You Need to Explore About Diamond Engagement Rings and Wedding Rings Today](https://eternalgems.com.ng/blogs/know-your-rings/everything-you-need-to-explore-about-diamond-engagement-rings-and-wedding-rings-today): Everything You Need to Explore About Diamond Engagement Rings and Wedding Rings Today
+    Updated: 2026-12-06T00:44:05Z
+    Author: Eternal Gems
+  - [Achieving Elegance: A Beginner's Guide to Selecting Sterling Silver Proposal Rings](https://eternalgems.com.ng/blogs/know-your-rings/achieving-elegance-a-beginners-guide-to-selecting-sterling-silver-proposal-rings): Achieving Elegance: A Beginner's Guide to Selecting Sterling Silver Proposal Rings
+    Updated: 2026-12-07T00:51:12Z
+    Author: Eternal Gems
+  - [How Affordable Wedding Rings Can Transform Your Special Day in Unique Styles](https://eternalgems.com.ng/blogs/know-your-rings/how-affordable-wedding-rings-can-transform-your-special-day-in-unique-styles): How Affordable Wedding Rings Can Transform Your Special Day in Unique Styles
+    Updated: 2026-12-08T00:49:06Z
+    Author: Eternal Gems
+  - [Delving into the Intricacies of Moissanite Wedding and Proposal Rings](https://eternalgems.com.ng/blogs/know-your-rings/delving-into-the-intricacies-of-moissanite-wedding-and-proposal-rings): Delving into the Intricacies of Moissanite Wedding and Proposal Rings
+    Updated: 2026-12-09T00:48:49Z
+    Author: Eternal Gems
+  - [Debunking Myths About Titanium vs Tungsten Wedding Bands for Modern Couples](https://eternalgems.com.ng/blogs/know-your-rings/debunking-myths-about-titanium-vs-tungsten-wedding-bands-for-modern-couples): Debunking Myths About Titanium vs Tungsten Wedding Bands for Modern Couples
+    Updated: 2026-12-10T00:48:25Z
+    Author: Eternal Gems
+  - [Finding Eternal Gems for the Best Choice in Wedding and Proposal Rings](https://eternalgems.com.ng/blogs/know-your-rings/finding-eternal-gems-for-the-best-choice-in-wedding-and-proposal-rings): Finding Eternal Gems for the Best Choice in Wedding and Proposal Rings
+    Updated: 2026-12-11T00:48:56Z
+    Author: Eternal Gems
+  - [Unraveling Diamond Wedding Rings: An Essential Guide to Enduring Excellence](https://eternalgems.com.ng/blogs/know-your-rings/unraveling-diamond-wedding-rings-an-essential-guide-to-enduring-excellence): Unraveling Diamond Wedding Rings: An Essential Guide to Enduring Excellence
+    Updated: 2026-12-12T00:42:55Z
     Author: Eternal Gems
 - [Care & Tips](https://eternalgems.com.ng/blogs/care-tips): Read about taking care of your rings and how to retain their brilliance always. Find a variety of steps on maintaining sterling silver rings, gold plated rings, diamond rings, gold rings and much more.
 Visit Eternal Gems stores in Lagos, Abuja, Owerri, Ibadan | Nigeria for more info.
