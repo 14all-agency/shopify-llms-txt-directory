@@ -6,7 +6,7 @@
 - Timezone: America/Bogota
 - Created At: 2026-05-28T21:11:21Z
 - Contact Email: creativita.110@gmail.com
-- Updated At: 2026-12-06T00:17:46.926Z
+- Updated At: 2026-12-13T00:21:47.835Z
 
 ## Products
 
@@ -54,8 +54,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/D_NQ_NP_2X_827805-MCO111921166917_052026-F.webp?v=1784561965
     Price: 239.700,00 $ COP
-- [Fibra Coliplus | Digestivo Natural con Fibra Soluble – Creativita](https://shopcreativita.com/products/fibra-coliplus-suplemento-digestivo-natural): Regula tu tránsito intestinal y elimina la inflamación con Fibra Coliplus. Psyllium, flor de Jamaica y té verde. 30 dosis. Envío gratis.
-  Updated: 2026-09-12T05:02:24Z
+- [Fibra Coliplus | Suplemento Digestivo | Creativita Shop](https://shopcreativita.com/products/fibra-coliplus-suplemento-digestivo-natural): Regula tu tránsito intestinal y elimina la inflamación con Fibra Coliplus. Psyllium, flor de Jamaica y té verde. 30 dosis. Envío gratis.
+  Updated: 2026-12-09T07:05:25Z
   Vendor: Creativita Shop
   Product Type: Suplementos
   Availability: Available
@@ -510,7 +510,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1772728421712_2b4d1641-1195-4b7b-9203-491eb4bb15e4.jpg?v=1780967460
     Price: 149.900,00 $ COP
 - [Puma Malla Dama | Tenis Deportivo Ligero – Creativita](https://shopcreativita.com/products/puma-malla-dama-tenis-deportivo-ligero): Tenis Puma Malla dama. Malla transpirable, suela flexible, cordones. Colores: Blanco Negro, Blanco Rosa, Blanco Amarillo, Negro Fucsia. Tallas 35-40.
-  Updated: 2026-09-10T03:48:46Z
+  Updated: 2026-12-08T06:18:46Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -612,7 +612,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/520053f3-e50f-407c-bf6e-363c4313ca9f.jpg?v=1781895879
     Price: 109.900,00 $ COP
 - [Cubrecanas 5 en 1 + Activador | Cobertura Total – Creativita](https://shopcreativita.com/products/cubrecanas-5-en-1-activador-60ml-cobertura-canas): Cubre tus canas al instante con el Kit Andross 5 en 1. Activador 60ml incluido, cobertura total desde la primera aplicación. Envío gratis Colombia.
-  Updated: 2026-09-10T04:09:41Z
+  Updated: 2026-12-08T06:18:48Z
   Vendor: Creativita Shop
   Product Type: Cosméticos Capilares
   Availability: Available
@@ -653,14 +653,14 @@
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_4674da66-b637-4229-804e-6a856b24051c.jpg?v=1785472434
   Price: 79.900,00 $ COP
 - [Kit Antera Tónico x3 + Shampoo Anticaída | Capilar – Creativita](https://shopcreativita.com/products/kit-antera-3-tonicos-capilares-shampoo-anticaida): Kit Antera: 3 Tónicos Capilares + Shampoo Anticaída. Fortalece la fibra, limpia el cuero cabelludo y reduce la caída. Apto hombres y mujeres. Envío gratis.
-  Updated: 2026-09-11T13:51:41Z
+  Updated: 2026-12-08T06:18:47Z
   Vendor: Creativita Shop
   Product Type: Cosméticos Capilares
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_6mhpbx6mhpbx6mhp.png?v=1784669595
   Price: 89.900,00 $ COP
 - [Shampoo Antera Cebolla Roja | Fortalecedor Capilar – Creativita](https://shopcreativita.com/products/shampoo-antera-fortalecedor-capilar-cebolla-roja): Shampoo Antera con cebolla roja, jengibre y glucógeno marino. Limpieza profunda, cabello más fuerte y saludable. Apto hombres y mujeres. Envío gratis Colombia.
-  Updated: 2026-09-11T13:59:20Z
+  Updated: 2026-12-08T06:18:48Z
   Vendor: Creativita Shop
   Product Type: Cosméticos Capilares
   Availability: Available
@@ -692,26 +692,19 @@
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_fs8qsffs8qsffs8q_1.png?v=1781584311
   Price: 69.900,00 $ COP
 - [Cepillo Alisador Iónico 2 en 1 | Antifrizz 80-230°C – Creativita](https://shopcreativita.com/products/cepillo-alisador-ionico-2-en-1-antifrizz): Cepillo Alisador Iónico 2 en 1: alisa y peina en un paso. Tecnología iónica, 80-230°C, calentamiento rápido, 45W. Cabello liso y brillante. Envío gratis.
-  Updated: 2026-09-11T14:14:02Z
+  Updated: 2026-12-08T06:18:48Z
   Vendor: Creativita Shop
   Product Type: Electrodomésticos para el Cabello
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_15f8e76c-b841-462f-bbd2-214d24333a4d.jpg?v=1785472435
   Price: 79.900,00 $ COP
 - [Reloj G-Force Smart GS-80 | AMOLED 3 Pulsos – Creativita](https://shopcreativita.com/products/reloj-inteligente-g-force-smart-gs80-amoled): Smartwatch G-Force GS-80 pantalla AMOLED, 3 pulsos intercambiables, Bluetooth, FitCloudPro. Monitor cardíaco, SpO2, sueño. Envío a toda Colombia.
-  Updated: 2026-09-11T14:18:23Z
+  Updated: 2026-12-08T06:18:48Z
   Vendor: Creativita Shop
   Product Type: Electrónicos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_lo3bc9lo3bc9lo3b_1.png?v=1785086180
   Price: 259.900,00 $ COP
-- [King Maker | Testosterona y Energía Masculina – Creativita](https://shopcreativita.com/products/king-maker-suplemento-testosterona-energia-hombre): Aumenta testosterona, masa muscular y energía con King Maker. Suplemento masculino premium con fórmula holística. Envío gratis a todo Colombia.
-  Updated: 2026-09-20T07:03:24Z
-  Vendor: Creativita Shop
-  Product Type: Suplementos
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f2155d4c-4423-4124-930a-daf450ebacb9.jpg?v=1785472437
-  Price: 89.900,00 $ COP
 - [Adidas Adizero Boston Unisex | Tenis Running Ligero – Creativita](https://shopcreativita.com/products/adidas-adizero-boston-unisex-tenis-running): Tenis Adidas Adizero Boston unisex. Capellada transpirable, suela antideslizante, amortiguación premium. Color Azul. Tallas 35-43. Envío Colombia.
   Updated: 2026-09-11T14:21:40Z
   Vendor: Creativita Shop
@@ -999,7 +992,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c6fd9989-3b64-4a34-8e58-cb0c893aa456_c44bbca6-4c3f-4e01-b6e3-4aa7fda8d90b.jpg?v=1784511543
     Price: 139.900,00 $ COP
 - [Adidas Japan Y45 Dama | Tenis Retro + Obsequio + Charms – Creativita](https://shopcreativita.com/products/adidas-japan-y45-dama-tenis-retro-urbano): Adidas Japan Y45 dama. Tenis retro urbano, suela goma, interior acolchado. Incluye obsequio y charms. 6 colores. Tallas 35-40. Envío Colombia.
-  Updated: 2026-09-11T15:03:32Z
+  Updated: 2026-12-08T06:18:50Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1455,7 +1448,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
     Price: 149.900,00 $ COP
 - [Adidas SL 72 Retro Dama | Tenis Vintage Urbano – Creativita](https://shopcreativita.com/products/adidas-sl-72-retro-dama-tenis-vintage-urbano): Tenis Adidas SL 72 Retro para dama. Diseño vintage, suela antideslizante, tallas 35-40. Colores café, negro, gris. Envío Colombia.
-  Updated: 2026-09-11T15:21:00Z
+  Updated: 2026-12-08T06:18:51Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1557,7 +1550,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/4a69318a-1179-4a08-a03b-c46da6fc1821_aa33022d-b72e-4d57-bcae-eb770f3d382a.jpg?v=1784492341
     Price: 149.900,00 $ COP
 - [Adidas Y45 Dama | Tenis Retro Urbano Vintage – Creativita](https://shopcreativita.com/products/adidas-y45-dama): Adidas Y45 Dama: diseño retro, interior acolchado, suela goma vintage. Colores Talco. Tallas 35-40. Envío gratis a toda Colombia.
-  Updated: 2026-09-11T15:24:47Z
+  Updated: 2026-12-08T06:18:52Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1768,7 +1761,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1750268258368.jpg?v=1785085343
     Price: 139.900,00 $ COP
 - [Adidas Nova Flow Dama | Tenis Deportivo Suela Alta – Creativita](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta): Tenis Adidas Nova Flow dama. Suela alta ultraligera, interior acolchado, diseño moderno. 4 colores. Tallas 35-40. Envío rápido Colombia.
-  Updated: 2026-09-11T15:38:28Z
+  Updated: 2026-12-08T06:18:52Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1870,7 +1863,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/b732052b-4174-4ea3-92c2-4c2fa83eebd5_7340d25d-3625-4390-97b4-1815975f36fe.jpg?v=1783183383
     Price: 159.900,00 $ COP
 - [Mafalda Adidas Retro Dama | Calzado Vintage Mary Jane – Creativita](https://shopcreativita.com/products/mafalda-adidas-retro-dama-calzado-vintage-mary-jane): Mafalda Adidas Retro dama estilo Mary Jane. Cuero premium, correa ajustable, suela antideslizante. 5 colores. Tallas 35-40. Envío Colombia.
-  Updated: 2026-09-11T15:46:00Z
+  Updated: 2026-12-08T06:18:52Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2086,7 +2079,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1774908167036_c505a614-cd26-40cb-9713-8703a0948bbc.jpg?v=1782673110
     Price: 149.900,00 $ COP
 - [Baleta Adidas Dama | Calzado Urbano Ligero – Creativita](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero): Baleta Adidas dama. Diseño minimalista, interior acolchado, suela antideslizante. Colores: Rojo, Blanco Negro, Negro Blanco. Tallas 35-40. Envío Colombia.
-  Updated: 2026-09-11T15:54:25Z
+  Updated: 2026-12-08T06:18:53Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2699,87 +2692,186 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1772635136560.jpg?v=1781550851
     Price: 139.900,00 $ COP
-[List Continued](https://shopcreativita.com/a/llms-agent/llms.txt?shop=gvek6t-ru.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjgzMzM4NTM0OTc5LCJsYXN0X3ZhbHVlIjoiNzY4MzMzODUzNDk3OSJ9)
+- [Adidas Urban Glow Dama | Tenis Urbano Atrevido – Creativita](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano): Adidas Urban Glow Dama: diseño vanguardista, 4 colores vibrantes, tallas 35-40. Estructura ergónomica, suela resistente. Ideal para el día a día. Envío gratis.
+  Updated: 2026-09-11T16:35:18Z
+  Vendor: Creativita Shop
+  Product Type: Calzado
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f7930935-66a5-4119-b1b5-145610b5cfde.jpg?v=1780965381
+  - [Rosa negro / 35](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036380227)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482612619.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa negro / 36](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036412995)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482612619.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa negro / 37](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036445763)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482612619.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa negro / 38](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036478531)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482612619.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa negro / 39](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036511299)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482612619.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa negro / 40](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036544067)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482612619.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Blanco lila / 35](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036576835)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f7930935-66a5-4119-b1b5-145610b5cfde.jpg?v=1780965381
+    Price: 139.900,00 $ COP
+  - [Blanco lila / 36](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036609603)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f7930935-66a5-4119-b1b5-145610b5cfde.jpg?v=1780965381
+    Price: 139.900,00 $ COP
+  - [Blanco lila / 37](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036642371)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f7930935-66a5-4119-b1b5-145610b5cfde.jpg?v=1780965381
+    Price: 139.900,00 $ COP
+  - [Blanco lila / 38](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036675139)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f7930935-66a5-4119-b1b5-145610b5cfde.jpg?v=1780965381
+    Price: 139.900,00 $ COP
+  - [Blanco lila / 39](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036707907)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f7930935-66a5-4119-b1b5-145610b5cfde.jpg?v=1780965381
+    Price: 139.900,00 $ COP
+  - [Blanco lila / 40](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036740675)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f7930935-66a5-4119-b1b5-145610b5cfde.jpg?v=1780965381
+    Price: 139.900,00 $ COP
+  - [Rosa vinotinto / 35](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036773443)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482599395.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa vinotinto / 36](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036806211)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482599395.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa vinotinto / 37](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036838979)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482599395.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa vinotinto / 38](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036871747)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482599395.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa vinotinto / 39](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036904515)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482599395.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Rosa vinotinto / 40](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036937283)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482599395.jpg?v=1781549767
+    Price: 139.900,00 $ COP
+  - [Negro morado / 35](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357036970051)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482627742.jpg?v=1781549768
+    Price: 139.900,00 $ COP
+  - [Negro morado / 36](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357037002819)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482627742.jpg?v=1781549768
+    Price: 139.900,00 $ COP
+  - [Negro morado / 37](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357037035587)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482627742.jpg?v=1781549768
+    Price: 139.900,00 $ COP
+  - [Negro morado / 38](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357037068355)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482627742.jpg?v=1781549768
+    Price: 139.900,00 $ COP
+  - [Negro morado / 39](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357037101123)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482627742.jpg?v=1781549768
+    Price: 139.900,00 $ COP
+  - [Negro morado / 40](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano?variant=43357037133891)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1756482627742.jpg?v=1781549768
+    Price: 139.900,00 $ COP
+[List Continued](https://shopcreativita.com/a/llms-agent/llms.txt?shop=gvek6t-ru.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjgzMzQzMDg5NzMxLCJsYXN0X3ZhbHVlIjoiNzY4MzM0MzA4OTczMSJ9)
 
 ## Collections
 
-- [Página de inicio](https://shopcreativita.com/collections/frontpage)
-  Updated: 2026-09-15T18:22:05Z
-  Total Products: 1
-- [TENIS Y CALZADO](https://shopcreativita.com/collections/tenis-y-calzado): Encuentra el equilibrio perfecto entre estilo urbano, comodidad y resistencia. Descubre nuestro catálogo con las marcas más exclusivas de tenis del mercado, diseñados para quienes imponen su propio ritmo en la calle. Modelos seleccionados con altos estándares de calidad y listos para cualquier terreno. Envíos seguros a nivel nacional con todas las opciones de pago. ¡Elige tus favoritos hoy mismo!
-  Updated: 2026-11-20T22:01:51Z
-  Total Products: 280
-- [MODA Y ACCESORIOS](https://shopcreativita.com/collections/moda-y-accesorios): Elevamos tu outfit diario con complementos diseñados para destacar. Encuentra desde gorras de corte premium y camisetas con el fit perfecto, hasta una exclusiva selección de perfumería de alta fijación que define tu presencia. Tu estilo, nuestras facilidades: Calidad Premium: Selección Óptima en cada detalle. Compra sin fricciones: Pago Contra Entrega, Sistecrédito, PSE, tarjetas y transferencia. Despacho Inmediato: Envío hoy mismo a cualquier parte del país.
-  Updated: 2026-11-21T21:08:08Z
+- [TENIS Y CALZADO](https://shopcreativita.com/collections/tenis-y-calzado): Explora tenis, botas y calzado casual en Creativita Shop. Compara modelos, colores y tallas para tu estilo urbano. Envíos en Colombia.
+  Updated: 2026-12-12T20:52:05Z
+  Total Products: 290
+- [MODA Y ACCESORIOS](https://shopcreativita.com/collections/moda-y-accesorios): Descubre ropa, bolsos, gorras y accesorios en Creativita Shop. Combina prendas y complementos a tu manera, con envíos dentro de Colombia.
+  Updated: 2026-12-12T17:33:18Z
   Total Products: 68
-- [TECNOLOGÍA](https://shopcreativita.com/collections/tecnologia): No solo busques lo último, busca lo que realmente optimiza tu día. Nuestra colección de tecnología reúne gadgets de alto rendimiento, desde smartwatches que miden tu ritmo hasta sistemas de audio de fidelidad extrema, diseñados para quienes integran la tecnología como una extensión de su potencial. ¿Qué encuentras en Creativita Shop? Funcionalidad Real: Gadgets probados para rendir en trabajo, entrenamiento o movimiento urbano. Seguridad Total: Paga como prefieras: Contra Entrega, Sistecredito, PSE, tarjetas o transferencia. Respaldo Directo: Garantía real y despacho inmediato a todo el país. Lleva tu día a día al siguiente nivel.
-  Updated: 2026-10-26T16:48:46Z
+- [TECNOLOGÍA](https://shopcreativita.com/collections/tecnologia): Encuentra audífonos Bluetooth, parlantes y combos con reloj inteligente en Creativita Shop. Compara funciones y conexiones. Envíos en Colombia.
+  Updated: 2026-12-12T17:33:23Z
   Total Products: 26
-- [SALUD Y BELLEZA](https://shopcreativita.com/collections/salud-y-bienestar): ¿Sientes que tu ritmo diario te agota? En Creativita Shop, seleccionamos soluciones de nutrición y cuidado personal diseñadas para devolverte el equilibrio y la energía que necesitas para rendir al máximo. ¿Por qué elegir nuestra línea de Bienestar? Resultados Reales: Fórmulas de alta calidad para optimizar tu rendimiento. Compra Fácil: Paga Contra Entrega, Sistecredito, PSE, tarjetas o transferencia. Seguridad Total: Respaldamos tu salud con envíos rápidos y garantía en cada producto. Recupera tu energía hoy.
-  Updated: 2026-11-14T22:49:17Z
-  Total Products: 152
-- [OFERTAS Y DESCUENTOS](https://shopcreativita.com/collections/ofertas-y-descuentos): No dejes pasar el estilo que buscas a un precio irrepetible. Hemos seleccionado piezas clave en calzado, Salud, moda y tecnología con descuentos especiales por tiempo limitado. ¿Por qué aprovechar ahora? Precios Imbatibles: Calidad premium con el mejor ahorro. Seguridad Total: Pago Contra Entrega, Sistecrédito, tarjetas, PSE y transferencia. Despacho Inmediato: Recibe tu pedido sin largas esperas.
-  Updated: 2026-12-01T19:19:54Z
-  Total Products: 32
-- [Colección Nike: Estilo Urbano de Alta Gama](https://shopcreativita.com/collections/nike-rendimiento-y-maestria): En Creativita Shop, elegimos cada par de nuestra colección Nike buscando la máxima precisión y confort. Estilo urbano diseñado para quienes no se detienen. ¿Por qué elegirnos? Calidad Superior: Acabados premium en cada detalle. Compra Fácil y Segura: Pago Contra Entrega, PSE, tarjetas, transferencia y Sistecredito. Tu ritmo, tu elección.
-  Updated: 2026-11-19T12:21:19Z
-  Total Products: 79
-- [Adidas Collection: Rendimiento y Estilo Técnico](https://shopcreativita.com/collections/adidas-precision-y-vanguardia): En Creativita Shop, elevamos el estándar. Nuestra selección Adidas destaca por una ingeniería 1:1 de precisión, creada para quienes exigen rendimiento puro y una estética impecable en cada movimiento. Lo que nos hace únicos: Calidad de Ingeniería 1:1: Acabados que replican la excelencia en cada detalle. Flexibilidad en tus Pagos: Pago Contra Entrega, Sistecredito, tarjetas, PSE y transferencia. Tu meta empieza aquí.
-  Updated: 2026-09-24T17:07:49Z
+- [SALUD Y BELLEZA](https://shopcreativita.com/collections/salud-y-bienestar): Explora cuidado capilar, productos corporales y suplementos en Creativita Shop. Consulta presentación y modo de uso de cada referencia en Colombia.
+  Updated: 2026-12-12T17:33:22Z
+  Total Products: 148
+- [OFERTAS Y DESCUENTOS](https://shopcreativita.com/collections/ofertas-y-descuentos): Explora las ofertas de Creativita Shop en perfumes, calzado y otros artículos del catálogo. Compara precios y condiciones de cada referencia.
+  Updated: 2026-12-12T17:33:23Z
+  Total Products: 33
+- [Nike: tenis, ropa y accesorios](https://shopcreativita.com/collections/nike-rendimiento-y-maestria): Explora tenis Nike de estilo urbano, casual y deportivo en Creativita Shop. Compara referencias, colores y tallas. Envíos dentro de Colombia.
+  Updated: 2026-12-12T17:33:20Z
+  Total Products: 78
+- [Adidas Collection: Rendimiento y Estilo Técnico](https://shopcreativita.com/collections/adidas-precision-y-vanguardia): Descubre tenis Adidas para mujer y opciones unisex en Creativita Shop. Compara modelos, colores y tallas para tus conjuntos diarios en Colombia.
+  Updated: 2026-12-12T17:33:21Z
   Total Products: 107
-- [PERFUMERÍA](https://shopcreativita.com/collections/perfumeria): Explora perfumes, sets y fragancias para mujer, hombre y unisex en Creativita Shop. Compra en Colombia con opciones de pago flexibles.
-  Updated: 2026-12-01T20:26:40Z
-  Total Products: 104
-- [UNIVERSO FEMENINO: Moda y Accesorios](https://shopcreativita.com/collections/universo-femenino-moda-y-accesorios): Bienvenida a nuestro espacio exclusivo para ti. En Universo Femenino hemos reunido todo lo necesario para complementar tu estilo en un solo lugar. Desde las últimas tendencias en moda urbana hasta los accesorios que marcan la diferencia en tu look diario. ¿Qué encuentras en esta colección? Moda Versátil: Camisetas, conjuntos, pantalonetas y prendas diseñadas para combinar comodidad y estilo. Accesorios Esenciales: El toque final para elevar cualquier outfit y resaltar tu personalidad. Calidad Garantizada: Materiales seleccionados para ofrecerte durabilidad en cada prenda. Variedad Constante: Actualizamos nuestra selección para que siempre encuentres algo nuevo. Compra fácil, recibe rápido: Olvídate de las complicaciones. Selecciona lo que te gusta, elige tu método de pago —incluyendo pago contra entrega— y recibe en la puerta de tu casa.
-  Updated: 2026-11-21T19:22:29Z
+- [PERFUMERÍA](https://shopcreativita.com/collections/perfumeria): Encuentra perfumes para mujer, hombre y unisex en Creativita Shop. Compara presentación, concentración y perfil aromático. Envíos en Colombia.
+  Updated: 2026-12-12T20:26:32Z
+  Total Products: 125
+- [UNIVERSO FEMENINO: Moda y Accesorios](https://shopcreativita.com/collections/universo-femenino-moda-y-accesorios): Explora jeans, bolsos, accesorios y conjuntos para mujer en Creativita Shop. Descubre combinaciones para tu estilo. Envíos dentro de Colombia.
+  Updated: 2026-12-12T17:33:20Z
   Total Products: 41
-- [UNIVERSO MASCULINO: Moda y Accesorios](https://shopcreativita.com/collections/universo-masculino-moda-y-accesorios): Bienvenido a tu espacio. En Universo Masculino hemos seleccionado lo mejor en tendencia urbana y accesorios para el hombre que busca estilo sin complicaciones. Desde prendas básicas esenciales para tu día a día hasta los complementos que definen tu imagen, aquí encuentras todo lo necesario para destacar. ¿Qué encuentras en esta colección? Estilo Urbano: Camisetas, conjuntos, pantalonetas y prendas con el ajuste perfecto para tu ritmo de vida. Accesorios Clave: Gorras, relojes y complementos seleccionados para resaltar tu personalidad. Calidad y Resistencia: Ropa diseñada para el uso diario, con materiales que mantienen su forma, color y durabilidad. Catálogo Actualizado: Renovamos nuestras opciones constantemente para que siempre tengas lo último en tendencia. Compra fácil, recibe rápido: No te compliques. Elige tus prendas, selecciona tu método de pago —incluyendo pago contra entrega— y recibe tu pedido directamente en la puerta de tu casa.
-  Updated: 2026-11-21T20:30:09Z
-  Total Products: 37
-- [Puma Collection: Dinamismo y Vanguardia Urbana](https://shopcreativita.com/collections/puma-collection-dinamismo-y-vanguardia-urbana): En Creativita Shop, nos mueve la evolución. Nuestra selección Puma es el equilibrio perfecto entre la tecnología de alto impacto y un diseño disruptivo, ideal para quienes imponen el ritmo en su día a día. Lo que nos hace únicos: Vanguardia en Movimiento: Prendas y calzado diseñados para maximizar tu agilidad y estilo personal. Flexibilidad en tus Pagos: Pago Contra Entrega, Sistecredito, tarjetas, PSE y transferencia. Tu ritmo, tu estilo.
-  Updated: 2026-09-30T15:55:09Z
+- [UNIVERSO MASCULINO: Moda y Accesorios](https://shopcreativita.com/collections/universo-masculino-moda-y-accesorios): Descubre carrieles, billeteras, gorras y conjuntos de accesorios para hombre en Creativita Shop. Compara sus detalles y compra en Colombia.
+  Updated: 2026-12-12T17:33:23Z
+  Total Products: 36
+- [Puma Collection: Dinamismo y Vanguardia Urbana](https://shopcreativita.com/collections/puma-collection-dinamismo-y-vanguardia-urbana): Explora tenis Puma para mujer, hombre y opciones unisex en Creativita Shop. Compara diseños casuales y deportivos, colores y tallas en Colombia.
+  Updated: 2026-12-12T17:33:21Z
   Total Products: 39
-- [New Balance: Equilibrio entre Tecnología y Estilo](https://shopcreativita.com/collections/new-balance-equilibrio-entre-tecnologia-y-estilo): En Creativita Shop, valoramos la maestría detrás de cada paso. Nuestra selección New Balance combina la herencia deportiva con la máxima innovación en confort, diseñada para quienes no sacrifican la comodidad por la tendencia. Lo que nos hace únicos: Tecnología en Confort: Amortiguación avanzada que se adapta a tu ritmo diario. Flexibilidad en tus Pagos: Pago Contra Entrega, Sistecredito, tarjetas, PSE y transferencia. Diseño que trasciende.
-  Updated: 2026-10-26T18:19:22Z
+- [New Balance: Equilibrio entre Tecnología y Estilo](https://shopcreativita.com/collections/new-balance-equilibrio-entre-tecnologia-y-estilo): Descubre tenis New Balance para mujer y opciones unisex en Creativita Shop. Explora modelos 530 y combinaciones de color. Envíos en Colombia.
+  Updated: 2026-12-12T17:33:19Z
   Total Products: 34
-- [Reebok: Legado de Rendimiento y Estilo Retro](https://shopcreativita.com/collections/reebok-legado-de-rendimiento-y-estilo-retro): En Creativita Shop, celebramos lo clásico con la mirada puesta en el futuro. Nuestra selección Reebok fusiona la herencia icónica del fitness con diseños vanguardistas, ideal para quienes buscan autenticidad y resistencia en cada paso. Lo que nos hace únicos: Iconos del Estilo: Diseños legendarios que marcan tendencia dentro y fuera del gimnasio. Flexibilidad en tus Pagos: Pago Contra Entrega, Sistecredito, tarjetas, PSE y transferencia. Autenticidad en cada detalle.
-  Updated: 2026-10-17T21:57:41Z
+- [Reebok: Legado de Rendimiento y Estilo Retro](https://shopcreativita.com/collections/reebok-legado-de-rendimiento-y-estilo-retro): Explora tenis Reebok casuales, escolares e infantiles en Creativita Shop. Compara modelos con cordones o velcro y tallas. Envíos en Colombia.
+  Updated: 2026-12-12T17:33:18Z
   Total Products: 8
-- [All Star: El Ícono de la Identidad Urbana](https://shopcreativita.com/collections/all-star-el-icono-de-la-identidad-urbana): En Creativita Shop, apostamos por los clásicos que nunca pasan de moda. Nuestra selección All Star reúne el diseño atemporal y la versatilidad de una leyenda, creada para quienes marcan su propio camino con autenticidad. Lo que nos hace únicos: Diseño Legendario: El estilo original que ha definido generaciones. Flexibilidad en tus Pagos: Pago Contra Entrega, Sistecredito, tarjetas, PSE y transferencia. Tu esencia, tu historia.
-  Updated: 2026-08-02T17:53:11Z
+- [All Star: El Ícono de la Identidad Urbana](https://shopcreativita.com/collections/all-star-el-icono-de-la-identidad-urbana): All Star en Creativita Shop: inspiración para combinar calzado de estilo urbano con jeans, camisetas y prendas relajadas. Dale tu sello a cada conjunto.
+  Updated: 2026-12-12T17:33:22Z
   Total Products: 0
-- [ASICS: Domina el Terreno con Soporte Inteligente](https://shopcreativita.com/collections/asics-domina-el-terreno-con-soporte-inteligente): ¿Sientes que tus pies necesitan más que solo zapatos? En Creativita Shop, sabemos que el rendimiento real nace de la estabilidad. Con nuestra selección ASICS, no solo eliges un diseño; eliges un sistema de amortiguación diseñado para proteger cada impacto y potenciar tu resistencia natural. Lo que nos hace resaltar: Tu cuerpo te lo agradecerá: Ingeniería enfocada en corregir la pisada y brindar confort absoluto. Libertad de compra: Tú decides cómo pagar: Pago Contra Entrega, Sistecrédito, tarjetas, PSE o transferencia. La tecnología se pone a tus pies.
-  Updated: 2026-11-14T21:56:38Z
+- [ASICS: Domina el Terreno con Soporte Inteligente](https://shopcreativita.com/collections/asics-domina-el-terreno-con-soporte-inteligente): Descubre tenis ASICS Novablast 5 y Gel-Kinetic Fluent en Creativita Shop. Compara sus características, diseños y tallas para comprar en Colombia.
+  Updated: 2026-12-12T17:33:19Z
   Total Products: 3
-- [On Cloud: Desafía la Gravedad en Cada Paso](https://shopcreativita.com/collections/on-cloud-desafia-la-gravedad-en-cada-paso): ¿Alguna vez has querido caminar sobre las nubes? No es una metáfora. En Creativita Shop, hemos traído la innovación de On Cloud para quienes entienden que el peso es el enemigo del movimiento. Su tecnología de amortiguación es el puente entre el alto rendimiento deportivo y una ligereza que te hará olvidar que llevas zapatos puestos. Lo que nos hace resaltar: Ingeniería suiza de precisión: Estructuras inteligentes que se activan solo cuando aterrizas. Tú tienes el control total: Elige tu método favorito: Pago Contra Entrega, Sistecredito, tarjetas, PSE o transferencia. La comodidad, elevada a un nuevo nivel.
-  Updated: 2026-09-16T15:42:08Z
+- [On Cloud: Desafía la Gravedad en Cada Paso](https://shopcreativita.com/collections/on-cloud-desafia-la-gravedad-en-cada-paso): Explora tenis On Cloud para mujer, hombre y opciones unisex en Creativita Shop. Compara modelos, materiales y colores. Envíos dentro de Colombia.
+  Updated: 2026-12-12T17:33:22Z
   Total Products: 27
-- [Vélez: Maestría en Cuero y Estilo Atemporal](https://shopcreativita.com/collections/velez-maestria-en-cuero-y-estilo-atemporal): ¿Buscas elevar tu estilo con piezas que marcan la diferencia? En Creativita Shop, nos dedicamos a ofrecer versiones de alta fidelidad que capturan la esencia artesanal de Vélez. Trabajamos con estándares de fabricación G5, donde cada textura y costura se cuida para que el resultado final sea una experiencia de uso impecable y sofisticada. Lo que nos hace resaltar: Precisión 1:1: Fabricación de alto nivel que respeta la estética y funcionalidad original. Flexibilidad en tus pagos: Pago Contra Entrega, Sistecredito, tarjetas, PSE y transferencia. El estándar que tu closet merece, sin sobrecostos.
-  Updated: 2026-10-08T18:29:39Z
+- [Vélez: Maestría en Cuero y Estilo Atemporal](https://shopcreativita.com/collections/velez-maestria-en-cuero-y-estilo-atemporal): Descubre bolsos, carrieles, billeteras, gorras y combos Vélez en Creativita Shop. Consulta materiales y contenido de cada conjunto. Envíos en Colombia.
+  Updated: 2026-12-12T17:33:19Z
   Total Products: 17
-- [FILA: Maestría en Estilo Urbano y Rendimiento Deportivo](https://shopcreativita.com/collections/fila-maestria-en-estilo-urbano-y-rendimiento-deportivo): ¿Buscas el equilibrio perfecto entre el legado deportivo y la vanguardia urbana? En Creativita Shop, te presentamos nuestra selección de FILA, una marca que ha definido generaciones con su estética audaz y su confort inigualable. Trabajamos con estándares de fabricación G5, asegurando que cada detalle, desde la icónica suela hasta los acabados, respete la esencia de la marca original. Lo que nos hace resaltar: Autenticidad en cada paso: Versiones de alta fidelidad que capturan el ADN deportivo de FILA, pensadas para quienes no sacrifican la comodidad por el estilo. Flexibilidad en tus pagos: Compra con total tranquilidad mediante Pago Contra Entrega, Sistecredito, tarjetas, PSE y transferencia. El estándar que tu closet merece: Calidad de primer nivel, diseñada para resistir tu ritmo diario sin sobrecostos.
-  Updated: 2026-09-24T17:02:01Z
+- [FILA: Maestría en Estilo Urbano y Rendimiento Deportivo](https://shopcreativita.com/collections/fila-maestria-en-estilo-urbano-y-rendimiento-deportivo): Explora tenis FILA para mujer y hombre en Creativita Shop. Compara modelos de malla y material sintético, tallas y detalles. Envíos en Colombia.
+  Updated: 2026-12-12T17:33:24Z
   Total Products: 3
-- [LE COQ SPORTIF: Herencia Francesa y Estilo Auténtico](https://shopcreativita.com/collections/le-coq-sportif-herencia-francesa-y-estilo-autentico): Eleva tu estándar diario con la sofisticación inconfundible de Le Coq Sportif. Inspirada en la tradición deportiva francesa, esta colección rinde homenaje a la pureza del diseño europeo y a la autenticidad de quien no necesita seguir reglas para destacar. En Creativita Shop, hemos seleccionado piezas bajo el estándar G5, garantizando que cada costura y cada detalle de su silueta rinda tributo a la excelencia técnica de la marca. Por qué elegir este legado: Sofisticación funcional: Calzado y prendas que transitan sin esfuerzo entre el rendimiento atlético y el minimalismo urbano. Confianza total en tu compra: Respaldamos tu experiencia con diversas opciones de pago: Contra Entrega, Sistecredito, PSE, tarjetas y transferencia. Calidad de maestría: Un estándar diseñado para quienes aprecian la historia, la comodidad superior y la durabilidad sin complicaciones.
-  Updated: 2026-08-02T17:53:11Z
+- [LE COQ SPORTIF: Herencia Francesa y Estilo Auténtico](https://shopcreativita.com/collections/le-coq-sportif-herencia-francesa-y-estilo-autentico): Le Coq Sportif en Creativita Shop: inspiración deportiva para conjuntos casuales, combinaciones limpias y detalles de color en tu estilo diario.
+  Updated: 2026-12-12T20:52:05Z
+  Total Products: 1
+- [DIESEL: Audacia Urbana y Estilo Rebelde](https://shopcreativita.com/collections/diesel-audacia-urbana-y-estilo-rebelde): Diesel en Creativita Shop: inspiración urbana, contrastes y combinaciones con denim para expresar tu personalidad en tus conjuntos de todos los días.
+  Updated: 2026-12-12T17:33:24Z
   Total Products: 0
-- [DIESEL: Audacia Urbana y Estilo Rebelde](https://shopcreativita.com/collections/diesel-audacia-urbana-y-estilo-rebelde): Diesel no es solo una marca, es una declaración de principios. En Creativita Shop, hemos seleccionado lo mejor de la linea G5 que captura la esencia disruptiva y el diseño vanguardista que ha posicionado a Diesel en la cima de la cultura urbana global. No vendemos solo un par de tenis; ofrecemos una armadura para quienes desafían lo convencional y marcan su propio camino. Por qué Diesel es la elección de los audaces: Actitud Disruptiva: Diseños que rompen la monotonía, ideales para quienes buscan autenticidad en cada paso. Calidad que Resiste: Ingeniería de alta fidelidad (G5) que garantiza durabilidad sin sacrificar el estilo icónico de la marca. Compra sin barreras: Tu experiencia es nuestra prioridad. Contamos con Pago Contra Entrega, Sistecredito, PSE, transferencias y tarjetas para que nada te detenga. Estética de Vanguardia: La fusión perfecta entre el legado industrial de Diesel y la comodidad necesaria para conquistar el asfalto.
-  Updated: 2026-08-02T17:53:11Z
+- [HUGO BOSS: Precisión y Estilo Ejecutivo Premium](https://shopcreativita.com/collections/hugo-boss-precision-y-estilo-ejecutivo-premium): Descubre tenis Hugo Boss para hombre en Creativita Shop. Explora diseños casuales, colores y materiales de cada modelo. Envíos dentro de Colombia.
+  Updated: 2026-12-12T17:33:25Z
+  Total Products: 18
+- [BRAHMA: Botas, tenis y combos de estilo casual](https://shopcreativita.com/collections/brahma-resistencia-extrema-y-aventura-urbana): Explora botas, tenis y combos Brahma en Creativita Shop. Compara tallas, colores y accesorios incluidos para tu estilo casual. Envíos en Colombia.
+  Updated: 2026-12-12T20:15:55Z
+  Total Products: 21
+- [BOSI: Elegancia Artesanal y Estilo en Cuero](https://shopcreativita.com/collections/bosi-elegancia-artesanal-y-estilo-en-cuero): Bosi en Creativita Shop: inspiración para combinar calzado de estilo casual y elegante con jeans, pantalones y detalles que completan tu imagen.
+  Updated: 2026-12-12T17:33:25Z
   Total Products: 0
-- [HUGO BOSS: Precisión y Estilo Ejecutivo Premium](https://shopcreativita.com/collections/hugo-boss-precision-y-estilo-ejecutivo-premium): La maestría no se improvisa, se proyecta. Hugo Boss es el estándar global del hombre que entiende que su imagen es su primera herramienta de éxito. En Creativita Shop, presentamos una selección G5 que fusiona la elegancia impecable del diseño alemán con la versatilidad urbana contemporánea. Eleva tu presencia y proyecta una seguridad inquebrantable en cada paso que das. Por qué Hugo Boss es tu activo más valioso: Diseño de Autoridad: Siluetas refinadas que comunican éxito y disciplina. Calidad de Ingeniería: Acabados de alta fidelidad que garantizan una experiencia premium sin complicaciones. Flexibilidad Financiera: Compras seguras con Pago Contra Entrega, Sistecredito, PSE, tarjetas y transferencias. Presencia Impecable: El equilibrio justo entre la sobriedad ejecutiva y la comodidad del día a día.
-  Updated: 2026-09-30T14:51:29Z
-  Total Products: 17
-- [BRAHMA: Resistencia Extrema y Aventura Urbana](https://shopcreativita.com/collections/brahma-resistencia-extrema-y-aventura-urbana): Diseñadas para quienes no se detienen ante los retos del camino. La línea Brahma es el estándar de máxima durabilidad y protección. En Creativita Shop, traemos esta selección G5 pensada para el trabajador, el viajero y el aventurero urbano que exige un calzado que aguante tanto como él. No es solo robustez; es la tranquilidad de saber que tus pies están protegidos bajo cualquier condición. Por qué Brahma es el escudo que necesitas: Durabilidad Blindada: Construcción robusta diseñada para soportar terrenos exigentes y uso rudo. Seguridad y Confort: Tecnología enfocada en proteger el pie sin sacrificar la comodidad durante largas jornadas. Facilidad Total: Compra con Pago Contra Entrega, Sistecredito, PSE, tarjetas y transferencias. Estilo Funcional: El diseño que combina la estética de la aventura con la eficacia que tu ritmo de vida requiere.
-  Updated: 2026-10-26T20:24:31Z
-  Total Products: 19
-- [BOSI: Elegancia Artesanal y Estilo en Cuero](https://shopcreativita.com/collections/bosi-elegancia-artesanal-y-estilo-en-cuero): La verdadera calidad se siente al tacto. En Creativita Shop, presentamos la selección G5 de Bosi, donde la tradición artesanal del cuero se encuentra con el diseño contemporáneo. Cada pieza es una inversión en estilo y durabilidad, pensada para quienes no aceptan menos que la perfección en su calzado y accesorios. Proyecta una imagen de sofisticación que trasciende las tendencias. Por qué Bosi es tu elección maestra: Maestría en Cuero: Acabados premium que realzan tu presencia con naturalidad y distinción. Durabilidad Ética: Materiales seleccionados bajo los más altos estándares G5 para garantizar una vida útil prolongada. Facilidad Total: Compra con Pago Contra Entrega, Sistecrédito, PSE, tarjetas y transferencias. Sofisticación Versátil: Diseños que dominan tanto entornos formales como los momentos donde el estilo es el protagonista.
-  Updated: 2026-08-02T17:53:11Z
+- [CATERPILLAR: Poder Industrial y Durabilidad Extrema](https://shopcreativita.com/collections/caterpillar-poder-industrial-y-durabilidad-extrema): Caterpillar en Creativita Shop: inspiración de calzado con carácter robusto para combinar con denim, prendas casuales y una estética urbana definida.
+  Updated: 2026-12-12T17:33:26Z
   Total Products: 0
-- [CATERPILLAR: Poder Industrial y Durabilidad Extrema](https://shopcreativita.com/collections/caterpillar-poder-industrial-y-durabilidad-extrema): Si el camino es duro, necesitas un equipo que lo sea aún más. En Creativita Shop, presentamos la selección G5 de Caterpillar, diseñada para aquellos que transforman el mundo con sus propias manos. Fusionamos la ingeniería de resistencia pesada con una comodidad ergonómica inigualable. No es solo calzado, es maquinaria diseñada para tus pies; durabilidad pura, tracción superior y la garantía de una marca que no conoce la palabra "imposible". Por qué CAT es tu aliada en el trabajo: Ingeniería de Resistencia: Materiales blindados para soportar las condiciones más exigentes. Comodidad Ergonómica: Tecnología avanzada que reduce la fatiga en jornadas de alto rendimiento. Compra Segura: Tu inversión está respaldada por Pago Contra Entrega, Sistecrédito, PSE, tarjetas y transferencias. Autoridad en el Campo: Estilo robusto que comunica respeto y profesionalismo.
-  Updated: 2026-08-02T17:53:11Z
-  Total Products: 0
-- [Tommy Hilfiger: Elegancia Clásica y Estilo Urbano](https://shopcreativita.com/collections/tommy-hilfiger-elegancia-clasica-y-estilo-urbano): "En Creativita Shop, redefine tu presencia. Nuestra selección Tommy Hilfiger combina la sofisticación atemporal con la comodidad moderna. Encuentra calzado y accesorios diseñados para destacar con distinción. Pagos seguros, Contra Entrega y envíos ágiles."
-  Updated: 2026-11-17T03:00:58Z
+- [Tommy Hilfiger: Elegancia Clásica y Estilo Urbano](https://shopcreativita.com/collections/tommy-hilfiger-elegancia-clasica-y-estilo-urbano): Explora tenis, jeans, bolsos y conjuntos Tommy Hilfiger en Creativita Shop. Compara referencias y piezas incluidas. Envíos dentro de Colombia.
+  Updated: 2026-12-12T17:33:26Z
   Total Products: 11
 
 ## Blogs
@@ -2826,15 +2918,15 @@
     Author: Creativita Shop
     Tags: compras, compras online, consejos de belleza, encontrar perfumes baratos, estilo de vida, grandes hallazgos perfumería, mejores fragancias de lujo, moda y tecnologia, ofertas y descuentos, okk, oportunidades perfumes, perfumería, salud y belleza, tendencias, tenis y calzado
   - [Creed Santal 100 ml: perfil aromático y cómo elegirlo](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/creed-santal-fragancia-lujo-masculino): Creed Santal 100 ml: perfil aromático y cómo elegirlo
-    Updated: 2026-11-20T23:09:03Z
+    Updated: 2026-12-08T16:21:08Z
     Author: Creativita Shop
     Tags: ámbar amaderado, creed, creed santal, fragancias masculinas, okk, perfume hombre, perfume lujo, perfumeria, perfumes colombia, salud y belleza, santal, tendencias
   - [Adidas London Gris Naranja: estilo y guía de elección](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/adidas-london-gris-naranja-tenis-urbano-hombre): Adidas London Gris Naranja: estilo y guía de elección
-    Updated: 2026-11-20T23:13:15Z
+    Updated: 2026-12-08T16:23:10Z
     Author: Creativita Shop
     Tags: adidas colombia, adidas london, calzado masculino, moda masculina, okk, tendencias, tenis deportivo, tenis gris naranja, tenis hombre, tenis urbano, tenis y calzado
   - [RtaFull: Depurativo Natural para Hígado, Riñones e Intestinos | Creativita](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/rtafull-depurativo-natural-higado-rinones-intestinos): RtaFull: Depurativo Natural para Hígado, Riñones e Intestinos | Creativita
-    Updated: 2026-11-20T23:26:52Z
+    Updated: 2026-12-08T16:24:34Z
     Author: Creativita Shop
     Tags: alcachofa, bebida concentrada, bienestar, complemento nutricional, depurativo, detox natural, flor de jamaica, hígado, okk, perejil, rtafull, rtafull 500 ml, sabor menta, salud digestiva, salud y belleza, suplemento natural, té verde
   - [Moda sostenible: cómo elegir y cuidar tus compras](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-sostenibles-en-moda-que-deberias-considerar): Moda sostenible: cómo elegir y cuidar tus compras
@@ -2901,42 +2993,54 @@
     Updated: 2026-11-21T00:52:12Z
     Author: Creativita Shop
     Tags: cómo elegir tecnología, compras, compras online, consejos de compras, estilo de vida, moda, moda y tecnologia, ofertas y descuentos, okk, perfumería, prendas inteligentes, salud y belleza, tecnología, tendencias, tendencias de moda, tenis y calzado, últimas tendencias de moda
-  - [Descubre las claves de las tendencias en salud y belleza actuales](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/descubre-las-claves-de-las-tendencias-en-salud-y-belleza-actuales): Descubre las claves de las tendencias en salud y belleza actuales
-    Updated: 2026-11-23T00:46:00Z
+  - [Salud y belleza con estilo propio | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/descubre-las-claves-de-las-tendencias-en-salud-y-belleza-actuales): Salud y belleza con estilo propio | Creativita Shop
+    Updated: 2026-12-07T22:02:45Z
+    Author: Creativita Shop
+    Tags: belleza, bienestar personal, compras online, cuidado facial, estilo de vida, moda y tecnologia, ofertas y descuentos, okk, perfumería, productos naturales, salud, salud y belleza, secretos de belleza natural, tendencias, tendencias de salud y belleza, tenis y calzado
+  - [Cómo renovar tu guardarropa con estilo | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/guia-para-renovar-tu-guardarropa-siguiendo-las-tendencias-en-moda-y-calzado): Cómo renovar tu guardarropa con estilo | Creativita Shop
+    Updated: 2026-12-08T15:32:07Z
+    Author: Creativita Shop
+    Tags: compras, compras online, consejos de moda actual, estilo de vida, guardarropa en tendencia, moda, moda contemporánea, moda y tecnologia, ofertas y descuentos, okk, perfumería, prendas esenciales para esta temporada, renovación de estilo, salud y belleza, tendencias, tenis y calzado
+  - [Cómo elegir moda y tecnología para tu rutina | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/estrategias-para-encontrar-piezas-de-moda-y-tecnologia-que-se-adaptan-a-tus-necesidades): Cómo elegir moda y tecnología para tu rutina | Creativita Shop
+    Updated: 2026-12-08T15:36:50Z
+    Author: Creativita Shop
+    Tags: compras, compras online, encontrar moda moderna, estilo de vida, estrategias de compra, moda, moda y tecnologia, ofertas y descuentos, okk, perfumería, piezas de moda, salud y belleza, tecnología, tecnología adaptable, tendencias, tenis y calzado
+  - [Tendencias en perfumería y tu estilo | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-emergentes-en-perfumeria-como-encontrar-el-aroma-perfecto): Tendencias en perfumería y tu estilo | Creativita Shop
+    Updated: 2026-12-08T15:42:45Z
+    Author: Creativita Shop
+    Tags: aroma, cómo elegir perfume, compras online, estilo de vida, fragancias populares, mejores olores para regalar, moda y tecnologia, ofertas y descuentos, okk, perfumería, perfumes, salud y belleza, tendencias, tendencias 2026, tenis y calzado
+  - [Tenis y estilo urbano: siluetas y looks | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-en-tenis-y-calzado-que-marcan-el-diseno-contemporaneo): Tenis y estilo urbano: siluetas y looks | Creativita Shop
+    Updated: 2026-12-08T15:50:57Z
+    Author: Creativita Shop
+    Tags: calzado, calzado urbano, compras online, diseño de sneakers, estilo de vida, moda contemporánea, moda y tecnologia, ofertas y descuentos, okk, perfumería, salud y belleza, tendencias, tendencias de moda 2026, tenis, tenis y calzado, últimas tendencias en calzado
+  - [Belleza y estilo para tu rutina | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/consejos-de-experto-para-seleccionar-productos-de-salud-y-belleza-basados-en-tendencias): Belleza y estilo para tu rutina | Creativita Shop
+    Updated: 2026-12-08T15:58:51Z
+    Author: Creativita Shop
+    Tags: belleza, compras online, consejos de compra, cuidado de la piel, estilo de vida, moda y tecnologia, ofertas y descuentos, okk, perfumería, productos de belleza, salud, salud y belleza, selección de productos de salud, tendencias, tendencias actuales en belleza, tenis y calzado
+  - [Cómo aprovechar ofertas en moda | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/como-aprovechar-las-ofertas-diarias-en-moda-de-manera-efectiva): Cómo aprovechar ofertas en moda | Creativita Shop
+    Updated: 2026-12-08T16:09:58Z
+    Author: Creativita Shop
+    Tags: cómo aprovechar ofertas en moda, compras, compras online, consejos de compras efectivas, estilo de vida, estrategias de moda, moda, moda y tecnologia, ofertas, ofertas diarias, ofertas y descuentos, okk, perfumería, salud y belleza, tendencias, tendencias de compras, tenis y calzado
+  - [Compras online en Colombia: guía | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-innovadoras-que-estan-cambiando-las-reglas-de-las-compras-online): Compras online en Colombia: guía | Creativita Shop
+    Updated: 2026-12-10T18:19:20Z
     Author: CREATIVITA SHOP
-    Tags: belleza, bienestar personal, compras online, cuidado facial, estilo de vida, moda y tecnologia, ofertas y descuentos, perfumería, productos naturales, salud, salud y belleza, secretos de belleza natural, tendencias, tendencias de salud y belleza, tenis y calzado
-  - [Guía para renovar tu guardarropa siguiendo las tendencias en moda y calzado](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/guia-para-renovar-tu-guardarropa-siguiendo-las-tendencias-en-moda-y-calzado): Guía para renovar tu guardarropa siguiendo las tendencias en moda y calzado
-    Updated: 2026-11-25T00:40:31Z
+    Tags: comercio electrónico, compras, compras en Colombia, compras online, estilo de vida, evolución del comercio digital, experiencia de compra, guía de compra, hábitos de consumo, moda y tecnología, nuevas tecnologías en compras, ofertas y descuentos, okk, online, perfumería, salud y belleza, tendencias, tenis y calzado
+  - [Innovaciones en tecnología que transforman tu estilo de vida online](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/innovaciones-en-tecnologia-que-transforman-tu-estilo-de-vida-online): Innovaciones en tecnología que transforman tu estilo de vida online
+    Updated: 2026-12-11T00:28:43Z
     Author: CREATIVITA SHOP
-    Tags: compras, compras online, consejos de moda actual, estilo de vida, guardarropa en tendencia, moda, moda contemporánea, moda y tecnologia, ofertas y descuentos, perfumería, prendas esenciales para esta temporada, renovación de estilo, salud y belleza, tendencias, tenis y calzado
-  - [Estrategias para encontrar piezas de moda y tecnología que se adaptan a tus necesidades](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/estrategias-para-encontrar-piezas-de-moda-y-tecnologia-que-se-adaptan-a-tus-necesidades): Estrategias para encontrar piezas de moda y tecnología que se adaptan a tus necesidades
-    Updated: 2026-11-27T00:27:24Z
-    Author: CREATIVITA SHOP
-    Tags: compras, compras online, encontrar moda moderna, estilo de vida, estrategias de compra, moda, moda y tecnologia, ofertas y descuentos, perfumería, piezas de moda, salud y belleza, tecnología, tecnología adaptable, tendencias, tenis y calzado
-  - [Tendencias emergentes en perfumería: Cómo encontrar el aroma perfecto](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-emergentes-en-perfumeria-como-encontrar-el-aroma-perfecto): Tendencias emergentes en perfumería: Cómo encontrar el aroma perfecto
-    Updated: 2026-11-30T00:45:47Z
-    Author: CREATIVITA SHOP
-    Tags: aroma, cómo elegir perfume, compras online, estilo de vida, fragancias populares, mejores olores para regalar, moda y tecnologia, ofertas y descuentos, perfumería, perfumes, salud y belleza, tendencias, tendencias 2026, tenis y calzado
-  - [Tendencias en tenis y calzado que marcan el diseño contemporáneo](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/tendencias-en-tenis-y-calzado-que-marcan-el-diseno-contemporaneo): Tendencias en tenis y calzado que marcan el diseño contemporáneo
-    Updated: 2026-12-02T00:42:09Z
-    Author: CREATIVITA SHOP
-    Tags: calzado, calzado urbano, compras online, diseño de sneakers, estilo de vida, moda contemporánea, moda y tecnologia, ofertas y descuentos, perfumería, salud y belleza, tendencias, tendencias de moda 2026, tenis, tenis y calzado, últimas tendencias en calzado
-  - [Consejos de experto para seleccionar productos de salud y belleza basados en tendencias](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/consejos-de-experto-para-seleccionar-productos-de-salud-y-belleza-basados-en-tendencias): Consejos de experto para seleccionar productos de salud y belleza basados en tendencias
-    Updated: 2026-12-04T00:30:25Z
-    Author: CREATIVITA SHOP
-    Tags: belleza, compras online, consejos de compra, cuidado de la piel, estilo de vida, moda y tecnologia, ofertas y descuentos, perfumería, productos de belleza, salud, salud y belleza, selección de productos de salud, tendencias, tendencias actuales en belleza, tenis y calzado
+    Tags: compras, compras online, estilo de vida, innovaciones tecnológicas, moda y tecnologia, nuevas tendencias en compras, ofertas y descuentos, perfumería, salud y belleza, tecnología, tendencias, tenis y calzado, transformaciones en la experiencia de co
 
 ## Store Pages
 
-- [¡Estamos aquí para atenderte!](https://shopcreativita.com/pages/contact): En Creativita Group, tu satisfacción es el motor que mueve nuestra logística. Si tienes dudas sobre un pedido, necesitas asesoría personalizada o q...
-  Updated: 2026-08-03T04:49:44Z
-- [Creativita Group: Arquitectos de la Excelencia y el Estilo de Vida en Colombia](https://shopcreativita.com/pages/creativita-group-arquitectos-de-la-excelencia-y-el-estilo-de-vida-en-colombia): Somos la fuerza motriz detrás de tu evolución diaria. Con una trayectoria sólida transformando el panorama del E-commerce en Colombia desde hace ma...
-  Updated: 2026-05-31T23:35:19Z
+- [Contacto y atención en Colombia | Creativita Shop](https://shopcreativita.com/pages/contact): Atención Creativita Shop Antes de elegir.Después de comprar.Estamos para acompañarte. En Creativita Shop, operada por Creativita Group, estamos par...
+  Updated: 2026-12-11T04:47:48Z
+- [Quiénes somos: Creativita Group | Creativita Shop](https://shopcreativita.com/pages/creativita-group-arquitectos-de-la-excelencia-y-el-estilo-de-vida-en-colombia): Creativita Shop · Colombia Tu estilo.Nuestra misión. Somos la fuerza motriz detrás de tu evolución diaria. Detrás de la tienda,una trayectoria cont...
+  Updated: 2026-12-11T04:39:26Z
 
 ## Policies
 
 - [Privacy Policy](https://shopcreativita.com/policies/privacy-policy)
-  Updated: 2026-10-31T03:18:55Z
+  Updated: 2026-12-10T17:13:16Z
 - [Shipping Policy](https://shopcreativita.com/policies/shipping-policy)
   Updated: 2026-09-16T03:19:10Z
 - [Refund Policy](https://shopcreativita.com/policies/refund-policy)
