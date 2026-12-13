@@ -6,7 +6,7 @@
 - Timezone: Europe/Dublin
 - Created At: 2020-02-25T00:37:03Z
 - Contact Email: support@diycraftsproject.com
-- Updated At: 2026-12-06T00:58:43.855Z
+- Updated At: 2026-12-13T01:00:25.457Z
 
 ## Products
 
@@ -46,8 +46,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/products/watercolor-paint-set-with-water-brush-pen-8.jpg?v=1726615357
     Price: $34.95 USD
-- [Square Cube Candle Mold](https://www.diycraftsproject.com/products/square-cube-silicone-candle-mould): Square cube silicone candle mold in 20mm, 25mm, 35mm, 50mm and 65mm sizes, or full set, for soy wax, beeswax and paraffin.
-  Updated: 2026-12-01T05:09:56Z
+- [Square Cube Silicone Candle Mold | 5 Size Options](https://www.diycraftsproject.com/products/square-cube-silicone-candle-mould): Pour geometric pillar candles with this flexible silicone cube mold. Choose 20–65 mm options or the five-size set; for soy, beeswax or paraffin.
+  Updated: 2026-12-07T13:44:05Z
   Vendor: DiyCraftsProject
   Product Type: Candle Molds
   Availability: Available
@@ -130,8 +130,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/watercolor-dot-stickers-for-walls-nursery-decor-bedroom-decal-wall-vinyl-pink-sticker-8.webp?v=1791615184
     Price: $4.95 USD
-- [Double-Sided Self-Healing Cutting Mat - A3, A4 & A5 PVC](https://www.diycraftsproject.com/products/self-healing-cutting-mat-pvc): Double-sided self-healing PVC cutting mat in A3, A4 and A5. Protects your desk and extends blade life for crafts, sewing and quilting.
-  Updated: 2026-12-01T05:09:58Z
+- [Self-Healing Cutting Mat A3, A4 & A5 | DIY Crafts](https://www.diycraftsproject.com/products/self-healing-cutting-mat-pvc): Choose an A3, A4 or A5 double-sided self-healing cutting mat for quilting, sewing and paper crafts. Compare sizes and find simple care tips.
+  Updated: 2026-12-07T13:36:25Z
   Vendor: DiyCraftsProject
   Product Type: Scrapbooking/Card Making
   Availability: Available
@@ -154,8 +154,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/Vintage_floral_vellum_sticker_sheets_10_10_cm_10pc_set.webp?v=1791615196
   Price: $3.95 USD
-- [27-Piece Clay Sculpting Tools Set – Pottery & Modeling Kit](https://www.diycraftsproject.com/products/27-piece-clay-sculpting-tools-set-pottery-kit): 27-piece pottery sculpting kit with wooden tools, ball stylus, rubber pens, metal needle & sponge. Works with air dry, polymer & ceramic clay.
-  Updated: 2026-12-05T16:07:45Z
+- [27-Piece Clay Sculpting Tools Set | Pottery & Modelling Kit](https://www.diycraftsproject.com/products/27-piece-clay-sculpting-tools-set-pottery-kit): 27-piece clay sculpting tool kit with 26 shaping, detail and smoothing tools plus a zip bag. For pottery, air-dry and polymer clay projects.
+  Updated: 2026-12-07T12:57:26Z
   Vendor: DiyCraftsProject
   Product Type: Clay Sculpting Tools
   Availability: Available
@@ -253,8 +253,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/wooden-yarn-swift-preview.png?v=1792029988
   Price: $36.95 USD
-- [51-Piece Clay Sculpting Tool Set – Complete Pottery & Ceramic Kit](https://www.diycraftsproject.com/products/51-piece-clay-sculpting-tool-set-complete-pottery-kit): 51-piece complete pottery tool kit: ribs, needle tools, loop tools, scrapers, wire cutters, sponges & more.
-  Updated: 2026-12-01T05:10:01Z
+- [51-Piece Pottery & Clay Sculpting Tool Set](https://www.diycraftsproject.com/products/51-piece-clay-sculpting-tool-set-complete-pottery-kit): A 51-piece pottery and clay sculpting tool set for shaping, trimming, smoothing and detail work, with practical tips for beginners and experienced makers.
+  Updated: 2026-12-07T13:16:43Z
   Vendor: DiyCraftsProject
   Product Type: Clay Sculpting Tools
   Availability: Available
@@ -304,8 +304,8 @@
   - [25mm](https://www.diycraftsproject.com/products/retro-print-vintage-buttons-25mm-100-piece?variant=40163501736099)
     Availability: Available
     Price: $4.95 USD
-- [70-Piece Sewing Kit – Complete Hand Sewing Supplies & Accessories](https://www.diycraftsproject.com/products/70pcs-multifunction-sewing-kit): 70-piece sewing kit includes needles, 18 thread spools, scissors, seam ripper, thimbles, needle threaders, buttons & measuring tape. Portable storage case.
-  Updated: 2026-12-01T05:10:03Z
+- [70-Piece Sewing Kit | Portable Hand Sewing Kit](https://www.diycraftsproject.com/products/70pcs-multifunction-sewing-kit): Keep sewing essentials together for quick clothing repairs. This portable hand sewing kit includes needles, thread, scissors and a zip case.
+  Updated: 2026-12-07T13:25:30Z
   Vendor: DiyCraftsProject
   Product Type: Sewing Kits
   Availability: Available
@@ -354,8 +354,8 @@
   - [25](https://www.diycraftsproject.com/products/natural-rattan-wreath-base-30cm-diy-home-decor?variant=40163504324771)
     Availability: Available
     Price: $6.95 USD
-- [Silicone Soap Loaf Mold](https://www.diycraftsproject.com/products/silicone-soap-loaf-mould-wooden-box): Silicone soap loaf mold with wooden box in 900g or 1200g sizes for cold process, hot process and swirl soap making.
-  Updated: 2026-12-01T05:10:04Z
+- [Silicone Soap Loaf Mould with Wooden Box | 900g & 1200g](https://www.diycraftsproject.com/products/silicone-soap-loaf-mould-wooden-box): Make handmade soap loaves with a silicone soap mould and wooden support box. Choose 900g or 1200g for cold-process, hot-process or swirl batches.
+  Updated: 2026-12-07T14:04:03Z
   Vendor: DiyCraftsProject
   Product Type: Soap Making Supplies
   Availability: Available
@@ -469,8 +469,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/magnetic-wristband-diy-tool-belt-mechanic-gifts-for-him-screw-storage-carpenter-gift-5.webp?v=1791510085
     Price: $7.95 USD
-- [LED A4 Light Box – USB Tracing Tablet with Dimmable Brightness](https://www.diycraftsproject.com/products/led-a4-light-box-tracing-tablet-dimmable-brightness): Ultra-thin A4 LED light box, USB-powered with 3-level dimmable brightness. Perfect for tracing, sketching, diamond painting, tattoo design & animation.
-  Updated: 2026-12-01T05:10:11Z
+- [A4 LED Light Box & USB Tracing Pad for Drawing](https://www.diycraftsproject.com/products/led-a4-light-box-tracing-tablet-dimmable-brightness): Trace sketches, card designs and patterns with an A4 USB LED light box. Adjustable brightness helps you see outlines through suitable paper as you work.
+  Updated: 2026-12-07T14:09:08Z
   Vendor: DiyCraftsProject
   Product Type: Toy Drawing Tablets
   Availability: Available
@@ -522,8 +522,8 @@
   - [Colorless](https://www.diycraftsproject.com/products/pebeo-glow-in-the-dark-acrylic-paint-100ml?variant=40163533750435)
     Availability: Available
     Price: $9.95 USD
-- [Craft Pom Pom Balls – Soft Fluffy Multicolor Pompoms](https://www.diycraftsproject.com/products/craft-pom-pom-balls-multicolour-assorted): Soft, fluffy multicolor craft pom pom balls in assorted sizes. Perfect for kids crafts, school projects, card making, hat decorating & DIY decor.
-  Updated: 2026-12-01T05:10:13Z
+- [Craft Pom Poms: 1cm, 2cm & 3cm Bulk Packs](https://www.diycraftsproject.com/products/craft-pom-pom-balls-multicolour-assorted): Choose colourful craft pom poms in 1cm, 2cm or 3cm bulk packs. Compare quantities and find ideas for cards, garlands and decorations.
+  Updated: 2026-12-07T13:56:59Z
   Vendor: DiyCraftsProject
   Product Type: pom pom
   Availability: Available
@@ -544,8 +544,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/Tambour-hook-with-3-needles-beading-tool-embroidery-tools-bead-needle-luneville-hook.jpg?v=1726616892
   Price: $6.95 USD
-- [50-Pack Wooden Peg Dolls](https://www.diycraftsproject.com/products/wooden-peg-dolls-50-pack-unfinished-wood-people): 50 unfinished wooden peg dolls, approximately 2 inches tall, with smooth natural wood for painting, crafts, Waldorf play and DIY decor.
-  Updated: 2026-12-01T05:10:13Z
+- [Wooden Peg Dolls, 50 Pack | Unfinished Wood People](https://www.diycraftsproject.com/products/wooden-peg-dolls-50-pack-unfinished-wood-people): Get 50 unfinished wooden peg dolls, about 2 in tall. Smooth natural wood blanks for painting, classroom crafts, storytelling and handmade decorations.
+  Updated: 2026-12-07T13:54:06Z
   Vendor: DiyCraftsProject
   Product Type: Craft Wood Shapes
   Availability: Available
@@ -559,7 +559,7 @@
   Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/p5345341997219.jpg?v=1794012136
   Price: $13.95 USD
 - [Marble Run 3D Wooden Puzzle – Hand-Crank Mechanical Kit](https://www.diycraftsproject.com/products/robotime-rokr-marble-run-3d-puzzle-mechanical-kit): Robotime ROKR marble run 3D wooden puzzle kit with hand-crank mechanics, 200+ pieces, steel marbles & detailed gears. No glue needed.
-  Updated: 2026-12-01T05:10:14Z
+  Updated: 2026-12-12T02:14:22Z
   Vendor: DiyCraftsProject
   Product Type: puzzle
   Availability: Available
@@ -663,7 +663,7 @@
     Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/Round-Leather-Cord-Brown-Black-Rust-Genuine-Leather-Cord-for-Necklaces-Bracelets-DIY-Jewelry-Making-Supplies-6.jpg?v=1726617245
     Price: $3.95 USD
 - [Everlasting Inkless Pen | Infinite Writing Eternal Pencil](https://www.diycraftsproject.com/products/everlasting-inkless-eternal-pen-infinite-pencil): Never sharpen or refill again. This eco-friendly inkless pen uses a metal alloy tip to create smooth, smudge-proof lines.
-  Updated: 2026-12-01T05:10:16Z
+  Updated: 2026-12-07T17:45:24Z
   Vendor: DiyCraftsProject
   Product Type: Pens
   Availability: Available
@@ -777,7 +777,7 @@
   Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/files/p6731010900131.jpg?v=1794012652
   Price: $4.95 USD
 - [Modern Feather Quill Pen Set | Calligraphy Starter Kit with Ink](https://www.diycraftsproject.com/products/modern-feather-quill-pen-calligraphy-starter-set): Elevate your writing with this feather quill dip pen set. Includes a sleek feather pen, multiple interchangeable nibs, and bottled ink.
-  Updated: 2026-11-13T18:34:00Z
+  Updated: 2026-12-06T02:21:55Z
   Vendor: DiyCraftsProject
   Product Type: Writing & Calligraphy
   Availability: Available
@@ -1285,8 +1285,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0337/9137/7545/products/letters-and-numbers-sticker-sheets-alphabet-sticker-pack-scrapbook-supplies-6.jpg?v=1726618772
     Price: $3.95 USD
-- [Small Electric Pottery Wheel Kit | Mini Ceramic Machine](https://www.diycraftsproject.com/products/small-electric-pottery-wheel-kit): Shape mini ceramics & clay art with our Small Electric Pottery Wheel Machine! Compact, variable speed, & ideal for beginners.
-  Updated: 2026-12-01T05:10:31Z
+- [Mini Electric Pottery Wheel Kit for Beginners](https://www.diycraftsproject.com/products/small-electric-pottery-wheel-kit): Try wheel throwing at home with this mini electric pottery wheel. Adjustable speed, aluminium wheel head and UK, US, AU or EU plug options for small forms.
+  Updated: 2026-12-07T14:00:40Z
   Vendor: DiyCraftsProject
   Product Type: Pottery tools
   Availability: Available
@@ -2245,7 +2245,7 @@
   Updated: 2026-12-01T05:22:22Z
   Total Products: 42
 - [Calligraphy Pens](https://www.diycraftsproject.com/collections/calligraphy-pens): Shop calligraphy pens, nibs, ink and lettering supplies. Perfect for beginners and experienced writers. Free US shipping over $50 (international over $69; heavy items excluded).
-  Updated: 2026-12-01T05:22:10Z
+  Updated: 2026-12-06T12:07:38Z
   Total Products: 20
 - [Halloween Crafts & Decor](https://www.diycraftsproject.com/collections/halloween-crafts-decorations): Halloween craft kits for kids, skull and pumpkin silicone molds, stickers, face paint and DIY decorations. Everything for spooky parties and classrooms.
   Updated: 2026-12-01T05:22:07Z
@@ -2275,10 +2275,10 @@
   Updated: 2026-12-01T05:20:55Z
   Total Products: 20
 - [Wooden Puzzles & 3D Models](https://www.diycraftsproject.com/collections/wooden-puzzles-3d-model-kits): Wooden puzzles and 3D mechanical model kits: airships, balloons, brain teasers and display builds. Great gifts for teens and adults.
-  Updated: 2026-12-01T05:22:31Z
+  Updated: 2026-12-12T12:11:30Z
   Total Products: 26
 - [All Craft Supplies](https://www.diycraftsproject.com/collections/all-craft-supplies): Browse all our craft supplies: molds, pottery tools, cross stitch kits, paints, stickers, sewing supplies and DIY kits for every hobby.
-  Updated: 2026-12-01T12:07:34Z
+  Updated: 2026-12-12T12:11:30Z
   Total Products: 2023
 - [Adhesives & Glues](https://www.diycraftsproject.com/collections/adhesives-glues): Craft adhesives and glues: glue  and sticks, UV resin glue, fabric glue, super glue and double-sided tape for DIY, repairs and art.
   Updated: 2026-12-01T05:21:55Z
@@ -2287,7 +2287,7 @@
   Updated: 2026-12-01T05:22:21Z
   Total Products: 57
 - [Crafting Tools & Equipment](https://www.diycraftsproject.com/collections/crafting-tools-equipment): Crafting tools and equipment: scissors, craft knives, cutting mats, quilling tools, clay tools and more for precise DIY and hobby projects.
-  Updated: 2026-12-01T05:22:19Z
+  Updated: 2026-12-06T12:07:38Z
   Total Products: 106
 - [Cross Stitch Kits](https://www.diycraftsproject.com/collections/cross-stitch-kits): Complete cross stitch kits with printed or counted patterns, fabric, thread and needles. Floral, animal, landscape and Christmas designs.
   Updated: 2026-12-01T05:22:48Z
@@ -2296,13 +2296,13 @@
   Updated: 2026-12-01T05:21:15Z
   Total Products: 18
 - [Ceramics & Pottery Supplies](https://www.diycraftsproject.com/collections/ceramics-pottery-supplies-1): Shop pottery tools, sculpting sets, clay, underglaze, ceramic decals, mini pottery wheels and more. Supplies for hand-building, wheel throwing and glazing.
-  Updated: 2026-12-01T05:21:53Z
+  Updated: 2026-12-07T12:06:21Z
   Total Products: 278
 - [Model Building & Construction Kits](https://www.diycraftsproject.com/collections/model-building-kits): Shop model building and construction kits: wooden models, 3D puzzles, STEM kits, vehicles, buildings and DIY projects for adults and beginners.
-  Updated: 2026-12-01T05:21:54Z
+  Updated: 2026-12-12T12:11:30Z
   Total Products: 35
 - [Drawing & Sketching Supplies](https://www.diycraftsproject.com/collections/drawing-sketching-supplies): Sketching pencils, colored pencil sets, fine-liner pens, soft pastels, charcoal, sketchbooks and easels for beginners and experienced artists.
-  Updated: 2026-12-01T05:22:09Z
+  Updated: 2026-12-08T12:05:43Z
   Total Products: 17
 - [Fiber Arts Supplies](https://www.diycraftsproject.com/collections/fiber-arts-supplies): Fiber arts supplies for embroidery, crochet, knitting, needle felting and weaving: yarn, floss, hoops, needles and looms for all skill levels.
   Updated: 2026-12-01T05:22:48Z
@@ -2353,10 +2353,10 @@
   Updated: 2026-12-01T05:14:24Z
   Total Products: 9
 - [Silicone Molds for Resin, Candles, Soap & Baking](https://www.diycraftsproject.com/collections/molds): Shop 290+ silicone molds for resin art, candle making, soap, plaster and baking — coasters, trays, 3D shapes and seasonal designs. Free US shipping over $50 (international over $69; heavy items excluded).
-  Updated: 2026-12-01T12:07:34Z
+  Updated: 2026-12-11T12:08:49Z
   Total Products: 279
 - [Customer Favorites](https://www.diycraftsproject.com/collections/customer-favorites): Our most popular craft supplies and tools in one place: calligraphy sets, clay sculpting tools, watercolor sets, silicone candle molds and more.
-  Updated: 2026-12-01T05:11:21Z
+  Updated: 2026-12-06T12:07:38Z
   Total Products: 16
 
 ## Blogs
@@ -2391,7 +2391,7 @@
     Author: Liam Maguire
     Tags: has-products, tutorial
   - [How to Make a Terrarium: Layers, Plants & Care](https://www.diycraftsproject.com/blogs/diy-crafts-projects/terrarium-making-guide-crafting-whimsical-worlds): How to Make a Terrarium: Layers, Plants & Care
-    Updated: 2026-12-02T19:08:56Z
+    Updated: 2026-12-07T01:50:45Z
     Author: Liam Maguire
     Tags: crafts, diy, has-products, tutorial
   - [Cake Making for Beginners: Bake & Decorate Step by Step](https://www.diycraftsproject.com/blogs/diy-crafts-projects/cake-making-guide-art-of-sweets-baking): Cake Making for Beginners: Bake & Decorate Step by Step
@@ -2530,8 +2530,8 @@
     Updated: 2026-12-02T19:09:17Z
     Author: liam maguire
     Tags: diy home decor, eco-friendly crafts, has-products, sustainable decor, upcycling
-  - [Eco-Friendly Swing Sets from Reusable Household Items](https://www.diycraftsproject.com/blogs/diy-crafts-projects/learn-how-to-make-eco-friendly-swing-sets-from-reusable-household-items): Eco-Friendly Swing Sets from Reusable Household Items
-    Updated: 2026-11-20T03:25:39Z
+  - [Eco-Friendly Swing Set Ideas: What to Reuse & Avoid](https://www.diycraftsproject.com/blogs/diy-crafts-projects/learn-how-to-make-eco-friendly-swing-sets-from-reusable-household-items): Eco-Friendly Swing Set Ideas: What to Reuse & Avoid
+    Updated: 2026-12-07T01:05:11Z
     Author: liam maguire
     Tags: crafts, diy recycled crafts, eco-friendly, environmentally friendly swing sets, has-products, household projects, recycling, reusable items, swing sets
   - [Recycled Crafts for Kids: 5 Easy Projects](https://www.diycraftsproject.com/blogs/diy-crafts-projects/trendy-diy-ideas-to-go-green-fun-recycled-projects-for-kids): Recycled Crafts for Kids: 5 Easy Projects
@@ -2763,7 +2763,7 @@
     Author: liam maguire
     Tags: has-products
   - [How to Make Greeting Cards: Easy Step-by-Step Guide](https://www.diycraftsproject.com/blogs/diy-crafts-projects/how-to-make-greeting-cards): How to Make Greeting Cards: Easy Step-by-Step Guide
-    Updated: 2026-12-02T19:10:15Z
+    Updated: 2026-12-07T01:21:20Z
     Author: liam maguire
     Tags: cards, crafts, creative paper crafts, diy projects, greeting cards, handmade crafts, has-products, paper, unique greeting card ideas
   - [Airbrushing for Beginners: Setup, Thinning & PSI](https://www.diycraftsproject.com/blogs/diy-crafts-projects/mastering-airbrushing-a-comprehensive-guide-for-beginners): Airbrushing for Beginners: Setup, Thinning & PSI
@@ -3009,7 +3009,7 @@
     Updated: 2026-12-02T19:11:22Z
     Author: Liam Maguire
   - [How to Photograph Finished Crafts at Home](https://www.diycraftsproject.com/blogs/diy-crafts-projects/how-to-photograph-finished-crafts-at-home): How to Photograph Finished Crafts at Home
-    Updated: 2026-12-02T19:11:22Z
+    Updated: 2026-12-07T01:40:05Z
     Author: Liam Maguire
   - [How to Make Folded Paper Christmas Trees (Easy DIY)](https://www.diycraftsproject.com/blogs/diy-crafts-projects/folded-paper-christmas-trees): How to Make Folded Paper Christmas Trees (Easy DIY)
     Updated: 2026-12-02T19:11:22Z
