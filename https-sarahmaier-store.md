@@ -9,7 +9,7 @@
 - Created At: 2020-11-02T16:08:42Z
 - Contact Email: claudiamadaleno@sarahmaier.store
 - Contact Phone: +351913522163
-- Updated At: 2026-12-06T00:44:32.711Z
+- Updated At: 2026-12-13T00:46:10.127Z
 
 ## Products
 
