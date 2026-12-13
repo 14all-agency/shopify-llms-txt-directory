@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-18T11:46:25Z
 - Contact Email: kinggracepaul28091994@gmail.com
-- Updated At: 2026-12-06T01:29:39.690Z
+- Updated At: 2026-12-13T01:35:14.927Z
 
 ## Products
 
@@ -2986,6 +2986,15 @@
   - [The Ledgora 7 Layer Open Shelf Bookcase: Unleashing Creative Home Storage Solutions with Modern Bookshelves and Rustic Wood Floating Shelf Options](https://ledgora.shop/blogs/news/the-ledgora-7-layer-open-shelf-bookcase-unleashing-creative-home-storage-solutions-with-modern-bookshelves-and-rustic-wood-floating-shelf-options): The Ledgora 7 Layer Open Shelf Bookcase: Unleashing Creative Home Storage Solutions with Modern Bookshelves and Rustic Wood Floating Shelf Options
     Updated: 2026-12-02T11:05:09Z
     Author: Ledgora
+  - [Top 8 Reasons the Ledgora 75 Inch Bookcase is the Ultimate Home Storage Solution for Modern and Rustic Spaces](https://ledgora.shop/blogs/news/top-8-reasons-the-ledgora-75-inch-bookcase-is-the-ultimate-home-storage-solution-for-modern-and-rustic-spaces): Top 8 Reasons the Ledgora 75 Inch Bookcase is the Ultimate Home Storage Solution for Modern and Rustic Spaces
+    Updated: 2026-12-07T11:04:12Z
+    Author: Ledgora
+  - [Maximize Home Storage Solutions with the Ledgora 55 Inch Industrial Bookshelf: Modern Bookshelves and Rustic Wood Floating Shelf Ideas](https://ledgora.shop/blogs/news/maximize-home-storage-solutions-with-the-ledgora-55-inch-industrial-bookshelf-modern-bookshelves-and-rustic-wood-floating-shelf-ideas): Maximize Home Storage Solutions with the Ledgora 55 Inch Industrial Bookshelf: Modern Bookshelves and Rustic Wood Floating Shelf Ideas
+    Updated: 2026-12-08T11:03:10Z
+    Author: Ledgora
+  - [Discover the Versatility of Ledgora's Deep Dark Walnut Wall Mounted Floating Shelves for Rustic and Modern Home Storage Solutions](https://ledgora.shop/blogs/news/discover-the-versatility-of-ledgoras-deep-dark-walnut-wall-mounted-floating-shelves-for-rustic-and-modern-home-storage-solutions): Discover the Versatility of Ledgora's Deep Dark Walnut Wall Mounted Floating Shelves for Rustic and Modern Home Storage Solutions
+    Updated: 2026-12-09T11:04:45Z
+    Author: Ledgora
 
 ## Store Pages
 
@@ -2999,7 +3008,7 @@
 ## Policies
 
 - [Privacy Policy](https://ledgora.shop/policies/privacy-policy)
-  Updated: 2026-10-31T13:05:57Z
+  Updated: 2026-12-09T04:21:07Z
 - [Shipping Policy](https://ledgora.shop/policies/shipping-policy)
   Updated: 2026-11-13T03:22:42Z
 - [Refund Policy](https://ledgora.shop/policies/refund-policy)
