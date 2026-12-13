@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-04T08:00:51Z
 - Contact Email: benjamincarlo65@gmail.com
-- Updated At: 2026-12-06T00:16:39.270Z
+- Updated At: 2026-12-13T00:20:06.962Z
 
 ## Products
 
@@ -400,6 +400,15 @@
   - [Unmask Winter Humor with Grinora Funny Ski Masks for a Novelty Ski Mask Gift This Halloween](https://grinora.shop/blogs/news/unmask-winter-humor-with-grinora-funny-ski-masks-for-a-novelty-ski-mask-gift-this-halloween): Unmask Winter Humor with Grinora Funny Ski Masks for a Novelty Ski Mask Gift This Halloween
     Updated: 2026-12-02T11:03:34Z
     Author: Grinora
+  - [Unleash Your Inner Comedian with Grinora's Funny Ski Mask for Halloween Fun and Unique Gift Ideas](https://grinora.shop/blogs/news/unleash-your-inner-comedian-with-grinoras-funny-ski-mask-for-halloween-fun-and-unique-gift-ideas): Unleash Your Inner Comedian with Grinora's Funny Ski Mask for Halloween Fun and Unique Gift Ideas
+    Updated: 2026-12-07T11:02:47Z
+    Author: Grinora
+  - [Why the Grinora Funny Face Cotton Ski Mask is the Must-Have Novelty for a Standing-Out Halloween Experience](https://grinora.shop/blogs/news/why-the-grinora-funny-face-cotton-ski-mask-is-the-must-have-novelty-for-a-standing-out-halloween-experience): Why the Grinora Funny Face Cotton Ski Mask is the Must-Have Novelty for a Standing-Out Halloween Experience
+    Updated: 2026-12-08T11:01:55Z
+    Author: Grinora
+  - [Uncover Loads of Fun with Grinora's Halloween Cotton Ski Mask: A Novelties Ski Mask Adventure](https://grinora.shop/blogs/news/uncover-loads-of-fun-with-grinoras-halloween-cotton-ski-mask-a-novelties-ski-mask-adventure): Uncover Loads of Fun with Grinora's Halloween Cotton Ski Mask: A Novelties Ski Mask Adventure
+    Updated: 2026-12-09T11:03:38Z
+    Author: Grinora
 
 ## Store Pages
 
@@ -413,7 +422,7 @@
 ## Policies
 
 - [Privacy Policy](https://grinora.shop/policies/privacy-policy)
-  Updated: 2026-10-30T17:23:59Z
+  Updated: 2026-12-09T03:21:47Z
 - [Shipping Policy](https://grinora.shop/policies/shipping-policy)
   Updated: 2026-10-31T14:35:57Z
 - [Refund Policy](https://grinora.shop/policies/refund-policy)
