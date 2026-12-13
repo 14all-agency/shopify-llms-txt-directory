@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-03-26T00:24:38Z
 - Contact Email: joeadecants@gmail.com
-- Updated At: 2026-12-06T00:42:08.773Z
+- Updated At: 2026-12-13T00:50:03.003Z
 
 Joe A.’s Decants
 [!IMPORTANT]
@@ -107,7 +107,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $78.00 USD
 - [Baccarat Rouge 540 EDP](https://joeasdecants.com/products/baccarat-rouge-540-edp): Top Notes: Saffron, Jasmine Mid Notes: Amberwood, Ambergris, Hedione Base Notes: Fir Resin, Cedar, Sugar, Ambroxan, Oakmoss
-  Updated: 2026-11-21T01:57:47Z
+  Updated: 2026-12-12T05:03:24Z
   Vendor: Maison Francis Kurkdjian
   Product Type: Baccarat Rouge 540 EDP
   Availability: Available
@@ -752,7 +752,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $80.00 USD
 - [Trajan](https://joeasdecants.com/products/trajan): Top Notes: Blood Orange, Mandarin Orange, Lemon, Bergamot Mid Notes: Saffron, Lavender, Sage Base Notes: Ambergris, Cedar, Oakmoss
-  Updated: 2026-11-21T01:58:56Z
+  Updated: 2026-12-11T04:16:39Z
   Vendor: Electimuss
   Product Type: Trajan
   Availability: Available
@@ -1157,7 +1157,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $27.00 USD
 - [Acqua di Giò Profondo](https://joeasdecants.com/products/acqua-di-gio-profondo): Top Notes: Sea Notes, Aquozone, Bergamot, Green Mandarin Mid Notes: Rosemary, Lavender, Cypress, Mastic or Lentisque Base Notes: Mineral Notes, Musk, Patchouli, Amber
-  Updated: 2026-11-21T01:59:45Z
+  Updated: 2026-12-11T04:59:57Z
   Vendor: Giorgio Armani
   Product Type: Acqua di Giò Profondo
   Availability: Available
@@ -1172,7 +1172,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $25.00 USD
 - [Armani Code Parfum](https://joeasdecants.com/products/armani-code-parfum): Top Notes: Bergamot, Bergamot Leaf Mid Notes: Iris, Aldehydes, Clary Sage, Orris Base Notes: Tonka Bean, Cedar
-  Updated: 2026-11-21T01:59:50Z
+  Updated: 2026-12-11T06:07:33Z
   Vendor: Giorgio Armani
   Product Type: Armani Code Parfum
   Availability: Available
@@ -1217,7 +1217,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $31.00 USD
 - [The Most Wanted (Eau de Parfum)](https://joeasdecants.com/products/the-most-wanted): Top Notes: Cardamom Mid Notes: Toffee Base Notes: Amberwood
-  Updated: 2026-11-21T01:59:55Z
+  Updated: 2026-12-12T08:24:15Z
   Vendor: Azzaro
   Product Type: The Most Wanted (Eau de Parfum)
   Availability: Available
@@ -1247,7 +1247,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $23.00 USD
 - [Absolu Aventus](https://joeasdecants.com/products/absolu-aventus): Top Notes: Grapefruit, Bergamot, Pink Pepper, Black Currant, Pineapple, Nutmeg, Cloves Mid Notes: Ginger, Citron, Cinnamon, Cardamom, Rose Base Notes: Patchouli, Vetiver, Oakmoss, Ambroxan, Musk, Sandalwood, Tonka, Evernyl
-  Updated: 2026-11-21T01:59:56Z
+  Updated: 2026-12-12T04:35:13Z
   Vendor: Creed
   Product Type: Absolu Aventus
   Availability: Available
@@ -1262,7 +1262,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $83.00 USD
 - [Aventus](https://joeasdecants.com/products/aventus): Top Notes: Bergamot, Black Currant, Apple, Lemon, Pink Pepper Mid Notes: Pineapple, Patchouli, Moroccan Jasmine Base Notes: Birch, Musk, Oakmoss, Ambroxan, Cedarwood
-  Updated: 2026-11-21T02:00:02Z
+  Updated: 2026-12-11T06:02:41Z
   Vendor: Creed
   Product Type: Aventus
   Availability: Available
@@ -1322,7 +1322,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $21.00 USD
 - [Sauvage Elixir](https://joeasdecants.com/products/sauvage-elixir): Top Notes: Nutmeg, Cinnamon, Cardamom, Grapefruit Mid Notes: Lavender Base Notes: Licorice, Sandalwood, Amber, Patchouli, Haitian Vetiver
-  Updated: 2026-11-21T02:00:06Z
+  Updated: 2026-12-12T05:06:06Z
   Vendor: Dior
   Product Type: Sauvage Elixir
   Availability: Available
@@ -1442,7 +1442,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $21.00 USD
 - [Le Mâle Le Parfum](https://joeasdecants.com/products/le-male-le-parfum): Top Notes: Cardamom Mid Notes: Lavender, Iris Base Notes: Vanilla, Oriental Notes, Woodsy Notes
-  Updated: 2026-12-05T20:34:55Z
+  Updated: 2026-12-11T05:44:27Z
   Vendor: Jean Paul Gaultier
   Product Type: Le Mâle Le Parfum
   Availability: Available
@@ -2447,7 +2447,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $39.00 USD
 - [40 Knots](https://joeasdecants.com/products/40-knots): Top Notes: Seawater, Salt Mid Notes: Green Notes Base Notes: Woody Notes, Cedar
-  Updated: 2026-08-19T19:24:49Z
+  Updated: 2026-12-08T15:24:41Z
   Vendor: Xerjoff
   Product Type: 40 Knots
   Availability: Available
@@ -2507,7 +2507,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $43.00 USD
 - [Monthly Gold Membership](https://joeasdecants.com/products/gold-membership_0): With Joe A.'s Gold Membership, you gain access to exclusive products, blogs, and information from Joe A. himself!
-  Updated: 2026-11-24T13:06:21Z
+  Updated: 2026-12-08T15:02:36Z
   Vendor: Joe A.'s Decants
   Product Type: Monthly Gold Membership
   Availability: Available
@@ -2694,7 +2694,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $51.00 USD
 - [Black Phantom](https://joeasdecants.com/products/black-phantom): Top Notes: Rum Mid Notes: Dark Chocolate, Coffee, Almond, Heliotrope Base Notes: Caramel, Sugar Cane, Sandalwood, Vanilla, Tonka, Vetiver
-  Updated: 2026-11-21T02:02:36Z
+  Updated: 2026-12-08T15:24:46Z
   Vendor: By Kilian
   Product Type: Black Phantom
   Availability: Available
@@ -3268,43 +3268,43 @@ This document provides a structured overview of our offerings, brand standards, 
   Updated: 2026-11-18T18:23:44Z
   Total Products: 62
 - [Winter](https://joeasdecants.com/collections/winter)
-  Updated: 2026-11-18T18:23:44Z
+  Updated: 2026-12-07T12:19:23Z
   Total Products: 44
 - [Spring](https://joeasdecants.com/collections/spring)
   Updated: 2026-11-18T18:23:44Z
   Total Products: 74
 - [Fall](https://joeasdecants.com/collections/fall)
-  Updated: 2026-11-18T18:23:44Z
+  Updated: 2026-12-07T12:19:23Z
   Total Products: 59
 - [All Products](https://joeasdecants.com/collections/catalog): All of Joe A.'s Products.
-  Updated: 2026-12-05T12:18:12Z
+  Updated: 2026-12-09T12:17:40Z
   Total Products: 2212
 - [The Adventurer](https://joeasdecants.com/collections/the-adventurer)
-  Updated: 2026-11-18T18:23:44Z
+  Updated: 2026-12-07T12:19:23Z
   Total Products: 94
 - [The Gentleman](https://joeasdecants.com/collections/the-gentleman)
   Updated: 2026-08-21T11:18:00Z
   Total Products: 10
 - [The Maverick](https://joeasdecants.com/collections/the-maverick)
-  Updated: 2026-11-27T12:19:21Z
+  Updated: 2026-12-09T12:17:40Z
   Total Products: 108
 - [The Minimalist](https://joeasdecants.com/collections/the-minimalist)
-  Updated: 2026-11-18T16:50:35Z
+  Updated: 2026-12-09T12:17:40Z
   Total Products: 34
 - [The Supportive](https://joeasdecants.com/collections/the-supportive)
-  Updated: 2026-11-27T12:19:21Z
+  Updated: 2026-12-09T12:17:40Z
   Total Products: 21
 - [Aromafo Full Collection](https://joeasdecants.com/collections/aromafo-full-collection)
   Updated: 2026-11-15T12:17:22Z
   Total Products: 11
 - [Featured Members Only](https://joeasdecants.com/collections/featured-members-only)
-  Updated: 2026-11-27T12:19:21Z
+  Updated: 2026-12-09T12:17:40Z
   Total Products: 95
 - [Fragrance Wars - The Booze Wars](https://joeasdecants.com/collections/boozy-fragrance-wars)
-  Updated: 2026-11-27T12:19:21Z
+  Updated: 2026-12-09T12:17:40Z
   Total Products: 32
 - [Fragrance Wars - The Gourmand Wars](https://joeasdecants.com/collections/fragrance-wars-the-gourmand-wars): Hey guys, Joe A. here with another one for ya'! We’ve battled tobacco. We’ve waged war in barbershops. We crowned a Booze Wars champion. Now it’s time for something sweeter… and far more dangerous!! Welcome to The Gourmand Wars: Vanilla vs Chocolate. Not fruit. Not woods. Not freshies. This is dessert ... at war !!! --- TEAM VANILLA Vanilla is comfort. Vanilla is seduction. Vanilla is warmth in the cold and confidence in the dark. But don’t mistake softness for weakness. On the Designer side, we’ve got power vanillas: spicy, tobacco-laced, amber-charged heavy hitters like Tom Ford Tobacco Vanille, Mercedes-Benz Club Black, and Giorgio Armani Stronger With You Intensely just to name a few... On the Niche side? Creamy, resinous, sensual masterpieces like Parfums de Marly Althair, Giardini di Toscana Bianco Latte, and Initio Parfums Privés Absolute Aphrodisiac just to name a few... Vanilla isn’t plain. Vanilla is versatile. Vanilla is a . --- TEAM CHOCOLATE Chocolate is darker. Richer. More indulgent. In the Designer division, we explore how houses interpret cacao, from nutty elegance in Valentino Uomo, to airy cacao in Jo Malone London Blue Agava & Cacao, to sweet musk comfort in Al-Rehab Choco Musk EDP, just to reveal a few contenders... But the Niche side? That’s where the gloves come off. We’re talking unapologetic chocolate domination: syrupy bombs like Montale Chocolate Greedy, bitter cacao like Akro Dark, boozy indulgence like By Kilian Black Phantom, and frosting-thick sweetness from Mancera Choco Violette just to name a few... This isn’t subtle. This is decadence done right! --- THE FORMAT 32 fragrances. 4 brackets. Designer vs Designer. Niche vs Niche. Single elimination. No mercy. No second chances. No “but it’s good for layering.” Only one note family walks away with the crown. I'LL BE ANNOUNCING THE BRACKETS IN FOLLOW UP POSTS! --- THE QUESTION Are you Team Vanilla: warmth, seduction, smooth confidence? Or are you Team Chocolate: indulgence, depth, unapologetic richness? This Valentine’s season, we’re not choosing roses. We’re choosing dessert. And only one will reign supreme. Brothers…The Gourmand Wars officially begin.
-  Updated: 2026-11-10T16:16:37Z
+  Updated: 2026-12-09T12:17:40Z
   Total Products: 32
 - [Gourmand Wars Sample Kits](https://joeasdecants.com/collections/gourmand-wars-sample-kits)
   Updated: 2026-07-08T20:26:46Z
@@ -3727,7 +3727,7 @@ This document provides a structured overview of our offerings, brand standards, 
 ## Policies
 
 - [Privacy Policy](https://joeasdecants.com/policies/privacy-policy)
-  Updated: 2026-10-30T04:54:49Z
+  Updated: 2026-12-09T01:02:39Z
 - [Shipping Policy](https://joeasdecants.com/policies/shipping-policy)
   Updated: 2025-05-28T02:51:51Z
 - [Refund Policy](https://joeasdecants.com/policies/refund-policy)
