@@ -10,7 +10,7 @@
 - Contact Email: info@lotties.de
 - Contact Phone: +49 9444 97800
 - Address: Gewerbestraße 12, 93354 Siegenburg, Deutschland
-- Updated At: 2026-12-06T00:48:18.461Z
+- Updated At: 2026-12-13T01:02:15.393Z
 
 ## Products
 
@@ -402,8 +402,6 @@
   Price: 9,95 € EUR — 15,95 € EUR
 - [Tivoli Kapuzenshirt aus Frottee | jetzt bei Lotties online kaufen!](https://www.lotties.de/products/kinder-kapuzenshirt-tivoli-aus-frottee): Tivoli Kapuzenshirt aus Frottee ✓ 100% Bio-Baumwolle, mit reaktiver Färbung nach IVN ✓ Weiches Frottee liegt angenehm auf der zarten Babyhaut ✓ jetzt kaufen!
   Price: 32,95 € EUR
-- [Kin­der Baum­woll­de­cke Bettdecke 400g Allergiker geeignet | jetzt!](https://www.lotties.de/products/kin-der-bettde-cke-baumwolle-400g): BIO Bettdecke 400g Allergiker geeignet  ✓ hautsympatisch ✓ atmungsaktiv ✓ geeignet für Hausstaub-/ Tierhaarallergiker ✓ Antitranspiration ✓ kaufen!
-  Price: 94,95 € EUR
 - [Knuddelbär aus Bio Baumwolle mit Kirschkernkissen | jetzt bei Lotties!](https://www.lotties.de/products/knuddelbar-aus-baumwolle-mit-kirschkernkissen): Knuddelbär aus Bio Baumwolle mit Kirschkernkissen) ✓ im Rumpf des Knuddelbär befindet sich das Kirschkernkissen ✓Spielerisch die Welt erkunden ✓ jetzt kaufen!
   Price: 21,95 € EUR
 - [Seidenpüppchen Blau | jetzt bei Lotties Naturtextilien kaufen!](https://www.lotties.de/products/baby-seidenpuppchen-blau): Seidenpüppchen Blau ✓ Nach den Empfehlungen von Hebammen ✓ frei von Schadstoffen, handgefertigt, hilft für die ersten Zähnchen ✓ Jetzt Kontakt aufnehmen!
