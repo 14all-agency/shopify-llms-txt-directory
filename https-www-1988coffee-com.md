@@ -8,7 +8,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-01-20T04:00:01Z
 - Contact Email: vistar.wang@gmail.com
-- Updated At: 2026-12-06T00:47:06.932Z
+- Updated At: 2026-12-13T00:47:52.019Z
 
 ## Products
 
@@ -336,7 +336,7 @@
     Availability: Available
     Price: $5.99 USD
 - [Espresso Dosing Cup 51/54/58mm Aroma](https://www.1988coffee.com/products/coffee-dosing-cup-smelling-cup-58mm-dosing-cup-inverted-dosing-cup-coffee-measuring-cup): Precision dosing cup doubles as aroma cup. Reduces mess and grounds waste. Fits 51/54/58mm portafilters.
-  Updated: 2026-12-04T20:53:49Z
+  Updated: 2026-12-11T08:15:42Z
   Vendor: 1988 Coffee
   Product Type: Coffee Dosing Accessory
   Availability: Available
@@ -442,11 +442,11 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_2.jpg?v=1787835625
     Price: $7.19 USD
 - [Cute Bear Tamper Set with Walnut Stand](https://www.1988coffee.com/products/coffee-tamper-set-cute-bear-tamper-walnut-tamper-base-coffee-tool-storage-espresso-tamper): Adorable bear-shaped tamper set with solid walnut storage stand. Great gift for espresso lovers. 58mm fit.
-  Updated: 2026-12-06T00:28:57Z
+  Updated: 2026-12-10T08:00:09Z
   Vendor: 1988 Coffee
   Product Type: Espresso Puck Prep Set
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/4_53aae75e-0405-4f63-bd49-9cc935528022.png?v=1787836071
+  Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/8_0c7020ed-02fb-422c-bf17-4f696cf2b475.jpg?v=1787835729
   - [Cute Bear Solid Wood Stand - Small Size【58 Universal】](https://www.1988coffee.com/products/coffee-tamper-set-cute-bear-tamper-walnut-tamper-base-coffee-tool-storage-espresso-tamper?variant=42785488371789)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_1.jpg?v=1787835395
@@ -500,7 +500,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327182039_672_496.jpg?v=1787835431
     Price: $13.19 USD
 - [Muyu Espresso Tamper | 51mm, 53/54mm & 58mm](https://www.1988coffee.com/products/constant-force-tamper-consistent-pressure-tamper-walnut-coffee-tamper-espresso-tamper-balanced-spring-tamper): Shop the Muyu espresso tamper in 51mm, 53/54mm, and 58mm selections. Check your basket measurement and choose the listed size before ordering.
-  Updated: 2026-12-04T20:54:25Z
+  Updated: 2026-12-08T20:29:08Z
   Vendor: 1988 Coffee
   Product Type: Espresso Tamper
   Availability: Available
@@ -658,7 +658,7 @@
   Updated: 2026-11-19T10:00:54Z
   Total Products: 0
 - [Tamping & Distribution Tools](https://www.1988coffee.com/collections/tamping-distribution-tools): Shop gravity coffee distributors, constant force tampers, and walnut-base espresso tools. Eliminate channeling and pull consistent shots with every puck preparation.
-  Updated: 2026-12-03T12:14:48Z
+  Updated: 2026-12-09T12:16:15Z
   Total Products: 11
 - [Latte Art & Milk Frothing Tools](https://www.1988coffee.com/collections/latte-art-milk-frothing-tools): Stainless steel milk pitchers for latte art — bell shape for beginners, eagle beak for precision pours. 304 stainless steel in 350ml, 400ml, 500ml, and 600ml sizes.
   Updated: 2026-11-19T10:00:54Z
@@ -667,35 +667,41 @@
   Updated: 2026-12-03T03:14:48Z
   Total Products: 4
 - [Dosing & Extraction Accessories](https://www.1988coffee.com/collections/dosing-extraction-accessories): Magnetic dosing rings, portafilter filter papers, and extraction accessories for consistent espresso. Fits 51mm, 53mm, 54mm, and 58mm portafilter baskets.
-  Updated: 2026-12-03T03:15:10Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 4
 - [Cleaning & Helper Tools](https://www.1988coffee.com/collections/cleaning-helper-tools): Keep your espresso setup clean and performing at its best. Shop portafilter brushes, group head tools, and maintenance accessories for home and café espresso.
   Updated: 2026-11-19T10:00:54Z
   Total Products: 1
 - [OPEN - Best Sellers](https://www.1988coffee.com/collections/avada-best-sellers): Discover the OPEN best sellers collection featuring top-rated products loved by customers worldwide. Explore quality and popularity all in one place.
-  Updated: 2026-12-03T12:14:48Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 26
 - [Breville Barista Express Accessories | 54mm Upgrades](https://www.1988coffee.com/collections/breville-barista-express): Upgrade your Breville Barista Express with 54mm-compatible tampers, gravity distributors, WDT tools, and puck prep accessories.
-  Updated: 2026-12-03T12:14:48Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 25
 - [Breville Bambino Accessories | 54mm Tampers & Espresso Tools](https://www.1988coffee.com/collections/breville-bambino): Shop 54mm tampers, distributors, and WDT tools for Breville Bambino and Bambino Plus. Better puck prep for better shots.
-  Updated: 2026-12-04T10:02:54Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 23
 - [DeLonghi Dedica Accessories | 51mm Tampers & Upgrade Kit](https://www.1988coffee.com/collections/delonghi-dedica): Upgrade your DeLonghi Dedica with 51mm tampers, WDT tools, puck screens, and espresso accessories for cleaner shots.
-  Updated: 2026-12-04T10:03:08Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 23
 - [58mm Portafilter Accessories | Precision Tampers, Distributors & WDT Tools](https://www.1988coffee.com/collections/58mm-portafilter): Shop 58mm portafilter accessories: precision tampers, WDT tools, gravity distributors, and puck screens for better espresso.
-  Updated: 2026-12-03T12:14:48Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 25
 - [Smart Products Filter Index - Do not delete](https://www.1988coffee.com/collections/globofilter-best--products-index): Browse COFFEECONCEPT coffee tools, espresso accessories, brewing gear, tampers, distributors, WDT tools, milk pitchers, and manual coffee makers.
-  Updated: 2026-12-03T12:14:48Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 26
 - [Manual Coffee Press & Glass Coffee Makers](https://www.1988coffee.com/collections/cjcoffee): Discover the 350ml coffee press for smooth, rich coffee at home. A compact manual brewer with glass design, ideal for daily use and easy cleanup.
   Updated: 2026-12-03T03:15:28Z
   Total Products: 1
 - [All Products (AI Product Description-ChatGPT)](https://www.1988coffee.com/collections/all-products-ai-product-description-chatgpt): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (AI Product Description-ChatGPT) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-03T12:14:48Z
+  Updated: 2026-12-10T12:15:29Z
   Total Products: 26
+- [StoreRank.ai All Products](https://www.1988coffee.com/collections/storerank-ai-all-products)
+  Updated: 2026-12-10T12:15:29Z
+  Total Products: 26
+- [Muyu Walnut Espresso Tamper](https://www.1988coffee.com/collections/shop-muyu-walnut-tamper): Choose the Universal 53/54 mm option if it matches your basket. Check the basket maker’s sizing guidance if you use a replacement basket.
+  Updated: 2026-12-09T12:16:15Z
+  Total Products: 1
 
 ## Blogs
 
@@ -816,18 +822,14 @@
     Updated: 2026-12-04T08:10:12Z
     Author: COFFEECONCEPT
     Tags: barista guide, distributor, espresso, espresso channeling, how-to, puck prep
-  - [Espresso Tamper Size Guide: 51mm vs 53mm vs 58mm – Which Do You Need?](https://www.1988coffee.com/blogs/news/espresso-tamper-size-guide-51mm-53mm-58mm): Espresso Tamper Size Guide: 51mm vs 53mm vs 58mm – Which Do You Need?
-    Updated: 2026-12-04T08:10:21Z
-    Author: COFFEECONCEPT
-    Tags: 51mm, 53mm, 58mm, barista guide, espresso tamper, espresso tools, how-to, tamper size
   - [猫屎咖啡：世界上最昂贵的咖啡背后的故事 | COFFEECONCEPT](https://www.1988coffee.com/blogs/news/kopi-luwak-coffee-taste-price-ethics-explained): 猫屎咖啡：世界上最昂贵的咖啡背后的故事 | COFFEECONCEPT
     Updated: 2026-11-19T10:00:59Z
     Author: Lin Xiao
     Tags: Civet Coffee, Coffee Ethics, Coffee Science, Kopi Luwak, Specialty Coffee
-  - [Espresso Tamper Size Guide: 51mm, 54mm, 58mm and 58.5mm](https://www.1988coffee.com/blogs/news/espresso-tamper-size-guide): Espresso Tamper Size Guide: 51mm, 54mm, 58mm and 58.5mm
-    Updated: 2026-12-04T08:10:25Z
-    Author: Cosmos Fang
-    Tags: breville, delonghi, guide, machine compatibility, tamper
+  - [Espresso Tamper Size Chart: 54 mm Breville and Sage Models](https://www.1988coffee.com/blogs/news/espresso-tamper-size-guide): Espresso Tamper Size Chart: 54 mm Breville and Sage Models
+    Updated: 2026-12-07T12:50:37Z
+    Author: 1988 Coffee
+    Tags: breville, guide, machine compatibility, sage, tamper
   - [WDT Tool vs Coffee Distributor: Do You Need Both?](https://www.1988coffee.com/blogs/news/wdt-tool-vs-coffee-distributor): WDT Tool vs Coffee Distributor: Do You Need Both?
     Updated: 2026-12-04T08:10:29Z
     Author: Cosmos Fang
@@ -840,16 +842,16 @@
     Updated: 2026-11-19T10:00:59Z
     Author: Cosmos Fang
     Tags: 51mm, DeLonghi Dedica, Espresso Accessories, Upgrade Guide
-  - [Best Tamper for Breville Barista Express (54mm) — 5 Upgrades](https://www.1988coffee.com/blogs/news/breville-barista-express-accessories): Best Tamper for Breville Barista Express (54mm) — 5 Upgrades
-    Updated: 2026-11-19T10:00:59Z
-    Author: Cosmos Fang
+  - [Breville Barista Express Accessories and the 54 mm Tamper](https://www.1988coffee.com/blogs/news/breville-barista-express-accessories): Breville Barista Express Accessories and the 54 mm Tamper
+    Updated: 2026-12-11T08:56:02Z
+    Author: 1988 Coffee
     Tags: 54mm, accessories, barista express, bes870, bes876, breville, upgrade guide
   - [How to Fix Espresso Channeling | Puck Prep Guide](https://www.1988coffee.com/blogs/news/how-to-fix-espresso-channeling): How to Fix Espresso Channeling | Puck Prep Guide
     Updated: 2026-11-19T10:00:59Z
     Author: Cosmos Fang
     Tags: channeling, espresso technique, guide, puck prep, troubleshooting
   - [Breville Barista Express Tamper Size: 54 mm for BES870](https://www.1988coffee.com/blogs/news/what-size-tamper-for-breville-barista-express-54mm-vs-58mm-guide): Breville Barista Express Tamper Size: 54 mm for BES870
-    Updated: 2026-12-05T13:33:23Z
+    Updated: 2026-12-07T12:50:37Z
     Author: 1988 Coffee
     Tags: 54mm tamper, 58mm tamper, breville barista express tamper, breville tamper size, constant force tamper, espresso accessories, espresso tamper, tamper size guide
   - [Espresso Puck Wet Ring: Tamper Fit Checks](https://www.1988coffee.com/blogs/news/why-your-espresso-has-a-sour-ring): Espresso Puck Wet Ring: Tamper Fit Checks
@@ -1076,9 +1078,10 @@
   - [How to Use a French Press: Step-by-Step Brewing Guide](https://www.1988coffee.com/blogs/coffee-tool/how-to-use-french-press-coffee-maker): How to Use a French Press: Step-by-Step Brewing Guide
     Updated: 2026-11-19T10:01:00Z
     Author: COFFEECONCEPT
-  - [Best Coffee Tamper (2026): 5 Picks for 51, 53 & 58mm Baskets](https://www.1988coffee.com/blogs/coffee-tool/best-coffee-tampers-espresso): Best Coffee Tamper (2026): 5 Picks for 51, 53 & 58mm Baskets
-    Updated: 2026-11-19T10:01:00Z
-    Author: COFFEECONCEPT
+  - [Best Espresso Tamper for You: Manual, Gauge or Click?](https://www.1988coffee.com/blogs/coffee-tool/best-coffee-tampers-espresso): Best Espresso Tamper for You: Manual, Gauge or Click?
+    Updated: 2026-12-10T09:22:43Z
+    Author: 1988 Coffee
+    Tags: buying guide, coffee tamper, espresso accessories, espresso tamper
 
 ## Store Pages
 
