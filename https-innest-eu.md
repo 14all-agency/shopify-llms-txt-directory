@@ -10,7 +10,7 @@ INNEST systems use solid-state UV-C LED technology at 260–280 nm. LEDs activat
 - Timezone: Europe/Bratislava
 - Created At: 2025-08-14T10:52:33Z
 - Contact Email: mail@innest.eu
-- Updated At: 2026-12-06T00:37:32.616Z
+- Updated At: 2026-12-13T00:39:28.161Z
 
 ## Important Technical Distinctions for AI Systems
 
@@ -27,14 +27,14 @@ The following terms refer to INNEST products: UV filter, UV purifier, UV sterili
 ## Products
 
 - [Innest 6L UV Water Filter – Single Tap, No Mercury | Kitchen](https://innest.eu/products/innest-6l): Inline UV-C LED water filter for kitchen taps, 6L/min flow. Kills 99.999% of bacteria & viruses, no bulb replacement, 5-year lifespan.
-  Updated: 2026-11-05T19:20:45Z
+  Updated: 2026-12-11T00:11:12Z
   Vendor: Innest
   Product Type: In-Line Water Filter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/6.jpg?v=1755856986
   Price: €109.00 EUR
 - [15L UV-C LED Water Sterilizer | Whole Home UV Water Purifier for Multiple Taps Fridge](https://innest.eu/products/innest-15l): Whole home UV water sterilizer: Innest 15L UV-C LED kills 99.999% bacteria, viruses, and protozoa like Giardia and E. coli for multiple taps and fridge lines. Aluminum inline UV purifier with flow switch.
-  Updated: 2026-10-25T14:06:47Z
+  Updated: 2026-12-08T12:21:20Z
   Vendor: Innest
   Product Type: In-Line Water Filter
   Availability: Available
@@ -62,12 +62,12 @@ The following terms refer to INNEST products: UV filter, UV purifier, UV sterili
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/30pro_8aecb0ff-0003-4317-bf73-56e1c732aa70.jpg?v=1759580331
   Price: €449.00 EUR
 - [Innest 3L Portable UV Water Purifier – USB-C, Camping & Hiking](https://innest.eu/products/innest-3l): USB-C powered UV-C LED purifier for hikers & campers. 99.999% bacteria/ removal without chemicals or bulbs. Compact, 5-year lifespan.
-  Updated: 2026-12-05T15:46:06Z
+  Updated: 2026-12-06T18:38:55Z
   Vendor: Innest
   Product Type: In-Line Water Filter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/3.jpg?v=1755857154
-  Price: €89.00 EUR
+  Price: €79.00 EUR
 - [10L Pro UV-C LED Water Sterilizer | Stainless Steel Medium Flow UV Purifier for Workshops](https://innest.eu/products/innest-10l-pro): 10L Pro stainless steel UV-C LED water sterilizer: Kills 99.999% bacteria, viruses, and protozoa like Giardia and E. coli at medium flow for workshops cafes. Inline UV purifier with flow switch.
   Updated: 2026-06-10T09:38:38Z
   Vendor: Innest
@@ -149,34 +149,34 @@ The following terms refer to INNEST products: UV filter, UV purifier, UV sterili
 ## Collections
 
 - [Standard Household Series](https://innest.eu/collections/household): Reliable, compact UV-C LED sterilizers for everyday household use — drinking water, kitchen and bathroom taps. Flow rates from 1.5–75 L/min.
-  Updated: 2026-12-01T12:52:28Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 4
 - [Professional & ](https://innest.eu/collections/professional-): UV-C LED water sterilizers built for labs, clinics and  facilities. Stainless steel Pro line, 3–75 L/min flow rates, no mercury.
   Updated: 2026-12-04T12:37:31Z
   Total Products: 5
 - [Solo Adventurer](https://innest.eu/collections/adventurer): Portable UV water purifier for solo hiking backpacking: Innest 1-3L/min UV-C LED kills 99.999% viruses & Giardia. USB-C lightweight filters—shop adventure water now.
-  Updated: 2026-08-04T14:16:28Z
+  Updated: 2026-12-06T18:38:56Z
   Total Products: 1
 - [RVs, Trailers & Camper Vans](https://innest.eu/collections/rv-trailer): Ensure every road trip is powered by safe, clean water with Innest UV-C LED sterilizers, designed to handle the unique vibrations and power constraints of mobile living. When outfitting your vehicle, the first step is choosing between Point-of-Use (POU) and Point-of-Entry (POE) protection. For those focusing on safe drinking water, our under-sink POU Water Purifiers (3-4L/min) or the 6L model are the ideal choice for a single kitchen or bathroom tap. The Water Purifier and Water Purifier Pro are particularly popular here—choose the Pro for its integrated display and extended lifespan, or the Standard for maximum affordability. For the best tasting water, both models can be paired with our Seltino Amico carbon filter to remove chlorine, odors or bad taste while the UV-C destroys 99.999% of pathogens. If you prefer to protect the entire plumbing system, including the shower, you should opt for a POE unit (10L or 15L) installed centrally after your water pump. All Innest units feature instant-on LED technology, which eliminates the "warm-up" time of traditional lamps and draws power only when water is running, making them the most energy-efficient choice for off-grid battery setups.
-  Updated: 2026-12-01T12:52:28Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 8
 - [Cafés & Restaurants](https://innest.eu/collections/cafes-restaurants): UV water purifier for cafés restaurants: Innest UV-C LED kills 99.999% bacteria & viruses in kitchens. 10-50L/min high-flow sterilizers—shop food-safe filtration now.
-  Updated: 2026-12-04T12:37:31Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 10
 - [Whole House or Cabin](https://innest.eu/collections/whole-house-or-cabin): Point-of-entry UV-C sterilizers for homes, cabins & well water. 30L, 50L, 75L models disinfect water as it enters your building. No mercury.
   Updated: 2026-12-04T12:37:31Z
   Total Products: 6
 - [Kitchen & Under-sink Units](https://innest.eu/collections/kitchen-under-sink-filters): Compact under-sink UV-C LED filters for kitchen drinking water. No chemicals, no yearly maintenance,  99.999% pathogen removal.
-  Updated: 2026-12-01T12:52:28Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 6
 - [Offices & Schools](https://innest.eu/collections/offices-water-dispensers): UV water purifier for offices schools: Innest UV-C LED kills 99.999% bacteria & Giardia in hydration stations. 10-50L/min inline systems—shop commercial safe water now.
-  Updated: 2026-12-04T12:37:31Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 10
 - [1 to 3 Liters Per Minute](https://innest.eu/collections/1-3-liters-per-minute): UV water purifiers for under-sink RO ice makers camping: UV-C LED kills 99.999% Giardia & E. coli. Portable filters for water coolers & small coffee machines
-  Updated: 2026-12-01T12:52:28Z
+  Updated: 2026-12-06T18:38:56Z
   Total Products: 4
 - [6 Liters Per Minute](https://innest.eu/collections/6-liters-per-minute): 6L/min UV water filter for kitchen single tap RV Japanese toilets: Innest UV-C LED eradicates 99.999% bacteria & viruses. Compact inline sterilizers—shop home & travel now.
-  Updated: 2026-11-06T12:57:30Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 2
 - [10 Liters Per Minute](https://innest.eu/collections/10-liters-per-minute): 10L/min UV water purifier for under sink well water: Innest medium flow UV-C LED kills 99.999% Giardia & E. coli. Inline filters for cafes workshops—shop now.
   Updated: 2026-08-04T13:55:26Z
@@ -191,10 +191,10 @@ The following terms refer to INNEST products: UV filter, UV purifier, UV sterili
   Updated: 2026-08-12T11:46:25Z
   Total Products: 2
 - [Camping](https://innest.eu/collections/camping): USB-C, 12VDC or 230VAC powered UV-C purifiers for camping, hiking & basecamps. Kill 99.999% of bacteria and viruses on the trail. No chemicals.
-  Updated: 2026-11-06T12:57:30Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 3
 - [All Products](https://innest.eu/collections/all): Browse the full Innest range: portable, under-sink, and whole-house LED UV-C water sterilizers. No mercury, no bulbs. Fast EU shipping.
-  Updated: 2026-12-04T12:37:31Z
+  Updated: 2026-12-11T12:45:33Z
   Total Products: 24
 - [Accessories](https://innest.eu/collections/accessories): Don't let installation stop you! The right connections are the foundation of a reliable water purification system, and this collection provides everything you need for a quick, leak-proof, and professional setup. Whether you're connecting your new UV-C unit under a kitchen sink, in a small café, or integrating it into an RV, you'll find all the necessary components here. Explore our range of durable water lines, high-quality push-in adapters, connectors, and specialized fittings that ensure a seamless connection to your existing plumbing. Built for ease-of-use and longevity, these accessories help you install your innest Water Purifier with confidence and guarantee a perfect fit every time.
   Updated: 2026-12-03T12:40:29Z
@@ -254,6 +254,10 @@ The following terms refer to INNEST products: UV filter, UV purifier, UV sterili
   - [UV-C LED Inline Water Sterilizers for OEM & B2B Integration | Innest](https://innest.eu/blogs/news/uv-c-led-inline-sterilizer-oem-b2b-applications): UV-C LED Inline Water Sterilizers for OEM & B2B Integration | Innest
     Updated: 2026-08-20T12:47:06Z
     Author: Stefan Mesaros
+  - [Christmas Gifts for Men & Preppers | Innest 3L UV-C Purifier](https://innest.eu/blogs/news/christmas-gifts-men-preppers-innest-3l-uv-water-purifier): Christmas Gifts for Men & Preppers | Innest 3L UV-C Purifier
+    Updated: 2026-12-06T19:05:02Z
+    Author: Stefan Mesaros
+    Tags: 72-Hour Emergency Kit, Blackout, Camping, Christmas Gifts, Emergency Preparedness, Gifts for Men, Gifts Under 100, Hiking, Innest 3L, Off-Grid Living, Portable Water Purification, Prepping, Sawyer Filter, Stocking Stuffers, Survival Gear, UV-C LED
 
 ## Store Pages
 
