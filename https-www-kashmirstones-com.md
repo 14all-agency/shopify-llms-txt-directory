@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-01-21T11:17:34Z
 - Contact Email: kashmirgemsjewelry@gmail.com
-- Updated At: 2026-12-06T01:04:24.940Z
+- Updated At: 2026-12-13T01:10:02.401Z
 
 ## Products
 
@@ -650,7 +650,27 @@ collectors. September birthstone.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0698/2221/8351/files/4_Olivine_Green_Loose_Peridots.jpg?v=1795190608
   Price: $2,000.00 USD
-[List Continued](https://www.kashmirstones.com/a/llms-agent/llms.txt?shop=ihfkez-6g.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTg1MjIyNjU3NjQ5NSwibGFzdF92YWx1ZSI6IjE1ODUyMjI2NTc2NDk1In0%3D)
+- [Buy 12.65 Faceted Round Peridot Gemstones For Earrings Online](https://www.kashmirstones.com/products/peridot-loose-stones-for-jewelry-designers): 💎 *Natural Peridot Fancy Pair Available for * Weight: 12.65 CaratsSize: 11.4*7.6 mm eachClarity: Slightly Included PairPrice: $850
+  Updated: 2026-12-09T01:56:36Z
+  Vendor: Kashmir Stones
+  Product Type: Loose Gemstones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0698/2221/8351/files/Round_Faceted_Green_Peridot_Stones.jpg?v=1796738485
+  Price: $850.00 USD
+- [Kashmir Sapphires, 25 Carats | No Heat](https://www.kashmirstones.com/products/kashmir-sapphire-loose-gemstones): Shop Kashmir sapphires with a stated weight of 25 carats, purplish pink and purplish colours, and no heat . Explore the details of these gemstones.
+  Updated: 2026-12-09T11:34:36Z
+  Vendor: Kashmir Stones
+  Product Type: Loose Gemstones
+  Availability: Available
+  Price: $1,650.00 USD
+- [3 carats Loose Sphene Stones](https://www.kashmirstones.com/products/3-carats-loose-sphene-stones): These are very nice natural loose Sphenes in round shape no  Origin: Pakistan Dimension: 64*64*3.1mm64*64*3.5mm65*64*3.6mm Total Weight: 3 Carats
+  Updated: 2026-12-11T02:09:07Z
+  Vendor: Kashmir Stones
+  Product Type: Loose Gemstones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0698/2221/8351/files/IMG_9920.jpg?v=1796911713
+  Price: $650.00 USD
+[List Continued](https://www.kashmirstones.com/a/llms-agent/llms.txt?shop=ihfkez-6g.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTk2MTk4NjA3MjY4NywibGFzdF92YWx1ZSI6IjE1OTYxOTg2MDcyNjg3In0%3D)
 
 ## Collections
 
@@ -658,17 +678,17 @@ collectors. September birthstone.
   Updated: 2026-11-30T19:49:47Z
   Total Products: 1
 - [All Type Gemstones](https://www.kashmirstones.com/collections/all-type-gemstones): Shop  natural gemstones including rubies, sapphires, emeralds & rare stones. Authentic loose gems for jewelry making & collecting. Worldwide shipping available.
-  Updated: 2026-12-01T02:02:08Z
-  Total Products: 97
+  Updated: 2026-12-10T14:39:45Z
+  Total Products: 100
 - [Emerald Gemstones](https://www.kashmirstones.com/collections/buy-emeralds-for-): Shop authentic natural emerald gemstones from Swat emeralds, Colombian Emeralds, Afghan Panjshir Emeralds, Zambian Emeralds.  precious gemstones with vivid green color. Perfect for fine jewelry and collectors.
   Updated: 2026-11-30T19:49:22Z
   Total Products: 28
 - [Loose Gemstones](https://www.kashmirstones.com/collections/loose-gemstones): Shop premium loose gemstones for jewelry making and collecting. Natural rubies, sapphires, emeralds & semi-precious stones.  quality, various cuts & sizes.
-  Updated: 2026-12-01T02:02:08Z
-  Total Products: 79
+  Updated: 2026-12-10T14:10:01Z
+  Total Products: 82
 - [New Arrivals](https://www.kashmirstones.com/collections/new-arrivals-gemstones): Discover our newest gemstone arrivals! Emeralds, Kashmir Rubies, Batakundi Kashmir Sapphire, Burmese Rubies, Ceylon Sapphire, Peridots from Kohistan, Rare gems,  and many more Fresh inventory of rare and unique natural stones. Limited availability. Check our latest precious and semi-precious gems.
-  Updated: 2026-12-01T02:02:08Z
-  Total Products: 90
+  Updated: 2026-12-10T14:13:16Z
+  Total Products: 92
 - [Rough Gemstones](https://www.kashmirstones.com/collections/rough-gemstones-for-): Shop authentic rough faceting, collectors, jewelers & lapidary work. Uncut precious & semi-precious stones. Expert ethical sourcing.
   Updated: 2026-10-15T13:44:47Z
   Total Products: 23
@@ -676,23 +696,23 @@ collectors. September birthstone.
   Updated: 2026-12-01T01:59:27Z
   Total Products: 25
 - [Sapphires](https://www.kashmirstones.com/collections/buy-sapphires-gemstones): Shop  natural blue sapphires from Kashmir, Ceylon & Burma. Premium quality sapphire gemstones for engagement rings. Ethically sourced, expert-.
-  Updated: 2026-12-01T01:58:50Z
-  Total Products: 34
+  Updated: 2026-12-08T23:00:18Z
+  Total Products: 35
 - [Mineral Specimens and Crystals](https://www.kashmirstones.com/collections/buy-fine-mineral-specimens): Buy authentic mineral specimens and natural crystals. Museum-quality pieces, healing crystals, rare formations.  genuine, ethically sourced.
   Updated: 2026-09-24T11:11:28Z
   Total Products: 6
 - [Corundum](https://www.kashmirstones.com/collections/corundum): Shop  natural rubies and sapphires from our premium corundum collection. Ethically sourced, -grade gemstones with authentication. Free worldwide shipping.
-  Updated: 2026-12-01T01:59:27Z
-  Total Products: 58
+  Updated: 2026-12-08T23:00:18Z
+  Total Products: 59
 - [Precious Colored Stones](https://www.kashmirstones.com/collections/buy-precious-colored-stones): Shop -grade natural rubies, emeralds & sapphires with authenticity certificates. Expert-curated precious colored stones, transparent sourcing, competitive prices.
-  Updated: 2026-12-01T01:59:27Z
-  Total Products: 86
+  Updated: 2026-12-08T23:00:18Z
+  Total Products: 87
 - [Loose Rubies Stones](https://www.kashmirstones.com/collections/buy-loose-rubies-gemstones): Shop  loose ruby gemstones including pigeon blood, Burmese & Mozambique rubies. Natural, unheated options available. Perfect for engagement rings. Free shipping.
   Updated: 2026-11-30T19:49:47Z
   Total Products: 11
 - [Loose Sapphire Gems](https://www.kashmirstones.com/collections/loose-sapphire-gems-for-): Shop  loose sapphire gemstones in blue, pink, yellow & rare colors. Natural, unheated options available. Perfect for custom engagement rings. Free shipping worldwide.
-  Updated: 2026-12-01T01:58:50Z
-  Total Products: 22
+  Updated: 2026-12-08T23:00:18Z
+  Total Products: 23
 - [Loose Emeralds](https://www.kashmirstones.com/collections/loose-emeralds-gems-for-): Shop  loose emerald gemstones including Colombian, Zambian & Brazilian emeralds. Natural stones with minor oil . Perfect for engagement rings. Free shipping.
   Updated: 2026-11-30T19:49:22Z
   Total Products: 20
@@ -733,8 +753,8 @@ collectors. September birthstone.
   Updated: 2026-12-01T02:02:08Z
   Total Products: 12
 - [Rare Gemstones](https://www.kashmirstones.com/collections/rare-gemstones-list)
-  Updated: 2026-12-01T01:58:50Z
-  Total Products: 45
+  Updated: 2026-12-10T14:39:45Z
+  Total Products: 46
 - [Triplite Gems](https://www.kashmirstones.com/collections/triplite-gems-for-)
   Updated: 2026-07-08T21:38:40Z
   Total Products: 1
@@ -748,8 +768,8 @@ collectors. September birthstone.
   Updated: 2026-11-30T19:50:44Z
   Total Products: 2
 - [Kashmir Gemstones  (Batakundi, Kashmir, Gilgit Baltistan )](https://www.kashmirstones.com/collections/kashmir-gemstones): Shop authenticated Kashmir-origin gemstones — rare Basal sapphires, Batakundi rubies & more.  provenance, natural unheated stones. Trusted by collectors & jewelers.
-  Updated: 2026-12-01T01:59:27Z
-  Total Products: 27
+  Updated: 2026-12-08T23:00:18Z
+  Total Products: 28
 - [Tourmaline](https://www.kashmirstones.com/collections/tourmaline-stones): Explore natural green and bi-color tourmaline gemstones for jewelry making and collecting. Compare loose stone parcels, cuts and carat weights at Kashmir Stones.
   Updated: 2026-12-01T01:59:52Z
   Total Products: 2
@@ -873,7 +893,7 @@ collectors. September birthstone.
 ## Policies
 
 - [Privacy Policy](https://www.kashmirstones.com/policies/privacy-policy)
-  Updated: 2026-10-31T05:46:17Z
+  Updated: 2026-12-10T15:04:17Z
 - [Shipping Policy](https://www.kashmirstones.com/policies/shipping-policy)
   Updated: 2026-04-08T15:38:39Z
 - [Refund Policy](https://www.kashmirstones.com/policies/refund-policy)
