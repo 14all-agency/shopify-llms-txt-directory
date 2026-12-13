@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-08T11:39:53Z
 - Contact Email: gilebrooks@gmail.com
-- Updated At: 2026-12-06T00:18:06.281Z
+- Updated At: 2026-12-13T00:19:57.822Z
 
 ## Products
 
@@ -887,7 +887,7 @@
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_KaiTableLamp_Metal_Brass.png?v=1792926680
   Price: $78.99 USD
 - [Serena Ceramic Globe Base Table Lamp | Glowmere](https://glowmere.shop/products/serena-ceramic-globe-base-table-lamp-with-pleated-shade): Table lamp with ceramic globe base and pleated A line shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:27Z
+  Updated: 2026-12-09T22:03:36Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1589,7 +1589,7 @@
   Updated: 2026-10-29T16:58:45Z
   Total Products: 47
 - [Table Lamps](https://glowmere.shop/collections/table-lamps): Shop table lamps for nightstands, desks and shelves. Free shipping on every order and 30-day returns. Browse the collection at Glowmere.
-  Updated: 2026-11-24T12:14:44Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 64
 - [Portable Lamps](https://glowmere.shop/collections/portable-lamps): Shop portable cordless lamps for tables, shelves and patios. Free shipping on every order and 30-day returns. Shop Glowmere today.
   Updated: 2026-10-29T16:54:16Z
@@ -1601,7 +1601,7 @@
   Updated: 2026-10-29T16:54:52Z
   Total Products: 16
 - [Bedroom Lighting](https://glowmere.shop/collections/bedroom-lighting): Shop bedroom lamps, bedside lights and string lights. Free shipping on every order and 30-day returns. Find your bedroom lighting.
-  Updated: 2026-11-24T12:14:44Z
+  Updated: 2026-12-10T12:16:55Z
   Total Products: 100
 - [Living Room Lighting](https://glowmere.shop/collections/living-room-lighting): Shop living room floor lamps, table lamps and accent lights. Free shipping on every order and 30-day returns. Shop Glowmere.
   Updated: 2026-11-24T12:14:44Z
@@ -1679,6 +1679,15 @@
   - [Glowmere Lamina Double Dome Brass Table Lamp: The Key to Achieving a Cozy Mid-Century Modern Aesthetic in Bedrooms and Living Rooms](https://glowmere.shop/blogs/news/glowmere-lamina-double-dome-brass-table-lamp-the-key-to-achieving-a-cozy-mid-century-modern-aesthetic-in-bedrooms-and-living-rooms): Glowmere Lamina Double Dome Brass Table Lamp: The Key to Achieving a Cozy Mid-Century Modern Aesthetic in Bedrooms and Living Rooms
     Updated: 2026-12-02T11:04:08Z
     Author: Glowmere
+  - [Discover the Art of Layering with Glowmere™ Carter Floor Lamp: A Guide to Modern and Aesthetic Lighting in Cozy Bedrooms and Living Rooms](https://glowmere.shop/blogs/news/discover-the-art-of-layering-with-glowmere™-carter-floor-lamp-a-guide-to-modern-and-aesthetic-lighting-in-cozy-bedrooms-and-living-rooms): Discover the Art of Layering with Glowmere™ Carter Floor Lamp: A Guide to Modern and Aesthetic Lighting in Cozy Bedrooms and Living Rooms
+    Updated: 2026-12-07T11:03:21Z
+    Author: Glowmere
+  - [Unlock the Full Potential of Your Living Room: Layering with Modern Floor Lamps and the Glowmere™ Lea Fluted Shade](https://glowmere.shop/blogs/news/unlock-the-full-potential-of-your-living-room-layering-with-modern-floor-lamps-and-the-glowmere™-lea-fluted-shade): Unlock the Full Potential of Your Living Room: Layering with Modern Floor Lamps and the Glowmere™ Lea Fluted Shade
+    Updated: 2026-12-08T11:02:20Z
+    Author: Glowmere
+  - [Enhance Your Living Spaces: A Guide to Integrating Glowmere™ Squiggle Curved Stem Floor Lamp with Contemporary and Aesthetic Lighting for Small Spaces and Beyond](https://glowmere.shop/blogs/news/enhance-your-living-spaces-a-guide-to-integrating-glowmere™-squiggle-curved-stem-floor-lamp-with-contemporary-and-aesthetic-lighting-for-small-spaces-and-beyond): Enhance Your Living Spaces: A Guide to Integrating Glowmere™ Squiggle Curved Stem Floor Lamp with Contemporary and Aesthetic Lighting for Small Spaces and Beyond
+    Updated: 2026-12-09T11:04:00Z
+    Author: Glowmere
 
 ## Store Pages
 
@@ -1696,7 +1705,7 @@
 ## Policies
 
 - [Privacy Policy](https://glowmere.shop/policies/privacy-policy)
-  Updated: 2026-10-29T16:26:18Z
+  Updated: 2026-12-09T03:49:23Z
 - [Shipping Policy](https://glowmere.shop/policies/shipping-policy)
   Updated: 2026-10-25T14:00:10Z
 - [Refund Policy](https://glowmere.shop/policies/refund-policy)
