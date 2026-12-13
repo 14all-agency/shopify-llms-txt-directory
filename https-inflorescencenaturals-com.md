@@ -6,26 +6,26 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-10-01T05:49:08Z
 - Contact Email: info@inflorescencenaturals.com
-- Updated At: 2026-12-06T01:21:22.988Z
+- Updated At: 2026-12-13T01:53:53.653Z
 
 ## Products
 
 - [Whispers of Five | Natural Eau de Parfum Discovery Set](https://inflorescencenaturals.com/products/whispers-of-five-luxury-perfume-set): Whispers of Five – a luxury Eau de Parfum discovery set with 5 natural, attar-based fragrances from Kannauj. The perfect gift for fragrance lovers.
-  Updated: 2026-11-28T04:30:04Z
+  Updated: 2026-12-11T00:52:18Z
   Vendor: Inflorescence Naturals 
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/whispers-of-five-luxury-eau-de-parfum-discovery-set-inflorescence-naturals-7213416.jpg?v=1785427328
   Price: ₹1,599.00 INR
 - [Scent Library | Natural Eau de Parfum Discovery Set](https://inflorescencenaturals.com/products/scent-library-luxury-perfume-set): Scent Library – a luxury Eau de Parfum discovery set with natural, attar-based fragrances from Kannauj. The ultimate gift for fragrance connoisseurs.
-  Updated: 2026-12-02T13:42:56Z
+  Updated: 2026-12-11T02:03:34Z
   Vendor: Inflorescence Naturals
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/scent-library-luxury-eau-de-parfum-discovery-set-inflorescence-naturals-7967130.png?v=1785427329
   Price: ₹1,599.00 INR
 - [Bakhoor Bloom Natural Eau de Parfum | Floral Incense](https://inflorescencenaturals.com/products/bakhoor-bloom): Bakhoor Bloom EDP — botanical, grain-based denatured ethanol Eau de Parfum. Warm bakhoor incense meets fresh florals. Zero harsh synthetics. Long-lasting.
-  Updated: 2026-11-28T04:30:06Z
+  Updated: 2026-12-10T12:46:31Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
@@ -38,22 +38,22 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/bakhoor-bloom-eau-de-parfum-inflorescence-naturals-8291411.jpg?v=1785427332
     Price: ₹599.00 INR
-- [Musk Shadow Natural Eau de Parfum | Soft Botanical Musk](https://inflorescencenaturals.com/products/musk-shadow-eau-de-parfum): Musk Shadow — a skin-close, all-natural botanical musk EDP from Kannauj. Soft, warm & deeply personal. Zero synthetics. Cruelty-free. Shop 10ml & 50ml.
-  Updated: 2026-11-28T04:30:07Z
+- [Musk Shadow EDP – Premium Musk Perfume for Men](https://inflorescencenaturals.com/products/musk-shadow-edp): Discover Musk Shadow EDP by Inflorescence Naturals. A sophisticated musk fragrance with soft powdery notes, warm botanical musk, white florals, sandalwood and amber.
+  Updated: 2026-12-06T16:09:52Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/musk-shadow-eau-de-parfum-inflorescence-naturals-8540089.png?v=1785427331
-  - [50 ml](https://inflorescencenaturals.com/products/musk-shadow-eau-de-parfum?variant=45538898641069)
+  - [50 ml](https://inflorescencenaturals.com/products/musk-shadow-edp?variant=45538898641069)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/musk-shadow-eau-de-parfum-inflorescence-naturals-8540089.png?v=1785427331
     Price: ₹1,699.00 INR
-  - [10 ml](https://inflorescencenaturals.com/products/musk-shadow-eau-de-parfum?variant=45944872894637)
+  - [10 ml](https://inflorescencenaturals.com/products/musk-shadow-edp?variant=45944872894637)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/musk-shadow-eau-de-parfum-inflorescence-naturals-7657511.jpg?v=1785427331
     Price: ₹599.00 INR
 - [Rose Petal Dew Natural Eau de Parfum | Fresh Indian Rose](https://inflorescencenaturals.com/products/rose-petal-dew-eau-de-parfum): Rose Petal Dew EDP — botanical, grain-based denatured ethanol Eau de Parfum. Fresh, dewy & radiantly floral. Pure Indian rose from Kannauj. Zero harsh synthetics.
-  Updated: 2026-11-28T04:30:07Z
+  Updated: 2026-12-10T12:46:32Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
@@ -66,8 +66,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/rose-petal-dew-eau-de-parfum-inflorescence-naturals-3014911.jpg?v=1785427333
     Price: ₹599.00 INR
-- [Oud Drift Natural Eau de Parfum | Indian Agarwood](https://inflorescencenaturals.com/products/oud-drift-eau-de-parfum): Oud Drift EDP — botanical, grain-based denatured ethanol Eau de Parfum. Smoky, dark & magnificently powerful oud from Kannauj. Zero harsh synthetics. Long-lasting.
-  Updated: 2026-11-28T04:30:07Z
+- [Oud Drift Natural Eau de Parfum](https://inflorescencenaturals.com/products/oud-drift-eau-de-parfum): Oud Drift EDP — botanical, grain-based denatured ethanol Eau de Parfum. Smoky, dark & magnificently powerful oud from Kannauj. Zero harsh synthetics. Long-lasting.
+  Updated: 2026-12-10T12:46:31Z
   Vendor: Inflorescence Naturals
   Product Type: 
   Availability: Available
@@ -81,7 +81,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/oud-drift-eau-de-parfum-inflorescence-naturals-8590997.jpg?v=1785427334
     Price: ₹599.00 INR
 - [Patchouli Earth Natural Eau de Parfum | Earthy & Woody](https://inflorescencenaturals.com/products/patchouli-earth-eau-de-parfum): Patchouli Earth EDP — botanical, grain-based denatured ethanol Eau de Parfum. Dark, earthy & deeply addictive. Pure patchouli from Kannauj. Zero harsh synthetics.
-  Updated: 2026-11-28T04:30:08Z
+  Updated: 2026-12-10T12:46:33Z
   Vendor: Inflorescence Naturals
   Product Type: 
   Availability: Available
@@ -95,7 +95,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/patchouli-earth-eau-de-parfum-inflorescence-naturals-6055336.jpg?v=1785427331
     Price: ₹599.00 INR
 - [Saffron Royale Natural Eau de Parfum | Saffron & Sandalwood](https://inflorescencenaturals.com/products/saffron-royale-eau-de-parfum): Saffron Royale EDP — botanical, grain-based denatured ethanol Eau de Parfum. Warm saffron & rich sandalwood. Zero harsh synthetics. The fragrance of royalty.
-  Updated: 2026-11-28T03:26:23Z
+  Updated: 2026-12-10T12:46:32Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
@@ -109,7 +109,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/saffron-royale-eau-de-parfum-inflorescence-naturals-1295086.jpg?v=1785427329
     Price: ₹599.00 INR
 - [Majmua Opus Natural Eau de Parfum | Floral & Woody](https://inflorescencenaturals.com/products/majmua-opus-eau-de-parfum): Majmua Opus EDP — botanical, grain-based denatured ethanol Eau de Parfum from Kannauj. Floral, woody & endlessly complex. Zero harsh synthetics. Long-lasting sillage.
-  Updated: 2026-11-28T04:30:09Z
+  Updated: 2026-12-10T12:46:30Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
@@ -123,7 +123,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/majmua-opus-eau-de-parfum-inflorescence-naturals-7095731.jpg?v=1785427331
     Price: ₹599.00 INR
 - [Rijali Noir Natural Eau de Parfum | Floral & Woody](https://inflorescencenaturals.com/products/rijali-noir-eau-de-parfum): Rijali Noir EDP — botanical, grain-based denatured ethanol Eau de Parfum from Kannauj. Dark florals, smoky oud & sandalwood. Zero harsh synthetics. Long-lasting.
-  Updated: 2026-11-28T04:30:10Z
+  Updated: 2026-12-10T12:46:32Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
@@ -137,7 +137,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/rijali-noir-eau-de-parfum-inflorescence-naturals-2536298.jpg?v=1785427328
     Price: ₹599.00 INR
 - [Bela Eclat Natural Jasmine Eau de Parfum](https://inflorescencenaturals.com/products/bela-eclat-eau-de-parfum): Bela Eclat EDP — botanical, grain-based denatured ethanol jasmine Eau de Parfum. Luminous, floral & radiantly beautiful. Zero harsh synthetics. Long-lasting sillage.
-  Updated: 2026-11-28T04:30:10Z
+  Updated: 2026-12-10T12:46:34Z
   Vendor: Inflorescence Naturals
   Product Type: 
   Availability: Available
@@ -151,7 +151,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/bela-eclat-eau-de-parfum-inflorescence-naturals-8179531.jpg?v=1785427332
     Price: ₹599.00 INR
 - [Shamama Prestige Natural Eau de Parfum | Spiced Floral](https://inflorescencenaturals.com/products/shamama-prestige-eau-de-parfum): Shamama Prestige EDP — botanical, grain-based denatured ethanol Eau de Parfum with 40+ botanicals. Spicy, warm & magnificently complex. Zero harsh synthetics.
-  Updated: 2026-11-28T04:30:11Z
+  Updated: 2026-12-10T12:46:36Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
@@ -165,7 +165,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/shamama-prestige-eau-de-parfum-inflorescence-naturals-6699170.jpg?v=1785427328
     Price: ₹599.00 INR
 - [Wet Earth | Gili Mitti Natural Eau de Parfum | Petrichor](https://inflorescencenaturals.com/products/wet-earth-eau-de-parfum): Gili Mitti EDP — botanical, grain-based denatured ethanol petrichor Eau de Parfum. The scent of rain on earth, elevated. Zero harsh synthetics. Uniquely Indian.
-  Updated: 2026-11-28T04:30:12Z
+  Updated: 2026-12-10T12:46:36Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
@@ -178,7 +178,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/wet-earth-gili-mitti-natural-eau-de-parfum-inflorescence-naturals-8113167.png?v=1788170551
     Price: ₹599.00 INR
 - [Mitti Attar | 100% Natural Wet Earth Perfume Oil](https://inflorescencenaturals.com/products/mitti-indian-attar): Mitti Attar from Kannauj, crafted by Deg-Bhapka distillation. Experience the iconic scent of first rain on earth — authentic traditional Indian attar perfumery.
-  Updated: 2026-11-27T16:29:59Z
+  Updated: 2026-12-06T16:53:59Z
   Vendor: Inflorescence Naturals 
   Product Type: Attar
   Availability: Available
@@ -192,7 +192,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/mitti-indian-attar-inflorescence-naturals-5943426.png?v=1785427334
     Price: ₹1,099.00 INR
 - [Sandalwood Attar | 100% Natural Chandan Perfume Oil](https://inflorescencenaturals.com/products/sandalwood-indian-attar): Discover Sandalwood (Chandan) Attar, Santalum album, by Inflorescence Naturals. A smooth, creamy, warm woody fragrance steam distilled in Kannauj.
-  Updated: 2026-12-01T04:44:30Z
+  Updated: 2026-12-06T16:53:58Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -206,7 +206,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/wodden_6ml_box.png?v=1788242528
     Price: ₹1,099.00 INR
 - [Gulab Attar | 100% Natural Rose Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/gulab-rose-pure-indian-attar): Discover Gulab (Rose) Attar, Rosa damascena, by Inflorescence Naturals. A soft, velvety, alcohol-free floral fragrance crafted in Kannauj.
-  Updated: 2026-12-01T04:46:36Z
+  Updated: 2026-12-06T16:54:01Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -220,7 +220,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/shamama-pure-indian-attar-inflorescence-naturals-5357421.png?v=1788336248
     Price: ₹1,099.00 INR
 - [Bela Attar | 100% Natural Jasmine Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/bela-jasmine-pure-indian-attar): Discover Bela Attar (Jasminum sambac), also known as Mallika. A rich, radiant jasmine fragrance crafted in Kannauj through traditional Deg-Bhapka distillation.
-  Updated: 2026-12-01T04:52:12Z
+  Updated: 2026-12-06T16:54:04Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -234,7 +234,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/shamama-pure-indian-attar-inflorescence-naturals-5357421.png?v=1788336248
     Price: ₹1,099.00 INR
 - [Ruh Khus Attar | Pure Indian Vetiver Attar from Kannauj](https://inflorescencenaturals.com/products/khus-pure-indian-attar): Discover Ruh Khus Attar (Chrysopogon zizanioides), also known as vetiver. A green, earthy, woody fragrance steam distilled in Kannauj.
-  Updated: 2026-12-01T04:49:24Z
+  Updated: 2026-12-06T16:54:03Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -248,7 +248,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/ruh-khus-pure-indian-attar-inflorescence-naturals-6501883.png?v=1785427329
     Price: ₹1,199.00 INR
 - [Rajnigandha Attar | 100% Natural Tuberose Perfume Oil](https://inflorescencenaturals.com/products/rajnigandha-pure-indian-attar): Discover Rajnigandha Attar (Polianthes tuberosa), also known as tuberose. A rich, creamy white-floral fragrance crafted in Kannauj by the Deg-Bhapka method.
-  Updated: 2026-12-01T04:55:23Z
+  Updated: 2026-12-06T16:54:04Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -262,7 +262,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/patchouli-pure-indian-attar-inflorescence-naturals-8678697.png?v=1788336249
     Price: ₹1,099.00 INR
 - [Dahn Al Oud | Dylan Oud Attar | Pure Indian Oud from Kannauj](https://inflorescencenaturals.com/products/dahn-al-oud-pure-indian-attar): Dahn Al Oud | Dylan Oud — a rich, deep and woody traditional Indian oud attar crafted in Kannauj. Steam distilled for a smooth, sophisticated oud experience.
-  Updated: 2026-12-01T15:33:01Z
+  Updated: 2026-12-06T16:54:02Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -276,7 +276,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/shamama-pure-indian-attar-inflorescence-naturals-5357421.png?v=1788336248
     Price: ₹1,699.00 INR
 - [Bakhoor Attar | 100% Natural Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/bakhoor-pure-indian-attar): Bakhoor Attar from Kannauj — rich, warm & layered Indian attar with rose, oud, cardamom & sandalwood. Crafted by Deg-Bhapka. Authentic Indian perfumery.
-  Updated: 2026-11-27T16:29:53Z
+  Updated: 2026-12-06T16:54:03Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -290,7 +290,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/shamama-pure-indian-attar-inflorescence-naturals-5357421.png?v=1788336248
     Price: ₹1,099.00 INR
 - [Shamama Attar | 100% Natural Deg-Bhapka Perfume Oil](https://inflorescencenaturals.com/products/shamama-pure-indian-attar): Shamama Attar from Kannauj — rich, complex & evolving Indian attar by Deg-Bhapka distillation. Woody, spicy & earthy. Authentic Kannauj perfumery.
-  Updated: 2026-11-27T16:29:58Z
+  Updated: 2026-12-06T16:54:05Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -304,7 +304,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/shamama-pure-indian-attar-inflorescence-naturals-5357421.png?v=1788336248
     Price: ₹1,499.00 INR
 - [Rijali Attar | 100% Natural Jasmine & Mogra Perfume Oil](https://inflorescencenaturals.com/products/rijali-pure-indian-attar): Rijali Attar from Kannauj — fresh, floral & layered Indian attar with jasmine, mogra, neroli & sandalwood. Crafted by Deg-Bhapka. Alcohol-free.
-  Updated: 2026-11-27T16:29:56Z
+  Updated: 2026-12-06T16:54:05Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -318,7 +318,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/patchouli-pure-indian-attar-inflorescence-naturals-8678697.png?v=1788336249
     Price: ₹1,099.00 INR
 - [Patchouli Attar | 100% Natural Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/patchouli-pure-indian-attar): Discover Patchouli Attar (Pogostemon cablin) by Inflorescence Naturals. A deep, earthy, green and woody fragrance crafted in Kannauj.
-  Updated: 2026-12-01T04:57:12Z
+  Updated: 2026-12-06T16:54:07Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -331,7 +331,7 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/patchouli-pure-indian-attar-inflorescence-naturals-8834903.png?v=1785427333
     Price: ₹1,099.00 INR
 - [Majmua Attar | 100% Natural Deg-Bhapka Perfume Oil](https://inflorescencenaturals.com/products/majmua-pure-indian-attar): Majmua Attar — a rich, complex and aromatic traditional Kannauj attar crafted using the Deg-Bhapka method. Layered, warm and woody for attar enthusiasts.
-  Updated: 2026-11-27T16:29:55Z
+  Updated: 2026-12-06T16:54:06Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -343,7 +343,7 @@
     Availability: Available
     Price: ₹1,099.00 INR
 - [Kastoori Musk Attar | 100% Natural Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/kastoori-musk-pure-indian-attar): Kastoori Musk Attar — a warm, rich and lingering traditional Indian musk attar crafted in Kannauj. Smooth, sensual and deeply captivating for men & women.
-  Updated: 2026-11-27T16:25:24Z
+  Updated: 2026-12-06T16:54:07Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -356,7 +356,7 @@
     Availability: Available
     Price: ₹1,699.00 INR
 - [Assam Oud Attar | 100% Natural Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/oud-asami-pure-indian-attar): Assam Oud Attar — a deep, rich and woody traditional Indian oud attar crafted in Kannauj using steam distillation. Bold and sophisticated for oud lovers.
-  Updated: 2026-12-01T15:36:56Z
+  Updated: 2026-12-06T16:54:08Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -367,8 +367,8 @@
   - [6 ml](https://inflorescencenaturals.com/products/oud-asami-pure-indian-attar?variant=45950458593453)
     Availability: Available
     Price: ₹1,099.00 INR
-- [Oud Drift Attar | 100% Natural Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/oud-drift-pure-indian-attar): Oud Drift Attar — a layered Indian oud attar with bergamot, rose & sandalwood, crafted in Kannauj. Deep, warm and sophisticated. For men & women.
-  Updated: 2026-11-27T16:29:54Z
+- [Oud Drift Attar | 100% Natural Perfume Oil from Kannauj](https://inflorescencenaturals.com/products/oud-drift-pure-indian-attar): Oud Drift Attar — a layered oud attar with bergamot, rose & sandalwood, crafted in Kannauj. Deep, warm and sophisticated. For men & women.
+  Updated: 2026-12-10T00:55:38Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -380,7 +380,7 @@
     Availability: Available
     Price: ₹1,099.00 INR
 - [Sandalwood Natural Eau de Parfum | Chandan Perfume](https://inflorescencenaturals.com/products/sandalwood-eau-de-parfum): Sandalwood EDP — botanical, grain-based denatured ethanol Eau de Parfum. Warm, creamy & timeless. The root of Indian perfumery for 5,000 years. Zero harsh synthetics.
-  Updated: 2026-11-28T04:30:13Z
+  Updated: 2026-12-10T12:46:35Z
   Vendor: Inflorescence Naturals 
   Product Type: Eau de Parfum
   Availability: Available
@@ -394,49 +394,49 @@
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/sandalwood-eau-de-parfum-inflorescence-naturals-7955248.png?v=1785427330
     Price: ₹599.00 INR
 - [Ruh Khus Natural Vetiver Eau de Parfum](https://inflorescencenaturals.com/products/ruh-khus-eau-de-parfum): Ruh Khus EDP — botanical, grain-based denatured ethanol vetiver Eau de Parfum. Earthy, smoky & deeply grounding. Zero harsh synthetics. Long-lasting sillage.
-  Updated: 2026-11-28T04:30:15Z
+  Updated: 2026-12-10T12:46:41Z
   Vendor: Inflorescence Naturals 
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/ruh-khus-eau-de-parfum-inflorescence-naturals-5923229.png?v=1785427328
   Price: ₹1,699.00 INR
 - [Ruh Khus & Mitti 100% Natural Attar Gift Set | 2 x 6 ml](https://inflorescencenaturals.com/products/ruh-khus-mitti-attar-gift-set-6ml-each-pack-of-two): Ruh Khus & Mitti Attar Gift Set — cool vetiver & rain-soaked earth in two traditional Kannauj attars. A unique earthy fragrance gift for attar enthusiasts.
-  Updated: 2026-11-27T16:25:25Z
+  Updated: 2026-12-06T16:54:12Z
   Vendor: Inflorescence Naturals
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/ruh-khus-mitti-attar-gift-set-6ml-each-pack-of-two-gift-set-inflorescence-naturals-2011047.png?v=1785427331
   Price: ₹1,599.00 INR
 - [Gulab & Bela Mogra 100% Natural Attar Gift Set | 2 x 6 ml](https://inflorescencenaturals.com/products/gulab-bela-mogra-attar-gift-set-6ml-each-pack-of-two): Gulab & Bela (Mogra) Attar Gift Set — Indian rose & jasmine attars crafted in Kannauj using the Deg-Bhapka method. A beautiful floral gift for all occasions.
-  Updated: 2026-11-27T16:25:27Z
+  Updated: 2026-12-06T16:54:15Z
   Vendor: Inflorescence Naturals
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/gulab-bela-mogra-attar-gift-set-6ml-each-pack-of-two-gift-set-inflorescence-naturals-7081612.png?v=1785427330
   Price: ₹1,599.00 INR
 - [Assam Oud & Bakhoor 100% Natural Attar Gift Set | 2 x 6 ml](https://inflorescencenaturals.com/products/assam-oud-bakhoor-attar-gift-set-6ml-each-pack-of-two): Assam Oud & Bakhoor Attar Gift Set — two traditional Kannauj attars in one elegant set. Deep woody oud meets warm aromatic bakhoor. Perfect for gifting.
-  Updated: 2026-11-27T16:25:26Z
+  Updated: 2026-12-06T16:54:11Z
   Vendor: Inflorescence Naturals
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/assam-oud-bakhoor-attar-gift-set-6ml-each-pack-of-two-gift-set-inflorescence-naturals-1338423.png?v=1785427332
   Price: ₹1,599.00 INR
-- [Assam Oud Eau de Parfum 50 ml | Inflorescence Naturals](https://inflorescencenaturals.com/products/assam-oud-eau-de-parfum-50ml): Discover Assam Oud Natural Eau de Parfum for men, 50 ml. A woody-spicy fragrance made in Kannauj by Inflorescence Naturals.
-  Updated: 2026-11-28T04:30:13Z
+- [Assam Oud Eau de Parfum 50 ml](https://inflorescencenaturals.com/products/assam-oud-eau-de-parfum-50ml): Discover Assam Oud Natural Eau de Parfum for men, 50 ml. A woody-spicy fragrance made in Kannauj by Inflorescence Naturals.
+  Updated: 2026-12-10T12:46:38Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/assam-oud-natural-eau-de-parfum-50-ml-eau-de-parfum-inflorescence-naturals-6407808.png?v=1792810757
   Price: ₹1,699.00 INR
-- [Oud Noble EDP for Men 50 ml | Inflorescence Naturals](https://inflorescencenaturals.com/products/oud-noble-eau-de-parfum-for-men-50ml): Discover Oud Noble, a rich woody Eau de Parfum for men, crafted with natural Dehn Al Oud attar and grain-based ethanol. 50 ml by Inflorescence Naturals.
-  Updated: 2026-11-28T04:30:14Z
+- [Oud Noble EDP for Men 50 ml](https://inflorescencenaturals.com/products/oud-noble-eau-de-parfum-for-men-50ml): Discover Oud Noble, a rich woody Eau de Parfum for men, crafted with natural Dehn Al Oud attar and grain-based ethanol. 50 ml by Inflorescence Naturals.
+  Updated: 2026-12-10T12:46:41Z
   Vendor: Inflorescence Naturals
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/oud-noble-eau-de-parfum-for-men-50-ml-eau-de-parfum-inflorescence-naturals-7554923.png?v=1792562111
   Price: ₹1,699.00 INR
 - [Lotus Attar | 100% Natural Lotus Flower Perfume Oil](https://inflorescencenaturals.com/products/lotus-attar): Discover Lotus Attar (Nelumbo nucifera) by Inflorescence Naturals. A fresh, delicate, aquatic floral perfume oil crafted in Kannauj.
-  Updated: 2026-12-01T04:07:12Z
+  Updated: 2026-12-06T16:54:14Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -449,7 +449,7 @@
     Availability: Available
     Price: ₹1,699.00 INR
 - [Mogra Attar – The Fragrance of Indian Jasmine](https://inflorescencenaturals.com/products/mogra-attar-the-fragrance-of-indian-jasmine): Discover Mogra Attar, a rich, creamy Jasminum sambac fragrance crafted in Kannauj. 100% natural, alcohol-free fragrance oil in 6 ml and 12 ml.
-  Updated: 2026-12-03T15:52:09Z
+  Updated: 2026-12-06T16:54:11Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -462,8 +462,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/mogra-attar-the-fragrance-of-indian-jasmine-attar-inflorescence-naturals-7807379.png?v=1796057950
     Price: ₹1,950.00 INR
-- [Saffron Attar – Kesar Fragrance | Inflorescence Naturals](https://inflorescencenaturals.com/products/saffron-attar): Discover Saffron Attar by Inflorescence Naturals. Explore the botanical heritage of Crocus sativus and the timeless history of saffron in perfumery.
-  Updated: 2026-12-03T18:55:50Z
+- [Saffron Attar – Kesar Fragrance](https://inflorescencenaturals.com/products/saffron-attar): Discover Saffron Attar by Inflorescence Naturals. Explore the botanical heritage of Crocus sativus and the timeless history of saffron in perfumery.
+  Updated: 2026-12-10T00:46:30Z
   Vendor: Inflorescence Naturals
   Product Type: Attar
   Availability: Available
@@ -476,33 +476,45 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/saffron-attar-the-golden-essence-of-nature-attar-inflorescence-naturals-2438019.jpg?v=1796057947
     Price: ₹1,990.00 INR
+- [Parijat Attar | Natural Night-Flowering Jasmine](https://inflorescencenaturals.com/products/parijat-attar): Discover Parijat Attar by Inflorescence Naturals, inspired by the beautiful Night-Flowering Jasmine (Nyctanthes arbor-tristis). Explore the floral heritage of Kannauj.
+  Updated: 2026-12-10T01:00:19Z
+  Vendor: Inflorescence Naturals
+  Product Type: Attar
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0728/6849/5533/files/parijat-attar-the-fragrance-of-night-flowering-jasmine-attar-inflorescence-naturals-5239728.jpg?v=1796555048
+  - [6 ml](https://inflorescencenaturals.com/products/parijat-attar?variant=68580826120365)
+    Availability: Available
+    Price: ₹1,099.00 INR
+  - [12 ml](https://inflorescencenaturals.com/products/parijat-attar?variant=68580826153133)
+    Availability: Available
+    Price: ₹1,599.00 INR
 
 ## Collections
 
 - [Eau de Parfum](https://inflorescencenaturals.com/collections/eau-de-parfum): Shop our Eau de Parfum range — grain-based denatured ethanol spray perfumes inspired by Kannauj botanicals. Distinct from attars. Shop online India.
-  Updated: 2026-11-28T16:17:48Z
+  Updated: 2026-12-11T15:01:34Z
   Total Products: 15
 - [For Her](https://inflorescencenaturals.com/collections/for-her): Explore attars and eau de parfums for women from Inflorescence Naturals. Discover fragrances crafted in-house in Kannauj, India.
-  Updated: 2026-11-27T14:37:20Z
+  Updated: 2026-12-11T15:03:39Z
   Total Products: 9
 - [For Him](https://inflorescencenaturals.com/collections/for-him): Explore attars and eau de parfums for men from Inflorescence Naturals. Discover fragrances crafted in-house in Kannauj, India.
-  Updated: 2026-11-27T14:40:57Z
+  Updated: 2026-12-10T12:52:16Z
   Total Products: 13
 - [Unisex](https://inflorescencenaturals.com/collections/unisex): Explore natural unisex attars and eau de parfums from Inflorescence Naturals, crafted in-house in Kannauj, India. Discover your signature fragrance.
-  Updated: 2026-11-27T14:46:24Z
+  Updated: 2026-12-10T12:52:16Z
   Total Products: 10
 - [Gifting](https://inflorescencenaturals.com/collections/gifting): Explore attar and perfume gifts from Inflorescence Naturals, crafted in-house in Kannauj, India. Find a fragrance for birthdays, weddings and festivals.
   Updated: 2026-11-27T14:42:54Z
   Total Products: 5
 - [Bestselling](https://inflorescencenaturals.com/collections/bestselling): Shop bestselling natural attars and eau de parfums from Inflorescence Naturals. Explore fragrances crafted in-house in Kannauj, India.
-  Updated: 2026-11-27T14:49:05Z
+  Updated: 2026-12-11T15:05:50Z
   Total Products: 6
 - [Indian Attars | Kannauj Attars](https://inflorescencenaturals.com/collections/indian-attars): Shop natural Kannauj attars for men and women, crafted with traditional perfumery expertise. Free shipping across India with no minimum order.
-  Updated: 2026-11-30T15:48:10Z
-  Total Products: 18
+  Updated: 2026-12-11T15:07:21Z
+  Total Products: 19
 - [All Products](https://inflorescencenaturals.com/collections/all-products): Discover attars and eau de parfums crafted in-house in Kannauj, India, by Inflorescence Naturals. Explore the collection and find your signature scent.
-  Updated: 2026-11-27T14:39:32Z
-  Total Products: 36
+  Updated: 2026-12-06T04:09:48Z
+  Total Products: 39
 
 ## Blogs
 
@@ -629,7 +641,7 @@
     Author: Ravindra kumar
     Tags: Attar Guide, Deg–Bhapka Distillation, Kannauj Attar, Natural Fragrances, Traditional Indian Perfumery
   - [Assam Oud Heritage | Inflorescence Naturals](https://inflorescencenaturals.com/blogs/news/india-s-oud-heritage-from-the-forests-of-assam-to-the-world-of-luxury-perfumery): Assam Oud Heritage | Inflorescence Naturals
-    Updated: 2026-11-28T16:45:55Z
+    Updated: 2026-12-07T01:30:08Z
     Author: Ravindra kumar
     Tags: Agarwood, Assam Oud, Fragrance Heritage, Indian Perfumery, Kannauj, Oud
   - [Whispers of Five Perfume Gift Set | Inflorescence Naturals](https://inflorescencenaturals.com/blogs/news/whispers-of-five-perfume-gift-set): Whispers of Five Perfume Gift Set | Inflorescence Naturals
@@ -688,26 +700,30 @@
     Updated: 2026-12-04T13:00:08Z
     Author: Inflorescence Naturals
     Tags: Earthy Attar, Indian Patchouli Attar, Kannauj, Natural Patchouli Fragrance, Patchouli Attar, Patchouli Botanical Name, Traditional Indian Perfumery
+  - [Discover India Through Fragrance | Kannauj Attar Heritage](https://inflorescencenaturals.com/blogs/news/discover-india-fragrance-kannauj-attar-heritage): Discover India Through Fragrance | Kannauj Attar Heritage
+    Updated: 2026-12-10T07:06:08Z
+    Author: Inflorescence Naturals
+    Tags: Attar, Fragrance Heritage, Indian Perfumery, Kannauj, Natural Fragrances
 
 ## Store Pages
 
 - [Contact](https://inflorescencenaturals.com/pages/contact): 
   Updated: 2026-11-27T17:58:03Z
-- [Our Story](https://inflorescencenaturals.com/pages/about-us): Crafted by Nature. Perfected with Intention. Inflorescence Naturals was born from a simple belief:fragrance should be pure, conscious, and deeply c...
-  Updated: 2026-11-28T17:15:13Z
+- [Our Story](https://inflorescencenaturals.com/pages/about-us): Crafted by Nature. Perfected with Intention. Inflorescence Naturals was born from a simple belief:fragrance should be personal, thoughtfully crafte...
+  Updated: 2026-12-11T15:11:34Z
 - [Privacy Policy](https://inflorescencenaturals.com/pages/privacy-policy): Last updated: 17-11-2025 At Inflorescence Naturals, we value your trust.This Privacy Policy explains how we collect, use, disclose, and safeguard y...
-  Updated: 2026-11-28T17:13:18Z
+  Updated: 2026-12-10T14:00:35Z
 - [Your Privacy Choices](https://inflorescencenaturals.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-11-28T17:11:39Z
 - [Contact Us](https://inflorescencenaturals.com/pages/contact-us): Get in Touch We would love to hear from you. Whether you have questions about our attars, perfumes, gifting collections, exports, or custom fragran...
   Updated: 2026-11-28T17:09:25Z
-- [FAQ – Attars, Ingredients & Shipping | Inflorescence Naturals](https://inflorescencenaturals.com/pages/faqs): Attars vs. Eau de ParfumWhat is an attar, and how is it different from an Eau de Parfum?An attar (also called ittar) is a pure, alcohol-free fragra...
-  Updated: 2026-12-02T01:27:30Z
+- [FAQ – Attars, Ingredients & Shipping | Inflorescence Naturals](https://inflorescencenaturals.com/pages/faqs): Attars vs. Eau de ParfumWhat is an attar, and how is it different from an Eau de Parfum?Our attars (also called ittars) are 100% natural, alcohol-f...
+  Updated: 2026-12-11T15:17:04Z
 
 ## Policies
 
 - [Privacy Policy](https://inflorescencenaturals.com/policies/privacy-policy)
-  Updated: 2026-10-30T20:48:38Z
+  Updated: 2026-12-09T08:19:18Z
 - [Shipping Policy](https://inflorescencenaturals.com/policies/shipping-policy)
   Updated: 2026-12-02T01:29:44Z
 - [Refund Policy](https://inflorescencenaturals.com/policies/refund-policy)
