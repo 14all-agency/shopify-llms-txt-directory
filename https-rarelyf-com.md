@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-06-09T11:03:01Z
 - Contact Email: rarelyfllc@gmail.com
-- Updated At: 2026-12-06T01:28:28.926Z
+- Updated At: 2026-12-13T01:47:09.560Z
 
 ## About RareLyf 
 
@@ -41,20 +41,27 @@
 
 ## Products
 
-- [RareLyf Calm](https://rarelyf.com/products/calm): RareLyf Calm supports stress, sleep, mood, restoration, and the absorption layer that decides whether any of it reaches you. No melatonin. No proprietary blends. No morning fog. Just 15 ingredients with every dose printed on the label. ✔ Quiet the mind instead of sedating the body✔ Wake up clear, not heavy✔ Five layers covered, not one✔ Know exactly what you're taking, down to the milligram Cover one layer and the other four still decide how the night goes.
-  Updated: 2026-12-05T19:50:47Z
+- [RareLyf Calm | Ayurvedic Stress & Sleep Support](https://rarelyf.com/products/calm): 15 Ayurvedic herbs and minerals for everyday stress and deeper sleep. No melatonin. 3 capsules before bed. Third-party tested. 90-day guarantee.
+  Updated: 2026-12-11T19:09:09Z
   Vendor: RareLyf
-  Product Type: 
+  Product Type: Dietary Supplement
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyfCalmHero-calmer-days.png?v=1796499804
+  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyf_Calm_Images_-_hero_dec_8th.jpg?v=1796716671
   Price: $59.99 USD
 - [90 Days Restoration Scratchcard](https://rarelyf.com/products/90-days-restoration-scratchcard)
-  Updated: 2026-12-01T05:55:59Z
+  Updated: 2026-12-11T08:39:51Z
   Vendor: RareLyf
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/Scratchcardmainimage_88e2423b-281d-4b45-854f-c27d0c0cf626.jpg?v=1789212236
   Price: $5.00 USD
+- [The 3am Reset & Wired-Mind Playbook](https://rarelyf.com/products/3am-reset-wired-mind-playbook-guides): Two digital guides from RareLyf, free with every Calm subscription.
+  Updated: 2026-12-11T09:46:50Z
+  Vendor: RareLyf
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/rl-guides-square.png?v=1796550486
+  Price: $19.00 USD
 
 ## Collections
 
@@ -66,27 +73,27 @@
 
 - [The Journal](https://rarelyf.com/blogs/journal)
   - [Why you wake at 3am, and what's going on in your body](https://rarelyf.com/blogs/journal/why-you-wake-at-3am): <p>Waking at 3am has a clear cause in your body's daily cortisol rhythm. Here's what's happening, and the simple changes that help you sleep through it.</p>
-    Updated: 2026-12-05T20:38:46Z
+    Updated: 2026-12-06T05:16:10Z
     Author: RareLyf Research Team
     Tags: art-3am, Sleep
   - [Tired but wired: why you're exhausted and still can't switch off](https://rarelyf.com/blogs/journal/tired-but-wired): <p>Exhausted all day, wide awake at 10pm? Here's why your body can feel tired and wired at the same time, and how to help it switch off.</p>
-    Updated: 2026-12-05T20:39:18Z
+    Updated: 2026-12-06T05:16:40Z
     Author: RareLyf Research Team
     Tags: art-wired, Stress
   - [Ashwagandha, saffron, magnesium: what the research actually says](https://rarelyf.com/blogs/journal/ashwagandha-saffron-magnesium-what-the-research-says): <p>What the clinical trials found for three of the most popular stress and sleep ingredients, on whom and at what amounts, including where the evidence is thin.</p>
-    Updated: 2026-12-05T20:39:50Z
+    Updated: 2026-12-06T05:17:08Z
     Author: RareLyf Research Team
     Tags: art-herbs, Research
   - [Why melatonin stops working for some people](https://rarelyf.com/blogs/journal/why-melatonin-stops-working): <p>Melatonin is a timing signal, not an off switch. Here's what the research shows, why it can seem to fade, and what to try next.</p>
-    Updated: 2026-12-05T20:40:16Z
+    Updated: 2026-12-06T05:17:33Z
     Author: RareLyf Research Team
     Tags: art-melatonin, Sleep
   - [Why one fix rarely holds: the stress and sleep loop](https://rarelyf.com/blogs/journal/why-one-fix-rarely-holds): <p>Stress, sleep and mood feed each other. Here's why one change often fades after a week or two, and how to turn the loop in your favor.</p>
-    Updated: 2026-12-05T20:40:44Z
+    Updated: 2026-12-06T05:17:59Z
     Author: RareLyf Research Team
     Tags: art-loop, Stress
   - [An evening wind-down routine that fits around real life](https://rarelyf.com/blogs/journal/evening-wind-down-routine): <p>A four-step evening routine that works around kids, late emails and busy nights. About 20 minutes of effort, spread across your evening.</p>
-    Updated: 2026-12-05T20:41:10Z
+    Updated: 2026-12-06T05:18:23Z
     Author: RareLyf Research Team
     Tags: art-routine, Routine
 
@@ -98,31 +105,37 @@
   Updated: 2026-06-09T11:03:11Z
 - [Shipping Policy](https://rarelyf.com/pages/shipping-policy)
   Updated: 2026-07-04T10:17:46Z
-- [About us](https://rarelyf.com/pages/about-us): We are a small company making one decision at a time: what goes into a formula, how it is dosed, where it is made, what we are willing to say about...
-  Updated: 2026-07-08T18:26:57Z
-- [What's inside RareLyf Calm](https://rarelyf.com/pages/whats-inside-rarelyf-calm)
-  Updated: 2026-07-14T10:28:11Z
-- [Why Ashwagandha Stopped Working — And What Finally Finishes the Job](https://rarelyf.com/pages/why-ashwagandha-stopped-working-and-what-finally-finishes-the-job)
-  Updated: 2026-08-10T06:17:41Z
-- [Melatonin Knocks You Out. It Doesn't Fix Your Sleep.](https://rarelyf.com/pages/melatonin-knocks-you-out-it-doesnt-fix-your-sleep)
-  Updated: 2026-09-03T11:11:31Z
-- [Ashwagandha Works. But It Was Never Meant to Work Alone.](https://rarelyf.com/pages/ashwagandha-vs-calm): Stress and sleep don't have one cause. So one herb was never going to cover it.
-  Updated: 2026-10-08T10:38:44Z
+- [About us](https://rarelyf.com/pages/about-us): Why we started RareLyfPeople in India have used Ayurvedic formulas for thousands of years. The classical texts, like the Charaka Samhita, rarely ca...
+  Updated: 2026-12-11T06:59:05Z
+- [What's Inside RareLyf Calm: All 15 Ingredients](https://rarelyf.com/pages/whats-inside-rarelyf-calm): 
+  Updated: 2026-12-11T06:45:45Z
+- [Why Ashwagandha Alone Isn't Enough | RareLyf Calm](https://rarelyf.com/pages/why-ashwagandha-stopped-working-and-what-finally-finishes-the-job): 
+  Updated: 2026-12-11T06:45:45Z
+- [Melatonin or a Melatonin-Free Blend? | RareLyf Calm](https://rarelyf.com/pages/melatonin-knocks-you-out-it-doesnt-fix-your-sleep): 
+  Updated: 2026-12-11T06:45:45Z
+- [Ashwagandha vs RareLyf Calm](https://rarelyf.com/pages/ashwagandha-vs-calm): Stress and sleep don't have one cause. So one herb was never going to cover it.
+  Updated: 2026-12-11T06:45:45Z
 - [Thanks for your feedback](https://rarelyf.com/pages/thanks-for-your-feedback): .rlc{--v:#2d1a4e;--g:#b8960a;--ink:#111;--mu:#5e5a52;--ln:#e4dfd2;--card:#fffdf8;--cr:#f2f0ea;font-family:var(--font-body--family,Poppins),Poppins,...
   Updated: 2026-09-30T06:15:32Z
 - [The Sleep Fix Quiz](https://rarelyf.com/pages/sleep-quiz): #sfq {--cream: #FAFAF5; --cream-dark: #F2F0EA; --ink: #111111; --grey: #6B6B6B; --line: #E4E0D6; --gold: #B8960A; --gold-light: #D4AE2E; --violet: ...
   Updated: 2026-10-26T10:16:14Z
+- [10 Reasons to Try RareLyf Calm If You Wake at 3am](https://rarelyf.com/pages/sleep-past-3am): 
+  Updated: 2026-12-11T06:45:45Z
 - [Lab Reports](https://rarelyf.com/pages/lab-reports)
   Updated: 2026-12-05T09:31:08Z
+- [Tired but Wired at Night? 10 Reasons to Try RareLyf Calm](https://rarelyf.com/pages/exhausted-but-wide-awake): 
+  Updated: 2026-12-11T06:45:45Z
+- [How RareLyf Calm Works](https://rarelyf.com/pages/how-calm-works): 
+  Updated: 2026-12-11T06:45:45Z
 
 ## Policies
 
 - [Privacy Policy](https://rarelyf.com/policies/privacy-policy)
-  Updated: 2026-12-05T06:04:37Z
+  Updated: 2026-12-11T07:02:48Z
 - [Shipping Policy](https://rarelyf.com/policies/shipping-policy)
   Updated: 2026-07-07T07:32:03Z
 - [Refund Policy](https://rarelyf.com/policies/refund-policy)
-  Updated: 2026-07-07T07:34:54Z
+  Updated: 2026-12-11T07:01:47Z
 - [Terms of Service](https://rarelyf.com/policies/terms-of-service)
   Updated: 2026-07-07T07:33:54Z
 - [Contact Information](https://rarelyf.com/policies/contact-information)
