@@ -6,33 +6,33 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-03-13T02:48:37Z
 - Contact Email: operation@momanoutdoor.com
-- Updated At: 2026-12-06T01:30:48.369Z
+- Updated At: 2026-12-13T01:34:25.507Z
 
 ## Products
 
 - [Moman | Motorcycle Helmet Headset with Microphone Moman RS-H4P](https://momanoutdoor.com/products/motorcycle-helmet-headset-with-microphone-moman-rs-h4p): Moman RS-H4P is a motorcycle helmet headset with microphone, boom mic and soft mic available. It also features RGB lighting and HiFi speakers.
-  Updated: 2026-09-18T10:34:06Z
+  Updated: 2026-12-13T01:13:14Z
   Vendor: Moman
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/8262/6206/files/product_RS-H4P_w_compressed.webp?v=1789727617
   Price: $0.00 USD
 - [Moman | Mesh Motorcycle Intercom Moman CP-X](https://momanoutdoor.com/products/mesh-motorcycle-intercom-moman-cp-x): Mesh Motorcycle Intercom Moman CP-X adopts Moman Mesh Talk™ tech, offering Open and Group Mesh modes. It supports up to 24-rider talk within a 2km range.
-  Updated: 2026-11-04T09:37:05Z
+  Updated: 2026-12-13T01:13:14Z
   Vendor: Moman
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/8262/6206/files/product_CP-X_W_compressed.webp?v=1789727558
   Price: $0.00 USD
 - [Moman | 2 Way Motorcycle Intercom Moman H2S](https://momanoutdoor.com/products/2-way-motorcycle-intercom-moman-h2s): Moman H2S 2 way motorcycle intercom offers a 1000m range for rider-to-rider talk. It features ENC noise reduction, audio multitasking, and auto audio ducking.
-  Updated: 2026-10-10T13:42:28Z
+  Updated: 2026-12-13T01:13:12Z
   Vendor: Moman
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/8262/6206/files/product_H2S_w_compressed.webp?v=1789727513
   Price: $0.00 USD
 - [Moman | Wireless Motorcycle Headset Moman RS-S](https://momanoutdoor.com/products/wireless-motorcycle-headset-moman-rs-s): Wireless motorcycle headset Moman RS-S connects to smartphone and GPS wirelessly. 40mm speakers for immersive audio, big buttons for glove-friendly control.
-  Updated: 2026-09-18T22:31:51Z
+  Updated: 2026-12-13T01:13:12Z
   Vendor: Moman
   Product Type: 
   Availability: Available
@@ -452,7 +452,7 @@
     Author: Moman Outdoor
     Tags: Helmet Headset, Helmet Intercom, Ski
   - [How to Choose Ski Helmet Communication](https://momanoutdoor.com/blogs/insights/choose-ski-helmet-communication): <p>Ski helmet communication keeps skiers connected while enjoying the slopes. Learn how to pick the right device and explore Moman's options. </p>
-    Updated: 2026-11-30T16:52:42Z
+    Updated: 2026-12-07T03:22:00Z
     Author: Moman Outdoor
     Tags: Helmet Headset, Helmet Intercom, Ski
   - [Best Ski Helmet Communication System: A Practical Buyer Guide](https://momanoutdoor.com/blogs/insights/best-ski-helmet-communication-system-buyer-guide): <p>Follow the steps to pick the best ski helmet communication system and explore reliable helmet intercoms built for clear communication on the slopes.</p>
@@ -468,7 +468,7 @@
     Author: Moman Outdoor
     Tags: Helmet Intercom, Ski
   - [A Practical Snowmobile Bluetooth Headsets Buyer Guide](https://momanoutdoor.com/blogs/insights/snowmobile-bluetooth-headsets-buyer-guide): <p>Enjoy riding in cold trails with snowmobile bluetooth headsets! Learn how to choose the right type and top budget picks.</p>
-    Updated: 2026-11-15T10:29:23Z
+    Updated: 2026-12-06T14:41:19Z
     Author: Moman Outdoor
     Tags: Helmet Headset, Helmet Intercom, Snowmobile
   - [Moman CP-X Snowmobile Helmet Intercom Reviews Best for Large-Group Communication](https://momanoutdoor.com/blogs/insights/moman-cp-x-snowmobile-helmet-intercom-reviews): <p>Snowmobile helmet intercom reviews highlight Moman CP-X as a good choice for large group with up to 24 riders.</p>
@@ -488,7 +488,7 @@
     Author: Moman Outdoor
     Tags: Helmet Intercom, Snowmobile
   - [Things You Need to Know About Snowmobile Communication](https://momanoutdoor.com/blogs/insights/things-about-snowmobile-communication): <p>Stay connected on the snow trails! Explore snowmobile communication, group riding tips, and essential hand signals for snowmobilers.</p>
-    Updated: 2026-11-13T01:07:49Z
+    Updated: 2026-12-06T16:54:05Z
     Author: Moman Outdoor
     Tags: Helmet Intercom, Snowmobile
   - [A Complete Guide to Snowmobile Communication System](https://momanoutdoor.com/blogs/insights/snowmobile-communication-system-guide): <p>Discover how a snowmobile communication system keeps riders connected and how to choose the right model for your snowmobile rides.</p>
@@ -528,9 +528,17 @@
     Author: Moman Outdoor
     Tags: Helmet Headset, Motorcycle
   - [How to Install Intercom in Modular Helmet](https://momanoutdoor.com/blogs/insights/how-to-install-intercom-in-modular-helmet): <p>Install a modular helmet intercom without blocking the flip-up chin bar. Master speaker, boom mic, and mount intercom placement cleanly.</p>
-    Updated: 2026-12-05T17:25:55Z
+    Updated: 2026-12-06T09:05:13Z
     Author: Moman Outdoor
     Tags: Helmet Headset, Helmet Intercom
+  - [Things to Consider Before Choosing a Bluetooth Headset for Motorcycle Half Helmet](https://momanoutdoor.com/blogs/insights/choose-bluetooth-headset-for-motorcycle-half-helmet): <p>Find a Bluetooth headset for motorcycle half helmet that stays put and sounds clear—see what factors matter.</p>
+    Updated: 2026-12-09T01:51:05Z
+    Author: Moman Outdoor
+    Tags: Helmet Headset, Helmet Intercom
+  - [How to Listen to Music on a Motorcycle Safely](https://momanoutdoor.com/blogs/insights/how-to-listen-to-music-on-a-motorcycle-safely): <p>Learn how to listen to music on a motorcycle safely. See why motorcycle Bluetooth headsets work best and get smart tips.</p>
+    Updated: 2026-12-10T12:28:04Z
+    Author: Moman Outdoor
+    Tags: Helmet Headset, Motorcycle
 
 ## Store Pages
 
@@ -558,7 +566,7 @@
 ## Policies
 
 - [Privacy Policy](https://momanoutdoor.com/policies/privacy-policy)
-  Updated: 2026-10-29T08:01:18Z
+  Updated: 2026-12-09T12:59:48Z
 - [Refund Policy](https://momanoutdoor.com/policies/refund-policy)
   Updated: 2026-04-15T02:34:01Z
 - [Terms of Service](https://momanoutdoor.com/policies/terms-of-service)
