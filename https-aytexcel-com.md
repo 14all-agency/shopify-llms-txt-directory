@@ -8,7 +8,7 @@
 - Contact Email: hello@aytexcel.com
 - Contact Phone: +91 98200 22205
 - Address: Esperanza, 1101/02, Linking Rd, next to Just in Time, Bandra West, Mumbai, Maharashtra 400050
-- Updated At: 2026-12-06T00:34:08.637Z
+- Updated At: 2026-12-13T00:36:36.773Z
 
 # Aytexcel — India's Premier Destination for Premium Home Projectors & Home Cinema
 
@@ -738,12 +738,12 @@ Our expert team is standing by to help you choose the perfect projector and scre
     Availability: Available
     Price: ₹280,000.00 INR
 - [Hisense XR10 4K Laser Projector, 6000 Lumens | Aytexcel](https://aytexcel.com/products/hisense-xr10): Hisense XR10 in India: 4K triple laser, up to 6,000 ANSI lumens, 65–300-inch image, optical zoom and lens shift. Official warranty, GST invoice, Bandra demo.
-  Updated: 2026-12-04T07:40:58Z
+  Updated: 2026-12-08T12:35:09Z
   Vendor: Hisense
   Product Type: Long Throw Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Untitled_design_12.png?v=1781158258
-  Price: ₹475,000.00 INR
+  Price: ₹575,000.00 INR
 - [AWOL Vision Aetherion Max 4K UST Projector | Aytexcel](https://aytexcel.com/products/aetherion-max-rgb-laser-ust-projector): AWOL Vision Aetherion Max 4K RGB laser UST projector: 3300 ISO lumens, up to 200" image, 6000:1 contrast, anti-RBE, VRR and 1ms latency. GST invoice.
   Updated: 2026-11-30T22:14:14Z
   Vendor: AWOL Vision
@@ -759,7 +759,7 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/jmgo-n3-ultimate-front-view_1400x1400_f67ad56e-1026-4f74-8db2-a9dc0ae3cd0b.webp?v=1780394348
   Price: ₹323,000.00 INR
 - [Hisense PX4 Pro 4K UST Laser Projector India | Aytexcel](https://aytexcel.com/products/hisense-px4-pro-4k-ultra-short-throw-projector): Hisense PX4 Pro 4K UST laser projector: 100 inches from about 45 cm, 3,500 ANSI lumens, 66W Devialet Dolby Atmos, 240Hz gaming. India warranty, GST invoice.
-  Updated: 2026-12-02T04:15:58Z
+  Updated: 2026-12-06T17:29:40Z
   Vendor: Hisense
   Product Type: 
   Availability: Available
@@ -856,6 +856,24 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/01zigzag.webp?v=1794468839
   Price: ₹150,000.00 INR
+- [VIVIDSTORM PHANTOM Recessed In-Ceiling for Long Throw Projector Screen](https://aytexcel.com/products/vividstorm-phantom-recessed-in-ceiling-for-long-throw-projector-screen): A premium motorized recessed in-ceiling projector screen designed for a seamless, clutter-free home cinema experience. Its Obsidian ALR screen material helps reject ambient light while delivering enhanced contrast and cinematic picture quality. Key Features Obsidian ALR Technology – Reduces ambient light interference. 0.8 Gain – Optimised for contrast and image depth. 150° Viewing Angle – Wide and comfortable viewing experience. Motorized Tab-Tension System – Smooth, flat and wrinkle-free screen. Concealed In-Ceiling Design – Disappears into the ceiling when not in use. 4K / 8K UHD Ready – Supports high-resolution projection. Silent Tubular Motor – Smooth and quiet operation. Multiple Controls – Remote, app and other supported controls.
+  Updated: 2026-12-08T06:29:21Z
+  Vendor: Vividstorm
+  Product Type: Screens
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0737/4418/7650/files/Cu-JOF1u0FZVPUwRbCuqFPDITNh6kXxZBzPE_OlEP1MZDGotdI7TrnSs_lTNXBUFUygv_DnTyLbpilvhrWZjqe6PUOnQiDtz7AQPHsitYkNclZJHvj2lT8S7NvGCoCxiBT4VhmTcLo0GlMszdPYpz_hBP1AHYZCTafzYU-t4DUi1pC3zv7ukAnW_be8d43a2-7b29-4be8-b829-88ebbb43726c.jpg?v=1796709759
+  - [92"](https://aytexcel.com/products/vividstorm-phantom-recessed-in-ceiling-for-long-throw-projector-screen?variant=51445727461634)
+    Availability: Available
+    Price: ₹115,000.00 INR
+  - [100"](https://aytexcel.com/products/vividstorm-phantom-recessed-in-ceiling-for-long-throw-projector-screen?variant=51445727494402)
+    Availability: Available
+    Price: ₹125,000.00 INR
+  - [110"](https://aytexcel.com/products/vividstorm-phantom-recessed-in-ceiling-for-long-throw-projector-screen?variant=51445727527170)
+    Availability: Available
+    Price: ₹150,000.00 INR
+  - [120"](https://aytexcel.com/products/vividstorm-phantom-recessed-in-ceiling-for-long-throw-projector-screen?variant=51445727559938)
+    Availability: Available
+    Price: ₹175,000.00 INR
 
 ## Collections
 
@@ -869,19 +887,19 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-11-20T05:54:06Z
   Total Products: 5
 - [Vividstorm](https://aytexcel.com/collections/vividstorm-alr-motorized-floor-screens): Vividstorm ALR projector screens in India: motorised floor rising, in-ceiling and slimline tension screens for UST projectors. India stock, GST invoice.
-  Updated: 2026-11-20T06:14:06Z
-  Total Products: 4
+  Updated: 2026-12-08T06:29:12Z
+  Total Products: 5
 - [ROKID](https://aytexcel.com/collections/rokid-ar-glasses): Shop Rokid AR glasses in India, including the Rokid Max 2 and AR Joy Pack, for a big virtual screen anywhere. Buy from Aytexcel with a GST invoice.
   Updated: 2026-11-20T06:14:06Z
   Total Products: 3
 - [Hisense](https://aytexcel.com/collections/hisense-projectors): Hisense 4K laser projectors in India: C3 Ultra, XR10, L9HE, L9Q Pro and PX4 Pro TriChroma laser models. Authorised distributor, India warranty, GST invoice.
-  Updated: 2026-12-04T07:40:59Z
+  Updated: 2026-12-08T12:35:10Z
   Total Products: 11
 - [Ultra Short Throw Projector](https://aytexcel.com/collections/ultra-short-throw-projectors): Shop 4K ultra short throw laser projectors in India from Hisense, JMGO, Formovie and AWOL Vision: a 100-150 inch picture from a console. 1-year warranty.
-  Updated: 2026-12-03T06:06:40Z
-  Total Products: 14
+  Updated: 2026-12-08T12:34:44Z
+  Total Products: 15
 - [Long Throw Projector](https://aytexcel.com/collections/long-throw-projectors): Shop long throw 4K laser and gimbal projectors in India from Hisense, JMGO, Valerion, Formovie and Dangbei. Authorised distributor, India warranty, GST invoice.
-  Updated: 2026-12-04T10:04:00Z
+  Updated: 2026-12-08T12:35:10Z
   Total Products: 21
 - [Portable Projector](https://aytexcel.com/collections/portable-projectors-india): Portable projectors in India for travel, bedrooms and outdoor movies, including battery-powered smart models from JMGO, Dangbei and Formovie. GST invoice.
   Updated: 2026-11-20T06:14:06Z
@@ -902,8 +920,8 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-12-03T06:44:07Z
   Total Products: 3
 - [Featured Collection](https://aytexcel.com/collections/featured-collection): A hand-picked selection of 4K laser projectors and projector screens from Aytexcel, India's authorised distributor. Official warranty and GST invoice.
-  Updated: 2026-11-23T12:34:14Z
-  Total Products: 9
+  Updated: 2026-12-08T06:29:12Z
+  Total Products: 10
 - [Other example products](https://aytexcel.com/collections/other-example-products)
   Updated: 2026-03-02T12:56:14Z
   Total Products: 0
@@ -911,11 +929,11 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-12-03T06:44:07Z
   Total Products: 10
 - [Best ](https://aytexcel.com/collections/best-sellers): Aytexcel's best- 4K laser projectors, ultra short throw projectors and ALR screens, shipped from India stock with an official warranty and GST invoice.
-  Updated: 2026-12-03T06:06:40Z
-  Total Products: 8
+  Updated: 2026-12-08T12:34:44Z
+  Total Products: 9
 - [AWOL VISION](https://aytexcel.com/collections/awol): Buy AWOL Vision Aetherion RGB triple-laser UST projectors in India from authorised distributor Aytexcel. Local stock, 1-year warranty, GST invoice.
-  Updated: 2026-11-20T06:14:06Z
-  Total Products: 3
+  Updated: 2026-12-08T12:34:44Z
+  Total Products: 4
 - [Premium Smart Projection Cabinets](https://aytexcel.com/collections/cabinets): Premium smart laser TV cabinets that hide and lift your ultra short throw projector. Available in India from Aytexcel with installation support.
   Updated: 2026-11-20T05:52:56Z
   Total Products: 5
@@ -935,8 +953,8 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-11-20T06:14:06Z
   Total Products: 5
 - [For Long Throw Projector screens](https://aytexcel.com/collections/for-long-throw-projector-screens): ALR and Fresnel projector screens designed for long-throw home cinema projectors. Available in India from Aytexcel with installation support.
-  Updated: 2026-11-20T05:52:55Z
-  Total Products: 3
+  Updated: 2026-12-08T06:29:12Z
+  Total Products: 4
 
 ## Store Pages
 
@@ -950,8 +968,8 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-11-20T06:14:06Z
 - [Terms & Services | Aytexcel](https://aytexcel.com/pages/terms-services): Terms of ServiceWelcome to aytexcel.com. Aytexcel Private Limited and/or its affiliates provide website features and other products and services to...
   Updated: 2026-11-20T06:14:06Z
-- [Projector Help & FAQs: Shipping, Warranty | Aytexcel](https://aytexcel.com/pages/help-faq): 
-  Updated: 2026-11-20T06:14:06Z
+- [Projector Help & FAQs: Shipping, Warranty | Aytexcel](https://aytexcel.com/pages/help-faq): Answers to the questions we hear most often at our Bandra experience centre and on WhatsApp. If yours isn't here, get in touch and we'll help. Is A...
+  Updated: 2026-12-07T07:37:39Z
 - [Privacy Policy | Aytexcel](https://aytexcel.com/pages/privacy-policy-3): (updated 11th April 2026)Privacy Policy Aytexcel, accessible from aytexcel.com, the privacy of our visitors is one of our main priorities. This Pri...
   Updated: 2026-11-20T06:14:06Z
 - [Refund Policy | Aytexcel](https://aytexcel.com/pages/refund-policy): (updated 11th April 2026)Refund & Return Policy This Return & Refund Policy applies to all orders placed on AYTEXCEL (https://aytexcel.com/) for pr...
@@ -968,6 +986,8 @@ Our expert team is standing by to help you choose the perfect projector and scre
   Updated: 2026-10-22T07:41:33Z
 - [Collection Mix & Match](https://aytexcel.com/pages/sd-collection-mix-match)
   Updated: 2026-10-22T07:41:33Z
+- [Real Rooms, Real Reviews | Aytexcel Projector Owners](https://aytexcel.com/pages/installed-by-aytexcel): 
+  Updated: 2026-12-10T14:48:14Z
 
 ## Policies
 
