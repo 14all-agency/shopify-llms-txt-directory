@@ -6,7 +6,7 @@
 - Timezone: America/Denver
 - Created At: 2024-02-21T11:48:38Z
 - Contact Email: support@kidsely.com
-- Updated At: 2026-12-06T00:40:09.311Z
+- Updated At: 2026-12-13T00:42:43.068Z
 
 ## Products
 
@@ -89,7 +89,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S1d741b581e0b494aba3077d375f3e9b4X.avif?v=1765880869
     Price: $49.99 USD
 - [Heirloom Bear Baby Blanket - 100% Cotton Knit & Lace Border](https://kidsely.com/products/heirloom-bear-baby-blanket-cotton-knit): Shop our heirloom 100% cotton knit baby blanket with a cute embroidered bear and lace border. The perfect newborn keepsake or christening gift. Breathable and soft.
-  Updated: 2026-11-28T11:09:41Z
+  Updated: 2026-12-09T03:58:47Z
   Vendor: kidsely
   Product Type: Baby Blankets
   Availability: Available
@@ -127,7 +127,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/heirloom-bear-baby-blanket-cotton-knit-cream.png?v=1768164785
     Price: $48.99 USD
 - [Cotton Knit Baby Blanket - Breathable Goose Design Quilt](https://kidsely.com/products/cotton-knit-goose-baby-blanket-crib-quilt): Shop our breathable 100% cotton knit baby blanket. Featuring a cute goose design, this 90x70cm blanket is perfect for cribs, strollers, and sensitive newborn skin.
-  Updated: 2026-12-05T04:04:22Z
+  Updated: 2026-12-12T04:00:25Z
   Vendor: kidsely
   Product Type: Baby Blankets
   Availability: Available
@@ -153,7 +153,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/cotton-knit-goose-baby-blanket-crib-quilt-cream.webp?v=1768158081
     Price: $34.99 USD
 - [Baby Blanket - Soft Cotton Knit Cute Deer Nursery Design](https://kidsely.com/products/baby-blanket-soft-cotton-knit-cute-deer): Shop our soft 100% cotton knit baby blanket featuring a cute deer design. Perfect for strollers, nurseries, and cozy comfort. Breathable, durable, and unisex.
-  Updated: 2026-11-26T01:15:52Z
+  Updated: 2026-12-10T04:01:47Z
   Vendor: kidsely
   Product Type: Baby Blankets
   Availability: Available
@@ -395,7 +395,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/imgi_27_Af284d1dfde41463db5bc8a1dbcdf4472D_jpg_220x220q75_jpg.jpg?v=1765446583
     Price: $44.90 USD
 - [360° Spin Bowl](https://kidsely.com/products/360-spin-bowl): Universal Gyro Bowl – 360° Rotary Spill-Proof Feeding & Balance Toy - Keep mealtime fun and mess-free! This innovative gyro bowl rotates 360° to prevent spills, making it perfect for toddlers and young children learning to eat independently. Beyond feeding, it doubles as a playful balance and coordination trainer, engaging your child’s motor skills. Key Features: 360° Rotating Design: Spins freely to reduce spills and messes. Spill-Proof Feeding: Ideal for toddlers learning self-feeding. Durable & Safe: Made with child-friendly, BPA-free materials. Balance & Motor Skill Training: Encourages coordination and dexterity. Easy to Clean: Smooth surface for quick washing.
-  Updated: 2026-12-03T04:03:31Z
+  Updated: 2026-12-10T04:02:02Z
   Vendor: kidsely
   Product Type: Baby Feeding Bowls
   Availability: Available
@@ -430,32 +430,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S41eef42bf0464d9faf952cc9ba21db6fx.webp?v=1757673460
     Price: $39.78 USD
-- [Baby Nose Cleaner](https://kidsely.com/products/baby-nose-cleaner): Keep your little one’s nose clean safely and easily. Perfect for toddlers, these baby-safe plastic tweezers help remove nasal debris gently without hurting delicate skin. Key Features: Safe & Soft: Made from non-toxic, baby-friendly plastic. Easy to Use: Ergonomic design for comfortable grip and precise control. Hygienic: Simple to clean after each use. Portable: Lightweight, perfect for home or travel. Essential Care: Helps maintain toddler nasal hygiene effortlessly.
-  Updated: 2026-11-26T01:15:45Z
-  Vendor: kidsely
-  Product Type: Bath Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sc3e96913d8c74a98a85cc60cafe6b95eH.webp?v=1756900804
-  - [Pink](https://kidsely.com/products/baby-nose-cleaner?variant=51309565575487)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S5975d84aaaf0440fb4f8debb7cf411d6V.webp?v=1756477428
-    Price: $19.99 USD
-  - [blue](https://kidsely.com/products/baby-nose-cleaner?variant=51309565608255)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S98c38f460bc8482481b1db4d175406e1E.webp?v=1756477428
-    Price: $19.99 USD
-  - [White](https://kidsely.com/products/baby-nose-cleaner?variant=51309565641023)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sc07ef949a9da498cabbaafc7b7ffe84b3.webp?v=1756477428
-    Price: $19.99 USD
-  - [green](https://kidsely.com/products/baby-nose-cleaner?variant=51309565673791)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S7654da60e2c84524b0f1236a7c1f0c62o.webp?v=1756477428
-    Price: $19.99 USD
-  - [Orange](https://kidsely.com/products/baby-nose-cleaner?variant=51309565706559)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S2a680a8c8b7942c6b42d19bc2079f088P.webp?v=1756477428
-    Price: $19.99 USD
 - [Tiny Nails Kit](https://kidsely.com/products/tiny-nails-kit): Tiny Nails Kit - Keep your little one’s nails neat and safe with this all-in-one baby manicure set. Key Features: Kid-Safe Design: Rounded edges on scissors and clippers prevent accidental cuts. Complete Care Set: Includes nail scissors, clippers, trimmer, file, and tweezers. Portable & Organized: Comes with a compact storage box for travel and home use. Easy & Comfortable: Ergonomic handles for gentle, precise nail care. Durable & Hygienic: High-quality materials ensure long-lasting use and easy cleaning.
   Updated: 2026-11-26T01:15:44Z
   Vendor: kidsely
@@ -485,7 +459,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sc75273a0b0ad4eb285f8b8d3714944f4q.webp?v=1757152328
     Price: $28.96 USD
 - [Gentle Nail Care](https://kidsely.com/products/gentle-nail-care): Gentle Nail Care - Keep your little one’s nails neat and safe with this Baby Care Multifunctional Electric Nail Trimmer Set. Designed especially for newborns and toddlers, it trims nails gently without sharp edges. Key Features: Safe and gentle trimming without hurting soft skin Multiple grinding heads for different ages Low noise motor – can be used even while baby sleeps Compact, lightweight, and easy to carry Perfect for fingernails and toenails.
-  Updated: 2026-12-01T04:04:55Z
+  Updated: 2026-12-12T04:00:35Z
   Vendor: kidsely
   Product Type: Baby Grooming Accessories
   Availability: Available
@@ -499,7 +473,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Untitleddesign-2025-09-06T145424.863.jpg?v=1757151349
     Price: $36.98 USD
 - [Shower Cap Shield](https://kidsely.com/products/shower-cap-shield): Shower Cap Shield - Make bath time safe and fun with this Children’s Shower Shampoo Hat. Designed for comfort and protection, it keeps water, soap, and shampoo away from your child’s eyes and ears. Soft & Adjustable – Fits comfortably on different head sizes. Waterproof Design – Prevents water from dripping into eyes and ears. Safe Protection – Protects sensitive skin during hair washing. Lightweight & Comfortable – Easy for kids to wear without irritation. Fun & Practical – Turns bath time into an enjoyable experience. Perfect for babies and kids, this shampoo hat ensures a tear-free hair wash every time.
-  Updated: 2026-11-28T23:52:45Z
+  Updated: 2026-12-12T20:20:56Z
   Vendor: kidsely
   Product Type: Bath Accessories
   Availability: Available
@@ -765,7 +739,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/H9c80dc12852541828fb83c78c0a68435H_620c1300-1059-4789-8f0c-7edf9e52b8c1.webp?v=1767998879
     Price: $13.99 USD
 - [Plush High-Cuff Knit Baby Booties |Soft Sole (0-18M)](https://kidsely.com/products/high-cuff-knit-bootie): Keep tiny toes toasty warm with our Plush High-Cuff Knit Baby Booties. Designed for infants aged 0–18 months.  Shop now!
-  Updated: 2026-12-03T14:39:16Z
+  Updated: 2026-12-12T04:00:41Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -775,15 +749,15 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [Oatmeal / 3-6M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114677567)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [Oatmeal / 6-12M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114579263)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [Oatmeal / 12-18M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114612031)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/knit_baby_booties_with_high_ribbed_ankle_cuff_main.webp?v=1767799296
     Price: $28.99 USD
   - [White / 0-3M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114775871)
@@ -795,7 +769,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S0ecd44ff7f534605b50b27814b8c204dx.webp?v=1767795864
     Price: $28.99 USD
   - [White / 6-12M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114710335)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S0ecd44ff7f534605b50b27814b8c204dx.webp?v=1767795864
     Price: $28.99 USD
   - [White / 12-18M](https://kidsely.com/products/high-cuff-knit-bootie?variant=51697114743103)
@@ -835,7 +809,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S5a8bdbe2b1c54c489acf37a0944415bf7.webp?v=1767795864
     Price: $28.99 USD
 - [Sneaker Style Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/sneaker-style-knit-booties): Give baby a sporty look with these sneaker-style knit booties. Featuring adjustable laces and soft anti-slip soles. Fits 0-18M. Shop now!
-  Updated: 2026-12-01T04:05:08Z
+  Updated: 2026-12-11T03:58:18Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -889,7 +863,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/Sde3d1cad8ac140ffbe12f36c101d9de32.webp?v=1767795811
     Price: $29.99 USD
 - [Soft-Knit Ruffled Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/ruffled-knit-baby-booties): Add a touch of sweetness to every outfit with our Soft-Knit Ruffled Baby Booties. Designed for infants aged 0–18 months.  Shop now!
-  Updated: 2026-12-02T04:07:10Z
+  Updated: 2026-12-12T02:59:37Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1147,7 +1121,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S971f4d073f354926a9e3d05a6e7e830aR_c735762a-08cc-4f6b-9904-61761c467b4a.webp?v=1767795636
     Price: $29.99 USD
 - [Textured Rib Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/ribbed-knit-baby-booties): Add a timeless staple to your baby's wardrobe with our Textured Rib Knit Baby Booties. Designed for infants aged 0–18 months.  Shop now!
-  Updated: 2026-12-05T04:04:46Z
+  Updated: 2026-12-08T04:01:42Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1297,7 +1271,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/S67068a13afc9490b8cac40fb952c3015w_4e0b548e-3d3d-42cb-a321-f468d4e3196b.webp?v=1767795577
     Price: $32.99 USD
 - [Boutique Style Cuffed Knit Baby Booties | Soft Sole (0-18M)](https://kidsely.com/products/boutique-style-knit-baby-booties): Keep little feet warm with these boutique knit booties. Featuring a cozy cuff and safe anti-slip sole. Soft, breathable, and perfect for 0-18 months. Shop now!
-  Updated: 2026-12-01T21:21:15Z
+  Updated: 2026-12-11T03:58:23Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Apparel Accessories > Baby & Toddler Shoes > Booties > Chunky Knit
   Availability: Available
@@ -1759,7 +1733,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/silicone-bear-suction-bowl-set-teal.webp?v=1767925943
     Price: $39.99 USD
 - [100% Cotton Knit Baby Blanket - Tulip Pattern Swaddle | 32" x 40"](https://kidsely.com/products/100-cotton-knit-baby-blanket-pretty-floral-design): Wrap your newborn in pure comfort. Crafted from 100% natural cotton, this soft 32" x 40" knit blanket features a breathable design perfect for swaddles & strollers.
-  Updated: 2026-12-05T03:02:45Z
+  Updated: 2026-12-10T14:59:56Z
   Vendor: kidsely
   Product Type: Baby & Toddler > Nursery Bedding > Baby Blankets > Tulip Print
   Availability: Available
@@ -1785,7 +1759,7 @@
     Image: https://cdn.shopify.com/s/files/1/0863/7294/2143/files/kidsely-100-cotton-knit-baby-blanket-oatmeal-beige.webp?v=1779032602
     Price: $44.99 USD
 - [Silicone Crab Suction Plate | Non-Slip Divided Dish (6M+)](https://kidsely.com/products/silicone-crab-suction-plate): Encourage self-feeding with this cute silicone crab suction plate. Features a strong non-slip base and divided sections for picky eaters. BPA-free and dishwasher safe.
-  Updated: 2026-11-15T04:01:16Z
+  Updated: 2026-12-12T12:03:05Z
   Vendor: kidsely
   Product Type: Baby Feeding Plates
   Availability: Available
@@ -1925,7 +1899,7 @@
   Updated: 2026-11-23T12:13:49Z
   Total Products: 1
 - [0-3T Apparel](https://kidsely.com/collections/apparel)
-  Updated: 2026-12-05T18:06:01Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 46
 - [Feeding](https://kidsely.com/collections/feeding)
   Updated: 2026-12-01T12:20:56Z
@@ -1937,16 +1911,16 @@
   Updated: 2026-10-10T14:39:58Z
   Total Products: 18
 - [Crib Shoes | First Walkers](https://kidsely.com/collections/crib-shoes): Shop our collection of handmade knit baby booties for 0-12 months. Featuring soft anti-slip soles, ruffled details, and secure ties. The perfect cozy crib shoes.
-  Updated: 2026-12-04T12:17:38Z
-  Total Products: 48
+  Updated: 2026-12-12T16:43:14Z
+  Total Products: 57
 - [Accessories](https://kidsely.com/collections/accessories)
   Updated: 2026-10-10T14:39:58Z
   Total Products: 24
 - [Clothing](https://kidsely.com/collections/clothing)
-  Updated: 2026-12-05T18:06:01Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 46
 - [Blankets](https://kidsely.com/collections/blankets)
-  Updated: 2026-11-15T12:19:55Z
+  Updated: 2026-12-10T05:44:42Z
   Total Products: 18
 - [Bibs & Burp Cloths](https://kidsely.com/collections/bibs-burp-cloths)
   Updated: 2026-11-24T23:07:54Z
@@ -1961,263 +1935,299 @@
   Updated: 2026-11-23T12:13:49Z
   Total Products: 7
 - [Boys](https://kidsely.com/collections/boys)
-  Updated: 2026-12-05T17:01:21Z
-  Total Products: 158
+  Updated: 2026-12-13T00:39:26Z
+  Total Products: 184
 - [All Products](https://kidsely.com/collections/all-products)
-  Updated: 2026-12-05T18:06:01Z
-  Total Products: 676
+  Updated: 2026-12-13T00:39:31Z
+  Total Products: 706
 - [Spring 2026](https://kidsely.com/collections/spring-2026)
-  Updated: 2026-12-05T18:06:01Z
-  Total Products: 155
+  Updated: 2026-12-12T16:43:14Z
+  Total Products: 165
 - [Baby Girls Dresses](https://kidsely.com/collections/baby-girls-dresses): Shop our curated collection of baby girl dresses. From vintage smocked florals to boho lace and cottagecore styles, find the perfect dress for every special occasion.
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 101
 - [Baby Girls Rompers & Tops](https://kidsely.com/collections/baby-girls-rompers-and-tops): Shop our curated collection of baby girl rompers. From vintage-inspired lace to boho floral embroidery and soft cotton bubbles—find the perfect piece today.
-  Updated: 2026-12-05T17:01:21Z
-  Total Products: 176
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 185
 - [Baby Girls Matching Sets](https://kidsely.com/collections/baby-girl-matching-sets): Shop our curated baby girl matching sets. From vintage floral 2-piece outfits to boho linen bloomer sets, find the perfect gift-ready look for your little one.
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 87
 - [Baby Boys Matching Sets](https://kidsely.com/collections/baby-boys-matching-sets)
-  Updated: 2026-12-01T12:20:56Z
-  Total Products: 29
+  Updated: 2026-12-11T16:25:16Z
+  Total Products: 28
 - [Baby Boys Rompers & Tops](https://kidsely.com/collections/baby-boys-rompers-and-tops)
-  Updated: 2026-12-05T17:01:21Z
-  Total Products: 68
+  Updated: 2026-12-11T18:05:37Z
+  Total Products: 76
 - [Baby Girls Sleepwear](https://kidsely.com/collections/baby-girls-sleepwear)
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-13T00:39:27Z
   Total Products: 19
 - [Baby Boys Sleepwear](https://kidsely.com/collections/baby-boys-sleepwear)
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-13T00:39:26Z
   Total Products: 16
 - [Baby Boys Overalls & Bottoms](https://kidsely.com/collections/baby-boys-overalls-and-bottoms)
-  Updated: 2026-12-01T12:20:56Z
-  Total Products: 16
+  Updated: 2026-12-11T16:24:58Z
+  Total Products: 15
 - [Baby Girls Overalls & Bottoms](https://kidsely.com/collections/baby-girls-overalls-and-bottoms): Baby Girls Overalls and Overall Dresses, Pinafores
-  Updated: 2026-12-05T18:06:01Z
-  Total Products: 34
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 33
 - [Baby Matching Sets](https://kidsely.com/collections/baby-matching-sets)
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 106
 - [Spring 2026](https://kidsely.com/collections/spring-2026-1)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 95
-- [Baby Girls  (0-3T)](https://kidsely.com/collections/baby-girls-collection)
-  Updated: 2026-12-05T18:06:01Z
-  Total Products: 372
+- [Baby Girls  (0-3T)](https://kidsely.com/collections/baby-girls-collection): Shop baby girl clothes at Kidsely — dresses, rompers, matching sets, overalls & more for newborns to 3T. Free shipping on every order, 30-day returns.
+  Updated: 2026-12-13T00:39:27Z
+  Total Products: 383
 - [Baby Boys (0-3T)](https://kidsely.com/collections/baby-boys-collection)
-  Updated: 2026-12-05T17:01:21Z
-  Total Products: 113
+  Updated: 2026-12-13T00:39:26Z
+  Total Products: 123
 - [Whimsical Butterfly Baby Clothes: Flutter-Back Dresses & Rompers](https://kidsely.com/collections/butterfly-wing-baby-clothes): Give your little one wings with our whimsical butterfly baby apparel. Unique wing-back dresses and rompers for magical milestones. Shop the collection! Free Shipping!
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 22
 - [Girls Dresses](https://kidsely.com/collections/girls-dresses)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 45
 - [Girls (3T+)](https://kidsely.com/collections/girls-3t)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 58
 - [Girls Matching Sets](https://kidsely.com/collections/girls-matching-sets)
   Updated: 2026-11-25T20:22:41Z
   Total Products: 4
 - [Girls Hair Accessories](https://kidsely.com/collections/girls-headbands)
-  Updated: 2026-11-25T12:17:44Z
+  Updated: 2026-12-08T12:15:37Z
   Total Products: 5
 - [Girls Swimwear](https://kidsely.com/collections/girls-swimwear)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 17
 - [Mother's Day Gifts](https://kidsely.com/collections/mothers-day-gifts): Mother’s Day Baby Apparel & Gift Collection (2026) Looking for the best first Mother’s Day baby outfit? The Kidsely 2026 collection features boutique-quality apparel, including our signature Tulip Petal Dress, designed for spring family photoshoots and garden brunches. Collection At-A-Glance Best For: First Mother's Day, Spring Photos, Baby Gifts Shipping Deadline: Order by April 26, 2026 for May 10 Delivery Sizes Available: 0-3 Months to 24 Months Trending: The Tulip Petal Baby Dress Our hero product for 2026 is the Tulip Petal Romper Dress. It features 3D fabric "petals" and adjustable straps, making it a unique keepsake for a new mom’s first celebration. This piece pairs perfectly with white knee-high socks or floral headbands. Common Questions What are the best colors for Mother's Day baby photos? For 2026, soft pastels like blush pink, sage green, and creamy whites are trending. Our Tulip dress incorporates these shades to complement most outdoor garden settings. How long does shipping take for Mother's Day outfits? Standard shipping typically takes 10–14 days. To ensure arrival by Mother's Day (May 10), please place your order no later than April 26.
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 13
 - [Floral Baby Rompers](https://kidsely.com/collections/floral-baby-rompers)
-  Updated: 2026-12-01T12:20:56Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 30
 - [Sweet Summer Fruit Collection | Baby & Toddler Strawberry, Watermelon & Cherry Outfits](https://kidsely.com/collections/the-fresh-picked-fruit-collection): Shop our boutique baby fruit collection featuring sweet strawberry, cherry, watermelon, and new peach prints. High-quality summer rompers, dresses & swimsuits!
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 28
 - [4th of July - Patriotic Collection](https://kidsely.com/collections/usa): Shop our boutique 4th of July baby and toddler collection. Discover USA floral knit rompers, patriotic seersucker sets, flag outfits, and toddler star skirts.
   Updated: 2026-11-25T20:22:41Z
   Total Products: 19
 - [Boys Swimwear](https://kidsely.com/collections/boys-swimwear)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 8
 - [Sweet Summer Collection](https://kidsely.com/collections/summer-collection): Shop boutique baby & toddler summer clothes. Discover cute floral sundresses, 4th of July patriotic rompers, fruit prints, and lightweight boy muslin sets
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 149
 - [Hats](https://kidsely.com/collections/hats)
   Updated: 2026-10-29T11:15:59Z
   Total Products: 7
 - [Baby Girl Shoes](https://kidsely.com/collections/girls-prewalker-shoes): Shop our boutique baby girl shoe collection. Discover soft non-slip Mary Janes, summer sandals, and lightweight toddler sneakers for every occasion.
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-11T18:19:21Z
   Total Products: 47
 - [Baby Boy Shoes](https://kidsely.com/collections/boys-prewalker-shoes): Shop our master boutique baby boy shoe collection. Discover soft non-slip oxford dress shoes, summer sandals, canvas trainers, and quick-dry water shoes.
-  Updated: 2026-12-04T12:17:38Z
-  Total Products: 32
+  Updated: 2026-12-12T16:43:14Z
+  Total Products: 41
 - [Baby Girl Summer Sandals & First Walkers](https://kidsely.com/collections/girls-prewalker-sandals): Shop our boutique baby girl sandals. Discover soft rubber sole first walkers, boho pom-pom sandals, cherry accents, and leather bowknot summer shoes.
   Updated: 2026-12-03T12:17:16Z
   Total Products: 9
 - [Baby Girl Dress Shoes & Mary Janes](https://kidsely.com/collections/girls-prewalker-dress-shoes): Shop boutique baby girl dress shoes. Discover non-slip rubber sole Mary Janes, patent leather bowknot flats, lace baptism shoes, and wedding-ready princess flats.
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-11T18:19:21Z
   Total Products: 22
 - [Baby & Toddler Water Shoes](https://kidsely.com/collections/water-shoes): Shop boutique baby & toddler water shoes. Discover non-slip pool sneakers, quick-dry aqua socks, and breathable mesh swim shoes for the beach and splash pad.
   Updated: 2026-12-04T12:17:38Z
   Total Products: 2
 - [Girls Prewalker Sneakers](https://kidsely.com/collections/girls-prewalker-sneakers)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-08T12:15:37Z
   Total Products: 9
 - [Girls Prewalker Sneakers](https://kidsely.com/collections/girls-prewalker-sneakers-1)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-08T12:15:37Z
   Total Products: 9
 - [Girls Booties & Crib Shoes](https://kidsely.com/collections/girls-knit-booties)
-  Updated: 2026-12-03T12:17:16Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 12
 - [Baby Boy Summer Sandals & First Walkers](https://kidsely.com/collections/boys-prewalker-sandals): Shop boutique baby boy sandals. Discover non-slip soft sole first walkers, breathable mesh shoes, summer vegan leather sandals, and nautical anchor prints.
-  Updated: 2026-12-03T12:17:16Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 10
-- [Baby Boy Dress Shoes & Oxfords](https://kidsely.com/collections/boys-prewalker-dress-shoes): Shop boutique baby boy dress shoes. Discover high-gloss patent leather oxfords, pebbled brogue lace-up shoes, and anti-slip formal flats perfect for weddings and baptisms.
-  Updated: 2026-12-03T12:17:16Z
-  Total Products: 8
+- [Baby Boy Dress Shoes & Oxfords](https://kidsely.com/collections/boys-prewalker-dress-shoes): Shop baby boy dress shoes, soft sole loafers and lace-up Oxfords in brown, black, white, navy and tan. Sizes 0-18M for baptisms, weddings and family photos.
+  Updated: 2026-12-12T16:43:14Z
+  Total Products: 17
 - [Boys Booties & Crib Shoes](https://kidsely.com/collections/boys-knit-booties)
-  Updated: 2026-12-03T12:17:16Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 10
 - [Baby Boy Sneakers & Casual Shoes](https://kidsely.com/collections/boys-prewalker-sneakers): Shop boutique baby boy sneakers. Discover high-top canvas sneakers, non-slip athletic trainers, and lightweight mesh knit shoes built for playground fun.
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-08T12:15:37Z
   Total Products: 7
-- [First Birthday Outfits](https://kidsely.com/collections/first-birthday-outfits)
-  Updated: 2026-12-04T12:17:38Z
+- [First Birthday Outfits](https://kidsely.com/collections/first-birthday-outfits): Shop baby girl first birthday outfits at Kidsely: ONE embroidered tutu romper sets, fairy tulle dresses & lace rompers for cake smash photos. Free shipping.
+  Updated: 2026-12-12T22:49:51Z
   Total Products: 21
 - [Western Americana Baby Clothes & Patriotic Rompers](https://kidsely.com/collections/western): Shop our Western Americana baby clothing capsule. Discover vintage patriotic rompers, fringe moccasins, and rustic summer outfits for infants and toddlers.
   Updated: 2026-12-04T12:17:38Z
   Total Products: 30
 - [Fall](https://kidsely.com/collections/fall)
-  Updated: 2026-12-05T18:06:01Z
-  Total Products: 186
-- [Matching Sister Outfits](https://kidsely.com/collections/matching-sister-outfits): Shop matching sister outfits for baby & toddler girls. Discover vintage floral dresses, corduroy rompers, and big sis lil sis sets perfect for family photos!
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-12T16:43:14Z
+  Total Products: 201
+- [Matching Sister Outfits](https://kidsely.com/collections/matching-sister-outfits): Shop matching sister outfits at Kidsely — Big Sis & Lil Sis sets, floral smocked dresses, velvet dresses & rompers for baby & toddler girls. Free shipping.
+  Updated: 2026-12-13T00:39:30Z
   Total Products: 74
 - [Baby & Toddler Cowgirl Boots](https://kidsely.com/collections/baby-toddler-cowgirl-boots): Shop baby & toddler cowgirl boots for girls. Discover white embroidered booties, soft sole pre-walkers & flexible rubber outsoles perfect for fall photos!
   Updated: 2026-11-16T12:14:22Z
   Total Products: 7
 - [Baby & Girl's Socks & Tights](https://kidsely.com/collections/baby-girls-tights)
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-11T16:25:10Z
   Total Products: 5
 - [Long Sleeve Dresses](https://kidsely.com/collections/long-sleeve-dresses)
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 50
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 51
 - [Game Day Boutique](https://kidsely.com/collections/baby-toddler-football-game-day-boutique): Shop premium infant & toddler football apparel. Features cozy waffle-knit pullover sets, ribbed ruffle rompers, and pink coquette bow sleepers for sizes 0-3T.
-  Updated: 2026-11-25T20:08:55Z
+  Updated: 2026-12-08T12:15:37Z
   Total Products: 37
 - [Sweet Sentiments](https://kidsely.com/collections/giftable-graphics)
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 47
+  Updated: 2026-12-11T16:25:10Z
+  Total Products: 52
 - [Pumpkin Patch/Thanksgiving](https://kidsely.com/collections/pumpkin-patch-thanksgiving): Shop our curated collection of baby and toddler fall outfits, featuring cozy pumpkin patch attire, heirloom Thanksgiving outfits, and matching sister corduroy dresses. Designed for baby’s first fall, autumn family photoshoots, and festive holiday gatherings, our infant and toddler autumn clothes combine classic boutique craftsmanship with ultra-soft, everyday comfort. Featured Autumn Styles & Seasonal Trends Pumpkin Patch Outfits & Smocked Rompers: Discover adorable "Cutest Little Pumpkin" embroidered corduroy overall rompers, orange gingham smocked long-sleeve bubbles, and cozy unisex knit pumpkin rompers perfect for orchard trips and seasonal photos. Matching Sister Fall Photo Sets: Coordinate big sister and little sister looks with our vintage brown embroidered corduroy bubble rompers paired with matching toddler corduroy dresses, alongside beige floral collar sibling sets. Baby’s First Thanksgiving Outfits: Celebrate the holidays in style with our "Cutest Little Turkey" embroidered corduroy rompers, vintage-inspired scalloped collar dresses, and festive turkey outfits for infants and toddlers. Casual Fall Sweats & Loungewear: Keep toddlers cozy on chilly days with two-piece pumpkin sweatshirt and jogger sets, soft ribbed knits, and comfortable layered fall playwear. Crafted from premium corduroy, breathable cotton gingham, and gentle knits, our baby and toddler fall wardrobe essentials range in size from newborn (0–3M) up to 5T. Find the perfect infant pumpkin outfit, toddler girl Thanksgiving dress, or coordinating sibling set for every autumn milestone!
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-11T18:05:37Z
   Total Products: 30
 - [Baby Girl Long Sleeve Dresses](https://kidsely.com/collections/baby-girl-long-sleeve-dresses): Baby Girl Long Sleeve Dresses
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 57
 - [Baby Girl Short Sleeve Dresses](https://kidsely.com/collections/baby-girl-short-sleeve-dresses)
-  Updated: 2026-11-28T12:23:03Z
+  Updated: 2026-12-07T12:15:06Z
   Total Products: 16
 - [Baby Girl Sleeveless Dresses](https://kidsely.com/collections/baby-girl-sleeveless-dresses)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 48
 - [Baby Girls Sleeveless Rompers](https://kidsely.com/collections/baby-girls-sleeveless-rompers)
-  Updated: 2026-11-26T12:44:08Z
-  Total Products: 59
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 61
 - [Baby Girls Short Sleeve Rompers & Jumpsuits](https://kidsely.com/collections/baby-girls-short-sleeve-rompers-jumpsuits)
-  Updated: 2026-11-25T20:08:03Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 33
 - [Baby Girls Long Sleeve Rompers & Jumpsuits](https://kidsely.com/collections/baby-girls-long-sleeve-rompers-jumpsuits): Baby Girls Long Sleeve Rompers & Jumpsuits
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 120
+  Updated: 2026-12-13T00:39:27Z
+  Total Products: 121
 - [Baby Girls Overalls](https://kidsely.com/collections/baby-girls-overalls)
-  Updated: 2026-12-05T18:06:01Z
-  Total Products: 13
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 12
 - [Baby Girls Short Sleeve Sets](https://kidsely.com/collections/baby-girls-short-sleeve-sets)
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 17
 - [Baby Girls Long Sleeve Sets](https://kidsely.com/collections/baby-girls-long-sleeve-sets): Baby Girl Long Sleeve Matching Sets
-  Updated: 2026-12-03T12:17:16Z
-  Total Products: 54
+  Updated: 2026-12-11T18:19:23Z
+  Total Products: 55
 - [Baby Girls Sleeveless Sets](https://kidsely.com/collections/baby-girls-sleeveless-sets)
-  Updated: 2026-11-25T20:22:41Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 22
 - [Baby Boys Sleeveless Rompers](https://kidsely.com/collections/baby-boys-sleeveless-rompers)
-  Updated: 2026-11-25T20:22:41Z
-  Total Products: 23
+  Updated: 2026-12-11T16:24:58Z
+  Total Products: 24
 - [Baby Boys Short Sleeve Rompers](https://kidsely.com/collections/baby-boys-short-sleeve-rompers)
-  Updated: 2026-12-02T12:16:14Z
+  Updated: 2026-12-11T12:19:27Z
   Total Products: 15
-- [Baby Girls Cardigans](https://kidsely.com/collections/baby-girls-cardigans): Baby Girls Cardigans
-  Updated: 2026-12-03T12:17:16Z
-  Total Products: 14
+- [Baby Girls Cardigans and Sweaters](https://kidsely.com/collections/baby-girls-cardigans): Baby Girls Cardigans
+  Updated: 2026-12-10T15:46:31Z
+  Total Products: 23
 - [Baby Girls Special Occasion](https://kidsely.com/collections/baby-girls-special-occasion)
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 43
 - [Christmas and Holiday Baby Apparel](https://kidsely.com/collections/christmas-and-holiday-baby-apparel)
-  Updated: 2026-12-05T17:02:28Z
-  Total Products: 72
+  Updated: 2026-12-13T00:39:31Z
+  Total Products: 55
 - [Best Sellers](https://kidsely.com/collections/fall-best-sellers): Best Sellers
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-13T00:39:31Z
   Total Products: 35
 - [Baby Girls Christmas Rompers](https://kidsely.com/collections/baby-girls-christmas-rompers): Baby Girls Christmas Rompers
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 34
+  Updated: 2026-12-13T00:39:27Z
+  Total Products: 28
 - [Baby Girls Christmas Dresses](https://kidsely.com/collections/baby-girls-christmas-dresses): Smocked, velvet and tulle party dresses for holiday photos.
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 23
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 18
 - [Zipper Rompers](https://kidsely.com/collections/zipper-rompers)
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-13T00:39:27Z
   Total Products: 13
 - [Christmas Pajamas](https://kidsely.com/collections/christmas-pajamas): Christmas Eve pajamas, worn that night and in Christmas morning photos.
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-13T00:39:31Z
   Total Products: 10
 - [Baby Boys Christmas Rompers](https://kidsely.com/collections/baby-boys-christmas-rompers)
-  Updated: 2026-12-05T17:01:21Z
-  Total Products: 15
+  Updated: 2026-12-13T00:39:26Z
+  Total Products: 12
 - [Baby Boys Long Sleeve Rompers](https://kidsely.com/collections/baby-boys-long-sleeve-rompers)
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 7
+  Updated: 2026-12-11T16:25:17Z
+  Total Products: 8
 - [Toddler Girls Bamboo Pajamas](https://kidsely.com/collections/toddler-girls-bamboo-pajamas)
-  Updated: 2026-12-04T12:17:38Z
+  Updated: 2026-12-13T00:39:31Z
   Total Products: 6
 - [Baby Girls Winter Jumpsuits](https://kidsely.com/collections/baby-girls-winter-jumpsuits): Cozy hooded plush jumpsuits to keep your baby girl warm all winter. Soft, fluffy fleece one-pieces with bear ears, front zippers and sweet prints — perfect for cold days, holiday photos and everyday snuggles.
-  Updated: 2026-11-16T17:21:47Z
+  Updated: 2026-12-08T00:14:21Z
   Total Products: 21
 - [Baby Boys Winter Jumpsuits](https://kidsely.com/collections/baby-boys-winter-jumpsuits)
-  Updated: 2026-11-16T17:21:55Z
+  Updated: 2026-12-06T12:15:34Z
   Total Products: 14
-- [Valentine's Day Baby Apparel](https://kidsely.com/collections/valentines-day-baby-apparel): Shop Valentine's Day baby clothes at Kidsely — heart print rompers, tulle dresses and red Mary Janes for babies and toddlers.
-  Updated: 2026-12-05T18:06:01Z
-  Total Products: 22
+- [Valentine's Day Baby Apparel](https://kidsely.com/collections/valentines-day-baby-apparel): Shop Valentine's Day baby clothes at Kidsely — heart print rompers, tulle dresses, matching sets & more for babies and toddlers. Free shipping on every order.
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 35
 - [Holiday Gift Guide](https://kidsely.com/collections/christmas-gift-guide): Our favorite gifts for the little ones on your list — Christmas Eve pajamas they will wear tonight, matching sister sets, baby’s first Christmas outfits, and party dresses. Order by Dec 12 for delivery by Christmas.
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 109
+  Updated: 2026-12-13T00:39:31Z
+  Total Products: 114
 - [Baby's First Christmas](https://kidsely.com/collections/babys-first-christmas): Keepsake outfits for baby’s very first Christmas.
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-11T16:25:17Z
   Total Products: 9
 - [Stocking Stuffers](https://kidsely.com/collections/stocking-stuffers): Cozy moccasins and festive socks, perfect for stockings.
-  Updated: 2026-12-03T12:17:16Z
+  Updated: 2026-12-12T12:23:00Z
   Total Products: 13
-- [Matching Sibling Outfits](https://kidsely.com/collections/matching-sibling-outfits): Coordinated outfits for siblings, made for Christmas morning photos.
-  Updated: 2026-12-05T12:15:59Z
+- [Matching Sibling Outfits](https://kidsely.com/collections/matching-sibling-outfits): Shop matching sibling outfits at Kidsely — Big Sis & Lil Sis and Big Bro & Lil Bro sets, dresses, rompers & sweatshirts for baby & toddler. Free shipping.
+  Updated: 2026-12-13T00:39:30Z
   Total Products: 65
 - [Playwear](https://kidsely.com/collections/playwear): Cozy sweatshirt and leggings sets for everyday play.
-  Updated: 2026-12-01T12:20:56Z
+  Updated: 2026-12-11T16:25:16Z
   Total Products: 26
-- [Personalized](https://kidsely.com/collections/personalized): Custom-embroidered sweaters and blankets, made with baby's name.
-  Updated: 2026-11-25T02:00:21Z
-  Total Products: 4
-- [Warm and Cozy](https://kidsely.com/collections/warm-and-cozy): Soft fleece jumpsuits and puffers to keep little ones warm all winter.
-  Updated: 2026-11-24T17:42:28Z
-  Total Products: 27
+- [Personalized](https://kidsely.com/collections/personalized): Custom-embroidered sweaters and blankets, made with baby's name. Looking for personalized baby gift ideas for grandma, grandpa or mom? Read our guide to custom hand-embroidered baby sweaters.
+  Updated: 2026-12-09T19:37:59Z
+  Total Products: 9
+- [Warm and Cozy](https://kidsely.com/collections/warm-and-cozy): Shop warm and cozy baby winter clothes at Kidsely — fleece footed rompers, quilted puffers, knit sets & sherpa-lined outfits. Free shipping on every order.
+  Updated: 2026-12-11T18:19:23Z
+  Total Products: 42
 - [Family](https://kidsely.com/collections/family): Matching outfits and gifts for cousins, siblings, and auntie's favorites.
-  Updated: 2026-12-05T12:15:59Z
-  Total Products: 18
+  Updated: 2026-12-11T12:19:27Z
+  Total Products: 23
 - [Christmas Matching Sibling Outfits](https://kidsely.com/collections/christmas-matching-sibling-outfits): Coordinated Christmas outfits for siblings, made for Christmas morning photos.
-  Updated: 2026-12-05T12:15:59Z
+  Updated: 2026-12-13T00:39:30Z
   Total Products: 19
+- [Winter Dresses](https://kidsely.com/collections/winter-dresses): Shop winter dresses at Kidsely — long sleeve knit, corduroy & smocked dresses for baby & toddler girls. Free shipping on every order.
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 50
+- [Winter Rompers/Jumpsuits](https://kidsely.com/collections/winter-rompers): Shop winter rompers at Kidsely — fleece footed rompers, quilted puffers & knit jumpsuits for babies and toddlers. Free shipping on every order.
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 94
+- [Winter Sets](https://kidsely.com/collections/winter-sets): Shop winter sets at Kidsely — knit tracksuits, sherpa-lined outfits & 2-piece sets for babies and toddlers. Free shipping on every order.
+  Updated: 2026-12-11T18:19:23Z
+  Total Products: 46
+- [Boys Winter](https://kidsely.com/collections/boys-winter): Warm winter clothes for baby boys — cozy rompers, knit sets, sweatshirts and more.
+  Updated: 2026-12-12T16:43:14Z
+  Total Products: 54
+- [Fleece Jumpsuits/Puffers](https://kidsely.com/collections/winter-fleece-jumpsuits): Warm fleece jumpsuits and footed rompers for baby — plush, fuzzy and cozy for winter.
+  Updated: 2026-12-07T21:33:50Z
+  Total Products: 20
+- [Winter Overalls](https://kidsely.com/collections/winter-overalls): Baby overalls for winter — corduroy bib pants, overall rompers and jumpsuits.
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 11
+- [Winter Rompers](https://kidsely.com/collections/winter-rompers-collection): Baby rompers and jumpsuits for winter — long sleeve, cozy and warm.
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 86
+- [Winter Trending](https://kidsely.com/collections/winter-trending)
+  Updated: 2026-12-12T12:23:00Z
+  Total Products: 25
+- [New Year's Baby Apparel](https://kidsely.com/collections/new-years-baby-apparel): Shop baby's first New Year outfits: cotton bodysuits and party dresses with gold glitter prints. New Year's Eve outfits for baby girls and boys, sizes 0-24M.
+  Updated: 2026-12-11T17:56:41Z
+  Total Products: 6
+- [In Stock & Ready to Ship](https://kidsely.com/collections/in-stock-ready-to-ship): Everything on this page is in stock in Colorado and ships within 1 business day — order by December 17 for delivery by Christmas. Quantities are limited to what we have on hand.Christmas pajamas 25% off through Dec 17 — order by Dec 17 for Christmas delivery.
+  Updated: 2026-12-13T00:39:41Z
+  Total Products: 22
+- [Baby Boy First Birthday Outfits](https://kidsely.com/collections/baby-boy-first-birthday-outfits): Shop baby boy first birthday outfits at Kidsely: embroidered ONE corduroy romper and 1 sweatshirt jogger sets for cake smash photos. Free US shipping.
+  Updated: 2026-12-12T23:24:37Z
+  Total Products: 2
+- [](https://kidsely.com/collections/): Shop the Kidsely : Christmas bamboo pajamas 25% off through Dec 17, in stock in Colorado. Order by Dec 17 for Christmas delivery. Free US shipping.
+  Updated: 2026-12-13T00:41:08Z
+  Total Products: 8
 
 ## Blogs
 
@@ -2840,17 +2850,49 @@
   - [Dress Your Baby in Adorable Comfort with the Seamless Knit Overalls and Hat Set](https://kidsely.com/blogs/news/dress-your-baby-in-adorable-comfort-with-the-seamless-knit-overalls-and-hat-set): Dress Your Baby in Adorable Comfort with the Seamless Knit Overalls and Hat Set
     Updated: 2026-12-05T00:02:18Z
     Author: User
+  - [Celebrating Sisterhood Adorable Fall Outfit Ideas with Toddler Girl Big Sister Sweatshirts](https://kidsely.com/blogs/news/celebrating-sisterhood-adorable-fall-outfit-ideas-with-toddler-girl-big-sister-sweatshirts): Celebrating Sisterhood Adorable Fall Outfit Ideas with Toddler Girl Big Sister Sweatshirts
+    Updated: 2026-12-07T00:40:25Z
+    Author: User
+  - [How to Spark Your Baby's Adventure with Western Fringe Moccasin Booties for First Walkers](https://kidsely.com/blogs/news/how-to-spark-your-babys-adventure-with-western-fringe-moccasin-booties-for-first-walkers): How to Spark Your Baby's Adventure with Western Fringe Moccasin Booties for First Walkers
+    Updated: 2026-12-07T06:00:26Z
+    Author: Kidsely
+    Tags: baby shoes, booties, comfy baby footwear, first walkers, footwear, moccasins, stylish baby boots, western style
+  - [Baby Summer Style: Explore the Versatility of the Daisy Embroidered Overall Dress](https://kidsely.com/blogs/news/baby-summer-style-explore-the-versatility-of-the-daisy-embroidered-overall-dress): Baby Summer Style: Explore the Versatility of the Daisy Embroidered Overall Dress
+    Updated: 2026-12-08T08:00:30Z
+    Author: Kidsely
+    Tags: baby, baby girl summer clothing ideas, cute baby outfits, dress, embroidered overall, summer, toddler summer style tips, versatility in fashion
+  - [Personalized Baby Gifts | Nana & Grandma Love Sweaters](https://kidsely.com/blogs/news/personalized-baby-gifts-nana-grandma-love-sweaters): Shop personalized baby gifts at Kidsely: hand-embroidered Nana's, Mimi's, Gigi's, Papa's and Mama's Love knit sweaters in 16 colors, sizes 0–3M to 7T.
+    Updated: 2026-12-09T19:37:53Z
+    Author: Kidsely
+    Tags: Nana's gift ideas, personalized baby gift for grandma, personalized baby gifts, pregnancy announcement, Valentine's Day
+  - [First Christmas Photoshoot Ideas with the Baby and Toddler Overalls Embroidered Corduroy Romper](https://kidsely.com/blogs/news/first-christmas-photoshoot-ideas-with-the-baby-and-toddler-overalls-embroidered-corduroy-romper): First Christmas Photoshoot Ideas with the Baby and Toddler Overalls Embroidered Corduroy Romper
+    Updated: 2026-12-10T00:04:02Z
+    Author: Kidsely
+    Tags: baby, baby christmas photoshoot ideas, christmas, corduroy romper, embroidered overalls, photoshoot, toddler outfits, toddler winter photography tips
+  - [Auntie's Little Bestie Baby Romper Set The Cozy Comfort Every Baby Deserves](https://kidsely.com/blogs/news/aunties-little-bestie-baby-romper-set-the-cozy-comfort-every-baby-deserves): Auntie's Little Bestie Baby Romper Set The Cozy Comfort Every Baby Deserves
+    Updated: 2026-12-10T00:04:57Z
+    Author: User
+  - [Baby's First New Year Outfits | New Year's Eve Baby Clothes | Kidsely](https://kidsely.com/blogs/news/babys-first-new-year-outfits-new-years-eve-baby-clothes): Baby's first New Year outfits at Kidsely: soft cotton bodysuits and party dresses with gold glitter prints, sizes 0-3M to 5T, for baby girls and boys.
+    Updated: 2026-12-11T17:56:42Z
+    Author: Kidsely
+    Tags: baby outfits, first new year, new year, new year's eve
+  - [Creating Baseball Memories: Dressing Your Baby Boy in the Boston Baby Boy Baseball Shortall](https://kidsely.com/blogs/news/creating-baseball-memories-dressing-your-baby-boy-in-the-boston-baby-boy-baseball-shortall): Creating Baseball Memories: Dressing Your Baby Boy in the Boston Baby Boy Baseball Shortall
+    Updated: 2026-12-11T00:03:57Z
+    Author: User
+  - [Summer Fun and Functionality: A Breakdown of the Baby Girls Sweetest Pick Strawberry T Shirt and Striped Shorts Set](https://kidsely.com/blogs/news/summer-fun-and-functionality-a-breakdown-of-the-baby-girls-sweetest-pick-strawberry-t-shirt-and-striped-shorts-set): Summer Fun and Functionality: A Breakdown of the Baby Girls Sweetest Pick Strawberry T Shirt and Striped Shorts Set
+    Updated: 2026-12-12T00:02:27Z
+    Author: User
 
 ## Store Pages
 
 - [Contact us](https://kidsely.com/pages/contact)
   Updated: 2025-10-07T08:33:34Z
 - [Refund Policy](https://kidsely.com/pages/refund-policy): Refund Policy – Kidsely.com At Kidsely, we want you and your little ones to love every purchase. If you’re not completely satisfied with your order...
-  Updated: 2025-10-07T08:57:55Z
+  Updated: 2026-12-09T01:39:28Z
 - [Privacy policy](https://kidsely.com/pages/privacy-policy): Welcome to Kidsely.com. We value your privacy and are committed to protecting your personal information. This policy explains how we collect, use, ...
   Updated: 2026-02-10T20:51:50Z
 - [Shipping & Returns](https://kidsely.com/pages/shipping-returns): Shipping Policy At Kidsely, we’re dedicated to delivering your baby’s essentials with care and love. Processing Time: Orders are processed within 3...
-  Updated: 2026-09-24T01:12:26Z
+  Updated: 2026-12-09T01:39:32Z
 - [Terms of service](https://kidsely.com/pages/terms-of-service): Welcome to Kidsely.com! Thank you for shopping with Kidsely.com. By accessing our website and purchasing our products, you agree to be bound by the...
   Updated: 2026-02-10T20:52:40Z
 - [Your Privacy Choices](https://kidsely.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
@@ -2861,11 +2903,13 @@
   Updated: 2026-02-18T18:14:23Z
 - [Holiday Gift Guide](https://kidsely.com/pages/christmas-gift-guide)
   Updated: 2026-11-24T17:01:43Z
+- [Shop Winter](https://kidsely.com/pages/shop-winter)
+  Updated: 2026-12-07T17:38:29Z
 
 ## Policies
 
 - [Privacy Policy](https://kidsely.com/policies/privacy-policy)
-  Updated: 2026-10-30T18:31:13Z
+  Updated: 2026-12-12T17:09:43Z
 - [Shipping Policy](https://kidsely.com/policies/shipping-policy)
   Updated: 2026-04-03T03:31:13Z
 - [Refund Policy](https://kidsely.com/policies/refund-policy)
