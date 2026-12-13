@@ -6,12 +6,12 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-02-12T12:33:32Z
 - Contact Email: info@minoki.de
-- Updated At: 2026-12-06T00:37:45.470Z
+- Updated At: 2026-12-13T00:37:49.029Z
 
 ## Products
 
 - [Teddybär Poster Kinderzimmer: Bär mit Bienen](https://minoki.de/products/teddybaer-mit-bienen): Teddybär-Poster fürs Kinderzimmer: ein neugieriger Bärenwelpe und seine Bienen-Freunde in zarten Aquarellfarben. Warmes Motiv, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-12T12:17:56Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -119,7 +119,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Ziegen Poster Kinderzimmer: Baby-Ziege auf Wiese](https://minoki.de/products/kleine-baby-ziege-auf-der-wiese-kinderzimmer-poster): Ziegen-Poster fürs Kinderzimmer: eine sitzende Baby-Ziege auf der Blumenwiese in sanften Aquarelltönen. Freundliches Motiv fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-11-26T08:16:22Z
+  Updated: 2026-12-12T12:17:46Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1289,7 +1289,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Schnecken Poster Kinderzimmer auf Blumenwiese](https://minoki.de/products/kleine-schnecke-auf-blumenwiese-kinderzimmer-poster): Das Kinderzimmer-Poster Schnecke schafft eine ruhige Atmosphäre und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Wiesenmotiv.
-  Updated: 2026-11-09T11:02:30Z
+  Updated: 2026-12-12T12:17:56Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1853,7 +1853,7 @@
 ## Policies
 
 - [Privacy Policy](https://minoki.de/policies/privacy-policy)
-  Updated: 2026-12-03T09:06:40Z
+  Updated: 2026-12-09T22:35:05Z
 - [Refund Policy](https://minoki.de/policies/refund-policy)
   Updated: 2026-03-24T08:27:20Z
 - [Terms of Service](https://minoki.de/policies/terms-of-service)
