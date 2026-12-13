@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2023-12-01T15:50:56Z
 - Contact Email: servizioclienti@fantasycalzature.com
-- Updated At: 2026-12-06T00:36:36.796Z
+- Updated At: 2026-12-13T00:44:33.780Z
 
 ## Products
 
@@ -704,36 +704,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/w1OyF6d1526qhfPQimg_2D_0001.jpg?v=1754040905
     Price: 139,00 € EUR
-- [CLW326700 Beatles CULT](https://www.fantasycalzature.com/products/clw326700-beatles-cult): Beatles Slash 3267 High in pellechiusura laterale con elastico e cernierasottopiede imbottito in pellefondo gomma con targhetta Culttacco alto 5 cmaltezza gambale 20 cm Le Beatles Slash 3267 in pelle unisce stile e comfort con una chiusura laterale elastica e cerniera per una calzata perfetta. Il sottopiede imbottito in pelle garantisce morbidezza ad ogni passo, mentre il fondo in gomma con targhetta Cult assicura durata e grip. Il tacco alto di 5 cm e l’altezza del gambale di 20 cm donano un tocco di eleganza e slancio alla tua figura. Perfetti per chi cerca un design raffinato senza rinunciare al comfort quotidiano.
-  Updated: 2026-11-22T04:48:06Z
-  Vendor: CULT
-  Product Type: Scarpe
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
-  - [Nero / 36](https://www.fantasycalzature.com/products/clw326700-beatles-cult?variant=55967283249417)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
-    Price: 152,00 € EUR
-  - [Nero / 37](https://www.fantasycalzature.com/products/clw326700-beatles-cult?variant=55967283216649)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
-    Price: 152,00 € EUR
-  - [Nero / 38](https://www.fantasycalzature.com/products/clw326700-beatles-cult?variant=55967283183881)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
-    Price: 152,00 € EUR
-  - [Nero / 39](https://www.fantasycalzature.com/products/clw326700-beatles-cult?variant=55967283151113)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
-    Price: 152,00 € EUR
-  - [Nero / 40](https://www.fantasycalzature.com/products/clw326700-beatles-cult?variant=55967283314953)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
-    Price: 152,00 € EUR
-  - [Nero / 41](https://www.fantasycalzature.com/products/clw326700-beatles-cult?variant=55967283282185)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ztSenHJa9yWUFUZ3img_2D_0001.jpg?v=1754040907
-    Price: 152,00 € EUR
 - [CLE101710 Beatles CULT](https://www.fantasycalzature.com/products/cle101710-beatles-cult): Beatles Sabbath 484 Mid in pellechiusura con doppio elasticosottopiede imbottito in pellefondo gomma con targhetta Culttacco alto 3 cm Le Beatles Sabbath 484 Mid in pelle unisce stile e comfort con una chiusura a doppio elastico che garantisce una calzata perfetta. Il sottopiede imbottito in pelle assicura morbidezza e sostegno durante tutta la giornata, mentre il fondo in gomma con targhetta Cult offre resistenza e grip. Il tacco alto di 3 cm valorizza la silhouette senza rinunciare alla comodità. Un modello ideale per chi cerca eleganza e praticità in ogni passo.
   Updated: 2026-11-22T04:48:06Z
   Vendor: CULT
@@ -765,7 +735,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ZGGG1p3MxE3sMj0Nimg_2D_0001.jpg?v=1754040909
     Price: 139,00 € EUR
 - [CLE101626 Boot CULT](https://www.fantasycalzature.com/products/cle101626-boot-cult): Boot Ozzy Mid 416 in pellechiusura con lacci ad 8 forisottopiede imbottito in pellefondo gomma Il Boot Ozzy Mid 416 in pelle unisce stile e comfort con la chiusura a lacci a 8 fori che garantisce una calzata sicura. Il sottopiede imbottito in pelle assicura morbidezza e supporto durante tutta la giornata, mentre il fondo in gomma offre resistenza e aderenza su ogni superficie. Perfetto per chi cerca un look deciso senza rinunciare al comfort.
-  Updated: 2026-11-25T03:12:39Z
+  Updated: 2026-12-07T18:57:46Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -884,36 +854,6 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/l6NpTAGAHigfj5nnimg_2D_0001.jpg?v=1754930665
     Price: 169,00 € EUR
-- [CLW434901 Boot CULT](https://www.fantasycalzature.com/products/clw434901-boot-cult): Boot Slash 4349 in pellechiusura con laccio e cerniera lateraleborchie in abbinamentocharm posterioresottopiede imbottito in pellefondo gomma con tacco alto 5 cm Il Boot Slash 4349 in pelle unisce stile e funzionalità con una chiusura combinata di lacci e cerniera laterale per una calzata sicura e pratica. Le borchie abbinate e il charm posteriore aggiungono un tocco distintivo, mentre il sottopiede imbottito in pelle garantisce comfort prolungato. Il fondo in gomma con tacco alto 5 cm offre stabilità e un’eleganza discreta, ideale per chi cerca un design contemporaneo senza rinunciare al comfort.
-  Updated: 2026-11-27T09:18:35Z
-  Vendor: CULT
-  Product Type: Scarpe
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
-  - [Nero / 36](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434357513)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
-    Price: 175,00 € EUR
-  - [Nero / 37](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434324745)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
-    Price: 175,00 € EUR
-  - [Nero / 38](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434291977)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
-    Price: 175,00 € EUR
-  - [Nero / 39](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434259209)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
-    Price: 175,00 € EUR
-  - [Nero / 40](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434226441)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
-    Price: 175,00 € EUR
-  - [Nero / 41](https://www.fantasycalzature.com/products/clw434901-boot-cult?variant=56006434193673)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QrvZWpA67cuV2jGeimg_2D_0001.jpg?v=1754930669
-    Price: 175,00 € EUR
 - [0059463 Sandalo BIRKENSTOCK](https://www.fantasycalzature.com/products/0059463-sandalo-birkenstock): Sabot Boston BS in pelle oiledchiusura con fibbiasottopiede in pelle
   Updated: 2026-10-10T15:30:30Z
   Vendor: BIRKENSTOCK
@@ -1047,7 +987,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/H3WqrvuivosDH2EJimg_2D_0001.jpg?v=1759140462
     Price: 130,00 € EUR
 - [CLE103160 Boot CULT - Comfort e Stile Rock](https://www.fantasycalzature.com/products/cle103160-boot-cult): Acquista il CLE103160 Boot CULT: comfort in pelle e tacco alto. Senti l'energia rock con il Boot Zeppelin Mid 472!
-  Updated: 2026-10-10T15:30:16Z
+  Updated: 2026-12-13T00:39:03Z
   Vendor: CULT
   Product Type: Scarpe
   Availability: Available
@@ -1107,7 +1047,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ZH8VL8va7ylkqStJimg_2D_0001.jpg?v=1760113177
     Price: 168,00 € EUR
 - [Stivale Premium Timberland Waterproof 6"](https://www.fantasycalzature.com/products/tb110061-boot-timberland): Scopri il nostro stivale premium Timberland da 6" waterproof, perfetto per comfort e grip in ogni condizione. Acquista ora!
-  Updated: 2026-11-30T20:08:48Z
+  Updated: 2026-12-08T10:15:36Z
   Vendor: TIMBERLAND
   Product Type: Scarpe
   Availability: Available
@@ -1129,7 +1069,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
     Price: 230,00 € EUR
   - [Giallo / 41](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757476000009)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
     Price: 230,00 € EUR
 - [BYPS60A155 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps60a155-portafoglio-by-byblos): Portafoglio Pisa in ecopellechiusura con cernieradimensioni 20x10x2 cm Scopri il Portafoglio Pisa, il compagno perfetto per chi non vuole rinunciare a stile e praticità! Realizzato in ecopelle sostenibile, questo wallet compatto è dotato di una comoda chiusura con cerniera che mantiene al sicuro i tuoi essenziali. Con le sue dimensioni smart di 20x10x2 cm, si infilza senza sforzo in tasca, borsa o zaino. Che tu stia correndo per la città o preparandoti per un'avventura, questo portafoglio è il tuo alleato fedele per organizzare carte, monete e documenti con un tocco di eleganza consapevole.
@@ -1151,7 +1091,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/LVhzx2Nux7aEtFEO4425_2520cuoio_001.jpg?v=1774259665
     Price: 39,00 € EUR
 - [BYPS60A234 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps60a234-portafoglio-by-byblos): Portafoglio Pisa in ecopellechiusura con doppia cernieradimensioni 16x10x4 cm Il Portafoglio Pisa è il tuo nuovo alleato di stile! Realizzato in ecopelle sostenibile, offre una pratica doppia cerniera per tenere tutto organizzato e al sicuro. Perfetto per chi è sempre in movimento, le sue dimensioni ridotte (16x10x4 cm) lo rendono il compagno ideale da portare ovunque. Che tu stia correndo agli appuntamenti o semplicemente vivendo la tua giornata, questo portafoglio unisce funzionalità e design con un tocco di divertimento. Scegli l'accessorio che parla il tuo linguaggio!
-  Updated: 2026-11-23T04:17:25Z
+  Updated: 2026-12-07T22:12:15Z
   Vendor: BY Byblos
   Product Type: Accessori
   Availability: Available
@@ -1161,7 +1101,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/YDieQhUQQqKwHjaQ4426_2520nero_001.jpg?v=1769594159
     Price: 45,00 € EUR
   - [Avorio / Taglia Unica](https://www.fantasycalzature.com/products/byps60a234-portafoglio-by-byblos?variant=56783200813321)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/HgHxGcw9hJYfdpAu4426_001.jpg?v=1769594159
     Price: 45,00 € EUR
   - [Cuoio / Taglia Unica](https://www.fantasycalzature.com/products/byps60a234-portafoglio-by-byblos?variant=56908939886857)
@@ -1241,7 +1181,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/hZIwzanmWVsjaZ0e4451_001.jpg?v=1769853908
     Price: 39,90 € EUR
 - [VPS7B3155 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps7b3155-portafoglio-valentino-bags-2): Portafoglio Zero in ecopellechiusura con cernieradotato di slot porta cartedimensioni 19x10x3 cm Portafoglio Zero realizzato in ecopelle, una scelta consapevole che unisce sostenibilità e praticità. Dotato di chiusura con cerniera affidabile e organizzato con slot dedicati per le carte, garantisce accesso rapido ai vostri documenti essenziali. Le dimensioni compatte di 19x10x3 cm lo rendono ideale da portare in tasca o in borsa senza ingombri. Un accessorio funzionale e responsabile per chi non scende a compromessi tra stile e etica.
-  Updated: 2026-11-28T17:47:10Z
+  Updated: 2026-12-07T15:49:06Z
   Vendor: VALENTINO BAGS
   Product Type: Accessori
   Availability: Available
@@ -2453,7 +2393,37 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/XF9TZjrcM20Ap7aN4744_001.jpg?v=1776186542
     Price: 160,00 € EUR
-[List Continued](https://www.fantasycalzature.com/a/llms-agent/llms.txt?shop=468faf-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU0ODYwNTU5NTkxMywibGFzdF92YWx1ZSI6IjE1NTQ4NjA1NTk1OTEzIn0%3D)
+- [sandali estivi eleganti GU358 Sandalo GOLD&GOLD](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold): Scopri i sandali estivi eleganti GU358, con cinturino alla caviglia e zeppa alta. Comfort e stile per le tue giornate estive!
+  Updated: 2026-11-23T04:17:31Z
+  Vendor: GOLD&GOLD
+  Product Type: Scarpe
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
+  - [Beige / 41](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663948041)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
+    Price: 29,00 € EUR
+  - [Beige / 40](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663980809)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
+    Price: 29,00 € EUR
+  - [Beige / 39](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991664013577)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
+    Price: 29,00 € EUR
+  - [Beige / 38](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663849737)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
+    Price: 29,00 € EUR
+  - [Beige / 37](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663882505)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
+    Price: 29,00 € EUR
+  - [Beige / 36](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold?variant=56991663915273)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iJM8bkBnxF2lcTOz4742_001.jpg?v=1776186543
+    Price: 29,00 € EUR
+[List Continued](https://www.fantasycalzature.com/a/llms-agent/llms.txt?shop=468faf-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU0ODYwNTYyODY4MSwibGFzdF92YWx1ZSI6IjE1NTQ4NjA1NjI4NjgxIn0%3D)
 
 ## Collections
 
@@ -2924,6 +2894,14 @@
     Updated: 2026-12-05T00:04:18Z
     Author: Fantasy
     Tags: calzature, calzature uomini, come scegliere scarpe, moda, scarpe, scarpe donna, scarpe eleganti, scarpe uomo, stili scarpe, tendenze, ultime tendenze scarpe uomo
+  - [Scarpe Donna Must-Have per Ogni Occasione Mondana](https://www.fantasycalzature.com/blogs/calzature/scarpe-donna-must-have-per-ogni-occasione-mondana): Scarpe Donna Must-Have per Ogni Occasione Mondana
+    Updated: 2026-12-08T00:07:28Z
+    Author: Fantasy
+    Tags: calzature, moda, must-have scarpe, ocassion mondane, scarpe, scarpe donna, scarpe uomo, stile elegante scarpe, tendenze calzature donna
+  - [Soluzioni Innovative per Problematiche Frequenti delle Calzature](https://www.fantasycalzature.com/blogs/calzature/soluzioni-innovative-per-problematiche-frequenti-delle-calzature): Soluzioni Innovative per Problematiche Frequenti delle Calzature
+    Updated: 2026-12-12T00:04:02Z
+    Author: Fantasy
+    Tags: calzature, comfort calzature, guida scarpe comode, problemi scarpe, scarpe, scarpe donna, scarpe uomo, soluzioni per talloni doloranti, stili calzature, suole
 - [Accessori Moda](https://www.fantasycalzature.com/blogs/accessori-moda): Esplora le ultime tendenze in fatto di accessori moda: borse, cinture, gioielli e molto altro. Consigli di stile e guide all'acquisto dal team di Fantasy Calzature e Accessori.
   - [Borse Moda Occasioni Trendy: Stili Imperdibili per Te](https://www.fantasycalzature.com/blogs/accessori-moda/borse-moda-ogni-occasione-stili-trendy): Borse Moda Occasioni Trendy: Stili Imperdibili per Te
     Updated: 2026-11-06T11:13:32Z
@@ -3053,6 +3031,10 @@
     Updated: 2026-12-03T00:03:59Z
     Author: Fantasy
     Tags: accessori, accessori moda, borse, borse di design per l’inverno, moda, occhiali, occhiali per il freddo, stili invernali, tendenze autunno
+  - [Accessori di Moda per il 2026: Le Tue Borse e Occhiali da Non Perdere](https://www.fantasycalzature.com/blogs/accessori-moda/accessori-di-moda-per-il-2026-le-tue-borse-e-occhiali-da-non-perdere): Accessori di Moda per il 2026: Le Tue Borse e Occhiali da Non Perdere
+    Updated: 2026-12-10T00:03:54Z
+    Author: Fantasy
+    Tags: accessori, borse, borse estate 2026, moda, moda 2026, occhiali, outfit con occhiali, tendenze accessori
 
 ## Store Pages
 
