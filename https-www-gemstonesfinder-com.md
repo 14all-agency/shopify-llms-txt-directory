@@ -6,7 +6,7 @@
 - Timezone: Asia/Karachi
 - Created At: 2023-07-31T11:42:42Z
 - Contact Email: folkmarketgems@gmail.com
-- Updated At: 2026-12-06T00:58:48.594Z
+- Updated At: 2026-12-13T01:01:55.028Z
 
 ## Products
 
@@ -795,70 +795,70 @@
 ## Collections
 
 - [Amethyst](https://www.gemstonesfinder.com/collections/raw-loose-amethyst-for-): Discover authentic Amethyst gemstones from Brazil, Uruguay & Zambia. Premium rough & cut amethyst stones, healing crystals & birthstone jewelry collection.
-  Updated: 2026-07-14T17:46:03Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 6
 - [Spinels](https://www.gemstonesfinder.com/collections/natural-spinel-stones-for-): Discover premium spinel loose gems & rough stones. August birthstone collection featuring Burmese, Sri Lankan & African spinels. Expert healing stones.
-  Updated: 2026-11-24T17:14:20Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 9
 - [Morganite](https://www.gemstonesfinder.com/collections/morganite-faceted-stones-rough-morganite): Discover authentic Morganite gemstones from Brazil, Madagascar & Afghanistan. Premium rough & cut morganite stones, healing crystals & love stones.
-  Updated: 2026-07-14T17:45:52Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 2
 - [Emeralds](https://www.gemstonesfinder.com/collections/real-emerald-stones): Discover premium emerald loose gems & rough emeralds. May birthstone collection featuring Colombian, Zambian & Brazilian emeralds. Expert healing stones.
-  Updated: 2026-09-30T16:00:59Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 16
 - [Sapphires](https://www.gemstonesfinder.com/collections/raw-cut-sapphire-stones-for-): Discover premium loose sapphires & polished stones. September birthstone collection featuring natural sapphire gems. Expert-curated loose stones for jewelry making.
-  Updated: 2026-08-24T12:18:18Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 27
 - [Opals](https://www.gemstonesfinder.com/collections/natural-opal-stones-for-): Discover authentic Opal gemstones from Ethiopia & Australia. Premium rough opals, cabochons & fire opals. Natural play-of-color specimens collection.
-  Updated: 2026-07-14T17:45:45Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 1
 - [Topaz](https://www.gemstonesfinder.com/collections/raw-topaz-stones-for-): Explore loose topaz gemstones in a range of colors and cuts, including Swiss blue, golden, white, and imperial topaz. This collection includes individual stones, pairs, and multi-stone lots, with sizes and details listed on each product page.
-  Updated: 2026-09-30T16:14:43Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 6
 - [Citrine](https://www.gemstonesfinder.com/collections/raw-cut-citrine-stones): Discover authentic Citrine gemstones from Brazil, Bolivia & Madagascar. Premium rough & cut citrine stones, healing crystals & abundance stones collection.
-  Updated: 2026-07-14T17:45:57Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 2
 - [Tanzanite](https://www.gemstonesfinder.com/collections/raw-faceted-tanzanite-stones-for-): Buy variety of Natural rough Tanzanite stones with our diverse collection of loose stones and rough crystals. Discover the variety of loose Tanzanite with GemstonesFinder.com.
-  Updated: 2026-07-14T18:02:25Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 7
 - [Tourmaline](https://www.gemstonesfinder.com/collections/tourmaline-gemstones): Discover premium tourmaline gemstones in vibrant colors. Raw and loose tourmaline stones for jewelry making. October birthstone collection with authentic gems!
-  Updated: 2026-11-09T10:20:27Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 21
 - [Peridots](https://www.gemstonesfinder.com/collections/peridot-rough-loose-stones): Explore a stunning collection of Peridot stones at GemstonesFinder. Choose from a variety of options including Facet Rough, Lapidary Rough Peridots, Loose Peridots, and Peridot Crystals. Peridot Stone Deals available in bulk with competitive price.  Shop now for high-quality, handpicked Peridots to add a touch of brilliance to your designs.
-  Updated: 2026-11-24T16:51:29Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 13
 - [Garnet](https://www.gemstonesfinder.com/collections/garnet-rough-stones-loose-garnets): Browse loose garnets in green, orange, and red-purple varieties, including tsavorite, spessartite, rhodolite, and rough Mali garnet. Choose from single cut stones, pairs, larger lots, and rough material for lapidary work.
-  Updated: 2026-09-30T16:15:40Z
+  Updated: 2026-12-08T08:02:52Z
   Total Products: 17
 - [Aquamarine](https://www.gemstonesfinder.com/collections/aquamarine-loose-stones-raw-aqua): Discover premium aquamarine loose gems & rough stones. March birthstone collection featuring Brazilian, Pakistani & African aquamarines. Expert healing stones.
-  Updated: 2026-07-14T17:46:07Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 4
 - [Ruby](https://www.gemstonesfinder.com/collections/natural-ruby-stones-collection): Discover premium ruby loose gems & rough rubies. July birthstone collection featuring Burmese, Thai & African rubies. Expert healing stones.
-  Updated: 2026-07-14T17:46:05Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 11
 - [Sphene / Titanite](https://www.gemstonesfinder.com/collections/natural-sphene-for-): Discover authentic Sphene Titanite gemstones from Pakistan, Madagascar & Brazil. Premium rough & cut sphene stones, rare specimens & collector gems.
-  Updated: 2026-11-24T16:54:38Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 3
 - [Facet Rough Gemstones Deals for Gems Cutters / Lapidary Artists](https://www.gemstonesfinder.com/collections/facet-rough-gemstones-deals-for-gems-cutters-lapidary-artists): Experience the art of lapidary and faceting with our facet rough gemstone deals designed for gems cutters and lapidary artists. Source the best quality rough gems and facet them into extraordinary creations.
-  Updated: 2026-11-26T10:21:31Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 9
 - [Gemstone Accessories](https://www.gemstonesfinder.com/collections/gemstone-accessories): Find all types of natural gemstone accessories here at a very reasonable prices.
-  Updated: 2026-06-03T22:30:46Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 1
 - [Loose Gemstones](https://www.gemstonesfinder.com/collections/loose-gemstones-for-): Explore Natural loose cut gemstones, birthstones, colored stones for jewelry making. Natural emeralds, rubies, sapphires & more.  quality, competitive prices, fast shipping.
-  Updated: 2026-11-27T11:11:52Z
+  Updated: 2026-12-08T11:16:30Z
   Total Products: 134
 - [New Arrival Gems](https://www.gemstonesfinder.com/collections/new-arrivals-gemstones): Shop our latest gemstone arrivals! Discover rare precious stones, healing crystals & natural gems.  authentic with free shipping over $50.
-  Updated: 2026-11-27T11:11:52Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 86
 - [Apatite](https://www.gemstonesfinder.com/collections/buy-apatite-gemstones): Shop premium Apatite gemstones at Gemstones Finder. Natural blue & green crystals, healing stones, jewelry grade specimens. Expert curation, fast shipping, satisfaction .
-  Updated: 2026-08-24T12:35:12Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 4
 - [Lapis Lazulli](https://www.gemstonesfinder.com/collections/buy-lapis-lazulli-wholesale): Discover authentic Lapis Lazuli stones wholesale. Premium quality crystals, healing stones & gemstones. Fast shipping, bulk pricing available.
-  Updated: 2026-08-24T12:34:18Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 3
 - [Loose Precious Stones](https://www.gemstonesfinder.com/collections/loose-precious-stones): Shop loose gemstones in a variety of colors, shapes, and sizes, from individual sapphires and emeralds to mixed stone lots. Browse each listing for its cut, carat weight, and stated origin where provided.
-  Updated: 2026-11-27T11:11:52Z
+  Updated: 2026-12-08T08:02:53Z
   Total Products: 72
 
 ## Blogs
@@ -1059,7 +1059,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.gemstonesfinder.com/policies/privacy-policy)
-  Updated: 2026-10-29T16:44:09Z
+  Updated: 2026-12-08T19:11:52Z
 - [Shipping Policy](https://www.gemstonesfinder.com/policies/shipping-policy)
   Updated: 2023-08-03T22:19:25Z
 - [Refund Policy](https://www.gemstonesfinder.com/policies/refund-policy)
