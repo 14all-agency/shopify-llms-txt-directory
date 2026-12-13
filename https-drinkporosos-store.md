@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-01-15T16:17:41Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-06T01:02:23.062Z
+- Updated At: 2026-12-13T01:14:02.701Z
 
 ## Products
 
@@ -66,7 +66,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/8926/6901/files/BlackBearBeanie.png?v=1708712268
   Price: $35.00 USD
 - [Logo Black Zip Hoodie](https://drinkporosos.store/products/por-osos-black-zip-hoodie): Pre-shrunk, regular fit, mid-weight zip hoodie with these features: Kangaroo pocket Lined hood Tonal shoestring drawcord Metal zip Hem & cuff ribbing Made of 80% cotton 20% recycled polyester anti-pill fleece Size Body Length (in) Chest Width (in) S 28 1/4 20 1/2 M 29 1/4 21 3/4 L 30 1/4 22 3/4 XL 31 1/4 24 2XL 32 1/4 25 1/4 3XL 33 1/4 26 1/4
-  Updated: 2026-11-27T15:29:37Z
+  Updated: 2026-12-06T12:49:51Z
   Vendor: Por Osos
   Product Type: Hoodie
   Availability: Available
@@ -114,7 +114,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Double Osos Hat - Black](https://drinkporosos.store/products/double-osos-black-hat): New Era 2.0: with an increased crown depth and a flatter-sitting bill. Size L/XL, ranging from 7" to 7 3/4"! 100% polyester High-profile Structured Snapback closure
-  Updated: 2026-12-02T22:42:02Z
+  Updated: 2026-12-09T22:27:06Z
   Vendor: Por Osos
   Product Type: Hat
   Availability: Available
@@ -166,7 +166,7 @@
     Availability: Available
     Price: $80.00 USD
 - [Double Osos Hat - Maroon/Gold](https://drinkporosos.store/products/tallahassee-osos-hat): Double Osos Hat in black with maroon and gold embroidery on front and side. One size fits most 80/20 acrylic/wool Structured, six-panel, high-profile Flat bill, sewn eyelets, snapback closure
-  Updated: 2026-12-03T01:32:45Z
+  Updated: 2026-12-07T20:47:07Z
   Vendor: Por Osos
   Product Type: Hat
   Availability: Available
@@ -214,16 +214,16 @@
 ## Collections
 
 - [Featured Products](https://drinkporosos.store/collections/frontpage)
-  Updated: 2026-12-05T12:20:47Z
+  Updated: 2026-12-10T12:22:39Z
   Total Products: 39
 - [Apparel](https://drinkporosos.store/collections/apparel)
   Updated: 2026-12-05T12:20:47Z
   Total Products: 22
 - [Accessories](https://drinkporosos.store/collections/accessories)
-  Updated: 2026-12-02T12:20:47Z
+  Updated: 2026-12-10T12:22:39Z
   Total Products: 17
 - [Hats](https://drinkporosos.store/collections/hats)
-  Updated: 2026-12-02T12:20:47Z
+  Updated: 2026-12-10T12:22:39Z
   Total Products: 13
 - [Music](https://drinkporosos.store/collections/music)
   Updated: 2026-07-08T21:44:42Z
@@ -244,8 +244,8 @@
   Updated: 2026-11-25T12:17:18Z
   Total Products: 4
 - [ALL](https://drinkporosos.store/collections/all)
-  Updated: 2026-12-05T12:20:47Z
-  Total Products: 13
+  Updated: 2026-12-10T22:18:43Z
+  Total Products: 12
 - [Just Added](https://drinkporosos.store/collections/just-added)
   Updated: 2026-11-28T12:19:41Z
   Total Products: 2
@@ -259,13 +259,13 @@
   Updated: 2026-07-30T19:25:53Z
   Total Products: 2
 - [Tallahassee Merch](https://drinkporosos.store/collections/tallahassee-merch)
-  Updated: 2026-11-28T12:19:41Z
+  Updated: 2026-12-08T12:19:04Z
   Total Products: 3
 - [UPSELL](https://drinkporosos.store/collections/upsell)
   Updated: 2026-09-11T11:17:00Z
   Total Products: 5
 - [POR OSOS PALOOZA](https://drinkporosos.store/collections/por-osos-palooza)
-  Updated: 2026-12-05T12:20:47Z
+  Updated: 2026-12-10T12:22:39Z
   Total Products: 21
 
 ## Store Pages
@@ -292,7 +292,7 @@
 - [Shipping Policy](https://drinkporosos.store/policies/shipping-policy)
   Updated: 2024-02-20T22:25:53Z
 - [Refund Policy](https://drinkporosos.store/policies/refund-policy)
-  Updated: 2026-06-19T00:20:21Z
+  Updated: 2026-12-10T22:45:08Z
 - [Terms of Service](https://drinkporosos.store/policies/terms-of-service)
   Updated: 2024-02-20T22:25:53Z
 - [Contact Information](https://drinkporosos.store/policies/contact-information)
