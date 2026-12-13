@@ -6,12 +6,12 @@
 - Timezone: America/Detroit
 - Created At: 2026-12-05T07:49:22Z
 - Contact Email: marco.brown@marcorpinc.com
-- Updated At: 2026-12-05T23:44:39.953Z
+- Updated At: 2026-12-13T00:16:30.584Z
 
 ## Products
 
 - [Unisex classic tee](https://deadsnowman.store/products/unisex-classic-tee): The 100% cotton unisex classic tee will help you land a more structured look. It sits nicely, maintains sharp lines around the edges, and goes perfectly with layered streetwear outfits. Plus, it's extra trendy now! • 100% cotton • Sport Grey is 90% cotton, 10% polyester • Ash Grey is 99% cotton, 1% polyester • Heather colors are 50% cotton, 50% polyester • Fabric weight: 5.0–5.3 oz/yd² (170-180 g/m²) • Open-end yarn • Tubular fabric • Taped neck and shoulders • Double seam at sleeves and bottom hem • Blank product sourced from Honduras, Nicaragua, Haiti, Dominican Republic, Bangladesh, Mexico Disclaimers: • Due to the fabric properties, the White color variant may appear off-white rather than bright white. • Dark color speckles throughout the fabric are expected for the color Natural.
-  Updated: 2026-12-05T23:11:47Z
+  Updated: 2026-12-07T12:13:34Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -49,7 +49,7 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/unisex-classic-tee-maroon-front-and-back-6b13c99c18406.jpg?v=1796458925
     Price: $19.18 USD
 - [Women’s crop top](https://deadsnowman.store/products/women-s-crop-top): This crop top is made of 100% combed cotton, which makes the shirt extremely soft and more durable than regular cotton shirts. The relaxed fit and dropped shoulders ensure comfortable wear, while the cropped length makes it perfect for spring and summer. • 100% combed cotton • Heather colors are 15% viscose and 85% cotton • Fabric weight: 5.3 oz/yd² (180 g/m²) • Relaxed fit • Cropped length • Ribbed crew neck • Dropped shoulders • Side-seamed construction • Shoulder-to-shoulder taping • Double-needle hems • Preshrunk • Blank product sourced from Bangladesh
-  Updated: 2026-12-05T23:11:50Z
+  Updated: 2026-12-07T13:28:56Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -79,7 +79,7 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/womens-crop-top-black-front-6b13ca1171a3c.jpg?v=1796459042
     Price: $17.33 USD
 - [Unisex Hoodie](https://deadsnowman.store/products/unisex-hoodie): Who knew that the softest hoodie you'll ever own comes with such a cool design. You won't regret buying this classic streetwear piece of apparel with a convenient pouch pocket and warm hood for chilly evenings. • 100% cotton face • 65% ring-spun cotton, 35% polyester • Front pouch pocket • Self-fabric patch on the back • Matching flat drawstrings • 3-panel hood • Blank product sourced from Pakistan Disclaimer: This hoodie runs small. For the perfect fit, we recommend ordering one size larger than your usual size.
-  Updated: 2026-12-05T23:11:53Z
+  Updated: 2026-12-06T00:50:13Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -117,14 +117,14 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/unisex-premium-pullover-hoodie-black-front-6b13ca600982d.jpg?v=1796459136
     Price: $37.22 USD
 - [Trucker Cap](https://deadsnowman.store/products/trucker-cap): Classic trucker cap style with a cool fabric blend. • 47% cotton, 28% nylon, 25% polyester • Structured, five-panel, high profile • Flat bill • Snapback closure • Head circumference: 21⅝″–23⅝″ (53.3 cm–60 cm) • Blank product sourced from Vietnam or Bangladesh
-  Updated: 2026-12-05T23:11:50Z
+  Updated: 2026-12-06T00:50:11Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/5-panel-trucker-cap-black-white-front-6b13cacc3209a.jpg?v=1796459229
   Price: $15.68 USD
 - [Unisex Joggers](https://deadsnowman.store/products/unisex-joggers): Get ready for that 10K run or take it slow in your backyard—these joggers are sure to make you feel comfortable either way. • 60% cotton, 40% polyester pre-shrunk fleece • Fabric weight: 7.2 oz/yd² (244 g/m²) • Tapered fit • Lower rise on the front, longer rise on the backside • 1×1 rib cuffs with spandex for stretch and recovery • Elastic waistband with external drawcord • Contrast color drawcord and side pockets (all body colors include charcoal gray contrast detailing except black heather, which has black) • Pilling-resistant • Blank product sourced from El Salvador or Honduras
-  Updated: 2026-12-05T23:11:55Z
+  Updated: 2026-12-06T00:50:09Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -150,7 +150,7 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/unisex-joggers-j.-navy-left-front-6b13cb5c940c9.jpg?v=1796459371
     Price: $28.62 USD
 - [Men’s windbreaker](https://deadsnowman.store/products/men-s-windbreaker): This lightweight windbreaker ensures maximum comfort on windy, rainy, and sunny days, thanks to the water-resistant fabric and breathable mesh lining. The windbreaker has an effortless look that will fit different styles and can be easily layered with long and short sleeve shirts. • 100% polyester • Fabric weight: 2.21 oz/yd² (75 g/m²) • Lightweight, water-resistant fabric • Breathable mesh lining, reduces static • Regular fit • Elastic cuffs • Hood and side pockets • Zippable front • Blank product sourced from China
-  Updated: 2026-12-05T23:11:47Z
+  Updated: 2026-12-07T13:08:13Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -184,14 +184,14 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/all-over-print-mens-windbreaker-black-front-6b13cddec78b1.jpg?v=1796460018
     Price: $49.27 USD
 - [Embroidered Tactical Patches](https://deadsnowman.store/products/embroidered-tactical-patches): Give your worn-in clothes a second life or create bold designs that represent you or your brand. The hook-and-loop backing attachment ensures a secure hold while allowing effortless customization whenever you want. • Twill fabric (26% cotton, 74% polyester) • Hook-and-loop backing for easy attach-and-remove use • Attachment option: hook-and-loop backing – ideal for reusable, interchangeable patches without ironing or sewing • Blank product sourced from China
-  Updated: 2026-12-05T23:11:47Z
+  Updated: 2026-12-06T00:50:07Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/embroidered-tactical-patches-black-rectangle-3.5x2.25-front-6b13cef55d5dc.jpg?v=1796460292
   Price: $9.35 USD
 - [Can cooler](https://deadsnowman.store/products/can-cooler): Add a personal touch to your sipping sessions! This dual-side can cooler comes in two sizes to fit your regular and slim cans. Crafted from high-grade synthetic rubber, it keeps your drinks cool and your hands warm. • Made from neoprene • Waterproof • Dual-size customization • Ribbed seams • Regular 5″ × 4″ (12 × 10 cm), or slim 6.5″ × 3.2″ (17 × 8 cm) • Spot clean as needed • Blank product sourced from China and printed in the US This product is made on demand. No minimums.
-  Updated: 2026-12-05T23:11:47Z
+  Updated: 2026-12-07T12:45:17Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -211,8 +211,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/pom-pom-knit-cap-black-front-6b13e61094779.jpg?v=1796466206
   Price: $15.95 USD
-- [Under Armour® Backpack](https://deadsnowman.store/products/under-armour®-backpack): Your go-to backpack for work, workouts, and everything in between. Water-resistant with a soft-lined laptop sleeve, expandable storage, and a balanced strap system for all-day comfort. • 93% polyester, 7% nylon • Highly water-resistant and stain-resistant UA Storm fabric • Dimensions: H 20.1″ (51.1 cm), W 12.6″ (32 cm), D 6.6″ (16.8 cm) • Capacity: 7.24 gal. (27.4 l) • LEVELED™ strap system for an even weight distribution • Soft-lined laptop pocket that fits a 16″ laptop • Side water bottle pocket that fits a 32 oz. bottle • Secure zip front pockets • Blank product sourced from Cambodia
-  Updated: 2026-12-05T23:11:51Z
+- [Under Armour® Backpack](https://deadsnowman.store/products/under-armour-backpack): Your go-to backpack for work, workouts, and everything in between. Water-resistant with a soft-lined laptop sleeve, expandable storage, and a balanced strap system for all-day comfort. • 93% polyester, 7% nylon • Highly water-resistant and stain-resistant UA Storm fabric • Dimensions: H 20.1″ (51.1 cm), W 12.6″ (32 cm), D 6.6″ (16.8 cm) • Capacity: 7.24 gal. (27.4 l) • LEVELED™ strap system for an even weight distribution • Soft-lined laptop pocket that fits a 16″ laptop • Side water bottle pocket that fits a 32 oz. bottle • Secure zip front pockets • Blank product sourced from Cambodia
+  Updated: 2026-12-06T05:47:56Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -261,7 +261,7 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/mens-slides-black-front-6b13e9d058f91.jpg?v=1796467174
     Price: $36.47 USD
 - [Heavyweight letterman jacket](https://deadsnowman.store/products/heavyweight-letterman-jacket): Channel a timeless varsity look with this heavyweight letterman jacket. Designed for cooler days, it combines a structured feel with a soft interior that keeps you comfortable on the go. The contrast sleeves and classic snap buttons make it easy to style for everyday wear. · Cotton-poly blend with a soft cotton-faced exterior · Medium-heavy fabric: 9.73 oz./yd.² (330 g/m²) · Regular fit for easy layering · Brushed fleece interior for added warmth · Contrast sleeves and snap button front · Ribbed collar, cuffs, and waistband · Sewn-in label · Blank product sourced from Pakistan
-  Updated: 2026-12-05T23:11:47Z
+  Updated: 2026-12-07T13:25:19Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -291,7 +291,7 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/unisex-heavyweight-letterman-jacket-jet-black-fire-red-front-6b13ea9b0e301.jpg?v=1796467367
     Price: $67.80 USD
 - [Tapered stainless steel tumbler](https://deadsnowman.store/products/tapered-stainless-steel-tumbler): Stay sippin’ in style. This 20-oz stainless steel tumbler keeps your drinks hot or cold on the go with a sleek, glossy finish and a spill-resistant lid. Perfect for daily commutes, workouts, or cozy mornings. • Tapered stainless steel body • Transparent press-in plastic lid • Capacity: 20 oz (600 ml) • Height: 6.77″ (17.20 cm) • Diameter: 2.83″–3.39″ (7.20 cm–8.60 cm) • Weight: 11.04 oz (313 g) • Double-walled vacuum seal insulation • Glossy finish • Dishwasher-safe • Blank product sourced from China
-  Updated: 2026-12-05T23:11:50Z
+  Updated: 2026-12-07T16:37:49Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2151,7 +2151,7 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/calvin-and-hobbes-faces-contour-unisex-hoodie-art-o-rama-shop-bill-watterson-calvin-calvin-hobbes-cute-288.png?v=1796469705
     Price: $50.82 USD
 - [Van Gogh Five Sunflowers 1888, artwork t-shirt](https://deadsnowman.store/products/van-gogh-five-sunflowers-1888-artwork-t-shirt): This amazing tee has one of the greatest masterpieces created by Vincent Van Gogh. He began painting Sunflowers in late summer 1888 and continued into the following year. One went to decorate his friend Paul Gauguin's bedroom. The paintings show sunflowers in all stages of life, from full bloom to withering. They were considered innovative for their use of the yellow spectrum, partly because newly invented pigments made new colors possible. Our super soft and smooth jersey t shirt fits like a well-loved favorite. Main features include: • 4.3 oz/yd • 100% Combed Ring Spun Cotton (Htr 10% Poly)• Preshrunk jersey knit Fabric 32/1• Side-Seamed• Shoulder-to-shoulder tape and seamed collar• Double-needle sleeve and bottom hems• Youth sizes in 5 oz heavyweight cotton• WRAP & FLA : Ethical & Fair
-  Updated: 2026-12-05T23:12:58Z
+  Updated: 2026-12-07T13:34:03Z
   Vendor: Art-O-Rama Shop
   Product Type: T-Shirt
   Availability: Available
@@ -2566,8 +2566,8 @@
 
 ## Collections
 
-- [Home page](https://deadsnowman.store/collections/frontpage)
-  Updated: 2026-12-05T23:11:54Z
+- [Home page](https://deadsnowman.store/collections/home-page)
+  Updated: 2026-12-06T05:47:55Z
   Total Products: 1
 - [Outerwear](https://deadsnowman.store/collections/outerwear)
   Updated: 2026-12-05T23:11:54Z
@@ -2579,23 +2579,26 @@
   Updated: 2026-12-05T23:11:54Z
   Total Products: 1
 - [Joggers and jeans](https://deadsnowman.store/collections/joggers-and-jeans)
-  Updated: 2026-12-05T23:11:54Z
-  Total Products: 1
+  Updated: 2026-12-06T02:00:13Z
+  Total Products: 2
 - [Shirts](https://deadsnowman.store/collections/shirts)
   Updated: 2026-12-05T23:11:54Z
   Total Products: 18
+- [Backpacks](https://deadsnowman.store/collections/backpacks)
+  Updated: 2026-12-06T08:49:29Z
+  Total Products: 2
 
 ## Store Pages
 
 - [Contact](https://deadsnowman.store/pages/contact)
   Updated: 2026-12-05T23:11:57Z
-- [Your Privacy Choices](https://deadsnowman.store/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
-  Updated: 2026-12-05T23:11:57Z
+- [Your Privacy Choices](https://deadsnowman.store/pages/your-privacy-choices): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
+  Updated: 2026-12-06T05:47:56Z
 
 ## Policies
 
 - [Privacy Policy](https://deadsnowman.store/policies/privacy-policy)
-  Updated: 2026-12-05T07:49:31Z
+  Updated: 2026-12-12T06:01:35Z
 
 ## Optional
 
