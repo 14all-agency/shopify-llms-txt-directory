@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-05-02T20:36:05Z
 - Contact Email: deniz@sammelsucht-shop.de
-- Updated At: 2026-12-06T00:34:55.452Z
+- Updated At: 2026-12-13T00:37:14.863Z
 
 ## Products
 
@@ -688,7 +688,7 @@
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_4205b87d-bb1e-493c-b35f-6c017a3e810b.jpg?v=1779992653
   Price: 3,49 € EUR
 - [Kecleon SSP 213 Stürmische Funken kaufen | Sammelsucht](https://sammelsucht-shop.de/products/kecleon-ssp-213-sturmische-funken-pokemon-karte-deutsch-near-mint): Kecleon SSP 213 Stürmische Funken (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-09-24T06:33:57Z
+  Updated: 2026-12-06T13:41:41Z
   Vendor: Sammelsucht
   Product Type: Sammelkarte
   Availability: Available
@@ -757,27 +757,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_002_ed564ef1-56b6-4aad-b3b4-b155bd6eaab7.jpg?v=1792230568
   Price: 3,99 € EUR
-- [Pokusan VMAX 073/072 Secret Rare Glänzendes Schicksal kaufen | Sammelsucht](https://sammelsucht-shop.de/products/pokusan-vmax-073-072-secret-rare-glanzendes-schicksal-de-nm-pokemon): Pokusan VMAX 073/072 Secret Rare Glänzendes Schicksal (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-09-24T06:35:23Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_886cb334-4cf8-43d9-8938-90f5247bba94.jpg?v=1779992735
-  Price: 2,99 € EUR
-- [Farigiraf ex TEF 194 Gewalten der Zeit Pokémon Karte Deutsch Ne kaufen | Sammelsucht](https://sammelsucht-shop.de/products/farigiraf-ex-tef-194-gewalten-der-zeit-pokemon-karte-deutsch-ne): Farigiraf ex TEF 194 Gewalten der Zeit Pokémon Karte Deutsch Ne (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-09-24T06:35:23Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_13032dfa-66cc-49de-8660-9b43cabca7a4.jpg?v=1779992739
-  Price: 3,49 € EUR
-- [Machomei VMAX ASR 073 Astralglanz kaufen | Sammelsucht](https://sammelsucht-shop.de/products/machomei-vmax-asr-073-astralglanz-pokemon-karte-deutsch-near-mint): Machomei VMAX ASR 073 Astralglanz (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-09-24T06:35:23Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_038_c1ccec43-82f9-4563-b3d3-48698f317731.jpg?v=1789596120
-  Price: 4,49 € EUR
 - [Skarabaks PAL 215 Entwicklungen in Paldea kaufen | Sammelsucht](https://sammelsucht-shop.de/products/skarabaks-pal-215-entwicklungen-in-paldea-pokemon-karte-deutsch-near-mint): Skarabaks PAL 215 Entwicklungen in Paldea (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-09-24T06:35:24Z
   Vendor: Sammelsucht
@@ -785,13 +764,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_8a4cf530-3127-4c37-b86e-5bfceeb51cf5.jpg?v=1779992744
   Price: 5,49 € EUR
-- [Botogel 152/132 Illustration Rare Mega-Entwicklung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/botogel-152-132-illustration-rare-mega-entwicklung-de-nm-pokemon): Botogel 152/132 Illustration Rare Mega-Entwicklung (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-10-31T12:34:16Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_70ff1784-3c5f-42e9-9c1c-4a774521c22a.jpg?v=1779992750
-  Price: 4,49 € EUR
 - [Ciphermaniacs Decodierung 198/162 Ultra Rare Gewalten der Zeit kaufen | Sammelsucht](https://sammelsucht-shop.de/products/ciphermaniacs-decodierung-198-162-ultra-rare-gewalten-der-zeit-de-nm-pokemon): Ciphermaniacs Decodierung 198/162 Ultra Rare Gewalten der Zeit (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-09-24T06:35:24Z
   Vendor: Sammelsucht
@@ -820,13 +792,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0813e9c8-d3ca-497f-80a3-88121df5984c.jpg?v=1779992778
   Price: 2,99 € EUR
-- [Raffel PAF 205/091 Shiny Rare Paldeas Schicksale kaufen | Sammelsucht](https://sammelsucht-shop.de/products/raffel-205-091-shiny-rare-paldeas-schicksale-de-nm-pokemon): Raffel PAF 205/091 Shiny Rare Paldeas Schicksale (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
-  Updated: 2026-10-12T23:01:17Z
-  Vendor: Sammelsucht
-  Product Type: Sammelkarte
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_3582d9d9-6062-481b-b2d0-3d823f12cd9c.jpg?v=1779992781
-  Price: 3,99 € EUR
 - [Togedemaru 104/094 Illustration Rare Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/togedemaru-104-094-illustration-rare-fatale-flammen-de-nm-pokemon): Togedemaru 104/094 Illustration Rare Fatale Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-11-22T22:56:50Z
   Vendor: Sammelsucht
