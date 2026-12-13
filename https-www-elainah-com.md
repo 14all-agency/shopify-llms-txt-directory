@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2023-08-11T06:40:32Z
 - Contact Email: aldistributionmcr@gmail.com
-- Updated At: 2026-12-06T00:55:44.176Z
+- Updated At: 2026-12-13T00:59:29.218Z
 
 ## Products
 
 - [Women's Black Frill Pleated Cotton Mini Dress | Elaina Fashion](https://www.elainah.com/products/long-sleeve-frill-dress): Elaina Fashion's black frill pleated mini dress is crafted from 100% cotton for a breathable, comfortable fit. Features 3/4 puff sleeves and a smocked design.
-  Updated: 2026-11-27T16:06:53Z
+  Updated: 2026-12-08T19:30:05Z
   Vendor: ElainaUK
   Product Type: mini dress
   Availability: Available
@@ -29,7 +29,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/BRAD-5565.jpg?v=1744275844
     Price: £17.99 GBP
   - [18 / Black / 100% Cotton](https://www.elainah.com/products/long-sleeve-frill-dress?variant=55326948327807)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/BRAD-5565.jpg?v=1744275844
     Price: £17.99 GBP
   - [20 / Black / 100% Cotton](https://www.elainah.com/products/long-sleeve-frill-dress?variant=55326948360575)
@@ -148,7 +148,7 @@
     Availability: Available
     Price: £16.99 GBP
 - [Women's Pink Open Crochet Knit Jumper | Elaina Fashion](https://www.elainah.com/products/open-knit-jumper): Elaina Fashion Women's Pink Open Crochet Knit Jumper features a long sleeve cut-out design and V-neck in a soft 50% cotton and 50% acrylic blend.
-  Updated: 2026-12-02T22:57:56Z
+  Updated: 2026-12-07T16:15:56Z
   Vendor: ElainaUK
   Product Type: Top
   Availability: Available
@@ -194,7 +194,7 @@
     Availability: Available
     Price: £16.99 GBP
 - [Women's Pink Satin Pyjama Sleepwear Set with Pockets | Elaina Fashion](https://www.elainah.com/products/pink-satin-pj-set): Elegant Women's Pink Satin Pyjama Sleepwear Set from Elaina Fashion. Features soft polyester fabric, long sleeves, and pockets for luxurious comfort.
-  Updated: 2026-11-30T18:31:51Z
+  Updated: 2026-12-08T17:35:36Z
   Vendor: ElainaUK
   Product Type: Loungewear
   Availability: Available
@@ -246,7 +246,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/IMG-20230914-WA0153.jpg?v=1744275886
     Price: £22.99 GBP
 - [Women's T-Shirt and Shorts Pyjama Set | Elaina Fashion](https://www.elainah.com/products/t-shirt-and-shorts-pj-set): Experience comfort with the Elaina Fashion Women's T-Shirt and Shorts Pyjama Set, featuring a soft, breathable viscose blend for sleepwear and lounging.
-  Updated: 2026-12-02T00:29:36Z
+  Updated: 2026-12-10T00:53:40Z
   Vendor: ElainaUK
   Product Type: Loungewear
   Availability: Available
@@ -310,13 +310,13 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/IMG-20230914-WA0139.jpg?v=1744275903
     Price: £24.99 GBP
 - [Women's Beige Plain Longline Cardigan with Side Slits | Elaina Fashion](https://www.elainah.com/products/long-cardigan-for-women): Stay cozy in the Elaina Fashion beige longline cardigan, featuring side slits, front pockets, and a soft polyester-elastane blend for seasonal layering.
-  Updated: 2026-10-30T17:26:13Z
+  Updated: 2026-12-10T17:10:57Z
   Vendor: ElainaUK
   Product Type: Jumper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/Long-Cardigan-for-Women-1.webp?v=1744275904
   - [8 / 95% polyester, 5% Elastane / Beige](https://www.elainah.com/products/long-cardigan-for-women?variant=46999343595831)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/Long-Cardigan-for-Women-1.webp?v=1744275904
     Price: £22.49 GBP
   - [10 / 95% polyester, 5% Elastane / Beige](https://www.elainah.com/products/long-cardigan-for-women?variant=55104763593087)
@@ -362,7 +362,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/BRAD-5590.jpg?v=1744275918
     Price: £24.99 GBP
 - [Women's Coral Red Floral Ruffle Mini Dress | Elaina Fashion](https://www.elainah.com/products/red-floral-mini-dress): This Elaina Fashion coral red floral mini dress features long sleeves, a front tie knot, and layered ruffles for a chic, flowy look perfect for parties.
-  Updated: 2026-11-29T15:41:37Z
+  Updated: 2026-12-09T13:36:28Z
   Vendor: ElainaUK
   Product Type: mini dress
   Availability: Available
@@ -384,7 +384,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/BRAD-5585.jpg?v=1744275924
     Price: £19.99 GBP
 - [Women's Front Zip Mock Neck Mini Bodycon Dress | Elaina Fashion](https://www.elainah.com/products/bodycon-zip-bandage-dress): The Elaina Fashion mock neck bodycon dress features a front full zip, long sleeves, and a slim fit in black or royal blue. Ideal for parties and cocktails.
-  Updated: 2026-12-05T22:45:42Z
+  Updated: 2026-12-10T16:07:46Z
   Vendor: ElainaUK
   Product Type: mini dress
   Availability: Available
@@ -469,7 +469,7 @@
     Availability: Not Available
     Price: £24.99 GBP
 - [Women's White Drop Shoulder Balloon Sleeve Blouse | Elaina Fashion](https://www.elainah.com/products/sleeve-blouse): Elaina Fashion white collar shirt features drop shoulder balloon sleeves, smock cuffs, and a loose fit. Crafted from breathable 100% polyester.
-  Updated: 2026-11-22T18:37:40Z
+  Updated: 2026-12-10T19:55:55Z
   Vendor: Elaina Fashion
   Product Type: Top
   Availability: Available
@@ -896,7 +896,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/BRADFORD-2523.jpg?v=1744276149
     Price: £22.99 GBP
 - [Women's Black Floral A-Line Cocktail Mini Dress | Elaina Fashion](https://www.elainah.com/products/all-over-floral-mini-dress): An elegant black floral print A-line mini dress by Elaina Fashion. Features puffed long sleeves, a pleated waist, and soft, lightweight fabric.
-  Updated: 2026-11-27T17:06:42Z
+  Updated: 2026-12-09T13:36:31Z
   Vendor: ElainaUK
   Product Type: mini dress
   Availability: Available
@@ -1087,7 +1087,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-5224.jpg?v=1744276220
     Price: £18.99 GBP
 - [Women's Full Sleeve Printed Nightwear Set | Elaina Fashion](https://www.elainah.com/products/shirt-pyjama-set): Elaina Fashion Women's Full Sleeve Printed T-Shirt and Long Pants Nightwear Set. Super soft 2-piece sleepwear featuring a round neck and striped pants.
-  Updated: 2026-12-05T22:05:36Z
+  Updated: 2026-12-12T19:29:46Z
   Vendor: Elaina Fashion
   Product Type: Loungewear
   Availability: Available
@@ -1135,7 +1135,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/Puff-Sleeve-Bodysuit-3.png?v=1744276236
     Price: £19.99 GBP
 - [Women's White Satin Pajama Sleepwear Set | Elaina Fashion](https://www.elainah.com/products/white-satin-pj-set): Experience luxury with the Elaina Fashion Women's White Satin Pajama Sleepwear Set, featuring soft breathable polyester, long sleeves, and chest pockets.
-  Updated: 2026-12-05T21:33:41Z
+  Updated: 2026-12-12T19:03:57Z
   Vendor: Elaina Fashion
   Product Type: Loungewear
   Availability: Available
@@ -1205,7 +1205,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-7882.jpg?v=1744276278
     Price: £25.99 GBP
 - [Women's Coral Pyjama Sleepwear Set | Elaina Fashion](https://www.elainah.com/products/pj-short-set): Elaina Fashion coral pyjama set for women. Made from soft, breathable polyester and elastane with a button-down shirt and elastic waist shorts.
-  Updated: 2026-12-04T12:51:38Z
+  Updated: 2026-12-10T09:14:47Z
   Vendor: Elaina Fashion
   Product Type: Loungewear
   Availability: Available
@@ -1227,7 +1227,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-6724.jpg?v=1744276298
     Price: £24.99 GBP
 - [Women's V-Neck Floral Mini Swing Dress | Elaina Fashion](https://www.elainah.com/products/floral-mini-dress): The Elaina Fashion Women's V-Neck Floral Mini Swing Dress features 3/4 flowy sleeves and ruffles, crafted from soft 100% polyester for comfort and style.
-  Updated: 2026-10-30T18:15:13Z
+  Updated: 2026-12-06T18:49:45Z
   Vendor: Elaina Fashion
   Product Type: mini dress
   Availability: Available
@@ -1283,7 +1283,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/Pu-Tassel-Jackets-4_1cb95c13-9b99-4519-bd81-f3f2052aec02.webp?v=1744276321
     Price: £45.99 GBP
 - [Women's High Waisted Loose Ripped Straight Jeans | Elaina Fashion](https://www.elainah.com/products/frayed-denim-jeans): Elaina Fashion Women's High Waisted Loose Ripped Straight Jeans feature a relaxed fit and soft, stretchy cotton denim for comfort and streetwear style.
-  Updated: 2026-11-15T19:18:08Z
+  Updated: 2026-12-09T13:51:18Z
   Vendor: Elaina Fashion
   Product Type: Jeans
   Availability: Available
@@ -1622,7 +1622,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE--11-28_am_3.jpg?v=1744276466
     Price: £15.99 GBP
 - [Women's Black Borg Contrast Windbreaker Jacket | Elaina Fashion](https://www.elainah.com/products/borg-contrast-nylon-windbreaker): Stay warm and elegant with the Elaina Fashion Women's Black Windbreaker Jacket, featuring a Borg contrast collar and lightweight polyester-acrylic blend.
-  Updated: 2026-11-23T19:42:07Z
+  Updated: 2026-12-06T22:03:56Z
   Vendor: Elaina Fashion
   Product Type: jacket
   Availability: Available
@@ -1724,7 +1724,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-2050.jpg?v=1744276488
     Price: £26.99 GBP
 - [Women's Black Rhinestone Sheer Button Down Blouse | Elaina Fashion](https://www.elainah.com/products/rhinestone-embellished-long-sleeve-shirt): Elegant black sheer blouse from Elaina Fashion featuring rhinestone embellished long sleeves and a button-down collar. Crafted from breathable polyester.
-  Updated: 2026-10-30T16:39:40Z
+  Updated: 2026-12-06T09:13:45Z
   Vendor: Elaina Fashion
   Product Type: Top
   Availability: Available
@@ -2089,7 +2089,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-2004.jpg?v=1744276571
     Price: £27.99 GBP
 - [PU Faux Leather Oversized Dad Blazer - Black | Elaina Fashion](https://www.elainah.com/products/pu-jacket): Elevate your autumn attire with the Elaina Fashion oversized dad blazer. This black PU faux leather jacket features a button front for a retro streetwear look.
-  Updated: 2026-11-29T09:34:17Z
+  Updated: 2026-12-09T13:51:29Z
   Vendor: Elaina Fashion
   Product Type: Coat
   Availability: Available
@@ -2283,7 +2283,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ElainaFashionMint2.jpg?v=1744276586
     Price: £18.99 GBP
 - [Women's High Waist Skinny Fit Cropped Capri Jeggings | Elaina Fashion](https://www.elainah.com/products/womens-high-waist-skinny-fit-stretch-capri-jeans-denim-jeggings-with-elasticated-waist-casual-summer-trousers-three-quarter-calf-3-4-length-pull-on-cut-off): Elaina Fashion high waist skinny fit cropped Capri jeggings in orange peel. Stretchable denim design with a pull-on elasticated waist for summer comfort.
-  Updated: 2026-10-31T09:35:49Z
+  Updated: 2026-12-06T23:18:15Z
   Vendor: Elaina Fashion
   Product Type: Leggings
   Availability: Available
@@ -2707,7 +2707,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ElainaFashiongrey1.jpg?v=1744276740
     Price: £23.99 GBP
 - [3D Bubble Print Ruched Butt Lift Yoga Leggings | Elaina Fashion](https://www.elainah.com/products/elaina-fashion-womens-black-pink-high-elastic-waist-3d-bubble-print-ruched-scrunch-butt-lift-slim-fit-yoga-leggings-gym-yoga-tummy-control-workout-fitness-activewear): Elaina Fashion 3D bubble print yoga leggings feature a ruched butt lift, high elastic waist, and moisture-wicking fabric for comfort during gym workouts.
-  Updated: 2026-12-05T22:39:41Z
+  Updated: 2026-12-08T08:55:41Z
   Vendor: Elaina Fashion
   Product Type: Leggings
   Availability: Available
@@ -2759,7 +2759,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINA-0334.jpg?v=1744276792
     Price: £48.99 GBP
 - [Black Satin Pyjama Sleepwear Set | Elaina Fashion](https://www.elainah.com/products/black-satin-pj-set-with-pockets): Experience luxury with the Elaina Fashion Black Satin Pj Set. This soft, machine washable 2 piece sleepwear set is perfect for stylish lounging.
-  Updated: 2026-11-27T19:17:59Z
+  Updated: 2026-12-09T13:36:32Z
   Vendor: Elaina Fashion
   Product Type: Loungewear
   Availability: Available
@@ -2769,7 +2769,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1841.jpg?v=1744276793
     Price: £19.99 GBP
   - [10](https://www.elainah.com/products/black-satin-pj-set-with-pockets?variant=49762145239351)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1841.jpg?v=1744276793
     Price: £19.99 GBP
   - [12](https://www.elainah.com/products/black-satin-pj-set-with-pockets?variant=49762145272119)
@@ -2874,7 +2874,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-3972.jpg?v=1744276885
     Price: £17.99 GBP
 - [Cosy Striped Mock Neck Jumper - Soft Acrylic Knit | Elaina Fashion](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit): Stay warm in this Elaina Fashion striped jumper. Made from 100% acrylic, it features a mock neck and a relaxed fit in beige and cream stripes.
-  Updated: 2026-10-30T16:25:31Z
+  Updated: 2026-12-12T19:49:37Z
   Vendor: Elaina Fashion
   Product Type: Jumper
   Availability: Available
@@ -2882,13 +2882,13 @@
   - [S/M / CAMEL/WHITE](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit?variant=51988164837759)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1788.jpg?v=1744276911
-    Price: £24.99 GBP
+    Price: £27.99 GBP
   - [M/L / CAMEL/WHITE](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit?variant=51988164870527)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1788.jpg?v=1744276911
-    Price: £24.99 GBP
+    Price: £27.99 GBP
 - [Cosy Striped Mock Neck Jumper - Soft Acrylic Knit | Elaina Fashion](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit-copy): Stay warm with the Elaina Fashion striped jumper. Made from 100% acrylic, this soft-touch knit features a mock neck and a relaxed fit for casual wear.
-  Updated: 2026-10-30T16:25:32Z
+  Updated: 2026-12-10T17:08:53Z
   Vendor: Elaina Fashion
   Product Type: Jumper
   Availability: Available
@@ -2896,13 +2896,13 @@
   - [S/M / Blue/White](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit-copy?variant=51988165329279)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1784.jpg?v=1744276919
-    Price: £24.99 GBP
+    Price: £27.99 GBP
   - [M/L / Blue/White](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit-copy?variant=51988165362047)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1784.jpg?v=1744276919
-    Price: £24.99 GBP
+    Price: £27.99 GBP
 - [Cosy Striped Mock Neck Jumper - Soft Acrylic Knit | Elaina Fashion](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit-g-w): Stay warm in this soft 100% acrylic striped jumper from Elaina Fashion. Featuring a mock neck and relaxed fit, it is perfect for casual winter wear.
-  Updated: 2026-12-04T17:25:47Z
+  Updated: 2026-12-11T18:17:46Z
   Vendor: Elaina Fashion
   Product Type: Jumper
   Availability: Available
@@ -2910,13 +2910,13 @@
   - [S/M / Green/White](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit-g-w?variant=51988175159679)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1780.jpg?v=1744276927
-    Price: £24.99 GBP
+    Price: £27.99 GBP
   - [M/L / Green/White](https://www.elainah.com/products/cosy-striped-jumper-with-mock-neck-soft-acrylic-knit-g-w?variant=51988175192447)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1780.jpg?v=1744276927
-    Price: £24.99 GBP
+    Price: £27.99 GBP
 - [Women's Black High Waisted Skinny Fit Stretch Jeggings | Elaina Fashion](https://www.elainah.com/products/womens-dark-blue-high-waisted-skinny-fit-stretch-jeans-jeggings-with-elasticated-waist-smart-casual-summer-fashion-trousers-copy): Elaina Fashion Women's Black High Waisted Skinny Fit Stretch Jeggings combine the look of denim with an elasticated waist for a comfortable, sleek silhouette.
-  Updated: 2026-12-03T19:06:37Z
+  Updated: 2026-12-12T11:36:18Z
   Vendor: ElainaUK
   Product Type: Jeans
   Availability: Available
@@ -2972,7 +2972,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1809.jpg?v=1744276981
     Price: £49.99 GBP
 - [Women's Beige Winter Warm Knitted Co-Ord Set | Elaina Fashion](https://www.elainah.com/products/women-charcoal-black-winter-warm-knitted-boat-neck-co-ord-solid-two-piece-loungewear-outfits-set-long-sleeve-top-and-slim-fit-legging-pants-matching-sweater-set-copy): Stay cozy in this Elaina Fashion beige winter warm knitted co-ord set, featuring a boat neck top and slim fit leggings made from soft acrylic.
-  Updated: 2026-11-23T20:15:49Z
+  Updated: 2026-12-12T16:51:56Z
   Vendor: Elaina Fashion
   Product Type: co ord set
   Availability: Available
@@ -2993,52 +2993,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-2738.jpg?v=1744276989
     Price: £24.99 GBP
-- [Navy Blue Velvet Sequin Dress | Elaina Fashion](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings): Step into the spotlight with our stunning navy blue velvet sequin dress, designed to make every occasion sparkle. Featuring a sweetheart neckline, this dress seamlessly combines elegance with a modern twist. The long sleeves are enhanced by a subtle slit detail, adding a touch of sophistication while offering extra comfort. The dress is completed with a concealed zip fastening at the back, ensuring a flattering and secure fit. Carefully crafted from premium materials, this dress is made from 95% polyester and 5% elastane, providing just the right amount of stretch for a beautiful silhouette. The fully lined interior, made of 100% polyester, ensures comfort and a smooth finish throughout the evening. This versatile dress is perfect for Christmas parties, evening dos, cocktail events, or any special occasion. The shimmering sequins and soft velvet texture make it the ultimate choice for turning heads in style. Key Features: Luxurious navy blue velvet adorned with sparkling sequins for a glamorous finish Elegant sweetheart neckline for a timeless look Chic slit detail on the long sleeves Secure and discreet concealed zip fastening at the back Comfortable 95% polyester, 5% elastane fabric with a soft 100% polyester lining Ideal for partywear, holiday gatherings, and formal events Fit Details: Model height: 5’6” (168 cm) Model is wearing a size 8. Designed for a figure-enhancing yet comfortable fit Style this dress with statement earrings and high heels for a show-stopping evening outfit. Add it to your wardrobe today and make your next event truly unforgettable!
-  Updated: 2026-12-05T00:05:47Z
-  Vendor: Elaina Fashion
-  Product Type: mini dress
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1847.jpg?v=1744277000
-  - [6](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868940882303)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [8](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868940915071)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [10](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868940947839)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [12](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868940980607)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [14](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868941013375)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [16](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868941046143)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [18](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868941078911)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [20](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868941111679)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [22](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868941144447)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
-  - [24](https://www.elainah.com/products/navy-blue-velvet-sequin-dress-perfect-for-glamorous-evenings?variant=54868941177215)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1849.jpg?v=1744277002
-    Price: £35.99 GBP
 - [Women's Striped Oversized Crew Neck Sweater | Elaina Fashion](https://www.elainah.com/products/womens-crew-round-neck-striped-oversized-sweater-baggy-knitted-jumpers-with-long-sleeves-streetwear-casual-loose-fit-knit-top-for-winter-copy): Stay warm with Elaina Fashion's women's crew round neck striped oversized sweater. A baggy knitted jumper made from soft, stretchy 100% acrylic.
   Updated: 2026-10-30T16:25:47Z
   Vendor: Elaina Fashion
@@ -3058,7 +3012,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-3408.jpg?v=1744277014
     Price: £18.99 GBP
 - [Long-Sleeve Heavy Sequin Mini Dress with Front Slit | Elaina Fashion](https://www.elainah.com/products/elegant-long-sleeve-heavy-sequin-mini-dress-with-front-slit): Elaina Fashion's long-sleeve heavy sequin mini dress features a cowl neckline, ruched detailing, and a front slit for a sophisticated, shimmering look.
-  Updated: 2026-12-03T19:06:26Z
+  Updated: 2026-12-09T21:47:42Z
   Vendor: Elaina Fashion
   Product Type: Dresses
   Availability: Available
@@ -3113,45 +3067,106 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1447.jpg?v=1744277027
     Price: £15.99 GBP
-[List Continued](https://www.elainah.com/a/llms-agent/llms.txt?shop=elainauk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDg4NDM3ODI0NzU1MSwibGFzdF92YWx1ZSI6IjE0ODg0Mzc4MjQ3NTUxIn0%3D)
+- [Women's Green High Waist Mini Skirt with Side Slit | Elaina Fashion](https://www.elainah.com/products/womens-green-high-waist-mini-skirt-with-side-slit-slim-fit-short-pencil-skirt): Elaina Fashion Women's Green High Waist Mini Skirt features a side slit and slim fit design, crafted from breathable fabric for spring and summer wear.
+  Updated: 2026-10-30T16:25:55Z
+  Vendor: Elaina Fashion
+  Product Type: Skirt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1454.jpg?v=1744277032
+  - [S/8 / Green / 95% Polyester & 5% Elastane](https://www.elainah.com/products/womens-green-high-waist-mini-skirt-with-side-slit-slim-fit-short-pencil-skirt?variant=54903227122047)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1455.jpg?v=1744277033
+    Price: £15.99 GBP
+  - [M/10 / Green / 95% Polyester & 5% Elastane](https://www.elainah.com/products/womens-green-high-waist-mini-skirt-with-side-slit-slim-fit-short-pencil-skirt?variant=54903227154815)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1455.jpg?v=1744277033
+    Price: £15.99 GBP
+  - [L/12 / Green / 95% Polyester & 5% Elastane](https://www.elainah.com/products/womens-green-high-waist-mini-skirt-with-side-slit-slim-fit-short-pencil-skirt?variant=54903227187583)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1455.jpg?v=1744277033
+    Price: £15.99 GBP
+- [Elegant Ruched Long-Sleeve Mini Dress | Elaina Fashion](https://www.elainah.com/products/elegant-ruched-long-sleeve-mini-dress-with-adjustable-drawstrings): Elaina Fashion's ruched long-sleeve mini dress features adjustable drawstrings, cut-out accents, and 100% cotton fabric for a sophisticated, modern look.
+  Updated: 2026-10-30T16:25:55Z
+  Vendor: Elaina Fashion
+  Product Type: Dresses
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1424.jpg?v=1744277037
+  - [6](https://www.elainah.com/products/elegant-ruched-long-sleeve-mini-dress-with-adjustable-drawstrings?variant=54903866130815)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1423.jpg?v=1744277038
+    Price: £24.99 GBP
+  - [8](https://www.elainah.com/products/elegant-ruched-long-sleeve-mini-dress-with-adjustable-drawstrings?variant=54903866163583)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1423.jpg?v=1744277038
+    Price: £24.99 GBP
+  - [10](https://www.elainah.com/products/elegant-ruched-long-sleeve-mini-dress-with-adjustable-drawstrings?variant=54903866196351)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1423.jpg?v=1744277038
+    Price: £24.99 GBP
+  - [12](https://www.elainah.com/products/elegant-ruched-long-sleeve-mini-dress-with-adjustable-drawstrings?variant=54903866229119)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/ELAINE-1423.jpg?v=1744277038
+    Price: £24.99 GBP
+- [Premium Men's Double-Breasted Trench Coat | Elaina Fashion](https://www.elainah.com/products/elaina-premium-mens-double-breasted-wool-blend-trench-coat): Elevate your look with the Elaina Fashion Premium Men's Double-Breasted Trench Coat in brown, featuring a wool blend fabric and a bold checkered pattern.
+  Updated: 2026-12-03T21:00:06Z
+  Vendor: Elaina Fashion
+  Product Type: jacket
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/7832/9399/files/rn-image_picker_lib_temp_b3a5a1a7-9404-4a5a-9b0e-044ff9630d28.jpg?v=1764418652
+  - [S / Brown](https://www.elainah.com/products/elaina-premium-mens-double-breasted-wool-blend-trench-coat?variant=54915905192319)
+    Availability: Available
+    Price: £72.99 GBP
+  - [M / Brown](https://www.elainah.com/products/elaina-premium-mens-double-breasted-wool-blend-trench-coat?variant=55990706307455)
+    Availability: Available
+    Price: £72.99 GBP
+  - [L / Brown](https://www.elainah.com/products/elaina-premium-mens-double-breasted-wool-blend-trench-coat?variant=55990706340223)
+    Availability: Available
+    Price: £72.99 GBP
+  - [XL / Brown](https://www.elainah.com/products/elaina-premium-mens-double-breasted-wool-blend-trench-coat?variant=55990706372991)
+    Availability: Available
+    Price: £72.99 GBP
+  - [XXL / Brown](https://www.elainah.com/products/elaina-premium-mens-double-breasted-wool-blend-trench-coat?variant=55990706405759)
+    Availability: Available
+    Price: £72.99 GBP
+[List Continued](https://www.elainah.com/a/llms-agent/llms.txt?shop=elainauk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDg5MTgyNzgyMjk3NSwibGFzdF92YWx1ZSI6IjE0ODkxODI3ODIyOTc1In0%3D)
 
 ## Collections
 
 - [DRESSES](https://www.elainah.com/collections/dress): Shop women's dresses at Elaina Fashion. Explore 95+ styles including midi, maxi & occasionwear. Free UK delivery available.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 96
 - [LOUNGEWEAR](https://www.elainah.com/collections/knightwear): Shop women's loungewear & pyjama sets at Elaina Fashion. Cosy lounge sets, nightwear & co-ords. Perfect for relaxing in style.
-  Updated: 2026-12-05T12:35:33Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 61
 - [CARDIGAN & JUMPERS](https://www.elainah.com/collections/sweat-tops): Shop women's cardigans & jumpers at Elaina Fashion. Chunky knits, ribbed cardigans & cosy jumpers for effortless autumn style.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 37
 - [TOPS & BODYSUITS](https://www.elainah.com/collections/tops): Shop women's tops & bodysuits at Elaina Fashion. Trendy crop tops, going-out tops & sleek bodysuits. Free UK delivery available.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 43
 - [TROUSERS](https://www.elainah.com/collections/trousers): Shop women's trousers at Elaina Fashion. Wide-leg, tailored & cargo trousers in stylish cuts for every occasion.
-  Updated: 2026-11-24T12:42:38Z
+  Updated: 2026-12-06T12:35:59Z
   Total Products: 17
 - [SHORTS](https://www.elainah.com/collections/skirts-shorts): Shop women's shorts at Elaina Fashion. Denim, linen & tailored shorts in trending styles. Stay cool and chic all season long.
-  Updated: 2026-11-16T12:45:00Z
+  Updated: 2026-12-10T12:46:02Z
   Total Products: 11
 - [SKIRTS](https://www.elainah.com/collections/skirts): Shop women's skirts at Elaina Fashion. Mini, midi & maxi skirts in bold prints & classic styles. Free UK delivery available.
   Updated: 2026-12-01T15:26:46Z
   Total Products: 13
 - [BLOUSE](https://www.elainah.com/collections/blouse): Shop women's blouses at Elaina Fashion. Flowy, fitted & printed blouses perfect for work, brunch or a night out.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 11
 - [JUMP SUIT](https://www.elainah.com/collections/jump-suit): Shop women's jumpsuits at Elaina Fashion. Elegant, casual & occasion jumpsuits in stunning styles. Free UK delivery available.
   Updated: 2026-10-30T15:42:59Z
   Total Products: 7
 - [ACTIVEWEAR](https://www.elainah.com/collections/activewear): Shop women's activewear at Elaina Fashion. Gym leggings, sports bras & workout sets designed for performance and style.
-  Updated: 2026-12-04T13:25:56Z
+  Updated: 2026-12-08T12:47:18Z
   Total Products: 19
 - [COATS & JACKETS](https://www.elainah.com/collections/coats-jackets): Shop women's coats & jackets at Elaina Fashion. From winter coats to lightweight jackets — stay stylish whatever the season.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-11T12:48:58Z
   Total Products: 16
 - [JEGGINGS & JEANS](https://www.elainah.com/collections/jeggings): Shop women's jeggings & jeans at Elaina Fashion. High-waisted jeggings, skinny jeans & more. Stylish fits for every occasion.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 33
 - [BLAZERS](https://www.elainah.com/collections/blazers): Shop women's blazers at Elaina Fashion. Tailored, oversized & co-ord blazers for work or going out. Stylish fits for every look.
   Updated: 2026-12-02T13:02:09Z
@@ -3160,58 +3175,58 @@
   Updated: 2026-10-30T15:43:04Z
   Total Products: 4
 - [Co-ord sets](https://www.elainah.com/collections/co-ord-sets): Shop women's co-ord sets at Elaina Fashion. Matching two-piece sets in bold prints & neutral tones. Effortlessly put-together looks.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 18
 - [OUR FAVES](https://www.elainah.com/collections/our-faves): Shop Elaina Fashion's favourite picks. Our most-loved women's styles — handpicked outfits & bestselling pieces you'll adore.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-11T12:48:58Z
   Total Products: 28
 - [LATEST COLLECTION](https://www.elainah.com/collections/latest-collection): Discover Elaina Fashion's latest collection. New women's clothing arrivals — dresses, tops, co-ords & more. Shop new in now.
-  Updated: 2026-12-05T12:35:33Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 256
 - [WOMENS](https://www.elainah.com/collections/womens): Shop all women's clothing at Elaina Fashion. Dresses, tops, jeans, co-ords & more. Stylish women's fashion with free UK delivery.
-  Updated: 2026-12-05T12:35:33Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 322
 - [MENS](https://www.elainah.com/collections/mens): Shop men's clothing at Elaina Fashion. Tracksuits, co-ords, sweatshirts, pyjamas & more. Fresh men's styles with free UK delivery.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 67
 - [Men's Coats & Jackets](https://www.elainah.com/collections/mens-jackets): Shop men's coats & jackets at Elaina Fashion. Puffer jackets, overcoats & casual styles for every season. Free UK delivery.
-  Updated: 2026-12-04T13:25:56Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 9
 - [Mens Tops](https://www.elainah.com/collections/mens-tops): Shop men's tops at Elaina Fashion. T-shirts, polo shirts & casual tops in fresh styles. Free UK delivery on men's fashion.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-11T12:48:58Z
   Total Products: 19
 - [Men's Sweatshirts](https://www.elainah.com/collections/mens-sweatshirts): Shop men's sweatshirts at Elaina Fashion. Crew neck, zip-up & oversized sweatshirts in cosy fabrics. Free UK delivery available.
-  Updated: 2026-10-30T15:43:28Z
+  Updated: 2026-12-07T12:47:14Z
   Total Products: 5
 - [Men's Tracksuit](https://www.elainah.com/collections/mens-tracksuit): Shop men's tracksuits at Elaina Fashion. Matching jogger sets & tracksuit bottoms in stylish designs. Free UK delivery available.
   Updated: 2026-12-01T15:26:46Z
   Total Products: 2
 - [Mens Co-ords](https://www.elainah.com/collections/mens-co-ords): Shop men's co-ord sets at Elaina Fashion. Matching two-piece sets for a sharp, effortless look. Free UK delivery available.
-  Updated: 2026-12-02T13:02:09Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 10
 - [APPPlaza - Best Sellers](https://www.elainah.com/collections/appplaza-best-sellers): Explore Our Best Sellers Collection Discover the most popular products chosen by our community in this best sellers collection. Shop our top-rated fashion essentials today. Our curated selection highlights the items our customers love most. These pieces combine premium quality, modern style, and daily functionality. Each product has earned its place through consistent demand. We prioritize high-performance items that deliver lasting value and a luxury experience. Whether you are searching for a versatile wardrobe staple or a unique gift, these customer favorites are a reliable and stylish starting point. Explore the trends currently shaping the season. We regularly update this list to reflect the latest preferences of our global fashion community. Finding the perfect piece is easier when you see what others adore. Browse our top picks to find your next favorite wardrobe addition. Quality craftsmanship and timeless design define every item in this range. Experience the same satisfaction as thousands of our happy shoppers. Navigate through our most sought-after styles with ease. Elevate your look with the most trusted and popular choices from Elaina Fashion.
-  Updated: 2026-12-05T12:35:33Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 442
 - [Hats](https://www.elainah.com/collections/hats): Shop hats & headwear at Elaina Fashion. Bucket hats, beanies & caps in trending styles for men & women. Free UK delivery.
   Updated: 2026-11-20T17:36:07Z
   Total Products: 2
 - [Men's Jumpers](https://www.elainah.com/collections/mens-jumpers): Shop men's jumpers at Elaina Fashion. Knit, cable & ribbed jumpers in classic & contemporary styles. Free UK delivery available.
-  Updated: 2026-12-05T12:34:41Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 13
 - [New! Shopify performance sharing is now turned on](https://www.elainah.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-05T12:35:33Z
+  Updated: 2026-12-12T12:47:13Z
   Total Products: 450
 - [MENS PAJAMAS](https://www.elainah.com/collections/mens-pajamas): Shop men's pyjamas at Elaina Fashion. Comfortable pyjama sets, bottoms & nightwear in soft fabrics. Free UK delivery available.
-  Updated: 2026-12-04T14:51:43Z
+  Updated: 2026-12-11T12:48:58Z
   Total Products: 3
 - [Mens Trousers](https://www.elainah.com/collections/mens-trousers): Shop men's trousers at Elaina Fashion. Slim, regular & relaxed fit trousers in smart & casual styles. Free UK delivery available.
-  Updated: 2026-12-04T13:25:56Z
+  Updated: 2026-12-11T12:48:58Z
   Total Products: 4
 - [Recommended Products (Wiz Email)](https://www.elainah.com/collections/recommended-products-wiz-email): This collection was generated by Wiz for internal app use. It won't appear on your storefront or other sales channels. It automatically includes your best- products that are in stock.
-  Updated: 2026-12-05T12:35:33Z
-  Total Products: 325
+  Updated: 2026-12-12T18:24:22Z
+  Total Products: 324
 - [REELUP (DO NOT DELETE)](https://www.elainah.com/collections/reelup-do-not-delete): Explore the REELUP collection at Elaina Fashion.
-  Updated: 2026-11-30T13:03:46Z
+  Updated: 2026-12-07T12:47:14Z
   Total Products: 7
 
 ## Blogs
@@ -3259,7 +3274,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.elainah.com/policies/privacy-policy)
-  Updated: 2026-10-29T17:00:35Z
+  Updated: 2026-12-08T19:15:38Z
 - [Shipping Policy](https://www.elainah.com/policies/shipping-policy)
   Updated: 2026-07-28T15:20:53Z
 - [Refund Policy](https://www.elainah.com/policies/refund-policy)
