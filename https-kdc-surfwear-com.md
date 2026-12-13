@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-02-17T08:15:22Z
 - Contact Email: contact@kdc-surfwear.com
-- Updated At: 2026-12-06T00:28:00.177Z
+- Updated At: 2026-12-13T00:29:03.147Z
 
 ## Products
 
@@ -47,7 +47,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/bas-Bikini-surf-KDC_8f8fb788-2c8b-4b62-8ef7-342183381ff7.jpg?v=1771399859
     Price: 15,71 € EUR
 - [Poncho surf 100 % coton terry – BIGOU | KDC Surfwear](https://kdc-surfwear.com/products/poncho-surf-coton-bigou): Poncho surf 100% coton terry double face. Capuche large, ouvertures latérales pour se changer. Idéal surf, kitesurf, plage. Taille unique adulte. KDC Surfwear.
-  Updated: 2026-12-05T16:36:45Z
+  Updated: 2026-12-12T08:22:03Z
   Vendor: KDC-Surfwear
   Product Type: Poncho
   Availability: Available
@@ -432,7 +432,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort-surf-recycle-Summer.jpg?v=1771400068
     Price: 59,00 € EUR
 - [Boardshort femme surf & kitesurf recyclé 11'' – SUNRISE | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-femme-11-sunrise-recycle): Boardshort femme 11'' au look vintage, en bouteilles recyclées : Stretch4D, séchage rapide, ceinture extensible et lacet, poche zippée.
-  Updated: 2026-11-18T12:19:13Z
+  Updated: 2026-12-09T10:19:32Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Femme
   Availability: Available
@@ -576,7 +576,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort-kitesurf-bouteille-recycle-KDC-ouside.jpg?v=1771400098
     Price: 59,00 € EUR
 - [Short de bain homme recyclé – ICON | KDC Surfwear](https://kdc-surfwear.com/products/short-de-bain-icon-recycle): Short de bain homme recyclé avec poches et filet intérieur : Stretch4D, séchage rapide, ultra léger. Pour la plage, la piscine et le bateau.
-  Updated: 2026-11-18T12:19:10Z
+  Updated: 2026-12-12T07:26:57Z
   Vendor: KDC-Surfwear
   Product Type: Short de Bain
   Availability: Available
@@ -962,7 +962,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort_surf_Tropic_KDC_2.png?v=1775115757
     Price: 59,00 € EUR
 - [Boardshort surf homme recyclé 18'' – SLOW | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-de-surf-slow-18inch-recycled): Boardshort stretch à séchage rapide, hyper léger, fabriqué à partir de bouteilles plastique recyclées pour le surf, le wake, le stand up paddle, le kitesurf ou sur la plage.
-  Updated: 2026-10-23T07:27:27Z
+  Updated: 2026-12-12T10:16:16Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Homme
   Availability: Available
@@ -988,7 +988,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort_de_surf_slow_recycled.webp?v=1782304127
     Price: 59,00 € EUR
 - [Boardshort surf homme recyclé 18'' – THEOS | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-de-surf-theos-18inch-recycled): Boardshort surf homme 18'' (46 cm) en bouteilles plastique recyclées : stretch, séchage rapide, ultra léger. Surf, kite, wake, paddle.
-  Updated: 2026-11-18T12:19:13Z
+  Updated: 2026-12-06T08:25:46Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Homme
   Availability: Available
@@ -1014,13 +1014,13 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort_de_surf_KDC_recycle.jpg?v=1779438273
     Price: 59,00 € EUR
 - [Short de bain femme surf & kitesurf recyclé 11'' – ELECTRO | KDC Surfwear](https://kdc-surfwear.com/products/short-bain-femme-electro-recycle): Short de bain femme 11'' en bouteilles recyclées : Stretch4D, séchage rapide, ceinture extensible, poche zippée. Surf et kitesurf.
-  Updated: 2026-12-04T11:26:27Z
+  Updated: 2026-12-06T19:00:06Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Femme
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Electro_4.png?v=1775025434
   - [Large](https://kdc-surfwear.com/products/short-bain-femme-electro-recycle?variant=52406046425435)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Electro_4.png?v=1775025434
     Price: 39,00 € EUR
   - [Extra Small](https://kdc-surfwear.com/products/short-bain-femme-electro-recycle?variant=52406046458203)
@@ -1036,7 +1036,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Electro_4.png?v=1775025434
     Price: 39,00 € EUR
 - [Boardshort femme surf & kitesurf recyclé 11'' – WURFEUSE | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-femme-wurfeuse-recycle): Boardshort femme recyclé 11'' pour surfeuses et kitesurfeuses : 8 bouteilles recyclées, Stretch4D, séchage rapide. Éco-responsable. KDC Surfwear.
-  Updated: 2026-12-03T15:56:06Z
+  Updated: 2026-12-06T10:47:45Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Femme
   Availability: Available
@@ -1054,7 +1054,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort-femme-en-matiere-recyclee-wurfeuse.webp?v=1775025226
     Price: 39,00 € EUR
   - [Medium](https://kdc-surfwear.com/products/boardshort-femme-wurfeuse-recycle?variant=52406046654811)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Wurfeuse_KDC_6.png?v=1775025194
     Price: 39,00 € EUR
 - [Boardshort femme surf & kitesurf recyclé 11'' – CHILL | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-femme-chill-recycle): Boardshort femme surf recyclé 11'' style décontracté : 8 bouteilles recyclées, Stretch4D 4 directions, séchage rapide. KDC Surfwear éco-responsable.
@@ -1079,18 +1079,11 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Short_Chill_KDC_3.png?v=1775030744
     Price: 39,00 € EUR
-- [Poncho surf 100 % coton – PASTEK | KDC Surfwear](https://kdc-surfwear.com/products/poncho-surf-coton-pastek): Poncho surf 100% coton terry double face. Capuche large contrastée, ouvertures latérales. Idéal surf, kitesurf, plage. Taille unique adulte. KDC Surfwear.
-  Updated: 2026-12-05T21:34:22Z
-  Vendor: KDC-Surfwear
-  Product Type: Poncho
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Poncho_Surf_Pastek_KDC_9.png?v=1775640422
-  Price: 49,00 € EUR
 
 ## Collections
 
 - [Line-up](https://kdc-surfwear.com/collections/line-up): Collection au line-up
-  Updated: 2026-12-05T12:28:57Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 12
 - [Accessoires](https://kdc-surfwear.com/collections/accessoires): Accessoires KDC : ponchos, casquettes, mugs, gourdes, stickers et porte-clés en néoprène recyclé. Idées cadeaux pour riders.
   Updated: 2026-12-01T12:43:09Z
@@ -1105,10 +1098,10 @@
   Updated: 2026-11-18T11:16:37Z
   Total Products: 1
 - [Boardshorts Homme](https://kdc-surfwear.com/collections/boardshort-homme-long-court-pour-surf-kitesurf): Boardshorts surf & kitesurf homme en bouteilles plastique recyclées. Stretch4D, séchage rapide, ultra légers. Marque française éco-engagée.
-  Updated: 2026-12-01T12:43:09Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 12
 - [Boardshort Femme](https://kdc-surfwear.com/collections/boardshort-femme-long-court-surf-kitesurf): Boardshorts femme pour le surf et le kitesurf, en bouteilles recyclées. Stretch4D, séchage rapide, poche zippée. Marque française éco-engagée.
-  Updated: 2026-12-04T12:42:59Z
+  Updated: 2026-12-09T12:36:08Z
   Total Products: 7
 - [Bikinis](https://kdc-surfwear.com/collections/bikinis): Bikinis techniques pour surfeuses et kitesurfeuses, en nylon ECONYL® issu de filets de pêche recyclés. Stretch 4D, tient dans les vagues.
   Updated: 2026-12-01T12:43:09Z
@@ -1117,7 +1110,7 @@
   Updated: 2026-12-01T12:43:09Z
   Total Products: 11
 - [Ponchos Surf](https://kdc-surfwear.com/collections/poncho-serviette): Ponchos de surf en coton éponge 380 g/m² certifié OEKO-TEX®, pour se changer facilement et rester au chaud après la session.
-  Updated: 2026-12-05T12:28:57Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 2
 - [Hoodies](https://kdc-surfwear.com/collections/hoodies): Hoodies surf unisexes imprimés en France, parfaits avant et après la session de surf ou de kitesurf. Marque française éco-engagée.
   Updated: 2026-11-18T11:16:37Z
@@ -1144,19 +1137,19 @@
   Updated: 2026-11-18T11:16:37Z
   Total Products: 1
 - [Shorts de bain](https://kdc-surfwear.com/collections/short-de-bain): Shorts de bain homme en bouteilles plastique recyclées : stretch, légers, séchage rapide. Pour la plage, la piscine et le bateau.
-  Updated: 2026-11-18T11:16:37Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 2
 - [Maillots recyclés](https://kdc-surfwear.com/collections/maillot-recycle): Maillots de bain, boardshorts et bikinis en matières recyclées : bouteilles plastique et filets de pêche. Techniques et éco-responsables.
-  Updated: 2026-12-04T12:42:59Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 21
 - [Leggings et brassières](https://kdc-surfwear.com/collections/legging-brassiere-sport-yoga): Leggings et brassières de yoga et de sport en ECONYL® recyclé (filets de pêche). Stretch 4D, résistants aux UV, au chlore et au sel.
   Updated: 2026-11-18T11:16:37Z
   Total Products: 8
 - [Boardshorts Homme – Smart](https://kdc-surfwear.com/collections/boardshorts-homme-smart)
-  Updated: 2026-12-01T12:43:09Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 12
 - [Boardshorts Femme – Smart](https://kdc-surfwear.com/collections/boardshorts-femme-smart)
-  Updated: 2026-12-04T12:42:59Z
+  Updated: 2026-12-09T12:36:08Z
   Total Products: 7
 - [Bikinis – Smart](https://kdc-surfwear.com/collections/bikinis-smart)
   Updated: 2026-12-01T12:43:09Z
@@ -1168,10 +1161,10 @@
   Updated: 2026-06-20T11:24:07Z
   Total Products: 7
 - [Maillots Recyclés – Smart](https://kdc-surfwear.com/collections/maillots-recycles-smart)
-  Updated: 2026-12-04T12:42:59Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 21
 - [Accessoires &amp; Lifestyle – Smart](https://kdc-surfwear.com/collections/accessoires-amp-lifestyle-smart)
-  Updated: 2026-12-05T12:28:57Z
+  Updated: 2026-12-12T12:39:26Z
   Total Products: 12
 - [Bikinis, leggings, brassières, maillots en matières recyclées](https://kdc-surfwear.com/collections/bikinis-leggings-brassieres-maillots-en-matieres-recyclees): Bikinis, leggings et brassières en nylon ECONYL® issu de filets de pêche recyclés. Pour le surf, le kitesurf et le yoga. Marque française.
   Updated: 2026-12-01T12:43:09Z
@@ -1317,7 +1310,7 @@
 ## Policies
 
 - [Privacy Policy](https://kdc-surfwear.com/policies/privacy-policy)
-  Updated: 2026-11-25T23:11:57Z
+  Updated: 2026-12-09T17:25:54Z
 - [Shipping Policy](https://kdc-surfwear.com/policies/shipping-policy)
   Updated: 2026-03-07T10:53:31Z
 - [Refund Policy](https://kdc-surfwear.com/policies/refund-policy)
