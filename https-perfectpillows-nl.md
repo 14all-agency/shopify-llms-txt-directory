@@ -10,20 +10,20 @@
 - Contact Email: info@perfectpillows.nl
 - Contact Phone: 06-14567151
 - Address: Jarmuiden 30-b, 1046 AD Amsterdam
-- Updated At: 2026-12-06T00:38:45.810Z
+- Updated At: 2026-12-13T00:38:55.262Z
 
 ## Products
 
 - [Strak kussen](https://perfectpillows.nl/products/strak-kussen): Kies een strak kussen met schuimvulling en een strakke afwerking van PerfectPillows. Stel jouw kussen op maat samen voor een comfortable zitplek.
-  Updated: 2026-12-05T22:00:07Z
+  Updated: 2026-12-12T22:29:36Z
 - [Strak kussen met schuine  kanten](https://perfectpillows.nl/products/strak-kussen-met-schuine-kanten): Een kussen nodig met één of twee schuine zijden? Stel jouw strakke kussen op maat samen bij PerfectPillows, passend bij de vorm van jouw zitplek.
-  Updated: 2026-12-05T19:59:45Z
+  Updated: 2026-12-10T19:59:41Z
 - [Rugkussen schuin](https://perfectpillows.nl/products/rugkussen-schuin): Geef je zitplek ondersteuning met een schuin rugkussen van PerfectPillows. Strak afgewerkt en op maat samen te stellen voor jouw bank of zithoek.
-  Updated: 2026-12-05T12:42:30Z
+  Updated: 2026-12-11T19:33:51Z
 - [Plof kussen met zijband](https://perfectpillows.nl/products/plof-kussen-met-zijband): Ontdek het plofkussen met zijband van PerfectPillows. Een zacht kussen met vlokvulling, op maat samen te stellen voor jouw zitplek.
-  Updated: 2026-12-05T11:54:12Z
+  Updated: 2026-12-11T15:19:21Z
 - [Plof kussen zonder zijband](https://perfectpillows.nl/products/plof-kussen-zonder-zijband): Kies een plofkussen zonder zijband met vlokvulling van PerfectPillows. Stel jouw kussen samen in een formaat tot 100 cm.
-  Updated: 2026-12-05T21:49:43Z
+  Updated: 2026-12-12T11:52:37Z
 - [Sunbrella Natté](https://perfectpillows.nl/products/sunbrella-furniture-natte)
   Updated: 2026-10-28T10:31:44Z
 - [Sunbrella Solids](https://perfectpillows.nl/products/sunbrella-furniture-solids)
@@ -51,7 +51,7 @@
 - [Sunbrella Heritage stof | Luxe outdoor stof | PerfectPillows](https://perfectpillows.nl/products/sunbrella-endless-stories-heritage): Ontdek Sunbrella Heritage outdoor stof met een natuurlijke uitstraling en zachte structuur. Kleurvast, waterafstotend en ideaal voor kussens op maat.
   Updated: 2026-10-28T10:31:52Z
 - [Sunbrella Harvest stof | Duurzame outdoor stof | PerfectPillows](https://perfectpillows.nl/products/sunbrella-endless-stories-harvest): Ontdek Sunbrella Harvest outdoor stof met luxe uitstraling en hoge kleurvastheid. Waterafstotend, slijtvast en perfect voor kussens op maat.
-  Updated: 2026-10-28T10:31:52Z
+  Updated: 2026-12-07T21:33:44Z
 - [Sunbrella Source stof | Premium outdoor stof | PerfectPillows](https://perfectpillows.nl/products/sunbrella-endless-stories-source): Ontdek Sunbrella Source outdoor stof met luxe structuur en hoge duurzaamheid. UV-bestendig, waterafstotend en perfect voor kussens op maat.
   Updated: 2026-10-28T10:31:53Z
 - [Sunproof Cartenza](https://perfectpillows.nl/products/sunproof-cartenza)
@@ -121,7 +121,7 @@
   Updated: 2026-09-30T19:43:11Z
   Total Products: 3
 - [Alle producten](https://perfectpillows.nl/collections/all): Ontdek al onze kussens op maat en stel eenvoudig jouw ideale kussen samen. Voor binnen en buiten, perfect passend en binnen 7 dagen geleverd.
-  Updated: 2026-12-02T12:33:07Z
+  Updated: 2026-12-11T12:39:31Z
   Total Products: 5
 - [Matrassen](https://perfectpillows.nl/collections/matrassen): Ontdek de matrassen van PerfectPillows en vind een oplossing die past bij jouw slaapwensen. Laat je adviseren over de mogelijkheden en het comfort.
   Updated: 2026-11-11T10:08:35Z
@@ -292,11 +292,13 @@
   Updated: 2026-11-08T16:19:49Z
 - [Welk schuim is geschikt voor mijn zitkussen? | PerfectPillows](https://perfectpillows.nl/pages/welk-schuim-is-het-beste-voor-een-zitkussen): 
   Updated: 2026-11-30T20:21:14Z
+- [Studio](https://perfectpillows.nl/pages/studio)
+  Updated: 2026-12-09T07:35:44Z
 
 ## Policies
 
 - [Privacy Policy](https://perfectpillows.nl/policies/privacy-policy)
-  Updated: 2026-11-25T23:06:39Z
+  Updated: 2026-12-09T15:39:56Z
 - [Refund Policy](https://perfectpillows.nl/policies/refund-policy)
   Updated: 2026-04-03T19:03:18Z
 - [Terms of Service](https://perfectpillows.nl/policies/terms-of-service)
