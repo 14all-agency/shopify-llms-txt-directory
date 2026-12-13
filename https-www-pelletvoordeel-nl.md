@@ -8,12 +8,12 @@
 - Contact Email: info@pelletvoordeel.nl
 - Contact Phone: 0618969108
 - Address: Richterlaan 12, 9207JV, Drachten
-- Updated At: 2026-12-06T00:24:01.047Z
+- Updated At: 2026-12-13T00:30:05.219Z
 
 ## Products
 
 - [VERBA PREMIUM - Houtpellets - ENplus A1](https://www.pelletvoordeel.nl/products/verba-premium-houtpellets-enplus-a1-gecertificeerd-15-kg-per-zak): Waarom Verba Premium Houtpellets? Onze Verba Premium houtpellets zijn ENplus A1 gecertificeerd, wat garant staat voor een uiterst zuivere verbranding, een hoog rendement en minimale asvorming. Ze zijn speciaal ontwikkeld voor pelletkachels, biomassaketels en andere pelletgestookte verwarmingssystemen. Gemaakt van 100% onbehandeld naaldhout uit duurzaam beheerde Europese bossen, zonder toevoegingen of bindmiddelen – puur natuur. Belangrijkste specificaties: Certificering: ENplus A1 & DIN+ Diameter: 6 mm Lengte 40 mm Vochtgehalte 10% Asgehalte 0,7% Netto kleurstofwaarde: 4,7 kWh/kg Verpakkingsvorm: 15 kg per zak Herkomst: Europa (PEFC/FSC-gecertificeerd hout) Houtsoort: 100% naaldhout Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-04T18:01:48Z
+  Updated: 2026-12-12T22:16:16Z
   Vendor: Verba
   Product Type: 
   Availability: Available
@@ -70,22 +70,83 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Verba_Premium_70x_a06ecf6a-3a65-4f18-8540-8ad07a8c67a4.jpg?v=1777610618
     Price: € 539,00 EUR
+- [Pelletkachel & Houtkachel Ruitreiniger - Verwijderd Roet en Aanslag - 500ml](https://www.pelletvoordeel.nl/products/kachelruitjesreiniger-500ml): Geniet van een helder zicht op het vlammenspel van je pelletkachel! Met de Pelletkachel Ruitreiniger 500 ml verwijder je eenvoudig roet, vuil en hardnekkige aanslag van het glas van je pelletkachel. Deze krachtige ruitreiniger zorgt voor een schoon en helder kachelruitje, zodat je optimaal kan genieten van de sfeervolle vlammen in je woning.
+  Updated: 2026-12-12T14:47:07Z
+  Vendor: Pelletvoordeel.nl
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletkachelruitreiniger.jpg?v=1796648724
+  Price: € 7,95 EUR
 - [VERBA PREMIUM - Houtpellets - ENplus A1 - 100% Naaldhout - 66 zakken - 990 kg](https://www.pelletvoordeel.nl/products/verba-premium-houtpellets-66-zakken-990-kg-naaldhout-enplus-a1): Waarom Verba Premium Houtpellets? Onze Verba Premium houtpellets zijn ENplus A1 gecertificeerd, wat garant staat voor een uiterst zuivere verbranding, een hoog rendement en minimale asvorming. Ze zijn speciaal ontwikkeld voor pelletkachels, biomassaketels en andere pelletgestookte verwarmingssystemen. Gemaakt van 100% onbehandeld naaldhout uit duurzaam beheerde Europese bossen, zonder toevoegingen of bindmiddelen – puur natuur. Belangrijkste specificaties: Certificering: ENplus A1 & DIN+ Diameter: 6 mm Lengte 40 mm Vochtgehalte 10% Asgehalte 0,7% Netto kleurstofwaarde: 4,7 kWh/kg Verpakkingsvorm: 15 kg per zak Herkomst: Europa (PEFC/FSC-gecertificeerd hout) Houtsoort: 100% naaldhout Afhalen in Drachten Je bent van harte welkom aan de Richterlaan 12 in Drachten. We zijn geopend op werkdagen van 09:00 tot 17:00 uur. Tijdens het afrekenen kun je gemakkelijk aangeven op welke dag je je pellets wilt komen halen. Je bestelling staat meestal klaar binnen 1 uur na bestelling! We helpen je graag met inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen in een straal van 25 kilometer rondom Drachten, zodat je altijd verzekerd bent van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. Twijfel je of jouw adres binnen de straal valt? Geen probleem! Neem even contact met ons op en we kijken meteen of we bij jou kunnen bezorgen. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-04T18:01:47Z
+  Updated: 2026-12-12T22:16:08Z
   Vendor: Verba
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Verba_Premium_Pelletvoordeel_pelletkorrels.jpg?v=1777971649
   Price: € 519,00 EUR
 - [PURE POWER - HOUTPELLETS - ENplus A1 - 66 zakken - 990 KG - 100% Naaldhout](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-66-zakken-990-kg): Pure Power Houtpellets Ontdek de betrouwbare warmte van Pure Power houtpellets. Deze hoogwaardige pellets zijn gemaakt van 100% zuiver, onbehandeld hout en bieden een optimale verbranding voor een efficiënte en duurzame warmtebron. Belangrijkste voordelen: Hoge calorische waarde – levert veel warmte per kilo Laag asgehalte – minder schoonmaak, meer comfort Constant van kwaliteit – gelijkmatige korrelgrootte en vochtgehalte Duurzaam geproduceerd – afkomstig uit verantwoord beheerde bossen De oranje zakken van Pure Power zijn een herkenbaar kwaliteitslabel: ideaal voor gebruik in pelletkachels en -ketels. Dankzij hun zuivere samenstelling en constante prestaties geniet je van een comfortabele warmte, terwijl je bijdraagt aan een schonere leefomgeving. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-05T11:01:54Z
+  Updated: 2026-12-12T11:05:41Z
   Vendor: Pure Power
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletvoordeel_-_Pure_Power_-_15_KG_houtpellets_-_Oranje.jpg?v=1761765114
   Price: € 599,00 EUR
+- [PURE POWER - HOUTPELLETS - ENplus A1 - Per losse zak | Pelletvoordeel.nl](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak): Je kunt je bestelling afhalen op de Richterlaan 12 in Drachten. Wij zijn op werkdagen geopend van 09:00 tot 17:00 uur. Tijdens het afrekenen kun je eenvoudig aangeven op welke dag je de pellets wilt komen afhalen.
+  Updated: 2026-12-12T11:05:56Z
+  Vendor: Pure Power
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pure_Power_losse_zak_pelletvoordeel.jpg?v=1778421559
+  - [1 zak - 15 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914315096)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/PurePowerhoutpelletsoranje1_42819e0c-157a-4271-a7cd-7219ea60a434.jpg?v=1757083971
+    Price: € 9,50 EUR
+  - [5 zakken - 75 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914347864)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/1_d34c9a27-0c72-4a7c-8932-23f7860c7f17.png?v=1765803884
+    Price: € 47,50 EUR
+  - [10 zakken - 150 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914380632)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/2_5c3c8428-4613-4018-be93-87bdf8c2bfe6.png?v=1765803897
+    Price: € 95,00 EUR
+  - [15 zakken - 225 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914413400)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/3_a66c4cd3-2f31-46c2-bc8c-cebab5b55bb8.png?v=1765803914
+    Price: € 142,50 EUR
+  - [20 zakken - 300 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914446168)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/4_7c6ac1d7-5e0d-4a7a-8e61-420f07a08d58.png?v=1765803928
+    Price: € 190,00 EUR
+  - [25 zakken - 375 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914478936)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/5_d3d66adb-e1f7-4878-aa08-64711096cc9a.png?v=1765803942
+    Price: € 237,50 EUR
+  - [30 zakken - 450 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914511704)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/6_16853945-251d-4787-b38f-ce644949b79d.png?v=1765803955
+    Price: € 285,00 EUR
+  - [35 zakken - 525 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914544472)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/7_5a2bebb1-5971-4365-8e0d-69f72e961ee6.png?v=1765803969
+    Price: € 332,50 EUR
+  - [40 zakken - 600 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914577240)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/8_072fc952-18f5-4be6-af32-4cf47a979740.png?v=1765803985
+    Price: € 380,00 EUR
+  - [50 zakken - 750 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914610008)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/9_a8fddff9-73c3-4475-9ffd-0fc57e0f6d6b.png?v=1765803999
+    Price: € 475,00 EUR
+  - [60 zakken - 900 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914642776)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/10_d36627de-6c22-420e-ae16-2ae09a2edcf7.png?v=1765804015
+    Price: € 570,00 EUR
+  - [66 zakken - 990 KG](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-per-losse-zak?variant=55665914675544)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/11_0c610e30-8bc3-45a7-9a09-e45e64a976df.png?v=1765804028
+    Price: € 599,00 EUR
 - [PURE POWER - Naaldhout Houtpellets - 66 zakken - 990 KG - Incl bezorging](https://www.pelletvoordeel.nl/products/pure-power-naaldhout-houtpellets-enplus-a1-4-sterren-66-zakken-990-kg): Pure Power 4-sterren Naaldhout Houtpellets De Pure Power 4-sterren naaldhout houtpellets bieden een goede kwaliteit en uitstekend rendement voor wie betrouwbaar en comfortabel wil stoken. Deze pellets zijn gemaakt van 100% onbehandeld naaldhout uit duurzaam beheerde bossen, waardoor ze bijdragen aan een milieuvriendelijke en efficiënte verbranding. Hoewel deze variant niet ENplus A1-gecertificeerd is, voldoen de specificaties volledig aan de ENplus kwaliteitsnorm. Dat betekent dat je kunt rekenen op constante prestaties, een goede warmteafgifte en een schone verbranding. Belangrijkste kenmerken: Gemaakt van 100% onbehandeld naaldhout 4-sterren Pure Power-kwaliteit Specificaties binnen de ENplus A1-norm (niet gecertificeerd) Goede verbranding en hoog rendement Afkomstig uit duurzaam beheerde bossen Specificaties Pure Power Inhoud: 15 kg per zak Diameter: 6 mm Calorische waarde: ≥ 4,6 kWh/kg Vochtgehalte: ≤ 10% Asgehalte: ≤ 0,7% Assmelttemperatuur: ≥ 1200°C Bulk dichtheid: ≤ 600 BD ≤ 750 kg/m3 66 zakken op een pallet Totaal 990 KG Inclusief thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-03T11:26:01Z
+  Updated: 2026-12-07T14:42:15Z
   Vendor: Pure Power
   Product Type: 
   Availability: Available
@@ -99,14 +160,14 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletvoordeel_-_Pure_Power_-_10KG_houtpellets_-_Oranje.jpg?v=1761764956
   Price: € 630,00 EUR
 - [TEN DAMME - Witte Houtpellets - ENplus A1 - 66 zakken - 990 KG - 100% Naaldhout](https://www.pelletvoordeel.nl/products/ten-damme-witte-houtpellets-enplus-a1-66-zakken-990-kg-naaldhout): Ten Damme Houtpellets Ontdek de krachtige en consistente warmte van Ten Damme houtpellets. Deze kwalitatieve pellets worden geproduceerd uit 100% zuiver, onbehandeld hout en staan garant voor een efficiënte, schone en betrouwbare verbranding, ideaal voor dagelijks gebruik. Belangrijkste voordelen: Hoge calorische waarde – maximale warmteopbrengst met minimaal verbruik Laag asgehalte – minder onderhoud en een schonere kachel Constante kwaliteit – gelijkmatige pelletvorm en stabiel vochtgehalte Duurzaam geproduceerd – afkomstig uit verantwoord beheerde houtbronnen De witte zakken van Ten Damme staan bekend om zijn degelijkheid en betrouwbaarheid. Geschikt voor zowel pelletkachels als pelletketels en geliefd om hun constante prestaties. Met de witte Ten Damme houtpellets kies je voor comfortabele warmte, hoge efficiëntie en een milieubewuste verwarmingsoplossing. Specificaties Ten Damme Gewicht: 15 kg Doorsnede: 6 mm Asgehalte: 0,47 % As-smeltpunt: 1310 °C Calorische waarde: 4,9 kWh/kg Vochtgehalte: 6,6 % Fijnstof: 0,2% Bulkdichtheid: 720 kg/m³ Keurmerk: ENplus A1 Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-05T09:15:56Z
+  Updated: 2026-12-12T14:39:08Z
   Vendor: Ten Damme
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/TenDammewittehoutpelletspelletvoordeel1.png?v=1765877189
   Price: € 529,00 EUR
 - [TEN DAMME - Witte Houtpellets - ENplus A1 - 100% Naaldhout - Per losse zak](https://www.pelletvoordeel.nl/products/ten-damme-witte-houtpellets-enplus-a1-100-naaldhout-per-losse-zak): Ten Damme Houtpellets Ontdek de krachtige en consistente warmte van Witte Ten Damme houtpellets. Deze kwalitatieve pellets worden geproduceerd uit 100% zuiver, onbehandeld hout en staan garant voor een efficiënte, schone en betrouwbare verbranding, ideaal voor dagelijks gebruik. Belangrijkste voordelen: Hoge calorische waarde – maximale warmteopbrengst met minimaal verbruik Laag asgehalte – minder onderhoud en een schonere kachel Constante kwaliteit – gelijkmatige pelletvorm en stabiel vochtgehalte Duurzaam geproduceerd – afkomstig uit verantwoord beheerde houtbronnen De witte zakken van Ten Damme staan bekend als een teken van degelijkheid en betrouwbaarheid. Geschikt voor zowel pelletkachels als pelletketels en geliefd om hun constante prestaties. Met witte Ten Damme houtpellets kies je voor comfortabele warmte, hoge efficiëntie en een milieubewuste verwarmingsoplossing. Specificaties Ten Damme Gewicht: 15 kg Doorsnede: 6 mm Asgehalte: 0,47 % As-smeltpunt: 1310 °C Calorische waarde: 4,9 kWh/kg Vochtgehalte: 6,6 % Fijnstof: 0,2% Bulkdichtheid: 720 kg/m³ Keurmerk: ENplus A1 Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-05T11:02:01Z
+  Updated: 2026-12-12T15:31:59Z
   Vendor: Ten Damme
   Product Type: 
   Availability: Available
@@ -160,7 +221,7 @@
     Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Ten_Damme_Witte_Houtpellets_Pelletvoordeel_66.png?v=1765880075
     Price: € 529,00 EUR
 - [PEREL - Aszuiger - HEPA-filter -  blaasfunctie - 1200 Watt - 20 Liter](https://www.pelletvoordeel.nl/products/perel-aszuiger-hepa-filter-blaasfunctie-1200-watt-20-liter): Maak het reinigen van je open haard, pelletkachel of barbecue eenvoudiger en veiliger dan ooit met de Perel asstofzuiger. Deze krachtige machine is speciaal ontworpen voor het opzuigen van koude assen uit schouwen, ovens en asladen. Dankzij de robuuste bouw en het wasbare HEPA-filter geniet je van een stofvrije omgeving zonder je standaard stofzuiger te beschadigen. Belangrijkste functionaliteiten: Duo-functie: Zuigen & Blazen: Naast een krachtige aanzuigfunctie beschikt dit apparaat over een handige blaasfunctie. Hiermee kun je eenvoudigweg vuil wegblazen uit lastig bereikbare hoeken. Wasbaar HEPA-filter: De stofzuiger is uitgerust met een hoogwaardig HEPA-filter dat fijne deeltjes tegenhoudt. Voor een blijvende optimale zuigkracht is het filter eenvoudig met water te reinigen. Hittebestendige materialen: De asstofzuiger wordt geleverd met een duurzame aluminium zuigmond en een stevig jargon, perfect voor het veilig verwerken van asresten. Gebruiksvriendelijk Ontwerp: Dankzij de stevige handgreep en de metalen sluitclips is het apparaat gemakkelijk te verplaatsen en snel te legen. Technische specificaties: Vermogen: 1200 W Capaciteit reservoir: 20 liter. Zuigkracht: 18 kPa. Geluidsniveau: 78 dB. Kabellengte: 3 meter voor optimale bewegingsvrijheid. Toebehoren: Inclusief flexibele slang (1 m) en aluminium zuigmond (23 cm). Dit model is uitgerust met handige wieltjes voor extra mobiliteit. Veiligheidstip: Gebruik de asstofzuiger uitsluitend voor koude as (max. 40°C). Laat de as altijd volledig afkoelen voordat je begint met verontreiniging.
-  Updated: 2026-11-24T06:16:22Z
+  Updated: 2026-12-10T22:40:17Z
   Vendor: Perel
   Product Type: 
   Availability: Available
@@ -174,35 +235,35 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Modernhoutrek1.png?v=1767954107
   Price: € 54,95 EUR
 - [PURE POWER - HOUTPELLETS - ENplus A1 - 33 zakken - 495 KG - 100% Naaldhout](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-halve-pallet-33-zakken-100-naaldhout): Pure Power Houtpellets Ontdek de betrouwbare warmte van Pure Power houtpellets. Deze hoogwaardige pellets zijn gemaakt van 100% zuiver, onbehandeld hout en bieden een optimale verbranding voor een efficiënte en duurzame warmtebron. Belangrijkste voordelen: Hoge calorische waarde – levert veel warmte per kilo Laag asgehalte – minder schoonmaak, meer comfort Constant van kwaliteit – gelijkmatige korrelgrootte en vochtgehalte Duurzaam geproduceerd – afkomstig uit verantwoord beheerde bossen De oranje zakken van Pure Power zijn een herkenbaar kwaliteitslabel: ideaal voor gebruik in pelletkachels en -ketels. Dankzij hun zuivere samenstelling en constante prestaties geniet je van een comfortabele warmte, terwijl je bijdraagt aan een schonere leefomgeving. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-05T11:02:06Z
+  Updated: 2026-12-12T11:05:42Z
   Vendor: Pure Power
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Halve_Pellet_Pure_Power_Pelletvoordeel.jpg?v=1768307207
   Price: € 313,50 EUR
 - [TEN DAMME - Halve palllet Witte Houtpellets - ENplus A1 - 33 zakken - 495 KG - 100% Naaldhout](https://www.pelletvoordeel.nl/products/ten-damme-halve-palllet-witte-houtpellets-enplus-a1-33-zakken-495-kg-100-naaldhout): Ten Damme Houtpellets Ontdek de krachtige en consistente warmte van Ten Damme houtpellets. Deze kwalitatieve pellets worden geproduceerd uit 100% zuiver, onbehandeld hout en staan garant voor een efficiënte, schone en betrouwbare verbranding, ideaal voor dagelijks gebruik. Belangrijkste voordelen: Hoge calorische waarde – maximale warmteopbrengst met minimaal verbruik Laag asgehalte – minder onderhoud en een schonere kachel Constante kwaliteit – gelijkmatige pelletvorm en stabiel vochtgehalte Duurzaam geproduceerd – afkomstig uit verantwoord beheerde houtbronnen De witte zakken van Ten Damme staan bekend om zijn degelijkheid en betrouwbaarheid. Geschikt voor zowel pelletkachels als pelletketels en geliefd om hun constante prestaties. Met de witte Ten Damme houtpellets kies je voor comfortabele warmte, hoge efficiëntie en een milieubewuste verwarmingsoplossing. Specificaties Ten Damme Gewicht: 15 kg Doorsnede: 6 mm Asgehalte: 0,47 % As-smeltpunt: 1310 °C Calorische waarde: 4,9 kWh/kg Vochtgehalte: 6,6 % Fijnstof: 0,2% Bulkdichtheid: 720 kg/m³ Keurmerk: ENplus A1 Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Bezorging Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-05T10:01:56Z
+  Updated: 2026-12-12T14:47:05Z
   Vendor: Ten Damme
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Ten_Damme_witte_houtpellets_halve_pallet_pelletvoordeel.png?v=1768826574
   Price: € 279,00 EUR
 - [PURE POWER - Volle Pallet Houtpellets - ENplus A1 - Incl bezorging](https://www.pelletvoordeel.nl/products/pure-power-houtpellets-enplus-a1-incl-bezorging): Pure Power Houtpellets Ontdek de betrouwbare warmte van Pure Power houtpellets. Deze hoogwaardige pellets zijn gemaakt van 100% zuiver, onbehandeld hout en bieden een optimale verbranding voor een efficiënte en duurzame warmtebron. Belangrijkste voordelen: Hoge calorische waarde – levert veel warmte per kilo Laag asgehalte – minder schoonmaak, meer comfort Constant van kwaliteit – gelijkmatige korrelgrootte en vochtgehalte Duurzaam geproduceerd – afkomstig uit verantwoord beheerde bossen De oranje zakken van Pure Power zijn een herkenbaar kwaliteitslabel: ideaal voor gebruik in pelletkachels en -ketels. Dankzij hun zuivere samenstelling en constante prestaties geniet je van een comfortabele warmte, terwijl je bijdraagt aan een schonere leefomgeving. Inclusief thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-05T11:02:02Z
+  Updated: 2026-12-12T11:05:47Z
   Vendor: Pure Power
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pure_Power_Pellets_volle_pallet_thuisbezorgd_pelletvoordeel.jpg?v=1790861727
   Price: € 649,00 EUR
 - [Jaarlijks Pelletkachel Onderhoud + Vegen](https://www.pelletvoordeel.nl/products/pelletkachel-onderhoud): Jaarlijks Pelletkachel Onderhoud Met ons jaarlijks pelletkachel onderhoud blijft jouw kachel veilig, efficiënt en storingsvrij werken. Onze ervaren monteurs zorgen voor een grondige reiniging, controle en afstelling, zodat jij het hele stookseizoen zonder zorgen kunt genieten van een warme woning. Goed onderhoud verlengt de levensduur van je pelletkachel, verlaagt het pelletverbruik en voorkomt onverwachte storingen. Wat is inbegrepen? Tijdens het jaarlijkse onderhoud voeren wij onder andere de volgende werkzaamheden uit: Grondige reiniging van de kachel Reiniging & controle van de rookgasafvoer Technische controle Inspectie van afdichtingen Afstelling & testen Onderhoudsrapport & advies De genoemde prijs is inclusief service en voorrijkosten Waarom jaarlijks onderhoud? Minder kans op storingen Lager pelletverbruik Betere warmteafgifte Verhoogde veiligheid Langere levensduur van je kachel Goed om te weten Deze dienst is momenteel alleen mogelijk in Friesland en Groningen Geschikt voor alle merken pellet kachels Onderhoud wordt uitgevoerd bij jou thuis Eventuele reparaties of vervanging van onderdelen zijn niet inbegrepen en worden altijd vooraf besproken Twee kachels laten reinigen? Heb je twee kachels die onderhoud nodig hebben? Dat kan tijdens één afspraak. Selecteer tijdens het bestellen de optie ‘Onderhoudsbeurt – 2 kachels’. Beide kachels worden vervolgens tijdens dezelfde afspraak na elkaar onderhouden. Let op: de twee kachels moeten zich in de directe nabijheid van elkaar bevinden. 👉 Vink dan de optie voor 2 kachels aan tijdens het bestelproces.Heb je nog vragen en/of opmerkingen over het jaarlijkse onderhoud? Neem dan contact met ons op!
-  Updated: 2026-11-27T08:37:36Z
+  Updated: 2026-12-07T12:44:06Z
   Vendor: Service
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletkachel_onderhoud_da5d084c-3a26-4ae5-9ea4-f2209f1aa2dc.jpg?v=1790777911
   Price: € 0,00 EUR
 - [TEN DAMME - Witte Houtpellets - ENplus A1 - 66 zakken - 990 KG - Incl bezorging](https://www.pelletvoordeel.nl/products/ten-damme-witte-houtpellets-enplus-a1-66-zakken-990-kg-incl-bezorging): Ten Damme Houtpellets Ontdek de krachtige en consistente warmte van Ten Damme houtpellets. Deze kwalitatieve pellets worden geproduceerd uit 100% zuiver, onbehandeld hout en staan garant voor een efficiënte, schone en betrouwbare verbranding, ideaal voor dagelijks gebruik. Belangrijkste voordelen: Hoge calorische waarde – maximale warmteopbrengst met minimaal verbruik Laag asgehalte – minder onderhoud en een schonere kachel Constante kwaliteit – gelijkmatige pelletvorm en stabiel vochtgehalte Duurzaam geproduceerd – afkomstig uit verantwoord beheerde houtbronnen De witte zakken van Ten Damme staan bekend om zijn degelijkheid en betrouwbaarheid. Geschikt voor zowel pelletkachels als pelletketels en geliefd om hun constante prestaties. Met de witte Ten Damme houtpellets kies je voor comfortabele warmte, hoge efficiëntie en een milieubewuste verwarmingsoplossing. Specificaties Ten Damme Gewicht: 15 kg Doorsnede: 6 mm Asgehalte: 0,47 % As-smeltpunt: 1310 °C Calorische waarde: 4,9 kWh/kg Vochtgehalte: 6,6 % Fijnstof: 0,2% Bulkdichtheid: 720 kg/m³ Keurmerk: ENplus A1 Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 2-3 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-05T09:15:56Z
+  Updated: 2026-12-12T14:47:42Z
   Vendor: Ten Damme
   Product Type: 
   Availability: Available
@@ -230,7 +291,7 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/TenDamme-BruinePellets-Pelletvoordeel1.jpg?v=1774355290
   Price: € 591,00 EUR
 - [PELFIN Pellets - Bruin - DINplus - 84 zakken - 1050KG - Incl bezorging](https://www.pelletvoordeel.nl/products/pelfin-pellets-bruin-dinplus-84-zakken-1050kg-bezorging): Ontdek Pelfin Pellets, de hoogwaardige bruine loofhoutpellets voor uitstekende prestaties in je pelletkachel. Inclusief bezorging!
-  Updated: 2026-12-02T16:33:07Z
+  Updated: 2026-12-11T12:02:06Z
   Vendor: Pelfin
   Product Type: 
   Availability: Available
@@ -244,7 +305,7 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/PINE_KAY_-_TEN_DAMME.jpg?v=1777552074
   Price: € 561,00 EUR
 - [VERBA Premium Pellets - 66 zakken - 990 KG - Incl bezorging](https://www.pelletvoordeel.nl/products/verba-premium-66-zakken-990-kg-incl-bezorging): Voordelige Verba Premium pellets, ENplus A1 gecertificeerd voor een optimale verbranding. Prijs Inclusief levering van 66 zakken van 990 KG binnen Nederland
-  Updated: 2026-12-04T17:56:26Z
+  Updated: 2026-12-12T22:12:47Z
   Vendor: Verba
   Product Type: 
   Availability: Available
@@ -258,21 +319,21 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/ForgePremium-Pelletvoordeel.jpg?v=1786995977
   Price: € 659,00 EUR
 - [Badger Pellets - 975 KG - 65 Zakken - Enplus A1 - 100% Naaldhout - Incl bezorging](https://www.pelletvoordeel.nl/products/badger-premium-quality-houtpellets-enplus-a1-100-naaldhout): BADGER Pellets® Premium Houtpellets, 100% Lokaal & Duurzaam BADGER Houtpellets zijn de ideale keuze voor wie op zoek is naar een hoogwaardige, betrouwbare en duurzame brandstof. Deze premium houtpellets van het merk Badger worden geproduceerd uit 100% naaldhout (spar, lariks en douglas) en zijn volledig vrij van lijm of chemische toevoegingen, een echt natuurproduct. Waarom kiezen voor Badger Houtpellets? 100% lokaal en hernieuwbaar – vervaardigd uit hout binnen een straal van 100 km rond de productielocaties (Virton, Thimister en Roost) DIN Plus- en EN plus A1-gecertificeerd volgens de strenge Europese norm EN 14961-2 Hoge verbrandingswaarde van ongeveer 18 MJ/kg (>5,2 kWh/kg) voor optimaal rendement Zeer laag asgehalte (± 0,3%) – minder onderhoud aan uw kachel of ketel Extra ontstoft (fijnstof < 0,5%) voor comfortabel gebruik, zowel bij het inblazen als bij het handmatig vullen PEFC-gecertificeerd hout afkomstig uit duurzaam beheerde bossen De enige “CO₂-verlagende” pellets op de markt: dankzij lokale bevoorrading en eigen groene energie levert elke zak van 15 kg een emissiereductie van 2,1 kg CO₂ op. Specificaties Badger pellets Inhoud: 15 kg per zak Diameter: 6 mm 65 papieren zakken op een pallet Totaal 975 KG Badger houtpellets zijn ook in bulkgoed verkrijgbaar. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 3-5 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-04T16:05:35Z
+  Updated: 2026-12-06T17:16:11Z
   Vendor: Badger
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Badger_hele_pellet_hoofdafbeeldling_pelletvoordeel.jpg?v=1790858782
   Price: € 599,00 EUR
 - [Badger - Premium Quality Houtpellets - Enplus A1 - 100% Naaldhout](https://www.pelletvoordeel.nl/products/badger-premium-quality-houtpellets-enplus-a1-100-naaldhout-1): BADGER Pellets® Premium Houtpellets, 100% Lokaal & Duurzaam BADGER Houtpellets zijn de ideale keuze voor wie op zoek is naar een hoogwaardige, betrouwbare en duurzame brandstof. Deze premium houtpellets van het merk Badger worden geproduceerd uit 100% naaldhout (spar, lariks en douglas) en zijn volledig vrij van lijm of chemische toevoegingen, een echt natuurproduct. Waarom kiezen voor Badger Houtpellets? 100% lokaal en hernieuwbaar – vervaardigd uit hout binnen een straal van 100 km rond de productielocaties (Virton, Thimister en Roost) DIN Plus- en EN plus A1-gecertificeerd volgens de strenge Europese norm EN 14961-2 Hoge verbrandingswaarde van ongeveer 18 MJ/kg (>5,2 kWh/kg) voor optimaal rendement Zeer laag asgehalte (± 0,3%) – minder onderhoud aan uw kachel of ketel Extra ontstoft (fijnstof < 0,5%) voor comfortabel gebruik, zowel bij het inblazen als bij het handmatig vullen PEFC-gecertificeerd hout afkomstig uit duurzaam beheerde bossen De enige “CO₂-verlagende” pellets op de markt: dankzij lokale bevoorrading en eigen groene energie levert elke zak van 15 kg een emissiereductie van 2,1 kg CO₂ op. Specificaties Badger pellets Inhoud: 15 kg per zak Diameter: 6 mm 65 papieren zakken op een pallet Totaal 975 KG Badger houtpellets zijn ook in bulkgoed verkrijgbaar. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 3-5 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-04T15:45:06Z
+  Updated: 2026-12-07T14:22:05Z
   Vendor: Badger
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/BadgerpelletsPelletvoordeel.jpg?v=1787925167
   Price: € 519,00 EUR
 - [Badger - Premium Quality Houtpellets - Enplus A1 - 100% Naaldhout - Per losse zak](https://www.pelletvoordeel.nl/products/badger-premium-quality-houtpellets-enplus-a1-100-naaldhout-per-losse-zak): BADGER Pellets® Premium Houtpellets, 100% Lokaal & Duurzaam BADGER Houtpellets zijn de ideale keuze voor wie op zoek is naar een hoogwaardige, betrouwbare en duurzame brandstof. Deze premium houtpellets van het merk Badger worden geproduceerd uit 100% naaldhout (spar, lariks en douglas) en zijn volledig vrij van lijm of chemische toevoegingen, een echt natuurproduct. Waarom kiezen voor Badger Houtpellets? 100% lokaal en hernieuwbaar – vervaardigd uit hout binnen een straal van 100 km rond de productielocaties (Virton, Thimister en Roost) DIN Plus- en EN plus A1-gecertificeerd volgens de strenge Europese norm EN 14961-2 Hoge verbrandingswaarde van ongeveer 18 MJ/kg (>5,2 kWh/kg) voor optimaal rendement Zeer laag asgehalte (± 0,3%) – minder onderhoud aan uw kachel of ketel Extra ontstoft (fijnstof < 0,5%) voor comfortabel gebruik, zowel bij het inblazen als bij het handmatig vullen PEFC-gecertificeerd hout afkomstig uit duurzaam beheerde bossen De enige “CO₂-verlagende” pellets op de markt: dankzij lokale bevoorrading en eigen groene energie levert elke zak van 15 kg een emissiereductie van 2,1 kg CO₂ op. Specificaties Badger pellets Inhoud: 15 kg per zak Diameter: 6 mm Badger houtpellets zijn ook in bulkgoed verkrijgbaar. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 3-5 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-04T16:07:00Z
+  Updated: 2026-12-12T10:15:09Z
   Vendor: Badger
   Product Type: 
   Availability: Available
@@ -336,21 +397,21 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletopslagbox1.jpg?v=1790767424
   Price: € 59,95 EUR
 - [Houtpellets Pelletbox XL Met Deksel - 70 Liter - voor 45 KG Pellets- 66,4 Cm Hoog - Kunststof](https://www.pelletvoordeel.nl/products/houtpellets-opslag-xl-met-deksel-70-liter-45-kg-66-4-cm-hoog-kunststof): EDA Pelletbox Jura Montania XL - 70 Liter, Voor 45 kg Pellets - Met Deksel, Wielen en Milieuvriendelijk Ontwerp De EDA Pelletbox Jura Montania XL is de perfecte oplossing voor het efficiënt en stijlvol opbergen van houtpellets in de buurt van uw pelletkachel. Met een royale inhoud van 70 liter biedt deze box plaats aan maximaal 45 kg pellets. Dankzij het slimme ontwerp met geïntegreerde vensters en wielen is de box niet alleen praktisch, maar ook gemakkelijk in gebruik. Daarnaast draagt het milieuvriendelijke materiaal bij aan duurzaam wonen. Kenmerken: Ruime capaciteit: Geschikt voor maximaal 45 kg houtpellets (70 liter inhoud), ideaal voor intensief gebruik. Praktisch ontwerp: Uitgerust met 3 transparante vensters, waarmee u eenvoudig het pelletniveau kunt controleren. Mobiliteit: Voorzien van 4 geïntegreerde, multidirectionele wielen (360 graden), zodat de box gemakkelijk te verplaatsen is, zelfs wanneer deze vol is. Milieuvriendelijk: Gemaakt van gerecyclede kunststoffen voor de behuizing en voorzien van een stevig deksel van 14 mm dik sparrenhout, afkomstig van PEFC-gecertificeerde bossen voor duurzaam beheer. Bescherming: Het goed sluitende deksel houdt pellets droog en beschermd tegen vocht en stof. Afmetingen: Hoogte: 66,4 cm Inhoud: 70 liter Met de EDA Pelletbox Jura Montania XL combineert u functionaliteit, duurzaamheid en stijl. Deze pelletbox is een must-have voor pelletkacheleigenaren die waarde hechten aan een nette en georganiseerde opslagoplossing, terwijl ze bijdragen aan een duurzame levensstijl. Bestel hem vandaag nog en maak het opbergen en bijvullen van uw houtpellets eenvoudiger dan ooit!
-  Updated: 2026-11-10T09:34:28Z
+  Updated: 2026-12-11T09:46:03Z
   Vendor: EDA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/pelletopslagbox1-70liter-pelletvoordeel1.jpg?v=1790767784
   Price: € 79,95 EUR
 - [Kunststof Pelletschep XL – 2,4 liter – voor 1,5 kg pellets – met zeefsysteem - Zwart](https://www.pelletvoordeel.nl/products/houtpellets-pelletbox-xl-met-deksel-70-liter-voor-45-kg-pellets-66-4-cm-hoog-kunststof-kopie): Pelletschop met zeefsysteem voor eenvoudig en schoon vullen van je pelletkachel Met de EDA Jura Montania XL pelletschop vul je jouw pelletkachel snel, eenvoudig en efficiënt. De ruime schop heeft een inhoud van 2,4 liter en biedt plaats aan maximaal 1,5 kg houtpellets. Ideaal voor het gemakkelijk overbrengen van pellets van de opslag naar de kachel. Dankzij het geïntegreerde zeefsysteem met dubbele bodem worden houtstof en kleine deeltjes tijdens het vullen opgevangen. Zo voorkom je dat onnodig veel stof in je pelletkachel terechtkomt. De opvangbak kan eenvoudig worden geopend, waardoor het verzamelde stof snel en netjes kan worden verwijderd. De pelletschop is voorzien van een ergonomische handgreep, waardoor hij comfortabel en stabiel in de hand ligt tijdens het vullen. Bovendien is de schop gemaakt van 100% gerecycled kunststof, waardoor je kiest voor een praktische oplossing met aandacht voor duurzaamheid. Belangrijkste voordelen Ruime inhoud: 2,4 liter, geschikt voor maximaal ca. 1,5 kg pellets Geïntegreerd zeefsysteem: vangt houtstof en kleine deeltjes op Eenvoudig te reinigen: opvangbak kan worden geopend voor snelle lediging Ergonomische handgreep: comfortabel en gemakkelijk in gebruik Gemaakt van 100% gerecycled kunststof Ideaal voor het vullen van pelletkachels Geproduceerd in Frankrijk Productspecificaties Merk: EDA Model: Jura Montania XL Type: Pelletschop Kleur: Zwart Inhoud: 2,4 liter Capaciteit: ca. 1,5 kg houtpellets Materiaal: gerecycled kunststof Hoogte: 219 mm Breedte: 193 mm Diepte: 165 mm Toepassing: het eenvoudig en schoon vullen van een pelletkachel
-  Updated: 2026-12-03T15:23:42Z
+  Updated: 2026-12-11T09:31:32Z
   Vendor: EDA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletschep1.jpg?v=1790768193
   Price: € 14,95 EUR
 - [Kunstof Pelletschep – 1 liter – voor 0,7 kg pellets – met zeefsysteem - Zwart](https://www.pelletvoordeel.nl/products/kunstof-pelletschep-1-liter-voor-0-7-kg-pellets-met-zeefsysteem-zwart): Pelletschep met zeefsysteem voor eenvoudig en schoon vullen van je pelletkachel Met de EDA Jura Montania XL pelletschep vul je jouw pelletkachel snel, eenvoudig en efficiënt. De ruime schep heeft een inhoud van 1 liter en biedt plaats aan maximaal 0,7 kg houtpellets. Ideaal voor het gemakkelijk overbrengen van pellets van de opslag naar de kachel. Dankzij het geïntegreerde zeefsysteem met dubbele bodem worden houtstof en kleine deeltjes tijdens het vullen opgevangen. Zo voorkom je dat onnodig veel stof in je pelletkachel terechtkomt. De opvangbak kan eenvoudig worden geopend, waardoor het verzamelde stof snel en netjes kan worden verwijderd. De pelletschep is voorzien van een ergonomische handgreep, waardoor hij comfortabel en stabiel in de hand ligt tijdens het vullen. Bovendien is de schep gemaakt van 100% gerecycled kunststof, waardoor je kiest voor een praktische oplossing met aandacht voor duurzaamheid. Belangrijkste voordelen Ruime inhoud: 1 liter, geschikt voor maximaal ca. 0,7 kg pellets Geïntegreerd zeefsysteem: vangt houtstof en kleine deeltjes op Eenvoudig te reinigen: opvangbak kan worden geopend voor snelle lediging Ergonomische handgreep: comfortabel en gemakkelijk in gebruik Gemaakt van 100% gerecycled kunststof Ideaal voor het vullen van pelletkachels Geproduceerd in Frankrijk Productspecificaties Merk: EDA Model: Jura Type: Pelletschep Kleur: Zwart Inhoud: 1 liter Capaciteit: ca. 0,7 kg houtpellets Materiaal: gerecycled kunststof Hoogte: 182 mm Breedte: 158 mm Diepte: 118 mm Toepassing: het eenvoudig en schoon vullen van een pelletkachel
-  Updated: 2026-12-04T17:56:26Z
+  Updated: 2026-12-12T12:10:51Z
   Vendor: EDA
   Product Type: 
   Availability: Available
@@ -371,7 +432,7 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/2_969a6d51-ca90-45c4-bffa-2f044efab2cc.jpg?v=1790771785
   Price: € 29,95 EUR
 - [Badger Pellets (450 KG) - Enplus A1 - 100% Naaldhout - Incl bezorging](https://www.pelletvoordeel.nl/products/badger-pellets-450-kg-enplus-a1-100-naaldhout-incl-bezorging): BADGER Pellets® Premium Houtpellets, 100% Lokaal & Duurzaam BADGER Houtpellets zijn de ideale keuze voor wie op zoek is naar een hoogwaardige, betrouwbare en duurzame brandstof. Deze premium houtpellets van het merk Badger worden geproduceerd uit 100% naaldhout (spar, lariks en douglas) en zijn volledig vrij van lijm of chemische toevoegingen, een echt natuurproduct. Waarom kiezen voor Badger Houtpellets? 100% lokaal en hernieuwbaar – vervaardigd uit hout binnen een straal van 100 km rond de productielocaties (Virton, Thimister en Roost) DIN Plus- en EN plus A1-gecertificeerd volgens de strenge Europese norm EN 14961-2 Hoge verbrandingswaarde van ongeveer 18 MJ/kg (>5,2 kWh/kg) voor optimaal rendement Zeer laag asgehalte (± 0,3%) – minder onderhoud aan uw kachel of ketel Extra ontstoft (fijnstof < 0,5%) voor comfortabel gebruik, zowel bij het inblazen als bij het handmatig vullen PEFC-gecertificeerd hout afkomstig uit duurzaam beheerde bossen De enige “CO₂-verlagende” pellets op de markt: dankzij lokale bevoorrading en eigen groene energie levert elke zak van 15 kg een emissiereductie van 2,1 kg CO₂ op. Specificaties Badger pellets Inhoud: 15 kg per zak Diameter: 6 mm 30 papieren zakken op een pallet Totaal 450 KG Badger houtpellets zijn ook in bulkgoed verkrijgbaar. Thuisbezorgen Wij bezorgen houtpellets door heel Nederland (m.u.v. de Waddeneilanden). We zorgen voor een vlotte en zorgvuldige levering op het door jou gekozen adres. Plaats je een bestelling op werkdagen voor 12:00 uur met een afleveradres in Nederland, dan wordt je bestelling de eerstvolgende werkdag bij ons opgehaald en ontvang je je bestelling een dag later. De verzendkosten worden automatisch in de winkelwagen berekend. Levering binnen 3-5 werkdagen Afleverdatum zelf kiezen in de winkelwagen De levering gebeurt via onze betrouwbare transporteur
-  Updated: 2026-12-04T16:05:37Z
+  Updated: 2026-12-12T10:11:02Z
   Vendor: Badger
   Product Type: 
   Availability: Available
@@ -385,7 +446,7 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletkachel_onderhoud_da5d084c-3a26-4ae5-9ea4-f2209f1aa2dc.jpg?v=1790777911
   Price: € 0,00 EUR
 - [Forge Premium - Houtpellets - ENplus A1 - Per losse zak](https://www.pelletvoordeel.nl/products/forge-premium-quality-houtpellets-enplus-a1-100-naaldhout-per-losse-zak): Forge Premium Pellets Verwarm je huis op een duurzame en efficiënte manier met Forge Premium pellets, speciaal geschikt voor gebruik in pelletkachels. Deze hoogwaardige houtpellets zorgen voor een constante, betrouwbare warmteafgifte en een schone verbranding, zodat je optimaal profiteert van je kachel. Kenmerken: Zuivere samenstelling: 100% natuurlijk hout, zonder lijm, chemicaliën of kunstmatige bindmiddelen, belangrijk voor een schone werking van je pelletkachel. Laag asgehalte: minder as betekent minder vaak legen en reinigen van de asbak, en minder slijtage aan je kachel. Hoog rendement: door het lage vochtpercentage leveren deze pellets veel warmte per kilo, wat zorgt voor een efficiënte stookkachel en lager verbruik. Constante verbranding: een gelijkmatige afbrand zorgt voor een stabiele temperatuur in huis, zonder schommelingen. Weinig rookontwikkeling: ideaal voor een schone verbranding binnenshuis, met minimale belasting voor het rookkanaal en de kachelonderdelen. Praktische, luchtdichte zak: de zwarte zak beschermt de pellets tegen vocht, wat essentieel is voor een optimale verbranding en langere houdbaarheid. Toepassing Forge Premium pellets zijn uitermate geschikt voor alle gangbare pelletkachels en cv-ketels op pellets. Door hun consistente kwaliteit voorkom je storingen, verstoppingen en onnodig onderhoud aan je kachel. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres.
-  Updated: 2026-12-04T12:10:56Z
+  Updated: 2026-12-11T10:55:42Z
   Vendor: Forge
   Product Type: 
   Availability: Available
@@ -453,12 +514,66 @@
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Pelletkachelonderhoudstoringservice.jpg?v=1792582065
   Price: € 0,00 EUR
 - [FORGE PREMIUM - Pellets - ENplus A1 - 100% Naaldhout - 66 zakken - 990 KG](https://www.pelletvoordeel.nl/products/forge-premium-pellets-enplus-a1-100-naaldhout-66-zakken-990-kg): Forge Premium Pellets Verwarm je huis op een duurzame en efficiënte manier met Forge Premium pellets, speciaal geschikt voor gebruik in pelletkachels. Deze hoogwaardige houtpellets zorgen voor een constante, betrouwbare warmteafgifte en een schone verbranding, zodat je optimaal profiteert van je kachel. Kenmerken: Zuivere samenstelling: 100% natuurlijk hout, zonder lijm, chemicaliën of kunstmatige bindmiddelen, belangrijk voor een schone werking van je pelletkachel. Laag asgehalte: minder as betekent minder vaak legen en reinigen van de asbak, en minder slijtage aan je kachel. Hoog rendement: door het lage vochtpercentage leveren deze pellets veel warmte per kilo, wat zorgt voor een efficiënte stookkachel en lager verbruik. Constante verbranding: een gelijkmatige afbrand zorgt voor een stabiele temperatuur in huis, zonder schommelingen. Weinig rookontwikkeling: ideaal voor een schone verbranding binnenshuis, met minimale belasting voor het rookkanaal en de kachelonderdelen. Praktische, luchtdichte zak: de zwarte zak beschermt de pellets tegen vocht, wat essentieel is voor een optimale verbranding en langere houdbaarheid. Toepassing Forge Premium pellets zijn uitermate geschikt voor alle gangbare pelletkachels en cv-ketels op pellets. Door hun consistente kwaliteit voorkom je storingen, verstoppingen en onnodig onderhoud aan je kachel. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres.
-  Updated: 2026-12-04T08:16:08Z
+  Updated: 2026-12-08T12:53:26Z
   Vendor: Forge
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/ForgePremium-Pelletvoordeel.jpg?v=1786995977
   Price: € 529,00 EUR
+- [Forge - Houtpellets - ENplus A1 - Per losse zak](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak): Forge Premium Pellets Verwarm je huis op een duurzame en efficiënte manier met Forge Premium pellets, speciaal geschikt voor gebruik in pelletkachels. Deze hoogwaardige houtpellets zorgen voor een constante, betrouwbare warmteafgifte en een schone verbranding, zodat je optimaal profiteert van je kachel. Kenmerken: Zuivere samenstelling: 100% natuurlijk hout, zonder lijm, chemicaliën of kunstmatige bindmiddelen, belangrijk voor een schone werking van je pelletkachel. Laag asgehalte: minder as betekent minder vaak legen en reinigen van de asbak, en minder slijtage aan je kachel. Hoog rendement: door het lage vochtpercentage leveren deze pellets veel warmte per kilo, wat zorgt voor een efficiënte stookkachel en lager verbruik. Constante verbranding: een gelijkmatige afbrand zorgt voor een stabiele temperatuur in huis, zonder schommelingen. Weinig rookontwikkeling: ideaal voor een schone verbranding binnenshuis, met minimale belasting voor het rookkanaal en de kachelonderdelen. Praktische, luchtdichte zak: de zwarte zak beschermt de pellets tegen vocht, wat essentieel is voor een optimale verbranding en langere houdbaarheid. Toepassing Forge Premium pellets zijn uitermate geschikt voor alle gangbare pelletkachels en cv-ketels op pellets. Door hun consistente kwaliteit voorkom je storingen, verstoppingen en onnodig onderhoud aan je kachel. Afhalen in Drachten Je kunt je bestelling afhalen aan de Richterlaan 12 in Drachten. Wij zijn vrijdag- en zaterdagochtend geopend. Op andere dagen is afhalen mogelijk op afspraak. Neem hiervoor vooraf even contact met ons op. Tijdens het afrekenen kies je eenvoudig je afhaaldag. We helpen je natuurlijk graag met het inladen van je pellets! Lokale bezorging Bestel je houtpellets eenvoudig via de webshop en laat ze bij je thuis bezorgen. Wij bezorgen met onze eigen lokale bezorgzorgservice in de drie noordelijke provincie. Zo ben je altijd verzekerd van snelle en betrouwbare levering. Elke week rijden we een vaste bezorgronde. We stemmen het bezorgmoment samen met je af, zodat je precies weet wanneer je je houtpellets kunt verwachten. De bezorgkosten worden in de winkelwagen automatisch berekend op basis van het afleveradres.
+  Updated: 2026-12-11T15:13:48Z
+  Vendor: Forge
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Forge_Pellets_9b715284-fa9f-4057-a35b-9cea99b0d74a.jpg?v=1793189064
+  - [1 zak - 15 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756699992)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/Forge_Pellets_9b715284-fa9f-4057-a35b-9cea99b0d74a.jpg?v=1793189064
+    Price: € 7,90 EUR
+  - [5 zakken - 75 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756732760)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/5_x_Forge_Wood_Pellets.jpg?v=1793189075
+    Price: € 39,50 EUR
+  - [10 zakken - 150 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756765528)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/10_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 78,50 EUR
+  - [15 zakken - 225 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756798296)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/15_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 118,00 EUR
+  - [20 zakken - 300 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756831064)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/20_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 157,00 EUR
+  - [25 zakken - 375 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756863832)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/25_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 196,50 EUR
+  - [30 zakken - 450 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756896600)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/30_x_Forge_Wood_Pellets.jpg?v=1793189086
+    Price: € 235,50 EUR
+  - [40 zakken - 600 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756929368)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/40_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 301,00 EUR
+  - [50 zakken - 750 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756962136)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/50_x_Forge_Wood_Pellets_61de47ec-47f5-435d-9c59-a53015e6b5e8.jpg?v=1793189140
+    Price: € 376,00 EUR
+  - [60 zakken - 900 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955756994904)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/60_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 451,00 EUR
+  - [66 zakken - 990 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955757027672)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/66_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 496,00 EUR
+  - [84 zakken - 1260 KG](https://www.pelletvoordeel.nl/products/forge-premium-houtpellets-enplus-a1-per-losse-zak?variant=58955757060440)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0894/4350/0376/files/84_x_Forge_Wood_Pellets.jpg?v=1793189085
+    Price: € 619,00 EUR
 
 ## Collections
 
@@ -466,40 +581,40 @@
   Updated: 2026-10-21T20:56:23Z
   Total Products: 1
 - [Afhalen in Drachten of lokaal bezorgd](https://www.pelletvoordeel.nl/collections/pellets): Houtpellets ENplus A1 nodig in Friesland, Groningen of Drenthe? Afhalen in Drachten of lokaal thuisbezorgd. Bekijk ons aanbod en bestel online.
-  Updated: 2026-12-05T12:15:14Z
-  Total Products: 28
+  Updated: 2026-12-12T12:24:41Z
+  Total Products: 26
 - [Briketten voordelig bestellen?](https://www.pelletvoordeel.nl/collections/briketten): Bestel Briketten voordelig en kies zelf: afhalen in Drachten of thuisbezorging. De beste keuze voor jouw brandstof!
   Updated: 2026-11-21T12:18:57Z
   Total Products: 3
 - [Houtpellets thuis laten bezorgen?](https://www.pelletvoordeel.nl/collections/houtpellets-thuisbezorgd): Houtpellets bestellen? Bij Pelletvoordeel laten we jouw Houtpellets snel en voordelig thuisbezorgen. Geen gesjouw, alleen gemak!
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-12T12:24:41Z
   Total Products: 16
 - [Pelletkachel Onderhoud Friesland](https://www.pelletvoordeel.nl/collections/pelletkachel-onderhoud): Professioneel pelletkachel onderhoud in Friesland en Groningen. Zorg voor een optimale werking van uw kachel met onze service.
-  Updated: 2026-12-01T12:29:22Z
+  Updated: 2026-12-08T12:20:06Z
   Total Products: 3
 - [Aszuigers voor je pelletkachel](https://www.pelletvoordeel.nl/collections/aszuigers): Ontdek de beste Aszuigers voor je pelletkachel. Verleng de levensduur van je kachel en zorg voor veilige verbranding. Lees onze gids!
-  Updated: 2026-12-03T15:19:27Z
+  Updated: 2026-12-11T12:27:11Z
   Total Products: 3
 - [Pure Power Pellets voordelig bestellen?](https://www.pelletvoordeel.nl/collections/pure-power): Bestel Pure Power houtpellets voordelig en profiteer van hoge kwaliteit voor uw verwarmingsbehoeften!
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-12T12:24:41Z
   Total Products: 11
 - [Verba Pellets voordelig kopen? Bekijk het aanbod op](https://www.pelletvoordeel.nl/collections/verba-pellets): Verba pellets zijn hoogwaardige, FSC-gecertificeerde houtpellets uit Oekraïne. Bestel nu en profiteer van ons scherpe aanbod!
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-12T12:24:41Z
   Total Products: 5
 - [Pelfin Houtpellets](https://www.pelletvoordeel.nl/collections/pelfin): Bestel Pelfin houtpellets voordelig online en ontdek ons ruime aanbod voor de beste prijs per zak. Snel en gemakkelijk geleverd!
   Updated: 2026-12-03T12:18:59Z
   Total Products: 4
 - [Ten Damme Pellets](https://www.pelletvoordeel.nl/collections/ten-damme): Bestel online of haal af in Drachten. Voordelige Ten Damme Pellets 🔥 Bekijk het aanbod in onze webshop. Houtpellets van topkwaliteit
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-12T12:24:41Z
   Total Products: 6
 - [Aanbieding](https://www.pelletvoordeel.nl/collections/aanbieding): Op zoek naar pellets aanbiedingen? Vergelijk prijzen, bespaar slim en koop hoogwaardige houtpellets tegen de beste deals. Tips + actuele kortingen!
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-11T15:13:47Z
   Total Products: 5
 - [Piniera](https://www.pelletvoordeel.nl/collections/piniera): Op zoek naar Piniera pellets? Dan ben je bij Pelletvoordeel aan het juiste adres. Piniera houtpellets behoren tot de absolute top als het gaat om kwaliteit, rendement en schone verbranding.
   Updated: 2026-11-13T12:25:19Z
   Total Products: 4
 - [Badger](https://www.pelletvoordeel.nl/collections/badger): Badger houtpellets ENplus A1 (100% naaldhout) kopen? Per zak of volle pallet. Afhalen in Drachten of bezorging in Friesland, Groningen & Drenthe.
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-12T12:24:41Z
   Total Products: 4
 - [Vita Holz](https://www.pelletvoordeel.nl/collections/vita-holz): Vita Holz houtpellets: Duitse topkwaliteit, hoog rendement, duurzaam geproduceerd. Bekijk hier het volledige assortiment en bestel vandaag nog.
   Updated: 2026-11-06T15:35:50Z
@@ -508,17 +623,20 @@
   Updated: 2026-11-06T15:35:17Z
   Total Products: 1
 - [Pelletopslag](https://www.pelletvoordeel.nl/collections/pelletopslag): Pelletopslag voor je houtpellets. Ontdek stijlvolle pelletboxen en praktische pelletbakken voor pellets. Bekijk het assortiment en kies jouw pelletbox!
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-11T12:27:11Z
   Total Products: 7
 - [Reiniging](https://www.pelletvoordeel.nl/collections/reiniging)
-  Updated: 2026-11-23T09:15:26Z
+  Updated: 2026-12-12T12:24:41Z
   Total Products: 1
 - [Forge](https://www.pelletvoordeel.nl/collections/forge)
-  Updated: 2026-12-05T12:15:14Z
+  Updated: 2026-12-11T15:13:49Z
   Total Products: 8
 - [Artel](https://www.pelletvoordeel.nl/collections/artel): Ontdek waarom Artel houtpellets (ENplus A1, 100% naaldhout) de beste keuze zijn voor jouw pelletkachel. Schone verbranding en snelle levering.
-  Updated: 2026-12-03T15:04:25Z
-  Total Products: 2
+  Updated: 2026-12-07T13:47:34Z
+  Total Products: 0
+- [Wâldpellets](https://www.pelletvoordeel.nl/collections/waldpellets): Pellets waar je op kunt vertrouwen. 100% naaldhout, ENPLUS A1 gecertificeerd en op tijd geleverd. Ontdek het assortiment van Wâldpellets en bestel eenvoudig online.
+  Updated: 2026-12-09T12:58:35Z
+  Total Products: 0
 
 ## Blogs
 
@@ -600,7 +718,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.pelletvoordeel.nl/policies/privacy-policy)
-  Updated: 2026-12-05T08:20:29Z
+  Updated: 2026-12-08T23:48:46Z
 - [Refund Policy](https://www.pelletvoordeel.nl/policies/refund-policy)
   Updated: 2025-07-05T05:55:26Z
 - [Terms of Service](https://www.pelletvoordeel.nl/policies/terms-of-service)
