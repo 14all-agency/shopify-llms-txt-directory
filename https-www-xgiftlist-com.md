@@ -8,7 +8,7 @@
 - Timezone: Australia/Brisbane
 - Created At: 2025-07-07T11:28:05Z
 - Contact Email: Support@xgiftlist.com
-- Updated At: 2026-12-06T00:31:05.093Z
+- Updated At: 2026-12-13T00:33:33.893Z
 
 X GIFT LIST — Apple Watch Mod Specialist
 
@@ -88,7 +88,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/11dd060b-36a8-431f-8525-a4ca553b181b.png?v=1794478795
     Price: $79.95 USD
 - [AP Luxury Apple Watch Mod Kit | Silver Steel Case & Band](https://www.xgiftlist.com/products/oak-mod-apple-watch-case-strap-set-silver-royal-edition): AP luxury Apple Watch mod kit with a silver stainless steel case and matching steel bracelet. Fits 44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-05T02:47:56Z
+  Updated: 2026-12-08T21:01:47Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -106,7 +106,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/3fc09a6a5b585886b0a784cdc55c9156.png?v=1794474003
     Price: $79.95 USD
 - [AP Apple Watch Mod Kit | Rose Gold Case & Rubber Band](https://www.xgiftlist.com/products/oak-mod-apple-watch-case-strap-set-rose-gold-rubber-edition): AP Apple Watch mod kit: rose gold case with white, blue, black or orange rubber band. Fits 44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:14:28Z
+  Updated: 2026-12-10T11:19:07Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -214,7 +214,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/f3bbb7ec-8fd3-475b-9761-9e475aceed0c.png?v=1794474640
     Price: $89.95 USD
 - [AP Luxury Apple Watch Mod Kit | Silver Case & Rubber Band](https://www.xgiftlist.com/products/oak-mod-apple-watch-case-strap-set-silver-rubber-edition): AP luxury Apple Watch mod kit: silver case with black, blue or white rubber band. Fits 44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-05T02:47:57Z
+  Updated: 2026-12-12T17:59:08Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -396,7 +396,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/107f7948-d712-42d0-bb1a-eb11adff3dd1.png?v=1793030398
     Price: $59.95 USD
 - [AP Apple Watch Rubber Band | Black Strap](https://www.xgiftlist.com/products/oak-mod-apple-watch-strap-phantom-black-edition): AP Apple Watch rubber band in black with silver or black buckle. Fits 38–49mm, Series 1–12, SE & Ultra. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:18:22Z
+  Updated: 2026-12-09T16:05:10Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Band
   Availability: Available
@@ -696,7 +696,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/70e6d849-40e5-4460-b5be-36795f64b702.png?v=1794496682
     Price: $89.95 USD
 - [PP Luxury Apple Watch Mod Kit | Gold Steel Case & Band](https://www.xgiftlist.com/products/nautilus-mod-apple-watch-case-strap-set-gold-edition): PP luxury Apple Watch mod kit with a gold stainless steel case and bracelet. Fits 40/41/44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:19:22Z
+  Updated: 2026-12-06T21:47:26Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -748,7 +748,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/5104E077-135C-4E52-9A36-F70D1F40774F.png?v=1794495357
     Price: $79.95 USD
 - [PP Luxury Apple Watch Mod Kit | Silver Steel Case & Band](https://www.xgiftlist.com/products/nautilus-mod-apple-watch-case-strap-set-silver-edition): PP luxury Apple Watch mod kit with a silver stainless steel case and bracelet. Fits 40/41/44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-04T14:50:52Z
+  Updated: 2026-12-12T08:55:24Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -901,7 +901,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/15f19929-1230-4c50-b3dc-2160d8e78f3b_dac87a11-3b3b-4c90-bd78-3b917d847e6b.png?v=1793789506
     Price: $49.95 USD
 - [RLX Apple Watch Jubilee Band | Two-Tone Stainless Steel](https://www.xgiftlist.com/products/classic-mod-apple-watch-strap-silver-black-jubilee-edition): RLX two-tone Apple Watch Jubilee band in silver & gold, black or rose gold. Fits 40–49mm, Series 4–12, SE & Ultra. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:21:10Z
+  Updated: 2026-12-12T20:45:16Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Band
   Availability: Available
@@ -991,7 +991,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/2029974d-0a7f-43e7-8ca1-9fa0527af97d.png?v=1793030782
     Price: $49.95 USD
 - [RLX Apple Watch Oyster Band | Silver Stainless Steel](https://www.xgiftlist.com/products/classic-mod-apple-watch-strap-silver-oyster-edition): RLX Apple Watch Oyster band in 316L stainless steel: silver, gold, rose gold or black. Fits 40–49mm incl. Ultra. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:21:09Z
+  Updated: 2026-12-11T02:59:56Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Band
   Availability: Available
@@ -1229,7 +1229,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/090b1b69-236f-4592-a164-2dd5dd222b6e.png?v=1793030951
     Price: $59.95 USD
 - [RLX GMT Apple Watch Mod Kit | Titanium-Color Case & Band](https://www.xgiftlist.com/products/apple-watch-mod-zinc-alloy-case-rubber-strap-silver-gmt-style): RLX GMT Apple Watch mod kit: titanium-color case with GMT bezel and rubber band. Fits 44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:23:08Z
+  Updated: 2026-12-08T18:40:21Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -1247,7 +1247,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/abc952bb-d496-478a-a63c-a8fb4397c429.png?v=1794558826
     Price: $77.95 USD
 - [RLX GMT Apple Watch Mod Kit | Black Case & Rubber Band](https://www.xgiftlist.com/products/apple-watch-mod-zinc-alloy-case-rubber-strap-black-gmt-style): RLX GMT Apple Watch mod kit: black case with GMT bezel and matching rubber band. Fits 44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:23:07Z
+  Updated: 2026-12-12T02:58:05Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -1265,7 +1265,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/66e1a9b3-dd05-4a02-98b1-6e2c7017d4b7_de228f45-c511-47c1-b519-63f0ee5b68ee.png?v=1794554917
     Price: $77.95 USD
 - [RLX GMT Apple Watch Mod Kit | Rose Gold Case & Rubber Band](https://www.xgiftlist.com/products/apple-watch-mod-zinc-alloy-case-rubber-strap-rose-gold-gmt-style): RLX GMT Apple Watch mod kit: rose gold case with GMT bezel and rubber band. Fits 44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:23:08Z
+  Updated: 2026-12-12T18:19:07Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -1343,7 +1343,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/531b0fe5-7844-47da-8092-b3e97e26e659.png?v=1794554832
     Price: $77.95 USD
 - [RLX GMT Apple Watch Mod Kit | Black & Blue Case & Band](https://www.xgiftlist.com/products/apple-watch-mod-zinc-alloy-case-rubber-strap-batman-gmt-style): RLX GMT Apple Watch mod kit: case with black & blue GMT bezel and rubber band. Fits 44/45/46mm, Series 4–11 & SE. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:24:07Z
+  Updated: 2026-12-12T23:04:55Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -1361,30 +1361,25 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/3a3fd47e-65a3-4974-8c15-19104b34ffa6.png?v=1794554798
     Price: $77.95 USD
 - [RM Apple Watch Mod Kit | Smoke Black Case & TPU Band](https://www.xgiftlist.com/products/smoke-black-apple-watch-case-tpu-band-set-rm-style): RM Apple Watch mod kit: smoke black case with TPU band in 4 colors. Fits 44/45/46mm, Series 4–12, SE & Ultra 49mm. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:26:00Z
+  Updated: 2026-12-12T19:59:34Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/fce7c722-2eb7-4f7e-a40f-0055d858cae3.png?v=1794991080
+  Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/1bc5ec18-65f8-4993-9442-c1a4ca1a4396_17aaabc1-5a88-42a9-9990-5da1b8ede648.png?v=1797097301
   - [Black / 44mm (Series 4/5/6/SE)](https://www.xgiftlist.com/products/smoke-black-apple-watch-case-tpu-band-set-rm-style?variant=50837640708325)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/fce7c722-2eb7-4f7e-a40f-0055d858cae3.png?v=1794991080
     Price: $79.95 USD
   - [Black / 45mm (Series 7/8/9)](https://www.xgiftlist.com/products/smoke-black-apple-watch-case-tpu-band-set-rm-style?variant=50837640741093)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/fce7c722-2eb7-4f7e-a40f-0055d858cae3.png?v=1794991080
     Price: $79.95 USD
   - [Black / 46mm (Series 10/11)](https://www.xgiftlist.com/products/smoke-black-apple-watch-case-tpu-band-set-rm-style?variant=50837640773861)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/fce7c722-2eb7-4f7e-a40f-0055d858cae3.png?v=1794991080
     Price: $79.95 USD
   - [Black / 46mm (Series 12)](https://www.xgiftlist.com/products/smoke-black-apple-watch-case-tpu-band-set-rm-style?variant=67627510202597)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/fce7c722-2eb7-4f7e-a40f-0055d858cae3.png?v=1794991080
     Price: $79.95 USD
   - [Black / 49mm (Ultra 1/2/3/4)](https://www.xgiftlist.com/products/smoke-black-apple-watch-case-tpu-band-set-rm-style?variant=50837640806629)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/fce7c722-2eb7-4f7e-a40f-0055d858cae3.png?v=1794991080
     Price: $79.95 USD
   - [Yellow / 44mm (Series 4/5/6/SE)](https://www.xgiftlist.com/products/smoke-black-apple-watch-case-tpu-band-set-rm-style?variant=50837641101541)
     Availability: Available
@@ -1447,7 +1442,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/47c93374-b54e-400e-be53-1609ddc8fa20.png?v=1794990988
     Price: $79.95 USD
 - [CSO Rugged Apple Watch Mod Kit | Stainless Steel Case & Band](https://www.xgiftlist.com/products/gold-apple-watch-stainless-steel-case-band-set-sport-style): CSO rugged Apple Watch mod kit: stainless steel case and band in 5 finishes. Fits 42–49mm, Series 4–12, SE & Ultra. Free shipping & 30-day returns.
-  Updated: 2026-12-05T16:25:36Z
+  Updated: 2026-12-12T02:43:36Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -1621,7 +1616,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/77bd8931-499b-496f-897f-f606a1a28d26.png?v=1795143362
     Price: $59.95 USD
 - [AP Apple Watch Ultra Mod Kit | Silver Case & Rubber Band](https://www.xgiftlist.com/products/silver-steel-apple-watch-ultra-case-rubber-band-set-royal-oak-mod-kit): AP Apple Watch Ultra mod kit: silver case with rubber band in 6 colors. Fits Ultra 1/2/3/4 49mm. Free shipping & 30-day returns. Watch not included.
-  Updated: 2026-12-04T05:25:20Z
+  Updated: 2026-12-11T16:08:05Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -1723,7 +1718,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/276468be-d8e4-4b59-b668-693e3c66e7de.png?v=1795086723
     Price: $79.95 USD
 - [AP Apple Watch Ultra Mod Kit | Silver Case & Steel Band](https://www.xgiftlist.com/products/silver-apple-watch-ultra-aluminum-case-steel-band-set-royal-oak-mod-kit): AP Apple Watch Ultra mod kit with a silver case and matching steel band. Fits Ultra 1/2/3/4 49mm. Free shipping & 30-day returns. Watch not included.
-  Updated: 2026-12-05T11:26:55Z
+  Updated: 2026-12-10T15:14:06Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -2035,7 +2030,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/dccafeb6-af8d-4b27-abdd-bb4e7ce9e3a6.png?v=1795080105
     Price: $73.95 USD
 - [Explorer Apple Watch Mod Kit | Series 12 46mm Rugged Case](https://www.xgiftlist.com/products/xgl-explorer-integrated-pc-case-band-blk-shell-2026): Explorer rugged Apple Watch mod kit: integrated case and band in 5 colors. Fits 44/45/46mm incl. Series 12 46mm. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:28:51Z
+  Updated: 2026-12-06T11:12:05Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -2439,7 +2434,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/de96efaba3a992bfe40f3f218fa8b436.jpg?v=1794410318
     Price: $89.95 USD
 - [AP Apple Watch Ultra Mod Kit | Two-Tone Case & Rubber Band](https://www.xgiftlist.com/products/apple-watch-ultra-case-rubber-band-set-ap-royal-oak-mod-kit): AP Apple Watch Ultra mod kit: silver, black or rose gold case with two-tone rubber band. Fits Ultra 49mm. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:29:48Z
+  Updated: 2026-12-06T17:42:28Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -2489,7 +2484,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/858ba5f6-0d35-47dd-ad4a-148b2d26b453.png?v=1794477842
     Price: $129.95 USD
 - [AP Luxury Apple Watch Ultra Mod Kit | Aluminum Case & Steel Band](https://www.xgiftlist.com/products/apple-watch-ultra-case-steel-band-set-ap-royal-oak-mod-kit): AP Apple Watch Ultra mod kit: aviation-grade aluminum case with a 316L steel band in silver, black or rose gold. Fits Ultra 1–4 49mm. Free shipping.
-  Updated: 2026-12-05T09:17:55Z
+  Updated: 2026-12-12T13:04:26Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -2561,7 +2556,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/44-46_3.png?v=1795002541
     Price: $119.95 USD
 - [RM Apple Watch Ultra Mod Kit | Metal Armor Case & Band](https://www.xgiftlist.com/products/apple-watch-metal-armor-rm-mod-kit-ultra-49mm): RM Apple Watch Ultra mod kit: metal armor case and band with butterfly clasp, 4 colors. Fits Ultra 1/2/3/4 49mm. Free shipping & 30-day returns.
-  Updated: 2026-12-04T03:29:48Z
+  Updated: 2026-12-11T17:50:46Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Mod Kit
   Availability: Available
@@ -2583,14 +2578,14 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/49_2.png?v=1795002541
     Price: $119.95 USD
 - [500+ Luxury Watch Faces (Free Gift)](https://www.xgiftlist.com/products/free-500-luxury-watch-faces): 500+ luxury watch faces for your Apple Watch, free with your order. Download link and setup guide are sent in your order confirmation email. Digital item, no shipping.
-  Updated: 2026-12-05T22:55:31Z
+  Updated: 2026-12-12T23:14:28Z
   Vendor: X GIFT LIST
   Product Type: Free Gift
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/eb2a76f58593793d9914153b944023d0.png?v=1795521472
   Price: $0.00 USD
 - [Royal Pop Rubber Strap & Steel Case Conversion Kit for Swatch x AP – Silver](https://www.xgiftlist.com/products/swatch-x-ap-royal-pop-full-cover-case-rubber-band-set): Royal Pop conversion kit: silver steel case and FKM rubber strap for the Swatch x AP Royal Pop. 8 colors, 3 or 12 o'clock. Free shipping. Watch not included.
-  Updated: 2026-12-05T18:36:26Z
+  Updated: 2026-12-10T22:11:06Z
   Vendor: X GIFT LIST
   Product Type: Royal Pop Mod Kit
   Availability: Available
@@ -2722,7 +2717,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/14_Red_Crown_12.png?v=1795688930
     Price: $198.95 USD
 - [Royal Pop Metal Bracelet & Steel Case Conversion Kit for Swatch x AP](https://www.xgiftlist.com/products/swatch-x-ap-royal-pop-case-band-mod-kit-lock-screw): Royal Pop conversion kit: steel case and metal bracelet for the Swatch x AP Royal Pop. Silver, black or rose gold, 3 or 12 o'clock. Watch not included.
-  Updated: 2026-12-05T05:04:17Z
+  Updated: 2026-12-10T05:13:11Z
   Vendor: X GIFT LIST
   Product Type: Royal Pop Mod Kit
   Availability: Available
@@ -2752,7 +2747,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/06_RoseGold_Crown_12.png?v=1796128829
     Price: $148.95 USD
 - [AP Silver Steel Apple Watch Series 12 Mod Kit 46mm | X GIFT LIST](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-silver-steel): AP-style silver 316L steel case and bracelet for Apple Watch Series 12 (46mm), Ceramic or Aluminum/Titanium fit. Free US shipping, 30-day returns, 500+ watch faces.
-  Updated: 2026-12-04T03:30:45Z
+  Updated: 2026-12-12T23:14:21Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -2766,7 +2761,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/02_Silver_Blue.png?v=1795690225
     Price: $118.95 USD
 - [AP Black Steel Apple Watch Series 12 Mod Kit 46mm | X GIFT LIST](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-steel): AP-style black 316L steel case and bracelet for Apple Watch Series 12 (46mm), Ceramic or Aluminum/Titanium fit. Free US shipping, 30-day returns, 500+ watch faces.
-  Updated: 2026-12-05T23:53:05Z
+  Updated: 2026-12-12T23:14:28Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -2780,7 +2775,7 @@ Official website: https://www.xgiftlist.com
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/03_Black_Black.png?v=1795690292
     Price: $118.95 USD
 - [AP Rose Gold Steel Apple Watch Series 12 Mod Kit 46mm | X GIFT LIST](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-rose-gold-steel): AP-style rose gold 316L steel case and bracelet for Apple Watch Series 12 (46mm), Ceramic or Aluminum/Titanium fit. Free US shipping, 30-day returns, 500+ watch faces.
-  Updated: 2026-12-04T08:54:13Z
+  Updated: 2026-12-06T19:29:02Z
   Vendor: X GIFT LIST
   Product Type: Apple Watch Case & Band Set
   Availability: Available
@@ -2793,100 +2788,135 @@ Official website: https://www.xgiftlist.com
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/01_Rose_Gold_Brown.png?v=1795690317
     Price: $118.95 USD
-[List Continued](https://www.xgiftlist.com/a/llms-agent/llms.txt?shop=1d4hmx-am.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU1NDA5MjU2NDcwOSwibGFzdF92YWx1ZSI6IjE1NTU0MDkyNTY0NzA5In0%3D)
+- [AP Black Rubber Apple Watch Series 12 Mod Kit 46mm | X GIFT LIST](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber): AP-style black case with rubber band for Apple Watch Series 12 (46mm) in 7 band colors. Ceramic or Aluminum/Titanium fit. Free US shipping, 30-day returns.
+  Updated: 2026-12-11T11:47:21Z
+  Vendor: X GIFT LIST
+  Product Type: Apple Watch Case & Band Set
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/07_Black_Frame_Black_Band.png?v=1795752828
+  - [Black / 46mm (Series 12 Ceramic)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070931173)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/07_Black_Frame_Black_Band.png?v=1795752828
+    Price: $98.95 USD
+  - [Black / 46mm (Series 12 Aluminum/Titanium)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070963941)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/07_Black_Frame_Black_Band.png?v=1795752828
+    Price: $98.95 USD
+  - [Red / 46mm (Series 12 Ceramic)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070537957)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/01_Black_Frame_Red_Band.png?v=1795752812
+    Price: $98.95 USD
+  - [Red / 46mm (Series 12 Aluminum/Titanium)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070570725)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/01_Black_Frame_Red_Band.png?v=1795752812
+    Price: $98.95 USD
+  - [Yellow / 46mm (Series 12 Ceramic)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070603493)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/02_Black_Frame_Yellow_Band.png?v=1795752815
+    Price: $98.95 USD
+  - [Yellow / 46mm (Series 12 Aluminum/Titanium)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070636261)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/02_Black_Frame_Yellow_Band.png?v=1795752815
+    Price: $98.95 USD
+  - [White / 46mm (Series 12 Ceramic)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070669029)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/03_Black_Frame_White_Band.png?v=1795752818
+    Price: $98.95 USD
+  - [White / 46mm (Series 12 Aluminum/Titanium)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070701797)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/03_Black_Frame_White_Band.png?v=1795752818
+    Price: $98.95 USD
+  - [Navy Blue / 46mm (Series 12 Ceramic)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070734565)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/04_Black_Frame_Navy_Band.png?v=1795752820
+    Price: $98.95 USD
+  - [Navy Blue / 46mm (Series 12 Aluminum/Titanium)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070767333)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/04_Black_Frame_Navy_Band.png?v=1795752820
+    Price: $98.95 USD
+  - [Green / 46mm (Series 12 Ceramic)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070800101)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/05_Black_Frame_Green_Band.png?v=1795752823
+    Price: $98.95 USD
+  - [Green / 46mm (Series 12 Aluminum/Titanium)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070832869)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/05_Black_Frame_Green_Band.png?v=1795752823
+    Price: $98.95 USD
+  - [Gray / 46mm (Series 12 Ceramic)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070865637)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/06_Black_Frame_Gray_Band.png?v=1795752825
+    Price: $98.95 USD
+  - [Gray / 46mm (Series 12 Aluminum/Titanium)](https://www.xgiftlist.com/products/ap-apple-watch-series-12-mod-kit-black-rubber?variant=68363070898405)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0758/7125/6805/files/06_Black_Frame_Gray_Band.png?v=1795752825
+    Price: $98.95 USD
+[List Continued](https://www.xgiftlist.com/a/llms-agent/llms.txt?shop=1d4hmx-am.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU1NDA5MjYzMDI0NSwibGFzdF92YWx1ZSI6IjE1NTU0MDkyNjMwMjQ1In0%3D)
 
 ## Collections
 
-- [Build Your Custom Seiko Mod Watch](https://www.xgiftlist.com/collections/custom-seiko-mod-australia): Design and build your own custom Seiko mod watch in Australia using our online configurator. Create personalised watches with NH34, NH35, NH38, NH72, and VK63 movements.
-  Updated: 2026-11-08T06:02:39Z
-  Total Products: 7
-- [Classic-Mod Collection](https://www.xgiftlist.com/collections/classic-seiko-mod): Explore the Classic Mod collection by WATCH MODS. Custom-built automatic watches powered by reliable TMI movements such as NH35. Clean designs, everyday style, and hand-assembled quality.
-  Updated: 2026-11-08T05:58:57Z
-  Total Products: 11
-- [Chrono-Mod Collection](https://www.xgiftlist.com/collections/chrono-seiko-mod): Discover the Chrono Mod collection by WATCH MODS. Custom-built chronograph watches powered by the VK63 mecha-quartz movement, designed for precision timing and personalised style.
-  Updated: 2026-11-08T09:30:28Z
-  Total Products: 12
-- [Gmt-Mod Collection](https://www.xgiftlist.com/collections/gmt-seiko-mod): Explore the GMT Mod collection by WATCH MODS. Custom-built dual-time watches powered by the NH34 automatic movement, perfect for travel and everyday wear with personalised style.
-  Updated: 2026-11-24T16:51:12Z
-  Total Products: 7
-- [Nautiko Collection](https://www.xgiftlist.com/collections/nautiko-seiko-mod): Explore the Nautiko collection by WATCH MODS. Custom-built automatic watches powered by NH35 and NH38 movements, featuring nautical-inspired designs and everyday versatility.
-  Updated: 2026-11-08T09:30:28Z
-  Total Products: 7
-- [Aquamod Collection](https://www.xgiftlist.com/collections/aqua-seiko-mod): Discover the Aquamod collection by WATCH MODS. Custom-built automatic watches featuring sporty cases and comfortable rubber bands, powered by reliable TMI movements for everyday wear.
-  Updated: 2026-11-24T16:51:54Z
-  Total Products: 5
-- [Dive Mod Collection](https://www.xgiftlist.com/collections/dive-seiko-mod-nh35): Explore the Dive Mod collection by WATCH MODS. Custom-built automatic dive-style watches powered by reliable TMI movements, designed for sporty everyday wear and personalised style.
-  Updated: 2026-11-08T09:30:28Z
-  Total Products: 7
-- [Octa Mod Collection](https://www.xgiftlist.com/collections/octa-seiko-mod): Discover the Octamod collection by WATCH MODS. Custom-built automatic watches featuring integrated-bracelet designs and reliable TMI movements, crafted for modern everyday style.
-  Updated: 2026-11-08T09:30:28Z
-  Total Products: 7
 - [AP Style Apple Watch Case & Band](https://www.xgiftlist.com/collections/oak-mod-apple-watch-case): AP style Apple Watch mod kits with an octagonal bezel and integrated steel or rubber band. Fits 44–49mm incl. Ultra. Free US shipping & 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 28
 - [PP Style Apple Watch Case & Band](https://www.xgiftlist.com/collections/nautilus-mod-apple-watch-strap): PP style Apple Watch mod kits with a rounded steel case and slim bracelet. Fits 40–46mm Apple Watch. Free US shipping & 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 7
 - [Classic Mod Apple Watch Case&Band](https://www.xgiftlist.com/collections/classic-mod-apple-watch-case-strap): Discover classic-inspired Apple Watch cases and matching bands for an elevated everyday look. Browse mod kit styles and compatible watch sizes.
-  Updated: 2026-11-24T12:18:53Z
+  Updated: 2026-12-11T12:26:33Z
   Total Products: 3
 - [RLX Diver Apple Watch Case & Band](https://www.xgiftlist.com/collections/sub-mod-apple-watch-case-strap): RLX diver style Apple Watch mod kits with a dive-style bezel, steel case and steel or TPU band. Free US shipping & 30-day returns.
-  Updated: 2026-12-04T12:37:21Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 11
 - [Outdoor Mod Apple Watch Cases & Bands](https://www.xgiftlist.com/collections/gym-mod-apple-watch-case-strap): Shop rugged sport Apple Watch cases and bands designed for a bold everyday look. Explore outdoor styles and check model and size compatibility.
-  Updated: 2026-12-01T12:27:11Z
+  Updated: 2026-12-09T12:20:51Z
   Total Products: 20
 - [Shop All Apple Watch Cases & Bands](https://www.xgiftlist.com/collections/for-apple-watch-lovers): Browse every Apple Watch case and band at X GIFT LIST: steel cases, rubber and steel bands in AP, PP, RLX and rugged styles for 42–49mm. Free US shipping & 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 77
 - [Apple Watch Mod Kits-Best ](https://www.xgiftlist.com/collections/best--apple-watch-mod-kits): Our best- Apple Watch case and band sets in AP, PP and RLX styles. Stainless steel, free US shipping and 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-11T12:26:33Z
   Total Products: 9
 - [Metal Apple Watch Bands](https://www.xgiftlist.com/collections/metal-apple-watch-straps): Discover metal Apple Watch bands and bracelet styles for a sophisticated wristwatch look. Explore finishes and find the right fit for your watch.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 39
 - [Apple Watch Mod Kits](https://www.xgiftlist.com/collections/apple-watch-mod-kits): Shop Apple Watch mod kits from $59.95: stainless steel case and band sets in AP, PP, RLX and rugged styles for 40–49mm. Free US shipping, 30-day returns, 500+ free watch faces.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 42
 - [38mm Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/38mm-apple-watch-straps-and-mod-kits): Browse 38mm Apple Watch bands and accessories. Explore stylish options and check individual product compatibility before choosing a new look.
-  Updated: 2026-11-24T12:18:53Z
+  Updated: 2026-12-11T12:26:33Z
   Total Products: 9
 - [40mm Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/40mm-apple-watch-straps-and-mod-kits): Shop 40mm Apple Watch bands and accessories in a range of everyday and statement styles. Check product compatibility before ordering.
-  Updated: 2026-11-24T12:18:53Z
+  Updated: 2026-12-11T12:26:33Z
   Total Products: 9
 - [41mm Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/41mm-apple-watch-straps-and-mod-kits): Discover 41mm Apple Watch bands, cases and mod kit styles. Browse available designs and confirm your Apple Watch model before selecting a fit.
-  Updated: 2026-11-24T12:18:53Z
+  Updated: 2026-12-11T12:26:33Z
   Total Products: 9
 - [42mm Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/42mm-apple-watch-straps-and-mod-kits): Explore 42mm Apple Watch bands and mod kit options with distinctive styling. Verify your watch generation and case fit before ordering.
-  Updated: 2026-12-01T12:27:11Z
+  Updated: 2026-12-11T12:26:33Z
   Total Products: 17
 - [44mm Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/44mm-apple-watch-straps-and-mod-kits): 44mm Apple Watch mod kits for Series 4, 5, 6 & SE: stainless steel case & band sets in AP, PP & RLX styles. Free US shipping & 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 57
 - [45mm Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/45mm-apple-watch-straps-and-mod-kits): 45mm Apple Watch mod kits for Series 7, 8 & 9: stainless steel case & band sets in AP, PP & RLX styles. Free US shipping & 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 57
 - [46mm Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/46mm-apple-watch-straps-and-mod-kits): 46mm Apple Watch mod kits for Series 10, 11 & 12: stainless steel case & band sets in AP, PP & RLX styles. Free US shipping & 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 53
 - [49mm Ultra Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/49mm-apple-watch-straps-and-mod-kits): Apple Watch Ultra mod kits for 49mm Ultra 1, 2, 3 & 4: steel and rugged case & band sets in AP and RM styles. Free US shipping & 30-day returns.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 42
 - [RM Mod Apple Watch Case&Band](https://www.xgiftlist.com/collections/rm-mod-apple-watch-case-strap): RM style Apple Watch mod kits featuring bold armor case designs and matching bands. Compare styles and check model compatibility.
-  Updated: 2026-12-02T12:20:05Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 6
 - [CSO Style Apple Watch Case & Band](https://www.xgiftlist.com/collections/gym-sport-mod-apple-watch-case-band-copy): CSO style rugged Apple Watch case and band sets with a sporty, retro look. Check your size and series. Free US shipping & 30-day returns.
-  Updated: 2026-12-01T12:27:11Z
+  Updated: 2026-12-09T12:20:51Z
   Total Products: 18
 - [Apple Watch Band](https://www.xgiftlist.com/collections/apple-watch-band): Shop Apple Watch bands and straps in metal, rubber and more. Discover distinctive designs and find a compatible fit for your Apple Watch.
-  Updated: 2026-12-03T12:22:22Z
+  Updated: 2026-12-11T12:26:33Z
   Total Products: 16
 - [Whoop Band](https://www.xgiftlist.com/collections/whoop-band): Explore WHOOP band and replacement strap styles for a new look. Browse colours and materials, and check your device compatibility before ordering.
   Updated: 2026-11-23T13:49:20Z
   Total Products: 5
-- [For Seiko Mod Lovers](https://www.xgiftlist.com/collections/for-seiko-mod-lovers): Browse Seiko mod-inspired watches and accessories in distinctive styles. Explore the collection and review individual product specifications.
-  Updated: 2026-11-24T16:52:34Z
-  Total Products: 52
 - [For Cup Lovers](https://www.xgiftlist.com/collections/for-cup-lovers): Explore the X GIFT LIST collection for cup lovers. Browse available gifts and accessories and discover practical, fun finds.
   Updated: 2026-11-23T13:49:20Z
   Total Products: 10
@@ -2896,18 +2926,21 @@ Official website: https://www.xgiftlist.com
 - [For EDC Lovers](https://www.xgiftlist.com/collections/for-edc-lovers): Browse gifts and accessories for everyday carry enthusiasts. Explore useful, distinctive finds in the X GIFT LIST EDC collection.
   Updated: 2026-11-23T13:49:20Z
   Total Products: 0
-- [Seiko Mod Watches](https://www.xgiftlist.com/collections/seiko-mod-watches): Explore Seiko Mod watches featuring Japanese automatic movements, custom designs, GMT watches and premium stainless steel cases. Shop X GIFT LIST.
-  Updated: 2026-11-24T16:53:05Z
-  Total Products: 46
 - [S12 Apple Watch Bands & Mod Kits](https://www.xgiftlist.com/collections/s12-apple-watch-bands-mod-kits)
-  Updated: 2026-12-03T12:22:22Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 15
 - [Royal Pop Straps & Conversion Kits](https://www.xgiftlist.com/collections/royal-pop-swatch-x-ap-mod-kit): Royal Pop straps, metal bracelets & cases for Swatch x AP. Wear your Royal Pop on the wrist: steel, carbon fiber, diamond & rainbow bezels. 3 or 12 o'clock.
-  Updated: 2026-12-05T12:21:35Z
+  Updated: 2026-12-12T12:30:14Z
   Total Products: 16
 - [Shop All Apple Watch Mod Kits](https://www.xgiftlist.com/collections/all)
-  Updated: 2026-12-05T12:21:35Z
-  Total Products: 66
+  Updated: 2026-12-12T17:50:57Z
+  Total Products: 69
+- [GTA6](https://www.xgiftlist.com/collections/gta6)
+  Updated: 2026-12-12T17:50:57Z
+  Total Products: 4
+- [Neon Drive Retro Car & Fridge Stickers](https://www.xgiftlist.com/collections/gta-style-stickers): Take the game beyond the screen. Discover GTA-inspired stickers and waterproof vinyl decals for cars, fridges, laptops and more. Free worldwide shipping.
+  Updated: 2026-12-12T17:50:57Z
+  Total Products: 3
 
 ## Blogs
 
@@ -3035,6 +3068,12 @@ Official website: https://www.xgiftlist.com
     Author: Chris.L
   - [Enhance Your Apple Watch with the Black Steel Sub Mod Kit: A Guide to the Perfect Apple Watch Case Strap and Band](https://www.xgiftlist.com/blogs/news/enhance-your-apple-watch-with-the-black-steel-sub-mod-kit-a-guide-to-the-perfect-apple-watch-case-strap-and-band): Enhance Your Apple Watch with the Black Steel Sub Mod Kit: A Guide to the Perfect Apple Watch Case Strap and Band
     Updated: 2026-12-03T00:20:33Z
+    Author: Chris.L
+  - [Elevate Your Apple Watch Style with the Black Steel Nautilus Mod Kit Featuring a Distinctive Apple Watch Case and Band Set](https://www.xgiftlist.com/blogs/news/elevate-your-apple-watch-style-with-the-black-steel-nautilus-mod-kit-featuring-a-distinctive-apple-watch-case-and-band-set): Elevate Your Apple Watch Style with the Black Steel Nautilus Mod Kit Featuring a Distinctive Apple Watch Case and Band Set
+    Updated: 2026-12-08T00:06:05Z
+    Author: Chris.L
+  - [Revamp Your Apple Watch with the AP Royal Oak Mod Kit Silver Integrating a Stunning Apple Watch Case and Rubber Band Set](https://www.xgiftlist.com/blogs/news/revamp-your-apple-watch-with-the-ap-royal-oak-mod-kit-silver-integrating-a-stunning-apple-watch-case-and-rubber-band-set): Revamp Your Apple Watch with the AP Royal Oak Mod Kit Silver Integrating a Stunning Apple Watch Case and Rubber Band Set
+    Updated: 2026-12-10T00:22:06Z
     Author: Chris.L
 
 ## Store Pages
