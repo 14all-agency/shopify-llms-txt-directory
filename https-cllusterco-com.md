@@ -9,7 +9,7 @@
 - Created At: 2026-11-06T02:19:16Z
 - Contact Email: support@vettedarc.com
 - Contact Phone: 17753939406
-- Updated At: 2026-12-07T00:19:15.425Z
+- Updated At: 2026-12-14T00:24:22.366Z
 
 ## Products
 
@@ -993,6 +993,15 @@
   - [Personalized Jewelry: Why It Remains a Trending Gift Option](https://cllusterco.com/blogs/news/personalized-jewelry-why-it-remains-a-trending-gift-option): Personalized Jewelry: Why It Remains a Trending Gift Option
     Updated: 2026-12-06T12:00:55Z
     Author: Custom jewelry
+  - [The Educational Benefits of Gifting Personalized Items](https://cllusterco.com/blogs/news/the-educational-benefits-of-gifting-personalized-items): The Educational Benefits of Gifting Personalized Items
+    Updated: 2026-12-07T12:01:43Z
+    Author: Custom jewelry
+  - [Unlocking the Emotional Impact of Personalized Jewelry and Gifts](https://cllusterco.com/blogs/news/unlocking-the-emotional-impact-of-personalized-jewelry-and-gifts): Unlocking the Emotional Impact of Personalized Jewelry and Gifts
+    Updated: 2026-12-10T12:01:48Z
+    Author: Custom jewelry
+  - [How to Choose Personalized Gifts That Truly Connect with the Recipient](https://cllusterco.com/blogs/news/how-to-choose-personalized-gifts-that-truly-connect-with-the-recipient): How to Choose Personalized Gifts That Truly Connect with the Recipient
+    Updated: 2026-12-13T12:00:51Z
+    Author: Custom jewelry
 
 ## Store Pages
 
@@ -1008,7 +1017,7 @@
 ## Policies
 
 - [Privacy Policy](https://cllusterco.com/policies/privacy-policy)
-  Updated: 2026-11-06T02:19:21Z
+  Updated: 2026-12-10T00:19:36Z
 - [Shipping Policy](https://cllusterco.com/policies/shipping-policy)
   Updated: 2026-11-19T19:39:53Z
 - [Refund Policy](https://cllusterco.com/policies/refund-policy)
