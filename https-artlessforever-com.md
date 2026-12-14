@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2019-07-02T20:30:19Z
 - Contact Email: concierge@artlessforever.com
-- Updated At: 2026-12-06T01:19:56.807Z
+- Updated At: 2026-12-14T01:01:44.443Z
 
 ## Products
 
 - [Women's Mid-Rise A-Line Stretch Mini Skirt in Black](https://artlessforever.com/products/kit-mid-rise-a-line-stretch-mini-skirt-black): Shop women's mid-rise A-line stretch mini skirt in black. 90s-inspired silhouette with a flattering fit for timeless minimalist style.
-  Updated: 2026-11-28T05:45:09Z
+  Updated: 2026-12-12T20:29:36Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Not Available
     Price: $48.00 USD
 - [Women's Mid-Rise Stretch Knit Mini Skirt in Black](https://artlessforever.com/products/easy-skirt-womens-mid-rise-stretch-knit-mini-skirt-black): Shop women's mid-rise stretch knit mini skirt in black. Made from soft stretch knit with a clean A-line silhouette that moves seamlessly from day to night.
-  Updated: 2026-12-04T02:06:06Z
+  Updated: 2026-12-13T19:03:16Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: $48.00 USD
 - [Women's Relaxed Mid-Rise Wide-Leg Linen Blend Pants in Navy Blue](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-navy-blue): Shop women's relaxed mid-rise wide-leg linen blend pants in navy blue. Lightweight linen cotton fabric with an elastic pull-on waistband for all-day comfort.
-  Updated: 2026-12-02T14:17:22Z
+  Updated: 2026-12-13T20:55:31Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -73,8 +73,29 @@
   - [XL](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-navy-blue?variant=49334986113307)
     Availability: Available
     Price: $144.00 USD
+- [Women's Relaxed Mid-Rise Wide-Leg Linen Blend Pants in White](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-white): Shop women's relaxed mid-rise wide-leg linen blend pants in white. Lightweight linen cotton fabric with an elastic pull-on waistband for all-day comfort.
+  Updated: 2026-12-13T17:45:19Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/linen-relaxed-pants-white-533796.jpg?v=1725197503
+  - [XS](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-white?variant=49334986899739)
+    Availability: Available
+    Price: $144.00 USD
+  - [Small](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-white?variant=49334986932507)
+    Availability: Not Available
+    Price: $144.00 USD
+  - [Medium](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-white?variant=49334986965275)
+    Availability: Available
+    Price: $144.00 USD
+  - [Large](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-white?variant=49334986998043)
+    Availability: Available
+    Price: $144.00 USD
+  - [XL](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-white?variant=49334987030811)
+    Availability: Not Available
+    Price: $144.00 USD
 - [Women's Mid-Rise Stretch Twill Hotpants Mini Shorts in Jet Black](https://artlessforever.com/products/ellis-mid-rise-stretch-twill-hotpants-mini-shorts-jet-black): Shop women's mid-rise stretch twill hotpants shorts in jet black. Concealed zip front, belt loops, pockets and angular hem for a flattering fit.
-  Updated: 2026-12-02T14:17:21Z
+  Updated: 2026-12-10T20:16:49Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -98,7 +119,7 @@
     Availability: Available
     Price: $100.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in White](https://artlessforever.com/products/haze-stretch-ribbed-cotton-racerback-tank-top-white): Shop women's stretch ribbed cotton racerback tank top in white. Sleeveless design with a sleek, sculpted fit and rounded hem for elevated comfort.
-  Updated: 2026-12-04T22:51:45Z
+  Updated: 2026-12-12T05:11:32Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -122,7 +143,7 @@
     Availability: Available
     Price: $88.00 USD
 - [Women's Stretch Knit Classic Boatneck Tank Top in Sand Beige](https://artlessforever.com/products/easy-tank-stretch-knit-classic-boatneck-tank-top-sand-beige): Shop women's stretch knit classic boatneck tank top in sand beige. Soft, lightweight stretch knit with a subtle drape and clean lines for timeless minimalist style.
-  Updated: 2026-12-02T14:17:20Z
+  Updated: 2026-12-10T20:16:50Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -140,7 +161,7 @@
     Availability: Not Available
     Price: $48.00 USD
 - [Women's Mid-Rise Stretch Knit Mini Skirt in Sand Beige](https://artlessforever.com/products/easy-skirt-womens-mid-rise-stretch-knit-mini-skirt-sand-beige): Shop women's mid-rise stretch knit mini skirt in sand beige. Made from soft stretch knit with a clean A-line silhouette that moves seamlessly from day to night.
-  Updated: 2026-12-02T14:17:20Z
+  Updated: 2026-12-10T20:16:51Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -158,7 +179,7 @@
     Availability: Not Available
     Price: $48.00 USD
 - [Women's Mid-Rise Stretch Twill Hotpants Mini Shorts in Chocolate Brown](https://artlessforever.com/products/ellis-mid-rise-stretch-twill-hotpants-mini-shorts-chocolate-brown): Shop women's mid-rise stretch twill hotpants mini shorts in rich chocolate brown. Concealed zip front, belt loops, pockets and angular hem for a flattering fit.
-  Updated: 2026-12-02T14:17:19Z
+  Updated: 2026-12-12T01:46:47Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -182,7 +203,7 @@
     Availability: Available
     Price: $100.00 USD
 - [Women's Heavyweight 100% Cotton Classic Crew Neck T-Shirt in White](https://artlessforever.com/products/reese-tee-heavyweight-100-cotton-crew-neck-t-shirt-white): Shop women's heavyweight 100% cotton crew neck T-shirt in white. Short sleeve, slightly cropped design with a structured boxy fit for modern classic style.
-  Updated: 2026-12-02T14:17:17Z
+  Updated: 2026-12-12T01:15:04Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -206,7 +227,7 @@
     Availability: Available
     Price: $48.00 USD
 - [Women's Mid-Rise Wide-Leg Pull-On Cotton Modal Pants in Black](https://artlessforever.com/products/drew-mid-rise-wide-leg-pull-on-cotton-modal-pants-black): Shop women's mid-rise wide-leg pull-on cotton modal pants in black. Soft drape with side pockets and an elastic waistband for elevated comfort.
-  Updated: 2026-12-03T17:06:38Z
+  Updated: 2026-12-12T19:28:25Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -230,7 +251,7 @@
     Availability: Not Available
     Price: $144.00 USD
 - [Women's Mid-Rise Wide-Leg Pull-On Cotton Modal Pants in Butter White](https://artlessforever.com/products/drew-mid-rise-wide-leg-pull-on-cotton-modal-pants-butter-white): Shop women's mid-rise wide-leg pull-on cotton modal pants in butter white. Soft drape with side pockets and an elastic waistband for elevated comfort.
-  Updated: 2026-12-02T14:17:18Z
+  Updated: 2026-12-10T20:16:53Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -254,7 +275,7 @@
     Availability: Not Available
     Price: $144.00 USD
 - [Women's Stretch Fitted A-Line Mini Dress in Jet Black](https://artlessforever.com/products/frame-stretch-fitted-a-line-mini-dress-jet-black): Shop women's stretch fitted A-line mini dress in jet black. Sleek bodice with a minimalist design, round neckline, wide straps and invisible back zipper.
-  Updated: 2026-12-04T14:04:57Z
+  Updated: 2026-12-10T20:16:53Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -275,7 +296,7 @@
     Availability: Not Available
     Price: $90.00 USD
 - [Women's Stretch Fitted A-Line Mini Dress in Light Blue](https://artlessforever.com/products/frame-stretch-fitted-a-line-mini-dress-light-blue): Shop women's stretch fitted A-line mini dress in light blue. Sleek bodice with a minimalist design, round neckline, wide straps and invisible back zipper.
-  Updated: 2026-11-25T13:59:19Z
+  Updated: 2026-12-12T01:37:45Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -296,7 +317,7 @@
     Availability: Not Available
     Price: $90.00 USD
 - [Women's Stretch Fitted A-Line Mini Dress in Chocolate Brown](https://artlessforever.com/products/frame-stretch-fitted-a-line-mini-dress-chocolate-brown): Shop women's stretch fitted A-line mini dress in chocolate brown. Sleek bodice with a minimalist design, round neckline, wide straps and invisible back zipper.
-  Updated: 2026-12-05T19:39:26Z
+  Updated: 2026-12-11T00:39:39Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -317,7 +338,7 @@
     Availability: Not Available
     Price: $90.00 USD
 - [Women's Sleeveless Zip-Front Collared Vest Top in Merlot Stripe](https://artlessforever.com/products/kaia-sleeveless-stretch-zip-front-collared-vest-top-merlot-stripe): Shop women's sleeveless stretch zip-front vest top in merlot stripe. Fitted pinstripe fabric with an oversized collar, patch pockets and front zipper closure.
-  Updated: 2026-12-02T14:14:32Z
+  Updated: 2026-12-13T16:24:48Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -341,7 +362,7 @@
     Availability: Available
     Price: $56.00 USD
 - [Women's Sleeveless Zip-Front Collared Vest Top in Baby Blue Stripe](https://artlessforever.com/products/kaia-sleeveless-zip-front-collared-vest-top-baby-blue-stripe): Shop women's sleeveless stretch zip-front vest top in baby blue stripe. Fitted pinstripe fabric with an oversized collar, patch pockets & front zipper closure.
-  Updated: 2026-12-02T14:14:32Z
+  Updated: 2026-12-10T20:16:54Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -365,7 +386,7 @@
     Availability: Available
     Price: $56.00 USD
 - [Women's Sleeveless Zip-Front Collared Vest Top in Jet Black](https://artlessforever.com/products/kaia-sleeveless-zip-front-collared-vest-top-jet-black): Shop women's sleeveless stretch zip-front vest top in jet black. Fitted silhouette with an oversized collar, patch pockets and front zipper closure.
-  Updated: 2026-12-02T14:14:31Z
+  Updated: 2026-12-10T20:16:55Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -389,7 +410,7 @@
     Availability: Not Available
     Price: $56.00 USD
 - [Women's Tailored Low-Rise Stretch Mini Skort in Jet Black](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-jet-black): Shop women's tailored low-rise stretch mini skort in jet black. Stretch fabric with built-in shorts, side pockets and a sleek minimalist design.
-  Updated: 2026-12-02T14:14:31Z
+  Updated: 2026-12-10T20:16:55Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -413,7 +434,7 @@
     Availability: Not Available
     Price: $56.00 USD
 - [Women's Tailored Low-Rise Stretch Mini Skort in Baby Blue Stripe](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-baby-blue-stripe): Shop women's tailored low-rise stretch mini skort in baby blue stripe. Stretch pinstripe fabric with built-in shorts, side pockets and a sleek minimalist design.
-  Updated: 2026-12-02T14:14:31Z
+  Updated: 2026-12-10T20:16:55Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -437,31 +458,31 @@
     Availability: Not Available
     Price: $56.00 USD
 - [Women's Tailored Low-Rise Stretch Mini Skort in Merlot Stripe](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-merlot-stripe): Shop women's tailored low-rise stretch mini skort in merlot stripe. Stretch pinstripe fabric with built-in shorts, side pockets and a sleek minimalist design.
-  Updated: 2026-12-01T19:20:06Z
+  Updated: 2026-12-10T20:16:56Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Screenshot2025-04-30at9.31.50PM.png?v=1746063160
   - [XXS](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-merlot-stripe?variant=50235595063579)
     Availability: Available
-    Price: $26.00 USD
+    Price: $56.00 USD
   - [XS](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-merlot-stripe?variant=50235595096347)
     Availability: Not Available
-    Price: $26.00 USD
+    Price: $56.00 USD
   - [Small](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-merlot-stripe?variant=50235595129115)
     Availability: Available
-    Price: $26.00 USD
+    Price: $56.00 USD
   - [Medium](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-merlot-stripe?variant=50235595161883)
     Availability: Available
-    Price: $26.00 USD
+    Price: $56.00 USD
   - [Large](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-merlot-stripe?variant=50235595194651)
     Availability: Available
-    Price: $26.00 USD
+    Price: $56.00 USD
   - [XL](https://artlessforever.com/products/kaia-tailored-low-rise-stretch-mini-skort-merlot-stripe?variant=50235595227419)
     Availability: Not Available
-    Price: $26.00 USD
+    Price: $56.00 USD
 - [Women's Sand Beige Mini Dress | Sleeveless 90s Bodycon Knit Dress](https://artlessforever.com/products/90s-dress-sand-sleeveless-mini-dress): Women's sand beige sleeveless mini dress inspired by iconic 90s style, featuring a body-skimming fit, soft stretch knit fabric and timeless appeal.
-  Updated: 2026-11-25T13:59:23Z
+  Updated: 2026-12-10T20:16:56Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -485,7 +506,7 @@
     Availability: Not Available
     Price: $60.00 USD
 - [Women's White Mini Dress | Sleeveless 90s Bodycon Knit Dress](https://artlessforever.com/products/90s-dress-white-sleeveless-mini-dress): Women's white sleeveless mini dress inspired by iconic 90s style, featuring a body-skimming fit, soft stretch knit fabric and timeless appeal.
-  Updated: 2026-11-25T13:59:24Z
+  Updated: 2026-12-10T20:16:56Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -509,7 +530,7 @@
     Availability: Not Available
     Price: $60.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in Jet Black](https://artlessforever.com/products/haze-stretch-ribbed-cotton-racerback-tank-top-jet-black): Shop women's stretch ribbed cotton racerback tank top in jet black. Sleeveless design with a sleek, sculpted fit and rounded hem for elevated comfort.
-  Updated: 2026-12-04T21:14:47Z
+  Updated: 2026-12-11T23:06:16Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -524,7 +545,7 @@
     Availability: Available
     Price: $88.00 USD
   - [Medium](https://artlessforever.com/products/haze-stretch-ribbed-cotton-racerback-tank-top-jet-black?variant=50292746551579)
-    Availability: Available
+    Availability: Not Available
     Price: $88.00 USD
   - [Large](https://artlessforever.com/products/haze-stretch-ribbed-cotton-racerback-tank-top-jet-black?variant=50292746584347)
     Availability: Available
@@ -533,7 +554,7 @@
     Availability: Available
     Price: $88.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in Royal Blue](https://artlessforever.com/products/haze-stretch-ribbed-cotton-racerback-tank-top-royal-blue): Shop women's stretch ribbed cotton racerback tank top in royal blue. Sleeveless design with a sleek, sculpted fit and rounded hem for elevated comfort.
-  Updated: 2026-12-02T14:14:30Z
+  Updated: 2026-12-10T20:16:57Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -556,8 +577,29 @@
   - [XL](https://artlessforever.com/products/haze-stretch-ribbed-cotton-racerback-tank-top-royal-blue?variant=50292757004571)
     Availability: Available
     Price: $88.00 USD
+- [Women's Relaxed Mid-Rise Wide-Leg Linen Blend Pants in Jet Black](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-jet-black): Shop women's relaxed mid-rise wide-leg linen blend pants in jet black. Lightweight linen cotton fabric with an elastic pull-on waistband for all-day comfort.
+  Updated: 2026-12-13T21:58:50Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Screenshot2025-07-19at9.05.58PM_df4c21b3-f849-46a5-b173-3acce4e1cb4a.png?v=1771904472
+  - [XS](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-jet-black?variant=50320806904091)
+    Availability: Available
+    Price: $98.00 USD
+  - [Small](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-jet-black?variant=50320806936859)
+    Availability: Not Available
+    Price: $98.00 USD
+  - [Medium](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-jet-black?variant=50320806969627)
+    Availability: Not Available
+    Price: $98.00 USD
+  - [Large](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-jet-black?variant=50320807002395)
+    Availability: Available
+    Price: $98.00 USD
+  - [XL](https://artlessforever.com/products/linen-relaxed-mid-rise-wide-leg-linen-blend-pants-jet-black?variant=50320807035163)
+    Availability: Not Available
+    Price: $98.00 USD
 - [Women's Heavyweight 100% Cotton Crew Neck T-Shirt in Butter Yellow](https://artlessforever.com/products/reese-tee-heavyweight-100-cotton-crew-neck-t-shirt-butter-yellow): Shop women's heavyweight 100% cotton crew neck T-shirt in butter yellow. Short sleeve, slightly cropped design with a structured boxy fit for modern classic style.
-  Updated: 2026-12-02T14:14:30Z
+  Updated: 2026-12-10T20:16:58Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -581,7 +623,7 @@
     Availability: Not Available
     Price: $58.00 USD
 - [Women's Heavyweight 100% Cotton Crew Neck T-Shirt in Navy Blue](https://artlessforever.com/products/reese-tee-heavyweight-100-cotton-crew-neck-t-shirt-navy-blue): Shop women's heavyweight 100% cotton crew neck T-shirt in navy blue. Short sleeve, slightly cropped design with a structured boxy fit for modern classic style.
-  Updated: 2026-12-02T14:14:29Z
+  Updated: 2026-12-11T00:45:22Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -605,7 +647,7 @@
     Availability: Not Available
     Price: $58.00 USD
 - [Women's Heavyweight 100% Cotton Crew Neck T-Shirt in Jet Black](https://artlessforever.com/products/reese-tee-heavyweight-100-cotton-crew-neck-t-shirt-jet-black): Shop women's heavyweight 100% cotton crew neck T-shirt in jet black. Short sleeve, slightly cropped design with a structured boxy fit for modern classic style.
-  Updated: 2026-12-02T20:44:32Z
+  Updated: 2026-12-11T00:43:23Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -629,7 +671,7 @@
     Availability: Not Available
     Price: $58.00 USD
 - [Women's Cashmere Wool Blend Long Sleeve Polo Sweater in Merlot Red](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-merlot-dark-red): Shop women's cashmere wool blend long sleeve polo sweater in merlot dark red. Soft, breathable knit with a ribbed hem, button front and relaxed open collar.
-  Updated: 2026-12-02T14:14:29Z
+  Updated: 2026-12-11T21:07:16Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -653,7 +695,7 @@
     Availability: Not Available
     Price: $220.00 USD
 - [Women's Cashmere Wool Blend Long Sleeve Polo Sweater in Charcoal Gray](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-charcoal-dark-gray): Shop women's cashmere wool blend long sleeve polo sweater in charcoal dark gray. Soft, breathable knit with a ribbed hem, button front and relaxed open collar.
-  Updated: 2026-12-03T04:50:48Z
+  Updated: 2026-12-10T20:16:59Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -670,50 +712,92 @@
   - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-charcoal-dark-gray?variant=50971623751963)
     Availability: Available
     Price: $220.00 USD
+- [Women's Layered Cashmere Wool Blend Knit Lounge Pants in Merlot Red](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-merlot): Shop women's cashmere wool blend knit lounge pants in merlot dark red. Soft, breathable knit with a straight leg, mid-rise fit and layered waistband detailing.
+  Updated: 2026-12-13T15:41:42Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/UntitledCapture1481_7a1b296c-7bec-4358-987d-24bb08569c74.jpg?v=1764092942
+  - [XS](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-merlot?variant=50971798307099)
+    Availability: Not Available
+    Price: $188.00 USD
+  - [Small](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-merlot?variant=50971798339867)
+    Availability: Not Available
+    Price: $188.00 USD
+  - [Medium](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-merlot?variant=50971798372635)
+    Availability: Not Available
+    Price: $188.00 USD
+  - [Large](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-merlot?variant=50971798405403)
+    Availability: Available
+    Price: $188.00 USD
+  - [XL](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-merlot?variant=50971798438171)
+    Availability: Not Available
+    Price: $188.00 USD
+- [Women's Layered Cashmere Wool Blend Crew Neck Knit Sweater In Charcoal](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-charcoal): Shop women's cashmere wool blend crew neck sweater in dark charcoal gray. Soft, warm, breathable knit with double-layer detail at the neckline, cuffs and hem.
+  Updated: 2026-12-10T20:17:00Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Screenshot2025-08-27at11.53.43AM.png?v=1756320871
+  - [XS](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-charcoal?variant=50971862171931)
+    Availability: Not Available
+    Price: $168.00 USD
+  - [Small](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-charcoal?variant=50971862204699)
+    Availability: Not Available
+    Price: $168.00 USD
+  - [Medium](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-charcoal?variant=50971862237467)
+    Availability: Not Available
+    Price: $168.00 USD
+  - [Large](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-charcoal?variant=50971862270235)
+    Availability: Available
+    Price: $168.00 USD
+  - [XL](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-charcoal?variant=51441564909851)
+    Availability: Not Available
+    Price: $168.00 USD
 - [Women's Layered Cashmere Wool Blend Crew Neck Knit Sweater In Stone](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-stone): Shop women's cashmere wool blend knit crew neck sweater in Stone. Soft, warm, breathable knit with double-layer detailing at the neckline, cuffs and hem.
-  Updated: 2026-12-02T14:14:26Z
+  Updated: 2026-12-11T00:39:39Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESS9.22.2614511-retouched1.jpg?v=1790297528
   - [XS](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-stone?variant=50971865809179)
     Availability: Not Available
-    Price: $220.00 USD
+    Price: $168.00 USD
   - [Small](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-stone?variant=50971865841947)
     Availability: Not Available
-    Price: $220.00 USD
+    Price: $168.00 USD
   - [Medium](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-stone?variant=50971865874715)
     Availability: Available
-    Price: $220.00 USD
+    Price: $168.00 USD
   - [Large](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-stone?variant=50971865907483)
     Availability: Available
-    Price: $220.00 USD
+    Price: $168.00 USD
 - [Women's Layered Cashmere Wool Blend Knit Lounge Pants in Stone Beige](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-stone): Shop women's cashmere wool blend knit lounge pants in Stone Beige. Soft, breathable knit with a straight leg, mid-rise fit and layered waistband detailing.
-  Updated: 2026-12-02T14:14:26Z
+  Updated: 2026-12-10T20:17:00Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th0284.jpg?v=1794281996
   - [XXS](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-stone?variant=54127449243931)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [XS](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-stone?variant=50971870331163)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [Small](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-stone?variant=50971870363931)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [Medium](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-stone?variant=50971870396699)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [Large](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-stone?variant=50971870429467)
     Availability: Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [XL](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-stone?variant=50971870462235)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $188.00 USD
 - [Women's Cashmere Wool Blend Knit Cardigan in Stone](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-cardigan-stone): Shop women's cashmere wool blend knit cardigan in stone beige color. Soft, breathable knit with a button-front closure, ribbed waistband and ribbed cuffs.
-  Updated: 2026-12-02T14:14:26Z
+  Updated: 2026-12-10T20:17:01Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -734,43 +818,43 @@
     Availability: Not Available
     Price: $188.00 USD
 - [Women's Cashmere Wool Blend Knit Cardigan in Charcoal Gray](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-cardigan-charcoal-gray): Shop women's cashmere wool blend knit cardigan in charcoal gray color. Soft, breathable knit with a button-front closure, ribbed waistband and ribbed cuffs.
-  Updated: 2026-12-02T14:14:26Z
+  Updated: 2026-12-10T20:17:01Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th22211.jpg?v=1794265452
   - [XS](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-cardigan-charcoal-gray?variant=50972999418139)
     Availability: Not Available
-    Price: $188.00 USD
+    Price: $128.00 USD
   - [Small](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-cardigan-charcoal-gray?variant=50972999450907)
     Availability: Not Available
-    Price: $188.00 USD
+    Price: $128.00 USD
   - [Medium](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-cardigan-charcoal-gray?variant=50972999483675)
     Availability: Not Available
-    Price: $188.00 USD
+    Price: $128.00 USD
   - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-cardigan-charcoal-gray?variant=50972999516443)
     Availability: Available
-    Price: $188.00 USD
+    Price: $128.00 USD
 - [Women's Cashmere Wool Blend Knit V-Neck Sweater in Stone Beige](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-stone-beige): Shop women's cashmere wool blend knit V-neck sweater in stone beige. Soft, breathable knit with a ribbed neckline, cuffs and hem for a relaxed draped fit.
-  Updated: 2026-12-02T14:14:25Z
+  Updated: 2026-12-13T00:39:25Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th0286.jpg?v=1794281667
   - [XS](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-stone-beige?variant=50973071376667)
     Availability: Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [Small](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-stone-beige?variant=50973071409435)
     Availability: Not Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [Medium](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-stone-beige?variant=50973071442203)
     Availability: Not Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-stone-beige?variant=50973071474971)
     Availability: Available
-    Price: $198.00 USD
+    Price: $128.00 USD
 - [Women's Fitted Long Sleeve Boatneck Top in Butter Yellow](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-butter-yellow): Shop women's fitted long sleeve boatneck top in butter yellow. Stretch cotton blend jersey knit with a sleek minimalist design.
-  Updated: 2026-12-02T14:14:25Z
+  Updated: 2026-12-11T21:31:36Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -794,7 +878,7 @@
     Availability: Available
     Price: $110.00 USD
 - [Women's Fitted Long Sleeve Boatneck Top in Black](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-black): Shop women's fitted long sleeve boatneck top in black. Stretch cotton blend jersey knit with a sleek minimalist design.
-  Updated: 2026-12-04T09:20:56Z
+  Updated: 2026-12-11T02:11:30Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -806,7 +890,7 @@
     Availability: Not Available
     Price: $110.00 USD
   - [Small](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-black?variant=50973304127771)
-    Availability: Available
+    Availability: Not Available
     Price: $110.00 USD
   - [Medium](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-black?variant=50973304160539)
     Availability: Available
@@ -814,8 +898,44 @@
   - [Large](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-black?variant=50973304193307)
     Availability: Available
     Price: $110.00 USD
+- [Women's Fitted Long Sleeve Boatneck Top in Stone Beige](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-stone-beige): Shop women's fitted long sleeve boatneck top in stone beige. Stretch cotton blend jersey knit with a sleek minimalist design.
+  Updated: 2026-12-11T01:01:04Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/UntitledCapture1232.jpg?v=1764094567
+  - [XS](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-stone-beige?variant=50973316022555)
+    Availability: Not Available
+    Price: $78.00 USD
+  - [Small](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-stone-beige?variant=50973316055323)
+    Availability: Not Available
+    Price: $78.00 USD
+  - [Medium](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-stone-beige?variant=50973316088091)
+    Availability: Available
+    Price: $78.00 USD
+  - [Large](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-stone-beige?variant=50973316120859)
+    Availability: Available
+    Price: $78.00 USD
+- [Women's Fitted Stretch Knit Hooded Top in Stone Beige](https://artlessforever.com/products/leni-fitted-stretch-knit-hooded-top-stone-beige): Shop women's stretch knit hooded loungewear top in stone beige. Lightweight fleece-lined fitted hoodie with an elegant flared hem.
+  Updated: 2026-12-12T22:19:04Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESS9.22.2614564-retouched1.jpg?v=1790298101
+  - [XS](https://artlessforever.com/products/leni-fitted-stretch-knit-hooded-top-stone-beige?variant=50973361111323)
+    Availability: Available
+    Price: $124.00 USD
+  - [Small](https://artlessforever.com/products/leni-fitted-stretch-knit-hooded-top-stone-beige?variant=50973361144091)
+    Availability: Not Available
+    Price: $124.00 USD
+  - [Medium](https://artlessforever.com/products/leni-fitted-stretch-knit-hooded-top-stone-beige?variant=50973361176859)
+    Availability: Available
+    Price: $124.00 USD
+  - [Large](https://artlessforever.com/products/leni-fitted-stretch-knit-hooded-top-stone-beige?variant=50973361209627)
+    Availability: Available
+    Price: $124.00 USD
 - [Women's Fitted Stretch Knit Hooded Top in Butter Yellow](https://artlessforever.com/products/leni-fitted-stretch-knit-hooded-top-butter-yellow): Shop women's stretch knit hooded loungewear top in butter yellow. Lightweight fleece-lined fitted hoodie with an elegant flared hem.
-  Updated: 2026-12-03T04:51:47Z
+  Updated: 2026-12-10T20:17:03Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -833,43 +953,43 @@
     Availability: Available
     Price: $124.00 USD
 - [Women's Sleeveless Fitted Stretch Essential Tank Top in Black](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-black): Shop women's sleeveless fitted stretch essential tank top in black. Structured stretch fabric with wide straps and a flattering body-hugging fit for everyday wear.
-  Updated: 2026-12-02T14:14:23Z
+  Updated: 2026-12-10T20:17:04Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESS9.22.2613854-retouched1.jpg?v=1790287256
   - [XS](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-black?variant=50973388275995)
     Availability: Not Available
-    Price: $90.00 USD
+    Price: $78.00 USD
   - [Small](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-black?variant=50973388308763)
     Availability: Not Available
-    Price: $90.00 USD
+    Price: $78.00 USD
   - [Medium](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-black?variant=50973388341531)
     Availability: Available
-    Price: $90.00 USD
+    Price: $78.00 USD
   - [Large](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-black?variant=50973388374299)
     Availability: Available
-    Price: $90.00 USD
+    Price: $78.00 USD
 - [Women's Sleeveless Fitted Stretch Essential Tank Top in White](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-white): Shop women's sleeveless fitted stretch essential tank top in white. Structured stretch fabric with wide straps and a flattering body-hugging fit for everyday wear.
-  Updated: 2026-12-02T14:14:23Z
+  Updated: 2026-12-10T20:17:04Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESS9.22.2613675-retouched1.jpg?v=1790284739
   - [XS](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-white?variant=50973389881627)
-    Availability: Available
-    Price: $90.00 USD
+    Availability: Not Available
+    Price: $78.00 USD
   - [Small](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-white?variant=50973389914395)
     Availability: Not Available
-    Price: $90.00 USD
+    Price: $78.00 USD
   - [Medium](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-white?variant=50973389947163)
     Availability: Available
-    Price: $90.00 USD
+    Price: $78.00 USD
   - [Large](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-white?variant=50973389979931)
     Availability: Available
-    Price: $90.00 USD
+    Price: $78.00 USD
 - [Women's Sleeveless Fitted Stretch Essential Tank Top in Merlot Dark Red](https://artlessforever.com/products/inez-sleeveless-fitted-stretch-essential-tank-top-merlot-dark-red): Shop women's sleeveless fitted stretch essential tank top in merlot dark red. Structured stretch fabric with wide straps and a flattering body-hugging fit.
-  Updated: 2026-12-04T20:25:27Z
+  Updated: 2026-12-13T21:27:28Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -890,46 +1010,46 @@
     Availability: Available
     Price: $90.00 USD
 - [Women's Sleeveless Fit-and-Flare Stretch Mini Dress in Black](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-black): Shop women's sleeveless stretch mini dress in black. Structured knit with a flattering fit-and-flare silhouette for effortless style.
-  Updated: 2026-12-02T14:14:22Z
+  Updated: 2026-12-11T02:07:36Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look34_1489-retouched.jpg?v=1781976018
   - [XXS](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-black?variant=51842295365915)
     Availability: Not Available
-    Price: $124.00 USD
+    Price: $98.00 USD
   - [XS](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-black?variant=50973407772955)
     Availability: Not Available
-    Price: $124.00 USD
+    Price: $98.00 USD
   - [Small](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-black?variant=50973407805723)
     Availability: Not Available
-    Price: $124.00 USD
+    Price: $98.00 USD
   - [Medium](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-black?variant=50973407838491)
     Availability: Not Available
-    Price: $124.00 USD
+    Price: $98.00 USD
   - [Large](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-black?variant=50973407871259)
     Availability: Available
-    Price: $124.00 USD
+    Price: $98.00 USD
 - [Women's Sleeveless Fit-and-Flare Stretch Mini Dress in White](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-white): Shop women's sleeveless stretch mini dress in white. Structured knit with a flattering fit-and-flare silhouette for effortless style.
-  Updated: 2026-12-02T14:14:22Z
+  Updated: 2026-12-11T00:27:34Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/UntitledCapture1655.jpg?v=1763947350
   - [XS](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-white?variant=50973418914075)
     Availability: Not Available
-    Price: $124.00 USD
+    Price: $98.00 USD
   - [Small](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-white?variant=50973418946843)
     Availability: Not Available
-    Price: $124.00 USD
+    Price: $98.00 USD
   - [Medium](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-white?variant=50973418979611)
     Availability: Not Available
-    Price: $124.00 USD
+    Price: $98.00 USD
   - [Large](https://artlessforever.com/products/rhea-sleeveless-fit-and-flare-stretch-mini-dress-white?variant=50973419012379)
     Availability: Available
-    Price: $124.00 USD
+    Price: $98.00 USD
 - [Women's Layered Cashmere Wool Blend Knit Lounge Pants in Ballet Pink](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-ballet-pink): Shop women's cashmere wool blend knit lounge pants in Ballet Pink. Soft, breathable knit with a straight leg, mid-rise fit and layered waistband detailing.
-  Updated: 2026-12-02T14:14:22Z
+  Updated: 2026-12-12T18:35:41Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -950,7 +1070,7 @@
     Availability: Not Available
     Price: $248.00 USD
 - [Women's Layered Cashmere Wool Blend Knit Lounge Pants in Lapis Blue](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-lapis): Shop women's cashmere wool blend knit lounge pants in Lapis Blue. Soft, breathable knit with a straight leg, mid-rise fit and layered waistband detailing.
-  Updated: 2026-12-02T14:14:20Z
+  Updated: 2026-12-10T20:17:06Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -973,8 +1093,32 @@
   - [XL](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-lapis?variant=51376943268123)
     Availability: Not Available
     Price: $248.00 USD
+- [Women's Fitted Long Sleeve Boatneck Top in Light Blue](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-light-blue): Shop women's fitted long sleeve boatneck top in light blue. Stretch cotton blend jersey knit with a sleek minimalist design.
+  Updated: 2026-12-13T21:58:51Z
+  Vendor: Artless
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/UntitledCapture1299.jpg?v=1764109140
+  - [XXS](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-light-blue?variant=51941638897947)
+    Availability: Not Available
+    Price: $110.00 USD
+  - [XS](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-light-blue?variant=51377727111451)
+    Availability: Not Available
+    Price: $110.00 USD
+  - [Small](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-light-blue?variant=51377727144219)
+    Availability: Not Available
+    Price: $110.00 USD
+  - [Medium](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-light-blue?variant=51377727176987)
+    Availability: Not Available
+    Price: $110.00 USD
+  - [Large](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-light-blue?variant=51377727209755)
+    Availability: Available
+    Price: $110.00 USD
+  - [XL](https://artlessforever.com/products/lane-fitted-long-sleeve-boatneck-top-light-blue?variant=51941638930715)
+    Availability: Available
+    Price: $110.00 USD
 - [Women's Fitted 3/4 Length Sleeve Jersey Knit Top in Stone Beige](https://artlessforever.com/products/lee-fitted-3-4-length-sleeve-jersey-knit-top-stone-beige): Shop women's fitted 3/4 length sleeve jersey knit top in stone beige. Stretch cotton blend with a crew neck and sleek minimalist design.
-  Updated: 2026-12-04T20:31:56Z
+  Updated: 2026-12-12T05:12:23Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -992,7 +1136,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Women's Fitted 3/4 Length Sleeve Jersey Knit Top in Light Blue](https://artlessforever.com/products/lee-fitted-3-4-length-sleeve-jersey-knit-top-light-blue): Shop women's fitted 3/4 length sleeve jersey knit top in light blue. Stretch cotton blend with a crew neck and sleek minimalist design.
-  Updated: 2026-12-02T14:10:07Z
+  Updated: 2026-12-10T20:17:07Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1010,25 +1154,25 @@
     Availability: Available
     Price: $98.00 USD
 - [Women's Fitted 3/4 Length Sleeve Jersey Knit Top in Black](https://artlessforever.com/products/lee-fitted-3-4-length-sleeve-jersey-knit-top-black): Shop women's fitted 3/4 length sleeve jersey knit top in black. Stretch cotton blend with a crew neck and sleek minimalist design.
-  Updated: 2026-12-02T14:10:07Z
+  Updated: 2026-12-11T01:19:05Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look_5_0353-retouched.jpg?v=1781923151
   - [XS](https://artlessforever.com/products/lee-fitted-3-4-length-sleeve-jersey-knit-top-black?variant=51377816437019)
     Availability: Not Available
-    Price: $98.00 USD
+    Price: $78.00 USD
   - [Small](https://artlessforever.com/products/lee-fitted-3-4-length-sleeve-jersey-knit-top-black?variant=51377816469787)
     Availability: Not Available
-    Price: $98.00 USD
+    Price: $78.00 USD
   - [Medium](https://artlessforever.com/products/lee-fitted-3-4-length-sleeve-jersey-knit-top-black?variant=51377816502555)
     Availability: Not Available
-    Price: $98.00 USD
+    Price: $78.00 USD
   - [Large](https://artlessforever.com/products/lee-fitted-3-4-length-sleeve-jersey-knit-top-black?variant=51377816535323)
     Availability: Available
-    Price: $98.00 USD
+    Price: $78.00 USD
 - [Women's Stretch Jersey Backless Long Sleeve Top in Black](https://artlessforever.com/products/romy-top-stretch-jersey-backless-long-sleeve-top-black): Shop women's draped backless long-sleeve top in black. Soft stretch modal jersey with an elegantly draped open back for elevated evening style.
-  Updated: 2026-12-05T15:59:37Z
+  Updated: 2026-12-12T03:40:53Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1052,7 +1196,7 @@
     Availability: Not Available
     Price: $130.00 USD
 - [Women's Stretch Jersey Backless Long Sleeve Top in Butter White](https://artlessforever.com/products/romy-top-stretch-jersey-backless-long-sleeve-top-butter-white): Shop women's draped backless long-sleeve top in butter white. Soft stretch modal jersey with an elegantly draped open back for elevated evening style.
-  Updated: 2026-12-02T14:10:06Z
+  Updated: 2026-12-12T03:41:30Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1073,7 +1217,7 @@
     Availability: Not Available
     Price: $130.00 USD
 - [Women's Backless Bodycon Long Sleeve Mini Dress in Ballet Pink](https://artlessforever.com/products/romy-backless-bodycon-long-sleeve-mini-dress-ballet-pink): Shop women's backless bodycon long sleeve mini dress in ballet pink. Soft stretch modal jersey with a sculpting fit and open back for effortless evening style.
-  Updated: 2026-12-02T14:10:06Z
+  Updated: 2026-12-12T03:41:24Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1094,7 +1238,7 @@
     Availability: Not Available
     Price: $154.00 USD
 - [Women's Backless Bodycon Long Sleeve Mini Dress in Butter White](https://artlessforever.com/products/romy-backless-bodycon-long-sleeve-mini-dress-butter-white): Shop women's backless bodycon long sleeve mini dress in butter white. Soft stretch modal jersey with a sculpting fit and open back for effortless evening style.
-  Updated: 2026-12-02T14:10:06Z
+  Updated: 2026-12-12T03:41:13Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1118,7 +1262,7 @@
     Availability: Not Available
     Price: $154.00 USD
 - [Women's Black Tailored Shorts | Cotton Modal Pull-On Summer Shorts](https://artlessforever.com/products/drew-black-cotton-modal-tailored-shorts): Women's black tailored shorts in a soft cotton-modal blend. Features a comfortable pull-on elastic waist, mid-thigh length and effortless 90s-inspired style.
-  Updated: 2026-12-02T14:10:06Z
+  Updated: 2026-12-10T20:17:09Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1142,31 +1286,31 @@
     Availability: Not Available
     Price: $100.00 USD
 - [Women's White Tailored Shorts | Cotton Modal Pull-On Summer Shorts](https://artlessforever.com/products/drew-white-cotton-modal-tailored-shorts): Women's white tailored shorts in a soft cotton-modal blend. Features a comfortable pull-on elastic waist, mid-thigh length and effortless 90s-inspired style.
-  Updated: 2026-12-02T14:10:04Z
+  Updated: 2026-12-10T20:17:09Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/UntitledCapture1084.jpg?v=1771904527
   - [XXS](https://artlessforever.com/products/drew-white-cotton-modal-tailored-shorts?variant=51378226725147)
     Availability: Not Available
-    Price: $100.00 USD
+    Price: $48.00 USD
   - [XS](https://artlessforever.com/products/drew-white-cotton-modal-tailored-shorts?variant=51378226757915)
     Availability: Not Available
-    Price: $100.00 USD
+    Price: $48.00 USD
   - [Small](https://artlessforever.com/products/drew-white-cotton-modal-tailored-shorts?variant=51378226790683)
     Availability: Not Available
-    Price: $100.00 USD
+    Price: $48.00 USD
   - [Medium](https://artlessforever.com/products/drew-white-cotton-modal-tailored-shorts?variant=51378226823451)
     Availability: Available
-    Price: $100.00 USD
+    Price: $48.00 USD
   - [Large](https://artlessforever.com/products/drew-white-cotton-modal-tailored-shorts?variant=51378226856219)
     Availability: Available
-    Price: $100.00 USD
+    Price: $48.00 USD
   - [XL](https://artlessforever.com/products/drew-white-cotton-modal-tailored-shorts?variant=51378226888987)
     Availability: Not Available
-    Price: $100.00 USD
+    Price: $48.00 USD
 - [Women's Layered Cashmere Wool Blend Crew Neck Knit Sweater In Pink](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-crew-neck-sweater-ballet-pink): Shop women's cashmere wool blend knit crew neck sweater in Ballet Pink. Soft, warm, breathable knit with double-layer detail at the neckline, cuffs and hem.
-  Updated: 2026-12-02T14:10:05Z
+  Updated: 2026-12-12T18:22:01Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1184,7 +1328,7 @@
     Availability: Available
     Price: $210.00 USD
 - [Women's Stretch Cotton Scoop Neck Racerback Tank Top in Cream](https://artlessforever.com/products/elin-top-stretch-cotton-scoop-neck-racerback-tank-top-cream): Shop women's stretch cotton scoop neck racerback tank top in cream. Soft stretch cotton with ribbed trim and a rounded hem for a refined take on the everyday tank.
-  Updated: 2026-12-02T14:10:04Z
+  Updated: 2026-12-10T20:17:10Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1202,7 +1346,7 @@
     Availability: Available
     Price: $88.00 USD
 - [Women's Stretch Cotton Scoop Neck Racerback Tank Top in Black](https://artlessforever.com/products/elin-top-stretch-cotton-scoop-neck-racerback-tank-top-black): Shop women's stretch cotton scoop neck racerback tank top in black. Soft stretch cotton with ribbed trim and a rounded hem for a refined take on the everyday tank.
-  Updated: 2026-12-02T14:10:03Z
+  Updated: 2026-12-11T00:03:29Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1220,13 +1364,13 @@
     Availability: Available
     Price: $88.00 USD
 - [Women's Tencel Blend Ribbed Scoop Neck Tank Top in Black](https://artlessforever.com/products/benny-top-tencel-blend-ribbed-scoop-neck-tank-top-black): Shop women's Tencel blend ribbed scoop neck tank top in black. Lightweight semi-sheer ribbed fabric with a soft, draped fit for effortless layering and minimalist style.
-  Updated: 2026-12-02T14:10:03Z
+  Updated: 2026-12-11T01:58:07Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/1_27724d68-39d1-4cd0-b265-2621b7b36091.png?v=1777678204
   - [XS](https://artlessforever.com/products/benny-top-tencel-blend-ribbed-scoop-neck-tank-top-black?variant=51739359281435)
-    Availability: Available
+    Availability: Not Available
     Price: $76.00 USD
   - [Small](https://artlessforever.com/products/benny-top-tencel-blend-ribbed-scoop-neck-tank-top-black?variant=51739359314203)
     Availability: Available
@@ -1238,7 +1382,7 @@
     Availability: Available
     Price: $76.00 USD
 - [Women's Stretch Cotton Baby Tee T-Shirt in Black](https://artlessforever.com/products/crawford-stretch-cotton-baby-tee-t-shirt-black): Shop women's stretch cotton baby tee in black. Short-sleeve fitted T-shirt with a softly rounded hem for reworked 90s-inspired style.
-  Updated: 2026-12-02T14:10:03Z
+  Updated: 2026-12-13T20:31:25Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1256,31 +1400,31 @@
     Availability: Available
     Price: $90.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in Merlot](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-merlot): Shop women's stretch ribbed cotton racerback tank top in merlot dark red. Soft ribbed cotton with a streamlined fit, perfect for building an elevated capsule wardrobe.
-  Updated: 2026-12-02T14:10:02Z
+  Updated: 2026-12-10T20:17:12Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/UntitledCapture0309.jpg?v=1774124355
   - [XS](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-merlot?variant=51739453456667)
     Availability: Not Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Small](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-merlot?variant=51739453489435)
     Availability: Not Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Medium](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-merlot?variant=51739453522203)
     Availability: Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Large](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-merlot?variant=51739453554971)
     Availability: Available
-    Price: $88.00 USD
+    Price: $68.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in Black](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-black): Shop women's stretch ribbed cotton racerback tank top in black. Soft ribbed cotton with a streamlined fit, perfect for building an elevated capsule wardrobe.
-  Updated: 2026-12-02T14:10:02Z
+  Updated: 2026-12-12T20:29:36Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESS9.22.2614644-retouched1.jpg?v=1790298494
   - [XS](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-black?variant=51739453882651)
-    Availability: Available
+    Availability: Not Available
     Price: $88.00 USD
   - [Small](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-black?variant=51739453915419)
     Availability: Available
@@ -1292,25 +1436,25 @@
     Availability: Available
     Price: $88.00 USD
 - [Women's Stretch Cotton Vest-Style High-Neck Tank Top in Cream](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-cream): Shop women's stretch cotton vest-style high-neck tank top in cream. 90s-inspired sleeveless design with a clean, streamlined fit for effortless everyday style.
-  Updated: 2026-12-04T20:06:26Z
+  Updated: 2026-12-11T00:39:30Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSFOREVEREDITORIAL3.180076.jpg?v=1774243112
   - [XS](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-cream?variant=51739487568155)
     Availability: Not Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Small](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-cream?variant=51739487600923)
     Availability: Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Medium](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-cream?variant=51739487633691)
     Availability: Not Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Large](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-cream?variant=51739487666459)
     Availability: Not Available
-    Price: $88.00 USD
+    Price: $68.00 USD
 - [Women's Stretch Cotton V-Neck Long Sleeve Top in Black](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-black): Shop women's stretch cotton V-neck long sleeve top in black. Soft stretch cotton shirt with a fitted silhouette, a capsule wardrobe essential.
-  Updated: 2026-12-05T06:12:46Z
+  Updated: 2026-12-12T19:34:25Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1319,7 +1463,7 @@
     Availability: Available
     Price: $98.00 USD
   - [Small](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-black?variant=51741857448219)
-    Availability: Available
+    Availability: Not Available
     Price: $98.00 USD
   - [Medium](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-black?variant=51741857480987)
     Availability: Available
@@ -1328,7 +1472,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Women's Stretch Cotton Dolman Sleeve Scoop Neck Top in Black](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-black): Shop women's stretch cotton dolman sleeve scoop neck top in black. Elbow-length sleeves, relaxed draped fit and banded hem for refined relaxed dressing.
-  Updated: 2026-12-02T14:10:01Z
+  Updated: 2026-12-10T20:17:13Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1352,7 +1496,7 @@
     Availability: Not Available
     Price: $158.00 USD
 - [Women's Stretch Cotton Dolman Sleeve Scoop Neck Top in Cherry Red](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-cherry-red): Shop women's stretch cotton dolman sleeve scoop neck top in cherry red. Elbow-length sleeves, relaxed draped fit and banded hem for refined relaxed dressing.
-  Updated: 2026-12-02T14:10:01Z
+  Updated: 2026-12-11T23:24:38Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1376,7 +1520,7 @@
     Availability: Available
     Price: $158.00 USD
 - [Women's 100% Silk Charmeuse Lace-Trim Tank Top in Black](https://artlessforever.com/products/blake-lace-top-100-percent-silk-charmeuse-lace-trim-tank-top-black): Shop women's 100% silk charmeuse lace-trim tank top in black. Luxurious lightweight silk with delicate lace trim for elevated capsule wardrobe style.
-  Updated: 2026-12-02T14:10:01Z
+  Updated: 2026-12-10T20:17:14Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1394,7 +1538,7 @@
     Availability: Available
     Price: $298.00 USD
 - [Women's 100% Silk Charmeuse Racerback Tank Top in Black](https://artlessforever.com/products/blake-top-100-percent-silk-charmeuse-racerback-tank-top-black): Shop women's 100% silk charmeuse racerback tank top in black. Luxurious lightweight silk with an elegant drape for elevated capsule wardrobe style.
-  Updated: 2026-12-02T14:10:00Z
+  Updated: 2026-12-11T00:37:36Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1412,49 +1556,67 @@
     Availability: Available
     Price: $288.00 USD
 - [Women's Satin Lace-Trim Sleeveless Mini Dress in Black](https://artlessforever.com/products/greer-satin-lace-trim-sleeveless-mini-dress-black): Shop women's satin lace-trim sleeveless mini dress in black. Structured, feminine silhouette with delicate lace detailing for polished evening style.
-  Updated: 2026-12-02T14:09:59Z
+  Updated: 2026-12-12T03:41:54Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/UntitledCapture1744.jpg?v=1772247031
   - [XS](https://artlessforever.com/products/greer-satin-lace-trim-sleeveless-mini-dress-black?variant=51742835736859)
-    Availability: Available
-    Price: $248.00 USD
+    Availability: Not Available
+    Price: $198.00 USD
   - [Small](https://artlessforever.com/products/greer-satin-lace-trim-sleeveless-mini-dress-black?variant=51742835769627)
     Availability: Available
-    Price: $248.00 USD
+    Price: $198.00 USD
   - [Medium](https://artlessforever.com/products/greer-satin-lace-trim-sleeveless-mini-dress-black?variant=51742835802395)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $198.00 USD
   - [Large](https://artlessforever.com/products/greer-satin-lace-trim-sleeveless-mini-dress-black?variant=51742835835163)
     Availability: Available
-    Price: $248.00 USD
+    Price: $198.00 USD
 - [Women's Cashmere Wool Blend Knit V-Neck Sweater in Lapis Blue](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-lapis-blue): Shop women's cashmere wool blend knit V-neck sweater in lapis blue. Soft, breathable knit with a ribbed neckline, cuffs and hem for a relaxed draped fit.
-  Updated: 2026-12-02T14:09:59Z
+  Updated: 2026-12-11T21:52:24Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSFOREVEREDITORIAL3.1800141.jpg?v=1774243327
   - [XXS](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-lapis-blue?variant=51941648072987)
     Availability: Not Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [XS](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-lapis-blue?variant=51923109347611)
     Availability: Not Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [Small](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-lapis-blue?variant=51923109380379)
     Availability: Not Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [Medium](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-lapis-blue?variant=51923109413147)
     Availability: Not Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-lapis-blue?variant=51923109445915)
     Availability: Available
-    Price: $198.00 USD
+    Price: $128.00 USD
   - [XL](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-v-neck-sweater-lapis-blue?variant=51941648105755)
     Availability: Not Available
-    Price: $198.00 USD
+    Price: $128.00 USD
+- [Women's Fleece-Lined Stretch Knit Lounge Pants in Light Blue](https://artlessforever.com/products/lou-pants-fleece-lined-stretch-knit-lounge-pants-light-blue): Shop women's fleece-lined stretch knit lounge pants in light blue. Mid-rise, straight-leg silhouette crafted from buttery-soft stretch knit for elevated loungewear style.
+  Updated: 2026-12-10T20:17:16Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look35_1536-retouched.jpg?v=1782021623
+  - [XS](https://artlessforever.com/products/lou-pants-fleece-lined-stretch-knit-lounge-pants-light-blue?variant=51923137069339)
+    Availability: Available
+    Price: $98.00 USD
+  - [Small](https://artlessforever.com/products/lou-pants-fleece-lined-stretch-knit-lounge-pants-light-blue?variant=51923137102107)
+    Availability: Available
+    Price: $98.00 USD
+  - [Medium](https://artlessforever.com/products/lou-pants-fleece-lined-stretch-knit-lounge-pants-light-blue?variant=51923137134875)
+    Availability: Available
+    Price: $98.00 USD
+  - [Large](https://artlessforever.com/products/lou-pants-fleece-lined-stretch-knit-lounge-pants-light-blue?variant=51923137167643)
+    Availability: Not Available
+    Price: $98.00 USD
 - [Women's Fitted Stretch Knit Hooded Top in Light Blue](https://artlessforever.com/products/leni-fitted-stretch-knit-hooded-top-light-blue): Shop women's stretch knit hooded loungewear top in light blue. Lightweight fleece-lined fitted hoodie with an elegant flared hem.
-  Updated: 2026-12-05T07:55:47Z
+  Updated: 2026-12-10T20:17:16Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1472,25 +1634,43 @@
     Availability: Not Available
     Price: $124.00 USD
 - [Women's Stretch Cotton Vest-Style High-Neck Tank Top in Fog Gray](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-fog-gray): Shop women's stretch cotton vest-style high-neck tank top in fog gray. 90s-inspired sleeveless design with a clean, streamlined fit for effortless everyday style.
-  Updated: 2026-12-02T14:09:58Z
+  Updated: 2026-12-10T20:17:16Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look20_0984-retouched.jpg?v=1782002254
   - [XS](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-fog-gray?variant=52258783363355)
-    Availability: Available
-    Price: $88.00 USD
+    Availability: Not Available
+    Price: $68.00 USD
   - [Small](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-fog-gray?variant=52258783396123)
     Availability: Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Medium](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-fog-gray?variant=52258783428891)
     Availability: Not Available
-    Price: $88.00 USD
+    Price: $68.00 USD
   - [Large](https://artlessforever.com/products/campbell-stretch-cotton-vest-style-high-neck-tank-top-fog-gray?variant=52258783461659)
     Availability: Not Available
-    Price: $88.00 USD
+    Price: $68.00 USD
+- [Women's Stretch Cotton V-Neck Long Sleeve Top in Cream](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-cream): Shop women's stretch cotton V-neck long sleeve top in cream. Soft stretch cotton shirt with a fitted silhouette, a capsule wardrobe essential.
+  Updated: 2026-12-10T20:17:16Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look25_1190-retouched.jpg?v=1781977916
+  - [XS](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-cream?variant=52258820587803)
+    Availability: Not Available
+    Price: $78.00 USD
+  - [Small](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-cream?variant=52258820620571)
+    Availability: Not Available
+    Price: $78.00 USD
+  - [Medium](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-cream?variant=52258820653339)
+    Availability: Available
+    Price: $78.00 USD
+  - [Large](https://artlessforever.com/products/reed-top-stretch-cotton-v-neck-long-sleeve-top-cream?variant=52258820686107)
+    Availability: Available
+    Price: $78.00 USD
 - [Women's Stretch Cotton V-Neck Long Sleeve Top in Cherry Red](https://artlessforever.com/products/reed-top-cherry-red-cotton-v-neck-long-sleeve-top): Shop women's stretch cotton V-neck long sleeve top in cherry red. Soft stretch cotton shirt with a fitted silhouette, a capsule wardrobe essential.
-  Updated: 2026-12-02T14:09:58Z
+  Updated: 2026-12-10T20:17:17Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1508,7 +1688,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in Frost Gray](https://artlessforever.com/products/jude-top-stretch-ribbed-cotton-racerback-tank-top-frost-gray): Shop women's stretch ribbed cotton racerback tank top in frost gray. Soft ribbed cotton with a streamlined fit, perfect for building an elevated capsule wardrobe.
-  Updated: 2026-12-02T14:09:58Z
+  Updated: 2026-12-10T20:17:17Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1526,88 +1706,157 @@
     Availability: Available
     Price: $88.00 USD
 - [Women's Satin Mid-Rise Pull-On Dress Pants with Lace Hem in White](https://artlessforever.com/products/blair-satin-mid-rise-pull-on-dress-pants-lace-white): Shop women's silky satin mid-rise dress pants in white. Fluid drape with delicate lace detailing at hem and a pull-on elastic waistband for effortless style.
-  Updated: 2026-12-02T14:09:56Z
+  Updated: 2026-12-10T20:17:17Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look17_0888-retouched.jpg?v=1782001538
   - [XS](https://artlessforever.com/products/blair-satin-mid-rise-pull-on-dress-pants-lace-white?variant=52258826354971)
     Availability: Available
-    Price: $240.00 USD
+    Price: $198.00 USD
   - [Small](https://artlessforever.com/products/blair-satin-mid-rise-pull-on-dress-pants-lace-white?variant=52258826387739)
     Availability: Available
-    Price: $240.00 USD
+    Price: $198.00 USD
   - [Medium](https://artlessforever.com/products/blair-satin-mid-rise-pull-on-dress-pants-lace-white?variant=52258826420507)
     Availability: Not Available
-    Price: $240.00 USD
+    Price: $198.00 USD
   - [Large](https://artlessforever.com/products/blair-satin-mid-rise-pull-on-dress-pants-lace-white?variant=52258826453275)
     Availability: Available
-    Price: $240.00 USD
+    Price: $198.00 USD
 - [Women's White Satin Tank Top | Racerback Sleeveless Top](https://artlessforever.com/products/wren-lace-top-white-satin-tank-top): The Wren Lace Top is a women's white satin tank featuring a flattering racerback, draped silhouette and effortless elegance for warm-weather style.
-  Updated: 2026-12-02T14:09:56Z
+  Updated: 2026-12-10T20:17:18Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look17_0893-retouched.jpg?v=1782001534
   - [XS](https://artlessforever.com/products/wren-lace-top-white-satin-tank-top?variant=52258831466779)
     Availability: Not Available
-    Price: $138.00 USD
+    Price: $110.00 USD
   - [Small](https://artlessforever.com/products/wren-lace-top-white-satin-tank-top?variant=52258831499547)
     Availability: Available
-    Price: $138.00 USD
+    Price: $110.00 USD
   - [Medium](https://artlessforever.com/products/wren-lace-top-white-satin-tank-top?variant=52258831532315)
     Availability: Not Available
-    Price: $138.00 USD
+    Price: $110.00 USD
   - [Large](https://artlessforever.com/products/wren-lace-top-white-satin-tank-top?variant=52258831565083)
     Availability: Available
-    Price: $138.00 USD
+    Price: $110.00 USD
 - [Women's Stretch Cotton Dolman Sleeve Scoop Neck Top in Eggshell White](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-eggshell-white): Shop women's stretch cotton dolman sleeve scoop neck top in eggshell white. Elbow-length sleeves, relaxed draped fit and banded hem for refined relaxed dressing.
-  Updated: 2026-12-02T14:09:56Z
+  Updated: 2026-12-11T01:54:57Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look13_0684-retouched.jpg?v=1781927396
   - [XXS](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-eggshell-white?variant=52258849030427)
     Availability: Not Available
-    Price: $158.00 USD
+    Price: $128.00 USD
   - [XS](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-eggshell-white?variant=52258849063195)
     Availability: Not Available
-    Price: $158.00 USD
+    Price: $128.00 USD
   - [Small](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-eggshell-white?variant=52258849095963)
     Availability: Not Available
-    Price: $158.00 USD
+    Price: $128.00 USD
   - [Medium](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-eggshell-white?variant=52258849128731)
-    Availability: Available
-    Price: $158.00 USD
+    Availability: Not Available
+    Price: $128.00 USD
   - [Large](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-eggshell-white?variant=52258849161499)
     Availability: Available
-    Price: $158.00 USD
+    Price: $128.00 USD
   - [XL](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-eggshell-white?variant=52258849194267)
     Availability: Not Available
+    Price: $128.00 USD
+- [Women's Stretch Cotton Dolman Sleeve Scoop Neck Top in Olive Green](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-olive-green): Shop women's stretch cotton dolman sleeve scoop neck top in olive green. Elbow-length sleeves, relaxed draped fit and banded hem for refined relaxed dressing.
+  Updated: 2026-12-13T16:30:29Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look12_0632-retouched.jpg?v=1781926879
+  - [XXS](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-olive-green?variant=52258849685787)
+    Availability: Not Available
     Price: $158.00 USD
+  - [XS](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-olive-green?variant=52258849718555)
+    Availability: Available
+    Price: $158.00 USD
+  - [Small](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-olive-green?variant=52258849751323)
+    Availability: Available
+    Price: $158.00 USD
+  - [Medium](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-olive-green?variant=52258849784091)
+    Availability: Available
+    Price: $158.00 USD
+  - [Large](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-olive-green?variant=52258849816859)
+    Availability: Available
+    Price: $158.00 USD
+  - [XL](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-olive-green?variant=52258849849627)
+    Availability: Not Available
+    Price: $158.00 USD
+- [Women's Stretch Cotton Dolman Sleeve Scoop Neck Top in Aqua](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-aqua): Shop women's stretch cotton dolman sleeve scoop neck top in aqua. Elbow-length sleeves, relaxed draped fit and banded hem for refined relaxed dressing.
+  Updated: 2026-12-13T17:16:43Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look8_0453-retouched_540be65d-5ce9-41cb-9cf7-393450a2f799.jpg?v=1781925740
+  - [XXS](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-aqua?variant=52258851520795)
+    Availability: Not Available
+    Price: $158.00 USD
+  - [XS](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-aqua?variant=52258851553563)
+    Availability: Available
+    Price: $158.00 USD
+  - [Small](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-aqua?variant=52258851586331)
+    Availability: Available
+    Price: $158.00 USD
+  - [Medium](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-aqua?variant=52258851619099)
+    Availability: Available
+    Price: $158.00 USD
+  - [Large](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-aqua?variant=52258851651867)
+    Availability: Available
+    Price: $158.00 USD
+  - [XL](https://artlessforever.com/products/logan-top-stretch-cotton-dolman-sleeve-scoop-neck-top-aqua?variant=52258851684635)
+    Availability: Not Available
+    Price: $158.00 USD
+- [Women's Layered Cashmere Wool Blend Knit Lounge Pants in Jet Black](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-jet-black): Shop women's cashmere wool blend knit lounge pants in Jet Black. Soft, breathable knit with a straight leg, mid-rise fit and layered waistband detailing.
+  Updated: 2026-12-10T20:17:19Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look23_1130-retouched_7d2a8285-eea7-4d87-b3a5-32cc00195902.jpg?v=1782018586
+  - [XS](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-jet-black?variant=52258859581723)
+    Availability: Not Available
+    Price: $188.00 USD
+  - [Small](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-jet-black?variant=52258859614491)
+    Availability: Not Available
+    Price: $188.00 USD
+  - [Medium](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-jet-black?variant=52258859647259)
+    Availability: Not Available
+    Price: $188.00 USD
+  - [Large](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-jet-black?variant=52258859680027)
+    Availability: Available
+    Price: $188.00 USD
+  - [XL](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-jet-black?variant=52258859712795)
+    Availability: Not Available
+    Price: $188.00 USD
 - [Women's Layered Cashmere Wool Blend Knit Lounge Pants in Navy Blue](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-navy-blue): Shop women's cashmere wool blend knit lounge pants in Navy Blue. Soft, breathable knit with a straight leg, mid-rise fit and layered waistband detailing.
-  Updated: 2026-12-03T04:51:06Z
+  Updated: 2026-12-13T20:31:21Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look_1_0129-retouched.jpg?v=1781919938
   - [XS](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-navy-blue?variant=52258862170395)
     Availability: Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [Small](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-navy-blue?variant=52258862203163)
-    Availability: Available
-    Price: $248.00 USD
+    Availability: Not Available
+    Price: $188.00 USD
   - [Medium](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-navy-blue?variant=52258862235931)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [Large](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-navy-blue?variant=52258862268699)
     Availability: Available
-    Price: $248.00 USD
+    Price: $188.00 USD
   - [XL](https://artlessforever.com/products/tove-layered-cashmere-wool-blend-knit-lounge-pants-navy-blue?variant=52258862301467)
     Availability: Not Available
-    Price: $248.00 USD
+    Price: $188.00 USD
 - [Women's Cashmere Wool Blend Knit Lounge Pants in Fog](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-lounge-pants-fog): Shop women's cashmere wool blend knit lounge pants in fog gray color. Soft, breathable knit with a straight leg, mid-rise fit and drawstring waistband.
-  Updated: 2026-12-02T14:09:54Z
+  Updated: 2026-12-10T20:17:20Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1628,7 +1877,7 @@
     Availability: Not Available
     Price: $248.00 USD
 - [Women's Cashmere Wool Blend Crew Neck Knit Sweater In Fog Gray](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-crew-neck-sweater-fog-gray): Shop women's cashmere wool blend knit crew neck sweater in fog gray. Soft, warm, breathable knit with ribbed neckline, cuffs and hem.
-  Updated: 2026-12-02T14:09:54Z
+  Updated: 2026-12-10T20:17:20Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1648,44 +1897,68 @@
   - [XL](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-crew-neck-sweater-fog-gray?variant=52260925047067)
     Availability: Not Available
     Price: $210.00 USD
+- [Women's Cashmere Wool Blend Long Sleeve Polo Sweater in Cream](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-cream): Shop women's cashmere wool blend long sleeve polo sweater in cream. Soft, breathable knit with a ribbed hem, button front and relaxed open collar.
+  Updated: 2026-12-10T20:17:20Z
+  Vendor: Artless Forever
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look16_0865-retouched.jpg?v=1782003052
+  - [XXS](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-cream?variant=54229110817051)
+    Availability: Not Available
+    Price: $148.00 USD
+  - [XS](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-cream?variant=52260927865115)
+    Availability: Not Available
+    Price: $148.00 USD
+  - [Small](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-cream?variant=52260927897883)
+    Availability: Not Available
+    Price: $148.00 USD
+  - [Medium](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-cream?variant=52260927930651)
+    Availability: Not Available
+    Price: $148.00 USD
+  - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-cream?variant=52260927963419)
+    Availability: Available
+    Price: $148.00 USD
+  - [XL](https://artlessforever.com/products/tove-cashmere-wool-blend-long-sleeve-polo-sweater-cream?variant=52260927996187)
+    Availability: Not Available
+    Price: $148.00 USD
 - [Women's Knit Cashmere Wool Crew Neck Sweater Tee in Jet Black](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-black): Shop women's cashmere blend crew neck sweater tee in jet black. Soft cashmere-wool blend knit with a ribbed hem for an elevated take on the classic tee.
-  Updated: 2026-12-02T14:03:52Z
+  Updated: 2026-12-12T00:33:35Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look22_1058-retouched.jpg?v=1782018068
   - [XS](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-black?variant=52260933435675)
-    Availability: Not Available
-    Price: $130.00 USD
+    Availability: Available
+    Price: $118.00 USD
   - [Small](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-black?variant=52260933468443)
-    Availability: Not Available
-    Price: $130.00 USD
+    Availability: Available
+    Price: $118.00 USD
   - [Medium](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-black?variant=52260933501211)
-    Availability: Not Available
-    Price: $130.00 USD
+    Availability: Available
+    Price: $118.00 USD
   - [Large](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-black?variant=52260933533979)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
 - [Women's Knit Cashmere Wool Crew Neck Sweater Tee in Merlot Dark Red](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-merlot): Shop women's cashmere blend crew neck sweater tee in merlot dark red. Soft cashmere-wool blend knit with a ribbed hem for an elevated take on the classic tee.
-  Updated: 2026-12-02T14:03:52Z
+  Updated: 2026-12-11T00:03:26Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look_3_0238-retouched.jpg?v=1781921541
   - [XS](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-merlot?variant=52260940808475)
     Availability: Not Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Small](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-merlot?variant=52260940841243)
     Availability: Not Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Medium](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-merlot?variant=52260940874011)
     Availability: Not Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Large](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-merlot?variant=52260940906779)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
 - [Women's Cashmere Wool Blend Knit Maxi Skirt in Jet Black](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-maxi-skirt-jet-black): Shop women's cashmere wool blend knit maxi skirt in jet black. Soft, breathable knit with a layered waistband detail, mid-to-low rise fit and sleek silhouette.
-  Updated: 2026-12-02T14:03:51Z
+  Updated: 2026-12-10T21:41:23Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1697,31 +1970,31 @@
     Availability: Available
     Price: $188.00 USD
   - [Medium](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-maxi-skirt-jet-black?variant=52260944085275)
-    Availability: Not Available
+    Availability: Available
     Price: $188.00 USD
   - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-maxi-skirt-jet-black?variant=52260944118043)
     Availability: Available
     Price: $188.00 USD
 - [Women's Cashmere Wool Blend Knit Mini Skirt in Jet Black](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-jet-black): Shop women's cashmere wool blend knit mini skirt in jet black. Soft, breathable knit with a layered waistband detail, mid-to-low rise fit and clean A-line silhouette.
-  Updated: 2026-12-02T14:03:51Z
+  Updated: 2026-12-11T02:24:45Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look22_1042-retouched.jpg?v=1782018109
   - [XS](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-jet-black?variant=52293677383963)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Small](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-jet-black?variant=52293677416731)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Medium](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-jet-black?variant=52293677449499)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-jet-black?variant=52293677482267)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
 - [Women's Mid-Rise Wide-Leg Pull-On Cotton Modal Pants in Olive Green](https://artlessforever.com/products/drew-mid-rise-wide-leg-pull-on-cotton-modal-pants-olive-green): Shop women's mid-rise wide-leg pull-on cotton modal pants in olive green. Soft drape with side pockets and an elastic waistband for elevated comfort.
-  Updated: 2026-12-02T14:03:51Z
+  Updated: 2026-12-11T01:55:02Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -1736,7 +2009,7 @@
     Availability: Available
     Price: $144.00 USD
   - [Medium](https://artlessforever.com/products/drew-mid-rise-wide-leg-pull-on-cotton-modal-pants-olive-green?variant=52299927552283)
-    Availability: Available
+    Availability: Not Available
     Price: $144.00 USD
   - [Large](https://artlessforever.com/products/drew-mid-rise-wide-leg-pull-on-cotton-modal-pants-olive-green?variant=52299927585051)
     Availability: Available
@@ -1745,43 +2018,43 @@
     Availability: Not Available
     Price: $144.00 USD
 - [Women's Knit Cashmere Wool Crew Neck Sweater Tee in Fog Gray](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-fog-gray): Shop women's cashmere blend crew neck sweater tee in fog gray. Soft cashmere-wool blend knit with a ribbed hem for an elevated take on the classic tee.
-  Updated: 2026-12-02T14:03:50Z
+  Updated: 2026-12-10T20:17:22Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look26_1217-retouched.jpg?v=1782019620
   - [XS](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-fog-gray?variant=52311928602907)
     Availability: Not Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Small](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-fog-gray?variant=52311928635675)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Medium](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-fog-gray?variant=52311928668443)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Large](https://artlessforever.com/products/tove-tee-cashmere-wool-crew-neck-sweater-tee-fog-gray?variant=52311928701211)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
 - [Women's Cashmere Wool Blend Knit Mini Skirt in Merlot Red](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-merlot-dark-red): Shop women's cashmere wool blend knit mini skirt in merlot red. Soft, breathable knit with a layered waistband detail, mid-to-low rise fit and clean A-line silhouette.
-  Updated: 2026-12-02T14:03:49Z
+  Updated: 2026-12-10T20:17:23Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/Look_2_0182-retouched.jpg?v=1781920974
   - [XS](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-merlot-dark-red?variant=52342806544667)
     Availability: Not Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Small](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-merlot-dark-red?variant=52342806577435)
     Availability: Not Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Medium](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-merlot-dark-red?variant=52342806610203)
     Availability: Not Available
-    Price: $130.00 USD
+    Price: $118.00 USD
   - [Large](https://artlessforever.com/products/tove-cashmere-wool-blend-knit-mini-skirt-merlot-dark-red?variant=52342806642971)
     Availability: Available
-    Price: $130.00 USD
+    Price: $118.00 USD
 - [Women's Wide Leg Linen Cotton Pants with Relaxed Fit in Eggshell White](https://artlessforever.com/products/august-womens-wide-leg-linen-cotton-pants-beige-eggshell-white): Shop women's beige wide leg linen blend pants made from breathable 80% linen and 20% cotton. Relaxed fit with partial lining for effortless everyday wear.
-  Updated: 2026-12-02T14:03:49Z
+  Updated: 2026-12-10T20:17:23Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1802,7 +2075,7 @@
     Availability: Not Available
     Price: $98.00 USD
 - [Women's Beige Wide Leg Linen Cotton Pants with Relaxed Fit](https://artlessforever.com/products/august-womens-wide-leg-linen-cotton-pants-beige): Shop women's beige wide leg linen blend pants made from breathable 80% linen and 20% cotton. Relaxed fit with partial lining for effortless everyday wear.
-  Updated: 2026-12-02T14:03:49Z
+  Updated: 2026-12-10T20:17:23Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1823,7 +2096,7 @@
     Availability: Not Available
     Price: $98.00 USD
 - [Women's Cotton Blend Relaxed Crewneck Knit Sweater in Light Blue](https://artlessforever.com/products/max-cotton-blend-relaxed-crewneck-knit-sweater-light-blue): Shop the Max women's cotton blend relaxed crewneck sweater in light blue. A softly structured knit with an easy drape. Great with relaxed denim between seasons.
-  Updated: 2026-12-02T14:03:47Z
+  Updated: 2026-12-10T20:17:24Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1844,7 +2117,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Cotton Blend Relaxed Crewneck Knit Sweater in Navy Blue](https://artlessforever.com/products/max-cotton-blend-relaxed-crewneck-knit-sweater-navy-blue): Shop the Max women's cotton blend relaxed crewneck sweater in navy blue. A softly structured knit with an easy drape. Great with relaxed denim between seasons.
-  Updated: 2026-12-03T18:46:36Z
+  Updated: 2026-12-10T20:17:24Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1865,25 +2138,25 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Satin Lace Trim Camisole Tank Top in Black | Evening Cami](https://artlessforever.com/products/wren-satin-lace-top-black): Shop the Wren women's satin camisole in black with delicate lace trim. Smooth and elegant for evenings out. Style with the Rowe Pants for a matching set.
-  Updated: 2026-12-02T14:03:47Z
+  Updated: 2026-12-10T20:17:24Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESS9.22.2613860-retouched1.jpg?v=1790287387
   - [XS](https://artlessforever.com/products/wren-satin-lace-top-black?variant=53987542728987)
     Availability: Not Available
-    Price: $138.00 USD
+    Price: $110.00 USD
   - [Small](https://artlessforever.com/products/wren-satin-lace-top-black?variant=53987542761755)
     Availability: Not Available
-    Price: $138.00 USD
+    Price: $110.00 USD
   - [Medium](https://artlessforever.com/products/wren-satin-lace-top-black?variant=53987542794523)
-    Availability: Available
-    Price: $138.00 USD
+    Availability: Not Available
+    Price: $110.00 USD
   - [Large](https://artlessforever.com/products/wren-satin-lace-top-black?variant=53987542827291)
     Availability: Available
-    Price: $138.00 USD
+    Price: $110.00 USD
 - [Women's Crepe Low-Rise Straight Leg Pull-On Tassel Pants in Black](https://artlessforever.com/products/rue-crepe-low-rise-straight-leg-pull-on-tassel-pants-black): Shop the Rue women's crepe low-rise pants in black. A relaxed straight leg, elastic pull-on waistband and chic tassel tie at the waist. Style with the Reed Top.
-  Updated: 2026-12-02T14:03:47Z
+  Updated: 2026-12-10T20:17:25Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1904,7 +2177,7 @@
     Availability: Not Available
     Price: $168.00 USD
 - [Women's Crepe Low-Rise Straight Leg Pull-On Tassel Pants in Cream](https://artlessforever.com/products/rue-crepe-low-rise-straight-leg-pull-on-tassel-pants-cream): Shop the Rue women's crepe low-rise pants in cream. A relaxed straight leg, elastic pull-on waistband and chic tassel tie at the waist. Style with the Reed Top.
-  Updated: 2026-12-02T14:03:46Z
+  Updated: 2026-12-10T20:17:25Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1925,7 +2198,7 @@
     Availability: Not Available
     Price: $168.00 USD
 - [Women's Soft Modal Stretch Ruched Halter Neck Backless Top in Olive](https://artlessforever.com/products/leo-soft-modal-stretch-ruched-halter-top-olive): Shop the Leo women's soft modal ruched halter top in olive. A low halter neck, open back and contoured drape. Best worn with straight denim and a heel.
-  Updated: 2026-12-02T14:03:46Z
+  Updated: 2026-12-10T20:17:25Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1949,7 +2222,7 @@
     Availability: Not Available
     Price: $128.00 USD
 - [Women's Soft Modal Stretch Ruched Halter Neck Backless Top in Black](https://artlessforever.com/products/leo-soft-modal-stretch-ruched-halter-top-black): Shop the Leo women's soft modal ruched halter top in black. A low halter neck, open back and contoured drape. Best worn with straight denim and a heel.
-  Updated: 2026-12-02T14:03:46Z
+  Updated: 2026-12-12T19:34:25Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1973,7 +2246,7 @@
     Availability: Not Available
     Price: $128.00 USD
 - [Women's Soft Modal Stretch Ruched Halter Neck Backless Top in Blue](https://artlessforever.com/products/leo-soft-modal-stretch-ruched-halter-top-blue): Shop the Leo women's soft modal ruched halter top in blue. A low halter neck, open back and contoured drape. Pair with wide-leg trousers for an elevated look.
-  Updated: 2026-12-02T14:03:46Z
+  Updated: 2026-12-10T20:17:26Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -1994,7 +2267,7 @@
     Availability: Not Available
     Price: $128.00 USD
 - [Women's Satin Low-Rise Pull-On Dress Pants with Fringe Hem in Merlot](https://artlessforever.com/products/rowe-satin-low-rise-pull-on-dress-pants-fringe-hem-burgundy): Shop the Rowe women's satin low-rise dress pants in merlot. A fluid drape, delicate fringe at the hem and a pull-on elastic waist. Pair with our best tanks.
-  Updated: 2026-12-02T14:03:45Z
+  Updated: 2026-12-10T20:17:26Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2018,7 +2291,7 @@
     Availability: Not Available
     Price: $240.00 USD
 - [Women's Low-Rise Stretch Twill Hotpants Mini Shorts in Burgundy](https://artlessforever.com/products/ellis-low-rise-stretch-twill-hotpants-mini-shorts-burgundy): Shop the Ellis women's low-rise 4-way stretch twill mini shorts in burgundy. Wrinkle-resistant with a slim fit. Pair with an oversized sweater and boots.
-  Updated: 2026-12-02T14:03:45Z
+  Updated: 2026-12-10T20:17:27Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2042,7 +2315,7 @@
     Availability: Not Available
     Price: $100.00 USD
 - [Women's Cotton Blend Bell Sleeve Mini Dress in Black with White Trim](https://artlessforever.com/products/quinn-cotton-blend-bell-sleeve-mini-dress-black-white-trim): Shop the Quinn women's cotton blend fitted mini dress in black with white trim. A vintage-inspired bodice and flirty bell sleeves. Pair with a light trench.
-  Updated: 2026-12-02T14:03:45Z
+  Updated: 2026-12-11T08:20:17Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2063,7 +2336,7 @@
     Availability: Not Available
     Price: $144.00 USD
 - [Women's Cotton Blend Soft Knit Crew Neck Short Sleeve Tee in White](https://artlessforever.com/products/reese-cotton-blend-soft-knit-crew-neck-tee-white): Shop the Reese women's cotton blend knit tee in white. A soft crew neck T-shirt and everyday essential made to wear on rotation, your way. Style with Rue Pants.
-  Updated: 2026-12-02T14:03:44Z
+  Updated: 2026-12-13T20:31:23Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2087,7 +2360,7 @@
     Availability: Not Available
     Price: $88.00 USD
 - [Cleo Top](https://artlessforever.com/products/cleo-soft-modal-stretch-off-shoulder-fitted-top-black): The Cleo Top is an elevated take on an everyday essential. Designed with a wide, folded neckline that wraps across the upper body and sits off the shoulders, Cleo creates a soft, draped effect while maintaining a close-to-the-body fit. Feminine and refined, it pairs effortlessly with tailored trousers or a midi skirt. Fits true to size. Model is 5'10" and wears size XS.
-  Updated: 2026-12-05T19:23:16Z
+  Updated: 2026-12-10T20:17:28Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2108,7 +2381,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Soft Modal Stretch Off-the-Shoulder Fitted Top in Burgundy](https://artlessforever.com/products/cleo-soft-modal-stretch-off-shoulder-fitted-top-burgundy): Shop the Cleo women's soft modal off-the-shoulder top in burgundy. A wide folded neckline drapes softly with a close fit. Pair with a vegan leather midi skirt.
-  Updated: 2026-12-02T14:03:44Z
+  Updated: 2026-12-10T20:17:28Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2129,7 +2402,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Soft Modal Stretch Ruched Bustier Maxi Dress in Burgundy](https://artlessforever.com/products/capri-soft-modal-stretch-ruched-bustier-maxi-dress-burgundy): Shop the Capri women's soft modal stretch maxi dress in burgundy. A bustier neckline, front ruching and an ankle-grazing length. Made for a dinner date.
-  Updated: 2026-12-02T14:03:44Z
+  Updated: 2026-12-10T20:17:29Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2150,7 +2423,7 @@
     Availability: Not Available
     Price: $280.00 USD
 - [Women's Soft Modal Stretch Ruched Bustier Maxi Dress in Black](https://artlessforever.com/products/capri-soft-modal-stretch-ruched-bustier-maxi-dress-black): Shop the Capri women's soft modal stretch maxi dress in black. A bustier neckline, front ruching and an ankle-grazing length. Made for a dinner date.
-  Updated: 2026-12-02T14:03:42Z
+  Updated: 2026-12-10T20:17:29Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2171,7 +2444,7 @@
     Availability: Not Available
     Price: $280.00 USD
 - [Women's Vegan Leather Fitted Cropped Jacket in Burgundy | Faux Leather](https://artlessforever.com/products/ezra-vegan-leather-fitted-cropped-jacket-burgundy): Shop the Ezra women's vegan leather fitted jacket in burgundy. Buttery faux leather with a top closure, worn alone or layered. Pair with the Sloan Midi Skirt.
-  Updated: 2026-12-02T14:03:42Z
+  Updated: 2026-12-10T20:17:29Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2195,7 +2468,7 @@
     Availability: Not Available
     Price: $288.00 USD
 - [Women's Black Faux Leather / Vegan Jacket](https://artlessforever.com/products/ezra-black-faux-leather-jacket): Shop the Ezra Jacket in black: a buttery faux leather closet staple with a fitted shape and top closure. Easy to layer, made to wear on repeat.
-  Updated: 2026-12-02T14:03:42Z
+  Updated: 2026-12-10T20:17:29Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2219,7 +2492,7 @@
     Availability: Not Available
     Price: $288.00 USD
 - [Women's Lace Trim Stretch Tailored Evening Jacket in Burgundy | Blazer](https://artlessforever.com/products/dylan-lace-trim-stretch-tailored-evening-jacket-burgundy): Shop the Dylan women's stretch tailored jacket in burgundy with lace trim at wrist and hem. Wear as a set with the Sienne Trouser or Ellis Shorts.
-  Updated: 2026-12-02T19:02:37Z
+  Updated: 2026-12-10T20:17:30Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2243,7 +2516,7 @@
     Availability: Not Available
     Price: $278.00 USD
 - [Women's Lace Trim Stretch Tailored Evening Jacket in Black | Blazer](https://artlessforever.com/products/dylan-lace-trim-stretch-tailored-evening-jacket-black): Shop the Dylan women's stretch tailored jacket in black with lace trim at wrist and hem. A double neckline closure for evenings. Pair with the Sienne Trousers.
-  Updated: 2026-12-02T14:03:41Z
+  Updated: 2026-12-10T20:17:30Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2267,7 +2540,7 @@
     Availability: Not Available
     Price: $278.00 USD
 - [Women's Low-Rise Stretch Bootcut Tailored Trousers in Burgundy](https://artlessforever.com/products/sienne-low-rise-stretch-bootcut-tailored-trousers-burgundy): Shop the Sienne women's low-rise stretch bootcut trousers in burgundy. A classic trouser waistband and contouring fit for day to night. Pair with the Dylan.
-  Updated: 2026-12-02T14:03:41Z
+  Updated: 2026-12-10T20:17:30Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2288,7 +2561,7 @@
     Availability: Not Available
     Price: $188.00 USD
 - [Women's Low-Rise Stretch Bootcut Tailored Trousers in Black | Flares](https://artlessforever.com/products/sienne-low-rise-stretch-bootcut-tailored-trousers-black): Shop the Sienne women's low-rise stretch bootcut trousers in black. A classic trouser waistband and contouring fit for day to night. Pair with the Dylan Jacket.
-  Updated: 2026-12-02T14:03:41Z
+  Updated: 2026-12-10T20:17:31Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2312,7 +2585,7 @@
     Availability: Not Available
     Price: $188.00 USD
 - [Women's Faux Suede Low-Rise Midi Skirt with Back Slit in Brown](https://artlessforever.com/products/sloan-faux-suede-low-rise-midi-skirt-back-slit-brown): Shop the Sloan women's faux suede midi skirt in brown. Low-rise, sleek knee length with satin lining and a back slit. Wear with the Haze Top and a heel.
-  Updated: 2026-12-02T14:03:41Z
+  Updated: 2026-12-10T20:17:31Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2333,7 +2606,7 @@
     Availability: Not Available
     Price: $248.00 USD
 - [Sloan Vegan Leather Skirt](https://artlessforever.com/products/sloan-vegan-leather-low-rise-midi-skirt-back-slit-brown): Sloan is the vegan leather midi skirt of our dreams. Designed to sit low on the waist with a sleek, knee-length silhouette and back slit for ease of movement. Effortless and endlessly versatile, it’s the kind of piece you’ll reach for again and again. Crafted from faux leather with a satin lining. Fits true to size. Model is 5'10" and wears size XS.
-  Updated: 2026-12-02T14:03:40Z
+  Updated: 2026-12-13T20:41:26Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2354,7 +2627,7 @@
     Availability: Not Available
     Price: $248.00 USD
 - [Sloan Vegan Leather Skirt](https://artlessforever.com/products/sloan-vegan-leather-low-rise-midi-skirt-back-slit-burgundy): Sloan is the vegan leather midi skirt of our dreams. Designed to sit low on the waist with a sleek, knee-length silhouette and back slit for ease of movement. Effortless and endlessly versatile, it’s the kind of piece you’ll reach for again and again. Crafted from faux leather with a satin lining. Fits true to size. Model is 5'10" and wears size XS.
-  Updated: 2026-12-02T14:03:40Z
+  Updated: 2026-12-10T20:17:32Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2375,7 +2648,7 @@
     Availability: Not Available
     Price: $248.00 USD
 - [Sloan Vegan Leather Skirt](https://artlessforever.com/products/sloan-ostrich-embossed-vegan-leather-midi-skirt-light-blue): Sloan is the vegan leather midi skirt of our dreams. Designed to sit low on the waist with a sleek, knee-length silhouette and back slit for ease of movement. Effortless and endlessly versatile, it’s the kind of piece you’ll reach for again and again. Crafted from ostrich-patterned faux leather with a satin lining. Fits true to size. Model is 5'10" and wears size XS.
-  Updated: 2026-12-02T14:03:40Z
+  Updated: 2026-12-10T20:17:32Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2396,7 +2669,7 @@
     Availability: Not Available
     Price: $278.00 USD
 - [Sloan Vegan Leather Skirt](https://artlessforever.com/products/sloan-ostrich-embossed-vegan-leather-low-rise-midi-skirt-cream): Sloan is the vegan leather midi skirt of our dreams. Designed to sit low on the waist with a sleek, knee-length silhouette and back slit for ease of movement. Effortless and endlessly versatile, it’s the kind of piece you’ll reach for again and again. Crafted from ostrich-patterned faux leather with a satin lining. Fits true to size. Model is 5'10" and wears size XS.
-  Updated: 2026-12-02T14:03:39Z
+  Updated: 2026-12-11T20:51:57Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2417,7 +2690,7 @@
     Availability: Not Available
     Price: $278.00 USD
 - [Women's 100% Silk Draped Evening Cape Top in Black | Shoulder Cape](https://artlessforever.com/products/stella-100-percent-silk-draped-evening-cape-top-black): Shop the Stella women's 100% silk cape in black. A fluid, elegant drape for evening. Complete the look with a high waisted maxi skirt or vegan leather trousers.
-  Updated: 2026-12-02T14:03:38Z
+  Updated: 2026-12-10T20:17:33Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2438,7 +2711,7 @@
     Availability: Available
     Price: $340.00 USD
 - [Women's Merino Wool Cashmere Silk Long Duster Cardigan in Grey](https://artlessforever.com/products/james-merino-wool-cashmere-silk-long-duster-cardigan-grey): Shop the James women's merino wool, cashmere and silk duster in grey. A soft, versatile long layer for morning to evening, ideal over monochrome basics.
-  Updated: 2026-12-02T14:03:38Z
+  Updated: 2026-12-10T20:17:33Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2459,7 +2732,7 @@
     Availability: Not Available
     Price: $440.00 USD
 - [Women's Cotton Cashmere Full-Zip Knit Sweater in Frost Grey | Cardigan](https://artlessforever.com/products/perry-cotton-cashmere-full-zip-knit-sweater-frost-grey): Shop the Perry women's cotton cashmere full-zip sweater in frost grey. A stand collar and ribbed waist make this soft knit easy to layer over turtlenecks.
-  Updated: 2026-12-02T14:03:38Z
+  Updated: 2026-12-10T20:17:33Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2480,7 +2753,7 @@
     Availability: Not Available
     Price: $210.00 USD
 - [Women's Cotton Cashmere Full-Zip Knit Sweater in Black | Zip Cardigan](https://artlessforever.com/products/perry-cotton-cashmere-full-zip-knit-sweater-black): Shop the Perry women's cotton cashmere full-zip sweater in black. A stand collar and ribbed waist make this soft knit easy to layer over turtlenecks.
-  Updated: 2026-12-02T14:03:38Z
+  Updated: 2026-12-10T20:17:34Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2501,7 +2774,7 @@
     Availability: Not Available
     Price: $210.00 USD
 - [Women's Cotton Cashmere Quarter-Zip Knit Sweater in Black | Pullover](https://artlessforever.com/products/vail-cotton-cashmere-quarter-zip-knit-sweater-black): Shop the Vail women's cotton cashmere quarter-zip sweater in black. A soft, 90s-inspired take on a classic. Pair with the Ellis Mini Shorts.
-  Updated: 2026-12-02T14:03:37Z
+  Updated: 2026-12-10T20:17:34Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2522,7 +2795,7 @@
     Availability: Not Available
     Price: $210.00 USD
 - [Women's Cotton Cashmere Quarter-Zip Knit Sweater in White | Pullover](https://artlessforever.com/products/vail-cotton-cashmere-quarter-zip-knit-sweater-white): Shop the Vail women's cotton cashmere quarter-zip sweater in white. A soft, 90s-inspired take on a classic. Pair with the Ellis Mini Shorts.
-  Updated: 2026-12-02T14:03:37Z
+  Updated: 2026-12-10T20:17:34Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2543,7 +2816,7 @@
     Availability: Not Available
     Price: $210.00 USD
 - [Women's Wool Cashmere Blend Asymmetric Cape in Black | Knit Poncho](https://artlessforever.com/products/wynn-wool-cashmere-blend-asymmetric-cape-black): Shop the Wynn women's wool and cashmere blend asymmetric cape in black. Soft, warm and unique yet wearable. Layer over a bralette with a maxi skirt.
-  Updated: 2026-12-02T14:03:37Z
+  Updated: 2026-12-10T20:17:35Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2564,7 +2837,7 @@
     Availability: Not Available
     Price: $194.00 USD
 - [Women's Wool Cashmere Blend Asymmetric Cape in White | Knit Poncho](https://artlessforever.com/products/wynn-wool-cashmere-blend-asymmetric-cape-white): Shop the Wynn women's wool and cashmere blend asymmetric cape in white. Soft, warm and unique yet wearable. Layer over a bralette with a maxi skirt.
-  Updated: 2026-12-02T14:03:37Z
+  Updated: 2026-12-11T21:21:56Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2585,7 +2858,7 @@
     Availability: Not Available
     Price: $194.00 USD
 - [Women's Cotton Blend Ribbed Knit Wide Neck Mini Dress in Black](https://artlessforever.com/products/navy-cotton-blend-ribbed-knit-wide-neck-mini-dress-black): Shop the Navy women's cotton blend ribbed knit mini dress in black. A wide neckline and flattering thick rib for effortless cool weather. Add tights and boots.
-  Updated: 2026-12-02T13:58:52Z
+  Updated: 2026-12-10T20:17:35Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2609,7 +2882,7 @@
     Availability: Not Available
     Price: $248.00 USD
 - [Women's Stretch Cotton Fitted Baby Tee in White | Short Sleeve T-Shirt](https://artlessforever.com/products/crawford-stretch-cotton-fitted-baby-tee-white): Shop the Crawford women's stretch cotton baby tee in white. A fitted short sleeve T-shirt with a softly rounded hem for 90s-inspired style. Pair with trousers.
-  Updated: 2026-12-02T13:58:51Z
+  Updated: 2026-12-13T20:31:30Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2633,7 +2906,7 @@
     Availability: Not Available
     Price: $90.00 USD
 - [Women's Stretch Modal Ruched Top in Black](https://artlessforever.com/products/maren-stretch-modal-ruched-top-black): Shop women's stretch modal ruched top in black. Soft ruching creates flattering dimension and a sculpted silhouette, day or night.
-  Updated: 2026-12-02T13:58:50Z
+  Updated: 2026-12-10T20:17:36Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2654,7 +2927,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Cotton Blend Stretch Ribbed Racerback Tank Top in Butter](https://artlessforever.com/products/haze-top): Shop the Haze women's cotton blend stretch ribbed racerback tank top in black. Soft and close-fitting to layer under a jacket or wear with relaxed trousers.
-  Updated: 2026-12-02T13:58:50Z
+  Updated: 2026-12-11T22:40:21Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2678,7 +2951,7 @@
     Availability: Available
     Price: $88.00 USD
 - [Women's Vegan Leather Midi Skirt in Black](https://artlessforever.com/products/sloan-vegan-leather-midi-skirt-black): Shop women's vegan leather midi skirt in black. Low-rise, sleek knee-length silhouette with a back slit for ease of movement.
-  Updated: 2026-12-02T13:58:50Z
+  Updated: 2026-12-10T20:17:37Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2702,7 +2975,7 @@
     Availability: Not Available
     Price: $248.00 USD
 - [Women's Stretch Cotton Fitted Long Sleeve Top in Navy | Layering Tee](https://artlessforever.com/products/crawford-stretch-cotton-fitted-long-sleeve-top-navy): Shop the Crawford women's stretch cotton long sleeve top in navy. 97% cotton for a clean, flattering fit to wear alone or layer. Style with the Sloan Mini.
-  Updated: 2026-12-02T13:58:49Z
+  Updated: 2026-12-10T20:17:38Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2726,7 +2999,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Stretch Cotton Fitted Long Sleeve Top in White | Layering Tee](https://artlessforever.com/products/crawford-stretch-cotton-fitted-long-sleeve-top-white): Shop the Crawford women's stretch cotton long sleeve top in white. 97% cotton for a clean, flattering fit to wear alone or layer. Style with the Sloan Mini.
-  Updated: 2026-12-02T13:58:49Z
+  Updated: 2026-12-10T20:17:38Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2750,7 +3023,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Stretch Cotton Dolman Sleeve Scoop Neck Top in Black](https://artlessforever.com/products/logan-long-sleeve-top-black): Shop women's stretch cotton dolman sleeve scoop neck top in black. Elbow-length sleeves, relaxed draped fit and banded hem for refined relaxed dressing.
-  Updated: 2026-12-02T13:58:49Z
+  Updated: 2026-12-13T23:11:55Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -2774,7 +3047,7 @@
     Availability: Not Available
     Price: $158.00 USD
 - [Women's Plum Scoop Neck Tank Top | Knit Everyday Essential](https://artlessforever.com/products/cameron-soft-cotton-blend-scoop-neck-stretch-knit-tank-top-plum): The Cameron Top is a women's plum knit tank featuring a scoop neckline, soft stretch fabric and an effortless fit for comfortable everyday wear.
-  Updated: 2026-12-02T13:58:48Z
+  Updated: 2026-12-13T20:31:25Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2798,7 +3071,7 @@
     Availability: Not Available
     Price: $88.00 USD
 - [Women's Soft Cotton Blend Scoop Neck Stretch Knit Tank Top in Black](https://artlessforever.com/products/cameron-cotton-blend-scoop-neck-knit-tank-top-black): Shop the Cameron women's cotton blend scoop neck knit tank top in black. Buttery soft stretch knit, body-skimming fit. Elevated everyday wear, made to last.
-  Updated: 2026-12-02T13:58:48Z
+  Updated: 2026-12-13T20:31:22Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2822,7 +3095,7 @@
     Availability: Not Available
     Price: $88.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in Navy | High Neck](https://artlessforever.com/products/jude-stretch-ribbed-cotton-racerback-tank-top-navy): Shop the Jude women's stretch ribbed cotton racerback tank in navy. 97% cotton with a classic high neck and scoop back, made for an elevated capsule wardrobe.
-  Updated: 2026-12-02T13:58:48Z
+  Updated: 2026-12-10T20:17:39Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2846,7 +3119,7 @@
     Availability: Not Available
     Price: $88.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Tank Top in Plum | High Neck](https://artlessforever.com/products/jude-stretch-ribbed-cotton-racerback-tank-top-plum): Shop the Jude women's stretch ribbed cotton racerback tank in plum. 97% cotton with a classic high neck and scoop back, made for an elevated capsule wardrobe.
-  Updated: 2026-12-02T13:58:48Z
+  Updated: 2026-12-10T20:17:40Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2870,7 +3143,7 @@
     Availability: Not Available
     Price: $88.00 USD
 - [Women's Stretch Cotton Fitted Everyday Top in Black | Cotton Basic](https://artlessforever.com/products/claudia-stretch-cotton-fitted-everyday-top-black): Shop the Claudia women's stretch cotton top in black. 97% cotton for a soft, chic everyday basic with depth and dimension. Easy to wear with skirts or trousers.
-  Updated: 2026-12-02T13:58:46Z
+  Updated: 2026-12-10T20:17:40Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2894,7 +3167,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Stretch Cotton Fitted Everyday Top in Merlot | Cotton Basic](https://artlessforever.com/products/claudia-stretch-cotton-fitted-everyday-top-merlot): Shop the Claudia women's stretch cotton top in merlot. 97% cotton for a soft, chic everyday basic with depth and dimension. Pair with the Sloan Snake Midi.
-  Updated: 2026-12-02T13:58:46Z
+  Updated: 2026-12-10T20:17:40Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2918,7 +3191,7 @@
     Availability: Not Available
     Price: $138.00 USD
 - [Women's Stretch Ribbed Cotton Racerback Bodysuit in Jet Black](https://artlessforever.com/products/haze-cotton-blend-stretch-ribbed-racerback-bodysuit-black): Shop women's stretch ribbed cotton racerback bodysuit in jet black. Sleeveless design with a sleek, sculpted fit and rounded hem for elevated comfort.
-  Updated: 2026-12-02T13:58:46Z
+  Updated: 2026-12-10T20:17:41Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -2942,7 +3215,7 @@
     Availability: Not Available
     Price: $118.00 USD
 - [Women's Cotton Blend Soft Knit Crew Neck Short Sleeve Tee in Plum](https://artlessforever.com/products/reese-cotton-blend-soft-knit-crew-neck-tee-plum): Shop the Reese women's cotton blend knit tee in plum. A soft crew neck T-shirt and everyday essential made to wear on rotation, your way. Style with Rue Pants.
-  Updated: 2026-12-02T13:58:46Z
+  Updated: 2026-12-10T20:17:41Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -2966,7 +3239,7 @@
     Availability: Not Available
     Price: $88.00 USD
 - [Women's 100% Silk Charmeuse Lace-Trim Tank Top in Burgundy](https://artlessforever.com/products/blake-100-percent-silk-charmeuse-lace-trim-camisole-tank-top-burgundy): Shop women's 100% silk charmeuse lace-trim tank top in burgundy. Luxurious lightweight silk with delicate lace trim for elevated capsule wardrobe style.
-  Updated: 2026-12-02T13:58:45Z
+  Updated: 2026-12-10T20:17:41Z
   Vendor: Artless Forever
   Product Type: 
   Availability: Available
@@ -2990,7 +3263,7 @@
     Availability: Not Available
     Price: $298.00 USD
 - [Women's Wool Blend Double-Layer Knit Midi Skirt in Black | Knit Skirt](https://artlessforever.com/products/simone-wool-blend-double-layer-knit-midi-skirt-black): Shop the Simone women's wool blend double-layer knit skirt in black. Smooth, sculpted and flattering. Pair with the Sylvie Knit Top for a sleek matching set.
-  Updated: 2026-12-02T13:58:45Z
+  Updated: 2026-12-10T20:17:42Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3014,7 +3287,7 @@
     Availability: Not Available
     Price: $190.00 USD
 - [Women's Wool Blend Ribbed Strapless Asymmetric Knit Top in Black](https://artlessforever.com/products/sylvie-wool-blend-ribbed-sculptural-knit-top-black): Shop the Sylvie women's wool blend ribbed strapless knit top in black. An asymmetric neckline and sculptural fit for a modern look. Pair with the Simone Skirt.
-  Updated: 2026-12-02T13:58:45Z
+  Updated: 2026-12-10T20:17:42Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3038,7 +3311,7 @@
     Availability: Not Available
     Price: $230.00 USD
 - [Women's Snake-Embossed Vegan Leather Mini Skirt in Grey | Short Skirt](https://artlessforever.com/products/sloan-snake-embossed-vegan-leather-mini-skirt-grey): Shop the Sloan women's snake-embossed vegan leather mini skirt in grey. A cool, understated edge for knits and fitted tops. Pair with the Crawford Top.
-  Updated: 2026-12-02T13:58:45Z
+  Updated: 2026-12-10T20:17:43Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3062,7 +3335,7 @@
     Availability: Not Available
     Price: $240.00 USD
 - [Women's Croc-Embossed Vegan Leather Mini Skirt in Merlot | Mini](https://artlessforever.com/products/sloan-croc-embossed-vegan-leather-mini-skirt-merlot): Shop the Sloan women's croc-embossed vegan leather mini skirt in merlot. Rich texture and a classic mini silhouette. Pair with the Tove Polo.
-  Updated: 2026-12-02T13:58:44Z
+  Updated: 2026-12-11T21:16:21Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3086,14 +3359,14 @@
     Availability: Not Available
     Price: $240.00 USD
 - [Colette Silk Fringe Scarf](https://artlessforever.com/products/colette-100-percent-silk-fringe-scarf-black): The finishing touch that changes everything. The Colette Silk Fringe Scarf brings movement and a sense of drama to even the simplest look. Crafted from luxurious silk with cascading fringe detailing, it's designed to be styled your way, draped over the shoulders, wrapped around the neck, or worn as an unexpected accent to evening dressing. One size.
-  Updated: 2026-12-02T13:58:44Z
+  Updated: 2026-12-10T20:17:44Z
   Vendor: Artless
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th01851.jpg?v=1794288031
   Price: $180.00 USD
 - [Women's Wool Silk Blend Tailored Mini Skirt in Plum | Evening Skirt](https://artlessforever.com/products/maeve-wool-silk-blend-tailored-mini-skirt-plum): Shop the Maeve women's wool silk blend mini skirt in plum. A clean, versatile silhouette for knits by day or tailoring by night. Pair with the Camille Jacket.
-  Updated: 2026-12-02T13:58:44Z
+  Updated: 2026-12-10T20:17:44Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3117,7 +3390,7 @@
     Availability: Not Available
     Price: $280.00 USD
 - [Women's Wool Silk Blend Tailored Mini Skirt in Black | Evening Skirt](https://artlessforever.com/products/maeve-wool-silk-blend-tailored-mini-skirt-black): Shop the Maeve women's wool silk blend mini skirt in black. A clean, versatile silhouette for knits by day or tailoring by night. Pair with the Camille Jacket.
-  Updated: 2026-12-02T13:58:44Z
+  Updated: 2026-12-10T20:17:44Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3141,7 +3414,7 @@
     Availability: Not Available
     Price: $280.00 USD
 - [Women's Wool Silk Blend Tailored Tuxedo Dinner Jacket in Black](https://artlessforever.com/products/camille-wool-silk-blend-tailored-tuxedo-dinner-jacket-black): Shop the Camille women's wool silk blend dinner jacket in black. Sharp tuxedo tailoring to wear over a tank or as a set with the Maeve Mini or Lucie Maxi Skirt.
-  Updated: 2026-12-03T04:55:53Z
+  Updated: 2026-12-10T20:17:44Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3165,7 +3438,7 @@
     Availability: Not Available
     Price: $480.00 USD
 - [Women's Wool Silk Blend Tailored Tuxedo Dinner Jacket in Plum](https://artlessforever.com/products/camille-wool-silk-blend-tailored-tuxedo-dinner-jacket-plum): Shop the Camille women's wool silk blend dinner jacket in plum. Sharp tuxedo tailoring to wear over a tank or as a set with the Maeve Mini or Lucie Maxi Skirt.
-  Updated: 2026-12-02T13:58:42Z
+  Updated: 2026-12-10T20:17:45Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3174,13 +3447,13 @@
     Availability: Not Available
     Price: $480.00 USD
   - [XS](https://artlessforever.com/products/camille-wool-silk-blend-tailored-tuxedo-dinner-jacket-plum?variant=54441928589595)
-    Availability: Available
+    Availability: Not Available
     Price: $480.00 USD
   - [Small](https://artlessforever.com/products/camille-wool-silk-blend-tailored-tuxedo-dinner-jacket-plum?variant=54441928622363)
     Availability: Available
     Price: $480.00 USD
   - [Medium](https://artlessforever.com/products/camille-wool-silk-blend-tailored-tuxedo-dinner-jacket-plum?variant=54441928655131)
-    Availability: Available
+    Availability: Not Available
     Price: $480.00 USD
   - [Large](https://artlessforever.com/products/camille-wool-silk-blend-tailored-tuxedo-dinner-jacket-plum?variant=54441928687899)
     Availability: Not Available
@@ -3189,7 +3462,7 @@
     Availability: Not Available
     Price: $480.00 USD
 - [Women's Wool Silk Blend Evening Dress in Plum | Cocktail Dress](https://artlessforever.com/products/esme-wool-silk-blend-evening-dress-plum): Shop the Esme women's wool silk blend dress in plum. A fluid, elegant silhouette for celebrations and intimate dinners. Add tights and boots in cooler weather.
-  Updated: 2026-12-02T13:58:42Z
+  Updated: 2026-12-10T20:17:45Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3213,7 +3486,7 @@
     Availability: Not Available
     Price: $420.00 USD
 - [Women's Wool Silk Blend Evening Dress in Black | Cocktail Dress](https://artlessforever.com/products/esme-wool-silk-blend-evening-dress-black): Shop the Esme women's wool silk blend dress in black. A fluid, elegant silhouette for celebrations and intimate dinners. Add tights and boots in cooler weather.
-  Updated: 2026-12-02T13:58:42Z
+  Updated: 2026-12-10T20:17:45Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3237,7 +3510,7 @@
     Availability: Not Available
     Price: $420.00 USD
 - [Women's Wool Silk Blend Tailored Midi Skirt in Black with Plum Trim](https://artlessforever.com/products/marlow-wool-silk-blend-tailored-midi-skirt-black-plum-trim): Shop the Marlow women's wool silk blend midi skirt in black with rich plum contrast trim. A refined staple to wear season after season, from desk to dinner.
-  Updated: 2026-12-04T18:32:57Z
+  Updated: 2026-12-10T20:17:46Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3261,7 +3534,7 @@
     Availability: Not Available
     Price: $240.00 USD
 - [Women's Wool Silk Blend Cummerbund Waist Maxi Skirt in Plum | Long](https://artlessforever.com/products/lucie-wool-silk-blend-cummerbund-waist-maxi-skirt-plum): Shop the Lucie women's wool silk blend maxi skirt in plum. A tuxedo-inspired cummerbund waist and fluid ankle length. Style with the Talia Cape or Camille.
-  Updated: 2026-12-04T00:33:36Z
+  Updated: 2026-12-11T15:39:56Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3285,7 +3558,7 @@
     Availability: Not Available
     Price: $340.00 USD
 - [Women's Wool Silk Blend Cummerbund Waist Maxi Skirt in Black | Long](https://artlessforever.com/products/lucie-wool-silk-blend-cummerbund-waist-maxi-skirt-black): Shop the Lucie women's wool silk blend maxi skirt in black. A tuxedo-inspired cummerbund waist and fluid ankle length. Style with the Talia Cape or Camille.
-  Updated: 2026-12-02T13:58:40Z
+  Updated: 2026-12-10T20:17:46Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3309,7 +3582,7 @@
     Availability: Not Available
     Price: $340.00 USD
 - [Sloan Snake Midi Skirt](https://artlessforever.com/products/sloan-snake-embossed-vegan-leather-low-rise-midi-skirt-black): The Sloan Snake Midi Skirt makes a statement through its embossed snakeskin finish, bringing depth and an unexpected edge to classic black. Its sleek midi silhouette strikes a balance between polished and provocative, pairing just as well with a simple tee as it does with a more considered evening look. Model is 5'10" and wears size XS.
-  Updated: 2026-12-02T13:58:40Z
+  Updated: 2026-12-13T20:41:16Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3333,7 +3606,7 @@
     Availability: Not Available
     Price: $278.00 USD
 - [Sloan Croc Midi Skirt](https://artlessforever.com/products/sloan-croc-embossed-vegan-leather-low-rise-midi-skirt-chestnut): Reimagined in rich chestnut brown with a croc-embossed finish, the Sloan Vegan Croc Midi Skirt brings texture and a subtle edge to a timeless silhouette. Designed to sit low on the hips with a sleek, elongated shape, it's a statement piece that feels equally right paired with everyday essentials as it does as part of a considered evening look. Model is 5'10" and wears size XS.
-  Updated: 2026-12-02T13:58:39Z
+  Updated: 2026-12-10T20:17:47Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3357,7 +3630,7 @@
     Availability: Not Available
     Price: $240.00 USD
 - [Women's Wool Silk Blend Tailored Trousers in Black with White Trim](https://artlessforever.com/products/anya-wool-silk-blend-tailored-trousers-black-white-trim): Shop the Anya women's wool silk blend tailored trousers in black with contrast white trim. A fresh take on classic tailoring for the office, dinner and events.
-  Updated: 2026-12-03T19:56:17Z
+  Updated: 2026-12-13T19:41:16Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3381,7 +3654,7 @@
     Availability: Not Available
     Price: $340.00 USD
 - [Women's Wool Silk Blend Draped Shoulder Cape in Plum | Evening Cape](https://artlessforever.com/products/talia-wool-silk-blend-draped-shoulder-cape-plum): Shop the Talia women's wool silk blend cape in plum. A sculptural silhouette that drapes over the shoulders for day or evening. Style with the Lucie Maxi Skirt.
-  Updated: 2026-12-04T00:33:31Z
+  Updated: 2026-12-13T12:44:25Z
   Vendor: Artless
   Product Type: 
   Availability: Available
@@ -3404,249 +3677,129 @@
   - [XL](https://artlessforever.com/products/talia-wool-silk-blend-draped-shoulder-cape-plum?variant=54442583130395)
     Availability: Not Available
     Price: $260.00 USD
-- [Women's Wool Silk Blend Beaded Evening Cape in Black | Shoulder Cape](https://artlessforever.com/products/talia-wool-silk-blend-beaded-evening-cape-black): Shop the Talia women's wool silk blend beaded cape in black. Delicate beading and a sculptural drape for evening dressing. Style with the Lucie or Maeve Skirt.
-  Updated: 2026-12-02T13:58:39Z
-  Vendor: Artless
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th22005.jpg?v=1794261853
-  - [XXS](https://artlessforever.com/products/talia-wool-silk-blend-beaded-evening-cape-black?variant=54442606166299)
-    Availability: Not Available
-    Price: $280.00 USD
-  - [XS](https://artlessforever.com/products/talia-wool-silk-blend-beaded-evening-cape-black?variant=54442606199067)
-    Availability: Not Available
-    Price: $280.00 USD
-  - [Small](https://artlessforever.com/products/talia-wool-silk-blend-beaded-evening-cape-black?variant=54442606231835)
-    Availability: Not Available
-    Price: $280.00 USD
-  - [Medium](https://artlessforever.com/products/talia-wool-silk-blend-beaded-evening-cape-black?variant=54442606264603)
-    Availability: Not Available
-    Price: $280.00 USD
-  - [Large](https://artlessforever.com/products/talia-wool-silk-blend-beaded-evening-cape-black?variant=54442606297371)
-    Availability: Available
-    Price: $280.00 USD
-  - [XL](https://artlessforever.com/products/talia-wool-silk-blend-beaded-evening-cape-black?variant=54442606330139)
-    Availability: Not Available
-    Price: $280.00 USD
-- [Women's Tencel Blend Ribbed Scoop Neck Semi-Sheer Tank Top in Gray](https://artlessforever.com/products/benny-tencel-blend-ribbed-scoop-neck-semi-sheer-tank-top-gray): Shop the Benny women's Tencel blend ribbed scoop neck tank top in gray. Soft, semi-sheer and lightweight with a close fit. Layer over a bralette or wear solo.
-  Updated: 2026-12-02T13:58:37Z
-  Vendor: Artless
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th0580.jpg?v=1794285012
-  - [XXS](https://artlessforever.com/products/benny-tencel-blend-ribbed-scoop-neck-semi-sheer-tank-top-gray?variant=54495303041307)
-    Availability: Not Available
-    Price: $76.00 USD
-  - [XS](https://artlessforever.com/products/benny-tencel-blend-ribbed-scoop-neck-semi-sheer-tank-top-gray?variant=54495294292251)
-    Availability: Available
-    Price: $76.00 USD
-  - [Small](https://artlessforever.com/products/benny-tencel-blend-ribbed-scoop-neck-semi-sheer-tank-top-gray?variant=54495294325019)
-    Availability: Available
-    Price: $76.00 USD
-  - [Medium](https://artlessforever.com/products/benny-tencel-blend-ribbed-scoop-neck-semi-sheer-tank-top-gray?variant=54495294357787)
-    Availability: Available
-    Price: $76.00 USD
-  - [Large](https://artlessforever.com/products/benny-tencel-blend-ribbed-scoop-neck-semi-sheer-tank-top-gray?variant=54495294390555)
-    Availability: Available
-    Price: $76.00 USD
-  - [XL](https://artlessforever.com/products/benny-tencel-blend-ribbed-scoop-neck-semi-sheer-tank-top-gray?variant=54495303074075)
-    Availability: Not Available
-    Price: $76.00 USD
-- [Women's Tencel Blend Ribbed Scoop Neck Sheer Long Sleeve Top in Gray](https://artlessforever.com/products/benny-tencel-blend-ribbed-long-sleeve-top-gray): Shop the Benny women's Tencel blend ribbed long sleeve top in gray. Soft, semi-sheer and lightweight with a close fit. Layer over a lace bralette or wear solo.
-  Updated: 2026-12-02T13:58:37Z
-  Vendor: Artless
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th0326.jpg?v=1794282357
-  - [XXS](https://artlessforever.com/products/benny-tencel-blend-ribbed-long-sleeve-top-gray?variant=54495312118043)
-    Availability: Not Available
-    Price: $138.00 USD
-  - [XS](https://artlessforever.com/products/benny-tencel-blend-ribbed-long-sleeve-top-gray?variant=54495312150811)
-    Availability: Available
-    Price: $138.00 USD
-  - [Small](https://artlessforever.com/products/benny-tencel-blend-ribbed-long-sleeve-top-gray?variant=54495312183579)
-    Availability: Available
-    Price: $138.00 USD
-  - [Medium](https://artlessforever.com/products/benny-tencel-blend-ribbed-long-sleeve-top-gray?variant=54495312216347)
-    Availability: Available
-    Price: $138.00 USD
-  - [Large](https://artlessforever.com/products/benny-tencel-blend-ribbed-long-sleeve-top-gray?variant=54495312249115)
-    Availability: Available
-    Price: $138.00 USD
-  - [XL](https://artlessforever.com/products/benny-tencel-blend-ribbed-long-sleeve-top-gray?variant=54495312281883)
-    Availability: Not Available
-    Price: $138.00 USD
-- [Sylvie Knit Top](https://artlessforever.com/products/sylvie-knit-top): A sharper take on knitwear. The Sylvie Knit Top plays with angular lines and ribbed texture to create a silhouette that feels distinctly modern. Sculptural yet easy to wear, Sylvie brings a refreshing take to a wardrobe essential. Model is 5'10" and wears size XS.
-  Updated: 2026-12-02T13:58:37Z
-  Vendor: Artless
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th0011.jpg?v=1794273659
-  - [XXS](https://artlessforever.com/products/sylvie-knit-top?variant=54518378430747)
-    Availability: Not Available
-    Price: $230.00 USD
-  - [XS](https://artlessforever.com/products/sylvie-knit-top?variant=54518378463515)
-    Availability: Available
-    Price: $230.00 USD
-  - [Small](https://artlessforever.com/products/sylvie-knit-top?variant=54518378496283)
-    Availability: Available
-    Price: $230.00 USD
-  - [Medium](https://artlessforever.com/products/sylvie-knit-top?variant=54518378529051)
-    Availability: Available
-    Price: $230.00 USD
-  - [Large](https://artlessforever.com/products/sylvie-knit-top?variant=54518378561819)
-    Availability: Available
-    Price: $230.00 USD
-  - [XL](https://artlessforever.com/products/sylvie-knit-top?variant=54518378594587)
-    Availability: Not Available
-    Price: $230.00 USD
-- [Women's Wool Blend Stretch Mini Dress in Black](https://artlessforever.com/products/estelle-wool-blend-mini-dress-black): Shop women's wool blend stretch mini dress in black. A modern alternative to the little black dress, designed for evenings and special occasions.
-  Updated: 2026-12-02T13:58:37Z
-  Vendor: Artless
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0073/6611/5416/files/ARTLESSNOV7th22472.jpg?v=1794268557
-  - [XXS](https://artlessforever.com/products/estelle-wool-blend-mini-dress-black?variant=54518380822811)
-    Availability: Not Available
-    Price: $340.00 USD
-  - [XS](https://artlessforever.com/products/estelle-wool-blend-mini-dress-black?variant=54518380855579)
-    Availability: Available
-    Price: $340.00 USD
-  - [Small](https://artlessforever.com/products/estelle-wool-blend-mini-dress-black?variant=54518380888347)
-    Availability: Available
-    Price: $340.00 USD
-  - [Medium](https://artlessforever.com/products/estelle-wool-blend-mini-dress-black?variant=54518380921115)
-    Availability: Available
-    Price: $340.00 USD
-  - [Large](https://artlessforever.com/products/estelle-wool-blend-mini-dress-black?variant=54518380953883)
-    Availability: Available
-    Price: $340.00 USD
-  - [XL](https://artlessforever.com/products/estelle-wool-blend-mini-dress-black?variant=54518380986651)
-    Availability: Not Available
-    Price: $340.00 USD
-[List Continued](https://artlessforever.com/a/llms-agent/llms.txt?shop=artless-forever.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDU3OTQ3MTkyNTUzMSwibGFzdF92YWx1ZSI6IjEwNTc5NDcxOTI1NTMxIn0%3D)
+[List Continued](https://artlessforever.com/a/llms-agent/llms.txt?shop=artless-forever.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDU2MjI1NzkxMjA5MSwibGFzdF92YWx1ZSI6IjEwNTYyMjU3OTEyMDkxIn0%3D)
 
 ## Collections
 
 - [Shop All](https://artlessforever.com/collections/shop-all): Explore the collection.
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 210
 - [Cart Upsell](https://artlessforever.com/collections/cart-upsell)
-  Updated: 2026-11-28T12:03:56Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 1
 - [Loungewear](https://artlessforever.com/collections/hoodies)
-  Updated: 2026-07-08T21:04:55Z
+  Updated: 2026-12-10T20:16:40Z
   Total Products: 0
 - [Dresses](https://artlessforever.com/collections/dresses)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-11T12:04:40Z
   Total Products: 24
 - [Bottoms](https://artlessforever.com/collections/bottoms): Shorts, pants etc.
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 41
 - [Accessories](https://artlessforever.com/collections/accessories)
-  Updated: 2026-12-02T13:58:45Z
+  Updated: 2026-12-10T20:16:40Z
   Total Products: 1
 - [Tops](https://artlessforever.com/collections/tops)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 130
 - [MinI Shorts](https://artlessforever.com/collections/shorts)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-11T12:04:40Z
   Total Products: 3
 - [Best Sellers](https://artlessforever.com/collections/best-sellers)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 33
 - [New Arrivals](https://artlessforever.com/collections/new-arrivals): New, on-trend and inspired by the simplicity of our favorite fashion era.
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 85
 - [Blazers](https://artlessforever.com/collections/blazers)
-  Updated: 2026-07-08T21:04:56Z
+  Updated: 2026-12-10T20:16:41Z
   Total Products: 0
 - [Skirts](https://artlessforever.com/collections/skirts)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 29
 - [Outerwear](https://artlessforever.com/collections/outerwear)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-10T20:16:41Z
   Total Products: 2
 - [Tops Under $100](https://artlessforever.com/collections/tops-under-100)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 33
 - [Matching Sets](https://artlessforever.com/collections/matching-sets)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 68
 - [The 90s Uniform](https://artlessforever.com/collections/the-90s-uniform)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 55
 - [All Products](https://artlessforever.com/collections/all)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 221
 - [The Resort Collection](https://artlessforever.com/collections/the-resort-collection)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 27
 - [Basics](https://artlessforever.com/collections/basics)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 61
 - [](https://artlessforever.com/collections/)
-  Updated: 2026-12-05T12:04:06Z
-  Total Products: 40
+  Updated: 2026-12-13T12:06:01Z
+  Total Products: 62
 - [Labor Day ](https://artlessforever.com/collections/labor-day-)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 50
 - [Cashmere Collection](https://artlessforever.com/collections/cashmere-collection)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 38
 - [Founder’s Edit](https://artlessforever.com/collections/founder-s-edit)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 51
 - [The Vacation Shop](https://artlessforever.com/collections/vacation-shop)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-11T12:04:40Z
   Total Products: 32
 - [Silk Collection](https://artlessforever.com/collections/silk-collection)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 25
 - [June Gloom](https://artlessforever.com/collections/june-gloom)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 13
 - [Seasonal Tones](https://artlessforever.com/collections/seasonal-tones)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 58
 - [90s Muses](https://artlessforever.com/collections/90s-muses)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-11T12:04:40Z
   Total Products: 13
 - [Community Styling](https://artlessforever.com/collections/community-styling)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 38
 - [Daria's Look](https://artlessforever.com/collections/darias-look)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 4
 - [Fall Winter 2026](https://artlessforever.com/collections/fall-winter-2026)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 80
 - [Last Call](https://artlessforever.com/collections/last-call)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-10T20:16:42Z
   Total Products: 21
 - [FW26 Outfit 1](https://artlessforever.com/collections/fw26-outfit-1)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 8
 - [FW26 Outfit 2](https://artlessforever.com/collections/fw26-outfit-2)
-  Updated: 2026-12-02T14:03:49Z
+  Updated: 2026-12-10T20:16:43Z
   Total Products: 4
 - [FW26 Outfit 3](https://artlessforever.com/collections/fw26-outfit-3)
-  Updated: 2026-12-02T13:58:53Z
+  Updated: 2026-12-10T20:16:43Z
   Total Products: 2
 - [FW26 Outfit 4](https://artlessforever.com/collections/fw26-outfit-4)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 4
 - [ Below $75](https://artlessforever.com/collections/-below-75)
-  Updated: 2026-12-03T12:08:33Z
-  Total Products: 16
+  Updated: 2026-12-13T12:06:01Z
+  Total Products: 20
 - [Alix's Look](https://artlessforever.com/collections/alixs-look)
-  Updated: 2026-12-03T12:08:33Z
+  Updated: 2026-12-10T20:16:43Z
   Total Products: 2
 - [Up to 80% Off](https://artlessforever.com/collections/up-to-80-off)
-  Updated: 2026-12-05T12:04:06Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 30
 - [Knits](https://artlessforever.com/collections/knits)
-  Updated: 2026-12-04T12:05:53Z
+  Updated: 2026-12-13T12:06:01Z
   Total Products: 52
 
 ## Blogs
@@ -3695,9 +3848,9 @@
 ## Policies
 
 - [Privacy Policy](https://artlessforever.com/policies/privacy-policy)
-  Updated: 2026-10-29T16:40:52Z
+  Updated: 2026-12-10T20:16:39Z
 - [Shipping Policy](https://artlessforever.com/policies/shipping-policy)
-  Updated: 2026-12-01T22:01:17Z
+  Updated: 2026-12-07T18:34:36Z
 - [Refund Policy](https://artlessforever.com/policies/refund-policy)
   Updated: 2026-09-17T21:15:30Z
 - [Terms of Service](https://artlessforever.com/policies/terms-of-service)
