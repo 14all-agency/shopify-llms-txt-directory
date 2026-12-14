@@ -6,19 +6,19 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-04-30T12:04:32Z
 - Contact Email: woniry27@gmail.com
-- Updated At: 2026-12-07T00:26:14.203Z
+- Updated At: 2026-12-14T00:33:29.491Z
 
 ## Products
 
 - [Akai LED TV AKLT24N-D53W Replacement Remote](https://woniry.in/products/akai-led-tv-remote-aklt24n-d53w-replacement): Akai AKLT24N-D53W LED TV remote with every button mapped, from Source to Menu, and no pairing codes to set. Delivery costs nothing if you prepay.
-  Updated: 2026-11-19T10:52:15Z
+  Updated: 2026-12-13T23:22:49Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/akaitvremote607front.png?v=1783147163
   Price: ₹399.00 INR
 - [Vestar AC VASYA123AFT7, VASYA183AF7T & VAS18R1T Replacement Remote](https://woniry.in/products/vestar-ac-remote-for-vasya123aft7-vasya183af7t-vas18r1t): Vestar No. 184 AC remote for VASYA123AFT7, VASYA183AF7T and VAS18R1T split units. Unsure? Our WhatsApp fit-check confirms it from one picture.
-  Updated: 2026-10-14T07:58:18Z
+  Updated: 2026-12-10T17:04:05Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -179,7 +179,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Voltas185VSZS_R32.png?v=1783147162
   Price: ₹449.00 INR
 - [GOVO GoSurround 900, 920 & 990 Soundbar Remote Replacement](https://woniry.in/products/govo-home-theater-soundbar-remote-replacement): Remote for GOVO GoSurround 900, 920 and 990 soundbars, with Input, Music, Movie, News, Bass and Treble keys, runs on two AAA cells. Rs 449, cash on delivery.
-  Updated: 2026-11-10T11:43:45Z
+  Updated: 2026-12-07T15:02:46Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -221,7 +221,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Sony500p.png?v=1783147163
   Price: ₹899.00 INR
 - [Sony Bravia A80J & X80J Android TV RMF-TX520P Voice Replacement Remote](https://woniry.in/products/sony-bravia-rmf-tx520p-voice-remote): Buy a Sony RMF-TX520P voice remote for Bravia A80J, X80J, X85J and X90J Android TVs, with Netflix and Google Play hotkeys, at home in 1-4 days.
-  Updated: 2026-11-16T09:25:36Z
+  Updated: 2026-12-12T05:54:55Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -242,7 +242,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Samsungsolar.png?v=1783147161
   Price: ₹1,499.00 INR
 - [Sony Bravia Android TV RMF-TX800P Voice Replacement Remote](https://woniry.in/products/sony-bravia-rmf-tx800p-voice-remote): Sony Bravia RMF-TX800P voice remote, also replacing the TX810P and TX900U on 2019-onward Android and Google TVs. Pay cash at your door.
-  Updated: 2026-11-25T02:19:09Z
+  Updated: 2026-12-08T04:33:36Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -256,7 +256,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/xiaomitvremote.png?v=1783147162
   Price: ₹899.00 INR
 - [Xiaomi Mi TV 4A & 4X XMRM-00A Bluetooth Voice Replacement Remote](https://woniry.in/products/mi-xmrm-00a-bluetooth-voice-remote): Xiaomi XMRM-00A voice remote for Mi TV 4A, Mi TV 4X and Redmi Smart TV X series, paired by holding Home and Menu. Cash on delivery available.
-  Updated: 2026-11-10T18:57:11Z
+  Updated: 2026-12-13T23:22:50Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -291,7 +291,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/mr20_7623b4d8-e56c-405c-b41f-a841d8033efd.png?v=1783147160
   Price: ₹899.00 INR
 - [Boult BassBox X180 Soundbar Replacement Remote](https://woniry.in/products/boult-bassbox-x180-soundbar-remote-control): Boult BassBox X180 soundbar remote with direct keys for Bluetooth, HDMI ARC and optical input plus EQ modes. Order prepaid and delivery is free.
-  Updated: 2026-10-26T02:34:56Z
+  Updated: 2026-12-10T08:53:26Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -375,7 +375,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/kodaktvremote.png?v=1783147163
   Price: ₹399.00 INR
 - [Kodak Smart Android & 4K UHD TV Replacement Remote](https://woniry.in/products/kodak-smart-tv-remote-replacement): Lost your Kodak smart TV remote? This replacement for Android and 4K UHD models has Netflix, YouTube and Google Play hotkeys. Delivered in 1-4 days.
-  Updated: 2026-11-24T03:03:45Z
+  Updated: 2026-12-13T23:22:52Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -529,7 +529,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/lloyd125_48c5516c-ffcc-4f2e-a598-da779bc7fb66.png?v=1778321575
   Price: ₹399.00 INR
 - [Mitsubishi Heavy Duty Split AC RKX502A007 Replacement Remote](https://woniry.in/products/mitsubishi-heavy-rkx502a007-ac-remote): Mitsubishi Heavy Duty AC remote RKX502A007, also replacing the RKX502A008 on Heavy Industries split ACs, with auto mode and sleep timer. Rs 449, cash on delivery.
-  Updated: 2026-12-03T22:46:46Z
+  Updated: 2026-12-10T16:20:36Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -767,7 +767,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/logitechsoundbarremotez906online.png?v=1781608614
   Price: ₹549.00 INR
 - [Portronics Projector Remote for Beem 470, 470 Mini & 440](https://woniry.in/products/portronics-beem-470-projector-remote): Replacement remote for Portronics Beem 470, Beem 470 Mini and Beem 440 projectors, with power, source, menu, volume and arrow keys in the same layout. Rs 749.
-  Updated: 2026-12-05T13:40:25Z
+  Updated: 2026-12-08T07:37:46Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -851,7 +851,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Originaljiofiberremote.png?v=1781682324
   Price: ₹449.00 INR
 - [Bush JMK32PRO LED & Cloud TV Replacement Remote](https://woniry.in/products/bush-jmk32pro-led-tv-remote): Bush JMK32PRO TV remote that also controls Bush Cloud TV models, working from 8 to 10 metres away. Free delivery when you pay in advance.
-  Updated: 2026-11-27T15:26:15Z
+  Updated: 2026-12-13T07:57:45Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -879,14 +879,14 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/TclvoiceremoteoriginalARC602S.png?v=1781765577
   Price: ₹1,149.00 INR
 - [Voltas Split AC 183 LXe Replacement Remote](https://woniry.in/products/voltas-ac-remote-compatible-for-183-lxe): Voltas 183 LXe AC remote with the lamp key, also for other Voltas split units since 2015, inverter or not. WhatsApp a photo for a quick fit-check.
-  Updated: 2026-12-02T18:27:19Z
+  Updated: 2026-12-07T04:57:15Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/voltasacremote7b.png?v=1781949175
   Price: ₹399.00 INR
 - [Epson Home Cinema EH-TW6600 Projector Replacement Remote](https://woniry.in/products/epson-eh-tw6600-projector-remote): Epson EH-TW6600 projector remote, also for the EH-TW7000 home cinema series, with keystone, aspect ratio and HDMI keys. Delivered in 1-4 days.
-  Updated: 2026-12-03T22:46:52Z
+  Updated: 2026-12-09T09:11:26Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -1012,7 +1012,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/BPLacremoteno204.png?v=1783921160
   Price: ₹399.00 INR
 - [Wzatco Yuva Go Projector IR Replacement Remote](https://woniry.in/products/wzatco-yuva-go-projector-remote): Wzatco Yuva Go projector remote with power, menu, volume and source keys and 8 to 10 metres of range, a replacement at your doorstep in 1-4 days.
-  Updated: 2026-11-16T10:58:05Z
+  Updated: 2026-12-13T12:25:35Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -1131,7 +1131,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/OriginalVoltasacremote.png?v=1787728080
   Price: ₹699.00 INR
 - [Amazon Fire TV Stick 1st & 2nd Gen Voice Replacement Remote](https://woniry.in/products/amazon-fire-tv-stick-2rd-generation-voice-remote): Amazon Fire TV Stick 1st and 2nd gen voice remote that pairs over Bluetooth when you hold Home for 10 seconds. It reaches your home in 1-4 days.
-  Updated: 2026-10-24T16:46:16Z
+  Updated: 2026-12-13T13:17:55Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -1149,43 +1149,43 @@
 ## Collections
 
 - [AC Remote Control](https://woniry.in/collections/ac-remote-control): AC remote replacements for Voltas, Hitachi, Blue Star, Lloyd, LG, Daikin and more. Match your old remote, pay by COD, delivery across India.
-  Updated: 2026-12-06T12:07:38Z
+  Updated: 2026-12-11T12:06:06Z
   Total Products: 78
 - [TV Remote Control](https://woniry.in/collections/tv-remote): Replacement remotes for Sony, Samsung, Thomson, Impex, Kodak, VW and LG TVs, matched by model number. Send a photo on WhatsApp to check fit. COD available.
-  Updated: 2026-12-05T12:06:11Z
+  Updated: 2026-12-13T12:05:11Z
   Total Products: 66
 - [Home Theater Remote](https://woniry.in/collections/home-theater): Home theatre and soundbar remotes for Sony, GOVO, Blaupunkt, Boult, Thomson, Philips, Zebronics and Logitech. Cash on delivery, delivery across India.
-  Updated: 2026-12-04T12:08:09Z
+  Updated: 2026-12-10T13:47:21Z
   Total Products: 11
 - [Projector Remotes](https://woniry.in/collections/projector-remotes): Projector remote replacements for Wzatco, Egate, Epson, Portronics, Zebronics and Lifelong. Match your projector model, pay by COD, delivery across India.
-  Updated: 2026-12-06T12:07:38Z
+  Updated: 2026-12-10T13:47:22Z
   Total Products: 8
 - [VW TV Remote](https://woniry.in/collections/vw-tv-remotes): Replacement VW TV remotes for Linux smart TVs VW32C3, VW43C3 and VW32C2, Visio World VW40AQ1 and VW43AQ1, and the VW 32S Android TV. Cash on delivery.
-  Updated: 2026-11-27T12:05:15Z
+  Updated: 2026-12-10T13:47:22Z
   Total Products: 4
 - [Acer TV Remote](https://woniry.in/collections/acer-remotes): Replacement remotes for Acer smart Android TVs in the I, H, V and XL series. IR remotes that work without pairing. WhatsApp fit check and cash on delivery.
-  Updated: 2026-11-21T06:17:34Z
+  Updated: 2026-12-10T13:47:20Z
   Total Products: 2
 - [Bush TV Remote](https://woniry.in/collections/bush-tv-remotes): Replacement Bush TV remotes for the BB3200PRO QLED smart Android TV and the JMK32PRO LED and Cloud TV. Match your model code. Cash on delivery.
-  Updated: 2026-11-28T12:09:08Z
+  Updated: 2026-12-13T12:05:11Z
   Total Products: 2
 - [Blue Star AC Remote](https://woniry.in/collections/blue-star-ac-remotes): Replacement Blue Star AC remotes for split and window ACs, including YAA1FB, IC512VNUR, IC518YNUR, IA318VNUS, 3HW12JB1 and RG66Y2/BGEF. Cash on delivery.
-  Updated: 2026-11-21T06:17:34Z
+  Updated: 2026-12-10T13:47:20Z
   Total Products: 8
 - [Voltas AC Remote](https://woniry.in/collections/voltas-ac-remotes): Voltas AC remotes for split and window ACs, including 183V EZHD, 123V DZX, 185V SZS, 183 CY, 183EZA, 183V EY, 245V ADZ and YK-H/006E. Cash on delivery.
-  Updated: 2026-11-21T06:17:35Z
+  Updated: 2026-12-10T13:47:22Z
   Total Products: 18
 - [Lloyd AC Remote](https://woniry.in/collections/lloyd-remotes): Replacement Lloyd AC remotes for LS19A3LR, FLS13N5C, FLS18AAC, LS18I35JA, FLS19A3T and LS19A3HR split ACs and the GLW18B3YWAZS window AC. Cash on delivery.
-  Updated: 2026-11-22T12:06:10Z
+  Updated: 2026-12-10T13:47:21Z
   Total Products: 5
 - [Croma TV and AC Remote](https://woniry.in/collections/croma-remotes): Croma remotes for the CRLAIN0123T0251 inverter split AC, original and replacement, the CREL032HGL024651 Google TV voice remote and R06/BGE No. 3. COD.
-  Updated: 2026-12-05T12:06:11Z
+  Updated: 2026-12-10T13:47:21Z
   Total Products: 4
 - [LG TV and AC Remote](https://woniry.in/collections/lg-remotes): LG replacement remotes: MR25GA, MR23GA and MR20GA Magic voice remotes for LG smart TVs, plus AKB75415316, AKB75415302, AKB35706904 and AKB74955605 AC remotes.
-  Updated: 2026-11-21T06:17:35Z
+  Updated: 2026-12-10T13:47:21Z
   Total Products: 7
 - [Wzatco Projector Remote](https://woniry.in/collections/wzatco-projector-remotes): Replacement Wzatco projector remotes for the Yuva Go and the Yuva Go Pro Automatic. Match your projector model. WhatsApp photo fit check and cash on delivery.
-  Updated: 2026-11-21T06:17:36Z
+  Updated: 2026-12-10T13:47:22Z
   Total Products: 2
 
 ## Store Pages
@@ -1200,7 +1200,7 @@
 ## Policies
 
 - [Privacy Policy](https://woniry.in/policies/privacy-policy)
-  Updated: 2026-10-30T03:11:32Z
+  Updated: 2026-12-09T00:54:28Z
 - [Shipping Policy](https://woniry.in/policies/shipping-policy)
   Updated: 2026-09-14T12:00:15Z
 - [Refund Policy](https://woniry.in/policies/refund-policy)
