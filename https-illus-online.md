@@ -6,7 +6,7 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2025-10-26T14:52:41Z
 - Contact Email: illus.online@outlook.com
-- Updated At: 2026-12-07T00:40:58.682Z
+- Updated At: 2026-12-14T00:45:04.253Z
 
 ## Collections
 
@@ -36,7 +36,7 @@
 ## Policies
 
 - [Privacy Policy](https://illus.online/policies/privacy-policy)
-  Updated: 2026-10-30T09:35:50Z
+  Updated: 2026-12-09T03:02:45Z
 - [Shipping Policy](https://illus.online/policies/shipping-policy)
   Updated: 2025-11-25T15:13:29Z
 - [Refund Policy](https://illus.online/policies/refund-policy)
