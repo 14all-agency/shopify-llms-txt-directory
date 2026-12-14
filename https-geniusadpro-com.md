@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-03-14T23:38:05Z
 - Contact Email: support@geniusadvertisingagency.com
-- Updated At: 2026-12-07T00:33:16.979Z
+- Updated At: 2026-12-14T00:37:37.554Z
 
 ## Products
 
@@ -631,6 +631,10 @@
     Updated: 2026-12-04T16:49:55Z
     Author: Genius Ad Pro
     Tags: Contact Forms, Conversion Rate Optimization, Web Design
+  - [Website Navigation: Help Visitors Find Your Services](https://geniusadpro.com/blogs/news/website-navigation): Website Navigation: Help Visitors Find Your Services
+    Updated: 2026-12-11T16:49:57Z
+    Author: Genius Ad Pro
+    Tags: Web Design, Website Navigation
 
 ## Store Pages
 
@@ -650,7 +654,7 @@
 ## Policies
 
 - [Privacy Policy](https://geniusadpro.com/policies/privacy-policy)
-  Updated: 2026-10-30T10:18:43Z
+  Updated: 2026-12-09T00:51:52Z
 - [Refund Policy](https://geniusadpro.com/policies/refund-policy)
   Updated: 2025-03-20T14:09:05Z
 - [Terms of Service](https://geniusadpro.com/policies/terms-of-service)
