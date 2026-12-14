@@ -10,12 +10,12 @@
 - Contact Email: support@momifiq.com
 - Contact Phone: +1 833-699-9916
 - Address: 16000 Heron Ave, La Mirada, CA 90638, United States
-- Updated At: 2026-12-07T01:05:56.063Z
+- Updated At: 2026-12-14T01:09:07.216Z
 
 ## Products
 
 - [Hip Seat Baby Carrier, Adjustable Waist Stool for Infants and Toddlers up to 44 lbs, Ergonomic Lumbar Support, Breathable Cotton Mesh](https://www.momifiq.com/products/hip-seat-baby-carrier): A hip seat baby carrier takes the work out of hip carrying: the wide belt buckles around your waist and hips, the padded waist stool sits on one hip, and your baby simply sits on the shelf while your hands stay free. The anti-slip seat is angled 30°, so your child keeps a natural sitting position that supports healthy hip development. The ergonomic build spreads the weight across your hips instead of your back and shoulders, and the adjustable lumbar support eases the strain on your lower back when you are walking, standing or sitting down with your baby still seated. Heavy-duty Velcro and a buckle system adjust the wide waistband to a custom fit on all body types, and the carrier goes on and comes off in seconds without a second pair of hands. Reinforced stitching and professional-grade buckles carry up to 44 lbs, from infant days well into the toddler years. The outer shell is 100% high-density polyester, durable and water resistant; the lining is 100% breathable cotton mesh that keeps your baby cool in any season; and the lightweight EPP foam core unzips out of the seat base so the carrier can be machine washed cold on a delicate cycle. Pick from six colors: Purple, Navy, Brown, Blue, Red and Beige.
-  Updated: 2026-11-01T08:16:13Z
+  Updated: 2026-12-11T01:49:50Z
   Vendor: Momifiq
   Product Type: Baby Gear > Baby Carriers
   Availability: Available
@@ -45,7 +45,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/products/9018064259_283857898.jpg?v=1773864018
     Price: $29.90 USD
 - [Nursing Bra Seamless Wireless Full-Support, One-Handed Drop-Down Clips for Pregnancy and Breastfeeding, Adjustable Straps](https://www.momifiq.com/products/vesta): Vesta is a seamless nursing bra made for pregnancy and breastfeeding, with soft, steady support that moves with you. Quick-release clasps sit on both shoulders: open one with a single hand and that cup drops down for simple, discreet nursing access. There is no underwire - this wire-free bra gets its hold from a wide, ribbed underbust band - and the buttery-soft, breathable fabric keeps a smooth, invisible look under tees and blouses. Seamless, tag-free edges lie flat against the skin, the cups give full coverage, and a scoop neckline sits above a ruched center front. Both standard straps have a slider adjuster as well as a nursing clip, and the bra fastens at the back. It is comfortable enough for sleep and lounging and supportive enough for all-day wear, at home or out and about. Choose from pink, beige, gray, white and black in sizes M, L, XL and XXL, 20 color and size combinations in all. Machine washable.
-  Updated: 2026-11-01T08:16:15Z
+  Updated: 2026-12-11T01:50:02Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Nursing Bras
   Availability: Available
@@ -131,7 +131,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/hf_20260703_222726_3d119b67-d262-4837-bf78-32b619226692.png?v=1783119671
     Price: $29.90 USD
 - [Diaper Bag Backpack, Waterproof, Large Capacity, Insulated Bottle Pockets, Stroller Straps, Multiple Compartments for Moms & Dads](https://www.momifiq.com/products/wayfarer-maternity-backpack): Wayfarer is a diaper bag backpack for modern parents who want everything in one place, from a quick walk to a full day trip. The large-capacity main compartment has a wide zip that folds back for full access, so diapers, bottles, wipes, a change of clothes and your own essentials stay in sight, while divider pockets and multiple compartments keep them apart. A side zip compartment takes three bottles in elastic slots and has a mesh pocket in its flap, and the insulated bottle pockets help keep bottles at the right temperature. Up front there is a large pocket with a double-pull zipper, a smaller zipped pocket on the quilted panel and an open pocket on the side panel. Carry it three ways: on ergonomic padded shoulder straps with a padded back panel, by the two riveted top handles, or hooked to a stroller handlebar on the stroller straps. The outer is waterproof Oxford fabric, durable and scratch-resistant, keeping your things safe from spills and weather; the polyester lining is easy to clean, and metal zippers with reinforced stitching are made for daily use. With its sleek, minimalist design, diamond quilting and contrast piping, this baby bag suits both moms and dads, and comes in Gray, Navy, Black and Cyan.
-  Updated: 2026-11-01T08:16:36Z
+  Updated: 2026-12-11T01:53:23Z
   Vendor: Momifiq
   Product Type: Baby Gear > Diaper Bags
   Availability: Available
@@ -153,7 +153,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/8_660e7e26-bef5-448e-8806-d7c35c0763a2.png?v=1773926276
     Price: $89.90 USD
 - [Baby Shoes, Toddler First Walkers, Non-Slip Sole, Wide Toe Box, Sock Style, Cotton Knit](https://www.momifiq.com/products/mooch-baby-shoes): These soft sock-style baby shoes are made to support a toddler's first steps. They slip on in seconds and a ribbed elastic cuff hugs the ankle, so there are no laces to fight with. The upper is breathable cotton knit with a knitted cartoon animal face across the toe, and the perforated footbed inside adds airflow that keeps little feet comfortable all day. Underneath, a flexible non-slip rubber outsole with a molded tread wraps up over the toe and heel: it grips indoor floors, gives stability on any surface and still lets the foot bend and move naturally. The round, wide toe box leaves room for proper foot growth, development and balance, and the lightweight, cushioned build helps your baby walk with confidence. As quick-drying everyday baby walking shoes they suit indoor play at home, daycare and everyday wear, for boys and girls alike. Choose from 11 animal designs - Yellow Bear, Brown Bear, Golden Lion, Blue Lion, Blue Panda, Red Panda, Grey Fox, Green Fawn, Yellow Puppy, Pink Kitten and Beige Kitten - in five age sizes: 6-12 months (inner length 11.4 cm / 4.48"), 13-18 months (12.4 cm), 19-24 months (13.6 cm), 2-3 years (14.7 cm) and 3-4 years (15.9 cm / 6.25"). Care is easy: machine wash on a gentle cycle and air dry - do not tumble dry or bleach - and clean them regularly to keep the sole's grip.
-  Updated: 2026-11-11T21:44:06Z
+  Updated: 2026-12-11T01:49:22Z
   Vendor: Momifiq
   Product Type: Baby Clothing > Baby Shoes
   Availability: Available
@@ -359,7 +359,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/pixelcut-export_16.jpg?v=1773931139
     Price: $17.90 USD
 - [Maternity Underwear 3-Pack, High-Waist Belly Support Panties, Adjustable Waistband, Cotton, Pregnancy & Postpartum](https://www.momifiq.com/products/athena-3-pack-high-waist-adjustable-support-maternity-panties): Athena high-waist maternity panties come three to a set: everyday maternity underwear for pregnancy and for postpartum wear. The over-the-bump rise sits above the belly for smooth, full coverage and gentle support, while the full brief cut covers the seat completely. Inside the waistline runs a discreet elastic band with a button, so you can tighten or loosen the waist as your body changes, from early pregnancy through the final weeks and after birth. The fit stays pinch-free and resists digging, rolling and slipping. The fabric is 95% combed cotton with 5% spandex: breathable, soft against the skin and gently stretchy, with a 100% pure cotton crotch lining. Flat-lock seamless stitching and a tag-free interior keep the finish flat, so nothing shows under leggings, dresses or workwear. They suit daily wear at home and at work, and are an easy addition to the hospital bag. Sizes run M, L, XL and XXL, in solid single colours or in mixed three-colour sets of three pieces. Machine wash cold on a gentle cycle and tumble dry low; the briefs hold their shape wash after wash.
-  Updated: 2026-11-13T05:23:02Z
+  Updated: 2026-12-12T04:35:41Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Maternity Panties
   Availability: Available
@@ -525,7 +525,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/ATHENA_8.png?v=1778953830
     Price: $49.90 USD
 - [Nursing Bra, Wireless Seamless Maternity Bralette, Front Open Drop-Down Cups for Breastfeeding, Full Coverage, Adjustable Straps](https://www.momifiq.com/products/freya-airy-soft-wireless-front-open-nursing-maternity-bralette): Freya is a wireless nursing bra and maternity bra in one — a soft, front-opening bralette for pregnancy and breastfeeding. Two snap buttons sit at the center front, and the quick-release drop-down clasps open with one hand, so feeding or pumping stays easy and discreet. There is no underwire: a wide, ribbed underbust band gives gentle, steady support, while 3D cup shaping and full coverage keep everything in place. The seamless fabric is buttery-soft, lightweight, breathable and stretchy for a barely-there feel, with a smooth, invisible look under tees and blouses. Openwork lace across the cups and sides, scalloped wavy edges and a sheer mesh panel at the front give it a pretty, feminine finish. Adjustable straps and a flexible, adjustable back closure let the fit follow day-to-day changes through pregnancy and nursing, and the airy knit stays comfortable in every season — at home, out and about, or asleep in bed. Made of nylon and machine washable. Sizes 36 to 44 in pink, black, gray and beige.
-  Updated: 2026-11-11T21:48:36Z
+  Updated: 2026-12-12T04:36:12Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Nursing Bras
   Availability: Available
@@ -611,7 +611,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/ISIS_6.png?v=1778832248
     Price: $39.90 USD
 - [Maternity Belly Support Band for Pregnancy & Postpartum, Adjustable Bump Lift Belt with Hook-and-Loop Fastener, Breathable Mesh](https://www.momifiq.com/products/amatesaru-maternity-belt): A maternity belly band that keeps up with your bump: the Amatesaru Maternity Support Belt gives gentle, adjustable belly support through the second and third trimesters and on into the postpartum months. The soft, non-restrictive band cradles your growing bump, and its ergonomic belly lift acts like an extra set of supportive hands, gently lifting and cradling your belly. It also helps distribute the weight of your bump evenly, so the weight feels more evenly carried across your back and shoulders while you walk, stand or sit. The wide hook-and-loop fastener makes the belt simple to put on and adjust as your bump grows, so the expandable fit follows you from one trimester to the next and then works as a comfortable postpartum wrap. A breathable blend of stretch nylon and polyester mesh stays light on the skin, ventilation channels help keep you cool and reduce sweat buildup in warm weather or during long wear, and the smooth material is gentle on sensitive skin. Design details include a posture-correcting back panel and a slim, low-profile silhouette that sits flat under everyday maternity clothing for a discreet look. The band stays in place without slipping, rolling or bunching when you sit, walk or bend. Choose beige or black; care is easy with a gentle hand wash warm and line dry in the shade.
-  Updated: 2026-11-01T02:16:58Z
+  Updated: 2026-12-11T01:52:57Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Belly Bands
   Availability: Available
@@ -625,7 +625,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/AMATERASU_13.png?v=1778894949
     Price: $59.90 USD
 - [Maternity Belly Band & Postpartum Wrap - Pregnancy Bump Lift, Adjustable Back Support, Breathable Polyester](https://www.momifiq.com/products/bastet-airy-lift-dual-adjustable-antenatal-support-belt): Looking for a maternity belly band that stays where you put it? The Bastet pregnancy support belt wraps around your hips and sits under the bump, gently lifting and cradling it so the weight feels more evenly carried. A wide under-bump band with a shaped upper edge does the lifting, while the broad back and lumbar panel works in the other direction for posture correction and lower back relief. Putting it on is simple: the band wraps around, the overlapping front flap folds over the bump and fastens with a tab, and a long side extension strap crosses the front. Because the wrap lengths adjust fully, the support stays steady and even at every stage of pregnancy, and the customizable, non-slip fit stays smooth under everyday clothing. The fabric is a ventilated performance polyester weave - light, cloud-soft and breathable, so skin stays cool and dry. Made for expectant mothers, active ones included, and for women in the postpartum months, the Bastet serves as a prenatal support band first and then as a postpartum belly wrap once the baby arrives.
-  Updated: 2026-11-28T16:58:58Z
+  Updated: 2026-12-11T01:53:40Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Belly Bands
   Availability: Available
@@ -647,7 +647,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/BASTET_8.png?v=1780173427
     Price: $69.90 USD
 - [Nursing Bra for Pregnancy and Breastfeeding, Seamless Wireless Full Coverage, Front Opening Snaps, Push-Up Lift, Cotton Blend, M to 5XL](https://www.momifiq.com/products/kali-nursing-bras): Need a nursing bra that carries you from bump to breastfeeding? Kali is a seamless, wireless nursing bra for pregnant and breastfeeding women - a maternity bra and a feeding bra in one. The built-in front lift design is a structured front that lifts and centers for a smooth, supported shape, and the wire-free push-up build with anti-sag tech shapes you with no rigid underwire anywhere. Feeding is quick: a vertical row of snap buttons runs down the center front, and the cup folds open from the snaps for one-handed nursing access. Support stays steady and gentle, comfortable enough for overnight wear and supportive enough for active days through pregnancy and the postpartum months. Smooth, laser-cut, stitch-free edges lie flat to resist pinching, underarm bulging, back lines and skin indentation, so the bra stays undetectable under fitted tops and loungewear. The breathable nylon, spandex and cotton tri-blend weave supports airflow and pulls moisture away from the skin to keep skin cool and dry. Full coverage molded cups, fully adjustable tank-style straps, a wide scooped neckline and a smooth vest-style back. Seven sizes, M to 5XL, in six solid colors: pink, beige, black, green, gray and red. Machine washable.
-  Updated: 2026-11-13T13:00:38Z
+  Updated: 2026-12-11T01:51:03Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Nursing Bras
   Availability: Available
@@ -821,7 +821,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/KALI_20.png?v=1779380888
     Price: $39.90 USD
 - [Wireless Nursing Bra, Front Opening Clips, Seamless Full Cup Support, Breathable Nylon, Adjustable Wide Straps](https://www.momifiq.com/products/aphrodite-wireless-nursing-bra-with-breathable-full-cup-support-for-maternity-leisure): Looking for a nursing bra you can keep on from morning through night feeds? The Aphrodite is a wireless maternity and nursing bra for expecting and breastfeeding mothers. Full-cup coverage and adjustable supportive bands give a gentle lift without an underwire, so nothing digs in as your shape changes. Front-drop clips sit at the top of each cup for front-opening nursing access with one hand, day or night. The soft nylon-polyester blend is ultra-breathable, moisture-wicking and highly elastic, with airflow that keeps skin cool and dry through all four seasons. Its smooth, seamless stretch fit resists underarm and back bulges and stays flat under tees and loungewear, while wide, dig-free shoulder straps spread the weight evenly and adjust with sliders. Molded cups shape a V neckline, and the fine vertical ribbing carries lace-look openwork embroidery, small sparkling rhinestone dots and a gold-tone heart charm with a purple stone at the center front, so it looks like lingerie rather than a feeding bra. Choose from six colors - beige, gray, black, nude lilac, red and purple - in bands 36 (80BC) to 46 (105BC) with B and C cups. Hand wash warm with mild detergent to keep the stretch and the front clips in good shape. Wear it through pregnancy and postpartum, for sleep, leisure and casual daily wear.
-  Updated: 2026-11-01T08:16:15Z
+  Updated: 2026-12-12T04:36:00Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Nursing Bras
   Availability: Available
@@ -971,7 +971,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/APHRODITE_23.png?v=1779480445
     Price: $39.90 USD
 - [Nursing Bra, Seamless Wire-Free Front Lift, Full Coverage, Maternity & Postpartum, Drop-Down Cups, Adjustable Straps, Cotton Nylon Blend](https://www.momifiq.com/products/hera-seamless-push-up-maternity-nursing-bra): Hera is a seamless maternity and nursing bra made for every stage, from early pregnancy through nursing and postpartum. A Front Lift Design gives a gentle, natural lift and steady support without underwires, and the smooth molded cups with a scalloped V-neckline edge give full coverage. True seamless comfort means it feels like a second skin, with no scratching or digging. Feeding is simple: front-access nursing clips on the straps give quick, easy access and the cup drops down for nursing. Adjustable shoulder straps with sliders at the back and a rear double-row closure let you adjust the fit as your ribcage changes; wide-set straps and a low scoop back finish the shape. The premium blend of nylon, spandex, cotton and polyester is moisture-wicking for all-day breathability, cool in summer and comfortable in winter, so this wire-free maternity bra stays a year-round staple for pregnancy, nursing at home and everyday lounge wear. Machine wash cold. Four solid colors — pink, beige, black and white — in sizes S, M, L and XL.
-  Updated: 2026-11-11T21:50:16Z
+  Updated: 2026-12-12T04:36:06Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Nursing Bras
   Availability: Available
@@ -1041,7 +1041,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/HERA_18.png?v=1779520219
     Price: $39.90 USD
 - [Maternity Leggings Over the Belly – High Waist Pregnancy Yoga Pants, Breathable Stretch, Full Length](https://www.momifiq.com/products/apate-maternity-leggings-over-belly-pregnancy-yoga-pants): These Apate over-the-belly maternity leggings are a soft everyday staple for pregnancy and postpartum recovery. The specialized high-waist belly panel expands effortlessly as your bump grows and stays securely in place, while gentle, weightless support eases lower back pressure; the design is wire-free, with no wire pressure. Ultra-elastic, high-stretch fabric is engineered to move freely with your body changes, so these pregnancy leggings never restrict you, from a maternity yoga or Pilates session to work, shopping and cozy days at home. Premium polyester feels buttery-soft and breathable and keeps you cool, and the edges are smooth and tag-free. A heathered marl solid color is set off by contrasting textured mesh-knit panels on the thighs, knees and lower legs, with no visible closures, zips or buttons, so these pregnancy yoga pants look sleek on their own and sit smooth and flattering under tunics, tees and activewear. The cut is skinny leg and full length to the ankle. Choose S, M or L in Gray, Black, Blue or Dark Gray. Machine washable, and ideal for spring, autumn and year-round activewear.
-  Updated: 2026-11-11T21:44:41Z
+  Updated: 2026-12-11T01:54:42Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Maternity Leggings
   Availability: Available
@@ -1095,7 +1095,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/TRANI_58.png?v=1781382449
     Price: $69.90 USD
 - [Maternity Leggings 3-Pack with Side Pockets – High-Waist Belly Support Yoga Pants, 4-Way Stretch](https://www.momifiq.com/products/apate-full-support-maternity-leggings-copy): Artemis maternity leggings come as a 3-pack, so you have three pairs of pregnancy leggings for yoga, Pilates, workouts, daily errands and lounging at home. The ultra-high waist is worn over the bump and wraps it in a 180° U-shaped support panel that cradles rather than squeezes, while a built-in elastic band with button slots widens the waist as your circumference changes through every trimester. Flexible side panels move with the rest of your shape, and the wrap adds gentle support to the lower back. The Advanced Shark Skin fabric, 75% polyester with 25% elastane, brings premium 4-way stretch and a soft, breathable, bare Zero-Feel finish that prevents overheating during active workouts. Deep integrated side pockets on the left and right hold a phone, keys or cards, and the signature dual-line rear U-shaped seams give the skinny-leg, full-length tights a structured, flattering line. Choose the pack of three black pairs or the mixed pack with one brown, one gray and one black pair, each in S, M or L. Machine washable.
-  Updated: 2026-11-01T08:16:17Z
+  Updated: 2026-12-11T01:50:29Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Maternity Leggings
   Availability: Available
@@ -1125,14 +1125,14 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/ARTEMIS_15.png?v=1781420814
     Price: $179.90 USD
 - [Pregnancy Pillow, Full Body Maternity Cushion for Side Sleeping, Detachable G-Shaped Leg Wedge, Lumbar and Belly Support](https://www.momifiq.com/products/demeter-detachable-maternity-pillow-g-shaped-crystal-velvet-lumbar-support-cushion-for-pregnant-side-lying): Looking for a pregnancy pillow that works in more than one position? The Demeter is a G-shaped maternity pillow, and its body-contouring curve follows the natural lines of your body, cushioning the back, neck, waist, growing belly and legs together. Inside, high-density premium filament fiber filling keeps a smooth, stable structure, so the support stays even through a night of side sleeping; lying on your back or front works as well. The cover pairs soft crystal velvet with breathable mesh fabric, for air circulation and a smooth, cozy feel against the skin. The detachable construction is where it turns flexible: take the pillow apart and rearrange it for different resting and relaxation needs, or fold it into a wedge-shaped cushion for elevating your legs while you read, watch TV, play games or simply relax. It runs a full body length, reaching from the head to below the feet of an  lying on a bed, which is why it earns its place on the bed day and night. Looking after it is simple: spot clean or hand wash gently, do not bleach, air dry thoroughly and do not iron. The Demeter arrives one way only - a single size in solid dark gray crystal velvet, with no print or pattern.
-  Updated: 2026-11-01T08:16:18Z
+  Updated: 2026-12-11T01:54:02Z
   Vendor: Momifiq
   Product Type: Pillows > Pregnancy Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/DEMETER.png?v=1786370736
   Price: $179.90 USD
 - [Pregnancy Pillow with Belly Opening, Inflatable O-Shaped Maternity Mat, Hip, Pelvis and Waist Support, Yoga, Air Pump Included](https://www.momifiq.com/products/nike-inflatable-o-shaped-maternity-pillow-pregnancy-support-air-mattress-with-pump-for-sleeping-yoga-relaxation): Gaia is an inflatable pregnancy pillow for expectant mothers: an O-shaped support mat with an opening in the middle that gives your growing belly its own room. Lie face down with your bump in the center, or rest on your side or your back - the raised contours cushion your hips, pelvis, and waist, and the specially elevated abdominal section keeps your body in a comfortable, supported position. The upper end adds a raised rest for your head and arms, with a recess that cradles your face and chest. Inflated it measures 170 x 65 x 22 cm, and the air pump comes in the box with it. Two separate air chambers, each with its own safety valve, let you inflate each section and adjust the air to the support you want. The soft flocked top surface is made of durable, non-adhesive phthalate-free PVC. Easy to deflate and light to carry, this maternity pillow is at home on a rug in the living room or in the nursery, and it comes along for pregnancy yoga and Pilates, massages, sunbathing, beach days, and poolside relaxation. Available in brown, pink, and blue.
-  Updated: 2026-11-25T17:55:31Z
+  Updated: 2026-12-11T01:54:11Z
   Vendor: Momifiq
   Product Type: Pillows > Pregnancy Pillows
   Availability: Available
@@ -1150,14 +1150,14 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/Gaia_2.png?v=1787614265
     Price: $129.90 USD
 - [Pregnancy Pillow U Shape, Full Body Maternity Support, Side Sleeping and Nursing, 130 x 70 cm, Soft Fiber Fill, Polyester Cover](https://www.momifiq.com/products/hestia-soft-full-body-pregnancy-pillow-130-70cm-u-shaped-maternity-support-cushion-for-side-sleeping-nursing-relaxation): Hestia is a U-shaped pregnancy pillow with a soft full-body contour, made for expectant mothers and for the months after the baby arrives. The spacious U comfortably surrounds the body on both sides at once. At approximately 130 × 70 cm it spans an  from head to below the knees on a bed, and it weighs about 1700 g. For side sleeping, hug it full length with your legs resting over the lower arm for a comfortable resting position. Sitting up in bed, the same pillow works as back and body support while you read or work on a laptop. Later it wraps around your waist as an arm support while you nurse or breastfeed, so one maternity pillow covers side sleeping, lounging, resting, reading, watching TV and relaxing at home. The filling is soft cushioning fiber and the cover is polyester fabric in a plain dark gray, with a plush velvet-like soft-touch surface, a seamed edge all round and a white zipper along the lower edge. Keep it in the bedroom, the living room, the nursing area or any space where extra body support is needed. It arrives in compressed packaging to reduce shipping volume: after unpacking, gently tap, rub, fluff and air it in sunlight to restore its original fullness and shape. Spot clean or hand wash gently with mild detergent, do not bleach, air dry completely and fluff regularly to maintain its shape. Offered in one size and one colour.
-  Updated: 2026-11-01T08:16:12Z
+  Updated: 2026-12-11T01:54:50Z
   Vendor: Momifiq
   Product Type: Pillows > Pregnancy Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/HESTIA_5.png?v=1786458551
   Price: $99.90 USD
 - [Nursing Top, Women's Maternity Short Sleeve Breastfeeding T-Shirt, Double-Layer Drop-Down Cups, Round Neck, Loose Fit, Soft Stretch](https://www.momifiq.com/products/persephone-womens-maternity-nursing-top-double-layer-breastfeeding-t-shirt-with-short-sleeves): Looking for a nursing top you can wear right through pregnancy? The Persephone is a short-sleeve maternity nursing top built around a double-layer front: lift the outer layer aside over the separate inner layer and the quick drop-down cups open at the bust, so you can breastfeed discreetly without taking the whole top off. The fabric is 95% rayon with 5% spandex, soft, breathable and flexible, stretching with a changing body through early pregnancy, the second trimester, late pregnancy and the weeks after the birth. The cut is relaxed and casual at a regular length, with elastic construction that leaves room for the belly to grow. A gathered pleat sits below the round neckline, ruched panels run down both side seams and show at the back, and every shade is a plain solid colour with no print. It pulls on over the head, keeps its short sleeves simple, and suits sleeping, lounging, relaxing at home, running errands or layering under a sweater or jacket. Sizes run S, M, L, XL and XXL in gray, dark gray, black, blue, red and green. Hand wash cold or machine wash on a gentle cycle, do not bleach, hang dry, and use a low iron if needed.
-  Updated: 2026-11-01T08:16:19Z
+  Updated: 2026-12-12T04:36:11Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Maternity Nursing Tops > Short-Sleeve Nursing Top
   Availability: Available
@@ -1286,55 +1286,55 @@
 ## Collections
 
 - [SPO-filter-cee5b992b0d8b661e96cfd7c427e3b13](https://www.momifiq.com/collections/spo-filter-cee5b992b0d8b661e96cfd7c427e3b13)
-  Updated: 2026-10-31T20:16:14Z
+  Updated: 2026-12-10T20:30:01Z
   Total Products: 41
 - [SPO-filter-eb4e4ad52867b6f4d95f01cd2a8f1c8a](https://www.momifiq.com/collections/spo-filter-eb4e4ad52867b6f4d95f01cd2a8f1c8a)
-  Updated: 2026-10-31T20:16:14Z
+  Updated: 2026-12-10T20:30:01Z
   Total Products: 41
 - [Our Flagships](https://www.momifiq.com/collections/our-flagships): Most popular maternity products of our store. Buy our nursing bras, nursing pajamas, maternity backpacks, pregnancy belts, breast shells, pregnancy leggings, and more.
-  Updated: 2026-10-07T23:39:11Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 10
-- [Maternity](https://www.momifiq.com/collections/maternity): Maternity products for pregnant moms. First time mom? This section will give you a tip on how to make your life easier with Pregnancy bras, Pregnancy pajamas, Pregnancy leggings, and more.
-  Updated: 2026-11-13T12:09:20Z
+- [Maternity](https://www.momifiq.com/collections/maternity): Shop maternity clothes for pregnancy: wireless nursing bras, over-belly leggings, pregnant belly support bands and full-body pregnancy pillows.
+  Updated: 2026-12-11T01:53:24Z
   Total Products: 34
-- [Postpartum & Nursing](https://www.momifiq.com/collections/postpartum-nursing): Maternity products for moms and their babies. First time mom? This section will give you a tip on how to make your life easier with Nursing Wear, Mommy Backpacks, Baby Shoes, Baby Bottle Warmers, and more.
-  Updated: 2026-10-31T20:16:14Z
+- [Postpartum & Nursing](https://www.momifiq.com/collections/postpartum-nursing): Our postpartum and nursing collection: a hip seat baby carrier that takes your baby's weight off your arms, plus soft baby shoes for first steps.
+  Updated: 2026-12-11T01:53:25Z
   Total Products: 17
 - [Leggings](https://www.momifiq.com/collections/leggings)
-  Updated: 2026-10-31T20:16:13Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 6
 - [Bras](https://www.momifiq.com/collections/bras)
-  Updated: 2026-10-31T20:16:14Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 15
 - [Accessories](https://www.momifiq.com/collections/accessories)
-  Updated: 2026-10-31T20:16:11Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 8
 - [Nursing Pajamas & Dresses](https://www.momifiq.com/collections/nursing-pajamas-dresses): Nursing Pajamas & Dresses for pregnant and nursing moms
-  Updated: 2026-10-07T23:39:11Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 2
 - [Multifeeds](https://www.momifiq.com/collections/multifeeds)
-  Updated: 2026-11-13T12:09:20Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 19
 - [Support belts](https://www.momifiq.com/collections/support-belts)
-  Updated: 2026-10-31T20:16:17Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 2
 - [Panties](https://www.momifiq.com/collections/panties)
-  Updated: 2026-11-13T12:09:20Z
+  Updated: 2026-12-10T20:30:02Z
   Total Products: 1
 
 ## Blogs
 
 - [Pregnancy](https://www.momifiq.com/blogs/pregnancy)
-  - [How to stop back pain during pregnancy](https://www.momifiq.com/blogs/pregnancy/how-to-stop-back-pain-during-pregnancy)
-    Updated: 2026-03-20T18:54:06Z
+  - [How to Stop Back Pain During Pregnancy, Simple Daily Tips](https://www.momifiq.com/blogs/pregnancy/how-to-stop-back-pain-during-pregnancy): How to Stop Back Pain During Pregnancy, Simple Daily Tips
+    Updated: 2026-12-11T01:50:47Z
     Author: Vladyslav Raikhberh
     Tags: back pain, pregnancy, pregnancy tips, spine pain
   - [5 reasons to use Momifiq™ Belly Belt](https://www.momifiq.com/blogs/pregnancy/5-reasons-why-1-000s-of-pregnant-mommas-are-using-momifiq™-belly-belt): 5 reasons to use Momifiq™ Belly Belt
-    Updated: 2026-03-20T18:52:57Z
+    Updated: 2026-12-11T01:50:48Z
     Author: Vladyslav Raikhberh
     Tags: back pain, pregnancy, pregnancy tips, spine pain
-  - [Why your toddler should wear baby shoes](https://www.momifiq.com/blogs/pregnancy/why-wearing-baby-shoes)
-    Updated: 2026-03-21T19:24:58Z
+  - [Soft Soled Baby Shoes: Why Your Toddler Should Wear Them](https://www.momifiq.com/blogs/pregnancy/why-wearing-baby-shoes): Soft Soled Baby Shoes: Why Your Toddler Should Wear Them
+    Updated: 2026-12-11T01:50:48Z
     Author: Vladyslav Raikhberh
     Tags: baby health
 
@@ -1342,14 +1342,14 @@
 
 - [Track my order](https://www.momifiq.com/pages/track-my-order): We've sent a tracking number to your email address when your order was fulfilled. If you haven't received it, please check "Promotions" or "Spam" t...
   Updated: 2024-01-24T17:11:21Z
-- [Contact Us](https://www.momifiq.com/pages/contact-us)
-  Updated: 2026-03-19T16:46:42Z
-- [About Us](https://www.momifiq.com/pages/about-us): We know how many difficulties and struggles maternity brings. The sleepless nights, the constant learning curve, the physical and emotional rollerc...
-  Updated: 2026-03-19T16:06:34Z
+- [Contact Us – Momifiq Maternity and Nursing Shop](https://www.momifiq.com/pages/contact-us): 
+  Updated: 2026-12-11T01:53:26Z
+- [Motherhood Shop – About Us | Momifiq](https://www.momifiq.com/pages/about-us): We know how many difficulties and struggles maternity brings. The sleepless nights, the constant learning curve, the physical and emotional rollerc...
+  Updated: 2026-12-11T01:53:28Z
 - [Refunds](https://www.momifiq.com/pages/refunds): Although our bras are perfect for most mommas, they can't be good for everyone. I'm sorry if you're not happy with your purchase. You can refund or...
   Updated: 2021-09-17T15:03:29Z
-- [Careers](https://www.momifiq.com/pages/careers): Momifiq grows fast and we need your help! Contact us via careers@momifiq.com with your CV attached if you'd like to join our team as one of the nee...
-  Updated: 2024-01-24T17:13:11Z
+- [Careers at Momifiq | Jobs at a Maternity & Nursing Shop](https://www.momifiq.com/pages/careers): Momifiq grows fast and we need your help! Contact us via careers@momifiq.com with your CV attached if you'd like to join our team as one of the nee...
+  Updated: 2026-12-11T01:53:29Z
 - [Review Page](https://www.momifiq.com/pages/review-page)
   Updated: 2021-08-24T21:39:18Z
 - [#1 Educational Toy Cactus OZZY™ | Momifiq™ - Best goods for moms &amp; their babies](https://www.momifiq.com/pages/ozzy-): window.__gemStoreData = {};window.__gemStoreData.gemKeyValid = {};window.__gemStoreData.gemKeyValid.bestWayAddToCart = 1;window.__gemStoreData.gemK...
@@ -1372,10 +1372,10 @@
   Updated: 2026-03-12T17:49:30Z
 - [Anti-Sagging Bras Size Chart](https://www.momifiq.com/pages/anti-sagging-bras-size-chart): SIZE US / UK EU UNDER BUST CUP M 34 75 24.41 - 25.59" 75B 75C 75D L 36 80 25.59 - 26.77" 80B 80C 80D XL 38 85 26.77 - 35.04" 85B 85C 85D
   Updated: 2024-07-28T14:57:36Z
-- [FAQs](https://www.momifiq.com/pages/faq)
-  Updated: 2026-03-19T16:06:27Z
-- [Payment Policy](https://www.momifiq.com/pages/payment-policy): Thank you for shopping with us! Please read our payment policy carefully to ensure you understand the terms and conditions that apply to transactio...
-  Updated: 2026-03-19T16:10:42Z
+- [FAQs](https://www.momifiq.com/pages/faq): 
+  Updated: 2026-12-11T01:53:30Z
+- [Accepted Payment Methods, Momifiq Store Policy](https://www.momifiq.com/pages/payment-policy): Thank you for shopping with us! Please read our payment policy carefully to ensure you understand the terms and conditions that apply to transactio...
+  Updated: 2026-12-11T01:50:46Z
 
 ## Policies
 
