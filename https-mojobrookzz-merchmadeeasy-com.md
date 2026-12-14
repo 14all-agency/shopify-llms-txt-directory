@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-09-01T15:10:34Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-06T01:00:51.835Z
+- Updated At: 2026-12-14T00:59:05.207Z
 
 ## Products
 
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Lyin' Tee](https://mojobrookzz.merchmadeeasy.com/products/lyin-tee): 100% cotton heavyweight tee in black with a photo print on the front and text design on the back
-  Updated: 2026-12-05T01:52:07Z
+  Updated: 2026-12-13T22:43:55Z
   Vendor: Mojo Brookzz
   Product Type: T-Shirt
   Availability: Available
@@ -143,7 +143,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0794/9634/7786/files/MJBRZKeychain.png?v=1790957384
   Price: $15.00 USD
 - [Call 'Em Tee](https://mojobrookzz.merchmadeeasy.com/products/call-em-tee): 100% cotton heavyweight tee in white with a illustration print on the front
-  Updated: 2026-12-01T16:02:08Z
+  Updated: 2026-12-09T18:46:36Z
   Vendor: Mojo Brookzz
   Product Type: T-Shirt
   Availability: Available
@@ -170,22 +170,22 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://mojobrookzz.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-05T12:29:37Z
+  Updated: 2026-12-13T12:33:36Z
   Total Products: 5
 - [Apparel](https://mojobrookzz.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-05T12:29:37Z
+  Updated: 2026-12-13T12:33:36Z
   Total Products: 3
 - [Accessories](https://mojobrookzz.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T16:02:10Z
+  Updated: 2026-12-06T12:31:42Z
   Total Products: 2
 - [Hats](https://mojobrookzz.merchmadeeasy.com/collections/hats)
-  Updated: 2026-12-01T16:02:10Z
+  Updated: 2026-12-06T12:31:42Z
   Total Products: 1
 - [Music](https://mojobrookzz.merchmadeeasy.com/collections/music)
   Updated: 2026-09-08T19:38:53Z
   Total Products: 0
 - [All](https://mojobrookzz.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-05T20:13:50Z
+  Updated: 2026-12-13T12:33:36Z
   Total Products: 4
 
 ## Store Pages
