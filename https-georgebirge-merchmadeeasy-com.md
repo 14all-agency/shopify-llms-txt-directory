@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-03-31T19:06:41Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-07T00:24:08.374Z
+- Updated At: 2026-12-14T00:28:55.693Z
 
 ## Products
 
@@ -274,7 +274,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Dive Bar Pocket Tee](https://georgebirge.merchmadeeasy.com/products/dive-bar-tee): Vintage-style graphic of a longhorn skull with 'GEORGE BIRGE' in blue letters and 'AUSTIN TEXAS 1987' on the front 100% cotton tee in Charcoal Unisex
-  Updated: 2026-12-01T17:59:02Z
+  Updated: 2026-12-10T22:14:31Z
   Vendor: George Birge
   Product Type: T-Shirt
   Availability: Available
@@ -298,22 +298,22 @@
 ## Collections
 
 - [New Arrivals](https://georgebirge.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-04T12:16:35Z
+  Updated: 2026-12-07T12:14:28Z
   Total Products: 15
 - [All](https://georgebirge.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-04T12:16:35Z
+  Updated: 2026-12-11T12:19:34Z
   Total Products: 18
 - [Apparel](https://georgebirge.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-04T12:16:35Z
+  Updated: 2026-12-11T12:19:34Z
   Total Products: 12
 - [Music](https://georgebirge.merchmadeeasy.com/collections/music)
   Updated: 2026-05-26T16:58:26Z
   Total Products: 0
 - [Accessories](https://georgebirge.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T06:00:19Z
+  Updated: 2026-12-07T12:14:28Z
   Total Products: 6
 - [2026 Tour Merch](https://georgebirge.merchmadeeasy.com/collections/2026-tour-merch)
-  Updated: 2026-12-04T12:16:35Z
+  Updated: 2026-12-11T12:19:34Z
   Total Products: 8
 
 ## Store Pages
