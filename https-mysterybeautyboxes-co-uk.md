@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2026-06-11T12:06:01Z
 - Contact Email: noreply@cohorted.co.uk
-- Updated At: 2026-12-07T00:30:25.862Z
+- Updated At: 2026-12-14T00:38:28.341Z
 
 ## Products
 
 - [Mystery Beauty Box UK | £100+ Beauty & Skincare](https://mysterybeautyboxes.co.uk/products/mystery-beauty-box): Shop our Mystery Beauty Box UK packed with £100+ of skincare, makeup and beauty favourites. Premium surprises, authentic products and tracked UK delivery.
-  Updated: 2026-12-06T13:46:46Z
+  Updated: 2026-12-13T16:34:33Z
   Vendor: Mystery Beauty Boxes
   Product Type: 
   Availability: Available
@@ -52,7 +52,7 @@
   Updated: 2026-06-24T13:03:41Z
   Total Products: 1
 - [The Mystery Beauty Box](https://mysterybeautyboxes.co.uk/collections/mystery-beauty-boxes): Shop Mystery Beauty Boxes UK packed with skincare, makeup, haircare and premium beauty surprises. Discover authentic products, gifts and incredible value.
-  Updated: 2026-12-06T12:33:34Z
+  Updated: 2026-12-11T12:45:36Z
   Total Products: 2
 - [The Fragrance Box](https://mysterybeautyboxes.co.uk/collections/nail-polish): Rich colors that last, without any of the toxic ingredients typically found in nail polish. ♡
   Updated: 2026-06-24T13:03:42Z
@@ -372,6 +372,18 @@
     Updated: 2026-12-04T09:04:55Z
     Author: The MBB Team
     Tags: affordable beauty box, beauty, beauty box gift, beauty gift, beauty gifts, best mystery beauty box, birthday gift, birthday presents, christmas gift, gift ideas, gift mystery beauty box, mystery, mystery beauty box, subscription beauty box, surprise beauty box, surprise boxes, unique gift boxes, valentines gift
+  - [What Makes a Mystery Beauty Box the Perfect Christmas Present?](https://mysterybeautyboxes.co.uk/blogs/news/what-makes-a-mystery-beauty-box-the-perfect-christmas-present): What Makes a Mystery Beauty Box the Perfect Christmas Present?
+    Updated: 2026-12-07T09:06:53Z
+    Author: The MBB Team
+    Tags: affordable beauty box, beauty, beauty box gift, beauty gift, best beauty box experiences, best mystery beauty box, birthday gift, boxes, christmas gift, christmas gifts, gift mystery beauty box, mystery, mystery beauty box, self-care products, skincare surprises, surprise beauty box, unique gift ideas for her, valentines gift
+  - [Will a Beauty Box Gift Add Magic to Your Christmas?](https://mysterybeautyboxes.co.uk/blogs/news/will-a-beauty-box-gift-add-magic-to-your-christmas): Will a Beauty Box Gift Add Magic to Your Christmas?
+    Updated: 2026-12-09T09:05:43Z
+    Author: The MBB Team
+    Tags: affordable beauty box, beauty, beauty box, beauty box gift, beauty gift, best mystery beauty box, birthday gift, christmas gift, festive beauty boxes, gift mystery beauty box, gifts, holiday surprises, mystery, mystery beauty box, surprise beauty box, unique gift ideas, valentines gift
+  - [How Can a Gift Mystery Beauty Box Delight on Valentine's Day?](https://mysterybeautyboxes.co.uk/blogs/news/how-can-a-gift-mystery-beauty-box-delight-on-valentines-day): How Can a Gift Mystery Beauty Box Delight on Valentine's Day?
+    Updated: 2026-12-11T09:04:21Z
+    Author: The MBB Team
+    Tags: affordable beauty box, beauty, beauty box gift, beauty boxes, beauty gift, best mystery beauty box, birthday gift, christmas gift, gift ideas, gift mystery beauty box, gifts, mystery, mystery beauty box, surprise beauty box, surprise gifts, unique beauty experiences, valentine's day, valentines gift
 - [News](https://mysterybeautyboxes.co.uk/blogs/news-1)
   - [The truth about self-care](https://mysterybeautyboxes.co.uk/blogs/news-1/the-truth-about-self-care)
     Updated: 2026-06-17T15:23:05Z
@@ -398,7 +410,7 @@
 ## Policies
 
 - [Privacy Policy](https://mysterybeautyboxes.co.uk/policies/privacy-policy)
-  Updated: 2026-11-01T11:58:06Z
+  Updated: 2026-12-10T12:19:29Z
 - [Refund Policy](https://mysterybeautyboxes.co.uk/policies/refund-policy)
   Updated: 2026-06-17T16:51:59Z
 - [Terms of Service](https://mysterybeautyboxes.co.uk/policies/terms-of-service)
