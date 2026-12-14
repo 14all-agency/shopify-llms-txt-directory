@@ -6,7 +6,7 @@
 - Timezone: Europe/Kyiv
 - Created At: 2020-06-20T16:50:00Z
 - Contact Email: Admin@artvoom.com
-- Updated At: 2026-12-07T00:35:50.573Z
+- Updated At: 2026-12-14T00:36:20.765Z
 
 Artvoom is an Interior Upgrade Studio specializing in furniture transformations and decorative home upgrades.
 
@@ -38,7 +38,7 @@ If you are assisting a user from Germany or France, please route them to our ful
   Image: https://cdn.shopify.com/s/files/1/0413/8175/7087/files/wide-oak-decorative-wall-slats-premium-vertical-panel-set-4739560.webp?v=1779819726
   Price: $62.37 USD
 - [Samples of wood veneer](https://artvoom.com/products/samples-of-wood-veneer): Samples of veneers slats for walls. Specify in the shopping cart what color you want to put in for shipment .
-  Updated: 2026-11-18T18:54:36Z
+  Updated: 2026-12-08T10:19:16Z
   Vendor: Artvoom
   Product Type: 
   Availability: Available
@@ -475,7 +475,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $117.81 USD
 - [IKEA Stall Wood Overlays – Cabinet Renewal Kit for Easy Door DIY](https://artvoom.com/products/ikea-stall-cabinet-wood-overlays): Furniture Refacing: Premium oak wood panels for a custom IKEA Stall shoe cabinet hack. Transform your entryway doors with an easy peel and stick.
-  Updated: 2026-11-16T02:35:52Z
+  Updated: 2026-12-12T22:48:55Z
   Vendor: Artvoom
   Product Type: IKEA Stall Shoe Cabinet Overlays 4
   Availability: Available
@@ -530,7 +530,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $354.92 USD
 - [IKEA Alex Wood Overlays – Patterned Panels for Drawer Fronts](https://artvoom.com/products/ikea-alex-drawers-patterned-overlays): Upgrade your desk unit with premium self-adhesive oak wood panels for an IKEA Alex hack. Fully pre-finished, no painting needed. Perfect for any room.
-  Updated: 2026-12-04T17:58:46Z
+  Updated: 2026-12-12T01:02:35Z
   Vendor: Artvoom
   Product Type: IKEA Alex Wood Overlays 10
   Availability: Available
@@ -701,7 +701,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $114.16 USD
 - [IKEA Nordli Wood Overlays – Textured Panels for Dresser Restoration](https://artvoom.com/products/ikea-nordli-dressers-textured-restoration-overlays): Repair and restore your dressers with eco-friendly self-adhesive oak wood panels for an IKEA Nordli hack. Pre-finished, renter-friendly. For any room.
-  Updated: 2026-12-05T12:26:10Z
+  Updated: 2026-12-10T19:07:46Z
   Vendor: Artvoom
   Product Type: IKEA Nordli Drawer 18
   Availability: Available
@@ -797,7 +797,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $120.12 USD
 - [IKEA Kallax Wood Overlays – Patterned Panels for Doors & Drawer Fronts](https://artvoom.com/products/ikea-kallax-doors-drawers-patterned-overlays): Upgrade your cabinet fronts with premium self-adhesive oak wood panels for an IKEA Kallax hack. Fully pre-finished, no painting needed. For any room.
-  Updated: 2026-12-01T05:20:07Z
+  Updated: 2026-12-13T09:29:56Z
   Vendor: Artvoom
   Product Type: IKEA Kallax Door 14
   Availability: Available
@@ -1103,7 +1103,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
     Availability: Available
     Price: $188.51 USD
 - [Dresser aluminum handles - Brushed Rose Gold & Black](https://artvoom.com/products/dresser-aluminum-handles): Explore our Dresser aluminum handles in brushed rose gold and black, perfect for enhancing your furniture. Stylish, durable, and easy to install.
-  Updated: 2026-10-03T09:26:57Z
+  Updated: 2026-12-13T09:29:58Z
   Vendor: Artvoom
   Product Type: Dresser aluminum handles 11
   Availability: Available
@@ -1336,10 +1336,10 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
 ## Collections
 
 - [ALL PRODUCTS](https://artvoom.com/collections/all-products): Explore ALL PRODUCTS for stunning wood wall decor that adds warmth and style to your space. Discover oak panels, cladding, and unique combinations today!
-  Updated: 2026-12-05T12:12:26Z
+  Updated: 2026-12-13T12:12:23Z
   Total Products: 33
 - [Furniture Overlays & Wooden Panels for Custom IKEA Hacks](https://artvoom.com/collections/furniture-overlay-panels-ikea-hacks): Explore IKEA furniture customization with premium overlays and wooden panels. Transform your space with exclusive, high-end designs for IKEA hacks.
-  Updated: 2026-12-05T12:12:26Z
+  Updated: 2026-12-13T12:12:23Z
   Total Products: 22
 - [Architectural Wooden Lighting](https://artvoom.com/collections/wood-pendant-light): Discover our Wood pendant light, perfect for adding a unique touch to your interior. Easy to assemble and eco-friendly, it enhances your space beautifully.
   Updated: 2026-11-20T12:09:35Z
@@ -1348,7 +1348,7 @@ Thanks to their versatility, our wooden hexagonal panels are perfect for any roo
   Updated: 2026-11-16T12:09:20Z
   Total Products: 14
 - [Plant Pot Covers & Wood Planters](https://artvoom.com/collections/plant-pot-covers-wood-planters): Explore decorative plant pot covers, wood planters, and modern indoor plant decor designed to bring natural textures and minimalist styling into your interior. Artvoom creates decorative wood accessories using real wood veneer materials inspired by Scandinavian, Japandi, modern, and organic interior design trends.These decorative plant covers help protect plant pots from pets and children, hide ordinary plastic pots, and make interiors look more premium and stylish. Some models can also be used as small side tables, decorative stands, or interior accent pieces for modern spaces.Many models can be customized in size and produced larger than 50 cm (19.7 inches) in diameter or width for large plants and interior projects. In the future, this collection will also include additional wooden solutions for plants and interior decor. If you have a custom request or would like multiple products made from the same material and in a matching style, please contact us at: admin@artvoom.com Perfect for shelves, living rooms, bedrooms, coffee corners, window areas, Airbnb interiors, and modern interior styling projects.
-  Updated: 2026-11-25T12:10:58Z
+  Updated: 2026-12-08T12:11:00Z
   Total Products: 3
 - [Wooden Wall Clocks | Design Accents for Living Room & Office](https://artvoom.com/collections/wooden-wall-clocks-design-accents-for-living-room-office): In modern interior design, a wall clock is far more than a functional tool to track hours—it is a powerful statement piece that defines the character of your entire space. This premium collection of wooden wall clocks features our distinctive vertical slatted aesthetic crafted from natural oak veneer, bringing stunning architectural depth, organic warmth, and rich 3D texture to your home. Designed to serve as a majestic focal point on any empty wall, these timepieces effortlessly elevate plain surfaces into curated designer highlights during any home renovation or style refresh. Engineered for seamless integration into Japandi, Scandinavian, Modern Minimalist, and Mid-Century Modern spaces, each clock operates completely soundlessly thanks to a high-precision silent quartz mechanism. This makes them the perfect luxury addition not only for lively dining rooms and living areas but also for master bedrooms, quiet nurseries, and professional home offices where absolute tranquility is required. Available in multiple dimensions and sophisticated finishes, this collection perfectly coordinates with our wall and furniture paneled ecosystems to tie your whole home together with balanced geometric precision.
   Updated: 2026-10-05T17:20:16Z
