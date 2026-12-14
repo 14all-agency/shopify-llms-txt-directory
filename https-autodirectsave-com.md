@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-10-02T02:47:03Z
 - Contact Email: triciatoussi262@gmail.com
-- Updated At: 2026-12-06T01:06:43.884Z
+- Updated At: 2026-12-14T01:01:17.564Z
 
 ## Products
 
@@ -1286,7 +1286,7 @@
 ## Policies
 
 - [Privacy Policy](https://autodirectsave.com/policies/privacy-policy)
-  Updated: 2026-10-30T20:15:30Z
+  Updated: 2026-12-09T07:15:31Z
 - [Shipping Policy](https://autodirectsave.com/policies/shipping-policy)
   Updated: 2026-09-18T17:27:52Z
 - [Refund Policy](https://autodirectsave.com/policies/refund-policy)
