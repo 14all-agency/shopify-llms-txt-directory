@@ -6,7 +6,7 @@
 - Timezone: Australia/Sydney
 - Created At: 2026-05-13T01:02:49Z
 - Contact Email: morripierre@gmail.com
-- Updated At: 2026-12-07T01:12:29.843Z
+- Updated At: 2026-12-14T01:26:56.339Z
 
 ## Products
 
@@ -85,7 +85,7 @@
 ## Policies
 
 - [Privacy Policy](https://eltsydney.com/policies/privacy-policy)
-  Updated: 2026-10-31T15:50:34Z
+  Updated: 2026-12-09T19:50:29Z
 - [Shipping Policy](https://eltsydney.com/policies/shipping-policy)
   Updated: 2026-06-02T04:20:13Z
 - [Refund Policy](https://eltsydney.com/policies/refund-policy)
