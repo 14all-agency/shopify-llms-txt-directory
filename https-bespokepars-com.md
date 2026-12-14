@@ -17,7 +17,7 @@ Website: https://bespokepars.com
 - Timezone: Europe/Berlin
 - Created At: 2025-02-23T14:29:29Z
 - Contact Email: info@bespokepars.com
-- Updated At: 2026-12-07T00:24:38.671Z
+- Updated At: 2026-12-14T00:35:04.848Z
 
 ## Products
 
@@ -29,7 +29,7 @@ Website: https://bespokepars.com
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/Design-01.jpg?v=1792605045
   Price: 100,00 € EUR
 - [Golf Alignment Sticks Sipo Mahagoni - Handgefertigt "The Fairway"](https://bespokepars.com/products/the-fairway): Golfausrichtungsstäbe aus 100 % Sipo Mahagoni: Handgefertigt, personalisierbar & nachhaltig. Verbessern Sie Ihr Golfspiel mit unseren Golf Alignment Sticks.
-  Updated: 2026-12-05T21:29:25Z
+  Updated: 2026-12-07T08:41:12Z
   Vendor: BespokePars
   Product Type: Golf-Trainingshilfen
   Availability: Available
@@ -50,7 +50,7 @@ Website: https://bespokepars.com
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/the-bloom.jpg?v=1769162474
   Price: 70,00 € EUR
 - [Golf Alignment Sticks Sipo Mahagoni - Handgefertigt "Green Stripes"](https://bespokepars.com/products/green-stripes): 2 Sipo Mahagoni Alignment Sticks – zu gut zum Aussortieren. Gleiche Endkappen, gleicher Lack, volle Funktion. Handgefertigt in Deutschland.
-  Updated: 2026-12-02T12:10:21Z
+  Updated: 2026-12-13T17:21:57Z
   Vendor: BespokePars
   Product Type: Golf-Trainingshilfen
   Availability: Available
@@ -64,7 +64,7 @@ Website: https://bespokepars.com
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/the-classic.jpg?v=1769160417
   Price: 70,00 € EUR
 - [Golf Alignment Sticks Sipo Mahagoni - Handgefertigt "White Five"](https://bespokepars.com/products/white-five): Golfausrichtungsstäbe aus 100 % Sipo Mahagoni: Handgefertigt, personalisierbar & nachhaltig. Verbessern Sie Ihr Golfspiel mit unseren Golf Alignment Sticks.
-  Updated: 2026-12-05T08:31:17Z
+  Updated: 2026-12-07T20:03:25Z
   Vendor: BespokePars
   Product Type: Golf-Trainingshilfen
   Availability: Available
@@ -113,14 +113,14 @@ Website: https://bespokepars.com
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/split-vision.jpg?v=1769163433
   Price: 70,00 € EUR
 - [Alignment Stick Cover Leder | Handgefertigt | BespokePars](https://bespokepars.com/products/bespokepars-leder-cover): Handgefertigte Leder-Schutzhüllen für Alignment Sticks. Exklusiv in deutscher Manufaktur für uns gefertigt. Premium-Qualität Made in Germany für BespokePars.
-  Updated: 2026-12-02T15:06:20Z
+  Updated: 2026-12-07T14:47:37Z
   Vendor: BespokePars
   Product Type: Golf-Zubehörsets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/bespokepars-leder-cover.jpg?v=1767956725
   Price: 40,00 € EUR
 - [Alignment Stick Cover Leder-Filz | Handgefertigt | BespokePars](https://bespokepars.com/products/bespokepars-leder-filz-cover): Handgefertigte Leder-Filz-Schutzhüllen für Alignment Sticks. Exklusiv in deutscher Manufaktur für uns gefertigt. Premium-Qualität Made in Germany für BespokePars.
-  Updated: 2026-12-06T13:11:25Z
+  Updated: 2026-12-07T14:46:37Z
   Vendor: BespokePars
   Product Type: Golf-Zubehörsets
   Availability: Available
@@ -176,14 +176,14 @@ Website: https://bespokepars.com
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/blue-ember.jpg?v=1769167312
   Price: 70,00 € EUR
 - [Golf Sipo Mahagoni Alignment Sticks - Handgefertigt "Obsidian"](https://bespokepars.com/products/obsidian): Golfausrichtungsstäbe aus 100 % Sipo Mahagoni: Handgefertigt, personalisierbar & nachhaltig. Verbessern Sie Ihr Golfspiel mit unseren Golf Alignment Sticks.
-  Updated: 2026-11-30T17:37:22Z
+  Updated: 2026-12-07T15:42:52Z
   Vendor: BespokePars
   Product Type: Golf-Trainingshilfen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/obsidian.jpg?v=1769167608
   Price: 70,00 € EUR
 - [Golf Sipo Mahagoni Alignment Sticks - Handgefertigt "Ivory Sky"](https://bespokepars.com/products/ivory-sky): Golfausrichtungsstäbe aus 100 % Sipo Mahagoni: Handgefertigt, personalisierbar & nachhaltig. Verbessern Sie Ihr Golfspiel mit unseren Golf Alignment Sticks.
-  Updated: 2026-11-30T07:53:32Z
+  Updated: 2026-12-13T17:21:50Z
   Vendor: BespokePars
   Product Type: Golf-Trainingshilfen
   Availability: Available
@@ -218,7 +218,7 @@ Website: https://bespokepars.com
   Image: https://cdn.shopify.com/s/files/1/0933/5819/5013/files/ocean.jpg?v=1788947728
   Price: 70,00 € EUR
 - [Golf Sipo Mahagoni Alignment Sticks - Handgefertigt "Timeless"](https://bespokepars.com/products/timeless): Golfausrichtungsstäbe aus 100 % Sipo Mahagoni: Handgefertigt, personalisierbar & nachhaltig. Verbessern Sie Ihr Golfspiel mit unseren Golf Alignment Sticks.
-  Updated: 2026-11-20T04:23:57Z
+  Updated: 2026-12-07T15:53:41Z
   Vendor: BespokePars
   Product Type: Golf-Trainingshilfen
   Availability: Available
@@ -263,7 +263,7 @@ Website: https://bespokepars.com
 ## Collections
 
 - [Meisterstücke](https://bespokepars.com/collections/meisterstuecke): Premium Golf Alignment Sticks aus Sipo Mahagoni - 100% handgefertigt in Deutschland. Personalisierbar & nachhaltig. Jetzt entdecken!
-  Updated: 2026-12-06T12:25:11Z
+  Updated: 2026-12-08T12:32:39Z
   Total Products: 21
 - [Individualität Pur](https://bespokepars.com/collections/individualitaet-pur): Individuelle Sipo Mahagoni Golfausrichtungsstäbe: Handgefertigt, personalisiert & nachhaltig.  Alignment Sticks in über 10 Farben. Verschiedene Designs.
   Updated: 2026-11-11T10:27:09Z
@@ -275,13 +275,13 @@ Website: https://bespokepars.com
   Updated: 2026-11-11T17:05:54Z
   Total Products: 4
 - [Lassen Sie sich überraschen](https://bespokepars.com/collections/startkollektion): Unsere Alignment Sticks auf einen Blick. Premiumqualität. 100 % Handarbeit. Hergestellt in Deutschland.
-  Updated: 2026-12-06T12:25:11Z
+  Updated: 2026-12-08T12:32:39Z
   Total Products: 27
 - [Golf-Accessoires](https://bespokepars.com/collections/zubehoer): BespokePars Golf-Zubehör: Handarbeit aus Deutschland. Premium-Materialien, traditionelle Fertigung, kompromisslose Qualität. Für Golfer mit Anspruch.
   Updated: 2026-12-05T12:31:40Z
   Total Products: 2
 - [Neue Produkte - Neue Designs - Neue Farben](https://bespokepars.com/collections/neue-produkte): Handgefertigt in Deutschland. Personalisierbar – individuell wie Ihr Spiel.
-  Updated: 2026-12-03T12:28:50Z
+  Updated: 2026-12-08T12:32:39Z
   Total Products: 5
 
 ## Blogs
@@ -330,13 +330,13 @@ Website: https://bespokepars.com
 ## Policies
 
 - [Privacy Policy](https://bespokepars.com/policies/privacy-policy)
-  Updated: 2026-12-06T04:24:11Z
+  Updated: 2026-12-10T23:02:19Z
 - [Shipping Policy](https://bespokepars.com/policies/shipping-policy)
   Updated: 2026-12-05T17:13:25Z
 - [Refund Policy](https://bespokepars.com/policies/refund-policy)
-  Updated: 2026-12-05T05:28:47Z
+  Updated: 2026-12-10T23:03:26Z
 - [Terms of Service](https://bespokepars.com/policies/terms-of-service)
-  Updated: 2026-12-03T16:01:08Z
+  Updated: 2026-12-10T23:01:09Z
 - [Contact Information](https://bespokepars.com/policies/contact-information)
   Updated: 2026-06-27T21:49:29Z
 
