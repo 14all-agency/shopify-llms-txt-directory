@@ -8,7 +8,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2024-08-28T15:17:32Z
 - Contact Email: contact@gradefruit.com
-- Updated At: 2026-12-07T00:46:54.177Z
+- Updated At: 2026-12-14T00:47:06.528Z
 
 ## Products
 
@@ -571,7 +571,7 @@
 ## Policies
 
 - [Privacy Policy](https://gradefruit.com/policies/privacy-policy)
-  Updated: 2026-10-29T21:33:34Z
+  Updated: 2026-12-08T19:27:32Z
 - [Shipping Policy](https://gradefruit.com/policies/shipping-policy)
   Updated: 2024-11-14T13:57:48Z
 - [Refund Policy](https://gradefruit.com/policies/refund-policy)
