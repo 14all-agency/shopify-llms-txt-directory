@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-05-24T12:23:35Z
 - Contact Email: hobbsgoofficial@gmail.com
-- Updated At: 2026-12-07T01:07:14.449Z
+- Updated At: 2026-12-14T01:14:10.721Z
 
 ## Products
 
 - [Drools Chicken and Egg  Dog Dry Food | HobbsGo](https://hobbsgo.com/products/drools-chicken-and-egg--dog-food-400g): Shop Drools Chicken and Egg  Dog Dry Food at HobbsGo. Complete daily nutrition with quality protein. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-12-04T09:41:48Z
+  Updated: 2026-12-08T12:52:21Z
   Vendor: Drools
   Product Type: Dry Food
   Availability: Available
@@ -214,7 +214,7 @@
     Availability: Available
     Price: ₹106.00 INR
 - [Drools Ocean Fish Kitten Dry Food | HobbsGo](https://hobbsgo.com/products/drools-ocean-fish-kitten-cat-food): Order Drools Ocean Fish Kitten Dry Food at HobbsGo. Complete kitten formula with DHA for growth. Fast delivery across Lucknow & India.
-  Updated: 2026-11-19T13:08:26Z
+  Updated: 2026-12-07T13:10:28Z
   Vendor: Drools
   Product Type: Dry Food
   Availability: Available
@@ -253,7 +253,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Purepet_Adult_Chicken_Vegetable_1kg.jpg?v=1764579362
     Price: ₹189.05 INR
 - [Purepet Puppy Chicken & Vegetables Dog Dry Food | HobbsGo](https://hobbsgo.com/products/purepet-puppy-dry-dog-food-chicken-vegetable): Buy Purepet Puppy Chicken & Vegetables Dog Dry Food at HobbsGo. Balanced growth nutrition with DHA and calcium. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-10-18T09:47:17Z
+  Updated: 2026-12-11T10:43:12Z
   Vendor: Purepet
   Product Type: Dry Food
   Availability: Available
@@ -307,7 +307,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Mini_Starter_8kg.jpg?v=1764062112
     Price: ₹6,600.00 INR
 - [Royal Canin Maxi Puppy Dry Food | HobbsGo](https://hobbsgo.com/products/maxi-puppy): Buy Royal Canin Maxi Puppy Dry Food at HobbsGo. Balanced growth nutrition with DHA and calcium. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-11-17T12:31:12Z
+  Updated: 2026-12-13T13:46:49Z
   Vendor: Royal Canin
   Product Type: Dog Food
   Availability: Available
@@ -333,7 +333,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Maxi_Puppy_1kg.jpg?v=1764062446
     Price: ₹947.60 INR
 - [Royal Canin Mini Puppy Dry Food | HobbsGo](https://hobbsgo.com/products/mini-puppy): Shop Royal Canin Mini Puppy Dry Food at HobbsGo. Balanced growth nutrition with DHA and calcium. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-11-17T12:31:11Z
+  Updated: 2026-12-08T12:49:15Z
   Vendor: Royal Canin
   Product Type: Dog Food
   Availability: Available
@@ -403,7 +403,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Royal_Canin_Mini_Adult_800gm.webp?v=1764577977
     Price: ₹772.80 INR
 - [Royal Canin Kitten Dry Food | HobbsGo](https://hobbsgo.com/products/kitten-36): Order Royal Canin Kitten Dry Food at HobbsGo. Complete kitten formula with DHA for growth. Best price, delivery across India.
-  Updated: 2026-12-03T06:46:42Z
+  Updated: 2026-12-08T08:23:05Z
   Vendor: Royal Canin
   Product Type: Cat Food
   Availability: Available
@@ -561,7 +561,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Pedigree_Puppy_Chicken_Milk_Dog_Dry_Food_1kg.png?v=1764573224
     Price: ₹259.00 INR
 - [Pedigree 100% Vegetarian  & Puppy Dry Food | HobbsGo](https://hobbsgo.com/products/ped-veg-1kg): Buy Pedigree 100% Vegetarian  & Puppy Dog Dry Food at HobbsGo. Balanced growth nutrition with DHA and calcium.
-  Updated: 2026-10-21T10:22:41Z
+  Updated: 2026-12-11T10:43:04Z
   Vendor: Pedigree
   Product Type: Dog Food
   Availability: Available
@@ -651,7 +651,7 @@
     Availability: Available
     Price: ₹704.00 INR
 - [PurePet Creamy Real Chicken 5 Sticks Cat Treats | HobbsGo](https://hobbsgo.com/products/purepet-real-chicken-sticks-cat-treats): Buy PurePet Creamy Real Chicken 5 Sticks Cat Treats at HobbsGo. Lickable real chicken snack cats love. Fast delivery across Lucknow & India.
-  Updated: 2026-10-12T13:23:17Z
+  Updated: 2026-12-11T12:39:27Z
   Vendor: Purepet
   Product Type: Cat Food
   Availability: Available
@@ -705,7 +705,7 @@
     Availability: Available
     Price: ₹765.00 INR
 - [Drools Creamy Salmon & Skipjack 5 Sticks Treats | HobbsGo](https://hobbsgo.com/products/drools-salmon-skipjack-sticks-cat-treats): Buy Drools Creamy Salmon & Skipjack 5 Sticks Cat Treats at HobbsGo. Lickable salmon snack cats love. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-11-27T13:59:07Z
+  Updated: 2026-12-11T12:39:23Z
   Vendor: Drools
   Product Type: Cat Food
   Availability: Available
@@ -805,7 +805,7 @@
     Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/PurePet_Cat_1.2_kg_Kitten.jpg?v=1764225088
     Price: ₹269.00 INR
 - [PurePet  Ocean Fish Cat Dry Food | HobbsGo](https://hobbsgo.com/products/purepet--6kg-of): Shop PurePet  Ocean Fish Cat Dry Food at HobbsGo. High-protein daily meal for  cats. Best price, delivery across India.
-  Updated: 2026-10-25T08:24:28Z
+  Updated: 2026-12-12T11:10:16Z
   Vendor: Purepet
   Product Type: Cat Food
   Availability: Available
@@ -1096,7 +1096,7 @@
     Availability: Available
     Price: ₹340.00 INR
 - [Reflective Pet Collars | HobbsGo](https://hobbsgo.com/products/reflective-pet-collar): Buy Reflective Pet Collars at HobbsGo. Durable, comfortable design for everyday pet use. Fast delivery across Lucknow & India.
-  Updated: 2026-11-24T10:08:52Z
+  Updated: 2026-12-12T06:48:35Z
   Vendor: HobbsGo
   Product Type: Leash & Collar
   Availability: Available
@@ -1297,7 +1297,7 @@
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/Nylon_belt2.png?v=1771564971
   Price: ₹340.00 INR
 - [Adjustable Protective Pet Body Belt | HobbsGo](https://hobbsgo.com/products/adjustable-protective-pet-body-belt): Shop Adjustable Protective Pet Body Belt at HobbsGo. Durable, comfortable design for everyday pet use. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-11-28T08:33:26Z
+  Updated: 2026-12-13T09:54:50Z
   Vendor: HobbsGo
   Product Type: Leash & Collar
   Availability: Available
@@ -1581,7 +1581,7 @@
     Availability: Available
     Price: ₹2,142.00 INR
 - [Whiskas – Chicken in Gravy (2-12 Months) 80g | HobbsGo](https://hobbsgo.com/products/whiskas-junior-wet-food-pouch-chicken-in-gravy-2-12-months-80g): Shop Whiskas Junior Wet Food Pouch - Chicken in Gravy (2-12 Months) 80g at HobbsGo. 100% balanced 85g pouches with high moisture.
-  Updated: 2026-12-05T14:03:06Z
+  Updated: 2026-12-07T13:52:45Z
   Vendor: Whiskas
   Product Type: Cat Food
   Availability: Available
@@ -1761,7 +1761,7 @@
     Availability: Available
     Price: ₹792.00 INR
 - [JerHigh Chicken Jerky Dog Stick Treats 50gm | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-jerky-dog-stick-treats): Buy JerHigh Chicken Jerky Dog Stick Treats 50gm at HobbsGo. Real chicken bite-sized treats for training and reward. Fast delivery across Lucknow & India.
-  Updated: 2026-11-12T06:34:03Z
+  Updated: 2026-12-13T09:54:50Z
   Vendor: JerHigh
   Product Type: Dog Food
   Availability: Available
@@ -1779,7 +1779,7 @@
     Availability: Available
     Price: ₹1,428.00 INR
 - [JerHigh Strawberry Real Chicken Meat Treat - 70g | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-strawberry-dog-treats): Buy JerHigh Strawberry Real Chicken Meat Treat - 70g at HobbsGo. Real real chicken bite-sized treats for training and reward.
-  Updated: 2026-10-12T07:39:58Z
+  Updated: 2026-12-12T14:33:47Z
   Vendor: JerHigh
   Product Type: Dog Food
   Availability: Available
@@ -1797,7 +1797,7 @@
     Availability: Available
     Price: ₹1,428.00 INR
 - [JerHigh Chicken Spinach Reach Chicken Treat - 70g | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-spinach-dog-treat): Buy JerHigh Chicken Spinach Reach Chicken Dog Treat - 70g at HobbsGo. Real chicken bite-sized treats for training and reward.
-  Updated: 2026-11-25T07:39:48Z
+  Updated: 2026-12-08T12:32:55Z
   Vendor: JerHigh
   Product Type: Dog Food
   Availability: Available
@@ -1815,7 +1815,7 @@
     Availability: Available
     Price: ₹1,428.00 INR
 - [JerHigh Chicken Blueberry Dog Treat - 70g | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-blueberry-dog-treat): Buy JerHigh Chicken Blueberry Dog Treat - 70g at HobbsGo. Real chicken bite-sized treats for training and reward. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-11-06T09:59:21Z
+  Updated: 2026-12-08T12:33:04Z
   Vendor: JerHigh
   Product Type: Dog Food
   Availability: Available
@@ -1911,13 +1911,6 @@
   - [XL](https://hobbsgo.com/products/disposable-dog-diapers?variant=67512501567778)
     Availability: Available
     Price: ₹494.10 INR
-- [Animal Face Hut Pet House for Cats & Puppies | HobbsGo](https://hobbsgo.com/products/face-hut-house-for-cat-dog-and-puppy): A cosy enclosed hut with a cute animal-face door - a private den for cats, puppies and small dogs. Padded floor and mesh window. Buy pet houses in India.
-  Updated: 2026-10-12T07:38:41Z
-  Vendor: HobbsGo
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/51BjiGuCKKL._AC.jpg?v=1784283737
-  Price: ₹1,445.00 INR
 - [Nylon Dog Harness & Leash Set - 4 Strap Widths | HobbsGo](https://hobbsgo.com/products/premium-harness-and-lease-set): An adjustable padded harness with matching leash in 0.75 to 1.5 inch widths, for puppies through large breeds. Rust-resistant metal hardware. Buy in India.
   Updated: 2026-10-12T07:38:39Z
   Vendor: HobbsGo
@@ -2056,13 +2049,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/1ba4d1c1-4a07-476c-bbd4-26658c10080c.__CR0_0_970_600_PT0_SX970_V1.jpg?v=1784283732
   Price: ₹723.00 INR
-- [Skirt Dress for Cats & Kittens - Festive Wear | HobbsGo](https://hobbsgo.com/products/premium-skirt-for-cat-kitten): A soft pleated skirt dress with bow detail for cats and kittens, made for photo days and festive occasions. Sizes S and M. Buy cat clothes in India.
-  Updated: 2026-10-12T07:38:35Z
-  Vendor: HobbsGo
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/618MNrEojqL._UF1000_1000_QL80.jpg?v=1784283730
-  Price: ₹339.00 INR
 - [Petaholic Soft Air Mesh Harness | HobbsGo](https://hobbsgo.com/products/petaholic-soft-air-mesh-harness): Buy Petaholic Soft Air Mesh Harness at HobbsGo. Durable, comfortable design for everyday pet use. Genuine brand, quick Lucknow delivery.
   Updated: 2026-10-06T06:24:48Z
   Vendor: Petaholic
@@ -2155,7 +2141,7 @@
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/81VVaLi-qpL._AC_SL1500.jpg?v=1784283729
   Price: ₹128.00 INR
 - [JerHigh Chicken & Milky Chicken Jerky - 70 g | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-milky-chicken-dog-treat-70g): Shop JerHigh Chicken & Milky Chicken Jerky - 70 g at HobbsGo. Real chicken bite-sized treats for training and reward. Fast delivery across Lucknow & India.
-  Updated: 2026-10-12T07:40:02Z
+  Updated: 2026-12-13T09:54:45Z
   Vendor: JerHigh
   Product Type: Dog Treats
   Availability: Available
@@ -2191,7 +2177,7 @@
     Availability: Available
     Price: ₹1,428.00 INR
 - [JerHigh Chicken & Real Fish Meat Jerky - 70 g | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-real-fish-meat-dog-treat-70g): Buy JerHigh Chicken & Real Fish Meat Jerky - 70 g at HobbsGo. Complete daily nutrition for aquarium fish. Genuine brand, quick Lucknow delivery.
-  Updated: 2026-12-05T07:03:53Z
+  Updated: 2026-12-08T12:32:55Z
   Vendor: JerHigh
   Product Type: Dog Treats
   Availability: Available
@@ -2209,7 +2195,7 @@
     Availability: Available
     Price: ₹1,428.00 INR
 - [JerHigh Chicken Strip Jerky - 70 g | HobbsGo](https://hobbsgo.com/products/jerhigh-chicken-strip-chicken-dog-treat-70g): Order JerHigh Chicken Strip Jerky - 70 g at HobbsGo. Real chicken bite-sized treats for training and reward. Best price, delivery across India.
-  Updated: 2026-11-19T08:17:06Z
+  Updated: 2026-12-08T12:33:16Z
   Vendor: JerHigh
   Product Type: Dog Treats
   Availability: Available
@@ -2390,7 +2376,7 @@
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/51a-sGY-o3L._SL1500.jpg?v=1778961954
   Price: ₹128.00 INR
 - [Cat Litter Box with Dome & Scoop | HobbsGo](https://hobbsgo.com/products/cat-litter-box-cat-litter-tray-with-dome-and-scoop): Shop Cat Litter Box with Dome & Scoop at HobbsGo. Quick-clumping, low-dust natural clay litter. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-12-04T17:19:41Z
+  Updated: 2026-12-07T05:30:32Z
   Vendor: HobbsGo
   Product Type: Accessories
   Availability: Available
@@ -2474,7 +2460,7 @@
   Image: https://cdn.shopify.com/s/files/1/0947/0489/4242/files/61ge68bFpxL._AC.jpg?v=1778961974
   Price: ₹391.00 INR
 - [Pedigree Tasty Jerky Chicken & Liver - 70 g | HobbsGo](https://hobbsgo.com/products/pedigree-chicken-liver-flavour-tasty-jerky-70g): Order Pedigree Tasty Jerky Chicken & Liver - 70 g at HobbsGo. Real chicken bite-sized treats for training and reward. Best price, delivery across India.
-  Updated: 2026-11-30T11:24:22Z
+  Updated: 2026-12-12T12:37:38Z
   Vendor: Pedigree
   Product Type: Dog Treats
   Availability: Available
@@ -2492,7 +2478,7 @@
     Availability: Available
     Price: ₹1,300.32 INR
 - [Pedigree Tasty Jerky Roasted Lamb - 70 g | HobbsGo](https://hobbsgo.com/products/pedigree-roasted-lamb-flavour-tasty-jerky-70g): Buy Pedigree Tasty Jerky Roasted Lamb - 70 g at HobbsGo. Real lamb bite-sized treats for training and reward. Trusted seller, fast delivery in Lucknow.
-  Updated: 2026-11-23T12:52:16Z
+  Updated: 2026-12-12T12:37:37Z
   Vendor: Pedigree
   Product Type: Dog Treats
   Availability: Available
@@ -2781,7 +2767,7 @@
     Availability: Available
     Price: ₹1,360.00 INR
 - [Drools Tuna Mousse Kitten Gravy - 80 g | HobbsGo](https://hobbsgo.com/products/drools-tuna-mousse-kitten-gravy-80g): Buy Drools Tuna Mousse Kitten Gravy - 80 g at HobbsGo. 100% balanced 85g pouches with high moisture. Best price, delivery across India.
-  Updated: 2026-10-12T07:40:41Z
+  Updated: 2026-12-08T09:09:35Z
   Vendor: Drools
   Product Type: Cat Food
   Availability: Available
@@ -3103,7 +3089,7 @@
 ## Policies
 
 - [Privacy Policy](https://hobbsgo.com/policies/privacy-policy)
-  Updated: 2026-12-03T17:33:02Z
+  Updated: 2026-12-09T04:02:06Z
 - [Shipping Policy](https://hobbsgo.com/policies/shipping-policy)
   Updated: 2026-01-01T13:27:02Z
 - [Refund Policy](https://hobbsgo.com/policies/refund-policy)
