@@ -6,7 +6,7 @@
 - Timezone: Europe/Zurich
 - Created At: 2024-01-30T09:21:20Z
 - Contact Email: info@culinaryprofis.com
-- Updated At: 2026-12-07T00:43:28.493Z
+- Updated At: 2026-12-14T00:46:46.627Z
 
 ## Products
 
@@ -319,7 +319,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-48282-countertop-mixers-9621732.png?v=1770507667
   Price: $4,799.52 USD
 - [Omcan Trento BE-IT-0030M-1P Manual Bun Divider Rounder, 30 Pc | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-48583-trento-dough-dividers-rounders): Trento BE-IT-0030M-1P manual bun rounding divider. Cuts and rounds dough into 30 even buns in seconds. Made in Italy.
-  Updated: 2026-11-15T00:02:50Z
+  Updated: 2026-12-10T06:52:39Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -382,7 +382,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-46322-dough-presses-9681887.png?v=1787690211
   Price: $10,865.70 USD
 - [Omcan 155 L Heavy-Duty Spiral Dough Mixer, 220 lb Dough | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-49123-spiral-dough-mixers): Omcan MX-IT-0100-M heavy-duty spiral dough mixer. 155 L bowl, up to 220 lb of dough. Made in Italy for large, high-hydration batches.
-  Updated: 2026-11-15T00:02:58Z
+  Updated: 2026-12-10T06:52:42Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -557,7 +557,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-47583-trento-dough-dividers-rounders-1729666.png?v=1787690248
   Price: $16,763.58 USD
 - [Omcan Trento 34 Qt Spiral Dough Mixer, 1.5 HP, 55 lb | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-45418-trento-spiral-dough-mixers): Trento MX-IT-0030-F spiral dough mixer with 34 qt bowl, 1.5 HP and up to 55 lb of dough. Made in Italy for bakeries and pizzerias.
-  Updated: 2026-11-15T00:03:21Z
+  Updated: 2026-12-10T06:52:35Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -949,98 +949,98 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-dough-roller-default-title-sirman-40073218-p-roll-320-1-plus-dough-roller-41111120740668.jpg?v=1781363926
   Price: $2,043.00 USD
 - [Kitchen Stand Mixer - Cloudy Pink Finish](https://culinaryprofis.com/products/ankarsrum-original-kitchen-machine-cloudy-pink): Add style and performance to your kitchen with a Cloudy Pink stand mixer built for effortless dough mixing, baking, and everyday meal preparation.
-  Updated: 2026-11-15T00:04:07Z
+  Updated: 2026-12-10T18:13:44Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-cloudy-pink_af085f34-cf19-44c1-a83d-749578ce9eee.png?v=1790816139
   Price: $749.95 USD
 - [Heavy Duty Stand Mixer - Red Kitchen Machine](https://culinaryprofis.com/products/ankarsrum-mixer-10): Enjoy reliable mixing for bread, pizza dough, cookies, and more with a premium Red stand mixer built for passionate home bakers and cooks.
-  Updated: 2026-11-15T00:04:10Z
+  Updated: 2026-12-10T18:13:45Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-red_6a8bdd36-6c87-47b5-aa2d-5b344850a60f.png?v=1790814325
   Price: $749.95 USD
 - [Stand Mixer for Baking - Royal Blue Finish](https://culinaryprofis.com/products/ankarsrum-mixer-7): Mix bread dough, cakes, and pastries with a Royal Blue stand mixer offering powerful performance, durable construction, and versatile baking accessories.
-  Updated: 2026-11-15T00:04:10Z
+  Updated: 2026-12-10T18:14:53Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-royal-blue_f2ff7a6f-2420-4409-adbc-1018942de2c1.png?v=1790816137
   Price: $749.95 USD
 - [Stand Mixer for Baking - Jubilee Silver](https://culinaryprofis.com/products/ankarsrum-mixer-6): Bake with confidence using a Jubilee Silver stand mixer featuring durable Swedish craftsmanship, versatile attachments, and exceptional dough mixing power.
-  Updated: 2026-11-15T00:04:16Z
+  Updated: 2026-12-10T18:13:40Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-jubilee-silver_7c178124-0cf3-4605-ab93-c00c5c94e087.png?v=1790816140
   Price: $749.95 USD
 - [Premium Stand Mixer - Glossy White Style](https://culinaryprofis.com/products/ankarsrum-mixer-5): Upgrade your kitchen with a Glossy White stand mixer built for bread baking, pastry preparation, and versatile everyday food mixing with ease.
-  Updated: 2026-11-15T00:04:13Z
+  Updated: 2026-12-10T18:14:50Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/assistent-original-glossy-white-1.png?v=1789153642
   Price: $749.95 USD
 - [Kitchen Stand Mixer - Ocean Blue Design](https://culinaryprofis.com/products/ankarsrum-mixer-2): Mix bread dough, cake batter, and cookie dough with an Ocean Blue stand mixer offering powerful performance and premium baking accessories.
-  Updated: 2026-11-15T00:04:15Z
+  Updated: 2026-12-10T18:14:53Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-ocean-blue_acedf09b-aee1-4ace-a6ba-cfc636688432.png?v=1790816138
   Price: $749.95 USD
 - [Swedish Stand Mixer - Creme Light Finish](https://culinaryprofis.com/products/ankarsrum-mixer-4): Enjoy smooth mixing and reliable dough handling with a Creme Light kitchen machine designed for baking enthusiasts and frequent home cooks.
-  Updated: 2026-11-15T00:04:15Z
+  Updated: 2026-12-10T18:14:18Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-light-creme_2932c978-ec24-49d2-8b63-03c4855ea35e.png?v=1790816137
   Price: $749.95 USD
 - [Bread Dough Mixer - Sunbeam Yellow](https://culinaryprofis.com/products/ankarsrum-mixer-1): Bake artisan bread with a powerful Sunbeam Yellow stand mixer featuring a spacious stainless steel bowl and versatile accessories for everyday kitchens.
-  Updated: 2026-11-15T00:04:20Z
+  Updated: 2026-12-10T18:13:58Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-sunbeam-yellow_b97d4fd0-f662-45e0-a687-aad0933d8fb5.png?v=1790816138
   Price: $749.95 USD
 - [Swedish Stand Mixer - Matte Black](https://culinaryprofis.com/products/ankarsrum-original-kitchen-machine-matte-black): Mix dough, batter, and whipped ingredients with a premium Matte Black stand mixer offering reliable power, versatile accessories, and quiet performance.
-  Updated: 2026-11-15T00:04:20Z
+  Updated: 2026-12-10T18:14:40Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-matte-black_6fc885f7-b588-4fdc-bce2-1684ea724672.png?v=1790816139
   Price: $749.95 USD
 - [Heavy Duty Stand Mixer - Harmony Beige](https://culinaryprofis.com/products/ankarsrum-original-kitchen-machine-harmony-beige): Handle bread dough, pastry, and everyday recipes with a Swedish-made stand mixer in Harmony Beige designed for lasting performance and versatile use.
-  Updated: 2026-11-15T00:04:21Z
+  Updated: 2026-12-10T18:14:28Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-harmony-beige_e233be54-d9bd-4974-bdd0-5490063c2d21.png?v=1790816139
   Price: $749.95 USD
 - [Stand Mixer for Bread Dough - Black Diamond](https://culinaryprofis.com/products/ankarsrum-mixer): Mix large batches with a durable Swedish stand mixer featuring a powerful motor, stainless steel bowl, and versatile attachments for baking and cooking.
-  Updated: 2026-11-15T00:04:21Z
+  Updated: 2026-12-10T18:13:54Z
   Vendor: Ankarsrum
   Product Type: Stand Mixer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/essential-black-diamond_a66435bf-cca3-4783-b939-7c89197c0859.png?v=1790816138
   Price: $749.95 USD
 - [Ankarsrum Deluxe Package - Mincer, Strainer, Grater, Blender & Citrus Press](https://culinaryprofis.com/products/ankarsrum-deluxe-package): Six attachments for your Ankarsrum Assistent Original: grind, stuff sausages, strain, grate, blend and juice. Mixer sold separately.
-  Updated: 2026-11-15T00:04:20Z
+  Updated: 2026-12-09T06:31:22Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/deluxe-920900089-square-scaled.jpg?v=1789152427
   Price: $504.95 USD
 - [Meat Grinder Attachment Set - Complete Kitchen Kit](https://culinaryprofis.com/products/ankarsrum-mincer-complete): Grind meat, make sausages, strain fruit, and grate vegetables with a complete attachment set designed to expand your stand mixer's versatility.
-  Updated: 2026-11-15T00:04:23Z
+  Updated: 2026-12-10T18:14:59Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/mincer-complete-920900086-1-scaled.jpg?v=1789152426
   Price: $369.95 USD
 - [Ankarsrum Go Green - Blender, Citrus Press & Vegetable Cutter](https://culinaryprofis.com/products/ankarsrum-go-green): Three attachments for your Ankarsrum Assistent Original: blender with tamper, citrus press and vegetable cutter with 3 drums. Mixer sold separately.
-  Updated: 2026-11-15T00:04:27Z
+  Updated: 2026-12-09T06:29:56Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment Bundle
   Availability: Available
@@ -1054,7 +1054,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/vegetable-cutter.jpg?v=1790792937
   Price: $199.95 USD
 - [Meat Grinder Hunting Kit - Sausage Making Set](https://culinaryprofis.com/products/ankarsrum-mincer-hunting-package): Process wild game and fresh meat with a complete hunting package featuring premium grinder accessories for homemade sausages and quality food preparation.
-  Updated: 2026-11-29T22:01:51Z
+  Updated: 2026-12-10T18:14:28Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment
   Availability: Available
@@ -1082,12 +1082,19 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/ankarsrum-grain-mill-9589648.jpg?v=1787690416
   Price: $199.95 USD
 - [Grain Flaker Attachment - Fresh Rolled Oats](https://culinaryprofis.com/products/ankarsrum-flake-mill): Roll fresh oats, grains, and cereals at home with a durable grain flaker attachment that helps create wholesome breakfasts and homemade recipes.
-  Updated: 2026-11-15T00:04:31Z
+  Updated: 2026-12-07T08:52:51Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/ankarsrum-flake-mill-7526904.jpg?v=1787690416
   Price: $199.95 USD
+- [Ankarsrum Stainless Steel Beater Bowl 3.5 L (Bowl Only)](https://culinaryprofis.com/products/ankarsrum-beater-bowl-stainless-steel): 3.5-liter stainless steel whisking bowl for the Ankarsrum Assistent Original. Heat resistant for Italian meringue. Bowl only; beaters sold separately.
+  Updated: 2026-12-07T08:52:50Z
+  Vendor: Ankarsrum
+  Product Type: Mixer Attachment
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/ankarsrum-beater-bowl-stainless-steel-6793892.jpg?v=1774199772
+  Price: $154.95 USD
 - [Fettuccine Pasta Cutter - Perfect Pasta Strands](https://culinaryprofis.com/products/ankarsrum-pasta-cutter-fettuccine-6mm): Create uniform 6mm fettuccine with a durable pasta cutter attachment designed for fresh homemade pasta and effortless meal preparation.
   Updated: 2026-12-04T00:48:32Z
   Vendor: Ankarsrum
@@ -1117,7 +1124,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/spagetti-1.jpg?v=1790792938
   Price: $144.95 USD
 - [Stand Mixer Blender - Smooth Blending Power](https://culinaryprofis.com/products/ankarsrum-blender): Blend smoothies, sauces, dips and drinks, and crush ice and frozen fruit, with the blender attachment for your Ankarsrum Assistent Original.
-  Updated: 2026-11-15T00:04:37Z
+  Updated: 2026-12-11T03:00:13Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment
   Availability: Available
@@ -1145,7 +1152,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/0bfd73ab-ebe2-4d09-b0c5-3330746ac721_17302e31-18ca-4dd5-80ee-84708a2e6d14.jpg?v=1781256771
   Price: $1,736.00 USD
 - [Stand Mixer Beater Set - Complete Mixing Bundle](https://culinaryprofis.com/products/ankarsrum-premium-beater-set-bowl-complete): Upgrade your stand mixer with a premium beater set and bowl for effortless whipping, mixing, and baking with reliable everyday performance.
-  Updated: 2026-11-26T05:15:30Z
+  Updated: 2026-12-07T08:52:56Z
   Vendor: Ankarsrum
   Product Type: Mixer Accessories
   Availability: Available
@@ -1298,7 +1305,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMDD007-Fully-Automatic-Dough-Divider-Rounder.webp?v=1783789169
   Price: $70,980.00 USD
 - [BakeMax BMDM18 Manual Pizza Dough Press – 18" Single Heat Clamshell](https://culinaryprofis.com/products/bakemax-bmdm18-manual-pizza-dough-press-18-single-heat-clamshell): Streamline your dough pressing with the BakeMax BMDM18 Commercial Countertop Single Upper Heat Clamshell Manual Pizza Press. Designed for low to medium.
-  Updated: 2026-11-15T00:05:00Z
+  Updated: 2026-12-09T15:36:56Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
@@ -1600,7 +1607,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPME20-Floor-Model-3-Speed-20Qt.-Planetary-Mixer.webp?v=1783789621
   Price: $2,515.00 USD
 - [Sunmix EVO10 Spiral Mixer | 13 Qt Touchscreen Dough Mixer](https://culinaryprofis.com/products/sunmix-evo10-13qt-spiral-mixer): Sunmix EVO10 Italian spiral dough mixer, 22 lb capacity, touchscreen, infrared temp sensor, LED bowl. In stock in the USA, ships from Miami. 3 colors.
-  Updated: 2026-12-03T08:10:02Z
+  Updated: 2026-12-10T21:17:30Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1608,15 +1615,15 @@
   - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-evo10-13qt-spiral-mixer?variant=51616011485490)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo10-rosso-rubino.jpg?v=1793482894
-    Price: $2,999.00 USD
+    Price: $2,890.00 USD
   - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-evo10-13qt-spiral-mixer?variant=51616152355122)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo10-nero-profondo.jpg?v=1787690742
-    Price: $2,999.00 USD
+    Price: $2,890.00 USD
   - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-evo10-13qt-spiral-mixer?variant=51616152387890)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo10-bianco-puro.jpg?v=1787690741
-    Price: $2,999.00 USD
+    Price: $2,890.00 USD
 - [Sunmix EASY10 Spiral Mixer | 13 Qt Countertop Dough Mixer](https://culinaryprofis.com/products/sunmix-easy10-13qt-spiral-mixer): Italian-made Sunmix EASY10 spiral dough mixer, 22 lb dough capacity, variable 50–300 RPM, reverse rotation. In stock in the USA, ships from Miami. 3 colors.
   Updated: 2026-12-01T09:27:43Z
   Vendor: Sunmix
@@ -1636,7 +1643,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-easy10-nero-profondo.jpg?v=1787690742
     Price: $2,640.00 USD
 - [Sunmix EVO6 Spiral Mixer | 8.5 Qt Touchscreen Dough Mixer](https://culinaryprofis.com/products/sunmix-evo6-8-5qt-spiral-mixer): Sunmix EVO6 Italian spiral dough mixer, 13 lb capacity, touchscreen, infrared temp sensor, LED bowl. In stock in 3 colors, ships from Miami, FL.
-  Updated: 2026-12-03T08:10:01Z
+  Updated: 2026-12-08T17:23:11Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1654,7 +1661,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo6-bianco-puro.jpg?v=1787690742
     Price: $2,885.00 USD
 - [Sunmix EASY6 Spiral Mixer | 8.5 Qt Countertop Dough Mixer](https://culinaryprofis.com/products/sunmix-easy6-8-5qt-spiral-mixer): Italian-made Sunmix EASY6 spiral dough mixer, 13 lb dough capacity, variable 50–300 RPM, reverse rotation. In stock in the USA, ships from Miami. 3 colors.
-  Updated: 2026-12-03T08:44:53Z
+  Updated: 2026-12-09T21:05:16Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1662,17 +1669,17 @@
   - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-easy6-8-5qt-spiral-mixer?variant=51616023150898)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-easy6-nero-profondo.jpg?v=1787690742
-    Price: $2,540.00 USD
+    Price: $2,490.00 USD
   - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-easy6-8-5qt-spiral-mixer?variant=51616152125746)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-easy6-rosso-rubino.jpg?v=1787690742
-    Price: $2,540.00 USD
+    Price: $2,490.00 USD
   - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-easy6-8-5qt-spiral-mixer?variant=51616152158514)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-easy6-bianco-puro.jpg?v=1787690742
-    Price: $2,540.00 USD
+    Price: $2,490.00 USD
 - [Sunmix EASY15 Spiral Mixer | 19 Qt, 33 lb Dough, US Stock](https://culinaryprofis.com/products/sunmix-easy15-19qt-spiral-mixer): Italian Sunmix EASY15 spiral mixer. 33 lb dough, 19 qt bowl, 9 amps on a standard outlet. In stock in Florida. 3 colors.
-  Updated: 2026-12-01T09:27:43Z
+  Updated: 2026-12-07T15:04:04Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1690,7 +1697,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-easy15-nero-profondo.jpg?v=1787690742
     Price: $2,911.00 USD
 - [Sunmix EVO15 Spiral Mixer | 19 Qt Touchscreen Dough Mixer](https://culinaryprofis.com/products/sunmix-evo15-19qt-spiral-mixer): Sunmix EVO15 Italian spiral dough mixer, 33 lb capacity, touchscreen with 20-recipe memory, infrared temp sensor, LED bowl. Ships from Miami, FL.
-  Updated: 2026-12-03T08:10:01Z
+  Updated: 2026-12-07T15:04:05Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1708,7 +1715,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo15-bianco-puro.jpg?v=1787690742
     Price: $3,390.00 USD
 - [Sunmix EASY20 Spiral Mixer | 26 Qt Dough Mixer, 220V](https://culinaryprofis.com/products/sunmix-easy20-26qt-spiral-mixer): Italian-made Sunmix EASY20 spiral dough mixer, 44 lb dough capacity, 1,100 W, variable 50–300 RPM, 220 V. In stock in the USA, ships from Miami. 3 colors.
-  Updated: 2026-12-03T08:44:52Z
+  Updated: 2026-12-07T15:03:21Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1726,13 +1733,13 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-easy20-nero-profondo.jpg?v=1787690777
     Price: $3,760.00 USD
 - [Sunmix EVO20 Spiral Mixer | 26 Qt Touchscreen Dough Mixer, 220V](https://culinaryprofis.com/products/sunmix-evo20-26qt-spiral-mixer): Sunmix EVO20 Italian spiral dough mixer, 44 lb capacity, touchscreen with 20-recipe memory, infrared temp sensor, 220 V. In stock in the USA, ships from Miami.
-  Updated: 2026-12-03T08:44:52Z
+  Updated: 2026-12-08T17:23:06Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo20-bianco-puro.png?v=1793484542
   - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-evo20-26qt-spiral-mixer?variant=51616572965170)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo20-nero-profondo.jpg?v=1787690777
     Price: $4,230.00 USD
   - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-evo20-26qt-spiral-mixer?variant=51616250691890)
@@ -1744,7 +1751,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-evo20-rosso-rubino.png?v=1787690777
     Price: $4,230.00 USD
 - [Sunmix MOON 300 Dough Rounder | 1 to 12 oz Dough Balls](https://culinaryprofis.com/products/sunmix-moon-300-dough-rounder): Sunmix MOON 300 automatic dough rounder. Dough balls from 1 oz (30 g) to 12 oz (350 g), up to 700 balls per hour, four speeds, 110 V single phase. Made in Italy.
-  Updated: 2026-12-06T17:34:11Z
+  Updated: 2026-12-11T18:30:42Z
   Vendor: Sunmix
   Product Type: Dough Rounders
   Availability: Available
@@ -1752,17 +1759,17 @@
   - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-moon-300-dough-rounder?variant=51616594657586)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-moon300-rosso-rubino.jpg?v=1787690777
-    Price: $4,509.00 USD
+    Price: $4,510.00 USD
   - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-moon-300-dough-rounder?variant=51616594690354)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-moon300-nero-profondo.jpg?v=1787690777
-    Price: $4,509.00 USD
+    Price: $4,510.00 USD
   - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-moon-300-dough-rounder?variant=51616594723122)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-moon300-bianco-puro.jpg?v=1787690777
-    Price: $4,509.00 USD
+    Price: $4,510.00 USD
 - [Sunmix MOON 1000 Dough Rounder | 1 to 30 oz Dough Balls](https://culinaryprofis.com/products/sunmix-moon-1000-dough-rounder): Sunmix MOON 1000 automatic dough rounder. Dough balls from 1 oz (30 g) to 30 oz (850 g), pizza to bread loaves, four speeds, 110 V single phase. Made in Italy.
-  Updated: 2026-12-06T17:34:11Z
+  Updated: 2026-12-09T15:38:00Z
   Vendor: Sunmix
   Product Type: Dough Rounders
   Availability: Available
@@ -1816,7 +1823,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-topline-bianco-puro.png?v=1787252206
     Price: $6,236.00 USD
 - [Sunmix SUN50 Top Line | 70 Qt Commercial Spiral Mixer](https://culinaryprofis.com/products/sunmix-sun50-top-line-70qt-spiral-mixer): Sunmix SUN50 Top Line Italian floor spiral mixer, 110 lb dough capacity, 70 Qt bowl, 220 V single phase. Pre-order available, ships from Miami, FL.
-  Updated: 2026-12-03T20:57:55Z
+  Updated: 2026-12-08T17:23:07Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1834,7 +1841,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-topline-bianco-puro_53c7dfde-6d1b-4061-a25f-b4925dfef59b.png?v=1787252212
     Price: $7,415.00 USD
 - [Sunmix SUN60 Top Line | 85 Qt Commercial Spiral Mixer](https://culinaryprofis.com/products/sunmix-sun60-top-line-85qt-spiral-mixer): Sunmix SUN60 Top Line Italian floor spiral mixer, 132 lb dough capacity, 85 Qt bowl, 208–220 V single phase. In stock in the USA, ships from Miami, FL.
-  Updated: 2026-12-03T20:57:38Z
+  Updated: 2026-12-08T17:23:01Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1852,7 +1859,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-topline-bianco-puro_57de107e-21a3-4393-98af-9f9705c4cedb.png?v=1787252217
     Price: $8,386.00 USD
 - [Sunmix SMART40 | 58 Qt Digital Spiral Mixer, 208-240V](https://culinaryprofis.com/products/sunmix-smart40-60qt-digital-spiral-mixer): SUNMIX SMART40 / DIGITAL SPIRAL MIXER Your dough process, ready for the next shift. Saved recipes, spiral speed anywhere from 50 to 300 rpm, and dough temperature on the screen while it runs. Made in Italy by Sunmix, supplied and supported here by Culinary Professionals. 88 lbs MAX DOUGH (40 KG) 58 qt BOWL (55 L) 50 to 300 RPM, VARIABLE 20 SAVED RECIPES IS THIS YOUR MACHINE Your batches are at or near 88 lbs (40 kg) of dough More than one person mixes, and the dough has to come out the same from all of them You work at 60% hydration or above, which covers most pizza and bread dough You want the dough temperature in front of you while it runs CONSIDER ANOTHER MODEL IF You work below 60% hydration. Sunmix rate this line from 60% up, and the QUEEN line is the one rated from 50% One person mixes, always the same way. Then the TOP LINE 40 gives you the same bowl with a manual panel Your batches sit above the ratings below. The SMART50 is the next size up in the same line You need a countertop machine. This one stands on the floor and travels by freight Check the flour weight, not just the dough weight These are two separate limits: 88 lbs (40 kg) of dough and 48 lbs (22 kg) of flour. Both apply. A dry dough reaches the flour limit before it reaches the dough limit, so work it out from your own recipe rather than from the headline number. Send us your flour weight per batch and we will check it with you before you order. Where it sits in the range Consider your usual and largest batch sizes, dough hydration, and the manufacturer's capacity limits when choosing a mixer. ON A BENCH, NORMAL OUTLETON THE FLOOR, BY FREIGHTEASY613 lbsEASY1022 lbsEASY1533 lbsEASY2044 lbsYOU ARE HERESMART4088 lbsSMART50110 lbsSMART60132 lbs The four bench sizes sit on a counter. The SMART Line stands on the floor and travels by freight. More control over the stages that matter Save the mixing sequence Up to 20 recipes, as many as 12 steps each, with the speed and the running time set for every stage. Speed set to your process A variator from 50 to 300 rpm, not two fixed settings. Set it by hand or write the change into a program. Temperature in view An infrared sensor reads the dough and shows it on the screen. You set the maximum yourself and the panel warns you at it. See inside the bowl LED lighting on the dough, with four settings: manual, on at start, always on, always off. Bowl turns both ways Clockwise, and anticlockwise while the spiral is under 100 rpm, which is the limit the manual sets. Built in Italy Stainless bowl, spiral and divider, one motor driving both, 24 V controls. Supported in the US by Culinary Professionals. A saved program repeats the machine settings. Your flour, your ingredient temperatures, your batch size and your fermentation still decide the dough. SMART40 or TOP LINE 40 PROGRAMMED Take the SMART40 when Several people prepare dough, or you run more than one recipe, and you want the steps, the speed and the temperature ceiling saved rather than set from memory each time. BY HAND Take the TOP LINE 40 when The same person mixes every day and sets each batch by hand. Compare the TOP LINE 40 before you decide which panel suits your kitchen. Compare the SMART Line sizes The panel and the features are the same across the line. What changes is how much goes in and how much floor it takes. Start from your normal batch, then look at your busiest day. SMART40 SMART50 SMART60 Dough per batch 88 lbs (40 kg) 110 lbs (50 kg) 132 lbs (60 kg) Flour per batch 48 lbs (22 kg) 57 lbs (26 kg) 66 lbs (30 kg) Bowl 58 qt (55 L) 70 qt (67 L) 85 qt (81 L) Balls at 280 g about 142 about 178 about 214 Power needed 208-240V, 1 phase 208-240V, 1 phase 208-240V, 1 phase Spiral speed 50 to 300 rpm 50 to 300 rpm 50 to 300 rpm Hydration From 60% From 60% From 60% Footprint W x D 22 x 34 in 22 x 38 in 24 x 40 in Height 41 in (102 cm) 46 in (116 cm) 46 in (116 cm) Weight 363 lbs (165 kg) 463 lbs (210 kg) 485 lbs (220 kg) These are maximum ratings, not minimum batch sizes. Figures are the ones printed on the Sunmix spec sheet, linked at the bottom of this page. Wet dough, and where the line is drawn Sunmix rate this machine for dough from 60% hydration upward. That is the figure in the manual, and it is the one number worth checking before you order. The spiral and breaker bar work the dough while the temperature display helps you monitor heat during mixing. Contact us to confirm suitability for your recipe and batch size. Stiff dough is the harder job for any spiral, because the load goes into the gearbox rather than the dough. If most of what you mix sits below 60%, tell us before you order and we will point you at the QUEEN line instead, which Sunmix rate from 50%. Touchscreen controls The touchscreen provides controls for the mixing settings used in daily production. RECIPES Up to 20 saved, each with up to 12 steps. A step holds its own speed and its own running time. TIMER Set per step, up to 59 minutes. The panel counts the time as it runs. SPEED Anywhere from 50 to 300 rpm on the spiral, set by hand or saved into a step. TEMPERATURE Dough temperature on screen, with a maximum you set yourself, an offset to calibrate it, and monitoring you can switch off. BOWL LIGHT Manual, on at start, always on or always off. LANGUAGE English, Italian, German, French or Spanish on the display. See it run A SMART 50 at work in a kitchen in Sweden. The SMART40 is the same machine one size down: same touchscreen, same saved recipes, same 50 to 300 rpm, a smaller bowl and a smaller footprint. Watch the panel and the way the bowl and spiral work the dough together. 88 lbs a batch, and still no three phase Check the available electrical supply before choosing a machine. The SMART40 runs on single phase, the same supply class that already runs your oven, and still turns 88 lbs (40 kg). That is the whole reason this line sells as well as it does in the US. Check which band your building sits in before you shortlist anything. It decides more than capacity does. Tell us the supply you have and we will confirm the exact voltage and connection for your unit with Sunmix, in writing. SUNMIX SMART40 Big batches.Single phasepower. Up to 88 lbs (40 kg) of dough per batch on a 208-240V single phase connection. Confirm the voltage, phase and connection with us before you order. If you need more than 132 lbs (60 kg) a batch, the QUEEN line steps up to three phase. 110 V EASY and EVO bench machines Up to 33 lbs (15 kg) of dough SMART40208-240V, single phase EASY20, EVO20, SUN Top Line, SMART Up to 132 lbs (60 kg) of dough 208 to 240 V, three phase SUN60 Classic Line and the QUEEN line 132 lbs (60 kg) and up CHECK YOUR ELECTRICAL SUPPLY FIRST Getting it into the room 22 inches (54 cm) wide, so a standard 32 inch doorway takes it with room to spare and a 30 inch one still works. Measure the narrowest point on the route rather than the front door: a tight corner in a corridor stops more deliveries than a doorway does. On the floor it needs 22 x 34 inches (54 x 85 cm) plus room to stand in front and empty the bowl. 41 inches (102 cm) tall, so check anything hanging above the spot. 363 lbs (165 kg) arrives on a pallet. You will need a pallet jack or a liftgate, and this is not a two person carry. Tell us what you have at the address and we will arrange the delivery to match. 22 x 34 in FOOTPRINT (54 x 85 CM) 363 lbs WEIGHT (165 KG) DOORWAY 32 in 22 in 41 in (102 cm) FITS a standard doorway Plan the connection and the delivery first ELECTRICAL SUPPLY It is a single phase machine with one motor. Tell us the supply you have before you order and we will confirm the exact voltage, phase and connection for the US unit with Sunmix, in writing. It needs its own earthed socket, and the manual says never to use a multiple socket. Have your electrician confirm the installation against the machine's nameplate. FREIGHT AND PLACEMENT At 363 lbs (165 kg) it needs a route from the truck to where it will stand. Check the doors, the turns, the thresholds and the floor space before the day it arrives. Send us the delivery address and tell us whether there is a loading dock or whether the driver will need a liftgate. A liftgate is not inside delivery, so ask us about that separately if you need it. THE CASTORS UNDERNEATH The base has two fixed castors, one swivel castor and two adjustable feet. The manual's own routine is to unscrew the feet, move the machine, then screw them back down and level it where it stands. So it rolls when you want it to and stands still when you do not. For transport the manual asks for qualified people and suitable lifting gear. WHERE IT STANDS The floor has to be firm, level and cleanable, and strong enough for the weight. The feet do the levelling. Normal kitchen conditions, 41°F to 104°F (5°C to 40°C), with humidity from 30% to 95%. Three colors Ruby red, deep black and pure white. Same machine in all three, so pick the one that suits the room. If you already run Sunmix, matching the new machine to them makes the line look like it was planned. The end of shift routine Every shift Guard, bowl, spiral and divider get cleaned while the dough is still soft, then warm water to take off what is left. Clean the machine between uses according to the manual. Dried on dough A plastic scraper. No direct water jets on the machine, nothing corrosive or flammable, and the detergent should be phosphorus and chloride free. Isolate the power before you start. Before the first dough A look at the guard and the interlock, and a check that the start and stop work. The manual lists it as a daily job. Never bypass a guard or an interlock. Once a week Move it off its spot and clean the floor underneath, and check the nameplate and the safety labels are still readable. Build the rest of the dough line The mixer is the start of it. Mix, divide, round, prove. Here is what usually comes after. NEXT IN THE LINE NOVA dough divider Cuts the mass into even pieces so nobody is cutting and weighing by hand. AFTER THE DIVIDER MOON dough rounder Turns the cut pieces into closed balls, instead of a prep shift spent balling by hand. THE MANUAL VERSION TOP LINE 40 The same bowl size with a manual panel instead of the touchscreen. Let us check it against your dough Send us your flour weight per batch, your hydration, your smallest regular batch, the electrical supply you have and your delivery ZIP code. We can help you compare the available sizes and controls for your operation. Ask about the SMART40 SMART40 specifications Dough per batch 88 lbs (40 kg) maximum Flour per batch 48 lbs (22 kg) maximum Bowl volume 58 qt (55 L) Hydration From 60% upward Spiral speed Variable, 50 to 300 rpm Bowl rotation Clockwise, and anticlockwise below 100 rpm Motor One motor driving both the bowl and the spiral Controls Touchscreen, 20 recipes of up to 12 steps, timer to 59 minutes, infrared dough temperature sensor, LED bowl light, 24 V control circuit Dimensions 22 x 34 x 41 in (54 x 85 x 102 cm) Weight 363 lbs (165 kg) Noise Below 70 dB(A) Build Stainless bowl, spiral and divider, epoxy coated frame, sealed bearings, belt drive Mobility Two fixed castors, one swivel castor, two adjustable feet Working environment 41°F to 104°F (5°C to 40°C), humidity 30% to 95% Country of origin Italy Warranty 1 year manufacturer's warranty from the date of delivery Figures are taken from the Sunmix SMART Line spec sheet and user manual, both linked below. Tell us your supply and we will confirm the electrical configuration of the US unit before you order. Questions we get asked Who should I contact if my machine has a problem? Contact us directly. Tell us what the machine is doing and send a short video if you can, as some faults turn out to be the guard, the socket or a part not seated. We coordinate with Sunmix technical support to identify the problem, source the correct part, and arrange service. You will not need to contact Italy or track down a separate service center. Where are replacement parts shipped from? Sunmix parts are manufactured in Italy, with spare parts also stocked at their Miami warehouse. Parts available in Miami usually ship within one day, followed by standard ground delivery time. Parts unavailable in Miami are sourced from the factory in Italy. What is included in the warranty? The warranty covers manufacturing defects under normal use for 12 months from delivery. During this period, Sunmix provides covered replacement parts and pays the shipping costs. Does it need three phase power? No. It is a single phase machine with one motor, and it needs its own earthed socket. Tell us the supply you have before you order and we will confirm the exact voltage and connection for the US unit with Sunmix. Can it handle my smallest batch? Send us the flour weight, the total dough weight and the hydration of your smallest regular batch. The manual sets no minimum batch weight, so this is worth checking together rather than guessing. Is it suitable for dough below 60% hydration? The manual sets 60% as the minimum. If you make stiffer dough, tell us before you order and we will look at the QUEEN line, which Sunmix rate from 50%, or at a smaller batch on this one. Can the bowl turn both ways? Clockwise, and anticlockwise while the spiral is turning below 100 rpm. That limit is set in the manual. How many programs can it hold? Twenty recipes, each up to twelve steps, and each step carries its own speed and its own time, up to 59 minutes. The display runs in English, Italian, German, French or Spanish. What if it will not start? Two things first, and they account for most calls. Check the guard is properly closed, because the interlock has to be made before it will run. Then check the socket and the supply. Anything beyond that is ours to sort out. How does it arrive? By freight from the Sunmix warehouse in Miami, crated. We contact you after checkout to arrange the delivery, and it helps to tell us then whether the address has a loading dock or whether the driver will need a liftgate. Manuals and technical documents Official Sunmix SMART Line spec sheet (PDF) Sunmix SMART Line user manual, English (PDF) Manual de usuario Sunmix SMART Line, español (PDF) The SMART40 is for the kitchen where the dough has to come out the same whoever is on shift. The capacity is the work a good manual machine already does. What you are buying on top of it is the saved program, the temperature on screen, and one less thing to argue about at six in the morning. Send us your flour weight per batch, your hydration and who does the mixing, at info@culinaryprofis.com. We will tell you plainly whether this is the machine, or whether the TOP LINE 40 would have done the job.
-  Updated: 2026-12-04T11:26:33Z
+  Updated: 2026-12-09T15:38:13Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1870,7 +1877,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-smart40-bianco-puro.jpg?v=1787690809
     Price: $7,694.00 USD
 - [Sunmix SMART50 | 70 Qt Digital Spiral Mixer, 208-240V](https://culinaryprofis.com/products/sunmix-smart50-70qt-digital-spiral-mixer): SUNMIX SMART50 / DIGITAL SPIRAL MIXER Your dough process, ready for the next shift. Saved recipes, spiral speed anywhere from 50 to 300 rpm, and dough temperature on the screen while it runs. Made in Italy by Sunmix, supplied and supported here by Culinary Professionals. 110 lbs MAX DOUGH (50 KG) 70 qt BOWL (67 L) 50 to 300 RPM, VARIABLE 20 SAVED RECIPES IS THIS YOUR MACHINE Your batches are at or near 110 lbs (50 kg) of dough More than one person mixes, and the dough has to come out the same from all of them You work at 60% hydration or above, which covers most pizza and bread dough You want the dough temperature in front of you while it runs CONSIDER ANOTHER MODEL IF You work below 60% hydration. Sunmix rate this line from 60% up, and the QUEEN line is the one rated from 50% One person mixes, always the same way. Then the TOP LINE 50 gives you the same bowl with a manual panel Your batches sit well under the ratings below. The SMART40 is the smaller machine in the same line You need a countertop machine. This one stands on the floor and travels by freight Check the flour weight, not just the dough weight These are two separate limits: 110 lbs (50 kg) of dough and 57 lbs (26 kg) of flour. Both apply. A dry dough reaches the flour limit before it reaches the dough limit, so work it out from your own recipe rather than from the headline number. Send us your flour weight per batch and we will check it with you before you order. Where it sits in the range Consider your usual and largest batch sizes, dough hydration, and the manufacturer's capacity limits when choosing a mixer. ON A BENCH, NORMAL OUTLETON THE FLOOR, BY FREIGHTEASY613 lbsEASY1022 lbsEASY1533 lbsEASY2044 lbsSMART4088 lbsYOU ARE HERESMART50110 lbsSMART60132 lbs The four bench sizes sit on a counter. The SMART Line stands on the floor and travels by freight. More control over the stages that matter Save the mixing sequence Up to 20 recipes, as many as 12 steps each, with the speed and the running time set for every stage. Speed set to your process A variator from 50 to 300 rpm, not two fixed settings. Set it by hand or write the change into a program. Temperature in view An infrared sensor reads the dough and shows it on the screen. You set the maximum yourself and the panel warns you at it. See inside the bowl LED lighting on the dough, with four settings: manual, on at start, always on, always off. Bowl turns both ways Clockwise, and anticlockwise while the spiral is under 100 rpm, which is the limit the manual sets. Built in Italy Stainless bowl, spiral and divider, one motor driving both, 24 V controls. Supported in the US by Culinary Professionals. A saved program repeats the machine settings. Your flour, your ingredient temperatures, your batch size and your fermentation still decide the dough. SMART50 or TOP LINE 50 PROGRAMMED Take the SMART50 when Several people prepare dough, or you run more than one recipe, and you want the steps, the speed and the temperature ceiling saved rather than set from memory each time. BY HAND Take the TOP LINE 50 when The same person mixes every day and sets each batch by hand. Compare the TOP LINE 50 before you decide which panel suits your kitchen. Compare the SMART Line sizes The panel and the features are the same across the line. What changes is how much goes in and how much floor it takes. Start from your normal batch, then look at your busiest day. SMART40 SMART50 SMART60 Dough per batch 88 lbs (40 kg) 110 lbs (50 kg) 132 lbs (60 kg) Flour per batch 48 lbs (22 kg) 57 lbs (26 kg) 66 lbs (30 kg) Bowl 58 qt (55 L) 70 qt (67 L) 85 qt (81 L) Balls at 280 g about 142 about 178 about 214 Power needed 208-240V, 1 phase 208-240V, 1 phase 208-240V, 1 phase Spiral arm motor 2.2 to 3 kW 3 kW 4 kW Spiral speed 50 to 300 rpm 50 to 300 rpm 50 to 300 rpm Footprint W x D 22 x 34 in 22 x 38 in 24 x 40 in Height 41 in (102 cm) 46 in (116 cm) 46 in (116 cm) Weight 363 lbs (165 kg) 463 lbs (210 kg) 485 lbs (220 kg) These are maximum ratings, not minimum batch sizes. Figures are the ones printed on the Sunmix spec sheet, linked at the bottom of this page. Wet dough, and where the line is drawn Sunmix rate this machine for dough from 60% hydration upward. That is the figure in the manual, and it is the one number worth checking before you order. The spiral and breaker bar work the dough while the temperature display helps you monitor heat during mixing. Contact us to confirm suitability for your recipe and batch size. Stiff dough is the harder job for any spiral, because the load goes into the gearbox rather than the dough. If most of what you mix sits below 60%, tell us before you order and we will point you at the QUEEN line instead, which Sunmix rate from 50%. Touchscreen controls The touchscreen provides controls for the mixing settings used in daily production. RECIPES Up to 20 saved, each with up to 12 steps. A step holds its own speed and its own running time. TIMER Set per step, up to 59 minutes. The panel counts the time as it runs. SPEED Anywhere from 50 to 300 rpm on the spiral, set by hand or saved into a step. TEMPERATURE Dough temperature on screen, with a maximum you set yourself, an offset to calibrate it, and monitoring you can switch off. BOWL LIGHT Manual, on at start, always on or always off. LANGUAGE English, Italian, German, French or Spanish on the display. See it run A SMART 50 at work in a kitchen in Sweden. Watch the panel, and the way the bowl and the spiral work the dough together rather than dragging it round. 110 lbs a batch, and still no three phase Check the available electrical supply before choosing a machine. The SMART50 runs on single phase, the same supply class that already runs your oven, and still turns 110 lbs (50 kg). At this capacity that is unusual. That is the whole reason this line sells as well as it does in the US. Check which band your building sits in before you shortlist anything. It decides more than capacity does. Tell us the supply you have and we will confirm the exact voltage and connection for your unit with Sunmix, in writing. SUNMIX SMART50 Big batches.Single phasepower. Up to 110 lbs (50 kg) of dough per batch on a 208-240V single phase connection. Confirm the voltage, phase and connection with us before you order. If you need more than 110 lbs (50 kg) a batch, the SMART60 is the next size up on the same single phase supply. 110 V EASY and EVO bench machines Up to 33 lbs (15 kg) of dough SMART50208-240V, single phase EASY20, EVO20, SUN Top Line, SMART Up to 132 lbs (60 kg) of dough 208 to 240 V, three phase SUN60 Classic Line and the QUEEN line 132 lbs (60 kg) and up CHECK YOUR ELECTRICAL SUPPLY FIRST Getting it into the room 22 inches (56 cm) wide, so a standard 32 inch doorway takes it with room to spare. Measure the narrowest point on the route rather than the front door: a tight corner in a corridor stops more deliveries than a doorway does. On the floor it needs 22 x 38 inches (56 x 97 cm) plus room to stand in front and empty the bowl. 46 inches (116 cm) tall, so check anything hanging above the spot. 463 lbs (210 kg) arrives on a pallet. You will need a pallet jack or a liftgate, and this is not a two person carry. Tell us what you have at the address and we will arrange the delivery to match. 22 x 38 in FOOTPRINT (56 x 97 CM) 463 lbs WEIGHT (210 KG) DOORWAY 32 in 22 in 46 in (116 cm) FITS a standard doorway Plan the connection and the delivery first ELECTRICAL SUPPLY It is a single phase machine with one motor. Tell us the supply you have before you order and we will confirm the exact voltage, phase and connection for the US unit with Sunmix, in writing. It needs its own earthed socket, and the manual says never to use a multiple socket. Have your electrician confirm the installation against the machine's nameplate. FREIGHT AND PLACEMENT At 463 lbs (210 kg) it needs a route from the truck to where it will stand. Check the doors, the turns, the thresholds and the floor space before the day it arrives. Send us the delivery address and tell us whether there is a loading dock or whether the driver will need a liftgate. A liftgate is not inside delivery, so ask us about that separately if you need it. THE CASTORS UNDERNEATH The base has two fixed castors, one swivel castor and two adjustable feet. The manual's own routine is to unscrew the feet, move the machine, then screw them back down and level it where it stands. So it rolls when you want it to and stands still when you do not. For transport the manual asks for qualified people and suitable lifting gear. WHERE IT STANDS The floor has to be firm, level and cleanable, and strong enough for the weight. The feet do the levelling. Normal kitchen conditions, 41°F to 104°F (5°C to 40°C), with humidity from 30% to 95%. Three colors Ruby red, deep black and pure white. Same machine in all three, so pick the one that suits the room. If you already run Sunmix, matching the new machine to them makes the line look like it was planned. The end of shift routine Every shift Guard, bowl, spiral and divider get cleaned while the dough is still soft, then warm water to take off what is left. Clean the machine between uses according to the manual. Dried on dough A plastic scraper. No direct water jets on the machine, nothing corrosive or flammable, and the detergent should be phosphorus and chloride free. Isolate the power before you start. Before the first dough A look at the guard and the interlock, and a check that the start and stop work. The manual lists it as a daily job. Never bypass a guard or an interlock. Once a week Move it off its spot and clean the floor underneath, and check the nameplate and the safety labels are still readable. Build the rest of the dough line The mixer is the start of it. Mix, divide, round, prove. Here is what usually comes after. NEXT IN THE LINE NOVA dough divider Cuts the mass into even pieces so nobody is cutting and weighing by hand. AFTER THE DIVIDER MOON dough rounder Turns the cut pieces into closed balls, instead of a prep shift spent balling by hand. THE MANUAL VERSION TOP LINE 50 The same bowl size with a manual panel instead of the touchscreen. Let us check it against your dough Send us your flour weight per batch, your hydration, your smallest regular batch, the electrical supply you have and your delivery ZIP code. We can help you compare the available sizes and controls for your operation. Ask about the SMART50 SMART50 specifications Dough per batch 110 lbs (50 kg) maximum Flour per batch 57 lbs (26 kg) maximum Bowl volume 70 qt (67 L) Hydration From 60% upward Spiral speed Variable, 50 to 300 rpm Bowl rotation Clockwise, and anticlockwise below 100 rpm Motor 3 kW, one motor driving bowl and spiral Controls Touchscreen, 20 recipes of up to 12 steps, timer to 59 minutes, infrared dough temperature sensor, LED bowl light, 24 V control circuit Dimensions 22 x 38 x 46 in (56 x 97 x 116 cm) Weight 463 lbs (210 kg) Noise Below 70 dB(A) Build Stainless bowl, spiral and divider, epoxy coated frame, sealed bearings, belt drive Mobility Two fixed castors, one swivel castor, two adjustable feet Working environment 41°F to 104°F (5°C to 40°C), humidity 30% to 95% Country of origin Italy Warranty 1 year manufacturer's warranty from the date of delivery Figures are taken from the Sunmix SMART Line spec sheet and user manual, both linked below. Tell us your supply and we will confirm the electrical configuration of the US unit before you order. Questions we get asked Who should I contact if my machine has a problem? Contact us directly. Tell us what the machine is doing and send a short video if you can, as some faults turn out to be the guard, the socket or a part not seated. We coordinate with Sunmix technical support to identify the problem, source the correct part, and arrange service. You will not need to contact Italy or track down a separate service center. Where are replacement parts shipped from? Sunmix parts are manufactured in Italy, with spare parts also stocked at their Miami warehouse. Parts available in Miami usually ship within one day, followed by standard ground delivery time. Parts unavailable in Miami are sourced from the factory in Italy. What is included in the warranty? The warranty covers manufacturing defects under normal use for 12 months from delivery. During this period, Sunmix provides covered replacement parts and pays the shipping costs. Does it need three phase power? No. It is a single phase machine with one motor, and it needs its own earthed socket. Tell us the supply you have before you order and we will confirm the exact voltage and connection for the US unit with Sunmix. Can it handle my smallest batch? Send us the flour weight, the total dough weight and the hydration of your smallest regular batch. The manual sets no minimum batch weight, so this is worth checking together rather than guessing. Is it suitable for dough below 60% hydration? The manual sets 60% as the minimum. If you make stiffer dough, tell us before you order and we will look at the QUEEN line, which Sunmix rate from 50%, or at a smaller batch on this one. Can the bowl turn both ways? Clockwise, and anticlockwise while the spiral is turning below 100 rpm. That limit is set in the manual. How many programs can it hold? Twenty recipes, each up to twelve steps, and each step carries its own speed and its own time, up to 59 minutes. The display runs in English, Italian, German, French or Spanish. What if it will not start? Two things first, and they account for most calls. Check the guard is properly closed, because the interlock has to be made before it will run. Then check the socket and the supply. Anything beyond that is ours to sort out. How does it arrive? By freight from the Sunmix warehouse in Miami, crated. We contact you after checkout to arrange the delivery, and it helps to tell us then whether the address has a loading dock or whether the driver will need a liftgate. Manuals and technical documents Official Sunmix SMART Line spec sheet (PDF) Sunmix SMART Line user manual, English (PDF) Manual de usuario Sunmix SMART Line, español (PDF) The SMART50 is for the kitchen where the dough has to come out the same whoever is on shift. The capacity is the work a good manual machine already does. What you are buying on top of it is the saved program, the temperature on screen, and one less thing to argue about at six in the morning. Send us your flour weight per batch, your hydration and who does the mixing, at info@culinaryprofis.com. We will tell you plainly whether this is the machine, or whether the TOP LINE 50 would have done the job.
-  Updated: 2026-12-03T20:57:40Z
+  Updated: 2026-12-09T15:38:15Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1888,32 +1895,14 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-smart50-bianco-puro.jpg?v=1787690810
     Price: $8,599.00 USD
 - [Sunmix QUEEN 120-2 | 200 Qt Industrial Spiral Mixer](https://culinaryprofis.com/products/sunmix-queen-120-2-spiral-mixer): Sunmix QUEEN 120-2 industrial double-motor spiral mixer. 264 lbs (120 kg) of dough, 200 qt bowl, rated from 50% hydration, three phase. Made in Italy.
-  Updated: 2026-12-03T21:21:41Z
+  Updated: 2026-12-08T17:23:02Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-queen-line-nero-profondo.jpg?v=1787690810
   Price: $19,465.00 USD
-- [Sunmix SMART60 | 85 Qt Digital Spiral Mixer, 208-240V](https://culinaryprofis.com/products/sunmix-smart60-85qt-digital-spiral-mixer): Sunmix SMART60 Italian digital floor spiral mixer. 132 lbs (60 kg) of dough, 85 qt bowl, 50 to 300 RPM, touchscreen, 208 to 240 V single phase. Made in Italy.
-  Updated: 2026-12-03T21:20:05Z
-  Vendor: Sunmix
-  Product Type: Spiral Dough Mixers
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-smart60-rosso-rubino.jpg?v=1787690810
-  - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-smart60-85qt-digital-spiral-mixer?variant=51619247980850)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-smart60-rosso-rubino.jpg?v=1787690810
-    Price: $9,669.00 USD
-  - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-smart60-85qt-digital-spiral-mixer?variant=51619248013618)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-smart60-nero-profondo.jpg?v=1787690810
-    Price: $9,669.00 USD
-  - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-smart60-85qt-digital-spiral-mixer?variant=51619248046386)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-smart60-bianco-puro.jpg?v=1787690810
-    Price: $9,669.00 USD
 - [Sunmix QUEEN 60-2 | 85 Qt Industrial Spiral Mixer](https://culinaryprofis.com/products/sunmix-queen-60-2-ul-85qt-spiral-mixer): Sunmix QUEEN 60-2 UL industrial spiral mixer. 132 lbs of dough, 85 qt bowl, twin motors, touchscreen control. Made in Italy.
-  Updated: 2026-12-03T21:22:11Z
+  Updated: 2026-12-08T17:23:06Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1937,13 +1926,13 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-queen80-deep-black.png?v=1788160448
   Price: $15,597.00 USD
 - [Sunmix SUN60 Top Line + MOON 1000 Combo | Mixer and Rounder](https://culinaryprofis.com/products/sunmix-sun60-top-line-moon-1000-combo): Sunmix SUN60 Top Line 85 qt spiral mixer plus MOON 1000 dough rounder in one combo. Made in Italy, free curbside freight delivery.
-  Updated: 2026-12-03T21:19:48Z
+  Updated: 2026-12-08T17:58:25Z
   Vendor: Sunmix
   Product Type: Combos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-sun60tl-moon1000-r.jpg?v=1795118011
   - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-sun60-top-line-moon-1000-combo?variant=68595762102578)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-sun60tl-moon1000-r.jpg?v=1795118011
     Price: $13,620.00 USD
   - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-sun60-top-line-moon-1000-combo?variant=68737024098610)
@@ -1951,7 +1940,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-sun60tl-moon1000-b.jpg?v=1795118011
     Price: $13,620.00 USD
 - [Sunmix SUN60 Top Line + MOON 300 Combo | Mixer and Rounder](https://culinaryprofis.com/products/sunmix-sun60-top-line-moon-300-combo): Sunmix SUN60 Top Line 85 qt spiral mixer plus MOON 300 dough rounder in one combo. Made in Italy, free curbside freight delivery.
-  Updated: 2026-12-03T21:19:32Z
+  Updated: 2026-12-08T17:43:05Z
   Vendor: Sunmix
   Product Type: Combos
   Availability: Available
@@ -1961,7 +1950,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-sun60tl-moon300-r.jpg?v=1795118027
     Price: $13,650.00 USD
   - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-sun60-top-line-moon-300-combo?variant=68737024459058)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-sun60tl-moon300-b.jpg?v=1795118027
     Price: $13,650.00 USD
 - [Sunmix SMART50 + MOON 300 Combo | Mixer and Dough Rounder](https://culinaryprofis.com/products/sunmix-smart50-moon-300-combo): Sunmix SMART50 70 qt digital spiral mixer plus MOON 300 dough rounder in one combo. Made in Italy, free curbside freight delivery.
@@ -1982,39 +1971,14 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-smart50-moon300-w.jpg?v=1795118119
     Price: $13,764.00 USD
-- [Sunmix SMART60 + MOON 300 Combo | Mixer and Dough Rounder](https://culinaryprofis.com/products/sunmix-smart60-moon-300-combo): Sunmix SMART60 85 qt digital spiral mixer plus MOON 300 dough rounder in one combo. Made in Italy, free curbside freight delivery.
-  Updated: 2026-12-03T21:18:45Z
-  Vendor: Sunmix
-  Product Type: Combos
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-smart60-moon300-r.jpg?v=1795118121
-  - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-smart60-moon-300-combo?variant=68737033437490)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-smart60-moon300-r.jpg?v=1795118121
-    Price: $14,695.00 USD
-  - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-smart60-moon-300-combo?variant=68737033470258)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-smart60-moon300-b.jpg?v=1795118121
-    Price: $14,695.00 USD
-  - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-smart60-moon-300-combo?variant=68737033503026)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-smart60-moon300-w.jpg?v=1795118121
-    Price: $14,695.00 USD
-- [Sunmix NOVA 22 + MOON 300 Combo | Dough Divider and Rounder](https://culinaryprofis.com/products/sunmix-nova-22-moon-300-combo): Sunmix NOVA 22 dough divider plus MOON 300 dough rounder in one combo. Made in Italy, free curbside freight delivery.
-  Updated: 2026-12-03T08:09:59Z
-  Vendor: Sunmix
-  Product Type: Combos
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-nova-moon300-r.jpg?v=1795118147
-  Price: $11,947.00 USD
 - [Sunmix NOVA 15 + MOON 1000 Combo | Dough Divider and Rounder](https://culinaryprofis.com/products/sunmix-nova-15-moon-1000-combo): Sunmix NOVA 15 dough divider plus MOON 1000 dough rounder in one combo. Made in Italy, free curbside freight delivery.
-  Updated: 2026-12-03T08:37:36Z
+  Updated: 2026-12-08T17:43:06Z
   Vendor: Sunmix
   Product Type: Combos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-nova-moon1000-r.jpg?v=1795118149
   - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-nova-15-moon-1000-combo?variant=68737034256690)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-nova-moon1000-r.jpg?v=1795118149
     Price: $12,641.00 USD
   - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-nova-15-moon-1000-combo?variant=68737034289458)
@@ -2022,7 +1986,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-nova-moon1000-w.jpg?v=1795118149
     Price: $12,641.00 USD
 - [TOP Shredder GS-1 Commercial Cheese Shredder | Made in USA](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder): TOP Shredder GS-1 commercial cheese shredder, made in Illinois. Shreds 25 to 50+ lbs (11 to 23 kg) of block cheese a minute. Five motors, seven blades, UL and NSF .
-  Updated: 2026-12-06T23:59:48Z
+  Updated: 2026-12-09T15:38:40Z
   Vendor: TOP Shredder
   Product Type: Cheese Shredders
   Availability: Available
@@ -2167,7 +2131,7 @@
   Updated: 2026-11-27T20:13:14Z
   Total Products: 112
 - [Best Sellers](https://culinaryprofis.com/collections/best-sellers): Discover our most loved products, chosen by customers who know quality. From powerful juicers and premium kitchen machines to efficient cooling and refrigeration solutions, these are the items our customers keep coming back to. Each product in this collection has earned its place through outstanding performance, reliability, and real customer reviews.
-  Updated: 2026-12-06T20:51:48Z
+  Updated: 2026-12-11T18:30:43Z
   Total Products: 37
 - [Google Shopping Selected Products](https://culinaryprofis.com/collections/google-shopping-selected-products)
   Updated: 2026-11-28T16:44:40Z
@@ -2179,7 +2143,7 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 26
 - [Spiral Dough Mixers](https://culinaryprofis.com/collections/spiral-dough-mixers): Commercial spiral mixers for pizzerias and bakeries, led by Italian-built Sunmix countertop and floor models. Authorized US Sunmix dealer, shipped from Miami.
-  Updated: 2026-12-06T17:03:20Z
+  Updated: 2026-12-10T21:17:31Z
   Total Products: 50
 - [Meat Mixers & Grinders](https://culinaryprofis.com/collections/meat-mixers-grinders): Butcher-grade meat grinders and mixers from Pro-Cut and Sirman. Countertop to 7.5 HP mixer-grinders, with guidance on sizing and cleaning.
   Updated: 2026-11-27T20:13:15Z
@@ -2188,10 +2152,10 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 6
 - [Dough Processing Equipment](https://culinaryprofis.com/collections/dough-processing-equipment): Commercial dough processing equipment from BakeMax, Omcan, Sirman, Axis and Ampto. Sheeters, dividers, rounders, presses and moulders explained.
-  Updated: 2026-12-03T08:44:52Z
+  Updated: 2026-12-11T18:30:43Z
   Total Products: 57
 - [Mixer Attachments & Accessories](https://culinaryprofis.com/collections/mixer-attachments-accessories): Genuine Ankarsrum attachments — pasta rollers and cutters, grain mill, mincer, vegetable cutter, ice cream maker, beaters and bowls.
-  Updated: 2026-11-27T20:13:15Z
+  Updated: 2026-12-07T22:50:05Z
   Total Products: 24
 - [Ceado](https://culinaryprofis.com/collections/ceado): Ceado has built bar and juice equipment in Italy since 1952 — commercial drink mixers, blenders and juicers engineered for the pace of real service. Bars, juice programs and cafes choose Ceado for quiet motors, precise speed control and construction that shrugs off all-day use. If your menu leans on shakes, smoothies or fresh juice, this is the machine behind the counter.
   Updated: 2026-11-27T20:13:15Z
@@ -2200,10 +2164,10 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 10
 - [-eligible (MIX5 — excludes Ankarsrum)](https://culinaryprofis.com/collections/-eligible-mix5-excludes-ankarsrum): Utility collection powering the MIX5  scope. Automatically contains every product whose vendor is not Ankarsrum (MAP-restricted). Do not delete while MIX5 references it.
-  Updated: 2026-12-06T12:29:35Z
+  Updated: 2026-12-11T18:30:43Z
   Total Products: 3950
 - [Sunmix Spiral Mixers & Dough Equipment](https://culinaryprofis.com/collections/sunmix): Shop every Sunmix mixer: EASY and EVO countertop spiral mixers on 110V, floor mixers and rounders. Authorized US dealer, shipped from Miami.
-  Updated: 2026-12-06T12:14:24Z
+  Updated: 2026-12-11T18:30:43Z
   Total Products: 33
 - [Meat Slicers](https://culinaryprofis.com/collections/meat-slicers): Commercial meat, cheese and bread slicers from the Italian makers we trust — Sirman, Omcan and Pro-Cut. From compact countertop slicers for delis and pizzerias to heavy-duty flywheel machines.
   Updated: 2026-11-27T20:13:15Z
@@ -2212,7 +2176,7 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 15
 - [Dough Rounders & Dividers](https://culinaryprofis.com/collections/dough-rounders-dividers): Sunmix MOON dough rounders and NOVA dough dividers for pizzerias and bakeries. Even dough balls without the hand work. Authorized US Sunmix dealer.
-  Updated: 2026-12-06T17:34:07Z
+  Updated: 2026-12-11T18:30:43Z
   Total Products: 38
 - [Dough Sheeters & Presses](https://culinaryprofis.com/collections/dough-sheeters-presses): Dough sheeters and pizza dough presses for bakeries and pizzerias.
   Updated: 2026-11-27T20:13:15Z
@@ -2230,10 +2194,10 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 30
 - [Sunmix EASY Line Spiral Mixers](https://culinaryprofis.com/collections/sunmix-easy-line): All four Sunmix EASY countertop spiral mixers — EASY6, EASY10, EASY15 and EASY20. Italian-built, 50–300 RPM, reverse rotation. In US stock in Miami.
-  Updated: 2026-12-03T08:44:54Z
+  Updated: 2026-12-09T21:05:17Z
   Total Products: 4
 - [Sunmix EVO Line Digital Spiral Mixers](https://culinaryprofis.com/collections/sunmix-evo-line): Sunmix EVO6, EVO10, EVO15 and EVO20 countertop spiral mixers with touchscreen, 20-recipe memory and infrared dough temperature sensor. Made in Italy.
-  Updated: 2026-12-03T08:44:53Z
+  Updated: 2026-12-10T21:17:31Z
   Total Products: 4
 - [Sunmix Floor Spiral Mixers](https://culinaryprofis.com/collections/sunmix-floor-mixers): Sunmix floor spiral mixers for busy pizzerias — Top Line SUN40/50/60 and digital SMART40/50/60. 84 to 132 lbs of dough on single-phase 220V. Italian-built.
   Updated: 2026-12-04T12:18:58Z
@@ -2251,8 +2215,8 @@
   Updated: 2026-12-03T08:44:52Z
   Total Products: 3
 - [Google Feed - Mixers, Slicers and Dough Equipment](https://culinaryprofis.com/collections/google-shopping-mixers): Feed source for Google Shopping via Simprosys. Contains every ACTIVE product in the store: mixers, slicers, meat grinders, dough sheeters, dividers, rounders and moulders, plus attachments. Do not curate this by hand. If a product should not be advertised, set it to Draft in Shopify and it drops out of the feed on the next sync.
-  Updated: 2026-12-06T16:22:07Z
-  Total Products: 3273
+  Updated: 2026-12-11T18:30:43Z
+  Total Products: 3271
 - [ZZ DO NOT USE - abandoned feed test](https://culinaryprofis.com/collections/google-feed-all-active): Do not point any product feed at this collection. It was created in error on 10 Sep 2026 and matches every product in the store including drafts and archived items. Safe to delete.
   Updated: 2026-11-28T16:47:09Z
   Total Products: 0
@@ -2287,13 +2251,13 @@
   Updated: 2026-12-03T10:13:19Z
   Total Products: 4
 - [110V Countertop Spiral Mixers](https://culinaryprofis.com/collections/110v-countertop-spiral-mixers): Spiral dough mixers that run on a normal 110 V outlet, 13 lbs (6 kg) to 33 lbs (15 kg) a batch. Made in Italy, no electrician needed.
-  Updated: 2026-12-03T08:44:54Z
+  Updated: 2026-12-10T21:17:31Z
   Total Products: 6
-- [Cyber Week Sunmix Combos](https://culinaryprofis.com/collections/black-friday-sunmix-combos): Sunmix mixer, divider and dough rounder combos for Cyber Week. Delivered together, free curbside freight, made in Italy.
-  Updated: 2026-12-03T08:37:37Z
+- [Sunmix Combos](https://culinaryprofis.com/collections/black-friday-sunmix-combos): Sunmix mixer, divider and dough rounder combos. Delivered together, free curbside freight, made in Italy.
+  Updated: 2026-12-07T12:16:43Z
   Total Products: 9
 - [TOP Shredder](https://culinaryprofis.com/collections/top-shredder): Shop TOP Shredder commercial cheese shredders and accessories at Culinary Professionals. Made in Illinois, UL and NSF .
-  Updated: 2026-12-06T16:22:07Z
+  Updated: 2026-12-07T11:40:24Z
   Total Products: 11
 - [Cheese Shredders](https://culinaryprofis.com/collections/cheese-shredders): Commercial cheese shredders for pizzerias and restaurants. Shred whole blocks of cheese in-house.
   Updated: 2026-12-06T16:22:07Z
@@ -2364,8 +2328,8 @@
     Updated: 2026-12-06T12:47:56Z
     Author: CulinaryProfis Editorial Team
     Tags: Baking Guides, Bread Baking, Fermentation, Home Baking, Sourdough
-  - [Best Mixer for a Micro Bakery or Small Bakery | Sunmix](https://culinaryprofis.com/blogs/guides/best-dough-mixer-for-a-micro-bakery): Best Mixer for a Micro Bakery or Small Bakery | Sunmix
-    Updated: 2026-12-06T19:49:28Z
+  - [Best Dough Mixer for a Micro Bakery](https://culinaryprofis.com/blogs/guides/best-dough-mixer-for-a-micro-bakery): <p>A practical comparison of five Sunmix spiral mixers for cottage, market, wholesale and production bakeries—with real batch capacities, power requirements and workflow guidance.</p>
+    Updated: 2026-12-10T08:36:03Z
     Author: CulinaryProfis Editorial Team
     Tags: Buying Guide, Dough Mixers, Micro Bakery, Spiral Mixers, Sunmix
   - [Best Dough Mixer for a Small Pizzeria (2026 Sizing Guide) | CulinaryProfis](https://culinaryprofis.com/blogs/guides/best-dough-mixer-for-a-small-pizzeria): Best Dough Mixer for a Small Pizzeria (2026 Sizing Guide) | CulinaryProfis
@@ -2404,6 +2368,18 @@
     Updated: 2026-12-06T12:47:21Z
     Author: CulinaryProfis Editorial Team
     Tags: Comparison, Famag, Spiral Mixer, Sunmix
+  - [Pizza Shop Equipment Checklist: What a New Pizzeria Needs | CulinaryProfis](https://culinaryprofis.com/blogs/guides/pizza-shop-equipment-checklist): Pizza Shop Equipment Checklist: What a New Pizzeria Needs | CulinaryProfis
+    Updated: 2026-12-12T11:26:53Z
+    Author: CulinaryProfis Editorial Team
+    Tags: pizza equipment, pizzeria, Sunmix
+  - [How Long Should You Knead Dough in a Mixer? | CulinaryProfis](https://culinaryprofis.com/blogs/guides/how-long-to-knead-dough-in-a-mixer): How Long Should You Knead Dough in a Mixer? | CulinaryProfis
+    Updated: 2026-12-12T11:26:53Z
+    Author: CulinaryProfis Editorial Team
+    Tags: dough mixing, kneading, spiral mixer, Sunmix
+  - [What Is a Spiral Mixer? How It Works and How It Differs | CulinaryProfis](https://culinaryprofis.com/blogs/guides/what-is-a-spiral-mixer): What Is a Spiral Mixer? How It Works and How It Differs | CulinaryProfis
+    Updated: 2026-12-12T11:58:02Z
+    Author: CulinaryProfis Editorial Team
+    Tags: dough mixer, spiral mixer, Sunmix
 - [Recipes](https://culinaryprofis.com/blogs/recipes)
   - [How to Make Focaccia with a Sunmix Spiral Mixer](https://culinaryprofis.com/blogs/recipes/how-to-make-focaccia-with-a-sunmix-spiral-mixer): How to Make Focaccia with a Sunmix Spiral Mixer
     Updated: 2026-12-06T12:44:41Z
@@ -2456,16 +2432,6 @@
   Updated: 2025-12-12T20:28:38Z
 - [Ankarsrum Original Mixer Complete Guide - Assembly, Operation & Recipes | CulinaryProfis](https://culinaryprofis.com/pages/ankarsrum-complete-guide): HOW TO USE THE ANKARSRUM ASSISTENT ORIGINAL Complete Review • Setup Guide • Bread Mastery (AKM 6230) Built for Serious Bakers This is not a typical...
   Updated: 2026-12-06T11:54:11Z
-- [html sitemap products](https://culinaryprofis.com/pages/html-sitemap-products-1): Products Avanti - WCDD108E3S, Wine Coo... Avanti - FFFDD18L3S, Avanti Fr... Avanti - MT112K0W, Avanti 1.1 ... Avanti FFFDS175L3S – 17.5 cu. ... Ava...
-  Updated: 2026-04-11T16:41:31Z
-- [html sitemap blogs](https://culinaryprofis.com/pages/html-sitemap-blogs): Blogs News .seoant-html-sitemap-row { margin-bottom: 2.1rem; } .seoant-html-sitemap-row a { color: inherit; } .seoant-html-sitemap-row > h3 { margi...
-  Updated: 2026-04-11T16:41:33Z
-- [html sitemap articles](https://culinaryprofis.com/pages/html-sitemap-articles): Blog Posts What Is Energy-Efficient Kitch... How to Plan Outdoor Kitchen Sp... 6 Essential Kitchen Safety Tip... Top Outdoor Cooking Appliances... ...
-  Updated: 2026-04-11T16:41:34Z
-- [html sitemap pages](https://culinaryprofis.com/pages/html-sitemap-pages): Pages Contact Return and Refund Policy Shipping Policy Biling Terms and Conditions Payment Policy About Us Disclaimer Privacy Policy Terms of Servi...
-  Updated: 2026-04-11T16:41:35Z
-- [html sitemap](https://culinaryprofis.com/pages/html-sitemap): Products KingsBottle KBU170WX-FG 164-Bo... KingsBottle 100 Bottle Upright... KingsBottle Upright Low-E Glas... KingsBottle 44 Bottles 24 Inch... Ki...
-  Updated: 2026-04-11T16:41:36Z
 - [Commercial Kitchen Solutions | B2B & Wholesale Restaurant Equipment | CulinaryProfis](https://culinaryprofis.com/pages/commercial-kitchen-solutions): Commercial Mixers and Dough Equipment for BusinessesOne supplier for the machines that move dough.We equip pizzerias, bakeries, restaurants and del...
   Updated: 2026-11-01T17:36:10Z
 - [Request a Commercial Kitchen Quote | Restaurant Equipment Quote | CulinaryProfis](https://culinaryprofis.com/pages/request-a-commercial-kitchen-quote): Request a Commercial Mixer QuoteTell us what you're producing, and we'll spec the right equipment and respond with an itemized quote, typically wit...
@@ -2488,7 +2454,7 @@
 ## Policies
 
 - [Privacy Policy](https://culinaryprofis.com/policies/privacy-policy)
-  Updated: 2026-12-06T17:50:24Z
+  Updated: 2026-12-09T01:13:21Z
 - [Shipping Policy](https://culinaryprofis.com/policies/shipping-policy)
   Updated: 2026-11-28T12:11:33Z
 - [Refund Policy](https://culinaryprofis.com/policies/refund-policy)
